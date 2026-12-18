@@ -28,14 +28,14 @@
 
 ### B) Claude Code (Terminal)
 ```bash
-git clone https://github.com/DEIN-NAME/youtube-agent-skill
+git clone https://github.com/aloliolilil3-svg/youtube-agent-skill
 mkdir -p ~/.claude/skills
 cp -r youtube-agent-skill/skills/* ~/.claude/skills/
 ```
 
 ### C) Claude Code als Plugin
 ```
-/plugin marketplace add DEIN-NAME/youtube-agent-skill
+/plugin marketplace add aloliolilil3-svg/youtube-agent-skill
 /plugin install youtube-agent-skill@youtube-agent-skill
 ```
 
