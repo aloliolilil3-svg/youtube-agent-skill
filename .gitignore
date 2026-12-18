@@ -1,3 +1,9 @@
 __pycache__/
 work/
 gameplay/
+# Trendberichte enthalten fremde YouTube-API-Daten (Titel, Kommentare) – nur lokal,
+# nie ins öffentliche Repo (YouTube erlaubt das Speichern nur 30 Tage). NOTES-*.md bleiben.
+studio/trends/*.json
+# Kanal-Zahlen von stats.py enthalten IDs aller Kanal-Videos – auch nicht gelisteter und
+# privater, die nicht vom Studio stammen. Nur lokal. WEEK-*.md (Wochenbericht) wird committet.
+studio/reports/stats-*.json

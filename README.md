@@ -1,7 +1,12 @@
 # YouTube Agent Skill 🎬
 
 11 Skills, mit denen Claude dir hilft, einen YouTube-Kanal zu betreiben – von der Idee bis zum fertigen Upload-Text.
-**Kein API-Key nötig. Es wird nichts automatisch veröffentlicht:** Jeder Skill endet mit einem Kopier-Block und der Frage „Veröffentlichen oder ändern?“.
+**Die Skills brauchen keinen API-Key und veröffentlichen nichts:** Jeder Skill endet mit einem Kopier-Block und der Frage „Veröffentlichen oder ändern?“.
+
+> **Neu: Autopilot im Ordner [`studio/`](studio/README.md).** Er macht jeden Tag automatisch ein
+> Roblox-Story-Short aus eigenem Gameplay (Trends lesen → eigene Geschichte → Computerstimme →
+> Schnitt → Upload) und lädt es auf den Kanal hoch. Er braucht eine einmalige Einrichtung mit
+> Google-Schlüsseln: [studio/SETUP.md](studio/SETUP.md).
 
 | Skill | Was er macht |
 |---|---|
