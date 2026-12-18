@@ -1,0 +1,53 @@
+# YouTube Agent Skill 🎬
+
+11 Skills, mit denen Claude dir hilft, einen YouTube-Kanal zu betreiben – von der Idee bis zum fertigen Upload-Text.
+**Kein API-Key nötig. Es wird nichts automatisch veröffentlicht:** Jeder Skill endet mit einem Kopier-Block und der Frage „Veröffentlichen oder ändern?“.
+
+| Skill | Was er macht |
+|---|---|
+| `yt-video-ideas` | Video-Ideen & Content-Strategie für deine Nische |
+| `yt-script` | Komplettes Video-Skript mit Hook, Struktur, Call-to-Action |
+| `yt-hook-score` | Bewertet die ersten 30 Sekunden (0–100) und verbessert sie |
+| `yt-title-lint` | Prüft Titel auf Länge, Klarheit, Neugier – mit Alternativen |
+| `yt-thumbnail-lint` | Prüft Thumbnail-Konzept/-Bild auf Lesbarkeit & Klickstärke |
+| `yt-retention-check` | Findet Stellen im Skript, an denen Zuschauer abspringen |
+| `yt-shorts-cutter` | Schneidet aus einem langen Video/Transkript Shorts-Clips heraus |
+| `yt-seo-pack` | Beschreibung, Tags, Hashtags, Keywords |
+| `yt-chapters` | Kapitel-Zeitstempel aus Transkript, YouTube-konform |
+| `yt-channel-audit` | Komplett-Check deines Kanals mit Maßnahmenplan |
+| `yt-repurpose` | Macht aus einem Video Community-Post, Shorts-Texte, Social Posts |
+
+---
+
+## Installation
+
+### A) Claude.ai / Claude App (am einfachsten)
+1. Öffne **claude.ai → Einstellungen → Fähigkeiten (Capabilities) → Skills**.
+2. Klicke **„Skill hochladen“** und wähle eine ZIP-Datei aus dem Ordner `dist/` (z. B. `yt-script.zip`).
+3. Wiederhole das für jeden Skill, den du willst.
+
+### B) Claude Code (Terminal)
+```bash
+git clone https://github.com/DEIN-NAME/youtube-agent-skill
+mkdir -p ~/.claude/skills
+cp -r youtube-agent-skill/skills/* ~/.claude/skills/
+```
+
+### C) Claude Code als Plugin
+```
+/plugin marketplace add DEIN-NAME/youtube-agent-skill
+/plugin install youtube-agent-skill@youtube-agent-skill
+```
+
+## Benutzung
+Schreib Claude einfach normal, z. B.:
+- „Gib mir 10 Videoideen für meinen Kanal über Fitness für Anfänger“
+- „Schreib mir ein Skript für ein 8-Minuten-Video über …“
+- „Bewerte diesen Titel: …“
+- „Mach mir Kapitel aus diesem Transkript: …“
+- „Mach ein Audit von meinem Kanal: Name, Nische, letzte 10 Titel + Aufrufe …“
+
+Tipp: Sag Claude einmal am Anfang deinen **Kanalnamen, deine Nische und deine Zielgruppe** – alle Skills nutzen das.
+
+## Lizenz
+MIT
