@@ -21,23 +21,25 @@ englischem Prompt und Geräusch · Texteinblendungen · Ton · Titel, Beschreibu
 
 ## So entsteht ein Duell (Schritt für Schritt)
 
-0. **Konto** (nur der Besitzer): bezahlter Plan, monatlich – nur dann darf das Video auf YouTube Geld verdienen. Vorher
-   ein Budget pro Short festlegen. Grobe Schätzung: 150–400 Credits pro Short (siehe higgsfield.md).
+0. **Konto** (nur der Besitzer): bezahlter Plan, monatlich. Nur damit gibt es Videos **ohne Wasserzeichen**, und nur
+   damit ist Werbegeld auf YouTube sicher erlaubt. Vorher ein Budget pro Short festlegen. Grobe Schätzung: 150–400
+   Credits pro Short (siehe higgsfield.md).
 1. **Kämpfer anlegen (einmalig):** In Higgsfield den **Referenzbild-Prompt** aus [kaempfer.md](kaempfer.md) einfügen
-   (Anime Studio → Figur entwerfen, oder ein Bild-Modell), 4 Versionen erzeugen und die beste wählen: Stimmen die
-   **3 Erkennungszeichen** und die **3 Farben**? Erinnert nichts an eine bekannte Figur? Dazu die **Signatur-Pose**
-   erzeugen. Beide Bilder als **Element** speichern – mit genau dem Namen aus kaempfer.md (`@Jaro`, `@Grollo` …).
+   (Anime Studio → Figur entwerfen; gibt es das nicht: Cinema Studio → Elements, oder ein Bild-Modell), 2–4
+   Versionen erzeugen (kostet auch Credits) und die beste wählen: Stimmen die **3 Erkennungszeichen** und die
+   **3 Farben**? Erinnert nichts an eine bekannte Figur? Dazu die **Signatur-Pose** erzeugen. Beide Bilder als **Element** speichern – mit genau dem Namen aus kaempfer.md (`@Jaro`, `@Grollo` …).
 2. **Ort anlegen:** den Ort-Prompt oben in der Duell-Datei als Bild erzeugen und ebenfalls als Element speichern
    (`@Steinbruch`, `@Kueste`, `@Luftschiff`, `@Schrebergarten`).
 3. **Szene für Szene erzeugen** (S1 bis S8): **Szenen-Kopf** + die Prompt-Zeilen der Szene, nummeriert mit Länge,
    zum Beispiel `Shot 1 (1.0 s): … Shot 2 (1.0 s): …`. Einstellungen: Hochformat 9:16, Genre „Fight“, erst **480p**
-   zum Testen, Länge = Szenenlänge **plus 1 Sekunde Reserve** zum Schneiden, 2 Versionen.
+   zum Testen, Länge = Szenenlänge **plus 1 Sekunde Reserve** zum Schneiden, **1 Version** (nur wenn sie nicht
+   passt, eine zweite – so bleibt es bei etwa 150–400 Credits pro Short).
 4. **Auswählen:** pro Szene die beste Version. Ist etwas falsch (Farbe, Schal fehlt, Gesicht anders), nur diese Szene
    neu – mit genauerem Prompt, nicht „passt schon“.
 5. **Endfassung:** die guten Szenen in **1080p** neu erzeugen und herunterladen.
 6. **Schnitt** (macht Claude oder der Besitzer): auf die Zeiten der Tabelle schneiden; Ton von Higgsfield aus;
    Geräusche nach Spalte „Ton“ (YouTube-Audio-Mediathek → Soundeffekte); Texteinblendungen selbst setzen (KI schreibt
-   Buchstaben oft falsch); keine fremde Musik; Lautstärke etwa −14 LUFS.
+   Buchstaben oft falsch); keine fremde Musik; Lautstärke etwa −14 LUFS (so laut wie andere YouTube-Videos).
 7. **Kontrolle** mit der Checkliste unten.
 8. **Hochladen:** Titel, Beschreibung und Hashtags aus der Duell-Datei. „Für Kinder“ so, wie der Besitzer entschieden
    hat. Frage nach KI-Inhalten: **Nein** (gilt nur für echt aussehende Videos, nicht für Zeichentrick). Danach den
@@ -50,14 +52,25 @@ einsetzen. **Mit Claude automatisch** (Konnektor) geht später auch, kostet aber
 
 - **Immer das gespeicherte Element** (`@Name`) – den Kämpfer im Prompt nie neu oder anders beschreiben. Prompts
   beschreiben nur, **was passiert**.
-- Nach jeder Szene die **3 Erkennungszeichen** prüfen (z. B. Jaro: langer Senf-Schal ohne Streifen, Kupferspulen,
-  hochstehende Strähne).
+- Nach jeder Szene die **3 Erkennungszeichen** prüfen (z. B. Jaro: langer kornblumenblauer Schal ohne Streifen,
+  Kupferspulen, hochstehende Strähne).
 - **Ein Stil pro Duell:** denselben Szenen-Kopf in allen 8 Szenen, nie zwischendurch den Anime-Stil wechseln.
 - **Größen** beachten (Tante Tornado 1,50 m … Grollo 4,5 m, Tabelle in kaempfer.md) – vor allem in Totalen.
 - Pro Einstellung **eine** Handlung und **eine** Kamerabewegung; höchstens **zwei** Kämpfer im Bild.
 - Wenn möglich das **letzte Bild einer Szene als Startbild** der nächsten nehmen – dann passen Licht und Ort zusammen.
 - **Gute Bilder sammeln** (ein Ordner pro Kämpfer) und als weitere Vorlagenbilder ins Element legen (bis zu 5).
 - Weicht ein Kämpfer ab: neu erzeugen, nicht im Schnitt verstecken. Ein falscher Kämpfer wirkt wie eine andere Figur.
+
+## Wenn Higgsfield eine Szene blockiert
+
+- **„Protected content“** (fremde Figur erkannt): **nicht** umschreiben, bis der Filter nichts mehr merkt. Dann sieht
+  unser Kämpfer einer bekannten Figur zu ähnlich → Kämpfer in kaempfer.md umbauen und neu prüfen.
+- **Gewalt-Filter** (zum Beispiel bei Schwertern): Wörter wie „sword fight“ durch „blades clash, sparks fly“
+  ersetzen, Ennos Schwert als „blunt practice sword with a rounded tip“ beschreiben, bei Madame „sport fencing“ und
+  „blunt button tip“ dazuschreiben. Mehr Licht, Nebel und Funken zeigen, weniger Klinge in Nahaufnahme. Nie auf
+  Menschen zielen lassen – Waffen treffen Waffen.
+- Hilft das nicht: die Szene ohne Waffe zeigen (Licht gegen Nebel) und es im Gehirn notieren
+  (`gehirn/anime-kaempfe.md`, „Offen“).
 
 ## Serie: „Das große Turnier“ mit Rangliste
 
@@ -99,14 +112,18 @@ VIERTELFINALE                      HALBFINALE               FINALE
 - **Nur eigene Kämpfer.** In Prompts, Titeln und Hashtags nie Namen von Serien, Figuren, Studios oder Zeichnern,
   auch nicht „im Stil von …“. Der Higgsfield-Filter ist kein Freibrief.
 - **Kinderfreundliche Action:** in Prompts nie Wörter wie „blood“, „kill“, „die“, „wound“ – stattdessen „impact“,
-  „shockwave“, „knocked back“, „dazed“. Waffen treffen Waffen, Wucht trifft Boden, Luft und Dinge.
+  „shockwave“, „knocked back“, „dazed“. Waffen treffen Waffen, Wucht trifft Boden, Luft und Dinge (einzige
+  Ausnahme: Madames leichter Fechter-Tipp mit stumpfer Spitze auf Ennos Schulter, wie beim Sportfechten).
 - **Nichts zum Nachmachen:** kein echtes Feuerzeug, keine Mehlwolke am Feuer, keine Stunts aus dem Alltag.
 - **Keine fremde Musik** – nur eigene Geräusche oder die YouTube-Audio-Mediathek („keine Namensnennung erforderlich“).
 - **Ehrliche Angaben:** genau 3 Hashtags `#animation #anime #rryum`; in der Beschreibung immer „Die Animation ist
   computergeneriert. Alle Kämpfer sind eigene Figuren dieses Kanals.“
 - **Jedes Duell anders** (Ort, Licht, Tageszeit, Kamera, Ende) – Schablonen-Videos bekommen bei YouTube kein Geld.
 - **„Für Kinder“ entscheidet nur der Besitzer.** Bei „Ja“ sind die Kommentare aus – dann keine Frage in der
-  Beschreibung, sondern der neugierig machende Satz aus der Duell-Datei.
+  Beschreibung, sondern der neugierig machende Satz aus der Duell-Datei. Wichtig für die Entscheidung: Die Angabe
+  muss stimmen – ist ein Video vor allem für Kinder gemacht, ist „Ja“ Pflicht (Kinderschutz-Regeln). Und Kampf in
+  Videos „für Kinder“ prüft YouTube strenger: Gewalt in Kinder-Inhalten kann auch als Zeichentrick ein Lösch-Grund
+  sein (`studio/FORMAT.md` §12, Q16). Darum bleiben unsere Duelle so harmlos wie ein Superhelden-Zeichentrick.
 
 ## Checkliste vor dem Hochladen
 

@@ -9,7 +9,7 @@
 | Ort | Steilküste bei Nacht mit altem Leuchtturm und langem Holzsteg, Vollmond, Meeresnebel (Element `@Kueste`) |
 | Kämpfer | `@MadameNebel` (1,80 m) gegen `@Enno` (1,90 m) – ein Fechtduell, Klinge gegen Klinge |
 | Siegerin | **Madame Nebel** – die Überraschung: Eigentlich vertreibt Licht den Nebel |
-| Warum? | Ennos Leuchtfeuer vertreibt allen Nebel und wirft Madame zu Boden (ihr Tiefpunkt). Danach ist seine Laterne 3 Sekunden dunkel (seine Schwäche) – genau dann rollt echter Meeresnebel heran, und Madame tanzt den Nebelwalzer. Sie gewinnt mit einer Fechter-Berührung („Touché“), nicht mit einem Treffer. |
+| Warum? | Ennos Turmlicht vertreibt allen Nebel und wirft Madame zu Boden (ihr Tiefpunkt). Danach ist seine Laterne ein paar Sekunden dunkel (seine Schwäche) – genau dann rollt echter Meeresnebel heran, und Madame tanzt den Nebelwalzer. Sie gewinnt mit einer Fechter-Berührung („Touché“), nicht mit einem Treffer. |
 | Stimmung, Farben | kühl und geheimnisvoll; Nachtblau, Lavendel, Silber gegen warmes Gold |
 | Varianten | Ort Küste · Licht Nacht/Mond · Kamera elegant mit Kreisfahrten und Zeitlupe · Ende Verbeugung + Licht zeigt den Weg |
 
@@ -35,7 +35,7 @@ Negativ-Prompt: wie in [kaempfer.md](../kaempfer.md) („Für alle Bilder gleich
 | S2 | 0:04,4–0:08,6 | 4,2 s | Erster Zusammenprall auf dem Steg | 5–8 |
 | S3 | 0:08,6–0:15,6 | 7,0 s | Schlagabtausch: Klingen, Nebel-Sprünge, Lichtfächer | 9–14 |
 | S4 | 0:15,6–0:20,2 | 4,6 s | Steg, Kisten und Felsturm gehen kaputt | 15–18 |
-| S5 | 0:20,2–0:25,2 | 5,0 s | Tiefpunkt: Leuchtfeuer vertreibt den Nebel, Madame stürzt | 19–22 |
+| S5 | 0:20,2–0:25,2 | 5,0 s | Tiefpunkt: Turmlicht vertreibt den Nebel, Madame stürzt | 19–22 |
 | S6 | 0:25,2–0:30,4 | 5,2 s | Comeback: Laterne dunkel, Meeresnebel, Nebelwalzer | 23–26 |
 | S7 | 0:30,4–0:34,4 | 4,0 s | Finale: goldener Strahl gegen Silberlinie | 27–30 |
 | S8 | 0:34,4–0:41,0 | 6,6 s | „Touché“, Verbeugung, Licht zeigt den Weg | 31–34 |
@@ -63,8 +63,8 @@ Negativ-Prompt: wie in [kaempfer.md](../kaempfer.md) („Für alle Bilder gleich
 | 17 | 0:17,6–0:18,8 | S4 | Totale von unten | Eine riesige Welle bricht zwischen ihnen, Gischt gold und lavendel | Low-angle wide shot: a huge wave crashes against the cliff rocks between @Enno and @MadameNebel, the spray glowing gold on one side and lavender on the other. | Brandung donnert |
 | 18 | 0:18,8–0:20,2 | S4 | Vogelperspektive | Ein Felsturm im Meer bricht und kippt ins Wasser (niemand in der Nähe) | Top-down wide shot: a tall sea stack splits in two and slowly topples into the water, a big ring of foam spreading, nobody near it. | Fels kracht, tiefes Platschen |
 | 19 | 0:20,2–0:21,2 | S5 | Nah | Enno hält das Schwert senkrecht, die Laterne lodert | Close shot: @Enno plants his sea boots and holds his sword upright before his face, the brass lantern blazes brighter and brighter. | nebelhorn-artiges Anschwellen |
-| 20 | 0:21,2–0:22,6 | S5 | Totale, 360°-Kreisfahrt | **Leuchtfeuer:** ein goldener Lichtkegel fegt über die Küste, der Nebel verdampft | Wide 360-degree orbit: @Enno turns once on the spot, a broad cone of warm golden light sweeps across the whole coast like a lighthouse beam, the fog evaporates wherever it touches, glittering dust motes in the beam. | tiefes „WUUUM“ ringsum |
-| 21 | 0:22,6–0:23,8 | S5 | Halbnah | Madame steht ohne Nebel da, der Lichtdruck wirft sie um, der Hut fliegt weg | Medium shot: @MadameNebel, suddenly without any fog, is pushed back by the pressure of the light beam, her hat flies off and she falls backwards onto the wet rocks. | Windstoß, dumpfer Fall |
+| 20 | 0:21,2–0:22,6 | S5 | Totale, 360°-Kreisfahrt | **Turmlicht:** ein goldener Lichtkegel fegt über die Küste, der Nebel verdampft | Wide 360-degree orbit: @Enno turns once on the spot, a broad cone of warm golden light sweeps across the whole coast like a lighthouse beam, the fog evaporates wherever it touches, glittering dust motes in the beam. | tiefes „WUUUM“ ringsum |
+| 21 | 0:22,6–0:23,8 | S5 | Halbnah | Madame steht ohne Nebel da, der Lichtdruck schiebt sie zurück, der Hut fliegt weg, sie landet im Sitzen auf einem flachen Felsen | Medium shot: @MadameNebel, suddenly without any fog, is pushed back by the pressure of the light beam, her hat flies off and she stumbles backwards and lands sitting on a flat wet rock, looking surprised. | Windstoß, dumpfes Plumpsen |
 | 22 | 0:23,8–0:25,2 | S5 | Detail | Ihr Hut liegt umgedreht in einem Wasserbecken | Close-up: the wide lavender-grey hat of @MadameNebel lies upside down in a shallow tide pool, ripples spreading, moonlight reflecting in the water. | Tropfen, Stille |
 | 23 | 0:25,2–0:26,2 | S6 | Nah | Ennos Laterne flackert und geht aus | Close shot: the lantern on @Enno's sword flickers and goes dark, his blade turns to plain steel, he frowns. | Flackern, „Klick“ |
 | 24 | 0:26,2–0:27,4 | S6 | Halbnah | Madame steht auf, setzt den Hut auf, hinter ihr rollt Meeresnebel heran | Medium shot: @MadameNebel rises, picks up her hat and puts it back on with a calm smile, behind her a thick wall of sea fog rolls in from the water. | Nebel rauscht heran |

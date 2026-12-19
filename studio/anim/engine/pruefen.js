@@ -431,6 +431,7 @@ export function pruefeDrehbuch(db, { zeilen = null, zeiten, nachlauf = STANDARD_
       if (bis == null && von != null) bis = von + (e.standard_dauer ?? 1.5);
       if (von != null && (von < s.von - 0.001 || von >= s.bis)) F(`${EP}.von`, `Effekt beginnt bei ${zeitText(von)} – außerhalb seiner Szene (${zeitText(s.von)}–${zeitText(s.bis)}).`);
       if (von != null && bis != null && bis <= von) F(EP, 'Effekt endet nicht nach seinem Beginn.');
+      else if (von != null && bis != null && (ef.bis != null || ef.dauer != null) && bis > s.bis + 0.05) W(EP, `Effekt läuft bis ${zeitText(bis)}, die Szene endet aber bei ${zeitText(s.bis)} – er wird abgeschnitten.`);
       if (ef.an != null) bezug(ef.an, `${EP}.an`, { kamera: false });
       if (e.braucht_ort && ef.an == null && ef.pos == null && !e.ohne_ort_ok) F(EP, `Effekt „${e.name}“ braucht „an“ (Figur/Requisit/Spot) oder „pos“.`);
       const { typ: _t, id: _i, von: _v, bis: _b, dauer: _d, an, pos, notiz: _n, ...rest } = ef;

@@ -59,7 +59,9 @@ mindmap
   - Hook-Formeln → `studio/FORMAT.md` §4, [varianten.md](varianten.md) H
   - Enden (Wendung, Loop, ehrlicher Teil 2) → `studio/FORMAT.md` §8, [varianten.md](varianten.md) E
 - **Serie Eckhausen** – Stadt, Figuren, Running Gags → `studio/FORMAT.md` §9, [varianten.md](varianten.md) F
-- **Anime-Kämpfe** (geplant, mit Higgsfield; nur eigene Kämpfer) → [anime-kaempfe.md](anime-kaempfe.md)
+- **Anime-Kämpfe** (geplant, mit Higgsfield; nur eigene Kämpfer) → [anime-kaempfe.md](anime-kaempfe.md),
+  Kämpfer + Duelle `studio/anime/`, Werkzeug [higgsfield.md](higgsfield.md)
+- **Trends** (was gerade viral geht, als eigene Ideen) → [trends.md](trends.md)
 
 ## 3. Produktion (ein Video, Schritt für Schritt)
 1. **Geschichte schreiben** → `studio/DAILY.md`, `studio/FORMAT.md`; Varianten G, H, A, E, F

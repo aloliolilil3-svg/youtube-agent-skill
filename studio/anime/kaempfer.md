@@ -11,10 +11,10 @@ Die Prompts sind auf Englisch – damit arbeiten Video-Werkzeuge am besten. Alle
 
 | Nr. | Kämpfer | Element | vorher (Entwurf) | Kraft | Signatur-Attacke | Farben | Größe |
 |---|---|---|---|---|---|---|---|
-| 1 | **Jaro Funkenfaust** | `@Jaro` | Kiro Funkenfaust | Dynamo-Funken | Dreisprung-Funke | Senfgelb · Schiefergrau · Magenta | 1,65 m |
+| 1 | **Jaro Funkenfaust** | `@Jaro` | Kiro Funkenfaust | Dynamo-Funken | Dreisprung-Funke | Kornblumenblau · Schiefergrau · Magenta | 1,65 m |
 | 2 | **Grollo der Berg** | `@Grollo` | Bolder der Berg | Basaltsäulen | Säulenbeben | Basaltgrau · Moosgrün · Leuchtmoos | 4,5 m |
 | 3 | **Madame Nebel** | `@MadameNebel` | Madame Nebel | Nebel-Türen | Nebelwalzer | Lavendelgrau · Pflaume · Perlsilber | 1,80 m |
-| 4 | **Enno Leuchtfeuer** | `@Enno` | Lio Mondschwert | Laternenlicht | Leuchtfeuer | Marineblau · Creme · Laternengold | 1,90 m |
+| 4 | **Enno Leuchtfeuer** | `@Enno` | Lio Mondschwert | Laternenlicht | Turmlicht | Marineblau · Creme · Laternengold | 1,90 m |
 | 5 | **Svea Sternpfeil** | `@Svea` | Mira Sternwind | Windflügel, Kometenpfeile | Kometenfächer | Aprikose · Indigo · Sternweiß | 1,68 m |
 | 6 | **Professor Zahnrad** | `@Zahnrad` | Professor Zahnrad | Aufzieh-Anzug, Dampf | Aufzieh-Doppelfaust | Kupfer · Messing · Türkis | 2,50 m |
 | 7 | **Rasko Glutpfote** | `@Rasko` | Rasko Glutpfote | Glut-Pfoten | Schmiedesturm | Rauchschwarz · Glutorange · Aschsilber | 2,00 m |
@@ -32,14 +32,19 @@ Namen per Websuche am 19.12.2026 geprüft (Stichprobe, keine Marken- oder Rechts
   es auch als Anime gibt; Auftragskiller in der Spielreihe „Sift Heads“). Blaue Blitz-Fäuste → **magenta** Funken,
   weil ein Junge mit blauen Blitzen sofort an zwei sehr bekannte Anime-Figuren erinnert. „Donner-Kette“ →
   **Dreisprung-Funke** (ein Ketten-Angriff erinnert an einen bekannten Jäger-Anime; „Funkensprung“ ist der deutsche
-  Name einer Pokémon-Attacke).
+  Name einer Pokémon-Attacke). Zweite Prüfung: Senfgelber Schal → **kornblumenblau** (ein langer gelber Schal ist
+  das Erkennungszeichen von „Cyborg 009“ und sah aus wie der goldene Schal der Kriegerin aus Beispielvideo 1). Nur
+  der Schal ist blau – die Funken bleiben **magenta**, im Prompt immer dazuschreiben. Haare ohne grünlichen Schimmer
+  (schwarz-grüne Haare + Blitze = Jäger-Anime).
 - **Bolder → Grollo** (von „grollen“): „Bolder“ klingt fast wie das Pokémon „Boldore“ und wie der Ringer „The
   Boulder“ aus „Avatar“. Grollo hat jetzt die Form eines wandelnden Berges – nicht die eines langarmigen Golems mit
   Ranken (Minecraft). „Erdbeben-Stampf“ → **Säulenbeben** („Erdbeben“ heißt eine Pokémon-Attacke).
 - **Madame Nebel:** Name frei. „Tausend Schatten“ → **Nebelwalzer** (viele Schattenkopien = bekannte Ninja-Technik).
 - **Lio Mondschwert → Enno Leuchtfeuer:** Hiebe in Form einer Mondsichel sind das Erkennungszeichen von zwei sehr
   bekannten Anime-Schwertkämpfern; „Lio“ ist eine Hauptfigur im Anime-Film „Promare“. Neu: ein ruhiger
-  **Leuchtturmwärter** mit Laternen-Schwert – das perfekte Gegenstück zu Madame Nebel. „Sichel-Sturm“ → **Leuchtfeuer**.
+  **Leuchtturmwärter** mit Laternen-Schwert – das perfekte Gegenstück zu Madame Nebel. „Sichel-Sturm“ → **Turmlicht**
+  (zuerst „Leuchtfeuer“ – so heißt aber schon eine Fähigkeit im Spiel „Pokémon Shuffle“; außerdem ist es sein
+  Nachname).
 - **Mira Sternwind → Svea Sternpfeil:** „Mira“ ist eine Hauptfigur in „KPop Demon Hunters“ (Netflix), „Sternwind“
   ist auf Deutsch „Starwind“ – der Held von „Outlaw Star“. „Sternenregen“ → **Kometenfächer** (zu nah an der
   Pokémon-Attacke „Sternschauer“).
@@ -47,12 +52,20 @@ Namen per Websuche am 19.12.2026 geprüft (Stichprobe, keine Marken- oder Rechts
   Markenzeichen eines berühmten Roboter-Anime). „Turbo-Doppelfaust“ → **Aufzieh-Doppelfaust**.
 - **Rasko Glutpfote:** Name frei. Rote Rüstung → rauchschwarzes Fell und Schmiedeschürze (rotes Gewand + Hundekrieger
   = bekannter Fantasy-Anime). „Glut-Wirbel“ → **Schmiedesturm** („Glut“ und „Feuerwirbel“ sind Pokémon-Attacken).
+  Zweite Prüfung: Rasko dreht sich **nicht** mehr zu einem Feuer-Wirbelsturm – so sieht „Spinjitzu“ aus LEGO Ninjago
+  aus (Kai, „Tornado of Fire“). Jetzt: drei Hammerschläge mit den Pfoten, dann eine breite Funkenwelle wie aus einem
+  Blasebalg.
 - **Tante Tornado:** Name frei. Ihr Wirbelsturm besteht aus Blättern, Wasser und Gemüse – bewusst **kein Mehl**
-  (Mehlstaub und Feuer sind in echt gefährlich; nichts zum Nachmachen).
+  (Mehlstaub und Feuer sind in echt gefährlich; nichts zum Nachmachen). Zweite Prüfung: Der Wirbel entsteht **vor**
+  ihr, nicht um sie herum (eine Figur mitten in einem grünen Wirbelsturm = „Spinjitzu“).
+
+**Zweite Prüfung (19.12.2026, abends):** Alle 8 Kämpfer und Attacken noch einmal per Websuche mit bekannten Figuren
+verglichen. Geändert wurden nur die Punkte oben (Jaros Schal und Haare, Ennos Attacken-Name, Raskos Attacke, Tantes
+Wirbel). Neue Einträge stehen in den Zeilen „Bewusst vermieden“ und „Name geprüft“.
 
 ## Für alle Bilder gleich
 
-**Negativ-Prompt** (wenn das Werkzeug ein Feld dafür hat):
+**Negativ-Prompt** = Liste, was **nicht** im Bild sein soll (nur wenn das Werkzeug ein Feld dafür hat):
 
 ```
 text, letters, logo, watermark, blood, wounds, scars, gore, weapons pointed at faces, extra fingers, extra limbs, deformed hands, photorealistic, 3D render, famous characters, cosplay
@@ -76,9 +89,9 @@ mehr er sich bewegt, desto stärker funkt es.
 |---|---|
 | Alter / Typ | 15 Jahre · schnell, frech, unterschätzt · der Kleine, der nie aufgibt |
 | Silhouette | schlank und drahtig, leicht vorgebeugt; ein **sehr langer Schal** weht wie eine Fahne hinter ihm; eine einzelne hochstehende Haarsträhne („Antenne“); dicke Kupferspulen machen die Unterarme breit; klobige Turnschuhe |
-| Farben | Senfgelb `#E3A21A` (Schal) · Schiefergrau `#3D4450` (Weste, Hose) · Magenta `#FF2D95` (Funken, Schnürsenkel) |
-| Erkennungszeichen | 1. sehr langer senfgelber Schal **ohne Streifen** · 2. Kupferspulen an beiden Unterarmen · 3. hochstehende Haarsträhne |
-| Gesicht und Haare | schmales Gesicht, mittlere gebräunte Haut, warme braune Augen, dicke dunkle Augenbrauen, freches Grinsen; kurze, strubbelige schwarze Haare mit dunkel-petrolfarbenem Schimmer, oben steht **eine** Strähne senkrecht hoch (knistert, wenn er geladen ist) |
+| Farben | Kornblumenblau `#4F7BE8` (Schal) · Schiefergrau `#3D4450` (Weste, Hose) · Magenta `#FF2D95` (Funken, Schnürsenkel) |
+| Erkennungszeichen | 1. sehr langer kornblumenblauer Schal **ohne Streifen** · 2. Kupferspulen an beiden Unterarmen · 3. hochstehende Haarsträhne |
+| Gesicht und Haare | schmales Gesicht, mittlere gebräunte Haut, warme braune Augen, dicke dunkle Augenbrauen, freches Grinsen; kurze, strubbelige schwarze Haare (ohne farbigen Schimmer), oben steht **eine** Strähne senkrecht hoch (knistert, wenn er geladen ist) |
 | Kleidung | ärmellose schiefergraue Kapuzenweste über weißem Langarmshirt (Ärmel bis zum Ellbogen hochgekrempelt), schiefergraue Cargohose über die Waden hochgekrempelt, klobige weiße High-Top-Turnschuhe mit magenta Schnürsenkeln und dicker Gummisohle, schwarze fingerlose Handschuhe |
 | Ausrüstung, Material | dicke Spulen aus glänzendem Kupferdraht um beide Unterarme (Handgelenk bis Ellbogen), sie glühen magenta, wenn er geladen ist; grob gestrickter Schal mit Fransen |
 | Charakter | frech, optimistisch, ungeduldig, macht im Kampf Witze, gibt nie auf, hat Respekt vor starken Gegnern |
@@ -87,25 +100,25 @@ mehr er sich bewegt, desto stärker funkt es.
 | Schwäche | Steht er still oder wird festgehalten, ist die Ladung nach wenigen Sekunden leer. Er ist leicht – große Gegner schleudern ihn weit weg |
 | Spruch | „Der Funke springt über!“ |
 | Leitgeräusch | Funken-Knistern, Turnschuh-Quietschen, „ZAPP“ |
-| Bewusst vermieden | weiße Haare + blaue Blitze (Hunter x Hunter) · blauer Blitz in der Hand, oranger Anzug, blonde Stachelhaare (Naruto) · gelbes Dreiecksmuster + gelbe Blitze (Demon Slayer) · grüne Blitze (My Hero Academia) · roter Schal (Attack on Titan) · gestreifter Schal (Harry Potter) · Schutzbrille auf der Stirn (Digimon) · Blitz-Logo auf der Brust · Ketten-Angriff |
-| Name geprüft | „Kiro“ belegt (siehe oben). „Jaro“: nur eine Nebenfigur in einem Spiel von 1993 (Shining Force II) – unkritisch. „Funkenfaust“: kein Treffer |
+| Bewusst vermieden | weiße Haare + blaue Blitze (Hunter x Hunter) · schwarze Haare mit grünem Schimmer + braune Augen + Blitze (Hunter x Hunter) · blauer Blitz in der Hand, oranger Anzug, blonde Stachelhaare (Naruto) · gelbes Dreiecksmuster + gelbe Blitze (Demon Slayer) · grüne Blitze (My Hero Academia) · langer gelber Schal (Cyborg 009) und der goldene Schal der Kriegerin aus Beispielvideo 1 · roter Schal (Attack on Titan) · gestreifter Schal (Harry Potter, Doctor Who) · rot-schwarze Kleidung + Spinnen-Zeichen + Elektro-Schläge (Miles Morales, Spider-Man) – Jaro bleibt grau, blau und magenta, ohne Maske · gelbe Elektro-Kugel, die über den Boden hüpft (Pikachu in Super Smash Bros.) – Jaros Angriff ist ein magenta Lichtbogen mit 3 wachsenden Sprüngen und Ringen · Schutzbrille auf der Stirn (Digimon) · Blitz-Logo auf der Brust · Ketten-Angriff |
+| Name geprüft | „Kiro“ belegt (siehe oben). „Jaro“: Nebenfigur in „Shining Force II“ (1993) und Jedi-Meister Jaro Tapal in „Star Wars Jedi: Fallen Order“ (2019, kleine Rolle, sieht ganz anders aus: ein großes Fell-Wesen). „Jaro“ ist auch ein echter Vorname → Risiko gering, der Besitzer entscheidet. „Funkenfaust“: kein Treffer |
 
 **Prompt-Kurzform** (für Szenen ohne gespeichertes Element):
 
 ```
-JARO: slim 15-year-old street-fighter boy, medium-tan skin, messy black hair with a dark-teal sheen and one tall upright cowlick, very long plain mustard-yellow knitted scarf, sleeveless slate-grey hooded vest over a white shirt with rolled sleeves, thick copper wire coils around both forearms, fingerless black gloves, chunky white high-tops with magenta laces; crackling magenta sparks.
+JARO: slim 15-year-old street-fighter boy, medium-tan skin, messy black hair with one tall upright cowlick, very long plain cornflower-blue knitted scarf, sleeveless slate-grey hooded vest over a white shirt with rolled sleeves, thick copper wire coils around both forearms, fingerless black gloves, chunky white high-tops with magenta laces; crackling magenta sparks.
 ```
 
 **Referenzbild-Prompt:**
 
 ```
-Character reference sheet of an original anime character, full body, three views side by side: front view, side view, back view, same scale in all views, neutral standing pose, plain light-grey background, clean 2D anime style, cel shading, bold clean outlines, flat even lighting, no text, no labels. JARO, a slim, wiry 15-year-old street-fighter boy, medium-tan skin, warm brown eyes, thick dark eyebrows, cheeky confident grin, short messy black hair with a dark-teal sheen and one single tall upright cowlick on top. A very long plain mustard-yellow knitted scarf (#E3A21A) wrapped once around his neck, both ends hanging down to his knees, frayed ends, no stripes. Sleeveless slate-grey hooded vest (#3D4450) over a white long-sleeve shirt with sleeves rolled up to the elbows, slate-grey cargo trousers rolled up above the calves, chunky white high-top sneakers with magenta laces (#FF2D95) and thick rubber soles, fingerless black gloves. Thick coils of shiny copper wire wrapped around both forearms from wrist to elbow like bracers, a few small magenta sparks crackling on them. Consistent design and proportions in all three views.
+Character reference sheet of an original anime character, full body, three views side by side: front view, side view, back view, same scale in all views, neutral standing pose, plain light-grey background, clean 2D anime style, cel shading, bold clean outlines, flat even lighting, no text, no labels. JARO, a slim, wiry 15-year-old street-fighter boy, medium-tan skin, warm brown eyes, thick dark eyebrows, cheeky confident grin, short messy plain black hair and one single tall upright cowlick on top. A very long plain cornflower-blue knitted scarf (#4F7BE8) wrapped once around his neck, both ends hanging down to his knees, frayed ends, no stripes. Sleeveless slate-grey hooded vest (#3D4450) over a white long-sleeve shirt with sleeves rolled up to the elbows, slate-grey cargo trousers rolled up above the calves, chunky white high-top sneakers with magenta laces (#FF2D95) and thick rubber soles, fingerless black gloves. Thick coils of shiny copper wire wrapped around both forearms from wrist to elbow like bracers, a few small magenta sparks crackling on them. Consistent design and proportions in all three views.
 ```
 
 **Zusatzbild – Signatur-Pose:**
 
 ```
-The same character JARO in a low dynamic fighting stance, one fist forward crackling with magenta sparks, his long mustard scarf flying behind him in a big curve, copper coil bracers glowing magenta, plain light-grey background, clean 2D anime style, no text.
+The same character JARO in a low dynamic fighting stance, one fist forward crackling with magenta sparks, his long cornflower-blue scarf flying behind him in a big curve, copper coil bracers glowing magenta, plain light-grey background, clean 2D anime style, no text.
 ```
 
 ---
@@ -173,7 +186,7 @@ wenn sie „Touché“ sagt.
 | Schwäche | Starkes Licht und starker Wind vertreiben ihren Nebel – ohne Nebel ist sie „nur“ eine sehr gute Fechterin. Ihr Gruß vor dem Angriff verrät den Zeitpunkt |
 | Spruch | „Darf ich bitten?“ |
 | Leitgeräusch | weiches Nebel-Säuseln, hohes „ZING“ der Klinge, zartes „Pling“ |
-| Bewusst vermieden | Federhut + Degen (Der gestiefelte Kater) · roter Hut + roter Trenchcoat (Carmen Sandiego) · Dreispitz (Bloodborne) · Bänder, die fesseln, + Barett (Madoka Magica) · Nadel mit Faden (Hollow Knight) · Nebel + Katana (Demon Slayer, Naruto) · Schattenkopien („Tausend Schatten“) |
+| Bewusst vermieden | Federhut + Degen (Der gestiefelte Kater) · roter Hut + roter Trenchcoat (Carmen Sandiego) · Dreispitz (Bloodborne) · Zweispitz + kurzer blauer Umhang + Degen und Pistole (Clorinde, Genshin Impact) – Madames Hut ist breit und flach, ohne Spitzen · Bänder, die fesseln, + Barett (Madoka Magica) · Nadel mit Faden (Hollow Knight) · Nebel + Katana (Demon Slayer, Naruto) · Schattenkopien („Tausend Schatten“) |
 | Name geprüft | „Madame Nebel“: kein Treffer als Figur |
 
 **Prompt-Kurzform:**
@@ -212,12 +225,12 @@ jeden, der sich im Dunkeln versteckt.
 | Ausrüstung, Material | **Laternen-Schwert:** lange, gerade, einschneidige Klinge aus hellem Stahl; die Parierstange ist ein kleiner runder Messing-Laternenkäfig mit dickem Glas, das warm golden leuchtet; im Kampf fließt das Licht an der Klinge entlang. Glänzendes Ölzeug, grobe Wolle, Messing, dickes Glas |
 | Charakter | sagt wenig, hört gut zu, steht nach jedem Sturz wieder auf, hilft Verirrten, trockener Humor, nie hektisch |
 | Kräfte | Laternenlicht · goldene Lichtfächer (breit, nie sichelförmig) · Lichtkegel wie ein Suchscheinwerfer · vertreibt Nebel und Dunkelheit |
-| Signatur-Attacke | **Leuchtfeuer:** Enno stellt die Füße fest und hält das Schwert senkrecht vor das Gesicht, die Laterne lodert auf. Er dreht sich **einmal langsam um sich selbst**: Ein breiter Kegel aus warmem goldenem Licht fegt wie ein Leuchtturm-Strahl über die ganze Umgebung (sichtbarer Lichtstrahl mit schwebenden Staubteilchen); wo das Licht hinkommt, verdampft Nebel in Fäden. Zum Schluss bündelt er das Licht zu einem geraden, schmalen Suchscheinwerfer-Strahl nach vorn. Formen: Kegel, Kreisbewegung, gerade Strahlen – **keine Sicheln, kein Riesenstrahl von oben**. Teilchen: Staub im Licht, warmes Glänzen |
-| Schwäche | Nach dem Leuchtfeuer flackert die Laterne und bleibt etwa 3 Sekunden dunkel; das Licht braucht Anlauf |
+| Signatur-Attacke | **Turmlicht:** Enno stellt die Füße fest und hält das Schwert senkrecht vor das Gesicht, die Laterne lodert auf. Er dreht sich **einmal langsam um sich selbst**: Ein breiter Kegel aus warmem goldenem Licht fegt wie ein Leuchtturm-Strahl über die ganze Umgebung (sichtbarer Lichtstrahl mit schwebenden Staubteilchen); wo das Licht hinkommt, verdampft Nebel in Fäden. Zum Schluss bündelt er das Licht zu einem geraden, schmalen Suchscheinwerfer-Strahl nach vorn. Formen: Kegel, Kreisbewegung, gerade Strahlen – **keine Sicheln, kein Riesenstrahl von oben**. Teilchen: Staub im Licht, warmes Glänzen |
+| Schwäche | Nach dem Turmlicht flackert die Laterne und bleibt ein paar Sekunden dunkel; das Licht braucht Anlauf |
 | Spruch | „Licht an.“ |
 | Leitgeräusch | tiefes, nebelhorn-artiges „WUUUM“, Glas klirrt leise, Flamme „fump“ |
-| Bewusst vermieden | Mondsichel-Hiebe (Bleach, Demon Slayer) · weißer Kapitänsmantel über schwarzem Kimono (Bleach) · Katana · roter Mantel + Riesenschwert (Devil May Cry) · goldener Riesenstrahl von oben (Fate) · leuchtende Energieklinge mit Metallgriff (Star Wars) · Kapitän mit weißem Bart (Käpt'n Iglo) |
-| Name geprüft | „Lio“ = Hauptfigur in „Promare“ → Enno. „Enno Leuchtfeuer“: kein Treffer |
+| Bewusst vermieden | Mondsichel-Hiebe (Bleach, Demon Slayer) · weißer Kapitänsmantel über schwarzem Kimono (Bleach) · Katana · roter Mantel + Riesenschwert (Devil May Cry) · goldener Riesenstrahl von oben (Fate) · leuchtende Energieklinge mit Metallgriff (Star Wars) · Kapitän mit weißem Bart (Käpt'n Iglo) · „Lichtwächter“ mit **blauer** Laterne, schwarzer Uniform und Stangenwaffe (Flins, Genshin Impact) – Ennos Licht ist immer warm-gold, er trägt Ölmantel und Pullover und kämpft mit einem Schwert |
+| Name geprüft | „Lio“ = Hauptfigur in „Promare“ → Enno. „Enno Leuchtfeuer“: kein Treffer als Figur. Attacke „Leuchtfeuer“ → „Turmlicht“ (so heißt eine Fähigkeit in „Pokémon Shuffle“); „Turmlicht“: kein Treffer |
 
 **Prompt-Kurzform:**
 
@@ -259,7 +272,7 @@ werden zu Sternschnuppen.
 | Schwäche | Ohne Wind (in Räumen, bei Windstille) kann sie nicht fliegen; nach dem Kometenfächer brauchen die Flügel einen Atemzug, bis sie sich neu bilden |
 | Spruch | „Hoch hinaus!“ |
 | Leitgeräusch | großes „WUSCH“, Pfeil-Zischen, Kristall-Klingen |
-| Bewusst vermieden | weiße Federflügel + Lorbeerkranz (Kid Icarus) · goldene Rüstungsflügel + goldener Bogen (Saint Seiya) · rosa Bogen mit Lichtpfeilen (Madoka Magica) · Bogen aus reiner Energie (Bleach) · türkis-grüne Barden-Bogenschützin mit Barett (Genshin Impact) · Segelflieger + Wind (Nausicaä) · zwei Haarknoten (Sailor Moon, Street Fighter) · rote Locken (Merida) · Seitenzopf + schwarze Jacke (Die Tribute von Panem) |
+| Bewusst vermieden | weiße Federflügel + Lorbeerkranz (Kid Icarus) · goldene Rüstungsflügel + goldener Bogen (Saint Seiya) · rosa Bogen mit Lichtpfeilen (Madoka Magica) · Bogen aus reiner Energie (Bleach) · türkis-grüne Barden-Bogenschützin mit Barett (Genshin Impact) · Segelflieger + Wind (Nausicaä) · zwei Haarknoten (Sailor Moon, Street Fighter) · rote Locken (Merida) · Seitenzopf + schwarze Jacke (Die Tribute von Panem) · hellblaue Haare + Bogen, der Sonnenstrahlen schießt + Fliegen (Sinon als „Solus“, Sword Art Online) – Svea hat indigoblaue Haare, eine Aprikosen-Jacke und echte Holzpfeile |
 | Name geprüft | „Mira“ und „Sternwind“ belegt (siehe oben) → Svea Sternpfeil; „Svea“ und „Sternpfeil“: kein Treffer als Figur |
 
 **Prompt-Kurzform:**
@@ -302,7 +315,7 @@ Schlüssel dreht, desto stärker wird er.
 | Schwäche | Nach etwa 10 Sekunden voller Kraft ist der Schlüssel abgelaufen – dann wird er langsam und muss neu aufziehen; bei zu viel Dampf überhitzt der Anzug |
 | Spruch | „Noch drei Umdrehungen!“ |
 | Leitgeräusch | drei laute Klacks, Dampfpfeife, Zahnrad-Rattern, Ticken |
-| Bewusst vermieden | fliegende Raketenfäuste (Mazinger Z) · rot-goldene Rüstung mit Leuchtkreis in der Brust (Iron Man) · Taucherhelm mit Bullaugen + Bohrer (BioShock) · wilde weiße Haare + Schutzbrille (Zurück in die Zukunft) · riesiger Schnurrbart (Sonic) · Glaskuppel-Helm · klar anders als Oma Bolzen aus Eckhausen |
+| Bewusst vermieden | fliegende Raketenfäuste (Mazinger Z) · rot-goldene Rüstung mit Leuchtkreis in der Brust (Iron Man) · Taucherhelm mit Bullaugen + Bohrer (BioShock) · wilde weiße Haare + Schutzbrille (Zurück in die Zukunft) · riesiger Schnurrbart (Sonic) · Glaskuppel-Helm · runder Kupfer-Uhrwerkmann mit Aufziehschlüssel und **ohne** Menschenkopf (Tik-Tok aus den „Oz“-Büchern und dem Film „Oz – Eine fantastische Welt“) – beim Professor sieht man immer sein echtes Gesicht mit Brille, dazu Schornstein und Dampf · klar anders als Oma Bolzen aus Eckhausen |
 | Name geprüft | „Professor Zahnrad“: kein Treffer als Figur |
 
 **Prompt-Kurzform:**
@@ -340,12 +353,12 @@ The same character PROFESSOR ZAHNRAD bringing both brass fists together in front
 | Pfoten, Material | dunkle Krallen, deren Spitzen und Ballen glutorange glühen wie heiße Kohlen, ein paar kleine Funken; dichtes Fell, dickes Leder, geschmiedetes Eisen |
 | Charakter | hitzköpfig, ehrlich, lacht laut, verliert nicht gern, hält sein Wort, liebt gutes Essen |
 | Kräfte | Glut-Pfoten · Krallen ziehen Glutbögen durch die Luft · Glut-Ring beim Aufschlag · macht Metall heiß |
-| Signatur-Attacke | **Schmiedesturm:** Rasko geht tief in die Hocke und schlägt beide Pfoten auf den Boden (Glut-Ring). Dann dreht er sich blitzschnell wie ein Kreisel zu einer **hohen Säule aus glutorangen Funken**, in der leuchtende Krallen-Bänder kreisen; die Säule zieht im Zickzack vorwärts, unten graue Rauchfäden. Zum Schluss springt er oben heraus und landet mit beiden Pfoten in einem strahlenförmigen Funkenkranz. Das Feuer **berührt nie** einen Gegner – der heiße Wind schiebt. Formen: Säule, Spirale, Strahlenkranz. Teilchen: Funken, Glutflocken, Rauchfäden |
+| Signatur-Attacke | **Schmiedesturm:** Rasko geht tief in die Hocke und schlägt die glühenden Pfoten **dreimal** abwechselnd auf den Boden wie Hämmer auf einen Amboss (BAMM – BAMM – BAMM); bei jedem Schlag springt ein Ring aus Funken hoch, jeder größer als der davor. Dann stößt er beide Pfoten nach vorn wie einen riesigen Blasebalg: Eine **breite, flache Welle** aus glutorangen Funken und flimmernder heißer Luft rollt über den Boden auf den Gegner zu, unten graue Rauchfäden. Rasko selbst bleibt dabei stehen – **er dreht sich nicht** zu einem Wirbel. Das Feuer **berührt nie** einen Gegner – der heiße Wind schiebt. Formen: Ringe, breite flache Welle, Strahlenkranz. Teilchen: Funken, Glutflocken, Rauchfäden, Hitzeflimmern |
 | Schwäche | Wasser löscht seine Glut für ein paar Sekunden; er stürmt hitzköpfig ohne Plan los |
 | Spruch | „Volle Glut!“ |
-| Leitgeräusch | Glut-Fauchen, Feuerwirbel-Rauschen, freundliches Knurren |
-| Bewusst vermieden | rotes Gewand + weiße Haare + Hundeohren (Inuyasha) · grauer Wolf in Schuluniform (Beastars) · Wolf mit Augenklappe (Star Fox) · drei Metallkrallen und X-Hieb (Wolverine) · oranger Feuerhund mit schwarzen Streifen (Pokémon) · blaues Feuer (Blue Exorcist, Avatar) · rote Rüstung aus dem Entwurf |
-| Name geprüft | „Rasko“, „Glutpfote“: kein Treffer. Attacke „Glut-Wirbel“ → „Schmiedesturm“ (siehe oben) |
+| Leitgeräusch | Glut-Fauchen, Hammerschläge „BAMM“, Blasebalg-Fauchen, freundliches Knurren |
+| Bewusst vermieden | rotes Gewand + weiße Haare + Hundeohren (Inuyasha) · grauer Wolf in Schuluniform (Beastars) · Wolf mit Augenklappe (Star Fox) · drei Metallkrallen und X-Hieb (Wolverine) · oranger Feuerhund mit schwarzen Streifen (Pokémon) · schwarzer Feuerhund mit Hörnern und Knochen-Halsband (Pokémon) · schwarzer Werwolf in Jeans mit Lederriemen (Digimon) · blaues Feuer (Blue Exorcist, Avatar) · sich zu einem Feuer-Wirbelsturm drehen (Spinjitzu aus LEGO Ninjago; der Wirbel-Teufel Taz aus den Looney Tunes) · rote Rüstung aus dem Entwurf |
+| Name geprüft | „Rasko“, „Glutpfote“: kein Treffer. Attacke „Glut-Wirbel“ → „Schmiedesturm“ (siehe oben), seit der zweiten Prüfung ohne Drehen |
 
 **Prompt-Kurzform:**
 
@@ -383,11 +396,11 @@ sehen, und dann dreht sich alles.
 | Ausrüstung, Material | großes Nudelholz aus hellem Buchenholz mit zwei Griffen; Baumwolle, Wolle, Gummi, glattes Holz |
 | Charakter | resolut, herzlich, schimpft gern („Na warte!“), backt für alle, verteilt nach jedem Kampf Kekse, hat gern das letzte Wort |
 | Kräfte | Wirbelwind: Dreht sie das Nudelholz wie einen Propeller, entsteht ein Wirbelsturm · kleine Windstöße · erstaunlich flink |
-| Signatur-Attacke | **Nudelholz-Orkan:** Tante hält das Nudelholz an einem Griff über den Kopf und dreht es wie einen Hubschrauber-Rotor, bis es zu einer Scheibe verschwimmt. Um sie entsteht ein **riesiger grün-weißer Wirbelsturm**, der Blätter, Wasser, Möhren, Radieschen und eine Gießkanne mitreißt (lustig, nie gefährlich). Sie zeigt auf den Gegner, der Wirbel hebt ihn hoch, dreht ihn wie Wäsche in der Trommel und setzt ihn sanft ab. Formen: Spirale, Trichter, Kreis. Teilchen: Blätter, Wassertropfen, weiße Windstreifen, Gemüse. Bewusst **kein Mehl** im Wirbel |
+| Signatur-Attacke | **Nudelholz-Orkan:** Tante hält das Nudelholz an einem Griff über den Kopf und dreht es wie einen Hubschrauber-Rotor, bis es zu einer Scheibe verschwimmt. **Vor ihr** entsteht ein **riesiger Wirbelsturm aus weißen Windstreifen und grünen Blättern** (sie selbst steht daneben, nicht darin), der Blätter, Wasser, Möhren, Radieschen und eine Gießkanne mitreißt (lustig, nie gefährlich). Sie zeigt auf den Gegner, der Wirbel hebt ihn hoch, dreht ihn wie Wäsche in der Trommel und setzt ihn sanft ab. Formen: Spirale, Trichter, Kreis. Teilchen: Blätter, Wassertropfen, weiße Windstreifen, Gemüse. Bewusst **kein Mehl** im Wirbel |
 | Schwäche | Nach dem Orkan ist ihr ein paar Sekunden schwindelig; einer höflichen Bitte kann sie nichts abschlagen |
 | Spruch | „Jetzt wird ausgerollt!“ |
 | Leitgeräusch | „wup-wup-wup“ des Nudelholzes, Sturmheulen, Klappern der Lockenwickler |
-| Bewusst vermieden | grauer Dutt + kleine runde Brille + Regenschirm (Oma aus Looney Tunes) · Lockenwickler + Blümchen-Bademantel + Zigarette + Schrei-Attacke (Vermieterin aus Kung Fu Hustle) · rosa Haare + Kampfanzug (YuYu Hakusho) · rote Punkte-Bandana (Rosie the Riveter) · klar anders als Oma Bolzen und Frau Mehlig aus Eckhausen |
+| Bewusst vermieden | grauer Dutt + kleine runde Brille + Regenschirm (Oma aus Looney Tunes) · Lockenwickler + Blümchen-Bademantel + Zigarette + Schrei-Attacke (Vermieterin aus Kung Fu Hustle) · rosa Haare + Kampfanzug (YuYu Hakusho) · rote Punkte-Bandana (Rosie the Riveter) · Kochtopf als Helm (Ma Hunkel, die erste „Red Tornado“ bei DC) – Tante trägt nie einen Topf · Figur steht mitten in einem farbigen Wirbelsturm (Spinjitzu aus LEGO Ninjago) – ihr Wirbel entsteht vor ihr · klar anders als Oma Bolzen und Frau Mehlig aus Eckhausen |
 | Name geprüft | „Tante Tornado“: kein Treffer als Figur |
 
 **Prompt-Kurzform:**
@@ -405,7 +418,7 @@ Character reference sheet of an original anime character, full body, three views
 **Zusatzbild – Signatur-Pose:**
 
 ```
-The same character TANTE TORNADO spinning her rolling pin above her head like a helicopter rotor, a green-and-white whirlwind full of leaves forming around her, curlers rattling, determined grin, plain light-grey background, clean 2D anime style, no text.
+The same character TANTE TORNADO spinning her rolling pin above her head like a helicopter rotor, a whirlwind of white wind streaks full of green leaves forming in front of her (she stands beside it, not inside it), curlers rattling, determined grin, plain light-grey background, clean 2D anime style, no text.
 ```
 
 ---
@@ -415,9 +428,10 @@ The same character TANTE TORNADO spinning her rolling pin above her head like a 
 1. **Name** suchen: Figur, Spiel, Marke, Pokémon-Name oder -Attacke (deutsch und englisch)?
 2. **Drei-Merkmale-Regel:** Frisur + Farben + Kleidung oder Waffe dürfen **zusammen** an keine bekannte Figur erinnern.
 3. **Attacke** prüfen: Form, Farbe und Name (z. B. Mondsichel-Hieb, blaue Energiekugel in der Hand, Strahl aus
-   zusammengelegten Händen, fliegende Fäuste = verboten).
+   zusammengelegten Händen, fliegende Fäuste, sich zu einem farbigen Wirbelsturm drehen = verboten).
 4. Eine **Bildersuche** mit der englischen Kurzbeschreibung: Sieht ein Treffer ähnlich aus → umbauen.
-5. Der Filter von Higgsfield („Protected content“) ist kein Freibrief – unsere eigene Prüfung zählt.
+5. Nichts von den **Beispielvideos** übernehmen (deren Figuren gehören anderen Leuten) – nur das Format.
+6. Der Filter von Higgsfield („Protected content“) ist kein Freibrief – unsere eigene Prüfung zählt.
 
 ## Quellen der Namensprüfung (Websuche, 19.12.2026)
 
@@ -432,3 +446,16 @@ The same character TANTE TORNADO spinning her rolling pin above her head like a 
   https://pokewiki.de/Glut · https://www.bisafans.de/attackendex/feuerwirbel.php
 - Ohne Treffer als Figur: Madame Nebel, Professor Zahnrad, Tante Tornado, Rasko, Grollo, Funkenfaust, Glutpfote,
   Sternpfeil, Svea, Enno Leuchtfeuer.
+
+**Zweite Prüfung (Websuche, 19.12.2026, abends):**
+- Jaro Tapal: https://www.starwars.com/databank/jaro-tapal
+- Langer gelber Schal (Cyborg 009): https://tvtropes.org/pmwiki/pmwiki.php/Main/ScarfOfAssKicking
+- Hüpfende Elektro-Kugel (Pikachu, Smash Bros.): https://ssbwiki.com/Thunder_Jolt
+- „Leuchtfeuer“ in Pokémon Shuffle: https://www.bisafans.de/spiele/spin-offs/shuffle/faehigkeiten/leuchtfeuer.php
+- Clorinde: https://myanimelist.net/character/248827 · Flins: https://www.icy-veins.com/genshin-impact/flins-profile-talents-constellations
+- Sinon/Solus: https://otakumode.com/shop/5f0bb34f8ef8ba7857e463cc
+- Tik-Tok: https://en.wikipedia.org/wiki/Tik-Tok_(Oz)
+- Spinjitzu „Tornado of Fire“: https://www.lego.com/en-us/product/70659
+- Ma Hunkel (Red Tornado): https://en.wikipedia.org/wiki/Ma_Hunkel
+- Schwarzer Werwolf (Digimon): https://wikimon.net/BlackWereGarurumon
+- Ohne Treffer: Turmlicht, Schmiedesturm, Kometenfächer, Nebelwalzer, Säulenbeben.

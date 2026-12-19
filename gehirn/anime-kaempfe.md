@@ -1,7 +1,7 @@
 # Anime-Kämpfe (geplantes neues Format)
 
-*Angelegt: 19.12.2026 · Status: Kämpfer und die ersten 4 Duelle fertig vorbereitet (19.12.2026); erzeugt wird zu Hause
-gemeinsam mit dem Besitzer (Werkzeug: Higgsfield)*
+*Angelegt: 19.12.2026 · Status: Kämpfer und die ersten 4 Duelle fertig vorbereitet und ein zweites Mal geprüft
+(19.12.2026); erzeugt wird zu Hause gemeinsam mit dem Besitzer (Werkzeug: Higgsfield)*
 
 ## Wunsch des Besitzers
 Epische Anime-Kampf-Shorts mit spannenden „Wer gewinnt?“-Duellen, im Stil seiner drei Beispielvideos.
@@ -40,7 +40,7 @@ mit Higgsfield, so bleiben die Kämpfer gleich, Turnier mit Rangliste) · **[stu
 | Jaro Funkenfaust (`@Jaro`) | Kiro Funkenfaust | Dynamo-Funken (magenta) · Dreisprung-Funke |
 | Grollo der Berg (`@Grollo`) | Bolder der Berg | Basaltsäulen · Säulenbeben |
 | Madame Nebel (`@MadameNebel`) | gleich | Nebel-Türen · Nebelwalzer |
-| Enno Leuchtfeuer (`@Enno`) | Lio Mondschwert | Laternenlicht · Leuchtfeuer |
+| Enno Leuchtfeuer (`@Enno`) | Lio Mondschwert | Laternenlicht · Turmlicht |
 | Svea Sternpfeil (`@Svea`) | Mira Sternwind | Windflügel, Kometenpfeile · Kometenfächer |
 | Professor Zahnrad (`@Zahnrad`) | gleich | Aufzieh-Anzug · Aufzieh-Doppelfaust |
 | Rasko Glutpfote (`@Rasko`) | gleich | Glut-Pfoten · Schmiedesturm |
@@ -51,6 +51,13 @@ klingt wie das Pokémon „Boldore“, „Lio“ ist eine Hauptfigur in „Proma
 Erkennungszeichen bekannter Anime-Schwertkämpfer, „Mira“ ist eine Hauptfigur in „KPop Demon Hunters“, „Sternwind“ =
 „Starwind“ (Outlaw Star). Mehrere Attacken-Namen des Entwurfs sind deutsche Pokémon-Attacken („Glut“, „Feuerwirbel“,
 „Erdbeben“, „Funkensprung“) und wurden ersetzt. Einzelheiten in kaempfer.md.
+
+**Zweite Prüfung** (Websuche 19.12.2026, abends): Jaros Schal ist jetzt **kornblumenblau** statt senfgelb (ein langer
+gelber Schal ist das Zeichen von „Cyborg 009“ und sah aus wie der Schal der Kriegerin aus Beispielvideo 1).
+Ennos Attacke heißt **Turmlicht** statt „Leuchtfeuer“ (so heißt schon eine Fähigkeit in „Pokémon Shuffle“). Rasko
+dreht sich beim **Schmiedesturm** nicht mehr zu einem Feuer-Wirbelsturm (so sieht „Spinjitzu“ aus LEGO Ninjago aus) –
+er hämmert jetzt dreimal auf den Boden und schickt eine breite Funkenwelle los. Tantes Wirbelsturm entsteht **vor**
+ihr, nicht um sie herum. Dazu einige sanftere Stürze und klarere Sicherheits-Hinweise in den Duellen.
 
 **Viertelfinale = Turnier, Teil 1** (je 9:16, etwa 41 s, 34–35 Einstellungen mit englischen Prompts):
 1. [Jaro gegen Grollo](../studio/anime/duelle/01-jaro-gegen-grollo.md) – Funke gegen Fels, Steinbruch am Nachmittag →
@@ -65,8 +72,16 @@ Erkennungszeichen bekannter Anime-Schwertkämpfer, „Mira“ ist eine Hauptfigu
 Später: Halbfinale (Jaro – Madame Nebel, Svea – Tante Tornado) und Finale; Rangliste und weitere Ideen im README.
 
 ## Offen (zu Hause klären)
-- Higgsfield: Konto, Kosten pro Video, Nutzungsrechte (kommerziell/YouTube), gleichbleibende Figuren über viele
-  Einstellungen, Hochformat, ob es sich automatisch ansteuern lässt (Recherche: [higgsfield.md](higgsfield.md)).
+- Higgsfield: Antworten zu Kosten, Rechten, gleichbleibenden Figuren und Automatik stehen in
+  [higgsfield.md](higgsfield.md). Zu Hause prüfen: Preis in Euro, gibt es „Anime Studio“ wirklich, lässt sich der
+  Ton/die Musik abschalten, gehen Schwert- und Fecht-Szenen durch den Filter (Hilfe: studio/anime/README.md,
+  „Wenn Higgsfield eine Szene blockiert“).
+- Namen und Sieger: Der Besitzer sagt, ob ihm die neuen Namen (Jaro, Grollo, Enno, Svea) und die Sieger des
+  Viertelfinales gefallen.
+- Klötzchen-Prototyp des Anime-Kampfs (läuft parallel): Farben und Attacken immer aus
+  [kaempfer.md](../studio/anime/kaempfer.md) nehmen (Stand zweite Prüfung: Jaros Schal blau, Schmiedesturm ohne
+  Drehen).
 - Ton: keine fremde Musik – nur eigene Geräusche oder die YouTube-Audio-Mediathek.
 - Passen Kampf-Videos zum Kanal neben den lustigen Eckhausen-Geschichten (eigene Playlist/Serie)?
-- „Für Kinder“: Kampf-Videos eher nicht für Kinder – Entscheidung des Besitzers.
+- „Für Kinder“: Entscheidung des Besitzers. Die Angabe muss ehrlich sein, und Kampf in Videos „für Kinder“ prüft
+  YouTube strenger (Hinweise in studio/anime/README.md, „Regeln in Kürze“).

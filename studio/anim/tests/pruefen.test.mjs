@@ -121,6 +121,14 @@ test('Warnungen: lange Einstellung, Gesicht hinter dem Untertitel, viele Blitze'
   db2.szenen[0].einstellungen = [{ kamera: 'nah' }, ...[2, 3, 4, 5, 6].map((n) => ({ von: `S0${n}`, kamera: 'gross', uebergang: 'weissblitz' }))];
   e = await pruefe(db2, Z);
   assert.match(e.warnungen.map((x) => x.text).join('\n'), /5 weiße Blitze/);
+  // Effekt über das Szenen-/Filmende hinaus: wird abgeschnitten (wie bei Aktionen) – Warnung statt Stille
+  const db3 = basis();
+  db3.szenen[0].effekte = [{ typ: 'funkeln', an: 'mia', von: 'S01', dauer: 60 }, { typ: 'konfetti', an: 'opa', von: 'S02', bis: 'S04' }];
+  e = await pruefe(db3, Z);
+  assert.deepEqual(e.fehler, []);
+  const w3 = e.warnungen.filter((x) => /Effekt läuft bis/.test(x.text));
+  assert.equal(w3.length, 1, 'nur der Effekt, der wirklich über das Ende läuft');
+  assert.match(w3[0].text, /die Szene endet aber bei 12\.50 s – er wird abgeschnitten/);
 });
 
 test('Plan ist reines JSON (geht unverändert an den Browser)', async () => {
