@@ -26,7 +26,9 @@ nach `main` pushen (nie force-push).
 - Entscheidung: `python3 studio/gehirn.py entscheidung "…"`
 - Erfahrung/Falle: `python3 studio/gehirn.py gelernt "…"`
 - Was gemacht wurde: `python3 studio/gehirn.py verlauf "…"`
-- `gehirn/stand.md` nach jedem Schritt neu schreiben (Fertig / In Arbeit / Als Nächstes / Offen).
+- `gehirn/stand.md` nach jedem Schritt neu schreiben (Fertig / In Arbeit / Als Nächstes / Offen) – vorher frisch
+  holen (`git pull --rebase --autostash origin main`) und den Abschnitt `## Tageslauf` am Ende unverändert lassen,
+  nichts dahinter anhängen (den Abschnitt schreibt nur der Tageslauf, `studio/DAILY.md`).
 - Suchen: `python3 studio/gehirn.py suchen WORT`
 
 ## Ein Video jetzt machen
@@ -45,8 +47,11 @@ Umgebungsvariablen der Umgebung „youtube-agent-skill“, nie in den Chat. Dana
 ```bash
 python3 studio/trends.py --selftest
 python3 studio/tests/test_upload.py
+python3 studio/tests/test_google_check.py
+python3 studio/tests/test_uebergabe.py
 python3 studio/tests/test_queue.py
 python3 studio/tests/test_tts.py
+python3 studio/tests/test_film.py
 python3 studio/tests/test_scene.py
 python3 studio/tests/test_baukasten.py
 python3 studio/tests/test_gehirn.py

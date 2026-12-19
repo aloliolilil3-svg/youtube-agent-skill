@@ -2,7 +2,9 @@
 
 Eine Claude-Sitzung arbeitet diese Schritte der Reihe nach ab – zweimal am Tag in der festen Sitzung
 „Rryum Tageslauf“ (geplanter Auftrag; der zweite Lauf setzt einen abgebrochenen fort) oder wenn der
-Besitzer schreibt: „Mach jetzt ein Video“. Alle Befehle im Hauptordner des Repositorys. Beim geplanten
+Besitzer schreibt: „Mach jetzt ein Video“. Alle Befehle im Hauptordner des Repositorys. Das Bash-Werkzeug
+bricht Befehle sonst nach 2 Minuten ab: `tts.py`, `make_video.py`, `npm ci` und die Prüfungen in Schritt 7
+mit `timeout` 600000 starten, das Rendern im Hintergrund (Schritt 5). Beim geplanten
 Lauf schaut niemand zu: **Stelle keine Rückfragen**, entscheide nach diesen Regeln. Am Ende steht immer
 der **Abschluss** (unten).
 
@@ -655,7 +657,8 @@ tail -n 5 work/NNN-render.log
 
 - Dauer: etwa 7–9 Minuten für 60 s Film (mehrere Browser parallel, Standard `--worker` = Anzahl
   CPU-Kerne, höchstens 4). Im Vordergrund bricht das Bash-Werkzeug nach 10 Minuten ab: den Befehl mit
-  `run_in_background` starten und auf sein Ende warten. Nie zwei Renderläufe gleichzeitig starten.
+  `run_in_background` und `timeout` 2700000 (45 Minuten – ohne Angabe beendet das Werkzeug ihn schon
+  nach 30) starten und auf sein Ende warten. Nie zwei Renderläufe gleichzeitig starten.
 - `render_exit=0`: Der Film ist stumm, 1080 × 1920 und so lang wie die Stimme + 0,6 s. Kurz prüfen:
   `ffprobe -v error -show_entries format=duration -of csv=p=0 work/NNN-film.mp4`.
 - **Rückfall** bei einem Fehler (`tail -n 30 work/NNN-render.log` lesen) – genau einmal:
@@ -790,8 +793,9 @@ realpath work/NNN.mp4
   `proactive` (selbst gestartet: `normal`) und `caption` „Neues Video: „TITEL““.
 - **Sofort danach → Speichern „Video NNN übergeben“.**
 - Scheitert das Senden zweimal (oder fehlt das Werkzeug): den Eintrag wieder entfernen, **→ Speichern
-  „Übergabe NNN zurückgenommen“** und heute keine Übergabe (Warnung) – so kommt die Geschichte beim
-  nächsten Lauf wieder dran:
+  „Übergabe NNN zurückgenommen“**, danach noch `bash studio/sicherung.sh arbeit/tageslauf` (sonst holt
+  Schritt 0.2 den Eintrag aus einer älteren Sicherung zurück; ohne Bedarf meldet es „Nichts Neues“), und
+  heute keine Übergabe (Warnung) – so kommt die Geschichte beim nächsten Lauf wieder dran:
 
   ```bash
   python3 - <<'EOF'

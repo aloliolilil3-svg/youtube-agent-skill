@@ -1,6 +1,7 @@
 # Anime-Kämpfe (geplantes neues Format)
 
-*Angelegt: 19.12.2026 · Status: Idee, gemeinsam mit dem Besitzer zu Hause weiter ausarbeiten (Werkzeug: Higgsfield)*
+*Angelegt: 19.12.2026 · Status: Kämpfer und die ersten 4 Duelle fertig vorbereitet (19.12.2026); erzeugt wird zu Hause
+gemeinsam mit dem Besitzer (Werkzeug: Higgsfield)*
 
 ## Wunsch des Besitzers
 Epische Anime-Kampf-Shorts mit spannenden „Wer gewinnt?“-Duellen, im Stil seiner drei Beispielvideos.
@@ -29,28 +30,43 @@ Attacken-Namen oder Erkennungszeichen bekannter Figuren nachbauen.
 Aufprall-Bilder (kurzer Blitz, Staub, Risse) · ein Tiefpunkt (Held am Boden) · Comeback mit Signatur-Attacke ·
 großer Energie-Zusammenprall als Höhepunkt · ruhiges Schlussbild. Für Shorts im **Hochformat 9:16** planen.
 
-## Eigene Kämpfer (Entwurf, Namen per Websuche noch prüfen)
-| Kämpfer | Aussehen | Kraft | Signatur-Attacke |
-|---|---|---|---|
-| Kiro Funkenfaust | junger Straßenkämpfer, langer gelber Schal | Fäuste aus blauen Blitzen | Donner-Kette |
-| Bolder der Berg | riesiger Wächter aus Felsplatten, Moos auf den Schultern | Erde bewegen | Erdbeben-Stampf |
-| Madame Nebel | Fechterin mit Hut und silbernem Degen | durch Nebel springen | Tausend Schatten |
-| Lio Mondschwert | ruhiger Schwertmeister mit weißem Mantel | Mondsicheln schneiden | Sichel-Sturm |
-| Mira Sternwind | Bogenschützin mit Flügeln aus Wind | Pfeile aus Sternenlicht | Sternenregen |
-| Professor Zahnrad | Erfinder im Kupfer-Anzug mit Raketenfäusten | Maschinen | Turbo-Doppelfaust |
-| Rasko Glutpfote | Wolfskrieger in roter Rüstung | Feuerklauen | Glut-Wirbel |
-| Tante Tornado | Oma mit Nudelholz und Lockenwicklern (lustige Kämpferin) | Wirbelsturm | Nudelholz-Orkan |
+## Kämpfer und erste Duelle (fertig vorbereitet, 19.12.2026)
+Alles Weitere liegt im Studio-Ordner: **[studio/anime/README.md](../studio/anime/README.md)** (so entsteht ein Duell
+mit Higgsfield, so bleiben die Kämpfer gleich, Turnier mit Rangliste) · **[studio/anime/kaempfer.md](../studio/anime/kaempfer.md)**
+(8 Kämpfer: Aussehen, Farben, Kräfte, Signatur-Attacke, Schwäche, Spruch, Referenzbild-Prompts).
 
-## Erste Duelle (Entwurf)
-1. **Kiro Funkenfaust gegen Bolder der Berg** – Blitz gegen Stein, im Steinbruch.
-2. **Madame Nebel gegen Lio Mondschwert** – Schatten gegen Mondlicht, nachts im Wald.
-3. **Mira Sternwind gegen Professor Zahnrad** – Himmel gegen Maschine, über den Wolken.
-4. **Rasko Glutpfote gegen Tante Tornado** – zum Lachen, im Gemüsegarten.
-5. Später: **Turnier** mit Rangliste und Finale (Serie, Zuschauer tippen den Sieger).
+| Kämpfer (Element) | vorher im Entwurf | Kraft · Signatur-Attacke |
+|---|---|---|
+| Jaro Funkenfaust (`@Jaro`) | Kiro Funkenfaust | Dynamo-Funken (magenta) · Dreisprung-Funke |
+| Grollo der Berg (`@Grollo`) | Bolder der Berg | Basaltsäulen · Säulenbeben |
+| Madame Nebel (`@MadameNebel`) | gleich | Nebel-Türen · Nebelwalzer |
+| Enno Leuchtfeuer (`@Enno`) | Lio Mondschwert | Laternenlicht · Leuchtfeuer |
+| Svea Sternpfeil (`@Svea`) | Mira Sternwind | Windflügel, Kometenpfeile · Kometenfächer |
+| Professor Zahnrad (`@Zahnrad`) | gleich | Aufzieh-Anzug · Aufzieh-Doppelfaust |
+| Rasko Glutpfote (`@Rasko`) | gleich | Glut-Pfoten · Schmiedesturm |
+| Tante Tornado (`@TanteTornado`) | gleich | Wirbelwind · Nudelholz-Orkan |
+
+**Warum umbenannt** (Websuche 19.12.2026): „Kiro“ ist eine bekannte Spielfigur (Mr Love: Queen's Choice), „Bolder“
+klingt wie das Pokémon „Boldore“, „Lio“ ist eine Hauptfigur in „Promare“ und Mondsichel-Hiebe sind das
+Erkennungszeichen bekannter Anime-Schwertkämpfer, „Mira“ ist eine Hauptfigur in „KPop Demon Hunters“, „Sternwind“ =
+„Starwind“ (Outlaw Star). Mehrere Attacken-Namen des Entwurfs sind deutsche Pokémon-Attacken („Glut“, „Feuerwirbel“,
+„Erdbeben“, „Funkensprung“) und wurden ersetzt. Einzelheiten in kaempfer.md.
+
+**Viertelfinale = Turnier, Teil 1** (je 9:16, etwa 41 s, 34–35 Einstellungen mit englischen Prompts):
+1. [Jaro gegen Grollo](../studio/anime/duelle/01-jaro-gegen-grollo.md) – Funke gegen Fels, Steinbruch am Nachmittag →
+   Sieger: Jaro
+2. [Madame Nebel gegen Enno](../studio/anime/duelle/02-madame-nebel-gegen-enno.md) – Nebel gegen Licht, Küste bei Nacht
+   → Siegerin: Madame Nebel
+3. [Svea gegen Professor Zahnrad](../studio/anime/duelle/03-svea-gegen-professor-zahnrad.md) – Himmel gegen Maschine,
+   Luftschiff über den Wolken → Siegerin: Svea
+4. [Rasko gegen Tante Tornado](../studio/anime/duelle/04-rasko-gegen-tante-tornado.md) – Glut gegen Wirbelwind,
+   Schrebergarten (lustig) → Siegerin: Tante Tornado
+
+Später: Halbfinale (Jaro – Madame Nebel, Svea – Tante Tornado) und Finale; Rangliste und weitere Ideen im README.
 
 ## Offen (zu Hause klären)
 - Higgsfield: Konto, Kosten pro Video, Nutzungsrechte (kommerziell/YouTube), gleichbleibende Figuren über viele
-  Einstellungen, Hochformat, ob es sich automatisch ansteuern lässt.
+  Einstellungen, Hochformat, ob es sich automatisch ansteuern lässt (Recherche: [higgsfield.md](higgsfield.md)).
 - Ton: keine fremde Musik – nur eigene Geräusche oder die YouTube-Audio-Mediathek.
 - Passen Kampf-Videos zum Kanal neben den lustigen Eckhausen-Geschichten (eigene Playlist/Serie)?
 - „Für Kinder“: Kampf-Videos eher nicht für Kinder – Entscheidung des Besitzers.

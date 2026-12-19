@@ -1,6 +1,8 @@
 __pycache__/
 work/
 gameplay/
+# npm-Pakete (z. B. studio/anim/node_modules) – werden mit npm ci neu gebaut
+node_modules/
 # Studio-Aufnahmen aus dem Release „szenen“ (fetch_gameplay.py --tag szenen) – nur lokal
 /aufnahmen/
 # Trendberichte enthalten fremde YouTube-API-Daten (Titel, Kommentare) – nur lokal,
