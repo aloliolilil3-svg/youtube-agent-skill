@@ -90,21 +90,21 @@
         {"wer": "ben_p", "was": "jubeln", "von": "S02~Kind+0.05", "dauer": 1.6},
         {"wer": "schnurri", "was": "erscheinen", "von": "S03-0.08"},
         {"wer": "ben_p", "ausdruck": "wow", "von": "S03"},
-        {"wer": "ben_p", "was": "streicheln", "ziel": "schnurri", "hoehe": "hoch", "von": "S04", "bis": "S05"},
+        {"wer": "ben_p", "was": "lachen", "von": "S04+0.1", "bis": "S05"},
         {"wer": "ben_p", "ausdruck": "lachen", "von": "S04"},
         {"wer": "schnurri", "was": "brummen", "von": "S04+0.3", "bis": "S05", "staerke": 1.4},
         {"wer": "schnurri", "ausdruck": "kichern", "von": "S04+0.3"}
       ],
       "effekte": [
         {"typ": "konfetti", "an": "paket", "von": "S02~Kind+0.1", "staerke": 0.8},
-        {"typ": "puff", "an": "paket", "von": "S03-0.08", "staerke": 1.6},
+        {"typ": "puff", "an": "paket", "von": "S03-0.08", "staerke": 0.85},
         {"typ": "funkeln", "an": "schnurri", "von": "S03", "dauer": 1.4},
         {"typ": "herzen", "an": "schnurri", "von": "S04~Sofa", "dauer": 1.6, "anzahl": 9}
       ],
       "einstellungen": [
         {"kamera": {"pos": [0.35, 1.2, 2.3], "blick": [-0.1, 0.75, 0.0], "fov": 50}, "notiz": "… bekommt jedes Kind zum Geburtstag ein Haustier: Ben und sein Geschenk"},
         {"von": "S03", "kamera": {"pos": [1.25, 0.95, 2.25], "blick": [0.0, 0.7, 0.25], "fov": 50}, "uebergang": "weissblitz", "notiz": "Aber es ist immer ein Möbelstück: Sofa erscheint"},
-        {"von": "S04", "kamera": {"pos": [-0.75, 1.1, 2.3], "blick": [0.0, 0.85, 0.1], "fov": 50}, "notiz": "Mein bester Freund hat ein Sofa …"},
+        {"von": "S04", "kamera": {"pos": [-0.75, 1.1, 2.3], "blick": [0.0, 0.55, 0.1], "fov": 50}, "notiz": "Mein bester Freund hat ein Sofa …"},
         {"von": "S04~Sofa", "kamera": {"preset": "nah", "ziel": "schnurri", "bewegung": "ranfahren", "bild_y": 0.45}, "notiz": "… das schnurrt"}
       ]
     },
@@ -249,8 +249,7 @@
         {"typ": "oeffnen", "requisit": "liebe", "von": "S13+0.1", "dauer": 0.6},
         {"typ": "kaelte", "an": "liebe", "von": "S13+0.2", "dauer": 1.8, "staerke": 0.8},
         {"typ": "funkeln", "an": "liebe", "von": "S13", "dauer": 1.6},
-        {"typ": "noten", "an": "brummi.oben", "von": "S14", "dauer": 1.0, "anzahl": 8},
-        {"typ": "leuchten", "an": "liebe", "von": "S13", "dauer": 1.6, "farbe": "#bfe9ff", "staerke": 0.6}
+        {"typ": "noten", "an": "brummi.oben", "von": "S14", "dauer": 1.0, "anzahl": 8}
       ],
       "einstellungen": [
         {"kamera": {"pos": [3.0, 1.35, -0.25], "blick": [3.2, 1.15, 1.0], "fov": 50, "bewegung": "ranfahren"}, "notiz": "Im Supermarkt hat er sich verliebt"},
@@ -396,8 +395,8 @@
       "licht": "sonnenuntergang",
       "figuren": {
         "schwester": {"pos": [0.0, 0, 2.4], "richtung": 15, "ausdruck": "jubel"},
-        "toasti": {"pos": [0.62, 0, 2.75], "richtung": -25, "ausdruck": "freude"},
-        "brummi": {"pos": [-1.05, 0, 2.1], "richtung": 25, "ausdruck": "freude"}
+        "toasti": {"pos": [0.5, 0, 2.75], "richtung": -25, "ausdruck": "freude"},
+        "brummi": {"pos": [-0.75, 0, 2.15], "richtung": 25, "ausdruck": "freude"}
       },
       "aktionen": [
         {"wer": "toasti", "was": "hopsen", "von": "S21", "dauer": 1.2, "hoehe": 0.18},
@@ -410,13 +409,13 @@
         {"wer": "schwester", "was": "erschrecken", "von": "S22+0.3"}
       ],
       "effekte": [
-        {"typ": "staubwolke", "pos": [0.75, 0, 2.8], "von": "S22+0.15"},
-        {"typ": "tempo_linien", "an": "toasti", "von": "S22+0.2", "dauer": 1.5}
+        {"typ": "staubwolke", "pos": [0.6, 0, 2.8], "von": "S22+0.15", "staerke": 1.2},
+        {"typ": "puff", "an": "toasti", "von": "S22+0.1", "staerke": 0.7}
       ],
       "einstellungen": [
         {"kamera": {"pos": [0.45, 1.0, 4.55], "blick": [0.3, 0.72, 2.55], "fov": 52}, "notiz": "Meine kleine Schwester …"},
-        {"von": "S21~Toaster", "kamera": {"pos": [0.9, 0.75, 4.3], "blick": [0.62, 0.45, 2.75], "fov": 42}, "notiz": "… hat einen Toaster bekommen (Toast springt)"},
-        {"von": "S22", "kamera": {"pos": [-0.2, 1.05, 5.6], "blick": [-0.45, 0.85, 2.3], "fov": 50, "folgen": false}, "notiz": "Und der ist gerade abgehauen."}
+        {"von": "S21~Toaster", "kamera": {"pos": [0.85, 0.6, 4.3], "blick": [0.5, 0.25, 2.75], "fov": 42}, "notiz": "… hat einen Toaster bekommen (Toast springt)"},
+        {"von": "S22", "kamera": {"pos": [-0.1, 1.0, 5.9], "blick": [-0.1, 0.8, 2.4], "fov": 56, "folgen": false}, "notiz": "Und der ist gerade abgehauen."}
       ]
     }
   ],

@@ -207,7 +207,7 @@
         },
         "katze": {
           "pos": [
-            1.1,
+            0.8,
             1.95,
             7.75
           ],
@@ -295,7 +295,7 @@
           "wer": "katze",
           "was": "schweben_zu",
           "ziel": [
-            1.0,
+            0.72,
             2.1,
             7.65
           ],
@@ -1227,26 +1227,32 @@
           "wer": "lehrerin",
           "was": "platzieren",
           "spot": [
-            0.9,
-            0.45,
-            -2.85
+            0.15,
+            0.5,
+            -2.9
           ],
-          "richtung": -30,
+          "richtung": -20,
           "von": "S07"
         },
         {
           "wer": "lehrerin",
           "was": "schweben_zu",
           "ziel": [
-            0.95,
+            0.18,
             0,
-            -2.85
+            -2.9
           ],
-          "hoehe": 0.5,
+          "hoehe": 0.52,
           "von": "S07+0.01",
           "bis": "S08",
           "drehen": 0,
           "ausdruck": "grinsen"
+        },
+        {
+          "wer": "lehrerin",
+          "was": "reden",
+          "von": "S07+0.05",
+          "dauer": 1.75
         },
         {
           "wer": "lehrerin",
@@ -1302,13 +1308,13 @@
           ],
           "von": "S05~dann-0.05",
           "dauer": 0.8,
-          "hoehe": 0.6,
+          "hoehe": 0.25,
           "wackeln": 0.08,
           "versatz": 0,
           "treiben": [
-            0.28,
-            0.05,
-            0.12
+            0.45,
+            0.04,
+            0.1
           ]
         },
         {
@@ -1325,9 +1331,9 @@
           "wackeln": 0.08,
           "versatz": 0.07,
           "treiben": [
-            -0.18,
+            -0.22,
             0.05,
-            -0.12
+            -0.05
           ]
         }
       ],
@@ -1441,16 +1447,16 @@
           "von": "S07",
           "kamera": {
             "pos": [
-              -1.6,
-              1.45,
-              0.7
+              -1.0,
+              2.3,
+              0.3
             ],
             "blick": [
-              0.3,
-              1.75,
+              -0.35,
+              1.85,
               -3.4
             ],
-            "fov": 54
+            "fov": 52
           },
           "notiz": "Mathe fällt nicht aus: Lehrerin zeigt auf die Tafel"
         }
@@ -1652,7 +1658,7 @@
           "was": "schweben",
           "von": "S10",
           "bis": "S12",
-          "hoehe": -0.8,
+          "hoehe": -0.25,
           "aufstieg": 3.0,
           "drehen": 0,
           "ausdruck": "stolz"
@@ -1849,26 +1855,26 @@
           "von": "S09",
           "kamera": {
             "pos": [
-              5.0,
-              1.5,
-              4.0
+              5.6,
+              1.6,
+              4.3
             ],
             "pos_ende": [
-              4.9,
+              5.5,
               2.5,
-              3.3
+              3.6
             ],
             "blick": [
-              0.8,
-              1.6,
-              3.8
+              0.9,
+              1.2,
+              4.1
             ],
             "blick_ende": [
-              1.4,
-              2.6,
-              2.9
+              1.2,
+              2.3,
+              3.4
             ],
-            "fov": 44
+            "fov": 46
           },
           "notiz": "der Hund paddelt hinterher"
         },
@@ -1876,21 +1882,21 @@
           "von": "S09~mitten",
           "kamera": {
             "pos": [
-              0.95,
-              0.45,
-              4.3
+              0.4,
+              0.5,
+              5.6
             ],
             "blick": [
-              1.6,
-              2.6,
-              3.0
+              1.2,
+              2.4,
+              3.4
             ],
             "blick_ende": [
               2.6,
-              3.3,
-              2.0
+              3.2,
+              1.9
             ],
-            "fov": 60
+            "fov": 58
           },
           "notiz": "mitten durch die Luft – von unten"
         },
@@ -1899,22 +1905,17 @@
           "kamera": {
             "pos": [
               3.55,
-              3.65,
+              3.6,
               4.3
             ],
             "pos_ende": [
               3.5,
-              3.2,
-              4.05
+              3.55,
+              4.15
             ],
             "blick": [
               2.85,
-              3.45,
-              2.05
-            ],
-            "blick_ende": [
-              2.85,
-              3.05,
+              3.15,
               2.05
             ],
             "fov": 40
@@ -3034,7 +3035,7 @@
             ],
             "blick": [
               -2.35,
-              0.05,
+              -0.25,
               -5.5
             ],
             "fov": 46

@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 21 · Requisit: 69 · Effekt: 26 · Aktion: 90 · Ausdruck: 51 · Frisur: 22 · Accessoire: 34 · Motiv: 23 · Körper: 10 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 10 · Übergang: 5
+Stand: Ort: 21 · Requisit: 70 · Effekt: 26 · Aktion: 90 · Ausdruck: 51 · Frisur: 22 · Accessoire: 34 · Motiv: 23 · Körper: 10 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 10 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1669,6 +1669,18 @@ Teddybär mit Schleife. · Größe ≈ 0.45 m · Halten: mit beiden Händen · A
 |---|---|---|---|
 | `farbe` | Farbe | `#b9834f` | Fell |
 | `schleife` | Farbe | `#e0403a` |  |
+
+### `thermometer`
+
+Großes Thermometer auf einem Pfosten mit Gradzahl oben; die rote Säule steht (fast) am Anschlag und pulsiert (Hitze, „heißester Tag des Jahres“). · Größe ≈ 2.3 m · Halten: mit beiden Händen · Aliase: `hitze_thermometer`, `temperatur`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `grad` | Text (≤ 6 Zeichen) | `40°` | Gradzahl oben auf der Tafel |
+| `fuellung` | Zahl (≥ 0, ≤ 1) | `0.97` | wie hoch die rote Säule steht (1 = ganz oben) |
+| `farbe` | Farbe | `#fff6e0` | Tafel |
+| `rand` | Farbe | `#e0403a` | Rahmen und Pfosten |
+| `pfosten` | Zahl (≥ 0, ≤ 2) | `0.5` | Höhe des Pfostens unter der Tafel (m) |
 
 ### `tiefkuehltruhe`
 
