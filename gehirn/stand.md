@@ -30,6 +30,12 @@
   READMEs), danach Prüfung.
 
 ## Als Nächstes
+0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):
+   - Filme 008 und 009 (laufen).
+   - Trend-Recherche → `gehirn/trends.md` (läuft), daraus 1–2 neue eigene Eckhausen-Videos rendern.
+   - Ein Anime-Kampf als **Klötzchen-Prototyp** mit eigenen Kämpfern (`studio/anime/kaempfer.md`, läuft),
+     mit Erzählstimme; die gezeichnete Anime-Version später mit Higgsfield (`gehirn/higgsfield.md`).
+   - Nichts von anderen kopieren – nur Trend-Formate in eigenen Videos.
 1. Ende-zu-Ende-Test eines Tageslaufs im Übergabe-Modus, Gesamtprüfung.
 2. Alles geprüft nach `main`; Videos 008/009 dem Besitzer schicken und als übergeben eintragen.
 3. Neuen geplanten Tageslauf anlegen, der in die Sitzung „Rryum Tageslauf“ feuert; den alten

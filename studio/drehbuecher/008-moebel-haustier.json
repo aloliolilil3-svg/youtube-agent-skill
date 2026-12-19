@@ -3,21 +3,164 @@
   "titel": "Mein Haustier ist ein Kühlschrank",
   "geschichte": "008-moebel-haustier",
   "zufall": 8008,
-  "notizen": "Ich-Erzählerin Lotta (pink, zwei Dutts) und Brummi (mintgrüner Kühlschrank). Hook: Brummi wedelt im ersten Bild. Weißblitze: Sofa aus dem Geschenk (S03), Teich friert zu (S11), Tür voller Eis (S18).",
+  "notizen": "Ich-Erzählerin Lotta (pink, Herz, zwei Dutts) und Brummi (mintgrüner Kühlschrank mit Gesicht). Hook: Lotta führt Brummi an der Leine, er hüpft und wedelt mit der Tür. Weißblitze: Sofa aus dem Geschenk (S03), Teich friert zu (S11), Tür voller Eis (S18). Ende: Toaster haut ab, Schwester und Brummi staunen.",
   "figuren": {
-    "lotta":    { "name": "Lotta (ich)", "alter": "kind", "haut": "hell", "haare": "zwei_dutts", "haarfarbe": "#b5562a", "oberteil": "pink", "motiv": "herz", "motivfarbe": "weiss", "hose": "dunkelblau", "schuhe": "gelb" },
-    "lotta_p":  { "name": "Lotta mit Partyhut", "alter": "kind", "haut": "hell", "haare": "zwei_dutts", "haarfarbe": "#b5562a", "oberteil": "pink", "motiv": "herz", "motivfarbe": "weiss", "hose": "dunkelblau", "schuhe": "gelb", "extras": ["partyhut"], "extra_farbe": "gelb" },
-    "brummi":   { "name": "Brummi", "koerper": "kuehlschrank", "farbe": "#bfe6dd", "akzent": "#7ec8f2", "inhalt": "eis" },
-    "ben":      { "name": "Ben", "alter": "kind", "haut": "dunkel", "haare": "afro", "haarfarbe": "schwarz", "oberteil": "gruen", "motiv": "dino", "motivfarbe": "gelb", "unterteil": "shorts", "hose": "beige", "schuhe": "rot" },
-    "ben_p":    { "name": "Ben mit Partyhut", "alter": "kind", "haut": "dunkel", "haare": "afro", "haarfarbe": "schwarz", "oberteil": "gruen", "motiv": "dino", "motivfarbe": "gelb", "unterteil": "shorts", "hose": "beige", "schuhe": "rot", "extras": ["partyhut"], "extra_farbe": "blau" },
-    "schnurri": { "name": "Schnurri", "koerper": "sofa", "farbe": "#e36f4f", "kissen": "#ffd166" },
-    "oma":      { "name": "Oma Hilde", "alter": "senior", "haare": "dauerwelle", "oberteil": "flieder", "aermel": "lang", "unterteil": "rock", "hose": "lila", "schuhe": "braun", "extras": ["brille", "schal"], "extra_farbe": "rot" },
-    "lumi":     { "name": "Lumi", "koerper": "stehlampe", "farbe": "#ffe3a3", "mast": "#c9a45c" },
-    "emil":     { "name": "Emil", "alter": "kind", "haut": "mittel", "haare": "topfschnitt", "haarfarbe": "#e0b04c", "oberteil": "blau", "motiv": "streifen", "motivfarbe": "weiss", "hose": "dunkelblau", "schuhe": "weiss", "extras": ["brille"] },
-    "pinki":    { "name": "Pinki", "koerper": "stehlampe", "farbe": "#ffb3c6", "mast": "#8a4fd6" },
-    "papa":     { "name": "Papa", "alter": "erwachsen", "haut": "hell", "haare": "seitenscheitel", "haarfarbe": "#8c3f1c", "oberteil": "#3d5a80", "aermel": "lang", "hose": "beige", "schuhe": "braun", "extras": ["brille", "bart"] },
-    "pia":      { "name": "Pia", "alter": "kleinkind", "haut": "hell", "haare": "zoepfe", "haarfarbe": "#b5562a", "oberteil": "gelb", "unterteil": "kleid", "schuhe": "rot", "extras": ["partyhut"], "extra_farbe": "pink" },
-    "toasti":   { "name": "Toasti", "koerper": "toaster", "farbe": "#e0403a", "groesse": 1.45 }
+    "lotta": {
+      "name": "Lotta (ich)",
+      "alter": "kind",
+      "haut": "hell",
+      "haare": "zwei_dutts",
+      "haarfarbe": "#b5562a",
+      "oberteil": "pink",
+      "motiv": "herz",
+      "motivfarbe": "weiss",
+      "hose": "dunkelblau",
+      "schuhe": "gelb"
+    },
+    "lotta_p": {
+      "name": "Lotta mit Partyhut",
+      "alter": "kind",
+      "haut": "hell",
+      "haare": "zwei_dutts",
+      "haarfarbe": "#b5562a",
+      "oberteil": "pink",
+      "motiv": "herz",
+      "motivfarbe": "weiss",
+      "hose": "dunkelblau",
+      "schuhe": "gelb",
+      "extras": [
+        "partyhut"
+      ],
+      "extra_farbe": "gelb"
+    },
+    "brummi": {
+      "name": "Brummi",
+      "koerper": "kuehlschrank",
+      "farbe": "#9fe8d0",
+      "akzent": "#3a8fd6",
+      "inhalt": "eis"
+    },
+    "brummi_voll": {
+      "name": "Brummi mit offener Tür",
+      "koerper": "kuehlschrank",
+      "farbe": "#9fe8d0",
+      "akzent": "#3a8fd6",
+      "inhalt": "eis",
+      "tuer": 105
+    },
+    "ben": {
+      "name": "Ben",
+      "alter": "kind",
+      "haut": "dunkel",
+      "haare": "afro",
+      "haarfarbe": "schwarz",
+      "oberteil": "gruen",
+      "motiv": "dino",
+      "motivfarbe": "gelb",
+      "unterteil": "shorts",
+      "hose": "beige",
+      "schuhe": "rot"
+    },
+    "ben_p": {
+      "name": "Ben mit Partyhut",
+      "alter": "kind",
+      "haut": "dunkel",
+      "haare": "afro",
+      "haarfarbe": "schwarz",
+      "oberteil": "gruen",
+      "motiv": "dino",
+      "motivfarbe": "gelb",
+      "unterteil": "shorts",
+      "hose": "beige",
+      "schuhe": "rot",
+      "extras": [
+        "partyhut"
+      ],
+      "extra_farbe": "blau"
+    },
+    "schnurri": {
+      "name": "Schnurri (Bens Sofa)",
+      "koerper": "sofa",
+      "farbe": "#e36f4f",
+      "kissen": "#ffd166"
+    },
+    "oma": {
+      "name": "Oma von nebenan",
+      "alter": "senior",
+      "haare": "dauerwelle",
+      "oberteil": "flieder",
+      "aermel": "lang",
+      "unterteil": "rock",
+      "hose": "lila",
+      "schuhe": "braun",
+      "extras": [
+        "brille",
+        "schal"
+      ],
+      "extra_farbe": "rot"
+    },
+    "lumi": {
+      "name": "Lumi (Omas Stehlampe)",
+      "koerper": "stehlampe",
+      "farbe": "#ffe3a3",
+      "mast": "#c9a45c"
+    },
+    "emil": {
+      "name": "Emil",
+      "alter": "kind",
+      "haut": "mittel",
+      "haare": "topfschnitt",
+      "haarfarbe": "#e0b04c",
+      "oberteil": "blau",
+      "motiv": "streifen",
+      "motivfarbe": "weiss",
+      "hose": "dunkelblau",
+      "schuhe": "weiss",
+      "extras": [
+        "brille"
+      ]
+    },
+    "pinki": {
+      "name": "Pinki (Emils Stehlampe)",
+      "koerper": "stehlampe",
+      "farbe": "#ffb3c6",
+      "mast": "#8a4fd6"
+    },
+    "papa": {
+      "name": "Papa",
+      "alter": "erwachsen",
+      "haut": "hell",
+      "haare": "seitenscheitel",
+      "haarfarbe": "#8c3f1c",
+      "oberteil": "#3d5a80",
+      "aermel": "lang",
+      "hose": "beige",
+      "schuhe": "braun",
+      "extras": [
+        "brille",
+        "bart"
+      ]
+    },
+    "schwester": {
+      "name": "kleine Schwester",
+      "alter": "kleinkind",
+      "haut": "hell",
+      "haare": "zoepfe",
+      "haarfarbe": "#b5562a",
+      "oberteil": "gelb",
+      "unterteil": "kleid",
+      "schuhe": "rot",
+      "extras": [
+        "partyhut"
+      ],
+      "extra_farbe": "pink"
+    },
+    "toasti": {
+      "name": "Toasti (der Toaster)",
+      "koerper": "toaster",
+      "farbe": "#e0403a",
+      "groesse": 1.6
+    }
   },
   "szenen": [
     {
@@ -25,66 +168,303 @@
       "ort": "strasse_vorstadt",
       "licht": "goldene_stunde",
       "figuren": {
-        "brummi": { "pos": [0.55, 0, 2.3], "richtung": 15, "ausdruck": "freude" },
-        "lotta":  { "pos": [-0.45, 0, 2.55], "richtung": 50, "ausdruck": "lachen", "blick": "brummi" }
+        "lotta": {
+          "pos": [
+            -3.3,
+            0,
+            2.15
+          ],
+          "richtung": 90,
+          "ausdruck": "lachen",
+          "blick": "brummi"
+        },
+        "brummi": {
+          "pos": [
+            -3.0,
+            0,
+            3.1
+          ],
+          "richtung": 90,
+          "ausdruck": "jubel"
+        }
       },
       "aktionen": [
-        { "wer": "brummi", "was": "wedeln", "von": 0, "dauer": 1.9, "tempo": 1.3 },
-        { "wer": "brummi", "was": "hopsen", "von": "S01+0.45", "dauer": 1.1, "hoehe": 0.16 },
-        { "wer": "lotta", "was": "streicheln", "ziel": "brummi", "hoehe": "mittel", "von": 0, "dauer": 1.9 }
+        {
+          "wer": "lotta",
+          "was": "gehen_zu",
+          "ziel": [
+            -0.9,
+            0,
+            2.15
+          ],
+          "von": 0
+        },
+        {
+          "wer": "brummi",
+          "was": "gehen_zu",
+          "ziel": [
+            -0.6,
+            0,
+            3.1
+          ],
+          "von": 0
+        },
+        {
+          "wer": "lotta",
+          "was": "leine_fuehren",
+          "hand": "rechts",
+          "von": 0,
+          "bis": "S02"
+        },
+        {
+          "wer": "brummi",
+          "was": "wedeln",
+          "von": 0.1,
+          "bis": "S02",
+          "tempo": 1.4
+        }
       ],
       "effekte": [
-        { "typ": "kaelte", "an": "brummi", "von": 0.15, "dauer": 1.6, "staerke": 0.7 }
+        {
+          "typ": "leine",
+          "an": "lotta.hand_rechts",
+          "zu": "brummi",
+          "von": 0,
+          "bis": "S02"
+        },
+        {
+          "typ": "kaelte",
+          "an": "brummi",
+          "von": 0.2,
+          "dauer": 1.5,
+          "staerke": 0.6
+        }
       ],
       "einstellungen": [
-        { "kamera": { "preset": "amerikanisch", "ziel": ["brummi", "lotta"], "bewegung": "ranfahren" }, "notiz": "Hook: Kühlschrank mit Gesicht wedelt mit der Tür, Lotta krault ihn" }
+        {
+          "kamera": {
+            "preset": "amerikanisch",
+            "ziel": [
+              "lotta",
+              "brummi"
+            ],
+            "bewegung": "ranfahren"
+          },
+          "notiz": "Hook: Lotta führt ihren Kühlschrank Gassi, er hüpft und wedelt mit der Tür"
+        }
       ]
     },
     {
       "id": "stadt",
       "von": "S02",
       "ort": "stadt_luftbild",
-      "licht": "goldene_stunde",
+      "licht": "tag",
       "einstellungen": [
-        { "kamera": { "ansicht": "totale", "bewegung": "ranfahren" }, "notiz": "In dieser Stadt …" }
+        {
+          "kamera": {
+            "pos": [
+              22,
+              34,
+              40
+            ],
+            "blick": [
+              0,
+              2,
+              0
+            ],
+            "fov": 50,
+            "bewegung": "ranfahren"
+          },
+          "notiz": "In dieser Stadt …"
+        }
       ]
     },
     {
       "id": "geburtstag_ben",
       "von": "S02~Kind",
-      "ort": { "name": "kinderzimmer", "geburtstag": true },
+      "ort": {
+        "name": "kinderzimmer",
+        "geburtstag": true
+      },
       "licht": "innen_gemuetlich",
       "figuren": {
-        "ben_p":    { "pos": [-0.75, 0, 0.6], "richtung": 25, "ausdruck": "jubel" },
-        "schnurri": { "pos": [0.45, 0, -0.15], "richtung": 0, "ausdruck": "freude", "sichtbar": false }
+        "ben_p": {
+          "pos": [
+            -0.2,
+            0,
+            -0.45
+          ],
+          "richtung": 10,
+          "ausdruck": "jubel"
+        },
+        "schnurri": {
+          "pos": [
+            0.0,
+            0,
+            0.6
+          ],
+          "richtung": 0,
+          "ausdruck": "freude",
+          "sichtbar": false
+        }
       },
       "requisiten": [
-        { "id": "paket", "typ": "geschenk", "pos": [0.45, 0, -0.15], "masse": [1.3, 0.8, 0.75], "farbe": "rot", "band": "gelb", "bis": "S03" }
+        {
+          "id": "paket",
+          "typ": "geschenk",
+          "pos": [
+            0.0,
+            0,
+            0.65
+          ],
+          "masse": [
+            0.8,
+            0.6,
+            0.7
+          ],
+          "farbe": "rot",
+          "band": "gelb",
+          "bis": "S03"
+        }
       ],
       "texte": [
-        { "flaeche": "banner", "text": "ALLES GUTE, BEN!" }
+        {
+          "flaeche": "banner",
+          "text": "ALLES GUTE, BEN!"
+        }
       ],
       "aktionen": [
-        { "wer": "ben_p", "was": "jubeln", "von": "S02~Kind+0.1", "dauer": 1.5 },
-        { "wer": "schnurri", "was": "erscheinen", "von": "S03-0.05" },
-        { "wer": "ben_p", "ausdruck": "wow", "von": "S03" },
-        { "wer": "ben_p", "was": "platzieren", "spot": [0.95, 0.43, 0.0], "haltung": "sitzen", "richtung": 0, "von": "S04" },
-        { "wer": "ben_p", "ausdruck": "lachen", "von": "S04" },
-        { "wer": "ben_p", "was": "streicheln", "ziel": "schnurri", "hoehe": "tief", "hand": "rechts", "von": "S04+0.1", "dauer": 2.2 },
-        { "wer": "schnurri", "was": "brummen", "von": "S04", "bis": "S05", "staerke": 1.4 },
-        { "wer": "schnurri", "ausdruck": "kichern", "von": "S04" }
+        {
+          "wer": "ben_p",
+          "was": "jubeln",
+          "von": "S02~Kind+0.05",
+          "dauer": 1.6
+        },
+        {
+          "wer": "schnurri",
+          "was": "erscheinen",
+          "von": "S03-0.08"
+        },
+        {
+          "wer": "ben_p",
+          "ausdruck": "wow",
+          "von": "S03"
+        },
+        {
+          "wer": "ben_p",
+          "was": "streicheln",
+          "ziel": "schnurri",
+          "hoehe": "mittel",
+          "von": "S04",
+          "bis": "S05"
+        },
+        {
+          "wer": "ben_p",
+          "ausdruck": "lachen",
+          "von": "S04"
+        },
+        {
+          "wer": "schnurri",
+          "was": "brummen",
+          "von": "S04+0.3",
+          "bis": "S05",
+          "staerke": 1.4
+        },
+        {
+          "wer": "schnurri",
+          "ausdruck": "kichern",
+          "von": "S04+0.3"
+        }
       ],
       "effekte": [
-        { "typ": "konfetti", "an": "paket", "von": "S02~Kind+0.15", "staerke": 0.8 },
-        { "typ": "puff", "an": "paket", "von": "S03-0.05", "staerke": 1.6 },
-        { "typ": "funkeln", "an": "schnurri", "von": "S03", "dauer": 1.2 },
-        { "typ": "herzen", "an": "schnurri", "von": "S04+0.3", "dauer": 2.2, "anzahl": 10 }
+        {
+          "typ": "konfetti",
+          "an": "paket",
+          "von": "S02~Kind+0.1",
+          "staerke": 0.8
+        },
+        {
+          "typ": "puff",
+          "an": "paket",
+          "von": "S03-0.08",
+          "staerke": 1.6
+        },
+        {
+          "typ": "funkeln",
+          "an": "schnurri",
+          "von": "S03",
+          "dauer": 1.4
+        },
+        {
+          "typ": "herzen",
+          "an": "schnurri",
+          "von": "S04~Sofa",
+          "dauer": 1.6,
+          "anzahl": 9
+        }
       ],
       "einstellungen": [
-        { "kamera": { "preset": "halbtotale", "ziel": "ben_p" }, "notiz": "… bekommt jedes Kind zum Geburtstag ein Haustier" },
-        { "von": "S03", "kamera": { "preset": "amerikanisch", "ziel": ["ben_p", "schnurri"] }, "uebergang": "weissblitz", "notiz": "Möbelstück erscheint" },
-        { "von": "S04", "kamera": { "preset": "nah", "ziel": ["ben_p", "schnurri"] } },
-        { "von": "S04~Sofa", "kamera": { "preset": "gross", "ziel": "schnurri", "bewegung": "ranfahren" }, "notiz": "das schnurrt" }
+        {
+          "kamera": {
+            "pos": [
+              0.35,
+              1.2,
+              2.3
+            ],
+            "blick": [
+              -0.1,
+              0.75,
+              0.0
+            ],
+            "fov": 50
+          },
+          "notiz": "… bekommt jedes Kind zum Geburtstag ein Haustier: Ben und sein Geschenk"
+        },
+        {
+          "von": "S03",
+          "kamera": {
+            "pos": [
+              1.25,
+              0.95,
+              2.25
+            ],
+            "blick": [
+              0.0,
+              0.7,
+              0.25
+            ],
+            "fov": 50
+          },
+          "uebergang": "weissblitz",
+          "notiz": "Aber es ist immer ein Möbelstück: Sofa erscheint"
+        },
+        {
+          "von": "S04",
+          "kamera": {
+            "pos": [
+              0.15,
+              0.85,
+              2.3
+            ],
+            "blick": [
+              0.0,
+              0.95,
+              0.0
+            ],
+            "fov": 50
+          },
+          "notiz": "Mein bester Freund hat ein Sofa …"
+        },
+        {
+          "von": "S04~Sofa",
+          "kamera": {
+            "preset": "nah",
+            "ziel": "schnurri",
+            "bewegung": "ranfahren",
+            "bild_y": 0.45
+          },
+          "notiz": "… das schnurrt"
+        }
       ]
     },
     {
@@ -93,60 +473,305 @@
       "ort": "strasse_vorstadt",
       "licht": "goldene_stunde",
       "figuren": {
-        "oma":  { "pos": [-3.0, 0, 2.55], "richtung": 90, "ausdruck": "stolz" },
-        "lumi": { "pos": [-1.8, 0, 3.0], "richtung": 90, "ausdruck": "freude" }
+        "oma": {
+          "pos": [
+            -4.2,
+            0,
+            2.2
+          ],
+          "richtung": 90,
+          "ausdruck": "stolz"
+        },
+        "lumi": {
+          "pos": [
+            -3.7,
+            0,
+            3.15
+          ],
+          "richtung": 90,
+          "ausdruck": "freude"
+        }
       },
       "aktionen": [
-        { "wer": "oma", "was": "gehen_zu", "ziel": [0.6, 0, 2.55], "von": "S05" },
-        { "wer": "lumi", "was": "gehen_zu", "ziel": [1.8, 0, 3.0], "von": "S05" },
-        { "wer": "oma", "was": "leine_fuehren", "hand": "rechts", "von": "S05", "dauer": 2.8 },
-        { "wer": "lumi", "was": "wedeln", "von": "S05~Stehlampe", "dauer": 1.2 }
+        {
+          "wer": "oma",
+          "was": "gehen_zu",
+          "ziel": [
+            -0.6,
+            0,
+            2.2
+          ],
+          "von": "S05"
+        },
+        {
+          "wer": "lumi",
+          "was": "gehen_zu",
+          "ziel": [
+            -0.1,
+            0,
+            3.15
+          ],
+          "von": "S05"
+        },
+        {
+          "wer": "oma",
+          "was": "leine_fuehren",
+          "hand": "rechts",
+          "von": "S05",
+          "bis": "S06"
+        },
+        {
+          "wer": "lumi",
+          "was": "wedeln",
+          "von": "S05~Stehlampe",
+          "bis": "S06"
+        }
       ],
       "effekte": [
-        { "typ": "leine", "an": "oma.hand_rechts", "zu": "lumi", "von": "S05", "bis": "S06" }
+        {
+          "typ": "leine",
+          "an": "oma.hand_rechts",
+          "zu": "lumi",
+          "von": "S05",
+          "bis": "S06"
+        }
       ],
       "einstellungen": [
-        { "kamera": { "preset": "halbtotale", "ziel": "oma" } },
-        { "von": "S05~Stehlampe", "kamera": { "preset": "nah", "ziel": "lumi" } }
+        {
+          "kamera": {
+            "preset": "halbtotale",
+            "ziel": "oma"
+          },
+          "notiz": "Die Oma von nebenan …"
+        },
+        {
+          "von": "S05~Stehlampe",
+          "kamera": {
+            "preset": "nah",
+            "ziel": "lumi"
+          },
+          "notiz": "… geht mit ihrer Stehlampe Gassi"
+        }
       ]
     },
     {
       "id": "kueche",
       "von": "S06",
-      "ort": { "name": "kueche", "kuehlschrank": false },
+      "ort": {
+        "name": "kueche",
+        "kuehlschrank": false
+      },
       "licht": "innen_gemuetlich",
       "figuren": {
-        "lotta_p": { "pos": [-1.35, 0, 0.75], "richtung": 30, "ausdruck": "jubel" },
-        "brummi":  { "pos": [-0.4, 0, 0.55], "richtung": -15, "ausdruck": "freude" }
+        "lotta_p": {
+          "pos": [
+            -0.95,
+            0,
+            0.35
+          ],
+          "richtung": -25,
+          "ausdruck": "jubel"
+        },
+        "brummi": {
+          "pos": [
+            -1.75,
+            0,
+            -0.2
+          ],
+          "richtung": 20,
+          "ausdruck": "freude"
+        }
       },
       "requisiten": [
-        { "id": "torte", "typ": "kuchen", "spot": "tisch", "farbe": "#bfe6dd", "kerzen": 7 },
-        { "id": "ballon1", "typ": "ballon", "pos": [-2.3, 0.9, -1.4], "farbe": "pink", "schnur": 1.0 },
-        { "id": "ballon2", "typ": "ballon", "pos": [-2.0, 0.9, -1.6], "farbe": "gelb", "schnur": 1.2 },
-        { "id": "ballon3", "typ": "ballon", "pos": [1.9, 0.9, -0.3], "farbe": "hellblau", "schnur": 1.1 }
+        {
+          "id": "torte",
+          "typ": "kuchen",
+          "spot": "tisch",
+          "farbe": "#8fdcc0",
+          "kerzen": 7
+        },
+        {
+          "id": "ballon1",
+          "typ": "ballon",
+          "pos": [
+            -2.3,
+            0.9,
+            -1.4
+          ],
+          "farbe": "pink",
+          "schnur": 1.0
+        },
+        {
+          "id": "ballon2",
+          "typ": "ballon",
+          "pos": [
+            -2.0,
+            0.9,
+            -1.6
+          ],
+          "farbe": "gelb",
+          "schnur": 1.2
+        },
+        {
+          "id": "ballon3",
+          "typ": "ballon",
+          "pos": [
+            1.9,
+            0.9,
+            -0.3
+          ],
+          "farbe": "hellblau",
+          "schnur": 1.1
+        }
       ],
       "aktionen": [
-        { "wer": "lotta_p", "was": "jubeln", "von": "S06", "dauer": 1.4 },
-        { "wer": "brummi", "was": "wedeln", "von": "S06+0.1", "dauer": 1.3 },
-        { "wer": "brummi", "was": "hopsen", "von": "S07", "dauer": 1.3, "hoehe": 0.3, "tempo": 2.6 },
-        { "wer": "lotta_p", "ausdruck": "lachen", "von": "S07" },
-        { "wer": "brummi", "was": "wedeln", "von": "S07~wedelt", "dauer": 1.5, "tempo": 1.4 },
-        { "wer": "lotta_p", "was": "streicheln", "ziel": "brummi", "hoehe": "mittel", "von": "S08", "dauer": 2.2 },
-        { "wer": "lotta_p", "ausdruck": "freude", "von": "S08" },
-        { "wer": "brummi", "was": "brummen", "von": "S08~brummt", "bis": "S09", "staerke": 1.3 }
+        {
+          "wer": "lotta_p",
+          "was": "jubeln",
+          "von": "S06",
+          "dauer": 1.3
+        },
+        {
+          "wer": "brummi",
+          "was": "wedeln",
+          "von": "S06+0.15",
+          "dauer": 1.2
+        },
+        {
+          "wer": "brummi",
+          "was": "hopsen",
+          "von": "S07",
+          "dauer": 1.0,
+          "hoehe": 0.3,
+          "tempo": 2.6
+        },
+        {
+          "wer": "brummi",
+          "ausdruck": "jubel",
+          "von": "S07"
+        },
+        {
+          "wer": "lotta_p",
+          "ausdruck": "lachen",
+          "von": "S07"
+        },
+        {
+          "wer": "brummi",
+          "was": "wedeln",
+          "von": "S07~wedelt",
+          "dauer": 1.5,
+          "tempo": 1.5
+        },
+        {
+          "wer": "lotta_p",
+          "was": "streicheln",
+          "ziel": "brummi",
+          "hoehe": "mittel",
+          "von": "S08",
+          "bis": "S09"
+        },
+        {
+          "wer": "lotta_p",
+          "ausdruck": "freude",
+          "von": "S08"
+        },
+        {
+          "wer": "brummi",
+          "was": "brummen",
+          "von": "S08~brummt",
+          "bis": "S09",
+          "staerke": 1.3
+        }
       ],
       "effekte": [
-        { "typ": "konfetti", "an": "lotta_p", "von": "S06+0.1", "staerke": 0.8 },
-        { "typ": "kaelte", "an": "brummi", "von": "S07~wedelt+0.15", "dauer": 1.3, "staerke": 0.8 },
-        { "typ": "noten", "an": "brummi.oben", "von": "S08~brummt", "dauer": 1.6, "anzahl": 10 },
-        { "typ": "herzen", "an": "brummi", "von": "S08~brummt+0.2", "dauer": 1.4, "anzahl": 8 }
+        {
+          "typ": "konfetti",
+          "an": "lotta_p",
+          "von": "S06",
+          "staerke": 0.7
+        },
+        {
+          "typ": "kaelte",
+          "an": "brummi",
+          "von": "S07~wedelt+0.1",
+          "dauer": 1.3,
+          "staerke": 0.8
+        },
+        {
+          "typ": "noten",
+          "an": "brummi.oben",
+          "von": "S08~brummt",
+          "dauer": 1.6,
+          "anzahl": 10
+        },
+        {
+          "typ": "herzen",
+          "an": "brummi",
+          "von": "S08~brummt+0.2",
+          "dauer": 1.4,
+          "anzahl": 8
+        }
       ],
       "einstellungen": [
-        { "kamera": { "preset": "amerikanisch", "ziel": ["lotta_p", "brummi"], "bewegung": "ranfahren" }, "notiz": "Und ich habe Brummi bekommen" },
-        { "von": "S07", "kamera": { "preset": "halbtotale", "ziel": "brummi", "winkel": -25 } },
-        { "von": "S07~wedelt", "kamera": { "preset": "nah", "ziel": "brummi" } },
-        { "von": "S08", "kamera": { "preset": "nah", "ziel": "lotta_p", "winkel": 20 } },
-        { "von": "S08~brummt", "kamera": { "preset": "gross", "ziel": "brummi", "bewegung": "ranfahren" } }
+        {
+          "kamera": {
+            "pos": [
+              -1.0,
+              1.25,
+              2.6
+            ],
+            "blick": [
+              -1.35,
+              0.95,
+              0.0
+            ],
+            "fov": 52,
+            "bewegung": "ranfahren"
+          },
+          "notiz": "Und ich habe Brummi bekommen"
+        },
+        {
+          "von": "S07",
+          "kamera": {
+            "preset": "halbtotale",
+            "ziel": "brummi"
+          },
+          "notiz": "Brummi hüpft wie ein Hund"
+        },
+        {
+          "von": "S07~wedelt",
+          "kamera": {
+            "preset": "nah",
+            "ziel": "brummi"
+          },
+          "notiz": "… und wedelt mit der Tür"
+        },
+        {
+          "von": "S08",
+          "kamera": {
+            "pos": [
+              -0.2,
+              1.2,
+              2.2
+            ],
+            "blick": [
+              -1.35,
+              0.95,
+              0.05
+            ],
+            "fov": 50
+          },
+          "notiz": "Wenn ich ihn kraule …"
+        },
+        {
+          "von": "S08~brummt",
+          "kamera": {
+            "preset": "gross",
+            "ziel": "brummi",
+            "bewegung": "ranfahren"
+          },
+          "notiz": "… brummt er ganz zufrieden"
+        }
       ]
     },
     {
@@ -155,203 +780,1276 @@
       "ort": "strasse_vorstadt",
       "licht": "tag",
       "figuren": {
-        "lotta":  { "pos": [0.0, 0, 2.6], "richtung": 15, "ausdruck": "heiss" },
-        "brummi": { "pos": [1.05, 0, 2.45], "richtung": -10, "ausdruck": "heiss" }
+        "lotta": {
+          "pos": [
+            0.0,
+            0,
+            1.65
+          ],
+          "richtung": 15,
+          "ausdruck": "heiss"
+        },
+        "brummi": {
+          "pos": [
+            1.1,
+            0,
+            2.55
+          ],
+          "richtung": -15,
+          "ausdruck": "heiss"
+        }
       },
       "requisiten": [
-        { "id": "thermo", "typ": "schild", "pos": [-1.35, 0, 1.9], "richtung": 20, "text": "38 °C", "farbe": "#ffe08a", "textfarbe": "#d62828", "breite": 1.0, "hoehe": 1.55 }
+        {
+          "id": "thermo",
+          "typ": "thermometer",
+          "pos": [
+            -1.4,
+            0,
+            1.6
+          ],
+          "richtung": 20,
+          "grad": "40°"
+        }
       ],
       "aktionen": [
-        { "wer": "lotta", "was": "pusten", "von": "S09+0.3", "dauer": 1.2 },
-        { "wer": "brummi", "was": "rennen_zu", "ziel": "rechts_aussen", "von": "S09~Brummi" },
-        { "wer": "lotta", "ausdruck": "schock", "von": "S09~Brummi+0.2" },
-        { "wer": "lotta", "was": "zeigen", "ziel": "brummi", "von": "S09~Brummi+0.3", "dauer": 1.0 }
+        {
+          "wer": "brummi",
+          "was": "rennen_zu",
+          "ziel": [
+            -14,
+            0,
+            3.3
+          ],
+          "von": "S09~Brummi"
+        },
+        {
+          "wer": "lotta",
+          "ausdruck": "schock",
+          "von": "S09~Brummi+0.15"
+        },
+        {
+          "wer": "lotta",
+          "was": "zeigen",
+          "ziel": "brummi",
+          "von": "S09~Brummi+0.3",
+          "dauer": 0.9
+        }
       ],
       "effekte": [
-        { "typ": "rauch", "an": "brummi.oben", "von": "S09", "dauer": 2.0, "farbe": "#ffffff", "staerke": 0.7 },
-        { "typ": "staubwolke", "pos": [1.3, 0, 2.45], "von": "S09~Brummi+0.1" },
-        { "typ": "tempo_linien", "an": "brummi", "von": "S09~Brummi+0.2", "dauer": 1.2 }
+        {
+          "typ": "rauch",
+          "an": "brummi.oben",
+          "von": "S09",
+          "dauer": 1.8,
+          "farbe": "#ffffff",
+          "staerke": 0.6
+        },
+        {
+          "typ": "rauch",
+          "pos": [
+            -1.4,
+            2.3,
+            1.6
+          ],
+          "von": "S09",
+          "dauer": 1.0,
+          "farbe": "#ffffff",
+          "staerke": 0.5
+        },
+        {
+          "typ": "staubwolke",
+          "pos": [
+            1.1,
+            0,
+            2.7
+          ],
+          "von": "S09~Brummi+0.1"
+        },
+        {
+          "typ": "tempo_linien",
+          "an": "brummi",
+          "von": "S09~Brummi+0.2",
+          "dauer": 1.0
+        }
       ],
       "einstellungen": [
-        { "kamera": { "preset": "amerikanisch", "ziel": ["lotta", "brummi"], "bewegung": "ranfahren" }, "notiz": "heißester Tag" },
-        { "von": "S09~Brummi", "kamera": { "pos": [-2.4, 1.4, 4.4], "blick": [6, 1.0, 2.5], "fov": 45 }, "notiz": "Brummi haut ab" }
+        {
+          "kamera": {
+            "pos": [
+              -0.85,
+              1.55,
+              3.45
+            ],
+            "blick": [
+              -1.4,
+              1.4,
+              1.6
+            ],
+            "fov": 55,
+            "bewegung": "schnell_ran"
+          },
+          "notiz": "Doch am heißesten Tag …"
+        },
+        {
+          "von": "S09+0.8",
+          "kamera": {
+            "preset": "amerikanisch",
+            "ziel": [
+              "lotta",
+              "brummi"
+            ]
+          },
+          "notiz": "… des Jahres"
+        },
+        {
+          "von": "S09~Brummi",
+          "kamera": {
+            "preset": "nah",
+            "ziel": "brummi"
+          },
+          "notiz": "… ist Brummi abgehauen"
+        }
       ]
     },
     {
       "id": "park",
       "von": "S10",
-      "ort": { "name": "park", "enten": 0 },
+      "ort": {
+        "name": "park",
+        "enten": 0
+      },
       "licht": "tag",
       "figuren": {
-        "brummi": { "pos": [-3.6, 0, 2.3], "richtung": 160, "ausdruck": "freude" }
+        "brummi": {
+          "pos": [
+            -5.6,
+            0,
+            2.7
+          ],
+          "richtung": 140,
+          "ausdruck": "heiss"
+        }
       },
       "requisiten": [
-        { "id": "ente1", "typ": "ente", "pos": [0, 0.03, -3.9], "kreisen": 2.4, "tempo": 0.5, "bis": "S11" },
-        { "id": "ente2", "typ": "ente", "pos": [0, 0.03, -3.9], "kreisen": 3.1, "tempo": 0.45, "phase": 140, "linksherum": false, "bis": "S11" },
-        { "id": "ente3", "typ": "ente", "pos": [0.8, 0.03, -4.2], "kreisen": 1.4, "tempo": 0.4, "phase": 250, "bis": "S11" },
-        { "id": "eis1", "typ": "ente", "pos": [0, 0.04, -3.9], "schlittschuhe": true, "kreisen": 1.8, "tempo": 1.6, "von": "S11" },
-        { "id": "eis2", "typ": "ente", "pos": [0, 0.04, -3.9], "schlittschuhe": true, "kreisen": 2.7, "tempo": 1.8, "phase": 120, "linksherum": false, "von": "S11" },
-        { "id": "eis3", "typ": "ente", "pos": [0, 0.04, -3.9], "schlittschuhe": true, "kreisen": 3.3, "tempo": 1.5, "phase": 240, "von": "S11" },
-        { "id": "eis4", "typ": "ente", "pos": [1.2, 0.04, -4.4], "schlittschuhe": true, "kreisen": 1.2, "tempo": 1.4, "phase": 60, "von": "S11" }
+        {
+          "id": "ente1",
+          "typ": "ente",
+          "pos": [
+            0.6,
+            0.03,
+            -4.0
+          ],
+          "kreisen": 2.4,
+          "tempo": 0.5,
+          "bis": "S11"
+        },
+        {
+          "id": "ente2",
+          "typ": "ente",
+          "pos": [
+            0.6,
+            0.03,
+            -4.0
+          ],
+          "kreisen": 3.1,
+          "tempo": 0.45,
+          "phase": 140,
+          "linksherum": false,
+          "bis": "S11"
+        },
+        {
+          "id": "eis1",
+          "typ": "ente",
+          "groesse": 1.5,
+          "pos": [
+            -3.2,
+            0.04,
+            -3.4
+          ],
+          "schlittschuhe": true,
+          "kreisen": 1.0,
+          "tempo": 1.3,
+          "von": "S11"
+        },
+        {
+          "id": "eis2",
+          "typ": "ente",
+          "groesse": 1.5,
+          "pos": [
+            -3.2,
+            0.04,
+            -3.4
+          ],
+          "schlittschuhe": true,
+          "kreisen": 1.6,
+          "tempo": 1.6,
+          "phase": 150,
+          "linksherum": false,
+          "von": "S11"
+        },
+        {
+          "id": "eis3",
+          "typ": "ente",
+          "groesse": 1.5,
+          "pos": [
+            -3.2,
+            0.04,
+            -3.4
+          ],
+          "schlittschuhe": true,
+          "kreisen": 2.2,
+          "tempo": 1.8,
+          "phase": 260,
+          "von": "S11"
+        },
+        {
+          "id": "eis4",
+          "typ": "ente",
+          "groesse": 1.3,
+          "pos": [
+            1.0,
+            0.04,
+            -4.6
+          ],
+          "schlittschuhe": true,
+          "kreisen": 1.2,
+          "tempo": 1.4,
+          "phase": 60,
+          "von": "S11"
+        }
       ],
       "aktionen": [
-        { "wer": "brummi", "was": "huepfen_zu", "ziel": "teich_ufer", "von": "S10", "dauer": 0.95, "hoehe": 0.35 },
-        { "wer": "brummi", "was": "springen", "ziel": [0, 0.03, -3.9], "hoehe": 1.4, "von": "S10+1.0", "dauer": 0.9 },
-        { "wer": "brummi", "ausdruck": "jubel", "von": "S10+1.0" },
-        { "wer": "brummi", "was": "versinken", "tiefe": 0.55, "arme": false, "von": "S10+1.95", "dauer": 0.7 },
-        { "wer": "brummi", "ausdruck": "erleichtert", "von": "S10+2.0" },
-        { "wer": "brummi", "ausdruck": "stolz", "von": "S11" },
-        { "wer": "brummi", "was": "brummen", "von": "S11+0.2", "dauer": 1.2 }
+        {
+          "wer": "brummi",
+          "was": "huepfen_zu",
+          "ziel": "teich_ufer",
+          "von": "S10",
+          "dauer": 1.0,
+          "hoehe": 0.35,
+          "weite": 1.4,
+          "tempo": 3
+        },
+        {
+          "wer": "brummi",
+          "was": "springen",
+          "ziel": [
+            0,
+            0.03,
+            -3.9
+          ],
+          "hoehe": 1.4,
+          "von": "S10+1.05",
+          "dauer": 0.9
+        },
+        {
+          "wer": "brummi",
+          "ausdruck": "jubel",
+          "von": "S10+1.0"
+        },
+        {
+          "wer": "brummi",
+          "was": "versinken",
+          "tiefe": 0.55,
+          "arme": false,
+          "von": "S10+1.95",
+          "dauer": 0.6
+        },
+        {
+          "wer": "brummi",
+          "ausdruck": "stolz",
+          "von": "S11"
+        },
+        {
+          "wer": "brummi",
+          "was": "brummen",
+          "von": "S11+0.2",
+          "dauer": 1.2
+        }
       ],
       "effekte": [
-        { "typ": "platsch", "pos": [0, 0.03, -3.9], "von": "S10+1.85", "staerke": 1.4 },
-        { "typ": "frost", "an": "teich_mitte", "radius": 6.2, "tiefe": 3.8, "von": "S11", "dauer": 1.3 },
-        { "typ": "kaelte", "an": "brummi", "von": "S11", "dauer": 1.5 }
+        {
+          "typ": "platsch",
+          "pos": [
+            0,
+            0.03,
+            -3.9
+          ],
+          "von": "S10+1.9",
+          "staerke": 1.5
+        },
+        {
+          "typ": "frost",
+          "an": "teich_mitte",
+          "radius": 6.2,
+          "tiefe": 3.8,
+          "von": "S11",
+          "dauer": 1.3
+        },
+        {
+          "typ": "kaelte",
+          "an": "brummi",
+          "von": "S11",
+          "dauer": 1.5
+        }
       ],
       "einstellungen": [
-        { "kamera": { "ansicht": "totale", "bewegung": "ranfahren" }, "notiz": "Im Park …" },
-        { "von": "S10+0.95", "kamera": { "pos": [2.4, 1.6, 1.4], "blick": [-0.6, 0.5, -3.2], "fov": 55 }, "notiz": "Sprung in den Ententeich" },
-        { "von": "S11", "kamera": { "preset": "vogel", "ziel": "brummi" }, "uebergang": "weissblitz", "notiz": "Teich friert zu" },
-        { "von": "S11~Enten", "kamera": { "ansicht": "eis" }, "notiz": "Enten fahren Schlittschuh" }
+        {
+          "kamera": {
+            "pos": [
+              -1.0,
+              1.25,
+              -2.0
+            ],
+            "blick": [
+              -4.0,
+              0.8,
+              1.6
+            ],
+            "fov": 50
+          },
+          "notiz": "Im Park … (Brummi hüpft zum Teich)"
+        },
+        {
+          "von": "S10+1.0",
+          "kamera": {
+            "pos": [
+              1.4,
+              1.3,
+              -7.4
+            ],
+            "blick": [
+              -1.2,
+              0.9,
+              -1.6
+            ],
+            "fov": 50
+          },
+          "notiz": "… in den Ententeich gesprungen"
+        },
+        {
+          "von": "S11",
+          "kamera": {
+            "pos": [
+              2.3,
+              2.0,
+              -7.9
+            ],
+            "blick": [
+              0,
+              0.5,
+              -3.9
+            ],
+            "fov": 50
+          },
+          "uebergang": "weissblitz",
+          "notiz": "Teich friert zu"
+        },
+        {
+          "von": "S11~Enten",
+          "kamera": {
+            "pos": [
+              -5.6,
+              0.7,
+              -0.9
+            ],
+            "blick": [
+              -3.0,
+              0.3,
+              -3.6
+            ],
+            "fov": 50
+          },
+          "notiz": "Enten fahren Schlittschuh"
+        }
       ]
     },
     {
       "id": "supermarkt",
       "von": "S12",
-      "ort": { "name": "supermarkt", "truhen": 1 },
+      "ort": {
+        "name": "supermarkt",
+        "truhen": 0
+      },
       "licht": "innen_gemuetlich",
       "figuren": {
-        "brummi": { "pos": [2.25, 0, 0.6], "richtung": 60, "ausdruck": "verliebt", "blick": "kuehltruhe" }
+        "brummi": {
+          "pos": [
+            3.2,
+            0,
+            1.0
+          ],
+          "richtung": 180,
+          "ausdruck": "verliebt"
+        }
       },
       "requisiten": [
-        { "id": "kuehltruhe", "typ": "tiefkuehltruhe", "pos": [3.6, 0, -0.3], "richtung": 90, "breite": 2.4 }
+        {
+          "id": "liebe",
+          "typ": "tiefkuehltruhe",
+          "pos": [
+            3.3,
+            0,
+            -1.0
+          ],
+          "richtung": 0,
+          "breite": 2.0
+        }
       ],
       "aktionen": [
-        { "wer": "brummi", "was": "brummen", "von": "S14", "dauer": 0.85, "staerke": 1.5 },
-        { "wer": "brummi", "ausdruck": "den_traenen_nah", "von": "S14~zurueckgebrummt" }
+        {
+          "wer": "brummi",
+          "was": "brummen",
+          "von": "S14",
+          "dauer": 0.9,
+          "staerke": 1.5
+        },
+        {
+          "wer": "brummi",
+          "ausdruck": "den_traenen_nah",
+          "von": "S14~zurueckgebrummt"
+        }
       ],
       "effekte": [
-        { "typ": "herzen", "an": "brummi", "von": "S12+0.2", "bis": "S14", "anzahl": 16 },
-        { "typ": "kaelte", "an": "kuehltruhe", "von": "S13", "dauer": 1.8, "staerke": 0.6 },
-        { "typ": "noten", "an": "brummi.oben", "von": "S14", "dauer": 0.9, "anzahl": 8 }
+        {
+          "typ": "herzen",
+          "an": "brummi",
+          "von": "S12+0.1",
+          "bis": "S14",
+          "anzahl": 16
+        },
+        {
+          "typ": "oeffnen",
+          "requisit": "liebe",
+          "von": "S13+0.1",
+          "dauer": 0.6
+        },
+        {
+          "typ": "kaelte",
+          "an": "liebe",
+          "von": "S13+0.2",
+          "dauer": 1.8,
+          "staerke": 0.8
+        },
+        {
+          "typ": "funkeln",
+          "an": "liebe",
+          "von": "S13",
+          "dauer": 1.6
+        },
+        {
+          "typ": "noten",
+          "an": "brummi.oben",
+          "von": "S14",
+          "dauer": 1.0,
+          "anzahl": 8
+        }
       ],
       "einstellungen": [
-        { "kamera": { "preset": "nah", "ziel": "brummi", "bewegung": "ranfahren" }, "notiz": "verliebt" },
-        { "von": "S13", "kamera": { "preset": "detail", "ziel": "kuehltruhe", "bewegung": "schnell_ran" }, "notiz": "in eine Tiefkühltruhe" },
-        { "von": "S14", "kamera": { "ansicht": "truhen" }, "notiz": "Brummi brummt, die Truhe schweigt" },
-        { "von": "S14~zurueckgebrummt", "kamera": { "preset": "gross", "ziel": "brummi" } }
+        {
+          "kamera": {
+            "pos": [
+              3.0,
+              1.35,
+              -0.25
+            ],
+            "blick": [
+              3.2,
+              1.15,
+              1.0
+            ],
+            "fov": 50,
+            "bewegung": "ranfahren"
+          },
+          "notiz": "Im Supermarkt hat er sich verliebt"
+        },
+        {
+          "von": "S13",
+          "kamera": {
+            "pos": [
+              2.6,
+              1.6,
+              2.2
+            ],
+            "blick": [
+              3.3,
+              0.6,
+              -1.0
+            ],
+            "fov": 48,
+            "bewegung": "schnell_ran"
+          },
+          "notiz": "… in eine Tiefkühltruhe (über Brummis Schulter)"
+        },
+        {
+          "von": "S14",
+          "kamera": {
+            "pos": [
+              3.5,
+              1.2,
+              -2.8
+            ],
+            "blick": [
+              3.2,
+              1.0,
+              1.0
+            ],
+            "fov": 50
+          },
+          "notiz": "Brummi brummt, die Truhe schweigt"
+        },
+        {
+          "von": "S14~zurueckgebrummt",
+          "kamera": {
+            "pos": [
+              3.2,
+              1.3,
+              -0.1
+            ],
+            "blick": [
+              3.2,
+              1.22,
+              1.0
+            ],
+            "fov": 45
+          },
+          "notiz": "… nicht zurückgebrummt"
+        }
       ]
     },
     {
       "id": "markt",
       "von": "S15",
-      "ort": "marktplatz",
-      "licht": "goldene_stunde",
+      "ort": {
+        "name": "marktplatz",
+        "uhrzeit": "15:00",
+        "tauben": false
+      },
+      "licht": "tag",
       "figuren": {
-        "brummi":   { "pos": [-19.5, 0, 1.6], "richtung": 90, "ausdruck": "lecker" },
-        "lotta":    { "pos": [-21.0, 0, 3.2], "richtung": 90, "ausdruck": "entschlossen" },
-        "ben":      { "pos": [-22.2, 0, 4.0], "richtung": 90, "ausdruck": "lachen" },
-        "emil":     { "pos": [-22.6, 0, 2.4], "richtung": 90, "ausdruck": "wow" },
-        "schnurri": { "pos": [-24.0, 0, 3.4], "richtung": 90, "ausdruck": "lachen" },
-        "pinki":    { "pos": [-23.6, 0, 4.9], "richtung": 90, "ausdruck": "freude" }
+        "brummi": {
+          "pos": [
+            5.6,
+            0,
+            -5.5
+          ],
+          "richtung": 0,
+          "ausdruck": "lecker"
+        }
       },
       "requisiten": [
-        { "id": "wagen", "typ": "eiswagen", "pos": [-12, 0, 0.5], "richtung": 90, "text": "EIS" }
+        {
+          "id": "wagen",
+          "typ": "eiswagen",
+          "pos": [
+            7.5,
+            0,
+            -6.0
+          ],
+          "richtung": 0,
+          "text": "EIS"
+        }
       ],
       "aktionen": [
-        { "wer": "brummi", "was": "jagen", "ziel": [14, 0, 1.6], "von": "S15", "bis": "S17" },
-        { "wer": "lotta", "was": "rennen_zu", "ziel": [-6.0, 0, 3.2], "von": "S16-0.4", "bis": "S17" },
-        { "wer": "ben", "was": "rennen_zu", "ziel": [-7.2, 0, 4.0], "von": "S16-0.4", "bis": "S17" },
-        { "wer": "emil", "was": "rennen_zu", "ziel": [-7.6, 0, 2.4], "von": "S16-0.4", "bis": "S17" },
-        { "wer": "schnurri", "was": "rennen_zu", "ziel": [-9.0, 0, 3.4], "von": "S16-0.4", "bis": "S17" },
-        { "wer": "pinki", "was": "rennen_zu", "ziel": [-8.6, 0, 4.9], "von": "S16-0.4", "bis": "S17" }
+        {
+          "wer": "brummi",
+          "was": "jagen",
+          "ziel": [
+            5.6,
+            0,
+            6.0
+          ],
+          "von": "S15",
+          "bis": "S16"
+        }
       ],
       "effekte": [
-        { "typ": "bewegen", "requisit": "wagen", "nach": [22, 0, 0.5], "von": "S15", "bis": "S17", "verlauf": "linear" },
-        { "typ": "noten", "an": "wagen", "von": "S15", "bis": "S17" },
-        { "typ": "tempo_linien", "an": "brummi", "von": "S15", "dauer": 2.4 }
+        {
+          "typ": "bewegen",
+          "requisit": "wagen",
+          "nach": [
+            7.5,
+            0,
+            8.0
+          ],
+          "von": "S15",
+          "bis": "S16",
+          "verlauf": "linear"
+        },
+        {
+          "typ": "noten",
+          "an": "wagen",
+          "von": "S15",
+          "bis": "S16"
+        },
+        {
+          "typ": "tempo_linien",
+          "an": "brummi",
+          "von": "S15",
+          "bis": "S16"
+        }
       ],
       "einstellungen": [
-        { "kamera": { "preset": "nah", "ziel": "brummi" }, "notiz": "Brummi jagt den Eiswagen" },
-        { "von": "S15~quer", "kamera": { "ansicht": "quer" }, "notiz": "quer über den Marktplatz" },
-        { "von": "S16", "kamera": { "preset": "halbtotale", "ziel": ["lotta", "ben", "emil", "schnurri", "pinki"] }, "notiz": "alle hinterher" }
+        {
+          "kamera": {
+            "pos": [
+              5.2,
+              1.0,
+              5.6
+            ],
+            "blick": [
+              6.6,
+              1.2,
+              -3.0
+            ],
+            "fov": 45
+          },
+          "notiz": "Dann hat er den Eiswagen …"
+        },
+        {
+          "von": "S15~Marktplatz",
+          "kamera": {
+            "pos": [
+              -1.5,
+              6.5,
+              9.5
+            ],
+            "blick": [
+              6.8,
+              0.8,
+              0.5
+            ],
+            "fov": 50
+          },
+          "notiz": "… quer über den Marktplatz gejagt"
+        }
+      ]
+    },
+    {
+      "id": "markt_kinder",
+      "von": "S16",
+      "ort": {
+        "name": "marktplatz",
+        "uhrzeit": "15:00",
+        "tauben": false
+      },
+      "licht": "tag",
+      "figuren": {
+        "lotta": {
+          "pos": [
+            5.0,
+            0,
+            -6.2
+          ],
+          "richtung": 0,
+          "ausdruck": "entschlossen"
+        },
+        "ben": {
+          "pos": [
+            3.7,
+            0,
+            -7.4
+          ],
+          "richtung": 0,
+          "ausdruck": "lachen"
+        },
+        "emil": {
+          "pos": [
+            6.5,
+            0,
+            -7.6
+          ],
+          "richtung": 0,
+          "ausdruck": "wow"
+        },
+        "schnurri": {
+          "pos": [
+            3.2,
+            0,
+            -5.6
+          ],
+          "richtung": 0,
+          "ausdruck": "jubel"
+        },
+        "pinki": {
+          "pos": [
+            8.0,
+            0,
+            -5.9
+          ],
+          "richtung": 0,
+          "ausdruck": "freude"
+        }
+      },
+      "aktionen": [
+        {
+          "wer": "lotta",
+          "was": "rennen_zu",
+          "ziel": [
+            5.0,
+            0,
+            -0.6
+          ],
+          "von": "S16",
+          "bis": "S17"
+        },
+        {
+          "wer": "ben",
+          "was": "rennen_zu",
+          "ziel": [
+            3.7,
+            0,
+            -1.8
+          ],
+          "von": "S16",
+          "bis": "S17"
+        },
+        {
+          "wer": "emil",
+          "was": "rennen_zu",
+          "ziel": [
+            6.5,
+            0,
+            -2.0
+          ],
+          "von": "S16",
+          "bis": "S17"
+        },
+        {
+          "wer": "schnurri",
+          "was": "rennen_zu",
+          "ziel": [
+            3.2,
+            0,
+            0.0
+          ],
+          "von": "S16",
+          "bis": "S17"
+        },
+        {
+          "wer": "pinki",
+          "was": "rennen_zu",
+          "ziel": [
+            8.0,
+            0,
+            -0.3
+          ],
+          "von": "S16",
+          "bis": "S17"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              5.4,
+              1.2,
+              3.4
+            ],
+            "blick": [
+              5.2,
+              0.8,
+              -3.5
+            ],
+            "fov": 46
+          },
+          "notiz": "Und alle Kinder mit ihren Möbeln hinterher"
+        }
       ]
     },
     {
       "id": "abend",
       "von": "S17",
       "ort": "strasse_vorstadt",
-      "licht": { "stimmung": "sonnenuntergang", "wechsel": [{ "zu": "daemmerung", "von": "S18.ende", "dauer": 1.5 }] },
+      "licht": "sonnenuntergang",
       "figuren": {
-        "lotta":  { "spot": "stufe2", "ausdruck": "traurig" },
-        "brummi": { "pos": [0.85, 0, -2.6], "richtung": -10, "ausdruck": "stolz", "sichtbar": false },
-        "ben":    { "pos": [-2.2, 0, 2.0], "richtung": 20, "ausdruck": "lecker" },
-        "emil":   { "pos": [-0.9, 0, 2.3], "richtung": -10, "ausdruck": "lachen" }
+        "lotta": {
+          "spot": "stufe2",
+          "ausdruck": "traurig"
+        },
+        "brummi": {
+          "pos": [
+            0.95,
+            0,
+            -3.95
+          ],
+          "richtung": -20,
+          "ausdruck": "stolz",
+          "sichtbar": false
+        }
       },
-      "requisiten": [
-        { "id": "eis_ben", "typ": "eis", "an": "ben.hand_rechts", "kugeln": 3 },
-        { "id": "eis_emil", "typ": "eis", "an": "emil.hand_links", "kugeln": 2, "farben": ["#9fe8c8", "#f6a5c0"] },
-        { "id": "leute", "typ": "menge", "pos": [-1.2, 0, 4.4], "richtung": 180, "anzahl": 26, "breite": 12, "tiefe": 3, "stil": "jubeln", "kinder": 0.7 }
+      "texte": [
+        {
+          "flaeche": "plakat",
+          "text": "VERMISST: BRUMMI"
+        }
       ],
       "aktionen": [
-        { "wer": "brummi", "was": "erscheinen", "von": "S17~ploetzlich-0.1" },
-        { "wer": "lotta", "ausdruck": "wow", "von": "S17~ploetzlich+0.15" },
-        { "wer": "lotta", "was": "aufstehen", "von": "S17~ploetzlich+0.45" },
-        { "wer": "brummi", "was": "jubeln", "von": "S18", "dauer": 1.5 },
-        { "wer": "lotta", "ausdruck": "jubel", "von": "S18" },
-        { "wer": "ben", "was": "essen", "von": "S18~fuer", "dauer": 1.3 },
-        { "wer": "emil", "was": "jubeln", "von": "S18~fuer", "dauer": 1.3 },
-        { "wer": "brummi", "ausdruck": "stolz", "von": "S19" },
-        { "wer": "lotta", "was": "jubeln", "von": "S19", "dauer": 1.6 }
-      ],
-      "effekte": [
-        { "typ": "lichtblitz", "an": "brummi.brust", "von": "S18" },
-        { "typ": "funkeln", "an": "brummi", "von": "S18", "dauer": 1.4 },
-        { "typ": "konfetti", "an": "brummi", "von": "S19", "staerke": 1.2 },
-        { "typ": "feuerwerk", "pos": [0, 4, -4], "von": "S19", "dauer": 2.2, "raketen": 5, "hoehe": 9, "breite": 10 }
+        {
+          "wer": "brummi",
+          "was": "erscheinen",
+          "von": "S17~ploetzlich-0.1"
+        },
+        {
+          "wer": "lotta",
+          "ausdruck": "wow",
+          "von": "S17~ploetzlich+0.1"
+        }
       ],
       "einstellungen": [
-        { "kamera": { "ansicht": "haus2" }, "notiz": "Am Abend … plötzlich vor unserer Tür" },
-        { "von": "S17~ploetzlich+0.35", "kamera": { "preset": "gross", "ziel": "lotta" } },
-        { "von": "S18", "kamera": { "preset": "nah", "ziel": "brummi", "bewegung": "ranfahren" }, "uebergang": "weissblitz", "notiz": "bis oben hin voller Eis" },
-        { "von": "S18~fuer", "kamera": { "preset": "halbtotale", "ziel": ["ben", "emil"] }, "notiz": "für die ganze Straße" },
-        { "von": "S19", "kamera": { "preset": "frosch", "ziel": "brummi" }, "notiz": "Held der Stadt" }
+        {
+          "kamera": {
+            "preset": "nah",
+            "ziel": "lotta",
+            "bewegung": "ranfahren"
+          },
+          "notiz": "Am Abend … (Lotta wartet traurig auf der Treppe)"
+        },
+        {
+          "von": "S17~ploetzlich",
+          "kamera": {
+            "pos": [
+              0.35,
+              1.05,
+              -0.7
+            ],
+            "blick": [
+              0.45,
+              0.8,
+              -4.6
+            ],
+            "fov": 50
+          },
+          "notiz": "… stand Brummi plötzlich vor unserer Tür"
+        }
+      ]
+    },
+    {
+      "id": "eis",
+      "von": "S18",
+      "ort": "strasse_vorstadt",
+      "licht": "sonnenuntergang",
+      "figuren": {
+        "brummi_voll": {
+          "pos": [
+            0.95,
+            0,
+            -3.95
+          ],
+          "richtung": -20,
+          "ausdruck": "stolz"
+        },
+        "lotta": {
+          "pos": [
+            -0.1,
+            0,
+            -3.5
+          ],
+          "richtung": 25,
+          "ausdruck": "jubel"
+        },
+        "oma": {
+          "pos": [
+            -5.0,
+            0,
+            3.6
+          ],
+          "richtung": -95,
+          "ausdruck": "lecker"
+        },
+        "ben": {
+          "pos": [
+            -4.4,
+            0,
+            2.2
+          ],
+          "richtung": -75,
+          "ausdruck": "lecker"
+        },
+        "emil": {
+          "pos": [
+            -3.4,
+            0,
+            3.0
+          ],
+          "richtung": -95,
+          "ausdruck": "lachen"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "eis_ben",
+          "typ": "eis",
+          "an": "ben.hand_rechts",
+          "kugeln": 3
+        },
+        {
+          "id": "eis_emil",
+          "typ": "eis",
+          "an": "emil.hand_links",
+          "kugeln": 2,
+          "farben": [
+            "#9fe8c8",
+            "#f6a5c0"
+          ]
+        },
+        {
+          "id": "eis_oma",
+          "typ": "eis",
+          "an": "oma.hand_rechts",
+          "kugeln": 3,
+          "farben": [
+            "#fff3c4",
+            "#8b5a3c",
+            "#f6a5c0"
+          ]
+        },
+        {
+          "id": "leute",
+          "typ": "menge",
+          "pos": [
+            0.8,
+            0,
+            3.0
+          ],
+          "richtung": -90,
+          "anzahl": 22,
+          "breite": 4.5,
+          "tiefe": 5,
+          "stil": "jubeln",
+          "kinder": 0.7
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "brummi_voll",
+          "was": "hopsen",
+          "von": "S18+0.1",
+          "dauer": 1.0,
+          "hoehe": 0.12
+        },
+        {
+          "wer": "ben",
+          "was": "essen",
+          "von": "S18~ganze",
+          "dauer": 1.4
+        },
+        {
+          "wer": "oma",
+          "was": "essen",
+          "von": "S18~ganze+0.2",
+          "dauer": 1.3
+        },
+        {
+          "wer": "emil",
+          "was": "jubeln",
+          "von": "S18~ganze",
+          "dauer": 1.3
+        },
+        {
+          "wer": "lotta",
+          "was": "jubeln",
+          "von": "S19",
+          "dauer": 1.6
+        },
+        {
+          "wer": "brummi_voll",
+          "was": "jubeln",
+          "von": "S19",
+          "dauer": 1.5
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "funkeln",
+          "an": "brummi_voll",
+          "von": "S18",
+          "dauer": 1.4
+        },
+        {
+          "typ": "kaelte",
+          "an": "brummi_voll",
+          "von": "S18",
+          "dauer": 1.6,
+          "staerke": 0.7
+        },
+        {
+          "typ": "konfetti",
+          "an": "brummi_voll",
+          "von": "S19",
+          "staerke": 1.2
+        },
+        {
+          "typ": "feuerwerk",
+          "pos": [
+            0,
+            4,
+            -6
+          ],
+          "von": "S19",
+          "dauer": 2.0,
+          "raketen": 5,
+          "hoehe": 8,
+          "breite": 9
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "preset": "nah",
+            "ziel": "brummi_voll",
+            "bewegung": "ranfahren"
+          },
+          "uebergang": "weissblitz",
+          "notiz": "Bis oben hin voller Eis …"
+        },
+        {
+          "von": "S18~ganze",
+          "kamera": {
+            "pos": [
+              -9.0,
+              1.5,
+              3.8
+            ],
+            "blick": [
+              -3.0,
+              1.0,
+              2.8
+            ],
+            "fov": 50
+          },
+          "notiz": "… für die ganze Straße"
+        },
+        {
+          "von": "S19",
+          "kamera": {
+            "pos": [
+              0.75,
+              0.55,
+              -1.7
+            ],
+            "blick": [
+              0.95,
+              1.3,
+              -3.95
+            ],
+            "fov": 55
+          },
+          "notiz": "Held der Stadt (von unten)"
+        }
+      ]
+    },
+    {
+      "id": "papa",
+      "von": "S20",
+      "ort": "strasse_vorstadt",
+      "licht": "sonnenuntergang",
+      "figuren": {
+        "papa": {
+          "pos": [
+            -0.6,
+            0,
+            -4.3
+          ],
+          "richtung": 15,
+          "ausdruck": "entsetzt"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "bon",
+          "typ": "kassenbon",
+          "an": "papa.hand_rechts",
+          "summe": "9.999,99 €",
+          "laenge": 1.5
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "papa",
+          "ausdruck": "weinen",
+          "von": "S20+0.5"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "muenzen",
+          "pos": [
+            -0.6,
+            2.8,
+            -4.3
+          ],
+          "von": "S20+0.15",
+          "dauer": 1.4
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "preset": "amerikanisch",
+            "ziel": "papa",
+            "bewegung": "schnell_ran"
+          },
+          "notiz": "Bezahlt hat natürlich Papa"
+        }
       ]
     },
     {
       "id": "toaster",
-      "von": "S20",
+      "von": "S21",
       "ort": "strasse_vorstadt",
-      "licht": "daemmerung",
+      "licht": "sonnenuntergang",
       "figuren": {
-        "papa":   { "pos": [-0.9, 0, -3.1], "richtung": 10, "ausdruck": "entsetzt" },
-        "pia":    { "pos": [0.35, 0, -2.0], "richtung": -15, "ausdruck": "jubel" },
-        "toasti": { "pos": [1.2, 0, -1.85], "richtung": -25, "ausdruck": "freude" }
+        "schwester": {
+          "pos": [
+            0.0,
+            0,
+            2.4
+          ],
+          "richtung": 15,
+          "ausdruck": "jubel"
+        },
+        "toasti": {
+          "pos": [
+            0.62,
+            0,
+            2.75
+          ],
+          "richtung": -25,
+          "ausdruck": "freude"
+        },
+        "brummi": {
+          "pos": [
+            -1.05,
+            0,
+            2.1
+          ],
+          "richtung": 25,
+          "ausdruck": "freude"
+        }
       },
-      "requisiten": [
-        { "id": "bon", "typ": "kassenbon", "an": "papa.hand_rechts", "summe": "9.999,99 €", "laenge": 1.4 }
-      ],
       "aktionen": [
-        { "wer": "papa", "ausdruck": "weinen", "von": "S20+0.55" },
-        { "wer": "pia", "was": "jubeln", "von": "S21+0.1", "dauer": 1.5 },
-        { "wer": "toasti", "was": "hopsen", "von": "S21", "dauer": 1.2, "hoehe": 0.2 },
-        { "wer": "toasti", "was": "jubeln", "von": "S21~Toaster", "dauer": 1.0 },
-        { "wer": "toasti", "ausdruck": "frech", "von": "S22-0.2" },
-        { "wer": "toasti", "was": "rennen_zu", "ziel": [12, 0, 2.6], "von": "S22" },
-        { "wer": "pia", "ausdruck": "schock", "von": "S22+0.25" }
+        {
+          "wer": "toasti",
+          "was": "hopsen",
+          "von": "S21",
+          "dauer": 1.2,
+          "hoehe": 0.18
+        },
+        {
+          "wer": "schwester",
+          "was": "jubeln",
+          "von": "S21+0.1",
+          "dauer": 1.4
+        },
+        {
+          "wer": "toasti",
+          "was": "jubeln",
+          "von": "S21~Toaster",
+          "dauer": 1.0
+        },
+        {
+          "wer": "toasti",
+          "ausdruck": "frech",
+          "von": "S22-0.3"
+        },
+        {
+          "wer": "toasti",
+          "was": "rennen_zu",
+          "ziel": [
+            14,
+            0,
+            3.6
+          ],
+          "von": "S22+0.1"
+        },
+        {
+          "wer": "schwester",
+          "ausdruck": "schock",
+          "von": "S22+0.3"
+        },
+        {
+          "wer": "brummi",
+          "ausdruck": "schock",
+          "von": "S22+0.35"
+        },
+        {
+          "wer": "schwester",
+          "was": "zeigen",
+          "ziel": [
+            8,
+            0.5,
+            3.6
+          ],
+          "von": "S22+0.5",
+          "dauer": 1.3
+        }
       ],
       "effekte": [
-        { "typ": "muenzen", "pos": [-0.9, 2.6, -3.1], "von": "S20+0.2", "dauer": 1.4 },
-        { "typ": "staubwolke", "pos": [1.3, 0, -1.8], "von": "S22+0.1" },
-        { "typ": "tempo_linien", "an": "toasti", "von": "S22+0.2", "dauer": 2.0 }
+        {
+          "typ": "staubwolke",
+          "pos": [
+            0.75,
+            0,
+            2.8
+          ],
+          "von": "S22+0.15"
+        },
+        {
+          "typ": "tempo_linien",
+          "an": "toasti",
+          "von": "S22+0.2",
+          "dauer": 1.5
+        }
       ],
       "einstellungen": [
-        { "kamera": { "preset": "nah", "ziel": "papa", "bewegung": "schnell_ran" }, "notiz": "Bezahlt hat natürlich Papa" },
-        { "von": "S21", "kamera": { "preset": "amerikanisch", "ziel": ["pia", "toasti"] } },
-        { "von": "S21~Toaster", "kamera": { "preset": "gross", "ziel": "toasti" } },
-        { "von": "S22", "kamera": { "preset": "halbtotale", "ziel": "toasti" }, "notiz": "… und der ist gerade abgehauen" }
+        {
+          "kamera": {
+            "pos": [
+              0.45,
+              0.85,
+              4.55
+            ],
+            "blick": [
+              0.3,
+              0.6,
+              2.55
+            ],
+            "fov": 52
+          },
+          "notiz": "Meine kleine Schwester …"
+        },
+        {
+          "von": "S21~Toaster",
+          "kamera": {
+            "preset": "gross",
+            "ziel": "toasti"
+          },
+          "notiz": "… hat einen Toaster bekommen"
+        },
+        {
+          "von": "S22",
+          "kamera": {
+            "pos": [
+              -0.2,
+              1.05,
+              5.6
+            ],
+            "blick": [
+              -0.45,
+              0.85,
+              2.3
+            ],
+            "fov": 50,
+            "folgen": false
+          },
+          "notiz": "Und der ist gerade abgehauen."
+        }
       ]
     }
   ],
-  "ende": { "uebergang": "schwarzblende", "dauer": 0.6 }
+  "ende": {
+    "uebergang": "schwarzblende",
+    "dauer": 0.7
+  }
 }

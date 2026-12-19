@@ -19,3 +19,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-19 22:19 UTC: Stündlichen Auftrag „Automatisch weitermachen (Rryum)“ angelegt (trig_01ACcVt8w6tg6Scct3oWex8C, feuert um :18)
 - 2026-12-19 22:20 UTC: Besitzer hat neue Animations-Ideen gefunden und möchte künftig Higgsfield nutzen – gemeinsam anschauen, wenn er zu Hause ist
 - 2026-12-19 22:25 UTC: 3 Beispielvideos für Anime-Kämpfe analysiert, Konzept mit 8 eigenen Kämpfern und 4 Duellen in gehirn/anime-kaempfe.md
+- 2026-12-19 22:28 UTC: Besitzer will alles auf einmal fertig zum Ansehen: Trend-Recherche gestartet; danach Trend-Videos + Klötzchen-Anime-Kampf-Prototyp; Kopieren fremder Videos abgelehnt (nur Trend-Formate)
