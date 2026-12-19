@@ -1,84 +1,102 @@
-# Studio – tägliche Roblox-Story-Shorts (Autopilot für „Rryum“)
+# Studio – der Autopilot für „Rryum“ (animierte Klötzchen-Shorts)
 
-- **Einrichtung (einmalig):** [SETUP.md](SETUP.md) – Gameplay-Release, Google-Schlüssel,
-  YouTube-Zugang, Eintragen in Claude.
-- **Täglicher Lauf:** [DAILY.md](DAILY.md) – das Runbook, das Claude beim „Tageslauf“
-  Schritt für Schritt abarbeitet.
-- **Studio-Szenen (optional):** [szenen/ANLEITUNG.md](szenen/ANLEITUNG.md) – eigene Szenen in
-  Roblox Studio bauen und aufnehmen (in Claude Desktop mit dem Skill `roblox-szenen`). Ohne
-  Szenen läuft alles wie bisher mit Gameplay.
+Jeden Tag ein neues Short: eine eigene, verrückte Geschichte aus der Klötzchen-Stadt Eckhausen –
+kostenlose Erzählstimme, Animation aus einem Drehbuch, Untertitel Wort für Wort, 1080 × 1920, unter
+60 Sekunden. Alles läuft automatisch in der Cloud.
 
-## Ablauf pro Tag
+- **Einrichtung:** [SETUP.md](SETUP.md) – zum Start ist nichts nötig; Google, Gameplay und Studio-Szenen
+  sind freiwillig.
+- **Täglicher Lauf:** [DAILY.md](DAILY.md) – das Runbook, das Claude Schritt für Schritt abarbeitet
+  (geplant zweimal am Tag in der Sitzung „Rryum Tageslauf“, oder auf „Mach jetzt ein Video“).
+- **Inhalt:** [FORMAT.md](FORMAT.md) (Regelbuch für gute Videos) · [ideen.md](ideen.md) (Ideen-Liste) ·
+  [anim/DREHBUCH.md](anim/DREHBUCH.md) (Drehbücher schreiben) · [anim/KATALOG.md](anim/KATALOG.md) (alle
+  Orte, Figuren, Requisiten, Effekte – automatisch erzeugt).
+- **Google (freiwillig):** [GOOGLE-VERBINDEN.md](GOOGLE-VERBINDEN.md) – Anleitung für den Besitzer.
+- **Arbeitsgehirn:** [../gehirn/README.md](../gehirn/README.md) – Stand, Entscheidungen, Varianten,
+  Erfahrungen, Verlauf.
 
-1. **Trends:** Metadaten (Titel, Tags, Zahlen, Top-Kommentare) der gerade am schnellsten
-   wachsenden Shorts lesen und daraus nur abstrakte Muster ableiten – nie fremde Videos
-   herunterladen oder Inhalte übernehmen.
-2. **Geschichte:** die nächste eigene Geschichte aus `stories/` (`queue.py`); die
-   Warteschlange wird mit neuen, eigenen Geschichten aufgefüllt, jede mit einem Szenen-Plan
-   in `szenen/`. Vorher ein Abgleich mit den letzten Uploads des Kanals, damit nichts doppelt
-   hochgeladen wird. Liegt für eine Geschichte eine Studio-Aufnahme vor, kommt sie zuerst;
-   für Studio reservierte Geschichten ohne Aufnahme warten.
-3. **Stimme → Video → Qualitätskontrolle → Upload**, Eintrag in `published.json`, Commit.
-4. **Montags:** Wochenbericht mit den Zahlen unserer Videos.
+## Ablauf eines Videos
 
-## Skripte
+1. Stand holen, Arbeitsgehirn lesen – ein unterbrochener Lauf wird fortgesetzt, nicht wiederholt.
+2. Optional: Trends (nur Metadaten) und eigene Zahlen.
+3. Geschichte: die nächste aus der Warteschlange (`queue.py`; zuerst `reihenfolge.json`) oder eine neue
+   aus `ideen.md` – mit Varianten aus `gehirn/varianten.md`, damit jedes Video anders wird.
+4. Stimme mit echten Satzzeiten → Drehbuch → Animationsfilm → Schnitt mit Ein-Wort-Untertiteln →
+   Kontrolle (Zahlen und Bilder).
+5. **Ohne Google:** Übergabe – das Video kommt in die Claude-App, der Besitzer lädt es mit der
+   YouTube-App hoch. **Mit Google:** Upload auf den Kanal.
+6. Nach jedem Schritt speichern (Commit + Push nach `main`, sonst Sicherungszweig `arbeit/tageslauf`).
 
-Alle laufen mit `python3 studio/<name>.py`, brauchen nur die Python-Standardbibliothek und
-zeigen mit `--help` ihre Optionen.
+## Programme
 
-| Skript | Aufgabe | braucht |
+Python-Skripte laufen mit `python3 studio/<name>.py`, brauchen nur die Standardbibliothek und zeigen mit
+`--help` ihre Optionen.
+
+| Programm | Aufgabe | braucht |
 |---|---|---|
-| `fetch_gameplay.py` | lädt das eigene Gameplay aus dem GitHub-Release „gameplay“ nach `gameplay/`; mit `--tag szenen` die Studio-Aufnahmen nach `aufnahmen/` | – |
-| `queue.py` | Warteschlange: Status jeder Geschichte (bereit / reserviert / Aufnahme vorhanden), nächste Geschichte, freie Nummer, letzter Upload, nötige neue Geschichten (`--json`); `--timings` = geschätzte Satz-Zeiten für Szenen-Pläne | – |
-| `trends.py` | Trendbericht `trends/JJJJ-MM-TT.json` (nur Metadaten über die YouTube Data API) | `GOOGLE_API_KEY` |
-| `tts.py` | deutsche Stimme als MP3 (Google Cloud Text-to-Speech) | `GOOGLE_API_KEY` |
-| `make_video.py` | 1080×1920-Short aus Gameplay oder einer Studio-Aufnahme (`--scene`, erkennt die Magenta-Klappen), Stimme, großen Untertiteln und Hook-Text | ffmpeg |
-| `yt_auth.py` | prüft den YouTube-Zugang (OAuth); gemeinsame Hilfe für `upload.py` und `stats.py` | `YT_*` |
-| `upload.py` | lädt das Video auf den Kanal hoch und trägt es in `published.json` ein | `YT_*` |
+| `queue.py` | Warteschlange: Reihenfolge (`reihenfolge.json` → neue → „alt“), Status, ob es ein Drehbuch gibt, nächste Geschichte, freie Nummer, letzter Upload oder letzte Übergabe, nötige neue Geschichten (`--json`); `--timings` = geschätzte Satzzeiten | – |
+| `tts.py` | Erzählstimme als MP3 – kostenlos mit Piper (`de_DE-thorsten-medium`), Google nur mit `"stimme": "google"`; `--zeiten` = echte Satzzeiten, `--vorbereiten` = Stimme einrichten | ffmpeg; lädt die Stimme einmalig nach `~/.cache/rryum/` |
+| `piper_sprechen.py` | Helfer von `tts.py`, läuft in der eigenen Piper-Umgebung; `--phonemize` zeigt die Aussprache neuer Namen | – |
+| `anim/render.cjs` | Drehbuch → stummer Animationsfilm 1080 × 1920; `--pruefen`, `--vorschau` (Kontaktbogen), `--bild`, `--worker` (`node studio/anim/render.cjs --hilfe`) | Node, Playwright/Chromium (im Container), `npm ci` in `anim/` |
+| `make_video.py` | fertiges Short: Film + Stimme + Ein-Wort-Untertitel (`--film --zeiten --captions wort`); auch Gameplay (`--gameplay`) oder Studio-Aufnahme (`--scene`) | ffmpeg |
+| `uebergabe.py` | Übergabe ohne Google: Eintrag in `published.json`, Schritte und Texte für die YouTube-App (`--nur-text` zeigt nur den Text) | – |
+| `upload.py` | Upload auf den Kanal + Eintrag in `published.json`; `--abgleich` gleicht mit dem Kanal ab | `YT_*` |
+| `google_check.py` | prüft den Google-Zugang Teil für Teil und sagt, was zu wiederholen ist – zeigt nie Werte | `YT_*`, `GOOGLE_API_KEY` |
+| `yt_auth.py` | Anmeldung bei YouTube (gemeinsam für die anderen); allein: Kanal prüfen | `YT_*` |
 | `stats.py` | Zahlen unserer Videos für den Wochenbericht | `YT_*` |
+| `trends.py` | Trendbericht – nur Metadaten, nie fremde Videos | `GOOGLE_API_KEY` |
+| `fetch_gameplay.py` | lädt das Release „gameplay“ nach `gameplay/`, mit `--tag szenen` die Studio-Aufnahmen nach `aufnahmen/` | – |
+| `gehirn.py` | Arbeitsgehirn: `entscheidung`, `gelernt`, `verlauf` eintragen, `suchen`, `zeigen`, `varianten` prüfen (lehnt alles ab, was wie ein Schlüssel aussieht) | – |
+| `sicherung.sh` | `bash studio/sicherung.sh arbeit/<thema>` – Zwischenstand auf einen Sicherungszweig, ohne den Arbeitsstand zu ändern | git |
 
-`YT_*` = `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. Alle Werte stehen nur in
-den Umgebungsvariablen der Cloud-Umgebung (siehe SETUP.md, Abschnitt H) und werden nie
-ausgegeben.
-
-Offline-Tests (ohne Schlüssel, ohne Netzwerk): `python3 studio/tests/test_upload.py`
-(Anmeldung, Upload, Statistik gegen einen lokalen Test-Server),
-`python3 studio/tests/test_queue.py` (Warteschlange, Satz-Zeiten),
-`python3 studio/tests/test_scene.py` (Klappen-Erkennung und Schnitt mit künstlichen
-Aufnahmen; braucht ffmpeg, dauert 1–2 Minuten) und `python3 studio/trends.py --selftest`.
+`YT_*` = `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. Alle Schlüssel stehen nur in den
+Umgebungsvariablen der Cloud-Umgebung (GOOGLE-VERBINDEN.md, Teil 5) und werden nie ausgegeben.
 
 ## Dateien und Ordner
 
 | Pfad | Inhalt |
 |---|---|
-| `config.json` | Einstellungen: Suchbegriffe, Region, Sichtbarkeit, Kategorie, Warteschlange, maximale Länge |
-| `stories/NNN-*.json` | Geschichten: `{"title","hook","text","description","hashtags":[…]}`; optional `"studio": true` = für eine Studio-Aufnahme reserviert (setzt nur der Nutzer, siehe `CLAUDE.md`) |
-| `szenen/` | Szenen-Pläne `NNN-*.md` zu den Geschichten, Vorlage und Anleitung für Studio-Aufnahmen (werden committet) |
-| `published.json` | Log aller Uploads (Geschichte, Video-ID, Titel, Zeit, Sichtbarkeit) |
-| `trends/` | Trendberichte `JJJJ-MM-TT.json` (fremde API-Daten: nur lokal, per `.gitignore` nie committet, nach 30 Tagen gelöscht) und Notizen `NOTES-JJJJ-MM-TT.md` (werden committet) |
-| `reports/` | Wochenberichte `WEEK-JJJJ-MM-TT.md` (werden committet) und Zahlen `stats-JJJJ-MM-TT.json` von `stats.py` (enthalten IDs aller Kanal-Videos: nur lokal, per `.gitignore` nie committet) |
-| `work/`, `gameplay/`, `aufnahmen/` | nur lokal (Zwischendateien, Gameplay, Studio-Aufnahmen) – werden nie committet |
+| `config.json` | Einstellungen: Sichtbarkeit (`privacy`), „Für Kinder“ (`made_for_kids`), Kategorie, Stimme, Satzpause, `modus` (`animation` oder `gameplay`), Warteschlange (`queue_min`), maximale Länge, Suchbegriffe für Trends |
+| `stories/NNN-*.json` | Geschichten: `title`, `hook`, `text`, `description`, `hashtags`, `varianten`; `"alt": true` = aus der Gameplay-Zeit (001–007, kommen zuletzt); `"studio": true` = für eine Studio-Aufnahme reserviert (setzt nur der Besitzer) |
+| `reihenfolge.json` | Wunsch-Reihenfolge des Besitzers – diese Geschichten kommen zuerst |
+| `drehbuecher/NNN-*.json` | Drehbücher, gleicher Name wie die Geschichte (`000-demo.json` = Beispiel) |
+| `anim/` | Animations-Maschine (Three.js in Headless-Chromium): `render.cjs`, `engine/`, `DREHBUCH.md`, `KATALOG.md`, `katalog/` (Bilder der Orte), `tests/` |
+| `fonts/` | Untertitel-Schrift Lilita One (Lizenz: `OFL.txt`) |
+| `published.json` | alle Uploads und Übergaben (Geschichte, Titel, Zeit, Video-ID oder „übergeben“) |
+| `szenen/` | optional: Szenen-Pläne `NNN-*.md`, `VORLAGE.md`, `ANLEITUNG.md` für Roblox-Studio-Aufnahmen |
+| `trends/` | Trendberichte `JJJJ-MM-TT.json` (fremde API-Daten: nur lokal, nach 30 Tagen gelöscht) und Notizen `NOTES-*.md` (werden committet) |
+| `reports/` | Wochenberichte `WEEK-*.md` (werden committet), Zahlen `stats-*.json` (nur lokal) |
+| `tests/` | Offline-Tests (unten) |
+| `../gehirn/` | Arbeitsgehirn: `stand.md` (mit Abschnitt „Tageslauf“), `KARTE.md`, `varianten.md`, `entscheidungen.md`, `gelernt.md`, `anleitungen.md`, `verlauf.md` |
+| `work/`, `gameplay/`, `aufnahmen/` | nur lokal (Zwischendateien, Gameplay, Studio-Aufnahmen) – nie committen |
 
-## Von Hand (Beispiel)
-
-```bash
-python3 studio/fetch_gameplay.py
-python3 studio/tts.py --story studio/stories/002-luegen-leuchten.json --out work/002.mp3
-python3 studio/make_video.py --story studio/stories/002-luegen-leuchten.json \
-    --voice work/002.mp3 --gameplay gameplay/ --out work/002.mp4 --seed 2
-python3 studio/upload.py --video work/002.mp4 --story studio/stories/002-luegen-leuchten.json
-```
-
-Mit Studio-Aufnahme statt Gameplay (für Geschichten mit `"studio": true`; ohne `--seed`,
-Untertitel automatisch unten):
+## Ein Video von Hand
 
 ```bash
-python3 studio/fetch_gameplay.py --tag szenen --dest aufnahmen
+S=studio/stories/008-moebel-haustier.json; D=studio/drehbuecher/008-moebel-haustier.json
 python3 studio/queue.py
-python3 studio/tts.py --story studio/stories/006-lift-stecken.json --out work/006.mp3
-python3 studio/make_video.py --story studio/stories/006-lift-stecken.json \
-    --voice work/006.mp3 --scene aufnahmen/006.mp4 --out work/006.mp4
+python3 studio/tts.py --story $S --out work/008.mp3 --zeiten work/008.zeiten.json
+node studio/anim/render.cjs --drehbuch $D --zeiten work/008.zeiten.json --pruefen
+node studio/anim/render.cjs --drehbuch $D --zeiten work/008.zeiten.json --vorschau work/008-bogen.jpg
+node studio/anim/render.cjs --drehbuch $D --zeiten work/008.zeiten.json --out work/008-film.mp4
+python3 studio/make_video.py --story $S --voice work/008.mp3 --zeiten work/008.zeiten.json \
+    --film work/008-film.mp4 --captions wort --out work/008.mp4
+python3 studio/uebergabe.py --story $S --video work/008.mp4    # ohne Google
+python3 studio/upload.py --video work/008.mp4 --story $S       # mit Google
 ```
 
-Das Gameplay liegt als Release „gameplay“ in diesem Repository (Dateien bis 2 GB), die
-Studio-Aufnahmen als Release „szenen“ (`NNN.mp4`, NNN = Nummer der Geschichte).
+## Tests (offline, ohne Schlüssel)
+
+```bash
+python3 studio/trends.py --selftest
+python3 studio/tests/test_upload.py        # Upload, Statistik, Abgleich gegen ein nachgebautes Google
+python3 studio/tests/test_google_check.py  # Google-Prüfung (alle Fehlerfälle der Anleitung)
+python3 studio/tests/test_uebergabe.py     # Übergabe ohne Google
+python3 studio/tests/test_queue.py         # Warteschlange, Reihenfolge, Satzzeiten
+python3 studio/tests/test_tts.py           # Stimme (echte Piper-Tests nur, wenn die Stimme schon geladen ist)
+python3 studio/tests/test_film.py          # Schnitt mit Film und Ein-Wort-Untertiteln (braucht ffmpeg)
+python3 studio/tests/test_scene.py         # Schnitt mit Studio-Aufnahmen (braucht ffmpeg, 1–2 Minuten)
+python3 studio/tests/test_baukasten.py     # Baukasten des Skills roblox-szenen
+python3 studio/tests/test_gehirn.py        # Arbeitsgehirn
+(cd studio/anim && npm test)               # Animations-Maschine
+```

@@ -53,8 +53,8 @@ Bei **Befehlen und Technik** gilt dieses Runbook, wo FORMAT.md abweicht (Stimme 
    `ideen.md`, `published.json` und der Fortschritt in `gehirn/stand.md` kommen sofort per Commit und
    Push nach `main`. So setzt der nächste Lauf einen abgebrochenen genau dort fort (Schritt 0.2) und
    macht nichts doppelt. Klappt der Push nicht: Sicherungszweig `arbeit/tageslauf`.
-9. **Abbruch** heißt: keine weiteren Arbeitsschritte. Ist etwas entstanden, das noch nicht gespeichert
-   ist, und in jedem Fall: Schritt 9 (mit Status `abgebrochen` und Grund), dann der Abschluss.
+9. **Abbruch** heißt: keine weiteren Arbeitsschritte – nur noch Schritt 9 (Status `abgebrochen: GRUND`;
+   er speichert auch, was schon entstanden ist) und der Abschluss.
 10. **Zeit:** Der ganze Lauf soll in etwa 2 Stunden fertig sein, ein Film braucht beim Rendern höchstens
     40 Minuten. Wird es knapp: heute kein Video (Regel 6) – Gespeichertes bleibt für morgen.
 11. **Arbeitsgehirn:** Der Tageslauf liest `gehirn/stand.md` (Schritt 0.2) und schreibt nur: seinen
@@ -87,7 +87,7 @@ Arbeitssitzungen, und getrennte Stellen lassen sich beim Push ohne Konflikt zusa
 ```markdown
 ## Tageslauf
 *Gehört dem Tageslauf (`studio/DAILY.md`) – beim Neuschreiben von stand.md bitte stehen lassen.*
-- **Lauf:** DATUM, HH:MM UTC (geplant | selbst gestartet) · **Status:** läuft | fertig | kein Video: GRUND | abgebrochen: GRUND
+- **Lauf:** DATUM (geplant | selbst gestartet; fortgesetzt), zuletzt gespeichert HH:MM UTC · **Status:** läuft | fertig | kein Video: GRUND | abgebrochen: GRUND
 - **Modus:** ÜBERGABE | UPLOAD
 - **Geschichte:** STORY „TITEL“ (Idee NN | eigene Idee) · **Varianten:** VARIANTEN
 - **Erledigt bis Schritt:** N (was) · **Weiter mit:** Schritt N+1
@@ -104,6 +104,8 @@ for p in studio/stories studio/drehbuecher studio/ideen.md studio/reihenfolge.js
   if [ -e "$p" ]; then git add -- "$p"; fi
 done
 git reset -q -- work gameplay aufnahmen studio/anim/node_modules
+geheim=$(git diff --cached --name-only --diff-filter=AM | xargs -r grep -IlE 'AIza[0-9A-Za-z_-]{30,}|GOCSPX-[0-9A-Za-z_-]{10,}|ya29\.[0-9A-Za-z_-]{20,}|1//0[0-9A-Za-z_-]{20,}' 2>/dev/null)
+if [ -n "$geheim" ]; then echo "ABBRUCH – sieht aus wie ein Schlüssel: $geheim"; git reset -q; fi
 if git diff --cached --quiet; then echo "nichts Neues zu speichern"; else
 git commit -q -F - <<'EOF'
 Tageslauf DATUM: NACHRICHT
@@ -113,7 +115,9 @@ fi
 
 Die Nachricht steht in einem Here-Doc, damit Anführungszeichen, `$` oder Emojis im Titel nicht stören.
 Verlangen die Anweisungen deiner Sitzung Zusatzzeilen in Commits (z. B. `Co-Authored-By`), häng sie
-nach einer Leerzeile an.
+nach einer Leerzeile an. Zeigt der Block `ABBRUCH – sieht aus wie ein Schlüssel`: nichts committen,
+nichts pushen, kein weiteres Speichern (auch nicht in Schritt 9) – sofort Abbruch (Regel 1) und im
+Abschluss die Datei nennen; eine Arbeitssitzung prüft sie.
 
 **3. Push nach `main`** – bis zu 4 Wiederholungen mit Wartezeit, **nie force-push**; klappt es nicht,
 kommt der Stand auf den Sicherungszweig (ändert nichts am Arbeitsstand, nie nach `main`):
@@ -133,8 +137,6 @@ if [ "$ok" != 1 ]; then bash studio/sicherung.sh arbeit/tageslauf; fi
   nächste Lauf holt den Stand in Schritt 0.2 ab; im Abschluss warnen. Meldet auch `sicherung.sh` einen
   Fehler: weiterarbeiten, beim nächsten Speichern klappt es vielleicht; im Abschluss deutlich warnen
   („Ohne diesen Speicherstand kennt der nächste Lauf das heutige Video nicht“).
-- `sicherung.sh` meldet `ABBRUCH: … wie ein Schlüssel`: sofort Abbruch (Regel 1) – eine Datei enthält
-  etwas, das wie ein Schlüssel aussieht; nichts committen und im Abschluss melden, welche Datei.
 
 ## Schritt 0 – Voraussetzungen
 
@@ -177,7 +179,8 @@ fi
   und im Abschnitt `## Tageslauf` den letzten Lauf.
 - **Neuere Sicherung** (ein Push ist fehlgeschlagen): Lies `git show FETCH_HEAD:gehirn/stand.md` –
   dessen Abschnitt `## Tageslauf` ist neuer als der auf `main` und gilt für die nächsten Punkte. Übernimm
-  nur, was auf `main` fehlt; andere `arbeit/*`-Zweige gehören Arbeitssitzungen – nie daraus übernehmen.
+  nur, was auf `main` fehlt, und zwar gleich (`FETCH_HEAD` gilt nur bis zum nächsten `git fetch` oder
+  `git pull`); andere `arbeit/*`-Zweige gehören Arbeitssitzungen – nie daraus übernehmen.
   - Zeilen mit `A` (neue Geschichte oder neues Drehbuch): `git checkout FETCH_HEAD -- DATEI` – aber nur,
     wenn es auf `main` noch keine Geschichte mit derselben Nummer gibt (`ls studio/stories/NNN-*`).
   - Zeile `M studio/published.json`: die Einträge übernehmen, die auf `main` fehlen – es sind echte
@@ -214,15 +217,19 @@ fi
   | Erledigt bis | Weiter mit | Nur, wenn noch da – sonst weiter mit Schritt 3 |
   |---|---|---|
   | 1 oder 2 | Schritt 2 (die Warteschlange zeigt, was noch fehlt) | – |
-  | 3 oder 4 | Schritt 4.2 bzw. 5 | `work/NNN.mp3` und `work/NNN.zeiten.json` |
+  | 3 | Schritt 4 (4.1, wenn das Drehbuch fehlt, sonst 4.2) | `work/NNN.mp3` und `work/NNN.zeiten.json` |
+  | 4 | Schritt 5 | `work/NNN.mp3` und `work/NNN.zeiten.json` |
   | 5 | Schritt 6 | dazu `work/NNN-film.mp4` |
   | 6 | Schritt 7 | dazu `work/NNN.mp4` |
   | 7 | Schritt 8 | `work/NNN.mp4` |
   | 8 | Schritt 9 | – |
 
   Die Schritte 0.3–0.9 laufen trotzdem (Werkzeuge, Modus); Schritt 1 entfällt bei einer Fortsetzung.
-  Bricht derselbe Lauf zum zweiten Mal an derselben Stelle ab, ist es kein Zufall: dann die Notfall-
-  Varianten aus `gehirn/varianten.md` (Bereich N) für diesen Schritt nehmen.
+  Schreib beim nächsten Speichern `fortgesetzt` (beim zweiten Mal `fortgesetzt 2×`) in die Zeile
+  **Lauf**. Stand dort schon `fortgesetzt` und hängt der Lauf wieder am selben Schritt, ist es kein
+  Zufall: dann die Notfall-Varianten aus `gehirn/varianten.md` (Bereich N) für diesen Schritt nehmen.
+  **Selbst gestartet** in einer anderen Sitzung und `zuletzt gespeichert` liegt weniger als 2 Stunden
+  zurück: Der Tageslauf arbeitet vielleicht gerade – nicht fortsetzen, sondern den Besitzer fragen.
 
 **0.3 Heute schon ein Video?**
 
@@ -231,8 +238,8 @@ python3 studio/queue.py
 ```
 
 - `Letzter Upload vor X h` zählt Uploads **und** Übergaben. X kleiner als 20 → Regel 3: kein neues
-  Video – nur noch eine Fortsetzung bis Schritt 9 (0.2), sonst gleich Schritt 9 mit Status
-  `kein Video: heute schon eins`, dann Abschluss.
+  Video. Gibt es eine Fortsetzung (0.2), läuft nur sie weiter (bis Schritt 9). Sonst – etwa beim
+  zweiten Lauf eines gelungenen Tages – nichts ändern und nichts speichern: direkt zum Abschluss.
 - Steht in derselben Zeile ein Titel mit „(Teil 2/2)“ und X ist kleiner als 30: heute erscheint Teil 2
   – auch dann kein neues Video.
 - Exit-Code 1 (z. B. `published.json` beschädigt): Abbruch (technischer Fehler). `WARNUNG`-Zeilen in
@@ -929,6 +936,6 @@ Teile und Schritte beziehen sich auf `studio/GOOGLE-VERBINDEN.md` (die Anleitung
 | `make_video.py`: `PROBLEM: Film passt nicht zur Stimme` | Film mit anderen Satzzeiten gerendert | Schritt 5 mit `--zeiten work/NNN.zeiten.json` wiederholen |
 | `make_video.py`: `--zeiten passt nicht` o. Ä. | Stimme und Zeiten aus verschiedenen Läufen | Schritt 3 neu, dann 4.2–6 |
 | `uebergabe.py`/`upload.py`: „steht schon in“ | Geschichte schon übergeben oder hochgeladen | nicht noch einmal; `queue.py` prüfen |
-| `push_ok=0`, `rejected`, `CONFLICT` | Speichern nach `main` geklappt nicht (Sperre, Netz, gleichzeitige Änderung) | Sicherungszweig `arbeit/tageslauf` (Abschnitt „Speichern“); der nächste Lauf holt ihn in 0.2 |
+| `push_ok=0`, `rejected`, `CONFLICT` | Speichern nach `main` hat nicht geklappt (Sperre, Netz, gleichzeitige Änderung) | Sicherungszweig `arbeit/tageslauf` (Abschnitt „Speichern“); der nächste Lauf holt ihn in 0.2 |
 | `gehirn.py`: „sieht aus wie ein Schlüssel …“ | Text enthält etwas wie eine Adresse oder einen Code | ohne diesen Teil neu formulieren |
 | Fehlende Variable (Name in der Meldung) | Schlüssel nicht eingetragen | kein Fehler im Modus ÜBERGABE; sonst Tabelle in 0.7 |

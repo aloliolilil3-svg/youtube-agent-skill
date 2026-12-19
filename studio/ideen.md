@@ -1,6 +1,7 @@
-# Ideen für Rryum – 30 Geschichten aus Eckhausen
+# Ideen für Rryum – Geschichten aus Eckhausen
 
-Stand 19.12.2026, Faktencheck am selben Tag · alle noch unbenutzt. Bauplan, Regeln und Figuren: `studio/FORMAT.md`.
+Stand 19.12.2026, Faktencheck am selben Tag · 01–30 noch unbenutzt, 31–39 sind die Ideen des Besitzers aus dem
+Chat (31 und 32 schon gemacht). Bauplan, Regeln und Figuren: `studio/FORMAT.md`.
 
 **So wird die Liste benutzt**
 - Der Tageslauf nimmt die **oberste freie Idee** (`- [ ]`), deren Orte und Figuren es in der Engine schon gibt –
@@ -16,8 +17,10 @@ Stand 19.12.2026, Faktencheck am selben Tag · alle noch unbenutzt. Bauplan, Reg
 **Mischung:** 16 × Wendung, 7 × Loop, 7 × Teil 2; Formate Stadt-Regel, Was wäre, wenn, Figuren-Sketch, Rätsel und
 Mini-Abenteuer wechseln sich in der Reihenfolge ab. Nichts davon doppelt sich mit 001–009.
 
-**Bau (Engine, Stand 19.12.2026):** Vorhanden sind die Orte `strasse_vorstadt` (mit Bäumen, Zaun, Laternen, gelbem
-Briefkasten und Zebrastreifen) und `wohnzimmer`, die Requisiten `geschenk`, `kuchen`, `handy`, `schild`, die
+**Bau (Engine, Stand 19.12.2026 mittags – inzwischen kann die Engine viel mehr, z. B. die Orte `klassenzimmer`,
+`schulhof`, `marktplatz`, `kueche`, `park`, `wald` und Tiere wie `hund`, `katze`, `hamster`, `ente`, `vogel`;
+maßgeblich ist immer `studio/anim/KATALOG.md`):** Vorhanden waren die Orte `strasse_vorstadt` (mit Bäumen, Zaun,
+Laternen, gelbem Briefkasten und Zebrastreifen) und `wohnzimmer`, die Requisiten `geschenk`, `kuchen`, `handy`, `schild`, die
 Effekte `funkeln`, `puff`, `konfetti`, `herzen`, `sterne` (Sterne platzen heraus – den Sternenhimmel bringt das
 Licht `nacht`), `leuchten`, `regen`, `schnee`, `tempo_linien` – und als Figuren nur Menschen, mit Zubehör wie
 `muetze`, `hut`, `kappe`, `umhang`, `rucksack`, `sonnenbrille`. Am meisten bringen als Nächstes:
@@ -394,9 +397,152 @@ aber keine Kuh-Geschichte dazu).
   - **Orte/Figuren:** `strasse_vorstadt` mit Vorgarten (gibt es) + Marktplatz, Fluss (neu) · Apfel mit Gesicht (neu;
     `rucksack` gibt es bisher nur für Menschen-Figuren), Oma Bolzen, Papa, Taube (neu).
 
+## Ideen des Besitzers (aus dem Chat, 19.12.2026)
+
+Vom Besitzer vorgeschlagen und im Stil von `FORMAT.md` ausgearbeitet: Hook höchstens 10 Silben, Hook-Zeit gemessen
+am 19.12. mit der heutigen Stimme (`tts.py --zeiten`, Ende des Hook-Satzes, Median aus 5 Läufen), Vorbilder per
+Websuche geprüft (Stichprobe, keine Rechtsprüfung). Der Tageslauf nimmt sie wie alle anderen von oben nach unten;
+mit „Mach zuerst Idee NN“ holt der Besitzer eine nach vorn. 31 und 32 sind schon gemacht. Mischung der offenen:
+5 × Wendung, 2 × Teil 2.
+
+- [x] **31 · Mein Haustier ist ein Kühlschrank** – Wendung · Stadt-Regel · immer → 008
+  - **Idee des Besitzers:** In dieser Stadt bekommt jedes Kind zum Geburtstag ein Haustier – aber immer ein
+    Möbelstück. Der Kühlschrank haut ab und bringt am Ende Eis für alle mit. Gemacht als Geschichte 008.
+
+- [x] **32 · Jeden Dienstag fällt die Schwerkraft aus** – Wendung · Stadt-Regel · immer → 009
+  - **Idee des Besitzers:** Jeden Dienstag um 10 Uhr fällt für eine Stunde die Schwerkraft aus; um 11 Uhr landen
+    alle im Schwimmbad. Gemacht als Geschichte 009.
+
+- [ ] **33 · Bei uns zeigen Haare die Laune** – Wendung · Stadt-Regel · immer
+  - **Hook (0–2 s):** „Bei uns zeigen Haare die Laune.“ (1,5 s) – danach die Zeile des Besitzers als eigener
+    Satz: „Meine sind gerade grün. Grün heißt neidisch.“ (ohne Doppelpunkt – der teilt den Satz in zwei Bilder).
+    Bild: Pias Haare springen von Blau auf Feuerrot, als Jori ihr das letzte Plätzchen wegschnappt.
+  - **Kurzinhalt:** In Eckhausen färben sich die Haare nach der Laune: rot für wütend, blau für traurig, grün
+    für neidisch, rosa für verlegen – und ganz selten golden, für Glück. Als Bürgermeister Eckbert einen Pokal
+    für die goldensten Haare verspricht, wollen alle Glück erzwingen: Jori sucht vierblättrigen Klee, Pia
+    schreibt einen Glücks-Stundenplan, Frau Mehlig backt Glückskekse – und die ganze Stadt wird vor Anstrengung
+    orange.
+  - **Ende (Wendung):** Golden wird nur einer: Würfel – er hat einfach einen Stock gefunden. Pia muss darüber
+    so lachen, dass ihre Haarspitzen auch golden werden.
+  - **Orte/Figuren:** `strasse_vorstadt`, `marktplatz`, `kueche` · Pia, Jori, Bürgermeister Eckbert, Frau
+    Mehlig, Hund Würfel (`hund`) · `pokal`, `funkeln`, `konfetti` · Haarfarbe, die mitten im Film wechselt
+    (`haarfarbe` gibt es pro Figur – ob sie sich im Film ändern lässt, im KATALOG prüfen, sonst neu).
+  - **Vorbilder:** kein Kinderbuch mit Launen-Haaren gefunden; entfernt verwandt sind Tonks aus „Harry Potter“
+    und die „Trolls“-Filme (Farbe zeigt Gefühle). Die Stadt-Regel und der Pokal sind eigen.
+
+- [ ] **34 · Mein Schatten macht Streiche (Teil 1/2)** – Teil 2 · Mini-Abenteuer · immer
+  - **Hook (0–2 s):** „Mein Schatten kitzelt Frau Kreide.“ (1,4 s) – Bild: Jori steht brav still, doch sein
+    Schatten an der Tafelwand kitzelt Frau Kreides Schatten; sie kichert und lässt die Kreide fallen.
+  - **Kurzinhalt:** Joris Schatten macht sich selbstständig und spielt Streiche, für die Jori den Ärger bekommt:
+    Er macht Bürgermeister Eckbert mitten in der Rede Hasenohren, tanzt beim Fußball, während Jori im Tor
+    stillsteht, und klaut den Schatten von Pias Pausenbrot – Pia ist trotzdem empört.
+  - **Ende (Teil 2):** Abends merkt Jori: Sein Schatten ist weg – und Würfels auch (Wunsch des Besitzers: Der
+    Schatten haut mit dem Schatten vom Hund ab). Letzter Satz: „Wo sind unsere Schatten hin?“, Schrift „Teil 2“.
+  - **Teil 2 (mitgeplant):** Jori und Würfel folgen Schatten-Pfotenspuren durch Eckhausen bis in den Park. Bei
+    Sonnenuntergang finden sie die beiden: Dort sind sie riesig lang – endlich einmal größer als alle. Jori
+    verspricht ihnen jeden Abend eine Schattenstunde an der Laterne, in der sie machen dürfen, was sie wollen.
+    Letzter Gag: Würfels Schatten hat Stöckchenholen gelernt und bringt den Schatten eines Stocks.
+  - **Orte/Figuren:** `klassenzimmer`, `schulhof`, `marktplatz`, `park`, `strasse_vorstadt` mit Licht
+    `sonnenuntergang` und `nacht` · Jori, Pia, Frau Kreide, Bürgermeister Eckbert, Hund Würfel · selbstständige
+    Schatten-Figuren (neu – im KATALOG prüfen, vielleicht als dunkle, flache Kopie einer Figur).
+  - **Vorbilder:** Selbstständige Schatten gibt es oft – „Peter Pan“, Andersens „Der Schatten“, die Bilderbücher
+    „Jack's Amazing Shadow“ (Streiche, Ärger, Versöhnung), „Smoot“ und „Groundhog's Runaway Shadow“ (der Schatten
+    haut ab). Darum nur mit unserer Ausführung: Streiche im Eckhausen-Alltag, Flucht zu zweit mit Würfels
+    Schatten, die Schattenstunde als Lösung.
+
+- [ ] **35 · Mein Matheheft ist weggelaufen (Teil 1/2)** – Teil 2 · Mini-Abenteuer · Schulzeit
+  - **Hook (0–2 s):** „Mein Matheheft ist weggelaufen.“ (1,3 s) – Bild: Das Heft springt auf kleinen Beinen aus
+    Joris Ranzen und flitzt mit flatternden Seiten zur Tür hinaus.
+  - **Kurzinhalt:** Verfolgungsjagd quer durch Eckhausen: Das Heft rast durch den Supermarkt, fährt im
+    Einkaufswagen mit und springt am Bahnsteig in den Zug und wieder heraus – Jori und Würfel immer hinterher.
+    Pia sieht auf dem Stadtplan, dass es immer Richtung Bahnhof will. Fairer Hinweis: Auf der ersten Seite steht
+    die Aufgabe „Wie weit ist es von der Schule bis zum Bahnhof?“.
+  - **Ende (Teil 2):** Vor der Schule hüpft das Heft in Frau Kreides Tasche, und die Tasche schnappt zu (Wunsch
+    des Besitzers). Letzter Satz: „Und morgen will sie die Hausaufgaben sehen.“, Schrift „Teil 2“.
+  - **Teil 2 (mitgeplant):** Am Morgen gesteht Jori: „Meine Hausaufgabe ist in Ihrer Tasche.“ Frau Kreide öffnet
+    sie, das Heft hüpft heraus – und alle Aufgaben sind gelöst: Es ist die Strecke zum Bahnhof einfach
+    abgelaufen. Frau Kreide gibt eine Eins und noch eine Eins in Sport. Letzter Gag: Heute ist Pias Aufsatz
+    „Mein schönster Ausflug“ verschwunden.
+  - **Orte/Figuren:** `kinderzimmer`, `supermarkt`, `bahnsteig`, `schulhof`, `klassenzimmer` · Jori, Pia, Frau
+    Kreide, Hund Würfel · `heft` mit Beinchen (Beine neu), `einkaufswagen`, `zug`.
+  - **Vorbilder:** nichts Ähnliches gefunden. Abstand zu Idee 24 (Fellknäuel frisst Hausaufgaben): nicht direkt
+    hintereinander.
+
+- [ ] **36 · Wer niest, wird ein Tier** – Wendung · Was wäre, wenn · Erkältungs- und Pollenzeit
+  - **Hook (0–2 s):** „Ich niese – und bin ein Huhn.“ (1,4 s) – Bild: HATSCHI – Puff-Wolke – auf Joris Stuhl
+    sitzt ein verdutztes Huhn mit Joris Mütze.
+  - **Kurzinhalt:** In Eckhausen verwandelt jedes Niesen für zehn Sekunden in ein Tier: Jori wird beim Frühstück
+    ein Huhn, Frau Kreide mitten im Diktat eine Ente, Bürgermeister Eckbert in seiner Rede ein Hamster – der
+    einfach weiterredet. Alle niesen vorsichtig in die Armbeuge, Pia verteilt Taschentücher.
+  - **Ende (Wendung):** Im Frühling kommen die Pollen, die ganze Klasse niest gleichzeitig und wird zum Zoo
+    (Wunsch des Besitzers) – nur Frau Kreide unterrichtet ungerührt weiter, als Eule: „Heute: Biologie.“
+  - **Orte/Figuren:** `kueche`, `klassenzimmer`, `marktplatz` · Jori, Pia, Frau Kreide, Bürgermeister Eckbert,
+    Klasse · Tier-Körper `ente`, `hamster`, `hund`, `katze`, `vogel` (Huhn und Eule neu, sonst `vogel`), `puff`.
+  - **Vorbilder:** Bilderbücher mit Nies-Verwandlungen gibt es („Achoo“ von Virginie Morgand: Tiere niesen sich
+    ein neues Aussehen; „The Seven Sneezes“: Niesen vertauscht Körperteile). Menschen, die zehn Sekunden lang
+    Tiere werden, und die Pollen-Pointe sind eigen. **Abstand zu Idee 04** (auch Niesen): nicht in derselben
+    Woche, andere Hauptfigur.
+
+- [ ] **37 · Heute war mein Spiegel leer** – Wendung · Figuren-Sketch · immer, im Sommer ideal
+  - **Hook (0–2 s):** „Heute Morgen war mein Spiegel leer.“ (1,4 s) – Bild: Jori vor dem Spiegel – kein
+    Spiegelbild, nur ein Zettel: „Bin im Urlaub“.
+  - **Kurzinhalt:** Ohne Spiegelbild wird der Morgen schwierig: Jori weiß nicht, ob Zahnpasta im Gesicht klebt,
+    Pia muss ihm die Frisur beschreiben, und Würfel spielt Spiegel – er macht jede Bewegung nach, nur mit
+    Schwanzwedeln. Im Schaufenster der Bäckerei winkt Jori, und nur Würfels Spiegelbild winkt zurück. Abends
+    schreibt Jori einen Brief an den Spiegel: „Komm bitte zurück!“
+  - **Ende (Wendung):** Statt einer Antwort kommt eine Postkarte vom Strand: „Liebe Grüße vom Meer!“ (Wunsch des
+    Besitzers). Am nächsten Morgen ist das Spiegelbild wieder da – braun gebrannt und mit Sonnenbrille, während
+    Jori noch ganz blass ist. „Ich sehe erholt aus.“
+  - **Orte/Figuren:** `kinderzimmer` oder `wohnzimmer`, `strasse_vorstadt`, `strand` · Jori, Pia, Hund Würfel ·
+    Spiegel mit Spiegelbild (neu – im KATALOG prüfen), Accessoire `sonnenbrille`, Postkarte (neu, sonst
+    `schild`).
+  - **Vorbilder:** Spiegelbilder, die weggehen, gibt es („Jim Jimmy James“ von Jack Kent, „Harriet's
+    Reflections“); Urlaub mit Postkarte haben wir dort nicht gefunden. Abstand zu Idee 15 (der Kuckuck macht
+    auch Urlaub); den leeren Spiegel hatte die alte, nie veröffentlichte Geschichte 007.
+
+- [ ] **38 · Heute regnet es Brokkoli** – Wendung · Stadt-Regel · immer
+  - **Hook (0–2 s):** „Es regnet. Brokkoli.“ (1,5 s, Wortlaut des Besitzers; der Brokkoli ist schon im ersten
+    Bild) – kürzer: „Heute regnet es Brokkoli.“ (1,2 s). Bild: Umgedrehte Regenschirme auf dem Marktplatz, in
+    die mit PLOPP kleine Brokkoli fallen.
+  - **Kurzinhalt:** Einmal im Jahr regnet es in Eckhausen Süßigkeiten – das Bonbon-Fest, alle stehen mit
+    umgedrehten Regenschirmen auf dem Marktplatz. Doch dieses Jahr fällt nur Brokkoli. Bürgermeister Eckbert
+    hält eine lange Trostrede, die Kinder lassen die Köpfe hängen – nur Pia strahlt. Fairer Hinweis: Am Anfang
+    wirft sie heimlich einen Zettel in den Wunschkasten am Rathaus.
+  - **Ende (Wendung):** Auf Pias Zettel stand: „Bitte mal Brokkoli!“ – sie liebt ihn (Wunsch des Besitzers: Das
+    Kind, das Brokkoli liebt, wird zur Heldin). Frau Mehlig backt daraus Brokkoli-Pizza für die ganze Stadt, alle
+    essen mit, sogar Jori nimmt ein zweites Stück. Nächstes Jahr liegen hundert Zettel im Kasten – und es
+    regnet Pizza.
+  - **Orte/Figuren:** `marktplatz`, `strasse_vorstadt`, `kueche` · Pia, Jori, Bürgermeister Eckbert, Frau
+    Mehlig · `regenschirm`, `pizza`, `bonbonglas`, `lutscher`, Effekt `regen` · Brokkoli (neu, sonst kleine
+    grüne Requisiten).
+  - **Vorbilder:** Essen vom Himmel ist bekannt – „Wolkig mit Aussicht auf Fleischbällchen“ (Buch 1978 und
+    Kinofilme; dort regnet es auch Brokkoli), David Wiesners „June 29, 1999“ (Riesengemüse vom Himmel),
+    „Topsy-Turvy Town“ (Brokkoli-Regen). Nur mit unserer Ausführung: jährliches Bonbon-Fest, Wunschzettel als
+    Auflösung, keine Maschine, kein Unwetter. Wirkt es beim Schreiben trotzdem zu nah: überspringen und es hier
+    vermerken.
+
+- [ ] **39 · Unser Haus ist beleidigt** – Wendung (warm) · Figuren-Sketch · immer
+  - **Hook (0–2 s):** „Unser Haus ist beleidigt.“ (1,2 s) – dann: „Die Tür geht nicht mehr auf.“ – Bild: Das
+    Haus mit Gesicht schließt schmollend die Fensterläden; die Familie steht mit Einkaufstüten davor.
+  - **Kurzinhalt:** In Eckhausen haben Häuser Gefühle, und unseres ist beleidigt: Jori knallt immer die Tür,
+    Papa tritt den Schnee an der Wand ab, und niemand sagt je „Danke, Haus“. Jetzt bleibt die Tür zu, und die
+    Familie steht draußen – eingesperrt ist niemand. Sie versuchen es mit Klingeln, Schlüssel, Bitten und
+    Würfels schönstem Hundeblick.
+  - **Ende (Wendung, warm):** Erst als sich die ganze Familie laut entschuldigt, schnieft das Haus, aus der
+    Regenrinne tropfen Tränen, die Tür springt auf, und die Fensterläden klappen zu einer Umarmung zusammen
+    (Wunsch des Besitzers). Seitdem sagt Papa jeden Morgen: „Guten Morgen, Haus.“ Letzter Gag: Jetzt ist das
+    Auto beleidigt.
+  - **Orte/Figuren:** `strasse_vorstadt`, `wohnzimmer` · Jori, Pia, Mama, Papa, Hund Würfel · Haus mit Gesicht
+    und Fensterläden (neu – im KATALOG prüfen), `auto`.
+  - **Vorbilder:** nur entfernt verwandt: „Das kleine gelbe Haus“ von Leo Hoffmann (ein Haus mit Gefühlen
+    verlässt seine Familie). Die beleidigte Tür und die Entschuldigung sind eigen.
+
 ## Reserve (noch nicht ausgearbeitet, ohne Haken)
 
 - Die Schirme fliegen in den Süden (Loop, Herbst) · Die Wetter-Fernbedienung (Loop; nur mit dem Geschwister-Deal
   „links Winter, rechts Sommer“, sonst zu bekannt) · Der Ketchup will nicht raus (Loop) · Der Brunnenfisch will ins
   Meer (Teil 2) · Der Pfannkuchen-Planet (Wendung) · Applaus aus Omas Keller – Kartoffeln haben „Augen“ (Wendung,
   Wortspiel). Reserve-Ideen vor dem Ausarbeiten genauso auf bekannte Vorbilder prüfen.
+- **Bei uns bezahlt man mit Witzen** (Idee des Besitzers aus dem Chat, Twist: Der schlechteste Witz ist am meisten
+  wert, weil alle so lachen müssen) – beim Faktencheck am 19.12. verworfen, weil zu nah an 003 „Zeit ist Geld“
+  (alt, nie veröffentlicht). Nur ausarbeiten, wenn der Besitzer sie trotzdem will.

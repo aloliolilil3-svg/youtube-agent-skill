@@ -1,5 +1,7 @@
 # YouTube-Kanal mit Claude verbinden – ohne Kreditkarte
 
+*Freiwillig: Bis du das machst, schickt dir Claude jedes fertige Video in die Claude-App, und du lädst es mit der YouTube-App hoch. Am besten machst du es zusammen mit Claude – schreib einfach: „Google verbinden“.*
+
 **Was du davon hast**
 1. **Hochladen:** Claude lädt deine fertigen Videos automatisch auf deinen Kanal „Rryum“ hoch.
 2. **Zuschauerbindung:** Claude liest deine eigenen Zahlen – wie lange die Leute zuschauen und an welcher Stelle sie aussteigen.
@@ -116,7 +118,7 @@ Der „Refresh token“ ist eine Art Dauer-Passwort, mit dem nur deine App auf d
 5. Kopiere die 4 Zeilen von deinem Merkzettel in das Feld: jede Zeile `NAME=Wert`, keine Leerzeichen, keine Anführungszeichen. Steht ein Name schon da, lösch die alte Zeile. Ein Hinweis dort warnt, keine Geheimnisse einzutragen, weil jeder, der diese Umgebung benutzt, die Werte lesen kann. Hier ist es trotzdem richtig: Die Umgebung gehört nur dir, und der Autopilot liest die Werte genau hier. Teile diese Umgebung mit niemandem.
 6. Klick **Save changes** (Änderungen speichern).
 7. Starte eine **neue** Sitzung (alte Sitzungen kennen die neuen Werte noch nicht). Unter dem Nachrichtenfeld muss die Umgebung **youtube-agent-skill** gewählt sein, und dein Repository **aloliolilil3-svg/youtube-agent-skill** muss dabei sein. Schreib: **Prüf meinen Google-Zugang**
-8. **Fertig**, wenn Claude antwortet: Kanal **Rryum** verbunden, Hochladen, Statistiken und Trends funktionieren. Claude zeigt dabei nie deine Werte an. Meldet Claude einen Fehler, sagt es dir, welchen Teil du wiederholen musst.
+8. **Fertig**, wenn Claude antwortet: Kanal **Rryum** verbunden, Hochladen, Statistiken und Trends funktionieren. Claude startet dafür sein Prüfprogramm (`studio/google_check.py`) – es zeigt nie deine Werte an. Meldet Claude einen Fehler, sagt es dir, welchen Teil und Schritt du wiederholen musst.
 9. Heb Client ID und Secret sicher auf (am besten im Passwort-Manager) – die brauchst du, falls du Teil 4 wiederholen musst. Die Zeile mit dem Refresh token kannst du löschen: Einen neuen holst du bei Bedarf in Teil 4.
 
 ---
