@@ -54,7 +54,7 @@ registriereOrt({
   ansichten: {
     totale: { pos: [9.5, 10.5, 15.5], blick: [-0.5, 0, -3.2], fov: 50, beschreibung: 'hoch von vorn rechts über Weg, Bänke und Teich' },
     teich: { pos: [0, 2.3, 6.5], blick: [0, 0.2, -4.5], fov: 52, beschreibung: 'vom Weg über den ganzen Teich' },
-    eis: { pos: [-4.5, 1.4, 1.8], blick: [0.5, 0.2, -4.5], fov: 50, beschreibung: 'flach über den (gefrorenen) Teich' },
+    eis: { pos: [1.2, 1.7, 2.3], blick: [-0.3, 0.1, -4.6], fov: 54, beschreibung: 'flach über den (gefrorenen) Teich' },
     bank: { pos: [-4.4, 1.35, 4.6], blick: [-3.7, 0.8, 0.85], fov: 48, beschreibung: 'auf die linke Bank mit Teich dahinter' },
     steg: { pos: [5.5, 1.8, 1.6], blick: [2.6, 0.6, -3.0], fov: 50, beschreibung: 'auf den Steg' },
     spielplatz: { pos: [6.5, 2.2, 5.0], blick: [11, 0.9, -3], fov: 52, beschreibung: 'auf den Spielplatz' },

@@ -58,7 +58,7 @@ registriereOrt({
     von_oben: { pos: [0, 2.75, 1.4], blick: [0, 0, -1.0], fov: 72, beschreibung: 'von der Decke herab' },
   },
   textflaechen: {
-    zettel: { beschreibung: 'Zettel an der Kühlschranktür (0.3 × 0.4 m), z. B. „Nicht füttern!“' },
+    zettel: { beschreibung: 'Zettel an der Kühlschranktür (0.3 × 0.4 m), z. B. „Nicht füttern!“ – nur mit Parameter kuehlschrank = true' },
     kalender: { beschreibung: 'Wandkalender rechts neben dem Fenster (0.5 × 0.6 m)' },
   },
   baue(ctx, o) {

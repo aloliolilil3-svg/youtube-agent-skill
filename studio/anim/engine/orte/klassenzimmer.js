@@ -57,7 +57,7 @@ registriereOrt({
   ansichten: {
     totale: { pos: [3.1, 2.65, 3.2], blick: [-0.8, 0.9, -2.2], fov: 64, beschreibung: 'von hinten rechts über die Klasse zur Tafel' },
     tafel: { pos: [0, 1.4, 1.2], blick: [0, 1.5, -3.5], fov: 50, beschreibung: 'aus der Klasse auf Tafel und Lehrkraft' },
-    klasse: { pos: [0.3, 1.75, -3.25], blick: [0, 0.75, 1.4], fov: 64, beschreibung: 'von der Tafel auf die Gesichter der Kinder' },
+    klasse: { pos: [-1.5, 1.8, -3.25], blick: [0.3, 0.7, 1.4], fov: 64, beschreibung: 'von der Tafelseite auf die Gesichter der Kinder' },
     fenster: { pos: [1.5, 1.6, -0.6], blick: [-4, 1.5, 0.4], fov: 55, beschreibung: 'zur Fensterseite (Gegenlicht)' },
     uhr: { pos: [0, 1.7, -1.0], blick: [0, 2.6, -3.5], fov: 40, beschreibung: 'auf die Uhr über der Tafel' },
     von_oben: { pos: [0, 2.85, 2.0], blick: [0, 0, -0.6], fov: 72, beschreibung: 'von der Decke herab auf die Tische' },

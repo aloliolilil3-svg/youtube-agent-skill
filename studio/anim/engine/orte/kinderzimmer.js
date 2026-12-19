@@ -29,7 +29,7 @@ registriereOrt({
     geburtstag: { typ: 'bool', standard: true, beschreibung: 'Geburtstags-Deko: Wimpelkette, Luftballons, Banner' },
   },
   spots: {
-    mitte: spot([0.1, 0, 0.9], 0, 'stehen', 'Zimmermitte auf dem Teppich, Blick zur Kamera'),
+    mitte: spot([-0.55, 0, 0.85], 0, 'stehen', 'Zimmermitte auf dem Teppich, Blick zur Kamera'),
     geschenk: spot([0.35, 0, 0.0], 0, 'ablage', 'Boden in der Zimmermitte (für das Geburtstagsgeschenk)'),
     boden: spot([-0.4, 0, 0.1], 30, 'sitzen', 'auf dem Teppich sitzen', 0),
     bett_sitzen: spot([-1.85, 0, -0.9], 90, 'sitzen', 'auf der Bettkante sitzen (Blick in den Raum)', 0.5),
@@ -46,7 +46,7 @@ registriereOrt({
     totale: { pos: [2.45, 2.25, 2.25], blick: [-0.9, 0.8, -1.2], fov: 64, beschreibung: 'aus der vorderen rechten Ecke über das ganze Zimmer' },
     bett: { pos: [0.6, 1.3, 0.4], blick: [-2.2, 0.7, -1.2], fov: 52, beschreibung: 'auf das Bett' },
     schreibtisch: { pos: [-0.2, 1.45, 0.3], blick: [2.6, 0.9, 0.7], fov: 50, beschreibung: 'auf den Schreibtisch' },
-    geschenk: { pos: [0.35, 1.25, 1.9], blick: [0.35, 0.3, 0.0], fov: 48, beschreibung: 'von vorn auf die Zimmermitte (Geschenk)' },
+    geschenk: { pos: [1.3, 1.35, 2.0], blick: [0.2, 0.35, -0.2], fov: 50, beschreibung: 'schräg von vorn auf das Geschenk in der Zimmermitte' },
     fenster: { pos: [0.3, 1.5, 1.6], blick: [0.8, 1.5, -2.5], fov: 50, beschreibung: 'Richtung Fenster' },
     tuer: { pos: [-1.6, 1.55, -1.3], blick: [2.8, 1.2, 1.75], fov: 52, beschreibung: 'auf die Tür' },
   },

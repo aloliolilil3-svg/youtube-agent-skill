@@ -40,7 +40,7 @@ registriereRequisit({
 
 registriereRequisit({
   name: 'ente', aliase: ['duck', 'quietscheente'],
-  beschreibung: 'Gelbe Ente – schwimmt, watschelt oder fährt mit Schlittschuhen im Kreis (Parameter „kreisen“).',
+  beschreibung: 'Gelbe Deko-Ente – schwimmt, watschelt oder fährt mit Schlittschuhen im Kreis (Parameter „kreisen“); eine Ente, die selbst spielt, ist der Körper „ente“.',
   groesse: 0.5, griff: 'beide',
   parameter: {
     farbe: FARBE('#f7d23e'),

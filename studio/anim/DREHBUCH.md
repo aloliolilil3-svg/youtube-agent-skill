@@ -202,6 +202,35 @@ Szenen folgen zeitlich aufeinander; die erste beginnt bei 0, jede weitere brauch
 `daemmerung`, `nacht`, `innen_gemuetlich` (Standard drinnen), `innen_kalt`, `innen_nacht`, `sturm`.
 Wechsel werden weich überblendet (z. B. Sonnenuntergang während der Gefahr).
 
+**Orte im Überblick** (Spots, Ansichten, Textflächen und Parameter: KATALOG → Orte, mit Standbild).
+Manche Spots liegen nicht auf Bodenhöhe (Steg, Sprungbrett, im Wasser mit negativem y, `luft_…` in 30 m):
+Figuren dort per `spot`/`platzieren` hinstellen – `gehen_zu` behält die Höhe, auf der die Figur losgeht.
+
+| Ort | Wofür | gute Spots / Ansichten |
+|---|---|---|
+| `wohnzimmer` | Familie, Sofa, Fernseher | `sofa_mitte`, `mitte`, `tuer`; Ansicht `sofa` |
+| `kueche` | Kühlschrank-Ecke, Esstisch, Herd (`"kuehlschrank": false` = Ecke frei) | `kuehlschrank`, `kuehlschrank_ecke`, `stuhl_hinten_links`, `herd`; Ansicht `kuehlschrank` |
+| `kinderzimmer` | Bett, Schreibtisch, Geburtstags-Deko | `mitte`, `geschenk` (Ablage), `bett_sitzen`, `schreibtisch` |
+| `strasse_vorstadt` | Häuser, Gehweg, Straße | `gehweg_mitte`, `haus2_tuer`, `links_aussen`/`rechts_aussen` |
+| `bushaltestelle` | Wartehäuschen, Bus (Requisit) | `bank_mitte`, `bus_halt`, `bus_start` |
+| `park` | Ententeich (auch `"teich": "eis"`), Steg, Bänke, Spielplatz | `bank_links`, `teich_ufer`, `teich_mitte`, `auf_dem_eis`, `steg_ende`; Ansichten `teich`, `eis` |
+| `marktplatz` | autofrei: Brunnen, Rathaus, Marktstände, Café, Eiswagen (Requisit) | `platz_mitte`, `platz_links`/`platz_rechts`, `brunnenrand`, `eiswagen_platz`; Ansicht `quer` |
+| `supermarkt` | Regalgänge, Tiefkühltruhen, Kasse | `truhe`, `gang_rechts`, `kasse`; Ansicht `truhen` |
+| `suessigkeitenladen` | Bonbongläser, Theke, Kaugummiautomat | `vor_theke`, `verkaeufer`, `automat` |
+| `klassenzimmer` | Tafel (Text), Uhr, 9 Schülerplätze | `platz_1` … `platz_9`, `tisch_1` … `tisch_9` (Ablage), `lehrer`; Ansichten `tafel`, `klasse`, `uhr` |
+| `schulflur` | Spinde, Klassentüren, Pinnwand | `spind`, `tuer_1`, `pinnwand`, `flur_mitte` |
+| `schulhof` | Fußballfeld mit Toren, Schulhaus | `anstoss`, `tor_links`/`tor_rechts`, `elfmeter_rechts`; Ansicht `himmel` |
+| `freibad` | Becken (Figuren stehen im Wasser), Sprungbrett, Liegewiese | `wasser_mitte`, `wasser_kopf`, `wasseroberflaeche`, `sprungbrett`, `liegestuhl_1` |
+| `strand` | Meer, Palmen, Sandburg, Steg | `strand_mitte`, `im_wasser`, `liegestuhl`, `steg_ende` |
+| `wald` | Lichtung, Baumstamm, Pilze | `lichtung`, `baumstamm`, `hinter_baum` |
+| `bahnsteig` | Gleis mit Zug (Requisit), Anzeige (Text), Uhr | `mitte`, `kante`, `gleis`/`gleis_links`; Ansicht `gleis` |
+| `aufzug` | enge Kabine, Notrufknopf, Anzeige (Text) | `links`, `rechts`, `knoepfe`, `boden`; Ansichten `tuer`, `knoepfe` |
+| `stadt_luftbild` | die ganze Stadt von oben; Spots in 30 m Höhe | `luft_1` … `luft_5`, `liegestuhl_luft`; Ansichten `schweben`, `unten` |
+| `dach_nacht` | Flachdach bei Nacht, Mond, Lichterkette | `mitte`, `bruestung_sitzen`, `teleskop` |
+| `raumschiff` | Brücke mit Panoramafenster ins All | `kapitaen`, `pult_rechts`, `fenster`; Ansicht `kapitaen` |
+| `labor` | Erfinderwerkstatt, Maschine mit Hebel, Formeltafel | `werkbank`, `hebel`, `tafel` |
+
+
 ### Platzierung einer Figur (`szene.figuren.<id>`)
 
 | Feld | Bedeutung |
@@ -238,8 +267,9 @@ Standard-Kamera), +X ist im Standardbild rechts. Spots benutzen statt Zahlen!
 | `von`, `bis` | nur in dieser Zeit sichtbar |
 | weitere | Parameter des Typs (Farbe, Text …) flach im selben Objekt |
 
-Requisiten bewegen sich nur mit Figuren: `aufheben`, `halten`, `ablegen`, `geben`, `werfen`
-(Abschnitt 7). Ein Wurf fliegt im Bogen; ist das Ziel eine Figur, fängt sie.
+Requisiten bewegen sich mit Figuren (`aufheben`, `halten`, `ablegen`, `geben`, `werfen`, Abschnitt 7;
+ein Wurf fliegt im Bogen, ist das Ziel eine Figur, fängt sie) **oder von selbst** mit den Effekten
+`bewegen` (fahren, hüpfen, fliegen), `oeffnen` (Tür, Deckel, Klappe) und `schweben` (Abschnitt 9a).
 
 ## 6a. Texte in der Welt (`texte`)
 
@@ -380,6 +410,8 @@ Die Schwebe-Bewegung hängt an der Filmzeit, darum gehen diese Aktionen ohne Ruc
 Schwebe-Aktion so lang machen, bis die nächste beginnt (`bis` auf deren Anfang). Sitzende schweben im
 Sitzen (Schulbank), wer liegt, im Liegen. Ins Freibad: `landen` mit `"ziel": "wasser_mitte"` (Füße auf
 dem Spot, bis zur Brust im Wasser) und danach `paddeln_zu` zu einem anderen `wasser_…`-Spot.
+Requisiten (Stifte, Hefte, Pausenbrot, Ball) schweben dagegen mit **Effekten** (`schweben`, `bewegen` – Abschnitt 9);
+ein Tier, das etwas „schnappt“, nimmt es mit `schnappen` + `halten` ins Maul.
 
 Faustregeln für Bewegungen:
 - Gehen ≈ 1.4 m/s, Rennen ≈ 3.6 m/s. Steht `dauer`/`bis` dabei, passt sich das Tempo an (Warnung, wenn
@@ -455,7 +487,58 @@ Felder: `typ`, `von`, `bis` **oder** `dauer`, `an` (Figur, `figur.teil`, Requisi
 | `puff` | Rauchwölkchen: Plopp, Aufprall, Niesen |
 | `tempo_linien` | Comic-Geschwindigkeit hinter einer rennenden Figur |
 | `regen`, `schnee` | Wetter um die Kamera (mit Licht `sturm` bzw. `nacht`) |
+| `magie` | Zauberwirbel, der sich um das Ziel hochdreht (Verwandlung, Zauberspruch) |
+| `lichtblitz` | greller Blitz mit Strahlen am Ziel (Erleuchtung, Wunder, Foto) |
+| `regenbogen` | Regenbogen wächst über dem Ziel (Happy End) – `radius` |
+| `frost` | Eis breitet sich über Boden/Wasser aus und bleibt liegen (Teich friert zu) – `radius`, `tiefe` |
+| `kaelte` | Kältenebel und Glitzerflocken (offener Kühlschrank, Tiefkühltruhe) |
+| `platsch` | Wasser spritzt, Ringwellen (jemand landet im Wasser) |
+| `blasen` | Seifenblasen steigen auf |
+| `rauch`, `staubwolke` | Rauch-/Dampfsäule bzw. Staub beim Bremsen/Landen |
+| `wind` | Windlinien und Blätter fliegen quer durchs Bild – `richtung` |
+| `noten` | Musiknoten steigen auf (Eiswagen-Melodie, Singen) |
+| `muenzen` | Goldmünzen regnen herab (Gewinn, „bezahlt hat Papa“) |
+| `feuerwerk` | Raketen platzen in Funkenkugeln (am schönsten bei Licht `nacht`) |
+| `bewegen`, `oeffnen`, `schweben` | Requisiten fahren, öffnen sich, schweben (Abschnitt 9a) |
 | `leine` | Leine von einer Hand (`an`: `"oma.hand_rechts"`) zu einem Tier/Möbel-Haustier (`zu`), hängt durch und folgt beiden |
+
+---
+
+## 9a. Requisiten bewegen, öffnen, schweben lassen
+
+Drei Effekte verändern ein **vorhandenes Requisit** der Szene (Parameter `requisit` bzw. `requisiten`
+= ID). Zwischen `von` und `bis` läuft die Bewegung, danach **bleibt** das Ergebnis bis zum Szenenende
+(Wagen steht am Ziel, Tür bleibt offen, Stifte bleiben in der Luft).
+
+```json
+"requisiten": [
+  { "id": "eiswagen1", "typ": "eiswagen", "spot": "eiswagen_platz" },
+  { "id": "kuehl1", "typ": "kuehlschrank", "spot": "kuehlschrank_ecke", "inhalt": "eis" },
+  { "id": "stift1", "typ": "stift", "spot": "tisch_5" }, { "id": "heft1", "typ": "heft", "spot": "tisch_5" }
+],
+"effekte": [
+  { "typ": "bewegen", "requisit": "eiswagen1", "nach": [-12, 0, 0.5], "von": "S12", "bis": "S13" },
+  { "typ": "noten", "an": "eiswagen1", "von": "S12" },
+  { "typ": "oeffnen", "requisit": "kuehl1", "von": "S17~Eis", "dauer": 0.5 },
+  { "typ": "schweben", "requisiten": ["stift1", "heft1"], "von": "S05", "dauer": 1.2, "hoehe": 0.9 }
+]
+```
+
+| Effekt | Wirkung | wichtige Parameter |
+|---|---|---|
+| `bewegen` | fährt/rollt/hüpft/fliegt zum Punkt `nach`; Fahrzeuge drehen dabei die Räder | `nach` [x, y, z], `bogen` (m), `huepfer` + `huepfhoehe`, `ausrichten`, `drehen` (Überschläge), `kreiseln`, `wackeln`, `verlauf` |
+| `oeffnen` | Tür/Deckel/Klappe auf (federt nach); `"zu": true` schließt | `zu`, `weit` (0–1), `federn` |
+| `schweben` | heben ab, schweben auf und ab, taumeln; mit `treiben` fliegen sie davon | `hoehe`, `wackeln`, `drehen`, `versatz` (s zwischen den Requisiten), `treiben` [m/s] |
+
+- Öffnen können: `kuehlschrank`, `toaster` (Toast springt), `schrank`, `waschmaschine`, `tiefkuehltruhe`
+  (Glasdeckel gleitet), `karton`, `schatztruhe`, `aufzugtuer`. Den Grundzustand setzt der Parameter `offen`.
+- Mehrere Bewegungen desselben Requisits nacheinander: in zeitlicher Reihenfolge eintragen – die zweite
+  startet dort, wo die erste aufgehört hat.
+- **Die Kamera folgt einem bewegten Requisit nicht** (sie wird vor den Effekten berechnet): auf die
+  verfolgende Figur zielen, eine feste Ansicht (`"ansicht": "quer"`) oder `pos`/`blick` benutzen.
+- Figuren schweben mit der **Aktion** `schweben`; der Effekt `schweben` ist nur für Requisiten.
+- Ein Teich friert live zu: `{ "typ": "frost", "an": "teich_mitte", "radius": 6.2, "tiefe": 3.8, "von": "S09" }`
+  im Ort `park` (oder gleich `"ort": {"name": "park", "teich": "eis"}` für eine schon gefrorene Szene).
 
 ---
 
@@ -834,6 +917,48 @@ nach `bis` noch sichtbar, Standard 1.6 s – Partikel fliegen aus).
   (`{art: 'punkt'|'kugel'|'ring'|'box', radius, groesse}`), `richtung`, `streuung`, `tempo`, `schwerkraft`,
   `bremsen`, `drehung`, `billboard`, `wackeln`, `kurve` (`standard`, `puff`, `puls`), `beleuchtet`.
   Rückgabe `{ objekt, update }` passt direkt als Effekt.
+
+### Bibliothek: gemeinsame Bauteile (`engine/bibliothek/`) und Ortsbilder
+
+Die Orte, Requisiten und Effekte der Bibliothek teilen sich Bauteile in `engine/bibliothek/` – dieser
+Ordner ist **kein** Erweiterungsordner (nichts darin registriert etwas, es wird nur importiert):
+
+| Datei | Inhalt |
+|---|---|
+| `teile.js` | `raum()` (Innenraum im Puppenhaus-Prinzip mit Fenster-/Türöffnungen, Schattenhülle, Sockelleisten), `fenster()`, `tuer()`, `deckenlampe()`, `punktlicht()`, `leuchtpaneel()`, `instanzen()` (viele gleiche Teile als ein InstancedMesh, mit Farben), `baum()`, `busch()`, `blumen()`, `hecke()`, `parkbank()`, `laterne()`, `lattenzaun()`, `gitterzaun()`, `haus()`, `hausEinfach()`, `wolke()`, `huegel()`, `wasserMaterial()`, `eisMaterial()`, `ellipse()`, Texturen `TX(ctx)` (Kopfstein, Sand, Kies, Wasser, Eis, Kacheln, Linoleum, Metall, Streifen, Tafel, Sterne, Karton, Rinde), `grundzustand()` |
+| `moebel.js` | Küche, Wohnen, Schule, Laden: Kühlschrank, Toaster, Herd, Küchenzeile, Tisch, Stuhl, Sofa, Sessel, Stehlampe, Bett, Regal, Schrank, Kommode, Fernseher, Waschmaschine, Wanduhr, Pflanze, Schulbank, Tafel, Ladenregal, Tiefkühltruhe, Kasse, Einkaufswagen |
+| `dinge.js` | Essen, Spielzeug, Freizeit, Fahrzeuge (Auto, Bus, Eiswagen, Fahrrad, Zug), Draußen-Möbel |
+| `stadt.js` | Stadthaus mit Giebel, Rathaus mit Uhrturm, Brunnen, Marktstand, Wimpelkette, Tauben, Café-Tisch |
+
+Konventionen für Requisiten, die die Bewegungs-Effekte nutzen:
+- **Öffnen:** `baue()` legt `g.userData.oeffnen = (k) => …` an (k = 0 zu … 1 offen) und
+  `g.userData.offen_standard = o.offen`; `animiere: grundzustand` (aus `teile.js`) setzt den Grundzustand
+  **jedes Bild** neu – erst danach wirkt der Effekt `oeffnen`. So bleibt jedes Bild eine reine Funktion der Zeit.
+- **Räder:** `g.userData.raeder = [Gruppen mit Drehachse x]`, `g.userData.rad_radius = r`; ebenfalls
+  `animiere: grundzustand` (stellt die Räder zurück), `bewegen` dreht sie passend zur Strecke.
+- Effekte, die Requisiten verändern, dürfen nur Position/Drehung der Hülle (setzt die Laufzeit jedes
+  Bild neu) und Teile ändern, die `animiere` zurückstellt – **nie** Skalierung oder Sichtbarkeit.
+
+Ortsbilder und Messung (`studio/anim/ortsbilder.cjs`):
+
+```bash
+node studio/anim/ortsbilder.cjs                    # katalog/<ort>.jpg für alle Orte (360 × 640, ≤ 60 KB)
+node studio/anim/ortsbilder.cjs park kueche        # nur diese Orte
+node studio/anim/ortsbilder.cjs --messen           # ms pro Bild je Ort bei 1080 × 1920 (ein Browser)
+node studio/anim/ortsbilder.cjs --requisiten /tmp/req.jpg   # Kontaktbogen aller Requisiten
+node studio/anim/ortsbilder.cjs --effekte /tmp/eff.jpg      # Kontaktbogen aller Effekte
+```
+
+Ein Ort kann mit `vorschau: { ansicht: 'totale', spots: ['…', '…'] }` festlegen, welche Ansicht das
+Katalogbild zeigt und wo die zwei Maßstabs-Figuren stehen. Nach neuen Orten: Bilder erzeugen, dann
+`npm run katalog` (der Katalog bindet `katalog/<ort>.jpg` automatisch ein).
+
+Rechenzeit niedrig halten (SwiftShader rechnet auf der CPU, die Bildfläche dominiert):
+- Viele gleiche Teile als `instanzen()` (ein Draw-Call); große Flächen mit Texturen statt vieler Klötze.
+- Höchstens 2–3 Punktlichter pro Ort (jedes Licht kostet in **jedem** Pixel); Glühen über Emission
+  (`leuchtMaterial`, `ctx.leuchtend`) statt echter Lichter. Lampen über `ctx.lampe` (nachts heller).
+- Zierrat, Blätter, Wasserflächen: `userData.keine_verdeckung = true` (die Kamera-Sichtprüfung ignoriert sie).
+- Innenräume: Kamera über `kamera_grenzen` im Raum halten – außerhalb sieht man ins Leere.
 
 ### Aktionen: `registriereAktion(e)`
 

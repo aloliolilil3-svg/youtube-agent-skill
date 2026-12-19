@@ -102,6 +102,14 @@ LO = bytes(v < 90 for v in range(256))    # Grün einer Magenta-Fläche
 
 
 class Parser(argparse.ArgumentParser):
+    def format_usage(self) -> str:
+        return super().format_usage().replace("usage:", "Aufruf:", 1)
+
+    def format_help(self) -> str:
+        text = super().format_help().replace("usage:", "Aufruf:", 1)
+        text = text.replace("\noptions:\n", "\nOptionen:\n").replace("\noptional arguments:\n", "\nOptionen:\n")
+        return text.replace("show this help message and exit", "diese Hilfe anzeigen und beenden")
+
     def error(self, message: str) -> None:  # Exit-Code 2 heißt hier „Aufnahme unbrauchbar“
         if "--gameplay" in message and ("--scene" in message or "--film" in message):
             message = ("genau eins von --film (Animationsfilm), --gameplay (Gameplay) oder --scene "

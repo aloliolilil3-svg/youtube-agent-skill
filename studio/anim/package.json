@@ -8,7 +8,8 @@
   "scripts": {
     "test": "node --test --test-concurrency=1 \"tests/*.test.mjs\"",
     "katalog": "node katalog.cjs > KATALOG.md",
-    "pruefen": "node render.cjs --pruefen --drehbuch"
+    "pruefen": "node render.cjs --pruefen --drehbuch",
+    "bilder": "node ortsbilder.cjs"
   },
   "dependencies": {
     "three": "0.180.0",

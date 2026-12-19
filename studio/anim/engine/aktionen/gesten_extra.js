@@ -561,9 +561,10 @@ export function schwebePose(t, info, taumeln = 0.5, haltung = 'stehen') {
     arm_r: [-0.55 + 0.3 * n(6, 0.35), 0.15 + 0.15 * n(9, 0.3), -0.95 - 0.3 * n(7, 0.27)],
     arm_l: [-0.5 + 0.3 * n(8, 0.33), -0.15 + 0.15 * n(10, 0.29), 0.95 + 0.3 * n(11, 0.25)],
     kopf: [-0.08 + 0.08 * n(3, 0.3), 0.15 * n(4, 0.2), 0.06 * n(5, 0.25)],
-    koerper: [0.05 * n(0, 0.3), 0.08 * n(1, 0.25), 0.05 * n(2, 0.22)],
-    kippen: [0.16 * taumeln * Math.sin(t * 0.55 + info.phase), 0, 0.13 * taumeln * Math.sin(t * 0.41 + 1.3 + info.phase)],
   };
+  if (haltung === 'liegen') return o;   // liegend: nur Arme und Kopf (die Lage selbst bleibt)
+  o.koerper = [0.05 * n(0, 0.3), 0.08 * n(1, 0.25), 0.05 * n(2, 0.22)];
+  o.kippen = [0.16 * taumeln * Math.sin(t * 0.55 + info.phase), 0, 0.13 * taumeln * Math.sin(t * 0.41 + 1.3 + info.phase)];
   if (haltung === 'stehen') {
     o.bein_r = [-0.28 + 0.22 * n(0, 0.31), 0, -0.2 - 0.08 * n(1, 0.37)];
     o.bein_l = [0.12 + 0.22 * n(2, 0.29), 0, 0.2 + 0.08 * n(3, 0.33)];

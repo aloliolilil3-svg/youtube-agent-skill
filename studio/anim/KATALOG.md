@@ -14,6 +14,8 @@ Im Drehbuch: `"ort": "name"` oder `"ort": {"name": "…", <Parameter>}`. Spots s
 
 Enge Aufzugkabine aus Stahl mit Schiebetüren, Stockwerksanzeige, Tastenfeld und rotem Notrufknopf – dahinter ein Hausflur.
 
+<img src="katalog/aufzug.jpg" width="180" alt="aufzug">
+
 Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `fahrstuhl`, `lift`, `elevator` · Kamera bleibt im Raum: x -1.18…1.18, y 0.3…2.35, z -1.05…1.1
 
 **Parameter**
@@ -57,6 +59,8 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `fahrstuhl`, `lif
 ### `bahnsteig`
 
 Bahnsteig mit Dach, Bänken, Stationsschild, Abfahrtsanzeige, Bahnhofsuhr und Gleis – für Abschiede, Ankünfte und verpasste Züge.
+
+<img src="katalog/bahnsteig.jpg" width="180" alt="bahnsteig">
 
 Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `bahnhof`, `station`, `gleis`
 
@@ -108,6 +112,8 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `bahnhof`, `statio
 
 Bushaltestelle: Wartehäuschen mit Bank und Werbeplakat, Haltestellenschild mit Fahrplan, Bordstein, Straße, Häuser dahinter.
 
+<img src="katalog/bushaltestelle.jpg" width="180" alt="bushaltestelle">
+
 Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `haltestelle`, `bus_stop`
 
 **Parameter**
@@ -155,6 +161,8 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `haltestelle`, `bu
 
 Flachdach über der Stadt bei Nacht: Brüstung, Schornsteine, Antenne, Treppenhaus mit Lampe, Lichterkette, Teleskop, großer Mond über erleuchteten Häusern.
 
+<img src="katalog/dach_nacht.jpg" width="180" alt="dach_nacht">
+
 Art: **außen** · Standardlicht: `nacht` · Aliase: `dach`, `rooftop`, `dachterrasse`
 
 **Parameter**
@@ -197,6 +205,8 @@ Art: **außen** · Standardlicht: `nacht` · Aliase: `dach`, `rooftop`, `dachter
 ### `freibad`
 
 Freibad: großes Becken mit klarem Wasser und Bahnleinen, Sprungbrett, Bademeister-Hochsitz, Liegewiese mit Liegestühlen und Sonnenschirmen, Kiosk.
+
+<img src="katalog/freibad.jpg" width="180" alt="freibad">
 
 Art: **außen** · Standardlicht: `tag` · Aliase: `schwimmbad`, `pool`, `bad`
 
@@ -253,6 +263,8 @@ Art: **außen** · Standardlicht: `tag` · Aliase: `schwimmbad`, `pool`, `bad`
 
 Buntes Kinderzimmer: Bett, Schreibtisch, Spielzeugregal, Fenster, Teppich, Poster – auf Wunsch mit Geburtstags-Deko.
 
+<img src="katalog/kinderzimmer.jpg" width="180" alt="kinderzimmer">
+
 Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kids_room`, `zimmer` · Kamera bleibt im Raum: x -2.65…2.65, y 0.25…2.65, z -2.35…2.35
 
 **Parameter**
@@ -275,7 +287,7 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kids_room`, `zim
 | `boden` | `[-0.4,0,0.1]` | 30° | sitzen | 0 | auf dem Teppich sitzen |
 | `fenster` | `[0.8,0,-1.85]` | 180° | stehen | – | am Fenster, schaut hinaus |
 | `geschenk` | `[0.35,0,0]` | 0° | ablage | – | Boden in der Zimmermitte (für das Geburtstagsgeschenk) |
-| `mitte` | `[0.1,0,0.9]` | 0° | stehen | – | Zimmermitte auf dem Teppich, Blick zur Kamera |
+| `mitte` | `[-0.55,0,0.85]` | 0° | stehen | – | Zimmermitte auf dem Teppich, Blick zur Kamera |
 | `regal` | `[-0.75,0,-1.6]` | 180° | stehen | – | vor dem Spielzeugregal |
 | `schrank` | `[-1.6,0,1.55]` | -90° | stehen | – | vor dem Kleiderschrank |
 | `schreibtisch` | `[1.9,0,0.75]` | 90° | sitzen | 0.42 | am Schreibtisch auf dem Stuhl (Blick zur rechten Wand) |
@@ -288,7 +300,7 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kids_room`, `zim
 |---|---|
 | `bett` | auf das Bett |
 | `fenster` | Richtung Fenster |
-| `geschenk` | von vorn auf die Zimmermitte (Geschenk) |
+| `geschenk` | schräg von vorn auf das Geschenk in der Zimmermitte |
 | `schreibtisch` | auf den Schreibtisch |
 | `totale` | aus der vorderen rechten Ecke über das ganze Zimmer |
 | `tuer` | auf die Tür |
@@ -303,6 +315,8 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kids_room`, `zim
 ### `klassenzimmer`
 
 Grundschul-Klassenzimmer: Tafel mit Kreidetext, Uhr, Lehrerpult, neun Schultische, Fenster mit Sonne, Weltkarte, Regal.
+
+<img src="katalog/klassenzimmer.jpg" width="180" alt="klassenzimmer">
 
 Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `klasse`, `classroom`, `schulklasse` · Kamera bleibt im Raum: x -3.85…3.85, y 0.25…2.85, z -3.35…3.35
 
@@ -355,7 +369,7 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `klasse`, `classr
 | Ansicht | Beschreibung |
 |---|---|
 | `fenster` | zur Fensterseite (Gegenlicht) |
-| `klasse` | von der Tafel auf die Gesichter der Kinder |
+| `klasse` | von der Tafelseite auf die Gesichter der Kinder |
 | `tafel` | aus der Klasse auf Tafel und Lehrkraft |
 | `totale` | von hinten rechts über die Klasse zur Tafel |
 | `uhr` | auf die Uhr über der Tafel |
@@ -371,6 +385,8 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `klasse`, `classr
 ### `kueche`
 
 Familienküche: Küchenzeile mit Herd und Spüle unter dem Fenster, Kühlschrank-Ecke, Esstisch mit vier Stühlen, Hängelampe.
+
+<img src="katalog/kueche.jpg" width="180" alt="kueche">
 
 Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kitchen`, `kuechenzimmer` · Kamera bleibt im Raum: x -3.05…3.05, y 0.25…2.75, z -2.65…2.65
 
@@ -428,6 +444,8 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kitchen`, `kuech
 
 Erfinderwerkstatt: Werkbank mit Werkzeug, Regal mit leuchtenden Gläsern, große Maschine mit Hebel und Leuchtröhren, Tafel mit Formeln, Teslaspule.
 
+<img src="katalog/labor.jpg" width="180" alt="labor">
+
 Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `erfinderwerkstatt`, `werkstatt`, `lab` · Kamera bleibt im Raum: x -3.85…3.85, y 0.25…2.85, z -2.85…2.85
 
 **Parameter**
@@ -471,6 +489,8 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `erfinderwerkstat
 ### `marktplatz`
 
 Autofreier Marktplatz: Kopfsteinpflaster, Brunnen, Rathaus mit Uhrturm, bunte Giebelhäuser, Marktstände, Café, Wimpelketten.
+
+<img src="katalog/marktplatz.jpg" width="180" alt="marktplatz">
 
 Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `marktplatz_stadt`, `market_square`, `platz`
 
@@ -526,6 +546,8 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `marktplatz_stadt`
 ### `park`
 
 Stadtpark mit Ententeich (auch gefroren), Holzsteg, Bänken, Kiesweg, Bäumen und Spielplatz.
+
+<img src="katalog/park.jpg" width="180" alt="park">
 
 Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `stadtpark`, `ententeich`, `teich`
 
@@ -588,6 +610,8 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `stadtpark`, `ente
 
 Raumschiff-Brücke mit Panoramafenster ins All (Sterne, Planet, Mond), leuchtenden Steuerpulten, Kapitänssessel und Bildschirm.
 
+<img src="katalog/raumschiff.jpg" width="180" alt="raumschiff">
+
 Art: **innen** · Standardlicht: `innen_nacht` · Aliase: `weltraum`, `raumschiff_bruecke`, `spaceship`, `cockpit` · Kamera bleibt im Raum: x -3.85…3.85, y 0.25…3, z -2.85…2.85
 
 **Parameter**
@@ -629,6 +653,8 @@ Art: **innen** · Standardlicht: `innen_nacht` · Aliase: `weltraum`, `raumschif
 ### `schulflur`
 
 Langer Schulflur mit bunten Spinden, zwei Klassentüren, Pinnwand, Pokalvitrine, Bank und Trinkbrunnen.
+
+<img src="katalog/schulflur.jpg" width="180" alt="schulflur">
 
 Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `flur`, `gang`, `hallway` · Kamera bleibt im Raum: x -7.85…7.85, y 0.25…2.85, z -1.85…1.85
 
@@ -676,6 +702,8 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `flur`, `gang`, `
 ### `schulhof`
 
 Schulhof mit Fußballfeld und zwei Toren, Backstein-Schulhaus mit Schild und Uhr, Bänke, Bäume, Fahrräder, Zaun.
+
+<img src="katalog/schulhof.jpg" width="180" alt="schulhof">
 
 Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `pausenhof`, `schoolyard`, `bolzplatz`
 
@@ -730,6 +758,8 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `pausenhof`, `scho
 
 Die ganze Klötzchenstadt aus der Luft: Straßenraster, bunte Häuser, Park mit Teich, Schule, Marktplatz, Kirche, Fluss – mit Spots in 30 m Höhe für schwebende Figuren.
 
+<img src="katalog/stadt_luftbild.jpg" width="180" alt="stadt_luftbild">
+
 Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `luftbild`, `stadt_von_oben`, `ueber_der_stadt`, `aerial`
 
 **Parameter**
@@ -773,6 +803,8 @@ _keine_
 ### `strand`
 
 Sandstrand am Meer mit Palmen, Sonnenschirmen, Liegestühlen, Sandburg, Rettungsturm, Holzsteg und Möwen.
+
+<img src="katalog/strand.jpg" width="180" alt="strand">
 
 Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `beach`, `meer`, `kueste`
 
@@ -822,6 +854,8 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `beach`, `meer`, `
 ### `strasse_vorstadt`
 
 Vorstadtstraße: drei bunte Häuser mit Vorgärten, Gehweg, Straße mit Zebrastreifen, Laternen, Briefkasten, Häuser gegenüber.
+
+<img src="katalog/strasse_vorstadt.jpg" width="180" alt="strasse_vorstadt">
 
 Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `strasse`, `vorstadt`, `street`
 
@@ -888,6 +922,8 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `strasse`, `vorsta
 
 Süßigkeitenladen mit Regalen voller Bonbongläser, Theke mit Riesenlutschern, Kaugummiautomat, gestreifter Tapete und Schaufenster.
 
+<img src="katalog/suessigkeitenladen.jpg" width="180" alt="suessigkeitenladen">
+
 Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `candy_shop`, `bonbonladen`, `suesswarenladen` · Kamera bleibt im Raum: x -3.85…3.85, y 0.25…2.85, z -2.85…2.85
 
 **Parameter**
@@ -929,6 +965,8 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `candy_shop`, `bo
 ### `supermarkt`
 
 Heller Supermarkt mit Regalgängen, zwei Tiefkühltruhen voller Eis, Kasse, Obststand und Einkaufswagen.
+
+<img src="katalog/supermarkt.jpg" width="180" alt="supermarkt">
 
 Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `laden`, `einkaufsladen` · Kamera bleibt im Raum: x -5.85…5.85, y 0.25…3.4, z -4.85…4.85
 
@@ -980,6 +1018,8 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `l
 
 Sonnige Waldlichtung im dichten Mischwald mit Waldweg, Baumstamm zum Sitzen, Baumstumpf, Fliegenpilzen, Farnen und Wegweiser.
 
+<img src="katalog/wald.jpg" width="180" alt="wald">
+
 Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `forest`, `lichtung`, `waldlichtung`
 
 **Parameter**
@@ -1024,6 +1064,8 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `forest`, `lichtun
 ### `wohnzimmer`
 
 Gemütliches Wohnzimmer: Sofa, Couchtisch, Sessel, Stehlampe, Fenster mit Sonne, Fernseher, Regal, Tür.
+
+<img src="katalog/wohnzimmer.jpg" width="180" alt="wohnzimmer">
 
 Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `living_room`, `stube` · Kamera bleibt im Raum: x -3.35…3.35, y 0.25…2.75, z -2.85…2.85
 
@@ -1188,7 +1230,7 @@ Rosa Eiswagen mit Riesen-Eistüte auf dem Dach, Markise und Verkaufsfenster auf 
 
 ### `ente`
 
-Gelbe Ente – schwimmt, watschelt oder fährt mit Schlittschuhen im Kreis (Parameter „kreisen“). · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `duck`, `quietscheente`
+Gelbe Deko-Ente – schwimmt, watschelt oder fährt mit Schlittschuhen im Kreis (Parameter „kreisen“); eine Ente, die selbst spielt, ist der Körper „ente“. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `duck`, `quietscheente`
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
@@ -1737,7 +1779,7 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `regen` | Regen um die Kamera herum (traurig, Sturm). Am besten mit Licht „sturm“. | 4 s | nein (um die Kamera) | `rain` |
 | `regenbogen` | Ein Regenbogen wächst als Bogen über dem Ziel auf und leuchtet sanft (Happy End, Wunder). | 2.5 s | ja (`an`/`pos`) | `rainbow` |
 | `schnee` | Leise fallender Schnee um die Kamera (Winter, Weihnachten, Stille). | 4 s | nein (um die Kamera) | `snow` |
-| `schweben` | Requisiten heben ab und schweben sanft auf und ab, drehen sich langsam und treiben auf Wunsch davon (Schwerkraft fällt aus); sie bleiben bis Szenenende in der Luft. | 1.5 s | nein (um die Kamera) | `schwerelos`, `abheben`, `float` |
+| `schweben` | Requisiten (Stifte, Hefte, Pausenbrot …) heben ab, schweben sanft auf und ab, drehen sich langsam und treiben auf Wunsch davon; sie bleiben bis Szenenende in der Luft (Figuren schweben mit der Aktion „schweben“). | 1.5 s | nein (um die Kamera) | `schwerelos`, `abheben`, `float` |
 | `staubwolke` | Bodennahe Staubwolke, die zur Seite aufquillt (Bremsen, Landung, Aufprall, Davonrennen). | 1 s | ja (`an`/`pos`) | `staub`, `dust`, `bremswolke` |
 | `sterne` | Sterne platzen heraus (Treffer, Erfolg, Aha-Moment). | 1.2 s | ja (`an`/`pos`) | `stars` |
 | `tempo_linien` | Weiße Tempo-Linien hinter einer rennenden Figur (Comic-Geschwindigkeit). | 1.5 s | ja (`an`/`pos`) | `speed_lines`, `speedlines` |

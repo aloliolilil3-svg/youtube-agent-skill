@@ -43,7 +43,7 @@ registriereOrt({
   },
   ansichten: {
     totale: { pos: [5.5, 3.15, 4.6], blick: [0.2, 0.75, -2.2], fov: 64, beschreibung: 'aus der vorderen rechten Ecke über Truhen und Gänge' },
-    truhen: { pos: [0.9, 1.75, 1.6], blick: [3.6, 0.7, -1.6], fov: 52, beschreibung: 'auf die Tiefkühltruhen' },
+    truhen: { pos: [1.75, 1.8, 2.7], blick: [3.5, 0.6, -1.6], fov: 54, beschreibung: 'auf die Tiefkühltruhen' },
     gang: { pos: [-0.9, 1.6, 4.6], blick: [-0.9, 1.1, -4.5], fov: 50, beschreibung: 'den mittleren Gang hinunter' },
     kasse: { pos: [-1.6, 1.7, 4.6], blick: [-4.0, 0.9, 2.9], fov: 52, beschreibung: 'auf die Kasse' },
     eingang: { pos: [1.2, 1.7, 1.0], blick: [6, 1.2, 3.2], fov: 55, beschreibung: 'auf die Glas-Schiebetür' },

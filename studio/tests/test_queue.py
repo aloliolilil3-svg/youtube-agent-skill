@@ -294,9 +294,15 @@ class QueueTest(unittest.TestCase):
         for number in ("008", "009"):
             if number in stories:
                 self.assertNotIn("alt", stories[number])
-        order = json.loads((STUDIO / "reihenfolge.json").read_text(encoding="utf-8"))
-        self.assertIsInstance(order, list)
-        self.assertEqual(order[:2], ["008-moebel-haustier", "009-schwerkraft-dienstag"])
+        path = STUDIO / "reihenfolge.json"
+        if path.exists():  # der Besitzer darf die Liste jederzeit ändern – sie muss nur lesbar bleiben
+            order = json.loads(path.read_text(encoding="utf-8"))
+            self.assertIsInstance(order, list)
+            self.assertTrue(all(isinstance(x, str) for x in order), order)
+            r = subprocess.run([sys.executable, "-B", str(STUDIO / "queue.py"), "--json"],
+                               capture_output=True, text=True, cwd=STUDIO.parent)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertFalse([w for w in json.loads(r.stdout)["warnungen"] if "reihenfolge.json" in w])
 
     # ------------------------------------------------------------ Aufnahmen
     def test_recording_names(self):
@@ -375,7 +381,8 @@ class QueueTest(unittest.TestCase):
         r = self.run_queue("--timings", "6", "--json")
         data = json.loads(r.stdout)[0]
         self.assertEqual((data["woerter"], data["szene"], len(data["saetze"])), (99, 34.53, 16))
-        self.assertEqual(data["saetze"][0], {"nr": "S01", "von": 0.03, "bis": 1.18, "text": "Du steckst im Aufzug fest."})
+        self.assertEqual(data["saetze"][0],
+                         {"nr": "S01", "von": 0.03, "bis": 1.18, "text": "Du steckst im Aufzug fest."})
         self.assertAlmostEqual(data["saetze"][1]["von"] - data["saetze"][0]["bis"], 0.4, delta=0.011)  # Satzpause
         r = self.run_queue("--timings", "7")
         self.assertEqual(r.returncode, 1)

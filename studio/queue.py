@@ -365,7 +365,8 @@ def print_state(state: dict) -> None:
     nxt = state["naechste"]
     if nxt:
         print(f"Nächste Geschichte: {nxt['story']}")
-        print(f"Aufnahme dafür: {nxt['aufnahme'] or ('keine (Video als Animation)' if animation else 'keine (Video mit Gameplay)')}")
+        without = "keine (Video als Animation)" if animation else "keine (Video mit Gameplay)"
+        print(f"Aufnahme dafür: {nxt['aufnahme'] or without}")
         print(f"Drehbuch dafür: {nxt['drehbuch'] or 'fehlt – zuerst schreiben (studio/anim/DREHBUCH.md)'}")
     else:
         print("Nächste Geschichte: keine (keine nutzbare unveröffentlichte Geschichte)")
@@ -461,14 +462,16 @@ def main(argv: list[str] | None = None) -> int:
     german_argparse()
     ap = argparse.ArgumentParser(
         prog="queue.py",
-        description="Zeigt die Warteschlange der Geschichten: Status (bereit / reserviert – wartet auf "
-                    "Aufnahme / Aufnahme vorhanden), die nächste Geschichte, die nächste freie Nummer, "
-                    "den letzten Upload und wie viele neue Geschichten nötig sind.",
+        description="Zeigt die Warteschlange der Geschichten in ihrer Reihenfolge (studio/reihenfolge.json, dann "
+                    "neue, „alt“ zuletzt): Status (bereit / reserviert – wartet auf Aufnahme / Aufnahme "
+                    "vorhanden), ob es ein Drehbuch gibt, die nächste Geschichte, die nächste freie Nummer, "
+                    "den letzten Upload (auch übergebene) und wie viele neue Geschichten nötig sind.",
         epilog="Exit-Codes: 0 = ok, 1 = Fehler (z. B. published.json beschädigt).")
     ap.add_argument("--json", action="store_true", help="Ausgabe als JSON (für Skripte)")
     ap.add_argument("--timings", nargs="+", metavar="STORY",
-                    help="geschätzte Satz-Zeiten (Sekunden nach der Startklappe) für eine oder mehrere "
-                         "Geschichten: Pfad oder Nummer, „alle“ = alle Geschichten")
+                    help="geschätzte Satz-Zeiten (Sekunden ab Beginn der Stimme, bei Szenen nach der Startklappe; "
+                         "wie die kostenlose Stimme mit der Satzpause aus config.json) für eine oder mehrere "
+                         "Geschichten: Pfad oder Nummer, „alle“ = alle Geschichten. Echte Zeiten: tts.py --zeiten")
     ap.add_argument("--aufnahmen", type=Path, default=RECORDINGS,
                     help="Ordner mit den Studio-Aufnahmen (Standard: aufnahmen/ im Repository)")
     a = ap.parse_args(argv)

@@ -4,11 +4,14 @@
 - get_access_token(): holt per Refresh-Token einen OAuth-Zugriffstoken. Er gilt ca. 1 Stunde,
   wird nur im laufenden Prozess gemerkt und nie ausgegeben oder gespeichert.
 - api_get(): GET auf die YouTube Data API v3 (wiederholt bei 5xx und Netzwerkfehlern).
-- http_request(), send(), api_error(): gemeinsame HTTP-Hilfen für upload.py und stats.py.
+- analytics_get(): GET auf die YouTube Analytics API (eigene Zahlen, Zuschauerbindung); braucht
+  yt-analytics.readonly oder youtube.readonly.
+- http_request(), send(), api_error(): gemeinsame HTTP-Hilfen für upload.py, stats.py und google_check.py.
 
 Direkt aufgerufen prüft das Skript den Zugang:
   python3 studio/yt_auth.py             # Token holen, Rechte und Kanalname zeigen (1 Quota-Einheit)
   python3 studio/yt_auth.py --dry-run   # nur prüfen, ob die Variablen gesetzt sind (kein Netzwerk)
+Alles zusammen (auch Statistik und Trends-Schlüssel): python3 studio/google_check.py
 """
 from __future__ import annotations
 
@@ -26,9 +29,13 @@ import urllib.request
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 API_BASE = "https://www.googleapis.com/youtube/v3"
 UPLOAD_BASE = "https://www.googleapis.com/upload/youtube/v3"
+ANALYTICS_BASE = "https://youtubeanalytics.googleapis.com/v2"
 
 SCOPE_UPLOAD = "https://www.googleapis.com/auth/youtube.upload"
 SCOPE_READONLY = "https://www.googleapis.com/auth/youtube.readonly"
+SCOPE_ANALYTICS = "https://www.googleapis.com/auth/yt-analytics.readonly"  # optional: Statistik/Zuschauerbindung
+SCOPES_ANALYTICS = {SCOPE_ANALYTICS, "https://www.googleapis.com/auth/yt-analytics-monetary.readonly"}
+GUIDE = "studio/GOOGLE-VERBINDEN.md"
 # Diese Scopes schließen Upload und Lesen mit ein.
 _SCOPES_FULL = {"https://www.googleapis.com/auth/youtube",
                 "https://www.googleapis.com/auth/youtube.force-ssl"}
@@ -41,26 +48,31 @@ NETWORK_ERRORS = (OSError, http.client.HTTPException)
 EXIT_ERROR, EXIT_CONFIG, EXIT_AUTH = 1, 2, 3
 
 SETUP_HELP = """\
-Benötigte Umgebungsvariablen (Werte werden nie ausgegeben; Anleitung: studio/SETUP.md):
-  YT_CLIENT_ID       OAuth-Client-ID, Typ „Webanwendung“             → Abschnitt F
-  YT_CLIENT_SECRET   Client-Secret dieses Clients                    → Abschnitt F
-  YT_REFRESH_TOKEN   Refresh-Token des Kanals (OAuth Playground)      → Abschnitt G
+Benötigte Umgebungsvariablen (Werte werden nie ausgegeben; Anleitung: studio/GOOGLE-VERBINDEN.md):
+  YT_CLIENT_ID       Client ID, Typ „Webanwendung“                      → Teil 3, Schritte 10–12
+  YT_CLIENT_SECRET   Client secret dieses Clients                       → Teil 3, Schritt 12
+  YT_REFRESH_TOKEN   Refresh token des Kanals (OAuth Playground)        → Teil 4
                      mit den Scopes https://www.googleapis.com/auth/youtube.upload
-                                und https://www.googleapis.com/auth/youtube.readonly
-Eintragen als Umgebungsvariablen der Cloud-Umgebung (Abschnitt H) – nie in den Chat.
+                                    https://www.googleapis.com/auth/youtube.readonly
+                                    https://www.googleapis.com/auth/yt-analytics.readonly
+                     (der dritte ist für Statistik und Zuschauerbindung; ohne ihn klappen
+                     Hochladen und Lesen trotzdem)
+Eintragen als Umgebungsvariablen der Cloud-Umgebung (Teil 5) – nie in den Chat.
+Alles auf einmal prüfen (auch Statistik und Trends-Schlüssel): python3 studio/google_check.py
 
 Wichtig:
-  - Steht die App im Google-Cloud-Projekt noch auf „Test“ (Testing), laufen Refresh-Tokens
-    nach 7 Tagen ab → App auf „In Produktion“ veröffentlichen (Abschnitt E7).
-  - Nicht geprüfte („unaudited“) API-Projekte können nur PRIVATE Videos hochladen
-    (Abschnitt I, Audit: https://support.google.com/youtube/contact/yt_api_form).
+  - Steht die App im Google-Cloud-Projekt noch auf „Testing“, laufen Refresh-Tokens nach 7 Tagen ab
+    → Teil 3, Schritt 9 („Publish app“ → In production), danach Teil 4 und 5 wiederholen.
+  - Sichtbarkeit neuer Uploads: "privacy" in studio/config.json. (Laut der offiziellen Beschreibung
+    der YouTube Data API, Stand 12/2026, sind Uploads ungeprüfter Projekte nicht mehr auf „privat“
+    beschränkt.)
 
 Exit-Codes: 0 = ok, 1 = Netzwerk-/API-Fehler, 2 = Konfiguration fehlt oder ist ungültig,
             3 = Anmeldung abgelehnt (invalid_grant, invalid_client, unauthorized_client,
                 fehlendes Recht)
 
-Nur für Tests: YT_TOKEN_URL, YT_API_BASE und YT_UPLOAD_BASE ersetzen die Google-Adressen
-(erlaubt sind nur Adressen auf localhost/127.0.0.1)."""
+Nur für Tests: YT_TOKEN_URL, YT_API_BASE, YT_UPLOAD_BASE und YT_ANALYTICS_BASE ersetzen die
+Google-Adressen (erlaubt sind nur Adressen auf localhost/127.0.0.1)."""
 
 
 class YtError(Exception):
@@ -74,6 +86,10 @@ class ConfigError(YtError):
 
 class AuthError(YtError):
     exit_code = EXIT_AUTH
+
+    def __init__(self, message: str, reason: str = ""):
+        super().__init__(message)
+        self.reason = reason  # z. B. invalid_grant, invalid_client, unauthorized_client, scope
 
 
 class ApiError(YtError):
@@ -122,6 +138,10 @@ def api_base() -> str:
 
 def upload_base() -> str:
     return _endpoint("YT_UPLOAD_BASE", UPLOAD_BASE)
+
+
+def analytics_base() -> str:
+    return _endpoint("YT_ANALYTICS_BASE", ANALYTICS_BASE)
 
 
 # ---------------------------------------------------------------- HTTP
@@ -191,12 +211,12 @@ def send(method: str, url: str, headers: dict | None = None, data: bytes | None 
 # ---------------------------------------------------------------- Fehlertexte
 _QUOTA = ("Das Tageskontingent der YouTube-API (10.000 Einheiten) ist aufgebraucht. Es wird um "
           "Mitternacht pazifischer Zeit zurückgesetzt (meist 9:00 Uhr deutscher Zeit).")
-_SCOPES = ("Dem Token fehlt ein Recht. Refresh-Token neu holen mit beiden Scopes "
-           f"{SCOPE_UPLOAD} und {SCOPE_READONLY} (studio/SETUP.md, G).")
-_API_OFF = ("Die „YouTube Data API v3“ ist im Google-Cloud-Projekt nicht aktiviert "
-            "(studio/SETUP.md, C).")
-_NO_CHANNEL = ("Dieses Google-Konto hat keinen YouTube-Kanal. Refresh-Token neu holen und dabei mit dem "
-               "Konto des Kanals anmelden und den Kanal auswählen (studio/SETUP.md, G4).")
+_SCOPES = (f"Dem Token fehlt ein Recht. {GUIDE}, Teil 4 ab Schritt 3 wiederholen (alle 3 Adressen "
+           f"eintragen, in Schritt 6 alle Haken setzen), dann in Teil 5 YT_REFRESH_TOKEN ersetzen.")
+_API_OFF = (f"Die „YouTube Data API v3“ ist im Google-Cloud-Projekt nicht aktiviert ({GUIDE}, Teil 1, "
+            "Schritt 4; danach ein paar Minuten warten).")
+_NO_CHANNEL = (f"Dieses Google-Konto hat keinen YouTube-Kanal. {GUIDE}, Teil 4 wiederholen, dabei mit dem "
+               "Konto des Kanals anmelden und den Kanal auswählen (Schritt 4), dann Teil 5.")
 HINTS = {
     "quotaExceeded": _QUOTA,
     "dailyLimitExceeded": _QUOTA,
@@ -212,7 +232,7 @@ HINTS = {
     "invalidTitle": "Ungültiger Titel (max. 100 Zeichen, keine < oder >).",
     "invalidDescription": "Ungültige Beschreibung (max. 5000 Bytes, keine < oder >).",
     "invalidTags": "Ungültige Tags (zusammen max. 500 Zeichen).",
-    "invalidCategoryId": "Ungültige Kategorie: category_id in studio/config.json prüfen (\"20\" = Gaming).",
+    "invalidCategoryId": "Ungültige Kategorie: category_id in studio/config.json prüfen (\"1\" = Film & Animation).",
     "invalidPublishAt": "Ungültiger Zeitpunkt: --publish-at muss in der Zukunft liegen und geht nur mit private.",
 }
 
@@ -259,7 +279,7 @@ def _missing_env_error(missing: list[str]) -> ConfigError:
     return ConfigError(
         "Fehlende Umgebungsvariable(n): " + ", ".join(missing) + "\n"
         "→ In den Einstellungen der Cloud-Umgebung als Umgebungsvariable eintragen "
-        "(studio/SETUP.md: Client-ID/Secret Abschnitt F, Refresh-Token Abschnitt G, Eintragen Abschnitt H). "
+        f"({GUIDE}: Client ID/Secret Teil 3, Refresh-Token Teil 4, Eintragen Teil 5). "
         "Neue Werte gelten erst in einer neuen Sitzung.")
 
 
@@ -320,25 +340,25 @@ def _token_error(status: int, body: bytes) -> YtError:
         return AuthError(
             f"Anmeldung abgelehnt (invalid_grant): Der Refresh-Token (YT_REFRESH_TOKEN) ist abgelaufen "
             f"oder wurde widerrufen{google}.\n"
-            "Häufigster Grund: Die App im Google-Cloud-Projekt (OAuth-Zustimmungsbildschirm / Google Auth "
-            "Platform) steht noch im Modus „Test“ (Testing) – dann laufen Refresh-Tokens nach 7 Tagen ab.\n"
-            "→ Lösung: Unter „Zielgruppe“ auf „In Produktion“ veröffentlichen (studio/SETUP.md, E7), dann "
-            "einen neuen Refresh-Token holen (G) und YT_REFRESH_TOKEN ersetzen (H).\n"
+            "Häufigster Grund: Die App im Google-Cloud-Projekt (Google Auth Platform) steht noch im Modus "
+            "„Testing“ – dann laufen Refresh-Tokens nach 7 Tagen ab.\n"
+            f"→ Lösung: {GUIDE}, Teil 3, Schritt 9 („Publish app“ → In production), dann Teil 4 wiederholen "
+            "und in Teil 5 nur YT_REFRESH_TOKEN ersetzen.\n"
             "Andere mögliche Gründe: Zugriff unter myaccount.google.com/permissions entfernt, Token "
-            "6 Monate nicht benutzt, oder er wurde mit einem anderen OAuth-Client erzeugt.")
+            "6 Monate nicht benutzt, oder er wurde mit einem anderen OAuth-Client erzeugt.", code)
     if code == "invalid_client":
         return AuthError(
             f"Anmeldung abgelehnt (invalid_client): YT_CLIENT_ID oder YT_CLIENT_SECRET ist falsch{google}.\n"
-            "→ Beide Werte erneut kopieren (studio/SETUP.md, F), Refresh-Token mit genau diesem Client "
-            "holen (G) und alles eintragen (H).")
+            f"→ Beide Werte neu eintragen ({GUIDE}, Teil 5; Secret verloren: in Teil 3 beim Client ein neues "
+            "anlegen), dann Teil 4 mit genau diesem Client.", code)
     if code == "unauthorized_client":
         return AuthError(
             f"Anmeldung abgelehnt (unauthorized_client): Der Refresh-Token gehört zu einem anderen "
             f"OAuth-Client{google}.\n"
-            "→ Im OAuth Playground mit „Use your own OAuth credentials“ und genau diesem Client einen neuen "
-            "Refresh-Token holen (studio/SETUP.md, G) und eintragen (H).")
+            f"→ {GUIDE}, Teil 4 wiederholen (Schritt 2: Haken bei „Use your own OAuth credentials“ mit genau "
+            "diesem Client), dann Teil 5.", code)
     detail = f", {code}" if code else ""
-    return AuthError(f"Anmeldung bei Google abgelehnt (HTTP {status}{detail}){google}.")
+    return AuthError(f"Anmeldung bei Google abgelehnt (HTTP {status}{detail}){google}.", code)
 
 
 def _check_scopes(granted: set, require) -> None:
@@ -348,8 +368,9 @@ def _check_scopes(granted: set, require) -> None:
     if missing:
         raise AuthError(
             "Dem Refresh-Token fehlt ein Recht (Scope): " + ", ".join(missing) + "\n"
-            f"→ Refresh-Token neu holen und dabei beide Scopes angeben: {SCOPE_UPLOAD} {SCOPE_READONLY} "
-            "(studio/SETUP.md, E5 und G, dann H).")
+            f"→ {GUIDE}, Teil 4 ab Schritt 3 wiederholen und alle 3 Adressen angeben ({SCOPE_UPLOAD} "
+            f"{SCOPE_READONLY} {SCOPE_ANALYTICS}), in Schritt 6 alle Haken setzen, dann in Teil 5 "
+            "YT_REFRESH_TOKEN ersetzen.", "scope")
 
 
 # ---------------------------------------------------------------- API
@@ -370,6 +391,39 @@ def api_get(resource: str, params: dict, action: str) -> dict:
     if not isinstance(data, dict):
         raise ApiError(f"{action}: Die Antwort von YouTube ist kein gültiges JSON-Objekt.", status)
     api_calls += 1
+    return data
+
+
+_ANALYTICS_OFF = {"accessNotConfigured", "SERVICE_DISABLED"}
+_ANALYTICS_RIGHT = {"insufficientPermissions", "ACCESS_TOKEN_SCOPE_INSUFFICIENT", "forbidden"}
+
+
+def has_analytics(granted: set) -> bool:
+    """Darf der Token Statistiken lesen? Google nimmt dafür yt-analytics.readonly – laut Doku auch youtube.readonly."""
+    return bool(granted & SCOPES_ANALYTICS)
+
+
+def analytics_get(params: dict, action: str = "Statistik abfragen") -> dict:
+    """GET {analytics_base}/reports?params (YouTube Analytics API) mit OAuth. ApiError mit deutscher Erklärung."""
+    url = f"{analytics_base()}/reports?{urllib.parse.urlencode(params)}"
+    status, _, body = send("GET", url, {"Accept": "application/json"}, action=action)
+    if status != 200:
+        err = api_error(status, body, action)
+        why = ", ".join(err.reasons) or f"HTTP {status}"
+        if _ANALYTICS_OFF & set(err.reasons):
+            raise ApiError(f"{action}: Die „YouTube Analytics API“ ist im Google-Cloud-Projekt nicht aktiviert "
+                           f"({why}).\n→ {GUIDE}, Teil 1, Schritt 5; danach ein paar Minuten warten.",
+                           status, err.reasons)
+        if _ANALYTICS_RIGHT & set(err.reasons):
+            raise ApiError(f"{action}: Dem Zugang fehlt das Recht für Statistiken ({why}).\n→ {_SCOPES}",
+                           status, err.reasons)
+        raise err
+    try:
+        data = json.loads(body.decode("utf-8"))
+    except (ValueError, UnicodeDecodeError):
+        data = None
+    if not isinstance(data, dict):
+        raise ApiError(f"{action}: Die Antwort der YouTube Analytics API ist kein gültiges JSON-Objekt.", status)
     return data
 
 
@@ -428,6 +482,9 @@ def main(argv=None) -> int:
                              ("Lesen (youtube.readonly)", SCOPE_READONLY)):
             state = "unbekannt" if not granted else ("ja" if has_scope(granted, scope) else "NEIN")
             print(f"Recht {label}: {state}")
+        state = ("unbekannt" if not granted else "ja" if has_analytics(granted)
+                 else f"nein (freiwillig – für Statistik und Zuschauerbindung: {GUIDE}, Teil 4)")
+        print(f"Recht Statistik (yt-analytics.readonly): {state}")
         if granted and not has_scope(granted, SCOPE_READONLY):
             raise AuthError(f"Ohne Lese-Recht kann der Kanal nicht abgefragt werden.\n→ {_SCOPES}")
         data = api_get("channels", {"part": "snippet", "mine": "true"}, "Kanal abfragen")

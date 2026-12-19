@@ -308,7 +308,7 @@ class AssembleTest(unittest.TestCase):
         r = self.RATE
         chunks = [speech_pcm(1.0, r, 0.22, 0.20), speech_pcm(0.5, r, 0.18, 0.25), speech_pcm(2.0, r, 0.0, 0.0)]
         audio, spans = tts.assemble(chunks, r, 0.4)
-        lead, trail, gap = round(tts.LEAD * r), round(tts.TRAIL * r), round(0.4 * r)
+        lead, gap = round(tts.LEAD * r), round(0.4 * r)
         self.assertEqual(spans[0], (lead, lead + r))                 # erster Laut nach 0,03 s
         self.assertEqual(spans[1][0] - spans[0][1], gap)              # Pause = genau 0,4 s
         self.assertEqual(spans[1][1] - spans[1][0], round(0.5 * r))

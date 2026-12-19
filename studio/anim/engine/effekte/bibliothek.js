@@ -176,7 +176,7 @@ registriereEffekt({
 
 registriereEffekt({
   name: 'schweben', aliase: ['schwerelos', 'abheben', 'float'],
-  beschreibung: 'Requisiten heben ab und schweben sanft auf und ab, drehen sich langsam und treiben auf Wunsch davon (Schwerkraft fällt aus); sie bleiben bis Szenenende in der Luft.',
+  beschreibung: 'Requisiten (Stifte, Hefte, Pausenbrot …) heben ab, schweben sanft auf und ab, drehen sich langsam und treiben auf Wunsch davon; sie bleiben bis Szenenende in der Luft (Figuren schweben mit der Aktion „schweben“).',
   standard_dauer: 1.5, welt: true, nachlauf: BLEIBT,
   parameter: {
     requisiten: { typ: 'liste', element: ID, min: 1, pflicht: true, beschreibung: 'IDs der Requisiten, z. B. ["stift1", "heft1"]' },

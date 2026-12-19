@@ -9,6 +9,7 @@
 //
 // Der Test tests/katalog.test.mjs prüft, dass KATALOG.md dem aktuellen Stand entspricht.
 
+const fs = require('fs');
 const path = require('path');
 const { pathToFileURL } = require('url');
 const { ladeEngine } = require('./render.cjs');
@@ -65,6 +66,8 @@ async function erzeuge() {
     z();
     z(`${md(o.beschreibung)}`);
     z();
+    // Standbild der Totale (node ortsbilder.cjs → katalog/<ort>.jpg), falls vorhanden
+    if (fs.existsSync(path.join(__dirname, 'katalog', `${o.name}.jpg`))) { z(`<img src="katalog/${o.name}.jpg" width="180" alt="${o.name}">`); z(); }
     z(`Art: **${o.art === 'innen' ? 'innen' : 'außen'}** · Standardlicht: ${code(o.standard_licht || 'goldene_stunde')} · Aliase: ${aliasText(o)}${o.kamera_grenzen ? ` · Kamera bleibt im Raum: x ${o.kamera_grenzen.min[0]}…${o.kamera_grenzen.max[0]}, y ${o.kamera_grenzen.min[1]}…${o.kamera_grenzen.max[1]}, z ${o.kamera_grenzen.min[2]}…${o.kamera_grenzen.max[2]}` : ''}${o.vorne ? ` · Vorderseite: ${o.vorne}°` : ''}`);
     z();
     z('**Parameter**');
