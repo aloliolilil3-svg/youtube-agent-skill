@@ -217,16 +217,17 @@ geste({
   name: 'angstsprung', aliase: ['scared_jump', 'schrecksprung'],
   beschreibung: 'Springt vor Schreck hoch in die Luft, strampelt dort wie im Comic und landet wieder.',
   standard_dauer: 1.3, ausdruck: 'schock', ein: 0.05, aus: 0.2,
-  parameter: { hoehe: { typ: 'zahl', min: 0.2, max: 4, standard: 0.9, beschreibung: 'Sprunghöhe in Metern' } },
+  parameter: { hoehe: { typ: 'zahl', min: 0.1, max: 4, standard: 0.55, beschreibung: 'Sprunghöhe in Metern (bei einem Erwachsenen; Kinder springen anteilig niedriger)' } },
   maske: ['wurzel', 'bein_r', 'bein_l', 'arm_r', 'arm_l', 'koerper', 'kopf', 'skala'],
-  pose(l, d, p) {
+  pose(l, d, p, info) {
+    const H = p.hoehe * Math.min(1.2, Math.max(0.3, info.masse.skala));
     const u = clamp(l / Math.max(d, 0.6));
     const hoch = u < 0.08 ? -0.06 * (u / 0.08) : u < 0.35 ? EASING.raus((u - 0.08) / 0.27) : u < 0.55 ? 1 : u < 0.85 ? 1 - EASING.rein((u - 0.55) / 0.3) : 0;
     const luft = u > 0.08 && u < 0.85 ? 1 : 0;
     const st = Math.sin(2 * PI * 7 * l) * luft;
     const land = u >= 0.85 ? Math.sin(PI * (u - 0.85) / 0.15) : u < 0.08 ? u / 0.08 : 0;
     return {
-      wurzel: [0, hoch > 0 ? p.hoehe * hoch : hoch, 0],
+      wurzel: [0, hoch > 0 ? H * hoch : hoch, 0],
       bein_r: [-0.9 * st * luft - 0.1, 0, -0.08], bein_l: [0.9 * st * luft - 0.1, 0, 0.08],
       arm_r: [-0.3, 0, -2.3 - 0.35 * Math.sin(2 * PI * 5 * l) * luft], arm_l: [-0.3, 0, 2.3 + 0.35 * Math.sin(2 * PI * 5 * l + 1) * luft],
       koerper: [-0.1 * luft, 0, 0], kopf: [-0.18 * luft, 0, 0],
@@ -266,13 +267,14 @@ geste({
   name: 'salto', aliase: ['somersault', 'flip', 'purzelbaum'],
   beschreibung: 'Schlägt einen Salto (vorwärts oder rückwärts) – mit Sprung, oder in der Schwerelosigkeit auf der Stelle (hoehe 0).',
   standard_dauer: 1.1, ausdruck: 'jubel', ein: 0.05, aus: 0.2,
-  parameter: { richtung: { typ: 'wahl', werte: ['vorwaerts', 'rueckwaerts'], standard: 'rueckwaerts' }, hoehe: { typ: 'zahl', min: 0, max: 4, standard: 0.8, beschreibung: 'Sprunghöhe (0 = schwebend)' } },
+  parameter: { richtung: { typ: 'wahl', werte: ['vorwaerts', 'rueckwaerts'], standard: 'rueckwaerts' }, hoehe: { typ: 'zahl', min: 0, max: 4, standard: 0.45, beschreibung: 'Sprunghöhe (0 = schwebend, z. B. in der Schwerelosigkeit)' } },
   maske: ['kippen', 'wurzel', 'bein_r', 'bein_l', 'arm_r', 'arm_l'],
-  pose(l, d, p) {
+  pose(l, d, p, info) {
+    const H = p.hoehe * Math.min(1.2, Math.max(0.3, info.masse.skala));
     const u = clamp(l / Math.max(d, 0.3));
     const dreh = l < d ? (p.richtung === 'vorwaerts' ? 1 : -1) * 2 * PI * EASING.reinraus(clamp((u - 0.1) / 0.8)) : 0;
     const tuck = buckel(u, 0.08, 0.92);
-    return { kippen: [dreh, 0, 0], wurzel: [0, p.hoehe * 4 * u * (1 - u) + 0.35 * tuck * (p.hoehe > 0 ? 1 : 0.3), 0], bein_r: [-1.3 * tuck, 0, -0.05], bein_l: [-1.3 * tuck, 0, 0.05], arm_r: [-1.2 * tuck, 0.3 * tuck, -0.2], arm_l: [-1.2 * tuck, -0.3 * tuck, 0.2] };
+    return { kippen: [dreh, 0, 0], wurzel: [0, H * 4 * u * (1 - u) + 0.22 * tuck * (p.hoehe > 0 ? 1 : 0.3) * info.masse.skala, 0], bein_r: [-1.3 * tuck, 0, -0.05], bein_l: [-1.3 * tuck, 0, 0.05], arm_r: [-1.2 * tuck, 0.3 * tuck, -0.2], arm_l: [-1.2 * tuck, -0.3 * tuck, 0.2] };
   },
 });
 
@@ -437,7 +439,7 @@ geste({
   parameter: { hand: HAND1 },
   maske: ['arm_r', 'arm_l', 'kopf', 'koerper'],
   pose(l, d, p) {
-    return seitig(p, { arm_r: [-2.6, 0.82, 0.32], kopf: [-0.08, 0.45 * Math.sin(l * 1.1), 0], koerper: [0.08, 0, 0] });
+    return seitig(p, { arm_r: [-2.82, 0.6, 0.12], kopf: [-0.1, 0.4 * Math.sin(l * 1.1), 0], koerper: [0.08, 0, 0] });
   },
 });
 

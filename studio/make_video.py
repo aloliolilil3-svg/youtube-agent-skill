@@ -951,7 +951,36 @@ def main() -> None:
     out = a.out.resolve()
     out.parent.mkdir(parents=True, exist_ok=True)
     cover = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1"
-    if a.scene:
+    # Ein-Wort-Untertitel: Schrift aus dem Repository (studio/fonts/), sonst die System-Schriften
+    ass_filter = f"ass=caps.ass:fontsdir={'fonts' if captions == 'wort' else '/usr/share/fonts'}"
+    duration_arg = f"{total:.2f}"
+    if a.film:
+        try:
+            info = probe_video(a.film)
+        except ValueError as e:
+            fail(f"Film {a.film} ist kein lesbares Video ({e}).")
+        rest = total - info["duration"]
+        print("\n".join(describe_film(a.film, info, voice, total, rest)))
+        if abs(rest) > BIG_GAP:
+            what = (f"das letzte Bild steht {rest:.1f} s" if rest > 0
+                    else f"die letzten {-rest:.1f} s des Films fallen weg")
+            warn(f"Film ({info['duration']:.1f} s) und Stimme ({total:.1f} s mit Nachlauf) passen nicht zusammen – "
+                 f"{what}.")
+        chain = [cover] if (info["width"], info["height"]) != (W, H) else []
+        if not FILM_FPS[0] <= info["fps"] <= FILM_FPS[1]:
+            chain.append("fps=30")
+        if rest > 0:
+            chain.append(f"tpad=stop_mode=clone:stop_duration={rest + 0.2:.3f}")
+        chain.append(ass_filter)
+        cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(a.film.resolve()), "-i", str(a.voice.resolve())]
+        vf = f"[0:v]{','.join(chain)}[v]"
+        duration_arg = f"{total:.3f}"
+        source_note = f"Film: {a.film.name}"
+        if rest > 0.05:
+            source_note += f", letztes Bild {rest:.1f} s länger"
+        elif rest < -0.05:
+            source_note += f", Ende {-rest:.1f} s gekürzt"
+    elif a.scene:
         try:
             scene = detect_scene(a.scene)
         except ValueError as e:
@@ -985,20 +1014,33 @@ def main() -> None:
         chain += [cover, f"setpts={factor:.5f}*PTS", "fps=30"]
         if rest > 0:
             chain.append(f"tpad=stop_mode=clone:stop_duration={rest + 0.2:.3f}")
-        vf = f"[0:v]{','.join(chain)},ass=caps.ass:fontsdir=/usr/share/fonts[v]"
+        vf = f"[0:v]{','.join(chain)},{ass_filter}[v]"
         source_note = f"Szene: {a.scene.name}, Streckfaktor {factor:.2f}"
     else:
         rng = random.Random(a.seed)
         gp, start = pick_gameplay(files, total, rng)
         cmd = ["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-ss", f"{start:.2f}",
                "-i", str(gp.resolve()), "-i", str(a.voice.resolve())]
-        vf = f"[0:v]{cover},fps=30,ass=caps.ass:fontsdir=/usr/share/fonts[v]"
+        vf = f"[0:v]{cover},fps=30,{ass_filter}[v]"
         source_note = f"Gameplay: {gp.name} ab {start:.0f}s"
 
+    hook_margin = HOOK_MARGIN["scene" if a.scene else "gameplay"]
     with tempfile.TemporaryDirectory() as tmp:
         # ffmpeg läuft im Temp-Ordner: der Untertitel-Pfad im Filter braucht so kein Escaping
-        Path(tmp, "caps.ass").write_text(
-            build_ass(story, voice, captions, HOOK_MARGIN["scene" if a.scene else "gameplay"]), encoding="utf-8")
+        if captions == "wort":
+            fonts = Path(tmp, "fonts")
+            fonts.mkdir()
+            shutil.copy2(WORD_FONT_FILE, fonts / WORD_FONT_FILE.name)
+            try:
+                font = read_font(WORD_FONT_FILE)
+            except (OSError, KeyError, IndexError, struct.error, ZeroDivisionError) as e:
+                fail(f"Die Schrift {WORD_FONT_FILE} ist nicht lesbar ({type(e).__name__}).")
+            ass = build_word_ass(timings, font, hook=None if a.film else story.get("hook"), voice=voice,
+                                 hook_margin=hook_margin)
+            source_note += f", Untertitel: ein Wort ({len(caption_words(timings))} Wörter)"
+        else:
+            ass = build_ass(story, voice, captions, hook_margin, hook=not a.film)
+        Path(tmp, "caps.ass").write_text(ass, encoding="utf-8")
         if sys.stderr.isatty():
             cmd.insert(1, "-stats")
         voice_chain = f"[1:a]aresample=48000,{to_stereo(voice_ch)},apad=whole_dur={total:.3f}"
@@ -1008,7 +1050,7 @@ def main() -> None:
                   "[vo][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
         else:
             af = f"{voice_chain}[a]"
-        cmd += ["-filter_complex", f"{vf};{af}", "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
+        cmd += ["-filter_complex", f"{vf};{af}", "-map", "[v]", "-map", "[a]", "-t", duration_arg,
                 "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-f", "mp4", str(out)]
         r = subprocess.run(cmd, cwd=tmp)

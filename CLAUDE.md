@@ -39,3 +39,10 @@ Aufnahmen liegen im GitHub-Release „szenen“ als `NNN.mp4`; der Tageslauf lä
   `Geschichte NNN freigegeben` und Push nach `main` wie oben. Danach wird sie wieder ganz
   normal mit Gameplay hochgeladen.
 - Sonst ändert niemand die Markierung `"studio"` – auch der Tageslauf nicht.
+
+## Working preferences
+
+- Nach jedem erfolgreichen Arbeitsschritt sofort sichern: fertige, geprüfte Arbeit per Commit + Push
+  nach `main`; unfertige Zwischenstände mit `bash studio/sicherung.sh arbeit/<thema>` auf einen
+  Sicherungszweig (ändert nichts am Arbeitsstand). Nach einem Nutzungslimit oder Abbruch zuerst diesen
+  Stand holen und genau dort weitermachen – nichts doppelt machen.
