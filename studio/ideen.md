@@ -51,7 +51,7 @@ aber keine Kuh-Geschichte dazu).
 
 ## Die 30 Ideen
 
-- [ ] **01 · Schau dieses Geschenk nicht zu lange an** – Wendung · Stadt-Regel · nur 20.–24.12.
+- [x] **01 · Schau dieses Geschenk nicht zu lange an** – Wendung · Stadt-Regel · nur 20.–24.12. → 011
   - **Hook (0–2 s):** „Bei uns packen sich Geschenke selbst aus.“ (1,9 s) – Bild: Unter dem Tannenbaum zappelt ein
     Geschenk, die Schleife springt auf, es funkelt.
   - **Kurzinhalt:** In Eckhausen packen sich Geschenke selbst aus, wenn man sie zu lange anschaut. Drei Tage vor
