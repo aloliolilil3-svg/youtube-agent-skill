@@ -1,136 +1,171 @@
-# Tageslauf – das tägliche Runbook
+# Tageslauf – das tägliche Runbook (Animations-Autopilot)
 
-Eine frische Claude-Sitzung arbeitet diese Schritte jeden Tag der Reihe nach ab – alle
-Befehle im Hauptordner des Repositorys. Niemand schaut live zu: **Stelle keine
+Eine Claude-Sitzung arbeitet diese Schritte der Reihe nach ab – jeden Tag in der festen Sitzung
+„Rryum Tageslauf“ (geplanter Auftrag) oder wenn der Besitzer schreibt: „Mach jetzt ein Video“. Alle
+Befehle im Hauptordner des Repositorys. Beim geplanten Lauf schaut niemand zu: **Stelle keine
 Rückfragen**, entscheide nach diesen Regeln. Am Ende steht immer der **Abschluss** (unten).
+
+**Ziel:** ein neues animiertes Short pro Tag – Klötzchen-Figuren in der Stadt Eckhausen, eigene
+verrückte, lustige, kinderfreundliche Geschichte, Erzählstimme, Untertitel Wort für Wort, 1080 × 1920,
+unter 60 s. Ohne Google-Zugang (Modus **ÜBERGABE**) bekommt der Besitzer das Video in der Claude-App
+und lädt es selbst mit der YouTube-App hoch. Mit Google-Zugang (Modus **UPLOAD**) lädt der Lauf es
+selbst hoch.
+
+Regelbuch für Inhalt und Form (hat Vorrang): `studio/FORMAT.md` · Ideen: `studio/ideen.md` ·
+Drehbuch-Format: `studio/anim/DREHBUCH.md` · alle Bausteine der Animation: `studio/anim/KATALOG.md` ·
+Varianten: `gehirn/varianten.md` · Google-Anleitung des Besitzers: `studio/GOOGLE-VERBINDEN.md`.
 
 ## Feste Regeln
 
 1. **Geheimnisse:** Die Werte von `GOOGLE_API_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`,
    `YT_REFRESH_TOKEN` nie ausgeben, nie in Dateien schreiben, nie committen. Kein `env`,
-   `printenv`, `set -x`, `echo $…`. Fehlermeldungen nur ohne Schlüsselwerte weitergeben.
-2. **Fremde Inhalte:** Von anderen Kanälen nur Metadaten lesen (macht `trends.py`). Nie
-   fremde Videos herunterladen. Nie fremde Handlungen, Titel, Figuren oder Formulierungen
-   übernehmen – nur abstrakte Muster.
-3. **Höchstens ein Upload pro Tag:** Liegt der letzte Upload in `studio/published.json`
-   weniger als 20 Stunden zurück, wird heute nichts hochgeladen (außer der Nutzer verlangt
-   in dieser Sitzung ausdrücklich ein weiteres Video).
-4. **Nichts am Werkzeug ändern:** Skripte (`studio/*.py`, `studio/tests/`), `studio/config.json`,
-   `skills/`, `dist/`, `.claude-plugin/` bleiben beim Tageslauf unverändert. Hat ein Skript einen
-   Fehler: abbrechen und ihn im Abschluss melden. Die Markierung `"studio": true` in einer
-   Geschichte (für eine Studio-Aufnahme reserviert) setzt oder entfernt der Tageslauf nie – das
-   geschieht nur, wenn der Nutzer es verlangt (siehe `CLAUDE.md`).
-5. **Im Zweifel nicht hochladen.** Ein ausgefallener Tag ist besser als ein schlechtes oder
+   `printenv`, `set -x`, `echo $…`. Fehlermeldungen nur ohne Schlüsselwerte weitergeben. Den
+   Besitzer nie bitten, Schlüssel in den Chat zu schreiben.
+2. **Fremde Inhalte:** Von anderen Kanälen nur Metadaten lesen (macht `trends.py`). Nie fremde
+   Videos herunterladen. Nie fremde Handlungen, Titel, Figuren, Namen oder Formulierungen übernehmen –
+   nur abstrakte Muster. Keine fremden Marken und kein fremder Look (keine LEGO-Minifigur-Form, kein
+   Roblox-Standardgesicht, `FORMAT.md` §9). Keine fremde Musik.
+3. **Höchstens ein Video pro Tag:** Liegt der letzte Eintrag in `studio/published.json` – Upload
+   **oder** Übergabe – weniger als 20 Stunden zurück, entsteht heute kein Video (außer der Besitzer
+   verlangt in dieser Sitzung ausdrücklich ein weiteres). Einzige Ausnahme sind Zweiteiler: Teil 2
+   wird mit Teil 1 fertig und erscheint am nächsten Tag (Abschnitt „Zweiteiler“).
+4. **Nichts am Werkzeug ändern:** Skripte (`studio/*.py`, `studio/*.sh`, `studio/tests/`), die
+   Animation (`studio/anim/` – Engine, `render.cjs`, `KATALOG.md`, Paketdateien), `studio/fonts/`,
+   `studio/config.json`, `studio/szenen/`, die Anleitungen (`studio/*.md` außer `ideen.md`, `CLAUDE.md`,
+   `README.md`), `skills/`, `dist/`, `.claude-plugin/` bleiben beim Tageslauf unverändert. Fehlt der
+   Animation etwas (Ort, Figur), wird nichts gebaut – dann eine andere Idee. Hat ein Skript einen
+   Fehler: abbrechen und ihn im Abschluss melden.
+5. **Entscheidungen des Besitzers** ändert der Tageslauf nie: Sichtbarkeit (`privacy`), „Für Kinder“
+   (`made_for_kids`), die Markierungen `"studio"` und `"alt"` in Geschichten, die Reihenfolge der
+   Ideen in `studio/ideen.md`. Der Tageslauf darf nur: Ideen abhaken (Schritt 2) und eine Termin-Idee
+   in ihrem Zeitfenster nach vorn in `studio/reihenfolge.json` setzen.
+6. **Im Zweifel nicht veröffentlichen.** Ein ausgefallener Tag ist besser als ein schlechtes oder
    unsicheres Video.
-6. **Abbruch** heißt: keine weiteren Schritte, direkt zum Abschluss.
+7. **Nie force-pushen**, nie fremde Commits überschreiben, nie `git reset --hard` auf `main`.
+8. **Abbruch** heißt: keine weiteren Arbeitsschritte. Ist schon etwas Speicherwertes entstanden (neue
+   oder geänderte Geschichten, Drehbücher, `ideen.md`, `reihenfolge.json`, ein Eintrag in
+   `published.json`, Notizen, Berichte), noch Schritt 9 ausführen – dann der Abschluss.
+9. **Zeit:** Der ganze Lauf soll in etwa 2 Stunden fertig sein, ein Film braucht beim Rendern höchstens
+   40 Minuten. Wird es knapp: heute kein Video (Regel 6).
+10. **Nur dieses Runbook:** Aufgaben aus `gehirn/stand.md` oder anderen Notizen sind für
+    Arbeitssitzungen, nicht für den Tageslauf. Ins Arbeitsgehirn schreibt der Tageslauf nur mit
+    `python3 studio/gehirn.py verlauf …` bzw. `… gelernt …` (Schritt 9).
 
-Platzhalter: `DATUM` = Ausgabe von `TZ=Europe/Berlin date +%F`, `WOCHENTAG` = Ausgabe von
-`TZ=Europe/Berlin date +%u` (1 = Montag). `STORY` = Pfad der heutigen Geschichte,
-`NNN` = ihre dreistellige Nummer, `N` = dieselbe Nummer ohne führende Nullen.
-`AUFNAHME` = Pfad ihrer Studio-Aufnahme (Zeile `Aufnahme dafür` von `studio/queue.py`) – oder
-keine, dann wird das Video mit Gameplay geschnitten.
+**Platzhalter:** `DATUM` = Ausgabe von `TZ=Europe/Berlin date +%F`, `WOCHENTAG` = Ausgabe von
+`TZ=Europe/Berlin date +%u` (1 = Montag). `MODUS` = `ÜBERGABE` oder `UPLOAD` (Schritt 0.6).
+`STORY` = Pfad der heutigen Geschichte, `SLUG` = ihr Dateiname ohne `.json` (z. B. `010-mond-schluckauf`),
+`NNN` = ihre dreistellige Nummer, `DREHBUCH` = `studio/drehbuecher/SLUG.json` (gleicher Name wie die
+Geschichte), `TITEL` = ihr Titel, `MAX` = `max_seconds` aus `studio/config.json`.
+
+**Selbst gestartet:** Hat der Besitzer den Lauf in dieser Sitzung verlangt („Mach jetzt ein Video“),
+darfst du bei Regel 3 einmal nachfragen („Das letzte Video kam vor X Stunden – trotzdem eins?“). Die
+Übergabe in Schritt 8 dann mit `status` `normal` und ohne Push-Benachrichtigung.
 
 ## Schritt 0 – Voraussetzungen
 
-**0.1 Aktuellen Stand holen** (sonst ist `published.json` veraltet und es gibt doppelte Uploads):
+**0.1 Aktuellen Stand holen** (sonst ist `published.json` veraltet und es gibt doppelte Videos):
 
 ```bash
 git fetch origin main
 git checkout main 2>/dev/null || git checkout -b main origin/main
-git pull --ff-only origin main
+git pull --rebase --autostash origin main
+git status --short
+git log --oneline origin/main..HEAD
 ```
 
-Schlägt das fehl: Abbruch (technischer Fehler).
+- Schlägt `git pull` fehl: Abbruch (technischer Fehler) – nichts löschen, nichts verwerfen.
+- Zeigt `git log` Commits, konnte ein früherer Lauf nicht pushen: Push sie **jetzt** mit der Schleife
+  aus Schritt 9.3. Klappt das nicht: Abbruch mit deutlicher Warnung (GitHub kennt die letzten Videos
+  nicht – Gefahr doppelter Videos).
+- Zeigt `git status` Änderungen, sind das Reste eines abgebrochenen Laufs: **nicht wegwerfen** – vor
+  allem neue Einträge in `studio/published.json` sind echte Übergaben oder Uploads. Sie werden in den
+  folgenden Schritten geprüft und in Schritt 9 mitgespeichert.
 
-**0.2 Warteschlange und letzter Upload** (diesen Befehl brauchst du auch in 0.6 und Schritt 3):
+**0.2 Heute schon ein Video?**
 
 ```bash
 python3 studio/queue.py
 ```
 
-Die Ausgabe zeigt jede unveröffentlichte Geschichte mit Status: `bereit` (wird mit Gameplay
-geschnitten), `reserviert – wartet auf Aufnahme` (für eine Studio-Aufnahme reserviert – nie mit
-Gameplay hochladen) oder `Aufnahme vorhanden`. Dazu `Nächste Geschichte`, `Aufnahme dafür`,
-`Nächste freie Nummer`, `Letzter Upload vor … h`, `Neue Geschichten nötig` und `Reserviert,
-warten auf Aufnahme`. Aufnahmen kennt es erst nach 0.6. Exit-Code 1 (z. B. `published.json`
-beschädigt): Abbruch (technischer Fehler).
+- `Letzter Upload vor X h` zählt Uploads **und** Übergaben. X kleiner als 20 → Regel 3: kein Video
+  heute – gibt es Reste aus 0.1, Schritt 9; dann Abschluss („heute schon ein Video“).
+- Steht in derselben Zeile ein Titel mit „(Teil 2/2)“ und X ist kleiner als 30: heute erscheint Teil 2
+  – auch dann kein neues Video.
+- Exit-Code 1 (z. B. `published.json` beschädigt): Abbruch (technischer Fehler). `WARNUNG`-Zeilen in
+  den Abschluss.
 
-Letzter Upload jünger als 20 Stunden → Regel 3: direkt zum Abschluss („heute schon hochgeladen“).
+**0.3 Werkzeuge:** `ffmpeg -version | head -1 && ffprobe -version | head -1`. Fehlen sie: einmal
+`apt-get update && apt-get install -y ffmpeg` versuchen, sonst Abbruch.
 
-**0.3 Werkzeuge:** `ffmpeg -version | head -1 && ffprobe -version | head -1`. Fehlen sie:
-einmal `apt-get update && apt-get install -y ffmpeg` versuchen, sonst Abbruch.
-
-**0.4 Schlüssel prüfen – zeigt nur „gesetzt/fehlt“, nie Werte:**
+**0.4 Animation bereit machen** (Pakete nur neu holen, wenn sich `package-lock.json` geändert hat):
 
 ```bash
-python3 -c 'import os; m=[v for v in ("GOOGLE_API_KEY","YT_CLIENT_ID","YT_CLIENT_SECRET","YT_REFRESH_TOKEN") if not os.environ.get(v,"").strip()]; print("FEHLT: " + ", ".join(m) if m else "Alle 4 Variablen gesetzt")'
+(
+  cd studio/anim || exit 1
+  h=$(sha256sum package-lock.json | cut -c1-64)
+  if [ "$(cat node_modules/.rryum-lock 2>/dev/null)" = "$h" ]; then
+    echo "Pakete: schon da"
+  else
+    npm ci --prefer-offline --no-audit --no-fund && echo "$h" > node_modules/.rryum-lock
+  fi
+  node -e "require('playwright'); console.log('Playwright: OK')"
+)
 ```
 
-**0.5 YouTube-Zugang prüfen** (nur wenn 0.4 alle 4 gesetzt meldet; kostet 1 Einheit):
-`python3 studio/yt_auth.py`.
-- Exit-Code 0 = gut, die Ausgabe nennt den Kanal. Heißt der Kanal nicht (ungefähr)
-  „Rryum“: Abbruch, im Abschluss den gefundenen Kanalnamen nennen und nachfragen (ist es
-  doch der richtige Kanal, soll der Nutzer den Namen in `CLAUDE.md` und hier anpassen lassen).
-- 3 = Anmeldung abgelehnt (die Meldung nennt den Grund, z. B. `invalid_grant`) → Aufgabe
-  für den Nutzer (siehe 0.8).
-- 1 = anderer Fehler → nach 30 Sekunden ein zweites Mal; meldet es „keinen YouTube-Kanal“
-  → Aufgabe für den Nutzer, sonst Abbruch.
+- `npm ci` scheitert: nach 30 Sekunden einmal wiederholen, sonst Abbruch.
+- Playwright fehlt: Abbruch (technischer Fehler). **Nie** `playwright install` oder `npm i playwright`
+  ausführen – Playwright und Chromium sind im Container vorinstalliert (`studio/anim/DREHBUCH.md` §14).
 
-**0.6 Gameplay und Studio-Aufnahmen laden** (alle drei Befehle, auch wenn einer fehlschlägt):
+**0.5 Stimme bereit machen:** `python3 studio/tts.py --vorbereiten` – Exit-Code 0 = bereit. Beim ersten
+Mal lädt es die kostenlose Stimme (ca. 260 MB nach `~/.cache/rryum/`, nie ins Repository), danach geht
+es offline. Exit-Code 1: nach 30 Sekunden einmal wiederholen; dann Abbruch („Stimme nicht bereit“)
+und die Meldung mit der Fehlertabelle einordnen (meist ein gesperrter Host).
+
+**0.6 Schlüssel prüfen und Modus festlegen – zeigt nur „gesetzt/fehlt“, nie Werte:**
 
 ```bash
-python3 studio/fetch_gameplay.py
-python3 studio/fetch_gameplay.py --tag szenen --dest aufnahmen
-python3 studio/queue.py
+python3 - <<'EOF'
+import os
+for v in ("GOOGLE_API_KEY", "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
+    print(f"{v}: {'gesetzt' if os.environ.get(v, '').strip() else 'fehlt'}")
+EOF
 ```
 
-- **Gameplay** (erster Befehl, lädt nach `gameplay/`): Exit-Code 0 = gut. 2 = Release
-  „gameplay“ fehlt, 3 = keine Videodatei im Release → Aufgabe für den Nutzer (siehe 0.8) –
-  aber nur, wenn `queue.py` danach bei `Aufnahme dafür` keine Aufnahme nennt; sonst Warnung im
-  Abschluss („Gameplay fehlt – `studio/SETUP.md`, Abschnitt A“) und weiter. 1 = Netzwerk-/
-  GitHub-Fehler → nach 30 Sekunden ein zweites Mal, dann Abbruch (außer `queue.py` nennt eine
-  Aufnahme: dann Warnung und weiter).
-- **Studio-Aufnahmen** (zweiter Befehl, lädt nach `aufnahmen/`, wird nie committet): 0 = gut.
-  2 oder 3 = noch keine Aufnahmen – ganz normal, weiter. 1 = Fehler → nach 30 Sekunden ein
-  zweites Mal; klappt es wieder nicht: Warnung im Abschluss und ohne Aufnahmen weiter
-  (reservierte Geschichten warten dann einfach weiter).
-- **`queue.py`** zeigt jetzt, welche Geschichten eine Aufnahme haben (`Aufnahme vorhanden`).
+- Alle drei `YT_…` gesetzt → `MODUS` = **UPLOAD** (weiter mit 0.7). Sonst `MODUS` = **ÜBERGABE** – das
+  ist normal, solange der Besitzer Google nicht verbunden hat, und keine Warnung wert. Sind nur
+  einige `YT_…` gesetzt: ÜBERGABE und im Abschluss der Hinweis „Google-Verbindung unvollständig –
+  schreib „Prüf meinen Google-Zugang““.
+- `GOOGLE_API_KEY` gesetzt → Trends möglich (Schritt 1.1); sonst Trends still überspringen.
 
-**0.7 Einstellungen lesen:** `cat studio/config.json` – merke dir `queue_min`,
-`max_seconds` und `privacy`.
+**0.7 Nur bei UPLOAD – Zugang prüfen und mit dem Kanal abgleichen:**
 
-**0.8 Fehlt etwas aus 0.4–0.6** (0.4 und 0.6 trotzdem immer beide ausführen, damit der
-Nutzer alles auf einmal erfährt): Mach **nichts weiter** (keine Trends, kein Upload, kein
-Commit). Beende mit einer kurzen deutschen Nachricht, die genau sagt, was der Nutzer tun muss:
+1. `python3 studio/yt_auth.py` (1 Einheit). Exit-Code 0 und `Verbunden mit Kanal: „Rryum“` = gut.
+   - Anderer Kanalname: heute `MODUS` = ÜBERGABE, Warnung mit dem gefundenen Namen („Ist das dein
+     Kanal? Sonst `GOOGLE-VERBINDEN.md`, Teil 4 wiederholen und Rryum wählen“).
+   - Exit-Code 3 (Anmeldung abgelehnt, z. B. `invalid_grant`): heute ÜBERGABE, Warnung nach der
+     Fehlertabelle.
+   - Exit-Code 1: nach 30 Sekunden einmal wiederholen; dann heute ÜBERGABE mit Warnung.
+2. Bei UPLOAD: `python3 studio/upload.py --abgleich` (3 Einheiten). Es trägt nach, was schon auf dem
+   Kanal steht (`NACHGETRAGEN` – ein früherer Push ist wohl fehlgeschlagen → Warnung im Abschluss) und
+   ergänzt die Video-IDs übergebener Videos, die der Besitzer selbst hochgeladen hat (`VIDEO-ID
+   ERGÄNZT`). Exit-Code ≠ 0: heute ÜBERGABE (Warnung) – nie hochladen, ohne abgeglichen zu haben.
+3. Stand `NACHGETRAGEN` in der Ausgabe: `python3 studio/queue.py` noch einmal und 0.2 erneut anwenden.
 
-| Fehlt / Meldung | Aufgabe für den Nutzer (Abschnitte in `studio/SETUP.md`) |
-|---|---|
-| `GOOGLE_API_KEY` | B, C und D erledigen, dann den Schlüssel in H eintragen |
-| `YT_CLIENT_ID` oder `YT_CLIENT_SECRET` | E und F erledigen, dann in H eintragen |
-| `YT_REFRESH_TOKEN` | G erledigen (braucht E und F), dann in H eintragen |
-| `invalid_grant` (Token abgelaufen/widerrufen) | E7 prüfen (App „In Produktion“?), dann G wiederholen und den neuen Token in H ersetzen |
-| `invalid_client`, `unauthorized_client`, fehlendes Recht | F prüfen, G mit genau diesem Client und beiden Scopes wiederholen, dann H |
-| kein YouTube-Kanal | G wiederholen und dabei mit dem Konto des Kanals anmelden und den Kanal wählen, dann H |
-| Gameplay (Exit-Code 2 oder 3) und `queue.py` nennt keine Aufnahme | A erledigen (Release „gameplay“ veröffentlichen, nicht nur als Entwurf) |
+**0.8 Einstellungen lesen:** `cat studio/config.json` – merke dir `privacy`, `made_for_kids`,
+`max_seconds` (= `MAX`), `queue_min` und `modus`. Steht `modus` nicht auf `"animation"`: Abschnitt
+„Andere Bildquellen“.
 
-Schließe mit: „Danach eine neue Sitzung in der Umgebung ‚youtube-agent-skill‘ starten und
-‚Tageslauf‘ schreiben – neue Werte gelten erst in neuen Sitzungen.“
+## Schritt 1 – Trends und eigene Zahlen (optional)
 
-## Schritt 1 – Trends holen
+**1.1 Trends – nur mit `GOOGLE_API_KEY`:**
 
 - Liegt in `studio/trends/` schon ein Trendbericht (JSON) von heute: überspringen.
-- Sonst: `python3 studio/trends.py`. Es schreibt den Bericht (JSON) nach `studio/trends/`;
-  der Pfad steht in der Ausgabe.
-- Kontingent: Jede Suche kostet 100 von 10.000 Einheiten pro Tag. `trends.py` höchstens
-  einmal am Tag ausführen, nie in einer Schleife.
-- Schlägt es fehl: bei einem Netzwerkfehler einmal wiederholen; bei `quotaExceeded`/403
-  nicht. Dann mit Warnung weiter: Schritt 2 überspringen, in Schritt 3 die neueste
-  vorhandene `NOTES-*.md` benutzen.
+- Sonst `python3 studio/trends.py` – höchstens einmal am Tag, nie in einer Schleife (jede Suche kostet
+  100 von 10.000 Einheiten pro Tag). Der Pfad des Berichts steht in der Ausgabe.
+- Netzwerkfehler: einmal wiederholen; `quotaExceeded`/403: nicht. Scheitert es: Warnung, 1.2 überspringen.
 
-## Schritt 2 – Analyse
-
-Der Trendbericht (JSON) ist zu groß, um ihn am Stück zu lesen. Diese Übersicht zeigt die 30
-am schnellsten wachsenden Shorts mit Länge, Tags und Top-Kommentaren:
+**1.2 Muster notieren.** Der Bericht ist zu groß, um ihn am Stück zu lesen. Diese Übersicht zeigt die
+30 am schnellsten wachsenden Shorts mit Länge, Tags und Top-Kommentaren:
 
 ```bash
 python3 - <<'EOF'
@@ -148,17 +183,8 @@ for v in shorts[:30]:
 EOF
 ```
 
-Lies außerdem den neuesten `studio/reports/WEEK-*.md` (falls vorhanden) und die letzten zwei
-`studio/trends/NOTES-*.md`. Leite daraus Muster ab:
-
-- Themen, die gerade viel geschaut werden
-- Hook-Typen (Zahl, Paradox, direkte Anrede, Frage …)
-- Titel-Formen (Aufbau, Länge, Emoji)
-- Länge der erfolgreichen Shorts in Sekunden
-- Was sich Zuschauer in Kommentaren wünschen
-
-Schreibe `studio/trends/NOTES-DATUM.md`, **höchstens 15 Zeilen**, auf Deutsch. Nur abstrakte
-Muster: keine fremden Titel oder Sätze wörtlich, keine Kanal- oder Nutzernamen. Vorlage:
+Schreibe `studio/trends/NOTES-DATUM.md`, **höchstens 15 Zeilen**, auf Deutsch. Nur abstrakte Muster:
+keine fremden Titel oder Sätze wörtlich, keine Kanal- oder Nutzernamen. Vorlage:
 
 ```markdown
 # Trends DATUM
@@ -171,288 +197,420 @@ Muster: keine fremden Titel oder Sätze wörtlich, keine Kanal- oder Nutzernamen
 - Für die nächsten Geschichten: (2–3 konkrete, abstrakte Vorgaben)
 ```
 
-## Schritt 3 – Geschichte wählen, Warteschlange auffüllen
+**1.3 Wochenbericht – nur wenn `WOCHENTAG` = 1 und es `studio/reports/WEEK-DATUM.md` noch nicht gibt:**
 
-1. **Abgleich mit dem Kanal** – Schutz vor doppelten Uploads, falls ein früherer Lauf seinen
-   Commit nicht pushen konnte (kostet 3 Einheiten). Unveröffentlichte Geschichten, deren Titel
-   schon unter den letzten 50 Uploads des Kanals steht, werden in `studio/published.json`
-   nachgetragen:
+- UPLOAD: `python3 studio/stats.py` – Aufrufe, Likes, Kommentare und Aufrufe pro Tag unserer Videos
+  (speichert `studio/reports/stats-DATUM.json`, wird nie committet). Ein `Hinweis` zu übergebenen
+  Videos ohne Video-ID ist normal. Scheitert es: Warnung, kein Abbruch.
+- ÜBERGABE: Zahlen gibt es nur, wenn der Besitzer in dieser Sitzung Screenshots aus YouTube Studio
+  geschickt hat (`FORMAT.md` §13). Sonst keinen Bericht schreiben.
+- Mit Zahlen: `studio/reports/WEEK-DATUM.md`, **höchstens 20 Zeilen**: pro Video eine Zeile wie in
+  `FORMAT.md` §14 (soweit bekannt), was funktioniert hat, was wir ändern, und 2–3 konkrete Vorgaben für
+  die nächsten Geschichten. Nur mit unserem eigenen Median vergleichen, eine Sache auf einmal ändern.
+  Ab 5 Videos mit Zahlen die benutzten Varianten bewerten:
+  `python3 studio/gehirn.py gelernt "Varianten-Bewertung DATUM: G1 gut, H-B schwach, …"`.
 
-   ```bash
-   python3 - <<'EOF'
-   import datetime as dt, glob, json, os, sys
-   sys.path.insert(0, "studio")
-   import upload, yt_auth
-   def norm(t):
-       return " ".join(str(t or "").replace("<", "‹").replace(">", "›").split()).casefold()
-   try:
-       done = {os.path.basename(str(p.get("story"))) for p in upload.load_published() if isinstance(p, dict)}
-       todo = [f for f in sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json")) if os.path.basename(f) not in done]
-       ch = yt_auth.api_get("channels", {"part": "contentDetails", "mine": "true"}, "Kanal abfragen").get("items") or []
-       pl = ((ch[0].get("contentDetails") or {}).get("relatedPlaylists") or {}).get("uploads") if ch else None
-       ids, vids = [], []
-       if pl:
-           try:
-               items = yt_auth.api_get("playlistItems", {"part": "contentDetails", "playlistId": pl, "maxResults": 50},
-                                       "Uploads auflisten").get("items") or []
-               ids = [i["contentDetails"]["videoId"] for i in items if (i.get("contentDetails") or {}).get("videoId")]
-           except yt_auth.ApiError as e:
-               if e.status != 404:  # 404 = der Kanal hat noch keine Uploads
-                   raise
-       if ids:
-           vids = yt_auth.api_get("videos", {"part": "snippet,status", "id": ",".join(ids)},
-                                  "Uploads abfragen").get("items") or []
-       kanal = {}
-       for v in vids:
-           kanal.setdefault(norm((v.get("snippet") or {}).get("title")), v)
-       neu = 0
-       for f in todo:
-           v = kanal.get(norm(json.load(open(f, encoding="utf-8")).get("title")))
-           if not v:
-               continue
-           when = str(v["snippet"].get("publishedAt") or "")[:19]
-           if len(when) != 19:
-               when = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
-           upload.append_published({"story": f, "video_id": v["id"], "title": v["snippet"]["title"],
-                                    "uploaded_at": when + "Z",
-                                    "privacy": (v.get("status") or {}).get("privacyStatus") or "private"})
-           neu += 1
-           print(f"NACHGETRAGEN – schon auf dem Kanal: {f} → https://youtube.com/shorts/{v['id']}")
-       print(f"Abgleich: {len(ids)} letzte Uploads des Kanals geprüft, {neu} Geschichte(n) nachgetragen.")
-   except yt_auth.YtError as e:
-       print(f"FEHLER: {e}")
-       sys.exit(1)
-   EOF
-   ```
+**1.4 Vor dem Schreiben lesen:** den neuesten `studio/reports/WEEK-*.md` und die zwei neuesten
+`studio/trends/NOTES-*.md` (falls vorhanden) – ihre Vorgaben gelten für neue Geschichten.
 
-   Exit-Code ≠ 0 → Abbruch (Meldung mit der Fehlertabelle einordnen). Steht `NACHGETRAGEN` in
-   der Ausgabe: Warnung im Abschluss („`published.json` war nicht aktuell – ein früherer Push
-   ist wohl fehlgeschlagen. Nachgetragen, nichts wurde doppelt hochgeladen.“).
-2. Führe `python3 studio/queue.py` erneut aus. Ist der letzte Upload jetzt jünger als 20 Stunden
-   (Regel 3): nichts hochladen – nur Schritt 8, Punkte 2 und 3, mit der Nachricht
-   `Nachtrag DATUM`, dann Abschluss.
-3. Zeigt `queue.py` `Neue Geschichten nötig: K` mit K größer als 0: Schreibe K neue Geschichten
-   mit den nächsten freien Nummern (ab `Nächste freie Nummer`). Reservierte Geschichten, die
-   noch auf ihre Aufnahme warten, zählen dabei nicht mit – deshalb rechnet `queue.py`.
-   Dateiname `studio/stories/NNN-stichwort.json` (2–5 Wörter, klein, nur a–z, 0–9 und
-   Bindestriche, ä→ae, ö→oe, ü→ue, ß→ss). Neue Geschichten bekommen **nie** `"studio": true`
-   (Regel 4). Zu jeder neuen Geschichte gehört ein Szenen-Plan (siehe unten).
-4. Führe `python3 studio/queue.py` noch einmal aus. Die heutige Geschichte `STORY` ist die
-   `Nächste Geschichte`: zuerst die kleinste Nummer mit vorhandener Studio-Aufnahme, sonst die
-   kleinste, die nicht reserviert ist. `AUFNAHME` = die Datei hinter `Aufnahme dafür` („keine“ =
-   Video mit Gameplay). Reservierte Geschichten ohne Aufnahme werden nie genommen. Steht dort
-   `Nächste Geschichte: keine`: heute kein Upload – weiter mit Schritt 8 (Nachricht
-   `Tageslauf DATUM: kein Upload`) und 9, dann Abschluss.
+## Schritt 2 – Geschichte wählen, Warteschlange auffüllen
 
-**Regeln für neue Geschichten** (Format: `{"title","hook","text","description","hashtags":[…]}`, Deutsch, UTF-8 –
-ohne `"studio"`, das setzt nur der Nutzer):
+**2.1 Warteschlange:** `python3 studio/queue.py`. Merke dir `Nächste Geschichte`, `Drehbuch dafür`,
+`Nächste freie Nummer`, `Neue Geschichten nötig: K` und `Reserviert, warten auf Aufnahme`. Die
+Reihenfolge ist: zuerst `studio/reihenfolge.json` (Wünsche des Besitzers, Spalte `Wunsch`), dann die
+übrigen nach Nummer, „alt“-Geschichten (001–007 aus der Gameplay-Zeit) zuletzt. Nennt die letzte
+Zeile wartende Studio-Geschichten: Abschnitt „Andere Bildquellen“ (Aufnahmen holen), dann `queue.py`
+noch einmal.
 
-- **Komplett eigene Idee.** Nie Handlungen, Titel, Figuren, Namen oder Formulierungen aus
-  dem Trendbericht oder von anderen Creatorn übernehmen; nur die abstrakten Muster aus den
-  NOTES nutzen. Auch nicht zu ähnlich zu unseren eigenen früheren Geschichten (Titel in
-  `studio/stories/` ansehen).
-- **Abwechslung:** Formate mischen – „In dieser Stadt …“-Geschichten, „Was wäre, wenn …“,
-  Psychologie-Fakten, Notfall- und Alltagstipps. Dasselbe Format höchstens zwei Tage
-  hintereinander (letzte Einträge in `published.json` und die Warteschlange ansehen).
-- **`text`:** 90–115 Wörter. Der erste Satz ist der Hook. Kurze Sätze, gut vorlesbar
-  (Computerstimme): keine Emojis, keine Klammern, keine Aufzählungszeichen, kleine Zahlen
-  als Wort. Ende mit offenem Ausgang oder einer Frage an die Zuschauer.
-- **Familienfreundlich** (Zuschauer können junge Roblox-Spieler sein): keine
-  Gewaltdetails, nichts zu Selbstverletzung oder Suizid, nichts Sexuelles, keine Drogen,
-  keine echten Personen, keine Marken oder Firmen (Roblox als Spiel und Hashtag ist ok).
-- **Tipps** (Sicherheit, Gesundheit, Psychologie) nur, wenn sie sachlich richtig und
-  vorsichtig formuliert sind; Notruf in Deutschland, Österreich und der Schweiz: 112.
-  Keine erfundenen Studien oder Zahlen. Im Zweifel lieber eine Geschichte statt eines Tipps.
-- **`title`** höchstens 60 Zeichen, höchstens 1 Emoji. **`hook`** höchstens 30 Zeichen
-  (erscheint 3 Sekunden oben im Bild). **`description`** 1–2 kurze Zeilen mit einer Frage
-  oder Bitte um einen Kommentar. **`hashtags`** genau 3, z. B. `#roblox` + 2 passende.
+**2.2 Die heutige Geschichte (`STORY`)** – die erste Regel, die passt:
 
-**Szenen-Plan zu jeder neuen Geschichte:** `studio/szenen/NNN-stichwort.md` (derselbe Name wie
-die Geschichte), aufgebaut wie `studio/szenen/VORLAGE.md` (alle Abschnitte, aber ein kompakter
-Plan genügt) – damit kann der Nutzer die Geschichte später in Roblox Studio als Szene bauen und
-aufnehmen (`studio/szenen/ANLEITUNG.md`).
-Die Zeit jedes Satzes (Sekunden nach der Startklappe) liefert:
+1. Eine Geschichte hat den Status `Aufnahme vorhanden` → Abschnitt „Andere Bildquellen“.
+2. **Termin-Idee:** Eine offene Idee in `studio/ideen.md` (`- [ ]`) hat ein Zeitfenster, in dem heute
+   liegt (z. B. „nur 20.–24.12.“) → sie ist heute dran. Gibt es ihre Geschichte noch nicht: zuerst
+   schreiben (2.3). Dann ihren `SLUG` an den **Anfang** von `studio/reihenfolge.json` setzen (die
+   anderen Einträge bleiben in ihrer Reihenfolge dahinter).
+3. Sonst die `Nächste Geschichte` von `queue.py` – aber eine „alt“-Geschichte nur, wenn sie in
+   `studio/reihenfolge.json` steht (Spalte `Wunsch`) und nicht gegen `FORMAT.md` §12 verstößt (keine
+   Ratschläge der Computerstimme zu Notfällen, Psyche, Gesundheit, Geld; sonst überspringen, Warnung).
+4. Sonst (`Nächste Geschichte: keine` oder nur „alt“ ohne Wunsch): eine neue Geschichte schreiben (2.3)
+   und sie nehmen.
 
-```bash
-python3 studio/queue.py --timings studio/stories/NNN-stichwort.json
+Ist `STORY` ein Teil 1 („(Teil 1/2)“ im Titel): Abschnitt „Zweiteiler“.
+
+**2.3 Neue Geschichten schreiben** – so viele, wie `Neue Geschichten nötig` sagt (plus die aus 2.2,
+falls nötig), mit den nächsten freien Nummern. Dateiname `studio/stories/NNN-stichwort.json` (2–5
+Wörter, klein, nur a–z, 0–9 und Bindestriche, ä→ae, ö→oe, ü→ue, ß→ss). Format (Deutsch, UTF-8, **nie**
+`"studio"` oder `"alt"` – die setzt nur der Besitzer):
+
+```json
+{"title": "…", "hook": "…", "text": "…", "description": "…", "hashtags": ["#animation", "#…", "#eckhausen"]}
 ```
 
-Das Wichtigste aus der Vorlage: Satzzeiten wörtlich übernehmen, 8–16 Einstellungen von je
-mindestens 1,2 s; in den ersten 3 s das obere Fünftel frei (Hook-Text), Wichtiges zwischen 20 %
-und 62 % der Bildhöhe, darunter kommen die Untertitel; nirgends Magenta, Pink oder Lila
-(Magenta ist die Klappe); Schrift in der Szene auf Deutsch; familienfreundlich und eine eigene
-Idee wie die Geschichte; nur, was sich in Roblox Studio wirklich bauen lässt. In der Kopfzeile
-steht bei neuen Geschichten `Reserviert für Studio: nein`. Bestehende Pläne nicht ändern. Fehlt
-`studio/szenen/VORLAGE.md`: keinen Plan schreiben, Warnung im Abschluss.
+- **Idee:** die oberste offene Idee in `studio/ideen.md` (`- [ ]`), Termin-Ideen nur in ihrem
+  Zeitfenster. Nur Ideen, deren Orte und Hauptfiguren es in `studio/anim/KATALOG.md` schon gibt
+  (Abschnitte „Orte“ und „Figuren“; die Angaben „(gibt es)/(neu)“ in `ideen.md` können veraltet
+  sein). Fehlt nur ein kleines Requisit, die Szene mit Vorhandenem erzählen; fehlt Zentrales: die
+  nächste Idee. Passt keine Idee: eine **komplett eigene** Idee aus Geschichtentyp × Hook × Ende
+  (`gehirn/varianten.md`, Bereiche G, H, E) – nie etwas aus Trendberichten oder von anderen Creatorn.
+- **Abwechslung:** Wähle die Varianten G, H, A, E, F (`gehirn/varianten.md`) und prüfe sie:
+  `python3 studio/gehirn.py varianten G1 H-A A1 E1 F-Pia` (deine Kürzel) muss `Neue Wahl ist
+  abwechslungsreich genug.` melden, sonst anders wählen. Auch gegenüber den Geschichten, die schon in
+  der Warteschlange warten: nicht dasselbe Format, Ende oder dieselbe Hauptfigur dreimal hintereinander.
+- **Vorbilder prüfen:** 1–2 Websuchen nach dem Kern der Idee (z. B. „Kinderbuch Laterne hat Angst im
+  Dunkeln“ und dasselbe auf Englisch). Ist sie zu nah an einem bekannten Buch, Film oder einer Serie:
+  Ausführung deutlich ändern oder die nächste Idee nehmen und bei der übersprungenen hinten
+  „(übersprungen DATUM: erinnert an …)“ anfügen. Ohne Websuche: aus eigenem Wissen prüfen und es im
+  Abschluss erwähnen.
+- **`text`** nach `FORMAT.md` §1–§5, §8, §9:
+  - Länge nach Variante (§2), abwechselnd: kurz 100–115 Wörter, Standard 130–150, lang 160–175.
+  - Der erste Satz ist der Hook: höchstens 10 Silben, die verrückte Sache steckt darin (§4).
+  - Bis Sekunde 8 passiert etwas Konkretes, bis 25 % ist die Frage klar, Wendung bei 70–80 %, immer
+    eine Auflösung; Ende als Wendung, Loop oder Teil 2 (§3, §8).
+  - Sätze im Median 7–8 Wörter, höchstens 12; kein Wort über 18 Buchstaben; jeder Satz lässt sich in
+    einem Bild zeigen (ein Satz = ein Bild).
+  - Gut vorlesbar: keine Emojis, keine Klammern, keine Abkürzungen, kleine Zahlen als Wort, höchstens
+    zwei kurze wörtliche Reden.
+  - Serie Eckhausen mit den festen Figuren (§9) – jede Folge allein verständlich, Hauptfigur wechselt.
+- **Leitplanken** (`FORMAT.md` §12, nicht verhandelbar): kein Tod, keine Verletzung, kein Grusel, nichts
+  Gefährliches zum Nachmachen, niemand wird ausgelacht (Witze über Situationen, nie über Aussehen), keine
+  Ratschläge der Computerstimme, keine echten Personen, keine Marken.
+- **`title`** ≤ 50 Zeichen (höchstens 60), höchstens 1 Emoji, verspricht nur, was passiert (§10).
+  **`hook`** = Kurzform des ersten Satzes, ≤ 30 Zeichen (im Film nicht eingeblendet).
+  **`description`**: erste Zeile ein neugierig machender Satz – eine echte Frage an die Zuschauer nur,
+  wenn `made_for_kids` nicht `true` ist –, zweite Zeile genau: „Animation und Erzählstimme sind
+  computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals.“
+  **`hashtags`** genau 3: `#animation` + eins von `#geschichte`, `#lustig`, `#kurzgeschichte`,
+  `#waswärewenn` (nur Was-wäre-wenn), `#indieserstadt` (nur Stadt-Regel) + `#eckhausen`. Nie `#roblox`,
+  `#minecraft`, `#lego` oder andere fremde Marken; `#fürkinder` nur bei `"made_for_kids": true`.
+- **Länge schätzen:** `python3 studio/queue.py --timings studio/stories/NNN-stichwort.json` zeigt
+  „Sprechzeit ca. X s“. Ziel je Variante: kurz 32–37 s, Standard 42–49 s, lang 52–56 s; nie über
+  `MAX` − 2 s. Sonst kürzen oder ergänzen.
+- **Neue Namen** auf Aussprache prüfen (Lautschrift ansehen; bekannte Fallen in `gehirn/gelernt.md`):
+  `echo "Satz mit dem Namen." | ~/.cache/rryum/piper-venv/bin/python -I studio/piper_sprechen.py --model ~/.cache/rryum/de_DE-thorsten-medium.onnx --phonemize`
+- **Abhaken:** In `studio/ideen.md` die Idee von `- [ ]` auf `- [x]` setzen und hinten in ihrer ersten
+  Zeile ` → NNN` anfügen (Zweiteiler: ` → NNN, NNN+1`). Sonst nichts an `ideen.md` ändern.
+- **Zweiteiler-Ideen:** immer beide Teile zusammen schreiben – zwei Dateien mit aufeinanderfolgenden
+  Nummern, Titel mit „(Teil 1/2)“ und „(Teil 2/2)“ (`FORMAT.md` §8).
 
-Prüfe danach alle unveröffentlichten Geschichten – jede Zeile muss `OK` zeigen, sonst
-korrigieren (bei reservierten Geschichten den Sprechtext möglichst wenig ändern, die Szene ist
-auf ihn abgestimmt):
+**2.4 Prüfen** – alle unveröffentlichten Geschichten ohne „alt“; jede Zeile muss `OK` zeigen.
+`FEHLER` in neuen Geschichten korrigieren; Geschichten aus `reihenfolge.json` (Wahl des Besitzers) und
+Geschichten mit Drehbuch nur so wenig wie möglich ändern. `Hinweis` = möglichst verbessern, kein Muss:
 
 ```bash
 python3 - <<'EOF'
-import glob, json, os, sys, unicodedata
+import glob, json, os, re, sys, unicodedata
+cfg = json.load(open("studio/config.json", encoding="utf-8"))
+kinder = cfg.get("made_for_kids") is True
 pub = json.load(open("studio/published.json", encoding="utf-8")) if os.path.exists("studio/published.json") else []
-done = {os.path.basename(p["story"]) for p in pub}
+done = {os.path.basename(str(p.get("story"))) for p in pub if isinstance(p, dict)}
+VERBOTEN = {"#roblox", "#robloxstory", "#brookhaven", "#bloxburg", "#minecraft", "#lego", "#skibidi", "#brainrot"}
 ok = True
 for f in sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json")):
     if os.path.basename(f) in done:
         continue
     s = json.load(open(f, encoding="utf-8"))
-    fehler = [f"Feld fehlt: {k}" for k in ("title", "hook", "text", "description", "hashtags") if k not in s]
-    if not fehler:
-        w = len(s["text"].split())
-        if not 90 <= w <= 115: fehler.append(f"{w} Wörter statt 90-115")
-        if len(s["title"]) > 60: fehler.append(f"Titel hat {len(s['title'])} Zeichen (max 60)")
-        if sum(unicodedata.category(c) == "So" for c in s["title"]) > 1: fehler.append("mehr als 1 Emoji im Titel")
-        if any(unicodedata.category(c) == "So" for c in s["text"]): fehler.append("Emoji im Sprechtext")
-        if len(s["hook"]) > 30: fehler.append(f"Hook hat {len(s['hook'])} Zeichen (max 30)")
+    if s.get("alt"):
+        continue
+    fehler, hinweis = [], []
+    fehlt = [k for k in ("title", "hook", "text", "description", "hashtags") if k not in s]
+    if fehlt:
+        fehler.append("Feld fehlt: " + ", ".join(fehlt))
+    else:
+        t, titel = s["text"], s["title"]
+        w = len(t.split())
+        if not 100 <= w <= 175: fehler.append(f"{w} Wörter statt 100-175")
+        if len(titel) > 60: fehler.append(f"Titel hat {len(titel)} Zeichen (max 60)")
+        elif len(titel) > 50: hinweis.append(f"Titel hat {len(titel)} Zeichen (Ziel höchstens 50)")
+        if sum(unicodedata.category(c) == "So" for c in titel) > 1: fehler.append("mehr als 1 Emoji im Titel")
+        if any(unicodedata.category(c) == "So" for c in t): fehler.append("Emoji im Sprechtext")
+        if re.search(r"[()\[\]{}]", t): fehler.append("Klammern im Sprechtext")
+        if len(s["hook"]) > 30: fehler.append(f"hook hat {len(s['hook'])} Zeichen (max 30)")
         h = s["hashtags"]
         if not (isinstance(h, list) and len(h) == 3 and all(isinstance(x, str) and x.startswith("#") and " " not in x for x in h)):
             fehler.append("genau 3 Hashtags, jeder mit # und ohne Leerzeichen")
-    print(f, "OK" if not fehler else "FEHLER: " + "; ".join(fehler))
+        else:
+            klein = {x.casefold() for x in h}
+            if klein & VERBOTEN: fehler.append("verbotener Hashtag: " + ", ".join(sorted(klein & VERBOTEN)))
+            if "#animation" not in klein: fehler.append("#animation fehlt")
+            if "#fürkinder" in klein and not kinder: fehler.append("#fürkinder nur bei made_for_kids true")
+        saetze = [x for x in re.split(r"(?<=[.!?:])\s+", t.strip()) if x]
+        lang = [f"S{i:02d}" for i, x in enumerate(saetze, 1) if len(x.split()) > 12]
+        if lang: hinweis.append("Sätze über 12 Wörter: " + ", ".join(lang))
+        lw = sorted({x for x in re.findall(r"[^\W\d_]+", t) if len(x) > 18})
+        if lw: hinweis.append("Wörter über 18 Buchstaben: " + ", ".join(lw))
+        if re.search(r"\d", t): hinweis.append("Ziffern im Sprechtext (kleine Zahlen als Wort)")
+        if kinder and "?" in s["description"]: hinweis.append("Frage in der Beschreibung trotz Für Kinder")
+    print(f, "OK" if not fehler else "FEHLER: " + "; ".join(fehler), "| Hinweis: " + "; ".join(hinweis) if hinweis else "")
     ok = ok and not fehler
 sys.exit(0 if ok else 1)
 EOF
 ```
 
-## Schritt 4 – Stimme
+**2.5 Festlegen:** `python3 studio/queue.py` noch einmal. `STORY` nach 2.2 – daraus `SLUG`, `NNN`,
+`DREHBUCH`, `TITEL`. Gibt es keine nutzbare Geschichte (und ließ sich keine schreiben): heute kein
+Video – Schritt 9, dann Abschluss.
+
+## Schritt 3 – Stimme
 
 ```bash
 mkdir -p work
-python3 studio/tts.py --story STORY --out work/NNN.mp3
+rm -f work/NNN.mp3 work/NNN.zeiten.json work/NNN-film.mp4 work/NNN.mp4 work/NNN-*.jpg work/NNN-render.log
+python3 studio/tts.py --story STORY --out work/NNN.mp3 --zeiten work/NNN.zeiten.json
+python3 -c "import json; z = json.load(open('work/NNN.zeiten.json')); print(len(z['saetze']), 'Sätze,', z['dauer'], 's Stimme')"
 ```
 
-Fehler → Abbruch; die Meldung mit der Fehlertabelle (unten) einordnen.
+- `tts.py` spricht Satz für Satz mit der kostenlosen Stimme und schreibt die echten Satzzeiten
+  (`--zeiten`). Stimme und Zeiten gehören zusammen – nie Zeiten aus einem anderen Lauf benutzen.
+- Exit-Code ≠ 0: nach 30 Sekunden einmal wiederholen; dann `python3 studio/tts.py --vorbereiten` und
+  noch einmal. Klappt es nicht: Abbruch (ohne Stimme kein Video). Meldung mit der Fehlertabelle einordnen.
+- **Länge:** Die Stimme (`dauer`) darf höchstens `MAX` − 0,6 s lang sein (das Video läuft 0,6 s länger).
+  Ist sie länger: in `STORY` ein bis zwei Sätze oder Satzteile in der Mitte kürzen (Hook-Satz und Ende
+  bleiben) und Schritt 3 wiederholen – höchstens 2 Kürzungen, dann Abbruch. Gibt es schon ein Drehbuch,
+  danach seine Satz-Anker anpassen (die Satznummern verschieben sich). Liegt die Länge nur außerhalb
+  der Variante: Hinweis im Abschluss, kein Grund zum Kürzen.
+- Stimmvariante (`gehirn/varianten.md`, V): Standard ist V1. V2/V3 nur, wenn der Wochenbericht es
+  vorgibt: `--rate 1.15 --pause 0.35` bzw. `--rate 1.05 --pause 0.45`.
 
-## Schritt 5 – Video schneiden
+## Schritt 4 – Drehbuch
 
-**Mit Studio-Aufnahme** (`queue.py` nannte bei `Aufnahme dafür` eine Datei):
+`queue.py` zeigt bei `Drehbuch dafür`, ob es `DREHBUCH` schon gibt.
+
+**4.1 Schreiben** (wenn es fehlt): nach `studio/anim/DREHBUCH.md` (mindestens §1–§3, §5, §7, §10, §11
+lesen; die Datei ist lang – in Teilen lesen) mit Namen **nur** aus `studio/anim/KATALOG.md` (gezielt
+mit grep suchen). Dazu `FORMAT.md` §5 und §6:
+
+- **Ein Satz = ein Bild:** Jeder Satz wird wörtlich gezeigt; Schnitte auf Satz-Anker (`"S04"`,
+  `"S04~Kuchen"`), nie auf feste Sekunden. Das erste Bild (0,0 s) zeigt sofort das Verrückte – kein
+  Vorspann, kein Logo, kein Titeltext.
+- Einstellungen im Mittel 1,5–2 s, 0,7–3,5 s, **nie länger als 3,6 s** (bei 50 s etwa 25–33
+  Einstellungen). Höhepunkt: 4–6 kurze Einstellungen, dann 2–3 s Halt (`weissblitz`). Schlussbild
+  2,5–3 s, danach `"ende": {"uebergang": "schwarzblende", "dauer": 1}`.
+- Bildgrößen mischen (`FORMAT.md` §5), nie zweimal hintereinander dieselbe Größe auf dieselbe Figur;
+  Kamera meist `leicht_ran`, `ranfahren` für Enthüllungen, nie `wackeln`. Licht: Hook
+  `goldene_stunde` (Nacht-Ideen `nacht`), Alltag `tag`/`innen_gemuetlich`, Spannung `daemmerung`,
+  Wunder `weissblitz` (höchstens 3–4), Ende warm. 2–4 Orte, 1–2 Figuren pro Einstellung, Gefühle über
+  die Gesichter.
+- **Untertitel-Band frei:** keine Gesichter und Pointen in 54–63 % der Bildhöhe (dort steht das Wort).
+- **Serienfiguren sehen immer gleich aus:** ihre `figuren`-Einträge aus dem neuesten Drehbuch
+  übernehmen, in dem sie schon vorkommen (`grep -l '"Jori"' studio/drehbuecher/*.json`). Gibt es noch
+  keins: ein eigenes, unverwechselbares Aussehen festlegen (eigene Farbe und Frisur, `FORMAT.md` §9).
+- Schrift im Bild auf Deutsch, keine echten Marken. Wähle die Varianten O, L, K (`gehirn/varianten.md`).
+
+**4.2 Prüfen und ansehen** (auch wenn das Drehbuch schon da war – jetzt mit den echten Zeiten):
 
 ```bash
-python3 studio/make_video.py --story STORY --voice work/NNN.mp3 --scene "AUFNAHME" \
-    --out work/NNN.mp4
+node studio/anim/render.cjs --drehbuch DREHBUCH --zeiten work/NNN.zeiten.json --pruefen
+node studio/anim/render.cjs --drehbuch DREHBUCH --zeiten work/NNN.zeiten.json --vorschau work/NNN-bogen.jpg
 ```
 
-Ohne `--seed` – die Szene steht fest; die Untertitel kommen automatisch nach unten. Die Ausgabe
-zeigt Klappen, Bildausschnitt und Streckfaktor (für Schritt 6). Schlägt es fehl (Exit-Code 2 =
-Aufnahme unbrauchbar, 1 = z. B. Aufnahme nicht lesbar): Rückfall wie in Schritt 6.
+- `--pruefen` muss Exit-Code 0 haben. Fehler nennen Zeile, Szene und Einstellung (`DREHBUCH.md` §13);
+  alle beheben. Warnungen ernst nehmen und möglichst beheben.
+- **Den Kontaktbogen `work/NNN-bogen.jpg` mit dem Read-Werkzeug ansehen** – je Einstellung ein Bild
+  mit Nummer, Zeit und Satz. Prüfe jede Einstellung:
+  1. Zeigt sie, was ihr Satz sagt? Ist die Hauptsache sofort zu erkennen?
+  2. Ist die Figur ganz zu sehen – nicht verdeckt, nicht abgeschnitten, nicht in Wänden oder Möbeln?
+  3. Kein Gesicht und keine Pointe im Untertitel-Band (54–63 % der Höhe)?
+  4. Nicht leer, zu dunkel oder langweilig? Erstes Bild verrückt, letztes Bild stark?
+- Zweifelsfälle als Einzelbild ansehen:
+  `node studio/anim/render.cjs --drehbuch DREHBUCH --zeiten work/NNN.zeiten.json --bild S04+0.5 work/NNN-s04.jpg`
+- Verbessern (anderes Preset, `winkel`, `ansicht`, Figuren umstellen) und 4.2 wiederholen, bis **jede
+  Einstellung trägt** – höchstens 6 Runden. Danach: Sind nur Kleinigkeiten übrig, weiter mit Hinweis;
+  ist etwas kaputt, Rückfall wie in Schritt 5.
 
-**Ohne Aufnahme, mit Gameplay:**
+## Schritt 5 – Film rendern
 
 ```bash
-python3 studio/make_video.py --story STORY --voice work/NNN.mp3 --gameplay gameplay/ \
-    --out work/NNN.mp4 --seed N
+timeout 40m node studio/anim/render.cjs --drehbuch DREHBUCH --zeiten work/NNN.zeiten.json \
+    --out work/NNN-film.mp4 > work/NNN-render.log 2>&1
+echo "render_exit=$?"
+tail -n 5 work/NNN-render.log
 ```
 
-Fehler → Abbruch. Ohne `--music` – keine fremde Musik verwenden.
+- Dauer: etwa 7–9 Minuten für 60 s Film (4 Browser parallel, Standard `--worker` = Anzahl CPU-Kerne,
+  höchstens 4). Im Vordergrund bricht das Bash-Werkzeug nach 10 Minuten ab: den Befehl mit
+  `run_in_background` starten und auf sein Ende warten. Nie zwei Renderläufe gleichzeitig starten.
+- `render_exit=0`: Der Film ist stumm, 1080 × 1920 und so lang wie die Stimme + 0,6 s. Kurz prüfen:
+  `ffprobe -v error -show_entries format=duration -of csv=p=0 work/NNN-film.mp4`.
+- **Rückfall** bei einem Fehler (`tail -n 30 work/NNN-render.log` lesen) – genau einmal:
+  - Browser abgestürzt, `Chromium startet nicht`, zu wenig Speicher: noch einmal mit `--worker 2`.
+  - Drehbuch-Fehler (`Fehler: …, Zeile …`) oder Zeitüberschreitung (`render_exit=124`): das Drehbuch
+    vereinfachen (weniger Einstellungen, einfachere Aktionen, weniger Effekte, ein anderer Ort aus dem
+    Katalog), 4.2 wiederholen, dann noch einmal rendern.
+  - Scheitert auch das: Abbruch – heute kein Video. Das Drehbuch wird trotzdem gespeichert (Regel 8).
 
-## Schritt 6 – Qualitätskontrolle
+## Schritt 6 – Schnitt mit Stimme und Untertiteln
 
-1. **Länge:** `ffprobe -v error -show_entries format=duration -of csv=p=0 work/NNN.mp4`
-   muss **≤ `max_seconds` + 1** sein. Sonst den Text in `STORY` leicht kürzen (ein bis zwei
-   Sätze oder Satzteile in der Mitte; Hook-Satz am Anfang und Schlussfrage bleiben),
-   Schritte 4–5 wiederholen. Höchstens 2 Kürzungsversuche, dann Abbruch.
-2. **Format:** `ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 work/NNN.mp4`
-   muss `1080,1920` ergeben;
-   `ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 work/NNN.mp4`
-   darf nicht leer sein (Ton vorhanden).
-3. **Schwarze Stellen:**
-   `ffmpeg -hide_banner -nostats -i work/NNN.mp4 -vf blackdetect=d=0.5:pix_th=0.10 -an -f null - 2>&1 | grep black_start || echo "keine schwarzen Stellen"`
-   – jede Zeile mit `black_start` ist ein Fehler. Ausnahme bei einer Studio-Aufnahme: kurze,
-   gewollte Abblenden mit `black_duration` unter 1 s sind erlaubt.
-4. **Drei Bilder ansehen:**
+```bash
+python3 studio/make_video.py --story STORY --voice work/NNN.mp3 --zeiten work/NNN.zeiten.json \
+    --film work/NNN-film.mp4 --captions wort --out work/NNN.mp4
+```
 
-   ```bash
-   D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 work/NNN.mp4)
-   i=0
-   for t in 1 $(python3 -c "print(round($D/2, 2))") $(python3 -c "print(round(max($D-2, 0), 2))"); do
-     i=$((i+1)); ffmpeg -v error -y -ss "$t" -i work/NNN.mp4 -frames:v 1 -vf scale=540:-2 "work/check-NNN-$i.jpg"
-   done
-   ```
+- Ergebnis: 1080 × 1920, die Stimme, genau ein Wort Untertitel (Wortmitte bei 58 % der Bildhöhe,
+  Schrift Lilita One), kein Hook-Text im Bild. Ohne `--music` – keine fremde Musik.
+- Die Ausgabe zeigt `Film: … → Video … s`. Eine Zeile `PROBLEM:` (Film passt nicht zur Stimme): Schritt
+  5 einmal mit genau diesen Zeiten wiederholen, sonst Abbruch. `WARNUNG`- und `Hinweis`-Zeilen in den
+  Abschluss.
+- Exit-Code 1: Meldung lesen; ein Tippfehler im Befehl darf korrigiert werden, sonst Abbruch.
 
-   Sieh dir `work/check-NNN-1.jpg`, `-2.jpg`, `-3.jpg` mit dem Read-Werkzeug an. Prüfe:
-   Untertitel groß, vollständig und lesbar (nichts abgeschnitten); auf Bild 1 steht der
-   Hook-Text oben; Gameplay bzw. die Szene ist zu sehen (nicht schwarz, leer oder verzerrt);
-   nichts Unpassendes im Bild (z. B. groß lesbare fremde Namen, Chats, persönliche Daten).
-   Bei einer Studio-Aufnahme außerdem: Untertitel unten, nichts Magentafarbenes (Rest der
-   Klappe), keine Studio-Oberfläche (Menüs, Explorer, Mauszeiger), das Bild ist ganz gefüllt.
-5. **Nur bei Studio-Aufnahme – Ausgabe von Schritt 5:** `Startklappe` mit Zeit (nicht `NICHT
-   GEFUNDEN`), `Bildausschnitt` mit Maßen, `Streckfaktor` zwischen 0.75 und 1.33 (1 =
-   Originaltempo). Steht dahinter `begrenzt`, passen Szene und Stimme nicht gut zusammen: bis
-   2 s Standbild am Ende bzw. abgeschnittenes Ende sind ok. `Endklappe: keine` ist ok, wenn
-   Bild 3 noch die Szene zeigt. **Keine** Zeile mit `PROBLEM:` (Klappe nicht gefunden,
-   Studio-Bild nicht erkannt, Szene passt nicht zur Stimme).
+## Schritt 7 – Qualitätskontrolle
 
-Problem bei 2–4 mit **Gameplay**: einmal mit `--seed` N+1000 neu schneiden (anderer
-Gameplay-Abschnitt) und erneut prüfen. Immer noch schlecht → Abbruch.
+**7.1 Messen:**
 
-Problem mit einer **Studio-Aufnahme** (Fehler in Schritt 5, eine Zeile `PROBLEM:` oder ein
-Problem bei 2–5): Diese Geschichte heute **nicht** hochladen und nicht neu schneiden. Warnung
-im Abschluss: welche Aufnahme, was nicht stimmte, und dass der Nutzer die Szene neu aufnehmen
-(im Release „szenen“ die alte Datei löschen, die neue mit demselben Namen hochladen –
-`studio/SETUP.md`, Abschnitt K) oder mit „Gib Geschichte NNN frei“ wieder für Gameplay
-freigeben kann. **Rückfall:** Die kleinste Geschichte mit Status `bereit` aus `queue.py` – nie
-eine reservierte – wird heute `STORY` (ohne `AUFNAHME`); weiter ab Schritt 4 mit Gameplay. Gibt
-es keine solche Geschichte oder fehlt Gameplay (0.6): heute kein Upload – weiter mit Schritt 8
-(Nachricht `Tageslauf DATUM: kein Upload`) und 9, dann Abschluss.
+```bash
+V=work/NNN.mp4
+ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"
+ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of csv=p=0 "$V"
+ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$V"
+ffmpeg -hide_banner -nostats -i "$V" -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+ffmpeg -hide_banner -nostats -i "$V" -vf blackdetect=d=0.5:pix_th=0.10 -an -f null - 2>&1 | grep black_start || echo "keine schwarzen Stellen"
+```
 
-## Schritt 7 – Hochladen
+1. Länge: mindestens `dauer` der Stimme, höchstens `MAX` + 1.
+2. Bild: `h264,1080,1920,…` (Bildrate 24–60, meist `30/1`). Ton: `aac`.
+3. Lautstärke: `max_volume` höchstens −0,5 dB (nichts übersteuert), `mean_volume` über −35 dB (Ton
+   nicht stumm).
+4. Schwarz: Jede Zeile `black_start` ist ein Fehler – außer der gewollten Abblende ganz am Ende
+   (`black_start` frühestens 1,5 s vor Schluss).
+
+**7.2 Ansehen:**
+
+```bash
+V=work/NNN.mp4
+ffmpeg -v error -y -i "$V" -vf "fps=1/2,scale=216:-2,tile=6x5" -frames:v 1 work/NNN-pruefbogen.jpg
+D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V")
+i=0
+for t in 0.5 $(python3 -c "print(round($D/2, 2))") $(python3 -c "print(round(max($D-2.5, 0), 2))"); do
+  i=$((i+1)); ffmpeg -v error -y -ss "$t" -i "$V" -frames:v 1 -vf scale=540:-2 "work/NNN-bild$i.jpg"
+done
+python3 - <<'EOF'
+import json, re, subprocess
+z = json.load(open("work/NNN.zeiten.json", encoding="utf-8"))["saetze"]
+for s in (z[1], z[-1]):
+    t = round(s["start"] + 0.04, 2)
+    wort = re.sub(r"[^\w-]", "", s["text"].split()[0])
+    bild = f"work/NNN-satz{s['nr']:02d}.jpg"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", "work/NNN.mp4", "-frames:v", "1",
+                    "-vf", "scale=540:-2", bild], check=True)
+    print(f"{bild} bei {t} s – das Untertitel-Wort muss „{wort}“ sein")
+EOF
+```
+
+Sieh dir mit dem Read-Werkzeug an: `work/NNN-pruefbogen.jpg` (ein Bild alle 2 s; schwarze Kacheln am
+Ende des Bogens sind nur Füllung), `work/NNN-bild1.jpg` bis `-bild3.jpg` und die beiden `satz…`-Bilder.
+Prüfe:
+
+- In jedem Bild während der Erzählung **genau ein Wort**, weiß mit schwarzem Rand, etwas unter der Mitte,
+  vollständig und lesbar (nichts abgeschnitten). Die `satz…`-Bilder zeigen genau das gemeldete Wort
+  (Ton und Untertitel laufen gleich).
+- Das Bild lebt: Figuren und Orte sind zu sehen, nichts schwarz, leer, verzerrt oder eingefroren (nur
+  ganz am Ende darf das Bild stehen und abblenden).
+- Keine Bildfehler: keine fehlenden oder grell pinken Flächen, keine Figur in einer Wand, keine
+  zerrissenen Körper, kein Flackern zwischen benachbarten Bildern.
+- Nichts Unpassendes: keine fremden Marken oder Namen, nichts Gruseliges, nichts Gefährliches.
+- Bild 1 zeigt sofort das Verrückte aus dem ersten Satz.
+
+**7.3 Probleme:** Untertitel oder Schnitt falsch → Schritt 6 einmal wiederholen. Bildfehler → Drehbuch
+verbessern (4.2) und neu rendern (5) – einmal, wenn die Zeit reicht. Sonst Abbruch: heute kein Video.
+
+## Schritt 8 – Veröffentlichen
+
+**8a – UPLOAD:**
 
 ```bash
 python3 studio/upload.py --video work/NNN.mp4 --story STORY
 ```
 
-- `upload.py` nimmt Sichtbarkeit, Kategorie und „speziell für Kinder“ aus
-  `studio/config.json`, gibt `Video-ID:`, `Link:` und `Sichtbarkeit:` aus und trägt den
-  Upload in `studio/published.json` ein. Exit-Codes: 0 = gut, 1 = Netzwerk-/API-Fehler,
-  2 = Eingabe/Konfiguration, 3 = Anmeldung fehlgeschlagen.
-- Danach prüfen: Der letzte Eintrag in `studio/published.json` hat `story` = `STORY` und
-  eine `video_id`. Fehlt er, obwohl die Ausgabe eine Video-ID zeigt (dann druckt `upload.py`
-  den fertigen Eintrag aus), trage genau diesen Eintrag in die Liste ein:
-  `{"story": "STORY", "video_id": "…", "title": "…", "uploaded_at": "JJJJ-MM-TTTHH:MM:SSZ", "privacy": "…"}`
-  (Zeit in UTC).
-- **Nie doppelt hochladen:** Zeigt die Ausgabe eine Video-ID, war der Upload erfolgreich –
-  nicht wiederholen. Ohne Video-ID höchstens einen zweiten Versuch, und nur bei Exit-Code 1
-  mit Netzwerkfehler (Zeitüberschreitung, Verbindung abgebrochen). Nie `--force` benutzen.
-- Meldet `upload.py` „Gewünscht war … YouTube hat das Video aber als „private“ gespeichert“:
-  YouTube hat das Video gesperrt → Warnung im Abschluss (`studio/SETUP.md`, Abschnitt I).
+- `upload.py` nimmt Sichtbarkeit, Kategorie und „Für Kinder“ aus `studio/config.json`, ergänzt die
+  Hinweis-Zeile in der Beschreibung, lässt fremde Marken-Hashtags weg, gibt `Video-ID:`, `Link:` und
+  `Sichtbarkeit:` aus und trägt den Upload in `studio/published.json` ein. Exit-Codes: 0 = gut,
+  1 = Netzwerk/API, 2 = Eingabe/Konfiguration, 3 = Anmeldung abgelehnt.
+- Danach prüfen: Der letzte Eintrag in `studio/published.json` hat `story` = `STORY` und eine
+  `video_id`. Fehlt er, obwohl die Ausgabe eine Video-ID zeigt (dann druckt `upload.py` den fertigen
+  Eintrag aus), genau diesen Eintrag in die Liste schreiben.
+- **Nie doppelt hochladen:** Zeigt die Ausgabe eine Video-ID, war der Upload erfolgreich – nicht
+  wiederholen. Ohne Video-ID höchstens ein zweiter Versuch, und nur bei Exit-Code 1 mit Netzwerkfehler
+  (Zeitüberschreitung, Verbindung abgebrochen). Nie `--force`.
+- Scheitert der Upload endgültig: erst `python3 studio/upload.py --abgleich` (ist das Video doch
+  angekommen, steht dort `NACHGETRAGEN` – dann fertig). Sonst heute **8b** (Übergabe) und Warnung.
+- `WARNUNG: Gewünscht war … YouTube meldet aber …`: in den Abschluss (der Besitzer prüft die
+  Sichtbarkeit in der App „YouTube Studio“).
 
-## Schritt 8 – Speichern (Commit und Push)
+**8b – ÜBERGABE:**
 
-1. Trendberichte (JSON), die älter als 30 Tage sind, löschen – YouTube erlaubt das Speichern
-   dieser fremden API-Daten nur 30 Tage. Committet werden sie nie (`.gitignore`), nur die
-   `NOTES-*.md`:
+```bash
+python3 studio/uebergabe.py --story STORY --video work/NNN.mp4
+realpath work/NNN.mp4
+```
+
+- Exit-Code 0: Die Geschichte steht als „übergeben“ in `studio/published.json` (ohne Video-ID), und die
+  Ausgabe enthält die Schritte für die YouTube-App, den Block `TITEL` und den Block
+  `BESCHREIBUNG + HASHTAGS` – genau die Texte, die `upload.py` hochladen würde.
+- Exit-Code 2: Meldung lesen. „steht schon in …“ = schon übergeben oder hochgeladen – nicht noch einmal
+  senden, Abschluss. `WARNUNG`-Zeilen (quer, zu lang): Video nicht senden, Abbruch.
+- **Video senden:** Werkzeug `SendUserFile` mit `files` = [der absolute Pfad aus `realpath`], `status`
+  `proactive` (selbst gestartet: `normal`) und `caption` „Neues Video: „TITEL““. Scheitert das Senden
+  zweimal (oder fehlt das Werkzeug): den Eintrag wieder entfernen und heute keine Übergabe (Warnung) –
+  so kommt die Geschichte beim nächsten Lauf wieder dran:
+
+  ```bash
+  python3 - <<'EOF'
+  import json
+  p = "studio/published.json"
+  d = json.load(open(p, encoding="utf-8"))
+  if d and d[-1].get("story") == "STORY" and d[-1].get("uebergeben") is True:
+      d.pop()
+      json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+      open(p, "a", encoding="utf-8").write("\n")
+      print("Eintrag entfernt")
+  EOF
+  ```
+
+- **Benachrichtigen** (nur beim geplanten Lauf): Werkzeug `PushNotification`, eine Zeile unter 200
+  Zeichen, z. B. „Neues Rryum-Video fertig: „TITEL“ – Video und Text zum Hochladen sind in der
+  Claude-App.“ Ein „nicht gesendet“ ist kein Fehler.
+- Die Schritte und beide Kopier-Blöcke kommen in den Abschluss.
+
+## Schritt 9 – Speichern (Commit und Push)
+
+1. **Verlauf und Aufräumen:**
+   - Bei einem Video eine Zeile ins Arbeitsgehirn, mit allen Varianten-Kürzeln:
+     `python3 studio/gehirn.py verlauf "Video NNN „TITEL“ übergeben (49 s) – Varianten: G2 H-B A2 E1 F-Pia O-schule L-tag K2 V1 T1 B1"`
+     (bei UPLOAD „hochgeladen“). Ohne Video nur, wenn etwas schiefging: eine Zeile mit dem Grund. Eine
+     neue Falle mit Lösung: `python3 studio/gehirn.py gelernt "…"`. Scheitert `gehirn.py`: Hinweis, weiter.
+   - Trendberichte (JSON), die älter als 30 Tage sind, löschen – YouTube erlaubt das Speichern dieser
+     fremden API-Daten nur 30 Tage. Committet werden sie nie (`.gitignore`), nur die `NOTES-*.md`:
+
+     ```bash
+     DATUM=$(TZ=Europe/Berlin date +%F) python3 - <<'EOF'
+     import datetime as dt, glob, os, re
+     grenze = dt.date.fromisoformat(os.environ["DATUM"]) - dt.timedelta(days=30)
+     for f in sorted(glob.glob("studio/trends/*.json")):
+         m = re.search(r"(\d{4}-\d{2}-\d{2})", os.path.basename(f))
+         if m and dt.date.fromisoformat(m.group(1)) < grenze:
+             os.remove(f)
+             print("gelöscht (älter als 30 Tage):", f)
+     EOF
+     ```
+
+2. **Nur diese Pfade aufnehmen** – nie `work/`, `gameplay/`, `aufnahmen/` oder `node_modules`:
 
    ```bash
-   DATUM=$(TZ=Europe/Berlin date +%F) python3 - <<'EOF'
-   import datetime as dt, glob, os, re
-   grenze = dt.date.fromisoformat(os.environ["DATUM"]) - dt.timedelta(days=30)
-   for f in sorted(glob.glob("studio/trends/*.json")):
-       m = re.search(r"(\d{4}-\d{2}-\d{2})", os.path.basename(f))
-       if m and dt.date.fromisoformat(m.group(1)) < grenze:
-           os.remove(f)
-           print("gelöscht (älter als 30 Tage):", f)
-   EOF
-   ```
-
-2. Nur diese Pfade aufnehmen – nie `work/`, `gameplay/` oder `aufnahmen/`:
-
-   ```bash
-   for p in studio/stories studio/szenen studio/published.json studio/trends studio/reports; do
+   for p in studio/stories studio/drehbuecher studio/ideen.md studio/reihenfolge.json \
+            studio/published.json studio/trends studio/reports gehirn/verlauf.md gehirn/gelernt.md; do
      if [ -e "$p" ]; then git add -- "$p"; fi
    done
-   git reset -q -- work gameplay aufnahmen
+   git reset -q -- work gameplay aufnahmen studio/anim/node_modules
    git status --short
+   if git diff --cached --quiet; then echo "nichts zu speichern"; else
    git commit -q -F - <<'EOF'
    Tageslauf DATUM: TITEL
    EOF
+   fi
    ```
 
-   `TITEL` = Titel des heutigen Videos. Die Nachricht steht in einem Here-Doc, damit
-   Anführungszeichen, `$` oder Emojis im Titel nicht stören.
-3. Push auf den Standard-Branch `main`, bis zu 4 Wiederholungen mit Wartezeit, **nie
-   force-push**:
+   Nachricht: `Tageslauf DATUM: TITEL` – ohne Video `Tageslauf DATUM: kein Video`. Sie steht in einem
+   Here-Doc, damit Anführungszeichen, `$` oder Emojis im Titel nicht stören.
+3. **Push** auf den Standard-Branch `main`, bis zu 4 Wiederholungen mit Wartezeit, **nie force-push**:
 
    ```bash
    ok=0
@@ -464,61 +622,112 @@ python3 studio/upload.py --video work/NNN.mp4 --story STORY
    echo "push_ok=$ok"
    ```
 
-   `push_ok=0` → deutliche Warnung im Abschluss: Ohne diesen Commit kennt der nächste Lauf
-   den heutigen Upload nicht und würde dieselbe Geschichte erneut hochladen. Der Nutzer soll
-   Claude in einer Sitzung bitten, den Commit nach `main` zu bringen.
-
-## Schritt 9 – Nur montags: Wochenbericht
-
-Wenn `WOCHENTAG` = 1 und es noch keinen `studio/reports/WEEK-DATUM.md` gibt:
-
-1. `python3 studio/stats.py` – Tabelle mit Aufrufen, Likes, Kommentaren und Aufrufen pro
-   Tag unserer Videos; speichert `studio/reports/stats-JJJJ-MM-TT.json`.
-2. Schreibe `studio/reports/WEEK-DATUM.md` auf Deutsch, **höchstens 20 Zeilen**: die Zahlen
-   kurz zusammengefasst, was funktioniert hat (Themen, Hooks, Titel, Länge), was wir ändern,
-   und 2–3 konkrete Vorgaben für die nächsten Geschichten. Schritt 2 liest diesen Bericht ab
-   dem nächsten Lauf.
-3. Committen und pushen wie in Schritt 8 (Punkte 2 und 3), Nachricht
-   `Wochenbericht DATUM`.
-
-Schlägt `stats.py` fehl: Warnung im Abschluss, kein Abbruch.
+   `push_ok=0` → deutliche Warnung im Abschluss: Ohne diesen Commit kennt der nächste Lauf das heutige
+   Video nicht und würde dieselbe Geschichte noch einmal machen. Der nächste Lauf versucht den Push in
+   0.1 erneut; bleibt es dabei, soll der Besitzer Claude in einer Sitzung bitten, den Commit nach `main`
+   zu bringen.
 
 ## Abschluss (immer, auch nach einem Abbruch)
 
-Kurze Nachricht an den Nutzer auf Deutsch, ohne Fachchinesisch:
+Kurze Nachricht an den Besitzer auf Deutsch – einfache Sätze, keine Fachwörter, keine Dateinamen:
 
-- **Titel** des Videos und **Link**: `https://youtube.com/shorts/VIDEO_ID`
-- **Sichtbarkeit** (privat oder öffentlich)
-- **Studio-Aufnahme benutzt?** Ja (Datei und Streckfaktor) oder nein (Video mit Gameplay)
-- **Warteschlange:** wie viele Geschichten noch unveröffentlicht sind
-- **Reserviert für Studio:** welche Geschichten noch auf ihre Aufnahme warten (Zeile
-  `Reserviert, warten auf Aufnahme` von `queue.py`) – oder „keine“
-- **Warnungen** (z. B. Trends nicht geladen, Text gekürzt, Push fehlgeschlagen,
-  Wochenbericht fehlt, Studio-Aufnahme mit Problem, Gameplay oder Aufnahmen nicht geladen,
-  `WARNUNG`- und `Hinweis`-Zeilen von `queue.py` und `make_video.py`)
+- **Was entstanden ist:** Titel und ein Satz, worum es geht; Länge in Sekunden.
+- **ÜBERGABE:** „Das Video ist oben als Datei.“ Dann die Schritte für die YouTube-App und die beiden
+  Kopier-Blöcke genau so, wie `uebergabe.py` sie gedruckt hat – `TITEL` und `BESCHREIBUNG + HASHTAGS`
+  je in einem eigenen Code-Block, damit er sie mit einem Tipp kopieren kann. „Für Kinder“ entscheidet
+  er selbst (nichts vorgeben).
+- **UPLOAD:** Link `https://youtube.com/shorts/VIDEO_ID` und Sichtbarkeit. Ist das Video **privat**:
+  „Zum Veröffentlichen: App „YouTube Studio“ → Inhalte → Video antippen → Bearbeiten → Sichtbarkeit →
+  Öffentlich → Speichern. Willst du, dass die Videos gleich öffentlich erscheinen, schreib mir: „Stell
+  auf öffentlich“.“ Hat er „Für Kinder“ noch nie entschieden (keine Zeile dazu in
+  `gehirn/entscheidungen.md`): „Prüf dabei auch „Zielgruppe“ – nur du entscheidest, ob das Video für
+  Kinder gemacht ist.“
+- **Warteschlange:** wie viele neue Geschichten warten und welche als Nächstes kommt.
+- **Warnungen** in einfachen Worten (Trends nicht geladen, Text gekürzt, Push fehlgeschlagen, Google-
+  Zugang abgelaufen, `WARNUNG`- und `Hinweis`-Zeilen der Programme, übersprungene Ideen).
 
-Ist das Video **privat**, füge hinzu: „Das Video ist privat hochgeladen. Zum
-Veröffentlichen: YouTube-Studio-App → Inhalte → Video antippen → Bearbeiten → Sichtbarkeit
-→ Öffentlich → Speichern. Solange das Google-Audit nicht bestanden ist bzw. in
-`studio/config.json` `"privacy": "private"` steht, machst du das bei jedem Video selbst.
-Lässt sich die Sichtbarkeit nicht ändern (Video gesperrt): `studio/SETUP.md`, Abschnitt I.“
+Kein Video heute (Regel 3): ein Satz („Heute kein neues Video – das letzte kam vor X Stunden. Morgen
+geht es weiter.“), dazu nur, was sonst entstanden ist.
 
-Nach einem Abbruch: was nicht geklappt hat (ohne Schlüsselwerte) und was der Nutzer tun
-muss – mit Abschnitt aus `studio/SETUP.md` – oder „nichts, morgen läuft es neu“, wenn der
-Fehler vorübergehend ist (z. B. Kontingent aufgebraucht).
+Nach einem Abbruch: was nicht geklappt hat (ohne Schlüsselwerte) und was der Besitzer tun muss – oder
+„Du musst nichts tun, morgen versuche ich es wieder“, wenn der Fehler vorübergehend ist. Passiert
+derselbe technische Fehler zwei Tage hintereinander: „Schreib mir in einer neuen Sitzung: „Der
+Tageslauf klappt nicht“ – dann repariere ich es.“
+
+## Zweiteiler (Teil 1/2 und Teil 2/2)
+
+Ein Teil 2 wird nur versprochen, wenn er fertig ist (`FORMAT.md` §8). Deshalb:
+
+1. Beide Geschichten werden zusammen geschrieben (2.3). Ist `STORY` ein Teil 1, macht der Lauf **beide
+   Videos** – erst Teil 1, dann Teil 2, jeweils Schritte 3–7 (Teil 2 mit seiner eigenen Nummer).
+   Scheitert einer der beiden: heute keinen von beiden veröffentlichen (Warnung) – morgen beginnt es
+   neu. Passt die Zeit nicht für beide (Regel 9): heute keinen Zweiteiler anfangen, sondern die nächste
+   einzelne Geschichte nehmen.
+2. **ÜBERGABE:** `uebergabe.py` für Teil 1, dann für Teil 2; beide Videos in **einem** `SendUserFile`.
+   Im Abschluss: „Teil 1 heute hochladen, Teil 2 morgen“ – mit den Kopier-Blöcken beider Teile.
+3. **UPLOAD:** Teil 1 wie in 8a. Teil 2 mit `--privacy private`; steht `privacy` in der Einstellung auf
+   `public`, zusätzlich `--publish-at "$(TZ=Europe/Berlin date -d '+1 day' +%Y-%m-%dT%H:%M:00%:z)"`
+   (dann erscheint er morgen um dieselbe Zeit von selbst). Sonst stellt der Besitzer Teil 2 morgen
+   selbst auf öffentlich – im Abschluss sagen.
+4. Am nächsten Tag greift 0.2 („(Teil 2/2)“, jünger als 30 Stunden): kein neues Video.
+5. In Schritt 9 eine Verlauf-Zeile pro Teil.
+
+## Andere Bildquellen (optional, nur auf Wunsch des Besitzers)
+
+Hauptweg ist die Animation. Diese Wege bleiben für Sonderfälle:
+
+**Studio-Aufnahmen** (eigene Szenen aus Roblox Studio, `studio/szenen/ANLEITUNG.md`): Geschichten mit
+`"studio": true` warten auf ihre Aufnahme (`Reserviert, warten auf Aufnahme` bei `queue.py`).
+
+```bash
+python3 studio/fetch_gameplay.py --tag szenen --dest aufnahmen
+python3 studio/queue.py
+```
+
+- Exit-Code 0 = geladen; 2 oder 3 = noch keine Aufnahmen (normal, weiter); 1 = Fehler → nach 30
+  Sekunden einmal wiederholen, sonst Warnung und ohne Aufnahmen weiter. `aufnahmen/` wird nie committet.
+- Hat eine Geschichte `Aufnahme vorhanden`, ist sie heute `STORY` (der Besitzer hat sie extra
+  aufgenommen). Statt der Schritte 4–6:
+  `python3 studio/make_video.py --story STORY --voice work/NNN.mp3 --zeiten work/NNN.zeiten.json --scene "AUFNAHME" --out work/NNN.mp4`
+  (`AUFNAHME` = Datei hinter `Aufnahme dafür`; ohne `--seed`; Untertitel unten). Die Ausgabe zeigt
+  Startklappe, Bildausschnitt und Streckfaktor: keine Zeile `PROBLEM:`, `Startklappe` mit Zeit,
+  Streckfaktor 0,75–1,33. In 7.2 zusätzlich: nichts Magentafarbenes (Rest der Klappe), keine
+  Studio-Oberfläche, Bild ganz gefüllt; kurze gewollte Abblenden unter 1 s sind erlaubt. Problem mit
+  der Aufnahme: diese Geschichte heute nicht veröffentlichen, sondern im Abschluss sagen, was nicht
+  stimmt (neu aufnehmen: im Release „szenen“ die alte Datei löschen und die neue mit demselben Namen
+  hochladen) – und die nächste Geschichte nach 2.2 als Animation machen, wenn die Zeit reicht.
+
+**Gameplay** – nur, wenn in `studio/config.json` `"modus": "gameplay"` steht (der Besitzer hat es
+ausdrücklich verlangt): `python3 studio/fetch_gameplay.py` (lädt das Release „gameplay“ nach
+`gameplay/`; Exit-Code 2 oder 3 = kein Gameplay → Abschluss: `studio/SETUP.md`, Abschnitt B), dann statt
+der Schritte 4–6
+`python3 studio/make_video.py --story STORY --voice work/NNN.mp3 --gameplay gameplay/ --out work/NNN.mp4 --seed N`
+(`N` = Nummer ohne führende Nullen; Hook-Text oben, Untertitel in der Mitte). Bildproblem: einmal mit
+`--seed` N+1000.
 
 ## Fehlertabelle
 
+Teile und Schritte beziehen sich auf `studio/GOOGLE-VERBINDEN.md` (die Anleitung des Besitzers).
+
 | Meldung enthält | Bedeutung | Was tun |
 |---|---|---|
-| `invalid_grant` | Refresh-Token abgelaufen oder widerrufen | Nutzer: SETUP.md E prüfen (App „In Produktion“?), dann G und H |
-| `invalid_client`, `unauthorized_client` | Client-ID/Secret falsch oder Token von einem anderen Client | Nutzer: SETUP.md F, G, H |
-| `quotaExceeded`, `rateLimitExceeded` | Tageskontingent der YouTube-API aufgebraucht | nicht wiederholen – morgen läuft es neu |
-| `uploadLimitExceeded` | Upload-Limit des Kanals erreicht | nicht wiederholen – morgen läuft es neu |
-| `SERVICE_DISABLED`, `accessNotConfigured`, „has not been used in project“ | API im Google-Projekt nicht aktiviert | Nutzer: SETUP.md C |
-| `API_KEY_SERVICE_BLOCKED`, „are blocked“ | API-Schlüssel nicht für diese API freigegeben | Nutzer: SETUP.md D |
-| `API_KEY_INVALID`, „API key not valid“ | API-Schlüssel falsch eingetragen | Nutzer: SETUP.md D und H |
-| `BILLING_DISABLED` | Abrechnung fehlt (nötig für die Stimme) | Nutzer: SETUP.md B |
-| `youtubeSignupRequired` | Das Google-Konto hat keinen YouTube-Kanal | Nutzer: in G mit dem Konto des Kanals anmelden und den Kanal wählen |
-| Fehlende Variable (Name in der Meldung) | Schlüssel nicht eingetragen | Nutzer: siehe Tabelle in 0.8 |
-| Proxy meldet „not allowed“ oder 403 vom Proxy | Netzwerk der Umgebung blockiert einen Host | Nutzer: diesen Host in den Netzwerkeinstellungen der Umgebung erlauben (Host nennen) |
+| `invalid_grant` | Dauer-Zugang abgelaufen oder widerrufen | heute ÜBERGABE. Besitzer: Teil 3, Schritt 9 prüfen („In production“?), dann Teil 4 und in Teil 5 nur `YT_REFRESH_TOKEN` ersetzen |
+| `invalid_client` | Client ID oder Secret falsch | heute ÜBERGABE. Besitzer: in Teil 5 neu eintragen (Secret verloren: in Teil 3 ein neues anlegen), dann Teil 4 und 5 |
+| `unauthorized_client` | Token gehört zu einem anderen Client | heute ÜBERGABE. Besitzer: Teil 4 mit „Use your own OAuth credentials“, dann Teil 5 |
+| `Recht Hochladen: NEIN`, `insufficientPermissions` | beim Erlauben fehlte ein Haken | heute ÜBERGABE. Besitzer: Teil 4 ab Schritt 3, alle Haken setzen, dann Teil 5 |
+| `youtubeSignupRequired`, „keinen YouTube-Kanal“, falscher Kanal | mit dem falschen Konto erlaubt | heute ÜBERGABE. Besitzer: Teil 4 mit dem Konto von Rryum, Rryum wählen, dann Teil 5 |
+| `quotaExceeded`, `rateLimitExceeded`, `dailyLimitExceeded` | Tageskontingent aufgebraucht | nicht wiederholen. Upload heute als ÜBERGABE, Trends morgen |
+| `uploadLimitExceeded` | Upload-Limit des Kanals erreicht | heute ÜBERGABE |
+| `SERVICE_DISABLED`, `accessNotConfigured` | Schnittstelle im Google-Projekt aus | Besitzer: Teil 1, Schritt 4 (YouTube Data API) bzw. 5 (YouTube Analytics API) |
+| `API_KEY_INVALID`, `keyInvalid`, `API_KEY_EXPIRED` | Trends-Schlüssel falsch | Trends heute ohne. Besitzer: Teil 2, dann Teil 5 |
+| `API_KEY_SERVICE_BLOCKED` | Schlüssel darf die Data API nicht nutzen | Besitzer: Teil 2, Schritt 5 |
+| `API_KEY_IP_ADDRESS_BLOCKED`, `…REFERRER…`, `ipRefererBlocked` | Schlüssel eingeschränkt | Besitzer: Teil 2, Schritt 4 („None“) |
+| Proxy: „not allowed“, `request blocked`, 403 vom Proxy | Netzwerk der Umgebung sperrt einen Host | Host im Abschluss nennen. Für die Stimme braucht es `huggingface.co` und `us.aws.cdn.hf.co`. Der Besitzer stellt nichts selbst ein: „Schreib mir: „Mach jetzt ein Video“ – dann frage ich dich nach der Freigabe.“ (Eine Sitzung mit ihm schlägt die Änderung der Umgebung vor; der Tageslauf selbst nie.) |
+| `tts.py`: `Fehler: …` | Stimme nicht erzeugt | 0.5 bzw. Schritt 3; steht in `studio/config.json` `"stimme": "google"` und Google meldet einen Fehler: einmal mit `--engine piper` (kostenlos), Hinweis im Abschluss |
+| `npm ci`: `ENOTFOUND`, `ETIMEDOUT`, `E403` | Paket-Registry nicht erreichbar | einmal wiederholen, sonst Abbruch |
+| `render.cjs`: `Playwright ist nicht installiert`, `Chromium startet nicht` | Animationsumgebung kaputt | Abbruch (technischer Fehler); nie `playwright install` |
+| `render.cjs`: `Fehler: …, Zeile …` | Fehler im Drehbuch | 4.2 bzw. Rückfall in Schritt 5 |
+| `make_video.py`: `PROBLEM: Film passt nicht zur Stimme` | Film mit anderen Satzzeiten gerendert | Schritt 5 mit `--zeiten work/NNN.zeiten.json` wiederholen |
+| `make_video.py`: `--zeiten passt nicht` o. Ä. | Stimme und Zeiten aus verschiedenen Läufen | Schritt 3 neu, dann 5–6 |
+| `uebergabe.py`/`upload.py`: „steht schon in“ | Geschichte schon übergeben oder hochgeladen | nicht noch einmal; `queue.py` prüfen |
+| Fehlende Variable (Name in der Meldung) | Schlüssel nicht eingetragen | kein Fehler im Modus ÜBERGABE; sonst Tabelle in 0.6 |
