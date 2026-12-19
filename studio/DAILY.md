@@ -164,12 +164,20 @@ trotzdem hier lesen, nach dem Pull ist es aktuell.)
 ```bash
 python3 studio/gehirn.py zeigen
 if git fetch -q origin arbeit/tageslauf 2>/dev/null; then
-  if [ "$(git log -1 --format=%ct FETCH_HEAD)" -gt "$(git log -1 --format=%ct HEAD)" ]; then
-    echo "NEUERE SICHERUNG vom $(git log -1 --format=%ci FETCH_HEAD):"
-    git diff --name-status HEAD FETCH_HEAD -- studio/stories studio/drehbuecher studio/published.json
-  else
-    echo "Sicherung arbeit/tageslauf ist älter als main – nichts zu holen"
-  fi
+  echo "Sicherung arbeit/tageslauf vom $(git log -1 --format=%ci FETCH_HEAD), ihr Tageslauf:"
+  git show FETCH_HEAD:gehirn/stand.md 2>/dev/null | grep -m1 -F -- '- **Lauf:**' || echo "  (ohne Abschnitt Tageslauf)"
+  echo "Nur in der Sicherung, nicht auf main:"
+  git diff --name-only --diff-filter=A HEAD FETCH_HEAD -- studio/stories studio/drehbuecher
+  python3 - <<'EOF'
+import json, subprocess
+haupt = json.load(open("studio/published.json", encoding="utf-8"))
+r = subprocess.run(["git", "show", "FETCH_HEAD:studio/published.json"], capture_output=True, text=True)
+sicher = json.loads(r.stdout) if r.returncode == 0 else []
+da = {str(e.get("story")).rsplit("/", 1)[-1] for e in haupt if isinstance(e, dict)}
+for e in sicher:
+    if isinstance(e, dict) and str(e.get("story")).rsplit("/", 1)[-1] not in da:
+        print("studio/published.json:", e.get("story"), e.get("uploaded_at"))
+EOF
 else
   echo "keine Sicherung arbeit/tageslauf"
 fi
@@ -177,14 +185,16 @@ fi
 
 - `stand.md` zeigt den Stand des ganzen Projekts (Ziele des Besitzers, offene Punkte – zur Orientierung)
   und im Abschnitt `## Tageslauf` den letzten Lauf.
-- **Neuere Sicherung** (ein Push ist fehlgeschlagen): Lies `git show FETCH_HEAD:gehirn/stand.md` –
-  dessen Abschnitt `## Tageslauf` ist neuer als der auf `main` und gilt für die nächsten Punkte. Übernimm
-  nur, was auf `main` fehlt, und zwar gleich (`FETCH_HEAD` gilt nur bis zum nächsten `git fetch` oder
-  `git pull`); andere `arbeit/*`-Zweige gehören Arbeitssitzungen – nie daraus übernehmen.
-  - Zeilen mit `A` (neue Geschichte oder neues Drehbuch): `git checkout FETCH_HEAD -- DATEI` – aber nur,
-    wenn es auf `main` noch keine Geschichte mit derselben Nummer gibt (`ls studio/stories/NNN-*`).
-  - Zeile `M studio/published.json`: die Einträge übernehmen, die auf `main` fehlen – es sind echte
-    Übergaben oder Uploads:
+- **Sicherung** (`arbeit/tageslauf` entsteht, wenn ein Push nach `main` nicht klappte, und bleibt danach
+  liegen): Steht unter „Nur in der Sicherung, nicht auf main“ nichts, ist alles schon auf `main` – nichts
+  tun. Sonst gleich übernehmen, was auf `main` fehlt (`FETCH_HEAD` gilt nur bis zum nächsten `git fetch`
+  oder `git pull`) – egal, ob `main` inzwischen neuere Commits hat. Andere `arbeit/*`-Zweige gehören
+  Arbeitssitzungen – nie daraus übernehmen.
+  - Ist die Zeile **Lauf:** der Sicherung neuer (Datum, `zuletzt gespeichert`) als die in `stand.md`, gilt
+    ihr Abschnitt `## Tageslauf` (`git show FETCH_HEAD:gehirn/stand.md`) für die nächsten Punkte.
+  - Neue Geschichte oder neues Drehbuch: `git checkout FETCH_HEAD -- DATEI` – aber nur, wenn es auf
+    `main` noch keine Geschichte mit derselben Nummer gibt (`ls studio/stories/NNN-*`).
+  - Zeilen `studio/published.json: …`: diese Einträge übernehmen – es sind echte Übergaben oder Uploads:
 
     ```bash
     python3 - <<'EOF'
@@ -204,13 +214,16 @@ fi
     EOF
     ```
 
-  - Alles andere (`M`/`D` bei Geschichten und Drehbüchern, `ARBEITSSTAND.md`) nicht übernehmen – `main`
-    ist neuer. Hast du eine Geschichte übernommen: ihre Idee in `studio/ideen.md` abhaken (Schritt 2.3),
-    falls noch nicht geschehen. Dann **→ Speichern „Sicherung vom TT.MM. übernommen“**.
+  - Alles andere (geänderte oder gelöschte Geschichten und Drehbücher, `ARBEITSSTAND.md`) nicht
+    übernehmen – `main` ist maßgeblich. Hast du eine Geschichte übernommen: ihre Idee in `studio/ideen.md`
+    abhaken (Schritt 2.3), falls noch nicht geschehen. Dann **→ Speichern „Sicherung vom TT.MM. übernommen“**.
 - **Abgebrochener Lauf:** Steht im Abschnitt `## Tageslauf` `Status: läuft`, wurde der letzte Lauf
   unterbrochen (Nutzungslimit, Absturz). **Setze ihn fort, statt neu anzufangen:** Seine Geschichte ist
   heute `STORY` (Schritt 2.2), außer sie steht schon in `studio/published.json` – dann ist nur noch
-  Schritt 9 offen. Gespeichertes (Geschichten, Drehbuch, Haken in `ideen.md`) wird nie neu gemacht.
+  Schritt 9 offen. (Ist es dort eine Übergabe und steht `Erledigt bis Schritt` noch auf 7, kam das Video
+  vielleicht nie an: Liegt `work/NNN.mp4` noch da, es wie in 8b mit `SendUserFile` schicken – ohne
+  `uebergabe.py` – und speichern; sonst im Abschluss sagen, dass es fehlt.) Gespeichertes (Geschichten,
+  Drehbuch, Haken in `ideen.md`) wird nie neu gemacht.
   Weiter geht es nach `Erledigt bis Schritt`; was nur in `work/` lag, wird wiederholt, wenn die Datei
   fehlt (`ls -la work/NNN*`):
 
@@ -422,17 +435,19 @@ der Besitzer):
 
    Muss mit `Neue Wahl ist abwechslungsreich genug.` enden (Exit-Code 0) – sonst anders wählen (zuerst
    F oder E tauschen) und noch einmal. Danach dieselbe Prüfung gegen die Geschichten, die schon in der
-   Warteschlange warten (sie kommen vorher dran):
+   Warteschlange warten (sie kommen vorher dran). Das erste Argument ist `NNN`, die Nummer der neuen
+   Geschichte – ihre eigene Datei zählt nicht mit, falls es sie schon gibt:
 
    ```bash
-   python3 - G1 H-A A1 E1 F-Pia <<'EOF'
+   python3 - NNN G1 H-A A1 E1 F-Pia <<'EOF'
    import json, subprocess, sys
    sys.path.insert(0, "studio")
    import gehirn
-   neu = sys.argv[1:]
+   eigene, neu = sys.argv[1], sys.argv[2:]
    q = json.loads(subprocess.run([sys.executable, "studio/queue.py", "--json"], capture_output=True, text=True, check=True).stdout)
-   wartend = [gehirn.KUERZEL.findall(json.load(open(e["story"], encoding="utf-8")).get("varianten", ""))
-              for e in q["unveroeffentlicht"] if not e.get("alt")]
+   wartend = [gehirn.KUERZEL.findall(str(json.load(open(e["story"], encoding="utf-8")).get("varianten", "")))
+              for e in q["unveroeffentlicht"]
+              if not e.get("alt") and e.get("status") != "fehler" and e["nummer"] != eigene]
    frueher = gehirn.letzte_varianten() + [w for w in wartend if w]
    probleme = gehirn.regeln_pruefen(neu, frueher)
    print(f"Verglichen mit {len(frueher)} Videos/Geschichten (veröffentlicht + wartend):",
@@ -768,7 +783,9 @@ realpath work/NNN.mp4
   Ausgabe enthält die Schritte für die YouTube-App, den Block `TITEL` und den Block
   `BESCHREIBUNG + HASHTAGS` – genau die Texte, die `upload.py` hochladen würde.
 - Exit-Code 2: Meldung lesen. „steht schon in …“ = schon übergeben oder hochgeladen – nicht noch einmal
-  senden, Schritt 9. `WARNUNG`-Zeilen (quer, zu lang): Video nicht senden, Abbruch.
+  senden, Schritt 9.
+- `WARNUNG`-Zeilen (quer, zu lang – Exit-Code 0, der Eintrag steht dann schon drin): Video nicht senden,
+  den Eintrag mit dem Block unten wieder entfernen, dann Abbruch.
 - **Video senden:** Werkzeug `SendUserFile` mit `files` = [der absolute Pfad aus `realpath`], `status`
   `proactive` (selbst gestartet: `normal`) und `caption` „Neues Video: „TITEL““.
 - **Sofort danach → Speichern „Video NNN übergeben“.**

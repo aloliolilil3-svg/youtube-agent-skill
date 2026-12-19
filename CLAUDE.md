@@ -32,7 +32,9 @@ Wichtig: `studio/DAILY.md` (Tageslauf) · `studio/FORMAT.md` (Regelbuch für gut
 ## Was der Besitzer schreiben kann
 
 Vorher immer den aktuellen Stand holen (`git pull --rebase --autostash origin main`). Gespeichert wird
-wie in `studio/DAILY.md`, Abschnitt „Speichern“ (Commit + Push nach `main`, nie force-push).
+wie in `studio/DAILY.md`, Abschnitt „Speichern“ (Commit + Push nach `main`, nie force-push). Geänderte
+Dateien, die dort nicht in der Liste stehen (z. B. `studio/config.json`, `gehirn/entscheidungen.md`),
+vor dem Commit zusätzlich mit `git add -- DATEI` aufnehmen – sonst gehen sie verloren.
 
 - **„Tageslauf“, „täglicher Lauf“, „Autopilot starten“** (so startet auch der geplante Auftrag, zweimal
   am Tag in der Sitzung „Rryum Tageslauf“): **folge `studio/DAILY.md` genau, Schritt für Schritt.**

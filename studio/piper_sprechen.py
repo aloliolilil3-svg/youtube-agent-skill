@@ -68,8 +68,10 @@ def main() -> int:
     text = sys.stdin.buffer.read().decode("utf-8")
     try:
         voice = piper.PiperVoice.load(a.model)
-        if a.phonemize:
-            print(json.dumps(["".join(s) for s in voice.phonemize(text)]))
+        if a.phonemize:  # Lautschrift lesbar (ohne \u-Escapes), immer als UTF-8 – unabhängig von der Locale
+            line = json.dumps(["".join(s) for s in voice.phonemize(text)], ensure_ascii=False) + "\n"
+            sys.stdout.buffer.write(line.encode("utf-8"))
+            sys.stdout.flush()
             return 0
         cfg = piper.SynthesisConfig(length_scale=a.length_scale, sentence_silence=a.sentence_silence)
         with wave.open(a.out, "wb") as w:

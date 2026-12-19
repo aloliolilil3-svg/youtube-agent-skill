@@ -6,8 +6,8 @@ Drehbuch-Format: `studio/anim/DREHBUCH.md`.
 **Zeichen:** (Q1) = Quelle am Ende · **(S)** = Startwert, abgeleitet aus dem einen Beispielvideo oder unseren
 Messungen – nach 10–15 eigenen Videos mit unseren Zahlen nachstellen (Abschnitt 14) · „Erfahrungswert“ = nicht
 belegt · „unsicher“ = Quelle nicht im Original lesbar oder widersprüchlich.
-**Vorrang:** Für Inhalt und Form gilt diese Datei. Verlangt DAILY.md noch 90–115 Wörter, schreib bis zur Anpassung
-die kurze Variante (Abschnitt 2). Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
+**Vorrang:** Für Inhalt und Form gilt diese Datei (DAILY.md nutzt dieselben Wortbereiche, Abschnitt 2).
+Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
 ## 1. Die 10 wichtigsten Regeln
 
@@ -25,7 +25,7 @@ die kurze Variante (Abschnitt 2). Psychologie-, Notfall- und Lifehack-Tipps und 
 
 ## 2. Länge und Wortbudget
 
-Alle Werte (S), umgerechnet mit unserem gemessenen Sprechtempo (Q2) bei der heutigen Satzpause von `tts.py` (0,15 s):
+Alle Werte (S), umgerechnet mit unserem gemessenen Sprechtempo (Q2; gilt auch mit der heutigen Satzpause von 0,4 s):
 
 | Variante | Video | Stimme | Wörter | Wofür |
 |---|---|---|---|---|
@@ -33,9 +33,9 @@ Alle Werte (S), umgerechnet mit unserem gemessenen Sprechtempo (Q2) bei der heut
 | Standard | 45–52 s | 42–49 s | 130–150 | die meisten Geschichten |
 | lang | 55–59 s | 52–56 s | 160–175 | große Geschichten, Zweiteiler |
 
-- **Wörter ≈ 3,1 × Sekunden Stimme** (008/009 mit `tts.py --rate 1.1`: 3,07–3,17 W/s, Q2). Mit 0,4 s Satzpause wären
-  es ≈ 2,85 W/s, also rund 10 % weniger Wörter. Nach dem ersten Stimm-Durchlauf die echte Länge ablesen, dann kürzen
-  oder ergänzen.
+- **Wörter ≈ 3,1 × Sekunden Stimme** (008/009 mit `tts.py --rate 1.1`: 3,07–3,17 W/s, Q2; mit der heutigen Satzpause
+  von 0,4 s Stille gemessen ≈ 3,2 W/s – viele sehr kurze Sätze machen es langsamer). Nach dem ersten
+  Stimm-Durchlauf die echte Länge ablesen, dann kürzen oder ergänzen.
 - Keine Länge ist belegt besser: YouTube bevorzugt laut seinem Shorts-Chef keine (Q6); laut einer Drittstudie wird
   ein Short im Schnitt nur ≈ 16 s geschaut (Q9). Also abwechseln; über 59 s warnt `make_video.py`; 75–90 s (Shorts
   bis 3 min sind erlaubt, Q7) erst nach 10–15 Videos testen (S).
@@ -115,13 +115,14 @@ Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1�
 
 ## 7. Stimme und Ton
 
-- Piper `de_DE-thorsten-high`, kostenlos: `python3 studio/tts.py --engine piper --story …`. Tempo `--rate 1.1`
-  (length_scale 0,91), lange Geschichten bis `--rate 1.15`, nie über 1.18 (Q1, Erfahrungswert).
-- **Lizenz – vor dem ersten Video mit Werbegeld klären (unsicher):** Thorstens Aufnahmen sind CC0. Das *high*-Modell
+- Piper `de_DE-thorsten-medium`, kostenlos (Standard): `python3 studio/tts.py --story … --out … --zeiten …`.
+  Tempo `--rate 1.1` (length_scale 0,91), lange Geschichten bis `--rate 1.15`, nie über 1.18 (Q1, Erfahrungswert).
+- **Lizenz – darum *medium* (entschieden 19.12.2026):** Thorstens Aufnahmen sind CC0. Das *high*-Modell
   wurde aber aus der englischen Stimme „lessac“ weitertrainiert, deren Aufnahmen laut ihrer Lizenz nur für Forschung
   freigegeben sind; ob das auf unsere Videos durchschlägt, ist rechtlich offen. Die *medium*-Stimme stammt ganz aus
   CC0-Daten (Q24). Wechsel und neue Messungen macht das Stimmen-Team, nicht der Tageslauf.
-- Satzpausen: Ziel 0,35–0,45 s (Beispiel 0,40 s, Q1), Kommapausen 0,15–0,25 s (S); `tts.py` nutzt zurzeit 0,15 s.
+- Satzpausen: Ziel 0,35–0,45 s (Beispiel 0,40 s, Q1), Kommapausen 0,15–0,25 s (S); `tts.py` setzt genau
+  `satzpause` aus `config.json` (0,4 s) Stille zwischen die Sätze.
 - Kleine Zahlen als Wort; keine Emojis, Klammern, Abkürzungen. Neue Namen anhören oder mit
   `studio/piper_sprechen.py --phonemize` prüfen. Endmischung ≈ −14 LUFS (Beispiel −14,3, Q1), Spitzen ≤ −1 dBTP
   (S); `tts.py` liefert die Stimme allein mit ≈ −16 LUFS.
@@ -190,7 +191,7 @@ Nebenfiguren: Mama, Papa (schusselig), Kuh Berta, Henne Rosine, Katze Wolle, Ham
   `#robloxstory`, `#brookhaven`, `#bloxburg`, `#minecraft`, `#lego`, `#skibidi`, `#brainrot`: Wir animieren selbst,
   das wären irreführende Angaben und fremde Marken; Hashtags ohne Bezug zum Video können zur Entfernung führen (Q20).
   `#fürkinder` nur bei „Für Kinder“.
-- Kategorie „Film & Animation“ statt „Gaming“ (`config.json` steht noch auf 20 – nicht im Tageslauf ändern).
+- Kategorie „Film & Animation“ (`category_id` „1“ in `config.json`).
 
 ## 11. Rhythmus
 
