@@ -19,6 +19,11 @@ Computerstimme und großen Untertiteln. Alles dafür liegt in `studio/`.
 
 ## Working preferences
 
+- Nach einem Nutzungslimit oder Abbruch geht es **automatisch** weiter, ohne den Besitzer: Vor längeren Arbeiten
+  einen stündlichen geplanten Auftrag in die laufende Sitzung einrichten (create_trigger, z. B. „Automatisch
+  weitermachen (Rryum)“), der den Stand prüft und Abgebrochenes fortsetzt; nach Abschluss schaltet er sich aus.
+  Der tägliche Lauf feuert zweimal am Tag – der zweite setzt einen abgebrochenen fort (die 20-Stunden-Regel
+  verhindert doppelte Uploads).
 - Beim Start jeder Sitzung lädt `.claude/hooks/session-start.sh` das Arbeitsgehirn automatisch von GitHub
   (zeigt `gehirn/stand.md` und meldet neuere, noch nicht übernommene Sicherungszweige `arbeit/*`). Meldet es eine
   neuere Sicherung: zuerst diesen Stand holen und dort weitermachen.

@@ -15,3 +15,5 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-19: Sicherung (`studio/sicherung.sh`, Zweig arbeit/animation-wip) und Arbeitsgehirn eingerichtet.
 - 2026-12-19 19:04 UTC: Gedankenkarte (gehirn/KARTE.md) und Varianten für jeden Schritt (gehirn/varianten.md) eingerichtet, inkl. Abwechslungs-Prüfung
 - 2026-12-19 22:17 UTC: Sitzungsstart-Hook (.claude/hooks/session-start.sh) eingerichtet: lädt das Gehirn, meldet neuere Sicherungen, richtet npm-Pakete und kostenlose Stimme ein
+- 2026-12-19 22:17 UTC: Arbeitsgehirn + Sitzungsstart-Hook auf main (96e1eba); Filme 008/009 und Doku/Prüfung nach Limit-Reset mit dem Gehirn als Grundlage fortgesetzt
+- 2026-12-19 22:19 UTC: Stündlichen Auftrag „Automatisch weitermachen (Rryum)“ angelegt (trig_01ACcVt8w6tg6Scct3oWex8C, feuert um :18)

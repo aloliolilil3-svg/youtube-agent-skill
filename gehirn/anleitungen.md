@@ -9,6 +9,14 @@ Kurz und direkt ausführbar. Alle Befehle im Hauptordner des Repositorys.
    (vorher prüfen, dass nichts Neueres lokal liegt; `ARBEITSSTAND.md` aus der Sicherung nicht nach main übernehmen).
 3. Genau beim ersten offenen Punkt aus „Als Nächstes“ weitermachen. Nichts doppelt machen.
 
+## Automatisch weitermachen nach einem Nutzungslimit
+- Der stündliche Auftrag „Automatisch weitermachen (Rryum)“ feuert in die Arbeitssitzung, prüft `gehirn/stand.md`
+  und setzt Abgebrochenes fort (Workflows mit `resumeFromRunId`, sonst der erste offene Punkt). Alles erledigt →
+  er schaltet sich selbst aus (`update_trigger`, enabled=false).
+- Neue längere Arbeit: vorher so einen Auftrag anlegen (`create_trigger`, Ziel: die laufende Sitzung, stündlich).
+- Täglicher Lauf: feuert zweimal am Tag; der zweite Lauf setzt einen abgebrochenen fort.
+- Läuft alles in der Cloud: Handy und PC des Besitzers dürfen aus sein.
+
 ## Zwischenstand sichern
 `bash studio/sicherung.sh arbeit/<thema> [notiz.md]` – legt alles auf den Sicherungszweig, ohne am Arbeitsstand
 etwas zu ändern; bricht ab, wenn etwas wie ein Schlüssel aussieht. Fertige, geprüfte Arbeit: normal committen und

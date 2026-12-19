@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 19.12.2026, 19:10 UTC*
+*Zuletzt aktualisiert: 19.12.2026, 22:30 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich.
@@ -17,13 +17,17 @@
 - Google-Anleitung (Seite für den Besitzer) + `DATENSCHUTZ.md` auf main.
 - Feste Tageslauf-Sitzung „Rryum Tageslauf“ (Repo-Zugriff + Push getestet).
 - Optionaler Roblox-Studio-Weg: `studio/szenen/`, `skills/roblox-szenen/`.
-- Sicherungs-Werkzeug `studio/sicherung.sh`, dieses Arbeitsgehirn.
+- Sicherungs-Werkzeug `studio/sicherung.sh`, dieses Arbeitsgehirn und der Sitzungsstart-Hook
+  `.claude/hooks/session-start.sh` (lädt das Gehirn automatisch) – auf main.
+- Einbau-Code (geprüft, Tests grün): `tts.py --zeiten`, `make_video.py --film --captions wort`,
+  `queue.py` (reihenfolge.json, „alt“), `uebergabe.py`, `google_check.py`, Schrift `studio/fonts/`.
 
 ## In Arbeit
-- Animations-Maschine `studio/anim/` (Kern fertig, 35 Tests) – Orte/Figuren werden ergänzt,
-  danach die Filme **008 „Möbel-Haustier“** und **009 „Schwerkraft-Dienstag“**, dann Prüfung.
-- Einbau in den Autopiloten: Satz-Zeiten, Film-Modus mit Ein-Wort-Untertiteln, Reihenfolge,
-  Übergabe ohne Google (`studio/uebergabe.py`), Google-Prüfung, neue DAILY.md/SETUP.md/README.
+- Animations-Maschine `studio/anim/`: Kern, Orte und Figuren fertig. Die Filme **008 „Möbel-Haustier“** und
+  **009 „Schwerkraft-Dienstag“** entstehen jetzt mit den Produkt-Werkzeugen (Entwürfe der Drehbücher liegen in
+  `studio/drehbuecher/`), danach Prüfung.
+- Doku des Autopiloten (DAILY.md mit Gehirn, Varianten und Sichern nach jedem Schritt, CLAUDE.md, SETUP.md,
+  READMEs), danach Prüfung.
 
 ## Als Nächstes
 1. Ende-zu-Ende-Test eines Tageslaufs im Übergabe-Modus, Gesamtprüfung.
