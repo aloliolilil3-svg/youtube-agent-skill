@@ -1,0 +1,786 @@
+# DREHBUCH – so schreibst du einen Klötzchen-Film
+
+Diese Anleitung ist für den Autor eines Drehbuchs (in der Regel Claude). Ein Drehbuch ist eine
+JSON-Datei, aus der die Engine vollautomatisch ein Hochformat-Video macht: Klötzchen-Figuren mit
+ausdrucksstarken Gesichtern in einer gemütlichen Spielzeugstadt, filmische Kamera, warmes Licht.
+Ton und Untertitel kommen später dazu (Stimme + Ein-Wort-Untertitel) – das Video selbst ist stumm.
+
+- **Alle Namen** (Orte mit Spots, Requisiten, Effekte, Aktionen, Ausdrücke, Figur-Optionen,
+  Kamera-Presets, Lichtstimmungen, Übergänge) mit allen Parametern stehen in **`KATALOG.md`** –
+  automatisch aus dem Code erzeugt, also immer aktuell. Diese Anleitung erklärt, *wie* man sie benutzt.
+- Datei: `studio/drehbuecher/NNN-slug.json` – `NNN-slug` = Name der Geschichte in `studio/stories/`.
+- Abschnitt [Für Entwickler](#für-entwickler-erweitern) erklärt, wie man neue Orte, Requisiten,
+  Effekte, Aktionen, Ausdrücke und Figur-Optionen hinzufügt.
+
+---
+
+## 1. Arbeitsablauf
+
+1. Geschichte lesen (`studio/stories/NNN-slug.json`, Feld `text`) und in Sätze teilen – genau wie
+   `studio/queue.py`: nach `.` `!` `?` `:` plus Leerzeichen. Satz 1 = `S01`, Satz 2 = `S02` …
+2. Pro Satz überlegen: **Was sieht man, während dieser Satz gesprochen wird?** Jeder Satz wird
+   wörtlich bebildert (sagt der Erzähler „Die Oma geht mit ihrer Stehlampe Gassi“, sieht man genau das).
+3. Orte wählen (KATALOG → Orte), Figuren besetzen, Einstellungen (Kamera) und Aktionen an die
+   Sätze hängen – mit Satz-Ankern statt Sekunden, dann passt alles zu jeder Stimme.
+4. Prüfen und ansehen:
+   ```bash
+   node studio/anim/render.cjs --drehbuch studio/drehbuecher/NNN-slug.json --pruefen
+   node studio/anim/render.cjs --drehbuch studio/drehbuecher/NNN-slug.json --vorschau /tmp/bogen.jpg
+   node studio/anim/render.cjs --drehbuch studio/drehbuecher/NNN-slug.json --bild S04+0.5 /tmp/s04.jpg
+   ```
+   Ohne `--zeiten` werden die Satzzeiten aus dem Text geschätzt (Hinweis in der Ausgabe) – gut für
+   Entwürfe. Der Kontaktbogen zeigt je Einstellung ein Bild aus der Mitte mit Nummer, Zeit und Satz:
+   **immer ansehen** und verdeckte, leere oder langweilige Bilder verbessern.
+5. Rendern mit den echten Zeiten der Stimme:
+   ```bash
+   node studio/anim/render.cjs --drehbuch studio/drehbuecher/NNN-slug.json \
+        --zeiten work/NNN-slug.zeiten.json --out work/NNN-slug.mp4
+   ```
+   Video: 1080 × 1920, 30 fps, H.264 (yuv420p), ohne Ton. Länge = Sprechdauer + Nachlauf
+   (Standard 0.6 s, `--nachlauf`), auf ganze Bilder aufgerundet – nie kürzer als die Stimme.
+   Ein 60-s-Film braucht hier etwa 7–9 Minuten (4 Browser parallel, ≈ 240–300 ms pro Bild).
+
+Exit-Code 0 = alles gut, 1 = Fehler. Fehlermeldungen nennen Zeile, Szene, Einstellung/Aktion und
+machen Vorschläge („Meintest du „winken“?“).
+
+---
+
+## 2. Aufbau der Datei
+
+```json
+{
+  "format": "rryum-drehbuch/1",
+  "titel": "Mein Haustier ist ein Kühlschrank",
+  "figuren": { "mia": { … }, "opa": { … } },
+  "szenen": [ { … }, { … } ],
+  "ende": { "uebergang": "schwarzblende", "dauer": 0.6 }
+}
+```
+
+| Feld | Pflicht | Bedeutung |
+|---|---|---|
+| `format` | empfohlen | immer `"rryum-drehbuch/1"` |
+| `titel` | empfohlen | Titel (auch Startwert des Zufalls, falls `zufall` fehlt) |
+| `figuren` | ja | Besetzung: ID → Aussehen (Abschnitt 4) |
+| `szenen` | ja | Liste der Szenen in zeitlicher Reihenfolge (Abschnitt 5) |
+| `ende` | nein | Abblende am Filmende: `{"uebergang": "schwarzblende", "dauer": 0.6}` |
+| `geschichte` | nein | Name der Geschichte (`"008-moebel-haustier"`), falls der Dateiname abweicht – für geschätzte Zeiten |
+| `sprechtext` | nein | Sprechtext, falls es keine Geschichte gibt (nur für geschätzte Zeiten) |
+| `zufall` | nein | ganze Zahl; gleicher Wert → gleiches Video (Blinzeln, Partikel …) |
+| `notizen` | nein | freier Platz für Notizen (wird ignoriert); fast jedes Objekt erlaubt außerdem `"notiz": "…"` |
+
+IDs (Figuren, Requisiten): Kleinbuchstaben, Ziffern, `_`, beginnend mit einem Buchstaben, höchstens
+24 Zeichen (`"mia"`, `"opa_otto"`, `"kuchen2"`). Umlaute in Namen als `ae`, `oe`, `ue`, `ss`.
+Texte, die man im Bild sieht (Schilder, Bildschirme), sind Deutsch und dürfen Umlaute haben.
+
+---
+
+## 3. Zeit: Satz-Anker
+
+Jeder Zeitpunkt (`von`, `bis`, Lichtwechsel …) ist entweder eine Zahl (Sekunden ab Filmanfang)
+oder ein **Anker** auf die Sätze der Stimme. Anker sind besser: die Stimme kann schneller oder
+langsamer sprechen, das Drehbuch passt trotzdem.
+
+| Anker | Bedeutung |
+|---|---|
+| `"S03"` | Beginn von Satz 3 (`"S3"` geht auch) |
+| `"S03+0.5"` / `"S03-0.3"` | 0.5 s nach / 0.3 s vor dem Beginn von Satz 3 |
+| `"S03.ende"` | Ende von Satz 3 (`"S03.ende+0.2"`) |
+| `"S03.mitte"` | Mitte von Satz 3 |
+| `"S03~Kuchen"` | geschätzter Zeitpunkt des Worts „Kuchen“ in Satz 3 (anteilig nach Buchstaben; Umlaute dürfen als ae/oe/ue/ss geschrieben werden) |
+| `"start"`, `"start+1"` | Filmanfang (0 s) |
+| `"ende"`, `"ende-1"` | Ende der Sprache (nicht des Videos – danach kommt noch der Nachlauf) |
+| `3.5` oder `"3.5"` | Sekunden ab Filmanfang |
+
+Regeln:
+- **Schnitte auf Satzanfänge legen** (`"von": "S04"`) – das Vorbild schneidet zu 60 % am Satzende,
+  der Rest an Kommas oder auf einem Schlüsselwort (`"S03~Fenster"`).
+- Ein Anker auf einen Satz, den es nicht gibt, ist ein Fehler („Satz 9 gibt es nicht – der Text hat 7 Sätze“).
+
+---
+
+## 4. Besetzung (`figuren`)
+
+```json
+"figuren": {
+  "mia": { "name": "Mia", "alter": "kind", "haut": "mittel", "haare": "zoepfe", "haarfarbe": "dunkelbraun",
+           "oberteil": "gelb", "motiv": "stern", "motivfarbe": "rot", "hose": "blau", "schuhe": "rot" },
+  "opa": { "alter": "erwachsen", "haare": "haarkranz", "haarfarbe": "hellgrau", "oberteil": "#5b8c5a",
+           "aermel": "lang", "hose": "braun", "extras": ["brille", "schnurrbart"] }
+}
+```
+
+| Feld | Werte (vollständig in KATALOG.md → Figuren) |
+|---|---|
+| `alter` | `erwachsen` (1.95 m), `teen` (≈ 1.7 m), `kind` (≈ 1.38 m, großer Kopf) |
+| `groesse` | Faktor 0.5–1.6 (1 = normal) – Riesen, Zwerge |
+| `haut` | `hell`, `mittel`, `gebraeunt`, `dunkel`, `sehr_dunkel`, `gelb` oder `#rrggbb` |
+| `haare` | Frisur: `kurz`, `seitenscheitel`, `lang`, `bob`, `zopf`, `zoepfe`, `dutt`, `locken`, `stachel`, `irokese`, `haarkranz`, `glatze` |
+| `haarfarbe`, `oberteil`, `hose`, `schuhe`, `augenfarbe` | Farbe (Name oder `#rrggbb`) |
+| `aermel` | `kurz` oder `lang` |
+| `motiv`, `motivfarbe`, `motiv_text` | Aufdruck vorne (`stern`, `herz`, `blitz`, `streifen`, `punkte`, `kreis`, `smiley`, `buchstabe` + `motiv_text` „M“) |
+| `extras`, `extra_farbe` | Accessoires als Liste: `brille`, `sonnenbrille`, `muetze`, `kappe`, `hut`, `krone`, `schleife`, `kopfhoerer`, `schnurrbart`, `sommersprossen`, `rucksack`, `umhang`, `krawatte` |
+| `name` | Anzeigename (nur zur Lesbarkeit) |
+
+Tipps: Hauptfigur mit einer kräftigen Signalfarbe (gelb, pink, rot) und einem Motiv – man erkennt sie
+in jeder Totale. Nebenfiguren gedeckter. Jede Figur braucht ein klares Merkmal (Brille, Zöpfe, Krone).
+
+---
+
+## 5. Szenen
+
+Eine Szene = ein Ort mit Licht, Figuren, Requisiten, Aktionen, Effekten und Einstellungen (Kamera).
+Szenen folgen zeitlich aufeinander; die erste beginnt bei 0, jede weitere braucht `von`.
+
+```json
+{
+  "id": "kueche",
+  "von": "S04",
+  "ort": { "name": "wohnzimmer", "sofafarbe": "#3f6fb5" },
+  "licht": "innen_gemuetlich",
+  "figuren": { "opa": { "spot": "vor_sofa", "richtung": 20, "ausdruck": "stolz" } },
+  "requisiten": [ … ], "texte": [ … ], "aktionen": [ … ], "effekte": [ … ],
+  "einstellungen": [ … ]
+}
+```
+
+| Feld | Bedeutung |
+|---|---|
+| `id` | Name der Szene (nur zur Orientierung in Meldungen) |
+| `von` | Startzeitpunkt (Pflicht ab der 2. Szene; die erste beginnt immer bei 0) |
+| `ort` | Ortsname (`"strasse_vorstadt"`) oder `{"name": …, <Parameter des Orts>}` (Farben usw., KATALOG) |
+| `licht` | Lichtstimmung (`"nacht"`) oder `{"stimmung": "tag", "wechsel": [{"zu": "sonnenuntergang", "von": "S05", "dauer": 3}]}`; ohne Angabe das Standardlicht des Orts |
+| `figuren` | wer in dieser Szene ist und wo (Platzierung, s. u.) – nur diese Figuren dürfen hier handeln |
+| `requisiten`, `texte`, `aktionen`, `effekte` | Listen (Abschnitte 6–9) |
+| `einstellungen` | Kamera-Einstellungen (mindestens eine, Abschnitt 10) |
+
+**Lichtstimmungen:** `goldene_stunde` (Standard draußen, warm), `tag`, `morgen`, `sonnenuntergang`,
+`daemmerung`, `nacht`, `innen_gemuetlich` (Standard drinnen), `innen_kalt`, `innen_nacht`, `sturm`.
+Wechsel werden weich überblendet (z. B. Sonnenuntergang während der Gefahr).
+
+### Platzierung einer Figur (`szene.figuren.<id>`)
+
+| Feld | Bedeutung |
+|---|---|
+| `spot` | Name eines Spots des Orts (KATALOG → Orte → Spots), z. B. `"sofa_mitte"`, `"gehweg_mitte"`. Sitz- und Liege-Spots setzen die Haltung automatisch. |
+| `pos` | statt `spot`: `[x, y, z]` in Metern |
+| `richtung` | Blickrichtung des Körpers am Anfang: Grad (0 = zur Standard-Kamera/+Z, 90 = nach Bild rechts/+X, 180 = weg, −90 = nach links), `"kamera"` oder ein Ziel (`"opa"`, `"tuer"`). Ohne: Richtung des Spots. |
+| `haltung` | `stehen`, `sitzen` oder `liegen` (Standard: aus dem Spot bzw. `stehen`) |
+| `ausdruck` | Gesichtsausdruck am Anfang (Abschnitt 8) |
+| `blick` | Wohin der Kopf die ganze Szene schaut: Ziel oder `"kamera"` (Standard: geradeaus) |
+| `sichtbar` | `false` = unsichtbar bis `erscheinen` |
+
+Koordinaten: Meter, y nach oben, Boden y = 0. **+Z ist die Vorderseite des Orts** (dort steht die
+Standard-Kamera), +X ist im Standardbild rechts. Spots benutzen statt Zahlen!
+
+---
+
+## 6. Requisiten (`requisiten`)
+
+```json
+"requisiten": [
+  { "id": "kuchen", "typ": "kuchen", "an": "opa.haende", "farbe": "rosa", "kerzen": 3 },
+  { "id": "paket", "typ": "geschenk", "spot": "tisch" },
+  { "id": "handy1", "typ": "handy", "an": "mia.hand_rechts", "text": "1 neue Nachricht", "von": "S05" }
+]
+```
+
+| Feld | Bedeutung |
+|---|---|
+| `id`, `typ` | Pflicht: eigene ID und Requisit-Typ (KATALOG → Requisiten: `kuchen`, `geschenk`, `handy`, `schild` …) |
+| `spot` / `pos` / `an` | wo: Spot (z. B. Ablage `"tisch"`), Punkt `[x, y, z]` oder in der Hand: `"mia.hand_rechts"`, `"mia.hand_links"`, `"mia.haende"` (beide), `"mia.kopf"` (auf dem Kopf) |
+| `richtung` | Drehung in Grad (0 = Vorderseite zur Kamera) |
+| `groesse` | Faktor (1 = normal; 3 = Riesen-Kuchen) |
+| `von`, `bis` | nur in dieser Zeit sichtbar |
+| weitere | Parameter des Typs (Farbe, Text …) flach im selben Objekt |
+
+Requisiten bewegen sich nur mit Figuren: `aufheben`, `halten`, `ablegen`, `geben`, `werfen`
+(Abschnitt 7). Ein Wurf fliegt im Bogen; ist das Ziel eine Figur, fängt sie.
+
+## 6a. Texte in der Welt (`texte`)
+
+Schilder, Plakate, Bildschirme haben feste **Textflächen** (KATALOG → Orte → Textflächen).
+
+```json
+"texte": [
+  { "flaeche": "schild_haus2", "text": "OPAS BACKSTUBE" },
+  { "flaeche": "fernseher", "text": "EILMELDUNG: Schwerkraft fällt aus!", "von": "S06", "bis": "S08", "hintergrund": "rot" }
+]
+```
+
+Felder: `flaeche`, `text` (≤ 120 Zeichen, passt sich automatisch an), `von`, `bis`, `farbe`,
+`hintergrund`, `schrift` (`fredoka`, `lilita` = fett/plakativ, `hand` = handgeschrieben).
+Eigene Schilder überall: Requisit `schild` (`"text": "ZU VERKAUFEN"`) oder `handy` (`"text"`).
+Steht die Pointe als Text im Bild, sollte die Kamera ihn groß zeigen (`detail` auf das Schild).
+
+---
+
+## 7. Aktionen (`aktionen`)
+
+```json
+"aktionen": [
+  { "wer": "mia", "was": "gehen_zu", "ziel": "opa", "von": "S02" },
+  { "wer": "mia", "was": "winken", "von": "S02+0.5" },
+  { "wer": "opa", "ausdruck": "schock", "von": "S03" },
+  { "wer": "opa", "was": "werfen", "requisit": "kuchen", "ziel": "fenster", "von": "S03+0.6", "bogen": 1.2 }
+]
+```
+
+| Feld | Bedeutung |
+|---|---|
+| `wer` | Figur dieser Szene |
+| `was` | Aktion (Liste unten). Fehlt `was`, ist es ein reiner Ausdruckswechsel. |
+| `von` | Start (Standard: Szenenbeginn) |
+| `bis` **oder** `dauer` | Ende bzw. Länge in Sekunden (Standard: Standarddauer der Aktion; bei `gehen_zu` aus Weg und Tempo) |
+| `ausdruck` | wechselt den Gesichtsausdruck ab `von` **dauerhaft** (auch zusammen mit `was`) |
+| weitere | Parameter der Aktion flach im selben Objekt (KATALOG → Aktionen) |
+
+**Zwei Arten:**
+- **Gesten** überlagern die Haltung und dürfen sich überlappen (gehen + winken, sitzen + lachen).
+  Manche bringen einen eigenen Ausdruck mit, solange sie laufen (`jubeln` → lachen).
+- **Zustände** ändern Ort, Richtung, Haltung oder was in der Hand ist. Bei derselben Figur dürfen sich
+  Zustände **nicht** überschneiden (Fehler mit genauer Zeitangabe) – also erst `aufstehen`, dann `gehen_zu`.
+
+### Gesten
+
+| Geste | Wofür | wichtige Parameter |
+|---|---|---|
+| `winken` | Hallo, Tschüss | `hand` (rechts/links/beide), `tempo` |
+| `zeigen` | auf etwas zeigen (schaut automatisch hin) | `ziel`, `hand` (auto) |
+| `nicken` / `kopfschuetteln` | ja / nein | `tempo` |
+| `jubeln` | Arme hoch, Freudensprünge (Gesicht: lachen) | `huepfen`, `tempo` |
+| `klatschen` | Beifall | `tempo` |
+| `tanzen` | Party | `stil`: `disco`, `huepfen`, `wackeln` |
+| `reden` | Sprechen: Mund bewegt sich, kleine Handbewegungen | `gesten` (false = nur Mund) |
+| `lachen` | Hände am Bauch, wackelt | `tempo` |
+| `weinen` | Hände vors Gesicht, Tränen | `haende_vors_gesicht` |
+| `erschrecken` | zuckt zurück, Arme hoch („!“) | – |
+| `schulterzucken` | keine Ahnung („?“) | – |
+| `facepalm` | Hand vors Gesicht, genervt | `hand` |
+| `denken` | Hand am Kinn, schaut nach oben | `hand` |
+| `arme_verschraenken` | beleidigt, cool | – |
+| `haende_hoch` | Hilfe!, ergeben | – |
+| `umarmen` | Umarmung (Partner ≈ 0.6 m davor, `gehen_zu` mit `"abstand": 0.6`) | `ziel` |
+| `abklatschen` | High five | `ziel`, `hand` |
+| `anschauen` | Kopf zu einem Ziel drehen (auch `"kamera"`) | `ziel`, `mit_koerper` |
+| `schlafen` | Kopf sinkt, „Zzz“ (zum Liegen vorher `hinlegen`) | – |
+| `warten` | steht und schaut sich um | – |
+| `nehmen` | Hand ausstrecken (kommt bei `geben` automatisch) | `hand` |
+
+### Zustände (Bewegung, Haltung, Requisiten)
+
+| Zustand | Wofür | wichtige Parameter |
+|---|---|---|
+| `gehen_zu` / `rennen_zu` | zu einem Ziel gehen/rennen; dreht sich vorher hin, am Ende zum Ziel | `ziel`, `tempo` (m/s: gehen 1.4, rennen 3.6), `weg` (Zwischenpunkte), `abstand`, `ende_richtung` |
+| `drehen` | auf der Stelle drehen | `richtung` (Grad/`"kamera"`) **oder** `zu` (Ziel) **oder** `um` (Grad) |
+| `springen` | Sprung (auf der Stelle oder zu einem Ziel) | `hoehe` (m), `ziel` |
+| `hinsetzen` / `aufstehen` | auf einen Sitz-Spot (Sofa, Stuhl, Stufe) oder den Boden | `spot` |
+| `hinlegen` | auf einen Liege-Spot oder den Boden | `spot` |
+| `umfallen` | kippt um wie ein Brett, bleibt liegen | `nach` (hinten/vorne) |
+| `erscheinen` / `verschwinden` | Plopp mit Rauchwölkchen (vorher `"sichtbar": false`) | `puff` |
+| `platzieren` | sofort woanders (Anschluss zwischen Einstellungen) | `spot`, `richtung`, `haltung` |
+| `aufheben` / `halten` | Requisit in die Hand (aufheben: ≤ 1 m entfernt; halten: sofort) | `requisit`, `hand` |
+| `ablegen` | Requisit hinlegen | `requisit`, `auf` (Spot/Punkt) |
+| `geben` | Requisit an eine Figur (≈ 1 m davor) | `requisit`, `an` |
+| `werfen` | im Bogen werfen; Figur als Ziel fängt | `requisit`, `ziel`, `bogen` (m) |
+
+Faustregeln für Bewegungen:
+- Gehen ≈ 1.4 m/s, Rennen ≈ 3.6 m/s. Steht `dauer`/`bis` dabei, passt sich das Tempo an (Warnung, wenn
+  das unnatürlich schnell wäre). Die Spots eines Orts liegen meist 3–10 m auseinander.
+- `gehen_zu` zu einer Figur bleibt ≈ 1.25 m davor stehen (Kinder 1.0 m) und dreht sich zu ihr –
+  ideal für Gespräche. Für Umarmungen `"abstand": 0.6`.
+- Zum Hinsetzen erst `gehen_zu` zum Sitz-Spot, dann `hinsetzen` mit demselben Spot.
+- Wer sitzt oder liegt, muss vor `gehen_zu`, `springen` usw. erst `aufstehen` (sonst Fehler).
+
+---
+
+## 8. Ausdrücke
+
+Gesichter sind das Wichtigste – jede Reaktion gehört ins Gesicht. Wechsel werden in 0.22 s weich
+überblendet. Setzen per Platzierung (`"ausdruck"`) oder als Aktion (`{"wer": "mia", "ausdruck": "wow", "von": "S03"}`).
+
+| Ausdruck | | Ausdruck | |
+|---|---|---|---|
+| `neutral` | ruhig, leichtes Lächeln | `freude` | fröhlich |
+| `lachen` | Augen ^^, Mund weit offen | `wow` | staunen, Mund „O“ |
+| `traurig` | Mundwinkel runter | `weinen` | Tränenbäche |
+| `wuetend` | Brauen tief, roter Kopf | `angst` | Kulleraugen, Schweißtropfen |
+| `schock` | riesige Augen, „!“ | `verwirrt` | eine Braue hoch, „?“ |
+| `schlafen` | Augen zu, „Zzz“ | `muede` | Augen halb zu |
+| `zwinkern` | verschmitzt | `frech` | zwinkern + Zunge |
+| `nachdenklich` | Blick nach oben | `idee` | Glühbirne über dem Kopf |
+| `verliebt` | Herzaugen, Herzchen | `stern_augen` | Sternchenaugen, begeistert |
+| `ekel` | grünlich, Zunge raus | `genervt` | Augen halb zu, schiefer Mund |
+| `grinsen` | schief, selbstzufrieden | `stolz` | Augen ^^, breites Lächeln |
+| `schuechtern` | rote Wangen, Blick weg | `schwindelig` | Spiralaugen, Sterne |
+| `ko` | X-Augen, Sterne | | |
+
+Blinzeln passiert automatisch. Wer spricht, bekommt `reden` (Mund bewegt sich).
+
+---
+
+## 9. Effekte (`effekte`)
+
+```json
+"effekte": [
+  { "typ": "funkeln", "an": "kuchen", "von": "S01", "bis": "S03" },
+  { "typ": "konfetti", "an": "mia", "von": "S07" },
+  { "typ": "puff", "an": "opa.kopf", "von": "S03+0.25", "staerke": 0.6 }
+]
+```
+
+Felder: `typ`, `von`, `bis` **oder** `dauer`, `an` (Figur, `figur.teil`, Requisit, Spot) **oder**
+`pos` [x, y, z], dazu die Parameter des Effekts (Farbe, Anzahl, Stärke – KATALOG → Effekte).
+
+| Effekt | Wofür |
+|---|---|
+| `funkeln` | Glitzer: Magie, etwas ist besonders |
+| `leuchten` | Ziel strahlt (Licht + Lichthof): Wunder, Erkenntnis |
+| `konfetti` | Party, Gewinn, Geburtstag |
+| `herzen` | verliebt, Danke |
+| `sterne` | Treffer, Erfolg, Aha |
+| `puff` | Rauchwölkchen: Plopp, Aufprall, Niesen |
+| `tempo_linien` | Comic-Geschwindigkeit hinter einer rennenden Figur |
+| `regen`, `schnee` | Wetter um die Kamera (mit Licht `sturm` bzw. `nacht`) |
+
+---
+
+## 10. Einstellungen und Kamera (`einstellungen`)
+
+Eine Einstellung = ein Kamerablick von `von` bis zur nächsten Einstellung. Die erste Einstellung
+einer Szene beginnt mit der Szene (kein `von`), jede weitere braucht `von`.
+
+```json
+"einstellungen": [
+  { "kamera": "totale" },
+  { "von": "S02", "kamera": { "preset": "gross", "ziel": "mia" } },
+  { "von": "S03", "kamera": { "preset": "nah", "ziel": "opa", "bewegung": "ranfahren" }, "uebergang": "weissblitz" },
+  { "von": "S03~Fenster", "kamera": { "ansicht": "fenster" } }
+]
+```
+
+`kamera` ist ein Preset-Name (`"nah"`), ein Ansichtsname des Orts (`"fenster"`) oder ein Objekt:
+
+| Feld | Bedeutung |
+|---|---|
+| `preset` | Bildgröße (Tabelle unten) – **oder** |
+| `ansicht` | feste, schön gebaute Kamera des Orts (KATALOG → Orte → Ansichten) – **oder** |
+| `pos` + `blick` | freie Kamera: Position [x, y, z] und Blickziel (Ziel oder Punkt); dazu `pos_ende`/`blick_ende` für eine Fahrt, `fov` |
+| `ziel` | wen/was das Preset zeigt: Figur, `figur.teil`, Requisit, Spot, Punkt – oder eine Liste von Figuren (`["mia", "opa"]` = beide im Bild). Ohne: erste Figur der Szene; `totale` ohne Ziel = Totale des Orts. |
+| `ziel2` | bei `ueber_schulter`: wen man über die Schulter von `ziel` sieht |
+| `bewegung`, `staerke` | Kamerabewegung (Tabelle unten), Stärke 1 = normal; ohne Angabe ein kaum merkliches Heranfahren (≈ 6 %) |
+| `winkel` | seitlich um das Motiv drehen (Grad, + = zur linken Seite der Figur). Ohne: automatisch. |
+| `hoehe` | Kamera höher/tiefer (Meter) |
+| `abstand` | Faktor (0.8 = näher, 1.3 = weiter) |
+| `bild_y` | wo das Motiv senkrecht sitzt (0 = oben, 1 = unten); Gesichter 0.25–0.42 |
+| `fov` | Bildwinkel in Grad (kleiner = Tele, flacher Hintergrund) |
+| `folgen` | `false` = Kamera folgt dem Motiv nicht (Figur läuft aus dem Bild) |
+| `freie_sicht` | `false` = keine automatische Ausweichbewegung (Standard: an) |
+| `wackeln` | Handkamera 0–1 (Standard 0) |
+| `unschaerfe` | `true` oder 0–1: Hintergrund unscharf (Tiefenschärfe; kostet Renderzeit) |
+| `easing` | Verlauf der Bewegung: `reinraus` (Standard), `linear`, `rein`, `raus`, `sanft` |
+
+### Presets (Bildgrößen für Hochformat)
+
+| Preset | Was man sieht | Wann |
+|---|---|---|
+| `totale` | ganzer Ort, Figuren klein (ohne `ziel`: die gebaute Totale des Orts) | Szenenanfang, Hook „In dieser Stadt …“, Ortswechsel |
+| `halbtotale` | ganze Figur mit viel Umgebung | Ankommen, Gehen, wer ist wo |
+| `amerikanisch` | ganze Figur formatfüllend | Gesten mit dem ganzen Körper, zwei Figuren nebeneinander |
+| `nah` | Kopf bis Knie | Sprechen mit Händen, Reaktionen (häufigste Einstellung) |
+| `gross` | Kopf füllt ¾ der Bildbreite | starke Gefühle, Pointe, Schreck |
+| `detail` | Augen oder ein Gegenstand ganz nah | Hinweis, Überraschung, Requisit zeigen |
+| `vogel` | steil von oben | Überblick, Figur wirkt klein/verloren |
+| `frosch` | vom Boden nach oben | Figur wirkt riesig, heldenhaft, bedrohlich |
+| `ueber_schulter` | über die Schulter von A auf B | Gespräch, Konfrontation |
+
+**Die Richtung plant die Engine selbst** (einmal pro Einstellung): Die Kamera steht vor dem Gesicht
+der Figur (bei laufenden Figuren vor ihnen – sie laufen auf die Kamera zu), leicht seitlich zur
+Vorderseite des Orts hin, und sucht automatisch eine **freie Sicht**: Steht etwas zwischen Kamera und
+Motiv (eine andere Figur, ein Baum, das Sofa, eine Lampe) oder füllt etwas den Vordergrund, dreht sie
+weiter um das Motiv. In Räumen bleibt sie zwischen den Wänden. Dauerhaft gilt die Richtung für die
+ganze Einstellung; die Kamera folgt dem Motiv nur in der Position. Wer es genau will: `winkel`
+setzen (dann gilt dieser Winkel, solange die Sicht frei ist) oder `"freie_sicht": false`, oder eine
+`ansicht`/freie Kamera nehmen.
+
+**Gespräche:** Zwei Figuren, die sich genau anschauen, sieht man von der Seite nur im Profil. Besser
+(wie auf der Bühne): Körper halb zur Kamera drehen (`"richtung": 30` bzw. `-30`) und mit
+`"blick": "opa"` den Kopf zum Partner. Dann klappen `nah` auf jede Figur, `ueber_schulter` und die
+Zweier-Einstellung `{"preset": "amerikanisch", "ziel": ["mia", "opa"]}`.
+
+### Bewegungen
+
+| Bewegung | Wirkung |
+|---|---|
+| `leicht_ran` | kaum merklich heran (≈ 6 %) – Standard |
+| `statisch` | völlig still |
+| `ranfahren` / `rausfahren` | deutlich heran (Spannung, Gefühl) / weg (Enthüllung, Ende) |
+| `schnell_ran` | ruckartiger Zoom in 0.3 s (Comedy, Schreck) |
+| `kreisen_links` / `kreisen_rechts` | um das Motiv herum (≈ 32°) |
+| `fahrt_links` / `fahrt_rechts` | seitliche Fahrt |
+| `schwenk_links` / `schwenk_rechts` | Kamera dreht sich |
+| `kran_hoch` / `kran_runter` | steigt / sinkt |
+| `zoom_rein` / `zoom_raus` | optischer Zoom |
+| `kippen` | schräg kippen (Chaos) |
+| `wackeln` | kräftige Handkamera (Erdbeben, Gefahr) |
+
+### Übergänge (`uebergang` einer Einstellung) und Ende
+
+Der Übergang gehört zum Schnitt **in** diese Einstellung: `"uebergang": "weissblitz"` oder
+`{"art": "schwarzblende", "dauer": 0.8}`.
+
+| Übergang | Wann |
+|---|---|
+| `schnitt` | Standard – fast immer |
+| `weissblitz` | Wunder-Moment, Magie, „Was wäre wenn …“ (höchstens 4 pro Video) |
+| `weissblende` | Traum, Erinnerung, Magie (weich über Weiß) |
+| `schwarzblende` | „später“, großer Ortswechsel |
+| `ueberblendung` | weiche Überblendung (Zeit vergeht) |
+
+Am Filmende: `"ende": {"uebergang": "schwarzblende", "dauer": 0.6}` (blendet in den letzten 0.6 s ab).
+
+---
+
+## 11. Faustregeln (gemessen am Vorbild-Format)
+
+1. **Hook in der ersten Sekunde:** Das erste Bild zeigt sofort das Verrückte (der fliegende Kuchen,
+   der Kühlschrank mit Leine) – kein Vorspann, keine leere Totale ohne Pointe. Erster Schnitt nach
+   1–2 s (Warnung ab 2.6 s).
+2. **Neuer Blickwinkel alle 1.5–3 s**, im Mittel ≈ 1.6 s; nie länger als 4 s (Warnung). Bei Gefahr
+   und Action kürzer (0.7–1 s), nach dem Höhepunkt einmal 2.5–3.5 s halten.
+3. **Schnitt auf Satzenden** (oder Kommas/Schlüsselwörter): `"von": "S05"`, `"von": "S05~Kuchen"`.
+4. **Jeden Satz wörtlich zeigen.** Was gesagt wird, ist im Bild – am besten mit einer Aktion genau
+   auf dem Wort (`"von": "S04~springt"`).
+5. **Gesichter im mittleren Band** (bild_y 0.25–0.42), nicht genau hinter dem Ein-Wort-Untertitel
+   etwas unterhalb der Mitte (≈ 0.58). Die Presets machen das schon richtig – `bild_y` nur ändern,
+   wenn nötig. Kleine wichtige Details (Text, Requisit) nicht in die Bildmitte unten legen.
+6. **Mischung der Bildgrößen:** ≈ ¼ weit (totale/halbtotale), ⅓ nah, ⅙ amerikanisch, ⅛ gross,
+   ⅒ detail, selten ueber_schulter/vogel/frosch. Nie zweimal hintereinander dieselbe Größe auf
+   dieselbe Figur.
+7. **Weißblitz für Wunder-Momente** (höchstens 4), sonst harte Schnitte.
+8. **Licht erzählt mit:** Hook goldene_stunde, Alltag tag/innen_gemuetlich, Gefahr daemmerung oder
+   sturm, Gefühl nacht.
+9. **Starkes letztes Bild:** Pointe groß (gross/detail), 2–3 s halten, `ende` mit `schwarzblende`.
+   Schön, wenn es den Anfang aufgreift.
+10. **Ansehen statt raten:** `--vorschau` nach jeder Änderung; verdeckte oder leere Bilder sofort fixen
+    (anderes Preset, `winkel`, `ansicht`, Figuren umstellen).
+
+---
+
+## 12. Vollständiges Beispiel
+
+`studio/drehbuecher/000-demo.json` (Zeiten: `studio/anim/tests/daten/000-demo.zeiten.json`,
+Sprechtext: „Opas Kuchen kann fliegen. Mia traut ihren Augen nicht. Dann niest Opa, und der Kuchen
+saust zum Fenster hinaus! Draußen landet er genau vor Mias Füßen. Und Opa? Der backt schon den nächsten.“).
+
+```json
+{
+  "format": "rryum-drehbuch/1",
+  "titel": "Demo: Opas fliegender Kuchen",
+  "sprechtext": "Opas Kuchen kann fliegen. Mia traut ihren Augen nicht. Dann niest Opa, und der Kuchen saust zum Fenster hinaus! Draußen landet er genau vor Mias Füßen. Und Opa? Der backt schon den nächsten.",
+  "zufall": 2026,
+  "figuren": {
+    "mia": { "name": "Mia", "alter": "kind", "haut": "mittel", "haare": "zoepfe", "haarfarbe": "dunkelbraun", "oberteil": "gelb", "motiv": "stern", "motivfarbe": "rot", "hose": "blau", "schuhe": "rot" },
+    "opa": { "name": "Opa Otto", "haare": "haarkranz", "haarfarbe": "hellgrau", "oberteil": "#5b8c5a", "aermel": "lang", "hose": "braun", "extras": ["brille", "schnurrbart"] }
+  },
+  "szenen": [
+    {
+      "id": "kueche",
+      "ort": { "name": "wohnzimmer", "sofafarbe": "#3f6fb5" },
+      "licht": "innen_gemuetlich",
+      "figuren": {
+        "opa": { "spot": "vor_sofa", "richtung": 20, "ausdruck": "stolz" },
+        "mia": { "pos": [1.6, 0, 0.1], "richtung": "opa", "ausdruck": "neutral", "blick": "kuchen" }
+      },
+      "requisiten": [
+        { "id": "kuchen", "typ": "kuchen", "an": "opa.haende", "farbe": "rosa", "kerzen": 3 }
+      ],
+      "aktionen": [
+        { "wer": "mia", "ausdruck": "stern_augen", "von": "S02" },
+        { "wer": "mia", "was": "jubeln", "von": "S02+0.3", "dauer": 1.2 },
+        { "wer": "opa", "was": "erschrecken", "von": "S03+0.2", "ausdruck": "schock", "notiz": "das Niesen" },
+        { "wer": "opa", "was": "werfen", "requisit": "kuchen", "ziel": [-1.6, 1.7, -3.7], "von": "S03+0.6", "bogen": 0.5, "notiz": "durchs offene Fenster hinaus" },
+        { "wer": "mia", "ausdruck": "schock", "von": "S03+0.9" },
+        { "wer": "mia", "was": "drehen", "zu": "fenster", "von": "S03+1.0" }
+      ],
+      "effekte": [
+        { "typ": "leuchten", "an": "kuchen", "von": "S01", "bis": "S03+0.6", "farbe": "#ffd27a" },
+        { "typ": "funkeln", "an": "kuchen", "von": "S01", "bis": "S03+0.6" },
+        { "typ": "puff", "an": "opa.kopf", "von": "S03+0.25", "staerke": 0.6, "notiz": "Nieswolke" }
+      ],
+      "einstellungen": [
+        { "kamera": { "preset": "detail", "ziel": "kuchen", "bewegung": "ranfahren" }, "notiz": "Hook: der glitzernde Kuchen sofort im ersten Bild" },
+        { "von": "S02", "kamera": { "preset": "gross", "ziel": "mia" } },
+        { "von": "S03", "kamera": { "preset": "amerikanisch", "ziel": "opa" } },
+        { "von": "S03+1.15", "kamera": { "ansicht": "fenster", "bewegung": "schnell_ran" } }
+      ]
+    },
+    {
+      "id": "strasse",
+      "von": "S04",
+      "ort": "strasse_vorstadt",
+      "licht": "goldene_stunde",
+      "figuren": {
+        "mia": { "spot": "garten2", "richtung": 0, "ausdruck": "wow" },
+        "opa": { "spot": "haus2_tuer", "richtung": 0, "ausdruck": "lachen" }
+      },
+      "requisiten": [
+        { "id": "kuchen2", "typ": "kuchen", "spot": "gehweg_boden", "farbe": "rosa", "kerzen": 3 },
+        { "id": "kuchen3", "typ": "kuchen", "an": "opa.haende", "farbe": "#7ec8f2", "kerzen": 5, "von": "S06" }
+      ],
+      "texte": [
+        { "flaeche": "schild_haus2", "text": "OPAS BACKSTUBE" }
+      ],
+      "aktionen": [
+        { "wer": "mia", "was": "rennen_zu", "ziel": "kuchen2", "von": "S04+0.4" },
+        { "wer": "mia", "was": "jubeln", "von": "S04+1.9", "dauer": 1.2, "ausdruck": "lachen" },
+        { "wer": "opa", "was": "winken", "von": "S05", "dauer": 1.0 },
+        { "wer": "opa", "ausdruck": "zwinkern", "von": "S06" }
+      ],
+      "effekte": [
+        { "typ": "puff", "an": "kuchen2", "von": "S04", "notiz": "Landung" },
+        { "typ": "konfetti", "an": "kuchen2", "von": "S04+0.25" },
+        { "typ": "funkeln", "an": "kuchen3", "von": "S06", "dauer": 1.8 }
+      ],
+      "einstellungen": [
+        { "kamera": { "preset": "detail", "ziel": "kuchen2", "bewegung": "schnell_ran" }, "uebergang": "weissblitz" },
+        { "von": "S04+1.1", "kamera": { "preset": "halbtotale", "ziel": "mia" } },
+        { "von": "S05", "kamera": { "ansicht": "haus2", "bewegung": "ranfahren" } },
+        { "von": "S06", "kamera": { "preset": "nah", "ziel": "opa", "bewegung": "ranfahren" } }
+      ]
+    }
+  ],
+  "ende": { "uebergang": "schwarzblende", "dauer": 0.6 }
+}
+```
+
+Was man daran sieht:
+- **Hook:** Das erste Bild (0.0 s) ist schon der leuchtende, glitzernde Kuchen (`detail` + `ranfahren`).
+- **Ein Satz, ein Bild:** S02 Mias Staunen (`gross`, Sternchenaugen), S03 das Niesen (`amerikanisch`
+  auf Opa) und der Wurf (`ansicht fenster` genau beim Wort, `S03+1.15`), S04 die Landung
+  (`weissblitz` in die neue Szene, `detail` + `schnell_ran`, Puff + Konfetti), S05 „Und Opa?“
+  (`ansicht haus2` mit Schild „OPAS BACKSTUBE“), S06 Pointe (`nah` mit dem nächsten Kuchen).
+- **8 Einstellungen in 12.5 s** (≈ 1.6 s pro Einstellung), Schnitte auf Satzanfängen.
+- Requisiten in der Hand (`"an": "opa.haende"`), Wurf im Bogen, Effekte an Requisiten und Körperteilen,
+  Text im Bild, zwei Orte mit eigenem Licht, Abblende am Ende.
+
+---
+
+## 13. Fehlermeldungen lesen
+
+```
+Fehler: studio/drehbuecher/008-moebel-haustier.json, Zeile 41 · Szene 2 › Einstellung 3 (Nr. 7) › kamera.preset:
+  Unbekannte(r) Kamera-Preset „grooss“. Erlaubt: amerikanisch, detail, … Meintest du „gross“?
+Warnung: …, Zeile 88 · Szene 3 › Aktion 2 (mia: gehen_zu): mia müsste mit 4.6 m/s gehen (9.2 m in 2.0 s) – „rennen_zu“ oder mehr Zeit.
+```
+
+- **Zeile** = Zeile in der JSON-Datei; danach der Ort im Drehbuch (Szene › Einstellung/Aktion › Feld).
+- Einstellungen werden im ganzen Film durchnummeriert (Nr. 7) – dieselbe Nummer steht im Kontaktbogen.
+- Fehler stoppen das Rendern (Exit 1), Warnungen nicht – trotzdem ernst nehmen.
+
+---
+
+## 14. Technik (zum Nachschlagen)
+
+- Renderer: Three.js 0.180 in Headless-Chromium (Software-WebGL „SwiftShader“), 4 Browser parallel,
+  Bilder direkt als JPEG an ffmpeg (libx264, CRF 18, yuv420p, `+faststart`). Keine Bilddateien.
+- Deterministisch: Jedes Bild ist eine reine Funktion der Zeit; Zufall nur mit festem Startwert
+  (`zufall`, sonst aus dem Titel). Gleiches Drehbuch + gleiche Zeiten → Byte-gleiche Bilder, egal in
+  welcher Reihenfolge oder in welchem Browser sie entstehen (Test: `tests/determinismus.test.mjs`).
+- Bildanzahl = ⌈(Sprechdauer + Nachlauf) × fps⌉ – das Video ist höchstens ein Bild länger als die
+  Stimme + Nachlauf, nie kürzer (Test: `tests/dauer.test.mjs`).
+- Zeiten-Datei der Stimme: `{"saetze": [{"nr": 1, "text": "…", "start": 0.0, "ende": 2.41}, …], "dauer": 38.2}`.
+- Tests: `cd studio/anim && npm test` (Anker, Prüfer, Registry, Katalog, CLI-Exit-Codes,
+  Determinismus, Videolänge per ffprobe). Fehlersuche: `ANIM_DEBUG=1` (Browser-Konsole, Kamera-Planung).
+- Pakete: `cd studio/anim && npm ci` (three, Schriften von @fontsource – OFL). Playwright ist im
+  Container vorinstalliert (`require('playwright')`), nie `playwright install` ausführen.
+
+---
+
+## Für Entwickler: Erweitern
+
+Neue Bausteine kommen in **eigene Dateien** – der Kern wird dafür nicht geändert:
+
+| Ordner (`studio/anim/engine/…`) | Inhalt |
+|---|---|
+| `orte/` | Orte (Sets) |
+| `requisiten/` | Requisiten |
+| `effekte/` | Effekte (auch Lichtstimmungen, Übergänge) |
+| `figuren-extra/` | Körper (z. B. Tiere), Frisuren, Accessoires, Motive, Ausdrücke |
+| `aktionen/` | Gesten, Zustands-Aktionen, Kamera-Presets und -Bewegungen |
+
+Jede `.js`-Datei in diesen Ordnern wird automatisch geladen (alphabetisch) – in Node (Prüfer,
+Katalog) **und** im Browser (Rendern). Eine Datei ist ein ES-Modul, das beim Import nur
+`registriere…()` aufruft:
+
+```js
+// studio/anim/engine/requisiten/kuehlschrank.js
+import { registriereRequisit } from '../registry.js';
+
+registriereRequisit({
+  name: 'kuehlschrank', aliase: ['fridge'],
+  beschreibung: 'Kühlschrank mit Tür (als Haustier auch mit Gesicht).',
+  groesse: 1.8, griff: 'beide',
+  parameter: { farbe: { typ: 'farbe', standard: 'weiss', beschreibung: 'Gehäuse' } },
+  baue(ctx, o) {
+    const g = new ctx.THREE.Group();
+    g.add(ctx.bau.klotz(0.8, 1.8, 0.7, o.farbe, [0, 0, 0], { rund: 0.06 }));
+    return g;                                   // Ursprung unten Mitte, vorne = +Z, Meter
+  },
+});
+```
+
+**Regeln für alle Erweiterungen**
+- Beim Import **kein** DOM/Canvas/WebGL anfassen (Node lädt die Datei zum Prüfen und für den Katalog).
+  `THREE` und Bau-Helfer kommen über `ctx`; nur `baue`/`erzeuge`/`update`/`pose`… laufen im Browser.
+- `name`: eindeutig, nur `a-z 0-9 _` (Umlaute als ae/oe/ue/ss); `aliase` optional; `beschreibung`:
+  ein deutscher Satz (Pflicht, steht im Katalog).
+- `parameter`: Beschreibung der Parameter, die im Drehbuch flach im Objekt stehen:
+  `{ name: { typ, standard, beschreibung, pflicht?, min?, max?, werte? (bei typ 'wahl'), art? (bei typ 'name') } }`.
+  Typen: `zahl`, `ganzzahl`, `text` (`max_laenge`), `bool`, `wahl`, `farbe` (kommt als `"#rrggbb"` an),
+  `farben`, `vec3`, `winkel`, `richtung`, `zeit`, `dauer`, `ziel`, `name` (`art`: z. B. `'ausdruecke'`), `liste` (`element`), `objekt`, `beliebig`.
+  Reservierte Namen (Felder des Drehbuchs) sind verboten, z. B. bei Requisiten `id`, `typ`, `spot`,
+  `pos`, `richtung`, `groesse`, `an`, `von`, `bis`; bei Aktionen `wer`, `was`, `von`, `bis`, `dauer`, `ausdruck`.
+- **Alles ist eine reine Funktion der Zeit.** Kein Zustand zwischen Bildern, kein `Math.random()`,
+  kein `Date.now()` – Zufall nur über `ctx.zufall()` (mit Startwert). Sonst sind die Bilder nicht
+  deterministisch und die parallelen Browser liefern Flackern.
+- Nach dem Hinzufügen: `npm run katalog` (aktualisiert KATALOG.md) und `npm test`.
+
+**Koordinaten und Maße**
+- Meter; y nach oben; Boden y = 0. Ort-Vorderseite = **+Z** (Standard-Kamera); im Standardbild ist +X rechts.
+- Richtungen im Drehbuch in **Grad** (0 = +Z, 90 = +X, 180 = −Z), intern Radiant.
+- Figur: Ursprung zwischen den Füßen am Boden, schaut bei Richtung 0 nach +Z, **ihre rechte Seite ist −X**.
+  Erwachsener 1.95 m (Augen 1.70 m, Hüfte 0.74 m, Schultergelenk ≈ 1.36 m, Breite mit Armen 1.28 m),
+  Teen ≈ 1.72 m, Kind ≈ 1.38 m (Kopf-Skala 0.86) – genau: `menschMasse()` in `engine/masse.js`.
+- Sitzhöhe Sofa/Stuhl ≈ 0.45 m, Tischplatte ≈ 0.43 m, Tür 2.3 m hoch, Raumhöhe 2.9 m.
+
+### Orte: `registriereOrt(e)` (`engine/registry.js`)
+
+```js
+registriereOrt({
+  name: 'park', aliase: ['spielplatz'], beschreibung: 'Park mit Teich, Bänken und Bäumen.',
+  art: 'aussen',                       // 'aussen' | 'innen'
+  standard_licht: 'goldene_stunde',    // Lichtstimmung, wenn die Szene keine nennt
+  vorne: 0,                            // Vorderseite in Grad (Standard 0 = +Z)
+  schatten_radius: 16,                 // Bereich der Sonnenschatten (m)
+  sonne_drehung: 0,                    // Sonne um den Ort drehen (Grad), z. B. damit sie durchs Fenster fällt
+  kamera_grenzen: null,                // Innenräume: { min: [x, y, z], max: [x, y, z] } – Kamera bleibt drin
+  parameter: { teichfarbe: { typ: 'farbe', standard: '#4aa3df' } },
+  spots: {                             // Objekt oder Funktion (optionen) → Objekt
+    bank_links: { pos: [-3, 0, 1], richtung: 0, art: 'sitzen', hoehe: 0.45, beschreibung: 'Parkbank links' },
+    teich:      { pos: [2, 0, -2], richtung: 180, art: 'stehen', beschreibung: 'am Teichufer' },
+    tisch:      { pos: [0, 0.75, 0], art: 'ablage', beschreibung: 'Picknicktisch (für Requisiten)' },
+  },
+  ansichten: {                         // feste Kameras: { pos, blick, fov, beschreibung }
+    totale: { pos: [6, 9, 14], blick: [0, 1, -2], fov: 50, beschreibung: 'von oben über den Park' },
+  },
+  textflaechen: { schild: { beschreibung: 'Parkschild am Eingang (1.2 × 0.6 m)' } },
+  baue(ctx, o) { /* … */ return gruppe; },
+});
+```
+
+- Spot-Arten: `stehen` (Standard), `sitzen`, `liegen` (mit `hoehe` = Sitz-/Liegehöhe in m), `ablage`
+  (Requisiten). `richtung` in Grad. Platzierungen, `gehen_zu`, `hinsetzen` usw. nutzen Spots per Name.
+- Eine Ansicht namens `totale` wird für `"kamera": "totale"` ohne Ziel benutzt – unbedingt anlegen.
+- `baue(ctx, o)` → `THREE.Object3D` mit dem ganzen Ort. `o` = Parameter mit Standardwerten (Farben als Hex).
+  `ctx` = `{ THREE, bau, zufall, optionen, textTextur, lampe(licht, basis), leuchtend(material, {tag, nacht}), fenster(material, staerke), textflaeche(name, mesh, o) }`:
+  - `bau` (`engine/bau.js`): `klotz(b, h, t, farbe, [x, yUnten, z], opts)`, `kiste` (Mitte bei `opts.pos`),
+    `zylinder`, `kugel`, `ebene`, `torus`, `dach`, `gruppe`, `material(farbe, {rau, metall, glanz, leuchten, map, deckkraft, seite})`,
+    `TEXTUREN.holz/ziegel/tapete/fliesen/gras/asphalt/platten/verkleidung/teppich(farbe, [wiederholung])`, `canvasTextur`.
+    Alle Geometrien und Materialien sind gecacht. `opts.rund` = abgerundete Kanten (Klötzchen-Look).
+  - `ctx.lampe(punktlicht, basis)`: Licht, das nachts heller wird (Intensität = basis × `lampen` der Lichtstimmung).
+  - `ctx.leuchtend(material, {tag, nacht})`: Fenster/Laternen glühen nachts (Emission).
+  - `ctx.fenster(material, staerke)`: Himmel hinter Fenstern in der Farbe der Lichtstimmung.
+  - `ctx.textflaeche(name, mesh, o)`: macht `mesh` zur Textfläche (o: `breite`, `hoehe` in px, `hintergrund`,
+    `rand`, `farbe`, `schrift`, `kontur`, `polster`, `radius`, `leuchten`, `leer_sichtbar`).
+- Innenräume im **Puppenhaus-Prinzip**: Wände/Decke nur von innen sichtbar (`PlaneGeometry`, Vorderseite
+  nach innen), `kamera_grenzen` setzen; unsichtbare Schattenwerfer mit `colorWrite: false` gegen Licht von außen.
+- Die automatische Kamera prüft die Sicht gegen alle sichtbaren Meshes des Orts (außer flachen Dingen
+  am Boden). Zierrat, der nie stören soll: `mesh.userData.keine_verdeckung = true`.
+
+### Requisiten: `registriereRequisit(e)`
+
+Felder: `name`, `beschreibung`, `baue(ctx, o)` → `Object3D` (Ursprung unten Mitte, vorne = +Z, Meter);
+optional `aliase`, `parameter`, `groesse` (ungefähre Größe in m – für Kamera `detail` und Sicht),
+`griff` (`'hand'` | `'beide'`), `halte_versatz` [x, y, z] relativ zur Hand, `animiere(objekt, t)`
+(rein zeitabhängig, z. B. Kerzenflackern). `ctx = { THREE, bau, textTextur, zufall, leuchtend }`.
+
+### Effekte: `registriereEffekt(e)`
+
+Felder: `name`, `beschreibung`, `erzeuge(ctx, o)` → `{ objekt, update(lokal, info), folge_richtung? }`;
+optional `aliase`, `parameter`, `standard_dauer`, `braucht_ort` (`an`/`pos` Pflicht), `welt: true`
+(nicht am Ziel, z. B. Regen um die Kamera), `versatz_y` (Höhe über einem Spot), `nachlauf` (so lange
+nach `bis` noch sichtbar, Standard 1.6 s – Partikel fliegen aus).
+- `ctx = { THREE, bau, textTextur, zielGroesse, dauer, zufall, partikel(o) }`.
+- Das Objekt wird jedes Bild an das Ziel (`an`) bzw. `pos` gesetzt; `update(lokal, info)` bekommt
+  `lokal` = Sekunden seit `von` und `info = { dauer, u (0..1), kamera, t, zielGroesse }`.
+- `ctx.partikel(o)` (`engine/partikel.js`) baut deterministische Partikel (Formel statt Simulation):
+  `form` (`stern`, `funke`, `herz`, `kreis`, `konfetti`, `strich`, `wolke`, `quadrat`), `anzahl`, `farben`,
+  `leuchten`, `groesse` [min, max], `lebensdauer` [min, max], `emission` (`stoss` | `dauer`), `quelle`
+  (`{art: 'punkt'|'kugel'|'ring'|'box', radius, groesse}`), `richtung`, `streuung`, `tempo`, `schwerkraft`,
+  `bremsen`, `drehung`, `billboard`, `wackeln`, `kurve` (`standard`, `puff`, `puls`), `beleuchtet`.
+  Rückgabe `{ objekt, update }` passt direkt als Effekt.
+
+### Aktionen: `registriereAktion(e)`
+
+**Geste** (`art: 'geste'`): `pose(lokal, dauer, p, info)` → Teilpose. Optional `standard_dauer`,
+`parameter`, `maske` (Gelenke, die sie benutzt – Doku), `modus` (`'ersetzen'` Standard, `'addieren'`),
+`ein`/`aus` (Sekunden Ein-/Ausblenden, Standard 0.22/0.28), `ausdruck` (Gesicht während der Geste),
+`mund: true` (Mund bewegt sich), `blick: true` (Kopf schaut zu `p.ziel`).
+- `lokal` = Sekunden seit Beginn der Geste (0 … `dauer`), `dauer` = Länge, `p` = Parameter mit Standards.
+- `info = { masse, rauschen[12] (glatte Zufallsfunktionen t → −1..1), phase, haltung, zielRichtung(ref) → {gier, nick} }`.
+- **Teilpose** (alle Winkel in Radiant, Euler YXZ, Figur schaut nach +Z):
+  `koerper`, `kopf`, `arm_r`, `arm_l`, `bein_r`, `bein_l`: `[x, y, z]` (x − = Arm nach vorn/oben,
+  −π/2 = waagrecht nach vorn; z: `arm_r` − bzw. `arm_l` + = seitlich hoch; Kopf x + = nicken),
+  `wurzel` `[dx, dy, dz]` (Becken-Versatz in m, wird immer addiert), `kippen` `[x, y, z]`
+  (ganzer Körper, liegen: x = −π/2), `skala` `[sx, sy, sz]` (Squash & Stretch, wird multipliziert).
+  Hilfen in `engine/pose.js`: `keyframes([[zeit, teilpose], …], t)`, `spiegel(teilpose)` (links ↔ rechts).
+
+**Zustand** (`art: 'zustand'`): `plane(start, p, ctx)` wird beim Laden **einmal** aufgerufen und liefert einen Plan:
+```js
+{ dauer, ende,                       // ende = Zustand danach
+  wurzel(lokal) → { x, y, z, richtung, haltung_von, haltung_zu, k (0..1), sichtbar, skala, sitz_hoehe?, liege_hoehe?, liege_art? },
+  gang?(lokal) → { art: 'gehen'|'rennen', distanz, staerke, schritt },     // Beinbewegung
+  pose?(lokal, info) → { modus, gewicht, teil },                            // Überlagerung (Teilpose)
+  requisiten?: [{ zeit, id, an?: {figur, hand}, pos?, richtung?, flug?: {nach, dauer, bogen, drehen} }],
+  effekte?: [{ typ, zeit, an?, pos? }],
+  gesten_fuer?: [{ figur, aktion, von, dauer, params }] }                   // z. B. „nehmen“ beim Empfänger
+```
+- Zustand: `{ x, y, z, richtung (Rad), haltung ('stehen'|'sitzen'|'liegen'), sitz_hoehe, liege_hoehe, liege_art, sichtbar, skala, haende: {rechts, links} }`.
+- `ctx = { figur, masse, dauer (aus dem Drehbuch oder undefined), von, punkt(ref) → {art, x, y, z, richtung, spot?, id?} | null, requisitGriff(id), warnung(text), fehler(text) }`.
+  `warnung`/`fehler` erscheinen beim Prüfen mit Zeile und Aktion.
+- Beispiele: `engine/zustaende.js` (`gehen_zu`, `hinsetzen`, `werfen` …), Gesten: `engine/animationen.js`.
+
+### Ausdrücke: `registriereAusdruck({ name, beschreibung, werte })`
+
+`werte` = Gesichtsparameter (Rest Standard, siehe `GESICHT_STANDARD` in `engine/gesicht.js`):
+`augen` (`oval`, `bogen`, `zu`, `kneifen`, `herz`, `stern`, `x`, `spirale`, `kreis`, `schlitz`), `auge_offen`,
+`auge_groesse`, `pupille`, `glanz`, `blick_x`, `blick_y`, `braue_winkel` (−1 böse … +1 traurig),
+`braue_hoehe`, `braue_schief`, `braue_dicke`, `mund_form` (`normal`, `o`, `welle`, `zaehne`, `zunge`),
+`mund_kurve` (−1 … +1), `mund_offen`, `mund_breite`, `mund_schief`, `wangen`, `traenen`, `schweiss`,
+`zwinkern`, `farbe_ton` + `farbe_ton_staerke` (Kopf färbt sich), `symbol` (`zzz`, `herzen`, `wut`,
+`fragezeichen`, `ausrufezeichen`, `gluehbirne`, `sterne`). Zahlen werden beim Wechsel interpoliert, Formen überblendet.
+
+### Figur-Optionen
+
+- `registriereFrisur({ name, beschreibung, baue(ctx, {farbe, kopf}) })` → Object3D in Kopf-Koordinaten
+  (Ursprung = Hals, Kopfmitte bei `y = kopf.mitte`, Gesicht nach +Z; `kopf = {b, h, t, mitte, gesicht: {b, h, z}}`).
+- `registriereAccessoire({ name, beschreibung, ort: 'kopf'|'gesicht'|'koerper', baue(ctx, {farbe, haarfarbe, kopf, masse}) })`
+  – oder für Aufgemaltes im Gesicht `zeichne(ctx2d, P, {haarfarbe, farbe})` (512 × 512-Canvas des Gesichts).
+- `registriereMotiv({ name, beschreibung, zeichne(ctx2d, breite, hoehe, farbe, aussehen) })` – Aufdruck vorne.
+- `registriereKoerper({ name, beschreibung, parameter, masse(aussehen), baue(ctx, aussehen) })` – eigener
+  Körperbau (Tiere, Roboter). `baue` liefert ein Figur-Objekt:
+  `{ wurzel, gelenke: {koerper, kopf, arm_r, arm_l, bein_r, bein_l}, anker: {kopf, gesicht, augen, oben, brust, fuesse, hand_rechts, hand_links, mitte}, masse, setzePose(pose), setzeGesicht(P, t) }`
+  (Vorbild: `baueMensch` in `engine/figuren.js`). `masse` liefert dieselben Felder wie `menschMasse`.
+  Im Drehbuch: `"figuren": {"bello": {"koerper": "hund", …}}`.
+
+### Kamera, Licht, Übergänge
+
+- `registriereKameraPreset({ name, beschreibung, standard: {bildhoehe, skala, anker, bild_y, elev, winkel, fov, gesicht}, berechne?(i) })`
+  – ohne `berechne` rahmt die Standardrechnung das Motiv; `i = { ziel, ziel2, gruppe, p, aspekt, yaw, seite }` → `{ pos, blick, fov }`.
+- `registriereKameraBewegung({ name, beschreibung, anwenden(m, u, staerke, lokal) })` – ändert
+  `m = {abstand (Faktor), winkel (Grad), hoehe (m), seit (m), fov (Faktor), blick_seit, blick_hoch, roll, d (Abstand in m)}`, `u` = Fortschritt 0..1.
+- `registriereLicht({ name, beschreibung, werte })` – Schlüssel wie `STIMMUNG_STANDARD` in `engine/welt.js`
+  (Himmel, Sonne, Nebel, Bloom, Lampen, Sättigung, Wärme, Vignette …).
+- `registriereUebergang({ name, beschreibung, standard_dauer, overlay(r, d) → {farbe, staerke} | null })`
+  (r = Sekunden relativ zum Schnitt, negativ = davor) oder `{ ueberblenden: true, mischung(r, d) → Gewicht des alten Bilds }`.

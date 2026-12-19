@@ -13,6 +13,29 @@ Computerstimme und großen Untertiteln. Alles dafür liegt in `studio/`.
   Nutzer nie, Schlüssel in den Chat zu schreiben.
 - Von anderen Kanälen nur Metadaten lesen (Titel, Beschreibungen, Tags, Zahlen,
   Top-Kommentare). Nie fremde Videos herunterladen, kopieren oder hochladen.
-- Nie `work/` oder `gameplay/` committen, nie force-pushen.
+- Nie `work/`, `gameplay/` oder `aufnahmen/` committen, nie force-pushen.
 - `skills/`, `dist/` und `.claude-plugin/` sind die YouTube-Skills dieses Plugins – beim
   Tageslauf nicht anfassen.
+
+## Studio-Szenen (optional)
+
+Statt Gameplay kann ein Video eine eigene Szene aus Roblox Studio zeigen. Gebaut und
+aufgenommen wird sie **nicht hier**, sondern in Claude Desktop mit dem Skill `roblox-szenen`
+(Anleitung: `studio/szenen/ANLEITUNG.md`, Plan pro Geschichte: `studio/szenen/NNN-*.md`). Die
+Aufnahmen liegen im GitHub-Release „szenen“ als `NNN.mp4`; der Tageslauf lädt sie nach
+`aufnahmen/` und schneidet die Geschichte daraus. Den Stand zeigt `python3 studio/queue.py`.
+
+- **„Reservier Geschichte NNN für Studio“:** Erst den aktuellen Stand holen
+  (`studio/DAILY.md`, 0.1). Nur wenn `studio/stories/NNN-*.json` existiert und noch nicht in
+  `studio/published.json` steht, dort `"studio": true` ergänzen – sonst nichts an der Datei
+  ändern; im Szenen-Plan `studio/szenen/NNN-*.md` (falls vorhanden) in der Kopfzeile
+  `Reserviert für Studio: nein` durch `ja` ersetzen. Ist die Geschichte schon veröffentlicht
+  oder gibt es sie nicht: nichts ändern und das kurz sagen. Commit
+  `Geschichte NNN für Studio reserviert` und Push nach `main` wie in
+  `studio/DAILY.md`, Schritt 8, Punkt 3 (nie force-push). Dann bestätigen: Der Tageslauf lädt
+  sie nicht mit Gameplay hoch, sondern wartet auf die Aufnahme `NNN.mp4` im Release „szenen“.
+- **„Gib Geschichte NNN frei“:** Aktuellen Stand holen, in `studio/stories/NNN-*.json` den
+  Eintrag `"studio"` entfernen (im Szenen-Plan wieder `Reserviert für Studio: nein`), Commit
+  `Geschichte NNN freigegeben` und Push nach `main` wie oben. Danach wird sie wieder ganz
+  normal mit Gameplay hochgeladen.
+- Sonst ändert niemand die Markierung `"studio"` – auch der Tageslauf nicht.

@@ -1,0 +1,3064 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<Meta name="ExplicitAutoJoints">true</Meta>
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Folder" referent="RBX9708F0CF4CEB7EFDAD76C22D894DD493">
+		<Properties>
+			<string name="Name">Baukasten-Paket</string>
+		</Properties>
+		<Item class="Folder" referent="RBX9D2A9C3FAED0740EA9C2E5FD61DEDACA">
+			<Properties>
+				<string name="Name">Baukasten</string>
+			</Properties>
+			<Item class="ModuleScript" referent="RBXF50169CEBD229D5BD848E828F2DBA7F0">
+				<Properties>
+					<string name="Name">Hilfen</string>
+					<ProtectedString name="Source"><![CDATA[-- ReplicatedStorage.Baukasten.Hilfen (ModuleScript) – Baukasten 1.0
+-- Gemeinsame Helfer für Regie (Server), Kamera (Client) und Werkzeug (Bearbeiten-Modus).
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local KeyframeSequenceProvider = game:GetService("KeyframeSequenceProvider")
+
+local Hilfen = {}
+
+Hilfen.VERSION = "1.0"
+-- Klappen-Farbe: exakt RGB(255, 0, 255). Nie ändern – die Schnitt-Pipeline sucht genau diese Farbe.
+Hilfen.MAGENTA = Color3.fromRGB(255, 0, 255)
+
+-- 6, "6", "006" -> "006"; nil, wenn es keine ganze Zahl von 0 bis 999 ist
+function Hilfen.nummer(wert: any): string?
+	local n = tonumber(wert)
+	if n == nil or n < 0 or n > 999 or n % 1 ~= 0 then
+		return nil
+	end
+	return string.format("%03d", n)
+end
+
+-- Ursprung einer Szene: X = Nummer × 1000, Y = 0, Z = 0 (001 -> X = 1000, 006 -> X = 6000)
+function Hilfen.ursprung(nr: any): CFrame
+	return CFrame.new((tonumber(nr) or 0) * 1000, 0, 0)
+end
+
+-- Pfad wie "Figuren.MAX.Head" relativ zu wurzel auflösen. Namen dürfen keine Punkte enthalten.
+function Hilfen.finde(wurzel: Instance?, pfad: string): Instance?
+	local obj = wurzel
+	for teil in string.gmatch(pfad, "[^%.]+") do
+		if obj == nil then
+			return nil
+		end
+		obj = obj:FindFirstChild(teil)
+	end
+	return obj
+end
+
+-- Marker finden: Namen mit "P_" liegen in Punkte, alle anderen (K01 …) in Kameras
+function Hilfen.marker(szene: Instance?, name: any): BasePart?
+	if szene == nil or type(name) ~= "string" then
+		return nil
+	end
+	local ordner = szene:FindFirstChild(if string.sub(name, 1, 2) == "P_" then "Punkte" else "Kameras")
+	local teil = ordner and ordner:FindFirstChild(name)
+	if teil and teil:IsA("BasePart") then
+		return teil
+	end
+	return nil
+end
+
+-- Figur (Model) aus dem Ordner Figuren der Szene
+function Hilfen.figur(szene: Instance?, name: any): Model?
+	if szene == nil or type(name) ~= "string" then
+		return nil
+	end
+	local ordner = szene:FindFirstChild("Figuren")
+	local m = ordner and ordner:FindFirstChild(name)
+	if m and m:IsA("Model") then
+		return m
+	end
+	return nil
+end
+
+-- Wurzelteil einer Figur
+function Hilfen.wurzel(m: Model): BasePart?
+	local w = m:FindFirstChild("HumanoidRootPart") or m.PrimaryPart
+	if w and w:IsA("BasePart") then
+		return w
+	end
+	return nil
+end
+
+-- Farbe aus {r, g, b} (0–255) oder Color3; sonst standard
+function Hilfen.farbe(wert: any, standard: Color3?): Color3?
+	if typeof(wert) == "Color3" then
+		return wert
+	end
+	if type(wert) == "table" and type(wert[1]) == "number" and type(wert[2]) == "number" and type(wert[3]) == "number" then
+		return Color3.fromRGB(wert[1], wert[2], wert[3])
+	end
+	return standard
+end
+
+-- "klappe": so magenta, dass die Pipeline es für eine Klappe halten kann (R > 180, G < 90, B > 180)
+-- "aehnlich": pink-lila – als große Fläche vermeiden; nil: unbedenklich
+function Hilfen.magenta(c: Color3): string?
+	if c.R > 180 / 255 and c.G < 90 / 255 and c.B > 180 / 255 then
+		return "klappe"
+	end
+	local h, s, v = c:ToHSV()
+	if s > 0.45 and v > 0.4 and h > 0.75 and h < 0.95 then
+		return "aehnlich"
+	end
+	return nil
+end
+
+-- Easing aus Text ("Sine", "Quad", "Linear" … / "InOut", "In", "Out"); Standard Sine + InOut
+function Hilfen.easing(stil: any, richtung: any): (Enum.EasingStyle, Enum.EasingDirection)
+	local s, r = Enum.EasingStyle.Sine, Enum.EasingDirection.InOut
+	if type(stil) == "string" then
+		local ok, wert = pcall(function()
+			return (Enum.EasingStyle :: any)[stil]
+		end)
+		if ok and wert then
+			s = wert
+		end
+	end
+	if type(richtung) == "string" then
+		local ok, wert = pcall(function()
+			return (Enum.EasingDirection :: any)[richtung]
+		end)
+		if ok and wert then
+			r = wert
+		end
+	end
+	return s, r
+end
+
+-- Zahl als Text: "%d" (Standard), "mm:ss", "hh:mm:ss" oder ein string.format-Muster wie "%d Jahre"
+function Hilfen.zahlText(wert: number, format: string?): string
+	local f = format or "%d"
+	if f == "mm:ss" or f == "hh:mm:ss" then
+		local s = math.max(0, math.floor(wert + 0.5))
+		if f == "mm:ss" then
+			return string.format("%02d:%02d", s // 60, s % 60)
+		end
+		return string.format("%02d:%02d:%02d", s // 3600, (s // 60) % 60, s % 60)
+	end
+	local zahl = if string.find(f, "%%[-+ #0]*%d*d") then math.floor(wert + 0.5) else wert
+	local ok, text = pcall(string.format, f, zahl)
+	if ok then
+		return text
+	end
+	return tostring(zahl)
+end
+
+-- Text-Objekt (TextLabel/TextButton/TextBox): das Objekt selbst oder das erste darin
+function Hilfen.textObjekt(obj: Instance?): any
+	if obj == nil then
+		return nil
+	end
+	if obj:IsA("TextLabel") or obj:IsA("TextButton") or obj:IsA("TextBox") then
+		return obj
+	end
+	for _, d in obj:GetDescendants() do
+		if d:IsA("TextLabel") or d:IsA("TextButton") or d:IsA("TextBox") then
+			return d
+		end
+	end
+	return nil
+end
+
+-- Animation holen. ref ist eins von:
+--   Name eines Eintrags in ReplicatedStorage.Baukasten.Animationen (Animation, KeyframeSequence/
+--   CurveAnimation oder StringValue/IntValue/NumberValue mit der ID), eine solche Instanz,
+--   eine Asset-ID als Zahl oder ein Text wie "rbxassetid://123".
+-- Rückgabe: Animation (oder nil und ein Grund)
+local animCache: { [any]: Animation } = {}
+
+function Hilfen.animation(ref: any): (Animation?, string?)
+	if ref == nil then
+		return nil, "keine Animation angegeben"
+	end
+	local fertig = animCache[ref]
+	if fertig then
+		return fertig, nil
+	end
+	local quelle: any = ref
+	if type(ref) == "string" and not string.find(ref, "://", 1, true) and tonumber(ref) == nil then
+		local baukasten = ReplicatedStorage:FindFirstChild("Baukasten")
+		local ordner = baukasten and baukasten:FindFirstChild("Animationen")
+		quelle = ordner and ordner:FindFirstChild(ref)
+		if quelle == nil then
+			return nil, "Animation „" .. ref .. "“ fehlt in ReplicatedStorage.Baukasten.Animationen"
+		end
+	end
+	if typeof(quelle) == "Instance" and quelle:IsA("ValueBase") then
+		quelle = (quelle :: any).Value
+	end
+	local id: string? = nil
+	if typeof(quelle) == "Instance" then
+		if quelle:IsA("Animation") then
+			animCache[ref] = quelle
+			return quelle, nil
+		elseif quelle:IsA("AnimationClip") then
+			-- KeyframeSequence/CurveAnimation: temporäre ID, nur in Studio gültig – reicht für Tests und Aufnahmen
+			local ok, temp = pcall(function()
+				return KeyframeSequenceProvider:RegisterKeyframeSequence(quelle)
+			end)
+			if not ok then
+				return nil, "Animation „" .. quelle.Name .. "“ (" .. quelle.ClassName .. ") ließ sich nicht registrieren: " .. tostring(temp)
+			end
+			id = temp
+		else
+			return nil, "„" .. quelle:GetFullName() .. "“ ist keine Animation"
+		end
+	elseif type(quelle) == "number" then
+		id = string.format("rbxassetid://%d", math.floor(quelle))
+	elseif type(quelle) == "string" then
+		id = if tonumber(quelle) then "rbxassetid://" .. quelle else quelle
+	end
+	if id == nil or id == "" then
+		return nil, "Animation nicht lesbar: " .. tostring(ref)
+	end
+	local anim = Instance.new("Animation")
+	anim.Name = if typeof(ref) == "Instance" then ref.Name else tostring(ref)
+	anim.AnimationId = id
+	animCache[ref] = anim
+	return anim, nil
+end
+
+-- Waagerechte Richtung (Y = 0) als Einheitsvektor; ersatz, wenn sie zu kurz ist
+function Hilfen.flach(v: Vector3, ersatz: Vector3?): Vector3
+	local f = Vector3.new(v.X, 0, v.Z)
+	if f.Magnitude < 1e-3 then
+		return ersatz or Vector3.new(0, 0, -1)
+	end
+	return f.Unit
+end
+
+-- Bodenpunkt eines P_-Punkts: Unterkante des flach liegenden Teils
+function Hilfen.boden(punkt: BasePart): Vector3
+	return punkt.Position - Vector3.new(0, punkt.Size.Y / 2, 0)
+end
+
+-- Höhe von der Fußsohle bis zur Mitte des Wurzelteils (im Ruhezustand messen)
+function Hilfen.fussHoehe(m: Model, wurzel: BasePart): number
+	local cf, groesse = m:GetBoundingBox()
+	return wurzel.Position.Y - (cf.Position.Y - groesse.Y / 2)
+end
+
+-- Figur hinstellen: Füße auf boden, Blick waagerecht in richtung
+function Hilfen.stelle(m: Model, wurzel: BasePart, fuss: number, boden: Vector3, richtung: Vector3)
+	local pos = boden + Vector3.new(0, fuss, 0)
+	local versatz = wurzel.CFrame:ToObjectSpace(m:GetPivot())
+	m:PivotTo(CFrame.lookAt(pos, pos + Hilfen.flach(richtung)) * versatz)
+end
+
+return Hilfen
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="ModuleScript" referent="RBXA9838C07A385960186F9D33DFEAACB7D">
+				<Properties>
+					<string name="Name">Licht</string>
+					<ProtectedString name="Source"><![CDATA[-- ReplicatedStorage.Baukasten.Licht (ModuleScript) – Baukasten 1.0
+-- Licht-Voreinstellungen für die Szenen. Startwerte – nach dem ersten Screenshot mit
+-- "lichtwerte" im Drehbuch feinjustieren. Nie magenta/pink einfärben (TintColor)!
+-- Alles hier ändert Lighting nur im Testlauf (Play) – die Datei bleibt unverändert.
+local Lighting = game:GetService("Lighting")
+local TweenService = game:GetService("TweenService")
+
+local Licht = {}
+
+local function grau(n: number): Color3
+	return Color3.fromRGB(n, n, n)
+end
+
+-- Je Voreinstellung: Lighting-Eigenschaften und "farbe" = ColorCorrectionEffect "Regie_Farbe"
+Licht.VOREINSTELLUNGEN = {
+	Neutral = {
+		ClockTime = 14, Brightness = 2, Ambient = grau(70), OutdoorAmbient = grau(128),
+		ExposureCompensation = 0, EnvironmentDiffuseScale = 1, EnvironmentSpecularScale = 1,
+		FogEnd = 100000, ColorShift_Top = grau(0), ColorShift_Bottom = grau(0),
+		farbe = { Brightness = 0, Contrast = 0, Saturation = 0, TintColor = grau(255) },
+	},
+	Tag = { -- draußen, Mittag, freundlich
+		ClockTime = 13.5, Brightness = 3, Ambient = Color3.fromRGB(95, 95, 100), OutdoorAmbient = Color3.fromRGB(140, 140, 145),
+		ExposureCompensation = 0, EnvironmentDiffuseScale = 1, EnvironmentSpecularScale = 1,
+		FogEnd = 100000, ColorShift_Top = grau(0), ColorShift_Bottom = grau(0),
+		farbe = { Brightness = 0, Contrast = 0.05, Saturation = 0.1, TintColor = grau(255) },
+	},
+	Abend = { -- goldene Stunde, warm
+		ClockTime = 17.4, Brightness = 2.2, Ambient = Color3.fromRGB(100, 85, 75), OutdoorAmbient = Color3.fromRGB(150, 125, 105),
+		ExposureCompensation = 0.1, EnvironmentDiffuseScale = 1, EnvironmentSpecularScale = 1,
+		FogEnd = 100000, ColorShift_Top = Color3.fromRGB(60, 35, 10), ColorShift_Bottom = grau(0),
+		farbe = { Brightness = 0, Contrast = 0.08, Saturation = 0.12, TintColor = Color3.fromRGB(255, 238, 220) },
+	},
+	Nacht = { -- dunkelblau, Lampen (PointLight/SpotLight) setzen die Akzente
+		ClockTime = 22, Brightness = 0.6, Ambient = Color3.fromRGB(45, 50, 75), OutdoorAmbient = Color3.fromRGB(60, 70, 105),
+		ExposureCompensation = 0.4, EnvironmentDiffuseScale = 0.6, EnvironmentSpecularScale = 0.6,
+		FogEnd = 100000, ColorShift_Top = grau(0), ColorShift_Bottom = grau(0),
+		farbe = { Brightness = 0, Contrast = 0.1, Saturation = -0.1, TintColor = Color3.fromRGB(220, 228, 255) },
+	},
+	Innen = { -- Räume, Aufzug, Zimmer: gleichmäßig hell, Lampen im Set
+		ClockTime = 12, Brightness = 1.5, Ambient = Color3.fromRGB(120, 120, 125), OutdoorAmbient = Color3.fromRGB(120, 120, 125),
+		ExposureCompensation = 0.1, EnvironmentDiffuseScale = 0.6, EnvironmentSpecularScale = 0.6,
+		FogEnd = 100000, ColorShift_Top = grau(0), ColorShift_Bottom = grau(0),
+		farbe = { Brightness = 0, Contrast = 0.05, Saturation = 0.05, TintColor = grau(255) },
+	},
+	Trueb = { -- bedeckt, traurige oder einsame Momente
+		ClockTime = 12.5, Brightness = 1.2, Ambient = Color3.fromRGB(95, 98, 105), OutdoorAmbient = Color3.fromRGB(120, 125, 135),
+		ExposureCompensation = 0, EnvironmentDiffuseScale = 0.8, EnvironmentSpecularScale = 0.5,
+		FogEnd = 100000, ColorShift_Top = grau(0), ColorShift_Bottom = grau(0),
+		farbe = { Brightness = 0, Contrast = 0.05, Saturation = -0.35, TintColor = Color3.fromRGB(228, 234, 245) },
+	},
+}
+
+-- Effekte in Lighting, die lichtwerte/werte mit einer Untertabelle einstellen, z. B.
+-- Atmosphere = { Density = 0.3, Haze = 1 }, Bloom = { Intensity = 0.8 }, Farbe = { Saturation = 0.15 }.
+-- Farbe ist die Farbkorrektur „Regie_Farbe“ (ColorCorrectionEffect) der Voreinstellung.
+Licht.EFFEKTE = { Atmosphere = "Atmosphere", Bloom = "BloomEffect", SunRays = "SunRaysEffect", Farbe = "ColorCorrectionEffect" }
+
+-- Wert passend machen: {r, g, b} (0–255) wird Color3, wenn die Eigenschaft eine Farbe ist
+local function passend(v: any, jetzt: any): any
+	if typeof(jetzt) == "Color3" and type(v) == "table" and type(v[1]) == "number" and type(v[2]) == "number"
+		and type(v[3]) == "number" then
+		return Color3.fromRGB(v[1], v[2], v[3])
+	end
+	return v
+end
+
+-- Effekt-Objekt holen; fehlt es, legt der Testlauf eins an
+local function effekt(schluessel: string): Instance
+	local klasse = Licht.EFFEKTE[schluessel]
+	local e: Instance? = if schluessel == "Farbe" then Lighting:FindFirstChild("Regie_Farbe") else Lighting:FindFirstChildOfClass(klasse)
+	if e and e:IsA(klasse) then
+		return e
+	end
+	local neu = Instance.new(klasse)
+	neu.Name = if schluessel == "Farbe" then "Regie_Farbe" else "Regie_" .. schluessel
+	neu.Parent = Lighting
+	return neu
+end
+
+-- Werte an einem Objekt setzen (dauer > 0 = weich überblenden); was nicht geht, nur melden
+local function anwenden(ziel: Instance, werte: { [string]: any }, d: number)
+	for k, v in werte do
+		local ok, err = pcall(function()
+			local w = passend(v, (ziel :: any)[k])
+			if d > 0 then
+				TweenService:Create(ziel, TweenInfo.new(d, Enum.EasingStyle.Sine), { [k] = w }):Play()
+			else
+				(ziel :: any)[k] = w
+			end
+		end)
+		if not ok then
+			warn("[Licht] " .. tostring(k) .. " lässt sich nicht setzen: " .. tostring(err))
+		end
+	end
+end
+
+-- Voreinstellung anwenden. extra = einzelne Werte, die überschrieben werden (z. B. { ClockTime = 18,
+-- Atmosphere = { Density = 0.3 } }), dauer > 0 = weich überblenden.
+-- name = nil: keine Voreinstellung, nur die Werte aus extra ändern (alles andere bleibt).
+function Licht.setze(name: string?, extra: { [string]: any }?, dauer: number?)
+	local d = dauer or 0
+	local werte: { [string]: any } = {}
+	local effekte: { [string]: { [string]: any } } = {}
+	if name ~= nil then
+		local p = Licht.VOREINSTELLUNGEN[name] or Licht.VOREINSTELLUNGEN.Neutral
+		for k, v in p do
+			if k == "farbe" then
+				effekte.Farbe = table.clone(v)
+			else
+				werte[k] = v
+			end
+		end
+	end
+	for k, v in extra or {} do
+		if Licht.EFFEKTE[k] and type(v) == "table" then
+			local liste = effekte[k] or {}
+			for k2, v2 in v do
+				liste[k2] = v2
+			end
+			effekte[k] = liste
+		else
+			werte[k] = v
+		end
+	end
+	anwenden(Lighting, werte, d)
+	for k, liste in effekte do
+		local e = effekt(k)
+		anwenden(e, liste, d)
+		if e:IsA("PostEffect") and liste.Enabled == nil then
+			e.Enabled = true
+		end
+	end
+end
+
+-- lichtwerte/werte prüfen: gibt es die Eigenschaften, passen die Typen? Rückgabe: Liste von Fehlertexten.
+function Licht.pruefe(werte: any): { string }
+	local fehler: { string } = {}
+	if type(werte) ~= "table" then
+		return fehler
+	end
+	local function teste(ziel: Instance, vorne: string, k: any, v: any)
+		local ok, jetzt = pcall(function()
+			return (ziel :: any)[k]
+		end)
+		if not ok or jetzt == nil or typeof(jetzt) == "Instance" or type(jetzt) == "function" then
+			table.insert(fehler, vorne .. tostring(k) .. " gibt es nicht (Schreibweise wie in Studio, z. B. ClockTime).")
+		elseif typeof(passend(v, jetzt)) ~= typeof(jetzt) then
+			table.insert(fehler, vorne .. tostring(k) .. " braucht " .. (if typeof(jetzt) == "Color3" then "eine Farbe {r, g, b}" else typeof(jetzt)) .. ".")
+		end
+	end
+	for k, v in werte do
+		local klasse = Licht.EFFEKTE[k]
+		if klasse == nil then
+			teste(Lighting, "", k, v)
+		elseif type(v) ~= "table" then
+			table.insert(fehler, tostring(k) .. " braucht eine Tabelle, z. B. " .. tostring(k) .. " = { … }.")
+		else
+			local probe = Instance.new(klasse)
+			for k2, v2 in v do
+				teste(probe, tostring(k) .. ".", k2, v2)
+			end
+			probe:Destroy()
+		end
+	end
+	return fehler
+end
+
+return Licht
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="ModuleScript" referent="RBX88A8339E62D187005114C65B185D9246">
+				<Properties>
+					<string name="Name">Drehbuch</string>
+					<ProtectedString name="Source"><![CDATA[-- ReplicatedStorage.Baukasten.Drehbuch (ModuleScript) – Baukasten 1.0
+-- Prüft und sortiert ein Drehbuch (ReplicatedStorage.Drehbuecher.NNN).
+-- Benutzt von Regie (Server), Kamera (Client) und Werkzeug (Bearbeiten-Modus).
+local Baukasten = script.Parent -- Nachbar-Module über script.Parent: so lädt auch eine Kopie des Ordners frisch
+local Hilfen = require(Baukasten:WaitForChild("Hilfen"))
+local Licht = require(Baukasten:WaitForChild("Licht"))
+
+local Drehbuch = {}
+
+Drehbuch.NACHLAUF = 1.0 -- Sekunden Standbild nach dem letzten Schritt, dann Endklappe
+Drehbuch.ENDKLAPPE = 1.5 -- Sekunden Magenta am Ende, danach schwarzes Bild „FERTIG“
+Drehbuch.MIN_EINSTELLUNG = 1.2 -- kürzeste Einstellung in Sekunden
+
+-- Aktionen: seite = wer sie ausführt (client = Kamera/Effekte im Bild, server = Regie für Figuren),
+-- pflicht = Pflichtfelder, felder = erlaubte Felder -> Typ. Das Feld "notiz" ist überall erlaubt.
+-- Typen: string, number, boolean, farbe ({r, g, b} 0–255 oder Color3), liste (Liste von Texten),
+-- vektor ({x, y, z} oder Vector3), anim (Name, Asset-ID oder Instanz), tabelle.
+local AKTIONEN: { [string]: any } = {
+	-- Bild (Client)
+	kamera = { seite = "client", pflicht = { "ziel" }, felder = {
+		ziel = "string", dauer = "number", stil = "string", richtung = "string", fov = "number",
+		schieben = "number", blick = "string", blickhoehe = "number", folge = "string" } },
+	blende = { seite = "client", pflicht = {}, felder = { nach = "number", dauer = "number" } },
+	wackeln = { seite = "client", pflicht = {}, felder = { staerke = "number", dauer = "number" } },
+	bewege = { seite = "client", pflicht = { "objekt" }, felder = {
+		objekt = "string", punkt = "string", versatz = "vektor", drehung = "vektor", dauer = "number",
+		stil = "string", richtung = "string" } },
+	zeige = { seite = "client", pflicht = { "objekt" }, felder = { objekt = "string" } },
+	verstecke = { seite = "client", pflicht = { "objekt" }, felder = { objekt = "string" } },
+	pop = { seite = "client", pflicht = { "objekt" }, felder = { objekt = "string", an = "boolean", dauer = "number" } },
+	blinken = { seite = "client", pflicht = { "objekt" }, felder = {
+		objekt = "string", dauer = "number", takt = "number", an = "boolean" } },
+	text = { seite = "client", pflicht = { "objekt", "text" }, felder = { objekt = "string", text = "string", farbe = "farbe" } },
+	zaehle = { seite = "client", pflicht = { "objekt", "von", "bis" }, felder = {
+		objekt = "string", von = "number", bis = "number", dauer = "number", format = "string", farbe = "farbe" } },
+	leuchten = { seite = "client", pflicht = { "objekt" }, felder = {
+		objekt = "string", an = "boolean", farbe = "farbe", dichte = "number", dauer = "number",
+		puls = "number", mitlicht = "boolean" } },
+	licht = { seite = "client", pflicht = { "objekt" }, felder = {
+		objekt = "string", an = "boolean", helligkeit = "number", farbe = "farbe", dauer = "number" } },
+	flackern = { seite = "client", pflicht = { "objekt" }, felder = { objekt = "string", dauer = "number", an = "boolean" } },
+	tween = { seite = "client", pflicht = { "objekt", "werte" }, felder = {
+		objekt = "string", werte = "tabelle", dauer = "number", stil = "string", richtung = "string", alle = "boolean" } },
+	partikel = { seite = "client", pflicht = { "objekt" }, felder = { objekt = "string", an = "boolean", stoss = "number" } },
+	lichtstimmung = { seite = "client", pflicht = {}, felder = { name = "string", werte = "tabelle", dauer = "number" } },
+	-- Figuren (Server)
+	setze = { seite = "server", pflicht = { "figur", "punkt" }, felder = { figur = "string", punkt = "string" } },
+	gehe = { seite = "server", pflicht = { "figur" }, felder = {
+		figur = "string", punkt = "string", punkte = "liste", tempo = "number", art = "string",
+		anim = "anim", animtempo = "number", ausrichten = "boolean", mischen = "boolean" } },
+	animation = { seite = "server", pflicht = { "figur", "anim" }, felder = {
+		figur = "string", anim = "anim", schleife = "boolean", halten = "boolean", tempo = "number",
+		dauer = "number", ueberblend = "number", mischen = "boolean" } },
+	stopp = { seite = "server", pflicht = { "figur" }, felder = { figur = "string", anim = "anim", ueberblend = "number" } },
+	schaue = { seite = "server", pflicht = { "figur", "ziel" }, felder = { figur = "string", ziel = "string", dauer = "number" } },
+}
+Drehbuch.AKTIONEN = AKTIONEN
+
+local function typOk(wert: any, typ: string): boolean
+	if typ == "farbe" then
+		return Hilfen.farbe(wert, nil) ~= nil
+	elseif typ == "anim" then
+		return type(wert) == "string" or type(wert) == "number" or typeof(wert) == "Instance"
+	elseif typ == "liste" then
+		if type(wert) ~= "table" or #wert == 0 then
+			return false
+		end
+		for _, x in ipairs(wert) do
+			if type(x) ~= "string" then
+				return false
+			end
+		end
+		return true
+	elseif typ == "vektor" then
+		return typeof(wert) == "Vector3"
+			or (type(wert) == "table" and type(wert[1]) == "number" and type(wert[2]) == "number" and type(wert[3]) == "number")
+	elseif typ == "tabelle" then
+		return type(wert) == "table"
+	end
+	return type(wert) == typ
+end
+
+-- Drehbuch prüfen.
+--   db    = Tabelle aus dem Drehbuch-Modul
+--   szene = Workspace.Szenen.NNN (optional: dann wird auch geprüft, ob Marker, Figuren, Objekte da sind)
+--   seite = "server" / "client" / nil (nil = alles prüfen)
+-- Rückgabe: plan = { ok, fehler = {…}, hinweise = {…}, schritte = {…}, vorher = {…},
+--   animationen = {…}, kameras = Anzahl kamera-Schritte, einstellungen = Anzahl Schnitte, laenge, ende }
+--   schritte/vorher: Einträge { t, nr, s = Schritt, seite, bis (nur kamera) }, nach t sortiert.
+--   ende = Zeitpunkt der Endklappe in Sekunden nach der Startklappe.
+function Drehbuch.pruefen(db: any, szene: Instance?, seite: string?)
+	local fehler: { string } = {}
+	local hinweise: { string } = {}
+	local plan = {
+		ok = false, fehler = fehler, hinweise = hinweise, schritte = {}, vorher = {}, animationen = {},
+		kameras = 0, einstellungen = 0, laenge = 0, ende = 0,
+	}
+	local function F(text: string)
+		table.insert(fehler, text)
+	end
+	local function H(text: string)
+		table.insert(hinweise, text)
+	end
+
+	if type(db) ~= "table" then
+		F("Das Drehbuch-Modul gibt keine Tabelle zurück.")
+		return plan
+	end
+	if type(db.laenge) ~= "number" or db.laenge <= 0 then
+		F("laenge fehlt: Sekunden nach der Startklappe (Wert „Länge“ aus dem Szenenplan).")
+	else
+		plan.laenge = db.laenge
+	end
+	if szene and db.szene ~= nil and Hilfen.nummer(db.szene) ~= szene.Name then
+		H("szene = " .. tostring(db.szene) .. " passt nicht zum Ordner " .. szene.Name .. ".")
+	end
+	if db.licht ~= nil and Licht.VOREINSTELLUNGEN[db.licht] == nil then
+		F("licht = " .. tostring(db.licht) .. " gibt es nicht (Neutral, Tag, Abend, Nacht, Innen, Trueb).")
+	end
+	-- Licht-Werte: gibt es die Eigenschaften, passen die Typen, keine Magenta-Töne
+	local function pruefeLichtwerte(werte: any, wo: string)
+		for _, text in Licht.pruefe(werte) do
+			F(wo .. ": " .. text)
+		end
+		local magenta = false
+		local function farben(t: { [any]: any })
+			for _, v in t do
+				local c = if typeof(v) == "Color3" or (type(v) == "table" and #v == 3) then Hilfen.farbe(v, nil) else nil
+				if c and Hilfen.magenta(c) then
+					magenta = true
+				elseif type(v) == "table" and #v == 0 then
+					farben(v)
+				end
+			end
+		end
+		if type(werte) == "table" then
+			farben(werte)
+		end
+		if magenta then
+			H(wo .. ": eine Farbe ist magenta-/pinkähnlich – das färbt das ganze Bild (Klappen-Erkennung).")
+		end
+	end
+	if db.lichtwerte ~= nil and type(db.lichtwerte) ~= "table" then
+		F("lichtwerte muss eine Tabelle sein, z. B. { ClockTime = 18 }.")
+	elseif db.lichtwerte ~= nil then
+		pruefeLichtwerte(db.lichtwerte, "lichtwerte")
+	end
+	if type(db.schritte) ~= "table" or #db.schritte == 0 then
+		F("schritte fehlt oder ist leer.")
+	end
+	if db.vorher ~= nil and type(db.vorher) ~= "table" then
+		F("vorher muss eine Liste sein.")
+	end
+
+	local animSet: { [any]: boolean } = {}
+	if db.ruhe ~= false then
+		animSet["Stehen"] = true
+	end
+
+	local function gibtFigurOderPunkt(name: any): boolean
+		return Hilfen.figur(szene, name) ~= nil or (type(name) == "string" and Hilfen.marker(szene, name) ~= nil)
+	end
+
+	local function pruefeSchritt(s: any, wo: string, mitZeit: boolean): any
+		if type(s) ~= "table" then
+			F(wo .. " ist keine Tabelle.")
+			return nil
+		end
+		local def = AKTIONEN[s.was]
+		if def == nil then
+			F(wo .. ": unbekannte Aktion was = " .. tostring(s.was) .. ".")
+			return nil
+		end
+		wo = wo .. " (" .. s.was .. ")"
+		if mitZeit then
+			if type(s.t) ~= "number" or s.t < 0 then
+				F(wo .. ": t fehlt oder ist kleiner als 0.")
+				return nil
+			end
+			wo = string.format("%s bei t = %.2f", wo, s.t)
+		end
+		for _, feld in def.pflicht do
+			if s[feld] == nil then
+				F(wo .. ": Pflichtfeld „" .. feld .. "“ fehlt.")
+			end
+		end
+		for feld, wert in s do
+			if feld == "was" or feld == "t" or feld == "notiz" then
+				continue
+			end
+			local typ = def.felder[feld]
+			if typ == nil then
+				H(wo .. ": unbekanntes Feld „" .. tostring(feld) .. "“ wird ignoriert (Tippfehler?).")
+			elseif not typOk(wert, typ) then
+				F(wo .. ": Feld „" .. tostring(feld) .. "“ hat den falschen Typ (erwartet: " .. typ .. ").")
+			end
+		end
+		local farben = { s.farbe }
+		if type(s.werte) == "table" then
+			for k, w in s.werte do
+				if type(k) == "string" and string.find(k, "Color") then
+					table.insert(farben, w)
+				end
+			end
+		end
+		for _, f in farben do
+			local c = if typeof(f) == "Color3" or (type(f) == "table" and #f == 3) then Hilfen.farbe(f, nil) else nil
+			if c and Hilfen.magenta(c) then
+				H(wo .. ": eine Farbe ist magenta-/pinkähnlich – bitte eine andere (Klappen-Erkennung).")
+				break
+			end
+		end
+		for _, feld in { "punkt", "punkte" } do
+			local namen = if type(s[feld]) == "table" then s[feld] else { s[feld] }
+			for _, n in namen do
+				if type(n) == "string" and string.sub(n, 1, 2) ~= "P_" then
+					F(wo .. ": Punkte heißen P_…, nicht „" .. n .. "“.")
+				end
+			end
+		end
+		if s.was == "kamera" and type(s.ziel) == "string" and not string.match(s.ziel, "^K%d%d$") then
+			F(wo .. ": Kamera-Marker heißen K01, K02 …, nicht „" .. s.ziel .. "“.")
+		end
+		if s.was == "gehe" and s.punkt == nil and s.punkte == nil then
+			F(wo .. ": punkt oder punkte fehlt.")
+		end
+		if s.was == "bewege" and s.punkt == nil and s.versatz == nil and s.drehung == nil then
+			F(wo .. ": punkt, versatz oder drehung fehlt.")
+		end
+		if s.was == "tween" and type(s.werte) == "table" and next(s.werte) == nil then
+			F(wo .. ": werte ist leer.")
+		end
+		if s.was == "lichtstimmung" then
+			if s.name == nil and s.werte == nil then
+				F(wo .. ": name (Voreinstellung) oder werte fehlt.")
+			elseif s.name ~= nil and Licht.VOREINSTELLUNGEN[s.name] == nil then
+				F(wo .. ": Licht-Voreinstellung „" .. tostring(s.name) .. "“ gibt es nicht.")
+			end
+			if type(s.werte) == "table" then
+				pruefeLichtwerte(s.werte, wo)
+			end
+		end
+		if s.anim ~= nil then
+			animSet[s.anim] = true
+		elseif s.was == "gehe" then
+			animSet["Gehen"] = true
+		end
+		-- Gibt es alles, worauf der Schritt verweist? (nur mit Szene und für die passende Seite)
+		if szene ~= nil and (seite == nil or seite == def.seite) then
+			if s.was == "kamera" and type(s.ziel) == "string" and Hilfen.marker(szene, s.ziel) == nil then
+				F(wo .. ": Kamera-Marker " .. s.ziel .. " fehlt im Ordner Kameras.")
+			end
+			for _, feld in { "blick", "folge" } do
+				if s[feld] ~= nil and not gibtFigurOderPunkt(s[feld]) then
+					F(wo .. ": " .. feld .. " = " .. tostring(s[feld]) .. " ist weder Figur noch Punkt.")
+				end
+			end
+			if s.was == "schaue" and s.ziel ~= nil and not gibtFigurOderPunkt(s.ziel) then
+				F(wo .. ": ziel = " .. tostring(s.ziel) .. " ist weder Figur noch Punkt.")
+			end
+			if type(s.figur) == "string" and Hilfen.figur(szene, s.figur) == nil then
+				F(wo .. ": Figur " .. s.figur .. " fehlt im Ordner Figuren.")
+			end
+			for _, feld in { "punkt", "punkte" } do
+				local namen = if type(s[feld]) == "table" then s[feld] else { s[feld] }
+				for _, n in namen do
+					if type(n) == "string" and Hilfen.marker(szene, n) == nil then
+						F(wo .. ": Punkt " .. n .. " fehlt im Ordner Punkte.")
+					end
+				end
+			end
+			if type(s.objekt) == "string" then
+				local obj = Hilfen.finde(szene, s.objekt)
+				if obj == nil then
+					F(wo .. ": Objekt " .. s.objekt .. " nicht gefunden (Pfad ab dem Szenen-Ordner, z. B. Set.Tuer).")
+				elseif s.was == "bewege" and obj:FindFirstChildOfClass("Humanoid") then
+					F(wo .. ": bewege ist für Requisiten – Figuren mit setze, gehe oder schaue bewegen.")
+				elseif (s.was == "text" or s.was == "zaehle") and Hilfen.textObjekt(obj) == nil then
+					F(wo .. ": in " .. s.objekt .. " gibt es kein TextLabel.")
+				elseif s.was == "pop" and not (obj:IsA("LayerCollector") or obj:IsA("GuiObject")) then
+					F(wo .. ": pop geht nur mit BillboardGui, SurfaceGui oder Frame/TextLabel – " .. s.objekt .. " ist " .. obj.ClassName .. ".")
+				elseif s.was == "tween" and s.alle ~= true and type(s.werte) == "table" then
+					for eig in s.werte do
+						local lesbar = pcall(function()
+							return (obj :: any)[eig]
+						end)
+						if not lesbar then
+							F(wo .. ": " .. obj.ClassName .. " " .. s.objekt .. " hat keine Eigenschaft „" .. tostring(eig) .. "“.")
+						end
+					end
+				end
+			end
+			if s.anim ~= nil then
+				local a, grund = Hilfen.animation(s.anim)
+				if a == nil then
+					F(wo .. ": " .. tostring(grund) .. ".")
+				end
+			end
+		end
+		return def
+	end
+
+	if type(db.schritte) == "table" then
+		for i, s in ipairs(db.schritte) do
+			local def = pruefeSchritt(s, "schritte[" .. i .. "]", true)
+			if def then
+				table.insert(plan.schritte, { t = s.t, nr = i, s = s, seite = def.seite })
+			end
+		end
+	end
+	table.sort(plan.schritte, function(a, b)
+		if a.t ~= b.t then
+			return a.t < b.t
+		end
+		return a.nr < b.nr
+	end)
+	if type(db.vorher) == "table" then
+		for i, s in ipairs(db.vorher) do
+			local def = pruefeSchritt(s, "vorher[" .. i .. "]", false)
+			if def and (s.was == "kamera" or s.was == "wackeln") then
+				F("vorher[" .. i .. "]: " .. s.was .. " gehört in schritte (erste Kamera bei t = 0).")
+			elseif def then
+				table.insert(plan.vorher, { t = 0, nr = i, s = s, seite = def.seite })
+			end
+		end
+	end
+
+	-- Ende: letzter Schritt (inklusive seiner dauer) + Nachlauf, frühestens bei laenge
+	local letztes = 0
+	for _, e in plan.schritte do
+		letztes = math.max(letztes, e.t + (tonumber(e.s.dauer) or 0))
+		if plan.laenge > 0 and e.t > plan.laenge then
+			H(string.format("Schritt %s bei t = %.2f liegt nach laenge = %.2f.", e.s.was, e.t, plan.laenge))
+		end
+	end
+	plan.ende = math.max(plan.laenge, letztes + Drehbuch.NACHLAUF)
+	if plan.laenge > 0 and plan.ende > plan.laenge + 0.01 then
+		H(string.format(
+			"Der letzte Schritt endet bei %.2f s – mit %.1f s Standbild kommt die Endklappe erst bei %.2f s statt bei laenge = %.2f s.",
+			letztes, Drehbuch.NACHLAUF, plan.ende, plan.laenge))
+	end
+
+	-- Kamera-Regeln: erste Kamera bei t = 0; Einstellung = von einem Schnitt bis zum nächsten
+	-- (kamera ohne dauer = Schnitt, mit dauer = Fahrt innerhalb der Einstellung): 8–16 Stück, je ≥ 1,2 s
+	local kam = {}
+	for _, e in plan.schritte do
+		if e.s.was == "kamera" then
+			table.insert(kam, e)
+		end
+	end
+	plan.kameras = #kam
+	if #kam == 0 or kam[1].t > 0.05 then
+		F("Der erste kamera-Schritt muss bei t = 0 stehen (erstes Bild direkt nach der Startklappe).")
+	end
+	local schnitte = {}
+	for i, e in kam do
+		local naechste = kam[i + 1]
+		e.bis = if naechste then naechste.t else plan.ende
+		if i == 1 or (tonumber(e.s.dauer) or 0) <= 0 then
+			table.insert(schnitte, e)
+		end
+	end
+	plan.einstellungen = #schnitte
+	if #kam > 0 and (#schnitte < 8 or #schnitte > 16) then
+		H(#schnitte .. " Einstellungen (Schnitte) – empfohlen sind 8 bis 16.")
+	end
+	for i, e in schnitte do
+		local naechste = schnitte[i + 1]
+		local bis = if naechste then naechste.t else plan.ende
+		if bis - e.t < Drehbuch.MIN_EINSTELLUNG - 1e-6 then
+			H(string.format("Einstellung %s ab %.2f s ist nur %.2f s lang bis zum nächsten Schnitt (mindestens %.1f s).",
+				tostring(e.s.ziel), e.t, bis - e.t, Drehbuch.MIN_EINSTELLUNG))
+		end
+	end
+
+	for a in animSet do
+		table.insert(plan.animationen, a)
+	end
+	plan.ok = #fehler == 0
+	return plan
+end
+
+-- Phase des Bildes bei Zeit t (Sekunden nach der Startklappe):
+-- "start" = Startklappe, "szene", "endklappe", "fertig". test = true: nie Endklappe/FERTIG.
+function Drehbuch.phase(t: number, ende: number, test: boolean?): string
+	if t < 0 then
+		return "start"
+	elseif test or t < ende then
+		return "szene"
+	elseif t < ende + Drehbuch.ENDKLAPPE then
+		return "endklappe"
+	end
+	return "fertig"
+end
+
+return Drehbuch
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="ModuleScript" referent="RBXE5BFBE471B80A9751E5776682FF329CB">
+				<Properties>
+					<string name="Name">Effekte</string>
+					<ProtectedString name="Source"><![CDATA[-- ReplicatedStorage.Baukasten.Effekte (ModuleScript) – Baukasten 1.0
+-- Bild-Effekte für das LocalScript Kamera (laufen beim Spieler, also genau im aufgenommenen Bild):
+-- bewege, zeige, verstecke, pop, blinken, text, zaehle, leuchten, licht, flackern, tween, partikel,
+-- lichtstimmung (und setze als Spiegel der Regie). Alles rechnet mit der Szenenzeit t – im Testmodus
+-- hält es mit der Uhr an.
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local TweenService = game:GetService("TweenService")
+local Baukasten = script.Parent -- Nachbar-Module über script.Parent: so lädt auch eine Kopie des Ordners frisch
+local Hilfen = require(Baukasten:WaitForChild("Hilfen"))
+local Licht = require(Baukasten:WaitForChild("Licht"))
+
+local Effekte = {}
+
+-- Ein laufender Effekt: bekommt die Szenenzeit, gibt true zurück, wenn er fertig ist
+type Laeufer = (t: number) -> boolean
+
+-- Wert für eine Eigenschaft passend zum aktuellen Typ umwandeln ({r, g, b} -> Color3 usw.)
+local function umwandeln(wert: any, aktuell: any): any
+	local typ = typeof(aktuell)
+	if typeof(wert) == typ then
+		return wert
+	elseif typ == "Color3" then
+		return Hilfen.farbe(wert, nil)
+	elseif type(wert) == "table" and type(wert[1]) == "number" then
+		if typ == "Vector3" and type(wert[3]) == "number" then
+			return Vector3.new(wert[1], wert[2], wert[3])
+		elseif typ == "Vector2" then
+			return Vector2.new(wert[1], wert[2] or 0)
+		elseif typ == "UDim2" then
+			return if #wert >= 4 then UDim2.new(wert[1], wert[2], wert[3], wert[4]) else UDim2.fromScale(wert[1], wert[2] or 0)
+		end
+	elseif typ == "EnumItem" and type(wert) == "string" then
+		local ok, item = pcall(function()
+			return (aktuell.EnumType :: any)[wert]
+		end)
+		return if ok then item else nil
+	end
+	return nil
+end
+
+-- Zwischenwert: Zahlen, Farben, Vektoren, UDim2 und CFrames gleiten; alles andere springt am Ende
+local function mische(von: any, nach: any, w: number, a: number): any
+	local typ = typeof(von)
+	if typ == "number" then
+		return von + (nach - von) * w
+	elseif typ == "Color3" or typ == "Vector3" or typ == "Vector2" or typ == "UDim2" or typ == "CFrame" then
+		return von:Lerp(nach, w)
+	end
+	return if a >= 1 then nach else von
+end
+
+local function anteil(t: number, t0: number, dauer: number): number
+	if dauer <= 0 then
+		return 1
+	end
+	return math.clamp((t - t0) / dauer, 0, 1)
+end
+
+local function lichtTeile(o: Instance): ({ Light }, { BasePart })
+	local lichter: { Light } = {}
+	local neon: { BasePart } = {}
+	local liste = o:GetDescendants()
+	table.insert(liste, o)
+	for _, d in liste do
+		if d:IsA("Light") then
+			table.insert(lichter, d)
+		elseif d:IsA("BasePart") and (d.Material == Enum.Material.Neon or d:GetAttribute("Regie_Neon") == true) then
+			table.insert(neon, d)
+		end
+	end
+	return lichter, neon
+end
+
+local function schalte(lichter: { Light }, neon: { BasePart }, an: boolean)
+	for _, l in lichter do
+		l.Enabled = an
+	end
+	for _, p in neon do -- Leuchtflächen gehen mit aus und an
+		p:SetAttribute("Regie_Neon", true)
+		p.Material = if an then Enum.Material.Neon else Enum.Material.SmoothPlastic
+	end
+end
+
+local MUSTER = { 0.07, 0.12, 0.05, 0.2, 0.06, 0.1, 0.04, 0.16, 0.09 } -- Flacker-Rhythmus (Sekunden)
+
+-- Neue Effekt-Steuerung für eine Szene (Workspace.Szenen.NNN)
+function Effekte.neu(szene: Instance)
+	local fx = {}
+	local objekte: { [string]: Instance } = {}
+	local herkunft: { [Instance]: Instance? } = {}
+	local laufend: { { kanal: string, f: Laeufer } } = {}
+	local aktuell: { [string]: Laeufer } = {}
+	local grund: { [Instance]: { [string]: number } } = {} -- Ausgangswerte für tween mit alle
+	local lager = ReplicatedStorage:FindFirstChild("Regie_Versteckt")
+	if lager == nil then
+		lager = Instance.new("Folder")
+		lager.Name = "Regie_Versteckt"
+		lager.Parent = ReplicatedStorage
+	end
+	local versteck = lager :: Instance
+
+	local function objekt(pfad: any): Instance?
+		if type(pfad) ~= "string" then
+			return nil
+		end
+		local o = objekte[pfad]
+		if o == nil then
+			o = Hilfen.finde(szene, pfad)
+			if o then
+				objekte[pfad] = o
+			else
+				warn("[Effekte] Objekt nicht gefunden: " .. pfad)
+			end
+		end
+		return o
+	end
+
+	-- Pfade vorab auflösen (bevor etwas versteckt wird)
+	function fx.merken(pfad: any)
+		objekt(pfad)
+	end
+
+	local function sichtbar(o: Instance, an: boolean)
+		if an then
+			local h = herkunft[o]
+			if h and o.Parent == versteck then
+				o.Parent = h
+			end
+		elseif o.Parent ~= versteck then
+			herkunft[o] = o.Parent
+			o.Parent = versteck
+		end
+	end
+
+	-- Effekt starten. Ein neuer Effekt auf demselben Kanal (z. B. gleiches Objekt) löst den alten ab.
+	-- Er wirkt sofort mit seiner Startzeit t0 – so sieht ein zweiter Effekt im selben Bild schon das
+	-- Ergebnis des ersten (z. B. erst hinspringen, dann gleiten). sofort = true (Schritte in "vorher"):
+	-- gleich den Endzustand setzen.
+	local function starte(kanal: string, f: Laeufer, sofort: boolean, t0: number)
+		aktuell[kanal] = nil
+		if f(if sofort then math.huge else t0) then
+			return -- schon fertig (dauer 0 oder vorher)
+		end
+		aktuell[kanal] = f
+		table.insert(laufend, { kanal = kanal, f = f })
+	end
+
+	local A: { [string]: (s: any, t0: number, sofort: boolean) -> () } = {}
+
+	A.zeige = function(s)
+		local o = objekt(s.objekt)
+		if o then
+			aktuell["sicht:" .. s.objekt] = nil -- ein laufendes blinken endet
+			sichtbar(o, true)
+		end
+	end
+
+	A.verstecke = function(s)
+		local o = objekt(s.objekt)
+		if o then
+			aktuell["sicht:" .. s.objekt] = nil
+			sichtbar(o, false)
+		end
+	end
+
+	-- Requisite bewegen: zu einem Punkt, um einen versatz {x, y, z} und/oder mit drehung {x, y, z} (Grad)
+	A.bewege = function(s, t0, sofort)
+		local o = objekt(s.objekt)
+		if o == nil or not (o:IsA("BasePart") or o:IsA("Model")) then
+			return
+		end
+		local von = if o:IsA("BasePart") then o.CFrame else (o :: Model):GetPivot()
+		local ziel = von
+		if s.punkt then
+			local p = Hilfen.marker(szene, s.punkt)
+			if p == nil then
+				return
+			end
+			ziel = p.CFrame
+		end
+		if s.versatz then
+			local v = s.versatz
+			ziel += if typeof(v) == "Vector3" then v else Vector3.new(v[1], v[2], v[3])
+		end
+		if s.drehung then
+			local d = s.drehung
+			local w = if typeof(d) == "Vector3" then d else Vector3.new(d[1], d[2], d[3])
+			ziel *= CFrame.Angles(math.rad(w.X), math.rad(w.Y), math.rad(w.Z))
+		end
+		local dauer = s.dauer or 1
+		local stil, richtung = Hilfen.easing(s.stil, s.richtung)
+		starte("bewege:" .. s.objekt, function(t)
+			local a = anteil(t, t0, dauer)
+			local cf = von:Lerp(ziel, TweenService:GetValue(a, stil, richtung))
+			if o:IsA("BasePart") then
+				o.CFrame = cf
+			else
+				(o :: Model):PivotTo(cf)
+			end
+			return a >= 1
+		end, sofort, t0)
+	end
+
+	-- GUI (BillboardGui/SurfaceGui/Frame) mit kleinem Hüpfer ein- oder ausblenden
+	A.pop = function(s, t0, sofort)
+		local o = objekt(s.objekt)
+		if o == nil then
+			return
+		end
+		local an = s.an ~= false
+		local ziel: GuiObject? = if o:IsA("GuiObject") then o else o:FindFirstChildWhichIsA("GuiObject")
+		local skala: UIScale? = nil
+		if ziel then
+			local alt = ziel:FindFirstChild("Regie_Pop")
+			if alt and alt:IsA("UIScale") then
+				skala = alt
+			else
+				local neu = Instance.new("UIScale")
+				neu.Name = "Regie_Pop"
+				neu.Parent = ziel
+				skala = neu
+			end
+		end
+		local function schalten(wert: boolean)
+			if o:IsA("LayerCollector") then
+				o.Enabled = wert
+			elseif o:IsA("GuiObject") then
+				o.Visible = wert
+			end
+		end
+		if an then
+			sichtbar(o, true)
+			schalten(true)
+		end
+		local dauer = s.dauer or 0.2
+		starte("pop:" .. s.objekt, function(t)
+			local a = anteil(t, t0, dauer)
+			if skala then
+				if an then -- 0 -> 1,15 -> 1
+					skala.Scale = if a < 0.6
+						then 1.15 * TweenService:GetValue(a / 0.6, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+						else 1.15 - 0.15 * TweenService:GetValue((a - 0.6) / 0.4, Enum.EasingStyle.Quad, Enum.EasingDirection.InOut)
+				else
+					skala.Scale = 1 - TweenService:GetValue(a, Enum.EasingStyle.Quad, Enum.EasingDirection.In)
+				end
+			end
+			if a >= 1 and not an then
+				schalten(false)
+			end
+			return a >= 1
+		end, sofort, t0)
+	end
+
+	-- Objekt blinken lassen (an/aus im Takt), am Ende Zustand "an" (Standard: sichtbar)
+	A.blinken = function(s, t0, sofort)
+		local o = objekt(s.objekt)
+		if o == nil then
+			return
+		end
+		local dauer = s.dauer or 1
+		local takt = math.max(s.takt or 0.5, 0.06) -- Sekunden für einmal an + aus
+		local ende = s.an ~= false
+		starte("sicht:" .. s.objekt, function(t)
+			local d = t - t0
+			if d >= dauer then
+				sichtbar(o, ende)
+				return true
+			end
+			sichtbar(o, d % takt < takt / 2)
+			return false
+		end, sofort, t0)
+	end
+
+	A.text = function(s)
+		local lbl = Hilfen.textObjekt(objekt(s.objekt))
+		if lbl == nil then
+			return
+		end
+		aktuell["text:" .. s.objekt] = nil -- ein laufendes zaehle endet
+		lbl.Text = s.text
+		local c = Hilfen.farbe(s.farbe, nil)
+		if c then
+			lbl.TextColor3 = c
+		end
+	end
+
+	A.zaehle = function(s, t0, sofort)
+		local lbl = Hilfen.textObjekt(objekt(s.objekt))
+		if lbl == nil then
+			return
+		end
+		local c = Hilfen.farbe(s.farbe, nil)
+		if c then
+			lbl.TextColor3 = c
+		end
+		local dauer = s.dauer or 1
+		starte("text:" .. s.objekt, function(t)
+			local a = anteil(t, t0, dauer)
+			lbl.Text = Hilfen.zahlText(s.von + (s.bis - s.von) * a, s.format)
+			return a >= 1
+		end, sofort, t0)
+	end
+
+	-- Umriss + Füllung (Highlight) ein-/ausblenden; puls = Sekunden je Pulsschlag (bis zum nächsten leuchten)
+	A.leuchten = function(s, t0, sofort)
+		local o = objekt(s.objekt)
+		if o == nil then
+			return
+		end
+		local an = s.an ~= false
+		local farbe = Hilfen.farbe(s.farbe, Color3.fromRGB(255, 214, 90)) :: Color3
+		local h = o:FindFirstChild("Regie_Leuchten")
+		if not (h and h:IsA("Highlight")) then
+			if not an then
+				return
+			end
+			local neu = Instance.new("Highlight")
+			neu.Name = "Regie_Leuchten"
+			neu.FillTransparency = 1
+			neu.OutlineTransparency = 1
+			neu.DepthMode = Enum.HighlightDepthMode.Occluded
+			neu.Parent = o
+			h = neu
+		end
+		local hl = h :: Highlight
+		hl.FillColor = farbe
+		hl.OutlineColor = farbe
+		if an then
+			hl.Enabled = true
+		end
+		local vonF, vonO = hl.FillTransparency, hl.OutlineTransparency
+		local zielF = if an then 1 - math.clamp(s.dichte or 0.55, 0, 1) else 1
+		local zielO = if an then 0 else 1
+		local dauer = s.dauer or 0.3
+		local puls = if an then s.puls else nil
+		starte("leuchten:" .. s.objekt, function(t)
+			local a = anteil(t, t0, dauer)
+			local f = vonF + (zielF - vonF) * a
+			if puls and puls > 0 and a >= 1 and t < math.huge then
+				local welle = 0.5 - 0.5 * math.cos((t - t0 - dauer) * 2 * math.pi / puls)
+				f = zielF + (1 - zielF) * 0.8 * welle
+			end
+			hl.FillTransparency = f
+			hl.OutlineTransparency = vonO + (zielO - vonO) * a
+			if a >= 1 and not an then
+				hl.Enabled = false
+			end
+			return a >= 1 and (puls == nil or t == math.huge)
+		end, sofort, t0)
+		local teil: BasePart? = if o:IsA("BasePart") then o -- Lampe in der Mitte (Figur: HumanoidRootPart)
+			elseif o:IsA("Model") then Hilfen.wurzel(o) or o:FindFirstChildWhichIsA("BasePart", true)
+			else o:FindFirstChildWhichIsA("BasePart", true)
+		local l = teil and teil:FindFirstChild("Regie_Licht")
+		if s.mitlicht and an and teil then
+			local pl = if l and l:IsA("PointLight") then l else Instance.new("PointLight")
+			pl.Name = "Regie_Licht"
+			pl.Color = farbe
+			pl.Range = 10
+			pl.Brightness = 2
+			pl.Shadows = false
+			pl.Enabled = true
+			pl.Parent = teil
+		elseif l and l:IsA("Light") and not an then
+			l.Enabled = false
+		end
+	end
+
+	-- Lampen (PointLight/SpotLight/SurfaceLight) und Neon-Teile in objekt: an/aus, Helligkeit, Farbe (mit dauer weich)
+	A.licht = function(s, t0, sofort)
+		local o = objekt(s.objekt)
+		if o == nil then
+			return
+		end
+		local lichter, neon = lichtTeile(o)
+		local farbe = Hilfen.farbe(s.farbe, nil)
+		local start: { { b: number, c: Color3 } } = {}
+		for i, l in lichter do
+			start[i] = { b = l.Brightness, c = l.Color }
+		end
+		if s.an == true then
+			schalte(lichter, neon, true)
+		end
+		local dauer = s.dauer or 0
+		starte("licht:" .. s.objekt, function(t)
+			local a = anteil(t, t0, dauer)
+			for i, l in lichter do
+				if s.helligkeit then
+					l.Brightness = start[i].b + (s.helligkeit - start[i].b) * a
+				end
+				if farbe then
+					l.Color = start[i].c:Lerp(farbe, a)
+				end
+			end
+			if a >= 1 and s.an == false then
+				schalte(lichter, neon, false)
+			end
+			return a >= 1
+		end, sofort, t0)
+	end
+
+	-- Lampen und Neon unregelmäßig flackern lassen; danach an (Standard) oder aus
+	A.flackern = function(s, t0, sofort)
+		local o = objekt(s.objekt)
+		if o == nil then
+			return
+		end
+		local lichter, neon = lichtTeile(o)
+		local dauer = s.dauer or 1
+		local ende = s.an ~= false
+		starte("licht:" .. s.objekt, function(t)
+			local d = t - t0
+			if d >= dauer then
+				schalte(lichter, neon, ende)
+				return true
+			end
+			local summe, i, an = 0, 0, false
+			while true do
+				i += 1
+				summe += MUSTER[(i - 1) % #MUSTER + 1]
+				if summe > d then
+					break
+				end
+				an = not an
+			end
+			schalte(lichter, neon, an)
+			return false
+		end, sofort, t0)
+	end
+
+	-- Beliebige Eigenschaften weich ändern, z. B. werte = { Transparency = 1, Size = {3, 0.1, 3} }.
+	-- alle = true: auch alle Nachkommen, die die Eigenschaft haben (ohne HumanoidRootPart). Dabei zählt
+	-- …Transparency relativ zum Ausgangswert: Unsichtbares (Hilfsteile, Text ohne Hintergrund, einzeln
+	-- versteckte Requisiten) bleibt unsichtbar, Halbdurchsichtiges (Glas) wird nie deckender als vorher.
+	A.tween = function(s, t0, sofort)
+		local o = objekt(s.objekt)
+		if o == nil or type(s.werte) ~= "table" then
+			return
+		end
+		local liste = if s.alle then o:GetDescendants() else {}
+		table.insert(liste, 1, o)
+		local ziele: { { inst: Instance, eig: string, von: any, nach: any } } = {}
+		local namen: { string } = {}
+		for eig in s.werte do
+			table.insert(namen, tostring(eig))
+		end
+		table.sort(namen)
+		for _, inst in liste do
+			if inst.Name == "HumanoidRootPart" then
+				continue
+			end
+			for eig, wert in s.werte do
+				local ok, jetzt = pcall(function()
+					return (inst :: any)[eig]
+				end)
+				if ok and jetzt ~= nil and typeof(jetzt) ~= "Instance" then
+					local nach = umwandeln(wert, jetzt)
+					if nach ~= nil and s.alle and type(nach) == "number" and string.sub(tostring(eig), -12) == "Transparency" then
+						local merk = grund[inst] or {}
+						grund[inst] = merk
+						if merk[eig] == nil then
+							merk[eig] = jetzt -- Ausgangswert beim ersten tween mit alle
+						end
+						nach = 1 - (1 - math.clamp(nach, 0, 1)) * (1 - math.clamp(merk[eig], 0, 1))
+					elseif type(nach) == "number" and grund[inst] and grund[inst][eig] ~= nil then
+						grund[inst][eig] = nach -- einzeln geändert: neuer Ausgangswert für tweens mit alle
+					end
+					if nach ~= nil then
+						table.insert(ziele, { inst = inst, eig = eig, von = jetzt, nach = nach })
+					end
+				end
+			end
+		end
+		if #ziele == 0 then
+			warn("[Effekte] tween: nichts zu ändern in " .. tostring(s.objekt))
+			return
+		end
+		local dauer = s.dauer or 0.5
+		local stil, richtung = Hilfen.easing(s.stil, s.richtung)
+		starte("tween:" .. s.objekt .. ":" .. table.concat(namen, ","), function(t)
+			local a = anteil(t, t0, dauer)
+			local w = TweenService:GetValue(a, stil, richtung)
+			for _, z in ziele do
+				pcall(function()
+					local x = mische(z.von, z.nach, w, a)
+					if z.eig == "MaxVisibleGraphemes" then
+						x = math.floor(x + 0.5) -- Schreibmaschine: ganze Zeichen
+					end
+					(z.inst :: any)[z.eig] = x
+				end)
+			end
+			return a >= 1
+		end, sofort, t0)
+	end
+
+	A.partikel = function(s)
+		local o = objekt(s.objekt)
+		if o == nil then
+			return
+		end
+		local liste = o:GetDescendants()
+		table.insert(liste, o)
+		for _, d in liste do
+			if d:IsA("ParticleEmitter") then
+				if s.an ~= nil then
+					d.Enabled = s.an
+				end
+				if s.stoss then
+					d:Emit(s.stoss)
+				end
+			elseif s.an ~= nil and (d:IsA("Fire") or d:IsA("Smoke") or d:IsA("Sparkles")) then
+				(d :: any).Enabled = s.an
+			end
+		end
+	end
+
+	-- name = Voreinstellung (alles neu), ohne name nur die werte (z. B. { ClockTime = 15 } beim Schnitt, dauer = 0)
+	A.lichtstimmung = function(s, _t0, sofort)
+		Licht.setze(s.name, s.werte, if sofort then 0 else (s.dauer or 1))
+	end
+
+	-- Spiegel von setze: die Regie (Server) setzt die Figur um, beim Spieler käme das erst ein, zwei
+	-- Bilder nach dem Schnitt an. Hier wird sie im selben Bild umgesetzt – genau wie die Regie es tut.
+	A.setze = function(s)
+		local f = Hilfen.figur(szene, s.figur)
+		local w = if f then Hilfen.wurzel(f) else nil
+		local p = Hilfen.marker(szene, s.punkt)
+		local fuss = if f then f:GetAttribute("Regie_Fuss") else nil
+		if f and w and p and type(fuss) == "number" and w.Anchored then
+			Hilfen.stelle(f, w, fuss, Hilfen.boden(p), p.CFrame.LookVector)
+		end
+	end
+
+	-- Schritt ausführen (t0 = Szenenzeit des Schritts; sofort = für "vorher")
+	function fx.ausfuehren(s: any, t0: number, sofort: boolean)
+		local aktion = A[s.was]
+		if aktion == nil then
+			return
+		end
+		local ok, err = pcall(aktion, s, t0, sofort)
+		if not ok then
+			warn(string.format("[Effekte] %s bei t = %.2f ging schief: %s", tostring(s.was), t0, tostring(err)))
+		end
+	end
+
+	-- Jedes Bild: laufende Effekte auf Zeit t bringen
+	function fx.aktualisieren(t: number)
+		for i = #laufend, 1, -1 do
+			local e = laufend[i]
+			if aktuell[e.kanal] ~= e.f then
+				table.remove(laufend, i) -- von einem neueren Effekt abgelöst
+				continue
+			end
+			local ok, fertig = pcall(e.f, t)
+			if not ok then
+				warn("[Effekte] " .. e.kanal .. ": " .. tostring(fertig))
+			end
+			if not ok or fertig then
+				table.remove(laufend, i)
+				if aktuell[e.kanal] == e.f then
+					aktuell[e.kanal] = nil
+				end
+			end
+		end
+	end
+
+	return fx
+end
+
+return Effekte
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="ModuleScript" referent="RBXA9E22C0BAE82E57E129E0930962B5F38">
+				<Properties>
+					<string name="Name">Werkzeug</string>
+					<ProtectedString name="Source"><![CDATA[-- ReplicatedStorage.Baukasten.Werkzeug (ModuleScript) – Baukasten 1.0
+-- Helfer für den Bau im Bearbeiten-Modus (execute_luau mit datamodel_type "Edit"), z. B.:
+--   local K = Instance.new("Folder")
+--   for _, m in game:GetService("ReplicatedStorage"):WaitForChild("Baukasten"):GetChildren() do
+--   	if m:IsA("ModuleScript") then m:Clone().Parent = K end
+--   end
+--   local W = require(K:WaitForChild("Werkzeug"))
+--   W.neueSzene("006"); return W.pruefe("006")
+-- (Kopien der Module sorgen dafür, dass immer der aktuelle Quelltext geladen wird; ohne die
+-- Animationen, die sonst bei jedem Aufruf mitkopiert und im Speicher behalten würden.)
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local StarterGui = game:GetService("StarterGui")
+local Players = game:GetService("Players")
+local Baukasten = script.Parent -- Nachbar-Module über script.Parent: so lädt auch eine Kopie des Ordners frisch
+local Hilfen = require(Baukasten:WaitForChild("Hilfen"))
+local Drehbuch = require(Baukasten:WaitForChild("Drehbuch"))
+
+local W = {}
+
+local function ordnerIn(parent: Instance, name: string): Instance
+	local f = parent:FindFirstChild(name)
+	if f == nil then
+		f = Instance.new("Folder")
+		f.Name = name
+		f.Parent = parent
+	end
+	return f :: Instance
+end
+
+local function nummer(nr: any): string
+	local nnn = Hilfen.nummer(nr)
+	if nnn == nil then
+		error("Szenen-Nummer von 0 bis 999 erwartet, z. B. \"006\"", 3)
+	end
+	return nnn
+end
+
+-- Ordner Workspace.Szenen.NNN mit Set, Figuren, Kameras, Punkte, Effekte (legt Fehlendes an)
+function W.neueSzene(nr: any): Instance
+	local nnn = nummer(nr)
+	local szene = ordnerIn(ordnerIn(workspace, "Szenen"), nnn)
+	for _, name in { "Set", "Figuren", "Kameras", "Punkte", "Effekte" } do
+		ordnerIn(szene, name)
+	end
+	ordnerIn(ReplicatedStorage, "Drehbuecher")
+	return szene
+end
+
+-- Objekt der Szene über seinen Pfad holen (z. B. "Set.Kabine.Anzeige"); Fehler, wenn es fehlt
+function W.objekt(nr: any, pfad: string): Instance
+	local o = Hilfen.finde(W.neueSzene(nr), pfad)
+	if o == nil then
+		error("Objekt fehlt: Workspace.Szenen." .. nummer(nr) .. "." .. pfad, 2)
+	end
+	return o
+end
+
+-- Figur der Szene holen (Model in Figuren); Fehler, wenn sie fehlt
+function W.figur(nr: any, name: string): Model
+	local m = Hilfen.figur(W.neueSzene(nr), name)
+	if m == nil then
+		error("Figur fehlt: " .. name .. " (Ordner Figuren der Szene " .. nummer(nr) .. ")", 2)
+	end
+	return m
+end
+
+-- Ursprung der Szene (X = Nummer × 1000): alles der Szene liegt höchstens ±450 Studs davon entfernt
+function W.ursprung(nr: any): CFrame
+	return Hilfen.ursprung(nummer(nr))
+end
+
+-- Marker anlegen oder verschieben: "K01" … (Kamera: CFrame = Kamerabild, Blick = LookVector)
+-- oder "P_NAME" (Punkt). fov optional (Attribut FOV am Kamera-Marker).
+function W.marker(nr: any, name: string, cf: CFrame, fov: number?): Part
+	local szene = W.neueSzene(nr)
+	local istPunkt = string.sub(name, 1, 2) == "P_"
+	if not istPunkt and not string.match(name, "^K%d%d$") then
+		error("Marker heißen K01, K02 … oder P_NAME", 2)
+	end
+	local ordner = szene:FindFirstChild(if istPunkt then "Punkte" else "Kameras") :: Instance
+	local alt = ordner:FindFirstChild(name)
+	local p: Part = if alt and alt:IsA("Part") then alt else Instance.new("Part")
+	p.Name = name
+	p.Anchored = true
+	p.CanCollide = false
+	p.CanTouch = false
+	p.CanQuery = false
+	p.CastShadow = false
+	p.Transparency = 1
+	p.Size = if istPunkt then Vector3.new(2, 0.2, 2) else Vector3.new(1, 1, 1)
+	p.CFrame = cf
+	if fov then
+		p:SetAttribute("FOV", fov)
+	end
+	p.Parent = ordner
+	return p
+end
+
+-- Punkt P_NAME auf den Boden legen; blick = Blickrichtung einer Figur, die dort steht
+function W.punkt(nr: any, name: string, boden: Vector3, blick: Vector3?): Part
+	local pos = boden + Vector3.new(0, 0.1, 0)
+	return W.marker(nr, name, CFrame.lookAt(pos, pos + Hilfen.flach(blick or Vector3.new(0, 0, -1))))
+end
+
+-- Kamera-Marker auf ein Ziel ausrichten:
+--   o.ziel      = Figur ("MAX"), Punkt ("P_BANK") oder Vector3
+--   o.winkel    = 0 von vorne (Standard), 90 von links, -90 von rechts (aus Sicht des Ziels), 180 von hinten
+--   o.abstand   = Studs (Standard 6); bei fov 50 sichtbar ≈ 0,93 × abstand hoch und 0,52 × abstand breit:
+--                 Nah (Kopf + Schultern) 3–4, Halbnah (ab Hüfte) 4–5, ganze Figur 6–7, Totale 9–16
+--   o.hoehe     = Kamera höher (+) oder tiefer (–) als der Zielpunkt (Standard 0 = Augenhöhe)
+--   o.zielhoehe = Zielpunkt höher/tiefer (Figur: Kopfmitte; Punkt: 3 Studs über dem Boden)
+--   o.bildhoehe = wo der Zielpunkt im Bild steht, von oben (Standard 0.4 – sicher im Band 15–65 %)
+--   o.fov       = Bildwinkel senkrecht (Standard 50)
+--   o.seitlich  = Kamera seitlich versetzen (Studs, + = nach rechts), z. B. über die Schulter
+--   o.vorne     = Blickrichtung des Ziels, nur nötig, wenn ziel ein Vector3 ist
+function W.kameraAuf(nr: any, name: string, o: { [string]: any }): Part
+	local szene = W.neueSzene(nr)
+	local ziel: Vector3
+	local vorne: Vector3
+	if typeof(o.ziel) == "Vector3" then
+		ziel, vorne = o.ziel, o.vorne or Vector3.new(0, 0, 1)
+	else
+		local fig = Hilfen.figur(szene, o.ziel)
+		local p = Hilfen.marker(szene, o.ziel)
+		if fig then
+			local kopf = fig:FindFirstChild("Head")
+			ziel = if kopf and kopf:IsA("BasePart") then kopf.Position else fig:GetPivot().Position
+			vorne = fig:GetPivot().LookVector
+		elseif p then
+			ziel = Hilfen.boden(p) + Vector3.new(0, 3, 0)
+			vorne = p.CFrame.LookVector
+		else
+			error("Ziel nicht gefunden: " .. tostring(o.ziel), 2)
+		end
+	end
+	ziel += Vector3.new(0, o.zielhoehe or 0, 0)
+	local richtung = CFrame.Angles(0, math.rad(o.winkel or 0), 0) * Hilfen.flach(vorne)
+	local pos = ziel + richtung * (o.abstand or 6) + Vector3.new(0, o.hoehe or 0, 0)
+	local fov = o.fov or 50
+	local cf = CFrame.lookAt(pos, ziel)
+	if o.seitlich then
+		cf *= CFrame.new(o.seitlich, 0, 0)
+	end
+	-- nach unten neigen, damit der Zielpunkt bei bildhoehe (von oben) steht statt in der Mitte
+	local neigung = math.atan((0.5 - (o.bildhoehe or 0.4)) * 2 * math.tan(math.rad(fov) / 2))
+	cf *= CFrame.Angles(-neigung, 0, 0)
+	return W.marker(nr, name, cf, fov)
+end
+
+-- Neu erzeugte Figur (z. B. von generate_avatar) in die Szene holen: umbenennen (ICH, MAX …),
+-- nach Figuren legen, Namensschild aus, Animator sicherstellen, auf einen Punkt stellen.
+function W.besetze(nr: any, model: Model, id: string, punktName: string?): Model
+	local szene = W.neueSzene(nr)
+	model.Name = id
+	model.Parent = szene:FindFirstChild("Figuren")
+	if punktName then
+		W.stelleAuf(nr, id, punktName)
+	end
+	return model
+end
+
+-- Figur auf einen Punkt stellen (Füße auf dem Boden, Blick wie der Punkt)
+function W.stelleAuf(nr: any, figurName: string, punktName: string): Model
+	local szene = W.neueSzene(nr)
+	local m = Hilfen.figur(szene, figurName)
+	local p = Hilfen.marker(szene, punktName)
+	if m == nil or p == nil then
+		error("Figur oder Punkt fehlt: " .. figurName .. " / " .. punktName, 2)
+	end
+	local hum = m:FindFirstChildOfClass("Humanoid")
+	local wurzel = Hilfen.wurzel(m)
+	if hum == nil or wurzel == nil then
+		error(figurName .. " hat keinen Humanoid oder kein HumanoidRootPart", 2)
+	end
+	hum.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None
+	hum.HealthDisplayType = Enum.HumanoidHealthDisplayType.AlwaysOff
+	if hum:FindFirstChildOfClass("Animator") == nil then
+		Instance.new("Animator").Parent = hum
+	end
+	wurzel.Anchored = true
+	Hilfen.stelle(m, wurzel, Hilfen.fussHoehe(m, wurzel), Hilfen.boden(p), p.CFrame.LookVector)
+	return m
+end
+
+-- Figur kopieren (z. B. GEIST1 aus DU) und optional auf einen Punkt stellen
+function W.klone(nr: any, figurName: string, neuName: string, punktName: string?): Model
+	local szene = W.neueSzene(nr)
+	local m = Hilfen.figur(szene, figurName)
+	if m == nil then
+		error("Figur fehlt: " .. figurName, 2)
+	end
+	local alt = Hilfen.figur(szene, neuName)
+	if alt then
+		alt:Destroy()
+	end
+	local kopie = m:Clone()
+	kopie.Name = neuName
+	kopie.Parent = m.Parent
+	if punktName then
+		W.stelleAuf(nr, neuName, punktName)
+	end
+	return kopie
+end
+
+-- Eigenen Roblox-Avatar als Figur einsetzen (nur auf ausdrücklichen Wunsch – er ist dann im
+-- öffentlichen Video zu sehen). userId = die Zahl aus dem Profil-Link roblox.com/users/<Zahl>/profile.
+-- Immer als R15, damit die Animationen passen. Klappt das im Bearbeiten-Modus nicht: generate_avatar.
+function W.eigenerAvatar(nr: any, userId: number, id: string, punktName: string?): Model
+	local beschreibung: HumanoidDescription
+	local ok, err = pcall(function()
+		beschreibung = Players:GetHumanoidDescriptionFromUserIdAsync(userId)
+	end)
+	if not ok then
+		error("Avatar-Beschreibung nicht ladbar: " .. tostring(err), 2)
+	end
+	local model: Model
+	ok, err = pcall(function()
+		model = Players:CreateHumanoidModelFromDescriptionAsync(beschreibung, Enum.HumanoidRigType.R15)
+	end)
+	if not ok then
+		error("Avatar-Modell nicht erzeugbar (im Bearbeiten-Modus?): " .. tostring(err), 2)
+	end
+	return W.besetze(nr, model, id, punktName)
+end
+
+-- Chip (Text-Schild im Raum, BillboardGui): über dem Kopf einer Figur oder an einem Teil.
+-- Aufbau: BillboardGui <name> -> Frame "Chip" (Farbe, runde Ecken) -> TextLabel "Text".
+-- Im Drehbuch: { was = "pop", objekt = "Figuren.DU.Head.<name>" } blendet ihn mit Hüpfer ein.
+--   o.farbe = Hintergrund (Standard Sicherheitsgelb), o.textfarbe (Standard schwarz),
+--   o.breite/o.hoehe = Größe in Studs (Standard 5 × 1.2), o.ueber = Studs über dem Anker
+--   (Standard: 3.2 über einem Head, sonst 0), o.vorne = true: nie von Wänden verdeckt (AlwaysOnTop)
+function W.chip(anker: Instance, name: string, text: string, o: { [string]: any }?): BillboardGui
+	local opt = o or {}
+	local teil: Instance? = anker
+	if anker:IsA("Model") then
+		teil = anker:FindFirstChild("Head") or anker.PrimaryPart or anker:FindFirstChildWhichIsA("BasePart", true)
+	end
+	if teil == nil or not teil:IsA("BasePart") then
+		error("W.chip: kein Teil zum Anhängen in " .. anker:GetFullName(), 2)
+	end
+	local istKopf = teil.Name == "Head"
+	local alt = teil:FindFirstChild(name)
+	local bb: BillboardGui = if alt and alt:IsA("BillboardGui") then alt else Instance.new("BillboardGui")
+	bb.Name = name
+	bb.Size = UDim2.fromScale(opt.breite or 5, opt.hoehe or 1.2) -- Skala = Studs
+	bb.StudsOffsetWorldSpace = Vector3.new(0, opt.ueber or (if istKopf then 3.2 else 0), 0)
+	bb.LightInfluence = 0
+	bb.AlwaysOnTop = opt.vorne == true
+	bb.MaxDistance = 1000
+	bb.Parent = teil
+	local altChip = bb:FindFirstChild("Chip")
+	local f: Frame = if altChip and altChip:IsA("Frame") then altChip else Instance.new("Frame")
+	f.Name = "Chip"
+	f.Size = UDim2.fromScale(1, 1)
+	f.BackgroundColor3 = Hilfen.farbe(opt.farbe, Color3.fromRGB(255, 212, 0)) :: Color3
+	f.BorderSizePixel = 0
+	f.Parent = bb
+	if f:FindFirstChildOfClass("UICorner") == nil then
+		local ecke = Instance.new("UICorner")
+		ecke.CornerRadius = UDim.new(0.25, 0)
+		ecke.Parent = f
+	end
+	local altText = f:FindFirstChild("Text")
+	local t: TextLabel = if altText and altText:IsA("TextLabel") then altText else Instance.new("TextLabel")
+	t.Name = "Text"
+	t.AnchorPoint = Vector2.new(0.5, 0.5)
+	t.Position = UDim2.fromScale(0.5, 0.5)
+	t.Size = UDim2.fromScale(0.92, 0.8)
+	t.BackgroundTransparency = 1
+	t.TextScaled = true
+	t.Font = Enum.Font.FredokaOne
+	t.TextColor3 = Hilfen.farbe(opt.textfarbe, Color3.new(0, 0, 0)) :: Color3
+	t.Text = text
+	t.Parent = f
+	return bb
+end
+
+-- Schild auf einer Fläche eines Teils (SurfaceGui, TextLabel heißt "Text").
+-- o.seite = "Front" (Standard), "Back", "Top" …; o.farbe = Textfarbe; o.hintergrund = Color3 oder nil (durchsichtig)
+function W.schild(teil: BasePart, name: string, text: string, o: { [string]: any }?): SurfaceGui
+	local opt = o or {}
+	local alt = teil:FindFirstChild(name)
+	local sg: SurfaceGui = if alt and alt:IsA("SurfaceGui") then alt else Instance.new("SurfaceGui")
+	sg.Name = name
+	sg.Face = (Enum.NormalId :: any)[opt.seite or "Front"]
+	sg.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud
+	sg.PixelsPerStud = 50
+	sg.LightInfluence = opt.licht or 0
+	sg.Parent = teil
+	local altText = sg:FindFirstChild("Text")
+	local t: TextLabel = if altText and altText:IsA("TextLabel") then altText else Instance.new("TextLabel")
+	t.Name = "Text"
+	t.Size = UDim2.fromScale(1, 1)
+	t.BackgroundColor3 = opt.hintergrund or Color3.new(1, 1, 1)
+	t.BackgroundTransparency = if opt.hintergrund then 0 else 1
+	t.TextScaled = true
+	t.Font = opt.schrift or Enum.Font.FredokaOne
+	t.TextColor3 = opt.farbe or Color3.new(0.1, 0.1, 0.1)
+	t.Text = text
+	t.Parent = sg
+	return sg
+end
+
+-- Bearbeiten-Ansicht auf einen Kamera-Marker stellen (danach screen_capture)
+function W.zeigeKamera(nr: any, name: string): string
+	local szene = W.neueSzene(nr)
+	local p = Hilfen.marker(szene, name)
+	if p == nil then
+		error("Kamera-Marker fehlt: " .. name, 2)
+	end
+	local cam = workspace.CurrentCamera
+	cam.CFrame = p.CFrame
+	cam.FieldOfView = tonumber(p:GetAttribute("FOV")) or 70
+	return string.format("Ansicht = %s (FOV %d). Jetzt screen_capture.", name, cam.FieldOfView)
+end
+
+-- 9:16-Vorschau im Bearbeiten-Modus (StarterGui): dunkelt alles außerhalb ab und zeigt die
+-- Bereiche für Hook-Text (oben 15 %) und Untertitel (66–98 %). Vor Play wieder ausschalten!
+function W.vorschau(an: boolean): string
+	local alt = StarterGui:FindFirstChild("Regie_Vorschau")
+	if alt then
+		alt:Destroy()
+	end
+	if not an then
+		return "Vorschau aus"
+	end
+	local sg = Instance.new("ScreenGui")
+	sg.Name = "Regie_Vorschau"
+	sg.IgnoreGuiInset = true
+	sg.ScreenInsets = Enum.ScreenInsets.None
+	sg.DisplayOrder = 999
+	local streifen = Instance.new("Frame")
+	streifen.Name = "Streifen"
+	streifen.AnchorPoint = Vector2.new(0.5, 0.5)
+	streifen.Position = UDim2.fromScale(0.5, 0.5)
+	streifen.Size = UDim2.fromScale(1, 1)
+	streifen.BackgroundTransparency = 1
+	streifen.Parent = sg
+	local seite = Instance.new("UIAspectRatioConstraint")
+	seite.AspectRatio = 9 / 16
+	seite.AspectType = Enum.AspectType.FitWithinMaxSize
+	seite.DominantAxis = Enum.DominantAxis.Height
+	seite.Parent = streifen
+	local function feld(anker: Vector2, pos: UDim2, groesse: UDim2, farbe: Color3, durch: number, text: string?)
+		local f = Instance.new("Frame")
+		f.AnchorPoint = anker
+		f.Position = pos
+		f.Size = groesse
+		f.BackgroundColor3 = farbe
+		f.BackgroundTransparency = durch
+		f.BorderSizePixel = 0
+		f.Parent = streifen
+		if text then
+			local t = Instance.new("TextLabel")
+			t.BackgroundTransparency = 1
+			t.Size = UDim2.fromScale(1, 1)
+			t.Font = Enum.Font.SourceSansBold
+			t.TextSize = 18
+			t.TextColor3 = Color3.new(1, 1, 1)
+			t.Text = text
+			t.Parent = f
+		end
+	end
+	local schwarz = Color3.new(0, 0, 0)
+	feld(Vector2.new(1, 0.5), UDim2.fromScale(0, 0.5), UDim2.fromScale(40, 40), schwarz, 0.35) -- links
+	feld(Vector2.new(0, 0.5), UDim2.fromScale(1, 0.5), UDim2.fromScale(40, 40), schwarz, 0.35) -- rechts
+	feld(Vector2.new(0.5, 1), UDim2.fromScale(0.5, 0), UDim2.fromScale(1, 40), schwarz, 0.35) -- oben
+	feld(Vector2.new(0.5, 0), UDim2.fromScale(0.5, 1), UDim2.fromScale(1, 40), schwarz, 0.35) -- unten
+	feld(Vector2.zero, UDim2.fromScale(0, 0), UDim2.fromScale(1, 0.15), Color3.fromRGB(255, 150, 0), 0.7, "Hook-Text (0–3 s)")
+	feld(Vector2.zero, UDim2.fromScale(0, 0.66), UDim2.fromScale(1, 0.32), Color3.fromRGB(0, 140, 255), 0.7, "Untertitel")
+	sg.Parent = StarterGui
+	return "Vorschau an – vor Play mit W.vorschau(false) ausschalten"
+end
+
+-- Testmodus: die Szene hält bei t = sekunden an (nil = aus). Während Play weiterschalten mit
+-- execute_luau (Server): workspace:SetAttribute("TestHalt", 5.5) – nur größere Werte; nil = bis zum Ende.
+-- Hilfslinien (Hook- und Untertitel-Bereich) im Play-Bild: W.linien(true)
+function W.halt(sekunden: number?): string
+	workspace:SetAttribute("TestHalt", sekunden)
+	return if sekunden then "TestHalt = " .. sekunden .. " s (vor der Aufnahme W.aufraeumen())" else "TestHalt aus"
+end
+
+function W.linien(an: boolean): string
+	workspace:SetAttribute("TestLinien", if an then true else nil)
+	return if an then "TestLinien an (vor der Aufnahme W.aufraeumen())" else "TestLinien aus"
+end
+
+-- Alles entfernen, was nicht in die Aufnahme gehört
+function W.aufraeumen(): string
+	for _, a in { "TestHalt", "TestLinien", "SzenenStart", "SzenenPause", "RegieFehler", "RegieStatus", "KameraZeit", "KameraStatus" } do
+		workspace:SetAttribute(a, nil)
+	end
+	W.vorschau(false)
+	workspace.CurrentCamera.FieldOfView = 70
+	return "aufgeräumt"
+end
+
+-- Prüft Ort, Baukasten, Szene und Drehbuch. Gibt einen Bericht zurück (und druckt ihn).
+function W.pruefe(nr: any): string
+	local nnn = nummer(nr)
+	local zeilen: { string } = {}
+	local nF, nH = 0, 0
+	local function F(t: string)
+		nF += 1
+		table.insert(zeilen, "FEHLER: " .. t)
+	end
+	local function H(t: string)
+		nH += 1
+		table.insert(zeilen, "HINWEIS: " .. t)
+	end
+	local function bericht(): string
+		table.insert(zeilen, 1, string.format("Prüfung Szene %s (Baukasten %s): %d Fehler, %d Hinweise", nnn, Hilfen.VERSION, nF, nH))
+		local text = table.concat(zeilen, "\n")
+		print(text)
+		return text
+	end
+
+	-- Ort
+	if Players.CharacterAutoLoads then
+		F("Players.CharacterAutoLoads ist an – ausschalten.")
+	end
+	if workspace.StreamingEnabled then
+		F("Workspace.StreamingEnabled ist an – ausschalten.")
+	end
+	if workspace:FindFirstChild("Baseplate") then
+		H("Workspace.Baseplate liegt noch da – nach ServerStorage.Vorlage verschieben.")
+	end
+	if StarterGui:FindFirstChild("Regie_Vorschau") then
+		F("Vorschau-Rahmen in StarterGui – W.vorschau(false).")
+	end
+	for _, a in { "TestHalt", "TestLinien" } do
+		if workspace:GetAttribute(a) ~= nil then
+			F("Workspace-Attribut " .. a .. " ist gesetzt – vor der Aufnahme W.aufraeumen().")
+		end
+	end
+	for _, a in { "SzenenStart", "SzenenPause", "RegieFehler", "RegieStatus", "KameraZeit", "KameraStatus" } do
+		workspace:SetAttribute(a, nil) -- Reste aus Versuchen
+	end
+	local aktiv = Hilfen.nummer(workspace:GetAttribute("AktiveSzene"))
+	if aktiv ~= nnn then
+		H("AktiveSzene ist " .. tostring(aktiv) .. " – zum Testen/Aufnehmen auf \"" .. nnn .. "\" stellen.")
+	end
+	for _, pfad in { "ServerScriptService.Regie", "StarterPlayer.StarterPlayerScripts.Kamera", "ReplicatedStorage.Baukasten.Hilfen",
+		"ReplicatedStorage.Baukasten.Drehbuch", "ReplicatedStorage.Baukasten.Licht", "ReplicatedStorage.Baukasten.Effekte",
+		"ReplicatedStorage.Baukasten.Werkzeug" } do
+		if Hilfen.finde(game, pfad) == nil then
+			F(pfad .. " fehlt.")
+		end
+	end
+	local regie, kam = Hilfen.finde(game, "ServerScriptService.Regie"), Hilfen.finde(game, "StarterPlayer.StarterPlayerScripts.Kamera")
+	if regie and regie.ClassName ~= "Script" then
+		F("ServerScriptService.Regie muss ein Script sein (ist " .. regie.ClassName .. ").")
+	end
+	if kam and kam.ClassName ~= "LocalScript" then
+		F("StarterPlayerScripts.Kamera muss ein LocalScript sein (ist " .. kam.ClassName .. ").")
+	end
+	local anims = Hilfen.finde(ReplicatedStorage, "Baukasten.Animationen")
+	for _, name in { "Gehen", "Stehen" } do
+		if anims == nil or anims:FindFirstChild(name) == nil then
+			H("Animation „" .. name .. "“ fehlt in Baukasten.Animationen (Standard-Animationen eintragen).")
+		end
+	end
+
+	-- Szene
+	local szene = Hilfen.finde(workspace, "Szenen." .. nnn)
+	if szene == nil then
+		F("Workspace.Szenen." .. nnn .. " fehlt.")
+		return bericht()
+	end
+	for _, name in { "Set", "Figuren", "Kameras", "Punkte" } do
+		if szene:FindFirstChild(name) == nil then
+			F("Ordner " .. name .. " fehlt in der Szene.")
+		end
+	end
+	for _, ordnerName in { "Kameras", "Punkte" } do
+		local ordner = szene:FindFirstChild(ordnerName)
+		for _, m in (if ordner then ordner:GetChildren() else {}) do
+			if not m:IsA("BasePart") then
+				F(ordnerName .. "." .. m.Name .. " ist kein Part.")
+			elseif m.Transparency < 1 or m.CanCollide or not m.Anchored then
+				F(ordnerName .. "." .. m.Name .. " muss unsichtbar, verankert und ohne Kollision sein.")
+			end
+			if ordnerName == "Kameras" and not string.match(m.Name, "^K%d%d$") then
+				H("Kameras." .. m.Name .. ": Kamera-Marker heißen K01, K02 …")
+			elseif ordnerName == "Punkte" and string.sub(m.Name, 1, 2) ~= "P_" then
+				H("Punkte." .. m.Name .. ": Punkte heißen P_…")
+			end
+		end
+	end
+	local figuren = szene:FindFirstChild("Figuren")
+	local anzahl = 0
+	for _, m in (if figuren then figuren:GetChildren() else {}) do
+		anzahl += 1
+		if m.Name ~= string.upper(m.Name) then
+			H("Figuren." .. m.Name .. ": Namen in GROSSBUCHSTABEN wie im Plan (ICH, MAX …).")
+		end
+		local hum = m:FindFirstChildOfClass("Humanoid")
+		if not m:IsA("Model") or hum == nil or Hilfen.wurzel(m :: Model) == nil then
+			F("Figuren." .. m.Name .. " ist kein Modell mit Humanoid und HumanoidRootPart.")
+		elseif hum.DisplayDistanceType ~= Enum.HumanoidDisplayDistanceType.None then
+			hum.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None -- Namensschild aus
+		end
+	end
+	if anzahl > 12 then
+		H(anzahl .. " Figuren – höchstens 12 pro Einstellung.")
+	end
+	local x0 = (tonumber(nnn) or 0) * 1000
+	local weit, skripte, klappe, aehnlich, toene = 0, {}, {}, {}, 0
+	local function farbeTesten(d: Instance, c: Color3, gross: boolean)
+		local m = Hilfen.magenta(c)
+		if m == "klappe" and gross then
+			table.insert(klappe, d:GetFullName())
+		elseif m then
+			table.insert(aehnlich, d:GetFullName())
+		end
+	end
+	for _, d in szene:GetDescendants() do
+		if d:IsA("BasePart") then
+			if math.abs(d.Position.X - x0) > 450 or math.abs(d.Position.Z) > 450 then
+				weit += 1
+			end
+			local s = d.Size
+			if d.Transparency < 0.8 then
+				farbeTesten(d, d.Color, math.max(s.X * s.Y, s.Y * s.Z, s.X * s.Z) >= 1)
+			end
+		elseif d:IsA("LuaSourceContainer") then
+			table.insert(skripte, d:GetFullName())
+		elseif d:IsA("Sound") then
+			toene += 1
+		elseif d:IsA("GuiObject") and d.BackgroundTransparency < 0.8 then
+			farbeTesten(d, d.BackgroundColor3, true)
+		elseif d:IsA("Highlight") then
+			farbeTesten(d, d.FillColor, true)
+		elseif d:IsA("Light") then
+			farbeTesten(d, d.Color, true)
+		end
+	end
+	if weit > 0 then
+		H(weit .. " Teile liegen mehr als 450 Studs vom Ursprung (X = " .. x0 .. ") entfernt – Szenen dürfen sich nicht überschneiden.")
+	end
+	for _, n in skripte do
+		F("Skript in der Szene (aus einem Modell?) – löschen: " .. n)
+	end
+	if toene > 0 then
+		H(toene .. " Sound-Objekte in der Szene – Szenen sind stumm, bitte löschen.")
+	end
+	for _, n in klappe do
+		F("Magenta-Fläche (verwechselbar mit der Klappe) – umfärben: " .. n)
+	end
+	for _, n in aehnlich do
+		H("Pink-/lilafarben – große Flächen vermeiden: " .. n)
+	end
+
+	-- Drehbuch (frische Kopie laden, damit Änderungen sicher ankommen)
+	local modul = Hilfen.finde(ReplicatedStorage, "Drehbuecher." .. nnn)
+	if modul == nil or not modul:IsA("ModuleScript") then
+		F("ReplicatedStorage.Drehbuecher." .. nnn .. " (ModuleScript) fehlt.")
+		return bericht()
+	end
+	local kopie = modul:Clone()
+	local ok, db = pcall(require, kopie)
+	kopie:Destroy()
+	if not ok then
+		ok, db = pcall(require, modul)
+	end
+	if not ok then
+		F("Drehbuch lädt nicht: " .. tostring(db))
+		return bericht()
+	end
+	local plan = Drehbuch.pruefen(db, szene, nil)
+	for _, t in plan.fehler do
+		F("Drehbuch: " .. t)
+	end
+	for _, t in plan.hinweise do
+		H("Drehbuch: " .. t)
+	end
+	table.insert(zeilen, string.format("Drehbuch: %d Schritte, %d Einstellungen (%d Kamera-Schritte), laenge %.2f s, Endklappe bei %.2f s.",
+		#plan.schritte, plan.einstellungen, plan.kameras, plan.laenge, plan.ende))
+	return bericht()
+end
+
+return W
+]]></ProtectedString>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Script" referent="RBX456DB4478C58D3F6F081FF367A0F8B5E">
+			<Properties>
+				<string name="Name">Regie</string>
+				<ProtectedString name="Source"><![CDATA[-- ServerScriptService.Regie (Script) – Baukasten 1.0
+-- Server-Teil der Szene: Uhr, Licht-Grundstimmung und Figuren (setzen, gehen, Animationen, schauen).
+-- Bild, Kamera, Klappen und alle Bild-Effekte macht das LocalScript StarterPlayerScripts.Kamera.
+-- Ablauf: Szene aus Workspace-Attribut "AktiveSzene" vorbereiten -> auf die Kamera warten
+-- -> "vorher" anwenden -> Workspace-Attribut "SzenenStart" (Serverzeit von t = 0) setzen
+-- -> Figuren-Schritte zur richtigen Zeit ausführen. Status steht im Workspace-Attribut
+-- "RegieStatus" (Vorbereitung, wartet auf Kamera, läuft, Testhalt, fertig, Testende, Fehler).
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local ServerStorage = game:GetService("ServerStorage")
+local RunService = game:GetService("RunService")
+local TweenService = game:GetService("TweenService")
+local Lighting = game:GetService("Lighting")
+
+local Baukasten = ReplicatedStorage:WaitForChild("Baukasten")
+local Hilfen = require(Baukasten:WaitForChild("Hilfen"))
+local Drehbuch = require(Baukasten:WaitForChild("Drehbuch"))
+local Licht = require(Baukasten:WaitForChild("Licht"))
+
+local VORLAUF = 2.0 -- Sekunden zwischen „Kamera bereit“ und t = 0 (so lange steht die Startklappe mindestens)
+
+local function log(text: string)
+	print("[Regie] " .. text)
+end
+
+local function hinweis(text: string)
+	warn("[Regie] " .. text)
+end
+
+local function abbruch(text: string)
+	warn("[Regie] FEHLER: " .. text)
+	workspace:SetAttribute("RegieStatus", "Fehler")
+	workspace:SetAttribute("RegieFehler", text)
+end
+
+workspace:SetAttribute("SzenenStart", nil)
+workspace:SetAttribute("SzenenPause", nil)
+workspace:SetAttribute("RegieFehler", nil)
+workspace:SetAttribute("RegieStatus", "Vorbereitung")
+
+-- Die Kamera (Client) meldet sich hierüber, sobald sie die Startklappe zeigt und alles geladen hat
+local alt = ReplicatedStorage:FindFirstChild("RegieBereit")
+if alt then
+	alt:Destroy()
+end
+local bereitEvent = Instance.new("RemoteEvent")
+bereitEvent.Name = "RegieBereit"
+local kameraBereit = false
+bereitEvent.OnServerEvent:Connect(function()
+	kameraBereit = true
+end)
+bereitEvent.Parent = ReplicatedStorage
+
+type Figur = {
+	name: string,
+	model: Model,
+	hum: Humanoid,
+	wurzel: BasePart,
+	animator: Animator,
+	fuss: number,
+	versatz: CFrame,
+	spuren: { [string]: AnimationTrack },
+	ruhe: AnimationTrack?,
+	unterwegs: boolean,
+}
+
+local function hauptteil()
+	-- 1) Szene und Drehbuch finden -------------------------------------------
+	local nnn = Hilfen.nummer(workspace:GetAttribute("AktiveSzene"))
+	if nnn == nil then
+		return abbruch('Workspace-Attribut "AktiveSzene" fehlt oder ist keine Nummer (z. B. "006").')
+	end
+	if workspace.StreamingEnabled then
+		return abbruch("Workspace.StreamingEnabled ist an – im Bearbeiten-Modus ausschalten (sonst fehlen Teile der Szene).")
+	end
+	local szenen = workspace:FindFirstChild("Szenen")
+	local szene = szenen and szenen:FindFirstChild(nnn)
+	if szenen == nil or szene == nil then
+		return abbruch("Szene fehlt: Workspace.Szenen." .. nnn)
+	end
+	local modul = Hilfen.finde(ReplicatedStorage, "Drehbuecher." .. nnn)
+	if modul == nil or not modul:IsA("ModuleScript") then
+		return abbruch("Drehbuch fehlt: ReplicatedStorage.Drehbuecher." .. nnn .. " (ModuleScript)")
+	end
+	local geladen, db = pcall(require, modul)
+	if not geladen then
+		return abbruch("Drehbuch " .. nnn .. " hat einen Fehler: " .. tostring(db))
+	end
+	local plan = Drehbuch.pruefen(db, szene, "server")
+	for _, h in plan.hinweise do
+		hinweis("Hinweis: " .. h)
+	end
+	if not plan.ok then
+		return abbruch(table.concat(plan.fehler, " | "))
+	end
+
+	-- 2) Andere Szenen wegräumen (nur in diesem Testlauf – die Datei bleibt unverändert)
+	local lager = Instance.new("Folder")
+	lager.Name = "Regie_Lager"
+	lager.Parent = ServerStorage
+	for _, andere in szenen:GetChildren() do
+		if andere ~= szene then
+			andere.Parent = lager
+		end
+	end
+
+	-- 3) Licht ----------------------------------------------------------------
+	Licht.setze(db.licht or "Neutral", db.lichtwerte, 0)
+	if db.unschaerfe ~= true then
+		for _, e in Lighting:GetChildren() do
+			if e:IsA("DepthOfFieldEffect") or e:IsA("BlurEffect") then
+				e.Enabled = false -- Schärfe für gut lesbare Bilder
+			end
+		end
+	end
+
+	-- 4) Figuren vorbereiten --------------------------------------------------
+	local figuren: { [string]: Figur } = {}
+	local ordner = szene:FindFirstChild("Figuren")
+	for _, m in (if ordner then ordner:GetChildren() else {}) do
+		if not m:IsA("Model") then
+			continue
+		end
+		local hum = m:FindFirstChildOfClass("Humanoid")
+		local wurzel = Hilfen.wurzel(m)
+		if hum == nil or wurzel == nil then
+			hinweis("Figur " .. m.Name .. " hat keinen Humanoid oder kein HumanoidRootPart – wird nicht gesteuert.")
+			continue
+		end
+		-- Skripte der Figur (z. B. ein eigenes Animate) abschalten: die Regie steuert alles
+		for _, d in m:GetDescendants() do
+			if d:IsA("BaseScript") then
+				d.Enabled = false
+			end
+		end
+		hum.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None -- keine Namen über den Köpfen
+		hum.HealthDisplayType = Enum.HumanoidHealthDisplayType.AlwaysOff
+		hum.BreakJointsOnDeath = false
+		hum.RequiresNeck = false
+		for _, zustand in { Enum.HumanoidStateType.FallingDown, Enum.HumanoidStateType.Ragdoll, Enum.HumanoidStateType.Dead } do
+			hum:SetStateEnabled(zustand, false)
+		end
+		local animator = hum:FindFirstChildOfClass("Animator")
+		if animator == nil then
+			animator = Instance.new("Animator")
+			animator.Parent = hum
+		end
+		local a = animator :: Animator
+		pcall(function()
+			a.PreferLodEnabled = false -- immer flüssig animieren
+		end)
+		for _, spur in a:GetPlayingAnimationTracks() do
+			spur:Stop(0)
+		end
+		-- Wurzel verankert; Körperteile, Accessoires und angeschweißte Requisiten (z. B. Handy per
+		-- WeldConstraint an der Hand) beweglich – Animationen bewegen die Gelenke, Requisiten gehen mit
+		for _, teil in m:GetDescendants() do
+			if teil:IsA("BasePart") then
+				if teil == wurzel then
+					teil.Anchored = true
+				elseif teil.Parent == m or (teil.Parent and teil.Parent:IsA("Accessory")) or #teil:GetJoints() > 0 then
+					teil.Anchored = false
+				end
+			end
+		end
+		figuren[m.Name] = {
+			name = m.Name, model = m, hum = hum, wurzel = wurzel, animator = a,
+			fuss = Hilfen.fussHoehe(m, wurzel), versatz = wurzel.CFrame:ToObjectSpace(m:GetPivot()),
+			spuren = {}, ruhe = nil, unterwegs = false,
+		}
+		m:SetAttribute("Regie_Fuss", figuren[m.Name].fuss) -- für den setze-Spiegel der Kamera
+	end
+
+	-- Animationen: Spur je Figur und Animation (einmal laden, dann wiederverwenden)
+	local gemeldet: { [string]: boolean } = {}
+	local function spurFuer(f: Figur, ref: any): AnimationTrack?
+		local schluessel = if typeof(ref) == "Instance" then ref:GetFullName() else tostring(ref)
+		local spur = f.spuren[schluessel]
+		if spur then
+			return spur
+		end
+		local anim, grund = Hilfen.animation(ref)
+		if anim == nil then
+			if not gemeldet[schluessel] then
+				gemeldet[schluessel] = true
+				hinweis(tostring(grund))
+			end
+			return nil
+		end
+		local ok, neu = pcall(function()
+			return f.animator:LoadAnimation(anim)
+		end)
+		if not ok or neu == nil then
+			hinweis(f.name .. ": Animation " .. schluessel .. " lädt nicht (" .. tostring(neu) .. ")")
+			return nil
+		end
+		f.spuren[schluessel] = neu
+		return neu
+	end
+
+	local zuLaden: { AnimationTrack } = {}
+	local function vormerken(name: any, ref: any)
+		local f = figuren[name]
+		local spur = f and spurFuer(f, ref)
+		if spur then
+			table.insert(zuLaden, spur)
+		end
+	end
+	for _, liste in { plan.vorher, plan.schritte } do
+		for _, e in liste do
+			if e.s.was == "animation" or (e.s.was == "stopp" and e.s.anim ~= nil) then
+				vormerken(e.s.figur, e.s.anim)
+			elseif e.s.was == "gehe" then
+				vormerken(e.s.figur, e.s.anim or "Gehen")
+			end
+		end
+	end
+	if db.ruhe ~= false then
+		for _, f in figuren do
+			local spur = spurFuer(f, "Stehen")
+			if spur then
+				spur.Looped = true
+				spur.Priority = Enum.AnimationPriority.Idle
+				f.ruhe = spur
+				table.insert(zuLaden, spur)
+			end
+		end
+	end
+	local frist = os.clock() + 8
+	while os.clock() < frist do
+		local alle = true
+		for _, spur in zuLaden do
+			if spur.Length <= 0 then
+				alle = false
+				break
+			end
+		end
+		if alle then
+			break
+		end
+		task.wait(0.1)
+	end
+	for _, spur in zuLaden do
+		if spur.Length <= 0 then
+			hinweis("Animation lädt nicht (Länge 0 – fremde Animation ohne Rechte?): " .. tostring(spur.Animation and spur.Animation.AnimationId))
+		end
+	end
+	for _, f in figuren do
+		local ruhe = f.ruhe
+		if ruhe then
+			ruhe:Play(0)
+			if ruhe.Length > 0 then
+				ruhe.TimePosition = math.random() * ruhe.Length -- nicht alle im Gleichtakt
+			end
+		end
+	end
+
+	local function drehe(f: Figur, richtung: Vector3, dauer: number)
+		if not f.wurzel.Anchored then
+			return
+		end
+		local start = f.wurzel.CFrame
+		local pos = start.Position
+		local ziel = CFrame.lookAt(pos, pos + Hilfen.flach(richtung, start.LookVector))
+		if dauer <= 0 then
+			f.model:PivotTo(ziel * f.versatz)
+			return
+		end
+		local t0 = os.clock()
+		repeat
+			local a = math.min((os.clock() - t0) / dauer, 1)
+			local cf = start:Lerp(ziel, TweenService:GetValue(a, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut))
+			f.model:PivotTo(cf * f.versatz)
+			if a < 1 then
+				RunService.Heartbeat:Wait()
+			end
+		until a >= 1
+	end
+
+	-- Laufende Aktions-Animationen einer Figur beenden (die Ruhe-Animation läuft weiter)
+	local function stoppeAktionen(f: Figur, blend: number, ausser: AnimationTrack?)
+		for _, spur in f.spuren do
+			if spur ~= f.ruhe and spur ~= ausser and spur.IsPlaying then
+				spur:Stop(blend)
+			end
+		end
+	end
+
+	-- 5) Aktionen der Figuren --------------------------------------------------------
+	-- Jede bekommt den Schritt s und sofort (true in "vorher": ohne Dauer, sofort fertig).
+	-- Eine neue Animation (oder gehe) beendet gehaltene/laufende Aktionen – außer mit mischen = true.
+	local aktionen: { [string]: (any, boolean) -> () } = {}
+
+	aktionen.setze = function(s, _sofort)
+		local f, p = figuren[s.figur], Hilfen.marker(szene, s.punkt)
+		if f and p then
+			local war = f.wurzel.Anchored
+			f.wurzel.Anchored = true
+			Hilfen.stelle(f.model, f.wurzel, f.fuss, Hilfen.boden(p), p.CFrame.LookVector)
+			f.wurzel.Anchored = war
+		end
+	end
+
+	aktionen.gehe = function(s, sofort)
+		local f = figuren[s.figur]
+		if f == nil then
+			return
+		end
+		local punkte: { BasePart } = {}
+		for _, n in (if type(s.punkte) == "table" then s.punkte else { s.punkt }) do
+			local p = Hilfen.marker(szene, n)
+			if p then
+				table.insert(punkte, p)
+			end
+		end
+		local letzter = punkte[#punkte]
+		if letzter == nil then
+			return
+		end
+		if sofort then
+			Hilfen.stelle(f.model, f.wurzel, f.fuss, Hilfen.boden(letzter), letzter.CFrame.LookVector)
+			return
+		end
+		if f.unterwegs then
+			hinweis(f.name .. " ist noch unterwegs – zwei gehe-Schritte überschneiden sich.")
+		end
+		f.unterwegs = true
+		local tempo = s.tempo or 8
+		local spur = spurFuer(f, s.anim or "Gehen")
+		if s.mischen ~= true then
+			stoppeAktionen(f, 0.25, spur)
+		end
+		if spur then
+			spur.Looped = true
+			spur.Priority = Enum.AnimationPriority.Movement
+			spur:Play(0.25, 1, s.animtempo or math.clamp(tempo / 12, 0.5, 1.5))
+		end
+		if s.art == "gleiten" then
+			-- verankert und gleichmäßig: exaktes Timing, keine Physik
+			for _, p in punkte do
+				local von = f.wurzel.Position
+				local ziel = Hilfen.boden(p) + Vector3.new(0, f.fuss, 0)
+				local weg = ziel - von
+				local dauer = Vector3.new(weg.X, 0, weg.Z).Magnitude / tempo
+				local blick = Hilfen.flach(weg, f.wurzel.CFrame.LookVector)
+				local t0 = os.clock()
+				repeat
+					local a = if dauer > 0 then math.min((os.clock() - t0) / dauer, 1) else 1
+					local pos = von:Lerp(ziel, a)
+					f.model:PivotTo(CFrame.lookAt(pos, pos + blick) * f.versatz)
+					if a < 1 then
+						RunService.Heartbeat:Wait()
+					end
+				until a >= 1
+			end
+		else
+			-- Humanoid:MoveTo – natürliche Schritte; braucht Boden unter den Füßen
+			f.wurzel.Anchored = false
+			pcall(function()
+				f.wurzel:SetNetworkOwner(nil)
+			end)
+			f.hum.WalkSpeed = tempo
+			for _, p in punkte do
+				local ziel = Hilfen.boden(p)
+				local rest = Vector3.new(ziel.X - f.wurzel.Position.X, 0, ziel.Z - f.wurzel.Position.Z).Magnitude
+				local bisSpaetestens = os.clock() + rest / tempo + 2
+				local erreicht = false
+				while not erreicht and os.clock() < bisSpaetestens do
+					f.hum:MoveTo(ziel)
+					local fertig = false
+					local verbindung = f.hum.MoveToFinished:Connect(function(ok)
+						fertig = true
+						erreicht = ok
+					end)
+					local bis = math.min(bisSpaetestens, os.clock() + 6) -- MoveTo gibt nach 8 s auf
+					while not fertig and os.clock() < bis do
+						RunService.Heartbeat:Wait()
+					end
+					verbindung:Disconnect()
+				end
+				if not erreicht then
+					hinweis(string.format("%s hat %s nicht rechtzeitig erreicht – wird hingestellt.", f.name, p.Name))
+					f.wurzel.Anchored = true
+					Hilfen.stelle(f.model, f.wurzel, f.fuss, ziel, f.wurzel.CFrame.LookVector)
+					f.wurzel.Anchored = false
+				end
+			end
+			f.wurzel.Anchored = true
+		end
+		if spur then
+			spur:Stop(0.25)
+		end
+		if s.ausrichten ~= false then
+			drehe(f, letzter.CFrame.LookVector, 0.35)
+		end
+		f.unterwegs = false
+	end
+
+	aktionen.animation = function(s, sofort)
+		local f = figuren[s.figur]
+		local spur = f and spurFuer(f, s.anim)
+		if spur == nil then
+			return
+		end
+		local blend = if sofort then 0 else (s.ueberblend or 0.2)
+		if s.mischen ~= true and f then
+			stoppeAktionen(f, blend, spur)
+		end
+		spur.Looped = s.schleife == true
+		spur.Priority = Enum.AnimationPriority.Action
+		spur:Play(blend, 1, s.tempo or 1)
+		if s.halten and not spur.Looped then
+			task.spawn(function() -- kurz vor dem Ende anhalten: letzte Pose bleibt stehen
+				while spur.IsPlaying and (spur.Length <= 0 or spur.TimePosition < spur.Length - 0.08) do
+					RunService.Heartbeat:Wait()
+				end
+				if spur.IsPlaying then
+					spur:AdjustSpeed(0)
+				end
+			end)
+		end
+		if s.dauer then
+			task.delay(s.dauer, function()
+				if spur.IsPlaying then
+					spur:Stop(s.ueberblend or 0.2)
+				end
+			end)
+		end
+	end
+
+	aktionen.stopp = function(s, sofort)
+		local f = figuren[s.figur]
+		if f == nil then
+			return
+		end
+		local blend = if sofort then 0 else (s.ueberblend or 0.2)
+		if s.anim ~= nil then
+			local spur = spurFuer(f, s.anim)
+			if spur then
+				spur:Stop(blend)
+			end
+		else
+			stoppeAktionen(f, blend, nil)
+		end
+	end
+
+	aktionen.schaue = function(s, sofort)
+		local f = figuren[s.figur]
+		if f == nil then
+			return
+		end
+		local andere = figuren[s.ziel]
+		local p = Hilfen.marker(szene, s.ziel)
+		local zielPos = if andere then andere.wurzel.Position elseif p then p.Position else nil
+		if zielPos == nil then
+			return
+		end
+		if f.unterwegs then
+			hinweis(f.name .. " ist unterwegs – schaue wird übersprungen.")
+			return
+		end
+		drehe(f, zielPos - f.wurzel.Position, if sofort then 0 else (s.dauer or 0.35))
+	end
+
+	local function ausfuehren(e: any, sofort: boolean)
+		local aktion = aktionen[e.s.was]
+		if aktion == nil then
+			return
+		end
+		local ok, err = pcall(aktion, e.s, sofort)
+		if not ok then
+			hinweis(string.format("Schritt %s bei t = %.2f ging schief: %s", e.s.was, e.t, tostring(err)))
+		end
+	end
+
+	-- 6) Auf die Kamera warten, Anfangszustand, Start ------------------------------------
+	workspace:SetAttribute("RegieStatus", "wartet auf Kamera")
+	local bisKamera = os.clock() + 30
+	while not kameraBereit and os.clock() < bisKamera do
+		task.wait(0.05)
+	end
+	if not kameraBereit then
+		hinweis("Keine Kamera gemeldet (mit Play starten, nicht mit Run) – die Szene startet trotzdem.")
+	end
+	for _, e in plan.vorher do
+		if e.seite == "server" then
+			ausfuehren(e, true)
+		end
+	end
+
+	-- Uhr der Szene: t = Sekunden nach der Startklappe. Testmodus: Workspace-Attribut "TestHalt"
+	-- (Zahl) hält die Uhr bei dieser Zeit an; ein größerer Wert lässt sie bis dorthin weiterlaufen,
+	-- TestHalt = nil bis zum Ende. Die Kamera rechnet mit SzenenStart/SzenenPause genauso.
+	local uhrStart = workspace:GetServerTimeNow() + VORLAUF -- Serverzeit von t = 0
+	local uhrPause: number? = nil -- angehaltene Szenenzeit
+	local test = false
+	local function jetzt(): number
+		return uhrPause or (workspace:GetServerTimeNow() - uhrStart)
+	end
+	workspace:SetAttribute("SzenenPause", nil)
+	workspace:SetAttribute("SzenenStart", uhrStart)
+	workspace:SetAttribute("RegieStatus", "läuft")
+	log(string.format("Szene %s: t = 0 in %.1f s, Endklappe bei t = %.2f s (%d Schritte).", nnn, VORLAUF, plan.ende, #plan.schritte))
+
+	local uhr = RunService.Heartbeat:Connect(function()
+		local halt = tonumber(workspace:GetAttribute("TestHalt"))
+		if (halt or workspace:GetAttribute("TestLinien") == true) and not test then
+			test = true
+			hinweis("TESTMODUS (TestHalt/TestLinien) – so eine Aufnahme nicht verwenden.")
+		end
+		local pause = uhrPause
+		if pause == nil then
+			local t = jetzt()
+			if halt and t >= halt then
+				pause = if t - halt < 0.25 then halt else t
+				uhrPause = pause
+				workspace:SetAttribute("SzenenPause", pause)
+				workspace:SetAttribute("RegieStatus", "Testhalt")
+				log(string.format("TESTHALT bei t = %.2f s (weiter: TestHalt größer setzen oder entfernen)", pause))
+			end
+		elseif halt == nil or halt > pause then
+			uhrStart = workspace:GetServerTimeNow() - pause
+			uhrPause = nil
+			workspace:SetAttribute("SzenenStart", uhrStart) -- zuerst den neuen Start, dann die Pause lösen
+			workspace:SetAttribute("SzenenPause", nil)
+			workspace:SetAttribute("RegieStatus", "läuft")
+		end
+	end)
+
+	for _, e in plan.schritte do
+		if e.seite ~= "server" then
+			continue
+		end
+		while jetzt() < e.t do
+			RunService.Heartbeat:Wait()
+		end
+		task.spawn(ausfuehren, e, false)
+	end
+	while jetzt() < plan.ende + Drehbuch.ENDKLAPPE do
+		RunService.Heartbeat:Wait()
+	end
+	uhr:Disconnect()
+	workspace:SetAttribute("RegieStatus", if test then "Testende" else "fertig")
+	log("Szene " .. nnn .. (if test then " – Testlauf beendet." else " fertig."))
+	return
+end
+
+local ok, err = pcall(hauptteil)
+if not ok then
+	abbruch("Regie-Skript: " .. tostring(err))
+end
+]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="LocalScript" referent="RBXECFB47C3DC6168644AD56C2DE5DA55E1">
+			<Properties>
+				<string name="Name">Kamera</string>
+				<ProtectedString name="Source"><![CDATA[-- StarterPlayer.StarterPlayerScripts.Kamera (LocalScript) – Baukasten 1.0
+-- Bild-Teil der Szene (läuft beim Spieler, also genau im aufgenommenen Bild):
+--   Startklappe (ganzes Bild exakt RGB 255/0/255, kein Text) bis t = 0,
+--   9:16-Balken, Kamera-Schnitte/-Fahrten, Blenden, Wackeln, alle Bild-Effekte (Modul Effekte),
+--   Endklappe (1,5 s Magenta) und danach schwarzes Bild „FERTIG – Aufnahme stoppen“.
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local StarterGui = game:GetService("StarterGui")
+local TweenService = game:GetService("TweenService")
+local UserInputService = game:GetService("UserInputService")
+local ContentProvider = game:GetService("ContentProvider")
+
+local MAGENTA = Color3.fromRGB(255, 0, 255) -- exakt so lassen: daran erkennt die Pipeline die Klappen
+local SCHWARZ = Color3.new(0, 0, 0)
+local spieler = Players.LocalPlayer
+
+-- 1) Sofort: Bildschirm-GUI mit der Startklappe ---------------------------------------
+local gui = Instance.new("ScreenGui")
+gui.Name = "Regie_Bild"
+gui.IgnoreGuiInset = true
+gui.ScreenInsets = Enum.ScreenInsets.None -- wirklich das ganze Bild, auch unter der Leiste oben
+gui.ResetOnSpawn = false
+gui.DisplayOrder = 1000
+gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+local function flaeche(name: string, farbe: Color3, z: number): Frame
+	local f = Instance.new("Frame")
+	f.Name = name
+	f.BackgroundColor3 = farbe
+	f.BackgroundTransparency = 0
+	f.BorderSizePixel = 0
+	f.Position = UDim2.fromScale(0, 0)
+	f.Size = UDim2.fromScale(1, 1)
+	f.ZIndex = z
+	f.Parent = gui
+	return f
+end
+
+local function schrift(parent: Instance, name: string, groesse: number, farbe: Color3, z: number): TextLabel
+	local t = Instance.new("TextLabel")
+	t.Name = name
+	t.BackgroundTransparency = 1
+	t.Font = Enum.Font.SourceSansBold
+	t.TextSize = groesse
+	t.TextColor3 = farbe
+	t.TextWrapped = true
+	t.ZIndex = z
+	t.Parent = parent
+	return t
+end
+
+local blende = flaeche("Blende", SCHWARZ, 10)
+blende.BackgroundTransparency = 1
+local linien = flaeche("TestLinien", SCHWARZ, 15) -- nur mit TestLinien: Hook- und Untertitel-Bereich
+linien.BackgroundTransparency = 1
+linien.Visible = false
+for _, z in { { 0, 0.15, Color3.fromRGB(255, 150, 0), "Hook-Text 0–3 s" }, { 0.66, 0.32, Color3.fromRGB(0, 140, 255), "Untertitel" } } do
+	local zone = Instance.new("Frame")
+	zone.BackgroundColor3 = z[3]
+	zone.BackgroundTransparency = 0.7
+	zone.BorderSizePixel = 0
+	zone.Position = UDim2.fromScale(0, z[1])
+	zone.Size = UDim2.fromScale(1, z[2])
+	zone.ZIndex = 16
+	zone.Parent = linien
+	local t = schrift(zone, "Text", 16, Color3.new(1, 1, 1), 17)
+	t.Size = UDim2.fromScale(1, 1)
+	t.Text = z[4]
+end
+local balken: { [string]: Frame } = {}
+for _, name in { "Links", "Rechts", "Oben", "Unten" } do
+	local b = flaeche("Balken" .. name, SCHWARZ, 20)
+	b.Size = UDim2.fromOffset(0, 0)
+	b.Visible = false
+	balken[name] = b
+end
+local testText = schrift(gui, "Testmodus", 18, Color3.fromRGB(255, 220, 0), 30)
+testText.Position = UDim2.fromOffset(8, 8)
+testText.Size = UDim2.fromOffset(280, 80)
+testText.TextXAlignment = Enum.TextXAlignment.Left
+testText.TextYAlignment = Enum.TextYAlignment.Top
+testText.Visible = false
+local klappe = flaeche("Klappe", MAGENTA, 100) -- ganzes Bild, ohne Text, ohne Rand
+local schluss = flaeche("Schluss", SCHWARZ, 110)
+schluss.Visible = false
+local schlussText = schrift(schluss, "Text", 24, Color3.new(1, 1, 1), 111)
+schlussText.AnchorPoint = Vector2.new(0.5, 0.5)
+schlussText.Position = UDim2.fromScale(0.5, 0.5)
+schlussText.Size = UDim2.fromScale(0.9, 0.3)
+schlussText.Text = "FERTIG – Aufnahme stoppen"
+
+gui.Parent = spieler:WaitForChild("PlayerGui")
+print("[Kamera] Startklappe an")
+workspace:SetAttribute("KameraStatus", "Startklappe")
+
+-- Roblox-Oberfläche und Mauszeiger ausblenden (nichts davon soll im Video sein)
+UserInputService.MouseIconEnabled = false
+task.spawn(function()
+	for _ = 1, 40 do
+		local a = pcall(function()
+			StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.All, false)
+		end)
+		local b = pcall(function()
+			StarterGui:SetCore("TopbarEnabled", false)
+		end)
+		if a and b then
+			break
+		end
+		task.wait(0.25)
+	end
+end)
+
+local fehlerGezeigt = false
+local function zeigeFehler(text: string)
+	if fehlerGezeigt then
+		return
+	end
+	fehlerGezeigt = true
+	warn("[Kamera] FEHLER: " .. text)
+	workspace:SetAttribute("KameraStatus", "Fehler")
+	pcall(function()
+		RunService:UnbindFromRenderStep("RegieKamera")
+	end)
+	klappe.Visible = false -- dunkelrot statt Magenta: so eine Aufnahme ist unbrauchbar
+	for _, b in balken do
+		b.Visible = false
+	end
+	schluss.BackgroundColor3 = Color3.fromRGB(90, 0, 0)
+	schluss.Visible = true
+	schlussText.Text = "FEHLER – nicht aufnehmen. Sag Claude Bescheid:\n" .. text
+end
+
+local function regieFehlerPruefen()
+	local f = workspace:GetAttribute("RegieFehler")
+	if type(f) == "string" and f ~= "" then
+		zeigeFehler("Regie: " .. f)
+	end
+end
+workspace:GetAttributeChangedSignal("RegieFehler"):Connect(regieFehlerPruefen)
+
+-- 9:16-Balken: alles außerhalb des mittigen 9:16-Streifens schwarz (Breite = Höhe × 9 / 16)
+local function balkenSetzen(sichtbar: boolean)
+	local g = gui.AbsoluteSize
+	local w, h = g.X, g.Y
+	if w <= 0 or h <= 0 then
+		local v = workspace.CurrentCamera.ViewportSize
+		w, h = v.X, v.Y
+	end
+	local bw, bh = w, h
+	if w / h > 9 / 16 then
+		bw = math.floor(h * 9 / 16 + 0.5)
+	else
+		bh = math.floor(w * 16 / 9 + 0.5)
+	end
+	local x0 = math.floor((w - bw) / 2)
+	local y0 = math.floor((h - bh) / 2)
+	balken.Links.Position, balken.Links.Size = UDim2.fromOffset(0, 0), UDim2.fromOffset(x0, h)
+	balken.Rechts.Position, balken.Rechts.Size = UDim2.fromOffset(x0 + bw, 0), UDim2.fromOffset(w - x0 - bw, h)
+	balken.Oben.Position, balken.Oben.Size = UDim2.fromOffset(0, 0), UDim2.fromOffset(w, y0)
+	balken.Unten.Position, balken.Unten.Size = UDim2.fromOffset(0, y0 + bh), UDim2.fromOffset(w, h - y0 - bh)
+	for _, b in balken do
+		b.Visible = sichtbar
+	end
+	linien.Position, linien.Size = UDim2.fromOffset(x0, y0), UDim2.fromOffset(bw, bh)
+end
+
+-- 2) Szene laden, Drehbuch prüfen, Kamera vorbereiten ----------------------------------
+local function hauptteil()
+	if not game:IsLoaded() then
+		game.Loaded:Wait()
+	end
+	regieFehlerPruefen()
+	local Baukasten = ReplicatedStorage:WaitForChild("Baukasten", 20)
+	if Baukasten == nil then
+		return zeigeFehler("ReplicatedStorage.Baukasten fehlt.")
+	end
+	local Hilfen = require(Baukasten:WaitForChild("Hilfen"))
+	local Drehbuch = require(Baukasten:WaitForChild("Drehbuch"))
+	local Effekte = require(Baukasten:WaitForChild("Effekte"))
+
+	local nnn = Hilfen.nummer(workspace:GetAttribute("AktiveSzene"))
+	if nnn == nil then
+		return zeigeFehler('Workspace-Attribut "AktiveSzene" fehlt (z. B. "006").')
+	end
+	local szenen = workspace:WaitForChild("Szenen", 20)
+	local szene = szenen and szenen:WaitForChild(nnn, 20)
+	local ordner = ReplicatedStorage:WaitForChild("Drehbuecher", 20)
+	local modul = ordner and ordner:WaitForChild(nnn, 20)
+	if szene == nil or modul == nil or not modul:IsA("ModuleScript") then
+		return zeigeFehler("Szene " .. nnn .. " oder ihr Drehbuch fehlt.")
+	end
+	local geladen, db = pcall(require, modul)
+	if not geladen then
+		return zeigeFehler("Drehbuch " .. nnn .. ": " .. tostring(db))
+	end
+	local plan = Drehbuch.pruefen(db, szene, "client")
+	if not plan.ok then
+		return zeigeFehler(table.concat(plan.fehler, "\n"))
+	end
+
+	-- Testmodus (TestHalt / TestLinien): keine Endklappe, Hinweis und Zeit im linken Balken
+	local test = false
+	local function testPruefen()
+		local mitLinien = workspace:GetAttribute("TestLinien") == true
+		linien.Visible = mitLinien
+		if (workspace:GetAttribute("TestHalt") ~= nil or mitLinien) and not test then
+			test = true
+			testText.Text = "TESTMODUS – nicht aufnehmen"
+			testText.Visible = true
+			warn("[Kamera] TESTMODUS – vor der Aufnahme TestHalt/TestLinien entfernen.")
+		end
+	end
+	testPruefen()
+
+	-- Kamera-Einstellungen in Reihenfolge
+	local einstellungen = {}
+	for _, e in plan.schritte do
+		if e.s.was == "kamera" then
+			local marker = Hilfen.marker(szene, e.s.ziel) :: BasePart
+			local stil, richtung = Hilfen.easing(e.s.stil, e.s.richtung)
+			table.insert(einstellungen, {
+				t = e.t, bis = e.bis or plan.ende, name = e.s.ziel, cf = marker.CFrame,
+				fov = e.s.fov or tonumber(marker:GetAttribute("FOV")) or 70,
+				dauer = e.s.dauer or 0, stil = stil, richtung = richtung, schieben = e.s.schieben or 0,
+				blick = e.s.blick, blickhoehe = e.s.blickhoehe or 0, folge = e.s.folge,
+			})
+		end
+	end
+	local clientSchritte = {}
+	local fx = Effekte.neu(szene)
+	for _, liste in { plan.vorher, plan.schritte } do
+		for _, e in liste do
+			if e.seite == "client" then
+				fx.merken(e.s.objekt) -- Pfade auflösen, solange noch nichts versteckt ist
+			end
+		end
+	end
+	for _, e in plan.schritte do
+		if e.seite == "client" or e.s.was == "setze" then -- setze: Spiegel im selben Bild wie der Schnitt
+			table.insert(clientSchritte, e)
+		end
+	end
+
+	-- Inhalte vorladen (Texturen, Meshes, Animationen), höchstens 10 s
+	local laden: { Instance } = { szene }
+	for _, ref in plan.animationen do
+		local anim = Hilfen.animation(ref)
+		if anim then
+			table.insert(laden, anim)
+		end
+	end
+	local vorgeladen = false
+	task.spawn(function()
+		pcall(function()
+			ContentProvider:PreloadAsync(laden)
+		end)
+		vorgeladen = true
+	end)
+	local bisLaden = os.clock() + 10
+	while not vorgeladen and os.clock() < bisLaden do
+		task.wait(0.1)
+	end
+
+	local kamera = workspace.CurrentCamera
+	kamera.CameraType = Enum.CameraType.Scriptable
+	kamera.CFrame = einstellungen[1].cf
+	kamera.FieldOfView = einstellungen[1].fov
+
+	-- Blende (schwarz) und Wackeln
+	local deckVon, deckNach, deckT0, deckDauer = 0, 0, 0, 0 -- Deckkraft 0 = klar, 1 = schwarz
+	local wackelT0, wackelBis, wackelStaerke = 0, -1, 0
+	local function deckkraft(t: number): number
+		if deckDauer <= 0 then
+			return deckNach
+		end
+		local a = math.clamp((t - deckT0) / deckDauer, 0, 1)
+		return deckVon + (deckNach - deckVon) * a
+	end
+
+	-- Anfangszustand aus "vorher" (z. B. Blende aus Schwarz, versteckte Objekte)
+	for _, e in plan.vorher do
+		if e.s.was == "blende" then
+			deckNach = math.clamp(e.s.nach or 1, 0, 1)
+			deckDauer = 0
+		elseif e.seite == "client" then
+			fx.ausfuehren(e.s, 0, true)
+		end
+	end
+	blende.BackgroundTransparency = 1 - deckkraft(0)
+
+	-- 3) Bereit melden und auf t = 0 warten ---------------------------------------------
+	local ev = ReplicatedStorage:WaitForChild("RegieBereit", 30)
+	if ev == nil or not ev:IsA("RemoteEvent") then
+		return zeigeFehler("Die Regie antwortet nicht – fehlt ServerScriptService.Regie?")
+	end
+	local gemeldet = workspace:GetServerTimeNow()
+	ev:FireServer()
+	workspace:SetAttribute("KameraStatus", "bereit")
+	local start = 0 -- Serverzeit von t = 0 (setzt die Regie; im Testmodus verschiebt sie ihn)
+	local bisStart = os.clock() + 45
+	while start == 0 do
+		local wert = workspace:GetAttribute("SzenenStart")
+		if type(wert) == "number" and wert > gemeldet then -- alte Werte ignorieren
+			start = wert
+		elseif fehlerGezeigt then
+			return
+		elseif os.clock() > bisStart then
+			return zeigeFehler("Die Regie startet die Szene nicht (SzenenStart fehlt).")
+		else
+			task.wait(0.03)
+		end
+	end
+
+	-- Szenenzeit wie bei der Regie: läuft ab SzenenStart, steht bei SzenenPause (Testmodus)
+	local pauseT: number? = nil
+	local startBeiPause = 0
+	local function uhr(): number
+		local s = workspace:GetAttribute("SzenenStart")
+		if type(s) == "number" and s > gemeldet then
+			start = s
+		end
+		local p = workspace:GetAttribute("SzenenPause")
+		if type(p) == "number" then
+			if pauseT == nil then
+				startBeiPause = start
+			end
+			pauseT = p
+		elseif pauseT ~= nil and start ~= startBeiPause then
+			pauseT = nil -- die Regie hat den Start verschoben: weiter
+		end
+		local angehalten = pauseT
+		if angehalten then
+			return angehalten
+		end
+		local t = workspace:GetServerTimeNow() - start
+		local halt = tonumber(workspace:GetAttribute("TestHalt"))
+		if halt and t > halt and t - halt < 0.25 then
+			t = halt -- nicht über den Halt hinaus, bis die Pause der Regie ankommt
+		end
+		return t
+	end
+
+	-- 4) Jedes Bild: Phase, Balken, Schritte, Kamera ---------------------------------------
+	local aktiv = 0
+	local vonCF, vonFOV = kamera.CFrame, kamera.FieldOfView
+	local folgeStart: Vector3? = nil
+	local naechster = 1
+	local letztePhase = ""
+	local letzteAnzeige = -1
+
+	local function zielPunkt(name: any): Vector3?
+		local f = Hilfen.figur(szene, name)
+		if f then
+			local kopf = f:FindFirstChild("Head")
+			if kopf and kopf:IsA("BasePart") then
+				return kopf.Position
+			end
+			return f:GetPivot().Position
+		end
+		local p = Hilfen.marker(szene, name)
+		return if p then p.Position else nil
+	end
+
+	local function kameraBild(t: number): (CFrame, number)
+		local k = einstellungen[math.max(aktiv, 1)]
+		if aktiv == 0 then
+			return k.cf, k.fov
+		end
+		local cf = k.cf
+		if k.folge and folgeStart then
+			local jetzt = zielPunkt(k.folge)
+			if jetzt then
+				cf = cf + (jetzt - folgeStart) -- mitfahren
+			end
+		end
+		if k.schieben ~= 0 then -- langsam heran (positiv) oder zurück (negativ) über die ganze Einstellung
+			local a = math.clamp((t - k.t) / math.max(k.bis - k.t, 0.05), 0, 1)
+			cf = cf * CFrame.new(0, 0, -k.schieben * a)
+		end
+		if k.blick then
+			local z = zielPunkt(k.blick)
+			if z then
+				cf = CFrame.lookAt(cf.Position, z + Vector3.new(0, k.blickhoehe, 0))
+			end
+		end
+		local fov = k.fov
+		if k.dauer > 0 then -- Kamerafahrt vom letzten Bild hierher
+			local a = math.clamp((t - k.t) / k.dauer, 0, 1)
+			local w = TweenService:GetValue(a, k.stil, k.richtung)
+			cf = vonCF:Lerp(cf, w)
+			fov = vonFOV + (fov - vonFOV) * w
+		end
+		return cf, fov
+	end
+
+	local function aktiviere(t: number)
+		-- Startbild einer Fahrt = Bild der bisherigen Einstellung in diesem Moment. Stimmt auch, wenn
+		-- Schnitt und Fahrt im selben Bild starten („K12 → K13, Push-in“: beide kamera-Schritte mit gleichem t).
+		local cf, fov = kameraBild(t)
+		aktiv += 1
+		local k = einstellungen[aktiv]
+		if k == nil then
+			return
+		end
+		vonCF, vonFOV = cf, fov
+		folgeStart = if k.folge then zielPunkt(k.folge) else nil
+		print(string.format("[Kamera] %6.2f s  %s%s", t, k.name, if k.dauer > 0 then " (Fahrt)" else ""))
+	end
+
+	local function ausloesen(e: any)
+		local s = e.s
+		if s.was == "kamera" then
+			aktiviere(e.t)
+		elseif s.was == "blende" then
+			deckVon, deckNach = deckkraft(e.t), math.clamp(s.nach or 1, 0, 1)
+			deckT0, deckDauer = e.t, s.dauer or 0.5
+		elseif s.was == "wackeln" then
+			wackelT0, wackelBis, wackelStaerke = e.t, e.t + (s.dauer or 0.6), s.staerke or 0.25
+		else
+			fx.ausfuehren(s, e.t, false)
+		end
+	end
+
+	local function wackeln(t: number): CFrame
+		if t >= wackelBis or wackelBis <= wackelT0 then
+			return CFrame.identity
+		end
+		local s = wackelStaerke * (1 - (t - wackelT0) / (wackelBis - wackelT0))
+		local z = t * 23
+		return CFrame.new(math.noise(z, 0.1) * s, math.noise(z, 0.5) * s, 0)
+			* CFrame.Angles(math.rad(math.noise(z, 0.9) * s * 6), math.rad(math.noise(z, 1.3) * s * 6), 0)
+	end
+
+	local function bild()
+		testPruefen()
+		local t = uhr()
+		local phase = Drehbuch.phase(t, plan.ende, test)
+		if phase ~= letztePhase then
+			letztePhase = phase
+			workspace:SetAttribute("KameraStatus", phase)
+			if phase == "szene" then
+				print(string.format("[Kamera] Startklappe aus – t = 0 (Endklappe bei %.2f s)", plan.ende))
+			elseif phase == "endklappe" then
+				print("[Kamera] Endklappe an")
+			end
+		end
+		local k = workspace.CurrentCamera
+		if k.CameraType ~= Enum.CameraType.Scriptable then
+			k.CameraType = Enum.CameraType.Scriptable
+		end
+		if phase == "fertig" then
+			klappe.Visible = false
+			balkenSetzen(false)
+			schluss.Visible = true
+			print("[Kamera] FERTIG – Aufnahme stoppen")
+			RunService:UnbindFromRenderStep("RegieKamera")
+			return
+		end
+		if test and t >= plan.ende + Drehbuch.ENDKLAPPE then
+			klappe.Visible = false
+			balkenSetzen(false)
+			schlussText.Text = "TESTMODUS beendet – so eine Aufnahme nicht hochladen"
+			schluss.Visible = true
+			workspace:SetAttribute("KameraStatus", "Testende")
+			print("[Kamera] Testlauf beendet")
+			RunService:UnbindFromRenderStep("RegieKamera")
+			return
+		end
+		klappe.Visible = phase == "start" or phase == "endklappe" -- Klappe: ganzes Bild, keine Balken
+		balkenSetzen(phase == "szene")
+		if test then
+			testText.Text = string.format("TESTMODUS – nicht aufnehmen\nt = %.2f s%s", t, if pauseT then " (Halt)" else "")
+		end
+		while naechster <= #clientSchritte and clientSchritte[naechster].t <= t do
+			ausloesen(clientSchritte[naechster])
+			naechster += 1
+		end
+		fx.aktualisieren(t)
+		local cf, fov = kameraBild(t)
+		k.CFrame = cf * wackeln(t)
+		k.FieldOfView = fov
+		blende.BackgroundTransparency = 1 - deckkraft(t)
+		if math.abs(t - letzteAnzeige) >= 0.1 then
+			letzteAnzeige = t
+			workspace:SetAttribute("KameraZeit", math.floor(t * 100) / 100)
+		end
+	end
+
+	RunService:BindToRenderStep("RegieKamera", Enum.RenderPriority.Camera.Value + 1, function()
+		local ok, err = pcall(bild)
+		if not ok then
+			zeigeFehler("Kamera: " .. tostring(err))
+		end
+	end)
+	return
+end
+
+local ok, err = pcall(hauptteil)
+if not ok then
+	zeigeFehler("Kamera-Skript: " .. tostring(err))
+end
+]]></ProtectedString>
+			</Properties>
+		</Item>
+	</Item>
+</roblox>

@@ -66,6 +66,7 @@ Achtung: Dein Repository ist **öffentlich** – jeder kann diese Videos sehen u
 herunterladen. Lade nur eigenes Gameplay ohne private Dinge hoch.
 Später mehr Gameplay: Release „gameplay“ öffnen → Stift-Symbol (Edit) → weitere Dateien
 hineinziehen → „Update release“.
+Eigene Szenen aus Roblox Studio statt Gameplay sind freiwillig – siehe K.
 
 ## B) Google-Cloud-Projekt anlegen und Abrechnung aktivieren
 
@@ -258,6 +259,31 @@ Wichtig:
    „Setz `made_for_kids` in `studio/config.json` auf `true`.“
 5. **Schau dir jedes Video kurz an**, bevor du es öffentlich stellst. Du bist für deinen
    Kanal verantwortlich.
+
+## K) Optional: Eigene Szenen aus Roblox Studio
+
+Statt Gameplay kann ein Video eine eigene, zur Geschichte gebaute Szene aus Roblox Studio
+zeigen. Das ist freiwillig – ohne Szenen läuft alles wie bisher mit Gameplay (A). Die ganze
+Anleitung steht in `studio/szenen/ANLEITUNG.md`; kurz:
+
+1. Schreib Claude in einer Sitzung in der Umgebung „youtube-agent-skill“ (dort, wo auch der
+   Tageslauf läuft – nicht im Chat, der mit Roblox Studio verbunden ist): **„Reservier
+   Geschichte NNN für Studio“** (NNN = Nummer, z. B. 006). Der Autopilot lädt diese Geschichte
+   dann nicht mit Gameplay hoch, sondern wartet auf deine Aufnahme.
+2. Bau die Szene in **Claude Desktop** mit dem Skill `roblox-szenen` nach dem Plan
+   `studio/szenen/NNN-….md` und nimm sie auf. Die magentafarbene Klappe am Anfang und am Ende
+   gehört dazu: Daran erkennt das Programm, wo die Szene beginnt und endet.
+3. Lade die Aufnahme als `NNN.mp4` (z. B. `006.mp4`) in ein GitHub-Release **„szenen“** hoch –
+   wie in A, Schritte 6–11, nur mit Tag und Titel `szenen`. Weitere Aufnahmen später: Release
+   „szenen“ öffnen → Stift-Symbol (Edit) → Dateien hineinziehen → „Update release“.
+4. Der nächste Tageslauf schneidet die Geschichte aus deiner Aufnahme. Passt etwas nicht (z. B.
+   Klappe nicht erkannt), lädt er sie nicht hoch und sagt dir, was zu tun ist. Neue Aufnahme
+   derselben Geschichte: im Release erst die alte Datei löschen (Edit → Mülleimer-Symbol), dann
+   die neue mit demselben Namen hochladen.
+5. Doch keine Szene? Schreib dort **„Gib Geschichte NNN frei“** – dann kommt sie wieder mit
+   Gameplay.
+
+Auch hier gilt: Das Repository ist öffentlich – keine privaten Dinge in den Aufnahmen.
 
 ---
 

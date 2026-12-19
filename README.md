@@ -1,12 +1,16 @@
 # YouTube Agent Skill 🎬
 
-11 Skills, mit denen Claude dir hilft, einen YouTube-Kanal zu betreiben – von der Idee bis zum fertigen Upload-Text.
-**Die Skills brauchen keinen API-Key und veröffentlichen nichts:** Jeder Skill endet mit einem Kopier-Block und der Frage „Veröffentlichen oder ändern?“.
+12 Skills, mit denen Claude dir hilft, einen YouTube-Kanal zu betreiben – von der Idee bis zum fertigen Upload-Text.
+**Die Skills brauchen keinen API-Key und veröffentlichen nichts:** Jeder YouTube-Skill (`yt-…`) endet mit einem Kopier-Block und der Frage „Veröffentlichen oder ändern?“.
 
 > **Neu: Autopilot im Ordner [`studio/`](studio/README.md).** Er macht jeden Tag automatisch ein
 > Roblox-Story-Short aus eigenem Gameplay (Trends lesen → eigene Geschichte → Computerstimme →
 > Schnitt → Upload) und lädt es auf den Kanal hoch. Er braucht eine einmalige Einrichtung mit
 > Google-Schlüsseln: [studio/SETUP.md](studio/SETUP.md).
+>
+> **Studio-Szenen (optional):** Statt Gameplay kann ein Video eine eigene Szene aus Roblox Studio
+> zeigen. Claude Desktop baut sie mit dem Skill `roblox-szenen`, du nimmst sie nur auf und lädst sie
+> hoch – Anleitung: [studio/szenen/ANLEITUNG.md](studio/szenen/ANLEITUNG.md).
 
 | Skill | Was er macht |
 |---|---|
@@ -21,6 +25,7 @@
 | `yt-chapters` | Kapitel-Zeitstempel aus Transkript, YouTube-konform |
 | `yt-channel-audit` | Komplett-Check deines Kanals mit Maßnahmenplan |
 | `yt-repurpose` | Macht aus einem Video Community-Post, Shorts-Texte, Social Posts |
+| `roblox-szenen` | Baut in Roblox Studio (über Claude Desktop) die Szene zu einer Autopilot-Geschichte und erklärt Aufnahme & Upload |
 
 ---
 

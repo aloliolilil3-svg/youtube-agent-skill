@@ -1,0 +1,2710 @@
+# KATALOG – alle Bausteine der Klötzchen-Animation
+
+_Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
+
+Stand: Ort: 11 · Requisit: 67 · Effekt: 25 · Aktion: 90 · Ausdruck: 51 · Frisur: 22 · Accessoire: 34 · Motiv: 23 · Körper: 10 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 10 · Übergang: 5
+
+Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
+
+## Orte
+
+Im Drehbuch: `"ort": "name"` oder `"ort": {"name": "…", <Parameter>}`. Spots sind feste Plätze (Stehen, Sitzen, Liegen, Ablage) – mit Name statt Koordinaten ansprechen. Richtung in Grad: 0 = schaut nach +Z (zur Standard-Kamera), 90 = nach +X (Bild rechts), 180 = weg, 270/−90 = nach −X.
+
+### `freibad`
+
+Freibad: großes Becken mit klarem Wasser und Bahnleinen, Sprungbrett, Bademeister-Hochsitz, Liegewiese mit Liegestühlen und Sonnenschirmen, Kiosk.
+
+Art: **außen** · Standardlicht: `tag` · Aliase: `schwimmbad`, `pool`, `bad`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wasserfarbe` | Farbe | `#38b6e8` |  |
+| `leinen` | true/false | `true` | Bahnleinen im Wasser |
+| `liegestuehle` | true/false | `true` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `beckenrand` | `[-2.5,0,0]` | 180° | stehen | – | am vorderen Beckenrand, schaut aufs Wasser |
+| `beckenrand_sitzen` | `[1.5,0,-0.78]` | 180° | sitzen | 0.03 | auf dem Beckenrand sitzen, Beine im Wasser (Blick übers Becken) |
+| `handtuch` | `[-1.6,0,5.2]` | 90° | liegen | 0.02 | auf dem Handtuch liegen (Kopf links) |
+| `hochsitz` | `[-10,1.85,-1.1]` | 90° | sitzen | 1.85 | Bademeister auf dem Hochsitz |
+| `kiosk` | `[10.6,0,2.6]` | -90° | stehen | – | vor dem Kiosk |
+| `leiter` | `[-8.5,0,-2.6]` | 90° | stehen | – | an der Leiter links |
+| `liegestuhl_1` | `[2.1,0,3.15]` | 0° | sitzen | 0.38 | im ersten Liegestuhl |
+| `liegestuhl_2` | `[3.6,0,3.15]` | 0° | sitzen | 0.38 | im zweiten Liegestuhl |
+| `liegewiese` | `[-3.5,0,3.5]` | 0° | stehen | – | auf der Liegewiese, Blick zur Kamera |
+| `links_aussen` | `[-24,0,1.5]` | 90° | stehen | – | außerhalb des Bildes links |
+| `rechts_aussen` | `[24,0,1.5]` | -90° | stehen | – | außerhalb des Bildes rechts |
+| `sprungbrett` | `[7,0.95,-4.5]` | -90° | stehen | – | vorn auf dem Sprungbrett, Blick übers Becken |
+| `wasser_kopf` | `[2.2,-1.25,-2.6]` | 0° | stehen | – | tief im Wasser – nur Kopf und Schultern schauen heraus |
+| `wasser_links` | `[-4.5,-1.1,-3.6]` | 20° | stehen | – | im Wasser links |
+| `wasser_mitte` | `[0,-1.1,-4.2]` | 0° | stehen | – | im Wasser, Beckenmitte (bis zur Brust im Wasser), Blick zur Kamera |
+| `wasser_rechts` | `[4.2,-1.1,-4.8]` | -20° | stehen | – | im Wasser rechts |
+| `wasser_vorn` | `[-0.8,-0.75,-2]` | 0° | stehen | – | im flachen Wasser vorn (Kinder: bis zur Brust) |
+| `wasseroberflaeche` | `[0,-0.12,-4.2]` | 0° | ablage | – | Wasseroberfläche Beckenmitte (für Effekte wie „platsch“ und schwimmende Requisiten) |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `becken` | flach über die Wasseroberfläche |
+| `himmel` | vom Becken steil in den Himmel (wer fällt herunter?) |
+| `liegewiese` | auf die Liegestühle |
+| `sprungbrett` | auf das Sprungbrett |
+| `totale` | hoch über Becken und Liegewiese |
+| `von_oben` | senkrecht von oben (alle landen im Becken) |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `kiosk_schild` | Schild über dem Kiosk (2.4 × 0.6 m), ohne Text „KIOSK“ |
+| `tafel` | Tafel am Beckenrand (1.0 × 0.7 m), ohne Text „BADEREGELN“ |
+
+### `kinderzimmer`
+
+Buntes Kinderzimmer: Bett, Schreibtisch, Spielzeugregal, Fenster, Teppich, Poster – auf Wunsch mit Geburtstags-Deko.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kids_room`, `zimmer` · Kamera bleibt im Raum: x -2.65…2.65, y 0.25…2.65, z -2.35…2.35
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wandfarbe` | Farbe | `#bfe3f2` | Wandfarbe (Tapete mit Punkten) |
+| `tapete` | `punkte` \\| `streifen` \\| `karo` \\| `keins` | `punkte` |  |
+| `bettfarbe` | Farbe | `#f6a5c0` | Bettdecke |
+| `teppichfarbe` | Farbe | `#f7cf2d` |  |
+| `geburtstag` | true/false | `true` | Geburtstags-Deko: Wimpelkette, Luftballons, Banner |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `bett_ablage` | `[-2.15,0.56,-0.4]` | 0° | ablage | – | auf der Bettdecke |
+| `bett_liegen` | `[-2.15,0,-1.25]` | 0° | liegen | 0.5 | im Bett liegen (Kopf auf dem Kissen hinten) |
+| `bett_sitzen` | `[-1.85,0,-0.9]` | 90° | sitzen | 0.5 | auf der Bettkante sitzen (Blick in den Raum) |
+| `boden` | `[-0.4,0,0.1]` | 30° | sitzen | 0 | auf dem Teppich sitzen |
+| `fenster` | `[0.8,0,-1.85]` | 180° | stehen | – | am Fenster, schaut hinaus |
+| `geschenk` | `[0.35,0,0]` | 0° | ablage | – | Boden in der Zimmermitte (für das Geburtstagsgeschenk) |
+| `mitte` | `[0.1,0,0.9]` | 0° | stehen | – | Zimmermitte auf dem Teppich, Blick zur Kamera |
+| `regal` | `[-0.75,0,-1.6]` | 180° | stehen | – | vor dem Spielzeugregal |
+| `schrank` | `[-1.6,0,1.55]` | -90° | stehen | – | vor dem Kleiderschrank |
+| `schreibtisch` | `[1.9,0,0.75]` | 90° | sitzen | 0.42 | am Schreibtisch auf dem Stuhl (Blick zur rechten Wand) |
+| `schreibtisch_ablage` | `[2.4,0.66,0.75]` | 0° | ablage | – | auf dem Schreibtisch |
+| `tuer` | `[2.2,0,1.75]` | -90° | stehen | – | gerade zur Tür hereingekommen (rechts vorn) |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `bett` | auf das Bett |
+| `fenster` | Richtung Fenster |
+| `geschenk` | von vorn auf die Zimmermitte (Geschenk) |
+| `schreibtisch` | auf den Schreibtisch |
+| `totale` | aus der vorderen rechten Ecke über das ganze Zimmer |
+| `tuer` | auf die Tür |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `banner` | Geburtstags-Banner über dem Bett (1.6 × 0.4 m; ohne Text „ALLES GUTE!“) |
+| `poster` | Poster rechts neben dem Fenster (0.6 × 0.8 m) |
+
+### `klassenzimmer`
+
+Grundschul-Klassenzimmer: Tafel mit Kreidetext, Uhr, Lehrerpult, neun Schultische, Fenster mit Sonne, Weltkarte, Regal.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `klasse`, `classroom`, `schulklasse` · Kamera bleibt im Raum: x -3.85…3.85, y 0.25…2.85, z -3.35…3.35
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wandfarbe` | Farbe | `#f3ead0` |  |
+| `uhrzeit` | Text (≤ 5 Zeichen) | `10:00` | Uhrzeit der Wanduhr über der Tafel |
+| `tischfarbe` | Farbe | `#d9b27c` |  |
+| `stuhlfarbe` | Farbe | `#e0703a` |  |
+| `hefte` | true/false | `true` | Hefte und Stifte auf den Tischen (als Teil des Raums – schweben lassen geht nur mit Requisiten) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `fenster` | `[-3.3,0,0.4]` | -90° | stehen | – | am Fenster, schaut hinaus |
+| `gang_links` | `[-1.1,0,0.6]` | 180° | stehen | – | im Gang zwischen den Tischreihen links |
+| `gang_rechts` | `[1.1,0,0.6]` | 180° | stehen | – | im Gang zwischen den Tischreihen rechts |
+| `hinten` | `[0,0,3.05]` | 180° | stehen | – | ganz hinten, Blick zur Tafel |
+| `lehrer` | `[0.9,0,-2.75]` | 0° | stehen | – | vorn an der Tafel, Blick zur Klasse |
+| `platz_1` | `[-2.2,0,-0.55]` | 180° | sitzen | 0.36 | Schülerplatz 1 (Reihe 1, links), Blick zur Tafel |
+| `platz_2` | `[0,0,-0.55]` | 180° | sitzen | 0.36 | Schülerplatz 2 (Reihe 1, Mitte), Blick zur Tafel |
+| `platz_3` | `[2.2,0,-0.55]` | 180° | sitzen | 0.36 | Schülerplatz 3 (Reihe 1, rechts), Blick zur Tafel |
+| `platz_4` | `[-2.2,0,1.1]` | 180° | sitzen | 0.36 | Schülerplatz 4 (Reihe 2, links), Blick zur Tafel |
+| `platz_5` | `[0,0,1.1]` | 180° | sitzen | 0.36 | Schülerplatz 5 (Reihe 2, Mitte), Blick zur Tafel |
+| `platz_6` | `[2.2,0,1.1]` | 180° | sitzen | 0.36 | Schülerplatz 6 (Reihe 2, rechts), Blick zur Tafel |
+| `platz_7` | `[-2.2,0,2.75]` | 180° | sitzen | 0.36 | Schülerplatz 7 (Reihe 3, links), Blick zur Tafel |
+| `platz_8` | `[0,0,2.75]` | 180° | sitzen | 0.36 | Schülerplatz 8 (Reihe 3, Mitte), Blick zur Tafel |
+| `platz_9` | `[2.2,0,2.75]` | 180° | sitzen | 0.36 | Schülerplatz 9 (Reihe 3, rechts), Blick zur Tafel |
+| `pult` | `[2.6,0.75,-2.3]` | 0° | ablage | – | auf dem Lehrerpult |
+| `pult_stuhl` | `[2.6,0,-2.95]` | 0° | sitzen | 0.45 | Lehrerstuhl hinter dem Pult |
+| `regal` | `[3.2,0,0.6]` | 90° | stehen | – | am Regal an der rechten Wand |
+| `tafel` | `[-0.6,0,-2.95]` | 180° | stehen | – | direkt an der Tafel, schreibt/zeigt |
+| `tisch_1` | `[-2.2,0.62,-1.05]` | 0° | ablage | – | auf Schultisch 1 (Stifte, Hefte) |
+| `tisch_2` | `[0,0.62,-1.05]` | 0° | ablage | – | auf Schultisch 2 (Stifte, Hefte) |
+| `tisch_3` | `[2.2,0.62,-1.05]` | 0° | ablage | – | auf Schultisch 3 (Stifte, Hefte) |
+| `tisch_4` | `[-2.2,0.62,0.6]` | 0° | ablage | – | auf Schultisch 4 (Stifte, Hefte) |
+| `tisch_5` | `[0,0.62,0.6]` | 0° | ablage | – | auf Schultisch 5 (Stifte, Hefte) |
+| `tisch_6` | `[2.2,0.62,0.6]` | 0° | ablage | – | auf Schultisch 6 (Stifte, Hefte) |
+| `tisch_7` | `[-2.2,0.62,2.25]` | 0° | ablage | – | auf Schultisch 7 (Stifte, Hefte) |
+| `tisch_8` | `[0,0.62,2.25]` | 0° | ablage | – | auf Schultisch 8 (Stifte, Hefte) |
+| `tisch_9` | `[2.2,0.62,2.25]` | 0° | ablage | – | auf Schultisch 9 (Stifte, Hefte) |
+| `tuer` | `[3.4,0,2.6]` | -90° | stehen | – | gerade zur Tür hereingekommen (rechts hinten) |
+| `vorn_mitte` | `[0,0,-1.9]` | 0° | stehen | – | vorn vor der Klasse, Blick zu den Kindern |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `fenster` | zur Fensterseite (Gegenlicht) |
+| `klasse` | von der Tafel auf die Gesichter der Kinder |
+| `tafel` | aus der Klasse auf Tafel und Lehrkraft |
+| `totale` | von hinten rechts über die Klasse zur Tafel |
+| `uhr` | auf die Uhr über der Tafel |
+| `von_oben` | von der Decke herab auf die Tische |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `plakat` | Plakat an der rechten Wand (1.0 × 0.7 m) |
+| `tafel` | die grüne Tafel (3.2 × 1.25 m) – Kreideschrift, z. B. „2 + 2 = ?“ |
+
+### `kueche`
+
+Familienküche: Küchenzeile mit Herd und Spüle unter dem Fenster, Kühlschrank-Ecke, Esstisch mit vier Stühlen, Hängelampe.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kitchen`, `kuechenzimmer` · Kamera bleibt im Raum: x -3.05…3.05, y 0.25…2.75, z -2.65…2.65
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wandfarbe` | Farbe | `#f6e7c8` | Wandfarbe |
+| `schrankfarbe` | Farbe | `#9fd3c7` | Küchenschränke |
+| `fliesenfarbe` | Farbe | `#ffffff` | Fliesenspiegel |
+| `bodenfarbe` | Farbe | `#e2d6c2` | Bodenfliesen |
+| `kuehlschrank` | true/false | `true` | Kühlschrank in der Ecke (false = Ecke frei, z. B. für ein Kühlschrank-Haustier) |
+| `kuehlschrankfarbe` | Farbe | `#e9f1f4` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `arbeitsplatte` | `[1.85,0.95,-2.45]` | 0° | ablage | – | Arbeitsplatte rechts vom Herd (Toaster, Kuchen …) |
+| `arbeitsplatte_links` | `[-1.15,0.95,-2.45]` | 0° | ablage | – | Arbeitsplatte links neben der Spüle |
+| `boden` | `[-1.2,0,1.4]` | 30° | sitzen | 0 | auf dem Küchenboden sitzen |
+| `herd` | `[1.05,0,-1.75]` | 180° | stehen | – | am Herd |
+| `kuehlschrank` | `[-2.55,0,-1.25]` | 180° | stehen | – | vor dem Kühlschrank, schaut hinein |
+| `kuehlschrank_ecke` | `[-2.55,0,-2.4]` | 0° | ablage | – | Platz des Kühlschranks (für ein Kühlschrank-Requisit oder -Haustier) |
+| `mitte` | `[-0.9,0,0.7]` | 0° | stehen | – | freie Fläche vorn links, Blick zur Kamera |
+| `neben_kuehlschrank` | `[-1.7,0,-1.3]` | -60° | stehen | – | neben der Kühlschrank-Ecke, schräg zur Kamera |
+| `spuele` | `[-0.5,0,-1.75]` | 180° | stehen | – | an der Spüle unter dem Fenster |
+| `stuhl_hinten_links` | `[0.45,0,-0.3]` | 0° | sitzen | 0.45 | Stuhl hinter dem Tisch links (Blick zur Kamera) |
+| `stuhl_hinten_rechts` | `[1.15,0,-0.3]` | 0° | sitzen | 0.45 | Stuhl hinter dem Tisch rechts (Blick zur Kamera) |
+| `stuhl_links` | `[-0.32,0,0.3]` | 90° | sitzen | 0.45 | Stuhl am linken Tischende |
+| `stuhl_rechts` | `[1.92,0,0.3]` | -90° | sitzen | 0.45 | Stuhl am rechten Tischende |
+| `tisch` | `[0.8,0.75,0.3]` | 0° | ablage | – | auf dem Esstisch |
+| `tuer` | `[2.6,0,1.75]` | -90° | stehen | – | gerade zur Tür hereingekommen (rechts vorn) |
+| `vorn` | `[0.6,0,1.6]` | 0° | stehen | – | vorn vor dem Tisch |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `kuechenzeile` | auf Herd, Spüle und Fenster |
+| `kuehlschrank` | auf die Kühlschrank-Ecke |
+| `tisch` | frontal auf den Esstisch |
+| `totale` | von vorn über die ganze Küche: Kühlschrank-Ecke, Küchenzeile, Esstisch |
+| `tuer` | auf die Tür |
+| `von_oben` | von der Decke herab |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `kalender` | Wandkalender rechts neben dem Fenster (0.5 × 0.6 m) |
+| `zettel` | Zettel an der Kühlschranktür (0.3 × 0.4 m), z. B. „Nicht füttern!“ |
+
+### `marktplatz`
+
+Autofreier Marktplatz: Kopfsteinpflaster, Brunnen, Rathaus mit Uhrturm, bunte Giebelhäuser, Marktstände, Café, Wimpelketten.
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `marktplatz_stadt`, `market_square`, `platz`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `uhrzeit` | Text (≤ 5 Zeichen) | `10:00` | Uhrzeit der Rathausuhr |
+| `wimpel` | true/false | `true` | Wimpelketten über dem Platz |
+| `marktstaende` | true/false | `true` |  |
+| `tauben` | true/false | `true` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `bank` | `[-5.2,0,6.65]` | 0° | sitzen | 0.45 | Bank vorn links |
+| `brunnen` | `[1.6,0,-0.4]` | -20° | stehen | – | vor dem Brunnen, Blick zur Kamera |
+| `brunnenrand` | `[0,0,-1.2]` | 0° | sitzen | 0.5 | vorn auf dem Brunnenrand sitzen (Blick zur Kamera) |
+| `cafe_tisch` | `[9.3,0,-3.8]` | 90° | sitzen | 0.45 | am Cafétisch sitzen |
+| `cafe_tisch2` | `[10.7,0,-3.8]` | -90° | sitzen | 0.45 | am Cafétisch gegenüber |
+| `eiswagen_platz` | `[6.5,0,0.5]` | 90° | ablage | – | Stellplatz für den Eiswagen (Requisit „eiswagen“, Fenster zur Kamera) |
+| `links_aussen` | `[-26,0,4]` | 90° | stehen | – | außerhalb des Bildes links |
+| `marktstand` | `[-7.9,0,-3.4]` | -90° | stehen | – | vor dem Obststand (Kunde) |
+| `platz_links` | `[-9,0,3.5]` | 90° | stehen | – | linke Platzseite, Blick nach rechts (Start einer Verfolgung) |
+| `platz_mitte` | `[0,0,3]` | 0° | stehen | – | Platzmitte vor dem Brunnen, Blick zur Kamera |
+| `platz_rechts` | `[9,0,3.5]` | -90° | stehen | – | rechte Platzseite, Blick nach links |
+| `rathaus_tuer` | `[0,0,-12.6]` | 0° | stehen | – | vor der Rathaustür |
+| `rechts_aussen` | `[26,0,4]` | -90° | stehen | – | außerhalb des Bildes rechts |
+| `verkaeufer` | `[-10.35,0,-3.4]` | 90° | stehen | – | hinter dem Obststand (Verkäufer) |
+| `vor_eiswagen` | `[6.5,0,2.8]` | 180° | stehen | – | vor dem Verkaufsfenster des Eiswagens |
+| `vorn` | `[0,0,8]` | 0° | stehen | – | vorn auf dem Platz |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `brunnen` | auf den Brunnen |
+| `cafe` | auf das Café |
+| `platz` | flach über den ganzen Platz zum Rathaus |
+| `quer` | quer über den Platz (gut für Verfolgungsjagden) |
+| `rathaus` | hinauf zum Rathaus und zur Uhr |
+| `totale` | hoch über den Platz mit Brunnen und Rathaus |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `cafe_schild` | Schild über dem Café (3 × 0.6 m), ohne Text „CAFÉ“ |
+| `marktstand_schild` | Schild am Obststand (1.4 × 0.45 m), ohne Text „FRISCH!“ |
+| `rathaus_schild` | Schild über den Rathaus-Arkaden (5 × 0.9 m), ohne Text „RATHAUS“ |
+
+### `park`
+
+Stadtpark mit Ententeich (auch gefroren), Holzsteg, Bänken, Kiesweg, Bäumen und Spielplatz.
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `stadtpark`, `ententeich`, `teich`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `teich` | `wasser` \\| `eis` | `wasser` | Teich mit Wasser oder zugefroren (Eisfläche zum Schlittschuhfahren) |
+| `enten` | ganze Zahl (≥ 0, ≤ 6) | `3` | feste Enten auf dem Teich (bewegte Enten: Requisit „ente“) |
+| `seerosen` | true/false | `true` | Seerosen auf dem Wasser (nicht bei Eis) |
+| `spielplatz` | true/false | `true` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `auf_dem_eis` | `[-1.2,0.04,-3.6]` | 0° | stehen | – | auf dem Teich stehen – nur mit "teich": "eis"! |
+| `auf_dem_eis2` | `[1.4,0.04,-4.6]` | -30° | stehen | – | auf dem Teich, zweiter Platz – nur mit "teich": "eis"! |
+| `bank_links` | `[-4,0,0.85]` | 0° | sitzen | 0.45 | Bank links (Teich im Rücken, Blick zur Kamera) |
+| `bank_links2` | `[-3.3,0,0.85]` | 0° | sitzen | 0.45 | Bank links, zweiter Platz |
+| `bank_rechts` | `[5.6,0,0.85]` | 0° | sitzen | 0.45 | Bank rechts |
+| `baum` | `[-9.6,0,0.2]` | 60° | stehen | – | unter dem großen Baum links |
+| `links_aussen` | `[-24,0,2.5]` | 90° | stehen | – | außerhalb des Bildes links (zum Hereinlaufen) |
+| `rechts_aussen` | `[24,0,2.5]` | -90° | stehen | – | außerhalb des Bildes rechts (zum Hereinlaufen) |
+| `rutsche_oben` | `[10,1.5,-4.3]` | 0° | stehen | – | oben auf der Rutsche |
+| `rutsche_unten` | `[10,0,-1.4]` | 0° | stehen | – | am Ende der Rutsche |
+| `sandkasten` | `[8.2,0,-0.6]` | 20° | sitzen | 0.08 | im Sandkasten sitzen |
+| `schaukel` | `[12.5,0,-1.95]` | 0° | sitzen | 0.48 | auf der Schaukel (linker Sitz) |
+| `steg` | `[2.6,0.22,-1.2]` | 180° | stehen | – | auf dem Holzsteg |
+| `steg_ende` | `[2.6,0.22,-3.2]` | 180° | stehen | – | am Ende des Stegs, Blick über den Teich |
+| `steg_sitzen` | `[2.6,0.22,-3.4]` | 180° | sitzen | 0.22 | vorn auf der Stegkante sitzen, Beine über dem Wasser (Blick über den Teich) |
+| `teich_mitte` | `[0,0.03,-4]` | 0° | ablage | – | Mitte des Teichs (für Effekte wie „frost“ oder Enten-Requisiten) |
+| `teich_ufer` | `[-2.2,0,-0.1]` | 180° | stehen | – | am Teichufer, schaut aufs Wasser |
+| `teich_ufer_rechts` | `[5.2,0,-2.6]` | -120° | stehen | – | am rechten Teichufer |
+| `weg_links` | `[-8,0,2.5]` | 90° | stehen | – | Kiesweg links, Blick nach rechts |
+| `weg_mitte` | `[0,0,2.5]` | 0° | stehen | – | Kiesweg Mitte, Blick zur Kamera (Teich dahinter) |
+| `weg_rechts` | `[8,0,2.5]` | -90° | stehen | – | Kiesweg rechts, Blick nach links |
+| `wiese` | `[-7.5,0,-1.5]` | 30° | stehen | – | auf der Wiese links vom Teich |
+| `wiese_sitzen` | `[-7.8,0,-0.8]` | 20° | sitzen | 0 | im Gras sitzen |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `bank` | auf die linke Bank mit Teich dahinter |
+| `eis` | flach über den (gefrorenen) Teich |
+| `spielplatz` | auf den Spielplatz |
+| `steg` | auf den Steg |
+| `teich` | vom Weg über den ganzen Teich |
+| `totale` | hoch von vorn rechts über Weg, Bänke und Teich |
+| `von_oben` | senkrecht von oben |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `schild` | Holzschild am Weg (1.2 × 0.6 m), ohne Text „ENTENTEICH“ |
+
+### `schulhof`
+
+Schulhof mit Fußballfeld und zwei Toren, Backstein-Schulhaus mit Schild und Uhr, Bänke, Bäume, Fahrräder, Zaun.
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `pausenhof`, `schoolyard`, `bolzplatz`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schulname` | Text (≤ 30 Zeichen) | `GRUNDSCHULE` | Text des Schulschilds, wenn kein Text im Drehbuch steht |
+| `uhrzeit` | Text (≤ 5 Zeichen) | `10:00` |  |
+| `wandfarbe` | Farbe | `#c0674f` | Backstein des Schulhauses |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `anstoss` | `[0,0,1]` | 0° | stehen | – | Anstoßpunkt in der Feldmitte, Blick zur Kamera |
+| `anstoss_ball` | `[0.45,0.01,1.2]` | 0° | ablage | – | Ball am Anstoßpunkt |
+| `bank` | `[-12.9,0,-2.6]` | 90° | sitzen | 0.45 | Bank links am Rand (Blick aufs Feld) |
+| `basketball` | `[11.6,0,3.2]` | 90° | stehen | – | unter dem Basketballkorb |
+| `baum` | `[12.2,0,-5.2]` | -120° | stehen | – | unter dem Baum rechts |
+| `eingang` | `[0,0,-8.4]` | 0° | stehen | – | vor dem Schuleingang |
+| `elfmeter_links` | `[-5.5,0,1]` | -90° | stehen | – | Elfmeterpunkt vor dem linken Tor (schießt nach links) |
+| `elfmeter_rechts` | `[5.5,0,1]` | 90° | stehen | – | Elfmeterpunkt vor dem rechten Tor (schießt nach rechts) |
+| `fahrraeder` | `[-10.8,0,-7.2]` | 180° | stehen | – | am Fahrradständer |
+| `feld_links` | `[-3.5,0,2.5]` | 60° | stehen | – | linke Feldhälfte |
+| `feld_rechts` | `[3.5,0,2.5]` | -60° | stehen | – | rechte Feldhälfte |
+| `himmel_hoelle` | `[-5.8,0,-6.6]` | 0° | stehen | – | auf dem Himmel-und-Hölle-Feld |
+| `links_aussen` | `[-26,0,2]` | 90° | stehen | – | außerhalb des Bildes links |
+| `rechts_aussen` | `[26,0,2]` | -90° | stehen | – | außerhalb des Bildes rechts |
+| `seitenlinie` | `[0,0,7.3]` | 180° | stehen | – | an der Seitenlinie vorn, schaut aufs Feld |
+| `tor_links` | `[-8.4,0,1]` | 90° | stehen | – | im linken Tor (Torwart, Blick zum Feld) |
+| `tor_rechts` | `[8.4,0,1]` | -90° | stehen | – | im rechten Tor (Torwart, Blick zum Feld) |
+| `treppe` | `[1.2,0.3,-9.35]` | 0° | sitzen | 0.3 | auf der Eingangstreppe sitzen |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `feld` | flach über das Spielfeld zur Schule |
+| `himmel` | steil nach oben in den Himmel (Ball fliegt davon) |
+| `schule` | hinauf zum Schulhaus mit Schild und Uhr |
+| `tor` | hinter dem rechten Tor aufs Feld |
+| `totale` | hoch über Feld und Schulhaus |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `schulschild` | Schild über dem Eingang (5 × 0.8 m), ohne Text der Parameter „schulname“ |
+
+### `stadt_luftbild`
+
+Die ganze Klötzchenstadt aus der Luft: Straßenraster, bunte Häuser, Park mit Teich, Schule, Marktplatz, Kirche, Fluss – mit Spots in 30 m Höhe für schwebende Figuren.
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `luftbild`, `stadt_von_oben`, `ueber_der_stadt`, `aerial`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wolken` | true/false | `true` | Wolken auf Flughöhe |
+| `autos` | true/false | `true` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `freibad` | `[36,0,41]` | 0° | stehen | – | unten am Freibad |
+| `liegestuhl_luft` | `[8.5,30,-2.5]` | -30° | sitzen | 30.38 | im schwebenden Liegestuhl (Requisit „liegestuhl“ mit "pos": [8.5, 30, -2.5], "richtung": -30) |
+| `liegestuhl_platz` | `[8.5,30,-2.5]` | -30° | ablage | – | Platz für den schwebenden Liegestuhl (Requisit) |
+| `luft_1` | `[0,30,0]` | 0° | stehen | – | in 30 m Höhe über der Stadtmitte, Blick zur Kamera |
+| `luft_2` | `[2.6,30.6,-1.6]` | -20° | stehen | – | in der Luft rechts daneben |
+| `luft_3` | `[-2.6,29.5,-1.2]` | 25° | stehen | – | in der Luft links daneben |
+| `luft_4` | `[5.2,29.8,1.4]` | -40° | stehen | – | in der Luft weiter rechts |
+| `luft_5` | `[-5,30.4,1]` | 40° | stehen | – | in der Luft weiter links |
+| `luft_weit_links` | `[-30,30,0]` | 90° | stehen | – | in der Luft weit links (zum Hereinschweben) |
+| `luft_weit_rechts` | `[30,30,0]` | -90° | stehen | – | in der Luft weit rechts (zum Hereinschweben) |
+| `marktplatz` | `[12,0,15]` | 0° | stehen | – | unten auf dem Marktplatz in der Stadtmitte |
+| `schulhof` | `[-36,0,-31]` | 0° | stehen | – | unten auf dem Schulhof |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `horizont` | flach über die Stadt bis zum Horizont |
+| `schweben` | neben den Schwebenden, die Stadt tief unten |
+| `totale` | die ganze Stadt schräg von oben |
+| `unten` | von unten zu den Schwebenden hinauf (Himmel dahinter) |
+| `von_oben` | senkrecht von oben wie eine Landkarte |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `strasse_vorstadt`
+
+Vorstadtstraße: drei bunte Häuser mit Vorgärten, Gehweg, Straße mit Zebrastreifen, Laternen, Briefkasten, Häuser gegenüber.
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `strasse`, `vorstadt`, `street`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hausfarben` | Liste von Farben | `["#f2c14e","#e2574c","#7fb3d5"]` | Wandfarben der Häuser 1–3 |
+| `dachfarben` | Liste von Farben | `["#8c2f2f","#3a3a3a","#5b3a29"]` | Dachfarben der Häuser 1–3 |
+| `tuerfarben` | Liste von Farben | `["#2a5bd7","#2e8b57","#c0392b"]` | Türfarben der Häuser 1–3 |
+| `autos` | true/false | `true` | geparkte Autos gegenüber |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `baum_links` | `[-4.5,0,-0.9]` | 20° | stehen | – | neben dem Baum zwischen Haus 1 und 2 |
+| `baum_rechts` | `[4.5,0,-0.9]` | -20° | stehen | – | neben dem Baum zwischen Haus 2 und 3 |
+| `briefkasten` | `[1.9,0,2.1]` | -60° | stehen | – | neben dem gelben Briefkasten |
+| `garten1` | `[-9,0,-2.4]` | 0° | stehen | – | Weg im Vorgarten von Haus 1 |
+| `garten2` | `[0,0,-2.4]` | 0° | stehen | – | Weg im Vorgarten von Haus 2 |
+| `garten3` | `[9,0,-2.4]` | 0° | stehen | – | Weg im Vorgarten von Haus 3 |
+| `gegenueber` | `[0,0,12.4]` | 180° | stehen | – | Gehweg gegenüber, Blick zu den Häusern |
+| `gegenueber_links` | `[-6,0,12.4]` | 180° | stehen | – | Gehweg gegenüber links |
+| `gehweg_boden` | `[0.9,0.015,2]` | 0° | ablage | – | Ablage auf dem Gehweg |
+| `gehweg_links` | `[-7,0,2.5]` | 90° | stehen | – | Gehweg vor Haus 1, Blick nach rechts (+X) |
+| `gehweg_mitte` | `[0,0,2.5]` | 0° | stehen | – | Gehweg vor Haus 2, Blick zur Kamera/Straße |
+| `gehweg_rechts` | `[7,0,2.5]` | -90° | stehen | – | Gehweg vor Haus 3, Blick nach links (−X) |
+| `haus1_tuer` | `[-9,0,-5.1]` | 0° | stehen | – | vor der Haustür von Haus 1 (gelb) |
+| `haus2_tuer` | `[0,0,-5.1]` | 0° | stehen | – | vor der Haustür von Haus 2 (rot) |
+| `haus3_tuer` | `[9,0,-5.1]` | 0° | stehen | – | vor der Haustür von Haus 3 (blau) |
+| `links_aussen` | `[-24,0,2.5]` | 90° | stehen | – | außerhalb des Bildes links (zum Hereinlaufen) |
+| `plakat` | `[-3.2,0,2.4]` | 180° | stehen | – | vor der Plakatwand (schaut sie an) |
+| `rasen1` | `[-11.2,0,-2.6]` | 30° | stehen | – | Rasen neben dem Weg von Haus 1 |
+| `rasen3` | `[11.2,0,-2.6]` | -30° | stehen | – | Rasen neben dem Weg von Haus 3 |
+| `rechts_aussen` | `[24,0,2.5]` | -90° | stehen | – | außerhalb des Bildes rechts (zum Hereinlaufen) |
+| `strasse_links` | `[-10,0,7.5]` | 90° | stehen | – | Straße links |
+| `strasse_mitte` | `[0,0,7.5]` | 0° | stehen | – | mitten auf der Straße |
+| `strasse_rechts` | `[10,0,7.5]` | -90° | stehen | – | Straße rechts |
+| `stufe2` | `[0,0.3,-5.45]` | 0° | sitzen | 0.3 | auf der Treppenstufe vor Haus 2 sitzen |
+| `zebrastreifen` | `[0,0,5.2]` | 0° | stehen | – | am Zebrastreifen, Straßenrand |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `gegenueber` | aus dem Vorgarten zur Straße und den Häusern gegenüber |
+| `haeuser` | alle drei Hausfronten von der anderen Straßenseite |
+| `haus2` | Haus 2 (Mitte) mit Tür |
+| `strasse_lang` | die Straße entlang |
+| `totale` | hoch über dem Gehweg gegenüber: Häuser, Gärten, Straße (Szenenanfang) |
+| `von_oben` | senkrecht von oben |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `plakat` | Plakatwand am Gehweg (1.4 × 1.0 m), z. B. „VERMISST: …“ |
+| `schild_haus1` | Schild über der Tür von Haus 1 (2.2 × 0.55 m) |
+| `schild_haus2` | Schild über der Tür von Haus 2 (2.2 × 0.55 m), z. B. „BÄCKEREI“ |
+| `schild_haus3` | Schild über der Tür von Haus 3 (2.2 × 0.55 m) |
+
+### `supermarkt`
+
+Heller Supermarkt mit Regalgängen, zwei Tiefkühltruhen voller Eis, Kasse, Obststand und Einkaufswagen.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `laden`, `einkaufsladen` · Kamera bleibt im Raum: x -5.85…5.85, y 0.25…3.4, z -4.85…4.85
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wandfarbe` | Farbe | `#eef3f0` |  |
+| `akzent` | Farbe | `#e0403a` | Farbe des Ladens (Schilder, Kasse, Streifen) |
+| `truhen` | ganze Zahl (≥ 0, ≤ 2) | `2` | Tiefkühltruhen rechts (0 = frei für ein eigenes Truhen-Requisit) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `eingang` | `[5,0,3.2]` | -90° | stehen | – | gerade durch die Schiebetür gekommen |
+| `gang_hinten` | `[0,0,-4.1]` | 0° | stehen | – | hinten quer vor dem Wandregal |
+| `gang_links` | `[-4.4,0,0.6]` | 0° | stehen | – | Gang links zwischen Wandregal und Gondel |
+| `gang_mitte` | `[-0.9,0,0.6]` | 0° | stehen | – | mittlerer Gang zwischen den Gondeln |
+| `gang_rechts` | `[2.4,0,0.9]` | 0° | stehen | – | rechter Gang vor den Tiefkühltruhen |
+| `kasse` | `[-3.3,0,4]` | 180° | stehen | – | an der Kasse (Kundenseite) |
+| `kassenband` | `[-4.3,0.88,3.1]` | 0° | ablage | – | auf dem Kassenband |
+| `kassierer` | `[-3.9,0,2.35]` | 0° | sitzen | 0.6 | Kassiererin hinter der Kasse |
+| `mitte` | `[0.9,0,3]` | 0° | stehen | – | vorn in der Mitte, Blick zur Kamera |
+| `obst` | `[3,0,3.6]` | -45° | stehen | – | am Obststand |
+| `truhe` | `[2.45,0,-1.6]` | 90° | stehen | – | direkt vor den Tiefkühltruhen, schaut hinein |
+| `truhe_ablage` | `[3.6,0.9,-1.6]` | 0° | ablage | – | auf dem Glasdeckel der Truhe |
+| `truhe_platz` | `[3.6,0,-1.6]` | 90° | ablage | – | Platz der Truhen (Boden; für ein eigenes Truhen-Requisit mit "truhen": 0) |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `eingang` | auf die Glas-Schiebetür |
+| `gang` | den mittleren Gang hinunter |
+| `kasse` | auf die Kasse |
+| `totale` | aus der vorderen rechten Ecke über Truhen und Gänge |
+| `truhen` | auf die Tiefkühltruhen |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `angebot` | großes Schild an der Rückwand (3 × 0.8 m), ohne Text „SUPERMARKT“ |
+| `schild_gang` | Hängeschild über dem mittleren Gang (1.6 × 0.5 m), ohne Text „SÜSSES“ |
+| `schild_truhen` | Hängeschild über den Truhen (1.6 × 0.5 m), ohne Text „TIEFKÜHL“ |
+
+### `wohnzimmer`
+
+Gemütliches Wohnzimmer: Sofa, Couchtisch, Sessel, Stehlampe, Fenster mit Sonne, Fernseher, Regal, Tür.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `living_room`, `stube` · Kamera bleibt im Raum: x -3.35…3.35, y 0.25…2.75, z -2.85…2.85
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wandfarbe` | Farbe | `#e9d9b8` |  |
+| `tapete` | `streifen` \\| `punkte` \\| `karo` \\| `keins` | `streifen` |  |
+| `sofafarbe` | Farbe | `#3f6fb5` |  |
+| `teppichfarbe` | Farbe | `#c0504d` |  |
+| `bodenfarbe` | Farbe | `#b9834f` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `fenster` | `[-1.65,0,-2.25]` | 180° | stehen | – | am Fenster, schaut hinaus |
+| `fernseher` | `[3.32,1.35,-0.6]` | -90° | ablage | – | der Fernseher selbst (Ziel für Blicke/Zeigen) |
+| `mitte` | `[0.3,0,0.7]` | 0° | stehen | – | Raummitte vor dem Couchtisch, Blick zur Kamera |
+| `regal` | `[-2.6,0,1.4]` | -90° | stehen | – | am Bücherregal (linke Wand) |
+| `sessel` | `[-2.35,0,-0.55]` | 60° | sitzen | 0.44 | Sessel links, schräg zum Sofa |
+| `sofa_liegen` | `[0.4,0,-2.25]` | 90° | liegen | 0.46 | auf dem Sofa liegen (Kopf links) |
+| `sofa_links` | `[-0.5,0,-2.2]` | 0° | sitzen | 0.46 | Sofa, linker Platz |
+| `sofa_mitte` | `[0.4,0,-2.2]` | 0° | sitzen | 0.46 | Sofa, Mitte |
+| `sofa_rechts` | `[1.3,0,-2.2]` | 0° | sitzen | 0.46 | Sofa, rechter Platz |
+| `teppich` | `[0.4,0,-0.2]` | 0° | sitzen | 0 | auf dem Teppich (Boden) sitzen |
+| `tisch` | `[0.4,0.43,-0.95]` | 0° | ablage | – | auf dem Couchtisch (für Requisiten) |
+| `tuer` | `[2.75,0,1.9]` | -90° | stehen | – | gerade zur Tür hereingekommen (rechts vorn) |
+| `vor_fernseher` | `[2.1,0,-0.6]` | 90° | stehen | – | vor dem Fernseher, schaut hin |
+| `vor_sofa` | `[0.4,0,-1.35]` | 0° | stehen | – | direkt vor dem Sofa stehen |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `fenster` | Richtung Fenster (Gegenlicht) |
+| `fernseher` | vom Sofa auf den Fernseher |
+| `sofa` | frontal aufs Sofa |
+| `totale` | aus der vorderen linken Ecke über den ganzen Raum |
+| `tuer` | auf die Tür |
+| `von_oben` | von der Decke herab |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `bild` | Bilderrahmen an der Rückwand (0.8 × 0.6 m) |
+| `fernseher` | Bildschirm des Fernsehers (1.2 × 0.68 m), z. B. „EILMELDUNG“ |
+
+## Requisiten
+
+Im Drehbuch unter `"requisiten"` einer Szene: `{"id": "kuchen1", "typ": "kuchen", "spot": "tisch"}` (oder `"pos"`, oder `"an": "mia.hand_rechts"`), dazu die Parameter flach im selben Objekt. Allgemeine Felder: `id`, `typ`, `spot`, `pos`, `richtung`, `groesse` (Faktor), `an`, `von`, `bis`, `notiz`.
+
+### `apfel`
+
+Glänzender Apfel mit Blatt. · Größe ≈ 0.12 m · Halten: mit einer Hand · Aliase: `apple`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d9342b` |  |
+
+### `aufzugtuer`
+
+Zwei Aufzug-Schiebetüren im Rahmen (fahren mit „oeffnen“ auseinander). · Größe ≈ 2.2 m · Halten: mit beiden Händen · Aliase: `aufzugtueren`, `schiebetuer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#b9c0c8` | Stahl |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = offen (animiert: Effekt „oeffnen“) |
+
+### `auto`
+
+Kleines rundes Auto. · Größe ≈ 3.8 m · Halten: mit beiden Händen · Aliase: `car`, `pkw`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d64545` |  |
+
+### `ballon`
+
+Luftballon an einer Schnur, schwingt leicht. · Größe ≈ 1.3 m · Halten: mit einer Hand · Aliase: `luftballon`, `balloon`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e0403a` |  |
+| `schnur` | Zahl (≥ 0.2, ≤ 3) | `1` | Schnurlänge in m |
+
+### `bett`
+
+Kinderbett mit Kissen und Decke (Liegehöhe ≈ 0.52 m, Kopfende hinten). · Größe ≈ 2.1 m · Halten: mit beiden Händen · Aliase: `bed`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#7ec8f2` | Bettdecke |
+| `rahmen` | Farbe | `#c08a5a` | Holzrahmen |
+
+### `bonbonglas`
+
+Glas voller bunter Bonbons mit Deckel. · Größe ≈ 0.35 m · Halten: mit beiden Händen · Aliase: `suessigkeitenglas`, `candy_jar`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `deckel` | Farbe | `#e0403a` |  |
+| `radius` | Zahl (≥ 0.06, ≤ 0.5) | `0.12` |  |
+| `hoehe` | Zahl (≥ 0.1, ≤ 1) | `0.3` |  |
+
+### `buch`
+
+Buch, zu oder aufgeschlagen. · Größe ≈ 0.25 m · Halten: mit beiden Händen · Aliase: `book`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#2f6fdb` | Einband |
+| `offen` | true/false | `false` | aufgeschlagen |
+
+### `bus`
+
+Gelber Stadtbus mit leuchtender Zielanzeige (Text) und Türen rechts. · Größe ≈ 9.5 m · Halten: mit beiden Händen · Aliase: `schulbus`, `linienbus`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f7c600` |  |
+| `ziel` | Text (≤ 24 Zeichen) | `Linie 3  Schule` | Zielanzeige vorn |
+
+### `donut`
+
+Donut mit Zuckerguss. · Größe ≈ 0.15 m · Halten: mit einer Hand · Aliase: `krapfen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f6a5c0` | Guss |
+
+### `einkaufswagen`
+
+Einkaufswagen aus Draht mit rotem Griff. · Größe ≈ 1.05 m · Halten: mit beiden Händen · Aliase: `shopping_cart`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#c8ccd4` | Draht |
+| `griff` | Farbe | `#e0403a` | Griff |
+
+### `eis`
+
+Eistüte mit ein bis drei bunten Kugeln. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `eistuete`, `ice_cream`, `eiscreme`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kugeln` | ganze Zahl (≥ 1, ≤ 3) | `2` |  |
+| `farben` | Liste von Farben | `["#f6a5c0","#fff3c4","#8b5a3c"]` | Farben der Kugeln (von unten) |
+| `waffel` | true/false | `true` |  |
+
+### `eiswagen`
+
+Rosa Eiswagen mit Riesen-Eistüte auf dem Dach, Markise und Verkaufsfenster auf der rechten Seite. · Größe ≈ 5 m · Halten: mit beiden Händen · Aliase: `ice_cream_van`, `eisauto`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f6a5c0` | Aufbau |
+| `farbe2` | Farbe | `#fff6e0` | Unterteil |
+| `text` | Text (≤ 16 Zeichen) | `EIS` | Schild über dem Fenster |
+
+### `ente`
+
+Gelbe Ente – schwimmt, watschelt oder fährt mit Schlittschuhen im Kreis (Parameter „kreisen“). · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `duck`, `quietscheente`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f7d23e` |  |
+| `schlittschuhe` | true/false | `false` | mit roten Schlittschuhen (für den gefrorenen Teich) |
+| `schuhfarbe` | Farbe | `#e0403a` | Schlittschuhe |
+| `kreisen` | Zahl (≥ 0, ≤ 20) | `0` | Radius in m: dreht Runden um ihre Position (0 = bleibt am Platz) |
+| `tempo` | Zahl (≥ 0.1, ≤ 6) | `1.2` | m/s beim Kreisen |
+| `phase` | Grad | `0` | Startpunkt auf dem Kreis (Grad) – für mehrere Enten verschieden wählen |
+| `linksherum` | true/false | `true` |  |
+
+### `fahrrad`
+
+Fahrrad mit Korb. · Größe ≈ 1.6 m · Halten: mit beiden Händen · Aliase: `rad`, `bike`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#2ec4b6` | Rahmen |
+
+### `fernseher`
+
+Fernseher auf einem Lowboard mit eigenem Bildschirmtext (z. B. „EILMELDUNG“). · Größe ≈ 1.2 m · Halten: mit beiden Händen · Aliase: `tv`, `fernsehen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 60 Zeichen) | "" | Text auf dem Bildschirm (leer = aus) |
+| `hintergrund` | Farbe | `#1f6fd1` | Bildschirmfarbe bei Text |
+| `textfarbe` | Farbe | `#ffffff` |  |
+| `lowboard` | true/false | `true` | mit Möbel darunter |
+
+### `fussball`
+
+Fußball, weiß mit schwarzen Fünfecken. · Größe ≈ 0.22 m · Halten: mit einer Hand · Aliase: `ball`, `football`, `soccer_ball`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.05, ≤ 1.5) | `0.11` |  |
+
+### `geschenk`
+
+Geschenkpaket mit Schleife. · Größe ≈ 0.45 m · Halten: mit beiden Händen · Aliase: `gift`, `paket`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `blau` |  |
+| `band` | Farbe | `gelb` | Geschenkband und Schleife |
+| `masse` | [x, y, z] | `[0.4,0.32,0.4]` | Breite, Höhe, Tiefe in Metern |
+
+### `getraenk`
+
+Glas Limonade mit Strohhalm. · Größe ≈ 0.2 m · Halten: mit einer Hand · Aliase: `limonade`, `glas`, `drink`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffd23f` | Getränk |
+
+### `handy`
+
+Smartphone mit leuchtendem Bildschirm und eigenem Text (z. B. „1 neue Nachricht“). · Größe ≈ 0.22 m · Halten: mit einer Hand · Aliase: `smartphone`, `phone`, `telefon`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#2a2a30` | Hülle |
+| `bildschirm` | Farbe | `#3ec1d3` | Bildschirmfarbe |
+| `text` | Text (≤ 40 Zeichen) | "" | Text auf dem Bildschirm |
+| `textfarbe` | Farbe | `weiss` |  |
+| `zeigt` | `vorne` \\| `figur` | `vorne` | Bildschirm zeigt nach vorne (zum Zuschauer) oder zur haltenden Figur |
+
+### `heft`
+
+Schulheft mit Namensschild. · Größe ≈ 0.29 m · Halten: mit einer Hand · Aliase: `schulheft`, `notebook`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f7cf2d` | Umschlag |
+
+### `holzkiste`
+
+Holzkiste mit Querlatten. · Größe ≈ 0.6 m · Halten: mit beiden Händen · Aliase: `kiste`, `crate`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kante` | Zahl (≥ 0.2, ≤ 2) | `0.6` | Kantenlänge in m |
+
+### `karton`
+
+Pappkarton mit Klappen (öffnet mit „oeffnen“). · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `umzugskarton`, `box`, `pappkarton`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `masse` | [x, y, z] | `[0.5,0.4,0.4]` | Breite, Höhe, Tiefe in m |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = offen (animiert: Effekt „oeffnen“) |
+
+### `kassenbon`
+
+Ellenlanger Kassenbon mit fetter Summe (Pointe: „Bezahlt hat Papa“). · Größe ≈ 0.9 m · Halten: mit einer Hand · Aliase: `quittung`, `rechnung`, `receipt`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `summe` | Text (≤ 14 Zeichen) | `999,99 €` | Summe unten auf dem Bon |
+| `laenge` | Zahl (≥ 0.2, ≤ 3) | `0.9` | Länge in m |
+
+### `koffer`
+
+Rollkoffer mit Griff. · Größe ≈ 0.78 m · Halten: mit einer Hand · Aliase: `suitcase`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#2f6fdb` |  |
+
+### `kommode`
+
+Kommode mit Schubladen (klein = Nachttisch über „groesse“). · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `nachttisch`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f2e6d0` |  |
+
+### `kuchen`
+
+Geburtstagskuchen mit Zuckerguss und brennenden Kerzen. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `torte`, `cake`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `rosa` | Zuckerguss |
+| `teig` | Farbe | `#f3d9a4` |  |
+| `kerzen` | ganze Zahl (≥ 0, ≤ 9) | `3` |  |
+| `stockwerke` | ganze Zahl (≥ 1, ≤ 3) | `2` |  |
+
+### `kuehlschrank`
+
+Runder Retro-Kühlschrank mit Tür, Fächern und Licht innen – Inhalt Essen, Eis oder leer; Tür öffnet mit dem Effekt „oeffnen“. · Größe ≈ 1.8 m · Halten: mit beiden Händen · Aliase: `fridge`, `kuehli`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e9f1f4` | Gehäuse |
+| `griff` | Farbe | `#c8ccd4` | Griff |
+| `inhalt` | `essen` \\| `eis` \\| `leer` | `essen` | was drin ist |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = ganz offen (animiert öffnen: Effekt „oeffnen“) |
+
+### `laptop`
+
+Aufgeklappter Laptop mit eigenem Bildschirmtext. · Größe ≈ 0.36 m · Halten: mit beiden Händen · Aliase: `notebook_pc`, `computer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 40 Zeichen) | "" | Text auf dem Bildschirm |
+| `farbe` | Farbe | `#c8ccd4` | Gehäuse |
+| `bildschirm` | Farbe | `#3ec1d3` |  |
+
+### `leuchtkugel`
+
+Pulsierend leuchtende Kugel auf einem Sockel (mit schwachem eigenem Licht). · Größe ≈ 0.35 m · Halten: mit beiden Händen · Aliase: `orb`, `kristallkugel`, `zauberkugel`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#7fd8ff` |  |
+| `sockel` | true/false | `true` |  |
+| `licht` | true/false | `true` | eigenes Licht (kostet etwas Rechenzeit) |
+
+### `liegestuhl`
+
+Liegestuhl mit gestreiftem Stoff (Sitzhöhe ≈ 0.38 m; Figur mit "haltung": "sitzen" und gleicher pos hineinsetzen). · Größe ≈ 1.1 m · Halten: mit beiden Händen · Aliase: `deckchair`, `strandstuhl`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#2f6fdb` | Streifen |
+| `farbe2` | Farbe | `#ffffff` | Streifen 2 |
+| `holz` | Farbe | `#c08a5a` |  |
+
+### `lutscher`
+
+Großer Spirallutscher am Stiel. · Größe ≈ 0.55 m · Halten: mit einer Hand · Aliase: `lolli`, `lollipop`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e9489e` | Spirale |
+| `farbe2` | Farbe | `#ffffff` | Grund |
+
+### `muelltonne`
+
+Grüne Mülltonne mit Deckel und Rädern. · Größe ≈ 1.05 m · Halten: mit beiden Händen · Aliase: `tonne`, `trash_can`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#3f7a46` |  |
+
+### `parkbank`
+
+Parkbank aus Holzlatten (Sitzhöhe 0.45 m). · Größe ≈ 1.8 m · Halten: mit beiden Händen · Aliase: `bank`, `bench`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#a0522d` | Holz |
+| `gestell` | Farbe | `#2f3238` |  |
+
+### `pausenbrot`
+
+Pausenbrot: Toast mit Salat, Käse und Schinken. · Größe ≈ 0.17 m · Halten: mit einer Hand · Aliase: `sandwich`, `brot`
+
+_keine Parameter_
+
+### `pflanze`
+
+Grüne Topfpflanze. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `topfpflanze`, `plant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `topf` | Farbe | `#c96a3b` | Topf |
+
+### `pizza`
+
+Runde Pizza mit Käse und Salami (oder Margherita). · Größe ≈ 0.4 m · Halten: mit beiden Händen · Aliase: –
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `belag` | `salami` \\| `margherita` | `salami` |  |
+| `radius` | Zahl (≥ 0.1, ≤ 1.5) | `0.2` | Radius in m (Riesenpizza: 0.8) |
+
+### `pokal`
+
+Goldener Pokal mit Henkeln und Stern. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `trophaee`, `trophy`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e9b52b` |  |
+
+### `rakete`
+
+Rakete mit Flossen und Bullauge (optional mit Flamme). · Größe ≈ 2.6 m · Halten: mit beiden Händen · Aliase: `rocket`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f2f2ee` |  |
+| `farbe2` | Farbe | `#e0403a` | Spitze und Flossen |
+| `hoehe` | Zahl (≥ 0.3, ≤ 30) | `2.6` | Höhe in m (Spielzeug: 0.5) |
+| `flamme` | true/false | `false` |  |
+
+### `regal`
+
+Regal mit Büchern oder Spielzeug. · Größe ≈ 1.9 m · Halten: mit beiden Händen · Aliase: `buecherregal`, `shelf`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#8a5a33` | Holz |
+| `inhalt` | `buecher` \\| `spielzeug` \\| `leer` | `buecher` |  |
+| `breite` | Zahl (≥ 0.5, ≤ 3) | `1.2` | Breite in m |
+| `hoehe` | Zahl (≥ 0.6, ≤ 2.6) | `1.9` | Höhe in m |
+
+### `regenschirm`
+
+Aufgespannter Regenschirm in zwei Farben. · Größe ≈ 1.25 m · Halten: mit einer Hand · Aliase: `schirm`, `umbrella`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e0403a` |  |
+| `farbe2` | Farbe | `#ffffff` |  |
+
+### `roboter`
+
+Klötzchen-Roboter mit leuchtenden Augen (≈ 1.2 m; kleiner über „groesse“). · Größe ≈ 1.25 m · Halten: mit beiden Händen · Aliase: `robot`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#9aa7b4` |  |
+
+### `rucksack`
+
+Schulrucksack mit Vordertasche. · Größe ≈ 0.45 m · Halten: mit einer Hand · Aliase: `schulranzen`, `backpack`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e0403a` |  |
+
+### `sandburg`
+
+Sandburg mit vier Türmen und Fähnchen. · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `sandschloss`
+
+_keine Parameter_
+
+### `sandeimer`
+
+Sandeimer mit Schaufel. · Größe ≈ 0.3 m · Halten: mit einer Hand · Aliase: `eimer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f7cf2d` |  |
+
+### `schatztruhe`
+
+Schatztruhe voll leuchtendem Gold (Deckel öffnet mit „oeffnen“). · Größe ≈ 0.8 m · Halten: mit beiden Händen · Aliase: `truhe`, `treasure_chest`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = offen (animiert: Effekt „oeffnen“) |
+
+### `schild`
+
+Schild auf einem Pfosten mit eigenem Text (z. B. „Zu verkaufen“, „Achtung!“). · Größe ≈ 1.6 m · Halten: mit beiden Händen · Aliase: `sign`, `tafel`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 60 Zeichen) | `HALLO!` | Text auf dem Schild |
+| `farbe` | Farbe | `#f6ecd4` | Schildfarbe |
+| `textfarbe` | Farbe | `#2b1d14` |  |
+| `rand` | Farbe | `#b9834f` |  |
+| `schrift` | `fredoka` \\| `lilita` \\| `hand` | `lilita` |  |
+| `breite` | Zahl (≥ 0.3, ≤ 4) | `1.1` | Breite des Schilds in Metern |
+| `hoehe` | Zahl (≥ 0, ≤ 3) | `1.2` | Höhe der Schildmitte über dem Boden (0 = ohne Pfosten, liegt am Boden) |
+
+### `schmetterlingsnetz`
+
+Schmetterlingsnetz am langen Stiel. · Größe ≈ 1.4 m · Halten: mit einer Hand · Aliase: `kescher`, `netz`, `butterfly_net`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffffff` | Netz |
+| `stiel` | Farbe | `#b9834f` |  |
+
+### `schrank`
+
+Kleiderschrank mit zwei Türen (öffnen mit „oeffnen“ – zum Verstecken!). · Größe ≈ 2 m · Halten: mit beiden Händen · Aliase: `kleiderschrank`, `wardrobe`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f2e6d0` |  |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = ganz offen (animiert öffnen: Effekt „oeffnen“) |
+
+### `schulbank`
+
+Schultisch für Kinder mit Ablagefach (Platte 0.62 m hoch). · Größe ≈ 0.8 m · Halten: mit beiden Händen · Aliase: `schultisch`, `pult`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d9b27c` | Tischplatte |
+| `gestell` | Farbe | `#4a6fa5` |  |
+
+### `schulstuhl`
+
+Kleiner Schulstuhl (Sitzhöhe 0.36 m). · Größe ≈ 0.75 m · Halten: mit beiden Händen · Aliase: –
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e0703a` |  |
+
+### `schwimmbrille`
+
+Schwimmbrille mit Band (zum Zeigen in der Hand). · Größe ≈ 0.15 m · Halten: mit einer Hand · Aliase: `taucherbrille`, `goggles`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#2ec4b6` |  |
+
+### `schwimmring`
+
+Rot-weiß gestreifter Schwimmring. · Größe ≈ 0.7 m · Halten: mit beiden Händen · Aliase: `schwimmreifen`, `rettungsring`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e0403a` |  |
+
+### `sessel`
+
+Dicker Ohrensessel. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `armchair`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#8f4f8f` | Bezug |
+
+### `sofa`
+
+Gemütliches Sofa mit Kissen (Sitzhöhe ≈ 0.46 m) – auch als Möbel-Haustier. · Größe ≈ 2.9 m · Halten: mit beiden Händen · Aliase: `couch`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#3f6fb5` | Bezug |
+| `plaetze` | ganze Zahl (≥ 2, ≤ 3) | `3` | Sitzplätze |
+| `kissenfarbe` | Farbe | `#f2c14e` | Kissen |
+
+### `sonnenschirm`
+
+Großer gestreifter Sonnenschirm mit Ständer. · Größe ≈ 2.5 m · Halten: mit beiden Händen · Aliase: `parasol`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e0403a` |  |
+| `farbe2` | Farbe | `#ffffff` |  |
+| `radius` | Zahl (≥ 0.5, ≤ 3) | `1.2` |  |
+
+### `stehlampe`
+
+Stehlampe mit warm leuchtendem Schirm (optional mit eigenem Licht). · Größe ≈ 1.85 m · Halten: mit einer Hand · Aliase: `lampe`, `floor_lamp`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#fff0d0` | Lampenschirm |
+| `leuchtet` | true/false | `true` | Schirm leuchtet |
+| `licht` | true/false | `false` | zusätzlich echtes Licht (kostet Rechenzeit) |
+
+### `stift`
+
+Bleistift mit Radiergummi – liegend (Standard, z. B. auf dem Tisch) oder aufrecht mit der Spitze nach oben. · Größe ≈ 0.19 m · Halten: mit einer Hand · Aliase: `bleistift`, `pencil`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f7cf2d` |  |
+| `liegend` | true/false | `true` | liegt flach (false = steht aufrecht) |
+
+### `stuhl`
+
+Holzstuhl (Sitzhöhe 0.45 m; Figur mit "pos" und "haltung": "sitzen" daraufsetzen). · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `chair`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#a0683c` |  |
+
+### `teddy`
+
+Teddybär mit Schleife. · Größe ≈ 0.45 m · Halten: mit beiden Händen · Aliase: `teddybaer`, `kuscheltier`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#b9834f` | Fell |
+| `schleife` | Farbe | `#e0403a` |  |
+
+### `tiefkuehltruhe`
+
+Tiefkühltruhe aus dem Supermarkt mit Glasschiebedeckel und buntem Eis darin (Deckel gleitet mit „oeffnen“). · Größe ≈ 1.8 m · Halten: mit beiden Händen · Aliase: `gefriertruhe`, `kuehltruhe`, `freezer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f2f6f8` |  |
+| `breite` | Zahl (≥ 0.8, ≤ 4) | `1.8` | Länge in m |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = ganz offen (animiert öffnen: Effekt „oeffnen“) |
+
+### `tisch`
+
+Holztisch (eckig oder rund, Höhe 0.75 m). · Größe ≈ 1.4 m · Halten: mit beiden Händen · Aliase: `esstisch`, `table`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#b9834f` | Holz |
+| `rund` | true/false | `false` |  |
+| `breite` | Zahl (≥ 0.4, ≤ 4) | `1.4` | Breite (bzw. Durchmesser) in m |
+| `tiefe` | Zahl (≥ 0.4, ≤ 3) | `0.85` |  |
+
+### `toaster`
+
+Roter Toaster mit zwei Toastscheiben – mit „oeffnen“ springt der Toast heraus. · Größe ≈ 0.35 m · Halten: mit beiden Händen · Aliase: –
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d9534f` | Gehäuse |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = ganz offen (animiert öffnen: Effekt „oeffnen“) |
+
+### `uhr`
+
+Runde Uhr mit Zeigern auf einer festen Uhrzeit (an die Wand: richtung und pos, Vorderseite +Z). · Größe ≈ 0.45 m · Halten: mit beiden Händen · Aliase: `wanduhr`, `clock`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `uhrzeit` | Text (≤ 5 Zeichen) | `10:00` | gezeigte Uhrzeit |
+| `farbe` | Farbe | `#e0403a` | Rand |
+| `radius` | Zahl (≥ 0.08, ≤ 1.5) | `0.22` | Radius in m |
+
+### `waschmaschine`
+
+Waschmaschine mit Bullauge (Tür öffnet mit „oeffnen“). · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `washing_machine`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f4f6f6` |  |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = ganz offen (animiert öffnen: Effekt „oeffnen“) |
+
+### `wasserball`
+
+Bunter Wasserball. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `beach_ball`, `strandball`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.1, ≤ 1.5) | `0.25` |  |
+
+### `zauberstab`
+
+Zauberstab mit leuchtendem Stern (passt zu den Effekten „magie“ und „funkeln“). · Größe ≈ 0.45 m · Halten: mit einer Hand · Aliase: `magic_wand`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#fff3a0` | Stern |
+
+### `zeitung`
+
+Aufgeschlagene Zeitung mit Schlagzeile (mit beiden Händen halten). · Größe ≈ 0.45 m · Halten: mit beiden Händen · Aliase: `newspaper`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `titel` | Text (≤ 18 Zeichen) | `TAGESBLATT` | Schlagzeile/Zeitungsname |
+
+## Effekte
+
+Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`. Allgemeine Felder: `typ`, `von`, `bis` **oder** `dauer`, `an` (Figur, Figur.teil, Requisit, Spot) **oder** `pos` [x, y, z], `id`, `notiz`.
+
+| Effekt | Beschreibung | Standarddauer | braucht Ort | Aliase |
+|---|---|---|---|---|
+| `bewegen` | Bewegt ein Requisit zwischen „von“ und „bis“ an einen Zielpunkt – fahren (Räder drehen sich), rollen, hüpfen, im Bogen fliegen; danach bleibt es dort. | 2 s | nein (um die Kamera) | `fahren`, `fahrt`, `rollen`, `requisit_bewegen` |
+| `blasen` | Schillernde Seifenblasen steigen auf und wackeln dabei (verträumt, „wie Seifenblasen treiben wir …“). | 3 s | ja (`an`/`pos`) | `seifenblasen`, `bubbles`, `luftblasen` |
+| `feuerwerk` | Feuerwerk: Raketen steigen auf und platzen in bunten Funkenkugeln (Fest, Held der Stadt) – am schönsten bei Licht „nacht“ oder „daemmerung“. | 3 s | ja (`an`/`pos`) | `fireworks`, `raketen` |
+| `frost` | Eis breitet sich kreisförmig über den Boden oder eine Wasserfläche aus (Teich friert zu) – mit Glitzern am Rand; das Eis bleibt liegen. | 1.6 s | ja (`an`/`pos`) | `vereisen`, `eis_ausbreiten`, `frost_spread` |
+| `funkeln` | Glitzernde Sternchen um ein Ziel (Magie, etwas ist besonders). | 1.6 s | ja (`an`/`pos`) | `sparkles`, `glitzer` |
+| `herzen` | Herzchen steigen auf (verliebt, Freude, Danke). | 2 s | ja (`an`/`pos`) | `hearts` |
+| `kaelte` | Eisiger Kältenebel quillt heraus, dazu Glitzer-Flocken (offener Kühlschrank, Tiefkühltruhe, eiskalte Figur). | 2 s | ja (`an`/`pos`) | `kaeltenebel`, `frostnebel`, `eisnebel`, `cold` |
+| `konfetti` | Bunter Konfetti-Regen (Party, Gewinn, Geburtstag). | 3 s | ja (`an`/`pos`) | `confetti` |
+| `leuchten` | Ziel strahlt in einer Farbe (pulsierendes Licht + Lichthof) – Magie, Erkenntnis, „rot leuchten“. | 2 s | ja (`an`/`pos`) | `glow`, `gluehen` |
+| `lichtblitz` | Greller Lichtblitz am Ziel mit Strahlen (Erleuchtung, Explosion, Foto, Wunder) – klingt schnell ab. | 0.6 s | ja (`an`/`pos`) | `blitzlicht`, `flash`, `aufblitzen` |
+| `magie` | Glitzernder Zauberwirbel, der sich spiralförmig um das Ziel nach oben dreht (Verwandlung, Zauberspruch). | 2 s | ja (`an`/`pos`) | `zauber`, `magic`, `magie_wirbel` |
+| `muenzen` | Goldmünzen regnen glitzernd herab (Gewinn, Schatz, „Bezahlt hat natürlich Papa“). | 2.5 s | ja (`an`/`pos`) | `geldregen`, `coins`, `geld` |
+| `noten` | Bunte Musiknoten steigen tanzend auf (Eiswagen-Melodie, Singen, Radio, Spieluhr). | 2.5 s | ja (`an`/`pos`) | `musik`, `musiknoten`, `melodie` |
+| `oeffnen` | Öffnet Tür, Deckel oder Klappe eines Requisits (Kühlschrank, Toaster, Schrank, Truhe, Waschmaschine, Karton, Aufzugtür …) zwischen „von“ und „bis“; danach bleibt es offen – mit "zu": true schließt es. | 0.6 s | nein (um die Kamera) | `aufgehen`, `aufmachen`, `open` |
+| `platsch` | Wasser spritzt auf und Ringwellen laufen über die Oberfläche (jemand springt oder fällt ins Wasser). | 1.2 s | ja (`an`/`pos`) | `splash`, `spritzer`, `wasserspritzer` |
+| `puff` | Rauchwölkchen „Plopp“ (Auftauchen, Verschwinden, Aufprall). | 0.9 s | ja (`an`/`pos`) | `rauchwolke`, `smoke_puff`, `plopp` |
+| `rauch` | Aufsteigende Rauch- oder Dampfsäule (Schornstein, verbrannter Toast, heißer Kaffee, Maschine). | 3 s | ja (`an`/`pos`) | `qualm`, `smoke`, `dampf` |
+| `regen` | Regen um die Kamera herum (traurig, Sturm). Am besten mit Licht „sturm“. | 4 s | nein (um die Kamera) | `rain` |
+| `regenbogen` | Ein Regenbogen wächst als Bogen über dem Ziel auf und leuchtet sanft (Happy End, Wunder). | 2.5 s | ja (`an`/`pos`) | `rainbow` |
+| `schnee` | Leise fallender Schnee um die Kamera (Winter, Weihnachten, Stille). | 4 s | nein (um die Kamera) | `snow` |
+| `schweben` | Requisiten heben ab und schweben sanft auf und ab, drehen sich langsam und treiben auf Wunsch davon (Schwerkraft fällt aus); sie bleiben bis Szenenende in der Luft. | 1.5 s | nein (um die Kamera) | `schwerelos`, `abheben`, `float` |
+| `staubwolke` | Bodennahe Staubwolke, die zur Seite aufquillt (Bremsen, Landung, Aufprall, Davonrennen). | 1 s | ja (`an`/`pos`) | `staub`, `dust`, `bremswolke` |
+| `sterne` | Sterne platzen heraus (Treffer, Erfolg, Aha-Moment). | 1.2 s | ja (`an`/`pos`) | `stars` |
+| `tempo_linien` | Weiße Tempo-Linien hinter einer rennenden Figur (Comic-Geschwindigkeit). | 1.5 s | ja (`an`/`pos`) | `speed_lines`, `speedlines` |
+| `wind` | Windstoß rund um die Kamera: weiße Windlinien und wirbelnde Blätter fliegen quer durchs Bild. | 2.5 s | nein (um die Kamera) | `windstoss`, `sturmboee`, `gust` |
+
+**`bewegen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits dieser Szene |
+| `nach` **(Pflicht)** | [x, y, z] |  | Zielpunkt [x, y, z] (Unterkante des Requisits) |
+| `bogen` | Zahl (≥ 0, ≤ 200) | `0` | Flughöhe des Bogens in m (0 = bleibt am Boden) |
+| `huepfer` | ganze Zahl (≥ 0, ≤ 60) | `0` | Anzahl Hüpfer unterwegs (Toaster, Kühlschrank auf der Flucht) |
+| `huepfhoehe` | Zahl (≥ 0, ≤ 10) | `0.35` | Höhe der Hüpfer in m |
+| `ausrichten` | true/false | `true` | Vorderseite zeigt in Bewegungsrichtung |
+| `drehen` | Zahl (≥ -50, ≤ 50) | `0` | Überschläge (Umdrehungen um die Querachse) unterwegs |
+| `kreiseln` | Zahl (≥ -50, ≤ 50) | `0` | Umdrehungen um die Hochachse unterwegs |
+| `wackeln` | Zahl (≥ 0, ≤ 1) | `0` | Schaukeln zur Seite (Radiant, z. B. 0.15) |
+| `verlauf` | `sanft` \\| `linear` \\| `rein` \\| `raus` \\| `reinraus` \\| `ueber` \\| `feder` \\| `huepf` | `sanft` | Verlauf der Bewegung |
+
+**`blasen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 200) | `40` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`feuerwerk`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `raketen` | ganze Zahl (≥ 1, ≤ 12) | `4` |  |
+| `hoehe` | Zahl (≥ 2, ≤ 60) | `9` | Höhe der Explosionen über dem Ziel (m) |
+| `breite` | Zahl (≥ 0, ≤ 60) | `8` | seitliche Streuung (m) |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`frost`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.2, ≤ 40) | `1.5` | Radius in x-Richtung (m); Park-Teich: 6.2 |
+| `tiefe` | Zahl (≥ 0, ≤ 40) | `0` | Radius in z-Richtung (0 = wie radius); Park-Teich: 3.8 |
+| `farbe` | Farbe | `#d8f1ff` |  |
+| `glitzer` | true/false | `true` |  |
+
+**`funkeln`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#fff3a0` |  |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 400) | `26` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`herzen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff4f7b` |  |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 80) | `14` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`kaelte`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#eaf6ff` |  |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 120) | `20` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+| `richtung` | Grad | `0` | wohin der Nebel quillt (Grad, 0 = zur Kamera) |
+
+**`konfetti`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farben` | Liste von Farben | `["#ff4d6d","#ffd23f","#3ec1d3","#7ad151","#9b5de5","#ff8a1f"]` |  |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 400) | `110` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`leuchten`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffe08a` |  |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+| `pulsieren` | true/false | `true` |  |
+
+**`lichtblitz`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#fff6d8` |  |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+| `strahlen` | true/false | `true` |  |
+
+**`magie`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#c77dff` |  |
+| `farbe2` | Farbe | `#7fd8ff` |  |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 300) | `70` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`muenzen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 300) | `40` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`noten`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farben` | Liste von Farben | `["#e9489e","#2f6fdb","#f7cf2d","#46a83a","#8a4fd6"]` |  |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 80) | `12` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`oeffnen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits dieser Szene |
+| `zu` | true/false | `false` | true = schließen statt öffnen |
+| `federn` | true/false | `true` | federt am Ende nach (Comic) |
+| `weit` | Zahl (≥ 0.05, ≤ 1) | `1` | wie weit (1 = ganz offen) |
+
+**`platsch`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#bfe9ff` |  |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 300) | `60` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`puff`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f4f1ea` |  |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 60) | `12` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`rauch`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d8d4cc` | hell = Dampf, dunkel = Qualm |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 120) | `22` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`regen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 1500) | `420` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`regenbogen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.5, ≤ 80) | `3` | Radius des Bogens in m |
+| `richtung` | Grad | `0` | Drehung des Bogens (0 = quer zur Kamera) |
+
+**`schnee`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 1200) | `300` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`schweben`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisiten` **(Pflicht)** | Liste |  | IDs der Requisiten, z. B. ["stift1", "heft1"] |
+| `hoehe` | Zahl (≥ 0, ≤ 100) | `0.8` | wie hoch sie steigen (m) |
+| `wackeln` | Zahl (≥ 0, ≤ 2) | `0.1` | Auf und Ab beim Schweben (m) |
+| `drehen` | true/false | `true` | langsam taumeln |
+| `versatz` | Zahl (≥ 0, ≤ 5) | `0.15` | Sekunden zwischen den einzelnen Requisiten |
+| `treiben` | [x, y, z] | `[0,0,0]` | Wegtreiben nach dem Abheben in m/s [x, y, z] (Pausenbrot fliegt davon) |
+
+**`staubwolke`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d9c7a4` |  |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 80) | `22` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`sterne`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffd23f` |  |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 80) | `16` | Anzahl Teilchen |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`tempo_linien`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 80) | `18` | Anzahl Teilchen |
+| `farbe` | Farbe | `#ffffff` |  |
+
+**`wind`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `richtung` | Grad | `90` | wohin der Wind weht (Grad: 90 = nach rechts/+X, −90 = nach links) |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 200) | `45` | Anzahl Teilchen |
+| `blaetter` | true/false | `true` |  |
+| `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+## Aktionen
+
+Im Drehbuch unter `"aktionen"`: `{"wer": "mia", "was": "winken", "von": "S02"}` plus Parameter flach im selben Objekt. Allgemeine Felder: `wer`, `was`, `von` (Standard: Szenenbeginn), `bis` **oder** `dauer`, `ausdruck` (wechselt dauerhaft den Gesichtsausdruck), `notiz`.
+
+**Gesten** überlagern die Haltung (mehrere gleichzeitig möglich, z. B. gehen + winken). **Zustände** ändern Ort, Richtung, Haltung oder was in der Hand ist – sie dürfen sich bei derselben Figur nicht überschneiden.
+
+### Gesten
+
+#### `abklatschen`
+
+High five: Hand hoch und abklatschen (Partner macht am besten gleichzeitig dasselbe). · Standarddauer 1 s · Gesicht dabei: `lachen` · Aliase: `high_five`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `ziel` | Ziel |  | mit wem (Figur) |
+
+#### `angstsprung`
+
+Springt vor Schreck hoch in die Luft, strampelt dort wie im Comic und landet wieder. · Standarddauer 1.3 s · Gesicht dabei: `schock` · Aliase: `scared_jump`, `schrecksprung`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0.2, ≤ 4) | `0.9` | Sprunghöhe in Metern |
+
+#### `anschauen`
+
+Dreht den Kopf zu einem Ziel ("kamera" = schaut in die Kamera); mit_koerper dreht den Oberkörper mit. · Standarddauer 2 s · Aliase: `look_at`, `ansehen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Figur, Requisit, Spot, Punkt oder "kamera" |
+| `mit_koerper` | true/false | `false` |  |
+
+#### `arme_verschraenken`
+
+Verschränkt die Arme vor der Brust (beleidigt, cool, abwartend). · Standarddauer 2.5 s · Aliase: `cross_arms`
+
+_keine Parameter_
+
+#### `bellen`
+
+Bellt/miaut/quakt (Menschen: rufen): Kopf ruckt bei jedem Laut nach oben, Maul geht auf. · Standarddauer 1.2 s · Mund bewegt sich · Aliase: `bark`, `miauen`, `meow`, `quaken`, `quack`, `rufen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 8) | `2` | wie viele Laute |
+
+#### `brummen`
+
+Brummt/schnurrt zufrieden: feines, schnelles Vibrieren (Kühlschrank, Sofa, Katze), Augen glücklich zu. · Standarddauer 2 s · Gesicht dabei: `kichern` · wird zur Haltung addiert · Aliase: `purr`, `schnurren`, `vibrieren`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `staerke` | Zahl (≥ 0.2, ≤ 3) | `1` |  |
+
+#### `denken`
+
+Hand ans Kinn, schaut nachdenklich nach oben. · Standarddauer 2 s · Gesicht dabei: `nachdenklich` · Aliase: `think`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `ententanz`
+
+Ententanz: Schnabel mit den Händen, Flügel schlagen, wackelnd in die Knie, klatschen. · Standarddauer 4 s · Gesicht dabei: `lachen` · Aliase: `chicken_dance`, `vogeltanz`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `erschrecken`
+
+Zuckt zusammen und springt erschrocken zurück, Arme hoch. · Standarddauer 1 s · Gesicht dabei: `schock` · Aliase: `startle`, `erschrocken`
+
+_keine Parameter_
+
+#### `essen`
+
+Isst: führt die Hand (mit dem gehaltenen Essen) immer wieder zum Mund und kaut. · Standarddauer 2.4 s · Gesicht dabei: `lecker` · Mund bewegt sich · Aliase: `eat`, `futtern`, `abbeissen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `facepalm`
+
+Schlägt die Hand vors Gesicht (genervt, peinlich). · Standarddauer 1.6 s · Gesicht dabei: `genervt` · Aliase: –
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `flattern`
+
+Schlägt mit den Flügeln bzw. Armen (Vogel, Ente – oder ein Kind, das fliegen will), hebt dabei leicht ab. · Standarddauer 1.6 s · Aliase: `flap`, `fluegelschlagen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.5, ≤ 4) | `1` | 1 = 4 Schläge pro Sekunde |
+| `abheben` | Zahl (≥ 0, ≤ 2) | `0.06` | so hoch hebt es dabei ab (m) |
+
+#### `freudendrehung`
+
+Dreht sich vor Freude einmal (oder mehrmals) um sich selbst, Arme weit ausgebreitet, kleiner Hüpfer. · Standarddauer 1.3 s · Gesicht dabei: `jubel` · Aliase: `celebrate_spin`, `drehung`, `spin`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `umdrehungen` | ganze Zahl (≥ 1, ≤ 6) | `1` |  |
+| `richtung` | `links` \\| `rechts` | `links` |  |
+
+#### `fuss_tippen`
+
+Wartet ungeduldig: Arme verschränkt, ein Fuß tippt auf den Boden. · Standarddauer 2.5 s · Gesicht dabei: `genervt` · Aliase: `tap_foot`, `ungeduldig`
+
+_keine Parameter_
+
+#### `gaehnen`
+
+Gähnt herzhaft und reckt die Arme. · Standarddauer 2.2 s · Gesicht dabei: `gaehnen` · Aliase: `yawn`
+
+_keine Parameter_
+
+#### `haende_hoch`
+
+Hebt beide Hände (ergeben, „Hilfe!“, „Hurra!“). · Standarddauer 1.5 s · Aliase: `hands_up`
+
+_keine Parameter_
+
+#### `hopsen`
+
+Hüpft ein paar Mal auf der Stelle (fröhlich, ungeduldig oder wie ein Hund). · Standarddauer 1.6 s · Gesicht dabei: `freude` · Aliase: `hop`, `hops`, `huepfer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0.03, ≤ 1.5) | `0.22` | Sprunghöhe in Metern |
+| `tempo` | Zahl (≥ 0.5, ≤ 5) | `2.2` | Hüpfer pro Sekunde |
+
+#### `jubeln`
+
+Reißt beide Arme hoch und hüpft vor Freude. · Standarddauer 1.8 s · Gesicht dabei: `lachen` · Aliase: `cheer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+| `huepfen` | true/false | `true` | kleine Hüpfer |
+
+#### `klatschen`
+
+Klatscht in die Hände. · Standarddauer 1.5 s · Gesicht dabei: `freude` · Aliase: `clap`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `knopf_druecken`
+
+Drückt einen Knopf/eine Klingel: Arm nach vorn (zum Ziel), kurzer Stoß. · Standarddauer 1.1 s · Aliase: `push_button`, `druecken`, `klingeln`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` | Ziel |  | wo der Knopf ist (sonst nach vorn) |
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 6) | `1` | wie oft gedrückt wird |
+
+#### `kopf_kratzen`
+
+Kratzt sich ratlos am Kopf. · Standarddauer 1.8 s · Gesicht dabei: `verwirrt` · Aliase: `scratch_head`, `kratzen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `kopfschuetteln`
+
+Schüttelt den Kopf (nein). · Standarddauer 1.2 s · wird zur Haltung addiert · Aliase: `shake_head`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `lachen`
+
+Lacht laut: Hände am Bauch, Oberkörper wackelt. · Standarddauer 1.8 s · Gesicht dabei: `lachen` · Mund bewegt sich · Aliase: `laugh`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `leine_fuehren`
+
+Hält eine Leine (Gassi gehen): Arm leicht nach vorn unten, ab und zu ein Ruck. Zum Laufen mit gehen_zu kombinieren, die Leine selbst ist der Effekt „leine“. · Standarddauer 4 s · Aliase: `walk_dog`, `gassi`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `lesen`
+
+Liest: hält etwas (Zeitung, Buch – vorher „halten“ mit beiden Händen) vor sich, Kopf leicht gesenkt, blättert ab und zu um. · Standarddauer 3 s · Aliase: `read`, `zeitung_lesen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `blaettern` | true/false | `true` | zwischendurch umblättern |
+
+#### `luftkuss`
+
+Wirft eine Kusshand: Hand zum Mund, dann schwungvoll nach vorn (Herzchen). · Standarddauer 1.3 s · Gesicht dabei: `kuss` · Aliase: `blow_kiss`, `kusshand`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `melden`
+
+Meldet sich (Schule): reckt einen Arm gerade nach oben und wippt eifrig. · Standarddauer 1.8 s · Aliase: `raise_hand`, `aufzeigen`, `finger_hoch`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `nehmen`
+
+Streckt die Hand aus, um etwas entgegenzunehmen. · Standarddauer 1 s · Aliase: –
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `netz_schwingen`
+
+Schwingt etwas Gehaltenes in großen Bögen (Schmetterlingsnetz, Schläger, Fahne) und dreht sich dabei mit. · Standarddauer 2 s · Gesicht dabei: `entschlossen` · Aliase: `swing_net`, `keschern`, `schwingen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `nicken`
+
+Nickt zwei-, dreimal (ja). · Standarddauer 1.2 s · wird zur Haltung addiert · Aliase: `nod`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `pirouette`
+
+Eiskunstlauf-Pirouette: schnelle Drehungen auf einem Bein, Arme über dem Kopf. · Standarddauer 1.6 s · Gesicht dabei: `stolz` · Aliase: `eis_pirouette`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `umdrehungen` | ganze Zahl (≥ 1, ≤ 8) | `3` |  |
+
+#### `pusten`
+
+Pustet kräftig (Kerzen, Pusteblume, Wind machen): dicke Backen, beugt sich nach vorn. · Standarddauer 1.5 s · Gesicht dabei: `pusten` · Aliase: `blow`, `auspusten`
+
+_keine Parameter_
+
+#### `reden`
+
+Spricht: Mund bewegt sich, dazu kleine Handbewegungen und Nicken. · Standarddauer 2 s · Mund bewegt sich · Aliase: `talk`, `talk_gesture`, `sprechen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `gesten` | true/false | `true` | false = nur der Mund bewegt sich |
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `roboter_tanz`
+
+Roboter-Tanz: ruckartige, eckige Posen im Takt. · Standarddauer 3 s · Gesicht dabei: `grinsen` · Aliase: `robot_dance`, `roboter`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `salto`
+
+Schlägt einen Salto (vorwärts oder rückwärts) – mit Sprung, oder in der Schwerelosigkeit auf der Stelle (hoehe 0). · Standarddauer 1.1 s · Gesicht dabei: `jubel` · Aliase: `somersault`, `flip`, `purzelbaum`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `richtung` | `vorwaerts` \\| `rueckwaerts` | `rueckwaerts` |  |
+| `hoehe` | Zahl (≥ 0, ≤ 4) | `0.8` | Sprunghöhe (0 = schwebend) |
+
+#### `schieben`
+
+Schiebt etwas Schweres: beide Arme nach vorn, weit vorgebeugt, Beine gestemmt, zittert vor Anstrengung. · Standarddauer 2 s · Gesicht dabei: `entschlossen` · Aliase: `push`, `druecken_gegen`
+
+_keine Parameter_
+
+#### `schlafen`
+
+Schläft ein (in jeder Haltung): Kopf sinkt, langsames Atmen, „Zzz“. Zum Liegen vorher hinlegen. · Standarddauer 3 s · Gesicht dabei: `schlafen` · Aliase: `sleep`
+
+_keine Parameter_
+
+#### `schnappen`
+
+Schnappt blitzschnell nach etwas (Kopf/Körper ruckt nach vorn, Maul auf). · Standarddauer 0.7 s · Gesicht dabei: `entschlossen` · Mund bewegt sich · Aliase: `snap`, `zuschnappen`, `beissen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` | Ziel |  | wonach geschnappt wird |
+
+#### `schnueffeln`
+
+Schnüffelt neugierig (Tiere mit der Nase am Boden, Menschen schnuppern in der Luft). · Standarddauer 2 s · Gesicht dabei: `nachdenklich` · Aliase: `sniff`, `riechen`, `schnuppern`
+
+_keine Parameter_
+
+#### `schreiben`
+
+Schreibt (am Tisch/Pult oder in der Luft): Hand kritzelt, Kopf gesenkt, konzentriert. · Standarddauer 2.5 s · Gesicht dabei: `konzentriert` · Aliase: `write`, `kritzeln`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `schulterzucken`
+
+Zuckt mit den Schultern, Handflächen nach oben („keine Ahnung“). · Standarddauer 1.3 s · Gesicht dabei: `verwirrt` · Aliase: `shrug`
+
+_keine Parameter_
+
+#### `spaehen`
+
+Hält die Hand über die Augen und späht in die Ferne. · Standarddauer 2.2 s · Gesicht dabei: `nachdenklich` · Aliase: `look_out`, `ausschau`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `strecken`
+
+Streckt sich: Arme gerade hoch, auf Zehenspitzen, ein bisschen nach links und rechts. · Standarddauer 2 s · Gesicht dabei: `erleichtert` · Aliase: `stretch`, `recken`
+
+_keine Parameter_
+
+#### `streicheln`
+
+Streichelt/krault (Tier, Möbel-Haustier): beugt sich hin, die Hand streicht hin und her, schaut hin. · Standarddauer 2.2 s · Gesicht dabei: `freude` · Aliase: `pet`, `kraulen`, `stroke`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` | Ziel |  | wen/was (schaut hin) |
+| `hoehe` | `tief` \\| `mittel` \\| `hoch` | `tief` | tief = Hund/Katze am Boden, mittel = Tischhöhe/Kühlschranktür, hoch = Kopfhöhe |
+| `hand` | `rechts` \\| `links` \\| `beide` | `rechts` | welche Hand |
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `tanzen`
+
+Tanzt im Takt: Hüfte, Arme und Beine wippen. · Standarddauer 3 s · Gesicht dabei: `freude` · Aliase: `dance`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stil` | `disco` \\| `huepfen` \\| `wackeln` | `disco` |  |
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `telefonieren`
+
+Hält die Hand (mit Handy) ans Ohr und redet. · Standarddauer 2.5 s · Mund bewegt sich · Aliase: `phone`, `anrufen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `treiben`
+
+Schwerelos treiben (nur die Haltung): Arme und Beine schweben locker, der Körper taumelt sanft – für Figuren, die schon in der Luft sind. · Standarddauer 4 s · Aliase: `drift`, `schwerelos`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `taumeln` | Zahl (≥ 0, ≤ 1) | `0.5` |  |
+
+#### `treten`
+
+Tritt mit einem Bein kräftig nach vorn (Ball, Dose, Luft) – Arme zum Ausbalancieren. · Standarddauer 0.9 s · Gesicht dabei: `entschlossen` · Aliase: `kick`, `kicken`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `bein` | `rechts` \\| `links` | `rechts` |  |
+| `staerke` | Zahl (≥ 0.3, ≤ 1.5) | `1` |  |
+
+#### `trinken`
+
+Trinkt: Hand (mit Becher/Flasche) zum Mund, Kopf in den Nacken. · Standarddauer 2 s · Aliase: `drink`, `schluerfen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `tuer_oeffnen`
+
+Öffnet eine Tür (pantomimisch): greift nach vorn zur Klinke und zieht die Tür zur Seite auf. · Standarddauer 1.4 s · Aliase: `open_door`, `oeffnen_geste`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` | Ziel |  | die Tür (schaut hin) |
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `umarmen`
+
+Umarmt eine Figur (beide sollten ganz nah voreinander stehen, ca. 0.6 m). · Standarddauer 2 s · Gesicht dabei: `freude` · Aliase: `hug`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` | Ziel |  | wen (Figur) – schaut dabei hin |
+
+#### `umschauen`
+
+Schaut sich suchend nach links und rechts um (Kopf und Oberkörper). · Standarddauer 2.4 s · wird zur Haltung addiert · Aliase: `look_around`, `suchen`
+
+_keine Parameter_
+
+#### `verbeugen`
+
+Verbeugt sich tief (Danke, Applaus, Begrüßung). · Standarddauer 1.6 s · Gesicht dabei: `stolz` · Aliase: `bow`, `verneigen`, `diener`
+
+_keine Parameter_
+
+#### `warten`
+
+Steht entspannt und schaut sich etwas um (macht sonst nichts). · Standarddauer 2 s · wird zur Haltung addiert · Aliase: `idle`, `stehen_bleiben`
+
+_keine Parameter_
+
+#### `wedeln`
+
+Wedelt (Hund/Katze: Schwanz, Kühlschrank: Tür, Lampe/Toaster: Kabel; Menschen wackeln mit dem Po). · Standarddauer 2 s · Gesicht dabei: `freude` · Aliase: `wag`, `schwanzwedeln`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `weinen`
+
+Weint: Hände vors Gesicht, Schultern beben. · Standarddauer 2.5 s · Gesicht dabei: `weinen` · Aliase: `cry`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `haende_vors_gesicht` | true/false | `true` |  |
+
+#### `winken`
+
+Winkt mit einer Hand (oder beiden) über dem Kopf. · Standarddauer 1.6 s · Aliase: `wave`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` \\| `beide` | `rechts` | welche Hand |
+| `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `zappeln`
+
+Zappelt/verlagert das Gewicht hin und her (Leerlauf, nervös, aufgeregt). · Standarddauer 2.5 s · wird zur Haltung addiert · Aliase: `fidget`, `gewicht_verlagern`
+
+_keine Parameter_
+
+#### `zeigen`
+
+Zeigt mit ausgestrecktem Arm auf ein Ziel (oder nach vorn) und schaut hin. · Standarddauer 1.5 s · Aliase: `point`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` | Ziel |  | worauf gezeigt wird (sonst nach vorn) |
+| `hand` | `auto` \\| `rechts` \\| `links` | `auto` | auto = Hand auf der Seite des Ziels |
+
+#### `ziehen`
+
+Zieht mit aller Kraft (an Seil, Leine, Tür): Arme nach vorn, weit zurückgelehnt. · Standarddauer 2 s · Gesicht dabei: `entschlossen` · Aliase: `pull`, `zerren`
+
+_keine Parameter_
+
+#### `zittern`
+
+Zittert (vor Kälte oder Angst): schnelles Beben, Arme um den Körper geschlungen. · Standarddauer 2 s · Gesicht dabei: `frieren` · Aliase: `shiver`, `bibbern`, `tremble`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `staerke` | Zahl (≥ 0.2, ≤ 3) | `1` |  |
+| `arme` | true/false | `true` | Arme um den Körper |
+
+### Zustände (Bewegung, Haltung, Requisiten)
+
+#### `ablegen`
+
+Stellt ein gehaltenes Requisit ab – auf einen Spot/Punkt oder vor sich auf den Boden. · Standarddauer 1 s · Aliase: `put_down`, `hinstellen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Ziel |  | Requisit-ID (muss gehalten werden) |
+| `auf` | Ziel |  | Spot (z. B. Tisch) oder [x, y, z]; ohne = 0.5 m vor der Figur auf den Boden |
+
+#### `aufheben`
+
+Bückt sich bzw. greift und nimmt ein Requisit in die Hand (es muss in Reichweite sein, ca. 1 m). · Standarddauer 1 s · Aliase: `pick_up`, `nehmen_auf`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Ziel |  | Requisit-ID |
+| `hand` | `auto` \\| `rechts` \\| `links` \\| `beide` | `auto` |  |
+
+#### `aufstehen`
+
+Steht auf (aus dem Sitzen oder Liegen) und macht einen kleinen Schritt nach vorn. · Standarddauer 0.8 s · Aliase: `stand_up`, `aufwachen`
+
+_keine Parameter_
+
+#### `ausrutschen`
+
+Rutscht aus (Bananenschale, Eis): Beine fliegen nach vorn hoch, landet auf dem Rücken und bleibt liegen, bis „aufstehen“. · Standarddauer 1.1 s · Aliase: `slip`, `ausgerutscht`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `rutschen` | Zahl (≥ 0, ≤ 4) | `0.6` | so weit rutscht die Figur nach vorn (m) |
+
+#### `drehen`
+
+Dreht sich auf der Stelle: zu einer Richtung (Grad), zu einem Ziel („zu“) oder um einen Winkel („um“). · Standarddauer 0.5 s · Aliase: `turn`, `umdrehen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `richtung` | Grad / "kamera" / Ziel |  | Zielrichtung in Grad (0 = zur Kamera) oder "kamera" |
+| `zu` | Ziel |  | dreht sich zu diesem Ziel |
+| `um` | Grad (≥ -720, ≤ 720) |  | relativ: + = nach links (gegen den Uhrzeigersinn von oben) |
+
+#### `erscheinen`
+
+Taucht mit „Plopp“ auf (wächst aus dem Nichts, optional mit Rauchwölkchen). Figur vorher in der Szene mit "sichtbar": false. · Standarddauer 0.45 s · Aliase: `appear`, `auftauchen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `puff` | true/false | `true` | Rauchwölkchen dazu |
+
+#### `fliegen_zu`
+
+Fliegt in einem Bogen zu einem Ziel (auch in die Höhe): Vögel/Enten flattern, Superhelden fliegen waagrecht mit ausgestrecktem Arm („stil“). · Aliase: `fly`, `fly_to`, `fliegen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `hoehe` | Zahl (≥ -10, ≤ 300) |  | Höhe der Füße am Ende (m); Standard: Höhe des Ziels |
+| `bogen` | Zahl (≥ 0, ≤ 50) | `1.2` | wie hoch der Bogen über der Strecke ist (m) |
+| `tempo` | Zahl (≥ 0.3, ≤ 40) | `3.2` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `stil` | `flattern` \\| `superheld` | `flattern` |  |
+
+#### `geben`
+
+Gibt ein gehaltenes Requisit einer anderen Figur (die streckt automatisch die Hand aus). Beide sollten ca. 1 m voreinander stehen. · Standarddauer 1.3 s · Aliase: `give`, `uebergeben`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Ziel |  | Requisit-ID (muss gehalten werden) |
+| `an` **(Pflicht)** | Ziel |  | Figur, die es bekommt |
+
+#### `gehen_zu`
+
+Geht zu einem Ziel (dreht sich vorher hin). Ohne dauer/bis ergibt sich die Zeit aus Weg und Tempo. · Aliase: `walk_to`, `gehen`, `laufen_zu`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `tempo` | Zahl (≥ 0.3, ≤ 9) | `1.4` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
+| `abstand` | Zahl (≥ 0, ≤ 5) |  | bleibt so weit vor dem Ziel stehen (Standard: 1.25 m vor Figuren – Kinder 1.0 m –, 0.55 m vor Requisiten, 0 bei Spots; Umarmen: 0.6) |
+| `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende: Grad, "kamera" oder Ziel (Standard: zum Ziel bzw. Spot-Richtung) |
+
+#### `gleiten_zu`
+
+Gleitet auf Schlittschuhen (Eis) zu einem Ziel: weite seitliche Abstöße, Arme schwingen, vorgebeugt. · Aliase: `skate`, `skate_to`, `schlittschuh`, `schlittern`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `tempo` | Zahl (≥ 0.2, ≤ 9) | `2.4` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
+| `abstand` | Zahl (≥ 0, ≤ 5) |  | bleibt so weit vor dem Ziel stehen (Standard wie gehen_zu) |
+| `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende: Grad, "kamera" oder Ziel |
+
+#### `halten`
+
+Hat ein Requisit sofort in der Hand (ohne Aufheben-Bewegung). · Standarddauer 0 s · Aliase: `hold`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Ziel |  | Requisit-ID |
+| `hand` | `auto` \\| `rechts` \\| `links` \\| `beide` | `auto` |  |
+
+#### `hinlegen`
+
+Legt sich hin (auf den Rücken) – auf einen Liege-Spot (Bett, Sofa) oder auf den Boden. · Standarddauer 1.2 s · Aliase: `lie_down`, `legen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `spot` | Ziel |  | Liege-Spot des Orts (Art „liegen“); ohne = auf den Boden |
+
+#### `hinsetzen`
+
+Setzt sich auf einen Sitz-Spot (Sofa, Stuhl …) oder ohne Spot auf den Boden. Steht die Figur weit weg, vorher gehen_zu. · Standarddauer 0.8 s · Aliase: `sit`, `sit_down`, `setzen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `spot` | Ziel |  | Sitz-Spot des Orts (Art „sitzen“); ohne = auf den Boden |
+
+#### `huepfen_zu`
+
+Hüpft in großen Sprüngen zu einem Ziel (wie ein Hase, Känguru oder Möbel-Haustier). · Aliase: `hop_to`, `hoppeln`, `springen_zu`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `hoehe` | Zahl (≥ 0.05, ≤ 3) | `0.3` | Höhe jedes Hüpfers (m) |
+| `weite` | Zahl (≥ 0.1, ≤ 4) | `0.6` | Weite jedes Hüpfers (m) |
+| `tempo` | Zahl (≥ 0.5, ≤ 5) | `2` | Hüpfer pro Sekunde |
+| `abstand` | Zahl (≥ 0, ≤ 5) |  |  |
+| `ende_richtung` | Grad / "kamera" / Ziel |  |  |
+
+#### `im_kreis_rennen`
+
+Rennt im Kreis um einen Mittelpunkt (Tisch, Baum, Figur) – zu zweit mit Versatz ergibt das die klassische Verfolgungsjagd. · Standarddauer 3 s · Aliase: `run_in_circles`, `kreis_rennen`, `kreisen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | Mittelpunkt des Kreises |
+| `radius` | Zahl (≥ 0.4, ≤ 20) | `1.6` |  |
+| `runden` | Zahl (≥ 0.25, ≤ 20) |  | Anzahl Runden (sonst aus Tempo und Dauer) |
+| `tempo` | Zahl (≥ 0.5, ≤ 10) | `3.4` | Meter pro Sekunde |
+| `drehsinn` | `links` \\| `rechts` | `links` | links = gegen den Uhrzeigersinn (von oben) |
+| `versatz` | Grad (≥ -360, ≤ 360) |  | Startwinkel auf dem Kreis (Grad, 0 = +Z-Seite); Standard: von der aktuellen Position aus |
+
+#### `jagen`
+
+Jagt hinter jemandem/etwas her: rennt mit nach vorn greifenden Armen (Ziel = wo der Gejagte hinläuft; Figur als Ziel: hält knapp dahinter an). · Aliase: `chase`, `chase_to`, `hinterher`, `verfolgen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `tempo` | Zahl (≥ 0.2, ≤ 10) | `3.8` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
+| `abstand` | Zahl (≥ 0, ≤ 5) |  | bleibt so weit vor dem Ziel stehen (Standard wie gehen_zu) |
+| `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende: Grad, "kamera" oder Ziel |
+
+#### `landen`
+
+Kommt aus der Luft herunter und landet (sanft oder „plumps“) – am Boden, auf einem Spot oder im Wasser (mit „wasser“). · Aliase: `land`, `herunterfallen`, `runterkommen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` | Ziel |  | wo (Spot/Punkt; sonst senkrecht nach unten) |
+| `hoehe` | Zahl (≥ -20, ≤ 200) |  | Landehöhe der Füße (m); Standard: Höhe des Ziels bzw. 0 |
+| `wasser` | Zahl (≥ -20, ≤ 50) |  | landet im Wasser mit dieser Oberflächenhöhe (steht danach bis zur Brust im Wasser) |
+| `art` | `sanft` \\| `plumps` | `sanft` | sanft = schwebt herunter, plumps = fällt und federt |
+
+#### `paddeln_zu`
+
+Paddelt aufrecht (Hundepaddeln, Wassertreten) zu einem Ziel – im Wasser („wasser“) oder mitten durch die Luft („hoehe“, z. B. nach „schweben“). Ohne Ortswechsel: Ziel = eigener Platz. · Aliase: `paddle`, `paddle_to`, `hundepaddeln`, `paddeln`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `tempo` | Zahl (≥ 0.2, ≤ 4) | `0.9` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
+| `abstand` | Zahl (≥ 0, ≤ 5) |  | bleibt so weit vor dem Ziel stehen (Standard wie gehen_zu) |
+| `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende: Grad, "kamera" oder Ziel |
+| `wasser` | Zahl (≥ -20, ≤ 50) |  | Höhe der Wasseroberfläche (m). Standard: die zuletzt benutzte; Ziel im Becken (y < −0.2) → −0.12 (Freibad); sonst Höhe des Ziels (Teich 0.03) |
+| `hoehe` | Zahl (≥ -20, ≤ 200) |  | in der Luft: Höhe der Füße über dem Boden am Ende (m); Standard: bleibt auf der aktuellen Höhe |
+
+#### `platzieren`
+
+Setzt die Figur sofort an einen anderen Ort/Richtung/Haltung (für Anschlüsse zwischen Einstellungen). · Standarddauer 0 s · Aliase: `teleport`, `setzen_auf`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `spot` | Ziel |  | Spot oder [x, y, z] |
+| `richtung` | Grad / "kamera" / Ziel |  |  |
+| `haltung` | `stehen` \\| `sitzen` \\| `liegen` |  |  |
+
+#### `rennen_zu`
+
+Rennt zu einem Ziel (vorgebeugt, große Schritte). · Aliase: `run`, `run_to`, `rennen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `tempo` | Zahl (≥ 0.3, ≤ 9) | `3.6` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
+| `abstand` | Zahl (≥ 0, ≤ 5) |  | bleibt so weit vor dem Ziel stehen (Standard: 1.25 m vor Figuren – Kinder 1.0 m –, 0.55 m vor Requisiten, 0 bei Spots; Umarmen: 0.6) |
+| `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende: Grad, "kamera" oder Ziel (Standard: zum Ziel bzw. Spot-Richtung) |
+
+#### `schleichen_zu`
+
+Schleicht auf Zehenspitzen zu einem Ziel: geduckt, hohe Schritte, Hände vorn, schaut sich um. · Aliase: `tiptoe`, `tiptoe_to`, `sneak`, `schleichen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `tempo` | Zahl (≥ 0.2, ≤ 3) | `0.75` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
+| `abstand` | Zahl (≥ 0, ≤ 5) |  | bleibt so weit vor dem Ziel stehen (Standard wie gehen_zu) |
+| `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende: Grad, "kamera" oder Ziel |
+
+#### `schweben`
+
+Schwerelos: hebt langsam ab (auch im Sitzen), treibt in der Luft, dreht und taumelt sanft, Arme und Beine schweben. Danach schweben_zu, paddeln_zu oder landen. · Standarddauer 4 s · Aliase: `float`, `levitate`, `abheben`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ -10, ≤ 200) | `1.2` | so viele Meter steigt die Figur (0 = schwebt auf der Stelle) |
+| `aufstieg` | Zahl (≥ 0.1, ≤ 30) | `1.6` | Sekunden für den Aufstieg |
+| `drehen` | Zahl (≥ -360, ≤ 360) | `12` | langsame Drehung um sich selbst (Grad pro Sekunde, 0 = keine) |
+| `taumeln` | Zahl (≥ 0, ≤ 1) | `0.45` | wie stark der Körper taumelt |
+| `wippen` | Zahl (≥ 0, ≤ 1) | `0.07` | sanftes Auf und Ab (m) |
+
+#### `schweben_zu`
+
+Treibt schwerelos zu einem Ziel (wie eine Seifenblase), dabei Drehen, Taumeln, Wippen; „hoehe“ = Höhe am Ende. · Aliase: `float_to`, `drift_to`, `treiben_zu`, `davonschweben`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `hoehe` | Zahl (≥ -10, ≤ 300) |  | Höhe der Füße am Ende (m); Standard: Höhe des Ziels, bei Zielen am Boden die aktuelle Höhe |
+| `tempo` | Zahl (≥ 0.1, ≤ 20) | `1` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `ausrichten` | true/false | `false` | true = dreht sich in Flugrichtung |
+| `drehen` | Zahl (≥ -360, ≤ 360) | `12` | langsame Drehung um sich selbst (Grad pro Sekunde, 0 = keine) |
+| `taumeln` | Zahl (≥ 0, ≤ 1) | `0.45` | wie stark der Körper taumelt |
+| `wippen` | Zahl (≥ 0, ≤ 1) | `0.07` | sanftes Auf und Ab (m) |
+
+#### `schwimmen_zu`
+
+Schwimmt (Kraul) zu einem Ziel im Wasser: legt sich flach aufs Wasser, Arme kreisen, Beine strampeln; am Ziel wieder aufrecht (im Wasser stehend/paddelnd). · Aliase: `swim`, `swim_to`, `kraulen_zu`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `tempo` | Zahl (≥ 0.2, ≤ 4) | `1.1` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
+| `abstand` | Zahl (≥ 0, ≤ 5) |  | bleibt so weit vor dem Ziel stehen (Standard wie gehen_zu) |
+| `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende: Grad, "kamera" oder Ziel |
+| `wasser` | Zahl (≥ -20, ≤ 50) |  | Höhe der Wasseroberfläche (m). Standard: die zuletzt benutzte; Ziel im Becken (y < −0.2) → −0.12 (Freibad); sonst Höhe des Ziels (Teich 0.03) |
+
+#### `springen`
+
+Springt in die Luft (auf der Stelle oder zu einem Ziel), Arme hoch. · Standarddauer 0.9 s · Aliase: `jump`, `huepfen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0.1, ≤ 6) | `0.7` | Sprunghöhe in Metern |
+| `ziel` | Ziel |  | Landepunkt (sonst auf der Stelle) |
+
+#### `umfallen`
+
+Kippt um wie ein Brett (nach hinten oder vorn) und bleibt liegen, bis „aufstehen“. · Standarddauer 0.8 s · Aliase: `fall_over`, `hinfallen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nach` | `hinten` \\| `vorne` | `hinten` |  |
+
+#### `verschwinden`
+
+Verschwindet mit „Plopp“ (schrumpft weg, optional mit Rauchwölkchen). · Standarddauer 0.35 s · Aliase: `disappear`, `weg`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `puff` | true/false | `true` |  |
+
+#### `versinken`
+
+Versinkt langsam (im Wasser, Treibsand, Schnee) – blubbernd, am Ende ragt nur noch eine Hand heraus oder die Figur ist weg. · Standarddauer 1.6 s · Aliase: `sink`, `untergehen`, `abtauchen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tiefe` | Zahl (≥ 0.1, ≤ 6) | `1.8` | wie tief (m) |
+| `weg` | true/false | `false` | am Ende unsichtbar |
+| `arme` | true/false | `true` | Arme hoch beim Versinken |
+
+#### `werfen`
+
+Wirft ein gehaltenes Requisit im Bogen zu einem Ziel; ist das Ziel eine Figur, fängt sie es. · Standarddauer 0.7 s · Aliase: `throw`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Ziel |  | Requisit-ID (muss gehalten werden) |
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `bogen` | Zahl (≥ 0, ≤ 10) | `1.2` | Bogenhöhe in Metern |
+
+## Ausdrücke
+
+Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdruck": "freude"` oder als Aktion `{"wer": "mia", "ausdruck": "schock", "von": "S05"}`. Gesten wie `jubeln` bringen ihren eigenen Ausdruck mit (nur solange die Geste läuft).
+
+| Ausdruck | Beschreibung | Aliase |
+|---|---|---|
+| `angst` | Angst: Kulleraugen mit kleinen Pupillen, Wellenmund, Schweißtropfen. | `scared`, `furcht` |
+| `den_traenen_nah` | Den Tränen nah: große glitzernde Augen, Tränentropfen, Wellenmund. | `teary`, `gleich_weinen` |
+| `ekel` | Ekel: Augen zusammengekniffen, Zunge raus, grünlich. | `disgust`, `igitt` |
+| `entschlossen` | Entschlossen: Brauen tief, fester Blick mit Glitzer, kleines Lächeln. | `determined`, `mutig` |
+| `entsetzt` | Entsetzt: starre Kulleraugen, blasses Gesicht, Schattenstriche. | `horrified`, `grusel` |
+| `erleichtert` | Erleichtert: Augen zu, kleines Lächeln, Schweißtropfen („Puh!“). | `relieved`, `puh` |
+| `erschoepft` | Erschöpft: Augen fast zu, Augenringe, Mund offen, Schweiß. | `exhausted`, `fertig` |
+| `fies` | Fieses Grinsen: Augen schmal, Brauen tief, breites Zähnegrinsen (hat einen Plan). | `evil`, `scheming`, `plan` |
+| `frech` | Frech: zwinkert und streckt die Zunge raus. | `cheeky` |
+| `freude` | Fröhlich, offenes Lächeln. | `happy`, `froh` |
+| `frieren` | Friert: zugekniffene Augen, klappernde Zähne, blaues Gesicht. | `cold`, `freezing`, `kalt` |
+| `gaehnen` | Gähnt: Augen zu, Mund weit offen, Tränchen. | `yawn` |
+| `gelangweilt` | Gelangweilt: Augen halb zu, Blick zur Seite, schiefer Mund. | `bored` |
+| `genervt` | Genervt: Augen halb zu, schiefer Mund. | `annoyed` |
+| `grinsen` | Grinst schief und selbstzufrieden. | `grin`, `smirk` |
+| `heiss` | Viel zu heiß: halb geschlossene Augen, Zunge raus, rot, Schweiß überall. | `hot`, `schwitzen` |
+| `hochnaesig` | Hochnäsig: Augen zu, Brauen hoch, schiefes Lächeln. | `snooty`, `eingebildet` |
+| `idee` | Hat eine Idee: Augen auf, Lächeln, Glühbirne über dem Kopf. | `idea` |
+| `jubel` | Überglücklich: Augen ^^, Mund ganz weit auf, knallrote Wangen. | `overjoyed`, `uebergluecklich` |
+| `kichern` | Kichert verschmitzt: Augen ^^, kleiner offener Mund, rote Wangen. | `giggle` |
+| `ko` | K.o.: X-Augen, Wellenmund, Sterne kreisen. | `knocked_out` |
+| `konzentriert` | Konzentriert: Augen schmal, Zungenspitze im Mundwinkel. | `focused` |
+| `kuss` | Kussmund: Augen zu, gespitzte Lippen, Herzchen. | `kiss`, `kussmund` |
+| `lachen` | Lacht herzhaft, Augen zu Bögen (^^), Mund weit offen. | `laugh` |
+| `lecker` | Lecker: Augen ^^, Zunge leckt die Lippen, rote Wangen. | `yummy`, `hungrig` |
+| `muede` | Müde: halb geschlossene Augen, flacher Mund. | `tired` |
+| `nachdenklich` | Denkt nach: Blick nach oben zur Seite, schiefer Mund. | `thinking` |
+| `neutral` | Ruhig, leichtes Lächeln (Standard). | – |
+| `panik` | Panik: Kulleraugen, Mund weit auf, Schweiß, Schattenstriche, „!“. | `panic` |
+| `peinlich` | Peinlich berührt: Blick weg, Wellenmund, knallrote Wangen mit Strichen, Schweiß. | `embarrassed`, `verlegen` |
+| `pusten` | Pustet: dicke Backen, spitzer Mund. | `blow`, `backen` |
+| `rasend` | Rasend vor Wut: knallroter Kopf, Wutader, Zähne, „Wut“-Zeichen. | `furious`, `kocht` |
+| `schlafen` | Schläft: Augen zu, kleiner offener Mund, „Zzz“. | `sleeping` |
+| `schmollen` | Schmollt beleidigt: Blick zur Seite, Schnute, rote Wangen. | `pout`, `beleidigt` |
+| `schock` | Schock: riesige Augen, winzige Pupillen, Mund weit auf, „!“. | `shock`, `schreck` |
+| `schuechtern` | Schüchtern: Blick zur Seite nach unten, knallrote Wangen. | `shy` |
+| `schwindelig` | Schwindelig: Spiralaugen, Wellenmund, Sterne kreisen. | `dizzy` |
+| `skeptisch` | Skeptisch: eine Braue hoch, Augen schmal, schiefer Mund („Ja, klar …“). | `skeptical`, `misstrauisch` |
+| `stern_augen` | Begeistert: Sternchenaugen, breites Lachen. | `star_eyes`, `begeistert` |
+| `sternchenaugen` | Sternchenaugen mit offenem Staunemund – „Wahnsinn, will ich haben!“. | `starry_eyed`, `sterne_augen` |
+| `stolz` | Stolz und zufrieden: Augen zu Bögen, breites Lächeln. | `proud` |
+| `traenen_lachen` | Lacht Tränen: zugekniffene Augen, Riesenlachen, Tränentropfen. | `laugh_cry`, `traenen_lachend` |
+| `traurig` | Traurig: Brauen innen hoch, Mundwinkel runter, Blick gesenkt. | `sad` |
+| `unschuldig` | Unschuldsmiene: große glitzernde Augen nach oben, winziges Lächeln („Ich war’s nicht!“). | `innocent` |
+| `verliebt` | Verliebt: Herzaugen, rote Wangen, Herzchen über dem Kopf. | `in_love` |
+| `vertraeumt` | Verträumt: Blick nach oben, sanftes Lächeln, Glitzer in den Augen. | `dreamy`, `schwaermen` |
+| `verwirrt` | Verwirrt: eine Braue hoch, Wellenmund, „?“ über dem Kopf. | `confused` |
+| `weinen` | Weint: zugekniffene Augen, Tränenbäche, offener Mund. | `cry` |
+| `wow` | Staunt: große Augen, hochgezogene Brauen, Mund „O“. | `staunen`, `ueberrascht` |
+| `wuetend` | Wütend: Brauen tief und schräg, Zähne zusammen, roter Kopf. | `angry`, `sauer` |
+| `zwinkern` | Zwinkert verschmitzt mit einem Auge. | `wink` |
+
+## Figuren
+
+Die Besetzung steht oben im Drehbuch: `"figuren": {"mia": {"alter": "kind", "haare": "zopf", …}}`. Felder je Körper:
+
+### Körper `ente`
+
+Watschelnde Klötzchen-Ente mit breitem Schnabel und Schwimmfüßen (läuft auch Schlittschuh: gleiten_zu). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = normal; 3 = Riesentier) |
+| `gefieder` | Farbe | `#f7f7f2` | Gefieder (z. B. "gelb" für Küken) |
+| `schnabel` | Farbe | `#ff9a1f` | Schnabel und Füße |
+| `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 0.622 | 0.527 | 0.12 | 0.481 |
+| `teen` | 0.622 | 0.527 | 0.12 | 0.481 |
+| `kind` | 0.622 | 0.527 | 0.12 | 0.481 |
+
+### Körper `hamster`
+
+Pummeliger Klötzchen-Hamster, steht aufrecht (Pfötchen wie Arme), mit dicken Backen und runden Ohren. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = normal; 3 = Riesentier) |
+| `fell` | Farbe | `#e7b26a` | Fellfarbe |
+| `fell2` | Farbe | `#fff3df` | Bauch und Backen |
+| `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 0.596 | 0.486 | 0.07 | 0.538 |
+| `teen` | 0.596 | 0.486 | 0.07 | 0.538 |
+| `kind` | 0.596 | 0.486 | 0.07 | 0.538 |
+
+### Körper `hund`
+
+Klötzchen-Hund mit Schlappohren, Schnauze, Halsband und Wedelschwanz (wedelt mehr, wenn er sich freut). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = normal; 3 = Riesentier) |
+| `fell` | Farbe | `#b9834f` | Fellfarbe |
+| `fell2` | Farbe | `#f3dcb5` | Schnauze, Bauch, Pfoten |
+| `muster` | `einfarbig` \\| `flecken` \\| `streifen` | `einfarbig` | Fellmuster am Rumpf |
+| `halsband` | true/false | `true` |  |
+| `halsbandfarbe` | Farbe | `rot` | Halsband |
+| `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 0.897 | 0.737 | 0.617 | 0.692 |
+| `teen` | 0.897 | 0.737 | 0.617 | 0.692 |
+| `kind` | 0.897 | 0.737 | 0.617 | 0.692 |
+
+### Körper `katze`
+
+Klötzchen-Katze mit Spitzohren, Schnurrhaaren und langem Schwanz. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = normal; 3 = Riesentier) |
+| `fell` | Farbe | `#f0a24a` | Fellfarbe |
+| `fell2` | Farbe | `#fff4e2` | Bauch und Pfoten |
+| `muster` | `einfarbig` \\| `flecken` \\| `streifen` | `streifen` | Fellmuster am Rumpf |
+| `halsband` | true/false | `false` |  |
+| `halsbandfarbe` | Farbe | `blau` | Halsband |
+| `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 0.81 | 0.59 | 0.47 | 0.615 |
+| `teen` | 0.81 | 0.59 | 0.47 | 0.615 |
+| `kind` | 0.81 | 0.59 | 0.47 | 0.615 |
+
+### Körper `kuehlschrank`
+
+Kühlschrank als Haustier: Gesicht auf der Gefrierfachtür, hüpft beim Gehen, wedelt mit der großen Tür (innen beleuchtet, voll Eis oder Essen). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = normal) |
+| `farbe` | Farbe | `#dff3ff` | Gehäuse |
+| `akzent` | Farbe | `#7ec8f2` | Griffe und Kanten |
+| `inhalt` | `eis` \\| `essen` \\| `leer` | `essen` | was man bei offener Tür sieht |
+| `tuer` | Zahl (≥ 0, ≤ 120) | `0` | Tür dauerhaft so weit offen (Grad); wedeln/winken öffnen sie zusätzlich |
+| `magnete` | true/false | `true` | bunte Magnete an der Tür |
+| `augenfarbe` | Farbe | `#2b1d14` | Augen- und Mundfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 1.49 | 1.274 | 0.05 | 0.883 |
+| `teen` | 1.49 | 1.274 | 0.05 | 0.883 |
+| `kind` | 1.49 | 1.274 | 0.05 | 0.883 |
+
+### Körper `mensch`
+
+Klötzchen-Mensch mit Kopf, Oberkörper, Armen und Beinen (ohne Knie/Ellbogen). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `alter` | `erwachsen` \\| `teen` \\| `kind` \\| `senior` \\| `kleinkind` | `erwachsen` | Körpergröße/Proportionen: erwachsen ≈ 1.95 m, teen ≈ 1.7 m, kind ≈ 1.4 m, kleinkind ≈ 1.1 m (großer Kopf), senior ≈ 1.85 m (graue Haare, wenn keine Haarfarbe angegeben) |
+| `groesse` | Zahl (≥ 0.5, ≤ 1.6) | `1` | Skalierung (1 = normal) |
+| `haut` | Farbe | `hell` | Hautfarbe: hell, mittel, gebraeunt, dunkel, sehr_dunkel, gelb oder #rrggbb |
+| `haare` | Frisur-Name | `kurz` |  |
+| `haarfarbe` | Farbe | (automatisch) | Haarfarbe (Standard: dunkelbraun, bei „senior“ hellgrau) |
+| `oberteil` | Farbe | `blau` | Farbe von Shirt/Pulli |
+| `aermel` | `kurz` \\| `lang` \\| `keine` | `kurz` | kurz, lang oder keine (ärmellos) |
+| `motiv` | Motiv-Name | `keins` | Aufdruck vorne auf dem Oberteil |
+| `motivfarbe` | Farbe | `weiss` |  |
+| `motiv_text` | Text (≤ 3 Zeichen) |  | Buchstaben für Motiv „buchstabe“, z. B. "M" |
+| `hose` | Farbe | `dunkelblau` |  |
+| `schuhe` | Farbe | `weiss` |  |
+| `augenfarbe` | Farbe | `#2b1d14` | Farbe von Augen und Mund-Linien |
+| `extras` | Liste |  | Accessoires, z. B. ["brille","kappe"] |
+| `extra_farbe` | Farbe | `rot` | Farbe der Accessoires (Mütze, Kappe, Schleife …) |
+| `unterteil` | `hose` \\| `shorts` \\| `rock` \\| `kleid` \\| `latzhose` \\| `badehose` \\| `badeanzug` | `hose` | hose; shorts; rock (Farbe „hose“); kleid (Farbe „oberteil“); latzhose; badehose (Oberkörper frei, barfuß); badeanzug (Farbe „oberteil“, barfuß) |
+| `beine` | Farbe |  | Farbe der Beine unter Rock/Shorts/Kleid (Standard: Hautfarbe; z. B. "weiss" = Strumpfhose) |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 1.935 | 1.695 | 0.74 | 1 |
+| `teen` | 1.726 | 1.498 | 0.644 | 0.95 |
+| `kind` | 1.383 | 1.177 | 0.488 | 0.86 |
+
+### Körper `sofa`
+
+Sofa als Haustier: Gesicht auf der Rückenlehne, hüpft auf kurzen Beinen, schnurrt (Geste „brummen“), wedelt mit der Quaste. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = normal) |
+| `farbe` | Farbe | `#3f6fb5` | Bezug |
+| `kissen` | Farbe | `#f2c14e` | Kissen und Quaste |
+| `augenfarbe` | Farbe | `#2b1d14` | Augen- und Mundfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 0.9 | 0.686 | 0.05 | 0.638 |
+| `teen` | 0.9 | 0.686 | 0.05 | 0.638 |
+| `kind` | 0.9 | 0.686 | 0.05 | 0.638 |
+
+### Körper `stehlampe`
+
+Stehlampe als Haustier: Gesicht auf dem leuchtenden Schirm (der Schirm schaut sich um), hüpft auf dem Standfuß, wedelt mit dem Kabel – Gassi gehen mit der Leine (Effekt „leine“). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = normal) |
+| `farbe` | Farbe | `#fff0d0` | Lampenschirm |
+| `mast` | Farbe | `#c9a45c` | Stange |
+| `augenfarbe` | Farbe | `#2b1d14` | Augen- und Mundfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 1.509 | 1.394 | 0.05 | 0.532 |
+| `teen` | 1.509 | 1.394 | 0.05 | 0.532 |
+| `kind` | 1.509 | 1.394 | 0.05 | 0.532 |
+
+### Körper `toaster`
+
+Toaster als Haustier: Gesicht vorne, hüpft und rennt, bei Freude (Arme hoch, Sprünge) springt der Toast heraus, wedelt mit dem Kabel. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = normal) |
+| `farbe` | Farbe | `#d9534f` | Gehäuse |
+| `augenfarbe` | Farbe | `#2b1d14` | Augen- und Mundfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 0.36 | 0.206 | 0.05 | 0.468 |
+| `teen` | 0.36 | 0.206 | 0.05 | 0.468 |
+| `kind` | 0.36 | 0.206 | 0.05 | 0.468 |
+
+### Körper `vogel`
+
+Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet sich beim Reden) und Federschopf. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = normal; 3 = Riesentier) |
+| `gefieder` | Farbe | `#4d9de0` | Gefieder |
+| `bauch` | Farbe | `#ffe3b3` | Bauch |
+| `schnabel` | Farbe | `#ffa62b` | Schnabel und Beine |
+| `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 0.522 | 0.432 | 0.09 | 0.462 |
+| `teen` | 0.522 | 0.432 | 0.09 | 0.462 |
+| `kind` | 0.522 | 0.432 | 0.09 | 0.462 |
+
+### Frisuren (`haare`)
+
+| Frisur | Beschreibung |
+|---|---|
+| `afro` | Großer runder Afro aus vielen Locken. |
+| `bob` | Bob bis zum Kinn. |
+| `dauerwelle` | Kurze, dicht gelockte Dauerwelle (typisch Oma). |
+| `dutt` | Haarknoten oben auf dem Kopf. |
+| `flechtzopf` | Langer geflochtener Zopf hinten mit Haargummi. |
+| `glatze` | Keine Haare. |
+| `haarkranz` | Glatze oben, Haarkranz an Seiten und hinten (Opa). |
+| `hochzopf` | Hoher Pferdeschwanz oben am Hinterkopf. |
+| `irokese` | Irokesenschnitt (hoher Kamm in der Mitte). |
+| `kurz` | Kurze Haare mit kleinem Pony. |
+| `lang` | Lange Haare bis über die Schultern. |
+| `locken` | Wuschelige Locken. |
+| `seitenscheitel` | Kurz mit schwungvollem Seitenscheitel. |
+| `seitenzopf` | Seitlicher Pferdeschwanz über der Schulter. |
+| `stachel` | Stachelfrisur mit Spitzen nach oben. |
+| `stoppeln` | Ganz kurzer Stoppelschnitt (Buzzcut). |
+| `tolle` | Schwungvolle Tolle vorne, kurze Seiten (Rock ’n’ Roll, cool). |
+| `topfschnitt` | Topfschnitt: glatter Helm mit geradem Pony knapp über den Brauen. |
+| `wellen` | Lange gewellte Haare bis über die Schultern. |
+| `zoepfe` | Zwei Zöpfe an den Seiten. |
+| `zopf` | Pferdeschwanz hinten. |
+| `zwei_dutts` | Zwei Haarknoten oben links und rechts. |
+
+### Accessoires (`extras`, Liste)
+
+| Accessoire | Ort | Beschreibung |
+|---|---|---|
+| `badekappe` | kopf | Glatte Badekappe mit Streifen (Farbe: extra_farbe). |
+| `bart` | kopf | Rauschebart unter dem Mund (Haarfarbe) – Opa, Zwerg, Weihnachtsmann. |
+| `brille` | kopf | Runde Brille. |
+| `fliege` | koerper | Fliege am Kragen (Farbe: extra_farbe). |
+| `gesichts_extras` | gesicht | Bekommt jede Figur automatisch (nicht eintragen): zeichnet Wutader, Tränentropfen, Glitzeraugen, Schattenstriche, Verlegenheits-Striche, Schweißperlen und Augenringe, wenn ein Ausdruck sie verlangt. |
+| `heiligenschein` | kopf | Leuchtender goldener Heiligenschein über dem Kopf („Ich war’s nicht!“). |
+| `helm` | kopf | Fahrradhelm mit Lüftungsschlitzen und Schirm (Farbe: extra_farbe). |
+| `hut` | kopf | Zylinderhut (Zauberer, feiner Herr). |
+| `kappe` | kopf | Baseballkappe mit Schirm (Farbe: extra_farbe). |
+| `kappe_rueckwaerts` | kopf | Baseballkappe verkehrt herum, Schirm hinten (Farbe: extra_farbe). |
+| `katzenohren` | kopf | Haarreif mit Katzenohren (Farbe: extra_farbe, innen rosa). |
+| `kochmuetze` | kopf | Weiße Kochmütze (Bäcker, Köchin). |
+| `kopfhoerer` | kopf | Große Kopfhörer. |
+| `krawatte` | koerper | Krawatte (Farbe: extra_farbe). |
+| `krone` | kopf | Goldene Krone mit Edelsteinen. |
+| `laborkittel` | koerper | Weißer Laborkittel (Forscher, Ärztin) mit langen Ärmeln, Kragen und Stift in der Brusttasche. |
+| `muetze` | kopf | Wollmütze mit Bommel (Farbe: extra_farbe). |
+| `partyhut` | kopf | Spitzer Partyhut mit Streifen und Bommel (Farbe: extra_farbe). |
+| `pflaster` | gesicht | Pflaster auf der Wange (nach einem Sturz). |
+| `rucksack` | koerper | Rucksack auf dem Rücken (Farbe: extra_farbe). |
+| `schal` | koerper | Dicker Schal um den Hals mit zwei Enden vorne (Farbe: extra_farbe). |
+| `schleife` | kopf | Haarschleife oben seitlich (Farbe: extra_farbe). |
+| `schnurrbart` | gesicht | Schnurrbart (in Haarfarbe). |
+| `schuerze` | koerper | Schürze mit Latz, Bändern und Tasche (Farbe: extra_farbe – "weiss" für Köche). |
+| `schwimmbrille` | kopf | Schwimmbrille über den Augen mit Gummiband (Rahmenfarbe: extra_farbe, Gläser getönt). |
+| `schwimmbrille_stirn` | kopf | Schwimmbrille hochgeschoben auf der Stirn – lässig, Augen frei (Farbe: extra_farbe). |
+| `schwimmfluegel` | koerper | Aufblasbare Schwimmflügel an beiden Oberarmen (Farbe: extra_farbe, z. B. "orange"). |
+| `schwimmring` | koerper | Rot-weißer Schwimmring um den Bauch (Farbe: extra_farbe). |
+| `sommersprossen` | gesicht | Sommersprossen auf den Wangen. |
+| `sonnenbrille` | kopf | Coole dunkle Sonnenbrille. |
+| `sonnenhut` | kopf | Strohhut mit breiter Krempe und Band (Bandfarbe: extra_farbe) – Sommer, Strand, Garten. |
+| `stirnband` | kopf | Sport-Stirnband (Farbe: extra_farbe). |
+| `umhang` | koerper | Superhelden-Umhang (Farbe: extra_farbe). |
+| `zauberhut` | kopf | Spitzer Zauberhut mit breiter Krempe und Sternen (Farbe: extra_farbe, z. B. "lila"). |
+
+### Motive (`motiv`, Aufdruck vorne auf dem Oberteil)
+
+| Motiv | Beschreibung |
+|---|---|
+| `blitz` | Blitz. |
+| `blume` | Große Blume mit sechs Blütenblättern. |
+| `buchstabe` | Buchstabe(n) aus „motiv_text“ (z. B. Anfangsbuchstabe). |
+| `dino` | Dinosaurier. |
+| `eis` | Eistüte mit drei Kugeln. |
+| `fussball` | Fußball. |
+| `herz` | Herz. |
+| `karo` | Kariert (Karomuster). |
+| `katze` | Katzengesicht. |
+| `keins` | Kein Aufdruck. |
+| `kreis` | Großer Kreis. |
+| `mond` | Mondsichel mit Sternen. |
+| `note` | Zwei Musiknoten. |
+| `pfote` | Pfotenabdruck. |
+| `punkte` | Punkte. |
+| `rakete` | Rakete mit Flammen. |
+| `regenbogen` | Regenbogen mit Wolken. |
+| `schraeg` | Diagonale Streifen. |
+| `smiley` | Lachgesicht. |
+| `sonne` | Lachende Sonne mit Strahlen. |
+| `stern` | Großer Stern. |
+| `streifen` | Querstreifen. |
+| `zahl` | Große Trikotnummer aus „motiv_text“ (Standard 10) mit Umrandung. |
+
+## Kamera-Presets
+
+`"kamera": "nah"` oder `{"preset": "nah", "ziel": "mia", …}`. Sichtbare Höhe = wie viel Meter am Motiv senkrecht ins Hochformat passen (für einen Erwachsenen von 1.95 m; Kinder werden kleiner gerahmt). Bild-y = wo das Motiv senkrecht sitzt (0 = oben, 1 = unten); die Ein-Wort-Untertitel stehen bei ≈ 0.58. Die Richtung plant die Engine pro Einstellung: vor dem Gesicht bzw. vor der laufenden Figur, zur Vorderseite des Orts hin, mit freier Sicht (siehe DREHBUCH.md).
+
+| Preset | Wofür | Sichtbare Höhe | Bild-y | Kamerahöhe (Grad) | Winkel | Brennweite (fov) | Aliase |
+|---|---|---|---|---|---|---|---|
+| `amerikanisch` | Ganze Figur formatfüllend (Kopf bis Fuß) – Gesten mit dem ganzen Körper, zwei Figuren nebeneinander. | 2.7 m | 0.21 | 5° | ±20° | 38° | `cowboy`, `medium` |
+| `detail` | Detail: die Augen oder ein Gegenstand ganz nah – Hinweis, Überraschung (Insert). | 0.5 m (nach Kopfgröße) | 0.42 | 6° | ±10° | 28° | `extreme_close_up`, `insert` |
+| `frosch` | Froschperspektive: vom Boden nach oben – Figur wirkt groß, mächtig, bedrohlich oder heldenhaft. | 2.9 m | 0.24 | 0° | ±18° | 55° | `worms_eye`, `low_angle`, `untersicht` |
+| `gross` | Großaufnahme: Kopf füllt ¾ der Bildbreite – starke Gefühle, Pointen. | 1.3 m (nach Kopfgröße) | 0.3 | 3° | ±15° | 32° | `close_up`, `closeup` |
+| `halbtotale` | Ganze Figur mit viel Umgebung – Ankommen, Gehen, wo sind wir. | 4.2 m | 0.5 | 7° | ±20° | 40° | `full_shot`, `full`, `medium_wide` |
+| `nah` | Kopf bis Knie – Reaktionen, Sprechen mit Händen (häufigste Einstellung). | 1.8 m | 0.25 | 4° | ±18° | 35° | `close`, `medium_close` |
+| `totale` | Weite Einstellung: ganzer Ort, Figuren klein – zum Orientieren (Szenenanfang). Ohne „ziel“ die Totale des Orts. | 15 m | 0.55 | 16° | ±15° | 45° | `wide`, `establishing` |
+| `ueber_schulter` | Über die Schulter von „ziel“ auf „ziel2“ (oder "ziel": ["a","b"]) – Gespräche, Konfrontationen. A ragt an den Bildrand, B sitzt im anderen Bilddrittel. | – | 0.36 | – | – | 40° | `over_shoulder`, `ots` |
+| `vogel` | Vogelperspektive: steil von oben – Überblick, Figur wirkt klein/verloren. | 6.5 m | 0.5 | 76° | ±10° | 45° | `birds_eye`, `top` |
+
+## Kamera-Bewegungen
+
+`"bewegung": "name"` (Stärke mit `"staerke"`, 1 = normal; Verlauf mit `"easing"`: `linear`, `rein`, `raus`, `reinraus`, `sanft`). Ohne Angabe: `leicht_ran`.
+
+| Bewegung | Beschreibung | Aliase |
+|---|---|---|
+| `fahrt_links` | Seitliche Kamerafahrt nach links (Motiv bleibt im Bild). | `truck_left`, `dolly_left` |
+| `fahrt_rechts` | Seitliche Kamerafahrt nach rechts. | `truck_right`, `dolly_right` |
+| `kippen` | Kamera kippt langsam schräg (Dutch Angle: Unsicherheit, Chaos). | `dutch` |
+| `kran_hoch` | Kamera steigt nach oben (Überblick, Abschied). | `crane_up` |
+| `kran_runter` | Kamera sinkt nach unten (Ankunft, Nähe). | `crane_down` |
+| `kreisen_links` | Kamera kreist um das Motiv (von oben gesehen im Uhrzeigersinn, ≈ 32°). | `orbit_left` |
+| `kreisen_rechts` | Kamera kreist um das Motiv (gegen den Uhrzeigersinn, ≈ 32°). | `orbit_right`, `orbit` |
+| `leicht_ran` | Kaum merkliches Heranfahren (≈ 6 %) – Standard, wenn keine Bewegung angegeben ist. | `standard`, `atmen` |
+| `ranfahren` | Heranfahren (≈ 25 %): Spannung, Gefühl wird stärker, Hinweis. | `push_in`, `heran` |
+| `rausfahren` | Wegfahren (≈ 30 %): Enthüllung, Einsamkeit, Ende. | `pull_out`, `zurueck` |
+| `schnell_ran` | Ruckartiger Zoom aufs Motiv in den ersten 0.3 s (Comedy, Schreck). | `crash_zoom` |
+| `schwenk_links` | Schwenk nach links (Kamera dreht sich, Motiv wandert nach rechts). | `pan_left` |
+| `schwenk_rechts` | Schwenk nach rechts. | `pan_right` |
+| `statisch` | Kamera steht völlig still (folgt aber dem Motiv, außer "folgen": false). | `static`, `keine` |
+| `wackeln` | Unruhige Handkamera (Gefahr, Erdbeben, Hektik) – kräftiges Wackeln. | `handheld`, `shake` |
+| `zoom_raus` | Optischer Zoom hinaus. | `zoom_out` |
+| `zoom_rein` | Optischer Zoom hinein (Hintergrund rückt näher). | `zoom_in` |
+
+## Lichtstimmungen
+
+`"licht": "nacht"` oder `{"stimmung": "tag", "wechsel": [{"zu": "sonnenuntergang", "von": "S05", "dauer": 2}]}` je Szene. Ohne Angabe: das Standardlicht des Orts.
+
+| Stimmung | Beschreibung | Aliase |
+|---|---|---|
+| `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
+| `goldene_stunde` | Warmes, tiefes Sonnenlicht, lange weiche Schatten, cremiger Himmel (Standard-Look). | `golden_hour`, `golden` |
+| `innen_gemuetlich` | Gemütlich drinnen: warmes Lampenlicht, Sonne fällt durchs Fenster. | `cozy`, `innen` |
+| `innen_kalt` | Kühl drinnen: bläuliches Licht (Büro, Krankenhaus, Regentag). | `cold_interior` |
+| `innen_nacht` | Drinnen nachts: Lampen an, draußen dunkel. | `night_interior` |
+| `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |
+| `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
+| `sonnenuntergang` | Sonnenuntergang: orange-pinker Himmel, sehr tiefe rote Sonne. | `sunset` |
+| `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
+| `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
+
+## Übergänge
+
+In einer Einstellung: `"uebergang": "weissblitz"` oder `{"art": "schwarzblende", "dauer": 0.8}` – gilt für den Schnitt **in** diese Einstellung. Am Filmende: `"ende": {"uebergang": "schwarzblende", "dauer": 0.6}`.
+
+| Übergang | Beschreibung | Standarddauer | Aliase |
+|---|---|---|---|
+| `schnitt` | Harter Schnitt (Standard). | 0 s | `cut`, `keiner` |
+| `schwarzblende` | Abblenden auf Schwarz und wieder auf – für „später“, Szenenwechsel, Ende. | 0.7 s | `fade`, `fade_black`, `abblende` |
+| `ueberblendung` | Weiche Überblendung vom alten ins neue Bild. | 0.5 s | `dissolve`, `crossfade` |
+| `weissblende` | Weich über Weiß blenden – Traum, Erinnerung, Magie. | 0.8 s | `fade_white` |
+| `weissblitz` | Weißer Blitz genau auf dem Schnitt – für Überraschungen, Zeitsprünge, „Was wäre wenn …“. | 0.4 s | `white_flash`, `blitz` |
+
+## Ziele und Körperteile
+
+Ein Ziel (für `ziel`, `an`, `blick`, `zu` …) ist: eine Figur der Szene (`"mia"`), ein Körperteil (`"mia.kopf"`), eine Requisit-ID, ein Spot des Orts oder ein Punkt `[x, y, z]` in Metern. Körperteile: `kopf`, `gesicht`, `augen`, `brust`, `hand_rechts`, `hand_links`, `fuesse`, `oben`. `"kamera"` ist bei `anschauen`, `blick` und Richtungen erlaubt.
+
+## Farben
+
+Farben sind `"#rrggbb"`, `"#rgb"` oder ein Name:
+
+| Name | Hex | | Name | Hex |
+|---|---|---|---|---|
+| `weiss` | `#f7f7f2` | | `schwarz` | `#1d1d22` |
+| `grau` | `#8c8f96` | | `hellgrau` | `#c9ccd1` |
+| `dunkelgrau` | `#4a4d55` | | `rot` | `#e0403a` |
+| `dunkelrot` | `#9e2a2b` | | `rosa` | `#f6a5c0` |
+| `pink` | `#e9489e` | | `orange` | `#ff8a1f` |
+| `gelb` | `#f7cf2d` | | `gold` | `#e9b52b` |
+| `beige` | `#e8d4a8` | | `creme` | `#f6ecd4` |
+| `braun` | `#8a5a33` | | `hellbraun` | `#b9834f` |
+| `dunkelbraun` | `#5a3920` | | `gruen` | `#46a83a` |
+| `hellgruen` | `#8fd35a` | | `dunkelgruen` | `#2f6b2a` |
+| `tuerkis` | `#2ec4b6` | | `hellblau` | `#7ec8f2` |
+| `blau` | `#2f6fdb` | | `dunkelblau` | `#22357a` |
+| `lila` | `#8a4fd6` | | `flieder` | `#c3a6ec` |
+| `silber` | `#c8ccd4` | | `mint` | `#9fe8c8` |
+
+Hautfarben (`haut`): `hell` `#f6d2b0`, `mittel` `#e8b48a`, `gebraeunt` `#c98d5e`, `dunkel` `#8d5a3b`, `sehr_dunkel` `#5e3a26`, `gelb` `#f5cf4a`.

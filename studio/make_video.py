@@ -1,44 +1,121 @@
 #!/usr/bin/env python3
-"""Macht aus Gameplay + Stimme + Story ein fertiges YouTube-Short (1080x1920).
+"""Macht aus einem Animationsfilm, Gameplay oder einer Studio-Aufnahme + Stimme + Story ein YouTube-Short
+(1080x1920).
 
 Benutzung:
+  python3 studio/make_video.py --story studio/stories/008-moebel-haustier.json --voice work/008.mp3 \
+      --zeiten work/008-zeiten.json --film work/008-film.mp4 --out work/008.mp4 [--captions wort|mitte|unten]
   python3 studio/make_video.py --story studio/stories/001-zahl-ueber-dem-kopf.json \
       --voice work/001.mp3 --gameplay gameplay/ --out work/001.mp4 [--music musik.mp3] [--seed 1]
+  python3 studio/make_video.py --story studio/stories/006-lift-stecken.json \
+      --voice work/006.mp3 --scene aufnahmen/006.mp4 --out work/006.mp4
 
-- Gameplay: eine Datei oder ein Ordner mit .mp4/.mov/.mkv/.webm (holen mit
+- Animationsfilm (--film): ein fertig gerenderter Film (node studio/anim/render.cjs …, stumm). Keine
+  Klappen-Erkennung; auf 1080x1920 skaliert/zugeschnitten nur, wenn er eine andere Größe hat. Ist er
+  kürzer als Stimme + Nachlauf, bleibt das letzte Bild stehen, ist er länger, wird das Ende
+  abgeschnitten (über 2 s Unterschied: Zeile „PROBLEM:“). Kein Hook-Text im Bild (FORMAT.md,
+  Abschnitt 4: kein Titeltext). Untertitel standardmäßig „wort“.
+- Untertitel „wort“ (--captions wort, braucht --zeiten von tts.py): genau ein Wort, wie
+  FORMAT.md, Abschnitt 6: Schrift Lilita One (studio/fonts/, OFL), Großbuchstaben 64 px hoch,
+  Wortmitte bei 58 % der Bildhöhe, weiß mit 4 px schwarzem Rand und weichem Schatten 5 px nach
+  unten, ohne Satzzeichen und ohne Animation, längere Wörter werden schmaler. Jedes Wort beginnt
+  an seiner Stelle im Satz (anteilig nach der Position im Satztext, wie die Wort-Anker der
+  Engine), bleibt in Pausen stehen und verschwindet, wenn die Erzählung endet.
+
+- Gameplay (--gameplay): eine Datei oder ein Ordner mit .mp4/.mov/.mkv/.webm (holen mit
   python3 studio/fetch_gameplay.py). Ein zufälliger Abschnitt wird gewählt,
   auf 9:16 zugeschnitten und stumm geschaltet.
-- Untertitel: groß, mittig, 2-3 Wörter auf einmal, verteilt über die Stimme.
-- Hook-Text: oben, in den ersten 3 Sekunden.
+- Studio-Aufnahme (--scene): Bildschirmaufnahme einer Szene aus Roblox Studio mit
+  „Klappen“ (ganzes Studio-Bild magenta, RGB 255/0/255). Das Programm findet die
+  Startklappe (Szene beginnt, wenn sie verschwindet), die Endklappe (Szene endet) und das
+  Studio-Bild in der Aufnahme, schneidet die 9:16-Mitte heraus und passt das Tempo an die
+  Stimme an (Faktor 0,75–1,33; fehlt danach Zeit, bleibt das letzte Bild stehen, ist es zu
+  lang, wird das Ende abgeschnitten). Ton der Aufnahme wird nie verwendet.
+- Untertitel „mitte“/„unten“: groß, 2-3 Wörter auf einmal, verteilt über die Stimme; bei Gameplay
+  mittig, bei Studio-Aufnahmen unten (--captions ändert das; „wort“ geht mit --zeiten auch hier).
+- Hook-Text: oben, in den ersten 3 Sekunden (nur Gameplay und Studio-Aufnahme).
+- --zeiten DATEI: die Satzzeiten von tts.py --zeiten; sie müssen zur Stimme passen (dauer =
+  Länge der Stimme, sonst Abbruch).
 - Ist die Stimme länger als max_seconds aus studio/config.json (Standard 59),
   gibt es eine Warnung; gekürzt wird nicht.
+
+Exit-Codes: 0 = fertig, 1 = Fehler, 2 = Studio-Aufnahme unbrauchbar (Szene kürzer als 3 s).
 """
 from __future__ import annotations
 
 import argparse
 import json
+import math
 import random
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import tempfile
+import unicodedata
+from dataclasses import dataclass, field
 from pathlib import Path
 
 FONT = "Inter ExtraBold"
+FONTS_DIR = Path(__file__).resolve().with_name("fonts")
+WORD_FONT_FILE = FONTS_DIR / "LilitaOne-Regular.ttf"  # SIL Open Font License, siehe studio/fonts/OFL.txt
 W, H = 1080, 1920
 VIDEO_EXT = {".mp4", ".mov", ".mkv", ".webm"}
-TAIL = 0.6  # Sekunden Gameplay nach dem letzten Wort
+TAIL = 0.6  # Sekunden Bild nach dem letzten Wort
 DEFAULT_MAX_SECONDS = 59.0
 CONFIG = Path(__file__).resolve().with_name("config.json")
 # Breiten der Großbuchstaben von Inter ExtraBold (Geviert); alle anderen ≈ 0.70
 GLYPH = {"I": .29, "1": .44, "-": .47, "M": .95, "W": 1.06, "…": 1.06, **dict.fromkeys(".,:;!'()", .37)}
 MAX_TEXT_W = W - 100  # so breit darf ein Wort werden, das nicht umbrochen werden kann
 
+# Position von Untertiteln und Hook (ASS, PlayResY = 1920)
+CAP_BOTTOM_MARGIN = 400   # „unten“: Unterkante bei 79 % der Höhe, zweizeilig bis ca. 69 % hinauf
+HOOK_MARGIN = {"gameplay": 260, "scene": 150}  # Abstand des Hooks von oben (Szene: in den oberen 15 %)
 
-def fail(msg: str) -> None:
+# Ein-Wort-Untertitel (FORMAT.md, Abschnitt 6; gemessen am Beispielvideo)
+WORD_CAP_PX = 64          # Höhe der Großbuchstaben in Pixeln (bei 1920)
+WORD_CENTER_Y = 0.584     # Mitte der Großbuchstaben bei 58,4 % der Bildhöhe („58 %“)
+WORD_MAX_W = 0.86 * W     # breitere Wörter werden schmaler (bis 18 Buchstaben passen in voller Größe)
+WORD_OUTLINE = 4          # schwarzer Rand (px)
+WORD_SHADOW_Y = 5         # weicher Schatten so weit nach unten (px), halb durchsichtig
+WORD_SHADOW_BLUR = 3
+SATZ_RE = re.compile(r"(?<=[.!?:])\s+")  # Satzgrenzen wie tts.py, queue.py und die Engine
+TIMINGS_TOLERANCE = 0.1   # so weit darf „dauer“ der Satzzeiten von der Länge der Stimme abweichen (s)
+FILM_FPS = (23.5, 60.5)   # Bildraten, die ein Film behalten darf; sonst wird auf 30 fps umgerechnet
+
+# Studio-Aufnahmen: Klappen-Erkennung (Klappe = ganzes Studio-Bild RGB 255/0/255)
+SCAN_RATE = 10            # Analysebilder pro Sekunde
+SCAN_WIDTH = 192          # Breite der Analysebilder in Pixeln
+KLAPPE_SHARE = 0.10       # mindestens so viel vom Bild muss magenta sein
+KLAPPE_DENSITY = 0.85     # so dicht muss die Magenta-Fläche in ihrem Rechteck sein
+KLAPPE_ASPECT = (0.5, 4.0)  # Seitenverhältnis (Breite/Höhe) des Studio-Bilds
+KLAPPE_MIN_RUN = 3        # Analysebilder (0,3 s); kürzere Magenta-Blitze mitten im Video zählen nicht
+VIEWPORT_MARGIN = 4       # Pixel, die am Rand des Studio-Bilds weggeschnitten werden
+MIN_SCENE = 3.0           # kürzere Szenen sind unbrauchbar (Exit-Code 2)
+STRETCH = (0.75, 1.33)    # erlaubter Tempo-Faktor (Länge danach / Länge vorher)
+BIG_GAP = 2.0             # mehr eingefroren oder abgeschnitten (s) gilt als Problem
+EXIT_UNUSABLE = 2
+
+HI = bytes(v > 180 for v in range(256))   # Rot und Blau einer Magenta-Fläche
+LO = bytes(v < 90 for v in range(256))    # Grün einer Magenta-Fläche
+
+
+class Parser(argparse.ArgumentParser):
+    def error(self, message: str) -> None:  # Exit-Code 2 heißt hier „Aufnahme unbrauchbar“
+        if "--gameplay" in message and ("--scene" in message or "--film" in message):
+            message = ("genau eins von --film (Animationsfilm), --gameplay (Gameplay) oder --scene "
+                       "(Studio-Aufnahme) angeben.")
+        elif message.startswith("the following arguments are required: "):
+            message = "diese Angaben fehlen: " + message.split(": ", 1)[1]
+        self.print_usage(sys.stderr)
+        print(f"Fehler: {message}", file=sys.stderr)
+        sys.exit(1)
+
+
+def fail(msg: str, code: int = 1) -> None:
     print(f"Fehler: {msg}", file=sys.stderr)
-    sys.exit(1)
+    sys.exit(code)
 
 
 def warn(msg: str) -> None:
@@ -125,26 +202,29 @@ def fit(text: str, size: int) -> float:
     return min(1.0, MAX_TEXT_W / (widest * em)) if widest else 1.0
 
 
-def build_ass(story: dict, voice: float) -> str:
+def build_ass(story: dict, voice: float, captions: str = "mitte", hook_margin: int = HOOK_MARGIN["gameplay"],
+              hook: bool = True) -> str:
+    """Untertitel-Datei (ASS). captions: „mitte“ (Bildmitte) oder „unten“ (unteres Drittel). hook=False:
+    ohne Hook-Text (Animationsfilm)."""
     parts = chunks(story["text"])
     # Gewicht: Zeichen + Pause nach Satzzeichen
     weights = [len(p) + (6 if re.search(r"[.!?…]$", p) else 2 if p.endswith(",") else 0) for p in parts]
     scale = max(voice - 0.3, 0.1) / sum(weights)
+    align, margin = (2, CAP_BOTTOM_MARGIN) if captions == "unten" else (5, 0)
     lines = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "",
         "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
         "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
         "Alignment, MarginL, MarginR, MarginV, Encoding",
-        f"Style: Cap,{FONT},96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1",
-        f"Style: Hook,{FONT},78,&H0000E5FF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,260,1",
+        f"Style: Cap,{FONT},96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,{align},60,60,"
+        + f"{margin},1",
+        f"Style: Hook,{FONT},78,&H0000E5FF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,"
+        + f"{hook_margin},1",
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
-    if story.get("hook"):
-        hook = " ".join(str(story["hook"]).split()).upper()  # Zeilenumbruch würde die ASS-Zeile zerbrechen
-        s = fit(hook, 78) * 100
-        size = f"\\fscx{s:.0f}\\fscy{s:.0f}" if s < 100 else ""
-        lines.append(f"Dialogue: 1,{ts(0)},{ts(min(3.0, voice))},Hook,,0,0,0,,{{\\fad(150,200){size}}}{esc(hook)}")
+    if hook and story.get("hook"):
+        lines.append(hook_line(story["hook"], voice))
     t = 0.15
     for part, wgt in zip(parts, weights):
         d = wgt * scale
@@ -154,6 +234,214 @@ def build_ass(story: dict, voice: float) -> str:
         lines.append(f"Dialogue: 0,{ts(t)},{ts(t + d)},Cap,,0,0,0,,{pop}{esc(text)}")
         t += d
     return "\n".join(lines) + "\n"
+
+
+def hook_line(text, voice: float) -> str:
+    """Hook-Text oben in den ersten 3 Sekunden (Stil „Hook“)."""
+    hook = " ".join(str(text).split()).upper()  # Zeilenumbruch würde die ASS-Zeile zerbrechen
+    s = fit(hook, 78) * 100
+    size = f"\\fscx{s:.0f}\\fscy{s:.0f}" if s < 100 else ""
+    return f"Dialogue: 1,{ts(0)},{ts(min(3.0, voice))},Hook,,0,0,0,,{{\\fad(150,200){size}}}{esc(hook)}"
+
+
+# ---------------------------------------------------------------- Ein-Wort-Untertitel
+@dataclass
+class FontInfo:
+    """Maße einer TrueType-Schrift (Einheiten des Schriftrasters)."""
+    family: str
+    units: int              # unitsPerEm
+    ascent: int             # usWinAscent  – libass rechnet Schriftgröße = Ober- + Unterlänge (Windows-Maße)
+    descent: int            # usWinDescent
+    cap: int                # Höhe der Großbuchstaben (sCapHeight)
+    advances: dict          # Zeichen → Breite
+    default: int            # Breite unbekannter Zeichen
+
+
+def read_font(path: Path = WORD_FONT_FILE) -> FontInfo:
+    """Liest Name, Höhen und Zeichenbreiten aus einer TrueType-Datei (nur Standardbibliothek)."""
+    data = path.read_bytes()
+
+    def u16(o):
+        return struct.unpack_from(">H", data, o)[0]
+
+    def i16(o):
+        return struct.unpack_from(">h", data, o)[0]
+    tables = {data[12 + 16 * i:16 + 16 * i].decode("latin-1"): struct.unpack_from(">I", data, 20 + 16 * i)[0]
+              for i in range(u16(4))}
+    head, hhea, os2, hmtx, cmap, name = (tables[t] for t in ("head", "hhea", "OS/2", "hmtx", "cmap", "name"))
+    widths = [u16(hmtx + 4 * i) for i in range(u16(hhea + 34))]
+    glyphs: dict[str, int] = {}
+    for i in range(u16(cmap + 2)):
+        platform, encoding, offset = struct.unpack_from(">HHI", data, cmap + 4 + 8 * i)
+        sub = cmap + offset
+        if (platform, encoding) not in ((3, 1), (0, 3)) or u16(sub) != 4:
+            continue
+        seg2 = u16(sub + 6)
+        ends, starts = sub + 14, sub + 16 + seg2
+        deltas, ranges = starts + seg2, starts + 2 * seg2
+        for k in range(seg2 // 2):
+            start, end, delta, rng = u16(starts + 2 * k), u16(ends + 2 * k), i16(deltas + 2 * k), u16(ranges + 2 * k)
+            for c in range(start, min(end, 0xFFFE) + 1):
+                g = (c + delta) & 0xFFFF if rng == 0 else u16(ranges + 2 * k + rng + 2 * (c - start))
+                if rng and g:
+                    g = (g + delta) & 0xFFFF
+                if g:
+                    glyphs.setdefault(chr(c), g)
+        break
+    family = ""
+    count, strings = u16(name + 2), name + u16(name + 4)
+    found = {}
+    for i in range(count):
+        platform, encoding, _, name_id, length, offset = struct.unpack_from(">6H", data, name + 6 + 12 * i)
+        if platform == 3 and name_id in (1, 16):
+            found[name_id] = data[strings + offset:strings + offset + length].decode("utf-16-be", "replace")
+    family = found.get(16) or found.get(1) or path.stem
+    return FontInfo(family, u16(head + 18), u16(os2 + 74), u16(os2 + 76), i16(os2 + 88),
+                    {c: widths[min(g, len(widths) - 1)] for c, g in glyphs.items()},
+                    round(sum(widths) / len(widths)) if widths else 500)
+
+
+EMOJI_PARTS = re.compile("[\ufe00-\ufe0f\u20e3\u200d\U000e0000-\U000e01ef]")  # Varianten, Tasten-Rahmen, ZWJ
+
+
+def caption_word(token: str) -> str:
+    """Ein Wort für die Untertitel: ohne Satzzeichen am Rand, ohne Emojis; Apostroph/Bindestrich im Wort bleiben."""
+    token = EMOJI_PARTS.sub("", token)
+    kept = "".join(c for c in token if unicodedata.category(c)[0] in "LNMP" and c not in "\\{}")
+    start = next((i for i, c in enumerate(kept) if unicodedata.category(c)[0] in "LN"), len(kept))
+    end = next((i for i in range(len(kept) - 1, -1, -1) if unicodedata.category(kept[i])[0] in "LNM"), -1)
+    return kept[start:end + 1]
+
+
+def caption_words(timings: dict) -> list[tuple[float, float, str]]:
+    """(von, bis, Wort) für jedes Wort. Ein Wort beginnt anteilig nach seiner Position im Satztext (wie die
+    Wort-Anker „S03~wort“ der Engine), nie nach dem Satzende, und bleibt stehen, bis das nächste Wort
+    beginnt – auch über Satzpausen. Das letzte verschwindet, wenn die Erzählung endet."""
+    starts = []
+    for sentence in timings["saetze"]:
+        text, a, b = sentence["text"], sentence["start"], sentence["ende"]
+        for m in re.finditer(r"\S+", text):
+            word = caption_word(m.group())
+            if word:
+                starts.append((a + (b - a) * m.start() / len(text), word))
+    end = max((x["ende"] for x in timings["saetze"]), default=0.0)
+    out = []
+    for i, (t, word) in enumerate(starts):
+        until = starts[i + 1][0] if i + 1 < len(starts) else end
+        out.append((t, max(t, until), word))
+    return out
+
+
+def word_style(font: FontInfo) -> tuple[float, float, float]:
+    """(Schriftgröße für libass, Pixel pro Schrift-Einheit, Versatz der Wortmitte gegenüber \\an5)."""
+    size = WORD_CAP_PX * (font.ascent + font.descent) / font.cap
+    unit = size / (font.ascent + font.descent)
+    # libass setzt bei \an5 die Mitte von Ober- bis Unterlänge auf \pos; gewünscht ist die Mitte der Großbuchstaben
+    shift = (font.ascent - font.descent) * unit / 2 - font.cap * unit / 2
+    return size, unit, shift
+
+
+def build_word_ass(timings: dict, font: FontInfo | None = None, hook: str | None = None, voice: float = 0.0,
+                   hook_margin: int = HOOK_MARGIN["gameplay"]) -> str:
+    """Untertitel-Datei (ASS) mit genau einem Wort auf einmal (FORMAT.md, Abschnitt 6)."""
+    font = font or read_font()
+    size, unit, shift = word_style(font)
+    x, y = W // 2, WORD_CENTER_Y * H
+    lines = [
+        "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "ScaledBorderAndShadow: yes",
+        "WrapStyle: 2", "",
+        "[V4+ Styles]",
+        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
+        "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
+        "Alignment, MarginL, MarginR, MarginV, Encoding",
+        f"Style: Wort,{font.family},{size:.1f},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,"
+        f"{WORD_OUTLINE},0,5,0,0,0,1",
+        f"Style: Schatten,{font.family},{size:.1f},&H80000000,&H80000000,&H80000000,&H00000000,0,0,0,0,100,100,0,0,1,"
+        f"{WORD_OUTLINE},0,5,0,0,0,1",
+        f"Style: Hook,{FONT},78,&H0000E5FF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,"
+        f"{hook_margin},1",
+        "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
+    ]
+    if hook:
+        lines.append(hook_line(hook, voice))
+    for start, end, word in caption_words(timings):
+        a, b = ts(start), ts(end)
+        if a == b:
+            continue  # kürzer als ein Hundertstel: wäre nie zu sehen
+        width = sum(font.advances.get(c, font.default) for c in word) * unit
+        k = min(1.0, WORD_MAX_W / width) if width else 1.0
+        scale = f"\\fscx{k * 100:.1f}\\fscy{k * 100:.1f}" if k < 1 else ""
+        yy = y - k * shift
+        lines.append(f"Dialogue: 0,{a},{b},Schatten,,0,0,0,,{{\\pos({x},{yy + WORD_SHADOW_Y:.1f})"
+                     f"\\blur{WORD_SHADOW_BLUR}{scale}}}{esc(word)}")
+        lines.append(f"Dialogue: 1,{a},{b},Wort,,0,0,0,,{{\\pos({x},{yy:.1f}){scale}}}{esc(word)}")
+    return "\n".join(lines) + "\n"
+
+
+def timings_problems(data) -> list[str]:
+    """Prüft eine Zeiten-Datei {"saetze": [{"nr", "text", "start", "ende"}], "dauer"} (wie die Engine)."""
+    if not isinstance(data, dict):
+        return ['Die Zeiten-Datei muss ein JSON-Objekt {"saetze": […], "dauer": …} sein.']
+    problems = []
+
+    def number(v):
+        return isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v)
+    sentences, total = data.get("saetze"), data.get("dauer")
+    if not isinstance(sentences, list) or not sentences:
+        problems.append("„saetze“ fehlt oder ist leer.")
+        sentences = []
+    if not number(total) or total <= 0:
+        problems.append("„dauer“ (Sekunden, > 0) fehlt.")
+        total = None
+    before = 0.0
+    for i, item in enumerate(sentences, 1):
+        where = f"Satz {i}"
+        if not isinstance(item, dict):
+            problems.append(f"{where}: muss ein Objekt sein.")
+            continue
+        if not isinstance(item.get("text"), str):
+            problems.append(f"{where}: „text“ fehlt.")
+        a, b = item.get("start"), item.get("ende")
+        if not (number(a) and number(b)):
+            problems.append(f"{where}: „start“ und „ende“ (Sekunden) fehlen.")
+            continue
+        if a < 0 or b < a:
+            problems.append(f"{where}: „ende“ ({b}) liegt vor „start“ ({a}).")
+        if a < before - 0.001:
+            problems.append(f"{where}: beginnt vor dem Ende des vorigen Satzes.")
+        if "nr" in item and item["nr"] != i:
+            problems.append(f"{where}: „nr“ ist {item['nr']}, erwartet {i}.")
+        if total is not None and b > total + 0.05:
+            problems.append(f"{where}: endet ({b} s) nach „dauer“ ({total} s).")
+        before = b
+    return problems
+
+
+def load_timings(path: Path, voice: float, story: dict) -> dict:
+    """Satzzeiten lesen und prüfen; sie müssen zu dieser Stimme passen (gleiche Länge)."""
+    hint = ("Stimme und Satzzeiten immer zusammen erzeugen:\n"
+            "  python3 studio/tts.py --story STORY --out STIMME.mp3 --zeiten ZEITEN.json")
+    if not path.is_file():
+        fail(f"Satzzeiten {path} nicht gefunden.\n{hint}")
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        fail(f"Satzzeiten {path} sind kein gültiges JSON ({e}).")
+    problems = timings_problems(data)
+    if problems:
+        fail(f"Satzzeiten {path} sind fehlerhaft:\n  - " + "\n  - ".join(problems))
+    if abs(data["dauer"] - voice) > TIMINGS_TOLERANCE:
+        fail(f"Die Satzzeiten {path} passen nicht zu dieser Stimme: „dauer“ {data['dauer']:.2f} s, die Stimme ist "
+             f"{voice:.2f} s lang. Piper spricht jedes Mal etwas anders – Zeiten aus einem anderen Lauf ergeben "
+             f"verrutschte Untertitel.\n{hint}")
+    told = [" ".join(x.split()) for x in SATZ_RE.split(str(story.get("text") or "").strip()) if x.strip()]
+    have = [" ".join(x["text"].split()) for x in data["saetze"]]
+    if told != have:
+        i = next((k for k, (x, y) in enumerate(zip(told, have)) if x != y), min(len(told), len(have)))
+        warn(f"Die Satzzeiten passen nicht zum Text der Geschichte (ab Satz {i + 1}; Geschichte {len(told)} Sätze, "
+             f"Zeiten {len(have)}) – wurde die Geschichte nach der Stimme geändert? Dann Stimme und Satzzeiten neu "
+             "erzeugen. Die Untertitel folgen der Stimme.")
+    return data
 
 
 def load_story(path: Path) -> dict:
@@ -211,14 +499,391 @@ def pick_gameplay(files: list[Path], need: float, rng: random.Random) -> tuple[P
     return f, start
 
 
+# ---------------------------------------------------------------- Studio-Aufnahmen
+@dataclass
+class Scene:
+    """Was in einer Studio-Aufnahme gefunden wurde. Zeiten in Sekunden ab Dateianfang."""
+    width: int                  # Bildgröße der Aufnahme (nach Drehung)
+    height: int
+    fps: float
+    duration: float
+    start: float                # erstes Bild der Szene
+    end: float                  # Szene endet vor diesem Zeitpunkt
+    rect: tuple[int, int, int, int] | None = None  # Studio-Bild x, y, Breite, Höhe; None = ganzes Bild
+    start_klappe: tuple[float, float] | None = None
+    end_klappe: tuple[float, float] | None = None
+    problems: list[str] = field(default_factory=list)  # Klappe/Ausschnitt unsicher → Video prüfen
+    notes: list[str] = field(default_factory=list)
+
+    @property
+    def length(self) -> float:
+        return self.end - self.start
+
+
+def _rate(value) -> float:
+    try:
+        num, _, den = str(value or "").partition("/")
+        return float(num) / float(den or 1)
+    except (ValueError, ZeroDivisionError):
+        return 0.0
+
+
+def probe_video(path: Path) -> dict:
+    """Breite, Höhe (so wie das Bild angezeigt wird), Bildrate und Länge."""
+    r = subprocess.run(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+         "stream=width,height,avg_frame_rate,r_frame_rate,duration:stream_side_data=rotation:"
+         + "stream_tags=rotate:format=duration", "-of", "json", str(path)],
+        capture_output=True, text=True)
+    try:
+        data = json.loads(r.stdout or "{}")
+    except ValueError:
+        data = {}
+    streams = data.get("streams") or []
+    if not streams:
+        err = r.stderr.strip().splitlines()
+        raise ValueError(err[-1] if err else "keine Videospur")
+    s = streams[0]
+    width, height = int(s.get("width") or 0), int(s.get("height") or 0)
+    if width <= 0 or height <= 0:
+        raise ValueError("Bildgröße nicht lesbar")
+    rot = 0.0
+    for side in s.get("side_data_list") or []:
+        if "rotation" in side:
+            rot = float(side["rotation"] or 0)
+    if not rot:
+        rot = float((s.get("tags") or {}).get("rotate") or 0)
+    if round(rot) % 180:  # Handy-Videos: ffmpeg dreht das Bild beim Dekodieren
+        width, height = height, width
+    try:
+        dur = float(s.get("duration") or 0) or float((data.get("format") or {}).get("duration") or 0)
+    except ValueError:
+        dur = 0.0
+    if dur <= 0:
+        raise ValueError("keine Länge lesbar")
+    fps = _rate(s.get("avg_frame_rate")) or _rate(s.get("r_frame_rate"))
+    return {"width": width, "height": height, "fps": fps, "duration": dur}
+
+
+def magenta_mask(rgb: bytes) -> bytes:
+    """Ein Byte pro Pixel: 1 = magenta (R > 180, G < 90, B > 180), sonst 0."""
+    r, g, b = rgb[0::3].translate(HI), rgb[1::3].translate(LO), rgb[2::3].translate(HI)
+    bits = int.from_bytes(r, "little") & int.from_bytes(g, "little") & int.from_bytes(b, "little")
+    return bits.to_bytes(len(r), "little")
+
+
+def magenta_box(mask: bytes, w: int, h: int) -> tuple[int, int, int, int, float] | None:
+    """Rechteck der Magenta-Fläche (x0, y0, x1, y1 inklusive) und wie dicht sie es füllt.
+
+    Robust gegen Rauschen und Kompression: zählt nur Zeilen und Spalten, die zu mindestens
+    der Hälfte magenta sind.
+    """
+    rows = [mask[y * w:(y + 1) * w].count(1) for y in range(h)]
+    top = max(rows, default=0)
+    if not top:
+        return None
+    full = [y for y, n in enumerate(rows) if n >= top / 2]
+    y0, y1 = full[0], full[-1]
+    block = mask[y0 * w:(y1 + 1) * w]
+    rh = y1 - y0 + 1
+    cols = [x for x in range(w) if block[x::w].count(1) >= rh / 2]
+    if not cols:
+        return None
+    x0, x1 = cols[0], cols[-1]
+    inside = sum(block[y * w + x0:y * w + x1 + 1].count(1) for y in range(rh))
+    return x0, y0, x1, y1, inside / ((x1 - x0 + 1) * rh)
+
+
+def klappe_box(rgb: bytes, w: int, h: int, sx: float = 1.0, sy: float = 1.0):
+    """Rechteck der Klappe in diesem Bild oder None. sx/sy: Pixelgröße (für das Seitenverhältnis)."""
+    mask = magenta_mask(rgb)
+    if mask.count(1) < KLAPPE_SHARE * w * h:
+        return None
+    box = magenta_box(mask, w, h)
+    if not box:
+        return None
+    x0, y0, x1, y1, density = box
+    bw, bh = x1 - x0 + 1, y1 - y0 + 1
+    aspect = (bw * sx) / (bh * sy)
+    if density < KLAPPE_DENSITY or bw * bh < KLAPPE_SHARE * w * h or not KLAPPE_ASPECT[0] <= aspect <= KLAPPE_ASPECT[1]:
+        return None
+    return x0, y0, x1, y1
+
+
+def _ffmpeg_frames(cmd: list[str], size: int):
+    """Startet ffmpeg und liefert die Rohbilder (je size Bytes) aus der Pipe."""
+    with tempfile.TemporaryFile() as err:
+        proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=err)
+        count = 0
+        try:
+            while True:
+                buf = proc.stdout.read(size)
+                if len(buf) < size:
+                    break
+                count += 1
+                yield buf
+        finally:
+            proc.stdout.close()
+            code = proc.wait()
+        if code != 0 and not count:
+            err.seek(0)
+            lines = err.read().decode("utf-8", "replace").strip().splitlines()
+            raise ValueError(lines[-1] if lines else f"ffmpeg Exit-Code {code}")
+
+
+def scan_klappen(path: Path, info: dict) -> list[bool]:
+    """Für jedes Analysebild (10 pro Sekunde, Bild i zeigt den Stand bei i/10 s): Klappe ja/nein."""
+    aw = SCAN_WIDTH
+    ah = max(2, round(aw * info["height"] / info["width"] / 2) * 2)
+    sx, sy = info["width"] / aw, info["height"] / ah
+    cmd = ["ffmpeg", "-v", "error", "-nostdin", "-i", str(path), "-map", "0:v:0",
+           "-vf", f"fps={SCAN_RATE}:start_time=0:round=up,scale={aw}:{ah}:flags=area,format=rgb24",
+           "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
+    return [klappe_box(buf, aw, ah, sx, sy) is not None for buf in _ffmpeg_frames(cmd, aw * ah * 3)]
+
+
+def klappe_runs(flags: list[bool]) -> list[tuple[int, int]]:
+    """Zusammenhängende Klappen-Stücke als (erstes, letztes) Analysebild."""
+    runs: list[tuple[int, int]] = []
+    start = None
+    for i, k in enumerate(flags + [False]):
+        if k and start is None:
+            start = i
+        elif not k and start is not None:
+            if runs and start - runs[-1][1] <= 3:  # Lücke ≤ 0,2 s (Kompressionsfehler) überbrücken
+                runs[-1] = (runs[-1][0], i - 1)
+            else:
+                runs.append((start, i - 1))
+            start = None
+    last = len(flags) - 1
+    # Kurze Stücke mitten im Video sind keine Klappe; am Anfang/Ende kann die Aufnahme sie abschneiden
+    return [(a, b) for a, b in runs if b - a + 1 >= KLAPPE_MIN_RUN or a == 0 or b == last]
+
+
+def decode_frame(path: Path, t: float) -> tuple[int, int, bytes]:
+    """Ein Bild in voller Größe bei t Sekunden als RGB (Breite, Höhe, Pixel)."""
+    r = subprocess.run(["ffmpeg", "-v", "error", "-nostdin", "-ss", f"{max(t, 0):.3f}", "-i", str(path),
+                        "-map", "0:v:0", "-frames:v", "1", "-f", "image2pipe", "-c:v", "ppm",
+                        "-pix_fmt", "rgb24", "-"], capture_output=True)
+    m = re.match(rb"P6\s+(\d+)\s+(\d+)\s+(\d+)\s", r.stdout)
+    if not m:
+        err = r.stderr.decode("utf-8", "replace").strip().splitlines()
+        raise ValueError(err[-1] if err else "kein Bild dekodiert")
+    w, h = int(m[1]), int(m[2])
+    data = r.stdout[m.end():m.end() + w * h * 3]
+    if len(data) < w * h * 3:
+        raise ValueError("Bild unvollständig")
+    return w, h, data
+
+
+def viewport_rect(path: Path, times: list[float]) -> tuple[int, int, int, int, int, int] | None:
+    """Studio-Bild in voller Auflösung aus einem Klappen-Bild: (x, y, Breite, Höhe, Bildbreite, Bildhöhe)."""
+    for t in times:
+        try:
+            fw, fh, rgb = decode_frame(path, t)
+        except ValueError:
+            continue
+        box = klappe_box(rgb, fw, fh)
+        if not box:
+            continue
+        x0, y0, x1, y1 = box
+        # etwas nach innen (Kanten sind durch die Kompression unscharf), gerade Werte für yuv420p
+        x0, y0 = x0 + VIEWPORT_MARGIN, y0 + VIEWPORT_MARGIN
+        x0, y0 = x0 + x0 % 2, y0 + y0 % 2
+        rw = (x1 - VIEWPORT_MARGIN - x0 + 1) // 2 * 2
+        rh = (y1 - VIEWPORT_MARGIN - y0 + 1) // 2 * 2
+        if rw >= 16 and rh >= 16:
+            return x0, y0, rw, rh, fw, fh
+    return None
+
+
+def center_strip(rect: tuple[int, int, int, int] | None, width: int, height: int) -> tuple[int, int, int, int]:
+    """Mittiger 9:16-Streifen des Studio-Bilds (x, y, Breite, Höhe) – nur dort ist während der Szene Bild,
+    links und rechts liegen schwarze Balken."""
+    x, y, rw, rh = rect or (0, 0, width, height)
+    sw = max(2, min(rw, rh * 9 // 16) // 2 * 2)
+    return x + (rw - sw) // 2, y, sw, rh
+
+
+def mostly_dark(path: Path, start: float, length: float, rect: tuple[int, int, int, int] | None) -> bool:
+    """True, wenn rect (meist der 9:16-Streifen) in diesem Abschnitt fast nur schwarz ist (Bild „FERTIG“).
+
+    Nur den Streifen messen: Die schwarzen Balken der Szene allein machen schon ~70 % des Studio-Bilds aus –
+    sonst sähe ein etwas dunkler Szenenanfang wie das schwarze „FERTIG“-Bild aus.
+    """
+    crop = f"crop={rect[2]}:{rect[3]}:{rect[0]}:{rect[1]}," if rect else ""
+    cmd = ["ffmpeg", "-v", "error", "-nostdin", "-ss", f"{start:.3f}", "-t", f"{length:.3f}", "-i", str(path),
+           "-map", "0:v:0", "-vf", f"fps=5,{crop}scale=64:36,format=gray", "-f", "rawvideo", "-pix_fmt", "gray", "-"]
+    dark = total = 0
+    try:
+        for buf in _ffmpeg_frames(cmd, 64 * 36):
+            total += len(buf)
+            dark += len(buf) - len(buf.translate(None, bytes(range(32))))
+    except ValueError:
+        return False
+    return bool(total) and dark / total >= 0.92
+
+
+def detect_scene(path: Path) -> Scene:
+    """Findet Klappen, Szenen-Anfang und -Ende und das Studio-Bild in der Aufnahme."""
+    info = probe_video(path)
+    flags = scan_klappen(path, info)
+    if not flags:
+        raise ValueError("keine Bilder dekodiert")
+    dur = info["duration"]
+    step = 1 / SCAN_RATE
+    scene = Scene(info["width"], info["height"], info["fps"], dur, 0.0, dur)
+    runs = klappe_runs(flags)
+    if not runs:
+        scene.problems.append("Keine Klappe (Magenta-Bild) gefunden – ganze Aufnahme und ganzes Bild verwendet.")
+        return scene
+
+    first = runs[0]
+    mid = (first[0] + first[1]) / 2 * step
+    found = viewport_rect(path, [mid, first[0] * step + (first[1] - first[0]) * step / 3,
+                                 first[0] * step + (first[1] - first[0]) * step * 2 / 3])
+    if found:
+        x, y, rw, rh, fw, fh = found
+        scene.width, scene.height = fw, fh
+        scene.rect = (x, y, rw, rh)
+    else:
+        scene.problems.append("Studio-Bild in der Klappe nicht erkannt – ganzes Bild verwendet.")
+
+    def klappe(run):
+        return round(run[0] * step, 3), round(min((run[1] + 1) * step, dur), 3)
+
+    strip = center_strip(scene.rect, scene.width, scene.height)
+
+    def fertig_after(run) -> bool:
+        """Folgt auf diese Klappe das schwarze Bild „FERTIG“ (also war es eine Endklappe)?"""
+        t = round((run[1] + 1) * step, 3)
+        return mostly_dark(path, t, min(1.5, max(dur - t, 0.2)), strip)
+
+    if len(runs) >= 2:
+        i = 0
+        if len(runs) > 2:
+            # Mehrere Durchläufe in einer Aufnahme (z. B. Play abgebrochen und neu gestartet): es zählt der
+            # erste vollständige – seine Endklappe ist vom schwarzen Bild „FERTIG“ gefolgt.
+            i = next((j for j in range(len(runs) - 1) if fertig_after(runs[j + 1])), None)
+            if i is None:
+                i = 0
+                scene.problems.append(f"{len(runs)} Klappen, aber kein vollständiger Durchlauf mit Endklappe und "
+                                      "„FERTIG“ – unklar, welcher Teil die Szene ist. Bitte nur einen Durchlauf "
+                                      "aufnehmen (Aufnahme starten, Play, nach „FERTIG“ stoppen).")
+            elif i > 0:
+                scene.notes.append(f"Mehrere Durchläufe in der Aufnahme – benutzt wird der erste vollständige "
+                                   f"(Startklappe bei {runs[i][0] * step:.1f} s).")
+            if len(runs) > i + 2:
+                scene.notes.append(f"{len(runs) - i - 2} weitere Klappe(n) danach ignoriert.")
+        opening, closing = runs[i], runs[i + 1]
+        scene.start_klappe, scene.end_klappe = klappe(opening), klappe(closing)
+        scene.start, scene.end = round((opening[1] + 1) * step, 3), round((closing[0] - 1) * step, 3)
+        return scene
+
+    # Nur eine Klappe: Startklappe (Endklappe fehlt) oder Endklappe (Startklappe fehlt)?
+    before = first[0] * step
+    after_start = round((first[1] + 1) * step, 3)
+    is_end = before >= MIN_SCENE and (first[1] == len(flags) - 1 or fertig_after(first))
+    if is_end:
+        scene.end_klappe = klappe(first)
+        scene.start, scene.end = 0.0, round((first[0] - 1) * step, 3)
+        scene.problems.append("Keine Startklappe gefunden (Aufnahme zu spät gestartet?) – Szene ab Dateianfang, "
+                              "Anfang und Timing unsicher.")
+    else:
+        scene.start_klappe = klappe(first)
+        scene.start, scene.end = after_start, dur
+        scene.notes.append("Keine Endklappe gefunden – Szene läuft bis zum Ende der Datei.")
+    return scene
+
+
+def describe_film(path: Path, info: dict, voice: float, total: float, rest: float) -> list[str]:
+    fps = f", {info['fps']:.0f} fps" if info["fps"] else ""
+    out = [f"Film: {path} ({info['width']}x{info['height']}{fps}, {info['duration']:.2f} s) → Video {total:.2f} s "
+           f"(Stimme {voice:.2f} s + {total - voice:.2f} s)"]
+    if (info["width"], info["height"]) != (W, H):
+        out.append(f"  Bild: auf {W}x{H} skaliert und zugeschnitten (Film hat {info['width']}x{info['height']})")
+    if rest > 0.05:
+        out.append(f"  Letztes Bild steht {rest:.2f} s (Film kürzer als Stimme + Nachlauf).")
+    elif rest < -0.05:
+        out.append(f"  Ende des Films abgeschnitten: {-rest:.2f} s (Film länger als Stimme + Nachlauf).")
+    if abs(rest) > BIG_GAP:
+        what = "steht still" if rest > 0 else "fehlt am Ende"
+        out.append(f"  PROBLEM: Film passt nicht zur Stimme – {abs(rest):.1f} s {what}. Wurde er mit den "
+                   "Satzzeiten dieser Stimme gerendert (render.cjs --zeiten)?")
+    return out
+
+
+def scene_numbers_match(scene_file: Path, story_file: Path) -> bool:
+    a = re.match(r"\d{3}(?!\d)", scene_file.name)
+    b = re.match(r"\d{3}(?!\d)", story_file.name)
+    return not (a and b) or a.group() == b.group()
+
+
+def plan_stretch(length: float, target: float) -> tuple[float, float, float]:
+    """(Faktor, gewünschter Faktor, Rest): Rest > 0 = so lange letztes Bild stehen lassen, < 0 = abschneiden."""
+    wanted = target / length
+    factor = min(max(wanted, STRETCH[0]), STRETCH[1])
+    return factor, wanted, target - length * factor
+
+
+def describe_scene(path: Path, scene: Scene, voice: float, total: float, factor: float,
+                   wanted: float, rest: float) -> list[str]:
+    fps = f", {scene.fps:.0f} fps" if scene.fps else ""
+    out = [f"Szenen-Aufnahme: {path} ({scene.width}x{scene.height}{fps}, {scene.duration:.1f} s)"]
+    if scene.start_klappe:
+        out.append(f"  Startklappe: {scene.start_klappe[0]:.1f}–{scene.start_klappe[1]:.1f} s")
+    else:
+        out.append("  Startklappe: NICHT GEFUNDEN")
+    if scene.end_klappe:
+        out.append(f"  Endklappe:   {scene.end_klappe[0]:.1f}–{scene.end_klappe[1]:.1f} s")
+    else:
+        out.append("  Endklappe:   keine (Szene bis Dateiende)")
+    if scene.rect:
+        x, y, rw, rh = scene.rect
+        out.append(f"  Bildausschnitt: {rw}x{rh} bei x={x}, y={y} (Studio-Bild; davon die 9:16-Mitte)")
+    else:
+        out.append(f"  Bildausschnitt: ganzes Bild {scene.width}x{scene.height}")
+    out.append(f"  Szene: {scene.start:.1f}–{scene.end:.1f} s ({scene.length:.1f} s) → Video {total:.1f} s "
+               f"(Stimme {voice:.1f} s + {total - voice:.1f} s)")
+    line = f"  Streckfaktor: {factor:.2f} (1 = Originaltempo, größer = langsamer)"
+    if abs(factor - wanted) > 1e-6:
+        line += f" – begrenzt, nötig wäre {wanted:.2f}"
+    out.append(line)
+    if rest > 0.05:
+        out.append(f"  Letztes Bild steht {rest:.1f} s (Szene zu kurz für die Stimme).")
+    elif rest < -0.05:
+        out.append(f"  Ende der Szene abgeschnitten: {-rest:.1f} s (Szene zu lang für die Stimme).")
+    for note in scene.notes:
+        out.append(f"  Hinweis: {note}")
+    for problem in scene.problems:
+        out.append(f"  PROBLEM: {problem}")
+    if abs(rest) > BIG_GAP:
+        what = "steht still" if rest > 0 else "fehlt am Ende"
+        out.append(f"  PROBLEM: Szene passt nicht zur Stimme – {abs(rest):.1f} s {what}.")
+    return out
+
+
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Rendert ein YouTube-Short (1080x1920) aus Story, Stimme und Gameplay.")
+    ap = Parser(description="Rendert ein YouTube-Short (1080x1920) aus Story, Stimme und einem Animationsfilm, "
+                            "Gameplay oder einer Studio-Aufnahme.",
+                epilog="Exit-Codes: 0 = fertig, 1 = Fehler, 2 = Studio-Aufnahme unbrauchbar "
+                       "(Szene kürzer als 3 s).")
     ap.add_argument("--story", required=True, type=Path, help="Story-JSON (studio/stories/NNN-*.json)")
     ap.add_argument("--voice", required=True, type=Path, help="Stimme als Audiodatei (von tts.py)")
-    ap.add_argument("--gameplay", required=True, type=Path, help="Gameplay-Datei oder -Ordner, z. B. gameplay/")
+    src = ap.add_mutually_exclusive_group(required=True)
+    src.add_argument("--film", type=Path, metavar="DATEI",
+                     help="fertiger Animationsfilm, z. B. work/008-film.mp4 (von studio/anim/render.cjs)")
+    src.add_argument("--gameplay", type=Path, help="Gameplay-Datei oder -Ordner, z. B. gameplay/")
+    src.add_argument("--scene", type=Path, metavar="DATEI",
+                     help="Studio-Aufnahme mit Klappen, z. B. aufnahmen/006.mp4 (statt --gameplay)")
+    ap.add_argument("--zeiten", type=Path, metavar="DATEI",
+                    help="Satzzeiten der Stimme (tts.py --zeiten), nötig für --captions wort")
     ap.add_argument("--out", required=True, type=Path, help="Ziel-Datei (.mp4)")
     ap.add_argument("--music", type=Path, help="optionale Hintergrundmusik (leise, läuft in Schleife)")
     ap.add_argument("--seed", type=int, help="Zufallszahl für die Gameplay-Auswahl (gleich = gleiches Video)")
+    ap.add_argument("--captions", choices=("wort", "mitte", "unten"),
+                    help="Untertitel: wort = ein Wort auf einmal (Standard bei --film, braucht --zeiten), "
+                         "mitte/unten = 2–3 Wörter (Standard: mitte bei Gameplay, unten bei --scene)")
     ap.add_argument("--config", type=Path, default=CONFIG,
                     help="config.json mit max_seconds (Standard: studio/config.json)")
     a = ap.parse_args()
@@ -242,7 +907,36 @@ def main() -> None:
     music_ch = audio_channels(a.music) if a.music else 0
     if a.music and not music_ch:
         fail(f"Musik {a.music} enthält keine Tonspur.")
-    files = find_gameplay(a.gameplay)
+    if a.film:
+        if not a.film.is_file():
+            fail(f"Film {a.film} nicht gefunden (nur eine Datei, kein Ordner). Rendern mit:\n"
+                 "  node studio/anim/render.cjs --drehbuch DREHBUCH.json --zeiten ZEITEN.json --out FILM.mp4")
+        if not scene_numbers_match(a.film, a.story):
+            fail(f"Der Film {a.film.name} gehört zu einer anderen Geschichte als {a.story.name} "
+                 "(die Nummern vorne im Namen unterscheiden sich).")
+        if a.seed is not None:
+            print("Hinweis: --seed gilt nur für Gameplay und wird bei --film ignoriert.", file=sys.stderr)
+    elif a.scene:
+        if not a.scene.is_file():
+            fail(f"Studio-Aufnahme {a.scene} nicht gefunden (Ordner sind hier nicht erlaubt, nur eine Datei).\n"
+                 "Lade die Aufnahmen mit: python3 studio/fetch_gameplay.py --tag szenen --dest aufnahmen")
+        if not scene_numbers_match(a.scene, a.story):
+            fail(f"Die Aufnahme {a.scene.name} gehört zu einer anderen Geschichte als {a.story.name} "
+                 "(die Nummern vorne im Namen unterscheiden sich).")
+        if a.seed is not None:
+            print("Hinweis: --seed gilt nur für Gameplay und wird bei --scene ignoriert.", file=sys.stderr)
+    else:
+        files = find_gameplay(a.gameplay)
+    captions = a.captions or ("wort" if a.film else "unten" if a.scene else "mitte")
+    if captions == "wort" and a.zeiten is None:
+        fail("Für Ein-Wort-Untertitel (--captions wort, Standard bei --film) fehlen die Satzzeiten der Stimme: "
+             "--zeiten DATEI (von python3 studio/tts.py … --zeiten DATEI) – oder --captions mitte/unten.")
+    if a.zeiten is not None and not scene_numbers_match(a.zeiten, a.story):
+        fail(f"Die Satzzeiten {a.zeiten.name} gehören zu einer anderen Geschichte als {a.story.name} "
+             "(die Nummern vorne im Namen unterscheiden sich).")
+    if captions == "wort" and not WORD_FONT_FILE.is_file():
+        fail(f"Die Schrift für die Untertitel fehlt: {WORD_FONT_FILE} (gehört zum Repository).")
+    timings = load_timings(a.zeiten, voice, story) if a.zeiten is not None else None
 
     limit = max_seconds(a.config)
     too_long = voice > limit
@@ -254,20 +948,59 @@ def main() -> None:
              "nichts wird abgeschnitten. Für ein kürzeres Short: Text der Geschichte kürzen "
              "oder schneller sprechen lassen (tts.py --rate 1.2).")
 
-    rng = random.Random(a.seed)
-    gp, start = pick_gameplay(files, total, rng)
     out = a.out.resolve()
     out.parent.mkdir(parents=True, exist_ok=True)
+    cover = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1"
+    if a.scene:
+        try:
+            scene = detect_scene(a.scene)
+        except ValueError as e:
+            fail(f"Studio-Aufnahme {a.scene} ist kein lesbares Video ({e}).")
+        if scene.length < MIN_SCENE:
+            fail(f"Die Studio-Aufnahme {a.scene} ist unbrauchbar: Zwischen den Klappen liegen nur "
+                 f"{max(scene.length, 0):.1f} s Szene (mindestens {MIN_SCENE:g} s nötig). Bitte die Szene "
+                 "neu aufnehmen: Aufnahme starten, dann Play drücken, erst nach „FERTIG“ stoppen.",
+                 EXIT_UNUSABLE)
+        factor, wanted, rest = plan_stretch(scene.length, total)
+        summary = describe_scene(a.scene, scene, voice, total, factor, wanted, rest)
+        print("\n".join(summary))
+        for problem in scene.problems:
+            warn(problem)
+        if abs(factor - wanted) > 1e-6:
+            what = (f"das letzte Bild bleibt {rest:.1f} s stehen" if rest > 0
+                    else f"die letzten {-rest:.1f} s der Szene werden abgeschnitten")
+            warn(f"Szene ({scene.length:.1f} s) und Stimme ({total:.1f} s mit Nachlauf) passen nicht "
+                 f"zusammen: Tempo-Faktor {wanted:.2f} nötig, begrenzt auf {factor:.2f} – {what}.")
+        cmd = ["ffmpeg", "-y", "-v", "error"]
+        if scene.start > 0:
+            cmd += ["-ss", f"{scene.start:.3f}"]
+        cmd += ["-i", str(a.scene.resolve()), "-i", str(a.voice.resolve())]
+        chain = []
+        if scene.end < scene.duration:
+            chain.append(f"trim=end={scene.length:.3f}")  # genau bis vor die Endklappe
+        chain.append("setpts=PTS-STARTPTS")
+        if scene.rect:
+            x, y, rw, rh = scene.rect
+            chain.append(f"crop={rw}:{rh}:{x}:{y}")
+        chain += [cover, f"setpts={factor:.5f}*PTS", "fps=30"]
+        if rest > 0:
+            chain.append(f"tpad=stop_mode=clone:stop_duration={rest + 0.2:.3f}")
+        vf = f"[0:v]{','.join(chain)},ass=caps.ass:fontsdir=/usr/share/fonts[v]"
+        source_note = f"Szene: {a.scene.name}, Streckfaktor {factor:.2f}"
+    else:
+        rng = random.Random(a.seed)
+        gp, start = pick_gameplay(files, total, rng)
+        cmd = ["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-ss", f"{start:.2f}",
+               "-i", str(gp.resolve()), "-i", str(a.voice.resolve())]
+        vf = f"[0:v]{cover},fps=30,ass=caps.ass:fontsdir=/usr/share/fonts[v]"
+        source_note = f"Gameplay: {gp.name} ab {start:.0f}s"
 
     with tempfile.TemporaryDirectory() as tmp:
         # ffmpeg läuft im Temp-Ordner: der Untertitel-Pfad im Filter braucht so kein Escaping
-        Path(tmp, "caps.ass").write_text(build_ass(story, voice), encoding="utf-8")
-        cmd = ["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-ss", f"{start:.2f}",
-               "-i", str(gp.resolve()), "-i", str(a.voice.resolve())]
+        Path(tmp, "caps.ass").write_text(
+            build_ass(story, voice, captions, HOOK_MARGIN["scene" if a.scene else "gameplay"]), encoding="utf-8")
         if sys.stderr.isatty():
             cmd.insert(1, "-stats")
-        vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps=30,"
-              f"ass=caps.ass:fontsdir=/usr/share/fonts[v]")
         voice_chain = f"[1:a]aresample=48000,{to_stereo(voice_ch)},apad=whole_dur={total:.3f}"
         if a.music:
             cmd += ["-stream_loop", "-1", "-i", str(a.music.resolve())]
@@ -285,7 +1018,7 @@ def main() -> None:
             fail(f"ffmpeg ist fehlgeschlagen (Exit-Code {r.returncode}), siehe Meldung oben. "
                  f"{a.out} wurde nicht erstellt.")
     note = f"  ACHTUNG: länger als {limit:g} s" if too_long else ""
-    print(f"Fertig: {a.out} ({total:.1f} s) – Gameplay: {gp.name} ab {start:.0f}s{note}")
+    print(f"Fertig: {a.out} ({total:.1f} s) – {source_note}{note}")
 
 
 if __name__ == "__main__":

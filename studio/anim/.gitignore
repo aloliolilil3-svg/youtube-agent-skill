@@ -1,0 +1,6 @@
+# nie committen: installierte Pakete (npm ci baut sie aus package-lock.json neu)
+node_modules/
+# Zwischendateien von Tests und Probeläufen
+tests/ausgabe/
+.cache/
+*.log

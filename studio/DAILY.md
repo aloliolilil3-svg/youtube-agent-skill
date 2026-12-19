@@ -15,9 +15,11 @@ Rückfragen**, entscheide nach diesen Regeln. Am Ende steht immer der **Abschlus
 3. **Höchstens ein Upload pro Tag:** Liegt der letzte Upload in `studio/published.json`
    weniger als 20 Stunden zurück, wird heute nichts hochgeladen (außer der Nutzer verlangt
    in dieser Sitzung ausdrücklich ein weiteres Video).
-4. **Nichts am Werkzeug ändern:** Skripte (`studio/*.py`), `studio/config.json`, `skills/`,
-   `dist/`, `.claude-plugin/` bleiben beim Tageslauf unverändert. Hat ein Skript einen
-   Fehler: abbrechen und ihn im Abschluss melden.
+4. **Nichts am Werkzeug ändern:** Skripte (`studio/*.py`, `studio/tests/`), `studio/config.json`,
+   `skills/`, `dist/`, `.claude-plugin/` bleiben beim Tageslauf unverändert. Hat ein Skript einen
+   Fehler: abbrechen und ihn im Abschluss melden. Die Markierung `"studio": true` in einer
+   Geschichte (für eine Studio-Aufnahme reserviert) setzt oder entfernt der Tageslauf nie – das
+   geschieht nur, wenn der Nutzer es verlangt (siehe `CLAUDE.md`).
 5. **Im Zweifel nicht hochladen.** Ein ausgefallener Tag ist besser als ein schlechtes oder
    unsicheres Video.
 6. **Abbruch** heißt: keine weiteren Schritte, direkt zum Abschluss.
@@ -25,6 +27,8 @@ Rückfragen**, entscheide nach diesen Regeln. Am Ende steht immer der **Abschlus
 Platzhalter: `DATUM` = Ausgabe von `TZ=Europe/Berlin date +%F`, `WOCHENTAG` = Ausgabe von
 `TZ=Europe/Berlin date +%u` (1 = Montag). `STORY` = Pfad der heutigen Geschichte,
 `NNN` = ihre dreistellige Nummer, `N` = dieselbe Nummer ohne führende Nullen.
+`AUFNAHME` = Pfad ihrer Studio-Aufnahme (Zeile `Aufnahme dafür` von `studio/queue.py`) – oder
+keine, dann wird das Video mit Gameplay geschnitten.
 
 ## Schritt 0 – Voraussetzungen
 
@@ -38,29 +42,18 @@ git pull --ff-only origin main
 
 Schlägt das fehl: Abbruch (technischer Fehler).
 
-**0.2 Warteschlange und letzter Upload** (diesen Block brauchst du auch in Schritt 3):
+**0.2 Warteschlange und letzter Upload** (diesen Befehl brauchst du auch in 0.6 und Schritt 3):
 
 ```bash
-python3 - <<'EOF'
-import datetime as dt, glob, json, os
-pub = json.load(open("studio/published.json", encoding="utf-8")) if os.path.exists("studio/published.json") else []
-done = {os.path.basename(p["story"]) for p in pub}
-alle = sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json"))
-todo = [f for f in alle if os.path.basename(f) not in done]
-frei = int(os.path.basename(alle[-1])[:3]) + 1 if alle else 1
-print(f"Unveröffentlicht: {len(todo)} | nächste freie Nummer: {frei:03d}")
-for f in todo:
-    print("  ", f)
-if pub:
-    last = max(pub, key=lambda p: p["uploaded_at"])
-    t = dt.datetime.fromisoformat(last["uploaded_at"].replace("Z", "+00:00"))
-    t = t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
-    h = (dt.datetime.now(dt.timezone.utc) - t).total_seconds() / 3600
-    print(f"Letzter Upload vor {h:.1f} h: {last['title']}")
-else:
-    print("Noch kein Upload.")
-EOF
+python3 studio/queue.py
 ```
+
+Die Ausgabe zeigt jede unveröffentlichte Geschichte mit Status: `bereit` (wird mit Gameplay
+geschnitten), `reserviert – wartet auf Aufnahme` (für eine Studio-Aufnahme reserviert – nie mit
+Gameplay hochladen) oder `Aufnahme vorhanden`. Dazu `Nächste Geschichte`, `Aufnahme dafür`,
+`Nächste freie Nummer`, `Letzter Upload vor … h`, `Neue Geschichten nötig` und `Reserviert,
+warten auf Aufnahme`. Aufnahmen kennt es erst nach 0.6. Exit-Code 1 (z. B. `published.json`
+beschädigt): Abbruch (technischer Fehler).
 
 Letzter Upload jünger als 20 Stunden → Regel 3: direkt zum Abschluss („heute schon hochgeladen“).
 
@@ -83,10 +76,25 @@ python3 -c 'import os; m=[v for v in ("GOOGLE_API_KEY","YT_CLIENT_ID","YT_CLIENT
 - 1 = anderer Fehler → nach 30 Sekunden ein zweites Mal; meldet es „keinen YouTube-Kanal“
   → Aufgabe für den Nutzer, sonst Abbruch.
 
-**0.6 Gameplay laden:** `python3 studio/fetch_gameplay.py` (lädt nach `gameplay/`).
-Exit-Code 0 = gut. 2 = Release „gameplay“ fehlt, 3 = keine Videodatei im Release → beides
-ist eine Aufgabe für den Nutzer (siehe 0.8). 1 = Netzwerk-/GitHub-Fehler → nach 30 Sekunden
-ein zweites Mal, dann Abbruch.
+**0.6 Gameplay und Studio-Aufnahmen laden** (alle drei Befehle, auch wenn einer fehlschlägt):
+
+```bash
+python3 studio/fetch_gameplay.py
+python3 studio/fetch_gameplay.py --tag szenen --dest aufnahmen
+python3 studio/queue.py
+```
+
+- **Gameplay** (erster Befehl, lädt nach `gameplay/`): Exit-Code 0 = gut. 2 = Release
+  „gameplay“ fehlt, 3 = keine Videodatei im Release → Aufgabe für den Nutzer (siehe 0.8) –
+  aber nur, wenn `queue.py` danach bei `Aufnahme dafür` keine Aufnahme nennt; sonst Warnung im
+  Abschluss („Gameplay fehlt – `studio/SETUP.md`, Abschnitt A“) und weiter. 1 = Netzwerk-/
+  GitHub-Fehler → nach 30 Sekunden ein zweites Mal, dann Abbruch (außer `queue.py` nennt eine
+  Aufnahme: dann Warnung und weiter).
+- **Studio-Aufnahmen** (zweiter Befehl, lädt nach `aufnahmen/`, wird nie committet): 0 = gut.
+  2 oder 3 = noch keine Aufnahmen – ganz normal, weiter. 1 = Fehler → nach 30 Sekunden ein
+  zweites Mal; klappt es wieder nicht: Warnung im Abschluss und ohne Aufnahmen weiter
+  (reservierte Geschichten warten dann einfach weiter).
+- **`queue.py`** zeigt jetzt, welche Geschichten eine Aufnahme haben (`Aufnahme vorhanden`).
 
 **0.7 Einstellungen lesen:** `cat studio/config.json` – merke dir `queue_min`,
 `max_seconds` und `privacy`.
@@ -103,7 +111,7 @@ Commit). Beende mit einer kurzen deutschen Nachricht, die genau sagt, was der Nu
 | `invalid_grant` (Token abgelaufen/widerrufen) | E7 prüfen (App „In Produktion“?), dann G wiederholen und den neuen Token in H ersetzen |
 | `invalid_client`, `unauthorized_client`, fehlendes Recht | F prüfen, G mit genau diesem Client und beiden Scopes wiederholen, dann H |
 | kein YouTube-Kanal | G wiederholen und dabei mit dem Konto des Kanals anmelden und den Kanal wählen, dann H |
-| Gameplay (Exit-Code 2 oder 3) | A erledigen (Release „gameplay“ veröffentlichen, nicht nur als Entwurf) |
+| Gameplay (Exit-Code 2 oder 3) und `queue.py` nennt keine Aufnahme | A erledigen (Release „gameplay“ veröffentlichen, nicht nur als Entwurf) |
 
 Schließe mit: „Danach eine neue Sitzung in der Umgebung ‚youtube-agent-skill‘ starten und
 ‚Tageslauf‘ schreiben – neue Werte gelten erst in neuen Sitzungen.“
@@ -220,16 +228,24 @@ Muster: keine fremden Titel oder Sätze wörtlich, keine Kanal- oder Nutzernamen
    Exit-Code ≠ 0 → Abbruch (Meldung mit der Fehlertabelle einordnen). Steht `NACHGETRAGEN` in
    der Ausgabe: Warnung im Abschluss („`published.json` war nicht aktuell – ein früherer Push
    ist wohl fehlgeschlagen. Nachgetragen, nichts wurde doppelt hochgeladen.“).
-2. Führe den Block aus 0.2 erneut aus. Ist der letzte Upload jetzt jünger als 20 Stunden
+2. Führe `python3 studio/queue.py` erneut aus. Ist der letzte Upload jetzt jünger als 20 Stunden
    (Regel 3): nichts hochladen – nur Schritt 8, Punkte 2 und 3, mit der Nachricht
    `Nachtrag DATUM`, dann Abschluss.
-3. Sind weniger als `queue_min` Geschichten unveröffentlicht: Schreibe neue Geschichten mit
-   den nächsten freien Nummern, bis wieder genau `queue_min` unveröffentlicht sind.
+3. Zeigt `queue.py` `Neue Geschichten nötig: K` mit K größer als 0: Schreibe K neue Geschichten
+   mit den nächsten freien Nummern (ab `Nächste freie Nummer`). Reservierte Geschichten, die
+   noch auf ihre Aufnahme warten, zählen dabei nicht mit – deshalb rechnet `queue.py`.
    Dateiname `studio/stories/NNN-stichwort.json` (2–5 Wörter, klein, nur a–z, 0–9 und
-   Bindestriche, ä→ae, ö→oe, ü→ue, ß→ss).
-4. Die heutige Geschichte `STORY` ist die unveröffentlichte mit der **kleinsten Nummer**.
+   Bindestriche, ä→ae, ö→oe, ü→ue, ß→ss). Neue Geschichten bekommen **nie** `"studio": true`
+   (Regel 4). Zu jeder neuen Geschichte gehört ein Szenen-Plan (siehe unten).
+4. Führe `python3 studio/queue.py` noch einmal aus. Die heutige Geschichte `STORY` ist die
+   `Nächste Geschichte`: zuerst die kleinste Nummer mit vorhandener Studio-Aufnahme, sonst die
+   kleinste, die nicht reserviert ist. `AUFNAHME` = die Datei hinter `Aufnahme dafür` („keine“ =
+   Video mit Gameplay). Reservierte Geschichten ohne Aufnahme werden nie genommen. Steht dort
+   `Nächste Geschichte: keine`: heute kein Upload – weiter mit Schritt 8 (Nachricht
+   `Tageslauf DATUM: kein Upload`) und 9, dann Abschluss.
 
-**Regeln für neue Geschichten** (Format: `{"title","hook","text","description","hashtags":[…]}`, Deutsch, UTF-8):
+**Regeln für neue Geschichten** (Format: `{"title","hook","text","description","hashtags":[…]}`, Deutsch, UTF-8 –
+ohne `"studio"`, das setzt nur der Nutzer):
 
 - **Komplett eigene Idee.** Nie Handlungen, Titel, Figuren, Namen oder Formulierungen aus
   dem Trendbericht oder von anderen Creatorn übernehmen; nur die abstrakten Muster aus den
@@ -251,8 +267,27 @@ Muster: keine fremden Titel oder Sätze wörtlich, keine Kanal- oder Nutzernamen
   (erscheint 3 Sekunden oben im Bild). **`description`** 1–2 kurze Zeilen mit einer Frage
   oder Bitte um einen Kommentar. **`hashtags`** genau 3, z. B. `#roblox` + 2 passende.
 
+**Szenen-Plan zu jeder neuen Geschichte:** `studio/szenen/NNN-stichwort.md` (derselbe Name wie
+die Geschichte), aufgebaut wie `studio/szenen/VORLAGE.md` (alle Abschnitte, aber ein kompakter
+Plan genügt) – damit kann der Nutzer die Geschichte später in Roblox Studio als Szene bauen und
+aufnehmen (`studio/szenen/ANLEITUNG.md`).
+Die Zeit jedes Satzes (Sekunden nach der Startklappe) liefert:
+
+```bash
+python3 studio/queue.py --timings studio/stories/NNN-stichwort.json
+```
+
+Das Wichtigste aus der Vorlage: Satzzeiten wörtlich übernehmen, 8–16 Einstellungen von je
+mindestens 1,2 s; in den ersten 3 s das obere Fünftel frei (Hook-Text), Wichtiges zwischen 20 %
+und 62 % der Bildhöhe, darunter kommen die Untertitel; nirgends Magenta, Pink oder Lila
+(Magenta ist die Klappe); Schrift in der Szene auf Deutsch; familienfreundlich und eine eigene
+Idee wie die Geschichte; nur, was sich in Roblox Studio wirklich bauen lässt. In der Kopfzeile
+steht bei neuen Geschichten `Reserviert für Studio: nein`. Bestehende Pläne nicht ändern. Fehlt
+`studio/szenen/VORLAGE.md`: keinen Plan schreiben, Warnung im Abschluss.
+
 Prüfe danach alle unveröffentlichten Geschichten – jede Zeile muss `OK` zeigen, sonst
-korrigieren:
+korrigieren (bei reservierten Geschichten den Sprechtext möglichst wenig ändern, die Szene ist
+auf ihn abgestimmt):
 
 ```bash
 python3 - <<'EOF'
@@ -292,12 +327,25 @@ Fehler → Abbruch; die Meldung mit der Fehlertabelle (unten) einordnen.
 
 ## Schritt 5 – Video schneiden
 
+**Mit Studio-Aufnahme** (`queue.py` nannte bei `Aufnahme dafür` eine Datei):
+
+```bash
+python3 studio/make_video.py --story STORY --voice work/NNN.mp3 --scene "AUFNAHME" \
+    --out work/NNN.mp4
+```
+
+Ohne `--seed` – die Szene steht fest; die Untertitel kommen automatisch nach unten. Die Ausgabe
+zeigt Klappen, Bildausschnitt und Streckfaktor (für Schritt 6). Schlägt es fehl (Exit-Code 2 =
+Aufnahme unbrauchbar, 1 = z. B. Aufnahme nicht lesbar): Rückfall wie in Schritt 6.
+
+**Ohne Aufnahme, mit Gameplay:**
+
 ```bash
 python3 studio/make_video.py --story STORY --voice work/NNN.mp3 --gameplay gameplay/ \
     --out work/NNN.mp4 --seed N
 ```
 
-Ohne `--music` – keine fremde Musik verwenden.
+Fehler → Abbruch. Ohne `--music` – keine fremde Musik verwenden.
 
 ## Schritt 6 – Qualitätskontrolle
 
@@ -311,7 +359,8 @@ Ohne `--music` – keine fremde Musik verwenden.
    darf nicht leer sein (Ton vorhanden).
 3. **Schwarze Stellen:**
    `ffmpeg -hide_banner -nostats -i work/NNN.mp4 -vf blackdetect=d=0.5:pix_th=0.10 -an -f null - 2>&1 | grep black_start || echo "keine schwarzen Stellen"`
-   – jede Zeile mit `black_start` ist ein Fehler.
+   – jede Zeile mit `black_start` ist ein Fehler. Ausnahme bei einer Studio-Aufnahme: kurze,
+   gewollte Abblenden mit `black_duration` unter 1 s sind erlaubt.
 4. **Drei Bilder ansehen:**
 
    ```bash
@@ -324,11 +373,29 @@ Ohne `--music` – keine fremde Musik verwenden.
 
    Sieh dir `work/check-NNN-1.jpg`, `-2.jpg`, `-3.jpg` mit dem Read-Werkzeug an. Prüfe:
    Untertitel groß, vollständig und lesbar (nichts abgeschnitten); auf Bild 1 steht der
-   Hook-Text oben; Gameplay ist zu sehen (nicht schwarz, leer oder verzerrt); nichts
-   Unpassendes im Bild (z. B. groß lesbare fremde Namen, Chats, persönliche Daten).
+   Hook-Text oben; Gameplay bzw. die Szene ist zu sehen (nicht schwarz, leer oder verzerrt);
+   nichts Unpassendes im Bild (z. B. groß lesbare fremde Namen, Chats, persönliche Daten).
+   Bei einer Studio-Aufnahme außerdem: Untertitel unten, nichts Magentafarbenes (Rest der
+   Klappe), keine Studio-Oberfläche (Menüs, Explorer, Mauszeiger), das Bild ist ganz gefüllt.
+5. **Nur bei Studio-Aufnahme – Ausgabe von Schritt 5:** `Startklappe` mit Zeit (nicht `NICHT
+   GEFUNDEN`), `Bildausschnitt` mit Maßen, `Streckfaktor` zwischen 0.75 und 1.33 (1 =
+   Originaltempo). Steht dahinter `begrenzt`, passen Szene und Stimme nicht gut zusammen: bis
+   2 s Standbild am Ende bzw. abgeschnittenes Ende sind ok. `Endklappe: keine` ist ok, wenn
+   Bild 3 noch die Szene zeigt. **Keine** Zeile mit `PROBLEM:` (Klappe nicht gefunden,
+   Studio-Bild nicht erkannt, Szene passt nicht zur Stimme).
 
-Problem bei 2–4: einmal mit `--seed` N+1000 neu schneiden (anderer Gameplay-Abschnitt) und
-erneut prüfen. Immer noch schlecht → Abbruch.
+Problem bei 2–4 mit **Gameplay**: einmal mit `--seed` N+1000 neu schneiden (anderer
+Gameplay-Abschnitt) und erneut prüfen. Immer noch schlecht → Abbruch.
+
+Problem mit einer **Studio-Aufnahme** (Fehler in Schritt 5, eine Zeile `PROBLEM:` oder ein
+Problem bei 2–5): Diese Geschichte heute **nicht** hochladen und nicht neu schneiden. Warnung
+im Abschluss: welche Aufnahme, was nicht stimmte, und dass der Nutzer die Szene neu aufnehmen
+(im Release „szenen“ die alte Datei löschen, die neue mit demselben Namen hochladen –
+`studio/SETUP.md`, Abschnitt K) oder mit „Gib Geschichte NNN frei“ wieder für Gameplay
+freigeben kann. **Rückfall:** Die kleinste Geschichte mit Status `bereit` aus `queue.py` – nie
+eine reservierte – wird heute `STORY` (ohne `AUFNAHME`); weiter ab Schritt 4 mit Gameplay. Gibt
+es keine solche Geschichte oder fehlt Gameplay (0.6): heute kein Upload – weiter mit Schritt 8
+(Nachricht `Tageslauf DATUM: kein Upload`) und 9, dann Abschluss.
 
 ## Schritt 7 – Hochladen
 
@@ -369,13 +436,13 @@ python3 studio/upload.py --video work/NNN.mp4 --story STORY
    EOF
    ```
 
-2. Nur diese Pfade aufnehmen – nie `work/` oder `gameplay/`:
+2. Nur diese Pfade aufnehmen – nie `work/`, `gameplay/` oder `aufnahmen/`:
 
    ```bash
-   for p in studio/stories studio/published.json studio/trends studio/reports; do
+   for p in studio/stories studio/szenen studio/published.json studio/trends studio/reports; do
      if [ -e "$p" ]; then git add -- "$p"; fi
    done
-   git reset -q -- work gameplay
+   git reset -q -- work gameplay aufnahmen
    git status --short
    git commit -q -F - <<'EOF'
    Tageslauf DATUM: TITEL
@@ -422,9 +489,13 @@ Kurze Nachricht an den Nutzer auf Deutsch, ohne Fachchinesisch:
 
 - **Titel** des Videos und **Link**: `https://youtube.com/shorts/VIDEO_ID`
 - **Sichtbarkeit** (privat oder öffentlich)
+- **Studio-Aufnahme benutzt?** Ja (Datei und Streckfaktor) oder nein (Video mit Gameplay)
 - **Warteschlange:** wie viele Geschichten noch unveröffentlicht sind
+- **Reserviert für Studio:** welche Geschichten noch auf ihre Aufnahme warten (Zeile
+  `Reserviert, warten auf Aufnahme` von `queue.py`) – oder „keine“
 - **Warnungen** (z. B. Trends nicht geladen, Text gekürzt, Push fehlgeschlagen,
-  Wochenbericht fehlt)
+  Wochenbericht fehlt, Studio-Aufnahme mit Problem, Gameplay oder Aufnahmen nicht geladen,
+  `WARNUNG`- und `Hinweis`-Zeilen von `queue.py` und `make_video.py`)
 
 Ist das Video **privat**, füge hinzu: „Das Video ist privat hochgeladen. Zum
 Veröffentlichen: YouTube-Studio-App → Inhalte → Video antippen → Bearbeiten → Sichtbarkeit

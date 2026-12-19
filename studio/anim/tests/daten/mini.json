@@ -1,0 +1,36 @@
+{
+  "format": "rryum-drehbuch/1",
+  "titel": "Testfilm (klein)",
+  "zufall": 7,
+  "figuren": {
+    "mia": { "alter": "kind", "haare": "zopf", "oberteil": "pink", "motiv": "herz" },
+    "opa": { "haare": "haarkranz", "haarfarbe": "hellgrau", "oberteil": "gruen", "extras": ["brille"] }
+  },
+  "szenen": [
+    {
+      "ort": "wohnzimmer",
+      "figuren": { "mia": { "spot": "mitte", "ausdruck": "freude", "blick": "kamera" } },
+      "texte": [ { "flaeche": "fernseher", "text": "EILMELDUNG" } ],
+      "aktionen": [ { "wer": "mia", "was": "winken", "von": "S01" } ],
+      "einstellungen": [
+        { "kamera": { "preset": "nah", "ziel": "mia" } },
+        { "von": "S01+0.45", "kamera": { "ansicht": "fernseher" }, "uebergang": { "art": "ueberblendung", "dauer": 0.3 } }
+      ]
+    },
+    {
+      "von": "S02",
+      "ort": "strasse_vorstadt",
+      "figuren": { "opa": { "pos": [-2.6, 0, 2.5], "richtung": 90 }, "mia": { "spot": "gehweg_mitte", "richtung": "opa" } },
+      "requisiten": [ { "id": "paket", "typ": "geschenk", "an": "opa.haende", "farbe": "rot" } ],
+      "aktionen": [
+        { "wer": "opa", "was": "gehen_zu", "ziel": "mia", "von": "S02", "dauer": 1.0 },
+        { "wer": "mia", "was": "jubeln", "von": "S03", "ausdruck": "lachen" }
+      ],
+      "effekte": [ { "typ": "konfetti", "an": "mia", "von": "S03" } ],
+      "einstellungen": [
+        { "kamera": { "preset": "halbtotale", "ziel": "opa" }, "uebergang": "weissblitz" },
+        { "von": "S03", "kamera": { "preset": "gross", "ziel": "mia" } }
+      ]
+    }
+  ]
+}
