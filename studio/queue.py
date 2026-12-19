@@ -24,8 +24,9 @@ Quellen:
 
 Status: „bereit“, „reserviert – wartet auf Aufnahme“, „Aufnahme vorhanden“.
 Reihenfolge: (1) wie in studio/reihenfolge.json, (2) übrige Geschichten ohne "alt", (3) "alt"-Geschichten;
-in (2) und (3) zuerst die mit Studio-Aufnahme, dann nach Nummer. Nächste Geschichte: die erste nutzbare
-(nicht reserviert ohne Aufnahme). „Neue Geschichten nötig“ zählt nur nutzbare Geschichten ohne "alt".
+in (2) und (3) zuerst die mit Studio-Aufnahme, dann die übrigen nach Nummer, reservierte ohne Aufnahme
+zuletzt. Nächste Geschichte: die erste nutzbare (nicht reserviert ohne Aufnahme). „Neue Geschichten nötig“
+zählt nur nutzbare Geschichten ohne "alt".
 Exit-Codes: 0 = ok, 1 = Fehler (z. B. published.json beschädigt, Geschichte nicht gefunden).
 """
 from __future__ import annotations
@@ -292,7 +293,8 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
             return (3, 0, e["nummer"], e["story"])
         if e["wunsch"] is not None:
             return (0, e["wunsch"], "", "")
-        return (2 if e["alt"] else 1, 0 if e["status"] == "aufnahme" else 1, e["nummer"], e["story"])
+        waiting = {"aufnahme": 0, "bereit": 1}.get(e["status"], 2)  # mit Aufnahme zuerst, wartende zuletzt
+        return (2 if e["alt"] else 1, waiting, e["nummer"], e["story"])
     queue.sort(key=rank)
     for i, e in enumerate(queue, 1):
         e["rang"] = i

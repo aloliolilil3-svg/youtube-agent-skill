@@ -6,12 +6,22 @@ Benutzung:
   python3 studio/upload.py --video work/001.mp4 --story ... --privacy unlisted
   python3 studio/upload.py --video work/001.mp4 --story ... --publish-at 2026-12-24T18:00:00+01:00
   python3 studio/upload.py --video work/001.mp4 --story ... --dry-run
+  python3 studio/upload.py --abgleich [--dry-run]
 
 - Titel (max. 100 Zeichen), Beschreibung + Hashtags und Tags kommen aus der Story-Datei,
-  Kategorie, „Für Kinder“ und Standard-Sichtbarkeit aus studio/config.json.
+  Kategorie, „Für Kinder“ und Standard-Sichtbarkeit aus studio/config.json. Mit "modus":
+  "animation" (FORMAT.md, Abschnitt 10) kommt die Zeile „Animation und Erzählstimme sind
+  computergeneriert …“ in die Beschreibung, falls sie fehlt, und fremde Marken-Hashtags
+  (#roblox, #minecraft …) fallen weg.
 - Upload in Teilen à 8 MiB. Abbrüche und Serverfehler (5xx) werden bis zu 5-mal mit wachsender
   Wartezeit wiederholt; der Upload macht dort weiter, wo YouTube stehen geblieben ist.
 - Danach: Video-ID und Link ausgeben, Eintrag in studio/published.json anhängen.
+- Schon eingetragene Geschichten – hochgeladen oder dem Besitzer übergeben ("uebergeben": true,
+  studio/uebergabe.py) – werden nie ein zweites Mal hochgeladen (außer mit --force).
+- --abgleich (3 Quota-Einheiten): vergleicht die letzten 50 Uploads des Kanals mit
+  studio/published.json. Geschichten, deren Titel schon auf dem Kanal steht, werden nachgetragen
+  („NACHGETRAGEN“); übergebene Geschichten, die der Besitzer selbst hochgeladen hat, bekommen ihre
+  Video-ID („VIDEO-ID ERGÄNZT“), damit stats.py ihre Zahlen zuordnen kann.
 """
 from __future__ import annotations
 
@@ -41,31 +51,24 @@ DESCRIPTION_MAX = 5000        # Bytes (UTF-8)
 TAGS_MAX = 500                # Zeichen inkl. Kommas
 PRIVACY_CHOICES = ("private", "unlisted", "public")
 PRIVACY_DE = {"private": "privat", "unlisted": "nicht gelistet", "public": "öffentlich"}
-DEFAULT_CONFIG = {"privacy": "private", "category_id": "20", "made_for_kids": False}
+DEFAULT_CONFIG = {"privacy": "private", "category_id": "1", "made_for_kids": False}
+STORIES_DIR = STUDIO / "stories"
+ABGLEICH_UPLOADS = 50  # so viele neueste Kanal-Uploads vergleicht --abgleich
+# FORMAT.md, Abschnitt 10: diese Zeile steht immer in der Beschreibung (Animation, Computerstimme)
+DISCLOSURE = "Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals."
+# FORMAT.md, Abschnitt 10: nie diese Hashtags – wir animieren selbst, fremde Marken wären irreführend
+FOREIGN_TAGS = {"roblox", "robloxstory", "robloxstories", "robloxanimation", "brookhaven", "bloxburg", "minecraft",
+                "minecraftanimation", "skibidi", "skibiditoilet", "brainrot", "italianbrainrot", "lego"}
 
 EPILOG = """\
 Sichtbarkeit: Standard ist "privacy" aus studio/config.json (sonst private).
 --publish-at plant die Veröffentlichung (nur mit private), z. B. 2026-12-24T18:00:00+01:00.
+--abgleich trägt nach, was schon auf dem Kanal steht (auch Video-IDs übergebener Videos).
 
-Achtung: Bei Google-Cloud-Projekten ohne YouTube-Audit sperrt YouTube API-Uploads auf
-„privat“ – das Skript warnt dann und erklärt, was zu tun ist (studio/SETUP.md, Abschnitt I).
-
-Benötigt YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (studio/SETUP.md, Abschnitte E–H;
-Zugang prüfen: python3 studio/yt_auth.py).
+Benötigt YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (studio/GOOGLE-VERBINDEN.md, Teile 3–5;
+Zugang prüfen: python3 studio/google_check.py).
 Exit-Codes: 0 = ok, 1 = Netzwerk-/API-Fehler, 2 = Eingabe/Konfiguration (fehlende Variable,
-            Story schon hochgeladen …), 3 = Anmeldung abgelehnt (z. B. invalid_grant)."""
-
-LOCK_WARNING = """\
-WARNUNG: Gewünscht war „{wanted}“, YouTube hat das Video aber als „{actual}“ gespeichert.
-Grund: Dein Google-Cloud-Projekt ist von YouTube noch nicht geprüft („unaudited“). Für solche
-Projekte (angelegt nach dem 28.07.2020) sperrt YouTube über die API hochgeladene Videos auf
-„privat“ – ein gesperrtes Video lässt sich nicht selbst auf öffentlich stellen.
-So geht es weiter (studio/SETUP.md, Abschnitt I):
-  1. Audit beantragen: https://support.google.com/youtube/contact/yt_api_form
-     Nach der Freigabe klappen öffentliche Uploads mit diesem Skript.
-  2. Bis dahin: das gesperrte Video in YouTube Studio am PC herunterladen (⋮ → Herunterladen),
-     selbst über die YouTube-App neu hochladen und das gesperrte löschen – oder den Autopilot
-     bis zum Audit pausieren."""
+            Story schon hochgeladen oder übergeben …), 3 = Anmeldung abgelehnt (z. B. invalid_grant)."""
 
 
 # ---------------------------------------------------------------- Dateien
@@ -140,12 +143,27 @@ def _story_name(path) -> str:
     return str(path or "").replace("\\", "/").rsplit("/", 1)[-1]
 
 
+def is_handed_over(entry) -> bool:
+    """Dem Besitzer übergeben (studio/uebergabe.py) – veröffentlicht, aber (noch) ohne Video-ID."""
+    return isinstance(entry, dict) and entry.get("uebergeben") is True
+
+
 def find_upload(published: list, story_ref: str) -> dict | None:
-    """Letzter Eintrag zu dieser Story (Vergleich über den Dateinamen, wie in DAILY.md)."""
+    """Letzter Eintrag zu dieser Story (Vergleich über den Dateinamen, wie in DAILY.md): hochgeladen
+    (mit Video-ID) oder dem Besitzer übergeben (auch ohne Video-ID)."""
     name = _story_name(story_ref)
     hits = [e for e in published
-            if isinstance(e, dict) and e.get("video_id") and _story_name(e.get("story")) == name]
+            if isinstance(e, dict) and (e.get("video_id") or is_handed_over(e)) and _story_name(e.get("story")) == name]
     return hits[-1] if hits else None
+
+
+def describe_entry(entry: dict) -> str:
+    """Kurz für Meldungen: wie und wann die Geschichte schon veröffentlicht wurde."""
+    when = entry.get("uploaded_at", "?")
+    if entry.get("video_id"):
+        handed = ", übergeben und selbst hochgeladen" if is_handed_over(entry) else ""
+        return f"Video-ID {entry['video_id']}{handed}, {when}"
+    return f"dem Besitzer übergeben am {when}, noch ohne Video-ID"
 
 
 # ---------------------------------------------------------------- Metadaten
@@ -220,17 +238,40 @@ def to_bool(value) -> bool:
     return bool(value)
 
 
-def build_metadata(story: dict, cfg: dict, privacy: str, publish_at: str | None = None) -> dict:
-    category = str(cfg.get("category_id") or "20").strip()
-    if not category.isdigit():
-        raise ConfigError(f'"category_id" in studio/config.json muss eine Zahl sein (z. B. "20" = Gaming), '
-                          f"nicht {category!r}.")
+def is_animation(cfg: dict) -> bool:
+    return str(cfg.get("modus") or "").strip().lower() == "animation"
+
+
+def story_texts(story: dict, cfg: dict) -> dict:
+    """Titel, Beschreibung (mit Hashtags), Tags und Hinweise – gleich für upload.py und uebergabe.py.
+
+    Mit "modus": "animation": Hinweis-Zeile „computergeneriert“ ergänzen, falls sie fehlt, und fremde
+    Marken-Hashtags weglassen (FORMAT.md, Abschnitt 10)."""
     hashtags = normalize_hashtags(story.get("hashtags"))
-    snippet = {
-        "title": make_title(story.get("title", "")),
-        "description": make_description(story.get("description"), hashtags),
-    }
-    tags = make_tags(hashtags)
+    description = str(story.get("description") or "").strip()
+    notes = []
+    if is_animation(cfg):
+        foreign = [h for h in hashtags if h.lstrip("#").casefold() in FOREIGN_TAGS]
+        if foreign:
+            hashtags = [h for h in hashtags if h not in foreign]
+            notes.append(f"{' '.join(foreign)} weggelassen – wir animieren selbst, fremde Marken-Hashtags wären "
+                         "irreführend (FORMAT.md, Abschnitt 10).")
+        if "computergeneriert" not in description.casefold():
+            description = f"{description}\n{DISCLOSURE}" if description else DISCLOSURE
+            notes.append("Zeile „Animation und Erzählstimme sind computergeneriert …“ in der Beschreibung ergänzt "
+                         "(FORMAT.md, Abschnitt 10).")
+    return {"title": make_title(story.get("title", "")), "description": make_description(description, hashtags),
+            "hashtags": hashtags, "tags": make_tags(hashtags), "notes": notes}
+
+
+def build_metadata(story: dict, cfg: dict, privacy: str, publish_at: str | None = None) -> dict:
+    category = str(cfg.get("category_id") or DEFAULT_CONFIG["category_id"]).strip()
+    if not category.isdigit():
+        raise ConfigError(f'"category_id" in studio/config.json muss eine Zahl sein (z. B. "1" = Film & Animation), '
+                          f"nicht {category!r}.")
+    texts = story_texts(story, cfg)
+    snippet = {"title": texts["title"], "description": texts["description"]}
+    tags = texts["tags"]
     if tags:
         snippet["tags"] = tags
     snippet.update({"categoryId": category, "defaultLanguage": "de", "defaultAudioLanguage": "de"})
@@ -395,13 +436,11 @@ def upload_chunks(session_url: str, video: Path, total: int, mime: str) -> dict:
 def warn_about_result(status: dict, wanted: str, publish_at: str | None) -> str:
     actual = status.get("privacyStatus") or wanted
     if actual != wanted:
-        if actual == "private":
-            log(LOCK_WARNING.format(wanted=wanted, actual=actual))
-        else:
-            log(f"WARNUNG: Gewünscht war „{wanted}“, YouTube meldet aber „{actual}“.")
+        log(f"WARNUNG: Gewünscht war „{wanted}“, YouTube meldet aber „{actual}“. Bitte in der App "
+            "„YouTube Studio“ beim Video nachsehen und die Sichtbarkeit dort von Hand einstellen.")
     elif publish_at and not status.get("publishAt"):
-        log("WARNUNG: YouTube hat den Veröffentlichungszeitpunkt (--publish-at) nicht übernommen – "
-            "bei nicht geprüften API-Projekten bleibt das Video privat (studio/SETUP.md, Abschnitt I).")
+        log("WARNUNG: YouTube hat den Veröffentlichungszeitpunkt (--publish-at) nicht übernommen – das Video "
+            "bleibt privat. Bitte in der App „YouTube Studio“ nachsehen.")
     upload_status = status.get("uploadStatus")
     if upload_status in ("rejected", "failed", "deleted"):
         reason = status.get("rejectionReason") or status.get("failureReason") or "ohne Angabe"
@@ -414,8 +453,11 @@ def parse_args(argv=None):
     ap = argparse.ArgumentParser(
         description="Lädt ein fertiges Video als YouTube-Short hoch (Titel, Beschreibung, Hashtags aus der Story).",
         epilog=EPILOG, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--video", required=True, type=Path, help="Videodatei, z. B. work/001.mp4")
-    ap.add_argument("--story", required=True, type=Path, help="Story-JSON, z. B. studio/stories/001-….json")
+    ap.add_argument("--video", type=Path, help="Videodatei, z. B. work/001.mp4")
+    ap.add_argument("--story", type=Path, help="Story-JSON, z. B. studio/stories/001-….json")
+    ap.add_argument("--abgleich", action="store_true",
+                    help="statt eines Uploads: published.json mit den letzten Uploads des Kanals abgleichen "
+                         "(Nachtragen, Video-IDs übergebener Videos)")
     ap.add_argument("--privacy", choices=PRIVACY_CHOICES,
                     help='Sichtbarkeit (Standard: "privacy" aus studio/config.json, sonst private)')
     ap.add_argument("--publish-at", metavar="ISO-ZEIT",
@@ -423,8 +465,20 @@ def parse_args(argv=None):
     ap.add_argument("--force", action="store_true",
                     help="auch hochladen, wenn diese Story laut published.json schon hochgeladen wurde")
     ap.add_argument("--dry-run", action="store_true",
-                    help="nur die Metadaten als JSON ausgeben – kein Netzwerk, keine Dateien")
-    return ap.parse_args(argv)
+                    help="nur die Metadaten als JSON ausgeben – kein Netzwerk, keine Dateien "
+                         "(mit --abgleich: nur zeigen, was verglichen würde)")
+    args = ap.parse_args(argv)
+    if args.abgleich:
+        extra = [name for name, value in (("--video", args.video), ("--story", args.story),
+                                          ("--privacy", args.privacy), ("--publish-at", args.publish_at),
+                                          ("--force", args.force)) if value]
+        if extra:
+            ap.error(f"--abgleich geht nicht zusammen mit {', '.join(extra)}")
+    else:
+        missing = [name for name, value in (("--video", args.video), ("--story", args.story)) if value is None]
+        if missing:
+            ap.error(f"Diese Angaben fehlen: {', '.join(missing)}")
+    return args
 
 
 def describe_dry_run(video: Path, story_ref: str) -> None:
@@ -441,7 +495,7 @@ def describe_dry_run(video: Path, story_ref: str) -> None:
         log(f"Hinweis: {exc}")
     else:
         if earlier:
-            log(f"Hinweis: {story_ref} wurde schon hochgeladen (Video-ID {earlier['video_id']}) – "
+            log(f"Hinweis: {story_ref} ist schon veröffentlicht ({describe_entry(earlier)}) – "
                 "ein echter Upload bräuchte --force.")
     missing = yt_auth.missing_env()
     if missing:
@@ -449,10 +503,14 @@ def describe_dry_run(video: Path, story_ref: str) -> None:
 
 
 def run(args) -> int:
+    if args.abgleich:
+        return abgleich(dry_run=args.dry_run)
     cfg = load_config()
     story = load_story(args.story)
     privacy, publish_at = resolve_privacy(args, cfg)
     meta = build_metadata(story, cfg, privacy, publish_at)
+    for note in story_texts(story, cfg)["notes"]:
+        log(f"Hinweis: {note}")
     story_ref = rel(args.story)
     video = args.video
 
@@ -471,8 +529,9 @@ def run(args) -> int:
         write_json_atomic(PUBLISHED_PATH, [])
     earlier = find_upload(published, story_ref)
     if earlier and not args.force:
-        raise ConfigError(f"{story_ref} wurde schon hochgeladen (Video-ID {earlier['video_id']}, "
-                          f"{earlier.get('uploaded_at', '?')}). Doppelte Uploads vermeiden – "
+        what = ("wurde dem Besitzer schon zum Selbst-Hochladen übergeben" if not earlier.get("video_id")
+                else "wurde schon hochgeladen")
+        raise ConfigError(f"{story_ref} {what} ({describe_entry(earlier)}). Doppelte Uploads vermeiden – "
                           "mit --force trotzdem hochladen.")
 
     yt_auth.get_access_token(require=[yt_auth.SCOPE_UPLOAD])
@@ -504,6 +563,105 @@ def run(args) -> int:
             f"Bitte diesen Eintrag von Hand ergänzen:\n{json.dumps(entry, ensure_ascii=False)}")
         return yt_auth.EXIT_ERROR
     print(f"Eingetragen in {rel(PUBLISHED_PATH)}")
+    return 0
+
+
+# ---------------------------------------------------------------- Abgleich mit dem Kanal
+def _norm_title(title) -> str:
+    return " ".join(clean_text(str(title or "")).split()).casefold()
+
+
+def channel_uploads(limit: int = ABGLEICH_UPLOADS) -> tuple[list[str], list[dict]]:
+    """(IDs der neuesten Uploads, deren videos-Einträge mit snippet und status) – 3 Quota-Einheiten."""
+    channels = yt_auth.api_get("channels", {"part": "contentDetails", "mine": "true"}, "Kanal abfragen")
+    items = channels.get("items") or []
+    if not items:
+        raise ApiError("Für dieses Google-Konto gibt es keinen YouTube-Kanal (oder der Refresh-Token gehört zu "
+                       "einem anderen Konto).")
+    playlist = ((items[0].get("contentDetails") or {}).get("relatedPlaylists") or {}).get("uploads")
+    ids: list[str] = []
+    if playlist:
+        try:
+            listed = yt_auth.api_get("playlistItems", {"part": "contentDetails", "playlistId": playlist,
+                                                       "maxResults": limit}, "Uploads auflisten")
+        except ApiError as exc:
+            if exc.status != 404:  # 404 = der Kanal hat noch keine Uploads
+                raise
+            listed = {}
+        for item in listed.get("items") or []:
+            vid = (item.get("contentDetails") or {}).get("videoId")
+            if vid and vid not in ids:
+                ids.append(vid)
+    videos: list[dict] = []
+    if ids:
+        videos = yt_auth.api_get("videos", {"part": "snippet,status", "id": ",".join(ids)},
+                                 "Uploads abfragen").get("items") or []
+    return ids, [v for v in videos if isinstance(v, dict) and v.get("id")]
+
+
+def abgleich(dry_run: bool = False) -> int:
+    """published.json mit dem Kanal abgleichen: fehlende Einträge nachtragen (NACHGETRAGEN) und Video-IDs von
+    übergebenen, selbst hochgeladenen Videos ergänzen (VIDEO-ID ERGÄNZT). Nie etwas hochladen oder löschen."""
+    published = load_published()
+    done = {_story_name(e.get("story")) for e in published if isinstance(e, dict)}
+    todo = [p for p in sorted(STORIES_DIR.glob("[0-9][0-9][0-9]-*.json")) if p.name not in done]
+    handed = [e for e in published if is_handed_over(e) and not e.get("video_id")]
+    if dry_run:
+        log("Testlauf (--abgleich --dry-run): keine Netzwerkanfragen, nichts gespeichert.")
+        print(f"Würde die letzten {ABGLEICH_UPLOADS} Uploads des Kanals vergleichen (3 Quota-Einheiten) mit "
+              f"{len(todo)} unveröffentlichten Geschichte(n) und {len(handed)} übergebenen ohne Video-ID.")
+        for entry in handed:
+            print(f"  übergeben, ohne Video-ID: {entry.get('story')} – „{entry.get('title', '')}“")
+        missing = yt_auth.missing_env()
+        if missing:
+            log("Für den echten Abgleich fehlen noch: " + ", ".join(missing))
+        return 0
+    if not todo and not handed:
+        print("Abgleich: nichts zu prüfen (keine unveröffentlichte Geschichte, keine übergebene ohne Video-ID).")
+        return 0
+    yt_auth.get_access_token(require=[yt_auth.SCOPE_READONLY])
+    ids, videos = channel_uploads()
+    known = {e.get("video_id") for e in published if isinstance(e, dict) and e.get("video_id")}
+    channel: dict[str, dict] = {}
+    for video in videos:  # neueste zuerst; schon bekannte Videos gehören zu anderen Geschichten
+        if video["id"] not in known:
+            channel.setdefault(_norm_title((video.get("snippet") or {}).get("title")), video)
+
+    def status_of(video):
+        return (video.get("status") or {}).get("privacyStatus") or "private"
+    completed = added = 0
+    for entry in handed:
+        title = entry.get("title")
+        if not title:
+            try:
+                title = load_story(ROOT / str(entry.get("story") or "")).get("title")
+            except YtError:
+                title = None
+        video = channel.pop(_norm_title(make_title(title or "")), None) if title else None
+        if video:
+            entry["video_id"], entry["privacy"] = video["id"], status_of(video)
+            completed += 1
+            print(f"VIDEO-ID ERGÄNZT – übergeben und selbst hochgeladen: {entry.get('story')} → "
+                  f"https://youtube.com/shorts/{video['id']}")
+    for path in todo:
+        try:
+            title = load_story(path).get("title")
+        except YtError:
+            continue  # kaputte Story: meldet queue.py
+        video = channel.pop(_norm_title(make_title(title)), None)
+        if not video:
+            continue
+        when = str((video.get("snippet") or {}).get("publishedAt") or "")[:19]
+        if len(when) != 19:
+            when = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
+        published.append({"story": rel(path), "video_id": video["id"], "title": video["snippet"].get("title"),
+                          "uploaded_at": when + "Z", "privacy": status_of(video)})
+        added += 1
+        print(f"NACHGETRAGEN – schon auf dem Kanal: {rel(path)} → https://youtube.com/shorts/{video['id']}")
+    if completed or added:
+        write_json_atomic(PUBLISHED_PATH, published)
+    print(f"Abgleich: {len(ids)} letzte Uploads des Kanals geprüft, {added} Geschichte(n) nachgetragen, "
+          f"{completed} Video-ID(s) übergebener Videos ergänzt.")
     return 0
 
 

@@ -9,7 +9,9 @@ Benutzung:
 
 Ablauf (nur Daten des eigenen Kanals, je 1 Quota-Einheit pro Aufruf):
   channels.list (mine=true) → Uploads-Playlist → playlistItems.list → videos.list (Statistiken)
-Verknüpft mit studio/published.json: welches Video zu welcher Story gehört.
+Verknüpft mit studio/published.json: welches Video zu welcher Story gehört. Dem Besitzer übergebene
+Geschichten ("uebergeben": true, ohne Video-ID – studio/uebergabe.py) haben noch keine Zahlen; sie werden
+übersprungen und mit einem Hinweis genannt, bis python3 studio/upload.py --abgleich ihre Video-ID nachträgt.
 """
 from __future__ import annotations
 
@@ -114,6 +116,18 @@ def iso_seconds(value):
 
 def studio_entries(published: list) -> list[dict]:
     return [e for e in published if isinstance(e, dict) and e.get("video_id")]
+
+
+def handed_over(published: list) -> list[dict]:
+    """Übergebene Geschichten ohne Video-ID: veröffentlicht, aber (noch) keiner Zahl zuzuordnen."""
+    return [e for e in published if isinstance(e, dict) and e.get("uebergeben") is True and not e.get("video_id")]
+
+
+def handed_over_note(entries: list[dict]) -> str:
+    names = ", ".join(f"„{e.get('title') or e.get('story') or '?'}“" for e in entries)
+    return (f"Hinweis: {len(entries)} übergebene Geschichte(n) ohne Video-ID übersprungen ({names}) – du hast sie "
+            "selbst hochgeladen; ihre Zahlen stehen oben ohne *, sobald python3 studio/upload.py --abgleich die "
+            "Video-ID nachgetragen hat.")
 
 
 def build_rows(order: list[str], videos: dict, published: list, now: datetime) -> list[dict]:
@@ -223,7 +237,8 @@ def print_table(rows: list[dict]) -> None:
         print("  ".join(pad(c, size, align) for c, (_, size, align) in zip(cells, COLUMNS)).rstrip())
 
 
-def print_summary(channel: dict, totals: dict, rows: list[dict], missing: list[dict]) -> None:
+def print_summary(channel: dict, totals: dict, rows: list[dict], missing: list[dict],
+                  handed: list[dict] | None = None) -> None:
     subs = "verborgen" if channel["subscribers"] is None else num(channel["subscribers"])
     print(f"\nKanal „{channel['title']}“: {subs} Abonnenten · {num(channel['views'])} Aufrufe insgesamt · "
           f"{num(channel['videos'])} Videos")
@@ -233,10 +248,11 @@ def print_summary(channel: dict, totals: dict, rows: list[dict], missing: list[d
         print(f"* = vom Studio hochgeladen (laut {rel(PUBLISHED_PATH)})")
     if rows and all(r.get("privacy") == "private" for r in rows):
         print("Hinweis: Alle Videos sind privat und bekommen deshalb keine Aufrufe. Zum Veröffentlichen: "
-              "YouTube-Studio-App → Inhalte → Video → Sichtbarkeit → Öffentlich. Geht das nicht (gesperrt): "
-              "studio/SETUP.md, Abschnitt I.")
+              "YouTube-Studio-App → Inhalte → Video → Sichtbarkeit → Öffentlich.")
     for e in missing:
         print(f"Nicht (mehr) auf dem Kanal gefunden – gelöscht?: „{e.get('title', '?')}“ ({e['video_id']})")
+    if handed:
+        print(handed_over_note(handed))
 
 
 # ---------------------------------------------------------------- Ablauf
@@ -256,6 +272,8 @@ def dry_run(args, published: list) -> int:
     if entries:
         print_table([{"title": e.get("title"), "story": e.get("story"), "privacy": e.get("privacy")}
                      for e in entries])
+    if handed_over(published):
+        print(handed_over_note(handed_over(published)))
     print(f"\nBericht würde gespeichert unter: {rel(REPORTS_DIR / f'stats-{today}.json')}")
     return 0
 
@@ -284,6 +302,7 @@ def run(args) -> int:
                     if e["video_id"] not in videos}.values())
     totals = sum_rows(rows)
 
+    handed = handed_over(published)
     report = {
         "generated_at": now.replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "channel": {k: v for k, v in channel.items() if k != "uploads_playlist"},
@@ -291,6 +310,7 @@ def run(args) -> int:
         "quota_units": yt_auth.api_calls,
         "videos": rows,
         "published_not_found": missing,
+        "uebergeben_ohne_video_id": [{k: e.get(k) for k in ("story", "title", "uploaded_at")} for e in handed],
     }
     path = REPORTS_DIR / f"stats-{local_date(now)}.json"
     write_json_atomic(path, report)
@@ -299,7 +319,7 @@ def run(args) -> int:
         print_table(rows)
     else:
         print("Auf dem Kanal gibt es noch keine Videos.")
-    print_summary(channel, totals, rows, missing)
+    print_summary(channel, totals, rows, missing, handed)
     print(f"\nBericht gespeichert: {rel(path)} · API-Kosten: {yt_auth.api_calls} Quota-Einheiten")
     return 0
 
@@ -310,7 +330,7 @@ def main(argv=None) -> int:
         description="Zeigt Aufrufe, Likes, Kommentare und Aufrufe pro Tag deiner Kanal-Uploads "
                     "und speichert einen Bericht unter studio/reports/.",
         epilog="Benötigt YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (Scope youtube.readonly),\n"
-               "Einrichtung: studio/SETUP.md, Abschnitte E–H. Zugang prüfen: python3 studio/yt_auth.py\n"
+               "Einrichtung: studio/GOOGLE-VERBINDEN.md, Teile 3–5. Zugang prüfen: python3 studio/google_check.py\n"
                "Exit-Codes: 0 = ok, 1 = Netzwerk-/API-Fehler, 2 = Konfiguration, 3 = Anmeldung abgelehnt.",
         formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--sort", choices=SORTS, default="neu",

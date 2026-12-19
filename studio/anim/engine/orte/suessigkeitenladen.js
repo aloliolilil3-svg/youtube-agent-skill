@@ -60,8 +60,9 @@ registriereOrt({
     const farben = ['#e0403a', '#f7cf2d', '#46a83a', '#2f6fdb', '#f6a5c0', '#ff8a1f', '#8a4fd6', '#2ec4b6', '#ffffff'];
     const regal = (x0, z0, dreh, laenge) => {
       const g = new THREE.Group();
-      g.add(bau.klotz(laenge, 2.3, 0.4, '#ffffff', [0, 0, 0], { rau: 0.6 }));
-      g.add(bau.klotz(laenge, 2.2, 0.02, '#ffd1e8', [0, 0.05, 0.19], { rau: 0.7, schatten: false }));
+      g.add(bau.klotz(laenge, 2.3, 0.04, '#ffffff', [0, 0, -0.2], { rau: 0.6 }));
+      for (const sx of [-1, 1]) g.add(bau.klotz(0.04, 2.3, 0.4, '#ffffff', [sx * laenge / 2, 0, 0], { rau: 0.6 }));
+      g.add(bau.klotz(laenge, 2.2, 0.02, '#ffd1e8', [0, 0.05, -0.19], { rau: 0.7, schatten: false }));
       for (let f = 0; f < 5; f++) g.add(bau.klotz(laenge, 0.03, 0.42, '#e9489e', [0, 0.25 + f * 0.42, 0.02], { rau: 0.5, schatten: false }));
       g.position.set(x0, 0, z0); g.rotation.y = dreh; add(g);
       g.updateMatrixWorld(true);

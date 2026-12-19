@@ -2,13 +2,197 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 11 · Requisit: 67 · Effekt: 25 · Aktion: 90 · Ausdruck: 51 · Frisur: 22 · Accessoire: 34 · Motiv: 23 · Körper: 10 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 10 · Übergang: 5
+Stand: Ort: 21 · Requisit: 69 · Effekt: 26 · Aktion: 90 · Ausdruck: 51 · Frisur: 22 · Accessoire: 34 · Motiv: 23 · Körper: 10 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 10 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
 ## Orte
 
 Im Drehbuch: `"ort": "name"` oder `"ort": {"name": "…", <Parameter>}`. Spots sind feste Plätze (Stehen, Sitzen, Liegen, Ablage) – mit Name statt Koordinaten ansprechen. Richtung in Grad: 0 = schaut nach +Z (zur Standard-Kamera), 90 = nach +X (Bild rechts), 180 = weg, 270/−90 = nach −X.
+
+### `aufzug`
+
+Enge Aufzugkabine aus Stahl mit Schiebetüren, Stockwerksanzeige, Tastenfeld und rotem Notrufknopf – dahinter ein Hausflur.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `fahrstuhl`, `lift`, `elevator` · Kamera bleibt im Raum: x -1.18…1.18, y 0.3…2.35, z -1.05…1.1
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tueren` | `zu` \\| `offen` \\| `keine` | `zu` | Türen zu, offen oder keine (für das Requisit „aufzugtuer“ mit Effekt „oeffnen“) |
+| `stockwerk` | Text (≤ 4 Zeichen) | `3` | Anzeige über der Tür, wenn kein Text im Drehbuch steht |
+| `wandfarbe` | Farbe | `#c9d0d6` | Stahlton der Wände |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `boden` | `[-0.5,0,0.3]` | 30° | sitzen | 0 | auf dem Kabinenboden sitzen (stecken geblieben …) |
+| `flur` | `[0,0,-2.2]` | 0° | stehen | – | draußen im Hausflur vor der Tür (Blick in die Kabine) |
+| `hinten_links` | `[-0.75,0,-0.75]` | 0° | stehen | – | hinten links an der Tür |
+| `knoepfe` | `[0.75,0,-0.35]` | 90° | stehen | – | am Tastenfeld, drückt Knöpfe |
+| `links` | `[-0.6,0,0]` | 10° | stehen | – | links in der Kabine, Blick zur Kamera |
+| `mitte` | `[0,0,0.2]` | 0° | stehen | – | mitten in der Kabine |
+| `notruf` | `[1.25,0.87,-0.35]` | -90° | ablage | – | der rote Notrufknopf (Ziel für zeigen/anschauen) |
+| `rechts` | `[0.55,0,0]` | -10° | stehen | – | rechts in der Kabine, Blick zur Kamera |
+| `tueren` | `[0,0,-1.2]` | 0° | ablage | – | Türöffnung (für das Requisit „aufzugtuer“) |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `anzeige` | hinauf zur Stockwerksanzeige |
+| `knoepfe` | nah aufs Tastenfeld mit Notrufknopf |
+| `totale` | aus der vorderen linken Ecke über die ganze Kabine zu den Türen |
+| `tuer` | in der Kabine auf die Türen und die Anzeige |
+| `von_oben` | von der Decke (eingesperrt!) |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `anzeige` | leuchtende Stockwerksanzeige über der Tür (0.4 × 0.18 m), z. B. „3“ oder „!!!“ |
+
+### `bahnsteig`
+
+Bahnsteig mit Dach, Bänken, Stationsschild, Abfahrtsanzeige, Bahnhofsuhr und Gleis – für Abschiede, Ankünfte und verpasste Züge.
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `bahnhof`, `station`, `gleis`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `station` | Text (≤ 28 Zeichen) | `KLÖTZCHENSTADT` | Name auf dem Stationsschild (ohne Text im Drehbuch) |
+| `uhrzeit` | Text (≤ 5 Zeichen) | `10:00` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `anzeige` | `[1.6,0,1]` | 160° | stehen | – | unter der Abfahrtsanzeige, schaut hinauf |
+| `automat` | `[9.2,0,1.6]` | 180° | stehen | – | am Fahrkartenautomaten |
+| `bank_1` | `[-5.4,0,1.95]` | 0° | sitzen | 0.45 | Bank links (Blick zur Kamera) |
+| `bank_2` | `[-4.7,0,1.95]` | 0° | sitzen | 0.45 | Bank links, zweiter Platz |
+| `bank_3` | `[6.3,0,1.95]` | 0° | sitzen | 0.45 | Bank rechts |
+| `gleis` | `[0,-0.85,-5.8]` | 90° | ablage | – | Gleismitte für den Zug (Requisit „zug“) |
+| `gleis_links` | `[-40,-0.85,-5.8]` | 90° | ablage | – | Gleis weit links (Zug fährt von hier ein) |
+| `gleis_rechts` | `[40,-0.85,-5.8]` | 90° | ablage | – | Gleis weit rechts (Zug fährt hierhin aus) |
+| `kante` | `[-1.5,0,-2.4]` | 180° | stehen | – | an der Bahnsteigkante, schaut aufs Gleis |
+| `kante_rechts` | `[4.5,0,-2.4]` | 180° | stehen | – | an der Kante rechts |
+| `links_aussen` | `[-22,0,0.6]` | 90° | stehen | – | Bahnsteig links außerhalb des Bildes |
+| `mitte` | `[0,0,0.6]` | 0° | stehen | – | Bahnsteigmitte, Blick zur Kamera (Gleis im Rücken) |
+| `rechts_aussen` | `[22,0,0.6]` | -90° | stehen | – | Bahnsteig rechts außerhalb des Bildes |
+| `uhr` | `[-2.6,0,1.2]` | 20° | stehen | – | neben der Bahnhofsuhr |
+| `zug_tuer` | `[0.9,0,-2.6]` | 180° | stehen | – | vor der Zugtür (Zug auf Spot „gleis“) |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `anzeige` | hinauf zur Abfahrtsanzeige |
+| `bank` | frontal auf die linke Bank |
+| `gleis` | das Gleis entlang (Zug fährt ein) |
+| `schild` | auf das Stationsschild |
+| `totale` | schräg über den Bahnsteig unter dem Dach bis zum Gleis |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `anzeige` | Abfahrtsanzeige (leuchtend, 2.4 × 0.6 m), z. B. „Zug fällt aus“ |
+| `stationsschild` | Stationsschild (3 × 0.6 m), ohne Text der Parameter „station“ |
+
+### `bushaltestelle`
+
+Bushaltestelle: Wartehäuschen mit Bank und Werbeplakat, Haltestellenschild mit Fahrplan, Bordstein, Straße, Häuser dahinter.
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `haltestelle`, `bus_stop`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `linie` | Text (≤ 6 Zeichen) | `3` | Liniennummer am Schild |
+| `werbefarbe` | Farbe | `#2f6fdb` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `bank_links` | `[-0.7,0,1.05]` | 0° | sitzen | 0.45 | Bank im Wartehäuschen, links |
+| `bank_mitte` | `[0,0,1.05]` | 0° | sitzen | 0.45 | Bank im Wartehäuschen, Mitte |
+| `bank_rechts` | `[0.7,0,1.05]` | 0° | sitzen | 0.45 | Bank im Wartehäuschen, rechts |
+| `bordstein` | `[0.4,0,3.1]` | 90° | stehen | – | an der Bordsteinkante, schaut die Straße hinunter |
+| `bus_halt` | `[4,0,5.4]` | -90° | ablage | – | Haltepunkt für den Bus (Requisit „bus“, Türen zum Gehweg) |
+| `bus_start` | `[-30,0,5.4]` | -90° | ablage | – | weit links auf der Straße (Bus kommt von hier, Ziel: bus_halt) |
+| `bus_tuer` | `[1.4,0,3.15]` | 180° | stehen | – | vor der vorderen Bustür (wenn der Bus am Spot „bus_halt“ steht) |
+| `haltestelle` | `[2.6,0,2.6]` | -30° | stehen | – | neben dem Haltestellenschild |
+| `haus` | `[-8,0,-2.6]` | 0° | stehen | – | vor dem Haus links |
+| `links_aussen` | `[-22,0,2]` | 90° | stehen | – | außerhalb des Bildes links |
+| `rechts_aussen` | `[22,0,2]` | -90° | stehen | – | außerhalb des Bildes rechts |
+| `strasse` | `[0,0,7]` | 0° | stehen | – | mitten auf der Straße |
+| `warten` | `[-2.6,0,2.4]` | 20° | stehen | – | neben dem Wartehäuschen, wartet |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `fahrplan` | auf den Fahrplan am Schild |
+| `haeuschen` | frontal ins Wartehäuschen |
+| `strasse` | die Straße entlang (Bus kommt) |
+| `totale` | schräg von der anderen Straßenseite auf Häuschen und Häuser |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `fahrplan` | Fahrplan am Haltestellenschild (0.5 × 0.7 m) |
+| `werbung` | Werbeplakat an der Seitenwand des Häuschens (0.9 × 1.4 m) |
+
+### `dach_nacht`
+
+Flachdach über der Stadt bei Nacht: Brüstung, Schornsteine, Antenne, Treppenhaus mit Lampe, Lichterkette, Teleskop, großer Mond über erleuchteten Häusern.
+
+Art: **außen** · Standardlicht: `nacht` · Aliase: `dach`, `rooftop`, `dachterrasse`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `mond` | true/false | `true` | großer Mond am Himmel |
+| `lichterkette` | true/false | `true` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `bruestung` | `[-1.2,0,-4.3]` | 180° | stehen | – | an der hinteren Brüstung, schaut über die Stadt |
+| `bruestung_sitzen` | `[1.6,0,-4.55]` | 0° | sitzen | 0.8 | auf der hinteren Brüstung sitzen (Stadt im Rücken) |
+| `decke` | `[0.6,0,-1.6]` | 90° | liegen | 0.03 | auf einer Decke liegen und Sterne gucken |
+| `kante_vorn` | `[0,0,4.4]` | 0° | stehen | – | ganz vorn an der Brüstung (Blick zur Kamera) |
+| `mitte` | `[0,0,1]` | 0° | stehen | – | mitten auf dem Dach, Blick zur Kamera |
+| `schornstein` | `[-3.6,0,-1.6]` | 60° | stehen | – | neben dem Schornstein |
+| `teleskop` | `[-2.2,0,2.2]` | -150° | stehen | – | am Teleskop, schaut in den Himmel |
+| `tuer` | `[4.2,0,0.6]` | -60° | stehen | – | gerade aus der Dachtür gekommen |
+| `waeschleine` | `[2,0,3]` | 180° | stehen | – | an der Wäscheleine |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `mond` | hinauf zum Mond |
+| `stadt` | über die Brüstung auf die nächtliche Stadt |
+| `teleskop` | auf das Teleskop |
+| `totale` | schräg über das Dach mit Stadt und Mond dahinter |
+| `tuer` | auf die Dachtür |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `schild` | Blechschild an der Dachtür (0.6 × 0.3 m), ohne Text „DACH“ |
 
 ### `freibad`
 
@@ -240,6 +424,50 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kitchen`, `kuech
 | `kalender` | Wandkalender rechts neben dem Fenster (0.5 × 0.6 m) |
 | `zettel` | Zettel an der Kühlschranktür (0.3 × 0.4 m), z. B. „Nicht füttern!“ |
 
+### `labor`
+
+Erfinderwerkstatt: Werkbank mit Werkzeug, Regal mit leuchtenden Gläsern, große Maschine mit Hebel und Leuchtröhren, Tafel mit Formeln, Teslaspule.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `erfinderwerkstatt`, `werkstatt`, `lab` · Kamera bleibt im Raum: x -3.85…3.85, y 0.25…2.85, z -2.85…2.85
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leuchtfarbe` | Farbe | `#7ad151` | Farbe der Leuchtröhren und Gläser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `fenster` | `[0.1,0,-2.3]` | 180° | stehen | – | am Fenster |
+| `hebel` | `[3,0,-0.9]` | 180° | stehen | – | am großen Hebel der Maschine |
+| `hocker` | `[-0.6,0,-1.3]` | 180° | sitzen | 0.62 | auf dem Hocker vor der Werkbank |
+| `maschine` | `[1,0,-1]` | -150° | stehen | – | vor der großen Maschine |
+| `mitte` | `[0.2,0,0.9]` | 0° | stehen | – | Raummitte, Blick zur Kamera |
+| `tafel` | `[-3,0,0.6]` | -90° | stehen | – | an der Tafel, erklärt |
+| `tesla` | `[2.9,0,1.6]` | -120° | stehen | – | neben der Teslaspule |
+| `tuer` | `[3.3,0,2.2]` | -90° | stehen | – | gerade hereingekommen (rechts vorn) |
+| `werkbank` | `[-1.8,0,-1.55]` | 180° | stehen | – | an der Werkbank, arbeitet |
+| `werkbank_ablage` | `[-1.5,0.9,-2.45]` | 0° | ablage | – | auf der Werkbank |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `maschine` | auf die große Maschine |
+| `tafel` | auf die Formeltafel |
+| `tesla` | auf die Teslaspule |
+| `totale` | aus der vorderen linken Ecke über die Werkstatt |
+| `werkbank` | auf die Werkbank |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `schild` | Warnschild an der Maschine (0.6 × 0.4 m), ohne Text „VORSICHT!“ |
+| `tafel` | Tafel an der linken Wand (2.4 × 1.2 m) – Formeln, Pläne, „E = Eis²“ |
+
 ### `marktplatz`
 
 Autofreier Marktplatz: Kopfsteinpflaster, Brunnen, Rathaus mit Uhrturm, bunte Giebelhäuser, Marktstände, Café, Wimpelketten.
@@ -356,6 +584,95 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `stadtpark`, `ente
 |---|---|
 | `schild` | Holzschild am Weg (1.2 × 0.6 m), ohne Text „ENTENTEICH“ |
 
+### `raumschiff`
+
+Raumschiff-Brücke mit Panoramafenster ins All (Sterne, Planet, Mond), leuchtenden Steuerpulten, Kapitänssessel und Bildschirm.
+
+Art: **innen** · Standardlicht: `innen_nacht` · Aliase: `weltraum`, `raumschiff_bruecke`, `spaceship`, `cockpit` · Kamera bleibt im Raum: x -3.85…3.85, y 0.25…3, z -2.85…2.85
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `akzent` | Farbe | `#3ec1d3` | Leuchtfarbe der Pulte und Streifen |
+| `planet` | Farbe | `#e9a35a` | Farbe des Planeten vor dem Fenster |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `bildschirm` | `[-3.9,1.8,0.4]` | 90° | ablage | – | der Bildschirm an der linken Wand (Ziel für Blicke) |
+| `fenster` | `[0.9,0,-2.25]` | 180° | stehen | – | direkt am Panoramafenster, schaut hinaus |
+| `kapitaen` | `[0,0,0.75]` | 180° | sitzen | 0.55 | im Kapitänssessel, Blick zum Fenster |
+| `kapitaen_vorn` | `[0,0,0.75]` | 0° | sitzen | 0.55 | im Kapitänssessel umgedreht, Blick zur Kamera |
+| `mitte` | `[-0.9,0,1.4]` | 0° | stehen | – | mitten auf der Brücke, Blick zur Kamera |
+| `pult_links` | `[-2.2,0,-1.45]` | 180° | stehen | – | am linken Steuerpult |
+| `pult_rechts` | `[2.2,0,-1.45]` | 180° | stehen | – | am rechten Steuerpult |
+| `tuer` | `[3.2,0,1.6]` | -90° | stehen | – | an der runden Tür rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `bildschirm` | auf den großen Bildschirm links |
+| `fenster` | über den Sessel hinweg ins All |
+| `kapitaen` | vom Fenster aufs Gesicht im Kapitänssessel |
+| `pult` | auf das rechte Steuerpult mit den Knöpfen |
+| `totale` | von hinten rechts über die Brücke zum Fenster |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `bildschirm` | großer Bildschirm an der linken Wand (2.2 × 1.2 m), leuchtend |
+
+### `schulflur`
+
+Langer Schulflur mit bunten Spinden, zwei Klassentüren, Pinnwand, Pokalvitrine, Bank und Trinkbrunnen.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `flur`, `gang`, `hallway` · Kamera bleibt im Raum: x -7.85…7.85, y 0.25…2.85, z -1.85…1.85
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `spindfarben` | Liste von Farben | `["#e0403a","#2f6fdb","#f7cf2d","#46a83a"]` | Farben der Spindtüren (wiederholt) |
+| `wandfarbe` | Farbe | `#f3ead0` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `bank` | `[2,0,1.3]` | 180° | sitzen | 0.45 | auf der Bank an der Vorderseite (Blick zu den Spinden) |
+| `flur_links` | `[-7,0,0.2]` | 90° | stehen | – | linkes Flurende |
+| `flur_mitte` | `[0.5,0,0.3]` | 0° | stehen | – | mitten im Flur, Blick zur Kamera |
+| `flur_rechts` | `[7,0,0.2]` | -90° | stehen | – | rechtes Flurende |
+| `pinnwand` | `[1.6,0,-1.2]` | 180° | stehen | – | vor der Pinnwand, liest |
+| `spind` | `[-4.4,0,-1.2]` | 180° | stehen | – | vor dem eigenen Spind, schaut hinein |
+| `spind_lehnen` | `[-3.2,0,-1.25]` | 0° | stehen | – | an die Spinde gelehnt, Blick zur Kamera |
+| `trinkbrunnen` | `[-1.9,0,1.2]` | 90° | stehen | – | am Trinkbrunnen |
+| `tuer_1` | `[-0.9,0,-1.25]` | 180° | stehen | – | vor der Klassentür 1 |
+| `tuer_2` | `[4.2,0,-1.25]` | 180° | stehen | – | vor der Klassentür 2 |
+| `vitrine` | `[6.2,0,-1.2]` | 180° | stehen | – | vor der Pokalvitrine |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `lang` | den ganzen Flur entlang |
+| `pinnwand` | auf die Pinnwand |
+| `spinde` | frontal auf die Spinde |
+| `totale` | vom rechten Flurende schräg den Flur entlang mit Spinden und Türen |
+| `vitrine` | auf die Pokalvitrine |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `pinnwand` | großer Zettel auf der Pinnwand (0.9 × 0.6 m), z. B. „Dienstag: Schwerkraft fällt aus!“ |
+| `tuerschild_1` | Schild an Tür 1 (0.5 × 0.25 m), ohne Text „KLASSE 3a“ |
+| `tuerschild_2` | Schild an Tür 2 (0.5 × 0.25 m), ohne Text „KLASSE 3b“ |
+
 ### `schulhof`
 
 Schulhof mit Fußballfeld und zwei Toren, Backstein-Schulhaus mit Schild und Uhr, Bänke, Bäume, Fahrräder, Zaun.
@@ -453,6 +770,55 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `luftbild`, `stadt
 
 _keine_
 
+### `strand`
+
+Sandstrand am Meer mit Palmen, Sonnenschirmen, Liegestühlen, Sandburg, Rettungsturm, Holzsteg und Möwen.
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `beach`, `meer`, `kueste`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `meerfarbe` | Farbe | `#2f8fc8` |  |
+| `sandfarbe` | Farbe | `#ead39c` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `handtuch` | `[-3.6,0,3.4]` | 90° | liegen | 0.02 | auf dem Handtuch liegen (Kopf links) |
+| `im_wasser` | `[-1,-0.65,-9]` | 0° | stehen | – | im Meer bis zur Hüfte, Blick zur Kamera |
+| `kiosk` | `[-12.5,0,6.5]` | 180° | stehen | – | vor dem Strandkiosk |
+| `liegestuhl` | `[3,0,3.15]` | 0° | sitzen | 0.38 | im Liegestuhl |
+| `liegestuhl2` | `[4.5,0,3.15]` | 0° | sitzen | 0.38 | im zweiten Liegestuhl |
+| `links_aussen` | `[-26,0,3]` | 90° | stehen | – | außerhalb des Bildes links |
+| `palme` | `[9.6,0,7.6]` | -40° | stehen | – | unter der Palme rechts |
+| `rechts_aussen` | `[26,0,3]` | -90° | stehen | – | außerhalb des Bildes rechts |
+| `rettungsturm` | `[-8.5,2.2,1]` | 0° | stehen | – | oben auf dem Rettungsturm |
+| `sandburg` | `[-1.2,0,0]` | 160° | sitzen | 0.02 | im Sand vor der Sandburg sitzen |
+| `steg` | `[9,0.55,-10]` | 180° | stehen | – | auf dem Holzsteg |
+| `steg_ende` | `[9,0.55,-20.5]` | 180° | stehen | – | am Ende des Stegs, Blick aufs Meer |
+| `strand_mitte` | `[0,0,2]` | 0° | stehen | – | mitten am Strand, Blick zur Kamera (Meer im Rücken) |
+| `tief_im_wasser` | `[2,-1.2,-12]` | 0° | stehen | – | weit draußen im Meer (nur Kopf und Schultern) |
+| `wasserkante` | `[-1.5,0,-5.2]` | 180° | stehen | – | an der Wasserkante, schaut aufs Meer |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `liegestuehle` | frontal auf die Liegestühle |
+| `meer` | flach aufs Meer hinaus |
+| `sandburg` | auf die Sandburg |
+| `steg` | den Steg entlang |
+| `totale` | über Strand und Meer bis zum Horizont |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `kiosk_schild` | Schild am Strandkiosk (2.4 × 0.6 m), ohne Text „STRANDBAR“ |
+
 ### `strasse_vorstadt`
 
 Vorstadtstraße: drei bunte Häuser mit Vorgärten, Gehweg, Straße mit Zebrastreifen, Laternen, Briefkasten, Häuser gegenüber.
@@ -518,6 +884,48 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `strasse`, `vorsta
 | `schild_haus2` | Schild über der Tür von Haus 2 (2.2 × 0.55 m), z. B. „BÄCKEREI“ |
 | `schild_haus3` | Schild über der Tür von Haus 3 (2.2 × 0.55 m) |
 
+### `suessigkeitenladen`
+
+Süßigkeitenladen mit Regalen voller Bonbongläser, Theke mit Riesenlutschern, Kaugummiautomat, gestreifter Tapete und Schaufenster.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `candy_shop`, `bonbonladen`, `suesswarenladen` · Kamera bleibt im Raum: x -3.85…3.85, y 0.25…2.85, z -2.85…2.85
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tapete` | Liste von Farben | `["#ffd1e8","#ffffff"]` | zwei Streifenfarben der Tapete |
+| `thekenfarbe` | Farbe | `#9fe8c8` |  |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `automat` | `[-1.4,0,1.4]` | -30° | stehen | – | am Kaugummiautomaten |
+| `mitte` | `[-0.6,0,0.6]` | 0° | stehen | – | mitten im Laden, Blick zur Kamera |
+| `regal_hinten` | `[-1.2,0,-2]` | 180° | stehen | – | vor dem großen Regal, staunt |
+| `regal_links` | `[-3,0,0.2]` | -90° | stehen | – | vor dem linken Regal |
+| `schaufenster` | `[2.4,0,-2.2]` | 180° | stehen | – | am Schaufenster |
+| `theke` | `[2.2,1,-0.4]` | 0° | ablage | – | auf der Theke |
+| `tuer` | `[-3,0,2.3]` | 45° | stehen | – | gerade hereingekommen (vorn links) |
+| `verkaeufer` | `[2.9,0,-1.25]` | -90° | stehen | – | hinter der Theke (Verkäufer, Blick zur Kundschaft) |
+| `vor_theke` | `[1,0,0.6]` | -60° | stehen | – | vor der Theke (Kundin/Kunde) |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `automat` | auf den Kaugummiautomaten |
+| `regal` | frontal auf das Bonbonregal |
+| `theke` | auf Theke und Verkäufer |
+| `totale` | aus der vorderen linken Ecke über den ganzen Laden |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `ladenschild` | Schild über dem Regal (2.6 × 0.6 m), ohne Text „SÜSSES PARADIES“ |
+
 ### `supermarkt`
 
 Heller Supermarkt mit Regalgängen, zwei Tiefkühltruhen voller Eis, Kasse, Obststand und Einkaufswagen.
@@ -567,6 +975,51 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `l
 | `angebot` | großes Schild an der Rückwand (3 × 0.8 m), ohne Text „SUPERMARKT“ |
 | `schild_gang` | Hängeschild über dem mittleren Gang (1.6 × 0.5 m), ohne Text „SÜSSES“ |
 | `schild_truhen` | Hängeschild über den Truhen (1.6 × 0.5 m), ohne Text „TIEFKÜHL“ |
+
+### `wald`
+
+Sonnige Waldlichtung im dichten Mischwald mit Waldweg, Baumstamm zum Sitzen, Baumstumpf, Fliegenpilzen, Farnen und Wegweiser.
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `forest`, `lichtung`, `waldlichtung`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `pilze` | true/false | `true` | Fliegenpilze auf der Lichtung |
+| `dichte` | ganze Zahl (≥ 40, ≤ 400) | `170` | Anzahl Bäume |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `baumstamm` | `[-2.4,0,-1.75]` | 20° | sitzen | 0.48 | auf dem umgestürzten Baumstamm sitzen |
+| `baumstamm2` | `[-1.5,0,-1.4]` | 20° | sitzen | 0.48 | auf dem Baumstamm, zweiter Platz |
+| `baumstumpf` | `[3.2,0,-1.4]` | -30° | sitzen | 0.45 | auf dem Baumstumpf sitzen |
+| `hinter_baum` | `[-6.2,0,-4]` | 40° | stehen | – | halb hinter einem dicken Baum versteckt |
+| `lichtung` | `[0.5,0,1.2]` | 0° | stehen | – | mitten auf der Lichtung, Blick zur Kamera |
+| `links_aussen` | `[-20,0,9]` | 120° | stehen | – | weit hinten im Wald links (zum Hereinlaufen über den Weg) |
+| `pilze` | `[1.8,0,2.8]` | 150° | stehen | – | bei den Fliegenpilzen, schaut hinunter |
+| `rechts_aussen` | `[16,0,-16]` | -40° | stehen | – | weit hinten im Wald rechts |
+| `weg_hinten` | `[5.5,0,-6.5]` | -40° | stehen | – | auf dem Waldweg hinten rechts |
+| `weg_vorn` | `[-5.5,0,6.5]` | 140° | stehen | – | auf dem Waldweg vorn links |
+| `wegweiser` | `[-3.8,0,3.4]` | 30° | stehen | – | am Wegweiser |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `baumstamm` | frontal auf den Baumstamm |
+| `lichtung` | auf Augenhöhe über die Lichtung |
+| `totale` | schräg von oben über die Lichtung |
+| `weg` | den Waldweg entlang |
+| `wipfel` | steil nach oben in die Baumkronen |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `wegweiser` | Brett am Wegweiser (1.0 × 0.3 m), ohne Text „ZUM SEE“ |
 
 ### `wohnzimmer`
 
@@ -915,6 +1368,20 @@ Großer Spirallutscher am Stiel. · Größe ≈ 0.55 m · Halten: mit einer Hand
 | `farbe` | Farbe | `#e9489e` | Spirale |
 | `farbe2` | Farbe | `#ffffff` | Grund |
 
+### `menge`
+
+Menschenmenge im Hintergrund: viele einfache Klötzchen-Leute (sparsam gerechnet), die jubeln, klatschen, winken oder herumstehen. · Größe ≈ 1.9 m · Halten: mit beiden Händen · Aliase: `zuschauer`, `publikum`, `crowd`, `leute`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 80) | `14` | wie viele Leute |
+| `breite` | Zahl (≥ 0.3, ≤ 60) | `6` | Breite der Fläche quer zur Blickrichtung (m) |
+| `tiefe` | Zahl (≥ 0, ≤ 30) | `2` | Tiefe der Fläche (m) |
+| `stil` | `gemischt` \\| `jubeln` \\| `klatschen` \\| `winken` \\| `stehen` | `gemischt` | was die Leute tun |
+| `kinder` | Zahl (≥ 0, ≤ 1) | `0.4` | Anteil Kinder (0..1) |
+| `farben` | Liste von Farben |  | Farben der Oberteile (Standard: bunt) |
+| `tempo` | Zahl (≥ 0.2, ≤ 3) | `1` | Geschwindigkeit der Bewegungen |
+
 ### `muelltonne`
 
 Grüne Mülltonne mit Deckel und Rädern. · Größe ≈ 1.05 m · Halten: mit beiden Händen · Aliase: `tonne`, `trash_can`
@@ -1234,6 +1701,15 @@ Aufgeschlagene Zeitung mit Schlagzeile (mit beiden Händen halten). · Größe �
 |---|---|---|---|
 | `titel` | Text (≤ 18 Zeichen) | `TAGESBLATT` | Schlagzeile/Zeitungsname |
 
+### `zug`
+
+Rot-weißer Regionalzug-Wagen (≈ 14 m) mit Zielanzeige – am Bahnsteig auf den Spot „gleis“ stellen und mit „bewegen“ einfahren lassen. · Größe ≈ 14 m · Halten: mit beiden Händen · Aliase: `bahn`, `regionalzug`, `train`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d23b30` | Streifen |
+| `ziel` | Text (≤ 24 Zeichen) | `RE 7  Klötzchenstadt` | Zielanzeige vorn |
+
 ## Effekte
 
 Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`. Allgemeine Felder: `typ`, `von`, `bis` **oder** `dauer`, `an` (Figur, Figur.teil, Requisit, Spot) **oder** `pos` [x, y, z], `id`, `notiz`.
@@ -1248,6 +1724,7 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `herzen` | Herzchen steigen auf (verliebt, Freude, Danke). | 2 s | ja (`an`/`pos`) | `hearts` |
 | `kaelte` | Eisiger Kältenebel quillt heraus, dazu Glitzer-Flocken (offener Kühlschrank, Tiefkühltruhe, eiskalte Figur). | 2 s | ja (`an`/`pos`) | `kaeltenebel`, `frostnebel`, `eisnebel`, `cold` |
 | `konfetti` | Bunter Konfetti-Regen (Party, Gewinn, Geburtstag). | 3 s | ja (`an`/`pos`) | `confetti` |
+| `leine` | Leine von einer Hand („an“, z. B. "oma.hand_rechts") zu einem Tier oder Möbel-Haustier („zu“) – hängt locker durch und folgt beiden. | 4 s | ja (`an`/`pos`) | `hundeleine`, `leash` |
 | `leuchten` | Ziel strahlt in einer Farbe (pulsierendes Licht + Lichthof) – Magie, Erkenntnis, „rot leuchten“. | 2 s | ja (`an`/`pos`) | `glow`, `gluehen` |
 | `lichtblitz` | Greller Lichtblitz am Ziel mit Strahlen (Erleuchtung, Explosion, Foto, Wunder) – klingt schnell ab. | 0.6 s | ja (`an`/`pos`) | `blitzlicht`, `flash`, `aufblitzen` |
 | `magie` | Glitzernder Zauberwirbel, der sich spiralförmig um das Ziel nach oben dreht (Verwandlung, Zauberspruch). | 2 s | ja (`an`/`pos`) | `zauber`, `magic`, `magie_wirbel` |
@@ -1338,6 +1815,15 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `farben` | Liste von Farben | `["#ff4d6d","#ffd23f","#3ec1d3","#7ad151","#9b5de5","#ff8a1f"]` |  |
 | `anzahl` | ganze Zahl (≥ 1, ≤ 400) | `110` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`leine`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zu` **(Pflicht)** | Ziel |  | Figur (Halsband) oder Requisit am anderen Ende |
+| `farbe` | Farbe | `#e0403a` |  |
+| `durchhang` | Zahl (≥ 0, ≤ 3) | `0.3` | wie tief die Leine durchhängt (m) |
+| `dicke` | Zahl (≥ 0.005, ≤ 0.1) | `0.025` |  |
 
 **`leuchten`** – Parameter
 
@@ -1499,7 +1985,7 @@ Springt vor Schreck hoch in die Luft, strampelt dort wie im Comic und landet wie
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
-| `hoehe` | Zahl (≥ 0.2, ≤ 4) | `0.9` | Sprunghöhe in Metern |
+| `hoehe` | Zahl (≥ 0.1, ≤ 4) | `0.55` | Sprunghöhe in Metern (bei einem Erwachsenen; Kinder springen anteilig niedriger) |
 
 #### `anschauen`
 
@@ -1762,7 +2248,7 @@ Schlägt einen Salto (vorwärts oder rückwärts) – mit Sprung, oder in der Sc
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `richtung` | `vorwaerts` \\| `rueckwaerts` | `rueckwaerts` |  |
-| `hoehe` | Zahl (≥ 0, ≤ 4) | `0.8` | Sprunghöhe (0 = schwebend) |
+| `hoehe` | Zahl (≥ 0, ≤ 4) | `0.45` | Sprunghöhe (0 = schwebend, z. B. in der Schwerelosigkeit) |
 
 #### `schieben`
 
@@ -2338,12 +2824,6 @@ Watschelnde Klötzchen-Ente mit breitem Schnabel und Schwimmfüßen (läuft auch
 | `schnabel` | Farbe | `#ff9a1f` | Schnabel und Füße |
 | `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
 
-| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
-|---|---|---|---|---|
-| `erwachsen` | 0.622 | 0.527 | 0.12 | 0.481 |
-| `teen` | 0.622 | 0.527 | 0.12 | 0.481 |
-| `kind` | 0.622 | 0.527 | 0.12 | 0.481 |
-
 ### Körper `hamster`
 
 Pummeliger Klötzchen-Hamster, steht aufrecht (Pfötchen wie Arme), mit dicken Backen und runden Ohren. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -2354,12 +2834,6 @@ Pummeliger Klötzchen-Hamster, steht aufrecht (Pfötchen wie Arme), mit dicken B
 | `fell` | Farbe | `#e7b26a` | Fellfarbe |
 | `fell2` | Farbe | `#fff3df` | Bauch und Backen |
 | `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
-
-| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
-|---|---|---|---|---|
-| `erwachsen` | 0.596 | 0.486 | 0.07 | 0.538 |
-| `teen` | 0.596 | 0.486 | 0.07 | 0.538 |
-| `kind` | 0.596 | 0.486 | 0.07 | 0.538 |
 
 ### Körper `hund`
 
@@ -2375,12 +2849,6 @@ Klötzchen-Hund mit Schlappohren, Schnauze, Halsband und Wedelschwanz (wedelt me
 | `halsbandfarbe` | Farbe | `rot` | Halsband |
 | `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
 
-| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
-|---|---|---|---|---|
-| `erwachsen` | 0.897 | 0.737 | 0.617 | 0.692 |
-| `teen` | 0.897 | 0.737 | 0.617 | 0.692 |
-| `kind` | 0.897 | 0.737 | 0.617 | 0.692 |
-
 ### Körper `katze`
 
 Klötzchen-Katze mit Spitzohren, Schnurrhaaren und langem Schwanz. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -2395,12 +2863,6 @@ Klötzchen-Katze mit Spitzohren, Schnurrhaaren und langem Schwanz. Zusätzlich i
 | `halsbandfarbe` | Farbe | `blau` | Halsband |
 | `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
 
-| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
-|---|---|---|---|---|
-| `erwachsen` | 0.81 | 0.59 | 0.47 | 0.615 |
-| `teen` | 0.81 | 0.59 | 0.47 | 0.615 |
-| `kind` | 0.81 | 0.59 | 0.47 | 0.615 |
-
 ### Körper `kuehlschrank`
 
 Kühlschrank als Haustier: Gesicht auf der Gefrierfachtür, hüpft beim Gehen, wedelt mit der großen Tür (innen beleuchtet, voll Eis oder Essen). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -2414,12 +2876,6 @@ Kühlschrank als Haustier: Gesicht auf der Gefrierfachtür, hüpft beim Gehen, w
 | `tuer` | Zahl (≥ 0, ≤ 120) | `0` | Tür dauerhaft so weit offen (Grad); wedeln/winken öffnen sie zusätzlich |
 | `magnete` | true/false | `true` | bunte Magnete an der Tür |
 | `augenfarbe` | Farbe | `#2b1d14` | Augen- und Mundfarbe |
-
-| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
-|---|---|---|---|---|
-| `erwachsen` | 1.49 | 1.274 | 0.05 | 0.883 |
-| `teen` | 1.49 | 1.274 | 0.05 | 0.883 |
-| `kind` | 1.49 | 1.274 | 0.05 | 0.883 |
 
 ### Körper `mensch`
 
@@ -2450,6 +2906,8 @@ Klötzchen-Mensch mit Kopf, Oberkörper, Armen und Beinen (ohne Knie/Ellbogen). 
 | `erwachsen` | 1.935 | 1.695 | 0.74 | 1 |
 | `teen` | 1.726 | 1.498 | 0.644 | 0.95 |
 | `kind` | 1.383 | 1.177 | 0.488 | 0.86 |
+| `senior` | 1.851 | 1.611 | 0.696 | 1 |
+| `kleinkind` | 1.116 | 0.929 | 0.37 | 0.78 |
 
 ### Körper `sofa`
 
@@ -2462,12 +2920,6 @@ Sofa als Haustier: Gesicht auf der Rückenlehne, hüpft auf kurzen Beinen, schnu
 | `kissen` | Farbe | `#f2c14e` | Kissen und Quaste |
 | `augenfarbe` | Farbe | `#2b1d14` | Augen- und Mundfarbe |
 
-| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
-|---|---|---|---|---|
-| `erwachsen` | 0.9 | 0.686 | 0.05 | 0.638 |
-| `teen` | 0.9 | 0.686 | 0.05 | 0.638 |
-| `kind` | 0.9 | 0.686 | 0.05 | 0.638 |
-
 ### Körper `stehlampe`
 
 Stehlampe als Haustier: Gesicht auf dem leuchtenden Schirm (der Schirm schaut sich um), hüpft auf dem Standfuß, wedelt mit dem Kabel – Gassi gehen mit der Leine (Effekt „leine“). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -2479,12 +2931,6 @@ Stehlampe als Haustier: Gesicht auf dem leuchtenden Schirm (der Schirm schaut si
 | `mast` | Farbe | `#c9a45c` | Stange |
 | `augenfarbe` | Farbe | `#2b1d14` | Augen- und Mundfarbe |
 
-| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
-|---|---|---|---|---|
-| `erwachsen` | 1.509 | 1.394 | 0.05 | 0.532 |
-| `teen` | 1.509 | 1.394 | 0.05 | 0.532 |
-| `kind` | 1.509 | 1.394 | 0.05 | 0.532 |
-
 ### Körper `toaster`
 
 Toaster als Haustier: Gesicht vorne, hüpft und rennt, bei Freude (Arme hoch, Sprünge) springt der Toast heraus, wedelt mit dem Kabel. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -2494,12 +2940,6 @@ Toaster als Haustier: Gesicht vorne, hüpft und rennt, bei Freude (Arme hoch, Sp
 | `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = normal) |
 | `farbe` | Farbe | `#d9534f` | Gehäuse |
 | `augenfarbe` | Farbe | `#2b1d14` | Augen- und Mundfarbe |
-
-| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
-|---|---|---|---|---|
-| `erwachsen` | 0.36 | 0.206 | 0.05 | 0.468 |
-| `teen` | 0.36 | 0.206 | 0.05 | 0.468 |
-| `kind` | 0.36 | 0.206 | 0.05 | 0.468 |
 
 ### Körper `vogel`
 
@@ -2512,12 +2952,6 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `bauch` | Farbe | `#ffe3b3` | Bauch |
 | `schnabel` | Farbe | `#ffa62b` | Schnabel und Beine |
 | `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
-
-| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
-|---|---|---|---|---|
-| `erwachsen` | 0.522 | 0.432 | 0.09 | 0.462 |
-| `teen` | 0.522 | 0.432 | 0.09 | 0.462 |
-| `kind` | 0.522 | 0.432 | 0.09 | 0.462 |
 
 ### Frisuren (`haare`)
 

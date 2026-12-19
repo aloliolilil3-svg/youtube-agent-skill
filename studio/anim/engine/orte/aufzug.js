@@ -3,14 +3,14 @@
 // Stockwerkknöpfen und rotem Notrufknopf, dahinter ein Hausflur (sichtbar bei offenen Türen).
 // Animierte Türen: "tueren": "keine" + Requisit „aufzugtuer“ auf Spot „tueren“ + Effekt „oeffnen“.
 //
-// Kabine: x = −1.1…1.1, z = −1.0…1.0, Höhe 2.5 m; Türöffnung in der Rückwand (x −0.55…0.55).
-// Die Kamera darf vorn durch die (unsichtbare) Vorderwand hineinschauen (Puppenhaus).
+// Kabine: x = −1.3…1.3, z = −1.2…1.2, Höhe 2.5 m; Türöffnung in der Rückwand (x −0.55…0.55).
+// Die Kamera bleibt in der Kabine (enge Räume: Weitwinkel).
 
 import { registriereOrt } from '../registry.js';
 import { raum, punktlicht, leuchtMaterial, TX, setze, spot, keineVerdeckung, gruppe } from '../bibliothek/teile.js';
 import * as D from '../bibliothek/dinge.js';
 
-const B = 2.2, T = 2.0, H = 2.5;
+const B = 2.6, T = 2.4, H = 2.5;
 
 registriereOrt({
   name: 'aufzug',
@@ -19,7 +19,7 @@ registriereOrt({
   art: 'innen',
   standard_licht: 'innen_gemuetlich',
   schatten_radius: 4,
-  kamera_grenzen: { min: [-1.0, 0.3, -0.9], max: [1.0, 2.35, 3.6] },
+  kamera_grenzen: { min: [-1.18, 0.3, -1.05], max: [1.18, 2.35, 1.1] },
   vorschau: { ansicht: 'totale', spots: ['links', 'rechts'] },
   parameter: {
     tueren: { typ: 'wahl', werte: ['zu', 'offen', 'keine'], standard: 'zu', beschreibung: 'Türen zu, offen oder keine (für das Requisit „aufzugtuer“ mit Effekt „oeffnen“)' },
@@ -27,22 +27,22 @@ registriereOrt({
     wandfarbe: { typ: 'farbe', standard: '#c9d0d6', beschreibung: 'Stahlton der Wände' },
   },
   spots: {
-    links: spot([-0.55, 0, 0.15], 10, 'stehen', 'links in der Kabine, Blick zur Kamera'),
-    rechts: spot([0.5, 0, 0.15], -10, 'stehen', 'rechts in der Kabine, Blick zur Kamera'),
-    mitte: spot([0, 0, 0.3], 0, 'stehen', 'mitten in der Kabine'),
-    hinten_links: spot([-0.7, 0, -0.55], 0, 'stehen', 'hinten links an der Tür'),
-    knoepfe: spot([0.55, 0, -0.35], 90, 'stehen', 'am Tastenfeld, drückt Knöpfe'),
+    links: spot([-0.6, 0, 0.0], 10, 'stehen', 'links in der Kabine, Blick zur Kamera'),
+    rechts: spot([0.55, 0, 0.0], -10, 'stehen', 'rechts in der Kabine, Blick zur Kamera'),
+    mitte: spot([0, 0, 0.2], 0, 'stehen', 'mitten in der Kabine'),
+    hinten_links: spot([-0.75, 0, -0.75], 0, 'stehen', 'hinten links an der Tür'),
+    knoepfe: spot([0.75, 0, -0.35], 90, 'stehen', 'am Tastenfeld, drückt Knöpfe'),
     tueren: spot([0, 0, -T / 2], 0, 'ablage', 'Türöffnung (für das Requisit „aufzugtuer“)'),
     flur: spot([0, 0, -2.2], 0, 'stehen', 'draußen im Hausflur vor der Tür (Blick in die Kabine)'),
-    boden: spot([-0.4, 0, 0.3], 30, 'sitzen', 'auf dem Kabinenboden sitzen (stecken geblieben …)', 0),
-    notruf: spot([0.9, 1.15, -0.35], -90, 'ablage', 'der rote Notrufknopf (Ziel für zeigen/anschauen)'),
+    boden: spot([-0.5, 0, 0.3], 30, 'sitzen', 'auf dem Kabinenboden sitzen (stecken geblieben …)', 0),
+    notruf: spot([1.25, 0.87, -0.35], -90, 'ablage', 'der rote Notrufknopf (Ziel für zeigen/anschauen)'),
   },
   ansichten: {
-    totale: { pos: [0.25, 1.55, 3.4], blick: [0, 1.15, -1.0], fov: 46, beschreibung: 'von vorn in die offene Kabine (Puppenhaus-Blick)' },
-    tuer: { pos: [0, 1.5, 0.9], blick: [0, 1.3, -1.0], fov: 62, beschreibung: 'in der Kabine auf die Türen und die Anzeige' },
-    knoepfe: { pos: [-0.3, 1.35, 0.3], blick: [0.95, 1.15, -0.35], fov: 38, beschreibung: 'nah aufs Tastenfeld mit Notrufknopf' },
-    anzeige: { pos: [0, 1.6, 0.6], blick: [0, 2.32, -1.0], fov: 40, beschreibung: 'hinauf zur Stockwerksanzeige' },
-    von_oben: { pos: [0.6, 2.3, 0.8], blick: [-0.2, 0, -0.2], fov: 72, beschreibung: 'von der Decke (eingesperrt!)' },
+    totale: { pos: [-1.1, 2.15, 1.05], blick: [0.3, 0.95, -1.2], fov: 80, beschreibung: 'aus der vorderen linken Ecke über die ganze Kabine zu den Türen' },
+    tuer: { pos: [0, 1.5, 1.05], blick: [0, 1.3, -1.2], fov: 66, beschreibung: 'in der Kabine auf die Türen und die Anzeige' },
+    knoepfe: { pos: [-0.3, 1.35, 0.3], blick: [1.27, 1.0, -0.35], fov: 38, beschreibung: 'nah aufs Tastenfeld mit Notrufknopf' },
+    anzeige: { pos: [0, 1.6, 0.8], blick: [0, 2.32, -1.2], fov: 40, beschreibung: 'hinauf zur Stockwerksanzeige' },
+    von_oben: { pos: [0.8, 2.3, 1.0], blick: [-0.2, 0, -0.3], fov: 76, beschreibung: 'von der Decke (eingesperrt!)' },
   },
   textflaechen: {
     anzeige: { beschreibung: 'leuchtende Stockwerksanzeige über der Tür (0.4 × 0.18 m), z. B. „3“ oder „!!!“' },

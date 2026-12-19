@@ -3,7 +3,7 @@
 // Fenster an der linken Stirnwand, Leuchtpaneele.
 //
 // Raum: x = −8…8, z = −2…2, Decke 3.0 m. Spinde x −7…−2.2, Tür 1 bei x = −0.9, Pinnwand
-// x 0.6…2.6, Tür 2 bei x = 4.2, Vitrine x 6.2. Vorderseite +Z (Puppenhaus-Blick in den Flur).
+// x 0.6…2.6, Tür 2 bei x = 4.2, Vitrine x 6.2. Vorderseite +Z; die Kamera bleibt im Flur.
 
 import { registriereOrt } from '../registry.js';
 import { raum, fenster, punktlicht, leuchtpaneel, wiederhole, TX, instanzen, boxGeo, setze, spot, keineVerdeckung, parkbank, leuchtMaterial } from '../bibliothek/teile.js';
@@ -19,7 +19,7 @@ registriereOrt({
   standard_licht: 'innen_gemuetlich',
   schatten_radius: 9,
   sonne_drehung: -60,
-  kamera_grenzen: { min: [-7.85, 0.25, -1.85], max: [7.85, 2.85, 4.5] },
+  kamera_grenzen: { min: [-7.85, 0.25, -1.85], max: [7.85, 2.85, 1.85] },
   vorschau: { ansicht: 'totale', spots: ['spind', 'flur_mitte'] },
   parameter: {
     spindfarben: { typ: 'farben', standard: ['#e0403a', '#2f6fdb', '#f7cf2d', '#46a83a'], beschreibung: 'Farben der Spindtüren (wiederholt)' },
@@ -39,9 +39,9 @@ registriereOrt({
     trinkbrunnen: spot([-1.9, 0, 1.2], 90, 'stehen', 'am Trinkbrunnen'),
   },
   ansichten: {
-    totale: { pos: [6.5, 2.2, 4.2], blick: [-2.0, 1.1, -1.2], fov: 58, beschreibung: 'schräg den Flur entlang mit Spinden und Türen' },
+    totale: { pos: [7.4, 2.25, 1.7], blick: [-1.5, 1.0, -1.4], fov: 64, beschreibung: 'vom rechten Flurende schräg den Flur entlang mit Spinden und Türen' },
     lang: { pos: [7.6, 1.6, 0.2], blick: [-8, 1.3, 0], fov: 50, beschreibung: 'den ganzen Flur entlang' },
-    spinde: { pos: [-4.0, 1.5, 2.4], blick: [-4.4, 1.2, -2.0], fov: 52, beschreibung: 'frontal auf die Spinde' },
+    spinde: { pos: [-4.0, 1.5, 1.8], blick: [-4.4, 1.2, -2.0], fov: 60, beschreibung: 'frontal auf die Spinde' },
     pinnwand: { pos: [1.6, 1.6, 1.4], blick: [1.6, 1.6, -2.0], fov: 45, beschreibung: 'auf die Pinnwand' },
     vitrine: { pos: [5.0, 1.5, 1.5], blick: [6.2, 1.3, -2.0], fov: 45, beschreibung: 'auf die Pokalvitrine' },
   },

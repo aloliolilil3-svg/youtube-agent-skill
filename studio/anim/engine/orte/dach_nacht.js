@@ -103,8 +103,10 @@ registriereOrt({
     for (const [x, z] of [[-5.3, -0.4], [5.3, 3.6]]) { add(bau.klotz(0.7, 0.5, 0.7, '#8a5a33', [x, 0, z], { rau: 0.9 })); add(bau.kugel(0.45, '#3f8f33', { detail: 1, pos: [x, 0.8, z] })); }
     add(bau.ebene(1.0, 2.0, '#ffffff', { map: X.streifen('#e0403a', '#f7cf2d', 6, false), rau: 1, rot: [-Math.PI / 2, 0, Math.PI / 2], pos: [0.6, 0.012, -1.6] })).receiveShadow = true;
     // Stadt ringsum: Häuserblöcke mit leuchtenden Fenstern (Instanzen)
-    const fensterTex = ctx.bau.canvasTextur('dach|fenster', 128, 256, (x, b, h, rr) => { x.fillStyle = '#ffffff'; x.fillRect(0, 0, b, h); for (let i = 0; i < 4; i++) for (let j = 0; j < 8; j++) { x.fillStyle = rr() < 0.55 ? '#ffd27a' : '#2a2f45'; x.fillRect(10 + i * 30, 10 + j * 30, 18, 20); } });
-    const tex = fensterTex.clone(); tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(2, 3); tex.needsUpdate = true;
+    // zwei Texturen mit gleichem Fenstermuster: Farbe (helle Wand, dunkle Fenster) und Leuchten (nur Fenster)
+    const muster = (licht) => ctx.bau.canvasTextur(`dach|fenster|${licht}`, 128, 256, (x, b, h, rr) => { x.fillStyle = licht ? '#000000' : '#ffffff'; x.fillRect(0, 0, b, h); for (let i = 0; i < 4; i++) for (let j = 0; j < 8; j++) { const an = rr() < 0.55; x.fillStyle = licht ? (an ? '#ffd27a' : '#000000') : (an ? '#ffe7b0' : '#2a2f45'); x.fillRect(10 + i * 30, 10 + j * 30, 18, 20); } });
+    const wieder = (t) => { const c = t.clone(); c.wrapS = c.wrapT = THREE.RepeatWrapping; c.repeat.set(2, 3); c.needsUpdate = true; return c; };
+    const tex = wieder(muster(false)), leuchtTex = wieder(muster(true));
     const bloecke = [];
     for (let i = 0; i < 70; i++) {
       const a = r() * Math.PI * 2, d = 16 + r() * 60;
@@ -113,8 +115,8 @@ registriereOrt({
       const h = 8 + r() * 28, b = 6 + r() * 8;
       bloecke.push({ pos: [x, -TIEFE + h / 2, z], s: [b, h, 6 + r() * 6], rot: r() * 30, farbe: ['#2f3a5a', '#3a3550', '#2a3a4a', '#45405a'][i % 4] });
     }
-    const bm = new THREE.MeshStandardMaterial({ color: 0xffffff, map: tex, emissive: new THREE.Color('#ffffff'), emissiveMap: tex, emissiveIntensity: 0.55, roughness: 0.9 });
-    ctx.leuchtend(bm, { tag: 0.05, nacht: 0.75 });
+    const bm = new THREE.MeshStandardMaterial({ color: 0xffffff, map: tex, emissive: new THREE.Color('#ffffff'), emissiveMap: leuchtTex, emissiveIntensity: 1.2, roughness: 0.9 });
+    ctx.leuchtend(bm, { tag: 0.1, nacht: 1.3 });
     const stadt = instanzen(ctx, boxGeo(ctx, 1, 1, 1), bm, bloecke, { schatten: false, farben: true });
     stadt.userData.keine_verdeckung = true; add(stadt);
     const strasse = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), bau.material('#1d1f28', { rau: 1 })); strasse.rotation.x = -Math.PI / 2; strasse.position.y = -TIEFE; add(strasse);

@@ -171,6 +171,133 @@ class QueueTest(unittest.TestCase):
         self.assertEqual((s["naechste"], s["naechste_freie_nummer"], s["neue_geschichten_noetig"]), (None, "001", 3))
         self.assertIn("Noch kein Upload.", self.run_queue().stdout)
 
+    # ------------------------------------------------------------ Wunsch-Reihenfolge, alt, Drehbücher
+    def alt_queue(self):
+        old = dict(story("Eins"), alt=True)
+        self.write("studio/stories/001-eins.json", old)
+        self.write("studio/stories/002-zwei.json", dict(story("Zwei", studio=True), alt=True))
+        self.write("studio/stories/003-drei.json", story("Drei"))
+        self.write("studio/stories/004-vier.json", story("Vier"))
+        self.write("studio/stories/005-fuenf.json", dict(story("Fünf"), alt=True))
+        self.write("studio/stories/006-sechs.json", story("Sechs"))
+        self.write("studio/published.json", [
+            {"story": "studio/stories/006-sechs.json", "video_id": "v6", "title": "Sechs", "uploaded_at": iso(30)}])
+
+    def test_order_file_then_new_then_alt(self):
+        self.alt_queue()
+        self.write("studio/reihenfolge.json", ["005-fuenf", "004", "006-sechs"])  # 006: schon veröffentlicht
+        self.write("studio/drehbuecher/004-vier.json", {"titel": "x"})
+        self.write("studio/drehbuecher/003-anders-benannt.json", {"titel": "x"})
+        self.write("studio/drehbuecher/000-demo.json", {"titel": "x"})
+        s = self.state()
+        order = [e["nummer"] for e in s["unveroeffentlicht"]]
+        self.assertEqual(order, ["005", "004", "003", "001", "002"])
+        self.assertEqual([e["rang"] for e in s["unveroeffentlicht"]], [1, 2, 3, 4, 5])
+        byn = {e["nummer"]: e for e in s["unveroeffentlicht"]}
+        self.assertEqual((byn["005"]["wunsch"], byn["004"]["wunsch"], byn["003"]["wunsch"]), (1, 2, None))
+        self.assertEqual([n for n in order if byn[n]["alt"]], ["005", "001", "002"])
+        self.assertEqual(byn["004"]["drehbuch"], "studio/drehbuecher/004-vier.json")
+        self.assertEqual(byn["003"]["drehbuch"], "studio/drehbuecher/003-anders-benannt.json")
+        self.assertIsNone(byn["005"]["drehbuch"])
+        self.assertEqual(s["naechste"]["nummer"], "005")  # Wunsch des Besitzers gilt auch für alte Geschichten
+        self.assertEqual(s["naechste"]["drehbuch"], None)
+        self.assertEqual((s["nutzbar"], s["nutzbar_ohne_alt"]), (4, 2))  # 002 wartet auf seine Aufnahme
+        self.assertEqual(s["neue_geschichten_noetig"], 1)  # nur neue zählen: 3 − 2
+        self.assertEqual(s["wartend"], ["002"])
+        self.assertEqual(s["reihenfolge"], ["005-fuenf", "004", "006-sechs"])
+        self.assertEqual(s["warnungen"], [])
+        text = self.run_queue().stdout
+        self.assertIn("davon nutzbar: 4 (ohne „alt“: 2)", text)
+        self.assertIn("  005  bereit", text)
+        self.assertIn("studio/stories/005-fuenf.json  · Drehbuch: fehlt · Wunsch 1 · alt", text)
+        self.assertIn("studio/stories/004-vier.json  · Drehbuch: ja · Wunsch 2", text)
+        self.assertIn("  002  reserviert – wartet auf Aufnahme", text)
+        self.assertIn("Drehbuch dafür: fehlt – zuerst schreiben", text)
+        self.assertLess(text.index("004-vier"), text.index("003-drei"))
+        self.assertLess(text.index("003-drei"), text.index("001-eins"))
+
+    def test_without_order_file_new_before_alt(self):
+        self.alt_queue()
+        s = self.state()
+        self.assertEqual([e["nummer"] for e in s["unveroeffentlicht"]], ["003", "004", "001", "005", "002"])
+        self.assertEqual(s["naechste"]["nummer"], "003")
+        self.recording("005.mp4")  # Aufnahme: zuerst innerhalb der alten, aber nie vor neuen Geschichten
+        s = self.state()
+        self.assertEqual([e["nummer"] for e in s["unveroeffentlicht"]], ["003", "004", "005", "001", "002"])
+        self.write("studio/stories/003-drei.json", dict(story("Drei"), alt=True))
+        self.write("studio/stories/004-vier.json", dict(story("Vier"), alt=True))
+        s = self.state()
+        self.assertEqual(s["naechste"]["nummer"], "005")
+        self.assertEqual((s["nutzbar_ohne_alt"], s["neue_geschichten_noetig"]), (0, 3))
+
+    def test_wished_story_waiting_for_recording_is_skipped(self):
+        self.alt_queue()
+        self.write("studio/reihenfolge.json", ["002-zwei", "003-drei"])
+        s = self.state()
+        self.assertEqual([e["nummer"] for e in s["unveroeffentlicht"]][:2], ["002", "003"])
+        self.assertEqual(s["naechste"]["nummer"], "003")  # 002 ist reserviert und hat keine Aufnahme
+        self.recording("002.mp4")
+        self.assertEqual(self.state()["naechste"]["nummer"], "002")
+
+    def test_order_file_problems(self):
+        self.alt_queue()
+        for content, wanted in (("[kaputt", "kein gültiges JSON"), ('{"008": 1}', "muss eine Liste"),
+                                ('["999-gibts-nicht", "003-drei.json", "studio/stories/004-vier.json"]',
+                                 "„999-gibts-nicht“")):
+            with self.subTest(content=content):
+                self.write("studio/reihenfolge.json", content)
+                s = self.state()
+                self.assertTrue(any(wanted in w for w in s["warnungen"]), s["warnungen"])
+        self.assertEqual(s["naechste"]["nummer"], "003")  # „…json“ und Pfade werden erkannt
+        self.assertEqual([e["wunsch"] for e in s["unveroeffentlicht"]][:2], [1, 2])
+
+    def test_bad_alt_flag_counts_as_alt(self):
+        self.write("studio/stories/001-eins.json", dict(story("Eins"), alt="ja"))
+        self.write("studio/stories/002-zwei.json", story("Zwei"))
+        s = self.state()
+        self.assertEqual(s["naechste"]["nummer"], "002")
+        self.assertTrue(any("\"alt\" muss true oder false sein" in w for w in s["warnungen"]))
+
+    def test_handed_over_story_counts_as_published(self):
+        self.alt_queue()
+        self.write("studio/published.json", [
+            {"story": "studio/stories/006-sechs.json", "video_id": "v6", "title": "Sechs", "uploaded_at": iso(30)},
+            {"story": "studio/stories/003-drei.json", "title": "Drei", "uploaded_at": iso(2), "video_id": None,
+             "uebergeben": True}])
+        s = self.state()
+        self.assertNotIn("003", [e["nummer"] for e in s["unveroeffentlicht"]])
+        self.assertEqual(s["letzter_upload"]["titel"], "Drei")
+        self.assertTrue(s["letzter_upload"]["uebergeben"])
+        self.assertIsNone(s["letzter_upload"]["video_id"])
+        self.assertAlmostEqual(s["letzter_upload"]["vor_stunden"], 2.0, delta=0.15)
+        self.assertEqual(s["uebergeben_ohne_video_id"], ["studio/stories/003-drei.json"])
+        self.assertEqual(s["naechste"]["nummer"], "004")
+        self.assertIn("Drei (dem Besitzer übergeben, noch ohne Video-ID)", self.run_queue().stdout)
+
+    def test_animation_mode_wording(self):
+        self.write("studio/config.json", {"queue_min": 3, "modus": "animation"})
+        self.write("studio/stories/001-eins.json", story("Eins"))
+        self.write("studio/drehbuecher/001-eins.json", {})
+        text = self.run_queue().stdout
+        self.assertIn("Aufnahme dafür: keine (Video als Animation)", text)
+        self.assertIn("Drehbuch dafür: studio/drehbuecher/001-eins.json", text)
+
+    def test_real_repository_flags(self):
+        stories = {p.name[:3]: json.loads(p.read_text(encoding="utf-8")) for p in (STUDIO / "stories").glob("*.json")}
+        for number in ("001", "002", "003", "004", "005", "006", "007"):
+            if number in stories:
+                with self.subTest(story=number):
+                    self.assertIs(stories[number].get("alt"), True)
+        for number in ("001", "006"):  # die Studio-Markierung bleibt, wie sie war
+            if number in stories:
+                self.assertIs(stories[number].get("studio"), True)
+        for number in ("008", "009"):
+            if number in stories:
+                self.assertNotIn("alt", stories[number])
+        order = json.loads((STUDIO / "reihenfolge.json").read_text(encoding="utf-8"))
+        self.assertIsInstance(order, list)
+        self.assertEqual(order[:2], ["008-moebel-haustier", "009-schwerkraft-dienstag"])
+
     # ------------------------------------------------------------ Aufnahmen
     def test_recording_names(self):
         for name in ("006.mp4", "006 Aufnahme.MOV", "006-final.webm", "007_take2.mkv", "0061.mp4", "06.mp4",

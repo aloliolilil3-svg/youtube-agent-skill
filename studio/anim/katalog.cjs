@@ -175,10 +175,10 @@ async function erzeuge() {
     z(`${md(k.beschreibung)} Zusätzlich immer erlaubt: ${code('name')} (Anzeigename), ${code('koerper')}, ${code('notiz')}.`);
     z();
     paramTabelle(k.parameter);
-    if (typeof k.masse === 'function') {
+    if (typeof k.masse === 'function' && k.parameter && k.parameter.alter && Array.isArray(k.parameter.alter.werte)) {
       z('| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |');
       z('|---|---|---|---|---|');
-      for (const alter of ['erwachsen', 'teen', 'kind']) { const m = k.masse({ alter }); z(`| ${code(alter)} | ${zahl(m.hoehe)} | ${zahl(m.augen)} | ${zahl(m.huefte)} | ${zahl(m.kopfSkala)} |`); }
+      for (const alter of k.parameter.alter.werte) { const m = k.masse({ alter }); z(`| ${code(alter)} | ${zahl(m.hoehe)} | ${zahl(m.augen)} | ${zahl(m.huefte)} | ${zahl(m.kopfSkala)} |`); }
       z();
     }
   }

@@ -565,7 +565,7 @@ export function aufzugtuer(ctx, o = {}) {
   const tueren = [];
   for (const s of [-1, 1]) {
     const t = bau.klotz(b / 2, h - 0.01, 0.04, '#b9c0c8', [0, 0, 0], { material: stahl });
-    t.position.set(s * b / 4, 0, 0.03); g.add(t); tueren.push([t, s]);
+    t.position.set(s * b / 4, (h - 0.01) / 2, 0.03); g.add(t); tueren.push([t, s]);
   }
   g.userData.oeffnen = (k) => { for (const [t, s] of tueren) t.position.x = s * (b / 4 + k * (b / 2 - 0.04)); };
   g.userData.oeffnen(o.offen ?? 0);
