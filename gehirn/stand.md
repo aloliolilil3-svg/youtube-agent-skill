@@ -32,7 +32,7 @@
 ## Als Nächstes
 0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):
    - Filme 008 und 009 (laufen).
-   - Trend-Recherche → `gehirn/trends.md` (läuft), daraus 1–2 neue eigene Eckhausen-Videos rendern.
+   - Trend-Recherche fertig → `gehirn/trends.md`; daraus Videos: Trend-Idee 1 (Atemwolken) + Idee 01 (Geschenk, bis 23.12.).
    - Ein Anime-Kampf als **Klötzchen-Prototyp** mit eigenen Kämpfern (`studio/anime/kaempfer.md`, läuft),
      mit Erzählstimme; die gezeichnete Anime-Version später mit Higgsfield (`gehirn/higgsfield.md`).
    - Nichts von anderen kopieren – nur Trend-Formate in eigenen Videos.

@@ -5,2374 +5,365 @@
   "zufall": 9009,
   "notizen": "Ich-Erzählerin = ich (orange Dutts, gelbes Raketen-Shirt, blaue Latzhose). Lehrerin = Frau Kreide. Jeder Satz wird wörtlich gezeigt; Schnitte auf Satzanfänge oder Schlüsselwörter (Wort-Anker wie die Ein-Wort-Untertitel). Schwerelos: schweben/schweben_zu/paddeln_zu, Requisiten mit den Effekten schweben/bewegen. Weißblitze: S05 (Stifte), S14 (Weißblende über der Stadt), S16 (Uhr 11:00). Freie Kameras dort, wo Presets mit schwebenden Figuren oder Tieren schlecht rahmen.",
   "figuren": {
-    "ich": {
-      "name": "Ich-Erzählerin",
-      "alter": "kind",
-      "haut": "hell",
-      "haare": "zwei_dutts",
-      "haarfarbe": "orange",
-      "oberteil": "gelb",
-      "motiv": "rakete",
-      "motivfarbe": "rot",
-      "unterteil": "latzhose",
-      "hose": "blau",
-      "schuhe": "rot"
-    },
-    "ich_bade": {
-      "name": "Ich-Erzählerin, nächster Dienstag",
-      "alter": "kind",
-      "haut": "hell",
-      "haare": "zwei_dutts",
-      "haarfarbe": "orange",
-      "oberteil": "gelb",
-      "motiv": "rakete",
-      "motivfarbe": "rot",
-      "unterteil": "latzhose",
-      "hose": "blau",
-      "schuhe": "rot",
-      "extras": [
-        "schwimmbrille",
-        "schwimmring",
-        "schwimmfluegel"
-      ],
-      "extra_farbe": "pink"
-    },
-    "freund": {
-      "name": "mein Freund",
-      "alter": "kind",
-      "haut": "dunkel",
-      "haare": "afro",
-      "haarfarbe": "schwarz",
-      "oberteil": "rot",
-      "motiv": "zahl",
-      "motiv_text": "10",
-      "motivfarbe": "weiss",
-      "unterteil": "shorts",
-      "hose": "dunkelblau",
-      "schuhe": "weiss"
-    },
-    "lina": {
-      "name": "Mitschülerin",
-      "alter": "kind",
-      "haut": "mittel",
-      "haare": "zoepfe",
-      "haarfarbe": "dunkelbraun",
-      "oberteil": "pink",
-      "motiv": "herz",
-      "motivfarbe": "weiss",
-      "unterteil": "rock",
-      "hose": "lila",
-      "schuhe": "weiss"
-    },
-    "tim": {
-      "name": "Mitschüler",
-      "alter": "kind",
-      "haut": "gebraeunt",
-      "haare": "topfschnitt",
-      "haarfarbe": "hellbraun",
-      "oberteil": "gruen",
-      "motiv": "dino",
-      "motivfarbe": "hellgruen",
-      "hose": "blau",
-      "extras": [
-        "brille"
-      ]
-    },
-    "ole": {
-      "name": "Mitschüler",
-      "alter": "kind",
-      "haut": "hell",
-      "haare": "stachel",
-      "haarfarbe": "#e8c14a",
-      "oberteil": "tuerkis",
-      "motiv": "blitz",
-      "motivfarbe": "gelb",
-      "hose": "dunkelblau"
-    },
-    "lehrerin": {
-      "name": "Frau Kreide",
-      "alter": "erwachsen",
-      "haut": "mittel",
-      "haare": "dutt",
-      "haarfarbe": "dunkelbraun",
-      "oberteil": "flieder",
-      "aermel": "lang",
-      "unterteil": "kleid",
-      "schuhe": "dunkelbraun",
-      "extras": [
-        "brille",
-        "schal"
-      ],
-      "extra_farbe": "tuerkis"
-    },
-    "schulhund": {
-      "name": "Schulhund",
-      "koerper": "hund",
-      "fell": "hellbraun",
-      "muster": "flecken",
-      "halsbandfarbe": "blau"
-    },
-    "opa": {
-      "name": "Opa im Liegestuhl",
-      "alter": "senior",
-      "haare": "haarkranz",
-      "oberteil": "#5b8c5a",
-      "aermel": "lang",
-      "hose": "braun",
-      "extras": [
-        "brille",
-        "bart",
-        "sonnenhut"
-      ],
-      "extra_farbe": "rot"
-    },
-    "oma": {
-      "name": "Oma mit Schirm",
-      "alter": "senior",
-      "haare": "dauerwelle",
-      "oberteil": "#e07a5f",
-      "aermel": "lang",
-      "unterteil": "rock",
-      "hose": "#6d4c8a",
-      "extras": [
-        "brille",
-        "schal"
-      ],
-      "extra_farbe": "gelb"
-    },
-    "baeckerin": {
-      "name": "Bäckerin",
-      "alter": "erwachsen",
-      "haut": "gebraeunt",
-      "haare": "bob",
-      "haarfarbe": "schwarz",
-      "oberteil": "weiss",
-      "hose": "braun",
-      "extras": [
-        "schuerze",
-        "kochmuetze"
-      ],
-      "extra_farbe": "weiss"
-    },
-    "herr": {
-      "name": "Herr mit Krawatte",
-      "alter": "erwachsen",
-      "haut": "dunkel",
-      "haare": "kurz",
-      "haarfarbe": "schwarz",
-      "oberteil": "blau",
-      "aermel": "lang",
-      "hose": "dunkelgrau",
-      "extras": [
-        "krawatte"
-      ],
-      "extra_farbe": "rot"
-    },
-    "kleine": {
-      "name": "kleines Mädchen mit Eis",
-      "alter": "kleinkind",
-      "haut": "mittel",
-      "haare": "zopf",
-      "haarfarbe": "dunkelbraun",
-      "oberteil": "hellblau",
-      "motiv": "sonne",
-      "motivfarbe": "gelb",
-      "unterteil": "kleid"
-    },
-    "katze": {
-      "name": "Katze",
-      "koerper": "katze",
-      "fell": "orange"
-    }
+    "ich": {"name": "Ich-Erzählerin", "alter": "kind", "haut": "hell", "haare": "zwei_dutts", "haarfarbe": "orange", "oberteil": "gelb", "motiv": "rakete", "motivfarbe": "rot", "unterteil": "latzhose", "hose": "blau", "schuhe": "rot"},
+    "ich_bade": {"name": "Ich-Erzählerin, nächster Dienstag", "alter": "kind", "haut": "hell", "haare": "zwei_dutts", "haarfarbe": "orange", "oberteil": "gelb", "motiv": "rakete", "motivfarbe": "rot", "unterteil": "latzhose", "hose": "blau", "schuhe": "rot", "extras": ["schwimmbrille", "schwimmring", "schwimmfluegel"], "extra_farbe": "pink"},
+    "freund": {"name": "mein Freund", "alter": "kind", "haut": "dunkel", "haare": "afro", "haarfarbe": "schwarz", "oberteil": "rot", "motiv": "zahl", "motiv_text": "10", "motivfarbe": "weiss", "unterteil": "shorts", "hose": "dunkelblau", "schuhe": "weiss"},
+    "lina": {"name": "Mitschülerin", "alter": "kind", "haut": "mittel", "haare": "zoepfe", "haarfarbe": "dunkelbraun", "oberteil": "pink", "motiv": "herz", "motivfarbe": "weiss", "unterteil": "rock", "hose": "lila", "schuhe": "weiss"},
+    "tim": {"name": "Mitschüler", "alter": "kind", "haut": "gebraeunt", "haare": "topfschnitt", "haarfarbe": "hellbraun", "oberteil": "gruen", "motiv": "dino", "motivfarbe": "hellgruen", "hose": "blau", "extras": ["brille"]},
+    "ole": {"name": "Mitschüler", "alter": "kind", "haut": "hell", "haare": "stachel", "haarfarbe": "#e8c14a", "oberteil": "tuerkis", "motiv": "blitz", "motivfarbe": "gelb", "hose": "dunkelblau"},
+    "lehrerin": {"name": "Frau Kreide", "alter": "erwachsen", "haut": "mittel", "haare": "dutt", "haarfarbe": "dunkelbraun", "oberteil": "flieder", "aermel": "lang", "unterteil": "kleid", "schuhe": "dunkelbraun", "extras": ["brille", "schal"], "extra_farbe": "tuerkis"},
+    "schulhund": {"name": "Schulhund", "koerper": "hund", "fell": "hellbraun", "muster": "flecken", "halsbandfarbe": "blau"},
+    "opa": {"name": "Opa im Liegestuhl", "alter": "senior", "haare": "haarkranz", "oberteil": "#5b8c5a", "aermel": "lang", "hose": "braun", "extras": ["brille", "bart", "sonnenhut"], "extra_farbe": "rot"},
+    "oma": {"name": "Oma mit Schirm", "alter": "senior", "haare": "dauerwelle", "oberteil": "#e07a5f", "aermel": "lang", "unterteil": "rock", "hose": "#6d4c8a", "extras": ["brille", "schal"], "extra_farbe": "gelb"},
+    "baeckerin": {"name": "Bäckerin", "alter": "erwachsen", "haut": "gebraeunt", "haare": "bob", "haarfarbe": "schwarz", "oberteil": "weiss", "hose": "braun", "extras": ["schuerze", "kochmuetze"], "extra_farbe": "weiss"},
+    "herr": {"name": "Herr mit Krawatte", "alter": "erwachsen", "haut": "dunkel", "haare": "kurz", "haarfarbe": "schwarz", "oberteil": "blau", "aermel": "lang", "hose": "dunkelgrau", "extras": ["krawatte"], "extra_farbe": "rot"},
+    "kleine": {"name": "kleines Mädchen mit Eis", "alter": "kleinkind", "haut": "mittel", "haare": "zopf", "haarfarbe": "dunkelbraun", "oberteil": "hellblau", "motiv": "sonne", "motivfarbe": "gelb", "unterteil": "kleid"},
+    "katze": {"name": "Katze", "koerper": "katze", "fell": "orange"}
   },
   "szenen": [
     {
       "id": "markt_hook",
       "notiz": "S01 Hook: Dienstag um zehn – vor der Rathausuhr (10:00) schweben Oma mit Schirm, Katze, Bäckerin, Herr und Äpfel.",
-      "ort": {
-        "name": "marktplatz",
-        "uhrzeit": "10:00",
-        "wimpel": false
-      },
+      "ort": {"name": "marktplatz", "uhrzeit": "10:00", "wimpel": false},
       "licht": "goldene_stunde",
       "figuren": {
-        "oma": {
-          "pos": [
-            -0.35,
-            2.1,
-            6.1
-          ],
-          "richtung": 20,
-          "ausdruck": "lachen"
-        },
-        "katze": {
-          "pos": [
-            0.8,
-            1.95,
-            7.75
-          ],
-          "richtung": -35,
-          "ausdruck": "wow"
-        },
-        "baeckerin": {
-          "pos": [
-            1.9,
-            4.5,
-            0.3
-          ],
-          "richtung": -25,
-          "ausdruck": "jubel"
-        },
-        "herr": {
-          "pos": [
-            -2.9,
-            6.0,
-            -3.5
-          ],
-          "richtung": 25,
-          "ausdruck": "freude"
-        }
+        "oma": {"pos": [-0.35, 2.1, 6.1], "richtung": 20, "ausdruck": "lachen"},
+        "katze": {"pos": [0.8, 1.95, 7.75], "richtung": -35, "ausdruck": "wow"},
+        "baeckerin": {"pos": [1.9, 4.5, 0.3], "richtung": -25, "ausdruck": "jubel"},
+        "herr": {"pos": [-2.9, 6.0, -3.5], "richtung": 25, "ausdruck": "freude"}
       },
       "requisiten": [
-        {
-          "id": "schirm",
-          "typ": "regenschirm",
-          "an": "oma.hand_rechts",
-          "farbe": "#e9489e",
-          "farbe2": "weiss"
-        },
-        {
-          "id": "apfel1",
-          "typ": "apfel",
-          "pos": [
-            0.6,
-            2.9,
-            7.9
-          ]
-        },
-        {
-          "id": "apfel2",
-          "typ": "apfel",
-          "pos": [
-            -1.5,
-            4.3,
-            3.2
-          ]
-        },
-        {
-          "id": "apfel3",
-          "typ": "apfel",
-          "pos": [
-            1.1,
-            5.7,
-            2.4
-          ]
-        },
-        {
-          "id": "apfel4",
-          "typ": "apfel",
-          "pos": [
-            -0.3,
-            3.9,
-            6.5
-          ]
-        }
+        {"id": "schirm", "typ": "regenschirm", "an": "oma.hand_rechts", "farbe": "#e9489e", "farbe2": "weiss"},
+        {"id": "apfel1", "typ": "apfel", "pos": [0.6, 2.9, 7.9]},
+        {"id": "apfel2", "typ": "apfel", "pos": [-1.5, 4.3, 3.2]},
+        {"id": "apfel3", "typ": "apfel", "pos": [1.1, 5.7, 2.4]},
+        {"id": "apfel4", "typ": "apfel", "pos": [-0.3, 3.9, 6.5]}
       ],
       "aktionen": [
-        {
-          "wer": "oma",
-          "was": "schweben_zu",
-          "ziel": [
-            -0.2,
-            2.25,
-            6.1
-          ],
-          "bis": "S02",
-          "drehen": 4,
-          "taumeln": 0.3
-        },
-        {
-          "wer": "katze",
-          "was": "schweben_zu",
-          "ziel": [
-            0.72,
-            2.1,
-            7.65
-          ],
-          "bis": "S02",
-          "drehen": -14,
-          "taumeln": 0.5
-        },
-        {
-          "wer": "baeckerin",
-          "was": "schweben_zu",
-          "ziel": [
-            1.75,
-            4.8,
-            0.2
-          ],
-          "bis": "S02",
-          "drehen": -6
-        },
-        {
-          "wer": "baeckerin",
-          "was": "winken",
-          "hand": "beide",
-          "von": "start+0.2",
-          "dauer": 1.6
-        },
-        {
-          "wer": "herr",
-          "was": "schweben_zu",
-          "ziel": [
-            -2.7,
-            6.3,
-            -3.6
-          ],
-          "bis": "S02",
-          "drehen": 8
-        },
-        {
-          "wer": "herr",
-          "was": "winken",
-          "von": "start+0.4",
-          "dauer": 1.4
-        }
+        {"wer": "oma", "was": "schweben_zu", "ziel": [-0.2, 2.25, 6.1], "bis": "S02", "drehen": 4, "taumeln": 0.3},
+        {"wer": "katze", "was": "schweben_zu", "ziel": [0.72, 2.1, 7.65], "bis": "S02", "drehen": -14, "taumeln": 0.5},
+        {"wer": "baeckerin", "was": "schweben_zu", "ziel": [1.75, 4.8, 0.2], "bis": "S02", "drehen": -6},
+        {"wer": "baeckerin", "was": "winken", "hand": "beide", "von": "start+0.2", "dauer": 1.6},
+        {"wer": "herr", "was": "schweben_zu", "ziel": [-2.7, 6.3, -3.6], "bis": "S02", "drehen": 8},
+        {"wer": "herr", "was": "winken", "von": "start+0.4", "dauer": 1.4}
       ],
       "effekte": [
-        {
-          "typ": "schweben",
-          "requisiten": [
-            "apfel1",
-            "apfel2",
-            "apfel3",
-            "apfel4"
-          ],
-          "von": "start",
-          "dauer": 2,
-          "hoehe": 0.25,
-          "wackeln": 0.1,
-          "versatz": 0
-        }
+        {"typ": "schweben", "requisiten": ["apfel1", "apfel2", "apfel3", "apfel4"], "von": "start", "dauer": 2, "hoehe": 0.25, "wackeln": 0.1, "versatz": 0}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              0.3,
-              2.45,
-              10.75
-            ],
-            "pos_ende": [
-              0.3,
-              2.6,
-              10.5
-            ],
-            "blick": [
-              0,
-              5.7,
-              -10
-            ],
-            "blick_ende": [
-              0,
-              5.8,
-              -10
-            ],
-            "fov": 58,
-            "bewegung": "statisch"
-          },
-          "notiz": "Hook: Uhr 10:00 oben, Oma mit Schirm groß, alle schweben"
-        }
+        {"kamera": {"pos": [0.3, 2.45, 10.75], "pos_ende": [0.3, 2.6, 10.5], "blick": [0, 5.7, -10], "blick_ende": [0, 5.8, -10], "fov": 58, "bewegung": "statisch"}, "notiz": "Hook: Uhr 10:00 oben, Oma mit Schirm groß, alle schweben"}
       ]
     },
     {
       "id": "stadt",
       "von": "S02",
       "notiz": "S02 „In dieser Stadt …“ – die Stadt von oben, Bus, Autos und Leute schweben hoch über den Dächern.",
-      "ort": {
-        "name": "stadt_luftbild",
-        "wolken": false
-      },
+      "ort": {"name": "stadt_luftbild", "wolken": false},
       "licht": "goldene_stunde",
       "figuren": {
-        "oma": {
-          "pos": [
-            7.5,
-            27.5,
-            37
-          ],
-          "richtung": 40,
-          "ausdruck": "lachen"
-        },
-        "herr": {
-          "pos": [
-            14,
-            30,
-            40
-          ],
-          "richtung": 20,
-          "ausdruck": "freude"
-        }
+        "oma": {"pos": [7.5, 27.5, 37], "richtung": 40, "ausdruck": "lachen"},
+        "herr": {"pos": [14, 30, 40], "richtung": 20, "ausdruck": "freude"}
       },
       "requisiten": [
-        {
-          "id": "bus1",
-          "typ": "bus",
-          "pos": [
-            10,
-            23.5,
-            33
-          ],
-          "richtung": 95
-        },
-        {
-          "id": "auto1",
-          "typ": "auto",
-          "pos": [
-            3.5,
-            20.5,
-            28
-          ],
-          "richtung": -30
-        },
-        {
-          "id": "auto2",
-          "typ": "auto",
-          "pos": [
-            14,
-            18.5,
-            25
-          ],
-          "richtung": 60,
-          "farbe": "#2f6fdb"
-        },
-        {
-          "id": "schirm_s",
-          "typ": "regenschirm",
-          "an": "oma.hand_rechts",
-          "farbe": "#e9489e",
-          "farbe2": "weiss"
-        }
+        {"id": "bus1", "typ": "bus", "pos": [10, 23.5, 33], "richtung": 95},
+        {"id": "auto1", "typ": "auto", "pos": [3.5, 20.5, 28], "richtung": -30},
+        {"id": "auto2", "typ": "auto", "pos": [14, 18.5, 25], "richtung": 60, "farbe": "#2f6fdb"},
+        {"id": "schirm_s", "typ": "regenschirm", "an": "oma.hand_rechts", "farbe": "#e9489e", "farbe2": "weiss"}
       ],
       "aktionen": [
-        {
-          "wer": "oma",
-          "was": "schweben_zu",
-          "ziel": [
-            7.8,
-            27.8,
-            37
-          ],
-          "bis": "S02~Dienstag",
-          "drehen": 8
-        },
-        {
-          "wer": "herr",
-          "was": "schweben_zu",
-          "ziel": [
-            14.2,
-            30.4,
-            40
-          ],
-          "bis": "S02~Dienstag",
-          "drehen": -8
-        }
+        {"wer": "oma", "was": "schweben_zu", "ziel": [7.8, 27.8, 37], "bis": "S02~Dienstag", "drehen": 8},
+        {"wer": "herr", "was": "schweben_zu", "ziel": [14.2, 30.4, 40], "bis": "S02~Dienstag", "drehen": -8}
       ],
       "effekte": [
-        {
-          "typ": "schweben",
-          "requisiten": [
-            "bus1",
-            "auto1",
-            "auto2"
-          ],
-          "von": "S02",
-          "dauer": 1.2,
-          "hoehe": 0.6,
-          "wackeln": 0.2,
-          "versatz": 0.1
-        }
+        {"typ": "schweben", "requisiten": ["bus1", "auto1", "auto2"], "von": "S02", "dauer": 1.2, "hoehe": 0.6, "wackeln": 0.2, "versatz": 0.1}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              17,
-              33,
-              52
-            ],
-            "pos_ende": [
-              16,
-              32.4,
-              50
-            ],
-            "blick": [
-              7,
-              18,
-              22
-            ],
-            "fov": 55
-          }
-        }
+        {"kamera": {"pos": [17, 33, 52], "pos_ende": [16, 32.4, 50], "blick": [7, 18, 22], "fov": 55}}
       ]
     },
     {
       "id": "markt_schild",
       "von": "S02~Dienstag",
       "notiz": "S02 „… jeden Dienstag …“ – das Schild der Stadt.",
-      "ort": {
-        "name": "marktplatz",
-        "uhrzeit": "10:00"
-      },
+      "ort": {"name": "marktplatz", "uhrzeit": "10:00"},
       "licht": "goldene_stunde",
       "figuren": {
-        "oma": {
-          "pos": [
-            -3.6,
-            2.4,
-            1.6
-          ],
-          "richtung": 30,
-          "ausdruck": "lachen"
-        },
-        "herr": {
-          "pos": [
-            -1.2,
-            3.8,
-            -1.5
-          ],
-          "richtung": -10,
-          "ausdruck": "freude"
-        }
+        "oma": {"pos": [-3.6, 2.4, 1.6], "richtung": 30, "ausdruck": "lachen"},
+        "herr": {"pos": [-1.2, 3.8, -1.5], "richtung": -10, "ausdruck": "freude"}
       },
       "requisiten": [
-        {
-          "id": "schild",
-          "typ": "schild",
-          "pos": [
-            -2.6,
-            0,
-            6.2
-          ],
-          "richtung": 6,
-          "text": "DIENSTAGS 10–11 UHR: KEINE SCHWERKRAFT!",
-          "breite": 1.7,
-          "hoehe": 1.9,
-          "farbe": "#f6ecd4",
-          "rand": "#e0403a"
-        },
-        {
-          "id": "schirm_m",
-          "typ": "regenschirm",
-          "an": "oma.hand_rechts",
-          "farbe": "#e9489e",
-          "farbe2": "weiss"
-        },
-        {
-          "id": "apfel5",
-          "typ": "apfel",
-          "pos": [
-            -1.7,
-            2.9,
-            7.4
-          ]
-        },
-        {
-          "id": "apfel6",
-          "typ": "apfel",
-          "pos": [
-            -3.3,
-            3.4,
-            5.0
-          ]
-        }
+        {"id": "schild", "typ": "schild", "pos": [-2.6, 0, 6.2], "richtung": 6, "text": "DIENSTAGS 10–11 UHR: KEINE SCHWERKRAFT!", "breite": 1.7, "hoehe": 1.9, "farbe": "#f6ecd4", "rand": "#e0403a"},
+        {"id": "schirm_m", "typ": "regenschirm", "an": "oma.hand_rechts", "farbe": "#e9489e", "farbe2": "weiss"},
+        {"id": "apfel5", "typ": "apfel", "pos": [-1.7, 2.9, 7.4]},
+        {"id": "apfel6", "typ": "apfel", "pos": [-3.3, 3.4, 5.0]}
       ],
       "aktionen": [
-        {
-          "wer": "oma",
-          "was": "schweben_zu",
-          "ziel": [
-            -3.3,
-            2.7,
-            1.6
-          ],
-          "bis": "S03",
-          "drehen": 6
-        },
-        {
-          "wer": "herr",
-          "was": "schweben_zu",
-          "ziel": [
-            -1.0,
-            4.1,
-            -1.5
-          ],
-          "bis": "S03",
-          "drehen": -6
-        }
+        {"wer": "oma", "was": "schweben_zu", "ziel": [-3.3, 2.7, 1.6], "bis": "S03", "drehen": 6},
+        {"wer": "herr", "was": "schweben_zu", "ziel": [-1.0, 4.1, -1.5], "bis": "S03", "drehen": -6}
       ],
       "effekte": [
-        {
-          "typ": "schweben",
-          "requisiten": [
-            "apfel5",
-            "apfel6"
-          ],
-          "von": "S02~Dienstag",
-          "dauer": 1.5,
-          "hoehe": 0.2,
-          "wackeln": 0.08,
-          "versatz": 0
-        }
+        {"typ": "schweben", "requisiten": ["apfel5", "apfel6"], "von": "S02~Dienstag", "dauer": 1.5, "hoehe": 0.2, "wackeln": 0.08, "versatz": 0}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              -2.45,
-              1.55,
-              10.6
-            ],
-            "pos_ende": [
-              -2.47,
-              1.55,
-              10.1
-            ],
-            "blick": [
-              -2.6,
-              1.6,
-              6.2
-            ],
-            "fov": 50
-          },
-          "notiz": "Schild groß, oberhalb des Untertitel-Bands"
-        }
+        {"kamera": {"pos": [-2.45, 1.55, 10.6], "pos_ende": [-2.47, 1.55, 10.1], "blick": [-2.6, 1.6, 6.2], "fov": 50}, "notiz": "Schild groß, oberhalb des Untertitel-Bands"}
       ]
     },
     {
       "id": "markt_eis",
       "von": "S03",
       "notiz": "S03 „Eine Stunde lang fällt einfach nichts mehr runter.“ – das Eis der Kleinen dreht sich kopfüber und nichts fällt herunter.",
-      "ort": {
-        "name": "marktplatz",
-        "uhrzeit": "10:00"
-      },
+      "ort": {"name": "marktplatz", "uhrzeit": "10:00"},
       "licht": "goldene_stunde",
       "figuren": {
-        "kleine": {
-          "pos": [
-            0.6,
-            0.3,
-            3.6
-          ],
-          "richtung": 10,
-          "ausdruck": "wow",
-          "blick": "eis"
-        },
-        "oma": {
-          "pos": [
-            -2.2,
-            2.8,
-            -1.6
-          ],
-          "richtung": 20,
-          "ausdruck": "lachen"
-        },
-        "katze": {
-          "pos": [
-            2.4,
-            1.6,
-            1.2
-          ],
-          "richtung": -40,
-          "ausdruck": "freude"
-        }
+        "kleine": {"pos": [0.6, 0.3, 3.6], "richtung": 10, "ausdruck": "wow", "blick": "eis"},
+        "oma": {"pos": [-2.2, 2.8, -1.6], "richtung": 20, "ausdruck": "lachen"},
+        "katze": {"pos": [2.4, 1.6, 1.2], "richtung": -40, "ausdruck": "freude"}
       },
       "requisiten": [
-        {
-          "id": "eis",
-          "typ": "eis",
-          "pos": [
-            1.08,
-            1.4,
-            3.95
-          ],
-          "groesse": 1.6,
-          "kugeln": 2,
-          "farben": [
-            "#f6a5c0",
-            "#8b5a3c"
-          ]
-        },
-        {
-          "id": "schirm_e",
-          "typ": "regenschirm",
-          "an": "oma.hand_rechts",
-          "farbe": "#e9489e",
-          "farbe2": "weiss"
-        }
+        {"id": "eis", "typ": "eis", "pos": [1.08, 1.4, 3.95], "groesse": 1.6, "kugeln": 2, "farben": ["#f6a5c0", "#8b5a3c"]},
+        {"id": "schirm_e", "typ": "regenschirm", "an": "oma.hand_rechts", "farbe": "#e9489e", "farbe2": "weiss"}
       ],
       "aktionen": [
-        {
-          "wer": "kleine",
-          "was": "schweben_zu",
-          "ziel": [
-            0.6,
-            0.38,
-            3.6
-          ],
-          "bis": "S04",
-          "drehen": 0,
-          "taumeln": 0.2
-        },
-        {
-          "wer": "kleine",
-          "ausdruck": "lecker",
-          "von": "S03~nichts"
-        },
-        {
-          "wer": "oma",
-          "was": "schweben_zu",
-          "ziel": [
-            -2.0,
-            3.1,
-            -1.6
-          ],
-          "bis": "S04",
-          "drehen": 6
-        },
-        {
-          "wer": "katze",
-          "was": "schweben_zu",
-          "ziel": [
-            2.2,
-            1.8,
-            1.2
-          ],
-          "bis": "S04",
-          "drehen": -10
-        }
+        {"wer": "kleine", "was": "schweben_zu", "ziel": [0.6, 0.38, 3.6], "bis": "S04", "drehen": 0, "taumeln": 0.2},
+        {"wer": "kleine", "ausdruck": "lecker", "von": "S03~nichts"},
+        {"wer": "oma", "was": "schweben_zu", "ziel": [-2.0, 3.1, -1.6], "bis": "S04", "drehen": 6},
+        {"wer": "katze", "was": "schweben_zu", "ziel": [2.2, 1.8, 1.2], "bis": "S04", "drehen": -10}
       ],
       "effekte": [
-        {
-          "typ": "bewegen",
-          "requisit": "eis",
-          "nach": [
-            1.08,
-            1.96,
-            3.95
-          ],
-          "von": "S03+0.1",
-          "dauer": 0.7,
-          "drehen": 0.5,
-          "ausrichten": false,
-          "verlauf": "raus"
-        },
-        {
-          "typ": "schweben",
-          "requisiten": [
-            "eis"
-          ],
-          "von": "S03+0.8",
-          "dauer": 1.0,
-          "hoehe": 0.03,
-          "wackeln": 0.03,
-          "drehen": false
-        }
+        {"typ": "bewegen", "requisit": "eis", "nach": [1.08, 1.96, 3.95], "von": "S03+0.1", "dauer": 0.7, "drehen": 0.5, "ausrichten": false, "verlauf": "raus"},
+        {"typ": "schweben", "requisiten": ["eis"], "von": "S03+0.8", "dauer": 1.0, "hoehe": 0.03, "wackeln": 0.03, "drehen": false}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              1.35,
-              1.15,
-              7.2
-            ],
-            "pos_ende": [
-              1.3,
-              1.18,
-              6.8
-            ],
-            "blick": [
-              0.78,
-              1.12,
-              3.75
-            ],
-            "fov": 40
-          },
-          "notiz": "die Kleine schwebt, ihr Eis dreht sich kopfüber"
-        },
-        {
-          "von": "S03~nichts",
-          "kamera": {
-            "pos": [
-              1.6,
-              1.3,
-              5.4
-            ],
-            "pos_ende": [
-              1.55,
-              1.31,
-              5.15
-            ],
-            "blick": [
-              0.86,
-              1.17,
-              3.85
-            ],
-            "fov": 52
-          },
-          "notiz": "nichts fällt runter – sie leckt am Eis"
-        }
+        {"kamera": {"pos": [1.35, 1.15, 7.2], "pos_ende": [1.3, 1.18, 6.8], "blick": [0.78, 1.12, 3.75], "fov": 40}, "notiz": "die Kleine schwebt, ihr Eis dreht sich kopfüber"},
+        {"von": "S03~nichts", "kamera": {"pos": [1.6, 1.3, 5.4], "pos_ende": [1.55, 1.31, 5.15], "blick": [0.86, 1.17, 3.85], "fov": 52}, "notiz": "nichts fällt runter – sie leckt am Eis"}
       ]
     },
     {
       "id": "klasse_vorher",
       "von": "S04",
       "notiz": "S04 Mathe, die Uhr steht auf 9:59.",
-      "ort": {
-        "name": "klassenzimmer",
-        "uhrzeit": "9:59",
-        "hefte": false
-      },
+      "ort": {"name": "klassenzimmer", "uhrzeit": "9:59", "hefte": false},
       "licht": "morgen",
       "figuren": {
-        "ich": {
-          "spot": "platz_2",
-          "ausdruck": "gelangweilt"
-        },
-        "lina": {
-          "spot": "platz_3",
-          "ausdruck": "konzentriert"
-        },
-        "freund": {
-          "spot": "platz_4",
-          "ausdruck": "muede"
-        },
-        "tim": {
-          "spot": "platz_5",
-          "ausdruck": "neutral"
-        },
-        "ole": {
-          "spot": "platz_6",
-          "ausdruck": "gaehnen"
-        },
-        "lehrerin": {
-          "pos": [
-            1.7,
-            0,
-            -2.6
-          ],
-          "richtung": -20,
-          "ausdruck": "neutral"
-        }
+        "ich": {"spot": "platz_2", "ausdruck": "gelangweilt"},
+        "lina": {"spot": "platz_3", "ausdruck": "konzentriert"},
+        "freund": {"spot": "platz_4", "ausdruck": "muede"},
+        "tim": {"spot": "platz_5", "ausdruck": "neutral"},
+        "ole": {"spot": "platz_6", "ausdruck": "gaehnen"},
+        "lehrerin": {"pos": [1.7, 0, -2.6], "richtung": -20, "ausdruck": "neutral"}
       },
       "requisiten": [
-        {
-          "id": "stift1",
-          "typ": "stift",
-          "pos": [
-            -0.14,
-            0.62,
-            -0.98
-          ],
-          "farbe": "rot",
-          "richtung": 20,
-          "groesse": 2.0
-        },
-        {
-          "id": "stift2",
-          "typ": "stift",
-          "pos": [
-            0.16,
-            0.62,
-            -0.92
-          ],
-          "farbe": "blau",
-          "richtung": -35,
-          "groesse": 2.0
-        },
-        {
-          "id": "heft1",
-          "typ": "heft",
-          "pos": [
-            0.02,
-            0.62,
-            -1.15
-          ],
-          "farbe": "gelb",
-          "richtung": 8,
-          "groesse": 1.5
-        },
-        {
-          "id": "heft2",
-          "typ": "heft",
-          "spot": "tisch_3",
-          "farbe": "rot",
-          "groesse": 1.5
-        },
-        {
-          "id": "heft3",
-          "typ": "heft",
-          "spot": "tisch_4",
-          "farbe": "blau",
-          "groesse": 1.5
-        },
-        {
-          "id": "heft4",
-          "typ": "heft",
-          "spot": "tisch_5",
-          "farbe": "gruen",
-          "groesse": 1.5
-        },
-        {
-          "id": "heft5",
-          "typ": "heft",
-          "spot": "tisch_6",
-          "farbe": "lila",
-          "groesse": 1.5
-        }
+        {"id": "stift1", "typ": "stift", "pos": [-0.14, 0.62, -0.98], "farbe": "rot", "richtung": 20, "groesse": 2.0},
+        {"id": "stift2", "typ": "stift", "pos": [0.16, 0.62, -0.92], "farbe": "blau", "richtung": -35, "groesse": 2.0},
+        {"id": "heft1", "typ": "heft", "pos": [0.02, 0.62, -1.15], "farbe": "gelb", "richtung": 8, "groesse": 1.5},
+        {"id": "heft2", "typ": "heft", "spot": "tisch_3", "farbe": "rot", "groesse": 1.5},
+        {"id": "heft3", "typ": "heft", "spot": "tisch_4", "farbe": "blau", "groesse": 1.5},
+        {"id": "heft4", "typ": "heft", "spot": "tisch_5", "farbe": "gruen", "groesse": 1.5},
+        {"id": "heft5", "typ": "heft", "spot": "tisch_6", "farbe": "lila", "groesse": 1.5}
       ],
       "texte": [
-        {
-          "flaeche": "tafel",
-          "text": "MATHE   7 · 8 = ?"
-        }
+        {"flaeche": "tafel", "text": "MATHE   7 · 8 = ?"}
       ],
       "aktionen": [
-        {
-          "wer": "ich",
-          "was": "gaehnen",
-          "von": "S04+0.15"
-        },
-        {
-          "wer": "lehrerin",
-          "was": "reden",
-          "von": "S04",
-          "dauer": 1.5
-        }
+        {"wer": "ich", "was": "gaehnen", "von": "S04+0.15"},
+        {"wer": "lehrerin", "was": "reden", "von": "S04", "dauer": 1.5}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              0.35,
-              1.22,
-              -2.45
-            ],
-            "pos_ende": [
-              0.33,
-              1.2,
-              -2.3
-            ],
-            "blick": [
-              0.03,
-              1.0,
-              -0.6
-            ],
-            "fov": 42
-          },
-          "notiz": "gelangweilt in Mathe"
-        },
-        {
-          "von": "S04~Mathe",
-          "kamera": {
-            "pos": [
-              0,
-              2.38,
-              -1.75
-            ],
-            "blick": [
-              0,
-              2.43,
-              -3.5
-            ],
-            "fov": 36,
-            "freie_sicht": false
-          },
-          "notiz": "Uhr 9:59 über der Tafel"
-        }
+        {"kamera": {"pos": [0.35, 1.22, -2.45], "pos_ende": [0.33, 1.2, -2.3], "blick": [0.03, 1.0, -0.6], "fov": 42}, "notiz": "gelangweilt in Mathe"},
+        {"von": "S04~Mathe", "kamera": {"pos": [0, 2.38, -1.75], "blick": [0, 2.43, -3.5], "fov": 36, "freie_sicht": false}, "notiz": "Uhr 9:59 über der Tafel"}
       ]
     },
     {
       "id": "klasse",
       "von": "S04~losgeht",
       "notiz": "Die Uhr springt auf 10:00 – erst schweben die Stifte, dann die Hefte, dann wir; die Lehrerin jagt die Hefte mit dem Netz; Mathe fällt nicht aus.",
-      "ort": {
-        "name": "klassenzimmer",
-        "uhrzeit": "10:00",
-        "hefte": false
-      },
+      "ort": {"name": "klassenzimmer", "uhrzeit": "10:00", "hefte": false},
       "licht": "morgen",
       "figuren": {
-        "ich": {
-          "spot": "platz_2",
-          "ausdruck": "gelangweilt"
-        },
-        "lina": {
-          "spot": "platz_3",
-          "ausdruck": "konzentriert"
-        },
-        "freund": {
-          "spot": "platz_4",
-          "ausdruck": "muede"
-        },
-        "tim": {
-          "spot": "platz_5",
-          "ausdruck": "neutral"
-        },
-        "ole": {
-          "spot": "platz_6",
-          "ausdruck": "neutral"
-        },
-        "lehrerin": {
-          "pos": [
-            1.7,
-            0,
-            -2.6
-          ],
-          "richtung": -20,
-          "ausdruck": "neutral"
-        }
+        "ich": {"spot": "platz_2", "ausdruck": "gelangweilt"},
+        "lina": {"spot": "platz_3", "ausdruck": "konzentriert"},
+        "freund": {"spot": "platz_4", "ausdruck": "muede"},
+        "tim": {"spot": "platz_5", "ausdruck": "neutral"},
+        "ole": {"spot": "platz_6", "ausdruck": "neutral"},
+        "lehrerin": {"pos": [1.7, 0, -2.6], "richtung": -20, "ausdruck": "neutral"}
       },
       "requisiten": [
-        {
-          "id": "stift1",
-          "typ": "stift",
-          "pos": [
-            -0.14,
-            0.62,
-            -0.98
-          ],
-          "farbe": "rot",
-          "richtung": 20,
-          "groesse": 2.0
-        },
-        {
-          "id": "stift2",
-          "typ": "stift",
-          "pos": [
-            0.16,
-            0.62,
-            -0.92
-          ],
-          "farbe": "blau",
-          "richtung": -35,
-          "groesse": 2.0
-        },
-        {
-          "id": "heft1",
-          "typ": "heft",
-          "pos": [
-            0.02,
-            0.62,
-            -1.15
-          ],
-          "farbe": "gelb",
-          "richtung": 8,
-          "groesse": 1.5
-        },
-        {
-          "id": "heft2",
-          "typ": "heft",
-          "spot": "tisch_3",
-          "farbe": "rot",
-          "groesse": 1.5
-        },
-        {
-          "id": "heft3",
-          "typ": "heft",
-          "spot": "tisch_4",
-          "farbe": "blau",
-          "groesse": 1.5
-        },
-        {
-          "id": "heft4",
-          "typ": "heft",
-          "spot": "tisch_5",
-          "farbe": "gruen",
-          "groesse": 1.5
-        },
-        {
-          "id": "heft5",
-          "typ": "heft",
-          "spot": "tisch_6",
-          "farbe": "lila",
-          "groesse": 1.5
-        },
-        {
-          "id": "netz",
-          "typ": "schmetterlingsnetz",
-          "an": "lehrerin.hand_rechts",
-          "von": "S06"
-        }
+        {"id": "stift1", "typ": "stift", "pos": [-0.14, 0.62, -0.98], "farbe": "rot", "richtung": 20, "groesse": 2.0},
+        {"id": "stift2", "typ": "stift", "pos": [0.16, 0.62, -0.92], "farbe": "blau", "richtung": -35, "groesse": 2.0},
+        {"id": "heft1", "typ": "heft", "pos": [0.02, 0.62, -1.15], "farbe": "gelb", "richtung": 8, "groesse": 1.5},
+        {"id": "heft2", "typ": "heft", "spot": "tisch_3", "farbe": "rot", "groesse": 1.5},
+        {"id": "heft3", "typ": "heft", "spot": "tisch_4", "farbe": "blau", "groesse": 1.5},
+        {"id": "heft4", "typ": "heft", "spot": "tisch_5", "farbe": "gruen", "groesse": 1.5},
+        {"id": "heft5", "typ": "heft", "spot": "tisch_6", "farbe": "lila", "groesse": 1.5},
+        {"id": "netz", "typ": "schmetterlingsnetz", "an": "lehrerin.hand_rechts", "von": "S06"}
       ],
       "texte": [
-        {
-          "flaeche": "tafel",
-          "text": "MATHE   7 · 8 = ?"
-        }
+        {"flaeche": "tafel", "text": "MATHE   7 · 8 = ?"}
       ],
       "aktionen": [
-        {
-          "wer": "ich",
-          "ausdruck": "wow",
-          "von": "S05"
-        },
-        {
-          "wer": "lina",
-          "ausdruck": "wow",
-          "von": "S05+0.2"
-        },
-        {
-          "wer": "freund",
-          "ausdruck": "schock",
-          "von": "S05~dann"
-        },
-        {
-          "wer": "tim",
-          "ausdruck": "wow",
-          "von": "S05~dann"
-        },
-        {
-          "wer": "ole",
-          "ausdruck": "wow",
-          "von": "S05~dann"
-        },
-        {
-          "wer": "lehrerin",
-          "ausdruck": "schock",
-          "von": "S05~dann"
-        },
-        {
-          "wer": "ich",
-          "was": "schweben",
-          "von": "S05~wir-0.25",
-          "bis": "S08",
-          "hoehe": 0.75,
-          "aufstieg": 1.1,
-          "drehen": 3,
-          "ausdruck": "jubel"
-        },
-        {
-          "wer": "lina",
-          "was": "schweben",
-          "von": "S05~wir-0.25",
-          "bis": "S08",
-          "hoehe": 0.6,
-          "aufstieg": 1.0,
-          "drehen": 6,
-          "ausdruck": "lachen"
-        },
-        {
-          "wer": "freund",
-          "was": "schweben",
-          "von": "S05~wir-0.2",
-          "bis": "S08",
-          "hoehe": 0.9,
-          "aufstieg": 1.1,
-          "drehen": -5,
-          "ausdruck": "jubel"
-        },
-        {
-          "wer": "tim",
-          "was": "schweben",
-          "von": "S05~wir-0.15",
-          "bis": "S08",
-          "hoehe": 0.8,
-          "aufstieg": 1.2,
-          "drehen": -6,
-          "ausdruck": "lachen"
-        },
-        {
-          "wer": "ole",
-          "was": "schweben",
-          "von": "S05~wir-0.2",
-          "bis": "S08",
-          "hoehe": 0.7,
-          "aufstieg": 1.0,
-          "drehen": 8,
-          "ausdruck": "jubel"
-        },
-        {
-          "wer": "lehrerin",
-          "was": "schweben",
-          "von": "S05~wir-0.25",
-          "bis": "S06",
-          "hoehe": 0.35,
-          "aufstieg": 0.6,
-          "drehen": 0
-        },
-        {
-          "wer": "lehrerin",
-          "was": "paddeln_zu",
-          "ziel": [
-            -1.2,
-            0,
-            -1.5
-          ],
-          "hoehe": 0.55,
-          "von": "S06",
-          "bis": "S07",
-          "ausdruck": "entschlossen"
-        },
-        {
-          "wer": "lehrerin",
-          "was": "netz_schwingen",
-          "von": "S06+0.15",
-          "dauer": 2.9,
-          "tempo": 1.2
-        },
-        {
-          "wer": "lehrerin",
-          "was": "platzieren",
-          "spot": [
-            0.15,
-            0.5,
-            -2.9
-          ],
-          "richtung": -20,
-          "von": "S07"
-        },
-        {
-          "wer": "lehrerin",
-          "was": "schweben_zu",
-          "ziel": [
-            0.18,
-            0,
-            -2.9
-          ],
-          "hoehe": 0.52,
-          "von": "S07+0.01",
-          "bis": "S08",
-          "drehen": 0,
-          "ausdruck": "grinsen"
-        },
-        {
-          "wer": "lehrerin",
-          "was": "reden",
-          "von": "S07+0.05",
-          "dauer": 1.75
-        },
-        {
-          "wer": "lehrerin",
-          "was": "zeigen",
-          "ziel": [
-            -0.9,
-            1.65,
-            -3.5
-          ],
-          "von": "S07+0.15",
-          "dauer": 1.6
-        },
-        {
-          "wer": "ich",
-          "ausdruck": "genervt",
-          "von": "S07+0.2"
-        },
-        {
-          "wer": "freund",
-          "ausdruck": "genervt",
-          "von": "S07+0.3"
-        },
-        {
-          "wer": "lina",
-          "ausdruck": "schmollen",
-          "von": "S07+0.3"
-        },
-        {
-          "wer": "lehrerin",
-          "was": "anschauen",
-          "ziel": "kamera",
-          "von": "S07+0.55",
-          "dauer": 1.25
-        }
+        {"wer": "ich", "ausdruck": "wow", "von": "S05"},
+        {"wer": "lina", "ausdruck": "wow", "von": "S05+0.2"},
+        {"wer": "freund", "ausdruck": "schock", "von": "S05~dann"},
+        {"wer": "tim", "ausdruck": "wow", "von": "S05~dann"},
+        {"wer": "ole", "ausdruck": "wow", "von": "S05~dann"},
+        {"wer": "lehrerin", "ausdruck": "schock", "von": "S05~dann"},
+        {"wer": "ich", "was": "schweben", "von": "S05~wir-0.25", "bis": "S08", "hoehe": 0.75, "aufstieg": 1.1, "drehen": 3, "ausdruck": "jubel"},
+        {"wer": "lina", "was": "schweben", "von": "S05~wir-0.25", "bis": "S08", "hoehe": 0.6, "aufstieg": 1.0, "drehen": 6, "ausdruck": "lachen"},
+        {"wer": "freund", "was": "schweben", "von": "S05~wir-0.2", "bis": "S08", "hoehe": 0.9, "aufstieg": 1.1, "drehen": -5, "ausdruck": "jubel"},
+        {"wer": "tim", "was": "schweben", "von": "S05~wir-0.15", "bis": "S08", "hoehe": 0.8, "aufstieg": 1.2, "drehen": -6, "ausdruck": "lachen"},
+        {"wer": "ole", "was": "schweben", "von": "S05~wir-0.2", "bis": "S08", "hoehe": 0.7, "aufstieg": 1.0, "drehen": 8, "ausdruck": "jubel"},
+        {"wer": "lehrerin", "was": "schweben", "von": "S05~wir-0.25", "bis": "S06", "hoehe": 0.35, "aufstieg": 0.6, "drehen": 0},
+        {"wer": "lehrerin", "was": "paddeln_zu", "ziel": [-1.2, 0, -1.5], "hoehe": 0.55, "von": "S06", "bis": "S07", "ausdruck": "entschlossen"},
+        {"wer": "lehrerin", "was": "netz_schwingen", "von": "S06+0.15", "dauer": 2.9, "tempo": 1.2},
+        {"wer": "lehrerin", "was": "platzieren", "spot": [0.15, 0.5, -2.9], "richtung": -20, "von": "S07"},
+        {"wer": "lehrerin", "was": "schweben_zu", "ziel": [0.18, 0, -2.9], "hoehe": 0.52, "von": "S07+0.01", "bis": "S08", "drehen": 0, "ausdruck": "grinsen"},
+        {"wer": "lehrerin", "was": "reden", "von": "S07+0.05", "dauer": 1.75},
+        {"wer": "lehrerin", "was": "zeigen", "ziel": [-0.9, 1.65, -3.5], "von": "S07+0.15", "dauer": 1.6},
+        {"wer": "ich", "ausdruck": "genervt", "von": "S07+0.2"},
+        {"wer": "freund", "ausdruck": "genervt", "von": "S07+0.3"},
+        {"wer": "lina", "ausdruck": "schmollen", "von": "S07+0.3"},
+        {"wer": "lehrerin", "was": "anschauen", "ziel": "kamera", "von": "S07+0.55", "dauer": 1.25}
       ],
       "effekte": [
-        {
-          "typ": "schweben",
-          "requisiten": [
-            "stift1",
-            "stift2"
-          ],
-          "von": "S05+0.05",
-          "dauer": 0.8,
-          "hoehe": 0.42,
-          "wackeln": 0.05,
-          "versatz": 0.12
-        },
-        {
-          "typ": "schweben",
-          "requisiten": [
-            "heft1"
-          ],
-          "von": "S05~dann-0.05",
-          "dauer": 0.8,
-          "hoehe": 0.25,
-          "wackeln": 0.08,
-          "versatz": 0,
-          "treiben": [
-            0.45,
-            0.04,
-            0.1
-          ]
-        },
-        {
-          "typ": "schweben",
-          "requisiten": [
-            "heft2",
-            "heft3",
-            "heft4",
-            "heft5"
-          ],
-          "von": "S05~dann",
-          "dauer": 0.8,
-          "hoehe": 0.7,
-          "wackeln": 0.08,
-          "versatz": 0.07,
-          "treiben": [
-            -0.22,
-            0.05,
-            -0.05
-          ]
-        }
+        {"typ": "schweben", "requisiten": ["stift1", "stift2"], "von": "S05+0.05", "dauer": 0.8, "hoehe": 0.42, "wackeln": 0.05, "versatz": 0.12},
+        {"typ": "schweben", "requisiten": ["heft1"], "von": "S05~dann-0.05", "dauer": 0.8, "hoehe": 0.25, "wackeln": 0.08, "versatz": 0, "treiben": [0.45, 0.04, 0.1]},
+        {"typ": "schweben", "requisiten": ["heft2", "heft3", "heft4", "heft5"], "von": "S05~dann", "dauer": 0.8, "hoehe": 0.7, "wackeln": 0.08, "versatz": 0.07, "treiben": [-0.22, 0.05, -0.05]}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              0,
-              2.38,
-              -1.75
-            ],
-            "blick": [
-              0,
-              2.43,
-              -3.5
-            ],
-            "fov": 36,
-            "freie_sicht": false
-          },
-          "notiz": "Uhr springt auf 10:00"
-        },
-        {
-          "von": "S05",
-          "kamera": {
-            "pos": [
-              0.15,
-              1.0,
-              -2.45
-            ],
-            "blick": [
-              0.0,
-              0.98,
-              -0.75
-            ],
-            "fov": 44
-          },
-          "uebergang": "weissblitz",
-          "notiz": "die Stifte heben ab, dahinter mein Gesicht"
-        },
-        {
-          "von": "S05~dann",
-          "kamera": {
-            "pos": [
-              -1.6,
-              1.75,
-              -3.0
-            ],
-            "blick": [
-              0.7,
-              0.3,
-              0.3
-            ],
-            "fov": 58
-          },
-          "notiz": "die Hefte steigen auf"
-        },
-        {
-          "von": "S05~wir-0.2",
-          "kamera": {
-            "pos": [
-              -0.5,
-              0.5,
-              -2.7
-            ],
-            "blick": [
-              -0.2,
-              1.35,
-              0.2
-            ],
-            "fov": 62
-          },
-          "notiz": "dann wir – von unten"
-        },
-        {
-          "von": "S06",
-          "kamera": {
-            "pos": [
-              -3.3,
-              1.55,
-              -3.0
-            ],
-            "pos_ende": [
-              -3.3,
-              1.65,
-              -2.7
-            ],
-            "blick": [
-              1.2,
-              1.45,
-              -2.3
-            ],
-            "blick_ende": [
-              -0.9,
-              1.85,
-              -1.45
-            ],
-            "fov": 56
-          },
-          "notiz": "die Lehrerin paddelt mit dem Netz durch die Klasse"
-        },
-        {
-          "von": "S06~Schmetterlingsnetz",
-          "kamera": {
-            "preset": "amerikanisch",
-            "ziel": "lehrerin",
-            "winkel": 50,
-            "bild_y": 0.25
-          }
-        },
-        {
-          "von": "S07",
-          "kamera": {
-            "pos": [
-              -1.0,
-              2.3,
-              0.3
-            ],
-            "blick": [
-              -0.35,
-              1.85,
-              -3.4
-            ],
-            "fov": 52
-          },
-          "notiz": "Mathe fällt nicht aus: Lehrerin zeigt auf die Tafel"
-        }
+        {"kamera": {"pos": [0, 2.38, -1.75], "blick": [0, 2.43, -3.5], "fov": 36, "freie_sicht": false}, "notiz": "Uhr springt auf 10:00"},
+        {"von": "S05", "kamera": {"pos": [0.15, 1.0, -2.45], "blick": [0.0, 0.98, -0.75], "fov": 44}, "uebergang": "weissblitz", "notiz": "die Stifte heben ab, dahinter mein Gesicht"},
+        {"von": "S05~dann", "kamera": {"pos": [-1.6, 1.75, -3.0], "blick": [0.7, 0.3, 0.3], "fov": 58}, "notiz": "die Hefte steigen auf"},
+        {"von": "S05~wir-0.2", "kamera": {"pos": [-0.5, 0.5, -2.7], "blick": [-0.2, 1.35, 0.2], "fov": 62}, "notiz": "dann wir – von unten"},
+        {"von": "S06", "kamera": {"pos": [-3.3, 1.55, -3.0], "pos_ende": [-3.3, 1.65, -2.7], "blick": [1.2, 1.45, -2.3], "blick_ende": [-0.9, 1.85, -1.45], "fov": 56}, "notiz": "die Lehrerin paddelt mit dem Netz durch die Klasse"},
+        {"von": "S06~Schmetterlingsnetz", "kamera": {"preset": "amerikanisch", "ziel": "lehrerin", "winkel": 50, "bild_y": 0.25}},
+        {"von": "S07", "kamera": {"pos": [-1.0, 2.3, 0.3], "blick": [-0.35, 1.85, -3.4], "fov": 52}, "notiz": "Mathe fällt nicht aus: Lehrerin zeigt auf die Tafel"}
       ]
     },
     {
       "id": "schulhof",
       "von": "S08",
       "notiz": "Pause: Pausenbrot schwebt davon, der Schulhund paddelt hinterher und schnappt es; Freund schießt den Ball nach oben.",
-      "ort": {
-        "name": "schulhof",
-        "uhrzeit": "10:30"
-      },
+      "ort": {"name": "schulhof", "uhrzeit": "10:30"},
       "licht": "goldene_stunde",
       "figuren": {
-        "ich": {
-          "pos": [
-            -1.0,
-            0.6,
-            3.4
-          ],
-          "richtung": 25,
-          "ausdruck": "lecker"
-        },
-        "schulhund": {
-          "pos": [
-            0.9,
-            0.35,
-            4.3
-          ],
-          "richtung": -60,
-          "ausdruck": "neutral"
-        },
-        "freund": {
-          "pos": [
-            3.4,
-            0.25,
-            0.4
-          ],
-          "richtung": -40,
-          "ausdruck": "freude"
-        },
-        "lina": {
-          "pos": [
-            -3.6,
-            1.2,
-            -0.4
-          ],
-          "richtung": 30,
-          "ausdruck": "lachen"
-        },
-        "tim": {
-          "pos": [
-            5.6,
-            1.4,
-            -2.2
-          ],
-          "richtung": -30,
-          "ausdruck": "freude"
-        },
-        "ole": {
-          "pos": [
-            -5.0,
-            0.5,
-            2.0
-          ],
-          "richtung": 40,
-          "ausdruck": "jubel"
-        },
-        "lehrerin": {
-          "pos": [
-            -6.8,
-            0.8,
-            -3.4
-          ],
-          "richtung": 30,
-          "ausdruck": "neutral"
-        }
+        "ich": {"pos": [-1.0, 0.6, 3.4], "richtung": 25, "ausdruck": "lecker"},
+        "schulhund": {"pos": [0.9, 0.35, 4.3], "richtung": -60, "ausdruck": "neutral"},
+        "freund": {"pos": [3.4, 0.25, 0.4], "richtung": -40, "ausdruck": "freude"},
+        "lina": {"pos": [-3.6, 1.2, -0.4], "richtung": 30, "ausdruck": "lachen"},
+        "tim": {"pos": [5.6, 1.4, -2.2], "richtung": -30, "ausdruck": "freude"},
+        "ole": {"pos": [-5.0, 0.5, 2.0], "richtung": 40, "ausdruck": "jubel"},
+        "lehrerin": {"pos": [-6.8, 0.8, -3.4], "richtung": 30, "ausdruck": "neutral"}
       },
       "requisiten": [
-        {
-          "id": "brot_frei",
-          "typ": "pausenbrot",
-          "groesse": 1.7,
-          "pos": [
-            -0.86,
-            1.48,
-            3.68
-          ],
-          "bis": "S10"
-        },
-        {
-          "id": "brot_maul",
-          "typ": "pausenbrot",
-          "groesse": 1.7,
-          "an": "schulhund.hand_rechts",
-          "von": "S10"
-        },
-        {
-          "id": "ball",
-          "typ": "fussball",
-          "radius": 0.15,
-          "pos": [
-            3.62,
-            0.2,
-            0.75
-          ]
-        },
-        {
-          "id": "netz2",
-          "typ": "schmetterlingsnetz",
-          "an": "lehrerin.hand_rechts"
-        }
+        {"id": "brot_frei", "typ": "pausenbrot", "groesse": 1.7, "pos": [-0.86, 1.48, 3.68], "bis": "S10"},
+        {"id": "brot_maul", "typ": "pausenbrot", "groesse": 1.7, "an": "schulhund.hand_rechts", "von": "S10"},
+        {"id": "ball", "typ": "fussball", "radius": 0.15, "pos": [3.62, 0.2, 0.75]},
+        {"id": "netz2", "typ": "schmetterlingsnetz", "an": "lehrerin.hand_rechts"}
       ],
       "aktionen": [
-        {
-          "wer": "ich",
-          "was": "schweben_zu",
-          "ziel": [
-            -0.9,
-            0.7,
-            3.4
-          ],
-          "bis": "S12",
-          "drehen": 0,
-          "taumeln": 0.25
-        },
-        {
-          "wer": "ich",
-          "ausdruck": "schock",
-          "von": "S08~Pausenbrot"
-        },
-        {
-          "wer": "ich",
-          "was": "zeigen",
-          "ziel": "brot_frei",
-          "von": "S08~Pausenbrot+0.1",
-          "dauer": 1.5
-        },
-        {
-          "wer": "ich",
-          "ausdruck": "den_traenen_nah",
-          "von": "S09"
-        },
-        {
-          "wer": "ich",
-          "ausdruck": "wow",
-          "von": "S10"
-        },
-        {
-          "wer": "schulhund",
-          "was": "schweben_zu",
-          "ziel": [
-            0.9,
-            0.45,
-            4.2
-          ],
-          "bis": "S09",
-          "drehen": 0
-        },
-        {
-          "wer": "schulhund",
-          "ausdruck": "entschlossen",
-          "von": "S09"
-        },
-        {
-          "wer": "schulhund",
-          "was": "paddeln_zu",
-          "ziel": [
-            1.2,
-            0,
-            3.4
-          ],
-          "hoehe": 2.0,
-          "von": "S09",
-          "bis": "S09~mitten"
-        },
-        {
-          "wer": "schulhund",
-          "was": "paddeln_zu",
-          "ziel": [
-            2.75,
-            0,
-            1.75
-          ],
-          "hoehe": 2.85,
-          "ende_richtung": 20,
-          "von": "S09~mitten",
-          "bis": "S10-0.05"
-        },
-        {
-          "wer": "schulhund",
-          "was": "halten",
-          "requisit": "brot_maul",
-          "von": "S10-0.03"
-        },
-        {
-          "wer": "schulhund",
-          "was": "schweben",
-          "von": "S10",
-          "bis": "S12",
-          "hoehe": -0.25,
-          "aufstieg": 3.0,
-          "drehen": 0,
-          "ausdruck": "stolz"
-        },
-        {
-          "wer": "schulhund",
-          "was": "wedeln",
-          "von": "S10+0.2",
-          "dauer": 1.4
-        },
-        {
-          "wer": "freund",
-          "was": "schweben_zu",
-          "ziel": [
-            3.4,
-            0.25,
-            0.4
-          ],
-          "bis": "S11",
-          "drehen": 0,
-          "taumeln": 0.2
-        },
-        {
-          "wer": "freund",
-          "ausdruck": "entschlossen",
-          "von": "S11"
-        },
-        {
-          "wer": "freund",
-          "was": "treten",
-          "von": "S11~schiesst-0.2",
-          "staerke": 1.2
-        },
-        {
-          "wer": "freund",
-          "was": "schweben",
-          "von": "S11",
-          "bis": "S12",
-          "hoehe": 0.1,
-          "aufstieg": 2,
-          "drehen": 0,
-          "taumeln": 0.2
-        },
-        {
-          "wer": "freund",
-          "ausdruck": "wow",
-          "von": "S11~Ball"
-        },
-        {
-          "wer": "lina",
-          "was": "schweben_zu",
-          "ziel": [
-            -3.4,
-            1.4,
-            -0.2
-          ],
-          "bis": "S12",
-          "drehen": 6
-        },
-        {
-          "wer": "tim",
-          "was": "schweben_zu",
-          "ziel": [
-            5.4,
-            1.6,
-            -2.0
-          ],
-          "bis": "S12",
-          "drehen": -6
-        },
-        {
-          "wer": "ole",
-          "was": "schweben_zu",
-          "ziel": [
-            -4.8,
-            0.7,
-            1.8
-          ],
-          "bis": "S12",
-          "drehen": 5
-        },
-        {
-          "wer": "lehrerin",
-          "was": "schweben_zu",
-          "ziel": [
-            -6.5,
-            1.0,
-            -3.2
-          ],
-          "bis": "S12",
-          "drehen": 0
-        }
+        {"wer": "ich", "was": "schweben_zu", "ziel": [-0.9, 0.7, 3.4], "bis": "S12", "drehen": 0, "taumeln": 0.25},
+        {"wer": "ich", "ausdruck": "schock", "von": "S08~Pausenbrot"},
+        {"wer": "ich", "was": "zeigen", "ziel": "brot_frei", "von": "S08~Pausenbrot+0.1", "dauer": 1.5},
+        {"wer": "ich", "ausdruck": "den_traenen_nah", "von": "S09"},
+        {"wer": "ich", "ausdruck": "wow", "von": "S10"},
+        {"wer": "schulhund", "was": "schweben_zu", "ziel": [0.9, 0.45, 4.2], "bis": "S09", "drehen": 0},
+        {"wer": "schulhund", "ausdruck": "entschlossen", "von": "S09"},
+        {"wer": "schulhund", "was": "paddeln_zu", "ziel": [1.2, 0, 3.4], "hoehe": 2.0, "von": "S09", "bis": "S09~mitten"},
+        {"wer": "schulhund", "was": "paddeln_zu", "ziel": [2.75, 0, 1.75], "hoehe": 2.85, "ende_richtung": 20, "von": "S09~mitten", "bis": "S10-0.05"},
+        {"wer": "schulhund", "was": "halten", "requisit": "brot_maul", "von": "S10-0.03"},
+        {"wer": "schulhund", "was": "schweben", "von": "S10", "bis": "S12", "hoehe": -0.25, "aufstieg": 3.0, "drehen": 0, "ausdruck": "stolz"},
+        {"wer": "schulhund", "was": "wedeln", "von": "S10+0.2", "dauer": 1.4},
+        {"wer": "freund", "was": "schweben_zu", "ziel": [3.4, 0.25, 0.4], "bis": "S11", "drehen": 0, "taumeln": 0.2},
+        {"wer": "freund", "ausdruck": "entschlossen", "von": "S11"},
+        {"wer": "freund", "was": "treten", "von": "S11~schiesst-0.2", "staerke": 1.2},
+        {"wer": "freund", "was": "schweben", "von": "S11", "bis": "S12", "hoehe": 0.1, "aufstieg": 2, "drehen": 0, "taumeln": 0.2},
+        {"wer": "freund", "ausdruck": "wow", "von": "S11~Ball"},
+        {"wer": "lina", "was": "schweben_zu", "ziel": [-3.4, 1.4, -0.2], "bis": "S12", "drehen": 6},
+        {"wer": "tim", "was": "schweben_zu", "ziel": [5.4, 1.6, -2.0], "bis": "S12", "drehen": -6},
+        {"wer": "ole", "was": "schweben_zu", "ziel": [-4.8, 0.7, 1.8], "bis": "S12", "drehen": 5},
+        {"wer": "lehrerin", "was": "schweben_zu", "ziel": [-6.5, 1.0, -3.2], "bis": "S12", "drehen": 0}
       ],
       "effekte": [
-        {
-          "typ": "bewegen",
-          "requisit": "brot_frei",
-          "nach": [
-            0.6,
-            2.6,
-            3.0
-          ],
-          "von": "S08~Pausenbrot",
-          "bis": "S09",
-          "verlauf": "rein",
-          "drehen": 0.4,
-          "kreiseln": 0.3,
-          "ausrichten": false
-        },
-        {
-          "typ": "bewegen",
-          "requisit": "brot_frei",
-          "nach": [
-            2.87,
-            3.4,
-            2.1
-          ],
-          "von": "S09",
-          "bis": "S10",
-          "verlauf": "linear",
-          "drehen": 0.5,
-          "kreiseln": 0.2,
-          "ausrichten": false
-        },
-        {
-          "typ": "schweben",
-          "requisiten": [
-            "ball"
-          ],
-          "von": "S08",
-          "dauer": 1,
-          "hoehe": 0.04,
-          "wackeln": 0.03,
-          "drehen": true
-        },
-        {
-          "typ": "bewegen",
-          "requisit": "ball",
-          "nach": [
-            4.2,
-            30.2,
-            0.0
-          ],
-          "von": "S11~schiesst",
-          "bis": "S12",
-          "verlauf": "linear",
-          "drehen": 4,
-          "ausrichten": false
-        },
-        {
-          "typ": "sterne",
-          "an": "schulhund.kopf",
-          "von": "S10+0.1",
-          "staerke": 0.8
-        }
+        {"typ": "bewegen", "requisit": "brot_frei", "nach": [0.6, 2.6, 3.0], "von": "S08~Pausenbrot", "bis": "S09", "verlauf": "rein", "drehen": 0.4, "kreiseln": 0.3, "ausrichten": false},
+        {"typ": "bewegen", "requisit": "brot_frei", "nach": [2.87, 3.4, 2.1], "von": "S09", "bis": "S10", "verlauf": "linear", "drehen": 0.5, "kreiseln": 0.2, "ausrichten": false},
+        {"typ": "schweben", "requisiten": ["ball"], "von": "S08", "dauer": 1, "hoehe": 0.04, "wackeln": 0.03, "drehen": true},
+        {"typ": "bewegen", "requisit": "ball", "nach": [4.2, 30.2, 0.0], "von": "S11~schiesst", "bis": "S12", "verlauf": "linear", "drehen": 4, "ausrichten": false},
+        {"typ": "sterne", "an": "schulhund.kopf", "von": "S10+0.1", "staerke": 0.8}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "preset": "nah",
-            "ziel": "ich",
-            "bild_y": 0.32
-          },
-          "notiz": "Pausenbrot vor dem Mund"
-        },
-        {
-          "von": "S08~Pausenbrot",
-          "kamera": {
-            "pos": [
-              -2.4,
-              1.3,
-              6.2
-            ],
-            "pos_ende": [
-              -2.2,
-              1.45,
-              6.0
-            ],
-            "blick": [
-              -0.5,
-              1.3,
-              3.1
-            ],
-            "blick_ende": [
-              -0.1,
-              1.6,
-              3.0
-            ],
-            "fov": 50
-          },
-          "notiz": "das Brot schwebt davon"
-        },
-        {
-          "von": "S09",
-          "kamera": {
-            "pos": [
-              5.6,
-              1.6,
-              4.3
-            ],
-            "pos_ende": [
-              5.5,
-              2.5,
-              3.6
-            ],
-            "blick": [
-              0.9,
-              1.2,
-              4.1
-            ],
-            "blick_ende": [
-              1.2,
-              2.3,
-              3.4
-            ],
-            "fov": 46
-          },
-          "notiz": "der Hund paddelt hinterher"
-        },
-        {
-          "von": "S09~mitten",
-          "kamera": {
-            "pos": [
-              0.4,
-              0.5,
-              5.6
-            ],
-            "blick": [
-              1.2,
-              2.4,
-              3.4
-            ],
-            "blick_ende": [
-              2.6,
-              3.2,
-              1.9
-            ],
-            "fov": 58
-          },
-          "notiz": "mitten durch die Luft – von unten"
-        },
-        {
-          "von": "S10",
-          "kamera": {
-            "pos": [
-              3.55,
-              3.6,
-              4.3
-            ],
-            "pos_ende": [
-              3.5,
-              3.55,
-              4.15
-            ],
-            "blick": [
-              2.85,
-              3.15,
-              2.05
-            ],
-            "fov": 40
-          },
-          "notiz": "geschnappt! Hund mit Brot im Maul"
-        },
-        {
-          "von": "S11",
-          "kamera": {
-            "preset": "amerikanisch",
-            "ziel": "freund"
-          }
-        },
-        {
-          "von": "S11~Ball",
-          "kamera": {
-            "pos": [
-              4.5,
-              17.73,
-              1.38
-            ],
-            "pos_ende": [
-              4.8,
-              33.0,
-              1.0
-            ],
-            "blick": [
-              3.9,
-              14.93,
-              0.38
-            ],
-            "blick_ende": [
-              4.2,
-              30.2,
-              0.0
-            ],
-            "fov": 50,
-            "easing": "linear"
-          },
-          "notiz": "Fahrt mit dem Ball nach oben, der Schulhof fällt weg"
-        }
+        {"kamera": {"preset": "nah", "ziel": "ich", "bild_y": 0.32}, "notiz": "Pausenbrot vor dem Mund"},
+        {"von": "S08~Pausenbrot", "kamera": {"pos": [-2.4, 1.3, 6.2], "pos_ende": [-2.2, 1.45, 6.0], "blick": [-0.5, 1.3, 3.1], "blick_ende": [-0.1, 1.6, 3.0], "fov": 50}, "notiz": "das Brot schwebt davon"},
+        {"von": "S09", "kamera": {"pos": [5.6, 1.6, 4.3], "pos_ende": [5.5, 2.5, 3.6], "blick": [0.9, 1.2, 4.1], "blick_ende": [1.2, 2.3, 3.4], "fov": 46}, "notiz": "der Hund paddelt hinterher"},
+        {"von": "S09~mitten", "kamera": {"pos": [0.4, 0.5, 5.6], "blick": [1.2, 2.4, 3.4], "blick_ende": [2.6, 3.2, 1.9], "fov": 58}, "notiz": "mitten durch die Luft – von unten"},
+        {"von": "S10", "kamera": {"pos": [3.55, 3.6, 4.3], "pos_ende": [3.5, 3.55, 4.15], "blick": [2.85, 3.15, 2.05], "fov": 40}, "notiz": "geschnappt! Hund mit Brot im Maul"},
+        {"von": "S11", "kamera": {"preset": "amerikanisch", "ziel": "freund"}},
+        {"von": "S11~Ball", "kamera": {"pos": [4.5, 17.73, 1.38], "pos_ende": [4.8, 33.0, 1.0], "blick": [3.9, 14.93, 0.38], "blick_ende": [4.2, 30.2, 0.0], "fov": 50, "easing": "linear"}, "notiz": "Fahrt mit dem Ball nach oben, der Schulhof fällt weg"}
       ]
     },
     {
       "id": "ball_himmel",
       "von": "S12",
       "notiz": "S12 „Der Ball fliegt und fliegt …“ – Fahrt mit dem Ball hoch über die Stadt.",
-      "ort": {
-        "name": "stadt_luftbild"
-      },
+      "ort": {"name": "stadt_luftbild"},
       "licht": "goldene_stunde",
-      "figuren": {},
+      "figuren": {
+      },
       "requisiten": [
-        {
-          "id": "ball2",
-          "typ": "fussball",
-          "radius": 0.15,
-          "pos": [
-            -6,
-            20,
-            4
-          ]
-        }
+        {"id": "ball2", "typ": "fussball", "radius": 0.15, "pos": [-6, 20, 4]}
       ],
       "effekte": [
-        {
-          "typ": "bewegen",
-          "requisit": "ball2",
-          "nach": [
-            -6,
-            48,
-            4
-          ],
-          "von": "S12",
-          "bis": "S12~kommt",
-          "verlauf": "linear",
-          "drehen": 2,
-          "ausrichten": false
-        }
+        {"typ": "bewegen", "requisit": "ball2", "nach": [-6, 48, 4], "von": "S12", "bis": "S12~kommt", "verlauf": "linear", "drehen": 2, "ausrichten": false}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              -4.6,
-              22.2,
-              5.6
-            ],
-            "pos_ende": [
-              -4.6,
-              50.2,
-              5.6
-            ],
-            "blick": [
-              -6,
-              20.0,
-              4
-            ],
-            "blick_ende": [
-              -6,
-              48.0,
-              4
-            ],
-            "fov": 50,
-            "easing": "linear"
-          },
-          "notiz": "Ball in der Bildmitte, die Stadt fällt nach unten weg"
-        }
+        {"kamera": {"pos": [-4.6, 22.2, 5.6], "pos_ende": [-4.6, 50.2, 5.6], "blick": [-6, 20.0, 4], "blick_ende": [-6, 48.0, 4], "fov": 50, "easing": "linear"}, "notiz": "Ball in der Bildmitte, die Stadt fällt nach unten weg"}
       ]
     },
     {
       "id": "schulhof_wind",
       "von": "S12~kommt",
       "notiz": "… kommt nicht mehr runter: alle schauen hoch. Dann pustet der Wind alle aus dem Schulhof.",
-      "ort": {
-        "name": "schulhof",
-        "uhrzeit": "10:30"
-      },
+      "ort": {"name": "schulhof", "uhrzeit": "10:30"},
       "licht": "goldene_stunde",
       "figuren": {
-        "ich": {
-          "pos": [
-            2.15,
-            0.7,
-            2.0
-          ],
-          "richtung": 15,
-          "ausdruck": "verwirrt",
-          "blick": "kamera"
-        },
-        "freund": {
-          "pos": [
-            3.0,
-            0.45,
-            1.6
-          ],
-          "richtung": -20,
-          "ausdruck": "verwirrt",
-          "blick": "kamera"
-        },
-        "schulhund": {
-          "pos": [
-            0.6,
-            1.0,
-            3.2
-          ],
-          "richtung": 20,
-          "ausdruck": "stolz"
-        },
-        "lina": {
-          "pos": [
-            -1.6,
-            1.3,
-            0.2
-          ],
-          "richtung": 30,
-          "ausdruck": "wow"
-        },
-        "tim": {
-          "pos": [
-            5.2,
-            1.5,
-            -1.6
-          ],
-          "richtung": -30,
-          "ausdruck": "verwirrt"
-        },
-        "ole": {
-          "pos": [
-            -3.6,
-            0.7,
-            1.8
-          ],
-          "richtung": 40,
-          "ausdruck": "wow"
-        },
-        "lehrerin": {
-          "pos": [
-            -6.2,
-            1.0,
-            -3.0
-          ],
-          "richtung": 30,
-          "ausdruck": "neutral"
-        }
+        "ich": {"pos": [2.15, 0.7, 2.0], "richtung": 15, "ausdruck": "verwirrt", "blick": "kamera"},
+        "freund": {"pos": [3.0, 0.45, 1.6], "richtung": -20, "ausdruck": "verwirrt", "blick": "kamera"},
+        "schulhund": {"pos": [0.6, 1.0, 3.2], "richtung": 20, "ausdruck": "stolz"},
+        "lina": {"pos": [-1.6, 1.3, 0.2], "richtung": 30, "ausdruck": "wow"},
+        "tim": {"pos": [5.2, 1.5, -1.6], "richtung": -30, "ausdruck": "verwirrt"},
+        "ole": {"pos": [-3.6, 0.7, 1.8], "richtung": 40, "ausdruck": "wow"},
+        "lehrerin": {"pos": [-6.2, 1.0, -3.0], "richtung": 30, "ausdruck": "neutral"}
       },
       "requisiten": [
-        {
-          "id": "brot_maul2",
-          "typ": "pausenbrot",
-          "groesse": 1.7,
-          "an": "schulhund.hand_rechts"
-        },
-        {
-          "id": "netz3",
-          "typ": "schmetterlingsnetz",
-          "an": "lehrerin.hand_rechts"
-        }
+        {"id": "brot_maul2", "typ": "pausenbrot", "groesse": 1.7, "an": "schulhund.hand_rechts"},
+        {"id": "netz3", "typ": "schmetterlingsnetz", "an": "lehrerin.hand_rechts"}
       ],
       "aktionen": [
-        {
-          "wer": "ich",
-          "was": "schweben_zu",
-          "ziel": [
-            2.15,
-            0.75,
-            2.0
-          ],
-          "bis": "S13+0.45",
-          "drehen": 0,
-          "taumeln": 0.2
-        },
-        {
-          "wer": "freund",
-          "was": "schweben_zu",
-          "ziel": [
-            3.0,
-            0.5,
-            1.6
-          ],
-          "bis": "S13+0.45",
-          "drehen": 0,
-          "taumeln": 0.2
-        },
-        {
-          "wer": "freund",
-          "was": "schulterzucken",
-          "von": "S12~kommt+0.3",
-          "dauer": 1.2
-        },
-        {
-          "wer": "schulhund",
-          "was": "schweben_zu",
-          "ziel": [
-            0.7,
-            1.1,
-            3.2
-          ],
-          "bis": "S13+0.45",
-          "drehen": 0
-        },
-        {
-          "wer": "lina",
-          "was": "schweben_zu",
-          "ziel": [
-            -1.5,
-            1.4,
-            0.2
-          ],
-          "bis": "S13+0.45",
-          "drehen": 4
-        },
-        {
-          "wer": "tim",
-          "was": "schweben_zu",
-          "ziel": [
-            5.1,
-            1.6,
-            -1.6
-          ],
-          "bis": "S13+0.45",
-          "drehen": -4
-        },
-        {
-          "wer": "ole",
-          "was": "schweben_zu",
-          "ziel": [
-            -3.5,
-            0.8,
-            1.8
-          ],
-          "bis": "S13+0.45",
-          "drehen": 4
-        },
-        {
-          "wer": "lehrerin",
-          "was": "schweben_zu",
-          "ziel": [
-            -6.1,
-            1.1,
-            -3.0
-          ],
-          "bis": "S13+0.45",
-          "drehen": 0
-        },
-        {
-          "wer": "ich",
-          "ausdruck": "schock",
-          "von": "S13+0.05"
-        },
-        {
-          "wer": "freund",
-          "ausdruck": "schock",
-          "von": "S13+0.1"
-        },
-        {
-          "wer": "lehrerin",
-          "ausdruck": "schock",
-          "von": "S13+0.2"
-        },
-        {
-          "wer": "ich",
-          "was": "schweben_zu",
-          "ziel": [
-            26,
-            12,
-            -6
-          ],
-          "von": "S13+0.45",
-          "bis": "S14",
-          "drehen": 40,
-          "taumeln": 0.8
-        },
-        {
-          "wer": "freund",
-          "was": "schweben_zu",
-          "ziel": [
-            28,
-            15,
-            -8
-          ],
-          "von": "S13+0.45",
-          "bis": "S14",
-          "drehen": -35,
-          "taumeln": 0.8
-        },
-        {
-          "wer": "schulhund",
-          "was": "schweben_zu",
-          "ziel": [
-            25,
-            10,
-            -3
-          ],
-          "von": "S13+0.45",
-          "bis": "S14",
-          "drehen": 30
-        },
-        {
-          "wer": "lina",
-          "was": "schweben_zu",
-          "ziel": [
-            22,
-            15,
-            -9
-          ],
-          "von": "S13+0.45",
-          "bis": "S14",
-          "drehen": 45
-        },
-        {
-          "wer": "tim",
-          "was": "schweben_zu",
-          "ziel": [
-            30,
-            12,
-            -10
-          ],
-          "von": "S13+0.45",
-          "bis": "S14",
-          "drehen": -40
-        },
-        {
-          "wer": "ole",
-          "was": "schweben_zu",
-          "ziel": [
-            21,
-            13,
-            -3
-          ],
-          "von": "S13+0.45",
-          "bis": "S14",
-          "drehen": 50
-        },
-        {
-          "wer": "lehrerin",
-          "was": "schweben_zu",
-          "ziel": [
-            18,
-            16,
-            -9
-          ],
-          "von": "S13+0.45",
-          "bis": "S14",
-          "drehen": 30
-        }
+        {"wer": "ich", "was": "schweben_zu", "ziel": [2.15, 0.75, 2.0], "bis": "S13+0.45", "drehen": 0, "taumeln": 0.2},
+        {"wer": "freund", "was": "schweben_zu", "ziel": [3.0, 0.5, 1.6], "bis": "S13+0.45", "drehen": 0, "taumeln": 0.2},
+        {"wer": "freund", "was": "schulterzucken", "von": "S12~kommt+0.3", "dauer": 1.2},
+        {"wer": "schulhund", "was": "schweben_zu", "ziel": [0.7, 1.1, 3.2], "bis": "S13+0.45", "drehen": 0},
+        {"wer": "lina", "was": "schweben_zu", "ziel": [-1.5, 1.4, 0.2], "bis": "S13+0.45", "drehen": 4},
+        {"wer": "tim", "was": "schweben_zu", "ziel": [5.1, 1.6, -1.6], "bis": "S13+0.45", "drehen": -4},
+        {"wer": "ole", "was": "schweben_zu", "ziel": [-3.5, 0.8, 1.8], "bis": "S13+0.45", "drehen": 4},
+        {"wer": "lehrerin", "was": "schweben_zu", "ziel": [-6.1, 1.1, -3.0], "bis": "S13+0.45", "drehen": 0},
+        {"wer": "ich", "ausdruck": "schock", "von": "S13+0.05"},
+        {"wer": "freund", "ausdruck": "schock", "von": "S13+0.1"},
+        {"wer": "lehrerin", "ausdruck": "schock", "von": "S13+0.2"},
+        {"wer": "ich", "was": "schweben_zu", "ziel": [26, 12, -6], "von": "S13+0.45", "bis": "S14", "drehen": 40, "taumeln": 0.8},
+        {"wer": "freund", "was": "schweben_zu", "ziel": [28, 15, -8], "von": "S13+0.45", "bis": "S14", "drehen": -35, "taumeln": 0.8},
+        {"wer": "schulhund", "was": "schweben_zu", "ziel": [25, 10, -3], "von": "S13+0.45", "bis": "S14", "drehen": 30},
+        {"wer": "lina", "was": "schweben_zu", "ziel": [22, 15, -9], "von": "S13+0.45", "bis": "S14", "drehen": 45},
+        {"wer": "tim", "was": "schweben_zu", "ziel": [30, 12, -10], "von": "S13+0.45", "bis": "S14", "drehen": -40},
+        {"wer": "ole", "was": "schweben_zu", "ziel": [21, 13, -3], "von": "S13+0.45", "bis": "S14", "drehen": 50},
+        {"wer": "lehrerin", "was": "schweben_zu", "ziel": [18, 16, -9], "von": "S13+0.45", "bis": "S14", "drehen": 30}
       ],
       "effekte": [
-        {
-          "typ": "wind",
-          "von": "S13-0.1",
-          "bis": "S13~uns-0.35",
-          "richtung": 90,
-          "staerke": 1.3
-        }
+        {"typ": "wind", "von": "S13-0.1", "bis": "S13~uns-0.35", "richtung": 90, "staerke": 1.3}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              2.55,
-              4.6,
-              3.0
-            ],
-            "blick": [
-              2.55,
-              0.9,
-              1.8
-            ],
-            "fov": 50
-          },
-          "notiz": "kommt nicht mehr runter – alle schauen hoch (zu uns)"
-        },
-        {
-          "von": "S13",
-          "kamera": {
-            "pos": [
-              2.45,
-              1.25,
-              5.9
-            ],
-            "blick": [
-              2.55,
-              1.35,
-              1.8
-            ],
-            "fov": 44
-          },
-          "notiz": "der Wind pustet – wir fliegen aus dem Bild"
-        },
-        {
-          "von": "S13~uns",
-          "kamera": {
-            "pos": [
-              -1,
-              4.5,
-              17
-            ],
-            "pos_ende": [
-              6,
-              6.5,
-              16
-            ],
-            "blick": [
-              3,
-              2.5,
-              0
-            ],
-            "blick_ende": [
-              18,
-              9.0,
-              -4
-            ],
-            "fov": 56
-          },
-          "notiz": "alle fliegen aus dem Schulhof"
-        }
+        {"kamera": {"pos": [2.55, 4.6, 3.0], "blick": [2.55, 0.9, 1.8], "fov": 50}, "notiz": "kommt nicht mehr runter – alle schauen hoch (zu uns)"},
+        {"von": "S13", "kamera": {"pos": [2.45, 1.25, 5.9], "blick": [2.55, 1.35, 1.8], "fov": 44}, "notiz": "der Wind pustet – wir fliegen aus dem Bild"},
+        {"von": "S13~uns", "kamera": {"pos": [-1, 4.5, 17], "pos_ende": [6, 6.5, 16], "blick": [3, 2.5, 0], "blick_ende": [18, 9.0, -4], "fov": 56}, "notiz": "alle fliegen aus dem Schulhof"}
       ]
     },
     {
@@ -2382,311 +373,51 @@
       "ort": "stadt_luftbild",
       "licht": "goldene_stunde",
       "figuren": {
-        "ich": {
-          "pos": [
-            0,
-            30,
-            0
-          ],
-          "richtung": 15,
-          "ausdruck": "vertraeumt"
-        },
-        "freund": {
-          "pos": [
-            1.7,
-            30.6,
-            -1.2
-          ],
-          "richtung": -20,
-          "ausdruck": "lachen"
-        },
-        "lina": {
-          "pos": [
-            -1.8,
-            29.6,
-            -1.0
-          ],
-          "richtung": 25,
-          "ausdruck": "jubel"
-        },
-        "tim": {
-          "pos": [
-            3.4,
-            29.6,
-            -2.8
-          ],
-          "richtung": -35,
-          "ausdruck": "freude"
-        },
-        "schulhund": {
-          "pos": [
-            -1.0,
-            30.9,
-            1.2
-          ],
-          "richtung": 30,
-          "ausdruck": "stolz"
-        },
-        "opa": {
-          "spot": "liegestuhl_luft",
-          "ausdruck": "neutral"
-        }
+        "ich": {"pos": [0, 30, 0], "richtung": 15, "ausdruck": "vertraeumt"},
+        "freund": {"pos": [1.7, 30.6, -1.2], "richtung": -20, "ausdruck": "lachen"},
+        "lina": {"pos": [-1.8, 29.6, -1.0], "richtung": 25, "ausdruck": "jubel"},
+        "tim": {"pos": [3.4, 29.6, -2.8], "richtung": -35, "ausdruck": "freude"},
+        "schulhund": {"pos": [-1.0, 30.9, 1.2], "richtung": 30, "ausdruck": "stolz"},
+        "opa": {"spot": "liegestuhl_luft", "ausdruck": "neutral"}
       },
       "requisiten": [
-        {
-          "id": "brot3",
-          "typ": "pausenbrot",
-          "groesse": 1.7,
-          "an": "schulhund.hand_rechts"
-        },
-        {
-          "id": "stuhl",
-          "typ": "liegestuhl",
-          "spot": "liegestuhl_platz",
-          "richtung": -30
-        },
-        {
-          "id": "zeitung",
-          "typ": "zeitung",
-          "an": "opa.haende",
-          "titel": "DIENSTAGSBLATT"
-        }
+        {"id": "brot3", "typ": "pausenbrot", "groesse": 1.7, "an": "schulhund.hand_rechts"},
+        {"id": "stuhl", "typ": "liegestuhl", "spot": "liegestuhl_platz", "richtung": -30},
+        {"id": "zeitung", "typ": "zeitung", "an": "opa.haende", "titel": "DIENSTAGSBLATT"}
       ],
       "aktionen": [
-        {
-          "wer": "ich",
-          "was": "schweben_zu",
-          "ziel": [
-            0.6,
-            30.3,
-            0.4
-          ],
-          "bis": "S16",
-          "drehen": 4,
-          "taumeln": 0.45
-        },
-        {
-          "wer": "freund",
-          "was": "schweben_zu",
-          "ziel": [
-            2.2,
-            31.0,
-            -1.0
-          ],
-          "bis": "S16",
-          "drehen": -8
-        },
-        {
-          "wer": "lina",
-          "was": "schweben_zu",
-          "ziel": [
-            -1.4,
-            29.9,
-            -0.7
-          ],
-          "bis": "S16",
-          "drehen": 10
-        },
-        {
-          "wer": "tim",
-          "was": "schweben_zu",
-          "ziel": [
-            3.9,
-            29.8,
-            -2.4
-          ],
-          "bis": "S16",
-          "drehen": -10
-        },
-        {
-          "wer": "schulhund",
-          "was": "schweben_zu",
-          "ziel": [
-            -0.8,
-            31.1,
-            1.6
-          ],
-          "bis": "S16",
-          "drehen": 6
-        },
-        {
-          "wer": "ich",
-          "ausdruck": "wow",
-          "von": "S15"
-        },
-        {
-          "wer": "ich",
-          "was": "anschauen",
-          "ziel": "opa",
-          "von": "S15",
-          "dauer": 3.4
-        },
-        {
-          "wer": "freund",
-          "was": "anschauen",
-          "ziel": "opa",
-          "von": "S15+0.2",
-          "dauer": 3.2
-        },
-        {
-          "wer": "opa",
-          "was": "schweben",
-          "von": "S14",
-          "bis": "S16",
-          "hoehe": 0,
-          "drehen": 0,
-          "taumeln": 0.12,
-          "wippen": 0.05
-        },
-        {
-          "wer": "opa",
-          "was": "lesen",
-          "von": "S14",
-          "dauer": 6.4
-        }
+        {"wer": "ich", "was": "schweben_zu", "ziel": [0.6, 30.3, 0.4], "bis": "S16", "drehen": 4, "taumeln": 0.45},
+        {"wer": "freund", "was": "schweben_zu", "ziel": [2.2, 31.0, -1.0], "bis": "S16", "drehen": -8},
+        {"wer": "lina", "was": "schweben_zu", "ziel": [-1.4, 29.9, -0.7], "bis": "S16", "drehen": 10},
+        {"wer": "tim", "was": "schweben_zu", "ziel": [3.9, 29.8, -2.4], "bis": "S16", "drehen": -10},
+        {"wer": "schulhund", "was": "schweben_zu", "ziel": [-0.8, 31.1, 1.6], "bis": "S16", "drehen": 6},
+        {"wer": "ich", "ausdruck": "wow", "von": "S15"},
+        {"wer": "ich", "was": "anschauen", "ziel": "opa", "von": "S15", "dauer": 3.4},
+        {"wer": "freund", "was": "anschauen", "ziel": "opa", "von": "S15+0.2", "dauer": 3.2},
+        {"wer": "opa", "was": "schweben", "von": "S14", "bis": "S16", "hoehe": 0, "drehen": 0, "taumeln": 0.12, "wippen": 0.05},
+        {"wer": "opa", "was": "lesen", "von": "S14", "dauer": 6.4}
       ],
       "effekte": [
-        {
-          "typ": "blasen",
-          "pos": [
-            -0.75,
-            29.9,
-            0.8
-          ],
-          "von": "S14",
-          "dauer": 2.4,
-          "anzahl": 45,
-          "staerke": 1.4
-        },
-        {
-          "typ": "blasen",
-          "pos": [
-            1.25,
-            30.1,
-            -0.3
-          ],
-          "von": "S14+0.2",
-          "dauer": 2.2,
-          "anzahl": 30,
-          "staerke": 1.2
-        }
+        {"typ": "blasen", "pos": [-0.75, 29.9, 0.8], "von": "S14", "dauer": 2.4, "anzahl": 45, "staerke": 1.4},
+        {"typ": "blasen", "pos": [1.25, 30.1, -0.3], "von": "S14+0.2", "dauer": 2.2, "anzahl": 30, "staerke": 1.2}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              2.7,
-              31.2,
-              4.1
-            ],
-            "pos_ende": [
-              2.1,
-              31.0,
-              3.5
-            ],
-            "blick": [
-              0.4,
-              30.35,
-              -0.6
-            ],
-            "fov": 50
-          },
-          "uebergang": "weissblende",
-          "notiz": "wie Seifenblasen"
-        },
-        {
-          "von": "S14~durch",
-          "kamera": {
-            "pos": [
-              -14,
-              36,
-              26
-            ],
-            "pos_ende": [
-              -12,
-              35,
-              23
-            ],
-            "blick": [
-              1,
-              26,
-              -2
-            ],
-            "fov": 55
-          },
-          "notiz": "durch die ganze Stadt"
-        },
-        {
-          "von": "S15",
-          "kamera": {
-            "pos": [
-              4.6,
-              31.3,
-              3.4
-            ],
-            "pos_ende": [
-              11.6,
-              31.1,
-              2.8
-            ],
-            "blick": [
-              7.3,
-              30.6,
-              -2.3
-            ],
-            "blick_ende": [
-              9.2,
-              30.6,
-              -2.6
-            ],
-            "fov": 48
-          },
-          "notiz": "der Opa schwebt vorbei"
-        },
-        {
-          "von": "S15~liest",
-          "kamera": {
-            "preset": "nah",
-            "ziel": "opa",
-            "bewegung": "ranfahren"
-          }
-        }
+        {"kamera": {"pos": [2.7, 31.2, 4.1], "pos_ende": [2.1, 31.0, 3.5], "blick": [0.4, 30.35, -0.6], "fov": 50}, "uebergang": "weissblende", "notiz": "wie Seifenblasen"},
+        {"von": "S14~durch", "kamera": {"pos": [-14, 36, 26], "pos_ende": [-12, 35, 23], "blick": [1, 26, -2], "fov": 55}, "notiz": "durch die ganze Stadt"},
+        {"von": "S15", "kamera": {"pos": [4.6, 31.3, 3.4], "pos_ende": [11.6, 31.1, 2.8], "blick": [7.3, 30.6, -2.3], "blick_ende": [9.2, 30.6, -2.6], "fov": 48}, "notiz": "der Opa schwebt vorbei"},
+        {"von": "S15~liest", "kamera": {"preset": "nah", "ziel": "opa", "bewegung": "ranfahren"}}
       ]
     },
     {
       "id": "markt_elf",
       "von": "S16",
       "notiz": "Um Punkt elf: die Rathausuhr zeigt 11:00.",
-      "ort": {
-        "name": "marktplatz",
-        "uhrzeit": "11:00"
-      },
+      "ort": {"name": "marktplatz", "uhrzeit": "11:00"},
       "licht": "goldene_stunde",
-      "figuren": {},
+      "figuren": {
+      },
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              0,
-              14.9,
-              -8.8
-            ],
-            "pos_ende": [
-              0,
-              14.9,
-              -9.4
-            ],
-            "blick": [
-              0,
-              14.2,
-              -15.7
-            ],
-            "fov": 40,
-            "bewegung": "statisch"
-          },
-          "uebergang": "weissblitz",
-          "notiz": "Uhr 11:00 groß"
-        }
+        {"kamera": {"pos": [0, 14.9, -8.8], "pos_ende": [0, 14.9, -9.4], "blick": [0, 14.2, -15.7], "fov": 40, "bewegung": "statisch"}, "uebergang": "weissblitz", "notiz": "Uhr 11:00 groß"}
       ]
     },
     {
@@ -2696,64 +427,16 @@
       "ort": "stadt_luftbild",
       "licht": "goldene_stunde",
       "figuren": {
-        "ich": {
-          "pos": [
-            0,
-            30,
-            0
-          ],
-          "richtung": 0,
-          "ausdruck": "panik"
-        },
-        "freund": {
-          "pos": [
-            1.8,
-            30.4,
-            -1.4
-          ],
-          "richtung": -10,
-          "ausdruck": "schock"
-        }
+        "ich": {"pos": [0, 30, 0], "richtung": 0, "ausdruck": "panik"},
+        "freund": {"pos": [1.8, 30.4, -1.4], "richtung": -10, "ausdruck": "schock"}
       },
       "aktionen": [
-        {
-          "wer": "ich",
-          "was": "schweben_zu",
-          "ziel": [
-            0,
-            29.9,
-            0
-          ],
-          "bis": "S17",
-          "drehen": 0,
-          "taumeln": 0.2
-        },
-        {
-          "wer": "ich",
-          "was": "haende_hoch",
-          "von": "S16~Schwerkraft+0.2",
-          "dauer": 1.2
-        },
-        {
-          "wer": "freund",
-          "was": "schweben_zu",
-          "ziel": [
-            1.8,
-            30.2,
-            -1.4
-          ],
-          "bis": "S17",
-          "drehen": 0
-        }
+        {"wer": "ich", "was": "schweben_zu", "ziel": [0, 29.9, 0], "bis": "S17", "drehen": 0, "taumeln": 0.2},
+        {"wer": "ich", "was": "haende_hoch", "von": "S16~Schwerkraft+0.2", "dauer": 1.2},
+        {"wer": "freund", "was": "schweben_zu", "ziel": [1.8, 30.2, -1.4], "bis": "S17", "drehen": 0}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "preset": "gross",
-            "ziel": "ich",
-            "bewegung": "schnell_ran"
-          }
-        }
+        {"kamera": {"preset": "gross", "ziel": "ich", "bewegung": "schnell_ran"}}
       ]
     },
     {
@@ -2763,389 +446,67 @@
       "ort": "freibad",
       "licht": "goldene_stunde",
       "figuren": {
-        "ich": {
-          "pos": [
-            -0.5,
-            2.6,
-            -3.0
-          ],
-          "richtung": 0,
-          "ausdruck": "schock"
-        },
-        "freund": {
-          "pos": [
-            1.35,
-            2.8,
-            -4.1
-          ],
-          "richtung": -10,
-          "ausdruck": "schock"
-        },
-        "lina": {
-          "pos": [
-            -1.2,
-            2.9,
-            -4.3
-          ],
-          "richtung": 15,
-          "ausdruck": "schock"
-        },
-        "tim": {
-          "pos": [
-            2.9,
-            3.0,
-            -5.4
-          ],
-          "richtung": -20,
-          "ausdruck": "schock"
-        },
-        "lehrerin": {
-          "pos": [
-            0.4,
-            3.2,
-            -6.2
-          ],
-          "richtung": 0,
-          "ausdruck": "schock"
-        },
-        "schulhund": {
-          "pos": [
-            -2.6,
-            2.7,
-            -6.6
-          ],
-          "richtung": 20,
-          "ausdruck": "schock"
-        }
+        "ich": {"pos": [-0.5, 2.6, -3.0], "richtung": 0, "ausdruck": "schock"},
+        "freund": {"pos": [1.35, 2.8, -4.1], "richtung": -10, "ausdruck": "schock"},
+        "lina": {"pos": [-1.2, 2.9, -4.3], "richtung": 15, "ausdruck": "schock"},
+        "tim": {"pos": [2.9, 3.0, -5.4], "richtung": -20, "ausdruck": "schock"},
+        "lehrerin": {"pos": [0.4, 3.2, -6.2], "richtung": 0, "ausdruck": "schock"},
+        "schulhund": {"pos": [-2.6, 2.7, -6.6], "richtung": 20, "ausdruck": "schock"}
       },
       "requisiten": [
-        {
-          "id": "brot4",
-          "typ": "pausenbrot",
-          "groesse": 1.7,
-          "an": "schulhund.hand_rechts"
-        },
-        {
-          "id": "netz4",
-          "typ": "schmetterlingsnetz",
-          "an": "lehrerin.hand_rechts"
-        }
+        {"id": "brot4", "typ": "pausenbrot", "groesse": 1.7, "an": "schulhund.hand_rechts"},
+        {"id": "netz4", "typ": "schmetterlingsnetz", "an": "lehrerin.hand_rechts"}
       ],
       "aktionen": [
-        {
-          "wer": "ich",
-          "was": "landen",
-          "art": "plumps",
-          "ziel": [
-            -0.5,
-            0,
-            -3.0
-          ],
-          "wasser": -0.12,
-          "von": "S17+0.1",
-          "dauer": 1.2
-        },
-        {
-          "wer": "freund",
-          "was": "landen",
-          "art": "plumps",
-          "ziel": [
-            1.35,
-            0,
-            -4.1
-          ],
-          "wasser": -0.12,
-          "von": "S17+0.1",
-          "dauer": 1.2
-        },
-        {
-          "wer": "lina",
-          "was": "landen",
-          "art": "plumps",
-          "ziel": [
-            -1.2,
-            0,
-            -4.3
-          ],
-          "wasser": -0.12,
-          "von": "S17+0.1",
-          "dauer": 1.2
-        },
-        {
-          "wer": "tim",
-          "was": "landen",
-          "art": "plumps",
-          "ziel": [
-            2.9,
-            0,
-            -5.4
-          ],
-          "wasser": -0.12,
-          "von": "S17+0.1",
-          "dauer": 1.2
-        },
-        {
-          "wer": "lehrerin",
-          "was": "landen",
-          "art": "plumps",
-          "ziel": [
-            0.4,
-            0,
-            -6.2
-          ],
-          "wasser": -0.12,
-          "von": "S17+0.1",
-          "dauer": 1.2
-        },
-        {
-          "wer": "schulhund",
-          "was": "landen",
-          "art": "plumps",
-          "ziel": [
-            -2.6,
-            0,
-            -6.6
-          ],
-          "wasser": -0.12,
-          "von": "S17+0.1",
-          "dauer": 1.2
-        },
-        {
-          "wer": "ich",
-          "ausdruck": "erleichtert",
-          "von": "S18"
-        },
-        {
-          "wer": "ich",
-          "ausdruck": "lachen",
-          "von": "S18+0.45"
-        },
-        {
-          "wer": "freund",
-          "ausdruck": "lachen",
-          "von": "S18"
-        },
-        {
-          "wer": "lina",
-          "ausdruck": "jubel",
-          "von": "S18"
-        },
-        {
-          "wer": "tim",
-          "ausdruck": "traenen_lachen",
-          "von": "S18"
-        },
-        {
-          "wer": "lehrerin",
-          "ausdruck": "verwirrt",
-          "von": "S18"
-        },
-        {
-          "wer": "schulhund",
-          "ausdruck": "stolz",
-          "von": "S18"
-        },
-        {
-          "wer": "schulhund",
-          "was": "paddeln_zu",
-          "ziel": [
-            -2.3,
-            0,
-            -5.4
-          ],
-          "wasser": -0.12,
-          "ende_richtung": 15,
-          "von": "S19~Hund-0.3",
-          "bis": "S20"
-        }
+        {"wer": "ich", "was": "landen", "art": "plumps", "ziel": [-0.5, 0, -3.0], "wasser": -0.12, "von": "S17+0.1", "dauer": 1.2},
+        {"wer": "freund", "was": "landen", "art": "plumps", "ziel": [1.35, 0, -4.1], "wasser": -0.12, "von": "S17+0.1", "dauer": 1.2},
+        {"wer": "lina", "was": "landen", "art": "plumps", "ziel": [-1.2, 0, -4.3], "wasser": -0.12, "von": "S17+0.1", "dauer": 1.2},
+        {"wer": "tim", "was": "landen", "art": "plumps", "ziel": [2.9, 0, -5.4], "wasser": -0.12, "von": "S17+0.1", "dauer": 1.2},
+        {"wer": "lehrerin", "was": "landen", "art": "plumps", "ziel": [0.4, 0, -6.2], "wasser": -0.12, "von": "S17+0.1", "dauer": 1.2},
+        {"wer": "schulhund", "was": "landen", "art": "plumps", "ziel": [-2.6, 0, -6.6], "wasser": -0.12, "von": "S17+0.1", "dauer": 1.2},
+        {"wer": "ich", "ausdruck": "erleichtert", "von": "S18"},
+        {"wer": "ich", "ausdruck": "lachen", "von": "S18+0.45"},
+        {"wer": "freund", "ausdruck": "lachen", "von": "S18"},
+        {"wer": "lina", "ausdruck": "jubel", "von": "S18"},
+        {"wer": "tim", "ausdruck": "traenen_lachen", "von": "S18"},
+        {"wer": "lehrerin", "ausdruck": "verwirrt", "von": "S18"},
+        {"wer": "schulhund", "ausdruck": "stolz", "von": "S18"},
+        {"wer": "schulhund", "was": "paddeln_zu", "ziel": [-2.3, 0, -5.4], "wasser": -0.12, "ende_richtung": 15, "von": "S19~Hund-0.3", "bis": "S20"}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              0,
-              12.0,
-              0.2
-            ],
-            "blick": [
-              0,
-              0,
-              -4.4
-            ],
-            "fov": 52
-          },
-          "notiz": "von oben: alle landen gleichzeitig"
-        },
-        {
-          "von": "S18",
-          "kamera": {
-            "pos": [
-              -0.3,
-              1.3,
-              0.9
-            ],
-            "pos_ende": [
-              -0.3,
-              1.25,
-              0.6
-            ],
-            "blick": [
-              -0.15,
-              -0.75,
-              -4.0
-            ],
-            "fov": 60
-          },
-          "notiz": "zum Glück im Schwimmbad – alle lachen"
-        },
-        {
-          "von": "S19",
-          "kamera": {
-            "pos": [
-              0.2,
-              1.05,
-              -2.7
-            ],
-            "pos_ende": [
-              0.2,
-              1.0,
-              -3.0
-            ],
-            "blick": [
-              0.35,
-              -0.3,
-              -6.2
-            ],
-            "fov": 50
-          },
-          "notiz": "sogar die Lehrerin"
-        },
-        {
-          "von": "S19~Hund",
-          "kamera": {
-            "pos": [
-              -1.7,
-              0.8,
-              -2.8
-            ],
-            "pos_ende": [
-              -1.75,
-              0.75,
-              -3.05
-            ],
-            "blick": [
-              -2.35,
-              -0.25,
-              -5.5
-            ],
-            "fov": 46
-          },
-          "notiz": "und der Hund mit meinem Brot"
-        }
+        {"kamera": {"pos": [0, 12.0, 0.2], "blick": [0, 0, -4.4], "fov": 52}, "notiz": "von oben: alle landen gleichzeitig"},
+        {"von": "S18", "kamera": {"pos": [-0.3, 1.3, 0.9], "pos_ende": [-0.3, 1.25, 0.6], "blick": [-0.15, -0.75, -4.0], "fov": 60}, "notiz": "zum Glück im Schwimmbad – alle lachen"},
+        {"von": "S19", "kamera": {"pos": [0.2, 1.05, -2.7], "pos_ende": [0.2, 1.0, -3.0], "blick": [0.35, -0.3, -6.2], "fov": 50}, "notiz": "sogar die Lehrerin"},
+        {"von": "S19~Hund", "kamera": {"pos": [-1.7, 0.8, -2.8], "pos_ende": [-1.75, 0.75, -3.05], "blick": [-2.35, -0.25, -5.5], "fov": 46}, "notiz": "und der Hund mit meinem Brot"}
       ]
     },
     {
       "id": "naechster_dienstag",
       "von": "S20",
       "notiz": "Nächsten Dienstag: mit Schwimmbrille, Schwimmring und Schwimmflügeln in Mathe; die anderen staunen.",
-      "ort": {
-        "name": "klassenzimmer",
-        "uhrzeit": "9:59",
-        "hefte": true
-      },
+      "ort": {"name": "klassenzimmer", "uhrzeit": "9:59", "hefte": true},
       "licht": "morgen",
       "figuren": {
-        "ich_bade": {
-          "pos": [
-            1.1,
-            0,
-            -0.75
-          ],
-          "richtung": 180,
-          "ausdruck": "grinsen",
-          "blick": "kamera"
-        },
-        "lina": {
-          "spot": "platz_3",
-          "ausdruck": "kichern",
-          "blick": "ich_bade"
-        },
-        "freund": {
-          "spot": "platz_4",
-          "ausdruck": "verwirrt",
-          "blick": "ich_bade"
-        },
-        "tim": {
-          "spot": "platz_5",
-          "ausdruck": "wow",
-          "blick": "ich_bade"
-        },
-        "ole": {
-          "spot": "platz_6",
-          "ausdruck": "lachen",
-          "blick": "ich_bade"
-        }
+        "ich_bade": {"pos": [1.1, 0, -0.75], "richtung": 180, "ausdruck": "grinsen", "blick": "kamera"},
+        "lina": {"spot": "platz_3", "ausdruck": "kichern", "blick": "ich_bade"},
+        "freund": {"spot": "platz_4", "ausdruck": "verwirrt", "blick": "ich_bade"},
+        "tim": {"spot": "platz_5", "ausdruck": "wow", "blick": "ich_bade"},
+        "ole": {"spot": "platz_6", "ausdruck": "lachen", "blick": "ich_bade"}
       },
       "texte": [
-        {
-          "flaeche": "tafel",
-          "text": "DIENSTAG   MATHE   9 · 6 = ?"
-        }
+        {"flaeche": "tafel", "text": "DIENSTAG   MATHE   9 · 6 = ?"}
       ],
       "aktionen": [
-        {
-          "wer": "ich_bade",
-          "ausdruck": "zwinkern",
-          "von": "S20~Schwimmbrille"
-        },
-        {
-          "wer": "ich_bade",
-          "was": "haende_hoch",
-          "von": "S20+0.2",
-          "dauer": 1.3
-        }
+        {"wer": "ich_bade", "ausdruck": "zwinkern", "von": "S20~Schwimmbrille"},
+        {"wer": "ich_bade", "was": "haende_hoch", "von": "S20+0.2", "dauer": 1.3}
       ],
       "einstellungen": [
-        {
-          "kamera": {
-            "pos": [
-              1.1,
-              1.2,
-              -3.3
-            ],
-            "pos_ende": [
-              1.1,
-              1.12,
-              -2.25
-            ],
-            "blick": [
-              1.1,
-              0.8,
-              -0.75
-            ],
-            "blick_ende": [
-              1.1,
-              0.98,
-              -0.75
-            ],
-            "fov": 50,
-            "easing": "sanft"
-          }
-        }
+        {"kamera": {"pos": [1.1, 1.2, -3.3], "pos_ende": [1.1, 1.12, -2.25], "blick": [1.1, 0.8, -0.75], "blick_ende": [1.1, 0.98, -0.75], "fov": 50, "easing": "sanft"}}
       ],
       "effekte": [
-        {
-          "typ": "funkeln",
-          "an": "ich_bade.kopf",
-          "von": "S20~Schwimmbrille",
-          "dauer": 1.2,
-          "staerke": 0.8
-        }
+        {"typ": "funkeln", "an": "ich_bade.kopf", "von": "S20~Schwimmbrille", "dauer": 1.2, "staerke": 0.8}
       ]
     }
   ],
-  "ende": {
-    "uebergang": "schwarzblende",
-    "dauer": 0.8
-  }
+  "ende": {"uebergang": "schwarzblende", "dauer": 0.8}
 }

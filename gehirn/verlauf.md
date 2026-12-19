@@ -20,3 +20,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-19 22:20 UTC: Besitzer hat neue Animations-Ideen gefunden und möchte künftig Higgsfield nutzen – gemeinsam anschauen, wenn er zu Hause ist
 - 2026-12-19 22:25 UTC: 3 Beispielvideos für Anime-Kämpfe analysiert, Konzept mit 8 eigenen Kämpfern und 4 Duellen in gehirn/anime-kaempfe.md
 - 2026-12-19 22:28 UTC: Besitzer will alles auf einmal fertig zum Ansehen: Trend-Recherche gestartet; danach Trend-Videos + Klötzchen-Anime-Kampf-Prototyp; Kopieren fremder Videos abgelehnt (nur Trend-Formate)
+- 2026-12-19 23:20 UTC: Trend-Recherche fertig (gehirn/trends.md): eigenes Format „In dieser Stadt … außer mir“ ist gerade Trend; neue Varianten H-I, G11, T7 aufgenommen

@@ -25,6 +25,7 @@ nichts für schablonenhafte, sich wiederholende Videos – `studio/FORMAT.md` §
 | G8 | Tier stellt alles auf den Kopf (Würfel) | Würfel wird aus Versehen Bürgermeister |
 | G9 | Termin/Feiertag (nur im Zeitfenster) | Geschenk, Silvester-Zauber |
 | G10 | Zweiteiler (beide Teile vorher fertig) | Pia niest (Teil 1/2, Teil 2/2) |
+| G11 | Duell-Parodie: ernster Kampf-Aufbau, lustige Auflösung (Trend, gehirn/trends.md) | Schneeball-Duell, Wolf gegen Oma |
 
 ## H – Hook (erster Satz, Sekunde 0–2, höchstens 10 Silben) – `studio/FORMAT.md` §4
 | Kürzel | Formel | Beispiel |
@@ -37,6 +38,7 @@ nichts für schablonenhafte, sich wiederholende Videos – `studio/FORMAT.md` §
 | H-F | Was wäre, wenn (sparsam) | „Was wäre, wenn Katzen bellen?“ |
 | H-G | Ich-Satz mit verrücktem Ding | „Mein Haustier ist ein Kühlschrank.“ |
 | H-H | Zeitpunkt + Ereignis | „Dienstag um zehn, alle schweben.“ |
+| H-I | Stadt-Regel mit „Alle – außer mir“ (Trend 12/2026, eigene Umsetzung) | „Bei uns malt man mit Atemwolken.“ → „Alle. Außer mir.“ |
 
 ## A – Aufbau
 | Kürzel | Bogen |
@@ -86,7 +88,7 @@ höchstens 3–4 pro Video)
 
 ## T – Titel – `studio/FORMAT.md` §10
 T1 „Was wäre, wenn …?“ · T2 „Bei uns …“ · T3 „Wer hat …?“ · T4 „<Figur> und <Problem>“ · T5 „Mein … ist ein …“ ·
-T6 „… (Teil 1/2)“
+T6 „… (Teil 1/2)“ · T7 „Warum …?“
 
 ## B – Beschreibung
 B1 neugierig machender Satz · B2 echte Frage an die Zuschauer (nur ohne „Für Kinder“) – immer mit dem Pflichtsatz
