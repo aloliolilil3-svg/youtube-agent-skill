@@ -39,7 +39,7 @@
 ## Offen / wartet auf den Besitzer
 - Neue Animations-Ideen des Besitzers + das Werkzeug **Higgsfield** (KI-Video) gemeinsam anschauen, wenn er zu Hause
   ist: Konto, Kosten pro Video, Nutzungsrechte/kommerzielle Nutzung, gleichbleibende Figuren, ob es eine
-  Schnittstelle für den Autopiloten gibt.
+  Schnittstelle für den Autopiloten gibt. Konzept, Analyse der 3 Beispiele und eigene Kämpfer: `gehirn/anime-kaempfe.md`.
 - Google verbinden (zusammen, später).
 - Entscheidung „Für Kinder“: ja oder nein (nur er entscheidet).
 

@@ -17,6 +17,7 @@ mindmap
       Aufbau
       Enden
       Serie Eckhausen
+      Anime-Kämpfe geplant
     Produktion
       Geschichte schreiben
       Stimme
@@ -58,6 +59,7 @@ mindmap
   - Hook-Formeln → `studio/FORMAT.md` §4, [varianten.md](varianten.md) H
   - Enden (Wendung, Loop, ehrlicher Teil 2) → `studio/FORMAT.md` §8, [varianten.md](varianten.md) E
 - **Serie Eckhausen** – Stadt, Figuren, Running Gags → `studio/FORMAT.md` §9, [varianten.md](varianten.md) F
+- **Anime-Kämpfe** (geplant, mit Higgsfield; nur eigene Kämpfer) → [anime-kaempfe.md](anime-kaempfe.md)
 
 ## 3. Produktion (ein Video, Schritt für Schritt)
 1. **Geschichte schreiben** → `studio/DAILY.md`, `studio/FORMAT.md`; Varianten G, H, A, E, F

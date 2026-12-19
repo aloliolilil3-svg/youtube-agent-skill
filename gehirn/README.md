@@ -13,6 +13,7 @@ neu herauszufinden oder doppelt zu machen. Es wird nach jedem erfolgreichen Schr
 |---|---|---|
 | [KARTE.md](KARTE.md) | **Gedankenkarte** vom Großen zum Kleinen – wo welches Wissen liegt | gepflegt |
 | [varianten.md](varianten.md) | **Viele Varianten für jeden Schritt** (Typ, Hook, Aufbau, Ende, Figur, Ort, Licht, Kamera …) und Notfall-Varianten | ergänzt und bewertet |
+| [anime-kaempfe.md](anime-kaempfe.md) | Geplantes Format „Anime-Kämpfe“: Analyse der Beispiele, eigene Kämpfer, Duelle, offene Fragen (Higgsfield) | gepflegt |
 | [stand.md](stand.md) | Wo wir gerade stehen, was als Nächstes kommt, was offen ist | nach jedem Schritt neu geschrieben |
 | [entscheidungen.md](entscheidungen.md) | Was entschieden wurde und warum (mit Datum) | ergänzt |
 | [gelernt.md](gelernt.md) | Erfahrungen, Fallen und ihre Lösungen | ergänzt |
