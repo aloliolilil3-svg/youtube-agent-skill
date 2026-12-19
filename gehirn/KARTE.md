@@ -1,0 +1,91 @@
+# Gedankenkarte – vom Großen zum Kleinen
+
+Die Mitte ist der Kanal. Jeder Ast wird nach außen kleiner; am Ende jedes Astes steht, **wo** das Wissen liegt.
+Für jeden Arbeitsschritt gibt es viele **Varianten**: [varianten.md](varianten.md).
+
+```mermaid
+mindmap
+  root((Rryum))
+    Ziel
+      Kanal selbstständig führen
+      Verrückte eigene Geschichten
+      Für alle, auch Kinder
+    Inhalte
+      Ideen-Liste
+      Geschichtentypen
+      Hook-Formeln
+      Aufbau
+      Enden
+      Serie Eckhausen
+    Produktion
+      Geschichte schreiben
+      Stimme
+      Drehbuch
+      Animation
+      Schnitt und Untertitel
+      Kontrolle
+    Veröffentlichung
+      Übergabe an den Besitzer
+      Upload nach Google-Verbindung
+      Titel Beschreibung Hashtags
+    Lernen
+      Zahlen aus YouTube Studio
+      Varianten bewerten
+      Gedankenkarte pflegen
+    Betrieb
+      Täglicher Lauf
+      Sicherung
+      Nutzungslimit
+      Tests
+    Besitzer
+      Einfache Sprache
+      Ein Schritt auf einmal
+      Google später gemeinsam
+```
+
+## 1. Ziel
+- **Kanal selbstständig führen** – so viel wie möglich ohne den Besitzer → [stand.md](stand.md), `CLAUDE.md`
+- **Verrückte, eigene Geschichten**, lustig, für alle und besonders Kinder → `studio/FORMAT.md` §1
+- **Nichts kopieren**, ehrliche Angaben → [entscheidungen.md](entscheidungen.md)
+
+## 2. Inhalte
+- **Ideen**
+  - Ideen-Liste mit Terminen (Idee 01 bis 23.12., Idee 07 28.–31.12.) → `studio/ideen.md`
+  - Neue Ideen erfinden aus Geschichtentyp × Hook × Ende → [varianten.md](varianten.md) G, H, E
+- **Geschichte**
+  - Länge und Wortbudget → `studio/FORMAT.md` §2
+  - Beats mit Sekunden → `studio/FORMAT.md` §3
+  - Hook-Formeln → `studio/FORMAT.md` §4, [varianten.md](varianten.md) H
+  - Enden (Wendung, Loop, ehrlicher Teil 2) → `studio/FORMAT.md` §8, [varianten.md](varianten.md) E
+- **Serie Eckhausen** – Stadt, Figuren, Running Gags → `studio/FORMAT.md` §9, [varianten.md](varianten.md) F
+
+## 3. Produktion (ein Video, Schritt für Schritt)
+1. **Geschichte schreiben** → `studio/DAILY.md`, `studio/FORMAT.md`; Varianten G, H, A, E, F
+2. **Stimme** (kostenlos, Piper) → `studio/tts.py`; Varianten V; Ausspracheprobleme → [gelernt.md](gelernt.md)
+3. **Drehbuch** (ein Satz = ein Bild) → `studio/anim/DREHBUCH.md`, `studio/anim/KATALOG.md`; Varianten O, L, K
+4. **Animation rendern** → `node studio/anim/render.cjs`
+5. **Schnitt + Untertitel Wort für Wort** → `studio/make_video.py`, `studio/FORMAT.md` §6
+6. **Kontrolle** (Bilder ansehen, Zeiten, Ton) → `studio/DAILY.md`, `studio/FORMAT.md` §15
+- Wenn ein Schritt scheitert → [varianten.md](varianten.md) N (Notfall-Varianten)
+
+## 4. Veröffentlichung
+- **Übergabe** (ohne Google): Video an den Besitzer, er lädt per YouTube-App hoch → `studio/uebergabe.py`
+- **Upload** (nach Google-Verbindung) → `studio/upload.py`, `studio/GOOGLE-VERBINDEN.md`
+- **Titel, Beschreibung, Hashtags** → `studio/FORMAT.md` §10, [varianten.md](varianten.md) T, B, #
+- **„Für Kinder“** entscheidet nur der Besitzer → `studio/FORMAT.md` §13
+
+## 5. Lernen
+- **Zahlen** (Screenshots aus YouTube Studio, später automatisch) → `studio/FORMAT.md` §14, `studio/reports/`
+- **Varianten bewerten** (gut / mittel / schwach, immer nur eine Sache ändern) → [varianten.md](varianten.md)
+- **Erfahrungen** festhalten → [gelernt.md](gelernt.md); Entscheidungen → [entscheidungen.md](entscheidungen.md)
+
+## 6. Betrieb
+- **Täglicher Lauf** in der festen Sitzung „Rryum Tageslauf“ → `studio/DAILY.md`, [anleitungen.md](anleitungen.md)
+- **Sicherung** nach jedem Schritt → `studio/sicherung.sh`, [anleitungen.md](anleitungen.md)
+- **Nutzungslimit** → vorher sichern, danach mit dem gesicherten Stand weitermachen → [gelernt.md](gelernt.md)
+- **Tests** vor jedem Commit nach main → [anleitungen.md](anleitungen.md)
+
+## 7. Besitzer
+- Einfache Sprache, keine Fachbegriffe, ein Schritt auf einmal, wenig Diskussion → [gelernt.md](gelernt.md)
+- Google verbinden **gemeinsam**, wenn er „Ich bin zuhause“ schreibt → [anleitungen.md](anleitungen.md)
+- Schlüssel nie im Chat, nie im Repository → `CLAUDE.md`

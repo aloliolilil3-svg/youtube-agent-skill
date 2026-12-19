@@ -16,3 +16,19 @@ Computerstimme und großen Untertiteln. Alles dafür liegt in `studio/`.
 - Nie `work/` oder `gameplay/` committen, nie force-pushen.
 - `skills/`, `dist/` und `.claude-plugin/` sind die YouTube-Skills dieses Plugins – beim
   Tageslauf nicht anfassen.
+
+## Working preferences
+
+- Beim Start jeder Sitzung lädt `.claude/hooks/session-start.sh` das Arbeitsgehirn automatisch von GitHub
+  (zeigt `gehirn/stand.md` und meldet neuere, noch nicht übernommene Sicherungszweige `arbeit/*`). Meldet es eine
+  neuere Sicherung: zuerst diesen Stand holen und dort weitermachen.
+- Nach jedem erfolgreichen Arbeitsschritt sofort sichern: fertige, geprüfte Arbeit per Commit + Push
+  nach `main`; unfertige Zwischenstände mit `bash studio/sicherung.sh arbeit/<thema>` auf einen
+  Sicherungszweig (ändert nichts am Arbeitsstand). Nach einem Nutzungslimit oder Abbruch zuerst diesen
+  Stand holen und genau dort weitermachen – nichts doppelt machen.
+- Arbeitsgehirn `gehirn/` (Gedankenkarte `gehirn/KARTE.md`, vom Großen zum Kleinen): zu Beginn jeder Sitzung
+  `gehirn/stand.md` lesen; nach jedem erfolgreichen Schritt `gehirn/stand.md` neu schreiben und Entscheidungen,
+  Erfahrungen und Verlauf mit `python3 studio/gehirn.py …` eintragen. Nie Schlüssel oder private Daten dort.
+- Für jeden Schritt viele Varianten nutzen (`gehirn/varianten.md`): jedes Video anders zusammensetzen, die
+  Kürzel in den Verlauf schreiben, vorher `python3 studio/gehirn.py varianten <Kürzel>` prüfen; nach den Zahlen
+  Varianten bewerten und neue ergänzen.

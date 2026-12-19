@@ -1,0 +1,17 @@
+# Verlauf
+
+Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
+
+- 2026-12-18: Repository mit 11 YouTube-Skills, Plugin-Dateien und ZIPs aufgebaut.
+- 2026-12-18: Autopilot (Trends, Stimme, Schnitt, Upload, Statistik, Tagesablauf) gebaut und geprüft; geplanter Tageslauf angelegt.
+- 2026-12-19 12:44 UTC: Erster geplanter Tageslauf lief ohne Repo-Zugriff und ohne Schlüssel – kein Video.
+- 2026-12-19: Roblox-Studio-Weg (Szenenpläne, Skill, Baukasten) gebaut – jetzt nur optional.
+- 2026-12-19: Kostenlose Stimme eingebaut (Piper, thorsten-medium, CC0).
+- 2026-12-19: Beispielvideo analysiert, Recherche abgeschlossen, Regelbuch FORMAT.md und Ideen-Liste geschrieben.
+- 2026-12-19: Geschichten 008 „Möbel-Haustier“ und 009 „Schwerkraft-Dienstag“ geschrieben.
+- 2026-12-19: Google-Anleitung als Seite für den Besitzer erstellt, DATENSCHUTZ.md auf main.
+- 2026-12-19: Feste Tageslauf-Sitzung „Rryum Tageslauf“ getestet (Repo, API, Push ok); alter Auftrag pausiert.
+- 2026-12-19: Animations-Kern fertig (35 Tests).
+- 2026-12-19: Sicherung (`studio/sicherung.sh`, Zweig arbeit/animation-wip) und Arbeitsgehirn eingerichtet.
+- 2026-12-19 19:04 UTC: Gedankenkarte (gehirn/KARTE.md) und Varianten für jeden Schritt (gehirn/varianten.md) eingerichtet, inkl. Abwechslungs-Prüfung
+- 2026-12-19 22:17 UTC: Sitzungsstart-Hook (.claude/hooks/session-start.sh) eingerichtet: lädt das Gehirn, meldet neuere Sicherungen, richtet npm-Pakete und kostenlose Stimme ein

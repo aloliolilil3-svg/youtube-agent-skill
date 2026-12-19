@@ -1,0 +1,21 @@
+# Entscheidungen
+
+Neueste unten. Format: `- JJJJ-MM-TT: Entscheidung – Grund`.
+
+- 2026-12-18: Eigenes Skill-Plugin gebaut (11 YouTube-Skills) – das gewünschte fremde Repository gab es nicht.
+- 2026-12-18: Nie fremde Videos herunterladen, kopieren oder hochladen; von anderen Kanälen nur Metadaten – Urheberrecht und Plattformregeln.
+- 2026-12-18: Schlüssel nur in den Einstellungen der Cloud-Umgebung, nie im Chat oder im Repository – Sicherheit.
+- 2026-12-19: Hauptformat sind animierte Klötzchen-Geschichten wie das Beispiel des Besitzers, kein Gameplay – ausdrücklicher Wunsch.
+- 2026-12-19: Animationen entstehen vollautomatisch in der Cloud mit einer eigenen Three.js-Engine (Headless-Chromium) – kostenlos, ohne PC, gleiche Figuren in jedem Bild.
+- 2026-12-19: Vorerst keine KI-Video-Apps – kosten pro Video, inkonsistente Figuren; erst das Ergebnis der eigenen Engine ansehen.
+- 2026-12-19: Kostenlose Stimme Piper „de_DE-thorsten-medium“ – CC0 durchgehend; „thorsten-high“ baut auf einem nicht frei lizenzierten Modell auf; Google-Stimme bräuchte Kreditkarte.
+- 2026-12-19: Standard-Stimme ist kostenlos (config „stimme“: „kostenlos“) – ein YouTube-Schlüssel allein darf die Stimme nicht auf Google umschalten.
+- 2026-12-19: Bis Google verbunden ist, Übergabe-Modus: Video an den Besitzer, er lädt per YouTube-App hoch – die Google-Einrichtung war ihm zu schwer; später machen wir sie zusammen.
+- 2026-12-19: Täglicher Lauf feuert in die feste Sitzung „Rryum Tageslauf“ – frische Sitzungen pro Lauf hatten keinen Repo-Zugriff.
+- 2026-12-19: Geschichten eigen, verrückt, lustig, kinderfreundlich; Serie in der Stadt „Eckhausen“ (FORMAT.md) – Wunsch des Besitzers + Analyse.
+- 2026-12-19: Ehrliche Hashtags (#animation …), kein #roblox – die Videos sind keine Roblox-Aufnahmen.
+- 2026-12-19: „Für Kinder“ entscheidet nur der Besitzer – rechtliche Angabe; ändert Kommentare und Werbung.
+- 2026-12-19: Erste Videos: 008 „Möbel-Haustier“, 009 „Schwerkraft-Dienstag“ – Wahl des Besitzers.
+- 2026-12-19: Roblox-Studio-Szenen bleiben nur optional – der Besitzer will nichts am PC bauen.
+- 2026-12-19: Nach jedem erfolgreichen Schritt sichern und dieses Arbeitsgehirn pflegen – Wunsch des Besitzers, damit nach Limits sofort weitergemacht werden kann.
+- 2026-12-19: Das Arbeitsgehirn wird bei jedem Sitzungsstart automatisch von GitHub geladen (SessionStart-Hook) – Wunsch des Besitzers, damit jede Sitzung sofort den richtigen Stand hat.
