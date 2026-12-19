@@ -476,6 +476,8 @@ für feine Ausdrücke (`skeptisch`, `gelangweilt`, `hochnaesig`, `konzentriert`)
 
 Felder: `typ`, `von`, `bis` **oder** `dauer`, `an` (Figur, `figur.teil`, Requisit, Spot) **oder**
 `pos` [x, y, z], dazu die Parameter des Effekts (Farbe, Anzahl, Stärke – KATALOG → Effekte).
+Ein Effekt gehört zu seiner Szene: Läuft `bis`/`dauer` über das Szenenende hinaus, wird er beim
+Schnitt abgeschnitten (Warnung beim Prüfen) – dann `"bis": "S05"` auf den Beginn der nächsten Szene setzen.
 
 | Effekt | Wofür |
 |---|---|

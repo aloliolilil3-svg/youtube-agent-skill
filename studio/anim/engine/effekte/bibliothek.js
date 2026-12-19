@@ -431,8 +431,9 @@ registriereEffekt({
     const g = new THREE.Group();
     const dreh = new THREE.Group(); g.add(dreh);
     // Teilchen-Raum: +Y = Windrichtung (wird auf die Horizontale gedreht)
-    const linien = ctx.partikel({ anzahl: o.anzahl, form: 'strich', farben: ['#ffffff'], leuchten: 1.8, groesse: [1.0, 1.8], lebensdauer: [0.45, 0.7], emission: 'dauer', emissions_dauer: ctx.dauer, quelle: { art: 'box', groesse: [6, 0.5, 4] }, richtung: [0, 1, 0], streuung: 0.02, tempo: [12 * s, 16 * s], billboard: false });
-    linien.objekt.geometry = new THREE.BoxGeometry(0.07, 1, 0.07);
+    const linien = ctx.partikel({ anzahl: o.anzahl, form: 'strich', farben: ['#ffffff'], leuchten: 1.3, groesse: [1.0, 1.8], lebensdauer: [0.45, 0.7], emission: 'dauer', emissions_dauer: ctx.dauer, quelle: { art: 'box', groesse: [6, 0.5, 4] }, richtung: [0, 1, 0], streuung: 0.02, tempo: [12 * s, 16 * s], billboard: false });
+    // dünne Striche, 3–7 m vor der Kamera: wirken als Windlinien und verdecken keine Gesichter (früher 7 cm dick ab 1,5 m = weiße Balken)
+    linien.objekt.geometry = new THREE.BoxGeometry(0.028, 1, 0.028);
     linien.objekt.position.y = -6;
     dreh.add(linien.objekt);
     let blaetter = null;
@@ -448,7 +449,7 @@ registriereEffekt({
       update(l, info) {
         const k = info.kamera;
         const vor = new THREE.Vector3(0, 0, -1).applyQuaternion(k.quaternion); vor.y = 0; vor.normalize();
-        g.position.copy(k.position).addScaledVector(vor, 3.5); g.position.y = k.position.y - 0.3;
+        g.position.copy(k.position).addScaledVector(vor, 5.0); g.position.y = k.position.y - 0.3;
         g.rotation.set(0, yaw, 0);
         linien.update(l, info);
         if (blaetter) blaetter.update(l, info);

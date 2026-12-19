@@ -99,7 +99,7 @@
         {"typ": "konfetti", "an": "paket", "von": "S02~Kind+0.1", "staerke": 0.8},
         {"typ": "puff", "an": "paket", "von": "S03-0.08", "staerke": 0.85},
         {"typ": "funkeln", "an": "schnurri", "von": "S03", "dauer": 1.4},
-        {"typ": "herzen", "an": "schnurri", "von": "S04~Sofa", "dauer": 1.6, "anzahl": 9}
+        {"typ": "herzen", "an": "schnurri", "von": "S04~Sofa", "bis": "S05", "anzahl": 9}
       ],
       "einstellungen": [
         {"kamera": {"pos": [0.35, 1.2, 2.3], "blick": [-0.1, 0.75, 0.0], "fov": 50}, "notiz": "… bekommt jedes Kind zum Geburtstag ein Haustier: Ben und sein Geschenk"},
@@ -158,8 +158,8 @@
       "effekte": [
         {"typ": "konfetti", "an": "lotta_p", "von": "S06", "staerke": 0.7},
         {"typ": "kaelte", "an": "brummi", "von": "S07~wedelt+0.1", "dauer": 1.3, "staerke": 0.8},
-        {"typ": "noten", "an": "brummi.oben", "von": "S08~brummt", "dauer": 1.6, "anzahl": 10},
-        {"typ": "herzen", "an": "brummi", "von": "S08~brummt+0.2", "dauer": 1.4, "anzahl": 8}
+        {"typ": "noten", "an": "brummi.oben", "von": "S08~brummt", "bis": "S09", "anzahl": 10},
+        {"typ": "herzen", "an": "brummi", "von": "S08~brummt+0.2", "bis": "S09", "anzahl": 8}
       ],
       "einstellungen": [
         {"kamera": {"pos": [-1.0, 1.25, 2.6], "blick": [-1.2, 0.95, 0.0], "fov": 52, "bewegung": "ranfahren"}, "notiz": "Und ich habe Brummi bekommen"},
@@ -252,7 +252,7 @@
         {"typ": "noten", "an": "brummi.oben", "von": "S14", "dauer": 1.0, "anzahl": 8}
       ],
       "einstellungen": [
-        {"kamera": {"pos": [3.0, 1.35, -0.25], "blick": [3.2, 0.95, 1.0], "fov": 50, "bewegung": "ranfahren"}, "notiz": "Im Supermarkt hat er sich verliebt"},
+        {"kamera": {"pos": [2.4, 1.85, -2.5], "pos_ende": [3.0, 1.35, -0.25], "blick": [3.2, 1.0, 1.0], "blick_ende": [3.2, 0.95, 1.0], "fov": 50, "easing": "rein"}, "notiz": "Im Supermarkt hat er sich verliebt: erst Laden (Einkaufswagen, Obst, Truhe vorn), dann Fahrt auf die Herzaugen"},
         {"von": "S13", "kamera": {"pos": [2.6, 2.1, 0.9], "blick": [3.3, 0.6, -1.0], "fov": 48, "bewegung": "schnell_ran"}, "notiz": "… in eine Tiefkühltruhe"},
         {
           "von": "S14",
@@ -375,7 +375,7 @@
         {"typ": "konfetti", "an": "brummi_voll", "von": "S19", "staerke": 1.3},
         {"typ": "feuerwerk", "pos": [0, 4, -7], "von": "S19", "dauer": 2.0, "raketen": 6, "hoehe": 7, "breite": 9}
       ],
-      "einstellungen": [{"kamera": {"pos": [0, 0.35, 0.2], "blick": [0, 2.0, -3.0], "fov": 60}, "notiz": "Held der Stadt: von unten, Jubel, Konfetti, Feuerwerk"}]
+      "einstellungen": [{"kamera": {"pos": [0, 0.35, 0.2], "blick": [0, 2.7, -3.0], "fov": 60}, "notiz": "Held der Stadt: von unten, Jubel, Konfetti, Feuerwerk – Brummis Gesicht unter dem Untertitel-Band, Feuerwerk über dem Dach"}]
     },
     {
       "id": "papa",
