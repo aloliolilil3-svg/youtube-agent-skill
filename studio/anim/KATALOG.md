@@ -438,7 +438,7 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kitchen`, `kuech
 | Fläche | Beschreibung |
 |---|---|
 | `kalender` | Wandkalender rechts neben dem Fenster (0.5 × 0.6 m) |
-| `zettel` | Zettel an der Kühlschranktür (0.3 × 0.4 m), z. B. „Nicht füttern!“ |
+| `zettel` | Zettel an der Kühlschranktür (0.3 × 0.4 m), z. B. „Nicht füttern!“ – nur mit Parameter kuehlschrank = true |
 
 ### `labor`
 
@@ -2652,7 +2652,7 @@ Jagt hinter jemandem/etwas her: rennt mit nach vorn greifenden Armen (Ziel = wo 
 
 #### `landen`
 
-Kommt aus der Luft herunter und landet (sanft oder „plumps“) – am Boden, auf einem Spot oder im Wasser (mit „wasser“). · Aliase: `land`, `herunterfallen`, `runterkommen`
+Kommt aus der Luft herunter und landet (sanft oder „plumps“) – am Boden, auf einem Spot oder im Wasser (Spot im Becken oder „wasser“: mit Platsch). · Aliase: `land`, `herunterfallen`, `runterkommen`
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|

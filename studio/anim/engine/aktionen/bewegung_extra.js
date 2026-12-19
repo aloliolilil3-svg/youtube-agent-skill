@@ -479,7 +479,7 @@ zustandsAktion({
 
 zustandsAktion({
   name: 'landen', aliase: ['land', 'herunterfallen', 'runterkommen'],
-  beschreibung: 'Kommt aus der Luft herunter und landet (sanft oder „plumps“) – am Boden, auf einem Spot oder im Wasser (mit „wasser“).',
+  beschreibung: 'Kommt aus der Luft herunter und landet (sanft oder „plumps“) – am Boden, auf einem Spot oder im Wasser (Spot im Becken oder „wasser“: mit Platsch).',
   parameter: {
     ziel: { typ: 'ziel', beschreibung: 'wo (Spot/Punkt; sonst senkrecht nach unten)' },
     hoehe: { typ: 'zahl', min: -20, max: 200, beschreibung: 'Landehöhe der Füße (m); Standard: Höhe des Ziels bzw. 0' },
@@ -500,8 +500,11 @@ zustandsAktion({
     const T0 = ctx.von, ph = phaseVon(ctx);
     const schwebte = !!start.schwebt || start.y > 0.3;
     const effekte = [];
-    if (p.wasser != null) { const sp = ['spritzer', 'platsch', 'splash', 'wasserspritzer'].find((n) => hole('effekte', n)); if (sp) effekte.push({ typ: sp, zeit: tLand, an: ctx.figur }); }
-    else if (plumps && fall > 0.3) effekte.push({ typ: 'puff', zeit: tLand, an: `${ctx.figur}.fuesse` });
+    const imWasser = p.wasser != null || (zp && zp.y != null && zp.y < -0.2);   // Spot im Becken (Füße unter Wasser)
+    if (imWasser) {
+      const sp = ['platsch', 'spritzer', 'splash', 'wasserspritzer'].find((n) => hole('effekte', n));
+      if (sp) effekte.push({ typ: sp, zeit: tLand * 0.85, pos: [x1, p.wasser ?? WASSER_BECKEN, z1] });
+    } else if (plumps && fall > 0.3) effekte.push({ typ: 'puff', zeit: tLand, an: `${ctx.figur}.fuesse` });
     return {
       dauer,
       ende: zustand(start, { x: x1, y: y1, z: z1, schwebt: false, wasser: p.wasser ?? start.wasser }),
