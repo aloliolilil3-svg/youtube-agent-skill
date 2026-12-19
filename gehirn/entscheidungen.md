@@ -18,3 +18,5 @@ Neueste unten. Format: `- JJJJ-MM-TT: Entscheidung – Grund`.
 - 2026-12-19: Erste Videos: 008 „Möbel-Haustier“, 009 „Schwerkraft-Dienstag“ – Wahl des Besitzers.
 - 2026-12-19: Roblox-Studio-Szenen bleiben nur optional – der Besitzer will nichts am PC bauen.
 - 2026-12-19: Nach jedem erfolgreichen Schritt sichern und dieses Arbeitsgehirn pflegen – Wunsch des Besitzers, damit nach Limits sofort weitergemacht werden kann.
+- 2026-12-19: Das Arbeitsgehirn wird bei jedem Sitzungsstart automatisch von GitHub geladen (SessionStart-Hook) – Wunsch des Besitzers, damit jede Sitzung sofort den richtigen Stand hat.
+- 2026-12-19: Nach Nutzungslimits geht es automatisch weiter: stündlicher Auftrag „Automatisch weitermachen (Rryum)“ während längerer Arbeiten; täglicher Lauf zweimal am Tag – Wunsch des Besitzers (ohne dass er etwas anfassen muss).
