@@ -102,7 +102,9 @@ registriereEffekt({
     vorlauf: { typ: 'zahl', min: 0, max: 60, standard: 0, beschreibung: 'so tun, als hätte der Effekt schon so viele Sekunden früher begonnen (Bild schon fertig)' },
     ausblenden: { typ: 'zahl', min: 0, max: 10, standard: 0.5, beschreibung: 'Sekunden zum Auflösen am Ende (0 = bleibt bis „bis“)' },
     farbe: { typ: 'farbe', standard: '#f5f8ff', beschreibung: 'Farbe der Wolke' },
-    leuchten: { typ: 'zahl', min: 0, max: 4, standard: 0.55, beschreibung: 'Eigenleuchten (über 1 glüht im Bloom)' },
+    leuchten: { typ: 'zahl', min: 0, max: 4, standard: 0.45, beschreibung: 'Eigenleuchten (über 1 glüht im Bloom)' },
+    strom: { typ: 'zahl', min: 0.005, max: 5, standard: 0.05, beschreibung: 'Größe eines Wölkchens direkt am Mund (m); es wächst auf dem Weg ins Bild' },
+    kamera_abstand: { typ: 'zahl', min: 0, max: 20, standard: 0.9, beschreibung: 'Wölkchen und Flocken näher an der Kamera als so viele Meter werden ausgeblendet (keine Riesenflecken vor der Linse)' },
     deckkraft: { typ: 'zahl', min: 0.1, max: 1, standard: 0.94, beschreibung: '1 = ganz dicht' },
     glitzer: { typ: 'ganzzahl', min: 0, max: 80, standard: 0, beschreibung: 'Anzahl funkelnder Glanzpunkte im Bild (funkelnde Sterne)' },
     glitzerfarbe: { typ: 'farbe', standard: '#fff1a8' },
@@ -110,6 +112,8 @@ registriereEffekt({
     schnee_ab: { typ: 'zahl', min: 0, max: 60, standard: 0, beschreibung: 'Sekunden nach Effektbeginn, ab denen es schneit' },
     schnee_tempo: { typ: 'zahl', min: 0.1, max: 30, standard: 2.5, beschreibung: 'Fallgeschwindigkeit der Flocken (m/s)' },
     flocke: { typ: 'zahl', min: 0.01, max: 3, standard: 0.12, beschreibung: 'Flockengröße (m)' },
+    schnee_flaeche: { typ: 'vec3', standard: [0, 0, 0], beschreibung: 'Schneefläche [Breite x, Höhe der Startschicht, Tiefe z] in m (0 = automatisch nach Bildgröße)' },
+    schnee_versatz: { typ: 'vec3', standard: [0, 0, 0], beschreibung: 'Mitte der Schneefläche relativ zur Bildmitte [x, y, z] in m (Welt)' },
     variante: { typ: 'ganzzahl', min: 0, max: 9999, standard: 0, beschreibung: 'andere Puff-Anordnung derselben Form (gleiche Zahl = gleiches Bild, auch in anderen Szenen)' },
   },
   erzeuge(ctx, o) {
@@ -214,9 +218,12 @@ registriereEffekt({
           // Ziel in Welt: Mitte + Kamera-Achsen
           P.copy(mitteW).addScaledVector(rechts, p.x * W * (1 + 0.02 * wob)).addScaledVector(oben, (p.y + wob * p.s * 0.4) * W).addScaledVector(hinten, p.z * W);
           if (u < 1) { const k = EASING.raus(u); tmp.copy(mundW).lerp(P, k); tmp.y += Math.sin(Math.PI * k) * 0.12 * W * (p.z3 - 0.3); P.copy(tmp); }
-          let s = p.s * W * (u < 1 ? 0.25 + 0.75 * EASING.raus(u) : 1 + wob * 0.6);
+          const sEnd = p.s * W;
+          let s;
+          if (u < 1) { const s0 = Math.min(sEnd, o.strom * (0.75 + 0.5 * p.z1)); s = s0 + (sEnd - s0) * EASING.raus(u); }
+          else s = sEnd * (1 + wob * 0.6);
           if (kAus > 0) { const k = clamp(kAus * 1.4 - p.z1 * 0.4); s *= 1 - EASING.rein(k); P.addScaledVector(oben, k * 0.15 * W); }
-          if (s <= 1e-4) { M.makeScale(0, 0, 0); bild.setMatrixAt(i, M); continue; }
+          if (s <= 1e-4 || (kam && P.distanceTo(kam.position) < o.kamera_abstand + s)) { M.makeScale(0, 0, 0); bild.setMatrixAt(i, M); continue; }
           zuLokal(P, objPos, tmp);
           Q.identity();
           S.set(s, s * 0.92, s);
@@ -240,6 +247,7 @@ registriereEffekt({
             if (kAus > 0) s *= 1 - kAus;
             if (s <= 1e-4) { M.makeScale(0, 0, 0); glitzer.setMatrixAt(k, M); continue; }
             P.copy(mitteW).addScaledVector(rechts, (p.x + d.dx * p.s) * W).addScaledVector(oben, (p.y + d.dy * p.s) * W).addScaledVector(hinten, (p.z + p.s * 1.2) * W);
+            if (kam && P.distanceTo(kam.position) < o.kamera_abstand) { M.makeScale(0, 0, 0); glitzer.setMatrixAt(k, M); continue; }
             zuLokal(P, objPos, tmp);
             S.set(s, s, s);
             M.compose(tmp, Q, S);
@@ -255,8 +263,9 @@ registriereEffekt({
           const Ls = L - o.schnee_ab;
           const Ns = o.schnee;
           const hBild = F.hoehe * W0;
+          const [fx, fy, fz] = o.schnee_flaeche, [vx, vy, vz] = o.schnee_versatz;
           mitteBei(o.aufbau + 0.01, objPos, objQ, basisW);
-          const fallH = Math.max(1, basisW.y - 0.3 * hBild);
+          const fallH = Math.max(1, basisW.y + vy - 0.22 * hBild);
           const per = fallH / o.schnee_tempo;
           let ns = 0;
           for (let i = 0; i < Ns; i++) {
@@ -268,15 +277,16 @@ registriereEffekt({
             let f = schneeDaten.cache.get(key);
             if (!f) {
               const r = zufall(hash32(`atembild|schnee|${o.variante}|${i}|${z}`));
-              f = { x: (r() - 0.5) * 0.9, z: (r() - 0.5) * 0.55, y: (r() - 0.5) * 0.25, gr: 0.7 + r() * 0.6, ph: r() * 6.28, v: 0.8 + r() * 0.4 };
+              f = { x: r() - 0.5, z: r() - 0.5, y: r() - 0.5, gr: 0.7 + r() * 0.6, ph: r() * 6.28, v: 0.8 + r() * 0.4 };
               if (schneeDaten.cache.size > 4 * Ns) schneeDaten.cache.clear();
               schneeDaten.cache.set(key, f);
             }
             const te = L - a;
             mitteBei(te, objPos, objQ, tmp);
             const Wt = W0 * (1 + o.wachsen * Math.max(0, te - o.aufbau));
-            P.set(tmp.x + f.x * Wt + Math.sin(a * 1.6 + f.ph) * 0.03 * Wt, tmp.y - (0.22 + f.y) * F.hoehe * Wt - o.schnee_tempo * f.v * a, tmp.z + f.z * Wt);
-            if (P.y < 0.02) { M.makeScale(0, 0, 0); schnee.setMatrixAt(i, M); continue; }
+            const bx = fx > 0 ? fx : 0.9 * Wt, by = fy > 0 ? fy : 0.25 * F.hoehe * Wt, bz = fz > 0 ? fz : 0.55 * Wt;
+            P.set(tmp.x + vx + f.x * bx + Math.sin(a * 1.6 + f.ph) * 0.15, tmp.y + vy - 0.22 * F.hoehe * Wt + f.y * by - o.schnee_tempo * f.v * a, tmp.z + vz + f.z * bz);
+            if (P.y < 0.02 || (kam && P.distanceTo(kam.position) < o.kamera_abstand + 0.6)) { M.makeScale(0, 0, 0); schnee.setMatrixAt(i, M); continue; }
             const s = o.flocke * f.gr * Math.min(1, a / 0.3) * (kAus > 0 ? 1 - kAus : 1);
             zuLokal(P, objPos, tmp);
             S.set(s, s, s);
