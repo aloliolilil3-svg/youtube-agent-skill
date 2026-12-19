@@ -247,7 +247,7 @@ registriereKoerper({
 // ---------------------------------------------------------------- Stehlampe
 const LAMPE = {
   geometrie(g) {
-    const fuss = 0.0, mast = 1.18 * g, schirmH = 0.34 * g;
+    const fuss = 0.05 * g, mast = 1.18 * g, schirmH = 0.34 * g;
     const sy = 0.05 * g + mast;
     return { b: 0.54 * g, t: 0.54 * g, fuss, hoehe: sy + schirmH * 0.82, gb: 0.3 * g, gh: 0.25 * g, gy: sy + schirmH * 0.42, gz: 0.215 * g, gneigung: 0.32, hop: 0.11 * g, schirmY: sy, schirmH, mast, leine: [0, 0.7 * g, 0.03 * g] };
   },

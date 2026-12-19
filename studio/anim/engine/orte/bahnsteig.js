@@ -43,7 +43,7 @@ registriereOrt({
     rechts_aussen: spot([22, 0, 0.6], -90, 'stehen', 'Bahnsteig rechts außerhalb des Bildes'),
   },
   ansichten: {
-    totale: { pos: [10, 6.5, 13], blick: [-1, 0.5, -2.5], fov: 52, beschreibung: 'schräg über Bahnsteig und Gleis' },
+    totale: { pos: [8.5, 2.6, 10], blick: [-1.5, 1.3, -3.5], fov: 56, beschreibung: 'schräg über den Bahnsteig unter dem Dach bis zum Gleis' },
     gleis: { pos: [-16, 1.6, -1.6], blick: [12, 0.6, -5.5], fov: 45, beschreibung: 'das Gleis entlang (Zug fährt ein)' },
     anzeige: { pos: [0.6, 1.6, 3.6], blick: [1.6, 3.1, 0.6], fov: 45, beschreibung: 'hinauf zur Abfahrtsanzeige' },
     bank: { pos: [-5.0, 1.3, 5.8], blick: [-5.0, 0.9, 1.8], fov: 48, beschreibung: 'frontal auf die linke Bank' },

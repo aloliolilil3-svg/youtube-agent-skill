@@ -5,20 +5,27 @@ Benutzung (im Hauptordner des Repositorys):
   python3 studio/queue.py                 Übersicht für den Tageslauf (studio/DAILY.md)
   python3 studio/queue.py --json          dasselbe als JSON
   python3 studio/queue.py --timings studio/stories/006-lift-stecken.json
-                                          geschätzte Zeit jedes Satzes (für Szenen-Pläne)
+                                          geschätzte Zeit jedes Satzes (für Drehbücher und Szenen-Pläne)
 
 Quellen:
 - studio/stories/NNN-*.json – die Geschichten. "studio": true = für eine Studio-Aufnahme
-  reserviert: Sie wird nie mit Gameplay hochgeladen, sondern wartet auf ihre Aufnahme.
-- studio/published.json – schon hochgeladene Geschichten.
+  reserviert: Sie wird nie ohne ihre Aufnahme gemacht, sondern wartet darauf. "alt": true = alte
+  Geschichte aus der Gameplay-Zeit: kommt ganz zuletzt und zählt nicht für queue_min.
+- studio/reihenfolge.json – Liste der Geschichten, die der Besitzer zuerst will, z. B.
+  ["008-moebel-haustier", "009-schwerkraft-dienstag"] (Dateiname ohne .json oder Nummer).
+- studio/published.json – schon veröffentlichte Geschichten, auch die dem Besitzer übergebenen
+  ("uebergeben": true, noch ohne Video-ID – studio/uebergabe.py).
+- studio/drehbuecher/NNN-*.json – Drehbücher für die Animation (Spalte „Drehbuch“).
 - aufnahmen/ – Studio-Aufnahmen (python3 studio/fetch_gameplay.py --tag szenen --dest aufnahmen).
   Eine Datei gehört zu Geschichte NNN, wenn ihr Name mit NNN beginnt und danach keine Ziffer
   folgt, z. B. 006.mp4 oder „006 Aufnahme.mp4“ (Endungen .mp4 .mov .mkv .webm).
-- studio/config.json – queue_min (so viele nutzbare Geschichten sollen warten).
+- studio/config.json – queue_min (so viele neue, nutzbare Geschichten sollen warten), satzpause
+  (für --timings) und modus ("animation" oder "gameplay").
 
-Status: „bereit“ (wird mit Gameplay hochgeladen), „reserviert – wartet auf Aufnahme“,
-„Aufnahme vorhanden“ (wird aus der Studio-Aufnahme geschnitten).
-Nächste Geschichte: die kleinste Nummer mit Aufnahme, sonst die kleinste nicht reservierte.
+Status: „bereit“, „reserviert – wartet auf Aufnahme“, „Aufnahme vorhanden“.
+Reihenfolge: (1) wie in studio/reihenfolge.json, (2) übrige Geschichten ohne "alt", (3) "alt"-Geschichten;
+in (2) und (3) zuerst die mit Studio-Aufnahme, dann nach Nummer. Nächste Geschichte: die erste nutzbare
+(nicht reserviert ohne Aufnahme). „Neue Geschichten nötig“ zählt nur nutzbare Geschichten ohne "alt".
 Exit-Codes: 0 = ok, 1 = Fehler (z. B. published.json beschädigt, Geschichte nicht gefunden).
 """
 from __future__ import annotations
@@ -53,11 +60,20 @@ ROOT = STUDIO.parent
 STORIES = STUDIO / "stories"
 PUBLISHED = STUDIO / "published.json"
 CONFIG = STUDIO / "config.json"
+ORDER = STUDIO / "reihenfolge.json"
+SCREENPLAYS = STUDIO / "drehbuecher"
 RECORDINGS = ROOT / "aufnahmen"
 VIDEO_EXT = (".mp4", ".mov", ".mkv", ".webm")
 DEFAULT_QUEUE_MIN = 3
-WPS = 2.6    # gesprochene Wörter pro Sekunde (Schätzung für die Computerstimme)
-TAIL = 0.6   # so lange läuft das Bild nach dem letzten Wort weiter (make_video.py)
+# Satz-Zeiten (--timings), gemessen mit der kostenlosen Stimme, wie tts.py sie erzeugt (Piper thorsten-medium,
+# Tempo 1.1, Sätze einzeln, 19.12.2026, Geschichten 001–009, 158 Sätze): ein Satz dauert 0,07 s + 0,0415 s
+# pro Zeichen + 0,13 s pro Komma (Abweichung je Satz ≈ ±0,18 s). Das sind im Mittel 3,8 Wörter pro Sekunde
+# reine Sprache und mit 0,4 s Satzpause ≈ 3,2 Wörter pro Sekunde Stimme (FORMAT.md: ≈ 3,1).
+SENTENCE_SECONDS, CHAR_SECONDS, COMMA_SECONDS = 0.07, 0.0415, 0.13
+DEFAULT_PAUSE = 0.4  # Satzpause, wenn config.json keine "satzpause" hat (wie tts.py)
+LEAD = 0.03          # Stille vor dem ersten Wort (tts.py)
+END_PAD = 0.09       # Stille nach dem letzten Wort + MP3-Rand (tts.py)
+TAIL = 0.6           # so lange läuft das Bild nach dem letzten Wort weiter (make_video.py)
 
 STATUS_TEXT = {
     "bereit": "bereit",
@@ -122,6 +138,71 @@ def load_queue_min(path: Path, warnings: list[str]) -> int:
         return DEFAULT_QUEUE_MIN
 
 
+def config_value(path: Path, key: str, default):
+    """Ein Wert aus config.json (fehlt die Datei oder ist sie kaputt: default)."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+    return data.get(key, default) if isinstance(data, dict) else default
+
+
+def load_pause(path: Path = CONFIG) -> float:
+    """„satzpause“ aus config.json (wie tts.py): Sekunden zwischen zwei Sätzen."""
+    value = config_value(path, "satzpause", DEFAULT_PAUSE)
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not 0 <= value <= 2:
+        return DEFAULT_PAUSE
+    return float(value)
+
+
+def load_order(path: Path, warnings: list[str]) -> list[str]:
+    """studio/reihenfolge.json: Liste der Geschichten, die zuerst drankommen (fehlt sie: leer)."""
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8") or "[]")
+    except (OSError, ValueError) as e:
+        warnings.append(f"{rel(path)} ist kein gültiges JSON ({e}) – Reihenfolge nur nach Nummern.")
+        return []
+    if not isinstance(data, list) or not all(isinstance(x, (str, int)) and not isinstance(x, bool) for x in data):
+        warnings.append(f"{rel(path)} muss eine Liste wie [\"008-moebel-haustier\", …] sein – Reihenfolge nur "
+                        "nach Nummern.")
+        return []
+    return [str(x).strip() for x in data if str(x).strip()]
+
+
+def order_positions(order: list[str], stories: list[tuple[str, Path]], warnings: list[str]) -> dict[str, int]:
+    """Dateiname der Geschichte → Platz in reihenfolge.json (0, 1, …). Einträge: „008-name“, „008-name.json“ oder
+    die Nummer („8“, „008“)."""
+    by_stem = {p.stem: p.name for _, p in stories}
+    by_number: dict[str, list[str]] = {}
+    for number, p in stories:
+        by_number.setdefault(number, []).append(p.name)
+    places: dict[str, int] = {}
+    for entry in order:
+        stem = entry.replace("\\", "/").rsplit("/", 1)[-1].removesuffix(".json")
+        if stem in by_stem:
+            name = by_stem[stem]
+        elif re.fullmatch(r"\d{1,3}", stem) and len(by_number.get(f"{int(stem):03d}", [])) == 1:
+            name = by_number[f"{int(stem):03d}"][0]
+        else:
+            warnings.append(f"„{entry}“ aus {rel(ORDER)} passt zu keiner Geschichte in {rel(STORIES)}.")
+            continue
+        places.setdefault(name, len(places))
+    return places
+
+
+def find_screenplay(number: str, story: Path, folder: Path = SCREENPLAYS) -> Path | None:
+    """Drehbuch studio/drehbuecher/NNN-*.json zur Geschichte (gleicher Name bevorzugt)."""
+    if not folder.is_dir():
+        return None
+    same = folder / story.name
+    if same.is_file():
+        return same
+    hits = sorted(p for p in folder.glob(f"{number}-*.json") if p.is_file())
+    return hits[0] if hits else None
+
+
 def parse_time(value) -> datetime | None:
     try:
         t = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
@@ -159,8 +240,11 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
     published = load_published()
     done = {str(p.get("story") or "").replace("\\", "/").rsplit("/", 1)[-1] for p in published}
     queue_min = load_queue_min(CONFIG, warnings)
+    mode = config_value(CONFIG, "modus", "gameplay")
     stories = story_files()
     recordings = find_recordings(recordings_dir)
+    order = load_order(ORDER, warnings)
+    wishes = order_positions(order, stories, warnings)
 
     numbers = [n for n, _ in stories]
     for n in sorted({n for n in numbers if numbers.count(n) > 1}):
@@ -170,7 +254,10 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
     for number, path in stories:
         if path.name in done:
             continue
-        entry = {"nummer": number, "story": rel(path), "titel": "", "reserviert": False, "aufnahme": None}
+        screenplay = find_screenplay(number, path)
+        entry = {"nummer": number, "story": rel(path), "titel": "", "reserviert": False, "aufnahme": None,
+                 "alt": False, "drehbuch": rel(screenplay) if screenplay else None,
+                 "wunsch": wishes[path.name] + 1 if path.name in wishes else None}
         try:
             story = json.loads(path.read_text(encoding="utf-8"))
             if not isinstance(story, dict):
@@ -185,6 +272,10 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
         if not isinstance(flag, bool):
             warnings.append(f"{rel(path)}: \"studio\" muss true oder false sein – gilt als reserviert.")
         entry["reserviert"] = flag is not False
+        old = story.get("alt", False)
+        if not isinstance(old, bool):
+            warnings.append(f"{rel(path)}: \"alt\" muss true oder false sein – gilt als alt.")
+        entry["alt"] = old is not False
         files = recordings.get(number) or []
         if len(files) > 1:
             warnings.append(f"Mehrere Aufnahmen für {number}: {', '.join(p.name for p in files)} – "
@@ -196,9 +287,19 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
             entry["status"] = "reserviert" if entry["reserviert"] else "bereit"
         queue.append(entry)
 
+    def rank(e):
+        if e["status"] == "fehler":
+            return (3, 0, e["nummer"], e["story"])
+        if e["wunsch"] is not None:
+            return (0, e["wunsch"], "", "")
+        return (2 if e["alt"] else 1, 0 if e["status"] == "aufnahme" else 1, e["nummer"], e["story"])
+    queue.sort(key=rank)
+    for i, e in enumerate(queue, 1):
+        e["rang"] = i
+
     usable = [e for e in queue if e["status"] in ("bereit", "aufnahme")]
-    with_recording = [e for e in queue if e["status"] == "aufnahme"]
-    nxt = (with_recording or [e for e in queue if e["status"] == "bereit"] or [None])[0]
+    fresh = [e for e in usable if not e["alt"]]
+    nxt = usable[0] if usable else None
 
     queued = {e["nummer"] for e in queue}
     unused = []
@@ -217,17 +318,23 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
         t, p = max(dated, key=lambda x: x[0])
         hours = ((now or datetime.now(timezone.utc)) - t).total_seconds() / 3600
         last = {"titel": str(p.get("title") or ""), "story": p.get("story"), "uploaded_at": p.get("uploaded_at"),
-                "vor_stunden": round(hours, 1)}
+                "vor_stunden": round(hours, 1), "video_id": p.get("video_id"),
+                "uebergeben": p.get("uebergeben") is True}
 
     return {
         "queue_min": queue_min,
+        "modus": mode if mode in ("animation", "gameplay") else "gameplay",
         "unveroeffentlicht": queue,
         "nutzbar": len(usable),
-        "naechste": None if nxt is None else {k: nxt[k] for k in ("nummer", "story", "titel", "aufnahme")},
+        "nutzbar_ohne_alt": len(fresh),
+        "naechste": None if nxt is None else {k: nxt[k] for k in ("nummer", "story", "titel", "aufnahme", "drehbuch")},
         "naechste_freie_nummer": f"{int(numbers[-1]) + 1:03d}" if numbers else "001",
         "letzter_upload": last,
-        "neue_geschichten_noetig": max(0, queue_min - len(usable)),
-        "wartend": [e["nummer"] for e in queue if e["status"] == "reserviert"],
+        "uebergeben_ohne_video_id": [str(p.get("story") or "") for p in published
+                                     if p.get("uebergeben") is True and not p.get("video_id")],
+        "neue_geschichten_noetig": max(0, queue_min - len(fresh)),
+        "wartend": [e["nummer"] for e in sorted(queue, key=lambda x: x["nummer"]) if e["status"] == "reserviert"],
+        "reihenfolge": order,
         "aufnahmen_ungenutzt": unused,
         "warnungen": warnings,
     }
@@ -235,7 +342,11 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
 
 def print_state(state: dict) -> None:
     queue = state["unveroeffentlicht"]
-    print(f"Unveröffentlicht: {len(queue)} | davon nutzbar: {state['nutzbar']} | queue_min: {state['queue_min']}")
+    animation = state.get("modus") == "animation"
+    print(f"Unveröffentlicht: {len(queue)} | davon nutzbar: {state['nutzbar']} "
+          f"(ohne „alt“: {state['nutzbar_ohne_alt']}) | queue_min: {state['queue_min']}")
+    if queue:
+        print("Reihenfolge (zuerst studio/reihenfolge.json, dann neue, „alt“ zuletzt):")
     width = max([len(STATUS_TEXT[e["status"]]) for e in queue] + [0])
     for e in queue:
         line = f"  {e['nummer']}  {STATUS_TEXT[e['status']]:<{width}}  {e['story']}"
@@ -243,17 +354,24 @@ def print_state(state: dict) -> None:
             line += f"  ← {e['aufnahme']}"
         if e.get("fehler"):
             line += f"  ({e['fehler']})"
+        line += f"  · Drehbuch: {'ja' if e.get('drehbuch') else 'fehlt'}"
+        if e.get("wunsch"):
+            line += f" · Wunsch {e['wunsch']}"
+        if e.get("alt"):
+            line += " · alt"
         print(line)
     nxt = state["naechste"]
     if nxt:
         print(f"Nächste Geschichte: {nxt['story']}")
-        print(f"Aufnahme dafür: {nxt['aufnahme'] or 'keine (Video mit Gameplay)'}")
+        print(f"Aufnahme dafür: {nxt['aufnahme'] or ('keine (Video als Animation)' if animation else 'keine (Video mit Gameplay)')}")
+        print(f"Drehbuch dafür: {nxt['drehbuch'] or 'fehlt – zuerst schreiben (studio/anim/DREHBUCH.md)'}")
     else:
         print("Nächste Geschichte: keine (keine nutzbare unveröffentlichte Geschichte)")
     print(f"Nächste freie Nummer: {state['naechste_freie_nummer']}")
     last = state["letzter_upload"]
     if last:
-        print(f"Letzter Upload vor {last['vor_stunden']:.1f} h: {last['titel']}")
+        handed = " (dem Besitzer übergeben, noch ohne Video-ID)" if last["uebergeben"] and not last["video_id"] else ""
+        print(f"Letzter Upload vor {last['vor_stunden']:.1f} h: {last['titel']}{handed}")
     else:
         print("Noch kein Upload.")
     print(f"Neue Geschichten nötig: {state['neue_geschichten_noetig']}")
@@ -265,19 +383,20 @@ def print_state(state: dict) -> None:
 
 
 # ---------------------------------------------------------------- Satz-Zeiten
-def sentence_timings(story: dict) -> dict:
-    """Geschätzte Zeiten der Sätze (Sekunden nach Szenen-Beginn = nach der Startklappe)."""
+def sentence_timings(story: dict, pause: float | None = None) -> dict:
+    """Geschätzte Zeiten der Sätze in Sekunden ab Beginn der Stimme (Szenen: nach der Startklappe) – so, wie
+    tts.py sie mit der kostenlosen Stimme erzeugt: erstes Wort nach 0,03 s, je Satz 0,07 s + 0,0415 s pro
+    Zeichen + 0,13 s pro Komma, dazwischen die Satzpause aus config.json. Die echten Zeiten: tts.py --zeiten."""
+    pause = load_pause() if pause is None else pause
     text = str(story.get("text") or "").strip()
-    sentences = [s for s in re.split(r"(?<=[.!?:])\s+", text) if s]
+    sentences = [" ".join(s.split()) for s in re.split(r"(?<=[.!?:])\s+", text) if s]
     words = len(text.split())
-    total = words / WPS
-    weights = [len(s) + 6 + 2 * s.count(",") for s in sentences]
-    scale = total / sum(weights) if weights else 0.0
-    out, t = [], 0.15
-    for i, (s, w) in enumerate(zip(sentences, weights), 1):
-        d = w * scale
+    out, t = [], LEAD
+    for i, s in enumerate(sentences, 1):
+        d = SENTENCE_SECONDS + len(s) * CHAR_SECONDS + s.count(",") * COMMA_SECONDS
         out.append({"nr": f"S{i:02d}", "von": t, "bis": t + d, "text": s})
-        t += d
+        t += d + pause
+    total = (out[-1]["bis"] if out else 0.0) + END_PAD
     return {"woerter": words, "sprechzeit": total, "szene": total + TAIL, "saetze": out}
 
 

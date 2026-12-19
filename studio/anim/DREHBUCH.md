@@ -112,18 +112,62 @@ Regeln:
 
 | Feld | Werte (vollständig in KATALOG.md → Figuren) |
 |---|---|
-| `alter` | `erwachsen` (1.95 m), `teen` (≈ 1.7 m), `kind` (≈ 1.38 m, großer Kopf) |
+| `alter` | `erwachsen` (1.95 m), `teen` (≈ 1.7 m), `kind` (≈ 1.38 m, großer Kopf), `kleinkind` (≈ 1.1 m – kleine Geschwister), `senior` (≈ 1.85 m, ohne `haarfarbe` automatisch grau – Oma, Opa) |
 | `groesse` | Faktor 0.5–1.6 (1 = normal) – Riesen, Zwerge |
 | `haut` | `hell`, `mittel`, `gebraeunt`, `dunkel`, `sehr_dunkel`, `gelb` oder `#rrggbb` |
-| `haare` | Frisur: `kurz`, `seitenscheitel`, `lang`, `bob`, `zopf`, `zoepfe`, `dutt`, `locken`, `stachel`, `irokese`, `haarkranz`, `glatze` |
+| `haare` | Frisur: `kurz`, `seitenscheitel`, `lang`, `wellen`, `bob`, `topfschnitt`, `zopf`, `hochzopf`, `seitenzopf`, `zoepfe`, `flechtzopf`, `dutt`, `zwei_dutts`, `locken`, `afro`, `dauerwelle`, `stachel`, `tolle`, `irokese`, `stoppeln`, `haarkranz`, `glatze` |
 | `haarfarbe`, `oberteil`, `hose`, `schuhe`, `augenfarbe` | Farbe (Name oder `#rrggbb`) |
-| `aermel` | `kurz` oder `lang` |
-| `motiv`, `motivfarbe`, `motiv_text` | Aufdruck vorne (`stern`, `herz`, `blitz`, `streifen`, `punkte`, `kreis`, `smiley`, `buchstabe` + `motiv_text` „M“) |
-| `extras`, `extra_farbe` | Accessoires als Liste: `brille`, `sonnenbrille`, `muetze`, `kappe`, `hut`, `krone`, `schleife`, `kopfhoerer`, `schnurrbart`, `sommersprossen`, `rucksack`, `umhang`, `krawatte` |
+| `unterteil` | `hose` (Standard), `shorts`, `rock` (Farbe `hose`), `kleid` (Farbe `oberteil`), `latzhose`, `badehose` (Oberkörper frei, barfuß), `badeanzug` (Farbe `oberteil`, barfuß) |
+| `beine` | Farbe der Beine unter Rock/Shorts (Standard Hautfarbe; `"weiss"` = Strumpfhose) |
+| `aermel` | `kurz`, `lang` oder `keine` (ärmellos) |
+| `motiv`, `motivfarbe`, `motiv_text` | Aufdruck vorne: `stern`, `herz`, `blitz`, `streifen`, `schraeg`, `punkte`, `karo`, `kreis`, `smiley`, `buchstabe`/`zahl` (+ `motiv_text` „M“/„10“), `regenbogen`, `blume`, `sonne`, `mond`, `note`, `dino`, `katze`, `pfote`, `eis`, `rakete`, `fussball` |
+| `extras`, `extra_farbe` | Accessoires als Liste – Kopf: `brille`, `sonnenbrille`, `schwimmbrille`, `schwimmbrille_stirn`, `muetze`, `kappe`, `kappe_rueckwaerts`, `hut`, `sonnenhut`, `zauberhut`, `partyhut`, `kochmuetze`, `badekappe`, `helm`, `stirnband`, `krone`, `schleife`, `katzenohren`, `kopfhoerer`, `heiligenschein`, `bart`; Gesicht: `schnurrbart`, `sommersprossen`, `pflaster`; Körper: `schal`, `fliege`, `krawatte`, `schuerze`, `laborkittel`, `umhang`, `rucksack`, `schwimmring`, `schwimmfluegel` |
 | `name` | Anzeigename (nur zur Lesbarkeit) |
 
 Tipps: Hauptfigur mit einer kräftigen Signalfarbe (gelb, pink, rot) und einem Motiv – man erkennt sie
 in jeder Totale. Nebenfiguren gedeckter. Jede Figur braucht ein klares Merkmal (Brille, Zöpfe, Krone).
+Typische Besetzungen: Oma `{"alter": "senior", "haare": "dauerwelle", "unterteil": "rock", "extras": ["brille", "schal"]}`,
+Opa `{"alter": "senior", "haare": "haarkranz", "extras": ["brille", "bart"]}`, Lehrerin `{"haare": "dutt", "unterteil": "kleid", "extras": ["brille"]}`,
+Forscher `{"extras": ["laborkittel", "brille"]}`, Bäcker `{"extras": ["schuerze", "kochmuetze"], "extra_farbe": "weiss"}`,
+im Freibad `{"unterteil": "badehose", "extras": ["schwimmbrille_stirn"]}` bzw. `{"unterteil": "badeanzug", "extras": ["badekappe", "schwimmfluegel"]}`.
+
+### Tiere und Möbel-Haustiere (`"koerper"`)
+
+Ein anderer Körper wird mit `"koerper"` gewählt; jeder hat eigene Felder (KATALOG → Figuren):
+
+```json
+"bello":  { "koerper": "hund", "fell": "braun", "muster": "flecken", "halsbandfarbe": "rot" },
+"mieze":  { "koerper": "katze", "fell": "orange", "muster": "streifen" },
+"brummi": { "koerper": "kuehlschrank", "farbe": "#bfe6dd", "inhalt": "eis" },
+"lumi":   { "koerper": "stehlampe" }
+```
+
+| Körper | Was | eigene Felder |
+|---|---|---|
+| `hund`, `katze` | Vierbeiner (Trab; sitzen = auf den Hinterläufen, liegen = auf dem Bauch; Schwanz wedelt mehr, wenn sie sich freuen; Ohren hängen bei Traurigkeit) | `fell`, `fell2`, `muster` (`einfarbig`, `flecken`, `streifen`), `halsband`, `halsbandfarbe`, `groesse` |
+| `hamster` | steht aufrecht, Pfötchen wie Arme | `fell`, `fell2`, `groesse` |
+| `vogel`, `ente` | aufrecht, Flügel = Arme (flattern), Schnabel öffnet sich beim Reden; die Ente watschelt | `gefieder`, `bauch`/`schnabel`, `groesse` |
+| `kuehlschrank` | Gesicht auf der Gefrierfachtür, wedelt mit der großen Tür (innen Eis/Essen, beleuchtet) | `farbe`, `akzent`, `inhalt` (`eis`, `essen`, `leer`), `tuer` (Grad offen), `magnete` |
+| `sofa` | Gesicht auf der Rückenlehne, schnurrt (`brummen`), Quaste als Schwanz | `farbe`, `kissen` |
+| `stehlampe` | Gesicht auf dem leuchtenden Schirm, der Schirm schaut sich um; Kabel als Schwanz | `farbe`, `mast` |
+| `toaster` | Toast springt bei Freude heraus (Arme hoch, Sprünge) | `farbe` |
+
+- Alle Aktionen funktionieren: `gehen_zu` (Möbel hüpfen dabei wie ein Hund), `rennen_zu`, `jagen`,
+  `springen`, `hinsetzen`, `hinlegen`, `umfallen` (Möbel kippen um), `winken`/`jubeln` (Tiere heben die
+  Pfote, der Kühlschrank öffnet die Tür, der Toast springt), `wedeln`, `brummen`, `schnappen`, `bellen` …
+- Gesichter wie bei Menschen: alle Ausdrücke, Blinzeln, Mund beim Reden, Symbole (Herzchen, Zzz, „!“).
+- Was ein Tier „in der Hand“ hält (`halten`, `aufheben`, `geben` an den Hund), trägt es im Maul/Schnabel.
+- Ein Tier/Möbel an der Leine: Effekt `leine` (`"an": "oma.hand_rechts", "zu": "lumi"`) plus Geste
+  `leine_fuehren` bei der Person, beide mit `gehen_zu` nebeneinander laufen lassen.
+- Breite Möbel (Sofa, Toaster) rahmt die Kamera breiter; in `nah`/`amerikanisch` sitzen sie oben im Bild –
+  mit `"bild_y": 0.4` rücken sie in die Mitte.
+
+### Statisten: Menschenmenge (Requisit `menge`)
+
+Für Zuschauer, Fans, volle Plätze: `{"id": "fans", "typ": "menge", "pos": [0, 0, -6], "anzahl": 20,
+"breite": 8, "tiefe": 2, "stil": "jubeln"}` – viele einfache Klötzchen-Leute auf einmal (`stil`:
+`gemischt`, `jubeln`, `klatschen`, `winken`, `stehen`; `kinder` = Anteil Kinder; `farben` = Oberteile).
+Kostet kaum Renderzeit, hat aber feste Gesichter und spielt nichts – Figuren mit Handlung immer einzeln besetzen.
 
 ---
 
@@ -284,6 +328,59 @@ Steht die Pointe als Text im Bild, sollte die Kamera ihn groß zeigen (`detail` 
 | `geben` | Requisit an eine Figur (≈ 1 m davor) | `requisit`, `an` |
 | `werfen` | im Bogen werfen; Figur als Ziel fängt | `requisit`, `ziel`, `bogen` (m) |
 
+**Weitere Gesten** (alle Parameter in KATALOG → Aktionen):
+
+| Geste | Wofür | wichtige Parameter |
+|---|---|---|
+| `essen` / `trinken` | Hand (mit Essen/Becher) zum Mund, kaut / Kopf in den Nacken | `hand` |
+| `lesen` | Zeitung/Buch vor sich (vorher `halten` mit `hand: beide`), blättert um | `blaettern` |
+| `schreiben` | kritzelt am Pult, Kopf gesenkt, konzentriert | `hand` |
+| `telefonieren` | Hand (Handy) am Ohr, redet | `hand` |
+| `melden` | Arm gerade hoch (Schule) | `hand` |
+| `streicheln` | beugt sich, krault (Hund am Boden, Kühlschranktür, Kopf) | `ziel`, `hoehe` (`tief`/`mittel`/`hoch`) |
+| `knopf_druecken` | Knopf/Klingel drücken (schaut hin) | `ziel`, `anzahl` |
+| `tuer_oeffnen` | greift zur Klinke und zieht auf (pantomimisch) | `ziel` |
+| `leine_fuehren` | Arm hält eine Leine (mit `gehen_zu` und Effekt `leine`) | `hand` |
+| `netz_schwingen` | Gehaltenes in großen Bögen schwingen (Kescher, Schläger) | `tempo` |
+| `schieben` / `ziehen` | mit aller Kraft schieben / ziehen | – |
+| `treten` | kräftiger Tritt nach vorn (Ball: zugleich Effekt `bewegen` mit `bogen` am Ball) | `bein` |
+| `hopsen` | ein paar Hüpfer auf der Stelle | `hoehe`, `tempo` |
+| `angstsprung` | springt vor Schreck hoch und strampelt in der Luft | `hoehe` |
+| `freudendrehung` / `pirouette` | dreht sich vor Freude / Eiskunstlauf-Pirouette | `umdrehungen` |
+| `salto` | Salto vorwärts/rückwärts (in der Schwerelosigkeit `hoehe: 0`) | `richtung`, `hoehe` |
+| `verbeugen`, `luftkuss`, `pusten` | Verbeugung / Kusshand (Herzchen) / dicke Backen | – |
+| `roboter_tanz`, `ententanz` | zwei weitere Tänze (neben `tanzen`) | `tempo` |
+| `gaehnen`, `strecken`, `kopf_kratzen`, `fuss_tippen`, `umschauen`, `spaehen`, `zappeln` | Leerlauf: müde, ratlos, ungeduldig, suchend, nervös | – |
+| `zittern` / `brummen` | bibbern vor Kälte/Angst / zufriedenes Vibrieren (Kühlschrank, Sofa, Katze) | `staerke` |
+| `wedeln` | Schwanz (Hund, Katze), Tür (Kühlschrank), Kabel; Menschen wackeln mit dem Po | `tempo` |
+| `flattern` | Flügel bzw. Arme schlagen, hebt leicht ab | `abheben` |
+| `schnappen`, `bellen`, `schnueffeln` | Tier-Gesten (gehen auch bei Menschen: rufen, schnuppern) | `ziel`, `anzahl` |
+| `treiben` | nur die Schwebe-Haltung (für Figuren, die schon in der Luft sind) | `taumeln` |
+
+**Weitere Zustände:**
+
+| Zustand | Wofür | wichtige Parameter |
+|---|---|---|
+| `schleichen_zu` | auf Zehenspitzen, geduckt | wie `gehen_zu` (Tempo 0.75) |
+| `gleiten_zu` | Schlittschuhlaufen (auch Enten) | wie `gehen_zu` (Tempo 2.4) |
+| `jagen` | rennt mit greifenden Armen hinterher | wie `rennen_zu` (hält 0.9 m vor Figuren) |
+| `im_kreis_rennen` | rennt im Kreis um einen Mittelpunkt – zu zweit mit `versatz` 180 eine Verfolgungsjagd | `ziel`, `radius`, `runden`, `drehsinn`, `versatz` |
+| `huepfen_zu` | große Hüpfer zum Ziel (Hase, Möbel) | `hoehe`, `weite`, `tempo` |
+| `schweben` | hebt schwerelos ab (auch im Sitzen), dreht, taumelt, wippt | `hoehe` (Anstieg m), `aufstieg`, `drehen`, `taumeln`, `wippen` |
+| `schweben_zu` | treibt schwerelos zu einem Ziel (Seifenblase) | `ziel`, `hoehe` (Endhöhe), `tempo`, `ausrichten` |
+| `landen` | kommt herunter: `sanft` oder `plumps` (Puff); `wasser` = landet im Wasser | `ziel`, `hoehe`, `art`, `wasser` |
+| `fliegen_zu` | fliegt im Bogen (Vogel flattert, `stil: superheld` waagrecht) | `ziel`, `hoehe`, `bogen`, `stil` |
+| `paddeln_zu` | Hundepaddeln/Wassertreten – im Wasser oder durch die Luft | `ziel`, `wasser` oder `hoehe` |
+| `schwimmen_zu` | Kraulen, flach auf dem Wasser | `ziel`, `wasser` (Freibad −0.12) |
+| `versinken` | sinkt (Wasser, Treibsand), Arme hoch | `tiefe`, `weg` |
+| `ausrutschen` | Beine fliegen hoch, landet auf dem Rücken (liegt danach) | `rutschen` |
+
+Schwerelos (z. B. Schwerkraft fällt aus): `schweben` → `schweben_zu`/`paddeln_zu` (mehrmals) → `landen`.
+Die Schwebe-Bewegung hängt an der Filmzeit, darum gehen diese Aktionen ohne Ruck ineinander über; jede
+Schwebe-Aktion so lang machen, bis die nächste beginnt (`bis` auf deren Anfang). Sitzende schweben im
+Sitzen (Schulbank), wer liegt, im Liegen. Ins Freibad: `landen` mit `"ziel": "wasser_mitte"` (Füße auf
+dem Spot, bis zur Brust im Wasser) und danach `paddeln_zu` zu einem anderen `wasser_…`-Spot.
+
 Faustregeln für Bewegungen:
 - Gehen ≈ 1.4 m/s, Rennen ≈ 3.6 m/s. Steht `dauer`/`bis` dabei, passt sich das Tempo an (Warnung, wenn
   das unnatürlich schnell wäre). Die Spots eines Orts liegen meist 3–10 m auseinander.
@@ -313,9 +410,25 @@ Gesichter sind das Wichtigste – jede Reaktion gehört ins Gesicht. Wechsel wer
 | `ekel` | grünlich, Zunge raus | `genervt` | Augen halb zu, schiefer Mund |
 | `grinsen` | schief, selbstzufrieden | `stolz` | Augen ^^, breites Lächeln |
 | `schuechtern` | rote Wangen, Blick weg | `schwindelig` | Spiralaugen, Sterne |
-| `ko` | X-Augen, Sterne | | |
+| `ko` | X-Augen, Sterne | `sternchenaugen` | Sternchenaugen + Staunemund |
+| `jubel` | überglücklich, Mund weit auf | `kichern` | Augen ^^, kleiner Mund |
+| `traenen_lachen` | lacht Tränen | `erleichtert` | „Puh!“, Schweißtropfen |
+| `panik` | Kulleraugen, Mund auf, Schweiß, „!“ | `entsetzt` | starr, blass, Schattenstriche |
+| `lecker` | Zunge leckt die Lippen | `fies` | Plan-Grinsen mit Zähnen |
+| `gelangweilt` | Augen halb zu, Blick weg | `skeptisch` | eine Braue hoch („Ja, klar …“) |
+| `peinlich` | knallrot mit Strichen, Schweiß | `schmollen` | beleidigte Schnute |
+| `kuss` | Kussmund, Herzchen | `vertraeumt` | Blick nach oben, Glitzer |
+| `unschuldig` | Glitzer-Kulleraugen („Ich war’s nicht!“) | `den_traenen_nah` | Tränentropfen, Wellenmund |
+| `rasend` | knallrot, Wutader, Zähne | `entschlossen` | Brauen tief, fester Blick |
+| `konzentriert` | Zungenspitze im Mundwinkel | `hochnaesig` | Augen zu, Nase hoch |
+| `frieren` | blau, klappernde Zähne | `heiss` | rot, Zunge raus, Schweiß überall |
+| `erschoepft` | Augenringe, Mund auf | `gaehnen` / `pusten` | Gähnen / dicke Backen |
 
+Auch als englische Namen und Synonyme: `ueberrascht` = `wow`, `schreck` = `schock`, `happy`, `sad` … (KATALOG).
 Blinzeln passiert automatisch. Wer spricht, bekommt `reden` (Mund bewegt sich).
+
+Lesbarkeit: Gesichter sind auch dann noch klar, wenn der Kopf nur 8–12 % der Bildhöhe hat (`halbtotale`);
+für feine Ausdrücke (`skeptisch`, `gelangweilt`, `hochnaesig`, `konzentriert`) lieber `nah` oder `gross` nehmen.
 
 ---
 
@@ -342,6 +455,7 @@ Felder: `typ`, `von`, `bis` **oder** `dauer`, `an` (Figur, `figur.teil`, Requisi
 | `puff` | Rauchwölkchen: Plopp, Aufprall, Niesen |
 | `tempo_linien` | Comic-Geschwindigkeit hinter einer rennenden Figur |
 | `regen`, `schnee` | Wetter um die Kamera (mit Licht `sturm` bzw. `nacht`) |
+| `leine` | Leine von einer Hand (`an`: `"oma.hand_rechts"`) zu einem Tier/Möbel-Haustier (`zu`), hängt durch und folgt beiden |
 
 ---
 
@@ -760,6 +874,10 @@ nach `bis` noch sichtbar, Standard 1.6 s – Partikel fliegen aus).
 `mund_kurve` (−1 … +1), `mund_offen`, `mund_breite`, `mund_schief`, `wangen`, `traenen`, `schweiss`,
 `zwinkern`, `farbe_ton` + `farbe_ton_staerke` (Kopf färbt sich), `symbol` (`zzz`, `herzen`, `wut`,
 `fragezeichen`, `ausrufezeichen`, `gluehbirne`, `sterne`). Zahlen werden beim Wechsel interpoliert, Formen überblendet.
+Zusatz-Zeichen (0..1, aus `engine/figuren-extra/gesicht_extra.js`, gezeichnet vom automatischen Accessoire
+`gesichts_extras`): `ader` (Wutader), `tropfen` (Tränentropfen), `glitzer` (Glitzeraugen), `schatten`
+(Schattenstriche), `roetung` (Verlegenheits-Striche), `schweiss2` (Schweißperlen), `augenringe`.
+Neue Zusatz-Zeichen: Schlüssel in `ZUSATZ_PARAMETER` ergänzen und in `zeichneZusatz()` malen.
 
 ### Figur-Optionen
 
@@ -773,6 +891,18 @@ nach `bis` noch sichtbar, Standard 1.6 s – Partikel fliegen aus).
   `{ wurzel, gelenke: {koerper, kopf, arm_r, arm_l, bein_r, bein_l}, anker: {kopf, gesicht, augen, oben, brust, fuesse, hand_rechts, hand_links, mitte}, masse, setzePose(pose), setzeGesicht(P, t) }`
   (Vorbild: `baueMensch` in `engine/figuren.js`). `masse` liefert dieselben Felder wie `menschMasse`.
   Im Drehbuch: `"figuren": {"bello": {"koerper": "hund", …}}`.
+  - Bausteine in `engine/figuren-extra/`: `gesichtsEbene(THREE, o)` (Gesicht wie beim Menschen, auch auf
+    mehrere Flächen verteilt oder ohne Mund für Schnäbel), `symbolGruppe` und `masseObjekt` in
+    `koerper_werkzeug.js`; fertige Bauarten `baueVierbeiner`/`baueZweibeiner` in `tiere.js`, Möbel in `moebel_tiere.js`.
+  - Die Kamera schätzt den Kopf aus `masse` (stehend `kopfMitte`, sitzend `sitz_hoehe + bein.t/2 + kopfMitte − huefte`,
+    liegend `liege_hoehe + torso.t/2`, gegen die Blickrichtung um `kopfMitte − huefte` versetzt; die Bildgröße kommt
+    aus `hoehe`). Eigene Körper wählen diese Werte passend und rechnen die Pose in `setzePose` um (siehe `tiere.js`).
+  - Zusätzliche Posen-Schlüssel sind erlaubt: Gesten können z. B. `schwanz: [x, y, z]` liefern; Körper, die den
+    Schlüssel kennen, benutzen ihn (Schwanz, Kühlschranktür), alle anderen ignorieren ihn.
+- Kleidung für „mensch“ (`engine/figuren-extra/kleidung.js`) ergänzt den Körper um `unterteil`, `beine`, die Alter
+  `senior`/`kleinkind` und legt sich hinter dessen Bau. Accessoires können Teile mit
+  `userData.anheften = 'becken' | 'arm_r' | 'arm_l' | 'bein_r' | 'bein_l'` an andere Gelenke hängen (in deren
+  Koordinaten gebaut) und mit `userData.rock = true` mit den Beinen mitschwingen (Rock, Kittel, Schürze).
 
 ### Kamera, Licht, Übergänge
 

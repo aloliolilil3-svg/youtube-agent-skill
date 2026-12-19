@@ -143,7 +143,7 @@ function baueVierbeiner(ctx, a, S) {
     if (S.ohren === 'spitz') {
       og.position.set(sx * G.kb * 0.3, kc.y + G.kh / 2 - 0.01 * g, kc.z - 0.02 * g);
       const o = new THREE.Mesh(new THREE.ConeGeometry(0.085 * g, 0.15 * g, 4), fellMatGlatt); o.rotation.y = PI / 4; o.position.y = 0.06 * g; o.castShadow = true; og.add(o);
-      const i = new THREE.Mesh(new THREE.ConeGeometry(0.05 * g, 0.1 * g, 4), material('#f6a5c0', { rau: 0.8 })); i.rotation.y = PI / 4; i.position.set(0, 0.05 * g, 0.03 * g); og.add(i);
+      const i = new THREE.Mesh(new THREE.ConeGeometry(0.042 * g, 0.075 * g, 4), material('#f6a5c0', { rau: 0.8 })); i.rotation.y = PI / 4; i.position.set(0, 0.045 * g, 0.045 * g); og.add(i);
     } else {
       og.position.set(sx * (G.kb / 2 + 0.01 * g), kc.y + G.kh / 2 - 0.05 * g, kc.z - 0.02 * g);
       const o = kiste(0.07 * g, 0.24 * g, 0.15 * g, fell, { rund: 0.03 * g, material: material(hellig(fell, -0.22), { rau: 0.85 }) }); o.position.set(sx * 0.03 * g, -0.1 * g, 0); og.add(o);

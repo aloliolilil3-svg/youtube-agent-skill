@@ -1,0 +1,53 @@
+{
+  "format": "rryum-drehbuch/1",
+  "titel": "Testfilm Figuren und Tiere",
+  "zufall": 11,
+  "figuren": {
+    "mia": { "alter": "kind", "haare": "flechtzopf", "oberteil": "gelb", "motiv": "eis", "unterteil": "rock", "hose": "rosa", "extras": ["schal"], "extra_farbe": "tuerkis" },
+    "opa": { "alter": "senior", "haare": "haarkranz", "oberteil": "gruen", "extras": ["laborkittel", "bart", "brille"] },
+    "bello": { "koerper": "hund", "muster": "flecken" },
+    "brummi": { "koerper": "kuehlschrank", "inhalt": "eis" },
+    "lumi": { "koerper": "stehlampe" }
+  },
+  "szenen": [
+    {
+      "ort": "strasse_vorstadt",
+      "figuren": {
+        "mia": { "spot": "gehweg_mitte", "richtung": 20, "ausdruck": "sternchenaugen" },
+        "brummi": { "pos": [1.4, 0, 2.6], "richtung": -30, "ausdruck": "verliebt" },
+        "lumi": { "pos": [-1.6, 0, 2.4], "richtung": 30 }
+      },
+      "requisiten": [ { "id": "fans", "typ": "menge", "pos": [0, 0, -2.5], "anzahl": 10, "breite": 5, "stil": "jubeln" } ],
+      "aktionen": [
+        { "wer": "brummi", "was": "wedeln", "von": "S01" },
+        { "wer": "mia", "was": "freudendrehung", "von": "S01+0.2" },
+        { "wer": "lumi", "was": "huepfen_zu", "ziel": [-0.6, 0, 2.6], "von": "S01" }
+      ],
+      "effekte": [ { "typ": "leine", "an": "mia.hand_links", "zu": "lumi", "von": "S01", "bis": "S01.ende" } ],
+      "einstellungen": [
+        { "kamera": { "preset": "halbtotale", "ziel": ["mia", "brummi"] } },
+        { "von": "S01+0.9", "kamera": { "preset": "nah", "ziel": "brummi" } }
+      ]
+    },
+    {
+      "von": "S02",
+      "ort": "klassenzimmer",
+      "figuren": {
+        "mia": { "spot": "platz_5", "ausdruck": "wow" },
+        "opa": { "spot": "lehrer", "richtung": 0, "ausdruck": "rasend" },
+        "bello": { "pos": [1.2, 0, -1.6], "richtung": -20, "ausdruck": "freude" }
+      },
+      "aktionen": [
+        { "wer": "mia", "was": "schweben", "hoehe": 0.8, "von": "S02", "bis": "S02.ende" },
+        { "wer": "bello", "was": "schweben", "hoehe": 0.6, "von": "S02", "dauer": 0.6 },
+        { "wer": "bello", "was": "paddeln_zu", "ziel": [0.4, 0, -1.2], "von": "S02+0.6" },
+        { "wer": "opa", "was": "zittern", "von": "S02+0.3", "ausdruck": "panik" }
+      ],
+      "einstellungen": [
+        { "kamera": { "preset": "halbtotale", "ziel": "mia" } },
+        { "von": "S02+0.8", "kamera": { "preset": "amerikanisch", "ziel": "bello" } }
+      ]
+    }
+  ],
+  "ende": { "uebergang": "schwarzblende", "dauer": 0.4 }
+}

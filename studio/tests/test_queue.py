@@ -6,11 +6,14 @@ Aufruf (im Repository-Ordner):  python3 studio/tests/test_queue.py
 queue.py läuft als Kopie in einem Temp-Ordner mit eigenen Geschichten, published.json,
 config.json und aufnahmen/ – die echten Dateien im Repository bleiben unberührt.
 Optional: STUDIO_TIMINGS_REF=<Datei> vergleicht `queue.py --timings alle` für die echten
-Geschichten Zeichen für Zeichen mit dieser Datei.
+Geschichten mit dieser älteren Ausgabe: gleiche Geschichten, Wortzahlen, Satznummern und Satztexte
+(darauf bauen die Szenen-Pläne auf). Die Sekunden selbst werden nicht verglichen – die Schätzung
+folgt seit 19.12.2026 der gemessenen kostenlosen Stimme mit Satzpause aus config.json.
 """
 import importlib.util
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -30,24 +33,24 @@ LIFT = ("Du steckst im Aufzug fest. Was jetzt? Erstens: Ruhig bleiben. Ein Aufzu
         "rauszuklettern. Genau dabei passieren die meisten Unfälle. Warte, bis Hilfe kommt. Speicher dir das "
         "Video für den Notfall.")
 LIFT_TIMINGS = """\
-=== studio/stories/006-lift-stecken.json | 99 Wörter | Sprechzeit ca. 38.1 s | Szene (nach der Klappe) ca. 38.7 s
+=== studio/stories/006-lift-stecken.json | 99 Wörter | Sprechzeit ca. 33.9 s | Szene (nach der Klappe) ca. 34.5 s
 Titel: Was tun, wenn du im Aufzug stecken bleibst? 🛗 | Hook (oben, 0–3 s): Du steckst im Aufzug fest
-  S01   0.1–  1.8 s | Du steckst im Aufzug fest.
-  S02   1.8–  2.7 s | Was jetzt?
-  S03   2.7–  3.4 s | Erstens:
-  S04   3.4–  4.4 s | Ruhig bleiben.
-  S05   4.4–  8.0 s | Ein Aufzug ist nicht luftdicht, dir geht die Luft nicht aus.
-  S06   8.0– 12.5 s | Und er stürzt auch nicht einfach ab, dafür gibt es mehrere Sicherheitsbremsen.
-  S07  12.5– 13.3 s | Zweitens:
-  S08  13.3– 18.6 s | Drück den Notruf-Knopf, meistens eine gelbe Glocke, und halte ihn ein paar Sekunden gedrückt.
-  S09  18.6– 21.6 s | Darüber erreichst du jemanden, der Hilfe schickt.
-  S10  21.6– 22.4 s | Drittens:
-  S11  22.4– 27.0 s | Wenn das nicht geht, ruf die 112 an und sag genau, in welchem Gebäude du bist.
-  S12  27.0– 28.2 s | Und ganz wichtig:
-  S13  28.2– 31.8 s | Versuch niemals, die Türen aufzustemmen oder rauszuklettern.
-  S14  31.8– 34.3 s | Genau dabei passieren die meisten Unfälle.
-  S15  34.3– 35.9 s | Warte, bis Hilfe kommt.
-  S16  35.9– 38.2 s | Speicher dir das Video für den Notfall.
+  S01   0.0–  1.2 s | Du steckst im Aufzug fest.
+  S02   1.6–  2.1 s | Was jetzt?
+  S03   2.5–  2.9 s | Erstens:
+  S04   3.3–  3.9 s | Ruhig bleiben.
+  S05   4.3–  7.0 s | Ein Aufzug ist nicht luftdicht, dir geht die Luft nicht aus.
+  S06   7.4– 10.8 s | Und er stürzt auch nicht einfach ab, dafür gibt es mehrere Sicherheitsbremsen.
+  S07  11.2– 11.7 s | Zweitens:
+  S08  12.1– 16.3 s | Drück den Notruf-Knopf, meistens eine gelbe Glocke, und halte ihn ein paar Sekunden gedrückt.
+  S09  16.7– 18.9 s | Darüber erreichst du jemanden, der Hilfe schickt.
+  S10  19.3– 19.8 s | Drittens:
+  S11  20.2– 23.7 s | Wenn das nicht geht, ruf die 112 an und sag genau, in welchem Gebäude du bist.
+  S12  24.1– 24.9 s | Und ganz wichtig:
+  S13  25.3– 28.0 s | Versuch niemals, die Türen aufzustemmen oder rauszuklettern.
+  S14  28.4– 30.2 s | Genau dabei passieren die meisten Unfälle.
+  S15  30.6– 31.8 s | Warte, bis Hilfe kommt.
+  S16  32.2– 33.8 s | Speicher dir das Video für den Notfall.
 
 """
 
@@ -244,17 +247,48 @@ class QueueTest(unittest.TestCase):
             self.assertEqual(r.stdout, LIFT_TIMINGS, ref)
         r = self.run_queue("--timings", "6", "--json")
         data = json.loads(r.stdout)[0]
-        self.assertEqual((data["woerter"], data["szene"], len(data["saetze"])), (99, 38.68, 16))
-        self.assertEqual(data["saetze"][0], {"nr": "S01", "von": 0.15, "bis": 1.82, "text": "Du steckst im Aufzug fest."})
+        self.assertEqual((data["woerter"], data["szene"], len(data["saetze"])), (99, 34.53, 16))
+        self.assertEqual(data["saetze"][0], {"nr": "S01", "von": 0.03, "bis": 1.18, "text": "Du steckst im Aufzug fest."})
+        self.assertAlmostEqual(data["saetze"][1]["von"] - data["saetze"][0]["bis"], 0.4, delta=0.011)  # Satzpause
         r = self.run_queue("--timings", "7")
         self.assertEqual(r.returncode, 1)
         self.assertIn("Keine Geschichte mit der Nummer 007", r.stderr)
+
+    def test_timings_follow_configured_pause(self):
+        self.write("studio/config.json", {"queue_min": 3, "satzpause": 0.25})
+        self.write("studio/stories/001-eins.json", story("Eins", text="Erster Satz, mit Komma. Zweiter Satz!"))
+        data = json.loads(self.run_queue("--timings", "1", "--json").stdout)[0]
+        first, second = data["saetze"]
+        self.assertAlmostEqual(second["von"] - first["bis"], 0.25, delta=0.011)
+        # 0,07 s + 0,0415 s pro Zeichen + 0,13 s pro Komma (gemessen mit der kostenlosen Stimme)
+        self.assertAlmostEqual(first["bis"] - first["von"], 0.07 + 23 * 0.0415 + 0.13, delta=0.011)
+        self.assertAlmostEqual(data["sprechzeit"], second["bis"] + 0.09, delta=0.011)
 
     @unittest.skipUnless(os.environ.get("STUDIO_TIMINGS_REF"), "STUDIO_TIMINGS_REF nicht gesetzt")
     def test_real_stories_match_reference(self):
         r = subprocess.run([sys.executable, "-B", str(STUDIO / "queue.py"), "--timings", "alle"],
                            capture_output=True, text=True, cwd=STUDIO.parent)
-        self.assertEqual(r.stdout, Path(os.environ["STUDIO_TIMINGS_REF"]).read_text(encoding="utf-8"))
+        self.assertEqual(r.returncode, 0, r.stderr)
+
+        def structure(text):
+            """{Geschichte: (Wörter, [(Satznummer, Satztext)])} – ohne Sekunden, ohne Titel-/Hook-Zeile."""
+            out, current = {}, None
+            for line in text.splitlines():
+                head = re.match(r"=== (\S+) \| (\d+) Wörter", line)
+                if head:
+                    current = out.setdefault(head.group(1), (int(head.group(2)), []))
+                    continue
+                sentence = re.match(r"  (S\d\d) .*? s \| (.*)$", line)
+                if sentence and current is not None:
+                    current[1].append(sentence.groups())
+            return out
+        reference = structure(Path(os.environ["STUDIO_TIMINGS_REF"]).read_text(encoding="utf-8"))
+        now = structure(r.stdout)
+        self.assertTrue(reference, "Vergleichsdatei enthält keine Geschichten")
+        for name, wanted in reference.items():
+            with self.subTest(story=name):
+                self.assertIn(name, now)
+                self.assertEqual(now[name], wanted)
 
     # ------------------------------------------------------------ Kommandozeile
     def test_help_in_german(self):

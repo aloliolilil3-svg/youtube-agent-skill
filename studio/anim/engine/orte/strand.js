@@ -34,7 +34,7 @@ registriereOrt({
     steg_ende: spot([9.0, 0.55, -20.5], 180, 'stehen', 'am Ende des Stegs, Blick aufs Meer'),
     rettungsturm: spot([-8.5, 2.2, 1.0], 0, 'stehen', 'oben auf dem Rettungsturm'),
     kiosk: spot([-12.5, 0, 6.5], 180, 'stehen', 'vor dem Strandkiosk'),
-    palme: spot([6.5, 0, 6.0], -30, 'stehen', 'unter der Palme'),
+    palme: spot([9.6, 0, 7.6], -40, 'stehen', 'unter der Palme rechts'),
     links_aussen: spot([-26, 0, 3], 90, 'stehen', 'außerhalb des Bildes links'),
     rechts_aussen: spot([26, 0, 3], -90, 'stehen', 'außerhalb des Bildes rechts'),
   },
@@ -78,7 +78,7 @@ registriereOrt({
     for (let z = -5; z >= -21; z -= 2.6) for (const x of [8.2, 9.8]) add(bau.klotz(0.18, 2.2, 0.18, '#6b4426', [x, -1.7, z], { rau: 0.9 }));
     add(bau.klotz(1.8, 0.45, 1.2, '#a8774a', [9, 0, -4.4], { material: holz }));
     // Palmen
-    for (const [x, z, s] of [[6.5, 6.5, 1.2], [-15, 4, 1.4], [14, 3, 1.1], [-6, 12, 1.3], [18, 11, 1.3]]) { const p = baum(ctx, x, z, s, 'palme'); keineVerdeckung(p); add(p); }
+    for (const [x, z, s] of [[10.5, 8.5, 1.2], [-15, 4, 1.4], [15, 2, 1.1], [-6, 12, 1.3], [19, 11, 1.3]]) { const p = baum(ctx, x, z, s, 'palme'); keineVerdeckung(p); add(p); }
     // Sonnenschirme, Liegestühle, Handtücher, Sandburg, Wasserball, Eimer
     for (const [x, f] of [[3.0, '#2f6fdb'], [4.5, '#e0403a']]) add(setze(D.liegestuhl(ctx, { farbe: f }), x, 0, 3.0));
     add(setze(D.sonnenschirm(ctx, { farbe: '#f7cf2d', radius: 1.4 }), 3.75, 0, 4.6));

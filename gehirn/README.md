@@ -1,0 +1,34 @@
+# Arbeitsgehirn – Rryum
+
+Hier steht alles, was eine neue Claude-Sitzung wissen muss, um **sofort weiterzuarbeiten** – ohne etwas
+neu herauszufinden oder doppelt zu machen. Es wird nach jedem erfolgreichen Schritt aktualisiert.
+
+> Das Repository ist **öffentlich**: hier stehen nie Schlüssel, Passwörter, Tokens oder private Daten
+> (keine E-Mail-Adressen, keine Namen außer dem Kanalnamen „Rryum“).
+
+**Beim Start jeder Sitzung:** zuerst `gehirn/stand.md` lesen, dann über die Gedankenkarte `gehirn/KARTE.md`
+(vom Großen zum Kleinen) genau den Ast öffnen, den die Aufgabe braucht.
+
+| Datei | Inhalt | Wird … |
+|---|---|---|
+| [KARTE.md](KARTE.md) | **Gedankenkarte** vom Großen zum Kleinen – wo welches Wissen liegt | gepflegt |
+| [varianten.md](varianten.md) | **Viele Varianten für jeden Schritt** (Typ, Hook, Aufbau, Ende, Figur, Ort, Licht, Kamera …) und Notfall-Varianten | ergänzt und bewertet |
+| [stand.md](stand.md) | Wo wir gerade stehen, was als Nächstes kommt, was offen ist | nach jedem Schritt neu geschrieben |
+| [entscheidungen.md](entscheidungen.md) | Was entschieden wurde und warum (mit Datum) | ergänzt |
+| [gelernt.md](gelernt.md) | Erfahrungen, Fallen und ihre Lösungen | ergänzt |
+| [anleitungen.md](anleitungen.md) | Kurzanleitungen für wiederkehrende Aufgaben | gepflegt |
+| [verlauf.md](verlauf.md) | Was wann gemacht wurde (Videos, Läufe, Zahlen) | ergänzt |
+
+**Werkzeug** (trägt mit Datum ein und weist alles zurück, was wie ein Schlüssel aussieht):
+
+```bash
+python3 studio/gehirn.py entscheidung "Text"   # → entscheidungen.md
+python3 studio/gehirn.py gelernt "Text"        # → gelernt.md
+python3 studio/gehirn.py verlauf "Text"        # → verlauf.md
+python3 studio/gehirn.py suchen WORT           # alles im Gehirn durchsuchen
+python3 studio/gehirn.py zeigen [datei]        # stand.md (oder eine andere Datei) anzeigen
+python3 studio/gehirn.py varianten G2 H-B E1   # letzte Varianten zeigen und neue Wahl prüfen
+```
+
+Weitere Wissensquellen im Repository: `studio/FORMAT.md` (Regelbuch für gute Videos),
+`studio/ideen.md` (Ideen-Liste), `studio/DAILY.md` (täglicher Ablauf), `CLAUDE.md` (feste Regeln).
