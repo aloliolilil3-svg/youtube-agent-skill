@@ -505,11 +505,13 @@ function teppicheFertig(liste, Z, dauer) {
     for (const t of l) {
       if (cur && t.von <= cur.bis + rg.teppich_luecke) {
         cur.bis = Math.max(cur.bis, t.bis); cur.staerke = Math.max(cur.staerke, t.staerke); cur.mindestens = Math.max(cur.mindestens, t.mindestens);
+        cur.fest = cur.fest || t.fest;
       } else { if (cur) out.push(cur); cur = { ...t }; }
     }
     if (cur) out.push(cur);
   }
-  return out.filter((t) => t.bis - t.von >= Math.max(rg.teppich_min, t.mindestens || 0)).sort((a, b) => a.von - b.von || a.g.localeCompare(b.g));
+  // zu kurze automatische Teppiche weglassen (die aus der Korrektur-Datei bleiben immer)
+  return out.filter((t) => t.fest || t.bis - t.von >= Math.max(rg.teppich_min, t.mindestens || 0)).sort((a, b) => a.von - b.von || a.g.localeCompare(b.g));
 }
 
 // ---------------------------------------------------------------- Musik-Vorschlag
@@ -571,7 +573,7 @@ function ladeKorrektur(datei, mod, zeiten, dauer, Z) {
       if (d.von == null || d.bis == null) fehler(`${wo}: ${f}: Teppich „${d.geraeusch}“ braucht "von" und "bis".`);
       const von = zeit(d.von, `${f}.von`), bis = zeit(d.bis, `${f}.bis`);
       if (!(bis > von)) fehler(`${wo}: ${f}: "bis" muss nach "von" liegen.`);
-      teppiche.push({ von, bis, g: d.geraeusch, staerke: d.staerke ?? 0.4, quelle: `dazu:${d.geraeusch}@${String(d.von).replace(/\s+/g, '')}`, mindestens: 0 });
+      teppiche.push({ von, bis, g: d.geraeusch, staerke: d.staerke ?? 0.4, quelle: `dazu:${d.geraeusch}@${String(d.von).replace(/\s+/g, '')}`, mindestens: 0, fest: true });
     } else if (Z._geraeusche.includes(d.geraeusch)) {
       if (d.zeit == null) fehler(`${wo}: ${f}: "zeit" fehlt (Anker wie im Drehbuch, z. B. "S05+0.3").`);
       const t = zeit(d.zeit, `${f}.zeit`);

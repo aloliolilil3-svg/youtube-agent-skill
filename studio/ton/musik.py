@@ -412,20 +412,29 @@ def _form_finden(st: dict, dauer: float, wunsch_bpm: float) -> tuple:
     return best[1], best[2], best[3]
 
 
-def _form_bauen(m: int) -> tuple:
-    """→ (vorspiel, phrasen, zwischen, anhang, kurz): Takte Vorspiel, Anzahl 4-Takt-Phrasen, …"""
+def _form_bauen(m: int) -> dict:
+    """Form zur Taktzahl m (Takte vor dem Schlussakkord): Vorspiel, 4-Takt-Phrasen, Zwischenspiel/Anhang (2 Takte),
+    Atemtakt (1 Takt nach einem Ganzschluss) oder die Kurzform für ganz kurze Stücke."""
+    form = dict(vorspiel=0, phrasen=0, zwischen=False, anhang=False, luft=False, kurz=False)
     if m == 0:
-        return 0, 0, False, False, False
+        return form
     if m <= 2:
-        return m - 1, 0, False, False, True
+        return dict(form, vorspiel=m - 1, kurz=True)
     if m == 3:
-        return 0, 1, False, False, False
-    vorspiel = 2 if m % 2 else (3 if m >= 10 else 1)
-    rest = m - vorspiel + 1
-    phrasen, extra = rest // 4, (rest % 4) // 2
-    zwischen = extra == 1 and phrasen >= 3
-    anhang = extra == 1 and not zwischen
-    return vorspiel, phrasen, zwischen, anhang, False
+        return dict(form, phrasen=1)
+    if m == 4:
+        return dict(form, vorspiel=1, phrasen=1)
+    rest = m - 1  # Takte für Phrasen (inkl. Schlusstakt) und Einschübe nach 2 Takten Vorspiel
+    phrasen, extra = rest // 4, rest % 4
+    form.update(vorspiel=2, phrasen=phrasen)
+    if extra >= 2:
+        form["zwischen" if phrasen >= 3 else "anhang"] = True
+    if extra % 2:
+        if phrasen >= 2:
+            form["luft"] = True
+        else:
+            form["vorspiel"] = 3
+    return form
 
 
 # ------------------------------------------------------------------------------------------------ Melodie
@@ -437,7 +446,11 @@ def _richtung(kontur: str, i: int, n: int) -> int:
 
 class _Melodie:
     """Erfindet die Melodie: Motiv (1–2 Takte) → Phrase (4 Takte) → Periode (8 Takte), Schlusswendungen.
-    Töne sind Tonleiter-Stufen (0 = Grundton, 7 = eine Oktave höher); Noten: (takt, schritt, dauer, stufe)."""
+    Töne sind Tonleiter-Stufen (0 = Grundton, 7 = eine Oktave höher); Noten: (takt, schritt, dauer, stufe).
+    Von jedem Motiv und jeder Fortspinnung werden mehrere Fassungen gebaut; die mit den wenigsten Fehlern
+    (Tritonus, Hin-und-her, Reibungen auf langen Tönen, Sprünge ohne Gegenschritt …) gewinnt."""
+
+    VERSUCHE = 10
 
     def __init__(self, rng: random.Random, st: dict, grund_midi: int, skala: tuple):
         self.rng, self.st, self.grund, self.skala = rng, st, grund_midi, skala
@@ -455,6 +468,14 @@ class _Melodie:
     def im_bereich(self, g: int) -> bool:
         return self.lo <= g <= self.hi
 
+    def reibung(self, g: int, stufe: int) -> bool:
+        """Fremdton, der auf längeren Tönen reibt: Halbton über einem Akkordton oder Tritonus zum Grundton."""
+        if _akkordton(g, stufe):
+            return False
+        pc = self.midi(g) % 12
+        akk = [self.midi(stufe + k) % 12 for k in (0, 2, 4)]
+        return any((pc - a) % 12 == 1 for a in akk) or (pc - akk[0]) % 12 == 6
+
     # ---- Rhythmus
     def rhythmus(self, takte: int, lang_am_ende=False, mindestens=2) -> list:
         for _ in range(20):
@@ -466,14 +487,63 @@ class _Melodie:
                 return r
         return _anschlaege("x.x.x..." * (2 * takte))
 
+    # ---- Bewertung
+    def fehler(self, noten: list, akk) -> float:
+        """Strafpunkte für eine Tonfolge [(takt, schritt, dauer, stufe)]; akk(takt, schritt) → Akkordstufe."""
+        g = [n[3] for n in noten]
+        p, n = 0.0, len(g)
+        for i in range(1, n):
+            iv = g[i] - g[i - 1]
+            if self.tritonus(g[i], g[i - 1]):
+                p += 4
+            if abs(iv) >= 3:
+                p += 0.4
+                if i + 1 < n and not 0 < -_vz(iv) * (g[i + 1] - g[i]) <= 2:
+                    p += 1.2
+            if abs(iv) > 4:
+                p += 3
+            if i >= 3 and g[i] == g[i - 2] and g[i - 1] == g[i - 3] and g[i] != g[i - 1]:
+                p += 3
+            if i >= 2 and g[i] == g[i - 1] == g[i - 2]:
+                p += 2
+        for t, s, d, x in noten:
+            stufe = akk(t, s)
+            if not _akkordton(x, stufe):
+                if s % 8 == 0:
+                    p += 6
+                if d >= 3 and self.reibung(x, stufe):
+                    p += 2.5
+                elif d >= 6:
+                    p += 0.8
+        if n >= 4:
+            if len(set(g)) < 3:
+                p += 3
+            spanne = max(g) - min(g)
+            p += 2 if spanne < 2 else 0
+            p += 1.5 * max(0, spanne - 7)
+            if g.count(max(g)) > 1 and n >= 5:
+                p += 0.4
+        return p
+
+    def beste(self, bauen, akk, vorher=()) -> list:
+        """Mehrere Fassungen bauen, die beste (wenigste Strafpunkte, inkl. Übergang von `vorher`) nehmen."""
+        best = None
+        for _ in range(self.VERSUCHE):
+            noten = bauen()
+            p = self.fehler(list(vorher) + noten, akk) if vorher else self.fehler(noten, akk)
+            if best is None or p < best[0] - 1e-9:
+                best = (p, noten)
+        return best[1]
+
     # ---- Töne
     def startton(self, stufe: int) -> int:
         ziel = self.mitte + self.rng.uniform(-2.0, 2.0)
         kand = [g for g in range(self.lo + 1, self.hi) if _akkordton(g, stufe)]
         return min(kand, key=lambda g: abs(g - ziel))
 
-    def naechster(self, prev: int, schritt: int, stufe: int, richt: int, sprung: int, bisher: list) -> int:
+    def naechster(self, prev: int, schritt: int, dauer: int, stufe: int, richt: int, bisher: list) -> int:
         stark, mittel = schritt % 8 == 0, schritt % 4 == 0 and schritt % 8
+        sprung = bisher[-1] - bisher[-2] if len(bisher) >= 2 else 0
         w_iv = self.st["schritte"]
         kand = []
         for g in range(prev - 4, prev + 5):
@@ -485,19 +555,26 @@ class _Melodie:
             if stark:
                 if not ist_akk:
                     continue
-                w = max(w, 0.12)
+                w = max(w, 0.12) if iv else w
             elif mittel and ist_akk:
                 w *= 1.6
+            if not ist_akk:
+                if dauer >= 3 and self.reibung(g, stufe):
+                    w *= 0.06
+                elif dauer >= 6:
+                    w *= 0.35
             d = _vz(g - prev)
             if d:
-                w *= 1.5 if d == richt else 0.6
+                w *= 1.6 if d == richt else 0.55
             if abs(sprung) >= 2 and d:      # nach einem Sprung: Schritt zurück
                 if d == -_vz(sprung) and iv == 1:
                     w *= 6.0 if abs(sprung) >= 3 else 2.5
                 elif d == _vz(sprung) and iv >= 2:
                     w *= 0.1
-            if iv == 0 and len(bisher) >= 2 and bisher[-2] == prev:
-                w *= 0.05                    # höchstens zweimal derselbe Ton
+            if iv == 0:
+                w *= 0.05 if len(bisher) >= 2 and bisher[-2] == prev else 0.6
+            if len(bisher) >= 3 and g == bisher[-2] and prev == bisher[-3] and g != prev:
+                w *= 0.05                    # kein Hin und Her (a-b-a-b)
             if self.tritonus(g, prev):
                 w *= 0.02
             w *= math.exp(-max(0.0, abs(g - self.mitte) - 4) * 0.6)
@@ -510,46 +587,43 @@ class _Melodie:
         kand = [x for x in range(self.lo, self.hi + 1) if _akkordton(x, stufe)]
         return min(kand, key=lambda x: (abs(x - g), 0 if _vz(x - g) == richt else 1))
 
-    def motiv(self, rhythmus: list, akk, kontur=None, start=None) -> tuple:
-        """Motiv-Töne zum Rhythmus [(schritt, dauer)] – Schritte ab Motivanfang, akk(schritt) → Akkordstufe."""
+    def motiv(self, rhythmus: list, akk, kontur=None) -> tuple:
+        """Motiv-Töne zum Rhythmus [(schritt, dauer)] – Schritte ab Motivanfang; akk(takt, schritt) → Stufe."""
         kontur = kontur or _wahl(self.rng, self.st["konturen"])
-        toene = []
-        for i, (s, _d) in enumerate(rhythmus):
-            if i == 0:
-                g = start if start is not None else self.startton(akk(s))
-            else:
-                sprung = toene[-1] - toene[-2] if len(toene) >= 2 else 0
-                g = self.naechster(toene[-1], s % 16, akk(s), _richtung(kontur, i, len(rhythmus)), sprung, toene)
-            toene.append(g)
-        return [(s // 16, s % 16, d, g) for (s, d), g in zip(rhythmus, toene)], kontur
+
+        def bauen():
+            toene = []
+            for i, (s, d) in enumerate(rhythmus):
+                t, ss = divmod(s, 16)
+                if i == 0:
+                    toene.append(self.startton(akk(t, ss)))
+                else:
+                    toene.append(self.naechster(toene[-1], ss, d, akk(t, ss), _richtung(kontur, i, len(rhythmus)),
+                                                toene))
+            return [(s // 16, s % 16, d, g) for (s, d), g in zip(rhythmus, toene)]
+        return self.beste(bauen, akk), kontur
 
     def verschieben(self, noten: list, delta: int) -> list:
-        neu = [(t, s, d, g + delta) for t, s, d, g in noten]
-        for _ in range(3):
-            hoch, tief = max(n[3] for n in neu), min(n[3] for n in neu)
-            if hoch > self.hi and tief - 7 >= self.lo - 1:
-                neu = [(t, s, d, g - 7) for t, s, d, g in neu]
-            elif tief < self.lo and hoch + 7 <= self.hi + 1:
-                neu = [(t, s, d, g + 7) for t, s, d, g in neu]
-        return [(t, s, d, min(max(g, self.lo), self.hi)) for t, s, d, g in neu]
+        return [(t, s, d, g + delta) for t, s, d, g in noten]
 
-    def anpassen(self, noten: list, akk_takte: list, versatz: int = 0) -> list:
-        """Starke Zeiten (1 und 3) auf Akkordtöne setzen, danach Sprünge glätten. akk_takte[takt - versatz]."""
+    def anpassen(self, noten: list, akk) -> list:
+        """Starke Zeiten (1 und 3) auf Akkordtöne setzen, danach schwache Töne glätten."""
         out = []
         for t, s, d, g in noten:
-            stufe = _akk_bei(akk_takte[t - versatz], s)
+            stufe = akk(t, s)
             if s % 8 == 0 and not _akkordton(g, stufe):
                 prev = out[-1][3] if out else g
-                kand = [g + k for k in (-1, 1, -2, 2) if _akkordton(g + k, stufe) and self.im_bereich(g + k)]
+                kand = [g + k for k in (-1, 1, -2, 2) if _akkordton(g + k, stufe) and self.im_bereich(g + k)
+                        and not self.tritonus(g + k, prev)]
                 if kand:
                     g = min(kand, key=lambda x: (abs(x - prev) + abs(x - g), abs(x - g)))
                 else:
                     g = self.naechster_akkordton(g, stufe)
             out.append((t, s, d, g))
-        return self.glaetten(out, akk_takte, versatz)
+        return self.glaetten(out, akk)
 
-    def glaetten(self, noten: list, akk_takte: list, versatz: int = 0) -> list:
-        """Schwache Töne: keine Sprünge über eine Quinte, kein Tritonus, nicht zweimal weit springen."""
+    def glaetten(self, noten: list, akk) -> list:
+        """Schwache Töne: keine Sprünge über eine Quinte, kein Tritonus, keine Reibung auf langen Tönen."""
         noten = list(noten)
         for i in range(1, len(noten)):
             t, s, d, g = noten[i]
@@ -557,46 +631,53 @@ class _Melodie:
                 continue
             prev = noten[i - 1][3]
             nach = noten[i + 1][3] if i + 1 < len(noten) else None
-            stufe = _akk_bei(akk_takte[t - versatz], s)
-            schlecht = abs(g - prev) > 4 or self.tritonus(g, prev)
+            stufe = akk(t, s)
+            schlecht = abs(g - prev) > 4 or self.tritonus(g, prev) or (d >= 3 and self.reibung(g, stufe))
             if nach is not None:
-                schlecht = schlecht or abs(nach - g) > 4 or (abs(g - prev) >= 3 and abs(nach - g) >= 3)
+                schlecht = schlecht or abs(nach - g) > 4 or self.tritonus(nach, g) \
+                    or (abs(g - prev) >= 3 and abs(nach - g) >= 3)
             if schlecht:
                 ziel = prev if nach is None else (prev + nach) / 2
                 kand = [x for x in range(prev - 2, prev + 3) if self.im_bereich(x) and not self.tritonus(x, prev)
-                        and (nach is None or abs(nach - x) <= 4)]
+                        and (nach is None or (abs(nach - x) <= 4 and not self.tritonus(nach, x)))
+                        and not (d >= 3 and self.reibung(x, stufe))]
                 if kand:
                     g = min(kand, key=lambda x: (abs(x - ziel) - (0.4 if _akkordton(x, stufe) else 0), abs(x - prev)))
                 noten[i] = (t, s, d, g)
         return noten
 
     def variation(self, motiv: list, akk_a: list, akk_b: list) -> list:
-        """Takt 2 einer Phrase: das Motiv (1 Takt) über dem neuen Akkord – versetzt, gehalten oder am Ende verändert."""
-        art = _wahl(self.rng, {"sequenz": 4, "halten": 3, "ende": 2, "rhythmus": 1})
-        noten = [(0, s, d, g) for _t, s, d, g in motiv]
-        if art == "sequenz":
-            delta = (akk_b[0][1] - akk_a[0][1]) % 7
-            noten = self.verschieben(noten, delta - 7 if delta > 3 else delta)
-        if art == "rhythmus":  # zweite Takthälfte mit neuem Rhythmus weiterspinnen
-            erste = [n for n in noten if n[1] < 8]
-            zweite = _anschlaege(_wahl(self.rng, self.st["zellen"]))
-            toene = [n[3] for n in erste]
-            for s, d in zweite:
-                sprung = toene[-1] - toene[-2] if len(toene) >= 2 else 0
-                toene.append(self.naechster(toene[-1], s + 8, _akk_bei(akk_b, s + 8), -_vz(sprung) or 1, sprung,
-                                            toene))
-                erste.append((0, s + 8, d, toene[-1]))
-            noten = erste
-        noten = self.anpassen(noten, [akk_b])
-        if art == "ende" and len(noten) >= 3:  # die letzten 1–2 Töne neu
-            k = 2 if len(noten) >= 4 and noten[-2][1] % 8 else 1
-            toene = [n[3] for n in noten[:-k]]
-            for t, s, d, _g in noten[-k:]:
-                sprung = toene[-1] - toene[-2] if len(toene) >= 2 else 0
-                toene.append(self.naechster(toene[-1], s, _akk_bei(akk_b, s), self.rng.choice((-1, 1)), sprung,
-                                            toene))
-            noten = [(t, s, d, g) for (t, s, d, _), g in zip(noten, toene)]
-        return noten
+        """Takt 2 einer Phrase: das Motiv (1 Takt) über dem neuen Akkord – versetzt (Sequenz), gehalten oder am
+        Ende bzw. in der zweiten Hälfte verändert."""
+        akk = lambda t, s: _akk_bei(akk_b, s)  # noqa: E731
+        letzter = motiv[-1][3]
+
+        def bauen():
+            art = _wahl(self.rng, {"sequenz": 4, "halten": 3, "ende": 2, "rhythmus": 1})
+            noten = [(0, s, d, g) for _t, s, d, g in motiv]
+            if art == "sequenz":  # um den Abstand der Akkord-Grundtöne versetzen, Richtung mit dem kleinsten Sprung
+                d0 = (akk_b[0][1] - akk_a[0][1]) % 7
+                kand = [self.verschieben(noten, x) for x in (d0, d0 - 7)
+                        if all(self.im_bereich(n[3] + x) for n in noten)]
+                if kand:
+                    noten = min(kand, key=lambda v: abs(v[0][3] - letzter))
+            if art == "rhythmus":  # zweite Takthälfte mit neuem Rhythmus weiterspinnen
+                erste = [n for n in noten if n[1] < 8] or noten[:1]
+                toene = [n[3] for n in erste]
+                for s, d in _anschlaege(_wahl(self.rng, self.st["zellen"])):
+                    toene.append(self.naechster(toene[-1], s + 8, d, _akk_bei(akk_b, s + 8),
+                                                self.rng.choice((-1, 1)), toene))
+                    erste.append((0, s + 8, d, toene[-1]))
+                noten = erste
+            noten = self.anpassen(noten, akk)
+            if art == "ende" and len(noten) >= 3:  # die letzten 1–2 Töne neu
+                k = 2 if len(noten) >= 4 and noten[-2][1] % 8 else 1
+                toene = [n[3] for n in noten[:-k]]
+                for t, s, d, _g in noten[-k:]:
+                    toene.append(self.naechster(toene[-1], s, d, _akk_bei(akk_b, s), self.rng.choice((-1, 1)), toene))
+                noten = [(t, s, d, g) for (t, s, d, _), g in zip(noten, toene)]
+            return noten
+        return self.beste(bauen, akk, vorher=[(-1, 15, 1, letzter)])
 
     def ziel(self, art: str, stufe: int, prev: int) -> int:
         """Schlusston: Ganzschluss = Grundton, Halbschluss = Akkordton des Schlussakkords (nicht der Grundton)."""
@@ -607,32 +688,40 @@ class _Melodie:
         return min(kand, key=lambda g: abs(g - prev) + self.rng.random() * 1.5)
 
     def weg(self, rhythmus: list, start: int, an: int, akk: list) -> list:
-        """Töne zum Rhythmus eines Takts: erster = start, letzter = an, dazwischen vor allem Schritte."""
+        """Töne zum Rhythmus eines Takts: erster = start, letzter = an, dazwischen vor allem Schritte – mit einem
+        kleinen Bogen nach oben oder unten, damit die Linie nicht auf der Stelle tritt."""
         n = len(rhythmus)
+        bogen = self.rng.choice((-2.0, 2.0, 2.5, -1.5)) if n >= 4 else 0.0
         toene = [start]
         for i in range(1, n):
-            s = rhythmus[i][0]
+            s, dauer = rhythmus[i]
             rest = n - 1 - i
             prev = toene[-1]
             if rest == 0:
                 toene.append(an)
                 break
-            ideal = start + (an - start) * i / (n - 1)
+            u = i / (n - 1)
+            ideal = start + (an - start) * u + bogen * math.sin(math.pi * u)
             stufe = _akk_bei(akk, s)
             kand = []
             for g in range(prev - 2, prev + 3):
                 if not self.im_bereich(g) or abs(an - g) > 2 * rest:
                     continue
                 iv = abs(g - prev)
-                w = (0.25, 1.0, 0.45)[iv] * math.exp(-abs(g - ideal) * 0.8)
+                w = (0.12, 1.0, 0.45)[iv] * math.exp(-abs(g - ideal) * 0.8)
+                ist_akk = _akkordton(g, stufe)
                 if s % 8 == 0:
-                    w *= 2.5 if _akkordton(g, stufe) else 0.01
-                elif s % 4 == 0 and _akkordton(g, stufe):
+                    w *= 2.5 if ist_akk else 0.01
+                elif s % 4 == 0 and ist_akk:
                     w *= 1.4
-                if self.tritonus(g, prev):
+                if not ist_akk and dauer >= 3 and self.reibung(g, stufe):
+                    w *= 0.06
+                if self.tritonus(g, prev) or (rest == 1 and self.tritonus(an, g)):
                     w *= 0.02
                 if iv == 0 and len(toene) >= 2 and toene[-2] == prev:
                     w *= 0.1
+                if len(toene) >= 3 and g == toene[-2] and prev == toene[-3] and g != prev:
+                    w *= 0.05
                 kand.append((g, w))
             if not kand:
                 toene.append(prev + _vz(an - prev) * min(2, abs(an - prev)))
@@ -644,13 +733,14 @@ class _Melodie:
         """Takt 3 (zum Schluss hinführen) und Takt 4 (Schlusston, lang). → (noten, rhythmus von Takt 3)"""
         ziel = self.ziel(art, akk4[0][1], prev)
         r3 = rhythmus or self.rhythmus(1, mindestens=3)
-        s_last = r3[-1][0]
+        s_last, d_last = r3[-1]
         stufe_last = _akk_bei(akk3, s_last)
         an = None
         reihe = [1, -1] if self.rng.random() < 0.6 else [-1, 1]
         for k in reihe + [2, -2, 3, -3]:
             g = ziel + k
-            if self.im_bereich(g) and (s_last % 8 or _akkordton(g, stufe_last)) and not self.tritonus(g, ziel):
+            if self.im_bereich(g) and (s_last % 8 or _akkordton(g, stufe_last)) and not self.tritonus(g, ziel) \
+                    and not (d_last >= 3 and self.reibung(g, stufe_last)):
                 an = g
                 break
         if an is None:
@@ -664,35 +754,39 @@ class _Melodie:
             start = min(kand, key=lambda g: abs(g - prev) * 1.0 + abs(g - an) * 0.35 + (0.6 if g == prev else 0))
         else:
             start = self.naechster_akkordton(prev, stufe0)
-        takt3 = [(2, s, d, g) for _t, s, d, g in self.weg(r3, start, an, akk3)]
-        takt4 = [(3, 0, _wahl(self.rng, self.st["kadenz"]), ziel)]
-        return takt3 + takt4, r3
+        akk = lambda t, s: _akk_bei(akk3 if t == 2 else akk4, s)  # noqa: E731
+        dauer4 = _wahl(self.rng, self.st["kadenz"])
+        schluss = [(3, 0, dauer4, ziel)]
+        takt3 = self.beste(lambda: [(2, s, d, g) for _t, s, d, g in self.weg(r3, start, an, akk3)], akk,
+                           vorher=[(1, 15, 1, prev)])
+        return takt3 + schluss, r3
 
     def periode(self, akk_v: list, akk_n: list, form: str, kontur=None, nicht_rhythmus=None) -> tuple:
         """Vordersatz (Halbschluss) und Nachsatz (Ganzschluss) – je 4 Takte."""
+        akk_vf = lambda t, s: _akk_bei(akk_v[t], s)  # noqa: E731
+        akk_nf = lambda t, s: _akk_bei(akk_n[t], s)  # noqa: E731
         if form == "satz":
             for _ in range(8):
                 r = self.rhythmus(1, mindestens=3)
                 if r != nicht_rhythmus:
                     break
-            motiv, kontur = self.motiv(r, lambda s: _akk_bei(akk_v[0], s), kontur)
+            motiv, kontur = self.motiv(r, akk_vf, kontur)
             kopf = motiv + [(1, s, d, g) for _t, s, d, g in self.variation(motiv, akk_v[0], akk_v[1])]
         else:
             for _ in range(8):
                 r = self.rhythmus(2, lang_am_ende=True, mindestens=4)
                 if r != nicht_rhythmus:
                     break
-            motiv, kontur = self.motiv(r, lambda s: _akk_bei(akk_v[s // 16], s % 16), kontur)
-            kopf = self.anpassen(motiv, akk_v[:2])
+            motiv, kontur = self.motiv(r, akk_vf, kontur)
+            kopf = self.anpassen(motiv, akk_vf)
         schluss_v, r3 = self.kadenz(kopf[-1][3], akk_v[2], akk_v[3], "halb")
         vorder = kopf + schluss_v
         # Nachsatz: gleicher Anfang (über den eigenen Akkorden), neuer Schluss zum Grundton
-        kopf_n = self.anpassen(kopf, akk_n[:2])
+        kopf_n = self.anpassen(kopf, akk_nf)
         if self.rng.random() < 0.35 and len(kopf_n) >= 3:
             t, s, d, g = kopf_n[-1]
             if s % 8:
-                sprung = kopf_n[-2][3] - kopf_n[-3][3]
-                neu = self.naechster(kopf_n[-2][3], s, _akk_bei(akk_n[1], s), self.rng.choice((-1, 1)), sprung,
+                neu = self.naechster(kopf_n[-2][3], s, d, _akk_bei(akk_n[t], s), self.rng.choice((-1, 1)),
                                      [n[3] for n in kopf_n[:-1]])
                 kopf_n[-1] = (t, s, d, neu)
         schluss_n, _ = self.kadenz(kopf_n[-1][3], akk_n[2], akk_n[3], "ganz", rhythmus=r3)
@@ -747,7 +841,8 @@ def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
 
     m, takt_s, ausklang = _form_finden(st, float(dauer), wunsch)
     tempo = 240.0 / takt_s
-    vorspiel, n_phrasen, mit_zwischen, mit_anhang, kurz = _form_bauen(m)
+    form = _form_bauen(m)
+    vorspiel, n_phrasen = form["vorspiel"], form["phrasen"]
 
     # --- Melodie-Material (unabhängig von der Dauer: gleicher Seed = gleiches Thema)
     mel = _Melodie(r_mel, st, 60 + grundton, skala)
@@ -763,27 +858,28 @@ def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
     # --- Takte: (akkorde, teil, phrase, melodie-noten dieses Takts)
     takte_roh = []  # [akkorde, teil, phrase, [(schritt, dauer, stufe)]]
     for i in range(vorspiel):
-        takte_roh.append([intro_folge[i % len(intro_folge)] if vorspiel != 3 or i else intro_folge[0],
-                          "intro", -1, []])
-    if kurz:
+        folge = intro_folge if vorspiel == 2 else ([intro_folge[0]] + intro_folge)[-vorspiel:]
+        takte_roh.append([folge[i], "intro", -1, []])
+    if form["kurz"]:
         a3, a4 = akk["A", "n"][2], akk["A", "n"][3]
         noten_k = mel.kurz(a3, a4)
         takte_roh.append([a3, "kurz", 0, [(s, d, g) for t, s, d, g in noten_k if t == 0]])
         takte_roh.append([a4, "kurz", 0, [(s, d, g) for t, s, d, g in noten_k if t == 1]])
-    phrasen_teile = []
+    perioden = n_phrasen // 2
     for p in range(n_phrasen):
-        periode = p // 2
-        einzeln = p == n_phrasen - 1 and n_phrasen % 2 == 1
-        teil = "A" if einzeln or periode % 2 == 0 else "B"
-        rolle = "n" if (einzeln or p % 2 == 1) else "v"
-        phrasen_teile.append((teil, rolle))
+        if p < 2 * perioden:  # Perioden A, B, A, B …: Vordersatz + Nachsatz
+            teil, rolle = ("A" if (p // 2) % 2 == 0 else "B"), ("v" if p % 2 == 0 else "n")
+        else:  # einzelne letzte Phrase: nach A kommt der Abgesang aus B (Barform A A B), sonst A
+            teil, rolle = ("B" if perioden % 2 == 1 else "A"), "n"
         for k in range(4):
             takte_roh.append([akk[teil, rolle][k], teil, p,
                               [(s, d, g) for t, s, d, g in phrasen_mel[teil, rolle] if t == k]])
-        if mit_zwischen and p == 1:
+        if form["luft"] and p == 1:  # ein Takt zum Atmen nach dem ersten Ganzschluss
+            takte_roh.append([akk[teil, rolle][3], "zwischen", -1, []])
+        if form["zwischen"] and p == 1:
             for k in range(2):
                 takte_roh.append([zwischen_folge[k], "zwischen", -1, []])
-    if mit_anhang:  # die letzten zwei Takte noch einmal (Schlussanhang)
+    if form["anhang"]:  # die letzten zwei Takte noch einmal (Schlussanhang)
         vor = takte_roh[-2]
         takte_roh.append([vor[0], "anhang", vor[2], list(vor[3])])
         letzter = takte_roh[-2]

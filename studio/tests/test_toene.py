@@ -337,7 +337,8 @@ class ToeneTest(unittest.TestCase):
         db, zeiten = self.kopie(name, ordner)
         korrektur = {"aus": ["effekt:platsch@S10+1.9", "wusch*"],
                      "dazu": [{"zeit": "S05+0.3", "geraeusch": "pling", "staerke": 0.8},
-                              {"von": "S12", "bis": "S14", "geraeusch": "regen_teppich", "staerke": 0.4}],
+                              {"von": "S12", "bis": "S14", "geraeusch": "regen_teppich", "staerke": 0.4},
+                              {"von": "S03", "bis": "S03+0.5", "geraeusch": "weltraum_teppich"}],
                      "musik": "gemuetlich"}
         (ordner / f"{name}.toene.json").write_text(json.dumps(korrektur), encoding="utf-8")
         r = self.lauf(db, zeiten, ordner / "plan.json")
@@ -351,6 +352,8 @@ class ToeneTest(unittest.TestCase):
         self.assertEqual(dazu, [{"t": 9.445, "geraeusch": "pling", "staerke": 0.8, "quelle": "dazu:pling@S05+0.3"}])
         self.assertIn({"von": 26.468, "bis": 30.214, "geraeusch": "regen_teppich", "staerke": 0.4,
                        "quelle": "dazu:regen_teppich@S12"}, e["teppiche"])
+        self.assertIn({"von": 4.923, "bis": 5.423, "geraeusch": "weltraum_teppich", "staerke": 0.4,
+                       "quelle": "dazu:weltraum_teppich@S03"}, e["teppiche"], "kurzer Teppich von Hand bleibt drin")
         self.assertEqual(e["musik_vorschlag"], "gemuetlich")
         # ohne Korrektur: wie das normale Ergebnis
         r = self.lauf(db, zeiten, ordner / "ohne.json", "--ohne-korrektur")
