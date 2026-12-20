@@ -52,9 +52,9 @@ registriereEffekt({
       g.add(blattNetz);
     }
     // Staub: weiche, beleuchtete Wölkchen
-    const NS = o.staub ? (o.art === 'landen' ? 26 : o.art === 'knacken' ? 10 : 0) : 0;
-    const ST = Array.from({ length: NS }, () => ({ a: r() * 2 * PI, v: 0.6 + r() * 1.6, up: 0.15 + r() * 0.6, gr: 0.25 + r() * 0.35, ph: r() * 6, u: r() }));
-    const staubMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(o.art === 'knacken' ? '#e2c69a' : '#cdb994'), roughness: 1, transparent: true, opacity: 0.55, depthWrite: false, emissive: new THREE.Color('#5a4a30'), emissiveIntensity: 0.25 });
+    const NS = o.staub ? (o.art === 'landen' ? 30 : o.art === 'knacken' ? 22 : 0) : 0;
+    const ST = Array.from({ length: NS }, () => ({ a: r() * 2 * PI, v: 0.6 + r() * 1.6, up: 0.15 + r() * 0.6, gr: 0.16 + r() * 0.22, ph: r() * 6, u: r() }));
+    const staubMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(o.art === 'knacken' ? '#f3dcb0' : '#e2d2b0'), roughness: 1, transparent: true, opacity: o.art === 'knacken' ? 0.5 : 0.38, depthWrite: false, emissive: new THREE.Color(o.art === 'knacken' ? '#f3dcb0' : '#a89878'), emissiveIntensity: 0.45 });
     const staubNetz = NS > 0 ? new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.5, 1), staubMat, NS) : null;
     if (staubNetz) { staubNetz.frustumCulled = false; staubNetz.castShadow = false; staubNetz.userData.keine_verdeckung = true; g.add(staubNetz); }
     const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), S = new THREE.Vector3(), P = new THREE.Vector3(), V = new THREE.Vector3();
@@ -155,9 +155,10 @@ registriereEffekt({
             const lang = o.art === 'landen' ? u.ast_laenge * 0.55 : 0.2;
             const px = ankerStaub.x + Math.cos(s.a) * (s.v * w + lang * (s.u - 0.5) * 2 * Math.abs(Math.cos(s.a)));
             const pz = ankerStaub.z + Math.sin(s.a) * s.v * w * 0.7;
-            const py = (o.art === 'landen' ? 0.12 : ankerStaub.y) + s.up * w + 0.15 * n;
-            const leb = Math.sin(PI * clamp(n / (o.art === 'landen' ? 1.6 : 0.9))) ;
-            const sz = s.gr * (0.5 + 0.8 * w) * leb * (o.art === 'knacken' ? 0.45 : 1);
+            // landen: Staubwolke steigt auf; knacken: feines Sägemehl rieselt aus dem Spalt
+            const py = o.art === 'landen' ? 0.12 + s.up * w + 0.15 * n : ankerStaub.y + s.up * w * 0.25 - 1.6 * n * n;
+            const leb = Math.sin(PI * clamp(n / (o.art === 'landen' ? 1.6 : 1.1)));
+            const sz = o.art === 'knacken' ? (0.025 + 0.03 * s.u) * Math.min(1, leb * 3) : s.gr * (0.5 + 0.8 * w) * leb;
             if (sz <= 0.01) { staubNetz.setMatrixAt(i, null4); continue; }
             E.set(s.ph, s.ph * 2, 0); Q.setFromEuler(E); S.set(sz * 1.3, sz, sz * 1.3);
             M.compose(V.set(px, py, pz), Q, S); staubNetz.setMatrixAt(i, M); k++;

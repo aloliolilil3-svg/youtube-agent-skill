@@ -20,7 +20,7 @@
 // bereiteVor) und bekommt die Filmzeit t (Glitzer, Stock, eingefrorene Zeit). Ohne diese Schlüssel und ohne
 // „alterung“ in der Besetzung ändert sich an keiner Figur etwas (kein Teil sichtbar, gleiche Materialien).
 
-import { hole, registriereAccessoire, registriereAusdruck } from '../registry.js';
+import { hole, kanonisch, registriereAccessoire, registriereAusdruck } from '../registry.js';
 import { THREE, kiste, zylinder, material, canvasTextur } from '../bau.js';
 import { hex, hellig, mische as farbMix } from '../farben.js';
 import { clamp, EASING, hash32, rauschen, zufall } from '../zeit.js';
@@ -36,9 +36,9 @@ export const IMMER = 1e6;
 
 // ---------------------------------------------------------------- Farben je Stufe (Körper und Gesicht)
 const GRAU = '#97928c', WEISS = '#f3f1ec';
-/** Haarfarbe bei Stufe k (aus der Farbe des Haarteils). */
-export function alteHaarfarbe(basis, k) {
-  const f = farbMix(basis, GRAU, rampe(k, 0.3, 0.6));
+/** Haarfarbe bei Stufe k (aus der Farbe des Haarteils); frueh = Frisur ohne eigene Strähne (graut ab 0.12). */
+export function alteHaarfarbe(basis, k, frueh = false) {
+  const f = farbMix(basis, GRAU, rampe(k, frueh ? 0.12 : 0.3, 0.6));
   return farbMix(f, WEISS, rampe(k, 0.6, 0.95));
 }
 /** Die „graue Strähne“ wird schon früh weiß (fertig bei 0.25). */
@@ -260,15 +260,16 @@ mensch.parameter.alterung = {
 const baueVorher = mensch.baue;
 mensch.baue = (ctx, a) => {
   const extras = [...(a.extras || [])];
+  const hat = (name) => extras.some((n) => kanonisch('accessoires', n) === name);
   const altert = typeof a.alterung === 'number';
-  if (altert && extras.includes('falten')) extras.splice(extras.indexOf('falten'), 1);   // macht die Alterung selbst
-  if (!extras.includes('alterungs_gesicht')) {
+  if (altert) for (let i = extras.length - 1; i >= 0; i--) if (kanonisch('accessoires', extras[i]) === 'falten') extras.splice(i, 1);   // macht die Alterung selbst
+  if (!hat('alterungs_gesicht')) {
     const i = extras.indexOf('gesichts_extras');                                          // vor Tränen/Glitzer zeichnen
     extras.splice(i < 0 ? extras.length : i, 0, 'alterungs_gesicht');
   }
   const a2 = { ...a, extras };
   // Kapuzenpullis haben immer lange Ärmel
-  if (extras.includes('kapuzenpulli') && a.aermel !== 'keine') a2.aermel = 'lang';
+  if (hat('kapuzenpulli') && a.aermel !== 'keine') a2.aermel = 'lang';
   const fig = markiereHaare(a2, () => baueVorher(ctx, a2));
   faerbeOberteilteile(fig, a2);
   zeitTechnik(ctx, a2, fig);
@@ -285,7 +286,7 @@ function markiereHaare(a, bau) {
     e.baue = (c, o) => { const g = f(c, o); if (g) g.traverse((x) => { if (x.isMesh) x.userData.haar = true; }); return g; };
   };
   markiere(hole('frisuren', a.haare || 'kurz'));
-  if ((a.extras || []).includes('bart')) markiere(hole('accessoires', 'bart'));
+  if ((a.extras || []).some((n) => kanonisch('accessoires', n) === 'bart')) markiere(hole('accessoires', 'bart'));
   try { return bau(); } finally { for (const [e, f] of alt.reverse()) e.baue = f; }
 }
 
@@ -394,15 +395,18 @@ function baueAlterteile(a, fig, haarHex) {
   // 1) Haare: jedes Haarteil bekommt ein eigenes Material (nur benutzt, wenn sich die Farbe ändert)
   const eigene = new Map();
   const haare = [];
-  G.kopf.traverse((o) => {
-    if (!o.isMesh || !o.userData.haar) return;
+  const haarMeshes = [];
+  G.kopf.traverse((o) => { if (o.isMesh && o.userData.haar) haarMeshes.push(o); });
+  // Frisuren ohne eigene Strähne (nur „strubbel“ hat eine) grauen dafür früher und gleichmäßig
+  const frueh = !haarMeshes.some((o) => o.userData.straehne);
+  for (const o of haarMeshes) {
     const straehne = !!o.userData.straehne;
     const key = `${o.material.uuid}|${straehne}`;
     if (!eigene.has(key)) eigene.set(key, { eigen: o.material.clone(), farbe: '#' + o.material.color.getHexString(), straehne });
     haare.push({ mesh: o, orig: o.material, e: eigene.get(key) });
-  });
+  }
 
-  // 2) Bart (am Kopf, Barthaar-Textur): Kinnbart + Wangen (0.36–0.5), Koteletten (0.4–0.52), Rauschebart (0.55–1)
+  // 2) Bart (am Kopf, Barthaar-Textur): Kinnbart + Wangen (0.34–0.46), Koteletten (0.38–0.5), Rauschebart wächst gleichmäßig (0.36–0.88)
   const bartMat = material('#ffffff', { rau: 0.95, eigen: true, map: bartTextur() });
   const bart = new THREE.Group(); bart.visible = false; G.kopf.add(bart);
   const zv = K.t / 2;
@@ -446,13 +450,13 @@ function baueAlterteile(a, fig, haarHex) {
     setze(k, glanz, art, stockFlag, p) {
       // Haare
       for (const h of haare) {
-        const ziel = h.e.straehne ? straehnenfarbe(h.e.farbe, k) : alteHaarfarbe(h.e.farbe, k);
+        const ziel = h.e.straehne ? straehnenfarbe(h.e.farbe, k) : alteHaarfarbe(h.e.farbe, k, frueh);
         if (ziel === h.e.farbe) { h.mesh.material = h.orig; continue; }
         h.e.eigen.color.set(ziel);
         h.mesh.material = h.e.eigen;
       }
       // Bart
-      const fK = rampe(k, 0.36, 0.5), fKo = rampe(k, 0.4, 0.52), fL = rampe(k, 0.55, 0.97);
+      const fK = rampe(k, 0.34, 0.46), fKo = rampe(k, 0.38, 0.5), fL = clamp((k - 0.36) / 0.52);
       bart.visible = fK > 0.01;
       if (bart.visible) {
         bartMat.color.set(bartfarbe(haarHex, k));

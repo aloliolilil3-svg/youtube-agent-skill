@@ -134,7 +134,7 @@ registriereAktion({
     }
     const hoehe = typeof p.hoehe === 'number' ? p.hoehe : (p.haltung === 'springen' ? 0.45 : 0);
     out.wurzel[1] += hoehe;
-    const kip = (typeof p.kippen === 'number' ? p.kippen : 0) * GRAD;
+    const kip = (typeof p.kippen === 'number' ? p.kippen : 0) * GRAD * sanft(clamp(l / 0.3));   // kippt in 0.3 s
     if (kip && h !== 'liegen') {
       const H = (info && info.masse && info.masse.huefte) || 0.74;
       const k0 = out.kippen || [0, 0, 0];

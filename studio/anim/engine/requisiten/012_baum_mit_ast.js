@@ -86,10 +86,11 @@ if (!hole('requisiten', 'baum_mit_ast')) registriereRequisit({
     const bruchStamm = new THREE.Group(); bruchStamm.position.set(0.3, H, 0); g.add(bruchStamm);
     const bruchAst = new THREE.Group(); bruchAst.position.set(-0.03, 0, 0); innen.add(bruchAst);
     for (const [grp, sx] of [[bruchStamm, 1], [bruchAst, -1]]) {
-      grp.add(bau.kiste(0.07, 0.46, 0.46, '#f2d6a0', { material: holzHell }));
-      for (let i = 0; i < 8; i++) {
-        const sp = bau.kiste(0.3 + r() * 0.22, 0.06, 0.07, '#f2d6a0', { material: holzHell });
-        sp.position.set(sx * 0.1, (r() - 0.5) * 0.3, (r() - 0.5) * 0.3); sp.rotation.set(r() * 0.6, (r() - 0.5) * 0.6, sx * (r() - 0.5) * 0.9); grp.add(sp);
+      grp.add(bau.kiste(0.08, 0.5, 0.5, '#f2d6a0', { material: holzHell }));
+      // Splitter: zackig nach außen und unten (der Spalt reißt unten auf, oben hält noch die Rinde)
+      for (let i = 0; i < 11; i++) {
+        const sp = bau.kiste(0.26 + r() * 0.3, 0.05 + r() * 0.04, 0.06, '#f2d6a0', { material: holzHell });
+        sp.position.set(sx * (0.1 + r() * 0.06), -0.22 + r() * 0.42, (r() - 0.5) * 0.42); sp.rotation.set(r() * 0.6, (r() - 0.5) * 0.7, sx * (0.25 + r() * 0.8) * (r() < 0.5 ? 1 : -1)); grp.add(sp);
       }
       grp.visible = false;
     }

@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 22 · Requisit: 75 · Effekt: 37 · Aktion: 104 · Ausdruck: 53 · Frisur: 23 · Accessoire: 39 · Motiv: 23 · Körper: 11 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 12 · Übergang: 5
+Stand: Ort: 23 · Requisit: 83 · Effekt: 45 · Aktion: 111 · Ausdruck: 56 · Frisur: 25 · Accessoire: 48 · Motiv: 24 · Körper: 11 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 12 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1056,6 +1056,62 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `l
 | `schild_gang` | Hängeschild über dem mittleren Gang (1.6 × 0.5 m), ohne Text „SÜSSES“ |
 | `schild_truhen` | Hängeschild über den Truhen (1.6 × 0.5 m), ohne Text „TIEFKÜHL“ |
 
+### `uhrmacherwerkstatt`
+
+Gemütliche, geheimnisvolle Uhrmacher-Werkstatt: Wand voller Uhren, große Standuhr, Werkbank mit Bankerlampe und Lupe, Ladentheke mit Taschenuhren, Schaufenster mit Regen draußen, Staub im Licht.
+
+<img src="katalog/uhrmacherwerkstatt.jpg" width="180" alt="uhrmacherwerkstatt">
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `uhrmacher`, `uhrenladen`, `uhrmacher_werkstatt`, `clockmaker` · Kamera bleibt im Raum: x -3.45…3.45, y 0.25…2.95, z -2.65…2.65
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wand` | Farbe | `#2f5b55` | Tapete (dunkles Petrol) |
+| `holz` | Farbe | `#6b4426` | Holz von Täfelung, Theke und Möbeln |
+| `teppich` | Farbe | `#7a2e2e` | Teppich (mit goldenem Muster) |
+| `standuhr` | true/false | `true` | große Standuhr hinten rechts (steht still); für ein schwingendes Pendel false und das Requisit „standuhr“ auf den Spot „standuhr“ |
+| `regen` | true/false | `true` | draußen regnet es (gemalte Regenstraße, Tropfen auf der Scheibe); false = Himmel in der Farbe der Lichtstimmung |
+| `lichtstrahlen` | true/false | `true` | weiche Lichtstrahlen vom Schaufenster und unter der Lampe (Staub im Licht: dazu Effekt „goldstaub“) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `fenster` | `[2.85,0,-0.85]` | 90° | stehen | – | am Schaufenster, schaut hinaus in den Regen |
+| `mitte` | `[0.2,0,1]` | 0° | stehen | – | Raummitte, Blick zur Kamera |
+| `regal` | `[-2.75,0,-0.6]` | -90° | stehen | – | vor dem Regal an der linken Wand |
+| `standuhr` | `[2.75,0,-2.5]` | 0° | ablage | – | Platz für das Requisit „standuhr“ (mit "standuhr": false im Ort) |
+| `theke_ablage` | `[1.5,1.03,-0.5]` | 0° | ablage | – | auf der Glasplatte der Theke |
+| `theke_hinten` | `[1.5,0,-1.25]` | 0° | stehen | – | hinter der Ladentheke (Uhrmacher), Blick zur Kamera |
+| `theke_vorn` | `[1.5,0,0.32]` | 180° | stehen | – | vor der Theke (Kunde), schaut zum Uhrmacher |
+| `theke_vorn_links` | `[0.6,0,0.5]` | 150° | stehen | – | vor der Theke links (zweites Kind) |
+| `tuer` | `[2.6,0,2.1]` | 180° | stehen | – | gerade zur Ladentür hereingekommen |
+| `uhrenwand` | `[0.5,0,-1.55]` | 180° | stehen | – | vor der Uhrenwand, schaut die Uhren an |
+| `werkbank` | `[-2.1,0,-1.6]` | 180° | stehen | – | an der Werkbank, arbeitet (Rücken zur Kamera) |
+| `werkbank_ablage` | `[-2.5,0.9,-2.3]` | 0° | ablage | – | auf der Werkbank |
+| `werkbank_sitzen` | `[-2.1,0,-1.62]` | 180° | sitzen | 0.62 | auf dem Hocker an der Werkbank |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `fenster` | aufs Schaufenster mit dem Regen draußen |
+| `standuhr` | auf die große Standuhr (hinter der Theke vorbei) |
+| `theke` | schräg auf die Ladentheke (Uhrmacher dahinter, Kunde davor im Profil) |
+| `totale` | aus der vorderen linken Ecke über Werkstatt, Theke und Uhrenwand |
+| `tuer` | auf die Ladentür (von innen) |
+| `uhrenwand` | auf die Wand voller Uhren |
+| `werkbank` | auf die Werkbank mit Lampe, Lupe und Zahnrädern |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `schild` | Holzschild über der Uhrenwand (1.6 × 0.4 m), ohne Text „UHRMACHER“ |
+| `zettel` | kleiner Zettel auf der Theke (0.34 × 0.22 m), ohne Text unsichtbar – z. B. „NUR IM NOTFALL!“ |
+
 ### `wald`
 
 Sonnige Waldlichtung im dichten Mischwald mit Waldweg, Baumstamm zum Sitzen, Baumstumpf, Fliegenpilzen, Farnen und Wegweiser.
@@ -1231,6 +1287,20 @@ Luftballon an einer Schnur, schwingt leicht. · Größe ≈ 1.3 m · Halten: mit
 |---|---|---|---|
 | `farbe` | Farbe | `#e0403a` |  |
 | `schnur` | Zahl (≥ 0.2, ≤ 3) | `1` | Schnurlänge in m |
+
+### `baum_mit_ast`
+
+Großer, eckiger Parkbaum mit einem schweren Ast, der zur Seite (+X) ragt – knackt, bricht ab, hängt still in der Luft und kracht ins Gras (Effekt „ast_faellt“); die Krone wiegt sich im Wind. · Größe ≈ 7.5 m · Halten: mit beiden Händen · Aliase: `astbaum`, `grosser_baum`, `parkbaum_ast`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ast_hoehe` | Zahl (≥ 2, ≤ 6) | `3.4` | Höhe des Ast-Ansatzes am Stamm (m) |
+| `ast_laenge` | Zahl (≥ 1.5, ≤ 6) | `3.6` | Länge des schweren Asts (m) |
+| `stamm` | Farbe | `#8a5634` | Rinde |
+| `laub` | Farbe | `#4caf45` | Laub (es gibt hellere und dunklere Klötze dazu) |
+| `wind` | Zahl (≥ 0, ≤ 2) | `0.5` | wie stark sich Krone und Ast im Wind wiegen (0 = still) |
+| `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der auch der Wind stillsteht (Zeit angehalten; 0 = nie) |
+| `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der er wieder weht (0 = bleibt still) |
 
 ### `bett`
 
@@ -1542,6 +1612,24 @@ Parkbank aus Holzlatten (Sitzhöhe 0.45 m). · Größe ≈ 1.8 m · Halten: mit 
 | `farbe` | Farbe | `#a0522d` | Holz |
 | `gestell` | Farbe | `#2f3238` |  |
 
+### `passanten`
+
+Leute im Regen mit Schirmen und Regenmänteln laufen durchs Bild und erstarren bei „stopp“ mitten im Schritt (Zeit angehalten) – auf Wunsch mit Pfützenspringer, Hund, der sich schüttelt, und Tauben im Flug. · Größe ≈ 2.2 m · Halten: mit beiden Händen · Aliase: `leute_im_regen`, `fussgaenger`, `eingefrorene_leute`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 40) | `10` | wie viele Leute |
+| `breite` | Zahl (≥ 1, ≤ 60) | `12` | Breite der Fläche quer zur Blickrichtung (m, entlang x des Requisits) |
+| `tiefe` | Zahl (≥ 0, ≤ 30) | `4` | Tiefe der Fläche (m) |
+| `schirme` | Zahl (≥ 0, ≤ 1) | `0.7` | Anteil mit Regenschirm |
+| `kinder` | Zahl (≥ 0, ≤ 1) | `0.25` | Anteil Kinder |
+| `tempo` | Zahl (≥ 0, ≤ 3) | `1.15` | Gehtempo in m/s (0 = stehen herum) |
+| `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der alle erstarren (Zeit angehalten; 0 = nie) |
+| `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der sie weiterlaufen (0 = bleiben erstarrt) |
+| `springer` | true/false | `true` | ein Mann springt über eine Pfütze – im Stillstand hängt er genau darüber |
+| `hund` | true/false | `true` | ein Hund schüttelt sich – im Stillstand steht der Tropfenkranz still |
+| `voegel` | ganze Zahl (≥ 0, ≤ 20) | `4` | Tauben, die mitten im Flügelschlag stehen bleiben |
+
 ### `pausenbrot`
 
 Pausenbrot: Toast mit Salat, Käse und Schinken. · Größe ≈ 0.17 m · Halten: mit einer Hand · Aliase: `sandwich`, `brot`
@@ -1555,6 +1643,18 @@ Grüne Topfpflanze. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `topf` | Farbe | `#c96a3b` | Topf |
+
+### `pfuetze`
+
+Flache, eckige Regenpfütze mit Glanz – auf Wunsch mit Ringwellen, solange es regnet (mit „stopp“/„weiter“ stehen die Ringe still). · Größe ≈ 1.2 m · Halten: mit beiden Händen · Aliase: `regenpfuetze`, `puddle`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `breite` | Zahl (≥ 0.2, ≤ 8) | `1.4` | Breite (m) |
+| `tiefe` | Zahl (≥ 0.2, ≤ 8) | `0.9` | Tiefe (m) |
+| `ringe` | true/false | `true` | Ringwellen von Regentropfen |
+| `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der die Ringe stillstehen (0 = nie) |
+| `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der sie weiterlaufen (0 = bleiben still) |
 
 ### `pizza`
 
@@ -1735,6 +1835,17 @@ Großer gestreifter Sonnenschirm mit Ständer. · Größe ≈ 2.5 m · Halten: m
 | `farbe2` | Farbe | `#ffffff` |  |
 | `radius` | Zahl (≥ 0.5, ≤ 3) | `1.2` |  |
 
+### `standuhr`
+
+Große, eckige Standuhr mit Glastür: das Messingpendel schwingt im Sekundentakt, die Zeiger laufen mit der Filmzeit – mit „stopp“/„weiter“ (Filmsekunden) bleibt sie stehen. · Größe ≈ 2.95 m · Halten: mit beiden Händen · Aliase: `grossvateruhr`, `pendeluhr`, `grandfather_clock`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `holz` | Farbe | `#5a3520` | Holz des Gehäuses |
+| `uhrzeit` | Text (≤ 5 Zeichen) | `3:00` | Uhrzeit bei Filmbeginn |
+| `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der sie stehen bleibt (Zeit angehalten; 0 = nie) |
+| `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der sie wieder tickt (0 = bleibt stehen) |
+
 ### `stehlampe`
 
 Stehlampe mit warm leuchtendem Schirm (optional mit eigenem Licht). · Größe ≈ 1.85 m · Halten: mit einer Hand · Aliase: `lampe`, `floor_lamp`
@@ -1761,6 +1872,24 @@ Holzstuhl (Sitzhöhe 0.45 m; Figur mit "pos" und "haltung": "sitzen" daraufsetze
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#a0683c` |  |
+
+### `taschenuhr`
+
+Goldene, achteckige Taschenuhr mit Sprungdeckel (Herz außen), leuchtendem Zifferblatt, tickendem Sekundenzeiger, Drückerkrone und Kette – Deckel mit „oeffnen“, Zeiger/Herz/Krone mit dem Effekt „uhrwerk“. · Größe ≈ 0.17 m · Halten: mit einer Hand · Aliase: `zauberuhr`, `pocket_watch`, `goldene_uhr`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.02, ≤ 0.8) | `0.055` | Größe: Umkreis-Radius des Achtecks in m (0.055 = echte Taschenuhr in Klötzchen-Händen) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand des Deckels: 0 = zu (Herz sichtbar), 1 = ganz auf (Zifferblatt sichtbar); animiert: Effekt „oeffnen“ |
+| `uhrzeit` | Text (≤ 5 Zeichen) | `10:10` | Uhrzeit bei Filmbeginn (die Zeiger laufen von da an mit der Filmzeit) |
+| `gold` | Farbe | `#f2c14e` | Gehäuse, Deckel, Krone, Kette |
+| `herzfarbe` | Farbe | `#e8604f` | erhabenes Herz auf dem Deckel (Rotgold) |
+| `zifferblatt` | Farbe | `#fbefcf` | Zifferblatt |
+| `zeigerfarbe` | Farbe | `#1f2a4d` | Stunden- und Minutenzeiger (der Sekundenzeiger ist rot) |
+| `leuchten` | Zahl (≥ 0, ≤ 3) | `0.45` | Eigenleuchten des Zifferblatts (gut lesbar auch im Regen) |
+| `herz` | Zahl (≥ 0, ≤ 4) | `0` | Grund-Leuchten des Herzens (animiert: Effekt „uhrwerk“ mit "herz") |
+| `kette` | true/false | `true` | goldene Kette am Bügel |
+| `gravur` | Text (≤ 24 Zeichen) | "" | Inschrift innen im Deckel (sichtbar, wenn er offen ist), z. B. „NUR IM NOTFALL“ |
 
 ### `teddy`
 
@@ -1823,6 +1952,29 @@ Runde Uhr mit Zeigern auf einer festen Uhrzeit (an die Wand: richtung und pos, V
 | `farbe` | Farbe | `#e0403a` | Rand |
 | `radius` | Zahl (≥ 0.08, ≤ 1.5) | `0.22` | Radius in m |
 
+### `uhrenschild`
+
+Nasenschild eines Uhrenladens: schmiedeeiserner Arm mit achteckiger Uhr und Schild „UHREN“ – Rückseite (−Z) an die Hauswand, der Arm ragt nach +Z; das Schild ist leicht zur Straße gedreht („drehung“). · Größe ≈ 1.3 m · Halten: mit beiden Händen · Aliase: `nasenschild`, `ladenschild_uhren`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 16 Zeichen) | `UHREN` | Text auf dem Schild |
+| `farbe` | Farbe | `#2f5b55` | Schild |
+| `gold` | Farbe | `#e0b54a` | Rahmen und Uhr |
+| `drehung` | Zahl (≥ -90, ≤ 90) | `30` | Schild am Haken gedreht (Grad): 0 = quer zur Wand (von der Seite lesbar), 90 = zur Straße (von vorn lesbar) |
+
+### `uhrenwand`
+
+Wandtafel voller Uhren (eckig, rund, Sonne, Kuckucksuhr, Regulator), deren Sekundenzeiger und Pendel ticken – mit „stopp“/„weiter“ (Filmsekunden) stehen alle still. · Größe ≈ 2.2 m · Halten: mit beiden Händen · Aliase: `uhrensammlung`, `wand_voller_uhren`, `clock_wall`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `breite` | Zahl (≥ 0.8, ≤ 8) | `2.4` | Breite der Tafel (m) |
+| `hoehe` | Zahl (≥ 0.6, ≤ 4) | `1.6` | Höhe der Tafel (m) |
+| `brett` | true/false | `false` | Holzbrett als Hintergrund (sonst hängen die Uhren frei, z. B. vor einer Wand) |
+| `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der sie stehen bleibt (Zeit angehalten; 0 = nie) |
+| `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der sie wieder tickt (0 = bleibt stehen) |
+
 ### `waschmaschine`
 
 Waschmaschine mit Bullauge (Tür öffnet mit „oeffnen“). · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `washing_machine`
@@ -1839,6 +1991,15 @@ Bunter Wasserball. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase:
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `radius` | Zahl (≥ 0.1, ≤ 1.5) | `0.25` |  |
+
+### `wassertropfen`
+
+Großer, glänzender Regentropfen, der in der Luft hängt (Zeit angehalten) – wackelt mit dem Effekt „tropfen_antippen“ (Quetschen und Strecken). · Größe ≈ 0.12 m · Halten: mit einer Hand · Aliase: `regentropfen`, `tropfen_gross`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.01, ≤ 1) | `0.04` | Radius des runden Teils (m); hängt mit der Unterseite auf „pos“ |
+| `farbe` | Farbe | `#a8d8ff` | Farbe |
 
 ### `zauberstab`
 
@@ -1880,13 +2041,16 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `anime_kuppel` | Kuppelförmige Energie-Explosion: zwei leuchtende Halbkugeln (zwei Farben) wachsen über den Ort, dazu Staubkuppel und Funken. | 1.6 s | ja (`an`/`pos`) | `anime_dome` |
 | `anime_risse` | Leuchtende Sechseck-Risse breiten sich vom Ziel im Boden aus, glühen auf und bleiben liegen (Stampfen, Säulenbeben). | 1.5 s | ja (`an`/`pos`) | `anime_cracks` |
 | `anime_tempolinien` | Anime-Fokuslinien: weiße Strahlen vom Bildrand zur Mitte, die schnell flackern (Tempo, Spannung, Aufprall) – um die Kamera. | 1 s | nein (um die Kamera) | `anime_fokuslinien`, `anime_speedlines` |
+| `ast_faellt` | Bewegt den schweren Ast eines „baum_mit_ast“: „knacken“ (Ruck, Bruchstelle, Blätter), „fallen“ (reißt ab, fällt bis „ziel_hoehe“ und friert bei „bis“ ein) und „landen“ (kracht ins Gras, Staub und Blätter) – je ein Eintrag, nacheinander. | 0.5 s | nein (um die Kamera) | `ast_bricht`, `ast_abbrechen`, `branch_fall` |
 | `atembild` | Atemwolke strömt aus dem Mund einer Figur ("an": "pia.gesicht") und formt sich zu einem weißen Wolkenbild (Herz, Stern, Tanne, Schneemann, Mond, Fisch, Katze, Wolkenberge, Riesenwolke), das zur Kamera schaut, aufsteigt und funkeln oder schneien kann; dazu „woelkchen“ und „dampf“. | 3 s | ja (`an`/`pos`) | `atemwolke`, `hauchbild`, `wolkenbild` |
 | `atemstrahl` | Dicker Strom aus Atemwolke: quillt aus dem Mund einer Figur ("an": "jori.gesicht") in einem Bogen bis zu einem Punkt in der Welt ("ziel") und wird dabei immer dicker – für „alles kommt auf einmal heraus“. | 2.5 s | ja (`an`/`pos`) | `atemstrom`, `hauchstrahl` |
 | `bewegen` | Bewegt ein Requisit zwischen „von“ und „bis“ an einen Zielpunkt – fahren (Räder drehen sich), rollen, hüpfen, im Bogen fliegen; danach bleibt es dort. | 2 s | nein (um die Kamera) | `fahren`, `fahrt`, `rollen`, `requisit_bewegen` |
 | `blasen` | Schillernde Seifenblasen steigen auf und wackeln dabei (verträumt, „wie Seifenblasen treiben wir …“). | 3 s | ja (`an`/`pos`) | `seifenblasen`, `bubbles`, `luftblasen` |
 | `feuerwerk` | Feuerwerk: Raketen steigen auf und platzen in bunten Funkenkugeln (Fest, Held der Stadt) – am schönsten bei Licht „nacht“ oder „daemmerung“. | 3 s | ja (`an`/`pos`) | `fireworks`, `raketen` |
+| `fluch_bricht` | Warmer, goldener Lichtausbruch, der einen Zauber löst (Umarmung): Licht glimmt auf, Goldwirbel steigt, dann warmer Blitz mit drehenden Strahlen, Lichtkugel, Herzen und Funken – das Bild wird eine Weile wärmer. | 3 s | ja (`an`/`pos`) | `zauber_loest_sich`, `liebeslicht`, `umarmungslicht` |
 | `frost` | Eis breitet sich kreisförmig über den Boden oder eine Wasserfläche aus (Teich friert zu) – mit Glitzern am Rand; das Eis bleibt liegen. | 1.6 s | ja (`an`/`pos`) | `vereisen`, `eis_ausbreiten`, `frost_spread` |
 | `funkeln` | Glitzernde Sternchen um ein Ziel (Magie, etwas ist besonders). | 1.6 s | ja (`an`/`pos`) | `sparkles`, `glitzer` |
+| `goldstaub` | Schwebende, funkelnde Goldteilchen (Zauberstaub, Staub im Lichtstrahl): treiben langsam, drehen sich um die Mitte und blinken – mit "an"/"pos" um das Ziel, ohne Ziel überall um die Kamera. | 3 s | nein | `zauberstaub`, `goldglitzer`, `staub_im_licht`, `gold_dust` |
 | `herzen` | Herzchen steigen auf (verliebt, Freude, Danke). | 2 s | ja (`an`/`pos`) | `hearts` |
 | `kaelte` | Eisiger Kältenebel quillt heraus, dazu Glitzer-Flocken (offener Kühlschrank, Tiefkühltruhe, eiskalte Figur). | 2 s | ja (`an`/`pos`) | `kaeltenebel`, `frostnebel`, `eisnebel`, `cold` |
 | `konfetti` | Bunter Konfetti-Regen (Party, Gewinn, Geburtstag). | 3 s | ja (`an`/`pos`) | `confetti` |
@@ -1901,13 +2065,18 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `puff` | Rauchwölkchen „Plopp“ (Auftauchen, Verschwinden, Aufprall). | 0.9 s | ja (`an`/`pos`) | `rauchwolke`, `smoke_puff`, `plopp` |
 | `rauch` | Aufsteigende Rauch- oder Dampfsäule (Schornstein, verbrannter Toast, heißer Kaffee, Maschine). | 3 s | ja (`an`/`pos`) | `qualm`, `smoke`, `dampf` |
 | `regen` | Regen um die Kamera herum (traurig, Sturm). Am besten mit Licht „sturm“. | 4 s | nein (um die Kamera) | `rain` |
+| `regen_steht` | Regen, der in der Welt hängen bleibt: Tropfen fallen, bremsen bei „stopp“ (Filmsekunde) und schweben glitzernd still in der Luft – fest in der Welt, auch bei Kamerafahrten; ab „weiter“ fallen sie wieder. Mit "an": Figur teilen sich die Tropfen um sie. | 6 s | nein | `regen_stopp`, `stehender_regen`, `regen_eingefroren`, `frozen_rain` |
 | `regenbogen` | Ein Regenbogen wächst als Bogen über dem Ziel auf und leuchtet sanft (Happy End, Wunder). | 2.5 s | ja (`an`/`pos`) | `rainbow` |
 | `schnee` | Leise fallender Schnee um die Kamera (Winter, Weihnachten, Stille). | 4 s | nein (um die Kamera) | `snow` |
 | `schweben` | Requisiten (Stifte, Hefte, Pausenbrot …) heben ab, schweben sanft auf und ab, drehen sich langsam und treiben auf Wunsch davon; sie bleiben bis Szenenende in der Luft (Figuren schweben mit der Aktion „schweben“). | 1.5 s | nein (um die Kamera) | `schwerelos`, `abheben`, `float` |
+| `spritzer_steht` | Wasserspritzer, der mitten in der Luft stehen bleibt: Krone über einer Pfütze („spritzer“) oder Tropfenkranz rund um eine Figur, die sich schüttelt („kranz“) – bei „stopp“ eingefroren, ab „weiter“ fällt er herunter. | 3 s | ja (`an`/`pos`) | `spritzer_stopp`, `tropfenkranz`, `platsch_steht` |
 | `staubwolke` | Bodennahe Staubwolke, die zur Seite aufquillt (Bremsen, Landung, Aufprall, Davonrennen). | 1 s | ja (`an`/`pos`) | `staub`, `dust`, `bremswolke` |
 | `sterne` | Sterne platzen heraus (Treffer, Erfolg, Aha-Moment). | 1.2 s | ja (`an`/`pos`) | `stars` |
 | `tempo_linien` | Weiße Tempo-Linien hinter einer rennenden Figur (Comic-Geschwindigkeit). | 1.5 s | ja (`an`/`pos`) | `speed_lines`, `speedlines` |
+| `tropfen_antippen` | Ein Requisit „wassertropfen“ wird angetippt: es wackelt mit Quetschen und Strecken nach, schaukelt ein wenig und glitzert. | 1.2 s | nein (um die Kamera) | `tropfen_anstupsen`, `tropfen_wackeln` |
+| `uhrwerk` | Steuert eine Taschenuhr (Requisit „taschenuhr“): Zeiger bleiben stehen, laufen rückwärts oder vorwärts, das Herz auf dem Deckel leuchtet, die Krone wird gedrückt („Klick“ mit Goldfunken) – danach tickt sie ohne Sprung weiter. | 1.5 s | nein (um die Kamera) | `uhr_steuern`, `taschenuhr_zauber` |
 | `wind` | Windstoß rund um die Kamera: weiße Windlinien und wirbelnde Blätter fliegen quer durchs Bild. | 2.5 s | nein (um die Kamera) | `windstoss`, `sturmboee`, `gust` |
+| `zeitstopp` | Die Zeit bleibt stehen: Gold-Blitz und Strahlen an der Uhr, ein goldener Ring rast als Welle über die Welt, Goldfunken bleiben schwebend hängen, die Farben werden kühler und blasser – bei „bis“ läuft die Zeit mit einem warmen Puls weiter. | 3 s | ja (`an`/`pos`) | `zeit_anhalten`, `zeitstillstand`, `time_stop` |
 
 **`anime_aufprall`** – Parameter
 
@@ -2001,6 +2170,20 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `deckkraft` | Zahl (≥ 0.05, ≤ 1) | `0.6` |  |
 | `takt` | Zahl (≥ 0.02, ≤ 0.5) | `0.05` | Sekunden pro Flackern |
 
+**`ast_faellt`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits „baum_mit_ast“ dieser Szene |
+| `art` | `knacken` \\| `fallen` \\| `landen` | `knacken` | Abschnitt der Bewegung |
+| `winkel` | Zahl (≥ 2, ≤ 45) | `16` | knacken: so viele Grad sackt der Ast am Ansatz ab |
+| `ziel_hoehe` | Zahl (≥ 0.3, ≤ 6) | `1.45` | fallen: Höhe der Ast-Unterseite über dem Boden bei „bis“ (m) – über einem Kleinkind ≈ 1.3, über einem Kind ≈ 1.6 |
+| `ueber` | Zahl (≥ 0.3, ≤ 6) | `1.9` | fallen: an dieser Stelle des Asts (m vom Stamm) gilt „ziel_hoehe“ – dort steht die Figur darunter (2.2 m vom Stamm) |
+| `weiter` | Zahl (≥ 0, ≤ 600) | `0` | fallen: Filmsekunde, ab der die eingefrorenen Blätter weiterfallen (0 = bleiben hängen) |
+| `aufprall` | Zahl (≥ 0.05, ≤ 3) | `0.18` | landen: Sekunden nach „von“ bis zum Aufschlag im Gras |
+| `blaetter` | ganze Zahl (≥ 0, ≤ 200) | `30` | Anzahl Blätter, die sich lösen |
+| `staub` | true/false | `true` | Staubwolke (knacken: Holzstaub am Spalt, landen: Staub im Gras) |
+
 **`atembild`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2081,6 +2264,20 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `breite` | Zahl (≥ 0, ≤ 60) | `8` | seitliche Streuung (m) |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
 
+**`fluch_bricht`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffbf47` | warmes Gold |
+| `farbe2` | Farbe | `#fff0c8` | helles Licht im Kern |
+| `blitz_bei` | Zahl (≥ 0, ≤ 10) | `0.55` | Sekunden nach „von“, in denen der Blitz am hellsten ist (Figur hier austauschen) |
+| `blitz` | Zahl (≥ 0, ≤ 3) | `1` | Stärke des Blitzes (0 = keiner) |
+| `warm` | Zahl (≥ 0, ≤ 1) | `0.6` | wie warm und hell das ganze Bild wird |
+| `herzen` | ganze Zahl (≥ 0, ≤ 80) | `18` | Herzen, die aufsteigen |
+| `funken` | ganze Zahl (≥ 0, ≤ 600) | `160` | Goldfunken (Wirbel und Ausbruch) |
+| `hoehe` | Zahl (≥ 0.5, ≤ 8) | `2.6` | Höhe des Goldwirbels (m) |
+| `radius` | Zahl (≥ 0.2, ≤ 6) | `1` | Radius des Wirbels und der Lichtkugel (m) |
+
 **`frost`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2097,6 +2294,20 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `farbe` | Farbe | `#fff3a0` |  |
 | `anzahl` | ganze Zahl (≥ 1, ≤ 400) | `26` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`goldstaub`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 1500) | `120` | Anzahl Teilchen |
+| `radius` | Zahl (≥ 0.1, ≤ 40) | `2.2` | Größe der Wolke (m): Kugel um das Ziel bzw. halbe Kantenlänge um die Kamera |
+| `farbe` | Farbe | `#ffc94a` | Hauptfarbe |
+| `farbe2` | Farbe | `#fff2c4` | zweite Farbe (heller) |
+| `groesse` | Zahl (≥ 0.2, ≤ 5) | `1` | Teilchengröße (1 = feiner Glitzer) |
+| `steigen` | Zahl (≥ -2, ≤ 2) | `0.06` | Auf- (+) oder Absinken (−) in m/s |
+| `wirbel` | Zahl (≥ -3, ≤ 3) | `0.18` | Drehung um die Mitte in rad/s (nur mit Ziel) |
+| `helligkeit` | Zahl (≥ 0.1, ≤ 4) | `1.2` | Leuchtkraft (über 1.5 glüht es) |
+| `einblenden` | Zahl (≥ 0, ≤ 5) | `0.5` | Sekunden zum Einblenden |
 
 **`herzen`** – Parameter
 
@@ -2212,6 +2423,22 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `anzahl` | ganze Zahl (≥ 1, ≤ 1500) | `420` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
 
+**`regen_steht`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der die Tropfen anhalten (0 = sie hängen schon ab „von“ still) |
+| `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der sie wieder fallen (0 = bleiben bis zum Ende stehen) |
+| `anzahl` | ganze Zahl (≥ 50, ≤ 12000) | `5200` | Anzahl Tropfen (nah um die Kamera dicht, weiter weg locker) |
+| `radius` | Zahl (≥ 2, ≤ 30) | `4.5` | halbe Kantenlänge des dichten Tropfen-Würfels vor der Kamera (m); dahinter folgt eine lockere Schicht bis zum Dreifachen |
+| `groesse` | Zahl (≥ 0.2, ≤ 5) | `1.5` | Tropfengröße (1 ≈ 2.5 cm hoch; gemalt, größer als echt) |
+| `tempo` | Zahl (≥ 1, ≤ 30) | `9` | Fallgeschwindigkeit in m/s |
+| `schraeg` | Zahl (≥ -1, ≤ 1) | `0.1` | Wind: Neigung der Fallrichtung (+ = nach rechts/+X) |
+| `bremsen` | Zahl (≥ 0.02, ≤ 2) | `0.22` | Sekunden zum Abbremsen bzw. Anfahren |
+| `glitzer` | Zahl (≥ 0, ≤ 1) | `0.8` | wie stark die stehenden Tropfen funkeln |
+| `farbe` | Farbe | `#ffffff` | Tönung der Tropfen (weiß = hellblau wie gemalt) |
+| `frei` | Zahl (≥ 0, ≤ 3) | `0.6` | mit "an" (Figur): so weit weichen die Tropfen um sie aus (m, 0 = gar nicht) |
+
 **`regenbogen`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2237,6 +2464,19 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `versatz` | Zahl (≥ 0, ≤ 5) | `0.15` | Sekunden zwischen den einzelnen Requisiten |
 | `treiben` | [x, y, z] | `[0,0,0]` | Wegtreiben nach dem Abheben in m/s [x, y, z] (Pausenbrot fliegt davon) |
 
+**`spritzer_steht`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `spritzer` \\| `kranz` | `spritzer` | spritzer = Krone aus einer Pfütze nach oben, kranz = Tropfen fliegen ringsum waagrecht weg (Hund schüttelt sich) |
+| `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der der Spritzer einfriert (0 = 0.15 s nach „von“; am schönsten 0.12–0.25 s nach „von“) |
+| `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der sie wieder fallen (0 = bleiben bis zum Ende stehen) |
+| `anzahl` | ganze Zahl (≥ 4, ≤ 400) | `64` | Anzahl Tropfen |
+| `radius` | Zahl (≥ 0.05, ≤ 3) | `0.35` | Startkreis (kranz: Körperumfang, spritzer: Pfützengröße) in m |
+| `staerke` | Zahl (≥ 0.2, ≤ 4) | `1` | Wucht (Weite und Höhe) |
+| `groesse` | Zahl (≥ 0.2, ≤ 6) | `2.2` | Tropfengröße (1 ≈ 2.5 cm hoch; gemalt, größer als echt) |
+| `glitzer` | Zahl (≥ 0, ≤ 1) | `0.8` | Funkeln im Stillstand |
+
 **`staubwolke`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2260,6 +2500,25 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `anzahl` | ganze Zahl (≥ 1, ≤ 80) | `18` | Anzahl Teilchen |
 | `farbe` | Farbe | `#ffffff` |  |
 
+**`tropfen_antippen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits „wassertropfen“ dieser Szene |
+| `staerke` | Zahl (≥ 0.1, ≤ 3) | `1` | wie heftig er wackelt |
+| `funken` | ganze Zahl (≥ 0, ≤ 60) | `12` | Glitzer-Funken beim Antippen |
+
+**`uhrwerk`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID einer Taschenuhr (Requisit „taschenuhr“) dieser Szene |
+| `zeiger` | `laufen` \\| `stehen` \\| `rueckwaerts` \\| `vorwaerts` | `laufen` | was die Zeiger von „von“ bis „bis“ tun (laufen = normal weiterticken) |
+| `tempo` | Zahl (≥ 0.05, ≤ 12) | `1.5` | bei rückwärts/vorwärts: Umdrehungen des Minutenzeigers pro Sekunde (Stunden 1/12, Sekunden doppelt) |
+| `herz` | Zahl (≥ 0, ≤ 4) | `0` | Herz auf dem Deckel leuchtet von „von“ bis „bis“ so stark (0 = unverändert, 1.5 = kräftig, 3 = gleißend) |
+| `knopf` | true/false | `false` | Krone wird bei „von“ gedrückt (Klick) – mit kleinen Goldfunken |
+| `funken` | ganze Zahl (≥ 0, ≤ 80) | `14` | Anzahl Goldfunken beim Klick (nur mit "knopf": true) |
+
 **`wind`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2268,6 +2527,21 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `anzahl` | ganze Zahl (≥ 1, ≤ 200) | `45` | Anzahl Teilchen |
 | `blaetter` | true/false | `true` |  |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`zeitstopp`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffc23a` | Gold der Welle, der Strahlen und Funken |
+| `farbe2` | Farbe | `#fff2c2` | helles Gold im Kern des Blitzes |
+| `radius` | Zahl (≥ 2, ≤ 200) | `40` | so weit läuft die Lichtwelle über die Welt (m) |
+| `welle` | Zahl (≥ 0.2, ≤ 4) | `1.5` | Sekunden, bis die Welle ganz draußen ist (sie startet langsam und wird immer schneller) |
+| `kuehl` | Zahl (≥ 0, ≤ 1) | `0.75` | wie stark die Farben kühler und blasser werden, solange die Zeit steht (0 = gar nicht) |
+| `funken` | ganze Zahl (≥ 0, ≤ 400) | `110` | Goldfunken, die mit der Welle fliegen und schwebend hängen bleiben |
+| `funken_weite` | Zahl (≥ 0.2, ≤ 30) | `3.5` | so weit fliegen die Funken, bevor sie schweben (m) |
+| `blitz` | Zahl (≥ 0, ≤ 3) | `1` | Stärke des Blitzes an der Uhr (0 = keiner) |
+| `boden` | true/false | `true` | zusätzlich ein Lichtring über den Boden (gut in der Totale) |
+| `weiter` | true/false | `true` | bei „bis“ läuft die Zeit sichtbar weiter (warmer Puls, Farben kehren zurück); false = Farben bleiben bis Szenenende kühl |
 
 ## Aktionen
 
@@ -2285,6 +2559,27 @@ High five: Hand hoch und abklatschen (Partner macht am besten gleichzeitig dasse
 |---|---|---|---|
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
 | `ziel` | Ziel |  | mit wem (Figur) |
+
+#### `altern`
+
+Figur altert mit goldenem Glitzer von „ab“ bis „stufe“ (0 = jung … 1 = uralter Opa mit weißem Rauschebart, Falten, krummem Rücken und Stock); „dauer“/„bis“ = Dauer der Verwandlung, danach bleibt die Stufe bis zum Szenenende. · Standarddauer 1.2 s · Aliase: `aelter_werden`, `age`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stufe` | Zahl (≥ 0, ≤ 1) | `1` | Zielstufe (0 = jung · 0.25 graue Strähne · 0.5 grauer Bart · 0.75 alter Mann · 1 uralter Opa mit Stock) |
+| `ab` | Zahl (≥ 0, ≤ 1) |  | Startstufe (Standard: „alterung“ der Besetzung, sonst 0) – angeben, wenn die Figur in der Szene schon gealtert ist |
+| `schimmer` | true/false | `true` | goldener Glitzer und Schein während der Verwandlung |
+| `schritte` | ganze Zahl (≥ 0, ≤ 12) | `0` | 0 = fließend; n = in n Rucken („mit jedem Schritt älter“) |
+| `stock` | true/false | `true` | Gehstock in der rechten Hand ab Stufe ≈ 0.85 |
+
+#### `altersstufe`
+
+Figur hat ab „von“ sofort diese Alterungsstufe (ohne Verwandlung, ohne Glitzer) – z. B. ohne „von“ am Szenenanfang: „Jack ist schon alt“; gilt bis zum Szenenende. · Standarddauer 0.05 s · Aliase: `alter_setzen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stufe` **(Pflicht)** | Zahl (≥ 0, ≤ 1) |  | 0 = jung · 0.25 graue Strähne · 0.5 grauer Bart · 0.75 alter Mann · 1 uralter Opa mit Stock |
+| `stock` | true/false | `true` | Gehstock in der rechten Hand ab Stufe ≈ 0.85 |
 
 #### `angstsprung`
 
@@ -2423,6 +2718,19 @@ Zuckt zusammen und springt erschrocken zurück, Arme hoch. · Standarddauer 1 s 
 
 _keine Parameter_
 
+#### `erstarren`
+
+Figur erstarrt, weil die Zeit stillsteht: hält eine Pose ganz still – kein Atmen, kein Blinzeln, keine laufende Geste, Symbole über dem Kopf stehen; ohne „bis“/„dauer“ bis zum Szenenende. Bewegungen (gehen_zu …) vorher am Erstarr-Zeitpunkt enden lassen; erstarrte Figuren wegziehen mit „rutschen_zu“. · Standarddauer 120 s · Aliase: `einfrieren`, `freeze`, `versteinern`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `haltung` | `stehen` \\| `gehen` \\| `rennen` \\| `springen` | `stehen` | eingefrorene Haltung im Stehen: still stehen, mitten im Schritt, im Rennen oder im Sprung (mit „hoehe“) |
+| `geste` | Aktion-Name |  | diese Geste mitten in der Bewegung einfrieren, z. B. "winken", "jubeln", "erschrecken", "zeigen", "haende_hoch" |
+| `moment` | Zahl (≥ 0, ≤ 10) | `0.5` | welcher Augenblick der Geste eingefroren wird (Sekunden ab ihrem Beginn) |
+| `hand` | `rechts` \\| `links` \\| `beide` | `rechts` | Hand für die eingefrorene Geste |
+| `hoehe` | Zahl (≥ -1, ≤ 3) | (automatisch) | schwebt so hoch über dem Boden (m) – bei „springen“ Standard 0.45 |
+| `kippen` | Grad (≥ -60, ≤ 60) | `0` | ganze Figur um die Füße kippen (Grad; − = nach hinten, wie eine weggezogene Statue) |
+
 #### `essen`
 
 Isst: führt die Hand (mit dem gehaltenen Essen) immer wieder zum Mund und kaut. · Standarddauer 2.4 s · Gesicht dabei: `lecker` · Mund bewegt sich · Aliase: `eat`, `futtern`, `abbeissen`
@@ -2448,6 +2756,14 @@ Schlägt mit den Flügeln bzw. Armen (Vogel, Ente – oder ein Kind, das fliegen
 |---|---|---|---|
 | `tempo` | Zahl (≥ 0.5, ≤ 4) | `1` | 1 = 4 Schläge pro Sekunde |
 | `abheben` | Zahl (≥ 0, ≤ 2) | `0.06` | so hoch hebt es dabei ab (m) |
+
+#### `fluestern`
+
+Flüstert geheimnisvoll: beugt sich vor, hebt mahnend die Hand neben das Gesicht und wippt mit ihr, der Mund bewegt sich („Nur im Notfall!“). · Standarddauer 1.8 s · Mund bewegt sich · Aliase: `whisper`, `mahnend_fluestern`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
 
 #### `freudendrehung`
 
@@ -2756,6 +3072,16 @@ Trinkt: Hand (mit Becher/Flasche) zum Mund, Kopf in den Nacken. · Standarddauer
 | `ziel` | Ziel |  | die Tür (schaut hin) |
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
 
+#### `uhr_druecken`
+
+Hält eine Taschenuhr (vorher „halten“ in derselben Hand) vor die Brust, schaut drauf und drückt mit dem Daumen auf die Krone – „Klick!“; mit „hoch“ vors Gesicht (Nahaufnahme). · Standarddauer 1.2 s · Aliase: `taschenuhr_druecken`, `uhr_klicken`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 6) | `1` | wie oft gedrückt wird |
+| `hoch` | true/false | `false` | Uhr hoch vors Gesicht halten statt vor die Brust |
+
 #### `umarmen`
 
 Umarmt eine Figur (beide sollten ganz nah voreinander stehen, ca. 0.6 m). · Standarddauer 2 s · Gesicht dabei: `freude` · Aliase: `hug`
@@ -2775,6 +3101,18 @@ _keine Parameter_
 Verbeugt sich tief (Danke, Applaus, Begrüßung). · Standarddauer 1.6 s · Gesicht dabei: `stolz` · Aliase: `bow`, `verneigen`, `diener`
 
 _keine Parameter_
+
+#### `verjuengen`
+
+Figur wird mit einem goldenen Wirbel wieder jung: von „ab“ (Standard 1) bis „stufe“ (Standard 0); „dauer“/„bis“ = Dauer der Verwandlung, danach bleibt die Stufe bis zum Szenenende. · Standarddauer 1.6 s · Aliase: `juenger_werden`, `rejuvenate`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stufe` | Zahl (≥ 0, ≤ 1) | `0` | Zielstufe (0 = jung · 0.25 graue Strähne · 0.5 grauer Bart · 0.75 alter Mann · 1 uralter Opa mit Stock) |
+| `ab` | Zahl (≥ 0, ≤ 1) | `1` | Startstufe |
+| `schimmer` | true/false | `true` | goldener Glitzer und Schein während der Verwandlung |
+| `schritte` | ganze Zahl (≥ 0, ≤ 12) | `0` | 0 = fließend; n = in n Rucken („mit jedem Schritt älter“) |
+| `stock` | true/false | `true` | Gehstock in der rechten Hand ab Stufe ≈ 0.85 |
 
 #### `warten`
 
@@ -3063,6 +3401,20 @@ Geht rückwärts zu einem Ziel: dreht dem Weg den Rücken zu und setzt die Füß
 | `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
 | `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende (Standard: weiter vom Weg weg) |
 
+#### `rutschen_zu`
+
+Rutscht steif wie eine Statue zu einem Ziel – ohne Schritte und ohne sich zu drehen (z. B. eine erstarrte Figur wird weggezogen), auf Wunsch mit kleinen Holper-Hüpfern. · Aliase: `starr_rutschen_zu`, `weggezogen_werden`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `tempo` | Zahl (≥ 0.2, ≤ 8) | `1.5` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
+| `abstand` | Zahl (≥ 0, ≤ 3) | `0` | so viele Meter vor dem Ziel anhalten |
+| `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende (Standard: bleibt wie am Anfang) |
+| `huepfer` | ganze Zahl (≥ 0, ≤ 30) | `0` | kleine Holper-Hüpfer unterwegs |
+| `huepfhoehe` | Zahl (≥ 0, ≤ 0.5) | `0.05` | Höhe der Holper-Hüpfer (m) |
+
 #### `schleichen_zu`
 
 Schleicht auf Zehenspitzen zu einem Ziel: geduckt, hohe Schritte, Hände vorn, schaut sich um. · Aliase: `tiptoe`, `tiptoe_to`, `sneak`, `schleichen`
@@ -3190,9 +3542,12 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | `freude` | Fröhlich, offenes Lächeln. | `happy`, `froh` |
 | `frieren` | Friert: zugekniffene Augen, klappernde Zähne, blaues Gesicht. | `cold`, `freezing`, `kalt` |
 | `gaehnen` | Gähnt: Augen zu, Mund weit offen, Tränchen. | `yawn` |
+| `geheimnisvoll` | Geheimnisvoll: halb gesenkte Lider, eine Braue hoch, Blick zur Seite, wissendes schiefes Lächeln. | `mysterioes`, `wissend` |
 | `gelangweilt` | Gelangweilt: Augen halb zu, Blick zur Seite, schiefer Mund. | `bored` |
 | `genervt` | Genervt: Augen halb zu, schiefer Mund. | `annoyed` |
+| `geruehrt` | Gerührt: große glänzende Augen mit Freudentränen, weiche Brauen, sanftes Lächeln, rote Wangen. | `freudentraenen`, `touched` |
 | `grinsen` | Grinst schief und selbstzufrieden. | `grin`, `smirk` |
+| `guetig` | Gütiges, warmes Lächeln: Augen zu sanften Bögen, weiche Brauen, rote Wangen (Opa, Uhrmacher). | `warmherzig`, `gutmuetig` |
 | `hauchen_kraft` | Haucht mit aller Kraft: zugekniffene Augen, tiefe Brauen, dicke rote Backen, Kopf leicht rot. | `anstrengen`, `pressen`, `mit_aller_kraft` |
 | `heiss` | Viel zu heiß: halb geschlossene Augen, Zunge raus, rot, Schweiß überall. | `hot`, `schwitzen` |
 | `hochnaesig` | Hochnäsig: Augen zu, Brauen hoch, schiefes Lächeln. | `snooty`, `eingebildet` |
@@ -3331,6 +3686,7 @@ Klötzchen-Mensch mit Kopf, Oberkörper, Armen und Beinen (ohne Knie/Ellbogen). 
 | `augenfarbe` | Farbe | `#2b1d14` | Farbe von Augen und Mund-Linien |
 | `extras` | Liste |  | Accessoires, z. B. ["brille","kappe"] |
 | `extra_farbe` | Farbe | `rot` | Farbe der Accessoires (Mütze, Kappe, Schleife …) |
+| `alterung` | Zahl (≥ 0, ≤ 1) |  | Alterung (Grundstufe in allen Szenen, für die Aktionen „altern“/„verjuengen“/„altersstufe“): 0 = wie besetzt · 0.25 graue Strähne · 0.5 grauer Bart · 0.75 alter Mann · 1 uralter Opa mit Rauschebart, Falten, krummem Rücken und Stock |
 | `unterteil` | `hose` \\| `shorts` \\| `rock` \\| `kleid` \\| `latzhose` \\| `badehose` \\| `badeanzug` | `hose` | hose; shorts; rock (Farbe „hose“); kleid (Farbe „oberteil“); latzhose; badehose (Oberkörper frei, barfuß); badeanzug (Farbe „oberteil“, barfuß) |
 | `beine` | Farbe |  | Farbe der Beine unter Rock/Shorts/Kleid (Standard: Hautfarbe; z. B. "weiss" = Strumpfhose) |
 
@@ -3407,9 +3763,11 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `seitenzopf` | Seitlicher Pferdeschwanz über der Schulter. |
 | `stachel` | Stachelfrisur mit Spitzen nach oben. |
 | `stoppeln` | Ganz kurzer Stoppelschnitt (Buzzcut). |
+| `strubbel` | Strubbelige Stufenfrisur: wilde Büschel oben, fransige Stirnsträhnen in alle Richtungen und eine große Strähne vorn, die beim Altern zuerst weiß wird – Jack. |
 | `tolle` | Schwungvolle Tolle vorne, kurze Seiten (Rock ’n’ Roll, cool). |
 | `topfschnitt` | Topfschnitt: glatter Helm mit geradem Pony knapp über den Brauen. |
 | `wellen` | Lange gewellte Haare bis über die Schultern. |
+| `zauselkranz` | Glatze oben, darunter ein Kranz aus zerzausten Büscheln, die über den Ohren abstehen, und ein einzelnes Härchen obenauf – Uhrmacher, Erfinder, Professor. |
 | `zoepfe` | Zwei Zöpfe an den Seiten. |
 | `zopf` | Pferdeschwanz hinten. |
 | `zwei_dutts` | Zwei Haarknoten oben links und rechts. |
@@ -3418,12 +3776,14 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 
 | Accessoire | Ort | Beschreibung |
 |---|---|---|
+| `alterungs_gesicht` | gesicht | Bekommt jeder Mensch automatisch (nicht eintragen): zeichnet beim Altern Falten, buschige graue/weiße Brauen und den Schnurrbart. |
 | `anime_kupferspulen` | koerper | Dicke Spulen aus glänzendem Kupferdraht um beide Unterarme (mit magenta Glimmen) und schwarze fingerlose Handschuhe – Jaro Funkenfaust. |
 | `anime_kupferspulen_leer` | koerper | Dieselben Kupferspulen ohne Glimmen – die Ladung ist leer (Tiefpunkt im Kampf); als zweite Besetzung derselben Figur benutzen. |
 | `anime_langschal` | koerper | Sehr langer Strickschal ohne Streifen mit Fransen – ein Ende hängt vorn, das lange Ende weht wie eine Fahne nach hinten (Farbe: extra_farbe). |
 | `badekappe` | kopf | Glatte Badekappe mit Streifen (Farbe: extra_farbe). |
 | `bart` | kopf | Rauschebart unter dem Mund (Haarfarbe) – Opa, Zwerg, Weihnachtsmann. |
 | `brille` | kopf | Runde Brille. |
+| `falten` | gesicht | Freundliche Falten für alte Leute: Krähenfüße, zwei Stirnfalten, Lachfalten, kleine Tränensäcke (bei „alterung“ nicht nötig – das macht die Alterung selbst). |
 | `fliege` | koerper | Fliege am Kragen (Farbe: extra_farbe). |
 | `gesichts_extras` | gesicht | Bekommt jede Figur automatisch (nicht eintragen): zeichnet Wutader, Tränentropfen, Glitzeraugen, Schattenstriche, Verlegenheits-Striche, Schweißperlen und Augenringe, wenn ein Ausdruck sie verlangt. |
 | `heiligenschein` | kopf | Leuchtender goldener Heiligenschein über dem Kopf („Ich war’s nicht!“). |
@@ -3431,12 +3791,14 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `hut` | kopf | Zylinderhut (Zauberer, feiner Herr). |
 | `kappe` | kopf | Baseballkappe mit Schirm (Farbe: extra_farbe). |
 | `kappe_rueckwaerts` | kopf | Baseballkappe verkehrt herum, Schirm hinten (Farbe: extra_farbe). |
+| `kapuzenpulli` | koerper | Kapuzenpulli: Kapuze im Nacken, weiße Kordeln, Bauchtasche und Bündchen – immer mit langen Ärmeln, in der Farbe des Oberteils. |
 | `katzenohren` | kopf | Haarreif mit Katzenohren (Farbe: extra_farbe, innen rosa). |
 | `kochmuetze` | kopf | Weiße Kochmütze (Bäcker, Köchin). |
 | `kopfhoerer` | kopf | Große Kopfhörer. |
 | `krawatte` | koerper | Krawatte (Farbe: extra_farbe). |
 | `krone` | kopf | Goldene Krone mit Edelsteinen. |
 | `laborkittel` | koerper | Weißer Laborkittel (Forscher, Ärztin) mit langen Ärmeln, Kragen und Stift in der Brusttasche. |
+| `mantel` | koerper | Langer, offener Mantel bis über die Knie mit hohem Stehkragen, Revers, Messingknöpfen und Taschen – schwingt beim Gehen (Farbe: extra_farbe, z. B. "braun"). |
 | `muetze` | kopf | Wollmütze mit Bommel (Farbe: extra_farbe). |
 | `partyhut` | kopf | Spitzer Partyhut mit Streifen und Bommel (Farbe: extra_farbe). |
 | `pflaster` | gesicht | Pflaster auf der Wange (nach einem Sturz). |
@@ -3444,6 +3806,7 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `schal` | koerper | Dicker Schal um den Hals mit zwei Enden vorne (Farbe: extra_farbe). |
 | `schal_mund` | kopf | Schal bis über den Mund hochgezogen (Mund und Kinn verdeckt, Augen frei) – mit „schal“ zusammen ein dicker Winterschal (Farbe: extra_farbe). |
 | `schleife` | kopf | Haarschleife oben seitlich (Farbe: extra_farbe). |
+| `schnauzbart` | gesicht | Buschiger Schnurrbart in Haarfarbe mit feiner dunkler Kontur – auch weiß/grau gut sichtbar (Opa, Uhrmacher). |
 | `schnurrbart` | gesicht | Schnurrbart (in Haarfarbe). |
 | `schuerze` | koerper | Schürze mit Latz, Bändern und Tasche (Farbe: extra_farbe – "weiss" für Köche). |
 | `schwimmbrille` | kopf | Schwimmbrille über den Augen mit Gummiband (Rahmenfarbe: extra_farbe, Gläser getönt). |
@@ -3454,9 +3817,13 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `sonnenbrille` | kopf | Coole dunkle Sonnenbrille. |
 | `sonnenbrille_stirn` | kopf | Dunkle Sonnenbrille, hochgeschoben auf die Stirn – Augen frei („Sie hat doch geguckt!“). |
 | `sonnenhut` | kopf | Strohhut mit breiter Krempe und Band (Bandfarbe: extra_farbe) – Sommer, Strand, Garten. |
+| `spitzbart` | kopf | Kleiner, spitzer Kinnbart in Haarfarbe – Uhrmacher, Zauberer, feiner Herr. |
 | `stirnband` | kopf | Sport-Stirnband (Farbe: extra_farbe). |
+| `uhrkette` | koerper | Goldene Uhrkette quer über die Weste bis in die Westentasche (passt zu „mantel“ und Motiv „weste“). |
 | `umhang` | koerper | Superhelden-Umhang (Farbe: extra_farbe). |
+| `wattebart` | kopf | Flauschiger weißer Watte-Bart zum Verkleiden, mit Gummiband über die Ohren (Kind spielt Opa). |
 | `zauberhut` | kopf | Spitzer Zauberhut mit breiter Krempe und Sternen (Farbe: extra_farbe, z. B. "lila"). |
+| `zopfgummis` | kopf | Zwei bunte Haargummis mit Kugel oben an den Zöpfen (für Frisur „zoepfe“; Farbe: extra_farbe). |
 
 ### Motive (`motiv`, Aufdruck vorne auf dem Oberteil)
 
@@ -3484,6 +3851,7 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `sonne` | Lachende Sonne mit Strahlen. |
 | `stern` | Großer Stern. |
 | `streifen` | Querstreifen. |
+| `weste` | Weste über einem Hemd: Hemdkragen oben, Knopfleiste mit vier Knöpfen und zwei Westentaschen (Weste = Farbe des Oberteils, Hemd = motivfarbe, Standard weiß). |
 | `zahl` | Große Trikotnummer aus „motiv_text“ (Standard 10) mit Umrandung. |
 
 ## Kamera-Presets

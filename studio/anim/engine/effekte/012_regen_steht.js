@@ -108,7 +108,9 @@ registriereEffekt({
           let s = 1 - EASING.sanft(clamp((ex - 0.8) / 0.2));
           if (py < 0.02) s = 0;                       // nicht unter dem Boden
           const dx = px - cx, dy = py - cy, dz = pz - cz, dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
-          s *= clamp((dist - 0.22) / 0.35);
+          // fallende Striche direkt vor der Linse wirken wie Kratzer: nah nur stehende Tropfen
+          const nahGrenze = 0.22 + 1.6 * tempo;
+          s *= clamp((dist - nahGrenze) / (0.35 + 0.6 * tempo));
           if (weit) s *= clamp((dist - o.radius * 1.05) / (o.radius * 0.5)) * 2.2;
           // trockener Tunnel um die Figur („an“)
           if (hatFrei && s > 0) {

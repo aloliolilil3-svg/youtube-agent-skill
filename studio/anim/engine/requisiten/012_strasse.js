@@ -340,12 +340,13 @@ if (!hole('requisiten', 'pfuetze')) registriereRequisit({
 // ================================================================ uhrenschild
 if (!hole('requisiten', 'uhrenschild')) registriereRequisit({
   name: 'uhrenschild', aliase: ['nasenschild', 'ladenschild_uhren'],
-  beschreibung: 'Nasenschild eines Uhrenladens: schmiedeeiserner Arm mit achteckiger Uhr und Schild „UHREN“ – Rückseite (−Z) an die Hauswand, der Arm ragt nach +Z.',
+  beschreibung: 'Nasenschild eines Uhrenladens: schmiedeeiserner Arm mit achteckiger Uhr und Schild „UHREN“ – Rückseite (−Z) an die Hauswand, der Arm ragt nach +Z; das Schild ist leicht zur Straße gedreht („drehung“).',
   groesse: 1.3, griff: 'beide',
   parameter: {
     text: { typ: 'text', max_laenge: 16, standard: 'UHREN', beschreibung: 'Text auf dem Schild' },
     farbe: { typ: 'farbe', standard: '#2f5b55', beschreibung: 'Schild' },
     gold: { typ: 'farbe', standard: '#e0b54a', beschreibung: 'Rahmen und Uhr' },
+    drehung: { typ: 'zahl', min: -90, max: 90, standard: 30, beschreibung: 'Schild am Haken gedreht (Grad): 0 = quer zur Wand (von der Seite lesbar), 90 = zur Straße (von vorn lesbar)' },
   },
   baue(ctx, o) {
     const { THREE, bau } = ctx;
@@ -358,7 +359,7 @@ if (!hole('requisiten', 'uhrenschild')) registriereRequisit({
     for (let i = 0; i < 3; i++) { const k = new THREE.Mesh(new THREE.TorusGeometry(0.06, 0.012, 6, 8), eisen); k.position.set(0, 0.36, 0.3 + i * 0.2); k.rotation.y = PI / 2; g.add(k); }
     // Schild (zweiseitig) hängt am Arm, darunter die achteckige Uhr
     const sb = 0.75, sh = 0.32;
-    const schild = new THREE.Group(); schild.position.set(0, 0.42, 0.82); g.add(schild);
+    const schild = new THREE.Group(); schild.position.set(0, 0.42, 0.82); schild.rotation.y = (o.drehung * PI) / 180; g.add(schild);
     for (const z of [-0.012, 0.012]) schild.add(bau.kiste(0.01, 0.12, 0.01, '#2a2d33', { material: eisen, pos: [0, -0.06, z * 30] }));
     schild.add(bau.kiste(0.05, sh + 0.06, sb + 0.06, o.gold, { material: gold, pos: [0, -0.16 - sh / 2, 0] }));
     const tex = ctx.textTextur({ text: o.text, farbe: '#f2c14e', hintergrund: o.farbe, breite: 600, hoehe: 256, polster: 0.12, schrift: 'lilita', radius: 0 });

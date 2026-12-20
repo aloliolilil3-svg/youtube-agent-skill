@@ -112,7 +112,7 @@ registriereOrt({
     standuhr: spot([2.75, 0, -2.5], 0, 'ablage', 'Platz für das Requisit „standuhr“ (mit "standuhr": false im Ort)'),
   },
   ansichten: {
-    totale: { pos: [-3.2, 2.6, 2.55], blick: [1.1, 1.15, -1.8], fov: 66, beschreibung: 'aus der vorderen linken Ecke über Werkstatt, Theke und Uhrenwand' },
+    totale: { pos: [-3.2, 2.55, 2.55], blick: [1.0, 0.95, -1.9], fov: 62, beschreibung: 'aus der vorderen linken Ecke über Werkstatt, Theke und Uhrenwand' },
     theke: { pos: [-1.1, 1.5, 1.75], blick: [1.45, 1.3, -0.8], fov: 50, beschreibung: 'schräg auf die Ladentheke (Uhrmacher dahinter, Kunde davor im Profil)' },
     werkbank: { pos: [-1.2, 1.7, -0.6], blick: [-2.2, 1.0, -2.75], fov: 52, beschreibung: 'auf die Werkbank mit Lampe, Lupe und Zahnrädern' },
     uhrenwand: { pos: [0.4, 1.6, 2.3], blick: [0.3, 2.05, -2.8], fov: 62, beschreibung: 'auf die Wand voller Uhren' },
@@ -138,7 +138,7 @@ registriereOrt({
     // Raum: Tapete oben, Holzboden, dunkle Decke; Schaufenster in der rechten Wand
     const wand = bau.material('#ffffff', { map: wiederhole(ctx, Tx.tapete(o.wand, 'streifen'), 1, 1), rau: 0.95 });
     const boden = bau.material('#ffffff', { map: wiederhole(ctx, Tx.holz('#6a4a32'), 1, 1), rau: 0.8 });
-    add(raum(ctx, { b: W, t: T, h: H, wand, boden, texturMeter: 1.6, bodenMeter: 2.2, decke: '#3d2a1e', sockel: null, oeffnungen: [{ wand: 'rechts', u0: -1.9, u1: 0.2, y0: 0.75, y1: 2.45 }] }));
+    add(raum(ctx, { b: W, t: T, h: H, wand, boden, texturMeter: 1.6, bodenMeter: 2.2, decke: '#5a4030', sockel: null, oeffnungen: [{ wand: 'rechts', u0: -1.9, u1: 0.2, y0: 0.75, y1: 2.45 }] }));
     // Täfelung (Holz) bis 0.95 m an allen Wänden + Leiste
     const taef = (L, x, z, dreh) => { const g = new THREE.Group(); g.add(bau.klotz(L, 0.95, 0.04, o.holz, [0, 0, 0], { material: holzMat })); g.add(bau.klotz(L, 0.06, 0.07, '#4a2e1c', [0, 0.92, 0.01], { material: holzDunkel })); setze(g, x, 0, z, dreh); keineVerdeckung(g); return add(g); };
     taef(W - 0.1, 0, -T / 2 + 0.03, 0);
