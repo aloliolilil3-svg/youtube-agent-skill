@@ -101,7 +101,8 @@ STIMMUNGEN = {
         ),
     ),
     "gemuetlich": dict(
-        text="gemütlich und warm: weiche Marimba oder Celesta, gezupfte Begleitung, Fläche, leiser Shaker (leicht swingend)",
+        text="gemütlich und warm: weiche Marimba oder Celesta, gezupfte Begleitung, Fläche, leiser Shaker "
+             "(leicht swingend)",
         tempo=(84, 98), modus="dur", grundtoene=(0, 5, 7, 2), bereich=(60, 79), hell=0.3,
         perioden=(("I vi ii V", "I vi ii/V I"), ("I IV I V", "I IV ii/V I"), ("I iii IV V", "I iii ii/V I"),
                   ("I IV vi V", "I IV V I")),
@@ -135,7 +136,7 @@ STIMMUNGEN = {
         lange_zellen={"x...x...": 2, "x.......": 1, "x.x.x...": 1},
         form={"satz": 3, "periode": 1}, konturen={"auf": 3, "welle": 2, "bogen": 2, "tal": 1, "ab": 1},
         schritte=(0.2, 0.52, 0.18, 0.06, 0.04), kadenz={8: 2, 12: 1, 16: 1}, auftakt=0.3, swing=0.5,
-        melodie={"zupf": 2, "holz": 1}, doppel=("glas", 0.22, 3), glanz="glocke", hall=(1.3, 0.24), bogen=0.3,
+        melodie={"zupf": 2, "holz": 1}, doppel=("glas", 0.22, 3), glanz="glocke", hall=(1.3, 0.24), bogen=0.25,
         spuren=(
             dict(art="bass", instrument="bass", laut=0.3, laenge=1.6,
                  muster={0: "R.R.R.R.R.R.R.R.", 2: "R.R.O.R.R.R.O.R."}),
@@ -196,7 +197,8 @@ STIMMUNGEN = {
         ),
     ),
     "festlich": dict(
-        text="festlich: Glocken-Melodie, Pizzicato im Wechsel mit dem Bass, Schellen – eigene Melodie, kein Weihnachtslied",
+        text="festlich: Glocken-Melodie, Pizzicato im Wechsel mit dem Bass, Schellen – eigene Melodie, "
+             "kein Weihnachtslied",
         tempo=(100, 118), modus="dur", grundtoene=(0, 2, 5, 7, 10), bereich=(62, 81), hell=0.45,
         perioden=(("I IV I V", "I IV V I"), ("I vi IV V", "I vi IV/V I"), ("I ii V V", "I ii V I"),
                   ("I V vi V", "I V IV/V I")),
@@ -212,18 +214,20 @@ STIMMUNGEN = {
             dict(art="akkord", instrument="zupf", laut=0.3, pan=0.25, hall=0.35, lage=(55, 72), stimmen=3, laenge=2,
                  muster={0: "....x.......x..."}),
             dict(art="flaeche", instrument="flaeche", laut=0.18, lage=(48, 67), stimmen=3, hall=0.5,
-                 muster={1: "x"}),
+                 muster={0: "x"}),
             dict(art="schlag", instrument="schellen", laut=0.45, pan=-0.28, hall=0.3,
                  muster={1: "x...x...x...x...", 2: "x.x.x.x.x.x.x.x.", 3: "x.oxx.oxx.oxx.ox"}),
             dict(art="schlag", instrument="kick", laut=0.42, muster={2: "x.......x......."}),
         ),
     ),
     "kampf": dict(
-        text="Kampf/Action, aber kindgerecht: treibender Bass, Zupf-Stöße, weiche Trommeln, Klatschen (Moll, ohne Verzerrung)",
+        text="Kampf/Action, aber kindgerecht: treibender Bass, Zupf-Stöße, weiche Trommeln, Klatschen "
+             "(Moll, ohne Verzerrung)",
         tempo=(128, 144), modus="moll", grundtoene=(2, 4, 9, 0), bereich=(62, 81), hell=0.65,
         perioden=(("i VI III VII", "i VI VII i"), ("i VII VI VII", "i VII VI/VII i"),
                   ("i VI iv VII", "i VI iv/VII i"), ("i iv VII III", "i iv VI/VII i")),
-        teil_b=(("VI VII VI VII", "VI VII iv/VII i"), ("iv VI VII VII", "iv VI VII i"), ("VI III VII i", "VI III VII i")),
+        teil_b=(("VI VII VI VII", "VI VII iv/VII i"), ("iv VI VII VII", "iv VI VII i"),
+                ("VI III VII i", "VI III VII i")),
         intro=("i i", "i VII"), zwischen=("VI VII",),
         zellen={"x..x..x.": 3, "x.x.x.x.": 2, "x.x.x...": 2, "xxx.x...": 1, "x...x.x.": 1},
         lange_zellen={"x...x...": 2, "x..x..x.": 1, "x.......": 1},
@@ -252,7 +256,8 @@ class Note(NamedTuple):
     zeit: float            # Start (Sekunden)
     ton: int               # MIDI-Tonhöhe (60 = c'), beim Schlagzeug die GM-Nummer
     laenge: float          # Sekunden (so lange wird der Ton gehalten; Ausklingen kommt dazu)
-    instrument: str        # zupf, holz, glocke, glas, flaeche, bass, kick, klatsch, schnips, shaker, schellen, tick, tom
+    instrument: str        # zupf, holz, glocke, glas, flaeche, bass – Schlagzeug: kick, klatsch, schnips, shaker,
+    #                        schellen, tick, tom
     staerke: float = 0.8   # Lautstärke 0..1 (Spur-Lautstärke schon eingerechnet)
     rolle: str = "melodie"  # melodie, doppel, bass, akkord, flaeche, arpeggio, glanz, schlagzeug
     pan: float = 0.0       # -1 links … 1 rechts
@@ -684,7 +689,7 @@ class _Melodie:
             if art == "ende" and len(noten) >= 3:  # die letzten 1–2 Töne neu
                 k = 2 if len(noten) >= 4 and noten[-2][1] % 8 else 1
                 toene = [n[3] for n in noten[:-k]]
-                for t, s, d, _g in noten[-k:]:
+                for _t, s, d, _g in noten[-k:]:
                     toene.append(self.naechster(toene[-1], s, d, _akk_bei(akk_b, s), self.rng.choice((-1, 1)), toene))
                 noten = [(t, s, d, g) for (t, s, d, _), g in zip(noten, toene)]
             return noten
@@ -703,6 +708,14 @@ class _Melodie:
         kleinen Bogen nach oben oder unten, damit die Linie nicht auf der Stelle tritt."""
         n = len(rhythmus)
         bogen = self.rng.choice((-2.0, 2.0, 2.5, -1.5)) if n >= 4 else 0.0
+        # rückwärts: welche Töne führen noch zum Ziel, mit Akkordtönen auf allen späteren starken Zeiten?
+        moeglich = [set() for _ in range(n)]
+        moeglich[-1] = {an}
+        for i in range(n - 2, 0, -1):
+            s = rhythmus[i][0]
+            moeglich[i] = {g for g in range(self.lo, self.hi + 1)
+                           if (s % 8 or _akkordton(g, _akk_bei(akk, s)))
+                           and any(abs(x - g) <= 2 for x in moeglich[i + 1])}
         toene = [start]
         for i in range(1, n):
             s, dauer = rhythmus[i]
@@ -720,6 +733,8 @@ class _Melodie:
                     continue
                 iv = abs(g - prev)
                 w = (0.12, 1.0, 0.45)[iv] * math.exp(-abs(g - ideal) * 0.8)
+                if moeglich[i] and g not in moeglich[i]:
+                    w *= 1e-4  # führt in eine Sackgasse (später kein Akkordton auf der starken Zeit)
                 ist_akk = _akkordton(g, stufe)
                 if s % 8 == 0:
                     w *= 2.5 if ist_akk else 0.01
@@ -837,7 +852,6 @@ def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
     seed = _seed_text(seed)
     r_form = random.Random(_zahl("musik", stimmung, seed, "form"))
     r_mel = random.Random(_zahl("musik", stimmung, seed, "melodie"))
-    r_beg = random.Random(_zahl("musik", stimmung, seed, "begleitung"))
     r_mensch = random.Random(_zahl("musik", stimmung, seed, "mensch"))
 
     grundton = r_form.choice(st["grundtoene"])
@@ -924,6 +938,7 @@ def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
         for s, d, g in mnoten:
             melodie.append([i, s, d, g])
     _auftakte(melodie, takte, mel, r_mel, st)
+    _keine_tonketten(melodie, takte, mel)
 
     ctx = _Kontext(st, takte, grundton, skala, tempo, ausklang, float(dauer))
     noten = []
@@ -941,8 +956,8 @@ def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
         if dop and takte[i].ausbau >= dop[2] and takte[i].teil != "schluss":
             noten.append(Note(t0, mel.midi(g), laenge, dop[0], 0.82 * dop[1] * ctx.lautbogen(i), "doppel",
                               -0.15, 0.3))
-    noten += _begleitung(ctx, r_beg)
-    noten += _schluss(ctx, mel, melodie)
+    noten += _begleitung(ctx)
+    noten += _schluss(ctx)
     noten = _menschlich(noten, takte, r_mensch)
     noten.sort(key=lambda n: (n.zeit, n.rolle, n.ton))
     melodie_raster = [(i, s, d, mel.midi(g)) for i, s, d, g in melodie]
@@ -984,6 +999,28 @@ def _auftakte(melodie: list, takte: list, mel: _Melodie, rng: random.Random, st:
             neu += [[i - 1, s, 2, x] for s, x in toene]
     melodie.extend(neu)
     melodie.sort(key=lambda n: (n[0], n[1]))
+
+
+def _keine_tonketten(melodie: list, takte: list, mel: _Melodie):
+    """Nie dreimal derselbe Ton hintereinander (so beginnen viele bekannte Lieder) – der mittlere bzw. ein
+    schwacher Ton wird zum Nachbarton (Akkordton bevorzugt; starke Zeiten bleiben Akkordtöne)."""
+    for i in range(2, len(melodie)):
+        a, b, c = melodie[i - 2], melodie[i - 1], melodie[i]
+        if not a[3] == b[3] == c[3]:
+            continue
+        for n, links, rechts in ((b, a, c), (c, b, melodie[i + 1] if i + 1 < len(melodie) else None), (a, None, b)):
+            if n[1] % 8 == 0 and takte[n[0]].teil != "schluss" and n is not a:
+                continue  # starke Zeit nur ändern, wenn es nicht anders geht
+            if takte[n[0]].teil == "schluss":
+                continue
+            stufe = _akk_bei(takte[n[0]].akkorde, n[1])
+            kand = [n[3] + k for k in (1, -1, 2, -2) if mel.im_bereich(n[3] + k)
+                    and (n[1] % 8 or _akkordton(n[3] + k, stufe))
+                    and all(x is None or (not mel.tritonus(n[3] + k, x[3]) and abs(n[3] + k - x[3]) <= 4)
+                            for x in (links, rechts))]
+            if kand:
+                n[3] = max(kand, key=lambda g: (_akkordton(g, stufe), -abs(g - n[3])))
+                break
 
 
 class _Kontext:
@@ -1043,10 +1080,10 @@ def _bass_ton(pc: int) -> int:
     return m + 12 if m < 38 else m
 
 
-def _begleitung(ctx: _Kontext, rng: random.Random) -> list:
+def _begleitung(ctx: _Kontext) -> list:
     st, takte = ctx.st, ctx.takte
     noten = []
-    dichte = (1.0, 1.0, 0.93, 0.87)
+    dichte = (1.35, 1.0, 0.93, 0.87)  # Vorspiel allein etwas kräftiger, volle Teile etwas zurück
     for spur in st["spuren"]:
         art, inst = spur["art"], spur["instrument"]
         laut, pan, hall = spur.get("laut", 0.5), spur.get("pan", 0.0), spur.get("hall", 0.2)
@@ -1094,7 +1131,7 @@ def _begleitung(ctx: _Kontext, rng: random.Random) -> list:
                 elif art == "akkord":
                     v = _voicing(pcs, spur["lage"], spur.get("stimmen", 3), vorher)
                     vorher = v
-                    for k, ton in enumerate(v):
+                    for ton in v:
                         noten.append(Note(t0, ton, laenge, inst, faktor * (0.85 if zeichen == "o" else 1.0),
                                           "akkord", pan, hall))
                 elif art == "arpeggio":
@@ -1121,7 +1158,7 @@ def _begleitung(ctx: _Kontext, rng: random.Random) -> list:
     return noten
 
 
-def _schluss(ctx: _Kontext, mel: _Melodie, melodie: list) -> list:
+def _schluss(ctx: _Kontext) -> list:
     """Schlussakkord: Fläche, Bass, gebrochener Akkord (Glanz), ein weicher Schlag."""
     st, letzter = ctx.st, ctx.takte[-1]
     t0, lang = letzter.start, ctx.ausklang
@@ -1131,13 +1168,14 @@ def _schluss(ctx: _Kontext, mel: _Melodie, melodie: list) -> list:
     lage = flaeche["lage"] if flaeche else (52, 71)
     laut_f = (flaeche or {}).get("laut", 0.2)
     for ton in _voicing(pcs, lage, 4, None):
-        noten.append(Note(t0, ton, lang, "flaeche", laut_f * 1.05, "flaeche", 0.0, 0.5))
-    noten.append(Note(t0, _bass_ton(pcs[0]), lang, "bass", 0.75, "bass", 0.0, 0.05))
+        noten.append(Note(t0, ton, lang, "flaeche", laut_f * 0.8, "flaeche", 0.0, 0.5))
+    bass = next((s for s in st["spuren"] if s["art"] == "bass"), {"laut": 0.4})
+    noten.append(Note(t0, _bass_ton(pcs[0]), lang, "bass", bass["laut"] * 0.9, "bass", 0.0, 0.05))
     glanz = st["glanz"]
     toene = [x for x in range(67, 90) if x % 12 in pcs][:4]
     for k, ton in enumerate(toene):
         dt = 0.07 * k
-        noten.append(Note(t0 + dt, ton, max(0.2, lang - dt), glanz, 0.22 - 0.02 * k, "glanz",
+        noten.append(Note(t0 + dt, ton, max(0.2, lang - dt), glanz, 0.16 - 0.015 * k, "glanz",
                           (-0.25, -0.08, 0.08, 0.25)[k], 0.55))
     for spur in st["spuren"]:
         if spur["art"] == "schlag" and spur["instrument"] in ("kick", "schellen") and _muster(spur, letzter.ausbau):
@@ -1376,7 +1414,8 @@ class _Synth:
         n = int(0.1 * RATE)
         t = np.arange(n) / RATE
         fr = 1250.0 if ton == TROMMELN["tick"] else 950.0
-        y = np.sin(2 * np.pi * fr * t) * np.exp(-t / 0.018) + 0.2 * np.sin(2 * np.pi * 2.7 * fr * t) * np.exp(-t / 0.006)
+        y = np.sin(2 * np.pi * fr * t) * np.exp(-t / 0.018)
+        y += 0.2 * np.sin(2 * np.pi * 2.7 * fr * t) * np.exp(-t / 0.006)
         y *= _huelle(n, int(0.001 * RATE), n, 1)
         return y / np.abs(y).max()
 
@@ -1724,9 +1763,7 @@ def zeichne_bild(pfad, p: Plan, ton: np.ndarray):
         if t.teil != teil_vor:
             d.text((x + 3, y1 + h_rolle - 16), TEIL_NAMEN[t.teil], fill=(120, 60, 60), font=f_klein)
         teil_vor = t.teil
-    reihen = sorted(FARBEN, key=lambda r: ("flaeche", "akkord", "bass", "arpeggio", "glanz", "doppel",
-                                           "melodie").index(r))
-    for rolle in reihen:
+    for rolle in ("flaeche", "akkord", "bass", "arpeggio", "glanz", "doppel", "melodie"):  # Melodie zuoberst
         for n in p.noten:
             if n.rolle != rolle:
                 continue

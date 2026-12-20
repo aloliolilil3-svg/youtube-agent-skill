@@ -158,7 +158,7 @@ class MusikTest(unittest.TestCase):
                 if s % 8 == 0:  # Zählzeit 1 und 3
                     gesamt += 1
                     treffer += ton % 12 in p.akkord_toene(p.akkord_bei(t, s))
-            for t, s, _d, ton in p.melodie:  # Melodie im mittleren Bereich
+            for _t, _s, _d, ton in p.melodie:  # Melodie im mittleren Bereich
                 self.assertTrue(57 <= ton <= 86, (p.stimmung, ton))
         self.assertGreater(gesamt, 500)
         self.assertGreaterEqual(treffer / gesamt, 0.95)
@@ -176,10 +176,14 @@ class MusikTest(unittest.TestCase):
             self.assertEqual(flaeche, set(p.akkord_toene(0)))  # Schlussakkord = Tonika
             # jede Phrase endet im 4. Takt mit einem langen Akkordton; Ganzschluss (I) auf dem Grundton
             phrasen = {}
+            mit_ab = {t.phrase for t in p.takte if t.teil in ("A", "B")}  # (die Kurzform hat keine Phrasen)
             for t in p.takte:
-                if t.teil in ("A", "B"):
+                if t.teil in ("A", "B", "schluss") and t.phrase in mit_ab:
                     phrasen.setdefault(t.phrase, []).append(t.nr)
             for nr, takte in phrasen.items():
+                if len(takte) == 5:  # mit Schlussanhang: der Schlusstakt gehört zum Anhang
+                    takte = takte[:4]
+                    phrasen[nr] = takte
                 self.assertEqual(len(takte), 4, (p.stimmung, p.seed, p.dauer))
                 kad = [n for n in mel if n[0] == takte[3] and n[1] == 0]
                 self.assertEqual(len(kad), 1, (p.stimmung, p.seed, nr))
@@ -214,6 +218,16 @@ class MusikTest(unittest.TestCase):
         self.assertGreater(schritte / gesamt, 0.55)      # vor allem Schritte (Halb-/Ganzton) …
         self.assertLess(gross / gesamt, 0.03)            # … selten Sprünge über eine Quinte
         self.assertLess(tritonus / gesamt, 0.01)
+
+    def test_keine_tonketten(self):
+        """Eigene Melodien: nie dreimal derselbe Ton hintereinander – so beginnen viele bekannte Kinder- und
+        Weihnachtslieder (z. B. „Jingle Bells“, „O Tannenbaum“), die wir nicht nachmachen."""
+        for stimmung in musik.NAMEN:
+            for k in range(25):
+                p = musik.plan(stimmung, (11.0, 29.0, 47.0, 64.0)[k % 4], f"kette-{k}")
+                toene = [m[3] for m in p.melodie]
+                for a, b, c in zip(toene, toene[1:], toene[2:]):
+                    self.assertFalse(a == b == c, (stimmung, k, toene))
 
     def test_tempo_raster_und_aufbau(self):
         for p in self.plaene():
@@ -251,9 +265,14 @@ class MusikTest(unittest.TestCase):
         for stimmung in musik.NAMEN:
             with self.subTest(stimmung=stimmung):
                 y = self.klang(stimmung, 30.0, "008-moebel-haustier")
-                kurz = musik.kurzzeit_lautheit(y, 3.0, 0.5)[:-6]  # ohne die Ausblende am Ende
-                self.assertLess(float(np.abs(np.diff(kurz)).max()), 2.0)
-                self.assertLess(float(kurz.max() - kurz.min()), 6.0)
+                p = musik.plan(stimmung, 30.0, "008-moebel-haustier")
+                kurz = musik.kurzzeit_lautheit(y, 3.0, 0.5)[:-6]  # 3-s-Fenster alle 0,5 s, ohne die Ausblende
+                self.assertLess(float(np.abs(np.diff(kurz)).max()), 2.0)          # nirgends ein Sprung
+                vorspiel = max([t.start + t.laenge for t in p.takte if t.teil == "intro"] or [0.0])
+                koerper = kurz[int(math.ceil(vorspiel / 0.5)):]                   # Fenster ab Ende des Vorspiels
+                erlaubt = 8.0 if stimmung == "spannend" else 6.0                  # spannend baut sich auf
+                self.assertLess(float(koerper.max() - koerper.min()), erlaubt)
+                self.assertLess(float(np.median(koerper) - kurz[0]), 5.0)         # Vorspiel nur etwas leiser
                 self.assertLessEqual(musik.echte_spitze(y), -3.0)
                 self.assertAlmostEqual(musik.lautheit(y), -20.0, delta=0.3)
 

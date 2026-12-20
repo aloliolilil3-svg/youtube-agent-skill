@@ -1,0 +1,273 @@
+#!/usr/bin/env python3
+"""Test für studio/ton/geraeusche.py (eigene Geräusche, selbst berechnet – nichts aufgenommen, nichts geladen).
+
+Aufruf (im Repository-Ordner):  python3 studio/tests/test_ton_geraeusche.py
+
+Prüft: die Namen genau wie vereinbart, gleiche Eingabe = bitgleiches Ergebnis (auch in einem neuen Prozess
+mit anderem Hash-Zufall), Form (n, 2) float32 mit 48000 Hz, Länge 0,08–2,5 s, Spitze -3 dBFS (±0,1 dB),
+keine NaN, Anfang und Ende bei 0, kein Gleichanteil, Teppiche genau so lang wie bestellt (sanft ein- und
+ausgeblendet oder nahtlos schleifbar), Varianten klingen anders, Fehlermeldungen, die Lautheit, die
+Kommandozeile (--liste, --alle, --name, --bild) und die Rechenzeit. Ohne Netz, ohne Schlüssel.
+"""
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+import unittest
+import wave
+from pathlib import Path
+
+import numpy as np
+
+STUDIO = Path(__file__).resolve().parents[1]
+SKRIPT = STUDIO / "ton" / "geraeusche.py"
+sys.path.insert(0, str(SKRIPT.parent))
+try:
+    import geraeusche as g
+finally:
+    sys.path.remove(str(SKRIPT.parent))
+
+# Vereinbarte Namen (gelten für alle Teile: Zuordnung, Engine, Mischer) – genau diese, in dieser Reihenfolge
+EINZEL = ("wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magie", "blitz_zing", "puff", "plopp",
+          "blasen", "platsch", "tropfen", "klirr", "kaelte", "rauch", "wind", "noten", "feuerwerk", "regenbogen",
+          "boing", "fallen", "plumps", "knall", "donner", "aufladen", "schockwelle", "strahl", "stein", "schweben",
+          "tuer", "tada", "hui", "wackeln", "herz", "zisch")
+TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich")
+RATE = 48000
+SPITZE = 10 ** (-3 / 20)
+
+
+def db(x):
+    return 20 * np.log10(float(np.max(np.abs(x))))
+
+
+def fingerabdruck(x):
+    return hashlib.sha256(np.ascontiguousarray(x).tobytes()).hexdigest()
+
+
+class NamenTest(unittest.TestCase):
+    def test_namen_wie_vereinbart(self):
+        self.assertEqual(list(g.NAMEN), list(EINZEL + TEPPICHE))
+        self.assertEqual(g.EINZEL, EINZEL)
+        self.assertEqual(g.TEPPICHE, TEPPICHE)
+        for name, beschreibung in g.NAMEN.items():
+            self.assertRegex(name, r"^[a-z_]+$")
+            self.assertIsInstance(beschreibung, str)
+            self.assertGreater(len(beschreibung), 5, name)
+        self.assertEqual(g.RATE, RATE)
+        self.assertTrue(g.MUSIKALISCH <= set(EINZEL))
+
+    def test_fehler(self):
+        with self.assertRaisesRegex(ValueError, "Unbekanntes Geräusch"):
+            g.erzeuge("jingle")
+        with self.assertRaisesRegex(ValueError, "erzeuge_teppich"):
+            g.erzeuge("regen_teppich")
+        with self.assertRaisesRegex(ValueError, "Einzelgeräusch"):
+            g.erzeuge_teppich("pling", 2.0)
+        for dauer in (0, -1, float("nan"), float("inf"), 0.05, 601):
+            with self.subTest(dauer=dauer), self.assertRaisesRegex(ValueError, "Teppich-Dauer"):
+                g.erzeuge_teppich("regen_teppich", dauer)
+        with self.assertRaises(TypeError):
+            g.erzeuge("pling", 1.5)
+        self.assertEqual(g.treffpunkt("wind_teppich"), 0.0)
+
+
+class EinzelTest(unittest.TestCase):
+    def test_form_spitze_raender(self):
+        for name in EINZEL:
+            with self.subTest(name=name):
+                x = g.erzeuge(name)
+                self.assertEqual(x.dtype, np.float32)
+                self.assertEqual(x.ndim, 2)
+                self.assertEqual(x.shape[1], 2)
+                self.assertTrue(0.08 <= len(x) / RATE <= 2.5, len(x) / RATE)
+                self.assertTrue(np.isfinite(x).all())
+                self.assertAlmostEqual(db(x), -3.0, delta=0.1)
+                self.assertLess(np.abs(x[0]).max(), 1e-4)        # beginnt bei 0
+                self.assertLess(np.abs(x[-1]).max(), 1e-4)       # endet bei 0
+                self.assertLess(np.abs(np.diff(x[:6], axis=0)).max(), 0.05)   # weicher Einsatz, kein Knacks
+                self.assertLess(np.abs(np.diff(x[-6:], axis=0)).max(), 0.05)
+                self.assertLess(np.abs(x.mean(axis=0)).max(), 0.005)          # kein Gleichanteil
+                self.assertTrue(0.0 <= g.treffpunkt(name) <= len(x) / RATE)
+                self.assertTrue(-40.0 < g.lautheit(x) < 0.0)
+
+    def test_varianten_unterscheiden_sich(self):
+        for name in EINZEL:
+            with self.subTest(name=name):
+                a, b, c = (g.erzeuge(name, v) for v in (0, 1, 2))
+                self.assertFalse(len(a) == len(b) and np.array_equal(a, b))
+                self.assertFalse(len(b) == len(c) and np.array_equal(b, c))
+                for v, x in ((1, b), (2, c)):
+                    self.assertAlmostEqual(db(x), -3.0, delta=0.1)
+                    self.assertTrue(0.08 <= len(x) / RATE <= 2.5)
+                    self.assertLess(np.abs(x[[0, -1]]).max(), 1e-4)
+        # negative und sehr große Varianten gehen auch
+        self.assertEqual(g.erzeuge("pling", -3).shape[1], 2)
+        self.assertEqual(g.erzeuge("pling", 10 ** 12).shape[1], 2)
+
+    def test_ergebnis_ist_eine_kopie(self):
+        x = g.erzeuge("plopp")
+        x[:] = 0
+        self.assertAlmostEqual(db(g.erzeuge("plopp")), -3.0, delta=0.1)
+
+
+class TeppichTest(unittest.TestCase):
+    def test_laenge_blende_spitze(self):
+        for name in TEPPICHE:
+            for dauer in (0.1, 0.37, 3.0, 12.25):
+                with self.subTest(name=name, dauer=dauer):
+                    x = g.erzeuge_teppich(name, dauer)
+                    self.assertEqual(x.shape, (round(dauer * RATE), 2))
+                    self.assertEqual(x.dtype, np.float32)
+                    self.assertTrue(np.isfinite(x).all())
+                    self.assertAlmostEqual(db(x), -3.0, delta=0.1)
+                    self.assertLess(np.abs(x[[0, -1]]).max(), 1e-4)
+                    self.assertLess(np.abs(x.mean(axis=0)).max(), 0.005)
+                    if dauer >= 3:  # sanft eingeblendet: die ersten 20 ms viel leiser als die Mitte
+                        anfang = np.sqrt(np.mean(x[:960].astype(float) ** 2))
+                        mitte = np.sqrt(np.mean(x[len(x) // 3:2 * len(x) // 3].astype(float) ** 2))
+                        self.assertLess(anfang, 0.1 * mitte)
+
+    def test_nahtlos_schleifbar(self):
+        for name in TEPPICHE:
+            with self.subTest(name=name):
+                x = g.erzeuge_teppich(name, 5.0, nahtlos=True).astype(float)
+                self.assertEqual(len(x), 5 * RATE)
+                self.assertAlmostEqual(db(x), -3.0, delta=0.1)
+                sprung = np.abs(x[0] - x[-1]).max()               # Ende → Anfang wie jeder andere Schritt
+                typisch = np.quantile(np.abs(np.diff(x, axis=0)), 0.999)
+                self.assertLessEqual(sprung, typisch)
+                anfang = np.sqrt(np.mean(x[:9600] ** 2))           # keine Blende
+                self.assertGreater(anfang, 0.3 * np.sqrt(np.mean(x ** 2)))
+
+    def test_lange_teppiche_wiederholen_ein_stueck(self):
+        x = g.erzeuge_teppich("regen_teppich", 61.5, nahtlos=True)  # 2 × 30,75 s – geht genau auf
+        n = round(61.5 * RATE)
+        self.assertEqual(len(x), n)
+        self.assertTrue(np.array_equal(x[:n // 2], x[n // 2:]))
+        y = g.erzeuge_teppich("regen_teppich", 61.5)
+        self.assertLess(np.abs(y[[0, -1]]).max(), 1e-4)
+        for dauer in (61.5, 2880029 / RATE):  # 2880029 ist eine Primzahl: kein Stück geht auf → Ende wird überblendet
+            with self.subTest(dauer=dauer):
+                x = g.erzeuge_teppich("wind_teppich", dauer, nahtlos=True).astype(float)
+                self.assertEqual(len(x), round(dauer * RATE))
+                sprung = np.abs(x[0] - x[-1]).max()
+                self.assertLessEqual(sprung, np.quantile(np.abs(np.diff(x, axis=0)), 0.999))
+
+    def test_varianten_und_gleichheit(self):
+        for name in TEPPICHE:
+            with self.subTest(name=name):
+                a = g.erzeuge_teppich(name, 2.0)
+                self.assertTrue(np.array_equal(a, g.erzeuge_teppich(name, 2.0)))
+                self.assertFalse(np.array_equal(a, g.erzeuge_teppich(name, 2.0, 1)))
+
+
+class DeterminismusTest(unittest.TestCase):
+    def test_bitgleich_im_selben_prozess(self):
+        g._einzel.cache_clear()
+        erst = {name: g.erzeuge(name, 3) for name in EINZEL}
+        g._einzel.cache_clear()
+        for name in EINZEL:
+            with self.subTest(name=name):
+                self.assertTrue(np.array_equal(erst[name], g.erzeuge(name, 3)))
+
+    def test_bitgleich_in_neuem_prozess(self):
+        hier = {name: fingerabdruck(g.erzeuge(name)) for name in EINZEL}
+        hier.update({name: fingerabdruck(g.erzeuge_teppich(name, 2.5, 2)) for name in TEPPICHE})
+        code = ("import sys, json, hashlib, numpy as np; sys.path.insert(0, sys.argv[1]); import geraeusche as g\n"
+                "f = lambda x: hashlib.sha256(np.ascontiguousarray(x).tobytes()).hexdigest()\n"
+                "d = {n: f(g.erzeuge(n)) for n in g.EINZEL}\n"
+                "d.update({n: f(g.erzeuge_teppich(n, 2.5, 2)) for n in g.TEPPICHE})\n"
+                "print(json.dumps(d))")
+        env = dict(os.environ, PYTHONHASHSEED="12345", PYTHONDONTWRITEBYTECODE="1")
+        r = subprocess.run([sys.executable, "-c", code, str(SKRIPT.parent)], capture_output=True, text=True,
+                           env=env, timeout=300, check=False)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(json.loads(r.stdout), hier)
+
+
+class LautheitTest(unittest.TestCase):
+    def test_sinus_1khz(self):
+        t = np.arange(3 * RATE) / RATE
+        sinus = 0.1 * np.sin(2 * np.pi * 1000 * t)   # -20 dBFS in beiden Kanälen ≙ -20 LUFS
+        x = np.stack([sinus, sinus], axis=1)
+        self.assertAlmostEqual(g.lautheit(x), -20.0, delta=0.1)
+        self.assertAlmostEqual(g.lautheit(x, integriert=True), -20.0, delta=0.1)
+        self.assertEqual(g.lautheit(np.zeros((RATE, 2)), integriert=True), -70.0)
+
+
+class KommandozeileTest(unittest.TestCase):
+    def setUp(self):
+        self.ordner = Path(tempfile.mkdtemp(prefix="ton-test-"))
+
+    def tearDown(self):
+        shutil.rmtree(self.ordner, ignore_errors=True)
+
+    def starte(self, *args):
+        env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", PYTHONIOENCODING="utf-8")
+        return subprocess.run([sys.executable, "-B", str(SKRIPT), *map(str, args)], capture_output=True, text=True,
+                              encoding="utf-8", env=env, timeout=300, check=False)
+
+    def test_liste(self):
+        r = self.starte("--liste")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        for name in EINZEL + TEPPICHE:
+            self.assertRegex(r.stdout, rf"(?m)^  {name} ")
+
+    def test_alle_als_wav(self):
+        r = self.starte("--alle", self.ordner / "wav", "--dauer", "2")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("fertig: 40 Dateien", r.stdout)
+        dateien = sorted(p.name for p in (self.ordner / "wav").glob("*.wav"))
+        self.assertEqual(dateien, sorted(f"{n}.wav" for n in EINZEL + TEPPICHE))
+        for name in EINZEL + TEPPICHE:
+            with self.subTest(name=name), wave.open(str(self.ordner / "wav" / f"{name}.wav"), "rb") as w:
+                self.assertEqual((w.getnchannels(), w.getsampwidth(), w.getframerate()), (2, 2, RATE))
+                erwartet = 2 * RATE if name in TEPPICHE else len(g.erzeuge(name))
+                self.assertEqual(w.getnframes(), erwartet)
+                daten = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2")
+                self.assertLessEqual(abs(int(np.abs(daten.astype(int)).max()) - round(SPITZE * 32767)), 1)
+
+    def test_name_und_fehler(self):
+        r = self.starte("--name", "tada", "--variante", "2", "--out", self.ordner / "tada.wav")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        with wave.open(str(self.ordner / "tada.wav"), "rb") as w:
+            self.assertEqual(w.getnframes(), len(g.erzeuge("tada", 2)))
+        r = self.starte("--name", "jingle", "--out", self.ordner / "x.wav")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("unbekanntes Geräusch", r.stderr)
+        r = self.starte("--name", "pling")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("--out", r.stderr)
+        r = self.starte()
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("genau eins von", r.stderr)
+
+    def test_bild(self):
+        from PIL import Image
+        r = self.starte("--bild", self.ordner / "blatt.png")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        with Image.open(self.ordner / "blatt.png") as bild:
+            self.assertGreater(bild.width, 1000)
+            self.assertGreater(bild.height, 1000)
+
+
+class RechenzeitTest(unittest.TestCase):
+    def test_alles_in_unter_20_sekunden(self):
+        g._einzel.cache_clear()
+        beginn = time.process_time()   # Rechenzeit dieses Prozesses – parallel laufende Filme stören nicht
+        for name in EINZEL:
+            g.erzeuge(name)
+        for name in TEPPICHE:
+            g.erzeuge_teppich(name, 10.0)
+        dauer = time.process_time() - beginn
+        print(f"\n  Rechenzeit für alle 36 Geräusche + 4 Teppiche à 10 s: {dauer:.1f} s", file=sys.stderr)
+        self.assertLess(dauer, 20.0)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
