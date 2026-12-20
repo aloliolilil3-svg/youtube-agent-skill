@@ -63,9 +63,11 @@
     "zusammen": 0.15,
     "vorlauf_max": 0.15,
     "ende_frei": 0.4,
+    "dicht_fenster": 2.5,
+    "dicht_gewicht": 5,
     "teppich_luecke": 0.3,
     "teppich_min": 0.8,
-    "hilfe": "abstand: höchstens ein Geräusch pro 0.6 s · gleich_abstand: dasselbe Geräusch frühestens nach 1.2 s wieder · pro_sekunde: im Schnitt höchstens so viele (0.45 ≈ eins alle 2.2 s) · fenster/fenster_max: in jedem 3-s-Fenster höchstens 3 · zusammen: gleiche Geräusche so nah beieinander werden eins (etwas lauter) · ende_frei: in den letzten Sekunden kein neues Geräusch · teppich_luecke/teppich_min: Teppiche zusammenfügen, zu kurze weglassen"
+    "hilfe": "abstand: höchstens ein Geräusch pro 0.6 s · gleich_abstand: dasselbe Geräusch frühestens nach 1.2 s wieder · pro_sekunde: im Schnitt höchstens so viele (0.45 ≈ eins alle 2.2 s) · fenster/fenster_max: in jedem 3-s-Fenster höchstens 3 · zusammen: gleiche Geräusche so nah beieinander werden eins (etwas lauter) · ende_frei: in den letzten Sekunden kein neues Geräusch · dicht_fenster/dicht_gewicht: sind es zu viele, fallen zuerst unwichtige dort weg, wo in ± 2.5 s schon viele sind · teppich_luecke/teppich_min: Teppiche zusammenfügen, zu kurze weglassen"
   },
   "effekte": {
     "bewegen": [

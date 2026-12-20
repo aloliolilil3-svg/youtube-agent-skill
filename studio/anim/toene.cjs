@@ -121,17 +121,21 @@ function ladeZuordnung(datei) {
   let Z;
   try { Z = JSON.parse(fs.readFileSync(datei, 'utf8')); } catch (e) { fehler(`Zuordnung ${rel(datei)} ist kein gültiges JSON: ${e.message}`); }
   const F = [];
-  const gleich = (a, b) => Array.isArray(a) && a.length === b.length && b.every((x) => a.includes(x));
-  if (!Z || typeof Z !== 'object') fehler(`Zuordnung ${rel(datei)}: muss ein JSON-Objekt sein.`);
-  if (!Z.geraeusche || !gleich(Object.keys(Z.geraeusche), GERAEUSCHE)) F.push(`„geraeusche“ muss genau die vereinbarten Namen enthalten (${GERAEUSCHE.join(', ')}).`);
-  if (!gleich(Z.teppiche, TEPPICHE)) F.push(`„teppiche“ muss genau ${TEPPICHE.join(', ')} sein.`);
-  if (!gleich(Z.stimmungen, STIMMUNGEN)) F.push(`„stimmungen“ muss genau ${STIMMUNGEN.join(', ')} sein.`);
-  if (!gleich(Z.wichtigkeit, GERAEUSCHE)) F.push('„wichtigkeit“ muss jedes Geräusch genau einmal nennen (wichtigstes zuerst).');
+  // Die Listen der Zuordnung gelten – sie müssen aber mindestens den festen Vertrag enthalten.
+  const enthaelt = (a, b) => Array.isArray(a) && b.every((x) => a.includes(x)) && new Set(a).size === a.length;
+  if (!Z || typeof Z !== 'object' || !Z.geraeusche || typeof Z.geraeusche !== 'object') fehler(`Zuordnung ${rel(datei)}: muss ein JSON-Objekt mit „geraeusche“ sein.`);
+  const G = Object.keys(Z.geraeusche);
+  if (!enthaelt(G, GERAEUSCHE)) F.push(`„geraeusche“ muss alle vereinbarten Namen enthalten (${GERAEUSCHE.join(', ')}).`);
+  if (!enthaelt(Z.teppiche, TEPPICHE)) F.push(`„teppiche“ muss ${TEPPICHE.join(', ')} enthalten.`);
+  if (!enthaelt(Z.stimmungen, STIMMUNGEN)) F.push(`„stimmungen“ muss ${STIMMUNGEN.join(', ')} enthalten.`);
+  if (!(Array.isArray(Z.wichtigkeit) && Z.wichtigkeit.length === G.length && enthaelt(Z.wichtigkeit, G))) F.push('„wichtigkeit“ muss jedes Geräusch aus „geraeusche“ genau einmal nennen (wichtigstes zuerst).');
+  const T = Array.isArray(Z.teppiche) ? Z.teppiche : [];
+  const S = Array.isArray(Z.stimmungen) ? Z.stimmungen : [];
   for (const [g, o] of Object.entries(Z.geraeusche || {})) {
     if (!o || typeof o.vorlauf !== 'number' || o.vorlauf < 0) F.push(`geraeusche.${g}.vorlauf fehlt (Sekunden ≥ 0).`);
   }
   const rg = Z.regeln || {};
-  for (const k of ['abstand', 'gleich_abstand', 'pro_sekunde', 'fenster', 'fenster_max', 'zusammen', 'vorlauf_max', 'ende_frei', 'teppich_luecke', 'teppich_min']) {
+  for (const k of ['abstand', 'gleich_abstand', 'pro_sekunde', 'fenster', 'fenster_max', 'zusammen', 'vorlauf_max', 'ende_frei', 'dicht_fenster', 'dicht_gewicht', 'teppich_luecke', 'teppich_min']) {
     if (typeof rg[k] !== 'number' || rg[k] < 0) F.push(`regeln.${k} fehlt (Zahl ≥ 0).`);
   }
   if (rg.vorlauf_max > 0.15) F.push('regeln.vorlauf_max darf höchstens 0.15 s sein.');
@@ -439,6 +443,20 @@ function waehle(kand, fest, Z, dauer) {
     }
     if (t == null || grund) { weg.push({ ...c, grund: grund || 'zu dicht' }); continue; }
     genommen.push({ ...c, t });
+  }
+  // Ausdünnen: Punkte = Rang (unwichtig = hoch) + Gedränge (Nachbarn in ± dicht_fenster s)
+  const nah = rg.dicht_fenster ?? 2.5, gewicht = rg.dicht_gewicht ?? 5;
+  while (genommen.length > budget) {
+    let schlechtest = null, punkte = -Infinity;
+    for (const c of genommen) {
+      if (c.fest) continue;
+      const gedraenge = genommen.filter((u) => u !== c && Math.abs(u.t - c.t) <= nah).length;
+      const p = Z._rang[c.g] + gewicht * gedraenge - c.staerke;
+      if (p > punkte) { punkte = p; schlechtest = c; }
+    }
+    if (!schlechtest) break;
+    genommen.splice(genommen.indexOf(schlechtest), 1);
+    weg.push({ ...schlechtest, grund: 'zu viele in der Nähe (im Schnitt eins alle 2–3 s)' });
   }
   genommen.sort((a, b) => a.t - b.t);
   return { genommen, weg };
