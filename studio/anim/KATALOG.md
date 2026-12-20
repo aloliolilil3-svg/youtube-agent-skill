@@ -2,13 +2,55 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 21 · Requisit: 70 · Effekt: 26 · Aktion: 90 · Ausdruck: 51 · Frisur: 22 · Accessoire: 34 · Motiv: 23 · Körper: 10 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 10 · Übergang: 5
+Stand: Ort: 22 · Requisit: 72 · Effekt: 37 · Aktion: 102 · Ausdruck: 53 · Frisur: 23 · Accessoire: 38 · Motiv: 23 · Körper: 11 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 11 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
 ## Orte
 
 Im Drehbuch: `"ort": "name"` oder `"ort": {"name": "…", <Parameter>}`. Spots sind feste Plätze (Stehen, Sitzen, Liegen, Ablage) – mit Name statt Koordinaten ansprechen. Richtung in Grad: 0 = schaut nach +Z (zur Standard-Kamera), 90 = nach +X (Bild rechts), 180 = weg, 270/−90 = nach −X.
+
+### `anime_steinbruch`
+
+Alter Kalkstein-Steinbruch für Anime-Duelle: helle Terrassen wie riesige Stufen, Kiesboden mit Kieshaufen und Felsbrocken, rostiges Förderband auf Stelzen, leere Werkzeughütte, Löwenzahn.
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `anime_quarry`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `loewenzahn` | true/false | `true` | Löwenzahn am Rand |
+| `kieshaufen` | true/false | `true` | Kieshaufen (einer davon am Spot „kies“ zum weichen Landen) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `fels_sicher` | `[-4.2,1.62,-2.4]` | 30° | stehen | – | oben auf dem sicheren Felsblock links (für einen kleinen Vogel) |
+| `foerderband` | `[-9,0,2.5]` | 90° | stehen | – | unter dem alten Förderband links |
+| `grollo_start` | `[-0.5,0,-3]` | 0° | stehen | – | hinten auf dem Kampfplatz, Blick nach vorn |
+| `huette` | `[8.6,0,-5.2]` | 200° | stehen | – | vor der Werkzeughütte rechts hinten |
+| `jaro_start` | `[1.5,0,5]` | 180° | stehen | – | vorne auf dem Kies, Blick nach hinten zum Gegner |
+| `kies` | `[8.8,0.62,4.6]` | -60° | stehen | – | oben auf dem weichen Kieshaufen rechts |
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte des Kampfplatzes |
+| `rand_links` | `[-14,0,9]` | 120° | stehen | – | vorne links am Rand |
+| `rand_rechts` | `[14,0,9]` | -120° | stehen | – | vorne rechts am Rand |
+| `terrasse` | `[0,3,-13.5]` | 0° | stehen | – | auf der ersten Terrasse hinten |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `frosch` | vom Boden schräg nach oben |
+| `oben` | steil von oben auf den Kampfplatz |
+| `seite` | von der Seite quer über den Kampfplatz |
+| `terrassen` | auf die Terrassen hinten |
+| `totale` | schräg von oben über den ganzen Steinbruch |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `aufzug`
 
@@ -1120,6 +1162,27 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `living_room`, `s
 
 Im Drehbuch unter `"requisiten"` einer Szene: `{"id": "kuchen1", "typ": "kuchen", "spot": "tisch"}` (oder `"pos"`, oder `"an": "mia.hand_rechts"`), dazu die Parameter flach im selben Objekt. Allgemeine Felder: `id`, `typ`, `spot`, `pos`, `richtung`, `groesse` (Faktor), `an`, `von`, `bis`, `notiz`.
 
+### `anime_basaltsaeule`
+
+Sechseckige Basaltsäule mit hellgrün leuchtender Spitze (Säulenbeben) – mit „bewegen“ aus dem Boden schießen lassen. · Größe ≈ 2 m · Halten: mit einer Hand · Aliase: –
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0.2, ≤ 12) | `2` | Höhe (m) |
+| `radius` | Zahl (≥ 0.1, ≤ 3) | `0.5` | Radius (m) |
+| `farbe` | Farbe | `#3b4049` | Basaltgrau |
+| `leuchten` | Farbe | `#c8f56a` | Farbe der leuchtenden Spitze |
+| `glut` | Zahl (≥ 0, ≤ 4) | `1.2` | Leuchtkraft der Spitze (0 = aus) |
+
+### `anime_kiesel`
+
+Kleiner, kantiger Kieselstein (z. B. schwebend, wenn ein Riese Kraft sammelt). · Größe ≈ 0.25 m · Halten: mit einer Hand · Aliase: –
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#b8b0a2` |  |
+| `groesse_m` | Zahl (≥ 0.03, ≤ 1) | `0.16` | Durchmesser (m) |
+
 ### `apfel`
 
 Glänzender Apfel mit Blatt. · Größe ≈ 0.12 m · Halten: mit einer Hand · Aliase: `apple`
@@ -1770,6 +1833,17 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 
 | Effekt | Beschreibung | Standarddauer | braucht Ort | Aliase |
 |---|---|---|---|---|
+| `anime_aufprall` | Anime-Aufprall: greller Blitz, Strahlen-Zacken nach allen Seiten, ein Druckring und Funken (zwei Farben). | 0.6 s | ja (`an`/`pos`) | `anime_impact` |
+| `anime_aura` | Leuchtende Energie-Aura: Lichtstreifen steigen rund um eine Figur auf, dazu ein pulsierender Lichthof. | 1.5 s | ja (`an`/`pos`) | `anime_energie_aura` |
+| `anime_blitze` | Knisternde Zickzack-Blitze (Funken) flackern um ein Ziel – Funkenfaust, geladene Spulen, Energie. | 1.2 s | ja (`an`/`pos`) | `anime_funkenblitze`, `anime_sparks` |
+| `anime_bodenring` | Leuchtender Ring am Boden, der sich im Kreis aufbaut und immer heller wird (jemand rennt im Kreis und lädt sich auf). | 2 s | ja (`an`/`pos`) | `anime_ladering` |
+| `anime_dreisprung` | Signatur-Attacke „Dreisprung-Funke“: ein dicker Lichtbogen springt dreimal über den Boden wie ein flacher Stein übers Wasser – jeder Aufsetzer ein leuchtender Ring, jeder Sprung größer, der dritte endet in einer Funkenkuppel. | 1.4 s | ja (`an`/`pos`) | `anime_dreisprung_funke` |
+| `anime_druckwelle` | Ringförmige Druckwelle fegt über den Boden: heller Ring, durchsichtige Wand und eine Staubwalze nach außen. | 1.2 s | ja (`an`/`pos`) | `anime_shockwave` |
+| `anime_kuppel` | Kuppelförmige Energie-Explosion: zwei leuchtende Halbkugeln (zwei Farben) wachsen über den Ort, dazu Staubkuppel und Funken. | 1.6 s | ja (`an`/`pos`) | `anime_dome` |
+| `anime_risse` | Leuchtende Sechseck-Risse breiten sich vom Ziel im Boden aus, glühen auf und bleiben liegen (Stampfen, Säulenbeben). | 1.5 s | ja (`an`/`pos`) | `anime_cracks` |
+| `anime_tempolinien` | Anime-Fokuslinien: weiße Strahlen vom Bildrand zur Mitte, die schnell flackern (Tempo, Spannung, Aufprall) – um die Kamera. | 1 s | nein (um die Kamera) | `anime_fokuslinien`, `anime_speedlines` |
+| `atembild` | Atemwolke strömt aus dem Mund einer Figur ("an": "pia.gesicht") und formt sich zu einem weißen Wolkenbild (Herz, Stern, Tanne, Schneemann, Mond, Fisch, Katze, Wolkenberge, Riesenwolke), das zur Kamera schaut, aufsteigt und funkeln oder schneien kann; dazu „woelkchen“ und „dampf“. | 3 s | ja (`an`/`pos`) | `atemwolke`, `hauchbild`, `wolkenbild` |
+| `atemstrahl` | Dicker Strom aus Atemwolke: quillt aus dem Mund einer Figur ("an": "jori.gesicht") in einem Bogen bis zu einem Punkt in der Welt ("ziel") und wird dabei immer dicker – für „alles kommt auf einmal heraus“. | 2.5 s | ja (`an`/`pos`) | `atemstrom`, `hauchstrahl` |
 | `bewegen` | Bewegt ein Requisit zwischen „von“ und „bis“ an einen Zielpunkt – fahren (Räder drehen sich), rollen, hüpfen, im Bogen fliegen; danach bleibt es dort. | 2 s | nein (um die Kamera) | `fahren`, `fahrt`, `rollen`, `requisit_bewegen` |
 | `blasen` | Schillernde Seifenblasen steigen auf und wackeln dabei (verträumt, „wie Seifenblasen treiben wir …“). | 3 s | ja (`an`/`pos`) | `seifenblasen`, `bubbles`, `luftblasen` |
 | `feuerwerk` | Feuerwerk: Raketen steigen auf und platzen in bunten Funkenkugeln (Fest, Held der Stadt) – am schönsten bei Licht „nacht“ oder „daemmerung“. | 3 s | ja (`an`/`pos`) | `fireworks`, `raketen` |
@@ -1796,6 +1870,147 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `sterne` | Sterne platzen heraus (Treffer, Erfolg, Aha-Moment). | 1.2 s | ja (`an`/`pos`) | `stars` |
 | `tempo_linien` | Weiße Tempo-Linien hinter einer rennenden Figur (Comic-Geschwindigkeit). | 1.5 s | ja (`an`/`pos`) | `speed_lines`, `speedlines` |
 | `wind` | Windstoß rund um die Kamera: weiße Windlinien und wirbelnde Blätter fliegen quer durchs Bild. | 2.5 s | nein (um die Kamera) | `windstoss`, `sturmboee`, `gust` |
+
+**`anime_aufprall`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff2d95` |  |
+| `farbe2` | Farbe | `#ffffff` |  |
+| `staerke` | Zahl (≥ 0.1, ≤ 6) | `1` | Größe/Stärke (1 = normal) |
+| `strahlen` | ganze Zahl (≥ 4, ≤ 40) | `16` | Anzahl Strahlen-Zacken |
+
+**`anime_aura`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff2d95` |  |
+| `farbe2` | Farbe | `#ffffff` | zweite Farbe der Streifen |
+| `staerke` | Zahl (≥ 0.1, ≤ 6) | `1` | Größe/Stärke (1 = normal) |
+| `anzahl` | ganze Zahl (≥ 4, ≤ 200) | `30` | Anzahl Lichtstreifen |
+
+**`anime_blitze`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff2d95` |  |
+| `kern` | Farbe | `#ffffff` | Farbe im Kern |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 30) | `6` | Anzahl Blitze gleichzeitig |
+| `radius` | Zahl (≥ 0.05, ≤ 6) | `0.45` | Radius der Blitzwolke (m) |
+| `staerke` | Zahl (≥ 0.1, ≤ 6) | `1` | Größe/Stärke (1 = normal) |
+| `takt` | Zahl (≥ 0.03, ≤ 0.5) | `0.07` | Sekunden pro Flackern |
+
+**`anime_bodenring`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff2d95` |  |
+| `radius` | Zahl (≥ 0.3, ≤ 30) | `4` | Radius (m) |
+| `breite` | Zahl (≥ 0.05, ≤ 3) | `0.32` | Breite des Rings (m) |
+| `start` | Grad | `0` | Startwinkel (Grad, 0 = +Z-Seite) |
+| `drehsinn` | `links` \\| `rechts` | `links` |  |
+| `boden` | true/false | `true` | am Boden (y = 0) statt in Körpermitte |
+
+**`anime_dreisprung`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nach` | [x, y, z] |  | Zielpunkt [x, y, z] in Metern (Standard: 8 m nach vorn) |
+| `farbe` | Farbe | `#ff2d95` |  |
+| `kern` | Farbe | `#ffffff` |  |
+| `hoehe` | Zahl (≥ 0.2, ≤ 10) | `1.3` | Höhe des ersten Sprungs (m) |
+| `staerke` | Zahl (≥ 0.1, ≤ 6) | `1` | Größe/Stärke (1 = normal) |
+| `von_hand` | true/false | `false` | Bogen beginnt an der Effekt-Position (z. B. an der Faust oben auf einer Säule) statt am Boden darunter |
+
+**`anime_druckwelle`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffffff` |  |
+| `staub` | Farbe | `#d8ccb4` | Farbe der Staubwalze |
+| `radius` | Zahl (≥ 0.5, ≤ 60) | `8` | Radius am Ende (m) |
+| `hoehe` | Zahl (≥ 0, ≤ 10) | `1.1` | Höhe der Druckwand (m) |
+| `staerke` | Zahl (≥ 0.1, ≤ 6) | `1` | Größe/Stärke (1 = normal) |
+| `boden` | true/false | `true` | am Boden (y = 0) statt in Körpermitte |
+
+**`anime_kuppel`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff2d95` |  |
+| `farbe2` | Farbe | `#c8f56a` |  |
+| `staub` | Farbe | `#d8ccb4` |  |
+| `radius` | Zahl (≥ 0.5, ≤ 80) | `9` | Radius am Ende (m) |
+| `staerke` | Zahl (≥ 0.1, ≤ 6) | `1` | Größe/Stärke (1 = normal) |
+| `boden` | true/false | `true` | am Boden (y = 0) statt in Körpermitte |
+
+**`anime_risse`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#c8f56a` |  |
+| `radius` | Zahl (≥ 0.3, ≤ 30) | `3.5` | Radius der Risse (m) |
+| `staerke` | Zahl (≥ 0.1, ≤ 6) | `1` | Größe/Stärke (1 = normal) |
+| `boden` | true/false | `true` | am Boden (y = 0) statt in Körpermitte |
+
+**`anime_tempolinien`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffffff` |  |
+| `anzahl` | ganze Zahl (≥ 8, ≤ 200) | `64` | Anzahl Linien |
+| `innen` | Zahl (≥ 0.05, ≤ 1.5) | `0.5` | freie Mitte (Anteil der halben Bildhöhe) |
+| `deckkraft` | Zahl (≥ 0.05, ≤ 1) | `0.6` |  |
+| `takt` | Zahl (≥ 0.02, ≤ 0.5) | `0.05` | Sekunden pro Flackern |
+
+**`atembild`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `form` | `herz` \\| `stern` \\| `tanne` \\| `schneemann` \\| `mond` \\| `fisch` \\| `katze` \\| `berge` \\| `riesenwolke` \\| `woelkchen` \\| `dampf` \\| `schaldampf` | `herz` | Bild aus Wolke |
+| `groesse` | Zahl (≥ 0.05, ≤ 80) | `0.8` | Breite des Bilds in m |
+| `mund` | [x, y, z] | `[0,-0.08,0.25]` | Mund relativ zu „an“ [seitlich (+ = links der Figur), hoch, vorn] in m |
+| `versatz` | [x, y, z] | `[0.35,0.55,0.6]` | Bildmitte relativ zum Mund [seitlich, hoch, vorn] in m (in Blickrichtung der Figur) |
+| `aufbau` | Zahl (≥ 0.05, ≤ 30) | `0.8` | Sekunden, bis das Bild fertig gehaucht ist |
+| `steigen` | Zahl (≥ -3, ≤ 20) | `0.15` | Aufsteigen nach dem Aufbau (m/s) |
+| `treiben` | [x, y, z] | `[0,0,0]` | Wegtreiben nach dem Aufbau [x, y, z] in m/s (Welt) |
+| `wachsen` | Zahl (≥ 0, ≤ 5) | `0` | Bild wächst nach dem Aufbau weiter (Anteil pro Sekunde, 0.1 = +10 %/s) |
+| `vorlauf` | Zahl (≥ 0, ≤ 60) | `0` | so tun, als hätte der Effekt schon so viele Sekunden früher begonnen (Bild schon fertig) |
+| `ausblenden` | Zahl (≥ 0, ≤ 10) | `0.5` | Sekunden zum Auflösen am Ende (0 = bleibt bis „bis“) |
+| `farbe` | Farbe | `#f5f8ff` | Farbe der Wolke |
+| `leuchten` | Zahl (≥ 0, ≤ 4) | `0.45` | Eigenleuchten (über 1 glüht im Bloom) |
+| `strom` | Zahl (≥ 0.005, ≤ 5) | `0.05` | Größe eines Wölkchens direkt am Mund (m); es wächst auf dem Weg ins Bild |
+| `kamera_abstand` | Zahl (≥ 0, ≤ 20) | `0.9` | Wölkchen und Flocken näher an der Kamera als so viele Meter werden ausgeblendet (keine Riesenflecken vor der Linse) |
+| `deckkraft` | Zahl (≥ 0.1, ≤ 1) | `0.94` | 1 = ganz dicht |
+| `glitzer` | ganze Zahl (≥ 0, ≤ 80) | `0` | Anzahl funkelnder Glanzpunkte im Bild (funkelnde Sterne) |
+| `glitzerfarbe` | Farbe | `#fff1a8` |  |
+| `schnee` | ganze Zahl (≥ 0, ≤ 1500) | `0` | Anzahl Schneeflocken, die aus dem Bild fallen (0 = kein Schnee) |
+| `schnee_ab` | Zahl (≥ 0, ≤ 60) | `0` | Sekunden nach Effektbeginn, ab denen es schneit |
+| `schnee_tempo` | Zahl (≥ 0.1, ≤ 30) | `2.5` | Fallgeschwindigkeit der Flocken (m/s) |
+| `flocke` | Zahl (≥ 0.01, ≤ 3) | `0.12` | Flockengröße (m) |
+| `schnee_flaeche` | [x, y, z] | `[0,0,0]` | Schneefläche [Breite x, Höhe der Startschicht, Tiefe z] in m (0 = automatisch nach Bildgröße) |
+| `schnee_versatz` | [x, y, z] | `[0,0,0]` | Mitte der Schneefläche relativ zur Bildmitte [x, y, z] in m (Welt) |
+| `variante` | ganze Zahl (≥ 0, ≤ 9999) | `0` | andere Puff-Anordnung derselben Form (gleiche Zahl = gleiches Bild, auch in anderen Szenen) |
+| `spiegeln` | true/false | `false` | Bild links/rechts spiegeln (z. B. Fisch schaut nach rechts) |
+
+**`atemstrahl`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | [x, y, z] |  | Endpunkt des Stroms in Weltkoordinaten [x, y, z] (z. B. Mitte der Riesenwolke) |
+| `mund` | [x, y, z] | `[0,-0.1,0.12]` | Mund relativ zu „an“ [seitlich, hoch, vorn] in m |
+| `start_richtung` | [x, y, z] | `[0,0.75,1]` | Richtung, in die der Strom aus dem Mund schießt [seitlich, hoch, vorn] (Blickrichtung der Figur) |
+| `bogen` | Zahl (≥ 0, ≤ 1) | `0.35` | wie weit der Strom zuerst in Startrichtung fliegt (Anteil der Strecke) |
+| `dicke_start` | Zahl (≥ 0.02, ≤ 5) | `0.14` | Dicke am Mund (m) |
+| `dicke_ende` | Zahl (≥ 0.1, ≤ 30) | `3.5` | Dicke am Ziel (m) |
+| `anzahl` | ganze Zahl (≥ 10, ≤ 900) | `320` | Anzahl Wölkchen im Strom |
+| `fluss` | Zahl (≥ 0.05, ≤ 5) | `0.55` | wie oft ein Wölkchen pro Sekunde die ganze Strecke schafft |
+| `spitze` | Zahl (≥ 0.05, ≤ 10) | `0.45` | Sekunden, bis die Spitze des Stroms das Ziel erreicht |
+| `abreissen` | Zahl (≥ 0, ≤ 20) | `0.9` | Sekunden vor „bis“, ab denen sich der Strom vom Mund löst und hinterherfließt (0 = nie) |
+| `farbe` | Farbe | `#f5f8ff` | Farbe der Wolke |
+| `leuchten` | Zahl (≥ 0, ≤ 4) | `0.5` | Eigenleuchten |
+| `kamera_abstand` | Zahl (≥ 0, ≤ 20) | `1` | Wölkchen näher an der Kamera als so viele Meter werden ausgeblendet |
+| `variante` | ganze Zahl (≥ 0, ≤ 9999) | `0` | andere Anordnung der Wölkchen |
 
 **`bewegen`** – Parameter
 
@@ -2041,6 +2256,82 @@ Springt vor Schreck hoch in die Luft, strampelt dort wie im Comic und landet wie
 |---|---|---|---|
 | `hoehe` | Zahl (≥ 0.1, ≤ 4) | `0.55` | Sprunghöhe in Metern (bei einem Erwachsenen; Kinder springen anteilig niedriger) |
 
+#### `anime_aufladen`
+
+Lädt Kraft auf: breiter Stand, Fäuste nach unten-außen geballt, ganzer Körper zittert vor Energie. · Standarddauer 1.5 s · Gesicht dabei: `entschlossen` · Aliase: `anime_charge`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `staerke` | Zahl (≥ 0.2, ≤ 2) | `1` | wie stark der Körper zittert |
+
+#### `anime_ausholen`
+
+Holt mit ganzer Kraft weit aus (Faust hinten oben, Oberkörper gedreht) und hält die Spannung – vor einem Riesenschlag. · Standarddauer 1.2 s · Gesicht dabei: `entschlossen` · Aliase: `anime_windup`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `anime_drehschlag`
+
+Dreht sich einmal blitzschnell um sich selbst (Arme fliegen mit) und schlägt dann mit voller Wucht nach vorn. · Standarddauer 0.9 s · Gesicht dabei: `entschlossen` · Aliase: `anime_spin_punch`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `hoehe` | Zahl (≥ -1, ≤ 1) | `0` | Richtung des Schlags: 0 = gerade, − = nach unten |
+
+#### `anime_faustgruss`
+
+Faustgruß: streckt die Faust nach vorn (Neigung einstellbar – zu einem Riesen nach oben, zu einem Kind nach unten) und hält sie. · Standarddauer 1.6 s · Gesicht dabei: `freude` · Aliase: `anime_fist_bump`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `neigung` | Zahl (≥ -60, ≤ 80) | `0` | Grad: + = Faust nach oben, − = nach unten |
+
+#### `anime_kampfstellung`
+
+Anime-Kampfstellung: leicht geduckt, ein Bein vorn, Fäuste oben, federt auf den Fußballen (beliebig lang). · Standarddauer 2 s · Gesicht dabei: `entschlossen` · Aliase: `anime_stance`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.3, ≤ 4) | `1` | Tempo des Federns |
+| `seite` | `rechts` \\| `links` | `rechts` | welche Faust vorn ist |
+
+#### `anime_keuchen`
+
+Keucht nach dem Kampf: vorgebeugt, Arme hängen nach vorn, Schultern heben und senken sich schnell. · Standarddauer 2 s · Gesicht dabei: `erschoepft` · Aliase: `anime_panting`
+
+_keine Parameter_
+
+#### `anime_schlag`
+
+Kräftiger Faustschlag nach vorn: kurz ausholen, zustoßen (Oberkörper dreht mit, Ausfallschritt), kurz halten. · Standarddauer 0.8 s · Gesicht dabei: `entschlossen` · Aliase: `anime_punch`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `hoehe` | Zahl (≥ -1, ≤ 1) | `0` | Richtung des Schlags: 0 = gerade, + = nach oben, − = nach unten |
+| `staerke` | Zahl (≥ 0.3, ≤ 1.5) | `1` |  |
+
+#### `anime_siegerpose`
+
+Siegerpose: reckt eine Faust hoch in den Himmel, die andere Hand in die Hüfte, kleiner Hüpfer am Anfang. · Standarddauer 1.8 s · Gesicht dabei: `jubel` · Aliase: `anime_victory`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `anime_stampfen`
+
+Hebt langsam ein Bein hoch (Arme zum Ausbalancieren) und stampft dann mit Wucht auf (am Ende der Geste). · Standarddauer 1.4 s · Gesicht dabei: `entschlossen` · Aliase: `anime_stomp`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `bein` | `rechts` \\| `links` | `rechts` | welches Bein |
+| `heben` | Zahl (≥ 0.3, ≤ 0.9) | `0.65` | Anteil der Dauer, in dem das Bein hochgeht |
+
 #### `anschauen`
 
 Dreht den Kopf zu einem Ziel ("kamera" = schaut in die Kamera); mit_koerper dreht den Oberkörper mit. · Standarddauer 2 s · Aliase: `look_at`, `ansehen`
@@ -2198,6 +2489,12 @@ Schüttelt den Kopf (nein). · Standarddauer 1.2 s · wird zur Haltung addiert �
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `kraft_hauchen`
+
+Holt tief Luft und haucht mit aller Kraft: zurücklehnen, dann nach vorn beugen, Fäuste nach hinten, Zittern (Gesicht: hauchen_kraft). · Standarddauer 1 s · Gesicht dabei: `hauchen_kraft` · Aliase: `hauchen_mit_kraft`, `atem_pressen`
+
+_keine Parameter_
 
 #### `lachen`
 
@@ -2760,6 +3057,18 @@ Schwimmt (Kraul) zu einem Ziel im Wasser: legt sich flach aufs Wasser, Arme krei
 | `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende: Grad, "kamera" oder Ziel |
 | `wasser` | Zahl (≥ -20, ≤ 50) |  | Höhe der Wasseroberfläche (m). Standard: die zuletzt benutzte; Ziel im Becken (y < −0.2) → −0.12 (Freibad); sonst Höhe des Ziels (Teich 0.03) |
 
+#### `sofort_da`
+
+Figur ist ab „von“ sofort sichtbar (kein Wachsen, kein Plopp; vorher "sichtbar": false) – Gegenstück zu „sofort_weg“. · Standarddauer 0.05 s · Aliase: `schlagartig_da`
+
+_keine Parameter_
+
+#### `sofort_weg`
+
+Figur ist ab „von“ sofort unsichtbar (kein Schrumpfen, kein Plopp) – für unsichtbare Wechsel genau auf einem Schnitt. · Standarddauer 0.05 s · Aliase: `schlagartig_weg`
+
+_keine Parameter_
+
 #### `springen`
 
 Springt in die Luft (auf der Stelle oder zu einem Ziel), Arme hoch. · Standarddauer 0.9 s · Aliase: `jump`, `huepfen`
@@ -2812,6 +3121,7 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | Ausdruck | Beschreibung | Aliase |
 |---|---|---|
 | `angst` | Angst: Kulleraugen mit kleinen Pupillen, Wellenmund, Schweißtropfen. | `scared`, `furcht` |
+| `anime_augen_zu` | Augen ruhig geschlossen, ganz still (sammelt sich vor dem Kampf) – ohne „Zzz“. | `anime_eyes_closed` |
 | `den_traenen_nah` | Den Tränen nah: große glitzernde Augen, Tränentropfen, Wellenmund. | `teary`, `gleich_weinen` |
 | `ekel` | Ekel: Augen zusammengekniffen, Zunge raus, grünlich. | `disgust`, `igitt` |
 | `entschlossen` | Entschlossen: Brauen tief, fester Blick mit Glitzer, kleines Lächeln. | `determined`, `mutig` |
@@ -2826,6 +3136,7 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | `gelangweilt` | Gelangweilt: Augen halb zu, Blick zur Seite, schiefer Mund. | `bored` |
 | `genervt` | Genervt: Augen halb zu, schiefer Mund. | `annoyed` |
 | `grinsen` | Grinst schief und selbstzufrieden. | `grin`, `smirk` |
+| `hauchen_kraft` | Haucht mit aller Kraft: zugekniffene Augen, tiefe Brauen, dicke rote Backen, Kopf leicht rot. | `anstrengen`, `pressen`, `mit_aller_kraft` |
 | `heiss` | Viel zu heiß: halb geschlossene Augen, Zunge raus, rot, Schweiß überall. | `hot`, `schwitzen` |
 | `hochnaesig` | Hochnäsig: Augen zu, Brauen hoch, schiefes Lächeln. | `snooty`, `eingebildet` |
 | `idee` | Hat eine Idee: Augen auf, Lächeln, Glühbirne über dem Kopf. | `idea` |
@@ -2866,6 +3177,17 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 ## Figuren
 
 Die Besetzung steht oben im Drehbuch: `"figuren": {"mia": {"alter": "kind", "haare": "zopf", …}}`. Felder je Körper:
+
+### Körper `anime_grollo`
+
+Grollo der Berg (Anime-Duell): 4,5 m großer, sanfter Wächter aus sechseckigen Basaltsäulen mit Gipfel-Grat, kleinem Säulen-Kopf mit hellgrün leuchtenden Augen, dicken Säulen-Fäusten, Moos mit Blümchen und Vogelnest auf der rechten Schulter. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 2) | `1` | Skalierung (1 = 4,5 m) |
+| `stein` | Farbe | `#3b4049` | Basaltgrau |
+| `moos` | Farbe | `#5f8f34` | Moosgrün |
+| `leuchten` | Farbe | `#c8f56a` | Leuchtmoos: Augen und Fugen |
 
 ### Körper `ente`
 
@@ -3012,6 +3334,7 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | Frisur | Beschreibung |
 |---|---|
 | `afro` | Großer runder Afro aus vielen Locken. |
+| `anime_antenne` | Kurze, strubbelige Haare mit einer einzelnen senkrecht hochstehenden Strähne („Antenne“) – Jaro Funkenfaust. |
 | `bob` | Bob bis zum Kinn. |
 | `dauerwelle` | Kurze, dicht gelockte Dauerwelle (typisch Oma). |
 | `dutt` | Haarknoten oben auf dem Kopf. |
@@ -3038,6 +3361,9 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 
 | Accessoire | Ort | Beschreibung |
 |---|---|---|
+| `anime_kupferspulen` | koerper | Dicke Spulen aus glänzendem Kupferdraht um beide Unterarme (mit magenta Glimmen) und schwarze fingerlose Handschuhe – Jaro Funkenfaust. |
+| `anime_kupferspulen_leer` | koerper | Dieselben Kupferspulen ohne Glimmen – die Ladung ist leer (Tiefpunkt im Kampf); als zweite Besetzung derselben Figur benutzen. |
+| `anime_langschal` | koerper | Sehr langer Strickschal ohne Streifen mit Fransen – ein Ende hängt vorn, das lange Ende weht wie eine Fahne nach hinten (Farbe: extra_farbe). |
 | `badekappe` | kopf | Glatte Badekappe mit Streifen (Farbe: extra_farbe). |
 | `bart` | kopf | Rauschebart unter dem Mund (Haarfarbe) – Opa, Zwerg, Weihnachtsmann. |
 | `brille` | kopf | Runde Brille. |
@@ -3059,6 +3385,7 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `pflaster` | gesicht | Pflaster auf der Wange (nach einem Sturz). |
 | `rucksack` | koerper | Rucksack auf dem Rücken (Farbe: extra_farbe). |
 | `schal` | koerper | Dicker Schal um den Hals mit zwei Enden vorne (Farbe: extra_farbe). |
+| `schal_mund` | kopf | Schal bis über den Mund hochgezogen (Mund und Kinn verdeckt, Augen frei) – mit „schal“ zusammen ein dicker Winterschal (Farbe: extra_farbe). |
 | `schleife` | kopf | Haarschleife oben seitlich (Farbe: extra_farbe). |
 | `schnurrbart` | gesicht | Schnurrbart (in Haarfarbe). |
 | `schuerze` | koerper | Schürze mit Latz, Bändern und Tasche (Farbe: extra_farbe – "weiss" für Köche). |
@@ -3147,6 +3474,7 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 
 | Stimmung | Beschreibung | Aliase |
 |---|---|---|
+| `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
 | `goldene_stunde` | Warmes, tiefes Sonnenlicht, lange weiche Schatten, cremiger Himmel (Standard-Look). | `golden_hour`, `golden` |
 | `innen_gemuetlich` | Gemütlich drinnen: warmes Lampenlicht, Sonne fällt durchs Fenster. | `cozy`, `innen` |
