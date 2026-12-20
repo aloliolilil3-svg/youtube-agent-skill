@@ -21,16 +21,17 @@ Ausführlicher Stand: `gehirn/stand.md` (Arbeitsgehirn).
 - Animations-Maschine studio/anim/ (Kern, Orte, Figuren, KATALOG, Tests), Stimme, Schnitt, Übergabe.
 - Arbeitsgehirn gehirn/, Sicherung, Sitzungsstart-Hook (auf main).
 
-## In Arbeit (laufende Workflows in Sitzung session_01B8m6HPwAJv48FDPWNzSCbg)
-- zusatz-videos (Lauf wf_c7627288-83d): Filme 010 Atemwolken, 011 Geschenk (bis 23.12. an den
-  Besitzer!), Anime-Klötzchen-Test „Blitz gegen Stein“, danach Prüfung.
-- klotz-animation-2 (Lauf wf_8e369b06-c38): Endprüfung der Maschine (pruefen:anim).
-- ton-werkstatt (Lauf wf_66d60b16-d91): eigene Geräusche (studio/ton/geraeusche.py), eigene Musik
-  (studio/ton/musik.py), Ton-Hinweise aus dem Drehbuch (studio/anim/toene.cjs, studio/ton/zuordnung.json),
-  make_video.py mit eigenem Ton, Demos 008/009 „-mit-ton“, Prüfung, Verbesserung.
-- (traumhaft-probe gestoppt: Besitzer will keine Hintergrundmusik von uns – Standard jetzt X1.)
-- in-this-world-recherche (Lauf wf_c4de8663-724): „In this world“/„In this town“-Shorts (nur Metadaten) →
-  gehirn/in-this-world.md, Varianten, Ideen 41–70 (Superkräfte, Grusel light, Rätsel, Abenteuer), Top 10, Bau-Liste.
+## In Arbeit (Sitzung session_01B8m6HPwAJv48FDPWNzSCbg; Stand 20.12. 08:25 UTC, nach Limit-Pause 04:50–08:10)
+- Filme FERTIG gerendert: scratch/filme/010/short.mp4 (Atemwolken, 37,1 s), filme/011/short.mp4 (Geschenk),
+  filme/anime-blitz-gegen-stein/short.mp4 (Kampf-Test). Noch ohne Endprüfung und ohne Geräusche.
+- LÄUFT: zusatz-videos (wf_c7627288-83d) – nur noch die Endprüfung pruefen:zusatz (kann neu rendern).
+- LÄUFT: ton-werkstatt (wf_66d60b16-d91) – Bau fertig (studio/ton/geraeusche.py, musik.py, studio/anim/toene.cjs,
+  studio/ton/zuordnung.json); jetzt Mischen: Standard X1 (Geräusche, KEINE Musik), Fassungen
+  „-geraeusche.mp4“ für 008, 009, 010, 011, Anime-Test; dann Prüfung + Verbesserung.
+- WARTET (absichtlich nacheinander, damit das Limit nicht mitten in der Arbeit kommt):
+  in-this-world-recherche (wf_c4de8663-724; 3 von 5 Sammlungen fertig) → danach fortsetzen;
+  klotz-animation-2 (wf_8e369b06-c38; nur pruefen:anim offen) → danach fortsetzen.
+- Gestoppt: traumhaft-probe (Besitzer will keine Hintergrundmusik von uns).
 - Fortsetzen nach Abbruch: Workflow({scriptPath: ~/.claude/projects/-home-user/<sitzung>/workflows/
   scripts/<name>-<lauf>.js, resumeFromRunId: <lauf>}).
 
