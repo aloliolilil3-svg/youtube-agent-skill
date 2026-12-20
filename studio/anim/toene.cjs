@@ -18,7 +18,8 @@
 //   macht der Teppich selbst). Welche Geräusche wozu gehören und die Geschmacksregeln (höchstens eins pro
 //   0.6 s, dasselbe nicht zweimal in 1.2 s, im Schnitt eins alle 2–3 s): studio/ton/zuordnung.json.
 //   Sichtbarer Moment: Start des Effekts/der Aktion (oder ein Moment daraus, z. B. Abheben beim Sprung);
-//   beginnt etwas höchstens 0.15 s vor einem Schnitt derselben Szene und läuft weiter, zählt der Schnitt.
+//   beginnt etwas höchstens 0.15 s vor einem Schnitt derselben Szene und läuft weiter, zählt der Schnitt;
+//   beim Schuss/Wurf zählt, wann der Ball (Effekt „bewegen“) losfliegt („fang“ in der Zuordnung).
 //   Schnitte (Start jeder Einstellung mit ihrem Übergang) zeigt --liste; ein normaler Schnitt bekommt kein
 //   Geräusch, nur Blitz/Blende, ein Ortswechsel oder eine schnelle Kamerabewegung.
 //
@@ -59,7 +60,7 @@ const GERAEUSCHE = ['wusch', 'wusch_lang', 'pling', 'muenze', 'glitzer', 'schimm
 const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich'];
 const STIMMUNGEN = ['froehlich', 'gemuetlich', 'spannend', 'geheimnisvoll', 'weltraum', 'festlich', 'kampf'];
 const ZEITEN_MOMENT = /^(start|ende|mitte|abheben|aufsetzen|aufprall|blende_start|(anteil|plus):\d+(\.\d+)?|param:[a-z][a-z0-9_]*)$/;
-const REGEL_FELDER = ['geraeusch', 'teppich', 'staerke', 'zeit', 'spielraum', 'wenn', 'staerke_param', 'mindestens', 'hinweis', 'warum'];
+const REGEL_FELDER = ['geraeusch', 'teppich', 'staerke', 'zeit', 'spielraum', 'wenn', 'staerke_param', 'fang', 'mindestens', 'hinweis', 'warum'];
 
 const NutzerFehler = R.NutzerFehler;
 const fehler = (t) => { throw new NutzerFehler(t); };
@@ -148,6 +149,9 @@ function ladeZuordnung(datei) {
     if (typeof rg[k] !== 'number' || rg[k] < 0) F.push(`regeln.${k} fehlt (Zahl ≥ 0).`);
   }
   if (rg.vorlauf_max > 0.15) F.push('regeln.vorlauf_max darf höchstens 0.15 s sein.');
+  for (const [k, max] of [['schnitt_fang', 0.5], ['fang_fenster', 1]]) {   // freiwillig (Standard 0.15 / 0.3 s)
+    if (rg[k] !== undefined && !(typeof rg[k] === 'number' && rg[k] >= 0 && rg[k] <= max)) F.push(`regeln.${k}: Sekunden 0–${max}.`);
+  }
   const pruefeRegel = (r, wo, { cue = true, teppich = true } = {}) => {
     if (r === null) return;
     if (!r || typeof r !== 'object' || Array.isArray(r)) { F.push(`${wo}: Regel muss ein Objekt sein.`); return; }
@@ -160,6 +164,7 @@ function ladeZuordnung(datei) {
     if (r.spielraum !== undefined && !(typeof r.spielraum === 'number' && r.spielraum >= 0 && r.spielraum <= 3)) F.push(`${wo}.spielraum: Sekunden 0–3.`);
     if (r.wenn !== undefined && (!r.wenn || typeof r.wenn !== 'object' || Array.isArray(r.wenn))) F.push(`${wo}.wenn: muss ein Objekt sein.`);
     if (r.staerke_param !== undefined && !(r.staerke_param && typeof r.staerke_param.param === 'string' && r.staerke_param.bezug > 0 && typeof r.staerke_param.anteil === 'number')) F.push(`${wo}.staerke_param: {"param", "bezug" > 0, "anteil"}.`);
+    if (r.fang !== undefined && !(typeof r.fang === 'string' && Z.effekte && r.fang in Z.effekte)) F.push(`${wo}.fang: Name eines Effekts aus „effekte“ (z. B. "bewegen").`);
   };
   for (const teil of ['effekte', 'aktionen', 'uebergaenge', 'kamera', 'licht']) {
     if (!Z[teil] || typeof Z[teil] !== 'object') { F.push(`„${teil}“ fehlt.`); continue; }
@@ -279,15 +284,34 @@ function sammle(plan, db, Z, ablauf, mod) {
     if (!regel.teppich || !(bis > von)) return;
     teppiche.push({ von, bis, g: regel.teppich, staerke: staerkeVon(regel, werte), quelle, mindestens: regel.mindestens || 0 });
   };
+  // Wann sieht man den Moment? „fang“: ein Effekt dieser Art beginnt gleich daneben (Schuss → der Ball
+  // fliegt los). Sonst beim Start eines Ereignisses: kommt kurz danach ein Schnitt derselben Szene und läuft
+  // es weiter, sieht man es erst ab dem Schnitt (z. B. Brummi erscheint 0.1 s vor dem Schnitt auf ihn).
+  const rg = Z.regeln;
+  const sichtbarAb = (regel, t, ev, s) => {
+    if (regel.fang) {
+      let best = null;
+      for (const ef of s.effekte) {
+        if (regs.kanonisch('effekte', ef.typ) !== regel.fang) continue;
+        if (Math.abs(ef.von - t) <= (rg.fang_fenster ?? 0.3) + 1e-9 && (!best || Math.abs(ef.von - t) < Math.abs(best.von - t))) best = ef;
+      }
+      if (best) return best.von;
+    }
+    if (regel.zeit && regel.zeit !== 'start') return t;
+    let schnitt = Infinity;
+    for (const e of s.einstellungen) if (e.von > t + 1e-6 && e.von < schnitt) schnitt = e.von;
+    return schnitt - t <= (rg.schnitt_fang ?? 0.15) + 1e-6 && ev.bis >= schnitt + 0.2 ? schnitt : t;
+  };
   // Regeln eines Eintrags auf ein Ereignis anwenden
   const anwenden = (eintrag, ev, quelle, s) => {
     for (const regel of regelnVon(eintrag)) {
       if (!regel || !passt(regel.wenn, ev.werte)) continue;
       if (regel.teppich) { teppich(regel, Math.max(ev.von, s.von), Math.min(ev.bis, s.bis), ev.werte, quelle); continue; }
-      const t = momentZeit(regel.zeit, ev);
+      const t = sichtbarAb(regel, momentZeit(regel.zeit, ev), ev, s);
       neu(regel, t, t + (regel.spielraum || 0), ev.werte, quelle, s);
     }
   };
+  const schnitte = [];   // nur zum Anschauen (--liste): Start jeder Einstellung mit ihrem Übergang
 
   let vorher = null;   // vorige Szene
   for (const s of plan.szenen) {
@@ -354,6 +378,7 @@ function sammle(plan, db, Z, ablauf, mod) {
       }
       if (e.nr === 1) return;
       const art = (e.uebergang && e.uebergang.art) || 'schnitt';
+      schnitte.push({ t: e.von, art, wo: `${s.id ?? s.index}#${e.nr}`, anker, ort: i === 0 && vorher && vorher.ort.name !== s.ort.name ? s.ort.name : null });
       const ue = regelnVon(Z.uebergaenge[art]).filter((r) => r && r.geraeusch);
       if (!(art in Z.uebergaenge)) fehlt.add(`Übergang „${art}“`);
       const d = (e.uebergang && e.uebergang.dauer) || 0;
@@ -390,7 +415,7 @@ function sammle(plan, db, Z, ablauf, mod) {
     });
     vorher = s;
   }
-  return { kand, teppiche, fehlt: [...fehlt] };
+  return { kand, teppiche, fehlt: [...fehlt], schnitte: schnitte.sort((a, b) => a.t - b.t) };
 }
 
 function lichtAmEnde(s) {
@@ -415,8 +440,9 @@ function zusammenfassen(kand, zus) {
     let gruppe = [];
     const fertig = () => {
       if (!gruppe.length) return;
-      const best = gruppe.reduce((a, b) => (b.staerke > a.staerke ? b : a));
-      out.push({ ...best, t: gruppe[0].t, grenze: Math.max(...gruppe.map((x) => x.grenze)), staerke: Math.min(1, best.staerke + 0.05 * (gruppe.length - 1)), anzahl: gruppe.length });
+      // Zeit und Quelle vom ersten (da sieht man es zuerst), Stärke vom stärksten – etwas lauter, weil mehr passiert
+      const best = Math.max(...gruppe.map((x) => x.staerke));
+      out.push({ ...gruppe[0], grenze: Math.max(...gruppe.map((x) => x.grenze)), staerke: Math.min(1, best + 0.05 * (gruppe.length - 1)), anzahl: gruppe.length });
       gruppe = [];
     };
     for (const c of liste) {
@@ -613,7 +639,7 @@ async function berechneToene(a) {
   const kp = korrekturPfad(a.drehbuch);
   const korrektur = !a.ohneKorrektur && fs.existsSync(kp) ? ladeKorrektur(kp, mod, zeiten, dauer, Z) : null;
 
-  const { kand, teppiche, fehlt } = sammle(plan, db, Z, ablauf, mod);
+  const { kand, teppiche, fehlt, schnitte } = sammle(plan, db, Z, ablauf, mod);
   const vmax = Z.regeln.vorlauf_max;
   const wegMit = (x) => korrektur && korrektur.aus.find((m) => m.re.test(x.quelle) || m.re.test(x.g));
   const gestrichen = [];
@@ -636,7 +662,14 @@ async function berechneToene(a) {
     teppiche: tep.map((t) => ({ von: r3(t.von), bis: r3(t.bis), geraeusch: t.g, staerke: r2(t.staerke), quelle: t.quelle })),
     musik_vorschlag: musik,
   };
-  return { ergebnis, weg: weg.concat(gestrichen).sort((x, y) => x.t - y.t), fehlt, korrektur, plan, quelle, geschaetzt };
+  // Geräusche aus der Korrektur-Datei bleiben immer drin – aber sagen, wenn sie die Abstände brechen
+  const hinweise = [];
+  const hand = (korrektur ? korrektur.cues : []).slice().sort((x, y) => x.t - y.t);
+  for (let i = 1; i < hand.length; i++) {
+    const d = r3(hand[i].t - hand[i - 1].t);
+    if (d < Z.regeln.abstand - 1e-6) hinweise.push(`„${hand[i - 1].quelle}“ und „${hand[i].quelle}“ liegen nur ${d} s auseinander (Regel: mindestens ${Z.regeln.abstand} s) – sie bleiben trotzdem drin.`);
+  }
+  return { ergebnis, weg: weg.concat(gestrichen).sort((x, y) => x.t - y.t), fehlt, hinweise, schnitte, korrektur, plan, quelle, geschaetzt };
 }
 
 async function main(argv = process.argv.slice(2)) {
@@ -646,7 +679,10 @@ async function main(argv = process.argv.slice(2)) {
   const e = r.ergebnis;
   if (r.geschaetzt) console.log(`Hinweis: Satzzeiten ${r.quelle} – für den fertigen Film --zeiten mit den echten Zeiten der Stimme angeben.`);
   for (const f of r.fehlt) console.log(`Hinweis: ${f} steht nicht in der Zuordnung (studio/ton/zuordnung.json) – bekommt kein Geräusch.`);
+  for (const h of r.hinweise) console.log(`Hinweis: Korrektur-Datei: ${h}`);
   if (a.liste) {
+    console.log(`Schnitte (${r.schnitte.length}):`);
+    for (const s of r.schnitte) console.log(`  ${s.t.toFixed(3).padStart(7)} s  ${s.art.padEnd(13)} ${s.wo} @${s.anker}${s.ort ? `  (neuer Ort: ${s.ort})` : ''}`);
     console.log(`Geräusche (${e.cues.length}):`);
     for (const c of e.cues) console.log(`  ${c.t.toFixed(3).padStart(7)} s  ${c.geraeusch.padEnd(11)} ${c.staerke.toFixed(2)}  ${c.quelle}`);
     console.log(`Weggelassen (${r.weg.length}):`);

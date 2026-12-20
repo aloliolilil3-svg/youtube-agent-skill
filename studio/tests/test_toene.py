@@ -5,16 +5,19 @@ die Zuordnung studio/ton/zuordnung.json.
 Aufruf (im Repository-Ordner):  python3 studio/tests/test_toene.py
 
 Geprüft wird: Die Zuordnung deckt jeden Effekt und Übergang aus studio/anim/KATALOG.md ab (und entscheidet jede
-Aktion), nutzt nur die vereinbarten Geräusch-Namen; für die echten Drehbücher 008 und 009 (mit den echten
-Satzzeiten der Stimme) sind die Zeiten sortiert, im Film, halten die Abstände ein und sitzen auf den Ankern;
-die Korrektur-Datei <Drehbuch>.toene.json wirkt. Drehbücher laufen als Kopie in einem Temp-Ordner – die echten
-Dateien bleiben unberührt. Ohne node oder ohne studio/anim/node_modules (npm ci) werden die Film-Tests übersprungen.
+Aktion), nutzt nur die vereinbarten Geräusch-Namen, und ihr Vorlauf passt zum Treffpunkt der Geräusche aus
+studio/ton/geraeusche.py; für die echten Drehbücher 008 und 009 (mit den echten Satzzeiten der Stimme) sind die
+Zeiten sortiert, im Film, halten die Abstände ein und sitzen auf den Ankern (auch „S17~wort“) oder dem Schnitt,
+der das Ereignis erst zeigt; jedes Drehbuch in studio/drehbuecher/ läuft; die Korrektur-Datei
+<Drehbuch>.toene.json wirkt. Drehbücher laufen als Kopie in einem Temp-Ordner – die echten Dateien bleiben
+unberührt. Ohne node oder ohne studio/anim/node_modules (npm ci) werden die Film-Tests übersprungen.
 """
 import json
 import math
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import unittest
 from itertools import pairwise
@@ -132,18 +135,41 @@ def katalog_tabelle(titel):
     return namen
 
 
-def anker_zeit(anker, saetze):
-    """Einfache Anker wie im Drehbuch (S03, S03+0.5, S03-0.3, S03.ende, start, Zahl) → Sekunden; sonst None."""
-    if anker == "start":
-        return 0.0
+ANKER = re.compile(r"^(?:[Ss](\d{1,3})(?:\.(ende|mitte|start|anfang)|~([^+\-]+))?|(ende|start|anfang))"
+                   r"\s*(?:([+-])\s*(\d+(?:\.\d+)?)\s*s?)?$", re.IGNORECASE)
+
+
+def wort_zeit(start, ende, text, wort):
+    """Wie wortZeit in studio/anim/engine/zeit.js: Zeitpunkt eines Worts anteilig nach seiner Zeichenposition."""
+    def norm(w):
+        w = w.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+        return re.sub(r"[^a-z0-9]", "", w)
+    ziel = norm(wort)
+    for m in re.finditer(r"\S+", text):
+        if ziel and norm(m.group(0)).startswith(ziel):
+            return start + (ende - start) * m.start() / len(text)
+    return None
+
+
+def anker_zeit(anker, saetze, dauer=None):
+    """Anker wie im Drehbuch (wie loeseAnker in engine/zeit.js: S03, S03+0.5, S03.ende, S03~wort-0.1, start, ende,
+    Zahl) → Sekunden auf ms; None, wenn er sich so nicht auflösen lässt."""
     if re.fullmatch(r"-?\d+(\.\d+)?", anker):
         return float(anker)
-    m = re.fullmatch(r"[Ss](\d{1,3})(\.ende|\.mitte)?([+-]\d+(\.\d+)?)?", anker)
+    m = ANKER.match(anker)
     if not m:
         return None
-    start, ende, _ = saetze[int(m.group(1)) - 1]
-    basis = ende if m.group(2) == ".ende" else (start + ende) / 2 if m.group(2) == ".mitte" else start
-    return basis + (float(m.group(3)) if m.group(3) else 0.0)
+    versatz = (-1 if m.group(5) == "-" else 1) * float(m.group(6)) if m.group(6) else 0.0
+    if m.group(4):
+        basis = 0.0 if m.group(4).lower() in ("start", "anfang") else dauer
+    else:
+        start, ende, text = saetze[int(m.group(1)) - 1]
+        teil = (m.group(2) or "start").lower()
+        if m.group(3):
+            basis = wort_zeit(start, ende, text, m.group(3).strip())
+        else:
+            basis = ende if teil == "ende" else (start + ende) / 2 if teil == "mitte" else start
+    return None if basis is None else round(basis + versatz, 3)
 
 
 class ZuordnungTest(unittest.TestCase):
@@ -207,6 +233,24 @@ class ZuordnungTest(unittest.TestCase):
             self.assertLessEqual(r.get("spielraum", 0), 1.0, wo)
         self.assertGreater(anzahl, 80)
 
+    def test_vorlauf_passt_zum_treffpunkt_der_geraeusche(self):
+        """„t“ ist der Anfang der Geräusch-Datei: vorlauf = Treffpunkt aus studio/ton/geraeusche.py (höchstens
+        0.15 s) – sonst käme der Klang zu früh oder zu spät zum Bild."""
+        sys.dont_write_bytecode = True
+        sys.path.insert(0, str(STUDIO / "ton"))
+        try:
+            import geraeusche
+        except Exception as e:  # numpy fehlt oder die Datei wird gerade umgebaut
+            self.skipTest(f"studio/ton/geraeusche.py nicht ladbar: {e}")
+        finally:
+            sys.path.remove(str(STUDIO / "ton"))
+        self.assertEqual(set(geraeusche.EINZEL), GERAEUSCHE)
+        self.assertEqual(set(geraeusche.TEPPICHE), TEPPICHE)
+        for g, o in self.z["geraeusche"].items():
+            soll = min(geraeusche.treffpunkt(g), self.z["regeln"]["vorlauf_max"])
+            self.assertAlmostEqual(o["vorlauf"], soll, delta=0.011,
+                                   msg=f"{g}: vorlauf {o['vorlauf']} s, Treffpunkt sagt {soll:.3f} s")
+
     def test_wetter_wird_teppich_und_spektakel_ist_vorbereitet(self):
         e = self.z["effekte"]
         for effekt, teppich in (("regen", "regen_teppich"), ("schnee", "schnee_teppich"), ("wind", "wind_teppich")):
@@ -256,13 +300,17 @@ class ToeneTest(unittest.TestCase):
         return subprocess.run(args + list(extra), cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
                               timeout=180, check=False)
 
-    def pruefe_regeln(self, e, name):
+    def pruefe_regeln(self, e, name=None):
+        """Format und Geschmacksregeln einer Ausgabe; mit name (008/009) auch die genaue Filmlänge."""
         z, rg = self.z, self.z["regeln"]
         cues = e["cues"]
         self.assertEqual(e["version"], 1)
-        dauer = math.ceil((ZEITEN[name]["dauer"] + 0.6) * 30 - 1e-6) / 30
-        self.assertAlmostEqual(e["dauer"], round(dauer, 3), places=3, msg="dauer = Filmlänge auf ganze Bilder")
+        self.assertEqual(list(e), ["version", "dauer", "cues", "teppiche", "musik_vorschlag"])
+        if name:
+            dauer = math.ceil((ZEITEN[name]["dauer"] + 0.6) * 30 - 1e-6) / 30
+            self.assertAlmostEqual(e["dauer"], round(dauer, 3), places=3, msg="dauer = Filmlänge auf ganze Bilder")
         self.assertIn(e["musik_vorschlag"], STIMMUNGEN | {"aus"})
+        self.assertLessEqual(len(cues), max(1, math.floor(e["dauer"] * rg["pro_sekunde"])), "zu viele Geräusche")
         zeiten = [c["t"] for c in cues]
         self.assertEqual(zeiten, sorted(zeiten), "nicht sortiert")
         for c in cues:
@@ -296,23 +344,51 @@ class ToeneTest(unittest.TestCase):
                 self.assertTrue(2.0 <= schnitt <= 3.0, f"{name}: im Schnitt eins alle {schnitt:.2f} s (soll 2–3 s)")
 
     def test_zeiten_sitzen_auf_den_ankern_des_drehbuchs(self):
-        """Effekt-Geräusche: höchstens 0.15 s vor dem Anker (Vorlauf), höchstens Spielraum danach."""
+        """Geräusche von Effekten (und von Aktionen, deren Geräusch beim Start kommt): genau Anker minus Vorlauf
+        des Geräuschs – oder etwas später (Spielraum, wenn es eng war; Schnitt kurz danach, der es erst zeigt)."""
+        rg = self.z["regeln"]
         for name, e in self.ergebnis.items():
             saetze = ZEITEN[name]["saetze"]
             geprueft = 0
             for c in e["cues"]:
-                m = re.fullmatch(r"effekt:[a-z_]+@(.+)", c["quelle"])
-                soll = anker_zeit(m.group(1), saetze) if m else None
+                m = re.fullmatch(r"(effekt|aktion):([a-z_]+)(?::[a-z0-9_]+)?@(.+)", c["quelle"])
+                if not m:
+                    continue
+                if m.group(1) == "aktion":   # nur Aktionen, deren Regel für dieses Geräusch beim Start greift
+                    r = [x for x in regeln(self.z["aktionen"].get(m.group(2))) if x.get("geraeusch") == c["geraeusch"]]
+                    if not r or any(x.get("zeit", "start") != "start" or "fang" in x for x in r):
+                        continue
+                soll = anker_zeit(m.group(3), saetze, ZEITEN[name]["dauer"])
                 if soll is None:
                     continue
                 geprueft += 1
-                self.assertGreaterEqual(c["t"], round(soll - 0.15, 3) - 1e-6, f"{name}: zu früh {c} (Anker {soll:.3f} s)")
-                self.assertLessEqual(c["t"], soll + self.max_spielraum + 1e-6, f"{name}: zu spät {c}")
-            self.assertGreaterEqual(geprueft, 5, name)
-        # genau: Platsch in 008 bei S10+1.9 (20.985 + 1.9) minus Vorlauf 0.05 s
+                frueh = round(soll - self.z["geraeusche"][c["geraeusch"]]["vorlauf"], 3)
+                self.assertGreaterEqual(c["t"], frueh - 0.0011, f"{name}: zu früh {c} (Anker {soll:.3f} s)")
+                self.assertLessEqual(c["t"], frueh + self.max_spielraum + rg["schnitt_fang"] + 0.0011, f"{name}: zu spät {c}")
+            self.assertGreaterEqual(geprueft, 10, name)
+        # genau: Platsch in 008 bei S10+1.9 (20.985 + 1.9) minus Vorlauf
         platsch = [c for c in self.ergebnis["008-moebel-haustier"]["cues"] if c["quelle"] == "effekt:platsch@S10+1.9"]
         self.assertEqual(len(platsch), 1)
         self.assertAlmostEqual(platsch[0]["t"], 20.985 + 1.9 - self.z["geraeusche"]["platsch"]["vorlauf"], places=3)
+
+    def test_geraeusch_kommt_wenn_man_es_sieht(self):
+        """008: Brummi erscheint 0.1 s vor dem Schnitt auf ihn (vorher Großaufnahme von Lotta) → Plopp auf dem
+        Schnitt bei S17~ploetzlich. 009: Der Ball fliegt bei S11~schiesst los, die Tritt-Geste beginnt 0.2 s
+        früher → Plopp, wenn der Ball losfliegt (fang: bewegen)."""
+        faelle = (("008-moebel-haustier", "aktion:erscheinen:brummi@S17~ploetzlich-0.1", "S17~ploetzlich"),
+                  ("009-schwerkraft-dienstag", "aktion:treten:freund@S11~schiesst-0.2", "S11~schiesst"))
+        for name, quelle, sichtbar in faelle:
+            with self.subTest(film=name):
+                c = [x for x in self.ergebnis[name]["cues"] if x["quelle"] == quelle]
+                self.assertEqual(len(c), 1, f"{quelle} fehlt")
+                soll = anker_zeit(sichtbar, ZEITEN[name]["saetze"]) - self.z["geraeusche"][c[0]["geraeusch"]]["vorlauf"]
+                self.assertAlmostEqual(c[0]["t"], soll, delta=0.0011, msg=c[0])
+        # Die Schnitte zeigt --liste: der Schnitt auf Brummi liegt genau dort
+        name = "008-moebel-haustier"
+        r = self.lauf(self.tmp / f"{name}.json", self.tmp / f"{name}.zeiten.json")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertRegex(r.stdout, r"\n\s+38\.035 s  schnitt\s+abend#27 @S17~ploetzlich\n")
+        self.assertRegex(r.stdout, r"\n\s+4\.923 s  weissblitz\s+geburtstag_ben#4 @S03\n")
 
     def test_wichtige_momente_sind_drin(self):
         cues008 = {(c["geraeusch"], c["quelle"]) for c in self.ergebnis["008-moebel-haustier"]["cues"]}
@@ -323,6 +399,25 @@ class ToeneTest(unittest.TestCase):
         self.assertIn("hui", g009)       # die Kinder schweben los
         self.assertLess(self.ergebnis["009-schwerkraft-dienstag"]["cues"][0]["t"], 1.0, "Hook ohne Geräusch")
         self.assertNotIn("uebergang:schnitt", " ".join(c["quelle"] for c in self.ergebnis["008-moebel-haustier"]["cues"]))
+
+    def test_alle_drehbuecher(self):
+        """Jedes Drehbuch in studio/drehbuecher/ (als Kopie, Satzzeiten geschätzt): läuft, hält die Regeln ein, und
+        jeder benutzte Effekt und jede Aktion ist in der Zuordnung entschieden. Hat ein Drehbuch gerade Fehler
+        (es wird woanders bearbeitet), wird es übersprungen."""
+        ordner = self.tmp / "alle"
+        ordner.mkdir(exist_ok=True)
+        dateien = sorted(p for p in DREHBUECHER.glob("*.json") if not p.name.endswith(".toene.json"))
+        self.assertGreaterEqual(len(dateien), 3)
+        for p in dateien:
+            with self.subTest(drehbuch=p.name):
+                shutil.copyfile(p, ordner / p.name)
+                r = subprocess.run(["node", str(TOENE), "--drehbuch", str(ordner / p.name), "--out", str(ordner / "plan.json")],
+                                   cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=180, check=False)
+                if r.returncode != 0 and "Fehler im Drehbuch" in r.stderr:
+                    self.skipTest(f"{p.name} hat gerade Fehler im Drehbuch")
+                self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+                self.assertNotIn("steht nicht in der Zuordnung", r.stdout)
+                self.pruefe_regeln(json.loads((ordner / "plan.json").read_text(encoding="utf-8")))
 
     def test_gleiches_ergebnis_bei_jedem_lauf(self):
         name = "009-schwerkraft-dienstag"
@@ -411,7 +506,8 @@ class ToeneTest(unittest.TestCase):
         name = "008-moebel-haustier"
         r = self.lauf(self.tmp / f"{name}.json", self.tmp / f"{name}.zeiten.json")
         self.assertEqual(r.returncode, 0, r.stderr)
-        self.assertIn("Weggelassen", r.stdout)
+        for teil in ("Schnitte (", "Geräusche (", "Weggelassen (", "Teppiche (", "Musik: "):
+            self.assertIn(teil, r.stdout)
 
 
 if __name__ == "__main__":
