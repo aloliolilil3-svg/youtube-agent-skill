@@ -1,0 +1,1499 @@
+#!/usr/bin/env python3
+"""Eigene Hintergrundmusik für Rryum – komplett hier im Code erzeugt: Noten, Instrumente, Hall, Lautheit.
+
+Benutzung (im Hauptordner des Repositorys):
+  python3 studio/ton/musik.py --liste                       die 7 Stimmungen
+  python3 studio/ton/musik.py --stimmung froehlich --dauer 45.2 --seed 008-moebel-haustier --out work/008-musik.wav
+  python3 studio/ton/musik.py --stimmung weltraum --dauer 30 --seed test --bild work/musik.png
+      --bild: Spektrogramm + Notenbild (Klavierrolle) + Lautheit zum Prüfen; geht auch zusammen mit --out.
+      --seed: beliebiger Text (Standard „rryum“), am besten die Geschichte, z. B. 008-moebel-haustier.
+
+Im Programm (Ordner studio/ton in sys.path):
+  import musik
+  ton = musik.erzeuge_musik("froehlich", 45.2, "008-moebel-haustier")  # numpy (n, 2) float32, 48000 Hz
+  musik.schreibe_wav("work/008-musik.wav", ton)                       # 16 Bit, Stereo, 48000 Hz
+  musik.noten(...)  → Liste von Note(zeit, ton, laenge, instrument, staerke, rolle, pan, hall)
+                      (zeit/laenge in Sekunden, ton = MIDI-Nummer, 60 = c'; Schlagzeug: GM-Nummer, z. B. 36 = Kick)
+  musik.plan(...)   → Tempo, Tonart, Takte (Teil, Akkorde, Ausbau-Stufe), Melodie im Raster und alle Noten
+
+Eigener Ton (Regel 6, gehirn/varianten.md, Bereich X): Hier wird nichts geladen, nichts gesampelt und keine fremde
+Datei benutzt. Die Melodien erfindet der Code aus dem Seed – ein kurzes Motiv (1–2 Takte), variiert wiederholt,
+Phrasen von 4 Takten, Perioden von 8 Takten, Schlusswendung am Phrasenende. Keine bekannten Lieder, auch keine
+alten Volks- oder Weihnachtslieder. Die Instrumente sind Rechenformeln: Zupfen (Karplus-Strong), Fläche
+(verstimmte, weiche Wellen), Glocke/Celesta (FM), Bass, Marimba, leises Schlagzeug aus gefiltertem Rauschen.
+Gleiche Stimmung + Dauer + Seed = genau dieselbe Musik. Der Seed wird mit SHA-256 zur Zahl (nie Pythons hash()).
+
+Für die Erzählstimme gemacht: weiche Klänge, Melodie in der Mittellage, der Sprachbereich 1–4 kHz wird leicht
+abgesenkt, mäßige Stereobreite, leiser Anfang (2 Takte Vorspiel), danach wird es nach und nach etwas voller.
+Die Datei hat etwa -20 LUFS (integriert, gemessen wie ffmpeg ebur128), Spitzen höchstens -3 dBFS (auch zwischen
+den Abtastwerten). Sie ist genau `dauer` Sekunden lang: Tempo (im Bereich der Stimmung) und Taktzahl passen sich
+der Dauer an, damit die Musik mit dem Schlussakkord endet; der klingt aus und wird in den letzten 1,5 s
+ausgeblendet.
+
+Exit-Codes: 0 = fertig, 1 = Datei nicht schreibbar, 2 = Eingabe falsch.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import math
+import random
+import sys
+import time
+import wave
+from dataclasses import dataclass
+from pathlib import Path
+from typing import NamedTuple
+
+import numpy as np
+
+RATE = 48000                 # Abtastrate (Hz)
+ZIEL_LUFS = -20.0            # Lautheit der fertigen Musik (integriert)
+SPITZE_DB = -3.4             # Grenze für Spitzen inkl. Zwischenwerte (Reserve zu -3 dBFS)
+AUSBLENDEN = 1.5             # Sekunden Ausblende am Ende
+MIN_AUSKLANG = 1.6           # so lange klingt der Schlussakkord mindestens
+MAX_DAUER = 600.0            # länger braucht kein Video
+STANDARD_SEED = "rryum"
+NOTENNAMEN = ("C", "Cis", "D", "Es", "E", "F", "Fis", "G", "As", "A", "B", "H")
+MODI = {  # Tonleitern (Halbtöne über dem Grundton)
+    "dur": (0, 2, 4, 5, 7, 9, 11),
+    "moll": (0, 2, 3, 5, 7, 8, 10),      # natürliches Moll (ohne Leitton)
+    "dorisch": (0, 2, 3, 5, 7, 9, 10),
+    "lydisch": (0, 2, 4, 6, 7, 9, 11),
+}
+STUFEN = {"i": 0, "ii": 1, "iii": 2, "iv": 3, "v": 4, "vi": 5, "vii": 6}
+TROMMELN = {"kick": 36, "schnips": 37, "klatsch": 39, "tom": 45, "shaker": 70, "tick": 76, "schellen": 83}
+SCHLAG_STAERKE = {"X": 1.0, "x": 0.78, "o": 0.5}
+
+# ------------------------------------------------------------------------------------------------ Stimmungen
+# Akkordfolgen: ein Takt pro Wort, zwei Akkorde in einem Takt mit „/“ (z. B. „IV/V“ = IV auf 1, V auf 3).
+# perioden/teil_b: (Vordersatz mit Halbschluss, Nachsatz mit Ganzschluss) – Teil A bzw. Teil B.
+# Rhythmus-Zellen: ein halber Takt in Sechzehnteln, x = Ton, . = weiter klingen.
+# Begleit-Spuren: muster {Ausbau-Stufe: Muster} – ab dieser Stufe gilt das Muster (Stufe 0 = Vorspiel).
+#   bass: R Grundton, F Quinte, O Oktave · akkord/schlag: x Anschlag (X betont, o leise) · arpeggio: Ziffer = Akkordton
+STIMMUNGEN = {
+    "froehlich": dict(
+        text="fröhlich und hüpfend: Marimba-Melodie, gezupfte Nachschläge, leises Klatschen (Dur)",
+        tempo=(108, 126), modus="dur", grundtoene=(0, 2, 5, 7), bereich=(62, 81), hell=0.5,
+        perioden=(("I vi IV V", "I vi IV/V I"), ("I IV I V", "I IV V I"),
+                  ("I vi ii V", "I vi ii/V I"), ("I iii IV V", "I iii IV/V I")),
+        teil_b=(("IV I IV V", "IV I ii/V I"), ("vi IV I V", "vi IV ii/V I"), ("IV V vi V", "IV V IV/V I")),
+        intro=("I V", "IV V", "I I"), zwischen=("IV V", "ii V"),
+        zellen={"x.x.x...": 3, "x...x.x.": 3, "x.x.x.x.": 2, "x.....x.": 2, "x...x...": 2, "x.xxx...": 1},
+        lange_zellen={"x.......": 2, "x...x...": 2, "x.....x.": 1},
+        form={"satz": 3, "periode": 2}, konturen={"bogen": 3, "auf": 2, "welle": 2, "tal": 1, "ab": 1},
+        schritte=(0.08, 0.62, 0.20, 0.06, 0.04), kadenz={8: 2, 12: 2, 16: 1}, auftakt=0.6, swing=0.5,
+        melodie={"holz": 1}, doppel=("zupf", 0.4, 3), glanz="glocke", hall=(1.1, 0.22), bogen=0.12,
+        spuren=(
+            dict(art="bass", instrument="bass", laut=0.8,
+                 muster={0: "R.......R.......", 1: "R.......F.......", 2: "R.....R.F.....F."}),
+            dict(art="akkord", instrument="zupf", laut=0.3, pan=0.28, hall=0.3, lage=(55, 72), stimmen=3, laenge=2,
+                 muster={0: "x.......x.......", 1: "..x...x...x...x."}),
+            dict(art="flaeche", instrument="flaeche", laut=0.2, lage=(52, 71), stimmen=3, hall=0.45,
+                 muster={2: "x"}),
+            dict(art="arpeggio", instrument="glas", laut=0.16, pan=-0.3, hall=0.5, lage=(72, 88),
+                 muster={3: "....2.......1..."}),
+            dict(art="schlag", instrument="kick", laut=0.6, muster={1: "x.......x.......", 2: "x.......x.....x."}),
+            dict(art="schlag", instrument="klatsch", laut=0.2, pan=-0.12, hall=0.3, muster={2: "....x.......x..."}),
+            dict(art="schlag", instrument="shaker", laut=0.12, pan=0.3, hall=0.15,
+                 muster={1: "..o...o...o...o.", 3: "o.x.o.x.o.x.o.x."}),
+        ),
+    ),
+    "gemuetlich": dict(
+        text="gemütlich und warm: weiche Marimba oder Celesta, gezupfte Begleitung, Fläche, leiser Shaker (leicht swingend)",
+        tempo=(84, 98), modus="dur", grundtoene=(0, 5, 7, 2), bereich=(60, 79), hell=0.3,
+        perioden=(("I vi ii V", "I vi ii/V I"), ("I IV I V", "I IV ii/V I"), ("I iii IV V", "I iii ii/V I"),
+                  ("I IV vi V", "I IV V I")),
+        teil_b=(("IV I ii V", "IV I IV/V I"), ("vi iii IV V", "vi iii ii/V I"), ("ii V I vi", "ii V IV/V I")),
+        intro=("I IV", "I V", "I I"), zwischen=("IV V", "ii V"),
+        zellen={"x...x...": 3, "x.....x.": 3, "x.x.x...": 2, "x...x.x.": 2, "x.......": 1},
+        lange_zellen={"x.......": 3, "x...x...": 1},
+        form={"satz": 2, "periode": 3}, konturen={"bogen": 3, "tal": 2, "ab": 2, "welle": 1, "auf": 1},
+        schritte=(0.06, 0.64, 0.20, 0.06, 0.04), kadenz={12: 2, 16: 2, 8: 1}, auftakt=0.4, swing=0.58,
+        melodie={"holz": 2, "glocke": 1}, doppel=None, glanz="glocke", hall=(1.4, 0.26), bogen=0.1,
+        spuren=(
+            dict(art="bass", instrument="bass", laut=0.75, muster={0: "R.......F.......", 2: "R.......F...R..."}),
+            dict(art="arpeggio", instrument="zupf", laut=0.3, pan=0.25, hall=0.35, lage=(52, 74),
+                 muster={0: "0...1...2...1...", 1: "0.1.2.1.3.1.2.1."}),
+            dict(art="flaeche", instrument="flaeche", laut=0.2, lage=(52, 71), stimmen=3, hall=0.5,
+                 muster={1: "x"}),
+            dict(art="schlag", instrument="shaker", laut=0.11, pan=0.3, hall=0.15, muster={1: "x.o.x.o.x.o.x.o."}),
+            dict(art="schlag", instrument="schnips", laut=0.15, pan=-0.2, hall=0.3, muster={2: "....x.......x..."}),
+            dict(art="schlag", instrument="kick", laut=0.45, muster={2: "x.......x......."}),
+        ),
+    ),
+    "spannend": dict(
+        text="spannend: pulsierender Bass, dunkle Fläche, leises Ticken, baut sich langsam auf (Moll)",
+        tempo=(100, 116), modus="moll", grundtoene=(2, 4, 9, 0), bereich=(60, 79), hell=0.55,
+        perioden=(("i VI III VII", "i VI VII i"), ("i iv VI VII", "i iv VI/VII i"),
+                  ("i VII VI VII", "i VII VI/VII i"), ("i VI iv v", "i VI iv/v i")),
+        teil_b=(("VI VII VI VII", "VI VII iv/VII i"), ("iv i VI VII", "iv i VI/VII i"),
+                ("VI III iv VII", "VI III iv/VII i")),
+        intro=("i i", "i VI"), zwischen=("VI VII", "iv VII"),
+        zellen={"x.x.x.x.": 3, "x..x..x.": 3, "x.x.x...": 2, "xxx.x...": 1, "x...x.x.": 1},
+        lange_zellen={"x...x...": 2, "x.......": 1, "x.x.x...": 1},
+        form={"satz": 3, "periode": 1}, konturen={"auf": 3, "welle": 2, "bogen": 2, "tal": 1, "ab": 1},
+        schritte=(0.2, 0.52, 0.18, 0.06, 0.04), kadenz={8: 2, 12: 1, 16: 1}, auftakt=0.3, swing=0.5,
+        melodie={"zupf": 2, "holz": 1}, doppel=("glas", 0.22, 3), glanz="glocke", hall=(1.3, 0.24), bogen=0.3,
+        spuren=(
+            dict(art="bass", instrument="bass", laut=0.7, laenge=1.6,
+                 muster={0: "R.R.R.R.R.R.R.R.", 2: "R.R.O.R.R.R.O.R."}),
+            dict(art="flaeche", instrument="flaeche", laut=0.26, lage=(50, 69), stimmen=3, hall=0.5,
+                 muster={0: "x"}),
+            dict(art="akkord", instrument="zupf", laut=0.15, pan=0.3, hall=0.3, lage=(57, 74), stimmen=2, laenge=1,
+                 muster={2: "x.x.x.x.x.x.x.x."}),
+            dict(art="schlag", instrument="tick", laut=0.14, pan=-0.25, hall=0.25, muster={1: "..x...x...x...x."}),
+            dict(art="schlag", instrument="kick", laut=0.55,
+                 muster={1: "x.......x.......", 2: "x...x...x...x...", 3: "x...x...x...x.x."}),
+            dict(art="schlag", instrument="shaker", laut=0.1, pan=0.3, hall=0.15,
+                 muster={2: "o.o.o.o.o.o.o.o.", 3: "xoooxoooxoooxooo"}),
+        ),
+    ),
+    "geheimnisvoll": dict(
+        text="geheimnisvoll: Celesta-Töne, dunkle Fläche, tiefe Harfe, leises Uhr-Ticken (dorisch)",
+        tempo=(72, 84), modus="dorisch", grundtoene=(2, 4, 9, 7), bereich=(60, 79), hell=0.35,
+        perioden=(("i IV i VII", "i IV VII i"), ("i III IV VII", "i III IV/VII i"),
+                  ("i ii III IV", "i ii IV/VII i"), ("i VII IV VII", "i VII IV i")),
+        teil_b=(("III IV i VII", "III IV VII i"), ("IV i ii VII", "IV i IV/VII i"), ("VII IV i IV", "VII IV VII i")),
+        intro=("i i", "i IV"), zwischen=("IV VII", "VII IV"),
+        zellen={"x.......": 3, "x...x...": 3, "x.....x.": 2, "x.x.x...": 1},
+        lange_zellen={"x.......": 3, "x...x...": 1},
+        form={"periode": 3, "satz": 1}, konturen={"tal": 2, "welle": 2, "bogen": 2, "ab": 2, "auf": 1},
+        schritte=(0.06, 0.52, 0.26, 0.10, 0.06), kadenz={16: 3, 12: 1}, auftakt=0.25, swing=0.5,
+        melodie={"glocke": 2, "holz": 1}, doppel=None, glanz="glas", hall=(1.9, 0.32), bogen=0.12,
+        spuren=(
+            dict(art="flaeche", instrument="flaeche", laut=0.3, lage=(50, 69), stimmen=3, hall=0.55, angriff=0.7,
+                 muster={0: "x"}),
+            dict(art="arpeggio", instrument="zupf", laut=0.26, pan=0.22, hall=0.45, lage=(45, 64),
+                 muster={1: "0...1...2...1..."}),
+            dict(art="bass", instrument="bass", laut=0.6, muster={0: "R...............", 2: "R.......R......."}),
+            dict(art="schlag", instrument="tick", laut=0.12, pan=-0.3, hall=0.3, muster={1: "x...x...x...x..."}),
+            dict(art="schlag", instrument="kick", laut=0.36, muster={2: "x..............."}),
+            dict(art="arpeggio", instrument="glas", laut=0.12, pan=0.35, hall=0.6, lage=(72, 91),
+                 muster={3: "......2.......1."}),
+        ),
+    ),
+    "weltraum": dict(
+        text="Weltraum: langsame Flächen, schimmernde Glas-Arpeggios, weiche Glockenmelodie (lydisch)",
+        tempo=(64, 76), modus="lydisch", grundtoene=(0, 2, 5, 7), bereich=(60, 81), hell=0.4,
+        perioden=(("I II vi V", "I II V I"), ("I II I V", "I II V I"), ("I iii II V", "I iii II/V I"),
+                  ("I vi II V", "I vi II/V I")),
+        teil_b=(("vi II I V", "vi II V I"), ("II I vi V", "II I II/V I"), ("vi vii II V", "vi vii II/V I")),
+        intro=("I II", "I I"), zwischen=("II V", "vi II"),
+        zellen={"x.......": 4, "x...x...": 2, "x.....x.": 1},
+        lange_zellen={"x.......": 4},
+        form={"periode": 3, "satz": 1}, konturen={"bogen": 2, "auf": 2, "welle": 2, "tal": 1, "ab": 1},
+        schritte=(0.05, 0.50, 0.28, 0.10, 0.07), kadenz={16: 4}, auftakt=0.0, swing=0.5,
+        melodie={"glocke": 1}, doppel=None, glanz="glas", hall=(2.6, 0.38), bogen=0.12,
+        spuren=(
+            dict(art="flaeche", instrument="flaeche", laut=0.34, lage=(50, 72), stimmen=4, hall=0.6, angriff=1.2,
+                 freigabe=1.6, muster={0: "x"}),
+            dict(art="arpeggio", instrument="glas", laut=0.13, pan=0.35, hall=0.6, lage=(67, 88), wechsel=True,
+                 muster={1: "0.1.2.3.4.3.2.1.", 3: "0123432101234321"}),
+            dict(art="bass", instrument="bass", laut=0.55, muster={0: "R..............."}),
+            dict(art="schlag", instrument="shaker", laut=0.06, pan=0.3, hall=0.4, muster={3: "........x......."}),
+        ),
+    ),
+    "festlich": dict(
+        text="festlich: Glocken-Melodie, Pizzicato im Wechsel mit dem Bass, Schellen – eigene Melodie, kein Weihnachtslied",
+        tempo=(100, 118), modus="dur", grundtoene=(0, 2, 5, 7, 10), bereich=(62, 81), hell=0.45,
+        perioden=(("I IV I V", "I IV V I"), ("I vi IV V", "I vi IV/V I"), ("I ii V V", "I ii V I"),
+                  ("I V vi V", "I V IV/V I")),
+        teil_b=(("IV I IV V", "IV I ii/V I"), ("vi ii V V", "vi ii V I"), ("IV V I vi", "IV V IV/V I")),
+        intro=("I V", "IV V"), zwischen=("IV V",),
+        zellen={"x.x.x...": 3, "x...x.x.": 3, "x.....x.": 2, "x...x...": 2, "x.x.x.x.": 1},
+        lange_zellen={"x.......": 2, "x...x...": 2},
+        form={"satz": 2, "periode": 2}, konturen={"bogen": 3, "auf": 2, "ab": 2, "welle": 1, "tal": 1},
+        schritte=(0.08, 0.60, 0.20, 0.08, 0.04), kadenz={8: 1, 12: 2, 16: 2}, auftakt=0.5, swing=0.5,
+        melodie={"glocke": 2, "holz": 1}, doppel=("holz", 0.35, 3), glanz="glas", hall=(1.5, 0.28), bogen=0.12,
+        spuren=(
+            dict(art="bass", instrument="bass", laut=0.75, muster={0: "R.......F......."}),
+            dict(art="akkord", instrument="zupf", laut=0.3, pan=0.25, hall=0.35, lage=(55, 72), stimmen=3, laenge=2,
+                 muster={0: "....x.......x..."}),
+            dict(art="flaeche", instrument="flaeche", laut=0.18, lage=(52, 71), stimmen=3, hall=0.5,
+                 muster={1: "x"}),
+            dict(art="schlag", instrument="schellen", laut=0.13, pan=-0.28, hall=0.3,
+                 muster={1: "x...x...x...x...", 2: "x.x.x.x.x.x.x.x.", 3: "x.oxx.oxx.oxx.ox"}),
+            dict(art="schlag", instrument="kick", laut=0.5, muster={2: "x.......x......."}),
+        ),
+    ),
+    "kampf": dict(
+        text="Kampf/Action, aber kindgerecht: treibender Bass, Zupf-Stöße, weiche Trommeln, Klatschen (Moll, ohne Verzerrung)",
+        tempo=(128, 144), modus="moll", grundtoene=(2, 4, 9, 0), bereich=(62, 81), hell=0.65,
+        perioden=(("i VI III VII", "i VI VII i"), ("i VII VI VII", "i VII VI/VII i"),
+                  ("i VI iv VII", "i VI iv/VII i"), ("i iv VII III", "i iv VI/VII i")),
+        teil_b=(("VI VII VI VII", "VI VII iv/VII i"), ("iv VI VII VII", "iv VI VII i"), ("VI III VII i", "VI III VII i")),
+        intro=("i i", "i VII"), zwischen=("VI VII",),
+        zellen={"x..x..x.": 3, "x.x.x.x.": 2, "x.x.x...": 2, "xxx.x...": 1, "x...x.x.": 1},
+        lange_zellen={"x...x...": 2, "x..x..x.": 1, "x.......": 1},
+        form={"satz": 3, "periode": 1}, konturen={"auf": 3, "welle": 2, "bogen": 2, "ab": 1, "tal": 1},
+        schritte=(0.18, 0.52, 0.20, 0.06, 0.04), kadenz={8: 3, 12: 1}, auftakt=0.5, swing=0.5,
+        melodie={"zupf": 2, "holz": 1}, doppel=("holz", 0.35, 3), glanz="glocke", hall=(0.9, 0.18), bogen=0.15,
+        spuren=(
+            dict(art="bass", instrument="bass", laut=0.75, laenge=1.6,
+                 muster={0: "R.R.R.R.R.R.R.R.", 2: "R.R.O.R.R.R.O.R."}),
+            dict(art="akkord", instrument="zupf", laut=0.28, pan=0.25, hall=0.25, lage=(55, 72), stimmen=3,
+                 laenge=1.5, muster={1: "x..x..x...x..x.."}),
+            dict(art="flaeche", instrument="flaeche", laut=0.2, lage=(50, 69), stimmen=3, hall=0.4, muster={0: "x"}),
+            dict(art="schlag", instrument="kick", laut=0.6,
+                 muster={1: "x.......x.......", 2: "x...x...x...x...", 3: "x...x...x...x.x."}),
+            dict(art="schlag", instrument="tom", laut=0.4, pan=-0.15, hall=0.25, muster={3: "......x.......xx"}),
+            dict(art="schlag", instrument="klatsch", laut=0.2, pan=0.1, hall=0.3, muster={2: "....x.......x..."}),
+            dict(art="schlag", instrument="shaker", laut=0.1, pan=0.3, hall=0.15,
+                 muster={1: "x.x.x.x.x.x.x.x.", 3: "xoxoxoxoxoxoxoxo"}),
+        ),
+    ),
+}
+NAMEN = tuple(STIMMUNGEN)
+
+
+class Note(NamedTuple):
+    zeit: float            # Start (Sekunden)
+    ton: int               # MIDI-Tonhöhe (60 = c'), beim Schlagzeug die GM-Nummer
+    laenge: float          # Sekunden (so lange wird der Ton gehalten; Ausklingen kommt dazu)
+    instrument: str        # zupf, holz, glocke, glas, flaeche, bass, kick, klatsch, schnips, shaker, schellen, tick, tom
+    staerke: float = 0.8   # Lautstärke 0..1 (Spur-Lautstärke schon eingerechnet)
+    rolle: str = "melodie"  # melodie, doppel, bass, akkord, flaeche, arpeggio, glanz, schlagzeug
+    pan: float = 0.0       # -1 links … 1 rechts
+    hall: float = 0.2      # Anteil in den Hall
+
+
+@dataclass
+class Takt:
+    nr: int
+    start: float           # Sekunden
+    laenge: float          # Sekunden (der Schlusstakt ist so lang wie der Ausklang)
+    akkorde: list          # [(schritt, stufe)]: schritt 0..15 (Sechzehntel), stufe 0..6 (I..VII)
+    teil: str              # intro, A, B, zwischen, anhang, kurz, schluss
+    phrase: int            # Nummer der Phrase (-1 = keine)
+    ausbau: int            # 0..3: wie voll das Arrangement ist (0 = Vorspiel)
+
+
+@dataclass
+class Plan:
+    stimmung: str
+    seed: str
+    dauer: float
+    tempo: float           # Viertel pro Minute
+    grundton: int          # Tonhöhenklasse 0..11 (0 = C)
+    modus: str
+    takte: list
+    melodie: list          # [(takt, schritt, dauer_schritte, ton)] – die Melodie im Raster
+    noten: list            # alle Noten (Note), nach Zeit sortiert
+    ausklang: float        # Länge des Schlussakkords (Sekunden)
+    melodie_instrument: str
+
+    @property
+    def schritt(self) -> float:  # Länge einer Sechzehntel (Sekunden)
+        return 15.0 / self.tempo
+
+    @property
+    def tonleiter(self) -> tuple:  # Tonhöhenklassen der Tonleiter
+        return tuple(sorted((self.grundton + s) % 12 for s in MODI[self.modus]))
+
+    @property
+    def tonart(self) -> str:
+        name = NOTENNAMEN[self.grundton]
+        if self.modus == "dur":
+            return f"{name}-Dur"
+        return f"{name.lower()}-{'Moll' if self.modus == 'moll' else self.modus}"
+
+    def akkord_toene(self, stufe: int) -> frozenset:
+        skala = MODI[self.modus]
+        return frozenset((self.grundton + skala[(stufe + k) % 7]) % 12 for k in (0, 2, 4))
+
+    def akkord_bei(self, takt: int, schritt: float) -> int:
+        stufe = self.takte[takt].akkorde[0][1]
+        for s, st in self.takte[takt].akkorde:
+            if s <= schritt:
+                stufe = st
+        return stufe
+
+
+# ------------------------------------------------------------------------------------------------ Hilfen
+def _zahl(*teile) -> int:
+    """Fester Zufallsstart aus Text (SHA-256 – nie hash(), das ist bei jedem Start anders)."""
+    text = "|".join(str(t) for t in teile)
+    return int.from_bytes(hashlib.sha256(text.encode("utf-8")).digest()[:8], "big")
+
+
+def _wahl(rng: random.Random, gewichte: dict):
+    keys = list(gewichte)
+    return rng.choices(keys, weights=[gewichte[k] for k in keys])[0]
+
+
+def _hz(midi: float) -> float:
+    return 440.0 * 2.0 ** ((midi - 69) / 12.0)
+
+
+def _akkordton(grad: int, stufe: int) -> bool:
+    return (grad - stufe) % 7 in (0, 2, 4)
+
+
+def _vz(x: float) -> int:
+    return (x > 0) - (x < 0)
+
+
+def _folge(text: str) -> list:
+    """„I vi IV/V I“ → [[(0, 0)], [(0, 5)], [(0, 3), (8, 4)], [(0, 0)]]"""
+    takte = []
+    for wort in text.split():
+        teile = wort.split("/")
+        takte.append([(i * 16 // len(teile), STUFEN[t.lower()]) for i, t in enumerate(teile)])
+    return takte
+
+
+def _anschlaege(muster: str) -> list:
+    """„x.x.x...“ → [(0, 2), (2, 2), (4, 4)]: Anschläge (Schritt, Dauer in Schritten)."""
+    starts = [i for i, c in enumerate(muster) if c not in ".-"]
+    out = []
+    for i in starts:
+        j = i + 1
+        while j < len(muster) and muster[j] == ".":
+            j += 1
+        out.append((i, j - i))
+    return out
+
+
+def _muster(spur: dict, ausbau: int):
+    stufen = [k for k in spur["muster"] if k <= ausbau]
+    return spur["muster"][max(stufen)] if stufen else None
+
+
+def _fft_laenge(n: int) -> int:
+    """Kleinste Länge >= n mit Faktoren 2, 3, 5 (schnelle FFT)."""
+    best = 1 << max(0, (n - 1).bit_length())
+    p5 = 1
+    while p5 < best:
+        p35 = p5
+        while p35 < best:
+            p = p35
+            while p < n:
+                p *= 2
+            best = min(best, p)
+            p35 *= 3
+        p5 *= 5
+    return best
+
+
+# ------------------------------------------------------------------------------------------------ Form
+def _form_finden(st: dict, dauer: float, wunsch_bpm: float) -> tuple:
+    """Taktzahl m (Takte vor dem Schlussakkord) und Taktlänge so, dass m Takte + Ausklang = dauer."""
+    lo, hi = st["tempo"]
+    b_wunsch = 240.0 / wunsch_bpm
+    best = None
+    for m in range(0, int(dauer / (240.0 / (hi * 1.12))) + 2):
+        for faktor, strafe in ((1.0, 0.0), (1.12, 1.5)):  # erst im Tempobereich, sonst knapp daneben
+            bmin, bmax = 240.0 / (hi * faktor), 240.0 / (lo / faktor)
+            if m == 0:
+                if dauer > max(3.2, 1.3 * bmax):
+                    continue
+                b, r = b_wunsch, dauer
+            else:
+                b_hoch = min(bmax, (dauer - MIN_AUSKLANG) / m)
+                b_tief = max(bmin, min((dauer - 3.2) / m, dauer / (m + 1.3)))
+                if b_tief > b_hoch:
+                    continue
+                b = min(max(b_wunsch, b_tief), b_hoch)
+                r = dauer - m * b
+            if m == 0:
+                form = 3.0
+            elif m >= 5:
+                form = 0.0 if m % 2 else 0.35
+            else:
+                form = (0.8, 0.8, 0.5, 0.35)[m - 1]
+            r_ideal = min(max(b, 2.0), 3.5)
+            punkte = abs(math.log(b / b_wunsch)) * 10 + strafe + form + abs(r - r_ideal) * 0.1
+            if best is None or punkte < best[0]:
+                best = (punkte, m, b, r)
+            break
+    if best is None:  # sehr kurz: nur der Schlussakkord
+        return 0, b_wunsch, dauer
+    return best[1], best[2], best[3]
+
+
+def _form_bauen(m: int) -> tuple:
+    """→ (vorspiel, phrasen, zwischen, anhang, kurz): Takte Vorspiel, Anzahl 4-Takt-Phrasen, …"""
+    if m == 0:
+        return 0, 0, False, False, False
+    if m <= 2:
+        return m - 1, 0, False, False, True
+    if m == 3:
+        return 0, 1, False, False, False
+    vorspiel = 2 if m % 2 else (3 if m >= 10 else 1)
+    rest = m - vorspiel + 1
+    phrasen, extra = rest // 4, (rest % 4) // 2
+    zwischen = extra == 1 and phrasen >= 3
+    anhang = extra == 1 and not zwischen
+    return vorspiel, phrasen, zwischen, anhang, False
+
+
+# ------------------------------------------------------------------------------------------------ Melodie
+def _richtung(kontur: str, i: int, n: int) -> int:
+    u = i / max(1, n - 1)
+    return {"auf": 1, "ab": -1, "bogen": 1 if u <= 0.55 else -1, "tal": -1 if u <= 0.55 else 1,
+            "welle": 1 if (i // 2) % 2 == 0 else -1}[kontur]
+
+
+class _Melodie:
+    """Erfindet die Melodie: Motiv (1–2 Takte) → Phrase (4 Takte) → Periode (8 Takte), Schlusswendungen.
+    Töne sind Tonleiter-Stufen (0 = Grundton, 7 = eine Oktave höher); Noten: (takt, schritt, dauer, stufe)."""
+
+    def __init__(self, rng: random.Random, st: dict, grund_midi: int, skala: tuple):
+        self.rng, self.st, self.grund, self.skala = rng, st, grund_midi, skala
+        lo, hi = st["bereich"]
+        self.lo = min(g for g in range(-21, 35) if self.midi(g) >= lo)
+        self.hi = max(g for g in range(-21, 35) if self.midi(g) <= hi)
+        self.mitte = (self.lo + self.hi) / 2
+
+    def midi(self, g: int) -> int:
+        return self.grund + 12 * (g // 7) + self.skala[g % 7]
+
+    def tritonus(self, a: int, b: int) -> bool:
+        return abs(self.midi(a) - self.midi(b)) == 6
+
+    def im_bereich(self, g: int) -> bool:
+        return self.lo <= g <= self.hi
+
+    # ---- Rhythmus
+    def rhythmus(self, takte: int, lang_am_ende=False, mindestens=2) -> list:
+        for _ in range(20):
+            teile = [_wahl(self.rng, self.st["zellen"]) for _ in range(2 * takte)]
+            if lang_am_ende:
+                teile[-1] = _wahl(self.rng, self.st["lange_zellen"])
+            r = _anschlaege("".join(teile))
+            if len(r) >= mindestens:
+                return r
+        return _anschlaege("x.x.x..." * (2 * takte))
+
+    # ---- Töne
+    def startton(self, stufe: int) -> int:
+        ziel = self.mitte + self.rng.uniform(-2.0, 2.0)
+        kand = [g for g in range(self.lo + 1, self.hi) if _akkordton(g, stufe)]
+        return min(kand, key=lambda g: abs(g - ziel))
+
+    def naechster(self, prev: int, schritt: int, stufe: int, richt: int, sprung: int, bisher: list) -> int:
+        stark, mittel = schritt % 8 == 0, schritt % 4 == 0 and schritt % 8
+        w_iv = self.st["schritte"]
+        kand = []
+        for g in range(prev - 4, prev + 5):
+            if not self.im_bereich(g):
+                continue
+            iv = abs(g - prev)
+            w = w_iv[iv]
+            ist_akk = _akkordton(g, stufe)
+            if stark:
+                if not ist_akk:
+                    continue
+                w = max(w, 0.12)
+            elif mittel and ist_akk:
+                w *= 1.6
+            d = _vz(g - prev)
+            if d:
+                w *= 1.5 if d == richt else 0.6
+            if abs(sprung) >= 2 and d:      # nach einem Sprung: Schritt zurück
+                if d == -_vz(sprung) and iv == 1:
+                    w *= 6.0 if abs(sprung) >= 3 else 2.5
+                elif d == _vz(sprung) and iv >= 2:
+                    w *= 0.1
+            if iv == 0 and len(bisher) >= 2 and bisher[-2] == prev:
+                w *= 0.05                    # höchstens zweimal derselbe Ton
+            if self.tritonus(g, prev):
+                w *= 0.02
+            w *= math.exp(-max(0.0, abs(g - self.mitte) - 4) * 0.6)
+            kand.append((g, w))
+        if not kand:
+            return self.naechster_akkordton(prev, stufe)
+        return self.rng.choices([g for g, _ in kand], weights=[w for _, w in kand])[0]
+
+    def naechster_akkordton(self, g: int, stufe: int, richt: int = 0) -> int:
+        kand = [x for x in range(self.lo, self.hi + 1) if _akkordton(x, stufe)]
+        return min(kand, key=lambda x: (abs(x - g), 0 if _vz(x - g) == richt else 1))
+
+    def motiv(self, rhythmus: list, akk, kontur=None, start=None) -> tuple:
+        """Motiv-Töne zum Rhythmus [(schritt, dauer)] – Schritte ab Motivanfang, akk(schritt) → Akkordstufe."""
+        kontur = kontur or _wahl(self.rng, self.st["konturen"])
+        toene = []
+        for i, (s, _d) in enumerate(rhythmus):
+            if i == 0:
+                g = start if start is not None else self.startton(akk(s))
+            else:
+                sprung = toene[-1] - toene[-2] if len(toene) >= 2 else 0
+                g = self.naechster(toene[-1], s % 16, akk(s), _richtung(kontur, i, len(rhythmus)), sprung, toene)
+            toene.append(g)
+        return [(s // 16, s % 16, d, g) for (s, d), g in zip(rhythmus, toene)], kontur
+
+    def verschieben(self, noten: list, delta: int) -> list:
+        neu = [(t, s, d, g + delta) for t, s, d, g in noten]
+        for _ in range(3):
+            hoch, tief = max(n[3] for n in neu), min(n[3] for n in neu)
+            if hoch > self.hi and tief - 7 >= self.lo - 1:
+                neu = [(t, s, d, g - 7) for t, s, d, g in neu]
+            elif tief < self.lo and hoch + 7 <= self.hi + 1:
+                neu = [(t, s, d, g + 7) for t, s, d, g in neu]
+        return [(t, s, d, min(max(g, self.lo), self.hi)) for t, s, d, g in neu]
+
+    def anpassen(self, noten: list, akk_takte: list, versatz: int = 0) -> list:
+        """Starke Zeiten (1 und 3) auf Akkordtöne setzen, danach Sprünge glätten. akk_takte[takt - versatz]."""
+        out = []
+        for t, s, d, g in noten:
+            stufe = _akk_bei(akk_takte[t - versatz], s)
+            if s % 8 == 0 and not _akkordton(g, stufe):
+                prev = out[-1][3] if out else g
+                kand = [g + k for k in (-1, 1, -2, 2) if _akkordton(g + k, stufe) and self.im_bereich(g + k)]
+                if kand:
+                    g = min(kand, key=lambda x: (abs(x - prev) + abs(x - g), abs(x - g)))
+                else:
+                    g = self.naechster_akkordton(g, stufe)
+            out.append((t, s, d, g))
+        return self.glaetten(out, akk_takte, versatz)
+
+    def glaetten(self, noten: list, akk_takte: list, versatz: int = 0) -> list:
+        """Schwache Töne: keine Sprünge über eine Quinte, kein Tritonus, nicht zweimal weit springen."""
+        noten = list(noten)
+        for i in range(1, len(noten)):
+            t, s, d, g = noten[i]
+            if s % 8 == 0:
+                continue
+            prev = noten[i - 1][3]
+            nach = noten[i + 1][3] if i + 1 < len(noten) else None
+            stufe = _akk_bei(akk_takte[t - versatz], s)
+            schlecht = abs(g - prev) > 4 or self.tritonus(g, prev)
+            if nach is not None:
+                schlecht = schlecht or abs(nach - g) > 4 or (abs(g - prev) >= 3 and abs(nach - g) >= 3)
+            if schlecht:
+                ziel = prev if nach is None else (prev + nach) / 2
+                kand = [x for x in range(prev - 2, prev + 3) if self.im_bereich(x) and not self.tritonus(x, prev)
+                        and (nach is None or abs(nach - x) <= 4)]
+                if kand:
+                    g = min(kand, key=lambda x: (abs(x - ziel) - (0.4 if _akkordton(x, stufe) else 0), abs(x - prev)))
+                noten[i] = (t, s, d, g)
+        return noten
+
+    def variation(self, motiv: list, akk_a: list, akk_b: list) -> list:
+        """Takt 2 einer Phrase: das Motiv (1 Takt) über dem neuen Akkord – versetzt, gehalten oder am Ende verändert."""
+        art = _wahl(self.rng, {"sequenz": 4, "halten": 3, "ende": 2, "rhythmus": 1})
+        noten = [(0, s, d, g) for _t, s, d, g in motiv]
+        if art == "sequenz":
+            delta = (akk_b[0][1] - akk_a[0][1]) % 7
+            noten = self.verschieben(noten, delta - 7 if delta > 3 else delta)
+        if art == "rhythmus":  # zweite Takthälfte mit neuem Rhythmus weiterspinnen
+            erste = [n for n in noten if n[1] < 8]
+            zweite = _anschlaege(_wahl(self.rng, self.st["zellen"]))
+            toene = [n[3] for n in erste]
+            for s, d in zweite:
+                sprung = toene[-1] - toene[-2] if len(toene) >= 2 else 0
+                toene.append(self.naechster(toene[-1], s + 8, _akk_bei(akk_b, s + 8), -_vz(sprung) or 1, sprung,
+                                            toene))
+                erste.append((0, s + 8, d, toene[-1]))
+            noten = erste
+        noten = self.anpassen(noten, [akk_b])
+        if art == "ende" and len(noten) >= 3:  # die letzten 1–2 Töne neu
+            k = 2 if len(noten) >= 4 and noten[-2][1] % 8 else 1
+            toene = [n[3] for n in noten[:-k]]
+            for t, s, d, _g in noten[-k:]:
+                sprung = toene[-1] - toene[-2] if len(toene) >= 2 else 0
+                toene.append(self.naechster(toene[-1], s, _akk_bei(akk_b, s), self.rng.choice((-1, 1)), sprung,
+                                            toene))
+            noten = [(t, s, d, g) for (t, s, d, _), g in zip(noten, toene)]
+        return noten
+
+    def ziel(self, art: str, stufe: int, prev: int) -> int:
+        """Schlusston: Ganzschluss = Grundton, Halbschluss = Akkordton des Schlussakkords (nicht der Grundton)."""
+        if art == "ganz":
+            kand = [g for g in range(self.lo, self.hi + 1) if g % 7 == 0]
+            return min(kand, key=lambda g: (abs(g - prev) + 0.3 * abs(g - self.mitte)))
+        kand = [g for g in range(self.lo, self.hi + 1) if _akkordton(g, stufe) and g % 7]
+        return min(kand, key=lambda g: abs(g - prev) + self.rng.random() * 1.5)
+
+    def weg(self, rhythmus: list, start: int, an: int, akk: list) -> list:
+        """Töne zum Rhythmus eines Takts: erster = start, letzter = an, dazwischen vor allem Schritte."""
+        n = len(rhythmus)
+        toene = [start]
+        for i in range(1, n):
+            s = rhythmus[i][0]
+            rest = n - 1 - i
+            prev = toene[-1]
+            if rest == 0:
+                toene.append(an)
+                break
+            ideal = start + (an - start) * i / (n - 1)
+            stufe = _akk_bei(akk, s)
+            kand = []
+            for g in range(prev - 2, prev + 3):
+                if not self.im_bereich(g) or abs(an - g) > 2 * rest:
+                    continue
+                iv = abs(g - prev)
+                w = (0.25, 1.0, 0.45)[iv] * math.exp(-abs(g - ideal) * 0.8)
+                if s % 8 == 0:
+                    w *= 2.5 if _akkordton(g, stufe) else 0.01
+                elif s % 4 == 0 and _akkordton(g, stufe):
+                    w *= 1.4
+                if self.tritonus(g, prev):
+                    w *= 0.02
+                if iv == 0 and len(toene) >= 2 and toene[-2] == prev:
+                    w *= 0.1
+                kand.append((g, w))
+            if not kand:
+                toene.append(prev + _vz(an - prev) * min(2, abs(an - prev)))
+            else:
+                toene.append(self.rng.choices([g for g, _ in kand], weights=[w for _, w in kand])[0])
+        return [(0, s, d, g) for (s, d), g in zip(rhythmus, toene)]
+
+    def kadenz(self, prev: int, akk3: list, akk4: list, art: str, rhythmus=None) -> tuple:
+        """Takt 3 (zum Schluss hinführen) und Takt 4 (Schlusston, lang). → (noten, rhythmus von Takt 3)"""
+        ziel = self.ziel(art, akk4[0][1], prev)
+        r3 = rhythmus or self.rhythmus(1, mindestens=3)
+        s_last = r3[-1][0]
+        stufe_last = _akk_bei(akk3, s_last)
+        an = None
+        reihe = [1, -1] if self.rng.random() < 0.6 else [-1, 1]
+        for k in reihe + [2, -2, 3, -3]:
+            g = ziel + k
+            if self.im_bereich(g) and (s_last % 8 or _akkordton(g, stufe_last)) and not self.tritonus(g, ziel):
+                an = g
+                break
+        if an is None:
+            an = self.naechster_akkordton(ziel, stufe_last)
+        stufe0 = _akk_bei(akk3, 0)
+        kand = [g for g in range(prev - 3, prev + 4) if self.im_bereich(g) and _akkordton(g, stufe0)
+                and not self.tritonus(g, prev)]
+        if len(r3) == 1:
+            start = an
+        elif kand:
+            start = min(kand, key=lambda g: abs(g - prev) * 1.0 + abs(g - an) * 0.35 + (0.6 if g == prev else 0))
+        else:
+            start = self.naechster_akkordton(prev, stufe0)
+        takt3 = [(2, s, d, g) for _t, s, d, g in self.weg(r3, start, an, akk3)]
+        takt4 = [(3, 0, _wahl(self.rng, self.st["kadenz"]), ziel)]
+        return takt3 + takt4, r3
+
+    def periode(self, akk_v: list, akk_n: list, form: str, kontur=None, nicht_rhythmus=None) -> tuple:
+        """Vordersatz (Halbschluss) und Nachsatz (Ganzschluss) – je 4 Takte."""
+        if form == "satz":
+            for _ in range(8):
+                r = self.rhythmus(1, mindestens=3)
+                if r != nicht_rhythmus:
+                    break
+            motiv, kontur = self.motiv(r, lambda s: _akk_bei(akk_v[0], s), kontur)
+            kopf = motiv + [(1, s, d, g) for _t, s, d, g in self.variation(motiv, akk_v[0], akk_v[1])]
+        else:
+            for _ in range(8):
+                r = self.rhythmus(2, lang_am_ende=True, mindestens=4)
+                if r != nicht_rhythmus:
+                    break
+            motiv, kontur = self.motiv(r, lambda s: _akk_bei(akk_v[s // 16], s % 16), kontur)
+            kopf = self.anpassen(motiv, akk_v[:2])
+        schluss_v, r3 = self.kadenz(kopf[-1][3], akk_v[2], akk_v[3], "halb")
+        vorder = kopf + schluss_v
+        # Nachsatz: gleicher Anfang (über den eigenen Akkorden), neuer Schluss zum Grundton
+        kopf_n = self.anpassen(kopf, akk_n[:2])
+        if self.rng.random() < 0.35 and len(kopf_n) >= 3:
+            t, s, d, g = kopf_n[-1]
+            if s % 8:
+                sprung = kopf_n[-2][3] - kopf_n[-3][3]
+                neu = self.naechster(kopf_n[-2][3], s, _akk_bei(akk_n[1], s), self.rng.choice((-1, 1)), sprung,
+                                     [n[3] for n in kopf_n[:-1]])
+                kopf_n[-1] = (t, s, d, neu)
+        schluss_n, _ = self.kadenz(kopf_n[-1][3], akk_n[2], akk_n[3], "ganz", rhythmus=r3)
+        return vorder, kopf_n + schluss_n, kontur, r
+
+    def kurz(self, akk3: list, akk4: list) -> list:
+        """Ganz kurze Stücke: ein Takt hin zum Grundton, dann der Schlusston."""
+        start = self.startton(akk3[0][1])
+        noten, _ = self.kadenz(start, akk3, akk4, "ganz")
+        return [(t - 2, s, d, g) for t, s, d, g in noten]
+
+
+def _akk_bei(akk: list, schritt: int) -> int:
+    stufe = akk[0][1]
+    for s, st in akk:
+        if s <= schritt:
+            stufe = st
+    return stufe
+
+
+# ------------------------------------------------------------------------------------------------ Plan
+def _seed_text(seed) -> str:
+    return STANDARD_SEED if seed is None else str(seed)
+
+
+def _pruefen(stimmung: str, dauer: float):
+    if stimmung not in STIMMUNGEN:
+        raise ValueError(f"Unbekannte Stimmung „{stimmung}“. Möglich: {', '.join(NAMEN)}")
+    if not isinstance(dauer, (int, float)) or not math.isfinite(dauer) or not 0 < dauer <= MAX_DAUER:
+        raise ValueError(f"Dauer {dauer!r} geht nicht – erlaubt sind mehr als 0 bis {MAX_DAUER:g} Sekunden.")
+
+
+def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
+    """Der ganze Bauplan (ohne Klang): Tempo, Tonart, Form, Akkorde, Melodie und alle Noten."""
+    _pruefen(stimmung, dauer)
+    st = STIMMUNGEN[stimmung]
+    seed = _seed_text(seed)
+    r_form = random.Random(_zahl("musik", stimmung, seed, "form"))
+    r_mel = random.Random(_zahl("musik", stimmung, seed, "melodie"))
+    r_beg = random.Random(_zahl("musik", stimmung, seed, "begleitung"))
+    r_mensch = random.Random(_zahl("musik", stimmung, seed, "mensch"))
+
+    grundton = r_form.choice(st["grundtoene"])
+    skala = MODI[st["modus"]]
+    wunsch = st["tempo"][0] + (st["tempo"][1] - st["tempo"][0]) * r_form.random()
+    per_a = r_form.choice(st["perioden"])
+    per_b = r_form.choice(st["teil_b"])
+    intro_folge = _folge(r_form.choice(st["intro"]))
+    zwischen_folge = _folge(r_form.choice(st["zwischen"]))
+    form_a, form_b = _wahl(r_form, st["form"]), _wahl(r_form, st["form"])
+    mel_instrument = _wahl(r_form, st["melodie"])
+
+    m, takt_s, ausklang = _form_finden(st, float(dauer), wunsch)
+    tempo = 240.0 / takt_s
+    vorspiel, n_phrasen, mit_zwischen, mit_anhang, kurz = _form_bauen(m)
+
+    # --- Melodie-Material (unabhängig von der Dauer: gleicher Seed = gleiches Thema)
+    mel = _Melodie(r_mel, st, 60 + grundton, skala)
+    akk = {("A", "v"): _folge(per_a[0]), ("A", "n"): _folge(per_a[1]),
+           ("B", "v"): _folge(per_b[0]), ("B", "n"): _folge(per_b[1])}
+    a_v, a_n, kontur_a, rhythmus_a = mel.periode(akk["A", "v"], akk["A", "n"], form_a)
+    gegen = {"auf": "ab", "bogen": "tal", "ab": "auf", "tal": "bogen", "welle": "bogen"}[kontur_a]
+    mel.mitte += 1.0  # Teil B etwas höher
+    b_v, b_n, _k, _r = mel.periode(akk["B", "v"], akk["B", "n"], form_b, kontur=gegen, nicht_rhythmus=rhythmus_a)
+    mel.mitte -= 1.0
+    phrasen_mel = {("A", "v"): a_v, ("A", "n"): a_n, ("B", "v"): b_v, ("B", "n"): b_n}
+
+    # --- Takte: (akkorde, teil, phrase, melodie-noten dieses Takts)
+    takte_roh = []  # [akkorde, teil, phrase, [(schritt, dauer, stufe)]]
+    for i in range(vorspiel):
+        takte_roh.append([intro_folge[i % len(intro_folge)] if vorspiel != 3 or i else intro_folge[0],
+                          "intro", -1, []])
+    if kurz:
+        a3, a4 = akk["A", "n"][2], akk["A", "n"][3]
+        noten_k = mel.kurz(a3, a4)
+        takte_roh.append([a3, "kurz", 0, [(s, d, g) for t, s, d, g in noten_k if t == 0]])
+        takte_roh.append([a4, "kurz", 0, [(s, d, g) for t, s, d, g in noten_k if t == 1]])
+    phrasen_teile = []
+    for p in range(n_phrasen):
+        periode = p // 2
+        einzeln = p == n_phrasen - 1 and n_phrasen % 2 == 1
+        teil = "A" if einzeln or periode % 2 == 0 else "B"
+        rolle = "n" if (einzeln or p % 2 == 1) else "v"
+        phrasen_teile.append((teil, rolle))
+        for k in range(4):
+            takte_roh.append([akk[teil, rolle][k], teil, p,
+                              [(s, d, g) for t, s, d, g in phrasen_mel[teil, rolle] if t == k]])
+        if mit_zwischen and p == 1:
+            for k in range(2):
+                takte_roh.append([zwischen_folge[k], "zwischen", -1, []])
+    if mit_anhang:  # die letzten zwei Takte noch einmal (Schlussanhang)
+        vor = takte_roh[-2]
+        takte_roh.append([vor[0], "anhang", vor[2], list(vor[3])])
+        letzter = takte_roh[-2]
+        takte_roh.append([letzter[0], "anhang", letzter[2], list(letzter[3])])
+    if not takte_roh:  # nur Schlussakkord
+        ziel = mel.ziel("ganz", 0, int(mel.mitte))
+        takte_roh.append([[(0, 0)], "schluss", -1, [(0, 16, ziel)]])
+    takte_roh[-1][1] = "schluss"
+    assert len(takte_roh) == m + 1, (len(takte_roh), m)
+
+    # --- Ausbau-Stufen: Vorspiel 0, dann wird es über die Phrasen voller (1 → 3)
+    takte = []
+    for i, (akkorde, teil, phrase, _mn) in enumerate(takte_roh):
+        if teil == "intro":
+            ausbau = 0
+        elif phrase >= 0 and n_phrasen:
+            ausbau = 1 + (3 * phrase) // max(1, n_phrasen) if n_phrasen > 1 else 1
+        elif teil == "zwischen":
+            ausbau = takte[-1].ausbau if takte else 1
+        else:
+            ausbau = 1
+        if teil == "schluss" and takte:
+            ausbau = max(ausbau, takte[-1].ausbau)
+        start = i * takt_s
+        laenge = ausklang if i == len(takte_roh) - 1 else takt_s
+        takte.append(Takt(i, start, laenge, akkorde, teil, phrase, min(3, ausbau)))
+
+    # --- Melodie mit Auftakten
+    melodie = []
+    for i, (_a, _teil, _p, mnoten) in enumerate(takte_roh):
+        for s, d, g in mnoten:
+            melodie.append([i, s, d, g])
+    _auftakte(melodie, takte, mel, r_mel, st)
+
+    ctx = _Kontext(st, takte, grundton, skala, tempo, ausklang, float(dauer))
+    noten = []
+    instr_m = mel_instrument
+    for i, s, d, g in melodie:
+        t0 = ctx.zeit(i, s)
+        if takte[i].teil == "schluss":
+            laenge = max(0.2, ausklang - (t0 - takte[i].start))
+        else:
+            laenge = (ctx.zeit(i, s + d) - t0) * (1.0 if instr_m in ("glocke", "glas") else 0.9)
+        bogen = 1.0 + 0.06 * (s == 0) - 0.05 * (takte[i].teil == "schluss")
+        noten.append(Note(t0, mel.midi(g), laenge, instr_m, 0.82 * bogen * ctx.lautbogen(i), "melodie", 0.0, 0.25))
+        dop = st["doppel"]
+        if dop and takte[i].ausbau >= dop[2] and takte[i].teil != "schluss":
+            noten.append(Note(t0, mel.midi(g), laenge, dop[0], 0.82 * dop[1] * ctx.lautbogen(i), "doppel",
+                              -0.15, 0.3))
+    noten += _begleitung(ctx, r_beg)
+    noten += _schluss(ctx, mel, melodie)
+    noten = _menschlich(noten, takte, r_mensch)
+    noten.sort(key=lambda n: (n.zeit, n.rolle, n.ton))
+    melodie_raster = [(i, s, d, mel.midi(g)) for i, s, d, g in melodie]
+    return Plan(stimmung, seed, float(dauer), tempo, grundton, st["modus"], takte, melodie_raster, noten, ausklang,
+                instr_m)
+
+
+def _auftakte(melodie: list, takte: list, mel: _Melodie, rng: random.Random, st: dict):
+    """Vor manchen Phrasen 1–2 Achtel Auftakt, die stufenweise zum ersten Ton der Phrase führen."""
+    erste = {}
+    for idx, (i, s, _d, _g) in enumerate(melodie):
+        if s == 0 and takte[i].phrase >= 0 and (i == 0 or takte[i - 1].phrase != takte[i].phrase) \
+                and takte[i].teil in ("A", "B"):
+            erste.setdefault(i, idx)
+    neu = []
+    for i, idx in sorted(erste.items()):
+        if i == 0 or rng.random() >= st["auftakt"]:
+            continue
+        vor = [n for n in melodie if n[0] == i - 1]
+        if vor and max(n[1] + n[2] for n in vor) > 12:
+            lang = [n for n in vor if n[1] + n[2] > 12]
+            if any(n[1] >= 12 for n in lang):
+                continue
+            for n in lang:  # Schlusston kürzen, damit Platz für den Auftakt ist
+                n[2] = 12 - n[1]
+        g = melodie[idx][3]
+        richt = rng.choice((-1, 1))
+        if rng.random() < 0.5:
+            toene = [(12, g + 2 * richt), (14, g + richt)]
+        else:
+            toene = [(14, g + richt)]
+        if all(mel.im_bereich(x) and not mel.tritonus(x, g) for _s, x in toene):
+            neu += [[i - 1, s, 2, x] for s, x in toene]
+    melodie.extend(neu)
+    melodie.sort(key=lambda n: (n[0], n[1]))
+
+
+class _Kontext:
+    """Zeitraster, Akkorde und Lautstärkebogen für die Begleitung."""
+
+    def __init__(self, st, takte, grundton, skala, tempo, ausklang, dauer):
+        self.st, self.takte, self.grundton, self.skala = st, takte, grundton, skala
+        self.tempo, self.ausklang, self.dauer = tempo, ausklang, dauer
+        self.schritt = 15.0 / tempo
+        self.swing = st["swing"]
+
+    def zeit(self, takt: int, schritt: float) -> float:
+        if schritt >= 16 and takt + 1 < len(self.takte) and self.takte[takt + 1].teil != "schluss":
+            return self.zeit(takt + 1, schritt - 16)
+        if schritt >= 16:
+            return self.takte[takt].start + schritt * self.schritt
+        schlag, rest = divmod(schritt, 4)
+        u = rest / 4
+        if self.swing != 0.5:
+            u = u * 2 * self.swing if u < 0.5 else self.swing + (u - 0.5) * 2 * (1 - self.swing)
+        return self.takte[takt].start + (schlag + u) * 4 * self.schritt
+
+    def pcs(self, stufe: int) -> list:
+        return [(self.grundton + self.skala[(stufe + k) % 7]) % 12 for k in (0, 2, 4)]
+
+    def lautbogen(self, takt: int) -> float:
+        """Sanfter Bogen über das Stück: leiser Anfang, etwas lauter zum Ende (keine Sprünge)."""
+        n = max(1, len(self.takte) - 1)
+        u = min(1.0, takt / n)
+        b = self.st.get("bogen", 0.12)
+        return (1.0 - b) + b * u
+
+
+def _voicing(pcs: list, lage: tuple, stimmen: int, vorher) -> list:
+    """Akkord in enger Lage im Bereich `lage`; mit Vorgänger: so wenig Bewegung wie möglich."""
+    kand = []
+    for basis in range(lage[0], lage[1] + 1):
+        if basis % 12 not in pcs:
+            continue
+        v, p = [basis], basis
+        while len(v) < stimmen:
+            p += 1
+            if p % 12 in pcs:
+                v.append(p)
+        if v[-1] <= lage[1] and (stimmen < 3 or set(x % 12 for x in v) >= set(pcs)):
+            kand.append(v)
+    if not kand:
+        kand = [[lage[0] + (pc - lage[0]) % 12 for pc in pcs][:stimmen]]
+    if vorher is None or len(vorher) != stimmen:
+        mitte = (lage[0] + lage[1]) / 2
+        return min(kand, key=lambda v: abs(sum(v) / len(v) - mitte))
+    return min(kand, key=lambda v: sum(abs(a - b) for a, b in zip(v, vorher)))
+
+
+def _bass_ton(pc: int) -> int:
+    m = 36 + pc
+    return m + 12 if m < 38 else m
+
+
+def _begleitung(ctx: _Kontext, rng: random.Random) -> list:
+    st, takte = ctx.st, ctx.takte
+    noten = []
+    dichte = (1.0, 1.0, 0.93, 0.87)
+    for spur in st["spuren"]:
+        art, inst = spur["art"], spur["instrument"]
+        laut, pan, hall = spur.get("laut", 0.5), spur.get("pan", 0.0), spur.get("hall", 0.2)
+        vorher, aktiv_seit, zaehler = None, None, 0
+        flaechen = []  # (start_zeit, ende_zeit, pcs, ausbau-faktor)
+        for takt in takte:
+            if takt.teil == "schluss":
+                break
+            muster = _muster(spur, takt.ausbau)
+            if muster is None:
+                aktiv_seit = None
+                continue
+            if aktiv_seit is None:
+                aktiv_seit = takt.nr
+            seit = takt.nr - aktiv_seit
+            einblenden = 0.7 if seit == 0 and takt.nr > 0 else (0.85 if seit == 1 and takt.nr > 1 else 1.0)
+            faktor = laut * einblenden * dichte[takt.ausbau] * ctx.lautbogen(takt.nr)
+            if art == "flaeche":
+                for k, (s, stufe) in enumerate(takt.akkorde):
+                    ende = takt.akkorde[k + 1][0] if k + 1 < len(takt.akkorde) else 16
+                    flaechen.append([ctx.zeit(takt.nr, s), ctx.zeit(takt.nr, ende), tuple(ctx.pcs(stufe)), faktor])
+                continue
+            for s, d in _anschlaege(muster):
+                zeichen = muster[s]
+                stufe = _akk_bei(takt.akkorde, s)
+                pcs = ctx.pcs(stufe)
+                t0 = ctx.zeit(takt.nr, s)
+                laenge = (ctx.zeit(takt.nr, s + (spur.get("laenge") or d)) - t0) * 0.92
+                if art == "schlag":
+                    nr = TROMMELN[inst]
+                    if inst == "tick" and zaehler % 2:
+                        nr += 1
+                    zaehler += 1
+                    noten.append(Note(t0, nr, 0.1, inst, faktor * SCHLAG_STAERKE.get(zeichen, 0.78), "schlagzeug",
+                                      pan, hall))
+                elif art == "bass":
+                    wurzel = _bass_ton(pcs[0])
+                    neu_akkord = any(a == s for a, _ in takt.akkorde)
+                    ton = {"R": wurzel, "F": wurzel + 7, "O": wurzel + 12}.get(zeichen, wurzel)
+                    if neu_akkord:
+                        ton = wurzel
+                    if ton > 55:
+                        ton -= 12
+                    noten.append(Note(t0, ton, laenge, inst, faktor * (0.9 if s % 8 else 1.0), "bass", 0.0, 0.05))
+                elif art == "akkord":
+                    v = _voicing(pcs, spur["lage"], spur.get("stimmen", 3), vorher)
+                    vorher = v
+                    for k, ton in enumerate(v):
+                        noten.append(Note(t0, ton, laenge, inst, faktor * (0.85 if zeichen == "o" else 1.0),
+                                          "akkord", pan, hall))
+                elif art == "arpeggio":
+                    toene = [x for x in range(spur["lage"][0], spur["lage"][1] + 1) if x % 12 in pcs]
+                    ton = toene[min(int(zeichen), len(toene) - 1)]
+                    p = pan * (1 if zaehler % 2 == 0 else -1) if spur.get("wechsel") else pan
+                    zaehler += 1
+                    lang = (ctx.zeit(takt.nr, s + d) - t0) * (1.0 if inst in ("glocke", "glas") else 0.95)
+                    noten.append(Note(t0, ton, lang, inst, faktor * (0.9 if s % 4 else 1.0), "arpeggio", p, hall))
+        if art == "flaeche" and flaechen:
+            zusammen = [flaechen[0]]
+            for f in flaechen[1:]:  # gleicher Akkord weiter: ein langer Ton
+                letzte = zusammen[-1]
+                if f[2] == letzte[2] and abs(f[0] - letzte[1]) < 1e-6:
+                    letzte[1] = f[1]
+                else:
+                    zusammen.append(f)
+            vorher = None
+            for t0, t1, pcs, faktor in zusammen:
+                v = _voicing(list(pcs), spur["lage"], spur.get("stimmen", 3), vorher)
+                vorher = v
+                for ton in v:
+                    noten.append(Note(t0, ton, t1 - t0 + 0.04, inst, faktor, "flaeche", 0.0, hall))
+    return noten
+
+
+def _schluss(ctx: _Kontext, mel: _Melodie, melodie: list) -> list:
+    """Schlussakkord: Fläche, Bass, gebrochener Akkord (Glanz), ein weicher Schlag."""
+    st, letzter = ctx.st, ctx.takte[-1]
+    t0, lang = letzter.start, ctx.ausklang
+    pcs = ctx.pcs(0)
+    noten = []
+    flaeche = next((s for s in st["spuren"] if s["art"] == "flaeche"), None)
+    lage = flaeche["lage"] if flaeche else (52, 71)
+    laut_f = (flaeche or {}).get("laut", 0.2)
+    for ton in _voicing(pcs, lage, 4, None):
+        noten.append(Note(t0, ton, lang, "flaeche", laut_f * 1.05, "flaeche", 0.0, 0.5))
+    noten.append(Note(t0, _bass_ton(pcs[0]), lang, "bass", 0.75, "bass", 0.0, 0.05))
+    glanz = st["glanz"]
+    toene = [x for x in range(67, 90) if x % 12 in pcs][:4]
+    for k, ton in enumerate(toene):
+        dt = 0.07 * k
+        noten.append(Note(t0 + dt, ton, max(0.2, lang - dt), glanz, 0.22 - 0.02 * k, "glanz",
+                          (-0.25, -0.08, 0.08, 0.25)[k], 0.55))
+    for spur in st["spuren"]:
+        if spur["art"] == "schlag" and spur["instrument"] in ("kick", "schellen") and _muster(spur, letzter.ausbau):
+            noten.append(Note(t0, TROMMELN[spur["instrument"]], 0.1, spur["instrument"], spur["laut"] * 0.85,
+                              "schlagzeug", spur.get("pan", 0.0), spur.get("hall", 0.2)))
+    return noten
+
+
+def _menschlich(noten: list, takte: list, rng: random.Random) -> list:
+    """Ganz kleine Schwankungen in Zeit und Stärke – klingt weniger nach Maschine (bleibt fest pro Seed)."""
+    ende_letzter = takte[-1].start
+    out = []
+    for n in noten:
+        if n.zeit >= ende_letzter - 1e-6:
+            out.append(n)
+            continue
+        streu = 0.0015 if n.rolle == "schlagzeug" else 0.003
+        dt = max(-2 * streu, min(2 * streu, rng.gauss(0.0, streu)))
+        st = n.staerke * max(0.9, min(1.1, 1.0 + rng.gauss(0.0, 0.04)))
+        out.append(n._replace(zeit=max(0.0, n.zeit + dt), staerke=st))
+    return out
+
+
+def noten(stimmung: str, dauer: float, seed=STANDARD_SEED) -> list:
+    """Alle Noten: [Note(zeit, ton, laenge, instrument, staerke, rolle, pan, hall)], nach Zeit sortiert."""
+    return plan(stimmung, dauer, seed).noten
+
+
+# ------------------------------------------------------------------------------------------------ Klang
+def _huelle(n: int, angriff: int, halten: int, freigabe: int) -> np.ndarray:
+    """Weicher Anstieg (Kosinus), halten bis `halten`, dann Ausklingen (Kosinus) über `freigabe` Samples."""
+    e = np.ones(n)
+    a = max(1, min(angriff, n))
+    e[:a] = 0.5 - 0.5 * np.cos(np.pi * np.arange(a) / a)
+    if halten < n:
+        r = max(1, freigabe)
+        k = min(r, n - halten)
+        e[halten:halten + k] *= 0.5 + 0.5 * np.cos(np.pi * np.arange(k) / r)
+        e[halten + k:] = 0.0
+    return e
+
+
+def _band_rauschen(n: int, seed: int, mitte: float, breite_okt: float) -> np.ndarray:
+    """Rauschen, auf ein Frequenzband um `mitte` (Hz) gefiltert (Gauß-Glocke über Oktaven)."""
+    rs = np.random.RandomState(seed)
+    x = rs.standard_normal(n)
+    spek = np.fft.rfft(x)
+    f = np.fft.rfftfreq(n, 1.0 / RATE)
+    okt = np.log2(np.maximum(f, 1.0) / mitte)
+    spek *= np.exp(-0.5 * (okt / breite_okt) ** 2)
+    y = np.fft.irfft(spek, n)
+    return y / max(1e-9, np.abs(y).max())
+
+
+class _Synth:
+    """Die Instrumente. Jeder Klang wird einmal berechnet und dann wiederverwendet (gleiche Note = gleicher Klang)."""
+
+    def __init__(self, st: dict):
+        self.st = st
+        self.cache = {}
+        self.tabellen = {}
+
+    def klang(self, inst: str, ton: int, laenge: float) -> np.ndarray:
+        n_ton = max(16, int(round(laenge * RATE)))
+        if inst in TROMMELN:
+            n_ton = 0
+        key = (inst, ton, n_ton)
+        if key not in self.cache:
+            self.cache[key] = getattr(self, "_" + inst)(ton, n_ton).astype(np.float32)
+        return self.cache[key]
+
+    # --- Zupfen: Karplus-Strong (Saite = Verzögerung + Dämpfung), im Frequenzbereich gelöst
+    def _zupf(self, midi: int, n_ton: int) -> np.ndarray:
+        hell = self.st.get("hell", 0.45)
+        key = ("zupf_roh", midi)
+        if key not in self.cache:
+            f = _hz(midi)
+            t60 = min(2.6, max(0.35, 1.5 * (196.0 / f) ** 0.45))
+            n = int(min(3.0, 1.25 * t60) * RATE)
+            p = RATE / f
+            m = int(math.ceil(p))
+            u = np.arange(m) / p
+            beta = 0.27
+            dreieck = np.where(u < beta, u / beta, (1 - u) / (1 - beta))
+            rs = np.random.RandomState(1000 + midi)
+            x = np.zeros(n)
+            x[:m] = dreieck - dreieck.mean() + 0.12 * rs.standard_normal(m)
+            spek = np.fft.rfft(x)
+            w = 2 * np.pi * np.arange(len(spek)) / n
+            a = 0.1 + 0.12 * (1 - hell)
+            g = (1 - 2 * a) + 2 * a * np.cos(w)
+            rho = 10 ** (-3.0 / (f * t60))
+            fc = 1400 + 3000 * hell
+            weich = 1.0 / (1.0 + (w * RATE / (2 * np.pi) / fc) ** 2)
+            y_spek = spek * weich / (1.0 - rho * g * np.exp(-1j * w * p))
+            y_spek[0] = 0
+            y = np.fft.irfft(y_spek, n)
+            y[: int(0.0015 * RATE)] *= np.linspace(0, 1, int(0.0015 * RATE))
+            self.cache[key] = y / max(1e-9, np.abs(y).max())
+        roh = self.cache[key]
+        n = min(len(roh), n_ton + int(0.08 * RATE))
+        return roh[:n] * _huelle(n, 1, n_ton, int(0.08 * RATE))
+
+    # --- Marimba: Grundton + 4-facher Oberton (schnell weg) + kurzer Anschlag
+    def _holz(self, midi: int, n_ton: int) -> np.ndarray:
+        f = _hz(midi)
+        tau = min(0.8, max(0.14, 0.5 * (262.0 / f) ** 0.7))
+        n = int(min(3.5, 5 * tau) * RATE)
+        t = np.arange(n) / RATE
+        y = np.sin(2 * np.pi * f * t) * np.exp(-t / tau)
+        y += 0.2 * np.sin(2 * np.pi * 3.93 * f * t + 0.3) * np.exp(-t / (0.18 * tau))
+        if 9.2 * f < 9000:
+            y += 0.05 * np.sin(2 * np.pi * 9.2 * f * t) * np.exp(-t / 0.012)
+        y *= _huelle(n, int(0.0015 * RATE), n, 1)
+        if n_ton + int(0.25 * RATE) < n:  # lange Pause danach: nach dem Ton sanft abdämpfen
+            y *= _huelle(n, 1, n_ton + int(0.25 * RATE), int(0.15 * RATE))
+        return y / max(1e-9, np.abs(y).max())
+
+    # --- Glocke / Celesta (FM): Modulator 4:1, Index klingt schnell ab → weiches „Ding“
+    def _fm(self, midi, n_ton, verh, index, t_index, t_ampl, nach):
+        f = _hz(midi)
+        n = int(min(n_ton / RATE + nach, 5 * t_ampl, 6.0) * RATE)
+        n = max(n, int(0.05 * RATE))
+        t = np.arange(n) / RATE
+        mod = index * np.exp(-t / t_index) * np.sin(2 * np.pi * verh * f * t)
+        y = np.sin(2 * np.pi * f * t + mod) * np.exp(-t / t_ampl)
+        y += 0.12 * np.sin(4 * np.pi * f * t) * np.exp(-t / (0.4 * t_ampl))
+        y *= _huelle(n, int(0.002 * RATE), max(1, n - int(0.25 * RATE)), int(0.25 * RATE))
+        return y / max(1e-9, np.abs(y).max())
+
+    def _glocke(self, midi: int, n_ton: int) -> np.ndarray:
+        f = _hz(midi)
+        return self._fm(midi, n_ton, 4.0, 0.9, 0.09, min(2.2, max(0.45, 1.1 * (523.0 / f) ** 0.5)), 0.5)
+
+    def _glas(self, midi: int, n_ton: int) -> np.ndarray:
+        f = _hz(midi)
+        return self._fm(midi, n_ton, 2.0, 0.55, 0.2, min(3.0, max(0.6, 1.6 * (523.0 / f) ** 0.5)), 0.8)
+
+    # --- Bass: weicher Grundton mit etwas 2. und 3. Teilton am Anfang
+    def _bass(self, midi: int, n_ton: int) -> np.ndarray:
+        f = _hz(midi)
+        n = n_ton + int(0.09 * RATE)
+        t = np.arange(n) / RATE
+        ph = 2 * np.pi * f * t
+        y = np.sin(ph) + 0.3 * np.sin(2 * ph) * np.exp(-t / 0.35) + 0.12 * np.sin(3 * ph) * np.exp(-t / 0.15)
+        y *= 0.78 + 0.22 * np.exp(-t / 0.3)
+        y *= _huelle(n, int(0.007 * RATE), n_ton, int(0.08 * RATE))
+        return y / max(1e-9, np.abs(y).max())
+
+    # --- Fläche: zwei leicht verstimmte, weiche Sägezähne (Wellentabelle) → links/rechts
+    def _tabelle(self, midi: int) -> np.ndarray:
+        if midi not in self.tabellen:
+            f = _hz(midi)
+            fc = 900 + 900 * self.st.get("hell", 0.45)
+            ph = 2 * np.pi * np.arange(4096) / 4096
+            tab = np.zeros(4096)
+            k = 1
+            while k * f < 8000:
+                tab += np.sin(k * ph) / k ** 1.15 / math.sqrt(1 + (k * f / fc) ** 4)
+                k += 1
+            self.tabellen[midi] = np.append(tab / np.abs(tab).max(), tab[0] / np.abs(tab).max())
+        return self.tabellen[midi]
+
+    def _flaeche(self, midi: int, n_ton: int) -> np.ndarray:
+        spur = next((s for s in self.st["spuren"] if s["art"] == "flaeche"), {})
+        angriff, freigabe = spur.get("angriff", 0.35), spur.get("freigabe", 0.9)
+        n = n_ton + int(freigabe * RATE)
+        tab = self._tabelle(midi)
+        f = _hz(midi)
+        out = np.zeros((n, 2))
+        rs = np.random.RandomState(500 + midi)
+        for k, cent in enumerate((-6.0, 6.0)):
+            phase = (rs.random_sample() + np.arange(n) * (f * 2 ** (cent / 1200) / RATE)) % 1.0
+            idx = phase * 4096
+            i0 = idx.astype(np.int64)
+            frac = idx - i0
+            v = tab[i0] * (1 - frac) + tab[i0 + 1] * frac
+            out[:, k] += 0.72 * v
+            out[:, 1 - k] += 0.28 * v
+        e = _huelle(n, int(min(angriff, max(0.05, n_ton / RATE * 0.5)) * RATE), n_ton, int(freigabe * RATE))
+        t = np.arange(n) / RATE
+        e *= 1.0 + 0.04 * np.sin(2 * np.pi * 0.23 * t + midi)
+        return out * e[:, None] / 2.0
+
+    # --- Schlagzeug (alles weich, kurz, ohne harte Spitzen)
+    def _kick(self, _ton, _n) -> np.ndarray:
+        n = int(0.42 * RATE)
+        t = np.arange(n) / RATE
+        phase = 2 * np.pi * (46 * t + 64 * 0.035 * (1 - np.exp(-t / 0.035)))
+        y = np.sin(phase) * np.exp(-t / 0.2)
+        y += 0.06 * _band_rauschen(n, 36, 1200, 0.8) * np.exp(-t / 0.004)
+        y *= _huelle(n, int(0.002 * RATE), n, 1)
+        return y / np.abs(y).max()
+
+    def _klatsch(self, _ton, _n) -> np.ndarray:
+        n = int(0.25 * RATE)
+        t = np.arange(n) / RATE
+        r = _band_rauschen(n, 39, 1100, 0.6)
+        e = np.zeros(n)
+        for k, (dt, a) in enumerate(((0.0, 0.8), (0.009, 0.9), (0.018, 1.0))):
+            tt = np.maximum(0.0, t - dt)
+            e += a * (t >= dt) * np.exp(-tt / (0.007 if k < 2 else 0.05))
+        y = r * e * _huelle(n, int(0.001 * RATE), n, 1)
+        return y / np.abs(y).max()
+
+    def _schnips(self, _ton, _n) -> np.ndarray:
+        n = int(0.12 * RATE)
+        t = np.arange(n) / RATE
+        y = _band_rauschen(n, 37, 2200, 0.5) * np.exp(-t / 0.012)
+        y += 0.35 * np.sin(2 * np.pi * 1750 * t) * np.exp(-t / 0.018)
+        y *= _huelle(n, int(0.0008 * RATE), n, 1)
+        return y / np.abs(y).max()
+
+    def _shaker(self, _ton, _n) -> np.ndarray:
+        n = int(0.14 * RATE)
+        t = np.arange(n) / RATE
+        y = _band_rauschen(n, 70, 6500, 0.55) * np.exp(-t / 0.035)
+        y *= _huelle(n, int(0.008 * RATE), n, 1)
+        return y / np.abs(y).max()
+
+    def _schellen(self, _ton, _n) -> np.ndarray:
+        n = int(0.3 * RATE)
+        t = np.arange(n) / RATE
+        y = np.zeros(n)
+        for dt, a in ((0.0, 1.0), (0.007, 0.6), (0.015, 0.35)):
+            tt = np.maximum(0.0, t - dt)
+            an = t >= dt
+            for k, fr in enumerate((4100, 5300, 6700, 7900, 9200)):
+                y += an * a * np.sin(2 * np.pi * fr * tt + k) * np.exp(-tt / 0.07) / (1 + 0.3 * k)
+        y += 0.4 * _band_rauschen(n, 83, 7000, 0.5) * np.exp(-t / 0.02)
+        y *= _huelle(n, int(0.001 * RATE), n, 1)
+        return y / np.abs(y).max()
+
+    def _tick(self, ton, _n) -> np.ndarray:
+        n = int(0.1 * RATE)
+        t = np.arange(n) / RATE
+        fr = 1250.0 if ton == TROMMELN["tick"] else 950.0
+        y = np.sin(2 * np.pi * fr * t) * np.exp(-t / 0.018) + 0.2 * np.sin(2 * np.pi * 2.7 * fr * t) * np.exp(-t / 0.006)
+        y *= _huelle(n, int(0.001 * RATE), n, 1)
+        return y / np.abs(y).max()
+
+    def _tom(self, _ton, _n) -> np.ndarray:
+        n = int(0.6 * RATE)
+        t = np.arange(n) / RATE
+        phase = 2 * np.pi * (92 * t + 92 * 0.25 * 0.06 * (1 - np.exp(-t / 0.06)))
+        y = np.sin(phase) * np.exp(-t / 0.28) + 0.15 * _band_rauschen(n, 45, 400, 0.7) * np.exp(-t / 0.03)
+        y *= _huelle(n, int(0.002 * RATE), n, 1)
+        return y / np.abs(y).max()
+
+
+def _hall_ir(nachhall: float, seed: int) -> np.ndarray:
+    """Eigene, berechnete Raumantwort (Stereo): Rauschen, das ausklingt – Höhen schneller als Tiefen."""
+    n = int(min(3.2, 1.15 * nachhall) * RATE)
+    rs = np.random.RandomState(seed)
+    t = np.arange(n) / RATE
+    lang = rs.standard_normal((n, 2)) * (10 ** (-3 * t / nachhall))[:, None]
+    kurz = rs.standard_normal((n, 2)) * (10 ** (-3 * t / (0.45 * nachhall)))[:, None]
+    f = np.fft.rfftfreq(n, 1.0 / RATE)
+    tief = 1.0 / np.sqrt(1 + (f / 2500.0) ** 4)
+    hoch = np.sqrt(np.maximum(0.0, 1 - tief ** 2)) / np.sqrt(1 + (f / 9000.0) ** 2)
+    ir = np.fft.irfft(np.fft.rfft(lang, axis=0) * tief[:, None] + np.fft.rfft(kurz, axis=0) * hoch[:, None], n, axis=0)
+    a = int(0.006 * RATE)
+    ir[:a] *= np.linspace(0, 1, a)[:, None]
+    ir = np.vstack([np.zeros((int(0.016 * RATE), 2)), ir])
+    return ir / np.sqrt((ir ** 2).sum(axis=0) + 1e-12)
+
+
+def _eq_kurve(f: np.ndarray) -> np.ndarray:
+    """Platz für die Stimme: Tiefstes weg, 1–4 kHz leicht abgesenkt (Mitte -4 dB bei 2 kHz), Höhen weicher."""
+    x = f / 35.0
+    g = x ** 2 / np.sqrt(1 + x ** 4)
+    okt = np.log2(np.maximum(f, 1.0) / 2000.0)
+    g_db = -4.0 * np.exp(-0.5 * (okt / 0.9) ** 2)
+    g_db += -5.0 / (1 + np.exp(-4 * np.log2(np.maximum(f, 1.0) / 9000.0)))
+    return g * 10 ** (g_db / 20)
+
+
+# ------------------------------------------------------------------------------------------------ Lautheit, Spitzen
+_K1 = ((1.53512485958697, -2.69169618940638, 1.19839281085285), (1.0, -1.69065929318241, 0.73248077421585))
+_K2 = ((1.0, -2.0, 1.0), (1.0, -1.99004745483398, 0.99007225036621))
+
+
+def _k_filter(x: np.ndarray) -> np.ndarray:
+    """K-Bewertung nach ITU-R BS.1770 (48 kHz), als Frequenzgang auf das ganze Signal."""
+    n = len(x)
+    nfft = _fft_laenge(n + RATE // 2)
+    z = np.exp(-2j * np.pi * np.arange(nfft // 2 + 1) / nfft)
+    h = np.ones_like(z)
+    for b, a in (_K1, _K2):
+        h *= (b[0] + b[1] * z + b[2] * z * z) / (a[0] + a[1] * z + a[2] * z * z)
+    return np.fft.irfft(np.fft.rfft(x, nfft, axis=0) * h[:, None], nfft, axis=0)[:n]
+
+
+def _block_energie(y: np.ndarray, block: int, hop: int) -> np.ndarray:
+    cs = np.concatenate([np.zeros((1, y.shape[1])), np.cumsum(y * y, axis=0)])
+    starts = np.arange(0, len(y) - block + 1, hop)
+    return ((cs[starts + block] - cs[starts]) / block).sum(axis=1)
+
+
+def lautheit(x) -> float:
+    """Integrierte Lautheit in LUFS (ITU-R BS.1770-4: K-Filter, 400-ms-Blöcke, absolutes + relatives Gate)."""
+    x = np.asarray(x, dtype=np.float64)
+    x = x[:, None] if x.ndim == 1 else x
+    y = _k_filter(x)
+    block, hop = int(0.4 * RATE), int(0.1 * RATE)
+    if len(y) < block:
+        z = np.array([(y * y).mean(axis=0).sum()])
+    else:
+        z = _block_energie(y, block, hop)
+    lk = -0.691 + 10 * np.log10(np.maximum(z, 1e-30))
+    z = z[lk > -70]
+    if not len(z):
+        return -math.inf
+    rel = -0.691 + 10 * math.log10(z.mean()) - 10
+    z = z[-0.691 + 10 * np.log10(z) > rel]
+    return -0.691 + 10 * math.log10(z.mean())
+
+
+def kurzzeit_lautheit(x, fenster: float = 3.0, schritt: float = 0.5) -> np.ndarray:
+    """Lautheit (LUFS) in gleitenden Fenstern (Standard 3 s wie „short-term“), alle `schritt` Sekunden."""
+    x = np.asarray(x, dtype=np.float64)
+    x = x[:, None] if x.ndim == 1 else x
+    y = _k_filter(x)
+    block, hop = int(fenster * RATE), int(schritt * RATE)
+    if len(y) < block:
+        return np.array([])
+    return -0.691 + 10 * np.log10(np.maximum(_block_energie(y, block, hop), 1e-30))
+
+
+def _zwischenwerte(x: np.ndarray) -> list:
+    """Werte zwischen den Abtastpunkten (4-fach überabgetastet, Fenster-sinc mit 16 Stützstellen)."""
+    out = []
+    j = np.arange(-7, 9)
+    for phi in (0.25, 0.5, 0.75):
+        c = np.sinc(phi - j) * (0.5 + 0.5 * np.cos(np.pi * (phi - j) / 8.5))
+        c /= c.sum()
+        out.append(np.stack([np.convolve(x[:, k], c[::-1], mode="full")[8:8 + len(x)] for k in range(x.shape[1])],
+                            axis=1))
+    return out
+
+
+def echte_spitze(x) -> float:
+    """Höchste Spitze in dBFS inkl. Zwischenwerten (wie „true peak“)."""
+    x = np.asarray(x, dtype=np.float64)
+    x = x[:, None] if x.ndim == 1 else x
+    s = max([np.abs(x).max()] + [np.abs(z).max() for z in _zwischenwerte(x)])
+    return 20 * math.log10(max(s, 1e-12))
+
+
+def _gleit_min(x: np.ndarray, w: int) -> np.ndarray:
+    """Minimum über ein zentriertes Fenster der Breite w (ungerade) in O(n) (van Herk / Gil-Werman)."""
+    h = w // 2
+    n = len(x)
+    p = np.concatenate([np.full(h, np.inf), x, np.full(h, np.inf)])
+    m = -(-len(p) // w) * w
+    p = np.concatenate([p, np.full(m - len(p) + w, np.inf)])
+    bl = p.reshape(-1, w)
+    vor = np.minimum.accumulate(bl, axis=1).ravel()
+    rueck = np.minimum.accumulate(bl[:, ::-1], axis=1)[:, ::-1].ravel()
+    i = np.arange(n)
+    return np.minimum(rueck[i], vor[i + w - 1])
+
+
+def _begrenzer(x: np.ndarray, grenze: float) -> np.ndarray:
+    """Weicher Spitzenbegrenzer mit Vorausschau: senkt nur kurz um die seltenen Spitzen herum ab."""
+    huelle = np.abs(x).max(axis=1)
+    for z in _zwischenwerte(x):
+        huelle = np.maximum(huelle, np.abs(z).max(axis=1))
+    noetig = np.minimum(0.0, 20 * np.log10(grenze / np.maximum(huelle, 1e-12)))
+    if noetig.min() >= 0:
+        return x
+    h = int(0.002 * RATE)
+    g = _gleit_min(noetig, 2 * h + 1)
+    idx = np.arange(len(g), dtype=np.float64)
+    a = 6.0 / (0.004 * RATE)       # vorausschauend: 6 dB in 4 ms
+    g = np.minimum.accumulate((g + a * idx)[::-1])[::-1] - a * idx
+    r = 6.0 / (0.15 * RATE)        # zurück: 6 dB in 150 ms
+    g = np.minimum.accumulate(g - r * idx) + r * idx
+    k = np.ones(h + 1) / (h + 1)   # Ecken runden (bleibt unter dem Nötigen, dank Halten)
+    g = np.convolve(np.concatenate([np.full(h, g[0]), g, np.full(h, g[-1])]), k, mode="same")[h:h + len(g)]
+    return x * (10 ** (g / 20))[:, None]
+
+
+def _normalisieren(y: np.ndarray) -> np.ndarray:
+    lk = lautheit(y)
+    if not math.isfinite(lk):
+        return y
+    y = y * 10 ** ((ZIEL_LUFS - lk) / 20)
+    grenze = 10 ** (SPITZE_DB / 20)
+    lauter = True
+    for _ in range(4):
+        y = _begrenzer(y, grenze)
+        korr = ZIEL_LUFS - lautheit(y)
+        lauter = False
+        if abs(korr) < 0.05:
+            break
+        y = y * 10 ** (korr / 20)
+        lauter = korr > 0
+        if not lauter:
+            break
+    if lauter:
+        y = _begrenzer(y, grenze)
+    return y
+
+
+# ------------------------------------------------------------------------------------------------ Erzeugen
+def _rendern(p: Plan) -> np.ndarray:
+    st = STIMMUNGEN[p.stimmung]
+    n = int(round(p.dauer * RATE))
+    synth = _Synth(st)
+    trocken = np.zeros((n, 2))
+    hall = np.zeros((n, 2))
+    for note in p.noten:
+        sig = synth.klang(note.instrument, note.ton, note.laenge)
+        s0 = int(round(note.zeit * RATE))
+        if s0 >= n:
+            continue
+        e0 = min(n, s0 + len(sig))
+        teil = sig[: e0 - s0]
+        winkel = (max(-1.0, min(1.0, note.pan)) + 1) * math.pi / 4
+        gl, gr = math.cos(winkel) * math.sqrt(2) * note.staerke, math.sin(winkel) * math.sqrt(2) * note.staerke
+        if teil.ndim == 2:
+            trocken[s0:e0, 0] += teil[:, 0] * gl
+            trocken[s0:e0, 1] += teil[:, 1] * gr
+            if note.hall:
+                hall[s0:e0, 0] += teil[:, 0] * (gl * note.hall)
+                hall[s0:e0, 1] += teil[:, 1] * (gr * note.hall)
+        else:
+            trocken[s0:e0, 0] += teil * gl
+            trocken[s0:e0, 1] += teil * gr
+            if note.hall:
+                hall[s0:e0, 0] += teil * (gl * note.hall)
+                hall[s0:e0, 1] += teil * (gr * note.hall)
+    nachhall, nass = st["hall"]
+    ir = _hall_ir(nachhall, _zahl("hall", p.stimmung) % (2 ** 32))
+    nfft = _fft_laenge(n + len(ir))
+    eq = _eq_kurve(np.fft.rfftfreq(nfft, 1.0 / RATE))
+    y = np.empty((n, 2))
+    for k in range(2):
+        spek = np.fft.rfft(trocken[:, k], nfft)
+        spek += np.fft.rfft(hall[:, k], nfft) * np.fft.rfft(ir[:, k], nfft) * (nass * 4.0)
+        y[:, k] = np.fft.irfft(spek * eq, nfft)[:n]
+    del trocken, hall
+    # Ausblenden am Ende, ganz kurz einblenden am Anfang (kein Knacken)
+    aus = min(int(AUSBLENDEN * RATE), int(0.6 * n))
+    if aus > 1:
+        y[n - aus:] *= (0.5 + 0.5 * np.cos(np.pi * np.arange(aus) / (aus - 1)))[:, None]
+    ein = min(int(0.003 * RATE), n)
+    y[:ein] *= np.linspace(0, 1, ein)[:, None]
+    return _normalisieren(y)
+
+
+def erzeuge_musik(stimmung: str, dauer: float, seed=STANDARD_SEED) -> np.ndarray:
+    """Musik als numpy-Array (n, 2) float32, 48000 Hz, n = round(dauer * 48000); etwa -20 LUFS, Spitzen <= -3 dBFS."""
+    p = plan(stimmung, dauer, seed)
+    y = _rendern(p)
+    return np.ascontiguousarray(y, dtype=np.float32)
+
+
+def schreibe_wav(pfad, ton: np.ndarray):
+    """WAV, 16 Bit, Stereo, 48000 Hz (nur Standardbibliothek)."""
+    ton = np.asarray(ton)
+    ton = ton[:, None] if ton.ndim == 1 else ton
+    pcm = np.clip(np.round(ton * 32767.0), -32768, 32767).astype("<i2")
+    with wave.open(str(pfad), "wb") as w:
+        w.setnchannels(ton.shape[1])
+        w.setsampwidth(2)
+        w.setframerate(RATE)
+        w.writeframes(pcm.tobytes())
+
+
+def zahl_de(x: float, stellen: int = 1) -> str:
+    return f"{x:.{stellen}f}".replace(".", ",")
