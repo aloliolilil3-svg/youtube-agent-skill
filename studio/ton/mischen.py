@@ -27,11 +27,11 @@ Wort-Schutz (wenn die Stimme mitgegeben wird): Wo sie spricht, wird der Sprachba
 Geräuschs, Teppichs und der Musik so weit leiser, dass er mindestens 15 dB unter der Sprache ringsum bleibt
 (Mittel ihrer Sprech-Rahmen über 0,5 s; das Geräusch gemittelt über 0,25 s). Mit diesem Abstand geht laut
 Sprachverständlichkeits-Index (ANSI S3.5: Sprache reicht 15 dB unter ihr Mittel) nichts verloren; so viel Abstand
-empfiehlt auch ANSI S12.60 für Kinder. An Wortanfängen gilt zusätzlich: in den ersten Lauten (50 ms davor bis
-120 ms danach) mindestens 9 dB Abstand, und ein kurzer Schlag kommt einer deutlich gesprochenen Silbe (50 ms) nie
-näher als 6 dB – vorausschauend, sofort runter, in 0,15 s wieder hoch. Glanz und Tiefe des Geräuschs bleiben, in Sprechpausen
-klingt es voll. Geräusche gehen beim Mischen sonst nicht weiter zurück; Teppiche und Musik dazu noch etwa 4–5 dB
-unter der Stimme (Ducking, Musik dann rund 20 LU unter der Stimme).
+empfiehlt auch ANSI S12.60 für Kinder. An Wortanfängen (auch nach kurzen Pausen ab 50 ms) gilt zusätzlich: in den
+ersten Lauten (50 ms davor bis 120 ms danach) mindestens 9 dB Abstand, und ein kurzer Schlag kommt einer deutlich
+gesprochenen Silbe (50 ms) nie näher als 6 dB – vorausschauend, sofort runter, in 0,15 s wieder hoch. Glanz und
+Tiefe des Geräuschs bleiben, in Sprechpausen klingt es voll. Geräusche gehen beim Mischen sonst nicht weiter zurück;
+Teppiche und Musik dazu noch etwa 4–5 dB unter der Stimme (Ducking, Musik dann rund 20 LU unter der Stimme).
 
 Alles ist eigener Ton: Die Klänge rechnet studio/ton/geraeusche.py aus, die Musik studio/ton/musik.py – nichts wird
 geladen oder aufgenommen. Gleicher Plan + gleiche Dauer + gleiche Stimme = bitgleiche Spuren.
@@ -63,7 +63,7 @@ STAERKE_BEZUG = 0.5        # staerke aus dem Ton-Plan, bei der genau ABSTAND gil
 STAERKE_DB = 15.0          # dB je Zehnerpotenz: 0.35 → -2,3 dB, 0.7 → +2,2 dB, 0.85 → +3,5 dB
 MAX_SPITZE_DB = -6.0       # lauteste Stelle eines einzelnen Geräuschs bei staerke STAERKE_BEZUG …
 HART_SPITZE_DB = -3.0      # … mit der staerke höher, aber nie über diese Grenze (Endstufe: -1,5 dB)
-KAUM_HOERBAR_LU = -20.0    # Geräusch nach dem Wort-Schutz so weit unter der Stimme: Hinweis „kaum hörbar“
+KAUM_HOERBAR_LU = -24.0    # Geräusch nach dem Wort-Schutz so weit unter der Stimme: Hinweis „kaum hörbar“
 TEPPICH_ABSTAND = -20.0    # Teppiche (integriert) unter der Stimme, bei staerke TEPPICH_BEZUG
 TEPPICH_BEZUG = 0.4
 MUSIK_ABSTAND = -13.5      # Musik (integriert) unter der Stimme, vor dem Ducking (beim Sprechen dann ≈ 20 LU)
@@ -83,7 +83,8 @@ VORAUS = 0.03              # so viele Sekunden vorher wird es schon leiser
 ANSATZ = (0.05, 0.12)      # Wortanfang: von 50 ms davor bis 120 ms danach …
 ANSATZ_DB = 9.0            # … mindestens so viel Abstand (ohne Ducking – das greift dort noch kaum)
 ANSATZ_MAX_DB = 30.0
-ANSATZ_SCHWELLE_DB = -28.0  # Wortanfang = Stimme steigt über (laute Stellen − 28 dB) nach mindestens 80 ms darunter
+ANSATZ_SCHWELLE_DB = -28.0  # Wortanfang = Stimme steigt über (laute Stellen − 28 dB) nach mindestens …
+ANSATZ_STILLE = 0.05       # … so vielen Sekunden darunter (auch nach kurzen Pausen zwischen Wörtern)
 GLAETTEN = 0.05            # Energie über 50 ms gemittelt (etwa ein Laut)
 SPRACHBAND = (300.0, 4000.0)
 FEIN = 0.01                # Raster (s)
@@ -237,9 +238,9 @@ class _Stimme:
         summe = _glatt(self.e * self.aktiv, SCHUTZ_BEZUG)
         anteil = _glatt(self.aktiv.astype(float), SCHUTZ_BEZUG)
         self.bezug = np.where(anteil > 1e-6, summe / np.maximum(anteil, 1e-6), self.e)
-        # Wortanfang: die Stimme steigt über die Schwelle, nachdem sie mindestens 80 ms darunter war
+        # Wortanfang: die Stimme steigt über die Schwelle, nachdem sie mindestens ANSATZ_STILLE s darunter war
         ueber = self.roh > (np.percentile(self.roh, 90) if len(self.roh) else 0.0) * 10 ** (ANSATZ_SCHWELLE_DB / 10)
-        still = round(0.08 / FEIN)
+        still = round(ANSATZ_STILLE / FEIN)
         self.ansaetze = [k for k in range(1, len(ueber)) if ueber[k] and not ueber[max(0, k - still):k].any()]
 
     def huelle(self, x: np.ndarray, i: int) -> np.ndarray:

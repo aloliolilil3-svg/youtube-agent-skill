@@ -378,10 +378,11 @@ function sternTextur() {
     x.closePath(); x.fill();
   });
 }
-function auraTextur() {
-  return canvasTextur('012|aura', 128, 128, (x, b, h) => {
+function bodenTextur() {
+  return canvasTextur('012|bodenglanz', 128, 128, (x, b, h) => {
     const g = x.createRadialGradient(64, 64, 0, 64, 64, 63);
-    g.addColorStop(0, 'rgba(255,255,255,0.9)'); g.addColorStop(0.35, 'rgba(255,255,255,0.35)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+    g.addColorStop(0, 'rgba(255,255,255,0.3)'); g.addColorStop(0.45, 'rgba(255,255,255,0.22)');
+    g.addColorStop(0.72, 'rgba(255,255,255,0.95)'); g.addColorStop(0.8, 'rgba(255,255,255,0.4)'); g.addColorStop(1, 'rgba(255,255,255,0)');
     x.fillStyle = g; x.fillRect(0, 0, b, h);
   });
 }
@@ -408,13 +409,13 @@ function baueAlterteile(a, fig, haarHex) {
   const haenge = (mesh, h, x, y, z) => { const g = new THREE.Group(); mesh.position.y = -h / 2; g.add(mesh); g.position.set(x, y, z); bart.add(g); return g; };
   const kasten = (b, h, t, rund) => kiste(b, h, t, '#ffffff', { rund: Math.min(rund, b / 2 - 0.001, h / 2 - 0.001, t / 2 - 0.001), material: bartMat });
   const hK = 0.25 * K.h;
-  const kinn = haenge(kasten(K.b * 0.66, hK, 0.15 * kk, 0.05 * kk), hK, 0, K.mitte - 0.33 * K.h, zv - 0.03 * kk);
-  const hW = 0.44 * K.h;
-  const wangen = [-1, 1].map((sg) => haenge(kasten(0.15 * K.b, hW, 0.17 * kk, 0.04 * kk), hW, sg * (K.b / 2 - 0.065 * K.b), K.mitte - 0.12 * K.h, zv - 0.055 * kk));
+  const kinn = haenge(kasten(K.b * 0.8, hK, 0.15 * kk, 0.05 * kk), hK, 0, K.mitte - 0.33 * K.h, zv - 0.03 * kk);
+  const hW = 0.4 * K.h;
+  const wangen = [-1, 1].map((sg) => haenge(kasten(0.15 * K.b, hW, 0.17 * kk, 0.04 * kk), hW, sg * (K.b / 2 - 0.07 * K.b), K.mitte - 0.06 * K.h, zv - 0.055 * kk));
   const hKo = 0.3 * K.h;
   const kot = [-1, 1].map((sg) => haenge(kasten(0.075 * kk, hKo, K.t * 0.42, 0.025 * kk), hKo, sg * (K.b / 2 + 0.004), K.mitte + 0.14 * K.h, K.t * 0.17));
   const hL = 0.42 * kk;
-  const lang = haenge(trapez(K.b * 0.6, 0.14 * kk, K.b * 0.2, 0.09 * kk, hL, bartMat), hL, 0, K.mitte - 0.33 * K.h - hK + 0.04 * kk, zv - 0.035 * kk);
+  const lang = haenge(trapez(K.b * 0.74, 0.14 * kk, K.b * 0.2, 0.09 * kk, hL, bartMat), hL, 0, K.mitte - 0.33 * K.h - hK + 0.04 * kk, zv - 0.035 * kk);
 
   // 3) Gehstock (am Körper-Ursprung; jedes Bild unter die rechte Hand gestellt, steht senkrecht auf dem Boden)
   const holz = material('#7a4a26', { rau: 0.55 });
@@ -434,9 +435,11 @@ function baueAlterteile(a, fig, haarHex) {
   sternMat.color.set('#ffd36a').multiplyScalar(2.2);
   const sterne = [];
   for (let i = 0; i < 42; i++) { const sp = new THREE.Sprite(sternMat); sp.renderOrder = 6; glanzG.add(sp); sterne.push(sp); }
-  const auraMat = new THREE.SpriteMaterial({ map: auraTextur(), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false });
-  auraMat.color.set('#ffc94a');
-  const aura = new THREE.Sprite(auraMat); aura.renderOrder = 5; glanzG.add(aura);
+  // Glanzkreis auf dem Boden (flach, schneidet die Figur nicht)
+  const bodenMat = new THREE.MeshBasicMaterial({ map: bodenTextur(), transparent: true, depthWrite: false, fog: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 });
+  bodenMat.color.set('#ffcc3a').multiplyScalar(1.5);
+  const boden = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), bodenMat);
+  boden.rotation.x = -PI / 2; boden.position.y = 0.02; boden.renderOrder = 4; boden.userData.keine_verdeckung = true; glanzG.add(boden);
 
   let stockK = 0, glanzW = 0, glanzArt = 0;
   return {
@@ -497,9 +500,8 @@ function baueAlterteile(a, fig, haarHex) {
           sp.scale.setScalar(((0.05 + 0.08 * ((i * 7) % 5) / 4) * s * 1.7 * Math.sin(PI * u) * funkeln) + 1e-4);
         }
         sternMat.opacity = glanzW;
-        aura.position.set(0, H * 0.55, 0);
-        aura.scale.setScalar(H * (1.3 + 0.08 * Math.sin(t * 6)));
-        auraMat.opacity = Math.min(1, (glanzArt ? 0.42 : 0.3) * glanzW);
+        boden.scale.setScalar(m.breite * (1.7 + 0.12 * Math.sin(t * 6)) * (glanzArt ? 1.15 : 1));
+        bodenMat.opacity = Math.min(1, (glanzArt ? 0.75 : 0.55) * glanzW);
       }
     },
   };

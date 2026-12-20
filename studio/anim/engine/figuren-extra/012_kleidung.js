@@ -74,6 +74,38 @@ registriereFrisur({
   },
 });
 
+// ---------------------------------------------------------------- Frisur „zauselkranz“ (Uhrmacher)
+// Büschel: [Seite (±1 = links/rechts, 0 = hinten), x/z-Versatz, y unter der Kopfoberkante (× Skala), b, h, t, rx, rz]
+const ZAUSEL = [
+  [1, 0.0, 0.16, 0.13, 0.12, 0.14, 0.1, -0.75], [1, -0.12, 0.21, 0.12, 0.11, 0.13, -0.3, -1.05], [1, 0.1, 0.24, 0.1, 0.1, 0.11, 0.35, -0.5],
+  [-1, 0.0, 0.16, 0.13, 0.12, 0.14, 0.1, 0.75], [-1, -0.12, 0.21, 0.12, 0.11, 0.13, -0.3, 1.05], [-1, 0.1, 0.24, 0.1, 0.1, 0.11, 0.35, 0.5],
+  [0, -0.12, 0.2, 0.13, 0.12, 0.12, -0.7, 0.3], [0, 0.12, 0.22, 0.12, 0.11, 0.12, -0.8, -0.35],
+];
+registriereFrisur({
+  name: 'zauselkranz', aliase: ['professor', 'zausel'],
+  beschreibung: 'Glatze oben, darunter ein Kranz aus zerzausten Büscheln, die über den Ohren abstehen, und ein einzelnes Härchen obenauf – Uhrmacher, Erfinder, Professor.',
+  baue: (c, o) => {
+    const k = o.kopf, f = o.farbe, kk = k.h / 0.52, ob = oben(k);
+    const mats = [material(f, { rau: 0.8 }), material(hellig(f, -0.1), { rau: 0.8 })];
+    const teile = [];
+    const stueck = (b, h, t, ton = 0, rund = 0.035) => kiste(b, h, t, f, { rund: Math.min(rund * kk, b / 2 - 0.001, h / 2 - 0.001, t / 2 - 0.001), material: mats[ton] });
+    const hinten = stueck(k.b + 0.04 * kk, k.h * 0.42, 0.09 * kk, 0, 0.04); hinten.position.set(0, ob - k.h * 0.31, -k.t / 2 - 0.01 * kk); teile.push(hinten);
+    for (const sg of [-1, 1]) {
+      const sd = stueck(0.08 * kk, k.h * 0.3, k.t * 0.6, 0, 0.03); sd.position.set(sg * (k.b / 2 + 0.016 * kk), ob - k.h * 0.36, -k.t * 0.17); teile.push(sd);
+    }
+    for (const [sg, v, y, b, h, t, rx, rz] of ZAUSEL) {
+      const q = stueck(b * kk, h * kk, t * kk, sg === 0 ? 1 : 0);
+      if (sg === 0) q.position.set(v * k.b * 1.6, ob - y * kk, -k.t / 2 - 0.05 * kk);
+      else q.position.set(sg * (k.b / 2 + 0.06 * kk), ob - y * kk, -0.05 * kk + v * k.t);
+      q.rotation.set(rx, 0, rz); teile.push(q);
+    }
+    // ein einzelnes Härchen auf der Glatze
+    const h1 = stueck(0.028 * kk, 0.1 * kk, 0.028 * kk, 0, 0.012); h1.position.set(0.02 * kk, ob + 0.045 * kk, 0.02 * kk); h1.rotation.z = -0.35; teile.push(h1);
+    const h2 = stueck(0.026 * kk, 0.06 * kk, 0.026 * kk, 0, 0.012); h2.position.set(-0.012 * kk, ob + 0.11 * kk, 0.02 * kk); h2.rotation.z = 0.7; teile.push(h2);
+    return gruppe(teile);
+  },
+});
+
 // ---------------------------------------------------------------- Kapuzenpulli
 registriereAccessoire({
   name: 'kapuzenpulli', aliase: ['hoodie'], ort: 'koerper',
@@ -194,8 +226,8 @@ registriereAccessoire({
   baue: (c, o) => {
     const k = o.kopf, kk = k.h / 0.52, f = o.haarfarbe || '#8c8f96';
     const mat = material(f, { rau: 0.95, map: bartTextur() });
-    const h = 0.24 * kk;
-    const tip = trapez(k.b * 0.32, 0.12 * kk, k.b * 0.07, 0.06 * kk, h, mat);
+    const h = 0.19 * kk;
+    const tip = trapez(k.b * 0.32, 0.12 * kk, k.b * 0.08, 0.06 * kk, h, mat);
     tip.position.set(0, k.mitte - 0.4 * k.h - h / 2 + 0.03 * kk, k.t / 2 - 0.025 * kk);
     tip.userData.haar = true;
     return gruppe(tip);

@@ -256,6 +256,17 @@ class MischerTest(unittest.TestCase):
         self.assertAlmostEqual(geraeusche.lautheit(sp.bett, integriert=True), -14.0 + mischen.MUSIK_ABSTAND, delta=1.0)
         self.assertFalse(sp.geraeusche.any())
 
+    def test_wortanfang_nach_kurzer_pause(self):
+        """Ein Wort nach nur 60 ms Pause ist auch ein Wortanfang: ein Geräusch, das genau dort einsetzt, bleibt in
+        den ersten Lauten mindestens ANSATZ_DB unter der Stimme (sonst verdeckt sein Anschlag den Konsonanten)."""
+        stimme = self.stimme(dauer=4.0, von=1.0, bis=3.0)
+        stimme[round(2.0 * RATE):round(2.06 * RATE)] = 0.0   # kurze Pause zwischen zwei Wörtern …
+        stimme[round(2.06 * RATE):round(2.18 * RATE)] *= 10 ** (-15 / 20)   # … dann leise erste Laute
+        sp = mischen.baue_spuren(plan([(2.06, "plopp", 1.0)], dauer=4.0), 4.0, -15.0, stimme=stimme)
+        v = band_energie(stimme, 2.01, 2.18, 300, 4000)
+        g = band_energie(sp.geraeusche, 2.01, 2.18, 300, 4000)
+        self.assertGreater(db(v) - db(g), mischen.ANSATZ_DB - 2.0)
+
     def test_musik_weicht_der_stimme_aus(self):
         """X2: Auch die Musik bekommt den Wort-Schutz – wo die Stimme spricht, bleibt sie im Sprachband im Mittel
         SCHUTZ_DB unter ihr (Glocken und Schellen von „festlich“ liegen genau dort); in der Pause klingt sie voll."""

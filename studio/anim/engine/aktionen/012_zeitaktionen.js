@@ -247,7 +247,7 @@ registriereAktion({
   maske: ['arm_r', 'arm_l', 'koerper', 'kopf'],
   pose(l, d, p) {
     const w = Math.sin(2 * PI * 2.4 * l);
-    const r = { arm_r: [-2.3, 0.42, 0.1 + 0.07 * w], koerper: [0.16, 0.1, 0], kopf: [0.08, 0.12, 0.1] };
+    const r = { arm_r: [-0.45, 0.1, -2.45 + 0.07 * w], koerper: [0.12, 0.1, 0.04], kopf: [0.06, 0.14, 0.12] };
     return p.hand === 'links' ? spiegel(r) : r;
   },
 });
