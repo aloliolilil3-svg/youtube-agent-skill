@@ -82,29 +82,32 @@ function baueWelpe(ctx, a) {
     for (const o of [band, oese, marke, rand]) o.castShadow = true;
   }
 
-  // 4) runde schwarze Kulleraugen: über die gezeichneten ovalen Augen malen (gleicher Cache-Schlüssel wie
-  //    gesichtsEbene → das Bild bleibt eine reine Funktion des Ausdrucks)
-  if (a.runde_augen !== false) {
-    const gesicht = kopfG.children.find((o) => o.isMesh && o.material && o.material.map && o.material.map.isCanvasTexture);
-    if (gesicht) {
-      const tex = gesicht.material.map, x = tex.image.getContext('2d');
-      const augenfarbe = hex(a.augenfarbe, '#120c0a');
-      const setzeGesicht = fig.setzeGesicht;
-      let letzter = '';
-      fig.setzeGesicht = (P0, t) => {
-        setzeGesicht(P0, t);
-        const P = quantisiereGesicht(P0);
-        const key = gesichtsSchluessel(P, P.traenen > 0.01 ? Math.floor(t * 30) : 0);
-        if (key === letzter) return;
-        letzter = key;
-        if (maleRundeAugen(x, P, augenfarbe)) tex.needsUpdate = true;
-      };
-    }
-  }
+  // 4) Gesicht: Schlappohren bleiben schlapp (das Aufstellen bei Staunen/Freude nur gedämpft), Brauen warm braun,
+  //    runde schwarze Kulleraugen – über das gezeichnete Gesicht gemalt, mit demselben Cache-Schlüssel wie
+  //    gesichtsEbene (das Bild bleibt eine reine Funktion des Ausdrucks)
+  const ohren = kopfG.children.filter((o) => o.userData.seite != null);
+  const gesicht = kopfG.children.find((o) => o.isMesh && o.material && o.material.map && o.material.map.isCanvasTexture);
+  const tex = gesicht ? gesicht.material.map : null, x = tex ? tex.image.getContext('2d') : null;
+  const augenfarbe = hex(a.augenfarbe, '#120c0a');
+  const braue = hellig(hex(a.ohren, '#5a3920'), 0.12);
+  const rund = a.runde_augen !== false;
+  const setzeGesicht = fig.setzeGesicht;
+  let letzter = '';
+  fig.setzeGesicht = (P0, t) => {
+    setzeGesicht(P0, t);
+    for (const og of ohren) { og.rotation.z *= 0.45; og.rotation.x = Math.min(og.rotation.x, 0.04) + 0.04 * Math.sin(t * 2.7 + og.userData.seite); }
+    if (!x) return;
+    const P = quantisiereGesicht(P0);
+    const key = gesichtsSchluessel(P, P.traenen > 0.01 ? Math.floor(t * 30) : 0);
+    if (key === letzter) return;
+    letzter = key;
+    maleWelpenGesicht(x, P, augenfarbe, braue, rund);
+    tex.needsUpdate = true;
+  };
   return fig;
 }
 
-const AUGE_X = 92, AUGE_Y = 236;
+const AUGE_X = 92, AUGE_Y = 236, BRAUE_Y = 152;
 
 function stern4(x, cx, cy, r) {
   x.beginPath();
@@ -116,28 +119,36 @@ function stern4(x, cx, cy, r) {
   x.closePath();
 }
 
-/** Runde schwarze Augen mit zwei Glanzpunkten über offene ovale Augen malen. true = etwas gemalt. */
-function maleRundeAugen(x, P, farbe) {
-  const form = P.augen_b && (P.augen_k || 0) > 0.5 ? P.augen_b : P.augen;
-  if (form !== 'oval' || P.auge_offen < 0.3) return false;
-  const g = P.auge_groesse * 1.08, off = Math.min(1.12, P.auge_offen);
+/** Brauen (warm braun) und runde schwarze Augen mit Glanzpunkten über das gezeichnete Gesicht malen. */
+function maleWelpenGesicht(x, P, farbe, braue, rund) {
   x.save();
+  x.lineCap = 'round';
+  // Brauen wie gesicht.js, nur in Fellbraun (deckt die hellen Standard-Brauen)
   for (const s of [-1, 1]) {
-    if (s > 0 && P.zwinkern > 0.5) continue;
-    const bx = 256 + s * AUGE_X + P.blick_x * 13, by = AUGE_Y - P.blick_y * 11;
-    const rx = 36 * g, ry = 40 * g * off;
-    x.fillStyle = farbe;
-    x.beginPath(); x.ellipse(bx, by, rx, ry, 0, 0, 2 * PI); x.fill();
-    if (P.glanz > 0) {
-      x.fillStyle = `rgba(255,255,255,${0.97 * P.glanz})`;
-      x.beginPath(); x.arc(bx + 12 * g, by - 14 * g * Math.min(1, off), 12 * g, 0, 2 * PI); x.fill();
-      x.beginPath(); x.arc(bx - 11 * g, by + 13 * g * Math.min(1, off), 5.5 * g, 0, 2 * PI); x.fill();
-    }
-    if (P.glitzer > 0.01) {
-      x.fillStyle = `rgba(255,255,255,${0.95 * P.glitzer})`;
-      stern4(x, bx + 13 * g, by - 6 * g, 16 * g); x.fill();
+    const bx = 256 + s * AUGE_X, by = BRAUE_Y - P.braue_hoehe * 24 - P.braue_schief * s * 13;
+    x.save(); x.translate(bx, by); x.rotate(0.48 * s * P.braue_winkel);
+    x.strokeStyle = braue; x.lineWidth = 15 * P.braue_dicke + 3;
+    x.beginPath(); x.moveTo(-31, 3); x.quadraticCurveTo(0, -6, 31, 3); x.stroke();
+    x.restore();
+  }
+  const form = P.augen_b && (P.augen_k || 0) > 0.5 ? P.augen_b : P.augen;
+  if (rund && form === 'oval' && P.auge_offen >= 0.3) {
+    const g = P.auge_groesse * 1.08, off = Math.min(1.12, P.auge_offen);
+    for (const s of [-1, 1]) {
+      if (s > 0 && P.zwinkern > 0.5) continue;
+      const bx = 256 + s * AUGE_X + P.blick_x * 13, by = AUGE_Y - P.blick_y * 11;
+      x.fillStyle = farbe;
+      x.beginPath(); x.ellipse(bx, by, 36 * g, 40 * g * off, 0, 0, 2 * PI); x.fill();
+      if (P.glanz > 0) {
+        x.fillStyle = `rgba(255,255,255,${0.97 * P.glanz})`;
+        x.beginPath(); x.arc(bx + 12 * g, by - 14 * g * Math.min(1, off), 12 * g, 0, 2 * PI); x.fill();
+        x.beginPath(); x.arc(bx - 11 * g, by + 13 * g * Math.min(1, off), 5.5 * g, 0, 2 * PI); x.fill();
+      }
+      if (P.glitzer > 0.01) {
+        x.fillStyle = `rgba(255,255,255,${0.95 * P.glitzer})`;
+        stern4(x, bx + 13 * g, by - 6 * g, 16 * g); x.fill();
+      }
     }
   }
   x.restore();
-  return true;
 }
