@@ -24,12 +24,13 @@ Ausführlicher Stand: `gehirn/stand.md` (Arbeitsgehirn).
 ## In Arbeit (Sitzung session_01B8m6HPwAJv48FDPWNzSCbg; Stand 20.12. 08:25 UTC, nach Limit-Pause 04:50–08:10)
 - Filme FERTIG gerendert: scratch/filme/010/short.mp4 (Atemwolken, 37,1 s), filme/011/short.mp4 (Geschenk),
   filme/anime-blitz-gegen-stein/short.mp4 (Kampf-Test). Noch ohne Endprüfung und ohne Geräusche.
-- LÄUFT: zusatz-videos (wf_c7627288-83d) – nur noch die Endprüfung pruefen:zusatz (kann neu rendern).
+- FERTIG 08:57: zusatz-videos (wf_c7627288-83d) – Endprüfung durch; 011 und Anime-Test neu gerendert (Kameras),
+  010 unverändert. Neue bild.mp4 von 011 (08:43) und Anime (08:51) – die Geräusche-Fassungen müssen daraus gemischt sein!
 - LÄUFT: ton-werkstatt (wf_66d60b16-d91) – Bau fertig (studio/ton/geraeusche.py, musik.py, studio/anim/toene.cjs,
   studio/ton/zuordnung.json); jetzt Mischen: Standard X1 (Geräusche, KEINE Musik), Fassungen
   „-geraeusche.mp4“ für 008, 009, 010, 011, Anime-Test; dann Prüfung + Verbesserung.
+- LÄUFT seit 09:00: in-this-world-recherche (wf_c4de8663-724; 3 von 5 Sammlungen aus dem Zwischenspeicher).
 - WARTET (absichtlich nacheinander, damit das Limit nicht mitten in der Arbeit kommt):
-  in-this-world-recherche (wf_c4de8663-724; 3 von 5 Sammlungen fertig) → danach fortsetzen;
   klotz-animation-2 (wf_8e369b06-c38; nur pruefen:anim offen) → danach fortsetzen.
 - Gestoppt: traumhaft-probe (Besitzer will keine Hintergrundmusik von uns).
 - Fortsetzen nach Abbruch: Workflow({scriptPath: ~/.claude/projects/-home-user/<sitzung>/workflows/
