@@ -429,11 +429,8 @@ def _form_bauen(m: int) -> dict:
     form.update(vorspiel=2, phrasen=phrasen)
     if extra >= 2:
         form["zwischen" if phrasen >= 3 else "anhang"] = True
-    if extra % 2:
-        if phrasen >= 2:
-            form["luft"] = True
-        else:
-            form["vorspiel"] = 3
+    if extra % 2:  # ein Takt übrig: Atemtakt zwischen zwei Teilen, sonst 3 Takte Vorspiel
+        form["luft" if phrasen >= 3 else "vorspiel"] = True if phrasen >= 3 else 3
     return form
 
 
@@ -513,6 +510,8 @@ class _Melodie:
                     p += 6
                 if d >= 3 and self.reibung(x, stufe):
                     p += 2.5
+                elif d == 2 and self.reibung(x, stufe):
+                    p += 0.6
                 elif d >= 6:
                     p += 0.8
         if n >= 4:
@@ -523,6 +522,15 @@ class _Melodie:
             p += 1.5 * max(0, spanne - 7)
             if g.count(max(g)) > 1 and n >= 5:
                 p += 0.4
+            if n >= 5:
+                haeufig = max(g.count(x) for x in set(g))
+                p += 2.0 if haeufig / n > 0.5 else 0.0
+                p += 1.5 if spanne < 3 else 0.0
+                ivs = [b - a for a, b in zip(g, g[1:])]
+                bewegung = sum(abs(x) for x in ivs) / len(ivs)
+                p += max(0.0, 0.9 - bewegung) * 4          # tritt auf der Stelle
+                wechsel = sum(1 for a, b in zip(ivs, ivs[1:]) if a * b < 0)
+                p += 1.5 if wechsel / max(1, len(ivs) - 1) > 0.7 else 0.0  # Zickzack ohne Linie
         return p
 
     def beste(self, bauen, akk, vorher=()) -> list:
@@ -561,6 +569,8 @@ class _Melodie:
             if not ist_akk:
                 if dauer >= 3 and self.reibung(g, stufe):
                     w *= 0.06
+                elif dauer == 2 and self.reibung(g, stufe):
+                    w *= 0.3
                 elif dauer >= 6:
                     w *= 0.35
             d = _vz(g - prev)
@@ -957,12 +967,18 @@ def _auftakte(melodie: list, takte: list, mel: _Melodie, rng: random.Random, st:
             for n in lang:  # Schlusston kürzen, damit Platz für den Auftakt ist
                 n[2] = 12 - n[1]
         g = melodie[idx][3]
-        richt = rng.choice((-1, 1))
-        if rng.random() < 0.5:
+        davor = [n[3] for n in melodie if n[0] == i - 1 and n[1] < 12]
+        prev = davor[-1] if davor else None
+        if prev is not None and abs(prev - g) > 4:
+            continue  # großer Abstand: lieber neu ansetzen als hinüberspringen
+        richt = _vz(prev - g) if prev is not None and prev != g else rng.choice((-1, 1))
+        if rng.random() < 0.5 and (prev is None or abs(prev - g) >= 2):
             toene = [(12, g + 2 * richt), (14, g + richt)]
         else:
             toene = [(14, g + richt)]
-        if all(mel.im_bereich(x) and not mel.tritonus(x, g) for _s, x in toene):
+        kette = ([prev] if prev is not None else []) + [x for _s, x in toene] + [g]
+        if all(mel.im_bereich(x) for _s, x in toene) and \
+                not any(mel.tritonus(a, b) or abs(a - b) > 4 for a, b in zip(kette, kette[1:])):
             neu += [[i - 1, s, 2, x] for s, x in toene]
     melodie.extend(neu)
     melodie.sort(key=lambda n: (n[0], n[1]))
@@ -1623,6 +1639,11 @@ def zeichne_bild(pfad, p: Plan, ton: np.ndarray):
     from PIL import Image, ImageDraw, ImageFont
 
     def schrift(groesse):
+        for name in ("DejaVuSans.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"):
+            try:
+                return ImageFont.truetype(name, groesse)
+            except OSError:
+                pass
         try:
             return ImageFont.load_default(size=groesse)
         except TypeError:  # altes Pillow

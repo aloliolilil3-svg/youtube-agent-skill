@@ -15,9 +15,9 @@ import math
 import re
 import shutil
 import subprocess
-import sys
 import tempfile
 import unittest
+from itertools import pairwise
 from pathlib import Path
 
 STUDIO = Path(__file__).resolve().parents[1]
@@ -167,7 +167,7 @@ class ZuordnungTest(unittest.TestCase):
         self.assertIsNone(self.z["uebergaenge"]["schnitt"], "ein normaler Schnitt bekommt kein Geräusch")
 
     def test_jede_aktion_aus_dem_katalog_ist_entschieden(self):
-        aktionen = re.findall(r"^#### `([a-z0-9_]+)`", katalog_abschnitt("Aktionen"), re.M)
+        aktionen = re.findall(r"^#### `([a-z0-9_]+)`", katalog_abschnitt("Aktionen"), re.MULTILINE)
         self.assertGreater(len(aktionen), 50)
         still = set(self.z["ohne_geraeusch"]["aktionen"])
         offen = [a for a in aktionen if a not in self.z["aktionen"] and a not in still]
@@ -254,7 +254,7 @@ class ToeneTest(unittest.TestCase):
         args = ["node", str(TOENE), "--drehbuch", str(db), "--zeiten", str(zeiten)]
         args += ["--out", str(out)] if out else ["--liste"]
         return subprocess.run(args + list(extra), cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
-                              timeout=180)
+                              timeout=180, check=False)
 
     def pruefe_regeln(self, e, name):
         z, rg = self.z, self.z["regeln"]
@@ -272,7 +272,7 @@ class ToeneTest(unittest.TestCase):
             self.assertTrue(0 <= c["t"] <= e["dauer"] - rg["ende_frei"] + 1e-9, f"außerhalb des Films: {c}")
             self.assertEqual(c["t"], round(c["t"], 3))
             self.assertRegex(c["quelle"], QUELLEN)
-        for a, b in zip(cues, cues[1:]):
+        for a, b in pairwise(cues):
             self.assertGreaterEqual(b["t"] - a["t"], max(0.6, rg["abstand"]) - 1e-6, f"zu dicht: {a} / {b}")
         for i, a in enumerate(cues):
             pause = max(1.2, rg["gleich_abstand"], z["geraeusche"][a["geraeusch"]].get("pause", 0))
@@ -400,11 +400,12 @@ class ToeneTest(unittest.TestCase):
         self.assertIn(("schnee_teppich", 42.117, 44.109), teppiche, "Schnee endet mit seiner Szene (S20)")
 
     def test_aufruf(self):
-        r = subprocess.run(["node", str(TOENE), "--hilfe"], cwd=ROOT, capture_output=True, text=True, timeout=60)
+        r = subprocess.run(["node", str(TOENE), "--hilfe"], cwd=ROOT, capture_output=True, text=True, timeout=60,
+                           check=False)
         self.assertEqual(r.returncode, 0)
         self.assertIn("--drehbuch", r.stdout)
         r = subprocess.run(["node", str(TOENE), "--drehbuch", "x.json"], cwd=ROOT, capture_output=True, text=True,
-                           timeout=60)
+                           timeout=60, check=False)
         self.assertEqual(r.returncode, 1)
         self.assertIn("--out", r.stderr)
         name = "008-moebel-haustier"
