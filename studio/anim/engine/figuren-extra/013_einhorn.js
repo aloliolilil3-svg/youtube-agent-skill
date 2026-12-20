@@ -23,14 +23,16 @@ const REGENBOGEN = ['#ff5a7a', '#ff9f43', '#ffd84a', '#6fdc7a', '#5ec8ff', '#a77
 
 // ---------------------------------------------------------------- Maße
 const E = { L0: 1.0, B: 0.66, H: 0.64, L: 1.5, beinB: 0.2, beinT: 0.22 };
+const HALS_L = 0.66, HALS_W = 0.62;     // Halslänge (bis zum Kopf) und Neigung nach vorn (rad)
+const SATTEL_Z = -0.2;                // Sattel/Reiterin etwas hinter der Mitte
 function geo(g) {
   const L0 = E.L0 * g, B = E.B * g, H = E.H * g, L = E.L * g;
   const rumpfY = L0 + H / 2 - 0.06 * g;               // Mitte des Rumpfs über dem Boden
   const sattel = rumpfY + H / 2 + 0.045 * g;           // Oberkante des Sattels
   // Hals: Drehpunkt vorn oben am Rumpf, 0.55 rad nach vorn gekippt, 0.9 m lang; Kopf oben drauf
-  const halsY = rumpfY + H / 2 - 0.12 * g, halsZ = L / 2 - 0.18 * g;
-  const kopfY = halsY + 0.86 * g * Math.cos(0.55), kopfZ = halsZ + 0.86 * g * Math.sin(0.55);
-  return { L0, B, H, L, rumpfY, sattel, halsY, halsZ, kopfY: kopfY + 0.1 * g, kopfZ: kopfZ + 0.2 * g, hornTop: kopfY + 0.75 * g };
+  const halsY = rumpfY + H / 2 - 0.14 * g, halsZ = L / 2 - 0.1 * g;
+  const kopfY = halsY + HALS_L * g * Math.cos(HALS_W), kopfZ = halsZ + HALS_L * g * Math.sin(HALS_W);
+  return { L0, B, H, L, rumpfY, sattel, halsY, halsZ, kopfY: kopfY + 0.12 * g, kopfZ: kopfZ + 0.22 * g, hornTop: kopfY + 0.8 * g };
 }
 
 const mensch = () => hole('koerper', 'mensch');
@@ -114,13 +116,13 @@ function baueEinhorn(ctx, a) {
   const bauch = kiste(G.B * 0.8, 0.05 * g, G.L * 0.7, fell2, { rund: 0.02 * g, material: matF2 }); bauch.position.y = -G.H / 2 - 0.005 * g; koerper.add(bauch);
   if (a.sattel !== false) {
     const sf = hex(a.sattelfarbe, '#8a4fd6');
-    const decke = kiste(G.B + 0.06 * g, 0.05 * g, 0.62 * g, sf, { rund: 0.02 * g, rau: 0.7 }); decke.position.set(0, G.H / 2 + 0.005 * g, -0.05 * g); koerper.add(decke);
+    const decke = kiste(G.B + 0.06 * g, 0.05 * g, 0.62 * g, sf, { rund: 0.02 * g, rau: 0.7 }); decke.position.set(0, G.H / 2 + 0.005 * g, SATTEL_Z * g); koerper.add(decke);
     for (const sx of [-1, 1]) {
-      const lasche = kiste(0.04 * g, 0.3 * g, 0.5 * g, sf, { rund: 0.015 * g, rau: 0.7 }); lasche.position.set(sx * (G.B / 2 + 0.03 * g), G.H / 2 - 0.13 * g, -0.05 * g); koerper.add(lasche);
-      const borte = kiste(0.045 * g, 0.035 * g, 0.5 * g, '#f2c230', { material: gold }); borte.position.set(sx * (G.B / 2 + 0.032 * g), G.H / 2 - 0.28 * g, -0.05 * g); koerper.add(borte);
+      const lasche = kiste(0.04 * g, 0.3 * g, 0.5 * g, sf, { rund: 0.015 * g, rau: 0.7 }); lasche.position.set(sx * (G.B / 2 + 0.03 * g), G.H / 2 - 0.13 * g, SATTEL_Z * g); koerper.add(lasche);
+      const borte = kiste(0.045 * g, 0.035 * g, 0.5 * g, '#f2c230', { material: gold }); borte.position.set(sx * (G.B / 2 + 0.032 * g), G.H / 2 - 0.28 * g, SATTEL_Z * g); koerper.add(borte);
     }
-    const sitz = kiste(G.B * 0.62, 0.06 * g, 0.42 * g, sf, { rund: 0.025 * g, material: material(hellig(sf, -0.15), { rau: 0.6 }) }); sitz.position.set(0, G.H / 2 + 0.04 * g, -0.05 * g); koerper.add(sitz);
-    const knauf = kiste(0.12 * g, 0.12 * g, 0.08 * g, '#f2c230', { rund: 0.03 * g, material: gold }); knauf.position.set(0, G.H / 2 + 0.09 * g, 0.17 * g); koerper.add(knauf);
+    const sitz = kiste(G.B * 0.62, 0.06 * g, 0.42 * g, sf, { rund: 0.025 * g, material: material(hellig(sf, -0.15), { rau: 0.6 }) }); sitz.position.set(0, G.H / 2 + 0.04 * g, SATTEL_Z * g); koerper.add(sitz);
+    const knauf = kiste(0.12 * g, 0.12 * g, 0.08 * g, '#f2c230', { rund: 0.03 * g, material: gold }); knauf.position.set(0, G.H / 2 + 0.09 * g, (SATTEL_Z + 0.22) * g); koerper.add(knauf);
   }
   // Beine (Gelenke unten am Rumpf; Huf golden)
   const bein = (x, z) => {
@@ -134,24 +136,24 @@ function baueEinhorn(ctx, a) {
   const bx = G.B / 2 - 0.12 * g, bz = G.L / 2 - 0.2 * g;
   const vR = bein(-bx, bz), vL = bein(bx, bz), hR = bein(-bx, -bz), hL = bein(bx, -bz);
   // Hals mit Mähne
-  const hals = new THREE.Group(); hals.rotation.order = 'YXZ'; hals.position.set(0, G.H / 2 - 0.12 * g, G.L / 2 - 0.18 * g); koerper.add(hals);
-  const halsM = kiste(0.36 * g, 0.98 * g, 0.46 * g, fell, { rund: 0.1 * g, material: matF }); halsM.position.y = 0.42 * g; hals.add(halsM);
+  const hals = new THREE.Group(); hals.rotation.order = 'YXZ'; hals.position.set(0, G.H / 2 - 0.14 * g, G.L / 2 - 0.1 * g); koerper.add(hals);
+  const halsM = kiste(0.44 * g, (HALS_L + 0.12) * g, 0.52 * g, fell, { rund: 0.12 * g, material: matF }); halsM.position.y = (HALS_L / 2 - 0.02) * g; hals.add(halsM);
   const maehne = [];
   for (let i = 0; i < 7; i++) {
     const u = i / 6;
     const t = kiste(0.2 * g, 0.24 * g, 0.2 * g, '#fff', { rund: 0.07 * g, material: maehneMats[i % maehneMats.length] });
-    t.position.set((i % 2 ? 0.05 : -0.05) * g, 0.06 * g + u * 0.8 * g, -0.25 * g - 0.03 * Math.sin(u * PI) * g); t.rotation.set(-0.35, 0, (i % 2 ? 0.2 : -0.2)); hals.add(t); maehne.push(t);
+    t.position.set((i % 2 ? 0.05 : -0.05) * g, 0.04 * g + u * (HALS_L - 0.02) * g, -0.28 * g - 0.03 * Math.sin(u * PI) * g); t.rotation.set(-0.35, 0, (i % 2 ? 0.2 : -0.2)); hals.add(t); maehne.push(t);
   }
   // Kopf
-  const kopf = new THREE.Group(); kopf.rotation.order = 'YXZ'; kopf.position.set(0, 0.86 * g, 0.02 * g); hals.add(kopf);
-  const KOPF_NEIGUNG = -0.38;                  // gegen die Halsneigung: Kopf schaut nach vorn, leicht nach unten
-  const kb = 0.46 * g, kh = 0.48 * g, kt = 0.62 * g;
-  const kc = { y: 0.12 * g, z: 0.2 * g };
+  const kopf = new THREE.Group(); kopf.rotation.order = 'YXZ'; kopf.position.set(0, HALS_L * g, 0.02 * g); hals.add(kopf);
+  const KOPF_NEIGUNG = -0.45;                  // gegen die Halsneigung: Kopf schaut nach vorn, leicht nach unten
+  const kb = 0.54 * g, kh = 0.54 * g, kt = 0.66 * g;
+  const kc = { y: 0.13 * g, z: 0.2 * g };
   const kopfMat = material(fell, { rau: 0.72, eigen: true });
   const kopfFarbe = kopfMat.color.clone();
   const kopfM = kiste(kb, kh, kt, fell, { rund: 0.12 * g, material: kopfMat }); kopfM.position.set(0, kc.y, kc.z); kopf.add(kopfM);
   const vorn = kc.z + kt / 2;
-  const sb = 0.42 * g, sh = 0.26 * g, st = 0.2 * g, sy = kc.y - kh * 0.27;
+  const sb = 0.48 * g, sh = 0.28 * g, st = 0.2 * g, sy = kc.y - kh * 0.27;
   const schn = kiste(sb, sh, st, fell2, { rund: 0.08 * g, material: matF2 }); schn.position.set(0, sy, vorn + st / 2 - 0.04 * g); kopf.add(schn);
   for (const sx of [-1, 1]) {
     const n = kugel(0.028 * g, '#c45c8e', { rau: 0.6 }); n.scale.set(1, 0.6, 0.4); n.position.set(sx * 0.08 * g, sy + 0.03 * g, vorn + st - 0.035 * g); kopf.add(n);
@@ -193,7 +195,7 @@ function baueEinhorn(ctx, a) {
     const ra = reiterAussehen(a.reiter);
     reiter = mensch().baue({ ...ctx, id: `${ctx.id}_reiter`, zufall: ctx.zufall }, ra);
     reiter.wurzel.name = `figur:${ctx.id}_reiter`;
-    reiter.wurzel.position.set(0, G.sattel - G.rumpfY - reiter.masse.huefte + 0.03 * g, -0.06 * g);
+    reiter.wurzel.position.set(0, G.sattel - G.rumpfY - reiter.masse.huefte + 0.03 * g, (SATTEL_Z - 0.01) * g);
     koerper.add(reiter.wurzel);
     reiterP = { ausdruck: a.reiter_ausdruck || 'jubel', pose: a.reiter_pose || 'jubeln', blick: a.reiter_blick || 'vorne', seed: zahlAus(`${ctx.seed}|${ctx.id}|reiter`) };
   }
@@ -231,7 +233,8 @@ function baueEinhorn(ctx, a) {
       // Pfote heben (winken) / steigen: Vorderbeine hoch
       const hebR = clamp(clamp((Math.abs(p.arm_r[2]) - 0.7) / 1.4) + clamp((-p.arm_r[0] - 1.0) / 1.0));
       const hebL = clamp(clamp((Math.abs(p.arm_l[2]) - 0.7) / 1.4) + clamp((-p.arm_l[0] - 1.0) / 1.0));
-      vR.rotation.set(vorneR - 1.3 * hebR, 0, 0); vL.rotation.set(vorneL - 1.3 * hebL, 0, 0);
+      const hochR = hebR * clamp(-p.arm_r[0] * 0.7, 0.9, 1.75), hochL = hebL * clamp(-p.arm_l[0] * 0.7, 0.9, 1.75);   // strampeln beim Steigen
+      vR.rotation.set(vorneR - hochR, 0, 0); vL.rotation.set(vorneL - hochL, 0, 0);
       hR.rotation.set(hintenR, 0, 0); hL.rotation.set(hintenL, 0, 0);
       // Rumpf: Wippen, Nicken, Kippen um die Hinterhufe (steigen: kippen x < 0)
       const sk = p.skala || [1, 1, 1]; dreh.scale.set(sk[0], sk[1], sk[2]);
@@ -245,7 +248,7 @@ function baueEinhorn(ctx, a) {
       const hub = (p.wurzel[1] || 0) * 2.2 * g;
       koerper.position.set(0, G.rumpfY + hub, 0);
       koerper.rotation.set(-0.11 * sn * run + 0.4 * (p.koerper[0] || 0) * (1 - run), 0.3 * (p.koerper[1] || 0), 0.4 * (p.koerper[2] || 0));
-      hals.rotation.set(0.55 + 0.1 * sn * run + 0.25 * (p.kopf[0] || 0), 0.5 * (p.koerper[1] || 0), 0);
+      hals.rotation.set(HALS_W + 0.1 * sn * run + 0.25 * (p.kopf[0] || 0), 0.5 * (p.koerper[1] || 0), 0);
       kopf.rotation.set(KOPF_NEIGUNG + 0.12 * sn * run + (p.kopf[0] || 0), p.kopf[1] || 0, p.kopf[2] || 0);
       for (let i = 0; i < maehne.length; i++) maehne[i].rotation.x = -0.35 - 0.35 * run - 0.08 * sn * run * Math.sin(i);
     },
