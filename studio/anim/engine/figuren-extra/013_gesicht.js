@@ -21,10 +21,10 @@ const sanft = EASING.sanft;
 function ausdruck(name, beschreibung, werte, aliase) { registriereAusdruck({ name, beschreibung, werte, aliase }); }
 
 ausdruck('baff', 'Völlig baff (übertriebenes Staunen): riesige Kulleraugen mit Glitzer, Brauen ganz oben, Mund weit offen wie ein großes „O“ – „Eine Riesenpizza?!“.',
-  { augen: 'kreis', auge_groesse: 1.42, pupille: 0.62, braue_hoehe: 1.2, braue_winkel: 0.1, braue_dicke: 1.1, mund_form: 'o', mund_offen: 1, mund_breite: 1.4, wangen: 0.35, glitzer: 0.55 },
+  { augen: 'kreis', auge_groesse: 1.6, pupille: 0.5, braue_hoehe: 1.3, braue_winkel: 0.12, braue_dicke: 1.15, mund_form: 'o', mund_offen: 1, mund_breite: 1.65, wangen: 0.4, glitzer: 0.6 },
   ['mega_staunen', 'sprachlos', 'flabbergasted']);
 ausdruck('enttaeuscht', 'Total enttäuscht, der Mund noch offen: Augen halb zu und leer, Brauen schief, Mundwinkel hängen, Schattenstriche – „Na toll …“ (für den Blick in die Kamera „blick“: "kamera" oder die Geste „anschauen“).',
-  { auge_offen: 0.46, braue_winkel: 0.55, braue_hoehe: -0.1, braue_schief: 0.25, mund_kurve: -0.5, mund_offen: 0.55, mund_breite: 0.95, wangen: 0, schatten: 0.5, glanz: 0.35 },
+  { auge_offen: 0.44, braue_winkel: 0.55, braue_hoehe: -0.1, braue_schief: 0.25, mund_kurve: -0.45, mund_offen: 0.95, mund_breite: 1.1, wangen: 0, schatten: 0.55, glanz: 0.3 },
   ['disappointed', 'na_toll', 'enttaeuscht_mund_offen']);
 ausdruck('besorgt', 'Besorgt: große Augen, Brauen innen hoch, kleiner zitternder Mund, Schweißtropfen – etwas stimmt nicht (sucht etwas, das fehlt).',
   { auge_groesse: 1.12, auge_offen: 1.1, braue_winkel: 0.9, braue_hoehe: 0.5, mund_form: 'welle', mund_kurve: -0.35, mund_breite: 0.55, wangen: 0.05, schweiss: 0.6 },
@@ -101,18 +101,18 @@ function traenenTechnik(fig) {
     if (T.spur.visible) {
       T.spur.position.set((x + x0) / 2, (y + y0) / 2, zf + 0.0012);
       T.spur.rotation.set(0, 0, Math.atan2(dx, -dy));
-      T.spur.scale.set(T.R * 0.55, L, 1);
-      T.matS.opacity = 0.5 * st;
+      T.spur.scale.set(T.R * 0.7, L, 1);
+      T.matS.opacity = 0.6 * st;
     }
   };
 }
 
 function baueTraene(kk) {
-  const R = 0.017 * kk;
+  const R = 0.021 * kk;
   const g = new THREE.Group(); g.name = 'traene';
-  const matT = material('#bfe6ff', { rau: 0.05, metall: 0.1, leuchten: 0.28, leucht_farbe: '#8fd0ff', deckkraft: 0.9, eigen: true });
+  const matT = material('#7cc8ff', { rau: 0.04, metall: 0.15, leuchten: 0.45, leucht_farbe: '#5cb4ff', deckkraft: 0.92, eigen: true });
   const matG = material('#ffffff', { rau: 0.2, leuchten: 0.9, deckkraft: 1, eigen: true });
-  const matS = material('#cdeeff', { rau: 0.1, leuchten: 0.35, leucht_farbe: '#a8dcff', deckkraft: 0.5, eigen: true });
+  const matS = material('#a8dcff', { rau: 0.1, leuchten: 0.45, leucht_farbe: '#8fd0ff', deckkraft: 0.55, eigen: true });
   matS.depthWrite = false;
   const tropfen = new THREE.Group();
   const kern = kugel(R, '#bfe6ff', { material: matT, ikosaeder: false }); kern.castShadow = false;

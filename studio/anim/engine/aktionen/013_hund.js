@@ -140,15 +140,16 @@ function tragePunkt(q, qBrust, m, p) {
   const k = clamp((qBrust.y - q.y) / BRUST_ERWACHSEN, 0.3, 2.5);   // Größe der Halterin (1 = erwachsen)
   const sd = p.seite === 'rechts' ? -1 : 1;
   const B = m.torso.b;                                                // Rumpfbreite des Tiers
-  const lx = sd * (0.16 + 0.4 * k * 0.66 + 0.25 * B);
-  const lz = 0.38 * k / 2 + B / 2 + 0.035 + (p.abstand ?? 0);
-  const bauch = q.y + 1.36 * k - 0.15 * k + (p.hoehe ?? 0);          // Schulterhöhe − Unterarm
+  // Kopf des Tiers (sitzt ≈ eine halbe Kopflänge vor dem Ursprung) gleich neben dem Kopf der Halterin
+  const lx = sd * (0.28 * (0.6 + 0.4 * k) + 0.085);
+  const lz = 0.19 * k + B / 2 + 0.06 + (p.abstand ?? 0);
+  const bauch = q.y + 1.36 * k - 0.19 * k + (p.hoehe ?? 0);          // Schulterhöhe − Unterarm
   const r = q.richtung ?? 0;
   return {
     x: q.x + Math.cos(r) * lx + Math.sin(r) * lz,
     z: q.z - Math.sin(r) * lx + Math.cos(r) * lz,
     y: bauch - m.bein.l + 0.02 * m.skala,
-    richtung: r + sd * PI / 2,
+    richtung: r + sd * (PI / 2 - 0.4),                                // halb zur Kamera gedreht
     sd, k,
   };
 }
@@ -158,7 +159,7 @@ function tragePose(sd, l) {
   const atmen = Math.sin(l * 2.2);
   return {
     koerper: [-0.08 + 0.02 * atmen, 0, 0],
-    kopf: [-0.05 + 0.03 * Math.sin(l * 1.3), -sd * 0.62, sd * 0.12],
+    kopf: [-0.05 + 0.03 * Math.sin(l * 1.3), -sd * 0.95, sd * 0.1],
     arm_r: [-1.5, 0, 0], arm_l: [-1.5, 0, 0],
     bein_r: [0.18, 0, -0.05], bein_l: [0.18, 0, 0.05],
   };
