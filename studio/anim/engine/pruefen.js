@@ -435,6 +435,21 @@ export function pruefeDrehbuch(db, { zeilen = null, zeiten, nachlauf = STANDARD_
       if (ef.an != null) bezug(ef.an, `${EP}.an`, { kamera: false });
       if (e.braucht_ort && ef.an == null && ef.pos == null && !e.ohne_ort_ok) F(EP, `Effekt „${e.name}“ braucht „an“ (Figur/Requisit/Spot) oder „pos“.`);
       const { typ: _t, id: _i, von: _v, bis: _b, dauer: _d, an, pos, notiz: _n, ...rest } = ef;
+      // Parameter des Effekts schon hier prüfen (wie bei Aktionen) – sonst scheitert erst das Rendern:
+      // Pflichtfelder, Ziele (Figur/Requisit/Spot) und Requisit-IDs (Parameter „requisit“ bzw. „requisiten“).
+      for (const [pn, spec] of Object.entries(e.parameter || {})) {
+        const wert = rest[pn];
+        if (wert === undefined) {
+          if (spec.pflicht) F(EP, `„${e.name}“ braucht „${pn}“${spec.beschreibung ? ` (${spec.beschreibung})` : ''}.`);
+          continue;
+        }
+        if (spec.typ === 'ziel' && typeof wert === 'string') bezug(wert, `${EP}.${pn}`, { kamera: false });
+        const ids = pn === 'requisit' && typeof wert === 'string' ? [[wert, `${EP}.${pn}`]]
+          : pn === 'requisiten' && Array.isArray(wert) ? wert.map((x, xi) => [x, `${EP}.${pn}.${xi}`]) : [];
+        for (const [rid, rpfad] of ids) {
+          if (typeof rid === 'string' && !reqIds.has(rid)) F(rpfad, `Requisit „${rid}“ gibt es in dieser Szene nicht (unter "requisiten" der Szene anlegen).${vorschlag(rid, [...reqIds])} Requisiten hier: ${[...reqIds].join(', ') || 'keine'}.`);
+        }
+      }
       const params = mitStandards(e.parameter || {}, rest);
       farbenNormalisieren(e.parameter || {}, params);
       s.effekte.push({ typ: kanonisch('effekte', ef.typ), id: ef.id || null, von, bis, an: an ?? null, pos: pos || null, params, pfad: EP });

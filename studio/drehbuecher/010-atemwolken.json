@@ -1,0 +1,234 @@
+{
+  "format": "rryum-drehbuch/1",
+  "titel": "Bei uns malt jeder mit Atemwolken – außer mir",
+  "geschichte": "010-atemwolken",
+  "zufall": 1010,
+  "notizen": "Ich-Erzähler = Jori (gelbe Jacke mit Blitz, rote Mütze, roter Schal). Bis zum Ziehen trägt er den Schal VOR dem Mund (Figur jori, Accessoire schal_mund – fair: in jedem Bild zu sehen), danach um den Hals (jori_frei; Wechsel unsichtbar genau auf dem Schnitt S15+0.83). Atembilder = Effekt atembild (engine/effekte/010_atembild.js): Wolke strömt aus dem Mund und formt Herz, Stern, Fisch … Licht: Hook goldene_stunde, Abend sonnenuntergang, Üben nacht unter der Laterne, Wintermarkt sonnenuntergang. Weißblitze: S13 (Himmel voller Bilder), S18 (Riesenwolke), S20 (Schnee).",
+  "figuren": {
+    "jori": { "name": "Jori (Schal vor dem Mund)", "alter": "kind", "haut": "hell", "haare": "kurz", "haarfarbe": "#9a5a2e", "oberteil": "gelb", "aermel": "lang", "motiv": "blitz", "motivfarbe": "#e0403a", "hose": "dunkelblau", "schuhe": "rot", "extras": ["muetze", "schal", "schal_mund"], "extra_farbe": "#e0403a" },
+    "jori_frei": { "name": "Jori (Schal unten)", "alter": "kind", "haut": "hell", "haare": "kurz", "haarfarbe": "#9a5a2e", "oberteil": "gelb", "aermel": "lang", "motiv": "blitz", "motivfarbe": "#e0403a", "hose": "dunkelblau", "schuhe": "rot", "extras": ["muetze", "schal"], "extra_farbe": "#e0403a" },
+    "pia": { "name": "Pia", "alter": "kind", "groesse": 1.12, "haut": "hell", "haare": "flechtzopf", "haarfarbe": "#9a5a2e", "oberteil": "tuerkis", "aermel": "lang", "motiv": "herz", "motivfarbe": "weiss", "hose": "lila", "schuhe": "weiss", "extras": ["muetze", "schal"], "extra_farbe": "pink" },
+    "papa": { "name": "Papa", "alter": "erwachsen", "haut": "hell", "haare": "locken", "haarfarbe": "#9a5a2e", "oberteil": "gruen", "aermel": "lang", "hose": "braun", "schuhe": "dunkelbraun", "extras": ["brille", "schal"], "extra_farbe": "orange" },
+    "eckbert": { "name": "Bürgermeister Eckbert", "alter": "erwachsen", "groesse": 1.05, "haut": "gebraeunt", "haare": "haarkranz", "haarfarbe": "grau", "oberteil": "dunkelblau", "aermel": "lang", "hose": "dunkelgrau", "schuhe": "schwarz", "extras": ["hut", "schnurrbart", "fliege"], "extra_farbe": "rot" },
+    "nachbarin": { "name": "Nachbarin", "alter": "erwachsen", "haut": "mittel", "haare": "bob", "haarfarbe": "schwarz", "oberteil": "lila", "aermel": "lang", "hose": "dunkelgrau", "schuhe": "schwarz", "extras": ["muetze", "schal"], "extra_farbe": "gelb" },
+    "nachbar": { "name": "Nachbar (Opa)", "alter": "senior", "haut": "hell", "haare": "haarkranz", "oberteil": "#5b8c5a", "aermel": "lang", "hose": "braun", "extras": ["brille", "bart", "muetze"], "extra_farbe": "blau" },
+    "nachbarskind": { "name": "Nachbarskind", "alter": "kind", "haut": "dunkel", "haare": "zoepfe", "haarfarbe": "schwarz", "oberteil": "orange", "aermel": "lang", "motiv": "katze", "motivfarbe": "weiss", "hose": "dunkelblau", "schuhe": "weiss", "extras": ["muetze", "schal"], "extra_farbe": "hellblau" },
+    "kind_markt": { "name": "Kind auf dem Markt", "alter": "kind", "haut": "gebraeunt", "haare": "locken", "haarfarbe": "dunkelbraun", "oberteil": "rot", "aermel": "lang", "motiv": "stern", "motivfarbe": "gelb", "hose": "blau", "schuhe": "weiss", "extras": ["muetze"], "extra_farbe": "gruen" }
+  },
+  "szenen": [
+    {
+      "id": "strasse_hook",
+      "notiz": "S01–S05: die Nachbarschaft haucht Bilder – nur Jori nicht.",
+      "ort": { "name": "strasse_vorstadt", "hausfarben": ["#f2c14e", "#7fb3d5", "#e9a7a0"], "tuerfarben": ["#2a5bd7", "#c0392b", "#2e8b57"] },
+      "licht": "goldene_stunde",
+      "figuren": {
+        "nachbarin": { "pos": [-6.2, 0, 2.7], "richtung": 25, "ausdruck": "freude" },
+        "nachbarskind": { "pos": [-3.9, 0, 3.5], "richtung": 10, "ausdruck": "freude" },
+        "pia": { "pos": [-1.7, 0, 2.3], "richtung": 20, "ausdruck": "freude" },
+        "jori": { "spot": "gehweg_mitte", "richtung": 5, "ausdruck": "traurig" },
+        "papa": { "pos": [1.9, 0, 2.1], "richtung": -20, "ausdruck": "stolz" },
+        "nachbar": { "pos": [5.8, 0, 2.7], "richtung": -25, "ausdruck": "freude" }
+      },
+      "aktionen": [
+        { "wer": "nachbarin", "was": "pusten", "von": 0, "dauer": 1.0 },
+        { "wer": "nachbarin", "ausdruck": "stolz", "von": 1.1 },
+        { "wer": "nachbar", "was": "pusten", "von": 0.2, "dauer": 0.8 },
+        { "wer": "nachbarskind", "was": "pusten", "von": 0.4, "dauer": 0.8 },
+        { "wer": "pia", "was": "pusten", "von": 0.55, "dauer": 0.8 },
+        { "wer": "papa", "was": "pusten", "von": 0.9, "dauer": 0.8 },
+        { "wer": "jori", "was": "kraft_hauchen", "von": "S03-0.15", "dauer": 0.75 },
+        { "wer": "jori", "ausdruck": "den_traenen_nah", "von": "S03+0.5" },
+        { "wer": "pia", "was": "pusten", "von": "S04+0.05", "dauer": 0.75 },
+        { "wer": "pia", "was": "pusten", "von": "S04~Herzen-0.25", "dauer": 0.6 },
+        { "wer": "pia", "ausdruck": "verliebt", "von": "S04~Herzen+0.4" },
+        { "wer": "papa", "was": "pusten", "von": "S05", "dauer": 0.75 },
+        { "wer": "papa", "was": "pusten", "von": "S05~funkelnde-0.1", "dauer": 0.6 },
+        { "wer": "papa", "ausdruck": "stern_augen", "von": "S05~Sterne+0.2" }
+      ],
+      "effekte": [
+        { "typ": "atembild", "an": "nachbarin.gesicht", "form": "fisch", "von": 0, "bis": "S06", "vorlauf": 0.35, "aufbau": 1.0, "groesse": 1.1, "versatz": [0.55, 0.5, 0.55], "treiben": [-0.45, 0.12, 0], "steigen": 0, "ausblenden": 0, "variante": 1, "notiz": "Hook: der Atem der Nachbarin wird zum Fisch und schwimmt davon" },
+        { "typ": "atembild", "an": "nachbar.gesicht", "form": "mond", "von": 0.2, "bis": "S06", "aufbau": 0.9, "groesse": 1.0, "versatz": [-0.5, 0.9, 0.5], "ausblenden": 0 },
+        { "typ": "atembild", "an": "nachbarskind.gesicht", "form": "katze", "von": 0.4, "bis": "S06", "aufbau": 0.8, "groesse": 0.95, "versatz": [0.45, 0.85, 0.5], "ausblenden": 0 },
+        { "typ": "atembild", "an": "pia.gesicht", "form": "herz", "von": 0.55, "bis": "S06", "aufbau": 0.8, "groesse": 0.85, "versatz": [0.2, 1.05, 0.45], "ausblenden": 0, "variante": 1 },
+        { "typ": "atembild", "an": "papa.gesicht", "form": "stern", "von": 0.9, "bis": "S06", "aufbau": 0.8, "groesse": 0.95, "versatz": [-0.3, 1.1, 0.45], "glitzer": 10, "ausblenden": 0, "variante": 1 },
+        { "typ": "atembild", "pos": [-10.5, 5.2, -1.5], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "schneemann", "von": 0, "bis": "S06", "vorlauf": 3, "groesse": 1.6, "ausblenden": 0 },
+        { "typ": "atembild", "pos": [10.2, 5.0, -1.0], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "tanne", "von": 0, "bis": "S06", "vorlauf": 3, "groesse": 1.6, "ausblenden": 0 },
+        { "typ": "atembild", "an": "pia.gesicht", "form": "herz", "von": "S04+0.1", "bis": "S06", "aufbau": 0.7, "groesse": 0.8, "versatz": [0.55, 0.4, 0.6], "ausblenden": 0, "variante": 2 },
+        { "typ": "atembild", "an": "pia.gesicht", "form": "herz", "von": "S04~Herzen-0.2", "bis": "S06", "aufbau": 0.6, "groesse": 0.6, "versatz": [-0.45, 0.6, 0.55], "ausblenden": 0, "variante": 3 },
+        { "typ": "atembild", "an": "papa.gesicht", "form": "stern", "von": "S05+0.05", "bis": "S06", "aufbau": 0.7, "groesse": 0.85, "versatz": [-0.55, 0.45, 0.6], "glitzer": 14, "ausblenden": 0, "variante": 2 },
+        { "typ": "atembild", "an": "papa.gesicht", "form": "stern", "von": "S05~funkelnde", "bis": "S06", "aufbau": 0.6, "groesse": 0.6, "versatz": [0.5, 0.7, 0.55], "glitzer": 10, "ausblenden": 0, "variante": 3 }
+      ],
+      "einstellungen": [
+        { "kamera": { "preset": "nah", "ziel": "nachbarin", "abstand": 1.55, "bild_y": 0.4, "winkel": -10 }, "notiz": "S01 Hook: Atem wird im ersten Bild zum Fisch" },
+        { "von": "S02-0.05", "kamera": { "ansicht": "totale" }, "notiz": "S02 Alle: überall Bilder in der Luft" },
+        { "von": "S03-0.05", "kamera": { "preset": "nah", "ziel": "jori", "abstand": 1.35, "bild_y": 0.33 }, "notiz": "S03 Außer mir: Jori presst – nichts" },
+        { "von": "S04-0.05", "kamera": { "preset": "nah", "ziel": "pia", "abstand": 1.45, "bild_y": 0.38, "bewegung": "ranfahren", "staerke": 0.5 }, "notiz": "S04 Pia haucht Herzen" },
+        { "von": "S05-0.05", "kamera": { "preset": "nah", "ziel": "papa", "abstand": 1.35, "bild_y": 0.36 }, "notiz": "S05 Papa haucht funkelnde Sterne" }
+      ]
+    },
+    {
+      "id": "rathaus_rede",
+      "von": "S06-0.05",
+      "notiz": "S06: Bürgermeister Eckbert redet ganze Wolkenberge vor dem Rathaus (Rathaus als Maßstab für S19).",
+      "ort": { "name": "marktplatz", "uhrzeit": "16:00" },
+      "licht": "goldene_stunde",
+      "figuren": { "eckbert": { "pos": [0, 0, -10.6], "richtung": 0, "ausdruck": "stolz" } },
+      "requisiten": [
+        { "id": "zuhoerer", "typ": "menge", "pos": [0, 0, -6.4], "richtung": 180, "anzahl": 14, "breite": 8, "tiefe": 2.5, "stil": "stehen", "kinder": 0.3 }
+      ],
+      "aktionen": [
+        { "wer": "eckbert", "was": "reden", "von": "S06-0.05", "bis": "S07" }
+      ],
+      "effekte": [
+        { "typ": "atembild", "an": "eckbert.gesicht", "form": "berge", "von": "S06", "bis": "S07", "aufbau": 2.4, "groesse": 8.5, "versatz": [0, 3.9, 1.6], "wachsen": 0.12, "steigen": 0.25, "strom": 0.07, "ausblenden": 0 }
+      ],
+      "einstellungen": [
+        { "kamera": { "preset": "nah", "ziel": "eckbert", "abstand": 1.3, "winkel": 25, "bild_y": 0.42 } },
+        { "von": "S06~ganze", "kamera": { "pos": [4.0, 1.3, -2.0], "blick": [0, 5.8, -11], "fov": 60 }, "notiz": "Wolkenberge türmen sich vor dem Rathaus" }
+      ]
+    },
+    {
+      "id": "strasse_plakat",
+      "von": "S07-0.05",
+      "notiz": "S07–S08: Jori presst – nichts. Plakat: Samstag Wolkenmalen.",
+      "ort": { "name": "strasse_vorstadt", "hausfarben": ["#f2c14e", "#7fb3d5", "#e9a7a0"], "tuerfarben": ["#2a5bd7", "#c0392b", "#2e8b57"] },
+      "licht": "sonnenuntergang",
+      "figuren": { "jori": { "pos": [-2.2, 0, 2.8], "richtung": 25, "ausdruck": "entschlossen" } },
+      "texte": [
+        { "flaeche": "plakat", "text": "SAMSTAG: WOLKENMALEN AUF DEM WINTERMARKT", "hintergrund": "#2f6fdb", "farbe": "#ffffff", "schrift": "lilita" }
+      ],
+      "aktionen": [
+        { "wer": "jori", "was": "kraft_hauchen", "von": "S07-0.05", "dauer": 1.1 },
+        { "wer": "jori", "ausdruck": "den_traenen_nah", "von": "S07~Woelkchen" },
+        { "wer": "jori", "was": "drehen", "richtung": 195, "von": "S08", "dauer": 0.5 },
+        { "wer": "jori", "ausdruck": "entschlossen", "von": "S08~Wintermarkt" }
+      ],
+      "einstellungen": [
+        { "kamera": { "preset": "gross", "ziel": "jori", "bild_y": 0.36 }, "notiz": "S07 nicht mal ein Wölkchen" },
+        { "von": "S08-0.05", "kamera": { "pos": [-3.05, 1.45, 4.1], "blick": [-3.2, 1.38, 1.19], "fov": 48, "bewegung": "ranfahren", "staerke": 0.4 }, "notiz": "S08 Plakat groß und lesbar" },
+        { "von": "S08~Wintermarkt-0.3", "kamera": { "preset": "nah", "ziel": "jori", "abstand": 1.3, "bild_y": 0.33 } }
+      ]
+    },
+    {
+      "id": "uebung_nacht",
+      "von": "S09-0.05",
+      "notiz": "S09–S12: jeden Abend üben unter der Laterne, brav mit Schal vor dem Mund – nur der Schal dampft.",
+      "ort": { "name": "strasse_vorstadt", "hausfarben": ["#f2c14e", "#7fb3d5", "#e9a7a0"], "tuerfarben": ["#2a5bd7", "#c0392b", "#2e8b57"] },
+      "licht": "nacht",
+      "figuren": { "jori": { "pos": [-11.0, 0, 3.0], "richtung": 20, "ausdruck": "entschlossen" } },
+      "aktionen": [
+        { "wer": "jori", "was": "kraft_hauchen", "von": "S09+0.2", "dauer": 1.0 },
+        { "wer": "jori", "ausdruck": "stolz", "von": "S09~brav" },
+        { "wer": "jori", "was": "kraft_hauchen", "von": "S10-0.1", "dauer": 0.42 },
+        { "wer": "jori", "was": "kraft_hauchen", "von": "S10+0.3", "dauer": 0.42 },
+        { "wer": "jori", "was": "kraft_hauchen", "von": "S10+0.7", "dauer": 0.5 },
+        { "wer": "jori", "ausdruck": "traurig", "von": "S11-0.1" },
+        { "wer": "jori", "ausdruck": "verwirrt", "von": "S12" },
+        { "wer": "jori", "was": "anschauen", "ziel": [-10.75, 0.45, 3.8], "von": "S12", "dauer": 1.7 }
+      ],
+      "effekte": [
+        { "typ": "atembild", "an": "jori.gesicht", "form": "dampf", "von": "S10", "bis": "S11", "groesse": 0.3, "mund": [0, -0.02, 0.27], "leuchten": 0.2 },
+        { "typ": "atembild", "an": "jori.gesicht", "form": "dampf", "von": "S12", "bis": "S13", "groesse": 0.4, "mund": [0, -0.06, 0.27], "leuchten": 0.2, "notiz": "der Schal dampft – Hinweis auf das Ende" }
+      ],
+      "einstellungen": [
+        { "kamera": { "preset": "halbtotale", "ziel": "jori", "abstand": 1.2, "bewegung": "kran_runter", "staerke": 0.6 }, "uebergang": { "art": "schwarzblende", "dauer": 0.4 }, "notiz": "S09 jeden Abend unter der Laterne" },
+        { "von": "S09~brav", "kamera": { "preset": "gross", "ziel": "jori", "bild_y": 0.36, "bewegung": "ranfahren" }, "notiz": "brav mit dem Schal vor dem Mund" },
+        { "von": "S10-0.05", "kamera": { "preset": "nah", "ziel": "jori", "winkel": -35, "abstand": 1.3, "bild_y": 0.34 }, "notiz": "Hah (1)" },
+        { "von": "S10+0.33", "kamera": { "preset": "nah", "ziel": "jori", "winkel": 35, "abstand": 1.3, "bild_y": 0.34 }, "notiz": "Hah (2)" },
+        { "von": "S10+0.72", "kamera": { "preset": "gross", "ziel": "jori", "bild_y": 0.36, "bewegung": "schnell_ran" }, "notiz": "Hah (3)" },
+        { "von": "S11-0.05", "kamera": { "preset": "vogel", "ziel": "jori" }, "notiz": "S11 Nichts." },
+        { "von": "S12-0.05", "kamera": { "preset": "detail", "ziel": "jori.gesicht", "bild_y": 0.42, "bewegung": "ranfahren" }, "notiz": "S12 der Schal dampft" }
+      ]
+    },
+    {
+      "id": "wintermarkt",
+      "von": "S13-0.05",
+      "notiz": "S13–S21: Samstag, Wintermarkt. Himmel voller Bilder, nur über Jori nichts. Pia zieht den Schal weg: Riesenwolke über dem Rathaus, es schneit.",
+      "ort": { "name": "marktplatz", "uhrzeit": "16:30" },
+      "licht": "sonnenuntergang",
+      "figuren": {
+        "jori": { "pos": [0, 0, 7.0], "richtung": 180, "ausdruck": "traurig" },
+        "jori_frei": { "pos": [0, 0, 7.0], "richtung": 180, "ausdruck": "wow", "sichtbar": false },
+        "pia": { "pos": [-0.95, 0, 7.2], "richtung": 160, "ausdruck": "freude" },
+        "papa": { "pos": [1.75, 0, 8.4], "richtung": 195, "ausdruck": "freude" },
+        "eckbert": { "pos": [-3.3, 0, 5.4], "richtung": 165, "ausdruck": "stolz" },
+        "nachbarin": { "pos": [3.4, 0, 5.6], "richtung": 200, "ausdruck": "freude" },
+        "kind_markt": { "pos": [-2.2, 0, 9.6], "richtung": 175, "ausdruck": "freude" }
+      },
+      "requisiten": [
+        { "id": "leute", "typ": "menge", "pos": [0, 0, 12.8], "richtung": 180, "anzahl": 30, "breite": 18, "tiefe": 4, "stil": "gemischt", "kinder": 0.4, "bis": "S20-0.05" },
+        { "id": "leute_jubel", "typ": "menge", "pos": [0, 0, 12.8], "richtung": 180, "anzahl": 30, "breite": 18, "tiefe": 4, "stil": "jubeln", "kinder": 0.4, "von": "S20-0.05" },
+        { "id": "schild_markt", "typ": "schild", "pos": [5.6, 0, 2.6], "richtung": 200, "text": "WOLKENMALEN HEUTE!", "farbe": "#2f6fdb", "textfarbe": "#ffffff", "rand": "#f7cf2d", "breite": 1.6, "hoehe": 1.5 }
+      ],
+      "texte": [
+        { "flaeche": "marktstand_schild", "text": "LEBKUCHEN" }
+      ],
+      "aktionen": [
+        { "wer": "jori", "was": "kraft_hauchen", "von": "S13+1.2", "dauer": 0.9 },
+        { "wer": "jori", "ausdruck": "den_traenen_nah", "von": "S14-0.1" },
+        { "wer": "jori", "was": "anschauen", "ziel": [0, 12, 5.5], "von": "S14", "dauer": 1.4 },
+        { "wer": "pia", "was": "pusten", "von": "S13+1.05", "dauer": 0.7 },
+        { "wer": "kind_markt", "was": "pusten", "von": "S13+0.2", "dauer": 0.8 },
+        { "wer": "pia", "was": "drehen", "zu": "jori", "von": "S15-0.05", "dauer": 0.35 },
+        { "wer": "pia", "ausdruck": "entschlossen", "von": "S15" },
+        { "wer": "pia", "was": "ziehen", "von": "S15+0.3", "dauer": 0.9 },
+        { "wer": "jori", "was": "verschwinden", "puff": false, "von": "S15+0.78", "dauer": 0.05 },
+        { "wer": "jori_frei", "was": "erscheinen", "puff": false, "von": "S15+0.78", "dauer": 0.05 },
+        { "wer": "pia", "was": "zeigen", "ziel": [0, 16, -8], "von": "S16-0.1", "dauer": 1.2 },
+        { "wer": "pia", "was": "reden", "gesten": false, "von": "S16", "dauer": 0.8 },
+        { "wer": "jori_frei", "ausdruck": "entschlossen", "von": "S16+0.4" },
+        { "wer": "jori_frei", "was": "kraft_hauchen", "von": "S17-0.45", "dauer": 1.6 },
+        { "wer": "jori_frei", "ausdruck": "stern_augen", "von": "S18+0.7" },
+        { "wer": "pia", "ausdruck": "wow", "von": "S18" },
+        { "wer": "papa", "ausdruck": "wow", "von": "S18+0.2" },
+        { "wer": "eckbert", "ausdruck": "wow", "von": "S18+0.3" },
+        { "wer": "nachbarin", "ausdruck": "wow", "von": "S18+0.25" },
+        { "wer": "kind_markt", "ausdruck": "wow", "von": "S18+0.15" },
+        { "wer": "jori_frei", "was": "jubeln", "von": "S20+0.1", "dauer": 1.3 },
+        { "wer": "pia", "was": "jubeln", "von": "S20+0.2", "dauer": 1.3 },
+        { "wer": "papa", "was": "jubeln", "von": "S20+0.3", "dauer": 1.2 },
+        { "wer": "kind_markt", "was": "jubeln", "von": "S20", "dauer": 1.4 },
+        { "wer": "eckbert", "ausdruck": "lachen", "von": "S20+0.2" },
+        { "wer": "nachbarin", "ausdruck": "lachen", "von": "S20+0.2" },
+        { "wer": "pia", "ausdruck": "lachen", "von": "S21-0.2" },
+        { "wer": "jori_frei", "ausdruck": "stolz", "von": "S21-0.15" },
+        { "wer": "jori_frei", "was": "anschauen", "ziel": "kamera", "von": "S21-0.1", "dauer": 1.7 }
+      ],
+      "effekte": [
+        { "typ": "atembild", "pos": [-4.6, 7.6, 6.0], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "stern", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.7, "glitzer": 12, "ausblenden": 1.0, "variante": 4 },
+        { "typ": "atembild", "pos": [-2.9, 5.4, 9.5], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "herz", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.4, "ausblenden": 1.0, "variante": 4 },
+        { "typ": "atembild", "pos": [4.4, 6.3, 4.0], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "fisch", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.8, "treiben": [-0.22, 0, 0], "steigen": 0, "ausblenden": 1.0, "variante": 4 },
+        { "typ": "atembild", "pos": [6.6, 8.6, 9.0], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "katze", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.7, "ausblenden": 1.0, "variante": 4 },
+        { "typ": "atembild", "pos": [-7.6, 6.6, 2.0], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "tanne", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.9, "ausblenden": 1.0, "variante": 4 },
+        { "typ": "atembild", "pos": [3.4, 5.3, 10.8], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "schneemann", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.5, "ausblenden": 1.0, "variante": 4 },
+        { "typ": "atembild", "pos": [-6.8, 9.6, 11.0], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "mond", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.8, "ausblenden": 1.0, "variante": 4 },
+        { "typ": "atembild", "pos": [8.6, 6.4, 0.5], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "herz", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.6, "ausblenden": 1.0, "variante": 5 },
+        { "typ": "atembild", "pos": [2.0, 10.4, -1.5], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "stern", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.8, "glitzer": 8, "ausblenden": 1.0, "variante": 5 },
+        { "typ": "atembild", "pos": [-3.2, 9.0, -3.0], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "fisch", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.9, "treiben": [0.2, 0, 0], "steigen": 0, "ausblenden": 1.0, "variante": 5 },
+        { "typ": "atembild", "pos": [-9.4, 5.2, 7.8], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "schneemann", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.5, "ausblenden": 1.0, "variante": 5 },
+        { "typ": "atembild", "pos": [9.6, 8.8, 13.0], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "katze", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.6, "ausblenden": 1.0, "variante": 5 },
+        { "typ": "atembild", "pos": [-5.6, 4.6, 12.5], "mund": [0, 0, 0], "versatz": [0, 0, 0], "form": "herz", "von": "S13-0.05", "bis": "S18+0.9", "vorlauf": 4, "groesse": 1.1, "ausblenden": 1.0, "variante": 6 },
+        { "typ": "atembild", "an": "kind_markt.gesicht", "form": "fisch", "von": "S13+0.2", "bis": "S18+0.9", "aufbau": 0.9, "groesse": 0.9, "versatz": [-0.6, 0.9, 0.4], "ausblenden": 1.0, "variante": 7 },
+        { "typ": "atembild", "an": "pia.gesicht", "form": "herz", "von": "S13+1.05", "bis": "S18+0.9", "aufbau": 0.8, "groesse": 0.85, "versatz": [1.2, 0.9, 0.3], "ausblenden": 1.0, "variante": 7 },
+        { "typ": "atembild", "an": "jori_frei.gesicht", "form": "riesenwolke", "von": "S17", "bis": "ende", "aufbau": 3.0, "groesse": 36, "versatz": [0, 28, 23], "steigen": 0.06, "strom": 0.11, "kamera_abstand": 1.3, "ausblenden": 0, "variante": 1, "schnee": 1400, "schnee_ab": 4.78, "flocke": 0.15, "schnee_tempo": 3.2, "schnee_flaeche": [34, 16, 32], "schnee_versatz": [0, -12, 21], "notiz": "die ganze geübte Atemluft auf einmal: Wolke größer als das Rathaus, ab S20 schneit es" },
+        { "typ": "schnee", "von": "S20-0.05", "bis": "ende", "anzahl": 500, "staerke": 1.2 },
+        { "typ": "frost", "pos": [0, 0, 5], "radius": 15, "tiefe": 13, "farbe": "#eef4fb", "von": "S20+0.2", "dauer": 2.6, "notiz": "der Platz wird weiß" }
+      ],
+      "einstellungen": [
+        { "kamera": { "pos": [0, 1.7, 20.5], "blick": [0, 7.5, 2], "fov": 62, "pos_ende": [0, 2.3, 18.8] }, "uebergang": "weissblitz", "notiz": "S13 Samstag: Himmel voller Bilder" },
+        { "von": "S13+1.05", "kamera": { "preset": "nah", "ziel": "pia", "abstand": 1.4, "bild_y": 0.4 }, "notiz": "Pia haucht noch ein Herz" },
+        { "von": "S14-0.05", "kamera": { "preset": "frosch", "ziel": "jori" }, "notiz": "S14 nur über mir ist nichts" },
+        { "von": "S15-0.05", "kamera": { "preset": "amerikanisch", "ziel": ["pia", "jori"] }, "notiz": "S15 Pia zieht den Schal weg" },
+        { "von": "S15+0.83", "kamera": { "preset": "gross", "ziel": "jori_frei", "bild_y": 0.34 }, "notiz": "Schal unten – Joris Mund ist frei" },
+        { "von": "S16-0.05", "kamera": { "preset": "gross", "ziel": "pia", "bild_y": 0.34 }, "notiz": "S16 Jetzt, Jori!" },
+        { "von": "S17-0.05", "kamera": { "preset": "gross", "ziel": "jori_frei", "bild_y": 0.36, "bewegung": "schnell_ran" }, "notiz": "S17 Hah." },
+        { "von": "S18-0.05", "kamera": { "pos": [4.6, 1.15, 9.2], "blick": [-0.6, 4.2, 2.2], "fov": 62 }, "uebergang": "weissblitz", "notiz": "S18 alles kommt heraus" },
+        { "von": "S18+0.8", "kamera": { "pos": [0.5, 1.25, 2.0], "blick": [0.5, 2.6, 9], "fov": 60 }, "notiz": "alle staunen" },
+        { "von": "S19-0.05", "kamera": { "pos": [0, 2.3, 23.5], "blick": [0, 13.5, -14], "fov": 66, "pos_ende": [0, 2.0, 25.5] }, "notiz": "S19 größer als das Rathaus" },
+        { "von": "S20-0.05", "kamera": { "pos": [0.8, 1.3, 10.5], "blick": [0, 12, -6], "fov": 64 }, "uebergang": "weissblitz", "notiz": "S20 aus der Wolke fällt Schnee" },
+        { "von": "S21-0.05", "kamera": { "preset": "nah", "ziel": "jori_frei", "abstand": 1.25, "bild_y": 0.32 }, "notiz": "S21 Pointe: Mein Schal hat geschneit" }
+      ]
+    }
+  ],
+  "ende": { "uebergang": "schwarzblende", "dauer": 0.45 }
+}

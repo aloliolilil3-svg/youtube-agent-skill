@@ -131,6 +131,26 @@ test('Warnungen: lange Einstellung, Gesicht hinter dem Untertitel, viele Blitze'
   assert.match(w3[0].text, /die Szene endet aber bei 12\.50 s – er wird abgeschnitten/);
 });
 
+test('Effekte: Pflicht-Parameter, Requisit-IDs und Ziele meldet schon der Prüfer', async () => {
+  const db = basis();
+  db.szenen[0].requisiten = [{ id: 'paket', typ: 'geschenk', pos: [0, 0, 1] }];
+  db.szenen[0].effekte = [
+    { typ: 'bewegen', nach: [0, 0, 2], von: 'S01' },                       // requisit fehlt
+    { typ: 'oeffnen', requisit: 'pakett', von: 'S02' },                    // Tippfehler
+    { typ: 'schweben', requisiten: ['paket', 'xyz'], von: 'S03' },          // ein Eintrag unbekannt
+    { typ: 'leine', an: 'mia.hand_rechts', zu: 'hundi', von: 'S01' },      // Ziel unbekannt
+    { typ: 'bewegen', requisit: 'paket', nach: [0, 0, 2], von: 'S04' },    // richtig
+  ];
+  const e = await pruefe(db, Z);
+  const t = texte(e);
+  assert.match(t, /„bewegen“ braucht „requisit“/);
+  assert.match(t, /Requisit „pakett“ gibt es in dieser Szene nicht.*Meintest du „paket“\?/);
+  assert.match(t, /Requisit „xyz“ gibt es in dieser Szene nicht/);
+  assert.match(t, /Ziel „hundi“ unbekannt/);
+  assert.equal(e.fehler.length, 4, 'der richtige Effekt erzeugt keinen Fehler');
+  assert.ok(e.fehler.every((f) => f.zeile > 0 && /Effekt/.test(f.ort)), 'Zeile und Ort (Szene › Effekt) sind angegeben');
+});
+
 test('Plan ist reines JSON (geht unverändert an den Browser)', async () => {
   const e = await pruefe(json(DEMO), Z);
   assert.deepEqual(JSON.parse(JSON.stringify(e.plan)), e.plan);

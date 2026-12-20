@@ -134,7 +134,15 @@ test('bewegen, oeffnen und schweben sind deterministisch (Reihenfolge, zweiter B
 test('Effekt „bewegen“ mit unbekanntem Requisit meldet sich verständlich', { timeout: 120000 }, async () => {
   const db = { titel: 'x', figuren: { mia: {} }, szenen: [{ ort: 'park', figuren: { mia: { spot: 'weg_mitte' } }, effekte: [{ typ: 'bewegen', requisit: 'gibtsnicht', nach: [0, 0, 0], von: 'S01' }], einstellungen: [{ kamera: 'totale' }] }] };
   const zeiten = { saetze: [{ nr: 1, text: 'Eins.', start: 0, ende: 1 }], dauer: 1 };
-  const { plan } = await pruefe(db, zeiten);
+  // 1) Schon der Prüfer (--pruefen) meldet die falsche ID – mit Zeile, nicht erst beim Rendern.
+  const geprueft = await pruefe(db, zeiten);
+  assert.match(geprueft.fehler.map((f) => f.text).join('\n'), /Requisit „gibtsnicht“ gibt es in dieser Szene nicht/);
+  // 2) Der Browser bleibt das Sicherheitsnetz: gültigen Plan bauen und darin die ID verbiegen.
+  db.szenen[0].requisiten = [{ id: 'kiste1', typ: 'holzkiste', pos: [0, 0, 0] }];
+  db.szenen[0].effekte[0].requisit = 'kiste1';
+  const { plan, fehler } = await pruefe(db, zeiten);
+  assert.deepEqual(fehler, []);
+  plan.szenen[0].effekte[0].params.requisit = 'gibtsnicht';
   const s = await seiteMit(plan);
   try {
     await assert.rejects(() => png(s, 0.5), /Requisit „gibtsnicht“ gibt es in dieser Szene nicht/);
