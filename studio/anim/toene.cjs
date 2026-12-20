@@ -1,0 +1,629 @@
+#!/usr/bin/env node
+'use strict';
+// Geräusche zum Film: liest ein Drehbuch genau wie render.cjs (dieselbe Engine löst die Satz-Anker
+// auf und berechnet die Bewegungen) und schreibt, wann welches EIGENE Geräusch kommt – passend zu den
+// Bildern des gerenderten Films. Die Klänge selbst erzeugt studio/ton/geraeusche.py (nichts Fremdes).
+//
+//   node studio/anim/toene.cjs --drehbuch D.json --zeiten Z.json --out toene.json [--nachlauf SEK]
+//        [--fps N] [--zuordnung DATEI] [--ohne-korrektur] [--liste]
+//
+// Ausgabe (JSON, sortiert, Zeiten auf ms gerundet):
+//   {"version": 1, "dauer": Länge des Films in s (mit Nachlauf, auf ganze Bilder wie render.cjs),
+//    "cues": [{"t": s, "geraeusch": Name, "staerke": 0..1, "quelle": "effekt:funkeln@S03"}, …],
+//    "teppiche": [{"von": s, "bis": s, "geraeusch": "regen_teppich", "staerke": 0..1, "quelle": …}, …],
+//    "musik_vorschlag": "froehlich" | … | "aus"}
+//   „t“ ist der Start des Geräuschs – schon bis zu 0.15 s vor dem sichtbaren Moment (Wusch-Geräusche
+//   brauchen Anlauf). Welche Geräusche wozu gehören und die Geschmacksregeln (höchstens eins pro 0.6 s,
+//   dasselbe nicht zweimal in 1.2 s, im Schnitt eins alle 2–3 s): studio/ton/zuordnung.json.
+//
+// Korrektur-Datei (freiwillig) neben dem Drehbuch: <gleicher Name>.toene.json,
+// z. B. studio/drehbuecher/008-moebel-haustier.toene.json:
+//   {
+//     "aus":  ["ortswechsel:*", "effekt:konfetti@S06", "wusch"],
+//     "dazu": [{"zeit": "S05+0.3", "geraeusch": "pling", "staerke": 0.8},
+//              {"von": "S12", "bis": "S14", "geraeusch": "regen_teppich", "staerke": 0.4}],
+//     "musik": "gemuetlich"
+//   }
+//   aus   – Muster (* und ?) auf „quelle“ oder den Geräusch-Namen: diese Geräusche/Teppiche fallen weg.
+//   dazu  – zusätzliche Geräusche ("zeit") oder Teppiche ("von"/"bis"); Zeiten als Anker wie im Drehbuch
+//           ("S05", "S05+0.3", "S05~Wort", "ende-1", Sekunden). Sie bleiben immer drin; automatische
+//           Geräusche halten Abstand zu ihnen. "staerke" 0..1 (Standard 0.7, Teppiche 0.4).
+//   musik – Stimmung (froehlich, gemuetlich, spannend, geheimnisvoll, weltraum, festlich, kampf) oder "aus".
+// Quellen (für "aus"; <von> steht wie im Drehbuch): effekt:<typ>@<von> · auto:<typ>:<figur>@<von>
+// (z. B. Rauchwölkchen von „erscheinen“) · aktion:<was>:<figur>@<von> · uebergang:<art>@<von> ·
+// ortswechsel:<ort>@<von> · kamera:<bewegung>@<von> · licht:<stimmung>@<von> · ort:<ort>@<von> · dazu:<geraeusch>@<zeit>.
+// Mit --liste zeigt das Programm alle Geräusche mit Quelle – auch die weggelassenen und warum.
+//
+// Exit-Code 0 = ok, 1 = Fehler (Drehbuch, Zeiten, Zuordnung oder Korrektur-Datei).
+
+const fs = require('fs');
+const path = require('path');
+const { pathToFileURL } = require('url');
+const R = require('./render.cjs');
+
+const ANIM = __dirname;
+const STUDIO = path.resolve(ANIM, '..');
+const ZUORDNUNG = path.join(STUDIO, 'ton', 'zuordnung.json');
+
+// Fester Vertrag mit studio/ton/geraeusche.py, musik.py und dem Mischer – nur diese Namen.
+const GERAEUSCHE = ['wusch', 'wusch_lang', 'pling', 'muenze', 'glitzer', 'schimmer', 'magie', 'blitz_zing', 'puff',
+  'plopp', 'blasen', 'platsch', 'tropfen', 'klirr', 'kaelte', 'rauch', 'wind', 'noten', 'feuerwerk', 'regenbogen',
+  'boing', 'fallen', 'plumps', 'knall', 'donner', 'aufladen', 'schockwelle', 'strahl', 'stein', 'schweben', 'tuer',
+  'tada', 'hui', 'wackeln', 'herz', 'zisch'];
+const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich'];
+const STIMMUNGEN = ['froehlich', 'gemuetlich', 'spannend', 'geheimnisvoll', 'weltraum', 'festlich', 'kampf'];
+const ZEITEN_MOMENT = /^(start|ende|mitte|abheben|aufsetzen|aufprall|blende_start|(anteil|plus):\d+(\.\d+)?|param:[a-z][a-z0-9_]*)$/;
+const REGEL_FELDER = ['geraeusch', 'teppich', 'staerke', 'zeit', 'spielraum', 'wenn', 'staerke_param', 'mindestens', 'hinweis', 'warum'];
+
+const NutzerFehler = R.NutzerFehler;
+const fehler = (t) => { throw new NutzerFehler(t); };
+const r3 = (x) => Math.round(x * 1000) / 1000;
+const r2 = (x) => Math.round(x * 100) / 100;
+const clamp = (x, a, b) => (x < a ? a : x > b ? b : x);
+
+const HILFE = `Geräusche zum Film (Drehbuch → Zeitplan für eigene Geräusche, Teppiche und Musik-Stimmung)
+
+Aufruf:
+  node studio/anim/toene.cjs --drehbuch DATEI --zeiten DATEI --out TOENE.json [Optionen]
+
+Optionen:
+  --drehbuch DATEI   Drehbuch (studio/drehbuecher/NNN-name.json) – dasselbe wie beim Rendern
+  --zeiten DATEI     Satzzeiten der Stimme (wie bei render.cjs; ohne: geschätzt – nur für Entwürfe)
+  --out DATEI        Ziel (.json): {"version","dauer","cues","teppiche","musik_vorschlag"}
+  --nachlauf S       wie bei render.cjs (Standard 0.6 s) – muss zum gerenderten Film passen
+  --fps N            wie bei render.cjs (Standard 30) – für die genaue Filmlänge
+  --zuordnung DATEI  andere Zuordnung (Standard: studio/ton/zuordnung.json)
+  --ohne-korrektur   die Korrektur-Datei <Drehbuch>.toene.json nicht beachten
+  --liste            alle Geräusche mit Zeit und Quelle zeigen (auch weggelassene, mit Grund)
+  --hilfe            diese Hilfe
+
+Korrektur-Datei neben dem Drehbuch (<gleicher Name>.toene.json, freiwillig):
+  {"aus": ["ortswechsel:*", "wusch"], "dazu": [{"zeit": "S05+0.3", "geraeusch": "pling", "staerke": 0.8}], "musik": "gemuetlich"}
+Format und Quellen-Namen: Kopf dieser Datei (studio/anim/toene.cjs).
+`;
+
+function argumente(argv) {
+  const a = { nachlauf: 0.6, fps: 30, zuordnung: ZUORDNUNG };
+  const text = (k, w) => { if (w === undefined || w.startsWith('--')) fehler(`${k} braucht einen Wert.`); return w; };
+  const zahl = (k, w, min, max, ganz = false) => {
+    const n = Number(text(k, w));
+    if (!Number.isFinite(n) || (ganz && !Number.isInteger(n))) fehler(`${k}: „${w}“ ist keine ${ganz ? 'ganze ' : ''}Zahl.`);
+    if (n < min || n > max) fehler(`${k}: ${n} liegt nicht zwischen ${min} und ${max}.`);
+    return n;
+  };
+  for (let i = 0; i < argv.length; i++) {
+    const k = argv[i];
+    switch (k) {
+      case '--drehbuch': a.drehbuch = text(k, argv[++i]); break;
+      case '--zeiten': a.zeiten = text(k, argv[++i]); break;
+      case '--out': a.out = text(k, argv[++i]); break;
+      case '--nachlauf': a.nachlauf = zahl(k, argv[++i], 0, 10); break;
+      case '--fps': a.fps = zahl(k, argv[++i], 1, 60, true); break;
+      case '--zuordnung': a.zuordnung = text(k, argv[++i]); break;
+      case '--ohne-korrektur': a.ohneKorrektur = true; break;
+      case '--liste': a.liste = true; break;
+      case '-h': case '--help': case '--hilfe': a.hilfe = true; break;
+      default: fehler(`Unbekannte Option „${k}“. Hilfe: node studio/anim/toene.cjs --hilfe`);
+    }
+  }
+  if (a.hilfe) return a;
+  if (!a.drehbuch) fehler('--drehbuch fehlt. Hilfe: node studio/anim/toene.cjs --hilfe');
+  if (!a.out && !a.liste) fehler('--out DATEI.json fehlt (oder --liste zum Anschauen).');
+  if (a.out && !/\.json$/i.test(a.out)) fehler('--out muss auf .json enden.');
+  return a;
+}
+
+// ---------------------------------------------------------------- Zuordnung laden und prüfen
+function regelnVon(eintrag) { return eintrag == null ? [] : Array.isArray(eintrag) ? eintrag : [eintrag]; }
+
+function ladeZuordnung(datei) {
+  if (!fs.existsSync(datei)) fehler(`Zuordnung „${datei}“ nicht gefunden.`);
+  let Z;
+  try { Z = JSON.parse(fs.readFileSync(datei, 'utf8')); } catch (e) { fehler(`Zuordnung ${rel(datei)} ist kein gültiges JSON: ${e.message}`); }
+  const F = [];
+  const gleich = (a, b) => Array.isArray(a) && a.length === b.length && b.every((x) => a.includes(x));
+  if (!Z || typeof Z !== 'object') fehler(`Zuordnung ${rel(datei)}: muss ein JSON-Objekt sein.`);
+  if (!Z.geraeusche || !gleich(Object.keys(Z.geraeusche), GERAEUSCHE)) F.push(`„geraeusche“ muss genau die vereinbarten Namen enthalten (${GERAEUSCHE.join(', ')}).`);
+  if (!gleich(Z.teppiche, TEPPICHE)) F.push(`„teppiche“ muss genau ${TEPPICHE.join(', ')} sein.`);
+  if (!gleich(Z.stimmungen, STIMMUNGEN)) F.push(`„stimmungen“ muss genau ${STIMMUNGEN.join(', ')} sein.`);
+  if (!gleich(Z.wichtigkeit, GERAEUSCHE)) F.push('„wichtigkeit“ muss jedes Geräusch genau einmal nennen (wichtigstes zuerst).');
+  for (const [g, o] of Object.entries(Z.geraeusche || {})) {
+    if (!o || typeof o.vorlauf !== 'number' || o.vorlauf < 0) F.push(`geraeusche.${g}.vorlauf fehlt (Sekunden ≥ 0).`);
+  }
+  const rg = Z.regeln || {};
+  for (const k of ['abstand', 'gleich_abstand', 'pro_sekunde', 'fenster', 'fenster_max', 'zusammen', 'vorlauf_max', 'ende_frei', 'teppich_luecke', 'teppich_min']) {
+    if (typeof rg[k] !== 'number' || rg[k] < 0) F.push(`regeln.${k} fehlt (Zahl ≥ 0).`);
+  }
+  if (rg.vorlauf_max > 0.15) F.push('regeln.vorlauf_max darf höchstens 0.15 s sein.');
+  const pruefeRegel = (r, wo, { cue = true, teppich = true } = {}) => {
+    if (r === null) return;
+    if (!r || typeof r !== 'object' || Array.isArray(r)) { F.push(`${wo}: Regel muss ein Objekt sein.`); return; }
+    for (const k of Object.keys(r)) if (!REGEL_FELDER.includes(k)) F.push(`${wo}: unbekanntes Feld „${k}“.`);
+    if (r.geraeusch !== undefined && !(cue && GERAEUSCHE.includes(r.geraeusch))) F.push(`${wo}: „${r.geraeusch}“ ist kein vereinbartes Geräusch.`);
+    if (r.teppich !== undefined && !(teppich && TEPPICHE.includes(r.teppich))) F.push(`${wo}: „${r.teppich}“ ist kein vereinbarter Teppich.`);
+    if ((r.geraeusch === undefined) === (r.teppich === undefined)) F.push(`${wo}: genau eins von „geraeusch“ oder „teppich“ angeben.`);
+    if (r.staerke !== undefined && !(typeof r.staerke === 'number' && r.staerke > 0 && r.staerke <= 1)) F.push(`${wo}.staerke: Zahl über 0 bis 1.`);
+    if (r.zeit !== undefined && !(typeof r.zeit === 'string' && ZEITEN_MOMENT.test(r.zeit))) F.push(`${wo}.zeit: „${r.zeit}“ unbekannt.`);
+    if (r.spielraum !== undefined && !(typeof r.spielraum === 'number' && r.spielraum >= 0 && r.spielraum <= 3)) F.push(`${wo}.spielraum: Sekunden 0–3.`);
+    if (r.wenn !== undefined && (!r.wenn || typeof r.wenn !== 'object' || Array.isArray(r.wenn))) F.push(`${wo}.wenn: muss ein Objekt sein.`);
+    if (r.staerke_param !== undefined && !(r.staerke_param && typeof r.staerke_param.param === 'string' && r.staerke_param.bezug > 0 && typeof r.staerke_param.anteil === 'number')) F.push(`${wo}.staerke_param: {"param", "bezug" > 0, "anteil"}.`);
+  };
+  for (const teil of ['effekte', 'aktionen', 'uebergaenge', 'kamera', 'licht']) {
+    if (!Z[teil] || typeof Z[teil] !== 'object') { F.push(`„${teil}“ fehlt.`); continue; }
+    for (const [n, e] of Object.entries(Z[teil])) regelnVon(e).forEach((r, i) => pruefeRegel(r, `${teil}.${n}${Array.isArray(e) ? `[${i}]` : ''}`));
+  }
+  pruefeRegel(Z.ortswechsel, 'ortswechsel', { teppich: false });
+  for (const [n, o] of Object.entries(Z.orte || {})) {
+    if (o.wechsel !== undefined) pruefeRegel(o.wechsel, `orte.${n}.wechsel`, { teppich: false });
+    if (o.teppich !== undefined) pruefeRegel(o.teppich, `orte.${n}.teppich`, { cue: false });
+  }
+  const M = Z.musik || {};
+  if (!STIMMUNGEN.includes(M.standard)) F.push('musik.standard muss eine Stimmung sein.');
+  if (F.length) fehler(`Zuordnung ${rel(datei)}: ${F.join(' ')}`);
+  Z._rang = Object.fromEntries(Z.wichtigkeit.map((g, i) => [g, i]));
+  return Z;
+}
+
+// ---------------------------------------------------------------- Hilfen
+function rel(p) { return path.relative(process.cwd(), p) || p; }
+
+/** Anker so, wie er im Drehbuch steht (für die Quelle): von des Eintrags, sonst Szenenbeginn. */
+function ankerText(db, pfad) {
+  const m = /^szenen\.(\d+)(?:\.(aktionen|effekte|einstellungen)\.(\d+))?/.exec(pfad || '');
+  if (!m) return '?';
+  const s = db.szenen[+m[1]] || {};
+  const o = m[2] ? (s[m[2]] || [])[+m[3]] : null;
+  let v = o && o.von != null ? o.von : s.von;
+  if (v == null) v = 'start';
+  return typeof v === 'number' ? String(v) : String(v).replace(/\s+/g, '');
+}
+
+/** Bedingungen ("wenn") prüfen: Zahlen-Vergleiche, Listen oder Gleichheit. */
+function passt(wenn, werte) {
+  if (!wenn) return true;
+  for (const [k, bed] of Object.entries(wenn)) {
+    const w = werte[k];
+    const m = typeof bed === 'string' ? /^(>=|<=|>|<|!=|=)\s*(-?\d+(?:\.\d+)?)$/.exec(bed.trim()) : null;
+    if (m) {
+      const x = typeof w === 'number' ? w : typeof w === 'boolean' ? Number(w) : 0;
+      const y = Number(m[2]);
+      const ok = { '>=': x >= y, '<=': x <= y, '>': x > y, '<': x < y, '!=': x !== y, '=': x === y }[m[1]];
+      if (!ok) return false;
+    } else if (Array.isArray(bed)) { if (!bed.includes(w)) return false; } else if (w !== bed) return false;
+  }
+  return true;
+}
+
+/** Stärke einer Regel – wächst mit dem Parameter „staerke“ (oder staerke_param) des Effekts/der Aktion. */
+function staerkeVon(regel, werte) {
+  let s = regel.staerke ?? 0.5;
+  const sp = regel.staerke_param || { param: 'staerke', bezug: 1, anteil: 0.3 };
+  const w = werte[sp.param];
+  if (typeof w === 'number' && Number.isFinite(w)) s *= clamp(1 + sp.anteil * (w / sp.bezug - 1), 0.6, 1.4);
+  return clamp(s, 0.05, 1);
+}
+
+/** Besondere Momente einer Zustands-Aktion aus ihrer Bewegung (rein rechnerisch, wie beim Rendern). */
+function bewegungsMomente(seg) {
+  const d = seg.bis - seg.von;
+  if (!(d > 0) || !seg.plan || typeof seg.plan.wurzel !== 'function') return {};
+  const n = Math.max(2, Math.ceil(d * 120));
+  const ys = [], ks = [];
+  for (let i = 0; i <= n; i++) {
+    let w = null;
+    try { w = seg.plan.wurzel((d * i) / n); } catch (_) { w = null; }
+    ys.push(w && Number.isFinite(w.y) ? w.y : 0);
+    ks.push(w ? { k: w.k ?? 0, zu: w.haltung_zu } : { k: 0, zu: null });
+  }
+  const zeit = (i) => seg.von + (d * i) / n;
+  const y0 = ys[0], yE = ys[n];
+  const out = {};
+  for (let i = 1; i <= n; i++) if (ys[i] > y0 + 0.03) { out.abheben = zeit(i - 1); break; }
+  let iMax = 0;
+  for (let i = 1; i <= n; i++) if (ys[i] > ys[iMax]) iMax = i;
+  if (ys[iMax] > yE + 0.05) for (let i = iMax; i <= n; i++) if (ys[i] <= yE + 0.03) { out.aufsetzen = zeit(i); break; }
+  if (seg.ende && seg.ende.haltung === 'liegen' && seg.start && seg.start.haltung !== 'liegen') {
+    for (let i = 0; i <= n; i++) if (ks[i].zu === 'liegen' && ks[i].k >= 0.97) { out.liegen = zeit(i); break; }
+  }
+  out.aufprall = out.aufsetzen ?? out.liegen;
+  return out;
+}
+
+/** Zeitpunkt einer Regel ("zeit") für ein Ereignis {von, bis, momente, werte}. */
+function momentZeit(zeit, ev) {
+  const z = zeit || 'start';
+  const d = Math.max(0, ev.bis - ev.von);
+  if (z === 'start') return ev.von;
+  if (z === 'ende') return ev.bis;
+  if (z === 'mitte') return ev.von + d / 2;
+  if (z === 'blende_start') return ev.blende_start ?? ev.von;
+  if (z.startsWith('anteil:')) return ev.von + clamp(Number(z.slice(7)), 0, 1) * d;
+  if (z.startsWith('plus:')) return ev.von + Math.min(Number(z.slice(5)), d);
+  if (z.startsWith('param:')) { const w = ev.werte[z.slice(6)]; return ev.von + (typeof w === 'number' ? clamp(w, 0, d) : 0); }
+  const m = ev.momente || {};
+  if (z === 'abheben') return m.abheben ?? ev.von;
+  if (z === 'aufsetzen') return m.aufsetzen ?? ev.bis;
+  if (z === 'aufprall') return m.aufprall ?? ev.bis;
+  return ev.von;
+}
+
+// ---------------------------------------------------------------- Kandidaten aus dem Drehbuch
+function sammle(plan, db, Z, ablauf, mod, dauer) {
+  const kand = [];      // {sichtbar, grenze, g, staerke, quelle}
+  const teppiche = [];  // {von, bis, g, staerke, quelle, mindestens}
+  const fehlt = new Set();
+  const regs = mod.registry;
+
+  const neu = (regel, sichtbar, grenze, werte, quelle, s) => {
+    if (regel.teppich) return;
+    if (!(sichtbar >= s.von - 1e-6) || sichtbar >= s.bis - 0.05) return;   // nach dem Schnitt sieht man es nicht mehr
+    kand.push({ sichtbar, grenze: Math.max(sichtbar, Math.min(grenze, s.bis - 0.1)), g: regel.geraeusch, staerke: staerkeVon(regel, werte), quelle });
+  };
+  const teppich = (regel, von, bis, werte, quelle) => {
+    if (!regel.teppich || !(bis > von)) return;
+    teppiche.push({ von, bis, g: regel.teppich, staerke: staerkeVon(regel, werte), quelle, mindestens: regel.mindestens || 0 });
+  };
+  // Regeln eines Eintrags auf ein Ereignis anwenden
+  const anwenden = (eintrag, ev, quelle, s) => {
+    for (const regel of regelnVon(eintrag)) {
+      if (!regel || !passt(regel.wenn, ev.werte)) continue;
+      if (regel.teppich) { teppich(regel, Math.max(ev.von, s.von), Math.min(ev.bis, s.bis), ev.werte, quelle); continue; }
+      const t = momentZeit(regel.zeit, ev);
+      neu(regel, t, t + (regel.spielraum || 0), ev.werte, quelle, s);
+    }
+  };
+
+  let vorher = null;   // vorige Szene
+  for (const s of plan.szenen) {
+    const k = ablauf.kompiliereSzene(s, plan.figuren, plan.seed);
+
+    // Effekte aus dem Drehbuch
+    const reqPos = {};
+    for (const r of s.requisiten) reqPos[r.id] = r.pos ? r.pos.slice() : [0, 1, 0];
+    const effekte = s.effekte.slice().sort((a, b) => a.von - b.von);
+    for (const ef of effekte) {
+      const werte = { ...ef.params };
+      if (ef.typ === 'bewegen' && ef.params.requisit && ef.params.nach) {
+        const a = reqPos[ef.params.requisit] || [0, 0, 0], b = ef.params.nach;
+        werte.weg = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]);
+        werte.tempo = werte.weg / Math.max(0.05, ef.bis - ef.von);
+        reqPos[ef.params.requisit] = b.slice();
+      }
+      if (!(ef.typ in Z.effekte)) { fehlt.add(`Effekt „${ef.typ}“`); continue; }
+      anwenden(Z.effekte[ef.typ], { von: ef.von, bis: ef.bis, werte }, `effekt:${ef.typ}@${ankerText(db, ef.pfad)}`, s);
+    }
+
+    // Aktionen: Zustände (mit ihren automatischen Effekten) und Gesten
+    for (const [wer, f] of Object.entries(k.figuren)) {
+      const koerper = (plan.figuren[wer] || {}).koerper || 'mensch';
+      const aktionRoh = (pfad) => { const m = /aktionen\.(\d+)$/.exec(pfad || ''); return m ? (db.szenen[s.index].aktionen || [])[+m[1]] || {} : {}; };
+      for (const seg of f.segmente) {
+        const roh = aktionRoh(seg.pfad);
+        const params = { ...(s.aktionen.find((a) => a.pfad === seg.pfad) || {}).params };
+        const st = seg.start || {}, en = seg.ende || {};
+        const weg = Math.hypot((en.x ?? 0) - (st.x ?? 0), (en.y ?? 0) - (st.y ?? 0), (en.z ?? 0) - (st.z ?? 0));
+        const werte = { ...params, koerper, weg, tempo: weg / Math.max(0.05, seg.bis - seg.von), fallhoehe: Math.max(0, (st.y || 0) - (en.y || 0)), steigen: (en.y || 0) - (st.y || 0) };
+        const anker = ankerText(db, seg.pfad);
+        if (roh.was && seg.name in Z.aktionen) {
+          anwenden(Z.aktionen[seg.name], { von: seg.von, bis: seg.bis, werte, momente: bewegungsMomente(seg) }, `aktion:${seg.name}:${wer}@${anker}`, s);
+        }
+        for (const ef of (seg.plan && seg.plan.effekte) || []) {
+          const e = regs.hole('effekte', ef.typ);
+          if (!e) continue;
+          const typ = regs.kanonisch('effekte', ef.typ);
+          if (!(typ in Z.effekte)) { fehlt.add(`Effekt „${typ}“`); continue; }
+          const von = seg.von + ef.zeit;
+          anwenden(Z.effekte[typ], { von, bis: von + (ef.dauer || 0.9), werte: R_mitStandards(mod, e) }, `auto:${typ}:${wer}@${anker}`, s);
+        }
+      }
+      for (const g of f.gesten) {
+        const roh = aktionRoh(g.pfad);
+        if (roh.was == null || regs.kanonisch('aktionen', roh.was) !== g.name) continue;   // z. B. „nehmen“ beim Empfänger
+        if (!(g.name in Z.aktionen)) continue;
+        anwenden(Z.aktionen[g.name], { von: g.von, bis: g.bis, werte: { ...g.params, koerper } }, `aktion:${g.name}:${wer}@${ankerText(db, g.pfad)}`, s);
+      }
+    }
+
+    // Schnitte: Übergang, Ortswechsel, schnelle Kamerabewegung
+    s.einstellungen.forEach((e, i) => {
+      const anker = ankerText(db, e.pfad);
+      const kam = e.kamera || {};
+      if (kam.bewegung && Z.kamera[kam.bewegung]) {
+        for (const regel of regelnVon(Z.kamera[kam.bewegung])) neu(regel, e.von, e.von, {}, `kamera:${kam.bewegung}@${anker}`, s);
+      }
+      if (e.nr === 1) return;
+      const art = (e.uebergang && e.uebergang.art) || 'schnitt';
+      const ue = regelnVon(Z.uebergaenge[art]).filter((r) => r && r.geraeusch);
+      if (!(art in Z.uebergaenge)) fehlt.add(`Übergang „${art}“`);
+      const d = (e.uebergang && e.uebergang.dauer) || 0;
+      for (const regel of ue) {
+        const t = momentZeit(regel.zeit, { von: e.von, bis: e.von + d, blende_start: e.von - d / 2, werte: {} });
+        neu(regel, Math.max(t, vorher && i === 0 ? vorher.von : s.von), e.von + (regel.spielraum || 0), {}, `uebergang:${art}@${anker}`, i === 0 && vorher && t < s.von ? vorher : s);
+      }
+      if (!ue.length && i === 0 && vorher && vorher.ort.name !== s.ort.name) {
+        const o = Z.orte && Z.orte[s.ort.name];
+        for (const regel of regelnVon((o && o.wechsel) || Z.ortswechsel)) neu(regel, s.von, s.von, {}, `ortswechsel:${s.ort.name}@${anker}`, s);
+      }
+    });
+
+    // Ort: Teppich über die ganze Szene
+    const o = Z.orte && Z.orte[s.ort.name];
+    if (o && o.teppich) teppich(o.teppich, s.von, s.bis, {}, `ort:${s.ort.name}@${ankerText(db, `szenen.${s.index}`)}`);
+
+    // Licht: Stimmung am Szenenbeginn (falls neu) und Lichtwechsel
+    const lichtStrecken = [{ zu: s.licht.stimmung, von: s.von, neu: !vorher || lichtAmEnde(vorher) !== s.licht.stimmung, anker: ankerText(db, `szenen.${s.index}`) }];
+    const rohLicht = (db.szenen[s.index] || {}).licht;
+    (s.licht.wechsel || []).forEach((w, wi) => {
+      const roh = rohLicht && rohLicht.wechsel && rohLicht.wechsel[wi];
+      lichtStrecken.push({ zu: w.zu, von: w.von, neu: true, anker: roh && roh.von != null ? String(roh.von).replace(/\s+/g, '') : String(r3(w.von)) });
+    });
+    lichtStrecken.sort((a, b) => a.von - b.von);
+    lichtStrecken.forEach((l, li) => {
+      const eintrag = Z.licht[l.zu];
+      if (!eintrag) return;
+      const bis = li + 1 < lichtStrecken.length ? lichtStrecken[li + 1].von : s.bis;
+      for (const regel of regelnVon(eintrag)) {
+        if (regel.teppich) teppich(regel, Math.max(l.von, s.von), bis, {}, `licht:${l.zu}@${l.anker}`);
+        else if (l.neu) neu(regel, Math.max(l.von, s.von), Math.max(l.von, s.von) + (regel.spielraum || 0), {}, `licht:${l.zu}@${l.anker}`, s);
+      }
+    });
+    vorher = s;
+  }
+  return { kand, teppiche, fehlt: [...fehlt] };
+}
+
+function lichtAmEnde(s) {
+  const w = (s.licht.wechsel || []).slice().sort((a, b) => a.von - b.von);
+  return w.length ? w[w.length - 1].zu : s.licht.stimmung;
+}
+
+/** Standard-Parameter eines Effekts (automatische Effekte haben keine eigenen – wie im Browser). */
+function R_mitStandards(mod, e) {
+  const out = {};
+  for (const [n, spec] of Object.entries(e.parameter || {})) if (spec.standard !== undefined && typeof spec.standard !== 'function') out[n] = spec.standard;
+  return out;
+}
+
+// ---------------------------------------------------------------- Auswahl nach den Geschmacksregeln
+function zusammenfassen(kand, zus) {
+  const out = [];
+  const nachG = new Map();
+  for (const c of kand) { if (!nachG.has(c.g)) nachG.set(c.g, []); nachG.get(c.g).push(c); }
+  for (const liste of nachG.values()) {
+    liste.sort((a, b) => a.t - b.t);
+    let gruppe = [];
+    const fertig = () => {
+      if (!gruppe.length) return;
+      const best = gruppe.reduce((a, b) => (b.staerke > a.staerke ? b : a));
+      out.push({ ...best, t: gruppe[0].t, grenze: Math.max(...gruppe.map((x) => x.grenze)), staerke: Math.min(1, best.staerke + 0.05 * (gruppe.length - 1)), anzahl: gruppe.length });
+      gruppe = [];
+    };
+    for (const c of liste) {
+      if (gruppe.length && c.t - gruppe[0].t > zus + 1e-9) fertig();
+      gruppe.push(c);
+    }
+    fertig();
+  }
+  return out;
+}
+
+// 1) nach Wichtigkeit setzen (mit Abstand, gleiches Geräusch, Fenster; Spielraum nach hinten),
+// 2) sind es mehr als im Schnitt erlaubt: zuerst dort ausdünnen, wo es eng ist (unwichtige zuerst).
+function waehle(kand, fest, Z, dauer) {
+  const rg = Z.regeln;
+  const genommen = fest.map((c) => ({ ...c, fest: true }));
+  const weg = [];
+  const budget = Math.max(fest.length, Math.floor(dauer * rg.pro_sekunde));
+  const letzte = dauer - rg.ende_frei;
+  const frei = (t, g) => {
+    for (const u of genommen) {
+      const abst = Math.abs(t - u.t);
+      if (abst < rg.abstand - 1e-6) return 'zu dicht';
+      if (u.g === g && abst < rg.gleich_abstand - 1e-6) return 'gleiches Geräusch zu nah';
+    }
+    const zeiten = genommen.map((u) => u.t).concat(t).sort((a, b) => a - b);
+    const j = zeiten.indexOf(t), N = rg.fenster_max;
+    for (let i = Math.max(0, j - N); i <= j; i++) if (i + N < zeiten.length && zeiten[i + N] - zeiten[i] < rg.fenster - 1e-6) return 'zu viele auf einmal';
+    return null;
+  };
+  const reihe = kand.slice().sort((a, b) => Z._rang[a.g] - Z._rang[b.g] || b.staerke - a.staerke || a.t - b.t);
+  for (const c of reihe) {
+    if (c.t > letzte) { weg.push({ ...c, grund: 'zu nah am Ende' }); continue; }
+    let grund = null, t = c.t;
+    const bis = Math.min(c.grenze, letzte);
+    for (let i = 0; ; i++) {
+      t = r3(c.t + 0.05 * i);
+      if (t > bis + 1e-9) { t = null; break; }
+      grund = frei(t, c.g);
+      if (!grund) break;
+    }
+    if (t == null || grund) { weg.push({ ...c, grund: grund || 'zu dicht' }); continue; }
+    genommen.push({ ...c, t });
+  }
+  genommen.sort((a, b) => a.t - b.t);
+  return { genommen, weg };
+}
+
+function teppicheFertig(liste, Z, dauer) {
+  const rg = Z.regeln;
+  const nachG = new Map();
+  for (const t of liste) {
+    const x = { ...t, von: clamp(t.von, 0, dauer), bis: clamp(t.bis, 0, dauer) };
+    if (!(x.bis > x.von)) continue;
+    if (!nachG.has(x.g)) nachG.set(x.g, []);
+    nachG.get(x.g).push(x);
+  }
+  const out = [];
+  for (const l of nachG.values()) {
+    l.sort((a, b) => a.von - b.von);
+    let cur = null;
+    for (const t of l) {
+      if (cur && t.von <= cur.bis + rg.teppich_luecke) {
+        cur.bis = Math.max(cur.bis, t.bis); cur.staerke = Math.max(cur.staerke, t.staerke); cur.mindestens = Math.max(cur.mindestens, t.mindestens);
+      } else { if (cur) out.push(cur); cur = { ...t }; }
+    }
+    if (cur) out.push(cur);
+  }
+  return out.filter((t) => t.bis - t.von >= Math.max(rg.teppich_min, t.mindestens || 0)).sort((a, b) => a.von - b.von || a.g.localeCompare(b.g));
+}
+
+// ---------------------------------------------------------------- Musik-Vorschlag
+function musikVorschlag(plan, Z, dauer) {
+  const M = Z.musik;
+  const anteil = (pruef) => plan.szenen.reduce((sum, s) => sum + (pruef(s) ? Math.max(0, Math.min(s.bis, dauer) - s.von) : 0), 0) / Math.max(dauer, 1e-3);
+  const aktionen = (s) => s.aktionen.filter((a) => a.was).map((a) => a.was);
+  const effekte = (s) => s.effekte.map((e) => e.typ);
+  if (M.kampf) {
+    const n = plan.szenen.reduce((sum, s) => sum + aktionen(s).filter((a) => M.kampf.aktionen.includes(a)).length + effekte(s).filter((e) => M.kampf.effekte.includes(e)).length, 0);
+    if (n >= (M.kampf.mindestens || 3)) return 'kampf';
+  }
+  if (M.weltraum) {
+    const all = anteil((s) => M.weltraum.orte.includes(s.ort.name));
+    const nacht = anteil((s) => M.weltraum.nacht.includes(s.licht.stimmung));
+    if (all >= M.weltraum.anteil || (all > 0 && nacht >= M.weltraum.nacht_anteil)) return 'weltraum';
+  }
+  if (M.festlich) {
+    const fest = anteil((s) => effekte(s).some((e) => M.festlich.effekte.includes(e)) || s.requisiten.some((r) => M.festlich.requisiten.includes(r.typ)));
+    if (fest >= M.festlich.anteil) return 'festlich';
+  }
+  if (M.spannend && anteil((s) => M.spannend.licht.includes(s.licht.stimmung) || (s.licht.wechsel || []).some((w) => M.spannend.licht.includes(w.zu))) >= M.spannend.anteil) return 'spannend';
+  return M.standard;
+}
+
+// ---------------------------------------------------------------- Korrektur-Datei
+function korrekturPfad(drehbuch) { return drehbuch.replace(/\.json$/i, '') + '.toene.json'; }
+
+function muster(m) {
+  const re = '^' + String(m).replace(/[.+^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\?/g, '.') + '$';
+  return new RegExp(re, 'i');
+}
+
+function ladeKorrektur(datei, mod, zeiten, dauer) {
+  let wert;
+  try { wert = mod.json.parseMitZeilen(fs.readFileSync(datei, 'utf8')).wert; } catch (e) { fehler(`Korrektur-Datei ${rel(datei)}: JSON-Fehler ${e.zeile ? 'in ' : ''}${e.message}`); }
+  const wo = `Korrektur-Datei ${rel(datei)}`;
+  if (!wert || typeof wert !== 'object' || Array.isArray(wert)) fehler(`${wo}: muss ein JSON-Objekt sein ({"aus": [...], "dazu": [...], "musik": "..."}).`);
+  for (const k of Object.keys(wert)) if (!['aus', 'dazu', 'musik', 'notiz', 'notizen'].includes(k)) fehler(`${wo}: unbekanntes Feld „${k}“ (erlaubt: aus, dazu, musik).`);
+  const aus = wert.aus ?? [];
+  if (!Array.isArray(aus) || !aus.every((x) => typeof x === 'string' && x.trim())) fehler(`${wo}: „aus“ muss eine Liste von Mustern sein, z. B. ["ortswechsel:*", "wusch"].`);
+  const zeit = (w, feld) => {
+    try {
+      const t = mod.zeit.loeseAnker(typeof w === 'string' && /^-?\d+(\.\d+)?$/.test(w.trim()) ? Number(w) : w, zeiten);
+      if (t < 0 || t > dauer) fehler(`${wo}: ${feld} = ${t} s liegt außerhalb des Films (0–${r3(dauer)} s).`);
+      return t;
+    } catch (e) { if (e instanceof NutzerFehler) throw e; fehler(`${wo}: ${feld}: ${e.message}`); }
+  };
+  const cues = [], teppiche = [];
+  const dazu = wert.dazu ?? [];
+  if (!Array.isArray(dazu)) fehler(`${wo}: „dazu“ muss eine Liste sein.`);
+  dazu.forEach((d, i) => {
+    const f = `dazu[${i}]`;
+    if (!d || typeof d !== 'object' || Array.isArray(d)) fehler(`${wo}: ${f} muss ein Objekt sein, z. B. {"zeit": "S05+0.3", "geraeusch": "pling", "staerke": 0.8}.`);
+    for (const k of Object.keys(d)) if (!['zeit', 'von', 'bis', 'geraeusch', 'staerke', 'notiz'].includes(k)) fehler(`${wo}: ${f}: unbekanntes Feld „${k}“.`);
+    if (d.staerke !== undefined && !(typeof d.staerke === 'number' && d.staerke > 0 && d.staerke <= 1)) fehler(`${wo}: ${f}.staerke muss eine Zahl über 0 bis 1 sein.`);
+    if (TEPPICHE.includes(d.geraeusch)) {
+      if (d.von == null || d.bis == null) fehler(`${wo}: ${f}: Teppich „${d.geraeusch}“ braucht "von" und "bis".`);
+      const von = zeit(d.von, `${f}.von`), bis = zeit(d.bis, `${f}.bis`);
+      if (!(bis > von)) fehler(`${wo}: ${f}: "bis" muss nach "von" liegen.`);
+      teppiche.push({ von, bis, g: d.geraeusch, staerke: d.staerke ?? 0.4, quelle: `dazu:${d.geraeusch}@${String(d.von).replace(/\s+/g, '')}`, mindestens: 0 });
+    } else if (GERAEUSCHE.includes(d.geraeusch)) {
+      if (d.zeit == null) fehler(`${wo}: ${f}: "zeit" fehlt (Anker wie im Drehbuch, z. B. "S05+0.3").`);
+      const t = zeit(d.zeit, `${f}.zeit`);
+      cues.push({ t: r3(t), g: d.geraeusch, staerke: d.staerke ?? 0.7, quelle: `dazu:${d.geraeusch}@${String(d.zeit).replace(/\s+/g, '')}` });
+    } else {
+      fehler(`${wo}: ${f}: „${d.geraeusch}“ ist kein vereinbartes Geräusch. Erlaubt: ${GERAEUSCHE.join(', ')}; Teppiche: ${TEPPICHE.join(', ')}.`);
+    }
+  });
+  if (wert.musik !== undefined && !(wert.musik === 'aus' || STIMMUNGEN.includes(wert.musik))) fehler(`${wo}: „musik“ muss eine Stimmung (${STIMMUNGEN.join(', ')}) oder "aus" sein.`);
+  return { datei, aus: aus.map((m) => ({ text: m, re: muster(m.trim()) })), cues, teppiche, musik: wert.musik };
+}
+
+// ---------------------------------------------------------------- Ausgabe
+function alsJson(o) {
+  const zeilen = (l) => (l.length ? `[\n${l.map((x) => '    ' + JSON.stringify(x)).join(',\n')}\n  ]` : '[]');
+  return `{\n  "version": ${o.version},\n  "dauer": ${o.dauer},\n  "cues": ${zeilen(o.cues)},\n  "teppiche": ${zeilen(o.teppiche)},\n  "musik_vorschlag": ${JSON.stringify(o.musik_vorschlag)}\n}\n`;
+}
+
+/** Alles berechnen (ohne Dateien zu schreiben). Liefert {ergebnis, weg, fehlt, korrektur, plan}. */
+async function berechneToene(a) {
+  const Z = ladeZuordnung(path.resolve(a.zuordnung || ZUORDNUNG));
+  const { erg, zeiten, quelle, geschaetzt, db, mod } = await R.pruefeDatei({ drehbuch: a.drehbuch, zeiten: a.zeiten, nachlauf: a.nachlauf ?? 0.6 });
+  if (erg.fehler.length) {
+    const datei = rel(a.drehbuch);
+    fehler(`${erg.fehler.length} Fehler im Drehbuch – erst beheben (node studio/anim/render.cjs --drehbuch ${datei} --pruefen):\n  ${erg.fehler.map((f) => `${datei}, ${mod.pruefen.formatiere(f)}`).join('\n  ')}`);
+  }
+  const plan = erg.plan;
+  const ablauf = await import(pathToFileURL(path.join(ANIM, 'engine', 'ablauf.js')).href);
+  const fps = a.fps ?? 30;
+  const dauer = r3(R.bildAnzahl(plan.dauer, fps) / fps);
+  const kp = korrekturPfad(a.drehbuch);
+  const korrektur = !a.ohneKorrektur && fs.existsSync(kp) ? ladeKorrektur(kp, mod, zeiten, dauer) : null;
+
+  const { kand, teppiche, fehlt } = sammle(plan, db, Z, ablauf, mod, dauer);
+  const vmax = Z.regeln.vorlauf_max;
+  const wegMit = (x) => korrektur && korrektur.aus.find((m) => m.re.test(x.quelle) || m.re.test(x.g));
+  const gestrichen = [];
+  let liste = [];
+  for (const c of kand) {
+    const v = clamp(Z.geraeusche[c.g].vorlauf, 0, vmax);
+    const x = { ...c, t: r3(Math.max(0, c.sichtbar - v)), grenze: r3(Math.max(0, c.grenze - v)) };
+    const m = wegMit(x);
+    if (m) gestrichen.push({ ...x, grund: `Korrektur „${m.text}“` }); else liste.push(x);
+  }
+  liste = zusammenfassen(liste, Z.regeln.zusammen);
+  const { genommen, weg } = waehle(liste, korrektur ? korrektur.cues : [], Z, dauer);
+  const tep = teppicheFertig(teppiche.filter((t) => !wegMit(t)).concat(korrektur ? korrektur.teppiche : []), Z, dauer);
+  let musik = musikVorschlag(plan, Z, dauer);
+  if (korrektur && korrektur.musik) musik = korrektur.musik;
+  const ergebnis = {
+    version: 1,
+    dauer,
+    cues: genommen.map((c) => ({ t: r3(c.t), geraeusch: c.g, staerke: r2(c.staerke), quelle: c.quelle })),
+    teppiche: tep.map((t) => ({ von: r3(t.von), bis: r3(t.bis), geraeusch: t.g, staerke: r2(t.staerke), quelle: t.quelle })),
+    musik_vorschlag: musik,
+  };
+  return { ergebnis, weg: weg.concat(gestrichen).sort((x, y) => x.t - y.t), fehlt, korrektur, plan, quelle, geschaetzt };
+}
+
+async function main(argv = process.argv.slice(2)) {
+  const a = argumente(argv);
+  if (a.hilfe) { process.stdout.write(HILFE); return 0; }
+  const r = await berechneToene(a);
+  const e = r.ergebnis;
+  if (r.geschaetzt) console.log(`Hinweis: Satzzeiten ${r.quelle} – für den fertigen Film --zeiten mit den echten Zeiten der Stimme angeben.`);
+  for (const f of r.fehlt) console.log(`Hinweis: ${f} steht nicht in der Zuordnung (studio/ton/zuordnung.json) – bekommt kein Geräusch.`);
+  if (a.liste) {
+    console.log(`Geräusche (${e.cues.length}):`);
+    for (const c of e.cues) console.log(`  ${c.t.toFixed(3).padStart(7)} s  ${c.geraeusch.padEnd(11)} ${c.staerke.toFixed(2)}  ${c.quelle}`);
+    console.log(`Weggelassen (${r.weg.length}):`);
+    for (const c of r.weg) console.log(`  ${c.t.toFixed(3).padStart(7)} s  ${c.g.padEnd(11)} ${c.staerke.toFixed(2)}  ${c.quelle}  – ${c.grund}`);
+    console.log(`Teppiche (${e.teppiche.length}):`);
+    for (const t of e.teppiche) console.log(`  ${t.von.toFixed(3).padStart(7)}–${t.bis.toFixed(3)} s  ${t.geraeusch} ${t.staerke.toFixed(2)}  ${t.quelle}`);
+    console.log(`Musik: ${e.musik_vorschlag}`);
+  }
+  if (a.out) {
+    const out = path.resolve(a.out);
+    fs.mkdirSync(path.dirname(out), { recursive: true });
+    const tmp = `${out}.teil`;
+    fs.writeFileSync(tmp, alsJson(e));
+    fs.renameSync(tmp, out);
+  }
+  const schnitt = e.cues.length ? (e.dauer / e.cues.length).toFixed(1) : '–';
+  console.log(`OK: ${rel(a.drehbuch)} · ${e.cues.length} Geräusche (im Schnitt eins alle ${schnitt} s), ${e.teppiche.length} Teppich(e), Musik: ${e.musik_vorschlag} · Film ${e.dauer} s${r.korrektur ? ` · Korrektur: ${rel(r.korrektur.datei)}` : ''}${a.out ? ` → ${rel(a.out)}` : ''}`);
+  return 0;
+}
+
+function fehlerAusgabe(err) {
+  if (err instanceof NutzerFehler) console.error(`Fehler: ${err.message}`);
+  else {
+    console.error(`Interner Fehler: ${err && err.message ? String(err.message).split('\n')[0] : err}`);
+    if (process.env.ANIM_DEBUG) console.error(err && err.stack);
+    else console.error('(Details mit ANIM_DEBUG=1)');
+  }
+}
+
+if (require.main === module) {
+  main().then((code) => { process.exitCode = code; }).catch((e) => { fehlerAusgabe(e); process.exitCode = 1; });
+}
+
+module.exports = { main, argumente, berechneToene, ladeZuordnung, GERAEUSCHE, TEPPICHE, STIMMUNGEN };
