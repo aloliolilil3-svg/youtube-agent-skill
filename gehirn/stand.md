@@ -51,7 +51,8 @@
   Schnitt-Werkzeug mit 2–5-Wort-Untertiteln). Credits erst nach Freigabe des Besitzers (Budget pro Video erfragen).
 
 ## Als Nächstes
-**FOKUS (Besitzer, 20.12. nachmittags): nur die Klötzchen-/Roblox-Videos.** Wissenschafts-Video (Higgsfield) und
+**FOKUS (Besitzer, 20.12. nachmittags): nur die Klötzchen-/Roblox-Videos.** Immer als **Short: 9:16, 1080 × 1920, 30 fps, höchstens 60 s**
+(so rendern, schneiden und speichern; vor der Übergabe mit ffprobe prüfen). Wissenschafts-Video (Higgsfield) und
 Obsidian sind zurückgestellt, bis er sie wieder will.
 
 0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):

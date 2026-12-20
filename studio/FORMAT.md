@@ -18,10 +18,14 @@ Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
    1,5 s, Q1; S).
 5. Verrückt, aber mit **innerer Logik** – Kinder schauen weg, wenn sie nicht verstehen, was passiert (Q16, Q21).
 6. Wendung bei **70–80 %** der Laufzeit (Beispiel 73 %, Q1; S), und immer eine **Auflösung** (Q14).
-7. **Kinderfreundlich:** kein Tod, keine Verletzung, kein Grusel, nichts Gefährliches zum Nachmachen (Q16).
+7. **Kinderfreundlich:** kein Tod, keine Verletzung, kein Horror, nichts Gefährliches zum Nachmachen (Q16).
+   „Grusel light“ ist erlaubt (Wunsch des Besitzers 20.12.2026): kribbelig und geheimnisvoll, immer mit lustiger
+   oder warmer Auflösung – nichts, was Albträume macht.
 8. **Jedes Video eine neue Idee** mit eigener Situation und eigenem Ende – keine Schablone (Q17).
 9. **Ehrlich:** Animation, nicht Roblox; Teil 2 nur, wenn er fertig ist; nie „Like für Teil 2“ (Q11, Q20).
 10. **Messen statt raten:** Was wirkt, zeigen erst unsere eigenen Zahlen (Abschnitt 14).
+11. **Immer als Short:** Hochformat **9:16**, **1080 × 1920**, 30 Bilder/s, höchstens 60 s – jedes Video wird so
+    gerendert, geschnitten und gespeichert (Wunsch des Besitzers 20.12.2026). Vor der Übergabe mit ffprobe prüfen.
 
 ## 2. Länge und Wortbudget
 
