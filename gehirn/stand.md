@@ -34,6 +34,11 @@
   Danach (wenn die Film-Workflows fertig sind) Spektakel-Effekte in der Maschine: Aura, Druckwelle, Strahl,
   „+1“-Zahlen, Zeitlupe, Weltraum-Ort mit Riesen-Wassertropfen → Film zu Idee 40. Regeln: `gehirn/varianten.md` S, X.
 
+- **Zwei Fassungen pro Video** (Wunsch des Besitzers nach Beispiel 5): `-mit-musik` (X2, eigene Musik) und
+  `-ohne-musik` (X1, Stimme + eigene Geräusche) – zur zweiten wählt er in der App unter „Sound hinzufügen“ ein
+  freigegebenes Lied. Neue eigene Stimmung **„traumhaft“** (verträumt wie über den Wolken; Stil aus Beispiel 5,
+  eigene Melodie, Abstands-Prüfung) – nach dem Workflow ton-werkstatt.
+
 ## Als Nächstes
 0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):
    - Filme 008 und 009: fertig, am 20.12. um 03:13 UTC geschickt und als übergeben eingetragen.
