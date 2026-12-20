@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 23 · Requisit: 83 · Effekt: 45 · Aktion: 111 · Ausdruck: 56 · Frisur: 26 · Accessoire: 48 · Motiv: 25 · Körper: 11 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 12 · Übergang: 5
+Stand: Ort: 23 · Requisit: 83 · Effekt: 45 · Aktion: 111 · Ausdruck: 62 · Frisur: 26 · Accessoire: 48 · Motiv: 25 · Körper: 12 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 12 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3531,10 +3531,14 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 |---|---|---|
 | `angst` | Angst: Kulleraugen mit kleinen Pupillen, Wellenmund, Schweißtropfen. | `scared`, `furcht` |
 | `anime_augen_zu` | Augen ruhig geschlossen, ganz still (sammelt sich vor dem Kampf) – ohne „Zzz“. | `anime_eyes_closed` |
+| `baff` | Völlig baff (übertriebenes Staunen): riesige Kulleraugen mit Glitzer, Brauen ganz oben, Mund weit offen wie ein großes „O“ – „Eine Riesenpizza?!“. | `mega_staunen`, `sprachlos`, `flabbergasted` |
+| `besorgt` | Besorgt: große Augen, Brauen innen hoch, kleiner zitternder Mund, Schweißtropfen – etwas stimmt nicht (sucht etwas, das fehlt). | `worried`, `sorgenvoll` |
+| `bissbereit` | Gleich wird abgebissen: Augen zu vor Vorfreude, Mund ganz weit auf. | `mund_auf`, `about_to_bite`, `happa` |
 | `den_traenen_nah` | Den Tränen nah: große glitzernde Augen, Tränentropfen, Wellenmund. | `teary`, `gleich_weinen` |
 | `ekel` | Ekel: Augen zusammengekniffen, Zunge raus, grünlich. | `disgust`, `igitt` |
 | `entschlossen` | Entschlossen: Brauen tief, fester Blick mit Glitzer, kleines Lächeln. | `determined`, `mutig` |
 | `entsetzt` | Entsetzt: starre Kulleraugen, blasses Gesicht, Schattenstriche. | `horrified`, `grusel` |
+| `enttaeuscht` | Total enttäuscht, der Mund noch offen: Augen halb zu und leer, Brauen schief, Mundwinkel hängen, Schattenstriche – „Na toll …“ (für den Blick in die Kamera „blick“: "kamera" oder die Geste „anschauen“). | `disappointed`, `na_toll`, `enttaeuscht_mund_offen` |
 | `erleichtert` | Erleichtert: Augen zu, kleines Lächeln, Schweißtropfen („Puh!“). | `relieved`, `puh` |
 | `erschoepft` | Erschöpft: Augen fast zu, Augenringe, Mund offen, Schweiß. | `exhausted`, `fertig` |
 | `fies` | Fieses Grinsen: Augen schmal, Brauen tief, breites Zähnegrinsen (hat einen Plan). | `evil`, `scheming`, `plan` |
@@ -3549,6 +3553,7 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | `grinsen` | Grinst schief und selbstzufrieden. | `grin`, `smirk` |
 | `guetig` | Gütiges, warmes Lächeln: Augen zu sanften Bögen, weiche Brauen, rote Wangen (Opa, Uhrmacher). | `warmherzig`, `gutmuetig` |
 | `hauchen_kraft` | Haucht mit aller Kraft: zugekniffene Augen, tiefe Brauen, dicke rote Backen, Kopf leicht rot. | `anstrengen`, `pressen`, `mit_aller_kraft` |
+| `hecheln` | Fröhlich hechelnd (vor allem Hunde): Augen weit offen mit Glitzer, Maul offen, Zunge hängt heraus. | `panting`, `hechelnd` |
 | `heiss` | Viel zu heiß: halb geschlossene Augen, Zunge raus, rot, Schweiß überall. | `hot`, `schwitzen` |
 | `hochnaesig` | Hochnäsig: Augen zu, Brauen hoch, schiefes Lächeln. | `snooty`, `eingebildet` |
 | `idee` | Hat eine Idee: Augen auf, Lächeln, Glühbirne über dem Kopf. | `idea` |
@@ -3577,6 +3582,7 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | `stolz` | Stolz und zufrieden: Augen zu Bögen, breites Lächeln. | `proud` |
 | `traenen_lachen` | Lacht Tränen: zugekniffene Augen, Riesenlachen, Tränentropfen. | `laugh_cry`, `traenen_lachend` |
 | `traurig` | Traurig: Brauen innen hoch, Mundwinkel runter, Blick gesenkt. | `sad` |
+| `traurig_traene` | Ganz traurig mit feuchten, glänzenden Augen: Brauen innen hoch, Blick gesenkt, zitternde Unterlippe (mit der Geste „traene_kullert“ rollt eine einzelne Träne). | `feuchte_augen`, `sad_tear` |
 | `unschuldig` | Unschuldsmiene: große glitzernde Augen nach oben, winziges Lächeln („Ich war’s nicht!“). | `innocent` |
 | `verliebt` | Verliebt: Herzaugen, rote Wangen, Herzchen über dem Kopf. | `in_love` |
 | `vertraeumt` | Verträumt: Blick nach oben, sanftes Lächeln, Glitzer in den Augen. | `dreamy`, `schwaermen` |
@@ -3741,6 +3747,23 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `bauch` | Farbe | `#ffe3b3` | Bauch |
 | `schnabel` | Farbe | `#ffa62b` | Schnabel und Beine |
 | `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
+
+### Körper `welpe`
+
+Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren in eigener Farbe, runde schwarze Kulleraugen, weißer Brustfleck, Halsband mit großer runder Goldmarke; wedelt mehr, wenn er sich freut (Buddy). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = Welpe, Kopf oben ≈ 0.57 m – reicht einem Kind bis zur Hüfte) |
+| `fell` | Farbe | `#c98a3a` | Fellfarbe (goldbraun) |
+| `fell2` | Farbe | `#f6ead2` | Schnauze, Bauch und Pfoten |
+| `ohren` | Farbe | `#5a3920` | Schlappohren (dunkelbraun) |
+| `brustfleck` | Farbe | `#fbf8f2` | Brustfleck (weiß) |
+| `halsband` | true/false | `true` |  |
+| `halsbandfarbe` | Farbe | `rot` | Halsband |
+| `marke` | Farbe | `#f2c230` | runde Hundemarke am Halsband (gold) |
+| `augenfarbe` | Farbe | `#120c0a` | Augen (schwarz) |
+| `runde_augen` | true/false | `true` | runde schwarze Kulleraugen mit Glanzpunkten (false = ovale Augen wie beim Hund) |
 
 ### Frisuren (`haare`)
 

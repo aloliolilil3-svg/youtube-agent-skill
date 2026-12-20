@@ -118,6 +118,16 @@ export function farbFilter(THREE) {
 }
 
 /**
+ * Feste, große Hüllkugel für Instanz-Meshes: three.js berechnet sie sonst einmal beim ersten Zeichnen aus den
+ * gerade gesetzten Instanzen und sortiert danach durchsichtige Objekte damit – das erste gezeichnete Bild würde
+ * so spätere Bilder beeinflussen (Reihenfolge beim Mischen → winzige Abweichungen zwischen Browsern).
+ */
+export function festeHuelle(THREE, mesh) {
+  mesh.boundingSphere = new THREE.Sphere(new THREE.Vector3(0, 0, 0), 1e5);
+  return mesh;
+}
+
+/**
  * Viele leuchtende Funken (additiv, mit Textur, zur Kamera gedreht) auf einem InstancedMesh.
  * bahn(i, l, info) → { x, y, z, s, a?, dreh? } in Koordinaten des Effekt-Objekts (s = Größe in m, a = Helligkeit 0..2) oder null.
  * o: { farben: [..], textur: 'funke'|'glanz'|'blatt', ueberFilter: true, additiv: true, leuchten: 1.6 }
@@ -133,6 +143,7 @@ export function funkenWolke(ctx, n, o, bahn) {
   const mesh = new THREE.InstancedMesh(new THREE.PlaneGeometry(1, 1), mat, N);
   mesh.frustumCulled = false; mesh.castShadow = false; mesh.receiveShadow = false; mesh.userData.keine_verdeckung = true;
   mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+  festeHuelle(THREE, mesh);
   if (o.ueberFilter !== false) mesh.renderOrder = RENDER_NACH_FILTER;
   const farben = (o.farben && o.farben.length ? o.farben : ['#ffd76a']).map((f) => new THREE.Color(f));
   const C = new THREE.Color();

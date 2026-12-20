@@ -163,6 +163,8 @@ if (!hole('requisiten', 'passanten')) registriereRequisit({
       D.voegel = { V, vk, vf };
     }
     g.userData.passanten = D; g.userData.stopp = o.stopp; g.userData.weiter = o.weiter;
+    // feste Hüllkugeln: sonst hinge die Sortierung (durchsichtige Gesichter) vom ersten gezeichneten Bild ab
+    g.traverse((m) => { if (m.isInstancedMesh) m.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e5); });
     stellePassanten(g, t0);
     return g;
   },

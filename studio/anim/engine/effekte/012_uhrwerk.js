@@ -47,7 +47,7 @@ registriereEffekt({
     const objekt = new THREE.Group();
     // Goldfunken an der Krone (nur bei knopf): kleiner Stoß, dann aus
     const funken = o.knopf && o.funken > 0 ? ctx.partikel({ anzahl: o.funken, form: 'funke', farben: ['#ffd76a', '#fff4c8'], leuchten: 2.6, groesse: [0.008, 0.02], lebensdauer: [0.3, 0.55], emission: 'stoss', quelle: { art: 'kugel', radius: 0.006 }, richtung: [0, 1, 0], streuung: 0.85, tempo: [0.12, 0.35], bremsen: 4, drehung: [2, 6] }) : null;
-    if (funken) objekt.add(funken.objekt);
+    if (funken) { funken.objekt.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e5); objekt.add(funken.objekt); }
     let huelle = null;
     const pos = new THREE.Vector3();
     return {

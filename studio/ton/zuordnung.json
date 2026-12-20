@@ -166,7 +166,22 @@
     "verwandlung": {"geraeusch": "magie", "staerke": 0.6, "spielraum": 0.3},
     "eis_zacken": {"geraeusch": "klirr", "staerke": 0.6},
     "feuerstrahl": {"geraeusch": "zisch", "staerke": 0.55},
-    "tropfen_platzt": {"geraeusch": "tropfen", "staerke": 0.6}
+    "tropfen_platzt": {"geraeusch": "tropfen", "staerke": 0.6},
+    "ast_faellt": [
+      {"wenn": {"art": "knacken"}, "geraeusch": "tuer", "staerke": 0.45, "hinweis": "der Ast knackt und knarrt"},
+      {"wenn": {"art": "fallen"}, "geraeusch": "fallen", "staerke": 0.45},
+      {"wenn": {"art": "landen"}, "geraeusch": "plumps", "staerke": 0.6, "zeit": "param:aufprall", "hinweis": "kracht ins Gras – beim Aufschlag"}
+    ],
+    "fluch_bricht": {"geraeusch": "magie", "staerke": 0.6, "spielraum": 0.3, "vorrang": 1, "hinweis": "warmer Goldwirbel löst den Zauber"},
+    "goldstaub": {"geraeusch": "glitzer", "staerke": 0.35, "spielraum": 0.8},
+    "regen_steht": null,
+    "spritzer_steht": null,
+    "tropfen_antippen": {"geraeusch": "tropfen", "staerke": 0.5},
+    "uhrwerk": [
+      {"wenn": {"knopf": true}, "geraeusch": "pling", "staerke": 0.45, "hinweis": "Klick an der Krone mit Goldfunken"},
+      {"wenn": {"zeiger": ["rueckwaerts", "vorwaerts"]}, "geraeusch": "schimmer", "staerke": 0.35, "spielraum": 0.5, "hinweis": "die Zeiger rasen"}
+    ],
+    "zeitstopp": {"geraeusch": "schockwelle", "staerke": 0.6, "vorrang": 1, "hinweis": "Gold-Blitz und Welle: die Zeit bleibt stehen (stehender Regen und Spritzer bleiben dann still)"}
   },
   "aktionen": {
     "springen": {"geraeusch": "boing", "staerke": 0.55, "zeit": "abheben", "staerke_param": {"param": "hoehe", "bezug": 0.7, "anteil": 0.25}},
@@ -218,7 +233,10 @@
     "anime_stampfen": {"geraeusch": "plumps", "staerke": 0.6, "zeit": "anteil:0.8"},
     "anime_aufladen": {"geraeusch": "aufladen", "staerke": 0.55},
     "anime_ausholen": {"geraeusch": "wusch", "staerke": 0.3, "zeit": "anteil:0.3"},
-    "anime_siegerpose": {"geraeusch": "tada", "staerke": 0.5, "vorrang": 1}
+    "anime_siegerpose": {"geraeusch": "tada", "staerke": 0.5, "vorrang": 1},
+    "altern": {"geraeusch": "magie", "staerke": 0.5, "spielraum": 0.3, "hinweis": "altert mit goldenem Glitzer"},
+    "verjuengen": {"geraeusch": "magie", "staerke": 0.5, "spielraum": 0.3, "hinweis": "wird mit goldenem Wirbel wieder jung"},
+    "uhr_druecken": {"geraeusch": "pling", "staerke": 0.45, "zeit": "anteil:0.6", "hinweis": "Klick! auf die Krone der Taschenuhr"}
   },
   "ohne_geraeusch": {
     "hinweis": "Gehen, Reden, Leerlauf und kleine Gesten bekommen kein Geräusch (die Stimme erzählt).",
@@ -231,7 +249,7 @@
       "streicheln", "leine_fuehren", "schieben", "ziehen", "verbeugen", "gaehnen", "strecken", "kopf_kratzen",
       "fuss_tippen", "umschauen", "spaehen", "zappeln", "zittern", "brummen", "bellen", "schnueffeln", "treiben",
       "sofort_weg", "sofort_da", "rueckwaerts_zu", "zeitung_hoch", "anime_kampfstellung", "anime_faustgruss",
-      "anime_keuchen"
+      "anime_keuchen", "altersstufe", "erstarren", "fluestern", "rutschen_zu"
     ]
   },
   "uebergaenge": {

@@ -10,7 +10,7 @@
 
 import { registriereEffekt } from '../registry.js';
 import { clamp, EASING } from '../zeit.js';
-import { farbFilter, funkenWolke, tex, leuchtMat, randKugelMat, RENDER_NACH_FILTER } from './012_bausteine.js';
+import { farbFilter, funkenWolke, tex, leuchtMat, randKugelMat, festeHuelle, RENDER_NACH_FILTER } from './012_bausteine.js';
 
 const PI = Math.PI;
 
@@ -94,7 +94,7 @@ registriereEffekt({
     const herzForm = new THREE.Shape();
     herzForm.moveTo(0, -0.45); herzForm.bezierCurveTo(-0.75, 0.05, -0.35, 0.62, 0, 0.22); herzForm.bezierCurveTo(0.35, 0.62, 0.75, 0.05, 0, -0.45);
     const herzen = NH > 0 ? new THREE.InstancedMesh(new THREE.ShapeGeometry(herzForm, 8), herzMat, NH) : null;
-    if (herzen) { herzen.frustumCulled = false; herzen.renderOrder = RENDER_NACH_FILTER + 4; g.add(herzen); }
+    if (herzen) { herzen.frustumCulled = false; festeHuelle(THREE, herzen); herzen.renderOrder = RENDER_NACH_FILTER + 4; g.add(herzen); }
     const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), QZ = new THREE.Quaternion(), S = new THREE.Vector3(), P = new THREE.Vector3(), ZA = new THREE.Vector3(0, 0, 1);
     const null4 = new THREE.Matrix4().makeScale(0, 0, 0);
     const elternQ = new THREE.Quaternion();

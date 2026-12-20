@@ -11,7 +11,7 @@
 
 import { registriereEffekt } from '../registry.js';
 import { clamp, EASING } from '../zeit.js';
-import { BLEIBT, huelleSuchen, zeitWarp, funkenWolke, tex } from './012_bausteine.js';
+import { BLEIBT, huelleSuchen, zeitWarp, tex, festeHuelle } from './012_bausteine.js';
 
 const GRAD = Math.PI / 180;
 const PI = Math.PI;
@@ -46,7 +46,7 @@ registriereEffekt({
     const blattMat = new THREE.MeshStandardMaterial({ map: tex(ctx, 'blatt'), color: 0xffffff, alphaTest: 0.4, side: THREE.DoubleSide, roughness: 0.85 });
     const blattNetz = NB > 0 ? new THREE.InstancedMesh(new THREE.PlaneGeometry(1, 1), blattMat, NB) : null;
     if (blattNetz) {
-      blattNetz.frustumCulled = false; blattNetz.castShadow = false; blattNetz.userData.keine_verdeckung = true;
+      blattNetz.frustumCulled = false; blattNetz.castShadow = false; blattNetz.userData.keine_verdeckung = true; festeHuelle(THREE, blattNetz);
       const C = new THREE.Color(), gr = ['#3f9b3f', '#5cb848', '#368a30', '#8cc63f'];
       for (let i = 0; i < NB; i++) blattNetz.setColorAt(i, C.set(gr[i % 4]));
       g.add(blattNetz);
@@ -56,7 +56,7 @@ registriereEffekt({
     const ST = Array.from({ length: NS }, () => ({ a: r() * 2 * PI, v: 0.6 + r() * 1.6, up: 0.15 + r() * 0.6, gr: 0.16 + r() * 0.22, ph: r() * 6, u: r() }));
     const staubMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(o.art === 'knacken' ? '#f3dcb0' : '#e2d2b0'), roughness: 1, transparent: true, opacity: o.art === 'knacken' ? 0.5 : 0.38, depthWrite: false, emissive: new THREE.Color(o.art === 'knacken' ? '#f3dcb0' : '#a89878'), emissiveIntensity: 0.45 });
     const staubNetz = NS > 0 ? new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.5, 1), staubMat, NS) : null;
-    if (staubNetz) { staubNetz.frustumCulled = false; staubNetz.castShadow = false; staubNetz.userData.keine_verdeckung = true; g.add(staubNetz); }
+    if (staubNetz) { staubNetz.frustumCulled = false; staubNetz.castShadow = false; staubNetz.userData.keine_verdeckung = true; festeHuelle(THREE, staubNetz); g.add(staubNetz); }
     const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), S = new THREE.Vector3(), P = new THREE.Vector3(), V = new THREE.Vector3();
     const null4 = new THREE.Matrix4().makeScale(0, 0, 0);
     const hm = new THREE.Matrix4();

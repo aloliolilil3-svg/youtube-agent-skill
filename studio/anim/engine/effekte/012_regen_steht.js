@@ -12,7 +12,7 @@
 
 import { registriereEffekt } from '../registry.js';
 import { clamp, EASING } from '../zeit.js';
-import { zeitWarp, huelleSuchen, funkenWolke } from './012_bausteine.js';
+import { zeitWarp, huelleSuchen, funkenWolke, festeHuelle } from './012_bausteine.js';
 
 const PI = Math.PI;
 const STOPP = { typ: 'zahl', min: 0, max: 600, standard: 0, beschreibung: 'Filmsekunde, in der die Tropfen anhalten (0 = sie hängen schon ab „von“ still)' };
@@ -40,6 +40,7 @@ function tropfenNetz(ctx, n) {
   const m = new THREE.InstancedMesh(geo, mat, Math.max(1, n));
   m.frustumCulled = false; m.castShadow = false; m.receiveShadow = false; m.userData.keine_verdeckung = true;
   m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+  festeHuelle(THREE, m);
   const C = new THREE.Color(1, 1, 1);
   for (let i = 0; i < n; i++) m.setColorAt(i, C);
   return m;
