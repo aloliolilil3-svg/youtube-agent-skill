@@ -101,7 +101,7 @@ python3 studio/tests/test_queue.py         # Warteschlange, Reihenfolge, Satzzei
 python3 studio/tests/test_tts.py           # Stimme (echte Piper-Tests nur, wenn die Stimme schon geladen ist)
 python3 studio/tests/test_film.py          # Schnitt mit Film und Ein-Wort-Untertiteln (braucht ffmpeg)
 python3 studio/tests/test_scene.py         # Schnitt mit Studio-Aufnahmen (braucht ffmpeg, 1–2 Minuten)
-python3 studio/tests/test_ton_mischen.py   # eigener Ton im Video: Mischung, Ducking, X0/X1/X2 (ffmpeg, numpy)
+python3 studio/tests/test_ton_mischen.py   # eigener Ton im Video: Mischung, Wort-Schutz, Ducking, X0/X1/X2 (ffmpeg, numpy)
 python3 studio/tests/test_toene.py         # Drehbuch → Ton-Plan (node), Zuordnung
 python3 studio/tests/test_ton_geraeusche.py  # eigene Geräusche (numpy, etwa 1 Minute)
 python3 studio/tests/test_ton_musik.py     # eigene Musik (numpy, etwa 1 Minute)

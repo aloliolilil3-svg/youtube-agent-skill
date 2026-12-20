@@ -100,6 +100,14 @@ def ebur128(path):
     return lufs, spitze
 
 
+def roh(name, staerke=0.5, stimme_lufs=None, variante=0):
+    """Das Geräusch aus geraeusche.py mit genau der Verstärkung, die der Mischer ihm gibt (ohne Wort-Schutz)."""
+    x = geraeusche.erzeuge(name, variante).astype(float)
+    db_ = mischen.pegel_fuer(name, staerke, geraeusche.lautheit(x), float(np.abs(x).max()),
+                             mischen.STIMME_LUFS if stimme_lufs is None else stimme_lufs)
+    return x * 10 ** (db_ / 20)
+
+
 def plan(cues=(), teppiche=(), musik="froehlich", dauer=TOTAL):
     return {"version": 1, "dauer": dauer, "cues": [{"t": t, "geraeusch": g, "staerke": s, "quelle": f"test:{g}"}
                                                     for t, g, s in cues],
@@ -142,14 +150,43 @@ class MischerTest(unittest.TestCase):
             self.assertIn("nicht gefunden", str(fehler.exception))
 
     def test_geraeusch_liegt_genau_an_seiner_zeit(self):
-        sp = mischen.baue_spuren(plan([(1.0, "pling", 0.5)]), 3.0)
+        """Sample-genau, mit seinem Pegel und in der richtigen Stereo-Seite: der Wusch zieht von links nach rechts,
+        die Spur ab 1,0 s ist genau das Geräusch aus geraeusche.py mal Verstärkung – Kanal für Kanal."""
+        sp = mischen.baue_spuren(plan([(1.0, "wusch", 0.5)]), 3.0)
         self.assertEqual(sp.geraeusche.shape, (3 * RATE, 2))
         self.assertEqual(sp.geraeusche.dtype, np.float32)
-        self.assertFalse(sp.geraeusche[:RATE].any(), "vor 1,0 s muss es still sein")
-        self.assertGreater(np.abs(sp.geraeusche[RATE:RATE + 480]).max(), 1e-3, "der Anschlag kommt genau bei 1,0 s")
+        x = roh("wusch")
+        erstes = int(np.flatnonzero(np.abs(x).max(axis=1))[0])
+        self.assertEqual(int(np.flatnonzero(np.abs(sp.geraeusche).max(axis=1))[0]), RATE + erstes, "genau bei 1,0 s")
+        self.assertGreater(np.abs(x[:, 0] - x[:, 1]).max(), 1e-3, "der Wusch ist stereo (sonst prüft das nichts)")
+        stueck = sp.geraeusche[RATE:RATE + len(x)].astype(float)
+        for k, seite in enumerate(("links", "rechts")):
+            self.assertTrue(np.allclose(stueck[:, k], x[:, k], rtol=1e-6, atol=1e-7), f"Kanal {seite} weicht ab")
+        self.assertFalse(np.allclose(stueck[1:, 0], x[:-1, 0], rtol=1e-6, atol=1e-7), "1 Sample später fiele auf")
+        self.assertFalse(sp.geraeusche[RATE + len(x):].any(), "danach still")
         self.assertFalse(sp.bett.any(), "ohne Teppich und Musik bleibt das Bett leer")
-        self.assertFalse(sp.geraeusche[-round(0.1 * RATE):].any(), "die letzten 0,1 s sind still")
-        self.assertEqual([(c["t"], c["geraeusch"], c["variante"]) for c in sp.liste], [(1.0, "pling", 0)])
+        self.assertEqual([(c["t"], c["geraeusch"], c["variante"]) for c in sp.liste], [(1.0, "wusch", 0)])
+
+    def test_ende_wird_weich_ausgeblendet(self):
+        """Ein langes Geräusch kurz vor Schluss: bis 0,4 s vor dem Ende unverändert, dann weich leiser (Kosinus),
+        die letzten 0,1 s ganz still. Fängt ein Geräusch erst in dieser Blende an, fällt es weg (auch aus der Liste)."""
+        dauer, t = 4.0, 3.0
+        sp = mischen.baue_spuren(plan([(t, "tada", 0.5)]), dauer)
+        x = roh("tada")
+        n, i = round(dauer * RATE), round(t * RATE)
+        blende, still = n - round(0.4 * RATE), n - round(0.1 * RATE)
+        g = sp.geraeusche.astype(float)
+        self.assertTrue(np.allclose(g[i:blende], x[:blende - i], rtol=1e-6, atol=1e-7), "vor der Blende unverändert")
+        self.assertFalse(g[still:].any(), "die letzten 0,1 s sind still")
+        teil, ohne = g[blende:still], x[blende - i:still - i]
+        self.assertLess(float((teil ** 2).sum()), 0.6 * float((ohne ** 2).sum()), "in der Blende leiser")
+        w = np.abs(teil).max(axis=1) / np.maximum(np.abs(ohne).max(axis=1), 1e-12)
+        self.assertGreater(w[:100].mean(), 0.95)
+        self.assertLess(w[-100:].mean(), 0.05)
+        # fängt erst in der Blende an: weg, auch nicht gezählt
+        sp = mischen.baue_spuren(plan([(1.0, "pling", 0.5), (dauer - 0.3, "knall", 0.8)]), dauer)
+        self.assertEqual([c["geraeusch"] for c in sp.liste], ["pling"])
+        self.assertFalse(sp.geraeusche[round((dauer - 0.3) * RATE):].any())
 
     def test_pegel_folgt_der_stimme_und_der_staerke(self):
         def lufs(stimme_lufs, name="tada", staerke=0.5):
@@ -161,22 +198,38 @@ class MischerTest(unittest.TestCase):
         self.assertGreater(lufs(-20.0, "tada") - lufs(-20.0, "pling"), 1.0)
         self.assertLess(lufs(-20.0, "schimmer") - lufs(-20.0, "pling"), -1.5)
         self.assertGreater(lufs(-20.0, staerke=0.85) - lufs(-20.0, staerke=0.35), 4.5)
-        # nie lauter als -6 dBFS an der Spitze, auch bei lauter Stimme
-        sp = mischen.baue_spuren(plan([(0.5, "knall", 1.0)]), 2.0, -6.0)
-        self.assertLessEqual(20 * np.log10(np.abs(sp.geraeusche).max()), mischen.MAX_SPITZE_DB + 0.01)
+        # Spitze begrenzt: -6 dBFS bei staerke 0,5, mit der staerke höher, nie über -3 dBFS – auch bei lauter Stimme.
+        # Stärkere Schläge bleiben trotz der Grenze hörbar stärker (sonst wäre jeder Knall gleich laut).
+        def spitze(staerke, name="knall", stimme_lufs=-13.2):
+            sp = mischen.baue_spuren(plan([(0.5, name, staerke)]), 2.0, stimme_lufs)
+            return float(20 * np.log10(np.abs(sp.geraeusche).max()))
+        self.assertLessEqual(spitze(0.5, stimme_lufs=-6.0), mischen.MAX_SPITZE_DB + 0.01)
+        self.assertLessEqual(spitze(1.0, stimme_lufs=-6.0), mischen.HART_SPITZE_DB + 0.01)
+        self.assertGreater(spitze(0.83) - spitze(0.63), 1.4, "Knall 0.83 lauter als 0.63")
+        self.assertGreater(spitze(0.63) - spitze(0.4), 2.0)
 
     def test_wort_schutz_macht_platz_fuer_die_stimme(self):
-        """Wo die Stimme spricht (2–4 s), bleibt das Geräusch im Sprachband deutlich unter ihr; davor (in der
-        Pause) und außerhalb des Sprachbands bleibt es, wie es war."""
+        """Wo die Stimme spricht (2–4 s), bleibt das Geräusch im Sprachband deutlich unter ihr (im Mittel über eine
+        halbe Sekunde SCHUTZ_DB, in jedem 50-ms-Stück SCHUTZ_FENSTER_DB); davor (in der Pause) und außerhalb des
+        Sprachbands bleibt es, wie es war. Ohne Wort-Schutz wäre es dort viel näher an der Stimme."""
         stimme = self.stimme()
-        p = plan([(1.3, "noten", 0.8), (2.9, "glitzer", 0.8)])
+        p = plan([(1.3, "noten", 0.8), (2.9, "glitzer", 0.8), (3.3, "plopp", 1.0)])
         frei = mischen.baue_spuren(p, 6.0, -15.0)
         geschuetzt = mischen.baue_spuren(p, 6.0, -15.0, stimme=stimme)
         self.assertGreater(max(c["wortschutz_db"] for c in geschuetzt.liste), 3.0)
-        for a in np.arange(2.05, 3.9, 0.1):   # in jeder Silbe (100 ms) mindestens 6 dB Abstand im Sprachband
-            v = band_energie(stimme, a, a + 0.1, 300, 4000)
-            g = band_energie(geschuetzt.geraeusche, a, a + 0.1, 300, 4000)
+        ohne = []
+        for a in np.arange(2.0, 3.55, 0.25):   # halbe Sekunden: wie beim Sprachverständlichkeits-Index
+            v = band_energie(stimme, a, a + 0.5, 300, 4000)
+            g = band_energie(geschuetzt.geraeusche, a, a + 0.5, 300, 4000)
             self.assertGreater(db(v) - db(g), mischen.SCHUTZ_DB - 2.0, f"bei {a:.2f} s")
+            ohne.append(db(v) - db(band_energie(frei.geraeusche, a, a + 0.5, 300, 4000)))
+        self.assertLess(min(ohne), mischen.SCHUTZ_DB - 8.0, "ohne Wort-Schutz wäre es viel näher dran")
+        for a in np.arange(2.1, 3.9, 0.05):   # jedes 50-ms-Stück: auch ein kurzer Schlag nie bis an die Stimme
+            v = band_energie(stimme, a, a + 0.05, 300, 4000)
+            g = band_energie(geschuetzt.geraeusche, a, a + 0.05, 300, 4000)
+            self.assertGreater(db(v) - db(g), mischen.SCHUTZ_FENSTER_DB - 1.5, f"bei {a:.2f} s")
+        hoer = {c["geraeusch"]: c["hoerbar_lu"] for c in geschuetzt.liste}
+        self.assertLess(hoer["glitzer"], {c["geraeusch"]: c["hoerbar_lu"] for c in frei.liste}["glitzer"] - 3)
         self.assertAlmostEqual(db(band_energie(geschuetzt.geraeusche, 1.3, 1.8, 300, 4000)),
                                db(band_energie(frei.geraeusche, 1.3, 1.8, 300, 4000)), delta=0.5,
                                msg="in der Pause davor bleibt das Geräusch so laut")
@@ -203,17 +256,36 @@ class MischerTest(unittest.TestCase):
         self.assertAlmostEqual(geraeusche.lautheit(sp.bett, integriert=True), -14.0 + mischen.MUSIK_ABSTAND, delta=1.0)
         self.assertFalse(sp.geraeusche.any())
 
+    def test_musik_weicht_der_stimme_aus(self):
+        """X2: Auch die Musik bekommt den Wort-Schutz – wo die Stimme spricht, bleibt sie im Sprachband im Mittel
+        SCHUTZ_DB unter ihr (Glocken und Schellen von „festlich“ liegen genau dort); in der Pause klingt sie voll."""
+        stimme = self.stimme(dauer=8.0, von=2.0, bis=6.0, db_pegel=-24.0)
+        p = plan()
+        frei = mischen.baue_spuren(p, 8.0, -20.0, musik="festlich", seed="900-test", geraeusche_an=False)
+        sp = mischen.baue_spuren(p, 8.0, -20.0, stimme=stimme, musik="festlich", seed="900-test", geraeusche_an=False)
+        for a in np.arange(2.25, 5.3, 0.5):
+            v = band_energie(stimme, a, a + 0.5, 300, 4000)
+            self.assertGreater(db(v) - db(band_energie(sp.bett, a, a + 0.5, 300, 4000)), mischen.SCHUTZ_DB - 2.0,
+                               f"bei {a:.2f} s")
+        self.assertAlmostEqual(db(band_energie(sp.bett, 0.5, 1.5, 300, 4000)),
+                               db(band_energie(frei.bett, 0.5, 1.5, 300, 4000)), delta=0.5, msg="Pause: voll")
+
     def test_filter_und_wav(self):
         f = mischen.filter_ton("[1:a]aresample=48000", "2:a", "3:a", (1.0, 1.5))
-        self.assertEqual(f.count("sidechaincompress="), 2)
-        self.assertIn("amix=inputs=3:duration=first:dropout_transition=0:normalize=0", f)
+        self.assertEqual(f.count("sidechaincompress="), 1, "nur das Bett geht unter der Stimme zurück")
+        self.assertIn("[sp1][sc1]sidechaincompress=" + mischen.DUCK_BETT, f)
+        self.assertIn("[st][sp0][du1]amix=inputs=3:duration=first:dropout_transition=0:normalize=0", f)
         self.assertIn("alimiter=limit=0.841", f)
         self.assertIn("level=false", f)
         self.assertIn("[3:a]volume=1.500000,", f)
         self.assertTrue(f.endswith("[a]"))
         f = mischen.filter_ton("[1:a]aresample=48000", "2:a", None)
-        self.assertEqual(f.count("sidechaincompress="), 1)
-        self.assertIn("amix=inputs=2", f)
+        self.assertEqual(f.count("sidechaincompress="), 0, "Geräusche: Wort-Schutz statt Ducking")
+        self.assertIn("[1:a]aresample=48000[st];", f)
+        self.assertIn("[st][sp0]amix=inputs=2", f)
+        f = mischen.filter_ton("[1:a]aresample=48000", None, "3:a")
+        self.assertIn("asplit=2[st][sc0]", f)
+        self.assertIn("[st][du0]amix=inputs=2", f)
         with tempfile.TemporaryDirectory() as tmp:
             x = np.zeros((4800, 2))
             x[100] = [0.5, -0.25]
@@ -263,7 +335,8 @@ class MakeVideoTonTest(unittest.TestCase):
         log = t / f"{name}.ffmpeg.json"
         log.unlink(missing_ok=True)
         umgebung = dict(os.environ, FFMPEG_LOG=str(log), PATH=f"{t / 'bin'}{os.pathsep}{os.environ.get('PATH', '')}",
-                        PYTHONDONTWRITEBYTECODE="1", **(env or {}))
+                        PYTHONDONTWRITEBYTECODE="1")
+        umgebung.update(env or {})
         args = [sys.executable, "-B", str(MAKE_VIDEO), "--story", str(t / "900-ton-test.json"), "--voice",
                 str(t / "stimme.wav"), "--zeiten", str(t / "900-zeiten.json"), "--film", str(t / "900-film.mp4"),
                 "--out", str(out), "--config", str(config or t / "config.json"), *map(str, extra)]
@@ -370,6 +443,41 @@ class MakeVideoTonTest(unittest.TestCase):
         info = self.ton_datei(out)
         self.assertEqual((info["musik"], info["musik_quelle"]), ("weltraum", "Geschichte"))
 
+    def test_config_ton_tippfehler_gibt_warnung(self):
+        """Unbekannte Werte im „ton“-Teil von config.json werden nicht still übergangen: WARNUNG und Standard."""
+        p = write(self.tmp / "plan-tipp.json", plan([(0.2, "pling", 0.5)], musik="kampf"))
+        for ton, meldung in (({"geraeusche": "an", "musik": "fröhlich"}, "„musik“: 'fröhlich' ist unbekannt"),
+                             ({"geraeusche": "ja"}, "„geraeusche“: 'ja' ist unbekannt"),
+                             ({"musik": "aus", "lautstaerke": 3}, "unbekannten Schlüssel „lautstaerke“"),
+                             ("an", "„ton“ muss ein Objekt sein")):
+            with self.subTest(ton=ton):
+                cfg = write(self.tmp / "config-tipp.json", {"max_seconds": 59, "ton": ton})
+                r, out, _ = self.render("tipp", "--ton-plan", p, config=cfg)
+                self.assertEqual(r.returncode, 0, r.stderr)
+                self.assertIn("WARNUNG: config-tipp.json:", r.stderr)
+                self.assertIn(meldung, r.stderr)
+                self.assertEqual(self.ton_datei(out)["variante"], "X1", "Standard: Geräusche an, keine Musik")
+
+    def test_kuerzeres_video_als_der_film(self):
+        """max_seconds kürzt den Nachlauf: Der Ton-Plan passt weiter zum Film (keine falsche WARNUNG), und ein
+        Geräusch, das erst in der Schluss-Blende des kürzeren Videos anfinge, fällt weg und wird nicht gezählt."""
+        p = write(self.tmp / "plan-kurz.json", plan([(0.2, "pling", 0.5), (5.0, "knall", 0.8)]))
+        cfg = write(self.tmp / "config-kurz.json", {"max_seconds": 5.3, "ton": {"geraeusche": "an", "musik": "aus"}})
+        r, out, _ = self.render("kurz", "--ton-plan", p, config=cfg)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertNotIn("Ton-Plan ist", r.stderr)
+        self.assertIn("Video 5.30 s", r.stdout)
+        info = self.ton_datei(out)
+        self.assertEqual([c["geraeusch"] for c in info["liste"]], ["pling"])
+        self.assertEqual(info["geraeusche"], 1)
+        self.assertEqual(set(info["liste"][0]), {"t", "geraeusch", "variante", "pegel_db", "wortschutz_db",
+                                                 "hoerbar_lu", "quelle"})
+        # ein Plan für einen anderen Film: WARNUNG
+        p = write(self.tmp / "plan-falsch.json", plan([(0.2, "pling", 0.5)], dauer=9.0))
+        r, _, _ = self.render("falsch", "--ton-plan", p)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("WARNUNG: Der Ton-Plan ist 9.00 s lang, der Film 5.60 s", r.stderr)
+
     def test_fehler_sind_klar_und_ohne_video(self):
         p = write(self.tmp / "plan-f.json", plan([(0.2, "pling", 0.5)]))
         faelle = (
@@ -409,10 +517,22 @@ class MakeVideoTonTest(unittest.TestCase):
         self.assertEqual(r.returncode, 1)
         self.assertIn("fehlt numpy", r.stderr)
         self.assertIn("ohne diese Angaben wiederholen", r.stderr)
+        self.assertIn("--geraeusche aus --musik aus", r.stderr)
         self.assertFalse(out.exists(), "nie ein Video ohne den gewünschten Ton (oder ohne Stimme)")
         # ohne eigenen Ton läuft alles wie immer – numpy wird dann gar nicht gebraucht
         r, out, _ = self.render("ohne-numpy-alt", env={"PYTHONPATH": str(sperre)})
         self.assertEqual(r.returncode, 0, r.stderr)
+        # ausdrücklich X0 (der Rückfall, wenn numpy fehlt) braucht weder numpy noch node – auch mit --ton
+        leer = self.tmp / "ohne-numpy-node"
+        leer.mkdir(exist_ok=True)
+        for prog in ("ffmpeg", "ffprobe"):
+            if not (leer / prog).exists():
+                (leer / prog).symlink_to(shutil.which(prog))
+        r, out, _ = self.render("x0-ohne-numpy", "--ton", DEMO, "--geraeusche", "aus", "--musik", "aus",
+                                env={"PYTHONPATH": str(sperre), "PATH": f"{self.tmp / 'bin'}{os.pathsep}{leer}"})
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(out.read_bytes(), self.alt[1].read_bytes(), "X0 = nur die Stimme, wie ohne eigenen Ton")
+        self.assertEqual(self.ton_datei(out)["variante"], "X0")
 
     def test_ohne_node_klare_meldung(self):
         leer = self.tmp / "ohne-node"
@@ -427,7 +547,31 @@ class MakeVideoTonTest(unittest.TestCase):
                            env=dict(os.environ, PATH=str(leer), PYTHONDONTWRITEBYTECODE="1"))
         self.assertEqual(r.returncode, 1, r.stdout)
         self.assertIn("Für --ton fehlt node", r.stderr)
+        self.assertIn("npm ci", r.stderr)
+        self.assertNotIn("SETUP.md", r.stderr)
         self.assertFalse((self.tmp / "ohne-node.mp4").exists())
+
+    @unittest.skipUnless(shutil.which("node"), "node fehlt")
+    def test_ohne_npm_pakete_klare_meldung(self):
+        """node da, aber studio/anim/node_modules fehlt (npm ci nicht gelaufen): deutsche Meldung statt eines
+        englischen „Interner Fehler“ – in einer Kopie von make_video.py mit leerem anim-Ordner."""
+        kopie = self.tmp / "ohne-npm" / "studio"
+        if not kopie.exists():
+            (kopie / "anim").mkdir(parents=True)
+            shutil.copy2(MAKE_VIDEO, kopie / "make_video.py")
+            shutil.copytree(STUDIO / "ton", kopie / "ton", ignore=shutil.ignore_patterns("__pycache__"))
+            shutil.copytree(STUDIO / "fonts", kopie / "fonts")
+            (kopie / "anim" / "toene.cjs").write_text("throw new Error('darf nicht laufen')\n", encoding="utf-8")
+        r = subprocess.run([sys.executable, "-B", str(kopie / "make_video.py"), "--story",
+                            str(self.tmp / "900-ton-test.json"), "--voice", str(self.tmp / "stimme.wav"), "--zeiten",
+                            str(self.tmp / "900-zeiten.json"), "--film", str(self.tmp / "900-film.mp4"), "--out",
+                            str(self.tmp / "ohne-npm.mp4"), "--ton", str(DEMO), "--config",
+                            str(self.tmp / "config.json")],
+                           capture_output=True, text=True, env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1"))
+        self.assertEqual(r.returncode, 1, r.stdout)
+        self.assertIn("cd studio/anim && npm ci", r.stderr)
+        self.assertNotIn("Interner Fehler", r.stderr)
+        self.assertFalse((self.tmp / "ohne-npm.mp4").exists())
 
     @unittest.skipUnless(HAVE_NODE and DEMO.is_file(), "node oder studio/anim/node_modules fehlen")
     def test_ton_mit_drehbuch(self):
@@ -453,12 +597,23 @@ class MakeVideoTonTest(unittest.TestCase):
                            capture_output=True, text=True, env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1"),
                            timeout=300)
         self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertNotIn("neuer als der Film", r.stderr)
         info = self.ton_datei(out)
         self.assertEqual(info["variante"], "X1")
         self.assertGreaterEqual(info["geraeusche"], 3)
         self.assertEqual(info["drehbuch"], str(DEMO))
         self.assertTrue(all(0 <= c["t"] < dauer + 0.6 for c in info["liste"]))
         self.assertTrue(any(c["quelle"].startswith("effekt:") for c in info["liste"]), info["liste"])
+        # Drehbuch nach dem Rendern geändert (neuer als der Film): WARNUNG – die Geräusche passen sonst nicht mehr
+        neu = self.tmp / "000-demo-neu.json"
+        shutil.copy2(DEMO, neu)
+        os.utime(neu, (film.stat().st_mtime + 60, film.stat().st_mtime + 60))
+        r = subprocess.run([sys.executable, "-B", str(MAKE_VIDEO), "--story", str(story), "--voice", str(stimme),
+                            "--zeiten", str(zeiten), "--film", str(film), "--out", str(self.tmp / "000-neu.mp4"),
+                            "--ton", str(neu)], capture_output=True, text=True,
+                           env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1"), timeout=300)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("ist neuer als der Film", r.stderr)
 
 
 if __name__ == "__main__":

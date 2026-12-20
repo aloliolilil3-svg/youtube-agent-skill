@@ -14,9 +14,13 @@
 //    "musik_vorschlag": "froehlich" | … | "aus"}
 //   „t“ ist der Anfang der Geräusch-Datei: schon um den Treffpunkt des Geräuschs (geraeusche.py:
 //   treffpunkt(name), höchstens 0.15 s) vor den sichtbaren Moment gelegt – der Mischer legt das Geräusch
-//   genau bei t an und verschiebt NICHT noch einmal. Teppiche: von/bis = sichtbare Strecke (ein-/ausblenden
-//   macht der Teppich selbst). Welche Geräusche wozu gehören und die Geschmacksregeln (höchstens eins pro
-//   0.6 s, dasselbe nicht zweimal in 1.2 s, im Schnitt eins alle 2–3 s): studio/ton/zuordnung.json.
+//   genau bei t an und verschiebt NICHT noch einmal. Ein Wusch, der genau auf einen Satzanfang fiele
+//   ("satzanfang" in der Zuordnung), kommt etwas früher: sein Höhepunkt liegt dann kurz vor dem ersten Wort
+//   in der Sprechpause (sonst verschluckt ihn der Wort-Schutz des Mischers). Teppiche: von/bis = sichtbare
+//   Strecke (ein-/ausblenden macht der Teppich selbst). Welche Geräusche wozu gehören und die Geschmacksregeln
+//   (höchstens eins pro 0.6 s, dasselbe nicht zweimal in 1.2 s, im Schnitt eins alle 2–3 s, kein Geräusch über
+//   den nächsten Schnitt hinaus verschoben, am Filmende nur, was noch ausklingen kann, in langen stillen
+//   Strecken ein leiser Wusch auf einem Schnitt): studio/ton/zuordnung.json.
 //   Sichtbarer Moment: Start des Effekts/der Aktion (oder ein Moment daraus, z. B. Abheben beim Sprung);
 //   beginnt etwas höchstens 0.15 s vor einem Schnitt derselben Szene und läuft weiter, zählt der Schnitt;
 //   beim Schuss/Wurf zählt, wann der Ball (Effekt „bewegen“) losfliegt („fang“ in der Zuordnung).
@@ -36,12 +40,15 @@
 //   }
 //   aus   – Muster (* und ?) auf „quelle“ oder den Geräusch-Namen: diese Geräusche/Teppiche fallen weg.
 //   dazu  – zusätzliche Geräusche ("zeit") oder Teppiche ("von"/"bis"); Zeiten als Anker wie im Drehbuch
-//           ("S05", "S05+0.3", "S05~Wort", "ende-1", Sekunden). Sie bleiben immer drin; automatische
-//           Geräusche halten Abstand zu ihnen. "staerke" 0..1 (Standard 0.7, Teppiche 0.4).
+//           ("S05", "S05+0.3", "S05~Wort", "ende-1", Sekunden). "zeit" ist der sichtbare Moment: das Geräusch
+//           wird wie die automatischen um seinen Treffpunkt vorgezogen (und ein Wusch am Satzanfang wie oben).
+//           Sie bleiben immer drin; automatische Geräusche halten Abstand zu ihnen. "staerke" 0..1 (Standard
+//           0.7, Teppiche 0.4).
 //   musik – Stimmung (froehlich, gemuetlich, spannend, geheimnisvoll, weltraum, festlich, kampf) oder "aus".
 // Quellen (für "aus"; <von> steht wie im Drehbuch): effekt:<typ>@<von> · auto:<typ>:<figur>@<von>
 // (z. B. Rauchwölkchen von „erscheinen“) · aktion:<was>:<figur>@<von> · uebergang:<art>@<von> ·
-// ortswechsel:<ort>@<von> · kamera:<bewegung>@<von> · licht:<stimmung>@<von> · ort:<ort>@<von> · dazu:<geraeusch>@<zeit>.
+// ortswechsel:<ort>@<von> · kamera:<bewegung>@<von> · licht:<stimmung>@<von> · ort:<ort>@<von> · dazu:<geraeusch>@<zeit>
+// · schnitt:luecke@<von> (leiser Wusch auf einem Schnitt in einer langen Strecke ohne Geräusch).
 // Mit --liste zeigt das Programm alle Geräusche mit Quelle – auch die weggelassenen und warum – und die Schnitte.
 //
 // Exit-Code 0 = ok, 1 = Fehler (Drehbuch, Zeiten, Zuordnung oder Korrektur-Datei).
@@ -63,7 +70,7 @@ const GERAEUSCHE = ['wusch', 'wusch_lang', 'pling', 'muenze', 'glitzer', 'schimm
 const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich'];
 const STIMMUNGEN = ['froehlich', 'gemuetlich', 'spannend', 'geheimnisvoll', 'weltraum', 'festlich', 'kampf'];
 const ZEITEN_MOMENT = /^(start|ende|mitte|abheben|aufsetzen|aufprall|blende_start|(anteil|plus):\d+(\.\d+)?|param:[a-z][a-z0-9_]*)$/;
-const REGEL_FELDER = ['geraeusch', 'teppich', 'staerke', 'zeit', 'spielraum', 'wenn', 'staerke_param', 'fang', 'mindestens', 'vorrang', 'hinweis', 'warum'];
+const REGEL_FELDER = ['geraeusch', 'teppich', 'staerke', 'zeit', 'spielraum', 'wenn', 'staerke_param', 'fang', 'mindestens', 'vorrang', 'schicht', 'hinweis', 'warum'];
 
 const NutzerFehler = R.NutzerFehler;
 const fehler = (t) => { throw new NutzerFehler(t); };
@@ -146,15 +153,22 @@ function ladeZuordnung(datei) {
   const S = Array.isArray(Z.stimmungen) ? Z.stimmungen : [];
   for (const [g, o] of Object.entries(Z.geraeusche || {})) {
     if (!o || typeof o.vorlauf !== 'number' || o.vorlauf < 0) F.push(`geraeusche.${g}.vorlauf fehlt (Sekunden ≥ 0).`);
+    if (o && !(typeof o.laenge === 'number' && o.laenge > 0 && o.laenge <= 3)) F.push(`geraeusche.${g}.laenge fehlt (Sekunden, höchstens 3).`);
+    for (const [k, max] of [['satzanfang', 0.2], ['ausklang', 3]]) {   // freiwillig
+      if (o && o[k] !== undefined && !(typeof o[k] === 'number' && o[k] >= 0 && o[k] <= max)) F.push(`geraeusche.${g}.${k}: Sekunden 0–${max}.`);
+    }
   }
   const rg = Z.regeln || {};
   for (const k of ['abstand', 'gleich_abstand', 'pro_sekunde', 'fenster', 'fenster_max', 'zusammen', 'vorlauf_max', 'ende_frei', 'dicht_rand', 'teppich_luecke', 'teppich_min']) {
     if (typeof rg[k] !== 'number' || rg[k] < 0) F.push(`regeln.${k} fehlt (Zahl ≥ 0).`);
   }
   if (rg.vorlauf_max > 0.15) F.push('regeln.vorlauf_max darf höchstens 0.15 s sein.');
-  for (const [k, max] of [['schnitt_fang', 0.5], ['fang_fenster', 1]]) {   // freiwillig (Standard 0.15 / 0.3 s)
-    if (rg[k] !== undefined && !(typeof rg[k] === 'number' && rg[k] >= 0 && rg[k] <= max)) F.push(`regeln.${k}: Sekunden 0–${max}.`);
+  // freiwillig (Standard: schnitt_fang 0.15, fang_fenster 0.3, satzanfang_fenster 0.06, ausklang 0.6, schicht_fenster 0.15,
+  // luecke_max 0 = keine Lücken füllen, luecke_staerke 0.3)
+  for (const [k, max] of [['schnitt_fang', 0.5], ['fang_fenster', 1], ['satzanfang_fenster', 0.2], ['ausklang', 3], ['schicht_fenster', 0.3], ['luecke_max', 60], ['luecke_staerke', 1]]) {
+    if (rg[k] !== undefined && !(typeof rg[k] === 'number' && rg[k] >= 0 && rg[k] <= max)) F.push(`regeln.${k}: Zahl 0–${max}.`);
   }
+  if (rg.luecke_geraeusch !== undefined && !G.includes(rg.luecke_geraeusch)) F.push('regeln.luecke_geraeusch: ein vereinbartes Geräusch.');
   const pruefeRegel = (r, wo, { cue = true, teppich = true } = {}) => {
     if (r === null) return;
     if (!r || typeof r !== 'object' || Array.isArray(r)) { F.push(`${wo}: Regel muss ein Objekt sein.`); return; }
@@ -169,6 +183,7 @@ function ladeZuordnung(datei) {
     if (r.staerke_param !== undefined && !(r.staerke_param && typeof r.staerke_param.param === 'string' && r.staerke_param.bezug > 0 && typeof r.staerke_param.anteil === 'number')) F.push(`${wo}.staerke_param: {"param", "bezug" > 0, "anteil"}.`);
     if (r.fang !== undefined && !(typeof r.fang === 'string' && Z.effekte && r.fang in Z.effekte)) F.push(`${wo}.fang: Name eines Effekts aus „effekte“ (z. B. "bewegen").`);
     if (r.vorrang !== undefined && !(typeof r.vorrang === 'number' && r.vorrang >= -3 && r.vorrang <= 3)) F.push(`${wo}.vorrang: Zahl von -3 bis 3.`);
+    if (r.schicht !== undefined && typeof r.schicht !== 'boolean') F.push(`${wo}.schicht: true oder false.`);
     for (const [k, bed] of Object.entries(r.wenn || {})) {
       if (bed && typeof bed === 'object' && !Array.isArray(bed) && !(Object.keys(bed).length === 1 && Array.isArray(bed.nicht))) F.push(`${wo}.wenn.${k}: als Objekt nur {"nicht": [ … ]}.`);
     }
@@ -283,10 +298,14 @@ function sammle(plan, db, Z, ablauf, mod) {
   const still = new Set(((Z.ohne_geraeusch || {}).aktionen) || []);
   const aktionBekannt = (name) => { if (!(name in Z.aktionen) && !still.has(name)) fehlt.add(`Aktion „${name}“`); return name in Z.aktionen; };
 
-  const neu = (regel, sichtbar, grenze, werte, quelle, s) => {
+  const neu = (regel, sichtbar, grenze, werte, quelle, s, bis = sichtbar) => {
     if (regel.teppich) return;
     if (!(sichtbar >= s.von - 1e-6) || sichtbar >= s.bis - 0.05) return;   // nach dem Schnitt sieht man es nicht mehr
-    kand.push({ sichtbar, grenze: Math.max(sichtbar, Math.min(grenze, s.bis - 0.1)), g: regel.geraeusch, staerke: staerkeVon(regel, werte), quelle, vorrang: regel.vorrang || 0 });
+    // Spielraum nie über den nächsten Schnitt hinaus (sonst klingt es schon zum nächsten Bild) – außer das
+    // Ereignis läuft danach noch weiter (bis mindestens 0.2 s nach dem Schnitt), wie beim Schnitt-Fang
+    let naechster = s.bis;
+    for (const e of s.einstellungen) if (e.von > sichtbar + 1e-6 && e.von < naechster && bis < e.von + 0.2) naechster = e.von;
+    kand.push({ sichtbar, grenze: Math.max(sichtbar, Math.min(grenze, naechster - 0.1)), g: regel.geraeusch, staerke: staerkeVon(regel, werte), quelle, vorrang: regel.vorrang || 0, schicht: !!regel.schicht });
   };
   const teppich = (regel, von, bis, werte, quelle) => {
     if (!regel.teppich || !(bis > von)) return;
@@ -316,7 +335,7 @@ function sammle(plan, db, Z, ablauf, mod) {
       if (!regel || !passt(regel.wenn, ev.werte)) continue;
       if (regel.teppich) { teppich(regel, Math.max(ev.von, s.von), Math.min(ev.bis, s.bis), ev.werte, quelle); continue; }
       const t = sichtbarAb(regel, momentZeit(regel.zeit, ev), ev, s);
-      neu(regel, t, t + (regel.spielraum || 0), ev.werte, quelle, s);
+      neu(regel, t, t + (regel.spielraum || 0), ev.werte, quelle, s, ev.bis);
     }
   };
   const schnitte = [];   // nur zum Anschauen (--liste): Start jeder Einstellung mit ihrem Übergang
@@ -468,36 +487,63 @@ function zusammenfassen(kand, zus) {
 }
 
 // 1) nach Wichtigkeit setzen: Abstand zu allen, Pause zum selben Geräusch; reicht der Platz nicht,
-//    darf ein Geräusch innerhalb seines Spielraums etwas später kommen.
-// 2) ausdünnen, bis höchstens fenster_max in jedem Fenster und im Schnitt höchstens pro_sekunde bleiben.
-function waehle(kand, fest, Z, dauer, saetze) {
+//    darf ein Geräusch innerhalb seines Spielraums etwas später kommen. Ein Geräusch mit "schicht" darf genau
+//    auf ein anderes vom selben Moment (sichtbar höchstens schicht_fenster s auseinander) gelegt werden.
+//    Am Filmende nur, was vor der Schluss-Blende noch ausklingen kann (ausklang).
+// 2) lange Strecken ohne Geräusch (über luecke_max s): ein leiser Wusch auf einem Schnitt nahe der Mitte.
+// 3) ausdünnen, bis höchstens fenster_max in jedem Fenster und im Schnitt höchstens pro_sekunde bleiben.
+function waehle(kand, fest, Z, dauer, saetze, luecken = []) {
   const rg = Z.regeln;
   const genommen = fest.map((c) => ({ ...c, fest: true }));
   const weg = [];
   const budget = Math.max(fest.length, Math.floor(dauer * rg.pro_sekunde));
-  const letzte = dauer - rg.ende_frei;
+  // so viele Sekunden muss ein Geräusch vor der Schluss-Blende noch klingen dürfen
+  const ausklang = (g) => { const o = Z.geraeusche[g] || {}; return o.ausklang ?? Math.min(o.laenge ?? 0, rg.ausklang ?? 0.6); };
+  const letzte = (g) => dauer - rg.ende_frei - ausklang(g);
   const pause = (g) => Math.max(rg.gleich_abstand, (Z.geraeusche[g] && Z.geraeusche[g].pause) || 0);
-  const frei = (t, g) => {
+  const schichtFenster = rg.schicht_fenster ?? 0.15;
+  const frei = (c, t) => {
     for (const u of genommen) {
       const abst = Math.abs(t - u.t);
-      if (abst < rg.abstand - 1e-6) return 'zu dicht';
-      if (u.g === g && abst < pause(g) - 1e-6) return 'gleiches Geräusch zu nah';
+      const schicht = (c.schicht || u.schicht) && t === c.t && Math.abs((c.sichtbar ?? c.t) - (u.sichtbar ?? u.t)) <= schichtFenster + 1e-6;
+      if (abst < rg.abstand - 1e-6 && !schicht) return 'zu dicht';
+      if (u.g === c.g && abst < pause(c.g) - 1e-6) return 'gleiches Geräusch zu nah';
     }
     return null;
   };
   const reihe = kand.slice().sort((a, b) => (b.vorrang || 0) - (a.vorrang || 0) || Z._rang[a.g] - Z._rang[b.g] || b.staerke - a.staerke || a.t - b.t);
   for (const c of reihe) {
-    if (c.t > letzte) { weg.push({ ...c, grund: 'zu nah am Ende' }); continue; }
+    if (c.t > letzte(c.g) + 1e-9) { weg.push({ ...c, grund: 'zu nah am Ende (klingt nicht mehr aus)' }); continue; }
     let grund = null, t = c.t;
-    const bis = Math.min(c.grenze, letzte);
+    const bis = Math.min(c.grenze, letzte(c.g));
     for (let i = 0; ; i++) {
       t = r3(c.t + 0.05 * i);
       if (t > bis + 1e-9) { t = null; break; }
-      grund = frei(t, c.g);
+      grund = frei(c, t);
       if (!grund) break;
     }
     if (t == null || grund) { weg.push({ ...c, grund: grund || 'zu dicht' }); continue; }
     genommen.push({ ...c, t });
+  }
+  // Lücken füllen: leiser Wusch auf dem Schnitt, der der Mitte der Lücke am nächsten ist (vor dem Ausdünnen –
+  // dort fällt er nur weg, wenn es gerade bei ihm am dichtesten ist)
+  const offen = rg.luecke_max > 0 ? luecken.slice() : [];
+  for (;;) {
+    genommen.sort((a, b) => a.t - b.t);
+    const punkte = [0, ...genommen.map((c) => c.t), dauer - rg.ende_frei];
+    let bester = null;
+    for (let k = 0; k + 1 < punkte.length; k++) {
+      const a = punkte[k], b = punkte[k + 1];
+      if (b - a <= rg.luecke_max + 1e-9) continue;
+      for (const l of offen) {
+        if (l.t <= a || l.t >= b || l.t > letzte(l.g) + 1e-9 || frei(l, l.t)) continue;
+        const d = Math.abs(l.t - (a + b) / 2);
+        if (!bester || d < bester.d - 1e-9) bester = { l, d };
+      }
+    }
+    if (!bester) break;
+    genommen.push({ ...bester.l });
+    offen.splice(offen.indexOf(bester.l), 1);
   }
   // Ausdünnen. Wer fällt weg? Möglichst eins, dessen Satz noch ein anderes Geräusch hat (jeder Satz
   // wird bebildert und darf seinen Klang behalten), sonst das unwichtigste, sonst das leisere.
@@ -654,17 +700,35 @@ async function berechneToene(a) {
 
   const { kand, teppiche, fehlt, schnitte } = sammle(plan, db, Z, ablauf, mod);
   const vmax = Z.regeln.vorlauf_max;
+  const saetze = plan.zeiten.saetze || [];
+  const satzFenster = Z.regeln.satzanfang_fenster ?? 0.06;
+  // Anfang der Geräusch-Datei für einen sichtbaren Moment: um den Treffpunkt vorgezogen; fällt ein Wusch
+  // ("satzanfang") genau auf einen Satzanfang, liegt sein Höhepunkt so viel vor dem ersten Wort
+  const zeitFuer = (g, sichtbar) => {
+    const o = Z.geraeusche[g];
+    let moment = sichtbar;
+    if (o.satzanfang !== undefined) {
+      const satz = saetze.find((st) => Math.abs(st.start - sichtbar) <= satzFenster + 1e-9);
+      if (satz) moment = Math.min(moment, satz.start - o.satzanfang);
+    }
+    return r3(Math.max(0, moment - clamp(o.vorlauf, 0, vmax)));
+  };
   const wegMit = (x) => korrektur && korrektur.aus.find((m) => m.re.test(x.quelle) || m.re.test(x.g));
   const gestrichen = [];
   let liste = [];
   for (const c of kand) {
-    const v = clamp(Z.geraeusche[c.g].vorlauf, 0, vmax);
-    const x = { ...c, t: r3(Math.max(0, c.sichtbar - v)), grenze: r3(Math.max(0, c.grenze - v)) };
+    const t = zeitFuer(c.g, c.sichtbar);
+    const x = { ...c, t, grenze: r3(Math.max(t, c.grenze - (c.sichtbar - t))) };
     const m = wegMit(x);
     if (m) gestrichen.push({ ...x, grund: `Korrektur „${m.text}“` }); else liste.push(x);
   }
   liste = zusammenfassen(liste, Z.regeln.zusammen);
-  const { genommen, weg } = waehle(liste, korrektur ? korrektur.cues : [], Z, dauer, plan.zeiten.saetze);
+  if (korrektur) korrektur.cues = korrektur.cues.map((c) => ({ ...c, sichtbar: c.t, t: zeitFuer(c.g, c.t) }));
+  // leiser Wusch für lange stille Strecken: Kandidaten auf jedem Schnitt
+  const lg = Z.regeln.luecke_geraeusch || 'wusch';
+  const luecken = schnitte.filter((sn) => sn.art === 'schnitt').map((sn) => ({ sichtbar: sn.t, t: zeitFuer(lg, sn.t), g: lg, staerke: Z.regeln.luecke_staerke ?? 0.3, quelle: `schnitt:luecke@${sn.anker}`, vorrang: -1, schicht: false }))
+    .filter((x) => !wegMit(x)).map((x) => ({ ...x, grenze: x.t }));
+  const { genommen, weg } = waehle(liste, korrektur ? korrektur.cues : [], Z, dauer, saetze, luecken);
   const tep = teppicheFertig(teppiche.filter((t) => !wegMit(t)).concat(korrektur ? korrektur.teppiche : []), Z, dauer);
   let musik = musikVorschlag(plan, Z, dauer);
   if (korrektur && korrektur.musik) musik = korrektur.musik;

@@ -696,10 +696,18 @@ python3 studio/make_video.py --story STORY --voice work/NNN.mp3 --zeiten work/NN
   neben das Drehbuch `studio/drehbuecher/SLUG.toene.json` legen und Schritt 6 wiederholen:
   `{"aus": ["effekt:muenzen@S20+0.15"], "dazu": [{"zeit": "S05+0.3", "geraeusch": "pling"}], "musik": "aus"}`
   (Muster und Quellen-Namen zeigt `node studio/anim/toene.cjs --drehbuch DREHBUCH --zeiten work/NNN.zeiten.json --liste`).
-  Mit speichern.
-- **Rückfall:** `Fehler: … fehlt numpy` / `… fehlt node` / `Der Ton-Plan … ist fehlgeschlagen`: einmal
-  `python3 -m pip install numpy` (bei numpy), sonst Schritt 6 **ohne** `--ton` (Variante X0, nur Stimme) –
-  Hinweis im Abschluss. Nie ein Video ohne Stimme.
+  `"zeit"` ist der sichtbare Moment – das Programm legt das Geräusch selbst passend davor (Wusch am Satzanfang:
+  Höhepunkt kurz vor dem ersten Wort). Eine Zeile `Hinweis: Geräusch „…“ bei … s ist unter der Stimme kaum
+  hörbar` heißt: das Geräusch liegt mitten im Sprechen; ist es für die Geschichte wichtig, mit `"dazu"` in eine
+  Sprechpause legen (und das alte mit `"aus"` weg). Mit speichern.
+- **Rückfall:** Scheitert `make_video.py` mit `--ton` aus einem Grund, der nicht am Befehl liegt (z. B.
+  `Fehler: … fehlt numpy` / `… fehlt node` / `… fehlen die Pakete der Animation` / `Der Ton-Plan … ist
+  fehlgeschlagen` / `Der eigene Ton ließ sich nicht bauen` / `Die Stimme … ließ sich für den eigenen Ton nicht
+  lesen` / `ffmpeg ist fehlgeschlagen`): bei numpy einmal `python3 -m pip install numpy` und wiederholen, sonst
+  Schritt 6 **einmal ohne** `--ton` wiederholen (Variante X0, nur Stimme) – Hinweis im Abschluss. Nie ein Video
+  ohne Stimme.
+- `WARNUNG: Das Drehbuch … ist neuer als der Film`: Das Drehbuch wurde nach dem Rendern geändert – Schritt 5
+  wiederholen (sonst passen die Geräusche nicht genau zu den Bildern), dann Schritt 6.
 - Die Ausgabe zeigt `Film: … → Video … s`. Eine Zeile `PROBLEM:` (Film passt nicht zur Stimme): Schritt
   5 einmal mit genau diesen Zeiten wiederholen, sonst Abbruch. `WARNUNG`- und `Hinweis`-Zeilen in den
   Abschluss.
@@ -980,7 +988,8 @@ Teile und Schritte beziehen sich auf `studio/GOOGLE-VERBINDEN.md` (die Anleitung
 | `render.cjs`: `Fehler: …, Zeile …` | Fehler im Drehbuch | 4.2 bzw. Rückfall in Schritt 5 |
 | `make_video.py`: `PROBLEM: Film passt nicht zur Stimme` | Film mit anderen Satzzeiten gerendert | Schritt 5 mit `--zeiten work/NNN.zeiten.json` wiederholen |
 | `make_video.py`: `--zeiten passt nicht` o. Ä. | Stimme und Zeiten aus verschiedenen Läufen | Schritt 3 neu, dann 4.2–6 |
-| `make_video.py`: `fehlt numpy`, `fehlt node`, `Ton-Plan … fehlgeschlagen` | eigener Ton nicht möglich | numpy: einmal `python3 -m pip install numpy`; sonst Schritt 6 ohne `--ton` (X0), Hinweis im Abschluss |
+| `make_video.py` mit `--ton`: `fehlt numpy`, `fehlt node`, `fehlen die Pakete der Animation`, `Ton-Plan … fehlgeschlagen`, `Der eigene Ton ließ sich nicht bauen`, `… für den eigenen Ton nicht lesen`, `ffmpeg ist fehlgeschlagen` | eigener Ton nicht möglich | numpy: einmal `python3 -m pip install numpy`; sonst Schritt 6 einmal ohne `--ton` (X0), Hinweis im Abschluss |
+| `make_video.py`: `WARNUNG: Das Drehbuch … ist neuer als der Film` | Drehbuch nach dem Rendern geändert | Schritt 5 wiederholen, dann Schritt 6 |
 | `make_video.py`: `Korrektur-Datei …` | Fehler in `SLUG.toene.json` | Meldung lesen und die Datei reparieren (oder `--ton` ohne sie: Datei umbenennen), Schritt 6 wiederholen |
 | `uebergabe.py`/`upload.py`: „steht schon in“ | Geschichte schon übergeben oder hochgeladen | nicht noch einmal; `queue.py` prüfen |
 | `push_ok=0`, `rejected`, `CONFLICT` | Speichern nach `main` hat nicht geklappt (Sperre, Netz, gleichzeitige Änderung) | Sicherungszweig `arbeit/tageslauf` (Abschnitt „Speichern“); der nächste Lauf holt ihn in 0.2 |

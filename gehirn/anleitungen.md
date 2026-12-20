@@ -36,9 +36,15 @@ Der Besitzer schreibt „Mach jetzt ein Video“ → `studio/DAILY.md` Schritt f
 
 ## Eigener Ton (Geräusche, Musik)
 - Im Schnitt: `make_video.py … --ton DREHBUCH` = X1 (eigene Geräusche, keine Musik; Vorgabe `config.json` `"ton"`).
-  `--musik an|STIMMUNG` = X2, `--geraeusche aus` + `--musik aus` = X0. Neben dem Video: `VIDEO.ton.json` (liest `uebergabe.py`).
+  `--musik an|STIMMUNG` = X2, `--geraeusche aus` + `--musik aus` = X0 (geht auch ohne numpy und node – der Rückfall).
+  Neben dem Video: `VIDEO.ton.json` (liest `uebergabe.py`; je Geräusch auch `hoerbar_lu` = wie laut es nach dem
+  Wort-Schutz unter der Stimme liegt).
 - Was wann klingt: `node studio/anim/toene.cjs --drehbuch DREHBUCH --zeiten ZEITEN --liste`; Regeln in
-  `studio/ton/zuordnung.json`, Korrektur pro Film in `studio/drehbuecher/SLUG.toene.json` ("aus", "dazu", "musik").
+  `studio/ton/zuordnung.json`, Korrektur pro Film in `studio/drehbuecher/SLUG.toene.json` ("aus", "dazu", "musik";
+  `"zeit"` = sichtbarer Moment, der Vorlauf kommt automatisch). „kaum hörbar“-Hinweis von `make_video.py`: das
+  Geräusch liegt mitten im Sprechen – wenn wichtig, mit "dazu" in eine Sprechpause legen.
+- Geräusche messen (ohne Video): Wort-Schutz und Pegel stehen in `studio/ton/mischen.py` (Kopf) und
+  `studio/FORMAT.md` §7 „Ton“.
 - Klänge anhören/ansehen: `python3 studio/ton/geraeusche.py --alle ORDNER` bzw. `--bild BLATT.png`.
 - Nur eigener Ton – nie fremde Musik, Geräusche oder Melodien (`studio/FORMAT.md` §7 „Ton“).
 

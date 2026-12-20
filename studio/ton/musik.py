@@ -23,7 +23,8 @@ Phrasen von 4 Takten, Perioden von 8 Takten, Schlusswendung am Phrasenende; auf 
 Schritte, nie dreimal derselbe Ton hintereinander. Keine bekannten Lieder, auch keine alten Volks- oder
 Weihnachtslieder: Zur Sicherheit wird jede Melodie mit den Anfängen von gut 20 sehr bekannten Liedern verglichen
 (BEKANNTE_LIEDER – nur die Tonschritte, in jeder Tonart); passen 6 bzw. 7 Töne am Stück, erfindet der Code die
-Melodie neu (fest pro Seed). Die Instrumente sind Rechenformeln: Zupfen (Karplus-Strong), Fläche (verstimmte,
+Melodie neu (fest pro Seed). Dazu ein paar bekannte Figuren, die nur als Ganzes zählen (BEKANNTE_FIGUREN, z. B. der
+Anfang von Griegs „Morgenstimmung“). Die Instrumente sind Rechenformeln: Zupfen (Karplus-Strong), Fläche (verstimmte,
 weiche Wellen), Glocke/Celesta (FM), Bass, Marimba, leises Schlagzeug aus gefiltertem Rauschen; der Hall ist
 ebenfalls berechnet. Gleiche Stimmung + Dauer + Seed = genau dieselbe Musik. Der Seed wird mit SHA-256 zur Zahl
 (nie Pythons hash()).
@@ -98,6 +99,11 @@ BEKANNTE_LIEDER = {
     "Yankee Doodle": "C C D E C E D",
     "Eine kleine Nachtmusik": "G D G D G D G H D'",
     "Frosty": "G E F G C' H C' D'",
+}
+# Bekannte Figuren, die nur als Ganzes gesperrt sind (SPERR_FENSTER Töne): ihr Anfang allein ist zu allgemein
+# (Grieg: „G E D C“ und zurück kommt in Pentatonik-Melodien oft vor – erst mit dem G am Ende klingt es nach ihm)
+BEKANNTE_FIGUREN = {
+    "Morgenstimmung": "G E D C D E G",
 }
 SPERR_ANFANG, SPERR_FENSTER = 6, 7  # Töne: Liedanfang bzw. beliebiges Stück daraus
 
@@ -411,7 +417,8 @@ _SPERRE = {}
 
 
 def _sperrliste() -> dict:
-    """{Tonschritte (Halbtöne): Lied}: Liedanfang (SPERR_ANFANG Töne) und jedes Stück aus SPERR_FENSTER Tönen."""
+    """{Tonschritte (Halbtöne): Lied}: Liedanfang (SPERR_ANFANG Töne) und jedes Stück aus SPERR_FENSTER Tönen;
+    dazu jede Figur aus BEKANNTE_FIGUREN als Ganzes (genau SPERR_FENSTER Töne)."""
     if not _SPERRE:
         for name, text in BEKANNTE_LIEDER.items():
             toene = _liedtoene(text)
@@ -419,6 +426,10 @@ def _sperrliste() -> dict:
             _SPERRE.setdefault(iv[:SPERR_ANFANG - 1], name)
             for i in range(len(iv) - SPERR_FENSTER + 2):
                 _SPERRE.setdefault(iv[i:i + SPERR_FENSTER - 1], name)
+        for name, text in BEKANNTE_FIGUREN.items():
+            toene = _liedtoene(text)
+            assert len(toene) == SPERR_FENSTER, name
+            _SPERRE.setdefault(tuple(b - a for a, b in zip(toene, toene[1:])), name)
     return _SPERRE
 
 

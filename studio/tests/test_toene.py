@@ -41,7 +41,7 @@ TEPPICHE = {"regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich
 STIMMUNGEN = {"froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"}
 SPEKTAKEL = ("aura", "aufladen", "schockwelle", "strahl", "zahlen", "plus_eins", "zeitlupe", "explosion",
              "verwandlung", "eis_zacken", "feuerstrahl", "tropfen_platzt")
-QUELLEN = re.compile(r"^(effekt|auto|aktion|uebergang|ortswechsel|kamera|licht|dazu):[a-z0-9_:]+@\S+$")
+QUELLEN = re.compile(r"^(effekt|auto|aktion|uebergang|ortswechsel|kamera|licht|dazu|schnitt):[a-z0-9_:]+@\S+$")
 
 # Echte Satzzeiten der Stimmen (tts.py) der fertigen Filme 008 und 009: (start, ende, text)
 ZEITEN = {
@@ -172,6 +172,27 @@ def zuordnung():
 
 def regeln(eintrag):
     return [] if eintrag is None else eintrag if isinstance(eintrag, list) else [eintrag]
+
+
+def schicht_quelle(z, quelle, geraeusch):
+    """Kommt dieses Geräusch aus einer Regel mit "schicht" (darf auf ein anderes vom selben Moment)?"""
+    m = re.match(r"^(effekt|auto|aktion):([a-z0-9_]+)", quelle)
+    if not m:
+        return False
+    teil = "aktionen" if m.group(1) == "aktion" else "effekte"
+    return any(r and r.get("schicht") and r.get("geraeusch") == geraeusch for r in regeln(z[teil].get(m.group(2))))
+
+
+def satz_moment(z, geraeusch, moment, saetze):
+    """Sichtbarer Moment → Treffpunkt: ein Geräusch mit "satzanfang" (Wusch) direkt an einem Satzanfang kommt so
+    viel früher (sein Höhepunkt in der Sprechpause), sonst genau dort."""
+    vor = z["geraeusche"][geraeusch].get("satzanfang")
+    if vor is not None:
+        fenster = z["regeln"].get("satzanfang_fenster", 0.06)
+        for start, _ende, _text in saetze:
+            if abs(start - moment) <= fenster + 1e-9:
+                return min(moment, start - vor)
+    return moment
 
 
 def alle_regeln(z):
@@ -393,7 +414,15 @@ class ToeneTest(unittest.TestCase):
             self.assertEqual(c["t"], round(c["t"], 3))
             self.assertRegex(c["quelle"], QUELLEN)
         for a, b in pairwise(cues):
-            self.assertGreaterEqual(b["t"] - a["t"], max(0.6, rg["abstand"]) - 1e-6, f"zu dicht: {a} / {b}")
+            if b["t"] - a["t"] < max(0.6, rg["abstand"]) - 1e-6:   # nur erlaubt: Tada & Co. auf demselben Moment
+                self.assertTrue(schicht_quelle(z, a["quelle"], a["geraeusch"]) or
+                                schicht_quelle(z, b["quelle"], b["geraeusch"]), f"zu dicht: {a} / {b}")
+                self.assertLessEqual(b["t"] - a["t"], rg.get("schicht_fenster", 0.15) + 0.15 + 1e-6, f"{a} / {b}")
+        for c in cues:   # am Filmende nur, was vor der Schluss-Blende noch ausklingen kann
+            if not c["quelle"].startswith("dazu:"):
+                o = z["geraeusche"][c["geraeusch"]]
+                ausklang = o.get("ausklang", min(o["laenge"], rg.get("ausklang", 0.6)))
+                self.assertLessEqual(c["t"] + ausklang, e["dauer"] - rg["ende_frei"] + 1e-6, f"klingt nicht aus: {c}")
         for i, a in enumerate(cues):
             pause = max(1.2, rg["gleich_abstand"], z["geraeusche"][a["geraeusch"]].get("pause", 0))
             for b in cues[i + 1:]:
@@ -434,7 +463,8 @@ class ToeneTest(unittest.TestCase):
                 if soll is None:
                     continue
                 geprueft += 1
-                frueh = round(soll - self.z["geraeusche"][c["geraeusch"]]["vorlauf"], 3)
+                moment = satz_moment(self.z, c["geraeusch"], soll, saetze)
+                frueh = round(moment - self.z["geraeusche"][c["geraeusch"]]["vorlauf"], 3)
                 self.assertGreaterEqual(c["t"], frueh - 0.0011, f"{name}: zu früh {c} (Anker {soll:.3f} s)")
                 self.assertLessEqual(c["t"], frueh + self.max_spielraum + rg["schnitt_fang"] + 0.0011, f"{name}: zu spät {c}")
             self.assertGreaterEqual(geprueft, 10, name)
@@ -525,6 +555,58 @@ class ToeneTest(unittest.TestCase):
                     # Jori wechselt unsichtbar das Kostüm (erscheinen mit "puff": false) – kein Plopp
                     self.assertFalse([c for c in cues if c["quelle"].startswith("aktion:erscheinen:")])
 
+    def test_wusch_am_satzanfang_kommt_in_der_pause(self):
+        """Ein Wusch, der genau auf einen Satzanfang fiele (Ortswechsel S05 in 008: Schnitt = erstes Wort), liegt mit
+        seinem Höhepunkt 0.08 s vor dem Satz – in der Sprechpause, nicht auf der ersten Silbe. Mitten im Satz
+        bleibt er genau auf dem Bild."""
+        z = self.z
+        cues = {c["quelle"]: c for c in self.ergebnis["008-moebel-haustier"]["cues"]}
+        w = z["geraeusche"]["wusch"]
+        self.assertAlmostEqual(cues["ortswechsel:strasse_vorstadt@S05"]["t"], 9.145 - w["satzanfang"] - w["vorlauf"],
+                               places=3)
+        mitten = cues["effekt:staubwolke@S09~Brummi+0.1"]
+        soll = anker_zeit("S09~Brummi+0.1", ZEITEN["008-moebel-haustier"]["saetze"])
+        self.assertAlmostEqual(mitten["t"], soll - w["vorlauf"], places=3)
+        for g in ("wusch", "wusch_lang", "hui"):
+            self.assertTrue(0 < z["geraeusche"][g].get("satzanfang", 0) <= 0.12, g)
+        self.assertNotIn("satzanfang", z["geraeusche"]["knall"], "Schläge bleiben genau auf dem Bild")
+
+    def test_laenge_passt_zu_den_geraeuschen(self):
+        """laenge in der Zuordnung = längste der ersten Varianten aus studio/ton/geraeusche.py (für „ausklang“)."""
+        sys.dont_write_bytecode = True
+        sys.path.insert(0, str(STUDIO / "ton"))
+        try:
+            import geraeusche
+        except Exception as e:  # numpy fehlt oder die Datei wird gerade umgebaut
+            self.skipTest(f"studio/ton/geraeusche.py nicht ladbar: {e}")
+        finally:
+            sys.path.remove(str(STUDIO / "ton"))
+        for g, o in self.z["geraeusche"].items():
+            laengen = [len(geraeusche.erzeuge(g, v)) / geraeusche.RATE for v in range(4)]
+            self.assertGreaterEqual(o["laenge"] + 0.01, max(laengen), g)
+            self.assertLess(o["laenge"], max(laengen) + 0.3, g)
+            self.assertLessEqual(o.get("ausklang", 0), o["laenge"], g)
+
+    def test_ende_schicht_und_luecke_in_den_neuen_filmen(self):
+        """Anime: die Spieluhr 1.9 s nach dem letzten Satz klänge nur noch 0.5 s – sie fällt weg (statt nach zwei Tönen
+        abgeschnitten zu werden). 011: das Tada liegt genau auf dem Konfetti (zusammen mit dem Papier-Reißen),
+        nicht 0.5 s später schon im Bild von Oma; die lange stille Strecke (Sonnenbrillen, rückwärts laufen)
+        bekommt einen leisen Wusch auf einem Schnitt."""
+        anime = self.lauf_neu("anime/test/blitz-gegen-stein.drehbuch.json")
+        self.assertNotIn("effekt:noten@S21+1.9", [c["quelle"] for c in anime["cues"]])
+        e = self.lauf_neu("drehbuecher/011-geschenk-nicht-anschauen.json")
+        saetze = NEUE["drehbuecher/011-geschenk-nicht-anschauen.json"]["saetze"]
+        tada = [c for c in e["cues"] if c["quelle"] == "effekt:konfetti@S02~anschaut"]
+        self.assertEqual(len(tada), 1)
+        self.assertAlmostEqual(tada[0]["t"], anker_zeit("S02~anschaut", saetze), places=3)
+        self.assertIn("effekt:oeffnen@S02~anschaut-0.1", [c["quelle"] for c in e["cues"]], "Papier bleibt dabei")
+        self.assertLess(tada[0]["t"] + 0.3, 5.217, "vor dem Schnitt zu Oma")
+        luecke = [c for c in e["cues"] if c["quelle"].startswith("schnitt:luecke@")]
+        self.assertEqual([c["geraeusch"] for c in luecke], ["wusch"])
+        self.assertLessEqual(luecke[0]["staerke"], 0.35)
+        zeiten = [0.0] + [c["t"] for c in e["cues"]] + [e["dauer"]]
+        self.assertLess(max(b - a for a, b in pairwise(zeiten)), 7.0, "keine lange Strecke ohne Geräusch")
+
     def test_ziel_vorrang_und_nicht_in_der_zuordnung(self):
         """Regeln sehen das Ziel eines Effekts (requisit_typ, koerper), {"nicht": […]} und "vorrang" – und eine
         falsche Angabe gibt eine klare Meldung."""
@@ -592,6 +674,17 @@ class ToeneTest(unittest.TestCase):
         self.assertEqual([c for c in e["cues"] if c["geraeusch"].startswith("wusch")], [])
         dazu = [c for c in e["cues"] if c["quelle"].startswith("dazu:")]
         self.assertEqual(dazu, [{"t": 9.445, "geraeusch": "pling", "staerke": 0.8, "quelle": "dazu:pling@S05+0.3"}])
+        # „zeit“ ist der sichtbare Moment: ein Wusch von Hand wird wie die automatischen vorgezogen (Treffpunkt;
+        # am Satzanfang liegt sein Höhepunkt in der Sprechpause)
+        (ordner / f"{name}.toene.json").write_text(json.dumps({"dazu": [
+            {"zeit": "S05", "geraeusch": "wusch"}, {"zeit": "S03+1.15", "geraeusch": "wusch_lang"}],
+            "aus": ["ortswechsel:*", "kamera:*"]}), encoding="utf-8")
+        self.assertEqual(self.lauf(db, zeiten, ordner / "plan-wusch.json").returncode, 0)
+        plan_wusch = json.loads((ordner / "plan-wusch.json").read_text(encoding="utf-8"))
+        hand = {c["quelle"]: c["t"] for c in plan_wusch["cues"] if c["quelle"].startswith("dazu:")}
+        w, wl = self.z["geraeusche"]["wusch"], self.z["geraeusche"]["wusch_lang"]
+        self.assertAlmostEqual(hand["dazu:wusch@S05"], 9.145 - w["satzanfang"] - w["vorlauf"], places=3)
+        self.assertAlmostEqual(hand["dazu:wusch_lang@S03+1.15"], 4.923 + 1.15 - wl["vorlauf"], places=3)
         self.assertIn({"von": 26.468, "bis": 30.214, "geraeusch": "regen_teppich", "staerke": 0.4,
                        "quelle": "dazu:regen_teppich@S12"}, e["teppiche"])
         self.assertIn({"von": 4.923, "bis": 5.423, "geraeusch": "weltraum_teppich", "staerke": 0.4,

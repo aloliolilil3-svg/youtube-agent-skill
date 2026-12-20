@@ -582,6 +582,27 @@ Ideen aus der „In this world“-Recherche vorgesehen sind.
     dem Deckel und die Pointe „Frühestens mit achtzig“ sind eigen. Der Uhrmacher hat keine Merkmale von Meister
     Hora aus „Momo“ (keine Schildkröte, keine Stundenblumen).
 
+- [x] **72 · In dieser Stadt wird jede Zeichnung lebendig** – Teil 2 (3 × 30 s) · Stadt-Regel · immer → 013
+  - **Idee des Besitzers aus einem Prompt, 20.12.2026** (wörtlich in `gehirn/prompt-vorlagen.md`, A4): Alles, was
+    man zeichnet, wird für genau sechzig Sekunden echt; über jeder Zeichnung schwebt ein roter Countdown, bei null
+    zerfällt sie in kleine bunte Quadrate. Ich-Erzähler Finn (braune Stufenfrisur, knallblauer Kapuzenpulli mit
+    kleinem weißem Blitz, schwarze Hose, weiße Turnschuhe, gelbes Skizzenbuch, großer roter Stift) zeichnet sich
+    eine Riesen-Pizza; andere zeichnen Sportwagen, Einhörner und aus Versehen ein Riesenhuhn. Dann ist sein Welpe
+    Buddy (golden-braun, dunkelbraune Schlappohren, weißer Brustfleck, rotes Halsband mit runder goldener Marke)
+    weg – und Finn hat eine verrückte Idee. Teil 1 von 3 mit fester 5-s-Zeitleiste und fertigem Erzähltext, gemacht
+    als Geschichte 013.
+  - **Hook (0–2 s):** „In dieser Stadt wird alles, was du zeichnest, für genau sechzig Sekunden lebendig!“
+    (13 Wörter, 3,6 s – der Wortlaut des Besitzers geht vor der Hook-Regel) – Bild: Finn zeichnet, von oben
+    gesehen, ein Riesenstück Pizza, das golden funkelnd aus dem Papier springt.
+  - **Teile 2 und 3:** offen – Prompts des Besitzers abwarten, sonst selbst schreiben (gleiche Figuren, Regel,
+    Zeitleiste). Vorschlag: Der gezeichnete Buddy lebt 60 Sekunden und nimmt die Spur auf; Finn zeichnet ihn immer
+    wieder neu, bevor der Timer abläuft, und findet am Ende den echten Buddy – warmes Wiedersehen, kein Schreck.
+  - **Vorbilder:** Zeichnungen, die echt werden, gibt es oft: „Harold and the Purple Crayon“ (Crockett Johnson,
+    1955), das chinesische Märchen vom Zauberpinsel des Ma Liang, „ChalkZone“ (Nickelodeon) und „Journey“ (Aaron
+    Becker, 2013 – ein Mädchen zeichnet mit rotem Stift eine Tür). Die 60-Sekunden-Regel mit rotem Countdown, die
+    Pizza, das Riesenhuhn und der verschwundene Hund kommen aus dem Prompt (Format „In this town …“,
+    `gehirn/trends.md`).
+
 ## Reserve (noch nicht ausgearbeitet, ohne Haken)
 
 - Die Schirme fliegen in den Süden (Loop, Herbst) · Die Wetter-Fernbedienung (Loop; nur mit dem Geschwister-Deal

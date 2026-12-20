@@ -234,6 +234,18 @@ class MusikTest(unittest.TestCase):
                     self.assertIsNotNone(musik.bekanntes_lied([x + k for x in toene[:musik.SPERR_ANFANG]]))
         self.assertIsNone(musik.bekanntes_lied([60, 62, 64, 62, 67, 65, 69, 67, 64, 65]))  # eine eigene Linie
         self.assertIsNone(musik.bekanntes_lied([60, 62, 64]))
+        # Figuren zählen nur als Ganzes: Griegs „Morgenstimmung“ (G E D C D E G) in jeder Tonart – ihr Anfang allein
+        # (G E D C D E, eine ganz normale Pentatonik-Wendung) nicht
+        self.assertIn("Morgenstimmung", musik.BEKANNTE_FIGUREN)
+        for k in (-7, 0, 2, 5):
+            self.assertEqual(musik.bekanntes_lied([60 + k, 67 + k, 64 + k, 62 + k, 60 + k, 62 + k, 64 + k, 67 + k]),
+                             "Morgenstimmung")
+        self.assertIsNone(musik.bekanntes_lied([67, 64, 62, 60, 62, 64]))
+        # Pläne, die vor dem 20.12.2026 genau diese Figur enthielten (Prüfung des Mischers), erfinden jetzt neu
+        for stimmung, dauer, seed in (("festlich", 40.0, "review-18"), ("weltraum", 40.0, "review-26"),
+                                      ("geheimnisvoll", 40.0, "review-4")):
+            p = musik.plan(stimmung, dauer, seed)
+            self.assertIsNone(musik.bekanntes_lied([m[3] for m in p.melodie]), (stimmung, seed))
         for stimmung in musik.NAMEN:
             for k in range(30):
                 p = musik.plan(stimmung, (17.0, 31.0, 46.0)[k % 3], f"lied-{k}")

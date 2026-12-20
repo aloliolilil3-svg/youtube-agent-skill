@@ -140,10 +140,20 @@ Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1�
   die Musik legt der Besitzer in der YouTube-App leise aus der YouTube-Bibliothek darüber. Eigene Musik (X2)
   nur, wenn er es wieder will – dann **keinen** Sound in der App hinzufügen (sagt `uebergabe.py`).
 - **Pegel:** Die Stimme bleibt unverändert (fertiges Video ≈ −13 LUFS, True Peak ≤ −1 dBTP). Geräusche
-  5–10 LU unter der Stimme, wo sie gerade spricht noch leiser: im Sprachband mindestens 8 dB Abstand, an
-  Wortanfängen 9 dB (Wort-Schutz), dazu leichtes Ducking. Teppiche 20 LU unter der Stimme, Musik (X2) beim
-  Sprechen etwa 20 LU darunter, in Pausen ein paar dB lauter. Im Schnitt ein Geräusch alle 2–3 s, kinderfreundlich
-  weich, nie schrill.
+  5–10 LU unter der Stimme (Akzente 5, normale 7, weiche Flächen 10; „staerke“ ±3 dB). Kurze Schläge (Knall,
+  Plopp, Puff, Plumps) begrenzt ihre Spitze: −6 dBFS bei staerke 0,5, stärkere bis höchstens −3 dBFS – so bleibt
+  ein großer Knall hörbar größer als ein kleiner. Wo die Stimme gerade spricht (Wort-Schutz): im Sprachband
+  15 dB unter der Sprache ringsum (Mittel über eine halbe Sekunde – so viel empfiehlt ANSI S12.60 für Kinder,
+  laut Sprachverständlichkeits-Index geht dann nichts verloren), an Wortanfängen mindestens 9 dB, und ein kurzer
+  Schlag nie näher als 6 dB an eine deutlich gesprochene Silbe. So bleiben Geräusche auch unter der Stimme leise
+  hörbar, in Sprechpausen klingen sie voll. Teppiche 20 LU unter der Stimme, Musik (X2) beim Sprechen etwa 20 LU
+  darunter (mit Wort-Schutz und Ducking), in Pausen ein paar dB lauter. Im Schnitt ein Geräusch alle 2–3 s,
+  kinderfreundlich weich, nie schrill.
+- **Timing:** Ein Wusch, der genau auf einen Satzanfang fiele (Schnitt auf dem ersten Wort), kommt 0,08 s früher
+  – sein Höhepunkt liegt in der Sprechpause. Kein Geräusch wird über den nächsten Schnitt hinaus verschoben;
+  am Filmende nur, was vor der Schluss-Blende noch ausklingen kann; in einer Strecke über 6 s ohne Geräusch
+  bekommt ein Schnitt einen leisen Wusch. Tipp fürs Drehbuch: Schnitte und Effekte mit Geräusch lieber kurz
+  vor den Satz legen (`S05-0.15`) als genau auf das erste Wort – dann klingt das Geräusch frei.
 
 ## 8. Enden: Wendung, Loop oder Teil 2
 

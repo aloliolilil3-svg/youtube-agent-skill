@@ -888,17 +888,28 @@ def describe_scene(path: Path, scene: Scene, voice: float, total: float, factor:
 
 
 def ton_vorgabe(config: Path) -> dict:
-    """Vorgabe für den eigenen Ton aus config.json („ton“), sonst TON_STANDARD (X1: Geräusche an, Musik aus)."""
+    """Vorgabe für den eigenen Ton aus config.json („ton“), sonst TON_STANDARD (X1: Geräusche an, Musik aus).
+    Unbekannte Schlüssel oder Werte: WARNUNG und der Standard für diesen Teil."""
     try:
         ton = json.loads(config.read_text(encoding="utf-8")).get("ton", {})
     except (OSError, ValueError, AttributeError):
         ton = {}
     out = dict(TON_STANDARD)
-    if isinstance(ton, dict):
-        if ton.get("geraeusche") in ("an", "aus"):
-            out["geraeusche"] = ton["geraeusche"]
-        if ton.get("musik") in ("an", "aus", *STIMMUNGEN):
-            out["musik"] = ton["musik"]
+    if not isinstance(ton, dict):
+        warn(f"{config.name}: „ton“ muss ein Objekt sein, z. B. {{\"geraeusche\": \"an\", \"musik\": \"aus\"}} – "
+             f"nehme {json.dumps(TON_STANDARD)}.")
+        return out
+    erlaubt = {"geraeusche": ("an", "aus"), "musik": ("aus", "an", *STIMMUNGEN)}
+    for k, v in ton.items():
+        if k not in erlaubt:
+            if k not in ("hinweis", "notiz"):
+                warn(f"{config.name}: „ton“ hat den unbekannten Schlüssel „{k}“ (erlaubt: geraeusche, musik) – "
+                     "wird nicht beachtet.")
+        elif v in erlaubt[k]:
+            out[k] = v
+        else:
+            warn(f"{config.name}: „ton“: „{k}“: {v!r} ist unbekannt – erlaubt: {', '.join(erlaubt[k])} – "
+                 f"nehme „{out[k]}“.")
     return out
 
 
@@ -938,11 +949,15 @@ def lies_stimme(path: Path, channels: int, total: float):
 
 def ton_plan_erstellen(drehbuch: Path, zeiten: Path, fps: float, ziel: Path) -> None:
     """Ton-Plan mit node studio/anim/toene.cjs (gleiche Satzzeiten und gleicher Nachlauf wie beim Rendern)."""
+    ohne = "– oder dieses Video ohne eigene Geräusche schneiden: den Befehl ohne --ton wiederholen."
     if not shutil.which("node"):
-        fail("Für --ton fehlt node (das Programm, das auch die Animation rendert). Einrichten wie in "
-             "studio/SETUP.md – oder dieses Video ohne eigene Geräusche schneiden: den Befehl ohne --ton wiederholen.")
+        fail("Für --ton fehlt node (das Programm, das auch die Animation rendert). Einrichten: node 18 oder neuer, "
+             f"dann cd studio/anim && npm ci (studio/anim/DREHBUCH.md, Abschnitt 14) {ohne}")
     if not TOENE.is_file():
         fail(f"{TOENE} fehlt – ohne Ton-Plan keine eigenen Geräusche.")
+    if not (TOENE.parent / "node_modules" / "three").is_dir():
+        fail("Für --ton fehlen die Pakete der Animation (studio/anim/node_modules): cd studio/anim && npm ci "
+             f"(studio/anim/DREHBUCH.md, Abschnitt 14) {ohne}")
     cmd = ["node", str(TOENE), "--drehbuch", str(drehbuch), "--zeiten", str(zeiten), "--nachlauf", f"{TAIL:g}",
            "--fps", str(max(1, min(60, round(fps)))), "--out", str(ziel)]
     r = subprocess.run(cmd, capture_output=True, text=True)
@@ -959,8 +974,9 @@ def ton_mischer():
     try:
         import numpy  # noqa: F401
     except ImportError:
-        fail("Für den eigenen Ton (--ton, --ton-plan, --musik) fehlt numpy: python3 -m pip install numpy. "
-             "Ohne eigenen Ton (nur die Stimme): den Befehl ohne diese Angaben wiederholen.")
+        fail("Für den eigenen Ton (--ton, --ton-plan, --geraeusche, --musik) fehlt numpy: "
+             "python3 -m pip install numpy. Ohne eigenen Ton (nur die Stimme): den Befehl ohne diese Angaben "
+             "wiederholen (oder mit --geraeusche aus --musik aus).")
     sys.path.insert(0, str(TON_DIR))
     try:
         import mischen
@@ -995,15 +1011,25 @@ def schreibe_ton_info(out: Path, info: dict) -> Path:
 
 
 def eigener_ton_mischen(a, story: dict, tmp: str, voice_ch: int, total: float, fps: float, geraeusche_an: bool,
-                        musik_wahl: str, voice_chain: str) -> tuple[dict, list[Path], str]:
+                        musik_wahl: str, voice_chain: str, film_dauer: float) -> tuple[dict, list[Path], str]:
     """Ton-Plan holen, Geräusch- und Bett-Spur bauen (numpy) und den ffmpeg-Filter für die Mischung liefern.
-    Zurück: Angaben für VIDEO.ton.json, die zusätzlichen Eingänge (WAV) und der Audio-Filter (endet mit [a])."""
-    mischen = ton_mischer()
+    Zurück: Angaben für VIDEO.ton.json, die zusätzlichen Eingänge (WAV) und der Audio-Filter (endet mit [a]).
+    film_dauer: Länge des gerenderten Films (dazu muss der Ton-Plan passen – das Video kann kürzer sein)."""
     plan, plan_name = None, None
+    quelle = a.ton or a.ton_plan
+    info = {"variante": "X0", "geraeusche": 0, "teppiche": 0, "musik": None, "eigene_musik": False,
+            "drehbuch" if a.ton is not None else "ton_plan": str(quelle) if quelle else None}
+    if not geraeusche_an and (musik_wahl == "aus" or (musik_wahl == "an" and story.get("musik") == "aus")):
+        info["beschreibung"] = "nur die Stimme"   # X0: weder numpy noch node nötig (Rückfall, wenn sie fehlen)
+        return info, [], f"{voice_chain}[a]"
+    mischen = ton_mischer()
     if a.ton is not None:
         ziel = Path(tmp, "ton-plan.json")
         ton_plan_erstellen(a.ton.resolve(), a.zeiten.resolve(), fps, ziel)
         plan_name = str(a.ton)
+        if a.ton.stat().st_mtime > a.film.stat().st_mtime + 1:
+            warn(f"Das Drehbuch {a.ton.name} ist neuer als der Film {a.film.name} – wurde es nach dem Rendern noch "
+                 "geändert? Dann passen die Geräusche nicht mehr genau zu den Bildern: erst neu rendern.")
     elif a.ton_plan is not None:
         ziel, plan_name = a.ton_plan, str(a.ton_plan)
     if plan_name is not None:
@@ -1011,12 +1037,10 @@ def eigener_ton_mischen(a, story: dict, tmp: str, voice_ch: int, total: float, f
             plan = mischen.lade_plan(ziel)
         except mischen.PlanFehler as e:
             fail(str(e))
-        if abs(float(plan["dauer"]) - total) > 0.25:
-            warn(f"Der Ton-Plan ist {plan['dauer']:.2f} s lang, das Video {total:.2f} s – passt der Plan zu diesem "
+        if abs(float(plan["dauer"]) - film_dauer) > 0.25:
+            warn(f"Der Ton-Plan ist {plan['dauer']:.2f} s lang, der Film {film_dauer:.2f} s – passt der Plan zu diesem "
                  "Film (dasselbe Drehbuch und dieselben Satzzeiten wie beim Rendern)?")
     stimmung, musik_quelle = musik_stimmung(musik_wahl, story, plan)
-    info = {"variante": "X0", "geraeusche": 0, "teppiche": 0, "musik": None, "eigene_musik": False,
-            "drehbuch" if a.ton is not None else "ton_plan": plan_name}
     if not geraeusche_an and stimmung is None:
         info["beschreibung"] = "nur die Stimme"
         return info, [], f"{voice_chain}[a]"
@@ -1045,7 +1069,13 @@ def eigener_ton_mischen(a, story: dict, tmp: str, voice_ch: int, total: float, f
         teile.append(f"{len(sp.teppiche)} Teppich(e)")
     teile.append(f"eigene Musik „{stimmung}“" if stimmung else "keine Musik")
     info["beschreibung"] = ", ".join(teile)
-    info["liste"] = [{k: c[k] for k in ("t", "geraeusch", "variante", "pegel_db", "quelle")} for c in sp.liste]
+    info["liste"] = [{k: c[k] for k in ("t", "geraeusch", "variante", "pegel_db", "wortschutz_db", "hoerbar_lu",
+                                        "quelle")} for c in sp.liste]
+    for c in sp.liste:   # Wort-Schutz hat das Geräusch fast ganz unter die Stimme gedrückt
+        if c["hoerbar_lu"] < mischen.KAUM_HOERBAR_LU:
+            print(f"Hinweis: Geräusch „{c['geraeusch']}“ bei {c['t']:.2f} s ({c['quelle']}) ist unter der Stimme kaum "
+                  f"hörbar ({c['hoerbar_lu']:+.0f} LU). Wenn es wichtig ist: in der Korrektur-Datei "
+                  "(DREHBUCH.toene.json) in eine Sprechpause legen.", file=sys.stderr)
     if sp.teppiche:
         info["teppich_liste"] = sp.teppiche
     if not eingaenge:
@@ -1270,7 +1300,7 @@ def main() -> None:
         ton_info = None
         if eigener_ton:
             ton_info, ton_eingaenge, af = eigener_ton_mischen(a, story, tmp, voice_ch, total, info["fps"],
-                                                             geraeusche_an, musik_wahl, voice_chain)
+                                                             geraeusche_an, musik_wahl, voice_chain, info["duration"])
             for spur in ton_eingaenge:
                 cmd += ["-i", str(spur)]
             source_note += f", Ton: {ton_info['variante']} ({ton_info['beschreibung']})"

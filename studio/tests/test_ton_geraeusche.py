@@ -28,6 +28,7 @@ import numpy as np
 
 STUDIO = Path(__file__).resolve().parents[1]
 SKRIPT = STUDIO / "ton" / "geraeusche.py"
+sys.dont_write_bytecode = True  # kein __pycache__ in studio/ton
 sys.path.insert(0, str(SKRIPT.parent))
 try:
     import geraeusche as g

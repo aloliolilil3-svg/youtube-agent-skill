@@ -19,13 +19,19 @@ Im Code (studio/ton im Suchpfad):
 Pegel (gemessen wie die Stimme im fertigen Video: ITU-R BS.1770, beide Kanäle): Jedes Geräusch wird einzeln
 gemessen (lautester 400-ms-Abschnitt) und auf „Stimme − ABSTAND“ gebracht – normale Geräusche 7 LU unter der
 Stimme, Akzente (Knall, Tada …) 5 LU, leise Flächen (Schimmer, Wind …) 10 LU; „staerke“ aus dem Ton-Plan schiebt
-das um etwa ±3 dB. Spitzen eines Geräuschs höchstens -6 dBFS. Teppiche 20 LU, Musik 13,5 LU unter der Stimme
-(integriert, vor dem Ducking).
+das um etwa ±3 dB. Die Spitze eines Geräuschs bleibt bei staerke 0,5 höchstens bei -6 dBFS, mit der staerke
+wandert diese Grenze mit (stärkere Treffer klingen stärker), aber nie über -3 dBFS. Kurze, knackige Klänge (Knall,
+Plopp, Puff, Plumps) erreichen ihr Lautheits-Ziel deshalb nicht ganz – mit Absicht: der 400-ms-Wert unterschätzt
+kurze Schläge, lauter wären sie zu spitz. Teppiche 20 LU, Musik 13,5 LU unter der Stimme (integriert).
 Wort-Schutz (wenn die Stimme mitgegeben wird): Wo sie spricht, wird der Sprachband-Anteil (300–4000 Hz) jedes
-Geräuschs und Teppichs so weit leiser, dass er mindestens 8 dB unter der Stimme bleibt (50-ms-Fenster), an
-Wortanfängen mindestens 9 dB – vorausschauend, sofort runter, in 0,15 s wieder hoch. Glanz und Tiefe des
-Geräuschs bleiben, in Sprechpausen klingt es voll. Dazu gehen beim Mischen die Geräusche unter der Stimme etwa
-2–4 dB zurück, Teppiche und Musik etwa 4–5 dB (Musik dann rund 20 LU unter der Stimme).
+Geräuschs, Teppichs und der Musik so weit leiser, dass er mindestens 15 dB unter der Sprache ringsum bleibt
+(Mittel ihrer Sprech-Rahmen über 0,5 s; das Geräusch gemittelt über 0,25 s). Mit diesem Abstand geht laut
+Sprachverständlichkeits-Index (ANSI S3.5: Sprache reicht 15 dB unter ihr Mittel) nichts verloren; so viel Abstand
+empfiehlt auch ANSI S12.60 für Kinder. An Wortanfängen gilt zusätzlich: in den ersten Lauten (50 ms davor bis
+120 ms danach) mindestens 9 dB Abstand, und ein kurzer Schlag kommt einer deutlich gesprochenen Silbe (50 ms) nie
+näher als 6 dB – vorausschauend, sofort runter, in 0,15 s wieder hoch. Glanz und Tiefe des Geräuschs bleiben, in Sprechpausen
+klingt es voll. Geräusche gehen beim Mischen sonst nicht weiter zurück; Teppiche und Musik dazu noch etwa 4–5 dB
+unter der Stimme (Ducking, Musik dann rund 20 LU unter der Stimme).
 
 Alles ist eigener Ton: Die Klänge rechnet studio/ton/geraeusche.py aus, die Musik studio/ton/musik.py – nichts wird
 geladen oder aufgenommen. Gleicher Plan + gleiche Dauer + gleiche Stimme = bitgleiche Spuren.
@@ -55,15 +61,21 @@ LEISE = frozenset({"schweben", "schimmer", "rauch", "wind", "kaelte", "glitzer",
 HANDY_DB = {"donner": 2.0, "schweben": 2.0, "strahl": 1.5, "knall": 1.5, "plumps": 1.5}
 STAERKE_BEZUG = 0.5        # staerke aus dem Ton-Plan, bei der genau ABSTAND gilt
 STAERKE_DB = 15.0          # dB je Zehnerpotenz: 0.35 → -2,3 dB, 0.7 → +2,2 dB, 0.85 → +3,5 dB
-MAX_SPITZE_DB = -6.0       # lauteste Stelle eines einzelnen Geräuschs
+MAX_SPITZE_DB = -6.0       # lauteste Stelle eines einzelnen Geräuschs bei staerke STAERKE_BEZUG …
+HART_SPITZE_DB = -3.0      # … mit der staerke höher, aber nie über diese Grenze (Endstufe: -1,5 dB)
+KAUM_HOERBAR_LU = -20.0    # Geräusch nach dem Wort-Schutz so weit unter der Stimme: Hinweis „kaum hörbar“
 TEPPICH_ABSTAND = -20.0    # Teppiche (integriert) unter der Stimme, bei staerke TEPPICH_BEZUG
 TEPPICH_BEZUG = 0.4
 MUSIK_ABSTAND = -13.5      # Musik (integriert) unter der Stimme, vor dem Ducking (beim Sprechen dann ≈ 20 LU)
 ENDE_BLENDE = (0.4, 0.1)   # Spuren ab 0,4 s vor Schluss weich ausblenden, die letzten 0,1 s still
 DAUER_MIN, DAUER_MAX = 0.5, 600.0
-# Wort-Schutz: Wo die Stimme spricht, bleibt jedes Geräusch im Sprachband (300–4000 Hz) so weit unter ihr
-# (gerechnet ohne Ducking; das Ducking von ffmpeg gibt noch einmal mehrere dB dazu). Sonst wird es leiser.
-SCHUTZ_DB = 8.0            # so viele dB bleibt ein Geräusch im Sprachband unter der Stimme, wo sie spricht
+# Wort-Schutz: Wo die Stimme spricht, bleibt jedes Geräusch im Sprachband (300–4000 Hz) so weit unter ihr.
+# Sonst wird sein Sprachband-Anteil leiser (Geräusche werden danach nicht noch einmal geduckt).
+SCHUTZ_DB = 15.0           # so viele dB bleibt ein Geräusch im Sprachband unter der Sprache ringsum, wo sie spricht
+SCHUTZ_BEZUG = 0.5         # Sekunden: „ringsum“ = Mittel der Sprech-Rahmen der Stimme (nicht jedes Silben-Tal)
+SCHUTZ_GLAETTEN = 0.25     # Sekunden: so lange wird das Geräusch gemittelt (kurze Schläge zählen wie im Mittel)
+SCHUTZ_FENSTER_DB = 6.0    # dazu je 50-ms-Fenster, in dem die Stimme deutlich spricht (höchstens SCHUTZ_TAL_DB unter
+SCHUTZ_TAL_DB = 10.0       # der Sprache ringsum): ein kurzer Schlag bleibt dort so viele dB unter ihr
 SCHUTZ_MAX_DB = 30.0       # höchstens so viel leiser (nur der Sprachband-Anteil – Glanz und Tiefe bleiben)
 SCHUTZ_RUECK = 0.15        # Sekunden: so langsam wird es nach einem Wort wieder lauter (runter geht es sofort,
 #                            vorausschauend – der Plan kennt die Stimme ja schon)
@@ -77,14 +89,14 @@ SPRACHBAND = (300.0, 4000.0)
 FEIN = 0.01                # Raster (s)
 AKTIV_DB = -30.0           # „spricht“: höchstens so weit unter den lauten Stellen der Stimme (auch leise Laute)
 
-# Ducking mit ffmpeg (sidechaincompress, Steuerung = Stimme): Geräusche schnell und wenig, Bett weich und mehr
-DUCK_GERAEUSCHE = "threshold=0.03:ratio=1.25:attack=5:release=200:knee=2.5"
+# Ducking mit ffmpeg (sidechaincompress, Steuerung = Stimme) – nur noch für das Bett (Teppiche, Musik). Geräusche
+# nicht: ihr Wort-Schutz rechnet genau, wie weit sie im Sprachband unter der Stimme bleiben.
 DUCK_BETT = "threshold=0.05:ratio=2:attack=20:release=400:knee=2.5"
 # Endstufe: Begrenzer bei -1,5 dB mit vierfacher Abtastrate (fängt auch Spitzen zwischen den Abtastwerten)
 ENDSTUFE = ("aresample=192000,alimiter=limit=0.841:attack=1:release=60:level=false:latency=true,"
             "aresample=48000")
 
-__all__ = ["ABSTAND", "DUCK_BETT", "DUCK_GERAEUSCHE", "ENDSTUFE", "PlanFehler", "Spuren", "baue_spuren",
+__all__ = ["ABSTAND", "DUCK_BETT", "ENDSTUFE", "KAUM_HOERBAR_LU", "PlanFehler", "Spuren", "baue_spuren",
            "filter_ton", "lade_plan", "pegel_fuer", "schreibe_wav24"]
 
 
@@ -148,11 +160,14 @@ def pruefe_plan(plan, pfad="Ton-Plan") -> None:
 
 # --------------------------------------------------------------------------- Pegel
 def pegel_fuer(name: str, staerke: float, lufs: float, spitze: float, stimme_lufs: float = STIMME_LUFS) -> float:
-    """Verstärkung (dB) für ein Geräusch mit Lautheit lufs (lautester 400-ms-Abschnitt) und Spitze (linear)."""
+    """Verstärkung (dB) für ein Geräusch mit Lautheit lufs (lautester 400-ms-Abschnitt) und Spitze (linear).
+    Ziel: Stimme + Abstand (+ Handy-Zugabe) + staerke. Grenze für die Spitze: MAX_SPITZE_DB bei STAERKE_BEZUG, mit
+    der staerke verschoben (so bleiben stärkere Treffer hörbar stärker), höchstens HART_SPITZE_DB."""
     abstand = ABSTAND_AKZENT if name in AKZENT else ABSTAND_LEISE if name in LEISE else ABSTAND
-    ziel = stimme_lufs + abstand + HANDY_DB.get(name, 0.0) + STAERKE_DB * math.log10(staerke / STAERKE_BEZUG)
-    db = ziel - lufs
-    return min(db, MAX_SPITZE_DB - 20 * math.log10(max(spitze, 1e-9)))
+    mehr = STAERKE_DB * math.log10(staerke / STAERKE_BEZUG)
+    ziel = stimme_lufs + abstand + HANDY_DB.get(name, 0.0) + mehr
+    spitze_db = 20 * math.log10(max(spitze, 1e-9))
+    return min(ziel - lufs, MAX_SPITZE_DB + mehr - spitze_db, HART_SPITZE_DB - spitze_db)
 
 
 def _lege(ziel: np.ndarray, x: np.ndarray, i: int) -> None:
@@ -218,6 +233,10 @@ class _Stimme:
         self.e = _glatt(self.roh, GLAETTEN)
         laut = np.percentile(self.e, 90) if len(self.e) else 0.0
         self.aktiv = self.e > laut * 10 ** (AKTIV_DB / 10)
+        # Bezug: die Sprache ringsum – Mittel der Sprech-Rahmen über SCHUTZ_BEZUG s, nicht jedes Silben-Tal einzeln
+        summe = _glatt(self.e * self.aktiv, SCHUTZ_BEZUG)
+        anteil = _glatt(self.aktiv.astype(float), SCHUTZ_BEZUG)
+        self.bezug = np.where(anteil > 1e-6, summe / np.maximum(anteil, 1e-6), self.e)
         # Wortanfang: die Stimme steigt über die Schwelle, nachdem sie mindestens 80 ms darunter war
         ueber = self.roh > (np.percentile(self.roh, 90) if len(self.roh) else 0.0) * 10 ** (ANSATZ_SCHWELLE_DB / 10)
         still = round(0.08 / FEIN)
@@ -225,9 +244,9 @@ class _Stimme:
 
     def huelle(self, x: np.ndarray, i: int) -> np.ndarray:
         """Wort-Schutz für das Geräusch x ab Sample i: Faktor je Sample für seinen Sprachband-Anteil (1 = bleibt).
-        Wo die Stimme spricht
-        und das Geräusch im Sprachband näher als SCHUTZ_DB an sie heranreicht, wird es so viel leiser (höchstens
-        SCHUTZ_MAX_DB); an Wortanfängen gilt ANSATZ_DB. Vorausschauend und sofort runter, langsam wieder hoch."""
+        Wo die Stimme spricht und das Geräusch (über SCHUTZ_GLAETTEN s gemittelt) im Sprachband näher als SCHUTZ_DB
+        an die Sprache ringsum heranreicht, wird es so viel leiser (höchstens SCHUTZ_MAX_DB); an Wortanfängen gilt
+        ANSATZ_DB. Vorausschauend und sofort runter, langsam wieder hoch."""
         r = round(FEIN * RATE)
         f0 = i // r
         roh = _rahmen(_band(x.sum(axis=1) if x.ndim == 2 else x, innen=True), i)
@@ -235,10 +254,14 @@ class _Stimme:
         roh = roh[:max(0, k1 - f0)]
         if not len(roh):
             return np.ones(len(x))
-        g = _glatt(roh, GLAETTEN)
-        v, aktiv = self.e[f0:k1], self.aktiv[f0:k1] & (g > 0)
+        g = _glatt(roh, SCHUTZ_GLAETTEN)
+        v, aktiv = self.bezug[f0:k1], self.aktiv[f0:k1] & (g > 0)
         fehlt = np.zeros(len(g))
         fehlt[aktiv] = SCHUTZ_DB - 10 * np.log10(v[aktiv] / g[aktiv])
+        # kurze Schläge: in deutlich gesprochenen 50-ms-Fenstern nie bis an die Stimme heran
+        e, g50 = self.e[f0:k1], _glatt(roh, GLAETTEN)
+        deutlich = aktiv & (g50 > 0) & (e >= v * 10 ** (-SCHUTZ_TAL_DB / 10))
+        fehlt[deutlich] = np.maximum(fehlt[deutlich], SCHUTZ_FENSTER_DB - 10 * np.log10(e[deutlich] / g50[deutlich]))
         fehlt = np.clip(fehlt, 0.0, SCHUTZ_MAX_DB)
         vor, nach = round(ANSATZ[0] / FEIN), round(ANSATZ[1] / FEIN)
         for k in self.ansaetze:   # die ersten Laute eines Worts: dort hilft das Ducking von ffmpeg noch kaum
@@ -251,7 +274,7 @@ class _Stimme:
                 d = min(ANSATZ_DB - 10 * math.log10(max(stimme, 1e-30) / geraeusch), ANSATZ_MAX_DB)
                 fehlt[a - f0:z - f0] = np.maximum(fehlt[a - f0:z - f0], d)
         voraus = round(VORAUS / FEIN)   # schon etwas vorher leiser werden
-        fehlt = np.array([fehlt[k:k + voraus + 1].max() for k in range(len(fehlt))])
+        fehlt = np.max([np.concatenate([fehlt[j:], np.zeros(j)]) for j in range(voraus + 1)], axis=0)
         hoch = math.exp(-FEIN / SCHUTZ_RUECK)
         weich, z = np.empty(len(fehlt)), 0.0
         for k, f in enumerate(fehlt):
@@ -264,7 +287,8 @@ class _Stimme:
 def baue_spuren(plan: dict, dauer: float, stimme_lufs: float = STIMME_LUFS, *, stimme: np.ndarray | None = None,
                 geraeusche_an: bool = True, musik: str | None = None, seed: str = "rryum") -> Spuren:
     """Beide Spuren als numpy (n, 2) float32, n = round(dauer · 48000). musik = Stimmung oder None (aus).
-    stimme: die Stimme so, wie sie im Video liegt (n, 2), 48 kHz, ab 0 s – dann gilt der Wort-Schutz."""
+    stimme: die Stimme so, wie sie im Video liegt (n, 2), 48 kHz, ab 0 s – dann gilt der Wort-Schutz.
+    Geräusche, die erst in der Schluss-Blende (letzte ENDE_BLENDE[0] s) anfangen, fallen weg (auch aus der Liste)."""
     pruefe_plan(plan)
     schutz = _Stimme(stimme) if stimme is not None and len(stimme) else None
     if not (math.isfinite(dauer) and DAUER_MIN <= dauer <= DAUER_MAX):
@@ -278,23 +302,25 @@ def baue_spuren(plan: dict, dauer: float, stimme_lufs: float = STIMME_LUFS, *, s
         for c in sorted(plan["cues"], key=lambda c: (c["t"], c["geraeusch"])):
             name = c["geraeusch"]
             i = round(c["t"] * RATE)
-            if i >= n - round(0.05 * RATE):
-                continue   # zu spät für dieses Video
+            if i > n - round(ENDE_BLENDE[0] * RATE):
+                continue   # fängt erst in der Schluss-Blende an (z. B. Video kürzer als der Film): weglassen
             variante = zaehler.get(name, 0)   # Wiederholungen klingen etwas anders
             zaehler[name] = variante + 1
             x = geraeusche.erzeuge(name, variante).astype(float)
             lufs = geraeusche.lautheit(x)
             db = pegel_fuer(name, float(c.get("staerke", 0.5)), lufs, float(np.max(np.abs(x))), stimme_lufs)
             x = x * 10 ** (db / 20)
-            leiser = 0.0
+            leiser, hoerbar = 0.0, lufs + db
             if schutz is not None:   # Wort-Schutz: nur der Sprachband-Anteil wird über einem Wort leiser
                 h = schutz.huelle(x, i)
-                x = x - _band(x) * (1.0 - h)[:, None]
-                leiser = -20 * math.log10(max(float(h.min()), 1e-6))
+                if h.min() < 1.0:
+                    x = x - _band(x) * (1.0 - h)[:, None]
+                    leiser = -20 * math.log10(max(float(h.min()), 1e-6))
+                    hoerbar = geraeusche.lautheit(x[:n - i])
             _lege(g, x, i)
             sp.liste.append({"t": round(c["t"], 3), "geraeusch": name, "variante": variante,
                              "pegel_db": round(db, 2), "lufs": round(lufs + db, 2), "wortschutz_db": round(leiser, 2),
-                             "quelle": c.get("quelle", "")})
+                             "hoerbar_lu": round(hoerbar - stimme_lufs, 1), "quelle": c.get("quelle", "")})
         zaehler = {}
         for b in plan.get("teppiche") or []:
             name = b["geraeusch"]
@@ -324,7 +350,12 @@ def baue_spuren(plan: dict, dauer: float, stimme_lufs: float = STIMME_LUFS, *, s
         m = musik_modul.erzeuge_musik(musik, dauer, seed).astype(float)
         m = m[:n] if len(m) >= n else np.vstack([m, np.zeros((n - len(m), 2))])
         db = stimme_lufs + MUSIK_ABSTAND - musik_modul.lautheit(m)
-        bett += m * 10 ** (db / 20)
+        m = m * 10 ** (db / 20)
+        if schutz is not None:   # Wort-Schutz auch für die Musik (Glocken, Schellen, Melodie im Sprachband)
+            h = schutz.huelle(m, 0)
+            if h.min() < 1.0:
+                m = m - _band(m) * (1.0 - h)[:, None]
+        bett += m
     for x in (g, bett):
         _ausblenden(x, *ENDE_BLENDE)
     sp.geraeusche, sp.bett = g.astype(np.float32), bett.astype(np.float32)
@@ -352,18 +383,21 @@ def schreibe_wav24(pfad, x: np.ndarray) -> float:
 def filter_ton(stimme: str, geraeusche_eingang: str | None, bett_eingang: str | None,
                faktoren: tuple[float, float] = (1.0, 1.0)) -> str:
     """ffmpeg-Filter: stimme = Kette, die die Stimme liefert (ohne Ausgang), dazu die Eingänge der Spuren
-    (z. B. "2:a"). Ergebnis endet mit [a]. Die Stimme bleibt unverändert; die Spuren gehen unter ihr zurück."""
-    spuren = [(e, DUCK_GERAEUSCHE, faktoren[0]) for e in [geraeusche_eingang] if e]
+    (z. B. "2:a"). Ergebnis endet mit [a]. Die Stimme bleibt unverändert; das Bett geht unter ihr zurück (Ducking),
+    die Geräusche nicht (ihr Wort-Schutz ist schon eingerechnet)."""
+    spuren = [(e, None, faktoren[0]) for e in [geraeusche_eingang] if e]
     spuren += [(e, DUCK_BETT, faktoren[1]) for e in [bett_eingang] if e]
     if not spuren:
         return f"{stimme},{ENDSTUFE}[a]"
-    teile = [f"{stimme},asplit={len(spuren) + 1}[st]" + "".join(f"[sc{i}]" for i in range(len(spuren)))]
+    steuer = [i for i, (_e, duck, _f) in enumerate(spuren) if duck]
+    teile = [f"{stimme},asplit={len(steuer) + 1}[st]" + "".join(f"[sc{i}]" for i in steuer)
+             if steuer else f"{stimme}[st]"]
     namen = []
     for i, (eingang, duck, faktor) in enumerate(spuren):
         laut = f"volume={faktor:.6f}," if abs(faktor - 1.0) > 1e-9 else ""
-        teile.append(f"[{eingang}]{laut}aformat=sample_rates=48000:channel_layouts=stereo[sp{i}];"
-                     f"[sp{i}][sc{i}]sidechaincompress={duck}[du{i}]")
-        namen.append(f"[du{i}]")
+        teile.append(f"[{eingang}]{laut}aformat=sample_rates=48000:channel_layouts=stereo[sp{i}]"
+                     + (f";[sp{i}][sc{i}]sidechaincompress={duck}[du{i}]" if duck else ""))
+        namen.append(f"[du{i}]" if duck else f"[sp{i}]")
     teile.append(f"[st]{''.join(namen)}amix=inputs={len(spuren) + 1}:duration=first:dropout_transition=0:"
                  f"normalize=0,{ENDSTUFE}[a]")
     return ";".join(teile)
@@ -394,7 +428,8 @@ def main(argv=None) -> int:
     schreibe_wav24(a.ordner / "bett.wav", sp.bett)
     for c in sp.liste:
         print(f"{c['t']:8.3f} s  {c['geraeusch']:<11} V{c['variante']}  {c['pegel_db']:+6.1f} dB → "
-              f"{c['lufs']:6.1f} LUFS  Wort-Schutz bis -{c['wortschutz_db']:.1f} dB")
+              f"{c['lufs']:6.1f} LUFS  Wort-Schutz bis -{c['wortschutz_db']:.1f} dB → {c['hoerbar_lu']:+.1f} LU "
+              f"zur Stimme{'  (kaum hörbar)' if c['hoerbar_lu'] < KAUM_HOERBAR_LU else ''}")
     for b in sp.teppiche:
         print(f"{b['von']:8.3f}–{b['bis']:.3f} s  {b['geraeusch']}  {b['pegel_db']:+6.1f} dB → {b['lufs']:6.1f} LUFS")
     print(f"Fertig: {a.ordner}/geraeusche.wav, bett.wav ({len(sp.liste)} Geräusche, {len(sp.teppiche)} Teppiche, "
