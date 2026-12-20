@@ -12,9 +12,15 @@
 //    "cues": [{"t": s, "geraeusch": Name, "staerke": 0..1, "quelle": "effekt:funkeln@S03"}, …],
 //    "teppiche": [{"von": s, "bis": s, "geraeusch": "regen_teppich", "staerke": 0..1, "quelle": …}, …],
 //    "musik_vorschlag": "froehlich" | … | "aus"}
-//   „t“ ist der Start des Geräuschs – schon bis zu 0.15 s vor dem sichtbaren Moment (Wusch-Geräusche
-//   brauchen Anlauf). Welche Geräusche wozu gehören und die Geschmacksregeln (höchstens eins pro 0.6 s,
-//   dasselbe nicht zweimal in 1.2 s, im Schnitt eins alle 2–3 s): studio/ton/zuordnung.json.
+//   „t“ ist der Anfang der Geräusch-Datei: schon um den Treffpunkt des Geräuschs (geraeusche.py:
+//   treffpunkt(name), höchstens 0.15 s) vor den sichtbaren Moment gelegt – der Mischer legt das Geräusch
+//   genau bei t an und verschiebt NICHT noch einmal. Teppiche: von/bis = sichtbare Strecke (ein-/ausblenden
+//   macht der Teppich selbst). Welche Geräusche wozu gehören und die Geschmacksregeln (höchstens eins pro
+//   0.6 s, dasselbe nicht zweimal in 1.2 s, im Schnitt eins alle 2–3 s): studio/ton/zuordnung.json.
+//   Sichtbarer Moment: Start des Effekts/der Aktion (oder ein Moment daraus, z. B. Abheben beim Sprung);
+//   beginnt etwas höchstens 0.15 s vor einem Schnitt derselben Szene und läuft weiter, zählt der Schnitt.
+//   Schnitte (Start jeder Einstellung mit ihrem Übergang) zeigt --liste; ein normaler Schnitt bekommt kein
+//   Geräusch, nur Blitz/Blende, ein Ortswechsel oder eine schnelle Kamerabewegung.
 //
 // Korrektur-Datei (freiwillig) neben dem Drehbuch: <gleicher Name>.toene.json,
 // z. B. studio/drehbuecher/008-moebel-haustier.toene.json:
@@ -32,7 +38,7 @@
 // Quellen (für "aus"; <von> steht wie im Drehbuch): effekt:<typ>@<von> · auto:<typ>:<figur>@<von>
 // (z. B. Rauchwölkchen von „erscheinen“) · aktion:<was>:<figur>@<von> · uebergang:<art>@<von> ·
 // ortswechsel:<ort>@<von> · kamera:<bewegung>@<von> · licht:<stimmung>@<von> · ort:<ort>@<von> · dazu:<geraeusch>@<zeit>.
-// Mit --liste zeigt das Programm alle Geräusche mit Quelle – auch die weggelassenen und warum.
+// Mit --liste zeigt das Programm alle Geräusche mit Quelle – auch die weggelassenen und warum – und die Schnitte.
 //
 // Exit-Code 0 = ok, 1 = Fehler (Drehbuch, Zeiten, Zuordnung oder Korrektur-Datei).
 
@@ -74,7 +80,7 @@ Optionen:
   --fps N            wie bei render.cjs (Standard 30) – für die genaue Filmlänge
   --zuordnung DATEI  andere Zuordnung (Standard: studio/ton/zuordnung.json)
   --ohne-korrektur   die Korrektur-Datei <Drehbuch>.toene.json nicht beachten
-  --liste            alle Geräusche mit Zeit und Quelle zeigen (auch weggelassene, mit Grund)
+  --liste            alle Geräusche mit Zeit und Quelle zeigen (auch weggelassene, mit Grund) und die Schnitte
   --hilfe            diese Hilfe
 
 Korrektur-Datei neben dem Drehbuch (<gleicher Name>.toene.json, freiwillig):
