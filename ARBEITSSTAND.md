@@ -42,15 +42,15 @@ Ausführlicher Stand: `gehirn/stand.md` (Arbeitsgehirn).
 - Fortsetzen nach Abbruch: Workflow({scriptPath: ~/.claude/projects/-home-user/<sitzung>/workflows/
   scripts/<name>-<lauf>.js, resumeFromRunId: <lauf>}).
 
-## FORTSETZEN NACH DEM LIMIT (Stand 20.12. 15:25 UTC, Reset ca. 18:10 UTC)
-Skripte: ~/.claude/projects/-home-user/988aaab4-9125-5ef6-ae50-58f4ec30b768/workflows/scripts/ – jeweils
-Workflow({scriptPath: <Skript>, resumeFromRunId: <Lauf>}) in dieser Reihenfolge:
-1. film-012-zeituhr-wf_6bae2247-f30.js (Lauf wf_6bae2247-f30) – war beim Film-Schritt (Geschichte + Bauen fertig).
-2. film-013-gemalt-lebendig-wf_56fe4429-dac.js (Lauf wf_56fe4429-dac) – war beim Bauen.
-3. englische-stimme-wf_70a2a13b-de6.js (Lauf wf_70a2a13b-de6) – war bei den Stimm-Kandidaten (Kokoro, Chatterbox).
-4. Danach erst: Übersetzungs-Workflow (alle Videos englisch, studio/ENGLISCH.md), dann in-this-world-recherche
-   (wf_c4de8663-724, ab „ideen:schreiben“), dann klotz-animation-2 (wf_8e369b06-c38, nur pruefen:anim).
-Achtung: Ein geändertes gemeinsames Prompt-Stück (CTX) macht den ganzen Zwischenspeicher ungültig – nichts ändern.
+## LÄUFT (seit 20.12. 18:15 UTC, nach Limit-Pause 15:30–18:10)
+Skripte: ~/.claude/projects/-home-user/988aaab4-9125-5ef6-ae50-58f4ec30b768/workflows/scripts/ – bei Abbruch jeweils
+Workflow({scriptPath: <Skript>, resumeFromRunId: <Lauf>}):
+1. englisch-umstellung-wf_6ee74733-22a.js (Lauf wf_6ee74733-22a): englische Stimme wählen + einbauen (Marker
+   scratch/stimmen/.englisch_bereit), dann 008–011 + Anime-Test englisch (studio/ENGLISCH.md), Prüfung.
+2. film-012-zeituhr-wf_6bae2247-f30.js (Lauf wf_6bae2247-f30): Film + Prüfung jetzt ENGLISCH (wartet auf Marker).
+3. film-013-gemalt-lebendig-wf_56fe4429-dac.js (Lauf wf_56fe4429-dac): Film + Prüfung jetzt ENGLISCH, genau 30 s.
+Danach: in-this-world-recherche (wf_c4de8663-724, ab „ideen:schreiben“), klotz-animation-2 (wf_8e369b06-c38).
+Achtung: gemeinsames Prompt-Stück (CTX) nie ändern – sonst ist der Zwischenspeicher weg.
 
 ## Danach
 1. Standard „Musik aus, Geräusche an“ (X1) in studio/config.json; 008, 009, 010, 011 und den Anime-Test
