@@ -57,6 +57,7 @@
   ist: Konto, Kosten pro Video, Nutzungsrechte/kommerzielle Nutzung, gleichbleibende Figuren, ob es eine
   Schnittstelle für den Autopiloten gibt. Konzept, Analyse der 3 Beispiele und eigene Kämpfer: `gehirn/anime-kaempfe.md`.
 - Google verbinden (zusammen, später).
+- Higgsfield: volle Verbindung zusammen am PC hinzufügen (claude.ai/customize/connectors, Adresse https://mcp.higgsfield.ai/mcp), danach neue Sitzung.
 - Entscheidung „Für Kinder“: ja oder nein (nur er entscheidet).
 
 ## Wo liegt der unfertige Stand?
