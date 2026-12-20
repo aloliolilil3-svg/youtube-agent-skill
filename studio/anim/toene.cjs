@@ -416,23 +416,22 @@ function zusammenfassen(kand, zus) {
   return out;
 }
 
-// 1) nach Wichtigkeit setzen (mit Abstand, gleiches Geräusch, Fenster; Spielraum nach hinten),
-// 2) sind es mehr als im Schnitt erlaubt: zuerst dort ausdünnen, wo es eng ist (unwichtige zuerst).
+// 1) nach Wichtigkeit setzen: Abstand zu allen, Pause zum selben Geräusch; reicht der Platz nicht,
+//    darf ein Geräusch innerhalb seines Spielraums etwas später kommen.
+// 2) ausdünnen, bis höchstens fenster_max in jedem Fenster und im Schnitt höchstens pro_sekunde bleiben.
 function waehle(kand, fest, Z, dauer, saetze) {
   const rg = Z.regeln;
   const genommen = fest.map((c) => ({ ...c, fest: true }));
   const weg = [];
   const budget = Math.max(fest.length, Math.floor(dauer * rg.pro_sekunde));
   const letzte = dauer - rg.ende_frei;
+  const pause = (g) => Math.max(rg.gleich_abstand, (Z.geraeusche[g] && Z.geraeusche[g].pause) || 0);
   const frei = (t, g) => {
     for (const u of genommen) {
       const abst = Math.abs(t - u.t);
       if (abst < rg.abstand - 1e-6) return 'zu dicht';
-      if (u.g === g && abst < rg.gleich_abstand - 1e-6) return 'gleiches Geräusch zu nah';
+      if (u.g === g && abst < pause(g) - 1e-6) return 'gleiches Geräusch zu nah';
     }
-    const zeiten = genommen.map((u) => u.t).concat(t).sort((a, b) => a - b);
-    const j = zeiten.indexOf(t), N = rg.fenster_max;
-    for (let i = Math.max(0, j - N); i <= j; i++) if (i + N < zeiten.length && zeiten[i + N] - zeiten[i] < rg.fenster - 1e-6) return 'zu viele auf einmal';
     return null;
   };
   const reihe = kand.slice().sort((a, b) => Z._rang[a.g] - Z._rang[b.g] || b.staerke - a.staerke || a.t - b.t);
@@ -449,25 +448,37 @@ function waehle(kand, fest, Z, dauer, saetze) {
     if (t == null || grund) { weg.push({ ...c, grund: grund || 'zu dicht' }); continue; }
     genommen.push({ ...c, t });
   }
-  // Ausdünnen: an der dichtesten Stelle (kleinste Lücke, die beim Weglassen eines Geräuschs bliebe)
-  // fällt eins der drei Nachbarn weg – möglichst eins, dessen Satz noch ein anderes Geräusch hat
-  // (jeder Satz wird bebildert, jeder darf seinen Klang behalten), sonst das unwichtigste.
-  // Filmanfang und -ende zählen als offene Lücke (dicht_rand s): das Hook-Geräusch bleibt möglichst drin.
+  // Ausdünnen. Wer fällt weg? Möglichst eins, dessen Satz noch ein anderes Geräusch hat (jeder Satz
+  // wird bebildert und darf seinen Klang behalten), sonst das unwichtigste, sonst das leisere.
+  //  a) mehr als fenster_max Geräusche in einem Fenster → eins aus diesem Fenster;
+  //  b) mehr als im Schnitt erlaubt → an der dichtesten Stelle (kleinste Lücke, die beim Weglassen
+  //     bliebe) eins der drei Nachbarn. Filmanfang und -ende zählen als offene Lücke (dicht_rand s),
+  //     damit das erste Geräusch (Hook) möglichst drin bleibt.
   genommen.sort((a, b) => a.t - b.t);
-  const rand = rg.dicht_rand ?? 6;
+  const rand = rg.dicht_rand ?? 6, N = rg.fenster_max;
   const satzVon = (t) => { let n = -1; (saetze || []).forEach((s, i) => { if (s.start <= t + 0.2) n = i; }); return n; };
-  while (genommen.length > budget) {
+  const allein = (c) => !genommen.some((u) => u !== c && satzVon(u.t) === satzVon(c.t));
+  const streiche = (gruppe, grund) => {
+    const c = gruppe.filter((x) => x && !x.fest)
+      .sort((a, b) => allein(a) - allein(b) || Z._rang[b.g] - Z._rang[a.g] || a.staerke - b.staerke || b.t - a.t)[0];
+    if (!c) return false;
+    genommen.splice(genommen.indexOf(c), 1);
+    weg.push({ ...c, grund });
+    return true;
+  };
+  for (;;) {
+    let fertig = true;
+    for (let i = 0; i + N < genommen.length; i++) {
+      if (genommen[i + N].t - genommen[i].t < rg.fenster - 1e-6 && streiche(genommen.slice(i, i + N + 1), `mehr als ${N} in ${rg.fenster} s`)) { fertig = false; break; }
+    }
+    if (!fertig) continue;
+    if (genommen.length <= budget) break;
     let mitte = -1, luecke = Infinity;
     genommen.forEach((c, i) => {
       const vor = i > 0 ? genommen[i - 1].t : -rand, nach = i + 1 < genommen.length ? genommen[i + 1].t : dauer + rand;
       if (nach - vor < luecke && [i - 1, i, i + 1].some((j) => genommen[j] && !genommen[j].fest)) { luecke = nach - vor; mitte = i; }
     });
-    if (mitte < 0) break;
-    const allein = (j) => !genommen.some((u, k) => k !== j && satzVon(u.t) === satzVon(genommen[j].t));
-    const wahl = [mitte - 1, mitte, mitte + 1].filter((j) => genommen[j] && !genommen[j].fest)
-      .sort((a, b) => allein(a) - allein(b) || Z._rang[genommen[b].g] - Z._rang[genommen[a].g] || genommen[a].staerke - genommen[b].staerke)[0];
-    const [c] = genommen.splice(wahl, 1);
-    weg.push({ ...c, grund: 'zu viele (im Schnitt eins alle 2–3 s) – hier war es am dichtesten' });
+    if (mitte < 0 || !streiche([genommen[mitte - 1], genommen[mitte], genommen[mitte + 1]], 'zu viele (im Schnitt eins alle 2–3 s) – hier war es am dichtesten')) break;
   }
   return { genommen, weg };
 }
