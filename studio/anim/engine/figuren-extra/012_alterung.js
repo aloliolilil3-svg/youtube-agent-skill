@@ -11,8 +11,9 @@
 //     „altern“, „verjuengen“, „altersstufe“ – mit goldenem Glitzer während der Verwandlung.
 //   ERSTARREN – Figuren mit der Aktion „erstarren“ (Zeit steht still) blinzeln und atmen nicht, wackeln nicht,
 //     Symbole über dem Kopf und Tränen stehen still.
-//   Gesicht: Accessoire „falten“ (feste Falten für alte Leute); „alterungs_gesicht“ bekommt jeder Mensch
-//     automatisch (zeichnet nur, wenn er altert). Ausdrücke: „geruehrt“, „guetig“, „geheimnisvoll“.
+//   Gesicht: Accessoires „falten“ (feste Falten für alte Leute) und „schnauzbart“ (Schnurrbart mit Kontur, auch
+//     weiß gut sichtbar); „alterungs_gesicht“ bekommt jeder Mensch automatisch (zeichnet nur, wenn er altert).
+//   Ausdrücke: „geruehrt“, „guetig“, „geheimnisvoll“.
 //
 // Technik (wie kleidung.js): die Datei legt einen Schritt hinter den Bau des Körpers „mensch“ und umhüllt
 // setzePose()/setzeGesicht() der Figur. Die Aktionen liefern zusätzliche Posen-Schlüssel („alterung“,
@@ -49,7 +50,6 @@ export const bartfarbe = (basis, k) => alteHaarfarbe(basis, Math.min(1, k + 0.05
 export function brauenfarbe(haarfarbe, k) {
   return farbMix(farbMix(braueFarbe(haarfarbe), '#b8b2aa', rampe(k, 0.3, 0.7)), '#ebe7e0', rampe(k, 0.7, 1));
 }
-
 
 // ---------------------------------------------------------------- Bau-Helfer (auch für 012_kleidung.js)
 const trapezCache = new Map();
@@ -366,7 +366,7 @@ function friereLeerlaufEin(fig, p, leer, t, tv, code) {
 }
 
 // ---------------------------------------------------------------- Alterungs-Teile (Haare, Bart, Rücken, Stock, Glitzer)
-const V1 = new THREE.Vector3();
+const V1 = new THREE.Vector3(), V2 = new THREE.Vector3(), UNTEN = new THREE.Vector3(0, -1, 0);
 
 function sternTextur() {
   return canvasTextur('012|glanzstern', 64, 64, (x, b, h) => {
@@ -421,7 +421,8 @@ function baueAlterteile(a, fig, haarHex) {
   const hL = 0.42 * kk;
   const lang = haenge(trapez(K.b * 0.74, 0.14 * kk, K.b * 0.2, 0.09 * kk, hL, bartMat), hL, 0, K.mitte - 0.33 * K.h - hK + 0.04 * kk, zv - 0.035 * kk);
 
-  // 3) Gehstock (am Körper-Ursprung; jedes Bild unter die rechte Hand gestellt, steht senkrecht auf dem Boden)
+  // 3) Gehstock (am Körper-Ursprung): Griff in der rechten Hand, Spitze neben dem rechten Fuß auf dem Boden –
+  //    hängt der Arm, steht er senkrecht; hebt die Figur den Arm (Umarmung, Rennen), lehnt er schräg.
   const holz = material('#7a4a26', { rau: 0.55 });
   const stock = new THREE.Group(); stock.visible = false; fig.wurzel.add(stock);
   const schaftG = new THREE.Group(); stock.add(schaftG);
@@ -457,12 +458,13 @@ function baueAlterteile(a, fig, haarHex) {
       }
       // Bart
       const fK = rampe(k, 0.34, 0.46), fKo = rampe(k, 0.38, 0.5), fL = clamp((k - 0.36) / 0.52);
-      bart.visible = fK > 0.01;
+      bart.visible = fK > 0.06;                                  // ab 6 % (keine hauchdünnen Streifen)
       if (bart.visible) {
         bartMat.color.set(bartfarbe(haarHex, k));
-        for (const g of [kinn, ...wangen]) g.scale.set(0.6 + 0.4 * fK, Math.max(fK, 0.001), 0.6 + 0.4 * fK);
-        for (const g of kot) { g.visible = fKo > 0.01; g.scale.set(1, Math.max(fKo, 0.001), 1); }
-        lang.visible = fL > 0.01; lang.scale.set(0.7 + 0.3 * fL, Math.max(fL, 0.001), 0.75 + 0.25 * fL);
+        kinn.scale.set(0.6 + 0.4 * fK, fK, 0.6 + 0.4 * fK);
+        for (const g of wangen) { g.visible = fK > 0.25; g.scale.set(0.6 + 0.4 * fK, fK, 0.6 + 0.4 * fK); }
+        for (const g of kot) { g.visible = fKo > 0.25; g.scale.set(1, Math.max(fKo, 0.001), 1); }
+        lang.visible = fL > 0.06; lang.scale.set(0.7 + 0.3 * fL, Math.max(fL, 0.001), 0.75 + 0.25 * fL);
       }
       // krummer Rücken (nicht im Liegen)
       const liegt = Math.min(1, Math.abs((p.kippen && p.kippen[0]) || 0) / (PI / 2));
@@ -485,8 +487,12 @@ function baueAlterteile(a, fig, haarHex) {
         fig.wurzel.updateMatrixWorld(true);
         const hw = fig.anker.hand_rechts.getWorldPosition(V1);
         fig.wurzel.worldToLocal(hw);
-        const L = Math.max(0.1, hw.y);
-        stock.position.set(hw.x, hw.y, hw.z + 0.05 * s);
+        hw.z += 0.05 * s;                                             // vor der Faust
+        const fussPunkt = V2.set(-m.arm.x, 0, 0.14 * s);               // Boden neben dem rechten Fuß
+        const dir = fussPunkt.sub(hw);
+        const L = Math.max(0.1, dir.length());
+        stock.position.copy(hw);
+        stock.quaternion.setFromUnitVectors(UNTEN, dir.multiplyScalar(1 / L));
         stock.scale.setScalar(stockK);
         schaftG.scale.y = L;
         fuss.position.y = -L + 0.0175 * s;

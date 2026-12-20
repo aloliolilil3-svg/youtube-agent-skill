@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 23 · Requisit: 83 · Effekt: 45 · Aktion: 111 · Ausdruck: 56 · Frisur: 25 · Accessoire: 48 · Motiv: 24 · Körper: 11 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 12 · Übergang: 5
+Stand: Ort: 23 · Requisit: 83 · Effekt: 45 · Aktion: 111 · Ausdruck: 56 · Frisur: 26 · Accessoire: 48 · Motiv: 25 · Körper: 11 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 12 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3764,6 +3764,7 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `stachel` | Stachelfrisur mit Spitzen nach oben. |
 | `stoppeln` | Ganz kurzer Stoppelschnitt (Buzzcut). |
 | `strubbel` | Strubbelige Stufenfrisur: wilde Büschel oben, fransige Stirnsträhnen in alle Richtungen und eine große Strähne vorn, die beim Altern zuerst weiß wird – Jack. |
+| `stufenschnitt` | Mittellange Stufenfrisur im Bacon-Stil: gewellte, geschichtete Strähnen mit hellen und dunklen Streifen laufen vom Wirbel nach vorn und fallen als schräger Pony zur Seite (im Bild links), Seiten und Nacken in Stufen – Finn. |
 | `tolle` | Schwungvolle Tolle vorne, kurze Seiten (Rock ’n’ Roll, cool). |
 | `topfschnitt` | Topfschnitt: glatter Helm mit geradem Pony knapp über den Brauen. |
 | `wellen` | Lange gewellte Haare bis über die Schultern. |
@@ -3830,6 +3831,7 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | Motiv | Beschreibung |
 |---|---|
 | `blitz` | Blitz. |
+| `blitz_klein` | Kleiner Blitz auf der linken Brust (Logo-Stelle) – frei von Kordeln und Bauchtasche des Kapuzenpullis. |
 | `blume` | Große Blume mit sechs Blütenblättern. |
 | `buchstabe` | Buchstabe(n) aus „motiv_text“ (z. B. Anfangsbuchstabe). |
 | `dino` | Dinosaurier. |

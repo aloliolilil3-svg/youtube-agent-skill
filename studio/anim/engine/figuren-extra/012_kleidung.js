@@ -1,12 +1,14 @@
 // Kleidung und Frisur für Film 012 „Jack hält die Zeit an“ (auch sonst nutzbar), Körper „mensch“:
 //   Frisur      „strubbel“      – strubbelige Stufenfrisur mit wilden Büscheln und einer großen Strähne vorn
 //                                  (die Strähne wird beim Altern zuerst weiß: „graue Strähne“) – Jack
+//               „zauselkranz“   – Glatze, zerzauste Büschel über den Ohren, ein Härchen obenauf – Uhrmacher
 //   Accessoires „kapuzenpulli“  – Kapuze im Nacken, Kordeln, Bauchtasche, Bündchen; Farbe wie das Oberteil,
 //                                  immer lange Ärmel (Jack gelb, Emma lila)
 //               „mantel“        – langer offener Mantel mit Stehkragen, Revers, Knöpfen, Taschen (extra_farbe) – Uhrmacher
 //               „uhrkette“      – goldene Uhrkette quer über die Weste
 //               „spitzbart“     – kleiner spitzer Kinnbart (Haarfarbe)
 //               „wattebart“     – weißer Watte-Bart zum Verkleiden (Emma spielt Opa)
+//               „zopfgummis“    – zwei Haargummis oben an den Zöpfen (extra_farbe) – Emma
 //   Motiv       „weste“         – Weste über weißem Hemd (Knopfleiste, Taschen) – mit „mantel“ + „uhrkette“
 //
 // Die Farbe des Kapuzenpullis setzt 012_alterung.js nach dem Bau (Teile mit userData.oberteil_ton).
