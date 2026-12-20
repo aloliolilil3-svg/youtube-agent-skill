@@ -38,7 +38,10 @@ piper – kostenlos, ohne Schlüssel, läuft offline: Piper (piper-tts 1.9.2) mi
 
 Nur fürs Sprechen (die Untertitel kommen weiter aus dem Story-Text): Notrufnummern werden als
 Ziffern gesprochen („112“ → „eins eins zwei“, „110“ → „eins eins null“; nicht bei Mengen wie
-„110 km/h“), Emojis werden entfernt.
+„110 km/h“), Emojis werden entfernt. Spricht die Stimme einen Namen falsch, kann die Geschichte
+das Feld "aussprache" haben, z. B. {"Jack": "Dschäck"} (Wort wie im Text → Schreibweise für die
+Stimme; ganzes Wort, auch mit Genitiv-s: „Jacks“ → „Dschäcks“, „Jacke“ bleibt). Untertitel und
+Satzzeiten behalten das Wort aus dem Text.
 
 Lizenzen: Piper (GPL-3.0) wird nur installiert und ausgeführt, nicht mit diesem Repository
 verteilt. Stimme thorsten-medium: Datensatz CC0 und Basismodell (rdh) CC0 laut Model-Card –
@@ -102,6 +105,7 @@ PIPER_FILES = {  # Datei: (Bytes, SHA-256)
     PIPER_VOICE + ".onnx.json": (6455, "e5bb7410dcbbcc0be6f4544f6bc66612b315ab5cb3099ec44bb46d860bc7cca9"),
     PIPER_VOICE + ".onnx": (63221984, "fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f"),
 }
+MAX_AUSSPRACHE = 20   # Einträge im Feld "aussprache" einer Geschichte (Namen, die die Stimme falsch spricht)
 DEFAULT_PAUSE = 0.4   # Satzpause ohne "satzpause" in config.json (FORMAT.md: 0,35–0,45 s, Beispiel 0,40 s)
 MAX_PAUSE = 2.0       # größere Satzpausen sind sicher ein Tippfehler
 INNER_SILENCE = 0.0   # teilt Piper einen unserer Sätze selbst (z. B. „„Ja!“ sagt sie.“): natürliche Ränder ≈ 0,4 s
@@ -369,6 +373,39 @@ def speech_text(text: str) -> str:
     text = _EMERGENCY.sub(lambda m: " ".join(_DIGIT_WORDS[c] for c in m.group(1) if c.isdigit()), text)
     text = _EMOJI.sub(lambda m: "" if re.match(r"[.,!?;:…]|$", m.string[m.end():]) else " ", text)
     return " ".join(text.split())
+
+
+_AUSSPRACHE_WORT = re.compile(r"[^\W\d_]+(?:-[^\W\d_]+)*")  # ein Wort aus Buchstaben (auch mit Bindestrich)
+AUSSPRACHE_BEISPIEL = '"aussprache": {"Jack": "Dschäck"}'
+
+
+def aussprache_lesen(story: object) -> dict[str, str]:
+    """Feld "aussprache" der Geschichte, z. B. {"Jack": "Dschäck"}: Wort wie im Text → Schreibweise nur für die
+    Stimme. Fehlt das Feld: {}. Falsche Form: ValueError mit deutscher Meldung."""
+    wert = story.get("aussprache") if isinstance(story, dict) else None
+    if wert is None:
+        return {}
+    if not isinstance(wert, dict) or not 1 <= len(wert) <= MAX_AUSSPRACHE:
+        raise ValueError(f"Das Feld „aussprache“ muss so aussehen: {AUSSPRACHE_BEISPIEL} "
+                         f"(1–{MAX_AUSSPRACHE} Wörter).")
+    ergebnis = {}
+    for wort, laut in wert.items():
+        laut = " ".join(laut.split()) if isinstance(laut, str) else ""
+        if not _AUSSPRACHE_WORT.fullmatch(wort) or not laut or len(laut) > 60 or re.search(r"\d", laut):
+            raise ValueError(f"„aussprache“: {json.dumps({wort: wert[wort]}, ensure_ascii=False)} geht nicht – "
+                             "links ein Wort aus dem Text, rechts die Schreibweise für die Stimme (nur Buchstaben, "
+                             f"z. B. {AUSSPRACHE_BEISPIEL}).")
+        ergebnis[wort] = laut
+    return ergebnis
+
+
+def aussprechen(text: str, aussprache: dict[str, str] | None) -> str:
+    """Wörter aus "aussprache" nur fürs Sprechen ersetzen: ganzes Wort, groß/klein wie geschrieben, auch mit
+    Genitiv-s („Jacks“ → „Dschäcks“); „Jacke“ oder „Jacky“ bleiben, wie sie sind."""
+    for wort in sorted(aussprache or {}, key=len, reverse=True):
+        laut = aussprache[wort]
+        text = re.sub(rf"(?<![\w-]){re.escape(wort)}(?=s?(?![\w-]))", lambda _m, laut=laut: laut, text)
+    return text
 
 
 # ---------------------------------------------------------------- kostenlose Stimme (Piper)
@@ -710,9 +747,10 @@ def split_sentences(text: str) -> list[str]:
     return [" ".join(part.split()) for part in SATZ_RE.split(str(text or "").strip()) if part.strip()]
 
 
-def voice_sentences(text: str) -> list[tuple[str, str]]:
-    """Je Satz (Text wie in der Geschichte, Text wie gesprochen) – speech_text() wirkt Satz für Satz."""
-    return [(sentence, speech_text(sentence)) for sentence in split_sentences(text)]
+def voice_sentences(text: str, aussprache: dict[str, str] | None = None) -> list[tuple[str, str]]:
+    """Je Satz (Text wie in der Geschichte, Text wie gesprochen) – speech_text() und das Feld "aussprache" der
+    Geschichte wirken Satz für Satz, nur auf den gesprochenen Text."""
+    return [(sentence, aussprechen(speech_text(sentence), aussprache)) for sentence in split_sentences(text)]
 
 
 def _samples(pcm: bytes) -> array.array:
@@ -968,7 +1006,9 @@ def main() -> None:
                        "Piper lädt einmalig piper-tts 1.9.2 (eigene Python-Umgebung) und die Stimme "
                        "de_DE-thorsten-medium\n(63 MB, SHA-256 geprüft) nach ~/.cache/rryum/ – nie ins "
                        "Repository. Danach offline. Braucht ffmpeg.\n"
-                       "Gesprochen: Notrufnummern als Ziffern („112“ → „eins eins zwei“), ohne Emojis.\n"
+                       "Gesprochen: Notrufnummern als Ziffern („112“ → „eins eins zwei“), ohne Emojis;\n"
+                       "Feld \"aussprache\" der Geschichte, z. B. {\"Jack\": \"Dschäck\"}, gilt nur für die "
+                       "Stimme (Untertitel bleiben \"Jack\").\n"
                        "Lizenzen: Piper (GPL-3.0) wird nur installiert und ausgeführt, nicht mitgeliefert;\n"
                        "Stimme thorsten-medium: Datensatz und Basismodell CC0.")
     ap.add_argument("-h", "--help", action="help", help="diese Hilfe anzeigen und beenden")
@@ -1020,9 +1060,19 @@ def main() -> None:
         fail(f"Story {a.story} ist kein gültiges JSON ({e}).")
     text = story.get("text") if isinstance(story, dict) else ""
     text = text.strip() if isinstance(text, str) else ""  # z. B. "text": null → Meldung statt Absturz
-    spoken = speech_text(text)  # nur fürs Sprechen; die Untertitel nimmt make_video.py aus dem Story-Text
+    try:
+        aussprache = aussprache_lesen(story)  # z. B. {"Jack": "Dschäck"} – nur für die Stimme
+    except ValueError as e:
+        fail(f"Story {a.story}: {e}")
+    # nur fürs Sprechen; die Untertitel nimmt make_video.py aus dem Story-Text (über die Satzzeiten)
+    spoken = aussprechen(speech_text(text), aussprache)
     if not spoken:
         fail(f"Story {a.story} hat keinen Sprechtext im Feld „text“.")
+    if aussprache:
+        print("Aussprache nur für die Stimme: " + ", ".join(f"{wort} → {laut}" for wort, laut in aussprache.items()))
+        for wort, laut in aussprache.items():
+            if aussprechen(text, {wort: laut}) == text:
+                print(f"Hinweis: „{wort}“ aus „aussprache“ kommt im Text nicht vor.", file=sys.stderr)
 
     if engine == "google" and a.zeiten is None:  # wie bisher: Googles MP3 unverändert, Pausen von Google
         if a.pause is not None:
@@ -1047,7 +1097,7 @@ def main() -> None:
     else:
         label = a.voice
         print(f"Stimme: Google {a.voice} (eine Anfrage pro Satz, für die Satzzeiten)", flush=True)
-    sentences = voice_sentences(text)
+    sentences = voice_sentences(text, aussprache)
     timings = voice_or_fail(sentences, a.out, engine=engine, rate=a.rate, voice=a.voice, pause=pause)
     print(f"Stimme gespeichert: {a.out} ({a.out.stat().st_size // 1024} KB, {timings['dauer']:.1f} s, "
           f"Stimme {label}, Tempo {a.rate}, Satzpause {pause:.2f} s)")

@@ -563,6 +563,25 @@ Wunsch: spannender, mit krassen Fähigkeiten und großen Effekt-Momenten (Varian
   - **Vor dem Schreiben prüfen:** bekannte Vorbilder (Geschichten über den „letzten Tropfen Wasser“, Wasser im
     Weltall) – nur unsere Ausführung nehmen.
 
+## Ideen des Besitzers aus Prompts (Vorlage A in `gehirn/prompt-vorlagen.md`)
+
+Der Besitzer schickt einen Prompt für ein KI-Video; wir machen daraus eine Geschichte für unsere Maschine (Figuren
+und Namen aus dem Prompt, deutsche Erzählstimme, eigene Geräusche, keine Musik). Nummer ab 71, weil 41–70 für die
+Ideen aus der „In this world“-Recherche vorgesehen sind.
+
+- [x] **71 · Jack hält die Zeit an – und wird jedes Mal älter** – Wendung (warm) · Kraft mit Haken · immer → 012
+  - **Idee des Besitzers aus einem Prompt, 20.12.2026** (wörtlich in `gehirn/prompt-vorlagen.md`, A3): Jack (braune
+    Wellen-Haare, gelber Kapuzenpulli, schwarze Hose), seine kleine Schwester Emma (braune Zöpfe, lila
+    Kapuzenpulli) und ein geheimnisvoller alter Uhrmacher im braunen Mantel. Eine goldene Taschenuhr hält die Zeit
+    an, aber jedes Mal wird Jack älter; im Park rettet er Emma vor einem fallenden Ast und wird dabei uralt, ihre
+    Umarmung hebt den Fluch auf. Gemacht als Geschichte 012.
+  - **Hook (0–2 s):** „Diese Uhr hält die Zeit an.“ (1,2 s, 7 Silben), dann der Haken: „Aber jedes Mal macht sie
+    dich älter.“ Fairer Hinweis: Auf dem Uhrdeckel ist von Anfang an ein kleines Herz – am Ende leuchtet es.
+  - **Vorbilder:** Uhren, die die Zeit anhalten, gibt es oft (z. B. „Bernard's Watch“ von Andrew Norriss, Buch
+    und britische TV-Serie). Alter als Preis, Rettung und Umarmung kommen aus dem Prompt; Klick-Motiv, Herz auf
+    dem Deckel und die Pointe „Frühestens mit achtzig“ sind eigen. Der Uhrmacher hat keine Merkmale von Meister
+    Hora aus „Momo“ (keine Schildkröte, keine Stundenblumen).
+
 ## Reserve (noch nicht ausgearbeitet, ohne Haken)
 
 - Die Schirme fliegen in den Süden (Loop, Herbst) · Die Wetter-Fernbedienung (Loop; nur mit dem Geschwister-Deal

@@ -291,6 +291,25 @@ class SentenceTest(unittest.TestCase):
         self.assertEqual(pairs, [("Ruf die 112 an.😳 Dann warte.", "Ruf die eins eins zwei an. Dann warte."),
                                  ("😳", "")])
 
+    def test_aussprache_only_for_the_voice(self):
+        laut = {"Jack": "Dschäck"}
+        self.assertEqual(tts.aussprechen("Jack sieht Jacks Jacke. Jacky, JACK und Jack-Jack.", laut),
+                         "Dschäck sieht Dschäcks Jacke. Jacky, JACK und Jack-Jack.")
+        self.assertEqual(tts.voice_sentences("Jack lacht. Ruf die 112 an.", laut),
+                         [("Jack lacht.", "Dschäck lacht."), ("Ruf die 112 an.", "Ruf die eins eins zwei an.")])
+        self.assertEqual(tts.voice_sentences("Jack lacht."), [("Jack lacht.", "Jack lacht.")])  # ohne Feld: wie immer
+        self.assertEqual(tts.aussprechen("Ann und Anna.", {"Ann": "Änn", "Anna": "Ana"}), "Änn und Ana.")
+
+    def test_aussprache_lesen(self):
+        self.assertEqual(tts.aussprache_lesen({"text": "x"}), {})
+        self.assertEqual(tts.aussprache_lesen(None), {})
+        self.assertEqual(tts.aussprache_lesen({"aussprache": {"Jack": "  Dschäck "}}), {"Jack": "Dschäck"})
+        for bad in ("Jack", [], {}, {"Jack 2": "Dschäck"}, {"Jack": ""}, {"Jack": 3}, {"Jack": "Dsch4ck"},
+                    {f"Name{chr(97 + i)}": "x" for i in range(tts.MAX_AUSSPRACHE + 1)}):
+            with self.subTest(bad=bad), self.assertRaises(ValueError) as ctx:
+                tts.aussprache_lesen({"aussprache": bad})
+            self.assertIn("aussprache", str(ctx.exception))
+
 
 class AssembleTest(unittest.TestCase):
     RATE = 22050
@@ -496,6 +515,30 @@ class PiperMainTest(unittest.TestCase):
         self.assertEqual(data["dauer"], 3.2)
         self.assertIn(f"Satzzeiten gespeichert: {zeiten} (3 Sätze", stdout)
         self.assertEqual(sorted(p.name for p in zeiten.parent.iterdir()), ["001-zeiten.json", "001.mp3"])
+
+    def test_aussprache_from_story_changes_only_the_voice(self):
+        story = self.tmp / "012-test.json"
+        story.write_text(json.dumps({"title": "T", "hook": "H", "text": "Jack lacht. Er trägt Jacks Jacke.",
+                                     "aussprache": {"Jack": "Dschäck", "Emma": "Ämma"}}, ensure_ascii=False),
+                         encoding="utf-8")
+        out, zeiten = self.tmp / "012.mp3", self.tmp / "012-zeiten.json"
+        with mock.patch.object(tts, "make_voice", side_effect=self.fake_voice):
+            code, stdout, stderr = run_main(["--story", str(story), "--out", str(out), "--zeiten", str(zeiten)])
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(self.seen[0], [("Jack lacht.", "Dschäck lacht."),
+                                        ("Er trägt Jacks Jacke.", "Er trägt Dschäcks Jacke.")])
+        data = json.loads(zeiten.read_text(encoding="utf-8"))
+        self.assertEqual([x["text"] for x in data["saetze"]], ["Jack lacht.", "Er trägt Jacks Jacke."])  # Untertitel
+        self.assertIn("Aussprache nur für die Stimme: Jack → Dschäck, Emma → Ämma", stdout)
+        self.assertIn("„Emma“ aus „aussprache“ kommt im Text nicht vor", stderr)
+
+    def test_bad_aussprache_is_german_error(self):
+        story = self.tmp / "012-test.json"
+        story.write_text(json.dumps({"text": "Jack lacht.", "aussprache": ["Jack", "Dschäck"]}), encoding="utf-8")
+        with mock.patch.object(tts, "make_voice", side_effect=AssertionError("nicht sprechen")):
+            code, _, stderr = run_main(["--story", str(story), "--out", str(self.tmp / "x.mp3")])
+        self.assertEqual(code, 1)
+        self.assertIn("Das Feld „aussprache“ muss so aussehen", stderr)
 
     def test_bad_pause_and_same_file(self):
         story = write_story(self.tmp, "Hallo.")

@@ -124,7 +124,9 @@ Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1�
 - Satzpausen: Ziel 0,35–0,45 s (Beispiel 0,40 s, Q1), Kommapausen 0,15–0,25 s (S); `tts.py` setzt genau
   `satzpause` aus `config.json` (0,4 s) Stille zwischen die Sätze.
 - Kleine Zahlen als Wort; keine Emojis, Klammern, Abkürzungen. Neue Namen anhören oder mit
-  `studio/piper_sprechen.py --phonemize` prüfen. Endmischung ≈ −14 LUFS (Beispiel −14,3, Q1), Spitzen ≤ −1 dBTP
+  `studio/piper_sprechen.py --phonemize` prüfen. Englische Namen liest die Stimme deutsch („Jack“ → „Jak“): Dann
+  bekommt die Geschichte das Feld `"aussprache": {"Jack": "Dschäck"}` – gilt nur für die Stimme, Untertitel und
+  Satzzeiten zeigen weiter „Jack“. Endmischung ≈ −14 LUFS (Beispiel −14,3, Q1), Spitzen ≤ −1 dBTP
   (S); `tts.py` liefert die Stimme allein mit ≈ −16 LUFS.
 
 **Ton** (Wunsch des Besitzers 20.12.2026; Varianten X0–X3 in `gehirn/varianten.md`):

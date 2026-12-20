@@ -72,6 +72,8 @@ nichts für schablonenhafte, sich wiederholende Videos – `studio/FORMAT.md` §
 ## F – Hauptfigur (Serie Eckhausen, `studio/FORMAT.md` §9)
 F-Jori · F-Pia · F-OmaBolzen · F-Wuerfel · F-Eckbert · F-Kreide · F-Mehlig · F-Funkel · F-Ich (namenloser Ich-Erzähler)
 Anime-Duelle (nur `studio/anime/`): F- + Kämpfer-Name aus `studio/anime/kaempfer.md`, z. B. F-Jaro, F-Grollo
+Figuren aus Prompts des Besitzers (`gehirn/prompt-vorlagen.md`, Vorlage A): F- + Name aus dem Prompt, z. B. F-Jack
+(Jack mit Schwester Emma und dem Uhrmacher, 012 „Zauberuhr“)
 
 ## O – Orte (Bau-Namen: `studio/anim/KATALOG.md`)
 O-strasse · O-wohnzimmer · O-kueche · O-kinderzimmer · O-schule · O-pausenhof · O-supermarkt · O-marktplatz ·
@@ -99,7 +101,8 @@ höchstens 3–4 pro Video) · L-weihnachtsnacht (warm-festliche Nacht, 011) · 
 ## T – Titel – `studio/FORMAT.md` §10
 T1 „Was wäre, wenn …?“ · T2 „Bei uns …“ · T3 „Wer hat …?“ · T4 „<Figur> und <Problem>“ · T5 „Mein … ist ein …“ ·
 T6 „… (Teil 1/2)“ · T7 „Warum …?“ · T8 „Schau … nicht …“ (Warnung: „Schau dieses Geschenk nicht zu lange an“) ·
-T9 „X gegen Y – wer gewinnt?“ (Anime-Duelle: „Kleiner Funke gegen riesigen Berg – wer gewinnt?“)
+T9 „X gegen Y – wer gewinnt?“ (Anime-Duelle: „Kleiner Funke gegen riesigen Berg – wer gewinnt?“) ·
+T10 „<Figur> kann … – und <Haken>“ (Kraft mit Preis: „Jack hält die Zeit an – und wird jedes Mal älter“, 012)
 
 ## B – Beschreibung
 B1 neugierig machender Satz · B2 echte Frage an die Zuschauer (nur ohne „Für Kinder“) – immer mit dem Pflichtsatz

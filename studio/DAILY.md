@@ -498,6 +498,9 @@ der Besitzer):
    `MAX` − 2 s. Sonst kürzen oder ergänzen.
 8. **Neue Namen** auf Aussprache prüfen (Lautschrift ansehen; bekannte Fallen in `gehirn/gelernt.md`):
    `echo "Satz mit dem Namen." | ~/.cache/rryum/piper-venv/bin/python -I studio/piper_sprechen.py --model ~/.cache/rryum/de_DE-thorsten-medium.onnx --phonemize`
+   Klingt ein Name falsch (z. B. „Jack“ als „Jak“), nicht den Text ändern, sondern das Feld
+   `"aussprache": {"Jack": "Dschäck"}` in die Geschichte schreiben – nur die Stimme spricht es so, die Untertitel
+   zeigen weiter „Jack“ (`FORMAT.md` §7).
 9. **Abhaken:** In `studio/ideen.md` die Idee von `- [ ]` auf `- [x]` setzen und hinten in ihrer ersten
    Zeile ` → NNN` anfügen (Zweiteiler: ` → NNN, NNN+1`). Sonst nichts an `ideen.md` ändern.
 10. **Prüfen** (2.4) – zeigt die neue Geschichte `OK`: **→ Speichern „Geschichte NNN „TITEL“
