@@ -48,7 +48,7 @@
   Zukunft alleine“. Vorlage A (Klötzchen-Geschichte aus Prompt): erstes Video **012 „Zauberuhr“** (Jack, Emma,
   Uhrmacher) entsteht gerade (Workflow film-012-zeituhr). Vorlage B (Wissenschaft „Keine Schmerzen mehr?“,
   realistische Anatomie): braucht die volle Higgsfield-Verbindung – bis dahin vorbereiten (Stimme, Szenen-Prompts,
-  Schnitt-Werkzeug mit 2–5-Wort-Untertiteln), Kosten-Grenze 200 Credits pro Video.
+  Schnitt-Werkzeug mit 2–5-Wort-Untertiteln). Credits erst nach Freigabe des Besitzers (Budget pro Video erfragen).
 
 ## Als Nächstes
 0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):

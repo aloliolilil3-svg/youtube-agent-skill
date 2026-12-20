@@ -56,8 +56,9 @@ Probiere diesen prompt und stelle mir anhand von diesen eine roblox story her
 - **Stimme, Untertitel, Geräusche** machen wir selbst: Erzähltext genau aus dem Prompt (Deutsch, „du“),
   Untertitel 2–5 Wörter in Großbuchstaben mit roten Schlüsselwörtern, eigene Geräusche (Herzschlag, Bass-Schlag,
   Nervenimpuls, Schritte, Scanner, Ticken, Stille). **Keine Hintergrundmusik** (Besitzer legt sie selbst darüber).
-- **Kosten-Grenze (ohne Rückfrage):** höchstens **200 Credits pro Video** und nur, solange danach noch mindestens
-  **150 Credits** übrig bleiben. Mehr nur nach Frage an den Besitzer. Erst ein kurzer Probe-Clip (480p), dann der Rest.
+- **Credits = Geld des Besitzers:** Higgsfield-Credits nur ausgeben, wenn der Besitzer es freigegeben hat (vor
+  dem ersten Video kurz fragen, wie viele Credits pro Video erlaubt sind; seine Antwort hier eintragen und sich
+  daran halten). Immer erst ein kurzer Probe-Clip (480p), dann der Rest.
 - **Wissenschaft:** nur belegte Aussagen, vorsichtig formuliert („könnte“), keine erfundenen Zahlen, keine
   Aufforderung zum Nachmachen; jede Fakten-Aussage per Websuche prüfen und Quellen im Gehirn notieren.
 
