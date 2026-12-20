@@ -102,6 +102,8 @@ NAMEN = {
     "herz": "weiches Blubb – Herzchen",
     "zisch": "Zischen – Dampf, Feuer",
     "papier": "Geschenkpapier raschelt und reißt auf",
+    "ticken": "Uhr tickt – Tick und Tack, genau eine halbe Sekunde auseinander",
+    "uhrschlag": "weicher Uhrschlag – ein warmer Glockenton wie von einer kleinen Standuhr",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
@@ -111,7 +113,7 @@ EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
 # Klänge mit festen Tönen: Varianten verstimmen sie höchstens um ±6 Cent (passt weiter zur Musik)
 MUSIKALISCH = frozenset({"pling", "muenze", "glitzer", "schimmer", "magie", "noten", "regenbogen", "tada",
-                         "schweben", "aufladen"})
+                         "schweben", "aufladen", "uhrschlag"})
 
 __all__ = ["EINZEL", "MUSIKALISCH", "NAMEN", "RATE", "SPITZE_DB", "TEPPICHE", "erzeuge",
            "erzeuge_teppich", "lautheit", "schreibe_wav", "treffpunkt", "zeichne_bild"]
@@ -1349,6 +1351,54 @@ def _papier(k):
         return huelle * _band(f, 1800.0 * k.ton, 1.0) * _tp(f, 5000.0, 4)
     _lege(y, 0.28 * _malen(rng, 0.2, ratsch, fenster=256, korrelation=0.6), ratsch_t, rng.uniform(-0.2, 0.2))
     return _hall(y, 0.5, 0.12, hell=0.4, samen=31)
+
+
+TICK_ABSTAND = 0.5   # Sekunden von „Tick“ bis „Tack“ – in jeder Variante gleich (gleichmäßiger Takt)
+
+
+@_rezept("ticken")
+def _ticken(k):
+    # Uhr tickt (dazugekommen am 20.12.2026 für 012, die Zauberuhr): genau zwei Schläge – „Tick“ nach 10 ms und
+    # „Tack“ genau TICK_ABSTAND später. Der Abstand ändert sich in keiner Variante: mehrere Geräusche im Abstand von
+    # 1 s ergeben einen gleichmäßigen Takt (2 Schläge pro Sekunde), passend zum Sekundenzeiger oder zum Klick.
+    # Jeder Schlag: zwei winzige Klicks der Hemmung (3 ms auseinander, weich gefiltert 1,2–5,5 kHz) auf einem
+    # kurzen Metall-Klang (2,3 / 3,5 kHz, 7–11 ms) und einem hölzernen Körper (850 Hz, 22 ms); das Tack eine
+    # Quarte tiefer und etwas leiser. Kleiner Raum (Uhrengehäuse). Leise und weich – nichts Spitzes.
+    rng = k.rng
+    y = np.zeros((_n(0.7), 2))
+    tt = _t(0.07)
+    for t0, hoehe, laut in ((0.01, 1.0, 1.0), (0.01 + TICK_ABSTAND, 0.75, 0.8)):
+        f = hoehe * k.ton
+        teil = (0.55 * np.sin(2 * np.pi * 2300.0 * f * tt) * np.exp(-tt / 0.011)
+                + 0.3 * np.sin(2 * np.pi * 3500.0 * f * tt) * np.exp(-tt / 0.007)
+                + 0.8 * np.sin(2 * np.pi * 850.0 * f * tt) * np.exp(-tt / 0.022)) * _rampe(tt / 0.0008)
+        for versatz, staerke in ((0.0, 1.0), (0.003, 0.55)):
+            kl = _klick(rng, 1200.0, 5500.0, tau=rng.uniform(0.0005, 0.0008))
+            i = int(versatz * RATE)
+            teil[i:i + len(kl)] += 0.9 * staerke * kl[:len(teil) - i]
+        _lege(y, laut * teil * _aus(tt, 0.05, 0.02), t0, rng.uniform(-0.08, 0.08))
+    k.treff = 0.01
+    return _hall(y, 0.3, 0.1, hell=0.35, samen=41)
+
+
+@_rezept("uhrschlag")
+def _uhrschlag(k):
+    # Weicher Uhrschlag (dazugekommen am 20.12.2026 für 012 – das Herz auf der Uhr leuchtet): ein warmer Glockenton
+    # auf G4 (392 Hz) wie von einer kleinen Standuhr – Grundton, „Summton“ eine Oktave tiefer, Oktave, Duodezime
+    # und zwei leise unharmonische Glockenteiltöne (2,76× / 5,4×), die höheren klingen schneller ab (2,2 s … 0,15 s);
+    # weicher Anschlag (4 ms) mit einem winzigen, tiefen Holz-Klopf (Hammer), langsames Schweben (+0,7 Hz) im
+    # Grundton, etwas Raum. Warm und leise, kein Gong-Dröhnen (unter 150 Hz nichts).
+    z = k.zeit
+    f = _hz(67) * k.ton
+    y = _glocke(f, 2.4, [(0.5, 0.28, 1.6 * z), (1.0, 1.0, 1.1 * z), (2.0, 0.42, 0.6 * z), (3.0, 0.16, 0.35 * z),
+                         (2.76, 0.12, 0.3 * z), (5.4, 0.05, 0.15 * z)], anschlag=0.004)
+    t = _t(2.4)
+    y += 0.25 * np.sin(2 * np.pi * (f + 0.7) * t) * np.exp(-t / (0.9 * z)) * _rampe(t / 0.004)
+    tt = _t(0.06)
+    y[:len(tt)] += 0.12 * np.sin(2 * np.pi * 420.0 * tt) * np.exp(-tt / 0.012) * _rampe(tt / 0.001)
+    y = _filter(y, ("hp", 150.0))
+    k.treff = 0.004
+    return _hall(y, 1.2, 0.14, hell=0.4, samen=43)
 
 
 # --------------------------------------------------------------------------- Rezepte: Teppiche (nahtlos)

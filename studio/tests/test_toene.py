@@ -36,7 +36,8 @@ HAVE_NODE = bool(shutil.which("node")) and (ANIM / "node_modules" / "three").is_
 GERAEUSCHE = {"wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magie", "blitz_zing", "puff", "plopp",
               "blasen", "platsch", "tropfen", "klirr", "kaelte", "rauch", "wind", "noten", "feuerwerk", "regenbogen",
               "boing", "fallen", "plumps", "knall", "donner", "aufladen", "schockwelle", "strahl", "stein", "schweben",
-              "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier"}   # papier: dazu am 20.12.2026
+              "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier",   # papier: dazu am 20.12.2026
+              "ticken", "uhrschlag"}   # ticken, uhrschlag: dazu am 20.12.2026 (Film 012, die Zauberuhr)
 TEPPICHE = {"regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"}
 STIMMUNGEN = {"froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"}
 SPEKTAKEL = ("aura", "aufladen", "schockwelle", "strahl", "zahlen", "plus_eins", "zeitlupe", "explosion",

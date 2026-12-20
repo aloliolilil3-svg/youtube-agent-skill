@@ -36,11 +36,12 @@ finally:
     sys.path.remove(str(SKRIPT.parent))
 
 # Vereinbarte Namen (gelten für alle Teile: Zuordnung, Engine, Mischer) – genau diese, in dieser Reihenfolge;
-# „papier“ kam am 20.12.2026 dazu (Geschenk packt sich aus, Film 011)
+# „papier“ kam am 20.12.2026 dazu (Geschenk packt sich aus, Film 011), „ticken“ und „uhrschlag“ am selben Tag
+# (die Zauberuhr, Film 012)
 EINZEL = ("wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magie", "blitz_zing", "puff", "plopp",
           "blasen", "platsch", "tropfen", "klirr", "kaelte", "rauch", "wind", "noten", "feuerwerk", "regenbogen",
           "boing", "fallen", "plumps", "knall", "donner", "aufladen", "schockwelle", "strahl", "stein", "schweben",
-          "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier")
+          "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier", "ticken", "uhrschlag")
 TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich")
 RATE = 48000
 SPITZE = 10 ** (-3 / 20)
@@ -199,6 +200,52 @@ class KinderfreundlichTest(unittest.TestCase):
                 self.assertEqual(m[-1] % 12, 0)
                 melodien.add(tuple(m))
         self.assertGreater(len(melodien), 40)
+
+
+class UhrTest(unittest.TestCase):
+    """„ticken“ und „uhrschlag“ (dazu am 20.12.2026 für Film 012, die Zauberuhr)."""
+
+    @staticmethod
+    def schlaege(x, schwelle=0.3):
+        """Zeitpunkte (s), an denen die Hüllkurve (5 ms) über schwelle × Spitze steigt – je Schlag einer."""
+        h = np.abs(np.asarray(x, dtype=float)).max(axis=1)
+        b = int(0.005 * RATE)
+        h = np.convolve(h, np.ones(b) / b, mode="same")
+        oben = h > schwelle * h.max()
+        return [i / RATE for i in np.flatnonzero(oben[1:] & ~oben[:-1]) + 1]
+
+    def test_ticken_zwei_schlaege_genau_im_takt(self):
+        # genau Tick und Tack, eine halbe Sekunde auseinander – in jeder Variante, damit Geräusche im Abstand von
+        # 1 s einen gleichmäßigen Takt ergeben; der Treffpunkt liegt auf dem Tick, das Tack ist tiefer
+        for v in range(8):
+            with self.subTest(variante=v):
+                x = g.erzeuge("ticken", v)
+                s = self.schlaege(x)
+                self.assertEqual(len(s), 2, s)
+                self.assertAlmostEqual(s[1] - s[0], g.TICK_ABSTAND, delta=0.004)
+                self.assertAlmostEqual(s[0], g.treffpunkt("ticken", v), delta=0.006)
+                self.assertLess(len(x) / RATE, 0.8)   # kurz: endet vor dem nächsten Takt-Geräusch
+                schwerpunkt = []
+                for t0 in s:
+                    f, p = spektrum(x[int(t0 * RATE):int((t0 + 0.05) * RATE)])
+                    schwerpunkt.append(float((f * p).sum() / p.sum()))
+                self.assertLess(schwerpunkt[1], schwerpunkt[0])
+
+    def test_uhrschlag_gestimmt_und_warm(self):
+        # Grundton G4 (392 Hz), Varianten höchstens ±6 Cent daneben (plus FFT-Raster); weich angeschlagen,
+        # langer Nachklang, nichts unter 100 Hz (kein Gong-Dröhnen)
+        for v in range(4):
+            with self.subTest(variante=v):
+                x = g.erzeuge("uhrschlag", v)
+                f, p = spektrum(x[:RATE])
+                band = (f > 300) & (f < 500)
+                spitze = float(f[band][np.argmax(p[band])])
+                self.assertLess(abs(1200 * np.log2(spitze / 392.0)), 12.0)
+                self.assertLess(p[(f > 20) & (f < 100)].sum() / p[f > 20].sum(), 0.01)
+                h = np.abs(np.asarray(x, dtype=float)).max(axis=1)
+                self.assertGreater(h[int(1.0 * RATE):int(1.1 * RATE)].max(), 0.05 * h.max())   # klingt nach
+        self.assertIn("uhrschlag", g.MUSIKALISCH)
+        self.assertNotIn("ticken", g.MUSIKALISCH)
 
 
 class TeppichTest(unittest.TestCase):
