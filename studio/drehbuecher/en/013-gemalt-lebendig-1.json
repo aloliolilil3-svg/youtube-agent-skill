@@ -259,9 +259,9 @@
       "figuren": {
         "reich": {
           "pos": [
-            2.9,
+            2.7,
             0,
-            5.0
+            5.6
           ],
           "richtung": -35,
           "ausdruck": "grinsen"
@@ -292,7 +292,7 @@
             6.75
           ],
           "richtung": -25,
-          "von": "S02~sports"
+          "von": "S02~drew"
         }
       ],
       "effekte": [
@@ -300,7 +300,7 @@
           "typ": "bild_entsteht",
           "requisit": "buch_r",
           "von": "S02-0.05",
-          "bis": "S02~sports-0.05",
+          "bis": "S02~drew-0.05",
           "von_fortschritt": 0.85,
           "bis_fortschritt": 1
         },
@@ -308,15 +308,15 @@
           "typ": "zeichnung_lebt",
           "an": "buch_r",
           "objekt": "wagen",
-          "von": "S02~sports",
-          "verzoegerung": 0.15,
+          "von": "S02~drew",
+          "verzoegerung": 0.12,
           "staerke": 2.2,
           "bis": "S02~others-0.1"
         },
         {
           "typ": "countdown",
           "objekt": "wagen",
-          "von": "S02~cars+0.05",
+          "von": "S02~drew+0.45",
           "bis": "S02~others-0.1",
           "start": 60
         }
@@ -326,7 +326,7 @@
           "wer": "reich",
           "was": "zeichnen",
           "von": "S02-0.05",
-          "bis": "S02~sports",
+          "bis": "S02~drew",
           "eifrig": true,
           "ausdruck": "grinsen"
         },
@@ -334,13 +334,13 @@
           "wer": "reich",
           "was": "anschauen",
           "ziel": "wagen",
-          "von": "S02~sports+0.1",
+          "von": "S02~drew+0.1",
           "bis": "S02~others-0.1"
         },
         {
           "wer": "reich",
           "ausdruck": "stolz",
-          "von": "S02~cars"
+          "von": "S02~drew+0.3"
         }
       ],
       "einstellungen": [
@@ -354,15 +354,15 @@
           "notiz": "ein reicher Junge zeichnet eifrig einen goldenen Sportwagen"
         },
         {
-          "von": "S02~sports-0.1",
+          "von": "S02~drew-0.05",
           "kamera": {
             "pos": [
-              1.6,
-              1.6,
-              14.6
+              2.3,
+              2.0,
+              14.2
             ],
             "blick": [
-              0.9,
+              1.35,
               0.95,
               6.0
             ],
@@ -548,12 +548,12 @@
           "kamera": {
             "pos": [
               2.4,
-              1.25,
+              1.0,
               10.0
             ],
             "blick": [
               2.6,
-              1.1,
+              0.75,
               4.0
             ],
             "fov": 42
@@ -938,11 +938,7 @@
             ],
             "fov": 46
           },
-          "uebergang": {
-            "art": "schwarzblende",
-            "dauer": 0.4
-          },
-          "notiz": "am nächsten Morgen: Finn kommt mit Buddys Napf zur Tür heraus"
+          "notiz": "harter Schnitt – plötzlich ist alles anders: am nächsten Morgen kommt Finn mit Buddys Napf zur Tür heraus"
         },
         {
           "von": "S08~garden-0.1",

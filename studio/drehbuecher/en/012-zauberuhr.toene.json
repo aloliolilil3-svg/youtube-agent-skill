@@ -1,113 +1,59 @@
 {
- "notiz": "Ton-Regie für 012 (englisch, X1 – keine Musik): Die Uhr tickt (Tick … Tack, eine halbe Sekunde auseinander), bis Jack drückt – dann Goldwelle und Stille, solange die Zeit steht (auch Regen und Sturm verstummen). Läuft die Zeit wieder, kommen Regen bzw. Wind und das Ticken zurück. Das Knacken des Asts, das Herz (Uhrschlag) und „Jack is Jack again“ (Tada) sind fest gesetzt; zum Schluss ein warmer Uhrschlag in den Sonnenuntergang. Die Sturm-Teppiche aus dem Licht fallen weg und kommen hier nur für die Strecken, in denen die Zeit läuft.",
+ "notiz": "Ton-Regie für 012 (englisch, X1 – keine Musik). Die Uhr tickt (Tick … Tack, eine halbe Sekunde auseinander), bis Jack drückt – dann Goldwelle (Schockwelle) und Stille, solange die Zeit steht: auch Regen und Sturm verstummen. Läuft die Zeit wieder (Klick = Pling), kommen Regen bzw. Wind zurück. Jedes Altern hat einen Zauber-Klang, der Ast knackt (S13) und kracht ins leere Gras (S18), das Herz auf der Uhr läutet (Uhrschlag), die Zeiger rasen rückwärts (Schimmer), der Fluch bricht (Zauber), Jack is Jack again (Tada); zum Schluss ein warmer Uhrschlag in den Sonnenuntergang. Die Schlüssel-Geräusche stehen hier fest (die automatische Auswahl würde neben den festen Tick-Geräuschen sonst wichtige Klicks weglassen); automatisch bleiben nur die Kleinigkeiten.",
  "aus": [
   "licht:sturm@*",
   "effekt:goldstaub@*",
-  "schnitt:luecke@*",
+  "effekt:zeitstopp@*",
+  "effekt:uhrwerk@*",
+  "effekt:ast_faellt@*",
+  "effekt:oeffnen@*",
+  "effekt:fluch_bricht@*",
+  "effekt:herzen@*",
+  "effekt:funkeln@*",
+  "uebergang:weissblitz@*",
+  "aktion:altern:*",
+  "aktion:verjuengen:*",
+  "aktion:uhr_druecken:*",
   "aktion:verschwinden:uhrmacher@*",
   "auto:puff:uhrmacher@*",
-  "effekt:funkeln@S03~gives*"
+  "schnitt:luecke@*"
  ],
  "dazu": [
-  {
-   "zeit": "start",
-   "geraeusch": "ticken",
-   "staerke": 0.75,
-   "notiz": "tick … tack – dann Klick bei 0.6 s"
-  },
-  {
-   "von": "start",
-   "bis": 0.62,
-   "geraeusch": "regen_teppich",
-   "staerke": 0.5,
-   "notiz": "Regen, bis die Zeit stehen bleibt"
-  },
-  {
-   "zeit": "S03-0.05",
-   "geraeusch": "ticken",
-   "staerke": 0.6,
-   "notiz": "Werkstatt voller Uhren"
-  },
-  {
-   "zeit": "S03~gives+0.3",
-   "geraeusch": "glitzer",
-   "staerke": 0.5,
-   "notiz": "die goldene Uhr funkelt in Jacks Hand"
-  },
-  {
-   "zeit": "S04.ende",
-   "geraeusch": "plopp",
-   "staerke": 0.55,
-   "notiz": "der Uhrmacher verschwindet"
-  },
-  {
-   "von": "S05-0.05",
-   "bis": "S06",
-   "geraeusch": "regen_teppich",
-   "staerke": 0.45
-  },
-  {
-   "zeit": "S06-1.25",
-   "geraeusch": "ticken",
-   "staerke": 0.7,
-   "notiz": "Jack hebt die Uhr – tick … tack … Klick (S06)"
-  },
-  {
-   "von": "S09",
-   "bis": "S10-0.05",
-   "geraeusch": "regen_teppich",
-   "staerke": 0.45,
-   "notiz": "die Zeit läuft wieder, es regnet wieder"
-  },
-  {
-   "zeit": "S10",
-   "geraeusch": "wackeln",
-   "staerke": 0.5,
-   "notiz": "der Wecker rappelt"
-  },
-  {
-   "von": "S13-0.05",
-   "bis": "S15",
-   "geraeusch": "wind_teppich",
-   "staerke": 0.35,
-   "notiz": "Sturm im Park, bis Jack drückt"
-  },
-  {
-   "zeit": "S13~snaps",
-   "geraeusch": "tuer",
-   "staerke": 0.6,
-   "notiz": "der Ast knackt"
-  },
-  {
-   "zeit": "S15-1.1",
-   "geraeusch": "ticken",
-   "staerke": 0.8,
-   "notiz": "Jack weiß, was es kostet – tick … tack … Klick (S15)"
-  },
-  {
-   "von": "S18",
-   "bis": "S20",
-   "geraeusch": "wind_teppich",
-   "staerke": 0.25,
-   "notiz": "die Zeit läuft wieder, der Sturm legt sich"
-  },
-  {
-   "zeit": "S25+0.15",
-   "geraeusch": "tada",
-   "staerke": 0.55,
-   "notiz": "Jack is Jack again"
-  },
-  {
-   "zeit": "S27~says+0.25",
-   "geraeusch": "plopp",
-   "staerke": 0.5,
-   "notiz": "hinten verschwindet der Uhrmacher"
-  },
-  {
-   "zeit": "S27.ende+0.45",
-   "geraeusch": "uhrschlag",
-   "staerke": 0.45,
-   "notiz": "warmer Uhrschlag zum Schlussbild"
-  }
+  {"zeit": "start", "geraeusch": "ticken", "staerke": 0.75, "notiz": "tick … tack – dann Klick bei 0.6 s"},
+  {"von": "start", "bis": 0.62, "geraeusch": "regen_teppich", "staerke": 0.5, "notiz": "Regen, bis die Zeit stehen bleibt"},
+  {"zeit": 0.62, "geraeusch": "schockwelle", "staerke": 0.65, "notiz": "Klick: Goldwelle, die Tropfen bleiben stehen"},
+  {"zeit": "S02~makes-0.05", "geraeusch": "blitz_zing", "staerke": 0.5, "notiz": "Weißblitz: Blick in die Zukunft"},
+
+  {"zeit": "S03-0.05", "geraeusch": "ticken", "staerke": 0.6, "notiz": "Werkstatt voller Uhren"},
+  {"zeit": "S03~gives+0.3", "geraeusch": "glitzer", "staerke": 0.5, "notiz": "die goldene Uhr funkelt in Jacks Hand"},
+  {"zeit": "S04.ende", "geraeusch": "plopp", "staerke": 0.55, "notiz": "der Uhrmacher verschwindet"},
+
+  {"von": "S05-0.05", "bis": "S06", "geraeusch": "regen_teppich", "staerke": 0.45},
+  {"zeit": "S06-1.25", "geraeusch": "ticken", "staerke": 0.7, "notiz": "Jack hebt die Uhr – tick … tack …"},
+  {"zeit": "S06", "geraeusch": "schockwelle", "staerke": 0.7, "notiz": "Click – die ganze Stadt erstarrt"},
+  {"zeit": "S09", "geraeusch": "pling", "staerke": 0.55, "notiz": "Click – die Zeit läuft wieder"},
+  {"von": "S09", "bis": "S10-0.05", "geraeusch": "regen_teppich", "staerke": 0.45, "notiz": "es regnet wieder"},
+  {"zeit": "S09+0.65", "geraeusch": "magie", "staerke": 0.45, "notiz": "die graue Strähne"},
+
+  {"zeit": "S10", "geraeusch": "wackeln", "staerke": 0.5, "notiz": "der Wecker rappelt"},
+  {"zeit": "S10~stops+0.1", "geraeusch": "schockwelle", "staerke": 0.55, "notiz": "Klick im Bett – Zeit steht, Jack schläft"},
+
+  {"von": "S13-0.05", "bis": "S15", "geraeusch": "wind_teppich", "staerke": 0.35, "notiz": "Sturm im Park, bis Jack drückt"},
+  {"zeit": "S13~snaps", "geraeusch": "tuer", "staerke": 0.6, "notiz": "der Ast knackt"},
+  {"zeit": "S15-1.1", "geraeusch": "ticken", "staerke": 0.8, "notiz": "Jack weiß, was es kostet – tick … tack …"},
+  {"zeit": "S15", "geraeusch": "schockwelle", "staerke": 0.75, "notiz": "Click – alles erstarrt, der Ast hängt in der Luft"},
+  {"zeit": "S17-0.2", "geraeusch": "magie", "staerke": 0.5, "notiz": "mit jedem Schritt älter"},
+  {"zeit": "S18", "geraeusch": "pling", "staerke": 0.55, "notiz": "Click – die Zeit läuft wieder"},
+  {"zeit": "S18~crashes", "geraeusch": "plumps", "staerke": 0.65, "notiz": "der Ast kracht ins leere Gras"},
+  {"von": "S18", "bis": "S20", "geraeusch": "wind_teppich", "staerke": 0.25, "notiz": "der Sturm legt sich"},
+
+  {"zeit": "S22+0.3", "geraeusch": "herz", "staerke": 0.45, "notiz": "Umarmung, Herzchen"},
+  {"zeit": "S23-0.05", "geraeusch": "uhrschlag", "staerke": 0.5, "notiz": "das Herz auf der Uhr leuchtet"},
+  {"zeit": "S24-0.7", "geraeusch": "tuer", "staerke": 0.4, "notiz": "der Deckel springt auf"},
+  {"zeit": "S24", "geraeusch": "schimmer", "staerke": 0.45, "notiz": "die Zeiger rasen rückwärts"},
+  {"zeit": "S25-1.1", "geraeusch": "magie", "staerke": 0.6, "notiz": "Goldwirbel – der Fluch bricht"},
+  {"zeit": "S25+0.15", "geraeusch": "tada", "staerke": 0.55, "notiz": "Jack is Jack again"},
+  {"zeit": "S27~says+0.25", "geraeusch": "plopp", "staerke": 0.5, "notiz": "hinten verschwindet der Uhrmacher"},
+  {"zeit": "S27.ende+0.45", "geraeusch": "uhrschlag", "staerke": 0.45, "notiz": "warmer Uhrschlag zum Schlussbild"}
  ]
 }
