@@ -51,6 +51,9 @@
   Schnitt-Werkzeug mit 2–5-Wort-Untertiteln). Credits erst nach Freigabe des Besitzers (Budget pro Video erfragen).
 
 ## Als Nächstes
+**FOKUS (Besitzer, 20.12. nachmittags): nur die Klötzchen-/Roblox-Videos.** Wissenschafts-Video (Higgsfield) und
+Obsidian sind zurückgestellt, bis er sie wieder will.
+
 0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):
    - Filme 008 und 009: fertig, am 20.12. um 03:13 UTC geschickt und als übergeben eingetragen.
    - Trend-Recherche fertig → `gehirn/trends.md`; daraus Videos: Trend-Idee 1 (Atemwolken) + Idee 01 (Geschenk, bis 23.12.).
