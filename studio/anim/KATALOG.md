@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 23 · Requisit: 83 · Effekt: 45 · Aktion: 123 · Ausdruck: 62 · Frisur: 26 · Accessoire: 50 · Motiv: 25 · Körper: 14 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 12 · Übergang: 5
+Stand: Ort: 24 · Requisit: 93 · Effekt: 49 · Aktion: 123 · Ausdruck: 62 · Frisur: 26 · Accessoire: 50 · Motiv: 25 · Körper: 14 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 13 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -300,6 +300,77 @@ Art: **außen** · Standardlicht: `tag` · Aliase: `schwimmbad`, `pool`, `bad`
 |---|---|
 | `kiosk_schild` | Schild über dem Kiosk (2.4 × 0.6 m), ohne Text „KIOSK“ |
 | `tafel` | Tafel am Beckenrand (1.0 × 0.7 m), ohne Text „BADEREGELN“ |
+
+### `garten_haus`
+
+Kleines weißes Haus mit leuchtend blauem Dach, Haustür, Rasen mit Hundehütte, weißem Lattenzaun und Gartentor, dahinter Gehweg, Straße und bunte Nachbarhäuser (Vorstadt).
+
+<img src="katalog/garten_haus.jpg" width="180" alt="garten_haus">
+
+Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `haus_mit_garten`, `kleines_weisses_haus`, `finns_haus`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hausfarbe` | Farbe | `#f7f7f3` | Hauswand (weiß) |
+| `dachfarbe` | Farbe | `#1f7ae0` | Dach (leuchtend blau) |
+| `tuerfarbe` | Farbe | `#e2574c` | Haustür |
+| `tuer` | true/false | `true` | Haustür eingebaut (false = Öffnung frei für das Requisit „haustuer“ am Spot „tuer_platz“) |
+| `tuer_offen` | Zahl (≥ 0, ≤ 1) | `0` | eingebaute Tür: 0 = zu, 1 = weit offen (nach innen) |
+| `tor` | true/false | `true` | Gartentor eingebaut (false = Lücke frei für das Requisit „gartentor“ am Spot „tor_platz“) |
+| `tor_offen` | Zahl (≥ 0, ≤ 1) | `0` | eingebautes Tor: 0 = zu, 1 = weit offen (in den Garten) |
+| `hundehuette` | true/false | `true` | Hundehütte im Garten |
+| `nachbarn` | true/false | `true` | bunte Nachbarhäuser und Häuser gegenüber |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `ball_platz` | `[1.6,0,0.6]` | 0° | ablage | – | im Gras (der rote Ball) |
+| `fenster` | `[1.3,0,-3.35]` | 180° | stehen | – | vor dem großen Fenster, schaut hinein |
+| `gegenueber` | `[0,0,12.6]` | 180° | stehen | – | Gehweg gegenüber, Blick zum Haus |
+| `gehweg` | `[0,0,3.9]` | 90° | stehen | – | Gehweg vor dem Zaun, Blick nach rechts (+X) |
+| `gehweg_links` | `[-7,0,3.9]` | 90° | stehen | – | Gehweg links, Blick nach rechts |
+| `gehweg_rechts` | `[7,0,3.9]` | -90° | stehen | – | Gehweg rechts, Blick nach links |
+| `huette` | `[4.31,0,-1.62]` | 130° | stehen | – | vor der Hundehütte, schaut hinein |
+| `huette_tuer` | `[4.73,0,-1.98]` | -50° | stehen | – | in der Tür der Hundehütte (für den Hund) |
+| `links_aussen` | `[-26,0,3.9]` | 90° | stehen | – | außerhalb des Bildes links (zum Hereinlaufen) |
+| `napf_platz` | `[-0.45,0,-3.55]` | 0° | ablage | – | neben der Haustür (Hundenapf) |
+| `rasen_links` | `[-3.4,0,-0.4]` | 30° | stehen | – | Rasen links |
+| `rasen_mitte` | `[0.6,0,-0.8]` | 0° | stehen | – | mitten auf dem Rasen, Blick zur Straße |
+| `rasen_rechts` | `[3.4,0,-0.2]` | -30° | stehen | – | Rasen rechts |
+| `rasen_sitzen` | `[-0.6,0,-0.4]` | 20° | sitzen | 0 | im Gras sitzen (mit dem Hund spielen) |
+| `rechts_aussen` | `[26,0,3.9]` | -90° | stehen | – | außerhalb des Bildes rechts (zum Hereinlaufen) |
+| `strasse_links` | `[-10,0,8.3]` | 90° | stehen | – | Straße links |
+| `strasse_mitte` | `[0,0,8.3]` | 90° | stehen | – | mitten auf der Straße, Blick nach rechts |
+| `strasse_rechts` | `[10,0,8.3]` | -90° | stehen | – | Straße rechts |
+| `tor_aussen` | `[2,0,3.6]` | 180° | stehen | – | auf dem Gehweg vor dem Tor, Blick in den Garten |
+| `tor_platz` | `[2,0,2.5]` | 0° | ablage | – | Platz für das Requisit „gartentor“ (mit "tor": false) |
+| `tuer_innen` | `[-1.4,0,-4.75]` | 0° | stehen | – | gleich hinter der Haustür im Flur (zum Herauskommen) |
+| `tuer_platz` | `[-1.4,0,-3.98]` | 0° | ablage | – | Platz für das Requisit „haustuer“ (mit "tuer": false) |
+| `vor_tor` | `[2,0,1.6]` | 0° | stehen | – | im Garten vor dem Tor, Blick zur Straße |
+| `vor_tuer` | `[-1.4,0,-3.35]` | 0° | stehen | – | vor der Haustür, Blick in den Garten |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `garten` | von der Haustür über den Rasen zum Gartentor |
+| `haus` | das weiße Haus mit blauem Dach von der Straße, Zaun und Tor vorn |
+| `huette` | nah auf die Hundehütte (Namensschild) |
+| `rasen` | flach über den Rasen (Ball im Gras) |
+| `strasse` | die Straße entlang, Garten und Haus links |
+| `tor` | nah auf das Gartentor (von innen) |
+| `totale` | hoch von der Straße: Haus, Garten, Zaun, Straße (Szenenanfang) |
+| `tuer` | vom Rasen auf die Haustür |
+| `von_oben` | senkrecht von oben |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `huette` | Namensschild über der Tür der Hundehütte (0.62 × 0.18 m), ohne Text unsichtbar – z. B. „BUDDY“ |
 
 ### `kinderzimmer`
 
@@ -1429,6 +1500,18 @@ Fußball, weiß mit schwarzen Fünfecken. · Größe ≈ 0.22 m · Halten: mit e
 |---|---|---|---|
 | `radius` | Zahl (≥ 0.05, ≤ 1.5) | `0.11` |  |
 
+### `gartentor`
+
+Weißes Lattentor (1.2 m breit) zwischen zwei Pfosten; der Flügel dreht um den linken Pfosten nach hinten (−Z) – „offen“ 0–1 oder Effekt „oeffnen“; mit "nach_aussen": true nach vorn. · Größe ≈ 1.4 m · Halten: mit beiden Händen · Aliase: `zauntor`, `garden_gate`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 = zu, 1 = weit offen (100°) |
+| `farbe` | Farbe | `#f7f5ef` | Farbe |
+| `breite` | Zahl (≥ 0.6, ≤ 4) | `1.2` | Breite der Öffnung (m) |
+| `hoehe` | Zahl (≥ 0.5, ≤ 2.5) | `1` | Höhe des Flügels (m) |
+| `nach_aussen` | true/false | `false` | öffnet nach vorn (+Z) statt nach hinten |
+
 ### `geduldsspiel`
 
 Eckiges Geduldsspiel: Holzrahmen, Labyrinth aus Ringen, drei Kugeln unter Glas (aufrecht zum Zeigen oder flach liegend). · Größe ≈ 0.3 m · Halten: mit beiden Händen · Aliase: `labyrinthspiel`
@@ -1470,6 +1553,16 @@ Smartphone mit leuchtendem Bildschirm und eigenem Text (z. B. „1 neue Nachrich
 | `textfarbe` | Farbe | `weiss` |  |
 | `zeigt` | `vorne` \\| `figur` | `vorne` | Bildschirm zeigt nach vorne (zum Zuschauer) oder zur haltenden Figur |
 
+### `haustuer`
+
+Haustür mit weißem Rahmen, kleinem Fenster und Messingknauf (1.1 × 2.2 m); öffnet nach innen (−Z) – „offen“ 0–1 oder Effekt „oeffnen“. · Größe ≈ 2.3 m · Halten: mit beiden Händen · Aliase: `eingangstuer`, `front_door`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 = zu, 1 = weit offen |
+| `farbe` | Farbe | `#e2574c` | Türblatt |
+| `rahmen` | Farbe | `#ffffff` | Rahmen |
+
 ### `heft`
 
 Schulheft mit Namensschild. · Größe ≈ 0.29 m · Halten: mit einer Hand · Aliase: `schulheft`, `notebook`
@@ -1485,6 +1578,25 @@ Holzkiste mit Querlatten. · Größe ≈ 0.6 m · Halten: mit beiden Händen · 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `kante` | Zahl (≥ 0.2, ≤ 2) | `0.6` | Kantenlänge in m |
+
+### `hundeball`
+
+Roter Gummiball mit weißem Streifen (Ø ≈ 0.2 m) – zum Werfen, Fangen, allein im Gras liegen. · Größe ≈ 0.2 m · Halten: mit einer Hand · Aliase: `gummiball`, `roter_ball`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e3261f` | Ball |
+| `streifen` | Farbe | `#ffffff` | Streifen |
+| `radius` | Zahl (≥ 0.04, ≤ 1) | `0.1` | Radius in m |
+
+### `hundefoto`
+
+Sofortbild (0.2 × 0.24 m) von Buddy, dem golden-braunen Klötzchen-Welpen mit rotem Halsband – zum Halten; das Bild zeigt nach vorn (zum Zuschauer) oder zur haltenden Figur. · Größe ≈ 0.25 m · Halten: mit einer Hand · Aliase: `foto_buddy`, `sofortbild`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zeigt` | `vorne` \\| `figur` | `vorne` | Bild zeigt nach vorn (zum Zuschauer) oder zur haltenden Figur |
+| `rahmen` | Farbe | `#fbfaf5` | weißer Rand |
 
 ### `karton`
 
@@ -1603,6 +1715,17 @@ Grüne Mülltonne mit Deckel und Rädern. · Größe ≈ 1.05 m · Halten: mit b
 |---|---|---|---|
 | `farbe` | Farbe | `#3f7a46` |  |
 
+### `napf`
+
+Glänzender Hundenapf aus Metall (Ø ≈ 0.34 m), mit Futter – stehend, umgekippt oder auf der Seite; „verstreut“ legt Futterbröckchen um ihn herum (fallen gelassen). · Größe ≈ 0.35 m · Halten: mit beiden Händen · Aliase: `hundenapf`, `futternapf`, `dog_bowl`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `futter` | true/false | `true` | Futter im Napf (nur stehend) |
+| `lage` | `stehend` \\| `umgekippt` \\| `seitlich` | `stehend` | stehend, umgekippt (Boden oben) oder seitlich (rollt aus) |
+| `verstreut` | true/false | `false` | Futterbröckchen liegen verstreut am Boden |
+| `farbe` | Farbe | `#dfe4ea` | Metall |
+
 ### `parkbank`
 
 Parkbank aus Holzlatten (Sitzhöhe 0.45 m). · Größe ≈ 1.8 m · Halten: mit beiden Händen · Aliase: `bank`, `bench`
@@ -1704,6 +1827,17 @@ Aufgespannter Regenschirm in zwei Farben. · Größe ≈ 1.25 m · Halten: mit e
 | `farbe` | Farbe | `#e0403a` |  |
 | `farbe2` | Farbe | `#ffffff` |  |
 
+### `riesenpizza`
+
+Riesiges Salami-Pizzastück (≈ 1 m): dicker Rand, Käse mit Tropfen, Salamischeiben – „aufrecht“ (Rand unten, zum Halten in beiden Armen) oder „flach“; „bissen“ beißt die Spitze ab. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `pizzastueck`, `riesen_pizzastueck`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `lage` | `haengend` \\| `aufrecht` \\| `flach` | `aufrecht` | haengend = in beiden Armen, Rand oben unterm Kinn, Spitze unten (Gesicht bleibt frei – so fällt sie in die Arme); aufrecht = Rand unten, Spitze oben (zum Abbeißen); flach = liegt, Spitze nach vorn |
+| `bissen` | ganze Zahl (≥ 0, ≤ 3) | `0` | so oft wurde schon abgebissen (Spitze fehlt) |
+| `salami` | ganze Zahl (≥ 0, ≤ 8) | `6` | Anzahl Salamischeiben |
+| `neigung` | Zahl (≥ -60, ≤ 60) | `12` | aufrecht: so viele Grad nach hinten gekippt |
+
 ### `roboter`
 
 Klötzchen-Roboter mit leuchtenden Augen (≈ 1.2 m; kleiner über „groesse“). · Größe ≈ 1.25 m · Halten: mit beiden Händen · Aliase: `robot`
@@ -1711,6 +1845,16 @@ Klötzchen-Roboter mit leuchtenden Augen (≈ 1.2 m; kleiner über „groesse“
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#9aa7b4` |  |
+
+### `rotstift`
+
+Großer roter Buntstift (≈ 0.42 m) mit Goldring und Radiergummi – „aufrecht“ getragen (Spitze oben), zum „zeichnen“ geneigt (Spitze unten vorn) oder „liegend“. · Größe ≈ 0.42 m · Halten: mit einer Hand · Aliase: `roter_stift`, `zauberstift`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `haltung` | `aufrecht` \\| `zeichnen` \\| `liegend` | `aufrecht` | aufrecht = Spitze nach oben, zeichnen = Spitze nach unten vorn, liegend = flach (z. B. auf dem Tisch) |
+| `farbe` | Farbe | `#e0302a` |  |
+| `laenge` | Zahl (≥ 0.1, ≤ 2) | `0.42` | Länge in Metern |
 
 ### `rucksack`
 
@@ -1815,6 +1959,24 @@ Dicker Ohrensessel. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: 
 |---|---|---|---|
 | `farbe` | Farbe | `#8f4f8f` | Bezug |
 
+### `skizzenbuch`
+
+Gelber Zeichenblock (0.34 × 0.44 m) mit Spirale links: Deckel klappt auf („offen“ bzw. Effekt „oeffnen“), auf der Seite ein Buntstift-Bild (leer, pizza, sportwagen, einhorn, huhn, buddy), das mit dem Effekt „bild_entsteht“ Strich für Strich entsteht – auf Wunsch mit großem rotem Stift an der Zeichenspitze. · Größe ≈ 0.45 m · Halten: mit beiden Händen · Aliase: `zeichenblock`, `sketchbook`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zeichnung` | `leer` \\| `pizza` \\| `sportwagen` \\| `einhorn` \\| `huhn` \\| `buddy` | `leer` | Bild auf der Seite |
+| `fortschritt` | Zahl (≥ 0, ≤ 1) | `1` | wie weit das Bild gezeichnet ist (0 = leer, 0.95 = fast fertig, 1 = fertig); der Effekt „bild_entsteht“ ändert es mit der Zeit |
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | 0 = zu (gelber Deckel oben), 1 = aufgeschlagen (Deckel links daneben) |
+| `neigung` | Zahl (≥ -90, ≤ 90) | `0` | Kippen um die vordere Kante: 0 = liegt flach, 60–80 = Seite zeigt nach vorn (Bild herzeigen) |
+| `farbe` | Farbe | `#f7c600` | Einband |
+| `stift` | true/false | `false` | großer roter Stift liegt auf dem Block – die Spitze folgt dem Zeichnen |
+| `stift_farbe` | Farbe | `#e0302a` | Farbe des Stifts |
+| `hand` | true/false | `false` | Zeichenhand für Nahaufnahmen: Klötzchen-Hand mit Ärmel hält den Stift und kommt von rechts ins Bild (schaltet „stift“ ein) – die echte Figur dann außerhalb des Bilds lassen |
+| `aermel` | Farbe | `#1e88ff` | Ärmelfarbe der Zeichenhand (wie das Oberteil der Figur) |
+| `haut` | Farbe | `hell` | Hautfarbe der Zeichenhand (hell, mittel … oder #rrggbb) |
+| `hand_groesse` | Zahl (≥ 0.3, ≤ 1.6) | `0.66` | Größe der Hand wie die Figur (0.66 = Kind, 1 = Erwachsener) |
+
 ### `sofa`
 
 Gemütliches Sofa mit Kissen (Sitzhöhe ≈ 0.46 m) – auch als Möbel-Haustier. · Größe ≈ 2.9 m · Halten: mit beiden Händen · Aliase: `couch`
@@ -1834,6 +1996,16 @@ Großer gestreifter Sonnenschirm mit Ständer. · Größe ≈ 2.5 m · Halten: m
 | `farbe` | Farbe | `#e0403a` |  |
 | `farbe2` | Farbe | `#ffffff` |  |
 | `radius` | Zahl (≥ 0.5, ≤ 3) | `1.2` |  |
+
+### `sportwagen`
+
+Flacher Sportwagen (≈ 4.3 m) in glänzendem Gold mit rotem Rennstreifen, Heckspoiler und Goldfelgen – fährt mit „bewegen“ (Räder drehen sich). · Größe ≈ 4.3 m · Halten: mit beiden Händen · Aliase: `goldener_sportwagen`, `sports_car`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f2bf2a` | Lack (Gold) |
+| `streifen` | Farbe | `#e2412f` | Rennstreifen |
+| `felgen` | Farbe | `#ffe07a` | Felgen |
 
 ### `standuhr`
 
@@ -1975,6 +2147,18 @@ Wandtafel voller Uhren (eckig, rund, Sonne, Kuckucksuhr, Regulator), deren Sekun
 | `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der sie stehen bleibt (Zeit angehalten; 0 = nie) |
 | `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der sie wieder tickt (0 = bleibt stehen) |
 
+### `vermisst_plakat`
+
+Vermisst-Plakat (0.42 × 0.59 m, Ursprung unten Mitte, Vorderseite +Z): großes rotes „VERMISST“, Buddys Bild, Name, Beschreibung und Abreißzettel – an Wände („pos“ + „richtung“), Zäune oder Laternen. · Größe ≈ 0.6 m · Halten: mit beiden Händen · Aliase: `vermisst_zettel`, `suchplakat`, `missing_poster`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ueberschrift` | Text (≤ 16 Zeichen) | `VERMISST` | große rote Überschrift |
+| `name` | Text (≤ 14 Zeichen) | `BUDDY` | Name unter dem Bild |
+| `text` | Text (≤ 80 Zeichen) | `Golden-brauner Welpe mit rotem Halsband` | Beschreibung (Handschrift, höchstens 2 Zeilen) |
+| `schraeg` | Zahl (≥ -30, ≤ 30) | `0` | leicht schief aufgehängt (Grad) |
+| `papier` | Farbe | `#fffdf4` | Papierfarbe |
+
 ### `waschmaschine`
 
 Waschmaschine mit Bullauge (Tür öffnet mit „oeffnen“). · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `washing_machine`
@@ -2045,7 +2229,9 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `atembild` | Atemwolke strömt aus dem Mund einer Figur ("an": "pia.gesicht") und formt sich zu einem weißen Wolkenbild (Herz, Stern, Tanne, Schneemann, Mond, Fisch, Katze, Wolkenberge, Riesenwolke), das zur Kamera schaut, aufsteigt und funkeln oder schneien kann; dazu „woelkchen“ und „dampf“. | 3 s | ja (`an`/`pos`) | `atemwolke`, `hauchbild`, `wolkenbild` |
 | `atemstrahl` | Dicker Strom aus Atemwolke: quillt aus dem Mund einer Figur ("an": "jori.gesicht") in einem Bogen bis zu einem Punkt in der Welt ("ziel") und wird dabei immer dicker – für „alles kommt auf einmal heraus“. | 2.5 s | ja (`an`/`pos`) | `atemstrom`, `hauchstrahl` |
 | `bewegen` | Bewegt ein Requisit zwischen „von“ und „bis“ an einen Zielpunkt – fahren (Räder drehen sich), rollen, hüpfen, im Bogen fliegen; danach bleibt es dort. | 2 s | nein (um die Kamera) | `fahren`, `fahrt`, `rollen`, `requisit_bewegen` |
+| `bild_entsteht` | Ein Bild entsteht Strich für Strich auf einem „skizzenbuch“ („requisit“ – andere Requisiten bleiben unverändert): erst die Umrisse, dann das Ausmalen – zwischen „von“ und „bis“ vom Fortschritt „von_fortschritt“ zu „bis_fortschritt“; danach bleibt es so (mehrere nacheinander in zeitlicher Reihenfolge eintragen). | 2 s | nein (um die Kamera) | `zeichnung_entsteht`, `strich_fuer_strich` |
 | `blasen` | Schillernde Seifenblasen steigen auf und wackeln dabei (verträumt, „wie Seifenblasen treiben wir …“). | 3 s | ja (`an`/`pos`) | `seifenblasen`, `bubbles`, `luftblasen` |
+| `countdown` | Leuchtend roter, schwebender Zeitzähler „00:60“ über einer Schöpfung („objekt“ oder „an“): zählt jede Sekunde von „start“ bis „ende“ herunter (00:03 → 00:02 → 00:01 → 00:00), hüpft bei jedem Schritt, blinkt am Ende, schaut immer zur Kamera und bleibt auf dem Handy lesbar. | 3 s | nein | `zeitzaehler`, `timer`, `rote_uhr` |
 | `feuerwerk` | Feuerwerk: Raketen steigen auf und platzen in bunten Funkenkugeln (Fest, Held der Stadt) – am schönsten bei Licht „nacht“ oder „daemmerung“. | 3 s | ja (`an`/`pos`) | `fireworks`, `raketen` |
 | `fluch_bricht` | Warmer, goldener Lichtausbruch, der einen Zauber löst (Umarmung): Licht glimmt auf, Goldwirbel steigt, dann warmer Blitz mit drehenden Strahlen, Lichtkugel, Herzen und Funken – das Bild wird eine Weile wärmer. | 3 s | ja (`an`/`pos`) | `zauber_loest_sich`, `liebeslicht`, `umarmungslicht` |
 | `frost` | Eis breitet sich kreisförmig über den Boden oder eine Wasserfläche aus (Teich friert zu) – mit Glitzern am Rand; das Eis bleibt liegen. | 1.6 s | ja (`an`/`pos`) | `vereisen`, `eis_ausbreiten`, `frost_spread` |
@@ -2076,6 +2262,8 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `tropfen_antippen` | Ein Requisit „wassertropfen“ wird angetippt: es wackelt mit Quetschen und Strecken nach, schaukelt ein wenig und glitzert. | 1.2 s | nein (um die Kamera) | `tropfen_anstupsen`, `tropfen_wackeln` |
 | `uhrwerk` | Steuert eine Taschenuhr (Requisit „taschenuhr“): Zeiger bleiben stehen, laufen rückwärts oder vorwärts, das Herz auf dem Deckel leuchtet, die Krone wird gedrückt („Klick“ mit Goldfunken) – danach tickt sie ohne Sprung weiter. | 1.5 s | nein (um die Kamera) | `uhr_steuern`, `taschenuhr_zauber` |
 | `wind` | Windstoß rund um die Kamera: weiße Windlinien und wirbelnde Blätter fliegen quer durchs Bild. | 2.5 s | nein (um die Kamera) | `windstoss`, `sturmboee`, `gust` |
+| `wuerfel_zerfall` | Die Zeit ist um: das Ding („objekt“: Requisit oder Figur) zerplatzt in viele kleine bunte Würfel (in seinen eigenen Farben und bunt), die auseinanderfliegen, trudeln und verschwinden – das Ding ist ab dann bis zum Szenenende weg. | 1.2 s | nein | `zerfallen`, `in_wuerfel_zerfallen`, `pixel_zerfall` |
+| `zeichnung_lebt` | Eine Zeichnung wird lebendig: goldene Funken explodieren aus dem Papier („an“, z. B. das Skizzenbuch), ein Blitz, ein Funkenstrom fliegt los – und das Ding („objekt“: Requisit oder Figur) ploppt nach „verzoegerung“ Sekunden mit Überschwingen in die Welt; mit „fallen“ erscheint es höher und fällt an seinen Platz (z. B. in die Arme). | 1.2 s | nein | `wird_lebendig`, `zeichnung_wird_echt` |
 | `zeitstopp` | Die Zeit bleibt stehen: Gold-Blitz und Strahlen an der Uhr, ein goldener Ring rast als Welle über die Welt, Goldfunken bleiben schwebend hängen, die Farben werden kühler und blasser – bei „bis“ läuft die Zeit mit einem warmen Puls weiter. | 3 s | ja (`an`/`pos`) | `zeit_anhalten`, `zeitstillstand`, `time_stop` |
 
 **`anime_aufprall`** – Parameter
@@ -2248,12 +2436,43 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `wackeln` | Zahl (≥ 0, ≤ 1) | `0` | Schaukeln zur Seite (Radiant, z. B. 0.15) |
 | `verlauf` | `sanft` \\| `linear` \\| `rein` \\| `raus` \\| `reinraus` \\| `ueber` \\| `feder` \\| `huepf` | `sanft` | Verlauf der Bewegung |
 
+**`bild_entsteht`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits „skizzenbuch“ dieser Szene |
+| `zeichnung` | `leer` \\| `pizza` \\| `sportwagen` \\| `einhorn` \\| `huhn` \\| `buddy` |  | Bild (ohne Angabe: das Bild des Skizzenbuchs) |
+| `von_fortschritt` | Zahl (≥ 0, ≤ 1) | `0` | Fortschritt bei „von“ |
+| `bis_fortschritt` | Zahl (≥ 0, ≤ 1) | `1` | Fortschritt bei „bis“ (0.95 = fast fertig) |
+| `verlauf` | `linear` \\| `sanft` \\| `raus` \\| `rein` | `linear` | Tempo beim Zeichnen |
+
 **`blasen`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `anzahl` | ganze Zahl (≥ 1, ≤ 200) | `40` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`countdown`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `objekt` | Ziel |  | Requisit-ID oder Figur, über der der Zähler schwebt (folgt ihr); ohne: über „an“/„pos“ |
+| `start` | ganze Zahl (≥ 0, ≤ 5999) | `60` | Zahl bei „von“ (60 zeigt „00:60“) |
+| `ende` | ganze Zahl (≥ 0, ≤ 5999) | `0` | kleinste Zahl – dort bleibt er stehen und blinkt |
+| `takt` | Zahl (≥ 0.05, ≤ 10) | `1` | Sekunden pro Schritt (1 = echte Sekunden) |
+| `format` | `sekunden` \\| `minuten` | `sekunden` | sekunden = „00:60“, minuten = „01:00“ |
+| `hoehe` | Zahl (≥ -2, ≤ 10) | `0.18` | Abstand über dem Ding (m) |
+| `breite` | Zahl (≥ 0, ≤ 10) | `0` | Breite in m (0 = automatisch nach Größe des Dings) |
+| `min_bild` | Zahl (≥ 0, ≤ 0.9) | `0.32` | mindestens dieser Anteil der Bildbreite (Lesbarkeit auf dem Handy) |
+| `seitlich` | Zahl (≥ -10, ≤ 10) | `0` | im Bild nach rechts (+) bzw. links (−) verschieben (m), z. B. neben den Kopf |
+| `max_bild` | Zahl (≥ 0.1, ≤ 1) | `0.55` | höchstens dieser Anteil der Bildbreite (riesige Dinge, nahe Kamera) |
+| `im_bild` | true/false | `true` | bleibt ganz im Bild, solange das Ding zu sehen ist (rutscht unter den oberen Rand, wenn das Ding oben angeschnitten ist) |
+| `farbe` | Farbe | `#ff2b2b` | Ziffern und Rand |
+| `hintergrund` | Farbe | `#1c0d14` | Pille hinter den Ziffern |
+| `deckkraft` | Zahl (≥ 0, ≤ 1) | `0.82` | Deckkraft der Pille |
+| `warnen_ab` | ganze Zahl (≥ 0, ≤ 5999) | `3` | ab dieser Zahl hüpft und glüht er stärker |
+| `blinken` | true/false | `true` | am Ende („ende“ erreicht) blinken |
 
 **`feuerwerk`** – Parameter
 
@@ -2527,6 +2746,35 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `anzahl` | ganze Zahl (≥ 1, ≤ 200) | `45` | Anzahl Teilchen |
 | `blaetter` | true/false | `true` |  |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`wuerfel_zerfall`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `objekt` | Ziel |  | Requisit-ID oder Figur, die zerfällt (ohne: nur Würfelwolke an „an“/„pos“) |
+| `anzahl` | ganze Zahl (≥ 10, ≤ 900) | `220` | Anzahl Würfel |
+| `wuerfel` | Zahl (≥ 0, ≤ 1) | `0` | Kantenlänge eines Würfels in m (0 = automatisch nach Größe des Dings) |
+| `bunt` | Zahl (≥ 0, ≤ 1) | `0.45` | Anteil bunter Regenbogen-Würfel (Rest in den Farben des Dings) |
+| `farben` | Liste von Farben |  | eigene Würfelfarben statt der Farben des Dings |
+| `staerke` | Zahl (≥ 0.1, ≤ 5) | `1` | Wucht (wie schnell sie auseinanderfliegen) |
+| `schwerkraft` | Zahl (≥ 0, ≤ 30) | `5` | wie schnell sie fallen (m/s²) |
+| `blitz` | true/false | `true` | kurzer heller Blitz und Funken |
+| `groesse` | Zahl (≥ 0.1, ≤ 10) | `1` | Größe der Wolke ohne „objekt“ (m) |
+
+**`zeichnung_lebt`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `objekt` | Ziel |  | Requisit-ID oder Figur, die lebendig wird – Requisit mit demselben „von“ wie der Effekt anlegen, Figur mit "sichtbar": false und „sofort_da“ zum selben Zeitpunkt (bis zum Plopp blendet der Effekt sie aus) |
+| `verzoegerung` | Zahl (≥ 0, ≤ 3) | `0.3` | Sekunden vom Funkenstoß am Papier bis das Ding erscheint |
+| `fallen` | Zahl (≥ 0, ≤ 8) | `0` | erscheint so viele Meter höher, schwebt kurz und fällt dann an seinen Platz (mit Stauchen beim Aufkommen) |
+| `farbe` | Farbe | `#ffc22e` | Gold |
+| `farbe2` | Farbe | `#fff3b0` | helles Gold (Blitz, Glanz) |
+| `anzahl` | ganze Zahl (≥ 10, ≤ 500) | `110` | Anzahl Funken insgesamt |
+| `staerke` | Zahl (≥ 0.2, ≤ 5) | `1` | Größe/Wucht (1 = für ein Skizzenbuch in Nahaufnahme) |
+| `ueberschwingen` | Zahl (≥ 0.02, ≤ 0.8) | `0.3` | wie weit das Ding beim Ploppen über seine Größe hinausschießt (0.3 = 30 %) |
+| `blitz` | true/false | `true` | heller Blitz und goldenes Licht |
+| `strom` | true/false | `true` | Funkenstrom vom Papier zum Ding |
 
 **`zeitstopp`** – Parameter
 
@@ -4079,6 +4327,7 @@ Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren i
 | `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
 | `sonnenuntergang` | Sonnenuntergang: orange-pinker Himmel, sehr tiefe rote Sonne. | `sunset` |
+| `sonnenuntergang_innen` | Zimmer bei Sonnenuntergang: tiefe orange Sonne fällt flach durchs Fenster (im Kinderzimmer auf den Schreibtisch), Lampen aus, warm und etwas dunkler, draußen orange glühender Himmel. | `abendsonne_zimmer`, `zimmer_abendrot` |
 | `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
 | `weihnachtsnacht` | Drinnen mitten in der Nacht: Lampen fast aus, nur Weihnachtsbaum und Lichterketten glühen warm, draußen tiefe Nacht. | `baumlicht`, `lichterglanz` |

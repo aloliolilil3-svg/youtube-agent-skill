@@ -599,27 +599,26 @@
      "von": "S08-0.05",
      "kamera": {
       "pos": [
-       -0.6,
-       1.25,
-       7.3
+       2.4,
+       1.3,
+       6.4
       ],
       "pos_ende": [
-       1.5,
+       2.2,
        1.3,
-       7.7
+       6.6
       ],
       "blick": [
-       -0.55,
-       1.05,
+       -0.6,
+       1.0,
        4.1
       ],
       "blick_ende": [
-       1.25,
+       0.9,
        1.05,
-       4.0
+       4.3
       ],
-      "fov": 46,
-      "easing": "linear"
+      "fov": 46
      },
      "notiz": "Fahrt neben Jack her: er spaziert durch die hängenden Tropfen und stupst einen an"
     },
@@ -874,17 +873,9 @@
     {
      "von": "S12-0.05",
      "kamera": {
-      "pos": [
-       0.7,
-       1.15,
-       1.3
-      ],
-      "blick": [
-       -1.35,
-       0.95,
-       -1.1
-      ],
-      "fov": 42
+      "preset": "ueber_schulter",
+      "ziel": "jack",
+      "ziel2": "emma"
      },
      "notiz": "Emma staunt über den Bart"
     },
@@ -937,11 +928,11 @@
     },
     "uhrmacher": {
      "pos": [
-      -3.0,
+      -0.9,
       0,
-      0.0
+      0.2
      ],
-     "richtung": 23,
+     "richtung": 0,
      "ausdruck": "geheimnisvoll",
      "sichtbar": false
     }
@@ -966,7 +957,19 @@
      "gravur": "NUR IM NOTFALL",
      "an": "jack.hand_links",
      "richtung": 0,
-     "offen": 0
+     "offen": 0,
+     "bis": "S23-0.05"
+    },
+    {
+     "id": "uhr6",
+     "typ": "taschenuhr",
+     "radius": 0.065,
+     "gravur": "NUR IM NOTFALL",
+     "an": "jack.hand_links",
+     "richtung": 90,
+     "offen": 0,
+     "von": "S23-0.05",
+     "notiz": "dieselbe Uhr, um 90° gedreht: so zeigt der Deckel mit dem Herz in der Umarmung zur Kamera"
     }
    ],
    "aktionen": [
@@ -985,12 +988,13 @@
      "wer": "emma",
      "was": "anschauen",
      "ziel": [
-      -3.0,
+      -2.2,
       3.4,
-      6.5
+      7.1
      ],
      "von": "S13~bricht",
-     "bis": "S15-0.05"
+     "bis": "S15-0.05",
+     "notiz": "schaut hoch zum Ast (Ziel leicht vor ihr, damit das Gesicht zur Kamera bleibt)"
     },
     {
      "wer": "emma",
@@ -1032,9 +1036,9 @@
      "wer": "jack",
      "was": "rennen_zu",
      "ziel": [
-      -2.3,
+      -1.85,
       0,
-      5.65
+      5.75
      ],
      "von": "S17-0.2",
      "bis": 32.3
@@ -1052,12 +1056,13 @@
      "wer": "jack",
      "was": "rueckwaerts_zu",
      "ziel": [
-      -2.35,
+      -1.9,
       0,
-      3.25
+      3.35
      ],
      "von": 32.35,
-     "bis": 33.85
+     "bis": 33.85,
+     "ende_richtung": 20
     },
     {
      "wer": "jack",
@@ -1146,7 +1151,7 @@
      "wer": "emma",
      "was": "gehen_zu",
      "ziel": "jack",
-     "abstand": 0.6,
+     "abstand": 0.55,
      "von": "S21.ende",
      "bis": "S22-0.02"
     },
@@ -1161,18 +1166,12 @@
      "von": "S22+0.3"
     },
     {
-     "wer": "jack",
-     "was": "umarmen",
-     "ziel": "emma",
-     "von": "S22",
-     "bis": "S25+0.35"
-    },
-    {
      "wer": "emma",
      "was": "umarmen",
      "ziel": "jack",
      "von": "S22",
-     "bis": "S25+0.35"
+     "bis": "S25-0.05",
+     "notiz": "Emma drückt ihn – Jack steht gerührt da, die Uhr hängt sichtbar in seiner linken Hand"
     },
     {
      "wer": "jack",
@@ -1193,10 +1192,34 @@
      "von": "S25"
     },
     {
+     "wer": "emma",
+     "was": "platzieren",
+     "spot": [
+      -2.12,
+      0,
+      4.22
+     ],
+     "richtung": 135,
+     "von": "S25-0.05",
+     "notiz": "unsichtbar im Blitz: einen Schritt zurück, damit man Jacks junges Gesicht sieht"
+    },
+    {
+     "wer": "emma",
+     "was": "jubeln",
+     "von": "S25+0.15",
+     "dauer": 1.0
+    },
+    {
+     "wer": "jack",
+     "was": "jubeln",
+     "von": "S25+0.2",
+     "dauer": 1.0
+    },
+    {
      "wer": "jack",
      "was": "platzieren",
      "spot": [
-      -1.85,
+      -2.15,
       0,
       3.5
      ],
@@ -1207,11 +1230,11 @@
      "wer": "emma",
      "was": "platzieren",
      "spot": [
-      -1.05,
+      -0.85,
       0,
       3.75
      ],
-     "richtung": -35,
+     "richtung": 5,
      "von": "S26-0.05"
     },
     {
@@ -1229,7 +1252,7 @@
     {
      "wer": "emma",
      "was": "anschauen",
-     "ziel": "uhr5",
+     "ziel": "uhr6",
      "von": "S26-0.05",
      "bis": "S27"
     },
@@ -1256,7 +1279,7 @@
     {
      "wer": "emma",
      "was": "anschauen",
-     "ziel": "jack",
+     "ziel": "kamera",
      "von": "S27",
      "bis": "ende"
     },
@@ -1267,7 +1290,7 @@
     },
     {
      "wer": "emma",
-     "ausdruck": "lachen",
+     "ausdruck": "kichern",
      "von": "S27~sagt"
     },
     {
@@ -1288,13 +1311,6 @@
     }
    ],
    "effekte": [
-    {
-     "typ": "wind",
-     "von": "S13-0.05",
-     "bis": "S15-0.1",
-     "richtung": 90,
-     "anzahl": 12
-    },
     {
      "typ": "ast_faellt",
      "requisit": "baum1",
@@ -1356,20 +1372,20 @@
     },
     {
      "typ": "uhrwerk",
-     "requisit": "uhr5",
+     "requisit": "uhr6",
      "von": "S23-0.05",
      "bis": "S25",
      "herz": 2.0
     },
     {
      "typ": "oeffnen",
-     "requisit": "uhr5",
+     "requisit": "uhr6",
      "von": "S24-0.45",
      "dauer": 0.4
     },
     {
      "typ": "uhrwerk",
-     "requisit": "uhr5",
+     "requisit": "uhr6",
      "von": "S24-0.05",
      "bis": "S25",
      "zeiger": "rueckwaerts",
@@ -1392,9 +1408,9 @@
     {
      "typ": "goldstaub",
      "pos": [
-      -3.0,
+      -0.9,
       1.2,
-      0.0
+      0.2
      ],
      "von": "S27~sagt",
      "bis": "ende",
@@ -1425,19 +1441,19 @@
      "von": "S13~Ast-0.05",
      "kamera": {
       "pos": [
-       -1.4,
-       0.55,
-       8.2
+       -1.75,
+       0.8,
+       8.0
       ],
       "blick": [
-       -2.6,
-       2.0,
-       6.5
+       -2.4,
+       1.6,
+       6.4
       ],
-      "fov": 58,
+      "fov": 56,
       "bewegung": "statisch"
      },
-     "notiz": "von unten: der gebrochene Ast über Emma"
+     "notiz": "von unten: Emma schaut erschrocken hoch, über ihr der geknackte Ast"
     },
     {
      "von": "S14-0.05",
@@ -1491,25 +1507,35 @@
     {
      "von": "S17-0.05",
      "kamera": {
-      "preset": "amerikanisch",
-      "ziel": "jack"
+      "pos": [
+       -1.4,
+       1.2,
+       7.6
+      ],
+      "blick": [
+       -1.25,
+       1.0,
+       4.4
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
      },
-     "notiz": "Jack rennt los – und altert"
+     "notiz": "Jack rennt unter dem hängenden Ast auf uns zu – und altert mit jedem Schritt"
     },
     {
      "von": "S17~weg-0.05",
      "kamera": {
       "pos": [
-       0.3,
-       1.1,
-       4.6
+       -1.6,
+       1.45,
+       9.6
       ],
       "blick": [
-       -2.3,
+       -2.1,
        1.1,
        5.2
       ],
-      "fov": 50,
+      "fov": 42,
       "bewegung": "statisch"
      },
      "notiz": "er zieht die erstarrte Emma unter dem Ast weg, wird zum Opa mit Stock"
@@ -1518,16 +1544,16 @@
      "von": "S18-0.05",
      "kamera": {
       "pos": [
-       -1.55,
-       1.3,
-       4.55
+       -0.6,
+       1.5,
+       4.9
       ],
       "blick": [
-       -2.35,
-       1.2,
-       3.3
+       -1.9,
+       1.22,
+       3.35
       ],
-      "fov": 40,
+      "fov": 42,
       "bewegung": "statisch"
      },
      "notiz": "Klick (alter Jack)"
@@ -1571,54 +1597,81 @@
      "von": "S20-0.05",
      "kamera": {
       "pos": [
-       -2.87,
-       1.3,
-       5.56
+       -3.73,
+       1.45,
+       4.77
       ],
       "blick": [
        -1.45,
-       0.95,
+       1.1,
        3.55
       ],
-      "fov": 46,
+      "fov": 48,
       "bewegung": "statisch"
      },
-     "notiz": "über Emmas Schulter: vor ihr steht ein uralter Opa mit Stock"
+     "notiz": "über Emmas Schulter (von seiner Stock-Seite): vor ihr steht ein uralter Opa mit Stock"
     },
     {
      "von": "S21-0.05",
      "kamera": {
       "pos": [
-       -0.53,
-       1.5,
-       3.13
+       -2.3,
+       1.45,
+       4.4
+      ],
+      "pos_ende": [
+       -2.25,
+       1.4,
+       4.35
+      ],
+      "blick": [
+       -1.45,
+       1.4,
+       3.55
+      ],
+      "blick_ende": [
+       -1.45,
+       0.85,
+       3.55
+      ],
+      "fov": 56
+     },
+     "notiz": "mit Emmas Augen: vom weißen Bart hinunter auf Jacks gelben Kapuzenpulli"
+    },
+    {
+     "von": "S21~gelben-0.05",
+     "kamera": {
+      "pos": [
+       -0.28,
+       1.25,
+       4.08
       ],
       "blick": [
        -2.35,
-       1.12,
+       1.0,
        4.45
       ],
-      "fov": 40
+      "fov": 34
      },
-     "notiz": "gelber Pulli im Vordergrund – Emma begreift"
+     "notiz": "Emma begreift – Tränen in den Augen"
     },
     {
      "von": "S22-0.05",
      "kamera": {
       "pos": [
-       -2.55,
-       1.8,
-       5.42
+       -1.64,
+       1.6,
+       5.74
       ],
       "pos_ende": [
-       -2.37,
-       1.75,
-       5.18
+       -1.6,
+       1.55,
+       5.4
       ],
       "blick": [
-       -1.5,
-       1.2,
-       3.6
+       -1.55,
+       1.15,
+       3.7
       ],
       "fov": 44
      },
@@ -1628,7 +1681,7 @@
      "von": "S23-0.05",
      "kamera": {
       "preset": "detail",
-      "ziel": "uhr5",
+      "ziel": "uhr6",
       "bewegung": "ranfahren"
      },
      "notiz": "das Herz leuchtet, der Deckel springt auf, die Zeiger laufen rückwärts"
@@ -1637,33 +1690,50 @@
      "von": "S24~rueckwaerts-0.05",
      "kamera": {
       "pos": [
-       -2.33,
-       1.75,
-       4.93
+       -1.59,
+       1.5,
+       5.14
       ],
       "blick": [
        -1.45,
-       1.38,
+       1.42,
        3.55
       ],
-      "fov": 38
+      "fov": 40
      },
-     "notiz": "Goldwirbel: Jack wird wieder jung – Blitz – Jack ist wieder Jack"
+     "notiz": "Goldwirbel: Jack wird wieder jung"
+    },
+    {
+     "von": "S25-0.05",
+     "kamera": {
+      "pos": [
+       -1.64,
+       1.5,
+       5.74
+      ],
+      "blick": [
+       -1.75,
+       1.3,
+       3.9
+      ],
+      "fov": 44
+     },
+     "notiz": "Blitz – Jack ist wieder Jack, beide jubeln"
     },
     {
      "von": "S26-0.05",
      "kamera": {
       "pos": [
-       0.2,
+       0.1,
        1.2,
-       6.6
+       6.8
       ],
       "blick": [
-       -1.45,
-       0.95,
+       -1.5,
+       1.0,
        3.6
       ],
-      "fov": 40
+      "fov": 42
      },
      "notiz": "Emma will auch drücken – Jack hält die Uhr hoch"
     },
@@ -1671,24 +1741,24 @@
      "von": "S27-0.05",
      "kamera": {
       "pos": [
-       -0.9,
+       -1.4,
        1.45,
-       5.4
+       5.6
       ],
       "pos_ende": [
-       0.2,
-       1.45,
-       7.6
+       -1.0,
+       1.5,
+       7.8
       ],
       "blick": [
-       -1.8,
-       1.4,
-       3.5
+       -1.55,
+       1.3,
+       3.6
       ],
       "blick_ende": [
-       -1.6,
-       1.0,
-       2.0
+       -1.45,
+       1.05,
+       2.4
       ],
       "fov": 40
      },
