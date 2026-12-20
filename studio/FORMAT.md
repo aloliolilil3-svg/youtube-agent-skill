@@ -134,7 +134,7 @@ Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1�
   die Musik legt der Besitzer in der YouTube-App leise aus der YouTube-Bibliothek darüber. Eigene Musik (X2)
   nur, wenn er es wieder will – dann **keinen** Sound in der App hinzufügen (sagt `uebergabe.py`).
 - **Pegel:** Die Stimme bleibt unverändert (fertiges Video ≈ −13 LUFS, True Peak ≤ −1 dBTP). Geräusche
-  6–11 LU unter der Stimme, wo sie gerade spricht noch leiser: im Sprachband mindestens 8 dB Abstand, an
+  5–10 LU unter der Stimme, wo sie gerade spricht noch leiser: im Sprachband mindestens 8 dB Abstand, an
   Wortanfängen 9 dB (Wort-Schutz), dazu leichtes Ducking. Teppiche 20 LU unter der Stimme, Musik (X2) beim
   Sprechen etwa 20 LU darunter, in Pausen ein paar dB lauter. Im Schnitt ein Geräusch alle 2–3 s, kinderfreundlich
   weich, nie schrill.
