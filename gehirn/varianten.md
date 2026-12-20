@@ -127,8 +127,8 @@ fehlenden Effekt in `gehirn/stand.md` unter „Als Nächstes“ notieren.
 | Kürzel | Ton |
 |---|---|
 | X0 | Nur Stimme (so waren 008 und 009) |
-| X1 | Stimme + eigene Geräusche an den Effekt-Stellen (Wusch, Knall, Glitzer, Pling) |
-| X2 | X1 + eigene leise Musik passend zur Stimmung (fröhlich, spannend, Weltraum, festlich, Kampf) |
+| X1 | **Standard** (Wunsch des Besitzers 20.12.2026): Stimme + eigene Geräusche an den Effekt-Stellen (Wusch, Knall, Glitzer, Pling), keine Musik – die Musik legt der Besitzer beim Hochladen selbst darüber |
+| X2 | X1 + eigene leise Musik passend zur Stimmung (fröhlich, spannend, Weltraum, festlich, Kampf) – zurzeit aus, nur wenn der Besitzer es wieder will |
 | X3 | Video ohne eigene Musik; der Besitzer wählt beim Hochladen in der YouTube-App leise Musik aus YouTubes eigener Sammlung („Sound hinzufügen“) – nie bei X2 |
 
 ## N – Notfall-Varianten (wenn ein Schritt scheitert)

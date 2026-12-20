@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 22 · Requisit: 72 · Effekt: 37 · Aktion: 102 · Ausdruck: 53 · Frisur: 23 · Accessoire: 38 · Motiv: 23 · Körper: 11 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 11 · Übergang: 5
+Stand: Ort: 22 · Requisit: 75 · Effekt: 37 · Aktion: 104 · Ausdruck: 53 · Frisur: 23 · Accessoire: 39 · Motiv: 23 · Körper: 11 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 12 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1200,6 +1200,21 @@ Zwei Aufzug-Schiebetüren im Rahmen (fahren mit „oeffnen“ auseinander). · G
 | `farbe` | Farbe | `#b9c0c8` | Stahl |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = offen (animiert: Effekt „oeffnen“) |
 
+### `auspack_geschenk`
+
+Geschenk, das sich Stück für Stück selbst auspackt: „offen“ (0–1) = Zustand am Szenenanfang, Effekt „oeffnen“ mit „weit“ packt live weiter aus (Papier klappt auf, zuletzt der Pappdeckel). · Größe ≈ 0.55 m · Halten: mit beiden Händen · Aliase: `zaubergeschenk`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d8323c` | Geschenkpapier |
+| `muster` | Farbe | `#f6c945` | eckige Sternchen auf dem Papier |
+| `band` | Farbe | `#f2c14e` | Geschenkband und Schleife |
+| `masse` | [x, y, z] | `[0.56,0.42,0.46]` | Breite, Höhe, Tiefe in Metern |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = eingepackt, 0.85 = Papier ganz ab, 1 = auch der Deckel offen (animiert: Effekt „oeffnen“) |
+| `anhaenger` | Text (≤ 14 Zeichen) | "" | Text auf dem Geschenkanhänger vorne (leer = kein Anhänger), z. B. „Für Pia“ |
+| `inhalt` | true/false | `false` | in der Schachtel liegt ein Geduldsspiel |
+| `schachtel` | Farbe | `#c9a06b` | Farbe der Pappschachtel unter dem Papier |
+
 ### `auto`
 
 Kleines rundes Auto. · Größe ≈ 3.8 m · Halten: mit beiden Händen · Aliase: `car`, `pkw`
@@ -1253,6 +1268,18 @@ Gelber Stadtbus mit leuchtender Zielanzeige (Text) und Türen rechts. · Größe
 |---|---|---|---|
 | `farbe` | Farbe | `#f7c600` |  |
 | `ziel` | Text (≤ 24 Zeichen) | `Linie 3  Schule` | Zielanzeige vorn |
+
+### `christbaum`
+
+Eckiger Weihnachtsbaum in vier quadratischen Etagen mit Würfel-Kugeln, funkelnder Lichterkette, goldener Girlande und eckigem Stern. · Größe ≈ 2.3 m · Halten: mit beiden Händen · Aliase: `eckbaum`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 1, ≤ 4) | `2.3` | Höhe bis zur Sternspitze (m) |
+| `farbe` | Farbe | `#2e8b3e` | Nadeln |
+| `topf` | Farbe | `#c0392b` | Kübel |
+| `lichter` | true/false | `true` | bunte Lichterkette |
+| `girlande` | true/false | `true` | goldene Girlande |
 
 ### `donut`
 
@@ -1331,6 +1358,17 @@ Fußball, weiß mit schwarzen Fünfecken. · Größe ≈ 0.22 m · Halten: mit e
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `radius` | Zahl (≥ 0.05, ≤ 1.5) | `0.11` |  |
+
+### `geduldsspiel`
+
+Eckiges Geduldsspiel: Holzrahmen, Labyrinth aus Ringen, drei Kugeln unter Glas (aufrecht zum Zeigen oder flach liegend). · Größe ≈ 0.3 m · Halten: mit beiden Händen · Aliase: `labyrinthspiel`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#3c8dde` | Boden des Labyrinths |
+| `kante` | Zahl (≥ 0.12, ≤ 1) | `0.3` | Kantenlänge in m |
+| `kugel` | Zahl (≥ 0.5, ≤ 1.4) | `1.3` | Kugelgröße (1 = echt, größer = besser zu sehen) |
+| `liegend` | true/false | `false` | flach liegend (false = aufrecht, Vorderseite zur Kamera) |
 
 ### `geschenk`
 
@@ -2784,6 +2822,14 @@ Zeigt mit ausgestrecktem Arm auf ein Ziel (oder nach vorn) und schaut hin. · St
 | `ziel` | Ziel |  | worauf gezeigt wird (sonst nach vorn) |
 | `hand` | `auto` \\| `rechts` \\| `links` | `auto` | auto = Hand auf der Seite des Ziels |
 
+#### `zeitung_hoch`
+
+Hält mit einer Hand eine Zeitung (vorher „halten“ mit dieser Hand) hoch vors Gesicht; die andere Hand bleibt frei. · Standarddauer 3 s · Aliase: `zeitung_vors_gesicht`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `links` \\| `rechts` | `links` | Hand mit der Zeitung |
+
 #### `ziehen`
 
 Zieht mit aller Kraft (an Seil, Leine, Tür): Arme nach vorn, weit zurückgelehnt. · Standarddauer 2 s · Gesicht dabei: `entschlossen` · Aliase: `pull`, `zerren`
@@ -3005,6 +3051,17 @@ Rennt zu einem Ziel (vorgebeugt, große Schritte). · Aliase: `run`, `run_to`, `
 | `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
 | `abstand` | Zahl (≥ 0, ≤ 5) |  | bleibt so weit vor dem Ziel stehen (Standard: 1.25 m vor Figuren – Kinder 1.0 m –, 0.55 m vor Requisiten, 0 bei Spots; Umarmen: 0.6) |
 | `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende: Grad, "kamera" oder Ziel (Standard: zum Ziel bzw. Spot-Richtung) |
+
+#### `rueckwaerts_zu`
+
+Geht rückwärts zu einem Ziel: dreht dem Weg den Rücken zu und setzt die Füße rückwärts (nicht hinschauen!). · Aliase: `rueckwaerts_gehen_zu`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `tempo` | Zahl (≥ 0.2, ≤ 3) | `0.9` | Meter pro Sekunde (nur ohne dauer/bis) |
+| `weg` | Liste |  | Zwischenpunkte (Spots/Punkte) auf dem Weg |
+| `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende (Standard: weiter vom Weg weg) |
 
 #### `schleichen_zu`
 
@@ -3395,6 +3452,7 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `schwimmring` | koerper | Rot-weißer Schwimmring um den Bauch (Farbe: extra_farbe). |
 | `sommersprossen` | gesicht | Sommersprossen auf den Wangen. |
 | `sonnenbrille` | kopf | Coole dunkle Sonnenbrille. |
+| `sonnenbrille_stirn` | kopf | Dunkle Sonnenbrille, hochgeschoben auf die Stirn – Augen frei („Sie hat doch geguckt!“). |
 | `sonnenhut` | kopf | Strohhut mit breiter Krempe und Band (Bandfarbe: extra_farbe) – Sommer, Strand, Garten. |
 | `stirnband` | kopf | Sport-Stirnband (Farbe: extra_farbe). |
 | `umhang` | koerper | Superhelden-Umhang (Farbe: extra_farbe). |
@@ -3485,6 +3543,7 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 | `sonnenuntergang` | Sonnenuntergang: orange-pinker Himmel, sehr tiefe rote Sonne. | `sunset` |
 | `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
+| `weihnachtsnacht` | Drinnen mitten in der Nacht: Lampen fast aus, nur Weihnachtsbaum und Lichterketten glühen warm, draußen tiefe Nacht. | `baumlicht`, `lichterglanz` |
 
 ## Übergänge
 

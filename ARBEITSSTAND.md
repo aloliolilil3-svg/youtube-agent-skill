@@ -28,14 +28,14 @@ Ausführlicher Stand: `gehirn/stand.md` (Arbeitsgehirn).
 - ton-werkstatt (Lauf wf_66d60b16-d91): eigene Geräusche (studio/ton/geraeusche.py), eigene Musik
   (studio/ton/musik.py), Ton-Hinweise aus dem Drehbuch (studio/anim/toene.cjs, studio/ton/zuordnung.json),
   make_video.py mit eigenem Ton, Demos 008/009 „-mit-ton“, Prüfung, Verbesserung.
-- traumhaft-probe (Lauf wf_da867a33-156): eigene verträumte Musik im Stil von Beispiel 5 (nur Stil,
-  eigene Melodie) unter 009 → scratch/filme/009/009-schwerkraft-dienstag-traumhaft.mp4, dann dem Besitzer schicken.
+- (traumhaft-probe gestoppt: Besitzer will keine Hintergrundmusik von uns – Standard jetzt X1.)
 - Fortsetzen nach Abbruch: Workflow({scriptPath: ~/.claude/projects/-home-user/<sitzung>/workflows/
   scripts/<name>-<lauf>.js, resumeFromRunId: <lauf>}).
 
 ## Danach
-1. 010/011/Anime-Test mit eigenem Ton mischen, dem Besitzer schicken (SendUserFile), 010/011 mit
-   studio/uebergabe.py eintragen (nicht den Anime-Test); 008/009 „mit Ton“ ebenfalls schicken.
+1. Standard „Musik aus, Geräusche an“ (X1) in studio/config.json; 008, 009, 010, 011 und den Anime-Test
+   mit eigenen Geräuschen OHNE Musik mischen, prüfen, dem Besitzer schicken (SendUserFile); 010/011 mit
+   studio/uebergabe.py eintragen (nicht den Anime-Test).
 2. Spektakel-Teil 2 (wenn die Film-Workflows fertig sind): Aura, Druckwelle, Strahl, „+1“-Zahlen,
    Zeitlupe, Weltraum-Ort mit Riesen-Wassertropfen → Film zu Idee 40.
 3. Abschluss: gehirn/tageslauf.md von stand.md trennen, alle Tests, E2E-Tageslauf, Commit + Push main.

@@ -34,10 +34,10 @@
   Danach (wenn die Film-Workflows fertig sind) Spektakel-Effekte in der Maschine: Aura, Druckwelle, Strahl,
   „+1“-Zahlen, Zeitlupe, Weltraum-Ort mit Riesen-Wassertropfen → Film zu Idee 40. Regeln: `gehirn/varianten.md` S, X.
 
-- **Zwei Fassungen pro Video** (Wunsch des Besitzers nach Beispiel 5): `-mit-musik` (X2, eigene Musik) und
-  `-ohne-musik` (X1, Stimme + eigene Geräusche) – zur zweiten wählt er in der App unter „Sound hinzufügen“ ein
-  freigegebenes Lied. Neue eigene Stimmung **„traumhaft“** (verträumt wie über den Wolken; Stil aus Beispiel 5,
-  eigene Melodie, Abstands-Prüfung) – nach dem Workflow ton-werkstatt.
+- **Videos ohne Hintergrundmusik** (Wunsch des Besitzers 20.12.: „mit allem außer der Hintergrundmusik“):
+  Stimme, Untertitel, eigene Geräusche und Effekte – Variante X1. Die Musik legt er beim Hochladen selbst darüber.
+  Nach dem Workflow ton-werkstatt: Standard in `studio/config.json` auf „Musik aus, Geräusche an“, dann 008–011
+  und den Anime-Test mit Geräuschen neu mischen und schicken. Fremde Lieder baut Claude nie selbst ein.
 
 ## Als Nächstes
 0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):
