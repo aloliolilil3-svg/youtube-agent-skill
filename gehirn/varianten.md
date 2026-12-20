@@ -5,12 +5,16 @@ nichts für schablonenhafte, sich wiederholende Videos – `studio/FORMAT.md` §
 
 **Regeln**
 1. Pro Video aus jedem Bereich eine Variante wählen und die Kürzel in den Verlauf schreiben:
-   `python3 studio/gehirn.py verlauf "Video NNN „Titel“ – Varianten: G2 H-B A2 E1 F-Pia O-schule L-tag K2 V1 T1 B1"`
+   `python3 studio/gehirn.py verlauf "Video NNN „Titel“ – Varianten: G2 H-B A2 E1 F-Pia O-schule L-tag K2 V1 T1 B1 S2 X1"`
 2. Gegenüber dem letzten Video **mindestens zwei** der Bereiche G, H, A, E, F anders; dieselbe Kombination aus
    G + H + E nicht innerhalb der letzten 5 Videos. Prüfen mit `python3 studio/gehirn.py varianten`.
 3. Nach den Zahlen (`studio/FORMAT.md` §14) hinter die Variante **gut / mittel / schwach** mit Datum schreiben.
    Gute öfter, schwache seltener. Immer nur **eine** Sache auf einmal ändern.
 4. Neue Varianten dürfen dazukommen – mit Kürzel, einer Zeile Erklärung und einem Beispiel.
+5. **Jedes Video hat mindestens einen Spektakel-Moment** (Bereich S), am besten im Höhepunkt (etwa Sekunde
+   30–45) – Wunsch des Besitzers vom 20.12.2026. Die Geschichte bleibt trotzdem vorn: Effekte zeigen, was
+   gesagt wird, sie ersetzen keine Pointe.
+6. **Ton nur aus eigener Herstellung** (Bereich X): nie Musik, Geräusche oder Stimmen aus fremden Videos.
 
 ## G – Geschichtentyp
 | Kürzel | Typ | Beispiel |
@@ -27,6 +31,7 @@ nichts für schablonenhafte, sich wiederholende Videos – `studio/FORMAT.md` §
 | G10 | Zweiteiler (beide Teile vorher fertig) | Pia niest (Teil 1/2, Teil 2/2) |
 | G11 | Duell-Parodie: ernster Kampf-Aufbau, lustige Auflösung (Trend, gehirn/trends.md) | Schneeball-Duell, Wolf gegen Oma |
 | G12 | Anime-Duell: zwei eigene Kämpfer, „Wer gewinnt?“, Sieger im Video, Respekt am Ende (nur `studio/anime/`, nicht in der Eckhausen-Warteschlange) | Jaro gegen Grollo (`studio/anime/test/blitz-gegen-stein.json`) |
+| G13 | Spektakel-Abenteuer: riesiger Ort oder Maßstab, krasse Kräfte, ein Wunder (Wunsch des Besitzers 20.12.) | Im Weltraum gibt's nur einen Tropfen (Idee 40) |
 
 ## H – Hook (erster Satz, Sekunde 0–2, höchstens 10 Silben) – `studio/FORMAT.md` §4
 | Kürzel | Formel | Beispiel |
@@ -41,6 +46,7 @@ nichts für schablonenhafte, sich wiederholende Videos – `studio/FORMAT.md` §
 | H-H | Zeitpunkt + Ereignis | „Dienstag um zehn, alle schweben.“ |
 | H-I | Stadt-Regel mit „Alle – außer mir“ (Trend 12/2026, eigene Umsetzung) | „Bei uns malt man mit Atemwolken.“ → „Alle. Außer mir.“ |
 | H-J | Duell-Ansage „Klein gegen groß“ (Anime-Duelle) | „Kleiner Funke gegen riesigen Berg!“ |
+| H-K | Das Einzige seiner Art (Spektakel) | „Im Weltraum gibt's nur einen Tropfen.“ |
 
 ## A – Aufbau
 | Kürzel | Bogen |
@@ -102,6 +108,28 @@ aus `studio/FORMAT.md` §10
 ## # – Hashtags
 `#animation` + eins von `#geschichte` · `#lustig` · `#kurzgeschichte` · `#waswärewenn` · `#indieserstadt` +
 `#eckhausen`. Nie `#roblox` und andere fremde Marken.
+
+## S – Spektakel-Moment (mindestens einer pro Video, Regel 5)
+Gibt es den Effekt in der Maschine noch nicht (`studio/anim/KATALOG.md`), eine andere S-Variante nehmen und den
+fehlenden Effekt in `gehirn/stand.md` unter „Als Nächstes“ notieren.
+| Kürzel | Moment | Beispiel |
+|---|---|---|
+| S1 | Riesen-Maßstab / Weltraum: etwas Einzigartiges, unfassbar Großes | Ein Wassertropfen, so groß wie ein Haus, schwebt zwischen Sternen |
+| S2 | Krasse Fähigkeit, sichtbar: Aufladen mit Aura, Strahl, Funken, Druckwelle | Pia lädt sich golden auf und hebt den Bus an |
+| S3 | Verwandlung | Der Kühlschrank klappt sich zum Raumschiff auf |
+| S4 | Elemente prallen zusammen | Feuerstrahl trifft Eis – riesige Dampfwolke |
+| S5 | Zeitlupe + Weißblitz im Höhepunkt | Der Tropfen platzt in tausend glitzernde Tropfen |
+| S6 | Belohnungs-Regen: Zahlen, Sterne oder Münzen fliegen hoch (Trend 12/2026, eigene Umsetzung) | Jede gute Tat gibt „+1“ Stern über dem Kopf |
+| S7 | Massen-Chaos: die ganze Stadt auf einmal | Alle Häuser hüpfen gleichzeitig |
+| S8 | Größenwechsel winzig ↔ riesig | Würfel wird so groß wie das Rathaus |
+
+## X – Ton (nur eigene Herstellung, Regel 6)
+| Kürzel | Ton |
+|---|---|
+| X0 | Nur Stimme (so waren 008 und 009) |
+| X1 | Stimme + eigene Geräusche an den Effekt-Stellen (Wusch, Knall, Glitzer, Pling) |
+| X2 | X1 + eigene leise Musik passend zur Stimmung (fröhlich, spannend, Weltraum, festlich, Kampf) |
+| X3 | Video ohne eigene Musik; der Besitzer wählt beim Hochladen in der YouTube-App leise Musik aus YouTubes eigener Sammlung („Sound hinzufügen“) – nie bei X2 |
 
 ## N – Notfall-Varianten (wenn ein Schritt scheitert)
 | Schritt | Variante 1 | Variante 2 | Variante 3 |

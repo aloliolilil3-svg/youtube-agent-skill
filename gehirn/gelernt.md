@@ -24,3 +24,4 @@ Erfahrungen, Fallen und ihre Lösungen. Neueste unten.
 ## Zusammenarbeit mit dem Besitzer
 - Er ist nicht technisch: kurze, einfache Sätze, keine Fachbegriffe, nur ein Schritt auf einmal, wenig Diskussion.
 - Komplizierte Einrichtungen (Google) lieber gemeinsam Klick für Klick, mit Screenshots ohne Schlüssel.
+- 2026-12-20: Beispielvideo 4 (Roblox-Trend „Huss“, 90 s): 50 Schnitte (alle ~1,8 s), Münzen/„+$1“-Zahlen fliegen hoch, goldenes Leuchten, Party-Lichter in der Nacht, Ein-Wort-Untertitel, Musik durchgehend unter der Stimme. Übernehmen als eigene Umsetzung: schnelle Schnitte (K2), Belohnungs-Regen (S6), Leuchten/Aura (S2), eigene Musik (X2). Nicht übernehmen: den Ton selbst.

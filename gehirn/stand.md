@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 19.12.2026, 22:30 UTC*
+*Zuletzt aktualisiert: 20.12.2026, 03:50 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich.
@@ -28,6 +28,11 @@
   `studio/drehbuecher/`), danach Prüfung.
 - Doku des Autopiloten (DAILY.md mit Gehirn, Varianten und Sichern nach jedem Schritt, CLAUDE.md, SETUP.md,
   READMEs), danach Prüfung.
+
+- **Ton & Spektakel** (Wunsch des Besitzers 20.12.): fremden Sound nicht übernehmen (Urheberrecht) →
+  eigene Geräusche + eigene Musik bauen (`studio/ton/`, Workflow läuft), dann 008/009 mit Ton neu mischen.
+  Danach (wenn die Film-Workflows fertig sind) Spektakel-Effekte in der Maschine: Aura, Druckwelle, Strahl,
+  „+1“-Zahlen, Zeitlupe, Weltraum-Ort mit Riesen-Wassertropfen → Film zu Idee 40. Regeln: `gehirn/varianten.md` S, X.
 
 ## Als Nächstes
 0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):

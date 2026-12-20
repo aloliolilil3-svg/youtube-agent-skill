@@ -537,6 +537,32 @@ mit „Mach zuerst Idee NN“ holt der Besitzer eine nach vorn. 31 und 32 sind s
   - **Vorbilder:** nur entfernt verwandt: „Das kleine gelbe Haus“ von Leo Hoffmann (ein Haus mit Gefühlen
     verlässt seine Familie). Die beleidigte Tür und die Entschuldigung sind eigen.
 
+## Ideen des Besitzers (aus dem Chat, 20.12.2026) – mehr Spektakel
+
+Wunsch: spannender, mit krassen Fähigkeiten und großen Effekt-Momenten (Varianten S in `gehirn/varianten.md`).
+
+- [ ] **40 · Im Weltraum gibt's nur einen Tropfen** – Wendung (warm) · Spektakel-Abenteuer (G13, S1 + S5) · immer
+  - **Hook (0–2 s):** „Im Weltraum gibt's nur einen Tropfen.“ (9 Silben) – dann: „Und er ist so groß wie ein
+    Haus.“ – Bild: Sterne, ein riesiger, schimmernder Wassertropfen schwebt langsam ins Bild; davor winzig Oma
+    Bolzens Rakete.
+  - **Kurzinhalt (Idee des Besitzers, ausgearbeitet):** Im ganzen Weltraum gibt es nur einen einzigen Tropfen
+    Wasser – und jeder will ihn. Der Feuerplanet schickt einen Feuerritter (ihm ist so heiß), der Eisplanet eine
+    Eiskönigin (sie will daraus eine Krone frieren), und aus Eckhausen fliegen Oma Bolzen, Pia und Jori mit der
+    selbstgebauten Rakete los, weil Omas letzte Blume Durst hat. Krasse Fähigkeiten: Der Feuerstrahl lässt den
+    Tropfen dampfen und schrumpfen, das Eis lässt Zacken wachsen, Joris Riesen-Strohhalm gibt ihm Hirnfrost.
+  - **Höhepunkt (Spektakel):** Alle ziehen gleichzeitig – der Tropfen wackelt, dehnt sich und platzt in Zeitlupe
+    in tausend glitzernde Tropfen (Weißblitz).
+  - **Ende (Wendung, warm):** Die tausend Tropfen fallen auf alle Planeten als erster Regen im Weltraum: Der
+    Feuerplanet bekommt einen See, der Eisplanet Schnee, Eckhausen Regen – und die Blume trinkt. Letzter Gag:
+    Ein einziger kleiner Tropfen bleibt übrig und schwebt Würfel genau auf die Nase.
+  - **Orte/Figuren:** Weltraum mit Sternen und drei Planeten (neu – im KATALOG prüfen), Oma Bolzens Rakete (neu),
+    `strasse_vorstadt` (Blume) · Oma Bolzen, Pia, Jori, Würfel · Feuerritter, Eiskönigin (neue Nebenfiguren).
+  - **Effekte:** riesiger Wassertropfen mit Glanz und Wackeln, Feuerstrahl, Eis-Zacken, Dampf, Zeitlupe, Platzen
+    in viele Tropfen, Regen, Weißblitz. Ton: eigene Geräusche (Wusch, Zischen, Klirren, Platsch) + eigene
+    Weltraum-Musik (X2).
+  - **Vor dem Schreiben prüfen:** bekannte Vorbilder (Geschichten über den „letzten Tropfen Wasser“, Wasser im
+    Weltall) – nur unsere Ausführung nehmen.
+
 ## Reserve (noch nicht ausgearbeitet, ohne Haken)
 
 - Die Schirme fliegen in den Süden (Loop, Herbst) · Die Wetter-Fernbedienung (Loop; nur mit dem Geschwister-Deal

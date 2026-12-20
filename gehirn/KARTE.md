@@ -18,11 +18,13 @@ mindmap
       Enden
       Serie Eckhausen
       Anime-Kämpfe geplant
+      Spektakel-Momente
     Produktion
       Geschichte schreiben
       Stimme
       Drehbuch
       Animation
+      Ton eigene Geräusche und Musik
       Schnitt und Untertitel
       Kontrolle
     Veröffentlichung
@@ -62,6 +64,8 @@ mindmap
 - **Anime-Kämpfe** (geplant, mit Higgsfield; nur eigene Kämpfer) → [anime-kaempfe.md](anime-kaempfe.md),
   Kämpfer + Duelle `studio/anime/`, Werkzeug [higgsfield.md](higgsfield.md)
 - **Trends** (was gerade viral geht, als eigene Ideen) → [trends.md](trends.md)
+- **Spektakel** (mindestens ein großer Effekt-Moment pro Video: Weltraum, krasse Kräfte, Verwandlung …) →
+  [varianten.md](varianten.md) S
 
 ## 3. Produktion (ein Video, Schritt für Schritt)
 1. **Geschichte schreiben** → `studio/DAILY.md`, `studio/FORMAT.md`; Varianten G, H, A, E, F
@@ -69,6 +73,7 @@ mindmap
 3. **Drehbuch** (ein Satz = ein Bild) → `studio/anim/DREHBUCH.md`, `studio/anim/KATALOG.md`; Varianten O, L, K
 4. **Animation rendern** → `node studio/anim/render.cjs`
 5. **Schnitt + Untertitel Wort für Wort** → `studio/make_video.py`, `studio/FORMAT.md` §6
+   - **Ton**: nur eigene Geräusche und Musik (im Bau: `studio/ton/`), nie fremde → [varianten.md](varianten.md) X
 6. **Kontrolle** (Bilder ansehen, Zeiten, Ton) → `studio/DAILY.md`, `studio/FORMAT.md` §15
 - Wenn ein Schritt scheitert → [varianten.md](varianten.md) N (Notfall-Varianten)
 

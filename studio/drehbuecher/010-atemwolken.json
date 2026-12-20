@@ -811,7 +811,7 @@
             ],
             "blick": [
               0,
-              4.6,
+              3.6,
               -11.5
             ],
             "fov": 68,
@@ -824,17 +824,17 @@
     {
       "id": "strasse_plakat",
       "von": "S07-0.05",
-      "notiz": "S07–S08: Jori presst – nichts. Plakat: Samstag Wolkenmalen.",
+      "notiz": "S07–S08: Jori presst mit aller Kraft – nichts (Schal vor dem Mund). Dann das Plakat: Samstag Wolkenmalen auf dem Wintermarkt.",
       "ort": {
         "name": "strasse_vorstadt",
         "hausfarben": [
+          "#3f88c5",
           "#f2c14e",
-          "#7fb3d5",
-          "#e9a7a0"
+          "#e07a5f"
         ],
         "tuerfarben": [
+          "#f2c14e",
           "#2a5bd7",
-          "#c0392b",
           "#2e8b57"
         ]
       },
@@ -842,11 +842,11 @@
       "figuren": {
         "jori": {
           "pos": [
-            -2.2,
+            -2.25,
             0,
-            2.8
+            2.95
           ],
-          "richtung": 25,
+          "richtung": -15,
           "ausdruck": "entschlossen"
         }
       },
@@ -864,79 +864,128 @@
           "wer": "jori",
           "was": "kraft_hauchen",
           "von": "S07-0.05",
-          "dauer": 1.1
+          "dauer": 1.15
         },
         {
           "wer": "jori",
           "ausdruck": "den_traenen_nah",
-          "von": "S07~Woelkchen"
+          "von": "S07~Woelkchen-0.3"
         },
         {
           "wer": "jori",
           "was": "drehen",
-          "richtung": 195,
-          "von": "S08",
-          "dauer": 0.5
+          "richtung": -150,
+          "von": "S08-0.05",
+          "dauer": 0.45
         },
         {
           "wer": "jori",
           "ausdruck": "entschlossen",
-          "von": "S08~Wintermarkt"
+          "von": "S08~Wintermarkt-0.5"
+        },
+        {
+          "wer": "jori",
+          "was": "drehen",
+          "richtung": -15,
+          "von": "S08~Wintermarkt-0.35",
+          "dauer": 0.4
+        },
+        {
+          "wer": "jori",
+          "was": "nicken",
+          "von": "S08~Wintermarkt+0.2",
+          "dauer": 0.6
         }
       ],
       "einstellungen": [
         {
           "kamera": {
-            "preset": "gross",
-            "ziel": "jori",
-            "bild_y": 0.36
+            "pos": [
+              -3.6,
+              1.0,
+              5.6
+            ],
+            "blick": [
+              -2.25,
+              0.85,
+              2.95
+            ],
+            "fov": 45,
+            "bewegung": "ranfahren",
+            "staerke": 0.3
           },
-          "notiz": "S07 nicht mal ein Wölkchen"
+          "notiz": "S07 Jori presst mit aller Kraft – nichts"
+        },
+        {
+          "von": "S07~Woelkchen-0.35",
+          "kamera": {
+            "pos": [
+              -2.65,
+              1.15,
+              4.75
+            ],
+            "blick": [
+              -2.25,
+              1.02,
+              2.95
+            ],
+            "fov": 42,
+            "bewegung": "leicht_ran"
+          },
+          "notiz": "… nicht mal ein Wölkchen: Tränen in den Augen"
         },
         {
           "von": "S08-0.05",
           "kamera": {
             "pos": [
-              -3.05,
-              1.45,
-              4.1
+              -2.75,
+              1.25,
+              4.6
             ],
             "blick": [
-              -3.2,
-              1.38,
-              1.19
+              -3.15,
+              1.05,
+              1.2
             ],
-            "fov": 48,
+            "fov": 44,
             "bewegung": "ranfahren",
-            "staerke": 0.4
+            "staerke": 0.3
           },
-          "notiz": "S08 Plakat groß und lesbar"
+          "notiz": "S08 das Plakat groß und lesbar, Jori schaut hin"
         },
         {
           "von": "S08~Wintermarkt-0.3",
           "kamera": {
-            "preset": "nah",
-            "ziel": "jori",
-            "abstand": 1.3,
-            "bild_y": 0.33
-          }
+            "pos": [
+              -1.8,
+              1.2,
+              5.0
+            ],
+            "blick": [
+              -2.25,
+              0.95,
+              2.95
+            ],
+            "fov": 40
+          },
+          "notiz": "… Jori dreht sich um: entschlossen"
         }
       ]
     },
     {
       "id": "uebung_nacht",
       "von": "S09-0.05",
-      "notiz": "S09–S12: jeden Abend üben unter der Laterne, brav mit Schal vor dem Mund – nur der Schal dampft.",
+      "notiz": "S09–S12: jeden Abend üben unter der Laterne, brav mit dem Schal vor dem Mund – nichts. Nur der Schal dampft (Hinweis auf das Ende).",
       "ort": {
         "name": "strasse_vorstadt",
         "hausfarben": [
+          "#3f88c5",
           "#f2c14e",
-          "#7fb3d5",
-          "#e9a7a0"
+          "#e07a5f"
         ],
         "tuerfarben": [
+          "#f2c14e",
           "#2a5bd7",
-          "#c0392b",
           "#2e8b57"
         ]
       },
@@ -944,11 +993,11 @@
       "figuren": {
         "jori": {
           "pos": [
-            -11.0,
+            -11.4,
             0,
-            3.0
+            3.3
           ],
-          "richtung": 20,
+          "richtung": 15,
           "ausdruck": "entschlossen"
         }
       },
@@ -956,13 +1005,19 @@
         {
           "wer": "jori",
           "was": "kraft_hauchen",
-          "von": "S09+0.2",
-          "dauer": 1.0
+          "von": "S09+0.1",
+          "dauer": 1.1
         },
         {
           "wer": "jori",
           "ausdruck": "stolz",
-          "von": "S09~brav"
+          "von": "S09~brav-0.1"
+        },
+        {
+          "wer": "jori",
+          "was": "nicken",
+          "von": "S09~brav",
+          "dauer": 0.8
         },
         {
           "wer": "jori",
@@ -985,23 +1040,23 @@
         {
           "wer": "jori",
           "ausdruck": "traurig",
-          "von": "S11-0.1"
+          "von": "S11-0.15"
         },
         {
           "wer": "jori",
           "ausdruck": "verwirrt",
-          "von": "S12"
+          "von": "S12+0.2"
         },
         {
           "wer": "jori",
           "was": "anschauen",
           "ziel": [
-            -10.75,
-            0.45,
-            3.8
+            -11.3,
+            0.85,
+            3.9
           ],
-          "von": "S12",
-          "dauer": 1.7
+          "von": "S12+0.1",
+          "dauer": 1.6
         }
       ],
       "effekte": [
@@ -1009,56 +1064,59 @@
           "typ": "atembild",
           "an": "jori.gesicht",
           "form": "dampf",
-          "von": "S10",
-          "bis": "S11",
-          "groesse": 0.3,
+          "von": "S12-0.05",
+          "bis": "S13-0.05",
+          "groesse": 0.6,
           "mund": [
             0,
-            -0.02,
-            0.27
+            -0.13,
+            0.09
           ],
-          "leuchten": 0.2
-        },
-        {
-          "typ": "atembild",
-          "an": "jori.gesicht",
-          "form": "dampf",
-          "von": "S12",
-          "bis": "S13",
-          "groesse": 0.4,
-          "mund": [
-            0,
-            -0.06,
-            0.27
-          ],
-          "leuchten": 0.2,
+          "leuchten": 0.6,
           "notiz": "der Schal dampft – Hinweis auf das Ende"
         }
       ],
       "einstellungen": [
         {
           "kamera": {
-            "preset": "halbtotale",
-            "ziel": "jori",
-            "abstand": 1.2,
+            "pos": [
+              -9.6,
+              0.55,
+              7.4
+            ],
+            "blick": [
+              -11.2,
+              2.3,
+              3.0
+            ],
+            "fov": 62,
             "bewegung": "kran_runter",
-            "staerke": 0.6
+            "staerke": 0.5
           },
           "uebergang": {
             "art": "schwarzblende",
             "dauer": 0.4
           },
-          "notiz": "S09 jeden Abend unter der Laterne"
+          "notiz": "S09 jeden Abend unter der Laterne, Sternenhimmel"
         },
         {
-          "von": "S09~brav",
+          "von": "S09~brav-0.1",
           "kamera": {
-            "preset": "gross",
-            "ziel": "jori",
-            "bild_y": 0.36,
-            "bewegung": "ranfahren"
+            "pos": [
+              -11.0,
+              1.2,
+              5.0
+            ],
+            "blick": [
+              -11.4,
+              1.05,
+              3.3
+            ],
+            "fov": 40,
+            "bewegung": "ranfahren",
+            "staerke": 0.3
           },
-          "notiz": "brav mit dem Schal vor dem Mund"
+          "notiz": "… brav mit dem Schal vor dem Mund (nickt stolz)"
         },
         {
           "von": "S10-0.05",
@@ -1088,6 +1146,7 @@
             "preset": "gross",
             "ziel": "jori",
             "bild_y": 0.36,
+            "abstand": 1.2,
             "bewegung": "schnell_ran"
           },
           "notiz": "Hah (3)"
@@ -1095,20 +1154,40 @@
         {
           "von": "S11-0.05",
           "kamera": {
-            "preset": "vogel",
-            "ziel": "jori"
+            "pos": [
+              -8.3,
+              5.2,
+              8.8
+            ],
+            "blick": [
+              -11.3,
+              0.7,
+              3.3
+            ],
+            "fov": 48,
+            "bewegung": "rausfahren",
+            "staerke": 0.4
           },
-          "notiz": "S11 Nichts."
+          "notiz": "S11 Nichts. – allein unter der Laterne"
         },
         {
           "von": "S12-0.05",
           "kamera": {
-            "preset": "detail",
-            "ziel": "jori.gesicht",
-            "bild_y": 0.42,
-            "bewegung": "ranfahren"
+            "pos": [
+              -10.9,
+              1.15,
+              4.45
+            ],
+            "blick": [
+              -11.35,
+              1.08,
+              3.35
+            ],
+            "fov": 40,
+            "bewegung": "ranfahren",
+            "staerke": 0.4
           },
-          "notiz": "S12 der Schal dampft"
+          "notiz": "S12 der Schal dampft ein bisschen"
         }
       ]
     },
