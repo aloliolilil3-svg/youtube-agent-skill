@@ -1,0 +1,414 @@
+#!/usr/bin/env python3
+"""Test für die Geräusch-Zeitpläne: studio/anim/toene.cjs (Drehbuch → Geräusche, Teppiche, Musik-Stimmung) und
+die Zuordnung studio/ton/zuordnung.json.
+
+Aufruf (im Repository-Ordner):  python3 studio/tests/test_toene.py
+
+Geprüft wird: Die Zuordnung deckt jeden Effekt und Übergang aus studio/anim/KATALOG.md ab (und entscheidet jede
+Aktion), nutzt nur die vereinbarten Geräusch-Namen; für die echten Drehbücher 008 und 009 (mit den echten
+Satzzeiten der Stimme) sind die Zeiten sortiert, im Film, halten die Abstände ein und sitzen auf den Ankern;
+die Korrektur-Datei <Drehbuch>.toene.json wirkt. Drehbücher laufen als Kopie in einem Temp-Ordner – die echten
+Dateien bleiben unberührt. Ohne node oder ohne studio/anim/node_modules (npm ci) werden die Film-Tests übersprungen.
+"""
+import json
+import math
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+STUDIO = Path(__file__).resolve().parents[1]
+ROOT = STUDIO.parent
+ANIM = STUDIO / "anim"
+TOENE = ANIM / "toene.cjs"
+ZUORDNUNG = STUDIO / "ton" / "zuordnung.json"
+KATALOG = ANIM / "KATALOG.md"
+DREHBUECHER = STUDIO / "drehbuecher"
+HAVE_NODE = bool(shutil.which("node")) and (ANIM / "node_modules" / "three").is_dir()
+
+# Fester Vertrag (gilt für geraeusche.py, musik.py, Mischer und toene.cjs)
+GERAEUSCHE = {"wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magie", "blitz_zing", "puff", "plopp",
+              "blasen", "platsch", "tropfen", "klirr", "kaelte", "rauch", "wind", "noten", "feuerwerk", "regenbogen",
+              "boing", "fallen", "plumps", "knall", "donner", "aufladen", "schockwelle", "strahl", "stein", "schweben",
+              "tuer", "tada", "hui", "wackeln", "herz", "zisch"}
+TEPPICHE = {"regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"}
+STIMMUNGEN = {"froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"}
+SPEKTAKEL = ("aura", "aufladen", "schockwelle", "strahl", "zahlen", "plus_eins", "zeitlupe", "explosion",
+             "verwandlung", "eis_zacken", "feuerstrahl", "tropfen_platzt")
+QUELLEN = re.compile(r"^(effekt|auto|aktion|uebergang|ortswechsel|kamera|licht|dazu):[a-z0-9_:]+@\S+$")
+
+# Echte Satzzeiten der Stimmen (tts.py) der fertigen Filme 008 und 009: (start, ende, text)
+ZEITEN = {
+    "008-moebel-haustier": {"dauer": 50.077, "saetze": [
+        (0.03, 1.34, "Mein Haustier ist ein Kühlschrank."),
+        (1.74, 4.523, "In dieser Stadt bekommt jedes Kind zum Geburtstag ein Haustier."),
+        (4.923, 6.252, "Aber es ist immer ein Möbelstück."),
+        (6.652, 8.745, "Mein bester Freund hat ein Sofa, das schnurrt."),
+        (9.145, 11.503, "Die Oma von nebenan geht mit ihrer Stehlampe Gassi."),
+        (11.903, 12.999, "Und ich habe Brummi bekommen."),
+        (13.399, 15.323, "Brummi hüpft wie ein Hund und wedelt mit der Tür."),
+        (15.723, 17.61, "Wenn ich ihn kraule, brummt er ganz zufrieden."),
+        (18.01, 20.585, "Doch am heißesten Tag des Jahres ist Brummi abgehauen."),
+        (20.985, 22.959, "Im Park ist er in den Ententeich gesprungen."),
+        (23.359, 26.068, "Jetzt ist der Teich gefroren und die Enten fahren Schlittschuh."),
+        (26.468, 28.002, "Im Supermarkt hat er sich verliebt."),
+        (28.402, 29.814, "Und zwar in eine Tiefkühltruhe."),
+        (30.214, 31.59, "Die hat leider nicht zurückgebrummt."),
+        (31.99, 34.597, "Dann hat er den Eiswagen quer über den Marktplatz gejagt."),
+        (34.997, 36.718, "Und alle Kinder mit ihren Möbeln hinterher."),
+        (37.118, 39.118, "Am Abend stand Brummi plötzlich vor unserer Tür."),
+        (39.518, 41.717, "Bis oben hin voller Eis, für die ganze Straße."),
+        (42.117, 43.709, "Auf einmal war Brummi der Held der Stadt."),
+        (44.109, 45.33, "Bezahlt hat natürlich Papa."),
+        (45.73, 48.328, "Meine kleine Schwester hat übrigens einen Toaster bekommen."),
+        (48.728, 49.977, "Und der ist gerade abgehauen."),
+    ]},
+    "009-schwerkraft-dienstag": {"dauer": 48.718, "saetze": [
+        (0.03, 1.614, "Dienstag um zehn, alle schweben."),
+        (2.014, 4.426, "In dieser Stadt fällt jeden Dienstag die Schwerkraft aus."),
+        (4.826, 6.756, "Eine Stunde lang fällt einfach nichts mehr runter."),
+        (7.156, 9.118, "Ich sitze gerade in Mathe, als es losgeht."),
+        (9.518, 11.682, "Erst schweben die Stifte, dann die Hefte, dann wir."),
+        (12.082, 14.808, "Unsere Lehrerin jagt die Hefte mit einem Schmetterlingsnetz."),
+        (15.208, 16.597, "Denn Mathe fällt leider nicht aus."),
+        (16.997, 19.454, "In der Pause schwebt mein Pausenbrot einfach davon."),
+        (19.854, 22.19, "Unser Schulhund paddelt hinterher, mitten durch die Luft."),
+        (22.59, 23.808, "Und natürlich hat er es geschnappt."),
+        (24.208, 26.367, "Beim Fußball schießt mein Freund den Ball nach oben."),
+        (26.767, 29.36, "Der Ball fliegt und fliegt und kommt einfach nicht mehr runter."),
+        (29.76, 31.791, "Dann pustet der Wind uns alle aus dem Schulhof."),
+        (32.191, 34.415, "Wie Seifenblasen treiben wir durch die ganze Stadt."),
+        (34.815, 38.259, "Ein Opa schwebt im Liegestuhl vorbei und liest ganz entspannt Zeitung."),
+        (38.659, 40.566, "Um Punkt elf ist die Schwerkraft wieder da."),
+        (40.966, 42.317, "Wir landen alle gleichzeitig."),
+        (42.717, 43.651, "Zum Glück im Schwimmbad."),
+        (44.051, 46.253, "Sogar die Lehrerin und der Hund mit meinem Brot."),
+        (46.653, 48.622, "Nächsten Dienstag komme ich gleich mit Schwimmbrille."),
+    ]},
+}
+
+
+def zuordnung():
+    return json.loads(ZUORDNUNG.read_text(encoding="utf-8"))
+
+
+def regeln(eintrag):
+    return [] if eintrag is None else eintrag if isinstance(eintrag, list) else [eintrag]
+
+
+def alle_regeln(z):
+    """(Ort in der Zuordnung, Regel) für jede Regel der Zuordnung."""
+    for teil in ("effekte", "aktionen", "uebergaenge", "kamera", "licht"):
+        for name, eintrag in z[teil].items():
+            for r in regeln(eintrag):
+                yield f"{teil}.{name}", r
+    yield "ortswechsel", z["ortswechsel"]
+    for name, o in z.get("orte", {}).items():
+        for k in ("wechsel", "teppich"):
+            if k in o:
+                yield f"orte.{name}.{k}", o[k]
+
+
+def katalog_abschnitt(titel):
+    text = KATALOG.read_text(encoding="utf-8")
+    teil = text.split(f"\n## {titel}\n", 1)[1]
+    return teil.split("\n## ", 1)[0]
+
+
+def katalog_tabelle(titel):
+    """Namen aus der ersten Tabelle eines KATALOG-Abschnitts (die Übersicht, nicht die Parameter-Tabellen)."""
+    namen, drin = [], False
+    for zeile in katalog_abschnitt(titel).splitlines():
+        if zeile.startswith("|"):
+            drin = True
+            m = re.match(r"^\| `([a-z0-9_]+)` \|", zeile)
+            if m:
+                namen.append(m.group(1))
+        elif drin:
+            break
+    return namen
+
+
+def anker_zeit(anker, saetze):
+    """Einfache Anker wie im Drehbuch (S03, S03+0.5, S03-0.3, S03.ende, start, Zahl) → Sekunden; sonst None."""
+    if anker == "start":
+        return 0.0
+    if re.fullmatch(r"-?\d+(\.\d+)?", anker):
+        return float(anker)
+    m = re.fullmatch(r"[Ss](\d{1,3})(\.ende|\.mitte)?([+-]\d+(\.\d+)?)?", anker)
+    if not m:
+        return None
+    start, ende, _ = saetze[int(m.group(1)) - 1]
+    basis = ende if m.group(2) == ".ende" else (start + ende) / 2 if m.group(2) == ".mitte" else start
+    return basis + (float(m.group(3)) if m.group(3) else 0.0)
+
+
+class ZuordnungTest(unittest.TestCase):
+    """Reine Datei-Prüfungen – laufen immer."""
+
+    def setUp(self):
+        self.z = zuordnung()
+
+    def test_jeder_effekt_aus_dem_katalog_ist_zugeordnet(self):
+        effekte = katalog_tabelle("Effekte")
+        self.assertGreater(len(effekte), 20, "Effekt-Tabelle in KATALOG.md nicht gefunden")
+        self.assertTrue({"bewegen", "funkeln", "platsch", "wind"} <= set(effekte))
+        self.assertNotIn("farbe", effekte, "nur die Übersicht, nicht die Parameter-Tabellen")
+        fehlen = [e for e in effekte if e not in self.z["effekte"]]
+        self.assertEqual(fehlen, [], f"Effekte ohne Eintrag in studio/ton/zuordnung.json: {fehlen}")
+
+    def test_jeder_uebergang_aus_dem_katalog_ist_zugeordnet(self):
+        uebergaenge = katalog_tabelle("Übergänge")
+        self.assertIn("weissblitz", uebergaenge)
+        self.assertEqual([u for u in uebergaenge if u not in self.z["uebergaenge"]], [])
+        self.assertIsNone(self.z["uebergaenge"]["schnitt"], "ein normaler Schnitt bekommt kein Geräusch")
+
+    def test_jede_aktion_aus_dem_katalog_ist_entschieden(self):
+        aktionen = re.findall(r"^#### `([a-z0-9_]+)`", katalog_abschnitt("Aktionen"), re.M)
+        self.assertGreater(len(aktionen), 50)
+        still = set(self.z["ohne_geraeusch"]["aktionen"])
+        offen = [a for a in aktionen if a not in self.z["aktionen"] and a not in still]
+        self.assertEqual(offen, [], f"Aktionen weder mit Geräusch noch in ohne_geraeusch: {offen}")
+        self.assertEqual(sorted(still & set(self.z["aktionen"])), [], "Aktion steht doppelt (mit und ohne Geräusch)")
+        for a in ("springen", "landen", "umfallen", "erscheinen", "schweben"):
+            self.assertIn(a, self.z["aktionen"])
+        for a in ("gehen_zu", "reden", "warten"):
+            self.assertIn(a, still)
+
+    def test_nur_vereinbarte_namen(self):
+        z = self.z
+        self.assertEqual(set(z["geraeusche"]), GERAEUSCHE)
+        self.assertEqual(set(z["teppiche"]), TEPPICHE)
+        self.assertEqual(set(z["stimmungen"]), STIMMUNGEN)
+        self.assertEqual(sorted(z["wichtigkeit"]), sorted(GERAEUSCHE), "wichtigkeit: jedes Geräusch genau einmal")
+        self.assertIn(z["musik"]["standard"], STIMMUNGEN)
+        rg = z["regeln"]   # Geschmacksregeln des Besitzers: nie lockerer als so
+        self.assertGreaterEqual(rg["abstand"], 0.6)
+        self.assertGreaterEqual(rg["gleich_abstand"], 1.2)
+        self.assertLessEqual(rg["vorlauf_max"], 0.15)
+        self.assertTrue(1 / 3.0 <= rg["pro_sekunde"] <= 1 / 2.0, "im Schnitt eins alle 2–3 s")
+        for g, o in z["geraeusche"].items():
+            self.assertTrue(0 <= o["vorlauf"] <= 0.15, f"{g}: vorlauf höchstens 0.15 s")
+            self.assertGreaterEqual(o.get("pause", 1.2), 1.2, f"{g}: pause mindestens 1.2 s")
+        anzahl = 0
+        for wo, r in alle_regeln(z):
+            if r is None:
+                continue
+            anzahl += 1
+            self.assertTrue(("geraeusch" in r) != ("teppich" in r), wo)
+            if "geraeusch" in r:
+                self.assertIn(r["geraeusch"], GERAEUSCHE, wo)
+            else:
+                self.assertIn(r["teppich"], TEPPICHE, wo)
+            self.assertTrue(0 < r.get("staerke", 0.5) <= 1, f"{wo}: staerke 0..1")
+            self.assertLessEqual(r.get("spielraum", 0), 1.0, wo)
+        self.assertGreater(anzahl, 80)
+
+    def test_wetter_wird_teppich_und_spektakel_ist_vorbereitet(self):
+        e = self.z["effekte"]
+        for effekt, teppich in (("regen", "regen_teppich"), ("schnee", "schnee_teppich"), ("wind", "wind_teppich")):
+            self.assertIn(teppich, [r.get("teppich") for r in regeln(e[effekt])], effekt)
+        for name in SPEKTAKEL:
+            self.assertTrue([r for r in regeln(e.get(name)) if r.get("geraeusch") in GERAEUSCHE], name)
+
+
+@unittest.skipUnless(HAVE_NODE, "node oder studio/anim/node_modules fehlen (cd studio/anim && npm ci)")
+class ToeneTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.z = zuordnung()
+        cls.max_spielraum = max(r.get("spielraum", 0) for _, r in alle_regeln(cls.z) if r)
+        cls.tmp = Path(tempfile.mkdtemp(prefix="toene-test-"))
+        cls.ergebnis = {}
+        for name in ZEITEN:
+            db, zeiten = cls.kopie(name)
+            r = cls.lauf(db, zeiten, cls.tmp / f"{name}.plan.json")
+            if r.returncode != 0:
+                raise AssertionError(f"toene.cjs {name}: {r.stdout}{r.stderr}")
+            cls.ergebnis[name] = json.loads((cls.tmp / f"{name}.plan.json").read_text(encoding="utf-8"))
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.tmp, ignore_errors=True)
+
+    @classmethod
+    def kopie(cls, name, ordner=None, aendern=None):
+        """Drehbuch + Satzzeiten als Kopie in einen (neuen) Ordner – ohne eine echte Korrektur-Datei."""
+        ordner = ordner or cls.tmp
+        ordner.mkdir(parents=True, exist_ok=True)
+        db = json.loads((DREHBUECHER / f"{name}.json").read_text(encoding="utf-8"))
+        if aendern:
+            aendern(db)
+        (ordner / f"{name}.json").write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
+        z = ZEITEN[name]
+        zeiten = {"saetze": [{"nr": i + 1, "text": t, "start": s, "ende": e} for i, (s, e, t) in enumerate(z["saetze"])],
+                  "dauer": z["dauer"]}
+        (ordner / f"{name}.zeiten.json").write_text(json.dumps(zeiten, ensure_ascii=False), encoding="utf-8")
+        return ordner / f"{name}.json", ordner / f"{name}.zeiten.json"
+
+    @staticmethod
+    def lauf(db, zeiten, out=None, *extra):
+        args = ["node", str(TOENE), "--drehbuch", str(db), "--zeiten", str(zeiten)]
+        args += ["--out", str(out)] if out else ["--liste"]
+        return subprocess.run(args + list(extra), cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
+                              timeout=180)
+
+    def pruefe_regeln(self, e, name):
+        z, rg = self.z, self.z["regeln"]
+        cues = e["cues"]
+        self.assertEqual(e["version"], 1)
+        dauer = math.ceil((ZEITEN[name]["dauer"] + 0.6) * 30 - 1e-6) / 30
+        self.assertAlmostEqual(e["dauer"], round(dauer, 3), places=3, msg="dauer = Filmlänge auf ganze Bilder")
+        self.assertIn(e["musik_vorschlag"], STIMMUNGEN | {"aus"})
+        zeiten = [c["t"] for c in cues]
+        self.assertEqual(zeiten, sorted(zeiten), "nicht sortiert")
+        for c in cues:
+            self.assertEqual(set(c), {"t", "geraeusch", "staerke", "quelle"})
+            self.assertIn(c["geraeusch"], GERAEUSCHE)
+            self.assertTrue(0 < c["staerke"] <= 1, c)
+            self.assertTrue(0 <= c["t"] <= e["dauer"] - rg["ende_frei"] + 1e-9, f"außerhalb des Films: {c}")
+            self.assertEqual(c["t"], round(c["t"], 3))
+            self.assertRegex(c["quelle"], QUELLEN)
+        for a, b in zip(cues, cues[1:]):
+            self.assertGreaterEqual(b["t"] - a["t"], max(0.6, rg["abstand"]) - 1e-6, f"zu dicht: {a} / {b}")
+        for i, a in enumerate(cues):
+            pause = max(1.2, rg["gleich_abstand"], z["geraeusche"][a["geraeusch"]].get("pause", 0))
+            for b in cues[i + 1:]:
+                if b["geraeusch"] == a["geraeusch"]:
+                    self.assertGreaterEqual(b["t"] - a["t"], pause - 1e-6, f"gleiches Geräusch zu nah: {a} / {b}")
+        n = rg["fenster_max"]
+        for i in range(len(zeiten) - n):
+            self.assertGreaterEqual(zeiten[i + n] - zeiten[i], rg["fenster"] - 1e-6, f"mehr als {n} in {rg['fenster']} s")
+        for t in e["teppiche"]:
+            self.assertEqual(set(t), {"von", "bis", "geraeusch", "staerke", "quelle"})
+            self.assertIn(t["geraeusch"], TEPPICHE)
+            self.assertTrue(0 <= t["von"] < t["bis"] <= e["dauer"], t)
+            self.assertTrue(0 < t["staerke"] <= 1, t)
+
+    def test_echte_filme_halten_die_regeln_ein(self):
+        for name, e in self.ergebnis.items():
+            with self.subTest(film=name):
+                self.pruefe_regeln(e, name)
+                schnitt = e["dauer"] / len(e["cues"])
+                self.assertTrue(2.0 <= schnitt <= 3.0, f"{name}: im Schnitt eins alle {schnitt:.2f} s (soll 2–3 s)")
+
+    def test_zeiten_sitzen_auf_den_ankern_des_drehbuchs(self):
+        """Effekt-Geräusche: höchstens 0.15 s vor dem Anker (Vorlauf), höchstens Spielraum danach."""
+        for name, e in self.ergebnis.items():
+            saetze = ZEITEN[name]["saetze"]
+            geprueft = 0
+            for c in e["cues"]:
+                m = re.fullmatch(r"effekt:[a-z_]+@(.+)", c["quelle"])
+                soll = anker_zeit(m.group(1), saetze) if m else None
+                if soll is None:
+                    continue
+                geprueft += 1
+                self.assertGreaterEqual(c["t"], round(soll - 0.15, 3) - 1e-6, f"{name}: zu früh {c} (Anker {soll:.3f} s)")
+                self.assertLessEqual(c["t"], soll + self.max_spielraum + 1e-6, f"{name}: zu spät {c}")
+            self.assertGreaterEqual(geprueft, 5, name)
+        # genau: Platsch in 008 bei S10+1.9 (20.985 + 1.9) minus Vorlauf 0.05 s
+        platsch = [c for c in self.ergebnis["008-moebel-haustier"]["cues"] if c["quelle"] == "effekt:platsch@S10+1.9"]
+        self.assertEqual(len(platsch), 1)
+        self.assertAlmostEqual(platsch[0]["t"], 20.985 + 1.9 - self.z["geraeusche"]["platsch"]["vorlauf"], places=3)
+
+    def test_wichtige_momente_sind_drin(self):
+        cues008 = {(c["geraeusch"], c["quelle"]) for c in self.ergebnis["008-moebel-haustier"]["cues"]}
+        self.assertIn(("feuerwerk", "effekt:feuerwerk@S19"), cues008)
+        self.assertIn(("blitz_zing", "uebergang:weissblitz@S03"), cues008)
+        g009 = [c["geraeusch"] for c in self.ergebnis["009-schwerkraft-dienstag"]["cues"]]
+        self.assertIn("platsch", g009)   # alle landen gleichzeitig im Schwimmbad
+        self.assertIn("hui", g009)       # die Kinder schweben los
+        self.assertLess(self.ergebnis["009-schwerkraft-dienstag"]["cues"][0]["t"], 1.0, "Hook ohne Geräusch")
+        self.assertNotIn("uebergang:schnitt", " ".join(c["quelle"] for c in self.ergebnis["008-moebel-haustier"]["cues"]))
+
+    def test_gleiches_ergebnis_bei_jedem_lauf(self):
+        name = "009-schwerkraft-dienstag"
+        db, zeiten = self.tmp / f"{name}.json", self.tmp / f"{name}.zeiten.json"
+        r = self.lauf(db, zeiten, self.tmp / "nochmal.json")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual((self.tmp / "nochmal.json").read_bytes(), (self.tmp / f"{name}.plan.json").read_bytes())
+
+    def test_korrektur_datei(self):
+        name = "008-moebel-haustier"
+        ordner = self.tmp / "korrektur"
+        db, zeiten = self.kopie(name, ordner)
+        korrektur = {"aus": ["effekt:platsch@S10+1.9", "wusch*"],
+                     "dazu": [{"zeit": "S05+0.3", "geraeusch": "pling", "staerke": 0.8},
+                              {"von": "S12", "bis": "S14", "geraeusch": "regen_teppich", "staerke": 0.4}],
+                     "musik": "gemuetlich"}
+        (ordner / f"{name}.toene.json").write_text(json.dumps(korrektur), encoding="utf-8")
+        r = self.lauf(db, zeiten, ordner / "plan.json")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("Korrektur:", r.stdout)
+        e = json.loads((ordner / "plan.json").read_text(encoding="utf-8"))
+        self.pruefe_regeln(e, name)
+        self.assertNotIn("effekt:platsch@S10+1.9", [c["quelle"] for c in e["cues"]])
+        self.assertEqual([c for c in e["cues"] if c["geraeusch"].startswith("wusch")], [])
+        dazu = [c for c in e["cues"] if c["quelle"].startswith("dazu:")]
+        self.assertEqual(dazu, [{"t": 9.445, "geraeusch": "pling", "staerke": 0.8, "quelle": "dazu:pling@S05+0.3"}])
+        self.assertIn({"von": 26.468, "bis": 30.214, "geraeusch": "regen_teppich", "staerke": 0.4,
+                       "quelle": "dazu:regen_teppich@S12"}, e["teppiche"])
+        self.assertEqual(e["musik_vorschlag"], "gemuetlich")
+        # ohne Korrektur: wie das normale Ergebnis
+        r = self.lauf(db, zeiten, ordner / "ohne.json", "--ohne-korrektur")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(json.loads((ordner / "ohne.json").read_text(encoding="utf-8")), self.ergebnis[name])
+        # Musik ganz aus
+        (ordner / f"{name}.toene.json").write_text(json.dumps({"musik": "aus"}), encoding="utf-8")
+        self.assertEqual(self.lauf(db, zeiten, ordner / "aus.json").returncode, 0)
+        self.assertEqual(json.loads((ordner / "aus.json").read_text(encoding="utf-8"))["musik_vorschlag"], "aus")
+
+    def test_falsche_korrektur_gibt_klare_fehler(self):
+        name = "008-moebel-haustier"
+        ordner = self.tmp / "falsch"
+        db, zeiten = self.kopie(name, ordner)
+        faelle = [({"dazu": [{"zeit": "S05", "geraeusch": "bumm"}]}, "kein vereinbartes Geräusch"),
+                  ({"dazu": [{"zeit": "S99", "geraeusch": "pling"}]}, "Satz 99 gibt es nicht"),
+                  ({"musik": "rock"}, "Stimmung"),
+                  ({"aus": "wusch"}, "Liste von Mustern"),
+                  ({"lauter": 2}, "unbekanntes Feld"),
+                  ({"dazu": [{"von": "S03", "geraeusch": "regen_teppich"}]}, "braucht \"von\" und \"bis\"")]
+        for inhalt, text in faelle:
+            with self.subTest(korrektur=inhalt):
+                (ordner / f"{name}.toene.json").write_text(json.dumps(inhalt), encoding="utf-8")
+                r = self.lauf(db, zeiten, ordner / "plan.json")
+                self.assertEqual(r.returncode, 1, r.stdout)
+                self.assertIn("Korrektur-Datei", r.stderr)
+                self.assertIn(text, r.stderr)
+
+    def test_wetter_wird_teppich_ueber_von_bis(self):
+        name = "008-moebel-haustier"
+
+        def wetter(db):
+            szenen = {s["id"]: s for s in db["szenen"]}
+            szenen["hitze"].setdefault("effekte", []).append({"typ": "regen", "von": "S09", "bis": "S10"})
+            szenen["held"].setdefault("effekte", []).append({"typ": "schnee", "von": "S19"})   # länger als die Szene
+
+        db, zeiten = self.kopie(name, self.tmp / "wetter", wetter)
+        r = self.lauf(db, zeiten, self.tmp / "wetter" / "plan.json")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        e = json.loads((self.tmp / "wetter" / "plan.json").read_text(encoding="utf-8"))
+        self.pruefe_regeln(e, name)
+        teppiche = {(t["geraeusch"], t["von"], t["bis"]) for t in e["teppiche"]}
+        self.assertIn(("regen_teppich", 18.01, 20.985), teppiche)
+        self.assertIn(("schnee_teppich", 42.117, 44.109), teppiche, "Schnee endet mit seiner Szene (S20)")
+
+    def test_aufruf(self):
+        r = subprocess.run(["node", str(TOENE), "--hilfe"], cwd=ROOT, capture_output=True, text=True, timeout=60)
+        self.assertEqual(r.returncode, 0)
+        self.assertIn("--drehbuch", r.stdout)
+        r = subprocess.run(["node", str(TOENE), "--drehbuch", "x.json"], cwd=ROOT, capture_output=True, text=True,
+                           timeout=60)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("--out", r.stderr)
+        name = "008-moebel-haustier"
+        r = self.lauf(self.tmp / f"{name}.json", self.tmp / f"{name}.zeiten.json")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("Weggelassen", r.stdout)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

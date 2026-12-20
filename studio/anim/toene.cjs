@@ -4,7 +4,7 @@
 // auf und berechnet die Bewegungen) und schreibt, wann welches EIGENE Geräusch kommt – passend zu den
 // Bildern des gerenderten Films. Die Klänge selbst erzeugt studio/ton/geraeusche.py (nichts Fremdes).
 //
-//   node studio/anim/toene.cjs --drehbuch D.json --zeiten Z.json --out toene.json [--nachlauf SEK]
+//   node studio/anim/toene.cjs --drehbuch D.json --zeiten Z.json --out work/NNN-name.ton.json [--nachlauf SEK]
 //        [--fps N] [--zuordnung DATEI] [--ohne-korrektur] [--liste]
 //
 // Ausgabe (JSON, sortiert, Zeiten auf ms gerundet):
@@ -64,7 +64,7 @@ const clamp = (x, a, b) => (x < a ? a : x > b ? b : x);
 const HILFE = `Geräusche zum Film (Drehbuch → Zeitplan für eigene Geräusche, Teppiche und Musik-Stimmung)
 
 Aufruf:
-  node studio/anim/toene.cjs --drehbuch DATEI --zeiten DATEI --out TOENE.json [Optionen]
+  node studio/anim/toene.cjs --drehbuch DATEI --zeiten DATEI --out work/NNN-name.ton.json [Optionen]
 
 Optionen:
   --drehbuch DATEI   Drehbuch (studio/drehbuecher/NNN-name.json) – dasselbe wie beim Rendern
@@ -110,6 +110,9 @@ function argumente(argv) {
   if (!a.drehbuch) fehler('--drehbuch fehlt. Hilfe: node studio/anim/toene.cjs --hilfe');
   if (!a.out && !a.liste) fehler('--out DATEI.json fehlt (oder --liste zum Anschauen).');
   if (a.out && !/\.json$/i.test(a.out)) fehler('--out muss auf .json enden.');
+  if (a.out && [a.drehbuch, korrekturPfad(a.drehbuch)].some((p) => path.resolve(p) === path.resolve(a.out))) {
+    fehler(`--out ${a.out} würde das Drehbuch oder seine Korrektur-Datei überschreiben – bitte einen anderen Namen wählen (z. B. work/NNN-name.ton.json).`);
+  }
   return a;
 }
 
@@ -253,11 +256,13 @@ function momentZeit(zeit, ev) {
 }
 
 // ---------------------------------------------------------------- Kandidaten aus dem Drehbuch
-function sammle(plan, db, Z, ablauf, mod, dauer) {
+function sammle(plan, db, Z, ablauf, mod) {
   const kand = [];      // {sichtbar, grenze, g, staerke, quelle}
   const teppiche = [];  // {von, bis, g, staerke, quelle, mindestens}
   const fehlt = new Set();
   const regs = mod.registry;
+  const still = new Set(((Z.ohne_geraeusch || {}).aktionen) || []);
+  const aktionBekannt = (name) => { if (!(name in Z.aktionen) && !still.has(name)) fehlt.add(`Aktion „${name}“`); return name in Z.aktionen; };
 
   const neu = (regel, sichtbar, grenze, werte, quelle, s) => {
     if (regel.teppich) return;
@@ -314,7 +319,7 @@ function sammle(plan, db, Z, ablauf, mod, dauer) {
         const weg = Math.hypot((en.x ?? 0) - (st.x ?? 0), (en.y ?? 0) - (st.y ?? 0), (en.z ?? 0) - (st.z ?? 0));
         const werte = { ...params, koerper, weg, tempo: weg / Math.max(0.05, seg.bis - seg.von), fallhoehe: Math.max(0, (st.y || 0) - (en.y || 0)), steigen: (en.y || 0) - (st.y || 0) };
         const anker = ankerText(db, seg.pfad);
-        if (roh.was && seg.name in Z.aktionen) {
+        if (roh.was && aktionBekannt(seg.name)) {
           anwenden(Z.aktionen[seg.name], { von: seg.von, bis: seg.bis, werte, momente: bewegungsMomente(seg) }, `aktion:${seg.name}:${wer}@${anker}`, s);
         }
         for (const ef of (seg.plan && seg.plan.effekte) || []) {
@@ -323,13 +328,13 @@ function sammle(plan, db, Z, ablauf, mod, dauer) {
           const typ = regs.kanonisch('effekte', ef.typ);
           if (!(typ in Z.effekte)) { fehlt.add(`Effekt „${typ}“`); continue; }
           const von = seg.von + ef.zeit;
-          anwenden(Z.effekte[typ], { von, bis: von + (ef.dauer || 0.9), werte: R_mitStandards(mod, e) }, `auto:${typ}:${wer}@${anker}`, s);
+          anwenden(Z.effekte[typ], { von, bis: von + (ef.dauer || 0.9), werte: standardWerte(e) }, `auto:${typ}:${wer}@${anker}`, s);
         }
       }
       for (const g of f.gesten) {
         const roh = aktionRoh(g.pfad);
         if (roh.was == null || regs.kanonisch('aktionen', roh.was) !== g.name) continue;   // z. B. „nehmen“ beim Empfänger
-        if (!(g.name in Z.aktionen)) continue;
+        if (!aktionBekannt(g.name)) continue;
         anwenden(Z.aktionen[g.name], { von: g.von, bis: g.bis, werte: { ...g.params, koerper } }, `aktion:${g.name}:${wer}@${ankerText(db, g.pfad)}`, s);
       }
     }
@@ -388,7 +393,7 @@ function lichtAmEnde(s) {
 }
 
 /** Standard-Parameter eines Effekts (automatische Effekte haben keine eigenen – wie im Browser). */
-function R_mitStandards(mod, e) {
+function standardWerte(e) {
   const out = {};
   for (const [n, spec] of Object.entries(e.parameter || {})) if (spec.standard !== undefined && typeof spec.standard !== 'function') out[n] = spec.standard;
   return out;
@@ -600,7 +605,7 @@ async function berechneToene(a) {
   const kp = korrekturPfad(a.drehbuch);
   const korrektur = !a.ohneKorrektur && fs.existsSync(kp) ? ladeKorrektur(kp, mod, zeiten, dauer, Z) : null;
 
-  const { kand, teppiche, fehlt } = sammle(plan, db, Z, ablauf, mod, dauer);
+  const { kand, teppiche, fehlt } = sammle(plan, db, Z, ablauf, mod);
   const vmax = Z.regeln.vorlauf_max;
   const wegMit = (x) => korrektur && korrektur.aus.find((m) => m.re.test(x.quelle) || m.re.test(x.g));
   const gestrichen = [];

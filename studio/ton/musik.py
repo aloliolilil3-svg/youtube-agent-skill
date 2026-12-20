@@ -1497,3 +1497,243 @@ def schreibe_wav(pfad, ton: np.ndarray):
 
 def zahl_de(x: float, stellen: int = 1) -> str:
     return f"{x:.{stellen}f}".replace(".", ",")
+
+
+# ------------------------------------------------------------------------------------------------ Bild zum Prüfen
+FARBEN = {"melodie": (235, 92, 70), "doppel": (245, 170, 140), "bass": (70, 125, 225), "flaeche": (110, 190, 120),
+          "akkord": (80, 175, 165), "arpeggio": (175, 125, 215), "glanz": (235, 200, 80)}
+TEIL_NAMEN = {"intro": "Vorspiel", "A": "A", "B": "B", "zwischen": "Zwischen", "anhang": "Anhang", "kurz": "kurz",
+              "schluss": "Schluss"}
+
+
+def _akkord_name(p: Plan, stufe: int) -> str:
+    skala = MODI[p.modus]
+    terz = (skala[(stufe + 2) % 7] - skala[stufe]) % 12
+    quinte = (skala[(stufe + 4) % 7] - skala[stufe]) % 12
+    roem = ("I", "II", "III", "IV", "V", "VI", "VII")[stufe]
+    return roem.lower() + "°" if quinte == 6 else (roem if terz == 4 else roem.lower())
+
+
+def _farbskala(u: np.ndarray) -> np.ndarray:
+    stops = np.array([0.0, 0.25, 0.5, 0.75, 1.0])
+    farben = np.array([(8, 8, 16), (45, 18, 95), (175, 45, 100), (250, 140, 45), (255, 248, 190)], dtype=float)
+    u = np.clip(u, 0, 1)
+    return np.stack([np.interp(u, stops, farben[:, k]) for k in range(3)], axis=-1).astype(np.uint8)
+
+
+def zeichne_bild(pfad, p: Plan, ton: np.ndarray):
+    """PNG zum Prüfen: Spektrogramm (mit Sprachbereich 1–4 kHz), Klavierrolle mit Takten/Akkorden, Schlagzeug,
+    Lautheit (3 s und 0,4 s) und Spitzen."""
+    from PIL import Image, ImageDraw, ImageFont
+
+    def schrift(groesse):
+        try:
+            return ImageFont.load_default(size=groesse)
+        except TypeError:  # altes Pillow
+            return ImageFont.load_default()
+
+    f_klein, f_mittel = schrift(12), schrift(15)
+    breite, links, rechts = 1500, 64, 16
+    w = breite - links - rechts
+    h_kopf, h_spek, h_rolle, h_trommel, h_laut = 54, 260, 380, 96, 150
+    hoehe = h_kopf + h_spek + h_rolle + h_trommel + h_laut + 5 * 10
+    img = Image.new("RGB", (breite, hoehe), (250, 250, 247))
+    d = ImageDraw.Draw(img, "RGBA")
+    dauer = len(ton) / RATE
+
+    def x_von(t):
+        return links + w * t / dauer
+
+    # Kopf
+    lk, sp = lautheit(ton), echte_spitze(ton)
+    d.text((links, 8), f"Musik „{p.stimmung}“ · Seed „{p.seed}“ · {zahl_de(dauer, 2)} s", fill=(20, 20, 20),
+           font=f_mittel)
+    teile = " ".join(TEIL_NAMEN[t.teil][0] if t.teil != "zwischen" else "Z" for t in p.takte)
+    d.text((links, 30), f"{zahl_de(p.tempo)} BPM · {p.tonart} · {len(p.takte)} Takte ({teile}) · Melodie: "
+                        f"{p.melodie_instrument} · {zahl_de(lk)} LUFS · Spitze {zahl_de(sp)} dBFS · Ausklang "
+                        f"{zahl_de(p.ausklang)} s", fill=(60, 60, 60), font=f_klein)
+
+    # Spektrogramm (log. Frequenz 40 Hz – 16 kHz)
+    y0 = h_kopf + 10
+    mono = ton.astype(np.float64).mean(axis=1)
+    fen = 4096
+    mitte = ((np.arange(w) + 0.5) * len(mono) / w).astype(int)
+    pad = np.concatenate([np.zeros(fen // 2), mono, np.zeros(fen // 2)])
+    rahmen = np.stack([pad[m:m + fen] for m in mitte]) * np.hanning(fen)
+    mag = 20 * np.log10(np.abs(np.fft.rfft(rahmen, axis=1)) / (fen / 4) + 1e-9)
+    fmin, fmax = 40.0, 16000.0
+    zeilen = fmin * (fmax / fmin) ** (1 - np.arange(h_spek) / (h_spek - 1))
+    bins = zeilen * fen / RATE
+    lo_bin = np.floor(bins).astype(int)
+    frac = bins - lo_bin
+    spek = mag[:, lo_bin] * (1 - frac) + mag[:, np.minimum(lo_bin + 1, mag.shape[1] - 1)] * frac  # (w, h)
+    oben = spek.max()
+    farben = _farbskala((spek.T - (oben - 80)) / 80)
+    img.paste(Image.fromarray(farben, "RGB"), (links, y0))
+    for fr, name in ((100, "100"), (1000, "1k"), (4000, "4k"), (10000, "10k")):
+        yy = y0 + (h_spek - 1) * (1 - math.log(fr / fmin) / math.log(fmax / fmin))
+        d.line([(links, yy), (links + w, yy)], fill=(255, 255, 255, 90 if fr in (1000, 4000) else 40),
+               width=1)
+        d.text((8, yy - 7), f"{name} Hz", fill=(60, 60, 60), font=f_klein)
+    d.text((links + 6, y0 + 4), "Spektrogramm (Linien bei 1 und 4 kHz: Sprachbereich)", fill=(255, 255, 255),
+           font=f_klein)
+
+    # Klavierrolle
+    y1 = y0 + h_spek + 10
+    d.rectangle([links, y1, links + w, y1 + h_rolle], fill=(255, 255, 255), outline=(200, 200, 200))
+    tonhoehen = [n.ton for n in p.noten if n.rolle != "schlagzeug"]
+    t_lo, t_hi = min(tonhoehen) - 2, max(tonhoehen) + 2
+    oben_rand = 22
+
+    def y_ton(m):
+        return y1 + oben_rand + (h_rolle - oben_rand - 4) * (1 - (m - t_lo) / (t_hi - t_lo))
+
+    for m in range(t_lo, t_hi + 1):
+        if m % 12 == 0:
+            d.line([(links, y_ton(m)), (links + w, y_ton(m))], fill=(225, 225, 235), width=1)
+            d.text((8, y_ton(m) - 7), f"C{m // 12 - 1}", fill=(90, 90, 90), font=f_klein)
+    teil_vor = None
+    for t in p.takte:
+        x = x_von(t.start)
+        neu_teil = t.teil != teil_vor or (t.phrase >= 0 and t.nr and p.takte[t.nr - 1].phrase != t.phrase)
+        d.line([(x, y1), (x, y1 + h_rolle)], fill=(120, 120, 140) if neu_teil else (215, 215, 222),
+               width=2 if neu_teil else 1)
+        namen = "/".join(_akkord_name(p, s) for _s, s in t.akkorde)
+        d.text((x + 3, y1 + 4), namen, fill=(40, 40, 90), font=f_klein)
+        if t.teil != teil_vor:
+            d.text((x + 3, y1 + h_rolle - 16), TEIL_NAMEN[t.teil], fill=(120, 60, 60), font=f_klein)
+        teil_vor = t.teil
+    reihen = sorted(FARBEN, key=lambda r: ("flaeche", "akkord", "bass", "arpeggio", "glanz", "doppel",
+                                           "melodie").index(r))
+    for rolle in reihen:
+        for n in p.noten:
+            if n.rolle != rolle:
+                continue
+            xa, xb = x_von(n.zeit), x_von(min(dauer, n.zeit + n.laenge))
+            yy = y_ton(n.ton)
+            dicke = 3 if rolle in ("melodie", "doppel") else 2
+            alpha = 110 if rolle in ("flaeche", "akkord") else 230
+            d.rectangle([xa, yy - dicke, max(xa + 2, xb), yy + dicke], fill=FARBEN[rolle] + (alpha,))
+    lx = links + w - 520
+    for k, rolle in enumerate(("melodie", "doppel", "bass", "flaeche", "akkord", "arpeggio", "glanz")):
+        d.rectangle([lx + k * 74, y1 + h_rolle - 14, lx + k * 74 + 10, y1 + h_rolle - 6], fill=FARBEN[rolle])
+        d.text((lx + k * 74 + 14, y1 + h_rolle - 17), rolle, fill=(60, 60, 60), font=f_klein)
+
+    # Schlagzeug
+    y2 = y1 + h_rolle + 10
+    d.rectangle([links, y2, links + w, y2 + h_trommel], fill=(255, 255, 255), outline=(200, 200, 200))
+    instr = [i for i in TROMMELN if any(n.instrument == i for n in p.noten)]
+    for k, inst in enumerate(instr):
+        yy = y2 + 8 + k * ((h_trommel - 16) / max(1, len(instr) - 1) if len(instr) > 1 else 0)
+        d.text((8, yy - 7), inst, fill=(90, 90, 90), font=f_klein)
+        for n in p.noten:
+            if n.instrument == inst:
+                x = x_von(n.zeit)
+                a = 0.3 + 0.7 * min(1.0, n.staerke / 0.6)
+                d.line([(x, yy - 5), (x, yy + 5)], fill=(60, 60, 60, int(255 * min(1.0, a))), width=2)
+    for t in p.takte:
+        d.line([(x_von(t.start), y2), (x_von(t.start), y2 + h_trommel)], fill=(200, 200, 215, 120), width=1)
+
+    # Lautheit und Spitzen
+    y3 = y2 + h_trommel + 10
+    d.rectangle([links, y3, links + w, y3 + h_laut], fill=(255, 255, 255), outline=(200, 200, 200))
+    db_lo, db_hi = -45.0, 0.0
+
+    def y_db(v):
+        return y3 + h_laut * (1 - (min(db_hi, max(db_lo, v)) - db_lo) / (db_hi - db_lo))
+
+    for v, name, farbe in ((-3, "-3 dBFS", (220, 60, 60)), (-20, "-20 LUFS", (60, 120, 60)),
+                           (-30, "-30", (190, 190, 190))):
+        d.line([(links, y_db(v)), (links + w, y_db(v))], fill=farbe + (160,), width=1)
+        d.text((8, y_db(v) - 7), name, fill=farbe, font=f_klein)
+    blk = int(0.05 * RATE)
+    nb = len(ton) // blk
+    if nb:
+        spitzen = 20 * np.log10(np.abs(ton[:nb * blk]).reshape(nb, blk, 2).max(axis=(1, 2)) + 1e-9)
+        d.line([(x_von((i + 0.5) * 0.05), y_db(v)) for i, v in enumerate(spitzen)], fill=(220, 120, 120), width=1)
+    for fenster, farbe in ((0.4, (120, 170, 230)), (3.0, (30, 90, 30))):
+        werte = kurzzeit_lautheit(ton, fenster, 0.1)
+        if len(werte) > 1:
+            d.line([(x_von(fenster + i * 0.1), y_db(v)) for i, v in enumerate(werte)], fill=farbe,
+                   width=2 if fenster > 1 else 1)
+    d.text((links + 6, y3 + 4), "Lautheit 3 s (dunkelgrün), 0,4 s (blau), Spitzen je 50 ms (rot)",
+           fill=(60, 60, 60), font=f_klein)
+    for s in range(0, int(dauer) + 1, 5 if dauer > 20 else 1):
+        d.text((x_von(s) - 6, y3 + h_laut + 2), f"{s} s", fill=(90, 90, 90), font=f_klein)
+    img = img.crop((0, 0, breite, y3 + h_laut + 18))
+    img.save(str(pfad))
+
+
+# ------------------------------------------------------------------------------------------------ Aufruf
+class Parser(argparse.ArgumentParser):
+    def format_usage(self) -> str:
+        return super().format_usage().replace("usage:", "Aufruf:", 1)
+
+    def format_help(self) -> str:
+        text = super().format_help().replace("usage:", "Aufruf:", 1)
+        return text.replace("\noptions:\n", "\nOptionen:\n").replace("\noptional arguments:\n", "\nOptionen:\n")
+
+    def error(self, message: str) -> None:
+        self.print_usage(sys.stderr)
+        print(f"Fehler: {message}", file=sys.stderr)
+        sys.exit(2)
+
+
+def main(argv=None) -> int:
+    ap = Parser(description="Erzeugt eigene Hintergrundmusik (kein fremder Ton): Noten, Instrumente und Mischung "
+                            "kommen aus diesem Code. Gleiche Stimmung + Dauer + Seed = gleiche Musik.",
+                formatter_class=argparse.RawDescriptionHelpFormatter, add_help=False,
+                epilog="Beispiele:\n"
+                       "  python3 studio/ton/musik.py --liste\n"
+                       "  python3 studio/ton/musik.py --stimmung froehlich --dauer 45.2 --seed 008-moebel-haustier "
+                       "--out work/008-musik.wav\n"
+                       "  python3 studio/ton/musik.py --stimmung weltraum --dauer 30 --seed test --bild musik.png\n"
+                       "Ergebnis: WAV 16 Bit, Stereo, 48000 Hz, genau --dauer Sekunden, etwa -20 LUFS, Spitzen "
+                       "höchstens -3 dBFS;\nam Ende klingt der Schlussakkord aus (in den letzten 1,5 s "
+                       "ausgeblendet).")
+    ap.add_argument("-h", "--help", action="help", help="diese Hilfe anzeigen und beenden")
+    ap.add_argument("--liste", action="store_true", help="alle Stimmungen zeigen")
+    ap.add_argument("--stimmung", metavar="NAME", help="eine von: " + ", ".join(NAMEN))
+    ap.add_argument("--dauer", type=float, metavar="SEK", help=f"Länge in Sekunden (über 0 bis {MAX_DAUER:g})")
+    ap.add_argument("--seed", default=STANDARD_SEED, metavar="TEXT",
+                    help=f"beliebiger Text, z. B. die Geschichte (Standard: {STANDARD_SEED})")
+    ap.add_argument("--out", type=Path, metavar="X.wav", help="Musik als WAV speichern")
+    ap.add_argument("--bild", type=Path, metavar="OUT.png",
+                    help="Prüfbild: Spektrogramm, Noten (Klavierrolle), Schlagzeug, Lautheit")
+    a = ap.parse_args(argv)
+    if a.liste:
+        for name, st in STIMMUNGEN.items():
+            print(f"{name:14s} {st['tempo'][0]}–{st['tempo'][1]} BPM  {st['text']}")
+        return 0
+    if not a.stimmung or a.dauer is None or not (a.out or a.bild):
+        ap.error("bitte --stimmung, --dauer und --out und/oder --bild angeben (oder --liste)")
+    if a.stimmung not in STIMMUNGEN:
+        ap.error(f"unbekannte Stimmung „{a.stimmung}“ – möglich: {', '.join(NAMEN)}")
+    if not math.isfinite(a.dauer) or not 0 < a.dauer <= MAX_DAUER:
+        ap.error(f"--dauer {a.dauer:g} geht nicht – erlaubt: über 0 bis {MAX_DAUER:g} Sekunden")
+    if a.out and a.out.suffix.lower() != ".wav":
+        ap.error(f"--out {a.out}: bitte eine .wav-Datei angeben")
+    if a.bild and a.bild.suffix.lower() != ".png":
+        ap.error(f"--bild {a.bild}: bitte eine .png-Datei angeben")
+    start = time.time()
+    p = plan(a.stimmung, a.dauer, a.seed)
+    ton = np.ascontiguousarray(_rendern(p), dtype=np.float32)
+    try:
+        if a.out:
+            a.out.parent.mkdir(parents=True, exist_ok=True)
+            schreibe_wav(a.out, ton)
+        if a.bild:
+            a.bild.parent.mkdir(parents=True, exist_ok=True)
+            zeichne_bild(a.bild, p, ton)
+    except OSError as e:
+        print(f"Fehler: Datei nicht schreibbar ({e}).", file=sys.stderr)
+        return 1
+    ziele = " + ".join(str(x) for x in (a.out, a.bild) if x)
+    print(f"Fertig: {ziele} ({zahl_de(len(ton) / RATE, 2)} s, {a.stimmung}, {zahl_de(p.tempo)} BPM, {p.tonart}, "
+          f"{len(p.takte)} Takte, {zahl_de(lautheit(ton))} LUFS, Spitze {zahl_de(echte_spitze(ton))} dBFS, "
+          f"{zahl_de(time.time() - start)} s gerechnet)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
