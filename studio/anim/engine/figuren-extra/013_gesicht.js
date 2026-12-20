@@ -1,5 +1,5 @@
 // Gesichter für Film 013 „In dieser Stadt wird alles lebendig, was du zeichnest“ (auch sonst nutzbar):
-//   Ausdrücke  „baff“ (übertriebenes Staunen), „enttaeuscht“ (Mund noch offen, leerer Blick), „besorgt“,
+//   Ausdrücke  „baff“ (übertriebenes Staunen), „enttaeuscht“ (Mund noch rund offen, leerer Blick), „besorgt“,
 //              „traurig_traene“ (feuchte, glänzende Augen), „bissbereit“ (Mund weit auf vor dem Abbeißen),
 //              „hecheln“ (Hund: Zunge raus).
 //   Träne      echte kleine 3D-Träne (glänzender Tropfen mit nasser Spur), die unter einem Auge hervorquillt,
@@ -23,8 +23,8 @@ function ausdruck(name, beschreibung, werte, aliase) { registriereAusdruck({ nam
 ausdruck('baff', 'Völlig baff (übertriebenes Staunen): riesige Kulleraugen mit Glitzer, Brauen ganz oben, Mund weit offen wie ein großes „O“ – „Eine Riesenpizza?!“.',
   { augen: 'kreis', auge_groesse: 1.6, pupille: 0.5, braue_hoehe: 1.3, braue_winkel: 0.12, braue_dicke: 1.15, mund_form: 'o', mund_offen: 1, mund_breite: 1.65, wangen: 0.4, glitzer: 0.6 },
   ['mega_staunen', 'sprachlos', 'flabbergasted']);
-ausdruck('enttaeuscht', 'Total enttäuscht, der Mund noch offen: Augen halb zu und leer, Brauen schief, Mundwinkel hängen, Schattenstriche – „Na toll …“ (für den Blick in die Kamera „blick“: "kamera" oder die Geste „anschauen“).',
-  { auge_offen: 0.44, braue_winkel: 0.55, braue_hoehe: -0.1, braue_schief: 0.25, mund_kurve: -0.45, mund_offen: 0.95, mund_breite: 1.1, wangen: 0, schatten: 0.55, glanz: 0.3 },
+ausdruck('enttaeuscht', 'Total enttäuscht, der Mund noch rund offen (gerade wollte er abbeißen): Augen halb zu und leer, Brauen schief, Schattenstriche – „Na toll …“ (für den Blick in die Kamera „blick“: "kamera" oder die Geste „anschauen“).',
+  { auge_offen: 0.42, braue_winkel: 0.35, braue_hoehe: -0.25, braue_schief: 0.2, mund_form: 'o', mund_kurve: -0.4, mund_offen: 0.85, mund_breite: 1.0, wangen: 0, schatten: 0.75, glanz: 0.2 },
   ['disappointed', 'na_toll', 'enttaeuscht_mund_offen']);
 ausdruck('besorgt', 'Besorgt: große Augen, Brauen innen hoch, kleiner zitternder Mund, Schweißtropfen – etwas stimmt nicht (sucht etwas, das fehlt).',
   { auge_groesse: 1.12, auge_offen: 1.1, braue_winkel: 0.9, braue_hoehe: 0.5, mund_form: 'welle', mund_kurve: -0.35, mund_breite: 0.55, wangen: 0.05, schweiss: 0.6 },
