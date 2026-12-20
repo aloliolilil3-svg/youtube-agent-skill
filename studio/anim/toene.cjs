@@ -135,7 +135,7 @@ function ladeZuordnung(datei) {
     if (!o || typeof o.vorlauf !== 'number' || o.vorlauf < 0) F.push(`geraeusche.${g}.vorlauf fehlt (Sekunden ≥ 0).`);
   }
   const rg = Z.regeln || {};
-  for (const k of ['abstand', 'gleich_abstand', 'pro_sekunde', 'fenster', 'fenster_max', 'zusammen', 'vorlauf_max', 'ende_frei', 'dicht_fenster', 'dicht_gewicht', 'teppich_luecke', 'teppich_min']) {
+  for (const k of ['abstand', 'gleich_abstand', 'pro_sekunde', 'fenster', 'fenster_max', 'zusammen', 'vorlauf_max', 'ende_frei', 'dicht_rand', 'teppich_luecke', 'teppich_min']) {
     if (typeof rg[k] !== 'number' || rg[k] < 0) F.push(`regeln.${k} fehlt (Zahl ≥ 0).`);
   }
   if (rg.vorlauf_max > 0.15) F.push('regeln.vorlauf_max darf höchstens 0.15 s sein.');
@@ -143,8 +143,8 @@ function ladeZuordnung(datei) {
     if (r === null) return;
     if (!r || typeof r !== 'object' || Array.isArray(r)) { F.push(`${wo}: Regel muss ein Objekt sein.`); return; }
     for (const k of Object.keys(r)) if (!REGEL_FELDER.includes(k)) F.push(`${wo}: unbekanntes Feld „${k}“.`);
-    if (r.geraeusch !== undefined && !(cue && GERAEUSCHE.includes(r.geraeusch))) F.push(`${wo}: „${r.geraeusch}“ ist kein vereinbartes Geräusch.`);
-    if (r.teppich !== undefined && !(teppich && TEPPICHE.includes(r.teppich))) F.push(`${wo}: „${r.teppich}“ ist kein vereinbarter Teppich.`);
+    if (r.geraeusch !== undefined && !(cue && G.includes(r.geraeusch))) F.push(`${wo}: „${r.geraeusch}“ ist kein vereinbartes Geräusch.`);
+    if (r.teppich !== undefined && !(teppich && T.includes(r.teppich))) F.push(`${wo}: „${r.teppich}“ ist kein vereinbarter Teppich.`);
     if ((r.geraeusch === undefined) === (r.teppich === undefined)) F.push(`${wo}: genau eins von „geraeusch“ oder „teppich“ angeben.`);
     if (r.staerke !== undefined && !(typeof r.staerke === 'number' && r.staerke > 0 && r.staerke <= 1)) F.push(`${wo}.staerke: Zahl über 0 bis 1.`);
     if (r.zeit !== undefined && !(typeof r.zeit === 'string' && ZEITEN_MOMENT.test(r.zeit))) F.push(`${wo}.zeit: „${r.zeit}“ unbekannt.`);
@@ -162,9 +162,10 @@ function ladeZuordnung(datei) {
     if (o.teppich !== undefined) pruefeRegel(o.teppich, `orte.${n}.teppich`, { cue: false });
   }
   const M = Z.musik || {};
-  if (!STIMMUNGEN.includes(M.standard)) F.push('musik.standard muss eine Stimmung sein.');
+  if (!S.includes(M.standard)) F.push('musik.standard muss eine Stimmung sein.');
   if (F.length) fehler(`Zuordnung ${rel(datei)}: ${F.join(' ')}`);
   Z._rang = Object.fromEntries(Z.wichtigkeit.map((g, i) => [g, i]));
+  Z._geraeusche = G; Z._teppiche = T; Z._stimmungen = S;
   return Z;
 }
 
@@ -282,8 +283,11 @@ function sammle(plan, db, Z, ablauf, mod, dauer) {
     const k = ablauf.kompiliereSzene(s, plan.figuren, plan.seed);
 
     // Effekte aus dem Drehbuch
-    const reqPos = {};
-    for (const r of s.requisiten) reqPos[r.id] = r.pos ? r.pos.slice() : [0, 1, 0];
+    const reqPos = {};   // wo ein Requisit gerade ist (für „bewegen“: Weg und Tempo; Folgebewegungen starten am Ziel)
+    for (const r of s.requisiten) {
+      const f = r.an && s.figuren[r.an.figur];
+      reqPos[r.id] = f ? [f.start.x, (f.start.y || 0) + 1, f.start.z] : (r.pos || [0, 0, 0]).slice();
+    }
     const effekte = s.effekte.slice().sort((a, b) => a.von - b.von);
     for (const ef of effekte) {
       const werte = { ...ef.params };
@@ -291,6 +295,7 @@ function sammle(plan, db, Z, ablauf, mod, dauer) {
         const a = reqPos[ef.params.requisit] || [0, 0, 0], b = ef.params.nach;
         werte.weg = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]);
         werte.tempo = werte.weg / Math.max(0.05, ef.bis - ef.von);
+        werte.umdrehungen = Math.abs(ef.params.drehen || 0) + Math.abs(ef.params.kreiseln || 0);
         reqPos[ef.params.requisit] = b.slice();
       }
       if (!(ef.typ in Z.effekte)) { fehlt.add(`Effekt „${ef.typ}“`); continue; }
@@ -413,7 +418,7 @@ function zusammenfassen(kand, zus) {
 
 // 1) nach Wichtigkeit setzen (mit Abstand, gleiches Geräusch, Fenster; Spielraum nach hinten),
 // 2) sind es mehr als im Schnitt erlaubt: zuerst dort ausdünnen, wo es eng ist (unwichtige zuerst).
-function waehle(kand, fest, Z, dauer) {
+function waehle(kand, fest, Z, dauer, saetze) {
   const rg = Z.regeln;
   const genommen = fest.map((c) => ({ ...c, fest: true }));
   const weg = [];
@@ -444,21 +449,26 @@ function waehle(kand, fest, Z, dauer) {
     if (t == null || grund) { weg.push({ ...c, grund: grund || 'zu dicht' }); continue; }
     genommen.push({ ...c, t });
   }
-  // Ausdünnen: Punkte = Rang (unwichtig = hoch) + Gedränge (Nachbarn in ± dicht_fenster s)
-  const nah = rg.dicht_fenster ?? 2.5, gewicht = rg.dicht_gewicht ?? 5;
-  while (genommen.length > budget) {
-    let schlechtest = null, punkte = -Infinity;
-    for (const c of genommen) {
-      if (c.fest) continue;
-      const gedraenge = genommen.filter((u) => u !== c && Math.abs(u.t - c.t) <= nah).length;
-      const p = Z._rang[c.g] + gewicht * gedraenge - c.staerke;
-      if (p > punkte) { punkte = p; schlechtest = c; }
-    }
-    if (!schlechtest) break;
-    genommen.splice(genommen.indexOf(schlechtest), 1);
-    weg.push({ ...schlechtest, grund: 'zu viele in der Nähe (im Schnitt eins alle 2–3 s)' });
-  }
+  // Ausdünnen: an der dichtesten Stelle (kleinste Lücke, die beim Weglassen eines Geräuschs bliebe)
+  // fällt eins der drei Nachbarn weg – möglichst eins, dessen Satz noch ein anderes Geräusch hat
+  // (jeder Satz wird bebildert, jeder darf seinen Klang behalten), sonst das unwichtigste.
+  // Filmanfang und -ende zählen als offene Lücke (dicht_rand s): das Hook-Geräusch bleibt möglichst drin.
   genommen.sort((a, b) => a.t - b.t);
+  const rand = rg.dicht_rand ?? 6;
+  const satzVon = (t) => { let n = -1; (saetze || []).forEach((s, i) => { if (s.start <= t + 0.2) n = i; }); return n; };
+  while (genommen.length > budget) {
+    let mitte = -1, luecke = Infinity;
+    genommen.forEach((c, i) => {
+      const vor = i > 0 ? genommen[i - 1].t : -rand, nach = i + 1 < genommen.length ? genommen[i + 1].t : dauer + rand;
+      if (nach - vor < luecke && [i - 1, i, i + 1].some((j) => genommen[j] && !genommen[j].fest)) { luecke = nach - vor; mitte = i; }
+    });
+    if (mitte < 0) break;
+    const allein = (j) => !genommen.some((u, k) => k !== j && satzVon(u.t) === satzVon(genommen[j].t));
+    const wahl = [mitte - 1, mitte, mitte + 1].filter((j) => genommen[j] && !genommen[j].fest)
+      .sort((a, b) => allein(a) - allein(b) || Z._rang[genommen[b].g] - Z._rang[genommen[a].g] || genommen[a].staerke - genommen[b].staerke)[0];
+    const [c] = genommen.splice(wahl, 1);
+    weg.push({ ...c, grund: 'zu viele (im Schnitt eins alle 2–3 s) – hier war es am dichtesten' });
+  }
   return { genommen, weg };
 }
 
@@ -516,7 +526,7 @@ function muster(m) {
   return new RegExp(re, 'i');
 }
 
-function ladeKorrektur(datei, mod, zeiten, dauer) {
+function ladeKorrektur(datei, mod, zeiten, dauer, Z) {
   let wert;
   try { wert = mod.json.parseMitZeilen(fs.readFileSync(datei, 'utf8')).wert; } catch (e) { fehler(`Korrektur-Datei ${rel(datei)}: JSON-Fehler ${e.zeile ? 'in ' : ''}${e.message}`); }
   const wo = `Korrektur-Datei ${rel(datei)}`;
@@ -539,20 +549,20 @@ function ladeKorrektur(datei, mod, zeiten, dauer) {
     if (!d || typeof d !== 'object' || Array.isArray(d)) fehler(`${wo}: ${f} muss ein Objekt sein, z. B. {"zeit": "S05+0.3", "geraeusch": "pling", "staerke": 0.8}.`);
     for (const k of Object.keys(d)) if (!['zeit', 'von', 'bis', 'geraeusch', 'staerke', 'notiz'].includes(k)) fehler(`${wo}: ${f}: unbekanntes Feld „${k}“.`);
     if (d.staerke !== undefined && !(typeof d.staerke === 'number' && d.staerke > 0 && d.staerke <= 1)) fehler(`${wo}: ${f}.staerke muss eine Zahl über 0 bis 1 sein.`);
-    if (TEPPICHE.includes(d.geraeusch)) {
+    if (Z._teppiche.includes(d.geraeusch)) {
       if (d.von == null || d.bis == null) fehler(`${wo}: ${f}: Teppich „${d.geraeusch}“ braucht "von" und "bis".`);
       const von = zeit(d.von, `${f}.von`), bis = zeit(d.bis, `${f}.bis`);
       if (!(bis > von)) fehler(`${wo}: ${f}: "bis" muss nach "von" liegen.`);
       teppiche.push({ von, bis, g: d.geraeusch, staerke: d.staerke ?? 0.4, quelle: `dazu:${d.geraeusch}@${String(d.von).replace(/\s+/g, '')}`, mindestens: 0 });
-    } else if (GERAEUSCHE.includes(d.geraeusch)) {
+    } else if (Z._geraeusche.includes(d.geraeusch)) {
       if (d.zeit == null) fehler(`${wo}: ${f}: "zeit" fehlt (Anker wie im Drehbuch, z. B. "S05+0.3").`);
       const t = zeit(d.zeit, `${f}.zeit`);
       cues.push({ t: r3(t), g: d.geraeusch, staerke: d.staerke ?? 0.7, quelle: `dazu:${d.geraeusch}@${String(d.zeit).replace(/\s+/g, '')}` });
     } else {
-      fehler(`${wo}: ${f}: „${d.geraeusch}“ ist kein vereinbartes Geräusch. Erlaubt: ${GERAEUSCHE.join(', ')}; Teppiche: ${TEPPICHE.join(', ')}.`);
+      fehler(`${wo}: ${f}: „${d.geraeusch}“ ist kein vereinbartes Geräusch. Erlaubt: ${Z._geraeusche.join(', ')}; Teppiche: ${Z._teppiche.join(', ')}.`);
     }
   });
-  if (wert.musik !== undefined && !(wert.musik === 'aus' || STIMMUNGEN.includes(wert.musik))) fehler(`${wo}: „musik“ muss eine Stimmung (${STIMMUNGEN.join(', ')}) oder "aus" sein.`);
+  if (wert.musik !== undefined && !(wert.musik === 'aus' || Z._stimmungen.includes(wert.musik))) fehler(`${wo}: „musik“ muss eine Stimmung (${Z._stimmungen.join(', ')}) oder "aus" sein.`);
   return { datei, aus: aus.map((m) => ({ text: m, re: muster(m.trim()) })), cues, teppiche, musik: wert.musik };
 }
 
@@ -575,7 +585,7 @@ async function berechneToene(a) {
   const fps = a.fps ?? 30;
   const dauer = r3(R.bildAnzahl(plan.dauer, fps) / fps);
   const kp = korrekturPfad(a.drehbuch);
-  const korrektur = !a.ohneKorrektur && fs.existsSync(kp) ? ladeKorrektur(kp, mod, zeiten, dauer) : null;
+  const korrektur = !a.ohneKorrektur && fs.existsSync(kp) ? ladeKorrektur(kp, mod, zeiten, dauer, Z) : null;
 
   const { kand, teppiche, fehlt } = sammle(plan, db, Z, ablauf, mod, dauer);
   const vmax = Z.regeln.vorlauf_max;
@@ -589,7 +599,7 @@ async function berechneToene(a) {
     if (m) gestrichen.push({ ...x, grund: `Korrektur „${m.text}“` }); else liste.push(x);
   }
   liste = zusammenfassen(liste, Z.regeln.zusammen);
-  const { genommen, weg } = waehle(liste, korrektur ? korrektur.cues : [], Z, dauer);
+  const { genommen, weg } = waehle(liste, korrektur ? korrektur.cues : [], Z, dauer, plan.zeiten.saetze);
   const tep = teppicheFertig(teppiche.filter((t) => !wegMit(t)).concat(korrektur ? korrektur.teppiche : []), Z, dauer);
   let musik = musikVorschlag(plan, Z, dauer);
   if (korrektur && korrektur.musik) musik = korrektur.musik;
