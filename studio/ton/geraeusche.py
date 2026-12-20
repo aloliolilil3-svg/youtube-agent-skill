@@ -354,12 +354,16 @@ def _zupfen(rng, f: float, dauer: float, t60: float = 1.5, hell: float = 0.6) ->
     lang = max(2, int(periode - 0.5))
     strecken = periode / (lang + 0.5)          # Schleife klingt bei RATE/(lang+0.5) → so viel langsamer abspielen
     m = int(n / strecken) + lang + 2
-    y = np.zeros(m + 1)                        # y[0] = Ruhe vor dem Anschlag
+    y = np.zeros(m + 1)                        # y[0] = Vorgänger des ersten Werts (fällt am Ende weg)
     impuls = rng.uniform(-1.0, 1.0, lang)
-    glaetten = 1 + int((1.0 - hell) * 6)       # weicher zupfen = Impuls glätten
-    if glaetten > 1:
-        impuls = np.convolve(impuls, np.ones(glaetten) / glaetten, mode="same")
+    # weich zupfen (Finger statt Plektrum): Impuls zyklisch mit einem Hann-Kern glätten – Obertöne über
+    # etwa (1,5 + 6 · hell) kHz werden schwächer, darüber fast nichts mehr
+    breite = round(RATE / (1500.0 + 6000.0 * hell))
+    if breite > 1:
+        kern = _hann(breite)
+        impuls = np.convolve(np.tile(impuls, 3), kern / kern.sum(), mode="same")[lang:2 * lang]
     y[1:lang + 1] = impuls - impuls.mean()
+    y[0] = y[lang]                             # zyklisch: sonst springt die Schleife beim ersten Umlauf (Knacks)
     g = 10 ** (-3 / (t60 * f))                 # Verlust pro Umlauf → nach t60 Sekunden -60 dB
     for s in range(lang + 1, m + 1, lang):
         e = min(s + lang, m + 1)
@@ -370,10 +374,11 @@ def _zupfen(rng, f: float, dauer: float, t60: float = 1.5, hell: float = 0.6) ->
 
 
 def _klick(rng, tief: float = 1500.0, hoch: float = 7000.0, tau: float = 0.0008) -> np.ndarray:
-    """Winziges Klicken (gefilterter Rauschstoß) für Anschläge, Knackser, Funken. Spitze 1."""
+    """Winziges Klicken (gefilterter Rauschstoß) für Anschläge, Knackser, Funken. Spitze 1. Tiefpass doppelt
+    (steil): über hoch fällt es schnell ab – ein weicher Tick statt eines spitzen Digital-Knacks."""
     t = _t(max(8 * tau, 0.003))
     x = rng.standard_normal(len(t)) * np.exp(-t / tau) * _rampe(t / 0.0003)
-    return _norm(_filter(x, ("hp", tief), ("tp", hoch), nachlauf=0.02) * _aus(t, t[-1] - 0.0005, 0.0005))
+    return _norm(_filter(x, ("hp", tief), ("tp", hoch), ("tp", hoch), nachlauf=0.02) * _aus(t, t[-1] - 0.0005, 0.0005))
 
 
 def _blubb(f0: float, dauer: float, steigen: float = 0.8) -> np.ndarray:
@@ -608,14 +613,14 @@ def _pling(k):
 @_rezept("muenze")
 def _muenze(k):
     # Metallisches „Klink“ (unharmonische Teiltöne um 3,9 / 5,2 / 6,6 kHz, 12 ms), dann zwei helle
-    # Glockentöne eine Quinte aufwärts: A5 kurz (70 ms), E6 mit Nachklang (Obertöne 1–3 + metallischer
-    # Teilton 4,2×); kleiner Hall.
+    # Glockentöne eine Quinte aufwärts: C6 kurz (70 ms), G6 mit Nachklang (Obertöne 1–3 + metallischer
+    # Teilton 4,2×); kleiner Hall. Bewusst nicht die Tonfolge bekannter Spiele-Münzen (die enden auf E6).
     d = 1.3
     y = np.zeros(_n(d))
     t2 = 0.07 * k.zeit
-    ton1 = _glocke(_hz(81) * k.ton, 0.09, [(1, 1.0, 0.08), (2, 0.2, 0.04), (3, 0.22, 0.03)], anschlag=0.001)
+    ton1 = _glocke(_hz(84) * k.ton, 0.09, [(1, 1.0, 0.08), (2, 0.2, 0.04), (3, 0.2, 0.03)], anschlag=0.001)
     ton1 *= _aus(_t(0.09), t2 - 0.004, 0.01)
-    ton2 = _glocke(_hz(88) * k.ton, d - t2, [(1, 1.0, 0.26), (2, 0.22, 0.12), (3, 0.18, 0.07), (4.2, 0.06, 0.03)],
+    ton2 = _glocke(_hz(91) * k.ton, d - t2, [(1, 1.0, 0.26), (2, 0.18, 0.12), (3, 0.14, 0.07), (4.2, 0.05, 0.03)],
                    anschlag=0.001)
     klink = _glocke(3870.0 * k.ton, 0.05, [(1, 1.0, 0.012), (1.35, 0.7, 0.009), (1.7, 0.4, 0.007)], anschlag=0.0005)
     y[:len(ton1)] += 0.8 * ton1
@@ -805,36 +810,37 @@ def _tropfen(k):
 
 @_rezept("klirr")
 def _klirr(k):
-    # Eis knistert: 45 winzige Knackser (gefilterte Rauschstöße 2,5–6,5 kHz, 1–2 ms), erst mehr, dann weniger,
+    # Eis knistert: 45 winzige Knackser (gefilterte Rauschstöße 2–5 kHz, 1–2 ms), erst mehr, dann weniger,
     # über das ganze Stereobild; dazu 6 gläserne Klänge (unharmonische Teiltöne 1 / 2,32 / 4,25 um
-    # 1,7–3 kHz, 60–150 ms); leiser Hall.
+    # 1,7–3 kHz, 60–150 ms); leiser Hall. Fein und weich, nicht spitz.
     rng = k.rng
     d = 1.0 * k.zeit
     y = np.zeros((_n(d + 0.2), 2))
     for i in range(45):
         t0 = 0.0 if i == 0 else 0.85 * d * rng.random() ** 1.3
-        _lege(y, _klick(rng, 2500.0, 6500.0, tau=rng.uniform(0.0004, 0.001)), t0, rng.uniform(-0.8, 0.8),
+        _lege(y, _klick(rng, 2000.0, 5000.0, tau=rng.uniform(0.0004, 0.001)), t0, rng.uniform(-0.8, 0.8),
               rng.uniform(0.15, 0.7) ** 1.5)
     for _ in range(6):
         tau = rng.uniform(0.06, 0.15)
         glas = _glocke(rng.uniform(1700.0, 3000.0) * k.ton, 5 * tau,
-                       [(1, 1.0, tau), (2.32, 0.4, 0.6 * tau), (4.25, 0.15, 0.35 * tau)], anschlag=0.001)
+                       [(1, 1.0, tau), (2.32, 0.35, 0.6 * tau), (4.25, 0.08, 0.35 * tau)], anschlag=0.001)
         _lege(y, glas, 0.02 + 0.7 * d * rng.random(), rng.uniform(-0.7, 0.7), 0.35)
     return _hall(y, 0.8, 0.25, hell=0.6, samen=13)
 
 
 @_rezept("kaelte")
 def _kaelte(k):
-    # Kalter Hauch („ffff“): luftiges Rauschen um 3,8 kHz (unter 1,2 kHz und über 8 kHz weich weg), das
-    # leicht wabert, darunter weicher Nebel um 600 Hz; schwillt in 0,35 s an und verweht; drei sehr leise,
-    # gläserne Töne (Eiskristalle C7–G7); Hall.
+    # Kalter Hauch („hhhh“ wie Atem in der Kälte): breites, luftiges Rauschen um 2,8 kHz (1,1 Oktaven; unter
+    # 900 Hz weich weg, über 7 kHz steil weg – so bleibt es weich statt scharf), das leicht wabert, darunter
+    # weicher Nebel um 600 Hz; schwillt in 0,35 s an und verweht; drei sehr leise, gläserne Töne (Eiskristalle
+    # C7–G7); Hall.
     rng = k.rng
     d = 1.8 * k.zeit
     p = rng.uniform(0, 2 * np.pi)
     def verlauf(t, f):
         huelle = _rampe(t / 0.35) * _aus(t, d - 0.6, 0.6)
-        mitte = 3800.0 * k.ton * (1.0 + 0.15 * np.sin(2 * np.pi * 0.9 * t + p))
-        return huelle * (_band(f, mitte, 0.9) * _hp(f, 1200.0) * _tp(f, 8000.0) + 0.12 * _band(f, 600.0, 1.0))
+        mitte = 2800.0 * k.ton * (1.0 + 0.15 * np.sin(2 * np.pi * 0.9 * t + p))
+        return huelle * (_band(f, mitte, 1.1) * _hp(f, 900.0) * _tp(f, 7000.0, 4) + 0.18 * _band(f, 600.0, 1.0))
     y = 0.25 * _malen(rng, d, verlauf, fenster=1024, korrelation=0.2)
     for _ in range(3):
         ton = _glocke(_hz(rng.choice(_leiter(96, 103))) * k.ton, 1.4, [(1, 1.0, 0.35), (2.32, 0.25, 0.15)], anschlag=0.03)
@@ -1006,43 +1012,47 @@ def _fallen(k):
 
 @_rezept("plumps")
 def _plumps(k):
-    # Weicher Aufprall: Sinus fällt von 180 auf 65 Hz (Körper, Abklingen 70 ms, weich gesättigt – so hört man ihn
-    # auch auf dem Handy), dumpfes Rauschen unter 700 Hz (Aufschlag, 40 ms) und ein leiser Stoff-Klaps um 900 Hz;
-    # über 2,5 kHz weich weg; kleiner Raum.
+    # Weicher Aufprall: Körper = Sinus fällt von 180 auf 70 Hz (mit leiser Oktave, Abklingen 60 ms, nach 0,3 s
+    # vorbei), dumpfes Rauschen um 400 Hz (Aufschlag, 45 ms – trägt den Plumps auch auf dem Handy) und ein leiser
+    # Stoff-Klaps um 800 Hz; über 2,5 kHz weich weg; kleiner Raum.
     rng = k.rng
     t = _t(0.5)
-    koerper = _rund(np.sin(_phase(180.0 * k.ton * (65.0 / 180.0) ** np.clip(t / 0.08, 0, 1))) * _rampe(t / 0.0025)
-                    * np.exp(-t / (0.07 * k.zeit)), 2.5)
+    ph = _phase(180.0 * k.ton * (70.0 / 180.0) ** np.clip(t / 0.07, 0, 1))
+    koerper = ((np.sin(ph) + 0.3 * np.sin(2 * ph)) * _rampe(t / 0.0025) * np.exp(-t / (0.06 * k.zeit))
+               * _aus(t, 0.15, 0.15))
     rauschen = rng.standard_normal(len(t)) * _rampe(t / 0.001)
-    dumpf = _filter(rauschen * np.exp(-t / 0.04), ("tp", 700.0), ("tp", 700.0))
-    klaps = _filter(rauschen * np.exp(-t / 0.012), ("bp", 900.0, 0.8))
-    y = _filter(0.7 * koerper + 1.3 * _norm(dumpf) + 0.45 * _norm(klaps), ("tp", 2500.0))
+    dumpf = _filter(rauschen * np.exp(-t / 0.045), ("bp", 400.0 * k.ton, 0.6), ("tp", 900.0))
+    klaps = _filter(rauschen * np.exp(-t / 0.012), ("bp", 800.0, 0.8))
+    y = _filter(0.6 * koerper + 1.0 * _norm(dumpf) + 0.45 * _norm(klaps), ("tp", 2500.0))
     return _hall(y, 0.35, 0.08, hell=0.2, samen=19)
 
 
 @_rezept("knall")
 def _knall(k):
-    # Comic-„Bumm“: kurzer, gefilterter Rauschstoß als Anschlag (700 Hz – 5 kHz, 7 ms), runder Körper (Sinus
-    # 170 → 60 Hz, Abklingen 0,09 s, gesättigt = Druck und Obertöne fürs Handy), ein „Bonk“ (Sinus 330 → 190 Hz,
-    # 60 ms) und ein kräftiger „Klatsch“ im Mittelton (900 Hz, 45 ms); kleiner Raum – knackig, ohne
-    # Nachdröhnen, nicht schrill.
+    # Comic-„Bumm“: kurzer, gefilterter Rauschstoß als Anschlag (700 Hz – 4,5 kHz, steil, 6 ms), runder Körper
+    # (Sinus 170 → 62 Hz mit leiser Oktave und Duodezime = warm, Abklingen 0,08 s, nach 0,45 s vorbei), ein
+    # deutlicher „Bonk“ (Sinus 380 → 200 Hz, 55 ms) und ein kräftiger „Klatsch“ im Mittelton (950 Hz, 35 ms) –
+    # Bonk und Klatsch tragen den Schlag auch auf dem Handy; kleiner Raum – knackig, ohne Nachdröhnen, nicht schrill.
     rng = k.rng
     t = _t(0.9)
-    koerper = _rund(np.sin(_phase(170.0 * k.ton * (60.0 / 170.0) ** np.clip(t / 0.1, 0, 1)))
-                    * _rampe(t / 0.001) * np.exp(-t / (0.09 * k.zeit)), 3.0)
-    bonk = np.sin(_phase(330.0 * k.ton * (190.0 / 330.0) ** np.clip(t / 0.08, 0, 1))) * _rampe(t / 0.001) * np.exp(-t / 0.06)
-    anschlag = _filter(rng.standard_normal(len(t)) * np.exp(-t / 0.007) * _rampe(t / 0.0004), ("hp", 700.0), ("tp", 5000.0))
-    klatsch = _filter(rng.standard_normal(len(t)) * np.exp(-t / 0.045) * _rampe(t / 0.001), ("bp", 900.0, 0.6))
-    y = 0.8 * koerper + 0.7 * bonk + 0.55 * _norm(anschlag) + 0.8 * _norm(klatsch)
-    return _hall(y, 0.6, 0.16, hell=0.4, samen=20)
+    ph = _phase(170.0 * k.ton * (62.0 / 170.0) ** np.clip(t / 0.08, 0, 1))
+    koerper = ((np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.12 * np.sin(3 * ph)) * _rampe(t / 0.001)
+               * np.exp(-t / (0.08 * k.zeit)) * _aus(t, 0.25, 0.2))
+    bonk = np.sin(_phase(380.0 * k.ton * (200.0 / 380.0) ** np.clip(t / 0.07, 0, 1))) * _rampe(t / 0.001) * np.exp(-t / 0.055)
+    anschlag = _filter(rng.standard_normal(len(t)) * np.exp(-t / 0.006) * _rampe(t / 0.0004), ("hp", 700.0), ("tp", 4500.0),
+                       ("tp", 4500.0))
+    klatsch = _filter(rng.standard_normal(len(t)) * np.exp(-t / 0.035) * _rampe(t / 0.001), ("bp", 950.0, 0.7),
+                      ("tp", 5000.0))
+    y = 0.65 * koerper + 0.8 * bonk + 0.5 * _norm(anschlag) + 0.9 * _norm(klatsch)
+    return _hall(y, 0.5, 0.14, hell=0.4, samen=20)
 
 
 @_rezept("donner")
 def _donner(k):
     # Ferner Donner: tiefes Rauschen (Mitte 90 Hz, 1,3 Oktaven, über 700 Hz weich weg, dazu Grollen um 300 Hz,
-    # das man auch auf dem Handy hört) rollt in vier weichen
-    # Wellen (0,12 / 0,45 / 0,9 / 1,4 s) und klingt aus; vorne ein gedämpftes Grollen um 500 Hz statt eines
-    # Krachens; breiter, langer Hall. Leise und rund, nie erschreckend.
+    # das man auch auf dem Handy hört) rollt in vier weichen Wellen (0,12 / 0,45 / 0,9 / 1,4 s) und klingt aus;
+    # vorne ein gedämpftes Grollen um 500 Hz statt eines Krachens; breiter, langer Hall. Leise und rund, nie
+    # erschreckend.
     rng = k.rng
     d = 2.3 * k.zeit
     wellen = [(0.12, 0.10, 0.55), (0.45, 0.18, 1.0), (0.9, 0.25, 0.75), (1.4, 0.3, 0.45)]
@@ -1050,7 +1060,7 @@ def _donner(k):
         wellen = [(m + rng.uniform(-0.06, 0.06), b, a * rng.uniform(0.8, 1.1)) for m, b, a in wellen]
     def verlauf(t, f):
         huelle = sum(a * np.exp(-0.5 * ((t - m * k.zeit) / b) ** 2) for m, b, a in wellen) * _rampe(t / 0.08) * _aus(t, d - 0.4, 0.4)
-        return huelle * (_band(f, 90.0, 1.3) * _tp(f, 700.0) + 0.35 * _band(f, 300.0, 0.8))
+        return huelle * (_band(f, 90.0, 1.3) * _tp(f, 700.0) + 0.5 * _band(f, 300.0, 0.8))
     y = _malen(rng, d, verlauf, fenster=4096, korrelation=0.3)
     grollen = _malen(rng, 0.45, lambda t, f: _band(f, 500.0, 0.9) * _rampe(t / 0.02) * np.exp(-t / 0.12), fenster=1024, korrelation=0.4)
     _lege(y, grollen, 0.0, 0.0, 0.3)
@@ -1080,24 +1090,27 @@ def _aufladen(k):
 
 @_rezept("schockwelle")
 def _schockwelle(k):
-    # Druckwelle: weicher, kurzer Bumm (Sinus 68 → 36 Hz, sanfter Einsatz 12 ms, Abklingen 0,22 s, dumpfes
-    # Rauschen < 350 Hz; weich gesättigt, damit er auch auf dem Handy zu hören ist) und
-    # ein breites Wusch, das von hell nach dunkel fällt (2,2 kHz → 260 Hz) und sich dabei von der Mitte über
-    # das ganze Stereobild ausbreitet; Hall.
+    # Druckwelle: kurzer, warmer Bumm – Sinus gleitet in 0,18 s von 120 auf 55 Hz, mit leiser Oktave und Duodezime
+    # (warm, nicht brummig), 6 ms Einsatz, Abklingen 0,13 s, nach 0,65 s ganz vorbei (kein Nachdröhnen) – dazu
+    # ein dumpfer Luftstoß (Rauschen um 260 Hz, 0,1 s), den man auch auf dem Handy hört. Darüber das Wusch der
+    # Welle: ein breites Rauschband fällt von 2,4 kHz auf 300 Hz (1,1 s) und breitet sich dabei von der Mitte
+    # über das ganze Stereobild aus; Hall.
     rng = k.rng
-    d = 1.8 * k.zeit
+    d = 1.6 * k.zeit
     t = _t(d)
-    bumm = _rund(np.sin(_phase(68.0 * k.ton * (36.0 / 68.0) ** np.clip(t / 0.3, 0, 1))) * _rampe(t / 0.012)
-                 * np.exp(-t / 0.22), 2.5)
-    tief = _norm(_filter(rng.standard_normal(len(t)) * _rampe(t / 0.01) * np.exp(-t / 0.18), ("tp", 350.0), ("tp", 350.0)))
+    ph = _phase(120.0 * k.ton * (55.0 / 120.0) ** np.clip(t / 0.18, 0, 1))
+    bumm = (np.sin(ph) + 0.3 * np.sin(2 * ph) + 0.1 * np.sin(3 * ph)) * _rampe(t / 0.006) * np.exp(-t / 0.13) * _aus(t, 0.4, 0.25)
+    luft = _norm(_filter(rng.standard_normal(len(t)) * _rampe(t / 0.004) * np.exp(-t / 0.1), ("bp", 260.0, 0.7),
+                         ("tp", 700.0)))
     def verlauf(tt, f):
-        mitte = 2200.0 * k.ton * (260.0 / 2200.0) ** np.clip(tt / (1.2 * k.zeit), 0, 1)
-        return _rampe(tt / 0.025) * np.exp(-tt / (0.45 * k.zeit)) * _band(f, mitte, 0.9) * _tp(f, 6000.0)
-    mitte = _malen(rng, d, verlauf, fenster=1024, korrelation=1.0)
-    breit = _malen(rng, d, verlauf, fenster=1024, korrelation=0.0)
-    s = _rampe(t / 0.5)[:, None]
-    y = _stereo(0.8 * bumm + 0.6 * tief) + 0.7 * ((1.0 - s) * mitte + s * breit)
-    return _hall(y, 1.2, 0.25, hell=0.4, samen=23)
+        mitte = 2400.0 * k.ton * (300.0 / 2400.0) ** np.clip(tt / (1.1 * k.zeit), 0, 1)
+        return _rampe(tt / 0.03) * np.exp(-tt / (0.42 * k.zeit)) * _band(f, mitte, 0.85) * _tp(f, 6000.0) * _hp(f, 150.0)
+    welle_mitte = _malen(rng, d, verlauf, fenster=1024, korrelation=1.0)
+    welle_breit = _malen(rng, d, verlauf, fenster=1024, korrelation=0.0)
+    s = _rampe(t / 0.45)[:, None]
+    y = _stereo(0.7 * bumm + 0.5 * luft) + 0.85 * ((1.0 - s) * welle_mitte + s * welle_breit)
+    k.treff = 0.02
+    return _hall(y, 1.1, 0.22, hell=0.4, samen=23)
 
 
 @_rezept("strahl")
@@ -1292,8 +1305,9 @@ def _herz(k):
 
 @_rezept("zisch")
 def _zisch(k):
-    # Zischen (Dampf/Feuer): Rauschen um 2,7 → 3,8 kHz (0,9 Oktaven, unter 1,5 kHz und über 7,5 kHz weich
-    # weg), sofort da (12 ms), sinkt auf 55 % und verklingt nach 1,25 s; leises Flackern (±25 %).
+    # Zischen (Dampf/Feuer): Rauschen um 2,5 → 3,5 kHz (0,9 Oktaven, unter 1,5 kHz weich und über 6,5 kHz steil
+    # weg – zischt, ohne scharf zu sein), sofort da (12 ms), sinkt auf 55 % und verklingt nach 1,25 s; leises
+    # Flackern (±25 %).
     rng = k.rng
     d = 1.25 * k.zeit
     p = rng.uniform(0, 2 * np.pi, 3)
@@ -1301,8 +1315,8 @@ def _zisch(k):
         huelle = _rampe(t / 0.012) * (0.55 + 0.45 * np.exp(-t / 0.35)) * _aus(t, d - 0.45, 0.45)
         flackern = 1.0 + 0.25 * (0.5 * np.sin(2 * np.pi * 13.0 * t + p[0]) + 0.3 * np.sin(2 * np.pi * 23.0 * t + p[1])
                                  + 0.2 * np.sin(2 * np.pi * 37.0 * t + p[2]))
-        mitte = (3800.0 - 1100.0 * np.exp(-t / 0.05)) * k.ton
-        return huelle * flackern * _band(f, mitte, 0.9) * _hp(f, 1500.0) * _tp(f, 7500.0)
+        mitte = (3500.0 - 1000.0 * np.exp(-t / 0.05)) * k.ton
+        return huelle * flackern * _band(f, mitte, 0.9) * _hp(f, 1500.0) * _tp(f, 6500.0, 4)
     return _malen(rng, d, verlauf, fenster=1024, korrelation=0.4)
 
 
@@ -1330,13 +1344,14 @@ def _regen_teppich(k, n):
 
 @_teppich("wind_teppich")
 def _wind_teppich(k, n):
-    # Wind: breites, rosa Luftrauschen bis 1,2 kHz in langsamen Böen (links und rechts etwas versetzt), drei
-    # schmale Bänder (330 / 470 / 640 Hz) mit eigener, langsamer Lautstärke als ganz dezentes Heulen und
-    # Blätterrascheln (2,5–6 kHz) nur bei starken Böen. Gemütlich, nicht unheimlich.
+    # Wind: breites, rosa Luftrauschen 90 Hz – 1,2 kHz (darunter steil weg: kein Dröhnen unter der Stimme) in
+    # langsamen Böen (links und rechts etwas versetzt), drei schmale Bänder (330 / 470 / 640 Hz) mit eigener,
+    # langsamer Lautstärke als ganz dezentes Heulen und Blätterrascheln (2,5–6 kHz) nur bei starken Böen.
+    # Gemütlich, nicht unheimlich.
     rng = k.rng
     boeen = 0.62 + 0.38 * np.tanh(_glatt(rng, n, 0.12, 1))
     boeen = np.clip(boeen + 0.08 * _glatt(rng, n, 0.2, 2), 0.05, 1.2)
-    luft = _kreis_rauschen(rng, n, lambda f: _hp(f, 60.0, 1) * _tp(f, 1200.0) / np.sqrt(np.maximum(f, 30.0) / 100.0))
+    luft = _kreis_rauschen(rng, n, lambda f: _hp(f, 90.0, 2) * _tp(f, 1200.0) / np.sqrt(np.maximum(f, 30.0) / 100.0))
     heulen = np.zeros((n, 2))
     for mitte in (330.0, 470.0, 640.0):
         band = _kreis_rauschen(rng, n, lambda f, m=mitte: _band(f, m * k.ton, 0.1))

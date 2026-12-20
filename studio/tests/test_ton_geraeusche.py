@@ -6,10 +6,13 @@ Aufruf (im Repository-Ordner):  python3 studio/tests/test_ton_geraeusche.py
 Prüft: die Namen genau wie vereinbart, gleiche Eingabe = bitgleiches Ergebnis (auch in einem neuen Prozess
 mit anderem Hash-Zufall), Form (n, 2) float32 mit 48000 Hz, Länge 0,08–2,5 s, Spitze -3 dBFS (±0,1 dB),
 keine NaN, Anfang und Ende bei 0, kein Gleichanteil, Teppiche genau so lang wie bestellt (sanft ein- und
-ausgeblendet oder nahtlos schleifbar), Varianten klingen anders, Fehlermeldungen, die Lautheit, die
-Kommandozeile (--liste, --alle, --name, --bild) und die Rechenzeit. Ohne Netz, ohne Schlüssel.
+ausgeblendet oder nahtlos schleifbar), Varianten klingen anders, kinderfreundlicher Klang (kein Dröhnen
+im Tiefbass, Bumm-Geräusche kurz, nichts Spitzes über 10 kHz, gezupfte Saiten ohne Knacks), die Spieluhr
+erfindet eigene Melodien nach festen Regeln, Fehlermeldungen, die Lautheit, die Kommandozeile (--liste,
+--alle, --name, --bild) und die Rechenzeit. Ohne Netz, ohne Schlüssel.
 """
 import hashlib
+import itertools
 import json
 import os
 import shutil
@@ -47,6 +50,26 @@ def db(x):
 
 def fingerabdruck(x):
     return hashlib.sha256(np.ascontiguousarray(x).tobytes()).hexdigest()
+
+
+def spektrum(x):
+    """Leistung je Frequenz (Hz) des Mono-Mixes."""
+    m = np.asarray(x, dtype=float).mean(axis=1) if np.ndim(x) == 2 else np.asarray(x, dtype=float)
+    return np.fft.rfftfreq(len(m), 1 / RATE), np.abs(np.fft.rfft(m)) ** 2
+
+
+def nur_band(x, unten=0.0, oben=RATE / 2):
+    """Mono-Mix, nur die Frequenzen von unten bis oben (Hz) – ideal gefiltert per FFT."""
+    m = np.asarray(x, dtype=float).mean(axis=1) if np.ndim(x) == 2 else np.asarray(x, dtype=float)
+    nfft = 1 << int(np.ceil(np.log2(len(m) + RATE)))
+    f = np.fft.rfftfreq(nfft, 1 / RATE)
+    return np.fft.irfft(np.fft.rfft(m, nfft) * ((f >= unten) & (f < oben)), nfft)[:len(m)]
+
+
+def alle_varianten(varianten=(0, 1, 2)):
+    """Jedes Geräusch in mehreren Varianten (Teppiche 6 s) als Liste (name, variante, signal)."""
+    return [(name, v, g.erzeuge_teppich(name, 6.0, v) if name in TEPPICHE else g.erzeuge(name, v))
+            for name in EINZEL + TEPPICHE for v in varianten]
 
 
 class NamenTest(unittest.TestCase):
@@ -113,6 +136,67 @@ class EinzelTest(unittest.TestCase):
         x = g.erzeuge("plopp")
         x[:] = 0
         self.assertAlmostEqual(db(g.erzeuge("plopp")), -3.0, delta=0.1)
+
+
+class KinderfreundlichTest(unittest.TestCase):
+    """Weich, warm, nichts Schrilles: Messungen, die die Fehler alter Fassungen gefunden hätten."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.alle = alle_varianten()   # einmal rechnen, in mehreren Tests prüfen
+
+    def test_kein_droehnen_im_tiefbass(self):
+        # unter 60 Hz hört man am Handy nichts – dort darf kaum Energie liegen (alte Schockwelle: 70 %)
+        for name, v, x in self.alle:
+            with self.subTest(name=name, variante=v):
+                f, p = spektrum(x)
+                self.assertLess(p[(f > 20) & (f < 60)].sum() / p[f > 20].sum(), 0.2)
+
+    def test_bumm_geraeusche_sind_kurz(self):
+        # Bumm-Geräusche weich und begrenzt: der Tiefbass (< 150 Hz) ist nach 0,7 s mindestens 40 dB leiser
+        for name in ("knall", "plumps", "schockwelle", "blitz_zing", "platsch"):
+            for v in (0, 1, 2):
+                with self.subTest(name=name, variante=v):
+                    x = g.erzeuge(name, v)
+                    tief = nur_band(x, 0.0, 150.0)
+                    rest = np.abs(tief[int(0.7 * RATE):])
+                    if len(rest):
+                        self.assertLess(20 * np.log10(rest.max() / np.abs(x).max() + 1e-12), -40.0)
+
+    def test_nichts_spitzes_ueber_10_khz(self):
+        # kaum Energie über 10 kHz und keine spitzen Knackser dort (alte Harfe und altes Eis: -18 dB)
+        for name, v, x in self.alle:
+            with self.subTest(name=name, variante=v):
+                f, p = spektrum(x)
+                self.assertLess(p[f > 10000].sum() / p[f > 20].sum(), 0.01)
+                hoch = nur_band(x, 10000.0)
+                self.assertLess(20 * np.log10(np.abs(hoch).max() / np.abs(x).max() + 1e-12), -20.0)
+
+    def test_gezupfte_saite_ohne_knacks(self):
+        # Karplus-Strong: die Schleife muss beim ersten Umlauf nahtlos weiterlaufen (alter Fehler: bis -10 dB)
+        for midi in (48, 55, 60, 64, 67, 72, 76, 79, 84):
+            for samen in range(3):
+                with self.subTest(midi=midi, samen=samen):
+                    s = g._zupfen(np.random.default_rng(samen), g._hz(midi), 1.0, t60=1.5, hell=0.45)
+                    hoch = nur_band(s, 10000.0)[:int(0.03 * RATE)]
+                    self.assertLess(20 * np.log10(np.abs(hoch).max() / np.abs(s).max()), -18.0)
+
+    def test_spieluhr_erfindet_eigene_melodien(self):
+        # Regeln gegen bekannte Lieder: nur C-Dur-Pentatonik C5–C7, keine Tonwiederholung, kein Hin-und-Her
+        # (A-B-A), keine großen Sprünge, mindestens 4 verschiedene Töne, Schluss auf C; Varianten verschieden
+        melodien = set()
+        for v in range(60):
+            with self.subTest(variante=v):
+                m = g._melodie(g._kontext("noten", v).rng)
+                self.assertEqual(len(m), 6)
+                self.assertTrue(all(72 <= t <= 96 and t % 12 in (0, 2, 4, 7, 9) for t in m), m)
+                self.assertTrue(all(a != b for a, b in itertools.pairwise(m)), m)
+                self.assertTrue(all(a != c for a, c in zip(m, m[2:])), m)
+                self.assertTrue(all(abs(b - a) <= 8 for a, b in itertools.pairwise(m)), m)  # ≤ 3 Leitertöne
+                self.assertGreaterEqual(len(set(m)), 4)
+                self.assertEqual(m[-1] % 12, 0)
+                melodien.add(tuple(m))
+        self.assertGreater(len(melodien), 40)
 
 
 class TeppichTest(unittest.TestCase):
