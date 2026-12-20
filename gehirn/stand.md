@@ -29,9 +29,9 @@
 - Doku des Autopiloten (DAILY.md mit Gehirn, Varianten und Sichern nach jedem Schritt, CLAUDE.md, SETUP.md,
   READMEs), danach Prüfung.
 
-- **Filme 010 „Atemwolken“, 011 „Schau dieses Geschenk nicht zu lange an“ und der Anime-Klötzchen-Test
-  „Blitz gegen Stein“** sind fertig und geprüft (20.12., 08:57 UTC; Endprüfung hat Kameras in 011 und im
-  Anime-Test verbessert). Sie bekommen jetzt eigene Geräusche (X1), dann gehen alle fünf an den Besitzer.
+- **GESCHICKT 20.12. ca. 14:40 UTC:** 008, 009, 010, 011 und der Anime-Test als Shorts mit eigenen Geräuschen
+  (X1, keine Musik, 9:16) + Upload-Texte; 010/011 in published.json als übergeben. Eigener Ton fertig:
+  `studio/ton/` (Geräusche, Mischen, Zuordnung), `studio/anim/toene.cjs`, `make_video.py --ton`.
   Offene Kleinigkeiten fürs Werkzeug: Schluss-Einstellung zu kurz (make_video endet 0,6 s nach der Stimme,
   FORMAT will 2,5–3 s + 1 s Abblende).
 - **Ton & Spektakel** (Wunsch des Besitzers 20.12.): fremden Sound nicht übernehmen (Urheberrecht) →
