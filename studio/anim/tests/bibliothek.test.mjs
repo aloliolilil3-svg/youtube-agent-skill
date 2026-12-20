@@ -74,6 +74,13 @@ function grossesDrehbuch() {
     else if (n === 'schweben') ef.requisiten = ['h'];
     else if (n === 'leine') Object.assign(ef, { an: 'kind.hand_rechts', zu: 'tt' });   // „zu“ ist Pflicht
     else if (!e.welt) ef.an = 'kind';
+    // übrige Pflicht-Parameter (auch neuer Erweiterungen) mit einem passenden Beispielwert füllen,
+    // sonst scheitert schon der Prüfer und der Effekt würde nie gebaut
+    for (const [pn, spec] of Object.entries(e.parameter || {})) {
+      if (!spec.pflicht || ef[pn] !== undefined) continue;
+      const bsp = { ziel: 'tt', vec3: [0.6, 1.6, -0.8], farbe: '#ff8800', farben: ['#ff8800', '#ffffff'], bool: true, text: 'Test', wahl: spec.werte?.[0] }[spec.typ];
+      ef[pn] = spec.standard ?? bsp ?? (['zahl', 'ganzzahl', 'dauer', 'winkel', 'richtung'].includes(spec.typ) ? (spec.min ?? 1) : undefined);
+    }
     efSzenen.effekte.push(ef);
   }
   szenen.push(efSzenen);
