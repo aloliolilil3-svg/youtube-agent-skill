@@ -19,6 +19,7 @@ mindmap
       Serie Eckhausen
       Anime-Kämpfe geplant
       Spektakel-Momente
+      Prompt-Vorlagen Klötzchen und Wissenschaft
     Produktion
       Geschichte schreiben
       Stimme
@@ -64,6 +65,9 @@ mindmap
 - **Anime-Kämpfe** (geplant, mit Higgsfield; nur eigene Kämpfer) → [anime-kaempfe.md](anime-kaempfe.md),
   Kämpfer + Duelle `studio/anime/`, Werkzeug [higgsfield.md](higgsfield.md)
 - **Trends** (was gerade viral geht, als eigene Ideen) → [trends.md](trends.md)
+- **Prompt-Vorlagen** (vom Besitzer, 20.12.): Klötzchen-Geschichte aus einem Prompt (unsere Maschine) und
+  Wissenschafts-Video „Was wäre, wenn …?“ (Higgsfield) – Claude macht solche Videos selbstständig und schreibt
+  neue Prompts derselben Art → [prompt-vorlagen.md](prompt-vorlagen.md)
 - **Spektakel** (mindestens ein großer Effekt-Moment pro Video: Weltraum, krasse Kräfte, Verwandlung …) →
   [varianten.md](varianten.md) S
 

@@ -44,6 +44,12 @@
   Nach dem Workflow ton-werkstatt: Standard in `studio/config.json` auf „Musik aus, Geräusche an“, dann 008–011
   und den Anime-Test mit Geräuschen neu mischen und schicken. Fremde Lieder baut Claude nie selbst ein.
 
+- **Prompt-Vorlagen des Besitzers** (20.12.) → `gehirn/prompt-vorlagen.md`. Wunsch: „mache mir diese Sachen in
+  Zukunft alleine“. Vorlage A (Klötzchen-Geschichte aus Prompt): erstes Video **012 „Zauberuhr“** (Jack, Emma,
+  Uhrmacher) entsteht gerade (Workflow film-012-zeituhr). Vorlage B (Wissenschaft „Keine Schmerzen mehr?“,
+  realistische Anatomie): braucht die volle Higgsfield-Verbindung – bis dahin vorbereiten (Stimme, Szenen-Prompts,
+  Schnitt-Werkzeug mit 2–5-Wort-Untertiteln), Kosten-Grenze 200 Credits pro Video.
+
 ## Als Nächstes
 0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):
    - Filme 008 und 009: fertig, am 20.12. um 03:13 UTC geschickt und als übergeben eingetragen.
