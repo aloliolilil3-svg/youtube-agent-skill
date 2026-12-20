@@ -40,6 +40,282 @@ Create a 55-second vertical 9:16 cinematic Roblox-inspired 3D animated short fil
 Probiere diesen prompt und stelle mir anhand von diesen eine roblox story her
 ```
 
+### A4. Zweiter Prompt des Besitzers (wörtlich, 20.12.2026 nachmittags) – „In dieser Stadt wird alles lebendig,
+was du zeichnest“, Teil 1 von 3 (30 s) → Video 013
+Neu gegenüber A3: genaue Zeitleiste in 5-s-Schritten, Erzähltext schon fertig auf Deutsch (Ich-Erzähler),
+Teil 1 einer 90-s-Geschichte (Teile 2 und 3 schreiben wir selbst weiter, falls er keine Prompts dafür schickt),
+Untertitel 1–4 Wörter mit gelben/roten Schlüsselwörtern, kein Abblenden am Ende.
+```text
+GENERATE EXACTLY 30 SECONDS OF VERTICAL VIDEO.
+
+MANDATORY VIDEO FORMAT:
+9:16 PORTRAIT ORIENTATION.
+1080x1920 resolution.
+Vertical full-screen smartphone composition.
+Do not generate landscape footage.
+Do not generate horizontal 16:9 footage.
+No black bars.
+No cinematic letterboxing.
+Keep all important characters, objects and subtitles
+inside the central vertical safe area.
+
+Create an original, highly engaging Roblox-style 3D
+animated storytelling video for TikTok, YouTube Shorts
+and Instagram Reels.
+
+This is PART 1 of a continuous 90-second story.
+
+TITLE:
+In This Town, Everything You Draw Comes Alive.
+
+VISUAL STYLE:
+
+Authentic Roblox-inspired 3D game animation with classic
+block-shaped characters, rectangular arms and legs,
+simple expressive cartoon faces, smooth plastic materials,
+colorful suburban houses, bright green grass, blue skies,
+blocky trees, sidewalks and colorful vehicles.
+
+The environment should look like an actual animated
+Roblox suburban roleplay town.
+
+Use bright saturated colors, clean lighting, smooth
+character animation, exaggerated facial expressions,
+comedic timing and dynamic camera movement.
+
+Do not use realistic human anatomy.
+Do not use realistic human skin.
+Do not use Minecraft-style textures.
+Keep the classic blocky Roblox appearance.
+
+MAIN CHARACTER — FINN:
+
+A young male Roblox avatar with medium brown layered
+bacon-style hair, bright blue hoodie with a small white
+lightning symbol, black trousers, white sneakers and
+a simple expressive Roblox face.
+
+He carries a yellow sketchbook and a large red pencil.
+
+Maintain exactly the same character design throughout
+all scenes.
+
+DOG — BUDDY:
+
+A small, adorable, block-shaped golden-brown puppy
+with floppy dark brown ears, black round eyes,
+a white patch on his chest and a bright red collar
+with a circular golden tag.
+
+MAGICAL WORLD RULE:
+
+Everything somebody draws becomes a real three-dimensional
+object for exactly 60 seconds.
+
+A floating red countdown timer appears above each
+magical creation.
+
+When the timer reaches zero, the creation disappears
+into small colorful square particles.
+
+Use the same magical effect throughout the entire story.
+
+00–05 SECONDS:
+
+Start immediately with an overhead close-up of Finn
+drawing a giant slice of pepperoni pizza inside his
+yellow sketchbook.
+
+The camera rapidly zooms toward the drawing.
+
+Golden magical particles explode from the paper.
+
+A giant three-dimensional pizza suddenly appears
+above Finn and falls directly into his arms.
+
+Finn reacts with an exaggerated surprised Roblox face.
+
+A bright red floating timer appears above the pizza.
+
+Display timer: 00:60.
+
+GERMAN NARRATION:
+„In dieser Stadt wird alles, was du zeichnest,
+für genau sechzig Sekunden lebendig!“
+
+Sound effects:
+Magical sparkle, cartoon pop and dramatic bass hit.
+
+05–10 SECONDS:
+
+Show a colorful Roblox neighborhood.
+
+A wealthy-looking boy draws a golden sports car.
+
+The sports car magically appears.
+
+Another girl draws a giant pink unicorn and rides it
+across the street.
+
+A third character accidentally draws a giant chicken
+that begins chasing him.
+
+Use quick comedic cuts and exaggerated reactions.
+
+Keep each character vertically centered.
+
+GERMAN NARRATION:
+„Die einen zeichneten sich Sportwagen,
+die anderen Einhörner. Und manche hatten
+einfach überhaupt kein Talent.“
+
+Sound:
+Cartoon running sounds and funny chicken noises.
+
+10–15 SECONDS:
+
+Return to Finn sitting on a park bench eating
+his magical pizza.
+
+Show the red countdown changing from 00:03
+to 00:02, then 00:01 and finally 00:00.
+
+The remaining pizza suddenly disappears just before
+Finn takes another bite.
+
+His mouth remains open.
+
+He looks directly toward the camera with a completely
+disappointed Roblox expression.
+
+GERMAN NARRATION:
+„Das Problem? Sobald die Zeit abgelaufen war,
+verschwand einfach alles wieder.“
+
+Sound:
+Clock ticking, magical disappearance and comedic pop.
+
+15–20 SECONDS:
+
+Transition into a warm emotional flashback.
+
+Show Finn playing with his golden-brown puppy Buddy
+in front of a small white suburban house with
+a bright blue roof.
+
+Buddy catches a red ball, jumps into Finn's arms
+and happily wags his tail.
+
+Finn laughs and hugs Buddy.
+
+Use warm afternoon sunlight and smooth camera movement.
+
+GERMAN NARRATION:
+„Mir war das eigentlich egal. Denn das Wichtigste
+in meinem Leben war sowieso mein Hund Buddy.“
+
+20–25 SECONDS:
+
+Suddenly change the emotional atmosphere.
+
+Show the following morning.
+
+Finn opens the front door carrying Buddy's food bowl.
+
+The backyard gate is open.
+
+The red ball lies alone on the grass.
+
+Buddy is missing.
+
+Finn drops the food bowl and runs through the garden.
+
+His expression changes from happiness to fear.
+
+GERMAN NARRATION:
+„Doch eines Morgens stand unser Gartentor offen.
+Und Buddy war spurlos verschwunden.“
+
+Sound:
+Metal bowl hitting the ground.
+Music becomes emotional.
+
+25–30 SECONDS:
+
+Show Finn sitting alone inside his bedroom at sunset.
+
+Several missing-dog posters are visible on the wall.
+
+He holds a photograph of Buddy.
+
+A tear rolls down his blocky face.
+
+He slowly opens his yellow sketchbook and picks up
+his red pencil.
+
+The camera moves over his right shoulder.
+
+He begins drawing Buddy's familiar face.
+
+GERMAN NARRATION:
+„Nachdem ich ihn überall gesucht hatte,
+kam mir eine verrückte Idee.“
+
+EXACT FINAL FRAME:
+
+Over-the-shoulder close-up of Finn's yellow sketchbook.
+An almost completed drawing of Buddy.
+The red pencil touching the paper.
+Warm orange sunset lighting.
+Finn's blue sleeve visible on the right side.
+
+Do not reveal the magical dog yet.
+Do not fade to black.
+Do not include an outro.
+
+VOICEOVER:
+
+Natural youthful German male storyteller.
+First-person narration.
+Energetic, emotional and expressive.
+Natural German pronunciation.
+Keep narration synchronized with the timeline.
+
+SUBTITLES:
+
+Large bold white uppercase German captions.
+Thick black outline.
+Display 1–4 words at a time.
+Highlight important words in yellow or red.
+Position captions around 65% of the vertical screen.
+Keep captions away from faces.
+
+AUDIO:
+
+Playful adventure music gradually transitioning
+into emotional piano.
+Synchronized Roblox-style sound effects.
+
+NEGATIVE PROMPT:
+
+No horizontal video.
+No landscape orientation.
+No black borders.
+No realistic humans.
+No inconsistent characters.
+No changing clothes.
+No distorted faces.
+No extra limbs.
+No random text.
+No watermarks.
+No logos.
+No static slideshow.
+No end screen.
+
+FINAL OUTPUT MUST BE 9:16 VERTICAL,
+1080x1920, EXACTLY 30 SECONDS. ersteelle mir auch dieses video dann
+```
+
 ---
 
 ## Vorlage B – Wissenschafts-Video „Was wäre, wenn …?“
