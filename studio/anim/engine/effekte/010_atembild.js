@@ -36,19 +36,25 @@ const FISCH_SCHWANZ = [[0.38, 0], [1.05, 0.46], [0.92, 0], [1.05, -0.46]];
 const FISCH_FLOSSE = [[-0.42, 0.3], [0.12, 0.3], [-0.22, 0.66]];
 const OHR_L = [[-0.74, 0.28], [-0.18, 0.62], [-0.66, 1.08]];
 const OHR_R = OHR_L.map(([x, y]) => [-x, y]);
-const BERGE = [[-0.62, 0.85], [0.05, 1.25], [0.66, 0.78]];
+// Wolkenberge: drei spitze Gipfel mit Tälern dazwischen (Gipfel x, Höhe, Steilheit)
+const BERGE = [[-0.72, 0.82, 1.55], [0.02, 1.25, 1.45], [0.74, 0.92, 1.6]];
 const RIESE = [[0, 0.3, 0.62], [-0.62, 0.05, 0.47], [0.62, 0.08, 0.5], [-1.08, -0.12, 0.33], [1.1, -0.1, 0.35], [0.25, 0.72, 0.42], [-0.32, 0.62, 0.37], [0.75, 0.45, 0.3]];
 const WOELKCHEN = [[0, 0, 0.35], [-0.32, -0.06, 0.25], [0.34, -0.04, 0.27], [0.06, 0.26, 0.25]];
+// Augen als Lücken in der Wolke (Fisch, Katze) – so liest man die Tiere sofort
+const FISCH_AUGE = [-0.6, 0.09, 0.115];
+const KATZE_AUGEN = [[-0.28, 0.13, 0.125], [0.28, 0.13, 0.125]];
+const KATZE_NASE = [0, -0.14, 0.085];
 
+// d = Abstand der Wölkchen (kleiner = schärfere Umrisse, mehr Wölkchen), rf = Wölkchen-Radius pro Abstand
 const FORM_DEF = {
-  herz: { bb: [-1.2, -1.05, 1.2, 1.3], d: 0.19, rf: 0.64, drin: (x, y) => { const a = x * x + y * y - 1; return a * a * a - x * x * y * y * y <= 0; } },
-  stern: { bb: [-1, -0.85, 1, 1], d: 0.15, rf: 0.62, drin: (x, y) => inPolygon(x, y, STERN) },
-  tanne: { bb: [-0.85, -0.9, 0.85, 1.0], d: 0.12, rf: 0.62, drin: (x, y) => TANNE.some((t) => inPolygon(x, y, t)) || (Math.abs(x) <= 0.13 && y >= -0.88 && y <= -0.5) },
-  schneemann: { bb: [-0.5, -0.96, 0.5, 1.12], d: 0.115, rf: 0.62, drin: (x, y) => inKreis(x, y, 0, -0.5, 0.45) || inKreis(x, y, 0, 0.17, 0.33) || inKreis(x, y, 0, 0.66, 0.24) || (Math.abs(x) <= 0.15 && y >= 0.86 && y <= 1.1) || (Math.abs(x) <= 0.27 && y >= 0.84 && y <= 0.92) },
-  mond: { bb: [-1, -1, 1, 1], d: 0.14, rf: 0.62, drin: (x, y) => inKreis(x, y, 0, 0, 1) && !inKreis(x, y, 0.52, 0.26, 0.86) },
-  fisch: { bb: [-0.95, -0.5, 1.05, 0.66], d: 0.115, rf: 0.62, drin: (x, y) => ((x + 0.2) / 0.74) ** 2 + (y / 0.44) ** 2 <= 1 || inPolygon(x, y, FISCH_SCHWANZ) || inPolygon(x, y, FISCH_FLOSSE) },
-  katze: { bb: [-0.8, -0.78, 0.8, 1.08], d: 0.12, rf: 0.62, drin: (x, y) => inKreis(x, y, 0, 0, 0.76) || inPolygon(x, y, OHR_L) || inPolygon(x, y, OHR_R) },
-  berge: { bb: [-1.3, -0.05, 1.3, 1.3], d: 0.12, rf: 0.72, drin: (x, y) => y >= -0.05 && Math.abs(x) <= 1.25 && BERGE.some(([px, h]) => y <= h - Math.abs(x - px) * 1.25) },
+  herz: { bb: [-1.2, -1.05, 1.2, 1.3], d: 0.125, rf: 0.68, drin: (x, y) => { const a = x * x + y * y - 1; return a * a * a - x * x * y * y * y <= 0; } },
+  stern: { bb: [-1, -0.85, 1, 1], d: 0.1, rf: 0.66, drin: (x, y) => inPolygon(x, y, STERN) },
+  tanne: { bb: [-0.85, -0.9, 0.85, 1.0], d: 0.085, rf: 0.66, drin: (x, y) => TANNE.some((t) => inPolygon(x, y, t)) || (Math.abs(x) <= 0.13 && y >= -0.88 && y <= -0.5) },
+  schneemann: { bb: [-0.5, -0.96, 0.5, 1.12], d: 0.08, rf: 0.66, drin: (x, y) => inKreis(x, y, 0, -0.5, 0.45) || inKreis(x, y, 0, 0.17, 0.33) || inKreis(x, y, 0, 0.66, 0.24) || (Math.abs(x) <= 0.15 && y >= 0.86 && y <= 1.1) || (Math.abs(x) <= 0.27 && y >= 0.84 && y <= 0.92) },
+  mond: { bb: [-1, -1, 1, 1], d: 0.1, rf: 0.66, drin: (x, y) => inKreis(x, y, 0, 0, 1) && !inKreis(x, y, 0.52, 0.26, 0.86) },
+  fisch: { bb: [-0.95, -0.5, 1.05, 0.66], d: 0.082, rf: 0.66, drin: (x, y) => (((x + 0.2) / 0.74) ** 2 + (y / 0.44) ** 2 <= 1 || inPolygon(x, y, FISCH_SCHWANZ) || inPolygon(x, y, FISCH_FLOSSE)) && !inKreis(x, y, FISCH_AUGE[0], FISCH_AUGE[1], FISCH_AUGE[2]) },
+  katze: { bb: [-0.8, -0.78, 0.8, 1.08], d: 0.08, rf: 0.66, drin: (x, y) => (inKreis(x, y, 0, 0, 0.76) || inPolygon(x, y, OHR_L) || inPolygon(x, y, OHR_R)) && !KATZE_AUGEN.some(([cx, cy, r]) => inKreis(x, y, cx, cy, r)) && !inKreis(x, y, KATZE_NASE[0], KATZE_NASE[1], KATZE_NASE[2]) },
+  berge: { bb: [-1.3, -0.05, 1.3, 1.3], d: 0.075, rf: 0.7, drin: (x, y) => y >= -0.05 && Math.abs(x) <= 1.25 && BERGE.some(([px, h, st]) => y <= h - Math.abs(x - px) * st) },
   riesenwolke: { bb: [-1.45, -0.42, 1.45, 1.15], d: 0.105, rf: 0.72, drin: (x, y) => y >= -0.38 && RIESE.some(([cx, cy, r]) => inKreis(x, y, cx, cy, r)) },
   woelkchen: { bb: [-0.6, -0.32, 0.62, 0.52], d: 0.16, rf: 0.7, drin: (x, y) => WOELKCHEN.some(([cx, cy, r]) => inKreis(x, y, cx, cy, r)) },
 };
@@ -115,6 +121,7 @@ registriereEffekt({
     schnee_flaeche: { typ: 'vec3', standard: [0, 0, 0], beschreibung: 'Schneefläche [Breite x, Höhe der Startschicht, Tiefe z] in m (0 = automatisch nach Bildgröße)' },
     schnee_versatz: { typ: 'vec3', standard: [0, 0, 0], beschreibung: 'Mitte der Schneefläche relativ zur Bildmitte [x, y, z] in m (Welt)' },
     variante: { typ: 'ganzzahl', min: 0, max: 9999, standard: 0, beschreibung: 'andere Puff-Anordnung derselben Form (gleiche Zahl = gleiches Bild, auch in anderen Szenen)' },
+    spiegeln: { typ: 'bool', standard: false, beschreibung: 'Bild links/rechts spiegeln (z. B. Fisch schaut nach rechts)' },
   },
   erzeuge(ctx, o) {
     const { THREE } = ctx;
@@ -179,6 +186,7 @@ registriereEffekt({
     const rechts = new THREE.Vector3(), oben = new THREE.Vector3(), hinten = new THREE.Vector3();
     const mundW = new THREE.Vector3(), mitteW = new THREE.Vector3(), basisW = new THREE.Vector3(), tmp = new THREE.Vector3();
     const flug = Math.max(0.12, o.aufbau * 0.32), takt = Math.max(0.0, o.aufbau - flug);
+    const sx = o.spiegeln ? -1 : 1;
 
     /** Weltlage der Bildmitte zur lokalen Zeit L (ohne Kameraabhängigkeit). */
     function mitteBei(L, objPos, objQ, aus) {
@@ -216,7 +224,7 @@ registriereEffekt({
           const u = clamp(a / flug);
           const wob = Math.sin(L * (1.3 + p.z2) + p.z1 * 6.28) * 0.06;
           // Ziel in Welt: Mitte + Kamera-Achsen
-          P.copy(mitteW).addScaledVector(rechts, p.x * W * (1 + 0.02 * wob)).addScaledVector(oben, (p.y + wob * p.s * 0.4) * W).addScaledVector(hinten, p.z * W);
+          P.copy(mitteW).addScaledVector(rechts, sx * p.x * W * (1 + 0.02 * wob)).addScaledVector(oben, (p.y + wob * p.s * 0.4) * W).addScaledVector(hinten, p.z * W);
           if (u < 1) { const k = EASING.raus(u); tmp.copy(mundW).lerp(P, k); tmp.y += Math.sin(Math.PI * k) * 0.12 * W * (p.z3 - 0.3); P.copy(tmp); }
           const sEnd = p.s * W;
           let s;
@@ -246,7 +254,7 @@ registriereEffekt({
             let s = a > 0 ? puls * W * 0.11 * d.gr : 0;
             if (kAus > 0) s *= 1 - kAus;
             if (s <= 1e-4) { M.makeScale(0, 0, 0); glitzer.setMatrixAt(k, M); continue; }
-            P.copy(mitteW).addScaledVector(rechts, (p.x + d.dx * p.s) * W).addScaledVector(oben, (p.y + d.dy * p.s) * W).addScaledVector(hinten, (p.z + p.s * 1.2) * W);
+            P.copy(mitteW).addScaledVector(rechts, sx * (p.x + d.dx * p.s) * W).addScaledVector(oben, (p.y + d.dy * p.s) * W).addScaledVector(hinten, (p.z + p.s * 1.2) * W);
             if (kam && P.distanceTo(kam.position) < o.kamera_abstand) { M.makeScale(0, 0, 0); glitzer.setMatrixAt(k, M); continue; }
             zuLokal(P, objPos, tmp);
             S.set(s, s, s);
