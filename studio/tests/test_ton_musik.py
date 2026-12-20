@@ -6,10 +6,11 @@ Aufruf (im Repository-Ordner):  python3 studio/tests/test_ton_musik.py
 Prüft alle 7 Stimmungen: genaue Länge, gleiche Musik bei gleichem Seed (auch in einem neuen Prozess mit anderem
 PYTHONHASHSEED), andere Melodie bei anderem Seed, Melodietöne in der Tonleiter, auf starken Zeiten (1 und 3)
 Akkordtöne, Phrasen mit Schlusston (Ganzschluss auf dem Grundton), wiederholtes Motiv, meist Schritte statt
-Sprünge, festes Tempo im Raster, Aufbau (Vorspiel leiser und dünner), keine Lautheitssprünge, Spitzen höchstens
--3 dBFS, etwa -20 LUFS, kein NaN, leises Ende, wenig Energie im Sprachbereich 1–4 kHz, mäßige Stereobreite und
-die Rechenzeit (60 s Musik in unter 20 s Rechenzeit). Mit ffmpeg wird die Lautheit zusätzlich mit ebur128
-gemessen (sonst übersprungen). Die Befehlszeile läuft echt; WAV und Prüfbild landen in einem Temp-Ordner.
+Sprünge, keine Anfänge bekannter Lieder (in jeder Tonart), festes Tempo im Raster, Aufbau (Vorspiel kurz, leiser
+und dünner), keine Lautheitssprünge und keine Löcher, Spitzen höchstens -3 dBFS, etwa -20 LUFS, kein NaN, leises
+Ende, wenig Energie im Sprachbereich 1–4 kHz, mäßige Stereobreite und die Rechenzeit (60 s Musik in unter 20 s
+Rechenzeit). Mit ffmpeg wird die Lautheit zusätzlich mit ebur128 gemessen (sonst übersprungen). Die Befehlszeile
+läuft echt; WAV und Prüfbild landen in einem Temp-Ordner.
 """
 import hashlib
 import math
@@ -97,11 +98,11 @@ class MusikTest(unittest.TestCase):
                 self.assertTrue(np.isfinite(y).all())
                 self.assertLessEqual(float(np.abs(y).max()), GRENZE)
         for stimmung in musik.NAMEN:  # Plan: Takte + Ausklang ergeben genau die Dauer
-            for dauer in (1.0, 4.0, 9.5) + DAUERN + (120.0,):
+            for dauer in (0.1, 0.3, 1.0, 4.0, 9.5) + DAUERN + (120.0,):
                 p = musik.plan(stimmung, dauer, "laenge")
                 ende = p.takte[-1].start + p.takte[-1].laenge
                 self.assertAlmostEqual(ende, dauer, places=6)
-                self.assertGreaterEqual(p.ausklang, 1.0 if dauer < 3 else 1.55)
+                self.assertGreaterEqual(p.ausklang, min(dauer, 1.0) if dauer < 3 else 1.55)
                 self.assertTrue(all(n.zeit < dauer for n in p.noten))
 
     def test_gleich_bei_gleichem_seed(self):
@@ -220,6 +221,25 @@ class MusikTest(unittest.TestCase):
         self.assertLess(gross / gesamt, 0.03)            # … selten Sprünge über eine Quinte
         self.assertLess(tritonus / gesamt, 0.01)
 
+    def test_keine_bekannten_lieder(self):
+        """Kein Stück einer Melodie darf wie der Anfang eines bekannten Lieds klingen (in jeder Tonart)."""
+        self.assertGreaterEqual(len(musik.BEKANNTE_LIEDER), 20)
+        self.assertEqual(musik.bekanntes_lied([67, 69, 67, 65, 64, 65, 67]), "London Bridge")
+        for name, text in musik.BEKANNTE_LIEDER.items():  # die Prüfung erkennt jedes Lied, auch versetzt/eingebettet
+            toene = musik._liedtoene(text)
+            self.assertGreaterEqual(len(toene), musik.SPERR_FENSTER, name)
+            for k in (-7, -2, 0, 3, 5):
+                with self.subTest(lied=name, versetzt=k):
+                    self.assertIsNotNone(musik.bekanntes_lied([55, 57] + [x + k for x in toene] + [62]))
+                    self.assertIsNotNone(musik.bekanntes_lied([x + k for x in toene[:musik.SPERR_ANFANG]]))
+        self.assertIsNone(musik.bekanntes_lied([60, 62, 64, 62, 67, 65, 69, 67, 64, 65]))  # eine eigene Linie
+        self.assertIsNone(musik.bekanntes_lied([60, 62, 64]))
+        for stimmung in musik.NAMEN:
+            for k in range(30):
+                p = musik.plan(stimmung, (17.0, 31.0, 46.0)[k % 3], f"lied-{k}")
+                with self.subTest(stimmung=stimmung, seed=k):
+                    self.assertIsNone(musik.bekanntes_lied([m[3] for m in p.melodie]))
+
     def test_keine_tonketten(self):
         """Eigene Melodien: nie dreimal derselbe Ton hintereinander – so beginnen viele bekannte Kinder- und
         Weihnachtslieder (z. B. „Jingle Bells“, „O Tannenbaum“), die wir nicht nachmachen."""
@@ -252,6 +272,8 @@ class MusikTest(unittest.TestCase):
             stufen = [t.ausbau for t in p.takte if t.teil in ("A", "B")]
             self.assertEqual(stufen, sorted(stufen))
             vorspiel = [t for t in p.takte if t.teil == "intro"]
+            # Vorspiel höchstens 2 Takte – 3 nur, wenn es trotzdem kurz bleibt (unter der Stimme nicht ewig warten)
+            self.assertTrue(len(vorspiel) <= 2 or 3 * takt_s <= musik.LANGES_VORSPIEL, (p.stimmung, p.dauer))
             if vorspiel and len(p.takte) >= 8:
                 ende_v = vorspiel[-1].start + vorspiel[-1].laenge
                 start_e = p.takte[-5].start
@@ -276,6 +298,19 @@ class MusikTest(unittest.TestCase):
                 self.assertLess(float(np.median(koerper) - kurz[0]), 5.0)         # Vorspiel nur etwas leiser
                 self.assertLessEqual(musik.echte_spitze(y), -3.0)
                 self.assertAlmostEqual(musik.lautheit(y), -20.0, delta=0.3)
+
+    def test_keine_loecher(self):
+        """Kein plötzliches Loch: der Pegel (20-ms-Fenster) fällt nie mehr als 15 dB unter seine Umgebung (±0,5 s)."""
+        w = int(0.02 * RATE)
+        for stimmung in musik.NAMEN:
+            with self.subTest(stimmung=stimmung):
+                y = self.klang(stimmung, 30.0, "008-moebel-haustier").astype(np.float64).mean(axis=1)
+                nb = len(y) // w
+                pegel = 10 * np.log10((y[:nb * w].reshape(nb, w) ** 2).mean(axis=1) + 1e-12)
+                umgebung = np.median(np.lib.stride_tricks.sliding_window_view(np.pad(pegel, 25, mode="edge"), 51),
+                                     axis=1)
+                abstand = (pegel - umgebung)[25:-int(2.0 / 0.02)]  # ohne den Anfang und die Ausblende
+                self.assertGreater(float(abstand.min()), -15.0, f"Loch bei {np.argmin(abstand) * 0.02 + 0.5:.2f} s")
 
     @unittest.skipUnless(HAVE_FFMPEG, "ffmpeg fehlt")
     def test_lautheit_mit_ffmpeg(self):

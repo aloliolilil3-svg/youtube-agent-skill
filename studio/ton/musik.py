@@ -15,18 +15,23 @@ Im Programm (Ordner studio/ton in sys.path):
   musik.noten(...)  → Liste von Note(zeit, ton, laenge, instrument, staerke, rolle, pan, hall)
                       (zeit/laenge in Sekunden, ton = MIDI-Nummer, 60 = c'; Schlagzeug: GM-Nummer, z. B. 36 = Kick)
   musik.plan(...)   → Tempo, Tonart, Takte (Teil, Akkorde, Ausbau-Stufe), Melodie im Raster und alle Noten
+  musik.bekanntes_lied([67, 69, 67, 65, 64, 65, 67])  → "London Bridge" (Tonfolge klingt wie ein bekanntes Lied)
 
 Eigener Ton (Regel 6, gehirn/varianten.md, Bereich X): Hier wird nichts geladen, nichts gesampelt und keine fremde
 Datei benutzt. Die Melodien erfindet der Code aus dem Seed – ein kurzes Motiv (1–2 Takte), variiert wiederholt,
 Phrasen von 4 Takten, Perioden von 8 Takten, Schlusswendung am Phrasenende; auf Zählzeit 1 und 3 Akkordtöne, meist
 Schritte, nie dreimal derselbe Ton hintereinander. Keine bekannten Lieder, auch keine alten Volks- oder
-Weihnachtslieder. Die Instrumente sind Rechenformeln: Zupfen (Karplus-Strong), Fläche (verstimmte, weiche Wellen),
-Glocke/Celesta (FM), Bass, Marimba, leises Schlagzeug aus gefiltertem Rauschen; der Hall ist ebenfalls berechnet.
-Gleiche Stimmung + Dauer + Seed = genau dieselbe Musik. Der Seed wird mit SHA-256 zur Zahl (nie Pythons hash()).
+Weihnachtslieder: Zur Sicherheit wird jede Melodie mit den Anfängen von gut 20 sehr bekannten Liedern verglichen
+(BEKANNTE_LIEDER – nur die Tonschritte, in jeder Tonart); passen 6 bzw. 7 Töne am Stück, erfindet der Code die
+Melodie neu (fest pro Seed). Die Instrumente sind Rechenformeln: Zupfen (Karplus-Strong), Fläche (verstimmte,
+weiche Wellen), Glocke/Celesta (FM), Bass, Marimba, leises Schlagzeug aus gefiltertem Rauschen; der Hall ist
+ebenfalls berechnet. Gleiche Stimmung + Dauer + Seed = genau dieselbe Musik. Der Seed wird mit SHA-256 zur Zahl
+(nie Pythons hash()).
 
 Für die Erzählstimme gemacht: weiche Klänge, Melodie in der Mittellage, der Sprachbereich 1–4 kHz wird leicht
-abgesenkt, mäßige Stereobreite, leiser Anfang (Vorspiel meist 2 Takte, je nach Dauer 1–3), danach wird es nach
-und nach etwas voller. Die Datei hat etwa -20 LUFS (integriert, gemessen wie ffmpeg ebur128), Spitzen höchstens
+abgesenkt, mäßige Stereobreite, leiser Anfang (Vorspiel meist 2 Takte; je nach Dauer 1, bei schnellem Tempo auch 3
+Takte, nie länger als 6,5 s außer 2 langsamen Takten), danach wird es nach und nach etwas voller. Die Datei hat
+etwa -20 LUFS (integriert, gemessen wie ffmpeg ebur128), Spitzen höchstens
 -3 dBFS (auch zwischen den Abtastwerten). Sie ist genau `dauer` Sekunden lang (0,1 bis 300 s): Tempo (im Bereich
 der Stimmung) und Taktzahl passen sich der Dauer an, damit die Musik mit dem Schlussakkord endet; der klingt aus
 und wird in den letzten 1,5 s ausgeblendet. Unter etwa 6 s gibt es nur eine Kurzform (1–2 Takte + Schlussakkord).
@@ -53,6 +58,7 @@ ZIEL_LUFS = -20.0            # Lautheit der fertigen Musik (integriert)
 SPITZE_DB = -3.4             # Grenze für Spitzen inkl. Zwischenwerte (Reserve zu -3 dBFS)
 AUSBLENDEN = 1.5             # Sekunden Ausblende am Ende
 MIN_AUSKLANG = 1.6           # so lange klingt der Schlussakkord mindestens
+LANGES_VORSPIEL = 6.5        # Sekunden: ein längeres Vorspiel (3 Takte) wird möglichst vermieden
 MIN_DAUER, MAX_DAUER = 0.1, 300.0  # Sekunden (ein Short hat höchstens 180 s)
 STANDARD_SEED = "rryum"
 NOTENNAMEN = ("C", "Cis", "D", "Es", "E", "F", "Fis", "G", "As", "A", "B", "H")
@@ -66,6 +72,34 @@ STUFEN = {"i": 0, "ii": 1, "iii": 2, "iv": 3, "v": 4, "vi": 5, "vii": 6}
 TROMMELN = {"kick": 36, "schnips": 37, "klatsch": 39, "tom": 45, "shaker": 70, "tick": 76, "schellen": 83}
 SCHLAG_STAERKE = {"X": 1.0, "x": 0.78, "o": 0.5}
 MELODIE_PEGEL = {"glocke": 0.62, "glas": 0.62}  # Glocken klingen lange nach und wirken sonst zu laut
+
+# Nur zum VERMEIDEN: Anfänge sehr bekannter Lieder (Töne in C-Dur bzw. a-Moll; ' = Oktave höher, , = tiefer).
+# Verglichen werden nur die Tonschritte (Halbtöne), also in jeder Tonart und ohne Rhythmus. Enthält eine erfundene
+# Melodie die ersten 6 Töne eines Lieds oder 7 Töne am Stück aus einem dieser Anfänge, erfindet der Code sie neu.
+BEKANNTE_LIEDER = {
+    "Ode an die Freude": "E E F G G F E D C C D E",
+    "Bruder Jakob": "C D E C C D E C E F G",
+    "Alle meine Entchen": "C D E F G G A A",
+    "Hänschen klein": "G E E F D D C D E F G G",
+    "Morgen kommt der Weihnachtsmann": "C C G G A A G F F E E",
+    "Zum Geburtstag viel Glück": "G G A G C' H G G A G D' C'",
+    "Stille Nacht": "G A G E G A G E D' D' H",
+    "Jingle Bells": "E E E E E E E G C D E",
+    "O Tannenbaum": "G, C C C D E E E",
+    "Mary Had a Little Lamb": "E D C D E E E",
+    "London Bridge": "G A G F E F G",
+    "Guten Abend, gut' Nacht": "E E G E E G E G C' H A A G",
+    "Korobeiniki": "E' H C' D' C' H A A C' E' D' C' H",
+    "In der Halle des Bergkönigs": "A H C D E C E",
+    "We Wish You a Merry Christmas": "G, C C D C H, A, A,",
+    "Joy to the World": "C' H A G F E D C",
+    "Deck the Halls": "G F E D C D E C",
+    "Rudolph": "G A G E C' A G",
+    "Yankee Doodle": "C C D E C E D",
+    "Eine kleine Nachtmusik": "G D G D G D G H D'",
+    "Frosty": "G E F G C' H C' D'",
+}
+SPERR_ANFANG, SPERR_FENSTER = 6, 7  # Töne: Liedanfang bzw. beliebiges Stück daraus
 
 # ------------------------------------------------------------------------------------------------ Stimmungen
 # Akkordfolgen: ein Takt pro Wort, zwei Akkorde in einem Takt mit „/“ (z. B. „IV/V“ = IV auf 1, V auf 3).
@@ -367,6 +401,38 @@ def _muster(spur: dict, ausbau: int):
     return spur["muster"][max(stufen)] if stufen else None
 
 
+def _liedtoene(text: str) -> list:
+    """„G, C C D' H“ → MIDI-Töne (C = 60; ' eine Oktave höher, , eine tiefer; H = h wie im Deutschen)."""
+    stufe = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "H": 11}
+    return [60 + stufe[w.strip("',")] + 12 * (w.count("'") - w.count(",")) for w in text.split()]
+
+
+_SPERRE = {}
+
+
+def _sperrliste() -> dict:
+    """{Tonschritte (Halbtöne): Lied}: Liedanfang (SPERR_ANFANG Töne) und jedes Stück aus SPERR_FENSTER Tönen."""
+    if not _SPERRE:
+        for name, text in BEKANNTE_LIEDER.items():
+            toene = _liedtoene(text)
+            iv = tuple(b - a for a, b in zip(toene, toene[1:]))
+            _SPERRE.setdefault(iv[:SPERR_ANFANG - 1], name)
+            for i in range(len(iv) - SPERR_FENSTER + 2):
+                _SPERRE.setdefault(iv[i:i + SPERR_FENSTER - 1], name)
+    return _SPERRE
+
+
+def bekanntes_lied(toene) -> str | None:
+    """Name des bekannten Lieds, wenn die Tonfolge (MIDI-Töne, beliebige Tonart) ein gesperrtes Stück enthält."""
+    sperre = _sperrliste()
+    iv = tuple(b - a for a, b in zip(toene, toene[1:]))
+    for k in (SPERR_ANFANG - 1, SPERR_FENSTER - 1):
+        for i in range(len(iv) - k + 1):
+            if iv[i:i + k] in sperre:
+                return sperre[iv[i:i + k]]
+    return None
+
+
 def _fft_laenge(n: int) -> int:
     """Kleinste Länge >= n mit Faktoren 2, 3, 5 (schnelle FFT)."""
     best = 1 << max(0, (n - 1).bit_length())
@@ -419,10 +485,11 @@ def _form_finden(st: dict, dauer: float, wunsch_bpm: float) -> tuple:
     return best[1], best[2], best[3]
 
 
-def _form_bauen(m: int) -> dict:
-    """Form zur Taktzahl m (Takte vor dem Schlussakkord): Vorspiel, 4-Takt-Phrasen, Zwischenspiel/Anhang (2 Takte),
-    Atemtakt (1 Takt nach einem Ganzschluss) oder die Kurzform für ganz kurze Stücke."""
-    form = dict(vorspiel=0, phrasen=0, zwischen=False, anhang=False, luft=False, kurz=False)
+def _form_bauen(m: int, takt_s: float = 2.0) -> dict:
+    """Form zur Taktzahl m (Takte vor dem Schlussakkord): Vorspiel (meist 2 Takte), 4-Takt-Phrasen,
+    Zwischenspiel/Anhang (2 Takte), Atemtakt (1 Takt nach dem ersten Ganzschluss – bei nur einer Periode und langen
+    Takten nach dem Halbschluss; luft = Nummer der Phrase davor) oder die Kurzform für ganz kurze Stücke."""
+    form = dict(vorspiel=0, phrasen=0, zwischen=False, anhang=False, luft=None, kurz=False)
     if m == 0:
         return form
     if m <= 2:
@@ -436,8 +503,16 @@ def _form_bauen(m: int) -> dict:
     form.update(vorspiel=2, phrasen=phrasen)
     if extra >= 2:
         form["zwischen" if phrasen >= 3 else "anhang"] = True
-    if extra % 2:  # ein Takt übrig: Atemtakt zwischen zwei Teilen, sonst 3 Takte Vorspiel
-        form["luft" if phrasen >= 3 else "vorspiel"] = True if phrasen >= 3 else 3
+    if extra % 2:  # ein Takt übrig: Atemtakt zwischen zwei Teilen, sonst 3 Takte Vorspiel (wenn nicht zu lang)
+        lang = 3 * takt_s > LANGES_VORSPIEL
+        if phrasen >= 3:
+            form["luft"] = 1                       # nach dem ersten Ganzschluss
+        elif lang and (phrasen == 2 or form["anhang"]):
+            form["luft"] = 0                       # nach dem Halbschluss bzw. vor dem Schlussanhang
+        elif lang:
+            form.update(vorspiel=1, anhang=True)   # kurzes Vorspiel, dafür ein Schlussanhang
+        else:
+            form["vorspiel"] = 3
     return form
 
 
@@ -852,7 +927,6 @@ def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
     st = STIMMUNGEN[stimmung]
     seed = _seed_text(seed)
     r_form = random.Random(_zahl("musik", stimmung, seed, "form"))
-    r_mel = random.Random(_zahl("musik", stimmung, seed, "melodie"))
     r_mensch = random.Random(_zahl("musik", stimmung, seed, "mensch"))
 
     grundton = r_form.choice(st["grundtoene"])
@@ -867,13 +941,50 @@ def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
 
     m, takt_s, ausklang = _form_finden(st, float(dauer), wunsch)
     tempo = 240.0 / takt_s
-    form = _form_bauen(m)
-    vorspiel, n_phrasen = form["vorspiel"], form["phrasen"]
-
-    # --- Melodie-Material (unabhängig von der Dauer: gleicher Seed = gleiches Thema)
-    mel = _Melodie(r_mel, st, 60 + grundton, skala)
+    form = _form_bauen(m, takt_s)
     akk = {("A", "v"): _folge(per_a[0]), ("A", "n"): _folge(per_a[1]),
            ("B", "v"): _folge(per_b[0]), ("B", "n"): _folge(per_b[1])}
+
+    # Melodie erfinden; klingt ein Stück davon wie ein bekanntes Lied (BEKANNTE_LIEDER), neu erfinden
+    for versuch in range(40):
+        teile = ("musik", stimmung, seed, "melodie") + ((versuch,) if versuch else ())
+        r_mel = random.Random(_zahl(*teile))
+        mel, takte, melodie = _melodie_und_takte(st, form, akk, intro_folge, zwischen_folge, form_a, form_b,
+                                                 grundton, skala, takt_s, ausklang, m, r_mel)
+        if bekanntes_lied([mel.midi(g) for _i, _s, _d, g in melodie]) is None:
+            break
+
+    ctx = _Kontext(st, takte, grundton, skala, tempo, ausklang, float(dauer))
+    noten = []
+    instr_m = mel_instrument
+    for i, s, d, g in melodie:
+        t0 = ctx.zeit(i, s)
+        if takte[i].teil == "schluss":
+            laenge = max(0.2, ausklang - (t0 - takte[i].start))
+        else:
+            laenge = (ctx.zeit(i, s + d) - t0) * (1.0 if instr_m in ("glocke", "glas") else 0.9)
+        bogen = 1.0 + 0.06 * (s == 0) - 0.05 * (takte[i].teil == "schluss")
+        noten.append(Note(t0, mel.midi(g), laenge, instr_m, 0.82 * MELODIE_PEGEL.get(instr_m, 1.0) * bogen
+                          * ctx.lautbogen(i), "melodie", 0.0, 0.25))
+        dop = st["doppel"]
+        if dop and takte[i].ausbau >= dop[2] and takte[i].teil != "schluss":
+            noten.append(Note(t0, mel.midi(g), laenge, dop[0], 0.82 * dop[1] * ctx.lautbogen(i), "doppel",
+                              -0.15, 0.3))
+    noten += _begleitung(ctx)
+    noten += _schluss(ctx)
+    noten = _menschlich(noten, takte, r_mensch)
+    noten.sort(key=lambda n: (n.zeit, n.rolle, n.ton))
+    melodie_raster = [(i, s, d, mel.midi(g)) for i, s, d, g in melodie]
+    return Plan(stimmung, seed, float(dauer), tempo, grundton, st["modus"], takte, melodie_raster, noten, ausklang,
+                instr_m)
+
+
+def _melodie_und_takte(st, form, akk, intro_folge, zwischen_folge, form_a, form_b, grundton, skala, takt_s,
+                       ausklang, m, r_mel) -> tuple:
+    """Melodie-Material (Teil A und B), Takte (Form, Akkorde, Ausbau) und die Melodie im Raster mit Auftakten."""
+    vorspiel, n_phrasen = form["vorspiel"], form["phrasen"]
+    # --- Melodie-Material (unabhängig von der Dauer: gleicher Seed = gleiches Thema)
+    mel = _Melodie(r_mel, st, 60 + grundton, skala)
     a_v, a_n, kontur_a, rhythmus_a = mel.periode(akk["A", "v"], akk["A", "n"], form_a)
     gegen = {"auf": "ab", "bogen": "tal", "ab": "auf", "tal": "bogen", "welle": "bogen"}[kontur_a]
     mel.mitte += 1.0  # Teil B etwas höher
@@ -900,16 +1011,14 @@ def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
         for k in range(4):
             takte_roh.append([akk[teil, rolle][k], teil, p,
                               [(s, d, g) for t, s, d, g in phrasen_mel[teil, rolle] if t == k]])
-        if form["luft"] and p == 1:  # ein Takt zum Atmen nach dem ersten Ganzschluss
+        if form["luft"] == p:  # ein Takt zum Atmen (gleicher Akkord) nach dem Ganz- bzw. Halbschluss
             takte_roh.append([akk[teil, rolle][3], "zwischen", -1, []])
         if form["zwischen"] and p == 1:
             for k in range(2):
                 takte_roh.append([zwischen_folge[k], "zwischen", -1, []])
-    if form["anhang"]:  # die letzten zwei Takte noch einmal (Schlussanhang)
-        vor = takte_roh[-2]
-        takte_roh.append([vor[0], "anhang", vor[2], list(vor[3])])
-        letzter = takte_roh[-2]
-        takte_roh.append([letzter[0], "anhang", letzter[2], list(letzter[3])])
+    if form["anhang"]:  # die letzten zwei Takte der letzten Phrase noch einmal (Schlussanhang)
+        for vor in [t for t in takte_roh if t[1] in ("A", "B")][-2:]:
+            takte_roh.append([vor[0], "anhang", vor[2], list(vor[3])])
     if not takte_roh:  # nur Schlussakkord
         ziel = mel.ziel("ganz", 0, int(mel.mitte))
         takte_roh.append([[(0, 0)], "schluss", -1, [(0, 16, ziel)]])
@@ -940,30 +1049,7 @@ def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
             melodie.append([i, s, d, g])
     _auftakte(melodie, takte, mel, r_mel, st)
     _keine_tonketten(melodie, takte, mel)
-
-    ctx = _Kontext(st, takte, grundton, skala, tempo, ausklang, float(dauer))
-    noten = []
-    instr_m = mel_instrument
-    for i, s, d, g in melodie:
-        t0 = ctx.zeit(i, s)
-        if takte[i].teil == "schluss":
-            laenge = max(0.2, ausklang - (t0 - takte[i].start))
-        else:
-            laenge = (ctx.zeit(i, s + d) - t0) * (1.0 if instr_m in ("glocke", "glas") else 0.9)
-        bogen = 1.0 + 0.06 * (s == 0) - 0.05 * (takte[i].teil == "schluss")
-        noten.append(Note(t0, mel.midi(g), laenge, instr_m, 0.82 * MELODIE_PEGEL.get(instr_m, 1.0) * bogen
-                          * ctx.lautbogen(i), "melodie", 0.0, 0.25))
-        dop = st["doppel"]
-        if dop and takte[i].ausbau >= dop[2] and takte[i].teil != "schluss":
-            noten.append(Note(t0, mel.midi(g), laenge, dop[0], 0.82 * dop[1] * ctx.lautbogen(i), "doppel",
-                              -0.15, 0.3))
-    noten += _begleitung(ctx)
-    noten += _schluss(ctx)
-    noten = _menschlich(noten, takte, r_mensch)
-    noten.sort(key=lambda n: (n.zeit, n.rolle, n.ton))
-    melodie_raster = [(i, s, d, mel.midi(g)) for i, s, d, g in melodie]
-    return Plan(stimmung, seed, float(dauer), tempo, grundton, st["modus"], takte, melodie_raster, noten, ausklang,
-                instr_m)
+    return mel, takte, melodie
 
 
 def _auftakte(melodie: list, takte: list, mel: _Melodie, rng: random.Random, st: dict):
@@ -1112,7 +1198,8 @@ def _begleitung(ctx: _Kontext) -> list:
                 stufe = _akk_bei(takt.akkorde, s)
                 pcs = ctx.pcs(stufe)
                 t0 = ctx.zeit(takt.nr, s)
-                laenge = (ctx.zeit(takt.nr, s + (spur.get("laenge") or d)) - t0) * 0.92
+                bis = ctx.zeit(takt.nr, s + (spur.get("laenge") or d)) - t0
+                laenge = bis * 0.92
                 if art == "schlag":
                     nr = TROMMELN[inst]
                     if inst == "tick" and zaehler % 2:
@@ -1128,6 +1215,8 @@ def _begleitung(ctx: _Kontext) -> list:
                         ton = wurzel
                     if ton > 55:
                         ton -= 12
+                    if not spur.get("laenge"):  # gebunden: klingt aus, während der nächste Ton kommt (kein Loch)
+                        laenge = max(laenge, bis - 0.03)
                     noten.append(Note(t0, ton, laenge, inst, faktor * (0.9 if s % 8 else 1.0), "bass", 0.0, 0.05))
                 elif art == "akkord":
                     v = _voicing(pcs, spur["lage"], spur.get("stimmen", 3), vorher)
@@ -1176,6 +1265,8 @@ def _schluss(ctx: _Kontext) -> list:
     toene = [x for x in range(67, 90) if x % 12 in pcs][:4]
     for k, ton in enumerate(toene):
         dt = 0.07 * k
+        if t0 + dt >= ctx.dauer - 0.02:  # ganz kurze Stücke: nichts nach dem Ende
+            break
         noten.append(Note(t0 + dt, ton, max(0.2, lang - dt), glanz, 0.16 - 0.015 * k, "glanz",
                           (-0.25, -0.08, 0.08, 0.25)[k], 0.55))
     for spur in st["spuren"]:
@@ -1388,7 +1479,7 @@ class _Synth:
         t = np.arange(n) / RATE
         y = _band_rauschen(n, 37, 2200, 0.5) * np.exp(-t / 0.012)
         y += 0.35 * np.sin(2 * np.pi * 1750 * t) * np.exp(-t / 0.018)
-        y *= _huelle(n, int(0.0008 * RATE), n, 1)
+        y *= _huelle(n, int(0.0018 * RATE), n, 1)
         return y / np.abs(y).max()
 
     def _shaker(self, _ton, _n) -> np.ndarray:
@@ -1417,7 +1508,7 @@ class _Synth:
         fr = 1250.0 if ton == TROMMELN["tick"] else 950.0
         y = np.sin(2 * np.pi * fr * t) * np.exp(-t / 0.018)
         y += 0.2 * np.sin(2 * np.pi * 2.7 * fr * t) * np.exp(-t / 0.006)
-        y *= _huelle(n, int(0.001 * RATE), n, 1)
+        y *= _huelle(n, int(0.0015 * RATE), n, 1)
         return y / np.abs(y).max()
 
     def _tom(self, _ton, _n) -> np.ndarray:
