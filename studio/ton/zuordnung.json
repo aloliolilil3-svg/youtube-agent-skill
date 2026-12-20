@@ -74,7 +74,8 @@
       {"wenn": {"huepfer": ">0"}, "geraeusch": "wackeln", "staerke": 0.4},
       {"wenn": {"bogen": ">=0.3"}, "geraeusch": "wusch", "staerke": 0.45},
       {"wenn": {"umdrehungen": ">=2"}, "geraeusch": "wusch", "staerke": 0.4},
-      {"wenn": {"tempo": ">=5"}, "geraeusch": "wusch", "staerke": 0.45}
+      {"wenn": {"tempo": ">=5"}, "geraeusch": "wusch", "staerke": 0.45},
+      {"wenn": {"steigen": ">=0.5", "tempo": "<5"}, "geraeusch": "schweben", "staerke": 0.35, "spielraum": 0.5}
     ],
     "blasen": {"geraeusch": "blasen", "staerke": 0.45, "spielraum": 0.6},
     "feuerwerk": {"geraeusch": "feuerwerk", "staerke": 0.6, "spielraum": 0.3},
@@ -105,6 +106,7 @@
       {"geraeusch": "wind", "staerke": 0.5, "spielraum": 0.3}
     ],
     "atembild": {"wenn": {"vorlauf": "<=0.1"}, "geraeusch": "schimmer", "staerke": 0.35, "spielraum": 0.3},
+    "atemstrahl": {"geraeusch": "kaelte", "staerke": 0.5, "spielraum": 0.5},
     "anime_aufprall": {"geraeusch": "knall", "staerke": 0.7},
     "anime_aura": {"geraeusch": "aufladen", "staerke": 0.45, "spielraum": 0.5},
     "anime_blitze": {"geraeusch": "strahl", "staerke": 0.4, "spielraum": 0.4},
@@ -148,6 +150,7 @@
     "fliegen_zu": {"geraeusch": "wusch_lang", "staerke": 0.45},
     "schweben": {"wenn": {"hoehe": ">=0.3"}, "geraeusch": "hui", "staerke": 0.45},
     "schweben_zu": {"wenn": {"tempo": ">=4"}, "geraeusch": "wusch_lang", "staerke": 0.35},
+    "paddeln_zu": {"wenn": {"steigen": ">=1"}, "geraeusch": "hui", "staerke": 0.4},
     "versinken": {"geraeusch": "fallen", "staerke": 0.45},
     "erscheinen": {"geraeusch": "plopp", "staerke": 0.55},
     "verschwinden": {"geraeusch": "plopp", "staerke": 0.5, "zeit": "anteil:0.7"},
@@ -181,14 +184,15 @@
   "ohne_geraeusch": {
     "hinweis": "Gehen, Reden, Leerlauf und kleine Gesten bekommen kein Geräusch (die Stimme erzählt).",
     "aktionen": [
-      "gehen_zu", "rennen_zu", "schleichen_zu", "gleiten_zu", "jagen", "im_kreis_rennen", "paddeln_zu", "schwimmen_zu",
+      "gehen_zu", "rennen_zu", "schleichen_zu", "gleiten_zu", "jagen", "im_kreis_rennen", "schwimmen_zu",
       "drehen", "hinsetzen", "aufstehen", "hinlegen", "platzieren", "aufheben", "halten", "ablegen", "geben",
       "reden", "nicken", "kopfschuetteln", "zeigen", "anschauen", "lachen", "weinen", "erschrecken", "schulterzucken",
       "facepalm", "denken", "arme_verschraenken", "haende_hoch", "umarmen", "klatschen", "tanzen", "roboter_tanz",
       "ententanz", "schlafen", "warten", "nehmen", "essen", "trinken", "lesen", "schreiben", "telefonieren", "melden",
       "streicheln", "leine_fuehren", "schieben", "ziehen", "verbeugen", "gaehnen", "strecken", "kopf_kratzen",
       "fuss_tippen", "umschauen", "spaehen", "zappeln", "zittern", "brummen", "bellen", "schnueffeln", "treiben",
-      "sofort_weg", "sofort_da", "anime_kampfstellung", "anime_faustgruss", "anime_keuchen"
+      "sofort_weg", "sofort_da", "rueckwaerts_zu", "zeitung_hoch", "anime_kampfstellung", "anime_faustgruss",
+      "anime_keuchen"
     ]
   },
   "uebergaenge": {
@@ -225,8 +229,8 @@
       "effekte": ["anime_aufprall", "anime_druckwelle", "anime_kuppel", "anime_dreisprung", "anime_blitze", "anime_risse", "aufladen", "schockwelle", "strahl", "explosion", "feuerstrahl", "eis_zacken"]
     },
     "weltraum": {"orte": ["raumschiff"], "anteil": 0.25, "nacht": ["nacht", "innen_nacht"], "nacht_anteil": 0.5},
-    "festlich": {"effekte": ["feuerwerk", "schnee"], "requisiten": ["geschenk"], "anteil": 0.3},
+    "festlich": {"effekte": ["feuerwerk", "schnee"], "requisiten": ["geschenk"], "licht": ["weihnachtsnacht"], "anteil": 0.3},
     "spannend": {"licht": ["sturm"], "anteil": 0.4},
-    "hilfe": "Reihenfolge: kampf (genug Kampf-Aktionen/-Effekte), weltraum (genug Zeit im All oder Nacht + All), festlich (genug Zeit mit Feuerwerk, Schnee oder Geschenken), spannend (genug Sturm), sonst standard. anteil = Anteil der Filmzeit."
+    "hilfe": "Reihenfolge: kampf (genug Kampf-Aktionen/-Effekte), weltraum (genug Zeit im All oder Nacht + All), festlich (genug Zeit mit Feuerwerk, Schnee, Geschenken oder Weihnachtslicht), spannend (genug Sturm), sonst standard. anteil = Anteil der Filmzeit."
   }
 }

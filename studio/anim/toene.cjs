@@ -296,6 +296,7 @@ function sammle(plan, db, Z, ablauf, mod, dauer) {
         werte.weg = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]);
         werte.tempo = werte.weg / Math.max(0.05, ef.bis - ef.von);
         werte.umdrehungen = Math.abs(ef.params.drehen || 0) + Math.abs(ef.params.kreiseln || 0);
+        werte.steigen = b[1] - a[1];
         reqPos[ef.params.requisit] = b.slice();
       }
       if (!(ef.typ in Z.effekte)) { fehlt.add(`Effekt „${ef.typ}“`); continue; }
@@ -522,7 +523,8 @@ function musikVorschlag(plan, Z, dauer) {
     if (all >= M.weltraum.anteil || (all > 0 && nacht >= M.weltraum.nacht_anteil)) return 'weltraum';
   }
   if (M.festlich) {
-    const fest = anteil((s) => effekte(s).some((e) => M.festlich.effekte.includes(e)) || s.requisiten.some((r) => M.festlich.requisiten.includes(r.typ)));
+    const fest = anteil((s) => effekte(s).some((e) => (M.festlich.effekte || []).includes(e)) || s.requisiten.some((r) => (M.festlich.requisiten || []).includes(r.typ))
+      || (M.festlich.licht || []).includes(s.licht.stimmung) || (s.licht.wechsel || []).some((w) => (M.festlich.licht || []).includes(w.zu)));
     if (fest >= M.festlich.anteil) return 'festlich';
   }
   if (M.spannend && anteil((s) => M.spannend.licht.includes(s.licht.stimmung) || (s.licht.wechsel || []).some((w) => M.spannend.licht.includes(w.zu))) >= M.spannend.anteil) return 'spannend';
