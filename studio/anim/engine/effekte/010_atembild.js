@@ -135,12 +135,12 @@ registriereEffekt({
     if (o.form === 'schaldampf') {
       const s = W0;
       const p = ctx.partikel({
-        anzahl: 44, form: 'wolke', beleuchtet: true, eigenlicht: o.leuchten, eigenlicht_farbe: o.farbe, farben: [o.farbe, '#ffffff'],
-        groesse: [0.3 * s, 0.55 * s], lebensdauer: [1.0, 1.5], emission: 'dauer', emissions_dauer: ctx.dauer + o.vorlauf,
+        anzahl: 20, form: 'wolke', beleuchtet: true, eigenlicht: o.leuchten, eigenlicht_farbe: o.farbe, farben: [o.farbe, '#ffffff'],
+        groesse: [0.2 * s, 0.4 * s], lebensdauer: [1.0, 1.5], emission: 'dauer', emissions_dauer: ctx.dauer + o.vorlauf,
         quelle: { art: 'box', groesse: [s, 0.1 * s / 0.4, 0.04] }, richtung: [0, 1, 0.45], streuung: 0.25, tempo: [0.12, 0.22], bremsen: 0.3,
         kurve: 'puff', drehung: [0.2, 0.7], billboard: false, wackeln: 0.035, seed: hash32(`schaldampf|${o.variante}`),
       });
-      const m = p.objekt.material; m.transparent = true; m.opacity = 0.62; m.depthWrite = false;
+      const m = p.objekt.material; m.transparent = true; m.opacity = 0.55; m.depthWrite = false;
       p.objekt.position.copy(Vm);
       g.add(p.objekt);
       return { objekt: g, folge_richtung: true, update(l, info) { p.update(l + o.vorlauf, info); } };
