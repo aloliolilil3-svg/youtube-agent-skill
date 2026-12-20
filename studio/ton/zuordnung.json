@@ -50,14 +50,16 @@
     "wackeln": {"vorlauf": 0.0, "laenge": 1.02, "pause": 1.5, "beschreibung": "wackliges Boing"},
     "herz": {"vorlauf": 0.0, "laenge": 0.72, "pause": 2.0, "beschreibung": "weiches Blubb"},
     "zisch": {"vorlauf": 0.0, "laenge": 1.37, "pause": 2.0, "beschreibung": "Dampf-/Feuer-Zischen"},
-    "papier": {"vorlauf": 0.0, "laenge": 1.01, "pause": 1.2, "beschreibung": "Geschenkpapier raschelt und reißt auf (dazu seit 20.12.2026)"}
+    "papier": {"vorlauf": 0.0, "laenge": 1.01, "pause": 1.2, "beschreibung": "Geschenkpapier raschelt und reißt auf (dazu seit 20.12.2026)"},
+    "ticken": {"vorlauf": 0.01, "laenge": 0.65, "beschreibung": "Taschenuhr tickt: Tick und Tack, genau eine halbe Sekunde auseinander – mehrere im Abstand von 1 s (Korrektur-Datei, \"dazu\") ergeben einen gleichmäßigen Takt (dazu seit 20.12.2026, Film 012)"},
+    "uhrschlag": {"vorlauf": 0.0, "laenge": 2.5, "ausklang": 1.6, "pause": 3.0, "beschreibung": "weicher Uhrschlag – warmer Glockenton (dazu seit 20.12.2026, Film 012)"}
   },
   "teppiche": ["regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"],
   "stimmungen": ["froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"],
   "wichtigkeit": [
     "knall", "platsch", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
-    "plopp", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "klirr", "noten",
-    "papier", "tuer", "pling", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch", "glitzer", "kaelte",
+    "plopp", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "uhrschlag", "klirr", "noten",
+    "papier", "tuer", "ticken", "pling", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch", "glitzer", "kaelte",
     "schimmer", "schweben", "wind", "wusch_lang", "wusch"
   ],
   "regeln": {
@@ -179,7 +181,8 @@
     "tropfen_antippen": {"geraeusch": "tropfen", "staerke": 0.5},
     "uhrwerk": [
       {"wenn": {"knopf": true}, "geraeusch": "pling", "staerke": 0.45, "hinweis": "Klick an der Krone mit Goldfunken"},
-      {"wenn": {"zeiger": ["rueckwaerts", "vorwaerts"]}, "geraeusch": "schimmer", "staerke": 0.35, "spielraum": 0.5, "hinweis": "die Zeiger rasen"}
+      {"wenn": {"zeiger": ["rueckwaerts", "vorwaerts"]}, "geraeusch": "schimmer", "staerke": 0.35, "spielraum": 0.5, "hinweis": "die Zeiger rasen"},
+      {"wenn": {"herz": ">0"}, "geraeusch": "uhrschlag", "staerke": 0.5, "spielraum": 0.3, "vorrang": 1, "hinweis": "das Herz auf dem Deckel leuchtet auf – ein warmer Glockenton (012)"}
     ],
     "zeitstopp": {"geraeusch": "schockwelle", "staerke": 0.6, "vorrang": 1, "hinweis": "Gold-Blitz und Welle: die Zeit bleibt stehen (stehender Regen und Spritzer bleiben dann still)"}
   },

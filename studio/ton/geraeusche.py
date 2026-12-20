@@ -104,6 +104,9 @@ NAMEN = {
     "papier": "Geschenkpapier raschelt und reißt auf",
     "ticken": "Uhr tickt – Tick und Tack, genau eine halbe Sekunde auseinander",
     "uhrschlag": "weicher Uhrschlag – ein warmer Glockenton wie von einer kleinen Standuhr",
+    "gackern": "Huhn gackert – „Bok, bok, ba-GAAK!“ (lustig, kein Kreischen)",
+    "scheppern": "Metallnapf fällt auf den Boden – Klong und Scheppern, bis er still liegt",
+    "trippeln": "Comic-Rennen – schnelle, trippelnde Schritte",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
@@ -1400,6 +1403,126 @@ def _uhrschlag(k):
     y = _filter(y, ("hp", 150.0))
     k.treff = 0.004
     return _hall(y, 1.2, 0.14, hell=0.4, samen=43)
+
+
+@_rezept("gackern")
+def _gackern(k):
+    # Huhn gackert (dazugekommen am 20.12.2026 für 013, das gezeichnete Riesenhuhn): „Bok – bok – ba-GAAK!“.
+    # Jede Silbe ein obertonreicher Ton (Teiltöne 1/r^0,9) durch drei Formanten wie ein Vokal („o“ 600/1000/2500 Hz,
+    # „a“ 800/1300/2600 Hz, das „GAAK“ heller 850/1650/2750 Hz); Tonhöhe 430–780 Hz mit kleinem Krächzen (30 Hz,
+    # ±2,5 %); vorn ein weicher Lippen-Plopp (b), hinten ein kleiner Klick (k); das GAAK steigt und fällt, lauter.
+    # Kleiner Raum. Lustig und weich – kein Kreischen (Formanten unter 3 kHz, nichts über 9 kHz).
+    rng = k.rng
+    z = k.zeit
+    silben = [  # (Start s, Länge s, f0 Anfang, f0 Spitze, f0 Ende, Vokal, Stärke, k-Klick)
+        (0.0, 0.085, 520.0, 520.0, 430.0, "o", 0.75, True),
+        (0.2 * z, 0.08, 560.0, 560.0, 450.0, "o", 0.7, True),
+        (0.42 * z, 0.06, 470.0, 500.0, 520.0, "a", 0.6, False),
+        (0.5 * z, 0.27, 600.0, 780.0, 640.0, "ae", 1.0, True),
+    ]
+    formanten = {"o": ((600.0, 1.0), (1000.0, 0.75), (2500.0, 0.22)),
+                 "a": ((800.0, 1.0), (1300.0, 0.8), (2600.0, 0.25)),
+                 "ae": ((850.0, 1.0), (1650.0, 0.85), (2750.0, 0.3))}
+    d = 0.5 * z + 0.27 + 0.35
+    y = np.zeros((_n(d), 2))
+    for start, laenge, fa, fs, fe, vokal, laut, kk in silben:
+        t = _t(laenge)
+        u = t / laenge
+        f0 = np.where(u < 0.35, fa + (fs - fa) * _rampe(u / 0.35), fs + (fe - fs) * _rampe((u - 0.35) / 0.65))
+        f0 = f0 * k.ton * (1.0 + 0.025 * np.sin(2 * np.pi * 30.0 * t + rng.uniform(0, 2 * np.pi)))
+        fm = formanten[vokal]
+
+        def gewicht(r, fr, fm=fm):
+            return r ** -0.9 * sum(a * _band(fr, f, 0.22) for f, a in fm)
+        ton = _harmonisch(f0, gewicht, grenze=6000.0)
+        ton *= _rampe(t / 0.006) * _aus(t, laenge - 0.03, 0.03)
+        b = _filter(rng.standard_normal(_n(0.012)) * np.exp(-_t(0.012) / 0.003), ("bp", 320.0, 0.8), ("tp", 1200.0),
+                    nachlauf=0.02)
+        silbe = np.zeros(len(t) + _n(0.03))
+        silbe[:len(t)] += _norm(ton)
+        silbe[:len(b)] += 0.35 * _norm(b)
+        if kk:
+            klick = _klick(rng, 1800.0, 4000.0, tau=0.0012)
+            i = len(t) - _n(0.004)
+            silbe[i:i + len(klick)] += 0.25 * klick
+        _lege(y, silbe, start, rng.uniform(-0.12, 0.12), laut)
+    k.treff = 0.006
+    return _hall(y, 0.35, 0.1, hell=0.35, samen=44)
+
+
+@_rezept("scheppern")
+def _scheppern(k):
+    # Metallnapf fällt (dazugekommen am 20.12.2026 für 013 – Finn lässt Buddys Napf fallen): ein Klong beim Aufprall,
+    # dann springt er noch drei-, viermal immer schneller und kleiner auf und eiert scheppernd aus, bis er still liegt
+    # (Abstände 0,16 → 0,012 s). Jeder Aufschlag regt die Eigentöne einer Stahlschüssel an (Verhältnisse 1 · 2,32 ·
+    # 3,76 · 5,4 · 7,2 zu 520 Hz, je nach Stelle verschieden stark, Abklingen 0,9 … 0,15 s) plus ein kurzes, weiches
+    # Klirren (Rauschen 1–5 kHz, 7 ms); dazu ein paar Futterbröckchen (winzige Klicks). Unter 6 kHz, kleiner Raum –
+    # deutlich, aber nicht schrill.
+    rng = k.rng
+    z = k.zeit
+    f1 = 520.0 * k.ton
+    teile = [(1.0, 1.0, 0.9), (2.32, 0.7, 0.6), (3.76, 0.5, 0.4), (5.4, 0.3, 0.25), (7.2, 0.18, 0.15)]
+    schlaege = [(0.0, 1.0)]
+    t0, abstand, laut = 0.0, 0.16 * z, 0.62
+    while abstand > 0.011 and t0 < 1.0:
+        t0 += abstand
+        schlaege.append((t0, laut))
+        abstand *= 0.72 if abstand > 0.05 else 0.86
+        laut *= 0.8 if abstand > 0.05 else 0.9
+    d = t0 + 1.0
+    y = np.zeros((_n(d), 2))
+    for i, (t1, a) in enumerate(schlaege):
+        tt = _t(min(1.0, d - t1))
+        klang = np.zeros(len(tt))
+        for r, s, tau in teile:
+            if r * f1 < 6000.0:
+                staerke = s * rng.uniform(0.45, 1.0)
+                klang += staerke * np.sin(2 * np.pi * r * f1 * (1.0 + 0.002 * i) * tt + rng.uniform(0, 2 * np.pi)) \
+                    * np.exp(-tt / (tau * (0.6 if i else 1.0)))
+        klang *= _rampe(tt / 0.0008)
+        klirr = _filter(rng.standard_normal(len(tt)) * np.exp(-tt / 0.007) * _rampe(tt / 0.0004), ("hp", 1000.0),
+                        ("tp", 5000.0), ("tp", 5000.0), nachlauf=0.02)
+        aufprall = 0.8 * _norm(klang) + 0.45 * _norm(klirr)
+        if i == 0:   # dumpfer Körper beim ersten Aufschlag (man hört den Boden)
+            plumps = np.sin(_phase(240.0 * (130.0 / 240.0) ** np.clip(tt / 0.05, 0, 1))) * _rampe(tt / 0.001) * np.exp(-tt / 0.04)
+            aufprall += 0.35 * plumps
+        _lege(y, aufprall * _aus(tt, len(tt) / RATE - 0.05, 0.05), t1, rng.uniform(-0.2, 0.2), a)
+    for _ in range(9):   # Futterbröckchen
+        _lege(y, _klick(rng, 1500.0, 5000.0, tau=rng.uniform(0.0005, 0.001)), rng.uniform(0.02, 0.3),
+              rng.uniform(-0.7, 0.7), rng.uniform(0.04, 0.12))
+    k.treff = 0.0
+    return _hall(y, 0.5, 0.1, hell=0.35, samen=45)
+
+
+@_rezept("trippeln")
+def _trippeln(k):
+    # Comic-Rennen (dazugekommen am 20.12.2026 für 013 – der Junge flieht vor dem Riesenhuhn): elf schnelle,
+    # trippelnde Schritte in 1 s (am Anfang etwas schneller werdend), abwechselnd links/rechts und hoch/tief wie zwei
+    # Holzklötzchen (Sinus 920 / 770 Hz mit leiser Duodezime, 14 ms), jeder mit einem kleinen Tapp (Rauschen um
+    # 2 kHz, 3 ms) und einem weichen Tupfer (190 Hz, 25 ms); erst lauter, dann leiser (er rennt vorbei). Leicht und
+    # lustig.
+    rng = k.rng
+    z = k.zeit
+    schritte, t1 = [], 0.0
+    for i in range(11):
+        schritte.append(t1)
+        t1 += (0.105 - 0.02 * max(0.0, 1.0 - i / 3.0)) * z
+    d = schritte[-1] + 0.25
+    y = np.zeros((_n(d), 2))
+    tt = _t(0.12)
+    for i, t0 in enumerate(schritte):
+        hoch = i % 2 == 0
+        f = (920.0 if hoch else 770.0) * k.ton * rng.uniform(0.98, 1.02)
+        klotz = (np.sin(2 * np.pi * f * tt) + 0.18 * np.sin(2 * np.pi * 3.0 * f * tt)) * np.exp(-tt / 0.014) * _rampe(tt / 0.0006)
+        tapp = _filter(rng.standard_normal(len(tt)) * np.exp(-tt / 0.003) * _rampe(tt / 0.0003), ("bp", 2000.0, 0.9),
+                       ("tp", 5000.0), nachlauf=0.02)
+        tupfer = np.sin(2 * np.pi * 190.0 * tt) * np.exp(-tt / 0.025) * _rampe(tt / 0.002)
+        schritt = 0.8 * klotz + 0.3 * _norm(tapp) + 0.35 * tupfer
+        u = i / (len(schritte) - 1)
+        laut = (0.55 + 0.45 * np.sin(np.pi * min(1.0, u * 1.25))) * rng.uniform(0.9, 1.0)
+        _lege(y, schritt * _aus(tt, 0.09, 0.03), t0, (-0.35 if hoch else 0.35) * k.seite, laut)
+    k.treff = 0.0
+    return _hall(y, 0.3, 0.08, hell=0.4, samen=46)
 
 
 # --------------------------------------------------------------------------- Rezepte: Teppiche (nahtlos)

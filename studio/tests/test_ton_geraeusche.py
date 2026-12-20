@@ -37,11 +37,12 @@ finally:
 
 # Vereinbarte Namen (gelten für alle Teile: Zuordnung, Engine, Mischer) – genau diese, in dieser Reihenfolge;
 # „papier“ kam am 20.12.2026 dazu (Geschenk packt sich aus, Film 011), „ticken“ und „uhrschlag“ am selben Tag
-# (die Zauberuhr, Film 012)
+# (die Zauberuhr, Film 012), „gackern“, „scheppern“ und „trippeln“ auch (Riesenhuhn, Hundenapf, Comic-Rennen, Film 013)
 EINZEL = ("wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magie", "blitz_zing", "puff", "plopp",
           "blasen", "platsch", "tropfen", "klirr", "kaelte", "rauch", "wind", "noten", "feuerwerk", "regenbogen",
           "boing", "fallen", "plumps", "knall", "donner", "aufladen", "schockwelle", "strahl", "stein", "schweben",
-          "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier", "ticken", "uhrschlag")
+          "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier", "ticken", "uhrschlag", "gackern", "scheppern",
+          "trippeln")
 TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich")
 RATE = 48000
 SPITZE = 10 ** (-3 / 20)
@@ -265,6 +266,77 @@ class UhrTest(unittest.TestCase):
                 self.assertGreater(h[int(1.0 * RATE):int(1.1 * RATE)].max(), 0.05 * h.max())   # klingt nach
         self.assertIn("uhrschlag", g.MUSIKALISCH)
         self.assertNotIn("ticken", g.MUSIKALISCH)
+
+
+class Film013Test(unittest.TestCase):
+    """„gackern“, „scheppern“ und „trippeln“ (dazu am 20.12.2026 für Film 013: Riesenhuhn, Hundenapf, Comic-Rennen)."""
+
+    @staticmethod
+    def einsaetze(x, schwelle=0.25, ruhe=0.03):
+        """Zeitpunkte (s), an denen die Hüllkurve (3 ms) über schwelle × Spitze steigt, nachdem sie mindestens
+        ruhe Sekunden darunter lag – je Silbe, Aufschlag oder Schritt einer."""
+        h = np.abs(np.asarray(x, dtype=float)).max(axis=1)
+        b = int(0.003 * RATE)
+        h = np.convolve(h, np.ones(b) / b, mode="same")
+        oben = h > schwelle * h.max()
+        zeiten, zuletzt = [], -1.0
+        for i in np.flatnonzero(oben):
+            t = i / RATE
+            if t - zuletzt > ruhe and (not zeiten or not oben[max(0, i - int(ruhe * RATE)):i].any()):
+                zeiten.append(t)
+            zuletzt = t
+        return zeiten
+
+    def test_gackern_silben_wie_ein_huhn(self):
+        # vier Silben „Bok – bok – ba-GAAK“: das GAAK zuletzt, am längsten und am lautesten; Klang im Bereich einer
+        # Stimme (Schwerpunkt 500–2500 Hz), Grundton nicht unter 300 Hz (kein Brummen), kein Kreischen über 6 kHz
+        for v in range(4):
+            with self.subTest(variante=v):
+                x = g.erzeuge("gackern", v)
+                s = self.einsaetze(x, 0.2, 0.05)
+                self.assertGreaterEqual(len(s), 3, s)
+                self.assertLessEqual(len(s), 5, s)
+                h = np.abs(np.asarray(x, dtype=float)).max(axis=1)
+                self.assertGreater(h[int(s[-1] * RATE):].max(), 0.95 * h.max())   # das GAAK ist am lautesten
+                f, p = spektrum(x)
+                schwerpunkt = float((f * p).sum() / p.sum())
+                self.assertTrue(500 < schwerpunkt < 2500, schwerpunkt)
+                self.assertLess(p[(f > 20) & (f < 300)].sum() / p[f > 20].sum(), 0.05)
+                self.assertLess(p[f > 6000].sum() / p[f > 20].sum(), 0.01)
+                self.assertAlmostEqual(g.treffpunkt("gackern", v), s[0], delta=0.02)
+
+    def test_scheppern_klong_dann_immer_schneller(self):
+        # erster Aufschlag am lautesten und gleich am Anfang (Treffpunkt), danach mehrere kleinere, immer dichter;
+        # metallisch (Eigentöne klingen nach), aber nichts Schrilles über 6 kHz
+        for v in range(4):
+            with self.subTest(variante=v):
+                x = g.erzeuge("scheppern", v)
+                s = self.einsaetze(x, 0.15, 0.006)
+                self.assertLess(s[0], 0.01)
+                self.assertGreaterEqual(len(s), 4, s)
+                abstaende = np.diff(s)
+                self.assertLess(abstaende[-1], abstaende[0])
+                h = np.abs(np.asarray(x, dtype=float)).max(axis=1)
+                self.assertGreater(h[:int(0.02 * RATE)].max(), 0.95 * h.max())
+                self.assertGreater(h[int(0.8 * RATE):int(0.9 * RATE)].max(), 0.02 * h.max())   # klingt nach
+                f, p = spektrum(x)
+                self.assertLess(p[f > 6000].sum() / p[f > 20].sum(), 0.01)
+                self.assertEqual(g.treffpunkt("scheppern", v), 0.0)
+
+    def test_trippeln_gleichmaessige_schnelle_schritte(self):
+        # elf Schritte, 8–13 pro Sekunde, fast gleichmäßig; erst lauter, dann leiser
+        for v in range(4):
+            with self.subTest(variante=v):
+                x = g.erzeuge("trippeln", v)
+                s = self.einsaetze(x, 0.2, 0.03)
+                self.assertEqual(len(s), 11, s)
+                tempo = (len(s) - 1) / (s[-1] - s[0])
+                self.assertTrue(8.0 <= tempo <= 13.0, tempo)
+                self.assertLess(np.std(np.diff(s[3:])), 0.01)
+                h = np.abs(np.asarray(x, dtype=float)).max(axis=1)
+                mitte = h[int(s[4] * RATE):int(s[7] * RATE)].max()
+                self.assertGreater(mitte, h[int(s[-1] * RATE):].max())
+                self.assertLess(s[0], 0.01)
 
 
 class TeppichTest(unittest.TestCase):
