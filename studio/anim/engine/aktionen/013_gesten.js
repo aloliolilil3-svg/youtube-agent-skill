@@ -112,8 +112,8 @@ registriereAktion({
     const f = p.tempo ?? 1, g = p.eifrig ? 1.9 : 1;
     const s1 = Math.sin(2 * PI * 3.6 * f * g * l), s2 = Math.sin(2 * PI * 2.3 * f * g * l + 1);
     const teil = {
-      arm_r: [-1.1 + 0.06 * g * s1, 0.44 + 0.08 * g * s2, 0.02],
-      arm_l: [-1.22, -0.5, -0.05],
+      arm_r: [-0.94 + 0.05 * g * s1, 0.62 + 0.07 * g * s2, 0.04],
+      arm_l: [-1.02, -0.6, -0.08],
       kopf: [0.34, 0.04 * Math.sin(l * 1.3), 0.03],
       koerper: [0.1, 0.03 * g * s2, 0],
     };

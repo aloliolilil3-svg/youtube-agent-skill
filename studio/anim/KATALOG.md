@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 23 · Requisit: 83 · Effekt: 45 · Aktion: 111 · Ausdruck: 62 · Frisur: 26 · Accessoire: 48 · Motiv: 25 · Körper: 12 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 12 · Übergang: 5
+Stand: Ort: 23 · Requisit: 83 · Effekt: 45 · Aktion: 123 · Ausdruck: 62 · Frisur: 26 · Accessoire: 50 · Motiv: 25 · Körper: 14 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 12 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2680,6 +2680,15 @@ Verschränkt die Arme vor der Brust (beleidigt, cool, abwartend). · Standarddau
 
 _keine Parameter_
 
+#### `auffangen`
+
+Fängt etwas Großes auf, das von oben in die Arme fällt: Arme gehen hoch, beim Aufprall („fang“ Sekunden nach Beginn) sackt die Figur ein und federt nach, danach Arme vorn wie beim Halten mit beiden Händen (dazu „halten“ mit "hand": "beide" zur Fang-Zeit). · Standarddauer 1.3 s · Aliase: `catch_big`, `gross_auffangen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fang` | Zahl (≥ 0.1, ≤ 3) | `0.45` | Sekunden nach Beginn, wann es in den Armen landet |
+| `wucht` | Zahl (≥ 0, ≤ 2) | `1` | wie schwer es ist (wie tief die Figur einsackt) |
+
 #### `bellen`
 
 Bellt/miaut/quakt (Menschen: rufen): Kopf ruckt bei jedem Laut nach oben, Maul geht auf. · Standarddauer 1.2 s · Mund bewegt sich · Aliase: `bark`, `miauen`, `meow`, `quaken`, `quack`, `rufen`
@@ -2748,6 +2757,16 @@ Schlägt die Hand vors Gesicht (genervt, peinlich). · Standarddauer 1.6 s · Ge
 |---|---|---|---|
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
 
+#### `fangsprung`
+
+Springt hoch und fängt etwas in der Luft – Tiere schnappen mit dem Maul (Vorderpfoten hoch, Schwanz fliegt), Menschen greifen mit beiden Armen; der höchste Punkt kommt nach „apex“ Sekunden (kommt bei „zuwerfen“ automatisch). · Standarddauer 0.95 s · Gesicht dabei: `freude` · Aliase: `jump_catch`, `hochspringen_fangen`, `schnappsprung`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0, ≤ 2) | `0.35` | Sprunghöhe (m) |
+| `apex` | Zahl (≥ 0.25, ≤ 2) | `0.42` | Sekunden bis zum höchsten Punkt (dort wird gefangen) |
+| `ziel` | Ziel |  | wohin geschaut wird (Ball, Werfer) |
+
 #### `flattern`
 
 Schlägt mit den Flügeln bzw. Armen (Vogel, Ente – oder ein Kind, das fliegen will), hebt dabei leicht ab. · Standarddauer 1.6 s · Aliase: `flap`, `fluegelschlagen`
@@ -2780,11 +2799,27 @@ Wartet ungeduldig: Arme verschränkt, ein Fuß tippt auf den Boden. · Standardd
 
 _keine Parameter_
 
+#### `gackern`
+
+Gackert wie ein Huhn: Kopf ruckt vor und zurück, Schnabel bzw. Mund geht auf und zu, der Körper wippt (Riesenhuhn – bei Menschen sieht es albern aus). · Standarddauer 1.4 s · Mund bewegt sich · Aliase: `cluck`, `gack`, `gackgack`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.3, ≤ 3) | `1` | Geschwindigkeit (1 = drei Gackser pro Sekunde) |
+
 #### `gaehnen`
 
 Gähnt herzhaft und reckt die Arme. · Standarddauer 2.2 s · Gesicht dabei: `gaehnen` · Aliase: `yawn`
 
 _keine Parameter_
+
+#### `grosser_bissen`
+
+Will kräftig abbeißen: führt das mit beiden Händen Gehaltene (vorher „halten“ mit "hand": "beide") zum Mund und beugt sich vor; die Hände bleiben dort, solange die Geste läuft – auch wenn das Essen verschwindet. Gesicht selbst setzen, z. B. "ausdruck": "bissbereit", danach „enttaeuscht“. · Standarddauer 1.6 s · Aliase: `big_bite`, `reinbeissen`, `zum_mund`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `vorbeugen` | Zahl (≥ 0, ≤ 1.5) | `1` | wie weit sich Kopf und Oberkörper zum Essen beugen |
 
 #### `haende_hoch`
 
@@ -2800,6 +2835,15 @@ Hüpft ein paar Mal auf der Stelle (fröhlich, ungeduldig oder wie ein Hund). ·
 |---|---|---|---|
 | `hoehe` | Zahl (≥ 0.03, ≤ 1.5) | `0.22` | Sprunghöhe in Metern |
 | `tempo` | Zahl (≥ 0.5, ≤ 5) | `2.2` | Hüpfer pro Sekunde |
+
+#### `im_arm_halten`
+
+Hält etwas Knuddeliges (Welpe, Katze, Teddy) mit beiden Armen vor der Brust, schmiegt den Kopf an und wiegt sanft (kommt bei „in_die_arme“ automatisch; Gesicht dazu z. B. „lachen“). · Standarddauer 3 s · Aliase: `knuddeln`, `tier_halten`, `cuddle`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `seite` | `links` \\| `rechts` | `links` | wo der Kopf des Gehaltenen ist (links = linke Seite der Figur) |
+| `kuscheln` | true/false | `true` | Kopf zum Gehaltenen neigen, sanft wiegen |
 
 #### `jubeln`
 
@@ -2915,6 +2959,15 @@ Nickt zwei-, dreimal (ja). · Standarddauer 1.2 s · wird zur Haltung addiert ·
 |---|---|---|---|
 | `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
 
+#### `panikarme`
+
+Rudert in Panik mit beiden Armen über dem Kopf und schaut sich dabei um (zusammen mit „rennen_zu“: Flucht vor dem Riesenhuhn); Gesicht während der Geste: „panik“. · Standarddauer 2 s · Gesicht dabei: `panik` · Aliase: `arme_rudern`, `flail`, `panisch_rudern`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.3, ≤ 3) | `1` | Geschwindigkeit (1 = normal) |
+| `zurueckschauen` | true/false | `true` | Kopf dreht sich immer wieder nach hinten (zum Verfolger) |
+
 #### `pirouette`
 
 Eiskunstlauf-Pirouette: schnelle Drehungen auf einem Bein, Arme über dem Kopf. · Standarddauer 1.6 s · Gesicht dabei: `stolz` · Aliase: `eis_pirouette`
@@ -3004,6 +3057,14 @@ Hält die Hand über die Augen und späht in die Ferne. · Standarddauer 2.2 s �
 |---|---|---|---|
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
 
+#### `steigen`
+
+Bäumt sich auf (Körper „einhorn“): stellt sich auf die Hinterbeine, die Vorderbeine strampeln in der Luft – „Hüü!“ (gut beim Erscheinen oder vor dem Losgaloppieren). · Standarddauer 1.5 s · Aliase: `aufbaeumen`, `rear_up`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `steil` | Zahl (≥ 0.1, ≤ 1) | `0.55` | wie steil (1 = senkrecht) |
+
 #### `strecken`
 
 Streckt sich: Arme gerade hoch, auf Zehenspitzen, ein bisschen nach links und rechts. · Standarddauer 2 s · Gesicht dabei: `erleichtert` · Aliase: `stretch`, `recken`
@@ -3037,6 +3098,15 @@ Hält die Hand (mit Handy) ans Ohr und redet. · Standarddauer 2.5 s · Mund bew
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `traene_kullert`
+
+Eine einzelne glänzende Träne quillt unter einem Auge hervor, kullert langsam die Wange hinunter (nasse Spur) und tropft am Kinn ab; der Kopf sinkt leicht (Gesicht während der Geste: „traurig_traene“ – mit "ausdruck" an der Aktion dauerhaft ein anderes). Nur Körper „mensch“; für Großaufnahmen. · Standarddauer 2.8 s · Gesicht dabei: `traurig_traene` · wird zur Haltung addiert · Aliase: `einzelne_traene`, `traene_rollt`, `tear_roll`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `seite` | `rechts` \\| `links` | `rechts` | unter welchem Auge: rechts = rechtes Auge der Figur (im Bild links, wenn sie zur Kamera schaut) |
+| `kopf_senken` | Zahl (≥ 0, ≤ 1) | `0.5` | wie weit der Kopf dabei sinkt (0 = gar nicht) |
 
 #### `treiben`
 
@@ -3136,6 +3206,14 @@ Weint: Hände vors Gesicht, Schultern beben. · Standarddauer 2.5 s · Gesicht d
 |---|---|---|---|
 | `haende_vors_gesicht` | true/false | `true` |  |
 
+#### `welpenfreude`
+
+Fröhliches Warten auf der Stelle (für Hund/Welpe): kleine Hüpfer auf den Vorderpfoten, Kopf schief, ab und zu eine Pfote hoch, Schwanz wedelt wild (Gesicht: „hecheln“) – beliebig lang. · Standarddauer 3 s · Gesicht dabei: `hecheln` · Aliase: `happy_idle`, `freudig_warten`, `herumhopsen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.3, ≤ 3) | `1` | Geschwindigkeit (1 = normal) |
+
 #### `winken`
 
 Winkt mit einer Hand (oder beiden) über dem Kopf. · Standarddauer 1.6 s · Aliase: `wave`
@@ -3150,6 +3228,16 @@ Winkt mit einer Hand (oder beiden) über dem Kopf. · Standarddauer 1.6 s · Ali
 Zappelt/verlagert das Gewicht hin und her (Leerlauf, nervös, aufgeregt). · Standarddauer 2.5 s · wird zur Haltung addiert · Aliase: `fidget`, `gewicht_verlagern`
 
 _keine Parameter_
+
+#### `zeichnen`
+
+Zeichnet in ein Skizzenbuch: eine Hand hält das Buch schräg vor die Brust (vorher „halten“ mit dieser Hand), die andere Hand (mit Stift) zeichnet in kleinen schnellen Strichen, Kopf gesenkt (Gesicht: „konzentriert“); „eifrig“ = große, schnelle Striche. Geht im Stehen und Sitzen. · Standarddauer 2.5 s · Gesicht dabei: `konzentriert` · Aliase: `malen`, `draw`, `skizzieren`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | Hand mit dem Stift (die andere hält das Buch) |
+| `tempo` | Zahl (≥ 0.3, ≤ 3) | `1` | Geschwindigkeit der Striche (1 = normal) |
+| `eifrig` | true/false | `false` | große, schnelle Striche (aufgeregt, „schnell, schnell!“) |
 
 #### `zeigen`
 
@@ -3330,6 +3418,19 @@ Rennt im Kreis um einen Mittelpunkt (Tisch, Baum, Figur) – zu zweit mit Versat
 | `tempo` | Zahl (≥ 0.5, ≤ 10) | `3.4` | Meter pro Sekunde |
 | `drehsinn` | `links` \\| `rechts` | `links` | links = gegen den Uhrzeigersinn (von oben) |
 | `versatz` | Grad (≥ -360, ≤ 360) |  | Startwinkel auf dem Kreis (Grad, 0 = +Z-Seite); Standard: von der aktuellen Position aus |
+
+#### `in_die_arme`
+
+Ein Tier (oder kleines Kind) springt einer stehenden Figur in die Arme und wird gehalten – Wange an Wange, schaut zur Kamera; die Figur hebt die Arme und bekommt „im_arm_halten“ automatisch. Gilt bis „bis“/„dauer“ (Standard 3.5 s); die haltende Figur bewegt sich solange nicht. · Standarddauer 3.5 s · Aliase: `auf_den_arm`, `jump_into_arms`, `in_die_arme_springen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wer hält (Figur, steht still) |
+| `seite` | `links` \\| `rechts` | `links` | auf welcher Seite der haltenden Figur der Kopf des Tiers ist (links = im Bild rechts, wenn sie zur Kamera schaut) |
+| `sprung` | Zahl (≥ 0.25, ≤ 1.5) | `0.55` | Flugzeit des Sprungs (s) |
+| `hoehe` | Zahl (≥ -0.6, ≤ 0.6) | `0` | im Arm höher/tiefer (m) |
+| `abstand` | Zahl (≥ -0.3, ≤ 0.6) | `0` | weiter vor/zurück (m) |
+| `kuscheln` | true/false | `true` | die haltende Figur schmiegt den Kopf an und wiegt sanft |
 
 #### `jagen`
 
@@ -3523,6 +3624,18 @@ Wirft ein gehaltenes Requisit im Bogen zu einem Ziel; ist das Ziel eine Figur, f
 | `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
 | `bogen` | Zahl (≥ 0, ≤ 10) | `1.2` | Bogenhöhe in Metern |
 
+#### `zuwerfen`
+
+Wirft ein gehaltenes Requisit (Ball) im Bogen einer Figur zu, die hochspringt und es im höchsten Punkt fängt (Tiere mit dem Maul) – die Fängerin bekommt „fangsprung“ automatisch, das Requisit landet in ihrer Hand bzw. im Maul. · Standarddauer 0.8 s · Aliase: `ball_zuwerfen`, `throw_to`, `zum_fangen_werfen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Ziel |  | Requisit-ID (muss gehalten werden) |
+| `ziel` **(Pflicht)** | Ziel |  | wer fängt (Figur) |
+| `bogen` | Zahl (≥ 0, ≤ 6) | `0.9` | Bogenhöhe des Wurfs (m) |
+| `sprunghoehe` | Zahl (≥ 0, ≤ 2) |  | wie hoch die Fängerin springt (m; Standard: Tiere 0.3 × ihre Kopfhöhe + 0.15, Menschen 0.25) |
+| `flug` | Zahl (≥ 0.35, ≤ 3) |  | Flugzeit des Balls in s (Standard aus der Entfernung) |
+
 ## Ausdrücke
 
 Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdruck": "freude"` oder als Aktion `{"wer": "mia", "ausdruck": "schock", "von": "S05"}`. Gesten wie `jubeln` bringen ihren eigenen Ausdruck mit (nur solange die Geste läuft).
@@ -3533,7 +3646,7 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | `anime_augen_zu` | Augen ruhig geschlossen, ganz still (sammelt sich vor dem Kampf) – ohne „Zzz“. | `anime_eyes_closed` |
 | `baff` | Völlig baff (übertriebenes Staunen): riesige Kulleraugen mit Glitzer, Brauen ganz oben, Mund weit offen wie ein großes „O“ – „Eine Riesenpizza?!“. | `mega_staunen`, `sprachlos`, `flabbergasted` |
 | `besorgt` | Besorgt: große Augen, Brauen innen hoch, kleiner zitternder Mund, Schweißtropfen – etwas stimmt nicht (sucht etwas, das fehlt). | `worried`, `sorgenvoll` |
-| `bissbereit` | Gleich wird abgebissen: Augen zu vor Vorfreude, Mund ganz weit auf. | `mund_auf`, `about_to_bite`, `happa` |
+| `bissbereit` | Gleich wird abgebissen: Augen zu vor Vorfreude, Mund ganz weit und rund auf („Haaam!“). | `mund_auf`, `about_to_bite`, `happa` |
 | `den_traenen_nah` | Den Tränen nah: große glitzernde Augen, Tränentropfen, Wellenmund. | `teary`, `gleich_weinen` |
 | `ekel` | Ekel: Augen zusammengekniffen, Zunge raus, grünlich. | `disgust`, `igitt` |
 | `entschlossen` | Entschlossen: Brauen tief, fester Blick mit Glitzer, kleines Lächeln. | `determined`, `mutig` |
@@ -3606,6 +3719,24 @@ Grollo der Berg (Anime-Duell): 4,5 m großer, sanfter Wächter aus sechseckigen 
 | `stein` | Farbe | `#3b4049` | Basaltgrau |
 | `moos` | Farbe | `#5f8f34` | Moosgrün |
 | `leuchten` | Farbe | `#c8f56a` | Leuchtmoos: Augen und Fugen |
+
+### Körper `einhorn`
+
+Riesiges rosa Klötzchen-Einhorn zum Reiten: goldenes Spiral-Horn, Regenbogen-Mähne und -Schweif, goldene Hufe, große Glitzeraugen mit Wimpern, Sattel; galoppiert beim Rennen wie ein Schaukelpferd. Mit „reiter“ sitzt eine Figur im Sattel und reitet mit (jubelt, winkt oder hält sich fest). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 3) | `1` | Skalierung (1 = Rücken 1.6 m, Hornspitze ≈ 3 m) |
+| `fell` | Farbe | `#ff8fcb` | Fell (rosa) |
+| `fell2` | Farbe | `#ffd3ea` | Schnauze, Bauch, Fesseln |
+| `maehne` | Text | `regenbogen` | "regenbogen" oder eine Farbe für Mähne und Schweif |
+| `augenfarbe` | Farbe | `#4b2266` | Augen (dunkellila) |
+| `sattel` | true/false | `true` |  |
+| `sattelfarbe` | Farbe | `#8a4fd6` | Sattel und Decke |
+| `reiter` | objekt |  | Aussehen der Reiterin/des Reiters wie eine Menschen-Figur ({"alter": "kind", "haare": …}) – sitzt im Sattel und reitet mit |
+| `reiter_ausdruck` | Ausdruck-Name | `jubel` | Gesichtsausdruck der Reiterin (lacht beim Reiten) |
+| `reiter_pose` | `jubeln` \\| `winken` \\| `festhalten` \\| `arme_hoch` | `jubeln` | jubeln = rechter Arm hoch, links an der Mähne; winken; festhalten = beide Hände an der Mähne; arme_hoch = beide Arme hoch |
+| `reiter_blick` | `vorne` \\| `links` \\| `rechts` | `vorne` | Kopf der Reiterin: geradeaus oder zur linken/rechten Seite (zur Kamera drehen) |
 
 ### Körper `ente`
 
@@ -3703,6 +3834,18 @@ Klötzchen-Mensch mit Kopf, Oberkörper, Armen und Beinen (ohne Knie/Ellbogen). 
 | `kind` | 1.383 | 1.177 | 0.488 | 0.86 |
 | `senior` | 1.851 | 1.611 | 0.696 | 1 |
 | `kleinkind` | 1.116 | 0.929 | 0.37 | 0.78 |
+
+### Körper `riesenhuhn`
+
+Riesiges, lustig schief „gezeichnetes“ Klötzchen-Huhn: weißes Gefieder, wackeliger roter Kamm, Glubsch-Kulleraugen (verschieden groß, Pupillen wackeln), Stelzenbeine; beim Rennen (rennen_zu, jagen) schlägt es wild mit den Flügeln und nickt mit dem Kopf – Verfolgungsjagd zum Lachen. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.2, ≤ 3) | `1` | Skalierung (1 = Kammspitze ≈ 2.4 m; 0.25 = normales Huhn) |
+| `gefieder` | Farbe | `#fbfaf6` | Gefieder (weiß) |
+| `schnabel` | Farbe | `#ff9a1f` | Schnabel und Beine (orange) |
+| `glotzaugen` | true/false | `true` | Glubsch-Kulleraugen (false = normale Augen) |
+| `augenfarbe` | Farbe | `#2b1d14` | Augen- und Brauenfarbe |
 
 ### Körper `sofa`
 
@@ -3810,6 +3953,7 @@ Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren i
 | `falten` | gesicht | Freundliche Falten für alte Leute: Krähenfüße, zwei Stirnfalten, Lachfalten, kleine Tränensäcke (bei „alterung“ nicht nötig – das macht die Alterung selbst). |
 | `fliege` | koerper | Fliege am Kragen (Farbe: extra_farbe). |
 | `gesichts_extras` | gesicht | Bekommt jede Figur automatisch (nicht eintragen): zeichnet Wutader, Tränentropfen, Glitzeraugen, Schattenstriche, Verlegenheits-Striche, Schweißperlen und Augenringe, wenn ein Ausdruck sie verlangt. |
+| `goldkette` | koerper | Dicke goldene Gliederkette um den Hals mit großem runden Stern-Anhänger – sieht reich und lässig aus. |
 | `heiligenschein` | kopf | Leuchtender goldener Heiligenschein über dem Kopf („Ich war’s nicht!“). |
 | `helm` | kopf | Fahrradhelm mit Lüftungsschlitzen und Schirm (Farbe: extra_farbe). |
 | `hut` | kopf | Zylinderhut (Zauberer, feiner Herr). |
@@ -3827,6 +3971,7 @@ Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren i
 | `partyhut` | kopf | Spitzer Partyhut mit Streifen und Bommel (Farbe: extra_farbe). |
 | `pflaster` | gesicht | Pflaster auf der Wange (nach einem Sturz). |
 | `rucksack` | koerper | Rucksack auf dem Rücken (Farbe: extra_farbe). |
+| `sakko` | koerper | Kurzes, offenes Sakko mit Revers, zwei Goldknöpfen, weißem Einstecktuch und langen Ärmeln (Farbe: extra_farbe, z. B. dunkelblau) – darunter sieht man das Oberteil als Hemd. |
 | `schal` | koerper | Dicker Schal um den Hals mit zwei Enden vorne (Farbe: extra_farbe). |
 | `schal_mund` | kopf | Schal bis über den Mund hochgezogen (Mund und Kinn verdeckt, Augen frei) – mit „schal“ zusammen ein dicker Winterschal (Farbe: extra_farbe). |
 | `schleife` | kopf | Haarschleife oben seitlich (Farbe: extra_farbe). |
