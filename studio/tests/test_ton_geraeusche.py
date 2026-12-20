@@ -206,13 +206,32 @@ class UhrTest(unittest.TestCase):
     """„ticken“ und „uhrschlag“ (dazu am 20.12.2026 für Film 012, die Zauberuhr)."""
 
     @staticmethod
-    def schlaege(x, schwelle=0.3):
-        """Zeitpunkte (s), an denen die Hüllkurve (5 ms) über schwelle × Spitze steigt – je Schlag einer."""
+    def schlaege(x, schwelle=0.3, verschmelzen=0.1):
+        """Zeitpunkte (s), an denen die Hüllkurve (5 ms) über schwelle × Spitze steigt – je Schlag einer. Ein Schlag
+        ist ein kleines Bündel aus Klicks und Klang (Hemmung, Gehäuse); was innerhalb von „verschmelzen“ Sekunden nach
+        einem Anstieg noch einmal über die Schwelle geht, hört man als denselben Schlag."""
         h = np.abs(np.asarray(x, dtype=float)).max(axis=1)
         b = int(0.005 * RATE)
         h = np.convolve(h, np.ones(b) / b, mode="same")
         oben = h > schwelle * h.max()
-        return [i / RATE for i in np.flatnonzero(oben[1:] & ~oben[:-1]) + 1]
+        out = []
+        for t in (i / RATE for i in np.flatnonzero(oben[1:] & ~oben[:-1]) + 1):
+            if not out or t - out[-1] > verschmelzen:
+                out.append(t)
+        return out
+
+    def test_ticken_kurz_und_klar(self):
+        # jeder Schlag ist nach 40 ms leise (unter 15 % der Spitze): ein klares „tick“ statt eines Dröhnens –
+        # so bleibt der Takt auch unter der Stimme hörbar und verschwimmt nicht
+        for v in range(8):
+            with self.subTest(variante=v):
+                x = g.erzeuge("ticken", v)
+                h = np.abs(np.asarray(x, dtype=float)).max(axis=1)
+                b = int(0.005 * RATE)
+                h = np.convolve(h, np.ones(b) / b, mode="same")
+                for t0 in self.schlaege(x):
+                    i = int((t0 + 0.04) * RATE)
+                    self.assertLess(h[i:i + int(0.4 * RATE)].max(), 0.15 * h.max(), f"Schlag bei {t0:.3f} s")
 
     def test_ticken_zwei_schlaege_genau_im_takt(self):
         # genau Tick und Tack, eine halbe Sekunde auseinander – in jeder Variante, damit Geräusche im Abstand von

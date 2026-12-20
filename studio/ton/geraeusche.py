@@ -1361,24 +1361,25 @@ def _ticken(k):
     # Uhr tickt (dazugekommen am 20.12.2026 für 012, die Zauberuhr): genau zwei Schläge – „Tick“ nach 10 ms und
     # „Tack“ genau TICK_ABSTAND später. Der Abstand ändert sich in keiner Variante: mehrere Geräusche im Abstand von
     # 1 s ergeben einen gleichmäßigen Takt (2 Schläge pro Sekunde), passend zum Sekundenzeiger oder zum Klick.
-    # Jeder Schlag: zwei winzige Klicks der Hemmung (3 ms auseinander, weich gefiltert 1,2–5,5 kHz) auf einem
-    # kurzen Metall-Klang (2,3 / 3,5 kHz, 7–11 ms) und einem hölzernen Körper (850 Hz, 22 ms); das Tack eine
-    # Quarte tiefer und etwas leiser. Kleiner Raum (Uhrengehäuse). Leise und weich – nichts Spitzes.
+    # Jeder Schlag klingt wie eine kleine Taschenuhr: zwei winzige Klicks der Hemmung (3 ms auseinander, weich
+    # gefiltert 1,2–5,5 kHz) auf einem kurzen Metall-Klang (2,3 / 3,5 kHz, 6 / 4 ms) und einem kleinen Gehäuse-Körper
+    # (850 Hz, 10 ms), nach 30 ms ausgeblendet – kurz und klar, damit das Ticken auch leise unter der Stimme als
+    # „tick … tack“ hörbar bleibt; das Tack eine Quarte tiefer und etwas leiser. Ein Hauch Raum. Nichts Spitzes.
     rng = k.rng
     y = np.zeros((_n(0.7), 2))
-    tt = _t(0.07)
+    tt = _t(0.06)
     for t0, hoehe, laut in ((0.01, 1.0, 1.0), (0.01 + TICK_ABSTAND, 0.75, 0.8)):
         f = hoehe * k.ton
-        teil = (0.55 * np.sin(2 * np.pi * 2300.0 * f * tt) * np.exp(-tt / 0.011)
-                + 0.3 * np.sin(2 * np.pi * 3500.0 * f * tt) * np.exp(-tt / 0.007)
-                + 0.8 * np.sin(2 * np.pi * 850.0 * f * tt) * np.exp(-tt / 0.022)) * _rampe(tt / 0.0008)
+        teil = (0.55 * np.sin(2 * np.pi * 2300.0 * f * tt) * np.exp(-tt / 0.006)
+                + 0.3 * np.sin(2 * np.pi * 3500.0 * f * tt) * np.exp(-tt / 0.004)
+                + 0.8 * np.sin(2 * np.pi * 850.0 * f * tt) * np.exp(-tt / 0.010)) * _rampe(tt / 0.0008)
         for versatz, staerke in ((0.0, 1.0), (0.003, 0.55)):
             kl = _klick(rng, 1200.0, 5500.0, tau=rng.uniform(0.0005, 0.0008))
             i = int(versatz * RATE)
             teil[i:i + len(kl)] += 0.9 * staerke * kl[:len(teil) - i]
-        _lege(y, laut * teil * _aus(tt, 0.05, 0.02), t0, rng.uniform(-0.08, 0.08))
+        _lege(y, laut * teil * _aus(tt, 0.03, 0.015), t0, rng.uniform(-0.08, 0.08))
     k.treff = 0.01
-    return _hall(y, 0.3, 0.1, hell=0.35, samen=41)
+    return _hall(y, 0.25, 0.06, hell=0.35, samen=41)
 
 
 @_rezept("uhrschlag")

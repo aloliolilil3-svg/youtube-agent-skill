@@ -47,6 +47,10 @@ Benutzung:
   bleibt alles wie bisher (nur die Stimme). Braucht numpy, für --ton auch node.
 - Ist die Stimme länger als max_seconds aus studio/config.json (Standard 59),
   gibt es eine Warnung; gekürzt wird nicht.
+- --nachlauf SEK (Standard 0.6, 0–5): so lange läuft das Bild nach der Stimme weiter – z. B. 2 für ein
+  ruhiges Schlussbild mit Abblende (FORMAT.md §5). Muss zum Rendern passen (render.cjs --nachlauf SEK);
+  der Ton-Plan (--ton) bekommt denselben Wert. Das Video wird dabei nie länger als max_seconds (der
+  Nachlauf wird dann kürzer, die Stimme nie).
 
 Exit-Codes: 0 = fertig, 1 = Fehler, 2 = Studio-Aufnahme unbrauchbar (Szene kürzer als 3 s).
 """
@@ -72,7 +76,8 @@ FONTS_DIR = Path(__file__).resolve().with_name("fonts")
 WORD_FONT_FILE = FONTS_DIR / "LilitaOne-Regular.ttf"  # SIL Open Font License, siehe studio/fonts/OFL.txt
 W, H = 1080, 1920
 VIDEO_EXT = {".mp4", ".mov", ".mkv", ".webm"}
-TAIL = 0.6  # Sekunden Bild nach dem letzten Wort
+TAIL = 0.6  # Sekunden Bild nach dem letzten Wort (Standard; --nachlauf ändert es)
+TAIL_MAX = 5.0  # längster erlaubter Nachlauf (--nachlauf)
 DEFAULT_MAX_SECONDS = 59.0
 CONFIG = Path(__file__).resolve().with_name("config.json")
 # Breiten der Großbuchstaben von Inter ExtraBold (Geviert); alle anderen ≈ 0.70
@@ -947,7 +952,7 @@ def lies_stimme(path: Path, channels: int, total: float):
     return np.vstack([x[:n], np.zeros((max(0, n - len(x)), 2))])
 
 
-def ton_plan_erstellen(drehbuch: Path, zeiten: Path, fps: float, ziel: Path) -> None:
+def ton_plan_erstellen(drehbuch: Path, zeiten: Path, fps: float, ziel: Path, nachlauf: float = TAIL) -> None:
     """Ton-Plan mit node studio/anim/toene.cjs (gleiche Satzzeiten und gleicher Nachlauf wie beim Rendern)."""
     ohne = "– oder dieses Video ohne eigene Geräusche schneiden: den Befehl ohne --ton wiederholen."
     if not shutil.which("node"):
@@ -958,7 +963,7 @@ def ton_plan_erstellen(drehbuch: Path, zeiten: Path, fps: float, ziel: Path) -> 
     if not (TOENE.parent / "node_modules" / "three").is_dir():
         fail("Für --ton fehlen die Pakete der Animation (studio/anim/node_modules): cd studio/anim && npm ci "
              f"(studio/anim/DREHBUCH.md, Abschnitt 14) {ohne}")
-    cmd = ["node", str(TOENE), "--drehbuch", str(drehbuch), "--zeiten", str(zeiten), "--nachlauf", f"{TAIL:g}",
+    cmd = ["node", str(TOENE), "--drehbuch", str(drehbuch), "--zeiten", str(zeiten), "--nachlauf", f"{nachlauf:g}",
            "--fps", str(max(1, min(60, round(fps)))), "--out", str(ziel)]
     r = subprocess.run(cmd, capture_output=True, text=True)
     for line in r.stdout.splitlines():
@@ -1025,7 +1030,7 @@ def eigener_ton_mischen(a, story: dict, tmp: str, voice_ch: int, total: float, f
     mischen = ton_mischer()
     if a.ton is not None:
         ziel = Path(tmp, "ton-plan.json")
-        ton_plan_erstellen(a.ton.resolve(), a.zeiten.resolve(), fps, ziel)
+        ton_plan_erstellen(a.ton.resolve(), a.zeiten.resolve(), fps, ziel, a.nachlauf)
         plan_name = str(a.ton)
         if a.ton.stat().st_mtime > a.film.stat().st_mtime + 1:
             warn(f"Das Drehbuch {a.ton.name} ist neuer als der Film {a.film.name} – wurde es nach dem Rendern noch "
@@ -1106,6 +1111,9 @@ def main() -> None:
                          "mitte/unten = 2–3 Wörter (Standard: mitte bei Gameplay, unten bei --scene)")
     ap.add_argument("--config", type=Path, default=CONFIG,
                     help="config.json mit max_seconds und „ton“ (Standard: studio/config.json)")
+    ap.add_argument("--nachlauf", type=float, default=TAIL, metavar="SEK",
+                    help=f"so lange läuft das Bild nach der Stimme weiter (Standard {TAIL:g} s, 0–{TAIL_MAX:g}); "
+                         "wie beim Rendern (render.cjs --nachlauf), z. B. 2 für Schlussbild + Abblende")
     ton = ap.add_argument_group("eigener Ton (nur mit --film; ohne diese Angaben: nur die Stimme wie bisher)")
     ton_quelle = ton.add_mutually_exclusive_group()
     ton_quelle.add_argument("--ton", type=Path, metavar="DREHBUCH",
@@ -1119,6 +1127,8 @@ def main() -> None:
                      help="eigene Musik: aus, an (Stimmung aus Geschichte/Drehbuch) oder " + ", ".join(STIMMUNGEN)
                           + " (Standard: config.json „ton“, sonst aus)")
     a = ap.parse_args()
+    if not (math.isfinite(a.nachlauf) and 0 <= a.nachlauf <= TAIL_MAX):
+        fail(f"--nachlauf {a.nachlauf:g}: erlaubt sind 0 bis {TAIL_MAX:g} Sekunden (Standard {TAIL:g}).")
 
     for tool in ("ffmpeg", "ffprobe"):
         if not shutil.which(tool):
@@ -1193,7 +1203,7 @@ def main() -> None:
 
     limit = max_seconds(a.config)
     too_long = voice > limit
-    tail = TAIL if too_long else min(TAIL, limit - voice)  # Nachlauf passt sich an, Stimme nie
+    tail = a.nachlauf if too_long else min(a.nachlauf, limit - voice)  # Nachlauf passt sich an, Stimme nie
     total = voice + tail
     if too_long:
         warn(f"Die Stimme ist {voice:.1f} s lang, mehr als max_seconds = {limit:g} s "

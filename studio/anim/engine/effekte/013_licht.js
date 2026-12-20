@@ -12,7 +12,7 @@ if (!hole('licht', 'sonnenuntergang_innen')) registriereLicht({
     himmel_oben: '#5a4f98', himmel_horizont: '#ff9a52', himmel_unten: '#b0705a',
     sonne_farbe: '#ffa04e', sonne_staerke: 3.1, sonne_hoehe: 14, sonne_richtung: 26, sonne_glanz: 1.0,
     hemi_himmel: '#ffc49e', hemi_boden: '#5a4048', hemi_staerke: 0.72,
-    fuell_farbe: '#ffc79a', fuell_staerke: 0.62,
+    fuell_farbe: '#ffc79a', fuell_staerke: 0.95,
     nebel_farbe: '#2a1a14', nebel_nah: 40, nebel_fern: 200,
     belichtung: 1.05, bloom_staerke: 0.55, bloom_schwelle: 0.74,
     lampen: 0.1, sterne: 0, saettigung: 1.1, waerme: 0.34, kontrast: 1.05, vignette: 0.4,

@@ -252,6 +252,28 @@ class FilmTest(unittest.TestCase):
         self.assertIn("PROBLEM", r.stdout)
         self.assertShort(out, TOTAL)
 
+    def test_longer_tail_for_the_last_shot(self):
+        # --nachlauf 2 (dazu am 20.12.2026, Film 012): Schlussbild + Abblende nach der Stimme (FORMAT.md §5) –
+        # der Film (render.cjs --nachlauf 2) läuft 2 s über die Stimme hinaus und wird nicht abgeschnitten
+        path = film("900-film-nachlauf.mp4", seconds=VOICE_S + 2.0, red_tail=1.2)
+        r, out = self.render("--film", path, "--nachlauf", "2")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertNotIn("PROBLEM", r.stdout)
+        self.assertNotIn("abgeschnitten", r.stdout)
+        self.assertShort(out, VOICE_S + 2.0)
+        r_, g, b = mean_rgb(frame(out, VOICE_S + 1.5, (0, 200))[2])
+        self.assertTrue(r_ > 180 and g < 60 and b < 60, "das Schlussbild nach der Stimme fehlt")
+        # nie länger als max_seconds: dann wird der Nachlauf kürzer, die Stimme nie
+        cfg = write(TMP / "config-kurz.json", {"max_seconds": VOICE_S + 1.0})
+        r, out = self.render("--film", path, "--nachlauf", "2", "--config", cfg)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertShort(out, VOICE_S + 1.0)
+        for falsch in ("-1", "9", "nan"):
+            with self.subTest(nachlauf=falsch):
+                r, _ = self.render("--film", path, "--nachlauf", falsch)
+                self.assertEqual(r.returncode, 1, r.stderr)
+                self.assertIn("--nachlauf", r.stderr)
+
     def test_other_sizes_are_scaled_and_cropped(self):
         for name, size in (("900-klein.mp4", (720, 1280)), ("900-quer.mp4", (1920, 1080))):
             with self.subTest(size=size):

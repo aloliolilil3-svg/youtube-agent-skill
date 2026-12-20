@@ -486,7 +486,7 @@
           "objekt": "huhn",
           "von": "S03~some",
           "verzoegerung": 0.15,
-          "staerke": 1.6,
+          "staerke": 1.2,
           "bis": "S04-0.05"
         },
         {
@@ -691,20 +691,20 @@
       "figuren": {
         "finn": {
           "pos": [
-            -0.4,
+            -0.5,
             0,
-            -0.6
+            -1.2
           ],
-          "richtung": 60,
+          "richtung": 30,
           "ausdruck": "freude"
         },
         "buddy": {
           "pos": [
-            1.2,
+            0.4,
             0,
             0.3
           ],
-          "richtung": -110,
+          "richtung": -150,
           "ausdruck": "hecheln"
         }
       },
@@ -712,7 +712,8 @@
         {
           "id": "ball",
           "typ": "hundeball",
-          "an": "finn.hand_rechts"
+          "an": "finn.hand_rechts",
+          "bis": "S07-0.05"
         }
       ],
       "texte": [
@@ -727,19 +728,24 @@
           "was": "zuwerfen",
           "requisit": "ball",
           "ziel": "buddy",
-          "von": "S06"
+          "von": "S06-0.1"
         },
         {
           "wer": "buddy",
           "ausdruck": "jubel",
-          "von": "S06+1.2"
+          "von": "S06+1.0"
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "lachen",
+          "von": "S06+1.0"
         },
         {
           "wer": "finn",
           "was": "drehen",
-          "richtung": 20,
-          "von": "S07-0.6",
-          "dauer": 0.4
+          "richtung": 0,
+          "von": "S07-0.45",
+          "dauer": 0.35
         },
         {
           "wer": "buddy",
@@ -748,31 +754,26 @@
           "seite": "links",
           "von": "S07",
           "bis": "S08-0.3"
-        },
-        {
-          "wer": "finn",
-          "ausdruck": "lachen",
-          "von": "S07+0.6"
         }
       ],
       "einstellungen": [
         {
           "kamera": {
             "pos": [
+              0.3,
               1.0,
-              1.25,
-              5.2
+              2.95
             ],
             "blick": [
-              0.4,
-              0.75,
-              -0.2
-            ],
-            "fov": 50,
-            "pos_ende": [
-              0.6,
+              -0.05,
               1.25,
-              4.9
+              -1.5
+            ],
+            "fov": 54,
+            "pos_ende": [
+              0.1,
+              1.0,
+              2.7
             ],
             "bewegung": "statisch"
           },
@@ -780,13 +781,15 @@
             "art": "weissblende",
             "dauer": 0.5
           },
-          "notiz": "warmer Rückblick: Finn wirft Buddy den roten Ball zu, Buddy fängt ihn im Sprung"
+          "notiz": "warmer Rückblick vor dem weißen Haus mit blauem Dach: Finn wirft Buddy den roten Ball zu, Buddy fängt ihn im Sprung"
         },
         {
           "von": "S07-0.05",
           "kamera": {
             "preset": "amerikanisch",
-            "ziel": "finn"
+            "ziel": "finn",
+            "winkel": -15,
+            "freie_sicht": false
           },
           "notiz": "Buddy springt Finn in die Arme"
         },
@@ -832,16 +835,29 @@
           "bis": "S09~without"
         },
         {
+          "id": "napf_fall",
+          "typ": "napf",
+          "pos": [
+            -1.22,
+            0.62,
+            -2.33
+          ],
+          "richtung": 30,
+          "von": "S09~without",
+          "bis": "S09~without+0.26"
+        },
+        {
           "id": "napf_boden",
           "typ": "napf",
           "pos": [
-            -1.25,
+            -1.15,
             0,
-            -2.2
+            -2.18
           ],
+          "richtung": 30,
           "lage": "umgekippt",
           "verstreut": true,
-          "von": "S09~without+0.25"
+          "von": "S09~without+0.26"
         },
         {
           "id": "ball2",
@@ -861,6 +877,19 @@
           "requisit": "tuer",
           "von": "S08-0.25",
           "dauer": 0.6
+        },
+        {
+          "typ": "bewegen",
+          "requisit": "napf_fall",
+          "nach": [
+            -1.15,
+            0.02,
+            -2.18
+          ],
+          "von": "S09~without",
+          "dauer": 0.26,
+          "verlauf": "rein",
+          "drehen": 0.4
         }
       ],
       "aktionen": [
@@ -873,7 +902,8 @@
             -2.6
           ],
           "von": "S08",
-          "tempo": 1.3
+          "tempo": 1.5,
+          "ende_richtung": 34
         },
         {
           "wer": "finn",
@@ -895,7 +925,19 @@
       ],
       "einstellungen": [
         {
-          "kamera": "tuer",
+          "kamera": {
+            "pos": [
+              -0.9,
+              1.25,
+              0.2
+            ],
+            "blick": [
+              -1.4,
+              1.05,
+              -3.6
+            ],
+            "fov": 46
+          },
           "uebergang": {
             "art": "schwarzblende",
             "dauer": 0.4
@@ -909,22 +951,42 @@
         },
         {
           "von": "S09-0.05",
-          "kamera": "rasen",
+          "kamera": {
+            "pos": [
+              1.75,
+              0.32,
+              1.75
+            ],
+            "blick": [
+              1.5,
+              0.15,
+              0.4
+            ],
+            "fov": 48
+          },
           "notiz": "der rote Ball liegt allein im Gras – Buddy ist weg"
         },
         {
           "von": "S09~without-0.2",
           "kamera": {
-            "preset": "halbtotale",
-            "ziel": "finn",
-            "folgen": true
+            "pos": [
+              0.2,
+              1.15,
+              1.2
+            ],
+            "blick": [
+              -1.3,
+              0.9,
+              -2.4
+            ],
+            "fov": 46
           },
           "notiz": "Finn lässt den Napf fallen und rennt los"
         }
       ]
     },
     {
-      "id": "zimmer",
+      "id": "zimmer_bett",
       "von": "S10-0.3",
       "ort": {
         "name": "kinderzimmer",
@@ -933,7 +995,8 @@
       "licht": "sonnenuntergang_innen",
       "figuren": {
         "finn": {
-          "spot": "schreibtisch",
+          "spot": "bett_sitzen",
+          "richtung": 121,
           "ausdruck": "traurig"
         }
       },
@@ -942,11 +1005,11 @@
           "id": "plakat1",
           "typ": "vermisst_plakat",
           "pos": [
-            2.785,
-            1.02,
-            0.15
+            -2.785,
+            1.05,
+            -0.25
           ],
-          "richtung": -90,
+          "richtung": 90,
           "schraeg": -4,
           "ueberschrift": "MISSING",
           "text": "Golden-brown puppy with a red collar"
@@ -955,11 +1018,11 @@
           "id": "plakat2",
           "typ": "vermisst_plakat",
           "pos": [
-            2.785,
-            1.25,
-            0.72
+            -2.785,
+            1.3,
+            0.45
           ],
-          "richtung": -90,
+          "richtung": 90,
           "schraeg": 3,
           "ueberschrift": "MISSING",
           "text": "Golden-brown puppy with a red collar"
@@ -968,11 +1031,11 @@
           "id": "plakat3",
           "typ": "vermisst_plakat",
           "pos": [
-            2.785,
-            1.08,
-            -0.4
+            -2.785,
+            1.15,
+            -0.95
           ],
-          "richtung": -90,
+          "richtung": 90,
           "schraeg": 6,
           "ueberschrift": "MISSING",
           "text": "Golden-brown puppy with a red collar"
@@ -981,9 +1044,76 @@
           "id": "foto",
           "typ": "hundefoto",
           "an": "finn.hand_rechts",
-          "zeigt": "vorne",
-          "bis": "S10~crazy-0.2"
+          "zeigt": "vorne"
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "finn",
+          "was": "traene_kullert",
+          "von": "S10~everywhere-0.55",
+          "bis": "S10~crazy-0.25",
+          "kopf_senken": 0.12
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              0.6,
+              1.3,
+              0.9
+            ],
+            "blick": [
+              -1.9,
+              1.0,
+              -0.6
+            ],
+            "fov": 50,
+            "bewegung": "ranfahren",
+            "staerke": 0.6
+          },
+          "uebergang": {
+            "art": "ueberblendung",
+            "dauer": 0.4
+          },
+          "notiz": "Finn sitzt allein auf dem Bett bei Sonnenuntergang, MISSING-Plakate an der Wand, ein Foto von Buddy in der Hand"
         },
+        {
+          "von": "S10~everywhere-0.1",
+          "kamera": {
+            "pos": [
+              -0.55,
+              1.08,
+              -1.85
+            ],
+            "blick": [
+              -1.85,
+              0.92,
+              -0.9
+            ],
+            "fov": 46
+          },
+          "notiz": "eine Träne kullert über sein Gesicht"
+        }
+      ]
+    },
+    {
+      "id": "zimmer_tisch",
+      "von": "S10~crazy-0.25",
+      "ort": {
+        "name": "kinderzimmer",
+        "geburtstag": false
+      },
+      "licht": "sonnenuntergang_innen",
+      "figuren": {
+        "finn": {
+          "spot": "schreibtisch",
+          "ausdruck": "entschlossen",
+          "sichtbar": false
+        }
+      },
+      "requisiten": [
         {
           "id": "buch3",
           "typ": "skizzenbuch",
@@ -994,84 +1124,51 @@
           ],
           "richtung": -90,
           "zeichnung": "buddy",
-          "fortschritt": 0.8,
+          "fortschritt": 0.95,
           "hand": true,
           "aermel": "#1e88ff",
-          "von": "S10~crazy-0.2"
+          "offen": 0
         }
       ],
       "effekte": [
         {
-          "typ": "bild_entsteht",
+          "typ": "oeffnen",
           "requisit": "buch3",
           "von": "S10~crazy-0.2",
-          "bis": "ende",
-          "von_fortschritt": 0.8,
+          "dauer": 0.4
+        },
+        {
+          "typ": "bild_entsteht",
+          "requisit": "buch3",
+          "von": "S10~crazy+0.25",
+          "bis": "ende+0.6",
+          "von_fortschritt": 0.95,
           "bis_fortschritt": 0.965,
           "verlauf": "raus"
-        }
-      ],
-      "aktionen": [
-        {
-          "wer": "finn",
-          "was": "traene_kullert",
-          "von": "S10~searching",
-          "dauer": 2.6
         }
       ],
       "einstellungen": [
         {
           "kamera": {
             "pos": [
-              0.6,
-              1.45,
-              1.9
-            ],
-            "blick": [
-              2.3,
-              1.0,
-              0.45
-            ],
-            "fov": 54
-          },
-          "uebergang": {
-            "art": "ueberblendung",
-            "dauer": 0.4
-          },
-          "notiz": "Finn allein am Schreibtisch bei Sonnenuntergang, MISSING-Plakate, Foto von Buddy"
-        },
-        {
-          "von": "S10~everywhere-0.1",
-          "kamera": {
-            "preset": "gross",
-            "ziel": "finn",
-            "winkel": -40,
-            "freie_sicht": false
-          },
-          "notiz": "eine Träne kullert"
-        },
-        {
-          "von": "S10~crazy-0.2",
-          "kamera": {
-            "pos": [
-              1.98,
-              1.28,
-              1.36
+              1.9,
+              1.3,
+              1.24
             ],
             "blick": [
               2.44,
               0.68,
-              0.86
+              0.95
             ],
-            "fov": 44,
             "pos_ende": [
               1.95,
               1.22,
               1.3
             ],
-            "bewegung": "statisch"
+            "fov": 46,
+            "easing": "raus"
           },
-          "notiz": "Schlussbild: über die rechte Schulter auf das Skizzenbuch – Buddy fast fertig, roter Stift auf dem Papier, blauer Ärmel rechts"
+          "notiz": "Schlussbild: über die rechte Schulter auf das gelbe Skizzenbuch – Buddy fast fertig, der rote Stift auf dem Papier, warmes Abendlicht, blauer Ärmel rechts (kein Abblenden)"
         }
       ]
     }
