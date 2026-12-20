@@ -21,16 +21,16 @@ kostenlose Erzählstimme, Animation aus einem Drehbuch, Untertitel Wort für Wor
 2. Optional: Trends (nur Metadaten) und eigene Zahlen.
 3. Geschichte: die nächste aus der Warteschlange (`queue.py`; zuerst `reihenfolge.json`) oder eine neue
    aus `ideen.md` – mit Varianten aus `gehirn/varianten.md`, damit jedes Video anders wird.
-4. Stimme mit echten Satzzeiten → Drehbuch → Animationsfilm → Schnitt mit Ein-Wort-Untertiteln →
-   Kontrolle (Zahlen und Bilder).
+4. Stimme mit echten Satzzeiten → Drehbuch → Animationsfilm → Schnitt mit Ein-Wort-Untertiteln und
+   eigenen Geräuschen (Variante X1, ohne Musik) → Kontrolle (Zahlen und Bilder).
 5. **Ohne Google:** Übergabe – das Video kommt in die Claude-App, der Besitzer lädt es mit der
    YouTube-App hoch. **Mit Google:** Upload auf den Kanal.
 6. Nach jedem Schritt speichern (Commit + Push nach `main`, sonst Sicherungszweig `arbeit/tageslauf`).
 
 ## Programme
 
-Python-Skripte laufen mit `python3 studio/<name>.py`, brauchen nur die Standardbibliothek und zeigen mit
-`--help` ihre Optionen.
+Python-Skripte laufen mit `python3 studio/<name>.py`, brauchen nur die Standardbibliothek (der eigene Ton in
+`studio/ton/` zusätzlich numpy) und zeigen mit `--help` ihre Optionen.
 
 | Programm | Aufgabe | braucht |
 |---|---|---|
@@ -38,7 +38,11 @@ Python-Skripte laufen mit `python3 studio/<name>.py`, brauchen nur die Standardb
 | `tts.py` | Erzählstimme als MP3 – kostenlos mit Piper (`de_DE-thorsten-medium`), Google nur mit `"stimme": "google"`; `--zeiten` = echte Satzzeiten, `--vorbereiten` = Stimme einrichten | ffmpeg; lädt die Stimme einmalig nach `~/.cache/rryum/` |
 | `piper_sprechen.py` | Helfer von `tts.py`, läuft in der eigenen Piper-Umgebung; `--phonemize` zeigt die Aussprache neuer Namen | – |
 | `anim/render.cjs` | Drehbuch → stummer Animationsfilm 1080 × 1920; `--pruefen`, `--vorschau` (Kontaktbogen), `--bild`, `--worker` (`node studio/anim/render.cjs --hilfe`) | Node, Playwright/Chromium (im Container), `npm ci` in `anim/` |
-| `make_video.py` | fertiges Short: Film + Stimme + Ein-Wort-Untertitel (`--film --zeiten --captions wort`); auch Gameplay (`--gameplay`) oder Studio-Aufnahme (`--scene`) | ffmpeg |
+| `make_video.py` | fertiges Short: Film + Stimme + Ein-Wort-Untertitel (`--film --zeiten --captions wort`), eigener Ton mit `--ton DREHBUCH` (Geräusche; `--musik` nur auf Wunsch) und `VIDEO.ton.json` daneben; auch Gameplay (`--gameplay`) oder Studio-Aufnahme (`--scene`) | ffmpeg; für `--ton` numpy und Node |
+| `anim/toene.cjs` | Drehbuch → Ton-Plan: wann welches eigene Geräusch, Teppiche, Musik-Stimmung (`--liste` zeigt alles mit Quelle); Korrektur-Datei `DREHBUCH.toene.json` | Node |
+| `ton/geraeusche.py` | eigene Geräusche, alles selbst berechnet (`--liste`, `--name`, `--alle`, `--bild`) | numpy |
+| `ton/musik.py` | eigene Musik in 7 Stimmungen, selbst erfunden (nur Variante X2 – zurzeit aus) | numpy |
+| `ton/mischen.py` | baut für `make_video.py` die Geräusch- und die Bett-Spur (Pegel zur Stimme, Wort-Schutz, Teppiche, Musik) | numpy |
 | `uebergabe.py` | Übergabe ohne Google: Eintrag in `published.json`, Schritte und Texte für die YouTube-App (`--nur-text` zeigt nur den Text) | – |
 | `upload.py` | Upload auf den Kanal + Eintrag in `published.json`; `--abgleich` gleicht mit dem Kanal ab | `YT_*` |
 | `google_check.py` | prüft den Google-Zugang Teil für Teil und sagt, was zu wiederholen ist – zeigt nie Werte | `YT_*`, `GOOGLE_API_KEY` |
@@ -56,10 +60,11 @@ Umgebungsvariablen der Cloud-Umgebung (GOOGLE-VERBINDEN.md, Teil 5) und werden n
 
 | Pfad | Inhalt |
 |---|---|
-| `config.json` | Einstellungen: Sichtbarkeit (`privacy`), „Für Kinder“ (`made_for_kids`), Kategorie, Stimme, Satzpause, `modus` (`animation` oder `gameplay`), Warteschlange (`queue_min`), maximale Länge, Suchbegriffe für Trends |
+| `config.json` | Einstellungen: Sichtbarkeit (`privacy`), „Für Kinder“ (`made_for_kids`), Kategorie, Stimme, Satzpause, `modus` (`animation` oder `gameplay`), eigener Ton (`ton`: `geraeusche` an/aus, `musik` aus/an/Stimmung – Standard X1), Warteschlange (`queue_min`), maximale Länge, Suchbegriffe für Trends |
 | `stories/NNN-*.json` | Geschichten: `title`, `hook`, `text`, `description`, `hashtags`, `varianten`; `"alt": true` = aus der Gameplay-Zeit (001–007, kommen zuletzt); `"studio": true` = für eine Studio-Aufnahme reserviert (setzt nur der Besitzer) |
 | `reihenfolge.json` | Wunsch-Reihenfolge des Besitzers – diese Geschichten kommen zuerst |
-| `drehbuecher/NNN-*.json` | Drehbücher, gleicher Name wie die Geschichte (`000-demo.json` = Beispiel) |
+| `drehbuecher/NNN-*.json` | Drehbücher, gleicher Name wie die Geschichte (`000-demo.json` = Beispiel); freiwillig `NNN-*.toene.json` = Korrektur der Geräusche |
+| `ton/` | eigener Ton: `geraeusche.py`, `musik.py`, `mischen.py`, `zuordnung.json` (welches Geräusch zu welchem Effekt, welcher Aktion, welchem Übergang) |
 | `anim/` | Animations-Maschine (Three.js in Headless-Chromium): `render.cjs`, `engine/`, `DREHBUCH.md`, `KATALOG.md`, `katalog/` (Bilder der Orte), `tests/` |
 | `fonts/` | Untertitel-Schrift Lilita One (Lizenz: `OFL.txt`) |
 | `published.json` | alle Uploads und Übergaben (Geschichte, Titel, Zeit, Video-ID oder „übergeben“) |
@@ -80,7 +85,7 @@ node studio/anim/render.cjs --drehbuch $D --zeiten work/008.zeiten.json --pruefe
 node studio/anim/render.cjs --drehbuch $D --zeiten work/008.zeiten.json --vorschau work/008-bogen.jpg
 node studio/anim/render.cjs --drehbuch $D --zeiten work/008.zeiten.json --out work/008-film.mp4
 python3 studio/make_video.py --story $S --voice work/008.mp3 --zeiten work/008.zeiten.json \
-    --film work/008-film.mp4 --captions wort --out work/008.mp4
+    --film work/008-film.mp4 --captions wort --ton $D --out work/008.mp4      # X1: eigene Geräusche
 python3 studio/uebergabe.py --story $S --video work/008.mp4    # ohne Google
 python3 studio/upload.py --video work/008.mp4 --story $S       # mit Google
 ```
@@ -96,6 +101,10 @@ python3 studio/tests/test_queue.py         # Warteschlange, Reihenfolge, Satzzei
 python3 studio/tests/test_tts.py           # Stimme (echte Piper-Tests nur, wenn die Stimme schon geladen ist)
 python3 studio/tests/test_film.py          # Schnitt mit Film und Ein-Wort-Untertiteln (braucht ffmpeg)
 python3 studio/tests/test_scene.py         # Schnitt mit Studio-Aufnahmen (braucht ffmpeg, 1–2 Minuten)
+python3 studio/tests/test_ton_mischen.py   # eigener Ton im Video: Mischung, Ducking, X0/X1/X2 (ffmpeg, numpy)
+python3 studio/tests/test_toene.py         # Drehbuch → Ton-Plan (node), Zuordnung
+python3 studio/tests/test_ton_geraeusche.py  # eigene Geräusche (numpy, etwa 1 Minute)
+python3 studio/tests/test_ton_musik.py     # eigene Musik (numpy, etwa 1 Minute)
 python3 studio/tests/test_baukasten.py     # Baukasten des Skills roblox-szenen
 python3 studio/tests/test_gehirn.py        # Arbeitsgehirn
 (cd studio/anim && npm test)               # Animations-Maschine

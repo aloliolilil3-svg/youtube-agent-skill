@@ -101,6 +101,7 @@ NAMEN = {
     "wackeln": "wackeliges Boing – Wackelpudding",
     "herz": "weiches Blubb – Herzchen",
     "zisch": "Zischen – Dampf, Feuer",
+    "papier": "Geschenkpapier raschelt und reißt auf",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
@@ -1318,6 +1319,36 @@ def _zisch(k):
         mitte = (3500.0 - 1000.0 * np.exp(-t / 0.05)) * k.ton
         return huelle * flackern * _band(f, mitte, 0.9) * _hp(f, 1500.0) * _tp(f, 6500.0, 4)
     return _malen(rng, d, verlauf, fenster=1024, korrelation=0.4)
+
+
+@_rezept("papier")
+def _papier(k):
+    # Geschenkpapier (dazugekommen am 20.12.2026 für 011, das Geschenk packt sich selbst aus): drei Griffe ins
+    # Papier, jeder ein kurzes Rascheln (Rauschen um 2,6 kHz, 1,2 Oktaven, über 6 kHz steil weg) mit 14–22
+    # winzigen Knistern (weiche Klicks 1,2–5,5 kHz); am Ende des zweiten ein kurzes, weiches Ratsch (Rauschen
+    # um 1,8 kHz, mit 55 Hz zerhackt = das Reißen); darunter ein Hauch Pappe um 500 Hz. Kleiner Raum. Weich,
+    # nicht spitz – kein Knall.
+    rng = k.rng
+    d = 0.9 * k.zeit
+    y = np.zeros((_n(d + 0.15), 2))
+    griffe = [(0.0, 0.22, 1.0), (0.26 * k.zeit, 0.3, 0.85), (0.6 * k.zeit, 0.22, 0.6)]
+    for start, laenge, laut in griffe:
+        p = rng.uniform(0, 2 * np.pi)
+        def verlauf(t, f, laenge=laenge, p=p):
+            flattern = 1.0 + 0.3 * np.sin(2 * np.pi * 17 * t + p)
+            huelle = _rampe(t / 0.02) * _aus(t, 0.45 * laenge, 0.55 * laenge) * flattern
+            return huelle * (_band(f, 2600.0 * k.ton, 1.2) * _hp(f, 900.0) * _tp(f, 6000.0, 4)
+                             + 0.25 * _band(f, 500.0 * k.ton, 0.8))
+        _lege(y, 0.22 * laut * _malen(rng, laenge, verlauf, fenster=512, korrelation=0.5), start, 0.0)
+        for _ in range(int(rng.integers(14, 23))):
+            _lege(y, _klick(rng, 1200.0, 5500.0, tau=rng.uniform(0.0004, 0.0012)),
+                  start + laenge * rng.random() ** 1.2, rng.uniform(-0.6, 0.6), laut * rng.uniform(0.1, 0.45))
+    ratsch_t = griffe[1][0] + 0.12 * k.zeit
+    def ratsch(t, f):
+        huelle = _rampe(t / 0.01) * _aus(t, 0.1, 0.08) * (0.55 + 0.45 * np.sign(np.sin(2 * np.pi * 55.0 * t)))
+        return huelle * _band(f, 1800.0 * k.ton, 1.0) * _tp(f, 5000.0, 4)
+    _lege(y, 0.28 * _malen(rng, 0.2, ratsch, fenster=256, korrelation=0.6), ratsch_t, rng.uniform(-0.2, 0.2))
+    return _hall(y, 0.5, 0.12, hell=0.4, samen=31)
 
 
 # --------------------------------------------------------------------------- Rezepte: Teppiche (nahtlos)

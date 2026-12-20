@@ -127,6 +127,18 @@ Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1�
   `studio/piper_sprechen.py --phonemize` prüfen. Endmischung ≈ −14 LUFS (Beispiel −14,3, Q1), Spitzen ≤ −1 dBTP
   (S); `tts.py` liefert die Stimme allein mit ≈ −16 LUFS.
 
+**Ton** (Wunsch des Besitzers 20.12.2026; Varianten X0–X3 in `gehirn/varianten.md`):
+- **Nur eigener Ton:** Geräusche und Musik rechnet unser Code selbst aus (`studio/ton/`) – nichts aus fremden
+  Videos, keine Samples, keine Downloads, keine bekannten Melodien (auch keine alten Lieder).
+- **Standard X1:** Stimme + eigene Geräusche an den Effekt-Stellen, **keine Musik** (`config.json` `"ton"`);
+  die Musik legt der Besitzer in der YouTube-App leise aus der YouTube-Bibliothek darüber. Eigene Musik (X2)
+  nur, wenn er es wieder will – dann **keinen** Sound in der App hinzufügen (sagt `uebergabe.py`).
+- **Pegel:** Die Stimme bleibt unverändert (fertiges Video ≈ −13 LUFS, True Peak ≤ −1 dBTP). Geräusche
+  6–11 LU unter der Stimme, wo sie gerade spricht noch leiser: im Sprachband mindestens 8 dB Abstand, an
+  Wortanfängen 9 dB (Wort-Schutz), dazu leichtes Ducking. Teppiche 20 LU unter der Stimme, Musik (X2) beim
+  Sprechen etwa 20 LU darunter, in Pausen ein paar dB lauter. Im Schnitt ein Geräusch alle 2–3 s, kinderfreundlich
+  weich, nie schrill.
+
 ## 8. Enden: Wendung, Loop oder Teil 2
 
 Wendung ist Standard (etwa jedes 2. Video), Loop etwa jedes 4., Zweiteiler höchstens jede 3. Geschichte
@@ -251,7 +263,8 @@ Shorts-Aufrufen in 90 Tagen. (Quellen: Q15, Q19)
 **Beim Hochladen (YouTube-App):**
 1. Titel und Beschreibung von Claudes Zettel kopieren.
 2. „Für Kinder“ so einstellen, wie du entschieden hast.
-3. Keinen Sound und keine Musik in der App hinzufügen.
+3. Ton: Hat das Video eigene Musik, keinen Sound hinzufügen. Sonst (Standard) darfst du leise Musik aus der
+   YouTube-Bibliothek dazulegen („Sound hinzufügen“) – nie Musik von anderswo.
 4. KI-Frage („veränderte oder synthetische Inhalte“): **Nein** – sie gilt nur für echt aussehende Videos.
 5. Nur bei Teil 2: am Computer in YouTube Studio bei Teil 1 unter „Ähnliches Video“ den Teil 2 auswählen.
 
@@ -300,7 +313,7 @@ Die Tabelle ist ein Startpunkt (Erfahrungswerte), keine belegte Regel:
 - [ ] Leitplanken 2–5: nichts Gefährliches oder Verstörendes, keine Ratschläge, niemand wird ausgelacht
 - [ ] Ende nach Abschnitt 8; bei Teil 2 beide Teile fertig, Titel mit „(Teil 1/2)“ bzw. „(Teil 2/2)“
 - [ ] Titel ≤ 50 Zeichen und ehrlich; Beschreibung mit Hinweis-Zeile; genau 3 Hashtags, kein `#roblox`
-- [ ] Stimme gemessen (Länge im Ziel), Namen richtig ausgesprochen; Musik keine oder Audio-Mediathek
+- [ ] Stimme gemessen (Länge im Ziel), Namen richtig ausgesprochen; Ton nur eigener (X1: Geräusche, keine Musik)
 - [ ] Untertitel: ein Wort, synchron, Bildzone 54–63 % frei
 - [ ] Zettel für den Besitzer: Titel, Beschreibung, Hashtags, „Für Kinder“ (seine Wahl), KI-Frage „Nein“, kein Sound
 

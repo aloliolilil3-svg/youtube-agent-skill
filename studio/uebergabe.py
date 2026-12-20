@@ -17,6 +17,9 @@ bis python3 studio/upload.py --abgleich (nach dem Google-Verbinden) die Video-ID
 Titel und Beschreibung sind genau die, die upload.py hochladen würde (FORMAT.md, Abschnitt 10). Eine Geschichte
 wird nur einmal eingetragen – ein neues Video derselben Geschichte einfach noch einmal schicken.
 „Für Kinder“ entscheidet nur der Besitzer; die Anleitung fragt danach, ohne etwas vorzugeben.
+Eigener Ton: Liegt neben dem Video VIDEO.ton.json von make_video.py (--ton/--musik) und gehört sie zu genau diesem
+Video (Größe + Prüfsumme), sagt Schritt 2 bei eigener Musik „keinen Sound hinzufügen“; sonst bleibt der Hinweis auf
+leise Musik aus der YouTube-Bibliothek.
 
 Exit-Codes: 0 = eingetragen (bzw. Text gezeigt), 1 = published.json nicht schreibbar,
             2 = Eingabe falsch (Datei fehlt, schon eingetragen, falsche Nummer …).
@@ -24,6 +27,7 @@ Exit-Codes: 0 = eingetragen (bzw. Text gezeigt), 1 = published.json nicht schrei
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -98,21 +102,51 @@ def video_facts(path: Path) -> tuple[str, list[str]]:
     return f"{seconds:.1f} s · {width}x{height} · {size}".replace(".", ","), notes
 
 
-def owner_text(texts: dict) -> str:
-    """Der Zettel für den Besitzer: Schritte in der YouTube-App, Titel und Beschreibung zum Kopieren."""
+def ton_angaben(video: Path) -> tuple[dict | None, str | None]:
+    """VIDEO.ton.json von make_video.py: welcher eigene Ton im Video steckt. Zählt nur, wenn sie zu genau diesem
+    Video gehört (Größe und Prüfsumme) – sonst (None, Hinweis)."""
+    pfad = video.with_name(video.name + ".ton.json")
+    if not pfad.is_file():
+        return None, None
+    try:
+        data = json.loads(pfad.read_text(encoding="utf-8"))
+        groesse, soll = int(data["groesse"]), str(data["sha256"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return None, f"{pfad.name} ist nicht lesbar – der Text geht von einem Video ohne eigene Musik aus."
+    passt = groesse == video.stat().st_size
+    if passt:
+        h = hashlib.sha256()
+        with video.open("rb") as f:
+            for block in iter(lambda: f.read(1 << 20), b""):
+                h.update(block)
+        passt = h.hexdigest() == soll
+    if not passt:
+        return None, (f"{pfad.name} gehört zu einer anderen Fassung des Videos – der Text geht von einem Video ohne "
+                      "eigene Musik aus.")
+    return data, None
+
+
+def owner_text(texts: dict, eigene_musik: bool = False) -> str:
+    """Der Zettel für den Besitzer: Schritte in der YouTube-App, Titel und Beschreibung zum Kopieren. Mit eigener
+    Musik im Video (make_video.py, Variante X2) heißt Schritt 2: keinen Sound hinzufügen."""
     question = "?" in texts["description"].split("\n\n#")[0]
     kids = ("4. „Zielgruppe“: Ist das Video speziell für Kinder gemacht? Wähle ehrlich „Ja, ist speziell für "
             "Kinder“ oder „Nein“ – das entscheidest nur du. Sag Claude einmal, wie du dich entschieden hast, "
             "dann machen es die automatischen Uploads später genauso.")
     if question:
         kids += " Bei „Ja“ sind Kommentare aus – dann die Frage aus der Beschreibung weglassen."
+    oeffnen = ("2. Öffne die YouTube-App → unten auf „+“ → „Short“ → unten links das Video aus deiner Galerie wählen → "
+               "„Weiter“. ")
+    if eigene_musik:
+        schritt2 = oeffnen + "Das Video hat schon eigene Musik und Geräusche – keinen Sound hinzufügen → „Weiter“."
+    else:
+        schritt2 = (oeffnen + "Musik nur aus der YouTube-Bibliothek: oben auf „Sound hinzufügen“, einen passenden "
+                    "Titel wählen und unter „Lautstärke“ leise stellen, damit die Stimme gut hörbar bleibt – nie Musik "
+                    "von anderswo (Urheberrecht) → „Weiter“.")
     lines = [
         "So kommt das Video auf deinen Kanal (YouTube-App, etwa 2 Minuten):",
         "1. Speichere das Video aus dem Chat auf deinem Handy.",
-        "2. Öffne die YouTube-App → unten auf „+“ → „Short“ → unten links das Video aus deiner Galerie wählen → "
-        "„Weiter“. Musik nur aus der YouTube-Bibliothek: oben auf „Sound hinzufügen“, einen passenden Titel "
-        "wählen und unter „Lautstärke“ leise stellen, damit die Stimme gut hörbar bleibt – nie Musik von "
-        "anderswo (Urheberrecht) → „Weiter“.",
+        schritt2,
         "3. Kopiere den TITEL von unten ins Titelfeld (bei Shorts manchmal „Bildunterschrift“). Gibt es ein Feld "
         "„Beschreibung“, kommt der Block BESCHREIBUNG + HASHTAGS dorthin – sonst nach dem Hochladen in der App "
         "„YouTube Studio“ beim Video unter „Beschreibung“.",
@@ -140,7 +174,12 @@ def run(args) -> int:
     if args.nur_text:
         for note in texts["notes"]:
             yt_auth.log(f"Hinweis: {note}")
-        print(owner_text(texts))
+        ton = None
+        if args.video is not None and args.video.is_file():
+            ton, hinweis = ton_angaben(args.video)
+            if hinweis:
+                yt_auth.log(f"Hinweis: {hinweis}")
+        print(owner_text(texts, eigene_musik=bool(ton and ton.get("eigene_musik"))))
         return 0
 
     video = args.video
@@ -152,6 +191,7 @@ def run(args) -> int:
         raise ConfigError(f"Das Video {video.name} gehört zu einer anderen Geschichte als {args.story.name} "
                           "(die Nummern vorne im Namen unterscheiden sich).")
     facts, notes = video_facts(video)
+    ton, ton_hinweis = ton_angaben(video)
     published = upload.load_published()
     name = upload._story_name(story_ref)
     earlier = [e for e in published if isinstance(e, dict) and upload._story_name(e.get("story")) == name]
@@ -175,10 +215,15 @@ def run(args) -> int:
           f"(ohne Video-ID). Video: {video} ({facts})")
     for note in texts["notes"]:
         print(f"Hinweis: {note}")
+    if ton:
+        musik = f"eigene Musik „{ton['musik']}“" if ton.get("eigene_musik") else "keine Musik"
+        print(f"Ton: {ton.get('variante', '?')} – {ton.get('geraeusche', 0)} eigene Geräusche, {musik}")
+    if ton_hinweis:
+        print(f"Hinweis: {ton_hinweis}")
     for note in notes:
         print(f"WARNUNG: {note}")
     print()
-    print(owner_text(texts))
+    print(owner_text(texts, eigene_musik=bool(ton and ton.get("eigene_musik"))))
     return 0
 
 
@@ -195,7 +240,8 @@ def main(argv=None) -> int:
                     help="Zeitpunkt der Übergabe: JJJJ-MM-TT (12:00 Uhr) oder JJJJ-MM-TTTHH:MM (deutsche Zeit); "
                          "Standard: jetzt")
     ap.add_argument("--nur-text", action="store_true",
-                    help="nur Titel, Beschreibung und Schritte zeigen – nichts eintragen, kein Video nötig")
+                    help="nur Titel, Beschreibung und Schritte zeigen – nichts eintragen, kein Video nötig "
+                         "(mit --video: Schritt 2 passend zum Ton des Videos)")
     args = ap.parse_args(argv)
     if not args.nur_text and args.video is None:
         ap.error("Diese Angaben fehlen: --video (oder --nur-text)")

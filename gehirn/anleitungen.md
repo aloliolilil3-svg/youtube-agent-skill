@@ -34,6 +34,14 @@ nach `main` pushen (nie force-push).
 ## Ein Video jetzt machen
 Der Besitzer schreibt „Mach jetzt ein Video“ → `studio/DAILY.md` Schritt für Schritt (20-Stunden-Regel beachten).
 
+## Eigener Ton (Geräusche, Musik)
+- Im Schnitt: `make_video.py … --ton DREHBUCH` = X1 (eigene Geräusche, keine Musik; Vorgabe `config.json` `"ton"`).
+  `--musik an|STIMMUNG` = X2, `--geraeusche aus` + `--musik aus` = X0. Neben dem Video: `VIDEO.ton.json` (liest `uebergabe.py`).
+- Was wann klingt: `node studio/anim/toene.cjs --drehbuch DREHBUCH --zeiten ZEITEN --liste`; Regeln in
+  `studio/ton/zuordnung.json`, Korrektur pro Film in `studio/drehbuecher/SLUG.toene.json` ("aus", "dazu", "musik").
+- Klänge anhören/ansehen: `python3 studio/ton/geraeusche.py --alle ORDNER` bzw. `--bild BLATT.png`.
+- Nur eigener Ton – nie fremde Musik, Geräusche oder Melodien (`studio/FORMAT.md` §7 „Ton“).
+
 ## Google verbinden (mit dem Besitzer)
 Er schreibt „Ich bin zuhause“ → `studio/GOOGLE-VERBINDEN.md` (Seite für ihn: „Google verbinden“) gemeinsam
 durchgehen, **immer nur ein Klick**, nach jedem Teil ein Screenshot ohne Schlüssel. Werte kommen nur in die
@@ -53,6 +61,10 @@ python3 studio/tests/test_queue.py
 python3 studio/tests/test_tts.py
 python3 studio/tests/test_film.py
 python3 studio/tests/test_scene.py
+python3 studio/tests/test_ton_mischen.py
+python3 studio/tests/test_toene.py
+python3 studio/tests/test_ton_geraeusche.py
+python3 studio/tests/test_ton_musik.py
 python3 studio/tests/test_baukasten.py
 python3 studio/tests/test_gehirn.py
 (cd studio/anim && npm test)

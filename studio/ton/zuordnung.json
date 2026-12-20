@@ -5,6 +5,8 @@
     "zeit": "start (Standard), ende, mitte, anteil:0.4 (40 % der Dauer), plus:0.3 (0.3 s nach Start), param:NAME (Start + Wert des Parameters), abheben / aufsetzen / aufprall (aus der Bewegung der Figur berechnet), blende_start (Übergänge: Beginn der Blende)",
     "spielraum": "so viele Sekunden darf das Geräusch später kommen, falls es zu eng wird (für Effekte, die eine Weile sichtbar sind)",
     "wenn": "Bedingungen auf Parameter oder berechnete Werte: koerper (Aktionen), fallhoehe, steigen, weg (m), tempo (m/s; auch beim Effekt bewegen), umdrehungen (bewegen: |drehen| + |kreiseln|); Zahlen als \">=1\", \"<0.1\", \"!=0\"; sonst gleich oder eins aus einer Liste",
+    "vorrang": "-3 … 3 (Standard 0): ein Schlüssel-Moment der Geschichte kommt zuerst dran, vor der Reihenfolge in „wichtigkeit“ (z. B. das Geschenkpapier in 011, die Steinsäulen im Anime-Test)",
+    "ziel": "Effekte kennen ihr Ziel: requisit_typ (Requisit aus \"requisit\" oder \"an\", z. B. auspack_geschenk) und koerper (Figur aus \"an\", z. B. anime_grollo) – für \"wenn\"; {\"nicht\": [ … ]} heißt „keins davon“",
     "vorlauf_pause": "geraeusche: vorlauf = so viel früher startet der Klang, damit sein Treffpunkt (studio/ton/geraeusche.py: treffpunkt(name), z. B. der Höhepunkt eines Wuschs) genau auf das Bild fällt – höchstens 0.15 s; pause = frühestens nach so vielen Sekunden wieder derselbe Klang (Standard regeln.gleich_abstand)",
     "fang": "Name eines Effekts (z. B. \"bewegen\"): beginnt so ein Effekt in derselben Szene höchstens regeln.fang_fenster s neben dem Moment, gilt sein Start – beim Schuss fliegt der Ball dann sichtbar los",
     "staerke_param": "Stärke wächst mit einem Parameter: {\"param\": \"hoehe\", \"bezug\": 0.7, \"anteil\": 0.25} (ohne Angabe: Parameter „staerke“, Bezug 1, Anteil 0.3)",
@@ -37,7 +39,7 @@
     "knall": {"vorlauf": 0.0, "beschreibung": "kräftiger, kinderfreundlicher Comic-Aufprall"},
     "donner": {"vorlauf": 0.0, "pause": 4.0, "beschreibung": "leiser, ferner Donner"},
     "aufladen": {"vorlauf": 0.0, "pause": 2.0, "beschreibung": "Aufladen (steigend)"},
-    "schockwelle": {"vorlauf": 0.0, "pause": 2.0, "beschreibung": "weicher Bumm mit Wusch"},
+    "schockwelle": {"vorlauf": 0.02, "pause": 2.0, "beschreibung": "weicher Bumm mit Wusch"},
     "strahl": {"vorlauf": 0.0, "pause": 1.5, "beschreibung": "Energiestrahl (Summen, Zappen)"},
     "stein": {"vorlauf": 0.0, "pause": 1.5, "beschreibung": "Steine bröckeln"},
     "schweben": {"vorlauf": 0.05, "pause": 3.0, "beschreibung": "weiches, steigendes Summen"},
@@ -46,14 +48,15 @@
     "hui": {"vorlauf": 0.05, "pause": 2.0, "beschreibung": "lustige Lotospfeife aufwärts"},
     "wackeln": {"vorlauf": 0.0, "pause": 1.5, "beschreibung": "wackliges Boing"},
     "herz": {"vorlauf": 0.0, "pause": 2.0, "beschreibung": "weiches Blubb"},
-    "zisch": {"vorlauf": 0.0, "pause": 2.0, "beschreibung": "Dampf-/Feuer-Zischen"}
+    "zisch": {"vorlauf": 0.0, "pause": 2.0, "beschreibung": "Dampf-/Feuer-Zischen"},
+    "papier": {"vorlauf": 0.0, "pause": 1.2, "beschreibung": "Geschenkpapier raschelt und reißt auf (dazu seit 20.12.2026)"}
   },
   "teppiche": ["regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"],
   "stimmungen": ["froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"],
   "wichtigkeit": [
     "knall", "platsch", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
     "plopp", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "klirr", "noten",
-    "tuer", "pling", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch", "glitzer", "kaelte",
+    "papier", "tuer", "pling", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch", "glitzer", "kaelte",
     "schimmer", "schweben", "wind", "wusch_lang", "wusch"
   ],
   "regeln": {
@@ -74,6 +77,7 @@
   },
   "effekte": {
     "bewegen": [
+      {"wenn": {"requisit_typ": ["anime_basaltsaeule"]}, "geraeusch": "stein", "staerke": 0.6, "spielraum": 0.5, "vorrang": 1, "hinweis": "Steinsäulen schießen aus dem Boden"},
       {"wenn": {"huepfer": ">0"}, "geraeusch": "wackeln", "staerke": 0.4},
       {"wenn": {"bogen": ">=0.3"}, "geraeusch": "wusch", "staerke": 0.45},
       {"wenn": {"umdrehungen": ">=2"}, "geraeusch": "wusch", "staerke": 0.4},
@@ -89,13 +93,22 @@
     "konfetti": {"geraeusch": "tada", "staerke": 0.55, "spielraum": 0.8},
     "leine": null,
     "leuchten": {"geraeusch": "schimmer", "staerke": 0.4, "spielraum": 0.6},
-    "lichtblitz": {"geraeusch": "blitz_zing", "staerke": 0.55},
+    "lichtblitz": [
+      {"wenn": {"staerke": ">=0.8"}, "geraeusch": "blitz_zing", "staerke": 0.55},
+      {"wenn": {"staerke": "<0.8"}, "geraeusch": "pling", "staerke": 0.45, "hinweis": "kleines Aufblitzen (Deckel auf, Faustgruß) – ein Pling statt eines großen Blitzes"}
+    ],
     "magie": {"geraeusch": "magie", "staerke": 0.55, "spielraum": 0.3},
     "muenzen": {"geraeusch": "muenze", "staerke": 0.5, "spielraum": 0.4},
     "noten": {"geraeusch": "noten", "staerke": 0.45, "spielraum": 0.6},
-    "oeffnen": {"geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2},
+    "oeffnen": [
+      {"wenn": {"requisit_typ": ["auspack_geschenk", "geschenk"]}, "geraeusch": "papier", "staerke": 0.5, "spielraum": 0.6, "vorrang": 1, "hinweis": "Geschenk packt sich aus (011)"},
+      {"wenn": {"requisit_typ": {"nicht": ["auspack_geschenk", "geschenk"]}}, "geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2}
+    ],
     "platsch": {"geraeusch": "platsch", "staerke": 0.6},
-    "puff": {"geraeusch": "puff", "staerke": 0.5},
+    "puff": [
+      {"wenn": {"koerper": ["anime_grollo"]}, "geraeusch": "stein", "staerke": 0.5, "hinweis": "Steinwesen pustet/lacht – „lacht wie ein Steinschlag“"},
+      {"wenn": {"koerper": {"nicht": ["anime_grollo"]}}, "geraeusch": "puff", "staerke": 0.5}
+    ],
     "rauch": {"geraeusch": "rauch", "staerke": 0.35, "spielraum": 0.6},
     "regen": {"teppich": "regen_teppich", "staerke": 0.45},
     "regenbogen": {"geraeusch": "regenbogen", "staerke": 0.5, "spielraum": 0.4},
@@ -108,16 +121,32 @@
       {"teppich": "wind_teppich", "staerke": 0.35},
       {"geraeusch": "wind", "staerke": 0.5, "spielraum": 0.3}
     ],
-    "atembild": {"wenn": {"vorlauf": "<=0.1"}, "geraeusch": "schimmer", "staerke": 0.35, "spielraum": 0.3},
-    "atemstrahl": {"geraeusch": "kaelte", "staerke": 0.5, "spielraum": 0.5},
-    "anime_aufprall": {"geraeusch": "knall", "staerke": 0.7},
+    "atembild": [
+      {"wenn": {"vorlauf": "<=0.1", "glitzer": ">0"}, "geraeusch": "glitzer", "staerke": 0.45, "spielraum": 0.3, "hinweis": "funkelnde Atem-Sterne"},
+      {"wenn": {"vorlauf": "<=0.1", "glitzer": "<=0", "groesse": ">=3"}, "geraeusch": "magie", "staerke": 0.55, "spielraum": 0.6, "vorrang": 1, "hinweis": "riesiges Atembild (Wolkenberge, Riesenwolke)"},
+      {"wenn": {"vorlauf": "<=0.1", "glitzer": "<=0", "groesse": "<3"}, "geraeusch": "schimmer", "staerke": 0.4, "spielraum": 0.3}
+    ],
+    "atemstrahl": {"geraeusch": "kaelte", "staerke": 0.55, "spielraum": 0.5, "vorrang": 2, "hinweis": "alles kommt auf einmal heraus (010) – vor dem Riesen-Atembild"},
+    "anime_aufprall": [
+      {"wenn": {"staerke": ">=0.8"}, "geraeusch": "knall", "staerke": 0.7},
+      {"wenn": {"staerke": "<0.8"}, "geraeusch": "plopp", "staerke": 0.5, "hinweis": "schnelle, leichte Treffer"}
+    ],
     "anime_aura": {"geraeusch": "aufladen", "staerke": 0.45, "spielraum": 0.5},
-    "anime_blitze": {"geraeusch": "strahl", "staerke": 0.4, "spielraum": 0.4},
+    "anime_blitze": [
+      {"wenn": {"anzahl": ">=4"}, "geraeusch": "strahl", "staerke": 0.4, "spielraum": 0.4},
+      {"wenn": {"anzahl": "<4"}, "geraeusch": "zisch", "staerke": 0.35, "hinweis": "nur ein paar Funken – sie zischen (z. B. „Seine Funken sind aus“)"}
+    ],
     "anime_bodenring": {"geraeusch": "aufladen", "staerke": 0.45, "spielraum": 0.5},
-    "anime_dreisprung": {"geraeusch": "strahl", "staerke": 0.6},
-    "anime_druckwelle": {"geraeusch": "schockwelle", "staerke": 0.6},
-    "anime_kuppel": {"geraeusch": "schockwelle", "staerke": 0.7},
-    "anime_risse": {"geraeusch": "stein", "staerke": 0.55},
+    "anime_dreisprung": {"geraeusch": "strahl", "staerke": 0.6, "vorrang": 1, "hinweis": "Signatur-Attacke"},
+    "anime_druckwelle": [
+      {"wenn": {"staerke": ">=1.5"}, "geraeusch": "schockwelle", "staerke": 0.6, "spielraum": 0.8, "vorrang": 1, "hinweis": "große Welle: darf nach dem Treffer kommen – sie läuft nach außen"},
+      {"wenn": {"staerke": "<1.5"}, "geraeusch": "schockwelle", "staerke": 0.6, "spielraum": 0.8}
+    ],
+    "anime_kuppel": [
+      {"wenn": {"staerke": ">=1.5"}, "geraeusch": "schockwelle", "staerke": 0.7, "spielraum": 0.8, "vorrang": 1},
+      {"wenn": {"staerke": "<1.5"}, "geraeusch": "schockwelle", "staerke": 0.7, "spielraum": 0.8}
+    ],
+    "anime_risse": {"geraeusch": "stein", "staerke": 0.6, "vorrang": 1, "hinweis": "der Boden bricht auf (Säulenbeben)"},
     "anime_tempolinien": {"geraeusch": "wusch", "staerke": 0.4, "spielraum": 0.3},
     "aura": {"geraeusch": "schimmer", "staerke": 0.45, "spielraum": 0.5},
     "aufladen": {"geraeusch": "aufladen", "staerke": 0.55},
@@ -140,7 +169,7 @@
     "salto": {"geraeusch": "wusch", "staerke": 0.45},
     "freudendrehung": {"geraeusch": "wusch", "staerke": 0.35},
     "pirouette": {"geraeusch": "wusch", "staerke": 0.3},
-    "umfallen": {"geraeusch": "plumps", "staerke": 0.6, "zeit": "aufprall"},
+    "umfallen": {"geraeusch": "plumps", "staerke": 0.6, "zeit": "aufprall", "vorrang": 1},
     "ausrutschen": [
       {"geraeusch": "hui", "staerke": 0.4},
       {"geraeusch": "plumps", "staerke": 0.6, "zeit": "aufprall"}
@@ -155,8 +184,8 @@
     "schweben_zu": {"wenn": {"tempo": ">=4"}, "geraeusch": "wusch_lang", "staerke": 0.35},
     "paddeln_zu": {"wenn": {"steigen": ">=1"}, "geraeusch": "hui", "staerke": 0.4},
     "versinken": {"geraeusch": "fallen", "staerke": 0.45},
-    "erscheinen": {"geraeusch": "plopp", "staerke": 0.55},
-    "verschwinden": {"geraeusch": "plopp", "staerke": 0.5, "zeit": "anteil:0.7"},
+    "erscheinen": {"wenn": {"puff": {"nicht": [false]}}, "geraeusch": "plopp", "staerke": 0.55, "hinweis": "ohne Rauchwölkchen (puff: false = unsichtbarer Wechsel) kein Plopp"},
+    "verschwinden": {"wenn": {"puff": {"nicht": [false]}}, "geraeusch": "plopp", "staerke": 0.5, "zeit": "anteil:0.7"},
     "werfen": {"geraeusch": "wusch", "staerke": 0.4, "zeit": "anteil:0.45", "fang": "bewegen"},
     "treten": {"geraeusch": "plopp", "staerke": 0.5, "zeit": "anteil:0.4", "fang": "bewegen"},
     "schnappen": {"geraeusch": "plopp", "staerke": 0.4, "zeit": "anteil:0.3"},
@@ -165,7 +194,7 @@
     "knopf_druecken": {"geraeusch": "pling", "staerke": 0.4, "zeit": "anteil:0.4"},
     "tuer_oeffnen": {"geraeusch": "tuer", "staerke": 0.5, "zeit": "anteil:0.4"},
     "pusten": {"geraeusch": "wind", "staerke": 0.35, "zeit": "anteil:0.2"},
-    "kraft_hauchen": {"geraeusch": "wind", "staerke": 0.4, "zeit": "anteil:0.35"},
+    "kraft_hauchen": {"geraeusch": "kaelte", "staerke": 0.4, "zeit": "anteil:0.35", "hinweis": "Hauchen in der Kälte – „hhhh“"},
     "netz_schwingen": {"geraeusch": "wusch", "staerke": 0.35},
     "flattern": {"geraeusch": "wusch", "staerke": 0.3},
     "jubeln": [
@@ -177,12 +206,12 @@
       {"wenn": {"koerper": "kuehlschrank"}, "geraeusch": "tuer", "staerke": 0.35}
     ],
     "wedeln": {"wenn": {"koerper": "kuehlschrank"}, "geraeusch": "tuer", "staerke": 0.35},
-    "anime_schlag": {"geraeusch": "knall", "staerke": 0.55, "zeit": "anteil:0.4"},
+    "anime_schlag": {"geraeusch": "knall", "staerke": 0.55, "zeit": "anteil:0.4", "vorrang": 1},
     "anime_drehschlag": {"geraeusch": "wusch", "staerke": 0.5},
     "anime_stampfen": {"geraeusch": "plumps", "staerke": 0.6, "zeit": "anteil:0.8"},
     "anime_aufladen": {"geraeusch": "aufladen", "staerke": 0.55},
     "anime_ausholen": {"geraeusch": "wusch", "staerke": 0.3, "zeit": "anteil:0.3"},
-    "anime_siegerpose": {"geraeusch": "tada", "staerke": 0.5}
+    "anime_siegerpose": {"geraeusch": "tada", "staerke": 0.5, "vorrang": 1}
   },
   "ohne_geraeusch": {
     "hinweis": "Gehen, Reden, Leerlauf und kleine Gesten bekommen kein Geräusch (die Stimme erzählt).",

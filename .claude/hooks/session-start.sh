@@ -2,7 +2,7 @@
 # Läuft bei jedem Start einer Claude-Sitzung in diesem Repository.
 # 1) Lädt das Arbeitsgehirn (gehirn/stand.md) und meldet neuere Sicherungszweige arbeit/* von GitHub.
 # 2) In Cloud-Sitzungen: richtet die Werkzeuge ein, aber nur wenn sie fehlen
-#    (npm-Pakete der Animations-Maschine, kostenlose Stimme).
+#    (npm-Pakete der Animations-Maschine, kostenlose Stimme, numpy für den eigenen Ton).
 # Darf die Sitzung nie blockieren oder scheitern lassen: kein "set -e", überall Zeitlimits, immer Exit 0.
 set -uo pipefail
 cd "${CLAUDE_PROJECT_DIR:-.}" 2>/dev/null || exit 0
@@ -20,6 +20,12 @@ if [ "${CLAUDE_CODE_REMOTE:-}" = "true" ]; then
         echo "Hinweis: 'npm install' in studio/anim ist fehlgeschlagen – vor dem Rendern dort nochmal ausführen."
       fi
     fi
+  fi
+  # numpy für den eigenen Ton (studio/ton/: Geräusche, Mischung) – nur wenn python3 es nicht laden kann
+  if ! timeout 20 python3 -c "import numpy" >/dev/null 2>&1; then
+    timeout 180 python3 -m pip install --quiet --disable-pip-version-check numpy >/dev/null 2>&1 \
+      || timeout 180 python3 -m pip install --quiet --disable-pip-version-check --break-system-packages numpy >/dev/null 2>&1 \
+      || echo "Hinweis: numpy fehlt – der eigene Ton (make_video.py --ton) geht erst nach 'python3 -m pip install numpy'."
   fi
   cache="${HOME:-/root}/.cache/rryum"
   if [ -f studio/tts.py ] && { [ ! -f "$cache/piper-venv/rryum-piper.txt" ] || [ ! -f "$cache/de_DE-thorsten-medium.onnx" ]; }; then

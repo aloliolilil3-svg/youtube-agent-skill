@@ -7,6 +7,7 @@ Aufruf (im Repository-Ordner):  python3 studio/tests/test_uebergabe.py
 Die Skripte laufen als Kopie in einem Temp-Ordner (eigene published.json, Geschichten, config.json) – die echten
 Dateien im Repository bleiben unberührt. Videos baut ffmpeg (lavfi); ohne ffmpeg werden diese Tests übersprungen.
 """
+import hashlib
 import json
 import os
 import re
@@ -173,6 +174,58 @@ class UebergabeTest(unittest.TestCase):
         r = self.handover(video="work/008-quer.mp4")
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertIn("WARNUNG: Das Video ist 1920x1080 (quer)", r.stdout)
+
+    # ------------------------------------------------------------ eigener Ton (VIDEO.ton.json von make_video.py)
+    def ton_datei(self, video="work/008.mp4", **werte):
+        pfad = self.root / video
+        daten = {"version": 1, "video": pfad.name, "variante": "X1", "geraeusche": 12, "teppiche": 0, "musik": None,
+                 "eigene_musik": False, "groesse": pfad.stat().st_size,
+                 "sha256": hashlib.sha256(pfad.read_bytes()).hexdigest(), **werte}
+        return self.write(video + ".ton.json", daten)
+
+    def schritt2(self, out):
+        return re.search(r"^2\. .*$", out, re.M).group(0)
+
+    def test_own_music_means_no_extra_sound(self):
+        self.ton_datei(variante="X2", musik="festlich", eigene_musik=True)
+        r = self.handover()
+        self.assertEqual(r.returncode, 0, r.stderr)
+        schritt = self.schritt2(r.stdout)
+        self.assertIn("Das Video hat schon eigene Musik und Geräusche – keinen Sound hinzufügen", schritt)
+        self.assertNotIn("Sound hinzufügen“", schritt)       # kein Knopf-Hinweis „Sound hinzufügen“
+        self.assertNotIn("YouTube-Bibliothek", r.stdout)
+        self.assertIn("Ton: X2 – 12 eigene Geräusche, eigene Musik „festlich“", r.stdout)
+        self.assertEqual(re.findall(r"^(\d)\. ", r.stdout, re.M), ["1", "2", "3", "4", "5", "6"])
+        # --nur-text mit --video zeigt denselben Schritt
+        r = self.handover("--nur-text")
+        self.assertIn("keinen Sound hinzufügen", self.schritt2(r.stdout))
+
+    def test_effects_only_keeps_the_library_hint(self):
+        for werte in ({}, {"variante": "X0", "geraeusche": 0}):
+            with self.subTest(werte=werte):
+                self.write("studio/published.json", [])
+                self.ton_datei(**werte)
+                r = self.handover()
+                self.assertEqual(r.returncode, 0, r.stderr)
+                schritt = self.schritt2(r.stdout)
+                self.assertIn("Musik nur aus der YouTube-Bibliothek: oben auf „Sound hinzufügen“", schritt)
+                self.assertNotIn("eigene Musik und Geräusche", r.stdout)
+
+    def test_sound_file_of_another_video_is_ignored(self):
+        ton = self.ton_datei(variante="X2", musik="kampf", eigene_musik=True)
+        daten = json.loads(ton.read_text(encoding="utf-8"))
+        daten["sha256"] = "0" * 64        # gleich groß, aber ein anderes Video
+        ton.write_text(json.dumps(daten), encoding="utf-8")
+        r = self.handover()
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("YouTube-Bibliothek", self.schritt2(r.stdout))
+        self.assertIn("gehört zu einer anderen Fassung des Videos", r.stdout)
+        self.write("studio/published.json", [])
+        ton.write_text("{kaputt", encoding="utf-8")
+        r = self.handover()
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("ist nicht lesbar", r.stdout)
+        self.assertIn("YouTube-Bibliothek", self.schritt2(r.stdout))
 
     def test_text_only(self):
         r = self.handover("--nur-text", story="studio/stories/002-luegen-leuchten.json", video=None)

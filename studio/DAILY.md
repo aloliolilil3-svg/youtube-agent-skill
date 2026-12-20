@@ -30,7 +30,8 @@ Bei **Befehlen und Technik** gilt dieses Runbook, wo FORMAT.md abweicht (Stimme 
 2. **Fremde Inhalte:** Von anderen Kanälen nur Metadaten lesen (macht `trends.py`). Nie fremde
    Videos herunterladen. Nie fremde Handlungen, Titel, Figuren, Namen oder Formulierungen übernehmen –
    nur abstrakte Muster. Keine fremden Marken und kein fremder Look (keine LEGO-Minifigur-Form, kein
-   Roblox-Standardgesicht, `FORMAT.md` §9). Keine fremde Musik.
+   Roblox-Standardgesicht, `FORMAT.md` §9). Keine fremde Musik, keine fremden Geräusche – Ton nur
+   aus eigener Herstellung (`studio/ton/`, `FORMAT.md` §7 „Ton“).
 3. **Höchstens ein Video pro Tag:** Liegt der letzte Eintrag in `studio/published.json` – Upload
    **oder** Übergabe – weniger als 20 Stunden zurück, entsteht kein neues Video (außer der Besitzer
    verlangt in dieser Sitzung ausdrücklich ein weiteres). Das gilt auch für den zweiten Lauf des Tages.
@@ -671,15 +672,31 @@ tail -n 5 work/NNN-render.log
 
 **→ Speichern „Film NNN gerendert“**.
 
-## Schritt 6 – Schnitt mit Stimme und Untertiteln
+## Schritt 6 – Schnitt mit Stimme, Untertiteln und eigenem Ton
 
 ```bash
 python3 studio/make_video.py --story STORY --voice work/NNN.mp3 --zeiten work/NNN.zeiten.json \
-    --film work/NNN-film.mp4 --captions wort --out work/NNN.mp4
+    --film work/NNN-film.mp4 --captions wort --ton DREHBUCH --out work/NNN.mp4
 ```
 
 - Ergebnis: 1080 × 1920, die Stimme, genau ein Wort Untertitel (Wortmitte bei 58 % der Bildhöhe,
-  Schrift Lilita One), kein Hook-Text im Bild. Ohne `--music` – keine fremde Musik.
+  Schrift Lilita One), kein Hook-Text im Bild – dazu unsere **eigenen Geräusche** passend zu den Bildern
+  (`--ton DREHBUCH`: dasselbe Drehbuch und dieselben Zeiten wie beim Rendern). Nie `--music` – keine
+  fremde Musik.
+- **Ton-Variante (Bereich X):** Vorgabe aus `studio/config.json` `"ton"` – zurzeit
+  `{"geraeusche": "an", "musik": "aus"}` = **X1** (Wunsch des Besitzers: alles außer Hintergrundmusik, die
+  legt er selbst in der App darüber). Nur wenn er eigene Musik wieder will: `"musik": "an"` (Stimmung aus
+  dem Feld `"musik"` der Geschichte oder dem Drehbuch) = X2. Die Ausgabe zeigt `Ton: X1 (… eigene
+  Geräusche …)` – das X-Kürzel kommt in die Varianten (Schritt 9). Neben dem Video liegt dann
+  `work/NNN.mp4.ton.json`; dort lassen (`uebergabe.py` liest es).
+- **Korrektur-Datei (freiwillig):** Passt ein Geräusch nicht zum Bild (z. B. Effekt außerhalb des Bilds),
+  neben das Drehbuch `studio/drehbuecher/SLUG.toene.json` legen und Schritt 6 wiederholen:
+  `{"aus": ["effekt:muenzen@S20+0.15"], "dazu": [{"zeit": "S05+0.3", "geraeusch": "pling"}], "musik": "aus"}`
+  (Muster und Quellen-Namen zeigt `node studio/anim/toene.cjs --drehbuch DREHBUCH --zeiten work/NNN.zeiten.json --liste`).
+  Mit speichern.
+- **Rückfall:** `Fehler: … fehlt numpy` / `… fehlt node` / `Der Ton-Plan … ist fehlgeschlagen`: einmal
+  `python3 -m pip install numpy` (bei numpy), sonst Schritt 6 **ohne** `--ton` (Variante X0, nur Stimme) –
+  Hinweis im Abschluss. Nie ein Video ohne Stimme.
 - Die Ausgabe zeigt `Film: … → Video … s`. Eine Zeile `PROBLEM:` (Film passt nicht zur Stimme): Schritt
   5 einmal mit genau diesen Zeiten wiederholen, sonst Abbruch. `WARNUNG`- und `Hinweis`-Zeilen in den
   Abschluss.
@@ -697,13 +714,14 @@ ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"
 ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of csv=p=0 "$V"
 ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$V"
 ffmpeg -hide_banner -nostats -i "$V" -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+ffmpeg -hide_banner -nostats -i "$V" -vn -af ebur128=peak=true:framelog=quiet -f null - 2>&1 | grep -E " I:| Peak:"
 ffmpeg -hide_banner -nostats -i "$V" -vf blackdetect=d=0.5:pix_th=0.10 -an -f null - 2>&1 | grep black_start || echo "keine schwarzen Stellen"
 ```
 
 1. Länge: mindestens `dauer` der Stimme, höchstens `MAX` + 1.
 2. Bild: `h264,1080,1920,…` (Bildrate 24–60, meist `30/1`). Ton: `aac`.
 3. Lautstärke: `max_volume` höchstens −0,5 dB (nichts übersteuert), `mean_volume` über −35 dB (Ton
-   nicht stumm).
+   nicht stumm); `I:` zwischen −15 und −12 LUFS, `Peak:` (True Peak) höchstens −1,0 dBFS.
 4. Schwarz: Jede Zeile `black_start` ist ein Fehler – außer der gewollten Abblende ganz am Ende
    (`black_start` frühestens 1,5 s vor Schluss).
 
@@ -784,7 +802,9 @@ realpath work/NNN.mp4
 
 - Exit-Code 0: Die Geschichte steht als „übergeben“ in `studio/published.json` (ohne Video-ID), und die
   Ausgabe enthält die Schritte für die YouTube-App, den Block `TITEL` und den Block
-  `BESCHREIBUNG + HASHTAGS` – genau die Texte, die `upload.py` hochladen würde.
+  `BESCHREIBUNG + HASHTAGS` – genau die Texte, die `upload.py` hochladen würde. Schritt 2 richtet sich nach
+  `work/NNN.mp4.ton.json`: Mit eigener Musik (X2) heißt er „keinen Sound hinzufügen“, sonst „Musik nur aus
+  der YouTube-Bibliothek, leise“.
 - Exit-Code 2: Meldung lesen. „steht schon in …“ = schon übergeben oder hochgeladen – nicht noch einmal
   senden, Schritt 9.
 - `WARNUNG`-Zeilen (quer, zu lang – Exit-Code 0, der Eintrag steht dann schon drin): Video nicht senden,
@@ -824,7 +844,8 @@ Immer – auch ohne Video und nach einem Abbruch.
    schreiben auch Arbeitssitzungen; direkt nach dem Pull eintragen und gleich speichern, dann gibt es
    keine Konflikte.
 2. **Verlauf:** Bei einem Video eine Zeile mit allen Varianten-Kürzeln:
-   `python3 studio/gehirn.py verlauf "Video NNN „TITEL“ übergeben (49 s, Standard) – Varianten: G2 H-B A2 E1 F-Pia O-schulhof L-tag K2 V1 T1 B1"`
+   `python3 studio/gehirn.py verlauf "Video NNN „TITEL“ übergeben (49 s, Standard) – Varianten: G2 H-B A2 E1 F-Pia O-schulhof L-tag K2 V1 T1 B1 X1"`
+   (das X-Kürzel aus der Zeile `Ton:` von `make_video.py`; ohne eigenen Ton X0)
    (bei UPLOAD „hochgeladen“ und der Link). Ohne Video nur, wenn etwas schiefging: eine Zeile mit dem
    Grund (ohne das Wort „Varianten:“). Scheitert `gehirn.py`: Hinweis, weiter.
 3. **Gelernt:** Nur eine neue Falle mit Lösung (z. B. ein Wort, das die Stimme falsch spricht; eine
@@ -956,6 +977,8 @@ Teile und Schritte beziehen sich auf `studio/GOOGLE-VERBINDEN.md` (die Anleitung
 | `render.cjs`: `Fehler: …, Zeile …` | Fehler im Drehbuch | 4.2 bzw. Rückfall in Schritt 5 |
 | `make_video.py`: `PROBLEM: Film passt nicht zur Stimme` | Film mit anderen Satzzeiten gerendert | Schritt 5 mit `--zeiten work/NNN.zeiten.json` wiederholen |
 | `make_video.py`: `--zeiten passt nicht` o. Ä. | Stimme und Zeiten aus verschiedenen Läufen | Schritt 3 neu, dann 4.2–6 |
+| `make_video.py`: `fehlt numpy`, `fehlt node`, `Ton-Plan … fehlgeschlagen` | eigener Ton nicht möglich | numpy: einmal `python3 -m pip install numpy`; sonst Schritt 6 ohne `--ton` (X0), Hinweis im Abschluss |
+| `make_video.py`: `Korrektur-Datei …` | Fehler in `SLUG.toene.json` | Meldung lesen und die Datei reparieren (oder `--ton` ohne sie: Datei umbenennen), Schritt 6 wiederholen |
 | `uebergabe.py`/`upload.py`: „steht schon in“ | Geschichte schon übergeben oder hochgeladen | nicht noch einmal; `queue.py` prüfen |
 | `push_ok=0`, `rejected`, `CONFLICT` | Speichern nach `main` hat nicht geklappt (Sperre, Netz, gleichzeitige Änderung) | Sicherungszweig `arbeit/tageslauf` (Abschnitt „Speichern“); der nächste Lauf holt ihn in 0.2 |
 | `gehirn.py`: „sieht aus wie ein Schlüssel …“ | Text enthält etwas wie eine Adresse oder einen Code | ohne diesen Teil neu formulieren |

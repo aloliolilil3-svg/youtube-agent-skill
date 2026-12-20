@@ -22,6 +22,9 @@
 //   beim Schuss/Wurf zählt, wann der Ball (Effekt „bewegen“) losfliegt („fang“ in der Zuordnung).
 //   Schnitte (Start jeder Einstellung mit ihrem Übergang) zeigt --liste; ein normaler Schnitt bekommt kein
 //   Geräusch, nur Blitz/Blende, ein Ortswechsel oder eine schnelle Kamerabewegung.
+//   Regeln können auf das Ziel eines Effekts schauen: "wenn": {"requisit_typ": [...]} (Requisit aus "requisit"
+//   oder "an") bzw. {"koerper": [...]} (Figur aus "an"); {"nicht": [...]} = keiner davon. "vorrang" (-3…3) setzt
+//   ein Geräusch vor die Reihenfolge der Wichtigkeit (Schlüssel-Momente einer Geschichte).
 //
 // Korrektur-Datei (freiwillig) neben dem Drehbuch: <gleicher Name>.toene.json,
 // z. B. studio/drehbuecher/008-moebel-haustier.toene.json:
@@ -56,11 +59,11 @@ const ZUORDNUNG = path.join(STUDIO, 'ton', 'zuordnung.json');
 const GERAEUSCHE = ['wusch', 'wusch_lang', 'pling', 'muenze', 'glitzer', 'schimmer', 'magie', 'blitz_zing', 'puff',
   'plopp', 'blasen', 'platsch', 'tropfen', 'klirr', 'kaelte', 'rauch', 'wind', 'noten', 'feuerwerk', 'regenbogen',
   'boing', 'fallen', 'plumps', 'knall', 'donner', 'aufladen', 'schockwelle', 'strahl', 'stein', 'schweben', 'tuer',
-  'tada', 'hui', 'wackeln', 'herz', 'zisch'];
+  'tada', 'hui', 'wackeln', 'herz', 'zisch', 'papier'];
 const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich'];
 const STIMMUNGEN = ['froehlich', 'gemuetlich', 'spannend', 'geheimnisvoll', 'weltraum', 'festlich', 'kampf'];
 const ZEITEN_MOMENT = /^(start|ende|mitte|abheben|aufsetzen|aufprall|blende_start|(anteil|plus):\d+(\.\d+)?|param:[a-z][a-z0-9_]*)$/;
-const REGEL_FELDER = ['geraeusch', 'teppich', 'staerke', 'zeit', 'spielraum', 'wenn', 'staerke_param', 'fang', 'mindestens', 'hinweis', 'warum'];
+const REGEL_FELDER = ['geraeusch', 'teppich', 'staerke', 'zeit', 'spielraum', 'wenn', 'staerke_param', 'fang', 'mindestens', 'vorrang', 'hinweis', 'warum'];
 
 const NutzerFehler = R.NutzerFehler;
 const fehler = (t) => { throw new NutzerFehler(t); };
@@ -165,6 +168,10 @@ function ladeZuordnung(datei) {
     if (r.wenn !== undefined && (!r.wenn || typeof r.wenn !== 'object' || Array.isArray(r.wenn))) F.push(`${wo}.wenn: muss ein Objekt sein.`);
     if (r.staerke_param !== undefined && !(r.staerke_param && typeof r.staerke_param.param === 'string' && r.staerke_param.bezug > 0 && typeof r.staerke_param.anteil === 'number')) F.push(`${wo}.staerke_param: {"param", "bezug" > 0, "anteil"}.`);
     if (r.fang !== undefined && !(typeof r.fang === 'string' && Z.effekte && r.fang in Z.effekte)) F.push(`${wo}.fang: Name eines Effekts aus „effekte“ (z. B. "bewegen").`);
+    if (r.vorrang !== undefined && !(typeof r.vorrang === 'number' && r.vorrang >= -3 && r.vorrang <= 3)) F.push(`${wo}.vorrang: Zahl von -3 bis 3.`);
+    for (const [k, bed] of Object.entries(r.wenn || {})) {
+      if (bed && typeof bed === 'object' && !Array.isArray(bed) && !(Object.keys(bed).length === 1 && Array.isArray(bed.nicht))) F.push(`${wo}.wenn.${k}: als Objekt nur {"nicht": [ … ]}.`);
+    }
   };
   for (const teil of ['effekte', 'aktionen', 'uebergaenge', 'kamera', 'licht']) {
     if (!Z[teil] || typeof Z[teil] !== 'object') { F.push(`„${teil}“ fehlt.`); continue; }
@@ -197,11 +204,12 @@ function ankerText(db, pfad) {
   return typeof v === 'number' ? String(v) : String(v).replace(/\s+/g, '');
 }
 
-/** Bedingungen ("wenn") prüfen: Zahlen-Vergleiche, Listen oder Gleichheit. */
+/** Bedingungen ("wenn") prüfen: Zahlen-Vergleiche, Listen, {"nicht": [Liste]} oder Gleichheit. */
 function passt(wenn, werte) {
   if (!wenn) return true;
   for (const [k, bed] of Object.entries(wenn)) {
     const w = werte[k];
+    if (bed && typeof bed === 'object' && !Array.isArray(bed)) { if ((bed.nicht || []).includes(w)) return false; continue; }
     const m = typeof bed === 'string' ? /^(>=|<=|>|<|!=|=)\s*(-?\d+(?:\.\d+)?)$/.exec(bed.trim()) : null;
     if (m) {
       const x = typeof w === 'number' ? w : typeof w === 'boolean' ? Number(w) : 0;
@@ -278,7 +286,7 @@ function sammle(plan, db, Z, ablauf, mod) {
   const neu = (regel, sichtbar, grenze, werte, quelle, s) => {
     if (regel.teppich) return;
     if (!(sichtbar >= s.von - 1e-6) || sichtbar >= s.bis - 0.05) return;   // nach dem Schnitt sieht man es nicht mehr
-    kand.push({ sichtbar, grenze: Math.max(sichtbar, Math.min(grenze, s.bis - 0.1)), g: regel.geraeusch, staerke: staerkeVon(regel, werte), quelle });
+    kand.push({ sichtbar, grenze: Math.max(sichtbar, Math.min(grenze, s.bis - 0.1)), g: regel.geraeusch, staerke: staerkeVon(regel, werte), quelle, vorrang: regel.vorrang || 0 });
   };
   const teppich = (regel, von, bis, werte, quelle) => {
     if (!regel.teppich || !(bis > von)) return;
@@ -324,8 +332,13 @@ function sammle(plan, db, Z, ablauf, mod) {
       reqPos[r.id] = f ? [f.start.x, (f.start.y || 0) + 1, f.start.z] : (r.pos || [0, 0, 0]).slice();
     }
     const effekte = s.effekte.slice().sort((a, b) => a.von - b.von);
+    const reqTyp = Object.fromEntries(s.requisiten.map((r) => [r.id, regs.kanonisch('requisiten', r.typ) || r.typ]));
     for (const ef of effekte) {
       const werte = { ...ef.params };
+      // Woran hängt der Effekt? requisit_typ (Requisit) bzw. koerper (Figur) – für "wenn" in der Zuordnung
+      const ziel = String(ef.params.requisit || ef.an || '').split('.')[0];
+      if (ziel && reqTyp[ziel]) werte.requisit_typ = reqTyp[ziel];
+      else if (ziel && plan.figuren[ziel]) werte.koerper = plan.figuren[ziel].koerper || 'mensch';
       if (ef.typ === 'bewegen' && ef.params.requisit && ef.params.nach) {
         const a = reqPos[ef.params.requisit] || [0, 0, 0], b = ef.params.nach;
         werte.weg = Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]);
@@ -442,7 +455,7 @@ function zusammenfassen(kand, zus) {
       if (!gruppe.length) return;
       // Zeit und Quelle vom ersten (da sieht man es zuerst), Stärke vom stärksten – etwas lauter, weil mehr passiert
       const best = Math.max(...gruppe.map((x) => x.staerke));
-      out.push({ ...gruppe[0], grenze: Math.max(...gruppe.map((x) => x.grenze)), staerke: Math.min(1, best + 0.05 * (gruppe.length - 1)), anzahl: gruppe.length });
+      out.push({ ...gruppe[0], grenze: Math.max(...gruppe.map((x) => x.grenze)), staerke: Math.min(1, best + 0.05 * (gruppe.length - 1)), anzahl: gruppe.length, vorrang: Math.max(...gruppe.map((x) => x.vorrang || 0)) });
       gruppe = [];
     };
     for (const c of liste) {
@@ -472,7 +485,7 @@ function waehle(kand, fest, Z, dauer, saetze) {
     }
     return null;
   };
-  const reihe = kand.slice().sort((a, b) => Z._rang[a.g] - Z._rang[b.g] || b.staerke - a.staerke || a.t - b.t);
+  const reihe = kand.slice().sort((a, b) => (b.vorrang || 0) - (a.vorrang || 0) || Z._rang[a.g] - Z._rang[b.g] || b.staerke - a.staerke || a.t - b.t);
   for (const c of reihe) {
     if (c.t > letzte) { weg.push({ ...c, grund: 'zu nah am Ende' }); continue; }
     let grund = null, t = c.t;
@@ -498,7 +511,7 @@ function waehle(kand, fest, Z, dauer, saetze) {
   const allein = (c) => !genommen.some((u) => u !== c && satzVon(u.t) === satzVon(c.t));
   const streiche = (gruppe, grund) => {
     const c = gruppe.filter((x) => x && !x.fest)
-      .sort((a, b) => allein(a) - allein(b) || Z._rang[b.g] - Z._rang[a.g] || a.staerke - b.staerke || b.t - a.t)[0];
+      .sort((a, b) => (a.vorrang || 0) - (b.vorrang || 0) || allein(a) - allein(b) || Z._rang[b.g] - Z._rang[a.g] || a.staerke - b.staerke || b.t - a.t)[0];
     if (!c) return false;
     genommen.splice(genommen.indexOf(c), 1);
     weg.push({ ...c, grund });

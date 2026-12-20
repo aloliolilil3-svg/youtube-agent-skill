@@ -36,6 +36,15 @@ Benutzung:
 - Hook-Text: oben, in den ersten 3 Sekunden (nur Gameplay und Studio-Aufnahme).
 - --zeiten DATEI: die Satzzeiten von tts.py --zeiten; sie müssen zur Stimme passen (dauer =
   Länge der Stimme, sonst Abbruch).
+- Eigener Ton (nur --film): --ton DREHBUCH legt unsere eigenen Geräusche passend zu den Bildern unter die
+  Stimme (Ton-Plan von node studio/anim/toene.cjs mit --zeiten, samt Korrektur-Datei <Drehbuch>.toene.json;
+  Klänge von studio/ton/geraeusche.py, Mischung studio/ton/mischen.py). --ton-plan DATEI nimmt einen fertigen
+  Ton-Plan. --geraeusche an|aus und --musik aus|an|STIMMUNG überschreiben die Vorgabe aus config.json
+  („ton“: {"geraeusche": "an", "musik": "aus"} = Variante X1, Wunsch des Besitzers). --musik an nimmt die
+  Stimmung aus der Geschichte („musik“) oder dem Drehbuch. Die Stimme bleibt unverändert und gut verständlich:
+  Geräusche weichen Wörtern aus, Teppiche/Musik gehen unter der Stimme zurück. Neben dem Video steht dann
+  VIDEO.ton.json (Variante X0/X1/X2, ob eigene Musik drin ist) – das liest uebergabe.py. Ohne diese Angaben
+  bleibt alles wie bisher (nur die Stimme). Braucht numpy, für --ton auch node.
 - Ist die Stimme länger als max_seconds aus studio/config.json (Standard 59),
   gibt es eine Warnung; gekürzt wird nicht.
 
@@ -44,6 +53,7 @@ Exit-Codes: 0 = fertig, 1 = Fehler, 2 = Studio-Aufnahme unbrauchbar (Szene kürz
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
 import random
@@ -96,6 +106,12 @@ MIN_SCENE = 3.0           # kürzere Szenen sind unbrauchbar (Exit-Code 2)
 STRETCH = (0.75, 1.33)    # erlaubter Tempo-Faktor (Länge danach / Länge vorher)
 BIG_GAP = 2.0             # mehr eingefroren oder abgeschnitten (s) gilt als Problem
 EXIT_UNUSABLE = 2
+
+# Eigener Ton (--ton, --ton-plan, --geraeusche, --musik): Vorgabe aus config.json „ton“ – Variante X1
+TON_DIR = Path(__file__).resolve().with_name("ton")
+TOENE = Path(__file__).resolve().parent / "anim" / "toene.cjs"
+STIMMUNGEN = ("froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf")
+TON_STANDARD = {"geraeusche": "an", "musik": "aus"}
 
 HI = bytes(v > 180 for v in range(256))   # Rot und Blau einer Magenta-Fläche
 LO = bytes(v < 90 for v in range(256))    # Grün einer Magenta-Fläche
@@ -871,6 +887,172 @@ def describe_scene(path: Path, scene: Scene, voice: float, total: float, factor:
     return out
 
 
+def ton_vorgabe(config: Path) -> dict:
+    """Vorgabe für den eigenen Ton aus config.json („ton“), sonst TON_STANDARD (X1: Geräusche an, Musik aus)."""
+    try:
+        ton = json.loads(config.read_text(encoding="utf-8")).get("ton", {})
+    except (OSError, ValueError, AttributeError):
+        ton = {}
+    out = dict(TON_STANDARD)
+    if isinstance(ton, dict):
+        if ton.get("geraeusche") in ("an", "aus"):
+            out["geraeusche"] = ton["geraeusche"]
+        if ton.get("musik") in ("an", "aus", *STIMMUNGEN):
+            out["musik"] = ton["musik"]
+    return out
+
+
+def musik_stimmung(wahl: str, story: dict, plan: dict | None) -> tuple[str | None, str]:
+    """Stimmung der eigenen Musik (None = aus) und woher sie kommt."""
+    if wahl == "aus":
+        return None, "aus"
+    if wahl in STIMMUNGEN:
+        return wahl, "--musik"
+    eigen = story.get("musik")
+    if eigen is not None:
+        if eigen == "aus":
+            return None, "Geschichte („musik“: „aus“)"
+        if eigen not in STIMMUNGEN:
+            fail(f"Die Geschichte hat „musik“: {eigen!r} – erlaubt sind {', '.join(STIMMUNGEN)} oder „aus“.")
+        return eigen, "Geschichte"
+    vorschlag = (plan or {}).get("musik_vorschlag")
+    if vorschlag == "aus":
+        return None, "Drehbuch („musik“: „aus“)"
+    if vorschlag in STIMMUNGEN:
+        return vorschlag, "Drehbuch"
+    return "froehlich", "Standard"
+
+
+def lies_stimme(path: Path, channels: int, total: float):
+    """Die Stimme so, wie sie im Video liegt (48 kHz, Stereo, ab 0 s, genau total lang) als numpy-Array."""
+    import numpy as np
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-af", f"aresample=48000,{to_stereo(channels)}",
+                        "-f", "f32le", "-acodec", "pcm_f32le", "-"], capture_output=True)
+    if r.returncode != 0:
+        fehler = r.stderr.decode(errors="replace").strip()
+        fail(f"Die Stimme {path} ließ sich für den eigenen Ton nicht lesen ({fehler}).")
+    x = np.frombuffer(r.stdout, dtype="<f4").reshape(-1, 2).astype(float)
+    n = round(total * 48000)
+    return np.vstack([x[:n], np.zeros((max(0, n - len(x)), 2))])
+
+
+def ton_plan_erstellen(drehbuch: Path, zeiten: Path, fps: float, ziel: Path) -> None:
+    """Ton-Plan mit node studio/anim/toene.cjs (gleiche Satzzeiten und gleicher Nachlauf wie beim Rendern)."""
+    if not shutil.which("node"):
+        fail("Für --ton fehlt node (das Programm, das auch die Animation rendert). Einrichten wie in "
+             "studio/SETUP.md – oder dieses Video ohne eigene Geräusche schneiden: den Befehl ohne --ton wiederholen.")
+    if not TOENE.is_file():
+        fail(f"{TOENE} fehlt – ohne Ton-Plan keine eigenen Geräusche.")
+    cmd = ["node", str(TOENE), "--drehbuch", str(drehbuch), "--zeiten", str(zeiten), "--nachlauf", f"{TAIL:g}",
+           "--fps", str(max(1, min(60, round(fps)))), "--out", str(ziel)]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    for line in r.stdout.splitlines():
+        if line.startswith("Hinweis:"):
+            print(line, file=sys.stderr)
+    if r.returncode != 0 or not ziel.is_file():
+        meldung = (r.stderr.strip() or r.stdout.strip() or f"Exit-Code {r.returncode}").splitlines()
+        fail("Der Ton-Plan (node studio/anim/toene.cjs) ist fehlgeschlagen:\n  " + "\n  ".join(meldung[-6:]))
+
+
+def ton_mischer():
+    """studio/ton/mischen.py laden – braucht numpy; sonst eine klare Meldung."""
+    try:
+        import numpy  # noqa: F401
+    except ImportError:
+        fail("Für den eigenen Ton (--ton, --ton-plan, --musik) fehlt numpy: python3 -m pip install numpy. "
+             "Ohne eigenen Ton (nur die Stimme): den Befehl ohne diese Angaben wiederholen.")
+    sys.path.insert(0, str(TON_DIR))
+    try:
+        import mischen
+    except ImportError as e:
+        fail(f"studio/ton/mischen.py ist nicht ladbar ({e}).")
+    return mischen
+
+
+def datei_sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def schreibe_ton_info(out: Path, info: dict) -> Path:
+    """VIDEO.ton.json neben das Video: welcher eigene Ton drin ist (für uebergabe.py), mit Prüfsumme des Videos."""
+    ziel = out.with_name(out.name + ".ton.json")
+    info = {"version": 1, "video": out.name, **info, "groesse": out.stat().st_size, "sha256": datei_sha256(out)}
+    zeilen = []
+    for k, v in info.items():   # Listen: ein Eintrag pro Zeile – gut lesbar, kurz
+        if isinstance(v, list):
+            innen = ",\n".join("  " + json.dumps(x, ensure_ascii=False) for x in v)
+            zeilen.append(f"{json.dumps(k)}: [\n{innen}\n ]" if v else f"{json.dumps(k)}: []")
+        else:
+            zeilen.append(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}")
+    tmp = ziel.with_name(ziel.name + ".teil")
+    tmp.write_text("{\n " + ",\n ".join(zeilen) + "\n}\n", encoding="utf-8")
+    tmp.replace(ziel)
+    return ziel
+
+
+def eigener_ton_mischen(a, story: dict, tmp: str, voice_ch: int, total: float, fps: float, geraeusche_an: bool,
+                        musik_wahl: str, voice_chain: str) -> tuple[dict, list[Path], str]:
+    """Ton-Plan holen, Geräusch- und Bett-Spur bauen (numpy) und den ffmpeg-Filter für die Mischung liefern.
+    Zurück: Angaben für VIDEO.ton.json, die zusätzlichen Eingänge (WAV) und der Audio-Filter (endet mit [a])."""
+    mischen = ton_mischer()
+    plan, plan_name = None, None
+    if a.ton is not None:
+        ziel = Path(tmp, "ton-plan.json")
+        ton_plan_erstellen(a.ton.resolve(), a.zeiten.resolve(), fps, ziel)
+        plan_name = str(a.ton)
+    elif a.ton_plan is not None:
+        ziel, plan_name = a.ton_plan, str(a.ton_plan)
+    if plan_name is not None:
+        try:
+            plan = mischen.lade_plan(ziel)
+        except mischen.PlanFehler as e:
+            fail(str(e))
+        if abs(float(plan["dauer"]) - total) > 0.25:
+            warn(f"Der Ton-Plan ist {plan['dauer']:.2f} s lang, das Video {total:.2f} s – passt der Plan zu diesem "
+                 "Film (dasselbe Drehbuch und dieselben Satzzeiten wie beim Rendern)?")
+    stimmung, musik_quelle = musik_stimmung(musik_wahl, story, plan)
+    info = {"variante": "X0", "geraeusche": 0, "teppiche": 0, "musik": None, "eigene_musik": False,
+            "drehbuch" if a.ton is not None else "ton_plan": plan_name}
+    if not geraeusche_an and stimmung is None:
+        info["beschreibung"] = "nur die Stimme"
+        return info, [], f"{voice_chain}[a]"
+    stimme = lies_stimme(a.voice, voice_ch, total)
+    stimme_lufs = mischen.geraeusche.lautheit(stimme, integriert=True)
+    try:
+        leer = {"version": 1, "dauer": total, "cues": [], "teppiche": []}
+        sp = mischen.baue_spuren(plan or leer, total, stimme_lufs, stimme=stimme, geraeusche_an=geraeusche_an,
+                                 musik=stimmung, seed=a.story.stem)
+    except (mischen.PlanFehler, ValueError) as e:
+        fail(f"Der eigene Ton ließ sich nicht bauen: {e}")
+    eingaenge, faktoren, namen = [], [1.0, 1.0], [None, None]
+    for k, (name, spur) in enumerate((("geraeusche", sp.geraeusche), ("bett", sp.bett))):
+        if spur.any():
+            datei = Path(tmp, f"{name}.wav")
+            faktoren[k] = mischen.schreibe_wav24(datei, spur)
+            namen[k] = f"{2 + len(eingaenge)}:a"
+            eingaenge.append(datei)
+    info.update(geraeusche=len(sp.liste), teppiche=len(sp.teppiche), musik=stimmung,
+                eigene_musik=stimmung is not None, stimme_lufs=round(stimme_lufs, 1))
+    if stimmung:
+        info["musik_quelle"] = musik_quelle
+    info["variante"] = "X2" if stimmung else "X1" if eingaenge else "X0"
+    teile = [f"{len(sp.liste)} eigene Geräusche" if geraeusche_an else "ohne Geräusche"]
+    if sp.teppiche:
+        teile.append(f"{len(sp.teppiche)} Teppich(e)")
+    teile.append(f"eigene Musik „{stimmung}“" if stimmung else "keine Musik")
+    info["beschreibung"] = ", ".join(teile)
+    info["liste"] = [{k: c[k] for k in ("t", "geraeusch", "variante", "pegel_db", "quelle")} for c in sp.liste]
+    if sp.teppiche:
+        info["teppich_liste"] = sp.teppiche
+    if not eingaenge:
+        return info, [], f"{voice_chain}[a]"
+    return info, eingaenge, mischen.filter_ton(voice_chain, namen[0], namen[1], tuple(faktoren))
+
+
 def main() -> None:
     ap = Parser(description="Rendert ein YouTube-Short (1080x1920) aus Story, Stimme und einem Animationsfilm, "
                             "Gameplay oder einer Studio-Aufnahme.",
@@ -893,7 +1075,19 @@ def main() -> None:
                     help="Untertitel: wort = ein Wort auf einmal (Standard bei --film, braucht --zeiten), "
                          "mitte/unten = 2–3 Wörter (Standard: mitte bei Gameplay, unten bei --scene)")
     ap.add_argument("--config", type=Path, default=CONFIG,
-                    help="config.json mit max_seconds (Standard: studio/config.json)")
+                    help="config.json mit max_seconds und „ton“ (Standard: studio/config.json)")
+    ton = ap.add_argument_group("eigener Ton (nur mit --film; ohne diese Angaben: nur die Stimme wie bisher)")
+    ton_quelle = ton.add_mutually_exclusive_group()
+    ton_quelle.add_argument("--ton", type=Path, metavar="DREHBUCH",
+                            help="eigene Geräusche passend zu diesem Drehbuch (dasselbe wie beim Rendern; Ton-Plan von "
+                                 "node studio/anim/toene.cjs, mit Korrektur-Datei DREHBUCH.toene.json)")
+    ton_quelle.add_argument("--ton-plan", type=Path, metavar="DATEI",
+                            help="statt --ton: fertiger Ton-Plan von node studio/anim/toene.cjs --out DATEI")
+    ton.add_argument("--geraeusche", choices=("an", "aus"),
+                     help="eigene Geräusche an/aus (Standard: config.json „ton“, sonst an)")
+    ton.add_argument("--musik", metavar="STIMMUNG",
+                     help="eigene Musik: aus, an (Stimmung aus Geschichte/Drehbuch) oder " + ", ".join(STIMMUNGEN)
+                          + " (Standard: config.json „ton“, sonst aus)")
     a = ap.parse_args()
 
     for tool in ("ffmpeg", "ffprobe"):
@@ -905,6 +1099,27 @@ def main() -> None:
              f"  python3 studio/tts.py --story {a.story} --out {a.voice}")
     if a.music and not a.music.is_file():
         fail(f"Musik {a.music} nicht gefunden.")
+    eigener_ton = any(x is not None for x in (a.ton, a.ton_plan, a.geraeusche, a.musik))
+    if eigener_ton:
+        if not a.film:
+            fail("Eigener Ton (--ton, --ton-plan, --geraeusche, --musik) geht nur mit --film (Animationsfilm).")
+        if a.music:
+            fail("--music (fremde Musikdatei) geht nicht zusammen mit dem eigenen Ton (--ton, --musik …).")
+        if a.musik is not None and a.musik not in ("an", "aus", *STIMMUNGEN):
+            fail(f"--musik {a.musik}: erlaubt sind aus, an oder eine Stimmung ({', '.join(STIMMUNGEN)}).")
+        vorgabe = ton_vorgabe(a.config)
+        plan_quelle = a.ton or a.ton_plan
+        geraeusche_an = (a.geraeusche or (vorgabe["geraeusche"] if plan_quelle else "aus")) == "an"
+        musik_wahl = a.musik or vorgabe["musik"]
+        if geraeusche_an and not plan_quelle:
+            fail("Für eigene Geräusche fehlt das Drehbuch: --ton DREHBUCH (oder --ton-plan DATEI von toene.cjs).")
+        if a.ton is not None:
+            if not a.ton.is_file():
+                fail(f"Drehbuch {a.ton} nicht gefunden (--ton braucht dasselbe Drehbuch wie beim Rendern).")
+            if a.zeiten is None:
+                fail("--ton braucht die Satzzeiten der Stimme (--zeiten DATEI) – dieselben wie beim Rendern.")
+        if a.ton_plan is not None and not a.ton_plan.is_file():
+            fail(f"Ton-Plan {a.ton_plan} nicht gefunden (erstellen mit node studio/anim/toene.cjs … --out DATEI).")
     try:
         voice = audio_length(a.voice)
     except ValueError as e:
@@ -1052,7 +1267,14 @@ def main() -> None:
         if sys.stderr.isatty():
             cmd.insert(1, "-stats")
         voice_chain = f"[1:a]aresample=48000,{to_stereo(voice_ch)},apad=whole_dur={total:.3f}"
-        if a.music:
+        ton_info = None
+        if eigener_ton:
+            ton_info, ton_eingaenge, af = eigener_ton_mischen(a, story, tmp, voice_ch, total, info["fps"],
+                                                             geraeusche_an, musik_wahl, voice_chain)
+            for spur in ton_eingaenge:
+                cmd += ["-i", str(spur)]
+            source_note += f", Ton: {ton_info['variante']} ({ton_info['beschreibung']})"
+        elif a.music:
             cmd += ["-stream_loop", "-1", "-i", str(a.music.resolve())]
             af = (f"{voice_chain}[vo];[2:a]aresample=48000,{to_stereo(music_ch)},volume=0.12[m];"
                   "[vo][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
@@ -1067,8 +1289,13 @@ def main() -> None:
                 out.unlink()  # keine halbe oder ältere Datei unter diesem Namen liegen lassen
             fail(f"ffmpeg ist fehlgeschlagen (Exit-Code {r.returncode}), siehe Meldung oben. "
                  f"{a.out} wurde nicht erstellt.")
+        if ton_info is not None:
+            ton_info.pop("beschreibung", None)
+            ton_datei = schreibe_ton_info(out, ton_info)
     note = f"  ACHTUNG: länger als {limit:g} s" if too_long else ""
     print(f"Fertig: {a.out} ({total:.1f} s) – {source_note}{note}")
+    if ton_info is not None:
+        print(f"Ton-Angaben: {ton_datei}")
 
 
 if __name__ == "__main__":

@@ -36,7 +36,7 @@ HAVE_NODE = bool(shutil.which("node")) and (ANIM / "node_modules" / "three").is_
 GERAEUSCHE = {"wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magie", "blitz_zing", "puff", "plopp",
               "blasen", "platsch", "tropfen", "klirr", "kaelte", "rauch", "wind", "noten", "feuerwerk", "regenbogen",
               "boing", "fallen", "plumps", "knall", "donner", "aufladen", "schockwelle", "strahl", "stein", "schweben",
-              "tuer", "tada", "hui", "wackeln", "herz", "zisch"}
+              "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier"}   # papier: dazu am 20.12.2026
 TEPPICHE = {"regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"}
 STIMMUNGEN = {"froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"}
 SPEKTAKEL = ("aura", "aufladen", "schockwelle", "strahl", "zahlen", "plus_eins", "zeitlupe", "explosion",
@@ -90,6 +90,78 @@ ZEITEN = {
         (42.717, 43.651, "Zum Glück im Schwimmbad."),
         (44.051, 46.253, "Sogar die Lehrerin und der Hund mit meinem Brot."),
         (46.653, 48.622, "Nächsten Dienstag komme ich gleich mit Schwimmbrille."),
+    ]},
+}
+
+
+# Die neuen Filme (20.12.2026) mit ihren echten Satzzeiten: Drehbuch (relativ zu studio/) → Zeiten
+NEUE = {
+    "drehbuecher/010-atemwolken.json": {"dauer": 36.519, "saetze": [
+        (0.03, 1.613, "Bei uns malt man mit Atem-Wolken."),
+        (2.013, 2.287, "Alle."),
+        (2.687, 3.289, "Außer mir."),
+        (3.689, 5.21, "Meine Schwester Pia haucht Herzen."),
+        (5.61, 6.882, "Papa haucht funkelnde Sterne."),
+        (7.282, 9.531, "Bürgermeister Eckbert redet ganze Wolkenberge."),
+        (9.931, 11.333, "Bei mir kommt nicht mal ein Wölkchen."),
+        (11.733, 14.476, "Dabei ist am Samstag das Wolkenmalen auf dem Wintermarkt."),
+        (14.876, 17.347, "Also übe ich jeden Abend, brav mit dem Schal vor dem Mund."),
+        (17.747, 18.912, "Hah, hah, hah."),
+        (19.312, 19.715, "Nichts."),
+        (20.115, 21.534, "Bloß mein Schal dampft ein bisschen."),
+        (21.934, 23.695, "Am Samstag ist der Himmel voller Bilder."),
+        (24.095, 25.137, "Nur über mir ist nichts."),
+        (25.537, 27.013, "Da zieht Pia mir den Schal vom Mund:"),
+        (27.413, 28.226, "Jetzt, Jori!"),
+        (28.626, 28.859, "Hah."),
+        (29.259, 31.065, "Heraus kommt alles, was ich geübt habe."),
+        (31.465, 33.414, "Eine Wolke, größer als das Rathaus."),
+        (33.814, 35.035, "Und aus der Wolke fällt Schnee."),
+        (35.435, 36.429, "Mein Schal hat geschneit."),
+    ]},
+    "drehbuecher/011-geschenk-nicht-anschauen.json": {"dauer": 43.546, "saetze": [
+        (0.03, 1.608, "Dieses Geschenk packt sich selbst aus."),
+        (2.008, 4.867, "In Eckhausen tut das jedes Geschenk, das man zu lange anschaut."),
+        (5.267, 8.506, "Oma Bolzens Geschenk für Pia ist schon drei Tage vor Heiligabend da."),
+        (8.906, 9.89, "Wie schaut man so lange weg?"),
+        (10.29, 11.619, "Pia macht natürlich einen Plan."),
+        (12.019, 13.382, "Alle tragen drinnen Sonnenbrillen."),
+        (13.782, 16.071, "Die ganze Familie läuft rückwärts durchs Wohnzimmer."),
+        (16.471, 18.803, "Papa hält sich sogar beim Essen die Zeitung vors Gesicht."),
+        (19.203, 21.835, "Trotzdem ist das Papier jeden Morgen ein Stück weiter offen."),
+        (22.235, 23.072, "Wer guckt da heimlich?"),
+        (23.472, 25.963, "Alle verdächtigen Jori, den Neugierigsten der Familie."),
+        (26.363, 27.799, "Also hält Pia jede Nacht Wache."),
+        (28.199, 30.798, "Morgens gähnt sie, aber das Geschenk geht immer weiter auf."),
+        (31.198, 33.701, "In der letzten Nacht versteckt sich Jori hinter dem Sessel."),
+        (34.101, 35.777, "Wer sitzt da vor dem Geschenk und guckt?"),
+        (36.177, 36.88, "Die Nachtwache."),
+        (37.28, 39.151, "Pia hat jede Nacht nur ganz kurz geguckt."),
+        (39.551, 41.268, "An Heiligabend packt sie den Rest aus."),
+        (41.668, 43.47, "Drin ist ausgerechnet ein Geduldsspiel."),
+    ]},
+    "anime/test/blitz-gegen-stein.drehbuch.json": {"dauer": 43.233, "saetze": [
+        (0.03, 1.557, "Kleiner Funke gegen riesigen Berg!"),
+        (1.957, 3.734, "Im Steinbruch wartet Grollo der Berg."),
+        (4.134, 6.071, "Erst bringt er seinen kleinen Vogel in Sicherheit."),
+        (6.471, 8.204, "Gegen ihn kämpft Jaro Funkenfaust."),
+        (8.604, 10.646, "Je mehr er rennt, desto mehr Funken sprühen."),
+        (11.046, 11.563, "Wer gewinnt?"),
+        (11.963, 14.696, "Faust trifft Faust, eine Druckwelle fegt durch den Steinbruch!"),
+        (15.096, 16.967, "Jaro ist schneller, Grollo ist stärker."),
+        (17.367, 18.356, "Dann das Säulenbeben!"),
+        (18.756, 21.371, "Steinsäulen werfen Jaro hoch, er landet weich im Kies."),
+        (21.771, 22.803, "Seine Funken sind aus."),
+        (23.203, 24.125, "Ist der Kampf vorbei?"),
+        (24.525, 27.139, "Nein, Jaro rennt im Kreis und lädt sich wieder auf!"),
+        (27.539, 28.788, "Grollo dreht sich zu langsam."),
+        (29.188, 30.955, "Jaro stürmt die Säulen hoch wie eine Treppe."),
+        (31.355, 32.666, "Dreimal springt der Funke über!"),
+        (33.066, 34.966, "Funke gegen Fels, ein riesiger Knall!"),
+        (35.366, 35.895, "Dann Stille."),
+        (36.295, 38.534, "Grollo setzt sich hin und lacht wie ein Steinschlag."),
+        (38.934, 40.588, "Der Sieger heißt Jaro Funkenfaust!"),
+        (40.988, 43.156, "Faustgruß, und der Vogel ist wieder zu Hause."),
     ]},
 }
 
@@ -399,6 +471,81 @@ class ToeneTest(unittest.TestCase):
         self.assertIn("hui", g009)       # die Kinder schweben los
         self.assertLess(self.ergebnis["009-schwerkraft-dienstag"]["cues"][0]["t"], 1.0, "Hook ohne Geräusch")
         self.assertNotIn("uebergang:schnitt", " ".join(c["quelle"] for c in self.ergebnis["008-moebel-haustier"]["cues"]))
+
+    def lauf_neu(self, rel):
+        """Ein neues Drehbuch (Kopie) mit seinen echten Satzzeiten – oder überspringen, wenn es fehlt oder gerade
+        Fehler hat (es wird woanders bearbeitet)."""
+        quelle = STUDIO / rel
+        if not quelle.is_file():
+            self.skipTest(f"{rel} fehlt")
+        ordner = self.tmp / "neu" / Path(rel).stem
+        ordner.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(quelle, ordner / quelle.name)
+        z = NEUE[rel]
+        zeiten = {"saetze": [{"nr": i + 1, "text": t, "start": s, "ende": e} for i, (s, e, t) in enumerate(z["saetze"])],
+                  "dauer": z["dauer"]}
+        (ordner / "zeiten.json").write_text(json.dumps(zeiten, ensure_ascii=False), encoding="utf-8")
+        r = self.lauf(ordner / quelle.name, ordner / "zeiten.json", ordner / "plan.json")
+        if r.returncode != 0 and "Fehler im Drehbuch" in r.stderr:
+            self.skipTest(f"{rel} hat gerade Fehler im Drehbuch")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertNotIn("steht nicht in der Zuordnung", r.stdout)
+        e = json.loads((ordner / "plan.json").read_text(encoding="utf-8"))
+        self.pruefe_regeln(e)
+        return e
+
+    def test_neue_filme_schluesselmomente(self):
+        """010, 011 und der Anime-Test: Ihre Schlüsselmomente haben einen passenden eigenen Klang – Atembilder,
+        das Geschenk packt sich aus (papier, nicht die Tür), Schläge, Aufladen, Signatur-Attacke, Steinsäulen,
+        Landung im Kies, Siegerpose, Faustgruß."""
+        faelle = {
+            "drehbuecher/010-atemwolken.json": [
+                ("schimmer", "effekt:atembild@S04"), ("glitzer", "effekt:atembild@S05"),
+                ("magie", "effekt:atembild@S06"), ("kaelte", "effekt:atemstrahl@S17"),
+                ("magie", "effekt:atembild@S17"), ("kaelte", "aktion:kraft_hauchen:")],
+            "drehbuecher/011-geschenk-nicht-anschauen.json": [
+                ("papier", "effekt:oeffnen@0.5"), ("papier", "effekt:oeffnen@S09~Stück"),
+                ("papier", "effekt:oeffnen@S18"), ("tada", "effekt:konfetti@S02")],
+            "anime/test/blitz-gegen-stein.drehbuch.json": [
+                ("knall", "aktion:anime_schlag:grollo@S07"), ("schockwelle", "effekt:anime_druckwelle@S07"),
+                ("aufladen", "@S13"), ("strahl", "effekt:anime_dreisprung@S16"), ("stein", "effekt:bewegen@S10"),
+                ("plumps", "aktion:umfallen:jaro@S10"), ("tada", "aktion:anime_siegerpose:jaro@S20"),
+                ("pling", "effekt:lichtblitz@S21"), ("stein", "effekt:puff@S19")],
+        }
+        for rel, soll in faelle.items():
+            with self.subTest(drehbuch=rel):
+                cues = self.lauf_neu(rel)["cues"]
+                for geraeusch, quelle in soll:
+                    gefunden = [(c["geraeusch"], c["quelle"]) for c in cues]
+                    self.assertTrue(any(g == geraeusch and quelle in q for g, q in gefunden),
+                                    f"{rel}: {geraeusch} für {quelle} fehlt: {gefunden}")
+                if "011" in rel:   # das Geschenk raschelt – kein Tür-Klicken
+                    self.assertNotIn("tuer", [c["geraeusch"] for c in cues])
+                    self.assertGreaterEqual(sum(c["geraeusch"] == "papier" for c in cues), 5)
+                    # Jori wechselt unsichtbar das Kostüm (erscheinen mit "puff": false) – kein Plopp
+                    self.assertFalse([c for c in cues if c["quelle"].startswith("aktion:erscheinen:")])
+
+    def test_ziel_vorrang_und_nicht_in_der_zuordnung(self):
+        """Regeln sehen das Ziel eines Effekts (requisit_typ, koerper), {"nicht": […]} und "vorrang" – und eine
+        falsche Angabe gibt eine klare Meldung."""
+        z = self.z
+        oeffnen = regeln(z["effekte"]["oeffnen"])
+        self.assertEqual({r["geraeusch"] for r in oeffnen}, {"papier", "tuer"})
+        # 008: die Tiefkühltruhe geht mit der Tür-Regel auf, nicht mit Papier
+        self.assertIn(("tuer", "effekt:oeffnen@S13+0.1"),
+                      {(c["geraeusch"], c["quelle"]) for c in self.ergebnis["008-moebel-haustier"]["cues"]})
+        for kaputt, meldung in (({"wenn": {"requisit_typ": {"nur": ["x"]}}, "geraeusch": "pling"}, "als Objekt nur"),
+                                ({"geraeusch": "pling", "vorrang": 9}, "vorrang: Zahl von -3 bis 3")):
+            with self.subTest(regel=kaputt):
+                z2 = json.loads(json.dumps(z))
+                z2["effekte"]["sterne"] = kaputt
+                datei = self.tmp / "zuordnung-kaputt.json"
+                datei.write_text(json.dumps(z2, ensure_ascii=False), encoding="utf-8")
+                name = "008-moebel-haustier"
+                r = self.lauf(self.tmp / f"{name}.json", self.tmp / f"{name}.zeiten.json", None,
+                              "--zuordnung", str(datei))
+                self.assertEqual(r.returncode, 1)
+                self.assertIn(meldung, r.stderr)
 
     def test_alle_drehbuecher(self):
         """Jedes Drehbuch in studio/drehbuecher/ (als Kopie, Satzzeiten geschätzt): läuft, hält die Regeln ein, und

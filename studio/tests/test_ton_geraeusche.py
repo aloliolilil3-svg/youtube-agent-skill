@@ -34,11 +34,12 @@ try:
 finally:
     sys.path.remove(str(SKRIPT.parent))
 
-# Vereinbarte Namen (gelten für alle Teile: Zuordnung, Engine, Mischer) – genau diese, in dieser Reihenfolge
+# Vereinbarte Namen (gelten für alle Teile: Zuordnung, Engine, Mischer) – genau diese, in dieser Reihenfolge;
+# „papier“ kam am 20.12.2026 dazu (Geschenk packt sich aus, Film 011)
 EINZEL = ("wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magie", "blitz_zing", "puff", "plopp",
           "blasen", "platsch", "tropfen", "klirr", "kaelte", "rauch", "wind", "noten", "feuerwerk", "regenbogen",
           "boing", "fallen", "plumps", "knall", "donner", "aufladen", "schockwelle", "strahl", "stein", "schweben",
-          "tuer", "tada", "hui", "wackeln", "herz", "zisch")
+          "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier")
 TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich")
 RATE = 48000
 SPITZE = 10 ** (-3 / 20)
@@ -305,7 +306,7 @@ class KommandozeileTest(unittest.TestCase):
     def test_alle_als_wav(self):
         r = self.starte("--alle", self.ordner / "wav", "--dauer", "2")
         self.assertEqual(r.returncode, 0, r.stderr)
-        self.assertIn("fertig: 40 Dateien", r.stdout)
+        self.assertIn(f"fertig: {len(EINZEL + TEPPICHE)} Dateien", r.stdout)
         dateien = sorted(p.name for p in (self.ordner / "wav").glob("*.wav"))
         self.assertEqual(dateien, sorted(f"{n}.wav" for n in EINZEL + TEPPICHE))
         for name in EINZEL + TEPPICHE:
@@ -349,7 +350,8 @@ class RechenzeitTest(unittest.TestCase):
         for name in TEPPICHE:
             g.erzeuge_teppich(name, 10.0)
         dauer = time.process_time() - beginn
-        print(f"\n  Rechenzeit für alle 36 Geräusche + 4 Teppiche à 10 s: {dauer:.1f} s", file=sys.stderr)
+        print(f"\n  Rechenzeit für alle {len(EINZEL)} Geräusche + {len(TEPPICHE)} Teppiche à 10 s: {dauer:.1f} s",
+              file=sys.stderr)
         self.assertLess(dauer, 20.0)
 
 
