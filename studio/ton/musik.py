@@ -52,7 +52,7 @@ ZIEL_LUFS = -20.0            # Lautheit der fertigen Musik (integriert)
 SPITZE_DB = -3.4             # Grenze für Spitzen inkl. Zwischenwerte (Reserve zu -3 dBFS)
 AUSBLENDEN = 1.5             # Sekunden Ausblende am Ende
 MIN_AUSKLANG = 1.6           # so lange klingt der Schlussakkord mindestens
-MAX_DAUER = 600.0            # länger braucht kein Video
+MIN_DAUER, MAX_DAUER = 0.1, 600.0  # Sekunden
 STANDARD_SEED = "rryum"
 NOTENNAMEN = ("C", "Cis", "D", "Es", "E", "F", "Fis", "G", "As", "A", "B", "H")
 MODI = {  # Tonleitern (Halbtöne über dem Grundton)
@@ -826,8 +826,8 @@ def _seed_text(seed) -> str:
 def _pruefen(stimmung: str, dauer: float):
     if stimmung not in STIMMUNGEN:
         raise ValueError(f"Unbekannte Stimmung „{stimmung}“. Möglich: {', '.join(NAMEN)}")
-    if not isinstance(dauer, (int, float)) or not math.isfinite(dauer) or not 0 < dauer <= MAX_DAUER:
-        raise ValueError(f"Dauer {dauer!r} geht nicht – erlaubt sind mehr als 0 bis {MAX_DAUER:g} Sekunden.")
+    if not isinstance(dauer, (int, float)) or not math.isfinite(dauer) or not MIN_DAUER <= dauer <= MAX_DAUER:
+        raise ValueError(f"Dauer {dauer!r} geht nicht – erlaubt sind {zahl_de(MIN_DAUER)} bis {MAX_DAUER:g} Sekunden.")
 
 
 def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
@@ -1316,8 +1316,8 @@ class _Synth:
             i0 = idx.astype(np.int64)
             frac = idx - i0
             v = tab[i0] * (1 - frac) + tab[i0 + 1] * frac
-            out[:, k] += 0.72 * v
-            out[:, 1 - k] += 0.28 * v
+            out[:, k] += 0.65 * v
+            out[:, 1 - k] += 0.35 * v
         e = _huelle(n, int(min(angriff, max(0.05, n_ton / RATE * 0.5)) * RATE), n_ton, int(freigabe * RATE))
         t = np.arange(n) / RATE
         e *= 1.0 + 0.04 * np.sin(2 * np.pi * 0.23 * t + midi)
@@ -1403,6 +1403,7 @@ def _hall_ir(nachhall: float, seed: int) -> np.ndarray:
     a = int(0.006 * RATE)
     ir[:a] *= np.linspace(0, 1, a)[:, None]
     ir = np.vstack([np.zeros((int(0.016 * RATE), 2)), ir])
+    ir = ir @ np.array([[0.8, 0.3], [0.3, 0.8]])  # Kanäle teilweise gemeinsam: mäßige Breite, gut in Mono
     return ir / np.sqrt((ir ** 2).sum(axis=0) + 1e-12)
 
 
@@ -1734,10 +1735,10 @@ def zeichne_bild(pfad, p: Plan, ton: np.ndarray):
             dicke = 3 if rolle in ("melodie", "doppel") else 2
             alpha = 110 if rolle in ("flaeche", "akkord") else 230
             d.rectangle([xa, yy - dicke, max(xa + 2, xb), yy + dicke], fill=FARBEN[rolle] + (alpha,))
-    lx = links + w - 520
+    lx = links + w - 7 * 82
     for k, rolle in enumerate(("melodie", "doppel", "bass", "flaeche", "akkord", "arpeggio", "glanz")):
-        d.rectangle([lx + k * 74, y1 + h_rolle - 14, lx + k * 74 + 10, y1 + h_rolle - 6], fill=FARBEN[rolle])
-        d.text((lx + k * 74 + 14, y1 + h_rolle - 17), rolle, fill=(60, 60, 60), font=f_klein)
+        d.rectangle([lx + k * 82, 12, lx + k * 82 + 10, 22], fill=FARBEN[rolle])
+        d.text((lx + k * 82 + 14, 9), rolle, fill=(60, 60, 60), font=f_klein)
 
     # Schlagzeug
     y2 = y1 + h_rolle + 10
@@ -1814,7 +1815,8 @@ def main(argv=None) -> int:
     ap.add_argument("-h", "--help", action="help", help="diese Hilfe anzeigen und beenden")
     ap.add_argument("--liste", action="store_true", help="alle Stimmungen zeigen")
     ap.add_argument("--stimmung", metavar="NAME", help="eine von: " + ", ".join(NAMEN))
-    ap.add_argument("--dauer", type=float, metavar="SEK", help=f"Länge in Sekunden (über 0 bis {MAX_DAUER:g})")
+    ap.add_argument("--dauer", type=float, metavar="SEK",
+                    help=f"Länge in Sekunden ({zahl_de(MIN_DAUER)} bis {MAX_DAUER:g}), genau so lang wird die Musik")
     ap.add_argument("--seed", default=STANDARD_SEED, metavar="TEXT",
                     help=f"beliebiger Text, z. B. die Geschichte (Standard: {STANDARD_SEED})")
     ap.add_argument("--out", type=Path, metavar="X.wav", help="Musik als WAV speichern")
@@ -1829,8 +1831,8 @@ def main(argv=None) -> int:
         ap.error("bitte --stimmung, --dauer und --out und/oder --bild angeben (oder --liste)")
     if a.stimmung not in STIMMUNGEN:
         ap.error(f"unbekannte Stimmung „{a.stimmung}“ – möglich: {', '.join(NAMEN)}")
-    if not math.isfinite(a.dauer) or not 0 < a.dauer <= MAX_DAUER:
-        ap.error(f"--dauer {a.dauer:g} geht nicht – erlaubt: über 0 bis {MAX_DAUER:g} Sekunden")
+    if not math.isfinite(a.dauer) or not MIN_DAUER <= a.dauer <= MAX_DAUER:
+        ap.error(f"--dauer {a.dauer:g} geht nicht – erlaubt: {zahl_de(MIN_DAUER)} bis {MAX_DAUER:g} Sekunden")
     if a.out and a.out.suffix.lower() != ".wav":
         ap.error(f"--out {a.out}: bitte eine .wav-Datei angeben")
     if a.bild and a.bild.suffix.lower() != ".png":
