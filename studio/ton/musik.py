@@ -64,6 +64,7 @@ MODI = {  # Tonleitern (Halbtöne über dem Grundton)
 STUFEN = {"i": 0, "ii": 1, "iii": 2, "iv": 3, "v": 4, "vi": 5, "vii": 6}
 TROMMELN = {"kick": 36, "schnips": 37, "klatsch": 39, "tom": 45, "shaker": 70, "tick": 76, "schellen": 83}
 SCHLAG_STAERKE = {"X": 1.0, "x": 0.78, "o": 0.5}
+MELODIE_PEGEL = {"glocke": 0.62, "glas": 0.62}  # Glocken klingen lange nach und wirken sonst zu laut
 
 # ------------------------------------------------------------------------------------------------ Stimmungen
 # Akkordfolgen: ein Takt pro Wort, zwei Akkorde in einem Takt mit „/“ (z. B. „IV/V“ = IV auf 1, V auf 3).
@@ -89,7 +90,7 @@ STIMMUNGEN = {
                  muster={0: "R.......R.......", 1: "R.......F.......", 2: "R.....R.F.....F."}),
             dict(art="akkord", instrument="zupf", laut=0.3, pan=0.28, hall=0.3, lage=(55, 72), stimmen=3, laenge=2,
                  muster={0: "x.......x.......", 1: "..x...x...x...x."}),
-            dict(art="flaeche", instrument="flaeche", laut=0.2, lage=(52, 71), stimmen=3, hall=0.45,
+            dict(art="flaeche", instrument="flaeche", laut=0.2, lage=(48, 67), stimmen=3, hall=0.45,
                  muster={2: "x"}),
             dict(art="arpeggio", instrument="glas", laut=0.16, pan=-0.3, hall=0.5, lage=(72, 88),
                  muster={3: "....2.......1..."}),
@@ -115,7 +116,7 @@ STIMMUNGEN = {
             dict(art="bass", instrument="bass", laut=0.41, muster={0: "R.......F.......", 2: "R.......F...R..."}),
             dict(art="arpeggio", instrument="zupf", laut=0.3, pan=0.25, hall=0.35, lage=(52, 74),
                  muster={0: "0...1...2...1...", 1: "0.1.2.1.3.1.2.1."}),
-            dict(art="flaeche", instrument="flaeche", laut=0.2, lage=(52, 71), stimmen=3, hall=0.5,
+            dict(art="flaeche", instrument="flaeche", laut=0.2, lage=(48, 67), stimmen=3, hall=0.5,
                  muster={1: "x"}),
             dict(art="schlag", instrument="shaker", laut=0.3, pan=0.3, hall=0.15, muster={1: "x.o.x.o.x.o.x.o."}),
             dict(art="schlag", instrument="schnips", laut=0.32, pan=-0.2, hall=0.3, muster={2: "....x.......x..."}),
@@ -210,7 +211,7 @@ STIMMUNGEN = {
             dict(art="bass", instrument="bass", laut=0.41, muster={0: "R.......F......."}),
             dict(art="akkord", instrument="zupf", laut=0.3, pan=0.25, hall=0.35, lage=(55, 72), stimmen=3, laenge=2,
                  muster={0: "....x.......x..."}),
-            dict(art="flaeche", instrument="flaeche", laut=0.18, lage=(52, 71), stimmen=3, hall=0.5,
+            dict(art="flaeche", instrument="flaeche", laut=0.18, lage=(48, 67), stimmen=3, hall=0.5,
                  muster={1: "x"}),
             dict(art="schlag", instrument="schellen", laut=0.3, pan=-0.28, hall=0.3,
                  muster={1: "x...x...x...x...", 2: "x.x.x.x.x.x.x.x.", 3: "x.oxx.oxx.oxx.ox"}),
@@ -934,7 +935,8 @@ def plan(stimmung: str, dauer: float, seed=STANDARD_SEED) -> Plan:
         else:
             laenge = (ctx.zeit(i, s + d) - t0) * (1.0 if instr_m in ("glocke", "glas") else 0.9)
         bogen = 1.0 + 0.06 * (s == 0) - 0.05 * (takte[i].teil == "schluss")
-        noten.append(Note(t0, mel.midi(g), laenge, instr_m, 0.82 * bogen * ctx.lautbogen(i), "melodie", 0.0, 0.25))
+        noten.append(Note(t0, mel.midi(g), laenge, instr_m, 0.82 * MELODIE_PEGEL.get(instr_m, 1.0) * bogen
+                          * ctx.lautbogen(i), "melodie", 0.0, 0.25))
         dop = st["doppel"]
         if dop and takte[i].ausbau >= dop[2] and takte[i].teil != "schluss":
             noten.append(Note(t0, mel.midi(g), laenge, dop[0], 0.82 * dop[1] * ctx.lautbogen(i), "doppel",
