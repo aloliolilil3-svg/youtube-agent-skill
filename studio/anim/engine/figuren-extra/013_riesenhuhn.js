@@ -22,18 +22,23 @@ function glotzaugen(x, P) {
   const t = P.glotz || 0;
   x.save();
   for (const s of [-1, 1]) {
-    const r = (s < 0 ? 64 : 75) * P.auge_groesse;
-    const cx = 256 + s * 104, cy = 228 + (s < 0 ? 8 : -6);
+    const r = (s < 0 ? 82 : 96) * P.auge_groesse;
+    const cx = 256 + s * 112, cy = 238 + (s < 0 ? 8 : -6);
     const off = Math.min(1, P.auge_offen);
-    x.fillStyle = '#ffffff'; x.strokeStyle = '#2b1d14'; x.lineWidth = 7;
+    x.fillStyle = '#ffffff'; x.strokeStyle = '#2b1d14'; x.lineWidth = 8;
     x.beginPath(); x.ellipse(cx, cy, r, r * off, 0, 0, 2 * PI); x.fill(); x.stroke();
     const w = t * (s < 0 ? 7.3 : 5.1) + s * 1.7;
-    const pr = (form === 'kreis' ? 0.32 + 0.25 * P.pupille : 0.42) * r;
-    const px = cx + (Math.cos(w) * 0.3 + P.blick_x * 0.35 + s * 0.12) * r, py = cy + (Math.sin(w * 1.3) * 0.25 - P.blick_y * 0.3) * r * off;
+    const pr = (form === 'kreis' ? 0.3 + 0.22 * P.pupille : 0.38) * r;
+    const px = cx + (Math.cos(w) * 0.28 + P.blick_x * 0.3 + s * 0.1) * r, py = cy + (Math.sin(w * 1.3) * 0.24 - P.blick_y * 0.28) * r * off;
     x.fillStyle = '#1b1210';
     x.beginPath(); x.arc(px, py, pr * Math.min(1, off + 0.2), 0, 2 * PI); x.fill();
     x.fillStyle = '#ffffff';
     x.beginPath(); x.arc(px + pr * 0.35, py - pr * 0.35, pr * 0.28, 0, 2 * PI); x.fill();
+    // Braue über dem Glubschauge (die normale Braue liegt darunter verdeckt)
+    x.save(); x.translate(cx, cy - r * off - 16 - P.braue_hoehe * 14); x.rotate(0.5 * s * P.braue_winkel);
+    x.strokeStyle = '#2b1d14'; x.lineCap = 'round'; x.lineWidth = 16 * P.braue_dicke;
+    x.beginPath(); x.moveTo(-36, 4); x.quadraticCurveTo(0, -7, 36, 4); x.stroke();
+    x.restore();
   }
   x.restore();
 }
@@ -47,10 +52,10 @@ const HUHN = {
   gesichtZusatz: glotzaugen,
   extras: ({ g, G, kopfG, koerper, kc, vorn, farbe }) => {
     const kamm = material('#e8342e', { rau: 0.55 });
-    // schiefer Kamm aus drei Zacken (verschieden groß – „schlecht gezeichnet“)
-    for (const [z, h, rz, b] of [[0.07, 0.11, 0.12, 0.07], [-0.01, 0.15, -0.08, 0.075], [-0.08, 0.1, -0.3, 0.065]]) {
-      const k = kiste(0.045 * g, h * g, b * g, '#e8342e', { rund: 0.02 * g, material: kamm });
-      k.position.set(0.01 * g, G.kh + h * g * 0.32, z * g); k.rotation.set(0, 0, rz); kopfG.add(k);
+    // wackeliger Kamm: drei runde, ineinander geschobene Buckel von vorn nach hinten (etwas schief – „schlecht gezeichnet“)
+    for (const [z, h, b, x, rz] of [[0.075, 0.1, 0.1, 0.006, 0.1], [0.005, 0.13, 0.11, -0.004, -0.06], [-0.065, 0.09, 0.095, 0.01, -0.2]]) {
+      const k = kiste(0.06 * g, h * g, b * g, '#e8342e', { rund: 0.028 * g, material: kamm });
+      k.position.set(x * g, G.kh + h * g * 0.3, z * g); k.rotation.set(0, 0, rz); kopfG.add(k);
     }
     // Kehllappen unter dem Schnabel
     const kl = kiste(0.06 * g, 0.1 * g, 0.05 * g, '#e8342e', { rund: 0.022 * g, material: kamm });
@@ -97,7 +102,7 @@ function baueHuhn(ctx, a) {
     G.bein_r.rotation.x *= 1 + 0.35 * run; G.bein_l.rotation.x *= 1 + 0.35 * run;
   };
   fig.setzeGesicht = (P0, t) => {
-    setzeGesicht({ ...P0, glotzaugen: a.glotzaugen === false ? 0 : 1, glotz: a.glotzaugen === false ? 0 : Math.round(t * 15) / 15 }, t);
+    setzeGesicht({ ...P0, farbe_ton_staerke: (P0.farbe_ton_staerke || 0) * 0.35, glotzaugen: a.glotzaugen === false ? 0 : 1, glotz: a.glotzaugen === false ? 0 : Math.round(t * 15) / 15 }, t);
     const { run } = lauf;
     if (run > 0.01) {
       const w = 0.5 + 0.5 * Math.sin(t * 2 * PI * 4.6 + phase);

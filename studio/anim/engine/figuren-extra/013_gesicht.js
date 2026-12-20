@@ -32,8 +32,8 @@ ausdruck('besorgt', 'Besorgt: große Augen, Brauen innen hoch, kleiner zitternde
 ausdruck('traurig_traene', 'Ganz traurig mit feuchten, glänzenden Augen: Brauen innen hoch, Blick gesenkt, zitternde Unterlippe (mit der Geste „traene_kullert“ rollt eine einzelne Träne).',
   { auge_offen: 0.92, auge_groesse: 1.1, blick_y: -0.4, braue_winkel: 1, braue_hoehe: 0.28, mund_form: 'welle', mund_kurve: -0.75, mund_breite: 0.62, glitzer: 0.85, wangen: 0.4 },
   ['feuchte_augen', 'sad_tear']);
-ausdruck('bissbereit', 'Gleich wird abgebissen: Augen zu vor Vorfreude, Mund ganz weit auf.',
-  { augen: 'bogen', braue_hoehe: 0.55, mund_kurve: 0.35, mund_offen: 1, mund_breite: 1.15, wangen: 0.6 },
+ausdruck('bissbereit', 'Gleich wird abgebissen: Augen zu vor Vorfreude, Mund ganz weit und rund auf („Haaam!“).',
+  { augen: 'bogen', braue_hoehe: 0.6, mund_form: 'o', mund_kurve: 0.2, mund_offen: 1, mund_breite: 1.45, wangen: 0.6 },
   ['mund_auf', 'about_to_bite', 'happa']);
 ausdruck('hecheln', 'Fröhlich hechelnd (vor allem Hunde): Augen weit offen mit Glitzer, Maul offen, Zunge hängt heraus.',
   { auge_offen: 1.05, auge_groesse: 1.1, braue_hoehe: 0.45, mund_form: 'zunge', mund_kurve: 0.85, wangen: 0.5, glitzer: 0.45 },

@@ -141,9 +141,9 @@ function tragePunkt(q, qBrust, m, p) {
   const sd = p.seite === 'rechts' ? -1 : 1;
   const B = m.torso.b;                                                // Rumpfbreite des Tiers
   // Kopf des Tiers (sitzt ≈ eine halbe Kopflänge vor dem Ursprung) gleich neben dem Kopf der Halterin
-  const lx = sd * (0.28 * (0.6 + 0.4 * k) + 0.085);
+  const lx = sd * (0.28 * (0.6 + 0.4 * k) + 0.14);
   const lz = 0.19 * k + B / 2 + 0.06 + (p.abstand ?? 0);
-  const bauch = q.y + 1.36 * k - 0.19 * k + (p.hoehe ?? 0);          // Schulterhöhe − Unterarm
+  const bauch = q.y + 1.36 * k - 0.23 * k + (p.hoehe ?? 0);          // Schulterhöhe − Unterarm
   const r = q.richtung ?? 0;
   return {
     x: q.x + Math.cos(r) * lx + Math.sin(r) * lz,

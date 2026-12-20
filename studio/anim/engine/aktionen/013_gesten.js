@@ -5,9 +5,11 @@
 //   grosser_bissen – führt das mit beiden Händen Gehaltene zum weit offenen Mund (die Hände bleiben dort, auch
 //                    wenn das Essen verschwindet – der Mund bleibt offen, Gesicht selbst setzen)
 //   auffangen      – fängt etwas Großes auf, das von oben in die Arme fällt (Arme hoch, Aufprall, federn)
+//   zeichnen       – zeichnet in ein Skizzenbuch: eine Hand hält das Buch schräg vor die Brust, die andere zeichnet
 
 import { registriereAktion } from '../registry.js';
 import { clamp, EASING } from '../zeit.js';
+import { spiegel } from '../pose.js';
 
 const PI = Math.PI;
 const sanft = EASING.sanft;
@@ -92,5 +94,29 @@ registriereAktion({
       wurzel: [0, -0.09 * dip * W, 0],
       skala: [1 + 0.04 * dip * W, 1 - 0.06 * dip * W, 1 + 0.04 * dip * W],
     };
+  },
+});
+
+registriereAktion({
+  art: 'geste', modus: 'ersetzen', ein: 0.25, aus: 0.3,
+  name: 'zeichnen', aliase: ['malen', 'draw', 'skizzieren'],
+  beschreibung: 'Zeichnet in ein Skizzenbuch: eine Hand hält das Buch schräg vor die Brust (vorher „halten“ mit dieser Hand), die andere Hand (mit Stift) zeichnet in kleinen schnellen Strichen, Kopf gesenkt (Gesicht: „konzentriert“); „eifrig“ = große, schnelle Striche. Geht im Stehen und Sitzen.',
+  standard_dauer: 2.5, ausdruck: 'konzentriert',
+  parameter: {
+    hand: { typ: 'wahl', werte: ['rechts', 'links'], standard: 'rechts', beschreibung: 'Hand mit dem Stift (die andere hält das Buch)' },
+    tempo: { typ: 'zahl', min: 0.3, max: 3, standard: 1, beschreibung: 'Geschwindigkeit der Striche (1 = normal)' },
+    eifrig: { typ: 'bool', standard: false, beschreibung: 'große, schnelle Striche (aufgeregt, „schnell, schnell!“)' },
+  },
+  maske: ['arm_r', 'arm_l', 'kopf', 'koerper'],
+  pose(l, d, p) {
+    const f = p.tempo ?? 1, g = p.eifrig ? 1.9 : 1;
+    const s1 = Math.sin(2 * PI * 3.6 * f * g * l), s2 = Math.sin(2 * PI * 2.3 * f * g * l + 1);
+    const teil = {
+      arm_r: [-1.1 + 0.06 * g * s1, 0.44 + 0.08 * g * s2, 0.02],
+      arm_l: [-1.22, -0.5, -0.05],
+      kopf: [0.34, 0.04 * Math.sin(l * 1.3), 0.03],
+      koerper: [0.1, 0.03 * g * s2, 0],
+    };
+    return p.hand === 'links' ? spiegel(teil) : teil;
   },
 });
