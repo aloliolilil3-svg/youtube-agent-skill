@@ -1063,16 +1063,18 @@
         {
           "typ": "atembild",
           "an": "jori.gesicht",
-          "form": "dampf",
+          "form": "schaldampf",
           "von": "S12-0.05",
           "bis": "S13-0.05",
-          "groesse": 0.6,
+          "vorlauf": 1.0,
+          "groesse": 0.4,
           "mund": [
             0,
             -0.13,
-            0.09
+            0.14
           ],
-          "leuchten": 0.6,
+          "leuchten": 0.55,
+          "variante": 1,
           "notiz": "der Schal dampft – Hinweis auf das Ende"
         }
       ],
@@ -1174,18 +1176,18 @@
           "von": "S12-0.05",
           "kamera": {
             "pos": [
-              -10.9,
-              1.15,
-              4.45
+              -10.6,
+              1.05,
+              5.1
             ],
             "blick": [
               -11.35,
-              1.08,
-              3.35
+              1.15,
+              3.3
             ],
-            "fov": 40,
+            "fov": 42,
             "bewegung": "ranfahren",
-            "staerke": 0.4
+            "staerke": 0.3
           },
           "notiz": "S12 der Schal dampft ein bisschen"
         }

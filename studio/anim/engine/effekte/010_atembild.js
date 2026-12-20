@@ -2,8 +2,8 @@
 // Eine Atemwolke strömt aus dem Mund einer Figur und formt sich in der Luft zu einem weißen
 // Wolkenbild (Herz, Stern, Tanne, Schneemann, Mond, Fisch, Katze, Wolkenberge, Riesenwolke) –
 // das Bild schaut immer zur Kamera, steigt langsam auf und kann funkeln oder schneien.
-// Dazu zwei schlichte Formen: „woelkchen“ (ein Atemwölkchen) und „dampf“ (feiner Dampf,
-// z. B. aus einem Schal).
+// Dazu drei schlichte Formen: „woelkchen“ (ein Atemwölkchen), „dampf“ (feiner Dampf) und
+// „schaldampf“ (stetiger Dampf, der aus einem Schal aufsteigt; groesse = Breite der Quelle).
 //
 // Benutzung: "an": "pia.gesicht" (der Effekt folgt Kopf und Blickrichtung der Figur; „mund“
 // und „versatz“ sind relativ dazu) – oder "pos": [x, y, z] für ein Bild, das schon am Himmel
@@ -14,7 +14,7 @@ import { registriereEffekt } from '../registry.js';
 import { EASING, clamp, zufall, hash32 } from '../zeit.js';
 import { hex } from '../farben.js';
 
-const FORMEN = ['herz', 'stern', 'tanne', 'schneemann', 'mond', 'fisch', 'katze', 'berge', 'riesenwolke', 'woelkchen', 'dampf'];
+const FORMEN = ['herz', 'stern', 'tanne', 'schneemann', 'mond', 'fisch', 'katze', 'berge', 'riesenwolke', 'woelkchen', 'dampf', 'schaldampf'];
 
 // ---------------------------------------------------------------- Formen (2D, beliebige Einheiten)
 const inKreis = (x, y, cx, cy, r) => (x - cx) * (x - cx) + (y - cy) * (y - cy) <= r * r;
@@ -130,6 +130,21 @@ registriereEffekt({
     const W0 = o.groesse;
     const Vm = new THREE.Vector3(...o.mund), Vv = new THREE.Vector3(...o.versatz), Vt = new THREE.Vector3(...o.treiben);
     const zz = zufall(hash32(`atembild|zeit|${o.form}|${o.variante}`));
+
+    // ---- Schaldampf: ein stetiger, gut sichtbarer Dampfstrom, der aus einem Schal (Breite = groesse) aufsteigt
+    if (o.form === 'schaldampf') {
+      const s = W0;
+      const p = ctx.partikel({
+        anzahl: 44, form: 'wolke', beleuchtet: true, eigenlicht: o.leuchten, eigenlicht_farbe: o.farbe, farben: [o.farbe, '#ffffff'],
+        groesse: [0.3 * s, 0.55 * s], lebensdauer: [1.0, 1.5], emission: 'dauer', emissions_dauer: ctx.dauer + o.vorlauf,
+        quelle: { art: 'box', groesse: [s, 0.1 * s / 0.4, 0.04] }, richtung: [0, 1, 0.45], streuung: 0.25, tempo: [0.12, 0.22], bremsen: 0.3,
+        kurve: 'puff', drehung: [0.2, 0.7], billboard: false, wackeln: 0.035, seed: hash32(`schaldampf|${o.variante}`),
+      });
+      const m = p.objekt.material; m.transparent = true; m.opacity = 0.62; m.depthWrite = false;
+      p.objekt.position.copy(Vm);
+      g.add(p.objekt);
+      return { objekt: g, folge_richtung: true, update(l, info) { p.update(l + o.vorlauf, info); } };
+    }
 
     // ---- Dampf / Wölkchen: einfache Teilchen aus dem Mund (folgen der Figur)
     if (o.form === 'dampf' || o.form === 'woelkchen') {

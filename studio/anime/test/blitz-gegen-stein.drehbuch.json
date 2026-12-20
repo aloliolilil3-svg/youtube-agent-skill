@@ -3799,7 +3799,19 @@
      "hand": "rechts",
      "neigung": 45,
      "von": "S21",
-     "bis": "S21+1.3"
+     "bis": "S21+0.7"
+    },
+    {
+     "wer": "jaro",
+     "was": "platzieren",
+     "spot": [
+      1.3,
+      2.42,
+      -2.9
+     ],
+     "richtung": 10,
+     "haltung": "sitzen",
+     "von": "S21+0.7"
     },
     {
      "wer": "grollo",
@@ -3826,7 +3838,13 @@
      "wer": "jaro",
      "was": "anschauen",
      "ziel": "vogel",
-     "von": "S21+1.3",
+     "von": "S21+1.25",
+     "bis": "S21+1.95"
+    },
+    {
+     "wer": "jaro",
+     "was": "winken",
+     "von": "S21+1.95",
      "bis": "ende+0.6"
     },
     {
@@ -3921,13 +3939,17 @@
        12.5
       ],
       "blick": [
-       -0.2,
-       2.0,
-       -2.0
+       0.2,
+       2.2,
+       -2.2
       ],
       "fov": 48
      },
-     "notiz": "der Vogel ist wieder zu Hause – Sonnenuntergang"
+     "uebergang": {
+      "art": "ueberblendung",
+      "dauer": 0.4
+     },
+     "notiz": "der Vogel ist wieder zu Hause, Jaro sitzt auf Grollos Schulter – Sonnenuntergang, Kamera fährt langsam zurück"
     }
    ]
   }
