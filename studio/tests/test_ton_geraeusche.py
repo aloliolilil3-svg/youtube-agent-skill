@@ -306,18 +306,25 @@ class Film013Test(unittest.TestCase):
                 self.assertAlmostEqual(g.treffpunkt("gackern", v), s[0], delta=0.02)
 
     def test_scheppern_klong_dann_immer_schneller(self):
-        # erster Aufschlag am lautesten und gleich am Anfang (Treffpunkt), danach mehrere kleinere, immer dichter;
-        # metallisch (Eigentöne klingen nach), aber nichts Schrilles über 6 kHz
+        # der erste Aufschlag ist am lautesten und kommt gleich am Anfang (Treffpunkt 0); danach springt der Napf noch
+        # mehrmals auf – im Klirren über 4 kHz mindestens vier weitere Stöße, die immer dichter kommen; die Eigentöne
+        # klingen metallisch nach, aber nichts Schrilles über 6 kHz
         for v in range(4):
             with self.subTest(variante=v):
                 x = g.erzeuge("scheppern", v)
-                s = self.einsaetze(x, 0.15, 0.006)
-                self.assertLess(s[0], 0.01)
-                self.assertGreaterEqual(len(s), 4, s)
-                abstaende = np.diff(s)
-                self.assertLess(abstaende[-1], abstaende[0])
                 h = np.abs(np.asarray(x, dtype=float)).max(axis=1)
                 self.assertGreater(h[:int(0.02 * RATE)].max(), 0.95 * h.max())
+                klirr = np.abs(nur_band(x, 4000.0))
+                klirr = np.convolve(klirr, np.ones(96) / 96, mode="same")
+                oben = klirr > 0.15 * klirr.max()
+                stoesse = []
+                for i in np.flatnonzero(oben[1:] & ~oben[:-1]) + 1:
+                    if 0.1 < i / RATE < 0.8 and (not stoesse or i / RATE - stoesse[-1] > 0.008):
+                        stoesse.append(i / RATE)
+                self.assertGreaterEqual(len(stoesse), 4, stoesse)
+                abstaende = np.diff(stoesse)
+                halb = len(abstaende) // 2
+                self.assertLess(abstaende[halb:].mean(), abstaende[:halb].mean())
                 self.assertGreater(h[int(0.8 * RATE):int(0.9 * RATE)].max(), 0.02 * h.max())   # klingt nach
                 f, p = spektrum(x)
                 self.assertLess(p[f > 6000].sum() / p[f > 20].sum(), 0.01)

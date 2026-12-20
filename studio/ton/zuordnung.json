@@ -52,15 +52,18 @@
     "zisch": {"vorlauf": 0.0, "laenge": 1.37, "pause": 2.0, "beschreibung": "Dampf-/Feuer-Zischen"},
     "papier": {"vorlauf": 0.0, "laenge": 1.01, "pause": 1.2, "beschreibung": "Geschenkpapier raschelt und reißt auf (dazu seit 20.12.2026)"},
     "ticken": {"vorlauf": 0.01, "laenge": 0.65, "beschreibung": "Taschenuhr tickt: Tick und Tack, genau eine halbe Sekunde auseinander – mehrere im Abstand von 1 s (Korrektur-Datei, \"dazu\") ergeben einen gleichmäßigen Takt (dazu seit 20.12.2026, Film 012)"},
-    "uhrschlag": {"vorlauf": 0.0, "laenge": 2.5, "ausklang": 1.6, "pause": 3.0, "beschreibung": "weicher Uhrschlag – warmer Glockenton (dazu seit 20.12.2026, Film 012)"}
+    "uhrschlag": {"vorlauf": 0.0, "laenge": 2.5, "ausklang": 1.6, "pause": 3.0, "beschreibung": "weicher Uhrschlag – warmer Glockenton (dazu seit 20.12.2026, Film 012)"},
+    "gackern": {"vorlauf": 0.01, "laenge": 0.95, "pause": 1.2, "beschreibung": "Huhn gackert „Bok, bok, ba-GAAK!“ (dazu seit 20.12.2026, Film 013: das Riesenhuhn)"},
+    "scheppern": {"vorlauf": 0.0, "laenge": 1.72, "ausklang": 0.9, "pause": 2.0, "beschreibung": "Metallnapf fällt: Klong und Scheppern, bis er still liegt (dazu seit 20.12.2026, Film 013)"},
+    "trippeln": {"vorlauf": 0.0, "laenge": 1.27, "pause": 1.2, "beschreibung": "Comic-Rennen: schnelle, trippelnde Schritte (dazu seit 20.12.2026, Film 013)"}
   },
   "teppiche": ["regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"],
   "stimmungen": ["froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"],
   "wichtigkeit": [
-    "knall", "platsch", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
-    "plopp", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "uhrschlag", "klirr", "noten",
-    "papier", "tuer", "ticken", "pling", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch", "glitzer", "kaelte",
-    "schimmer", "schweben", "wind", "wusch_lang", "wusch"
+    "knall", "platsch", "scheppern", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
+    "plopp", "gackern", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "uhrschlag", "klirr",
+    "noten", "papier", "tuer", "ticken", "pling", "trippeln", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch",
+    "glitzer", "kaelte", "schimmer", "schweben", "wind", "wusch_lang", "wusch"
   ],
   "regeln": {
     "abstand": 0.6,
@@ -87,6 +90,7 @@
   "effekte": {
     "bewegen": [
       {"wenn": {"requisit_typ": ["anime_basaltsaeule"]}, "geraeusch": "stein", "staerke": 0.6, "spielraum": 0.5, "vorrang": 1, "hinweis": "Steinsäulen schießen aus dem Boden"},
+      {"wenn": {"requisit_typ": ["napf"]}, "geraeusch": "scheppern", "staerke": 0.65, "zeit": "ende", "vorrang": 1, "hinweis": "der Metallnapf schlägt auf dem Boden auf (013)"},
       {"wenn": {"huepfer": ">0"}, "geraeusch": "wackeln", "staerke": 0.4},
       {"wenn": {"bogen": ">=0.3"}, "geraeusch": "wusch", "staerke": 0.45},
       {"wenn": {"umdrehungen": ">=2"}, "geraeusch": "wusch", "staerke": 0.4},
@@ -184,7 +188,20 @@
       {"wenn": {"zeiger": ["rueckwaerts", "vorwaerts"]}, "geraeusch": "schimmer", "staerke": 0.35, "spielraum": 0.5, "hinweis": "die Zeiger rasen"},
       {"wenn": {"herz": ">0"}, "geraeusch": "uhrschlag", "staerke": 0.5, "spielraum": 0.3, "vorrang": 1, "hinweis": "das Herz auf dem Deckel leuchtet auf – ein warmer Glockenton (012)"}
     ],
-    "zeitstopp": {"geraeusch": "schockwelle", "staerke": 0.6, "vorrang": 1, "hinweis": "Gold-Blitz und Welle: die Zeit bleibt stehen (stehender Regen und Spritzer bleiben dann still)"}
+    "zeitstopp": {"geraeusch": "schockwelle", "staerke": 0.6, "vorrang": 1, "hinweis": "Gold-Blitz und Welle: die Zeit bleibt stehen (stehender Regen und Spritzer bleiben dann still)"},
+    "bild_entsteht": null,
+    "zeichnung_lebt": [
+      {"geraeusch": "glitzer", "staerke": 0.6, "vorrang": 1, "hinweis": "goldene Funken explodieren aus dem Papier (013)"},
+      {"geraeusch": "plopp", "staerke": 0.7, "zeit": "param:verzoegerung", "schicht": true, "vorrang": 1, "hinweis": "das Gezeichnete ploppt lebendig in die Welt"}
+    ],
+    "countdown": [
+      {"wenn": {"start": [1, 2, 3, 4, 5]}, "geraeusch": "ticken", "staerke": 0.5, "vorrang": 1, "hinweis": "die letzten Sekunden ticken (013) – weitere Takte über die Korrektur-Datei"},
+      {"wenn": {"start": {"nicht": [1, 2, 3, 4, 5]}}, "geraeusch": "pling", "staerke": 0.4, "hinweis": "der rote Zähler „00:60“ erscheint"}
+    ],
+    "wuerfel_zerfall": [
+      {"geraeusch": "plopp", "staerke": 0.65, "vorrang": 1, "hinweis": "die Zeit ist um: komischer Plopp (013)"},
+      {"geraeusch": "glitzer", "staerke": 0.45, "schicht": true, "hinweis": "bunte Würfel zerstieben"}
+    ]
   },
   "aktionen": {
     "springen": {"geraeusch": "boing", "staerke": 0.55, "zeit": "abheben", "staerke_param": {"param": "hoehe", "bezug": 0.7, "anteil": 0.25}},
@@ -239,7 +256,13 @@
     "anime_siegerpose": {"geraeusch": "tada", "staerke": 0.5, "vorrang": 1},
     "altern": {"geraeusch": "magie", "staerke": 0.5, "spielraum": 0.3, "hinweis": "altert mit goldenem Glitzer"},
     "verjuengen": {"geraeusch": "magie", "staerke": 0.5, "spielraum": 0.3, "hinweis": "wird mit goldenem Wirbel wieder jung"},
-    "uhr_druecken": {"geraeusch": "pling", "staerke": 0.45, "zeit": "anteil:0.6", "hinweis": "Klick! auf die Krone der Taschenuhr"}
+    "uhr_druecken": {"geraeusch": "pling", "staerke": 0.45, "zeit": "anteil:0.6", "hinweis": "Klick! auf die Krone der Taschenuhr"},
+    "gackern": {"geraeusch": "gackern", "staerke": 0.6, "hinweis": "das Riesenhuhn gackert (013)"},
+    "zuwerfen": {"geraeusch": "wusch", "staerke": 0.35, "zeit": "plus:0.32", "hinweis": "der Ball fliegt los (013; Fangen: Korrektur-Datei)"},
+    "fangsprung": {"geraeusch": "boing", "staerke": 0.4, "zeit": "plus:0.15"},
+    "in_die_arme": {"geraeusch": "herz", "staerke": 0.45, "zeit": "plus:0.68", "hinweis": "der Welpe landet in den Armen (013)"},
+    "auffangen": {"geraeusch": "plumps", "staerke": 0.5, "zeit": "param:fang", "hinweis": "etwas Großes landet in den Armen (013)"},
+    "steigen": {"geraeusch": "hui", "staerke": 0.4, "zeit": "anteil:0.2"}
   },
   "ohne_geraeusch": {
     "hinweis": "Gehen, Reden, Leerlauf und kleine Gesten bekommen kein Geräusch (die Stimme erzählt).",
@@ -252,7 +275,8 @@
       "streicheln", "leine_fuehren", "schieben", "ziehen", "verbeugen", "gaehnen", "strecken", "kopf_kratzen",
       "fuss_tippen", "umschauen", "spaehen", "zappeln", "zittern", "brummen", "bellen", "schnueffeln", "treiben",
       "sofort_weg", "sofort_da", "rueckwaerts_zu", "zeitung_hoch", "anime_kampfstellung", "anime_faustgruss",
-      "anime_keuchen", "altersstufe", "erstarren", "fluestern", "rutschen_zu"
+      "anime_keuchen", "altersstufe", "erstarren", "fluestern", "rutschen_zu", "zeichnen", "panikarme",
+      "grosser_bissen", "traene_kullert", "im_arm_halten", "welpenfreude"
     ]
   },
   "uebergaenge": {

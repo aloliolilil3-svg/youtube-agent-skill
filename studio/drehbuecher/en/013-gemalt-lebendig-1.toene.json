@@ -1,0 +1,117 @@
+{
+  "notiz": "Töne aus dem Prompt des Besitzers (gehirn/prompt-vorlagen.md A4): Pizza = Funkeln, Comic-Plopp und Bass-Schlag; Nachbarn = Comic-Rennen und lustiges Gackern; Bank = Uhr tickt 00:03 → 00:00, magisches Verschwinden mit Plopp; Morgen = Metallnapf fällt (kommt automatisch über „bewegen“). Keine Musik (X1) – die legt der Besitzer in der App darüber.",
+  "aus": [
+    "effekt:zeichnung_lebt@*",
+    "effekt:countdown@*",
+    "effekt:wuerfel_zerfall@*",
+    "aktion:in_die_arme:*",
+    "effekt:oeffnen@*",
+    "ortswechsel:kinderzimmer@*",
+    "effekt:bewegen@S09~without"
+  ],
+  "dazu": [
+    {
+      "zeit": "S01~comes",
+      "geraeusch": "glitzer",
+      "staerke": 0.65,
+      "notiz": "goldene Funken explodieren aus dem Papier"
+    },
+    {
+      "zeit": "S01~comes+0.3",
+      "geraeusch": "plopp",
+      "staerke": 0.75,
+      "notiz": "die Riesenpizza ploppt über Finn auf"
+    },
+    {
+      "zeit": "S01~comes+0.96",
+      "geraeusch": "schockwelle",
+      "staerke": 0.55,
+      "notiz": "Bass-Schlag: die Pizza landet in seinen Armen"
+    },
+    {
+      "zeit": "S02~sports+0.15",
+      "geraeusch": "plopp",
+      "staerke": 0.65,
+      "notiz": "der goldene Sportwagen ploppt auf die Straße"
+    },
+    {
+      "zeit": "S02~unicorns+0.1",
+      "geraeusch": "regenbogen",
+      "staerke": 0.4,
+      "notiz": "das rosa Einhorn galoppiert vorbei"
+    },
+    {
+      "zeit": "S03~some+0.15",
+      "geraeusch": "plopp",
+      "staerke": 0.7,
+      "notiz": "das Riesenhuhn ploppt hinter dem Jungen auf"
+    },
+    {
+      "zeit": "S03~had+0.1",
+      "geraeusch": "gackern",
+      "staerke": 0.65,
+      "notiz": "lustiges Gackern"
+    },
+    {
+      "zeit": "S03~talent",
+      "geraeusch": "trippeln",
+      "staerke": 0.6,
+      "notiz": "Comic-Rennen: der Junge flieht"
+    },
+    {
+      "zeit": "S05~vanished-3",
+      "geraeusch": "ticken",
+      "staerke": 0.5,
+      "notiz": "00:03"
+    },
+    {
+      "zeit": "S05~vanished-2",
+      "geraeusch": "ticken",
+      "staerke": 0.5,
+      "notiz": "00:02"
+    },
+    {
+      "zeit": "S05~vanished-1",
+      "geraeusch": "ticken",
+      "staerke": 0.55,
+      "notiz": "00:01"
+    },
+    {
+      "zeit": "S05~vanished",
+      "geraeusch": "plopp",
+      "staerke": 0.7,
+      "notiz": "00:00 – komischer Plopp, die Pizza ist weg"
+    },
+    {
+      "zeit": "S05~vanished+0.05",
+      "geraeusch": "glitzer",
+      "staerke": 0.45,
+      "notiz": "magisches Verschwinden in bunte Würfel"
+    },
+    {
+      "zeit": "S07+0.68",
+      "geraeusch": "herz",
+      "staerke": 0.45,
+      "notiz": "Buddy landet in Finns Armen"
+    },
+    {
+      "zeit": "S08-0.25",
+      "geraeusch": "tuer",
+      "staerke": 0.35,
+      "notiz": "die Haustür geht auf"
+    },
+    {
+      "zeit": "S09~without+0.26",
+      "geraeusch": "scheppern",
+      "staerke": 0.7,
+      "notiz": "der Metallnapf schlägt auf dem Boden auf"
+    },
+    {
+      "zeit": "S10~crazy-0.2",
+      "geraeusch": "papier",
+      "staerke": 0.4,
+      "notiz": "Finn schlägt sein Skizzenbuch auf"
+    }
+  ],
+  "musik": "aus"
+}

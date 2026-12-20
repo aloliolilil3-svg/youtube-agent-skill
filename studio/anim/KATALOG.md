@@ -3899,7 +3899,7 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | `ekel` | Ekel: Augen zusammengekniffen, Zunge raus, grünlich. | `disgust`, `igitt` |
 | `entschlossen` | Entschlossen: Brauen tief, fester Blick mit Glitzer, kleines Lächeln. | `determined`, `mutig` |
 | `entsetzt` | Entsetzt: starre Kulleraugen, blasses Gesicht, Schattenstriche. | `horrified`, `grusel` |
-| `enttaeuscht` | Total enttäuscht, der Mund noch offen: Augen halb zu und leer, Brauen schief, Mundwinkel hängen, Schattenstriche – „Na toll …“ (für den Blick in die Kamera „blick“: "kamera" oder die Geste „anschauen“). | `disappointed`, `na_toll`, `enttaeuscht_mund_offen` |
+| `enttaeuscht` | Total enttäuscht, der Mund noch rund offen (gerade wollte er abbeißen): Augen halb zu und leer, Brauen schief, Schattenstriche – „Na toll …“ (für den Blick in die Kamera „blick“: "kamera" oder die Geste „anschauen“). | `disappointed`, `na_toll`, `enttaeuscht_mund_offen` |
 | `erleichtert` | Erleichtert: Augen zu, kleines Lächeln, Schweißtropfen („Puh!“). | `relieved`, `puh` |
 | `erschoepft` | Erschöpft: Augen fast zu, Augenringe, Mund offen, Schweiß. | `exhausted`, `fertig` |
 | `fies` | Fieses Grinsen: Augen schmal, Brauen tief, breites Zähnegrinsen (hat einen Plan). | `evil`, `scheming`, `plan` |

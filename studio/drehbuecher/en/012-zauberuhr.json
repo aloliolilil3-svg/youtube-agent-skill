@@ -227,7 +227,8 @@
     },
     "jack": {
      "spot": "theke_vorn",
-     "ausdruck": "wow"
+     "ausdruck": "wow",
+     "richtung": 160
     }
    },
    "requisiten": [
@@ -349,13 +350,26 @@
      "notiz": "A mysterious clockmaker: sein Gesicht zwischen lauter Uhren, die goldene Uhr in der Hand"
     },
     {
-     "von": "S03~gives-0.1",
+     "von": "S03~gives+0.15",
      "kamera": {
-      "preset": "detail",
-      "ziel": "uhr2",
-      "bewegung": "leicht_ran"
+      "pos": [
+       2.6,
+       1.45,
+       -0.6
+      ],
+      "pos_ende": [
+       2.5,
+       1.45,
+       -0.5
+      ],
+      "blick": [
+       1.5,
+       1.3,
+       0.32
+      ],
+      "fov": 46
      },
-     "notiz": "gives it to Jack: die goldene Uhr mit dem Herz wandert in Jacks Hand"
+     "notiz": "to Jack: Jack greift nach der funkelnden Uhr – große Augen, dann Sternchenaugen"
     },
     {
      "von": "S04-0.05",
@@ -946,7 +960,7 @@
     },
     "uhrmacher": {
      "pos": [
-      -0.9,
+      -1.75,
       0,
       0.2
      ],
@@ -1256,7 +1270,7 @@
      "wer": "emma",
      "was": "platzieren",
      "spot": [
-      -0.85,
+      -1.25,
       0,
       3.75
      ],
@@ -1297,20 +1311,6 @@
     },
     {
      "wer": "jack",
-     "was": "anschauen",
-     "ziel": "kamera",
-     "von": "S27-0.05",
-     "bis": "ende"
-    },
-    {
-     "wer": "emma",
-     "was": "anschauen",
-     "ziel": "kamera",
-     "von": "S27",
-     "bis": "ende"
-    },
-    {
-     "wer": "jack",
      "ausdruck": "zwinkern",
      "von": "S27~eighty"
     },
@@ -1334,6 +1334,42 @@
      "was": "verschwinden",
      "von": "S27~says",
      "puff": true
+    },
+    {
+     "wer": "jack",
+     "was": "anschauen",
+     "ziel": "kamera",
+     "von": "S27-0.05",
+     "bis": "S27.ende"
+    },
+    {
+     "wer": "emma",
+     "was": "anschauen",
+     "ziel": "kamera",
+     "von": "S27",
+     "bis": "S27.ende"
+    },
+    {
+     "wer": "jack",
+     "was": "gehen_zu",
+     "ziel": [
+      -2,
+      0,
+      1.2
+     ],
+     "von": "S27.ende+0.15",
+     "tempo": 1.1
+    },
+    {
+     "wer": "emma",
+     "was": "gehen_zu",
+     "ziel": [
+      -1.2,
+      0,
+      1.3
+     ],
+     "von": "S27.ende+0.15",
+     "tempo": 1.1
     }
    ],
    "effekte": [
@@ -1406,7 +1442,7 @@
     {
      "typ": "oeffnen",
      "requisit": "uhr6",
-     "von": "S24-0.45",
+     "von": "S24-0.7",
      "dauer": 0.4
     },
     {
@@ -1434,7 +1470,7 @@
     {
      "typ": "goldstaub",
      "pos": [
-      -0.9,
+      -1.75,
       1.2,
       0.2
      ],
@@ -1560,12 +1596,11 @@
     {
      "von": "S18-0.05",
      "kamera": {
-      "preset": "nah",
-      "ziel": "jack",
-      "bewegung": "leicht_ran",
-      "bild_y": 0.35
+      "preset": "detail",
+      "ziel": "uhr5",
+      "bewegung": "schnell_ran"
      },
-     "notiz": "Click – der alte Jack drückt die Uhr"
+     "notiz": "Click: die Uhr in der alten Hand – die Zeit läuft wieder"
     },
     {
      "von": "S18~crashes-0.25",
@@ -1730,12 +1765,12 @@
      "von": "S26-0.05",
      "kamera": {
       "pos": [
-       -1.3,
-       1,
+       -1.5,
+       1.05,
        6.4
       ],
       "blick": [
-       -1.4,
+       -1.6,
        1.35,
        3.6
       ],
@@ -1747,29 +1782,57 @@
      "von": "S27-0.05",
      "kamera": {
       "pos": [
-       -1.5,
-       1.3,
+       -1.65,
+       1.6,
        7
       ],
       "pos_ende": [
-       -1.5,
-       1.35,
-       7.4
+       -1.65,
+       1.62,
+       7.25
       ],
       "blick": [
-       -1.5,
-       1.15,
-       3
+       -1.65,
+       1.2,
+       3.6
       ],
-      "fov": 42
+      "fov": 46
      },
      "notiz": "„Not until you're eighty“: Jack zwinkert, Emma kichert; hinten zwischen ihnen zwinkert der Uhrmacher und verschwindet im Goldstaub"
+    },
+    {
+     "von": "S27.ende+0.1",
+     "kamera": {
+      "pos": [
+       -1.65,
+       1.8,
+       7.3
+      ],
+      "pos_ende": [
+       -1.65,
+       2.5,
+       7.9
+      ],
+      "blick": [
+       -1.6,
+       1,
+       1
+      ],
+      "blick_ende": [
+       -1.6,
+       1.45,
+       -3
+      ],
+      "fov": 46,
+      "easing": "sanft"
+     },
+     "notiz": "Schlussbild (Nachlauf): Jack und Emma gehen zusammen in den Sonnenuntergang, wo der Uhrmacher stand, glitzert noch Goldstaub – Abblende"
     }
    ]
   }
  ],
  "ende": {
   "uebergang": "schwarzblende",
-  "dauer": 0.8
+  "dauer": 1
  }
 }
