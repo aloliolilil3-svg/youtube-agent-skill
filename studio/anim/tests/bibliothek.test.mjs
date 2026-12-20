@@ -78,7 +78,8 @@ function grossesDrehbuch() {
     // sonst scheitert schon der Prüfer und der Effekt würde nie gebaut
     for (const [pn, spec] of Object.entries(e.parameter || {})) {
       if (!spec.pflicht || ef[pn] !== undefined) continue;
-      const bsp = { ziel: 'tt', vec3: [0.6, 1.6, -0.8], farbe: '#ff8800', farben: ['#ff8800', '#ffffff'], bool: true, text: 'Test', wahl: spec.werte?.[0] }[spec.typ];
+      const bsp = { ziel: 'tt', vec3: [0.6, 1.6, -0.8], farbe: '#ff8800', farben: ['#ff8800', '#ffffff'], bool: true,
+        text: spec.muster ? 'tt' : 'Test', liste: spec.element?.typ === 'text' ? ['tt'] : undefined, wahl: spec.werte?.[0] }[spec.typ];   // 'tt' = Toaster dieser Szene
       ef[pn] = spec.standard ?? bsp ?? (['zahl', 'ganzzahl', 'dauer', 'winkel', 'richtung'].includes(spec.typ) ? (spec.min ?? 1) : undefined);
     }
     efSzenen.effekte.push(ef);

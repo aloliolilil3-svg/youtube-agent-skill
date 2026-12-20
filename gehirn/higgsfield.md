@@ -145,3 +145,21 @@ Ja, auf zwei offiziellen Wegen – beide kosten **immer Credits**, auch bei „u
   Konnektor (offiziell): https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-claude ·
   Anime ohne Anime Studio: https://higgsfield.ai/blog/how-to-make-anime-series-with-ai · Cast/Elements:
   https://higgsfield.ai/creator-hub/changelog/2026-03
+
+## Stand 20.12.2026 (Verbindung zu Claude)
+- Der Besitzer hat Higgsfield mit Claude verbunden – aber nur die **Lese-Verbindung** (Konto, Guthaben,
+  Modelle, frühere Ergebnisse ansehen). Videos erzeugen kann sie nicht.
+- Konto: Plus-Abo, 760 Credits (20.12.2026, nachts). Er hat selbst schon Anime-Tests mit Kling 4.5 gemacht.
+- **Volle Verbindung** (kann erzeugen): in Claude unter Customize/Einstellungen → Connectors → eigenen
+  Connector hinzufügen, Name „Higgsfield“, Adresse `https://mcp.higgsfield.ai/mcp`, dann mit dem
+  Higgsfield-Konto anmelden. Nur diese Adresse (laut Higgsfield sind andere nicht von Higgsfield).
+  Quellen: higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-claude,
+  higgsfield.ai/mcp?tab=claude
+- **Kosten:** Jede Erzeugung über Claude kostet Credits, auch bei Abos mit „unbegrenzt“ (unbegrenzt gilt nur
+  auf higgsfield.ai selbst). Vor größeren Mengen den Besitzer fragen; immer erst ein kleiner Test.
+- Brauchbare Modelle (Lese-Verbindung, 20.12.): Seedance 2.6 (Standard; bis 30 Referenzbilder, 9:16,
+  4–30 s, Start-/Endbild), Kling 4.5 (Anime aus Text), Cinema Studio 3.0 (Kino-Look, 4–15 s), MAGI-2
+  (günstiger, 1080p), Grok Video 1.5, Hailuo. Eigenen Ton der Modelle ausschalten (wir haben Stimme + Geräusche).
+- **Plan (Hybrid):** Klötzchen-Videos weiter mit unserer Maschine (kostenlos). Higgsfield nur für die
+  Spektakel-Momente (Superkräfte, Explosionen, Weltraum, Kämpfe): unser gerendertes Bild als Startbild bzw.
+  unsere Figuren als Referenzbilder → gleiche Figuren, viel stärkere Effekte, wenige Sekunden pro Video.
