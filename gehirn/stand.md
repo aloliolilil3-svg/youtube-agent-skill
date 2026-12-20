@@ -31,7 +31,7 @@
 
 ## Als Nächstes
 0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):
-   - Filme 008 und 009 (laufen).
+   - Filme 008 und 009: fertig, am 20.12. um 03:13 UTC geschickt und als übergeben eingetragen.
    - Trend-Recherche fertig → `gehirn/trends.md`; daraus Videos: Trend-Idee 1 (Atemwolken) + Idee 01 (Geschenk, bis 23.12.).
    - Ein Anime-Kampf als **Klötzchen-Prototyp** mit eigenen Kämpfern (`studio/anime/kaempfer.md`, läuft),
      mit Erzählstimme; die gezeichnete Anime-Version später mit Higgsfield (`gehirn/higgsfield.md`).
