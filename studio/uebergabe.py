@@ -110,7 +110,9 @@ def owner_text(texts: dict) -> str:
         "So kommt das Video auf deinen Kanal (YouTube-App, etwa 2 Minuten):",
         "1. Speichere das Video aus dem Chat auf deinem Handy.",
         "2. Öffne die YouTube-App → unten auf „+“ → „Short“ → unten links das Video aus deiner Galerie wählen → "
-        "„Weiter“. Keine Musik und keinen Sound hinzufügen → „Weiter“.",
+        "„Weiter“. Musik nur aus der YouTube-Bibliothek: oben auf „Sound hinzufügen“, einen passenden Titel "
+        "wählen und unter „Lautstärke“ leise stellen, damit die Stimme gut hörbar bleibt – nie Musik von "
+        "anderswo (Urheberrecht) → „Weiter“.",
         "3. Kopiere den TITEL von unten ins Titelfeld (bei Shorts manchmal „Bildunterschrift“). Gibt es ein Feld "
         "„Beschreibung“, kommt der Block BESCHREIBUNG + HASHTAGS dorthin – sonst nach dem Hochladen in der App "
         "„YouTube Studio“ beim Video unter „Beschreibung“.",

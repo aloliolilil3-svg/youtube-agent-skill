@@ -72,6 +72,7 @@ function grossesDrehbuch() {
     if (n === 'bewegen') Object.assign(ef, { requisit: 'tt', nach: [1, 0, 1], huepfer: 2 });
     else if (n === 'oeffnen') ef.requisit = 'k';
     else if (n === 'schweben') ef.requisiten = ['h'];
+    else if (n === 'leine') Object.assign(ef, { an: 'kind.hand_rechts', zu: 'tt' });   // „zu“ ist Pflicht
     else if (!e.welt) ef.an = 'kind';
     efSzenen.effekte.push(ef);
   }
