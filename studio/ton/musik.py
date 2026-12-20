@@ -18,17 +18,18 @@ Im Programm (Ordner studio/ton in sys.path):
 
 Eigener Ton (Regel 6, gehirn/varianten.md, Bereich X): Hier wird nichts geladen, nichts gesampelt und keine fremde
 Datei benutzt. Die Melodien erfindet der Code aus dem Seed – ein kurzes Motiv (1–2 Takte), variiert wiederholt,
-Phrasen von 4 Takten, Perioden von 8 Takten, Schlusswendung am Phrasenende. Keine bekannten Lieder, auch keine
-alten Volks- oder Weihnachtslieder. Die Instrumente sind Rechenformeln: Zupfen (Karplus-Strong), Fläche
-(verstimmte, weiche Wellen), Glocke/Celesta (FM), Bass, Marimba, leises Schlagzeug aus gefiltertem Rauschen.
+Phrasen von 4 Takten, Perioden von 8 Takten, Schlusswendung am Phrasenende; auf Zählzeit 1 und 3 Akkordtöne, meist
+Schritte, nie dreimal derselbe Ton hintereinander. Keine bekannten Lieder, auch keine alten Volks- oder
+Weihnachtslieder. Die Instrumente sind Rechenformeln: Zupfen (Karplus-Strong), Fläche (verstimmte, weiche Wellen),
+Glocke/Celesta (FM), Bass, Marimba, leises Schlagzeug aus gefiltertem Rauschen; der Hall ist ebenfalls berechnet.
 Gleiche Stimmung + Dauer + Seed = genau dieselbe Musik. Der Seed wird mit SHA-256 zur Zahl (nie Pythons hash()).
 
 Für die Erzählstimme gemacht: weiche Klänge, Melodie in der Mittellage, der Sprachbereich 1–4 kHz wird leicht
-abgesenkt, mäßige Stereobreite, leiser Anfang (2 Takte Vorspiel), danach wird es nach und nach etwas voller.
-Die Datei hat etwa -20 LUFS (integriert, gemessen wie ffmpeg ebur128), Spitzen höchstens -3 dBFS (auch zwischen
-den Abtastwerten). Sie ist genau `dauer` Sekunden lang: Tempo (im Bereich der Stimmung) und Taktzahl passen sich
-der Dauer an, damit die Musik mit dem Schlussakkord endet; der klingt aus und wird in den letzten 1,5 s
-ausgeblendet.
+abgesenkt, mäßige Stereobreite, leiser Anfang (Vorspiel meist 2 Takte, je nach Dauer 1–3), danach wird es nach
+und nach etwas voller. Die Datei hat etwa -20 LUFS (integriert, gemessen wie ffmpeg ebur128), Spitzen höchstens
+-3 dBFS (auch zwischen den Abtastwerten). Sie ist genau `dauer` Sekunden lang (0,1 bis 300 s): Tempo (im Bereich
+der Stimmung) und Taktzahl passen sich der Dauer an, damit die Musik mit dem Schlussakkord endet; der klingt aus
+und wird in den letzten 1,5 s ausgeblendet. Unter etwa 6 s gibt es nur eine Kurzform (1–2 Takte + Schlussakkord).
 
 Exit-Codes: 0 = fertig, 1 = Datei nicht schreibbar, 2 = Eingabe falsch.
 """
@@ -52,7 +53,7 @@ ZIEL_LUFS = -20.0            # Lautheit der fertigen Musik (integriert)
 SPITZE_DB = -3.4             # Grenze für Spitzen inkl. Zwischenwerte (Reserve zu -3 dBFS)
 AUSBLENDEN = 1.5             # Sekunden Ausblende am Ende
 MIN_AUSKLANG = 1.6           # so lange klingt der Schlussakkord mindestens
-MIN_DAUER, MAX_DAUER = 0.1, 600.0  # Sekunden
+MIN_DAUER, MAX_DAUER = 0.1, 300.0  # Sekunden (ein Short hat höchstens 180 s)
 STANDARD_SEED = "rryum"
 NOTENNAMEN = ("C", "Cis", "D", "Es", "E", "F", "Fis", "G", "As", "A", "B", "H")
 MODI = {  # Tonleitern (Halbtöne über dem Grundton)
@@ -1461,33 +1462,33 @@ _K1 = ((1.53512485958697, -2.69169618940638, 1.19839281085285), (1.0, -1.6906592
 _K2 = ((1.0, -2.0, 1.0), (1.0, -1.99004745483398, 0.99007225036621))
 
 
-def _k_filter(x: np.ndarray) -> np.ndarray:
-    """K-Bewertung nach ITU-R BS.1770 (48 kHz), als Frequenzgang auf das ganze Signal."""
+def _k_energie(x: np.ndarray, block: int, hop: int) -> np.ndarray:
+    """Mittlere Energie nach K-Bewertung (ITU-R BS.1770, 48 kHz) in Blöcken, über die Kanäle summiert.
+    Das K-Filter wirkt als Frequenzgang auf das ganze Signal (Kanal für Kanal, spart Speicher)."""
+    x = np.asarray(x)
+    x = x[:, None] if x.ndim == 1 else x
     n = len(x)
+    if n == 0:
+        return np.zeros(0)
     nfft = _fft_laenge(n + RATE // 2)
     z = np.exp(-2j * np.pi * np.arange(nfft // 2 + 1) / nfft)
     h = np.ones_like(z)
     for b, a in (_K1, _K2):
         h *= (b[0] + b[1] * z + b[2] * z * z) / (a[0] + a[1] * z + a[2] * z * z)
-    return np.fft.irfft(np.fft.rfft(x, nfft, axis=0) * h[:, None], nfft, axis=0)[:n]
-
-
-def _block_energie(y: np.ndarray, block: int, hop: int) -> np.ndarray:
-    cs = np.concatenate([np.zeros((1, y.shape[1])), np.cumsum(y * y, axis=0)])
-    starts = np.arange(0, len(y) - block + 1, hop)
-    return ((cs[starts + block] - cs[starts]) / block).sum(axis=1)
+    block = min(block, n)
+    starts = np.arange(0, n - block + 1, hop)
+    summe = np.zeros(len(starts))
+    for k in range(x.shape[1]):
+        y = np.fft.irfft(np.fft.rfft(x[:, k].astype(np.float64), nfft) * h, nfft)[:n]
+        y *= y
+        cs = np.concatenate([[0.0], np.cumsum(y)])
+        summe += (cs[starts + block] - cs[starts]) / block
+    return summe
 
 
 def lautheit(x) -> float:
     """Integrierte Lautheit in LUFS (ITU-R BS.1770-4: K-Filter, 400-ms-Blöcke, absolutes + relatives Gate)."""
-    x = np.asarray(x, dtype=np.float64)
-    x = x[:, None] if x.ndim == 1 else x
-    y = _k_filter(x)
-    block, hop = int(0.4 * RATE), int(0.1 * RATE)
-    if len(y) < block:
-        z = np.array([(y * y).mean(axis=0).sum()])
-    else:
-        z = _block_energie(y, block, hop)
+    z = _k_energie(x, int(0.4 * RATE), int(0.1 * RATE))
     lk = -0.691 + 10 * np.log10(np.maximum(z, 1e-30))
     z = z[lk > -70]
     if not len(z):
@@ -1499,33 +1500,29 @@ def lautheit(x) -> float:
 
 def kurzzeit_lautheit(x, fenster: float = 3.0, schritt: float = 0.5) -> np.ndarray:
     """Lautheit (LUFS) in gleitenden Fenstern (Standard 3 s wie „short-term“), alle `schritt` Sekunden."""
-    x = np.asarray(x, dtype=np.float64)
-    x = x[:, None] if x.ndim == 1 else x
-    y = _k_filter(x)
-    block, hop = int(fenster * RATE), int(schritt * RATE)
-    if len(y) < block:
+    if len(x) < int(fenster * RATE):
         return np.array([])
-    return -0.691 + 10 * np.log10(np.maximum(_block_energie(y, block, hop), 1e-30))
+    return -0.691 + 10 * np.log10(np.maximum(_k_energie(x, int(fenster * RATE), int(schritt * RATE)), 1e-30))
 
 
-def _zwischenwerte(x: np.ndarray) -> list:
-    """Werte zwischen den Abtastpunkten (4-fach überabgetastet, Fenster-sinc mit 16 Stützstellen)."""
-    out = []
+def _spitzen_huelle(x: np.ndarray) -> np.ndarray:
+    """Betrag je Abtastpunkt inkl. der Werte dazwischen (4-fach überabgetastet, Fenster-sinc mit 16 Stützstellen),
+    Maximum über die Kanäle."""
+    x = np.asarray(x)
+    x = x[:, None] if x.ndim == 1 else x
+    huelle = np.abs(x).max(axis=1).astype(np.float64)
     j = np.arange(-7, 9)
     for phi in (0.25, 0.5, 0.75):
         c = np.sinc(phi - j) * (0.5 + 0.5 * np.cos(np.pi * (phi - j) / 8.5))
         c /= c.sum()
-        out.append(np.stack([np.convolve(x[:, k], c[::-1], mode="full")[8:8 + len(x)] for k in range(x.shape[1])],
-                            axis=1))
-    return out
+        for k in range(x.shape[1]):
+            np.maximum(huelle, np.abs(np.convolve(x[:, k], c[::-1], mode="full")[8:8 + len(x)]), out=huelle)
+    return huelle
 
 
 def echte_spitze(x) -> float:
     """Höchste Spitze in dBFS inkl. Zwischenwerten (wie „true peak“)."""
-    x = np.asarray(x, dtype=np.float64)
-    x = x[:, None] if x.ndim == 1 else x
-    s = max([np.abs(x).max()] + [np.abs(z).max() for z in _zwischenwerte(x)])
-    return 20 * math.log10(max(s, 1e-12))
+    return 20 * math.log10(max(float(_spitzen_huelle(x).max()), 1e-12))
 
 
 def _gleit_min(x: np.ndarray, w: int) -> np.ndarray:
@@ -1544,9 +1541,9 @@ def _gleit_min(x: np.ndarray, w: int) -> np.ndarray:
 
 def _begrenzer(x: np.ndarray, grenze: float) -> np.ndarray:
     """Weicher Spitzenbegrenzer mit Vorausschau: senkt nur kurz um die seltenen Spitzen herum ab."""
-    huelle = np.abs(x).max(axis=1)
-    for z in _zwischenwerte(x):
-        huelle = np.maximum(huelle, np.abs(z).max(axis=1))
+    huelle = _spitzen_huelle(x)
+    if huelle.max() <= grenze:
+        return x
     noetig = np.minimum(0.0, 20 * np.log10(grenze / np.maximum(huelle, 1e-12)))
     if noetig.min() >= 0:
         return x
@@ -1559,14 +1556,16 @@ def _begrenzer(x: np.ndarray, grenze: float) -> np.ndarray:
     g = np.minimum.accumulate(g - r * idx) + r * idx
     k = np.ones(h + 1) / (h + 1)   # Ecken runden (bleibt unter dem Nötigen, dank Halten)
     g = np.convolve(np.concatenate([np.full(h, g[0]), g, np.full(h, g[-1])]), k, mode="same")[h:h + len(g)]
-    return x * (10 ** (g / 20))[:, None]
+    x *= (10 ** (g / 20))[:, None]  # an Ort und Stelle (spart Speicher)
+    return x
 
 
 def _normalisieren(y: np.ndarray) -> np.ndarray:
+    """Auf ZIEL_LUFS bringen, Spitzen (inkl. Zwischenwerte) unter SPITZE_DB halten. Ändert y an Ort und Stelle."""
     lk = lautheit(y)
     if not math.isfinite(lk):
         return y
-    y = y * 10 ** ((ZIEL_LUFS - lk) / 20)
+    y *= 10 ** ((ZIEL_LUFS - lk) / 20)
     grenze = 10 ** (SPITZE_DB / 20)
     lauter = True
     for _ in range(4):
@@ -1575,7 +1574,7 @@ def _normalisieren(y: np.ndarray) -> np.ndarray:
         lauter = False
         if abs(korr) < 0.05:
             break
-        y = y * 10 ** (korr / 20)
+        y *= 10 ** (korr / 20)
         lauter = korr > 0
         if not lauter:
             break
@@ -1589,8 +1588,8 @@ def _rendern(p: Plan) -> np.ndarray:
     st = STIMMUNGEN[p.stimmung]
     n = int(round(p.dauer * RATE))
     synth = _Synth(st)
-    trocken = np.zeros((n, 2))
-    hall = np.zeros((n, 2))
+    trocken = np.zeros((n, 2), dtype=np.float32)  # float32 reicht zum Summieren (Rauschen um -140 dB)
+    hall = np.zeros((n, 2), dtype=np.float32)
     for note in p.noten:
         sig = synth.klang(note.instrument, note.ton, note.laenge)
         s0 = int(round(note.zeit * RATE))
@@ -1617,10 +1616,14 @@ def _rendern(p: Plan) -> np.ndarray:
     nfft = _fft_laenge(n + len(ir))
     eq = _eq_kurve(np.fft.rfftfreq(nfft, 1.0 / RATE))
     y = np.empty((n, 2))
-    for k in range(2):
-        spek = np.fft.rfft(trocken[:, k], nfft)
-        spek += np.fft.rfft(hall[:, k], nfft) * np.fft.rfft(ir[:, k], nfft) * (nass * 4.0)
-        y[:, k] = np.fft.irfft(spek * eq, nfft)[:n]
+    for k in range(2):  # Kanal für Kanal: Hall falten, Klang-EQ, zurück (spart Speicher)
+        nass_spek = np.fft.rfft(hall[:, k].astype(np.float64), nfft)
+        nass_spek *= np.fft.rfft(ir[:, k], nfft)
+        nass_spek *= nass * 4.0
+        nass_spek += np.fft.rfft(trocken[:, k].astype(np.float64), nfft)
+        nass_spek *= eq
+        y[:, k] = np.fft.irfft(nass_spek, nfft)[:n]
+        del nass_spek
     del trocken, hall
     # Ausblenden am Ende, ganz kurz einblenden am Anfang (kein Knacken)
     aus = min(int(AUSBLENDEN * RATE), int(0.6 * n))
@@ -1659,6 +1662,7 @@ FARBEN = {"melodie": (235, 92, 70), "doppel": (245, 170, 140), "bass": (70, 125,
           "akkord": (80, 175, 165), "arpeggio": (175, 125, 215), "glanz": (235, 200, 80)}
 TEIL_NAMEN = {"intro": "Vorspiel", "A": "A", "B": "B", "zwischen": "Zwischen", "anhang": "Anhang", "kurz": "kurz",
               "schluss": "Schluss"}
+TEIL_KURZ = {"intro": "V", "A": "A", "B": "B", "zwischen": "Z", "anhang": "+", "kurz": "K", "schluss": "S"}
 
 
 def _akkord_name(p: Plan, stufe: int) -> str:
@@ -1708,7 +1712,7 @@ def zeichne_bild(pfad, p: Plan, ton: np.ndarray):
     lk, sp = lautheit(ton), echte_spitze(ton)
     d.text((links, 8), f"Musik „{p.stimmung}“ · Seed „{p.seed}“ · {zahl_de(dauer, 2)} s", fill=(20, 20, 20),
            font=f_mittel)
-    teile = " ".join(TEIL_NAMEN[t.teil][0] if t.teil != "zwischen" else "Z" for t in p.takte)
+    teile = " ".join(TEIL_KURZ[t.teil] for t in p.takte)
     d.text((links, 30), f"{zahl_de(p.tempo)} BPM · {p.tonart} · {len(p.takte)} Takte ({teile}) · Melodie: "
                         f"{p.melodie_instrument} · {zahl_de(lk)} LUFS · Spitze {zahl_de(sp)} dBFS · Ausklang "
                         f"{zahl_de(p.ausklang)} s", fill=(60, 60, 60), font=f_klein)
@@ -1862,7 +1866,7 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if a.liste:
         for name, st in STIMMUNGEN.items():
-            print(f"{name:14s} {st['tempo'][0]}–{st['tempo'][1]} BPM  {st['text']}")
+            print(f"{name:14s} {st['tempo'][0]:>3}–{st['tempo'][1]:<3} BPM  {st['text']}")
         return 0
     if not a.stimmung or a.dauer is None or not (a.out or a.bild):
         ap.error("bitte --stimmung, --dauer und --out und/oder --bild angeben (oder --liste)")

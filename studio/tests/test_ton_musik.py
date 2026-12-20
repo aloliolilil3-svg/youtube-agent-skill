@@ -29,6 +29,7 @@ import numpy as np
 STUDIO = Path(__file__).resolve().parents[1]
 TON = STUDIO / "ton"
 SKRIPT = TON / "musik.py"
+sys.dont_write_bytecode = True  # kein __pycache__ in studio/ton
 sys.path.insert(0, str(TON))
 try:
     import musik
@@ -161,7 +162,7 @@ class MusikTest(unittest.TestCase):
             for _t, _s, _d, ton in p.melodie:  # Melodie im mittleren Bereich
                 self.assertTrue(57 <= ton <= 86, (p.stimmung, ton))
         self.assertGreater(gesamt, 500)
-        self.assertGreaterEqual(treffer / gesamt, 0.95)
+        self.assertGreaterEqual(treffer / gesamt, 0.98)
 
     def test_phrasen_schluss_und_motiv(self):
         for p in self.plaene():
@@ -305,7 +306,7 @@ class MusikTest(unittest.TestCase):
 
     def test_falsche_eingaben(self):
         for stimmung, dauer in (("rock", 10), ("", 10), ("froehlich", 0), ("froehlich", -1),
-                                ("froehlich", float("nan")), ("froehlich", 601), ("froehlich", "10")):
+                                ("froehlich", float("nan")), ("froehlich", 301), ("froehlich", "10")):
             with self.subTest(stimmung=stimmung, dauer=dauer):
                 with self.assertRaises(ValueError):
                     musik.erzeuge_musik(stimmung, dauer, "x")
