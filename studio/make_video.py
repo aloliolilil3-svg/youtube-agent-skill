@@ -334,12 +334,13 @@ EMOJI_PARTS = re.compile("[\ufe00-\ufe0f\u20e3\u200d\U000e0000-\U000e01ef]")  # 
 
 
 def caption_word(token: str) -> str:
-    """Ein Wort für die Untertitel: ohne Satzzeichen am Rand, ohne Emojis; Apostroph/Bindestrich im Wort bleiben."""
+    """Ein Wort für die Untertitel: ohne Satzzeichen am Rand, ohne Emojis; Apostroph/Bindestrich im Wort bleiben.
+    Der gerade Apostroph wird zum typografischen (don't → don’t), damit ein englisches Video nicht beide mischt."""
     token = EMOJI_PARTS.sub("", token)
     kept = "".join(c for c in token if unicodedata.category(c)[0] in "LNMP" and c not in "\\{}")
     start = next((i for i, c in enumerate(kept) if unicodedata.category(c)[0] in "LN"), len(kept))
     end = next((i for i in range(len(kept) - 1, -1, -1) if unicodedata.category(kept[i])[0] in "LNM"), -1)
-    return kept[start:end + 1]
+    return kept[start:end + 1].replace("'", "\u2019")
 
 
 def caption_words(timings: dict) -> list[tuple[float, float, str]]:

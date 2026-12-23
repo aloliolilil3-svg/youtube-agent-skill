@@ -411,13 +411,17 @@ class Ohr:
     """Spracherkennung faster-whisper small.en (int8, CPU) – wie im Stimmen-Vergleich."""
 
     def __init__(self, modell, threads=4):
+        import numpy as np
         from faster_whisper import WhisperModel
-        from faster_whisper.audio import decode_audio
-        self.decode = decode_audio
+        self.np = np
         self.model = WhisperModel(modell, device="cpu", compute_type="int8", cpu_threads=threads)
 
     def hoeren(self, wav_path) -> str:
-        audio = self.decode(wav_path, sampling_rate=16000)
+        # 16 kHz mit ffmpeg wie im Stimmen-Vergleich (faster_whisper.decode_audio passt nicht zu PyAV 19)
+        import subprocess
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", wav_path, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                             stdin=subprocess.DEVNULL, capture_output=True, check=True).stdout
+        audio = self.np.frombuffer(pcm, dtype="<f4").copy()
         segs, _ = self.model.transcribe(audio, language="en", beam_size=5, condition_on_previous_text=False,
                                         vad_filter=False, temperature=0.0)
         return " ".join(s.text.strip() for s in segs).strip()

@@ -1,9 +1,9 @@
 {
  "format": "rryum-drehbuch/1",
- "titel": "Jack Can Stop Time – But Every Time He Gets Older",
+ "titel": "Jack Can Stop Time – But It Makes Him Older",
  "geschichte": "en/012-zauberuhr",
  "zufall": 1212,
- "notizen": "Englische Fassung von 012 (Wunsch des Besitzers 20.12.2026: alle Videos auf Englisch, gefühlvolle KI-Stimme). Gleiche 27 Sätze in gleicher Reihenfolge wie die deutsche Geschichte – die Satz-Anker gelten weiter, Wort-Anker auf die englischen Wörter. Schrift im Bild englisch: CLOCKS (Ladenschild), CLOCKMAKER (Werkstatt), EMERGENCIES ONLY (Gravur im Deckel), DUCK POND (Parkschild); ECKHAUSEN auf dem Zifferblatt ist ein Name. Figuren wie im deutschen Drehbuch: Jack (gelber Kapuzenpulli, schwarze Hose, eigene braune Strubbelfrisur), Emma (lila Kapuzenpulli mit Herz, braune Zöpfe), der Uhrmacher (langer brauner Mantel, Weste, Brille, Kinnbart). Die Uhr hält Jack immer in der linken Hand (der Stock des alten Jack ist rechts). Altern kinderfreundlich: graue Strähne (S09), grauer Bart (S11), uralter Opa mit Stock (S17–S24), nie gruselig. Keine Musik im Film – eigene Geräusche (X1), Ticken im Takt der Uhr über 012-zauberuhr.toene.json. Gebaut aus der Vorlage filme/012/en/werkzeug/vorlage.json (Werte \"@Anker\" = Filmsekunden aus den Satzzeiten). Absolute Sekunden (aus den Satz-Ankern der Stimme berechnet – nach einer neuen Stimme neu berechnen): Szene 2: requisiten[1].stopp = S06+0.05 → 9.749; Szene 2: requisiten[1].weiter = S09+0.05 → 15.049; Szene 2: effekte[0].stopp = S06+0.05 → 9.749; Szene 2: effekte[0].weiter = S09+0.05 → 15.049; Szene 4: requisiten[0].stopp = S15 → 28.211; Szene 4: requisiten[0].weiter = S18 → 34.3; Szene 4: effekte[1].weiter = S18 → 34.3.",
+ "notizen": "Englische Fassung von 012 (Wunsch des Besitzers 20.12.2026: alle Videos auf Englisch, gefühlvolle KI-Stimme). Gleiche 27 Sätze in gleicher Reihenfolge wie die deutsche Geschichte – die Satz-Anker gelten weiter, Wort-Anker auf die englischen Wörter. Schrift im Bild englisch: CLOCKS (Ladenschild), CLOCKMAKER (Werkstatt), EMERGENCIES ONLY (Gravur im Deckel), DUCK POND (Parkschild); ECKHAUSEN auf dem Zifferblatt ist ein Name. Figuren wie im deutschen Drehbuch: Jack (gelber Kapuzenpulli, schwarze Hose, eigene braune Strubbelfrisur), Emma (lila Kapuzenpulli mit Herz, braune Zöpfe), der Uhrmacher (langer brauner Mantel, Weste, Brille, Kinnbart). Die Uhr hält Jack immer in der linken Hand (der Stock des alten Jack ist rechts). Altern kinderfreundlich: graue Strähne (S09), grauer Bart (S11), uralter Opa mit Stock (S17–S24), nie gruselig. Licht draußen „regenwetter“ (012_licht.js): grauer Regentag, aber Hautfarben und Jacks gelber Pulli bleiben farbig (bei „sturm“ wurden Gesichter grau und der Pulli oliv). Umarmung S22 mit „kuscheln“ (012_kuscheln.js): Emmas Gesicht zur Kamera. Keine Musik im Film – eigene Geräusche (X1), Ticken im Takt der Uhr über 012-zauberuhr.toene.json. Gebaut aus der Vorlage filme/012/en/werkzeug/vorlage.json (Werte \"@Anker\" = Filmsekunden aus den Satzzeiten). Absolute Sekunden (aus den Satz-Ankern der Stimme berechnet – nach einer neuen Stimme neu berechnen): Szene 2: requisiten[1].stopp = S06+0.05 → 12.344; Szene 2: requisiten[1].weiter = S09+0.05 → 18.356; Szene 2: effekte[0].stopp = S06+0.05 → 12.344; Szene 2: effekte[0].weiter = S09+0.05 → 18.356; Szene 4: requisiten[0].stopp = S15 → 31.523; Szene 4: requisiten[0].weiter = S18 → 39.316; Szene 4: effekte[1].weiter = S18 → 39.316.",
  "figuren": {
   "jack": {
    "name": "Jack",
@@ -84,7 +84,7 @@
    "id": "hook",
    "notiz": "S01 „This watch can stop time.“ – erstes Bild: die goldene Taschenuhr mit dem Herz auf dem Deckel (fairer Hinweis für S23) groß im Regen; Jack drückt die Krone (Klick bei 0.6 s), Goldblitz, die Tropfen bleiben in der Luft stehen. S02 „But every click makes you older.“ – Blick in die Zukunft: Jacks staunendes Gesicht zwischen hängenden Tropfen, Weißblitz auf „makes“, er altert im Goldglitzer zum Opa mit Rauschebart.",
    "ort": "strasse_vorstadt",
-   "licht": "sturm",
+   "licht": "regenwetter",
    "figuren": {
     "jack": {
      "pos": [
@@ -213,7 +213,7 @@
   {
    "id": "laden",
    "von": "S03-0.05",
-   "notiz": "S03 „A mysterious clockmaker gives it to Jack.“ – Werkstatt voller tickender Uhren (Schild CLOCKMAKER), der Uhrmacher reicht Jack die goldene Uhr über die Theke. S04 „Only for emergencies, he whispers.“ – er flüstert mit erhobenem Finger und verschwindet in Goldstaub.",
+   "notiz": "S03 „A mysterious clockmaker gives it to Jack.“ – Werkstatt voller tickender Uhren (Schild CLOCKMAKER), der Uhrmacher reicht Jack die goldene Uhr über die Theke. S04 „Emergencies only, he whispers.“ – er flüstert mit erhobenem Finger und verschwindet in Goldstaub.",
    "ort": {
     "name": "uhrmacherwerkstatt",
     "standuhr": false
@@ -398,9 +398,9 @@
   {
    "id": "strasse",
    "von": "S05-0.05",
-   "notiz": "S05 „Of course, Jack clicks it right away.“ – Jack grinst frech und hebt die Uhr. S06 „Click.“ – Weißblitz, Detail. S07 „The whole town freezes, even the rain.“ – Leute mitten im Schritt, ein Mann im Sprung über der Pfütze, ein Hund mit Tropfenkranz, Regen hängt in der Luft – nur Jack bewegt sich. S08 „Jack strolls through the raindrops, totally dry.“ – er spaziert durch die Tropfen und stupst einen an. S09 „Click, and Jack has a gray streak.“ – Klick, alles läuft weiter (der Springer platscht in die Pfütze), Jack hat eine weiße Strähne.",
+   "notiz": "S05 „Of course, Jack clicks it right away.“ – Jack grinst frech und hebt die Uhr. S06 „Click!“ – Weißblitz, Detail. S07 „The whole town freezes, even the rain!“ – Leute mitten im Schritt, ein Mann im Sprung über der Pfütze, ein Hund mit Tropfenkranz, Regen hängt in der Luft – nur Jack bewegt sich. S08 „Jack strolls through the raindrops, totally dry.“ – er spaziert durch die Tropfen und stupst einen an. S09 „Click, and Jack has a gray streak.“ – Klick, alles läuft weiter (der Springer platscht in die Pfütze), Jack hat eine weiße Strähne.",
    "ort": "strasse_vorstadt",
-   "licht": "sturm",
+   "licht": "regenwetter",
    "figuren": {
     "jack": {
      "pos": [
@@ -433,8 +433,8 @@
      "breite": 16,
      "tiefe": 2,
      "anzahl": 9,
-     "stopp": 9.749,
-     "weiter": 15.049
+     "stopp": 12.344,
+     "weiter": 18.356
     },
     {
      "id": "schild1",
@@ -542,8 +542,8 @@
      "typ": "regen_steht",
      "von": "S05-0.05",
      "bis": "S10-0.05",
-     "stopp": 9.749,
-     "weiter": 15.049,
+     "stopp": 12.344,
+     "weiter": 18.356,
      "an": "jack"
     },
     {
@@ -686,7 +686,7 @@
   {
    "id": "zimmer",
    "von": "S10-0.05",
-   "notiz": "S10 „Next morning, he stops time to sleep in.“ – der Wecker klingelt, Jack drückt im Bett die Uhr und schläft weiter (Zzz). S11 „He wakes up with a gray beard.“ – grauer Bart, Schreck. S12 „His little sister Emma wants one too.“ – Emma staunt über den Bart – und hat sich einen aus Watte gemacht.",
+   "notiz": "S10 „Next morning, he stops time to sleep in.“ – der Wecker klingelt, Jack drückt im Bett die Uhr und schläft weiter (Zzz). S11 „He wakes up with a gray beard!“ – grauer Bart, Schreck. S12 „His little sister Emma wants one too.“ – Emma staunt über den Bart – und hat sich einen aus Watte gemacht.",
    "ort": {
     "name": "kinderzimmer",
     "geburtstag": false,
@@ -925,12 +925,12 @@
   {
    "id": "park",
    "von": "S13-0.05",
-   "notiz": "S13 „In the park, a branch snaps above Emma.“ – Sturm im Park, Emma unter dem großen Baum, der Ast knackt. S14 „Jack knows what it will cost him.“ – Jack (grauer Bart) entschlossen. S15 „He clicks it anyway.“ – Goldwelle, alles erstarrt. S16 „The branch hangs frozen above Emma's pigtails.“ S17 „Jack pulls Emma away, getting older with every step.“ S18 „Click, and the branch crashes into the grass.“ S19 „Emma is safe and sound.“ S20 „In front of her stands a super old grandpa with a cane.“ S21 „He's wearing Jack's yellow hoodie.“ S22 „Emma hugs him as tight as she can.“ S23 „Then the heart on the watch lights up.“ S24 „The watch hands spin backwards.“ S25 „Jack is Jack again.“ S26 „Now Emma wants to click it too.“ S27 „Not until you're eighty, says Jack.“ – Jack zwinkert; hinten am Teich zwinkert der Uhrmacher und verschwindet im Goldstaub.",
+   "notiz": "S13 „In the park, a branch snaps above Emma.“ – Sturm im Park, Emma unter dem großen Baum, der Ast knackt. S14 „Jack knows the price.“ – Jack (grauer Bart) entschlossen. S15 „He clicks it anyway.“ – Goldwelle, alles erstarrt. S16 „The branch hangs frozen above Emma's pigtails.“ S17 „Jack pulls her away, older with every step.“ S18 „Click, and the branch crashes down.“ S19 „Emma is safe.“ S20 „She sees a super old man with a cane.“ S21 „He's wearing Jack's yellow hoodie.“ S22 „Emma hugs him as tight as she can.“ S23 „The heart on the watch lights up.“ S24 „The watch hands spin backwards.“ S25 „Jack is Jack again!“ S26 „Now Emma wants a turn.“ S27 „Not until you're eighty, says Jack.“ – Jack zwinkert; hinten zwischen beiden zwinkert der Uhrmacher und verschwindet im Goldstaub.",
    "ort": {
     "name": "park"
    },
    "licht": {
-    "stimmung": "sturm",
+    "stimmung": "regenwetter",
     "wechsel": [
      {
       "zu": "sonnenuntergang",
@@ -978,8 +978,8 @@
       0,
       6.5
      ],
-     "stopp": 28.211,
-     "weiter": 34.3,
+     "stopp": 31.523,
+     "weiter": 39.316,
      "wind": 0.9
     },
     {
@@ -998,10 +998,10 @@
      "radius": 0.065,
      "gravur": "EMERGENCIES ONLY",
      "an": "jack.hand_links",
-     "richtung": 90,
+     "richtung": 60,
      "offen": 0,
      "von": "S23-0.05",
-     "notiz": "dieselbe Uhr, um 90° gedreht: so zeigt der Deckel mit dem Herz in der Umarmung zur Kamera"
+     "notiz": "dieselbe Uhr, um 60° gedreht: so sieht man in der Nahaufnahme S23/S24 das ganze leuchtende Herz und das Zifferblatt neben der Hand (bei 90° verdeckte die Hand die Hälfte)"
     }
    ],
    "texte": [
@@ -1206,11 +1206,12 @@
     },
     {
      "wer": "emma",
-     "was": "umarmen",
+     "was": "kuscheln",
      "ziel": "jack",
      "von": "S22",
      "bis": "S25-0.05",
-     "notiz": "Emma drückt ihn – Jack steht gerührt da, die Uhr hängt sichtbar in seiner linken Hand"
+     "notiz": "Emma drückt ihn und legt die Wange an: ihr Kopf dreht sich zur Kamera, man sieht ihr gerührtes Gesicht (bei „umarmen“ im Profil sah man kein Gesicht). Die Uhr hängt in Jacks linker Hand.",
+     "seite": "links"
     },
     {
      "wer": "jack",
@@ -1386,7 +1387,7 @@
      "art": "fallen",
      "von": "S15-0.45",
      "bis": "S15",
-     "weiter": 34.3,
+     "weiter": 39.316,
      "ziel_hoehe": 1.62
     },
     {
@@ -1655,10 +1656,11 @@
      "kamera": {
       "preset": "amerikanisch",
       "ziel": "jack",
-      "bewegung": "leicht_ran",
-      "bild_y": 0.25
+      "winkel": 12,
+      "hoehe": -0.3,
+      "bewegung": "ranfahren"
      },
-     "notiz": "aus Emmas Augenhöhe: vor ihr steht ein uralter Opa mit Stock (ganz zu sehen)"
+     "notiz": "aus Emmas Augenhöhe, fast von vorn (Emmas Schulter am Bildrand): vor ihr steht ein uralter Mann mit Stock – ganz zu sehen, Gesicht lesbar"
     },
     {
      "von": "S21-0.05",
