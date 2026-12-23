@@ -50,8 +50,8 @@
   realistische Anatomie): braucht die volle Higgsfield-Verbindung – bis dahin vorbereiten (Stimme, Szenen-Prompts,
   Schnitt-Werkzeug mit 2–5-Wort-Untertiteln). Credits erst nach Freigabe des Besitzers (Budget pro Video erfragen).
 
-- **PAUSE (Wochen-Limit) bis 25.12. 13:00 UTC** – danach automatisch weiter (einmaliger Auftrag 25.12. 13:20 UTC):
-  englische Stimme + 008–011/Anime auf Englisch, dann 012 und 013 auf Englisch.
+- **Seit 23.12. 06:00 UTC wieder in Arbeit:** englische Stimme + 008–011/Anime auf Englisch, 012 und 013 auf Englisch;
+  danach die neuen Kategorien (`gehirn/aufgaben-abgleich.md` Abschnitt 4).
 
 - **Aufgabenliste des Besitzers (23.12.)** wörtlich in `gehirn/aufgaben-besitzer.md`, abgeglichen in
   `gehirn/aufgaben-abgleich.md`: 7 Kategorien, tägliche Viral-Recherche (72 h), Masterprompts + 30-s-Prompts,
