@@ -572,9 +572,9 @@
    "figuren": {
     "k1p": {
      "pos": [
-      -1.05,
+      -0.98,
       0,
-      1.3
+      1.2
      ],
      "ausdruck": "besorgt",
      "richtung": 8
@@ -590,9 +590,9 @@
     },
     "k3p": {
      "pos": [
-      0.85,
+      0.76,
       0,
-      1.3
+      1.2
      ],
      "ausdruck": "schaut_rechts",
      "richtung": -8
@@ -622,16 +622,16 @@
     {
      "kamera": {
       "pos": [
-       -0.55,
-       1.05,
-       4.2
+       -0.4,
+       1.15,
+       5.9
       ],
       "blick": [
-       -0.25,
-       1.05,
+       -0.12,
+       1.2,
        1.3
       ],
-      "fov": 42,
+      "fov": 46,
       "bewegung": "fahrt_rechts"
      }
     }
@@ -750,13 +750,13 @@
       2.1
      ],
      "farbe": "#3f8fe0",
-     "groesse": 1.5
+     "groesse": 1.3
     },
     {
      "id": "v2",
      "typ": "pfeifvogel",
      "pos": [
-      -2.32,
+      -2.28,
       1.86,
       2.32
      ],
@@ -783,16 +783,16 @@
     {
      "kamera": {
       "pos": [
-       -1.75,
-       2.45,
-       4.35
+       -1.7,
+       2.5,
+       5.1
       ],
       "blick": [
-       -2.6,
-       2.5,
+       -2.5,
+       2.6,
        2.1
       ],
-      "fov": 40,
+      "fov": 42,
       "bewegung": "leicht_ran"
      }
     }
@@ -860,13 +860,13 @@
     {
      "kamera": {
       "pos": [
-       -0.95,
-       0.9,
-       5.0
+       -0.5,
+       0.95,
+       5.9
       ],
       "blick": [
-       0.35,
-       2.2,
+       0.1,
+       2.3,
        -6
       ],
       "fov": 54,
@@ -996,21 +996,6 @@
      "radius": 7
     }
    ],
-   "effekte": [
-    {
-     "typ": "rauch",
-     "von": "S03.ende+0.12",
-     "dauer": 1.16,
-     "pos": [
-      0,
-      0.2,
-      -8.4
-     ],
-     "anzahl": 20,
-     "staerke": 0.8,
-     "farbe": "#3a2a5a"
-    }
-   ],
    "einstellungen": [
     {
      "kamera": {
@@ -1071,16 +1056,6 @@
      "balkenfarbe": "#ff4a7a",
      "bild_y": 0.14,
      "breite": 0.9
-    },
-    {
-     "typ": "wind",
-     "von": "S04-0.1",
-     "dauer": 1.9,
-     "pos": [
-      0,
-      1.5,
-      1.5
-     ]
     }
    ],
    "einstellungen": [
@@ -1089,11 +1064,11 @@
       "pos": [
        0.75,
        0.35,
-       4.7
+       4.9
       ],
       "blick": [
        0,
-       2.95,
+       2.75,
        -0.6
       ],
       "fov": 54,
@@ -1150,7 +1125,8 @@
      "was": "zugreifen",
      "von": "S05-0.1",
      "dauer": 1.5,
-     "hoehe": -0.8
+     "hoehe": -0.8,
+     "ausdruck": "leer"
     },
     {
      "wer": "tom",
@@ -1176,7 +1152,8 @@
       2.0
      ],
      "anzahl": 14,
-     "staerke": 1.0
+     "staerke": 1.0,
+     "farbe": "#2a2040"
     }
    ],
    "einstellungen": [
@@ -1235,9 +1212,9 @@
      ],
      "radius": 0.55,
      "hoehe": 9,
-     "helligkeit": 0.35,
+     "helligkeit": 0.3,
      "farbe": "#cfd6ff",
-     "licht": 1.4,
+     "licht": 1.2,
      "aufbau": 0.05
     }
    ],
@@ -1246,15 +1223,15 @@
      "kamera": {
       "pos": [
        0.28,
-       0.5,
-       3.5
+       0.62,
+       4.5
       ],
       "blick": [
-       0,
-       0.12,
+       0.04,
+       0.16,
        2.2
       ],
-      "fov": 36,
+      "fov": 38,
       "bewegung": "leicht_ran"
      }
     }
@@ -1270,17 +1247,7 @@
     "uhrzeit": 10.5
    },
    "licht": "schreckdunkel",
-   "figuren": {
-    "pf": {
-     "pos": [
-      -0.28,
-      0,
-      1.15
-     ],
-     "ausdruck": "leer",
-     "richtung": 8
-    }
-   },
+   "figuren": {},
    "requisiten": [
     {
      "id": "sch",
@@ -1293,19 +1260,51 @@
      "farbe": "#e0403a",
      "offen": 1,
      "groesse": 1.2
-    }
-   ],
-   "aktionen": [
+    },
     {
-     "wer": "pf",
-     "was": "gebeugt",
-     "von": "S06-0.12",
-     "dauer": 2.0,
-     "tiefe": 1.55,
-     "haende": "boden"
+     "id": "hand",
+     "typ": "langhand",
+     "pos": [
+      1.15,
+      1.9,
+      2.3
+     ]
     }
    ],
    "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "hand",
+     "von": "S06-0.12",
+     "dauer": 0.62,
+     "nach": [
+      0.66,
+      0.2,
+      2.36
+     ],
+     "ausrichten": false,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "hand",
+     "von": "S06~neat+0.02",
+     "dauer": 0.42,
+     "nach": [
+      0.34,
+      0.2,
+      2.28
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "hand",
+     "von": "S06-0.1",
+     "dauer": 0.5,
+     "weit": 0.35,
+     "federn": false
+    },
     {
      "typ": "oeffnen",
      "requisit": "sch",
@@ -1320,15 +1319,15 @@
      "von": "S06-0.15",
      "dauer": 1.64,
      "pos": [
-      0,
+      0.1,
       0,
       2.2
      ],
-     "radius": 0.55,
+     "radius": 0.75,
      "hoehe": 9,
-     "helligkeit": 0.3,
+     "helligkeit": 0.28,
      "farbe": "#cfd6ff",
-     "licht": 1.4,
+     "licht": 1.3,
      "aufbau": 0.05
     }
    ],
@@ -1337,13 +1336,13 @@
      "kamera": {
       "pos": [
        0.35,
-       0.6,
-       3.9
+       0.62,
+       4.6
       ],
       "blick": [
-       -0.05,
+       0.14,
        0.42,
-       2.0
+       2.2
       ],
       "fov": 40,
       "bewegung": "leicht_ran"
@@ -1364,9 +1363,9 @@
    "figuren": {
     "frau": {
      "pos": [
-      1.35,
+      1.15,
       0,
-      0.5
+      0.3
      ],
      "ausdruck": "traurig_traene",
      "richtung": -10
@@ -1387,7 +1386,7 @@
      "id": "s0",
      "typ": "schuhpaar",
      "pos": [
-      -2.0,
+      -1.75,
       0.03,
       1.7
      ],
@@ -1398,7 +1397,7 @@
      "id": "s1",
      "typ": "schuhpaar",
      "pos": [
-      -1.38,
+      -1.15,
       0.03,
       1.7
      ],
@@ -1409,7 +1408,7 @@
      "id": "s2",
      "typ": "schuhpaar",
      "pos": [
-      -0.76,
+      -0.55,
       0.03,
       1.7
      ],
@@ -1420,7 +1419,7 @@
      "id": "s3",
      "typ": "schuhpaar",
      "pos": [
-      -0.14000000000000012,
+      0.04999999999999982,
       0.03,
       1.7
      ],
@@ -1431,7 +1430,7 @@
      "id": "s4",
      "typ": "schuhpaar",
      "pos": [
-      0.48,
+      0.6499999999999999,
       0.03,
       1.7
      ],
@@ -1442,7 +1441,7 @@
      "id": "s5",
      "typ": "schuhpaar",
      "pos": [
-      1.1,
+      1.25,
       0.03,
       1.7
      ],
@@ -1454,26 +1453,26 @@
     {
      "kamera": {
       "pos": [
-       -1.7,
-       0.75,
-       4.3
+       -1.5,
+       0.8,
+       5.6
       ],
       "blick": [
-       -1.2,
-       0.35,
+       -0.95,
+       0.55,
        1.6
       ],
       "pos_ende": [
-       0.3,
-       0.95,
-       4.6
+       0.1,
+       1.0,
+       6.0
       ],
       "blick_ende": [
-       0.6,
-       0.75,
+       0.2,
+       0.95,
        1.2
       ],
-      "fov": 42
+      "fov": 46
      }
     }
    ]
@@ -1537,12 +1536,12 @@
     {
      "kamera": {
       "pos": [
-       0.25,
+       0.2,
        1.55,
-       5.3
+       8.2
       ],
       "blick": [
-       0.15,
+       0.08,
        1.65,
        0.8
       ],
@@ -1606,14 +1605,14 @@
     {
      "kamera": {
       "pos": [
-       0.05,
+       -0.3,
        1.75,
-       3.9
+       6.9
       ],
       "blick": [
-       -0.1,
-       1.78,
-       0.8
+       -0.42,
+       1.72,
+       0.7
       ],
       "fov": 42,
       "bewegung": "leicht_ran"
@@ -1667,16 +1666,16 @@
     {
      "kamera": {
       "pos": [
-       -0.35,
-       1.85,
-       3.3
+       -0.4,
+       1.8,
+       6.4
       ],
       "blick": [
-       -0.5,
-       1.8,
-       0.8
+       -0.52,
+       1.68,
+       0.7
       ],
-      "fov": 40,
+      "fov": 42,
       "bewegung": "leicht_ran"
      }
     }
@@ -1693,12 +1692,12 @@
    "figuren": {
     "k1p": {
      "pos": [
-      -2.88,
+      -2.75,
       0,
       1.62
      ],
      "ausdruck": "panik",
-     "richtung": 20
+     "richtung": 14
     },
     "k2p": {
      "pos": [
@@ -1746,16 +1745,16 @@
     {
      "kamera": {
       "pos": [
-       -1.55,
+       -1.8,
        1.15,
-       5.0
+       6.2
       ],
       "blick": [
-       -2.25,
-       1.1,
+       -2.2,
+       1.2,
        1.8
       ],
-      "fov": 44,
+      "fov": 46,
       "bewegung": "schnell_ran"
      }
     }
@@ -1915,7 +1914,8 @@
      "von": "S11~right+0.02",
      "dauer": 2.4,
      "tiefe": 0.75,
-     "nicken": -0.55
+     "nicken": -0.55,
+     "ausdruck": "leer"
     },
     {
      "wer": "nina_p",
@@ -1950,14 +1950,14 @@
       "pos": [
        0.05,
        1.5,
-       5.2
+       6.3
       ],
       "blick": [
-       0.05,
-       1.85,
+       0.08,
+       2.05,
        1.9
       ],
-      "fov": 44,
+      "fov": 46,
       "bewegung": "ranfahren"
      }
     }
@@ -1973,35 +1973,14 @@
    "figuren": {
     "nina_p": {
      "pos": [
-      -0.35,
+      -1.5,
       0,
-      0.95
+      -0.35
      ],
      "ausdruck": "stolz",
-     "richtung": 8
+     "richtung": 5
     }
    },
-   "requisiten": [
-    {
-     "id": "kes",
-     "typ": "pfeifkessel",
-     "pos": [
-      0.5,
-      0.76,
-      0.42
-     ]
-    },
-    {
-     "id": "v1",
-     "typ": "pfeifvogel",
-     "pos": [
-      0.95,
-      0.76,
-      0.5
-     ],
-     "groesse": 1.2
-    }
-   ],
    "aktionen": [
     {
      "wer": "nina_p",
@@ -2032,16 +2011,16 @@
     {
      "kamera": {
       "pos": [
-       0.1,
-       1.35,
-       3.4
+       -1.35,
+       1.4,
+       2.62
       ],
       "blick": [
-       0.0,
+       -1.47,
        1.35,
-       0.8
+       -0.35
       ],
-      "fov": 46,
+      "fov": 52,
       "bewegung": "leicht_ran"
      }
     }
@@ -2057,18 +2036,18 @@
    "figuren": {
     "susie_v": {
      "pos": [
-      -0.5,
+      -1.5,
       0,
-      1.1
+      -0.4
      ],
      "ausdruck": "zahngrinsen",
      "richtung": 4
     },
     "susie": {
      "pos": [
-      -0.5,
+      -1.5,
       0,
-      1.1
+      -0.4
      ],
      "ausdruck": "zahngrinsen",
      "richtung": 4,
@@ -2121,16 +2100,16 @@
     {
      "kamera": {
       "pos": [
-       -0.35,
-       1.2,
-       3.4
+       -1.4,
+       1.25,
+       2.6
       ],
       "blick": [
-       -0.5,
+       -1.5,
        1.08,
-       1.1
+       -0.4
       ],
-      "fov": 40,
+      "fov": 44,
       "bewegung": "leicht_ran"
      }
     },
@@ -2138,16 +2117,16 @@
      "von": "S13~lost-0.05",
      "kamera": {
       "pos": [
-       -0.45,
-       1.12,
-       2.45
+       -1.46,
+       1.15,
+       1.6
       ],
       "blick": [
-       -0.5,
-       1.06,
-       1.1
+       -1.5,
+       1.12,
+       -0.4
       ],
-      "fov": 36,
+      "fov": 38,
       "bewegung": "schnell_ran"
      }
     }
@@ -2163,30 +2142,30 @@
    "figuren": {
     "susie": {
      "pos": [
-      -0.35,
+      -1.42,
       0,
-      1.35
+      -0.1
      ],
      "ausdruck": "freude",
-     "richtung": 6
+     "richtung": 4
     },
     "oma": {
      "pos": [
-      0.95,
+      -0.82,
       0,
-      -0.1
+      -1.2
      ],
      "ausdruck": "neutral",
      "richtung": -10
     },
     "nina_p": {
      "pos": [
-      -1.3,
+      -2.1,
       0,
-      0.35
+      -1.05
      ],
      "ausdruck": "neutral",
-     "richtung": 20
+     "richtung": 15
     }
    },
    "aktionen": [
@@ -2249,9 +2228,9 @@
      "farbe": "#ff8ac0",
      "dicke": 0.06,
      "zu": [
-      0.35,
-      1.4,
-      4.6
+      -1.42,
+      1.35,
+      2.5
      ]
     },
     {
@@ -2264,16 +2243,16 @@
     {
      "kamera": {
       "pos": [
-       0.05,
-       1.3,
-       4.0
+       -1.42,
+       1.4,
+       2.62
       ],
       "blick": [
-       -0.15,
-       1.2,
-       0.6
+       -1.44,
+       1.25,
+       -0.5
       ],
-      "fov": 46,
+      "fov": 54,
       "bewegung": "leicht_ran"
      }
     },
@@ -2281,16 +2260,16 @@
      "von": "S14.ende+0.25",
      "kamera": {
       "pos": [
-       -0.2,
-       1.2,
-       3.1
+       -1.38,
+       1.25,
+       2.1
       ],
       "blick": [
-       -0.33,
-       1.1,
-       1.35
+       -1.42,
+       1.12,
+       -0.1
       ],
-      "fov": 38,
+      "fov": 40,
       "bewegung": "schnell_ran"
      }
     }
@@ -2306,18 +2285,18 @@
    "figuren": {
     "susie_p": {
      "pos": [
-      -0.3,
+      -1.45,
       0,
-      1.3
+      -0.45
      ],
      "ausdruck": "neutral",
      "richtung": 5
     },
     "oma": {
      "pos": [
-      1.1,
+      -0.85,
       0,
-      -0.2
+      -1.35
      ],
      "ausdruck": "neutral",
      "richtung": -10
@@ -2328,26 +2307,26 @@
      "id": "t1",
      "typ": "schild",
      "pos": [
-      0.42,
+      -1.42,
       0,
-      1.75
+      0.0
      ],
      "text": "DAY 1: FINE",
-     "breite": 1.0,
-     "hoehe": 0.62,
+     "breite": 1.15,
+     "hoehe": 0.4,
      "bis": "S15~whole"
     },
     {
      "id": "t4",
      "typ": "schild",
      "pos": [
-      0.42,
+      -1.42,
       0,
-      1.75
+      0.0
      ],
      "text": "DAY 4: HUNGRY",
-     "breite": 1.0,
-     "hoehe": 0.62,
+     "breite": 1.15,
+     "hoehe": 0.4,
      "von": "S15~whole",
      "bis": "S15~say-0.25"
     },
@@ -2355,13 +2334,13 @@
      "id": "t7",
      "typ": "schild",
      "pos": [
-      0.42,
+      -1.42,
       0,
-      1.75
+      0.0
      ],
      "text": "DAY 7: HELP",
-     "breite": 1.0,
-     "hoehe": 0.62,
+     "breite": 1.15,
+     "hoehe": 0.4,
      "von": "S15~say-0.25"
     }
    ],
@@ -2381,16 +2360,16 @@
     {
      "kamera": {
       "pos": [
-       0.1,
-       1.2,
-       3.9
+       -1.35,
+       1.25,
+       2.62
       ],
       "blick": [
-       0.02,
-       1.1,
-       1.2
+       -1.4,
+       1.05,
+       -0.4
       ],
-      "fov": 42,
+      "fov": 50,
       "bewegung": "leicht_ran"
      }
     }
@@ -2451,30 +2430,20 @@
    },
    "licht": "innen_nacht",
    "figuren": {
-    "susie_v": {
-     "pos": [
-      -0.62,
-      0,
-      0.75
-     ],
-     "ausdruck": "freude",
-     "richtung": 90,
-     "sichtbar": false
-    },
     "susie": {
      "pos": [
-      -0.55,
+      -0.5,
       0,
-      0.75
+      -0.85
      ],
      "ausdruck": "freude",
      "richtung": 70
     },
     "nina_p": {
      "pos": [
-      0.12,
+      0.16,
       0,
-      0.75
+      -0.85
      ],
      "ausdruck": "guetig",
      "richtung": -75
@@ -2485,14 +2454,14 @@
      "wer": "susie",
      "was": "umarmen",
      "von": "S17-0.12",
-     "dauer": 2.4,
+     "dauer": 1.75,
      "ziel": "nina_p"
     },
     {
      "wer": "nina_p",
      "was": "umarmen",
      "von": "S17-0.12",
-     "dauer": 2.4,
+     "dauer": 1.75,
      "ziel": "susie"
     },
     {
@@ -2512,9 +2481,9 @@
      "farbe": "#ff8ac0",
      "dicke": 0.06,
      "zu": [
-      -0.5,
+      -0.3,
       1.5,
-      4.0
+      2.2
      ]
     }
    ],
@@ -2523,13 +2492,13 @@
      "kamera": {
       "pos": [
        -0.2,
-       1.3,
-       3.0
+       1.35,
+       2.3
       ],
       "blick": [
-       -0.22,
-       1.15,
-       0.7
+       -0.18,
+       1.0,
+       -0.85
       ],
       "fov": 46,
       "bewegung": "leicht_ran"
@@ -2552,18 +2521,18 @@
    "figuren": {
     "susie": {
      "pos": [
-      -0.5,
+      -0.45,
       0,
-      0.75
+      -0.75
      ],
      "ausdruck": "schock",
      "richtung": 12
     },
     "nina_p": {
      "pos": [
-      0.1,
+      0.2,
       0,
-      0.65
+      -0.85
      ],
      "ausdruck": "schock",
      "richtung": -8
@@ -2581,16 +2550,16 @@
     {
      "kamera": {
       "pos": [
-       -0.15,
-       1.35,
-       2.35
+       -0.1,
+       1.3,
+       1.75
       ],
       "blick": [
-       -0.2,
-       1.25,
-       0.7
+       -0.13,
+       1.2,
+       -0.8
       ],
-      "fov": 42,
+      "fov": 44,
       "bewegung": "ranfahren"
      }
     }
@@ -2688,18 +2657,18 @@
    "figuren": {
     "susie": {
      "pos": [
-      -0.5,
+      -0.45,
       0,
-      0.7
+      -0.75
      ],
      "ausdruck": "angst",
      "richtung": 10
     },
     "nina_p": {
      "pos": [
-      0.1,
+      0.2,
       0,
-      0.6
+      -0.85
      ],
      "ausdruck": "angst",
      "richtung": -10
@@ -2733,13 +2702,13 @@
      "kamera": {
       "pos": [
        -0.1,
-       1.4,
-       3.2
+       1.35,
+       2.3
       ],
       "blick": [
-       -0.2,
-       1.35,
-       0.6
+       -0.13,
+       1.22,
+       -0.8
       ],
       "fov": 46,
       "bewegung": "leicht_ran"
@@ -2762,18 +2731,18 @@
    "figuren": {
     "susie": {
      "pos": [
-      -0.5,
+      -0.45,
       0,
-      0.7
+      -0.75
      ],
      "ausdruck": "skeptisch",
      "richtung": 15
     },
     "nina_p": {
      "pos": [
-      0.1,
+      0.2,
       0,
-      0.6
+      -0.85
      ],
      "ausdruck": "erleichtert",
      "richtung": -5
@@ -2815,15 +2784,15 @@
      "kamera": {
       "pos": [
        -0.1,
-       1.4,
-       2.7
+       1.3,
+       1.8
       ],
       "blick": [
-       -0.15,
-       1.35,
-       0.6
+       -0.13,
+       1.25,
+       -0.8
       ],
-      "fov": 42,
+      "fov": 44,
       "bewegung": "leicht_ran"
      }
     }
@@ -3033,27 +3002,27 @@
    "figuren": {
     "susie": {
      "pos": [
-      -0.62,
+      -0.52,
       0,
-      0.95
+      -0.3
      ],
      "ausdruck": "angst",
      "richtung": 10
     },
     "nina_p": {
      "pos": [
-      0.02,
+      0.16,
       0,
-      0.85
+      -0.4
      ],
      "ausdruck": "angst",
      "richtung": -10
     },
     "pf_klein": {
      "pos": [
-      -0.25,
+      -0.17,
       -2.7,
-      -0.35
+      -1.4
      ],
      "ausdruck": "leer",
      "richtung": 0,
@@ -3073,9 +3042,9 @@
      "von": "S23.ende+0.56",
      "dauer": 1.35,
      "ziel": [
-      -0.25,
+      -0.17,
       0,
-      -0.35
+      -1.4
      ],
      "hoehe": 0,
      "tempo": 2,
@@ -3120,16 +3089,16 @@
     {
      "kamera": {
       "pos": [
-       -0.25,
-       1.45,
-       3.3
+       -0.17,
+       1.3,
+       2.33
       ],
       "blick": [
-       -0.28,
-       1.5,
-       0.6
+       -0.17,
+       1.42,
+       -0.5
       ],
-      "fov": 50,
+      "fov": 54,
       "bewegung": "leicht_ran"
      }
     }
@@ -3150,9 +3119,9 @@
    "figuren": {
     "pf_klein": {
      "pos": [
-      -0.25,
+      -0.15,
       0,
-      -0.3
+      -1.0
      ],
      "ausdruck": "leer",
      "richtung": 0
@@ -3165,23 +3134,24 @@
      "von": "S23.ende+1.98",
      "dauer": 0.6,
      "tiefe": 0.3,
-     "nicken": -0.2
+     "nicken": -0.2,
+     "ausdruck": "leer"
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       -0.25,
-       1.75,
-       1.55
+       -0.15,
+       1.55,
+       1.0
       ],
       "blick": [
-       -0.25,
-       2.0,
-       -0.3
+       -0.15,
+       1.9,
+       -1.0
       ],
-      "fov": 44,
+      "fov": 42,
       "bewegung": "schnell_ran"
      }
     }
@@ -3202,9 +3172,9 @@
    "figuren": {
     "nina_p": {
      "pos": [
-      0.02,
+      0.12,
       0,
-      0.85
+      -0.8
      ],
      "ausdruck": "baff",
      "richtung": -10
@@ -3215,9 +3185,9 @@
      "id": "sch",
      "typ": "schuhpaar",
      "pos": [
-      -0.62,
+      -0.45,
       0.03,
-      0.98
+      -0.55
      ],
      "farbe": "#ff8ac0",
      "groesse": 1.15
@@ -3228,7 +3198,7 @@
      "wer": "nina_p",
      "was": "im_arm_halten",
      "von": "S24-0.12",
-     "dauer": 1.7
+     "dauer": 1.3
     },
     {
      "wer": "nina_p",
@@ -3247,14 +3217,14 @@
     {
      "kamera": {
       "pos": [
-       -0.1,
-       1.45,
-       3.2
+       -0.13,
+       1.35,
+       2.3
       ],
       "blick": [
-       -0.15,
-       1.25,
-       0.8
+       -0.13,
+       0.98,
+       -0.75
       ],
       "fov": 46,
       "bewegung": "leicht_ran"
@@ -3277,9 +3247,9 @@
    "figuren": {
     "nina_p": {
      "pos": [
-      0.12,
+      0.22,
       0,
-      0.55
+      -0.9
      ],
      "ausdruck": "weinen",
      "richtung": -25
@@ -3290,9 +3260,9 @@
      "id": "sch",
      "typ": "schuhpaar",
      "pos": [
-      -0.5,
+      -0.3,
       0.03,
-      1.05
+      -0.3
      ],
      "farbe": "#ff8ac0",
      "groesse": 1.15
@@ -3302,16 +3272,16 @@
     {
      "kamera": {
       "pos": [
-       -0.25,
-       0.42,
-       2.35
+       -0.12,
+       0.62,
+       1.7
       ],
       "blick": [
-       -0.47,
-       0.14,
-       1.05
+       -0.2,
+       0.3,
+       -0.4
       ],
-      "fov": 38,
+      "fov": 40,
       "bewegung": "ranfahren"
      }
     }
@@ -3334,7 +3304,7 @@
      "pos": [
       0,
       0,
-      0.9
+      -0.7
      ],
      "ausdruck": "traurig_traene",
      "richtung": 0
@@ -3343,7 +3313,7 @@
      "pos": [
       0,
       0,
-      0.9
+      -0.7
      ],
      "ausdruck": "wuetend",
      "richtung": 0,
@@ -3360,7 +3330,8 @@
      "wer": "nina_p",
      "was": "fluestern",
      "von": "S25~nobody",
-     "dauer": 1.0
+     "dauer": 0.85,
+     "ausdruck": "wuetend"
     },
     {
      "wer": "nina_p",
@@ -3380,34 +3351,20 @@
      "von": "S25~ever+0.16"
     }
    ],
-   "effekte": [
-    {
-     "typ": "puff",
-     "von": "S25~ever+0.08",
-     "dauer": 0.4,
-     "pos": [
-      0.1,
-      1.32,
-      1.2
-     ],
-     "anzahl": 5,
-     "staerke": 0.35
-    }
-   ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
        0,
        1.42,
-       3.2
+       2.25
       ],
       "blick": [
        0,
-       1.42,
-       0.9
+       1.36,
+       -0.7
       ],
-      "fov": 38,
+      "fov": 42,
       "bewegung": "leicht_ran"
      }
     },
@@ -3415,16 +3372,16 @@
      "von": "S25~ever-0.1",
      "kamera": {
       "pos": [
-       0.06,
-       1.45,
-       2.35
+       0.05,
+       1.46,
+       1.3
       ],
       "blick": [
        0,
-       1.45,
-       0.9
+       1.42,
+       -0.7
       ],
-      "fov": 34,
+      "fov": 40,
       "bewegung": "schnell_ran"
      }
     }
@@ -3718,22 +3675,21 @@
    "figuren": {
     "nina": {
      "pos": [
-      0.6,
+      0.62,
       0,
-      3.1
+      3.2
      ],
      "ausdruck": "wuetend",
      "richtung": 180
     },
     "pf": {
      "pos": [
-      0,
-      0,
+      -0.1,
+      9,
       -1.4
      ],
      "ausdruck": "leer",
-     "richtung": 0,
-     "sichtbar": false
+     "richtung": 0
     }
    },
    "requisiten": [
@@ -3751,16 +3707,15 @@
    "aktionen": [
     {
      "wer": "pf",
-     "was": "sofort_da",
-     "von": "S27-0.1",
-     "dauer": 0.05
-    },
-    {
-     "wer": "pf",
      "was": "landen",
-     "von": "S27-0.03",
-     "dauer": 0.42,
-     "hoehe": 9,
+     "von": "S27-0.05",
+     "dauer": 0.45,
+     "ziel": [
+      -0.1,
+      0,
+      -1.4
+     ],
+     "hoehe": 0,
      "art": "plumps"
     }
    ],
@@ -3770,7 +3725,7 @@
      "von": "S27~came+0.2",
      "dauer": 0.78,
      "pos": [
-      0,
+      -0.1,
       0.02,
       -1.4
      ],
@@ -3782,27 +3737,27 @@
      "von": "S27~came+0.2",
      "dauer": 0.78,
      "pos": [
-      0,
+      -0.1,
       0,
       -1.4
      ],
      "farbe": "#d9c8ff",
      "staub": "#6a5a8a",
      "radius": 6,
-     "staerke": 0.8
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       1.15,
-       0.8,
-       6.6
+       -0.7,
+       0.75,
+       7.4
       ],
       "blick": [
-       0.1,
-       1.9,
+       0.05,
+       1.95,
        -1.4
       ],
       "fov": 52,
@@ -3824,21 +3779,21 @@
    "figuren": {
     "nina": {
      "pos": [
-      0.45,
+      0.5,
       0,
-      2.6
+      2.5
      ],
      "ausdruck": "angst",
      "richtung": -10
     },
     "pf": {
      "pos": [
-      -0.1,
+      -0.5,
       0,
-      0.9
+      0.8
      ],
      "ausdruck": "leer",
-     "richtung": 5
+     "richtung": 10
     }
    },
    "requisiten": [
@@ -3865,16 +3820,16 @@
     {
      "kamera": {
       "pos": [
-       0.7,
-       0.45,
-       5.2
+       0.2,
+       0.4,
+       6.2
       ],
       "blick": [
-       0.08,
+       0.0,
        1.95,
        1.2
       ],
-      "fov": 56,
+      "fov": 54,
       "bewegung": "leicht_ran"
      }
     }
@@ -3970,21 +3925,21 @@
    "figuren": {
     "nina": {
      "pos": [
-      0.75,
+      1.0,
       0,
-      4.3
+      3.7
      ],
      "ausdruck": "pfeifen_stark",
-     "richtung": 185
+     "richtung": 190
     },
     "pf": {
      "pos": [
+      -0.1,
       0,
-      0,
-      0.2
+      0.0
      ],
      "ausdruck": "leer",
-     "richtung": 0
+     "richtung": 5
     }
    },
    "requisiten": [
@@ -4006,7 +3961,7 @@
      "von": "S28~hit+0.08",
      "dauer": 1.15,
      "ziel": [
-      0,
+      -0.4,
       0,
       -13
      ],
@@ -4026,12 +3981,12 @@
      "von": "S28~hit-0.1",
      "dauer": 0.7,
      "an": "nina.gesicht",
-     "radius": 2.6,
-     "anzahl": 8,
-     "dicke": 0.12,
+     "radius": 2.2,
+     "anzahl": 7,
+     "dicke": 0.1,
      "flug": 0.4,
      "zu": [
-      0,
+      -0.4,
       2,
       -10
      ]
@@ -4041,40 +3996,40 @@
      "von": "S28~hit+0.25",
      "dauer": 0.4,
      "pos": [
-      0,
+      -0.1,
       2.0,
-      0.4
+      0.3
      ],
      "farbe": "#6ff2ff",
-     "staerke": 1.2
+     "staerke": 1.0
     },
     {
      "typ": "anime_druckwelle",
      "von": "S28~hit+0.25",
      "dauer": 1.0,
      "pos": [
+      -0.1,
       0,
-      0,
-      0.2
+      0.0
      ],
      "farbe": "#c8f6ff",
      "staub": "#6a5a8a",
      "radius": 5,
-     "staerke": 0.8
+     "staerke": 0.4
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       1.2,
-       1.1,
-       7.4
+       -1.5,
+       0.95,
+       7.2
       ],
       "blick": [
-       0,
-       1.9,
-       -1
+       0.2,
+       1.95,
+       -1.5
       ],
       "fov": 54,
       "bewegung": "wackeln"
@@ -4405,7 +4360,8 @@
       0,
       0,
       1.9
-     ]
+     ],
+     "ausdruck": "pfeifen_stark"
     },
     {
      "wer": "nina",
@@ -4419,24 +4375,16 @@
      "von": 80.5,
      "dauer": 0.6,
      "an": "nina.gesicht",
-     "radius": 2.4,
-     "anzahl": 8,
-     "dicke": 0.1,
-     "flug": 0.4,
+     "radius": 1.5,
+     "anzahl": 6,
+     "dicke": 0.07,
+     "flug": 0.5,
+     "deckkraft": 0.6,
      "zu": [
       0,
-      1.5,
+      2.6,
       9
      ]
-    },
-    {
-     "typ": "anime_tempolinien",
-     "von": 80.36,
-     "dauer": 0.74,
-     "farbe": "#bff4ff",
-     "anzahl": 70,
-     "innen": 0.62,
-     "deckkraft": 0.5
     }
    ],
    "einstellungen": [
@@ -4445,7 +4393,7 @@
       "pos": [
        0.2,
        0.5,
-       6.4
+       6.6
       ],
       "blick": [
        0,
@@ -4623,7 +4571,8 @@
      "was": "zugreifen",
      "von": 82.4,
      "dauer": 1.2,
-     "hoehe": -0.7
+     "hoehe": -0.7,
+     "ausdruck": "leer"
     },
     {
      "wer": "nina",
@@ -4637,7 +4586,7 @@
       "pos": [
        0.1,
        1.2,
-       5.7
+       5.9
       ],
       "blick": [
        0.0,
@@ -4687,23 +4636,24 @@
      "von": 83.02,
      "dauer": 1.2,
      "zittern": 1,
-     "beugen": 0.7
+     "beugen": 0.5,
+     "ausdruck": "leer"
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.3,
-       1.7,
-       2.7
+       0.35,
+       1.3,
+       4.3
       ],
       "blick": [
        0,
-       1.75,
+       1.8,
        0
       ],
-      "fov": 42,
+      "fov": 44,
       "bewegung": "schnell_ran"
      }
     }
@@ -4719,21 +4669,21 @@
    "figuren": {
     "nina": {
      "pos": [
-      -0.6,
+      -0.95,
       0,
-      1.6
+      1.7
      ],
      "ausdruck": "schreien",
-     "richtung": 160
+     "richtung": 150
     },
     "pf": {
      "pos": [
-      0.5,
+      0.6,
       0,
-      -0.9
+      -0.7
      ],
      "ausdruck": "leer",
-     "richtung": -10
+     "richtung": -15
     }
    },
    "requisiten": [
@@ -4780,13 +4730,13 @@
      "von": 83.62,
      "dauer": 0.6,
      "an": "nina.gesicht",
-     "radius": 2.6,
-     "anzahl": 8,
-     "dicke": 0.14,
+     "radius": 2.2,
+     "anzahl": 7,
+     "dicke": 0.12,
      "flug": 0.25,
      "zu": [
-      1.6,
       2.2,
+      2.4,
       -6
      ]
     },
@@ -4801,40 +4751,40 @@
      "von": 84.0,
      "dauer": 0.32,
      "pos": [
-      0.5,
+      0.6,
       2.1,
-      -0.5
+      -0.4
      ],
      "farbe": "#6ff2ff",
-     "staerke": 1.3
+     "staerke": 0.8
     },
     {
      "typ": "anime_druckwelle",
      "von": 84.0,
      "dauer": 0.32,
      "pos": [
-      0.4,
+      0.5,
       0,
-      -0.8
+      -0.7
      ],
      "farbe": "#c8f6ff",
      "staub": "#6a5a8a",
      "radius": 5,
-     "staerke": 0.9
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       -1.7,
-       0.7,
-       5.4
+       -0.4,
+       0.8,
+       6.6
       ],
       "blick": [
-       0.4,
-       1.9,
-       -0.6
+       -0.1,
+       1.95,
+       0
       ],
       "fov": 54,
       "bewegung": "wackeln"
@@ -4899,15 +4849,16 @@
       1.2,
       -1.8
      ],
-     "anzahl": 260,
+     "anzahl": 320,
      "farben": [
       "#8a5a62",
       "#6f4650",
       "#a56c70"
      ],
-     "staerke": 2.4,
+     "staerke": 3.2,
      "schwerkraft": 9,
-     "blitz": false
+     "blitz": false,
+     "groesse": 1.6
     },
     {
      "typ": "staubwolke",
@@ -4932,7 +4883,7 @@
      "farbe": "#ffffff",
      "staub": "#6a5a8a",
      "radius": 5,
-     "staerke": 0.9
+     "staerke": 0.4
     }
    ],
    "einstellungen": [
@@ -4965,16 +4916,16 @@
    "figuren": {
     "nina": {
      "pos": [
-      -0.75,
+      -0.95,
       0,
-      3.0
+      2.7
      ],
      "ausdruck": "wuetend",
      "richtung": 165
     },
     "pf": {
      "pos": [
-      0.35,
+      0.4,
       0,
       -0.4
      ],
@@ -5001,7 +4952,8 @@
      "von": "S30-0.12",
      "dauer": 2.4,
      "zittern": 0.6,
-     "beugen": 1
+     "beugen": 0.8,
+     "ausdruck": "leer"
     },
     {
      "wer": "nina",
@@ -5019,32 +4971,19 @@
      "bis": "S31-0.24",
      "bild_y": 0.13,
      "breite": 0.78
-    },
-    {
-     "typ": "rauch",
-     "von": "S30-0.1",
-     "dauer": 2.15,
-     "pos": [
-      1.6,
-      0.1,
-      -1.2
-     ],
-     "anzahl": 18,
-     "farbe": "#7a6a9a",
-     "staerke": 0.8
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       -0.9,
-       1.35,
-       6.3
+       -0.5,
+       1.2,
+       6.7
       ],
       "blick": [
        0.05,
-       1.7,
+       1.75,
        0
       ],
       "fov": 50,
@@ -5088,7 +5027,7 @@
      "typ": "mantelbeule",
      "pos": [
       0.24,
-      1.2,
+      1.0,
       0.12
      ]
     }
@@ -5100,23 +5039,24 @@
      "von": "S31-0.14",
      "dauer": 2.6,
      "zittern": 1,
-     "beugen": 0.45
+     "beugen": 0.3,
+     "ausdruck": "leer"
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.35,
-       1.35,
-       2.75
+       0.4,
+       1.15,
+       3.7
       ],
       "blick": [
        0.02,
-       1.45,
+       1.65,
        -0.2
       ],
-      "fov": 40,
+      "fov": 42,
       "bewegung": "leicht_ran"
      }
     },
@@ -5125,15 +5065,15 @@
      "kamera": {
       "pos": [
        0.42,
-       1.15,
-       1.7
+       1.1,
+       2.1
       ],
       "blick": [
-       0.2,
-       1.2,
+       0.16,
+       1.05,
        0
       ],
-      "fov": 38,
+      "fov": 40,
       "bewegung": "leicht_ran"
      }
     }
@@ -5177,7 +5117,8 @@
      "von": "S32-0.14",
      "dauer": 0.9,
      "zittern": 1,
-     "beugen": 0.3
+     "beugen": 0.2,
+     "ausdruck": "schock"
     }
    ],
    "einstellungen": [
@@ -5216,15 +5157,6 @@
      ],
      "ausdruck": "schock",
      "richtung": 0
-    },
-    "nina": {
-     "pos": [
-      -0.95,
-      0,
-      2.6
-     ],
-     "ausdruck": "baff",
-     "richtung": 165
     }
    },
    "requisiten": [
@@ -5244,7 +5176,8 @@
      "wer": "pf_offen",
      "was": "arme_ausbreiten",
      "von": "S32~ripped",
-     "dauer": 2.4
+     "dauer": 2.4,
+     "ausdruck": "schock"
     }
    ],
    "effekte": [
@@ -5277,13 +5210,13 @@
     {
      "kamera": {
       "pos": [
-       0.5,
+       0.35,
        0.9,
-       5.8
+       6.3
       ],
       "blick": [
        0.0,
-       1.85,
+       1.75,
        -0.2
       ],
       "fov": 50,
@@ -5385,7 +5318,8 @@
      "wer": "pf_offen",
      "was": "arme_ausbreiten",
      "von": "S34-0.14",
-     "dauer": 2.6
+     "dauer": 2.6,
+     "ausdruck": "besorgt"
     }
    ],
    "effekte": [
@@ -5406,16 +5340,16 @@
     {
      "kamera": {
       "pos": [
-       0.45,
-       1.0,
-       1.35
+       0.35,
+       1.1,
+       2.5
       ],
       "blick": [
-       0.4,
-       0.95,
+       0.55,
+       1.02,
        -0.2
       ],
-      "fov": 36,
+      "fov": 38,
       "bewegung": "leicht_ran"
      }
     }
@@ -5490,7 +5424,7 @@
    "figuren": {
     "pf_gut": {
      "pos": [
-      0.25,
+      0.3,
       0,
       -0.4
      ],
@@ -5501,7 +5435,7 @@
      "pos": [
       -0.85,
       0,
-      1.2
+      1.0
      ],
      "ausdruck": "baff",
      "richtung": 35
@@ -5526,23 +5460,24 @@
      "von": "S35~he+1.15",
      "dauer": 1.2,
      "zittern": 0.3,
-     "beugen": 0.8
+     "beugen": 0.6,
+     "ausdruck": "angst"
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.1,
+       0.0,
        1.1,
-       5.0
+       5.6
       ],
       "blick": [
-       -0.15,
+       -0.1,
        1.75,
        0
       ],
-      "fov": 48,
+      "fov": 50,
       "bewegung": "leicht_ran"
      }
     }
@@ -5610,21 +5545,21 @@
    "figuren": {
     "pf_gut": {
      "pos": [
-      -0.65,
+      -0.8,
       0,
-      0.6
+      0.4
      ],
      "ausdruck": "angst",
-     "richtung": 180
+     "richtung": 160
     },
     "nina": {
      "pos": [
-      1.05,
+      0.55,
       0,
-      1.0
+      1.2
      ],
      "ausdruck": "baff",
-     "richtung": 180
+     "richtung": 185
     }
    },
    "requisiten": [
@@ -5632,11 +5567,11 @@
      "id": "mond",
      "typ": "mondauge",
      "pos": [
-      1.5,
-      17,
+      7.5,
+      19,
       -60
      ],
-     "radius": 12
+     "radius": 10
     }
    ],
    "aktionen": [
@@ -5646,24 +5581,25 @@
      "von": "S37-0.1",
      "dauer": 1.9,
      "ziel": [
-      3,
-      19,
-      -60
+      1.9,
+      6.2,
+      -3.0
      ],
-     "hand": "rechts"
+     "hand": "rechts",
+     "ausdruck": "angst"
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.35,
+       0.1,
        0.6,
-       6.2
+       6.8
       ],
       "blick": [
-       0.2,
-       3.6,
+       0.25,
+       3.3,
        -4
       ],
       "fov": 54,
@@ -5764,7 +5700,8 @@
      "wer": "nina",
      "was": "erstarren",
      "von": "S38.ende+0.72",
-     "dauer": 1.1
+     "dauer": 1.1,
+     "ausdruck": "kinnlade"
     }
    ],
    "effekte": [
@@ -5774,8 +5711,8 @@
      "text": "NOPE.",
      "von": "S38.ende+0.95",
      "bis": "S39-0.24",
-     "bild_y": 0.13,
-     "breite": 0.44
+     "bild_y": 0.115,
+     "breite": 0.56
     }
    ],
    "einstellungen": [
@@ -5784,14 +5721,14 @@
       "pos": [
        0.0,
        1.3,
-       4.9
+       5.5
       ],
       "blick": [
        0,
-       1.9,
+       2.1,
        0.8
       ],
-      "fov": 46,
+      "fov": 48,
       "bewegung": "schnell_ran"
      }
     }
@@ -5807,12 +5744,12 @@
    "figuren": {
     "nina_p": {
      "pos": [
-      -0.75,
+      -0.98,
       0,
-      0.2
+      0.75
      ],
      "ausdruck": "neutral",
-     "richtung": 25
+     "richtung": 200
     }
    },
    "requisiten": [
@@ -5820,34 +5757,26 @@
      "id": "kal",
      "typ": "vollmondkalender",
      "pos": [
-      0.35,
-      1.45,
-      0.2
+      -1.55,
+      1.6,
+      -0.9
      ]
-    }
-   ],
-   "aktionen": [
-    {
-     "wer": "nina_p",
-     "was": "denken",
-     "von": "S39",
-     "dauer": 1.6
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.1,
+       -1.35,
        1.5,
-       3.0
+       2.62
       ],
       "blick": [
-       0.05,
-       1.5,
-       0.2
+       -1.45,
+       1.55,
+       -0.9
       ],
-      "fov": 42,
+      "fov": 50,
       "bewegung": "leicht_ran"
      }
     }
@@ -5864,18 +5793,18 @@
    "figuren": {
     "k1p": {
      "pos": [
-      -0.9,
+      -0.75,
       0,
-      0.4
+      0.6
      ],
      "ausdruck": "freude",
      "richtung": 20
     },
     "k3p": {
      "pos": [
-      0.7,
+      0.75,
       0,
-      0.1
+      0.3
      ],
      "ausdruck": "freude",
      "richtung": -20
@@ -5886,11 +5815,11 @@
      "id": "mond",
      "typ": "mondauge",
      "pos": [
-      0,
-      22,
-      -60
+      -11,
+      30,
+      -62
      ],
-     "radius": 9
+     "radius": 7
     }
    ],
    "effekte": [
@@ -5900,7 +5829,7 @@
      "text": "GO BACK. CHECK.",
      "von": "S39~always",
      "bis": "S40-0.24",
-     "bild_y": 0.13,
+     "bild_y": 0.71,
      "breite": 0.8
     }
    ],
@@ -5908,17 +5837,17 @@
     {
      "kamera": {
       "pos": [
-       0.2,
-       1.2,
-       5.6
+       0.5,
+       1.0,
+       6.4
       ],
       "blick": [
-       0.1,
-       5.2,
-       -8
+       -1.1,
+       6.4,
+       -10
       ],
       "fov": 54,
-      "bewegung": "kippen"
+      "bewegung": "leicht_ran"
      }
     }
    ]
@@ -5971,16 +5900,16 @@
     {
      "kamera": {
       "pos": [
-       0.1,
-       1.35,
-       4.4
+       0.35,
+       1.3,
+       5.4
       ],
       "blick": [
-       0,
-       1.45,
+       -0.15,
+       1.75,
        2.0
       ],
-      "fov": 40,
+      "fov": 46,
       "bewegung": "leicht_ran"
      }
     }
@@ -6060,7 +5989,7 @@
      "typ": "mondauge",
      "pos": [
       0,
-      17,
+      19,
       -60
      ],
      "radius": 12,
@@ -6087,7 +6016,7 @@
       ],
       "blick": [
        0,
-       16.4,
+       18.0,
        -60
       ],
       "fov": 40,
@@ -6104,7 +6033,7 @@
       ],
       "blick": [
        0,
-       16.9,
+       18.9,
        -60
       ],
       "fov": 24,
@@ -6126,12 +6055,12 @@
    "figuren": {
     "k2p": {
      "pos": [
-      -1.5,
+      -0.62,
       0,
-      2.4
+      3.0
      ],
      "ausdruck": "panik",
-     "richtung": 30
+     "richtung": 10
     }
    },
    "requisiten": [
@@ -6139,11 +6068,11 @@
      "id": "mond",
      "typ": "mondauge",
      "pos": [
-      0,
-      22,
+      8.5,
+      27,
       -60
      ],
-     "radius": 9,
+     "radius": 8,
      "zustand": "auge",
      "suchen": 1,
      "wut": 0.7
@@ -6154,7 +6083,8 @@
      "wer": "k2p",
      "was": "zittern",
      "von": "S42",
-     "dauer": 1.4
+     "dauer": 1.4,
+     "ausdruck": "panik"
     }
    ],
    "effekte": [
@@ -6163,9 +6093,9 @@
      "von": "S42-0.1",
      "dauer": 0.7,
      "pos": [
-      1.3,
+      1.1,
       0,
-      -3
+      -2
      ],
      "radius": 0.8,
      "farbe": "#d070ff",
@@ -6178,13 +6108,13 @@
      "von": "S42+0.55",
      "dauer": 0.16,
      "pos": [
-      -0.1,
+      -0.62,
       0,
-      -0.5
+      3.0
      ],
-     "radius": 0.8,
+     "radius": 0.6,
      "farbe": "#d070ff",
-     "helligkeit": 0.7,
+     "helligkeit": 0.6,
      "aufbau": 0.05,
      "ausblenden": 0.15
     }
@@ -6193,13 +6123,13 @@
     {
      "kamera": {
       "pos": [
-       0.3,
+       0.1,
        0.9,
-       6.0
+       7.4
       ],
       "blick": [
-       0.0,
-       4.6,
+       0.5,
+       4.4,
        -8
       ],
       "fov": 56,
@@ -6420,22 +6350,18 @@
    "licht": "innen_nacht",
    "figuren": {
     "susie_v": {
-     "pos": [
-      -0.45,
-      0,
-      0.8
-     ],
+     "spot": "bett_liegen",
      "ausdruck": "schlafen",
-     "richtung": 12
+     "haltung": "liegen"
     },
     "nina_p": {
      "pos": [
-      0.15,
+      -1.12,
       0,
-      0.7
+      -1.25
      ],
      "ausdruck": "schlafen",
-     "richtung": -12
+     "richtung": -80
     }
    },
    "effekte": [
@@ -6467,16 +6393,16 @@
     {
      "kamera": {
       "pos": [
-       -0.1,
-       1.35,
-       3.1
+       -0.9,
+       1.75,
+       1.7
       ],
       "blick": [
-       -0.15,
-       1.3,
-       0.7
+       -1.85,
+       0.75,
+       -1.0
       ],
-      "fov": 44,
+      "fov": 52,
       "bewegung": "leicht_ran"
      }
     }
@@ -6562,16 +6488,6 @@
       -6.5
      ],
      "ausrichten": false
-    },
-    {
-     "typ": "wind",
-     "von": "S45-0.1",
-     "dauer": 1.21,
-     "pos": [
-      0,
-      1.5,
-      1.5
-     ]
     }
    ],
    "einstellungen": [
@@ -6604,7 +6520,7 @@
    "figuren": {
     "pf_gut": {
      "pos": [
-      2.6,
+      1.7,
       0,
       0.2
      ],
@@ -6629,7 +6545,7 @@
      "id": "h1",
      "typ": "nachthand",
      "pos": [
-      2.4,
+      1.7,
       8.5,
       -0.2
      ],
@@ -6643,11 +6559,12 @@
      "von": "S45~hundred+0.13",
      "dauer": 0.4,
      "ziel": [
-      -1.7,
+      -1.0,
       0,
       0.9
      ],
-     "bogen": 0.5
+     "bogen": 0.5,
+     "ausdruck": "wuetend"
     }
    ],
    "effekte": [
@@ -6657,7 +6574,7 @@
      "von": "S45~hundred-0.02",
      "dauer": 0.42,
      "nach": [
-      2.3,
+      1.7,
       3.4,
       -0.2
      ],
@@ -6681,7 +6598,7 @@
      "von": "S45~hundred+0.40",
      "dauer": 0.8,
      "pos": [
-      2.3,
+      1.7,
       0.02,
       0
      ],
@@ -6693,27 +6610,27 @@
      "von": "S45~hundred+0.40",
      "dauer": 0.8,
      "pos": [
-      2.3,
+      1.7,
       0,
       0
      ],
      "farbe": "#d9a8ff",
      "staub": "#6a5a8a",
      "radius": 5,
-     "staerke": 0.9
+     "staerke": 0.5
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       -0.5,
+       -0.2,
        0.8,
-       6.6
+       7.4
       ],
       "blick": [
-       0.5,
-       2.4,
+       0.2,
+       2.5,
        0
       ],
       "fov": 54,
@@ -6813,7 +6730,7 @@
       0
      ],
      "farbe": "#ff5ab8",
-     "staerke": 1.4
+     "staerke": 0.9
     },
     {
      "typ": "bewegen",
@@ -7182,7 +7099,8 @@
      "was": "abschirmen",
      "von": "S46-0.12",
      "dauer": 3.0,
-     "druck": 0.9
+     "druck": 0.6,
+     "ausdruck": "erschoepft"
     },
     {
      "wer": "pf_gut",
@@ -7210,8 +7128,8 @@
      "dauer": 0.7,
      "pos": [
       0.1,
-      2.65,
-      0.6
+      2.45,
+      0.9
      ],
      "farbe": "#dfe8ff",
      "anzahl": 6,
@@ -7235,15 +7153,15 @@
      "kamera": {
       "pos": [
        0.3,
-       1.7,
-       3.6
+       0.8,
+       4.6
       ],
       "blick": [
        0,
-       2.5,
-       0
+       2.25,
+       0.2
       ],
-      "fov": 46,
+      "fov": 48,
       "bewegung": "leicht_ran"
      }
     }
@@ -7348,10 +7266,10 @@
      "typ": "mondauge",
      "pos": [
       0,
-      13.5,
+      22,
       -60
      ],
-     "radius": 15,
+     "radius": 14,
      "zustand": "auge",
      "wut": 0.9,
      "blick_y": -0.9
@@ -7363,14 +7281,14 @@
       "pos": [
        0.25,
        0.35,
-       5.2
+       5.8
       ],
       "blick": [
        0.05,
-       3.1,
+       3.7,
        -6
       ],
-      "fov": 58,
+      "fov": 60,
       "bewegung": "leicht_ran"
      }
     }
@@ -7508,7 +7426,7 @@
      "pos": [
       0.2,
       0,
-      2.2
+      2.0
      ],
      "ausdruck": "pfeifen_stark",
      "richtung": 180
@@ -7520,10 +7438,10 @@
      "typ": "mondauge",
      "pos": [
       0,
-      17,
+      22,
       -60
      ],
-     "radius": 12,
+     "radius": 13,
      "zustand": "auge",
      "wut": 1,
      "blick_y": -0.8
@@ -7542,7 +7460,7 @@
      "flug": 0.45,
      "zu": [
       0,
-      17,
+      22,
       -58
      ]
     },
@@ -7558,7 +7476,7 @@
      "flug": 0.45,
      "zu": [
       0,
-      17,
+      22,
       -58
      ]
     },
@@ -7574,7 +7492,7 @@
      "flug": 0.45,
      "zu": [
       0,
-      17,
+      22,
       -58
      ]
     },
@@ -7622,15 +7540,33 @@
     },
     {
      "typ": "meme",
-     "stil": "zaehler",
-     "text": "COMBO x",
+     "stil": "label",
+     "text": "HIT x1",
      "von": "S49-0.1",
-     "bis": 138.92,
-     "start": 0,
-     "ende": 3,
-     "zaehlzeit": 1.1,
+     "bis": "S49+0.33",
      "bild_y": 0.13,
-     "breite": 0.62
+     "breite": 0.62,
+     "farbe": "#ffe14a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIT x2",
+     "von": "S49+0.34",
+     "bis": "S49+0.79",
+     "bild_y": 0.13,
+     "breite": 0.7,
+     "farbe": "#ffb03a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIT x3",
+     "von": "S49+0.8",
+     "bis": 138.92,
+     "bild_y": 0.13,
+     "breite": 0.8,
+     "farbe": "#ff6a4a"
     }
    ],
    "einstellungen": [
@@ -7639,14 +7575,14 @@
       "pos": [
        0.4,
        0.5,
-       5.4
+       6.0
       ],
       "blick": [
        0.05,
-       4.2,
+       4.4,
        -8
       ],
-      "fov": 54,
+      "fov": 56,
       "bewegung": "wackeln"
      }
     }
@@ -8241,7 +8177,7 @@
      "typ": "mondauge",
      "pos": [
       0,
-      17,
+      19,
       -60
      ],
      "radius": 12,
@@ -8270,7 +8206,7 @@
       ],
       "blick": [
        0,
-       16.4,
+       18.4,
        -60
       ],
       "fov": 36,
@@ -8434,7 +8370,8 @@
       0,
       0
      ],
-     "anzahl": 620
+     "anzahl": 620,
+     "sterngroesse": 1.5
     }
    ],
    "aktionen": [
@@ -8527,6 +8464,7 @@
       0
      ],
      "anzahl": 620,
+     "sterngroesse": 1.5,
      "offen": 1
     }
    ],
@@ -8770,12 +8708,12 @@
     },
     "susie": {
      "pos": [
-      -1.05,
+      -1.12,
       0,
-      -0.55
+      -1.45
      ],
      "ausdruck": "guetig",
-     "richtung": -70
+     "richtung": -80
     }
    },
    "aktionen": [
@@ -8783,7 +8721,8 @@
      "wer": "susie",
      "was": "fluestern",
      "von": "S54~finally",
-     "dauer": 1.4
+     "dauer": 1.4,
+     "ausdruck": "guetig"
     }
    ],
    "effekte": [
@@ -8801,16 +8740,16 @@
     {
      "kamera": {
       "pos": [
-       -0.35,
-       1.6,
-       2.2
+       -0.75,
+       1.8,
+       2.1
       ],
       "blick": [
-       -1.75,
+       -1.85,
        0.75,
-       -0.6
+       -0.8
       ],
-      "fov": 50,
+      "fov": 54,
       "bewegung": "leicht_ran"
      }
     }
@@ -8829,12 +8768,12 @@
    "figuren": {
     "susie": {
      "pos": [
-      0.85,
+      0.72,
       0,
-      0.95
+      0.75
      ],
      "ausdruck": "freude",
-     "richtung": 60
+     "richtung": 75
     }
    },
    "requisiten": [
@@ -8842,34 +8781,24 @@
      "id": "ries",
      "typ": "schuhpaar",
      "pos": [
-      1.95,
+      1.75,
       0.03,
-      0.85
+      0.75
      ],
      "art": "riese",
-     "offen": 1
+     "offen": 1,
+     "groesse": 1.25
     },
     {
      "id": "sk1",
      "typ": "schuhpaar",
      "pos": [
-      2.75,
+      2.62,
       0.03,
-      0.95
+      1.0
      ],
      "farbe": "#ff8ac0",
-     "groesse": 1.1
-    },
-    {
-     "id": "sk2",
-     "typ": "schuhpaar",
-     "pos": [
-      1.15,
-      0.03,
-      0.6
-     ],
-     "farbe": "#f2f2f2",
-     "groesse": 1.25
+     "groesse": 1.15
     }
    ],
    "aktionen": [
@@ -8878,8 +8807,9 @@
      "was": "gebeugt",
      "von": "S54~by",
      "dauer": 2.2,
-     "tiefe": 1.0,
-     "haende": "boden"
+     "tiefe": 0.95,
+     "haende": "boden",
+     "ausdruck": "freude"
     }
    ],
    "effekte": [
@@ -8897,14 +8827,14 @@
     {
      "kamera": {
       "pos": [
-       1.35,
-       1.0,
-       4.3
+       1.25,
+       1.05,
+       5.0
       ],
       "blick": [
-       1.75,
-       0.55,
-       0.8
+       1.6,
+       0.72,
+       0.7
       ],
       "fov": 42,
       "bewegung": "leicht_ran"
@@ -8922,18 +8852,18 @@
    "figuren": {
     "susie_z": {
      "pos": [
-      -0.45,
+      -1.72,
       0,
-      1.2
+      -0.2
      ],
      "ausdruck": "grinsen",
      "richtung": 5
     },
     "nina": {
      "pos": [
-      0.55,
+      -1.0,
       0,
-      0.4
+      -0.8
      ],
      "ausdruck": "grinsen",
      "richtung": -12
@@ -8951,10 +8881,11 @@
      "von": "S55~got",
      "dauer": 1.5,
      "ziel": [
-      -0.4,
+      -1.68,
       1.05,
-      1.6
-     ]
+      0.3
+     ],
+     "ausdruck": "zahngrinsen"
     },
     {
      "wer": "nina",
@@ -8988,16 +8919,16 @@
     {
      "kamera": {
       "pos": [
-       0.0,
-       1.25,
-       3.9
+       -1.4,
+       1.35,
+       2.62
       ],
       "blick": [
-       -0.1,
-       1.25,
-       0.9
+       -1.4,
+       1.2,
+       -0.4
       ],
-      "fov": 42,
+      "fov": 52,
       "bewegung": "leicht_ran"
      }
     },
@@ -9005,16 +8936,16 @@
      "von": "S55~new-0.05",
      "kamera": {
       "pos": [
-       -0.4,
-       1.12,
-       2.6
+       -1.68,
+       1.15,
+       1.8
       ],
       "blick": [
-       -0.45,
-       1.06,
-       1.2
+       -1.72,
+       1.12,
+       -0.2
       ],
-      "fov": 36,
+      "fov": 38,
       "bewegung": "schnell_ran"
      }
     }
@@ -9030,18 +8961,18 @@
    "figuren": {
     "susie_z": {
      "pos": [
-      -0.45,
+      -1.72,
       0,
-      1.2
+      -0.2
      ],
      "ausdruck": "pfeifen",
      "richtung": 5
     },
     "nina": {
      "pos": [
-      0.55,
+      -1.0,
       0,
-      0.4
+      -0.8
      ],
      "ausdruck": "grinsen",
      "richtung": -12
@@ -9075,9 +9006,9 @@
      "von": "S56~whistle",
      "dauer": 0.6,
      "pos": [
-      -0.4,
+      -1.68,
       1.05,
-      1.7
+      0.3
      ],
      "farbe": "#f4f8ff",
      "anzahl": 7,
@@ -9101,16 +9032,16 @@
     {
      "kamera": {
       "pos": [
-       -0.05,
-       1.25,
-       3.8
+       -1.4,
+       1.35,
+       2.62
       ],
       "blick": [
-       -0.05,
+       -1.4,
        1.2,
-       0.9
+       -0.4
       ],
-      "fov": 42,
+      "fov": 52,
       "bewegung": "leicht_ran"
      }
     }
@@ -9151,21 +9082,21 @@
      "id": "mond",
      "typ": "mondauge",
      "pos": [
-      -7.5,
-      30,
+      -10.5,
+      51,
       -60
      ],
-     "radius": 6.2
+     "radius": 5.4
     },
     {
      "id": "mond2",
      "typ": "mondauge",
      "pos": [
-      7.5,
-      30,
+      5.0,
+      51,
       -60
      ],
-     "radius": 6.2
+     "radius": 5.4
     }
    ],
    "einstellungen": [
@@ -9174,7 +9105,7 @@
       "pos": [
        0,
        1.1,
-       6.6
+       7.2
       ],
       "blick": [
        0,
@@ -9184,14 +9115,14 @@
       "pos_ende": [
        0,
        0.8,
-       6.8
+       7.4
       ],
       "blick_ende": [
        0,
-       8.2,
+       8.4,
        -10
       ],
-      "fov": 58
+      "fov": 60
      }
     }
    ]
@@ -9211,7 +9142,7 @@
      "typ": "mondauge",
      "pos": [
       -7.2,
-      16,
+      18,
       -60
      ],
      "radius": 6.6
@@ -9221,7 +9152,7 @@
      "typ": "mondauge",
      "pos": [
       7.2,
-      16,
+      18,
       -60
      ],
      "radius": 6.6
@@ -9263,6 +9194,16 @@
      "weit": 1,
      "federn": false,
      "zu": true
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DON'T WHISTLE.",
+     "von": "S57.ende+1.95",
+     "bis": "S57.ende+3.1",
+     "bild_y": 0.71,
+     "breite": 0.8,
+     "farbe": "#ff9ad0"
     }
    ],
    "einstellungen": [
@@ -9275,7 +9216,7 @@
       ],
       "blick": [
        0,
-       12.5,
+       14.5,
        -60
       ],
       "fov": 46,
@@ -9292,7 +9233,7 @@
       ],
       "blick": [
        0,
-       15.0,
+       17.0,
        -60
       ],
       "fov": 36,

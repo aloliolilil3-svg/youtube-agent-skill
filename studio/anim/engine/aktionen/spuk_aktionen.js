@@ -33,7 +33,7 @@ geste({
   standard_dauer: 2, ausdruck: 'besorgt',
   parameter: { zittern: { typ: 'zahl', min: 0, max: 1, standard: 0.4, beschreibung: 'wie stark das Zittern ist' }, beugen: { typ: 'zahl', min: 0, max: 1, standard: 0.5, beschreibung: 'wie weit vorgebeugt' } },
   maske: ['koerper', 'kopf', 'arm_r', 'arm_l'],
-  pose(l, d, p) { const w = p.zittern * 0.035 * Math.sin(l * 41), v = 0.4 * p.beugen; return { arm_r: [-0.98 + w, 1.12, 0.12], arm_l: [-0.82 - w, -1.12, -0.12], koerper: [v + 0.4 * w, 0, w], kopf: [0.18 + 0.3 * p.beugen, 0.12 * Math.sin(l * 1.3), 0] }; },
+  pose(l, d, p) { const w = p.zittern * 0.035 * Math.sin(l * 41), v = 0.4 * p.beugen; return { arm_r: [-0.62 + w, 0, 0.5 + 0.4 * w], arm_l: [-0.5 - w, 0, -0.5 + 0.4 * w], koerper: [v + 0.4 * w, 0, w], kopf: [0.18 + 0.3 * p.beugen, 0.12 * Math.sin(l * 1.3), 0] }; },
 });
 
 geste({

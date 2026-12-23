@@ -71,7 +71,7 @@ registriereRequisit({
   baue(ctx, o) {
     const { THREE, bau } = ctx, g = new THREE.Group(), S = []; for (const s of [-1, 1]) { const q = new THREE.Group(), k = (b, h, t, f, r = 0.03, e = {}) => bau.kiste(b, h, t, f, { rund: r, rau: 0.85, ...e });
       if (o.art === 'kind') { q.add(leg(k(0.17, 0.05, 0.34, '#ffffff', 0.02), 0, 0.03, 0), leg(k(0.155, 0.1, 0.32, o.farbe, 0.045), 0, 0.09, 0), leg(k(0.15, 0.13, 0.17, o.farbe, 0.04), 0, 0.17, -0.07), leg(k(0.11, 0.02, 0.11, '#2b1d30', 0.005), 0, 0.236, -0.07), leg(k(0.15, 0.045, 0.09, '#ffffff', 0.02), 0, 0.09, 0.14)); for (let i = 0; i < 3; i++) q.add(leg(k(0.1, 0.018, 0.022, '#ffffff', 0.006), 0, 0.152 + i * 0.022, 0.075 - i * 0.032)); q.position.x = s * 0.115; }
-      else { q.add(leg(k(0.27, 0.07, 0.86, '#1d1626', 0.02), 0, 0.035, 0), leg(k(0.25, 0.17, 0.62, '#5a3f66', 0.06), 0, 0.15, -0.08), leg(k(0.2, 0.14, 0.3, '#5a3f66', 0.05), 0, 0.16, 0.33, -0.25), leg(k(0.12, 0.12, 0.18, '#5a3f66', 0.04), 0, 0.26, 0.5, -0.8), leg(k(0.25, 0.3, 0.3, '#5a3f66', 0.05), 0, 0.33, -0.24), leg(k(0.29, 0.07, 0.34, '#3a2846', 0.02), 0, 0.49, -0.24), leg(k(0.19, 0.03, 0.22, '#150f1c', 0.01), 0, 0.525, -0.24), leg(k(0.17, 0.12, 0.05, '#e0a93a', 0.02, { metall: 0.5, rau: 0.35 }), 0, 0.28, 0.06, -0.5), leg(k(0.02, 0.12, 0.15, s < 0 ? '#c98a2e' : '#2f8a8a', 0.01), s * 0.126, 0.16, -0.02)); q.position.x = s * 0.19; }
+      else { q.add(leg(k(0.27, 0.07, 0.86, '#1d1626', 0.02), 0, 0.035, 0), leg(k(0.25, 0.17, 0.62, '#5a3f66', 0.06), 0, 0.15, -0.08), leg(k(0.2, 0.14, 0.3, '#5a3f66', 0.05), 0, 0.16, 0.33, -0.25), leg(k(0.12, 0.12, 0.18, '#5a3f66', 0.04), 0, 0.26, 0.5, -0.8), leg(k(0.25, 0.3, 0.3, '#5a3f66', 0.05), 0, 0.33, -0.24), leg(k(0.29, 0.07, 0.34, '#3a2846', 0.02), 0, 0.49, -0.24), leg(k(0.19, 0.03, 0.22, '#150f1c', 0.01), 0, 0.525, -0.24), leg(k(0.17, 0.12, 0.05, '#9a7430', 0.02, { rau: 0.7 }), 0, 0.28, 0.06, -0.5), leg(k(0.02, 0.12, 0.15, s < 0 ? '#c98a2e' : '#2f8a8a', 0.01), s * 0.126, 0.16, -0.02)); q.position.x = s * 0.19; }
       g.add(q); S.push([q, s, q.position.x]); }
     const G0 = o.art === 'kind' ? 1 : 2.2; g.userData.offen_standard = o.offen; g.userData.oeffnen = (w) => { const [q, , x0] = S[1]; q.position.set(x0 + 0.13 * w * G0, 0, 0.12 * w * G0); q.rotation.y = -0.85 * w; }; return g;
   },
@@ -137,4 +137,19 @@ registriereRequisit({
   parameter: { farbe: F('#41365a', 'Stofffarbe'), zucken: Z(0, 2, 1, 'wie stark sie sich bewegt') },
   baue(ctx, o) { const { THREE, bau } = ctx, g = new THREE.Group(), q = new THREE.Group(); q.add(bau.kiste(0.3, 0.26, 0.2, o.farbe, { rund: 0.09, rau: 0.95 }), leg(bau.kiste(0.12, 0.13, 0.02, '#94682c', { rund: 0.01, rau: 0.95 }), 0.03, 0.02, 0.098, 0, 0, 0.2)); g.add(q); g.userData.b = { q, z: o.zucken }; return g; },
   animiere(g, t) { const { q, z } = g.userData.b, a = Math.sin(t * 9) * Math.sin(t * 2.3), b = Math.max(0, Math.sin(t * 5.1)); q.position.set(0.07 * z * Math.sin(t * 3.1), 0.05 * z * a, 0.05 * z * b); q.rotation.z = 0.35 * z * a; q.scale.set(1 + 0.12 * z * b, 1 - 0.1 * z * b, 1 + 0.35 * z * b); },
+});
+
+// ---------------------------------------------------------------- Einzelne lange Hand im Ärmel (Großaufnahme: „ein Finger rückt den Schuh gerade“)
+registriereRequisit({
+  name: 'langhand', aliase: ['long_hand', 'pfeiferhand'], groesse: 0.9, griff: 'beide',
+  beschreibung: 'Eine einzelne lange, blasse Hand mit Klötzchen-Fingern in einem geflickten Ärmel, hängt von oben ins Bild (Ursprung = Spitze des Zeigefingers, Arm geht nach oben). Für Großaufnahmen: mit dem Effekt „bewegen“ hereinführen; „oeffnen“ 0→1 = die Finger krümmen sich.',
+  parameter: { aermel: F('#41365a', 'Ärmelfarbe'), haut: F('#cbc4bb', 'Farbe der Finger'), arm: Z(0.2, 6, 2.2, 'Länge des Ärmels nach oben (m)'), offen: Z(0, 1, 0, 'Grundzustand (1 = gekrümmt)') },
+  baue(ctx, o) {
+    const { THREE, bau } = ctx, g = new THREE.Group(), q = new THREE.Group(), k = (b, h, t, f, r = 0.02) => bau.kiste(b, h, t, f, { rund: r, rau: 0.9 }), gl = []; g.add(q); q.position.set(0.1, 0.5, -0.05); q.rotation.z = -0.16;
+    q.add(leg(k(0.27, 0.25, 0.12, o.haut, 0.04), 0, 0.12, 0), leg(k(0.4, 0.16, 0.36, '#2b2340', 0.04), 0, 0.3, 0), leg(k(0.34, o.arm, 0.3, o.aermel, 0.05), 0, 0.36 + o.arm / 2, 0), leg(k(0.17, 0.17, 0.02, '#94682c', 0.01), 0.03, 0.72, 0.155, 0, 0, 0.2), leg(k(0.13, 0.13, 0.02, '#2f7f88', 0.01), -0.06, 1.12, 0.155, 0, 0, -0.25));
+    for (let i = 0; i < 4; i++) { let p = new THREE.Group(); p.position.set((i - 1.5) * 0.072, 0.0, 0.01); p.rotation.z = (i - 1.5) * 0.1; q.add(p); const L = [0.17, 0.155, 0.14, 0.12][i]; for (let j = 0; j < 3; j++) { const h = L * (1 - j * 0.12), a = new THREE.Group(); a.position.y = j ? -L * (1 - (j - 1) * 0.12) : 0; a.add(leg(k(0.055 - j * 0.008, h, 0.055 - j * 0.008, o.haut, 0.012), 0, -h / 2, 0)); p.add(a); p = a; gl.push([a, j, i ? 1 : 0.25]); } }
+    const d = new THREE.Group(); d.position.set(-0.14, 0.12, 0.03); d.rotation.z = -0.7; d.add(leg(k(0.055, 0.17, 0.055, o.haut, 0.012), 0, -0.085, 0)); q.add(d);
+    g.userData.offen_standard = o.offen; g.userData.oeffnen = (w) => { g.userData.stand = w; for (const [a, j, f] of gl) a.rotation.x = -(0.12 + 0.05 * j + (0.45 + 0.35 * j) * w) * f; }; return g;
+  },
+  animiere: grundzustand,
 });

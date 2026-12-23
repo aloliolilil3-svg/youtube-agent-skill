@@ -18,19 +18,25 @@ Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
    1,5 s, Q1; S).
 5. Verrückt, aber mit **innerer Logik** – Kinder schauen weg, wenn sie nicht verstehen, was passiert (Q16, Q21).
 6. Wendung bei **70–80 %** der Laufzeit (Beispiel 73 %, Q1; S), und immer eine **Auflösung** (Q14).
-7. **Kinderfreundlich:** kein Tod, keine Verletzung, kein Horror, nichts Gefährliches zum Nachmachen (Q16).
+7. **Kinderfreundlich:** kein Tod, keine Verletzung, kein Blut-Horror, nichts Gefährliches zum Nachmachen (Q16).
    „Grusel light“ ist erlaubt (Wunsch des Besitzers 20.12.2026): kribbelig und geheimnisvoll, immer mit lustiger
    oder warmer Auflösung – nichts, was Albträume macht.
 8. **Jedes Video eine neue Idee** mit eigener Situation und eigenem Ende – keine Schablone (Q17).
 9. **Ehrlich:** Animation, nicht Roblox; Teil 2 nur, wenn er fertig ist; nie „Like für Teil 2“ (Q11, Q20).
 10. **Messen statt raten:** Was wirkt, zeigen erst unsere eigenen Zahlen (Abschnitt 14).
-11. **Immer als Short:** Hochformat **9:16**, **1080 × 1920**, 30 Bilder/s, höchstens 60 s – jedes Video wird so
-    gerendert, geschnitten und gespeichert (Wunsch des Besitzers 20.12.2026). Vor der Übergabe mit ffprobe prüfen.
+11. **Immer als Short:** Hochformat **9:16**, **1080 × 1920**, 30 Bilder/s – jedes Video wird so gerendert, geschnitten
+    und gespeichert (Wunsch des Besitzers 20.12.2026). Länge: 50–60 s oder als lange Story **2:00–2:55 min** (nie über
+    3 min). Vor der Übergabe mit ffprobe prüfen. Über 1 min gilt: Musik nur aus YouTube selbst (sonst Sperre möglich).
 12. **Referenz ist Video 012 EN „Jack Can Stop Time“** (Besitzer 23.12.2026: „perfekt, alle anderen Videos genau so
     weiter“): Englisch mit der gefühlvollen Erzählstimme (Chatterbox, Hörprobe 1), 50–60 s, viele kurze Einstellungen,
     große Effekt-Momente, eigene Geräusche ohne Musik, Ein-Wort-Untertitel, Gefühl + warmes Ende.
 13. **Jedes Video hat einen echten Plot-Twist** (Besitzer 23.12.2026): eine Überraschung, die alles in neues Licht
     rückt, fair vorbereitet durch einen frühen Hinweis im Bild oder Text – nicht nur eine Pointe.
+14. **Spannender, gruseliger, mehr Plot-Twists, echte Anime-Kämpfe** (Besitzer 23.12.2026, 17:41 UTC): jede neue Story
+    hat mindestens **drei Wendungen** (alle 15–25 s etwas, das man nicht kommen sah), einen Grusel-Moment und – wenn es
+    zur Story passt – einen **fast wortlosen Kampf**. Bauplan: Abschnitt 3b. Referenz: 095 „Never Whistle“.
+15. **Drei Beispielvideos sind Maßstab für neue Storys** (Besitzer 23.12.2026: „weil ich diese selber zuende geschaut
+    habe“). Ihre gemessenen Regeln stehen in Abschnitt 3b; abgeschaut wird nur die Bauweise, nie Figuren, Texte, Bilder.
 
 ## 2. Länge und Wortbudget
 
@@ -69,6 +75,42 @@ Alle Sekunden sind Startwerte (S), abgeleitet vom gemessenen Beispielvideo (Q1).
 - Fair bleiben: Die Hinweise waren vorher im Bild; Rückblick = gleiche Einstellung plus ein neues Detail (Q1). Keine
   Wendung mit Tod, Geistern, Unfall oder „alles nur geträumt“ (Erfahrungswert). Erzähler: „bei uns“/„unser“ oder
   Ich-Form wie in 008/009; es gibt nur eine Stimme, also höchstens 2 kurze wörtliche Reden („Oma sagt: …“).
+
+## 3b. Bauplan für lange, spannende Storys (2:00–2:55 min)
+
+Gemessen an drei Videos, die der Besitzer selbst zu Ende geschaut hat (236 s ≈ 470 Wörter · 173 s ≈ 656 Wörter · 173 s ≈
+400 Wörter; 23.12.2026). Nur die Bauweise übernehmen – eigene Welt, eigene Figuren, eigene Worte.
+
+| Zeit | Was passiert | Beispiel aus 095 „Never Whistle“ |
+|---|---|---|
+| 0–5 s | **Weltregel mit Folge** in einem Satz + das Unmögliche schon im Bild | „In this town, nobody whistles.“ – alle erstarren, Licht aus |
+| 5–20 s | Die Gefahr bekommt einen Namen, eine Gestalt (riesig gegen klein) und eine Regel | „We call him the Whistler.“ Tafel WARNING |
+| 20–45 s | Die Hauptfigur (Ich-Form, Außenseiter) mit einem Gefühl, einem Menschen, den sie liebt, und einem Fehler | kleine Schwester verliert zwei Zähne → pfeift bei jedem S |
+| 45–65 s | **Stille Bedrohung**: Anzeige zählt herunter, Licht geht Bild für Bild aus, Pause ohne Worte, Schreck | WHISTLE VOLUME 100 → 0, Gesicht hinter den Schwestern |
+| 65–75 s | Tiefpunkt → „Ich tue, was noch niemand tat“ | Pflaster ab, sie pfeift zurück |
+| 75–90 s | **Fähigkeit erwacht** (System-Tafel mit genau einer Regel) + **Kampf fast ohne Worte** | ABILITY UNLOCKED: ECHO, Kampf über den Dächern |
+| 90–105 s | **Wendung 1**: Der Gegner ist nicht der Feind (Hinweis war früher im Bild) | HIS ATTACKS: 0 → Mantel voller schlafender Kinder |
+| 105–125 s | **Wendung 2**: Der wahre Feind war die ganze Zeit zu sehen; Rückblick deutet eine frühe Regel um | der Mond blinzelt; laut = weit weg = sicher |
+| 125–145 s | Größter Kampf; der Starke fällt, der Kleinste rettet alle; alle machen mit | „Stop staring at us!“ – drei S, drei Treffer |
+| 145–160 s | Stilles, warmes Bild (Gefühl) + kurzer Gag | zum ersten Mal Sterne; „first nap in 100 years“ |
+| letzte 10 s | **Wendung 3**: ein kleiner Fakt von früher macht die Gefahr wieder echt; letztes Bild schaut uns an; Schleife zum Anfang | neue Zähne → sie kann nicht mehr pfeifen → zwei Monde |
+
+**Satzbau:** 2–8 Wörter je Satz, höchstens 12; jede Zeile bringt ein neues Bild oder eine Reaktion; Ping-Pong statt
+Erklärung; Witz mitten in der Gefahr („PRO HIDER“, „THIS IS FINE“); ein früher Hinweis zahlt sich später aus.
+
+**Kampf (15–25 s, fast wortlos):** 0,7–1,1 s je Einstellung. Ablauf: Ausholen → Blitzschritt mit Tempolinien → Treffer mit
+Comic-Blitz (`manga` 0,2 s, **danach** `anime_aufprall`, sonst wird das Bild weiß) → Gegner fliegt, Umgebung zerbricht →
+überraschender Konter (verschwindet, steht hinter dir) → größerer Angriff → klares Ergebnis. Riesig gegen klein, Kamera
+tief, Umgebung nutzen, Grund für den Kampf spürbar. Höchstens 5 Comic-Blitze je langem Film.
+
+**Bild:** dunkle, satte Nacht (Violett/Blau) mit Randlicht, dazu Lichtinseln in Pink und Türkis; Gesicht groß bei Gefühl,
+Kamera tief bei Macht; 95–110 Einstellungen auf 170 s; nach jedem Höhepunkt 1–2 s Ruhe.
+
+**Ton:** Stille ist ein Geräusch. Vor dem Schreck alles leise, dann Herzschlag, dann ein einziger tiefer Schlag.
+Sprech-Pausen mit `pausen.py` (Satznummer = Sekunden) nach Schreck, Wendung und Kampf einbauen.
+
+**Grenzen:** Monster, Dunkelheit und Schreck sind erlaubt. Nie Blut, Verletzung, Tod oder etwas zum Nachmachen; am Ende
+Wärme oder ein geheimnisvolles Augenzwinkern.
 
 ## 4. Hook-Formeln für Sekunde 0–2
 
