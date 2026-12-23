@@ -45,7 +45,8 @@ EINZEL = ("wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magi
           "boing", "fallen", "plumps", "knall", "donner", "aufladen", "schockwelle", "strahl", "stein", "schweben",
           "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier", "ticken", "uhrschlag", "gackern", "scheppern",
           "trippeln", "schnauben", "kratzen", "schnurren", "bellen", "knusper",
-          "bonk", "bumm", "fehler", "gong", "affe", "bruellen")   # Sagen-Serien 093/094, 23.12.2026
+          "bonk", "bumm", "fehler", "gong", "affe", "bruellen",   # Sagen-Serien 093/094, 23.12.2026
+          "pfiff", "pfiff_echo", "pfiff_leise", "pfiff_welle", "pfiff_luft", "herzschlag", "knarren", "licht_aus", "tiefdroehn")   # Film 095, 23.12.2026
 TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich")
 RATE = 48000
 SPITZE = 10 ** (-3 / 20)

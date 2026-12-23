@@ -3,6 +3,7 @@
 //   label    – fette weiße Schrift mit schwarzem Rand („YOU HAD ONE JOB“), optional Pfeil und kleine zweite Zeile
 //   erfolg   – „ACHIEVEMENT UNLOCKED“-Leiste mit Pokal        fenster – altes Computer-Fenster mit Knöpfen
 //   zaehler  – „AURA +1000“, zählt hoch (grün) oder runter (rot)   balken – Ladebalken („LOADING… 500 YEARS“)
+//   system   – dunkle Neon-Tafel wie eine System-Meldung („ABILITY UNLOCKED“), Rahmenfarbe = balkenfarbe
 //   tasten   – Tastatur-Tasten („Ctrl+C“)     chat – „WUKONG left the server“     quest – Pergament mit „!“
 // Rein zeitabhängig; die Leinwand wird nur neu gemalt, wenn sich die Zahl/der Balken ändert.
 import { registriereEffekt } from '../registry.js';
@@ -15,7 +16,7 @@ function umriss(x, text, X, Y, fuell, dick = 18, rand = '#101014') { x.lineJoin 
 const kasten = (x, a, b, w, h, r, f, rand, d) => { x.beginPath(); x.roundRect(a, b, w, h, r); if (f) { x.fillStyle = f; x.fill(); } if (rand) { x.lineWidth = d; x.strokeStyle = rand; x.stroke(); } };
 
 // Höhe der Leinwand je Stil (Breite immer 1024)
-const HOEHE = { label: 250, erfolg: 230, fenster: 470, zaehler: 250, balken: 230, tasten: 260, chat: 130, quest: 250 };
+const HOEHE = { label: 250, erfolg: 230, fenster: 470, zaehler: 250, balken: 230, tasten: 260, chat: 130, quest: 250, system: 330 };
 const MALE = {
   label(x, b, h, o) {
     x.textAlign = 'center'; x.textBaseline = 'middle';
@@ -64,6 +65,12 @@ const MALE = {
     T.forEach((t, i) => { const X = s0 + i * (kb + 80); kasten(x, X, 34, kb, 206, 38, '#8d93a0'); kasten(x, X, 20, kb, 190, 38, '#f4f5f8', '#4a4f5c', 8); x.fillStyle = '#23262e'; passend(x, t, kb - 50, 104); x.fillText(t, X + kb / 2, 118); if (i) { x.font = `400 100px ${F}`; umriss(x, '+', X - 40, 118, '#ffffff', 18); } });
   },
   chat(x, b, h, o) { kasten(x, 10, 10, b - 20, h - 20, 18, 'rgba(12,14,22,0.82)'); x.textAlign = 'left'; x.textBaseline = 'middle'; x.fillStyle = o.farbe === '#ffffff' ? '#ffe04a' : o.farbe; passend(x, o.text, b - 80, 66); x.fillText(o.text, 40, h / 2 + 2); },
+  system(x, b, h, o) {
+    const f = o.balkenfarbe === '#5dff7a' ? '#5ff0ff' : o.balkenfarbe, e = 46, weg = (r) => { x.beginPath(); x.moveTo(r + e, r); x.lineTo(b - r, r); x.lineTo(b - r, h - r - e); x.lineTo(b - r - e, h - r); x.lineTo(r, h - r); x.lineTo(r, r + e); x.closePath(); };
+    weg(16); x.fillStyle = 'rgba(10,8,34,0.9)'; x.fill(); x.lineWidth = 9; x.strokeStyle = f; x.stroke(); weg(34); x.lineWidth = 2.5; x.globalAlpha = 0.6; x.stroke(); x.globalAlpha = 0.09; x.fillStyle = f; for (let y = 44; y < h - 40; y += 12) x.fillRect(40, y, b - 80, 4); x.globalAlpha = 1;
+    x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = f; passend(x, o.text2 || 'SYSTEM', b - 330, 54); const w = x.measureText(o.text2 || 'SYSTEM').width; x.fillText(o.text2 || 'SYSTEM', b / 2, 84); for (const s of [-1, 1]) { x.save(); x.translate(b / 2 + s * (w / 2 + 46), 84); x.rotate(Math.PI / 4); x.fillRect(-11, -11, 22, 22); x.restore(); }
+    const z = o.text.split('|'); x.fillStyle = o.farbe; passend(x, z[0], b - 130, z.length > 1 ? 112 : 130); x.fillText(z[0], b / 2, z.length > 1 ? h * 0.52 : h * 0.6); if (z.length > 1) { x.fillStyle = '#cfd6ff'; passend(x, z[1], b - 130, 58); x.fillText(z[1], b / 2, h * 0.78); }
+  },
   quest(x, b, h, o) {
     kasten(x, 20, 20, b - 40, h - 40, 26, '#f3dfb0', '#8a5a24', 12); x.beginPath(); x.arc(118, h / 2, 62, 0, 7); x.fillStyle = '#ffce3a'; x.fill(); x.lineWidth = 9; x.strokeStyle = '#8a5a24'; x.stroke();
     x.fillStyle = '#5a3410'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `400 100px ${F}`; x.fillText('!', 118, h / 2 + 4); x.textAlign = 'left';
@@ -73,7 +80,7 @@ const MALE = {
 const rgb = (f) => f || '#5dff7a';
 registriereEffekt({
   name: 'meme', aliase: ['einblendung', 'hud', 'pop_up'],
-  beschreibung: 'Lustige Einblendung wie in Spielen/im Internet, fest im Bild und immer lesbar: „stil“ label (fette Schrift, optional Pfeil), erfolg (ACHIEVEMENT UNLOCKED), fenster (altes Computer-Fenster), zaehler (AURA +1000), balken (LOADING…), tasten (Ctrl+C), chat (… left the server), quest (SIDE QUEST) – ploppt auf und verschwindet mit „bis“.',
+  beschreibung: 'Lustige Einblendung wie in Spielen/im Internet, fest im Bild und immer lesbar: „stil“ label (fette Schrift, optional Pfeil), erfolg (ACHIEVEMENT UNLOCKED), fenster (altes Computer-Fenster), zaehler (AURA +1000), balken (LOADING…), tasten (Ctrl+C), chat (… left the server), quest (SIDE QUEST), system (dunkle Neon-Tafel „ABILITY UNLOCKED“, „|“ = zweite Zeile, balkenfarbe = Rahmen) – ploppt auf und verschwindet mit „bis“.',
   standard_dauer: 1.6, welt: true, nachlauf: 0.2,
   parameter: {
     stil: { typ: 'wahl', werte: Object.keys(HOEHE), standard: 'label', beschreibung: 'Aussehen (siehe Beschreibung)' },

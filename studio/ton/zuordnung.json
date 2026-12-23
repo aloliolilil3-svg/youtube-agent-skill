@@ -66,13 +66,22 @@
     "fehler": {"vorlauf": 0.0, "laenge": 0.6, "beschreibung": "Fehlermeldung: zwei runde Töne abwärts (dazu seit 23.12.2026, Meme-Fenster)"},
     "gong": {"vorlauf": 0.0, "laenge": 2.5, "ausklang": 1.6, "pause": 3.0, "beschreibung": "großer Tempelgong (dazu seit 23.12.2026, Sagen-Serien)"},
     "affe": {"vorlauf": 0.02, "laenge": 0.9, "beschreibung": "kleiner Affe ruft „Uh-uh-ah-AH!“ (dazu seit 23.12.2026, Serie 093)"},
+    "pfiff": {"vorlauf": 0.02, "laenge": 0.45, "pause": 1.0, "beschreibung": "Kinder-Pfiff „fuit!“ (dazu seit 23.12.2026, Film 095)"},
+    "pfiff_echo": {"vorlauf": 0.05, "laenge": 1.6, "ausklang": 1.4, "pause": 2.0, "beschreibung": "unheimlicher Pfiff aus der Ferne mit Echo (dazu seit 23.12.2026, Film 095)"},
+    "pfiff_leise": {"vorlauf": 0.05, "laenge": 1.4, "ausklang": 0.9, "pause": 1.5, "beschreibung": "unheimlicher Pfiff ganz nah (dazu seit 23.12.2026, Film 095)"},
+    "pfiff_welle": {"vorlauf": 0.1, "laenge": 0.9, "ausklang": 0.7, "pause": 0.5, "beschreibung": "Kraft-Pfiff mit Druckwelle (dazu seit 23.12.2026, Film 095)"},
+    "pfiff_luft": {"vorlauf": 0.02, "laenge": 0.45, "pause": 0.6, "beschreibung": "misslungener Pfiff, nur Luft (dazu seit 23.12.2026, Film 095)"},
+    "herzschlag": {"vorlauf": 0.0, "laenge": 1.1, "ausklang": 0.6, "pause": 1.3, "beschreibung": "zwei dumpfe Herzschläge (dazu seit 23.12.2026, Film 095)"},
+    "knarren": {"vorlauf": 0.0, "laenge": 1.3, "ausklang": 0.8, "pause": 2.0, "beschreibung": "altes Holz knarrt (dazu seit 23.12.2026, Film 095)"},
+    "licht_aus": {"vorlauf": 0.0, "laenge": 0.5, "pause": 0.4, "beschreibung": "Licht geht aus: Klack und absterbendes Summen (dazu seit 23.12.2026, Film 095)"},
+    "tiefdroehn": {"vorlauf": 0.15, "laenge": 2.2, "ausklang": 1.4, "pause": 2.5, "beschreibung": "tiefes, anschwellendes Dröhnen (dazu seit 23.12.2026, Film 095)"},
     "bruellen": {"vorlauf": 0.05, "laenge": 1.7, "ausklang": 1.0, "pause": 1.5, "beschreibung": "Riese brüllt „Roaar!“, kinderfreundlich (dazu seit 23.12.2026, Serie 094)"}
   },
   "teppiche": ["regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"],
   "stimmungen": ["froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"],
   "wichtigkeit": [
-    "knall", "bonk", "bumm", "bruellen", "platsch", "scheppern", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
-    "gong", "affe", "fehler", "plopp", "gackern", "schnauben", "bellen", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "uhrschlag", "klirr",
+    "knall", "bonk", "bumm", "pfiff_welle", "pfiff_echo", "pfiff_leise", "pfiff", "bruellen", "platsch", "scheppern", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
+    "gong", "affe", "fehler", "plopp", "gackern", "schnauben", "bellen", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "tiefdroehn", "licht_aus", "herzschlag", "pfiff_luft", "knarren", "regenbogen", "uhrschlag", "klirr",
     "noten", "papier", "kratzen", "knusper", "schnurren", "tuer", "ticken", "pling", "trippeln", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch",
     "glitzer", "kaelte", "schimmer", "schweben", "wind", "wusch_lang", "wusch"
   ],
@@ -127,6 +136,9 @@
     "muenzen": {"geraeusch": "muenze", "staerke": 0.5, "spielraum": 0.4},
     "noten": {"geraeusch": "noten", "staerke": 0.45, "spielraum": 0.6},
     "oeffnen": [
+      {"wenn": {"requisit_typ": ["mondauge"]}, "geraeusch": "tiefdroehn", "staerke": 0.6, "spielraum": 0.2, "vorrang": 1, "hinweis": "der Mond ist ein Auge (095)"},
+      {"wenn": {"requisit_typ": ["nachthand"]}, "geraeusch": "schockwelle", "staerke": 0.5, "spielraum": 0.3, "hinweis": "Riesenhand packt zu (095)"},
+      {"wenn": {"requisit_typ": ["schuhpaar"]}, "geraeusch": "tuer", "staerke": 0.3, "spielraum": 0.3, "hinweis": "Schuh wird gerade gerückt (095)"},
       {"wenn": {"requisit_typ": ["steinei", "mondball"]}, "geraeusch": "stein", "staerke": 0.65, "spielraum": 0.3, "vorrang": 1, "hinweis": "Stein-Ei oder Mond bekommt Risse (093/094)"},
       {"wenn": {"requisit_typ": ["goldstab"]}, "geraeusch": "blitz_zing", "staerke": 0.6, "spielraum": 0.2, "vorrang": 1, "hinweis": "der goldene Stab wächst (093)"},
       {"wenn": {"requisit_typ": ["wasserfall"]}, "geraeusch": "platsch", "staerke": 0.5, "spielraum": 0.3, "hinweis": "der Wasserfall teilt sich (093)"},
@@ -135,11 +147,16 @@
       {"wenn": {"requisit_typ": {"nicht": ["auspack_geschenk", "geschenk", "roter_brief", "goetterhand", "waldbaum", "steinei", "goldstab", "wasserfall", "mondball", "sonnenball"]}}, "geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2, "hinweis": "die Götterhand wechselt die Haltung ohne Geräusch (das Licht dazu klingt); ein nachwachsender waldbaum bleibt still (081 Teil 2: Ton in der Korrektur-Datei)"}
     ],
     "platsch": {"geraeusch": "platsch", "staerke": 0.6},
+    "pfeifwelle": [
+      {"wenn": {"radius": ">=2"}, "geraeusch": "pfiff_welle", "staerke": 0.75, "vorrang": 1, "hinweis": "Kraft-Pfiff (Film 095)"},
+      {"wenn": {"radius": "<2"}, "geraeusch": "pfiff", "staerke": 0.55, "vorrang": 1}
+    ],
+    "manga": {"geraeusch": "schockwelle", "staerke": 0.4, "spielraum": 0.1, "vorrang": -1, "hinweis": "Schwarz-Weiß-Treffer"},
     "laserblick": {"geraeusch": "strahl", "staerke": 0.7, "vorrang": 1},
     "meme": [
       {"wenn": {"stil": "label"}, "geraeusch": "plopp", "staerke": 0.4, "spielraum": 0.3, "vorrang": -1},
       {"wenn": {"stil": "fenster"}, "geraeusch": "fehler", "staerke": 0.6, "spielraum": 0.2, "vorrang": 1, "hinweis": "Fehler-Fenster geht auf"},
-      {"wenn": {"stil": ["erfolg", "quest"]}, "geraeusch": "pling", "staerke": 0.5, "spielraum": 0.3},
+      {"wenn": {"stil": ["erfolg", "quest", "system"]}, "geraeusch": "pling", "staerke": 0.5, "spielraum": 0.3},
       {"wenn": {"stil": ["zaehler", "balken"]}, "geraeusch": "muenze", "staerke": 0.35, "spielraum": 0.4, "vorrang": -1},
       {"wenn": {"stil": ["tasten", "chat"]}, "geraeusch": "plopp", "staerke": 0.45, "spielraum": 0.2}
     ],
@@ -317,6 +334,7 @@
   "ohne_geraeusch": {
     "hinweis": "Gehen, Reden, Leerlauf und kleine Gesten bekommen kein Geräusch (die Stimme erzählt).",
     "aktionen": [
+      "pfiff", "mantel_zuhalten", "abschirmen", "zugreifen",
       "gehen_zu", "rennen_zu", "schleichen_zu", "gleiten_zu", "jagen", "im_kreis_rennen", "schwimmen_zu",
       "drehen", "hinsetzen", "aufstehen", "hinlegen", "platzieren", "aufheben", "halten", "ablegen", "geben",
       "reden", "nicken", "kopfschuetteln", "zeigen", "anschauen", "lachen", "weinen", "erschrecken", "schulterzucken",

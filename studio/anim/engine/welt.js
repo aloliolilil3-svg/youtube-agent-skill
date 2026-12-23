@@ -149,11 +149,12 @@ const FINAL = {
     tDiffuse: { value: null }, tBlend: { value: null }, blend: { value: 0 },
     overlayFarbe: { value: new THREE.Color(1, 1, 1) }, overlay: { value: 0 },
     saettigung: { value: 1.1 }, waerme: { value: 0.2 }, kontrast: { value: 1.04 }, vignette: { value: 0.28 }, aspekt: { value: 9 / 16 },
+    manga: { value: 0 }, mangaInvers: { value: 0 },
   },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
   fragmentShader: `
 uniform sampler2D tDiffuse; uniform sampler2D tBlend; uniform float blend; uniform vec3 overlayFarbe; uniform float overlay;
-uniform float saettigung; uniform float waerme; uniform float kontrast; uniform float vignette; uniform float aspekt; varying vec2 vUv;
+uniform float saettigung; uniform float waerme; uniform float kontrast; uniform float vignette; uniform float aspekt; uniform float manga; uniform float mangaInvers; varying vec2 vUv;
 vec3 grade(vec3 c){
   float l = dot(c, vec3(0.2126, 0.7152, 0.0722));
   c = mix(vec3(l), c, saettigung);
@@ -163,8 +164,21 @@ vec3 grade(vec3 c){
   float v = 1.0 - smoothstep(0.32, 0.95, length(d) * 1.2);
   return c * mix(1.0, v, vignette);
 }
+float hell(vec2 u){ return dot(texture2D(tDiffuse, u).rgb, vec3(0.3, 0.59, 0.11)); }
+// Schwarz-Weiß-Comicbild (Effekt „manga“): Tuschelinien an den Kanten, Schwarz, Rasterpunkte und Papierweiß
+vec3 comic(vec2 u, float inv){
+  vec2 p = vec2(1.0 / 1080.0, 1.0 / 1920.0) * 2.2;
+  float dx = hell(u + vec2(p.x, 0.0)) - hell(u - vec2(p.x, 0.0)), dy = hell(u + vec2(0.0, p.y)) - hell(u - vec2(0.0, p.y));
+  float linie = smoothstep(0.07, 0.17, length(vec2(dx, dy))), l = hell(u);
+  vec2 q = mat2(0.7071, -0.7071, 0.7071, 0.7071) * (u * vec2(aspekt, 1.0)) * 150.0;
+  float radius = mix(0.66, 0.12, smoothstep(0.14, 0.46, l)), punkt = smoothstep(radius - 0.06, radius + 0.06, length(fract(q) - 0.5));
+  float ton = l < 0.12 ? 0.0 : (l > 0.46 ? 1.0 : punkt);
+  float w = ton * (1.0 - linie);
+  return vec3(mix(w, 1.0 - w, inv)) * vec3(1.0, 0.985, 0.965);
+}
 void main(){
   vec3 c = grade(texture2D(tDiffuse, vUv).rgb);
+  if (manga > 0.0) c = mix(c, comic(vUv, mangaInvers), manga);
   if (blend > 0.0) c = mix(c, texture2D(tBlend, vUv).rgb, blend);
   c = mix(c, overlayFarbe, overlay);
   gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0);

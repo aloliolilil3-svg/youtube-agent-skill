@@ -42,7 +42,8 @@ GERAEUSCHE = {"wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "
               "schnauben",   # dazu am 23.12.2026 (Film 081: der Wolkenstier)
               "kratzen", "schnurren", "bellen",   # dazu am 23.12.2026 (Film 076: der Mond am Schornstein; Hunde)
               "knusper",   # dazu am 23.12.2026 (Film 085: der Biss in die Gurke)
-              "bonk", "bumm", "fehler", "gong", "affe", "bruellen"}   # dazu am 23.12.2026 (Sagen-Serien 093/094)
+              "bonk", "bumm", "fehler", "gong", "affe", "bruellen",   # Sagen-Serien 093/094, 23.12.2026
+              "pfiff", "pfiff_echo", "pfiff_leise", "pfiff_welle", "pfiff_luft", "herzschlag", "knarren", "licht_aus", "tiefdroehn"}   # Film 095, 23.12.2026
 TEPPICHE = {"regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"}
 STIMMUNGEN = {"froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"}
 SPEKTAKEL = ("aura", "aufladen", "schockwelle", "strahl", "zahlen", "plus_eins", "zeitlupe", "explosion",

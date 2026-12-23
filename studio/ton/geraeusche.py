@@ -118,6 +118,15 @@ NAMEN = {
     "gong": "großer Tempelgong – warm und langsam aufblühend",
     "affe": "kleiner Affe ruft – „Uh-uh-ah-AH!“ (lustig)",
     "bruellen": "Riese brüllt – tiefes, raues „Roaar!“ (kinderfreundlich)",
+    "pfiff": "kurzer, frecher Kinder-Pfiff nach oben",
+    "pfiff_echo": "unheimlicher, langsamer Pfiff aus der Ferne mit Echo (der Pfeifer antwortet)",
+    "pfiff_leise": "derselbe unheimliche Pfiff ganz nah: trocken, viel Atem, kein Hall",
+    "pfiff_welle": "Kraft-Pfiff mit Druckwelle – Pfiff nach oben, Wusch und tiefer Bumm",
+    "pfiff_luft": "Pfiff misslingt – nur Luft, „pfff“",
+    "herzschlag": "zwei dumpfe Herzschläge – Spannung",
+    "knarren": "altes Holz knarrt langsam (Dach, Tür, Dielen)",
+    "licht_aus": "Licht geht aus – Klack und absterbendes Summen",
+    "tiefdroehn": "tiefes, anschwellendes Dröhnen – etwas Riesiges ist da",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
@@ -127,7 +136,7 @@ EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
 # Klänge mit festen Tönen: Varianten verstimmen sie höchstens um ±6 Cent (passt weiter zur Musik)
 MUSIKALISCH = frozenset({"pling", "muenze", "glitzer", "schimmer", "magie", "noten", "regenbogen", "tada",
-                         "schweben", "aufladen", "uhrschlag", "gong", "fehler"})
+                         "schweben", "aufladen", "uhrschlag", "gong", "fehler", "pfiff", "pfiff_echo", "pfiff_leise"})
 
 __all__ = ["EINZEL", "MUSIKALISCH", "NAMEN", "RATE", "SPITZE_DB", "TEPPICHE", "erzeuge",
            "erzeuge_teppich", "lautheit", "schreibe_wav", "treffpunkt", "zeichne_bild"]
@@ -1778,6 +1787,140 @@ def _bruellen(k):
     y *= (_rampe(t / 0.06) * _aus(t, d - 0.5, 0.5))[:, None]
     k.treff = 0.05
     return _hall(y, 1.2, 0.18, hell=0.25, samen=66)
+
+
+def _gleiten(t, punkte):
+    """Tonhöhe (Hz) aus Stützpunkten (Sekunde, Hz), weich verbunden – für Pfiffe."""
+    zeit = np.array([p[0] for p in punkte], dtype=float)
+    hoehe = np.log2([p[1] for p in punkte])
+    i = np.clip(np.searchsorted(zeit, t, side="right") - 1, 0, len(zeit) - 2)
+    u = np.clip((t - zeit[i]) / (zeit[i + 1] - zeit[i]), 0.0, 1.0)
+    return 2.0 ** (hoehe[i] + (hoehe[i + 1] - hoehe[i]) * u * u * (3 - 2 * u))
+
+
+def _nachtpfiff(k, atem: float) -> np.ndarray:
+    # Eigenes Motiv des Pfeifers (dazugekommen am 23.12.2026 für Film 095): langsam von A5 hoch zu D6, kurz stehen, dann
+    # müde hinunter zu F5 – einsam, nicht schrill; leichtes Zittern (5 Hz), „atem“ = wie viel Luft man hört.
+    t = _t(1.45 * k.zeit)
+    d = t[-1]
+    f = _gleiten(t, [(0.0, 830.0), (0.12, 880.0), (0.42 * d, 1174.7), (0.6 * d, 1174.7), (d, 698.5)]) * k.ton
+    f = f * (1 + 0.010 * _rampe(t / 0.5) * np.sin(2 * np.pi * 5.0 * t + k.rng.uniform(0, 6.28)))
+    h = _rampe(t / 0.09) * _aus(t, d - 0.42, 0.42) * (0.82 + 0.18 * np.sin(np.pi * t / d))
+    luft = _malen(k.rng, len(t) / RATE + 0.01, lambda tt, ff: _band(ff, 1500.0, 0.9) * _tp(ff, 5000.0), kanaele=1)[:len(t), 0]
+    return _pfeife(k.rng, f, h) + atem * luft * _rampe(t / 0.05) * _aus(t, d - 0.3, 0.3)
+
+
+@_rezept("pfiff")
+def _pfiff(k):
+    # Kinder-Pfiff „fuit!“ (Film 095): A5 → E6 in 0,3 s mit kleinem Schwung über das Ziel hinaus, etwas Luft, kleiner Raum.
+    t = _t(0.36 * k.zeit)
+    d = t[-1]
+    f = _gleiten(t, [(0.0, 880.0), (0.3 * d, 920.0), (0.78 * d, 1360.0), (d, 1318.5)]) * k.ton
+    k.treff = 0.03
+    return _hall(_pfeife(k.rng, f, _rampe(t / 0.03) * _aus(t, d - 0.09, 0.09)), 0.5, 0.12, hell=0.4, samen=71)
+
+
+@_rezept("pfiff_echo")
+def _pfiff_echo(k):
+    # Der Pfeifer antwortet aus der Ferne: Nachtpfiff, dunkel gefiltert, zwei Echos zwischen den Häusern, weiter Hall.
+    x = _filter(_nachtpfiff(k, 0.02), ("tp", 2600.0))
+    k.treff = 0.12
+    return (_hall(_echo(x, 0.31, 0.38, 2, tp=1700.0), 1.5, 0.34, hell=0.25, samen=72))[:_n(2.45)] * _aus(_t(2.45), 1.9, 0.55)[:, None]
+
+
+@_rezept("pfiff_leise")
+def _pfiff_leise(k):
+    # Derselbe Pfiff direkt hinter dem Ohr: ganz trocken, viel Atem, leicht zur Seite – er ist nah.
+    k.treff = 0.12
+    return _pan(_nachtpfiff(k, 0.16), 0.45 * k.seite)
+
+
+@_rezept("pfiff_welle")
+def _pfiff_welle(k):
+    # Pfeif-Kraft (Film 095): Pfiff schießt in 0,2 s von A5 auf A6 und kippt weg, dazu ein breites Wusch und nach 0,14 s
+    # ein tiefer Bumm (150 → 78 Hz) – die Druckwelle trifft.
+    t = _t(1.05 * k.zeit)
+    f = _gleiten(t, [(0.0, 880.0), (0.2, 1760.0), (0.42, 1600.0), (1.05 * k.zeit, 900.0)]) * k.ton
+    y = 0.62 * _pfeife(k.rng, f, _rampe(t / 0.02) * np.exp(-np.maximum(t - 0.16, 0) / 0.17))
+    y = _stereo(y) + 0.5 * _malen(k.rng, len(t) / RATE + 0.01, lambda tt, ff: np.exp(-((tt - 0.17) / 0.13) ** 2) * _band(ff, 700.0 + 900.0 * np.clip(tt / 0.3, 0, 1), 0.8) * _tp(ff, 6000.0), korrelation=0.4)[:len(t)]
+    b = np.maximum(t - 0.14, 0)
+    bumm = np.sin(_phase(78.0 + 72.0 * np.exp(-b / 0.045))) * np.exp(-b / 0.2) * (t >= 0.14) * _rampe(b / 0.004)
+    k.treff = 0.14
+    return _hall(_rund(y + 0.95 * _stereo(bumm), 1.4) * _aus(t, len(t) / RATE - 0.2, 0.2)[:, None], 0.9, 0.2, hell=0.35, samen=73)
+
+
+@_rezept("pfiff_luft")
+def _pfiff_luft(k):
+    # Es kommt nur Luft: weiches „pfff“ (Rauschen um 1,6 kHz, sinkt), ganz leise ein brüchiger Rest-Ton, der sofort abreißt.
+    t = _t(0.62 * k.zeit)
+    d = t[-1]
+    luft = _malen(k.rng, len(t) / RATE + 0.01, lambda tt, ff: _band(ff, 1900.0 - 900.0 * np.clip(tt / d, 0, 1), 0.75) * _tp(ff, 5500.0), korrelation=0.6)[:len(t)]
+    rest = _pfeife(k.rng, _gleiten(t, [(0.0, 760.0), (0.16, 830.0), (d, 640.0)]) * k.ton, _rampe(t / 0.02) * np.exp(-t / 0.05))
+    return luft * (_rampe(t / 0.02) * np.exp(-t / 0.2) * _aus(t, d - 0.12, 0.12))[:, None] + 0.12 * _stereo(rest)
+
+
+@_rezept("herzschlag")
+def _herzschlag(k):
+    # Zwei Herzschläge „bu-bumm … bu-bumm“: weiche Sinus-Stöße 128 → 80 Hz mit dumpfem Klopfen, 0,62 s auseinander.
+    y = np.zeros(_n(1.35))
+    for i in range(2):
+        for dt, laut in ((0.0, 0.72), (0.19, 1.0)):
+            t = _t(0.3)
+            s = np.sin(_phase(80.0 * k.ton + 48.0 * np.exp(-t / 0.03))) * np.exp(-t / 0.085) * _rampe(t / 0.006) * _aus(t, 0.2, 0.1)
+            s = s + 0.22 * _norm(_filter(k.rng.standard_normal(len(t)) * np.exp(-t / 0.02), ("bp", 260.0, 0.8), ("tp", 700.0), nachlauf=0.0)[:len(t)])
+            a = int((i * 0.66 * k.zeit + dt) * RATE)
+            y[a:a + len(s)] += laut * s[:max(0, len(y) - a)]
+    return _hall(_rund(y, 1.3), 0.4, 0.08, hell=0.2, samen=74)
+
+
+@_rezept("knarren")
+def _knarren(k):
+    # Altes Holz knarrt: Haftreib-Impulse (18 → 46 je Sekunde, unregelmäßig) regen drei Holz-Resonanzen an (310, 640, 1150 Hz);
+    # wird zur Mitte hin schneller und reißt mit einem kleinen Knack ab.
+    d = 1.25 * k.zeit
+    n = _n(d)
+    t = _t(d)[:n]
+    impuls = np.zeros(n)
+    p = 0.02
+    while p < d - 0.1:
+        u = p / d
+        impuls[int(p * RATE)] = (0.35 + 0.65 * np.sin(np.pi * min(1.0, u * 1.05))) * k.rng.uniform(0.6, 1.0)
+        p += 1.0 / ((18.0 + 30.0 * np.sin(np.pi * u)) * k.rng.uniform(0.8, 1.25))
+    y = sum(g * _filter(impuls, ("bp", f * k.ton, q), ("tp", 2800.0), nachlauf=0.0)[:n] * RATE / f for f, q, g in ((310.0, 9.0, 1.0), (640.0, 11.0, 0.7), (1150.0, 9.0, 0.35)))
+    return _hall(_norm(y) * _aus(t, d - 0.12, 0.12), 0.8, 0.16, hell=0.25, samen=75)
+
+
+@_rezept("licht_aus")
+def _licht_aus(k):
+    # Laterne geht aus: Relais-Klack (2 Klicks), darunter Summen 200 Hz (100-Hz-Netz) das in 0,35 s absackt und verstummt.
+    t = _t(0.6 * k.zeit)
+    f = 196.0 * k.ton * 2.0 ** (-1.1 * _rampe(t / 0.45))
+    summen = (np.sin(_phase(f)) + 0.5 * np.sin(_phase(2 * f)) + 0.28 * np.sin(_phase(3 * f))) * np.exp(-t / 0.16) * _rampe(t / 0.01) * _aus(t, t[-1] - 0.12, 0.12)
+    klack = np.zeros(len(t))
+    for s, laut in ((0.0, 1.0), (0.028, 0.6)):
+        a = int(s * RATE)
+        m = min(_n(0.03), len(t) - a)
+        klack[a:a + m] += laut * k.rng.standard_normal(m) * np.exp(-_t(0.03)[:m] / 0.004)
+    klack = _norm(_filter(klack, ("bp", 1700.0, 1.2), ("tp", 5000.0), nachlauf=0.0)[:len(t)])
+    k.treff = 0.0
+    return _hall(0.8 * summen + 0.7 * klack, 0.7, 0.18, hell=0.3, samen=76)
+
+
+@_rezept("tiefdroehn")
+def _tiefdroehn(k):
+    # Etwas Riesiges ist da: zwei tiefe, gegeneinander schwebende Töne (82 und 87 Hz, dazu Quinte und Oktave), schwellen in 1,2 s
+    # an, sinken einen Halbton und reißen weich ab; darüber dunkles Atmen (um 300 Hz). Spannung ohne Schreck.
+    d = 2.4
+    t = _t(d)
+    s = 2.0 ** (-_rampe((t - 0.9) / 1.2) / 12.0) * k.ton
+    y = np.zeros((len(t), 2))
+    for f0, laut, pan in ((82.4, 1.0, -0.3), (86.9, 0.9, 0.3), (123.5, 0.55, 0.0), (164.8, 0.42, -0.2), (174.0, 0.34, 0.2)):
+        y += _pan(laut * np.sin(_phase(f0 * s) + k.rng.uniform(0, 6.28)), pan)
+    atem = _malen(k.rng, d + 0.01, lambda tt, ff: _band(ff, 300.0, 0.6) * _tp(ff, 1200.0), korrelation=0.3)[:len(t)]
+    y = _rund(0.5 * y + 0.35 * atem, 1.3) * (_rampe(t / 1.2) ** 1.4 * _aus(t, 1.75, 0.65))[:, None]
+    k.treff = 0.35
+    return y
+
 
 
 @_rezept("knusper")

@@ -534,7 +534,7 @@ export class Film {
       }
       // ziel(ref): Mitte eines zweiten Ziels (Figur, „figur.teil“, Requisit, Spot, [x, y, z]) in Weltkoordinaten – z. B. für „strahl“
       const ziel = (ref) => { const i = this.zielInfo(sz, ref, t, true); return i ? (i.art === 'spot' ? i.punkt : i.mitte).clone() : null; };
-      inst.update(t - ef.von, { dauer: ef.bis - ef.von, u: clamp((t - ef.von) / Math.max(ef.bis - ef.von, 1e-3)), kamera: welt.kamera, t, zielGroesse: this.zielGroesse(sz, ef.an), ziel });
+      inst.update(t - ef.von, { dauer: ef.bis - ef.von, u: clamp((t - ef.von) / Math.max(ef.bis - ef.von, 1e-3)), kamera: welt.kamera, t, zielGroesse: this.zielGroesse(sz, ef.an), ziel, bild: welt.finalPass.uniforms });
     }
 
     // 6) Texte in der Welt
@@ -612,7 +612,7 @@ export class Film {
     const i = this.einstellungsIndex(t);
     const ub = this.ueberblendung(i, t);
     const F = this.welt.finalPass.uniforms;
-    F.blend.value = 0;
+    F.blend.value = 0; F.manga.value = 0; F.mangaInvers.value = 0;
     this.welt.setzeOverlay('#000000', 0);
     if (ub) {
       this.bereiteVor(ub.andere, t);

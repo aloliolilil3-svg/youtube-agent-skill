@@ -41,7 +41,7 @@ registriereKoerper({
 const GESICHT_GROESSE = 512;
 
 function baueMensch(ctx, a) {
-  const m = menschMasse(a);
+  const m = a._masse || menschMasse(a);   // _masse: eigene Maße eines abgeleiteten Körpers (z. B. „pfeifer“)
   const seed = hash32(`${ctx.seed}|${ctx.id}`);
   const haut = hex(a.haut, '#f6d2b0');
   const hautMat = material(haut, { rau: 0.6 });
