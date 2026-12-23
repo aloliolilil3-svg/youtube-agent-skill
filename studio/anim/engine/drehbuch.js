@@ -390,6 +390,7 @@ export class Film {
         let p;
         if (rz.an.hand === 'beide') p = a.hand_rechts.getWorldPosition(V()).add(a.hand_links.getWorldPosition(V())).multiplyScalar(0.5).add(V(0, -R.groesse * 0.35, 0));
         else if (rz.an.hand === 'kopf') p = a.oben.getWorldPosition(V()).add(V(0, -0.3 * F.spur.masse.kopfSkala, 0));
+        else if (rz.an.hand === 'fuesse') p = V(F.z.x, F.z.y, F.z.z);   // unter den Füßen (Reitwolke, Brett): bewegt und dreht sich mit
         else p = a[rz.an.hand === 'links' ? 'hand_links' : 'hand_rechts'].getWorldPosition(V()).add(V(0, -R.groesse * 0.25, 0));
         const rr = F.z.richtung;
         // „halte_aussen“: so weit neben der Hand (vom Körper weg), damit z. B. ein Besenkopf nicht vor dem Gesicht steht

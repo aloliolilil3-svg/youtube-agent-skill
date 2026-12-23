@@ -188,3 +188,10 @@ export function fernberge(ctx, o = {}) {
   for (let i = 0; i < n; i++) { const a = ((von + (bis - von) * ((i + 0.5) / n)) * PI) / 180, h = h0 + r() * (h1 - h0), m = new THREE.Mesh(new THREE.ConeGeometry(h * (0.35 + r() * 0.2), h, 5), bau.material(pick(r, farben), { rau: 1, flach: true })); m.position.set(Math.sin(a) * R, y + h / 2 - 0.5, Math.cos(a) * R); m.rotation.y = r() * 3; m.castShadow = false; g.add(m); }
   return keineVerdeckung(g);
 }
+
+/** Himmelswolken aus weichen Kugelhaufen, nie überstrahlt: liste [[x, y, z, s], …] (s = halbe Breite in m). */
+export function himmelswolken(ctx, liste, farbe = '#e6edf7', glut = 0.1) {
+  const r = ctx.zufall, L = [];
+  for (const [x, y, z, s] of liste) for (const [dx, dy, k] of [[0, 0.1, 0.62], [-0.55, 0, 0.44], [0.55, 0, 0.46], [-0.95, -0.08, 0.28], [0.98, -0.08, 0.3], [0.2, 0.3, 0.4], [-0.25, 0.26, 0.36]]) L.push({ pos: [x + dx * s, y + dy * s, z + (r() - 0.5) * 0.4 * s], s: [k * s, k * s * 0.68, k * s * 0.8], farbe: hellig(farbe, (r() - 0.5) * 0.03) });
+  return wolkenmeer(ctx, { n: 0, liste: L, glut, leucht: farbe });
+}

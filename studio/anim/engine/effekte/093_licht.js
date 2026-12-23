@@ -3,12 +3,12 @@
 import { registriereLicht, hole } from '../registry.js';
 const L = (name, beschreibung, werte) => { if (!hole('licht', name)) registriereLicht({ name, beschreibung, werte: { fenster_himmel: werte.himmel_horizont, vignette: 0.24, kontrast: 1.05, lampen: 0.6, ...werte } }); };
 L('sagentag', 'Märchenhafter Sagen-Tag: tiefblauer Himmel, warmer Horizont, klare Sonne, satte Farben.', {
-  himmel_oben: '#2f86e0', himmel_horizont: '#ffe3b0', himmel_unten: '#a9d6e8', sonne_farbe: '#fff0d2', sonne_staerke: 2.9, sonne_hoehe: 42, sonne_richtung: -38, sonne_glanz: 0.5,
-  hemi_himmel: '#dff0ff', hemi_boden: '#8a9a68', hemi_staerke: 1.25, fuell_farbe: '#ffeedd', fuell_staerke: 0.7, nebel_farbe: '#cfe6ee', nebel_nah: 45, nebel_fern: 210,
+  himmel_oben: '#0f6ff0', himmel_horizont: '#a9e2ff', himmel_unten: '#a9d6e8', sonne_farbe: '#fff0d2', sonne_staerke: 2.9, sonne_hoehe: 42, sonne_richtung: -38, sonne_glanz: 0.5,
+  hemi_himmel: '#dff0ff', hemi_boden: '#8a9a68', hemi_staerke: 1.25, fuell_farbe: '#ffeedd', fuell_staerke: 0.7, nebel_farbe: '#b9e2f6', nebel_nah: 48, nebel_fern: 230,
   belichtung: 1.0, bloom_staerke: 0.32, bloom_schwelle: 0.88, saettigung: 1.2, waerme: 0.08 });
 L('himmelslicht', 'Himmelspalast: türkis-rosa-goldener Himmel, weiches helles Licht von überall, Gold glänzt.', {
-  himmel_oben: '#5fa8ea', himmel_horizont: '#ffd9c2', himmel_unten: '#ffe9cf', sonne_farbe: '#fff0cf', sonne_staerke: 2.5, sonne_hoehe: 46, sonne_richtung: -35, sonne_glanz: 0.6,
-  hemi_himmel: '#fff4ff', hemi_boden: '#d9b7a8', hemi_staerke: 1.35, fuell_farbe: '#ffe6d2', fuell_staerke: 0.6, nebel_farbe: '#ffe2d0', nebel_nah: 34, nebel_fern: 170,
+  himmel_oben: '#2f8dff', himmel_horizont: '#ffc4dc', himmel_unten: '#ffe0ea', sonne_farbe: '#fff0cf', sonne_staerke: 2.5, sonne_hoehe: 46, sonne_richtung: -35, sonne_glanz: 0.6,
+  hemi_himmel: '#fff4ff', hemi_boden: '#d9b7a8', hemi_staerke: 1.35, fuell_farbe: '#ffe6d2', fuell_staerke: 0.6, nebel_farbe: '#ffd6e2', nebel_nah: 34, nebel_fern: 170,
   belichtung: 0.96, bloom_staerke: 0.36, bloom_schwelle: 0.9, saettigung: 1.18, waerme: 0.08 });
 L('unterwasser', 'Unter dem Meer: türkisblauer Nebel, Licht von oben, Gold und Korallen leuchten.', {
   himmel_oben: '#2aa6d8', himmel_horizont: '#0f6ea6', himmel_unten: '#0a3f70', sonne_farbe: '#d8fbff', sonne_staerke: 2.2, sonne_hoehe: 72, sonne_richtung: -20, sonne_glanz: 0,

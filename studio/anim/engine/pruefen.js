@@ -303,10 +303,10 @@ export function pruefeDrehbuch(db, { zeilen = null, zeiten, nachlauf = STANDARD_
       }
       let anObj = null;
       if (an != null) {
-        const m = /^([a-z][a-z0-9_]*)\.(hand_rechts|hand_links|haende|kopf)$/.exec(an);
-        if (!m) F(`${RP}.an`, `„an“ muss "figur.hand_rechts", "figur.hand_links", "figur.haende" oder "figur.kopf" sein (z. B. "mia.hand_rechts").`);
+        const m = /^([a-z][a-z0-9_]*)\.(hand_rechts|hand_links|haende|kopf|fuesse)$/.exec(an);
+        if (!m) F(`${RP}.an`, `„an“ muss "figur.hand_rechts", "figur.hand_links", "figur.haende", "figur.kopf" oder "figur.fuesse" sein (z. B. "mia.hand_rechts").`);
         else if (!roh.figuren || !roh.figuren[m[1]]) F(`${RP}.an`, `Figur „${m[1]}“ ist nicht in dieser Szene (unter "figuren" der Szene eintragen).`);
-        else anObj = { figur: m[1], hand: m[2] === 'hand_rechts' ? 'rechts' : m[2] === 'hand_links' ? 'links' : m[2] === 'haende' ? 'beide' : 'kopf' };
+        else anObj = { figur: m[1], hand: m[2] === 'hand_rechts' ? 'rechts' : m[2] === 'hand_links' ? 'links' : m[2] === 'haende' ? 'beide' : m[2] };
       }
       if (!p && !anObj) F(RP, 'Requisit braucht „spot“, „pos“ oder „an“ (z. B. "an": "mia.hand_rechts").');
       const t0 = von != null ? zeit(von, `${RP}.von`) : null;
