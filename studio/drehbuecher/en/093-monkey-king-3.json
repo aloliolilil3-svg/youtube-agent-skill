@@ -9887,16 +9887,6 @@
    "aktionen": [
     {
      "wer": "gen",
-     "was": "schweben",
-     "von": "S38.ende+11.20",
-     "dauer": 1.4,
-     "hoehe": 6,
-     "aufstieg": 0.1,
-     "drehen": 0,
-     "taumeln": 0
-    },
-    {
-     "wer": "gen",
      "was": "anime_aufladen",
      "von": "S38.ende+11.22",
      "dauer": 0.55,
@@ -10416,16 +10406,6 @@
      "was": "faust_heben",
      "von": "S38.ende+13.92",
      "dauer": 0.95
-    },
-    {
-     "wer": "gen",
-     "was": "schweben",
-     "von": "S38.ende+13.90",
-     "dauer": 0.42,
-     "hoehe": 6.8,
-     "aufstieg": 0.1,
-     "drehen": 0,
-     "taumeln": 0
     },
     {
      "wer": "gen",
@@ -13652,7 +13632,7 @@
    "figuren": {
     "wache": {
      "pos": [
-      -1.8,
+      -2.08,
       0.2,
       -0.4
      ],
@@ -13670,7 +13650,7 @@
     },
     "wache3": {
      "pos": [
-      1.95,
+      2.22,
       0.2,
       -0.4
      ],
@@ -13763,14 +13743,14 @@
     {
      "kamera": {
       "pos": [
-       -2.7,
+       -2.5,
        1.4,
        4.8
       ],
       "blick": [
-       -1.702,
-       1.581,
-       -0.401
+       -1.983,
+       1.585,
+       -0.41
       ],
       "fov": 44,
       "bewegung": "leicht_ran"
@@ -13780,14 +13760,14 @@
      "von": "S55~were-0.05",
      "kamera": {
       "pos": [
-       1.0,
+       1.5,
        1.35,
        5.0
       ],
       "blick": [
-       1.835,
-       1.452,
-       -0.444
+       2.104,
+       1.455,
+       -0.439
       ],
       "fov": 52,
       "bewegung": "fahrt_rechts"
@@ -13847,7 +13827,7 @@
      "wer": "hkoenig",
      "was": "gebeugt",
      "von": "S56-0.12",
-     "dauer": 3.2,
+     "dauer": 4.6,
      "tiefe": 1.55,
      "nicken": -0.95,
      "ausdruck": "panik"
@@ -13886,9 +13866,9 @@
        1.6
       ],
       "blick": [
-       -0.008,
-       4.754,
-       -5.26
+       -0.017,
+       4.074,
+       -5.129
       ],
       "pos_ende": [
        0.15,
@@ -13896,9 +13876,9 @@
        0.3
       ],
       "blick_ende": [
-       0.0,
-       2.365,
-       -4.999
+       0.001,
+       1.622,
+       -4.564
       ],
       "fov": 50
      }
@@ -13912,9 +13892,9 @@
        -1.6
       ],
       "blick": [
-       -0.001,
-       2.391,
-       -5.036
+       0.001,
+       1.607,
+       -4.584
       ],
       "fov": 44,
       "bewegung": "ranfahren"
@@ -14339,8 +14319,8 @@
      ],
      "radius": 1.6,
      "hoehe": 20,
-     "helligkeit": 0.45,
-     "licht": 1.0,
+     "helligkeit": 0.14,
+     "licht": 0.4,
      "aufbau": 0.4
     },
     {

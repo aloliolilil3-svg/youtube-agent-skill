@@ -128,7 +128,7 @@
       ],
       "fov": 40,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -174,7 +174,7 @@
       ],
       "fov": 38,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -193,7 +193,7 @@
       0,
       0
      ],
-     "ausdruck": "entschlossen",
+     "ausdruck": "freude",
      "richtung": 0
     }
    },
@@ -202,30 +202,33 @@
      "id": "h1",
      "typ": "lebens_hand",
      "pos": [
-      -0.78,
-      1.28,
-      0.35
+      -0.27,
+      1.24,
+      0.46
      ],
-     "haltung": "halten",
+     "haltung": "greifen",
+     "offen": 0.55,
      "haut": "#f0c49c",
      "aermel": "#2f6fdb",
      "arm": 5,
-     "roll": -100,
+     "roll": 78,
+     "kipp": 0,
      "groesse": 0.8
     },
     {
      "id": "h2",
      "typ": "lebens_hand",
      "pos": [
-      0.78,
-      1.28,
-      0.35
+      0.27,
+      1.24,
+      0.46
      ],
-     "haltung": "halten",
+     "haltung": "greifen",
+     "offen": 0.55,
      "haut": "#f0c49c",
      "aermel": "#2f6fdb",
      "arm": 5,
-     "roll": 100,
+     "roll": -78,
      "links": true,
      "groesse": 0.8
     }
@@ -245,7 +248,7 @@
       ],
       "fov": 42,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -292,7 +295,7 @@
       ],
       "fov": 44,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -330,7 +333,7 @@
       ],
       "fov": 42,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -368,7 +371,7 @@
       ],
       "fov": 38,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -443,7 +446,7 @@
       ],
       "fov": 40,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -498,7 +501,7 @@
       ],
       "fov": 44,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -549,7 +552,7 @@
       ],
       "fov": 50,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -596,7 +599,7 @@
       ],
       "fov": 44,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -611,12 +614,12 @@
    "figuren": {
     "kid": {
      "pos": [
-      0.12,
+      0.18,
       0,
-      -0.9
+      -0.7
      ],
      "ausdruck": "schreien",
-     "richtung": 0
+     "richtung": -6
     }
    },
    "requisiten": [
@@ -624,11 +627,11 @@
      "id": "torte",
      "typ": "kuchen",
      "pos": [
-      -0.5,
-      1.8,
-      0.9
+      -0.42,
+      1.45,
+      0.95
      ],
-     "groesse": 0.62
+     "groesse": 0.6
     }
    ],
    "aktionen": [
@@ -640,26 +643,26 @@
      "haltung": "rennen",
      "geste": "offene_haende",
      "moment": 0.4,
-     "hoehe": 0.5,
-     "kippen": 52
+     "hoehe": 0.42,
+     "kippen": 24
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       -0.8,
-       0.8,
-       3.5
+       -0.35,
+       0.62,
+       3.6
       ],
       "blick": [
-       0,
-       1.2,
+       0.02,
+       1.25,
        -0.3
       ],
-      "fov": 50,
+      "fov": 48,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
@@ -715,7 +718,7 @@
       ],
       "fov": 46,
       "bewegung": "leicht_ran",
-      "unschaerfe": 0.35
+      "unschaerfe": 0.7
      }
     }
    ]
