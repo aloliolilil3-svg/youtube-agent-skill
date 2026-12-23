@@ -1,0 +1,7015 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "I Had to Chain My Best Friend",
+ "geschichte": "en/104-kratos-1",
+ "zufall": 1041,
+ "figuren": {
+  "kind": {
+   "name": "Kratos (kid)",
+   "alter": "kind",
+   "haut": "gebraeunt",
+   "haare": "strubbel",
+   "haarfarbe": "#4a2418",
+   "augenfarbe": "#157f74",
+   "oberteil": "#2f8f88",
+   "aermel": "keine",
+   "hose": "#5a3420",
+   "schuhe": "#7a4a2c",
+   "extra_farbe": "#2f8f88",
+   "extras": [
+    "tunika"
+   ]
+  },
+  "jung": {
+   "name": "Kratos (fighter)",
+   "alter": "teen",
+   "groesse": 1.05,
+   "haut": "gebraeunt",
+   "haare": "strubbel",
+   "haarfarbe": "#4a2418",
+   "augenfarbe": "#157f74",
+   "oberteil": "#2f8f88",
+   "aermel": "keine",
+   "hose": "#5a3420",
+   "schuhe": "#7a4a2c",
+   "extra_farbe": "#2f8f88",
+   "extras": [
+    "bronzeruestung"
+   ]
+  },
+  "mann": {
+   "name": "Kratos (guard)",
+   "alter": "erwachsen",
+   "groesse": 1.12,
+   "haut": "gebraeunt",
+   "haare": "strubbel",
+   "haarfarbe": "#4a2418",
+   "augenfarbe": "#157f74",
+   "oberteil": "#2f8f88",
+   "aermel": "keine",
+   "hose": "#5a3420",
+   "schuhe": "#7a4a2c",
+   "extra_farbe": "#2f8f88",
+   "extras": [
+    "bronzeruestung",
+    "umhang"
+   ]
+  },
+  "mann_l": {
+   "name": "Kratos (on the leash)",
+   "alter": "erwachsen",
+   "groesse": 1.12,
+   "haut": "gebraeunt",
+   "haare": "strubbel",
+   "haarfarbe": "#4a2418",
+   "augenfarbe": "#157f74",
+   "oberteil": "#2f8f88",
+   "aermel": "keine",
+   "hose": "#5a3420",
+   "schuhe": "#7a4a2c",
+   "extra_farbe": "#2f8f88",
+   "extras": [
+    "bronzeruestung",
+    "goldhalsband"
+   ]
+  },
+  "nike": {
+   "name": "Nike (always wins)",
+   "alter": "kind",
+   "haut": "gebraeunt",
+   "haare": "hochzopf",
+   "haarfarbe": "#e8b04a",
+   "augenfarbe": "#b8791a",
+   "oberteil": "#f6ecd2",
+   "aermel": "keine",
+   "hose": "#e0cfa2",
+   "schuhe": "#c4813a",
+   "extras": [
+    "tunika",
+    "siegesfluegel"
+   ],
+   "extra_farbe": "#f3dc9a"
+  },
+  "zelos": {
+   "name": "Zelos (makes everyone jealous)",
+   "alter": "kind",
+   "haut": "gebraeunt",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#20301f",
+   "augenfarbe": "#3f9c2a",
+   "oberteil": "#5faa3a",
+   "aermel": "keine",
+   "hose": "#3a5a2a",
+   "schuhe": "#7a4a2c",
+   "extras": [
+    "tunika",
+    "lorbeerkranz"
+   ],
+   "extra_farbe": "#5faa3a"
+  },
+  "bia": {
+   "name": "Bia (never says a word)",
+   "alter": "kind",
+   "haut": "gebraeunt",
+   "haare": "bob",
+   "haarfarbe": "#d8d2e6",
+   "augenfarbe": "#6a3fb0",
+   "oberteil": "#7a52b8",
+   "aermel": "keine",
+   "hose": "#4a3474",
+   "schuhe": "#7a4a2c",
+   "extras": [
+    "tunika"
+   ],
+   "extra_farbe": "#7a52b8"
+  },
+  "styx": {
+   "name": "Styx (their mother, the river)",
+   "alter": "erwachsen",
+   "haut": "#8fdcd2",
+   "haare": "lang",
+   "haarfarbe": "#1c6a78",
+   "augenfarbe": "#0f7f86",
+   "oberteil": "#128a90",
+   "aermel": "lang",
+   "hose": "#0f6f78",
+   "schuhe": "#0f6f78",
+   "extras": [
+    "robe"
+   ],
+   "extra_farbe": "#128a90"
+  },
+  "zeus": {
+   "name": "Zeus",
+   "koerper": "himmelsriese",
+   "faktor": 2.1,
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "wellen",
+   "haarfarbe": "#e8e6ee",
+   "augenfarbe": "#2f7fff",
+   "oberteil": "#f4f0ff",
+   "aermel": "keine",
+   "hose": "#e4def4",
+   "schuhe": "#c4813a",
+   "extras": [
+    "tunika",
+    "blitzbart",
+    "lorbeerkranz"
+   ],
+   "extra_farbe": "#f4f0ff"
+  },
+  "prom": {
+   "name": "Prometheus (the kind Titan)",
+   "koerper": "himmelsriese",
+   "faktor": 1.55,
+   "alter": "erwachsen",
+   "haut": "#c98d62",
+   "haare": "locken",
+   "haarfarbe": "#8a3a1c",
+   "augenfarbe": "#b3560f",
+   "oberteil": "#d0762e",
+   "aermel": "keine",
+   "hose": "#8a4a22",
+   "schuhe": "#6a3a22",
+   "extras": [
+    "tunika"
+   ],
+   "extra_farbe": "#d0762e"
+  },
+  "heph": {
+   "name": "The blacksmith of the gods",
+   "alter": "erwachsen",
+   "groesse": 0.98,
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#2b2430",
+   "augenfarbe": "#5a3418",
+   "oberteil": "#8a7f76",
+   "aermel": "kurz",
+   "hose": "#4a4048",
+   "schuhe": "#3a2418",
+   "extras": [
+    "schmiedeschuerze",
+    "kohlebart"
+   ],
+   "extra_farbe": "#7a4a2c"
+  },
+  "titan": {
+   "name": "Titan",
+   "faktor": 9,
+   "koerper": "himmelsriese",
+   "alter": "erwachsen",
+   "aermel": "keine",
+   "schuhe": "#2a1c22",
+   "haut": "#7a5a66",
+   "oberteil": "#4a3440",
+   "hose": "#3a2a34",
+   "haare": "zauselkranz",
+   "haarfarbe": "#ff7a2a",
+   "augenfarbe": "#ffb02a",
+   "extras": [
+    "daemonenhoerner"
+   ],
+   "extra_farbe": "#e8d8c0"
+  },
+  "titan2": {
+   "name": "Titan 2",
+   "faktor": 11,
+   "koerper": "himmelsriese",
+   "alter": "erwachsen",
+   "aermel": "keine",
+   "schuhe": "#2a1c22",
+   "haut": "#5f6078",
+   "oberteil": "#4a3440",
+   "hose": "#3a2a34",
+   "haare": "zauselkranz",
+   "haarfarbe": "#4fd0ff",
+   "augenfarbe": "#7fe0ff",
+   "extras": [
+    "drachenhoerner"
+   ],
+   "extra_farbe": "#e8d8c0"
+  },
+  "titan3": {
+   "name": "Titan 3",
+   "faktor": 8,
+   "koerper": "himmelsriese",
+   "alter": "erwachsen",
+   "aermel": "keine",
+   "schuhe": "#2a1c22",
+   "haut": "#6f6a4e",
+   "oberteil": "#4a3440",
+   "hose": "#3a2a34",
+   "haare": "zauselkranz",
+   "haarfarbe": "#b8e04a",
+   "augenfarbe": "#d8ff5a",
+   "extras": [
+    "daemonenhoerner"
+   ],
+   "extra_farbe": "#e8d8c0"
+  },
+  "baby": {
+   "name": "Baby Kratos",
+   "alter": "kleinkind",
+   "groesse": 0.8,
+   "haut": "gebraeunt",
+   "haare": "strubbel",
+   "haarfarbe": "#4a2418",
+   "augenfarbe": "#157f74",
+   "oberteil": "#2f8f88",
+   "aermel": "keine",
+   "hose": "#5a3420",
+   "schuhe": "#7a4a2c",
+   "extra_farbe": "#2f8f88",
+   "extras": [
+    "tunika"
+   ]
+  },
+  "styx_r": {
+   "name": "Styx (as the river)",
+   "koerper": "himmelsriese",
+   "faktor": 2.4,
+   "alter": "erwachsen",
+   "haut": "#8fdcd2",
+   "haare": "lang",
+   "haarfarbe": "#1c6a78",
+   "augenfarbe": "#0f7f86",
+   "oberteil": "#128a90",
+   "aermel": "lang",
+   "hose": "#0f6f78",
+   "schuhe": "#0f6f78",
+   "extras": [
+    "robe"
+   ],
+   "extra_farbe": "#128a90"
+  },
+  "zeus_r": {
+   "name": "Zeus in the storm",
+   "koerper": "himmelsriese",
+   "faktor": 9,
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "wellen",
+   "haarfarbe": "#e8e6ee",
+   "augenfarbe": "#2f7fff",
+   "oberteil": "#f4f0ff",
+   "aermel": "keine",
+   "hose": "#e4def4",
+   "schuhe": "#c4813a",
+   "extras": [
+    "tunika",
+    "blitzbart",
+    "lorbeerkranz"
+   ],
+   "extra_farbe": "#f4f0ff"
+  },
+  "gott": {
+   "name": "A god who lied",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "wellen",
+   "haarfarbe": "#e0a84a",
+   "augenfarbe": "#7a4a1a",
+   "oberteil": "#e8a0b8",
+   "aermel": "keine",
+   "hose": "#d889a4",
+   "schuhe": "#c4813a",
+   "extras": [
+    "tunika",
+    "lorbeerkranz"
+   ],
+   "extra_farbe": "#e8a0b8"
+  },
+  "schatten": {
+   "name": "???",
+   "alter": "erwachsen",
+   "groesse": 1.5,
+   "haut": "#0b0912",
+   "haare": "strubbel",
+   "haarfarbe": "#0b0912",
+   "augenfarbe": "#ff3a1a",
+   "oberteil": "#0b0912",
+   "aermel": "lang",
+   "hose": "#0b0912",
+   "schuhe": "#0b0912"
+  },
+  "dunkel": {
+   "name": "Kratos (the terrible thing)",
+   "alter": "erwachsen",
+   "groesse": 1.12,
+   "haut": "#3a2a30",
+   "haare": "strubbel",
+   "haarfarbe": "#4a2418",
+   "augenfarbe": "#157f74",
+   "oberteil": "#1f3a3a",
+   "aermel": "keine",
+   "hose": "#5a3420",
+   "schuhe": "#7a4a2c",
+   "extra_farbe": "#1f3a3a",
+   "extras": [
+    "bronzeruestung"
+   ]
+  }
+ },
+ "szenen": [
+  {
+   "id": "start",
+   "von": 0,
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0,
+      0.55,
+      -0.85
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "zeus_r": {
+     "pos": [
+      1.5,
+      -2.5,
+      -13
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    },
+    "mann": {
+     "pos": [
+      -1.55,
+      0,
+      1.7
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 140
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "felskette",
+     "pos": [
+      -1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "k2",
+     "typ": "felskette",
+     "pos": [
+      1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      -0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7,
+     "wachsend": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zeus_r",
+     "was": "zeigen",
+     "von": 0,
+     "dauer": 1.5,
+     "ziel": "prom",
+     "ausdruck": "rasend"
+    },
+    {
+     "wer": "prom",
+     "was": "gegenstemmen",
+     "von": 0.3,
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "k1",
+     "von": 0.02,
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "k2",
+     "von": 0.16,
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "manga",
+     "von": 0.34,
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_blitze",
+     "von": 0,
+     "dauer": 1.4,
+     "pos": [
+      1.5,
+      8,
+      -9
+     ],
+     "farbe": "#9fd0ff",
+     "anzahl": 7,
+     "radius": 6
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0.46,
+     "dauer": 0.8,
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "farbe": "#cfe0ff",
+     "radius": 5,
+     "hoehe": 0.5,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.6,
+       8.6
+      ],
+      "blick": [
+       0.2,
+       4.4,
+       -3
+      ],
+      "pos_ende": [
+       0.3,
+       0.9,
+       7.4
+      ],
+      "blick_ende": [
+       0.1,
+       3.6,
+       -2.5
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  },
+  {
+   "id": "freund",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0,
+      0.55,
+      -0.85
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "mann": {
+     "pos": [
+      -0.95,
+      0,
+      2.3
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "felskette",
+     "pos": [
+      -1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    },
+    {
+     "id": "k2",
+     "typ": "felskette",
+     "pos": [
+      1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      -0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "kopfschuetteln",
+     "von": "S02~best",
+     "dauer": 0.9,
+     "ausdruck": "den_traenen_nah"
+    },
+    {
+     "wer": "mann",
+     "ausdruck": "traurig_traene",
+     "von": "S02~mountain"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "quest",
+     "text": "ORDER FROM ZEUS|CHAIN HIM. FOREVER.",
+     "von": "S02~chain",
+     "bis": "S03-0.2",
+     "bild_y": 0.13,
+     "breite": 0.86
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S02~mountain",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      9,
+      -14
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.7,
+       7.4
+      ],
+      "blick": [
+       -0.2,
+       2.0,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S02~mountain-0.05",
+     "kamera": {
+      "pos": [
+       -0.75,
+       1.65,
+       4.9
+      ],
+      "blick": [
+       -0.9,
+       1.5,
+       2.3
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "titanenfeld"
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "jung": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "jung.hand_rechts",
+     "groesse": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "anime_siegerpose",
+     "von": "S03~kratos-0.15",
+     "dauer": 1.0,
+     "hand": "rechts",
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S03~kratos",
+     "dauer": 0.41,
+     "an": "jung",
+     "farbe": "#35c4b4",
+     "radius": 5,
+     "hoehe": 0.5,
+     "staerke": 0.45
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KRATOS",
+     "von": "S03~kratos-0.05",
+     "bis": 5.85,
+     "bild_y": 0.13,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.8,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.6
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kraft",
+   "von": "S04-0.12",
+   "ort": {
+    "name": "titanenfeld"
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "jung": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "klotzberg",
+     "pos": [
+      0,
+      1.95,
+      2.2
+     ],
+     "hoehe": 3.4,
+     "radius": 2.1,
+     "stein": "#6a5560"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "stemmen",
+     "von": "S04-0.12",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "STRENGTH",
+     "von": "S04~strength-0.1",
+     "bis": "S05-0.15",
+     "start": 0,
+     "ende": 9999,
+     "zaehlzeit": 0.6,
+     "bild_y": 0.12,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.6,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       2.2
+      ],
+      "pos_ende": [
+       0.4,
+       0.6,
+       8.6
+      ],
+      "blick_ende": [
+       0,
+       2.6,
+       2.2
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "ja",
+   "von": "S05-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "zeus": {
+     "pos": [
+      0,
+      1.95,
+      -5.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "melden",
+     "von": "S05~never-0.1",
+     "dauer": 1.1,
+     "ausdruck": "neutral"
+    },
+    {
+     "wer": "zeus",
+     "was": "zeigen",
+     "von": "S05-0.1",
+     "dauer": 1.2,
+     "ziel": "mann"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ORDERS 312 : NO 0",
+     "von": "S05~never",
+     "bis": "S06-0.2",
+     "bild_y": 0.13,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0.05,
+       2.0,
+       0.6
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geburt",
+   "von": "S06-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "baby": {
+     "pos": [
+      0,
+      -0.9,
+      1.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baby",
+     "was": "schweben_zu",
+     "von": "S06-0.1",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      -0.12,
+      1.6
+     ],
+     "tempo": 1.4
+    },
+    {
+     "wer": "baby",
+     "was": "umschauen",
+     "von": "S06~river",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S06-0.05",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      -0.2,
+      1.5
+     ],
+     "anzahl": 36,
+     "staerke": 1.0
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPAWN POINT: ???",
+     "von": "S06~dead-0.1",
+     "bis": "S07-0.12",
+     "bild_y": 0.13,
+     "breite": 0.74
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.5,
+       5.4
+      ],
+      "blick": [
+       0,
+       0.65,
+       1.4
+      ],
+      "pos_ende": [
+       0.2,
+       1.1,
+       6.6
+      ],
+      "blick_ende": [
+       0,
+       0.75,
+       0.8
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "mutter",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "styx_r": {
+     "pos": [
+      0,
+      -5.4,
+      -3.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    },
+    "baby": {
+     "pos": [
+      0,
+      -0.12,
+      1.9
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "styx_r",
+     "was": "schweben_zu",
+     "von": "S07-0.08",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      -1.7,
+      -3.2
+     ],
+     "tempo": 5
+    },
+    {
+     "wer": "styx_r",
+     "was": "arme_ausbreiten",
+     "von": "S07~river-0.2",
+     "dauer": 1.2,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S07~mother",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "anzahl": 60,
+     "staerke": 2.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.1,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       -1
+      ],
+      "pos_ende": [
+       0.3,
+       1.0,
+       7.6
+      ],
+      "blick_ende": [
+       0,
+       2.0,
+       -2
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwur",
+   "von": "S08-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "gott": {
+     "pos": [
+      -0.35,
+      -0.05,
+      1.9
+     ],
+     "ausdruck": "fies",
+     "richtung": 10
+    },
+    "styx_r": {
+     "pos": [
+      0.9,
+      -1.7,
+      -3.6
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gott",
+     "was": "melden",
+     "von": "S08~god",
+     "dauer": 0.8,
+     "ausdruck": "grinsen"
+    },
+    {
+     "wer": "gott",
+     "ausdruck": "unschuldig",
+     "von": "S08~breaks"
+    },
+    {
+     "wer": "gott",
+     "was": "kopf_halten",
+     "von": "S08~stops-0.15",
+     "dauer": 1.6,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S08~breaks",
+     "dauer": 1.4,
+     "pos": [
+      -0.3,
+      0.2,
+      2.6
+     ],
+     "farbe": "#3fffe0",
+     "staerke": 0.3
+    },
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "BREATHING: OFF",
+     "von": "S08~breathing-0.35",
+     "bis": "S09-0.15",
+     "text2": "REASON: YOU LIED",
+     "bild_y": 0.13,
+     "breite": 0.74
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       7.0
+      ],
+      "blick": [
+       0.1,
+       1.5,
+       0.8
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S08~stops-0.2",
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.5,
+       4.9
+      ],
+      "blick": [
+       -0.33,
+       1.3,
+       1.9
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vier",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "olymp",
+    "thron": false
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "zelos": {
+     "pos": [
+      -1.35,
+      0,
+      1.9
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 10
+    },
+    "nike": {
+     "pos": [
+      -0.45,
+      0,
+      2.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "bia": {
+     "pos": [
+      0.45,
+      0,
+      2.2
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    },
+    "kind": {
+     "pos": [
+      1.35,
+      0,
+      1.9
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nike",
+     "was": "hopsen",
+     "von": "S09-0.08",
+     "dauer": 0.9
+    },
+    {
+     "wer": "kind",
+     "was": "winken",
+     "von": "S09~four",
+     "dauer": 0.8,
+     "hand": "links",
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SQUAD 4/4",
+     "von": "S09~four-0.15",
+     "bis": 19.97,
+     "bild_y": 0.13,
+     "breite": 0.55
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       7.6
+      ],
+      "blick": [
+       0,
+       0.95,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "fahrt_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zelos",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "olymp",
+    "thron": false
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "zelos": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    },
+    "gott": {
+     "pos": [
+      -1.05,
+      0,
+      1.1
+     ],
+     "ausdruck": "schmollen",
+     "richtung": 30
+    },
+    "nike": {
+     "pos": [
+      1.05,
+      0,
+      1.2
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zelos",
+     "was": "anime_siegerpose",
+     "von": "S10~brother-0.1",
+     "dauer": 1.2,
+     "hand": "rechts",
+     "ausdruck": "hochnaesig"
+    },
+    {
+     "wer": "gott",
+     "was": "arme_verschraenken",
+     "von": "S10~everyone",
+     "dauer": 1.0,
+     "ausdruck": "schmollen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "aura",
+     "von": "S10-0.05",
+     "dauer": 1.68,
+     "an": "zelos",
+     "farbe": "#7fe04a",
+     "staerke": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIZZ: 100 %",
+     "von": "S10~everyone",
+     "bis": "S11-0.12",
+     "bild_y": 0.13,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.1,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.05,
+       2
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nike",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "olymp",
+    "thron": false
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "nike": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "zelos": {
+     "pos": [
+      -1.2,
+      0,
+      0.6
+     ],
+     "ausdruck": "ko",
+     "richtung": 20,
+     "haltung": "sitzen"
+    },
+    "gott": {
+     "pos": [
+      1.2,
+      0,
+      0.5
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": -20,
+     "haltung": "sitzen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nike",
+     "was": "springen",
+     "von": "S11~won-0.1",
+     "dauer": 0.7,
+     "hoehe": 0.8
+    },
+    {
+     "wer": "nike",
+     "was": "jubeln",
+     "von": "S11~fight",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S11~won",
+     "dauer": 1.03,
+     "pos": [
+      0,
+      2.6,
+      2.2
+     ],
+     "anzahl": 60
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WINS 999 : 0",
+     "von": "S11~every-0.05",
+     "bis": "S12-0.12",
+     "bild_y": 0.12,
+     "breite": 0.66
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       1.9
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bia",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "olymp",
+    "thron": false
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "bia": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bia",
+     "ausdruck": "schaut_links",
+     "von": "S12~never"
+    },
+    {
+     "wer": "bia",
+     "ausdruck": "leer",
+     "von": "S12~word"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "BIA: …",
+     "von": "S12~never-0.1",
+     "bis": 25.82,
+     "bild_y": 0.13,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.0,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "olymp",
+    "thron": false
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "kind": {
+     "pos": [
+      0.35,
+      0,
+      2.4
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sl",
+     "typ": "saeulenstueck",
+     "pos": [
+      -0.75,
+      0,
+      1.9
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "stupsen",
+     "von": "S14-0.05",
+     "dauer": 0.5,
+     "ausdruck": "unschuldig"
+    },
+    {
+     "wer": "kind",
+     "ausdruck": "peinlich",
+     "von": "S14~strong"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S14~just+0.08",
+     "dauer": 0.63,
+     "an": "sl",
+     "anzahl": 70,
+     "farben": [
+      "#f1ece0",
+      "#ddd3c1",
+      "#f0b83c"
+     ],
+     "staerke": 1.1,
+     "blitz": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS",
+     "von": "S14~strong-0.1",
+     "bis": 28.1,
+     "bild_y": 0.13,
+     "breite": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       6.4
+      ],
+      "blick": [
+       -0.1,
+       1.1,
+       2.1
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "himmel",
+   "von": "S15-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 20
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "kind": {
+     "pos": [
+      -0.5,
+      0,
+      3.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 180
+    },
+    "bia": {
+     "pos": [
+      0.6,
+      0,
+      3.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "himmelsriss",
+     "pos": [
+      0,
+      15,
+      -30
+     ],
+     "laenge": 40,
+     "breite": 8,
+     "neigung": 18,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "erschrecken",
+     "von": "S15~broke",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ri",
+     "von": "S15~sky",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S15~sky",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      9,
+      -20
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.4
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S15~sky",
+     "dauer": 0.71,
+     "pos": [
+      0,
+      12,
+      -22
+     ],
+     "farbe": "#ffc64a",
+     "anzahl": 8,
+     "radius": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.9,
+       9.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       -5
+      ],
+      "pos_ende": [
+       0.3,
+       0.7,
+       9.0
+      ],
+      "blick_ende": [
+       0,
+       6.4,
+       -10
+      ],
+      "fov": 60
+     }
+    }
+   ]
+  },
+  {
+   "id": "titanen",
+   "von": "S16-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 18
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "titan": {
+     "pos": [
+      -2.5,
+      0,
+      -17
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 5
+    },
+    "titan2": {
+     "pos": [
+      9,
+      0,
+      -25
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": -10
+    },
+    "titan3": {
+     "pos": [
+      -12,
+      0,
+      -26
+     ],
+     "ausdruck": "rasend",
+     "richtung": 15
+    },
+    "gott": {
+     "pos": [
+      1.2,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bg",
+     "typ": "klotzberg",
+     "pos": [
+      -2.5,
+      19.0,
+      -16
+     ],
+     "hoehe": 7,
+     "radius": 4.5,
+     "stein": "#6a5560"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "titan",
+     "was": "stemmen",
+     "von": "S16-0.1",
+     "dauer": 2.4,
+     "ausdruck": "rasend"
+    },
+    {
+     "wer": "titan",
+     "was": "hau_drauf",
+     "von": "S16~threw-0.2",
+     "dauer": 0.9,
+     "beide": true,
+     "ausdruck": "rasend"
+    },
+    {
+     "wer": "titan2",
+     "was": "brust_trommeln",
+     "von": "S16~tall",
+     "dauer": 1.6
+    },
+    {
+     "wer": "gott",
+     "was": "panikarme",
+     "von": "S16~mountains",
+     "dauer": 2.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bg",
+     "von": "S16~threw+0.1",
+     "dauer": 0.63,
+     "nach": [
+      1.8,
+      0.2,
+      1.0
+     ],
+     "ausrichten": false,
+     "bogen": 4,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEIGHT: YES",
+     "von": "S16~tall-0.1",
+     "bis": "S16~threw-0.1",
+     "bild_y": 0.1,
+     "breite": 0.55
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       0.5,
+       11
+      ],
+      "blick": [
+       0,
+       4.5,
+       -10
+      ],
+      "pos_ende": [
+       0.6,
+       0.7,
+       12
+      ],
+      "blick_ende": [
+       0,
+       11.5,
+       -16
+      ],
+      "fov": 64
+     }
+    },
+    {
+     "von": "S16~threw-0.05",
+     "kamera": {
+      "pos": [
+       0.9,
+       1.2,
+       12.5
+      ],
+      "blick": [
+       0,
+       7.5,
+       -10
+      ],
+      "fov": 66,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verlieren",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 18
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "titan": {
+     "pos": [
+      -3,
+      0,
+      -15
+     ],
+     "ausdruck": "lachen",
+     "richtung": 8
+    },
+    "titan2": {
+     "pos": [
+      5,
+      0,
+      -19
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": -10
+    },
+    "gott": {
+     "pos": [
+      0.6,
+      0,
+      2.2
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    },
+    "heph": {
+     "pos": [
+      -0.9,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gott",
+     "was": "weggeschleudert",
+     "von": "S17~years-0.1",
+     "dauer": 1.0,
+     "ziel": [
+      2.4,
+      0,
+      5.2
+     ],
+     "bogen": 2.0,
+     "hoehe": 0,
+     "drehungen": 1
+    },
+    {
+     "wer": "heph",
+     "was": "weggeschleudert",
+     "von": "S17~losing-0.1",
+     "dauer": 1.0,
+     "ziel": [
+      -1.9,
+      0,
+      5.4
+     ],
+     "bogen": 1.8,
+     "hoehe": 0,
+     "drehungen": 1
+    },
+    {
+     "wer": "titan",
+     "was": "anime_stampfen",
+     "von": "S17-0.05",
+     "dauer": 0.8
+    },
+    {
+     "wer": "titan",
+     "was": "anime_stampfen",
+     "von": "S17~gods",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S17~ten+0.2",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "farbe": "#ff9a4a",
+     "staub": "#6a4c44",
+     "radius": 11,
+     "staerke": 0.5
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S17~years-0.1",
+     "dauer": 1.1,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "anzahl": 110,
+     "farben": [
+      "#5a4650",
+      "#4d3b46",
+      "#78636a"
+     ],
+     "staerke": 2.2,
+     "blitz": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S17~gods+0.35",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "farbe": "#ff9a4a",
+     "radius": 11,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GODS 0 : TITANS 99",
+     "von": "S17~gods-0.1",
+     "bis": "S18-0.2",
+     "bild_y": 0.12,
+     "breite": 0.84
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.9,
+       11.5
+      ],
+      "blick": [
+       0,
+       5.6,
+       -9
+      ],
+      "fov": 62,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S18-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "zeus": {
+     "pos": [
+      0,
+      1.95,
+      -5.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "styx": {
+     "pos": [
+      0,
+      0,
+      6.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    },
+    "kind": {
+     "pos": [
+      -0.75,
+      0,
+      6.7
+     ],
+     "ausdruck": "angst",
+     "richtung": 180
+    },
+    "nike": {
+     "pos": [
+      0.75,
+      0,
+      6.7
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    },
+    "zelos": {
+     "pos": [
+      -1.45,
+      0,
+      7.2
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 180
+    },
+    "bia": {
+     "pos": [
+      1.45,
+      0,
+      7.2
+     ],
+     "ausdruck": "leer",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "styx",
+     "was": "gehen_zu",
+     "von": "S18-0.1",
+     "dauer": 2.9,
+     "ziel": [
+      0,
+      0,
+      2.4
+     ]
+    },
+    {
+     "wer": "kind",
+     "was": "gehen_zu",
+     "von": "S18-0.1",
+     "dauer": 2.9,
+     "ziel": [
+      -0.75,
+      0,
+      2.7
+     ]
+    },
+    {
+     "wer": "nike",
+     "was": "gehen_zu",
+     "von": "S18-0.1",
+     "dauer": 2.9,
+     "ziel": [
+      0.75,
+      0,
+      2.7
+     ]
+    },
+    {
+     "wer": "zelos",
+     "was": "gehen_zu",
+     "von": "S18-0.1",
+     "dauer": 2.9,
+     "ziel": [
+      -1.45,
+      0,
+      3.2
+     ]
+    },
+    {
+     "wer": "bia",
+     "was": "gehen_zu",
+     "von": "S18-0.1",
+     "dauer": 2.9,
+     "ziel": [
+      1.45,
+      0,
+      3.2
+     ]
+    },
+    {
+     "wer": "zeus",
+     "ausdruck": "baff",
+     "von": "S18~walked"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       5
+      ],
+      "pos_ende": [
+       0.3,
+       1.6,
+       9.4
+      ],
+      "blick_ende": [
+       0,
+       2.7,
+       -3
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "erste",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "zeus": {
+     "pos": [
+      0,
+      1.95,
+      -5.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "styx": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "styx",
+     "was": "verbeugen",
+     "von": "S19~came",
+     "dauer": 1.0
+    },
+    {
+     "wer": "zeus",
+     "ausdruck": "geruehrt",
+     "von": "S19~help"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "HELPERS: 1",
+     "von": "S19~first",
+     "bis": "S20-0.15",
+     "text2": "OTHER GODS: STILL HIDING",
+     "bild_y": 0.12,
+     "breite": 0.84
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.2,
+       3.6
+      ],
+      "blick": [
+       0,
+       3.1,
+       -5
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eid",
+   "von": "S20-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "zeus": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "styx": {
+     "pos": [
+      -1.9,
+      0,
+      1.6
+     ],
+     "ausdruck": "guetig",
+     "richtung": 40
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wa",
+     "typ": "wasserschale",
+     "pos": [
+      0.95,
+      0,
+      1.5
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zeus",
+     "was": "melden",
+     "von": "S20~swore-0.2",
+     "dauer": 1.3,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S20~swore",
+     "dauer": 1.33,
+     "pos": [
+      0.95,
+      1.4,
+      1.7
+     ],
+     "farbe": "#3fffe0",
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CONTRACT SIGNED",
+     "von": "S20~her",
+     "bis": "S21-0.12",
+     "bild_y": 0.12,
+     "breite": 0.72
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       8.6
+      ],
+      "blick": [
+       -0.2,
+       2.2,
+       0
+      ],
+      "pos_ende": [
+       0.5,
+       1.6,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "ewig",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "kind": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    },
+    "zeus": {
+     "pos": [
+      0.3,
+      0,
+      -1.4
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "notiz": "Hinweis: Bei „forever“ blitzt kurz ein goldener Ring an seinem Hals auf – die spätere Leine.",
+   "aktionen": [
+    {
+     "wer": "zeus",
+     "was": "arme_ausbreiten",
+     "von": "S21-0.05",
+     "dauer": 2.2,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "kind",
+     "ausdruck": "freude",
+     "von": "S21~house"
+    },
+    {
+     "wer": "zeus",
+     "ausdruck": "schaut_rechts",
+     "von": "S21~forever"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "quest",
+     "text": "NEW HOME: OLYMPUS|FOR HOW LONG? FOREVER",
+     "von": "S21~house-0.3",
+     "bis": "S22-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88
+    },
+    {
+     "typ": "leuchten",
+     "von": "S21~forever-0.05",
+     "dauer": 0.46,
+     "pos": [
+      0,
+      0.98,
+      3.0
+     ],
+     "farbe": "#ffc23d",
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       7.6
+      ],
+      "blick": [
+       0.05,
+       1.9,
+       0.6
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S21~forever-0.1",
+     "kamera": {
+      "pos": [
+       0.1,
+       1.15,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.05,
+       2.7
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geschenk",
+   "von": "S22-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "kind": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "nike": {
+     "pos": [
+      1.15,
+      0,
+      1.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": -15
+    },
+    "zelos": {
+     "pos": [
+      -1.15,
+      0,
+      1.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ge",
+     "typ": "geschenk",
+     "pos": [
+      0,
+      0,
+      3.25
+     ],
+     "masse": [
+      0.75,
+      0.6,
+      0.6
+     ],
+     "farbe": "#35a89c",
+     "band": "#f0b83c"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "jubeln",
+     "von": "S22~thought",
+     "dauer": 1.4
+    },
+    {
+     "wer": "nike",
+     "was": "hopsen",
+     "von": "S22~gift-0.2",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S22~gift-0.05",
+     "dauer": 0.46,
+     "pos": [
+      0,
+      2.6,
+      2.6
+     ],
+     "anzahl": 50
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       6.8
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hammer",
+   "von": "S23-0.12",
+   "ort": {
+    "name": "titanenfeld"
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "kind": {
+     "pos": [
+      -0.2,
+      0,
+      2.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "heph": {
+     "pos": [
+      1.25,
+      0,
+      1.7
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "kind.hand_rechts",
+     "groesse": 1.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "zittern",
+     "von": "S23~kid",
+     "dauer": 1.2,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "heph",
+     "was": "klatschen",
+     "von": "S23~hammer-0.1",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "BEGINNER WEAPON",
+     "von": "S23~kid-0.1",
+     "bis": "S24-0.15",
+     "text2": "WEIGHT: ONE MOUNTAIN",
+     "bild_y": 0.12,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       7.8
+      ],
+      "blick": [
+       0.1,
+       1.35,
+       2.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lacht",
+   "von": "S24-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 10
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "titan": {
+     "pos": [
+      0,
+      0,
+      -15
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    },
+    "kind": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "schmollen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "kind.hand_rechts",
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "titan",
+     "was": "zeigen",
+     "von": "S24~laughed-0.3",
+     "dauer": 1.4,
+     "ziel": "kind",
+     "ausdruck": "traenen_lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOL",
+     "von": "S24~laughed",
+     "bis": "S24.ende+0.15",
+     "bild_y": 0.1,
+     "breite": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.8,
+       9.0
+      ],
+      "blick": [
+       0,
+       4.8,
+       -8
+      ],
+      "pos_ende": [
+       0.4,
+       0.6,
+       8.2
+      ],
+      "blick_ende": [
+       0,
+       7.8,
+       -13
+      ],
+      "fov": 64
+     }
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "von": "S24.ende+0.2",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 10
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "titan": {
+     "pos": [
+      0,
+      0,
+      -15
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    },
+    "kind": {
+     "pos": [
+      0.3,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bg",
+     "typ": "klotzberg",
+     "pos": [
+      0,
+      17.5,
+      -13.5
+     ],
+     "hoehe": 6,
+     "radius": 4,
+     "stein": "#6a5560"
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "kind.hand_rechts",
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "titan",
+     "was": "hau_drauf",
+     "von": "S24.ende+0.3",
+     "dauer": 0.9,
+     "beide": true,
+     "ausdruck": "rasend"
+    },
+    {
+     "wer": "kind",
+     "was": "anime_kampfstellung",
+     "von": "S24.ende+0.25",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bg",
+     "von": "S24.ende+0.55",
+     "dauer": 0.73,
+     "nach": [
+      0.2,
+      5.5,
+      -3
+     ],
+     "ausrichten": false,
+     "bogen": 3,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S24.ende+0.6",
+     "dauer": 0.68,
+     "farbe": "#ffd9a0",
+     "anzahl": 70,
+     "innen": 0.6,
+     "deckkraft": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.8,
+       9.4
+      ],
+      "blick": [
+       0,
+       8.0,
+       -10
+      ],
+      "fov": 66,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "von": "S24.ende+1.3",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 10
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "kind": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bg",
+     "typ": "klotzberg",
+     "pos": [
+      0.1,
+      6.4,
+      0.4
+     ],
+     "hoehe": 4.6,
+     "radius": 3.2,
+     "stein": "#6a5560"
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "kind.hand_rechts",
+     "groesse": 1.6,
+     "glut": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "hau_drauf",
+     "von": "S24.ende+1.32",
+     "dauer": 0.6,
+     "tief": -1,
+     "beide": true,
+     "staerke": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bg",
+     "von": "S24.ende+1.3",
+     "dauer": 0.36,
+     "nach": [
+      0.1,
+      2.2,
+      1.0
+     ],
+     "ausrichten": false,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "manga",
+     "von": "S24.ende+1.6",
+     "dauer": 0.22,
+     "wechsel": 6
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S24.ende+1.68",
+     "dauer": 0.75,
+     "an": "bg",
+     "anzahl": 220,
+     "farben": [
+      "#6a5560",
+      "#7a646e",
+      "#f4f8ff"
+     ],
+     "staerke": 2.6,
+     "blitz": false
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S24.ende+1.68",
+     "dauer": 0.35,
+     "pos": [
+      0,
+      2.8,
+      1.0
+     ],
+     "farbe": "#ff9a3a",
+     "staerke": 0.6
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S24.ende+1.7",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      0.1,
+      2
+     ],
+     "farbe": "#ffd9a0",
+     "radius": 8,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       0.8,
+       8.6
+      ],
+      "blick": [
+       0.2,
+       2.5,
+       1.2
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "von": "S24.ende+2.45",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 14
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "titan": {
+     "pos": [
+      0,
+      0,
+      -15
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "kind": {
+     "pos": [
+      1.0,
+      0.0,
+      -1
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "kind.hand_rechts",
+     "groesse": 1.6,
+     "glut": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "blitzschritt",
+     "von": "S24.ende+2.5",
+     "dauer": 0.75,
+     "ziel": [
+      0.8,
+      12.2,
+      -10.4
+     ],
+     "hoehe": 2
+    },
+    {
+     "wer": "titan",
+     "was": "erschrecken",
+     "von": "S24.ende+2.7",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S24.ende+2.45",
+     "dauer": 0.9,
+     "farbe": "#ffffff",
+     "anzahl": 90,
+     "innen": 0.55,
+     "deckkraft": 0.5
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S24.ende+2.48",
+     "dauer": 0.7,
+     "pos": [
+      1.0,
+      0.2,
+      -1
+     ],
+     "anzahl": 10,
+     "staerke": 0.9,
+     "farbe": "#8a6a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.2,
+       1.0,
+       5.6
+      ],
+      "blick": [
+       0.6,
+       3.4,
+       -6
+      ],
+      "pos_ende": [
+       2.6,
+       8.0,
+       1.0
+      ],
+      "blick_ende": [
+       0.4,
+       13.0,
+       -14
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "von": "S24.ende+3.4",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 14
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "titan": {
+     "pos": [
+      0,
+      0,
+      -15
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "kind": {
+     "pos": [
+      1.0,
+      12.4,
+      -10.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 195
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "kind.hand_rechts",
+     "groesse": 2.0,
+     "glut": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "hau_drauf",
+     "von": "S24.ende+3.42",
+     "dauer": 0.6,
+     "tief": 0,
+     "beide": true,
+     "staerke": 1.5,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "titan",
+     "was": "umfallen",
+     "von": "S24.ende+3.78",
+     "dauer": 1.4,
+     "ausdruck": "ko"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S24.ende+3.7",
+     "dauer": 0.26,
+     "wechsel": 5
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S24.ende+3.78",
+     "dauer": 0.4,
+     "pos": [
+      0.3,
+      14.0,
+      -12.6
+     ],
+     "farbe": "#ff9a3a",
+     "staerke": 0.9
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S24.ende+3.8",
+     "dauer": 0.8,
+     "pos": [
+      0.2,
+      14,
+      -13
+     ],
+     "farbe": "#ffd9a0",
+     "radius": 9,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4.6,
+       13.0,
+       -2.2
+      ],
+      "blick": [
+       0.4,
+       13.6,
+       -13
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "von": "S24.ende+4.75",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 14
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "titan2": {
+     "pos": [
+      7,
+      0,
+      -26
+     ],
+     "ausdruck": "schock",
+     "richtung": -10
+    },
+    "titan3": {
+     "pos": [
+      -8,
+      0,
+      -25
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 10
+    },
+    "kind": {
+     "pos": [
+      0,
+      7,
+      3.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "kind.hand_rechts",
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "landen",
+     "von": "S24.ende+4.78",
+     "dauer": 0.7,
+     "ziel": [
+      0,
+      0,
+      3.4
+     ],
+     "hoehe": 0
+    },
+    {
+     "wer": "titan2",
+     "was": "erschrecken",
+     "von": "S24.ende+5.2",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "titan3",
+     "was": "erschrecken",
+     "von": "S24.ende+5.3",
+     "dauer": 1.0,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S24.ende+5.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "farbe": "#ff9a4a",
+     "staub": "#6a4c44",
+     "radius": 15,
+     "hoehe": 1.0,
+     "staerke": 0.6
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S24.ende+5.05",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      0.4,
+      -8
+     ],
+     "anzahl": 180,
+     "farben": [
+      "#5a4650",
+      "#4d3b46",
+      "#78636a"
+     ],
+     "staerke": 3.2,
+     "blitz": false
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S24.ende+5.45",
+     "dauer": 1.38,
+     "pos": [
+      0,
+      0.03,
+      3.4
+     ],
+     "farbe": "#ffb02e",
+     "radius": 3.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.7,
+       9.6
+      ],
+      "blick": [
+       0,
+       5.0,
+       -8
+      ],
+      "fov": 62,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S25-0.14",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 10
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "kind": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    },
+    "nike": {
+     "pos": [
+      -1.25,
+      0,
+      1.9
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 20
+    },
+    "zelos": {
+     "pos": [
+      1.25,
+      0,
+      1.9
+     ],
+     "ausdruck": "baff",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "kind.hand_rechts",
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "schulterzucken",
+     "von": "S25~stopped-0.1",
+     "dauer": 0.9,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KID 1 : MOUNTAIN 0",
+     "von": "S25-0.05",
+     "bis": "S26-0.2",
+     "bild_y": 0.12,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.1,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       2.6
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einer",
+   "von": "S26-0.14",
+   "ort": {
+    "name": "titanenfeld",
+    "matsch": true,
+    "brocken": 4
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "jung": {
+     "pos": [
+      -1.4,
+      0,
+      5.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 160
+    },
+    "prom": {
+     "pos": [
+      0.7,
+      0,
+      -1.6
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "jung.hand_rechts",
+     "groesse": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "schleichen_zu",
+     "von": "S26-0.1",
+     "dauer": 1.8,
+     "ziel": [
+      -1.1,
+      0,
+      3.9
+     ],
+     "tempo": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ENEMY DETECTED?",
+     "von": "S26~one",
+     "bis": "S27-0.15",
+     "bild_y": 0.12,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.6,
+       11.2
+      ],
+      "blick": [
+       -0.1,
+       1.7,
+       0
+      ],
+      "pos_ende": [
+       0.2,
+       1.5,
+       9.6
+      ],
+      "blick_ende": [
+       -0.1,
+       1.7,
+       0
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "lehm",
+   "von": "S27-0.14",
+   "ort": {
+    "name": "titanenfeld",
+    "matsch": true,
+    "brocken": 4
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0.35,
+      0,
+      0.9
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "lehmmenschen",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "anzahl": 5,
+     "breite": 1.5,
+     "tiefe": 0.3,
+     "leben": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "prom",
+     "was": "gebeugt",
+     "von": "S27~making-0.2",
+     "dauer": 2.2,
+     "tiefe": 0.4,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "lm",
+     "von": "S27~tiny",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S27~tiny",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      0.5,
+      3.2
+     ],
+     "anzahl": 60,
+     "radius": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.9,
+       8.2
+      ],
+      "blick": [
+       0.25,
+       1.4,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S27~tiny-0.05",
+     "kamera": {
+      "pos": [
+       0.1,
+       0.55,
+       6.0
+      ],
+      "blick": [
+       0,
+       0.38,
+       3.2
+      ],
+      "fov": 36,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S28-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "matsch": true,
+    "brocken": 4
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "prom": {
+     "pos": [
+      1.0,
+      0,
+      1.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": -25,
+     "haltung": "sitzen"
+    },
+    "jung": {
+     "pos": [
+      -0.9,
+      0,
+      2.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 45,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "lehmmenschen",
+     "pos": [
+      0.15,
+      0,
+      3.3
+     ],
+     "anzahl": 3,
+     "breite": 0.9,
+     "tiefe": 0.2,
+     "leben": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "prom",
+     "was": "offene_haende",
+     "von": "S28~want-0.1",
+     "dauer": 1.3,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "jung",
+     "was": "umschauen",
+     "von": "S28~try",
+     "dauer": 0.6,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       8.0
+      ],
+      "blick": [
+       0.05,
+       1.25,
+       1.6
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kaputt",
+   "von": "S29-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 6
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "jung": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "jung.hand_rechts",
+     "groesse": 1.5
+    },
+    {
+     "id": "s1",
+     "typ": "saeulenstueck",
+     "pos": [
+      -1.1,
+      0,
+      1.4
+     ]
+    },
+    {
+     "id": "s2",
+     "typ": "saeulenstueck",
+     "pos": [
+      1.15,
+      0,
+      1.4
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "anime_drehschlag",
+     "von": "S29~me",
+     "dauer": 0.7,
+     "hand": "rechts",
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S29~me+0.25",
+     "dauer": 1.06,
+     "an": "s1",
+     "anzahl": 70,
+     "farben": [
+      "#f1ece0",
+      "#ddd3c1"
+     ],
+     "staerke": 1.4,
+     "blitz": false
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S29~break",
+     "dauer": 0.71,
+     "an": "s2",
+     "anzahl": 70,
+     "farben": [
+      "#f1ece0",
+      "#ddd3c1"
+     ],
+     "staerke": 1.4,
+     "blitz": false
+    },
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "BREAK THIS! BREAK THAT!",
+     "von": "S29~always-0.1",
+     "bis": "S30-0.15",
+     "bild_y": 0.12,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       2
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "machen",
+   "von": "S30-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "matsch": true,
+    "brocken": 4
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "jung": {
+     "pos": [
+      0,
+      0,
+      1.7
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "lehmmenschen",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "anzahl": 1,
+     "leben": 0,
+     "krumm": true,
+     "groesse": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "gebeugt",
+     "von": "S30-0.1",
+     "dauer": 1.4,
+     "tiefe": 0.6,
+     "ausdruck": "konzentriert"
+    },
+    {
+     "wer": "jung",
+     "ausdruck": "geruehrt",
+     "von": "S30~make"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "lm",
+     "von": "S30~make-0.05",
+     "dauer": 0.76,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S30~make-0.05",
+     "dauer": 0.76,
+     "pos": [
+      0,
+      0.5,
+      3.0
+     ],
+     "anzahl": 50,
+     "radius": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "FIRST TRY",
+     "von": "S30~something-0.1",
+     "bis": "S31-0.15",
+     "text2": "KIND OF UGLY. PERFECT.",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.0,
+       6.4
+      ],
+      "blick": [
+       0,
+       0.85,
+       2.1
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S30~make-0.15",
+     "kamera": {
+      "pos": [
+       0.05,
+       0.55,
+       5.2
+      ],
+      "blick": [
+       0,
+       0.42,
+       3.0
+      ],
+      "fov": 34,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prom",
+   "von": "S31-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "matsch": true,
+    "brocken": 4
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "prom",
+     "was": "winken",
+     "von": "S31~prometheus-0.1",
+     "dauer": 1.2,
+     "hand": "links",
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PROMETHEUS",
+     "von": "S31~prometheus-0.1",
+     "bis": 78.05,
+     "text2": "",
+     "bild_y": 0.12,
+     "breite": 0.72
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.8,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.95,
+       0.8
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "freunde",
+   "von": "S32-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "matsch": true,
+    "brocken": 4
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0.75,
+      0,
+      1.3
+     ],
+     "ausdruck": "lachen",
+     "richtung": -15,
+     "haltung": "sitzen"
+    },
+    "jung": {
+     "pos": [
+      -0.85,
+      0,
+      1.9
+     ],
+     "ausdruck": "lachen",
+     "richtung": 20,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "lehmmenschen",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "anzahl": 9,
+     "breite": 1.8,
+     "tiefe": 0.5,
+     "leben": 1,
+     "jubel": true,
+     "krumm": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S32~friend-0.1",
+     "dauer": 0.49,
+     "pos": [
+      0,
+      2.0,
+      1.8
+     ],
+     "anzahl": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FRIENDS: 1",
+     "von": "S32~only-0.05",
+     "bis": "S33-0.18",
+     "bild_y": 0.12,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.8
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieg",
+   "von": "S33-0.14",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "zeus": {
+     "pos": [
+      0,
+      1.95,
+      -5.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "jung": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    },
+    "nike": {
+     "pos": [
+      1.1,
+      0,
+      2.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    },
+    "zelos": {
+     "pos": [
+      -1.1,
+      0,
+      2.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "jubeln",
+     "von": "S33~won",
+     "dauer": 0.9
+    },
+    {
+     "wer": "nike",
+     "was": "jubeln",
+     "von": "S33~won",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S33~won-0.05",
+     "dauer": 1.04,
+     "pos": [
+      0,
+      3.4,
+      1.6
+     ],
+     "anzahl": 90
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VICTORY",
+     "von": "S33~won-0.05",
+     "bis": "S34-0.18",
+     "bild_y": 0.11,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       8.2
+      ],
+      "blick": [
+       0,
+       2.1,
+       0.6
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tor",
+   "von": "S34-0.14",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 0
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "jung": {
+     "pos": [
+      0.6,
+      0,
+      0.9
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "titanentor",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0.62
+    },
+    {
+     "id": "a1",
+     "typ": "augenpaar",
+     "pos": [
+      -0.7,
+      5.2,
+      -3.9
+     ],
+     "farbe": "#ffb02a",
+     "abstand": 1.5,
+     "groesse": 1,
+     "offen": 1,
+     "boese": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "gegenstemmen",
+     "von": "S34~closed-0.1",
+     "dauer": 2.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S34~closed",
+     "dauer": 1.7,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S34~hands",
+     "dauer": 0.41,
+     "pos": [
+      0,
+      0.3,
+      -1.6
+     ],
+     "farbe": "#ff9a4a",
+     "radius": 7,
+     "staerke": 0.45
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TITAN PRISON: LOCKED",
+     "von": "S34~own",
+     "bis": 85.1,
+     "bild_y": 0.1,
+     "breite": 0.84
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       1.4,
+       13.6
+      ],
+      "blick": [
+       0,
+       4.4,
+       -3
+      ],
+      "pos_ende": [
+       0.6,
+       1.2,
+       11.4
+      ],
+      "blick_ende": [
+       0,
+       4.1,
+       -3
+      ],
+      "fov": 55
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopfen",
+   "von": "S35-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "brocken": 0
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "jung": {
+     "pos": [
+      0.2,
+      0,
+      1.2
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "titanentor",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "bis": "S35~knocked-0.02"
+    },
+    {
+     "id": "t2",
+     "typ": "titanentor",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "beulen": 2,
+     "von": "S35~knocked-0.02",
+     "bis": "S35.ende+0.12"
+    },
+    {
+     "id": "t3",
+     "typ": "titanentor",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "beulen": 6,
+     "von": "S35.ende+0.12"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "erschrecken",
+     "von": "S35~knocked",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "jung",
+     "ausdruck": "angst",
+     "von": "S35.ende+0.2"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S35~knocked",
+     "dauer": 0.6,
+     "pos": [
+      0,
+      3.6,
+      -2.4
+     ],
+     "farbe": "#ffb060",
+     "radius": 5,
+     "staerke": 0.4
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S35.ende+0.12",
+     "dauer": 0.6,
+     "pos": [
+      0,
+      4.6,
+      -2.4
+     ],
+     "farbe": "#ffb060",
+     "radius": 6,
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOMEONE IS HOME",
+     "von": "S35.ende+0.15",
+     "bis": "S36-0.15",
+     "bild_y": 0.1,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.3,
+       8.8
+      ],
+      "blick": [
+       0.05,
+       2.6,
+       -1
+      ],
+      "pos_ende": [
+       0.3,
+       1.25,
+       7.8
+      ],
+      "blick_ende": [
+       0.05,
+       2.7,
+       -1.4
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "frieren",
+   "von": "S36-0.14",
+   "ort": {
+    "name": "erdnacht",
+    "schnee": true
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "lehmmenschen",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "anzahl": 13,
+     "breite": 1.9,
+     "tiefe": 1.0,
+     "frieren": true,
+     "leben": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S36-0.1",
+     "dauer": 2.6,
+     "pos": [
+      0,
+      1.4,
+      2
+     ],
+     "anzahl": 60,
+     "radius": 2.4,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "HEATING: 0 %",
+     "von": "S36~freezing-0.15",
+     "bis": "S37-0.15",
+     "start": 6,
+     "ende": 0,
+     "bild_y": 0.13,
+     "breite": 0.8,
+     "balkenfarbe": "#6fd8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.95,
+       6.4
+      ],
+      "blick": [
+       0,
+       0.42,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kein",
+   "von": "S37-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "zeus": {
+     "pos": [
+      0,
+      1.95,
+      -5.0
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "prom": {
+     "pos": [
+      0.3,
+      0,
+      0.8
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zeus",
+     "was": "kopfschuetteln",
+     "von": "S37~no-0.15",
+     "dauer": 1.1,
+     "ausdruck": "hochnaesig"
+    },
+    {
+     "wer": "prom",
+     "was": "offene_haende",
+     "von": "S37-0.05",
+     "dauer": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "FIRE: GODS ONLY",
+     "von": "S37~no-0.05",
+     "bis": 92.55,
+     "text2": "PREMIUM FEATURE",
+     "bild_y": 0.12,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       2.4,
+       6.2
+      ],
+      "blick": [
+       0.1,
+       3.0,
+       -4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stehlen",
+   "von": "S38-0.12",
+   "ort": {
+    "name": "olymp",
+    "thron": false
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "prom": {
+     "pos": [
+      1.9,
+      0,
+      0.4
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": -110
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fh",
+     "typ": "feuerhalm",
+     "an": "prom.hand_rechts",
+     "flamme": 1.2,
+     "von": "S38~stole-0.05"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "prom",
+     "was": "schleichen_zu",
+     "von": "S38-0.1",
+     "dauer": 1.5,
+     "ziel": [
+      -0.4,
+      0,
+      1.2
+     ],
+     "tempo": 2.4
+    },
+    {
+     "wer": "prom",
+     "ausdruck": "zahngrinsen",
+     "von": "S38~stole"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STEALTH 100",
+     "von": "S38~friend-0.05",
+     "bis": "S39-0.15",
+     "bild_y": 0.12,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.8,
+       8.6
+      ],
+      "blick": [
+       0.2,
+       1.7,
+       0.8
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sterne",
+   "von": "S39-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "prom": {
+     "pos": [
+      -0.95,
+      0,
+      3.4
+     ],
+     "ausdruck": "guetig",
+     "richtung": 180
+    },
+    "mann": {
+     "pos": [
+      0.75,
+      0,
+      3.7
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fd",
+     "typ": "feuerdorf",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    },
+    {
+     "id": "fh",
+     "typ": "feuerhalm",
+     "an": "prom.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "prom",
+     "was": "zeigen",
+     "von": "S39~first",
+     "dauer": 1.6,
+     "ziel": [
+      0,
+      1,
+      -20
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fd",
+     "von": "S39~night-0.1",
+     "dauer": 3.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "sterne",
+     "von": "S39~stars",
+     "dauer": 0.71,
+     "pos": [
+      0,
+      3.4,
+      -4
+     ],
+     "anzahl": 24,
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.3,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       -2
+      ],
+      "pos_ende": [
+       0,
+       5.2,
+       11.5
+      ],
+      "blick_ende": [
+       0,
+       1.3,
+       -10
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "schoen",
+   "von": "S40-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "prom": {
+     "pos": [
+      -0.8,
+      0,
+      2.4
+     ],
+     "ausdruck": "guetig",
+     "richtung": 10
+    },
+    "mann": {
+     "pos": [
+      0.7,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": -5
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fd",
+     "typ": "feuerdorf",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "ausdruck": "geruehrt",
+     "von": "S40~beautiful"
+    },
+    {
+     "wer": "prom",
+     "ausdruck": "freude",
+     "von": "S40~beautiful"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S40-0.05",
+     "dauer": 2.8,
+     "pos": [
+      0,
+      1.8,
+      2.4
+     ],
+     "anzahl": 90,
+     "radius": 1.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahlen",
+   "von": "S41-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": -10
+    },
+    "prom": {
+     "pos": [
+      -1.0,
+      0,
+      2.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 20
+    },
+    "zeus_r": {
+     "pos": [
+      4,
+      -3,
+      -34
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fd",
+     "typ": "feuerdorf",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "anschauen",
+     "von": "S41~who",
+     "dauer": 0.9,
+     "ziel": "prom"
+    },
+    {
+     "wer": "mann",
+     "ausdruck": "den_traenen_nah",
+     "von": "S41~pay"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "von": "S41~pay-0.1",
+     "dauer": 0.25,
+     "pos": [
+      4,
+      9,
+      -26
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.4
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S41~pay-0.1",
+     "dauer": 1.0,
+     "pos": [
+      4,
+      12,
+      -26
+     ],
+     "farbe": "#9fd0ff",
+     "anzahl": 7,
+     "radius": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       7.4
+      ],
+      "blick": [
+       -0.1,
+       1.75,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S41~pay-0.15",
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       8.6
+      ],
+      "blick": [
+       0.6,
+       5.4,
+       -8
+      ],
+      "fov": 58,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "befehl",
+   "von": "S42-0.14",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "zeus": {
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    },
+    "mann": {
+     "pos": [
+      -0.75,
+      0,
+      2.9
+     ],
+     "ausdruck": "schock",
+     "richtung": 170
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zeus",
+     "was": "zeigen",
+     "von": "S42~chain-0.2",
+     "dauer": 1.0,
+     "ziel": "mann",
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S42-0.1",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      4.6,
+      -1.4
+     ],
+     "farbe": "#9fd0ff",
+     "anzahl": 7,
+     "radius": 2.6
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S42~chain",
+     "dauer": 0.7,
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "farbe": "#9fd0ff",
+     "radius": 6,
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.1,
+       7.4
+      ],
+      "blick": [
+       0,
+       2.5,
+       -0.6
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S43-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann",
+     "ausdruck": "kinnlade",
+     "von": "S43~no-0.15"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "N…",
+     "von": "S43~no-0.1",
+     "bis": 108.15,
+     "bild_y": 0.13,
+     "breite": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.65,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "luft",
+   "von": "S44-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "mann_l": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann_l",
+     "was": "kopf_halten",
+     "von": "S44-0.05",
+     "dauer": 1.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S44-0.1",
+     "dauer": 1.41,
+     "pos": [
+      0,
+      1.55,
+      3.1
+     ],
+     "farbe": "#ffc23d",
+     "staerke": 0.3
+    },
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "BREATHING: OFF",
+     "von": "S44~breathe-0.3",
+     "bis": "S45-0.15",
+     "text2": "REASON: YOU SWORE",
+     "bild_y": 0.13,
+     "breite": 0.74
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.4
+      ],
+      "pos_ende": [
+       0.12,
+       1.65,
+       4.7
+      ],
+      "blick_ende": [
+       0,
+       1.6,
+       2.4
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "erinnern",
+   "von": "S45-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "kind": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "zeus": {
+     "pos": [
+      0.3,
+      0,
+      -1.4
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zeus",
+     "was": "arme_ausbreiten",
+     "von": "S45-0.05",
+     "dauer": 1.6,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S45~forever",
+     "dauer": 1.31,
+     "pos": [
+      0,
+      0.98,
+      3.0
+     ],
+     "farbe": "#ffc23d",
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOREVER",
+     "von": "S45~forever-0.05",
+     "bis": 111.05,
+     "bild_y": 0.12,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       7.0
+      ],
+      "blick": [
+       0.05,
+       1.9,
+       0.6
+      ],
+      "fov": 47,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kein_geschenk",
+   "von": "S46-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "kind": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ge",
+     "typ": "geschenk",
+     "pos": [
+      0,
+      0,
+      3.1
+     ],
+     "masse": [
+      0.75,
+      0.6,
+      0.6
+     ],
+     "farbe": "#35a89c",
+     "band": "#f0b83c"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "erschrecken",
+     "von": "S46~gift",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S46~gift-0.02",
+     "dauer": 0.41,
+     "an": "ge",
+     "anzahl": 60,
+     "farben": [
+      "#35a89c",
+      "#f0b83c"
+     ],
+     "staerke": 1.0,
+     "blitz": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       0.9,
+       6.0
+      ],
+      "blick": [
+       0,
+       0.85,
+       2.5
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leine",
+   "von": "S47-0.14",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "ewigkeit",
+   "figuren": {
+    "mann_l": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "zeus": {
+     "pos": [
+      0,
+      1.95,
+      -5.0
+     ],
+     "ausdruck": "fies",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lei",
+     "typ": "felskette",
+     "pos": [
+      0.6,
+      3.4,
+      -4.1
+     ],
+     "zu": [
+      -0.6,
+      -1.72,
+      6.6
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.1,
+     "dicke": 1.5,
+     "durchhang": 0.6,
+     "schelle": false,
+     "oese": false,
+     "wachsend": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann_l",
+     "was": "zugreifen",
+     "von": "S47~leash",
+     "dauer": 0.9,
+     "hoehe": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "lei",
+     "von": "S47-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S47~leash",
+     "dauer": 0.39,
+     "pos": [
+      0,
+      1.5,
+      2.4
+     ],
+     "farbe": "#ffc23d",
+     "radius": 3.5,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.4,
+       1.5,
+       6.6
+      ],
+      "blick": [
+       0.15,
+       1.8,
+       1
+      ],
+      "pos_ende": [
+       2.3,
+       2.0,
+       8.4
+      ],
+      "blick_ende": [
+       0.15,
+       2.1,
+       -1
+      ],
+      "fov": 49
+     }
+    }
+   ]
+  },
+  {
+   "id": "tragen",
+   "von": "S48-0.14",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "mann_l": {
+     "pos": [
+      0.3,
+      0,
+      4.6
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    },
+    "prom": {
+     "pos": [
+      0.3,
+      2.05,
+      4.6
+     ],
+     "ausdruck": "traurig",
+     "richtung": 90,
+     "haltung": "liegen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann_l",
+     "was": "ueber_kopf_tragen",
+     "von": "S48-0.14",
+     "dauer": 3.2,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "von": "S48~carried",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      9,
+      -14
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.35
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S48-0.1",
+     "dauer": 2.8,
+     "pos": [
+      0,
+      2.5,
+      4
+     ],
+     "anzahl": 70,
+     "radius": 2.6,
+     "farbe": "#9fc0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.2,
+       1.0,
+       11.0
+      ],
+      "blick": [
+       0.2,
+       1.9,
+       4
+      ],
+      "pos_ende": [
+       0.6,
+       1.0,
+       10.6
+      ],
+      "blick_ende": [
+       0.3,
+       1.9,
+       4
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "schmied",
+   "von": "S49-0.14",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "heph": {
+     "pos": [
+      0,
+      0,
+      1.9
+     ],
+     "ausdruck": "weinen",
+     "richtung": 0
+    },
+    "prom": {
+     "pos": [
+      -0.4,
+      0.55,
+      -0.85
+     ],
+     "ausdruck": "guetig",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "felskette",
+     "pos": [
+      -1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "heph.hand_rechts",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "heph",
+     "was": "zittern",
+     "von": "S49-0.05",
+     "dauer": 2.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "I LIKED HIM TOO",
+     "von": "S49~crying-0.15",
+     "bis": "S50-0.15",
+     "bild_y": 0.13,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       6.8
+      ],
+      "blick": [
+       -0.05,
+       1.7,
+       1
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrei",
+   "von": "S50-0.12",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "mann_l": {
+     "pos": [
+      -0.45,
+      0,
+      2.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 30
+    },
+    "heph": {
+     "pos": [
+      1.0,
+      0,
+      0.6
+     ],
+     "ausdruck": "weinen",
+     "richtung": -150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "heph.hand_rechts",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann_l",
+     "was": "zeigen",
+     "von": "S50~hit-0.1",
+     "dauer": 0.9,
+     "ziel": "heph",
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "heph",
+     "was": "hau_drauf",
+     "von": "S50~harder-0.1",
+     "dauer": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIT HARDER!!!",
+     "von": "S50~hit-0.05",
+     "bis": 121.62,
+     "bild_y": 0.12,
+     "breite": 0.8
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S50~hit-0.05",
+     "dauer": 0.78,
+     "farbe": "#ffffff",
+     "anzahl": 60,
+     "innen": 0.65,
+     "deckkraft": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.4
+      ],
+      "blick": [
+       -0.1,
+       1.55,
+       2
+      ],
+      "fov": 43,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0,
+      0.55,
+      -0.85
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    },
+    "heph": {
+     "pos": [
+      1.55,
+      0,
+      0.7
+     ],
+     "ausdruck": "weinen",
+     "richtung": -140
+    },
+    "mann_l": {
+     "pos": [
+      -1.5,
+      0,
+      0.9
+     ],
+     "ausdruck": "schreien",
+     "richtung": 120
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "felskette",
+     "pos": [
+      -1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    },
+    {
+     "id": "k2",
+     "typ": "felskette",
+     "pos": [
+      1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      -0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7,
+     "offen": 0
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "heph.hand_rechts",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "heph",
+     "was": "hau_drauf",
+     "von": "S51~loud-0.1",
+     "dauer": 0.6
+    },
+    {
+     "wer": "heph",
+     "was": "hau_drauf",
+     "von": "S51~nobody",
+     "dauer": 0.6
+    },
+    {
+     "wer": "mann_l",
+     "was": "faust_heben",
+     "von": "S51~shouted",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "mann_l",
+     "ausdruck": "schaut_rechts",
+     "von": "S51~click-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S51~loud+0.16",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S51~nobody+0.25",
+     "dauer": 0.3,
+     "pos": [
+      1.3,
+      2.0,
+      -0.4
+     ],
+     "farbe": "#ffb060",
+     "staerke": 0.45
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*click*",
+     "von": "S51~click-0.08",
+     "bis": 125.15,
+     "bild_y": 0.17,
+     "bild_x": 0.72,
+     "breite": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       -0.2
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    },
+    {
+     "von": "S51~heard-0.05",
+     "kamera": {
+      "pos": [
+       0.7,
+       2.2,
+       4.2
+      ],
+      "blick": [
+       0.75,
+       2.3,
+       -0.9
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "offen",
+   "von": "S52-0.12",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0,
+      0.55,
+      -0.85
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "felskette",
+     "pos": [
+      -1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    },
+    {
+     "id": "k2",
+     "typ": "felskette",
+     "pos": [
+      1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      -0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "prom",
+     "was": "anschauen",
+     "von": "S52~last-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      1.1,
+      2.3,
+      -0.6
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "k2",
+     "von": "S52~last",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchten",
+     "von": "S52~open",
+     "dauer": 0.41,
+     "pos": [
+      1.5,
+      2.2,
+      -0.4
+     ],
+     "farbe": "#ffe2a0",
+     "staerke": 0.25
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT LOCKED",
+     "von": "S52~open-0.1",
+     "bis": "S53-0.15",
+     "bild_y": 0.13,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.1,
+       5.4
+      ],
+      "blick": [
+       0.65,
+       2.2,
+       -0.9
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lauf",
+   "von": "S53-0.12",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "mann_l": {
+     "pos": [
+      -0.3,
+      0,
+      2.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 25
+    },
+    "heph": {
+     "pos": [
+      1.3,
+      0,
+      -0.2
+     ],
+     "ausdruck": "weinen",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann_l",
+     "was": "fluestern",
+     "von": "S53-0.05",
+     "dauer": 1.2,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "RUN.",
+     "von": "S53-0.02",
+     "bis": "S54-0.15",
+     "bild_y": 0.13,
+     "breite": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.75,
+       5.2
+      ],
+      "blick": [
+       -0.2,
+       1.65,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S54-0.12",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0,
+      0.55,
+      -0.85
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "felskette",
+     "pos": [
+      -1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    },
+    {
+     "id": "k2",
+     "typ": "felskette",
+     "pos": [
+      1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      -0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "prom",
+     "was": "anschauen",
+     "von": "S54~looked-0.1",
+     "dauer": 1.4,
+     "ziel": [
+      1.6,
+      1.4,
+      -0.6
+     ]
+    },
+    {
+     "wer": "prom",
+     "ausdruck": "guetig",
+     "von": "S54.ende+0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.9,
+       5.8
+      ],
+      "blick": [
+       0.3,
+       2.5,
+       -0.8
+      ],
+      "pos_ende": [
+       0.35,
+       2.0,
+       5.0
+      ],
+      "blick_ende": [
+       0.3,
+       2.55,
+       -0.8
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "selbst",
+   "von": "S55-0.12",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0,
+      0.55,
+      -0.85
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    },
+    "mann_l": {
+     "pos": [
+      -1.4,
+      0,
+      1.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 145
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "felskette",
+     "pos": [
+      -1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    },
+    {
+     "id": "k2",
+     "typ": "felskette",
+     "pos": [
+      1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      -0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "prom",
+     "was": "zugreifen",
+     "von": "S55~closed-0.3",
+     "dauer": 0.8,
+     "hand": "links",
+     "hoehe": 0.7,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "mann_l",
+     "was": "haende_hoch",
+     "von": "S55~himself",
+     "dauer": 1.2,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "k2",
+     "von": "S55~closed-0.1",
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S55~closed+0.32",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      9,
+      -10
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.4
+    },
+    {
+     "typ": "manga",
+     "von": "S55~closed+0.32",
+     "dauer": 0.22,
+     "wechsel": 5
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "LOCKED BY: PROMETHEUS",
+     "von": "S55~himself-0.05",
+     "bis": "S56-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.8,
+       7.0
+      ],
+      "blick": [
+       0.05,
+       2.0,
+       -0.4
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zukunft",
+   "von": "S56-0.12",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0,
+      0.55,
+      -0.85
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "felskette",
+     "pos": [
+      -1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    },
+    {
+     "id": "k2",
+     "typ": "felskette",
+     "pos": [
+      1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      -0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    },
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      0,
+      2.98,
+      -0.28
+     ],
+     "farbe": "#8fe8ff",
+     "abstand": 0.36,
+     "offen": 0,
+     "boese": 0,
+     "schwanken": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S56~see-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "FUTURE: LOADING…",
+     "von": "S56~future-0.15",
+     "bis": "S57-0.15",
+     "start": 0,
+     "ende": 99,
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "balkenfarbe": "#8fe8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.3,
+       4.8
+      ],
+      "blick": [
+       0,
+       2.75,
+       -0.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S57-0.12",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0,
+      0.55,
+      -0.85
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "mann": {
+     "pos": [
+      0.9,
+      0,
+      1.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 175
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "felskette",
+     "pos": [
+      -1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    },
+    {
+     "id": "k2",
+     "typ": "felskette",
+     "pos": [
+      1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      -0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7,
+     "bis": "S57~break+0.12"
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "mann.hand_rechts",
+     "groesse": 1.4,
+     "glut": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "hau_drauf",
+     "von": "S57~break-0.2",
+     "dauer": 0.7,
+     "tief": -0.8,
+     "beide": true,
+     "staerke": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S57~break+0.1",
+     "dauer": 0.61,
+     "pos": [
+      1.5,
+      3.0,
+      -1.0
+     ],
+     "anzahl": 60,
+     "farben": [
+      "#9aa2b4",
+      "#c4cad8"
+     ],
+     "staerke": 1.5,
+     "blitz": false
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S57~break+0.1",
+     "dauer": 0.35,
+     "pos": [
+      1.4,
+      3.0,
+      -0.8
+     ],
+     "farbe": "#ffd98a",
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.6,
+       8.0
+      ],
+      "blick": [
+       0.2,
+       2.1,
+       -0.2
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrecklich",
+   "von": "S58-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "dunkel": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fd",
+     "typ": "feuerdorf",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 1,
+     "anzahl": 60
+    },
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      0,
+      1.83,
+      2.98
+     ],
+     "farbe": "#ff4a1a",
+     "abstand": 0.22,
+     "offen": 0,
+     "boese": 0.7,
+     "schwanken": 0,
+     "groesse": 0.62
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "dunkel.hand_rechts",
+     "groesse": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S58~terrible-0.1",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchten",
+     "von": "S58-0.1",
+     "dauer": 2.31,
+     "pos": [
+      0,
+      1.2,
+      0.6
+     ],
+     "farbe": "#ff5a1a",
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.9,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.4
+      ],
+      "pos_ende": [
+       0.1,
+       1.3,
+       5.8
+      ],
+      "blick_ende": [
+       0,
+       1.6,
+       2.6
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "was",
+   "von": "S59-0.12",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "mann_l": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann_l",
+     "was": "kopfschuetteln",
+     "von": "S59~what-0.1",
+     "dauer": 0.9,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "von": "S59~what",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      9,
+      -14
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.75,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       1.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S60-0.12",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "prom": {
+     "pos": [
+      0,
+      0.55,
+      -0.85
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "mann_l": {
+     "pos": [
+      -0.9,
+      0,
+      2.8
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "felskette",
+     "pos": [
+      -1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    },
+    {
+     "id": "k2",
+     "typ": "felskette",
+     "pos": [
+      1.9,
+      4.0,
+      -1.45
+     ],
+     "zu": [
+      -0.86,
+      -1.72,
+      0.62
+     ],
+     "dicke": 1.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "prom",
+     "ausdruck": "schaut_links",
+     "von": "S60~looked"
+    },
+    {
+     "wer": "prom",
+     "was": "zittern",
+     "von": "S60~scared-0.1",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.8,
+       7.4
+      ],
+      "blick": [
+       -0.1,
+       2.1,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S60~he",
+     "kamera": {
+      "pos": [
+       0.2,
+       2.3,
+       4.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       -0.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zeus",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "zeus_r": {
+     "pos": [
+      0.5,
+      -2.5,
+      -13
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "von": "S61~zeus-0.1",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      9,
+      -11
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.35
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S61-0.05",
+     "dauer": 1.08,
+     "pos": [
+      0.5,
+      9,
+      -10
+     ],
+     "farbe": "#9fd0ff",
+     "anzahl": 6,
+     "radius": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.6,
+       11
+      ],
+      "blick": [
+       0.4,
+       8.8,
+       -8
+      ],
+      "fov": 58,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "mann_l": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "schatten": {
+     "pos": [
+      0.75,
+      0,
+      0.0
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "notiz": "Schluss: Sein eigener Schatten steht hinter ihm auf und macht rote Augen auf (Teil 2).",
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      0.75,
+      2.62,
+      0.62
+     ],
+     "farbe": "#ff3a1a",
+     "abstand": 0.34,
+     "offen": 0,
+     "boese": 0.9,
+     "schwanken": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann_l",
+     "was": "zittern",
+     "von": "S62.ende+0.3",
+     "dauer": 2.6,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S62.ende+0.35",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S62.ende+0.3",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      9,
+      -10
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.3
+    },
+    {
+     "typ": "leuchten",
+     "von": "S62.ende+0.35",
+     "dauer": 2.8,
+     "pos": [
+      0.75,
+      2.3,
+      1.5
+     ],
+     "farbe": "#ff4a1a",
+     "staerke": 0.25
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT DID I DO?",
+     "von": "S62.ende+0.9",
+     "bis": "S62.ende+2.9",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S62.ende+0.25",
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       7.2
+      ],
+      "blick": [
+       0.25,
+       1.8,
+       1
+      ],
+      "pos_ende": [
+       0.35,
+       1.75,
+       6.0
+      ],
+      "blick_ende": [
+       0.3,
+       1.95,
+       0.8
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

@@ -54,3 +54,5 @@ Neueste unten. Format: `- JJJJ-MM-TT: Entscheidung – Grund`.
 - Nachtrag ca. 20:42 UTC: Der Besitzer möchte Kratos wie im Spiel samt Kampfszenen. Spielfigur, Spielhandlung und Spielszenen gehören dem
   Hersteller → nicht nacherzählen. Stattdessen dieselbe Wucht aus der freien griechischen Sage: Hydra, Medusa, Minotaurus, Kerberos, Hades,
   Poseidon, Ares, Titanen, Zeus; tragischer Kern aus der Herakles-Sage (von Göttern in den Wahnsinn getrieben). Eigener Handlungsbogen.
+
+- **23.12.2026 – Lebenstipps in 3D:** Wunsch des Besitzers: „Mache mir die lebenstipps als 3D in zukunft bitte“. Ab jetzt echter 3D-Trickfilm-Look (runde Formen, große plastische Augen, weiches Licht), keine Klötzchen. Eigene Maschine, keine Credits. Block-Geschichten bleiben im Block-Stil.
