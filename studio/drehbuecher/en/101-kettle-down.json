@@ -7,25 +7,25 @@
   "eis": {
    "name": "Car",
    "koerper": "ding_auto",
-   "groesse": 1.8,
+   "groesse": 1.5,
    "eis": 0.95
   },
   "riss": {
    "name": "Car",
    "koerper": "ding_auto",
-   "groesse": 1.8,
+   "groesse": 1.5,
    "eis": 0.5,
    "riss": true
   },
   "frei": {
    "name": "Car",
    "koerper": "ding_auto",
-   "groesse": 1.8
+   "groesse": 1.5
   },
   "decke": {
    "name": "Car",
    "koerper": "ding_auto",
-   "groesse": 1.8,
+   "groesse": 1.5,
    "decke": true,
    "eis": 0.3
   },
@@ -71,7 +71,7 @@
   "auto2": {
    "name": "Neighbor Car",
    "koerper": "ding_auto",
-   "groesse": 1.8,
+   "groesse": 1.5,
    "eis": 0.95,
    "farbe": "#3f9bd8",
    "schild": "OH NO"
@@ -110,8 +110,8 @@
      "id": "ka",
      "typ": "lebens_kanne",
      "pos": [
-      -0.62,
-      2.02,
+      -0.56,
+      1.86,
       0.95
      ],
      "groesse": 1.55,
@@ -124,7 +124,7 @@
      "wer": "eis",
      "was": "reden",
      "von": 0.05,
-     "dauer": 1.26,
+     "dauer": 1.53,
      "gesten": false
     },
     {
@@ -145,7 +145,7 @@
     {
      "typ": "schnee",
      "von": 0,
-     "dauer": 1.46,
+     "dauer": 1.79,
      "pos": [
       0,
       4,
@@ -167,16 +167,16 @@
     {
      "kamera": {
       "pos": [
-       1.15,
+       1.0,
        1.05,
        4.3
       ],
       "blick": [
-       -0.28,
-       1.12,
+       -0.3,
+       1.05,
        0.3
       ],
-      "fov": 46,
+      "fov": 48,
       "bewegung": "schnell_ran"
      }
     }
@@ -205,7 +205,7 @@
      "wer": "eis",
      "was": "reden",
      "von": "S02",
-     "dauer": 0.86,
+     "dauer": 0.82,
      "gesten": false
     },
     {
@@ -219,7 +219,7 @@
     {
      "typ": "schnee",
      "von": "S02-0.12",
-     "dauer": 1.13,
+     "dauer": 1.15,
      "pos": [
       0,
       4,
@@ -271,7 +271,7 @@
      "wer": "eis",
      "was": "reden",
      "von": "S03",
-     "dauer": 1.16,
+     "dauer": 1.28,
      "gesten": false
     },
     {
@@ -286,7 +286,7 @@
     {
      "typ": "schnee",
      "von": "S03-0.12",
-     "dauer": 1.43,
+     "dauer": 1.61,
      "pos": [
       0,
       4,
@@ -298,7 +298,7 @@
     {
      "typ": "kaelte",
      "von": "S03~frozen-0.1",
-     "dauer": 0.81,
+     "dauer": 1.14,
      "an": "eis"
     }
    ],
@@ -615,7 +615,7 @@
      "wer": "riss",
      "was": "reden",
      "von": "S07",
-     "dauer": 1.16,
+     "dauer": 1.06,
      "gesten": false
     },
     {
@@ -748,7 +748,7 @@
      "wer": "riss",
      "was": "reden",
      "von": "S09",
-     "dauer": 0.26,
+     "dauer": 1.1,
      "gesten": false
     },
     {
@@ -762,7 +762,7 @@
     {
      "typ": "konfetti",
      "von": "S09",
-     "dauer": 0.41,
+     "dauer": 1.31,
      "pos": [
       0,
       2.4,
@@ -885,7 +885,7 @@
      "wer": "eis",
      "was": "reden",
      "von": "S11",
-     "dauer": 1.16,
+     "dauer": 1.3,
      "gesten": false
     },
     {
@@ -955,16 +955,16 @@
     {
      "typ": "oeffnen",
      "requisit": "sch",
-     "von": "S12~spray-0.35",
-     "dauer": 0.55,
+     "von": "S12-0.12",
+     "dauer": 0.9,
      "weit": 0.62,
      "federn": false
     },
     {
      "typ": "bewegen",
      "requisit": "sp",
-     "von": "S12~spray-0.35",
-     "dauer": 0.55,
+     "von": "S12-0.12",
+     "dauer": 0.9,
      "nach": [
       0.75,
       1.75,
@@ -1037,7 +1037,7 @@
      "typ": "oeffnen",
      "requisit": "sch",
      "von": "S12~then",
-     "dauer": 1.01,
+     "dauer": 1.07,
      "weit": 0.95,
      "federn": false
     },
@@ -1045,7 +1045,7 @@
      "typ": "bewegen",
      "requisit": "sa",
      "von": "S12~then",
-     "dauer": 1.01,
+     "dauer": 1.07,
      "nach": [
       1.25,
       1.65,
@@ -1118,7 +1118,7 @@
      "wer": "frei",
      "was": "reden",
      "von": "S13",
-     "dauer": 0.86,
+     "dauer": 0.94,
      "gesten": false
     },
     {
@@ -1194,7 +1194,7 @@
      "wer": "frei",
      "was": "reden",
      "von": "S14",
-     "dauer": 1.16,
+     "dauer": 1.7,
      "gesten": false
     },
     {
@@ -1257,12 +1257,12 @@
      "typ": "lebens_plane",
      "pos": [
       0,
-      2.7,
+      2.6,
       1.0
      ],
      "eis": false,
-     "breite": 1.75,
-     "hoehe": 0.95,
+     "breite": 1.5,
+     "hoehe": 0.82,
      "kipp": 30
     }
    ],
@@ -1282,8 +1282,8 @@
      "dauer": 0.7,
      "nach": [
       0,
-      1.53,
-      0.66
+      1.3,
+      0.62
      ],
      "ausrichten": false
     }
@@ -1330,7 +1330,7 @@
     {
      "typ": "herzen",
      "von": "S15~go",
-     "dauer": 1.0,
+     "dauer": 0.8,
      "pos": [
       0,
       1.6,
@@ -1391,11 +1391,11 @@
      "typ": "lebens_plane",
      "pos": [
       0,
-      1.53,
-      0.66
+      1.3,
+      0.62
      ],
-     "breite": 1.75,
-     "hoehe": 0.95,
+     "breite": 1.5,
+     "hoehe": 0.82,
      "kipp": 30
     }
    ],
@@ -1413,7 +1413,7 @@
      "typ": "oeffnen",
      "requisit": "pl",
      "von": "S16~pull-0.1",
-     "dauer": 0.51,
+     "dauer": 0.75,
      "weit": 0.4,
      "federn": false
     }
@@ -1470,11 +1470,11 @@
      "typ": "lebens_plane",
      "pos": [
       0,
-      1.53,
-      0.66
+      1.3,
+      0.62
      ],
-     "breite": 1.75,
-     "hoehe": 0.95,
+     "breite": 1.5,
+     "hoehe": 0.82,
      "kipp": 30,
      "offen": 0.4
     }
@@ -1580,16 +1580,16 @@
     {
      "kamera": {
       "pos": [
-       1.5,
+       1.6,
        2.1,
-       5.2
+       6.6
       ],
       "blick": [
-       0,
-       1.55,
-       0.4
+       0.1,
+       1.6,
+       0.5
       ],
-      "fov": 44,
+      "fov": 46,
       "bewegung": "ranfahren"
      }
     }
@@ -1658,7 +1658,7 @@
      "typ": "bewegen",
      "requisit": "ha",
      "von": "S19~pocket-0.1",
-     "dauer": 0.51,
+     "dauer": 0.6,
      "nach": [
       -1.3,
       1.9,
@@ -1716,7 +1716,7 @@
     {
      "typ": "aura",
      "von": "S20-0.05",
-     "dauer": 0.76,
+     "dauer": 1.2,
      "an": "gel",
      "farbe": "#7fd8f2"
     }
@@ -1782,7 +1782,7 @@
     {
      "typ": "lebens_spritzer",
      "von": "S21~key-0.1",
-     "dauer": 0.51,
+     "dauer": 0.6,
      "pos": [
       0,
       1.55,
@@ -1800,16 +1800,16 @@
     {
      "kamera": {
       "pos": [
-       1.3,
+       1.4,
        2.35,
-       5.4
+       6.4
       ],
       "blick": [
        0,
-       2.0,
+       1.9,
        0.9
       ],
-      "fov": 44,
+      "fov": 46,
       "bewegung": "leicht_ran"
      }
     }
@@ -1839,7 +1839,7 @@
      "typ": "oeffnen",
      "requisit": "sl",
      "von": "S22-0.1",
-     "dauer": 1.71,
+     "dauer": 1.75,
      "weit": 1,
      "federn": false
     },
@@ -1857,16 +1857,16 @@
     {
      "kamera": {
       "pos": [
-       1.5,
+       1.6,
        2.1,
-       5.0
+       6.4
       ],
       "blick": [
-       0,
-       1.55,
+       0.1,
+       1.6,
        0.5
       ],
-      "fov": 44,
+      "fov": 46,
       "bewegung": "ranfahren"
      }
     }
@@ -1895,7 +1895,7 @@
      "wer": "frei",
      "was": "reden",
      "von": "S23",
-     "dauer": 0.26,
+     "dauer": 0.48,
      "gesten": false
     }
    ],
@@ -2050,7 +2050,7 @@
      "wer": "frei",
      "was": "reden",
      "von": "S26",
-     "dauer": 0.26,
+     "dauer": 0.28,
      "gesten": false
     },
     {
@@ -2124,7 +2124,7 @@
     {
      "typ": "tempo_linien",
      "von": "S27~this",
-     "dauer": 0.66,
+     "dauer": 1.0,
      "an": "kid"
     }
    ],
@@ -2244,8 +2244,8 @@
      "id": "ka",
      "typ": "lebens_kanne",
      "pos": [
-      -0.62,
-      2.02,
+      -0.56,
+      1.86,
       0.95
      ],
      "groesse": 1.55,
@@ -2272,7 +2272,7 @@
     {
      "typ": "schnee",
      "von": "S27.ende+1.8",
-     "dauer": 1.6,
+     "dauer": 1.57,
      "pos": [
       0,
       4,
@@ -2286,16 +2286,16 @@
     {
      "kamera": {
       "pos": [
-       1.15,
+       1.0,
        1.05,
        4.3
       ],
       "blick": [
-       -0.28,
-       1.12,
+       -0.3,
+       1.05,
        0.3
       ],
-      "fov": 46,
+      "fov": 48,
       "bewegung": "ranfahren"
      }
     }
