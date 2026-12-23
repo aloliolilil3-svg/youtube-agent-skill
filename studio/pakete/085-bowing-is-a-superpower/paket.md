@@ -600,7 +600,7 @@ Feinschliff an Teil 1 (Wasserringe, Deckel-Stiel genau in der Hand).
 **Ersatz, falls die Zeit drängt** (Pflicht sind 1, 2, 3, 4 und 7, daran hängen die Hinweise): 5 → nur `badehose` rot und ✅ `rucksack` in Moosgrün · 6 → weglassen, zwei weiße Linien auf der Wiese reichen · 8 → Gesicht `traenen_lachen` ✅ + `platsch` klein über
 der Schale · 9 → `plopp`.
 
-**Vom Paket zum Film** (Reihenfolge und Befehle wie in `studio/DAILY.md`, Schritte 3 bis 6; beim Probelauf genau so benutzt):
+**Vom Paket zum Film** (Reihenfolge und Befehle wie in `studio/DAILY.md`, Schritte 3 bis 6; der Probelauf lief mit denselben Befehlen, nur kleiner gerendert):
 
 ```bash
 # 1 Teile aus muster/engine/ übernehmen, Katalog und Tests; 2 Story, Drehbuch und Ton-Liste an ihre Plätze (Tabelle oben)
