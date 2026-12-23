@@ -33,7 +33,7 @@ if [ "${CLAUDE_CODE_REMOTE:-}" = "true" ]; then
     timeout 300 python3 studio/tts.py --vorbereiten >/dev/null 2>&1 \
       || echo "Hinweis: Die kostenlose Stimme ist noch nicht bereit – 'python3 studio/tts.py --vorbereiten' ausführen."
   fi
-  # Englische Stimme (studio/ENGLISCH.md) – nur wenn sie fehlt. Beim ersten Mal ca. 4 GB und einige Minuten,
+  # Englische Stimme (studio/ENGLISCH.md) – nur wenn sie fehlt. Beim ersten Mal ca. 4 GB laden, einige Minuten,
   # darum im Hintergrund (eigene Prozessgruppe, höchstens 1 h). tts.py sperrt die Einrichtung: Ein Lauf, der
   # die Stimme braucht, wartet auf diese Einrichtung und richtet sonst selbst ein, was noch fehlt.
   if [ -f studio/tts.py ] && [ -f studio/chatterbox_sprechen.py ] && [ ! -f "$cache/englisch-bereit.txt" ]; then

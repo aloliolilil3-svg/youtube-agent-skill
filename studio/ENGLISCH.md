@@ -31,7 +31,9 @@ keine Musik). Deutsch geht weiter wie bisher.
 5. Kleine Zahlen als Wort (`sixty`); Ziffern spricht die Stimme aber auch richtig („60“ → „sixty“, „911“ →
    „nine one one“). Gedankenstrich mit Leerzeichen (` – `), nicht `wait—what` (sonst ein Untertitel für zwei
    Wörter). Apostroph `'` oder `’` ist egal – die Untertitel zeigen immer `’`.
-6. **Länge:** höchstens etwa **170 Wörter** (185 Wörter = 64,8 s mit dieser Stimme), meist 130–150 (`FORMAT.md` §2).
+6. **Länge:** Die Sprache muss unter **58,4 s** bleiben (59 s minus 0,6 s Nachlauf). Faustregel: Wörter ÷ 3,3 +
+   0,4 s je Satzpause (gemessen: 162 Wörter in 27 Sätzen = 59,5 s – zu lang; 83 Wörter in 10 Sätzen = 29 s).
+   Meist 120–150 Wörter; viele kurze Sätze machen es länger. `tts.py` schätzt das vorher und meldet es.
 7. Felder: `title`, `hook`, `text`, `description`, `hashtags` englisch; `musik_tipp` bleibt deutsch (für den
    Besitzer); `teil`, `zeitleiste`, `varianten` wie im Original.
 8. Spricht die Stimme einen Namen schief, bekommt die Geschichte `"aussprache"`, z. B. `{"Kreide": "Kryda"}` –
@@ -112,14 +114,14 @@ Spracherkennung angehört und neu gesprochen, wenn ein Wort nicht stimmt (bis zu
 darum steht in jeder Beschreibung, dass die Erzählstimme computergeneriert ist.
 
 ```bash
-python3 studio/tts.py --vorbereiten --sprache en          # einmalig: ca. 4 GB nach ~/.cache/rryum/, einige Minuten
+python3 studio/tts.py --vorbereiten --sprache en          # einmalig: ca. 4 GB laden (5 GB in ~/.cache/rryum/), wenige Minuten
 python3 studio/tts.py --story studio/stories/en/NNN-slug.json \
     --out …/filme/NNN/en/stimme.mp3 --zeiten …/filme/NNN/en/zeiten.json
 ```
 
 - `"sprache": "en"` in der Geschichte reicht; sonst `--sprache en`. Gleicher Ablauf und **gleiche Zeiten-Datei**
   wie deutsch (Satz für Satz, −16 LUFS) – Engine, Ton-Plan und `make_video.py` arbeiten unverändert.
-- Dauer: etwa das **3–4-Fache** der Sprechzeit (50 s Erzählung ≈ 3 min), 2,5 GB Speicher. In Cloud-Sitzungen
+- Dauer: etwa das **3–4-Fache** der Sprechzeit (53 s Sprache = 3 min), 3,2 GB Speicher. In Cloud-Sitzungen
   richtet der Sitzungsstart die Stimme im Hintergrund ein (Protokoll `~/.cache/rryum/englisch-vorbereiten.log`).
 - Am Ende steht „Prüfung (Spracherkennung): …“. Ein „Hinweis: Satz N klingt evtl. nicht ganz sauber“ heißt:
   diesen Satz anhören, notfalls Wort ändern oder `"aussprache"` ergänzen und die Stimme neu machen.

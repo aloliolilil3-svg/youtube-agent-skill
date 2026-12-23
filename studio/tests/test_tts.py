@@ -1547,7 +1547,12 @@ class EnglishMainTest(unittest.TestCase):
         self.assertEqual(self.seen[0][0], ("Jori laughs.", "Yoree laughs."))
         self.assertIn("Aussprache nur für die Stimme: Jori → Yoree", stdout)
         self.assertIn("„Emma“ aus „aussprache“ kommt im Text nicht vor", stderr)
-        self.assertIn("Wörter – mit dieser Stimme wird das meist länger als 59 s", stderr)
+        self.assertIn("geschätzt ≈ 79 s Sprache (182 Wörter, 61 Sätze) – länger als 58.4 s", stderr)
+        with mock.patch.object(tts, "max_seconds_setting", return_value=4.0):  # fertige Stimme zu lang
+            code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "y.mp3")])
+        self.assertEqual(code, 0, stderr)
+        self.assertIn("Die Stimme ist 4.2 s lang – mit 0.6 s Nachlauf länger als max_seconds (4 s)", stderr)
+        self.assertAlmostEqual(tts.en_dauer_schaetzung("One two three. Four five six.", 0.4)[0], 6 / 3.3 + 0.4)
         self.assertIn("Yoree", self.seen[2]["namen"])
 
     def test_vorbereiten_and_list_voices(self):

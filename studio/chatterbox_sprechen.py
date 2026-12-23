@@ -104,7 +104,7 @@ GLEICH_KLINGEND = [
     "way weigh", "week weak", "would wood", "aloud allowed", "bored board", "sent cent scent", "i eye",
     "flew flu", "grown groan", "heal heel", "our hour", "not knot", "nose knows", "roll role", "waist waste",
     "missed mist", "past passed", "wont won't", "cannot cant", "ill aisle isle", "were we're", "hey hay",
-    "mister mr", "missus mrs", "doctor dr", "kay k", "grandpa granpa", "grandma granma", "teddy tedy",
+    "mister mr", "missus mrs", "miss ms", "doctor dr", "kay k", "grandpa granpa", "grandma granma", "teddy tedy",
 ]
 KANON = {w: grp.split()[0] for grp in GLEICH_KLINGEND for w in grp.split()}
 NAME_MIN = 0.6  # Ähnlichkeit (Lautform), ab der ein Name als richtig gilt

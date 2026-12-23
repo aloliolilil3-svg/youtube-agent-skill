@@ -59,8 +59,8 @@ Jeder Chatterbox-Satz wird mit einer Spracherkennung (faster-whisper small.en) a
 Wort neu gesprochen. Nur fürs Sprechen: Zahlen als Wörter („60“ → „sixty“, „3rd“ → „third“, „$5“ → „five
 dollars“), 911 als Ziffern, Emojis weg; "aussprache" gilt auch hier. Abkürzungen mit Punkt („Mr. Funkel“)
 würden den Satz teilen – dann bricht tts.py mit einer Meldung ab, ebenso wenn die Übersetzung mehr oder weniger
-Sätze hat als das Original ("original"). --vorbereiten --sprache en richtet alles ein (einmalig ca. 4 GB nach
-~/.cache/rryum/: Python-Umgebung, Modelle von huggingface.co mit Größe und SHA-256 geprüft, 8-Bit-Sprachmodell).
+Sätze hat als das Original ("original"). --vorbereiten --sprache en richtet alles ein (einmalig ca. 4 GB laden, 5 GB
+in ~/.cache/rryum/: Python-Umgebung, Modelle von huggingface.co mit Größe und SHA-256 geprüft, 8-Bit-Sprachmodell).
 """
 from __future__ import annotations
 
@@ -1045,7 +1045,8 @@ EN_STANDARD = {"engine": "chatterbox", "voice": CHATTERBOX_STIMME, "speed": 1.0,
 EN_ZAHLEN = {"speed": (0.5, 2.0, float), "exaggeration": (0.25, 2.0, float), "cfg": (0.0, 1.0, float),
              "temperature": (0.05, 2.0, float), "pruefen": (0, 12, int), "threads": (1, 16, int)}
 EN_TESTSATZ = "Hello! The English voice is ready."
-EN_WORTBUDGET = 170  # mehr Wörter werden mit dieser Stimme meist länger als 59 s (185 Wörter = 64,8 s)
+EN_WORTE_PRO_S = 3.3  # gemessen mit Chatterbox (012: 162 Wörter + 26 Satzpausen = 59,5 s; 013: 83 Wörter = 29,0 s)
+NACHLAUF = 0.6        # so lange läuft das Bild nach der Stimme weiter (make_video.py, Standard)
 
 
 def en_voice_problem(engine: str, voice: object) -> str | None:
@@ -1121,6 +1122,23 @@ def stimme_en_setting(path: Path | None = None) -> dict:
 
 def en_setting_or_default(einstellung: dict | None, engine: str) -> dict:
     return einstellung if einstellung else en_setting_from({"engine": engine})
+
+
+def max_seconds_setting(path: Path | None = None) -> float:
+    """„max_seconds“ aus studio/config.json (längstes Video, Standard 59 s) – wie make_video.py."""
+    try:
+        value = json.loads(Path(path or CONFIG).read_text(encoding="utf-8")).get("max_seconds", 59)
+    except (OSError, ValueError, AttributeError):
+        return 59.0
+    ok = isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value) and value > 0
+    return float(value) if ok else 59.0
+
+
+def en_dauer_schaetzung(text: str, pause: float) -> tuple[float, int, int]:
+    """(geschätzte Sprechdauer in s, Wörter, Sätze) – Faustregel: Wörter ÷ 3,3 + Satzpause je Satzwechsel."""
+    words = len(re.findall(r"[^\W_][\w'’-]*", text))
+    count = len(split_sentences(text))
+    return words / EN_WORTE_PRO_S + pause * max(0, count - 1), words, count
 
 
 def en_label(engine: str, voice: str, speed: float, einstellung: dict) -> str:
@@ -1363,7 +1381,7 @@ def original_satzzahl(story: dict, story_path: Path) -> tuple[int, Path] | None:
 
 
 EN_NAMEN = ("Jori", "Pia", "Bolzen", "Cubey", "Eckbert", "Eckhausen", "Kreide", "Mehlig", "Funkel", "Berta",
-            "Rosine", "Wolle", "Brummi", "Grollo", "Jaro", "Sparkfist", "Buddy", "Finn", "Emma", "Jack")
+            "Rosine", "Wolle", "Hummy", "Nutty", "Grollo", "Jaro", "Sparkfist", "Buddy", "Finn", "Emma", "Jack")
 
 
 def asr_namen(spoken: list[str], aussprache: dict[str, str] | None = None) -> list[str]:
@@ -1632,7 +1650,7 @@ def ensure_q8(py: Path, modelle: Path, gruendlich: bool = False) -> None:
     mark.unlink(missing_ok=True)
     for name, (size, sha256) in CB_LM_FILES.items():
         fetch_en(CB_URL + name, modelle / name, size, sha256)
-    print("Baue das 8-Bit-Sprachmodell (einmalig, einige Minuten) …", flush=True)
+    print("Baue das 8-Bit-Sprachmodell (einmalig, unter einer Minute, braucht ca. 3 GB Speicher) …", flush=True)
     r = _run([str(py), "-I", str(CB_HELPER), "--quantisieren", "--modelle", str(modelle)], timeout=5400)
     if r.returncode != 0 or not all(p.is_file() for p in files):
         raise PiperError(f"Das 8-Bit-Sprachmodell ließ sich nicht bauen:\n{_tail(r.stderr, 6)}")
@@ -1867,16 +1885,21 @@ def main_en(a, story: dict, text: str, aussprache: dict[str, str]) -> None:
         for wort, laut in aussprache.items():
             if aussprechen(text, {wort: laut}) == text:
                 print(f"Hinweis: „{wort}“ aus „aussprache“ kommt im Text nicht vor.", file=sys.stderr)
-    words = len(re.findall(r"[^\W_][\w'’-]*", text))
-    if words > EN_WORTBUDGET:
-        print(f"Hinweis: {words} Wörter – mit dieser Stimme wird das meist länger als 59 s "
-              f"(Ziel ≤ {EN_WORTBUDGET} Wörter).", file=sys.stderr)
+    grenze = max_seconds_setting() - NACHLAUF
+    schaetzung, words, count = en_dauer_schaetzung(text, pause)
+    if schaetzung > grenze:
+        print(f"Hinweis: geschätzt ≈ {schaetzung:.0f} s Sprache ({words} Wörter, {count} Sätze) – länger als "
+              f"{grenze:g} s (max_seconds minus Nachlauf). Kürzen: Wörter ÷ {EN_WORTE_PRO_S:g} + {pause:g} s je "
+              "Satzpause.", file=sys.stderr)
     label = en_label(engine, voice, speed, einstellung)
     print(f"Stimme: englisch – {label}", flush=True)
     timings = voice_or_fail(sentences, a.out, engine=engine, rate=speed, voice=voice, pause=pause,
                             einstellung=einstellung, namen=asr_namen([said for _, said in sentences], aussprache))
     print(f"Stimme gespeichert: {a.out} ({a.out.stat().st_size // 1024} KB, {timings['dauer']:.1f} s, "
           f"Stimme {engine} {voice}, Satzpause {pause:.2f} s)")
+    if timings["dauer"] > grenze:
+        print(f"Hinweis: Die Stimme ist {timings['dauer']:.1f} s lang – mit {NACHLAUF:g} s Nachlauf länger als "
+              f"max_seconds ({grenze + NACHLAUF:g} s). Den Text kürzen und die Stimme neu machen.", file=sys.stderr)
     if a.zeiten is not None:
         try:
             write_timings(a.zeiten, timings)
@@ -1929,7 +1952,7 @@ def main() -> None:
                        "Stimme aus \"stimme_en\"\nin studio/config.json – Standard Chatterbox (MIT, eingebaute "
                        "Standardstimme, jeder Satz mit Spracherkennung\ngeprüft), Alternative Kokoro (Apache-2.0, "
                        "z. B. --engine kokoro --voice am_santa --rate 1.2). Gleiche Zeiten-Datei.\n"
-                       "Einrichten: --vorbereiten --sprache en (einmalig ca. 4 GB nach ~/.cache/rryum/).")
+                       "Einrichten: --vorbereiten --sprache en (einmalig ca. 4 GB laden, 5 GB in ~/.cache/rryum/).")
     ap.add_argument("-h", "--help", action="help", help="diese Hilfe anzeigen und beenden")
     ap.add_argument("--story", type=Path, help="Story-JSON mit dem Sprechtext im Feld „text“")
     ap.add_argument("--out", type=Path, help="Ziel-Datei, z. B. work/001.mp3 (.wav = WAV)")
