@@ -1309,6 +1309,7 @@ def main() -> None:
             cmd.insert(1, "-stats")
         voice_chain = f"[1:a]aresample=48000,{to_stereo(voice_ch)},apad=whole_dur={total:.3f}"
         ton_info = None
+        ton_eingaenge = []
         if eigener_ton:
             ton_info, ton_eingaenge, af = eigener_ton_mischen(a, story, tmp, voice_ch, total, info["fps"],
                                                              geraeusche_an, musik_wahl, voice_chain, info["duration"])
@@ -1321,9 +1322,13 @@ def main() -> None:
                   "[vo][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
         else:
             af = f"{voice_chain}[a]"
+        # Mit Geräusch-/Musikspuren 192 kbit/s: Der AAC-Coder von ffmpeg schoss bei 160k über die Endstufe (Begrenzer
+        # −1,5 dB) hinaus – 012 englisch: vor AAC −1,5 dBTP, nach AAC +1,5 dBTP (Schockwelle plus Stimme); mit 192k
+        # −1,4 dBTP. Nur Stimme (auch X0) bleibt genau der frühere Befehl (test_ton_mischen prüft das).
+        audio_br = "192k" if ton_eingaenge else "160k"
         cmd += ["-filter_complex", f"{vf};{af}", "-map", "[v]", "-map", "[a]", "-t", duration_arg,
                 "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-                "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-f", "mp4", str(out)]
+                "-c:a", "aac", "-b:a", audio_br, "-movflags", "+faststart", "-f", "mp4", str(out)]
         r = subprocess.run(cmd, cwd=tmp)
         if r.returncode != 0:
             if out.is_file():

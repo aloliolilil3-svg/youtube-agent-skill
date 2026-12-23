@@ -13,11 +13,11 @@ Unser rotes Kronen-Vorschaubild kommt im Video wirklich vor (Sekunde 4–7).
 | | |
 |---|---|
 | Kategorie | Kat. 3 Gods, Myths & Legends im Klötzchen-Stil (früher „Roblox Animated Story“) · Teil 1 von 2 |
-| Länge | geplant **58 s** (bei 2,6 Wörtern/s); mit dem früher gemessenen Chatterbox-Tempo (2,85 W/s, `studio/ENGLISCH.md`) etwa **53 s** · 140 Wörter, 25 Sätze |
+| Länge | **≈ 56 s** nach der Messung vom 23.12. (`gehirn/gelernt.md`: Wörter ÷ 3,3 + 0,4 s je Satzpause → 140 Wörter, 25 Sätze ≈ 52 s Stimme, + 1 s Halt, + 3,3 s Ende); Zeitplan unten vorsichtig mit 2,6 Wörtern/s inkl. Pause = **58 s** |
 | Format | 9:16, 1080 × 1920, 30 fps, eigene Maschine `studio/anim/` (Higgsfield nur, wenn der Besitzer es will) |
 | Ton | X1: Stimme + eigene Geräusche, **keine Musik** (der Besitzer legt Musik in der YouTube-App darüber) |
 | Vorlage | Gilgamesch-Epos (Ü) + eigene Götter mit rotem Brief (E) · Ampel 🟢 |
-| Bau | S–M: 4 neue Teile (roter Brief, Lichtstrahl, Götterhände, Wolkenstier) + 3 Kleinigkeiten (Liste Abschnitt 15) |
+| Bau | S–M: 4 neue Teile (roter Brief, Lichtstrahl, Götterhände, Wolkenstier) + 4 Kleinigkeiten (Liste Abschnitt 15) |
 | Teil 2 | „The Guardian of the Forest“ – Konzept in Abschnitt 11; **Teil 1 erst hochladen, wenn Teil 2 fertig ist** (FORMAT §8) |
 
 ---
@@ -26,7 +26,7 @@ Unser rotes Kronen-Vorschaubild kommt im Video wirklich vor (Sekunde 4–7).
 
 - **Title (EN, 50 characters):** `I Lift Buses, So the Gods Made My Match (Part 1/2)`
   - Test-Variante B (42 + Teil): `The Gods Made a Girl Just as Strong as Me (Part 1/2)` (52 – nur, wenn 60 Zeichen erlaubt sind)
-  - Warum so: konkrete Fähigkeit im Titel (fair 1,26×), Superstärke ist unsere stärkste Kraft (2,28×), Götter-Rahmen
+  - Warum so: konkrete Fähigkeit im Titel (fair 1,26×), Superstärke ist nach „Erschaffen“ unsere zweitstärkste Kraft (fair 2,28×), Götter-Rahmen
     fast frei (Median 482 Tsd.); kein „At sixteen“, kein „except me“, keine verratene Wendung.
 - **Hook (sentence 1, 0.0 s):** “I can lift a school bus.” (6 words, 6 syllables)
 - **First image:** low angle at the bus stop – Max holds the yellow school bus high over his head with both hands,
@@ -150,8 +150,10 @@ Shorts-Profi – Spektakel in Sekunde 0, Götter im Bild, Kampf im Mittelteil, W
 
 ## 6. Full English narration (25 sentences, 140 words)
 
-Zeiten geplant mit 2,6 Wörtern/s inkl. Satzpause, 1,0 s Halt nach Satz 15. Mit Chatterbox (gemessen 2,85 W/s) wird es
-etwa 5 s kürzer. Nach dem ersten Stimm-Durchlauf die echten Zeiten nehmen (`tts.py --zeiten`).
+Zeiten vorsichtig geplant mit 2,6 Wörtern/s inkl. Satzpause und 1,0 s Halt nach Satz 15 (die Stille dafür braucht die kleine Erweiterung „Extra-Pause“ in `tts.py`, Bau-Liste #8). Nach der Messung vom 23.12.
+(Wörter ÷ 3,3 + 0,4 s je Satzpause) spricht Chatterbox den Text in etwa 52 s – das Video wird also eher 56 s lang. Für
+unsere Maschine gelten ohnehin die echten Zeiten (`tts.py --zeiten`, Satz-Anker im Drehbuch). Für die Higgsfield-Fassung
+(Zeitplan 58 s) entweder die Satzpause auf etwa 0,65 s stellen oder die Clips auf die echte Stimme schneiden.
 
 | Nr | Start | Satz (EN) | Wörter | Beat |
 |---|---|---|---|---|
@@ -234,9 +236,9 @@ Anker wie in `studio/anim/DREHBUCH.md` §3 (`S03`, `S03~letter`, `S15.ende`). Fi
 | E19 | S13~bull | S13 | Der Stier galoppiert vom Himmel und landet auf dem Schulhof, Risse im Boden | `schulhof` · `sturm` | `frosch` | stier `landen` (`plumps`), `anime_risse` ✅, `staubwolke` ✅, `anime_druckwelle` ✅; `menge` flieht (`sofort_weg` nach Schnitt) | `schockwelle`, `donner` |
 | E20 | S14 | S14 | Max und Fern springen und packen je ein goldenes Horn | dito | `halbtotale`, `wackeln` | max/fern `springen` zu Horn-Spots, dann `schieben` mit Händen hoch; `anime_druckwelle` ✅ | `knall` |
 | E21 | S15 | S15 | Ihre Schuhe pflügen rückwärts Furchen in den Boden | dito | `detail` auf die Füße | max/fern `rueckwaerts_zu` 1 m; `anime_risse` ✅ als Spur, `staubwolke` ✅ | `stein` |
-| E22 | S15~harder | S15 | Max presst mit aller Kraft, Blitze knistern über dem Stierkopf | dito | `gross` | max `hauchen_kraft`; `anime_blitze` ✅ | `blitz_zing` |
-| E23 | S15~pushed | S15 | Der Stier lehnt sich noch weiter hinein – Aufprall-Blitz | dito | `frosch`, `schnell_ran` | stier `schieben`; `anime_aufprall` ✅ weiß | `schockwelle` |
-| E24 | S15.ende-0.6 | S15 | Fern rutscht, beißt die Zähne zusammen | dito | `gross` | fern `entschlossen`, `rueckwaerts_zu` 0.3 m | `wusch` |
+| E22 | S15~pushed | S15 | Max presst mit aller Kraft, Blitze knistern über dem Stierkopf | dito | `gross` | max `hauchen_kraft`; `anime_blitze` ✅ | `blitz_zing` |
+| E23 | S15~it | S15 | Der Stier lehnt sich noch weiter hinein – Aufprall-Blitz | dito | `frosch`, `schnell_ran` | stier `schieben`; `anime_aufprall` ✅ weiß | `schockwelle` |
+| E24 | S15.ende-0.4 | S15 | Fern rutscht, beißt die Zähne zusammen | dito | `gross` | fern `entschlossen`, `rueckwaerts_zu` 0.3 m | `wusch` |
 | E25 | S15.ende | – | **Halt:** Weißblitz, alles steht still, 1 s Stille | dito | `nah` auf max, `statisch` | Übergang `weissblitz`; max `nachdenklich` | **Stille** |
 | E26 | S16 | S16 | Rückblick: dieselbe Profil-Einstellung wie E14 – neu: goldene Umrisse zeigen, wie Fern jede Bewegung spiegelt | `schulhof` · `morgen` | wie E14 | Übergang `weissblende`; `leuchten` ✅ gold an fern | `schimmer` |
 | E27 | S17 | S17 | Max versteht | `schulhof` · `sturm` | `gross`, `ranfahren` | max `idee` (Glühbirne) | `pling` |
@@ -511,7 +513,8 @@ S = bis ½ Tag · M = 1–2 Tage. Alles Übrige ist ✅ vorhanden (geprüft gege
 | 5 | `blaetter_haar` | Accessoire | S | 5–7 kleine grüne Blatt-Quader an der Frisur „lang“ verteilt (Kopf-Anker), Farbe `extra_farbe` | Wald-Figuren, 75 |
 | 6 | Endkarte „PART N COMING SOON…“ | `make_video.py` | S | Option `--teilkarte "PART 2 COMING SOON…"`: letzte 2,5 s Schwarz, Text mittig weiß (Lilita One, ≈ 120 px), weiches Einblenden 0.3 s, Untertitel dort aus | alle Zweiteiler (73, 85, 89 …) |
 | 7 | Ton `schnauben` | `studio/ton/geraeusche.py` | S | tiefes, gefiltertes Rauschen mit zwei Luftstößen (Tiefpass 400 Hz, Hülle 0.6 s), weich | Stier, Riesen, Drachen |
-| 8 | Bus über dem Kopf | Prüfung | – | ohne neuen Code: `bus` mit `pos` y ≈ 1.75 über den Händen + Geste `haende_hoch` über die ganze Einstellung; im Kontaktbogen prüfen, ob die Hände den Bus berühren. Nur falls nicht: Pose `stemmen` (S) | 81 Teil 2 (Säge tragen) |
+| 8 | Extra-Pause nach einem Satz | `studio/tts.py` | S | Feld `"pausen": {"15": 1.0}` in der Geschichte: nach Satz 15 statt 0,4 s eine Sekunde Stille, Satzzeiten in `zeiten.json` verschieben sich mit – ohne das bleibt der Halt nur im Bild (Weißblitz), die Stimme läuft weiter | jeder Höhepunkt mit „Stille vor der Enthüllung“ (§22.3 der Aufgabenliste) |
+| 9 | Bus über dem Kopf | Prüfung | – | ohne neuen Code: `bus` mit `pos` y ≈ 1.75 über den Händen + Geste `haende_hoch` über die ganze Einstellung; im Kontaktbogen prüfen, ob die Hände den Bus berühren. Nur falls nicht: Pose `stemmen` (S) | 81 Teil 2 (Säge tragen) |
 
 **Ersatz, falls die Zeit drängt:** Wolkenstier als neue `atembild`-Form `stier` (S, nur frontal/weit) + zwei goldene
 Horn-Requisiten für die Griff-Einstellungen. Götterhände notfalls nur als zwei goldene Lichtstrahlen.

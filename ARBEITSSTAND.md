@@ -42,6 +42,9 @@ Ausführlicher Stand: `gehirn/stand.md` (Arbeitsgehirn).
 - Fortsetzen nach Abbruch: Workflow({scriptPath: ~/.claude/projects/-home-user/<sitzung>/workflows/
   scripts/<name>-<lauf>.js, resumeFromRunId: <lauf>}).
 
+## LÄUFT (23.12. 09:00 UTC): film-012 (wf_6bae2247-f30), film-013 (wf_56fe4429-dac), film-081-goetter (wf_e4fea93c-0c3, Teil 1+2).
+- Fertig: englische Stimme (Chatterbox), Recherche Götter & Fähigkeiten (Top 5: gehirn/goetter-top5.md).
+
 ## WIEDER IN ARBEIT seit 23.12. 06:00 UTC (Wochen-Limit vom Besitzer als zurückgesetzt gemeldet, Agenten laufen)
 - Danach: neue Kategorien laut gehirn/aufgaben-abgleich.md Abschnitt 4.
 

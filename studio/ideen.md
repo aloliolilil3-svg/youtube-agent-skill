@@ -659,15 +659,16 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
     4.)
   - **Besser als das Vorbild:** „In This World, Everyone Gets A RIVAL“ (Katalog, 196 Tsd.) verspricht Gegner für alle.
     Bei uns ist einer zu stark und bekommt sein Gegenstück von den Göttern, und gewonnen wird mit einem Trick, der aus
-    der Welt-Regel folgt (ein Gegenstück macht alles nach) – fair vorbereitet. Dazu Superstärke (unsere stärkste
-    Kraft, fair 2,28×), Götter im Bild und unser Vorschaubild als echtes Bild im Video.
+    der Welt-Regel folgt (ein Gegenstück macht alles nach) – fair vorbereitet. Dazu Superstärke (nach „Erschaffen“
+    unsere zweitstärkste Kraft, fair 2,28×), Götter im Bild und unser Vorschaubild als echtes Bild im Video.
   - **Vorbild-Check live 23.12.:** „gods made someone to match me“ – nichts Ähnliches; „gilgamesh enkidu“ – nur
     Nacherzählungen („Gilgamesh vs Enkidu: The First Superhero Met His Match“, 4,7 Tsd.; „Made to Stop a King. Became
     His Best Friend.“, 1,6 Tsd.) und „Fate“-Edits (bis 2,4 Mio.); „bull of heaven gilgamesh“ – nur Nacherzählungen.
     Katalog: „Crushes give SUPERPOWERS“ (20 Mio.) teilt nur das Bild „kann einen Bus heben“.
   - **Orte/Bau:** `bushaltestelle` ✅, `schulhof` ✅ (Eingang, Treppe, Bank), `wald` ✅ (Nacht), `stadt_luftbild` ✅;
     `bus` ✅, `fussball` ✅, `menge` ✅, `anime_grollo` ✅ (Teaser); 🆕 roter Brief, 🆕 Lichtstrahl, 🆕 Götterhände, 🆕
-    Wolkenstier, 🆕 Blätter im Haar, 🆕 Endkarte, 🆕 Ton „schnauben“ (Bau-Liste: Paket, Abschnitt 15). Bau S–M.
+    Wolkenstier, 🆕 Blätter im Haar, 🆕 Endkarte, 🆕 Ton „schnauben“, 🆕 Extra-Pause nach einem Satz in `tts.py`
+    (Bau-Liste: Paket, Abschnitt 15). Bau S–M.
 
 - [ ] **82 · Grandma's Clay Pot Can Catch Ideas…** – Wendung · Stadt-Regel · Fanti/Akan aus Ghana (Anansi) · Schulzeit
   - **Hook (Satz 1, EN):** „I stole every idea in my town.“ (7 Wörter), danach „All I needed was Grandma's old clay
