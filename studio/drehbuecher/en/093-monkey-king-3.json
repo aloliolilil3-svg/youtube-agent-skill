@@ -8216,7 +8216,7 @@
      "von": "S38.ende+1.52",
      "dauer": 0.5,
      "ziel": [
-      -0.6,
+      -0.84,
       0,
       0
      ]
@@ -8227,7 +8227,7 @@
      "von": "S38.ende+1.52",
      "dauer": 0.5,
      "ziel": [
-      0.6,
+      0.84,
       0,
       0
      ]
@@ -8299,7 +8299,7 @@
       0.3
      ],
      "farbe": "#ffd23f",
-     "staerke": 1.2
+     "staerke": 0.34
     },
     {
      "typ": "anime_druckwelle",
@@ -8360,12 +8360,12 @@
      "kamera": {
       "pos": [
        0.25,
-       0.35,
-       5.6
+       0.5,
+       6.4
       ],
       "blick": [
        0,
-       1.4,
+       1.35,
        0
       ],
       "fov": 50,
@@ -8377,12 +8377,12 @@
      "kamera": {
       "pos": [
        0.05,
-       1.3,
-       3.9
+       1.2,
+       5.6
       ],
       "blick": [
        0,
-       1.4,
+       1.45,
        0.1
       ],
       "fov": 44,
@@ -8403,21 +8403,21 @@
    "figuren": {
     "gold": {
      "pos": [
-      -0.5,
+      -0.76,
       0,
       0.3
      ],
      "ausdruck": "schreien",
-     "richtung": 76
+     "richtung": 68
     },
     "gen": {
      "pos": [
-      0.5,
+      0.76,
       0,
       0.3
      ],
      "ausdruck": "entschlossen",
-     "richtung": -76
+     "richtung": -68
     }
    },
    "requisiten": [
@@ -8551,7 +8551,7 @@
       0.6
      ],
      "farbe": "#ffd23f",
-     "staerke": 0.7
+     "staerke": 0.2
     },
     {
      "typ": "anime_aufprall",
@@ -8563,7 +8563,7 @@
       0.6
      ],
      "farbe": "#5fd8ff",
-     "staerke": 0.7
+     "staerke": 0.2
     },
     {
      "typ": "anime_aufprall",
@@ -8575,7 +8575,7 @@
       0.6
      ],
      "farbe": "#ffd23f",
-     "staerke": 0.9
+     "staerke": 0.25
     },
     {
      "typ": "anime_druckwelle",
@@ -8596,12 +8596,12 @@
     {
      "kamera": {
       "pos": [
-       1.1,
-       1.5,
-       3.6
+       0.7,
+       1.4,
+       5.4
       ],
       "blick": [
-       -0.1,
+       0,
        1.4,
        0.2
       ],
@@ -8613,12 +8613,12 @@
      "von": "S38.ende+3.70",
      "kamera": {
       "pos": [
-       -1.1,
-       1.6,
-       3.6
+       -0.7,
+       1.5,
+       5.4
       ],
       "blick": [
-       0.1,
+       0,
        1.45,
        0.2
       ],
@@ -8631,8 +8631,8 @@
      "kamera": {
       "pos": [
        0.1,
-       0.6,
-       4.6
+       0.7,
+       5.6
       ],
       "blick": [
        0,
@@ -8769,7 +8769,7 @@
       0.8
      ],
      "farbe": "#ffd23f",
-     "staerke": 1.1
+     "staerke": 0.31
     },
     {
      "typ": "anime_tempolinien",
@@ -9257,7 +9257,7 @@
       1.9
      ],
      "farbe": "#ffd23f",
-     "staerke": 1.2
+     "staerke": 0.34
     },
     {
      "typ": "leuchten",
@@ -9269,7 +9269,7 @@
       1.4
      ],
      "farbe": "#ffd23f",
-     "staerke": 1.2
+     "staerke": 0.34
     }
    ],
    "einstellungen": [
@@ -9594,11 +9594,11 @@
     {
      "typ": "meme",
      "stil": "label",
-     "text": "HI.",
+     "text": "HI THERE.",
      "von": "S38.ende+9.06",
      "bis": "S38.ende+9.90",
-     "bild_y": 0.13,
-     "breite": 0.3
+     "bild_y": 0.12,
+     "breite": 0.52
     }
    ],
    "einstellungen": [
@@ -9778,7 +9778,7 @@
       0.4
      ],
      "farbe": "#ffd23f",
-     "staerke": 1.2
+     "staerke": 0.34
     },
     {
      "typ": "anime_druckwelle",
@@ -9910,18 +9910,18 @@
    ],
    "effekte": [
     {
-     "typ": "aufladen",
-     "von": "S38.ende+11.22",
-     "dauer": 0.56,
+     "typ": "anime_blitze",
+     "von": "S38.ende+11.24",
+     "dauer": 0.5,
      "pos": [
       0,
-      8.0,
-      0.5
+      8.2,
+      0.45
      ],
      "farbe": "#5fd8ff",
-     "radius": 1.2,
-     "kugel": 0.14,
-     "anzahl": 70
+     "kern": "#ffffff",
+     "radius": 0.5,
+     "anzahl": 9
     },
     {
      "typ": "strahl",
@@ -9938,7 +9938,7 @@
       5.6
      ],
      "farbe": "#5fd8ff",
-     "dicke": 0.5,
+     "dicke": 0.3,
      "tempo": 0.3
     },
     {
@@ -9982,9 +9982,9 @@
        7.0
       ],
       "blick": [
-       0.05,
-       6.4,
-       0.6
+       0.073,
+       6.772,
+       -0.728
       ],
       "fov": 58,
       "bewegung": "wackeln"
@@ -10123,8 +10123,9 @@
       0.6
      ],
      "farbe": "#5fd8ff",
-     "dicke": 0.42,
-     "tempo": 0.12
+     "dicke": 0.2,
+     "tempo": 0.12,
+     "auftreffen": false
     },
     {
      "typ": "strahl",
@@ -10141,7 +10142,7 @@
       2.5
      ],
      "farbe": "#bfeaff",
-     "dicke": 0.09,
+     "dicke": 0.05,
      "tempo": 0.1,
      "funken": 6,
      "auftreffen": false
@@ -10161,7 +10162,7 @@
       3.4
      ],
      "farbe": "#bfeaff",
-     "dicke": 0.09,
+     "dicke": 0.05,
      "tempo": 0.1,
      "funken": 6,
      "auftreffen": false
@@ -10181,7 +10182,7 @@
       2.6
      ],
      "farbe": "#bfeaff",
-     "dicke": 0.09,
+     "dicke": 0.05,
      "tempo": 0.1,
      "funken": 6,
      "auftreffen": false
@@ -10201,7 +10202,7 @@
       1.0
      ],
      "farbe": "#bfeaff",
-     "dicke": 0.09,
+     "dicke": 0.05,
      "tempo": 0.1,
      "funken": 6,
      "auftreffen": false
@@ -10221,7 +10222,7 @@
       4.4
      ],
      "farbe": "#bfeaff",
-     "dicke": 0.09,
+     "dicke": 0.05,
      "tempo": 0.1,
      "funken": 6,
      "auftreffen": false
@@ -10237,8 +10238,8 @@
      ],
      "farbe": "#5fd8ff",
      "kern": "#ffffff",
-     "radius": 1.0,
-     "anzahl": 14
+     "radius": 0.8,
+     "anzahl": 9
     },
     {
      "typ": "anime_risse",
@@ -10262,7 +10263,7 @@
       1.6
      ],
      "farbe": "#7fe0ff",
-     "staerke": 1.0
+     "staerke": 0.28
     }
    ],
    "einstellungen": [
@@ -10404,7 +10405,7 @@
      ],
      "laenge": 8.2,
      "dicke": 9,
-     "gluehen": 1.1,
+     "gluehen": 0.35,
      "klein": 0.05,
      "gross": true
     }
@@ -10466,7 +10467,7 @@
       -0.8
      ],
      "farbe": "#ffd23f",
-     "staerke": 1.6
+     "staerke": 0.45
     },
     {
      "typ": "anime_druckwelle",
@@ -10688,7 +10689,7 @@
       0.5
      ],
      "farbe": "#ffffff",
-     "staerke": 1.0
+     "staerke": 0.28
     }
    ],
    "einstellungen": [
@@ -10866,7 +10867,7 @@
      "farbe2": "#5fd8ff",
      "staub": "#e8b8a0",
      "radius": 7,
-     "staerke": 1.0
+     "staerke": 0.6
     },
     {
      "typ": "anime_druckwelle",
@@ -11583,7 +11584,7 @@
       1.5
      ],
      "farbe": "#ffd23f",
-     "staerke": 0.9
+     "staerke": 0.25
     },
     {
      "typ": "sterne",
@@ -11825,7 +11826,7 @@
       2.2
      ],
      "farbe": "#ffffff",
-     "staerke": 0.8
+     "staerke": 0.22
     },
     {
      "typ": "meme",
@@ -11997,7 +11998,7 @@
       2.4
      ],
      "farbe": "#cfeaff",
-     "staerke": 0.5
+     "staerke": 0.14
     }
    ],
    "einstellungen": [
