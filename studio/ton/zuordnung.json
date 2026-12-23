@@ -75,12 +75,15 @@
     "knarren": {"vorlauf": 0.0, "laenge": 1.3, "ausklang": 0.8, "pause": 2.0, "beschreibung": "altes Holz knarrt (dazu seit 23.12.2026, Film 095)"},
     "licht_aus": {"vorlauf": 0.0, "laenge": 0.5, "pause": 0.4, "beschreibung": "Licht geht aus: Klack und absterbendes Summen (dazu seit 23.12.2026, Film 095)"},
     "tiefdroehn": {"vorlauf": 0.15, "laenge": 2.2, "ausklang": 1.4, "pause": 2.5, "beschreibung": "tiefes, anschwellendes Dröhnen (dazu seit 23.12.2026, Film 095)"},
+    "muenzregen": {"vorlauf": 0.0, "laenge": 1.5, "ausklang": 0.8, "pause": 1.0, "beschreibung": "Münzen prasseln (dazu seit 23.12.2026, Film 096)"},
+    "muenze_dreht": {"vorlauf": 0.0, "laenge": 2.5, "ausklang": 1.6, "pause": 2.6, "beschreibung": "große Münze dreht sich, immer langsamer (dazu seit 23.12.2026, Film 096)"},
+    "kasse": {"vorlauf": 0.15, "laenge": 1.3, "ausklang": 0.8, "pause": 1.5, "beschreibung": "Ladenkasse „Ka-ching!“ (dazu seit 23.12.2026, Film 096)"},
     "bruellen": {"vorlauf": 0.05, "laenge": 1.7, "ausklang": 1.0, "pause": 1.5, "beschreibung": "Riese brüllt „Roaar!“, kinderfreundlich (dazu seit 23.12.2026, Serie 094)"}
   },
   "teppiche": ["regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"],
   "stimmungen": ["froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"],
   "wichtigkeit": [
-    "knall", "bonk", "bumm", "pfiff_welle", "pfiff_echo", "pfiff_leise", "pfiff", "bruellen", "platsch", "scheppern", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
+    "knall", "bonk", "bumm", "kasse", "muenze_dreht", "muenzregen", "pfiff_welle", "pfiff_echo", "pfiff_leise", "pfiff", "bruellen", "platsch", "scheppern", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
     "gong", "affe", "fehler", "plopp", "gackern", "schnauben", "bellen", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "tiefdroehn", "licht_aus", "herzschlag", "pfiff_luft", "knarren", "regenbogen", "uhrschlag", "klirr",
     "noten", "papier", "kratzen", "knusper", "schnurren", "tuer", "ticken", "pling", "trippeln", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch",
     "glitzer", "kaelte", "schimmer", "schweben", "wind", "wusch_lang", "wusch"

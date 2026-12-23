@@ -24,6 +24,7 @@ registriereOrt({
     teich: { typ: 'wahl', werte: ['wasser', 'eis'], standard: 'wasser', beschreibung: 'Teich mit Wasser oder zugefroren (Eisfläche zum Schlittschuhfahren)' },
     enten: { typ: 'ganzzahl', min: 0, max: 6, standard: 3, beschreibung: 'feste Enten auf dem Teich (bewegte Enten: Requisit „ente“)' },
     seerosen: { typ: 'bool', standard: true, beschreibung: 'Seerosen auf dem Wasser (nicht bei Eis)' },
+    wolken: { typ: 'bool', standard: true, beschreibung: 'Wolken am Himmel (nachts und bei rotem Himmel besser false)' },
     spielplatz: { typ: 'bool', standard: true },
   },
   spots: {
@@ -143,7 +144,7 @@ registriereOrt({
     if (o.spielplatz) add(spielplatz(ctx));
     // Hintergrund
     for (const [x, z, s] of [[-60, -70, 30], [10, -85, 40], [70, -65, 28], [-70, 80, 30], [60, 90, 35]]) add(huegel(ctx, x, z, s));
-    for (let i = 0; i < 8; i++) add(wolke(ctx, -70 + i * 22 + r() * 8, 26 + r() * 10, -50 - r() * 40 + (i % 2) * 90, 1 + r() * 0.8));
+    for (let i = 0; i < 8; i++) { const w = wolke(ctx, -70 + i * 22 + r() * 8, 26 + r() * 10, -50 - r() * 40 + (i % 2) * 90, 1 + r() * 0.8); if (o.wolken !== false) add(w); }
     return welt;
   },
 });

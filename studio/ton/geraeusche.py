@@ -127,6 +127,9 @@ NAMEN = {
     "knarren": "altes Holz knarrt langsam (Dach, Tür, Dielen)",
     "licht_aus": "Licht geht aus – Klack und absterbendes Summen",
     "tiefdroehn": "tiefes, anschwellendes Dröhnen – etwas Riesiges ist da",
+    "muenzregen": "viele Münzen prasseln – ein heller Schauer aus Klimpern",
+    "muenze_dreht": "große Münze dreht sich – singendes Metall, die Umdrehungen werden immer langsamer",
+    "kasse": "alte Ladenkasse – „Ka-ching!“ mit Klingel und klimpernder Schublade",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
@@ -1921,6 +1924,68 @@ def _tiefdroehn(k):
     k.treff = 0.35
     return y
 
+
+
+def _muenzklang(rng, f, tau):
+    # ein kleiner Münz-Klick: drei unharmonische Teiltöne, sehr kurz, nichts über 9 kHz
+    return _glocke(f, 6 * tau, [(1, 1.0, tau), (1.37, 0.55, 0.7 * tau), (1.73, 0.3, 0.5 * tau)], anschlag=0.0008)
+
+
+@_rezept("muenzregen")
+def _muenzregen(k):
+    # Münzen prasseln (Film 096: der Münzsturm): 70 kleine Klimper-Klänge (2,2–4,6 kHz, 20–70 ms), erst dicht, dann dünner, quer über
+    # das Stereobild; dazwischen 6 schwerere, die aufs Pflaster schlagen (900–1500 Hz). Tiefpass 7,5 kHz – hell, aber nicht spitz.
+    rng = k.rng
+    d = 1.25 * k.zeit
+    y = np.zeros((_n(d + 0.35), 2))
+    for i in range(70):
+        t0 = 0.0 if i == 0 else d * rng.random() ** 1.5
+        _lege(y, _muenzklang(rng, rng.uniform(2200.0, 4600.0) * k.ton, rng.uniform(0.02, 0.07)), t0, rng.uniform(-0.85, 0.85),
+              rng.uniform(0.15, 0.55) * (1.0 - 0.6 * t0 / d))
+    for i in range(6):
+        _lege(y, _muenzklang(rng, rng.uniform(900.0, 1500.0) * k.ton, rng.uniform(0.06, 0.12)), 0.05 + 0.75 * d * rng.random(), rng.uniform(-0.5, 0.5), 0.5)
+    k.treff = 0.0
+    y = np.stack([_filter(y[:, i], ("tp", 7500.0), nachlauf=0.0)[:len(y)] for i in (0, 1)], axis=1)
+    return _hall(y, 0.7, 0.16, hell=0.45, samen=81)
+
+
+@_rezept("muenze_dreht")
+def _muenze_dreht(k):
+    # Riesen-Münze dreht sich (Film 096: der eine Schlag): erst ein satter Klong (Teiltöne über 262 Hz), dann singt das Metall
+    # (524 + 1090 + 1830 Hz) und jede halbe Umdrehung zieht als „wup“ vorbei – am Anfang 13 je Sekunde, am Ende nur noch 1,6.
+    t = _t(2.3 * k.zeit)
+    d = t[-1]
+    takt = 1.6 + 11.4 * np.exp(-t / (0.62 * k.zeit))
+    phase = np.cumsum(takt) / RATE
+    wup = 0.18 + 0.82 * (0.5 + 0.5 * np.cos(2 * np.pi * phase)) ** 2.2
+    singen = sum(a * np.sin(2 * np.pi * f * k.ton * (1 + 0.0012 * np.sin(2 * np.pi * 5.1 * t)) * t + k.rng.uniform(0, 6.28))
+                 for f, a in ((524.0, 0.6), (1090.0, 0.42), (1830.0, 0.2), (2790.0, 0.08)))
+    luft = _malen(k.rng, d + 0.02, lambda tt, ff: _band(ff, 620.0, 0.8) * _tp(ff, 2600.0), korrelation=0.4)[:len(t)]
+    seite = 0.6 * np.sin(np.pi * phase)
+    y = np.stack([(0.75 * singen) * (1 - 0.5 * seite), (0.75 * singen) * (1 + 0.5 * seite)], axis=1) + 0.55 * luft
+    y *= (wup * _rampe(t / 0.03) * (0.35 + 0.65 * np.exp(-t / (1.4 * k.zeit))) * _aus(t, d - 0.5, 0.5))[:, None]
+    klong = _glocke(262.0 * k.ton, 1.3, [(1, 1.0, 0.5), (2.32, 0.6, 0.34), (3.76, 0.35, 0.2), (5.4, 0.18, 0.12)], anschlag=0.0015)
+    y[:len(klong)] += 1.1 * _stereo(klong)[:len(y)]
+    k.treff = 0.0
+    return _hall(y, 1.2, 0.2, hell=0.35, samen=82)
+
+
+@_rezept("kasse")
+def _kasse(k):
+    # „Ka-ching!“ (Film 096: die Rechnung kommt): zwei mechanische Klacks (Taste, Schublade), dann eine helle Klingel (2093 + 2637 Hz,
+    # 0,7 s) und ein paar klimpernde Münzen in der Schublade.
+    rng = k.rng
+    z = k.zeit
+    y = np.zeros((_n(1.5 * z), 2))
+    for s, laut, mitte in ((0.0, 0.8, 900.0), (0.11 * z, 1.0, 650.0)):
+        klack = _filter(rng.standard_normal(_n(0.05)) * np.exp(-_t(0.05) / 0.007), ("bp", mitte * k.ton, 1.0), ("tp", 4200.0), nachlauf=0.0)[:_n(0.05)]
+        _lege(y, _norm(klack), s, 0.1, 0.55 * laut)
+    for f, a, pan in ((2093.0, 0.62, -0.12), (2637.0, 0.42, 0.14)):
+        _lege(y, _glocke(f * k.ton, 1.2, [(1, 1.0, 0.34), (2.01, 0.16, 0.12), (2.76, 0.08, 0.06)], anschlag=0.0012), 0.16 * z, pan, a)
+    for i in range(12):
+        _lege(y, _muenzklang(rng, rng.uniform(2300.0, 4200.0) * k.ton, rng.uniform(0.02, 0.05)), (0.24 + 0.5 * rng.random() ** 1.4) * z, rng.uniform(-0.5, 0.5), rng.uniform(0.1, 0.28))
+    k.treff = 0.16 * z
+    return _hall(y, 0.6, 0.12, hell=0.5, samen=83)
 
 
 @_rezept("knusper")
