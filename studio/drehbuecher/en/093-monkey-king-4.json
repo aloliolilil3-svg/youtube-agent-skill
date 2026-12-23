@@ -1,0 +1,7710 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "One Bet Cost Me 500 Years",
+ "geschichte": "en/093-monkey-king-4",
+ "zufall": 934,
+ "figuren": {
+  "king": {
+   "name": "Monkey King",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "schopf": false,
+   "extras": [
+    "blattkrone",
+    "schal",
+    "blattrock"
+   ],
+   "extra_farbe": "rot"
+  },
+  "gold": {
+   "name": "Monkey King (gold armor)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "schopf": false,
+   "augenfarbe": "#7a3f00",
+   "hose": "#7a1f1c",
+   "oberteil": "#7a1f1c",
+   "schuhe": "#2a1a1a",
+   "aermel": "lang",
+   "extras": [
+    "goldruestung",
+    "federkappe",
+    "umhang"
+   ],
+   "extra_farbe": "#d62f28"
+  },
+  "schreiber": {
+   "name": "Clerk of the dead",
+   "alter": "erwachsen",
+   "groesse": 0.95,
+   "haut": "#b8c8e8",
+   "haare": "glatze",
+   "haarfarbe": "#22222c",
+   "augenfarbe": "#2a2a4a",
+   "oberteil": "#4a3a6a",
+   "aermel": "lang",
+   "hose": "#4a3a6a",
+   "schuhe": "#1a1c28",
+   "extras": [
+    "robe",
+    "beamtenhut"
+   ],
+   "extra_farbe": "#4a3a6a"
+  },
+  "wache": {
+   "name": "Heaven guard",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#2b5fb0",
+   "aermel": "lang",
+   "hose": "#2b5fb0",
+   "schuhe": "#cfd8e6",
+   "extras": [
+    "silberruestung",
+    "helm"
+   ],
+   "extra_farbe": "#f2b632"
+  },
+  "berg": {
+   "name": "Monkey King (under the mountain)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "augenfarbe": "#c98500",
+   "oberteil": "#6b2a24",
+   "aermel": "lang",
+   "hose": "#4a2220",
+   "schuhe": "#2a1a1a"
+  },
+  "berg2": {
+   "name": "Monkey King (after 200 years)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "augenfarbe": "#c98500",
+   "oberteil": "#6b2a24",
+   "aermel": "lang",
+   "hose": "#4a2220",
+   "schuhe": "#2a1a1a",
+   "extras": [
+    "blaetter_haar"
+   ]
+  },
+  "pilger": {
+   "name": "Monkey King (pilgrim)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "augenfarbe": "#c98500",
+   "oberteil": "#7a4a22",
+   "aermel": "lang",
+   "hose": "#5a3a26",
+   "schuhe": "#2a1a1a",
+   "extras": [
+    "goldreif",
+    "tigerrock",
+    "schal"
+   ],
+   "extra_farbe": "rot"
+  },
+  "frei": {
+   "name": "Monkey King (free)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "augenfarbe": "#c98500",
+   "oberteil": "#7a4a22",
+   "aermel": "lang",
+   "hose": "#5a3a26",
+   "schuhe": "#2a1a1a",
+   "extras": [
+    "tigerrock",
+    "schal"
+   ],
+   "extra_farbe": "rot"
+  },
+  "falsch": {
+   "name": "???",
+   "koerper": "affe",
+   "fell": "#8f5a2a",
+   "gesicht": "#ffdcae",
+   "ohren": 6,
+   "alter": "teen",
+   "augenfarbe": "#7a1fb0",
+   "oberteil": "#2a2436",
+   "aermel": "lang",
+   "hose": "#2a2436",
+   "schuhe": "#1a1620",
+   "extras": [
+    "goldreif",
+    "dunkelruestung"
+   ],
+   "extra_farbe": "#4a1a5a"
+  },
+  "bub": {
+   "name": "Boy with the peach",
+   "haut": "mittel",
+   "oberteil": "#e8dcc0",
+   "aermel": "kurz",
+   "hose": "#6a7f9a",
+   "schuhe": "#8a6a45",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "#2f7fd0",
+   "alter": "kind",
+   "haare": "topfschnitt",
+   "haarfarbe": "schwarz"
+  },
+  "bub_m": {
+   "name": "Boy (grown up)",
+   "haut": "mittel",
+   "oberteil": "#e8dcc0",
+   "aermel": "kurz",
+   "hose": "#6a7f9a",
+   "schuhe": "#8a6a45",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "#2f7fd0",
+   "alter": "erwachsen",
+   "haare": "dutt",
+   "haarfarbe": "schwarz"
+  },
+  "bub_a": {
+   "name": "Boy (old)",
+   "haut": "mittel",
+   "oberteil": "#e8dcc0",
+   "aermel": "kurz",
+   "hose": "#6a7f9a",
+   "schuhe": "#8a6a45",
+   "extras": [
+    "schal",
+    "spitzbart"
+   ],
+   "extra_farbe": "#2f7fd0",
+   "alter": "senior",
+   "haare": "dutt",
+   "haarfarbe": "hellgrau"
+  },
+  "moench": {
+   "name": "The Monk",
+   "alter": "erwachsen",
+   "groesse": 0.96,
+   "haut": "hell",
+   "haare": "glatze",
+   "haarfarbe": "schwarz",
+   "oberteil": "#e9c46a",
+   "aermel": "lang",
+   "hose": "#e9c46a",
+   "schuhe": "#8a6a45",
+   "extras": [
+    "moenchsrobe",
+    "gebetskette"
+   ],
+   "extra_farbe": "#c8452f"
+  },
+  "schwein": {
+   "name": "Pig (used to be a general)",
+   "alter": "erwachsen",
+   "groesse": 1.12,
+   "haut": "#f4a6b0",
+   "haare": "glatze",
+   "haarfarbe": "#3a2a2a",
+   "oberteil": "#33415c",
+   "aermel": "kurz",
+   "hose": "#28324a",
+   "schuhe": "#2a1f1a",
+   "extras": [
+    "schweinsgesicht"
+   ],
+   "extra_farbe": "#f08a9a"
+  },
+  "schwein_g": {
+   "name": "Pig (as a general)",
+   "alter": "erwachsen",
+   "groesse": 1.12,
+   "haut": "#f4a6b0",
+   "haare": "glatze",
+   "haarfarbe": "#3a2a2a",
+   "oberteil": "#33415c",
+   "aermel": "kurz",
+   "hose": "#28324a",
+   "schuhe": "#2a1f1a",
+   "extras": [
+    "schweinsgesicht",
+    "silberruestung",
+    "umhang"
+   ],
+   "extra_farbe": "#f08a9a"
+  },
+  "fluss": {
+   "name": "River monster",
+   "alter": "erwachsen",
+   "groesse": 1.32,
+   "haut": "#4f86a8",
+   "haare": "haarkranz",
+   "haarfarbe": "#d8472f",
+   "augenfarbe": "#c8a010",
+   "oberteil": "#23404f",
+   "aermel": "keine",
+   "hose": "#23404f",
+   "schuhe": "#1c2c36",
+   "extras": [
+    "fischflossen",
+    "gebetskette"
+   ],
+   "extra_farbe": "#2f7fa0"
+  },
+  "fluss_g": {
+   "name": "River monster (throne guard)",
+   "alter": "erwachsen",
+   "groesse": 1.32,
+   "haut": "#4f86a8",
+   "haare": "haarkranz",
+   "haarfarbe": "#d8472f",
+   "augenfarbe": "#c8a010",
+   "oberteil": "#23404f",
+   "aermel": "keine",
+   "hose": "#23404f",
+   "schuhe": "#1c2c36",
+   "extras": [
+    "silberruestung",
+    "gebetskette"
+   ],
+   "extra_farbe": "#2f7fa0"
+  },
+  "weiss": {
+   "name": "Dragon horse",
+   "koerper": "einhorn",
+   "horn": false,
+   "sattel": false,
+   "fell": "#fbfaf4",
+   "fell2": "#ffe9c4",
+   "maehne": "#f2b632",
+   "groesse": 0.86,
+   "augenfarbe": "#5a3a20"
+  },
+  "schimmel": {
+   "name": "Travel horse",
+   "koerper": "einhorn",
+   "horn": false,
+   "sattel": true,
+   "fell": "#c98a52",
+   "fell2": "#ffe0b8",
+   "maehne": "#7a3f1c",
+   "groesse": 0.8,
+   "augenfarbe": "#5a3a20"
+  }
+ },
+ "szenen": [
+  {
+   "id": "start",
+   "von": 0,
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#8f7fae",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fs",
+     "typ": "fingersaeulen",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0.25
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.0
+    },
+    {
+     "wer": "gold",
+     "ausdruck": "kinnlade",
+     "von": "S01~years"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fs",
+     "von": 0,
+     "dauer": 1.5,
+     "weit": 0.72,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.6,
+     "farbe": "#ffd9a0",
+     "anzahl": 60,
+     "innen": 0.6,
+     "deckkraft": 0.45
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0.05,
+     "dauer": 1.0,
+     "an": "gold",
+     "farbe": "#ffb648",
+     "radius": 7,
+     "hoehe": 0.6,
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "LOADING: 500 YEARS…",
+     "von": "S01~hundred",
+     "bis": 1.6,
+     "start": 0,
+     "ende": 3,
+     "bild_y": 0.13,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.7,
+       7.4
+      ],
+      "blick": [
+       0,
+       3.6,
+       -3
+      ],
+      "pos_ende": [
+       0.2,
+       0.5,
+       6.2
+      ],
+      "blick_ende": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 58
+     }
+    },
+    {
+     "von": "S01~years-0.05",
+     "kamera": {
+      "pos": [
+       0.12,
+       1.35,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wette",
+   "von": "S01~one-0.05",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      -0.9,
+      0,
+      2.2
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 40
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#8f7fae",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "go",
+     "typ": "goetterhand",
+     "pos": [
+      1.6,
+      1.7,
+      -0.8
+     ],
+     "groesse": 4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "denken",
+     "von": "S01~one",
+     "dauer": 0.9,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S01~one",
+     "dauer": 1.0,
+     "pos": [
+      1.4,
+      2.6,
+      0
+     ],
+     "anzahl": 70,
+     "radius": 2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       7.4
+      ],
+      "blick": [
+       0.3,
+       1.9,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "finger",
+   "von": "S02-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#8f7fae",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fh",
+     "typ": "fingerhimmel",
+     "pos": [
+      0,
+      24,
+      -50
+     ],
+     "breite": 70
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fh",
+     "von": "S02~sky",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchten",
+     "von": "S02~sky",
+     "dauer": 2.2,
+     "pos": [
+      0,
+      14,
+      -20
+     ],
+     "farbe": "#ffb648",
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.9,
+       7.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "pos_ende": [
+       0.2,
+       0.6,
+       7.6
+      ],
+      "blick_ende": [
+       0,
+       8.0,
+       -14
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  },
+  {
+   "id": "stimme",
+   "von": "S03-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#8f7fae",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "pa",
+     "typ": "palmhimmel",
+     "pos": [
+      0,
+      -2.6,
+      -9
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "schulterzucken",
+     "von": "S03~monkey",
+     "dauer": 0.8,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S03-0.1",
+     "dauer": 2.6,
+     "pos": [
+      0,
+      3,
+      -4
+     ],
+     "anzahl": 120,
+     "radius": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       2.6,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.6,
+       -6
+      ],
+      "pos_ende": [
+       0.4,
+       2.0,
+       7.6
+      ],
+      "blick_ende": [
+       0,
+       2.2,
+       -4
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "bedingung",
+   "von": "S04-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      -0.55,
+      0,
+      2.4
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#f3e2d4",
+     "leucht": "#c9b09a"
+    },
+    {
+     "id": "th",
+     "typ": "himmelsthron",
+     "pos": [
+      1.15,
+      0,
+      -0.6
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "zeigen",
+     "von": "S04~heaven-0.1",
+     "dauer": 0.9,
+     "ziel": [
+      1.15,
+      1.4,
+      -0.6
+     ],
+     "ausdruck": "stern_augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "quest",
+     "text": "QUEST: JUMP OUT OF THE HAND",
+     "von": "S04-0.05",
+     "bis": "S05-0.2",
+     "text2": "PRIZE: ALL OF HEAVEN",
+     "bild_y": 0.13,
+     "breite": 0.92
+    },
+    {
+     "typ": "sterne",
+     "von": "S04~heaven",
+     "dauer": 1.0,
+     "pos": [
+      1.1,
+      1.8,
+      0
+     ],
+     "anzahl": 14,
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.5,
+       7.0
+      ],
+      "blick": [
+       0.2,
+       1.4,
+       1.2
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S04~heaven-0.1",
+     "kamera": {
+      "pos": [
+       0.9,
+       1.5,
+       5.2
+      ],
+      "blick": [
+       0.6,
+       1.4,
+       0.2
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einehand",
+   "von": "S05-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#f3e2d4",
+     "leucht": "#c9b09a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "schulterzucken",
+     "von": "S05-0.05",
+     "dauer": 0.8,
+     "ausdruck": "lachen"
+    },
+    {
+     "wer": "gold",
+     "was": "strecken",
+     "von": "S06-0.05",
+     "dauer": 1.0,
+     "ausdruck": "frech"
+    },
+    {
+     "wer": "gold",
+     "was": "anime_siegerpose",
+     "von": "S06~world",
+     "dauer": 1.4,
+     "hand": "rechts",
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SKILL ISSUE? NEVER HEARD OF IT",
+     "von": "S06~world",
+     "bis": "S07-0.2",
+     "bild_y": 0.13,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S06~world-0.1",
+     "kamera": {
+      "pos": [
+       -0.5,
+       0.7,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.25,
+       2.6
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprung",
+   "von": "S07-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#f3e2d4",
+     "leucht": "#c9b09a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "anime_aufladen",
+     "von": "S07-0.12",
+     "dauer": 0.55
+    },
+    {
+     "wer": "gold",
+     "was": "blitzschritt",
+     "von": "S07~jumped+0.05",
+     "dauer": 0.6,
+     "ziel": [
+      0,
+      0,
+      1.6
+     ],
+     "hoehe": 24
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "aura",
+     "von": "S07-0.1",
+     "dauer": 0.7,
+     "an": "gold",
+     "farbe": "#ffc83a",
+     "staerke": 1.3
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S07~jumped+0.05",
+     "dauer": 0.55,
+     "pos": [
+      0,
+      0.1,
+      2.4
+     ],
+     "farbe": "#fff0c0",
+     "radius": 9,
+     "hoehe": 0.8,
+     "staerke": 0.6
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S07~jumped+0.05",
+     "dauer": 0.55,
+     "pos": [
+      0,
+      0.05,
+      2.4
+     ],
+     "farbe": "#ffd97a",
+     "radius": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.7,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.4
+      ],
+      "pos_ende": [
+       0.2,
+       0.5,
+       7.2
+      ],
+      "blick_ende": [
+       0,
+       5.5,
+       2.0
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "mond",
+   "von": "S08-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "weltall",
+   "figuren": {
+    "gold": {
+     "pos": [
+      -3.2,
+      3.0,
+      5.5
+     ],
+     "ausdruck": "jubel",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "mondball",
+     "pos": [
+      1.6,
+      6.2,
+      -14
+     ],
+     "groesse": 9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "fliegen_zu",
+     "von": "S08-0.13",
+     "dauer": 1.3,
+     "ziel": [
+      3.6,
+      5.2,
+      2.0
+     ],
+     "stil": "superheld"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S08-0.1",
+     "dauer": 1.2,
+     "farbe": "#cfe0ff",
+     "anzahl": 80,
+     "innen": 0.55,
+     "deckkraft": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       12
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "pos_ende": [
+       0.6,
+       3.4,
+       11
+      ],
+      "blick_ende": [
+       1.0,
+       5.0,
+       0
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "stern",
+   "von": "S09-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "weltall",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      2.4,
+      4.5
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "fliegen_zu",
+     "von": "S09-0.12",
+     "dauer": 2.7,
+     "ziel": [
+      0,
+      3.4,
+      -22
+     ],
+     "stil": "superheld"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "sterne",
+     "von": "S09~last",
+     "dauer": 1.6,
+     "pos": [
+      0,
+      4.5,
+      -16
+     ],
+     "anzahl": 34,
+     "staerke": 1.3
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S09-0.1",
+     "dauer": 2.8,
+     "farbe": "#9fc4ff",
+     "anzahl": 110,
+     "innen": 0.42,
+     "deckkraft": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "DISTANCE",
+     "von": "S09~last",
+     "bis": "S10-0.3",
+     "start": 0,
+     "ende": 999999,
+     "zaehlzeit": 1.8,
+     "vorzeichen": false,
+     "bild_y": 0.13,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.6,
+       8.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "pos_ende": [
+       0.1,
+       3.0,
+       7.0
+      ],
+      "blick_ende": [
+       0,
+       3.4,
+       -10
+      ],
+      "fov": 60
+     }
+    },
+    {
+     "von": "S09~star+0.45",
+     "kamera": {
+      "pos": [
+       0.3,
+       3.4,
+       -10
+      ],
+      "blick": [
+       0,
+       3.3,
+       -20
+      ],
+      "pos_ende": [
+       0.1,
+       3.5,
+       -14
+      ],
+      "blick_ende": [
+       0,
+       3.4,
+       -24
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "saeulen",
+   "von": "S10-0.16",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "weltall",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      6.5,
+      6
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#6a5f8f",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fs",
+     "typ": "fingersaeulen",
+     "pos": [
+      0,
+      0,
+      -6
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "landen",
+     "von": "S10-0.12",
+     "dauer": 0.8,
+     "ziel": [
+      0,
+      0,
+      3.6
+     ],
+     "hoehe": 0
+    },
+    {
+     "wer": "gold",
+     "was": "umschauen",
+     "von": "S10~five",
+     "dauer": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10+0.62",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      0.1,
+      3.6
+     ],
+     "farbe": "#ffd97a",
+     "radius": 5,
+     "hoehe": 0.4,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.0,
+       11.5
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "pos_ende": [
+       0.3,
+       1.0,
+       13.5
+      ],
+      "blick_ende": [
+       0,
+       7.6,
+       -4
+      ],
+      "fov": 58
+     }
+    },
+    {
+     "von": "S10~five-0.06",
+     "kamera": {
+      "pos": [
+       2.2,
+       0.8,
+       7.4
+      ],
+      "blick": [
+       -1.2,
+       5.5,
+       -6
+      ],
+      "pos_ende": [
+       -1.2,
+       1.4,
+       7.0
+      ],
+      "blick_ende": [
+       0.8,
+       8.6,
+       -6
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrift",
+   "von": "S11-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "weltall",
+   "figuren": {
+    "gold": {
+     "pos": [
+      1.0,
+      0,
+      -3.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 200
+    }
+   },
+   "notiz": "Gleiche Schrift taucht gleich auf dem Finger auf.",
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#6a5f8f",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fs",
+     "typ": "fingersaeulen",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "schrift": "WUKONG|WAS HERE",
+     "schrifthoehe": 2.5,
+     "schriftbreite": 2.7
+    },
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "gold.hand_rechts",
+     "laenge": 1.2,
+     "dicke": 1.2,
+     "gluehen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "zeigen",
+     "von": "S11-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      2.6,
+      -4.4
+     ],
+     "hand": "rechts",
+     "ausdruck": "kichern"
+    },
+    {
+     "wer": "gold",
+     "was": "drehen",
+     "von": "S11~Wukong+0.1",
+     "dauer": 0.3,
+     "zu": [
+      0.4,
+      1.2,
+      4
+     ]
+    },
+    {
+     "wer": "gold",
+     "was": "sechs_sieben",
+     "von": "S11~Wukong+0.45",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S11~wrote",
+     "dauer": 0.9,
+     "pos": [
+      0.4,
+      2.4,
+      -4.0
+     ],
+     "anzahl": 60,
+     "radius": 1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.6,
+       2.2
+      ],
+      "blick": [
+       0.15,
+       2.05,
+       -4
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahl",
+   "von": "S12-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      7,
+      2.6
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#f3e2d4",
+     "leucht": "#c9b09a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "landen",
+     "von": "S12-0.12",
+     "dauer": 0.55,
+     "ziel": [
+      0,
+      0,
+      2.6
+     ],
+     "hoehe": 0
+    },
+    {
+     "wer": "gold",
+     "was": "offene_haende",
+     "von": "S12~pay-0.1",
+     "dauer": 1.0,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S12+0.42",
+     "dauer": 0.5,
+     "pos": [
+      0,
+      0.1,
+      2.6
+     ],
+     "anzahl": 8,
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHERE IS MY HEAVEN?",
+     "von": "S12~pay",
+     "bis": "S13-0.2",
+     "bild_y": 0.13,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.8,
+       7.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       2.6
+      ],
+      "pos_ende": [
+       0.2,
+       1.3,
+       5.9
+      ],
+      "blick_ende": [
+       0,
+       1.25,
+       2.6
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "unten",
+   "von": "S13-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#e8c9a0",
+     "leucht": "#4a3a6a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "gebeugt",
+     "von": "S13~look",
+     "dauer": 1.3,
+     "tiefe": 0.7,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S13-0.1",
+     "dauer": 1.8,
+     "pos": [
+      0,
+      3.4,
+      1
+     ],
+     "anzahl": 90,
+     "radius": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.3,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S13~look",
+     "kamera": {
+      "pos": [
+       0.2,
+       2.4,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.6
+      ],
+      "pos_ende": [
+       0.1,
+       4.4,
+       4.0
+      ],
+      "blick_ende": [
+       0,
+       0.2,
+       2.4
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "von": "S14-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "gold": {
+     "pos": [
+      -1.5,
+      0,
+      -2.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#e8c9a0",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fs",
+     "typ": "fingersaeulen",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "schrift": "WUKONG|WAS HERE",
+     "schrifthoehe": 2.5,
+     "schriftbreite": 2.7,
+     "offen": 0.06,
+     "glut": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "ausdruck": "schock",
+     "von": "S14~name"
+    },
+    {
+     "wer": "gold",
+     "was": "angstsprung",
+     "von": "S14~name+0.05",
+     "dauer": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S14~finger",
+     "dauer": 1.6,
+     "pos": [
+      0,
+      2.6,
+      -3.4
+     ],
+     "farbe": "#ffd38a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S14~name",
+     "dauer": 0.3,
+     "pos": [
+      0,
+      2.6,
+      -4.0
+     ],
+     "farbe": "#ffb02a",
+     "staerke": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       3.4
+      ],
+      "blick": [
+       -0.2,
+       2.1,
+       -4
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S14~name-0.02",
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       -0.4
+      ],
+      "blick": [
+       0,
+       2.45,
+       -4.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nieweg",
+   "von": "S15-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#e8c9a0",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fs",
+     "typ": "fingersaeulen",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0.06
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "umschauen",
+     "von": "S15-0.1",
+     "dauer": 1.3,
+     "ausdruck": "entsetzt"
+    },
+    {
+     "wer": "gold",
+     "was": "kopf_halten",
+     "von": "S15~hand",
+     "dauer": 1.5,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "DISTANCE TRAVELED: 0 cm",
+     "von": "S15~hand+0.1",
+     "bis": "S16-0.2",
+     "bild_y": 0.13,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       4.0
+      ],
+      "blick": [
+       0,
+       1.25,
+       1.0
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S15~left-0.05",
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       0.4
+      ],
+      "pos_ende": [
+       1.2,
+       9.5,
+       19
+      ],
+      "blick_ende": [
+       0,
+       5.2,
+       -4
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "flucht",
+   "von": "S16-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#8f7fae",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fs",
+     "typ": "fingersaeulen",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0.1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "rennen_zu",
+     "von": "S16-0.12",
+     "dauer": 1.15,
+     "ziel": [
+      0.2,
+      0,
+      4.4
+     ],
+     "tempo": 7.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fs",
+     "von": "S16-0.1",
+     "dauer": 1.08,
+     "weit": 0.45,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S16-0.1",
+     "dauer": 1.08,
+     "farbe": "#ffd9a0",
+     "anzahl": 70,
+     "innen": 0.55,
+     "deckkraft": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.8,
+       4.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       -4
+      ],
+      "pos_ende": [
+       0.4,
+       0.7,
+       9.0
+      ],
+      "blick_ende": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlag1",
+   "von": "S16+1.0",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#8f7fae",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fs",
+     "typ": "fingersaeulen",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0.35
+    },
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "gold.hand_rechts",
+     "laenge": 2.1,
+     "dicke": 1.2,
+     "gluehen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "blitzschritt",
+     "von": "S16+1.05",
+     "dauer": 0.25,
+     "ziel": [
+      0,
+      0,
+      0.4
+     ],
+     "hoehe": 2.4
+    },
+    {
+     "wer": "gold",
+     "was": "anime_drehschlag",
+     "von": "S16+1.3",
+     "dauer": 0.6,
+     "hand": "rechts",
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S16+1.42",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S16+1.66",
+     "dauer": 0.37,
+     "pos": [
+      0,
+      3.6,
+      -1.2
+     ],
+     "farbe": "#ffb02a",
+     "staerke": 1.0
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S16+1.66",
+     "dauer": 0.37,
+     "pos": [
+      0,
+      3.2,
+      -1.4
+     ],
+     "farbe": "#ffd97a",
+     "radius": 5,
+     "hoehe": 0.5,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.4,
+       1.3,
+       6.6
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "pos_ende": [
+       0.8,
+       2.2,
+       5.2
+      ],
+      "blick_ende": [
+       0,
+       3.2,
+       -1
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlag2",
+   "von": "S16+2.05",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0.3,
+      0,
+      1.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#8f7fae",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fs",
+     "typ": "fingersaeulen",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0.45
+    },
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "gold.hand_rechts",
+     "laenge": 9,
+     "dicke": 2.6,
+     "gluehen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "hau_drauf",
+     "von": "S16+2.1",
+     "dauer": 0.7,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S16+2.1",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      8,
+      -7
+     ],
+     "farbe": "#ff5a2a",
+     "kern": "#ffe0a0",
+     "radius": 4,
+     "anzahl": 9
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S16+2.55",
+     "dauer": 0.28,
+     "pos": [
+      0,
+      5.0,
+      -2
+     ],
+     "farbe": "#ff7a2a",
+     "staerke": 1.1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.8,
+       0.7,
+       8.4
+      ],
+      "blick": [
+       0,
+       4.0,
+       -2
+      ],
+      "pos_ende": [
+       -1.2,
+       0.9,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       4.6,
+       -2
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichts",
+   "von": "S16+2.85",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#8f7fae",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fs",
+     "typ": "fingersaeulen",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0.45
+    },
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "gold.hand_rechts",
+     "laenge": 1.4,
+     "dicke": 1.2,
+     "gluehen": 0.2,
+     "neigen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "winken",
+     "von": "S16+2.9",
+     "dauer": 0.8,
+     "hand": "links",
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "-0",
+     "von": "S16+2.95",
+     "bis": "S17-0.16",
+     "text2": "NO DAMAGE",
+     "bild_y": 0.13,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       5.7
+      ],
+      "blick": [
+       0,
+       1.25,
+       2.8
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zu",
+   "von": "S17-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 520,
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#8f7fae",
+     "leucht": "#4a3a6a"
+    },
+    {
+     "id": "fs",
+     "typ": "fingersaeulen",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0.45
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "gegenstemmen",
+     "von": "S17-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fs",
+     "von": "S17-0.1",
+     "dauer": 1.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S17~closed+0.25",
+     "dauer": 0.57,
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "farbe": "#ff9a4a",
+     "radius": 9,
+     "hoehe": 0.8,
+     "staerke": 0.5
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S17~closed+0.2",
+     "dauer": 0.62,
+     "pos": [
+      0,
+      0.4,
+      1.5
+     ],
+     "anzahl": 18,
+     "staerke": 1.6,
+     "farbe": "#b98a6a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       7.0
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "pos_ende": [
+       0.6,
+       3.4,
+       15.5
+      ],
+      "blick_ende": [
+       0,
+       5,
+       -3
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "wirdberg",
+   "von": "S17~became-0.06",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "berg": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S17~became-0.05",
+     "dauer": 1.54,
+     "pos": [
+      0,
+      0.5,
+      4
+     ],
+     "anzahl": 26,
+     "staerke": 2.4,
+     "farbe": "#a8937e"
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S17~mountain",
+     "dauer": 0.35,
+     "pos": [
+      0,
+      4,
+      2
+     ],
+     "farbe": "#ffd9a0",
+     "staerke": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.4,
+       5.0,
+       20
+      ],
+      "blick": [
+       0,
+       9,
+       -6
+      ],
+      "pos_ende": [
+       0.3,
+       3.0,
+       24
+      ],
+      "blick_ende": [
+       0,
+       8.0,
+       -6
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "oben",
+   "von": "S18-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "berg": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.55,
+     "winken": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "TASK FAILED SUCCESSFULLY",
+     "von": "S18~me",
+     "bis": 45.36,
+     "bild_y": 0.13,
+     "breite": 0.92
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       4.6,
+       9.5
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "pos_ende": [
+       0.25,
+       1.3,
+       6.4
+      ],
+      "blick_ende": [
+       0,
+       0.95,
+       1
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopf",
+   "von": "S19-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "berg": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.55,
+     "winken": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg",
+     "was": "umschauen",
+     "von": "S19-0.05",
+     "dauer": 1.4,
+     "ausdruck": "genervt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       0.72,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.5,
+       1.0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fest",
+   "von": "S20-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "berg": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.55,
+     "winken": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg",
+     "was": "zittern",
+     "von": "S20-0.1",
+     "dauer": 1.2,
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S20+0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1.5,
+      1.9
+     ],
+     "anzahl": 8,
+     "staerke": 0.5,
+     "farbe": "#c9b49a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.9,
+       0.5,
+       4.4
+      ],
+      "blick": [
+       0.05,
+       0.55,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sterben",
+   "von": "S21-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "berg": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.55,
+     "winken": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg",
+     "ausdruck": "besorgt",
+     "von": "S21~die"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S21~die-0.05",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      7,
+      1.0
+     ],
+     "farbe": "#8fb8ff",
+     "kern": "#ffffff",
+     "radius": 3,
+     "anzahl": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "LIVES: ERROR",
+     "von": "S21~die",
+     "bis": "S22-0.16",
+     "bild_y": 0.13,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       1
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geloescht",
+   "von": "S22-0.14",
+   "ort": {
+    "name": "totenamt"
+   },
+   "licht": "totenlicht",
+   "figuren": {
+    "king": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    },
+    "schreiber": {
+     "pos": [
+      -1.1,
+      0,
+      0.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 20
+    }
+   },
+   "notiz": "Rückblick auf Teil 2: Er hat seinen eigenen Tod gelöscht.",
+   "requisiten": [
+    {
+     "id": "sb",
+     "typ": "seelenbuch",
+     "an": "king.haende",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "anime_siegerpose",
+     "von": "S22~deleted",
+     "dauer": 0.9,
+     "hand": "rechts",
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DELETE DEATH?|YES / YES",
+     "von": "S22-0.05",
+     "bis": "S23-0.2",
+     "bild_y": 0.13,
+     "breite": 0.8
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S22-0.1",
+     "dauer": 0.4,
+     "farbe": "#ffffff",
+     "anzahl": 60,
+     "innen": 0.65,
+     "deckkraft": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       4.9
+      ],
+      "blick": [
+       0,
+       1.25,
+       1.4
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jahr1",
+   "von": "S23-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "berg": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.55,
+     "winken": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YEAR 1",
+     "von": "S23-0.05",
+     "bis": "S24-0.2",
+     "bild_y": 0.13,
+     "breite": 0.5
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S23~screamed",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0.6,
+      1.5
+     ],
+     "farbe": "#ffffff",
+     "radius": 6,
+     "hoehe": 0.5,
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.6,
+       4.0
+      ],
+      "blick": [
+       0,
+       0.5,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S23~screamed-0.05",
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "pos_ende": [
+       0.6,
+       3.4,
+       17
+      ],
+      "blick_ende": [
+       0,
+       4.4,
+       -3
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "jahr100",
+   "von": "S24-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "schnee": true
+   },
+   "licht": "silbertag",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.55,
+     "winken": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "was": "fluestern",
+     "von": "S24~forgot",
+     "dauer": 1.4,
+     "ausdruck": "leer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YEAR 100",
+     "von": "S24-0.05",
+     "bis": "S25-0.2",
+     "bild_y": 0.13,
+     "breite": 0.58
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       0.9,
+       6.4
+      ],
+      "blick": [
+       0,
+       0.8,
+       1
+      ],
+      "pos_ende": [
+       0.3,
+       0.65,
+       4.2
+      ],
+      "blick_ende": [
+       0,
+       0.52,
+       1
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S25-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ],
+     "glut": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "ausdruck": "besorgt",
+     "von": "S25~something"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S25~something",
+     "dauer": 1.4,
+     "pos": [
+      -1.0,
+      1.1,
+      2.0
+     ],
+     "farbe": "#8a5cff",
+     "staerke": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       2.4,
+       11
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "pos_ende": [
+       0.2,
+       1.1,
+       6.4
+      ],
+      "blick_ende": [
+       -0.1,
+       0.95,
+       1
+      ],
+      "fov": 46
+     }
+    },
+    {
+     "von": "S25~scratched-0.1",
+     "kamera": {
+      "pos": [
+       0.25,
+       0.7,
+       3.9
+      ],
+      "blick": [
+       0,
+       0.52,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kratz",
+   "von": "S26-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "kratzspuren",
+     "pos": [
+      -1.05,
+      1.35,
+      1.52
+     ],
+     "glut": "#a05cff"
+    },
+    {
+     "id": "k2",
+     "typ": "kratzspuren",
+     "pos": [
+      -1.75,
+      0.95,
+      1.52
+     ],
+     "glut": "#a05cff",
+     "groesse": 1.1
+    },
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ],
+     "glut": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "was": "zittern",
+     "von": "S26-0.05",
+     "dauer": 2.4,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "berg2",
+     "ausdruck": "kinnlade",
+     "von": "S26.ende+0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "k1",
+     "von": "S26-0.02",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "k2",
+     "von": "S26+0.55",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchten",
+     "von": "S26-0.05",
+     "dauer": 2.4,
+     "pos": [
+      -1.3,
+      1.2,
+      2.4
+     ],
+     "farbe": "#8a5cff",
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.9,
+       1.0,
+       4.0
+      ],
+      "blick": [
+       -1.15,
+       1.05,
+       1.4
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S26+1.15",
+     "kamera": {
+      "pos": [
+       0.15,
+       0.62,
+       3.6
+      ],
+      "blick": [
+       0,
+       0.52,
+       1
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "herausgefunden",
+   "von": "S27-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "herbst": true
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.55,
+     "winken": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "was": "erschrecken",
+     "von": "S27~found",
+     "dauer": 0.6,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YEAR 200",
+     "von": "S27-0.05",
+     "bis": "S28-0.2",
+     "bild_y": 0.13,
+     "breite": 0.58
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.8,
+       4.8
+      ],
+      "blick": [
+       0.35,
+       0.55,
+       1.2
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S27~found-0.05",
+     "kamera": {
+      "pos": [
+       1.0,
+       0.55,
+       3.9
+      ],
+      "blick": [
+       0.95,
+       0.42,
+       1.9
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eigenehand",
+   "von": "S28-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "herbst": true
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.7,
+     "winken": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "ausdruck": "den_traenen_nah",
+     "von": "S28~still"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       0.6,
+       4.4
+      ],
+      "blick": [
+       0.7,
+       0.45,
+       1.6
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S28~still-0.05",
+     "kamera": {
+      "pos": [
+       0.3,
+       0.7,
+       3.9
+      ],
+      "blick": [
+       0.15,
+       0.5,
+       1.1
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stillhalten",
+   "von": "S29-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "herbst": true
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.7,
+     "winken": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "ausdruck": "erleichtert",
+     "von": "S29~still"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       0.6,
+       4.2
+      ],
+      "blick": [
+       0.5,
+       0.47,
+       1.4
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weiter",
+   "von": "S30-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "notiz": "Hinweis: Im Fels war noch jemand – der falsche Affenkönig (Teil 5).",
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      -1.75,
+      1.55,
+      1.75
+     ],
+     "farbe": "#b05cff",
+     "abstand": 0.3,
+     "offen": 0
+    },
+    {
+     "id": "k1",
+     "typ": "kratzspuren",
+     "pos": [
+      -1.05,
+      1.35,
+      1.52
+     ],
+     "glut": "#a05cff"
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.55,
+     "winken": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "ausdruck": "kinnlade",
+     "von": "S30~stop-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "k1",
+     "von": "S30~scratching",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S30~stop+0.05",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchten",
+     "von": "S30-0.1",
+     "dauer": 1.54,
+     "pos": [
+      -1.2,
+      1.3,
+      2.6
+     ],
+     "farbe": "#8a5cff",
+     "staerke": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       0.95,
+       4.5
+      ],
+      "blick": [
+       -0.65,
+       0.95,
+       1.2
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "junge",
+   "von": "S31-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 0
+   },
+   "licht": "morgen",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "bub": {
+     "pos": [
+      -3.4,
+      0,
+      5.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 130
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "pf",
+     "typ": "pfirsich",
+     "an": "bub.hand_rechts",
+     "groesse": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bub",
+     "was": "rennen_zu",
+     "von": "S31-0.12",
+     "dauer": 1.6,
+     "ziel": [
+      -0.75,
+      0,
+      2.7
+     ],
+     "tempo": 2.6
+    },
+    {
+     "wer": "bub",
+     "was": "hinsetzen",
+     "von": "S31~sat-0.1",
+     "dauer": 0.6
+    },
+    {
+     "wer": "berg2",
+     "was": "anschauen",
+     "von": "S31~boy",
+     "dauer": 1.2,
+     "ziel": [
+      -0.75,
+      0.9,
+      2.7
+     ],
+     "ausdruck": "baff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       1.3,
+       7.6
+      ],
+      "blick": [
+       -0.4,
+       0.9,
+       2
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S31~sat-0.05",
+     "kamera": {
+      "pos": [
+       0.9,
+       0.9,
+       5.4
+      ],
+      "blick": [
+       -0.3,
+       0.6,
+       1.8
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haelfte",
+   "von": "S32-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    },
+    "bub": {
+     "pos": [
+      -0.72,
+      0,
+      2.5
+     ],
+     "ausdruck": "freude",
+     "richtung": 150,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "pf",
+     "typ": "pfirsich",
+     "pos": [
+      0.12,
+      0.62,
+      1.95
+     ],
+     "groesse": 1.3,
+     "angebissen": true,
+     "von": "S32~half-0.1"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bub",
+     "was": "offene_haende",
+     "von": "S32-0.05",
+     "dauer": 1.0
+    },
+    {
+     "wer": "berg2",
+     "ausdruck": "geruehrt",
+     "von": "S32~peach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S32~peach",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      1.0,
+      1.6
+     ],
+     "anzahl": 8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       0.8,
+       4.9
+      ],
+      "blick": [
+       -0.15,
+       0.6,
+       1.6
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jedentag",
+   "von": "S33-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 0.15
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    },
+    "bub": {
+     "pos": [
+      -0.95,
+      0,
+      2.3
+     ],
+     "ausdruck": "lachen",
+     "richtung": 120
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "ha",
+     "typ": "affenhand",
+     "pos": [
+      1.05,
+      0.12,
+      1.95
+     ],
+     "groesse": 0.55,
+     "winken": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bub",
+     "was": "jubeln",
+     "von": "S33-0.1",
+     "dauer": 0.8
+    },
+    {
+     "wer": "bub",
+     "was": "sechs_sieben",
+     "von": "S33~day-0.4",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "BEST FRIEND: ONLINE",
+     "von": "S33-0.05",
+     "bis": "S34-0.2",
+     "bild_y": 0.13,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.1,
+       5.6
+      ],
+      "blick": [
+       -0.35,
+       0.75,
+       1.6
+      ],
+      "fov": 45,
+      "bewegung": "fahrt_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "grau",
+   "von": "S34-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 0.3
+   },
+   "licht": "morgen",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 0
+    },
+    "bub_m": {
+     "pos": [
+      -0.95,
+      0,
+      2.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 120
+    },
+    "bub_a": {
+     "pos": [
+      -0.95,
+      0,
+      2.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 120,
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "ausdruck": "neutral",
+     "von": "S34~and"
+    },
+    {
+     "wer": "bub_m",
+     "was": "sofort_weg",
+     "von": "S34~hair",
+     "dauer": 0.05
+    },
+    {
+     "wer": "bub_a",
+     "was": "sofort_da",
+     "von": "S34~hair",
+     "dauer": 0.05
+    },
+    {
+     "wer": "berg2",
+     "ausdruck": "schock",
+     "von": "S34~gray"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S34~hair-0.03",
+     "dauer": 0.4,
+     "an": "bub_a.kopf",
+     "anzahl": 5,
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.6,
+       3.5
+      ],
+      "blick": [
+       0,
+       0.52,
+       1
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S34~and-0.05",
+     "kamera": {
+      "pos": [
+       0.6,
+       1.3,
+       6.2
+      ],
+      "blick": [
+       -0.45,
+       1.05,
+       1.6
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ganz",
+   "von": "S35-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 0.4
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    },
+    "bub_a": {
+     "pos": [
+      -0.75,
+      0,
+      2.7
+     ],
+     "ausdruck": "guetig",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "pf",
+     "typ": "pfirsich",
+     "pos": [
+      0.1,
+      0.05,
+      2.2
+     ],
+     "groesse": 1.8,
+     "von": "S35~whole-0.05"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bub_a",
+     "was": "gebeugt",
+     "von": "S35~left-0.1",
+     "dauer": 1.4,
+     "tiefe": 1.0,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S35~peach",
+     "dauer": 0.8,
+     "pos": [
+      0.1,
+      0.4,
+      2.2
+     ],
+     "anzahl": 40,
+     "radius": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       1.1,
+       6.0
+      ],
+      "blick": [
+       -0.2,
+       0.85,
+       1.8
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S36-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 0.4
+   },
+   "licht": "silbertag",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "pf",
+     "typ": "pfirsich",
+     "pos": [
+      0.1,
+      0.05,
+      2.2
+     ],
+     "groesse": 1.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "was": "umschauen",
+     "von": "S36-0.1",
+     "dauer": 1.5,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "BEST FRIEND: OFFLINE",
+     "von": "S36~nobody",
+     "bis": 84.86,
+     "bild_y": 0.13,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.8,
+       5.0
+      ],
+      "blick": [
+       0,
+       0.6,
+       1
+      ],
+      "pos_ende": [
+       1.0,
+       2.6,
+       12.5
+      ],
+      "blick_ende": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "regen",
+   "von": "S37-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 0.4
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    },
+    {
+     "id": "pf",
+     "typ": "pfirsich",
+     "pos": [
+      0.1,
+      0.05,
+      2.2
+     ],
+     "groesse": 1.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "was": "kopfschuetteln",
+     "von": "S37-0.05",
+     "dauer": 0.9,
+     "ausdruck": "den_traenen_nah"
+    },
+    {
+     "wer": "berg2",
+     "ausdruck": "weinen",
+     "von": "S38~raining"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S38~raining",
+     "dauer": 0.7,
+     "pos": [
+      0,
+      0.1,
+      2.0
+     ],
+     "anzahl": 12,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.62,
+       3.5
+      ],
+      "blick": [
+       0,
+       0.5,
+       1
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kerne",
+   "von": "S39-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 0.12
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "bub_a": {
+     "pos": [
+      1.0,
+      0,
+      6.0
+     ],
+     "ausdruck": "guetig",
+     "richtung": -20
+    },
+    "bub": {
+     "pos": [
+      -1.4,
+      0,
+      7.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b1",
+     "typ": "pfirsich",
+     "pos": [
+      0.55,
+      0.03,
+      6.6
+     ],
+     "groesse": 0.8
+    },
+    {
+     "id": "b2",
+     "typ": "pfirsich",
+     "pos": [
+      -1.0,
+      0.03,
+      7.9
+     ],
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bub_a",
+     "was": "gebeugt",
+     "von": "S39-0.1",
+     "dauer": 1.8,
+     "tiefe": 1.3,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "bub",
+     "was": "gebeugt",
+     "von": "S39+0.1",
+     "dauer": 1.8,
+     "tiefe": 1.2,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S39~planted",
+     "dauer": 1.6,
+     "pos": [
+      0,
+      0.4,
+      7
+     ],
+     "anzahl": 110,
+     "radius": 2.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.7,
+       12.2
+      ],
+      "blick": [
+       -0.1,
+       1.0,
+       6.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wald",
+   "von": "S40-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 1
+   },
+   "licht": "morgen",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "ausdruck": "weinen",
+     "von": "S40~forest-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S40~forest-0.2",
+     "dauer": 0.94,
+     "pos": [
+      0,
+      2,
+      8
+     ],
+     "anzahl": 160,
+     "radius": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.62,
+       3.6
+      ],
+      "blick": [
+       0,
+       0.55,
+       1
+      ],
+      "fov": 41,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S40~there-0.05",
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       3.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       12
+      ],
+      "pos_ende": [
+       0,
+       3.2,
+       2.6
+      ],
+      "blick_ende": [
+       0,
+       2.0,
+       14
+      ],
+      "fov": 64
+     }
+    }
+   ]
+  },
+  {
+   "id": "schritte",
+   "von": "S41-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 1
+   },
+   "licht": "morgen",
+   "figuren": {
+    "moench": {
+     "pos": [
+      0,
+      0,
+      14
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    },
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "moench",
+     "was": "gehen_zu",
+     "von": "S41-0.1",
+     "dauer": 4.0,
+     "ziel": [
+      0,
+      0,
+      9.2
+     ]
+    },
+    {
+     "wer": "berg2",
+     "ausdruck": "idee",
+     "von": "S41~heard"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YEAR 500",
+     "von": "S41-0.05",
+     "bis": "S41~heard-0.1",
+     "bild_y": 0.13,
+     "breite": 0.58
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.66,
+       3.7
+      ],
+      "blick": [
+       0,
+       0.54,
+       1
+      ],
+      "fov": 41,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S41~heard-0.05",
+     "kamera": {
+      "pos": [
+       0.6,
+       0.35,
+       8.0
+      ],
+      "blick": [
+       0,
+       0.9,
+       13
+      ],
+      "pos_ende": [
+       0.4,
+       0.6,
+       6.4
+      ],
+      "blick_ende": [
+       0,
+       1.1,
+       10
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "zettel",
+   "von": "S42-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 1
+   },
+   "licht": "morgen",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "moench": {
+     "pos": [
+      -0.55,
+      0,
+      2.75
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 170
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "siegelzettel",
+     "pos": [
+      0,
+      2.35,
+      1.76
+     ],
+     "glut": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "moench",
+     "was": "strecken",
+     "von": "S42~pulled-0.3",
+     "dauer": 1.6,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "si",
+     "von": "S42~pulled",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchten",
+     "von": "S42~pulled",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      2.4,
+      2.4
+     ],
+     "farbe": "#ffd38a",
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       1.5,
+       6.6
+      ],
+      "blick": [
+       -0.1,
+       1.4,
+       1.5
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S42~pulled-0.06",
+     "kamera": {
+      "pos": [
+       0.35,
+       1.9,
+       4.2
+      ],
+      "blick": [
+       0,
+       2.3,
+       1.7
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boom",
+   "von": "S43-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "wald": 0.7
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "berg2": {
+     "pos": [
+      0,
+      -0.85,
+      1.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "klotzberg",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "hoehe": 8,
+     "radius": 4.6,
+     "bis": "S43~exploded+0.12"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "berg2",
+     "was": "zittern",
+     "von": "S43-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "aura",
+     "von": "S43-0.1",
+     "dauer": 1.2,
+     "an": "berg2",
+     "farbe": "#ffc83a",
+     "staerke": 1.6
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S43~exploded+0.12",
+     "dauer": 0.3,
+     "objekt": "kl",
+     "anzahl": 220,
+     "farben": [
+      "#8a7f78",
+      "#978b82",
+      "#7b716b",
+      "#a0958b"
+     ],
+     "staerke": 2.2,
+     "blitz": true
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S43~exploded+0.12",
+     "dauer": 0.3,
+     "pos": [
+      0,
+      0.4,
+      1
+     ],
+     "farbe": "#ffd97a",
+     "radius": 14,
+     "hoehe": 1.2,
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.2,
+       9
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "pos_ende": [
+       0.8,
+       2.4,
+       15
+      ],
+      "blick_ende": [
+       0,
+       4.4,
+       -1
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "raus",
+   "von": "S43+1.15",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "gesprengt": true
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "frei": {
+     "pos": [
+      0,
+      0.2,
+      -0.5
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "moench": {
+     "pos": [
+      -2.2,
+      0,
+      4.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 150
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frei",
+     "was": "schweben_zu",
+     "von": "S43+1.15",
+     "dauer": 0.5,
+     "ziel": [
+      0,
+      0,
+      0.6
+     ],
+     "hoehe": 5.6,
+     "tempo": 20,
+     "ausrichten": false
+    },
+    {
+     "wer": "frei",
+     "was": "landen",
+     "von": "S43+1.95",
+     "dauer": 0.5,
+     "ziel": [
+      0,
+      0,
+      1.8
+     ],
+     "hoehe": 0
+    },
+    {
+     "wer": "moench",
+     "was": "angstsprung",
+     "von": "S43+1.95",
+     "dauer": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S43+1.15",
+     "dauer": 0.8,
+     "farbe": "#fff0c0",
+     "anzahl": 70,
+     "innen": 0.6,
+     "deckkraft": 0.45
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S43+2.42",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      0.1,
+      1.8
+     ],
+     "farbe": "#ffd97a",
+     "radius": 6,
+     "hoehe": 0.5,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       2.8,
+       0.5
+      ],
+      "pos_ende": [
+       0.4,
+       0.7,
+       8.0
+      ],
+      "blick_ende": [
+       0,
+       2.4,
+       1
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "frei",
+   "von": "S44-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "gesprengt": true,
+    "wald": 0.6
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "frei": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frei",
+     "was": "salto",
+     "von": "S44-0.08",
+     "dauer": 0.8
+    },
+    {
+     "wer": "frei",
+     "was": "jubeln",
+     "von": "S44+0.75",
+     "dauer": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S44",
+     "dauer": 1.14,
+     "pos": [
+      0,
+      4,
+      1.5
+     ],
+     "anzahl": 110
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "SERVER UNPAUSED",
+     "von": "S44~free",
+     "bis": "S45-0.2",
+     "text2": "WUKONG IS BACK",
+     "bild_y": 0.13,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       1.8
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geschenk",
+   "von": "S45-0.14",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "gesprengt": true,
+    "wald": 0.6
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "frei": {
+     "pos": [
+      0.75,
+      0,
+      1.6
+     ],
+     "ausdruck": "frech",
+     "richtung": 30
+    },
+    "moench": {
+     "pos": [
+      -0.75,
+      0,
+      1.9
+     ],
+     "ausdruck": "freude",
+     "richtung": 45
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "goldreif_geschenk",
+     "pos": [
+      -0.1,
+      0.95,
+      2.4
+     ],
+     "von": "S45~present-0.15"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frei",
+     "was": "winken",
+     "von": "S45-0.1",
+     "dauer": 0.8,
+     "ausdruck": "frech"
+    },
+    {
+     "wer": "moench",
+     "was": "offene_haende",
+     "von": "S45~have",
+     "dauer": 1.9,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "frei",
+     "was": "anschauen",
+     "von": "S45~present",
+     "dauer": 1.0,
+     "ziel": [
+      -0.1,
+      1.1,
+      2.4
+     ],
+     "ausdruck": "stern_augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S45~present",
+     "dauer": 0.9,
+     "pos": [
+      -0.1,
+      1.25,
+      2.4
+     ],
+     "anzahl": 50,
+     "radius": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.45,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.7
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S45~present-0.12",
+     "kamera": {
+      "pos": [
+       0.05,
+       1.35,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.15,
+       2.0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reif",
+   "von": "S46-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "gesprengt": true,
+    "wald": 0.6
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "frei": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "goldreif_geschenk",
+     "pos": [
+      0,
+      0.72,
+      2.3
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "sterne",
+     "von": "S46-0.05",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      1.2,
+      2.3
+     ],
+     "anzahl": 16,
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "LEGENDARY ITEM",
+     "von": "S46-0.05",
+     "bis": 108.86,
+     "text2": "FREE GIFT :)",
+     "bild_y": 0.13,
+     "breite": 0.84
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.25,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.05,
+       1.8
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auf",
+   "von": "S47-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "gesprengt": true,
+    "wald": 0.6
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "frei": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "pilger": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frei",
+     "was": "strecken",
+     "von": "S47-0.1",
+     "dauer": 0.45
+    },
+    {
+     "wer": "frei",
+     "was": "sofort_weg",
+     "von": "S47~on",
+     "dauer": 0.05
+    },
+    {
+     "wer": "pilger",
+     "was": "sofort_da",
+     "von": "S47~on",
+     "dauer": 0.05
+    },
+    {
+     "wer": "pilger",
+     "was": "anime_siegerpose",
+     "von": "S47~on+0.06",
+     "dauer": 0.45,
+     "hand": "rechts",
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S47~on-0.03",
+     "dauer": 0.35,
+     "an": "pilger.kopf",
+     "anzahl": 5,
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.4,
+       4.7
+      ],
+      "blick": [
+       0,
+       1.3,
+       1.8
+      ],
+      "fov": 41,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "falle",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "gesprengt": true,
+    "wald": 0.6
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "moench": {
+     "pos": [
+      0.95,
+      0,
+      0.4
+     ],
+     "ausdruck": "fies",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "erstarren",
+     "von": "S48-0.05",
+     "dauer": 0.9
+    },
+    {
+     "wer": "pilger",
+     "ausdruck": "kinnlade",
+     "von": "S48~trap"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aufprall",
+     "von": "S48~trap",
+     "dauer": 0.35,
+     "pos": [
+      0,
+      1.5,
+      2.0
+     ],
+     "farbe": "#ffb02a",
+     "staerke": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT'S A TRAP",
+     "von": "S48~trap",
+     "bis": 111.07,
+     "bild_y": 0.13,
+     "breite": 0.72
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.4,
+       4.6
+      ],
+      "blick": [
+       0.15,
+       1.3,
+       1.6
+      ],
+      "fov": 41,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "druecken",
+   "von": "S49-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg",
+    "gesprengt": true,
+    "wald": 0.6
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      0.35,
+      0,
+      1.8
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "moench": {
+     "pos": [
+      -0.9,
+      0,
+      1.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "moench",
+     "was": "fluestern",
+     "von": "S49~magic-0.1",
+     "dauer": 1.2,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "pilger",
+     "was": "kopf_halten",
+     "von": "S49~and-0.05",
+     "dauer": 1.6,
+     "staerke": 1.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S49~squeezes-0.05",
+     "dauer": 0.9,
+     "an": "pilger.kopf",
+     "farbe": "#ffd23a",
+     "kern": "#ffffff",
+     "radius": 0.8,
+     "anzahl": 7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*squeeze*",
+     "von": "S49~squeezes",
+     "bis": "S50-0.16",
+     "bild_y": 0.13,
+     "breite": 0.55
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       5.6
+      ],
+      "blick": [
+       -0.15,
+       1.25,
+       1.6
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S49~squeezes-0.06",
+     "kamera": {
+      "pos": [
+       0.45,
+       1.45,
+       4.4
+      ],
+      "blick": [
+       0.35,
+       1.35,
+       1.8
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auftrag",
+   "von": "S50-0.14",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      0.6,
+      0,
+      2.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "moench": {
+     "pos": [
+      -0.6,
+      0,
+      1.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "moench",
+     "was": "zeigen",
+     "von": "S50~take",
+     "dauer": 1.0,
+     "ziel": [
+      0.5,
+      1.4,
+      -20
+     ],
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "pilger",
+     "was": "facepalm",
+     "von": "S50~India-0.1",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "quest",
+     "text": "SIDE QUEST ACCEPTED",
+     "von": "S50-0.05",
+     "bis": "S51-0.2",
+     "text2": "WALK TO INDIA",
+     "bild_y": 0.13,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       2.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einsprung",
+   "von": "S51-0.14",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "anime_aufladen",
+     "von": "S51-0.1",
+     "dauer": 0.7
+    },
+    {
+     "wer": "pilger",
+     "was": "blitzschritt",
+     "von": "S51~jump-0.05",
+     "dauer": 0.6,
+     "ziel": [
+      0,
+      0,
+      0.8
+     ],
+     "hoehe": 22
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S51~jump-0.05",
+     "dauer": 0.7,
+     "pos": [
+      0,
+      0.1,
+      1.6
+     ],
+     "farbe": "#fff0c0",
+     "radius": 6,
+     "hoehe": 0.6,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.9,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       1.6
+      ],
+      "pos_ende": [
+       0.2,
+       0.7,
+       7.0
+      ],
+      "blick_ende": [
+       0,
+       3.2,
+       1
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "laufen",
+   "von": "S52-0.14",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "moench": {
+     "pos": [
+      -0.55,
+      0,
+      -2.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "pilger": {
+     "pos": [
+      0.55,
+      0,
+      -2.9
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "moench",
+     "was": "gehen_zu",
+     "von": "S52-0.12",
+     "dauer": 1.5,
+     "ziel": [
+      -0.5,
+      0,
+      -1.2
+     ]
+    },
+    {
+     "wer": "pilger",
+     "was": "gehen_zu",
+     "von": "S52-0.12",
+     "dauer": 1.5,
+     "ziel": [
+      0.6,
+      0,
+      -1.8
+     ],
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ETA: 14 YEARS",
+     "von": "S52~walk-0.1",
+     "bis": "S53-0.16",
+     "bild_y": 0.13,
+     "breite": 0.66
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.4,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       -2
+      ],
+      "fov": 48,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwein",
+   "von": "S53-0.14",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "schwein": {
+     "pos": [
+      -2.4,
+      0,
+      0.4
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 70
+    },
+    "pilger": {
+     "pos": [
+      0.9,
+      0,
+      1.2
+     ],
+     "ausdruck": "schlafen",
+     "richtung": -20,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "nu",
+     "typ": "nudelsuppe",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "groesse": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "schwein",
+     "was": "schleichen_zu",
+     "von": "S53-0.12",
+     "dauer": 1.5,
+     "ziel": [
+      -0.6,
+      0,
+      1.5
+     ],
+     "tempo": 1.5
+    },
+    {
+     "wer": "schwein",
+     "was": "gebeugt",
+     "von": "S53~steal",
+     "dauer": 0.9,
+     "tiefe": 1.2,
+     "ausdruck": "lecker"
+    },
+    {
+     "wer": "pilger",
+     "ausdruck": "rasend",
+     "von": "S53~lunch-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aufprall",
+     "von": "S53~lunch+0.12",
+     "dauer": 0.3,
+     "pos": [
+      -0.5,
+      1.1,
+      2
+     ],
+     "farbe": "#ffb02a",
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       6.8
+      ],
+      "blick": [
+       -0.4,
+       0.95,
+       1.4
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S53~steal-0.05",
+     "kamera": {
+      "pos": [
+       0.2,
+       1.1,
+       5.2
+      ],
+      "blick": [
+       -0.2,
+       0.9,
+       1.6
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "general",
+   "von": "S54-0.14",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "palast"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "schwein_g": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    },
+    "wache": {
+     "pos": [
+      -1.4,
+      0,
+      0.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "schwein_g",
+     "was": "anime_siegerpose",
+     "von": "S54~general",
+     "dauer": 1.0,
+     "hand": "rechts",
+     "ausdruck": "stolz"
+    },
+    {
+     "wer": "wache",
+     "was": "verbeugen",
+     "von": "S54~general",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "FIRED",
+     "von": "S54~heaven",
+     "bis": 123.39,
+     "text2": "REASON: SNACKS",
+     "bild_y": 0.13,
+     "breite": 0.66
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.35,
+       2
+      ],
+      "fov": 45,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "monster",
+   "von": "S55-0.14",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "fluss": {
+     "pos": [
+      5.2,
+      -1.6,
+      1.0
+     ],
+     "ausdruck": "rasend",
+     "richtung": -80
+    },
+    "moench": {
+     "pos": [
+      1.7,
+      0,
+      2.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 70
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "fluss",
+     "was": "springen",
+     "von": "S55~monster-0.1",
+     "dauer": 0.7,
+     "hoehe": 1.9,
+     "ziel": [
+      2.7,
+      0,
+      1.4
+     ]
+    },
+    {
+     "wer": "fluss",
+     "was": "arme_ausbreiten",
+     "von": "S55~eat-0.1",
+     "dauer": 0.7,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "moench",
+     "was": "panikarme",
+     "von": "S55~monster",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S55~monster-0.05",
+     "dauer": 0.9,
+     "pos": [
+      5.0,
+      -0.2,
+      1.2
+     ],
+     "anzahl": 40,
+     "staerke": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       1.2,
+       8.4
+      ],
+      "blick": [
+       2.9,
+       1.4,
+       1
+      ],
+      "pos_ende": [
+       1.6,
+       1.1,
+       6.6
+      ],
+      "blick_ende": [
+       2.6,
+       1.5,
+       1.4
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "von": "S55.ende+0.05",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "fluss": {
+     "pos": [
+      1.6,
+      0,
+      0.6
+     ],
+     "ausdruck": "rasend",
+     "richtung": -60
+    },
+    "pilger": {
+     "pos": [
+      -1.6,
+      0,
+      1.6
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "pilger.hand_rechts",
+     "laenge": 2.1,
+     "dicke": 1.2,
+     "gluehen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "blitzschritt",
+     "von": "S55.ende+0.1",
+     "dauer": 0.28,
+     "ziel": [
+      0.6,
+      0,
+      1.2
+     ]
+    },
+    {
+     "wer": "pilger",
+     "was": "anime_drehschlag",
+     "von": "S55.ende+0.4",
+     "dauer": 0.6,
+     "hand": "rechts",
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "fluss",
+     "was": "weggeschleudert",
+     "von": "S55.ende+0.72",
+     "dauer": 0.7,
+     "ziel": [
+      5.6,
+      0,
+      -1.5
+     ],
+     "bogen": 1.8,
+     "art": "steht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S55.ende+0.08",
+     "dauer": 0.4,
+     "farbe": "#ffffff",
+     "anzahl": 70,
+     "innen": 0.6,
+     "deckkraft": 0.45
+    },
+    {
+     "typ": "manga",
+     "von": "S55.ende+0.5",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S55.ende+0.72",
+     "dauer": 0.4,
+     "pos": [
+      1.2,
+      1.4,
+      1.2
+     ],
+     "farbe": "#ffb02a",
+     "staerke": 1.1
+    },
+    {
+     "typ": "platsch",
+     "von": "S55.ende+1.3",
+     "dauer": 0.43,
+     "pos": [
+      5.4,
+      -0.2,
+      -1.2
+     ],
+     "anzahl": 40,
+     "staerke": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       1
+      ],
+      "pos_ende": [
+       1.0,
+       1.1,
+       6.0
+      ],
+      "blick_ende": [
+       1.6,
+       1.4,
+       0.8
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "von": "S55.ende+1.75",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "fluss": {
+     "pos": [
+      5.0,
+      -1.2,
+      -0.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": -70
+    },
+    "pilger": {
+     "pos": [
+      1.4,
+      0,
+      1.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 70
+    }
+   },
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "pilger.hand_rechts",
+     "laenge": 2.1,
+     "dicke": 1.2,
+     "gluehen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "fluss",
+     "was": "blitzschritt",
+     "von": "S55.ende+1.8",
+     "dauer": 0.3,
+     "ziel": [
+      2.6,
+      0,
+      0.6
+     ],
+     "hoehe": 1.4
+    },
+    {
+     "wer": "fluss",
+     "was": "anime_schlag",
+     "von": "S55.ende+2.05",
+     "dauer": 0.5,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "pilger",
+     "was": "zurueckrutschen",
+     "von": "S55.ende+2.3",
+     "dauer": 0.7,
+     "ziel": [
+      -0.6,
+      0,
+      1.9
+     ],
+     "arme": "block"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aufprall",
+     "von": "S55.ende+2.3",
+     "dauer": 0.35,
+     "pos": [
+      1.8,
+      1.3,
+      1.0
+     ],
+     "farbe": "#7ad0ff",
+     "staerke": 1.0
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S55.ende+2.3",
+     "dauer": 0.63,
+     "pos": [
+      1.8,
+      0.2,
+      1.0
+     ],
+     "farbe": "#9fe0ff",
+     "radius": 5,
+     "hoehe": 0.5,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.6,
+       0.8,
+       6.6
+      ],
+      "blick": [
+       2.2,
+       1.5,
+       0.4
+      ],
+      "pos_ende": [
+       1.0,
+       0.9,
+       6.8
+      ],
+      "blick_ende": [
+       0.8,
+       1.3,
+       1
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "von": "S55.ende+2.95",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "fluss": {
+     "pos": [
+      0.8,
+      0,
+      0.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    },
+    "pilger": {
+     "pos": [
+      -0.6,
+      0,
+      1.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "pilger.hand_rechts",
+     "laenge": 2.1,
+     "dicke": 1.2,
+     "gluehen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "gegenstemmen",
+     "von": "S55.ende+3.0",
+     "dauer": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "CALM DOWN. NOODLES?",
+     "von": "S55.ende+2.98",
+     "bis": "S56+0.1",
+     "bild_y": 0.13,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       6.0
+      ],
+      "blick": [
+       0.1,
+       1.35,
+       1
+      ],
+      "fov": 45,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "thronwache",
+   "von": "S56+0.14",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "thron"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "fluss_g": {
+     "pos": [
+      0.2,
+      0,
+      1.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "fluss_g",
+     "was": "melden",
+     "von": "S56~guard-0.1",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "ALSO FIRED",
+     "von": "S56~throne-0.1",
+     "bis": 130.97,
+     "text2": "REASON: BROKE ONE CUP",
+     "bild_y": 0.13,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       6.4
+      ],
+      "blick": [
+       0.1,
+       1.45,
+       1.6
+      ],
+      "fov": 45,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drache",
+   "von": "S57-0.14",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "schimmel": {
+     "pos": [
+      1.9,
+      0,
+      2.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 70
+    },
+    "pilger": {
+     "pos": [
+      -0.8,
+      0,
+      1.4
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "flussdrache",
+     "pos": [
+      5.8,
+      -3.4,
+      0.4
+     ],
+     "richtung": -55,
+     "offen": 0.1,
+     "hoehe": 2.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "schimmel",
+     "was": "sofort_weg",
+     "von": "S57~horse",
+     "dauer": 0.05
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "dr",
+     "von": "S57-0.1",
+     "dauer": 0.5,
+     "nach": [
+      5.4,
+      -0.4,
+      0.6
+     ],
+     "ausrichten": false,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "dr",
+     "von": "S57~ate-0.1",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "dr",
+     "von": "S57~our",
+     "dauer": 0.35,
+     "nach": [
+      3.0,
+      -1.7,
+      1.9
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "dr",
+     "von": "S57~horse+0.02",
+     "dauer": 0.2,
+     "weit": 0.98,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "platsch",
+     "von": "S57-0.05",
+     "dauer": 0.9,
+     "pos": [
+      5.4,
+      -0.2,
+      0.6
+     ],
+     "anzahl": 44,
+     "staerke": 1.8
+    },
+    {
+     "typ": "puff",
+     "von": "S57~horse",
+     "dauer": 0.5,
+     "pos": [
+      2.2,
+      1.0,
+      2.2
+     ],
+     "anzahl": 10,
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       1.4,
+       10.2
+      ],
+      "blick": [
+       2.6,
+       1.9,
+       1
+      ],
+      "pos_ende": [
+       1.2,
+       1.3,
+       8.0
+      ],
+      "blick_ende": [
+       2.6,
+       1.7,
+       1.4
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "jetztpferd",
+   "von": "S58-0.14",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "weiss": {
+     "pos": [
+      0.5,
+      0,
+      1.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -25
+    },
+    "pilger": {
+     "pos": [
+      -1.0,
+      0,
+      1.8
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "flussdrache",
+     "pos": [
+      0.9,
+      -0.6,
+      0.8
+     ],
+     "richtung": -10,
+     "offen": 0.1,
+     "hoehe": 2.4,
+     "bis": "S58~he+0.05"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "weiss",
+     "was": "sofort_weg",
+     "von": "S58-0.14",
+     "dauer": 0.05
+    },
+    {
+     "wer": "weiss",
+     "was": "sofort_da",
+     "von": "S58~he+0.05",
+     "dauer": 0.05
+    },
+    {
+     "wer": "pilger",
+     "was": "arme_verschraenken",
+     "von": "S58~he",
+     "dauer": 1.4,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S58~he+0.02",
+     "dauer": 0.6,
+     "pos": [
+      0.6,
+      1.2,
+      1.4
+     ],
+     "anzahl": 16,
+     "staerke": 1.1
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "NEW JOB: HORSE",
+     "von": "S58~horse-0.2",
+     "bis": "S59-0.2",
+     "text2": "SALARY: GRASS",
+     "bild_y": 0.13,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       1.4
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "feuer",
+   "von": "S59-0.14",
+   "ort": {
+    "name": "wald",
+    "pilze": false
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "moench": {
+     "pos": [
+      -1.05,
+      0,
+      -0.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 12,
+     "haltung": "sitzen"
+    },
+    "schwein": {
+     "pos": [
+      1.35,
+      0,
+      0.1
+     ],
+     "ausdruck": "lecker",
+     "richtung": -22,
+     "haltung": "sitzen"
+    },
+    "fluss": {
+     "pos": [
+      0.25,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "pilger": {
+     "pos": [
+      -1.75,
+      0,
+      1.4
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 55,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lf",
+     "typ": "lagerfeuer",
+     "pos": [
+      0,
+      0,
+      1.3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "umschauen",
+     "von": "S59~looked-0.1",
+     "dauer": 1.4,
+     "ausdruck": "nachdenklich"
+    },
+    {
+     "wer": "pilger",
+     "ausdruck": "idee",
+     "von": "S59~got"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.9,
+       8.2
+      ],
+      "blick": [
+       -0.1,
+       1.0,
+       0.4
+      ],
+      "pos_ende": [
+       0.3,
+       1.5,
+       6.8
+      ],
+      "blick_ende": [
+       -0.15,
+       0.95,
+       0.4
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinehelden",
+   "von": "S60-0.12",
+   "ort": {
+    "name": "wald",
+    "pilze": false
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "moench": {
+     "pos": [
+      -1.05,
+      0,
+      -0.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 12,
+     "haltung": "sitzen"
+    },
+    "schwein": {
+     "pos": [
+      1.35,
+      0,
+      0.1
+     ],
+     "ausdruck": "lecker",
+     "richtung": -22,
+     "haltung": "sitzen"
+    },
+    "fluss": {
+     "pos": [
+      0.25,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lf",
+     "typ": "lagerfeuer",
+     "pos": [
+      0,
+      0,
+      1.3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "schwein",
+     "was": "schulterzucken",
+     "von": "S60-0.05",
+     "dauer": 1.0
+    },
+    {
+     "wer": "fluss",
+     "was": "kopfschuetteln",
+     "von": "S60~heroes-0.2",
+     "dauer": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.2,
+       5.4
+      ],
+      "blick": [
+       0.2,
+       1.05,
+       -0.2
+      ],
+      "fov": 46,
+      "bewegung": "fahrt_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weggeworfen",
+   "von": "S61-0.14",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "meer",
+    "tiefe": 30
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "gold": {
+     "pos": [
+      -0.9,
+      13,
+      0
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "schwein_g": {
+     "pos": [
+      0.8,
+      15,
+      -0.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "fluss_g": {
+     "pos": [
+      0.1,
+      17.4,
+      -1.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "landen",
+     "von": "S61-0.12",
+     "dauer": 2.2,
+     "ziel": [
+      -0.9,
+      0,
+      0
+     ],
+     "hoehe": -1
+    },
+    {
+     "wer": "schwein_g",
+     "was": "landen",
+     "von": "S61-0.12",
+     "dauer": 2.4,
+     "ziel": [
+      0.8,
+      0,
+      -0.6
+     ],
+     "hoehe": -1
+    },
+    {
+     "wer": "fluss_g",
+     "was": "landen",
+     "von": "S61-0.12",
+     "dauer": 2.6,
+     "ziel": [
+      0.1,
+      0,
+      -1.4
+     ],
+     "hoehe": -1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S61-0.1",
+     "dauer": 2.2,
+     "farbe": "#ffffff",
+     "anzahl": 60,
+     "innen": 0.6,
+     "deckkraft": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THROWN AWAY",
+     "von": "S61~thrown-0.05",
+     "bis": "S62-0.2",
+     "bild_y": 0.13,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       9.0,
+       9.0
+      ],
+      "blick": [
+       0,
+       11.5,
+       -0.5
+      ],
+      "pos_ende": [
+       0.2,
+       2.6,
+       9.0
+      ],
+      "blick_ende": [
+       0,
+       3.6,
+       -0.5
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "jedereinzelne",
+   "von": "S62-0.14",
+   "ort": {
+    "name": "wald",
+    "pilze": false
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "moench": {
+     "pos": [
+      -1.05,
+      0,
+      -0.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 12,
+     "haltung": "sitzen"
+    },
+    "schwein": {
+     "pos": [
+      1.35,
+      0,
+      0.1
+     ],
+     "ausdruck": "lecker",
+     "richtung": -22,
+     "haltung": "sitzen"
+    },
+    "fluss": {
+     "pos": [
+      0.25,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "pilger": {
+     "pos": [
+      -1.75,
+      0,
+      1.4
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 40,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lf",
+     "typ": "lagerfeuer",
+     "pos": [
+      0,
+      0,
+      1.3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "moench",
+     "was": "nicken",
+     "von": "S62~come",
+     "dauer": 1.2,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "pilger",
+     "ausdruck": "den_traenen_nah",
+     "von": "S62~single"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S62~come",
+     "dauer": 2.2,
+     "pos": [
+      -1.0,
+      1.4,
+      0
+     ],
+     "anzahl": 70,
+     "radius": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.2,
+       4.4
+      ],
+      "blick": [
+       -1.0,
+       1.05,
+       -0.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S62~single-0.05",
+     "kamera": {
+      "pos": [
+       -1.2,
+       1.1,
+       4.3
+      ],
+      "blick": [
+       -1.65,
+       0.95,
+       1.4
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S62.ende+0.15",
+     "kamera": {
+      "pos": [
+       0.3,
+       2.6,
+       9.0
+      ],
+      "blick": [
+       -0.1,
+       1.2,
+       0.4
+      ],
+      "fov": 48,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaf",
+   "von": "S63-0.14",
+   "ort": {
+    "name": "wald",
+    "pilze": false
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      0,
+      0,
+      1.9
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lf",
+     "typ": "lagerfeuer",
+     "pos": [
+      -1.1,
+      0,
+      3.1
+     ],
+     "staerke": 0.45,
+     "licht": 0.4,
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "zzz",
+     "von": "S63~slept-0.1",
+     "bis": "S64-0.2",
+     "bild_y": 0.14,
+     "breite": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       1.7,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.6
+      ],
+      "pos_ende": [
+       0.2,
+       1.15,
+       5.2
+      ],
+      "blick_ende": [
+       0,
+       0.95,
+       1.9
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoeren",
+   "von": "S64-0.14",
+   "ort": {
+    "name": "wald",
+    "pilze": false
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "falsch": {
+     "pos": [
+      0.62,
+      0,
+      -0.2
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      0.62,
+      1.34,
+      0.28
+     ],
+     "farbe": "#b05cff",
+     "abstand": 0.24,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "ausdruck": "angst",
+     "von": "S64~right"
+    },
+    {
+     "wer": "pilger",
+     "ausdruck": "kinnlade",
+     "von": "S64~dark"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S64~behind",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchten",
+     "von": "S64~behind",
+     "dauer": 1.42,
+     "pos": [
+      0.62,
+      1.4,
+      1.0
+     ],
+     "farbe": "#8a5cff",
+     "staerke": 0.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.05,
+       5.0
+      ],
+      "blick": [
+       0.1,
+       0.98,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S64~behind-0.05",
+     "kamera": {
+      "pos": [
+       0.2,
+       1.15,
+       5.4
+      ],
+      "blick": [
+       0.28,
+       1.08,
+       1.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S65-0.12",
+   "ort": {
+    "name": "wald",
+    "pilze": false
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      -0.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "falsch": {
+     "pos": [
+      0.5,
+      0,
+      0.7
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "notiz": "Schluss: Hinter ihm steht jemand, der genauso aussieht – sechs Ohren (Teil 5: There Are Two of Me).",
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "waldbaum",
+     "pos": [
+      1.55,
+      0,
+      0.1
+     ]
+    },
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      0.5,
+      1.33,
+      1.16
+     ],
+     "farbe": "#b05cff",
+     "abstand": 0.24,
+     "offen": 1
+    },
+    {
+     "id": "k1",
+     "typ": "kratzspuren",
+     "pos": [
+      1.42,
+      1.35,
+      0.62
+     ],
+     "glut": "#a05cff"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "falsch",
+     "was": "winken",
+     "von": "S65-0.05",
+     "dauer": 2.0,
+     "hand": "links",
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "pilger",
+     "was": "zittern",
+     "von": "S65-0.05",
+     "dauer": 3.0,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "k1",
+     "von": "S65-0.02",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchten",
+     "von": "S65-0.05",
+     "dauer": 4.6,
+     "pos": [
+      0.5,
+      1.3,
+      1.9
+     ],
+     "farbe": "#8a5cff",
+     "staerke": 0.32
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPOT THE FAKE",
+     "von": "S65.ende+0.4",
+     "bis": "S65.ende+2.6",
+     "bild_y": 0.13,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.2,
+       5.6
+      ],
+      "blick": [
+       0.1,
+       1.1,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S65.ende+0.1",
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       4.2
+      ],
+      "blick": [
+       0.4,
+       1.3,
+       0.7
+      ],
+      "pos_ende": [
+       0.42,
+       1.34,
+       2.6
+      ],
+      "blick_ende": [
+       0.5,
+       1.32,
+       0.7
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

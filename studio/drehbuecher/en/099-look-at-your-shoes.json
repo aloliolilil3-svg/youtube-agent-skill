@@ -190,8 +190,8 @@
      "id": "torte",
      "typ": "kuchen",
      "pos": [
-      -0.38,
-      1.5,
+      -0.5,
+      1.8,
       0.9
      ],
      "groesse": 0.62
@@ -207,7 +207,7 @@
      "geste": "offene_haende",
      "moment": 0.4,
      "hoehe": 0.5,
-     "kippen": 40
+     "kippen": 52
     }
    ],
    "effekte": [
@@ -229,9 +229,9 @@
      "von": 0,
      "dauer": 0.34,
      "nach": [
-      -0.3,
-      1.62,
-      1.3
+      -0.42,
+      1.85,
+      1.2
      ],
      "ausrichten": false,
      "wackeln": 0.4
@@ -443,7 +443,7 @@
    ]
   },
   {
-   "id": "leben",
+   "id": "leben1",
    "von": "S05-0.12",
    "ort": {
     "name": "strasse_vorstadt"
@@ -452,50 +452,20 @@
    "figuren": {
     "baby": {
      "pos": [
-      -1.5,
-      0,
-      0.2
-     ],
-     "ausdruck": "verwirrt",
-     "richtung": 12
-    },
-    "kid": {
-     "pos": [
       0,
       0,
       0.2
      ],
      "ausdruck": "verwirrt",
      "richtung": 0
-    },
-    "opa": {
-     "pos": [
-      1.5,
-      0,
-      0.2
-     ],
-     "ausdruck": "verwirrt",
-     "richtung": -12
     }
    },
    "aktionen": [
     {
      "wer": "baby",
      "was": "kopf_kratzen",
-     "von": "S05-0.1",
-     "dauer": 1.2
-    },
-    {
-     "wer": "kid",
-     "was": "kopf_kratzen",
-     "von": "S05~tying",
-     "dauer": 1.2
-    },
-    {
-     "wer": "opa",
-     "was": "kopf_kratzen",
-     "von": "S05~whole-0.1",
-     "dauer": 1.2
+     "von": "S05-0.12",
+     "dauer": 1.0
     }
    ],
    "effekte": [
@@ -504,23 +474,7 @@
      "stil": "label",
      "text": "AGE 3",
      "von": "S05-0.1",
-     "bis": "S05~tying-0.03",
-     "bild_y": 0.71
-    },
-    {
-     "typ": "meme",
-     "stil": "label",
-     "text": "AGE 15",
-     "von": "S05~tying+0.23",
-     "bis": "S05~whole-0.27",
-     "bild_y": 0.71
-    },
-    {
-     "typ": "meme",
-     "stil": "label",
-     "text": "AGE 85",
-     "von": "S05~whole",
-     "bis": "S06-0.24",
+     "bis": "S05~tying-0.08",
      "bild_y": 0.71
     }
    ],
@@ -528,25 +482,63 @@
     {
      "kamera": {
       "pos": [
-       -1.45,
+       0.05,
        0.95,
        3.0
       ],
       "blick": [
-       -1.5,
+       0,
        0.55,
        0.2
       ],
       "fov": 42,
       "bewegung": "leicht_ran"
      }
-    },
+    }
+   ]
+  },
+  {
+   "id": "leben2",
+   "von": "S05~tying-0.05",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "tag",
+   "figuren": {
+    "kid": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
     {
+     "wer": "kid",
+     "was": "kopf_kratzen",
      "von": "S05~tying-0.05",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGE 15",
+     "von": "S05~tying+0.2",
+     "bis": "S05~whole-0.1",
+     "bild_y": 0.71
+    }
+   ],
+   "einstellungen": [
+    {
      "kamera": {
       "pos": [
-       0,
-       1.15,
+       0.05,
+       1.2,
        4.0
       ],
       "blick": [
@@ -557,17 +549,55 @@
       "fov": 42,
       "bewegung": "leicht_ran"
      }
-    },
+    }
+   ]
+  },
+  {
+   "id": "leben3",
+   "von": "S05~whole-0.05",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "tag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
     {
+     "wer": "opa",
+     "was": "kopf_kratzen",
      "von": "S05~whole-0.05",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGE 85",
+     "von": "S05~whole+0.18",
+     "bis": "S06-0.2",
+     "bild_y": 0.71
+    }
+   ],
+   "einstellungen": [
+    {
      "kamera": {
       "pos": [
-       1.45,
+       0.05,
        1.2,
        4.0
       ],
       "blick": [
-       1.5,
+       0,
        0.8,
        0.2
       ],
@@ -743,11 +773,11 @@
      "typ": "lebens_rahmen",
      "pos": [
       -0.45,
-      1.2,
+      1.32,
       0.75
      ],
      "breite": 1.1,
-     "hoehe": 1.0,
+     "hoehe": 0.8,
      "text": "GRANNY KNOT"
     }
    ],
@@ -1460,8 +1490,8 @@
      "von": "S17~pull-0.05",
      "dauer": 0.3,
      "nach": [
-      -0.95,
-      1.3,
+      -0.78,
+      1.28,
       0.35
      ],
      "ausrichten": false
@@ -1472,8 +1502,8 @@
      "von": "S17~pull-0.05",
      "dauer": 0.3,
      "nach": [
-      0.95,
-      1.3,
+      0.78,
+      1.28,
       0.35
      ],
      "ausrichten": false
@@ -1675,15 +1705,15 @@
      "kamera": {
       "pos": [
        0,
-       1.35,
-       3.3
+       1.4,
+       4.6
       ],
       "blick": [
        0,
        0.8,
        0.1
       ],
-      "fov": 38,
+      "fov": 40,
       "bewegung": "leicht_ran"
      }
     }
@@ -1933,8 +1963,8 @@
       0.14,
       -0.2
      ],
-     "breite": 0.5,
-     "hoehe": 0.34,
+     "breite": 0.62,
+     "hoehe": 0.5,
      "text": "GRANNY"
     },
     {
@@ -1945,8 +1975,8 @@
       0.14,
       -0.2
      ],
-     "breite": 0.5,
-     "hoehe": 0.34,
+     "breite": 0.62,
+     "hoehe": 0.5,
      "text": "GRANNY"
     }
    ],
@@ -2225,8 +2255,8 @@
      "id": "torte",
      "typ": "kuchen",
      "pos": [
-      -0.38,
-      1.5,
+      -0.5,
+      1.8,
       0.9
      ],
      "groesse": 0.62
@@ -2242,7 +2272,7 @@
      "geste": "offene_haende",
      "moment": 0.4,
      "hoehe": 0.5,
-     "kippen": 40
+     "kippen": 52
     }
    ],
    "effekte": [
