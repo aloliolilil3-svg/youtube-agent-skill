@@ -19,8 +19,10 @@ Benutzung:
   FORMAT.md, Abschnitt 6: Schrift Lilita One (studio/fonts/, OFL), Großbuchstaben 64 px hoch,
   Wortmitte bei 58 % der Bildhöhe, weiß mit 4 px schwarzem Rand und weichem Schatten 5 px nach
   unten, ohne Satzzeichen und ohne Animation, längere Wörter werden schmaler. Jedes Wort beginnt
-  an seiner Stelle im Satz (anteilig nach der Position im Satztext, wie die Wort-Anker der
-  Engine), bleibt in Pausen stehen und verschwindet, wenn die Erzählung endet.
+  zur gemessenen Zeit, wenn die Zeiten-Datei „woerter“ hat (python3 studio/wortzeiten.py, für die
+  englische Stimme), sonst an seiner Stelle im Satz (anteilig nach der Position im Satztext) –
+  beides wie die Wort-Anker der Engine –, bleibt in Pausen stehen und verschwindet, wenn die
+  Erzählung endet.
 
 - Gameplay (--gameplay): eine Datei oder ein Ordner mit .mp4/.mov/.mkv/.webm (holen mit
   python3 studio/fetch_gameplay.py). Ein zufälliger Abschnitt wird gewählt,
@@ -343,17 +345,39 @@ def caption_word(token: str) -> str:
     return kept[start:end + 1].replace("'", "\u2019")
 
 
+def measured_word_starts(sentence: dict) -> list[float] | None:
+    """Gemessene Wortanfänge eines Satzes („woerter“ von studio/wortzeiten.py: ein {"wort", "start"} je Wort des
+    Satztexts, im Satz, in Reihenfolge) – None, wenn sie fehlen oder nicht passen (dann gilt die Schätzung)."""
+    items = sentence.get("woerter")
+    words = re.findall(r"\S+", str(sentence.get("text") or ""))
+    if not isinstance(items, list) or len(items) != len(words):
+        return None
+    starts = []
+    for item, word in zip(items, words):
+        t = item.get("start") if isinstance(item, dict) else None
+        if (not isinstance(t, (int, float)) or isinstance(t, bool) or not math.isfinite(t)
+                or item.get("wort") != word):
+            return None
+        starts.append(float(t))
+    a, b = sentence.get("start"), sentence.get("ende")
+    if not all(a - 0.001 <= t <= b + 0.001 for t in starts) or any(y < x - 0.001 for x, y in zip(starts, starts[1:])):
+        return None
+    return starts
+
+
 def caption_words(timings: dict) -> list[tuple[float, float, str]]:
-    """(von, bis, Wort) für jedes Wort. Ein Wort beginnt anteilig nach seiner Position im Satztext (wie die
-    Wort-Anker „S03~wort“ der Engine), nie nach dem Satzende, und bleibt stehen, bis das nächste Wort
-    beginnt – auch über Satzpausen. Das letzte verschwindet, wenn die Erzählung endet."""
+    """(von, bis, Wort) für jedes Wort. Ein Wort beginnt zur gemessenen Zeit („woerter“ in der Zeiten-Datei, von
+    studio/wortzeiten.py), sonst anteilig nach seiner Position im Satztext – beides wie die Wort-Anker
+    „S03~wort“ der Engine –, nie nach dem Satzende, und bleibt stehen, bis das nächste Wort beginnt – auch über
+    Satzpausen. Das letzte verschwindet, wenn die Erzählung endet."""
     starts = []
     for sentence in timings["saetze"]:
         text, a, b = sentence["text"], sentence["start"], sentence["ende"]
-        for m in re.finditer(r"\S+", text):
+        measured = measured_word_starts(sentence)
+        for k, m in enumerate(re.finditer(r"\S+", text)):
             word = caption_word(m.group())
             if word:
-                starts.append((a + (b - a) * m.start() / len(text), word))
+                starts.append((measured[k] if measured else a + (b - a) * m.start() / len(text), word))
     end = max((x["ende"] for x in timings["saetze"]), default=0.0)
     out = []
     for i, (t, word) in enumerate(starts):
@@ -443,6 +467,9 @@ def timings_problems(data) -> list[str]:
             problems.append(f"{where}: „nr“ ist {item['nr']}, erwartet {i}.")
         if total is not None and b > total + 0.05:
             problems.append(f"{where}: endet ({b} s) nach „dauer“ ({total} s).")
+        if "woerter" in item and isinstance(item.get("text"), str) and measured_word_starts(item) is None:
+            problems.append(f"{where}: „woerter“ passt nicht zum Satz (je Wort des Texts ein {{\"wort\", \"start\"}}, "
+                            "im Satz, in Reihenfolge) – python3 studio/wortzeiten.py neu ausführen.")
         before = b
     return problems
 

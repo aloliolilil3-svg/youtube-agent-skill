@@ -381,6 +381,34 @@ class WordCaptionTest(unittest.TestCase):
                              {"nr": 3, "text": "Drei zwei.", "start": 0.9, "ende": 1.5}], "dauer": 1.6}
         self.assertEqual([w for _, _, w in make_video.caption_words(silent)], ["Eins", "Drei", "zwei"])
 
+    def test_measured_word_times(self):
+        """„woerter“ (studio/wortzeiten.py): Untertitel zur gemessenen Zeit – wie die Wort-Anker der Engine."""
+        sentence = {"nr": 1, "text": "In this town, – everything comes alive!", "start": 0.03, "ende": 3.0,
+                    "woerter": [{"wort": "In", "start": 0.03}, {"wort": "this", "start": 0.14},
+                                {"wort": "town,", "start": 0.3}, {"wort": "–", "start": 0.6},
+                                {"wort": "everything", "start": 0.82}, {"wort": "comes", "start": 1.58},
+                                {"wort": "alive!", "start": 1.84}]}
+        timings = {"saetze": [sentence], "dauer": 3.1}
+        self.assertEqual(make_video.timings_problems(timings), [])
+        words = make_video.caption_words(timings)
+        self.assertEqual([w for _, _, w in words], ["In", "this", "town", "everything", "comes", "alive"])  # „–“ fehlt
+        self.assertEqual([a for a, _, _ in words], [0.03, 0.14, 0.3, 0.82, 1.58, 1.84])
+        self.assertEqual(words[2][1], 0.82)  # „town“ bleibt bis zum nächsten Wort, über den Strich hinweg
+        self.assertEqual(words[-1][1], 3.0)
+        estimated = make_video.caption_words({"saetze": [{k: v for k, v in sentence.items() if k != "woerter"}],
+                                              "dauer": 3.1})
+        self.assertGreater(estimated[4][0] - 1.58, 0.2)  # ohne „woerter“: Schätzung nach Position im Satz
+        for broken in (sentence["woerter"][1:],                                                 # ein Wort fehlt
+                       [dict(w, start=0.5) if w["wort"] == "comes" else w for w in sentence["woerter"]],  # Reihenfolge
+                       [dict(w, start=3.4) if w["wort"] == "alive!" else w for w in sentence["woerter"]],  # nach Satzende
+                       [dict(w, wort="goes") if w["wort"] == "comes" else w for w in sentence["woerter"]],  # anderes Wort
+                       [dict(w, start=True) if w["wort"] == "In" else w for w in sentence["woerter"]], "quatsch"):
+            with self.subTest(broken=str(broken)[:60]):
+                bad = {"saetze": [dict(sentence, woerter=broken)], "dauer": 3.1}
+                self.assertIsNone(make_video.measured_word_starts(bad["saetze"][0]))
+                self.assertIn("„woerter“ passt nicht zum Satz", " ".join(make_video.timings_problems(bad)))
+                self.assertEqual(make_video.caption_words(bad), estimated)
+
     def test_ass_file(self):
         font = make_video.read_font()
         long_word = {"saetze": [{"nr": 1, "text": "Geburtstagsüberraschungsparty kurz", "start": 0.0, "ende": 2.0}],

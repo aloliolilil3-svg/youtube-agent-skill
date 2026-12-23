@@ -46,6 +46,10 @@ das Feld "aussprache" haben, z. B. {"Jack": "Dschäck"} (Wort wie im Text → Sc
 Stimme; ganzes Wort, auch mit Genitiv-s: „Jacks“ → „Dschäcks“, „Jacke“ bleibt). Untertitel und
 Satzzeiten behalten das Wort aus dem Text.
 
+Längere Stille nach einzelnen Sätzen (Halt vor einer Enthüllung): Feld "pausen" der Geschichte, z. B.
+{"15": 1.0} = nach Satz 15 genau 1,0 s Stille statt der Satzpause (Satz 1 bis vorletzter, 0–3 s; gilt für alle
+Stimmen außer Google ohne --zeiten). Die Satzzeiten danach rücken mit. Ohne das Feld bleibt alles wie bisher.
+
 Lizenzen: Piper (GPL-3.0) wird nur installiert und ausgeführt, nicht mit diesem Repository
 verteilt. Stimme thorsten-medium: Datensatz CC0 und Basismodell (rdh) CC0 laut Model-Card –
 bewusst nicht thorsten-high, das auf einem nicht frei lizenzierten englischen Modell aufbaut.
@@ -128,6 +132,7 @@ PIPER_FILES = {  # Datei: (Bytes, SHA-256)
     PIPER_VOICE + ".onnx": (63221984, "fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f"),
 }
 MAX_AUSSPRACHE = 20   # Einträge im Feld "aussprache" einer Geschichte (Namen, die die Stimme falsch spricht)
+MAX_EXTRA_PAUSE = 3.0  # längste Stille nach einem einzelnen Satz (Feld "pausen" einer Geschichte)
 DEFAULT_PAUSE = 0.4   # Satzpause ohne "satzpause" in config.json (FORMAT.md: 0,35–0,45 s, Beispiel 0,40 s)
 MAX_PAUSE = 2.0       # größere Satzpausen sind sicher ein Tippfehler
 INNER_SILENCE = 0.0   # teilt Piper einen unserer Sätze selbst (z. B. „„Ja!“ sagt sie.“): natürliche Ränder ≈ 0,4 s
@@ -421,6 +426,43 @@ def aussprache_lesen(story: object) -> dict[str, str]:
                              f"z. B. {AUSSPRACHE_BEISPIEL}).")
         ergebnis[wort] = laut
     return ergebnis
+
+
+PAUSEN_BEISPIEL = '"pausen": {"15": 1.0}'
+
+
+def pausen_lesen(story: object, anzahl: int) -> dict[int, float]:
+    """Feld "pausen" der Geschichte, z. B. {"15": 1.0}: nach Satz 15 genau 1,0 s Stille statt der Satzpause (Halt vor
+    einer Enthüllung). Schlüssel = Nummer des Satzes (1 bis vorletzter, auch "S15"), Wert = Sekunden (0–3). anzahl =
+    Sätze der Geschichte. Fehlt das Feld: {} – alles wie bisher. Falsche Form: ValueError mit deutscher Meldung."""
+    wert = story.get("pausen") if isinstance(story, dict) else None
+    if wert is None:
+        return {}
+    if not isinstance(wert, dict) or not wert:
+        raise ValueError(f"Das Feld „pausen“ muss so aussehen: {PAUSEN_BEISPIEL} (Nummer des Satzes → Sekunden Stille "
+                         "nach diesem Satz, statt der Satzpause).")
+    ergebnis: dict[int, float] = {}
+    for schluessel, sekunden in wert.items():
+        m = re.fullmatch(r"[Ss]?0*(\d{1,3})", str(schluessel).strip())
+        nr = int(m.group(1)) if m else 0
+        if not 1 <= nr < anzahl:
+            raise ValueError(f"„pausen“: Satz {json.dumps(schluessel, ensure_ascii=False)} geht nicht – die Geschichte "
+                             f"hat {anzahl} Sätze; erlaubt sind 1 bis {anzahl - 1} (nach dem letzten Satz gibt es keine "
+                             f"Pause), z. B. {PAUSEN_BEISPIEL}.")
+        if (isinstance(sekunden, bool) or not isinstance(sekunden, (int, float)) or not math.isfinite(sekunden)
+                or not 0 <= sekunden <= MAX_EXTRA_PAUSE):
+            raise ValueError(f"„pausen“: {json.dumps({schluessel: sekunden}, ensure_ascii=False)} geht nicht – die "
+                             f"Stille nach einem Satz muss 0 bis {MAX_EXTRA_PAUSE:g} Sekunden lang sein.")
+        if nr in ergebnis:
+            raise ValueError(f"„pausen“: Satz {nr} steht doppelt drin.")
+        ergebnis[nr] = float(sekunden)
+    return dict(sorted(ergebnis.items()))
+
+
+def pausen_text(pausen: dict[int, float], pause: float) -> str:
+    """Kurze Meldung für die Ausgabe, z. B. „Extra-Pause nach Satz 15: 1.00 s (sonst 0.40 s)“."""
+    teile = ", ".join(f"nach Satz {nr}: {sek:.2f} s" for nr, sek in pausen.items())
+    return f"Extra-Pause {teile} (sonst {pause:.2f} s)"
 
 
 def aussprechen(text: str, aussprache: dict[str, str] | None) -> str:
@@ -840,36 +882,44 @@ def speech_bounds(pcm: bytes) -> tuple[int, int] | None:
     return first, last + 1
 
 
-def assemble(chunks: list, sample_rate: int, pause: float) -> tuple[bytes, list[tuple[int, int]]]:
+def assemble(chunks: list, sample_rate: int, pause: float,
+             pausen: dict[int, float] | None = None) -> tuple[bytes, list[tuple[int, int]]]:
     """Setzt die Sätze (16 Bit, mono, je bytes oder None) zusammen.
 
     Vor dem ersten hörbaren Laut eines Satzes bleiben LEAD, nach dem letzten TRAIL Sekunden Stille; zwischen
     dem letzten Laut eines Satzes und dem ersten des nächsten liegen genau `pause` Sekunden (mindestens
-    LEAD + TRAIL). Gibt das Audio und je Satz (Anfang, Ende) in Abtastwerten zurück; ein stummer oder
-    leerer Satz bekommt die Länge 0 an der Stelle, an der der vorige endet.
+    LEAD + TRAIL). `pausen` (Feld "pausen" der Geschichte, z. B. {15: 1.0}): nach diesen Sätzen (Nummer ab 1)
+    stattdessen so viele Sekunden; die Satzzeiten danach rücken mit. Ist ein solcher Satz stumm, gilt seine Pause
+    vor dem nächsten hörbaren Satz. Gibt das Audio und je Satz (Anfang, Ende) in Abtastwerten zurück; ein stummer
+    oder leerer Satz bekommt die Länge 0 an der Stelle, an der der vorige endet.
     """
     lead, trail, gap = round(LEAD * sample_rate), round(TRAIL * sample_rate), round(pause * sample_rate)
+    extra = {nr: round(sek * sample_rate) for nr, sek in (pausen or {}).items()}
     fade = round(FADE * sample_rate)
     out = bytearray()
     spans: list[tuple[int, int]] = []
     last_end = None
-    for pcm in chunks:
+    want = gap  # Stille vor dem nächsten hörbaren Satz
+    for nr, pcm in enumerate(chunks, 1):
         bounds = speech_bounds(pcm) if pcm else None
         if bounds is None:
             at = last_end if last_end is not None else 0
             spans.append((at, at))
+            if last_end is not None and nr in extra:
+                want = max(want, extra[nr])
             continue
         on, off = bounds
         total = len(pcm) // 2
         begin, stop = max(0, on - lead), min(total, off + trail)
         if last_end is not None:
             have = len(out) // 2 - last_end + (on - begin)  # Stille, die schon da ist
-            out += bytes(2 * max(0, gap - have))
+            out += bytes(2 * max(0, want - have))
         start = len(out) // 2 + (on - begin)
         out += _faded(pcm[2 * begin:2 * stop], min(fade, on - begin) if begin > 0 else 0,
                       min(fade, stop - off) if stop < total else 0)
         last_end = start + (off - on)
         spans.append((start, last_end))
+        want = extra.get(nr, gap)
     return bytes(out), spans
 
 
@@ -953,12 +1003,13 @@ def synth_google(sentences: list[str], voice: str, rate: float) -> tuple[list[by
 
 def make_voice(sentences: list[tuple[str, str]], out: Path, *, engine: str = "piper", rate: float = 1.1,
                voice: str = DEFAULT_VOICE, pause: float | None = None, einstellung: dict | None = None,
-               namen: list[str] | None = None) -> dict:
+               namen: list[str] | None = None, pausen: dict[int, float] | None = None) -> dict:
     """Spricht die Sätze (Text, Sprechtext) einzeln, setzt sie mit der Satzpause zusammen, gleicht die Lautheit
     an und speichert out (MP3, bei .wav WAV). Gibt die Satzzeiten zurück, gemessen am fertigen Audio:
     {"saetze": [{"nr", "text", "start", "ende"}], "dauer"} – dauer = Länge von out (wie make_video.py).
     Englisch: engine "chatterbox" (einstellung = "stimme_en", namen = Namen für die Prüfung) oder "kokoro"
-    (voice = Kokoro-Stimme, rate = Tempo)."""
+    (voice = Kokoro-Stimme, rate = Tempo). pausen = längere Stille nach einzelnen Sätzen ({Satznummer: s},
+    Feld "pausen" der Geschichte; ohne: überall die Satzpause)."""
     for tool in ("ffmpeg", "ffprobe"):
         if not shutil.which(tool):
             raise PiperError(f"{tool} ist nicht installiert (z. B. apt-get install -y ffmpeg); die Stimme braucht "
@@ -979,7 +1030,7 @@ def make_voice(sentences: list[tuple[str, str]], out: Path, *, engine: str = "pi
     if len(pcm) != len(todo):
         raise PiperError(f"Die Stimme hat {len(pcm)} statt {len(todo)} Sätze geliefert.")
     chunks = iter(pcm)
-    audio, spans = assemble([next(chunks) if said else None for said in spoken], sample_rate, pause)
+    audio, spans = assemble([next(chunks) if said else None for said in spoken], sample_rate, pause, pausen)
     if not audio:
         raise PiperError("Die Stimme hat nur Stille erzeugt.")
     with tempfile.TemporaryDirectory(prefix="tts-stimme-") as tmp:
@@ -1134,11 +1185,13 @@ def max_seconds_setting(path: Path | None = None) -> float:
     return float(value) if ok else 59.0
 
 
-def en_dauer_schaetzung(text: str, pause: float) -> tuple[float, int, int]:
-    """(geschätzte Sprechdauer in s, Wörter, Sätze) – Faustregel: Wörter ÷ 3,3 + Satzpause je Satzwechsel."""
+def en_dauer_schaetzung(text: str, pause: float, pausen: dict[int, float] | None = None) -> tuple[float, int, int]:
+    """(geschätzte Sprechdauer in s, Wörter, Sätze) – Faustregel: Wörter ÷ 3,3 + Satzpause je Satzwechsel
+    (mit „pausen“ der Geschichte: deren Länge statt der Satzpause)."""
     words = len(re.findall(r"[^\W_][\w'’-]*", text))
     count = len(split_sentences(text))
-    return words / EN_WORTE_PRO_S + pause * max(0, count - 1), words, count
+    extra = sum(sek - pause for sek in (pausen or {}).values())
+    return words / EN_WORTE_PRO_S + pause * max(0, count - 1) + extra, words, count
 
 
 def en_label(engine: str, voice: str, speed: float, einstellung: dict) -> str:
@@ -1880,21 +1933,28 @@ def main_en(a, story: dict, text: str, aussprache: dict[str, str]) -> None:
               file=sys.stderr)
     if not any(said for _, said in sentences):
         fail(f"Story {a.story} hat keinen Sprechtext im Feld „text“.")
+    try:
+        pausen = pausen_lesen(story, len(sentences))  # z. B. {15: 1.0} – längere Stille nach einzelnen Sätzen
+    except ValueError as e:
+        fail(f"Story {a.story}: {e}")
     if aussprache:
         print("Aussprache nur für die Stimme: " + ", ".join(f"{wort} → {laut}" for wort, laut in aussprache.items()))
         for wort, laut in aussprache.items():
             if aussprechen(text, {wort: laut}) == text:
                 print(f"Hinweis: „{wort}“ aus „aussprache“ kommt im Text nicht vor.", file=sys.stderr)
     grenze = max_seconds_setting() - NACHLAUF
-    schaetzung, words, count = en_dauer_schaetzung(text, pause)
+    schaetzung, words, count = en_dauer_schaetzung(text, pause, pausen)
     if schaetzung > grenze:
         print(f"Hinweis: geschätzt ≈ {schaetzung:.0f} s Sprache ({words} Wörter, {count} Sätze) – länger als "
               f"{grenze:g} s (max_seconds minus Nachlauf). Kürzen: Wörter ÷ {EN_WORTE_PRO_S:g} + {pause:g} s je "
               "Satzpause.", file=sys.stderr)
     label = en_label(engine, voice, speed, einstellung)
     print(f"Stimme: englisch – {label}", flush=True)
+    if pausen:
+        print(pausen_text(pausen, pause))
     timings = voice_or_fail(sentences, a.out, engine=engine, rate=speed, voice=voice, pause=pause,
-                            einstellung=einstellung, namen=asr_namen([said for _, said in sentences], aussprache))
+                            einstellung=einstellung, namen=asr_namen([said for _, said in sentences], aussprache),
+                            **({"pausen": pausen} if pausen else {}))
     print(f"Stimme gespeichert: {a.out} ({a.out.stat().st_size // 1024} KB, {timings['dauer']:.1f} s, "
           f"Stimme {engine} {voice}, Satzpause {pause:.2f} s)")
     if timings["dauer"] > grenze:
@@ -2061,11 +2121,18 @@ def main() -> None:
         for wort, laut in aussprache.items():
             if aussprechen(text, {wort: laut}) == text:
                 print(f"Hinweis: „{wort}“ aus „aussprache“ kommt im Text nicht vor.", file=sys.stderr)
+    try:
+        pausen = pausen_lesen(story, len(split_sentences(text)))  # z. B. {15: 1.0}
+    except ValueError as e:
+        fail(f"Story {a.story}: {e}")
 
     if engine == "google" and a.zeiten is None:  # wie bisher: Googles MP3 unverändert, Pausen von Google
         if a.pause is not None:
             print("Hinweis: --pause gilt bei Google nur zusammen mit --zeiten; ohne --zeiten setzt Google die "
                   "Pausen selbst.", file=sys.stderr)
+        if pausen:
+            print("Hinweis: „pausen“ der Geschichte gilt bei Google nur zusammen mit --zeiten; ohne --zeiten setzt "
+                  "Google die Pausen selbst.", file=sys.stderr)
         print(f"Stimme: Google {a.voice}", flush=True)
         audio = synthesize(spoken, a.voice, a.rate)
         if not audio:
@@ -2086,7 +2153,10 @@ def main() -> None:
         label = a.voice
         print(f"Stimme: Google {a.voice} (eine Anfrage pro Satz, für die Satzzeiten)", flush=True)
     sentences = voice_sentences(text, aussprache)
-    timings = voice_or_fail(sentences, a.out, engine=engine, rate=a.rate, voice=a.voice, pause=pause)
+    if pausen:
+        print(pausen_text(pausen, pause))
+    timings = voice_or_fail(sentences, a.out, engine=engine, rate=a.rate, voice=a.voice, pause=pause,
+                            **({"pausen": pausen} if pausen else {}))
     print(f"Stimme gespeichert: {a.out} ({a.out.stat().st_size // 1024} KB, {timings['dauer']:.1f} s, "
           f"Stimme {label}, Tempo {a.rate}, Satzpause {pause:.2f} s)")
     if a.zeiten is not None:

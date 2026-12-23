@@ -368,6 +368,60 @@ class AssembleTest(unittest.TestCase):
         first = struct.unpack("<h", audio[:2])[0]
         self.assertLess(abs(first), 100)
 
+    # Feld "pausen" der Geschichte (dazu am 23.12.2026 für Film 081: 1 s Halt nach Satz 15, bevor die Enthüllung kommt)
+    def test_pausen_lengthen_the_silence_after_one_sentence(self):
+        r = self.RATE
+        chunks = [speech_pcm(0.5, r, 0.2, 0.2), speech_pcm(0.5, r, 0.1, 0.3), speech_pcm(0.4, r, 0.2, 0.1),
+                  speech_pcm(0.3, r, 0.0, 0.0)]
+        ohne, vorher = tts.assemble(chunks, r, 0.4)
+        audio, spans = tts.assemble(chunks, r, 0.4, {2: 1.0})
+        self.assertEqual(spans[1][0] - spans[0][1], round(0.4 * r))      # sonst überall die Satzpause
+        self.assertEqual(spans[2][0] - spans[1][1], round(1.0 * r))      # nach Satz 2 genau 1,0 s Stille
+        self.assertEqual(spans[3][0] - spans[2][1], round(0.4 * r))
+        self.assertEqual(spans[:2], vorher[:2])
+        self.assertEqual([b - a for a, b in spans], [b - a for a, b in vorher])
+        self.assertEqual(spans[2][0] - vorher[2][0], round(0.6 * r))     # alles danach rückt 0,6 s nach hinten
+        self.assertEqual(len(audio) - len(ohne), 2 * round(0.6 * r))
+        between = audio[2 * spans[1][1]:2 * spans[2][0]]
+        self.assertLess(max(abs(v) for v in struct.unpack(f"<{len(between) // 2}h", between)), 400)
+        # kürzer als die Satzpause geht auch – nie weniger als die Ränder LEAD + TRAIL
+        _, kurz = tts.assemble(chunks, r, 0.4, {1: 0.0})
+        self.assertEqual(kurz[1][0] - kurz[0][1], round(tts.LEAD * r) + round(tts.TRAIL * r))
+
+    def test_without_pausen_everything_stays_the_same(self):
+        r = self.RATE
+        chunks = [speech_pcm(0.5, r, 0.2, 0.2), None, speech_pcm(0.4, r, 0.1, 0.1), bytes(400), speech_pcm(0.3, r)]
+        alt = tts.assemble(chunks, r, 0.4)
+        self.assertEqual(tts.assemble(chunks, r, 0.4, None), alt)
+        self.assertEqual(tts.assemble(chunks, r, 0.4, {}), alt)
+
+    def test_pause_after_a_silent_sentence_comes_before_the_next_spoken_one(self):
+        r = self.RATE
+        chunks = [speech_pcm(0.5, r, 0.1, 0.1), None, speech_pcm(0.4, r, 0.1, 0.1)]
+        _, spans = tts.assemble(chunks, r, 0.4, {2: 1.2})
+        self.assertEqual(spans[1], (spans[0][1], spans[0][1]))
+        self.assertEqual(spans[2][0] - spans[0][1], round(1.2 * r))
+
+
+class PausenLesenTest(unittest.TestCase):
+    """Feld "pausen" der Geschichte: {"15": 1.0} = nach Satz 15 eine Sekunde Stille statt der Satzpause."""
+
+    def test_forms(self):
+        self.assertEqual(tts.pausen_lesen({"text": "Eins. Zwei."}, 2), {})        # ohne Feld: alles wie bisher
+        self.assertEqual(tts.pausen_lesen(None, 3), {})
+        self.assertEqual(tts.pausen_lesen({"pausen": {"15": 1.0}}, 25), {15: 1.0})
+        self.assertEqual(tts.pausen_lesen({"pausen": {"S03": 0.8, " 1": 2}}, 4), {1: 2.0, 3: 0.8})
+        self.assertEqual(tts.pausen_text({15: 1.0}, 0.4), "Extra-Pause nach Satz 15: 1.00 s (sonst 0.40 s)")
+
+    def test_errors_are_german(self):
+        for wert, meldung in (([15, 1.0], "muss so aussehen"), ({}, "muss so aussehen"), ("15", "muss so aussehen"),
+                              ({"0": 1}, "erlaubt sind 1 bis 3"), ({"4": 1}, "nach dem letzten Satz"),
+                              ({"x": 1}, "hat 4 Sätze"), ({"2": -0.1}, "0 bis 3 Sekunden"), ({"2": 3.5}, "0 bis 3 Sekunden"),
+                              ({"2": "1"}, "0 bis 3 Sekunden"), ({"2": True}, "0 bis 3 Sekunden"),
+                              ({"2": float("nan")}, "0 bis 3 Sekunden"), ({"2": 1, "S2": 1.5}, "doppelt")):
+            with self.subTest(wert=wert), self.assertRaisesRegex(ValueError, meldung):
+                tts.pausen_lesen({"pausen": wert}, 4)
+
 
 # ---------------------------------------------------------------- Google
 def google_response(audio: bytes):
@@ -544,6 +598,32 @@ class PiperMainTest(unittest.TestCase):
             code, _, stderr = run_main(["--story", str(story), "--out", str(self.tmp / "x.mp3")])
         self.assertEqual(code, 1)
         self.assertIn("Das Feld „aussprache“ muss so aussehen", stderr)
+
+    def test_pausen_from_story_reach_the_voice(self):
+        story = self.tmp / "081-test.json"
+        story.write_text(json.dumps({"text": "Eins. Zwei. Drei.", "pausen": {"2": 1.0}}), encoding="utf-8")
+        with mock.patch.object(tts, "make_voice", side_effect=self.fake_voice):
+            code, stdout, stderr = run_main(["--story", str(story), "--out", str(self.tmp / "081.mp3")])
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(self.seen[2], {"engine": "piper", "rate": 1.1, "voice": tts.DEFAULT_VOICE, "pause": 0.4,
+                                        "pausen": {2: 1.0}})
+        self.assertIn("Extra-Pause nach Satz 2: 1.00 s (sonst 0.40 s)", stdout)
+        # ohne das Feld: genau der Aufruf wie bisher (kein „pausen“ dabei)
+        story.write_text(json.dumps({"text": "Eins. Zwei. Drei."}), encoding="utf-8")
+        with mock.patch.object(tts, "make_voice", side_effect=self.fake_voice):
+            code, stdout, stderr = run_main(["--story", str(story), "--out", str(self.tmp / "081.mp3")])
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(self.seen[2], {"engine": "piper", "rate": 1.1, "voice": tts.DEFAULT_VOICE, "pause": 0.4})
+        self.assertNotIn("Extra-Pause", stdout)
+
+    def test_bad_pausen_is_german_error(self):
+        story = self.tmp / "081-test.json"
+        story.write_text(json.dumps({"text": "Eins. Zwei.", "pausen": {"2": 1.0}}), encoding="utf-8")
+        with mock.patch.object(tts, "make_voice", side_effect=AssertionError("nicht sprechen")):
+            code, _, stderr = run_main(["--story", str(story), "--out", str(self.tmp / "x.mp3")])
+        self.assertEqual(code, 1)
+        self.assertIn("„pausen“: Satz \"2\" geht nicht", stderr)
+        self.assertIn("nach dem letzten Satz gibt es keine Pause", stderr)
 
     def test_bad_pause_and_same_file(self):
         story = write_story(self.tmp, "Hallo.")
@@ -1052,6 +1132,24 @@ class PiperSynthTest(unittest.TestCase):
             if row is not rows[0]:
                 self.assertLess(max(abs(v) for v in gap), 300, "Pause vor dem Satz ist nicht still")
 
+    def test_pausen_shift_the_timings_in_the_mp3(self):
+        # Feld "pausen" (Film 081): nach Satz 1 genau 1,0 s Stille – die Satzzeiten danach rücken mit, und im
+        # dekodierten MP3 beginnt Satz 2 genau dort, wo die Zeiten es sagen
+        out = self.tmp / "work" / "081.mp3"
+        pairs = [("Eins zwei drei.", "Eins zwei drei."), ("Vier fünf.", "Vier fünf."), ("Sechs.", "Sechs.")]
+        timings = tts.make_voice(pairs, out, engine="piper", rate=1.0, pause=0.4, pausen={1: 1.0})
+        rows = timings["saetze"]
+        self.assertAlmostEqual(rows[1]["start"] - rows[0]["ende"], 1.0, delta=0.001)
+        self.assertAlmostEqual(rows[2]["start"] - rows[1]["ende"], 0.4, delta=0.001)
+        self.assertEqual(timings["dauer"], round(ffprobe_length(out), 3))
+        samples = decode(out)
+        found = onset(samples, rows[1]["start"])
+        self.assertIsNotNone(found)
+        self.assertAlmostEqual(found, rows[1]["start"], delta=0.005)
+        stille = samples[int((rows[0]["ende"] + 0.08) * 44100):int((rows[1]["start"] - 0.03) * 44100)]
+        self.assertGreater(len(stille), 0.8 * 44100)
+        self.assertLess(max(abs(v) for v in stille), 300, "die lange Pause ist nicht still")
+
     def test_wav_output(self):
         out = self.tmp / "001.wav"
         seconds = tts.piper_to_file("Hallo.", 0.8, out, pause=0.4)
@@ -1458,6 +1556,22 @@ class EnglishMainTest(unittest.TestCase):
         self.assertEqual(code, 0, stderr)
         self.assertEqual(self.seen[2]["engine"], "piper")
         self.assertIn("gesprochen wird wie verlangt (--sprache de)", stderr)
+
+    def test_pausen_in_english_story(self):
+        # Film 081: 1 s Halt nach dem Höhepunkt-Satz – geht an die Stimme und zählt in der Längen-Schätzung mit
+        story = write_en_story(self.tmp, "We grabbed its horns. It pushed. Then I remembered.", name="081-test.json",
+                               pausen={"2": 1.0})
+        code, stdout, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "en-081.mp3")])
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(self.seen[2]["pausen"], {2: 1.0})
+        self.assertIn("Extra-Pause nach Satz 2: 1.00 s (sonst 0.40 s)", stdout)
+        ohne, _, _ = tts.en_dauer_schaetzung("A b. C d. E f.", 0.4)
+        mit, _, _ = tts.en_dauer_schaetzung("A b. C d. E f.", 0.4, {2: 1.0})
+        self.assertAlmostEqual(mit - ohne, 0.6)
+        story = write_en_story(self.tmp, "One. Two.", name="081-kaputt.json", pausen={"2": 1.0})
+        code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "x.mp3")])
+        self.assertEqual(code, 1)
+        self.assertIn("„pausen“", stderr)
 
     def test_kokoro_from_command_line_and_config(self):
         story = write_en_story(self.tmp, "Hello there.")

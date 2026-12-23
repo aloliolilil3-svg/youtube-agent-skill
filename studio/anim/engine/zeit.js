@@ -118,6 +118,7 @@ export function pruefeZeiten(z) {
       if (s.start < vorher - 0.001) f.push(`${wo}: beginnt vor dem Ende des vorigen Satzes.`);
       if (s.nr != null && s.nr !== i + 1) f.push(`${wo}: „nr“ ist ${s.nr}, erwartet ${i + 1}.`);
       if (typeof z.dauer === 'number' && s.ende > z.dauer + 0.05) f.push(`${wo}: endet (${s.ende} s) nach „dauer“ (${z.dauer} s).`);
+      if (s.woerter !== undefined && gemesseneWoerter(s) === null) f.push(`${wo}: „woerter“ passt nicht zum Satz (je Wort des Texts ein {"wort", "start"}, im Satz, in Reihenfolge) – python3 studio/wortzeiten.py neu ausführen.`);
       vorher = s.ende;
     });
   }
@@ -128,7 +129,8 @@ export function pruefeZeiten(z) {
 // Grammatik (Groß/Klein egal, Leerzeichen erlaubt):
 //   zahl                      → Sekunden ab Filmanfang, z. B. 3.5 oder "3.5"
 //   S<n>[.ende|.mitte][±x]    → Satzanfang / -ende / -mitte (+ Versatz in Sekunden)
-//   S<n>~wort[±x]             → geschätzter Zeitpunkt dieses Worts im Satz
+//   S<n>~wort[±x]             → Zeitpunkt dieses Worts im Satz: gemessen, wenn die Zeiten-Datei „woerter“ hat
+//                               (studio/wortzeiten.py), sonst geschätzt (anteilig nach Zeichenposition)
 //   start[±x] / ende[±x]      → Filmanfang (0) / Ende der Sprache (zeiten.dauer)
 const ANKER_RE = /^(?:(s)(\d{1,3})(?:\.(ende|mitte|start|anfang)|~([^+\-]+))?|(ende|start|anfang))\s*(?:([+-])\s*(\d+(?:\.\d+)?)\s*s?)?$/i;
 
@@ -158,18 +160,38 @@ const norm = (w) => w.toLowerCase()
   .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
   .replace(/[^a-z0-9]/g, '');
 
-/** Geschätzter Zeitpunkt eines Worts im Satz (anteilig nach Zeichenposition). */
+/** Gemessene Wortanfänge eines Satzes („woerter“ von studio/wortzeiten.py: ein {wort, start} je Wort des
+ *  Satztexts, im Satz, in Reihenfolge – wie make_video.py measured_word_starts) oder null (dann gilt die Schätzung). */
+export function gemesseneWoerter(satz) {
+  const w = satz && satz.woerter;
+  const woerter = String((satz && satz.text) || '').match(/\S+/g) || [];
+  if (!Array.isArray(w) || w.length !== woerter.length) return null;
+  const t = [];
+  for (let i = 0; i < w.length; i++) {
+    const e = w[i];
+    if (!e || typeof e !== 'object' || typeof e.start !== 'number' || !Number.isFinite(e.start) || e.wort !== woerter[i]) return null;
+    if (e.start < satz.start - 0.001 || e.start > satz.ende + 0.001 || (i > 0 && e.start < t[i - 1] - 0.001)) return null;
+    t.push(e.start);
+  }
+  return t;
+}
+
+/** Zeitpunkt eines Worts im Satz: gemessen („woerter“), sonst geschätzt (anteilig nach Zeichenposition). */
 export function wortZeit(satz, wort) {
   const text = satz.text || '';
   const ziel = norm(wort);
   if (!ziel) return null;
+  const gemessen = gemesseneWoerter(satz);
   const re = /\S+/g;
   let m;
+  let k = 0;
   while ((m = re.exec(text))) {
     if (norm(m[0]).startsWith(ziel) || norm(m[0]) === ziel) {
+      if (gemessen) return gemessen[k];
       const anteil = text.length ? m.index / text.length : 0;
       return satz.start + (satz.ende - satz.start) * anteil;
     }
+    k++;
   }
   return null;
 }

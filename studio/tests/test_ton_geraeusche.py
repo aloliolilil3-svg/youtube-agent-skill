@@ -37,12 +37,13 @@ finally:
 
 # Vereinbarte Namen (gelten für alle Teile: Zuordnung, Engine, Mischer) – genau diese, in dieser Reihenfolge;
 # „papier“ kam am 20.12.2026 dazu (Geschenk packt sich aus, Film 011), „ticken“ und „uhrschlag“ am selben Tag
-# (die Zauberuhr, Film 012), „gackern“, „scheppern“ und „trippeln“ auch (Riesenhuhn, Hundenapf, Comic-Rennen, Film 013)
+# (die Zauberuhr, Film 012), „gackern“, „scheppern“ und „trippeln“ auch (Riesenhuhn, Hundenapf, Comic-Rennen, Film 013),
+# „schnauben“ am 23.12.2026 (der Wolkenstier, Film 081)
 EINZEL = ("wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magie", "blitz_zing", "puff", "plopp",
           "blasen", "platsch", "tropfen", "klirr", "kaelte", "rauch", "wind", "noten", "feuerwerk", "regenbogen",
           "boing", "fallen", "plumps", "knall", "donner", "aufladen", "schockwelle", "strahl", "stein", "schweben",
           "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier", "ticken", "uhrschlag", "gackern", "scheppern",
-          "trippeln")
+          "trippeln", "schnauben")
 TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich")
 RATE = 48000
 SPITZE = 10 ** (-3 / 20)
@@ -344,6 +345,38 @@ class Film013Test(unittest.TestCase):
                 mitte = h[int(s[4] * RATE):int(s[7] * RATE)].max()
                 self.assertGreater(mitte, h[int(s[-1] * RATE):].max())
                 self.assertLess(s[0], 0.01)
+
+
+class Film081Test(unittest.TestCase):
+    """„schnauben“ (dazu am 23.12.2026 für Film 081: der Wolkenstier schnaubt)."""
+
+    def test_schnauben_zwei_tiefe_weiche_luftstoesse(self):
+        # zwei Luftstöße „pfff – PFFFH“: der erste gleich am Anfang (dort liegt der Treffpunkt), der zweite 0,2–0,45 s
+        # später und kräftiger, dazwischen eine deutliche Lücke; tiefer, weicher Klang (Schwerpunkt unter 1,1 kHz,
+        # mindestens 40 % unter 400 Hz), trotzdem auf dem Handy hörbar (mindestens 8 % zwischen 1 und 4 kHz), nichts
+        # Spitzes über 6 kHz; nach 1 s fast vorbei
+        for v in range(4):
+            with self.subTest(variante=v):
+                x = g.erzeuge("schnauben", v)
+                h = np.abs(np.asarray(x, dtype=float)).max(axis=1)
+                b = int(0.02 * RATE)
+                h = np.convolve(h, np.ones(b) / b, mode="same")
+                grenze = int(0.2 * RATE)
+                s1 = int(np.argmax(h[:grenze]))
+                s2 = grenze + int(np.argmax(h[grenze:]))
+                self.assertLess(s1 / RATE, 0.08)
+                self.assertTrue(0.2 <= (s2 - s1) / RATE <= 0.45, (s2 - s1) / RATE)
+                self.assertLess(h[s1], 0.9 * h[s2], "der zweite Stoß ist kräftiger")
+                self.assertLess(h[s1:s2].min(), 0.4 * h[s1], "Lücke zwischen den Stößen")
+                self.assertAlmostEqual(g.treffpunkt("schnauben", v), s1 / RATE, delta=0.06)
+                f, p = spektrum(x)
+                gesamt = p[f > 20].sum()
+                self.assertLess(float((f * p).sum() / p.sum()), 1100.0)
+                self.assertGreater(p[(f > 20) & (f < 400)].sum() / gesamt, 0.4)
+                self.assertGreater(p[(f >= 1000) & (f < 4000)].sum() / gesamt, 0.08)
+                self.assertLess(p[f > 6000].sum() / gesamt, 0.01)
+                self.assertLess(h[int(1.0 * RATE):].max(initial=0.0), 0.15 * h.max())
+        self.assertNotIn("schnauben", g.MUSIKALISCH)
 
 
 class TeppichTest(unittest.TestCase):

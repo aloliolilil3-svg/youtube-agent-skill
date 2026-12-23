@@ -107,6 +107,7 @@ NAMEN = {
     "gackern": "Huhn gackert – „Bok, bok, ba-GAAK!“ (lustig, kein Kreischen)",
     "scheppern": "Metallnapf fällt auf den Boden – Klong und Scheppern, bis er still liegt",
     "trippeln": "Comic-Rennen – schnelle, trippelnde Schritte",
+    "schnauben": "Stier schnaubt – zwei tiefe, weiche Luftstöße durch die Nüstern",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
@@ -1523,6 +1524,36 @@ def _trippeln(k):
         _lege(y, schritt * _aus(tt, 0.09, 0.03), t0, (-0.35 if hoch else 0.35) * k.seite, laut)
     k.treff = 0.0
     return _hall(y, 0.3, 0.08, hell=0.4, samen=46)
+
+
+@_rezept("schnauben")
+def _schnauben(k):
+    # Stier schnaubt (dazugekommen am 23.12.2026 für Film 081 – der Wolkenstier): zwei Luftstöße durch die Nüstern,
+    # „pfff – PFFFH“, der zweite später (0,3 s), länger und kräftiger. Jeder Stoß ist gemaltes Rauschen: tiefer Körper
+    # um 210 Hz (über 400 Hz steil weg), Nasen-Resonanz um 620 Hz und leises Zischen um 2,2 kHz (trägt den Klang auch
+    # auf dem Handy); schnell da (15 ms), dann ausatmend leiser und etwas tiefer. Die Nüstern flattern leicht (26 Hz).
+    # Unter 70 Hz nichts, über 5 kHz fast nichts, kleiner Raum – tief, weich und freundlich, nie ein Brüllen.
+    rng = k.rng
+    z = k.zeit
+    stoesse = [(0.0, 0.13 * z, 0.7), (0.3 * z, 0.22 * z, 1.0)]   # (Beginn s, Abklingzeit s, Stärke)
+    d = stoesse[-1][0] + 4.5 * stoesse[-1][1] + 0.05
+
+    def verlauf(t, f):
+        y = 0.0
+        for t0, tau, a in stoesse:
+            x = np.maximum(t - t0, 0.0)
+            huelle = (t >= t0) * _rampe(x / 0.015) * np.exp(-x / tau)
+            fall = 2.0 ** (-0.3 * np.clip(x / (3.0 * tau), 0.0, 1.0))   # beim Ausatmen etwas tiefer
+            koerper = _band(f, 210.0 * k.ton * fall, 0.8) * _tp(f, 400.0, 3)
+            nase = 0.45 * _band(f, 620.0 * k.ton * fall, 0.45)
+            zisch = 0.2 * _band(f, 2200.0 * k.ton, 0.7) * _tp(f, 5000.0, 2)
+            y = y + a * huelle * (koerper + nase + zisch)
+        return y * _hp(f, 70.0, 2)
+    x = _malen(rng, d, verlauf, fenster=1024, korrelation=0.6)
+    t = _t(d)
+    flattern = 1.0 + 0.3 * np.sin(2 * np.pi * 26.0 * k.ton * t + rng.uniform(0, 2 * np.pi))
+    k.treff = 0.01
+    return _hall(x * flattern[:, None], 0.4, 0.1, hell=0.25, samen=47)
 
 
 # --------------------------------------------------------------------------- Rezepte: Teppiche (nahtlos)
