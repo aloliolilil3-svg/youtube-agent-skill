@@ -21,7 +21,7 @@ registriereRequisit({
     breite: { typ: 'zahl', min: 0.4, max: 8, standard: 1.8, beschreibung: 'Breite in m (entlang x)' },
     tiefe: { typ: 'zahl', min: 0.2, max: 3, standard: 0.6, beschreibung: 'Tiefe in m (entlang z)' },
     hoehe: { typ: 'zahl', min: 0.4, max: 3, standard: 1.5, beschreibung: 'Höhe der Halme in m (ein Kind ist 1.38 m)' },
-    dichte: { typ: 'zahl', min: 5, max: 150, standard: 55, beschreibung: 'Halme pro m²' },
+    dichte: { typ: 'zahl', min: 5, max: 200, standard: 85, beschreibung: 'Halme pro m² (85 = dicht genug, um ein sitzendes Kind zu verstecken)' },
     offen: { typ: 'zahl', min: 0, max: 1, standard: 0, beschreibung: '0 = geschlossen, 1 = in der Mitte weit auseinandergebogen (Effekt „oeffnen“ macht es live)' },
     luecke: { typ: 'zahl', min: 0.1, max: 1, standard: 0.5, beschreibung: 'Anteil der Breite, der sich öffnet' },
     farbe: { typ: 'farbe', standard: '#5f9a3a', beschreibung: 'Halme' },
@@ -34,13 +34,13 @@ registriereRequisit({
     const g = new THREE.Group();
     const B = o.breite, T = o.tiefe, H = o.hoehe;
     const n = Math.max(8, Math.min(700, Math.round(B * T * o.dichte)));
-    const nb = Math.round(n * 0.6);
+    const nb = Math.round(n * 0.9);
     const halme = Array.from({ length: n }, (_, i) => ({
       x: (r() - 0.5) * B, z: (r() - 0.5) * T, h: H * (0.72 + 0.4 * r()), d: 0.016 + 0.012 * r(),
       lx: (r() - 0.5) * 0.16, lz: (r() - 0.5) * 0.16, ton: r(), kolben: i % 3 === 0,
     }));
     const blaetter = Array.from({ length: nb }, () => ({
-      x: (r() - 0.5) * B, z: (r() - 0.5) * T, h: H * (0.45 + 0.4 * r()), b: 0.035 + 0.02 * r(),
+      x: (r() - 0.5) * B, z: (r() - 0.5) * T, h: H * (0.5 + 0.45 * r()), b: 0.05 + 0.035 * r(),
       az: r() * PI * 2, neig: 0.15 + 0.35 * r(), ton: r(),
     }));
     const halmGeo = new THREE.CylinderGeometry(0.35, 1, 1, 5, 1); halmGeo.translate(0, 0.5, 0);
@@ -71,7 +71,7 @@ registriereRequisit({
     g.userData.oeffnen = (k) => {
       halme.forEach((h, i) => {
         const { seite, nah } = biege(h.x, i);
-        const w = k * 1.2 * nah;
+        const w = k * 0.95 * nah;
         // nach außen biegen (um z) und etwas nach hinten (um x); Fuß rückt mit auseinander
         E.set(h.lx - 0.25 * w * Math.abs(seite) * 0.3, 0, h.lz - seite * w, 'XYZ');
         Q.setFromEuler(E);
@@ -81,7 +81,7 @@ registriereRequisit({
       });
       blaetter.forEach((b, i) => {
         const { seite, nah } = biege(b.x, i + 7);
-        const w = k * 1.1 * nah;
+        const w = k * 0.9 * nah;
         E.set(b.neig * Math.cos(b.az), b.az, b.neig * Math.sin(b.az) - seite * w, 'XYZ');
         Q.setFromEuler(E);
         P.set(b.x + seite * 0.12 * k * nah, 0, b.z);
@@ -93,7 +93,7 @@ registriereRequisit({
         halme.forEach((h, i) => {
           if (!h.kolben) return;
           const { seite, nah } = biege(h.x, i);
-          const w = k * 1.2 * nah;
+          const w = k * 0.95 * nah;
           E.set(h.lx - 0.25 * w * 0.3, 0, h.lz - seite * w, 'XYZ');
           Q.setFromEuler(E);
           TIP.set(0, h.h * 0.86, 0).applyQuaternion(Q);

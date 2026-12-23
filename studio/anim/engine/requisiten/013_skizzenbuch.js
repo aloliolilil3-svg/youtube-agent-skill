@@ -216,10 +216,10 @@ function umblattBlatt(ctx, B, T, lochZ, bild) {
 
 registriereRequisit({
   name: 'rotstift', aliase: ['roter_stift', 'zauberstift'],
-  beschreibung: 'Großer roter Buntstift (≈ 0.42 m) mit Goldring und Radiergummi – „aufrecht“ getragen (Spitze oben), zum „zeichnen“ geneigt (Spitze unten vorn) oder „liegend“; kurz mit fester „dicke“ = abgenutzter Stummel.',
+  beschreibung: 'Großer roter Buntstift (≈ 0.42 m) mit Goldring und Radiergummi – „aufrecht“ getragen (Spitze oben), zum „zeichnen“ geneigt (Spitze unten vorn), „liegend“ oder in der „faust“ (Stummel zeigen: Spitze ragt oben aus der Hand); kurz mit fester „dicke“ = abgenutzter Stummel.',
   groesse: 0.42, griff: 'hand', halte_versatz: [0, 0.02, 0.03],
   parameter: {
-    haltung: { typ: 'wahl', werte: ['aufrecht', 'zeichnen', 'liegend'], standard: 'aufrecht', beschreibung: 'aufrecht = Spitze nach oben, zeichnen = Spitze nach unten vorn, liegend = flach (z. B. auf dem Tisch)' },
+    haltung: { typ: 'wahl', werte: ['aufrecht', 'zeichnen', 'liegend', 'faust'], standard: 'aufrecht', beschreibung: 'aufrecht = Spitze nach oben, zeichnen = Spitze nach unten vorn, liegend = flach (z. B. auf dem Tisch), faust = in der Hand gehalten, Spitze ragt oben schräg nach vorn heraus (für den Stummel: laenge 0.1–0.12, dicke 0.022)' },
     farbe: { typ: 'farbe', standard: '#e0302a' },
     laenge: { typ: 'zahl', min: 0.03, max: 2, standard: 0.42, beschreibung: 'Länge in Metern (abgenutzt: 0.25, 0.14, Stummel 0.06 – dazu „dicke“ 0.022, sonst wird er auch dünner)' },
     dicke: { typ: 'zahl', min: 0, max: 0.2, standard: 0, beschreibung: 'Dicke (Radius) in m; 0 = passend zur Länge wie bisher (0.022 bei 0.42 m) – für einen kurzen, abgenutzten Stift 0.022' },
@@ -229,8 +229,12 @@ registriereRequisit({
     const g = new THREE.Group();
     const d = o.dicke > 0 ? o.dicke : 0.022 * (o.laenge / 0.42);
     const s = rotstift(ctx, { laenge: o.laenge, farbe: o.farbe, dicke: d });
-    if (o.haltung === 'aufrecht') { s.rotation.x = PI; s.position.y = o.laenge; }
-    else if (o.haltung === 'zeichnen') { s.rotation.x = -0.55; s.rotation.z = -0.25; }
+    // In der Hand hängt ein Requisit 0.105 m (¼ seiner Grundgröße 0.42) unter der Hand – kurze Stifte rücken darum
+    // hoch, damit die Hand sie noch greift (normale Längen bleiben genau wie bisher).
+    const GRIFF = 0.105;
+    if (o.haltung === 'aufrecht') { s.rotation.x = PI; s.position.y = o.laenge + Math.max(0, GRIFF - 0.6 * o.laenge); }
+    else if (o.haltung === 'zeichnen') { s.rotation.x = -0.55; s.rotation.z = -0.25; s.position.y = Math.max(0, GRIFF - 0.75 * o.laenge * Math.cos(0.55)); }
+    else if (o.haltung === 'faust') { s.rotation.set(PI + 0.22, 0, 0.12); s.position.y = GRIFF + o.laenge * 0.98; }
     else { s.rotation.z = -PI / 2; s.position.set(-o.laenge / 2, d, 0); }
     g.add(s);
     return g;
