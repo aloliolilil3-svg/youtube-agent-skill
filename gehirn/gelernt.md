@@ -63,3 +63,4 @@ Erfahrungen, Fallen und ihre Lösungen. Neueste unten.
 - 2026-12-23: Wünsche ohne Worte zeigen: Denkblase (Effekt gedankenbild: See mit Ente, Eiskrone, Herz, Blume …) spart ganze Sätze – der Text bleibt kurz (040: 146 Wörter für drei Figuren mit drei Wünschen).
 - 2026-12-23: Ein Lichtwechsel mitten in der Szene (Dämmerung → Nacht) schiebt die Sonne als leuchtende Kugel durchs Bild. Ist viel Himmel zu sehen, lieber eine neue Szene mit dem neuen Licht anfangen (040, letztes Bild).
 - 2026-12-23: Stille ist auch ein Geräusch: Nach dem wichtigsten Satz 0,9 s Pause (Feld „pausen“) und alle Geräusche UND Teppiche weglassen – danach wirkt der nächste Klang doppelt so stark (040: die Monde blinzeln).
+- 2026-12-23: Neue Bauteile in einer getrennten Maschinen-Kopie bauen und den Film dort ganz rendern (Ton-Plan mit toene.cjs --out, Schnitt mit make_video.py --ton-plan): So kann ein Film fertig werden, während andere Filme noch auf der alten Maschine laufen.

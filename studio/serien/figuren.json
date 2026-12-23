@@ -193,6 +193,42 @@
         "groesse": 1
       }
     },
+    "fire_god": {
+      "name": "Fire God",
+      "serie": "one-drop",
+      "schluessel": "feuer",
+      "rolle": "Gott aus dem All (nicht einer der „Sky Twelve“); will den einzigen Tropfen Wasser, weil es ihm auf seinem Planeten viel zu heiß ist",
+      "faehigkeit": "Feuerstrahl aus den Händen",
+      "schwaeche": "denkt nur an seinen Planeten, meint es aber nicht böse",
+      "merkmale": "etwa 4 m hoch, dunkler Fels mit glühenden Fugen, Flammenhaar und Flammenbart; am Ende badet er mit Ente im See",
+      "aussehen": {
+        "koerper": "wuerfelgott"
+      }
+    },
+    "ice_goddess": {
+      "name": "Ice Goddess",
+      "serie": "one-drop",
+      "schluessel": "eis",
+      "rolle": "Göttin aus dem All (nicht eine der „Sky Twelve“); will aus dem Tropfen eine Eiskrone machen",
+      "faehigkeit": "Eisstrahl, riesige Eiszacken",
+      "schwaeche": "ein bisschen hochnäsig",
+      "merkmale": "Würfel aus Eis, Haar aus Eiszapfen, Gewand aus Eisringen; nie Zopf, nie blaues Glitzerkleid",
+      "varianten": {
+        "eis_krone": "am Ende mit Schneekrone"
+      },
+      "aussehen": {
+        "koerper": "wuerfelgott",
+        "stein": "#86c4ee",
+        "glut": "#3fb4ff",
+        "haar": "kristalle",
+        "bart": false,
+        "gewand": true,
+        "glas": 0.3,
+        "leuchten": 0.6,
+        "gesicht": "#c6e4f8",
+        "augenfarbe": "#0d3b66"
+      }
+    },
     "lotta": {
       "name": "Lotta",
       "serie": "eckhausen",
