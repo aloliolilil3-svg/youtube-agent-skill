@@ -39,9 +39,9 @@ Fehlendes dazunehmen, im Gehirn speichern, dann direkt produzieren.
 | ✅ **Charakter- und Serien-Datenbank** (23.12.) | `studio/serien/figuren.json` (Aussehen, Stimme, Fähigkeiten, Zustand) und `studio/serien/serien.json` (Episoden, offene Geheimnisse, Cliffhanger) – wird bei jedem Video gepflegt. |
 | ✅ **„PART N COMING SOON…“-Endbild** (23.12., `make_video.py --teilkarte`) | in den letzten 2–3 s bei Serien-Folgen (Schwarzblende, große weiße Schrift, richtige Nummer). |
 | 🆕 **Kategorie-abhängige Untertitel** (rote Schlüsselwörter, 2–5 Wörter bei Körper-Theorien, kinetische Typografie bei Motivation) | als Untertitel-Stile in `make_video.py` (Standard bleibt unser Ein-Wort-Stil). |
-| 🆕 **Einheitliches Kronen-Thumbnail** | ✅ 23.12. erhalten: `studio/marke/thumbnail-brief.png` (roter Brief mit Kronen-Siegel) = Vorschaubild für alle Videos; `studio/marke/profilbild-krone.png` = Profilbild. Bei jeder Übergabe mitschicken. |
+| ✅ **Einheitliches Kronen-Thumbnail** | ✅ 23.12. erhalten: `studio/marke/thumbnail-brief.png` (roter Brief mit Kronen-Siegel) = Vorschaubild für alle Videos; `studio/marke/profilbild-krone.png` = Profilbild. Bei jeder Übergabe mitschicken. |
 | ✅ **Wöchentlicher Bericht (freitags, Deutsch)** (DAILY.md 1.3) | als Teil des Tageslaufs jeden Freitag: was produziert wurde, Zahlen, offene Punkte. |
-| 🆕 **Referenz-Verzeichnis** (Dauer, Auflösung, Hook … je hochgeladener Datei) | `gehirn/referenzen.md`, jede neue Datei des Besitzers wird so eingetragen. |
+| ✅ **Referenz-Verzeichnis** (23.12.; Dauer, Auflösung, Hook … je hochgeladener Datei) | `gehirn/referenzen.md`, jede neue Datei des Besitzers wird so eingetragen. |
 
 ## 3. Was so nicht geht – und unsere Lösung
 | Punkt | Warum nicht | Unsere Lösung |

@@ -280,7 +280,9 @@ def build_metadata(story: dict, cfg: dict, privacy: str, publish_at: str | None 
     tags = texts["tags"]
     if tags:
         snippet["tags"] = tags
-    snippet.update({"categoryId": category, "defaultLanguage": "de", "defaultAudioLanguage": "de"})
+    # Sprache von Text und Ton: Danach zeigt YouTube das Video den passenden Zuschauern
+    sprache = "en" if str(story.get("sprache", "de")).lower().startswith("en") else "de"
+    snippet.update({"categoryId": category, "defaultLanguage": sprache, "defaultAudioLanguage": sprache})
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": to_bool(cfg.get("made_for_kids", False))}
     if publish_at:
         status["publishAt"] = publish_at

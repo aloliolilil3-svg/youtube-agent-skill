@@ -37,8 +37,8 @@ wie die Referenz 012 EN „Jack Can Stop Time“ (FORMAT Regel 12) und immer mit
    thumbnail-brief.png + Upload-Text.
 2. **Läuft:** Pakete 076 „Moon“ und 085 „Bowing“ (wf_ff0de144-3b1). Danach beide als Filme – je ein ganzes Video wie 012.
 3. Danach: 77 (Wettlauf gegen den Wind), dann 86/80/90; 73 (Riesenkraft) nur, wenn beide Teile bis 2.1. fertig sind.
-4. Bausteine für die neuen Kategorien (Aufgabe 32): noch offen sind `gehirn/referenzen.md` und eigene
-   Untertitel-Stile je Kategorie. Datenbank, 72-h-Suche, Freitagsbericht und Vorschaubild sind fertig.
+4. Bausteine für die neuen Kategorien (Aufgabe 32): noch offen sind eigene Untertitel-Stile je
+   Kategorie. Referenzen (`gehirn/referenzen.md`), Datenbank, 72-h-Suche, Freitagsbericht und Vorschaubild sind fertig.
 5. Gesamtprüfung, alles nach `main`, neuer Tageslauf (2× am Tag), alten pausierten Auftrag löschen.
 6. Wenn der Besitzer „Ich bin zuhause“ schreibt: Google verbinden, Higgsfield-Vollverbindung (Anatomie-Video,
    Anime-Kämpfe), Entscheidung „Für Kinder“.

@@ -16,7 +16,7 @@ Quelle oder bei der Gegenprüfung nicht wiedergefunden · `studio/ideen.md` erg�
 ## Top 8 Trends – nach Passung für Rryum
 ### 1. „In this town … außer mir“ – Klötzchen-Stadtgeschichten ★★★★★
 - **Beleg:** Klötzchen-Figur: „In dieser Stadt gehen alle feiern – außer mir“, übt keuchend Basketball („huss, huss“).
-  TikTok 13.11.2026 (@larpniverse): 40,8 Mio. Aufrufe bis 20.11., 211 Videos zusammen 104,8 Mio. (Q1; andere Seiten:
+  TikTok 13.11.2026: 40,8 Mio. Aufrufe bis 20.11., 211 Videos zusammen 104,8 Mio. (Q1; andere Seiten:
   21,5 Mio. nach 4 und ≈ 70 Mio. nach 11 Tagen, *unsicher*); Teil 2 nach 4 Tagen (*unsicher*), Ableger wie „… alle
   spielen GTA 6 – außer mir“ (Stand 27.11., Q2); Tanz-Version am 14.12.: 965 Videos, ≈ 253 Mio. Aufrufe,
   „verblasst“ (Q4); KI-Werkzeuge und Anleitungen bauen es per Klick (Q5).

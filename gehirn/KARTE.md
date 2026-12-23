@@ -74,6 +74,7 @@ mindmap
   `python3 studio/serien.py liste` (Jack/Emma, Finn/Buddy, Max/Fern/Wolkenstier, Eckhausen)
 - **Anime-Kämpfe** (geplant, mit Higgsfield; nur eigene Kämpfer) → [anime-kaempfe.md](anime-kaempfe.md),
   Kämpfer + Duelle `studio/anime/`, Werkzeug [higgsfield.md](higgsfield.md)
+- **Referenzen** – alles, was der Besitzer geschickt hat, und was wir daraus gelernt haben → [referenzen.md](referenzen.md)
 - **Trends** (was gerade viral geht, als eigene Ideen) → [trends.md](trends.md)
 - **Sieben Kategorien + Tagespakete** (Aufgabenliste des Besitzers, 23.12.): Roblox-Geschichten, Körper-Theorien,
   Götter/Mythen, Kämpfe (eigene Kämpfer, Götter, Gaming-/Cartoon-Archetypen), Motivation, Cartoon-Edit-Alternativen,

@@ -524,6 +524,6 @@ Gedruckt (nicht online abgerufen): M. Lichtheim, *Ancient Egyptian Literature* I
 ## 9. Arbeitsweise
 - 23.12.2026: etwa 55 Web-Suchen (Grenze 200), nur Nachschlagewerke, Museen, Universitäten und Übersetzungen.
   Keine Videos, Audios, Vorschaubilder oder Transkripte geladen; keine fremde Geschichte übernommen.
-- Protokoll: `/tmp/claude-0/s/640443428508/scratchpad/recherche_neu/mythen_anfragen.log` · Zählskript für den
-  Katalog: `/tmp/claude-0/s/640443428508/scratchpad/recherche_neu/mythen_skripte/katalog_goetter.py`
+- Protokoll: `arbeitsordner/recherche_neu/mythen_anfragen.log` · Zählskript für den
+  Katalog: `arbeitsordner/recherche_neu/mythen_skripte/katalog_goetter.py`
   (beide im Arbeitsordner außerhalb des Repos).

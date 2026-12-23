@@ -482,6 +482,7 @@ class StudioTest(unittest.TestCase):
             self.assertEqual(snippet["description"], erwartet + "\n\n#story")
             self.assertNotIn("computergeneriert", snippet["description"])
             self.assertEqual("Animation and narration" in proc.stderr, desc != erwartet)
+            self.assertEqual((snippet["defaultLanguage"], snippet["defaultAudioLanguage"]), ("en", "en"))
 
     # -------------------------------------------------- --abgleich
     def abgleich_setup(self):

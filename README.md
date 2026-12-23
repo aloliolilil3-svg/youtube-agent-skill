@@ -4,8 +4,8 @@
 **Die Skills brauchen keinen API-Key und veröffentlichen nichts:** Jeder YouTube-Skill (`yt-…`) endet mit einem Kopier-Block und der Frage „Veröffentlichen oder ändern?“.
 
 > **Autopilot im Ordner [`studio/`](studio/README.md):** Er macht jeden Tag automatisch ein animiertes
-> Story-Short für den Kanal „Rryum“ – eine eigene, verrückte Geschichte aus der Klötzchen-Stadt
-> Eckhausen mit kostenloser Erzählstimme, Animation und Untertiteln Wort für Wort, alles in der Cloud
+> Story-Short für den Kanal „Rryum“ – eine eigene englische Klötzchen-Geschichte über Götter und
+> besondere Fähigkeiten mit gefühlvoller Erzählstimme, Animation und Untertiteln Wort für Wort, alles in der Cloud
 > (Geschichte → Stimme → Drehbuch → Animation → Schnitt → Kontrolle).
 > **Ohne Schlüssel:** Das fertige Video kommt in die Claude-App, du lädst es mit der YouTube-App hoch.
 > **Freiwillig:** Google verbinden ([studio/GOOGLE-VERBINDEN.md](studio/GOOGLE-VERBINDEN.md)) – dann lädt

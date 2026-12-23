@@ -1,16 +1,17 @@
 # CLAUDE.md
 
 Dieses Repository ist der **YouTube-Autopilot für den Kanal „Rryum“**: animierte Story-Shorts
-(Hochformat, unter 60 Sekunden) mit eigenen Klötzchen-Figuren aus der gemütlichen Stadt Eckhausen –
-eigene, verrückte, lustige und kinderfreundliche Geschichten, kostenlose Erzählstimme, Untertitel Wort
-für Wort. Alles entsteht automatisch in der Cloud (Geschichte → Stimme → Drehbuch → Animation →
+(Hochformat, 50–60 Sekunden) mit eigenen Klötzchen-Figuren – seit 23.12.2026 **auf Englisch, über Götter
+und besondere Fähigkeiten, jedes Mal mit echtem Plot-Twist**, gefühlvolle kostenlose Erzählstimme, eigene
+Geräusche, keine Musik, Untertitel Wort für Wort. Maßstab ist Video 012 („Jack Can Stop Time“). Alles entsteht automatisch in der Cloud (Geschichte → Stimme → Drehbuch → Animation →
 Schnitt), ohne Gameplay und ohne PC. Ohne Google-Zugang bekommt der Besitzer jedes fertige Video in der
 Claude-App und lädt es selbst mit der YouTube-App hoch; ist Google verbunden, lädt der Autopilot selbst
 hoch und liest die Zahlen des Kanals. Alles dafür liegt in `studio/` (Übersicht: `studio/README.md`),
 das Arbeitsgehirn in `gehirn/`.
 
 Wichtig: `studio/DAILY.md` (Tageslauf) · `studio/FORMAT.md` (Regelbuch für gute Videos) ·
-`studio/ideen.md` (Ideen-Liste) · `studio/anim/DREHBUCH.md` (Drehbücher) · `studio/SETUP.md`
+`studio/ENGLISCH.md` (englische Videos) · `studio/ideen.md` (Ideen-Liste) · `studio/serien/` (Figuren und
+Serien) · `studio/anim/DREHBUCH.md` (Drehbücher) · `studio/SETUP.md`
 (Einrichtung – alles freiwillig) · `studio/GOOGLE-VERBINDEN.md` (Google-Anleitung des Besitzers).
 
 ## Regeln
@@ -68,6 +69,8 @@ vor dem Commit zusätzlich mit `git add -- DATEI` aufnehmen – sonst gehen sie 
   §13): `"made_for_kids"` in `studio/config.json` auf `true` bzw. `false`, dann
   `python3 studio/gehirn.py entscheidung "„Für Kinder“: ja (bzw. nein) – Entscheidung des Besitzers"`
   und speichern. Nie selbst vorgeben, was er wählen soll.
+- **„Schick mir mein Gehirn“ / „Obsidian“:** `python3 studio/obsidian.py`, dann `work/Rryum-Gehirn.zip` senden
+  (Ordner entpacken, in Obsidian „Ordner als Vault öffnen“). Er ändert dort nichts – Wünsche schreibt er im Chat.
 - **„Der Tageslauf klappt nicht“:** den Abschnitt `## Tageslauf` in `gehirn/stand.md` und die letzte
   Meldung des Laufs ansehen, die Ursache finden und in dieser Sitzung reparieren (Tests vor dem Commit:
   `gehirn/anleitungen.md`).

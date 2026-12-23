@@ -6,7 +6,7 @@ ausgelutscht ist, **25 eigene Fähigkeiten** und **10 Welt-Regeln mit Göttern**
 
 **Grundlage:** der Katalog vom 20.12. (`katalog.json`, 4.698 Videos, davon 3.831 Geschichten-Shorts), die Kraft-Linse
 (`linse_kraefte.md`) und `statistik.md` – alle im Scratchpad unter
-`/tmp/claude-0/s/640443428508/scratchpad/recherche_itw/` – sowie 22 Websuchen zur Vorbild-Prüfung am 23.12.
+`arbeitsordner/recherche_itw/` – sowie 22 Websuchen zur Vorbild-Prüfung am 23.12.
 **Nur Metadaten** (Titel, Datum, Aufrufe, Beschreibung). Kein Video, kein Ton, kein Bild geladen. Keine Geschichte
 kopiert – alle Fähigkeiten, Götter und Regeln unten sind eigene Ideen. Erklärungen auf Deutsch, Hooks auf Englisch.
 
@@ -837,14 +837,14 @@ Portal), 11 (`anime_kuppel` statt Blase), 14 (Ersatz-Stempel), 17 (Wolken aus `a
 ## Dateien und Quellen
 
 - Dieses Blatt: `gehirn/kraefte-baukasten.md`
-- Zahlen (alle Tabellen, ungekürzt): `/tmp/claude-0/s/640443428508/scratchpad/recherche_neu/kraefte_out/zahlen.md`
-  und `/tmp/claude-0/s/640443428508/scratchpad/recherche_neu/kraefte_out/zahlen.json` (Scratchpad – kann beim
+- Zahlen (alle Tabellen, ungekürzt): `arbeitsordner/recherche_neu/kraefte_out/zahlen.md`
+  und `arbeitsordner/recherche_neu/kraefte_out/zahlen.json` (Scratchpad – kann beim
   Aufräumen verschwinden; die wichtigen Zahlen stehen in diesem Blatt)
-- Skripte: `/tmp/claude-0/s/640443428508/scratchpad/recherche_neu/kraefte_scripts/` (`basis.py` = Laden und Kennzahlen,
+- Skripte: `arbeitsordner/recherche_neu/kraefte_scripts/` (`basis.py` = Laden und Kennzahlen,
   `drehs.py` = Regeln für Dreh-Arten und Titel-Formen, `auswertung.py` = Tabellen, `pruefen.py` = Stichproben zum
   Nachprüfen, `nahe.py` = Ähnlichkeits-Suche im Katalog)
-- Grundlage (Scratchpad `/tmp/claude-0/s/640443428508/scratchpad/recherche_itw/`): `katalog.json`, `linse_kraefte.md`
-  (mit Hand-Kodierung der 89 Beschreibungen aus `/tmp/claude-0/s/640443428508/scratchpad/linse_kraefte/`),
+- Grundlage (Scratchpad `arbeitsordner/recherche_itw/`): `katalog.json`, `linse_kraefte.md`
+  (mit Hand-Kodierung der 89 Beschreibungen aus `arbeitsordner/linse_kraefte/`),
   `statistik.md`, `kraefte_details.jsonl`; im Repo: Maschine `studio/anim/KATALOG.md`, Regeln `studio/FORMAT.md`
   und `gehirn/aufgaben-abgleich.md` §3.
 - Websuchen zur Vorbild-Prüfung (23.12.2026), u. a.:

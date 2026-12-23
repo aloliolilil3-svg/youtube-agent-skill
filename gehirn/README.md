@@ -16,6 +16,7 @@ neu herauszufinden oder doppelt zu machen. Es wird nach jedem erfolgreichen Schr
 | [anime-kaempfe.md](anime-kaempfe.md) | Geplantes Format „Anime-Kämpfe“: Analyse der Beispiele, eigene Kämpfer, Duelle, offene Fragen (Higgsfield) | gepflegt |
 | [higgsfield.md](higgsfield.md) | KI-Video-Werkzeug Higgsfield: Funktionen, Kosten, Rechte, Anbindung (für die Anime-Kämpfe) | gepflegt |
 | [trends.md](trends.md) | Was gerade viral geht und wie wir es mit eigenen Ideen nutzen | regelmäßig neu |
+| [referenzen.md](referenzen.md) | Was der Besitzer geschickt hat (Videos, Prompts, Bilder) und was wir daraus übernehmen | bei jeder neuen Datei ergänzt |
 | [stand.md](stand.md) | Wo wir gerade stehen, was als Nächstes kommt, was offen ist | nach jedem Schritt neu geschrieben |
 | [entscheidungen.md](entscheidungen.md) | Was entschieden wurde und warum (mit Datum) | ergänzt |
 | [gelernt.md](gelernt.md) | Erfahrungen, Fallen und ihre Lösungen | ergänzt |
