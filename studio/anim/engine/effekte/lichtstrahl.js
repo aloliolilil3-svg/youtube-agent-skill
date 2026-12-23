@@ -46,15 +46,17 @@ void main() {
   float mitte = pow(abs(dot(n, v)), weich);
   // oben ins Nichts verblassen, am Fuß etwas heller
   float oben = 1.0 - smoothstep(0.45, 1.0, vY);
-  float fuss = 1.0 + 0.5 * (1.0 - smoothstep(0.0, 0.06, vY));
+  float fuss = 1.0 + 0.35 * (1.0 - smoothstep(0.0, 0.06, vY));
   // Aufbau von oben: sichtbar ab der Vorderkante, die Kante selbst glüht kurz
   float kante = 0.6 / hoehe;
   float da = smoothstep(front - kante, front + kante, vY);
-  float spitze = front > 0.002 ? 1.2 * exp(-pow((vY - front) / (2.0 * kante), 2.0)) : 0.0;
+  float spitze = front > 0.002 ? 0.8 * exp(-pow((vY - front) / (2.0 * kante), 2.0)) : 0.0;
   // ruhiges Flimmern: Lichtfäden, die langsam nach unten fließen
   float faeden = 0.9 + 0.1 * sin(vA * 7.0 + zeit * 0.8) * sin(vY * hoehe * 0.35 + zeit * 3.5);
-  float a = staerke * mitte * oben * (fuss * faeden * da + spitze * da);
-  gl_FragColor = vec4(farbe, clamp(a, 0.0, 4.0));
+  // ganz nah an der Kamera (oder wenn sie im Strahl steht) ausblenden – sonst wird das ganze Bild weiß
+  float nah = smoothstep(0.6, 3.5, length(vV));
+  float a = staerke * nah * mitte * oben * (fuss * faeden * da + spitze * da);
+  gl_FragColor = vec4(farbe, clamp(a, 0.0, 3.0));
 }`;
 
 function strahlMaterial(THREE, farbe, hoehe, weich) {
@@ -105,9 +107,9 @@ registriereEffekt({
     // Hülle (breit, weich) und Kern (schmal, hell, fast weiß)
     const huelleGeo = new THREE.CylinderGeometry(R * 1.05, R * 1.5, H, 40, 1, true); huelleGeo.translate(0, H / 2, 0);
     const kernGeo = new THREE.CylinderGeometry(R * 0.32, R * 0.5, H, 32, 1, true); kernGeo.translate(0, H / 2, 0);
-    const huelleMat = strahlMaterial(THREE, o.farbe, H, 1.6);
-    const kernFarbe = new THREE.Color(o.farbe).lerp(new THREE.Color('#ffffff'), 0.35);
-    const kernMat = strahlMaterial(THREE, kernFarbe, H, 2.4);
+    const huelleMat = strahlMaterial(THREE, o.farbe, H, 2.2);
+    const kernFarbe = new THREE.Color(o.farbe).lerp(new THREE.Color('#ffffff'), 0.12);
+    const kernMat = strahlMaterial(THREE, kernFarbe, H, 3.0);
     const teile = [new THREE.Mesh(huelleGeo, huelleMat), new THREE.Mesh(kernGeo, kernMat)];
     for (const m of teile) { m.castShadow = false; m.receiveShadow = false; m.frustumCulled = false; m.userData.keine_verdeckung = true; inner.add(m); }
 
@@ -155,11 +157,15 @@ registriereEffekt({
         const aus = 1 - EASING.sanft(clamp((l - D) / o.ausblenden));
         const p = o.pulsieren;
         const puls = 1 + p * (0.3 * Math.sin(2 * PI * 0.8 * l) + 0.12 * Math.sin(2 * PI * 2.1 * l + 1.3));
-        const k = aus * puls * o.helligkeit;
+        // steht die Kamera im Strahl oder direkt daneben, leiser (sonst überstrahlt er das ganze Bild)
+        const kam0 = info.kamera;
+        const dKam = kam0 ? Math.hypot(kam0.position.x - g.position.x, kam0.position.z - g.position.z) : 99;
+        const imStrahl = 0.3 + 0.7 * EASING.sanft(clamp((dKam - 0.6 * R) / (1.6 * R)));
+        const k = aus * puls * o.helligkeit * imStrahl;
         g.visible = aus > 0.002;
         if (!g.visible) return;
         const front = 1 - ein;
-        huelleMat.uniforms.staerke.value = 0.42 * k; kernMat.uniforms.staerke.value = 1.25 * k;
+        huelleMat.uniforms.staerke.value = 0.2 * k; kernMat.uniforms.staerke.value = 0.55 * k;
         for (const m of [huelleMat, kernMat]) { m.uniforms.front.value = front; m.uniforms.zeit.value = l; }
         const amBoden = EASING.sanft(clamp((ein - 0.8) / 0.2));
         fleckMat.opacity = Math.min(1, 0.85 * k * amBoden);
