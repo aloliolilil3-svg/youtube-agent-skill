@@ -65,22 +65,19 @@
   und immer mit echtem Plot-Twist (Regel 13).
 
 ## Als Nächstes
-**NEU (Besitzer, 20.12. ca. 14:50 UTC): alle Videos auf ENGLISCH mit einer gefühlvolleren KI-Stimme** (Workflow
-englische-stimme; danach 008–013 + Anime-Test englisch neu). **FOKUS (aktualisiert 23.12.): alle Aufgaben des Besitzers (gehirn/aufgaben-abgleich.md), ohne Roblox-Bezug, einfach halten.** Immer als **Short: 9:16, 1080 × 1920, 30 fps, höchstens 60 s**
-(so rendern, schneiden und speichern; vor der Übergabe mit ffprobe prüfen). Wissenschafts-Video (Higgsfield) und
-Obsidian sind zurückgestellt, bis er sie wieder will.
+**Richtung (Besitzer, 23.12.):** englische Götter- und Fähigkeiten-Geschichten in unserem Klötzchen-Stil, genau so gut
+wie die Referenz 012 EN „Jack Can Stop Time“ (FORMAT Regel 12) und immer mit echtem Plot-Twist (Regel 13). Immer Short:
+9:16, 1080 × 1920, 30 fps, 50–60 s (Finn-Teile 30 s). Alte Videos nicht neu machen.
 
-0. Für die Rückmeldung des Besitzers zu Hause bereitlegen (sein Wunsch „alles auf einmal“):
-   - Filme 008 und 009: fertig, am 20.12. um 03:13 UTC geschickt und als übergeben eingetragen.
-   - Trend-Recherche fertig → `gehirn/trends.md`; daraus Videos: Trend-Idee 1 (Atemwolken) + Idee 01 (Geschenk, bis 23.12.).
-   - Ein Anime-Kampf als **Klötzchen-Prototyp** mit eigenen Kämpfern (`studio/anime/kaempfer.md`, läuft),
-     mit Erzählstimme; die gezeichnete Anime-Version später mit Higgsfield (`gehirn/higgsfield.md`).
-   - Nichts von anderen kopieren – nur Trend-Formate in eigenen Videos.
-1. Ende-zu-Ende-Test eines Tageslaufs im Übergabe-Modus, Gesamtprüfung.
-2. Alles geprüft nach `main`; Videos 008/009 dem Besitzer schicken und als übergeben eintragen.
-3. Neuen geplanten Tageslauf anlegen, der in die Sitzung „Rryum Tageslauf“ feuert; den alten
-   (pausierten) Auftrag löschen.
-4. Mit dem Besitzer Google verbinden, wenn er schreibt „Ich bin zuhause“ – Klick für Klick.
+1. **Läuft:** Film 081 Teil 1 + 2 (wf_e4fea93c-0c3) und Finn Teil 2 + 3 (wf_3842b8a3-db9). Danach schicken: Video +
+   thumbnail-brief.png + Upload-Text; bei 081 prüfen: Hashtag #animation fehlt noch in beiden Geschichten.
+2. **Läuft:** Pakete 076 „Moon“ und 085 „Bowing“ (wf_ff0de144-3b1). Danach beide als Filme – je ein ganzes Video wie 012.
+3. Danach: 77 (Wettlauf gegen den Wind), dann 86/80/90; 73 (Riesenkraft) nur, wenn beide Teile bis 2.1. fertig sind.
+4. Bausteine für die neuen Kategorien (Aufgabe 32): Serien- und Figuren-Datenbank, 72-h-Recherche jeden Tag,
+   Freitags-Bericht, Thumbnail bei jeder Übergabe.
+5. Gesamtprüfung, alles nach `main`, neuer Tageslauf (2× am Tag), alten pausierten Auftrag löschen.
+6. Wenn der Besitzer „Ich bin zuhause“ schreibt: Google verbinden, Higgsfield-Vollverbindung (Anatomie-Video,
+   Anime-Kämpfe), Entscheidung „Für Kinder“.
 
 ## Offen / wartet auf den Besitzer
 - Neue Animations-Ideen des Besitzers + das Werkzeug **Higgsfield** (KI-Video) gemeinsam anschauen, wenn er zu Hause

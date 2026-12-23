@@ -50,3 +50,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-23 09:41 UTC: Workflow film-013-teil2-3 gestartet (Finn Teil 2 + 3, je 30 s, Englisch, Plot-Twist im Finale, gemessene Wortzeiten).
 - 2026-12-23 11:20 UTC: 5-Stunden-Limit (10:40) hatte film-081-goetter (Bauteile fertig: Lichtstrahl, roter Brief, Götterhand, Teil-Endkarte, Pausen, Schnauben, Figuren) und film-013-teil2-3 angehalten – beide mit resumeFromRunId fortgesetzt.
 - 2026-12-23 12:13 UTC: Beschreibung englischer Videos repariert (nur noch die englische KI-Zeile). Workflow pakete-mond-und-verbeugung gestartet (Pakete 076 Mond + 085 Verbeugung, je 1 Video 50–60 s mit Plot-Twist).
+- 2026-12-23 12:14 UTC: DAILY.md 2.4 prüft jetzt auch englische Geschichten (studio/stories/en/) und kurze Serien-Teile (ab 60 Wörtern); stand.md „Als Nächstes“ aktualisiert.

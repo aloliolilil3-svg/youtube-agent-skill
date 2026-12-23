@@ -521,9 +521,10 @@ kinder = cfg.get("made_for_kids") is True
 pub = json.load(open("studio/published.json", encoding="utf-8")) if os.path.exists("studio/published.json") else []
 done = {os.path.basename(str(p.get("story"))) for p in pub if isinstance(p, dict)}
 VERBOTEN = {"#roblox", "#robloxstory", "#brookhaven", "#bloxburg", "#minecraft", "#lego", "#skibidi", "#brainrot"}
-PFLICHT = "Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals."
+PFLICHT = {"de": "Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals.",
+           "en": "Animation and narration are computer-generated. All stories are original ideas of this channel."}
 ok = True
-for f in sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json")):
+for f in sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json") + glob.glob("studio/stories/en/[0-9][0-9][0-9]-*.json")):
     if os.path.basename(f) in done:
         continue
     s = json.load(open(f, encoding="utf-8"))
@@ -536,7 +537,10 @@ for f in sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json")):
     else:
         t, titel = s["text"], s["title"]
         w = len(t.split())
-        if not 100 <= w <= 175: fehler.append(f"{w} Wörter statt 100-175")
+        en = str(s.get("sprache", "de")).lower().startswith("en")
+        von = 60 if s.get("teil") else 100  # Teile einer Serie dürfen 30 s kurz sein
+        if not von <= w <= 175: fehler.append(f"{w} Wörter statt {von}-175")
+        elif en and w > 160: hinweis.append(f"{w} Wörter: englische Stimme spricht langsamer, Ziel höchstens 160 für 60 s")
         if len(titel) > 60: fehler.append(f"Titel hat {len(titel)} Zeichen (max 60)")
         elif len(titel) > 50: hinweis.append(f"Titel hat {len(titel)} Zeichen (Ziel höchstens 50)")
         if sum(unicodedata.category(c) == "So" for c in titel) > 1: fehler.append("mehr als 1 Emoji im Titel")
@@ -558,7 +562,7 @@ for f in sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json")):
         lw = sorted({x for x in re.findall(r"[^\W\d_]+", t) if len(x) > 18})
         if lw: hinweis.append("Wörter über 18 Buchstaben: " + ", ".join(lw))
         if re.search(r"\d", t): hinweis.append("Ziffern im Sprechtext (kleine Zahlen als Wort)")
-        if PFLICHT not in s["description"]: hinweis.append("Hinweis-Zeile fehlt in der Beschreibung")
+        if PFLICHT["en" if en else "de"] not in s["description"]: hinweis.append("Hinweis-Zeile fehlt in der Beschreibung")
         if kinder and "?" in s["description"]: hinweis.append("Frage in der Beschreibung trotz Für Kinder")
         if not str(s.get("varianten", "")).strip(): hinweis.append("Feld varianten fehlt")
     print(f, "OK" if not fehler else "FEHLER: " + "; ".join(fehler), "| Hinweis: " + "; ".join(hinweis) if hinweis else "")
