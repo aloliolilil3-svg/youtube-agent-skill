@@ -1,0 +1,85 @@
+// Sprechende Dinge, Teil 3 (Lebenstipps 101 ff.): ding_auto, ding_router, ding_pfanne, ding_ei, ding_tropfen, ding_wurm.
+// Bauweise wie lebens_dinge.js. Eigene Entwürfe, keine Marken.
+import { hex, hellig } from '../farben.js';
+import { kiste, kugel, zylinder, torus, material, canvasTextur } from '../bau.js';
+import { ding, F, Z, J, rnd } from './lebens_dinge.js';
+const PI = Math.PI, klemm = (x, a = 0, b = 1) => (x < a ? a : x > b ? b : x);
+
+/** Eisblumen-Textur (weiß-blau, Kristallstrahlen); auch von lebens_sachen_3 benutzt. */
+export function eisTextur(name, dichte = 1) {
+  return canvasTextur(`lebens_eis|${name}|${dichte}`, 512, 320, (x, b, h) => {
+    x.clearRect(0, 0, b, h); x.fillStyle = `rgba(226,243,255,${0.55 + 0.4 * dichte})`; x.fillRect(0, 0, b, h); x.lineCap = 'round';
+    for (let i = 0; i < 26; i++) { const cx = rnd(i) * b, cy = rnd(i + 50) * h, r = 30 + 60 * rnd(i + 90), n = 6; for (let j = 0; j < n; j++) { const w = j * PI / 3 + rnd(i + 7); x.strokeStyle = 'rgba(255,255,255,0.9)'; x.lineWidth = 3.5; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + Math.cos(w) * r, cy + Math.sin(w) * r); x.stroke(); for (let k = 1; k < 4; k++) for (const s of [-1, 1]) { const px = cx + Math.cos(w) * r * k / 4, py = cy + Math.sin(w) * r * k / 4, l = r * 0.28 * (1 - k / 5); x.strokeStyle = 'rgba(180,220,250,0.9)'; x.lineWidth = 2.5; x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.cos(w + s * 0.9) * l, py + Math.sin(w + s * 0.9) * l); x.stroke(); } } }
+  });
+}
+/** Risse von einem Punkt aus (Canvas), transparent. */
+export function rissTextur(name, px = 0.55, py = 0.45, farbe = 'rgba(20,34,52,0.9)') {
+  return canvasTextur(`lebens_riss|${name}|${px}|${py}`, 768, 480, (x, b, h) => { x.clearRect(0, 0, b, h); for (const [f, dick] of [['rgba(255,255,255,0.95)', 9], [farbe, 4]]) { x.strokeStyle = f; for (let i = 0; i < 13; i++) { let qx = px * b, qy = py * h, w = i * 2 * PI / 13 + 0.3 * rnd(i); x.lineWidth = dick; x.beginPath(); x.moveTo(qx, qy); for (let j = 0; j < 7; j++) { const l = 26 + 46 * rnd(i * 7 + j); qx += Math.cos(w) * l; qy += Math.sin(w) * l; w += (rnd(i * 3 + j * 11) - 0.5) * 0.9; x.lineTo(qx, qy); } x.stroke(); } x.lineWidth = dick * 0.6; for (const r of [36, 78, 128]) { x.beginPath(); for (let i = 0; i <= 13; i++) { const w = i * 2 * PI / 13, rr = r * (0.8 + 0.4 * rnd(i % 13 + r)); x[i ? 'lineTo' : 'moveTo'](px * b + Math.cos(w) * rr, py * h + Math.sin(w) * rr); } x.stroke(); } } });
+}
+ding('ding_auto', ['talking_car'], 'Sprechendes kleines Auto (Front zur Kamera, Gesicht auf der Front, Frontscheibe als Stirn, Arme mit Handschuhen). groesse 1.8 = echte Größe. „eis“ 0..1 = Scheibe vereist + Schnee auf dem Dach + Eiszapfen, „riss“ = Scheibe gesprungen, „decke“ = Abdeckung liegt auf der Scheibe.', {
+  farbe: F('#45c4d6', 'Lack'), eis: Z(0, 1, 0, 'Eis auf Scheibe, Schnee, Zapfen'), riss: J(false, 'Scheibe gesprungen'), decke: J(false, 'Abdeckung auf der Scheibe'), schild: { typ: 'text', max_laenge: 8, standard: 'BRRR 1', beschreibung: 'Nummernschild' },
+}, {
+  ohneBeine: true, hopp: 0.05,
+  geometrie: (g) => ({ b: 1.04 * g, h: 1.02 * g, t: 1.9 * g, gb: 0.72 * g, gh: 0.44 * g, gy: 0.44 * g, gz: 0.962 * g, armY: 0.42 * g, armZ: 0.72 * g, armL: 0.42 * g }),
+  baue({ THREE, g, a, add, gr, koerper, eigen }) {
+    const f = hex(a.farbe, '#45c4d6'), m = eigen(f, { rau: 0.32, metall: 0.1 }), dk = material('#23252e', { rau: 0.6 }), cr = material('#d7dde6', { metall: 0.6, rau: 0.3 }), K = (b, h, t, mm, x, y, z, r = 0.05, el = koerper) => { const o = kiste(b * g, h * g, t * g, '#fff', { rund: r * g, material: mm }); o.position.set(x * g, y * g, z * g); el.add(o); return o; };
+    K(1.04, 0.5, 1.9, m, 0, 0.42, 0, 0.1); K(1.08, 0.09, 1.96, dk, 0, 0.17, 0, 0.04); K(0.9, 0.36, 1.02, m, 0, 0.82, -0.3, 0.1); K(0.84, 0.25, 1.04, material('#7fb6d8', { rau: 0.12, metall: 0.2 }), 0, 0.81, -0.3, 0.06);
+    for (const s of [-1, 1]) { for (const z of [-0.6, 0.62]) { const r = zylinder(0.19 * g, 0.19 * g, 0.16 * g, '#1d1f26', { segmente: 24, rau: 0.9 }); r.rotation.z = PI / 2; add(r, s * 0.47 * g, 0.19 * g, z * g); const n = zylinder(0.1 * g, 0.1 * g, 0.17 * g, '#d7dde6', { segmente: 18, metall: 0.6, rau: 0.3 }); n.rotation.z = PI / 2; add(n, s * 0.475 * g, 0.19 * g, z * g); }
+      const li = zylinder(0.085 * g, 0.085 * g, 0.04 * g, '#fff7d6', { segmente: 22, rau: 0.15, leuchten: 0.45 }); li.rotation.x = PI / 2; add(li, s * 0.43 * g, 0.5 * g, 0.955 * g); const ri = torus(0.09 * g, 0.018 * g, '#d7dde6', { material: cr }); add(ri, s * 0.43 * g, 0.5 * g, 0.97 * g); K(0.1, 0.09, 0.13, m, s * 0.56, 0.72, 0.2, 0.03); }
+    K(0.34, 0.11, 0.03, material('#ffffff', { rau: 0.4 }), 0, 0.165, 0.985, 0.012); const txt = String(a.schild || 'BRRR 1').slice(0, 8), tx = canvasTextur(`ding_auto|${txt}`, 384, 120, (x, b, h) => { x.fillStyle = '#ffffff'; x.fillRect(0, 0, b, h); x.strokeStyle = '#1d1f26'; x.lineWidth = 8; x.strokeRect(6, 6, b - 12, h - 12); x.font = '400 82px "Lilita One", sans-serif'; x.fillStyle = '#1d1f26'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, b / 2, h / 2 + 6, b * 0.88); }); add(new THREE.Mesh(new THREE.PlaneGeometry(0.34 * g, 0.106 * g), new THREE.MeshStandardMaterial({ map: tx, roughness: 0.4 })), 0, 0.165 * g, 1.002 * g);
+    // Frontscheibe: schräg von (y .66, z .42) nach (y 1.0, z .19)
+    const S = gr(koerper, 0, 0.83 * g, 0.31 * g); S.rotation.x = -0.6; K(0.94, 0.42, 0.03, m, 0, 0, -0.012, 0.012, S); K(0.84, 0.34, 0.03, material('#4f7fa6', { rau: 0.1, metall: 0.25 }), 0, 0, 0.0, 0.012, S);
+    const lage = (tex, z, op = 1) => { const o = new THREE.Mesh(new THREE.PlaneGeometry(0.84 * g, 0.34 * g), new THREE.MeshStandardMaterial({ map: tex, transparent: true, opacity: op, roughness: 0.35, depthWrite: false })); o.position.z = z * g; o.renderOrder = 2; S.add(o); return o; };
+    if (a.eis > 0.02) { lage(eisTextur('auto', 1), 0.018, klemm(0.35 + a.eis)); const w = material('#ffffff', { rau: 1 }), wb = material('#cfeaff', { rau: 0.15 }); if (a.eis > 0.4) { K(0.86, 0.11, 0.96, w, 0, 1.03, -0.3, 0.05); K(0.86, 0.05, 0.3, w, 0, 0.675, 0.68, 0.025); for (let i = 0; i < 9; i++) { const l = (0.05 + 0.1 * rnd(i)) * g, k = new THREE.Mesh(new THREE.ConeGeometry(0.02 * g, l, 8), wb); k.rotation.x = PI; k.castShadow = true; add(k, (-0.46 + i * 0.115) * g, 0.125 * g - l / 2, 0.97 * g); } } }
+    if (a.riss) { const o = lage(rissTextur('auto'), 0.022); o.renderOrder = 3; }
+    if (a.decke) { const d = K(0.98, 0.5, 0.035, material('#3f6fd0', { rau: 0.95 }), 0, 0.02, 0.035, 0.015, S); for (let i = 0; i < 4; i++) K(0.985, 0.022, 0.037, material('#dfe6f5', { rau: 0.95 }), 0, -0.16 + i * 0.12, 0.036, 0.012, S); void d; }
+    const wi = [-1, 1].map((s) => { const q = gr(S, s * 0.2 * g - 0.12 * g, -0.17 * g, 0.03 * g); const b = kiste(0.36 * g, 0.022 * g, 0.02 * g, '#fff', { material: dk }); b.position.x = 0.18 * g; q.add(b); return q; });
+    return { zeit(t, P, p) { const w = p ? klemm(Math.abs(p.koerper[2]) * 3) : 0; wi.forEach((q) => { q.rotation.z = 0.12 + 0.5 * w * (0.5 + 0.5 * Math.sin(t * 14)); }); } };
+  },
+});
+ding('ding_router', ['talking_router'], 'Sprechender Router: Kasten mit Gesicht, zwei wackelnden Antennen und blinkenden Lämpchen. „staub“ = Spinnweben und Staub (aus dem Schrank).', { farbe: F('#f4f6fb', 'Gehäuse'), akzent: F('#2f7fe0', 'Streifen'), staub: J(false, 'staubig mit Spinnweben'), antennen: Z(0, 4, 2, 'Anzahl Antennen') }, {
+  geometrie: (g) => ({ b: 0.98 * g, h: 0.6 * g, t: 0.34 * g, gb: 0.78 * g, gh: 0.46 * g, gy: 0.33 * g, gz: 0.172 * g, armY: 0.26 * g, beinX: 0.24 * g }),
+  baue({ THREE, g, a, add, gr, koerper, eigen }) {
+    const m = eigen(a.staub ? '#c9c6bd' : hex(a.farbe, '#f4f6fb'), { rau: 0.4 }), dk = material('#2b2f3a', { rau: 0.5 }); add(kiste(0.98 * g, 0.6 * g, 0.34 * g, '#fff', { rund: 0.07 * g, material: m }), 0, 0.3 * g, 0); add(kiste(0.985 * g, 0.045 * g, 0.345 * g, hex(a.akzent, '#2f7fe0'), { rund: 0.02 * g }), 0, 0.075 * g, 0);
+    const n = Math.round(a.antennen), an = []; for (let i = 0; i < n; i++) { const u = n === 1 ? 0 : i / (n - 1) * 2 - 1, q = gr(koerper, u * 0.38 * g, 0.58 * g, -0.06 * g); add(kiste(0.085 * g, 0.62 * g, 0.05 * g, '#fff', { rund: 0.025 * g, material: dk }), 0, 0.33 * g, 0, q); add(kugel(0.05 * g, '#ff5a4a', { detail: 2, leuchten: 0.5 }), 0, 0.66 * g, 0, q); an.push([q, u, i]); }
+    const li = []; for (let i = 0; i < 5; i++) { const o = add(kiste(0.04 * g, 0.022 * g, 0.012 * g, '#35d06a', { leuchten: 1, schatten: false }), (-0.14 + i * 0.07) * g, 0.075 * g, 0.176 * g); o.material = o.material.clone(); li.push(o); }
+    if (a.staub) { const w = new THREE.LineBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.85 }), P = []; for (let k = 0; k < 6; k++) { const v = -k * PI / 10; P.push(0, 0, 0, Math.cos(v) * 0.26, Math.sin(v) * 0.26, 0); for (let r = 1; r < 5; r++) { if (k < 5) { const v2 = -(k + 1) * PI / 10; P.push(Math.cos(v) * r * 0.06, Math.sin(v) * r * 0.06, 0, Math.cos(v2) * r * 0.06, Math.sin(v2) * r * 0.06, 0); } } } const q = new THREE.BufferGeometry(); q.setAttribute('position', new THREE.Float32BufferAttribute(P.map((v) => v * g), 3)); for (const s of [1, -1]) { const l = new THREE.LineSegments(q, w); l.scale.x = s; l.position.set(-s * 0.48 * g, 0.59 * g, 0.18 * g); koerper.add(l); } for (let i = 0; i < 12; i++) { const o = kugel((0.02 + 0.025 * rnd(i)) * g, '#aaa59a', { detail: 1, rau: 1 }); o.scale.y = 0.5; add(o, (rnd(i + 3) - 0.5) * 0.9 * g, 0.605 * g, (rnd(i + 8) - 0.5) * 0.28 * g); } }
+    return { zeit(t, P, p) { const s = p ? klemm(Math.max(-p.arm_r[0], -p.arm_l[0]) / 2.6) : 0; for (const [q, u, i] of an) q.rotation.set(0.05 * Math.sin(t * 3 + i), 0, -u * (0.16 + 0.16 * s) + 0.06 * Math.sin(t * 4.1 + i * 1.7)); li.forEach((o, i) => { o.material.emissiveIntensity = 0.25 + (Math.sin(t * (7 + i * 2.3) + i) > 0 ? 1.1 : 0); }); } };
+  },
+});
+ding('ding_pfanne', ['talking_pan'], 'Sprechende Pfanne: steht aufrecht, Gesicht im Pfannenboden, Griff nach oben. „heiss“ 0..1 = glüht rot, „krumm“ 0..1 = verbeult/verbogen, „flecken“ = eingebrannt.', { farbe: F('#c3cad4', 'Stahl'), griff: F('#2b2f3a', 'Griff'), heiss: Z(0, 1, 0, 'glüht'), krumm: Z(0, 1, 0, 'verbogen'), flecken: J(false, 'eingebrannte Flecken') }, {
+  geometrie: (g) => ({ b: 1.06 * g, h: 1.06 * g, t: 0.2 * g, gb: 0.76 * g, gh: 0.56 * g, gy: 0.53 * g, gz: 0.052 * g, armY: 0.42 * g, beinX: 0.17 * g }),
+  baue({ THREE, g, a, add, gr, koerper, eigen }) {
+    const q = gr(koerper, 0, 0.53 * g, 0), h = a.heiss || 0, k = a.krumm || 0, m = eigen(hex(a.farbe, '#c3cad4'), { metall: 0.45, rau: 0.34 }), mi = eigen(hellig(hex(a.farbe, '#c3cad4'), 0.1), { metall: 0.25, rau: 0.45 }); if (h > 0.01) for (const x of [m, mi]) { x.emissive = new THREE.Color('#ff3a10'); x.emissiveIntensity = 0.85 * h; }
+    const sch = (r1, r2, t, mm, z, n = 48) => { const o = new THREE.Mesh(new THREE.CylinderGeometry(r1 * g, r2 * g, t * g, n), mm); o.rotation.x = PI / 2; o.position.z = z * g; o.castShadow = o.receiveShadow = true; q.add(o); return o; };
+    sch(0.47, 0.44, 0.07, mi, 0.01); const rand = new THREE.Mesh(new THREE.CylinderGeometry(0.53 * g, 0.45 * g, 0.2 * g, 48, 1, true), new THREE.MeshStandardMaterial({ color: m.color, metalness: 0.45, roughness: 0.34, side: THREE.DoubleSide, emissive: h > 0.01 ? new THREE.Color('#ff3a10') : new THREE.Color('#000000'), emissiveIntensity: 0.85 * h })); rand.rotation.x = PI / 2; rand.position.z = 0.05 * g; rand.castShadow = true; q.add(rand);
+    const wulst = torus(0.53 * g, 0.018 * g, '#fff', { material: m }); wulst.position.z = 0.15 * g; q.add(wulst); const gr1 = kiste(0.13 * g, 0.74 * g, 0.07 * g, hex(a.griff, '#2b2f3a'), { rund: 0.03 * g, rau: 0.6 }); gr1.position.set(0, 0.95 * g, 0.03 * g); gr1.rotation.x = -0.12; q.add(gr1); const v = kiste(0.17 * g, 0.12 * g, 0.075 * g, '#fff', { rund: 0.02 * g, material: m }); v.position.set(0, 0.56 * g, 0.05 * g); q.add(v); const loch = torus(0.035 * g, 0.012 * g, '#d7dde6', { metall: 0.6, rau: 0.3 }); loch.position.set(0, 1.25 * g, 0.035 * g); q.add(loch);
+    if (a.flecken) for (let i = 0; i < 13; i++) { const u = i * 2.4, r = (0.24 + 0.17 * rnd(i)) * g, o = new THREE.Mesh(new THREE.CircleGeometry((0.03 + 0.055 * rnd(i + 4)) * g, 9), material('#3a2415', { rau: 1 })); o.position.set(Math.cos(u) * r, Math.sin(u) * r, 0.0475 * g); q.add(o); }
+    if (k > 0.01) { q.rotation.set(0, 0, 0.1 * k); q.scale.set(1 + 0.1 * k, 1 - 0.12 * k, 1); q.traverse((o) => { if (o.geometry && o.geometry.attributes.position && !o.userData.krumm) { o.updateMatrix(); const G = o.geometry.clone(), p = G.attributes.position, P = new THREE.Vector3(), I = o.matrix.clone().invert(); for (let i = 0; i < p.count; i++) { P.fromBufferAttribute(p, i).applyMatrix4(o.matrix); P.z += k * (0.55 * P.x * P.x - 0.55 * P.y * P.y) / g; P.applyMatrix4(I); p.setXYZ(i, P.x, P.y, P.z); } G.computeVertexNormals(); o.geometry = G; o.userData.krumm = true; } }); }
+  },
+});
+ding('ding_ei', ['talking_egg'], 'Spiegelei mit Gesicht im Dotter, steht aufrecht; „kufen“ = Schlittschuhe.', { kufen: J(false, 'Schlittschuhe'), farbe: F('#ffc62e', 'Dotter') }, {
+  geometrie: (g) => ({ b: 0.86 * g, h: 0.84 * g, t: 0.12 * g, gb: 0.42 * g, gh: 0.36 * g, gy: 0.42 * g, gz: 0.235 * g, armY: 0.34 * g, armL: 0.34 * g }),
+  baue({ THREE, g, a, add, gr, koerper, eigen, gesicht }) {
+    const s = new THREE.Shape(); for (let i = 0; i <= 40; i++) { const u = i / 40 * 2 * PI, r = 0.43 + 0.035 * Math.sin(u * 3 + 0.6) + 0.03 * Math.sin(u * 5 + 2); s[i ? 'lineTo' : 'moveTo'](Math.cos(u) * r * g, Math.sin(u) * r * 0.97 * g); } const w = new THREE.Mesh(new THREE.ExtrudeGeometry(s, { depth: 0.05 * g, bevelEnabled: true, bevelSize: 0.02 * g, bevelThickness: 0.025 * g, bevelSegments: 3 }), eigen('#ffffff', { rau: 0.3 })); w.castShadow = w.receiveShadow = true; add(w, 0, 0.42 * g, -0.03 * g);
+    const d = add(new THREE.Mesh(new THREE.SphereGeometry(0.25 * g, 32, 20), eigen(hex(a.farbe, '#ffc62e'), { rau: 0.2 })), 0, 0.42 * g, 0.04 * g); d.scale.z = 0.72; const p = new THREE.Mesh(new THREE.SphereGeometry(0.253 * g, 24, 20, PI / 2 - 0.82, 1.64, PI / 2 - 0.72, 1.44), gesicht.mesh.material); p.scale.z = 0.73; p.renderOrder = 2; add(p, 0, 0.42 * g, 0.04 * g);
+    if (a.kufen) for (const x of [-1, 1]) { const q = add(kiste(0.03 * g, 0.045 * g, 0.36 * g, '#d7dde6', { metall: 0.7, rau: 0.2 }), x * 0.13 * g, -0.215 * g, 0.05 * g); void q; }
+    return { gesichtPlatziert: true };
+  },
+});
+ding('ding_tropfen', ['talking_drop'], 'Wassertropfen mit Gesicht (tanzt auf der heißen Pfanne).', { farbe: F('#4aa8f0', 'Farbe') }, {
+  geometrie: (g) => ({ b: 0.66 * g, h: 0.98 * g, t: 0.62 * g, gb: 0.5 * g, gh: 0.42 * g, gy: 0.33 * g, gz: 0.32 * g, armY: 0.34 * g, armL: 0.34 * g }),
+  baue({ THREE, g, a, add, eigen, gesicht }) {
+    const pr = []; for (let i = 0; i <= 26; i++) { const u = i / 26, y = u * 0.98, r = y < 0.498 ? Math.sqrt(Math.max(0, 0.1089 - (y - 0.33) ** 2)) : 0.284 * (0.98 - y) / 0.482; pr.push(new THREE.Vector2(Math.max(0.001, r) * g, y * g)); } const m = eigen(hex(a.farbe, '#4aa8f0'), { rau: 0.08, metall: 0.05 }); const o = add(new THREE.Mesh(new THREE.LatheGeometry(pr, 40), m)); o.castShadow = o.receiveShadow = true;
+    const p = new THREE.Mesh(new THREE.SphereGeometry(0.34 * g, 24, 20, PI / 2 - 0.86, 1.72, PI / 2 - 0.66, 1.32), gesicht.mesh.material); p.renderOrder = 2; add(p, 0, 0.33 * g, 0.004 * g); const gl = add(kugel(0.05 * g, '#ffffff', { detail: 2, leuchten: 0.6, schatten: false }), -0.17 * g, 0.62 * g, 0.2 * g); gl.scale.set(0.6, 1.3, 0.4); return { gesichtPlatziert: true };
+  },
+});
+ding('ding_wurm', ['talking_worm'], 'Regenwurm mit Gesicht, sitzt aufrecht und wiegt sich; keine Arme.', { farbe: F('#ef8fa0', 'Farbe') }, {
+  ohneBeine: true, hopp: 0.12,
+  geometrie: (g) => ({ b: 0.36 * g, h: 1.05 * g, t: 0.36 * g, gb: 0.34 * g, gh: 0.32 * g, gy: 0.86 * g, gz: 0.185 * g, armY: 0.55 * g, armL: 0.26 * g, armD: 0.05 * g }),
+  baue({ THREE, g, a, add, gr, koerper, eigen, gesicht }) {
+    const f = hex(a.farbe, '#ef8fa0'), m = eigen(f, { rau: 0.45 }), m2 = eigen(hellig(f, 0.12), { rau: 0.45 }), n = 12, el = []; for (let i = 0; i < n; i++) { const u = i / (n - 1), o = add(new THREE.Mesh(new THREE.SphereGeometry((0.165 + 0.02 * u) * g, 22, 16), i % 3 === 1 ? m2 : m)); o.castShadow = o.receiveShadow = true; o.scale.y = 0.62; el.push([o, u]); } for (let i = 0; i < 5; i++) { const o = add(new THREE.Mesh(new THREE.SphereGeometry((0.16 - 0.018 * i) * g, 18, 14), i % 3 === 1 ? m2 : m), (0.12 + 0.13 * i) * g, 0.1 * g, -0.1 * g); o.castShadow = true; }
+    const k = gr(koerper, 0, 0.86 * g, 0), kk = new THREE.Mesh(new THREE.SphereGeometry(0.2 * g, 28, 22), m); kk.castShadow = true; k.add(kk); const p = new THREE.Mesh(new THREE.SphereGeometry(0.203 * g, 24, 20, PI / 2 - 0.85, 1.7, PI / 2 - 0.75, 1.5), gesicht.mesh.material); p.renderOrder = 2; k.add(p);
+    return { gesichtPlatziert: true, zeit(t) { const w = (u) => 0.07 * g * Math.sin(t * 2.4 + u * 2.6) * u; for (const [o, u] of el) o.position.set(w(u), (0.09 + 0.7 * u) * g, 0.03 * g * Math.sin(u * PI)); k.position.x = w(1.1); k.rotation.z = -0.12 * Math.sin(t * 2.4 + 2.6); } };
+  },
+});

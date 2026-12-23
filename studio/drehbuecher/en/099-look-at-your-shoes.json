@@ -171,15 +171,15 @@
    "id": "stopp",
    "von": 0,
    "ort": {
-    "name": "schulflur"
+    "name": "strasse_vorstadt"
    },
    "licht": "tag",
    "figuren": {
     "kid": {
      "pos": [
-      0.35,
+      0.12,
       0,
-      0.1
+      -0.9
      ],
      "ausdruck": "schreien",
      "richtung": 0
@@ -190,11 +190,11 @@
      "id": "torte",
      "typ": "kuchen",
      "pos": [
-      0.12,
-      1.32,
-      1.35
+      -0.38,
+      1.5,
+      0.9
      ],
-     "groesse": 1.25
+     "groesse": 0.62
     }
    ],
    "aktionen": [
@@ -206,8 +206,8 @@
      "haltung": "rennen",
      "geste": "offene_haende",
      "moment": 0.4,
-     "hoehe": 0.62,
-     "kippen": 58
+     "hoehe": 0.5,
+     "kippen": 40
     }
    ],
    "effekte": [
@@ -216,9 +216,9 @@
      "von": "S01~stop",
      "dauer": 0.59,
      "pos": [
-      0.35,
+      0.1,
       1.2,
-      0.1
+      -0.8
      ],
      "funken": 40,
      "blitz": 0.5
@@ -229,9 +229,9 @@
      "von": 0,
      "dauer": 0.34,
      "nach": [
-      0.2,
-      1.5,
-      1.9
+      -0.3,
+      1.62,
+      1.3
      ],
      "ausrichten": false,
      "wackeln": 0.4
@@ -241,24 +241,24 @@
     {
      "kamera": {
       "pos": [
-       -0.95,
-       0.62,
+       -0.8,
+       0.8,
        3.5
       ],
       "blick": [
-       0.15,
-       1.1,
-       0.6
+       0.0,
+       1.2,
+       -0.3
       ],
       "pos_ende": [
-       0.75,
-       0.72,
-       3.35
+       0.45,
+       0.85,
+       3.4
       ],
       "blick_ende": [
-       0.2,
-       1.1,
-       0.6
+       0.02,
+       1.2,
+       -0.3
       ],
       "fov": 50
      }
@@ -354,30 +354,25 @@
     },
     {
      "wer": "laengs",
-     "was": "zeigen",
+     "was": "winken",
      "von": "S03~left-0.1",
-     "dauer": 0.8,
-     "ziel": [
-      0.45,
-      0.5,
-      3
-     ]
+     "dauer": 0.9
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.1,
-       1.45,
-       4.4
+       0,
+       1.5,
+       5.4
       ],
       "blick": [
-       -0.05,
-       0.8,
+       -0.12,
+       0.85,
        0
       ],
-      "fov": 40,
+      "fov": 44,
       "bewegung": "leicht_ran"
      }
     }
@@ -451,7 +446,7 @@
    "id": "leben",
    "von": "S05-0.12",
    "ort": {
-    "name": "schulflur"
+    "name": "strasse_vorstadt"
    },
    "licht": "tag",
    "figuren": {
@@ -510,7 +505,7 @@
      "text": "AGE 3",
      "von": "S05-0.1",
      "bis": "S05~tying-0.03",
-     "bild_y": 0.13
+     "bild_y": 0.71
     },
     {
      "typ": "meme",
@@ -518,7 +513,7 @@
      "text": "AGE 15",
      "von": "S05~tying+0.23",
      "bis": "S05~whole-0.27",
-     "bild_y": 0.13
+     "bild_y": 0.71
     },
     {
      "typ": "meme",
@@ -526,7 +521,7 @@
      "text": "AGE 85",
      "von": "S05~whole",
      "bis": "S06-0.24",
-     "bild_y": 0.13
+     "bild_y": 0.71
     }
    ],
    "einstellungen": [
@@ -535,7 +530,7 @@
       "pos": [
        -1.45,
        0.95,
-       2.6
+       3.0
       ],
       "blick": [
        -1.5,
@@ -552,11 +547,11 @@
       "pos": [
        0,
        1.15,
-       3.4
+       4.0
       ],
       "blick": [
        0,
-       0.85,
+       0.8,
        0.2
       ],
       "fov": 42,
@@ -569,11 +564,11 @@
       "pos": [
        1.45,
        1.2,
-       3.4
+       4.0
       ],
       "blick": [
        1.5,
-       0.85,
+       0.8,
        0.2
       ],
       "fov": 42,
@@ -610,14 +605,9 @@
     },
     {
      "wer": "laengs",
-     "was": "zeigen",
+     "was": "haende_hoch",
      "von": "S06~bow-0.15",
-     "dauer": 0.8,
-     "ziel": [
-      0,
-      1.2,
-      0.3
-     ]
+     "dauer": 0.9
     }
    ],
    "einstellungen": [
@@ -625,15 +615,15 @@
      "kamera": {
       "pos": [
        0,
-       3.2104999999999997,
-       2.0043
+       3.4549999999999996,
+       2.8061
       ],
       "blick": [
        0,
-       1.02,
-       0.12
+       0.86,
+       0.22
       ],
-      "fov": 38,
+      "fov": 42,
       "bewegung": "schnell_ran"
      }
     }
@@ -662,12 +652,12 @@
      "id": "pfeil",
      "typ": "lebens_pfeil",
      "pos": [
-      0.42,
-      1.16,
-      0.2
+      0.52,
+      1.1,
+      0.25
      ],
      "doppelt": true,
-     "laenge": 1.35,
+     "laenge": 1.2,
      "kipp": 48,
      "dicke": 0.09
     }
@@ -706,15 +696,15 @@
      "kamera": {
       "pos": [
        0.1,
-       3.0615000000000006,
-       1.8709000000000002
+       3.315,
+       2.6633
       ],
       "blick": [
        0.1,
-       1.02,
-       0.12
+       0.86,
+       0.22
       ],
-      "fov": 38,
+      "fov": 42,
       "bewegung": "leicht_ran"
      }
     }
@@ -756,7 +746,7 @@
       1.2,
       0.75
      ],
-     "breite": 1.15,
+     "breite": 1.1,
      "hoehe": 1.0,
      "text": "GRANNY KNOT"
     }
@@ -790,16 +780,16 @@
     {
      "kamera": {
       "pos": [
-       0.05,
-       1.5,
-       4.9
+       0.1,
+       1.6,
+       6.2
       ],
       "blick": [
-       0.05,
-       1.12,
+       0.12,
+       1.15,
        0
       ],
-      "fov": 42,
+      "fov": 44,
       "bewegung": "leicht_ran"
      }
     }
@@ -815,12 +805,12 @@
    "figuren": {
     "locker1": {
      "pos": [
-      -1.0,
+      -0.2,
       0,
-      -0.3
+      -1.9
      ],
      "ausdruck": "panik",
-     "richtung": 25
+     "richtung": 0
     }
    },
    "aktionen": [
@@ -837,11 +827,11 @@
      "von": "S09-0.12",
      "dauer": 1.4,
      "ziel": [
-      1.0,
       0,
-      0.5
+      0,
+      0.3
      ],
-     "tempo": 2.4
+     "tempo": 2.2
     }
    ],
    "effekte": [
@@ -862,17 +852,17 @@
     {
      "kamera": {
       "pos": [
-       0,
+       0.1,
        1.5,
        4.4
       ],
       "blick": [
        0,
-       0.75,
-       0
+       0.8,
+       -0.2
       ],
       "fov": 42,
-      "bewegung": "fahrt_rechts"
+      "bewegung": "leicht_ran"
      }
     }
    ]
@@ -887,12 +877,12 @@
    "figuren": {
     "locker2": {
      "pos": [
-      -0.4,
       0,
-      0
+      0,
+      -0.7
      ],
      "ausdruck": "schwindelig",
-     "richtung": 12
+     "richtung": 0
     }
    },
    "aktionen": [
@@ -909,11 +899,11 @@
      "von": "S09~shakes+0.05",
      "dauer": 1.3,
      "ziel": [
-      0.6,
       0,
-      0.5
+      0,
+      0.6
      ],
-     "tempo": 1.8
+     "tempo": 1.4
     }
    ],
    "einstellungen": [
@@ -921,15 +911,15 @@
      "kamera": {
       "pos": [
        0.1,
-       1.9,
-       3.3
+       1.7,
+       3.9
       ],
       "blick": [
-       0.05,
-       0.95,
-       0.2
+       0,
+       0.85,
+       0
       ],
-      "fov": 40,
+      "fov": 42,
       "bewegung": "wackeln"
      }
     }
@@ -945,18 +935,18 @@
    "figuren": {
     "offen": {
      "pos": [
-      0.5,
+      0.42,
       0,
-      0.2
+      0.5
      ],
      "ausdruck": "angst",
-     "richtung": -10
+     "richtung": -6
     },
     "rechts": {
      "pos": [
-      -0.35,
-      1.25,
-      0.35
+      -0.55,
+      1.5,
+      -0.1
      ],
      "ausdruck": "gelangweilt",
      "richtung": 6
@@ -976,27 +966,27 @@
      "von": "S10~then",
      "dauer": 0.55,
      "ziel": [
-      -0.2,
+      -0.5,
       0,
-      0.45
+      0.1
      ],
-     "hoehe": 0.12
+     "hoehe": 0.05
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.05,
-       0.75,
-       3.7
+       0,
+       1.0,
+       5.2
       ],
       "blick": [
-       0.05,
-       0.75,
+       0,
+       0.85,
        0.2
       ],
-      "fov": 42,
+      "fov": 44,
       "bewegung": "ranfahren"
      }
     }
@@ -1006,7 +996,7 @@
    "id": "bam",
    "von": "S11-0.08",
    "ort": {
-    "name": "schulflur"
+    "name": "strasse_vorstadt"
    },
    "licht": "tag",
    "figuren": {
@@ -1027,9 +1017,9 @@
      "pos": [
       0,
       0.02,
-      0.55
+      0.5
      ],
-     "groesse": 1.3
+     "groesse": 0.62
     }
    ],
    "aktionen": [
@@ -1043,17 +1033,6 @@
    ],
    "effekte": [
     {
-     "typ": "lichtblitz",
-     "von": "S11+0.12",
-     "dauer": 0.25,
-     "pos": [
-      0,
-      0.5,
-      0.6
-     ],
-     "staerke": 0.7
-    },
-    {
      "typ": "lebens_spritzer",
      "von": "S11+0.16",
      "dauer": 0.56,
@@ -1065,9 +1044,9 @@
      "farbe": "#fff3e4",
      "radius": 0.25,
      "kraft": 3.4,
-     "weite": 1.5,
-     "anzahl": 120,
-     "tropfen": 0.05,
+     "weite": 1.6,
+     "anzahl": 60,
+     "tropfen": 0.035,
      "krone": false
     },
     {
@@ -1084,16 +1063,16 @@
     {
      "kamera": {
       "pos": [
-       0.25,
-       0.55,
-       3.0
+       0.3,
+       0.95,
+       3.6
       ],
       "blick": [
        0,
-       0.45,
-       0.2
+       0.6,
+       0
       ],
-      "fov": 46,
+      "fov": 48,
       "bewegung": "wackeln"
      }
     }
@@ -1109,12 +1088,12 @@
    "figuren": {
     "laengs": {
      "pos": [
-      -0.35,
+      -0.25,
       0,
       0.4
      ],
      "ausdruck": "idee",
-     "richtung": 6
+     "richtung": 4
     }
    },
    "requisiten": [
@@ -1122,11 +1101,11 @@
      "id": "uhr",
      "typ": "uhr",
      "pos": [
-      0.85,
-      1.3,
+      0.62,
+      2.0,
       -0.7
      ],
-     "radius": 0.75,
+     "radius": 0.5,
      "uhrzeit": "12:00"
     }
    ],
@@ -1140,30 +1119,25 @@
     },
     {
      "wer": "laengs",
-     "was": "zeigen",
+     "was": "jubeln",
      "von": "S12~one-0.15",
-     "dauer": 1.0,
-     "ziel": [
-      0.85,
-      1.3,
-      -0.7
-     ]
+     "dauer": 1.1
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.1,
-       1.4,
-       4.4
+       0.05,
+       1.5,
+       5.2
       ],
       "blick": [
-       0.1,
-       0.85,
+       0.05,
+       1.0,
        0
       ],
-      "fov": 40,
+      "fov": 44,
       "bewegung": "leicht_ran"
      }
     }
@@ -1220,15 +1194,15 @@
      "kamera": {
       "pos": [
        0,
-       3.285,
-       2.071
+       3.525,
+       2.8775
       ],
       "blick": [
        0,
-       1.02,
-       0.12
+       0.86,
+       0.22
       ],
-      "fov": 38,
+      "fov": 42,
       "bewegung": "leicht_ran"
      }
     }
@@ -1450,7 +1424,7 @@
      "haut": "#f0c49c",
      "aermel": "#2f6fdb",
      "arm": 5,
-     "roll": 62,
+     "roll": -100,
      "groesse": 0.8
     },
     {
@@ -1465,7 +1439,7 @@
      "haut": "#f0c49c",
      "aermel": "#2f6fdb",
      "arm": 5,
-     "roll": -62,
+     "roll": 100,
      "links": true,
      "groesse": 0.8
     }
@@ -1575,15 +1549,15 @@
      "kamera": {
       "pos": [
        0,
-       1.35,
-       3.2
+       1.4,
+       3.8
       ],
       "blick": [
        0,
        0.8,
        0.1
       ],
-      "fov": 38,
+      "fov": 40,
       "bewegung": "schnell_ran"
      }
     }
@@ -1613,15 +1587,14 @@
      "typ": "lebens_pfeil",
      "pos": [
       0,
-      1.5,
-      0.32
+      1.72,
+      0.3
      ],
      "doppelt": true,
-     "laenge": 1.5,
+     "laenge": 1.25,
      "roll": 90,
-     "kipp": 48,
-     "dicke": 0.09,
-     "farbe": "#7ce38b"
+     "dicke": 0.08,
+     "farbe": "#35c759"
     }
    ],
    "aktionen": [
@@ -1649,15 +1622,15 @@
      "kamera": {
       "pos": [
        0,
-       3.09875,
-       1.9042500000000002
+       1.75,
+       4.0
       ],
       "blick": [
        0,
-       1.02,
-       0.12
+       0.95,
+       0.1
       ],
-      "fov": 38,
+      "fov": 42,
       "bewegung": "leicht_ran"
      }
     }
@@ -1756,14 +1729,14 @@
       "pos": [
        0,
        1.6,
-       2.9
+       3.6
       ],
       "blick": [
        0,
-       0.95,
+       0.8,
        0.1
       ],
-      "fov": 38,
+      "fov": 40,
       "bewegung": "schnell_ran"
      }
     }
@@ -1775,7 +1748,7 @@
    "ort": {
     "name": "lebens_boden"
    },
-   "licht": "goldene_stunde_hell",
+   "licht": "innen_gemuetlich",
    "figuren": {
     "quer": {
      "pos": [
@@ -1919,13 +1892,13 @@
    "id": "ungesehen",
    "von": "S24-0.12",
    "ort": {
-    "name": "schulflur"
+    "name": "strasse_vorstadt"
    },
    "licht": "tag",
    "figuren": {
     "a": {
      "pos": [
-      -0.62,
+      -0.72,
       0,
       -0.5
      ],
@@ -1934,7 +1907,7 @@
     },
     "b": {
      "pos": [
-      0.62,
+      0.72,
       0,
       -0.5
      ],
@@ -1945,7 +1918,7 @@
      "pos": [
       0,
       0,
-      1.0
+      0.2
      ],
      "ausdruck": "entsetzt",
      "richtung": 0
@@ -1956,24 +1929,24 @@
      "id": "r1",
      "typ": "lebens_rahmen",
      "pos": [
-      -0.6,
-      0.16,
+      -0.7,
+      0.14,
       -0.2
      ],
-     "breite": 0.42,
-     "hoehe": 0.3,
+     "breite": 0.5,
+     "hoehe": 0.34,
      "text": "GRANNY"
     },
     {
      "id": "r2",
      "typ": "lebens_rahmen",
      "pos": [
-      0.6,
-      0.16,
+      0.7,
+      0.14,
       -0.2
      ],
-     "breite": 0.42,
-     "hoehe": 0.3,
+     "breite": 0.5,
+     "hoehe": 0.34,
      "text": "GRANNY"
     }
    ],
@@ -2014,12 +1987,12 @@
      "kamera": {
       "pos": [
        0.0,
-       1.05,
-       3.9
+       1.15,
+       5.2
       ],
       "blick": [
        0,
-       0.82,
+       0.75,
        0
       ],
       "fov": 46,
@@ -2135,7 +2108,7 @@
    "id": "domino",
    "von": "S26.ende+0.12",
    "ort": {
-    "name": "schulflur"
+    "name": "strasse_vorstadt"
    },
    "licht": "tag",
    "figuren": {
@@ -2215,15 +2188,15 @@
      "kamera": {
       "pos": [
        0,
-       1.35,
-       4.6
+       2.0,
+       6.4
       ],
       "blick": [
        0,
-       0.7,
+       0.75,
        -0.3
       ],
-      "fov": 46,
+      "fov": 44,
       "bewegung": "ranfahren"
      }
     }
@@ -2233,15 +2206,15 @@
    "id": "wieder",
    "von": "S26.ende+1.95",
    "ort": {
-    "name": "schulflur"
+    "name": "strasse_vorstadt"
    },
    "licht": "tag",
    "figuren": {
     "kid": {
      "pos": [
-      0.35,
+      0.12,
       0,
-      0.1
+      -0.9
      ],
      "ausdruck": "schreien",
      "richtung": 0
@@ -2252,11 +2225,11 @@
      "id": "torte",
      "typ": "kuchen",
      "pos": [
-      0.12,
-      1.32,
-      1.35
+      -0.38,
+      1.5,
+      0.9
      ],
-     "groesse": 1.25
+     "groesse": 0.62
     }
    ],
    "aktionen": [
@@ -2268,8 +2241,8 @@
      "haltung": "rennen",
      "geste": "offene_haende",
      "moment": 0.4,
-     "hoehe": 0.62,
-     "kippen": 58
+     "hoehe": 0.5,
+     "kippen": 40
     }
    ],
    "effekte": [
@@ -2278,9 +2251,9 @@
      "von": "S26.ende+2.0",
      "dauer": 1.3,
      "pos": [
-      0.35,
+      0.1,
       1.2,
-      0.1
+      -0.8
      ],
      "funken": 40,
      "blitz": 0
@@ -2290,14 +2263,14 @@
     {
      "kamera": {
       "pos": [
-       -0.95,
-       0.62,
+       -0.8,
+       0.8,
        3.5
       ],
       "blick": [
-       0.15,
-       1.1,
-       0.6
+       0.0,
+       1.2,
+       -0.3
       ],
       "fov": 50,
       "bewegung": "leicht_ran"
