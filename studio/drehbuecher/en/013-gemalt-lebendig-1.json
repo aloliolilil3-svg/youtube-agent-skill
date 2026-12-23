@@ -488,13 +488,13 @@
           "von": "S03~some",
           "verzoegerung": 0.15,
           "staerke": 1.2,
-          "bis": "S05~everything-2.75"
+          "bis": "S05~everything-3.0"
         },
         {
           "typ": "countdown",
           "objekt": "huhn",
           "von": "S03~had",
-          "bis": "S05~everything-2.75",
+          "bis": "S05~everything-3.0",
           "start": 60
         }
       ],
@@ -530,7 +530,7 @@
           "wer": "junge",
           "was": "panikarme",
           "von": "S03~talent-0.25",
-          "bis": "S05~everything-2.75"
+          "bis": "S05~everything-3.0"
         },
         {
           "wer": "huhn",
@@ -582,7 +582,7 @@
     },
     {
       "id": "bank",
-      "von": "S05~everything-2.75",
+      "von": "S05~everything-3.0",
       "ort": "park",
       "licht": "goldene_stunde",
       "figuren": {
@@ -599,7 +599,7 @@
           "lage": "flach",
           "bissen": 2,
           "groesse": 0.7,
-          "bis": "S05~everything+0.35"
+          "bis": "S05~everything+0.1"
         },
         {
           "id": "buch2",
@@ -622,35 +622,35 @@
         {
           "typ": "countdown",
           "objekt": "finn",
-          "von": "S05~everything-2.7",
-          "bis": "S05~everything+0.9",
+          "von": "S05~everything-2.95",
+          "bis": "S05~everything+0.65",
           "start": 3,
           "ende": 0
         },
         {
           "typ": "wuerfel_zerfall",
           "objekt": "pizza2",
-          "von": "S05~everything+0.3"
+          "von": "S05~everything+0.05"
         }
       ],
       "aktionen": [
         {
           "wer": "finn",
           "was": "grosser_bissen",
-          "von": "S05~everything-0.5",
+          "von": "S05~everything-0.75",
           "bis": "S06-0.3",
           "ausdruck": "bissbereit"
         },
         {
           "wer": "finn",
           "ausdruck": "enttaeuscht",
-          "von": "S05~everything+0.55"
+          "von": "S05~everything+0.3"
         },
         {
           "wer": "finn",
           "was": "anschauen",
           "ziel": "kamera",
-          "von": "S05~everything+0.75",
+          "von": "S05~everything+0.5",
           "bis": "S06-0.3"
         }
       ],
@@ -661,7 +661,7 @@
             "ziel": "finn",
             "bild_y": 0.45
           },
-          "notiz": "The problem? – Finn isst auf der Bank, der Zähler zählt 00:03, 00:02"
+          "notiz": "The problem? – Finn isst auf der Bank, der Zähler zählt 00:03 (Tick in der Pause vor „The“), 00:02 (Tick in der Pause vor „As“)"
         },
         {
           "von": "S05-0.05",
@@ -672,10 +672,10 @@
             "bewegung": "ranfahren",
             "staerke": 0.7
           },
-          "notiz": "großer Bissen – 00:01, 00:00 (auf „everything just vanished“), die Pizza zerfällt in bunte Würfel"
+          "notiz": "großer Bissen – 00:01, 00:00 genau auf „everything“: die Pizza zerfällt in bunte Würfel"
         },
         {
-          "von": "S05~everything+0.5",
+          "von": "S05~everything+0.25",
           "kamera": {
             "preset": "gross",
             "ziel": "finn",
@@ -1074,7 +1074,7 @@
             ],
             "blick": [
               -1.85,
-              1.05,
+              0.95,
               -0.7
             ],
             "pos_ende": [

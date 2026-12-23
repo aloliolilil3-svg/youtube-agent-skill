@@ -53,39 +53,47 @@ geste({
 });
 
 // ---------------------------------------------------------------- gegenstemmen (Hörner packen)
+// Die Hände greifen schulterbreit (Gesicht bleibt frei) einen quer liegenden „Griff“ vor/über dem Kopf – z. B. das
+// gerade Querstück eines Horns des Wolkenstiers. „hoehe“/„vor“ = Punkt der Hände (m über dem Boden bzw. vor der
+// Figur); Armwinkel und Streckung werden daraus berechnet, Vorbeugen und gestemmte Beine kommen dazu.
 geste({
   name: 'gegenstemmen', aliase: ['dagegenstemmen', 'hoerner_packen', 'brace', 'gegendruecken'],
-  beschreibung: 'Stemmt sich mit aller Kraft gegen etwas Großes vor sich (Hörner eines Riesenstiers, Felsen): vorgebeugt, ein Bein weit zurück, beide Arme schräg nach oben vorn und etwas gestreckt, die Hände greifen nah beieinander (um ein Horn) – zittert vor Anstrengung.',
-  standard_dauer: 2, ein: 0.2, aus: 0.3, ausdruck: 'entschlossen',
+  beschreibung: 'Stemmt sich mit aller Kraft gegen etwas Großes vor sich und hält es mit beiden Händen schulterbreit vor/über dem Kopf (Querstück eines Horns beim Wolkenstier, Balken, Felsen): vorgebeugt, ein Bein weit zurück, Arme schräg nach oben (so weit gestreckt, dass die Hände den Punkt „hoehe“/„vor“ erreichen), zittert vor Anstrengung; das Gesicht bleibt zwischen den Armen frei (Ausdruck selbst setzen, z. B. „entschlossen“ oder „hauchen_kraft“).',
+  standard_dauer: 2, ein: 0.2, aus: 0.3,
   parameter: {
-    winkel: { typ: 'zahl', min: 0, max: 85, standard: 62, beschreibung: 'Richtung der Arme in Grad über waagrecht (0 = Hände auf Schulterhöhe nach vorn, 62 = schräg hoch knapp über den Kopf, 85 = fast senkrecht)' },
-    lehnen: { typ: 'zahl', min: 0, max: 0.6, standard: 0.28, beschreibung: 'wie weit vorgebeugt (Radiant)' },
-    abstand: { typ: 'zahl', min: 0.1, max: 1, standard: 0.34, beschreibung: 'Abstand der Hände in m (0.34 = um ein dickes Horn)' },
+    hoehe: { typ: 'zahl', min: 0.3, max: 2.6, standard: 1.36, beschreibung: 'Höhe der Hände über dem Boden in m (Kind: 1.36 = knapp über der Stirn; der Griff liegt darauf)' },
+    vor: { typ: 'zahl', min: 0, max: 1.2, standard: 0.38, beschreibung: 'so weit vor der Figur (m, in Blickrichtung) liegen die Hände' },
+    lehnen: { typ: 'zahl', min: 0, max: 0.6, standard: 0.2, beschreibung: 'wie weit vorgebeugt (Radiant)' },
     zittern: { typ: 'zahl', min: 0, max: 1, standard: 0.6, beschreibung: 'Zittern vor Anstrengung' },
   },
   maske: ['arm_r', 'arm_l', 'koerper', 'kopf', 'bein_r', 'bein_l', 'wurzel'],
   pose(l, d, p, info) {
-    const m = info && info.masse;
-    const L = m ? m.huefte : 0.74;
-    const armX = m ? m.arm.x : 0.51, armL = m ? m.arm.l : 0.66;
-    const lehnen = p.lehnen ?? 0.28, w = ((p.winkel ?? 62) * PI) / 180;
-    const streck = 0.18;
-    // Hände zusammenführen (Arme neigen sich zur Mitte)
-    const quer = Math.asin(clamp((armX - (p.abstand ?? 0.34) / 2) / (armL * (1 + streck) * 0.95), 0, 0.9));
+    const R = gegenstemmenArme(info && info.masse, p);
     const z = (p.zittern ?? 0.6) * Math.sin(2 * PI * 12 * l);
-    const ax = -(PI / 2 + w + lehnen);
-    const hinten = 0.42, vorn = -0.22;
-    const dy = -L * (1 - Math.cos(Math.max(hinten, -vorn)));
     return {
-      arm_r: [ax + 0.01 * z, 0, quer], arm_l: [ax + 0.01 * z, 0, -quer],
-      arm_streck: [streck, streck, 0],
-      koerper: [lehnen + 0.012 * z, 0, 0.01 * z],
-      kopf: [-0.32 + 0.02 * z, 0.02 * z, 0],
-      bein_r: [hinten, 0, -0.06], bein_l: [vorn, 0, 0.06],
-      wurzel: [0, dy * 0.6, -0.05],
+      arm_r: [R.ax + 0.008 * z, 0, -0.03], arm_l: [R.ax + 0.008 * z, 0, 0.03],
+      arm_streck: [R.streck, R.streck, 0],
+      koerper: [R.lehnen + 0.01 * z, 0, 0.008 * z],
+      kopf: [-0.06 + 0.015 * z, 0.015 * z, 0],
+      bein_r: [R.hinten, 0, -0.05], bein_l: [R.vorn, 0, 0.05],
+      wurzel: [0, R.dy, 0],
     };
   },
 });
+
+/** Armwinkel (x, Radiant) und Streckung, damit die Hände bei vorgebeugtem Körper den Punkt hoehe/vor erreichen. */
+export function gegenstemmenArme(m, p) {
+  const H = m ? m.huefte : 0.74, armY = m ? m.arm.y : 0.62;
+  const handL = m ? m.arm.l - 0.06 * m.skala : 0.6;
+  const lehnen = p.lehnen ?? 0.2;
+  const hinten = 0.42, vorn = -0.22;
+  const dy = -H * (1 - Math.cos(hinten));
+  const sy = H + dy + armY * Math.cos(lehnen), sz = armY * Math.sin(lehnen);     // Schultergelenk
+  const vy = (p.hoehe ?? 1.36) - sy, vz = (p.vor ?? 0.38) - sz;
+  const dist = Math.hypot(vy, vz);
+  const welt = Math.atan2(vz, -vy);                 // Winkel des Arms von „senkrecht nach unten“ Richtung vorn
+  return { ax: -(welt + lehnen), streck: clamp(dist / handL - 1, 0, 0.5), lehnen, hinten, vorn, dy };
+}
 
 // ---------------------------------------------------------------- stupsen (Nase/Stirn)
 geste({

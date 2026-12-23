@@ -36,15 +36,16 @@ const W = {
   kopf: { b: 1.5, h: 1.3, t: 1.35 },
   schnauze: { b: 1.15, h: 0.62, t: 0.5, y: -0.32 },
   // Hornkurve im Kopf (rechte Seite = −X; links gespiegelt): Punkte von der Wurzel zur Spitze
-  horn: [[-0.6, 0.42, -0.05], [-0.98, 0.5, 0.02], [-1.25, 0.64, 0.12], [-1.38, 0.88, 0.3], [-1.33, 1.14, 0.52], [-1.16, 1.34, 0.7]],
-  hornR: [0.26, 0.22, 0.18, 0.14, 0.09, 0.03],   // Radien entlang der Kurve (Wurzel … Spitze)
-  griff: 0.46,                       // Griff-Ringe bei diesem Anteil der Hornlänge (0 = Wurzel, 1 = Spitze)
+  horn: [[-0.6, 0.4, -0.04], [-0.95, 0.44, -0.02], [-1.35, 0.47, 0.0], [-1.75, 0.5, 0.03], [-2.04, 0.62, 0.1], [-2.18, 0.86, 0.22], [-2.12, 1.1, 0.34]],
+  hornR: [0.23, 0.19, 0.165, 0.14, 0.11, 0.07, 0.025],  // Radien entlang der Kurve (Wurzel … Spitze)
+  griff: 0.39,                       // Griff-Mitte bei diesem Anteil der Hornlänge (0 = Wurzel, 1 = Spitze) – das gerade Stück quer
+  griffBreite: 0.5,                  // Abstand der zwei Griff-Ringe (m, entlang des Horns) – die Kinderhände fassen knapp außen daneben
   schwanz: { y: 3.35, z: -5.35 },
 };
 const KOPF0 = [0, W.hals.y + W.kopfRel[1], W.hals.z + W.kopfRel[2]];   // Kopfmitte in Ruhe
 
 // Druckhaltung (Geste „schieben“): Vorderteil sinkt, Hals senkt sich, Kopf hebt die Stirn etwas
-const DRUCK = { senken: 0.26, hals: 1.02, kopf: -0.36, vorderbein: 0, hinterbein: 0.12 };
+const DRUCK = { senken: 0.3, hals: 0.94, kopf: -0.46, vorderbein: 0, hinterbein: 0.12 };
 
 function wolkenstierMasse(a) {
   const g = a.groesse ?? 1;
@@ -178,10 +179,20 @@ function stern4(x, cx, cy, r) {
   x.closePath();
 }
 /** Große runde, leuchtend weiße Augen mit dunkler Pupille (offen) bzw. weiße Bögen (Augen zu, lachen). */
-function maleStierAugen(x, P, pupillenFarbe) {
+const BRAUE_Y = 152;
+/** linie = Farbe für Brauen und geschlossene Augen (hell auf Gewittergrau, dunkel auf weißer Wolke). */
+function maleStierAugen(x, P, pupillenFarbe, linie, rand) {
   const form = P.augen_b && (P.augen_k || 0) > 0.5 ? P.augen_b : P.augen;
   x.save();
   x.lineCap = 'round'; x.lineJoin = 'round';
+  // Brauen in der passenden Farbe übermalen (etwas dicker, deckt die gezeichneten)
+  for (const s of [-1, 1]) {
+    const bx = 256 + s * AUGE_X, by = BRAUE_Y - P.braue_hoehe * 24 - P.braue_schief * s * 13;
+    x.save(); x.translate(bx, by); x.rotate(0.48 * s * P.braue_winkel);
+    x.strokeStyle = linie; x.lineWidth = 15 * P.braue_dicke + 4;
+    x.beginPath(); x.moveTo(-31, 3); x.quadraticCurveTo(0, -6, 31, 3); x.stroke();
+    x.restore();
+  }
   // Standard-Augen löschen (die runden Augen sind größer)
   x.globalCompositeOperation = 'destination-out';
   for (const s of [-1, 1]) { x.beginPath(); x.ellipse(256 + s * AUGE_X, AUGE_Y, 56, 62, 0, 0, 2 * PI); x.fill(); }
@@ -191,17 +202,17 @@ function maleStierAugen(x, P, pupillenFarbe) {
     const cx = 256 + s * AUGE_X, cy = AUGE_Y;
     const zu = s > 0 ? P.zwinkern > 0.5 : false;
     if (form === 'bogen' || zu) {           // ^^ lachen / zwinkern
-      x.strokeStyle = '#f4fbff'; x.lineWidth = 15;
+      x.strokeStyle = linie; x.lineWidth = 15;
       x.beginPath(); x.arc(cx, cy + 14, 30 * gr, PI + 0.4, 2 * PI - 0.4); x.stroke();
       continue;
     }
     if (form === 'zu') {                    // friedlich geschlossen
-      x.strokeStyle = '#f4fbff'; x.lineWidth = 14;
+      x.strokeStyle = linie; x.lineWidth = 14;
       x.beginPath(); x.arc(cx, cy - 16, 30 * gr, 0.4, PI - 0.4); x.stroke();
       continue;
     }
     if (form === 'kneifen') {
-      x.strokeStyle = '#f4fbff'; x.lineWidth = 14; const d = s < 0 ? 1 : -1, w = 24 * gr;
+      x.strokeStyle = linie; x.lineWidth = 14; const d = s < 0 ? 1 : -1, w = 24 * gr;
       x.beginPath(); x.moveTo(cx - d * w, cy - w * 0.85); x.lineTo(cx + d * w * 0.75, cy); x.lineTo(cx - d * w, cy + w * 0.85); x.stroke();
       continue;
     }
@@ -213,7 +224,7 @@ function maleStierAugen(x, P, pupillenFarbe) {
     const grad = x.createRadialGradient(-R * 0.25, -R * 0.3, R * 0.1, 0, 0, R);
     grad.addColorStop(0, '#ffffff'); grad.addColorStop(0.75, '#f2f8ff'); grad.addColorStop(1, '#cfe3ff');
     x.fillStyle = grad; x.beginPath(); x.arc(0, 0, R, 0, 2 * PI); x.fill();
-    x.lineWidth = 5; x.strokeStyle = 'rgba(120,150,200,0.9)'; x.stroke();
+    x.lineWidth = 6; x.strokeStyle = rand; x.stroke();
     // große dunkle Pupille (folgt dem Blick), kleiner bei Schreck
     const pr = R * (form === 'kreis' ? 0.35 * P.pupille + 0.12 : 0.56);
     const px = P.blick_x * R * 0.32, py = -P.blick_y * R * 0.32;
@@ -277,14 +288,14 @@ function baueWolkenstier(ctx, a) {
   const mitBlitzen = a.blitze !== false;
   const hornFarbe = hex(a.hornfarbe, '#f2c230');
   const augenFarbe = hex(a.augenfarbe, '#1b2340');
-  const DUNKEL = '#565e6d', HELL = '#eef2f8';
+  const DUNKEL = '#666f80', HELL = '#eef2f8';
   const wolkenFarbe = (s) => mische(HELL, DUNKEL, s);
 
   // Materialien (eigen: Farbe und Leuchten ändern sich je Bild)
   const wolke = material(wolkenFarbe(sturm0), { rau: 1, eigen: true });
-  wolke.emissive = new THREE.Color('#1c2433'); wolke.emissiveIntensity = 0.5;
+  wolke.emissive = new THREE.Color('#323d52'); wolke.emissiveIntensity = 0.55;
   const schnauzeMat = material(hellig(wolkenFarbe(sturm0), 0.22), { rau: 0.95, eigen: true });
-  schnauzeMat.emissive = new THREE.Color('#1c2433'); schnauzeMat.emissiveIntensity = 0.45;
+  schnauzeMat.emissive = new THREE.Color('#323d52'); schnauzeMat.emissiveIntensity = 0.5;
   const gold = material(hornFarbe, { rau: 0.25, metall: 0.65, leuchten: 0.42, leucht_farbe: '#ffcf4a' });
   const goldGriff = material(hellig(hornFarbe, -0.25), { rau: 0.35, metall: 0.6, leuchten: 0.25, leucht_farbe: '#e0a020' });
   const hufMat = material('#2a303c', { rau: 0.5, metall: 0.2 });
@@ -352,7 +363,8 @@ function baueWolkenstier(ctx, a) {
     const spitze = new THREE.Mesh(new THREE.SphereGeometry(W.hornR[W.hornR.length - 1], 10, 8), gold); spitze.position.copy(kurve.getPointAt(1)); hg.add(spitze);
     const mitte = kurve.getPointAt(W.griff);
     const rad = radiusBei(W.hornR, W.griff);
-    for (const d of [-0.05, 0.05]) {
+    const dl = W.griffBreite / 2 / kurve.getLength();
+    for (const d of [-dl, dl]) {
       const u = W.griff + d;
       const ring = new THREE.Mesh(new THREE.TorusGeometry(radiusBei(W.hornR, u) * 1.04, 0.035, 8, 22), goldGriff);
       ring.position.copy(kurve.getPointAt(u));
@@ -501,9 +513,9 @@ function baueWolkenstier(ctx, a) {
       // Wolkenfarbe und inneres Leuchten
       wolke.color.set(wolkenFarbe(st));
       schnauzeMat.color.set(hellig(wolkenFarbe(st), 0.22));
-      const glut = (aktiv ? 0.75 * blitzLicht : 0) * st;
-      wolke.emissive.set(mische('#1c2433', '#f2f6ff', 1 - st)).lerp(new THREE.Color('#cfe6ff'), clamp(glut));
-      wolke.emissiveIntensity = (0.45 + 0.25 * (1 - st)) + glut * 1.1;
+      const glut = (aktiv ? 0.55 * blitzLicht : 0) * st;
+      wolke.emissive.set(mische('#323d52', '#f2f6ff', 1 - st)).lerp(new THREE.Color('#9fc8ff'), clamp(glut * 1.2));
+      wolke.emissiveIntensity = (0.55 + 0.15 * (1 - st)) + glut * 0.7;
       schnauzeMat.emissive.copy(wolke.emissive); schnauzeMat.emissiveIntensity = wolke.emissiveIntensity * 0.9;
       blitzMat.emissiveIntensity = 3.2 * (0.7 + 0.3 * Math.sin(t * 60));
       // Funken an den Hufen (knistern beim Laufen und Stemmen)
@@ -526,11 +538,14 @@ function baueWolkenstier(ctx, a) {
   // runde Augen über das gezeichnete Gesicht malen (gleicher Schlüssel wie gesichtsEbene → deterministisch)
   const gx = gesicht.canvas.getContext('2d');
   let letzter = '';
+  const LINIE = ['#f2f7ff', '#c9d3e2', '#8f9bb0', '#58647a', '#2c3444'];
+  const RAND = ['rgba(120,150,200,0.9)', 'rgba(105,130,175,0.95)', '#6f7f9c', '#4f5d78', '#36405a'];
   function maleWennNoetig(P, t) {
-    const key = gesichtsSchluessel(P, P.traenen > 0.01 ? Math.floor(t * 30) : 0);
+    const stufe = Math.round(clamp((0.62 - sturm0 * (1 - zustand.hell)) / 0.4) * 4);   // 0 = Gewitter … 4 = weiße Wolke
+    const key = gesichtsSchluessel(P, P.traenen > 0.01 ? Math.floor(t * 30) : 0) + '|' + stufe;
     if (key === letzter) return;
     letzter = key;
-    maleStierAugen(gx, P, augenFarbe);
+    maleStierAugen(gx, P, augenFarbe, LINIE[stufe], RAND[stufe]);
     gesicht.textur.needsUpdate = true;
   }
   return fig;

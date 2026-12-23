@@ -274,6 +274,47 @@ class FilmTest(unittest.TestCase):
                 self.assertEqual(r.returncode, 1, r.stderr)
                 self.assertIn("--nachlauf", r.stderr)
 
+    # ------------------------------------------------------------ Schlusskarte für Zweiteiler (--teilkarte)
+    def test_teilkarte_in_den_letzten_sekunden(self):
+        # dazu am 23.12.2026 für Film 081 („Part 1/2“): die letzten 2,5 s schwarz mit großer weißer Schrift in der
+        # Mitte, weich eingeblendet; davor bleibt das Bild, wie es war, und die Erzählung (bis 4,6 s) bleibt frei
+        laenge = VOICE_S + 3.0
+        path = film("900-film-karte.mp4", seconds=laenge)
+        r, out = self.render("--film", path, "--nachlauf", "3", "--teilkarte", "PART 2 COMING SOON…")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("Schlusskarte „PART 2 COMING SOON…“ ab 5.5 s", r.stdout)
+        self.assertShort(out, laenge)
+        start = laenge - make_video.KARTE_DAUER
+        grau = mean_rgb(frame(out, start - 0.3, (0, 200))[2])
+        self.assertTrue(all(abs(c - 128) < 12 for c in grau), f"vor der Karte nicht der Film: {grau}")
+        self.assertIsNotNone(self.caption(out, 4.2), "die Untertitel der Erzählung bleiben")
+        halb = mean_rgb(frame(out, start + 0.1, (0, 200))[2])
+        self.assertTrue(25 < halb[0] < 115, f"nicht weich eingeblendet: {halb}")
+        oben = mean_rgb(frame(out, start + 1.2, (0, 300))[2])
+        self.assertTrue(all(c < 10 for c in oben), f"nicht schwarz: {oben}")
+        w, h, rgb = frame(out, start + 1.2, (700, 520))
+        x0, y0, x1, y1 = white_box(rgb, w, h)
+        self.assertClose((x0 + x1) / 2, 540, 12, "Schrift waagrecht mittig")
+        self.assertClose(700 + (y0 + y1) / 2, 960, 45, "Schrift senkrecht mittig")
+        self.assertTrue(700 < x1 - x0 < 920, f"Breite {x1 - x0}: „COMING SOON…“ groß, aber im Bild")
+        self.assertTrue(180 < y1 - y0 < 320, f"Höhe {y1 - y0}: zwei Zeilen, Großbuchstaben 80 px")
+
+    def test_teilkarte_nie_ueber_der_erzaehlung(self):
+        path = film("900-film.mp4")
+        for args, meldung in ((["--teilkarte", "PART 2 COMING SOON…"], "--nachlauf 2.1"),  # Standard-Nachlauf 0,6 s
+                              (["--teilkarte", "   "], "braucht einen Text"),
+                              (["--teilkarte", "X" * 41], "höchstens 40 Zeichen"),
+                              (["--teilkarte", "PART 2", "--captions", "mitte"], "nur mit Ein-Wort-Untertiteln")):
+            with self.subTest(args=args):
+                r, out = self.render("--film", path, *args)
+                self.assertEqual(r.returncode, 1, r.stderr)
+                self.assertIn(meldung, r.stderr)
+                self.assertFalse(out.exists())
+        cfg = write(TMP / "config-karte.json", {"max_seconds": VOICE_S + 1.0})   # Nachlauf höchstens 1 s
+        r, out = self.render("--film", path, "--nachlauf", "3", "--teilkarte", "PART 2", "--config", cfg)
+        self.assertEqual(r.returncode, 1, r.stderr)
+        self.assertIn("max_seconds", r.stderr)
+
     def test_other_sizes_are_scaled_and_cropped(self):
         for name, size in (("900-klein.mp4", (720, 1280)), ("900-quer.mp4", (1920, 1080))):
             with self.subTest(size=size):
@@ -408,6 +449,22 @@ class WordCaptionTest(unittest.TestCase):
                 self.assertIsNone(make_video.measured_word_starts(bad["saetze"][0]))
                 self.assertIn("„woerter“ passt nicht zum Satz", " ".join(make_video.timings_problems(bad)))
                 self.assertEqual(make_video.caption_words(bad), estimated)
+
+    def test_teilkarte_ass(self):
+        # ohne --teilkarte keine Karte in der Untertitel-Datei; mit: schwarze Fläche (Ebene 5) und Schrift (Ebene 6),
+        # weich eingeblendet, „PART 2“ über „COMING SOON…“ (obere Zeile nicht breiter als die untere)
+        font = make_video.read_font()
+        self.assertNotIn("\\p1", make_video.build_word_ass(TIMINGS, font))
+        flaeche, schrift = make_video.karte_ass("PART 2 COMING SOON…", 5.5, 8.5, font).splitlines()
+        self.assertTrue(flaeche.startswith("Dialogue: 5,0:00:05.50,0:00:08.50,Wort,"), flaeche)
+        self.assertIn("\\fad(300,0)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}", flaeche)
+        self.assertTrue(schrift.startswith("Dialogue: 6,0:00:05.50,0:00:08.50,Wort,"), schrift)
+        self.assertTrue(schrift.endswith("}PART 2\\NCOMING SOON…"), schrift)
+        breite = lambda z: 50.0 * len(z)
+        self.assertEqual(make_video.karte_zeilen("TO BE CONTINUED…", breite, 600), (["TO BE", "CONTINUED…"], 1.0))
+        self.assertEqual(make_video.karte_zeilen("PART 2", breite, 600), (["PART 2"], 1.0))
+        zeilen, k = make_video.karte_zeilen("SUPERCALIFRAGILISTIC", breite, 600)
+        self.assertEqual((zeilen, k), (["SUPERCALIFRAGILISTIC"], 0.6))   # zu breit: kleiner statt abgeschnitten
 
     def test_ass_file(self):
         font = make_video.read_font()

@@ -55,13 +55,14 @@
     "uhrschlag": {"vorlauf": 0.0, "laenge": 2.5, "ausklang": 1.6, "pause": 3.0, "beschreibung": "weicher Uhrschlag – warmer Glockenton (dazu seit 20.12.2026, Film 012)"},
     "gackern": {"vorlauf": 0.01, "laenge": 0.95, "pause": 1.2, "beschreibung": "Huhn gackert „Bok, bok, ba-GAAK!“ (dazu seit 20.12.2026, Film 013: das Riesenhuhn)"},
     "scheppern": {"vorlauf": 0.0, "laenge": 1.72, "ausklang": 0.9, "pause": 2.0, "beschreibung": "Metallnapf fällt: Klong und Scheppern, bis er still liegt (dazu seit 20.12.2026, Film 013)"},
-    "trippeln": {"vorlauf": 0.0, "laenge": 1.27, "pause": 1.2, "beschreibung": "Comic-Rennen: schnelle, trippelnde Schritte (dazu seit 20.12.2026, Film 013)"}
+    "trippeln": {"vorlauf": 0.0, "laenge": 1.27, "pause": 1.2, "beschreibung": "Comic-Rennen: schnelle, trippelnde Schritte (dazu seit 20.12.2026, Film 013)"},
+    "schnauben": {"vorlauf": 0.01, "laenge": 1.47, "pause": 1.5, "beschreibung": "Stier schnaubt: zwei tiefe, weiche Luftstöße (dazu seit 23.12.2026, Film 081: der Wolkenstier)"}
   },
   "teppiche": ["regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"],
   "stimmungen": ["froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"],
   "wichtigkeit": [
     "knall", "platsch", "scheppern", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
-    "plopp", "gackern", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "uhrschlag", "klirr",
+    "plopp", "gackern", "schnauben", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "uhrschlag", "klirr",
     "noten", "papier", "tuer", "ticken", "pling", "trippeln", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch",
     "glitzer", "kaelte", "schimmer", "schweben", "wind", "wusch_lang", "wusch"
   ],
@@ -91,6 +92,8 @@
     "bewegen": [
       {"wenn": {"requisit_typ": ["anime_basaltsaeule"]}, "geraeusch": "stein", "staerke": 0.6, "spielraum": 0.5, "vorrang": 1, "hinweis": "Steinsäulen schießen aus dem Boden"},
       {"wenn": {"requisit_typ": ["napf"]}, "geraeusch": "scheppern", "staerke": 0.65, "zeit": "ende", "vorrang": 1, "hinweis": "der Metallnapf schlägt auf dem Boden auf (013)"},
+      {"wenn": {"requisit_typ": ["goetterhand"]}, "geraeusch": "schweben", "staerke": 0.45, "spielraum": 0.5, "vorrang": 1, "hinweis": "Götterhände greifen aus den Wolken (081)"},
+      {"wenn": {"requisit_typ": ["roter_brief"]}, "geraeusch": "glitzer", "staerke": 0.45, "spielraum": 0.5, "vorrang": 1, "hinweis": "der rote Brief schwebt herab (081)"},
       {"wenn": {"huepfer": ">0"}, "geraeusch": "wackeln", "staerke": 0.4},
       {"wenn": {"bogen": ">=0.3"}, "geraeusch": "wusch", "staerke": 0.45},
       {"wenn": {"umdrehungen": ">=2"}, "geraeusch": "wusch", "staerke": 0.4},
@@ -115,7 +118,8 @@
     "noten": {"geraeusch": "noten", "staerke": 0.45, "spielraum": 0.6},
     "oeffnen": [
       {"wenn": {"requisit_typ": ["auspack_geschenk", "geschenk"]}, "geraeusch": "papier", "staerke": 0.5, "spielraum": 0.6, "vorrang": 1, "hinweis": "Geschenk packt sich aus (011)"},
-      {"wenn": {"requisit_typ": {"nicht": ["auspack_geschenk", "geschenk"]}}, "geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2}
+      {"wenn": {"requisit_typ": ["roter_brief"]}, "geraeusch": "papier", "staerke": 0.5, "spielraum": 0.4, "vorrang": 1, "hinweis": "der rote Brief der Götter geht auf (081)"},
+      {"wenn": {"requisit_typ": {"nicht": ["auspack_geschenk", "geschenk", "roter_brief", "goetterhand"]}}, "geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2, "hinweis": "die Götterhand wechselt die Haltung ohne Geräusch (das Licht dazu klingt)"}
     ],
     "platsch": {"geraeusch": "platsch", "staerke": 0.6},
     "puff": [
@@ -201,7 +205,8 @@
     "wuerfel_zerfall": [
       {"geraeusch": "plopp", "staerke": 0.65, "vorrang": 1, "hinweis": "die Zeit ist um: komischer Plopp (013)"},
       {"geraeusch": "glitzer", "staerke": 0.45, "schicht": true, "hinweis": "bunte Würfel zerstieben"}
-    ]
+    ],
+    "lichtstrahl": {"geraeusch": "schimmer", "staerke": 0.5, "spielraum": 0.5, "vorrang": 1, "hinweis": "Lichtstrahl vom Himmel (081: roter Brief, Götterhände)"}
   },
   "aktionen": {
     "springen": {"geraeusch": "boing", "staerke": 0.55, "zeit": "abheben", "staerke_param": {"param": "hoehe", "bezug": 0.7, "anteil": 0.25}},

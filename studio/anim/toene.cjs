@@ -66,7 +66,8 @@ const ZUORDNUNG = path.join(STUDIO, 'ton', 'zuordnung.json');
 const GERAEUSCHE = ['wusch', 'wusch_lang', 'pling', 'muenze', 'glitzer', 'schimmer', 'magie', 'blitz_zing', 'puff',
   'plopp', 'blasen', 'platsch', 'tropfen', 'klirr', 'kaelte', 'rauch', 'wind', 'noten', 'feuerwerk', 'regenbogen',
   'boing', 'fallen', 'plumps', 'knall', 'donner', 'aufladen', 'schockwelle', 'strahl', 'stein', 'schweben', 'tuer',
-  'tada', 'hui', 'wackeln', 'herz', 'zisch', 'papier', 'ticken', 'uhrschlag', 'gackern', 'scheppern', 'trippeln'];
+  'tada', 'hui', 'wackeln', 'herz', 'zisch', 'papier', 'ticken', 'uhrschlag', 'gackern', 'scheppern', 'trippeln',
+  'schnauben'];
 const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich'];
 const STIMMUNGEN = ['froehlich', 'gemuetlich', 'spannend', 'geheimnisvoll', 'weltraum', 'festlich', 'kampf'];
 const ZEITEN_MOMENT = /^(start|ende|mitte|abheben|aufsetzen|aufprall|blende_start|(anteil|plus):\d+(\.\d+)?|param:[a-z][a-z0-9_]*)$/;

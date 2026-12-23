@@ -93,7 +93,7 @@ registriereEffekt({
     staub: { typ: 'ganzzahl', min: 0, max: 600, standard: 70, beschreibung: 'Staubteilchen, die im Licht schweben' },
     helligkeit: { typ: 'zahl', min: 0.1, max: 4, standard: 1, beschreibung: 'Leuchtkraft (1 = Kern glüht leicht; nachts reicht 0.7)' },
     licht: { typ: 'zahl', min: 0, max: 4, standard: 1, beschreibung: 'farbiges Licht auf Boden und Figuren rund um den Fuß (0 = keins, spart Rechenzeit)' },
-    boden: { typ: 'bool', standard: true, beschreibung: 'Fuß des Strahls auf dem Boden (y = 0) – false: genau am Ziel (z. B. "pos" auf einem Dach)' },
+    boden: { typ: 'bool', standard: true, beschreibung: 'Fuß des Strahls auf dem Boden (y = 0) mit Lichtfleck – false: endet genau am Ziel, ohne Fleck (z. B. „pos“ in Höhe eines schwebenden Briefs wie im Vorschaubild)' },
     ausblenden: { typ: 'zahl', min: 0.05, max: 5, standard: 0.6, beschreibung: 'Sekunden zum Ausblenden nach „bis“' },
   },
   erzeuge(ctx, o) {
@@ -118,7 +118,7 @@ registriereEffekt({
     const fleck = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), fleckMat);
     fleck.rotation.x = -PI / 2; fleck.position.y = 0.03; fleck.scale.setScalar(R * 4.2);
     fleck.castShadow = false; fleck.receiveShadow = false; fleck.userData.keine_verdeckung = true;
-    inner.add(fleck);
+    if (o.boden) inner.add(fleck);
 
     // farbiges Licht rund um den Fuß
     const licht = o.licht > 0 ? new THREE.PointLight(new THREE.Color(o.farbe), 0, Math.max(6, R * 9), 2) : null;

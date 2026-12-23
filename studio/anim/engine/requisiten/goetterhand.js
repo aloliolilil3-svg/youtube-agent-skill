@@ -44,7 +44,7 @@ registriereRequisit({
     arm: { typ: 'zahl', min: 0, max: 12, standard: 3.5, beschreibung: 'sichtbarer Unterarm über der Hand (m bei „groesse“ 1), löst sich nach oben in Würfel auf' },
     wolke: { typ: 'bool', standard: true, beschreibung: 'leuchtende Wolke um das obere Ende des Arms (die Hand kommt aus den Wolken)' },
     farbe: { typ: 'farbe', standard: '#ffc23d', beschreibung: 'Gold der Würfel' },
-    wolkenfarbe: { typ: 'farbe', standard: '#ffe9bf', beschreibung: 'Farbe der Wolke' },
+    wolkenfarbe: { typ: 'farbe', standard: '#e9d3a6', beschreibung: 'Farbe der Wolke (von innen golden beleuchtet)' },
     durchsichtig: { typ: 'zahl', min: 0.1, max: 1, standard: 0.55, beschreibung: 'Deckkraft der gläsernen Würfelhüllen (1 = undurchsichtig)' },
     leuchten: { typ: 'zahl', min: 0, max: 3, standard: 1, beschreibung: 'Glühen der Würfel (nachts im Bloom; 0 = matt)' },
     licht: { typ: 'zahl', min: 0, max: 4, standard: 1, beschreibung: 'warmes Licht vor der Handfläche auf die Umgebung (0 = keins, spart Rechenzeit)' },
@@ -62,8 +62,8 @@ registriereRequisit({
 
     const gold = new THREE.Color(o.farbe);
     const kernFarbe = new THREE.Color(hellig(o.farbe, 0.18));
-    const huelleMat = new THREE.MeshStandardMaterial({ color: gold, metalness: 0.25, roughness: 0.32, emissive: gold, emissiveIntensity: 0.32 * o.leuchten, transparent: o.durchsichtig < 1, opacity: o.durchsichtig, depthWrite: o.durchsichtig >= 1 });
-    const kernMat = new THREE.MeshStandardMaterial({ color: kernFarbe, roughness: 0.5, emissive: kernFarbe, emissiveIntensity: 1.05 * o.leuchten });
+    const huelleMat = new THREE.MeshStandardMaterial({ color: gold, metalness: 0.25, roughness: 0.32, emissive: gold, emissiveIntensity: 0.14 * o.leuchten, transparent: o.durchsichtig < 1, opacity: o.durchsichtig, depthWrite: o.durchsichtig >= 1 });
+    const kernMat = new THREE.MeshStandardMaterial({ color: kernFarbe, roughness: 0.5, emissive: kernFarbe, emissiveIntensity: 0.5 * o.leuchten });
     const wuerfelGeo = (b, h, t, rund) => bau.kiste(b, h, t, '#ffffff', { rund }).geometry;
 
     /** Ein Glas-Würfel mit leuchtendem Kern, Mitte bei (x, y, z) im Elternteil. */
@@ -146,10 +146,10 @@ registriereRequisit({
     }
     // ------------------------------------------------ Wolke um das obere Ende des Arms
     if (o.wolke) {
-      const wolkenMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(o.wolkenfarbe), roughness: 1, emissive: new THREE.Color(o.wolkenfarbe), emissiveIntensity: 0.55, fog: false });
+      const wolkenMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(o.wolkenfarbe), roughness: 1, emissive: new THREE.Color(o.wolkenfarbe), emissiveIntensity: 0.22, fog: false });
       const kugel = new THREE.IcosahedronGeometry(1, 2);
       const wy = armOben - 0.2 * P;
-      for (const [dx, dy, dz, s] of [[0, 0.2, 0, 1.6], [1.5, -0.25, 0.3, 1.2], [-1.6, -0.2, 0.2, 1.25], [0.6, 0.85, -0.5, 1.15], [-0.7, 0.75, 0.6, 1.05], [2.6, 0.15, -0.6, 0.9], [-2.6, 0.2, -0.4, 0.95], [0.2, -0.45, 1.1, 0.95]]) {
+      for (const [dx, dy, dz, s] of [[0, 0.45, 0, 1.35], [1.3, 0.1, 0.3, 1.0], [-1.35, 0.15, 0.2, 1.05], [0.6, 1.1, -0.5, 1.0], [-0.7, 1.0, 0.5, 0.9], [2.2, 0.45, -0.6, 0.75], [-2.2, 0.5, -0.4, 0.8], [0.2, -0.05, 0.95, 0.8]]) {
         const k = new THREE.Mesh(kugel, wolkenMat);
         k.position.set(dx, wy + dy, dz); k.scale.setScalar(s); k.castShadow = false; k.receiveShadow = false; k.userData.keine_verdeckung = true;
         hand.add(k);

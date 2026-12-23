@@ -1,5 +1,5 @@
 // Figuren für Film 081 „I Lift Buses, So the Gods Made My Match“ (auch sonst nutzbar), Körper „mensch“:
-//   Accessoire „blaetter_haar“ – kleine grüne Blätter und Zweiglein im Haar (Fern, Waldkinder): sechs
+//   Accessoire „blaetter_haar“ – kleine grüne Blätter und Zweiglein im Haar (Fern, Waldkinder): sieben
 //               Blattzweige stecken oben, an den Seiten und hinten in der Frisur und stehen ein wenig ab
 //               (passt zu langen Frisuren wie „lang“, „wellen“, „locken“). Farbe: Blattgrün in drei Tönen;
 //               mit "extra_farbe" (alles außer dem Standard „rot“) bekommen die Blätter diese Farbe
@@ -60,6 +60,7 @@ const ZWEIGE = [
   [0.97, -0.24, 0.2, 100, -6, -70, 0.95, 2, 0],    // rechts tiefer
   [-0.1, -0.02, -0.85, 175, 40, 0, 1.0, 1, 1],     // oben hinten
   [-0.97, -0.36, -0.45, -120, -10, 60, 0.9, 1, 0], // links hinten tiefer
+  [0.62, -0.05, 0.92, 25, 12, -30, 0.85, 1, 2],    // vorn rechts am Pony (von vorn gut zu sehen)
 ];
 
 function blattZweig(g, laenge, anzahl, mats, ton, zweigMat) {
@@ -102,7 +103,7 @@ registriereAccessoire({
     const gr = new THREE.Group(); gr.name = 'blaetter_haar';
     const hx = k.b / 2 + 0.045, hz = k.t / 2 + 0.04, top = oben(k) + 0.085;
     for (const [ux, y, uz, gier, neig, roll, s, n, ton] of ZWEIGE) {
-      const z = blattZweig(g, 0.12 * g * s, n, mats, ton, zweigMat);
+      const z = blattZweig(g, 0.138 * g * s, n, mats, ton, zweigMat);
       z.position.set(ux * hx, top + y * g, uz * hz);
       z.rotation.order = 'YXZ';
       z.rotation.set(-neig * PI / 180, gier * PI / 180, roll * PI / 180);

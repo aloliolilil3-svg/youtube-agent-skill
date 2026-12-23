@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 24 · Requisit: 93 · Effekt: 49 · Aktion: 124 · Ausdruck: 62 · Frisur: 26 · Accessoire: 50 · Motiv: 25 · Körper: 14 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 14 · Übergang: 5
+Stand: Ort: 24 · Requisit: 95 · Effekt: 50 · Aktion: 128 · Ausdruck: 62 · Frisur: 26 · Accessoire: 51 · Motiv: 25 · Körper: 15 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 14 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1541,6 +1541,26 @@ Glas Limonade mit Strohhalm. · Größe ≈ 0.2 m · Halten: mit einer Hand · A
 |---|---|---|---|
 | `farbe` | Farbe | `#ffd23f` | Getränk |
 
+### `goetterhand`
+
+Riesige Götterhand aus leuchtenden, halb durchsichtigen Goldwürfeln (1 = etwa 6 m), greift aus einer warm leuchtenden Wolke; Haltung „offen“, „formen“ oder „zeigen“, „seite“ links/rechts, Haltungswechsel zu „haltung2“ mit dem Effekt „oeffnen“, bewegen mit „bewegen“ (Ursprung = unterster Punkt der Hand). · Größe ≈ 6 m · Halten: mit beiden Händen · Aliase: `goetter_hand`, `lichthand`, `god_hand`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `seite` | `rechts` \\| `links` | `rechts` | rechte oder linke Hand (rechts: Daumen im Bild links, solange die Handfläche zur Kamera zeigt) |
+| `haltung` | `offen` \\| `formen` \\| `zeigen` | `offen` | Haltung am Anfang |
+| `haltung2` | `offen` \\| `formen` \\| `zeigen` | `formen` | Haltung, zu der der Effekt „oeffnen“ wechselt |
+| `wechsel` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand zwischen „haltung“ (0) und „haltung2“ (1) |
+| `neigung` | Grad | `0` | Hand zur Seite der Handfläche kippen (Grad, um den Ursprung): 0 = Finger zeigen nach unten, 90 = Finger zeigen nach vorn (Handfläche nach oben), −40 = Fingerspitzen nach hinten |
+| `arm` | Zahl (≥ 0, ≤ 12) | `3.5` | sichtbarer Unterarm über der Hand (m bei „groesse“ 1), löst sich nach oben in Würfel auf |
+| `wolke` | true/false | `true` | leuchtende Wolke um das obere Ende des Arms (die Hand kommt aus den Wolken) |
+| `farbe` | Farbe | `#ffc23d` | Gold der Würfel |
+| `wolkenfarbe` | Farbe | `#e9d3a6` | Farbe der Wolke (von innen golden beleuchtet) |
+| `durchsichtig` | Zahl (≥ 0.1, ≤ 1) | `0.55` | Deckkraft der gläsernen Würfelhüllen (1 = undurchsichtig) |
+| `leuchten` | Zahl (≥ 0, ≤ 3) | `1` | Glühen der Würfel (nachts im Bloom; 0 = matt) |
+| `licht` | Zahl (≥ 0, ≤ 4) | `1` | warmes Licht vor der Handfläche auf die Umgebung (0 = keins, spart Rechenzeit) |
+| `schweben` | ganze Zahl (≥ 0, ≤ 120) | `28` | kleine Goldwürfel, die vom Arm aufsteigen |
+
 ### `handy`
 
 Smartphone mit leuchtendem Bildschirm und eigenem Text (z. B. „1 neue Nachricht“). · Größe ≈ 0.22 m · Halten: mit einer Hand · Aliase: `smartphone`, `phone`, `telefon`
@@ -1845,6 +1865,24 @@ Klötzchen-Roboter mit leuchtenden Augen (≈ 1.2 m; kleiner über „groesse“
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#9aa7b4` |  |
+
+### `roter_brief`
+
+Roter Brief der Götter wie unser Vorschaubild: dunkelroter Umschlag mit Goldkante, großes Wachssiegel mit goldener Krone und Stern (leuchtet), innen eine Karte mit Text – öffnet sich mit dem Effekt „oeffnen“ (Klappe schwingt nach hinten, die Karte gleitet heraus) oder gleich mit "offen": 1; Siegel-Seite = vorne. · Größe ≈ 0.36 m · Halten: mit beiden Händen · Aliase: `goetterbrief`, `brief_der_goetter`, `red_letter`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 60 Zeichen) | "" | Text auf der Karte im Brief (Großbuchstaben, z. B. "YOU ARE TOO STRONG.") |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu (Siegel vorn), 1 = offen, Karte herausgezogen |
+| `leuchten` | Zahl (≥ 0, ≤ 3) | `1` | wie stark Krone und Siegel golden glühen (0 = gar nicht) |
+| `neigung` | Grad | `0` | nach hinten kippen (Grad): 0 = aufrecht, 90 = liegt flach mit dem Siegel nach oben |
+| `versatz` | [x, y, z] | `[0,0,0]` | Verschiebung [seitlich, hoch, vorn] in m – z. B. mit "an": "max.kopf" und [0, -0.12, 0.3] klebt der Brief vor dem Gesicht |
+| `farbe` | Farbe | `#a3161c` | Umschlag (dunkelrot) |
+| `kante` | Farbe | `#d9a441` | Goldkante |
+| `siegel` | Farbe | `#2b0609` | Wachs (schwarz-rot) |
+| `gold` | Farbe | `#f2c14e` | Krone und Stern |
+| `papier` | Farbe | `#f6e7c6` | Karte im Brief |
+| `textfarbe` | Farbe | `#7d0f15` | Schrift auf der Karte |
 
 ### `rotstift`
 
@@ -2243,6 +2281,7 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `leine` | Leine von einer Hand („an“, z. B. "oma.hand_rechts") zu einem Tier oder Möbel-Haustier („zu“) – hängt locker durch und folgt beiden. | 4 s | ja (`an`/`pos`) | `hundeleine`, `leash` |
 | `leuchten` | Ziel strahlt in einer Farbe (pulsierendes Licht + Lichthof) – Magie, Erkenntnis, „rot leuchten“. | 2 s | ja (`an`/`pos`) | `glow`, `gluehen` |
 | `lichtblitz` | Greller Lichtblitz am Ziel mit Strahlen (Erleuchtung, Explosion, Foto, Wunder) – klingt schnell ab. | 0.6 s | ja (`an`/`pos`) | `blitzlicht`, `flash`, `aufblitzen` |
+| `lichtstrahl` | Weicher Lichtstrahl vom Himmel auf einen Punkt am Boden („an“ oder „pos“): heller Kern, weicher Rand, Lichtfleck am Boden, Staub im Licht, sanftes Pulsieren – wächst von oben herab („aufbau“) und blendet nach „bis“ weich aus (roter Brief der Götter: "farbe": "#e0403a"; Wunder: gold). | 3 s | ja (`an`/`pos`) | `himmelsstrahl`, `lichtsaeule`, `light_beam`, `beam` |
 | `magie` | Glitzernder Zauberwirbel, der sich spiralförmig um das Ziel nach oben dreht (Verwandlung, Zauberspruch). | 2 s | ja (`an`/`pos`) | `zauber`, `magic`, `magie_wirbel` |
 | `muenzen` | Goldmünzen regnen glitzernd herab (Gewinn, Schatz, „Bezahlt hat natürlich Papa“). | 2.5 s | ja (`an`/`pos`) | `geldregen`, `coins`, `geld` |
 | `noten` | Bunte Musiknoten steigen tanzend auf (Eiswagen-Melodie, Singen, Radio, Spieluhr). | 2.5 s | ja (`an`/`pos`) | `musik`, `musiknoten`, `melodie` |
@@ -2577,6 +2616,21 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `farbe` | Farbe | `#fff6d8` |  |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
 | `strahlen` | true/false | `true` |  |
+
+**`lichtstrahl`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffd36b` | Farbe des Lichts (Gold; rot wie im Vorschaubild: "#e0403a") |
+| `radius` | Zahl (≥ 0.1, ≤ 20) | `0.9` | Radius des Strahls am Boden (m); oben etwas schmaler |
+| `hoehe` | Zahl (≥ 2, ≤ 120) | `45` | Höhe des Strahls (m) – nach oben läuft er weich aus |
+| `aufbau` | Zahl (≥ 0, ≤ 10) | `0.6` | Sekunden, bis der Strahl von oben den Boden erreicht (0 = sofort ganz da) |
+| `pulsieren` | Zahl (≥ 0, ≤ 1) | `0.25` | sanftes Pulsieren der Helligkeit (0 = ruhig) |
+| `staub` | ganze Zahl (≥ 0, ≤ 600) | `70` | Staubteilchen, die im Licht schweben |
+| `helligkeit` | Zahl (≥ 0.1, ≤ 4) | `1` | Leuchtkraft (1 = Kern glüht leicht; nachts reicht 0.7) |
+| `licht` | Zahl (≥ 0, ≤ 4) | `1` | farbiges Licht auf Boden und Figuren rund um den Fuß (0 = keins, spart Rechenzeit) |
+| `boden` | true/false | `true` | Fuß des Strahls auf dem Boden (y = 0) mit Lichtfleck – false: endet genau am Ziel, ohne Fleck (z. B. „pos“ in Höhe eines schwebenden Briefs wie im Vorschaubild) |
+| `ausblenden` | Zahl (≥ 0.05, ≤ 5) | `0.6` | Sekunden zum Ausblenden nach „bis“ |
 
 **`magie`** – Parameter
 
@@ -3061,6 +3115,17 @@ Gähnt herzhaft und reckt die Arme. · Standarddauer 2.2 s · Gesicht dabei: `ga
 
 _keine Parameter_
 
+#### `gegenstemmen`
+
+Stemmt sich mit aller Kraft gegen etwas Großes vor sich (Hörner eines Riesenstiers, Felsen): vorgebeugt, ein Bein weit zurück, beide Arme schräg nach oben vorn und etwas gestreckt, die Hände greifen nah beieinander (um ein Horn) – zittert vor Anstrengung. · Standarddauer 2 s · Gesicht dabei: `entschlossen` · Aliase: `dagegenstemmen`, `hoerner_packen`, `brace`, `gegendruecken`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `winkel` | Zahl (≥ 0, ≤ 85) | `62` | Richtung der Arme in Grad über waagrecht (0 = Hände auf Schulterhöhe nach vorn, 62 = schräg hoch knapp über den Kopf, 85 = fast senkrecht) |
+| `lehnen` | Zahl (≥ 0, ≤ 0.6) | `0.28` | wie weit vorgebeugt (Radiant) |
+| `abstand` | Zahl (≥ 0.1, ≤ 1) | `0.34` | Abstand der Hände in m (0.34 = um ein dickes Horn) |
+| `zittern` | Zahl (≥ 0, ≤ 1) | `0.6` | Zittern vor Anstrengung |
+
 #### `grosser_bissen`
 
 Will kräftig abbeißen: führt das mit beiden Händen Gehaltene (vorher „halten“ mit "hand": "beide") zum Mund und beugt sich vor; die Hände bleiben dort, solange die Geste läuft – auch wenn das Essen verschwindet. Gesicht selbst setzen, z. B. "ausdruck": "bissbereit", danach „enttaeuscht“. · Standarddauer 1.6 s · Aliase: `big_bite`, `reinbeissen`, `zum_mund`
@@ -3323,6 +3388,16 @@ Bäumt sich auf (Körper „einhorn“): stellt sich auf die Hinterbeine, die Vo
 |---|---|---|---|
 | `steil` | Zahl (≥ 0.1, ≤ 1) | `0.55` | wie steil (1 = senkrecht) |
 
+#### `stemmen`
+
+Stemmt etwas Riesiges hoch über den Kopf (Bus, Auto, Felsblock): Beine breit, beide Arme senkrecht nach oben und etwas gestreckt (die Hände liegen dann knapp über dem Kopf – Unterkante des Gehobenen genau dort hinlegen); mit „stoss“ drückt er es in den ersten 0.4 s aus leichter Hocke hoch (Hände steigen ≈ 10 cm – das Requisit mit „bewegen“, „verlauf“: "raus" gleich lang mitgehen lassen), danach hält er es, auf Wunsch mit Zittern. · Standarddauer 2 s · Aliase: `hochstemmen`, `ueber_kopf_stemmen`, `lift_overhead`, `gewicht_heben`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `start` | `oben` \\| `unten` | `oben` | oben = Arme sind schon im ersten Bild oben (Hook: Bus schon über dem Kopf); unten = hebt die Arme in 0.5 s hoch |
+| `stoss` | true/false | `true` | nur bei start "oben": beginnt in leichter Hocke und drückt in 0.4 s hoch (Hände +10 cm, Verlauf „raus“) |
+| `zittern` | Zahl (≥ 0, ≤ 1) | `0.2` | Zittern vor Anstrengung in Beinen und Kopf (0 = mühelos; die Hände bleiben ruhig) |
+
 #### `strecken`
 
 Streckt sich: Arme gerade hoch, auf Zehenspitzen, ein bisschen nach links und rechts. · Standarddauer 2 s · Gesicht dabei: `erleichtert` · Aliase: `stretch`, `recken`
@@ -3339,6 +3414,15 @@ Streichelt/krault (Tier, Möbel-Haustier): beugt sich hin, die Hand streicht hin
 | `hoehe` | `tief` \\| `mittel` \\| `hoch` | `tief` | tief = Hund/Katze am Boden, mittel = Tischhöhe/Kühlschranktür, hoch = Kopfhöhe |
 | `hand` | `rechts` \\| `links` \\| `beide` | `rechts` | welche Hand |
 | `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `stupsen`
+
+Senkt den Kopf und stupst sanft mit Nase oder Stirn nach vorn, ein paar Mal hintereinander, und reibt den Kopf leicht hin und her (Tiere; der Wolkenstier senkt dabei den ganzen Hals – ein Kind kann ihm dann die Nase streicheln). · Standarddauer 2 s · Aliase: `anstupsen`, `nuzzle`, `nasenstups`, `kopfstups`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 6) | `2` | wie oft gestupst wird |
+| `tief` | Zahl (≥ 0, ≤ 1) | `0.6` | wie tief der Kopf sinkt (Wolkenstier: 0.6 = Nase auf Kinderkopfhöhe) |
 
 #### `tanzen`
 
@@ -3480,6 +3564,14 @@ Winkt mit einer Hand (oder beiden) über dem Kopf. · Standarddauer 1.6 s · Ali
 |---|---|---|---|
 | `hand` | `rechts` \\| `links` \\| `beide` | `rechts` | welche Hand |
 | `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `wolken_aufhellen`
+
+Körper „wolkenstier“: Die Gewitterwolken werden in „uebergang“ Sekunden hell und weich (weiße Schönwetterwolke), die Blitze hören auf – wirkt, solange die Geste läuft (darum bis zum Ende der Szene laufen lassen, z. B. "bis": "S22"); andere Körper ändern sich nicht. · Standarddauer 4 s · Aliase: `beruhigen_wolken`, `aufhellen`, `calm_clouds`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `uebergang` | Zahl (≥ 0.1, ≤ 10) | `1.5` | so lange dauert das Aufhellen (s) |
 
 #### `zappeln`
 
@@ -4166,6 +4258,18 @@ Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren i
 | `augenfarbe` | Farbe | `#120c0a` | Augen (schwarz) |
 | `runde_augen` | true/false | `true` | runde schwarze Kulleraugen mit Glanzpunkten (false = ovale Augen wie beim Hund) |
 
+### Körper `wolkenstier`
+
+Riesiger, freundlicher Stier aus Gewitterwolken (Film 081): Körper aus dicken, leicht quellenden Wolkenkugeln, innen zucken weiße Blitze (die Wolken leuchten auf), zwei glänzende goldene Hörner mit Griff-Ringen (Anker „hand_rechts“/„hand_links“ = Horngriffe), große runde, leuchtend weiße Kulleraugen, dunkle Hufe mit knisterndem Lichtrand; galoppiert mit gesenktem Kopf, „schieben“ = Kopf tief gegen die Hörner-Halter, „stupsen“ = Nase sanft anstupsen, „wolken_aufhellen“ = wird zur weißen Schönwetterwolke. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 3) | `1` | Skalierung (1 = Schulter ≈ 4 m, Hörner ≈ 4.3 m; 2 = 8 m) |
+| `sturm` | Zahl (≥ 0, ≤ 1) | `1` | 1 = dunkles Gewittergrau mit Blitzen … 0 = weiße Schönwetterwolke |
+| `blitze` | true/false | `true` | Blitze zucken im Inneren (nur bei sturm > 0.25) |
+| `hornfarbe` | Farbe | `#f2c230` | Hörner (gold, leuchten leicht) |
+| `augenfarbe` | Farbe | `#1b2340` | Pupillen (dunkles Nachtblau) in den weißen Augen |
+
 ### Frisuren (`haare`)
 
 | Frisur | Beschreibung |
@@ -4207,6 +4311,7 @@ Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren i
 | `anime_langschal` | koerper | Sehr langer Strickschal ohne Streifen mit Fransen – ein Ende hängt vorn, das lange Ende weht wie eine Fahne nach hinten (Farbe: extra_farbe). |
 | `badekappe` | kopf | Glatte Badekappe mit Streifen (Farbe: extra_farbe). |
 | `bart` | kopf | Rauschebart unter dem Mund (Haarfarbe) – Opa, Zwerg, Weihnachtsmann. |
+| `blaetter_haar` | kopf | Kleine grüne Blätter und Zweiglein stecken oben, an den Seiten und hinten im Haar und stehen ein wenig ab – Waldkind, Mädchen aus Lehm (passt zu langen Frisuren wie „lang“, „wellen“, „locken“; Farbe: Blattgrün, mit extra_farbe z. B. "orange" für Herbstlaub). |
 | `brille` | kopf | Runde Brille. |
 | `falten` | gesicht | Freundliche Falten für alte Leute: Krähenfüße, zwei Stirnfalten, Lachfalten, kleine Tränensäcke (bei „alterung“ nicht nötig – das macht die Alterung selbst). |
 | `fliege` | koerper | Fliege am Kragen (Farbe: extra_farbe). |

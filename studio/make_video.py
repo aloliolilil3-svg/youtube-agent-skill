@@ -53,6 +53,11 @@ Benutzung:
   ruhiges Schlussbild mit Abblende (FORMAT.md §5). Muss zum Rendern passen (render.cjs --nachlauf SEK);
   der Ton-Plan (--ton) bekommt denselben Wert. Das Video wird dabei nie länger als max_seconds (der
   Nachlauf wird dann kürzer, die Stimme nie).
+- --teilkarte TEXT (nur mit Ein-Wort-Untertiteln, z. B. --teilkarte "PART 2 COMING SOON…"): Schlusskarte für
+  Zweiteiler – die letzten 2,5 s werden schwarz (weich eingeblendet, 0,3 s) mit großer weißer Schrift in der
+  Bildmitte (Lilita One, Großbuchstaben 80 px, höchstens 3 ausgewogene Zeilen); Untertitel gibt es dort keine.
+  Die Karte darf die Erzählung nie verdecken: --nachlauf so wählen, dass sie erst nach dem letzten Wort beginnt
+  (sonst Abbruch mit dem nötigen Wert). Ohne --teilkarte bleibt alles genau wie bisher.
 
 Exit-Codes: 0 = fertig, 1 = Fehler, 2 = Studio-Aufnahme unbrauchbar (Szene kürzer als 3 s).
 """
@@ -60,6 +65,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import itertools
 import json
 import math
 import random
@@ -99,6 +105,13 @@ WORD_SHADOW_Y = 5         # weicher Schatten so weit nach unten (px), halb durch
 WORD_SHADOW_BLUR = 3
 SATZ_RE = re.compile(r"(?<=[.!?:])\s+")  # Satzgrenzen wie tts.py, queue.py und die Engine
 TIMINGS_TOLERANCE = 0.1   # so weit darf „dauer“ der Satzzeiten von der Länge der Stimme abweichen (s)
+
+# Schlusskarte für Zweiteiler (--teilkarte, dazu am 23.12.2026 für Film 081 „Part 1/2“)
+KARTE_DAUER = 2.5         # die letzten Sekunden des Videos
+KARTE_CAP_PX = 80         # Höhe der Großbuchstaben (Lilita One ≈ 130 px Schriftgröße)
+KARTE_MAX_W = 0.84 * W    # breiteste Zeile
+KARTE_EIN = (300, 450)    # Einblenden in ms: schwarze Fläche, Schrift
+KARTE_MAX_ZEICHEN = 40
 FILM_FPS = (23.5, 60.5)   # Bildraten, die ein Film behalten darf; sonst wird auf 30 fps umgerechnet
 
 # Studio-Aufnahmen: Klappen-Erkennung (Klappe = ganzes Studio-Bild RGB 255/0/255)
@@ -430,6 +443,42 @@ def build_word_ass(timings: dict, font: FontInfo | None = None, hook: str | None
                      f"\\blur{WORD_SHADOW_BLUR}{scale}}}{esc(word)}")
         lines.append(f"Dialogue: 1,{a},{b},Wort,,0,0,0,,{{\\pos({x},{yy:.1f}){scale}}}{esc(word)}")
     return "\n".join(lines) + "\n"
+
+
+def karte_zeilen(text: str, breite, max_w: float = KARTE_MAX_W) -> tuple[list[str], float]:
+    """Schrift der Schlusskarte auf höchstens 3 Zeilen: so wenige Zeilen wie möglich; von den Teilungen, die passen,
+    lieber eine, bei der die obere Zeile nicht breiter als die untere ist („PART 2 / COMING SOON…“), und davon die
+    ausgewogenste (schmalste breiteste Zeile). Passt nicht einmal das, wird alles kleiner. (Zeilen, Faktor ≤ 1)."""
+    worte = text.split()
+    best = None
+    for n in range(1, min(3, len(worte)) + 1):
+        for schnitte in itertools.combinations(range(1, len(worte)), n - 1):
+            grenzen = (0, *schnitte, len(worte))
+            zeilen = [" ".join(worte[a:b]) for a, b in zip(grenzen, grenzen[1:])]
+            breiten = [breite(z) for z in zeilen]
+            w = max(breiten)
+            rang = (w > max_w, breiten[0] > breiten[-1] + 1e-6, w)
+            if best is None or rang < best[2]:
+                best = (zeilen, w, rang)
+        if best[1] <= max_w:
+            break
+    return best[0], min(1.0, max_w / best[1]) if best[1] else 1.0
+
+
+def karte_ass(text: str, start: float, ende: float, font: FontInfo) -> str:
+    """ASS-Ereignisse der Schlusskarte (an eine Datei von build_word_ass anhängen): schwarze Vollbild-Fläche und
+    weiße Schrift in der Mitte, beide weich eingeblendet, über allem anderen (Ebenen 5 und 6)."""
+    size = KARTE_CAP_PX * (font.ascent + font.descent) / font.cap
+    unit = size / (font.ascent + font.descent)
+    zeilen, k = karte_zeilen(text.upper(), lambda z: sum(font.advances.get(c, font.default) for c in z) * unit)
+    shift = (font.ascent - font.descent) * unit / 2 - font.cap * unit / 2
+    scale = f"\\fscx{k * 100:.1f}\\fscy{k * 100:.1f}" if k < 1 else ""
+    a, b = ts(start), ts(ende)
+    flaeche = (f"Dialogue: 5,{a},{b},Wort,,0,0,0,,{{\\an7\\pos(0,0)\\bord0\\shad0\\blur0\\1c&H000000&\\1a&H00&"
+               f"\\fad({KARTE_EIN[0]},0)\\p1}}m 0 0 l {W} 0 {W} {H} 0 {H}{{\\p0}}")
+    schrift = (f"Dialogue: 6,{a},{b},Wort,,0,0,0,,{{\\an5\\pos({W // 2},{H / 2 - k * shift:.1f})\\fs{size:.1f}"
+               f"\\bord0\\shad0\\1c&HFFFFFF&\\fad({KARTE_EIN[1]},0){scale}}}" + "\\N".join(esc(z) for z in zeilen))
+    return flaeche + "\n" + schrift + "\n"
 
 
 def timings_problems(data) -> list[str]:
@@ -1142,6 +1191,10 @@ def main() -> None:
     ap.add_argument("--nachlauf", type=float, default=TAIL, metavar="SEK",
                     help=f"so lange läuft das Bild nach der Stimme weiter (Standard {TAIL:g} s, 0–{TAIL_MAX:g}); "
                          "wie beim Rendern (render.cjs --nachlauf), z. B. 2 für Schlussbild + Abblende")
+    ap.add_argument("--teilkarte", metavar="TEXT",
+                    help=f"Schlusskarte für Zweiteiler, z. B. \"PART 2 COMING SOON…\": die letzten {KARTE_DAUER:g} s "
+                         "schwarz mit großer weißer Schrift (nur mit Ein-Wort-Untertiteln; --nachlauf so groß, dass "
+                         "die Karte erst nach dem letzten Wort beginnt). Ohne: wie bisher.")
     ton = ap.add_argument_group("eigener Ton (nur mit --film; ohne diese Angaben: nur die Stimme wie bisher)")
     ton_quelle = ton.add_mutually_exclusive_group()
     ton_quelle.add_argument("--ton", type=Path, metavar="DREHBUCH",
@@ -1228,6 +1281,15 @@ def main() -> None:
     if captions == "wort" and not WORD_FONT_FILE.is_file():
         fail(f"Die Schrift für die Untertitel fehlt: {WORD_FONT_FILE} (gehört zum Repository).")
     timings = load_timings(a.zeiten, voice, story) if a.zeiten is not None else None
+    karte = None if a.teilkarte is None else " ".join(a.teilkarte.split())
+    if karte is not None:
+        if not karte:
+            fail('--teilkarte braucht einen Text, z. B. --teilkarte "PART 2 COMING SOON…".')
+        if len(karte) > KARTE_MAX_ZEICHEN:
+            fail(f"--teilkarte: höchstens {KARTE_MAX_ZEICHEN} Zeichen (sind {len(karte)}) – die Schrift soll groß bleiben.")
+        if captions != "wort":
+            fail("--teilkarte geht nur mit Ein-Wort-Untertiteln (Standard bei --film, braucht --zeiten) – die Schrift "
+                 "dafür liegt in studio/fonts/.")
 
     limit = max_seconds(a.config)
     too_long = voice > limit
@@ -1238,6 +1300,18 @@ def main() -> None:
              f"(config.json). Das Video wird trotzdem vollständig ({total:.1f} s) gerendert – "
              "nichts wird abgeschnitten. Für ein kürzeres Short: Text der Geschichte kürzen "
              "oder schneller sprechen lassen (tts.py --rate 1.2).")
+
+    karte_start = None
+    if karte is not None:
+        karte_start = total - KARTE_DAUER
+        sprache_ende = max((x["ende"] for x in timings["saetze"]), default=voice)
+        if karte_start < sprache_ende - 0.01:
+            noetig = math.ceil((sprache_ende + KARTE_DAUER - voice) * 10 - 1e-6) / 10
+            grund = (f" Das geht hier nicht: max_seconds ({limit:g} s, config.json) erlaubt nur {max(0.0, limit - voice):.1f} s "
+                     "Nachlauf – den Text kürzen." if noetig > limit - voice + 1e-9 else "")
+            fail(f"Die Schlusskarte (--teilkarte, die letzten {KARTE_DAUER:g} s) würde die Erzählung verdecken: gesprochen "
+                 f"wird bis {sprache_ende:.2f} s, die Karte begänne bei {karte_start:.2f} s. Mehr Nachlauf: --nachlauf "
+                 f"{noetig:.1f} (beim Rendern ebenso: render.cjs --nachlauf {noetig:.1f}).{grund}")
 
     out = a.out.resolve()
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -1329,6 +1403,9 @@ def main() -> None:
             ass = build_word_ass(timings, font, hook=None if a.film else story.get("hook"), voice=voice,
                                  hook_margin=hook_margin)
             source_note += f", Untertitel: ein Wort ({len(caption_words(timings))} Wörter)"
+            if karte is not None:
+                ass += karte_ass(karte, karte_start, total + 0.5, font)
+                source_note += f", Schlusskarte „{karte}“ ab {karte_start:.1f} s"
         else:
             ass = build_ass(story, voice, captions, hook_margin, hook=not a.film)
         Path(tmp, "caps.ass").write_text(ass, encoding="utf-8")

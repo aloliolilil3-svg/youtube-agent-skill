@@ -17,8 +17,9 @@ import { hellig } from '../farben.js';
 const B = 0.36, H = 0.2, T = 0.012;           // Umschlag in m (Seitenverhältnis wie im Vorschaubild ≈ 1,8 : 1)
 const KLAPPE = 0.56 * H;                       // Spitze der Klappe (= Mitte des Siegels) so weit unter der Oberkante
 const SIEGEL_R = 0.33 * H;                     // großes Siegel wie im Vorschaubild
-const KARTE_B = 0.9 * B, KARTE_H = 0.84 * H;
-const KARTE_HUB = 0.8 * H;                     // so weit gleitet die Karte beim Öffnen heraus
+const KARTE_B = 0.9 * B, KARTE_H = 0.9 * H;
+const KARTE_HUB = 0.86 * H;                    // so weit gleitet die Karte beim Öffnen heraus
+const SCHRIFT_UNTEN = 0.16;                    // Text nur auf dem oberen Teil der Karte – der ist offen ganz zu sehen
 const OFFEN_WINKEL = (-205 * Math.PI) / 180;   // Klappe schwingt über die Oberkante und lehnt sich nach hinten
 const PX = 1024 / B;                           // Pixel pro Meter auf den Texturen
 
@@ -227,12 +228,22 @@ registriereRequisit({
       siegel.add(hof);
     }
 
-    // ------------------------------------------------ Karte im Brief (Text nach vorn)
-    const karteTex = ctx.textTextur({ text: String(o.text || '').trim(), farbe: o.textfarbe, hintergrund: o.papier, rand: o.kante,
-      breite: 1024, hoehe: Math.round((1024 * KARTE_H) / KARTE_B), polster: 0.12, schrift: 'lilita', zeilen_max: 3, radius: 18 });
-    const karte = new THREE.Mesh(new THREE.PlaneGeometry(KARTE_B, KARTE_H), new THREE.MeshStandardMaterial({ map: karteTex, roughness: 0.75, emissive: new THREE.Color('#ffffff'), emissiveMap: karteTex, emissiveIntensity: 0.12, side: THREE.DoubleSide }));
+    // ------------------------------------------------ Karte im Brief (Papier mit Goldrand; Text oben, nach vorn)
+    const karteTex = ctx.textTextur({ text: '', hintergrund: o.papier, rand: o.kante, breite: 1024,
+      hoehe: Math.round((1024 * KARTE_H) / KARTE_B), radius: 18 });
+    const papierMat = new THREE.MeshStandardMaterial({ map: karteTex, roughness: 0.75, emissive: new THREE.Color('#ffffff'), emissiveMap: karteTex, emissiveIntensity: 0.12, side: THREE.DoubleSide });
+    const karte = new THREE.Mesh(new THREE.PlaneGeometry(KARTE_B, KARTE_H), papierMat);
     karte.castShadow = true; karte.receiveShadow = true;
-    const karteUnten = 0.07 * H;
+    const text = String(o.text || '').trim();
+    if (text) {
+      const th = KARTE_H * (1 - SCHRIFT_UNTEN);
+      const schriftTex = ctx.textTextur({ text, farbe: o.textfarbe, breite: 1024, hoehe: Math.round((1024 * th) / KARTE_B), polster: 0.12, schrift: 'lilita', zeilen_max: 3 });
+      const schrift = new THREE.Mesh(new THREE.PlaneGeometry(KARTE_B, th), new THREE.MeshStandardMaterial({ map: schriftTex, transparent: true, roughness: 0.75, emissive: new THREE.Color('#ffffff'), emissiveMap: schriftTex, emissiveIntensity: 0.12, depthWrite: false }));
+      schrift.position.set(0, KARTE_H / 2 - th / 2, 0.0008);
+      schrift.castShadow = false;
+      karte.add(schrift);
+    }
+    const karteUnten = 0.05 * H;
     karte.position.set(0, karteUnten + KARTE_H / 2, 0);
     lage.add(karte);
 
