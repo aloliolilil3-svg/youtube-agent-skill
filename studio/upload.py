@@ -56,6 +56,8 @@ STORIES_DIR = STUDIO / "stories"
 ABGLEICH_UPLOADS = 50  # so viele neueste Kanal-Uploads vergleicht --abgleich
 # FORMAT.md, Abschnitt 10: diese Zeile steht immer in der Beschreibung (Animation, Computerstimme)
 DISCLOSURE = "Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals."
+# Englische Geschichten ("sprache": "en") bekommen die englische Zeile (ENGLISCH.md)
+DISCLOSURE_EN = "Animation and narration are computer-generated. All stories are original ideas of this channel."
 # FORMAT.md, Abschnitt 10: nie diese Hashtags – wir animieren selbst, fremde Marken wären irreführend
 FOREIGN_TAGS = {"roblox", "robloxstory", "robloxstories", "robloxanimation", "brookhaven", "bloxburg", "minecraft",
                 "minecraftanimation", "skibidi", "skibiditoilet", "brainrot", "italianbrainrot", "lego"}
@@ -256,10 +258,14 @@ def story_texts(story: dict, cfg: dict) -> dict:
             hashtags = [h for h in hashtags if h not in foreign]
             notes.append(f"{' '.join(foreign)} weggelassen – wir animieren selbst, fremde Marken-Hashtags wären "
                          "irreführend (FORMAT.md, Abschnitt 10).")
-        if "computergeneriert" not in description.casefold():
-            description = f"{description}\n{DISCLOSURE}" if description else DISCLOSURE
-            notes.append("Zeile „Animation und Erzählstimme sind computergeneriert …“ in der Beschreibung ergänzt "
-                         "(FORMAT.md, Abschnitt 10).")
+        englisch = str(story.get("sprache") or "").strip().lower().startswith("en")
+        zeile = DISCLOSURE_EN if englisch else DISCLOSURE
+        klein = description.casefold()
+        if "computergeneriert" not in klein and not (englisch and "computer-generated" in klein):
+            description = f"{description}\n{zeile}" if description else zeile
+            anfang = "Animation and narration are computer-generated …" if englisch else \
+                "Animation und Erzählstimme sind computergeneriert …"
+            notes.append(f"Zeile „{anfang}“ in der Beschreibung ergänzt (FORMAT.md, Abschnitt 10).")
     return {"title": make_title(story.get("title", "")), "description": make_description(description, hashtags),
             "hashtags": hashtags, "tags": make_tags(hashtags), "notes": notes}
 

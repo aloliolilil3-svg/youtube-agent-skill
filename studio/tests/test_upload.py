@@ -467,6 +467,22 @@ class StudioTest(unittest.TestCase):
                                              "--dry-run").stdout)["snippet"]
         self.assertEqual(snippet["description"], "Schon drin: computergeneriert.\n\n#animation")
 
+    def test_animation_mode_english_story(self):
+        """Englische Geschichten bekommen die englische Zeile – nie die deutsche dazu."""
+        write_json(self.studio / "config.json", dict(CONFIG, modus="animation", category_id="1"))
+        en = "Animation and narration are computer-generated. All stories are original ideas of this channel."
+        for desc, erwartet in (
+                ("Would you stop time?\n" + en, "Would you stop time?\n" + en),
+                ("Would you stop time?", "Would you stop time?\n" + en),
+                ("", en)):
+            write_json(self.story, dict(STORY, sprache="en", description=desc, hashtags=["#story"]))
+            proc = self.run_script("upload.py", "--video", "x.mp4", "--story", self.story, "--dry-run")
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            snippet = json.loads(proc.stdout)["snippet"]
+            self.assertEqual(snippet["description"], erwartet + "\n\n#story")
+            self.assertNotIn("computergeneriert", snippet["description"])
+            self.assertEqual("Animation and narration" in proc.stderr, desc != erwartet)
+
     # -------------------------------------------------- --abgleich
     def abgleich_setup(self):
         stories = self.studio / "stories"
