@@ -515,8 +515,9 @@ def sprechen(a, saetze, namen) -> dict:
                 beste[k] = info
             else:
                 old["versuche"] = runde + 1
-            if runde and ohr:
-                log(f"  Satz {k + 1}: {'gut' if ist_gut(info) else 'noch nicht'} – gehört: {info.get('gehoert', '')}")
+            if ohr and (runde or not ist_gut(info)):
+                urteil = "gut" if ist_gut(info) else "noch nicht" if runde else "wird neu gesprochen"
+                log(f"  Satz {k + 1}: {urteil} – gehört: {info.get('gehoert', '')}")
     fertig = []
     for k, info in enumerate(beste):
         name = f"satz-{k + 1:03d}.wav"

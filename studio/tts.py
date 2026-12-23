@@ -735,15 +735,21 @@ def _ffmpeg(args: list[str]) -> None:
         raise PiperError(f"ffmpeg konnte die Stimme nicht verarbeiten:\n{_tail(r.stderr, 6)}")
 
 
-def limit_peaks(raw: Path, m: dict) -> Path:
-    """Zu hohe Spitzen weich begrenzen (englisch, z. B. Kokoro am_santa: raue Stimme mit sehr hohen Spitzen), damit
-    loudnorm −16 LUFS linear erreicht. Vorher auf etwa −16 LUFS anheben, dann bei PEAK_LIMIT dBFS begrenzen;
-    latency=1 gleicht die Vorausschau aus – die Länge und alle Satzzeiten bleiben gleich."""
-    limited = raw.with_name(raw.stem + "-begrenzt.wav")
-    af = (f"volume={-16.0 - m['i']:.2f}dB,"
-          f"alimiter=limit={10 ** (PEAK_LIMIT / 20):.4f}:attack=2:release=50:level=0:latency=1")
-    _ffmpeg(["-i", str(raw), "-af", af, "-c:a", "pcm_f32le", str(limited)])
-    return limited
+def limit_peaks(raw: Path, m: dict) -> tuple[Path, dict | None]:
+    """Zu hohe Spitzen weich begrenzen (englisch, z. B. Kokoro am_santa: raue Stimme, Spitzen 22 dB über der
+    Lautheit), damit loudnorm −16 LUFS linear erreicht: auf −16 LUFS anheben, bei PEAK_LIMIT dBFS begrenzen
+    (Vorausschau 1 ms, schnell wieder frei) – höchstens dreimal, bis Spitze minus Lautheit ≤ PLR_MAX. latency=1
+    gleicht die Vorausschau aus: Länge und Satzzeiten bleiben gleich. Gibt (Datei, neue Messwerte) zurück."""
+    base = raw.with_name(raw.stem)
+    for k in range(3):
+        limited = base.with_name(f"{base.name}-begrenzt{k}.wav")
+        af = (f"volume={-16.0 - m['i']:.2f}dB,"
+              f"alimiter=limit={10 ** (PEAK_LIMIT / 20):.4f}:attack=1:release=10:level=0:latency=1")
+        _ffmpeg(["-i", str(raw), "-af", af, "-c:a", "pcm_f32le", str(limited)])
+        raw, m = limited, loudness(limited)
+        if not m or m["tp"] - m["i"] <= PLR_MAX:
+            break
+    return raw, m
 
 
 def finish_audio(raw: Path, out: Path, limiter: bool = False) -> None:
@@ -752,8 +758,7 @@ def finish_audio(raw: Path, out: Path, limiter: bool = False) -> None:
     werden sie vorher weich begrenzt (limit_peaks)."""
     m = loudness(raw)
     if limiter and m and m["tp"] - m["i"] > PLR_MAX:
-        raw = limit_peaks(raw, m)
-        m = loudness(raw)
+        raw, m = limit_peaks(raw, m)
     af = LOUDNORM
     if m:
         af += (f":measured_I={m['i']}:measured_TP={m['tp']}:measured_LRA={m['lra']}"
@@ -1311,7 +1316,7 @@ def voice_sentences_en(text: str, aussprache: dict[str, str] | None = None) -> l
 _EN_TITEL_PUNKT = re.compile(r"\b(Mr|Mrs|Ms|Mx|Dr|St|Mt|Prof|Jr|Sr|Lt|Capt|Sgt|Col|Gen|Gov|Rev|Hon|vs|Fig)\.(?=\s+\S)")
 _EN_NR_PUNKT = re.compile(r"\bNo\.(?=\s*\d)")
 _EN_KUERZEL_PUNKT = re.compile(r"(?<![\w.])(?:[A-Za-z]\.){2,}(?=\s+\S)")
-_EN_KLEIN_NACH_PUNKT = re.compile(r"\b(etc|approx|incl|min|max|ca|esp)\.(?=\s+[a-z])", re.I)
+_EN_KLEIN_NACH_PUNKT = re.compile(r"\b((?i:etc|approx|incl|min|max|ca|esp))\.(?=\s+[a-z])")
 _EN_DREI_PUNKTE = re.compile(r"\.\.\.(?=\s+[a-z])")
 _EN_AUSGESCHRIEBEN = {"Mr": "Mister", "Mrs": "Missus", "Ms": "Miss", "Mx": "Mix", "Dr": "Doctor",
                       "St": "Saint oder Street", "Mt": "Mount", "Prof": "Professor", "Jr": "Junior", "Sr": "Senior",
@@ -1699,6 +1704,9 @@ def _run_live(cmd: list[str], timeout: float, stdin: str | None = None) -> subpr
     finally:
         for t in readers:
             t.join(timeout=30)
+        for pipe in (proc.stdout, proc.stderr):
+            with contextlib.suppress(OSError):
+                pipe.close()
     return subprocess.CompletedProcess(cmd, proc.returncode, "".join(out), "".join(err))
 
 

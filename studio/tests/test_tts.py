@@ -9,7 +9,12 @@ lokalen http.server, eine Netzwerk-Sperre spielt ein lokaler Proxy, der CONNECT 
 ablehnt. ffmpeg läuft echt, wenn es installiert ist (sonst werden diese Tests übersprungen).
 Der Ende-zu-Ende-Test mit echtem Piper läuft nur, wenn Stimme und Umgebung schon in
 ~/.cache/rryum/ liegen (python3 studio/tts.py --vorbereiten), sonst wird er übersprungen.
+Englisch (studio/ENGLISCH.md): Einstellung "stimme_en", Sprechtext (Zahlen als Wörter, 911), Satzgrenzen und
+Prüfungen, Auswahl in main(), Python-Umgebungen, Downloads, Chatterbox/Kokoro mit nachgebauten Hilfsskripten
+(echtes ffmpeg), Abgleich der Spracherkennung, Untertitel von make_video.py mit englischem Text, Sitzungsstart.
+Der Test mit echtem Chatterbox läuft nur nach python3 studio/tts.py --vorbereiten --sprache en.
 """
+import array
 import base64
 import contextlib
 import hashlib
@@ -1204,6 +1209,829 @@ class RealPiperTest(unittest.TestCase):
         self.assertNotIn("hˈʊndɜt", spoken)
         self.assertNotIn("tsvˈœlf", spoken)
         self.assertIn("aɪns aɪns tsvˈaɪ", spoken)
+
+
+
+# ================================================================ Englisch (studio/ENGLISCH.md)
+def import_studio(name):
+    sys.dont_write_bytecode = True
+    sys.path.insert(0, str(STUDIO))
+    try:
+        return __import__(name)
+    finally:
+        sys.path.remove(str(STUDIO))
+
+
+cbh = import_studio("chatterbox_sprechen")  # reine Hilfsfunktionen (numpy & Co. werden erst beim Sprechen geladen)
+make_video = import_studio("make_video")
+EN_STORIES = sorted((STUDIO / "stories" / "en").glob("*.json"))
+
+
+def write_en_story(folder: Path, text: str, name: str = "012-test.json", **extra) -> Path:
+    path = folder / name
+    path.write_text(json.dumps({"title": "Title", "hook": "Hook", "sprache": "en", "text": text, **extra},
+                               ensure_ascii=False), encoding="utf-8")
+    return path
+
+
+def run_main_en(argv, einstellung=None, pause=0.4):
+    """tts.main() mit "stimme_en" aus config.json = einstellung (Standard: Chatterbox wie im Repository)."""
+    with mock.patch.object(tts, "stimme_en_setting",
+                           return_value=tts.en_setting_from(einstellung if einstellung is not None else
+                                                            {"satzpause": 0.4})):
+        return run_main(argv, pause=pause)
+
+
+class EnglishSettingTest(unittest.TestCase):
+    def test_defaults(self):
+        s = tts.en_setting_from(None)
+        self.assertEqual({k: s[k] for k in tts.EN_STANDARD}, tts.EN_STANDARD)
+        self.assertEqual(s["hinweise"], [])
+        self.assertEqual((s["engine"], s["voice"], s["exaggeration"], s["cfg"], s["temperature"], s["pruefen"]),
+                         ("chatterbox", "standard", 0.6, 0.4, 0.8, 6))
+
+    def test_repo_config_is_the_measured_choice(self):
+        s = tts.stimme_en_setting()
+        self.assertEqual(s["hinweise"], [])
+        self.assertEqual((s["engine"], s["voice"], s["exaggeration"], s["cfg"], s["temperature"], s["pruefen"],
+                          s["satzpause"], s["threads"]), ("chatterbox", "standard", 0.6, 0.4, 0.8, 6, 0.4, 4))
+
+    def test_kokoro_alternatives(self):
+        santa = tts.en_setting_from({"engine": "kokoro", "voice": "am_santa", "speed": 1.2})
+        self.assertEqual((santa["engine"], santa["voice"], santa["speed"], santa["hinweise"]),
+                         ("kokoro", "am_santa", 1.2, []))
+        heart = tts.en_setting_from({"engine": "kokoro"})
+        self.assertEqual((heart["voice"], heart["speed"]), ("af_heart", 1.0))
+
+    def test_bad_values_fall_back_with_german_hints(self):
+        s = tts.en_setting_from({"engine": "google", "voice": "meine_stimme", "speed": "schnell", "pruefen": 2.5,
+                                 "satzpause": 5, "threads": 0, "farbe": "rot"})
+        self.assertEqual((s["engine"], s["voice"], s["speed"], s["pruefen"], s["satzpause"], s["threads"]),
+                         ("chatterbox", "standard", 1.0, 6, None, 4))
+        text = "\n".join(s["hinweise"])
+        for wanted in ("chatterbox oder kokoro", "geklonten", "„stimme_en.speed“", "„stimme_en.pruefen“",
+                       "„stimme_en.satzpause“", "„stimme_en.threads“", "farbe"):
+            self.assertIn(wanted, text)
+        sky = tts.en_setting_from({"engine": "kokoro", "voice": "af_sky"})
+        self.assertEqual(sky["voice"], "af_heart")
+        self.assertIn("Lizenzrisiko", sky["hinweise"][0])
+        self.assertIn("muss ein Objekt", tts.en_setting_from(["kokoro"])["hinweise"][0])
+
+    def test_reads_config_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg = Path(tmp) / "config.json"
+            cfg.write_text(json.dumps({"stimme_en": {"engine": "kokoro", "voice": "bm_lewis", "satzpause": 0.35}}))
+            s = tts.stimme_en_setting(cfg)
+            self.assertEqual((s["engine"], s["voice"], s["satzpause"]), ("kokoro", "bm_lewis", 0.35))
+            cfg.write_text("{kaputt")
+            self.assertEqual(tts.stimme_en_setting(cfg)["engine"], "chatterbox")
+
+
+class EnglishSpeechTextTest(unittest.TestCase):
+    def check(self, cases):
+        for given, wanted in cases:
+            with self.subTest(given=given):
+                self.assertEqual(tts.speech_text_en(given), wanted)
+
+    def test_number_words(self):
+        for n, wanted in ((0, "zero"), (7, "seven"), (21, "twenty-one"), (60, "sixty"), (115, "one hundred fifteen"),
+                          (2500, "two thousand five hundred"), (1_000_000, "one million"),
+                          (3_000_021, "three million twenty-one")):
+            self.assertEqual(tts.en_number(n), wanted)
+        for n, wanted in ((1, "first"), (2, "second"), (3, "third"), (12, "twelfth"), (22, "twenty-second"),
+                          (40, "fortieth"), (101, "one hundred first")):
+            self.assertEqual(tts.en_ordinal(n), wanted)
+        for n, wanted in ((1984, "nineteen eighty-four"), (1905, "nineteen oh five"), (1900, "nineteen hundred"),
+                          (2000, "two thousand"), (2005, "two thousand five"), (2026, "twenty twenty-six")):
+            self.assertEqual(tts.en_year(n), wanted)
+
+    def test_numbers_are_spoken_as_words(self):
+        self.check((
+            ("Everything comes alive for exactly 60 seconds!", "Everything comes alive for exactly sixty seconds!"),
+            ("He came 3rd, she came 21st.", "He came third, she came twenty-first."),
+            ("It costs $5.50, or $1.", "It costs five dollars and fifty cents, or one dollar."),
+            ("Only 50% of 1,000 kids came.", "Only fifty percent of one thousand kids came."),
+            ("It was 30°C at 7:30 pm.", "It was thirty degrees Celsius at seven thirty P M."),
+            ("At 10:00 the bell rang, at 10:05 again.", "At ten o'clock the bell rang, at ten oh five again."),
+            ("Open from 10–11 or 3-4.", "Open from ten to eleven or three to four."),
+            ("In 1984 and in 2026.", "In nineteen eighty-four and in twenty twenty-six."),
+            ("Back in the 80s.", "Back in the eighties."),
+            ("Pi is 3.14, and 7 × 8 is 56.", "Pi is three point one four, and seven times eight is fifty-six."),
+            ("He is #1 at 3x speed.", "He is number one at three times speed."),
+            ("2½ cakes and ½ a pie.", "two and a half cakes and half a pie."),
+            ("It is 5 € or 2,50 €.", "It is five euros or two euros and fifty cents."),
+        ))
+
+    def test_emergency_numbers_as_digits(self):
+        self.check((
+            ("Call 911 now!", "Call nine one one now!"),
+            ("She dialed 112 twice.", "She dialed one one two twice."),
+            ("Call the 999 people.", "Call the nine nine nine people."),
+            ("There were 112 balloons.", "There were one hundred twelve balloons."),
+        ))
+
+    def test_abbreviations_symbols_and_caps(self):
+        self.check((
+            ("Mr Funkel and Mrs Kreide wave, Dr Bolzen too.", "Mister Funkel and Missus Kreide wave, Doctor Bolzen too."),
+            ("OK, ok!", "okay, okay!"),
+            ("Rock & roll, etc.", "Rock and roll, et cetera"),
+            ("STOP! The TV is ON.", "Stop! The TV is On."),
+            ("Wait — what? Yes – no - maybe.", "Wait, what? Yes, no, maybe."),
+            ("„Run!“ yells Jori 😳.", '"Run!" yells Jori.'),
+            ("Cubey’s bone… gone.", "Cubey's bone… gone."),
+        ))
+
+    def test_real_english_stories(self):
+        self.assertTrue(EN_STORIES, "keine englischen Geschichten in studio/stories/en/")
+        for path in EN_STORIES:
+            text = json.loads(path.read_text(encoding="utf-8"))["text"]
+            with self.subTest(story=path.name):
+                for sentence, spoken in tts.voice_sentences_en(text):
+                    self.assertTrue(spoken)
+                    self.assertNotRegex(spoken, r"\d")
+                    self.assertEqual(spoken.count(" ") >= sentence.count(" ") - 1, True)
+
+
+class EnglishSentenceTest(unittest.TestCase):
+    def test_same_split_as_engine_and_captions(self):
+        text = 'Mister Funkel waves. "Run!" yells Jori. Wait… what? Yes! Here: a pea.'
+        self.assertEqual([s for s, _ in tts.voice_sentences_en(text)],
+                         ["Mister Funkel waves.", '"Run!" yells Jori.', "Wait… what?", "Yes!", "Here:", "a pea."])
+        self.assertEqual([s for s, _ in tts.voice_sentences_en(text)],
+                         [" ".join(x.split()) for x in make_video.SATZ_RE.split(text) if x.strip()])
+
+    def test_aussprache_in_english(self):
+        sentences = tts.voice_sentences_en("Jori laughs. Jori's dog is called Cubey. Jorinda stays.",
+                                           {"Jori": "Yoree", "Cubey": "Cube-ee"})
+        self.assertEqual(sentences, [("Jori laughs.", "Yoree laughs."),
+                                     ("Jori's dog is called Cubey.", "Yoree's dog is called Cube-ee."),
+                                     ("Jorinda stays.", "Jorinda stays.")])
+
+    def test_problems_that_would_split_a_sentence(self):
+        text = ("Mr. Funkel waves. Then Dr. Kreide comes. No. 5 is here. It was 9 a.m. today. "
+                "She came, etc. and left. And then... nothing.")
+        problems = "\n".join(tts.englisch_probleme(text))
+        for wanted in ("„Mr.“", "„Mister“", "„Dr.“", "„Doctor“", "„No.“", "„a.m.“", "„etc.“", "„...“"):
+            self.assertIn(wanted, problems)
+        fine = "No. Not today. It was fun, etc. Then we left. Wait... What? It is 3.5 meters. Plan B. Then home."
+        self.assertEqual(tts.englisch_probleme(fine), [])
+        for path in EN_STORIES:
+            with self.subTest(story=path.name):
+                self.assertEqual(tts.englisch_probleme(json.loads(path.read_text(encoding="utf-8"))["text"]), [])
+
+    def test_original_sentence_count(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            (tmp / "de.json").write_text(json.dumps({"text": "Eins. Zwei! Drei?"}), encoding="utf-8")
+            story = {"original": str(tmp / "de.json")}
+            self.assertEqual(tts.original_satzzahl(story, tmp / "en.json"), (3, tmp / "de.json"))
+            self.assertEqual(tts.original_satzzahl({"original": "de.json"}, tmp / "en" / "x.json"), None)
+            self.assertIsNone(tts.original_satzzahl({}, tmp / "x.json"))
+        for path in EN_STORIES:  # die echten Übersetzungen haben so viele Sätze wie ihr Original
+            story = json.loads(path.read_text(encoding="utf-8"))
+            with self.subTest(story=path.name):
+                count, original = tts.original_satzzahl(story, path)
+                self.assertEqual(count, len(tts.split_sentences(story["text"])), original)
+
+    def test_asr_names(self):
+        names = tts.asr_namen(["Grandma Bolzen waves at Hummy.", "The dog runs.", "Then Pia smiles."],
+                              {"Jori": "Yoree"})
+        for wanted in ("Bolzen", "Hummy", "Pia", "Yoree", "Cubey", "Eckhausen"):
+            self.assertIn(wanted, names)
+        self.assertNotIn("Grandma", names)  # nur am Satzanfang: ein normales Wort, wird genau verglichen
+        self.assertNotIn("The", names)
+        self.assertNotIn("Then", names)
+
+
+class EnglishMainTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(prefix="tts-en-"))
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+        self.seen = None
+
+    def fake_voice(self, sentences, out, **kwargs):
+        Path(out).parent.mkdir(parents=True, exist_ok=True)
+        Path(out).write_bytes(b"mp3")
+        self.seen = (sentences, out, kwargs)
+        return {"saetze": [{"nr": i, "text": t, "start": 1.0 * i, "ende": 1.0 * i + 0.5}
+                           for i, (t, _) in enumerate(sentences, 1)], "dauer": 4.2}
+
+    def main(self, argv, einstellung=None, pause=0.4):
+        with mock.patch.object(tts, "make_voice", side_effect=self.fake_voice):
+            return run_main_en(argv, einstellung, pause)
+
+    def test_story_field_switches_to_english_chatterbox(self):
+        story = write_en_story(self.tmp, "Jori is 8 years old. Call 911! Grandma Bolzen waves 😳.")
+        out, zeiten = self.tmp / "work" / "en-012.mp3", self.tmp / "work" / "en-012-zeiten.json"
+        code, stdout, stderr = self.main(["--story", str(story), "--out", str(out), "--zeiten", str(zeiten)])
+        self.assertEqual(code, 0, stderr)
+        sentences, _, kwargs = self.seen
+        self.assertEqual(sentences, [("Jori is 8 years old.", "Jori is eight years old."),
+                                     ("Call 911!", "Call nine one one!"),
+                                     ("Grandma Bolzen waves 😳.", "Grandma Bolzen waves.")])
+        self.assertEqual((kwargs["engine"], kwargs["voice"], kwargs["rate"], kwargs["pause"]),
+                         ("chatterbox", "standard", 1.0, 0.4))
+        self.assertEqual((kwargs["einstellung"]["exaggeration"], kwargs["einstellung"]["cfg"]), (0.6, 0.4))
+        self.assertIn("Bolzen", kwargs["namen"])
+        data = json.loads(zeiten.read_text(encoding="utf-8"))  # genau das Format der deutschen Stimme
+        self.assertEqual(set(data), {"saetze", "dauer"})
+        self.assertEqual([set(x) for x in data["saetze"]], [{"nr", "text", "start", "ende"}] * 3)
+        self.assertEqual([x["text"] for x in data["saetze"]], [s for s, _ in sentences])  # Untertitel = Story
+        self.assertIn("Stimme: englisch – Chatterbox, Standardstimme", stdout)
+        self.assertIn("Satzzeiten gespeichert", stdout)
+
+    def test_cli_sprache_without_story_field(self):
+        story = write_story(self.tmp, "Hello there. Bye!")
+        code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "x.mp3"), "--sprache", "en"])
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(self.seen[2]["engine"], "chatterbox")
+
+    def test_german_story_stays_german(self):
+        story = write_story(self.tmp, "Ruf die 112 an.")
+        code, stdout, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "x.mp3")])
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(self.seen[2], {"engine": "piper", "rate": 1.1, "voice": tts.DEFAULT_VOICE, "pause": 0.4})
+        self.assertEqual(self.seen[0], [("Ruf die 112 an.", "Ruf die eins eins zwei an.")])
+        story = write_en_story(self.tmp, "Hallo Welt.", name="013-de.json")
+        code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "y.mp3"), "--sprache", "de"])
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(self.seen[2]["engine"], "piper")
+        self.assertIn("gesprochen wird wie verlangt (--sprache de)", stderr)
+
+    def test_kokoro_from_command_line_and_config(self):
+        story = write_en_story(self.tmp, "Hello there.")
+        code, stdout, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "x.mp3"),
+                                          "--engine", "kokoro", "--voice", "am_santa", "--rate", "1.2"])
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual((self.seen[2]["engine"], self.seen[2]["voice"], self.seen[2]["rate"]),
+                         ("kokoro", "am_santa", 1.2))
+        self.assertIn("Kokoro am_santa, Tempo 1.2", stdout)
+        code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "y.mp3")],
+                                    einstellung={"engine": "kokoro", "voice": "af_heart", "satzpause": 0.35})
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual((self.seen[2]["engine"], self.seen[2]["voice"], self.seen[2]["rate"], self.seen[2]["pause"]),
+                         ("kokoro", "af_heart", 1.0, 0.35))
+
+    def test_chatterbox_ignores_rate_and_keeps_its_voice(self):
+        story = write_en_story(self.tmp, "Hello there.")
+        code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "x.mp3"), "--rate", "1.3"])
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(self.seen[2]["rate"], 1.0)
+        self.assertIn("--rate gilt bei Chatterbox nicht", stderr)
+        for args, wanted in ((["--voice", "meine_aufnahme"], "keine fremden oder geklonten Stimmen"),
+                             (["--engine", "kokoro", "--voice", "af_sky"], "Lizenzrisiko"),
+                             (["--engine", "kokoro", "--voice", "de_thorsten"], "gibt es nicht"),
+                             (["--engine", "piper"], "spricht nur Deutsch")):
+            with self.subTest(args=args):
+                self.seen = None
+                code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "z.mp3"), *args])
+                self.assertEqual(code, 1)
+                self.assertIn(wanted, stderr)
+                self.assertIsNone(self.seen)
+
+    def test_language_conflicts(self):
+        german = write_story(self.tmp, "Hallo.")
+        code, _, stderr = self.main(["--story", str(german), "--out", str(self.tmp / "x.mp3"), "--sprache", "de",
+                                     "--engine", "chatterbox"])
+        self.assertEqual(code, 2)
+        self.assertIn("spricht nur Englisch", stderr)
+        code, _, stderr = self.main(["--story", str(german), "--out", str(self.tmp / "x.mp3"), "--engine", "kokoro",
+                                     "--sprache", "en"])
+        self.assertEqual(code, 0, stderr)  # ausdrücklich englisch: geht
+        bad = write_en_story(self.tmp, "Bonjour.", name="014-fr.json", sprache="fr")
+        code, _, stderr = self.main(["--story", str(bad), "--out", str(self.tmp / "x.mp3")])
+        self.assertEqual(code, 1)
+        self.assertIn("„sprache“ muss", stderr)
+
+    def test_text_that_would_split_wrong_is_an_error(self):
+        story = write_en_story(self.tmp, "Mr. Funkel waves. Cubey barks.")
+        code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "x.mp3")])
+        self.assertEqual(code, 1)
+        self.assertIn("„Mr.“ würde den Satz teilen", stderr)
+        self.assertIsNone(self.seen)
+
+    def test_translation_needs_the_same_number_of_sentences(self):
+        (self.tmp / "012-de.json").write_text(json.dumps({"text": "Eins. Zwei. Drei."}), encoding="utf-8")
+        story = write_en_story(self.tmp, "One. Two and three.", original=str(self.tmp / "012-de.json"))
+        code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "x.mp3")])
+        self.assertEqual(code, 1)
+        self.assertIn("hat 2 Sätze, das Original 012-de.json hat 3", stderr)
+        self.assertIsNone(self.seen)
+        story = write_en_story(self.tmp, "One. Two. Three.", original=str(self.tmp / "012-de.json"))
+        code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "x.mp3")])
+        self.assertEqual(code, 0, stderr)
+        story = write_en_story(self.tmp, "One.", original="studio/stories/gibt-es-nicht.json")
+        code, _, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "x.mp3")])
+        self.assertEqual(code, 0, stderr)
+        self.assertIn("nicht lesbar – die Satzzahl ist nicht geprüft", stderr)
+
+    def test_real_english_stories_pass_all_checks(self):
+        for path in EN_STORIES:
+            with self.subTest(story=path.name):
+                code, _, stderr = self.main(["--story", str(path), "--out", str(self.tmp / "x.mp3")])
+                self.assertEqual(code, 0, stderr)
+                self.assertEqual(len(self.seen[0]), len(tts.split_sentences(json.loads(
+                    path.read_text(encoding="utf-8"))["text"])))
+
+    def test_aussprache_and_word_budget(self):
+        text = "Jori laughs. " + " ".join(["Jori runs fast."] * 60)
+        story = write_en_story(self.tmp, text, aussprache={"Jori": "Yoree", "Emma": "Emmah"})
+        code, stdout, stderr = self.main(["--story", str(story), "--out", str(self.tmp / "x.mp3")])
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(self.seen[0][0], ("Jori laughs.", "Yoree laughs."))
+        self.assertIn("Aussprache nur für die Stimme: Jori → Yoree", stdout)
+        self.assertIn("„Emma“ aus „aussprache“ kommt im Text nicht vor", stderr)
+        self.assertIn("Wörter – mit dieser Stimme wird das meist länger als 59 s", stderr)
+        self.assertIn("Yoree", self.seen[2]["namen"])
+
+    def test_vorbereiten_and_list_voices(self):
+        with mock.patch.object(tts, "prepare_en") as prep, mock.patch.object(tts, "prepare") as prep_de:
+            code, _, stderr = run_main_en(["--vorbereiten", "--sprache", "en"])
+            self.assertEqual(code, 0, stderr)
+            engine, voice, speed, einstellung = prep.call_args.args
+            self.assertEqual((engine, voice, speed, einstellung["exaggeration"]), ("chatterbox", "standard", 1.0, 0.6))
+            code, _, _ = run_main_en(["--vorbereiten", "--engine", "kokoro", "--voice", "am_santa", "--rate", "1.2"])
+            self.assertEqual(code, 0)
+            self.assertEqual(prep.call_args.args[:3], ("kokoro", "am_santa", 1.2))
+            prep_de.assert_not_called()
+            code, _, _ = run_main_en(["--vorbereiten"])  # ohne --sprache: wie bisher die deutsche Stimme
+            self.assertEqual(code, 0)
+            prep_de.assert_called_once()
+        code, stdout, _ = run_main_en(["--list-voices", "--sprache", "en"])
+        self.assertEqual(code, 0)
+        for wanted in ("chatterbox", "standard", "am_santa", "af_heart", "bm_lewis"):
+            self.assertIn(wanted, stdout)
+        self.assertNotIn("af_sky", stdout)
+
+
+class ChatterboxHelperTest(unittest.TestCase):
+    """Reine Funktionen des Hilfsskripts (laufen ohne die Chatterbox-Umgebung)."""
+
+    def test_asr_comparison(self):
+        names = ["Jori", "Cubey", "Bolzen", "Eckhausen", "Eckbert"]
+        for soll, ist, fehler, anfang in (
+                ("This watch can stop time.", "This watch can stop time.", 0, True),
+                ("For exactly sixty seconds!", "For exactly 60 seconds.", 0, True),
+                ("Jack has a gray streak.", "Jack has a grey streak.", 0, True),
+                ("Your dog is here.", "You're dog is hear.", 0, True),
+                ("That is all right.", "That is alright.", 0, True),
+                ("Grandma Bolzen lives in Eckhausen.", "Grandma Bolsen lives in Eck Hausen.", 0, True),
+                ("Jori and Cubey run.", "Jory and Cubby run.", 0, True),
+                ("Eckbert talks.", "Egbert talks.", 0, True),
+                ("Jori and Cubey run.", "Uh, Jori and Cubey run.", 1, False),  # zusätzliche Silbe vorn
+                ("Jori and Cubey run.", "George and Cubey run.", 1, False),
+                ("The door was open.", "The door was opened.", 1, True),
+                ("Jack runs home.", "Jack runs home, home, home.", 2, True)):
+            with self.subTest(ist=ist):
+                got = cbh.vergleich(soll, ist, names)
+                self.assertEqual((got["fehler"], got["anfang_ok"]), (fehler, anfang))
+
+    def test_retry_schedule_as_measured(self):
+        self.assertEqual(cbh.runde_einstellung(0, 3, 0.8), (1003, 0.8, "vokal"))
+        self.assertEqual(cbh.runde_einstellung(1, 3, 0.8), (1103, 0.8, "immer"))
+        self.assertEqual(cbh.runde_einstellung(2, 3, 0.8), (1203, 0.8, "vokal"))
+        self.assertEqual(cbh.runde_einstellung(3, 3, 0.8), (1303, 0.6, "immer"))
+        self.assertEqual(cbh.vorlauf_fuer("Every kid draws.", 3), 3)
+        self.assertEqual(cbh.vorlauf_fuer("Jack runs.", 3), 0)
+        self.assertEqual(cbh.vorlauf_fuer("Jack runs.", 3, "immer"), 3)
+        self.assertEqual(cbh.punc_norm("wait… what"), "Wait,  what.")
+        good = {"fehler": 0, "anfang_ok": True, "ende": "eos"}
+        self.assertTrue(cbh.ist_gut(good))
+        self.assertLess(cbh.bewertung(good), cbh.bewertung({**good, "ende": "max_tokens"}))
+        self.assertLess(cbh.bewertung({**good, "fehler": 1}), cbh.bewertung({**good, "fehler": 2}))
+        self.assertEqual(cbh.GAIN, 0.5)  # −6 dB Kopfraum
+
+    def test_request_format(self):
+        self.assertEqual(cbh.lies_auftrag(b'{"saetze": ["Hi."], "namen": ["Jori"]}'), (["Hi."], ["Jori"]))
+        self.assertEqual(cbh.lies_auftrag('["Hi.", "Bye."]'.encode()), (["Hi.", "Bye."], []))
+        for bad in (b'{"saetze": []}', b'{"saetze": ["", "x"]}', b'{"saetze": ["x"], "namen": "Jori"}'):
+            with self.assertRaises(ValueError):
+                cbh.lies_auftrag(bad)
+
+
+class EnglishVenvTest(unittest.TestCase):
+    """Python-Umgebungen der englischen Stimme: vorhandene ergänzen, kaputte neu bauen."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(prefix="tts-en-venv-"))
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+        patcher = mock.patch.dict(os.environ, {"HOME": str(self.tmp)})
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        self.venv = self.tmp / ".cache" / "rryum" / "chatterbox-venv"
+        self.calls, self.versions, self.pip_rc = [], [], 0
+
+    def system(self, cmd, **kwargs):
+        cmd = [str(c) for c in cmd]
+        self.calls.append(cmd)
+        if cmd[1:3] == ["-m", "venv"]:
+            python = tts.venv_python(Path(cmd[3]))
+            python.parent.mkdir(parents=True, exist_ok=True)
+            python.write_text("# Platzhalter")
+            return subprocess.CompletedProcess(cmd, 0, "", "")
+        if cmd[1:4] == ["-m", "pip", "install"]:
+            return subprocess.CompletedProcess(cmd, self.pip_rc, "", "ERROR: No matching distribution found")
+        if cmd[-1] == "--check":
+            wanted = dict(tts.EN_VENVS["chatterbox"]["versionen"])
+            change = self.versions.pop(0) if self.versions else {}
+            return subprocess.CompletedProcess(cmd, 0, json.dumps({**wanted, **change}) + "\n", "")
+        raise AssertionError(f"unerwarteter Aufruf: {cmd}")
+
+    def kinds(self):
+        return ["venv" if c[1:3] == ["-m", "venv"] else "pip" if "pip" in c else "check" for c in self.calls]
+
+    def ensure(self):
+        with mock.patch.object(tts.subprocess, "run", side_effect=self.system), \
+                contextlib.redirect_stdout(io.StringIO()) as out:
+            try:
+                return tts.ensure_en_venv("chatterbox")
+            finally:
+                self.output = out.getvalue()
+
+    def old_venv(self, marker=False):
+        python = tts.venv_python(self.venv)
+        python.parent.mkdir(parents=True)
+        python.write_text("# alt")
+        (self.venv / "vorhanden.txt").write_text("schon installiert")
+        if marker:
+            (self.venv / "rryum-chatterbox.txt").write_text("\n".join(tts.en_requirements("chatterbox")) + "\n")
+
+    def test_existing_venv_without_marker_is_completed_not_rebuilt(self):
+        self.old_venv()
+        self.assertEqual(self.ensure(), tts.venv_python(self.venv))
+        self.assertEqual(self.kinds(), ["pip", "check"])
+        self.assertTrue((self.venv / "vorhanden.txt").exists())  # nichts gelöscht
+        pip = self.calls[0]
+        self.assertEqual(pip[0], str(tts.venv_python(self.venv)))
+        for wanted in ("faster-whisper==1.2.1", "onnxruntime==1.32.0", "--only-binary=:all:"):
+            self.assertIn(wanted, pip)
+        self.assertIn("Ergänze", self.output)
+
+    def test_healthy_venv_is_reused(self):
+        self.old_venv(marker=True)
+        self.ensure()
+        self.assertEqual(self.kinds(), ["check"])
+
+    def test_wrong_version_is_rebuilt(self):
+        self.old_venv(marker=True)
+        self.versions = [{"onnxruntime": "1.20.0"}]
+        self.ensure()
+        self.assertEqual(self.kinds(), ["check", "venv", "pip", "check"])
+        self.assertFalse((self.venv / "vorhanden.txt").exists())
+        self.assertIn("onnxruntime 1.20.0 statt 1.32.0", self.output)
+
+    def test_fresh_install_and_pip_error(self):
+        self.ensure()
+        self.assertEqual(self.kinds(), ["venv", "pip", "check"])
+        self.assertTrue((self.venv / "rryum-chatterbox.txt").is_file())
+        shutil.rmtree(self.venv)
+        self.calls, self.pip_rc = [], 1
+        with self.assertRaises(tts.PiperError) as ctx:
+            self.ensure()
+        self.assertIn("die Pakete für Chatterbox gibt es für dieses System nicht", str(ctx.exception))
+
+    def test_kokoro_requirements_pin_the_spacy_model(self):
+        reqs = tts.en_requirements("kokoro")
+        self.assertIn("kokoro-onnx==0.6.1", reqs)
+        model = next(r for r in reqs if r.startswith("en_core_web_sm @ "))
+        self.assertIn("github.com/explosion/spacy-models/releases/download/", model)
+        self.assertIn("#sha256=", model)
+
+
+class EnglishDownloadTest(unittest.TestCase):
+    """fetch_en (Größe + SHA-256, Prüfdatei) und das 8-Bit-Sprachmodell – mit dem lokalen Testserver."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.files = serve(Files)
+        cls.base = f"http://127.0.0.1:{cls.files.server_address[1]}"
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.files.shutdown()
+        cls.files.server_close()
+
+    def setUp(self):
+        Files.content = os.urandom(120_000)
+        Files.hits = {}
+        self.tmp = Path(tempfile.mkdtemp(prefix="tts-en-dl-"))
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+        self.size, self.sha = len(Files.content), hashlib.sha256(Files.content).hexdigest()
+        env = {k: v for k, v in os.environ.items() if k not in PROXY_VARS}
+        for patcher in (mock.patch.dict(os.environ, {**env, "HOME": str(self.tmp)}, clear=True),
+                        mock.patch.object(tts.time, "sleep"),
+                        contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO())):
+            patcher.__enter__()
+            self.addCleanup(patcher.__exit__, None, None, None)
+
+    def test_download_sidecar_and_thorough_check(self):
+        dest = self.tmp / "modelle" / "onnx" / "datei.onnx_data"
+        tts.fetch_en(f"{self.base}/good/datei", dest, self.size, self.sha)
+        self.assertEqual(dest.read_bytes(), Files.content)
+        self.assertEqual((dest.parent / "datei.onnx_data.sha256").read_text().strip(), self.sha)
+        with mock.patch.object(tts, "_sha256_file", side_effect=AssertionError("nicht neu rechnen")):
+            tts.fetch_en(f"{self.base}/good/datei", dest, self.size, self.sha)  # schnell über die Prüfdatei
+        self.assertEqual(Files.hits, {"good": 1})
+        dest.write_bytes(bytes(b ^ 1 for b in Files.content))  # gleiche Größe, anderer Inhalt
+        tts.fetch_en(f"{self.base}/good/datei", dest, self.size, self.sha)
+        self.assertEqual(Files.hits, {"good": 1})  # ohne gründliche Prüfung nicht bemerkt …
+        tts.fetch_en(f"{self.base}/good/datei", dest, self.size, self.sha, gruendlich=True)
+        self.assertEqual(Files.hits, {"good": 2})  # … mit gründlicher Prüfung neu geladen
+        self.assertEqual(dest.read_bytes(), Files.content)
+
+    def test_existing_file_without_sidecar_is_reused(self):
+        dest = self.tmp / "datei.bin"
+        dest.write_bytes(Files.content)
+        tts.fetch_en(f"{self.base}/good/datei", dest, self.size, self.sha)
+        self.assertEqual(Files.hits, {})
+        self.assertTrue((self.tmp / "datei.bin.sha256").is_file())
+
+    def test_broken_download_names_host(self):
+        with self.assertRaises(tts.PiperError) as ctx:
+            tts.fetch_en(f"{self.base}/wrong-hash/datei", self.tmp / "x.bin", self.size, self.sha)
+        self.assertIn("nach 3 Versuchen nicht laden", str(ctx.exception))
+        self.assertIn("127.0.0.1", str(ctx.exception))
+        self.assertEqual(sorted(p.name for p in self.tmp.iterdir() if p.name.startswith("x.bin")), [])
+
+    def test_q8_reused_or_built(self):
+        modelle = self.tmp / "modelle"
+        (modelle / "onnx").mkdir(parents=True)
+        q8 = {"language_model_q8.onnx": b"modell", "language_model_q8.onnx_data": b"gewichte" * 100}
+        pinned = {name: (len(data), hashlib.sha256(data).hexdigest()) for name, data in q8.items()}
+        built = []
+
+        def quantize(cmd, **kwargs):
+            cmd = [str(c) for c in cmd]
+            self.assertIn("--quantisieren", cmd)
+            built.append(cmd)
+            for name, data in q8.items():
+                (modelle / "onnx" / name).write_bytes(data)
+            return subprocess.CompletedProcess(cmd, 0, '{"sekunden": 1}\n', "")
+        with mock.patch.object(tts, "CB_Q8_FILES", pinned), mock.patch.object(tts, "fetch_en") as fetch, \
+                mock.patch.object(tts.subprocess, "run", side_effect=quantize):
+            tts.ensure_q8(Path("/venv/bin/python"), modelle)  # fehlt → fp32 laden + bauen
+            self.assertEqual(len(built), 1)
+            self.assertEqual(sorted(c.args[1].name for c in fetch.call_args_list),
+                             ["language_model.onnx", "language_model.onnx_data"])
+            tts.ensure_q8(Path("/venv/bin/python"), modelle)  # fertig → nichts tun
+            tts.ensure_q8(Path("/venv/bin/python"), modelle, gruendlich=True)
+            self.assertEqual(len(built), 1)
+            (modelle / "onnx" / "language_model_q8.ok").unlink()  # vorhandene Dateien (gemessener Stand)
+            tts.ensure_q8(Path("/venv/bin/python"), modelle)
+            self.assertEqual(len(built), 1)
+            self.assertTrue((modelle / "onnx" / "language_model_q8.ok").is_file())
+
+
+class FakeEnglishHelper:
+    """Spielt chatterbox_sprechen.py / kokoro_sprechen.py: je Satz eine 24-kHz-WAV mit Stille davor und danach."""
+    LEAD, TRAIL = 0.16, 0.2
+
+    def __init__(self, loud_peaks=False, fehler=None):
+        self.calls, self.loud_peaks, self.fehler = [], loud_peaks, fehler or {}
+
+    @staticmethod
+    def seconds(sentence: str) -> float:
+        return 0.4 + 0.04 * len(sentence)
+
+    def __call__(self, cmd, timeout=None, stdin=None, **kwargs):
+        cmd = [str(c) for c in cmd]
+        request = json.loads(stdin or kwargs.get("input") or "null")
+        sentences = request["saetze"] if isinstance(request, dict) else request
+        self.calls.append((cmd, request))
+        folder = Path(cmd[cmd.index("--ordner") + 1])
+        done = []
+        for i, sentence in enumerate(sentences, 1):
+            pcm = bytearray(speech_pcm(self.seconds(sentence), 24000, self.LEAD, self.TRAIL))
+            if self.loud_peaks:  # leise Stimme mit einzelnen sehr hohen Spitzen (wie Kokoro am_santa)
+                values = array.array("h")
+                values.frombytes(bytes(pcm))
+                for k in range(len(values)):
+                    values[k] = int(values[k] * 0.12)
+                for k in range(int(self.LEAD * 24000) + 500, len(values) - int(self.TRAIL * 24000), 9600):
+                    values[k] = 32000
+                pcm = bytearray(values.tobytes())
+            with wave.open(str(folder / f"satz-{i:03d}.wav"), "wb") as w:
+                w.setnchannels(1)
+                w.setsampwidth(2)
+                w.setframerate(24000)
+                w.writeframes(bytes(pcm))
+            item = {"datei": f"satz-{i:03d}.wav", "samples": 0}
+            if "--asr" in cmd:
+                bad = self.fehler.get(i, 0)
+                item.update({"versuche": 7 if bad else (2 if i == 2 else 1), "fehler": bad, "anfang_ok": True,
+                             "ende": "eos", "gehoert": "something else" if bad else sentence, "woerter": 3})
+            done.append(item)
+        report = {"saetze": done, "abtastrate": 24000, "zeit": {"gesamt_s": 9.0, "sprache_s": 3.0, "faktor": 3.0}}
+        return subprocess.CompletedProcess(cmd, 0, json.dumps(report) + "\n", "geladen\n")
+
+
+
+@unittest.skipUnless(HAVE_FFMPEG, "ffmpeg/ffprobe fehlen")
+class EnglishSynthTest(unittest.TestCase):
+    """Echtes ffmpeg, nachgebaute Hilfsskripte: Satzpause, Satzzeiten, Lautheit, Prüfbericht, Limiter."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(prefix="tts-en-synth-"))
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+        parts = {"python": self.tmp / "cb" / "python", "modelle": self.tmp / "modelle",
+                 "decoder": self.tmp / "turbo.onnx", "asr": self.tmp / "whisper"}
+        for patcher in (mock.patch.object(tts, "ensure_chatterbox", return_value=parts),
+                        mock.patch.object(tts, "ensure_kokoro", return_value={
+                            "python": self.tmp / "kk" / "python", "modell": self.tmp / "k.onnx",
+                            "stimmen": self.tmp / "v.bin"}),
+                        mock.patch.object(tts, "mark_en_ready")):
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def speak(self, engine, helper, sentences=("Jori laughs.", "Call nine one one!", "Bye."), **kwargs):
+        out = self.tmp / "work" / "en.mp3"
+        pairs = [(s, s) for s in sentences]
+        target = "_run_live" if engine == "chatterbox" else "_run"
+        real = tts._run
+
+        def route(cmd, timeout=None, stdin=None):
+            if str(cmd[0]).startswith(str(self.tmp)):
+                return helper(cmd, timeout=timeout, stdin=stdin)
+            return real(cmd, timeout, stdin)
+        with mock.patch.object(tts, target, side_effect=route), \
+                contextlib.redirect_stdout(io.StringIO()) as so, contextlib.redirect_stderr(io.StringIO()) as se:
+            timings = tts.make_voice(pairs, out, engine=engine, pause=0.4, namen=["Jori"], **kwargs)
+        return out, timings, so.getvalue(), se.getvalue()
+
+    def test_chatterbox_sentence_by_sentence(self):
+        helper = FakeEnglishHelper(fehler={3: 2})
+        out, timings, stdout, stderr = self.speak("chatterbox", helper, einstellung=tts.en_setting_from({}))
+        cmd, request = helper.calls[0]
+        self.assertEqual(request, {"saetze": ["Jori laughs.", "Call nine one one!", "Bye."], "namen": ["Jori"]})
+        for flag, value in (("--exaggeration", "0.6"), ("--cfg", "0.4"), ("--temperature", "0.8"),
+                            ("--pruefen", "6"), ("--threads", "4"), ("--asr", str(self.tmp / "whisper"))):
+            self.assertEqual(cmd[cmd.index(flag) + 1], value)
+        self.assertEqual(cmd[1:3], ["-I", str(tts.CB_HELPER)])
+        rows = timings["saetze"]
+        self.assertEqual([r["text"] for r in rows], ["Jori laughs.", "Call nine one one!", "Bye."])
+        for a, b in zip(rows, rows[1:]):
+            self.assertAlmostEqual(b["start"] - a["ende"], 0.4, delta=0.003)
+        for row, sentence in zip(rows, ("Jori laughs.", "Call nine one one!", "Bye.")):
+            self.assertAlmostEqual(row["ende"] - row["start"], FakeEnglishHelper.seconds(sentence), delta=0.02)
+        m = measure(out)
+        self.assertEqual((m["codec"], m["rate"], m["channels"]), ("mp3", 44100, 1))
+        self.assertAlmostEqual(m["lufs"], -16.0, delta=0.6)
+        self.assertEqual(timings["dauer"], round(ffprobe_length(out), 3))
+        self.assertIn("Prüfung (Spracherkennung): 1 von 3 Sätzen beim 1. Versuch richtig", stdout)
+        self.assertIn("Satz 2 (2 Versuche)", stdout)
+        self.assertIn("Satz 3 klingt evtl. nicht ganz sauber", stderr)
+        self.assertIn("gehört: „something else“", stderr)
+
+    def test_kokoro_with_loud_peaks_gets_limited(self):
+        helper = FakeEnglishHelper(loud_peaks=True)
+        out, timings, _, _ = self.speak("kokoro", helper, voice="am_santa", rate=1.2,
+                                        einstellung=tts.en_setting_from({"engine": "kokoro"}))
+        cmd, request = helper.calls[0]
+        self.assertEqual(request, ["Jori laughs.", "Call nine one one!", "Bye."])
+        self.assertEqual((cmd[cmd.index("--stimme") + 1], cmd[cmd.index("--tempo") + 1]), ("am_santa", "1.2"))
+        m = measure(out)
+        self.assertAlmostEqual(m["lufs"], -16.0, delta=0.5)  # ohne Limiter blieb so eine Stimme bei ≈ −17 und leiser
+        peak = tts.loudness(out)["tp"]
+        self.assertLessEqual(peak, -1.0)
+        rows = timings["saetze"]
+        for a, b in zip(rows, rows[1:]):
+            self.assertAlmostEqual(b["start"] - a["ende"], 0.4, delta=0.003)
+        samples = decode(out)
+        for row in rows:  # der Limiter verschiebt nichts (latency=1)
+            self.assertAlmostEqual(onset(samples, row["start"], db=-40), row["start"], delta=0.012)
+
+    def test_helper_errors(self):
+        def broken(cmd, timeout=None, stdin=None):
+            return subprocess.CompletedProcess(cmd, 1, "", "Chatterbox-Fehler: RuntimeError: kaputt\n")
+
+        def too_few(cmd, timeout=None, stdin=None):
+            r = FakeEnglishHelper()(cmd, timeout=timeout, stdin=stdin)
+            data = json.loads(r.stdout)
+            data["saetze"] = data["saetze"][:1]
+            return subprocess.CompletedProcess(cmd, 0, json.dumps(data), "")
+        for helper, wanted in ((broken, "RuntimeError: kaputt"), (too_few, "1 statt 3 Sätze")):
+            with self.subTest(wanted=wanted), self.assertRaises(tts.PiperError) as ctx:
+                self.speak("chatterbox", helper)
+            self.assertIn(wanted, str(ctx.exception))
+
+
+class RunLiveTest(unittest.TestCase):
+    def test_progress_is_shown_and_output_captured(self):
+        code = ("import sys; data = sys.stdin.read(); print('Fortschritt 1', file=sys.stderr, flush=True); "
+                "print('Fortschritt 2', file=sys.stderr); print('{\"ok\": ' + str(len(data)) + '}')")
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            r = tts._run_live([sys.executable, "-c", code], timeout=60, stdin="hallo")
+        self.assertEqual((r.returncode, r.stdout.strip()), (0, '{"ok": 5}'))
+        self.assertEqual(out.getvalue(), "  Fortschritt 1\n  Fortschritt 2\n")
+        self.assertIn("Fortschritt 2", r.stderr)
+        with self.assertRaises(tts.PiperError) as ctx, contextlib.redirect_stdout(io.StringIO()):
+            tts._run_live([sys.executable, "-c", "import time; time.sleep(30)"], timeout=1)
+        self.assertIn("nicht geantwortet", str(ctx.exception))
+
+
+class EnglishCaptionTest(unittest.TestCase):
+    """make_video.py mit englischem Text: Apostrophe, Anführungszeichen, Schrift Lilita One."""
+
+    def test_caption_words(self):
+        for given, wanted in (('"Run!"', "Run"), ("“Hello,”", "Hello"), ("don't", "don’t"), ("Jack's", "Jack’s"),
+                              ("Cubey’s", "Cubey’s"), ("kids’", "kids"), ("'cause", "cause"), ("60", "60"),
+                              ("twenty-one", "twenty-one"), ("…gone", "gone"), ("café", "café"), ("(Pia)", "Pia")):
+            with self.subTest(given=given):
+                self.assertEqual(make_video.caption_word(given), wanted)
+        timings = {"saetze": [{"nr": 1, "text": "“Run!” yells Jori.", "start": 0.0, "ende": 1.0},
+                              {"nr": 2, "text": "I don't care, it's Cubey's bone.", "start": 1.4, "ende": 3.4}],
+                   "dauer": 3.6}
+        words = [w for _, _, w in make_video.caption_words(timings)]
+        self.assertEqual(words, ["Run", "yells", "Jori", "I", "don’t", "care", "it’s", "Cubey’s", "bone"])
+        ass = make_video.build_word_ass(timings)
+        self.assertIn("Style: Wort,Lilita One,", ass)
+        self.assertNotIn('"', "\n".join(x for x in ass.splitlines() if x.startswith("Dialogue:")))
+
+    def test_font_has_all_english_characters(self):
+        font = make_video.read_font()
+        for c in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'’‘“”\"-–—…!?.,:;&%$€£°éèêáàíóúñç":
+            self.assertIn(c, font.advances, f"Zeichen {c!r} fehlt in Lilita One")
+
+    def test_english_timings_load_in_make_video(self):
+        story = {"text": "Jori laughs. Call 911!"}
+        data = {"saetze": [{"nr": 1, "text": "Jori laughs.", "start": 0.03, "ende": 0.9},
+                           {"nr": 2, "text": "Call 911!", "start": 1.3, "ende": 2.0}], "dauer": 2.1}
+        self.assertEqual(make_video.timings_problems(data), [])
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "z.json"
+            tts.write_timings(path, data)
+            with contextlib.redirect_stderr(io.StringIO()) as err:
+                make_video.load_timings(path, 2.1, story)
+            self.assertEqual(err.getvalue(), "")  # Sätze passen zum Story-Text: keine Warnung
+
+
+class SessionStartHookTest(unittest.TestCase):
+    """.claude/hooks/session-start.sh: englische Stimme in Cloud-Sitzungen im Hintergrund einrichten (nie blockieren)."""
+    HOOK = STUDIO.parent / ".claude" / "hooks" / "session-start.sh"
+
+    def run_hook(self, ready: bool):
+        tmp = Path(tempfile.mkdtemp(prefix="tts-hook-"))
+        self.addCleanup(shutil.rmtree, tmp, True)
+        project, home, fake = tmp / "projekt", tmp / "home", tmp / "bin"
+        (project / "studio").mkdir(parents=True)
+        for name in ("tts.py", "chatterbox_sprechen.py"):
+            (project / "studio" / name).write_text("# Platzhalter")
+        cache = home / ".cache" / "rryum"
+        (cache / "piper-venv").mkdir(parents=True)
+        (cache / "piper-venv" / "rryum-piper.txt").write_text("piper-tts==1.9.2\n")
+        (cache / "de_DE-thorsten-medium.onnx").write_text("x")
+        if ready:
+            (cache / "englisch-bereit.txt").write_text("chatterbox\n")
+        fake.mkdir()
+        log = tmp / "aufrufe.txt"
+        (fake / "python3").write_text(f'#!/bin/sh\necho "$*" >> "{log}"\nexit 0\n')
+        (fake / "python3").chmod(0o755)
+        env = {**os.environ, "HOME": str(home), "PATH": f"{fake}:{os.environ.get('PATH', '')}",
+               "CLAUDE_CODE_REMOTE": "true", "CLAUDE_PROJECT_DIR": str(project)}
+        r = REAL_RUN(["bash", str(self.HOOK)], env=env, capture_output=True, text=True, timeout=120, cwd=project)
+        for _ in range(50):  # der Hintergrund-Lauf schreibt kurz danach
+            if not ready and log.is_file() and "--sprache en" in log.read_text():
+                break
+            threading.Event().wait(0.1)
+        return r, (log.read_text() if log.is_file() else "")
+
+    @unittest.skipUnless(shutil.which("bash"), "bash fehlt")
+    def test_starts_english_setup_in_background_only_if_missing(self):
+        r, calls = self.run_hook(ready=False)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("studio/tts.py --vorbereiten --sprache en", calls)
+        self.assertIn("englische Stimme wird im Hintergrund eingerichtet", r.stdout)
+        r, calls = self.run_hook(ready=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertNotIn("--sprache en", calls)
+        self.assertNotIn("englische Stimme", r.stdout)
+
+
+# ---------------------------------------------------------------- echte englische Stimme (wenn eingerichtet)
+def chatterbox_ready() -> bool:
+    cache = tts.cache_dir()
+    return (HAVE_FFMPEG and (cache / tts.EN_BEREIT).is_file()
+            and (cache / "chatterbox-venv" / "rryum-chatterbox.txt").is_file())
+
+
+@unittest.skipUnless(chatterbox_ready(), "englische Stimme nicht eingerichtet (python3 studio/tts.py --vorbereiten "
+                                         "--sprache en)")
+class RealChatterboxTest(unittest.TestCase):
+    def test_end_to_end_story(self):
+        tmp = Path(tempfile.mkdtemp(prefix="tts-en-echt-"))
+        self.addCleanup(shutil.rmtree, tmp, True)
+        story = write_en_story(tmp, "Grandma Bolzen built a robot! It can count to 3.")
+        out, zeiten = tmp / "work" / "en.mp3", tmp / "work" / "en-zeiten.json"
+        code, stdout, stderr = run_main(["--story", str(story), "--out", str(out), "--zeiten", str(zeiten)])
+        self.assertEqual(code, 0, stderr)
+        self.assertIn("Prüfung (Spracherkennung):", stdout)
+        data = json.loads(zeiten.read_text(encoding="utf-8"))
+        self.assertEqual([x["text"] for x in data["saetze"]], ["Grandma Bolzen built a robot!", "It can count to 3."])
+        self.assertAlmostEqual(data["saetze"][1]["start"] - data["saetze"][0]["ende"], 0.4, delta=0.003)
+        self.assertEqual(data["dauer"], round(ffprobe_length(out), 3))
+        m = measure(out)
+        self.assertAlmostEqual(m["lufs"], -16.0, delta=0.6)
+        self.assertEqual(make_video.timings_problems(data), [])
 
 
 if __name__ == "__main__":
