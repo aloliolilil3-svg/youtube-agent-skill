@@ -4409,7 +4409,7 @@ Kleiner Klötzchen-Vogel mit Flügeln (= Arme, zum Flattern), Schnabel (öffnet 
 
 ### Körper `welpe`
 
-Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren in eigener Farbe, runde schwarze Kulleraugen, weißer Brustfleck, Halsband mit großer runder Goldmarke; wedelt mehr, wenn er sich freut (Buddy). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren in eigener Farbe, runde schwarze Kulleraugen, weißer Brustfleck, Halsband mit großer runder Goldmarke; wedelt mehr, wenn er sich freut (Buddy) – mit „gezeichnet“ eine lebendig gewordene Zeichnung (Bleistift-Umriss, Buntstift-Schraffur, zitternde Linien). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|

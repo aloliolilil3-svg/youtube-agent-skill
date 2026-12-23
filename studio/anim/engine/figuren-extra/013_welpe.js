@@ -28,7 +28,7 @@ const FARBE = (standard, beschreibung) => ({ typ: 'farbe', standard, beschreibun
 
 registriereKoerper({
   name: 'welpe', aliase: ['puppy', 'hundewelpe', 'huendchen'],
-  beschreibung: 'Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren in eigener Farbe, runde schwarze Kulleraugen, weißer Brustfleck, Halsband mit großer runder Goldmarke; wedelt mehr, wenn er sich freut (Buddy).',
+  beschreibung: 'Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren in eigener Farbe, runde schwarze Kulleraugen, weißer Brustfleck, Halsband mit großer runder Goldmarke; wedelt mehr, wenn er sich freut (Buddy) – mit „gezeichnet“ eine lebendig gewordene Zeichnung (Bleistift-Umriss, Buntstift-Schraffur, zitternde Linien).',
   parameter: {
     groesse: { typ: 'zahl', min: 0.3, max: 4, standard: 1, beschreibung: 'Skalierung (1 = Welpe, Kopf oben ≈ 0.57 m – reicht einem Kind bis zur Hüfte)' },
     fell: FARBE('#c98a3a', 'Fellfarbe (goldbraun)'),
