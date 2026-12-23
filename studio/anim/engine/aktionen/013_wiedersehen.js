@@ -27,7 +27,7 @@ registriereAktion({
     art: { typ: 'wahl', werte: ['aufrecht', 'fersensitz'], standard: 'aufrecht', beschreibung: 'aufrecht knien oder auf den Fersen sitzen' },
     fallen: { typ: 'bool', standard: false, beschreibung: 'lässt sich schnell auf die Knie fallen (vor Freude/Verzweiflung), federt kurz nach' },
     aufstehen: { typ: 'bool', standard: true, beschreibung: 'steht in den letzten 0.45 s wieder auf (false: bleibt bis zum Ende knien – dann „bis“ ans Szenenende legen)' },
-    runter: { typ: 'zahl', min: 0.1, max: 2, standard: 0.45, beschreibung: 'Sekunden, bis er unten ist (mit „fallen“ höchstens 0.25)' },
+    runter: { typ: 'zahl', min: 0, max: 2, standard: 0.45, beschreibung: 'Sekunden, bis er unten ist (mit „fallen“ höchstens 0.25; 0 = kniet schon ab „von“, z. B. im ersten Bild eines Folgeteils)' },
   },
   plane(start, p, ctx) {
     const m = ctx.masse;
@@ -42,7 +42,7 @@ registriereAktion({
     const tRunter = Math.min(p.fallen ? Math.min(0.25, p.runter ?? 0.25) : (p.runter ?? 0.45), dauer * 0.45);
     const tAuf = p.aufstehen === false ? 0 : Math.min(0.45, dauer * 0.3);
     const tOben = dauer - tAuf;
-    const runter = (l) => (p.fallen ? EASING.rein(clamp(l / tRunter)) : sanft(clamp(l / tRunter)));
+    const runter = (l) => (tRunter <= 0 ? 1 : p.fallen ? EASING.rein(clamp(l / tRunter)) : sanft(clamp(l / tRunter)));
     // Anteil „unten“ (0 = steht, 1 = kniet)
     const unten = (l) => (l < tRunter ? runter(l) : l < tOben ? 1 : 1 - sanft(clamp((l - tOben) / Math.max(tAuf, 1e-3))));
     const ende = p.aufstehen === false ? zustand(start, { haltung: 'sitzen', sitz_hoehe: sitz, y: 0 }) : zustand(start, {});
@@ -62,7 +62,7 @@ registriereAktion({
         const k = unten(l);
         // Aufprall beim Fallen: kurz tiefer, dann federn
         const nach = l - tRunter;
-        const feder = p.fallen && nach > 0 && nach < 0.4 ? -0.05 * m.skala * Math.sin(PI * nach / 0.4) * (1 - nach / 0.4) : 0;
+        const feder = p.fallen && tRunter > 0 && nach > 0 && nach < 0.4 ? -0.05 * m.skala * Math.sin(PI * nach / 0.4) * (1 - nach / 0.4) : 0;
         const s = p.art === 'fersensitz' ? 1 : 0;
         return {
           modus: 'ersetzen', gewicht: 1,

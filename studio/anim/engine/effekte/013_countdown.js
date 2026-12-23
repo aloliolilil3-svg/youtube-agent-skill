@@ -68,6 +68,7 @@ registriereEffekt({
     deckkraft: { typ: 'zahl', min: 0, max: 1, standard: 0.82, beschreibung: 'Deckkraft der Pille' },
     warnen_ab: { typ: 'ganzzahl', min: 0, max: 5999, standard: 3, beschreibung: 'ab dieser Zahl hüpft und glüht er stärker' },
     blinken: { typ: 'bool', standard: true, beschreibung: 'am Ende („ende“ erreicht) blinken' },
+    einblenden: { typ: 'bool', standard: true, beschreibung: 'ploppt bei „von“ auf (false = ist sofort ganz da, z. B. im ersten Bild eines Folgeteils)' },
   },
   erzeuge(ctx, o) {
     const { THREE } = ctx;
@@ -145,7 +146,7 @@ registriereEffekt({
         // Hüpfer bei jedem Schritt, Plopp am Anfang, Ausblenden am Ende
         const seit = Math.max(0, l) - Math.min(k, schritte) * o.takt;
         const hupf = 1 + (dringend ? 0.26 : 0.14) * Math.exp(-seit / 0.09) * Math.cos(seit * 22) * (k > 0 ? 1 : 0);
-        const ein = l < 0 ? 0 : 1 - Math.exp(-l / 0.05) * Math.cos(l * 18);
+        const ein = l < 0 ? 0 : o.einblenden === false ? 1 : 1 - Math.exp(-l / 0.05) * Math.cos(l * 18);
         const aus = 1 - glatt((l - D) / 0.25);
         const blink = amEnde && o.blinken && l > schritte * o.takt + 0.35 ? (Math.sin((l - schritte * o.takt) * Math.PI * 4.5) > -0.35 ? 1 : 0.15) : 1;
         const s = Math.max(1e-4, breite * hupf * ein * aus);
