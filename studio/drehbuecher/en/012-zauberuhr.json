@@ -1440,7 +1440,8 @@
      "typ": "herzen",
      "an": "emma",
      "von": "S22+0.3",
-     "dauer": 2
+     "dauer": 1.6,
+     "notiz": "Herzchen nur in der Umarmung – vor dem Schnitt auf die Uhr vorbei (sonst schwebt ein großes Herz vor dem leuchtenden Uhr-Herz)"
     },
     {
      "typ": "uhrwerk",
@@ -1452,8 +1453,9 @@
     {
      "typ": "oeffnen",
      "requisit": "uhr6",
-     "von": "S24-0.7",
-     "dauer": 0.4
+     "von": "S24-0.3",
+     "dauer": 0.4,
+     "notiz": "Deckel springt erst nach „lights up“ auf – so leuchtet das Herz den ganzen Satz S23 lang"
     },
     {
      "typ": "uhrwerk",
@@ -1675,6 +1677,23 @@
      "von": "S21-0.05",
      "kamera": {
       "pos": [
+       -0.28,
+       1.25,
+       4.08
+      ],
+      "blick": [
+       -2.35,
+       1,
+       4.45
+      ],
+      "fov": 34
+     },
+     "notiz": "He's wearing … – Emma begreift, Tränen in den Augen (ihr Blick fällt auf den Pulli)"
+    },
+    {
+     "von": "S21~Jack-0.05",
+     "kamera": {
+      "pos": [
        -2.47,
        1.3,
        6.37
@@ -1696,24 +1715,7 @@
       ],
       "fov": 40
      },
-     "notiz": "vom weißen Bart hinunter auf Jacks gelben Kapuzenpulli und die schwarze Hose"
-    },
-    {
-     "von": "S21~yellow-0.05",
-     "kamera": {
-      "pos": [
-       -0.28,
-       1.25,
-       4.08
-      ],
-      "blick": [
-       -2.35,
-       1,
-       4.45
-      ],
-      "fov": 34
-     },
-     "notiz": "Emma begreift – Tränen in den Augen"
+     "notiz": "… Jack's yellow hoodie: vom weißen Bart hinunter auf Jacks gelben Kapuzenpulli und die schwarze Hose – genau bei den Worten"
     },
     {
      "von": "S22-0.05",
