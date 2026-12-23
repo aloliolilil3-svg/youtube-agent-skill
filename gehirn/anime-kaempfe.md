@@ -35,6 +35,11 @@ Nachtkampf-Video alle 1,3 s, die ruhige Grusel-Folge alle 4 s. Bausteine: dunkle
 nah vor dem Gegenschlag, **ganzer Kampfteil nur in Schwarz-Weiß** (schwarze Leere, weißer Boden), Schmierstreifen bei Schlägen, Spritzer als
 gezeichnete Formen, Einschlag von oben mit Kreisriss, lässiger Block mit einer Hand, am Ende alles riesig (Planet) und dann Stille.
 
+## Entscheidung (23.12.2026, ca. 20:05 UTC) – ersetzt „eigene Maschine“
+Der Besitzer lehnt den selbst gezeichneten Look ab („sieht nicht wie anime aus“). **Anime-Kämpfe entstehen mit Higgsfield**
+(Seedance 2.6, 9:16, 1080p). Fertige Texte für Krampus gegen Santa: `studio/anime/duelle/05-krampus-gegen-santa-higgsfield.txt`.
+Stimme, Schnitt, Geräusche und Untertitel machen wir selbst.
+
 ## Regel: nur eigene Kämpfer
 Berühmte Figuren (z. B. aus Naruto, Dragon Ball, One Piece, Bleach, Hunter x Hunter) gehören den Studios und
 Verlagen. Videos mit ihnen bekommen auf YouTube Urheberrechts-Ansprüche, werden gesperrt oder nicht bezahlt und
