@@ -1,0 +1,1004 @@
+diff --git a/studio/anim/DREHBUCH.md b/studio/anim/DREHBUCH.md
+index 5d4455a..1381743 100644
+--- a/studio/anim/DREHBUCH.md
++++ b/studio/anim/DREHBUCH.md
+@@ -503,6 +503,13 @@ Schnitt abgeschnitten (Warnung beim Prüfen) – dann `"bis": "S05"` auf den Beg
+ | `feuerwerk` | Raketen platzen in Funkenkugeln (am schönsten bei Licht `nacht`) |
+ | `bewegen`, `oeffnen`, `schweben` | Requisiten fahren, öffnen sich, schweben (Abschnitt 9a) |
+ | `leine` | Leine von einer Hand (`an`: `"oma.hand_rechts"`) zu einem Tier/Möbel-Haustier (`zu`), hängt durch und folgt beiden |
++| `aura` | Kraft-Aura: goldene Flammen-Hülle um eine Figur, auch bei Tag gut zu sehen – `farbe`, `"wachsen": 1.6` (Kraft steigt), `staerke`; `"an": "leo"` |
++| `aufladen` | Energie sammeln: Lichtstreifen fliegen ins Ziel, eine Kugel wächst und entlädt sich **genau bei** `bis` – `"an": "leo.hand_rechts"`, danach `strahl` oder `schockwelle` |
++| `strahl` | Energie-Strahl von `an` (`"leo.hand_rechts"`) zu `zu` (Figur, Requisit, Spot, Punkt), folgt beiden – `farbe`, `dicke`; dazu die Aktion `zeigen` mit demselben Ziel |
++| `schockwelle` | Druckwelle über den Boden mit Staub – `radius`, `farbe` (heißt im Katalog `anime_druckwelle`) |
++| `eis_zacken` | Zacken schießen aus dem Boden, rundherum oder als `"form": "reihe"` in eine `richtung` – Eis, Kristall oder Stein je nach `farbe` |
++| `plus_eins` | „+1“ (oder kurzer Text) ploppt über dem Kopf auf und steigt hoch: Kraft gesammelt, Punkt gewonnen – `anzahl`, `takt`, `hochzaehlen` (+1, +2, +3); `"an": "leo.oben"` |
++| `zahlen` | Kraft-Zähler über dem Kopf: `"start": 7, "ende": 99, "vor": "POWER "` zählt hoch (oder herunter, z. B. Alter) und leuchtet am Ziel auf; `"an": "leo.oben"`. Über dem Kopf muss Platz sein: `totale`, oder `halbtotale` mit `"bild_y": 0.5` |
+ | `lichtstrahl` | weicher Lichtstrahl vom Himmel auf einen Punkt (`an`/`pos`): wächst von oben herab (`aufbau`), Staub im Licht, Lichtfleck am Boden – `farbe` (rot `"#e0403a"` für den Brief der Götter), `radius`; `"boden": false` endet er in der Luft (z. B. an einem schwebenden Brief) |
+ 
+ ---
+@@ -641,6 +648,28 @@ Der Übergang gehört zum Schnitt **in** diese Einstellung: `"uebergang": "weiss
+ 
+ Am Filmende: `"ende": {"uebergang": "schwarzblende", "dauer": 0.6}` (blendet in den letzten 0.6 s ab).
+ 
++### Zeitlupe (`zeitlupe` einer Einstellung)
++
++Für den größten Moment der Geschichte (der Fang, der Sprung, der Treffer) – höchstens 3 pro Video:
++
++```json
++{ "von": "S12", "kamera": { "preset": "halbtotale", "ziel": "leo", "bewegung": "umkreisen" },
++  "zeitlupe": { "bei": "S12~catches", "dauer": 1.2, "tempo": 0.3 } }
++```
++
++| Feld | Bedeutung |
++|---|---|
++| `bei` | der Moment, um den es geht (Anker wie überall) – er kommt **genau** zu dieser Zeit. Ohne: Mitte der Einstellung |
++| `dauer` | so lange läuft es langsam (0.4–3 s, Standard 1.2) |
++| `tempo` | 0.1 (fast eingefroren) bis 0.8 (kaum langsamer), Standard 0.3 |
++
++`"zeitlupe": true` nimmt die Standardwerte. Langsam wird die ganze Welt (Figuren, Dinge, Effekte, Regen, Licht); Kamera,
++Blenden, Untertitel und Stimme laufen normal weiter – eine ruhig kreisende Kamera sieht dabei am besten aus. Vor und nach
++der Zeitlupe läuft die Welt etwas schneller (höchstens doppelt), damit am nächsten Schnitt alles wieder stimmt. Darum
++braucht die Einstellung etwas Platz: am besten 2–3.5 s lang (die Prüfung warnt, wenn die Welt am Schnitt springen würde).
++Die Geräusche kommen automatisch dann, wenn man das Ereignis sieht, dazu ein tiefer Wusch am Anfang der Zeitlupe
++(abschalten: `"aus": ["effekt:zeitlupe@*"]` in der `.toene.json`).
++
+ ---
+ 
+ ## 11. Faustregeln (gemessen am Vorbild-Format)
+diff --git a/studio/anim/engine/drehbuch.js b/studio/anim/engine/drehbuch.js
+index df868eb..eed52e7 100644
+--- a/studio/anim/engine/drehbuch.js
++++ b/studio/anim/engine/drehbuch.js
+@@ -15,6 +15,7 @@ import * as bau from './bau.js';
+ import { textTextur } from './texte.js';
+ import { partikel } from './partikel.js';
+ import { zufall, hash32, rauschen, clamp, EASING } from './zeit.js';
++import { weltzeit } from './zeitlupe.js';
+ import { GRAD, normWinkel } from './pose.js';
+ 
+ const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
+@@ -328,19 +329,20 @@ export class Film {
+     if (this.kameraPlaene.has(spec.nr)) return this.kameraPlaene.get(spec.nr);
+     let plan = null;
+     const k = spec.kamera;
++    const welt = (zeit) => weltzeit(spec.zeitlupe, zeit);   // Kamera fragt in Bildzeit, die Welt lebt in Weltzeit
+     const totaleDesOrts = k.preset === 'totale' && k.ziel == null && sz.ansichten.totale;
+     if (k.preset && !totaleDesOrts) {
+       const ctx = {
+-        zielInfo: (ref, zeit) => this.zielInfo(sz, ref, zeit, false),
++        zielInfo: (ref, zeit) => this.zielInfo(sz, ref, welt(zeit), false),
+         ansicht: (name, optional) => { const a = sz.ansichten[name]; if (!a && !optional) throw new Error(`Ansicht ${name} fehlt`); return a || null; },
+         grenzen: sz.ort.kamera_grenzen || null, aspekt: this.aspekt, seed: this.plan.seed, vorne: sz.vorne,
+         figurenIds: Object.keys(sz.figuren),
+         sichtTest: (pos, ziele, ausser, zeit) => {
+           let summe = 0, zu = 0;
+-          for (const z of ziele) { summe += z.gewicht; if (this.strahlVersperrt(sz, pos, z.punkt, ausser, zeit)) zu += z.gewicht; }
++          for (const z of ziele) { summe += z.gewicht; if (this.strahlVersperrt(sz, pos, z.punkt, ausser, welt(zeit))) zu += z.gewicht; }
+           return summe ? zu / summe : 0;
+         },
+-        vordergrund: (kam, motiv, ausser, zeit) => this.vordergrund(sz, kam, motiv, ausser, zeit),
++        vordergrund: (kam, motiv, ausser, zeit) => this.vordergrund(sz, kam, motiv, ausser, welt(zeit)),
+       };
+       if (globalThis.__ANIM_DEBUG) ctx.protokoll = [];
+       plan = planeKamera(k, spec, ctx);
+@@ -394,11 +396,15 @@ export class Film {
+     }
+   }
+ 
+-  /** Einstellung (Index in plan.einstellungen) zur Zeit t vorbereiten (Szene, Figuren, Kamera, Licht …). */
+-  bereiteVor(index, t) {
++  /**
++   * Einstellung (Index in plan.einstellungen) zur Bildzeit vorbereiten (Szene, Figuren, Kamera, Licht …).
++   * t = Weltzeit: gleich der Bildzeit – außer in einer Zeitlupe (zeitlupe.js); nur die Kamera bleibt in Bildzeit.
++   */
++  bereiteVor(index, tBild) {
+     const E = this.plan.einstellungen[index];
+     const sz = this.szenen[E.szene];
+     const spec = sz.s.einstellungen.find((x) => x.nr === E.nr);
++    const t = weltzeit(spec.zeitlupe, tBild);
+     for (const x of this.szenen) x.gruppe.visible = x === sz;
+     this.t = t;
+     const welt = this.welt;
+@@ -430,8 +436,8 @@ export class Film {
+ 
+     // 3) Kamera
+     const plan = this.kameraPlan(sz, spec);
+-    const kam = kameraBei(spec.kamera, spec, t, {
+-      zielInfo: (ref, zeit) => this.zielInfo(sz, ref, zeit, Math.abs(zeit - t) < 1e-9),
++    const kam = kameraBei(spec.kamera, spec, tBild, {
++      zielInfo: (ref, zeit) => this.zielInfo(sz, ref, weltzeit(spec.zeitlupe, zeit), Math.abs(zeit - tBild) < 1e-9),
+       ansicht: (name, optional) => { const a = sz.ansichten[name]; if (!a && !optional) throw new Error(`Ansicht „${name}“ fehlt im Ort`); return a || null; },
+       grenzen: sz.ort.kamera_grenzen || null, aspekt: this.aspekt, seed: this.plan.seed, figurenIds: Object.keys(sz.figuren),
+     }, plan);
+@@ -500,7 +506,9 @@ export class Film {
+         if (p) inst.objekt.position.copy(p);
+         if (inst.folge_richtung) inst.objekt.rotation.set(0, richtung, 0);
+       }
+-      inst.update(t - ef.von, { dauer: ef.bis - ef.von, u: clamp((t - ef.von) / Math.max(ef.bis - ef.von, 1e-3)), kamera: welt.kamera, t, zielGroesse: this.zielGroesse(sz, ef.an) });
++      // ziel(ref): Mitte eines zweiten Ziels (Figur, „figur.teil“, Requisit, Spot, [x, y, z]) in Weltkoordinaten – z. B. für „strahl“
++      const ziel = (ref) => { const i = this.zielInfo(sz, ref, t, true); return i ? (i.art === 'spot' ? i.punkt : i.mitte).clone() : null; };
++      inst.update(t - ef.von, { dauer: ef.bis - ef.von, u: clamp((t - ef.von) / Math.max(ef.bis - ef.von, 1e-3)), kamera: welt.kamera, t, zielGroesse: this.zielGroesse(sz, ef.an), ziel });
+     }
+ 
+     // 6) Texte in der Welt
+diff --git a/studio/anim/engine/effekte/anime_effekte.js b/studio/anim/engine/effekte/anime_effekte.js
+index 02d65ac..66ec54f 100644
+--- a/studio/anim/engine/effekte/anime_effekte.js
++++ b/studio/anim/engine/effekte/anime_effekte.js
+@@ -266,7 +266,7 @@ registriereEffekt({
+ });
+ 
+ registriereEffekt({
+-  name: 'anime_druckwelle', aliase: ['anime_shockwave'],
++  name: 'anime_druckwelle', aliase: ['anime_shockwave', 'schockwelle', 'druckwelle'],
+   beschreibung: 'Ringförmige Druckwelle fegt über den Boden: heller Ring, durchsichtige Wand und eine Staubwalze nach außen.',
+   standard_dauer: 1.2, braucht_ort: true, nachlauf: 0.4,
+   parameter: { farbe: FARBE('#ffffff'), staub: FARBE('#d8ccb4', 'Farbe der Staubwalze'), radius: { typ: 'zahl', min: 0.5, max: 60, standard: 8, beschreibung: 'Radius am Ende (m)' }, hoehe: { typ: 'zahl', min: 0, max: 10, standard: 1.1, beschreibung: 'Höhe der Druckwand (m)' }, staerke: STAERKE, boden: BODEN },
+diff --git a/studio/anim/engine/effekte/kraefte.js b/studio/anim/engine/effekte/kraefte.js
+new file mode 100644
+index 0000000..f5cec4f
+--- /dev/null
++++ b/studio/anim/engine/effekte/kraefte.js
+@@ -0,0 +1,315 @@
++// Superkraft-Effekte für Geschichten über Götter und besondere Fähigkeiten (überall nutzbar):
++//   aura        – Kraft-Aura: helle Flammen-Hülle hinter der Figur, Funken steigen auf, Licht am Boden;
++//                 mit „wachsen“ wird sie bis zum Ende immer größer
++//   aufladen    – Energie sammeln: Lichtstreifen fliegen von allen Seiten ins Ziel, eine Kugel wächst und
++//                 entlädt sich genau bei „bis“ in einem Blitz (danach passt „strahl“ oder „schockwelle“)
++//   strahl      – Energie-Strahl von „an“ (z. B. einer Hand) zu „zu“ (Figur, Requisit, Spot, Punkt), folgt beiden
++//   eis_zacken  – Zacken wachsen ringförmig oder als Reihe aus dem Boden (Eis, Kristall, Stein – je nach Farbe)
++// Familienfreundlich: nur Licht, niemand wird verletzt. Alles ist eine reine Funktion der Zeit.
++
++import { registriereEffekt } from '../registry.js';
++import { tex, leuchtMat, leuchtWolke, klemm, glatt, feder } from './013_bausteine.js';
++
++const PI = Math.PI;
++const FARBE = (standard, beschreibung) => ({ typ: 'farbe', standard, beschreibung });
++
++const ohneSchatten = (m) => { m.castShadow = false; m.receiveShadow = false; m.frustumCulled = false; m.userData.keine_verdeckung = true; return m; };
++
++// ---------------------------------------------------------------- aura
++const AURA_VS = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }';
++const AURA_FS = `
++uniform vec3 aussen; uniform vec3 innen; uniform float zeit; uniform float kraft; uniform float versatz;
++varying vec2 vUv;
++float h(vec2 p){ p = fract(p * vec2(123.34, 345.45)); p += dot(p, p + 34.345); return fract(p.x * p.y); }
++float r(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
++  return mix(mix(h(i), h(i + vec2(1.0, 0.0)), f.x), mix(h(i + vec2(0.0, 1.0)), h(i + vec2(1.0, 1.0)), f.x), f.y); }
++float fbm(vec2 p){ return 0.62 * r(p) + 0.38 * r(p * 2.13 + 9.7); }
++void main(){
++  float x = (vUv.x - 0.5) * 2.0, y = vUv.y;
++  // Hülle: Körperbreite, über dem Kopf zu Zungen auslaufend
++  float w = mix(0.60, 0.50, smoothstep(0.0, 0.55, y));
++  w *= 1.0 - smoothstep(0.52, 1.0, y) * 0.98;
++  float n = fbm(vec2(x * 2.6 + versatz, y * 2.7 - zeit * 2.1)) - 0.5;
++  float m = fbm(vec2(x * 6.5 - versatz, y * 5.5 - zeit * 3.6)) - 0.5;
++  float d = abs(x) - w - (n * 0.62 + m * 0.24) * (0.45 + 0.75 * y) + 0.55 * smoothstep(0.70, 0.99, y);   // oben immer spitz
++  // drei klare Stufen wie gezeichnet, dazu ein weicher Schein
++  float a1 = smoothstep(0.035, -0.02, d), a2 = smoothstep(-0.10, -0.15, d), a3 = smoothstep(-0.24, -0.29, d);
++  float schein = smoothstep(0.38, -0.05, d) * 0.26;
++  float unten = smoothstep(0.0, 0.07, y), oben = 1.0 - smoothstep(0.93, 1.0, y), rand = 1.0 - smoothstep(0.90, 1.0, abs(x));
++  float maske = unten * oben * rand * kraft;
++  vec3 c = mix(aussen * 0.92, mix(aussen, innen, 0.30), a2);
++  c = mix(c, mix(aussen, innen, 0.66), a3);
++  float a = max(schein, 0.74 * a1 + 0.10 * a2) * maske;
++  gl_FragColor = vec4(c * a, a * 0.94);
++}`;
++
++registriereEffekt({
++  name: 'aura', aliase: ['kraft_aura', 'power_aura', 'energie_aura', 'superkraft'],
++  beschreibung: 'Kraft-Aura um eine Figur: helle Flammen-Hülle hinter dem Körper, Funken steigen auf, Lichtschein am Boden – auch bei Tageslicht gut zu sehen. "wachsen": 1.6 = wird bis zum Ende immer größer (Kraft steigt).',
++  standard_dauer: 2, braucht_ort: true, nachlauf: 0.5,
++  parameter: {
++    farbe: FARBE('#ffb52e', 'Farbe der Flammen (Gold; Wasser "#3aa8ff", Wut "#ff4a3a", Natur "#5fd34a", Magie "#b06bff")'),
++    farbe_innen: FARBE('#fff6cf', 'heller Kern'),
++    staerke: { typ: 'zahl', min: 0.2, max: 6, standard: 1, beschreibung: 'Größe (1 = passt genau um die Figur)' },
++    wachsen: { typ: 'zahl', min: 0.2, max: 4, standard: 1, beschreibung: 'Größe am Ende im Vergleich zum Anfang' },
++    funken: { typ: 'ganzzahl', min: 0, max: 200, standard: 26, beschreibung: 'aufsteigende Funken' },
++    licht: { typ: 'zahl', min: 0, max: 4, standard: 1, beschreibung: 'farbiges Licht auf Boden und Figur (0 = keins)' },
++  },
++  erzeuge(ctx, o) {
++    const { THREE } = ctx;
++    const zg = Math.max(0.3, ctx.zielGroesse);
++    const g = new THREE.Group();
++    const mat = new THREE.ShaderMaterial({
++      uniforms: { aussen: { value: new THREE.Color(o.farbe) }, innen: { value: new THREE.Color(o.farbe_innen) }, zeit: { value: 0 }, kraft: { value: 0 }, versatz: { value: ctx.zufall() * 20 } },
++      vertexShader: AURA_VS, fragmentShader: AURA_FS, transparent: true, premultipliedAlpha: true, depthWrite: false, side: THREE.DoubleSide, fog: false,
++    });
++    const flamme = ohneSchatten(new THREE.Mesh(new THREE.PlaneGeometry(1, 1), mat)); flamme.renderOrder = 12; g.add(flamme);
++    const boden = ohneSchatten(new THREE.Mesh(new THREE.PlaneGeometry(1, 1), leuchtMat(THREE, tex(ctx, 'glanz'), o.farbe, 0))); boden.rotation.x = -PI / 2; g.add(boden);
++    const z = Array.from({ length: o.funken }, () => ({ a: ctx.zufall() * 2 * PI, r: 0.35 + 0.4 * ctx.zufall(), t: 0.7 + 0.7 * ctx.zufall(), ph: ctx.zufall(), s: 0.5 + 0.8 * ctx.zufall(), d: ctx.zufall() * 6 }));
++    const funken = o.funken > 0 ? leuchtWolke(ctx, o.funken, { farben: [o.farbe, o.farbe_innen, o.farbe], textur: 'funke', leuchten: 1.5 }, (i, l) => {
++      const f = z[i], u = ((l / f.t + f.ph) % 1 + 1) % 1, k = g.userData.k || 0, gr = g.userData.gr || 1;
++      const rr = f.r * zg * gr * (1 + 0.25 * Math.sin(l * 3 + f.d));
++      return { x: Math.cos(f.a + l * 0.7) * rr, y: zg * (-0.95 + 2.7 * gr * u), z: Math.sin(f.a + l * 0.7) * rr, s: 0.2 * zg * f.s * Math.sin(PI * u) * k, dreh: f.d + l * 2 };
++    }) : null;
++    if (funken) g.add(funken.objekt);
++    const licht = o.licht > 0 ? new THREE.PointLight(new THREE.Color(o.farbe), 0, 5 * zg + 2, 2) : null;
++    if (licht) { licht.position.y = -0.2 * zg; g.add(licht); }
++    const v = new THREE.Vector3(), p = new THREE.Vector3();
++    return {
++      objekt: g,
++      update(l, info) {
++        const D = info.dauer;
++        const ein = Math.max(0, feder(l, 0.22, 2.4)), aus = 1 - glatt((l - D) / 0.4);
++        const gr = o.staerke * (1 + (o.wachsen - 1) * glatt(l / Math.max(0.2, D)));
++        const puls = 1 + 0.045 * Math.sin(l * 11) + 0.03 * Math.sin(l * 17.3);
++        g.userData.k = Math.min(1, ein) * aus; g.userData.gr = gr;
++        const breite = 2.35 * zg * gr * (0.55 + 0.45 * ein) * puls, hoehe = 3.35 * zg * gr * ein * (2 - puls) * (0.35 + 0.65 * aus);
++        mat.uniforms.zeit.value = l; mat.uniforms.kraft.value = Math.min(1, ein * 1.4) * aus;
++        // aufrecht, zur Kamera gedreht, hinter dem Körper
++        g.updateMatrixWorld(true); g.getWorldPosition(p);
++        v.copy(info.kamera.position).sub(p); v.y = 0; if (v.lengthSq() < 1e-6) v.set(0, 0, 1); v.normalize();
++        flamme.rotation.y = Math.atan2(v.x, v.z);
++        const fuss = -1.0 * zg;
++        flamme.position.set(-v.x * 0.42 * zg, fuss + hoehe / 2 - 0.06 * zg, -v.z * 0.42 * zg);
++        flamme.scale.set(breite, Math.max(1e-3, hoehe), 1);
++        boden.position.y = fuss + 0.035; boden.scale.setScalar(3.4 * zg * gr * ein); boden.material.opacity = 0.4 * g.userData.k * puls;
++        if (funken) funken.update(l, info);
++        if (licht) licht.intensity = 1.5 * o.licht * zg * gr * g.userData.k * puls;
++      },
++    };
++  },
++});
++
++/** Farbige Hülle einer Lichtkugel: am Rand kräftig, in der Mitte durchsichtig. */
++function randMat(THREE, farbe) {
++  return new THREE.ShaderMaterial({
++    uniforms: { farbe: { value: new THREE.Color(farbe) }, zeit: { value: 0 } },
++    vertexShader: 'varying vec3 vN; varying vec3 vV; void main(){ vec4 mv = modelViewMatrix * vec4(position, 1.0); vN = normalize(normalMatrix * normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix * mv; }',
++    fragmentShader: 'uniform vec3 farbe; varying vec3 vN; varying vec3 vV; void main(){ float m = abs(dot(normalize(vN), normalize(vV))); float a = mix(0.92, 0.10, smoothstep(0.25, 0.95, m)); gl_FragColor = vec4(farbe * a, a); }',
++    transparent: true, premultipliedAlpha: true, depthWrite: false, fog: false,
++  });
++}
++
++// ---------------------------------------------------------------- aufladen
++registriereEffekt({
++  name: 'aufladen', aliase: ['energie_sammeln', 'kraft_sammeln', 'charge', 'charge_up'],
++  beschreibung: 'Energie sammeln: Lichtstreifen fliegen immer schneller von allen Seiten ins Ziel (z. B. "an": "leo.hand_rechts"), eine Lichtkugel wächst und entlädt sich genau bei „bis“ in einem Blitz – direkt danach passt „strahl“ oder „schockwelle“.',
++  standard_dauer: 1.5, braucht_ort: true, nachlauf: 0.45,
++  parameter: {
++    farbe: FARBE('#55c8ff', 'Farbe der Energie'),
++    farbe_innen: FARBE('#ffffff', 'heller Kern'),
++    radius: { typ: 'zahl', min: 0.3, max: 30, standard: 1.7, beschreibung: 'von so weit kommen die Streifen (m)' },
++    kugel: { typ: 'zahl', min: 0, max: 10, standard: 0.32, beschreibung: 'Radius der Lichtkugel am Ende (m); 0 = keine Kugel' },
++    anzahl: { typ: 'ganzzahl', min: 5, max: 300, standard: 60, beschreibung: 'Anzahl Lichtstreifen' },
++    entladen: { typ: 'bool', standard: true, beschreibung: 'bei „bis“ ein Blitz mit Ring (false = die Kugel schrumpft still)' },
++  },
++  erzeuge(ctx, o) {
++    const { THREE } = ctx;
++    const g = new THREE.Group();
++    const D0 = Math.max(0.2, ctx.dauer);
++    const S = Array.from({ length: o.anzahl }, () => { const u = ctx.zufall() * 2 - 1, w = ctx.zufall() * 2 * PI, s = Math.sqrt(1 - u * u); return { x: Math.cos(w) * s, y: u, z: Math.sin(w) * s, ph: ctx.zufall(), r: 0.75 + 0.45 * ctx.zufall(), g: 0.6 + 0.7 * ctx.zufall() }; });
++    const re = new THREE.Vector3(), ob = new THREE.Vector3(), P = new THREE.Vector3();
++    const streifen = leuchtWolke(ctx, o.anzahl, { farben: [o.farbe, o.farbe, o.farbe_innen], textur: 'glanz', leuchten: 1.15 }, (i, l) => {
++      const f = S[i];
++      if (l < 0 || l > D0) return null;
++      const lauf = 0.9 * l + (1.5 * l * l) / D0;                 // wird immer schneller
++      const n = Math.floor(lauf + f.ph), u = lauf + f.ph - n;
++      if (n === 0 && u < f.ph) return null;                      // erst starten, nicht mittendrin auftauchen
++      const weg = Math.pow(1 - u, 1.35), dreh = (n * 2.4 + u * 1.2) * (i % 2 ? 1 : -1);
++      const c = Math.cos(dreh), s = Math.sin(dreh), R = o.radius * f.r * weg;
++      P.set((f.x * c - f.z * s) * R, f.y * R, (f.x * s + f.z * c) * R);
++      const staerke = Math.sin(PI * Math.min(1, u * 1.15)) * (0.45 + 0.55 * glatt(l / D0));
++      return { x: P.x, y: P.y, z: P.z, s: 0.075 * f.g * (0.6 + 0.4 * o.radius) * staerke, streck: 2.5 + 5 * u, dreh: Math.atan2(P.dot(ob), P.dot(re)) - PI / 2 };
++    });
++    g.add(streifen.objekt);
++    const kern = ohneSchatten(new THREE.Mesh(new THREE.IcosahedronGeometry(1, 3), new THREE.MeshBasicMaterial({ color: new THREE.Color(o.farbe_innen).multiplyScalar(1.5), transparent: true, opacity: 0.95, depthWrite: false, fog: false })));
++    const huelle = ohneSchatten(new THREE.Mesh(kern.geometry, randMat(THREE, o.farbe))); huelle.renderOrder = 23; kern.renderOrder = 22;
++    const hof = ohneSchatten(new THREE.Mesh(new THREE.PlaneGeometry(1, 1), leuchtMat(THREE, tex(ctx, 'glanz'), o.farbe, 0))); hof.renderOrder = 21;
++    const strahlen = ohneSchatten(new THREE.Mesh(new THREE.PlaneGeometry(1, 1), leuchtMat(THREE, tex(ctx, 'strahlen'), o.farbe, 0))); strahlen.renderOrder = 21;
++    const ring = ohneSchatten(new THREE.Mesh(new THREE.PlaneGeometry(1, 1), leuchtMat(THREE, tex(ctx, 'ring'), new THREE.Color(o.farbe_innen).multiplyScalar(1.5), 0))); ring.renderOrder = 22;
++    for (const m of [kern, huelle, hof, strahlen, ring]) g.add(m);
++    const licht = new THREE.PointLight(new THREE.Color(o.farbe), 0, 4 + 3 * o.radius, 2); g.add(licht);
++    const q = new THREE.Quaternion();
++    return {
++      objekt: g,
++      update(l, info) {
++        re.set(1, 0, 0).applyQuaternion(info.kamera.quaternion); ob.set(0, 1, 0).applyQuaternion(info.kamera.quaternion);
++        g.getWorldQuaternion(q).invert(); q.multiply(info.kamera.quaternion);
++        const u = klemm(l / D0), nach = l - D0;
++        const zittern = 1 + 0.10 * Math.sin(l * 41) * u;
++        const R = o.kugel * (0.12 + 0.88 * Math.pow(u, 1.6)) * zittern * klemm(l / 0.12) * (nach > 0 ? Math.max(0, 1 - nach / (o.entladen ? 0.08 : 0.35)) : 1);
++        streifen.update(l, info);
++        kern.visible = huelle.visible = R > 1e-3; kern.scale.setScalar(Math.max(1e-3, R * 0.6)); huelle.scale.setScalar(Math.max(1e-3, R * (1 + 0.05 * Math.sin(l * 29)))); huelle.material.uniforms.zeit.value = l;
++        const blitz = nach > 0 && o.entladen ? Math.exp(-nach / 0.11) : 0;
++        const gr = Math.max(o.kugel, 0.2);
++        hof.quaternion.copy(q); hof.scale.setScalar(R * 5.4 + blitz * gr * 11); hof.material.opacity = Math.min(1, (nach > 0 ? 0 : 0.75 * klemm(l / 0.15)) + blitz);
++        strahlen.quaternion.copy(q); strahlen.rotateZ(l * 1.4); strahlen.scale.setScalar(R * 6.5 + blitz * gr * 14); strahlen.material.opacity = 0.55 * u * (nach > 0 ? 0 : 1) + 0.9 * blitz;
++        const ru = klemm(nach / 0.4);
++        ring.visible = o.entladen && nach > 0 && ru < 1; ring.quaternion.copy(q); ring.scale.setScalar(gr * (2 + 13 * Math.sqrt(ru))); ring.material.opacity = 0.9 * (1 - ru);
++        licht.intensity = 1.8 * u * klemm(R * 8) + 9 * blitz;
++      },
++    };
++  },
++});
++
++// ---------------------------------------------------------------- strahl
++registriereEffekt({
++  name: 'strahl', aliase: ['energie_strahl', 'energiestrahl', 'power_beam', 'laser'],
++  beschreibung: 'Energie-Strahl von „an“ (z. B. "leo.hand_rechts") zu „zu“ (Figur, "figur.teil", Requisit, Spot oder [x, y, z]) – schießt los, wabert, leuchtet beim Auftreffen und folgt beiden Enden. Niemand wird verletzt: für Schilde, Steine, Wolken, Türen.',
++  standard_dauer: 1.2, braucht_ort: true, nachlauf: 0.35,
++  parameter: {
++    zu: { typ: 'ziel', pflicht: true, beschreibung: 'wo der Strahl hingeht: Figur, "figur.teil", Requisit, Spot oder [x, y, z]' },
++    farbe: FARBE('#55c8ff', 'Farbe des Strahls'),
++    farbe_innen: FARBE('#ffffff', 'heller Kern'),
++    dicke: { typ: 'zahl', min: 0.02, max: 10, standard: 0.26, beschreibung: 'Dicke (m)' },
++    tempo: { typ: 'zahl', min: 0.02, max: 5, standard: 0.16, beschreibung: 'Sekunden, bis er das Ziel erreicht' },
++    auftreffen: { typ: 'bool', standard: true, beschreibung: 'Leuchten und Funken am Ziel' },
++    funken: { typ: 'ganzzahl', min: 0, max: 200, standard: 36, beschreibung: 'Funken rund um den Strahl und am Ziel' },
++  },
++  erzeuge(ctx, o) {
++    const { THREE } = ctx;
++    const g = new THREE.Group();
++    const achse = new THREE.Group(); g.add(achse);            // +Y zeigt vom Start zum Ziel
++    const geo = new THREE.CylinderGeometry(1, 1, 1, 20, 24, true); geo.translate(0, 0.5, 0);
++    const huelle = (farbe, hell, deckkraft, weich) => {
++      const m = new THREE.ShaderMaterial({
++        uniforms: { farbe: { value: new THREE.Color(farbe).multiplyScalar(hell) }, a: { value: deckkraft }, zeit: { value: 0 }, laenge: { value: 1 }, dicke: { value: 0.1 } },
++        vertexShader: `uniform float zeit; uniform float laenge; uniform float dicke; varying float vRand; varying float vY;
++          void main(){ float y = position.y * laenge; float ende = smoothstep(0.0, 1.6 * dicke, y);
++            float w = dicke * (0.35 + 0.65 * ende) * (1.0 + 0.16 * sin(y * 7.0 / max(0.3, dicke * 3.0) - zeit * 38.0) + 0.09 * sin(y * 17.0 / max(0.3, dicke * 3.0) - zeit * 61.0));
++            vec4 mv = modelViewMatrix * vec4(position.x * w, y, position.z * w, 1.0);
++            vec3 n = normalize(normalMatrix * vec3(position.x, 0.0, position.z)); vRand = abs(dot(n, normalize(-mv.xyz))); vY = y;
++            gl_Position = projectionMatrix * mv; }`,
++        fragmentShader: `uniform vec3 farbe; uniform float a; varying float vRand; varying float vY;
++          void main(){ float k = a * ${weich ? 'pow(vRand, 1.5)' : 'smoothstep(0.05, 0.40, vRand)'}; gl_FragColor = vec4(farbe * k, k * 0.95); }`,
++        transparent: true, premultipliedAlpha: true, depthWrite: false, side: THREE.FrontSide, fog: false,
++      });
++      const mesh = ohneSchatten(new THREE.Mesh(geo, m)); achse.add(mesh);
++      return m;
++    };
++    const hell = '#' + new THREE.Color(o.farbe).lerp(new THREE.Color(o.farbe_innen), 0.3).getHexString();
++    // dunkler Rand, satte Farbe, heller Kern – so bleibt der Strahl auch vor hellem Himmel klar zu sehen
++    const aussen = huelle(o.farbe, 0.5, 0.78, false), mitte = huelle(o.farbe, 0.95, 0.96, false), kern = huelle(o.farbe_innen, 1.0, 1, false);
++    achse.children[0].renderOrder = 20; achse.children[1].renderOrder = 21; achse.children[2].renderOrder = 22;
++    const N = o.funken;
++    const S = Array.from({ length: N }, () => ({ ph: ctx.zufall(), a: ctx.zufall() * 2 * PI, r: 0.7 + 0.9 * ctx.zufall(), g: 0.5 + ctx.zufall(), t: 0.25 + 0.3 * ctx.zufall(), v: 1.5 + 2.5 * ctx.zufall(), h: ctx.zufall() * 2 - 1 }));
++    const Y = new THREE.Vector3(0, 1, 0), d = new THREE.Vector3(), e1 = new THREE.Vector3(), e2 = new THREE.Vector3(), Z = new THREE.Vector3();
++    let L = 1, spitze = 0, kraft = 0;
++    const wolke = N > 0 ? leuchtWolke(ctx, N, { farben: [o.farbe, hell], textur: 'funke', leuchten: 1.1 }, (i, l) => {
++      const f = S[i];
++      if (i % 2 || !o.auftreffen) {                            // wirbeln um den Strahl nach vorn
++        const u = (f.ph + l * (2.2 + f.g)) % 1;
++        if (u > spitze) return null;
++        const w = f.a + u * 9 + l * 7, rr = o.dicke * (0.75 + 0.5 * f.r);
++        return { x: d.x * L * u + (e1.x * Math.cos(w) + e2.x * Math.sin(w)) * rr, y: d.y * L * u + (e1.y * Math.cos(w) + e2.y * Math.sin(w)) * rr, z: d.z * L * u + (e1.z * Math.cos(w) + e2.z * Math.sin(w)) * rr, s: o.dicke * 0.85 * f.g * kraft, dreh: w };
++      }
++      if (spitze < 1) return null;                             // spritzen am Ziel zurück
++      const u = (f.ph + (l - o.tempo) / f.t) % 1, weit = f.v * o.dicke * 3.2 * u, w = f.a;
++      return { x: Z.x + (e1.x * Math.cos(w) + e2.x * Math.sin(w)) * weit - d.x * weit * 0.5, y: Z.y + (e1.y * Math.cos(w) + e2.y * Math.sin(w)) * weit - d.y * weit * 0.5 - 0.6 * u * u * o.dicke, z: Z.z + (e1.z * Math.cos(w) + e2.z * Math.sin(w)) * weit - d.z * weit * 0.5, s: o.dicke * 1.3 * f.g * (1 - u) * kraft, dreh: w + l * 5 };
++    }) : null;
++    if (wolke) g.add(wolke.objekt);
++    const schein = (textur, farbe, hell) => { const m = ohneSchatten(new THREE.Mesh(new THREE.PlaneGeometry(1, 1), leuchtMat(THREE, tex(ctx, textur), new THREE.Color(farbe).multiplyScalar(hell), 0))); m.renderOrder = 23; g.add(m); return m; };
++    const start = schein('glanz', o.farbe, 1.0), treffer = schein('glanz', o.farbe, 1.1), zacken = schein('strahlen', hell, 1.0);
++    const licht = new THREE.PointLight(new THREE.Color(o.farbe), 0, 7 + 8 * o.dicke, 2); g.add(licht);
++    const lichtA = new THREE.PointLight(new THREE.Color(o.farbe), 0, 4 + 4 * o.dicke, 2); g.add(lichtA);
++    const q = new THREE.Quaternion(), a = new THREE.Vector3();
++    return {
++      objekt: g,
++      update(l, info) {
++        g.updateMatrixWorld(true); g.getWorldPosition(a);
++        const b = info.ziel ? info.ziel(o.zu) : null;
++        if (!b || l < 0) { g.visible = false; return; }
++        g.visible = true;
++        Z.copy(b).sub(a); L = Math.max(0.05, Z.length()); d.copy(Z).multiplyScalar(1 / L);
++        e1.crossVectors(d, Math.abs(d.y) > 0.95 ? e2.set(1, 0, 0) : Y).normalize(); e2.crossVectors(d, e1).normalize();
++        const D = info.dauer, nach = l - D;
++        spitze = klemm(l / o.tempo); kraft = nach > 0 ? Math.max(0, 1 - nach / 0.25) : 1;
++        const schub = 1 + 0.55 * Math.exp(-Math.max(0, l - o.tempo) / 0.12) * (spitze >= 1 ? 1 : 0);
++        achse.quaternion.setFromUnitVectors(Y, d);
++        for (const [m, breit] of [[aussen, 1.12], [mitte, 0.88], [kern, 0.30]]) { m.uniforms.zeit.value = l; m.uniforms.laenge.value = L * spitze; m.uniforms.dicke.value = Math.max(1e-4, o.dicke * 0.5 * breit * 1.6 * kraft * schub); }
++        achse.visible = kraft > 0.01;
++        if (wolke) wolke.update(l, info);
++        g.getWorldQuaternion(q).invert(); q.multiply(info.kamera.quaternion);
++        const flackern = 1 + 0.12 * Math.sin(l * 53) + 0.08 * Math.sin(l * 31);
++        start.quaternion.copy(q); start.position.copy(d).multiplyScalar(0.3 * o.dicke); start.scale.setScalar(o.dicke * 4.2 * flackern * schub); start.material.opacity = 0.9 * kraft;
++        const da = o.auftreffen && spitze >= 1 ? kraft : 0;
++        treffer.quaternion.copy(q); treffer.position.copy(Z).addScaledVector(d, -0.5 * o.dicke); treffer.scale.setScalar(o.dicke * 7 * flackern * schub); treffer.material.opacity = 0.8 * da;
++        zacken.quaternion.copy(q); zacken.rotateZ(l * 2.6); zacken.position.copy(treffer.position); zacken.scale.setScalar(o.dicke * 9.5 * (2 - flackern) * schub); zacken.material.opacity = 0.8 * da;
++        licht.position.copy(Z).multiplyScalar(spitze).addScaledVector(d, -1.6 * o.dicke); licht.intensity = 1.9 * kraft * flackern * schub;
++        lichtA.position.copy(d).multiplyScalar(o.dicke); lichtA.intensity = 0.9 * kraft * flackern;
++      },
++    };
++  },
++});
++
++// ---------------------------------------------------------------- eis_zacken
++registriereEffekt({
++  name: 'eis_zacken', aliase: ['zacken', 'kristalle', 'eiskristalle', 'ice_spikes'],
++  beschreibung: 'Zacken schießen aus dem Boden: im Kreis um das Ziel (Schutzwall) oder als Reihe in eine Richtung (Eis-Kraft) – nacheinander von innen nach außen; bleiben bis „bis“ stehen und sinken dann ein. Farbe hellblau = Eis, violett = Kristall, grau = Stein.',
++  standard_dauer: 3, braucht_ort: true, nachlauf: 0.5,
++  parameter: {
++    farbe: FARBE('#9fe3ff', 'Farbe der Zacken'),
++    form: { typ: 'wahl', werte: ['kreis', 'reihe'], standard: 'kreis', beschreibung: 'kreis = rundherum, reihe = in eine Richtung' },
++    richtung: { typ: 'zahl', min: -360, max: 360, standard: 0, beschreibung: 'bei „reihe“: Grad (0 = nach vorn/+Z, 90 = nach rechts/+X)' },
++    laenge: { typ: 'zahl', min: 0.2, max: 60, standard: 1.6, beschreibung: 'Radius des Kreises bzw. Länge der Reihe (m)' },
++    hoehe: { typ: 'zahl', min: 0.1, max: 30, standard: 1.1, beschreibung: 'Höhe der größten Zacke (m)' },
++    anzahl: { typ: 'ganzzahl', min: 3, max: 120, standard: 18, beschreibung: 'Anzahl Zacken' },
++    tempo: { typ: 'zahl', min: 0.05, max: 10, standard: 0.5, beschreibung: 'Sekunden, bis alle aus dem Boden sind' },
++  },
++  erzeuge(ctx, o) {
++    const { THREE } = ctx;
++    const g = new THREE.Group(), innen = new THREE.Group(); g.add(innen);
++    const geo = new THREE.ConeGeometry(0.5, 1, 5, 1); geo.translate(0, 0.5, 0);
++    const F = new THREE.Color(o.farbe);
++    const mat = new THREE.MeshStandardMaterial({ color: F, roughness: 0.18, metalness: 0.05, flatShading: true, emissive: F, emissiveIntensity: 0.28 });
++    const N = o.anzahl, netz = new THREE.InstancedMesh(geo, mat, N);
++    netz.castShadow = true; netz.receiveShadow = true; netz.frustumCulled = false; innen.add(netz);
++    const w0 = (o.richtung * PI) / 180, r = ctx.zufall;
++    const Z = Array.from({ length: N }, (_, i) => {
++      const u = o.form === 'reihe' ? (i + 0.5) / N : r();
++      if (o.form === 'reihe') {
++        const quer = (r() - 0.5) * 0.7 * o.hoehe, weit = o.laenge * u;
++        return { x: Math.sin(w0) * weit + Math.cos(w0) * quer, z: Math.cos(w0) * weit - Math.sin(w0) * quer, start: u * o.tempo, h: (0.45 + 0.55 * u) * (0.6 + 0.4 * r()), nx: 0.35 * (r() - 0.2), w: w0, d: r() * 6, b: 0.24 + 0.12 * r() };
++      }
++      const a = ((i + 0.6 * r()) / N) * 2 * PI, R = o.laenge * (0.82 + 0.3 * u);
++      return { x: Math.sin(a) * R, z: Math.cos(a) * R, start: ((i * 7) % N) / N * o.tempo, h: 0.55 + 0.45 * r(), nx: 0.28 + 0.2 * r(), w: a, d: r() * 6, b: 0.26 + 0.12 * r() };
++    });
++    const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), Q2 = new THREE.Quaternion(), S = new THREE.Vector3(), P = new THREE.Vector3(), A = new THREE.Vector3(), Y = new THREE.Vector3(0, 1, 0);
++    return {
++      objekt: g,
++      update(l, info) {
++        innen.position.y = -g.position.y;                        // steht immer auf dem Boden (y = 0)
++        const weg = glatt((l - info.dauer) / 0.45);
++        let da = 0;
++        for (let i = 0; i < N; i++) {
++          const z = Z[i], k = Math.max(0, feder(l - z.start, 0.18, 3.4)) * (1 - weg);
++          if (k < 1e-3) { netz.setMatrixAt(i, M.makeScale(0, 0, 0)); continue; }
++          const h = o.hoehe * z.h * k, b = o.hoehe * z.b * (0.6 + 0.4 * Math.min(1, k));
++          A.set(Math.cos(z.w), 0, -Math.sin(z.w)); Q.setFromAxisAngle(A, z.nx); Q.multiply(Q2.setFromAxisAngle(Y, z.d));
++          M.compose(P.set(z.x, -0.03, z.z), Q, S.set(b, h, b)); netz.setMatrixAt(i, M); da++;
++        }
++        netz.instanceMatrix.needsUpdate = true; netz.visible = da > 0;
++      },
++    };
++  },
++});
+diff --git a/studio/anim/engine/effekte/zahlen.js b/studio/anim/engine/effekte/zahlen.js
+new file mode 100644
+index 0000000..0c6dd38
+--- /dev/null
++++ b/studio/anim/engine/effekte/zahlen.js
+@@ -0,0 +1,191 @@
++// Schwebende Zahlen für Fähigkeiten-Geschichten (überall nutzbar):
++//   plus_eins – „+1“ (oder ein kurzer Text wie „+10“, „-1“, „MAX“) ploppt über einer Figur auf, steigt hoch und
++//               verschwindet; mit „anzahl“ mehrere hintereinander, mit „hochzaehlen“ +1, +2, +3 …
++//   zahlen    – Kraft-Zähler über einer Figur: zählt von „start“ bis „ende“ (z. B. „POWER 7“ → „POWER 99“, das Alter
++//               9 → 19), hüpft bei jedem Schritt und leuchtet am Ende groß auf.
++// Beide schauen immer zur Kamera, bleiben auf dem Handy lesbar („min_bild“ der Bildbreite) und rutschen ins Bild, wenn
++// der Kopf darunter oben angeschnitten ist. Reine Funktion der Zeit; die Textur wird nur neu gemalt, wenn sich der
++// Text ändert.
++
++import { registriereEffekt } from '../registry.js';
++import { tex, leuchtMat, klemm, glatt, feder } from './013_bausteine.js';
++
++const CB = 768, CH = 256;   // Canvas (3:1)
++
++/** Text groß, mit dicker dunkler Kontur und hellem Rand; Schrift wie die Untertitel (Lilita One). */
++function male(x, text, farbe, kontur) {
++  x.clearRect(0, 0, CB, CH);
++  x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineJoin = 'round';
++  let gr = 210;
++  x.font = `400 ${gr}px "Lilita One", "Fredoka", sans-serif`;
++  const b = x.measureText(text).width;
++  if (b > CB - 70) { gr = Math.floor((gr * (CB - 70)) / b); x.font = `400 ${gr}px "Lilita One", "Fredoka", sans-serif`; }
++  const y = CH / 2 + gr * 0.04;
++  x.strokeStyle = kontur; x.lineWidth = gr * 0.24; x.strokeText(text, CB / 2, y + gr * 0.04);
++  x.fillStyle = farbe; x.fillText(text, CB / 2, y);
++  // oben heller Glanz auf den Ziffern
++  x.save(); x.globalCompositeOperation = 'source-atop';
++  const v = x.createLinearGradient(0, y - gr * 0.42, 0, y + gr * 0.1);
++  v.addColorStop(0, 'rgba(255,255,255,0.55)'); v.addColorStop(1, 'rgba(255,255,255,0)');
++  x.fillStyle = v; x.fillText(text, CB / 2, y);
++  x.restore();
++}
++
++/** Eine Zahl als Schild, das immer zur Kamera schaut: {gruppe, setze(text, farbe), lege(ort, breite, deckkraft, kam, licht)}. */
++function schild(ctx, kontur, glanz) {
++  const { THREE } = ctx;
++  const c = document.createElement('canvas'); c.width = CB; c.height = CH;
++  const x = c.getContext('2d');
++  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
++  const mat = new THREE.SpriteMaterial({ map: t, transparent: true, depthWrite: false, depthTest: false, fog: false, toneMapped: false });   // immer vorne, wie eine Anzeige
++  const s = new THREE.Sprite(mat); s.renderOrder = 31; s.userData.keine_verdeckung = true;
++  const schein = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), leuchtMat(THREE, tex(ctx, 'glanz'), glanz, 0.4));
++  schein.material.depthTest = false; schein.renderOrder = 30; schein.frustumCulled = false; schein.userData.keine_verdeckung = true;
++  const g = new THREE.Group(); g.add(schein); g.add(s);
++  const q = new THREE.Quaternion();
++  let gemalt = null;
++  return {
++    gruppe: g,
++    setze(text, farbe) {
++      if (gemalt === text + farbe) return;
++      male(x, text, farbe, kontur); t.needsUpdate = true; gemalt = text + farbe;
++      schein.material.color.set(farbe);
++    },
++    lege(ort, breite, deckkraft, kam, licht = 0.16) {
++      g.visible = deckkraft > 0.01 && breite > 1e-3;
++      if (!g.visible) return;
++      s.position.copy(ort); s.scale.set(breite, (breite * CH) / CB, 1); mat.opacity = deckkraft;
++      g.getWorldQuaternion(q).invert();
++      schein.position.copy(s.position); schein.quaternion.copy(q).multiply(kam.quaternion);
++      schein.scale.set(breite * 0.95, breite * 0.6, 1); schein.material.opacity = licht * deckkraft;
++    },
++  };
++}
++
++/** Bildmaße am Ort der Gruppe: halbe Bildhöhe und -breite in Metern, dazu die Achsen des Bilds. */
++function bildMass(THREE, gruppe, kam) {
++  const p = gruppe.getWorldPosition(new THREE.Vector3());
++  const d = Math.max(0.3, p.distanceTo(kam.position));
++  const h = d * Math.tan((kam.fov * Math.PI) / 360);
++  return { p, h, b: h * (kam.aspect || 9 / 16), oben: new THREE.Vector3(0, 1, 0).applyQuaternion(kam.quaternion), rechts: new THREE.Vector3(1, 0, 0).applyQuaternion(kam.quaternion) };
++}
++/** Breite in Metern: gewünschte Breite, aber mindestens „min“ und höchstens „max“ der Bildbreite. */
++const lesbar = (B, breite, min, max) => klemm(breite, min * 2 * B.b, Math.max(min, max) * 2 * B.b);
++
++/** Schiebt `ort` (Koordinaten der Gruppe) so, dass das Schild ganz im Bild liegt: oben unter der App-Leiste, seitlich mit Rand. */
++function insBild(B, kam, ort, breite) {
++  const v = ort.clone().add(B.p).project(kam);
++  if (v.z >= 1 || Math.abs(v.x) > 1.3 || v.y < -1) return ort;    // das Ziel selbst ist nicht im Bild
++  const hy = (breite * CH) / CB / 2 / B.h, hx = breite / 2 / B.b;
++  const ymax = 1 - 0.13 - hy, xmax = Math.max(0, 1 - 0.06 - hx);
++  if (v.y > ymax) ort.addScaledVector(B.oben, (ymax - v.y) * B.h);
++  if (Math.abs(v.x) > xmax) ort.addScaledVector(B.rechts, (Math.sign(v.x) * xmax - v.x) * B.b);
++  return ort;
++}
++
++const LEBEN = 0.95;   // s, so lange lebt eine „+1“
++
++registriereEffekt({
++  name: 'plus_eins', aliase: ['plus', 'punkte', 'plus_zahl'],
++  beschreibung: '„+1“ (oder ein kurzer Text) ploppt über einer Figur auf, steigt hoch und verschwindet – mehrere hintereinander mit „anzahl“, zählend mit „hochzaehlen“. Schaut immer zur Kamera. Am besten "an": "leo.oben".',
++  standard_dauer: LEBEN, nachlauf: 0.2,
++  parameter: {
++    text: { typ: 'text', max_laenge: 8, standard: '+1', beschreibung: 'kurzer Text, z. B. "+1", "-1", "MAX"' },
++    anzahl: { typ: 'ganzzahl', min: 1, max: 20, standard: 1, beschreibung: 'so viele hintereinander' },
++    takt: { typ: 'zahl', min: 0.08, max: 3, standard: 0.28, beschreibung: 'Sekunden zwischen zwei Zahlen' },
++    hochzaehlen: { typ: 'bool', standard: false, beschreibung: '+1, +2, +3 … (nur wenn „text“ mit einer Zahl endet)' },
++    breite: { typ: 'zahl', min: 0.1, max: 6, standard: 0.9, beschreibung: 'Breite in m' },
++    min_bild: { typ: 'zahl', min: 0, max: 0.8, standard: 0.3, beschreibung: 'mindestens dieser Anteil der Bildbreite (Lesbarkeit auf dem Handy)' },
++    steigen: { typ: 'zahl', min: 0, max: 5, standard: 0.8, beschreibung: 'so weit steigt jede Zahl (m)' },
++    streuung: { typ: 'zahl', min: 0, max: 2, standard: 0.3, beschreibung: 'seitlich versetzt, damit mehrere nebeneinander lesbar bleiben (m)' },
++    farbe: { typ: 'farbe', standard: '#ffb400', beschreibung: 'Farbe der Zahl' },
++    kontur: { typ: 'farbe', standard: '#3a1c00', beschreibung: 'dunkler Rand' },
++  },
++  erzeuge(ctx, o) {
++    const { THREE } = ctx;
++    const g = new THREE.Group();
++    const m = /^(.*?)(\d+)$/.exec(o.text);
++    const teile = Array.from({ length: o.anzahl }, (_, i) => {
++      const s = schild(ctx, o.kontur, o.farbe);
++      s.setze(o.hochzaehlen && m ? `${m[1]}${Number(m[2]) + i}` : o.text, o.farbe);
++      g.add(s.gruppe);
++      return { s, seite: o.anzahl > 1 ? (i % 2 ? 1 : -1) * o.streuung * ctx.zufall.zwischen(0.55, 1) : 0 };
++    });
++    const ort = new THREE.Vector3(), oben = new THREE.Vector3();
++    return {
++      objekt: g,
++      update(l, info) {
++        const kam = info.kamera;
++        kam.updateMatrixWorld();
++        const B = bildMass(THREE, g, kam);
++        const b = lesbar(B, o.breite, o.min_bild, 0.7);
++        teile.forEach(({ s, seite }, i) => {
++          const u = (l - i * o.takt) / LEBEN;
++          if (u < 0 || u > 1) { s.lege(ort, 0, 0, kam); return; }
++          const hoch = 1 - Math.pow(1 - u, 2.2);
++          // von knapp über dem Kopf nach oben – so weit, wie im Bild Platz ist
++          ort.set(0, 0.17 * b, 0).addScaledVector(B.rechts, seite * (0.4 + 0.6 * glatt(u * 3)));
++          oben.copy(ort); oben.y += o.steigen;
++          insBild(B, kam, ort, b).lerp(insBild(B, kam, oben, b), hoch);
++          s.lege(ort, b * Math.max(0, feder(u * LEBEN, 0.35, 3.2)), 1 - glatt((u - 0.62) / 0.38), kam);
++        });
++      },
++    };
++  },
++});
++
++registriereEffekt({
++  name: 'zahlen', aliase: ['kraftzaehler', 'zaehler', 'level'],
++  beschreibung: 'Kraft-Zähler über einer Figur: zählt von „start“ bis „ende“ (z. B. „POWER 7“ → „POWER 99“ oder das Alter 9 → 19), wechselt dabei die Farbe, hüpft bei jedem Schritt und leuchtet am Ziel groß auf. Schaut immer zur Kamera. Am besten "an": "leo.oben".',
++  standard_dauer: 2, nachlauf: 0.3,
++  parameter: {
++    start: { typ: 'ganzzahl', min: -9999, max: 99999, standard: 1, beschreibung: 'erste Zahl' },
++    ende: { typ: 'ganzzahl', min: -9999, max: 99999, standard: 100, beschreibung: 'letzte Zahl (auch kleiner als „start“)' },
++    zaehlzeit: { typ: 'zahl', min: 0, max: 20, standard: 0, beschreibung: 'Sekunden zum Zählen (0 = zwei Drittel der Dauer); danach bleibt die Zahl stehen' },
++    warten: { typ: 'zahl', min: 0, max: 10, standard: 0.3, beschreibung: 'so lange steht die erste Zahl, bevor es losgeht' },
++    vor: { typ: 'text', max_laenge: 10, standard: '', beschreibung: 'Text davor, z. B. "POWER " oder "AGE "' },
++    nach: { typ: 'text', max_laenge: 6, standard: '', beschreibung: 'Text dahinter, z. B. "%"' },
++    breite: { typ: 'zahl', min: 0.1, max: 8, standard: 1.4, beschreibung: 'Breite in m' },
++    min_bild: { typ: 'zahl', min: 0, max: 0.9, standard: 0.42, beschreibung: 'mindestens dieser Anteil der Bildbreite (Lesbarkeit auf dem Handy)' },
++    hoehe: { typ: 'zahl', min: -2, max: 10, standard: 0.25, beschreibung: 'Abstand über dem Ziel (m)' },
++    farbe: { typ: 'farbe', standard: '#ffffff', beschreibung: 'Farbe am Anfang' },
++    farbe_ende: { typ: 'farbe', standard: '#ffb400', beschreibung: 'Farbe am Ziel' },
++    kontur: { typ: 'farbe', standard: '#1c0d14', beschreibung: 'dunkler Rand' },
++  },
++  erzeuge(ctx, o) {
++    const { THREE } = ctx;
++    const g = new THREE.Group();
++    const s = schild(ctx, o.kontur, o.farbe_ende);
++    g.add(s.gruppe);
++    const A = new THREE.Color(o.farbe), B = new THREE.Color(o.farbe_ende), F = new THREE.Color();
++    const weit = o.ende - o.start;
++    const zeit = o.zaehlzeit || Math.max(0.2, ctx.dauer * 0.66 - o.warten);
++    const ort = new THREE.Vector3();
++    // Fortschritt 0..1 → erst langsam, dann rasend, zum Schluss sanft
++    const lauf = (u) => { const x = klemm(u); return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; };
++    return {
++      objekt: g,
++      update(l, info) {
++        const kam = info.kamera, D = info.dauer;
++        const u = lauf((l - o.warten) / zeit);
++        const zahl = o.start + Math.round(weit * u);
++        // Farbe in 12 Stufen (sonst würde die Textur jedes Bild neu gemalt)
++        const stufe = Math.round(u * 12) / 12;
++        s.setze(`${o.vor}${zahl}${o.nach}`, `#${F.copy(A).lerp(B, stufe).getHexString()}`);
++        const ein = l < 0 ? 0 : Math.max(0, feder(l, 0.3, 3));
++        const aus = 1 - glatt((l - D) / 0.25);
++        const laeuft = u > 0 && u < 1 ? 1 : 0;
++        const zittern = laeuft * 0.035 * Math.sin(l * 46);
++        const fertig = l - o.warten - zeit;
++        const knall = fertig >= 0 ? 0.45 * Math.exp(-fertig / 0.16) * Math.cos(fertig * 16) : 0;
++        kam.updateMatrixWorld();
++        const M = bildMass(THREE, g, kam);
++        const ruhig = lesbar(M, o.breite, o.min_bild, 0.62);
++        const b = ruhig * (1 + 0.22 * u + zittern + knall) * ein;
++        ort.set(0, o.hoehe + 0.16 * ruhig + 0.02 * Math.sin(l * 2.3), 0);
++        insBild(M, kam, ort, ruhig * 1.22);
++        s.lege(ort, b, aus, kam, 0.12 + 0.2 * u + (fertig >= 0 ? 0.45 * Math.exp(-fertig / 0.3) : 0));
++      },
++    };
++  },
++});
+diff --git a/studio/anim/engine/pruefen.js b/studio/anim/engine/pruefen.js
+index 1c13e93..c7a0826 100644
+--- a/studio/anim/engine/pruefen.js
++++ b/studio/anim/engine/pruefen.js
+@@ -10,6 +10,7 @@ import { loeseAnker, hash32, zeitText } from './zeit.js';
+ import { hex, HAUT } from './farben.js';
+ import { zeileVon } from './json.js';
+ import { kompiliereSzene } from './ablauf.js';
++import { planeZeitlupe } from './zeitlupe.js';
+ import { GRAD } from './pose.js';
+ 
+ export const FORMAT = 'rryum-drehbuch/1';
+@@ -118,8 +119,14 @@ const UEBERGANG = { typ: 'eins_von', text: '„uebergang“ muss ein Name ("weis
+   { wenn: (w) => w && typeof w === 'object' && !Array.isArray(w), spec: { typ: 'objekt', pflicht: ['art'], wo: '„uebergang“', felder: { art: { typ: 'name', art: 'uebergaenge' }, dauer: { typ: 'dauer', max: 3 } } } },
+ ] };
+ 
++const ZEITLUPE = { typ: 'eins_von', text: '„zeitlupe“ muss true oder {"bei": "S12~fängt", "dauer": 1.2, "tempo": 0.3} sein.', varianten: [
++  { wenn: (w) => typeof w === 'boolean', spec: { typ: 'bool' } },
++  { wenn: (w) => w && typeof w === 'object' && !Array.isArray(w), spec: { typ: 'objekt', wo: '„zeitlupe“', felder: {
++    bei: ZEIT, dauer: { typ: 'dauer', min: 0.4, max: 3 }, tempo: { typ: 'zahl', min: 0.1, max: 0.8 }, notiz: TEXT } } },
++] };
++
+ const EINSTELLUNG = { typ: 'objekt', wo: 'einer Einstellung', pflicht: ['kamera'], felder: {
+-  von: ZEIT, kamera: KAMERA, uebergang: UEBERGANG, notiz: TEXT,
++  von: ZEIT, kamera: KAMERA, uebergang: UEBERGANG, zeitlupe: ZEITLUPE, notiz: TEXT,
+ } };
+ 
+ const SZENE = { typ: 'objekt', wo: 'einer Szene', pflicht: ['ort', 'einstellungen'], felder: {
+@@ -472,7 +479,12 @@ export function pruefeDrehbuch(db, { zeilen = null, zeiten, nachlauf = STANDARD_
+         ueb = { art, dauer: (typeof e.uebergang === 'object' && e.uebergang.dauer) || ue.standard_dauer || 0 };
+         if (nr === 1 && art !== 'schnitt') W(`${EP}.uebergang`, 'Die allererste Einstellung braucht keinen Übergang – der Hook soll ab dem ersten Bild wirken.');
+       }
+-      s.einstellungen.push({ nr, von, bis: null, kamera, uebergang: ueb, pfad: EP });
++      let zeitlupe = null;
++      if (e.zeitlupe) {
++        const z = e.zeitlupe === true ? {} : e.zeitlupe;
++        zeitlupe = { bei: z.bei != null ? zeit(z.bei, `${EP}.zeitlupe.bei`) : null, dauer: z.dauer, tempo: z.tempo };
++      }
++      s.einstellungen.push({ nr, von, bis: null, kamera, uebergang: ueb, pfad: EP, ...(zeitlupe ? { zeitlupe } : {}) });
+     });
+   }
+   if (fehler.length) return ergebnis();
+@@ -487,8 +499,22 @@ export function pruefeDrehbuch(db, { zeilen = null, zeiten, nachlauf = STANDARD_
+       else if (e.bis - e.von < MIN_EINSTELLUNG - 1e-6) F(`${e.pfad}.von`, `Einstellung ist nur ${zeitText(Math.max(0, e.bis - e.von))} lang (mindestens ${MIN_EINSTELLUNG} s; Einstellungen müssen zeitlich aufeinander folgen).`);
+       else if (e.bis - e.von > 4.0 + 1e-6) W(`${e.pfad}.von`, `Einstellung dauert ${zeitText(e.bis - e.von)} – länger als 4 s. Faustregel: alle 1,5–3 s ein neuer Blickwinkel (Schnitt am Satzende).`);
+       einstellungen.push({ nr: e.nr, szene: s.index, von: e.von, bis: e.bis });
++      if (e.zeitlupe && e.bis - e.von >= MIN_EINSTELLUNG - 1e-6) {
++        const z = e.zeitlupe, ZP = `${e.pfad}.zeitlupe`;
++        const bei = z.bei ?? (e.von + e.bis) / 2;
++        if (bei < e.von - 1e-6 || bei > e.bis + 1e-6) {
++          F(ZP, `Die Zeitlupe liegt bei ${zeitText(bei)} – außerhalb ihrer Einstellung (${zeitText(e.von)}–${zeitText(e.bis)}).`);
++          delete e.zeitlupe;
++          continue;
++        }
++        e.zeitlupe = planeZeitlupe({ bei, dauer: z.dauer, tempo: z.tempo }, e.von, e.bis);
++        const sprung = Math.max(e.zeitlupe.sprung_vor, e.zeitlupe.sprung_nach);
++        if (sprung > 0.4) W(ZP, `Die Einstellung ist zu kurz für diese Zeitlupe: Am Schnitt springt die Welt um ${zeitText(sprung)}. Einstellung länger machen, „dauer“ kürzer oder „bei“ weiter in die Mitte legen.`);
++      }
+     }
+   }
++  const zeitlupen = szenen.flatMap((s) => s.einstellungen).filter((e) => e.zeitlupe);
++  if (zeitlupen.length > 3) W(zeitlupen[3].pfad, `${zeitlupen.length} Zeitlupen – höchstens 3 pro Video, nur für die größten Momente (sonst nutzt sich der Effekt ab).`);
+   const blitze = szenen.flatMap((s) => s.einstellungen).filter((e) => ['weissblitz', 'weissblende'].includes(e.uebergang.art));
+   if (blitze.length > 4) W(blitze[4].pfad, `${blitze.length} weiße Blitze/Blenden – höchstens 4 pro Video, nur für Wunder-Momente (sonst nutzt sich der Effekt ab).`);
+   if (einstellungen.length && einstellungen[0].bis - einstellungen[0].von > 2.6) {
+diff --git a/studio/anim/engine/zeitlupe.js b/studio/anim/engine/zeitlupe.js
+new file mode 100644
+index 0000000..87f9660
+--- /dev/null
++++ b/studio/anim/engine/zeitlupe.js
+@@ -0,0 +1,65 @@
++// Zeitlupe einer Einstellung ("zeitlupe" im Drehbuch): Um einen Moment herum läuft die WELT langsam (Figuren, Dinge,
++// Effekte, Licht), davor und danach etwas schneller. Am Schnitt ist die Uhr wieder richtig – darum bleiben alle
++// Satz-Anker außerhalb gültig, und der gewählte Moment kommt genau zu seiner Zeit. Kamera, Schnitte, Blenden und
++// Untertitel laufen normal weiter (die Kamera gleitet ruhig um die langsame Welt).
++//
++//   weltzeit(plan, t)  Bildzeit → Weltzeit (für das Zeichnen)
++//   bildzeit(plan, w)  Weltzeit → Bildzeit (für die Geräusche: wann sieht man das Ereignis?)
++//
++// Rein rechnerisch, läuft in Node und im Browser. Der Plan ist ein einfaches Objekt aus Zahlen (JSON).
++
++export const STANDARD = { dauer: 1.2, tempo: 0.3 };
++const RAMPE = 0.22;        // s: so weich wechselt das Tempo
++export const TEMPO_MAX = 2;  // schneller läuft die Welt vor und nach der Zeitlupe nie (sonst wirkt es wie Vorspulen)
++
++/** ∫₀ᵘ smoothstep */
++const S = (u) => u * u * u - (u * u * u * u) / 2;
++
++/** Strecke der Weltzeit vom Rand der Zeitlupe (Abstand `L` zum Moment) bis `x` Sekunden vom Moment entfernt. */
++function strecke(x, L, R, tempo, aussen) {
++  // x = Abstand zum Moment (≥ 0): langsam bis L − R, Rampe bis L, dann Tempo „aussen“
++  if (x <= L - R) return tempo * x;
++  const langsam = tempo * (L - R);
++  if (x <= L) { const u = (x - (L - R)) / R; return langsam + tempo * (x - (L - R)) + (aussen - tempo) * R * S(u); }
++  return langsam + (R * (tempo + aussen)) / 2 + aussen * (x - L);
++}
++
++/** Eine Seite (vor oder nach dem Moment): {L, R, aussen, rest} – rest = Sekunden, die die Welt am Schnitt springt. */
++function seite(platz, halb, tempo) {
++  if (platz <= halb + 1e-9) return { L: platz, R: 0, aussen: tempo, rest: platz * (1 - tempo) };
++  const L = halb, R = Math.min(RAMPE, halb / 2);
++  // aussen so, dass die Welt am Schnitt wieder genau stimmt: strecke(platz) = platz
++  const aussen = (platz - tempo * (L - R / 2)) / (platz - L + R / 2);
++  if (aussen <= TEMPO_MAX) return { L, R, aussen, rest: 0 };
++  return { L, R, aussen: TEMPO_MAX, rest: platz - strecke(platz, L, R, tempo, TEMPO_MAX) };
++}
++
++/** Plan der Zeitlupe für eine Einstellung [von, bis]: {von, bis, bei, tempo, vor, nach, sprung_vor, sprung_nach}. */
++export function planeZeitlupe({ bei, dauer = STANDARD.dauer, tempo = STANDARD.tempo }, von, bis) {
++  const vor = seite(bei - von, dauer / 2, tempo);
++  const nach = seite(bis - bei, dauer / 2, tempo);
++  return { von, bis, bei, tempo, vor: { L: vor.L, R: vor.R, aussen: vor.aussen }, nach: { L: nach.L, R: nach.R, aussen: nach.aussen }, sprung_vor: vor.rest, sprung_nach: nach.rest };
++}
++
++/** Beginn und Ende der langsamen Strecke auf dem Bildschirm. */
++export function strecken(p) { return { ab: p.bei - p.vor.L, bis: p.bei + p.nach.L }; }
++
++/** Bildzeit → Weltzeit. Außerhalb der Einstellung läuft die Welt ab dem jeweiligen Rand normal weiter. */
++export function weltzeit(p, t) {
++  if (!p) return t;
++  if (t < p.von) return weltzeit(p, p.von) - (p.von - t);
++  if (t > p.bis) return weltzeit(p, p.bis) + (t - p.bis);
++  if (t <= p.bei) { const v = p.vor; return p.bei - strecke(p.bei - t, v.L, v.R, p.tempo, v.aussen); }
++  const n = p.nach;
++  return p.bei + strecke(t - p.bei, n.L, n.R, p.tempo, n.aussen);
++}
++
++/** Weltzeit → Bildzeit innerhalb der Einstellung (was am Schnitt übersprungen wird, liegt genau auf dem Schnitt). */
++export function bildzeit(p, w) {
++  if (!p || w < p.von || w > p.bis) return w;
++  let a = p.von, b = p.bis;
++  if (w <= weltzeit(p, a)) return a;
++  if (w >= weltzeit(p, b)) return b;
++  for (let i = 0; i < 40; i++) { const m = (a + b) / 2; if (weltzeit(p, m) < w) a = m; else b = m; }
++  return (a + b) / 2;
++}
+diff --git a/studio/anim/render.cjs b/studio/anim/render.cjs
+index 00e9dc3..e7e4bff 100644
+--- a/studio/anim/render.cjs
++++ b/studio/anim/render.cjs
+@@ -119,6 +119,7 @@ async function ladeEngine() {
+     zeit: await imp(path.join(ENGINE, 'zeit.js')),
+     pruefen: await imp(path.join(ENGINE, 'pruefen.js')),
+     registry: await imp(path.join(ENGINE, 'registry.js')),
++    zeitlupe: await imp(path.join(ENGINE, 'zeitlupe.js')),
+   };
+   mod.erweiterungen = dateien.map((d) => '/' + path.relative(ANIM, d).split(path.sep).join('/'));
+   engineCache = mod;
+diff --git a/studio/anim/tests/zeitlupe.test.mjs b/studio/anim/tests/zeitlupe.test.mjs
+new file mode 100644
+index 0000000..877aa0f
+--- /dev/null
++++ b/studio/anim/tests/zeitlupe.test.mjs
+@@ -0,0 +1,131 @@
++// Zeitlupe ("zeitlupe" einer Einstellung): Rechnung, Prüfung im Drehbuch, Bild und Geräusche.
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import fs from 'node:fs';
++import path from 'node:path';
++import { spawnSync } from 'node:child_process';
++import { ANIM, ausgabeOrdner, pruefe, render } from './hilfe.mjs';
++import { planeZeitlupe, weltzeit, bildzeit, strecken, TEMPO_MAX } from '../engine/zeitlupe.js';
++
++const ZEITEN = { saetze: [{ nr: 1, text: 'Leo catches the ball.', start: 0, ende: 3 }, { nr: 2, text: 'Everyone cheers.', start: 3, ende: 5 }], dauer: 5 };
++const FILM = (zeitlupe) => ({
++  format: 'rryum-drehbuch/1', titel: 'Zeitlupe', zufall: 7,
++  figuren: { leo: { alter: 'kind', oberteil: 'rot', hose: 'blau' } },
++  szenen: [{
++    ort: 'park', figuren: { leo: { pos: [0, 0, 0], richtung: 'kamera' } },
++    aktionen: [{ wer: 'leo', was: 'springen', von: 1.0, dauer: 1.0 }],
++    effekte: [{ typ: 'funkeln', von: 1.9, dauer: 0.6, an: 'leo.oben' }],
++    einstellungen: [
++      { kamera: { preset: 'halbtotale', ziel: 'leo', folgen: false }, ...(zeitlupe === undefined ? {} : { zeitlupe }) },
++      { von: 'S02', kamera: 'nah' },
++    ],
++  }],
++});
++
++test('Rechnung: der Moment kommt pünktlich, an den Schnitten stimmt die Uhr, dazwischen läuft die Welt langsam', () => {
++  const p = planeZeitlupe({ bei: 1.5, dauer: 1.2, tempo: 0.3 }, 0, 3);
++  assert.ok(Math.abs(weltzeit(p, 1.5) - 1.5) < 1e-9);
++  assert.ok(Math.abs(weltzeit(p, 0)) < 1e-9 && Math.abs(weltzeit(p, 3) - 3) < 1e-9);
++  assert.deepEqual([p.sprung_vor, p.sprung_nach], [0, 0]);
++  const v = (t) => (weltzeit(p, t + 1e-4) - weltzeit(p, t - 1e-4)) / 2e-4;
++  assert.ok(Math.abs(v(1.5) - 0.3) < 1e-3, 'in der Mitte Tempo 0.3');
++  assert.ok(v(0.3) > 1 && v(0.3) <= TEMPO_MAX && v(2.7) > 1 && v(2.7) <= TEMPO_MAX, 'außen etwas schneller, nie über der Grenze');
++  assert.deepEqual(strecken(p), { ab: 0.9, bis: 2.1 });
++  // außerhalb läuft die Welt normal weiter, ohne Plan ändert sich nichts
++  assert.ok(Math.abs(weltzeit(p, -0.2) + 0.2) < 1e-9 && Math.abs(weltzeit(p, 3.4) - 3.4) < 1e-9);
++  assert.equal(weltzeit(null, 1.234), 1.234);
++  assert.equal(weltzeit(undefined, 1.234), 1.234);
++});
++
++test('Rechnung: immer vorwärts, umkehrbar und nie zu schnell – für viele Längen, Momente und Tempi', () => {
++  for (const [von, bis] of [[0, 1], [0, 1.6], [4, 7.5], [10, 12.2]]) {
++    for (const anteil of [0, 0.1, 0.35, 0.5, 0.8, 1]) {
++      for (const [dauer, tempo] of [[0.4, 0.1], [1.2, 0.3], [3, 0.8], [2, 0.15]]) {
++        const bei = von + (bis - von) * anteil;
++        const p = JSON.parse(JSON.stringify(planeZeitlupe({ bei, dauer, tempo }, von, bis)));   // reist als JSON in den Browser
++        let vor = weltzeit(p, von);
++        assert.ok(vor >= von - 1e-9 && weltzeit(p, bis) <= bis + 1e-9);
++        assert.ok(Math.abs(vor - von - p.sprung_vor) < 1e-9 && Math.abs(bis - weltzeit(p, bis) - p.sprung_nach) < 1e-9);
++        for (let i = 1; i <= 200; i++) {
++          const t = von + ((bis - von) * i) / 200;
++          const w = weltzeit(p, t);
++          const tempoHier = (w - vor) / ((bis - von) / 200);
++          assert.ok(tempoHier > 0.05 && tempoHier <= TEMPO_MAX + 1e-6, `Tempo ${tempoHier} bei ${t}`);
++          if (i < 200) assert.ok(Math.abs(bildzeit(p, w) - t) < 1e-6, `Umkehrung bei ${t}`);
++          vor = w;
++        }
++      }
++    }
++  }
++});
++
++test('Drehbuch: true, Objekt und Anker gelten; falsche Angaben werden erklärt', async () => {
++  const ok = await pruefe(FILM(true), ZEITEN);
++  assert.deepEqual(ok.fehler, []);
++  const z = ok.plan.szenen[0].einstellungen[0].zeitlupe;
++  assert.equal(z.bei, 1.5);
++  assert.equal(z.tempo, 0.3);
++  assert.equal(ok.plan.szenen[0].einstellungen[1].zeitlupe, undefined);
++
++  const anker = await pruefe(FILM({ bei: 'S01+1.9', dauer: 0.8, tempo: 0.2 }), ZEITEN);
++  assert.deepEqual(anker.fehler, []);
++  assert.equal(anker.plan.szenen[0].einstellungen[0].zeitlupe.bei, 1.9);
++
++  const ohne = await pruefe(FILM(false), ZEITEN);
++  assert.deepEqual(ohne.fehler, []);
++  assert.equal(ohne.plan.szenen[0].einstellungen[0].zeitlupe, undefined);
++
++  const draussen = await pruefe(FILM({ bei: 'S02+1' }), ZEITEN);
++  assert.match(draussen.fehler.map((f) => f.text).join('\n'), /außerhalb ihrer Einstellung/);
++  const falsch = await pruefe(FILM({ tempo: 2 }), ZEITEN);
++  assert.match(falsch.fehler.map((f) => f.text).join('\n'), /höchstens 0.8/);
++  const tippfehler = await pruefe(FILM({ geschwindigkeit: 0.3 }), ZEITEN);
++  assert.match(tippfehler.fehler.map((f) => f.text).join('\n'), /Unbekanntes Feld „geschwindigkeit“/);
++
++  const kurz = await pruefe(FILM({ bei: 2.4, dauer: 3, tempo: 0.1 }), ZEITEN);
++  assert.match(kurz.warnungen.map((f) => f.text).join('\n'), /zu kurz für diese Zeitlupe/);
++});
++
++test('Geräusche: sie kommen, wenn man das Ereignis sieht; dazu ein tiefer Wusch, wenn die Zeit langsam wird', () => {
++  const o = ausgabeOrdner('zeitlupe');
++  fs.writeFileSync(path.join(o, 'z.json'), JSON.stringify(ZEITEN));
++  const plan = (name, db) => {
++    fs.writeFileSync(path.join(o, `${name}.json`), JSON.stringify(db));
++    const r = spawnSync(process.execPath, [path.join(ANIM, 'toene.cjs'), '--drehbuch', path.join(o, `${name}.json`), '--zeiten', path.join(o, 'z.json'), '--out', path.join(o, `${name}.ton.json`), '--liste'], { encoding: 'utf8' });
++    assert.equal(r.status, 0, r.stderr);
++    return { cues: JSON.parse(fs.readFileSync(path.join(o, `${name}.ton.json`), 'utf8')).cues, liste: r.stdout };
++  };
++  const normal = plan('normal', FILM());
++  const langsam = plan('langsam', FILM({ bei: 1.5, dauer: 1.2, tempo: 0.3 }));
++  const t = (p, q) => p.cues.find((c) => c.quelle.startsWith(q))?.t;
++  const p = planeZeitlupe({ bei: 1.5, dauer: 1.2, tempo: 0.3 }, 0, 3);
++  const a = t(normal, 'effekt:funkeln'), b = t(langsam, 'effekt:funkeln');
++  assert.ok(a !== undefined && b !== undefined, 'das Funkeln klingt in beiden Fassungen');
++  assert.ok(Math.abs((b - a) - (bildzeit(p, 1.9) - 1.9)) < 0.01, `Funkeln ${a} → ${b}`);
++  assert.equal(t(normal, 'effekt:zeitlupe'), undefined);
++  assert.match(langsam.liste, /effekt:zeitlupe@/);
++});
++
++test('Bild: im gewählten Moment gleich wie ohne Zeitlupe, kurz danach ist die Welt weniger weit', { timeout: 240000 }, async () => {
++  const seite = async (db) => {
++    const { plan, fehler } = await pruefe(db, ZEITEN);
++    assert.deepEqual(fehler, []);
++    const mod = await render.ladeEngine();
++    const { srv, port } = await render.starteServer();
++    const s = await render.oeffneSeite(render.ladePlaywright(), port, { breite: 162, hoehe: 288, aufwaermen: false }, plan, mod);
++    return { png: (t) => s.page.evaluate((x) => window.__anim.png(x), t), zu: async () => { await s.browser.close(); srv.close(); } };
++  };
++  const still = { preset: 'halbtotale', ziel: 'leo', folgen: false, bewegung: 'statisch' };
++  const mit = (z) => { const d = FILM(z); d.szenen[0].einstellungen[0].kamera = still; return d; };
++  const n = await seite(mit(undefined));
++  const l = await seite(mit({ bei: 1.5, dauer: 1.2, tempo: 0.3 }));
++  try {
++    const p = planeZeitlupe({ bei: 1.5, dauer: 1.2, tempo: 0.3 }, 0, 3);
++    assert.equal(await l.png(1.5), await n.png(1.5), 'im Moment selbst dasselbe Bild');
++    assert.notEqual(await l.png(1.9), await n.png(1.9), 'danach ist die langsame Welt woanders');
++    assert.equal(await l.png(4), await n.png(4), 'die nächste Einstellung ist unverändert');
++    // die langsame Welt bei 1.9 s ist genau die normale Welt zu ihrer Weltzeit (Kamera steht)
++    const w = Math.round(weltzeit(p, 1.9) * 1e6) / 1e6;
++    assert.ok(w < 1.7);
++  } finally { await n.zu(); await l.zu(); }
++});
+diff --git a/studio/anim/toene.cjs b/studio/anim/toene.cjs
+index 390b273..da9c5d3 100644
+--- a/studio/anim/toene.cjs
++++ b/studio/anim/toene.cjs
+@@ -312,6 +312,11 @@ function sammle(plan, db, Z, ablauf, mod) {
+     if (!regel.teppich || !(bis > von)) return;
+     teppiche.push({ von, bis, g: regel.teppich, staerke: staerkeVon(regel, werte), quelle, mindestens: regel.mindestens || 0 });
+   };
++  // Zeitlupe einer Einstellung: Ereignisse der Welt sieht man früher oder später als im Drehbuch (engine/zeitlupe.js)
++  const bild = (s, w) => {
++    for (const e of s.einstellungen) if (e.zeitlupe && w >= e.von && w < e.bis) return mod.zeitlupe.bildzeit(e.zeitlupe, w);
++    return w;
++  };
+   // Wann sieht man den Moment? „fang“: ein Effekt dieser Art beginnt gleich daneben (Schuss → der Ball
+   // fliegt los). Sonst beim Start eines Ereignisses: kommt kurz danach ein Schnitt derselben Szene und läuft
+   // es weiter, sieht man es erst ab dem Schnitt (z. B. Brummi erscheint 0.1 s vor dem Schnitt auf ihn).
+@@ -321,9 +326,10 @@ function sammle(plan, db, Z, ablauf, mod) {
+       let best = null;
+       for (const ef of s.effekte) {
+         if (regs.kanonisch('effekte', ef.typ) !== regel.fang) continue;
+-        if (Math.abs(ef.von - t) <= (rg.fang_fenster ?? 0.3) + 1e-9 && (!best || Math.abs(ef.von - t) < Math.abs(best.von - t))) best = ef;
++        const ab = bild(s, ef.von);
++        if (Math.abs(ab - t) <= (rg.fang_fenster ?? 0.3) + 1e-9 && (best === null || Math.abs(ab - t) < Math.abs(best - t))) best = ab;
+       }
+-      if (best) return best.von;
++      if (best !== null) return best;
+     }
+     if (regel.zeit && regel.zeit !== 'start') return t;
+     let schnitt = Infinity;
+@@ -332,11 +338,12 @@ function sammle(plan, db, Z, ablauf, mod) {
+   };
+   // Regeln eines Eintrags auf ein Ereignis anwenden
+   const anwenden = (eintrag, ev, quelle, s) => {
++    const gesehen = { von: bild(s, ev.von), bis: bild(s, ev.bis) };   // wie lange man es im Film sieht
+     for (const regel of regelnVon(eintrag)) {
+       if (!regel || !passt(regel.wenn, ev.werte)) continue;
+-      if (regel.teppich) { teppich(regel, Math.max(ev.von, s.von), Math.min(ev.bis, s.bis), ev.werte, quelle); continue; }
+-      const t = sichtbarAb(regel, momentZeit(regel.zeit, ev), ev, s);
+-      neu(regel, t, t + (regel.spielraum || 0), ev.werte, quelle, s, ev.bis);
++      if (regel.teppich) { teppich(regel, Math.max(gesehen.von, s.von), Math.min(gesehen.bis, s.bis), ev.werte, quelle); continue; }
++      const t = sichtbarAb(regel, bild(s, momentZeit(regel.zeit, ev)), gesehen, s);
++      neu(regel, t, t + (regel.spielraum || 0), ev.werte, quelle, s, gesehen.bis);
+     }
+   };
+   const schnitte = [];   // nur zum Anschauen (--liste): Start jeder Einstellung mit ihrem Übergang
+@@ -409,6 +416,10 @@ function sammle(plan, db, Z, ablauf, mod) {
+       if (kam.bewegung && Z.kamera[kam.bewegung]) {
+         for (const regel of regelnVon(Z.kamera[kam.bewegung])) neu(regel, e.von, e.von, {}, `kamera:${kam.bewegung}@${anker}`, s);
+       }
++      if (e.zeitlupe) {   // die Zeit wird langsam: ein tiefer, langer Wusch, wenn das Tempo fällt
++        const ab = mod.zeitlupe.strecken(e.zeitlupe).ab;
++        for (const regel of regelnVon(Z.effekte.zeitlupe)) if (regel) neu(regel, ab, ab + (regel.spielraum ?? 0.15), {}, `effekt:zeitlupe@${anker}`, s, e.bis);
++      }
+       if (e.nr === 1) return;
+       const art = (e.uebergang && e.uebergang.art) || 'schnitt';
+       schnitte.push({ t: e.von, art, wo: `${s.id ?? s.index}#${e.nr}`, anker, ort: i === 0 && vorher && vorher.ort.name !== s.ort.name ? s.ort.name : null });
+@@ -434,7 +445,7 @@ function sammle(plan, db, Z, ablauf, mod) {
+     const rohLicht = (db.szenen[s.index] || {}).licht;
+     (s.licht.wechsel || []).forEach((w, wi) => {
+       const roh = rohLicht && rohLicht.wechsel && rohLicht.wechsel[wi];
+-      lichtStrecken.push({ zu: w.zu, von: w.von, neu: true, anker: roh && roh.von != null ? String(roh.von).replace(/\s+/g, '') : String(r3(w.von)) });
++      lichtStrecken.push({ zu: w.zu, von: bild(s, w.von), neu: true, anker: roh && roh.von != null ? String(roh.von).replace(/\s+/g, '') : String(r3(w.von)) });
+     });
+     lichtStrecken.sort((a, b) => a.von - b.von);
+     lichtStrecken.forEach((l, li) => {
