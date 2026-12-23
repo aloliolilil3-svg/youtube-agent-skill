@@ -116,7 +116,7 @@ registriereRequisit({
     offen: { typ: 'zahl', min: 0, max: 1, standard: 0, beschreibung: 'Grundzustand: 0 = zu (Siegel vorn), 1 = offen, Karte herausgezogen' },
     leuchten: { typ: 'zahl', min: 0, max: 3, standard: 1, beschreibung: 'wie stark Krone und Siegel golden glühen (0 = gar nicht)' },
     neigung: { typ: 'winkel', standard: 0, beschreibung: 'nach hinten kippen (Grad): 0 = aufrecht, 90 = liegt flach mit dem Siegel nach oben' },
-    versatz: { typ: 'vec3', standard: [0, 0, 0], beschreibung: 'Verschiebung [seitlich, hoch, vorn] in m – z. B. mit "an": "max.kopf" und [0, -0.12, 0.3] klebt der Brief vor dem Gesicht' },
+    versatz: { typ: 'vec3', standard: [0, 0, 0], beschreibung: 'Verschiebung [seitlich, hoch, vorn] in m – mit "an": "max.kopf", [0, -0.3, 0.28], "groesse": 1.25 und "offen": 1 klebt der offene Brief vor dem Gesicht eines Kindes, die Karte mit Text darüber' },
     farbe: { typ: 'farbe', standard: '#a3161c', beschreibung: 'Umschlag (dunkelrot)' },
     kante: { typ: 'farbe', standard: '#d9a441', beschreibung: 'Goldkante' },
     siegel: { typ: 'farbe', standard: '#2b0609', beschreibung: 'Wachs (schwarz-rot)' },

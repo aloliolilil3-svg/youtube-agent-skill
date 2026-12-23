@@ -503,6 +503,7 @@ Schnitt abgeschnitten (Warnung beim Prüfen) – dann `"bis": "S05"` auf den Beg
 | `feuerwerk` | Raketen platzen in Funkenkugeln (am schönsten bei Licht `nacht`) |
 | `bewegen`, `oeffnen`, `schweben` | Requisiten fahren, öffnen sich, schweben (Abschnitt 9a) |
 | `leine` | Leine von einer Hand (`an`: `"oma.hand_rechts"`) zu einem Tier/Möbel-Haustier (`zu`), hängt durch und folgt beiden |
+| `lichtstrahl` | weicher Lichtstrahl vom Himmel auf einen Punkt (`an`/`pos`): wächst von oben herab (`aufbau`), Staub im Licht, Lichtfleck am Boden – `farbe` (rot `"#e0403a"` für den Brief der Götter), `radius`; `"boden": false` endet er in der Luft (z. B. an einem schwebenden Brief) |
 
 ---
 
@@ -533,7 +534,9 @@ Drei Effekte verändern ein **vorhandenes Requisit** der Szene (Parameter `requi
 | `schweben` | heben ab, schweben auf und ab, taumeln; mit `treiben` fliegen sie davon | `hoehe`, `wackeln`, `drehen`, `versatz` (s zwischen den Requisiten), `treiben` [m/s] |
 
 - Öffnen können: `kuehlschrank`, `toaster` (Toast springt), `schrank`, `waschmaschine`, `tiefkuehltruhe`
-  (Glasdeckel gleitet), `karton`, `schatztruhe`, `aufzugtuer`. Den Grundzustand setzt der Parameter `offen`.
+  (Glasdeckel gleitet), `karton`, `schatztruhe`, `aufzugtuer`, `roter_brief` (Klappe mit Siegel schwingt nach
+  hinten, die Karte mit `text` gleitet heraus). Den Grundzustand setzt der Parameter `offen`. Die `goetterhand`
+  wechselt mit `oeffnen` von `haltung` zu `haltung2` (z. B. `offen` → `formen`; Grundzustand: `wechsel`).
 - Mehrere Bewegungen desselben Requisits nacheinander: in zeitlicher Reihenfolge eintragen – die zweite
   startet dort, wo die erste aufgehört hat.
 - **Die Kamera folgt einem bewegten Requisit nicht** (sie wird vor den Effekten berechnet): auf die

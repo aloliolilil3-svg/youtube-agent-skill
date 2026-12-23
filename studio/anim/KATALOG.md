@@ -1876,7 +1876,7 @@ Roter Brief der Götter wie unser Vorschaubild: dunkelroter Umschlag mit Goldkan
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu (Siegel vorn), 1 = offen, Karte herausgezogen |
 | `leuchten` | Zahl (≥ 0, ≤ 3) | `1` | wie stark Krone und Siegel golden glühen (0 = gar nicht) |
 | `neigung` | Grad | `0` | nach hinten kippen (Grad): 0 = aufrecht, 90 = liegt flach mit dem Siegel nach oben |
-| `versatz` | [x, y, z] | `[0,0,0]` | Verschiebung [seitlich, hoch, vorn] in m – z. B. mit "an": "max.kopf" und [0, -0.12, 0.3] klebt der Brief vor dem Gesicht |
+| `versatz` | [x, y, z] | `[0,0,0]` | Verschiebung [seitlich, hoch, vorn] in m – mit "an": "max.kopf", [0, -0.3, 0.28], "groesse": 1.25 und "offen": 1 klebt der offene Brief vor dem Gesicht eines Kindes, die Karte mit Text darüber |
 | `farbe` | Farbe | `#a3161c` | Umschlag (dunkelrot) |
 | `kante` | Farbe | `#d9a441` | Goldkante |
 | `siegel` | Farbe | `#2b0609` | Wachs (schwarz-rot) |
@@ -3117,13 +3117,13 @@ _keine Parameter_
 
 #### `gegenstemmen`
 
-Stemmt sich mit aller Kraft gegen etwas Großes vor sich (Hörner eines Riesenstiers, Felsen): vorgebeugt, ein Bein weit zurück, beide Arme schräg nach oben vorn und etwas gestreckt, die Hände greifen nah beieinander (um ein Horn) – zittert vor Anstrengung. · Standarddauer 2 s · Gesicht dabei: `entschlossen` · Aliase: `dagegenstemmen`, `hoerner_packen`, `brace`, `gegendruecken`
+Stemmt sich mit aller Kraft gegen etwas Großes vor sich und hält es mit beiden Händen schulterbreit vor/über dem Kopf (Querstück eines Horns beim Wolkenstier, Balken, Felsen): vorgebeugt, ein Bein weit zurück, Arme schräg nach oben (so weit gestreckt, dass die Hände den Punkt „hoehe“/„vor“ erreichen), zittert vor Anstrengung; das Gesicht bleibt zwischen den Armen frei (Ausdruck selbst setzen, z. B. „entschlossen“ oder „hauchen_kraft“). · Standarddauer 2 s · Aliase: `dagegenstemmen`, `hoerner_packen`, `brace`, `gegendruecken`
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
-| `winkel` | Zahl (≥ 0, ≤ 85) | `62` | Richtung der Arme in Grad über waagrecht (0 = Hände auf Schulterhöhe nach vorn, 62 = schräg hoch knapp über den Kopf, 85 = fast senkrecht) |
-| `lehnen` | Zahl (≥ 0, ≤ 0.6) | `0.28` | wie weit vorgebeugt (Radiant) |
-| `abstand` | Zahl (≥ 0.1, ≤ 1) | `0.34` | Abstand der Hände in m (0.34 = um ein dickes Horn) |
+| `hoehe` | Zahl (≥ 0.3, ≤ 2.6) | `1.36` | Höhe der Hände über dem Boden in m (Kind: 1.36 = knapp über der Stirn; der Griff liegt darauf) |
+| `vor` | Zahl (≥ 0, ≤ 1.2) | `0.38` | so weit vor der Figur (m, in Blickrichtung) liegen die Hände |
+| `lehnen` | Zahl (≥ 0, ≤ 0.6) | `0.2` | wie weit vorgebeugt (Radiant) |
 | `zittern` | Zahl (≥ 0, ≤ 1) | `0.6` | Zittern vor Anstrengung |
 
 #### `grosser_bissen`

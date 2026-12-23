@@ -26,6 +26,11 @@ Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 10. **Messen statt raten:** Was wirkt, zeigen erst unsere eigenen Zahlen (Abschnitt 14).
 11. **Immer als Short:** Hochformat **9:16**, **1080 × 1920**, 30 Bilder/s, höchstens 60 s – jedes Video wird so
     gerendert, geschnitten und gespeichert (Wunsch des Besitzers 20.12.2026). Vor der Übergabe mit ffprobe prüfen.
+12. **Referenz ist Video 012 EN „Jack Can Stop Time“** (Besitzer 23.12.2026: „perfekt, alle anderen Videos genau so
+    weiter“): Englisch mit der gefühlvollen Erzählstimme (Chatterbox, Hörprobe 1), 50–60 s, viele kurze Einstellungen,
+    große Effekt-Momente, eigene Geräusche ohne Musik, Ein-Wort-Untertitel, Gefühl + warmes Ende.
+13. **Jedes Video hat einen echten Plot-Twist** (Besitzer 23.12.2026): eine Überraschung, die alles in neues Licht
+    rückt, fair vorbereitet durch einen frühen Hinweis im Bild oder Text – nicht nur eine Pointe.
 
 ## 2. Länge und Wortbudget
 

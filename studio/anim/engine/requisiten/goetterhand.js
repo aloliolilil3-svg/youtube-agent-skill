@@ -158,8 +158,8 @@ registriereRequisit({
     // ------------------------------------------------ warmes Licht vor der Handfläche
     let licht = null;
     if (o.licht > 0) {
-      licht = new THREE.PointLight(gold, 30 * o.licht, 22, 2);
-      licht.position.set(0, 1.8 * P, 2.2);
+      licht = new THREE.PointLight(gold, 6 * o.licht, 22, 2);
+      licht.position.set(0, 0.6 * P, 3.4);   // vor und unter der Handfläche: leuchtet auf das, was sie formt
       hand.add(licht);
     }
 
@@ -193,7 +193,7 @@ registriereRequisit({
         });
         schwebend.instanceMatrix.needsUpdate = true;
       }
-      if (licht) licht.intensity = 30 * o.licht * (0.9 + 0.1 * Math.sin(t * 2.1));
+      if (licht) licht.intensity = 6 * o.licht * (0.9 + 0.1 * Math.sin(t * 2.1));
     }
     root.userData.t = 0;
     root.userData.offen_standard = o.wechsel;

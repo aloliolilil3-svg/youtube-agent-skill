@@ -61,6 +61,9 @@
   (was war gut, was schwach, eine Verbesserung umsetzen, in `gehirn/gelernt.md`); nur bei Geld, Rechten oder
   Geschmack fragen. Kommt auch als fester Schritt in `studio/DAILY.md` (Rückblick nach jedem Video).
 
+- **Referenz-Video: 012 EN „Jack Can Stop Time“** – vom Besitzer „perfekt“. Alle Videos genau so (FORMAT Regel 12)
+  und immer mit echtem Plot-Twist (Regel 13).
+
 ## Als Nächstes
 **NEU (Besitzer, 20.12. ca. 14:50 UTC): alle Videos auf ENGLISCH mit einer gefühlvolleren KI-Stimme** (Workflow
 englische-stimme; danach 008–013 + Anime-Test englisch neu). **FOKUS (aktualisiert 23.12.): alle Aufgaben des Besitzers (gehirn/aufgaben-abgleich.md), ohne Roblox-Bezug, einfach halten.** Immer als **Short: 9:16, 1080 × 1920, 30 fps, höchstens 60 s**
