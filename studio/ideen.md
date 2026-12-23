@@ -1776,14 +1776,56 @@ Ideen aus der „In this world“-Recherche vorgesehen sind.
   - **Hook (0–2 s):** „In dieser Stadt wird alles, was du zeichnest, für genau sechzig Sekunden lebendig!“
     (13 Wörter, 3,6 s – der Wortlaut des Besitzers geht vor der Hook-Regel) – Bild: Finn zeichnet, von oben
     gesehen, ein Riesenstück Pizza, das golden funkelnd aus dem Papier springt.
-  - **Teile 2 und 3:** offen – Prompts des Besitzers abwarten, sonst selbst schreiben (gleiche Figuren, Regel,
-    Zeitleiste). Vorschlag: Der gezeichnete Buddy lebt 60 Sekunden und nimmt die Spur auf; Finn zeichnet ihn immer
-    wieder neu, bevor der Timer abläuft, und findet am Ende den echten Buddy – warmes Wiedersehen, kein Schreck.
+  - **Teile 2 und 3 (selbst weitergeschrieben 23.12.2026, kein Prompt des Besitzers):** je genau 30,0 s, Ich-Erzähler
+    Finn wie in Teil 1. Geschichten `studio/stories/en/013-gemalt-lebendig-2.json` und `-3.json` (dort je Satz der
+    Bild-Bedarf im Feld `"bilder"`, in Teil 3 die Wendung mit allen Hinweisen im Feld `"wendung"`); Stimmen
+    (Chatterbox, Wortzeiten gemessen) im Scratchpad unter `filme/013/teil2/` und `filme/013/teil3/`.
+    - **Teil 2 – Suche gegen die Uhr, Cliffhanger** (10 Sätze, 75 Wörter, Sprache bis 27,15 s, dann 2,5 s
+      Schlusskarte „PART 3 COMING SOON…“ mit `make_video.py --teilkarte`): „My dog Buddy was gone – so I drew him!
+      For sixty seconds, he was real – with Buddy's nose! He sniffed our open gate and raced off! At zero, he burst
+      into cubes. So I drew him again and again. And some kid's terrible dog drawings kept tugging my hoodie. Then my
+      pencil was used up. And suddenly, Buddy came running toward me! But above his head… a red timer! Someone else
+      was drawing my dog!“
+      Bilder: Schlussbild von Teil 1 → die Zeichnung springt golden als Buddy aus dem Block, Zähler 00:60 · er
+      schnuppert an Buddys Foto · am offenen Gartentor (Sonnenuntergang) nimmt er die Spur auf · im Lauf zerplatzt er
+      in Würfel · Finn zeichnet auf dem Gehweg nach, der Stift wird kürzer · **Hinweis:** krakelige Hunde mit rotem
+      Halsband und Goldmarke zerren an Finns Ärmel, er schiebt sie genervt weg · Stiftstummel · Park in der Dämmerung:
+      Buddy rennt auf Finn zu, Finn kniet mit offenen Armen · Kamera hoch: ein fremder roter Zähler über dem Hund ·
+      Finns Schock, Karte.
+    - **Teil 3 – Wendung und warmes Ende** (13 Sätze, 78 Wörter, Sprache bis 29,24 s): „Somebody else was drawing
+      my lost dog! And his drawing tugged me toward the duck pond. Three… two… one! Behind the reeds sat the kid who
+      drew that giant chicken. And next to him – the real Buddy! He leaped into my arms. Then the kid showed me his
+      sketchbook. All those terrible dogs? They were all Buddy! Buddy had saved him from his giant chicken. So he
+      drew Buddy all day, to find me. Drawings vanish. Buddies don't.“
+      Bilder: der fremde Buddy zerrt Finn am Schild DUCK POND vorbei, der Zähler zählt 3-2-1 genau auf den Wörtern,
+      Würfel vor dem Schilf · dahinter der Junge aus Teil 1 (Brille, gestreift) mit Block und Papierknäueln · daneben
+      der echte Buddy ohne Zähler · Sprung in Finns Arme · Skizzenbuch voller krakeliger Buddys, jeder etwas besser ·
+      Rückblick: die Ärmel-Szene aus Teil 2, Halsbänder leuchten · Rückblick: Buddy jagt das Riesenhuhn vom Jungen weg ·
+      der Junge vor Finns Plakat (auf den Abreißzetteln nur „Finn“), zeichnet, Buddy sitzt Modell, Boten flitzen los ·
+      die letzte Zeichnung zerplatzt, beide lachen · Schlussbild auf dem Steg, die Würfel funkeln wie Glühwürmchen.
+    - **Wendung (Regel 13):** Die „schrecklichen“ Hunde-Zeichnungen aus Teil 2 waren alle Buddy. Buddy hatte den
+      Jungen vor seinem Riesenhuhn gerettet (darum stand das Gartentor offen) und blieb bei ihm am Teich; der Junge
+      wusste nicht, wo Buddy wohnt, und zeichnete ihn den ganzen Tag als Boten zu Finn – bis einer perfekt war (der
+      fremde Buddy am Ende von Teil 2). Finn hatte die Boten weggeschoben, weil sie so schlecht gezeichnet waren.
+      **Hinweise vorher:** Teil 2 S06 (rote Halsbänder, Goldmarken, sie zerren Finn mit), S02 („Buddy's nose“), S10
+      (jemand anderes zeichnet Buddy); Teil 1: der Junge ohne Talent und sein Riesenhuhn, das offene Tor, die
+      Abreißzettel mit nur „Finn“. Die Pointe dreht den Hook um: „Drawings vanish. Buddies don't.“
+    - **Neu für die Maschine (013_*):** Figur „kritzelhund“ (krakeliger Buddy in Stufen von schlecht bis fast
+      perfekt), Skizzenbuch-Bilder „buddy_krakelig“ und „buddy_besser“, Ärmel-Zerren für Welpen. Alles andere gibt es
+      schon (zeichnung_lebt, countdown, wuerfel_zerfall, in_die_arme, jagen, Riesenhuhn, der Junge aus Teil 1, Park
+      mit Schilf und Steg).
   - **Vorbilder:** Zeichnungen, die echt werden, gibt es oft: „Harold and the Purple Crayon“ (Crockett Johnson,
     1955), das chinesische Märchen vom Zauberpinsel des Ma Liang, „ChalkZone“ (Nickelodeon) und „Journey“ (Aaron
     Becker, 2013 – ein Mädchen zeichnet mit rotem Stift eine Tür). Die 60-Sekunden-Regel mit rotem Countdown, die
     Pizza, das Riesenhuhn und der verschwundene Hund kommen aus dem Prompt (Format „In this town …“,
-    `gehirn/trends.md`).
+    `gehirn/trends.md`). Teile 2 und 3 geprüft (23.12.2026): keine Tür in eine andere Welt, kein gefangener Vogel
+    (Journey), kein Weg und Mond (Harold), kein gieriger Herrscher, kein Gold, kein Meer (Ma Liang), keine Welt der
+    ausradierten Zeichnungen (ChalkZone). Am nächsten ist das Ende von „Journey“ (ein Vogel führt das Mädchen zu einem
+    Jungen mit lila Stift) – bei uns sind die Boten misslungene Bilder des verlorenen Hundes selbst, und die Wendung
+    ist, dass Finn sie wegen ihres Aussehens nicht ernst nahm. Websuche („boy draws lost dog, drawing comes alive“):
+    nur „Trouble with Mister“ (ein gemalter Hund wird echt, keine Suche) und „Doodleday“ (Ross Collins) – keine
+    Geschichte mit Boten-Zeichnungen. SpongeBobs „DoodleBob“ (böses Gekritzel-Double) ist anders: unsere
+    Krakel-Hunde sind lieb und wollen helfen.
 
 ## Reserve (noch nicht ausgearbeitet, ohne Haken)
 
