@@ -112,6 +112,12 @@ NAMEN = {
     "schnurren": "zufriedenes, tiefes Schnurren – einmal ein, einmal aus",
     "bellen": "kleiner Hund bellt freundlich – „Wuff, wuff!“",
     "knusper": "Biss in etwas Knackiges (Gurke, Apfel, Keks) – ein heller Knack und kurzes Kauen",
+    "bonk": "Bonk! – hohler Holzstock auf den Kopf (Comic)",
+    "bumm": "tiefer, satter Bumm mit langem Nachhall – die Pointe sitzt",
+    "fehler": "Fehlermeldung – zwei kurze, runde Töne abwärts („da-dung“)",
+    "gong": "großer Tempelgong – warm und langsam aufblühend",
+    "affe": "kleiner Affe ruft – „Uh-uh-ah-AH!“ (lustig)",
+    "bruellen": "Riese brüllt – tiefes, raues „Roaar!“ (kinderfreundlich)",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
@@ -121,7 +127,7 @@ EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
 # Klänge mit festen Tönen: Varianten verstimmen sie höchstens um ±6 Cent (passt weiter zur Musik)
 MUSIKALISCH = frozenset({"pling", "muenze", "glitzer", "schimmer", "magie", "noten", "regenbogen", "tada",
-                         "schweben", "aufladen", "uhrschlag"})
+                         "schweben", "aufladen", "uhrschlag", "gong", "fehler"})
 
 __all__ = ["EINZEL", "MUSIKALISCH", "NAMEN", "RATE", "SPITZE_DB", "TEPPICHE", "erzeuge",
            "erzeuge_teppich", "lautheit", "schreibe_wav", "treffpunkt", "zeichne_bild"]
@@ -1662,6 +1668,116 @@ def _bellen(k):
         _lege(y, wuff + 0.30 * tupf, t0, 0.10 * k.seite * (1 if t0 else -1), laut)
     k.treff = 0.03
     return _hall(y, 0.35, 0.09, hell=0.35, samen=50)
+
+
+@_rezept("bonk")
+def _bonk(k):
+    # Bambusstock trifft Kopf (dazugekommen am 23.12.2026 für die Serie 093): hohler Holzklang aus drei Teiltönen
+    # (Grundton rutscht in 25 ms von 560 auf 430 Hz; ×2,31 und ×3,9 klingen schneller ab), vorn ein trockener Klick,
+    # darunter ein kleiner Körper um 190 Hz; winziger Raum. Kurz, komisch, tut niemandem weh.
+    t = _t(0.42)
+    z = k.zeit
+    ph = _phase(430.0 * k.ton * (1.0 + 0.30 * np.exp(-t / 0.012)))
+    y = (np.sin(ph) * np.exp(-t / (0.062 * z)) + 0.42 * np.sin(2.31 * ph) * np.exp(-t / (0.030 * z))
+         + 0.16 * np.sin(3.9 * ph) * np.exp(-t / 0.014)) * _rampe(t / 0.0007)
+    y += 0.35 * np.sin(2 * np.pi * 190.0 * k.ton * t) * np.exp(-t / 0.045) * _rampe(t / 0.002)
+    klick = _klick(k.rng, 1200.0, 5000.0)
+    y[:len(klick)] += 0.22 * klick
+    return _hall(y * _aus(t, 0.34, 0.08), 0.35, 0.10, hell=0.45, samen=61)
+
+
+@_rezept("bumm")
+def _bumm(k):
+    # Der tiefe „Bumm“ für Pointen (dazugekommen am 23.12.2026, eigenes Rezept): Sinus fällt in 90 ms von 118 auf 49 Hz
+    # und schwingt lange nach (Abklingen 0,42 s), leicht gesättigt – die Obertöne 100–250 Hz tragen ihn auf dem Handy;
+    # vorn ein dumpfer Schlag (Rauschen um 260 Hz, 30 ms); großer, dunkler Hall.
+    rng = k.rng
+    t = _t(1.9)
+    ph = _phase(k.ton * (49.0 + 69.0 * np.exp(-t / 0.04)))
+    koerper = _rund(1.5 * np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.22 * np.sin(3 * ph), 1.8) * _rampe(t / 0.002) * np.exp(-t / (0.42 * k.zeit)) * _aus(t, 1.4, 0.45)
+    schlag = _filter(rng.standard_normal(len(t)) * np.exp(-t / 0.03) * _rampe(t / 0.001), ("bp", 260.0, 0.6), ("tp", 1200.0))
+    return _hall(koerper + 0.55 * _norm(schlag), 2.0, 0.28, hell=0.12, samen=62)
+
+
+@_rezept("fehler")
+def _fehler(k):
+    # Freundliche Fehlermeldung (dazugekommen am 23.12.2026, eigenes Motiv – nicht der Ton eines bekannten Programms):
+    # zwei runde Marimba-Töne abwärts, A4 kurz, dann D4 mit Nachklang (Obertöne 1 / 3,9), 0,13 s auseinander.
+    y = np.zeros(_n(0.95))
+    for i, (m, laut, tau) in enumerate(((69, 0.85, 0.11), (62, 1.0, 0.24))):
+        n = _glocke(_hz(m) * k.ton, 0.6, [(1, 1.0, tau * k.zeit), (2, 0.16, 0.07), (3.9, 0.20, 0.035)], anschlag=0.0015)
+        a = int(i * 0.13 * k.zeit * RATE)
+        y[a:a + len(n)] += laut * n[:len(y) - a]
+    return _hall(y, 0.5, 0.12, hell=0.4, samen=63)
+
+
+@_rezept("gong")
+def _gong(k):
+    # Großer Tempelgong (dazugekommen am 23.12.2026 für die Sagen-Serien): unharmonische Teiltöne über 98 Hz, die paarweise
+    # leicht schweben; die hohen blühen erst nach 60–120 ms auf (so klingt Metallblech) und verschwinden zuerst; weicher
+    # Schlägel; großer, dunkler Hall.
+    t = _t(2.4)
+    f0 = _hz(43) * k.ton
+    y = np.zeros(len(t))
+    for r, a, tau, auf in ((1.0, 0.8, 1.1, 0.004), (1.48, 0.7, 0.95, 0.012), (2.02, 0.75, 0.85, 0.02), (2.62, 0.6, 0.7, 0.05),
+                           (3.17, 0.45, 0.55, 0.08), (4.2, 0.35, 0.42, 0.10), (5.43, 0.22, 0.3, 0.12), (6.9, 0.12, 0.2, 0.12)):
+        for s in (-0.0016, 0.0016):
+            y += 0.5 * a * np.sin(2 * np.pi * f0 * r * (1 + s) * t + k.rng.uniform(0, 6.28)) * _rampe(t / auf) * np.exp(-t / (tau * k.zeit))
+    weich = _filter(k.rng.standard_normal(len(t)) * np.exp(-t / 0.02) * _rampe(t / 0.002), ("bp", 420.0, 0.7), ("tp", 1500.0))
+    return _hall((y + 0.25 * _norm(weich)) * _aus(t, 1.8, 0.55), 1.8, 0.22, hell=0.25, samen=64)
+
+
+@_rezept("affe")
+def _affe(k):
+    # Kleiner Affe ruft „Uh-uh-ah-AH!“ (dazugekommen am 23.12.2026 für die Serie 093): vier kurze, obertonreiche Rufe
+    # (Teiltöne 1/r^0,9), jeder ein Tick höher (360 → 600 Hz) und lauter; der Mund geht von „u“ (360/820 Hz) zu „a“
+    # (820/1350 Hz) auf; dazwischen ein Hauch Luft. Kleiner Raum – frech, nie schrill (nichts über 5 kHz).
+    rng = k.rng
+    z = k.zeit
+    rufe = [(0.0, 0.10, 360.0, 0.0, 0.6), (0.16 * z, 0.10, 395.0, 0.15, 0.7), (0.32 * z, 0.13, 480.0, 0.8, 0.9), (0.51 * z, 0.21, 590.0, 1.0, 1.0)]
+    y = np.zeros((_n(rufe[-1][0] + 0.21 + 0.25), 2))
+    for i, (t0, lang, f, offen, laut) in enumerate(rufe):
+        t = _t(lang)
+        u = t / lang
+        f0 = f * k.ton * (0.82 + 0.26 * np.sin(np.pi * np.clip(u * 0.95 + 0.08, 0, 1))) * (1 + 0.012 * np.sin(2 * np.pi * 37.0 * t + rng.uniform(0, 6.28)))
+        auf = offen * _rampe(np.clip(u / 0.4, 0, 1))
+        f1, f2 = 360.0 + 460.0 * auf, 820.0 + 530.0 * auf
+
+        def gewicht(r, fr, f1=f1, f2=f2):
+            return r ** -0.9 * (_band(fr, f1, 0.32) + 0.6 * _band(fr, f2, 0.26) + 0.10 * _band(fr, 2600.0, 0.25))
+        ruf = _norm(_harmonisch(f0, gewicht, grenze=5000.0) * _rampe(t / 0.012) * _aus(t, lang - 0.045, 0.045))
+        hauch = _filter(rng.standard_normal(len(t)), ("bp", 1100.0, 0.7), ("tp", 3000.0), nachlauf=0.0)[:len(t)]
+        ruf = ruf + 0.10 * _norm(hauch) * _rampe(t / 0.01) * _aus(t, lang - 0.04, 0.04)
+        _lege(y, ruf, t0, 0.12 * k.seite * (-1) ** i, laut)
+    k.treff = 0.02
+    return _hall(y, 0.4, 0.10, hell=0.35, samen=65)
+
+
+@_rezept("bruellen")
+def _bruellen(k):
+    # Ein Riese brüllt (dazugekommen am 23.12.2026 für die Serie 094): „Roaar!“ – drei leicht verstimmte, obertonreiche
+    # Stimmen (die drei Gesichter), Grundton 92 → 138 → 84 Hz, rau durch 27-Hz-Zittern; der Mund geht von „o“ (430/820 Hz)
+    # zu „a“ (720/1180 Hz) auf und wieder zu; dazu Luft um 700 Hz. Weich gesättigt, über 4 kHz nichts – groß, nicht gruselig.
+    rng = k.rng
+    d = 1.35 * k.zeit
+    t = _t(d)
+    u = t / d
+    linie = np.where(u < 0.3, 92.0 + 46.0 * _rampe(u / 0.3), 138.0 - 54.0 * _rampe((u - 0.3) / 0.7))
+    auf = _rampe(np.clip(u / 0.25, 0, 1)) * _rampe(np.clip((1 - u) / 0.45, 0, 1))
+    f1, f2 = 430.0 + 290.0 * auf, 820.0 + 360.0 * auf
+
+    def gewicht(r, fr, f1=f1, f2=f2):
+        return r ** -0.55 * (_band(fr, f1, 0.42) + 0.7 * _band(fr, f2, 0.34) + 0.16 * _band(fr, 2300.0, 0.3))
+    y = np.zeros((len(t), 2))
+    for i, (v, pan) in enumerate(((1.0, 0.0), (1.19, -0.35), (0.84, 0.35))):
+        rau = 1.0 + 0.035 * np.sin(2 * np.pi * (27.0 + 3.0 * i) * t + rng.uniform(0, 6.28))
+        s = _norm(_harmonisch(linie * v * k.ton * rau, gewicht, grenze=4000.0)) * (1.0 + 0.28 * np.sin(2 * np.pi * (25.0 + 2 * i) * t))
+        y += _pan(s * (1.0 if i == 0 else 0.55), pan)
+    luft = _norm(_filter(rng.standard_normal(len(t)), ("bp", 700.0, 0.5), ("tp", 2500.0), nachlauf=0.0)[:len(t)])
+    y = _rund(0.8 * y + 0.14 * luft[:, None], 1.6)
+    y *= (_rampe(t / 0.06) * _aus(t, d - 0.5, 0.5))[:, None]
+    k.treff = 0.05
+    return _hall(y, 1.2, 0.18, hell=0.25, samen=66)
 
 
 @_rezept("knusper")

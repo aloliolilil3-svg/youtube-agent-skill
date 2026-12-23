@@ -14,7 +14,7 @@ registriereEffekt({
   erzeuge(ctx, o) {
     const { THREE } = ctx, g = new THREE.Group(), T = [], zyl = new THREE.CylinderGeometry(1, 1, 1, 12, 1, true); zyl.translate(0, 0.5, 0);
     const f = new THREE.Color(o.farbe);
-    for (const s of [-1, 1]) for (const [d, op, w] of [[1, 1, 0.85], [2.3, 0.45, 0.25], [4.6, 0.16, 0]]) { const c = f.clone().lerp(new THREE.Color('#ffffff'), w).multiplyScalar(w > 0.5 ? 2.2 : 1.5); const m = new THREE.Mesh(zyl, new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: op, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, side: THREE.DoubleSide })); m.frustumCulled = false; m.userData.keine_verdeckung = true; g.add(m); T.push({ m, s, d, op }); }
+    for (const s of [-1, 1]) for (const [d, op, w] of [[1, 1, 0.85], [1.9, 0.42, 0.25], [3.1, 0.15, 0]]) { const c = f.clone().lerp(new THREE.Color('#ffffff'), w).multiplyScalar(w > 0.5 ? 2.2 : 1.5); const m = new THREE.Mesh(zyl, new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: op, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, side: THREE.DoubleSide })); m.frustumCulled = false; m.userData.keine_verdeckung = true; g.add(m); T.push({ m, s, d, op }); }
     const V = () => new THREE.Vector3(), inv = new THREE.Matrix4(), hoch = new THREE.Vector3(0, 1, 0), q = new THREE.Quaternion();
     return { objekt: g, update(l, info) {
       const z = info.ziel(o.zu); g.updateWorldMatrix(true, false); inv.copy(g.matrixWorld).invert(); const e = z ? z.applyMatrix4(inv) : V().set(0, 10, 0), L = e.length() || 1, dir = e.clone().divideScalar(L);

@@ -97,7 +97,7 @@ registriereEffekt({
     const { THREE } = ctx, CB = 1024, CH = HOEHE[o.stil];
     const c = document.createElement('canvas'); c.width = CB; c.height = CH; const x = c.getContext('2d');
     const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
-    const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false, fog: false, toneMapped: false }); mat.color.setScalar(0.94);
+    const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false, fog: false, toneMapped: false }); mat.color.setScalar(1.18);
     const m = new THREE.Mesh(new THREE.PlaneGeometry(1, CH / CB), mat); m.renderOrder = 9000; m.frustumCulled = false; m.userData.keine_verdeckung = true;
     const g = new THREE.Group(); g.add(m); let gemalt = null;
     const inv = new THREE.Matrix4(), q = new THREE.Quaternion(), v = new THREE.Vector3(), z = new THREE.Quaternion(), achse = new THREE.Vector3(0, 0, 1);

@@ -87,7 +87,7 @@ registriereOrt({
     for (const [x, y, z] of [[-3.6, 4.2, -2.6], [3.6, 4.2, -2.6], [-4.6, 3.7, 1.6], [4.6, 3.7, 1.6], [-1.9, 4.9, 0.6], [1.9, 4.9, 0.6]]) { const l = rotlaterne(ctx, 1.15, '#ffb43a'); l.position.set(x, y, z); g.add(l); g.add(keineVerdeckung(bau.kiste(0.03, 7.6 - y, 0.03, '#4a3a34', { pos: [x, (7.6 + y) / 2 + 0.2, z] }))); }
     // Strohlager
     const S = []; for (let i = 0; i < 40; i++) S.push({ pos: [3.6 + (r() - 0.5) * 1.9, 0.05 + r() * 0.14, 1.0 + (r() - 0.5) * 1.2], s: [0.6, 0.045, 0.05], rot: [0, r() * 180, (r() - 0.5) * 14], farbe: pick(r, ['#e8c66a', '#d8b455', '#f0d484']) }); g.add(wuerfel(ctx, S, { frei: true }));
-    punktlicht(ctx, g, [0, 4.4, 0.4], { farbe: '#ffc983', basis: 10, weite: 15, abfall: 1.6 }); punktlicht(ctx, g, [0, 2.6, -5.6], { farbe: '#7fd6ff', basis: 9, weite: 10, abfall: 1.7 });
+    punktlicht(ctx, g, [0, 3.3, 2.6], { farbe: '#ffc983', basis: 8, weite: 15, abfall: 1.6 }); punktlicht(ctx, g, [0, 2.6, -5.6], { farbe: '#7fd6ff', basis: 9, weite: 10, abfall: 1.7 });
     return g;
   },
 });

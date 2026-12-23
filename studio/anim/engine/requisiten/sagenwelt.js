@@ -18,7 +18,7 @@ registriereRequisit({
     const { THREE, bau, zufall: r } = ctx, g = new THREE.Group(), T = [], H = 1.7, S = 11, L = [];
     const rad = (y) => { const u = y / H; return 0.62 * Math.sqrt(Math.max(0.02, 1 - Math.pow((u - 0.4) / (u < 0.4 ? 0.44 : 0.64), 2))); };
     const kern = bau.kugel(0.5, o.glut, { ikosaeder: false, leuchten: 1.6, leucht_farbe: o.glut }); kern.position.y = H * 0.45; kern.castShadow = false; g.add(kern);
-    for (let j = 0; j < S; j++) { const y = 0.075 + (j * (H - 0.12)) / S, R = rad(y + 0.02), n = Math.max(3, Math.round((2 * PI * R) / 0.3)), q = 0.36 + 0.02 * j, dy = Math.min(0.32, Math.max(-0.9, (0.4 - y / H) * 1.1)); for (let i = 0; i < n; i++) { const a = (i / n) * 2 * PI + j * 0.44; T.push({ x: Math.sin(a) * (R - 0.08), y, z: Math.cos(a) * (R - 0.08), a, k: dy, s: [((2 * PI * R) / n) * 1.12, (H / S) * 1.2, 0.2], v: [Math.sin(a) * (1.3 + r()), 1.1 + r() * 1.6 + y * 0.7, Math.cos(a) * (1.3 + r())], d: [r() * 7 - 3.5, r() * 7 - 3.5] }); L.push({ pos: [0, 0, 0], s: 1, farbe: hellig(o.farbe, (r() - 0.5) * 0.13) }); } void q; }
+    for (let j = 0; j < S; j++) { const y = 0.075 + (j * (H - 0.12)) / S, R = rad(y + 0.02), n = Math.max(3, Math.round((2 * PI * R) / 0.3)), q = 0.36 + 0.02 * j, dy = Math.min(0.32, Math.max(-0.9, (0.4 - y / H) * 1.1)); for (let i = 0; i < n; i++) { const a = (i / n) * 2 * PI + j * 0.44; T.push({ x: Math.sin(a) * (R - 0.08), y, z: Math.cos(a) * (R - 0.08), a, k: dy, s: [((2 * PI * R) / n) * 1.12, (H / S) * 1.2, 0.2], v: [Math.sin(a) * (1.9 + r() * 1.4), 1.1 + r() * 1.6 + y * 0.7, Math.cos(a) * (Math.cos(a) > 0 ? 0.35 : 1.6)], d: [r() * 7 - 3.5, r() * 7 - 3.5] }); L.push({ pos: [0, 0, 0], s: 1, farbe: hellig(o.farbe, (r() - 0.5) * 0.13) }); } void q; }
     const m = instanzen(ctx, bau.kiste(1, 1, 1, '#ffffff', { rund: 0.16 }).geometry, bau.material('#ffffff', { rau: 0.95 }), L, { farben: true }); g.add(m);
     const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(0, 0, 0, 'YXZ'), P = new THREE.Vector3(), Sk = new THREE.Vector3();
     // Risse: glühende Zickzack-Linien vorn auf der Schale
@@ -60,15 +60,15 @@ registriereRequisit({
   name: 'goldstab', aliase: ['golden_staff', 'wunschstab'],
   beschreibung: 'Zauberstab des Affenkönigs: dunkelroter Schaft, dicke goldene Enden mit Ringen (Länge 2 m bei „laenge“ 2). In der Hand steht er neben dem Körper und neigt sich mit dem Arm. Effekt „oeffnen“ lässt ihn von „klein“ auf volle Größe wachsen; „gluehen“ = leuchtet golden.',
   groesse: 2, griff: 'hand', halte_versatz: [0, -0.45, 0.06], halte_aussen: 0.1,
-  parameter: { laenge: Z(0.05, 40, 2, 'Länge (m)'), dicke: Z(0.3, 6, 1, 'Dicke (1 = normal)'), farbe: F('#7a1a1e', 'Schaft'), gluehen: Z(0, 3, 0.12, 'Leuchten'), klein: Z(0.02, 1, 1, 'Größe im Grundzustand für „oeffnen“ (1 = gleich voll)'), neigen: Z(0, 1, 0.9, 'wie stark er dem Arm folgt') },
+  parameter: { laenge: Z(0.05, 40, 2, 'Länge (m)'), dicke: Z(0.3, 6, 1, 'Dicke (1 = normal)'), farbe: F('#7a1a1e', 'Schaft'), gluehen: Z(0, 3, 0.12, 'Leuchten'), klein: Z(0.02, 1, 1, 'Größe im Grundzustand für „oeffnen“ (1 = gleich voll)'), neigen: Z(0, 1, 0.9, 'wie stark er dem Arm folgt'), wirbel: Z(0, 12, 0, 'Runden pro Sekunde um die Mitte (0 = steht still)') },
   baue(ctx, o) {
     const { THREE, bau } = ctx, g = new THREE.Group(), q = new THREE.Group(), L = o.laenge, d = 0.036 * o.dicke, e = Math.min(0.26 * o.dicke, L * 0.17), gold = { metall: 0.45, rau: 0.3, leuchten: o.gluehen, leucht_farbe: '#ffb52a', segmente: 14 };
     q.add(leg(bau.zylinder(d, d, L * 0.98, o.farbe, { segmente: 14, rau: 0.35, leuchten: o.gluehen * 0.7, leucht_farbe: '#ff7a2a' }), 0, L / 2, 0));
     for (const s of [0, 1]) { const y = s ? L - e / 2 : e / 2; q.add(leg(bau.zylinder(d * 1.5, d * 1.5, e, '#ffc031', gold), 0, y, 0)); for (const k of [-0.5, 0.5]) q.add(leg(bau.zylinder(d * 1.85, d * 1.85, d * 0.9, '#ffd766', gold), 0, y + k * e * 0.92, 0)); }
     for (const u of [0.36, 0.64]) q.add(leg(bau.zylinder(d * 1.18, d * 1.18, d * 1.4, '#ffc031', gold), 0, L * u, 0));
-    g.add(q); g.userData.folgt_hand = o.neigen; g.userData.offen_standard = o.klein >= 0.999 ? 1 : 0; g.userData.oeffnen = (k) => { const s = o.klein + (1 - o.klein) * k; q.scale.setScalar(Math.max(0.01, s)); }; return g;
+    g.add(q); g.userData.wirbel = o.wirbel; g.userData.laenge = L; g.userData.folgt_hand = o.neigen; g.userData.offen_standard = o.klein >= 0.999 ? 1 : 0; g.userData.oeffnen = (k) => { const s = o.klein + (1 - o.klein) * k; q.scale.setScalar(Math.max(0.01, s)); }; return g;
   },
-  animiere: grundzustand,
+  animiere(obj, t) { grundzustand(obj, t); const { wirbel, laenge: L } = obj.userData; if (wirbel > 0) { const w = 2 * PI * wirbel * t; obj.children[0].rotation.z = w; obj.children[0].position.set(Math.sin(w) * L / 2, L / 2 - Math.cos(w) * L / 2, 0); } },
 });
 
 // ---------------------------------------------------------------- Sonnenball, Mondball
@@ -174,4 +174,16 @@ registriereRequisit({
   name: 'floss', aliase: ['raft'], beschreibung: 'Kleines Holzfloß mit Mast und geflicktem Segel (2 m), schaukelt auf den Wellen.', groesse: 2.2, griff: 'beide', parameter: { segel: F('#ffe9c2', 'Segel') },
   baue(ctx, o) { const { THREE, bau, zufall: r } = ctx, g = new THREE.Group(), q = new THREE.Group(); for (let i = 0; i < 6; i++) q.add(leg(bau.zylinder(0.14, 0.14, 2.3 + (i % 2) * 0.2, hellig('#a5713f', (r() - 0.5) * 0.14), { segmente: 10, rau: 0.95 }), (i - 2.5) * 0.29, 0, 0, PI / 2)); for (const z of [-0.7, 0.7]) q.add(leg(bau.kiste(1.8, 0.09, 0.16, '#7c5230', { rund: 0.02 }), 0, 0.14, z)); q.add(leg(bau.zylinder(0.055, 0.065, 2.6, '#7c5230', { segmente: 10 }), 0, 1.4, -0.55), leg(bau.kiste(1.5, 1.35, 0.05, o.segel, { rund: 0.02, rau: 1 }), 0, 1.85, -0.44, 0.06), leg(bau.kiste(0.42, 0.36, 0.06, '#d9574a', { rund: 0.02 }), 0.38, 1.6, -0.42, 0.06, 0, 0.12)); g.add(q); g.userData.q = q; return g; },
   animiere(g, t) { g.userData.q.rotation.set(0.05 * Math.sin(t * 1.7), 0, 0.07 * Math.sin(t * 1.25 + 0.6)); g.userData.q.position.y = 0.07 * Math.sin(t * 1.9); },
+});
+
+registriereRequisit({
+  name: 'klopfstock', aliase: ['bonk_stick', 'bambusstock'],
+  beschreibung: 'Kurzer Bambusstock zum Kopfklopfen („BONK“): in der Hand steht er neben dem Körper und schwingt mit dem Arm mit (Aktion „hau_drauf“).',
+  groesse: 1, griff: 'hand', halte_versatz: [0, 0.12, 0.05], halte_aussen: 0.05,
+  parameter: { laenge: Z(0.2, 4, 0.95, 'Länge (m)'), dicke: Z(0.3, 5, 1, 'Dicke'), farbe: F('#c9a24a', 'Bambus') },
+  baue(ctx, o) {
+    const { THREE, bau } = ctx, g = new THREE.Group(), d = 0.036 * o.dicke, L = o.laenge;
+    g.add(leg(bau.zylinder(d, d * 0.9, L, o.farbe, { segmente: 12, rau: 0.6 }), 0, L / 2, 0)); for (let i = 0; i <= 4; i++) g.add(leg(bau.zylinder(d * 1.22, d * 1.22, d * 0.55, '#a07a2e', { segmente: 12, rau: 0.6 }), 0, 0.02 + (L - 0.04) * i / 4, 0));
+    g.userData.folgt_hand = 1; return g;
+  },
 });

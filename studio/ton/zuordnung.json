@@ -60,13 +60,19 @@
     "kratzen": {"vorlauf": 0.02, "laenge": 0.73, "beschreibung": "Kratzen/Schrubben: drei kurze Bürstenstriche hin und her (dazu seit 23.12.2026, Film 076: der Mond am Schornstein)"},
     "schnurren": {"vorlauf": 0.05, "laenge": 2.05, "ausklang": 1.0, "pause": 2.2, "beschreibung": "zufriedenes, tiefes Schnurren: einmal ein, einmal aus (dazu seit 23.12.2026, Film 076: der gekratzte Mond)"},
     "bellen": {"vorlauf": 0.03, "laenge": 0.6, "beschreibung": "kleiner Hund bellt freundlich „Wuff, wuff!“ (dazu seit 23.12.2026)"},
-    "knusper": {"vorlauf": 0.0, "laenge": 0.55, "beschreibung": "Biss in etwas Knackiges: heller Knack, dann einmal Kauen (dazu seit 23.12.2026, Film 085: die Gurke)"}
+    "knusper": {"vorlauf": 0.0, "laenge": 0.55, "beschreibung": "Biss in etwas Knackiges: heller Knack, dann einmal Kauen (dazu seit 23.12.2026, Film 085: die Gurke)"},
+    "bonk": {"vorlauf": 0.0, "laenge": 0.35, "beschreibung": "Bonk! hohler Stock auf den Kopf (dazu seit 23.12.2026, Serie 093)"},
+    "bumm": {"vorlauf": 0.0, "laenge": 2.0, "ausklang": 1.0, "pause": 2.5, "beschreibung": "tiefer Bumm mit langem Nachhall für Pointen (dazu seit 23.12.2026)"},
+    "fehler": {"vorlauf": 0.0, "laenge": 0.6, "beschreibung": "Fehlermeldung: zwei runde Töne abwärts (dazu seit 23.12.2026, Meme-Fenster)"},
+    "gong": {"vorlauf": 0.0, "laenge": 2.5, "ausklang": 1.6, "pause": 3.0, "beschreibung": "großer Tempelgong (dazu seit 23.12.2026, Sagen-Serien)"},
+    "affe": {"vorlauf": 0.02, "laenge": 0.9, "beschreibung": "kleiner Affe ruft „Uh-uh-ah-AH!“ (dazu seit 23.12.2026, Serie 093)"},
+    "bruellen": {"vorlauf": 0.05, "laenge": 1.7, "ausklang": 1.0, "pause": 1.5, "beschreibung": "Riese brüllt „Roaar!“, kinderfreundlich (dazu seit 23.12.2026, Serie 094)"}
   },
   "teppiche": ["regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"],
   "stimmungen": ["froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"],
   "wichtigkeit": [
-    "knall", "platsch", "scheppern", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
-    "plopp", "gackern", "schnauben", "bellen", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "uhrschlag", "klirr",
+    "knall", "bonk", "bumm", "bruellen", "platsch", "scheppern", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
+    "gong", "affe", "fehler", "plopp", "gackern", "schnauben", "bellen", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "uhrschlag", "klirr",
     "noten", "papier", "kratzen", "knusper", "schnurren", "tuer", "ticken", "pling", "trippeln", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch",
     "glitzer", "kaelte", "schimmer", "schweben", "wind", "wusch_lang", "wusch"
   ],
@@ -121,11 +127,22 @@
     "muenzen": {"geraeusch": "muenze", "staerke": 0.5, "spielraum": 0.4},
     "noten": {"geraeusch": "noten", "staerke": 0.45, "spielraum": 0.6},
     "oeffnen": [
+      {"wenn": {"requisit_typ": ["steinei", "mondball"]}, "geraeusch": "stein", "staerke": 0.65, "spielraum": 0.3, "vorrang": 1, "hinweis": "Stein-Ei oder Mond bekommt Risse (093/094)"},
+      {"wenn": {"requisit_typ": ["goldstab"]}, "geraeusch": "blitz_zing", "staerke": 0.6, "spielraum": 0.2, "vorrang": 1, "hinweis": "der goldene Stab wächst (093)"},
+      {"wenn": {"requisit_typ": ["wasserfall"]}, "geraeusch": "platsch", "staerke": 0.5, "spielraum": 0.3, "hinweis": "der Wasserfall teilt sich (093)"},
       {"wenn": {"requisit_typ": ["auspack_geschenk", "geschenk"]}, "geraeusch": "papier", "staerke": 0.5, "spielraum": 0.6, "vorrang": 1, "hinweis": "Geschenk packt sich aus (011)"},
       {"wenn": {"requisit_typ": ["roter_brief"]}, "geraeusch": "papier", "staerke": 0.5, "spielraum": 0.4, "vorrang": 1, "hinweis": "der rote Brief der Götter geht auf (081)"},
-      {"wenn": {"requisit_typ": {"nicht": ["auspack_geschenk", "geschenk", "roter_brief", "goetterhand", "waldbaum"]}}, "geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2, "hinweis": "die Götterhand wechselt die Haltung ohne Geräusch (das Licht dazu klingt); ein nachwachsender waldbaum bleibt still (081 Teil 2: Ton in der Korrektur-Datei)"}
+      {"wenn": {"requisit_typ": {"nicht": ["auspack_geschenk", "geschenk", "roter_brief", "goetterhand", "waldbaum", "steinei", "goldstab", "wasserfall", "mondball", "sonnenball"]}}, "geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2, "hinweis": "die Götterhand wechselt die Haltung ohne Geräusch (das Licht dazu klingt); ein nachwachsender waldbaum bleibt still (081 Teil 2: Ton in der Korrektur-Datei)"}
     ],
     "platsch": {"geraeusch": "platsch", "staerke": 0.6},
+    "laserblick": {"geraeusch": "strahl", "staerke": 0.7, "vorrang": 1},
+    "meme": [
+      {"wenn": {"stil": "label"}, "geraeusch": "plopp", "staerke": 0.4, "spielraum": 0.3, "vorrang": -1},
+      {"wenn": {"stil": "fenster"}, "geraeusch": "fehler", "staerke": 0.6, "spielraum": 0.2, "vorrang": 1, "hinweis": "Fehler-Fenster geht auf"},
+      {"wenn": {"stil": ["erfolg", "quest"]}, "geraeusch": "pling", "staerke": 0.5, "spielraum": 0.3},
+      {"wenn": {"stil": ["zaehler", "balken"]}, "geraeusch": "muenze", "staerke": 0.35, "spielraum": 0.4, "vorrang": -1},
+      {"wenn": {"stil": ["tasten", "chat"]}, "geraeusch": "plopp", "staerke": 0.45, "spielraum": 0.2}
+    ],
     "puff": [
       {"wenn": {"koerper": ["anime_grollo"]}, "geraeusch": "stein", "staerke": 0.5, "hinweis": "Steinwesen pustet/lacht – „lacht wie ein Steinschlag“"},
       {"wenn": {"koerper": {"nicht": ["anime_grollo"]}}, "geraeusch": "puff", "staerke": 0.5}
@@ -224,6 +241,10 @@
     "lichtstrahl": {"geraeusch": "schimmer", "staerke": 0.5, "spielraum": 0.5, "vorrang": 1, "hinweis": "Lichtstrahl vom Himmel (081: roter Brief, Götterhände)"}
   },
   "aktionen": {
+    "hau_drauf": {"geraeusch": "bonk", "staerke": 0.65, "zeit": "anteil:0.45", "vorrang": 1},
+    "stab_wirbeln": {"geraeusch": "wusch_lang", "staerke": 0.45, "spielraum": 0.3},
+    "brust_trommeln": {"geraeusch": "plumps", "staerke": 0.5, "spielraum": 0.2},
+    "sechs_sieben": {"geraeusch": "wackeln", "staerke": 0.35, "spielraum": 0.3},
     "springen": {"geraeusch": "boing", "staerke": 0.55, "zeit": "abheben", "staerke_param": {"param": "hoehe", "bezug": 0.7, "anteil": 0.25}},
     "huepfen_zu": {"geraeusch": "boing", "staerke": 0.4, "zeit": "abheben"},
     "hopsen": {"geraeusch": "wackeln", "staerke": 0.4, "spielraum": 0.3},
