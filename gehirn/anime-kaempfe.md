@@ -7,6 +7,34 @@
 Epische Anime-Kampf-Shorts mit spannenden „Wer gewinnt?“-Duellen, im Stil seiner drei Beispielvideos.
 Herstellung voraussichtlich mit dem KI-Video-Werkzeug **Higgsfield** (zu Hause prüfen).
 
+## Neuer Wunsch (23.12.2026, 19:24–19:32 UTC) – gilt vor allem Älteren
+„Fange langsam auch mit den anime videos an“ · „nehme kämpfer die es gibt … epische fights … solch ähnliche animation will ich und zwar
+wirklich 1080p … karaktäre die berühmt sind“ · „schau welche figuren du sonst noch nehmen kannst … schaue jede kategorie nach und mach es dann“.
+- **So machen wir es:** berühmte Kämpfer aus **alten Sagen und alten Büchern** (gehören niemandem), immer mit **eigenem Aussehen und eigenen
+  Farben**. Keine Figuren aus Serien, Spielen, Filmen – auch nicht leicht verändert. „Never Whistle“ bleibt im Block-Stil.
+- **Gebaut in der eigenen Maschine** (Körper `anime_kaempfer`, Zellschattierung, Tuschelinien, 1080×1920, 30 Bilder/s). Der volle
+  Higgsfield-Zugang kommt später am PC dazu.
+
+| Kategorie | freie Kämpfer |
+|---|---|
+| Götter | Zeus, Odin, Thor, Susanoo, Anubis, Hades, Poseidon, Ryūjin, Fenrir, Cerberus, Wukong, Asura (alte Legende), Ares, Tyr |
+| Anime (alte Vorbilder) | Jiraiya + Riesenkröte, Orochimaru + Schlange, Tsunade + Schnecke (Volkssage, 19. Jh.; Jahreszahl der Quellen uneinig: 1806/07 oder 1839), Raijin, Fujin, Shuten Doji, Momotaro, Benkei, Tamamo-no-Mae |
+| Gaming (alte Vorbilder) | Kratos der griechischen Sage (Kraft-Daimon neben Zeus' Thron, zwingt Hephaistos, Prometheus anzuketten), Medusa, Minotaurus, Walküren |
+| Cartoon | Nussknacker gegen Mausekönig, Captain Hook, Robin Hood, Alice/Herzkönigin. Popeye: nur Fassung 1929 in den USA frei, Name ist Marke → lieber nicht |
+| Grusel | Krampus, Dracula, Frankensteins Monster, Cthulhu (Erzählung von 1928, USA frei; spätere Zusätze anderer Autoren meiden), kopfloser Reiter, El Silbón |
+| Weihnachten | Weihnachtsmann, Krampus, Jack Frost, Nussknacker (nicht: Rudolph, Frosty, Grinch) |
+
+**Reihenfolge:** 1. Krampus gegen Weihnachtsmann (für den 24.12.) · 2. Kratos gegen Asura (beide aus den alten Sagen, Aussehen ganz anders als
+in den Spielen) · 3. Jiraiya gegen Orochimaru (alte Volkssage).
+
+**Quellen:** en.wikipedia.org/wiki/Kratos_(mythology) · theoi.com/Daimon/Kratos.html · en.wikipedia.org/wiki/Jiraiya · en.wikipedia.org/wiki/Tsunade ·
+npr.org/2024/12/26/nx-s1-5231543 (Popeye) · en.wikisource.org/wiki/The_Call_of_Cthulhu · blogs.loc.gov/folklife/2025/12/krampus-origins-and-development-of-a-winter-devil
+
+**Vier Beispielvideos (23.12., nur Format gemessen):** Kampf-Videos schneiden alle **0,5–0,75 s** (111 Schnitte in 56 s, 174 in 129 s), das
+Nachtkampf-Video alle 1,3 s, die ruhige Grusel-Folge alle 4 s. Bausteine: dunkle Nacht + **zwei Energiefarben** (jeder Kämpfer eine), Auge ganz
+nah vor dem Gegenschlag, **ganzer Kampfteil nur in Schwarz-Weiß** (schwarze Leere, weißer Boden), Schmierstreifen bei Schlägen, Spritzer als
+gezeichnete Formen, Einschlag von oben mit Kreisriss, lässiger Block mit einer Hand, am Ende alles riesig (Planet) und dann Stille.
+
 ## Regel: nur eigene Kämpfer
 Berühmte Figuren (z. B. aus Naruto, Dragon Ball, One Piece, Bleach, Hunter x Hunter) gehören den Studios und
 Verlagen. Videos mit ihnen bekommen auf YouTube Urheberrechts-Ansprüche, werden gesperrt oder nicht bezahlt und
