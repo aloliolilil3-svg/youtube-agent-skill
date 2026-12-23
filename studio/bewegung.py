@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prüft Satz für Satz, ob im Bild genug passiert (Regel des Besitzers vom 23.12.2026: in jedem Satz bewegt sich etwas, das zum Satz passt).
 
-    python3 studio/bewegung.py --film FILM.mp4 --zeiten zeiten.json [--drehbuch drehbuch.json] [--alle]
+    python3 studio/bewegung.py --film FILM.mp4 --zeiten zeiten.json [--alle]
 
 Misst im fertigen Film, wie stark sich das Bild von Bild zu Bild ändert (klein gerechnet, in Graustufen) und wie viele Schnitte in einem Satz liegen.
 Zeigt Sätze, in denen kaum etwas passiert, und wie schnell der Anfang losgeht (erste Sekunde). Endet mit 1, wenn etwas zu ruhig ist.

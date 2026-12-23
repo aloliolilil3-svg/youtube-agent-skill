@@ -1607,10 +1607,18 @@
       -0.75,
       0,
       1.9
-     ]
+     ],
+     "bis": "S14~just+0.12"
     }
    ],
    "aktionen": [
+    {
+     "wer": "kind",
+     "was": "winken",
+     "von": "S13-0.08",
+     "dauer": 0.7,
+     "ausdruck": "freude"
+    },
     {
      "wer": "kind",
      "was": "stupsen",
@@ -1630,13 +1638,13 @@
      "von": "S14~just+0.08",
      "dauer": 0.95,
      "an": "sl",
-     "anzahl": 70,
+     "anzahl": 130,
      "farben": [
       "#f1ece0",
       "#ddd3c1",
       "#f0b83c"
      ],
-     "staerke": 1.1,
+     "staerke": 1.5,
      "blitz": false
     },
     {
@@ -1663,7 +1671,7 @@
        2.1
       ],
       "fov": 44,
-      "bewegung": "leicht_ran"
+      "bewegung": "schnell_ran"
      }
     }
    ]

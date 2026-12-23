@@ -42,6 +42,8 @@ Python-Skripte laufen mit `python3 studio/<name>.py`, brauchen nur die Standardb
 | `piper_sprechen.py` | Helfer von `tts.py`, läuft in der eigenen Piper-Umgebung; `--phonemize` zeigt die Aussprache neuer Namen | – |
 | `chatterbox_sprechen.py`, `kokoro_sprechen.py` | Helfer von `tts.py` für die englische Stimme (`"sprache": "en"`, [ENGLISCH.md](ENGLISCH.md)): Chatterbox mit Prüfung jedes Satzes durch eine Spracherkennung, Kokoro als Alternative | eigene Umgebungen in `~/.cache/rryum/` (`tts.py --vorbereiten --sprache en`) |
 | `wortzeiten.py` | misst nach der englischen Stimme, wann jedes Wort beginnt (Spracherkennung), und schreibt es als `"woerter"` in die Zeiten-Datei – Untertitel und Wort-Anker `S03~wort` nehmen dann die echten Zeiten | die englische Stimme (`tts.py --vorbereiten --sprache en`) |
+| `pausen.py` | fügt nach einzelnen Sätzen Stille in die fertige Stimme ein (wortlose Kämpfe, Schreckmomente) und verschiebt Satz- und Wortzeiten mit; erst starten, wenn `wortzeiten.py` fertig ist (`python3 studio/pausen.py ORDNER 23=1.0 61=0.8`) | numpy, ffmpeg |
+| `bewegung.py` | prüft den fertigen Film Satz für Satz: bewegt sich etwas, und ist die erste Sekunde stark genug? (`python3 studio/bewegung.py --film FILM.mp4 --zeiten zeiten.json`; Pflicht vor jeder Übergabe) | ffmpeg |
 | `anim/render.cjs` | Drehbuch → stummer Animationsfilm 1080 × 1920; `--pruefen`, `--vorschau` (Kontaktbogen), `--bild`, `--worker` (`node studio/anim/render.cjs --hilfe`) | Node, Playwright/Chromium (im Container), `npm ci` in `anim/` |
 | `make_video.py` | fertiges Short: Film + Stimme + Ein-Wort-Untertitel (`--film --zeiten --captions wort`), eigener Ton mit `--ton DREHBUCH` (Geräusche; `--musik` nur auf Wunsch) und `VIDEO.ton.json` daneben; auch Gameplay (`--gameplay`) oder Studio-Aufnahme (`--scene`) | ffmpeg; für `--ton` numpy und Node |
 | `anim/toene.cjs` | Drehbuch → Ton-Plan: wann welches eigene Geräusch, Teppiche, Musik-Stimmung (`--liste` zeigt alles mit Quelle); Korrektur-Datei `DREHBUCH.toene.json` | Node |
@@ -119,6 +121,7 @@ python3 studio/tests/test_gehirn.py        # Arbeitsgehirn
 python3 studio/tests/test_obsidian.py      # Obsidian-Ordner
 python3 studio/tests/test_serien.py        # Figuren und Serien
 python3 studio/tests/test_wortzeiten.py    # echte Wortzeiten der englischen Stimme
+python3 studio/tests/test_bewegung.py     # bewegt sich in jedem Satz etwas?
 python3 studio/tests/test_anleitungen.py   # stimmen die Anleitungen mit den Programmen überein?
 (cd studio/anim && npm test)               # Animations-Maschine
 ```

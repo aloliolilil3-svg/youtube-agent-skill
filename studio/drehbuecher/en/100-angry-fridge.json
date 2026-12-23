@@ -6,15 +6,13 @@
  "figuren": {
   "auf": {
    "name": "Fridge",
-   "koerper": "kuehlschrank",
-   "farbe": "#dff3ff",
-   "tuer": 100,
-   "inhalt": "essen"
+   "koerper": "ding_kuehlschrank",
+   "tuer": 112,
+   "wippt": 8
   },
   "zu": {
    "name": "Fridge",
-   "koerper": "kuehlschrank",
-   "farbe": "#dff3ff"
+   "koerper": "ding_kuehlschrank"
   },
   "milch": {
    "name": "Milk",
@@ -79,7 +77,7 @@
   },
   "kid": {
    "name": "You",
-   "koerper": "mensch",
+   "koerper": "lebens_mensch",
    "alter": "teen",
    "groesse": 1.0,
    "haut": "#f0c49c",
@@ -113,7 +111,7 @@
    "ort": {
     "name": "lebens_kueche"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "auf": {
      "pos": [
@@ -197,7 +195,7 @@
    "ort": {
     "name": "lebens_kueche"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "zu": {
      "pos": [
@@ -249,7 +247,7 @@
    "ort": {
     "name": "lebens_kueche"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "auf": {
      "pos": [
@@ -283,13 +281,13 @@
     },
     {
      "id": "kuc",
-     "typ": "kuchen",
+     "typ": "lebens_torte",
      "pos": [
       0.02,
       0.62,
       0.2
      ],
-     "groesse": 0.6
+     "groesse": 0.42
     },
     {
      "id": "bro",
@@ -571,7 +569,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "milch": {
      "pos": [
@@ -656,7 +654,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "cool": {
      "pos": [
@@ -710,7 +708,7 @@
     "name": "lebens_kuehl",
     "teil": "tuer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "ket": {
      "pos": [
@@ -769,7 +767,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "brot": {
      "pos": [
@@ -833,7 +831,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "brot": {
      "pos": [
@@ -879,7 +877,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "opa": {
      "pos": [
@@ -940,7 +938,7 @@
     "stil": "kueche",
     "wandfarbe": "#bfe6dc"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "brot": {
      "pos": [
@@ -999,7 +997,7 @@
     "name": "lebens_kuehl",
     "teil": "gefrier"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "brot": {
      "pos": [
@@ -1056,7 +1054,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "opa": {
      "pos": [
@@ -1114,7 +1112,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "to1": {
      "pos": [
@@ -1184,7 +1182,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "to1": {
      "pos": [
@@ -1332,7 +1330,7 @@
    "ort": {
     "name": "lebens_kueche"
    },
-   "licht": "gruselabend",
+   "licht": "lebens_studio_dunkel",
    "figuren": {
     "zu": {
      "pos": [
@@ -1732,7 +1730,7 @@
    "ort": {
     "name": "lebens_kueche"
    },
-   "licht": "gruselabend",
+   "licht": "lebens_studio_dunkel",
    "figuren": {
     "zu": {
      "pos": [
@@ -1805,7 +1803,7 @@
    "ort": {
     "name": "lebens_kueche"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "zu": {
      "pos": [
@@ -1852,7 +1850,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "cool": {
      "pos": [

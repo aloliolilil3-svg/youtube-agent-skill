@@ -4,7 +4,10 @@ Liest ORDNER/stimme_roh.mp3 + zeiten_roh.json (beim ersten Mal aus stimme.mp3/ze
 import json, pathlib, shutil, subprocess, sys
 import numpy as np
 R = 48000
+if len(sys.argv) < 3 or sys.argv[1] in ('-h', '--help'):
+    print(__doc__); sys.exit(0 if '-h' in sys.argv or '--help' in sys.argv else 2)
 o = pathlib.Path(sys.argv[1]); p = {int(a.split('=')[0]): float(a.split('=')[1]) for a in sys.argv[2:]}
+if 'woerter' not in json.loads((o / 'zeiten.json').read_text(encoding='utf-8'))['saetze'][0]: sys.exit('noch keine Wortzeiten – erst wortzeiten.py zu Ende laufen lassen')
 for a, b in (('stimme.mp3', 'stimme_roh.mp3'), ('zeiten.json', 'zeiten_roh.json')):
     if not (o / b).exists(): shutil.copy2(o / a, o / b)
 roh = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(o / 'stimme_roh.mp3'), '-ac', '1', '-ar', str(R), '-f', 'f32le', '-'], check=True, capture_output=True).stdout
