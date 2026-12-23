@@ -8,13 +8,14 @@ mit `timeout` 600000 starten, das Rendern im Hintergrund (Schritt 5). Beim gepla
 Lauf schaut niemand zu: **Stelle keine Rückfragen**, entscheide nach diesen Regeln. Am Ende steht immer
 der **Abschluss** (unten).
 
-**Ziel:** ein neues animiertes Short pro Tag – Klötzchen-Figuren in der Stadt Eckhausen, eigene
-verrückte, lustige, kinderfreundliche Geschichte, Erzählstimme, Untertitel Wort für Wort, 1080 × 1920,
-unter 60 s. Ohne Google-Zugang (Modus **ÜBERGABE**) bekommt der Besitzer das Video in der Claude-App
-und lädt es selbst mit der YouTube-App hoch. Mit Google-Zugang (Modus **UPLOAD**) lädt der Lauf es
+**Ziel:** ein neues animiertes Short pro Tag – **auf Englisch**, eigene Klötzchen-Figuren, Götter und besondere
+Fähigkeiten, echter Plot-Twist, gefühlvolle Erzählstimme, Untertitel Wort für Wort, 1080 × 1920, 50–60 s – so gut
+wie Video 012 (Abschnitt „Englisch“). Ohne Google-Zugang (Modus **ÜBERGABE**) bekommt der Besitzer das Video in
+der Claude-App und lädt es selbst mit der YouTube-App hoch. Mit Google-Zugang (Modus **UPLOAD**) lädt der Lauf es
 selbst hoch.
 
-**Wissen:** Regelbuch für Inhalt und Form (hat Vorrang): `studio/FORMAT.md` · Ideen: `studio/ideen.md` ·
+**Wissen:** Regelbuch für Inhalt und Form (hat Vorrang): `studio/FORMAT.md` · Englisch: `studio/ENGLISCH.md` ·
+Ideen: `studio/ideen.md`, fertige Pakete: `studio/pakete/` · Figuren und Serien: `studio/serien/` ·
 Drehbuch-Format: `studio/anim/DREHBUCH.md` · alle Bausteine der Animation: `studio/anim/KATALOG.md` ·
 Arbeitsgehirn: `gehirn/stand.md` (Stand), `gehirn/varianten.md` (Varianten für jeden Schritt),
 `gehirn/gelernt.md` (Fallen und Lösungen) · Google-Anleitung des Besitzers: `studio/GOOGLE-VERBINDEN.md`.
@@ -82,19 +83,20 @@ ein Schritt unten verschieden sind, gilt dieser Abschnitt:
 | 2.2 Regel 3 | Termin-Ideen nur noch aus den Ideen 73–92 (Götter und Fähigkeiten) und den laufenden Serien; ältere Termin-Ideen überspringen, sie bleiben in der Liste. |
 | 2.3.1 Idee | Reihenfolge aus `gehirn/stand.md` „Als Nächstes“, dann `gehirn/goetter-top5.md`, dann die offenen Ideen 73–92. Gibt es `studio/pakete/NNN-…/paket.md`: Geschichte, Bilder-Plan und Titel **daraus** nehmen. Braucht das Paket neue Bauteile („Bauliste“), die es in `KATALOG.md` noch nicht gibt: nicht bauen, die nächste Idee nehmen. |
 | 2.3 Datei | `studio/stories/en/NNN-stichwort.json` mit `"sprache": "en"`; `NNN` = Nummer der Idee (z. B. `076`), wenn frei, sonst die `Nächste freie Nummer`. Zusätzliche Felder: `"twist"` (Wendung in einem Satz) und `"hinweis"` (wo der frühe Hinweis steckt). |
-| 2.3.4 Text | 120–150 Wörter, viele kurze Sätze (`ENGLISCH.md` §2, natürliches US-Englisch). `queue.py --timings` schätzt die Länge (Ziel 50–57 s Sprache). |
+| 2.3.4 Text | 120–150 Wörter, viele kurze Sätze (`ENGLISCH.md` §2, natürliches US-Englisch). `queue.py --timings studio/stories/en/…` schätzt die Länge. Ziel der Schätzung: **46–52 s** – die Stimme braucht mal 5 s mehr, mal weniger; das fertige Video bleibt unter 60 s. |
 | 2.3.6 Felder | Titel ≤ 50 Zeichen ohne „Roblox“, Beschreibung mit „Animation and narration are computer-generated. All stories are original ideas of this channel.“, 3 Hashtags nach `ENGLISCH.md` §3. |
 | 2.3.8 | Piper-Lautschrift gilt nur für Deutsch. Meldet Schritt 3 „Satz N klingt evtl. nicht ganz sauber“: Wort ändern oder `"aussprache"` ergänzen. |
 | 3 Stimme | Dieselben Befehle – `"sprache": "en"` genügt; dauert etwa 3–5 Minuten. Fehlt die Stimme: `python3 studio/tts.py --vorbereiten --sprache en` (einmal, ca. 4 GB). **Direkt danach** Wortzeiten messen, sonst laufen die Untertitel nach: `python3 studio/wortzeiten.py --stimme work/NNN.mp3 --zeiten work/NNN.zeiten.json`. V2/V3 (`--rate`) gibt es hier nicht. |
 | 4 Drehbuch | `studio/drehbuecher/en/`; Schilder und Texte im Bild englisch, deutsche Standard-Schilder überschreiben (`ENGLISCH.md` §5). Bekannte Figuren: `python3 studio/serien.py figur ID`. |
-| 6 Schnitt | Folgt ein weiterer Teil, der schon geschrieben ist: `--teilkarte "PART 2 COMING SOON…"` (richtige Nummer). Sonst keine Karte. |
+| 5 und 6 Schlusskarte | Nur wenn ein weiterer Teil folgt, der schon geschrieben ist: beim Rendern **und** beim Schnitt `--nachlauf 3.3`, beim Schnitt dazu `--teilkarte "PART 2 COMING SOON…"` (richtige Nummer). Die Stimme darf dann höchstens `MAX` − 3,3 s lang sein. Sonst keine Karte und kein `--nachlauf`. |
 | 8 Übergabe | Zusammen mit dem Video auch `studio/marke/thumbnail-brief.png` senden (Vorschaubild für **alle** Videos) – `files` = [Video, Vorschaubild]. |
-| Zweiteiler | Titel „(Part 1/2)“, „(Part 2/2)“ bzw. „(Part 1)“, „(Part 2)“ … – sonst wie im Abschnitt „Zweiteiler“. |
+| Zweiteiler | Dateien mit **derselben** Nummer: `NNN-stichwort-1.json`, `NNN-stichwort-2.json`; Titel „(Part 1/2)“, „(Part 2/2)“ bzw. „(Part 1)“, „(Part 2)“ … – sonst wie im Abschnitt „Zweiteiler“. |
 
 **Platzhalter:** `DATUM` = Ausgabe von `TZ=Europe/Berlin date +%F`, `WOCHENTAG` = Ausgabe von
 `TZ=Europe/Berlin date +%u` (1 = Montag). `MODUS` = `ÜBERGABE` oder `UPLOAD` (Schritt 0.7).
 `STORY` = Pfad der heutigen Geschichte, `SLUG` = ihr Dateiname ohne `.json` (z. B. `010-mond-schluckauf`),
-`NNN` = ihre dreistellige Nummer, `DREHBUCH` = `studio/drehbuecher/en/SLUG.json` (deutsche Geschichten:
+`NNN` = ihre dreistellige Nummer (bei Teilen mit derselben Nummer **mit** Teil, z. B. `081-2` – sonst überschreibt
+Teil 2 in `work/` die Dateien von Teil 1), `DREHBUCH` = `studio/drehbuecher/en/SLUG.json` (deutsche Geschichten:
 `studio/drehbuecher/SLUG.json`; gleicher Name wie die Geschichte), `TITEL` = ihr Titel,
 `MAX` = `max_seconds` aus `studio/config.json`, `VARIANTEN` = die
 Kürzel aus dem Feld `varianten` der Geschichte plus O, L, K (Schritt 4) und V (Schritt 3).
@@ -282,8 +284,8 @@ python3 studio/queue.py
 - `Letzter Upload vor X h` zählt Uploads **und** Übergaben. X kleiner als 20 → Regel 3: kein neues
   Video. Gibt es eine Fortsetzung (0.2), läuft nur sie weiter (bis Schritt 9). Sonst – etwa beim
   zweiten Lauf eines gelungenen Tages – nichts ändern und nichts speichern: direkt zum Abschluss.
-- Steht in derselben Zeile ein Titel mit „(Teil 2/2)“ oder „(Part 2)“/„(Part 2/2)“ und X ist kleiner als 30: heute erscheint Teil 2
-  – auch dann kein neues Video.
+- Steht in derselben Zeile ein Titel mit „(Teil 2/2)“ oder „(Part 2)“/„(Part 2/2)“ und X ist kleiner als 30:
+  heute erscheint Teil 2 – auch dann kein neues Video.
 - Exit-Code 1 (z. B. `published.json` beschädigt): Abbruch (technischer Fehler). `WARNUNG`-Zeilen in
   den Abschluss.
 
@@ -309,10 +311,11 @@ passen (meist hat sie der Sitzungsstart-Hook `.claude/hooks/session-start.sh` sc
 - Playwright fehlt: Abbruch (technischer Fehler). **Nie** `playwright install` oder `npm i playwright`
   ausführen – Playwright und Chromium sind im Container vorinstalliert (`studio/anim/DREHBUCH.md` §14).
 
-**0.6 Stimme bereit machen:** `python3 studio/tts.py --vorbereiten` – Exit-Code 0 = bereit. Beim ersten
-Mal lädt es die kostenlose Stimme (nach `~/.cache/rryum/`, nie ins Repository), danach geht es
-offline. Exit-Code 1: nach 30 Sekunden einmal wiederholen; dann Abbruch („Stimme nicht bereit“) und
-die Meldung mit der Fehlertabelle einordnen (meist ein gesperrter Host).
+**0.6 Stimme bereit machen:** `python3 studio/tts.py --vorbereiten --sprache en` (deutsche Geschichte: ohne
+`--sprache en`) – Exit-Code 0 = bereit. Beim ersten Mal lädt es die kostenlose Stimme (Englisch ca. 4 GB, einige
+Minuten – mit `timeout` 600000 starten; nach `~/.cache/rryum/`, nie ins Repository), danach geht es offline.
+Exit-Code 1: nach 30 Sekunden einmal wiederholen; dann Abbruch („Stimme nicht bereit“) und die Meldung mit der
+Fehlertabelle einordnen (meist ein gesperrter Host).
 
 **0.7 Schlüssel prüfen und Modus festlegen – zeigt nur „gesetzt/fehlt“, nie Werte:**
 
@@ -446,7 +449,7 @@ noch einmal.
 5. Sonst (`Nächste Geschichte: keine` oder nur „alt“ ohne Wunsch): eine neue Geschichte schreiben (2.3)
    und sie nehmen.
 
-Ist `STORY` ein Teil 1 („(Teil 1/2)“ im Titel): Abschnitt „Zweiteiler“.
+Ist `STORY` ein Teil 1 („(Part 1)“, „(Part 1/2)“ oder „(Teil 1/2)“ im Titel): Abschnitt „Zweiteiler“.
 
 **2.3 Neue Geschichten schreiben** – so viele, wie `Neue Geschichten nötig` sagt (plus die aus 2.2,
 falls nötig), mit den nächsten freien Nummern, **eine nach der anderen** – jede wird gleich gespeichert.
@@ -733,7 +736,8 @@ python3 studio/make_video.py --story STORY --voice work/NNN.mp3 --zeiten work/NN
   Geräusche …)` – das X-Kürzel kommt in die Varianten (Schritt 9). Neben dem Video liegt dann
   `work/NNN.mp4.ton.json`; dort lassen (`uebergabe.py` liest es).
 - **Korrektur-Datei (freiwillig):** Passt ein Geräusch nicht zum Bild (z. B. Effekt außerhalb des Bilds),
-  neben das Drehbuch `studio/drehbuecher/SLUG.toene.json` legen und Schritt 6 wiederholen:
+  neben das Drehbuch eine Datei mit demselben Namen und der Endung `.toene.json` legen (Englisch:
+  `studio/drehbuecher/en/SLUG.toene.json`) und Schritt 6 wiederholen:
   `{"aus": ["effekt:muenzen@S20+0.15"], "dazu": [{"zeit": "S05+0.3", "geraeusch": "pling"}], "musik": "aus"}`
   (Muster und Quellen-Namen zeigt `node studio/anim/toene.cjs --drehbuch DREHBUCH --zeiten work/NNN.zeiten.json --liste`).
   `"zeit"` ist der sichtbare Moment – das Programm legt das Geräusch selbst passend davor (Wusch am Satzanfang:
@@ -959,8 +963,8 @@ Tageslauf klappt nicht“ – dann repariere ich es.“
 Ein Teil 2 wird nur versprochen, wenn er fertig ist (`FORMAT.md` §8). Deshalb:
 
 1. Beide Geschichten werden zusammen geschrieben (2.3). Ist `STORY` ein Teil 1, macht der Lauf **beide
-   Videos** – erst Teil 1, dann Teil 2, jeweils Schritte 3–7 (Teil 2 mit seiner eigenen Nummer; jedes
-   Speichern nennt den Teil). Scheitert einer der beiden: heute keinen von beiden veröffentlichen
+   Videos** – erst Teil 1, dann Teil 2, jeweils Schritte 3–7 (jeder Teil mit seinem eigenen `NNN`, z. B. `081-1` und
+   `081-2`; jedes Speichern nennt den Teil). Scheitert einer der beiden: heute keinen von beiden veröffentlichen
    (Warnung) – der nächste Lauf setzt fort. Passt die Zeit nicht für beide (Regel 10): heute keinen
    Zweiteiler anfangen, sondern die nächste einzelne Geschichte nehmen.
 2. **ÜBERGABE:** `uebergabe.py` für Teil 1, dann für Teil 2; beide Videos in **einem** `SendUserFile`,
@@ -970,7 +974,7 @@ Ein Teil 2 wird nur versprochen, wenn er fertig ist (`FORMAT.md` §8). Deshalb:
    `public`, zusätzlich `--publish-at "$(TZ=Europe/Berlin date -d '+1 day' +%Y-%m-%dT%H:%M:00%:z)"`
    (dann erscheint er morgen um dieselbe Zeit von selbst). Sonst stellt der Besitzer Teil 2 morgen
    selbst auf öffentlich – im Abschluss sagen.
-4. Am nächsten Tag greift 0.3 („(Teil 2/2)“, jünger als 30 Stunden): kein neues Video.
+4. Am nächsten Tag greift 0.3 („(Part 2)“ bzw. „(Teil 2/2)“, jünger als 30 Stunden): kein neues Video.
 5. In Schritt 9 eine Verlauf-Zeile pro Teil.
 
 ## Andere Bildquellen (optional, nur auf Wunsch des Besitzers)

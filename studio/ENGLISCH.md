@@ -34,7 +34,9 @@ werden nicht neu gemacht. Deutsch bleibt technisch möglich, falls der Besitzer 
    Wörter). Apostroph `'` oder `’` ist egal – die Untertitel zeigen immer `’`.
 6. **Länge:** Die Sprache muss unter **58,4 s** bleiben (59 s minus 0,6 s Nachlauf). Faustregel: Wörter ÷ 3,3 +
    0,4 s je Satzpause (gemessen: 162 Wörter in 27 Sätzen = 59,5 s – zu lang; 83 Wörter in 10 Sätzen = 29 s).
-   Meist 120–150 Wörter; viele kurze Sätze machen es länger. `tts.py` schätzt das vorher und meldet es.
+   Meist 120–150 Wörter; viele kurze Sätze machen es länger. `tts.py` schätzt das vorher und meldet es. Die Stimme
+   erzählt mit Gefühl und ist mal schneller, mal langsamer (gemessen an 6 Videos: 3,0–3,5 Wörter pro Sekunde, bis zu
+   4,6 s länger als geschätzt) – darum so schreiben, dass die Schätzung **höchstens 52 s** zeigt.
 7. Felder: `title`, `hook`, `text`, `description`, `hashtags` englisch; `musik_tipp` bleibt deutsch (für den
    Besitzer); `teil`, `zeitleiste`, `varianten` wie im Original.
 8. Spricht die Stimme einen Namen schief, bekommt die Geschichte `"aussprache"`, z. B. `{"Kreide": "Kryda"}` –
@@ -137,6 +139,10 @@ python3 studio/tts.py --story studio/stories/en/NNN-slug.json \
   Drehbuch prüfen: Einstellungen können kürzer werden (`render.cjs --pruefen`, Kontaktbogen).
 - Danach wie immer: Drehbuch rendern (mit `--zeiten` der englischen Stimme), `make_video.py` mit
   `--story studio/stories/en/NNN-slug.json` und denselben Zeiten.
+- **Folgt ein weiterer Teil:** beim Rendern `--nachlauf 3.3` und beim Schnitt `--nachlauf 3.3 --teilkarte
+  "PART 2 COMING SOON…"` – die letzten 2,5 s werden dann schwarz mit großer weißer Schrift. Beide Male derselbe Wert,
+  sonst passen Bild und Ton nicht zusammen. Die Stimme darf dann höchstens 55,7 s lang sein. Nur versprechen, was
+  schon geschrieben ist (`FORMAT.md` §8).
 
 **Alternativen** (Kokoro, Apache-2.0; schnell, aber weniger Gefühl) – in `"stimme_en"` eintragen oder auf der
 Kommandozeile wählen:
