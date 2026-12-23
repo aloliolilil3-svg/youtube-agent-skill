@@ -57,6 +57,10 @@
   `gehirn/aufgaben-abgleich.md`: 7 Kategorien, tägliche Viral-Recherche (72 h), Masterprompts + 30-s-Prompts,
   Serien-/Figuren-Datenbank, Freitagsbericht. Reihenfolge ab 25.12.: dort Abschnitt 4.
 
+- **Arbeitsweise (Besitzer, 23.12.):** selbst mitdenken und sich ständig verbessern – nach jedem Video kurzer Rückblick
+  (was war gut, was schwach, eine Verbesserung umsetzen, in `gehirn/gelernt.md`); nur bei Geld, Rechten oder
+  Geschmack fragen. Kommt auch als fester Schritt in `studio/DAILY.md` (Rückblick nach jedem Video).
+
 ## Als Nächstes
 **NEU (Besitzer, 20.12. ca. 14:50 UTC): alle Videos auf ENGLISCH mit einer gefühlvolleren KI-Stimme** (Workflow
 englische-stimme; danach 008–013 + Anime-Test englisch neu). **FOKUS (aktualisiert 23.12.): alle Aufgaben des Besitzers (gehirn/aufgaben-abgleich.md), ohne Roblox-Bezug, einfach halten.** Immer als **Short: 9:16, 1080 × 1920, 30 fps, höchstens 60 s**

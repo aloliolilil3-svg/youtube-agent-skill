@@ -118,3 +118,7 @@ Tageslauf lädt sie nach `aufnahmen/` und schneidet die Geschichte daraus. Den S
 - Für jeden Schritt viele Varianten nutzen (`gehirn/varianten.md`): jedes Video anders zusammensetzen, die
   Kürzel in den Verlauf schreiben, vorher `python3 studio/gehirn.py varianten <Kürzel>` prüfen; nach den Zahlen
   Varianten bewerten und neue ergänzen.
+- Selbst mitdenken und sich ständig verbessern: bei jeder Aufgabe selbst entscheiden, was wirklich nötig ist
+  (Werkzeug, Prompt, Zwischenschritt), Unnötiges weglassen; nach jedem Video kurz auswerten, was besser werden
+  kann, eine Verbesserung umsetzen und in `gehirn/gelernt.md` festhalten. Den Besitzer nur bei Geld, Rechten oder
+  echten Geschmacksfragen fragen; sonst kurz melden, was entschieden wurde.
