@@ -432,11 +432,11 @@
           "kamera": {
             "preset": "halbtotale",
             "ziel": "einhorn_r",
-            "winkel": -80,
-            "abstand": 0.72,
+            "winkel": -45,
+            "abstand": 1.0,
             "freie_sicht": false
           },
-          "notiz": "ein Mädchen reitet auf ihrem gezeichneten rosa Einhorn über die Straße"
+          "notiz": "ein Mädchen reitet auf ihrem gezeichneten rosa Einhorn über die Straße – schräg von vorn: Horn, Regenbogen-Mähne und jubelnde Reiterin im Bild"
         }
       ]
     },
@@ -691,20 +691,20 @@
       "figuren": {
         "finn": {
           "pos": [
-            -0.5,
+            -0.6,
             0,
-            -1.2
+            -1.0
           ],
-          "richtung": 30,
+          "richtung": 55,
           "ausdruck": "freude"
         },
         "buddy": {
           "pos": [
-            0.4,
+            0.6,
             0,
-            0.3
+            -0.6
           ],
-          "richtung": -150,
+          "richtung": -70,
           "ausdruck": "hecheln"
         }
       },
@@ -760,50 +760,53 @@
         {
           "kamera": {
             "pos": [
-              0.3,
-              1.0,
-              2.95
+              -0.1,
+              0.6,
+              2.3
             ],
             "blick": [
               -0.05,
-              1.25,
-              -1.5
+              0.42,
+              -1.0
             ],
-            "fov": 54,
-            "pos_ende": [
-              0.1,
-              1.0,
-              2.7
-            ],
+            "fov": 62,
             "bewegung": "statisch"
           },
           "uebergang": {
             "art": "weissblende",
             "dauer": 0.5
           },
-          "notiz": "warmer Rückblick vor dem weißen Haus mit blauem Dach: Finn wirft Buddy den roten Ball zu, Buddy fängt ihn im Sprung"
+          "notiz": "warmer Rückblick, Kamera auf Hundehöhe vor dem kleinen weißen Haus mit blauem Dach: Finn wirft Buddy den roten Ball zu, Buddy fängt ihn im Sprung (beide Gesichter schräg zur Kamera)"
         },
         {
           "von": "S07-0.05",
           "kamera": {
-            "preset": "amerikanisch",
-            "ziel": "finn",
-            "winkel": -15,
-            "freie_sicht": false
+            "pos": [
+              -0.25,
+              1.1,
+              2.1
+            ],
+            "blick": [
+              -0.35,
+              0.95,
+              -1.0
+            ],
+            "fov": 54
           },
-          "notiz": "Buddy springt Finn in die Arme"
+          "notiz": "Buddy springt von rechts herein und Finn in die Arme"
         },
         {
           "von": "S07~dog-0.2",
           "kamera": {
-            "preset": "nah",
+            "preset": "amerikanisch",
             "ziel": [
               "finn",
               "buddy"
             ],
-            "bewegung": "ranfahren"
+            "bild_y": 0.37,
+            "abstand": 0.9
           },
-          "notiz": "Finn lacht und drückt Buddy, Buddy wedelt"
+          "notiz": "Finn lacht und drückt Buddy, Buddy wedelt – beide Gesichter über dem Untertitel-Band"
         }
       ]
     },
@@ -998,7 +1001,7 @@
       "figuren": {
         "finn": {
           "spot": "bett_sitzen",
-          "richtung": 121,
+          "richtung": 95,
           "ausdruck": "traurig"
         }
       },
@@ -1008,8 +1011,8 @@
           "typ": "vermisst_plakat",
           "pos": [
             -2.785,
-            1.05,
-            -0.25
+            1.1,
+            -0.3
           ],
           "richtung": 90,
           "schraeg": -4,
@@ -1021,11 +1024,11 @@
           "typ": "vermisst_plakat",
           "pos": [
             -2.785,
-            1.3,
-            0.45
+            1.05,
+            -1.5
           ],
           "richtung": 90,
-          "schraeg": 3,
+          "schraeg": 5,
           "ueberschrift": "MISSING",
           "text": "Golden-brown puppy with a red collar"
         },
@@ -1034,11 +1037,11 @@
           "typ": "vermisst_plakat",
           "pos": [
             -2.785,
-            1.15,
-            -0.95
+            1.45,
+            0.4
           ],
           "richtung": 90,
-          "schraeg": 6,
+          "schraeg": 3,
           "ueberschrift": "MISSING",
           "text": "Golden-brown puppy with a red collar"
         },
@@ -1053,8 +1056,8 @@
         {
           "wer": "finn",
           "was": "traene_kullert",
-          "von": "S10~everywhere-0.55",
-          "bis": "S10~crazy-0.25",
+          "von": "S10~searching",
+          "bis": "S10~had-0.2",
           "kopf_senken": 0.12
         }
       ],
@@ -1062,39 +1065,42 @@
         {
           "kamera": {
             "pos": [
-              0.35,
-              1.3,
-              0.75
+              0.45,
+              1.05,
+              -0.4
             ],
             "blick": [
-              -1.9,
-              1.0,
-              -0.65
+              -1.85,
+              1.05,
+              -0.7
             ],
-            "fov": 48,
-            "bewegung": "ranfahren",
-            "staerke": 0.6
+            "pos_ende": [
+              0.1,
+              1.03,
+              -0.5
+            ],
+            "fov": 46
           },
           "uebergang": {
             "art": "ueberblendung",
             "dauer": 0.4
           },
-          "notiz": "Finn sitzt allein auf dem Bett bei Sonnenuntergang, MISSING-Plakate an der Wand, ein Foto von Buddy in der Hand"
+          "notiz": "Finn sitzt allein auf dem Bett bei Sonnenuntergang, MISSING-Plakate an der Wand, ein Foto von Buddy in der Hand (langsam heran)"
         },
         {
-          "von": "S10~everywhere-0.1",
+          "von": "S10~for-0.05",
           "kamera": {
             "pos": [
-              -0.55,
-              1.08,
-              -1.85
+              -0.3,
+              1.1,
+              -0.82
             ],
             "blick": [
               -1.85,
-              0.92,
+              1.08,
               -0.9
             ],
-            "fov": 46
+            "fov": 48
           },
           "notiz": "eine Träne kullert über sein Gesicht"
         }
@@ -1102,7 +1108,7 @@
     },
     {
       "id": "zimmer_tisch",
-      "von": "S10~crazy-0.25",
+      "von": "S10~had-0.2",
       "ort": {
         "name": "kinderzimmer",
         "geburtstag": false
@@ -1126,51 +1132,58 @@
           ],
           "richtung": -90,
           "zeichnung": "buddy",
-          "fortschritt": 0.95,
+          "fortschritt": 0.3,
           "hand": true,
-          "aermel": "#1e88ff",
-          "offen": 0
+          "aermel": "#1e88ff"
         }
       ],
       "effekte": [
         {
-          "typ": "oeffnen",
+          "typ": "bild_entsteht",
           "requisit": "buch3",
-          "von": "S10~crazy-0.2",
-          "dauer": 0.4
+          "von": "S10~had-0.2",
+          "bis": "S10~idea",
+          "von_fortschritt": 0.3,
+          "bis_fortschritt": 0.952,
+          "verlauf": "linear"
         },
         {
           "typ": "bild_entsteht",
           "requisit": "buch3",
-          "von": "S10~crazy+0.25",
-          "bis": "ende+0.6",
-          "von_fortschritt": 0.95,
+          "von": "S10~idea",
+          "bis": "ende+0.77",
+          "von_fortschritt": 0.952,
           "bis_fortschritt": 0.965,
-          "verlauf": "raus"
+          "verlauf": "linear"
         }
       ],
       "einstellungen": [
         {
           "kamera": {
             "pos": [
-              1.9,
-              1.3,
-              1.24
+              2.25,
+              1.4,
+              0.86
             ],
             "blick": [
-              2.44,
-              0.68,
-              0.95
+              2.43,
+              0.685,
+              0.86
             ],
             "pos_ende": [
               1.95,
               1.22,
               1.3
             ],
-            "fov": 46,
-            "easing": "raus"
+            "blick_ende": [
+              2.44,
+              0.68,
+              0.93
+            ],
+            "fov": 44,
+            "easing": "reinraus"
           },
-          "notiz": "Schlussbild: über die rechte Schulter auf das gelbe Skizzenbuch – Buddy fast fertig, der rote Stift auf dem Papier, warmes Abendlicht, blauer Ärmel rechts (kein Abblenden)"
+          "notiz": "„I had a crazy idea“: von oben (wie im Hook) zeichnet der große rote Stift Buddy, die Kamera gleitet über Finns rechte Schulter ins Schlussbild: Buddy fast fertig, Stift auf dem Papier, oranges Abendlicht, blauer Ärmel rechts (kein Abblenden)"
         }
       ]
     }
