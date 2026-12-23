@@ -42,6 +42,10 @@ Ausführlicher Stand: `gehirn/stand.md` (Arbeitsgehirn).
 - Fortsetzen nach Abbruch: Workflow({scriptPath: ~/.claude/projects/-home-user/<sitzung>/workflows/
   scripts/<name>-<lauf>.js, resumeFromRunId: <lauf>}).
 
+## PAUSE WEGEN WOCHEN-LIMIT (bis 25.12. 13:00 UTC)
+- Am 25.12. 13:20 UTC weckt der einmalige Auftrag trig_01TR6WSTgYLpL4rWJyaSxioY diese Sitzung: Wächter
+  trig_01ACcVt8w6tg6Scct3oWex8C wieder einschalten, dann die Workflows unten fortsetzen.
+
 ## LÄUFT (seit 20.12. 18:15 UTC, nach Limit-Pause 15:30–18:10)
 Skripte: ~/.claude/projects/-home-user/988aaab4-9125-5ef6-ae50-58f4ec30b768/workflows/scripts/ – bei Abbruch jeweils
 Workflow({scriptPath: <Skript>, resumeFromRunId: <Lauf>}):

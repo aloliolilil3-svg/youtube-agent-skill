@@ -50,6 +50,9 @@
   realistische Anatomie): braucht die volle Higgsfield-Verbindung – bis dahin vorbereiten (Stimme, Szenen-Prompts,
   Schnitt-Werkzeug mit 2–5-Wort-Untertiteln). Credits erst nach Freigabe des Besitzers (Budget pro Video erfragen).
 
+- **PAUSE (Wochen-Limit) bis 25.12. 13:00 UTC** – danach automatisch weiter (einmaliger Auftrag 25.12. 13:20 UTC):
+  englische Stimme + 008–011/Anime auf Englisch, dann 012 und 013 auf Englisch.
+
 ## Als Nächstes
 **NEU (Besitzer, 20.12. ca. 14:50 UTC): alle Videos auf ENGLISCH mit einer gefühlvolleren KI-Stimme** (Workflow
 englische-stimme; danach 008–013 + Anime-Test englisch neu). **FOKUS (Besitzer, 20.12. nachmittags): nur die Klötzchen-/Roblox-Videos.** Immer als **Short: 9:16, 1080 × 1920, 30 fps, höchstens 60 s**
