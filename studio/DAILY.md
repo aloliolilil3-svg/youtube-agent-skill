@@ -851,8 +851,8 @@ python3 studio/upload.py --video work/NNN.mp4 --story STORY
 **8b – ÜBERGABE:**
 
 ```bash
-python3 studio/uebergabe.py --story STORY --video work/NNN.mp4
-realpath work/NNN.mp4
+python3 studio/uebergabe.py --story STORY --video work/NNN.mp4 --zettel work/NNN-hochladen.md
+realpath work/NNN.mp4 studio/marke/thumbnail-brief.png work/NNN-hochladen.md
 ```
 
 - Exit-Code 0: Die Geschichte steht als „übergeben“ in `studio/published.json` (ohne Video-ID), und die
@@ -864,8 +864,9 @@ realpath work/NNN.mp4
   senden, Schritt 9.
 - `WARNUNG`-Zeilen (quer, zu lang – Exit-Code 0, der Eintrag steht dann schon drin): Video nicht senden,
   den Eintrag mit dem Block unten wieder entfernen, dann Abbruch.
-- **Video senden:** Werkzeug `SendUserFile` mit `files` = [der absolute Pfad aus `realpath`], `status`
-  `proactive` (selbst gestartet: `normal`) und `caption` „Neues Video: „TITEL““.
+- **Video senden:** Werkzeug `SendUserFile` mit `files` = [die drei absoluten Pfade aus `realpath`: Video,
+  Vorschaubild (Brief mit der Krone), Zettel zum Kopieren], `status` `proactive` (selbst gestartet: `normal`)
+  und `caption` „Neues Video: „TITEL““.
 - **Sofort danach → Speichern „Video NNN übergeben“.**
 - Scheitert das Senden zweimal (oder fehlt das Werkzeug): den Eintrag wieder entfernen, **→ Speichern
   „Übergabe NNN zurückgenommen“**, danach noch `bash studio/sicherung.sh arbeit/tageslauf` (sonst holt
@@ -967,8 +968,8 @@ Ein Teil 2 wird nur versprochen, wenn er fertig ist (`FORMAT.md` §8). Deshalb:
    `081-2`; jedes Speichern nennt den Teil). Scheitert einer der beiden: heute keinen von beiden veröffentlichen
    (Warnung) – der nächste Lauf setzt fort. Passt die Zeit nicht für beide (Regel 10): heute keinen
    Zweiteiler anfangen, sondern die nächste einzelne Geschichte nehmen.
-2. **ÜBERGABE:** `uebergabe.py` für Teil 1, dann für Teil 2; beide Videos in **einem** `SendUserFile`,
-   danach speichern. Im Abschluss: „Teil 1 heute hochladen, Teil 2 morgen“ – mit den Kopier-Blöcken
+2. **ÜBERGABE:** `uebergabe.py` für Teil 1, dann für Teil 2 (jeder mit eigenem `--zettel`); beide Videos,
+   das Vorschaubild und beide Zettel in **einem** `SendUserFile`, danach speichern. Im Abschluss: „Teil 1 heute hochladen, Teil 2 morgen“ – mit den Kopier-Blöcken
    beider Teile.
 3. **UPLOAD:** Teil 1 wie in 8a. Teil 2 mit `--privacy private`; steht `privacy` in der Einstellung auf
    `public`, zusätzlich `--publish-at "$(TZ=Europe/Berlin date -d '+1 day' +%Y-%m-%dT%H:%M:00%:z)"`

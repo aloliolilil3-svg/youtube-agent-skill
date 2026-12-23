@@ -1,8 +1,8 @@
 # Einrichtung – zum Start brauchst du nichts
 
-Der Autopilot macht jeden Tag allein ein neues Video für deinen Kanal „Rryum“: eine eigene, verrückte
-Geschichte aus der Klötzchen-Stadt Eckhausen – mit Erzählstimme, Animation und Untertiteln. Das läuft
-komplett in der Cloud. Dein Handy und dein PC dürfen dabei aus sein.
+Der Autopilot macht jeden Tag allein ein neues Video für deinen Kanal „Rryum“: eine eigene Geschichte auf
+Englisch über Götter und besondere Fähigkeiten – mit Plot-Twist, Erzählstimme, Animation, Geräuschen und
+Untertiteln. Das läuft komplett in der Cloud. Dein Handy und dein PC dürfen dabei aus sein.
 
 **So bekommst du die Videos:** Claude schickt dir jedes fertige Video in die Claude-App – mit den
 Schritten für die YouTube-App und dem Titel und der Beschreibung zum Kopieren. Du speicherst das Video

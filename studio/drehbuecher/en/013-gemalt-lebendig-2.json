@@ -1164,12 +1164,26 @@
           "pos": [
             -5.0,
             1.0,
-            0.15000000000000002
+            0.15
           ],
-          "von": "S10~else-0.15",
+          "von": "S09.ende+0.5",
           "staerke": 2.2,
           "strom": false,
-          "bis": "ende+2.7"
+          "bis": "ende+2.7",
+          "notiz": "hinter dem Schilf wird gerade etwas lebendig – dort zeichnet jemand (Funken schon hörbar auf Finns Gesicht, sichtbar ab dem Schnitt)"
+        },
+        {
+          "typ": "funkeln",
+          "pos": [
+            -5.0,
+            1.2,
+            0.2
+          ],
+          "von": "S09.ende+0.6",
+          "bis": "S10~drawing-0.05",
+          "anzahl": 40,
+          "staerke": 1.6,
+          "farbe": "#ffd76a"
         }
       ],
       "aktionen": [

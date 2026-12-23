@@ -7,6 +7,8 @@ Benutzung (im Hauptordner des Repositorys):
   python3 studio/uebergabe.py --story … --video … --datum 2026-12-20         Tag der Übergabe (12:00 Uhr)
   python3 studio/uebergabe.py --story … --video … --datum 2026-12-20T18:30   mit Uhrzeit (deutsche Zeit)
   python3 studio/uebergabe.py --story … --nur-text                           nur den Text zeigen, nichts eintragen
+  python3 studio/uebergabe.py --story … --video … --zettel work/008-hochladen.md
+                                                                             dazu ein Zettel zum Kopieren (Datei)
 
 Eintrag in studio/published.json:
   {"story": "studio/stories/NNN-….json", "title": "…", "uploaded_at": "JJJJ-MM-TTTHH:MM:SSZ" (UTC),
@@ -20,6 +22,9 @@ wird nur einmal eingetragen – ein neues Video derselben Geschichte einfach noc
 Eigener Ton: Liegt neben dem Video VIDEO.ton.json von make_video.py (--ton/--musik) und gehört sie zu genau diesem
 Video (Größe + Prüfsumme), sagt Schritt 2 bei eigener Musik „keinen Sound hinzufügen“; sonst bleibt der Hinweis auf
 leise Musik aus der YouTube-Bibliothek.
+Zettel (--zettel DATEI): kurze Datei, die mit dem Video verschickt wird – Titel, Beschreibung + Hashtags, Vorschaubild
+(studio/marke/thumbnail-brief.png), der Musik-Tipp der Geschichte ("musik_tipp") und bei Teilen ("teil") die
+Reihenfolge.
 
 Exit-Codes: 0 = eingetragen (bzw. Text gezeigt), 1 = published.json nicht schreibbar,
             2 = Eingabe falsch (Datei fehlt, schon eingetragen, falsche Nummer …).
@@ -170,6 +175,39 @@ def owner_text(texts: dict, eigene_musik: bool = False) -> str:
     return "\n".join(lines)
 
 
+def zettel_text(story: dict, texts: dict, eigene_musik: bool = False) -> str:
+    """Inhalt der Datei für --zettel: das Wichtigste zum Kopieren, ohne die lange Anleitung."""
+    lines = [f"# {texts['title']} – zum Hochladen (kopieren)", "", "TITEL:", texts["title"], "",
+             "BESCHREIBUNG + HASHTAGS:", texts["description"], "",
+             "VORSCHAUBILD: Nach dem Hochladen App „YouTube Studio“ → dein Short → Stift („Bearbeiten“) → beim "
+             "Vorschaubild „Ändern“ → das Brief-Bild (thumbnail-brief.png) wählen → „Speichern“. Fehlt der Knopf: "
+             "einmal youtube.com/verify mit der Handynummer bestätigen."]
+    tipp = " ".join(str(story.get("musik_tipp") or "").split())
+    if eigene_musik:
+        lines.append("MUSIK: Das Video hat schon eigene Musik – keinen Sound hinzufügen.")
+    else:
+        lines.append("MUSIK-TIPP: In der YouTube-App „Sound hinzufügen“ → "
+                     + (tipp or "etwas Ruhiges aus der YouTube-Bibliothek, leise unter der Stimme."))
+    teil = story.get("teil")
+    if isinstance(teil, dict) and isinstance(teil.get("nr"), int) and isinstance(teil.get("von"), int):
+        if teil["nr"] == 1:
+            lines.append(f"REIHENFOLGE: Das ist Teil 1 von {teil['von']} – zuerst hochladen, Teil 2 am nächsten Tag.")
+        else:
+            lines.append(f"REIHENFOLGE: Das ist Teil {teil['nr']} von {teil['von']} – einen Tag nach "
+                         f"Teil {teil['nr'] - 1} hochladen.")
+    return "\n".join(lines) + "\n"
+
+
+def schreibe_zettel(pfad: Path, story: dict, texts: dict, eigene_musik: bool) -> None:
+    try:
+        pfad.parent.mkdir(parents=True, exist_ok=True)
+        pfad.write_text(zettel_text(story, texts, eigene_musik), encoding="utf-8")
+    except OSError as exc:
+        yt_auth.log(f"Hinweis: Zettel {pfad} lässt sich nicht schreiben ({exc}) – der Text steht unten.")
+        return
+    print(f"Zettel zum Kopieren: {pfad}")
+
+
 def run(args) -> int:
     cfg = upload.load_config()
     story = upload.load_story(args.story)
@@ -183,7 +221,10 @@ def run(args) -> int:
             ton, hinweis = ton_angaben(args.video)
             if hinweis:
                 yt_auth.log(f"Hinweis: {hinweis}")
-        print(owner_text(texts, eigene_musik=bool(ton and ton.get("eigene_musik"))))
+        eigene_musik = bool(ton and ton.get("eigene_musik"))
+        if args.zettel:
+            schreibe_zettel(args.zettel, story, texts, eigene_musik)
+        print(owner_text(texts, eigene_musik=eigene_musik))
         return 0
 
     video = args.video
@@ -226,8 +267,11 @@ def run(args) -> int:
         print(f"Hinweis: {ton_hinweis}")
     for note in notes:
         print(f"WARNUNG: {note}")
+    eigene_musik = bool(ton and ton.get("eigene_musik"))
+    if args.zettel:
+        schreibe_zettel(args.zettel, story, texts, eigene_musik)
     print()
-    print(owner_text(texts, eigene_musik=bool(ton and ton.get("eigene_musik"))))
+    print(owner_text(texts, eigene_musik=eigene_musik))
     return 0
 
 
@@ -246,6 +290,9 @@ def main(argv=None) -> int:
     ap.add_argument("--nur-text", action="store_true",
                     help="nur Titel, Beschreibung und Schritte zeigen – nichts eintragen, kein Video nötig "
                          "(mit --video: Schritt 2 passend zum Ton des Videos)")
+    ap.add_argument("--zettel", type=Path, metavar="DATEI",
+                    help="schreibt dazu einen kurzen Zettel zum Kopieren (Titel, Beschreibung, Vorschaubild, "
+                         "Musik-Tipp), der mit dem Video verschickt wird")
     args = ap.parse_args(argv)
     if not args.nur_text and args.video is None:
         ap.error("Diese Angaben fehlen: --video (oder --nur-text)")

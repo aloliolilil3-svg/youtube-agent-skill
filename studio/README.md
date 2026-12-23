@@ -1,8 +1,9 @@
 # Studio – der Autopilot für „Rryum“ (animierte Klötzchen-Shorts)
 
-Jeden Tag ein neues Short: eine eigene, verrückte Geschichte aus der Klötzchen-Stadt Eckhausen –
-kostenlose Erzählstimme, Animation aus einem Drehbuch, Untertitel Wort für Wort, 1080 × 1920, unter
-60 Sekunden. Alles läuft automatisch in der Cloud.
+Jeden Tag ein neues Short auf Englisch: eine eigene Geschichte über Götter und besondere Fähigkeiten,
+immer mit einem echten Plot-Twist (Maßstab: Film 012 „Jack Can Stop Time“) – gefühlvolle, kostenlose
+Erzählstimme, Animation aus einem Drehbuch, eigene Geräusche ohne Musik, Untertitel Wort für Wort,
+1080 × 1920, 50–60 Sekunden. Alles läuft automatisch in der Cloud.
 
 - **Einrichtung:** [SETUP.md](SETUP.md) – zum Start ist nichts nötig; Google, Gameplay und Studio-Szenen
   sind freiwillig.
@@ -11,7 +12,8 @@ kostenlose Erzählstimme, Animation aus einem Drehbuch, Untertitel Wort für Wor
 - **Inhalt:** [FORMAT.md](FORMAT.md) (Regelbuch für gute Videos) · [ideen.md](ideen.md) (Ideen-Liste) ·
   [anim/DREHBUCH.md](anim/DREHBUCH.md) (Drehbücher schreiben) · [anim/KATALOG.md](anim/KATALOG.md) (alle
   Orte, Figuren, Requisiten, Effekte – automatisch erzeugt) · [ENGLISCH.md](ENGLISCH.md) (englische Videos:
-  Übersetzen, Glossar, englische Stimme).
+  Übersetzen, Glossar, englische Stimme) · [pakete/](pakete) (fertig geplante Filme) ·
+  [serien/](serien) (alle Figuren und Serien).
 - **Google (freiwillig):** [GOOGLE-VERBINDEN.md](GOOGLE-VERBINDEN.md) – Anleitung für den Besitzer.
 - **Arbeitsgehirn:** [../gehirn/README.md](../gehirn/README.md) – Stand, Entscheidungen, Varianten,
   Erfahrungen, Verlauf.
@@ -46,13 +48,15 @@ Python-Skripte laufen mit `python3 studio/<name>.py`, brauchen nur die Standardb
 | `ton/geraeusche.py` | eigene Geräusche, alles selbst berechnet (`--liste`, `--name`, `--alle`, `--bild`) | numpy |
 | `ton/musik.py` | eigene Musik in 7 Stimmungen, selbst erfunden (nur Variante X2 – zurzeit aus) | numpy |
 | `ton/mischen.py` | baut für `make_video.py` die Geräusch- und die Bett-Spur (Pegel zur Stimme, Wort-Schutz, Teppiche, Musik) | numpy |
-| `uebergabe.py` | Übergabe ohne Google: Eintrag in `published.json`, Schritte und Texte für die YouTube-App (`--nur-text` zeigt nur den Text) | – |
+| `uebergabe.py` | Übergabe ohne Google: Eintrag in `published.json`, Schritte und Texte für die YouTube-App (`--nur-text` zeigt nur den Text, `--zettel DATEI` schreibt den Zettel zum Kopieren) | – |
 | `upload.py` | Upload auf den Kanal + Eintrag in `published.json`; `--abgleich` gleicht mit dem Kanal ab | `YT_*` |
 | `google_check.py` | prüft den Google-Zugang Teil für Teil und sagt, was zu wiederholen ist – zeigt nie Werte | `YT_*`, `GOOGLE_API_KEY` |
 | `yt_auth.py` | Anmeldung bei YouTube (gemeinsam für die anderen); allein: Kanal prüfen | `YT_*` |
 | `stats.py` | Zahlen unserer Videos für den Wochenbericht | `YT_*` |
 | `trends.py` | Trendbericht – nur Metadaten, nie fremde Videos | `GOOGLE_API_KEY` |
 | `fetch_gameplay.py` | lädt das Release „gameplay“ nach `gameplay/`, mit `--tag szenen` die Studio-Aufnahmen nach `aufnahmen/` | – |
+| `serien.py` | Figuren und Serien (`serien/figuren.json`, `serien/serien.json`): `figur ID` zeigt das Aussehen für Drehbücher, `pruefen --strikt` findet Widersprüche | – |
+| `obsidian.py` | baut aus dem Arbeitsgehirn einen fertigen Obsidian-Ordner (ZIP) mit Gedankenkarte | – |
 | `gehirn.py` | Arbeitsgehirn: `entscheidung`, `gelernt`, `verlauf` eintragen, `suchen`, `zeigen`, `varianten` prüfen (lehnt alles ab, was wie ein Schlüssel aussieht) | – |
 | `sicherung.sh` | `bash studio/sicherung.sh arbeit/<thema>` – Zwischenstand auf einen Sicherungszweig, ohne den Arbeitsstand zu ändern | git |
 
@@ -81,16 +85,18 @@ Umgebungsvariablen der Cloud-Umgebung (GOOGLE-VERBINDEN.md, Teil 5) und werden n
 ## Ein Video von Hand
 
 ```bash
-S=studio/stories/008-moebel-haustier.json; D=studio/drehbuecher/008-moebel-haustier.json
+S=studio/stories/en/012-zauberuhr.json; D=studio/drehbuecher/en/012-zauberuhr.json
 python3 studio/queue.py
-python3 studio/tts.py --story $S --out work/008.mp3 --zeiten work/008.zeiten.json
-node studio/anim/render.cjs --drehbuch $D --zeiten work/008.zeiten.json --pruefen
-node studio/anim/render.cjs --drehbuch $D --zeiten work/008.zeiten.json --vorschau work/008-bogen.jpg
-node studio/anim/render.cjs --drehbuch $D --zeiten work/008.zeiten.json --out work/008-film.mp4
-python3 studio/make_video.py --story $S --voice work/008.mp3 --zeiten work/008.zeiten.json \
-    --film work/008-film.mp4 --captions wort --ton $D --out work/008.mp4      # X1: eigene Geräusche
-python3 studio/uebergabe.py --story $S --video work/008.mp4    # ohne Google
-python3 studio/upload.py --video work/008.mp4 --story $S       # mit Google
+python3 studio/tts.py --vorbereiten --sprache en               # einmal je Container (lädt die Stimme, etwa 4 GB)
+python3 studio/tts.py --story $S --out work/012.mp3 --zeiten work/012.zeiten.json
+python3 studio/wortzeiten.py --stimme work/012.mp3 --zeiten work/012.zeiten.json      # echte Wortzeiten (Englisch)
+node studio/anim/render.cjs --drehbuch $D --zeiten work/012.zeiten.json --pruefen
+node studio/anim/render.cjs --drehbuch $D --zeiten work/012.zeiten.json --vorschau work/012-bogen.jpg
+node studio/anim/render.cjs --drehbuch $D --zeiten work/012.zeiten.json --out work/012-film.mp4
+python3 studio/make_video.py --story $S --voice work/012.mp3 --zeiten work/012.zeiten.json \
+    --film work/012-film.mp4 --captions wort --ton $D --out work/012.mp4      # X1: eigene Geräusche
+python3 studio/uebergabe.py --story $S --video work/012.mp4 --zettel work/012-hochladen.md    # ohne Google
+python3 studio/upload.py --video work/012.mp4 --story $S       # mit Google
 ```
 
 ## Tests (offline, ohne Schlüssel)
@@ -110,5 +116,9 @@ python3 studio/tests/test_ton_geraeusche.py  # eigene Geräusche (numpy, etwa 1 
 python3 studio/tests/test_ton_musik.py     # eigene Musik (numpy, etwa 1 Minute)
 python3 studio/tests/test_baukasten.py     # Baukasten des Skills roblox-szenen
 python3 studio/tests/test_gehirn.py        # Arbeitsgehirn
+python3 studio/tests/test_obsidian.py      # Obsidian-Ordner
+python3 studio/tests/test_serien.py        # Figuren und Serien
+python3 studio/tests/test_wortzeiten.py    # echte Wortzeiten der englischen Stimme
+python3 studio/tests/test_anleitungen.py   # stimmen die Anleitungen mit den Programmen überein?
 (cd studio/anim && npm test)               # Animations-Maschine
 ```

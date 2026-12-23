@@ -14,7 +14,8 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-ANLEITUNGEN = ["studio/DAILY.md", "studio/ENGLISCH.md", "CLAUDE.md"]
+ANLEITUNGEN = ["studio/DAILY.md", "studio/ENGLISCH.md", "CLAUDE.md", "README.md", "studio/README.md", "studio/SETUP.md",
+               "studio/FORMAT.md"]
 
 # Befehl = Programm + Rest der Zeile (Fortsetzung mit \ am Zeilenende gehört dazu)
 BEFEHL = re.compile(r"(?:python3|node|bash)\s+(?:-[A-Za-z]\s+)*((?:studio|\.claude)/[\w./-]+\.(?:py|cjs|mjs|sh))([^\n`|]*)")
@@ -85,6 +86,15 @@ class Anleitungen(unittest.TestCase):
                 fehler.append(f"DAILY.md:{inhalt.count(chr(10), 0, m.start()) + 1 + (e.lineno or 0)}: {e.msg}")
         self.assertGreater(anzahl, 4, "zu wenige Python-Blöcke gefunden – stimmt das Muster noch?")
         self.assertEqual(fehler, [], "\n".join(fehler))
+
+    def test_programm_tabelle_ist_vollstaendig(self):
+        """Jedes Programm in studio/ steht in der Übersicht (studio/README.md), jeder Test in der Test-Liste."""
+        inhalt = text("studio/README.md")
+        programme = sorted(p.name for p in (ROOT / "studio").iterdir() if p.suffix in (".py", ".sh"))
+        fehlt = [n for n in programme if f"`{n}`" not in inhalt]
+        fehlt += [p.name for p in sorted((ROOT / "studio" / "tests").glob("test_*.py")) if p.name not in inhalt]
+        self.assertGreater(len(programme), 10)
+        self.assertEqual(fehlt, [], "fehlt in studio/README.md: " + ", ".join(fehlt))
 
     def test_schritte_stehen_in_der_richtigen_reihenfolge(self):
         nummern = [int(n) for n in re.findall(r"(?m)^## Schritt (\d+)\b", text("studio/DAILY.md"))]

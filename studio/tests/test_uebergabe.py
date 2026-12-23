@@ -236,6 +236,37 @@ class UebergabeTest(unittest.TestCase):
         self.assertIn("#roblox #robloxstory weggelassen", r.stderr)
         self.assertEqual(self.entries(), [])
 
+    def test_note_to_copy(self):
+        teil1 = dict(STORY, title="Giants (Part 1/2)", sprache="en", musik_tipp="Leises\n  Klavier.", teil={"nr": 1, "von": 2})
+        self.write("studio/stories/010-giants-1.json", teil1)
+        self.write("studio/stories/010-giants-2.json", dict(teil1, title="Giants (Part 2/2)", teil={"nr": 2, "von": 2}))
+        zettel = self.root / "work" / "neu" / "010-1.md"
+        r = self.handover("--nur-text", "--zettel", zettel, story="studio/stories/010-giants-1.json", video=None)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        text = zettel.read_text(encoding="utf-8")
+        self.assertIn("TITEL:\nGiants (Part 1/2)\n", text)
+        # derselbe Text wie in der Anleitung, die er in der Nachricht bekommt
+        beschreibung = r.stdout.split("BESCHREIBUNG + HASHTAGS (alles zusammen kopieren):\n", 1)[1].rstrip("\n")
+        self.assertIn(f"BESCHREIBUNG + HASHTAGS:\n{beschreibung}\n\nVORSCHAUBILD: ", text)
+        self.assertIn("thumbnail-brief.png", text)
+        self.assertIn("MUSIK-TIPP: In der YouTube-App „Sound hinzufügen“ → Leises Klavier.\n", text)
+        self.assertIn("Teil 1 von 2 – zuerst hochladen", text)
+        self.assertEqual(self.entries(), [])          # --nur-text trägt weiterhin nichts ein
+        r = self.handover("--nur-text", "--zettel", zettel, story="studio/stories/010-giants-2.json", video=None)
+        self.assertIn("einen Tag nach Teil 1", zettel.read_text(encoding="utf-8"))
+        # mit Eintrag und Video: eigene Musik im Video → kein Sound dazu; ohne „teil“ keine Reihenfolge
+        video = self.root / "work" / "008.mp4"
+        self.write("work/008.mp4.ton.json", {"variante": "X2", "geraeusche": 3, "musik": "warm", "eigene_musik": True,
+                                             "groesse": video.stat().st_size,
+                                             "sha256": hashlib.sha256(video.read_bytes()).hexdigest()})
+        r = self.handover("--zettel", "work/008.md")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("Zettel zum Kopieren: work/008.md", r.stdout)
+        text = (self.root / "work" / "008.md").read_text(encoding="utf-8")
+        self.assertIn("schon eigene Musik – keinen Sound hinzufügen", text)
+        self.assertNotIn("REIHENFOLGE", text)
+        self.assertEqual(len(self.entries()), 1)
+
     def test_gameplay_mode_keeps_texts(self):
         self.write("studio/config.json", dict(CONFIG, modus="gameplay"))
         r = self.handover("--nur-text", story="studio/stories/002-luegen-leuchten.json", video=None)
