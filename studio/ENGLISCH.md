@@ -45,8 +45,9 @@ keine Musik). Deutsch geht weiter wie bisher.
   „Who …?“, „<Name> and <problem>“, „… (Part 1/2)“.
 - **Beschreibung**, 2 Zeilen: ein neugierig machender Satz (eine echte Frage nur ohne „Für Kinder“), dann immer:
   `Animation and narration are computer-generated. All stories are original ideas of this channel.`
-- **Genau 3 Hashtags:** `#animation` + eins von `#story`, `#funny`, `#shortstory`, `#whatif` (nur Was-wäre-wenn),
-  `#inthistown` (nur Stadt-Regel) + `#eckhausen`. **Nie** `#roblox`, `#robloxstory`, `#brookhaven`, `#bloxburg`,
+- **Genau 3 Hashtags:** `#animation` (oder `#BlockyAnimation`, `#AnimatedStory`) + eins von `#story`, `#funny`, `#shortstory`, `#whatif` (nur Was-wäre-wenn) +
+  ein drittes, das wirklich passt: `#inthistown` (Stadt-Regel), `#mythology` (Götter-Geschichte) oder `#eckhausen`
+  (nur wenn die Stadt vorkommt). **Nie** `#roblox`, `#robloxstory`, `#brookhaven`, `#bloxburg`,
   `#minecraft`, `#lego`, `#skibidi`, `#brainrot`. `#forkids` nur bei „Für Kinder“.
 
 ## 4. Glossar – immer gleich übersetzen

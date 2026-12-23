@@ -41,7 +41,8 @@ Bei **Befehlen und Technik** gilt dieses Runbook, wo FORMAT.md abweicht (Stimme 
    Animation (`studio/anim/` – Engine, `render.cjs`, `KATALOG.md`, Paketdateien), `studio/fonts/`,
    `studio/config.json`, `studio/szenen/`, `.claude/`, die Anleitungen (`studio/*.md` außer `ideen.md`,
    `CLAUDE.md`, `README.md`), das Arbeitsgehirn außer den Stellen aus Regel 11, `skills/`, `dist/`,
-   `.claude-plugin/` bleiben beim Tageslauf unverändert. Fehlt der Animation etwas (Ort, Figur), wird
+   `.claude-plugin/` bleiben beim Tageslauf unverändert (Ausnahme: `studio/serien/*.json` nach einem Film,
+   Schritt 9.2). Fehlt der Animation etwas (Ort, Figur), wird
    nichts gebaut – dann eine andere Idee. Hat ein Skript einen Fehler: abbrechen und ihn im Abschluss
    melden.
 5. **Entscheidungen des Besitzers** ändert der Tageslauf nie: Sichtbarkeit (`privacy`), „Für Kinder“
@@ -67,11 +68,33 @@ Bei **Befehlen und Technik** gilt dieses Runbook, wo FORMAT.md abweicht (Stimme 
     Abschnitten von `stand.md` sind für Arbeitssitzungen, nicht für den Tageslauf. Nie Schlüssel,
     E-Mail-Adressen oder private Daten ins Gehirn – das Repository ist öffentlich.
 
+## Englisch – was bei jedem Schritt anders ist (Standard seit 23.12.2026)
+
+Der Besitzer will die Videos auf **Englisch** mit der gefühlvollen Erzählstimme („Hörprobe 1“). Vorbild ist
+**012 EN „Jack Can Stop Time“** – er nannte es perfekt: genau so weitermachen (`FORMAT.md` Regel 12), und **jedes Video
+hat einen echten Plot-Twist mit fairem Hinweis** (Regel 13). Themen zuerst: Götter- und Fähigkeiten-Geschichten. Die
+alten deutschen Videos 008–011 werden **nicht** neu gemacht. Anleitung: `studio/ENGLISCH.md`. Wo dieser Abschnitt und
+ein Schritt unten verschieden sind, gilt dieser Abschnitt:
+
+| Schritt | Englisch |
+|---|---|
+| 2.1 | `queue.py` zeigt englische Geschichten aus `studio/stories/en/` (eine deutsche mit gleichem Namen fällt weg). Teile einer Serie teilen sich eine Nummer (`013-…-1`, `013-…-2`): Teil 2 kommt von selbst nach Teil 1. |
+| 2.3.1 Idee | Reihenfolge aus `gehirn/stand.md` „Als Nächstes“, dann `gehirn/goetter-top5.md`, dann die offenen Ideen 73–92. Gibt es `studio/pakete/NNN-…/paket.md`: Geschichte, Bilder-Plan und Titel **daraus** nehmen. Braucht das Paket neue Bauteile („Bauliste“), die es in `KATALOG.md` noch nicht gibt: nicht bauen, die nächste Idee nehmen. |
+| 2.3 Datei | `studio/stories/en/NNN-stichwort.json` mit `"sprache": "en"`; `NNN` = Nummer der Idee (z. B. `076`), wenn frei, sonst die `Nächste freie Nummer`. Zusätzliche Felder: `"twist"` (Wendung in einem Satz) und `"hinweis"` (wo der frühe Hinweis steckt). |
+| 2.3.4 Text | 120–150 Wörter, viele kurze Sätze (`ENGLISCH.md` §2, natürliches US-Englisch). `queue.py --timings` schätzt die Länge (Ziel 50–57 s Sprache). |
+| 2.3.6 Felder | Titel ≤ 50 Zeichen ohne „Roblox“, Beschreibung mit „Animation and narration are computer-generated. All stories are original ideas of this channel.“, 3 Hashtags nach `ENGLISCH.md` §3. |
+| 2.3.8 | Piper-Lautschrift gilt nur für Deutsch. Meldet Schritt 3 „Satz N klingt evtl. nicht ganz sauber“: Wort ändern oder `"aussprache"` ergänzen. |
+| 3 Stimme | Dieselben Befehle – `"sprache": "en"` genügt; dauert etwa 3–5 Minuten. Fehlt die Stimme: `python3 studio/tts.py --vorbereiten --sprache en` (einmal, ca. 4 GB). **Direkt danach** Wortzeiten messen, sonst laufen die Untertitel nach: `python3 studio/wortzeiten.py --stimme work/NNN.mp3 --zeiten work/NNN.zeiten.json`. V2/V3 (`--rate`) gibt es hier nicht. |
+| 4 Drehbuch | `studio/drehbuecher/en/`; Schilder und Texte im Bild englisch, deutsche Standard-Schilder überschreiben (`ENGLISCH.md` §5). Bekannte Figuren: `python3 studio/serien.py figur ID`. |
+| 6 Schnitt | Folgt ein weiterer Teil, der schon geschrieben ist: `--teilkarte "PART 2 COMING SOON…"` (richtige Nummer). Sonst keine Karte. |
+| 8 Übergabe | Zusammen mit dem Video auch `studio/marke/thumbnail-brief.png` senden (Vorschaubild für **alle** Videos) – `files` = [Video, Vorschaubild]. |
+| Zweiteiler | Titel „(Part 1/2)“, „(Part 2/2)“ bzw. „(Part 1)“, „(Part 2)“ … – sonst wie im Abschnitt „Zweiteiler“. |
+
 **Platzhalter:** `DATUM` = Ausgabe von `TZ=Europe/Berlin date +%F`, `WOCHENTAG` = Ausgabe von
 `TZ=Europe/Berlin date +%u` (1 = Montag). `MODUS` = `ÜBERGABE` oder `UPLOAD` (Schritt 0.7).
 `STORY` = Pfad der heutigen Geschichte, `SLUG` = ihr Dateiname ohne `.json` (z. B. `010-mond-schluckauf`),
-`NNN` = ihre dreistellige Nummer, `DREHBUCH` = `studio/drehbuecher/SLUG.json` (gleicher Name wie die
-Geschichte), `TITEL` = ihr Titel, `MAX` = `max_seconds` aus `studio/config.json`, `VARIANTEN` = die
+`NNN` = ihre dreistellige Nummer, `DREHBUCH` = `studio/drehbuecher/en/SLUG.json` (deutsche Geschichten:
+`studio/drehbuecher/SLUG.json`; gleicher Name wie die Geschichte), `TITEL` = ihr Titel, `MAX` = `max_seconds` aus `studio/config.json`, `VARIANTEN` = die
 Kürzel aus dem Feld `varianten` der Geschichte plus O, L, K (Schritt 4) und V (Schritt 3).
 
 **Selbst gestartet:** Hat der Besitzer den Lauf in dieser Sitzung verlangt („Mach jetzt ein Video“),
@@ -256,7 +279,7 @@ python3 studio/queue.py
 - `Letzter Upload vor X h` zählt Uploads **und** Übergaben. X kleiner als 20 → Regel 3: kein neues
   Video. Gibt es eine Fortsetzung (0.2), läuft nur sie weiter (bis Schritt 9). Sonst – etwa beim
   zweiten Lauf eines gelungenen Tages – nichts ändern und nichts speichern: direkt zum Abschluss.
-- Steht in derselben Zeile ein Titel mit „(Teil 2/2)“ und X ist kleiner als 30: heute erscheint Teil 2
+- Steht in derselben Zeile ein Titel mit „(Teil 2/2)“ oder „(Part 2)“/„(Part 2/2)“ und X ist kleiner als 30: heute erscheint Teil 2
   – auch dann kein neues Video.
 - Exit-Code 1 (z. B. `published.json` beschädigt): Abbruch (technischer Fehler). `WARNUNG`-Zeilen in
   den Abschluss.
@@ -429,6 +452,8 @@ der Besitzer):
    sein). Fehlt nur ein kleines Requisit, die Szene mit Vorhandenem erzählen; fehlt Zentrales: die
    nächste Idee. Passt keine Idee: eine **komplett eigene** Idee aus Geschichtentyp × Hook × Ende
    (`gehirn/varianten.md`, Bereiche G, H, E) – nie etwas aus Trendberichten oder von anderen Creatorn.
+   Gehört die Idee zu einer Serie oder kommen bekannte Figuren vor: `python3 studio/serien.py serie ID` (Regel, offene
+   Fäden) und `python3 studio/serien.py figur ID` – Aussehen genau so ins Drehbuch übernehmen.
 2. **Varianten wählen und prüfen**, bevor du schreibst: aus `gehirn/varianten.md` je eine aus G (Typ),
    H (Hook), A (Aufbau), E (Ende), F (Hauptfigur), T (Titel) und B (Beschreibung). Dann:
 
@@ -531,13 +556,13 @@ for f in sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json") + glob.glob("
     if s.get("alt"):
         continue
     fehler, hinweis = [], []
+    en = str(s.get("sprache", "de")).lower().startswith("en")
     fehlt = [k for k in ("title", "hook", "text", "description", "hashtags") if k not in s]
     if fehlt:
         fehler.append("Feld fehlt: " + ", ".join(fehlt))
     else:
         t, titel = s["text"], s["title"]
         w = len(t.split())
-        en = str(s.get("sprache", "de")).lower().startswith("en")
         von = 60 if s.get("teil") else 100  # Teile einer Serie dürfen 30 s kurz sein
         if not von <= w <= 175: fehler.append(f"{w} Wörter statt {von}-175")
         elif en and w > 160: hinweis.append(f"{w} Wörter: englische Stimme spricht langsamer, Ziel höchstens 160 für 60 s")
@@ -553,9 +578,9 @@ for f in sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json") + glob.glob("
         else:
             klein = {x.casefold() for x in h}
             if klein & VERBOTEN: fehler.append("verbotener Hashtag: " + ", ".join(sorted(klein & VERBOTEN)))
-            if "#animation" not in klein: fehler.append("#animation fehlt")
+            if not any("animat" in h for h in klein): fehler.append("ein Animations-Hashtag fehlt (#animation, #BlockyAnimation, #AnimatedStory)")
             if "#fürkinder" in klein and not kinder: fehler.append("#fürkinder nur bei made_for_kids true")
-            if "#eckhausen" not in klein: hinweis.append("#eckhausen fehlt")
+            if not en and "#eckhausen" not in klein: hinweis.append("#eckhausen fehlt")
         saetze = [x for x in re.split(r"(?<=[.!?:])\s+", t.strip()) if x]
         lang = [f"S{i:02d}" for i, x in enumerate(saetze, 1) if len(x.split()) > 12]
         if lang: hinweis.append("Sätze über 12 Wörter: " + ", ".join(lang))
@@ -624,10 +649,9 @@ mit grep suchen). Dazu `FORMAT.md` §5 und §6. Wähle die Varianten O (Orte), L
   Wunder `weissblitz` (höchstens 3–4), Ende warm. 2–4 Orte, 1–2 Figuren pro Einstellung, Gefühle über
   die Gesichter.
 - **Untertitel-Band frei:** keine Gesichter und Pointen in 54–63 % der Bildhöhe (dort steht das Wort).
-- **Serienfiguren sehen immer gleich aus:** ihre `figuren`-Einträge aus dem neuesten Drehbuch
-  übernehmen, in dem sie schon vorkommen (`grep -l '"Jori"' studio/drehbuecher/*.json`). Gibt es noch
-  keins: ein eigenes, unverwechselbares Aussehen festlegen (eigene Farbe und Frisur, `FORMAT.md` §9).
-- Schrift im Bild auf Deutsch, keine echten Marken.
+- **Serienfiguren sehen immer gleich aus:** den Block aus `python3 studio/serien.py figur ID` übernehmen
+  (alle Figuren: `python3 studio/serien.py liste`). Gibt es sie dort noch nicht: ein eigenes, unverwechselbares Aussehen festlegen (eigene Farbe und Frisur, `FORMAT.md` §9).
+- Schrift im Bild in der Sprache der Geschichte (Englisch: Tabelle in `ENGLISCH.md` §5), keine echten Marken.
 
 Sobald `--pruefen` (4.2) keine Fehler mehr meldet: **→ Speichern „Drehbuch NNN geschrieben“**.
 
@@ -863,6 +887,8 @@ Immer – auch ohne Video und nach einem Abbruch.
    (das X-Kürzel aus der Zeile `Ton:` von `make_video.py`; ohne eigenen Ton X0)
    (bei UPLOAD „hochgeladen“ und der Link). Ohne Video nur, wenn etwas schiefging: eine Zeile mit dem
    Grund (ohne das Wort „Varianten:“). Scheitert `gehirn.py`: Hinweis, weiter.
+   **Serien-Datenbank:** neue Figuren (genauer Block aus dem Drehbuch) und den Stand der Folge in
+   `studio/serien/` eintragen, dann `python3 studio/serien.py pruefen --strikt`.
 3. **Gelernt:** Nur eine neue Falle mit Lösung (z. B. ein Wort, das die Stimme falsch spricht; eine
    Drehbuch-Einstellung, die nie gut aussieht):
    `python3 studio/gehirn.py gelernt "…"`. Nichts eintragen, was schon in `gehirn/gelernt.md` steht.

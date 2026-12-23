@@ -305,6 +305,61 @@ class QueueTest(unittest.TestCase):
             self.assertFalse([w for w in json.loads(r.stdout)["warnungen"] if "reihenfolge.json" in w])
 
     # ------------------------------------------------------------ Aufnahmen
+    # ------------------------------------------------------------ Englisch und Serien-Teile
+    def en_story(self, title, text="One sentence here. Another one follows."):
+        return dict(story(title, text=text), sprache="en")
+
+    def test_english_story_replaces_german_one(self):
+        self.write("studio/stories/012-uhr.json", story("Uhr"))
+        self.write("studio/stories/en/012-uhr.json", self.en_story("Watch"))
+        self.write("studio/drehbuecher/012-uhr.json", {})
+        self.write("studio/drehbuecher/en/012-uhr.json", {})
+        state = self.state()
+        self.assertEqual([e["story"] for e in state["unveroeffentlicht"]], ["studio/stories/en/012-uhr.json"])
+        self.assertEqual(state["naechste"]["drehbuch"], "studio/drehbuecher/en/012-uhr.json")
+        self.assertEqual(state["warnungen"], [])
+        # Übergeben zählt, egal in welcher Sprache (gleicher Dateiname)
+        self.write("studio/published.json", [{"story": "studio/stories/en/012-uhr.json", "uebergeben": True,
+                                              "title": "Watch", "uploaded_at": iso(1)}])
+        self.assertEqual(self.state()["unveroeffentlicht"], [])
+
+    def test_series_parts_share_a_number(self):
+        for teil in (1, 2, 3):
+            self.write(f"studio/stories/en/013-malen-{teil}.json", self.en_story(f"Part {teil}"))
+        self.write("studio/drehbuecher/en/013-malen-1.json", {})
+        self.write("studio/published.json", [{"story": "studio/stories/en/013-malen-1.json", "uebergeben": True,
+                                              "title": "Part 1", "uploaded_at": iso(1)}])
+        state = self.state()
+        self.assertEqual(state["warnungen"], [])
+        self.assertEqual([e["story"][-8:] for e in state["unveroeffentlicht"]], ["n-2.json", "n-3.json"])
+        self.assertIsNone(state["naechste"]["drehbuch"])  # nie das Drehbuch eines anderen Teils
+        self.assertEqual(state["naechste_freie_nummer"], "014")
+        self.write("studio/stories/en/013-anders.json", self.en_story("Other"))
+        self.assertIn("Mehrere Geschichten mit der Nummer 013 – bitte umbenennen.", self.state()["warnungen"])
+
+    def test_german_screenplay_fallback_skips_sound_files(self):
+        self.write("studio/stories/009-alt.json", story("Alt"))
+        self.write("studio/drehbuecher/009-neu.toene.json", {})
+        self.assertIsNone(self.state()["naechste"]["drehbuch"])
+        self.write("studio/drehbuecher/009-neuer.json", {})
+        self.assertEqual(self.state()["naechste"]["drehbuch"], "studio/drehbuecher/009-neuer.json")
+
+    def test_next_number_avoids_idea_numbers(self):
+        self.write("studio/stories/013-dreizehn.json", story("A"))
+        self.assertEqual(self.state()["naechste_freie_nummer"], "014")
+        self.write("studio/stories/en/081-gods-1.json", self.en_story("Gods"))
+        self.assertEqual(self.state()["naechste_freie_nummer"], "101")
+        self.write("studio/stories/en/101-new.json", self.en_story("New"))
+        self.assertEqual(self.state()["naechste_freie_nummer"], "102")
+
+    def test_english_timings(self):
+        self.write("studio/stories/en/081-gods-1.json", self.en_story("Gods", "One two three. Four five six seven."))
+        out = self.run_queue("--timings", "81", "--json")
+        self.assertEqual(out.returncode, 0, out.stderr)
+        saetze = json.loads(out.stdout)[0]["saetze"]
+        self.assertAlmostEqual(saetze[0]["bis"] - saetze[0]["von"], 3 / 3.3, places=1)
+        self.assertAlmostEqual(saetze[1]["bis"] - saetze[1]["von"], 4 / 3.3, places=1)
+
     def test_recording_names(self):
         for name in ("006.mp4", "006 Aufnahme.MOV", "006-final.webm", "007_take2.mkv", "0061.mp4", "06.mp4",
                      "006.txt", ".006.mp4.5.part", "x006.mp4", "008.MP4"):

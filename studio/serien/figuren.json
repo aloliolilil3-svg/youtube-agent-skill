@@ -1,0 +1,401 @@
+{
+  "hinweis": "Steckbriefe der Figuren. „aussehen“ = genau der Block für „figuren“ im Drehbuch (python3 studio/serien.py figur ID). Nach jedem Film ergänzen – siehe README.md.",
+  "figuren": {
+    "jack": {
+      "name": "Jack",
+      "serie": "zauberuhr",
+      "rolle": "Teenager, neugierig und vorwitzig; am Ende mutig – er rettet Emma, obwohl er den Preis kennt",
+      "faehigkeit": "hält mit der goldenen Uhr die Zeit an",
+      "schwaeche": "jeder Klick macht ihn älter (graue Strähne → grauer Bart → Opa mit Stock)",
+      "merkmale": "gelber Kapuzenpulli – daran erkennt Emma den alten Mann; Alterung über Feld alterung (0 = jung)",
+      "varianten": {
+        "jack_alt": "älter durch die Uhr"
+      },
+      "aussehen": {
+        "alter": "teen",
+        "haut": "hell",
+        "haare": "strubbel",
+        "haarfarbe": "#7a4a2a",
+        "oberteil": "gelb",
+        "aermel": "lang",
+        "hose": "#26262c",
+        "schuhe": "#f2f2ee",
+        "extras": [
+          "kapuzenpulli"
+        ],
+        "alterung": 0
+      }
+    },
+    "emma": {
+      "name": "Emma",
+      "serie": "zauberuhr",
+      "rolle": "Jacks kleine Schwester, macht ihm alles nach",
+      "faehigkeit": "ihre Umarmung dreht die Uhr zurück (Herz auf dem Deckel leuchtet)",
+      "merkmale": "klebt sich einen Wattebart an; will am Ende selbst die Uhr („Not until you're eighty“)",
+      "varianten": {
+        "emma_bart": "mit Wattebart"
+      },
+      "aussehen": {
+        "alter": "kind",
+        "haut": "hell",
+        "haare": "zoepfe",
+        "haarfarbe": "#7a4a2a",
+        "oberteil": "lila",
+        "aermel": "lang",
+        "hose": "#3d4f8a",
+        "schuhe": "#f3a6c4",
+        "motiv": "herz",
+        "motivfarbe": "rosa",
+        "extras": [
+          "kapuzenpulli",
+          "zopfgummis"
+        ],
+        "extra_farbe": "#ff6fae"
+      }
+    },
+    "uhrmacher": {
+      "name": "The clockmaker",
+      "serie": "zauberuhr",
+      "rolle": "geheimnisvoller alter Mann, verschenkt die Uhr und löst sich in Goldstaub auf",
+      "merkmale": "flüstert „Emergencies only“; auf dem Uhrendeckel ein Herz",
+      "englisch": "the clockmaker",
+      "aussehen": {
+        "alter": "senior",
+        "haut": "hell",
+        "haare": "zauselkranz",
+        "haarfarbe": "#d9d6d0",
+        "oberteil": "#4a5e3a",
+        "motiv": "weste",
+        "aermel": "lang",
+        "hose": "#3b3430",
+        "schuhe": "#2a2420",
+        "extras": [
+          "mantel",
+          "uhrkette",
+          "brille",
+          "schnauzbart",
+          "spitzbart",
+          "falten"
+        ],
+        "extra_farbe": "#6e4a2c"
+      }
+    },
+    "finn": {
+      "name": "Finn",
+      "serie": "gemalt-lebendig",
+      "rolle": "Ich-Erzähler, liebt seinen Hund Buddy über alles",
+      "faehigkeit": "zeichnet – in dieser Stadt wird jede Zeichnung für 60 Sekunden lebendig (roter Countdown)",
+      "merkmale": "blauer Pulli mit weißem Blitz, roter Stift (in Teil 2 aufgebraucht)",
+      "aussehen": {
+        "alter": "kind",
+        "haut": "hell",
+        "haare": "stufenschnitt",
+        "haarfarbe": "#8a5a33",
+        "oberteil": "#1e88ff",
+        "motiv": "blitz_klein",
+        "motivfarbe": "weiss",
+        "hose": "#1d1d22",
+        "schuhe": "weiss",
+        "extras": [
+          "kapuzenpulli"
+        ]
+      }
+    },
+    "buddy": {
+      "name": "Buddy",
+      "serie": "gemalt-lebendig",
+      "rolle": "Finns Welpe; verschwindet und rettet den anderen Jungen vor dem Riesenhuhn",
+      "faehigkeit": "mutig; feine Nase",
+      "merkmale": "rotes Halsband. Ein GEZEICHNETER Buddy trägt immer den roten Countdown über dem Kopf und den gemalten Look",
+      "aussehen": {
+        "koerper": "welpe",
+        "fell": "#c98a3a",
+        "ohren": "#5a3920",
+        "halsbandfarbe": "rot"
+      }
+    },
+    "kein_talent": {
+      "name": "The no-talent kid",
+      "serie": "gemalt-lebendig",
+      "rolle": "zeichnet furchtbar – sein Riesenhuhn jagt ihn (Teil 1); zeichnet danach Buddy, um Finn zu holen (Teil 2–3)",
+      "schluessel": "junge",
+      "merkmale": "Brille, gestreiftes grünes Shirt; nie ausgelacht – seine Zeichnungen retten am Ende Buddy",
+      "aussehen": {
+        "alter": "kind",
+        "haut": "dunkel",
+        "haare": "locken",
+        "haarfarbe": "#2b1d14",
+        "oberteil": "#46a83a",
+        "motiv": "streifen",
+        "motivfarbe": "#f7cf2d",
+        "hose": "dunkelblau",
+        "schuhe": "rot",
+        "extras": [
+          "brille"
+        ]
+      }
+    },
+    "max": {
+      "name": "Max",
+      "serie": "made-to-match",
+      "rolle": "Ich-Erzähler, das stärkste Kind der Stadt; einsam, weil sich niemand traut, mit ihm zu spielen",
+      "faehigkeit": "hebt Schulbusse",
+      "schwaeche": "Angst, aus Versehen jemandem wehzutun (bewegt die Hände ganz vorsichtig)",
+      "merkmale": "rotes Trikot mit weißer 1; nie Gold oder Rüstung (Design-Sperre Fate)",
+      "aussehen": {
+        "alter": "kind",
+        "haut": "hell",
+        "haare": "stoppeln",
+        "haarfarbe": "#e3c16f",
+        "augenfarbe": "#1f3a6b",
+        "oberteil": "rot",
+        "motiv": "zahl",
+        "motiv_text": "1",
+        "motivfarbe": "weiss",
+        "unterteil": "shorts",
+        "hose": "schwarz",
+        "schuhe": "weiss"
+      }
+    },
+    "fern": {
+      "name": "Fern",
+      "serie": "made-to-match",
+      "rolle": "Mädchen, das die Götter aus Lehm für Max gemacht haben – damit er nie allein ist",
+      "faehigkeit": "genauso stark wie Max; macht jede Bewegung im selben Moment nach (Spiegel)",
+      "merkmale": "Blätter im Haar, barfuß, schnuppert an allem; nie langes grünes Haar oder weißes Gewand (Design-Sperre Fate)",
+      "varianten": {
+        "fern_lehm": "ganz aus Lehm, Augen zu – nur bei der Entstehung"
+      },
+      "aussehen": {
+        "alter": "kind",
+        "haut": "mittel",
+        "haare": "lang",
+        "haarfarbe": "#4a2c17",
+        "augenfarbe": "#1f4d2b",
+        "oberteil": "#3f6b2a",
+        "aermel": "lang",
+        "hose": "braun",
+        "schuhe": "#e8b48a",
+        "extras": [
+          "blaetter_haar"
+        ]
+      }
+    },
+    "wolkenstier": {
+      "name": "The thundercloud bull",
+      "serie": "made-to-match",
+      "rolle": "Stier aus Gewitterwolken, Gegenstück der Götter für beide – wird ihr Freund",
+      "schluessel": "stier",
+      "faehigkeit": "drückt genau so stark zurück, wie man drückt; Streicheln macht er auch nach; Regen lässt den Wald wachsen",
+      "merkmale": "goldene Hörner, runde freundliche Augen wie ein Welpe; Größe im Film 2",
+      "aussehen": {
+        "koerper": "wolkenstier",
+        "groesse": 1
+      }
+    },
+    "lotta": {
+      "name": "Lotta",
+      "serie": "eckhausen",
+      "rolle": "Ich-Erzählerin (008), Haustier ist ein Kühlschrank",
+      "aussehen": {
+        "alter": "kind",
+        "haut": "hell",
+        "haare": "zwei_dutts",
+        "haarfarbe": "#b5562a",
+        "oberteil": "pink",
+        "motiv": "herz",
+        "motivfarbe": "weiss",
+        "hose": "dunkelblau",
+        "schuhe": "gelb"
+      }
+    },
+    "brummi": {
+      "name": "Brummi",
+      "serie": "eckhausen",
+      "rolle": "Lottas Haustier: ein Kühlschrank, der wie ein Hund hüpft und mit der Tür wedelt",
+      "faehigkeit": "friert alles ein, voller Eis",
+      "varianten": {
+        "brummi_voll": "Tür offen, voller Eis"
+      },
+      "aussehen": {
+        "koerper": "kuehlschrank",
+        "farbe": "#9fe8d0",
+        "akzent": "#3a8fd6",
+        "inhalt": "eis"
+      }
+    },
+    "ben": {
+      "name": "Ben",
+      "serie": "eckhausen",
+      "rolle": "Lottas bester Freund; sein Haustier ist das Sofa Schnurri",
+      "aussehen": {
+        "alter": "kind",
+        "haut": "dunkel",
+        "haare": "afro",
+        "haarfarbe": "schwarz",
+        "oberteil": "gruen",
+        "motiv": "dino",
+        "motivfarbe": "gelb",
+        "unterteil": "shorts",
+        "hose": "beige",
+        "schuhe": "rot"
+      }
+    },
+    "schnurri": {
+      "name": "Schnurri",
+      "serie": "eckhausen",
+      "rolle": "Bens Sofa, schnurrt",
+      "aussehen": {
+        "koerper": "sofa",
+        "farbe": "#e36f4f",
+        "kissen": "#ffd166"
+      }
+    },
+    "toasti": {
+      "name": "Toasti",
+      "serie": "eckhausen",
+      "rolle": "Toaster der kleinen Schwester, läuft gern weg",
+      "aussehen": {
+        "koerper": "toaster",
+        "farbe": "#ff5a3d",
+        "groesse": 1.6
+      }
+    },
+    "jori": {
+      "name": "Jori",
+      "serie": "eckhausen",
+      "rolle": "Ich-Erzähler (010), neugierig; erst keine Atemwolke, dann die größte der Stadt",
+      "faehigkeit": "malt mit Atemwolken",
+      "varianten": {
+        "jori_heilig": "mit Heiligenschein",
+        "jori_frei": "Schal unten (010)"
+      },
+      "aussehen": {
+        "alter": "kind",
+        "haut": "hell",
+        "haare": "kurz",
+        "haarfarbe": "#9a5a2e",
+        "oberteil": "gelb",
+        "aermel": "lang",
+        "motiv": "blitz",
+        "motivfarbe": "#e0403a",
+        "hose": "dunkelblau",
+        "schuhe": "rot"
+      }
+    },
+    "pia": {
+      "name": "Pia",
+      "serie": "eckhausen",
+      "rolle": "Joris große Schwester, macht immer Pläne; heimlich selbst neugierig",
+      "faehigkeit": "haucht Herzen",
+      "aussehen": {
+        "alter": "kind",
+        "groesse": 1.12,
+        "haut": "hell",
+        "haare": "flechtzopf",
+        "haarfarbe": "#9a5a2e",
+        "oberteil": "tuerkis",
+        "aermel": "lang",
+        "motiv": "herz",
+        "motivfarbe": "weiss",
+        "hose": "lila",
+        "schuhe": "weiss"
+      }
+    },
+    "papa_jori": {
+      "name": "Papa (Joris Familie)",
+      "serie": "eckhausen",
+      "rolle": "haucht funkelnde Sterne",
+      "schluessel": "papa",
+      "aussehen": {
+        "alter": "erwachsen",
+        "haut": "hell",
+        "haare": "locken",
+        "haarfarbe": "#9a5a2e",
+        "oberteil": "gruen",
+        "aermel": "lang",
+        "hose": "braun",
+        "schuhe": "dunkelbraun",
+        "extras": [
+          "brille"
+        ]
+      },
+      "drehbuecher": [
+        "010-atemwolken.json",
+        "011-geschenk-nicht-anschauen.json"
+      ]
+    },
+    "mama_jori": {
+      "name": "Mama (Joris Familie)",
+      "serie": "eckhausen",
+      "rolle": "Mutter von Pia und Jori",
+      "schluessel": "mama",
+      "aussehen": {
+        "alter": "erwachsen",
+        "haut": "hell",
+        "haare": "bob",
+        "haarfarbe": "#3b2416",
+        "oberteil": "#c0392b",
+        "motiv": "stern",
+        "motivfarbe": "#f2c14e",
+        "aermel": "lang",
+        "hose": "dunkelblau",
+        "schuhe": "schwarz"
+      },
+      "drehbuecher": [
+        "010-atemwolken.json",
+        "011-geschenk-nicht-anschauen.json"
+      ]
+    },
+    "oma_bolzen": {
+      "name": "Oma Bolzen",
+      "serie": "eckhausen",
+      "rolle": "Erfinder-Oma, schenkt das Geduldsspiel",
+      "schluessel": "oma",
+      "englisch": "Grandma Bolzen",
+      "merkmale": "Schwimmbrille auf der Stirn, Schürze",
+      "aussehen": {
+        "alter": "senior",
+        "haut": "hell",
+        "haare": "dutt",
+        "oberteil": "#2f6fdb",
+        "aermel": "lang",
+        "unterteil": "rock",
+        "hose": "#6d4c8a",
+        "schuhe": "braun",
+        "extras": [
+          "schwimmbrille_stirn",
+          "schuerze"
+        ],
+        "extra_farbe": "#8a5a33"
+      },
+      "drehbuecher": [
+        "010-atemwolken.json",
+        "011-geschenk-nicht-anschauen.json"
+      ]
+    },
+    "eckbert": {
+      "name": "Bürgermeister Eckbert",
+      "serie": "eckhausen",
+      "rolle": "redet ganze Wolkenberge",
+      "englisch": "Mayor Eckbert",
+      "aussehen": {
+        "alter": "erwachsen",
+        "groesse": 1.05,
+        "haut": "gebraeunt",
+        "haare": "haarkranz",
+        "haarfarbe": "grau",
+        "oberteil": "dunkelblau",
+        "aermel": "lang",
+        "hose": "dunkelgrau",
+        "schuhe": "schwarz",
+        "extras": [
+          "hut",
+          "schnurrbart",
+          "fliege"
+        ],
+        "extra_farbe": "rot"
+      }
+    }
+  }
+}

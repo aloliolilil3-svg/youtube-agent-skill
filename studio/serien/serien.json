@@ -1,0 +1,106 @@
+{
+  "hinweis": "Serien mit Regel, Folgen, offenen Fäden. Nach jedem Film ergänzen – siehe README.md.",
+  "serien": {
+    "zauberuhr": {
+      "titel": "Jack Can Stop Time – But It Makes Him Older",
+      "sprache": "en",
+      "kategorie": "Fähigkeiten",
+      "regel": "The golden watch stops time – but every click makes you older.",
+      "folgen": [
+        {
+          "nr": 1,
+          "geschichte": "studio/stories/en/012-zauberuhr.json",
+          "status": "geschickt 23.12.2026 – REFERENZ (vom Besitzer „perfekt“)"
+        }
+      ],
+      "ende": "abgeschlossen; Schlusspointe: Emma will die Uhr – „Not until you're eighty“",
+      "naechste": "möglich: Emma klickt heimlich (noch nicht geplant)"
+    },
+    "gemalt-lebendig": {
+      "titel": "In This Town, Everything You Draw Comes Alive",
+      "sprache": "en",
+      "kategorie": "Welt-Regel / Fähigkeiten",
+      "regel": "Everything you draw comes alive for exactly 60 seconds – a red countdown floats above it, then it bursts into colourful cubes.",
+      "folgen": [
+        {
+          "nr": 1,
+          "geschichte": "studio/stories/en/013-gemalt-lebendig-1.json",
+          "status": "geschickt 23.12.2026 – erst mit Teil 2 hochladen"
+        },
+        {
+          "nr": 2,
+          "geschichte": "studio/stories/en/013-gemalt-lebendig-2.json",
+          "status": "in Arbeit"
+        },
+        {
+          "nr": 3,
+          "geschichte": "studio/stories/en/013-gemalt-lebendig-3.json",
+          "status": "in Arbeit"
+        }
+      ],
+      "ende": "Teil 3 schließt ab: Buddy hatte den Jungen vor dessen Riesenhuhn gerettet, der Junge zeichnete Buddy, um Finn zu finden"
+    },
+    "made-to-match": {
+      "titel": "I Lift Buses, So the Gods Made My Match",
+      "sprache": "en",
+      "kategorie": "Götter & Mythen",
+      "regel": "Whoever is too strong gets a match from the gods – exactly as strong.",
+      "folgen": [
+        {
+          "nr": 1,
+          "geschichte": "studio/stories/en/081-gods-made-my-match-1.json",
+          "status": "in Arbeit"
+        },
+        {
+          "nr": 2,
+          "geschichte": "studio/stories/en/081-gods-made-my-match-2.json",
+          "status": "in Arbeit"
+        }
+      ],
+      "ende": "Teil 2 schließt ab: Die Stadt spielt mit Max, Fern, dem Stier und dem Riesen mit den sieben Mänteln",
+      "offen": [
+        "Wer schreibt die roten Briefe? (Götter nur als goldene Hände zeigen)",
+        "Riese mit sieben Mänteln: Steckbrief nach dem Film eintragen"
+      ],
+      "naechste": "Idee 86 „In This World, the Gods Only Lend You Powers“ (Pilot der Brief-Reihe); der Windbriefträger aus Idee 77 trägt alle Briefe aus"
+    },
+    "eckhausen": {
+      "titel": "Geschichten aus Eckhausen (deutsch, alt)",
+      "sprache": "de",
+      "kategorie": "Welt-Regel",
+      "regel": "In Eckhausen gilt jede Woche eine andere verrückte Regel.",
+      "folgen": [
+        {
+          "nr": 1,
+          "geschichte": "studio/stories/008-moebel-haustier.json",
+          "status": "geschickt 20.12.2026",
+          "titel": "Mein Haustier ist ein Kühlschrank"
+        },
+        {
+          "nr": 2,
+          "geschichte": "studio/stories/009-schwerkraft-dienstag.json",
+          "status": "geschickt 20.12.2026",
+          "titel": "Schwerkraft-Dienstag"
+        },
+        {
+          "nr": 3,
+          "geschichte": "studio/stories/010-atemwolken.json",
+          "status": "geschickt 20.12.2026",
+          "titel": "Atemwolken"
+        },
+        {
+          "nr": 4,
+          "geschichte": "studio/stories/011-geschenk-nicht-anschauen.json",
+          "status": "geschickt 20.12.2026",
+          "titel": "Schau dieses Geschenk nicht zu lange an"
+        }
+      ],
+      "ende": "NICHT neu machen (Besitzer, 23.12.2026). Figuren dürfen in neuen englischen Geschichten wieder auftauchen."
+    }
+  },
+  "welt": {
+    "rote_briefe": "Briefe der Götter: dunkelrot, Goldrand, schwarzes Siegel mit goldener Krone und Stern (= Kanal-Krone, studio/marke/). Requisit roter_brief, roter Lichtstrahl vom Himmel.",
+    "goetter": "Unsere Götter zeigen wir nur als zwei riesige Hände aus goldenem Licht (Requisit goetterhand) – ohne Gesicht, ohne echte Religion.",
+    "teil_karte": "Serien enden mit „PART N COMING SOON…“ (make_video.py --teilkarte) – nur wenn der nächste Teil wirklich kommt."
+  }
+}

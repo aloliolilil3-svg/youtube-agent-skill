@@ -8,14 +8,16 @@ Benutzung (im Hauptordner des Repositorys):
                                           geschätzte Zeit jedes Satzes (für Drehbücher und Szenen-Pläne)
 
 Quellen:
-- studio/stories/NNN-*.json – die Geschichten. "studio": true = für eine Studio-Aufnahme
+- studio/stories/en/NNN-*.json – die englischen Geschichten (Standard seit 23.12.2026, ENGLISCH.md). Gibt es
+  eine deutsche Geschichte mit gleichem Namen, zählt nur die englische.
+- studio/stories/NNN-*.json – ältere deutsche Geschichten. "studio": true = für eine Studio-Aufnahme
   reserviert: Sie wird nie ohne ihre Aufnahme gemacht, sondern wartet darauf. "alt": true = alte
   Geschichte aus der Gameplay-Zeit: kommt ganz zuletzt und zählt nicht für queue_min.
 - studio/reihenfolge.json – Liste der Geschichten, die der Besitzer zuerst will, z. B.
   ["008-moebel-haustier", "009-schwerkraft-dienstag"] (Dateiname ohne .json oder Nummer).
 - studio/published.json – schon veröffentlichte Geschichten, auch die dem Besitzer übergebenen
   ("uebergeben": true, noch ohne Video-ID – studio/uebergabe.py).
-- studio/drehbuecher/NNN-*.json – Drehbücher für die Animation (Spalte „Drehbuch“).
+- studio/drehbuecher/NNN-*.json bzw. en/NNN-*.json – Drehbücher für die Animation (Spalte „Drehbuch“).
 - aufnahmen/ – Studio-Aufnahmen (python3 studio/fetch_gameplay.py --tag szenen --dest aufnahmen).
   Eine Datei gehört zu Geschichte NNN, wenn ihr Name mit NNN beginnt und danach keine Ziffer
   folgt, z. B. 006.mp4 oder „006 Aufnahme.mp4“ (Endungen .mp4 .mov .mkv .webm).
@@ -26,7 +28,9 @@ Status: „bereit“, „reserviert – wartet auf Aufnahme“, „Aufnahme vorh
 Reihenfolge: (1) wie in studio/reihenfolge.json, (2) übrige Geschichten ohne "alt", (3) "alt"-Geschichten;
 in (2) und (3) zuerst die mit Studio-Aufnahme, dann die übrigen nach Nummer, reservierte ohne Aufnahme
 zuletzt. Nächste Geschichte: die erste nutzbare (nicht reserviert ohne Aufnahme). „Neue Geschichten nötig“
-zählt nur nutzbare Geschichten ohne "alt".
+zählt nur nutzbare Geschichten ohne "alt". Teile einer Serie teilen sich eine Nummer (013-…-1, 013-…-2).
+Nummern: Geschichten zu einer Idee tragen die Nummer der Idee (z. B. 081); „Nächste freie Nummer“ für alles
+andere ab 101, damit sie nie mit Ideen-Nummern zusammenstößt.
 Exit-Codes: 0 = ok, 1 = Fehler (z. B. published.json beschädigt, Geschichte nicht gefunden).
 """
 from __future__ import annotations
@@ -63,6 +67,8 @@ PUBLISHED = STUDIO / "published.json"
 CONFIG = STUDIO / "config.json"
 ORDER = STUDIO / "reihenfolge.json"
 SCREENPLAYS = STUDIO / "drehbuecher"
+ENGLISCH = "en"      # Unterordner für englische Geschichten und Drehbücher
+FREIE_AB = 101       # neue Nummern ohne Idee, sobald Ideen-Nummern benutzt werden (Ideen: 1–99)
 RECORDINGS = ROOT / "aufnahmen"
 VIDEO_EXT = (".mp4", ".mov", ".mkv", ".webm")
 DEFAULT_QUEUE_MIN = 3
@@ -71,6 +77,8 @@ DEFAULT_QUEUE_MIN = 3
 # pro Zeichen + 0,13 s pro Komma (Abweichung je Satz ≈ ±0,18 s). Das sind im Mittel 3,8 Wörter pro Sekunde
 # reine Sprache und mit 0,4 s Satzpause ≈ 3,2 Wörter pro Sekunde Stimme (FORMAT.md: ≈ 3,1).
 SENTENCE_SECONDS, CHAR_SECONDS, COMMA_SECONDS = 0.07, 0.0415, 0.13
+# Englisch (Chatterbox, ENGLISCH.md §2.6, gemessen: 162 Wörter in 27 Sätzen = 59,5 s; 83 in 10 = 29 s)
+EN_WORDS_PER_SECOND = 3.3
 DEFAULT_PAUSE = 0.4  # Satzpause, wenn config.json keine "satzpause" hat (wie tts.py)
 LEAD = 0.03          # Stille vor dem ersten Wort (tts.py)
 END_PAD = 0.09       # Stille nach dem letzten Wort + MP3-Rand (tts.py)
@@ -194,14 +202,25 @@ def order_positions(order: list[str], stories: list[tuple[str, Path]], warnings:
 
 
 def find_screenplay(number: str, story: Path, folder: Path = SCREENPLAYS) -> Path | None:
-    """Drehbuch studio/drehbuecher/NNN-*.json zur Geschichte (gleicher Name bevorzugt)."""
+    """Drehbuch zur Geschichte: englische Geschichten → studio/drehbuecher/en/ (gleicher Name), deutsche →
+    studio/drehbuecher/ (gleicher Name bevorzugt, sonst gleiche Nummer – nie ein anderer Teil einer Serie)."""
+    if story.parent.name == ENGLISCH:
+        same = folder / ENGLISCH / story.name
+        return same if same.is_file() else None
     if not folder.is_dir():
         return None
     same = folder / story.name
     if same.is_file():
         return same
-    hits = sorted(p for p in folder.glob(f"{number}-*.json") if p.is_file())
-    return hits[0] if hits else None
+    hits = sorted(p for p in folder.glob(f"{number}-*.json")
+                  if p.is_file() and not p.name.endswith(".toene.json"))
+    return hits[0] if hits and not teil_basis(story.name) else None
+
+
+def teil_basis(name: str) -> str | None:
+    """„013-gemalt-lebendig-2.json“ → „013-gemalt-lebendig“ (Teil einer Serie), sonst None."""
+    m = re.fullmatch(r"(\d{3}-.+)-\d{1,2}\.json", name)
+    return m.group(1) if m else None
 
 
 def parse_time(value) -> datetime | None:
@@ -213,15 +232,17 @@ def parse_time(value) -> datetime | None:
 
 
 def story_files(folder: Path = STORIES) -> list[tuple[str, Path]]:
-    """Alle Geschichten als (Nummer, Pfad), sortiert."""
-    if not folder.is_dir():
-        return []
-    found = []
-    for p in folder.iterdir():
-        m = re.fullmatch(r"(\d{3})-.+\.json", p.name)
-        if m and p.is_file():
-            found.append((m.group(1), p))
-    return sorted(found, key=lambda x: (x[0], x[1].name))
+    """Alle Geschichten als (Nummer, Pfad), sortiert – englische (studio/stories/en/) verdrängen deutsche mit
+    gleichem Dateinamen."""
+    found: dict[str, tuple[str, Path]] = {}
+    for ordner in (folder, folder / ENGLISCH):
+        if not ordner.is_dir():
+            continue
+        for p in ordner.iterdir():
+            m = re.fullmatch(r"(\d{3})-.+\.json", p.name)
+            if m and p.is_file():
+                found[p.name] = (m.group(1), p)
+    return sorted(found.values(), key=lambda x: (x[0], x[1].name))
 
 
 def find_recordings(folder: Path) -> dict[str, list[Path]]:
@@ -234,6 +255,12 @@ def find_recordings(folder: Path) -> dict[str, list[Path]]:
         if m and p.is_file() and not p.name.startswith(".") and p.suffix.lower() in VIDEO_EXT:
             out.setdefault(m.group(), []).append(p)
     return out
+
+
+def naechste_freie_nummer(numbers: list[str]) -> str:
+    """Höchste Nummer + 1 – aber ab 101, sobald eine Geschichte eine Ideen-Nummer (41–99) trägt."""
+    hoch = max((int(n) for n in numbers), default=0)
+    return f"{hoch + 1:03d}" if hoch <= 40 or hoch >= FREIE_AB else f"{FREIE_AB:03d}"
 
 
 def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) -> dict:
@@ -249,7 +276,8 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
 
     numbers = [n for n, _ in stories]
     for n in sorted({n for n in numbers if numbers.count(n) > 1}):
-        warnings.append(f"Mehrere Geschichten mit der Nummer {n} – bitte umbenennen.")
+        if len({teil_basis(p.name) or p.name for k, p in stories if k == n}) > 1:  # Teile einer Serie sind ok
+            warnings.append(f"Mehrere Geschichten mit der Nummer {n} – bitte umbenennen.")
 
     queue = []
     for number, path in stories:
@@ -330,7 +358,7 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
         "nutzbar": len(usable),
         "nutzbar_ohne_alt": len(fresh),
         "naechste": None if nxt is None else {k: nxt[k] for k in ("nummer", "story", "titel", "aufnahme", "drehbuch")},
-        "naechste_freie_nummer": f"{int(numbers[-1]) + 1:03d}" if numbers else "001",
+        "naechste_freie_nummer": naechste_freie_nummer(numbers),
         "letzter_upload": last,
         "uebergeben_ohne_video_id": [str(p.get("story") or "") for p in published
                                      if p.get("uebergeben") is True and not p.get("video_id")],
@@ -392,11 +420,15 @@ def sentence_timings(story: dict, pause: float | None = None) -> dict:
     Zeichen + 0,13 s pro Komma, dazwischen die Satzpause aus config.json. Die echten Zeiten: tts.py --zeiten."""
     pause = load_pause() if pause is None else pause
     text = str(story.get("text") or "").strip()
+    englisch = str(story.get("sprache") or "").strip().lower().startswith("en")
     sentences = [" ".join(s.split()) for s in re.split(r"(?<=[.!?:])\s+", text) if s]
     words = len(text.split())
     out, t = [], LEAD
     for i, s in enumerate(sentences, 1):
-        d = SENTENCE_SECONDS + len(s) * CHAR_SECONDS + s.count(",") * COMMA_SECONDS
+        if englisch:
+            d = len(s.split()) / EN_WORDS_PER_SECOND
+        else:
+            d = SENTENCE_SECONDS + len(s) * CHAR_SECONDS + s.count(",") * COMMA_SECONDS
         out.append({"nr": f"S{i:02d}", "von": t, "bis": t + d, "text": s})
         t += d + pause
     total = (out[-1]["bis"] if out else 0.0) + END_PAD

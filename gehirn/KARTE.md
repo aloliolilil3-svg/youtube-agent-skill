@@ -63,6 +63,8 @@ mindmap
   - Hook-Formeln → `studio/FORMAT.md` §4, [varianten.md](varianten.md) H
   - Enden (Wendung, Loop, ehrlicher Teil 2) → `studio/FORMAT.md` §8, [varianten.md](varianten.md) E
 - **Serie Eckhausen** – Stadt, Figuren, Running Gags → `studio/FORMAT.md` §9, [varianten.md](varianten.md) F
+- **Serien und Figuren** – Steckbriefe mit genauem Aussehen, Regeln, Folgen, offene Fäden → `studio/serien/`,
+  `python3 studio/serien.py liste` (Jack/Emma, Finn/Buddy, Max/Fern/Wolkenstier, Eckhausen)
 - **Anime-Kämpfe** (geplant, mit Higgsfield; nur eigene Kämpfer) → [anime-kaempfe.md](anime-kaempfe.md),
   Kämpfer + Duelle `studio/anime/`, Werkzeug [higgsfield.md](higgsfield.md)
 - **Trends** (was gerade viral geht, als eigene Ideen) → [trends.md](trends.md)
