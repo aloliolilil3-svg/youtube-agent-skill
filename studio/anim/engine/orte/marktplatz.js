@@ -26,6 +26,7 @@ registriereOrt({
     wimpel: { typ: 'bool', standard: true, beschreibung: 'Wimpelketten über dem Platz' },
     marktstaende: { typ: 'bool', standard: true },
     tauben: { typ: 'bool', standard: true },
+    wolken: { typ: 'bool', standard: true, beschreibung: 'Wolken am Himmel (nachts besser false)' },
   },
   spots: {
     platz_mitte: spot([0, 0, 3], 0, 'stehen', 'Platzmitte vor dem Brunnen, Blick zur Kamera'),
@@ -130,7 +131,7 @@ registriereOrt({
     if (o.tauben) add(tauben(ctx, [[1.5, 1.8, 30], [2.0, 2.3, -60], [-1.6, 2.0, 120], [-1.1, 2.6, 200], [3.2, 1.0, 80]]));
     // Hintergrund
     for (const [x, z, s] of [[-60, -80, 30], [20, -95, 40], [80, -70, 28], [-80, 70, 30], [70, 90, 35]]) add(huegel(ctx, x, z, s));
-    for (let i = 0; i < 7; i++) add(wolke(ctx, -70 + i * 24 + r() * 8, 30 + r() * 10, -60 - r() * 40 + (i % 2) * 100, 1 + r() * 0.8));
+    if (o.wolken !== false) for (let i = 0; i < 7; i++) add(wolke(ctx, -70 + i * 24 + r() * 8, 30 + r() * 10, -60 - r() * 40 + (i % 2) * 100, 1 + r() * 0.8));
     return welt;
   },
 });
