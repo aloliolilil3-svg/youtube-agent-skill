@@ -269,6 +269,9 @@
     "salto": {"geraeusch": "wusch", "staerke": 0.45},
     "freudendrehung": {"geraeusch": "wusch", "staerke": 0.35},
     "pirouette": {"geraeusch": "wusch", "staerke": 0.3},
+    "blitzschritt": {"geraeusch": "wusch", "staerke": 0.5, "vorrang": 1, "hinweis": "Blitz-Angriff (Anime-Kämpfe, 23.12.2026)"},
+    "weggeschleudert": {"geraeusch": "plumps", "staerke": 0.6, "zeit": "anteil:0.72", "vorrang": 1, "hinweis": "schlägt nach dem Treffer auf"},
+    "zurueckrutschen": {"geraeusch": "wusch_lang", "staerke": 0.4, "spielraum": 0.2},
     "umfallen": {"geraeusch": "plumps", "staerke": 0.6, "zeit": "aufprall", "vorrang": 1},
     "ausrutschen": [
       {"geraeusch": "hui", "staerke": 0.4},

@@ -29,18 +29,18 @@ registriereKoerper({
 });
 
 // ---------------------------------------------------------------- Gesichts-Zusätze (512 × 512, Augen bei 256 ± 92 / 236, Mund bei 352)
-const hohl = (gross, glanz) => (x, P) => {
+const hohl = (gross, glanz, hoch = 1) => (x, P) => {
   const zu = ['bogen', 'zu', 'kneifen', 'herz', 'stern', 'x', 'spirale'].includes(P.augen);
   for (const s of [-1, 1]) {
     const cx = 256 + s * 92 + 36 * (P.seitenblick || 0), cy = 236, off = Math.max(0.08, Math.min(1.15, P.auge_offen)), g = x.createRadialGradient(cx, cy, 20, cx, cy, 92);
-    g.addColorStop(0, 'rgba(38,24,60,0.62)'); g.addColorStop(1, 'rgba(38,24,60,0)'); x.fillStyle = g; x.beginPath(); x.ellipse(cx, cy, 88, 96, 0, 0, 7); x.fill(); if (zu) continue;
-    x.fillStyle = '#08050f'; x.beginPath(); x.ellipse(cx, cy, 50 * gross, 62 * gross * off, 0, 0, 7); x.fill();
-    const bx = cx + P.blick_x * 18, by = cy - P.blick_y * 18 * off; x.fillStyle = glanz > 0.6 ? '#ffe9b8' : '#ffffff'; x.globalAlpha = 0.95; x.beginPath(); x.arc(bx, by, (glanz > 0.6 ? 17 : 8) * Math.min(1, off * 1.2), 0, 7); x.fill();
+    g.addColorStop(0, 'rgba(38,24,60,0.62)'); g.addColorStop(1, 'rgba(38,24,60,0)'); x.fillStyle = g; x.beginPath(); x.ellipse(cx, cy, 88 * gross, 96 * gross * hoch, 0, 0, 7); x.fill(); if (zu) continue;
+    x.fillStyle = '#08050f'; x.beginPath(); x.ellipse(cx, cy, 50 * gross, 62 * gross * hoch * (hoch > 1 ? 0.75 + 0.25 * off : off), 0, 0, 7); x.fill();
+    const bx = cx + P.blick_x * 18, by = cy - P.blick_y * 18 * off; x.fillStyle = glanz > 0.6 ? '#ffe9b8' : '#ffffff'; x.globalAlpha = 0.95; x.beginPath(); x.arc(bx, by, (glanz > 0.6 ? 19 : 9) * Math.min(1, off * 1.2), 0, 7); x.fill();
     if (glanz > 0.6) { x.beginPath(); x.arc(bx - 17, by + 22 * off, 7, 0, 7); x.fill(); } x.globalAlpha = 1;
   }
 };
-acc('hohlaugen', 'gesicht', 'Tiefe schwarze Augenhöhlen mit winzigem Lichtpunkt (unheimlich).', { zeichne: hohl(1, 0.3) });
-acc('hohlaugen_sanft', 'gesicht', 'Große schwarze Augen mit warmem, großem Lichtpunkt (dieselbe Figur, aber gütig).', { zeichne: hohl(1.06, 1) });
+acc('hohlaugen', 'gesicht', 'Tiefe schwarze Augenhöhlen mit winzigem Lichtpunkt (unheimlich).', { zeichne: hohl(1.22, 0.3, 1.24) });
+acc('hohlaugen_sanft', 'gesicht', 'Große schwarze Augen mit warmem, großem Lichtpunkt (dieselbe Figur, aber gütig).', { zeichne: hohl(1.14, 1) });
 acc('mundpflaster', 'gesicht', 'Zwei gekreuzte Pflaster über dem Mund (niemand darf pfeifen/reden).', { zeichne: (x) => {
   for (const w of [0.42, -0.42]) { x.save(); x.translate(256, 356); x.rotate(w); x.fillStyle = '#f3cf9e'; x.strokeStyle = '#b98455'; x.lineWidth = 6; x.beginPath(); x.roundRect(-98, -25, 196, 50, 22); x.fill(); x.stroke(); x.fillStyle = '#fbe6c6'; x.fillRect(-32, -20, 64, 40); x.fillStyle = '#c99a6a'; for (const X of [-78, -60, 60, 78]) for (const Y of [-9, 9]) { x.beginPath(); x.arc(X, Y, 3.6, 0, 7); x.fill(); } x.restore(); }
 } });
@@ -55,7 +55,7 @@ acc('neue_zaehne', 'gesicht', 'Zwei riesige, blitzende neue Schneidezähne (Hase
 } });
 
 // ---------------------------------------------------------------- Kleidung des Pfeifers
-const STOFF = '#41365a', DUNKEL = '#2b2340', FLICK = ['#7f4f96', '#2f8a8a', '#c98a2e', '#a23a55', '#54783f', '#4a63a8'], NAHT = '#e9dcb6';
+const STOFF = '#41365a', DUNKEL = '#2b2340', FLICK = ['#5f3f72', '#2a6466', '#94682c', '#7a3146', '#41592f', '#3b4c80'], NAHT = '#a99a7e';
 function flicken(c, r, b, h, d, x, y, z, ry = 0) { const f = FLICK[Math.floor(r() * FLICK.length)], w = (r() - 0.5) * 0.4, t = [leg(kiste(b, h, d, f, { rund: 0.012, rau: 0.95 }), 0, 0, 0)]; for (const s of [-1, 1]) { t.push(leg(kiste(b * 0.86, 0.014, d + 0.006, NAHT, { rau: 0.9 }), 0, s * h * 0.42, 0), leg(kiste(0.014, h * 0.86, d + 0.006, NAHT, { rau: 0.9 }), s * b * 0.42, 0, 0)); } return leg(G(c, ...t), x, y, z, 0, ry, w); }
 function mantelRest(c, o, r) {
   const m = o.masse, s = m.skala, T = m.torso, a = m.arm, st = material(STOFF, { rau: 0.95 }), du = material(DUNKEL, { rau: 0.95 }), t = [];
@@ -85,7 +85,7 @@ function taschenkind(c, r, s, i) {
   const k = t[0], w = document.createElement('canvas'); w.width = w.height = 128; const x = w.getContext('2d'); x.strokeStyle = '#2b1d14'; x.lineWidth = 7; x.lineCap = 'round'; for (const q of [-1, 1]) { x.beginPath(); x.arc(64 + q * 27, 54, 14, 0.4, PI - 0.4); x.stroke(); } x.lineWidth = 6; x.beginPath(); if (i % 3) x.arc(64, 82, 10, 0.3, PI - 0.3); else x.arc(64, 90, 7, 0, 7); x.stroke(); x.fillStyle = 'rgba(255,110,110,0.45)'; for (const q of [-1, 1]) { x.beginPath(); x.arc(64 + q * 42, 78, 11, 0, 7); x.fill(); }
   const tx = new THREE.CanvasTexture(w); tx.colorSpace = THREE.SRGBColorSpace; const ge = new THREE.Mesh(new THREE.PlaneGeometry(0.24 * s, 0.23 * s), new THREE.MeshStandardMaterial({ map: tx, transparent: true, roughness: 0.7, depthWrite: false })); ge.position.z = 0.102 * s; ge.renderOrder = 2; k.add(ge);
   if (i % 2) { k.add(leg(kiste(0.3 * s, 0.09 * s, 0.23 * s, muetze, { rund: 0.03 * s }), 0, 0.12 * s, 0), leg(kiste(0.2 * s, 0.1 * s, 0.16 * s, muetze, { rund: 0.03 * s }), 0.03 * s, 0.19 * s, 0, 0, 0, -0.3), leg(kiste(0.11 * s, 0.1 * s, 0.1 * s, muetze, { rund: 0.03 * s }), 0.12 * s, 0.22 * s, 0, 0, 0, -0.9), leg(kugel(0.045 * s, '#ffffff', { detail: 1 }), 0.19 * s, 0.19 * s, 0)); } else k.add(leg(kiste(0.3 * s, 0.1 * s, 0.23 * s, haar, { rund: 0.03 * s }), 0, 0.11 * s, -0.005 * s), leg(kiste(0.3 * s, 0.2 * s, 0.07 * s, haar, { rund: 0.02 * s }), 0, 0.04 * s, -0.1 * s));
-  const f = FLICK[(i * 5 + 2) % 6]; t.push(leg(kiste(0.38 * s, 0.3 * s, 0.13 * s, f, { rund: 0.03 * s, rau: 0.95 }), 0, -0.04 * s, 0.07 * s), leg(kiste(0.4 * s, 0.05 * s, 0.15 * s, hellig(f, 0.18), { rund: 0.02 * s, rau: 0.95 }), 0, 0.1 * s, 0.07 * s));
+  const f = ['#7f4f96', '#2f8a8a', '#c98a2e', '#a23a55', '#54783f', '#4a63a8'][(i * 5 + 2) % 6]; t.push(leg(kiste(0.38 * s, 0.3 * s, 0.13 * s, f, { rund: 0.03 * s, rau: 0.95 }), 0, -0.04 * s, 0.07 * s), leg(kiste(0.4 * s, 0.05 * s, 0.15 * s, hellig(f, 0.18), { rund: 0.02 * s, rau: 0.95 }), 0, 0.1 * s, 0.07 * s));
   for (const q of [-1, 1]) for (let j = 0; j < 3; j++) t.push(leg(kiste(0.08 * s, 0.045 * s, (j === 2 ? 0.13 : 0.08) * s, j % 2 ? '#ffffff' : muetze, { rund: 0.012 * s }), q * 0.075 * s, (-0.21 - j * 0.042) * s, (0.06 + (j === 2 ? 0.03 : 0)) * s));
   return G(c, ...t);
 }
@@ -101,9 +101,11 @@ acc('pfeifermantel_offen', 'koerper', 'Der Flickenmantel weit geöffnet: innen w
   }
   t.push(leg(taschenkind(c, r, s * 1.15, 14), 0, T.h * 0.24, T.t * 0.5 + 0.05 * s)); t.push(schoesse(c, o, r, false)); return G(c, ...t);
 } });
-acc('schlapphut', 'kopf', 'Großer, schiefer Schlapphut mit breiter Krempe, geknickter Spitze und Flicken (der Pfeifer).', { baue: (c, o) => {
-  const k = o.kopf, s = c.skala, y = k.mitte + k.h / 2, f = '#2a2040', m = material(f, { rau: 0.95 });
-  return leg(G(c, leg(zylinder(k.b * 1.12, k.b * 1.22, 0.055 * s, f, { segmente: 26, material: m }), 0, 0, 0), leg(zylinder(k.b * 0.52, k.b * 0.64, 0.26 * s, f, { segmente: 18, material: m }), 0, 0.14 * s, 0), leg(zylinder(k.b * 0.36, k.b * 0.5, 0.24 * s, f, { segmente: 16, material: m }), 0.045 * s, 0.35 * s, -0.01, 0, 0, -0.26), leg(zylinder(k.b * 0.1, k.b * 0.34, 0.26 * s, f, { segmente: 14, material: m }), 0.17 * s, 0.52 * s, -0.02, 0, 0, -0.75), leg(zylinder(k.b * 0.655, k.b * 0.665, 0.08 * s, '#9a3a5a', { segmente: 18, rau: 0.9 }), 0, 0.075 * s, 0), flicken(c, wurf(3), 0.15 * s, 0.14 * s, 0.03 * s, -0.12 * s, 0.24 * s, k.b * 0.53)), 0, y - 0.015 * s, 0, -0.06, 0, 0.07);
+acc('schlapphut', 'kopf', 'Riesiger Schlapphut mit breiter, hängender Krempe und eingedrückter Krone (der Pfeifer).', { baue: (c, o) => {
+  const k = o.kopf, s = c.skala, y = k.mitte + k.h / 2, f = '#2a2040', m = material(f, { rau: 0.95 }), t = [];
+  t.push(leg(zylinder(k.b * 0.98, k.b * 1.06, 0.05 * s, f, { segmente: 28, material: m }), 0, 0, 0), leg(zylinder(k.b * 1.05, k.b * 1.36, 0.1 * s, f, { segmente: 28, material: m }), 0, -0.05 * s, 0), leg(zylinder(k.b * 0.6, k.b * 0.68, 0.3 * s, f, { segmente: 20, material: m }), 0, 0.15 * s, 0));
+  t.push(leg(kiste(k.b * 0.42, 0.14 * s, k.b * 0.98, f, { rund: 0.06 * s, material: m }), -k.b * 0.29, 0.31 * s, 0, 0.05, 0, 0.2), leg(kiste(k.b * 0.42, 0.14 * s, k.b * 0.94, f, { rund: 0.06 * s, material: m }), k.b * 0.29, 0.29 * s, 0, 0.05, 0, -0.24), leg(zylinder(k.b * 0.695, k.b * 0.7, 0.085 * s, '#7d2f49', { segmente: 20, rau: 0.9 }), 0, 0.075 * s, 0), flicken(c, wurf(3), 0.15 * s, 0.13 * s, 0.03 * s, -0.13 * s, 0.2 * s, k.b * 0.635));
+  return leg(G(c, ...t), 0, y - 0.02 * s, 0.01, -0.07, 0, 0.08);
 } });
 acc('langfinger', 'koerper', 'Sehr lange, dünne Finger an beiden Händen (Gruselgestalten).', { baue: (c, o) => {
   const m = o.masse, s = m.skala, a = m.arm, f = '#cbc4bb', t = []; for (const [x, wo] of [[-1, 'arm_r'], [1, 'arm_l']]) { const F = [leg(kiste(a.b + 0.03 * s, 0.17 * s, a.t + 0.01 * s, f, { rund: 0.03 * s }), 0, -a.l + 0.06 * s, 0)]; for (let i = 0; i < 4; i++) { const w = (i - 1.5) * 0.1; F.push(leg(kiste(0.036 * s, 0.24 * s, 0.042 * s, f, { rund: 0.012 * s }), (i - 1.5) * 0.05 * s, -a.l - 0.13 * s, 0.01 * s, 0, 0, w), leg(kiste(0.03 * s, 0.2 * s, 0.036 * s, hellig(f, -0.08), { rund: 0.01 * s }), (i - 1.5) * 0.083 * s, -a.l - 0.33 * s, 0.03 * s, -0.22, 0, w)); } F.push(leg(kiste(0.04 * s, 0.2 * s, 0.045 * s, f, { rund: 0.012 * s }), -x * 0.12 * s, -a.l - 0.03 * s, 0.04 * s, 0, 0, -x * 0.5)); t.push(heft(G(c, ...F), wo)); } return G(c, ...t);
@@ -118,5 +120,5 @@ const A = (name, beschreibung, werte, aliase) => registriereAusdruck({ name, bes
 A('pfeifen', 'Pfeift: gespitzter kleiner Mund, Backen aufgeblasen, Augen offen.', { auge_offen: 1.0, braue_hoehe: 0.45, mund_form: 'o', mund_offen: 0.12, mund_breite: 0.35, wangen: 0.75 }, ['whistling']);
 A('pfeifen_stark', 'Pfeift mit ganzer Kraft: Brauen böse, gespitzter Mund, rote Backen.', { auge_offen: 0.8, braue_winkel: -0.9, braue_hoehe: -0.25, braue_dicke: 1.3, mund_form: 'o', mund_offen: 0.2, mund_breite: 0.4, wangen: 0.9 }, ['power_whistle']);
 A('zahngrinsen', 'Breites Grinsen mit allen Zähnen (zeigt die Zahnlücke).', { auge_offen: 1.1, auge_groesse: 1.08, braue_hoehe: 0.55, mund_form: 'zaehne', mund_kurve: 0.8, mund_offen: 0.62, mund_breite: 1.3, wangen: 0.65 }, ['toothy_grin']);
-A('leer', 'Starrt ausdruckslos (unheimlich): gerader Mund, keine Wangen, Blick geradeaus.', { auge_offen: 1.1, glanz: 0.2, mund_kurve: 0, mund_breite: 0.5, wangen: 0 }, ['blank_stare']);
+A('leer', 'Starrt ausdruckslos (unheimlich): kleiner, runder, dunkler Mund wie beim Pfeifen, keine Wangen, Blick geradeaus.', { auge_offen: 1.1, glanz: 0.2, mund_form: 'o', mund_offen: 0.14, mund_breite: 0.34, wangen: 0 }, ['blank_stare']);
 void torus;

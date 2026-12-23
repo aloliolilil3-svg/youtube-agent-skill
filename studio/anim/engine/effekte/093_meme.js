@@ -38,15 +38,16 @@ const MALE = {
     x.fillStyle = o.farbe; passend(x, o.text, b - 290, 88); x.fillText(o.text, 226, h * 0.65);
   },
   fenster(x, b, h, o) {
+    const N = o.nacht, FL = N ? '#23212e' : '#d6d3ce', TX = N ? '#e8e4f4' : '#1b1b1b', KN = N ? '#3a3750' : '#e6e3de';
     x.fillStyle = 'rgba(0,0,0,0.35)'; x.fillRect(24, 26, b - 32, h - 32);
-    x.fillStyle = '#d6d3ce'; x.fillRect(8, 8, b - 32, h - 32); x.lineWidth = 6; x.strokeStyle = '#ffffff'; x.beginPath(); x.moveTo(11, h - 26); x.lineTo(11, 11); x.lineTo(b - 27, 11); x.stroke(); x.strokeStyle = '#6e6b66'; x.beginPath(); x.moveTo(b - 27, 11); x.lineTo(b - 27, h - 27); x.lineTo(11, h - 27); x.stroke();
-    const g = x.createLinearGradient(0, 0, b, 0); g.addColorStop(0, '#0a2a8a'); g.addColorStop(1, '#3f8ae0'); x.fillStyle = g; x.fillRect(20, 20, b - 56, 76);
+    x.fillStyle = FL; x.fillRect(8, 8, b - 32, h - 32); x.lineWidth = 6; x.strokeStyle = N ? '#6a6488' : '#ffffff'; x.beginPath(); x.moveTo(11, h - 26); x.lineTo(11, 11); x.lineTo(b - 27, 11); x.stroke(); x.strokeStyle = '#6e6b66'; x.beginPath(); x.moveTo(b - 27, 11); x.lineTo(b - 27, h - 27); x.lineTo(11, h - 27); x.stroke();
+    const g = x.createLinearGradient(0, 0, b, 0); g.addColorStop(0, N ? '#4a0f1c' : '#0a2a8a'); g.addColorStop(1, N ? '#9a2436' : '#3f8ae0'); x.fillStyle = g; x.fillRect(20, 20, b - 56, 76);
     x.textBaseline = 'middle'; x.textAlign = 'left'; x.fillStyle = '#ffffff'; passend(x, o.text2 || 'Heaven OS', b - 240, 48); x.fillText(o.text2 || 'Heaven OS', 40, 60);
-    x.fillStyle = '#d6d3ce'; x.fillRect(b - 108, 30, 60, 56); x.strokeStyle = '#1b1b1b'; x.lineWidth = 8; x.beginPath(); x.moveTo(b - 94, 44); x.lineTo(b - 62, 72); x.moveTo(b - 62, 44); x.lineTo(b - 94, 72); x.stroke();
+    x.fillStyle = FL; x.fillRect(b - 108, 30, 60, 56); x.strokeStyle = TX; x.lineWidth = 8; x.beginPath(); x.moveTo(b - 94, 44); x.lineTo(b - 62, 72); x.moveTo(b - 62, 44); x.lineTo(b - 94, 72); x.stroke();
     x.fillStyle = '#ffcc33'; x.strokeStyle = '#1b1b1b'; x.lineWidth = 7; x.beginPath(); x.moveTo(110, 142); x.lineTo(178, 262); x.lineTo(42, 262); x.closePath(); x.fill(); x.stroke(); x.fillStyle = '#1b1b1b'; x.textAlign = 'center'; x.font = `400 86px ${F}`; x.fillText('!', 110, 216);
-    x.textAlign = 'left'; const z = o.text.split('|'); z.forEach((t, i) => { passend(x, t, b - 260, 66); x.fillText(t, 208, (z.length > 1 ? 162 : 204) + i * 78); });
+    x.textAlign = 'left'; x.fillStyle = TX; const z = o.text.split('|'); z.forEach((t, i) => { passend(x, t, b - 260, 66); x.fillText(t, 208, (z.length > 1 ? 162 : 204) + i * 78); });
     const kn = (o.knoepfe || 'OK').split('|'), kb = kn.length > 1 ? 270 : 320, ab = 40, s0 = (b - 16 - (kn.length * kb + (kn.length - 1) * ab)) / 2;
-    kn.forEach((t, i) => { const X = s0 + i * (kb + ab), Y = h - 158; x.fillStyle = '#e6e3de'; x.fillRect(X, Y, kb, 96); x.lineWidth = 6; x.strokeStyle = '#1b1b1b'; x.strokeRect(X, Y, kb, 96); x.fillStyle = '#1b1b1b'; x.textAlign = 'center'; passend(x, t, kb - 30, 58); x.fillText(t, X + kb / 2, Y + 50); });
+    kn.forEach((t, i) => { const X = s0 + i * (kb + ab), Y = h - 158; x.fillStyle = KN; x.fillRect(X, Y, kb, 96); x.lineWidth = 6; x.strokeStyle = TX; x.strokeRect(X, Y, kb, 96); x.fillStyle = TX; x.textAlign = 'center'; passend(x, t, kb - 30, 58); x.fillText(t, X + kb / 2, Y + 50); });
   },
   zaehler(x, b, h, o, wert) {
     const rauf = o.ende >= o.start, f = rauf ? '#5dff7a' : '#ff4b45';
@@ -86,6 +87,7 @@ registriereEffekt({
     stil: { typ: 'wahl', werte: Object.keys(HOEHE), standard: 'label', beschreibung: 'Aussehen (siehe Beschreibung)' },
     text: { typ: 'text', max_laenge: 60, pflicht: true, beschreibung: 'Text (Englisch, GROSS wirkt am besten; bei „fenster“ trennt | zwei Zeilen, bei „tasten“ trennt + die Tasten)' },
     text2: { typ: 'text', max_laenge: 50, beschreibung: 'zweite Zeile bzw. Fenstertitel / Zeile über dem Erfolg' },
+    nacht: { typ: 'bool', standard: false, beschreibung: 'nur „fenster“: dunkles Fenster (für Nacht- und Gruselszenen, überstrahlt nicht)' },
     knoepfe: { typ: 'text', max_laenge: 24, beschreibung: 'nur „fenster“: Knöpfe, getrennt mit | (z. B. "YES|YES")' },
     bild_x: { typ: 'zahl', min: 0, max: 1, standard: 0.5, beschreibung: 'Mitte im Bild, 0 = links, 1 = rechts' },
     bild_y: { typ: 'zahl', min: 0, max: 1, standard: 0.17, beschreibung: 'Mitte im Bild, 0 = oben, 1 = unten (Untertitel liegen bei 0.54–0.63, ab 0.8 verdeckt YouTube)' },

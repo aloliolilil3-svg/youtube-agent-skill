@@ -14,10 +14,10 @@ L('schreckdunkel', 'Fast ganz dunkel: nur die Gesichter vorn bekommen kaltes Lic
   himmel_oben: '#05040c', himmel_horizont: '#1a1030', himmel_unten: '#07050f', sonne_farbe: '#9db4ff', sonne_staerke: 0.55, sonne_hoehe: 40, sonne_richtung: 150,
   hemi_himmel: '#5a62b0', hemi_boden: '#20183a', hemi_staerke: 0.55, fuell_farbe: '#c9d6ff', fuell_staerke: 1.0, nebel_farbe: '#090714', nebel_nah: 6, nebel_fern: 26,
   belichtung: 1.05, bloom_staerke: 0.5, bloom_schwelle: 0.8, saettigung: 1.0, waerme: -0.22, lampen: 0, vignette: 0.6 });
-L('sternennacht', 'Die ersten Sterne: tiefblaue klare Nacht voller Sterne, sanftes warmes Licht auf den Gesichtern (Aufatmen nach dem Grusel).', {
+L('sternennacht', 'Tiefblaue, klare Nacht mit sanftem, warmem Licht auf den Gesichtern (Aufatmen nach dem Grusel). Sterne = Requisit „sternenmeer“.', {
   himmel_oben: '#071033', himmel_horizont: '#2c4f9a', himmel_unten: '#0d1738', sonne_farbe: '#bcd0ff', sonne_staerke: 2.0, sonne_hoehe: 44, sonne_richtung: 150,
   hemi_himmel: '#8fa8ff', hemi_boden: '#3a3f6a', hemi_staerke: 1.0, fuell_farbe: '#ffe2c4', fuell_staerke: 1.35, nebel_farbe: '#182a5c', nebel_nah: 20, nebel_fern: 110,
-  belichtung: 1.06, bloom_staerke: 0.55, bloom_schwelle: 0.8, saettigung: 1.14, waerme: 0.0, lampen: 1.1, sterne: 1.6 });
+  belichtung: 1.06, bloom_staerke: 0.55, bloom_schwelle: 0.8, saettigung: 1.14, waerme: 0.0, lampen: 1.1 });
 L('mantellicht', 'Warmes Laternenlicht mitten in der Nacht: der Blick in den Mantel des Pfeifers (geborgen, golden), hinten violette Nacht.', {
   himmel_oben: '#1a0c38', himmel_horizont: '#7a2f74', himmel_unten: '#2a1040', sonne_farbe: '#ffd9a0', sonne_staerke: 2.0, sonne_hoehe: 40, sonne_richtung: 25,
   hemi_himmel: '#ffd0a8', hemi_boden: '#7a4a5a', hemi_staerke: 1.0, fuell_farbe: '#ffdcae', fuell_staerke: 1.1, nebel_farbe: '#3a1a50', nebel_nah: 14, nebel_fern: 60,

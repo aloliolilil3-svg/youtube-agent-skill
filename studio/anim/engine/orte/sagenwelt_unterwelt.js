@@ -91,7 +91,7 @@ registriereOrt({
     schrift('NOW SERVING', 3.1, 0.44, 4.73, '#ffcf5a'); schrift(String(o.nummer || ' '), 3.1, 0.78, 4.13, '#5dffb0');
     // Laternen mit grünem Feuer
     for (const [x, z] of [[-5.4, -2.6], [5.4, -2.6], [-5.8, 4.4], [5.8, 4.4]]) { g.add(bau.kiste(0.16, 2.7, 0.16, '#4a3a5a', { pos: [x, 1.35, z] }), bau.kiste(0.62, 0.14, 0.62, '#6a5a7a', { rund: 0.04, pos: [x, 2.74, z] })); const k = bau.kugel(0.27, '#7dffb8', { ikosaeder: true, leuchten: 1.5, leucht_farbe: '#4dff9a', pos: [x, 3.08, z] }); k.scale.y = 1.45; k.castShadow = false; g.add(k); }
-    punktlicht(ctx, g, [0, 4.0, 1.6], { farbe: '#ffd9a0', basis: 9, weite: 13, abfall: 1.5 }); punktlicht(ctx, g, [-5.4, 3.0, -1.8], { farbe: '#5dffa8', basis: 5, weite: 8, abfall: 1.5 }); punktlicht(ctx, g, [5.4, 3.0, -1.8], { farbe: '#5dffa8', basis: 5, weite: 8, abfall: 1.5 });
+    punktlicht(ctx, g, [0, 4.0, 1.6], { farbe: '#ffd9a0', basis: 5, weite: 13, abfall: 1.5 }); punktlicht(ctx, g, [-5.4, 3.0, -1.8], { farbe: '#5dffa8', basis: 5, weite: 8, abfall: 1.5 }); punktlicht(ctx, g, [5.4, 3.0, -1.8], { farbe: '#5dffa8', basis: 5, weite: 8, abfall: 1.5 });
     return g;
   },
 });

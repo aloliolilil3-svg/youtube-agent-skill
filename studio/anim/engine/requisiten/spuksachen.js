@@ -115,3 +115,26 @@ registriereRequisit({
     const m = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 1.5), bau.material('#ffffff', { rau: 0.9, map: tex, eigen: true })); m.position.set(0, 0.75, 0.03); g.add(bau.kiste(1.28, 1.58, 0.05, '#4a3548', { rund: 0.02, pos: [0, 0.75, 0] }), m); return g;
   },
 });
+
+// ---------------------------------------------------------------- Sternenmeer (die ersten Sterne erscheinen)
+registriereRequisit({
+  name: 'sternenmeer', aliase: ['stars_appear', 'sternenhimmel'], groesse: 90, griff: 'beide',
+  beschreibung: 'Himmel voller kleiner Sterne mit Milchstraße (Ursprung = Bodenmitte, immer an [0,0,0] stellen). Effekt „oeffnen“ 0→1: die Sterne gehen nach und nach an, von der Mitte nach außen. Dazu ein Licht ohne eigene Sterne.',
+  parameter: { anzahl: { typ: 'ganzzahl', min: 20, max: 900, standard: 460, beschreibung: 'Sterne' }, mitte_x: Z(-60, 60, 0, 'wo der erste Stern erscheint (m)'), mitte_y: Z(0, 90, 38, 'Höhe des ersten Sterns (m)'), sterngroesse: Z(0.2, 4, 1, 'Größe der Sterne'), offen: Z(0, 1, 0, 'Grundzustand (1 = alle Sterne da)') },
+  baue(ctx, o) {
+    const { THREE } = ctx, g = new THREE.Group(), N = Math.round(o.anzahl), R = 92, geo = new THREE.PlaneGeometry(1, 1), mat = new THREE.MeshBasicMaterial({ color: '#ffffff', fog: false, depthWrite: false, transparent: true, toneMapped: false }), m = new THREE.InstancedMesh(geo, mat, N), S = [], M = new THREE.Matrix4(), q = new THREE.Quaternion(), p = new THREE.Vector3(), s = new THREE.Vector3(), c = new THREE.Vector3(o.mitte_x, o.mitte_y, -70).normalize(), z0 = new THREE.Vector3(0, 0, 1), F0 = ['#ffffff', '#ffe9c4', '#cfe0ff', '#ffd6ee', '#fff6d8'];
+    for (let i = 0; i < N; i++) { const a = -PI / 2 + (fest(i) - 0.5) * 2 * PI * (i % 3 ? 0.42 : 1), h = 0.05 + 1.3 * Math.pow(fest(i + 500), 0.8), v = new THREE.Vector3(Math.cos(a) * Math.cos(h), Math.sin(h), Math.sin(a) * Math.cos(h)); S.push({ v: v.clone().multiplyScalar(R), q: new THREE.Quaternion().setFromUnitVectors(z0, v.clone().negate()), g: (0.22 + 0.75 * Math.pow(fest(i + 900), 5)) * o.sterngroesse, d: Math.min(1, v.angleTo(c) / 1.5), ph: fest(i + 77) * 6.3 }); m.setColorAt(i, new THREE.Color(F0[i % 5]).multiplyScalar(1.15)); }
+    m.frustumCulled = false; m.renderOrder = -8; const k = document.createElement('canvas'); k.width = 1024; k.height = 512; const x = k.getContext('2d'); for (let i = 0; i < 240; i++) { const X = fest(i + 2000) * 1024, Y = 256 + (fest(i + 2300) - 0.5) * 150 * (0.4 + Math.sin((X / 1024) * PI)), r = 26 + 74 * fest(i + 2600), gr = x.createRadialGradient(X, Y, 0, X, Y, r); gr.addColorStop(0, i % 3 ? 'rgba(150,170,255,0.055)' : 'rgba(255,170,230,0.05)'); gr.addColorStop(1, 'rgba(120,120,255,0)'); x.fillStyle = gr; x.fillRect(X - r, Y - r, 2 * r, 2 * r); }
+    const bm = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(k), transparent: true, fog: false, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 }), band = new THREE.Mesh(new THREE.PlaneGeometry(190, 76), bm); band.position.set(0, 48, -88); band.rotation.z = 0.5; band.renderOrder = -9; band.frustumCulled = false; g.add(band, m);
+    const u = g.userData; u.offen_standard = o.offen; u.stand = o.offen; u.male = () => { const t = u.t || 0, w = u.stand; for (let i = 0; i < N; i++) { const e = S[i], y = klemm((w - e.d * 0.72) / 0.16), f = y <= 0 ? 0 : sanft(y) * (1 + 0.9 * Math.sin(PI * y)) * (0.82 + 0.18 * Math.sin(t * 2.4 + e.ph)); s.setScalar(Math.max(1e-4, e.g * f)); p.copy(e.v); q.copy(e.q); M.compose(p, q, s); m.setMatrixAt(i, M); } m.instanceMatrix.needsUpdate = true; bm.opacity = 0.9 * sanft((w - 0.35) / 0.65); };
+    u.oeffnen = (w) => { u.stand = w; u.male(); }; return keineVerdeckung(g);
+  },
+  animiere(g, t) { g.userData.t = t; grundzustand(g); },
+});
+
+registriereRequisit({
+  name: 'mantelbeule', aliase: ['something_moves'], groesse: 0.3, griff: 'beide', beschreibung: 'Etwas bewegt sich unter dem Stoff: eine kleine Beule mit Flicken, die zuckt und wandert (unter Mantel, Decke, Teppich).',
+  parameter: { farbe: F('#41365a', 'Stofffarbe'), zucken: Z(0, 2, 1, 'wie stark sie sich bewegt') },
+  baue(ctx, o) { const { THREE, bau } = ctx, g = new THREE.Group(), q = new THREE.Group(); q.add(bau.kiste(0.3, 0.26, 0.2, o.farbe, { rund: 0.09, rau: 0.95 }), leg(bau.kiste(0.12, 0.13, 0.02, '#94682c', { rund: 0.01, rau: 0.95 }), 0.03, 0.02, 0.098, 0, 0, 0.2)); g.add(q); g.userData.b = { q, z: o.zucken }; return g; },
+  animiere(g, t) { const { q, z } = g.userData.b, a = Math.sin(t * 9) * Math.sin(t * 2.3), b = Math.max(0, Math.sin(t * 5.1)); q.position.set(0.07 * z * Math.sin(t * 3.1), 0.05 * z * a, 0.05 * z * b); q.rotation.z = 0.35 * z * a; q.scale.set(1 + 0.12 * z * b, 1 - 0.1 * z * b, 1 + 0.35 * z * b); },
+});

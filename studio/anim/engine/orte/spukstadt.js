@@ -27,13 +27,13 @@ function spukhaus(r, S, p, o = {}) {
 }
 function giessen(ctx, g, S) {
   const { bau } = ctx, prisma = bau.dach(1, 1, 1, '#ffffff').geometry; g.add(wuerfel(ctx, S.L, { rau: 0.92, rund: 0.05 }), instanzen(ctx, prisma, bau.material('#ffffff', { rau: 0.95 }), S.D, { farben: true }), wuerfel(ctx, S.F, { rau: 0.25, rund: 0.03 }));
-  const leucht = (L, f, k) => { if (L.length) { const m = wuerfel(ctx, L, { rau: 0.6, rund: 0.03, leuchten: k, leucht_farbe: f, schatten: false }); g.add(m); } }; leucht(S.W, '#ffab3a', 0.85); leucht(S.P, '#ff2f9e', 0.9); leucht(S.C, '#2fd8ff', 0.8);
+  const leucht = (L, f, k) => { if (L.length) { const m = wuerfel(ctx, L, { rau: 0.6, rund: 0.03, leuchten: k, leucht_farbe: f, schatten: false }); g.add(m); } }; leucht(S.W, '#ffab3a', 0.7); leucht(S.P, '#ff2f9e', 0.9); leucht(S.C, '#2fd8ff', 0.8);
 }
 /** Krumme Straßenlaterne; an = leuchtet. */
 function laterne(ctx, g, S, x, z, an, licht, farbe = '#ffc65a') {
   const s = x < 0 ? 1 : -1; S.L.push(K(0.34, 0.24, 0.34, x, 0, z, '#2f2640'), K(0.13, 1.5, 0.13, x, 0.2, z, '#3a2f4e'), { pos: [x + s * 0.06, 2.35, z], s: [0.12, 1.45, 0.12], rot: [0, 0, -s * 6], farbe: '#3a2f4e' }, { pos: [x + s * 0.34, 3.12, z], s: [0.66, 0.1, 0.1], rot: [0, 0, s * 10], farbe: '#3a2f4e' }, { pos: [x + s * 0.62, 2.98, z], s: [0.5, 0.1, 0.5], rot: 0, farbe: '#2a2138' });
   if (an) S.W.push({ pos: [x + s * 0.62, 2.7, z], s: [0.32, 0.46, 0.32], farbe }); else S.F.push({ pos: [x + s * 0.62, 2.7, z], s: [0.32, 0.46, 0.32], farbe: '#2a2440' });
-  if (an && licht) punktlicht(ctx, g, [x + s * 0.8, 2.6, z + 0.3], { farbe: '#ffc070', basis: 9, weite: 9, abfall: 1.5 });
+  if (an && licht) punktlicht(ctx, g, [x + s * 0.8, 2.6, z + 0.3], { farbe: '#ffc070', basis: 6.5, weite: 9, abfall: 1.5 });
 }
 /** Uhrturm mit leuchtendem Zifferblatt; oben offene Glockenstube. */
 function uhrturm(ctx, g, S, x, y, z, s = 1, stunde = 12) {
@@ -75,10 +75,10 @@ registriereOrt({
 
 registriereOrt({
   name: 'gruseldaecher', aliase: ['spooky_rooftops', 'daecher_nacht'],
-  beschreibung: 'Hoch über der Gruselstadt: breites, flaches Dach als Bühne für Kämpfe (9 × 6 m) mit Brüstung und zwei Schornsteinen, dahinter ein Meer aus schiefen Dächern mit hellen Dachfenstern und der Uhrturm links. Spots „first“ (Nachbardach hinten, erhöht) und „turm“ (Balkon des Uhrturms). Mond = Requisit „mondauge“.',
+  beschreibung: 'Hoch über der Gruselstadt: breites, flaches Dach als Bühne für Kämpfe (9 × 6 m) mit Brüstung und zwei Schornsteinen, dahinter ein Meer aus schiefen Dächern mit hellen Dachfenstern und der Uhrturm links. Spots „first“ (Nachbardach hinten, erhöht) und „turm“ (oben auf dem Uhrturm). Mond = Requisit „mondauge“.',
   art: 'aussen', standard_licht: 'gruselnacht', schatten_radius: 12, kamera_grenzen: { min: [-9, 0.15, -9], max: [9, 14, 16] },
   parameter: { fenster: { typ: 'zahl', min: 0, max: 1, standard: 0.55, beschreibung: 'Anteil heller Dachfenster' }, truemmer: { typ: 'bool', standard: false, beschreibung: 'kaputte Ziegel, ein Schornstein umgestürzt (nach dem Kampf)' }, uhrzeit: { typ: 'zahl', min: 0, max: 12, standard: 11.9, beschreibung: 'Uhrzeit am Turm' } },
-  spots: { mitte: spot([0, 0, 0.6], 0, 'stehen', 'Dachmitte'), links: spot([-2.2, 0, 0.6], 40, 'stehen', 'links'), rechts: spot([2.2, 0, 0.6], -40, 'stehen', 'rechts'), vorne: spot([0, 0, 2.2], 180, 'stehen', 'vorn, Blick nach hinten'), kamin_links: spot([-3.5, 2.06, -1.7], 20, 'stehen', 'oben auf dem linken Schornstein', 2.06), kamin_rechts: spot([3.6, 1.86, -1.9], -20, 'stehen', 'oben auf dem rechten Schornstein', 1.86), first: spot([1.6, 1.62, -7.6], 0, 'stehen', 'First des Nachbardachs hinten', 1.62), turm: spot([-8.2, 6.5, -19], 25, 'stehen', 'Balkon des Uhrturms', 6.5) },
+  spots: { mitte: spot([0, 0, 0.6], 0, 'stehen', 'Dachmitte'), links: spot([-2.2, 0, 0.6], 40, 'stehen', 'links'), rechts: spot([2.2, 0, 0.6], -40, 'stehen', 'rechts'), vorne: spot([0, 0, 2.2], 180, 'stehen', 'vorn, Blick nach hinten'), kamin_links: spot([-3.5, 2.06, -1.7], 20, 'stehen', 'oben auf dem linken Schornstein', 2.06), kamin_rechts: spot([3.6, 1.86, -1.9], -20, 'stehen', 'oben auf dem rechten Schornstein', 1.86), first: spot([1.6, 1.62, -7.6], 0, 'stehen', 'First des Nachbardachs hinten', 1.62), turm: spot([-8.2, 13.75, -20.4], 25, 'stehen', 'oben auf dem Dachfirst des Uhrturms', 13.75) },
   ansichten: { totale: { pos: [0, 2.6, 9.5], blick: [0, 2.6, -6], fov: 50, beschreibung: 'Dachbühne mit Dächermeer' } },
   baue(ctx, o) {
     const { THREE, zufall: r } = ctx, g = new THREE.Group(), S = neu(), an = o.fenster;

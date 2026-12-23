@@ -15,9 +15,9 @@ L('unterwasser', 'Unter dem Meer: türkisblauer Nebel, Licht von oben, Gold und 
   hemi_himmel: '#a8f0ff', hemi_boden: '#3f7f9a', hemi_staerke: 1.55, fuell_farbe: '#ffe2c0', fuell_staerke: 1.0, nebel_farbe: '#1579ae', nebel_nah: 14, nebel_fern: 62,
   belichtung: 1.08, bloom_staerke: 0.48, bloom_schwelle: 0.86, saettigung: 1.15, waerme: -0.06, lampen: 1 });
 L('totenlicht', 'Amt der Toten: violett-grünes Dunkel mit warmen Laternen; Figuren bleiben gut zu sehen.', {
-  himmel_oben: '#120c2c', himmel_horizont: '#2f2a58', himmel_unten: '#141028', sonne_farbe: '#c9f2e4', sonne_staerke: 1.7, sonne_hoehe: 50, sonne_richtung: -30, sonne_glanz: 0,
-  hemi_himmel: '#b7b2ff', hemi_boden: '#3f5a58', hemi_staerke: 1.35, fuell_farbe: '#ffd9a8', fuell_staerke: 1.2, nebel_farbe: '#241f48', nebel_nah: 16, nebel_fern: 60,
-  belichtung: 1.12, bloom_staerke: 0.55, bloom_schwelle: 0.82, saettigung: 1.12, waerme: 0.0, lampen: 1.2 });
+  himmel_oben: '#120c2c', himmel_horizont: '#2f2a58', himmel_unten: '#141028', sonne_farbe: '#c9f2e4', sonne_staerke: 1.35, sonne_hoehe: 50, sonne_richtung: -30, sonne_glanz: 0,
+  hemi_himmel: '#b7b2ff', hemi_boden: '#3f5a58', hemi_staerke: 1.0, fuell_farbe: '#ffd9a8', fuell_staerke: 0.85, nebel_farbe: '#241f48', nebel_nah: 16, nebel_fern: 60,
+  belichtung: 0.98, bloom_staerke: 0.45, bloom_schwelle: 0.88, saettigung: 1.16, waerme: 0.0, lampen: 1.2 });
 L('ofenglut', 'Feuerschein: glühend rot-oranger Raum, warmes Licht von vorn (Götter-Ofen).', {
   himmel_oben: '#3a0d10', himmel_horizont: '#ff7a2a', himmel_unten: '#5a1408', sonne_farbe: '#ffb060', sonne_staerke: 2.5, sonne_hoehe: 30, sonne_richtung: -30, sonne_glanz: 0,
   hemi_himmel: '#ffc08a', hemi_boden: '#ff6a2a', hemi_staerke: 1.3, fuell_farbe: '#ffd9a0', fuell_staerke: 1.0, nebel_farbe: '#8a2a10', nebel_nah: 18, nebel_fern: 70,
