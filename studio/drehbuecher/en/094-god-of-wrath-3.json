@@ -1,0 +1,6840 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "She Was Never Stolen",
+ "geschichte": "en/094-god-of-wrath-3",
+ "zufall": 943,
+ "figuren": {
+  "ashura": {
+   "name": "Ashura",
+   "koerper": "asura",
+   "alter": "erwachsen",
+   "groesse": 1.2,
+   "haut": "#d8432f",
+   "haare": "dutt",
+   "haarfarbe": "#2a1512",
+   "unterteil": "badehose",
+   "extras": [
+    "goldkragen"
+   ],
+   "extra_farbe": "#2f7f86",
+   "augenfarbe": "#3a0f0a"
+  },
+  "tochter": {
+   "name": "Daughter",
+   "alter": "teen",
+   "groesse": 1.03,
+   "haut": "#f2a58c",
+   "haarfarbe": "#1d1a2b",
+   "oberteil": "#2fb3b0",
+   "unterteil": "kleid",
+   "schuhe": "#e8c14a",
+   "augenfarbe": "#17324a",
+   "haare": "lang",
+   "aermel": "lang",
+   "extras": [
+    "goldkette"
+   ]
+  },
+  "tochter_f": {
+   "name": "Daughter (in love)",
+   "alter": "teen",
+   "groesse": 1.03,
+   "haut": "#f2a58c",
+   "haarfarbe": "#1d1a2b",
+   "oberteil": "#2fb3b0",
+   "unterteil": "kleid",
+   "schuhe": "#e8c14a",
+   "augenfarbe": "#17324a",
+   "haare": "lang",
+   "aermel": "lang",
+   "extras": [
+    "goldkette"
+   ]
+  },
+  "thunder": {
+   "name": "Thunder King",
+   "alter": "erwachsen",
+   "groesse": 1.1,
+   "haut": "#f0c39a",
+   "haare": "lang",
+   "haarfarbe": "#dfe3f2",
+   "augenfarbe": "#1f5fc0",
+   "oberteil": "#2b5fb0",
+   "aermel": "lang",
+   "hose": "#2b5fb0",
+   "schuhe": "#e8c14a",
+   "extras": [
+    "silberruestung",
+    "perlenkrone",
+    "umhang"
+   ],
+   "extra_farbe": "#2b6fe0"
+  },
+  "alter": {
+   "name": "Poor old man",
+   "alter": "erwachsen",
+   "groesse": 1.1,
+   "haut": "#f0c39a",
+   "haare": "glatze",
+   "haarfarbe": "#dfe3f2",
+   "augenfarbe": "#1f5fc0",
+   "oberteil": "#6d5d48",
+   "aermel": "lang",
+   "hose": "#6d5d48",
+   "schuhe": "#e8c14a",
+   "extras": [
+    "robe",
+    "lumpenkapuze",
+    "falschbart"
+   ],
+   "extra_farbe": "#7a6a55"
+  },
+  "cool": {
+   "name": "Cool hero",
+   "alter": "erwachsen",
+   "groesse": 1.1,
+   "haut": "#7fa3d9",
+   "haare": "stachel",
+   "haarfarbe": "#e9f1ff",
+   "oberteil": "#23263a",
+   "aermel": "keine",
+   "hose": "#23263a",
+   "schuhe": "#e0403a",
+   "extras": [
+    "sonnenbrille",
+    "schal"
+   ],
+   "extra_farbe": "#e0403a"
+  },
+  "enkelin": {
+   "name": "Granddaughter (three little faces)",
+   "koerper": "asura",
+   "alter": "kind",
+   "groesse": 0.8,
+   "haut": "#d8432f",
+   "haare": "dutt",
+   "haarfarbe": "#2a1512",
+   "unterteil": "badehose",
+   "extras": [
+    "goldkragen"
+   ],
+   "extra_farbe": "#2f7f86",
+   "augenfarbe": "#3a0f0a"
+  },
+  "statue": {
+   "name": "The statue (three faces, six arms)",
+   "koerper": "asura",
+   "alter": "erwachsen",
+   "groesse": 1.1,
+   "haut": "#9a4a2c",
+   "haare": "dutt",
+   "haarfarbe": "#4a2418",
+   "unterteil": "badehose",
+   "extras": [
+    "goldkragen"
+   ],
+   "extra_farbe": "#2f7f86",
+   "augenfarbe": "#3a0f0a"
+  },
+  "tor": {
+   "name": "Ashura (gate guard)",
+   "koerper": "asura",
+   "alter": "erwachsen",
+   "groesse": 1.2,
+   "haut": "#d8432f",
+   "haare": "dutt",
+   "haarfarbe": "#2a1512",
+   "unterteil": "badehose",
+   "extras": [
+    "goldkragen"
+   ],
+   "extra_farbe": "#2f7f86",
+   "augenfarbe": "#3a0f0a"
+  },
+  "leute1": {
+   "name": "Visitor",
+   "alter": "kind",
+   "groesse": 0.85,
+   "haut": "#f2a58c",
+   "haarfarbe": "#1d1a2b",
+   "oberteil": "#2fb3b0",
+   "unterteil": "kleid",
+   "schuhe": "#e8c14a",
+   "augenfarbe": "#17324a",
+   "haare": "zwei_dutts"
+  }
+ },
+ "szenen": [
+  {
+   "id": "start",
+   "von": 0,
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "tochter": {
+     "pos": [
+      0.1,
+      0,
+      2.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "groesse": 1.4,
+     "offen": 0.45,
+     "laut": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tochter",
+     "was": "zurueckrutschen",
+     "von": 0.35,
+     "dauer": 0.8,
+     "ziel": [
+      0.1,
+      0,
+      3.0
+     ],
+     "arme": "block"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zs",
+     "von": 0,
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "manga",
+     "von": "S01~kill",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOSS FIGHT: ME",
+     "von": "S01~shadow",
+     "bis": "S01~daughter",
+     "bild_y": 0.11,
+     "breite": 0.76,
+     "farbe": "#ff6a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.0,
+       7.6
+      ],
+      "blick": [
+       0,
+       2.6,
+       -0.6
+      ],
+      "pos_ende": [
+       0.4,
+       0.8,
+       8.4
+      ],
+      "blick_ende": [
+       0,
+       3.0,
+       -1
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "wort",
+   "von": "S02-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "gegenstemmen",
+     "von": "S02-0.1",
+     "dauer": 2.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "PASSWORD: ?????",
+     "von": "S02~one",
+     "bis": "S03-0.15",
+     "bild_y": 0.13,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       1.4
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gefaengnis",
+   "von": "S03-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      -0.7999999999999999
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      -0.7999999999999999
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      -0.7999999999999999
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      -0.7999999999999999
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      -0.7999999999999999
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      -0.7999999999999999
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "umschauen",
+     "von": "S03~locked",
+     "dauer": 1.4,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "◄◄ 100 DAYS EARLIER",
+     "von": "S03-0.05",
+     "bis": "S03~golden",
+     "bild_y": 0.12,
+     "breite": 0.86
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "★☆☆☆☆ NO SNACKS",
+     "von": "S03~prison",
+     "bis": "S04-0.15",
+     "text2": "PRISON REVIEW",
+     "bild_y": 0.12,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       3.2,
+       15
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "pos_ende": [
+       0.4,
+       2.4,
+       11.5
+      ],
+      "blick_ende": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "ketten",
+   "von": "S04-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "anime_kampfstellung",
+     "von": "S04~arms-0.2",
+     "dauer": 0.8,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "g0",
+     "von": "S04~six-0.05",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g1",
+     "von": "S04~six-0.02",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g2",
+     "von": "S04~six+0.01",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g3",
+     "von": "S04~six+0.04",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g4",
+     "von": "S04~six+0.07",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g5",
+     "von": "S04~six+0.10",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       1.3,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.2
+      ],
+      "fov": 48,
+      "bewegung": "kreisen_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zieht",
+   "von": "S05-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.6700000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.22999999999999998
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.22999999999999998
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.5200000000000005,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.22999999999999998
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.6700000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.22999999999999998
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.22999999999999998
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.5200000000000005,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.22999999999999998
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "gegenstemmen",
+     "von": "S05-0.1",
+     "dauer": 1.9,
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TIGHTER +1",
+     "von": "S05~tighter-0.15",
+     "bis": 11.47,
+     "bild_y": 0.12,
+     "breite": 0.62
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S05~tighter",
+     "dauer": 0.6,
+     "an": "ashura",
+     "radius": 4,
+     "staerke": 0.4,
+     "farbe": "#ffc23d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.1,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.85,
+       1.4
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schreit",
+   "von": "S06-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.7700000000000005,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.12999999999999998
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.5000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.12999999999999998
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.6200000000000006,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.12999999999999998
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.7700000000000005,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.12999999999999998
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.5000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.12999999999999998
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.6200000000000006,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.12999999999999998
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "anime_aufladen",
+     "von": "S06-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "weinen",
+     "von": "S06~tighter-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "aura",
+     "von": "S06",
+     "dauer": 1.6,
+     "an": "ashura",
+     "staerke": 1.0,
+     "farbe": "#ff2a10",
+     "farbe_innen": "#ff8a3a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TIGHTER +999",
+     "von": "S06~even",
+     "bis": "S07-0.15",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       5.4
+      ],
+      "blick": [
+       0,
+       2.1,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluestern",
+   "von": "S07-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      -0.19999999999999996
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      -0.19999999999999996
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      -0.19999999999999996
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      -0.19999999999999996
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      -0.19999999999999996
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      -0.19999999999999996
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "sg",
+     "typ": "schattengrinsen",
+     "pos": [
+      0,
+      0.04,
+      2.9
+     ],
+     "groesse": 1.5,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "angst",
+     "von": "S07~whispered"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sg",
+     "von": "S07~shadow-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "PSST…",
+     "von": "S07~whispered",
+     "bis": 16.59,
+     "bild_y": 0.12,
+     "breite": 0.44
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.8,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       1.4
+      ],
+      "pos_ende": [
+       0.2,
+       3.2,
+       6.6
+      ],
+      "blick_ende": [
+       0,
+       0.8,
+       2.2
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "getrickst",
+   "von": "S08-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "sg",
+     "typ": "schattengrinsen",
+     "pos": [
+      0,
+      0.04,
+      1.5
+     ],
+     "groesse": 2,
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHE TRICKED YOU.",
+     "von": "S08-0.05",
+     "bis": "S09-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff6a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GET ANGRY.",
+     "von": "S09-0.02",
+     "bis": "S10-0.15",
+     "bild_y": 0.12,
+     "breite": 0.66,
+     "farbe": "#ff3a1a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.6,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.1,
+       1.5
+      ],
+      "pos_ende": [
+       0.05,
+       2.0,
+       3.4
+      ],
+      "blick_ende": [
+       0,
+       0.1,
+       1.5
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "schimpft",
+   "von": "S10-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      -0.75,
+      0,
+      0.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 35
+    },
+    "thunder": {
+     "pos": [
+      1.0,
+      0,
+      2.1
+     ],
+     "ausdruck": "neutral",
+     "richtung": -50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "faust_heben",
+     "von": "S10-0.1",
+     "dauer": 2.6,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "thunder",
+     "was": "anschauen",
+     "von": "S10-0.1",
+     "dauer": 2.6,
+     "ziel": "ashura"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "DAY",
+     "von": "S10~hundred-0.1",
+     "bis": 22.58,
+     "start": 1,
+     "ende": 100,
+     "vorzeichen": false,
+     "zaehlzeit": 1.3,
+     "bild_y": 0.12,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       7.2
+      ],
+      "blick": [
+       0.1,
+       1.7,
+       1.4
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drei",
+   "von": "S11-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "brust_trommeln",
+     "von": "S11-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLA! BLA! BLA!",
+     "von": "S11-0.02",
+     "bis": 24.03,
+     "bild_y": 0.12,
+     "breite": 0.76,
+     "farbe": "#ff7a5a"
+    },
+    {
+     "typ": "tempo_linien",
+     "von": "S11",
+     "dauer": 1.0,
+     "an": "ashura",
+     "anzahl": 36
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.1,
+       4.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       1.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stumm",
+   "von": "S12-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "trinken",
+     "von": "S12~never",
+     "dauer": 1.4
+    },
+    {
+     "wer": "thunder",
+     "ausdruck": "guetig",
+     "von": "S12~back"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "SEEN 100 DAYS AGO",
+     "von": "S12~never",
+     "bis": "S13-0.15",
+     "bild_y": 0.12,
+     "breite": 0.72
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       1.8
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S13-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      -0.3,
+      0,
+      1.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 15
+    },
+    "thunder": {
+     "pos": [
+      1.15,
+      0,
+      2.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": -150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      -0.3999999999999999
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      -0.3999999999999999
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      -0.3999999999999999
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      -0.3999999999999999
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      -0.3999999999999999
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      -0.3999999999999999
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "zeigen",
+     "von": "S13~scared-0.3",
+     "dauer": 1.2,
+     "ziel": "thunder",
+     "ausdruck": "schreien"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.5,
+       7.2
+      ],
+      "blick": [
+       0.1,
+       1.8,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S14-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "kopfschuetteln",
+     "von": "S14~no-0.1",
+     "dauer": 0.8,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "thunder",
+     "was": "offene_haende",
+     "von": "S15~just-0.2",
+     "dauer": 1.4,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CORTISOL: 0",
+     "von": "S14~no-0.1",
+     "bis": "S15~yell",
+     "bild_y": 0.12,
+     "breite": 0.62
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANGRY MEN: 2",
+     "von": "S15~two-0.2",
+     "bis": "S16-0.15",
+     "bild_y": 0.12,
+     "breite": 0.68
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.65,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       1.8
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S15~just-0.05",
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.6,
+       4.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       1.8
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kommt",
+   "von": "S16-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "enkelin": {
+     "pos": [
+      1.9,
+      0,
+      -2.0
+     ],
+     "ausdruck": "freude",
+     "richtung": -30
+    },
+    "ashura": {
+     "pos": [
+      -1.0,
+      0,
+      1.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tuer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "enkelin",
+     "was": "gehen_zu",
+     "von": "S16-0.1",
+     "dauer": 2.0,
+     "ziel": [
+      0.75,
+      0,
+      1.7
+     ]
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "baff",
+     "von": "S16~girl"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW PLAYER JOINED",
+     "von": "S16~tiny",
+     "bis": "S17-0.15",
+     "bild_y": 0.12,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0.6
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gesichter",
+   "von": "S17-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "enkelin": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "enkelin",
+     "was": "winken",
+     "von": "S17~three-0.3",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "enkelin",
+     "ausdruck": "zahngrinsen",
+     "von": "S17~faces"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "FACES",
+     "von": "S17~three-0.1",
+     "bis": 39.08,
+     "start": 1,
+     "ende": 3,
+     "vorzeichen": false,
+     "zaehlzeit": 0.3,
+     "bild_y": 0.12,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.0,
+       4.8
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.0
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S18-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "enkelin": {
+     "pos": [
+      0.6,
+      0,
+      2.5
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -150
+    },
+    "ashura": {
+     "pos": [
+      -0.45,
+      0,
+      1.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      -0.3999999999999999
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      -0.3999999999999999
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      -0.3999999999999999
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      -0.3999999999999999
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      -0.3999999999999999
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      -0.3999999999999999
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "enkelin",
+     "was": "stupsen",
+     "von": "S18~grandpa-0.3",
+     "dauer": 0.8
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "stern_augen",
+     "von": "S18~grandpa"
+    },
+    {
+     "wer": "ashura",
+     "was": "offene_haende",
+     "von": "S18~grandpa",
+     "dauer": 1.0,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA?!",
+     "von": "S18~grandpa",
+     "bis": 41.2,
+     "bild_y": 0.12,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.5
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vergisst",
+   "von": "S19-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "freude",
+     "von": "S19~forgot"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANGER: 0 %",
+     "von": "S19~forgot",
+     "bis": "S20-0.05",
+     "bild_y": 0.12,
+     "breite": 0.6
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g0",
+     "von": "S20~chains-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g1",
+     "von": "S20~chains-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g2",
+     "von": "S20~chains-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g3",
+     "von": "S20~chains-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g4",
+     "von": "S20~chains-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g5",
+     "von": "S20~chains-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "herzen",
+     "von": "S19~forgot",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      2.8,
+      1.6
+     ],
+     "anzahl": 7
+    },
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "ERROR: CHAINS NOT FOUND",
+     "von": "S20~chains+0.1",
+     "bis": "S21-0.15",
+     "text2": "heaven_os.exe",
+     "bild_y": 0.13,
+     "breite": 0.84
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.4
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dahinter",
+   "von": "S21-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "enkelin": {
+     "pos": [
+      -0.35,
+      0,
+      2.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "thunder": {
+     "pos": [
+      0.45,
+      0,
+      0.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "winken",
+     "von": "S21~behind-0.4",
+     "dauer": 1.2,
+     "ausdruck": "freude"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       6.0
+      ],
+      "blick": [
+       0.1,
+       1.4,
+       1.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "clang1",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "faust_heben",
+     "von": "S23~chains-0.1",
+     "dauer": 0.8,
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "g0",
+     "von": "S22-0.08",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g1",
+     "von": "S22-0.05",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g2",
+     "von": "S22-0.02",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g3",
+     "von": "S22+0.01",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g4",
+     "von": "S22+0.04",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g5",
+     "von": "S22+0.07",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHAINS: ON",
+     "von": "S22",
+     "bis": "S24-0.12",
+     "bild_y": 0.12,
+     "breite": 0.62,
+     "farbe": "#ffd23f"
+    },
+    {
+     "typ": "manga",
+     "von": "S22+0.02",
+     "dauer": 0.18,
+     "wechsel": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "an_aus",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "verliebt",
+     "von": "S24~girl"
+    },
+    {
+     "wer": "ashura",
+     "was": "winken",
+     "von": "S25-0.1",
+     "dauer": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "g0",
+     "von": "S25-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g1",
+     "von": "S25-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g2",
+     "von": "S25-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g3",
+     "von": "S25-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g4",
+     "von": "S25-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g5",
+     "von": "S25-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHAINS: OFF",
+     "von": "S25-0.05",
+     "bis": "S26-0.12",
+     "bild_y": 0.12,
+     "breite": 0.64
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "clang2",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "rasend",
+     "von": "S27-0.1"
+    },
+    {
+     "wer": "ashura",
+     "was": "kopf_halten",
+     "von": "S27+0.15",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "g0",
+     "von": "S27-0.08",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g1",
+     "von": "S27-0.05",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g2",
+     "von": "S27-0.02",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g3",
+     "von": "S27+0.01",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g4",
+     "von": "S27+0.04",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g5",
+     "von": "S27+0.07",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHAINS: ON AGAIN",
+     "von": "S27",
+     "bis": "S28-0.14",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd23f"
+    },
+    {
+     "typ": "manga",
+     "von": "S27+0.02",
+     "dauer": 0.18,
+     "wechsel": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "versteht",
+   "von": "S28-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "ewigkeit",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "kinnlade",
+     "von": "S28~understood"
+    },
+    {
+     "wer": "ashura",
+     "was": "anschauen",
+     "von": "S29-0.05",
+     "dauer": 1.6,
+     "ziel": [
+      1.2,
+      1.8,
+      2.6
+     ]
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "entsetzt",
+     "von": "S30-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "CHAINS MADE BY: HEAVEN",
+     "von": "S29-0.02",
+     "bis": "S30-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "CHAINS MADE BY: YOU",
+     "von": "S30",
+     "bis": "S31-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "balkenfarbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.5,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.4
+      ],
+      "pos_ende": [
+       0.1,
+       1.9,
+       4.6
+      ],
+      "blick_ende": [
+       0,
+       2.2,
+       1.4
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "auch",
+   "von": "S31-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "sg",
+     "typ": "schattengrinsen",
+     "pos": [
+      0,
+      0.04,
+      2.7
+     ],
+     "groesse": 1.5,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "angst",
+     "von": "S32~dies-0.3"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "NO ANGER = NO SHADOW",
+     "von": "S32-0.05",
+     "bis": "S33-0.15",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "balkenfarbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.0,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.0,
+       1.8
+      ],
+      "pos_ende": [
+       0.15,
+       2.6,
+       5.2
+      ],
+      "blick_ende": [
+       0,
+       0.5,
+       2.4
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "reisst",
+   "von": "S33-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      -0.9,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0.3,
+      0,
+      -0.6
+     ],
+     "groesse": 1.1,
+     "offen": 0,
+     "laut": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "zurueckrutschen",
+     "von": "S33~ripped+0.05",
+     "dauer": 0.8,
+     "ziel": [
+      -1.1,
+      0,
+      3.3
+     ],
+     "arme": "block"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zs",
+     "von": "S33~ripped-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S33~ripped",
+     "dauer": 0.8,
+     "pos": [
+      0.3,
+      0.2,
+      -0.4
+     ],
+     "farbe": "#ff3018",
+     "radius": 6,
+     "staerke": 0.5
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S33~ripped",
+     "dauer": 1.0,
+     "pos": [
+      0.2,
+      0.4,
+      0
+     ],
+     "anzahl": 110,
+     "farben": [
+      "#0c0a12",
+      "#ff5a1a",
+      "#665878"
+     ],
+     "staerke": 1.8,
+     "blitz": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       1.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S34-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "enkelin": {
+     "pos": [
+      0.2,
+      0,
+      2.9
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "groesse": 1.25,
+     "laut": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "enkelin",
+     "was": "panikarme",
+     "von": "S34~little-0.3",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "zs",
+     "von": "S34-0.1",
+     "dauer": 1.9,
+     "nach": [
+      0.1,
+      0,
+      0.2
+     ],
+     "ausrichten": false,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN, KID!",
+     "von": "S34~little",
+     "bis": 68.48,
+     "bild_y": 0.11,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.0,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mama",
+   "von": "S35-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "enkelin": {
+     "pos": [
+      0.35,
+      0,
+      1.3
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "tochter": {
+     "pos": [
+      -1.6,
+      0,
+      2.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 40
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -1.9
+     ],
+     "groesse": 1.25,
+     "laut": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tochter",
+     "was": "springen",
+     "von": "S35~jumped-0.2",
+     "dauer": 0.6,
+     "ziel": [
+      0.05,
+      0,
+      2.5
+     ],
+     "hoehe": 0.7
+    },
+    {
+     "wer": "tochter",
+     "was": "arme_ausbreiten",
+     "von": "S35~front",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOM MODE",
+     "von": "S35~front",
+     "bis": 70.65,
+     "bild_y": 0.11,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0.8
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "papa",
+   "von": "S36-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "enkelin": {
+     "pos": [
+      0.45,
+      0,
+      0.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "tochter": {
+     "pos": [
+      -0.35,
+      0,
+      1.1
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "thunder": {
+     "pos": [
+      1.9,
+      0,
+      2.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": -50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -2.3
+     ],
+     "groesse": 1.25,
+     "laut": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "springen",
+     "von": "S36~jumped-0.2",
+     "dauer": 0.6,
+     "ziel": [
+      0.1,
+      0,
+      2.7
+     ],
+     "hoehe": 0.9
+    },
+    {
+     "wer": "thunder",
+     "was": "anime_kampfstellung",
+     "von": "S36~both",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S36~front",
+     "dauer": 1.0,
+     "pos": [
+      0.1,
+      2.2,
+      2.2
+     ],
+     "radius": 1.8,
+     "anzahl": 7,
+     "farbe": "#7fd8ff",
+     "kern": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAD MODE",
+     "von": "S36~both",
+     "bis": 73.63,
+     "bild_y": 0.11,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.9,
+       0.8
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wand",
+   "von": "S37-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "kaputt": true
+    },
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      -0.9,
+      0,
+      0.0
+     ],
+     "groesse": 1.25,
+     "laut": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "weggeschleudert",
+     "von": "S37~threw",
+     "dauer": 0.7,
+     "ziel": [
+      2.4,
+      1.6,
+      -7
+     ],
+     "bogen": 1.2,
+     "hoehe": 1.6,
+     "drehungen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S37~threw",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S37~wall-0.05",
+     "dauer": 0.65,
+     "pos": [
+      1.4,
+      1.8,
+      -4.4
+     ],
+     "anzahl": 170,
+     "farben": [
+      "#f0b83c",
+      "#ffd76a",
+      "#665878"
+     ],
+     "staerke": 2.2,
+     "blitz": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S37~threw+0.1",
+     "dauer": 0.7,
+     "pos": [
+      0,
+      0.5,
+      1
+     ],
+     "farbe": "#ff3018",
+     "radius": 6,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       1.3,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 53,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zieht2",
+   "von": "S38-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.7300000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.16999999999999998
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.4600000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.16999999999999998
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.5800000000000005,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.16999999999999998
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.7300000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.16999999999999998
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.4600000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.16999999999999998
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.5800000000000005,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.2,
+     "dicke": 1.25,
+     "durchhang": 0.16999999999999998
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "gegenstemmen",
+     "von": "S38-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "aura",
+     "von": "S38",
+     "dauer": 0.95,
+     "an": "ashura",
+     "staerke": 1.1,
+     "farbe": "#ff2a10",
+     "farbe_innen": "#ff8a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       5.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       1.4
+      ],
+      "fov": 47,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "groesser",
+   "von": "S39-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "ausdruck": "rasend",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "kaputt": true
+    },
+    {
+     "id": "z1",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "groesse": 1.375,
+     "laut": 0.7,
+     "bis": "S39~angrier"
+    },
+    {
+     "id": "z2",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -2.4
+     ],
+     "groesse": 2.0,
+     "laut": 0.8,
+     "von": "S39~angrier",
+     "bis": "S39~bigger-0.1"
+    },
+    {
+     "id": "z3",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "groesse": 3.0,
+     "laut": 1,
+     "von": "S39~bigger-0.1"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "anime_aufladen",
+     "von": "S39-0.1",
+     "dauer": 1.8,
+     "ausdruck": "rasend"
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "schock",
+     "von": "S39~bigger"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S39~angrier",
+     "dauer": 0.6,
+     "pos": [
+      0,
+      0.2,
+      -0.5
+     ],
+     "farbe": "#ff3018",
+     "radius": 6,
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S39~bigger-0.1",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      0.2,
+      -0.5
+     ],
+     "farbe": "#ff3018",
+     "radius": 8,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THREAT LEVEL: 9999",
+     "von": "S39~bigger-0.1",
+     "bis": "S40-0.14",
+     "bild_y": 0.11,
+     "breite": 0.82,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.9,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "pos_ende": [
+       0.4,
+       0.7,
+       10
+      ],
+      "blick_ende": [
+       0,
+       5.0,
+       -2
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  },
+  {
+   "id": "maeuler",
+   "von": "S40-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "groesse": 2.0,
+     "laut": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S40~mouths",
+     "dauer": 0.2,
+     "wechsel": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       5.4,
+       6.6
+      ],
+      "blick": [
+       0,
+       6.4,
+       -1
+      ],
+      "pos_ende": [
+       0.1,
+       6.2,
+       3.6
+      ],
+      "blick_ende": [
+       0,
+       6.7,
+       -1
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhig",
+   "von": "S41-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "tochter": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "groesse": 1.75,
+     "laut": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tochter",
+     "ausdruck": "guetig",
+     "von": "S41~looking"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       2.4,
+       0.6
+      ],
+      "pos_ende": [
+       0.15,
+       1.35,
+       5.6
+      ],
+      "blick_ende": [
+       0,
+       1.5,
+       2.2
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S42-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "tochter": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tochter",
+     "ausdruck": "guetig",
+     "von": "S43~dad-0.1"
+    },
+    {
+     "wer": "tochter",
+     "was": "offene_haende",
+     "von": "S44-0.1",
+     "dauer": 1.2,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "quest",
+     "text": "DIALOGUE OPTION: ASK HER",
+     "von": "S44-0.05",
+     "bis": "S45~never",
+     "text2": "(never tried before)",
+     "bild_y": 0.12,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.4,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.4
+      ],
+      "fov": 41,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S44-0.08",
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.4,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.38,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fragt",
+   "von": "S46-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "ewigkeit",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "fluestern",
+     "von": "S46~whispered",
+     "dauer": 1.2,
+     "ausdruck": "traurig"
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "den_traenen_nah",
+     "von": "S47~happened"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.7,
+       6.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       1.4
+      ],
+      "pos_ende": [
+       0.1,
+       2.0,
+       4.4
+      ],
+      "blick_ende": [
+       0,
+       2.25,
+       1.4
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S48-0.12",
+   "ort": {
+    "name": "asurapalast",
+    "fest": true
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "alter": {
+     "pos": [
+      0.75,
+      0,
+      0.8
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": -15
+    },
+    "tochter": {
+     "pos": [
+      -0.6,
+      0,
+      1.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tochter",
+     "was": "winken",
+     "von": "S48~stole-0.1",
+     "dauer": 1.0,
+     "ausdruck": "zwinkern"
+    },
+    {
+     "wer": "tochter",
+     "was": "anschauen",
+     "von": "S49-0.05",
+     "dauer": 1.2,
+     "ziel": "alter"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STOLEN: NO",
+     "von": "S48~nobody",
+     "bis": "S49-0.1",
+     "bild_y": 0.12,
+     "breite": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHE KNEW.",
+     "von": "S49~knew-0.05",
+     "bis": 100.68,
+     "bild_y": 0.12,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       6.6
+      ],
+      "blick": [
+       0.05,
+       1.5,
+       1.0
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bart",
+   "von": "S50-0.12",
+   "ort": {
+    "name": "asurapalast",
+    "fest": true
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "alter": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "alter",
+     "was": "kopf_kratzen",
+     "von": "S50~beard",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "WORST DISGUISE EVER",
+     "von": "S50~upside-0.2",
+     "bis": "S51-0.15",
+     "text2": "BEARD: UPSIDE DOWN",
+     "bild_y": 0.12,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.8,
+       4.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blumen",
+   "von": "S51-0.12",
+   "ort": {
+    "name": "asurapalast",
+    "fest": true
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "tochter": {
+     "pos": [
+      -0.95,
+      0,
+      1.4
+     ],
+     "ausdruck": "frech",
+     "richtung": 40
+    },
+    "alter": {
+     "pos": [
+      1.05,
+      0,
+      1.0
+     ],
+     "ausdruck": "baff",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bluetenkranz",
+     "pos": [
+      -0.6,
+      1.35,
+      1.9
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tochter",
+     "was": "arme_ausbreiten",
+     "von": "S51~threw-0.1",
+     "dauer": 0.8,
+     "weite": 0.6,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "kr",
+     "von": "S51~threw",
+     "dauer": 0.7,
+     "nach": [
+      1.0,
+      2.1,
+      1.5
+     ],
+     "ausrichten": false,
+     "bogen": 0.6,
+     "kreiseln": 1.5,
+     "verlauf": "linear"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AIM: PERFECT",
+     "von": "S51~flowers",
+     "bis": "S52-0.15",
+     "bild_y": 0.12,
+     "breite": 0.64
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       6.8
+      ],
+      "blick": [
+       0.05,
+       1.45,
+       1.2
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gerufen",
+   "von": "S52-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      -0.6,
+      0,
+      1.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 30
+    },
+    "tochter": {
+     "pos": [
+      0.7,
+      0,
+      1.9
+     ],
+     "ausdruck": "guetig",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "offene_haende",
+     "von": "S52~shouted-0.2",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "tochter",
+     "ausdruck": "freude",
+     "von": "S53~smiled-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "[INAUDIBLE]",
+     "von": "S52~something",
+     "bis": "S53-0.05",
+     "bild_y": 0.12,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.65,
+       1.6
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S53-0.08",
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       5.0
+      ],
+      "blick": [
+       0.7,
+       1.4,
+       2.0
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gluecklich",
+   "von": "S54-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "tochter_f": {
+     "pos": [
+      -0.55,
+      0.1,
+      0.4
+     ],
+     "ausdruck": "lachen",
+     "richtung": -10
+    },
+    "thunder": {
+     "pos": [
+      0.75,
+      0.35,
+      -0.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tochter_f",
+     "was": "schweben",
+     "von": "S54-0.1",
+     "dauer": 2.2,
+     "hoehe": 0.3
+    },
+    {
+     "wer": "thunder",
+     "was": "schweben",
+     "von": "S54-0.1",
+     "dauer": 2.2,
+     "hoehe": 0.3
+    },
+    {
+     "wer": "tochter_f",
+     "was": "winken",
+     "von": "S54-0.05",
+     "dauer": 1.8,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAD, I'M HAPPY!",
+     "von": "S54~dad-0.05",
+     "bis": "S55-0.15",
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#ffd23f"
+    },
+    {
+     "typ": "herzen",
+     "von": "S54~happy",
+     "dauer": 0.76,
+     "pos": [
+      0,
+      2.4,
+      0.4
+     ],
+     "anzahl": 9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       0.9,
+       4.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       0.1
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohren",
+   "von": "S55-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "ewigkeit",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "weinen",
+     "von": "S56~never"
+    },
+    {
+     "wer": "ashura",
+     "was": "kopf_halten",
+     "von": "S56~ears-0.4",
+     "dauer": 1.2,
+     "ausdruck": "weinen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOUTHS USED: 3 / 3",
+     "von": "S55~three",
+     "bis": "S55~six-0.05",
+     "bild_y": 0.12,
+     "breite": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EARS USED: 0 / 6",
+     "von": "S55~ears",
+     "bis": "S57-0.15",
+     "bild_y": 0.12,
+     "breite": 0.72
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.8,
+       5.8
+      ],
+      "blick": [
+       0,
+       2.1,
+       1.4
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fallen",
+   "von": "S57-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.7,
+      0.0
+     ],
+     "zu": [
+      -2.5500000000000003,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      4.1,
+      0.0
+     ],
+     "zu": [
+      -2.2800000000000002,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.7,
+      3.45,
+      0.0
+     ],
+     "zu": [
+      -2.4000000000000004,
+      -2.5,
+      1.5
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.25,
+     "durchhang": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "arme_ausbreiten",
+     "von": "S57~fell-0.1",
+     "dauer": 1.0,
+     "weite": 1.3,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "g0",
+     "von": "S57~chains",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g1",
+     "von": "S57~chains",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g2",
+     "von": "S57~chains",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g3",
+     "von": "S57~chains",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g4",
+     "von": "S57~chains",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g5",
+     "von": "S57~chains",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S57~chains",
+     "dauer": 1.12,
+     "pos": [
+      0,
+      1.8,
+      1.6
+     ],
+     "anzahl": 150,
+     "radius": 2.2
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S57~fell",
+     "dauer": 0.76,
+     "pos": [
+      0,
+      1.6,
+      1.2
+     ],
+     "anzahl": 90,
+     "farben": [
+      "#ffc23d",
+      "#ffd76a"
+     ],
+     "staerke": 1.6,
+     "blitz": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.8,
+       1.4
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klein",
+   "von": "S58-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "z1",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "groesse": 1.25,
+     "laut": 0.4,
+     "bis": "S58~got"
+    },
+    {
+     "id": "z2",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "groesse": 0.6,
+     "laut": 0.3,
+     "von": "S58~got",
+     "bis": "S58~small"
+    },
+    {
+     "id": "z3",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "groesse": 0.225,
+     "laut": 0.2,
+     "von": "S58~small"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S58~got",
+     "dauer": 0.4,
+     "pos": [
+      0,
+      1.8,
+      0.8
+     ],
+     "anzahl": 5,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "SIZE",
+     "von": "S58~got-0.1",
+     "bis": 118.54,
+     "start": 9999,
+     "ende": 1,
+     "vorzeichen": false,
+     "zaehlzeit": 0.6,
+     "bild_y": 0.12,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0.4
+      ],
+      "pos_ende": [
+       0.1,
+       0.9,
+       5.0
+      ],
+      "blick_ende": [
+       0,
+       0.5,
+       1.2
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "ameise",
+   "von": "S59-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "am",
+     "typ": "ameisenzug",
+     "pos": [
+      -0.16,
+      0.0,
+      2.1
+     ],
+     "anzahl": 1,
+     "laenge": 0.5,
+     "tempo": 0,
+     "masse": 2.2
+    },
+    {
+     "id": "zk",
+     "typ": "zornschatten",
+     "pos": [
+      0.17,
+      0,
+      2.0
+     ],
+     "groesse": 0.065,
+     "laut": 0.15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANT: BIGGER",
+     "von": "S59~ant-0.1",
+     "bis": "S60-0.12",
+     "bild_y": 0.12,
+     "breite": 0.6
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "zk",
+     "von": "S60-0.1",
+     "dauer": 1.0,
+     "nach": [
+      0.2,
+      0,
+      1.92
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       0.55,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.16,
+       2.0
+      ],
+      "fov": 24,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allein",
+   "von": "S61-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "zk",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "groesse": 0.105,
+     "laut": 0.12
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "knien",
+     "von": "S61-0.1",
+     "dauer": 4.2,
+     "ausdruck": "geruehrt"
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "den_traenen_nah",
+     "von": "S62~alone"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FEAR: 100 %",
+     "von": "S62~scared-0.05",
+     "bis": "S63-0.15",
+     "bild_y": 0.12,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.9,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       1.4
+      ],
+      "pos_ende": [
+       0.1,
+       0.6,
+       5.6
+      ],
+      "blick_ende": [
+       0,
+       0.75,
+       2.0
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "nimmt",
+   "von": "S63-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "zk",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "groesse": 0.105,
+     "laut": 0.1,
+     "bis": "S64~picked"
+    },
+    {
+     "id": "zh",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      1.02,
+      2.05
+     ],
+     "groesse": 0.105,
+     "laut": 0.1,
+     "von": "S64~picked"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "knien",
+     "von": "S63-0.05",
+     "dauer": 2.0,
+     "ausdruck": "geruehrt"
+    },
+    {
+     "wer": "ashura",
+     "was": "offene_haende",
+     "von": "S64~up",
+     "dauer": 2.2,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "+1 FAMILY MEMBER",
+     "von": "S65~home-0.1",
+     "bis": "S66-0.15",
+     "text2": "COME HOME.",
+     "bild_y": 0.12,
+     "breite": 0.8
+    },
+    {
+     "typ": "herzen",
+     "von": "S65~home",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      2.0,
+      2.0
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.4
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S65-0.08",
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       1.5
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S66-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0.8,
+      0,
+      1.6
+     ],
+     "ausdruck": "guetig",
+     "richtung": -60
+    },
+    "ashura": {
+     "pos": [
+      -0.85,
+      0,
+      1.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "goldgefaengnis",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "zugreifen",
+     "von": "S66~held-0.1",
+     "dauer": 2.6,
+     "hoehe": 0.6
+    },
+    {
+     "wer": "ashura",
+     "was": "arme_ausbreiten",
+     "von": "S67~six-0.2",
+     "dauer": 1.2,
+     "weite": 0.7,
+     "ausdruck": "lachen"
+    },
+    {
+     "wer": "thunder",
+     "ausdruck": "baff",
+     "von": "S67~six"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HANDSHAKE x6",
+     "von": "S67~six-0.1",
+     "bis": "S68-0.15",
+     "bild_y": 0.12,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.7,
+       1.5
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heute",
+   "von": "S68-0.12",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "tor"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "tor": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    },
+    "enkelin": {
+     "pos": [
+      1.2,
+      0,
+      1.8
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tor",
+     "was": "arme_verschraenken",
+     "von": "S68-0.1",
+     "dauer": 2.0
+    },
+    {
+     "wer": "enkelin",
+     "was": "winken",
+     "von": "S68~heaven-0.2",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "tor",
+     "ausdruck": "geruehrt",
+     "von": "S68~once"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "quest",
+     "text": "JOB: DOORMAN OF HEAVEN",
+     "von": "S68~guard-0.1",
+     "bis": "S69-0.15",
+     "text2": "SALARY: SNACKS",
+     "bild_y": 0.12,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       7.8
+      ],
+      "blick": [
+       0.2,
+       1.9,
+       1
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "statue",
+   "von": "S69-0.12",
+   "ort": {
+    "name": "meistertempel"
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "statue": {
+     "pos": [
+      0,
+      0.5,
+      -1.9
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "leute1": {
+     "pos": [
+      -0.95,
+      0,
+      2.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    },
+    "cool": {
+     "pos": [
+      1.0,
+      0,
+      1.7
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leute1",
+     "was": "anschauen",
+     "von": "S69-0.1",
+     "dauer": 5.5,
+     "ziel": "statue"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "AGE",
+     "von": "S69~thirteen-0.1",
+     "bis": "S70-0.12",
+     "start": 0,
+     "ende": 1292,
+     "vorzeichen": false,
+     "zaehlzeit": 1.0,
+     "bild_y": 0.11,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.8,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       -0.6
+      ],
+      "pos_ende": [
+       0.2,
+       1.9,
+       6.6
+      ],
+      "blick_ende": [
+       0,
+       1.9,
+       -1.2
+      ],
+      "fov": 47
+     }
+    },
+    {
+     "von": "S70-0.1",
+     "kamera": {
+      "pos": [
+       -0.1,
+       3.0,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       -1.0
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nah",
+   "von": "S71-0.12",
+   "ort": {
+    "name": "meistertempel"
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "statue": {
+     "pos": [
+      0,
+      0.5,
+      -1.9
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "statue",
+     "ausdruck": "traurig",
+     "von": "S71-0.1"
+    },
+    {
+     "wer": "statue",
+     "ausdruck": "den_traenen_nah",
+     "von": "S73~sorry"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT ANGRY.",
+     "von": "S72-0.02",
+     "bis": "S73-0.1",
+     "bild_y": 0.11,
+     "breite": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY.",
+     "von": "S73-0.02",
+     "bis": "S74-0.15",
+     "bild_y": 0.11,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.1,
+       2.8
+      ],
+      "blick": [
+       0,
+       2.5,
+       -1.9
+      ],
+      "pos_ende": [
+       0.05,
+       2.45,
+       1.2
+      ],
+      "blick_ende": [
+       0,
+       2.6,
+       -1.9
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S74-0.12",
+   "ort": {
+    "name": "meistertempel"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "statue": {
+     "pos": [
+      0,
+      0.5,
+      -1.9
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw",
+     "typ": "schattenwink",
+     "pos": [
+      1.25,
+      0.6,
+      -3.0
+     ],
+     "groesse": 1.05
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.8,
+       6.8
+      ],
+      "blick": [
+       0.3,
+       2.0,
+       -1.8
+      ],
+      "pos_ende": [
+       0.5,
+       2.1,
+       5.0
+      ],
+      "blick_ende": [
+       0.6,
+       2.2,
+       -2.2
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "winkt",
+   "von": "S75-0.12",
+   "ort": {
+    "name": "meistertempel"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "statue": {
+     "pos": [
+      0,
+      0.5,
+      -1.9
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "notiz": "Schluss: Der Schatten der Statue winkt – freundlich und ein bisschen gruselig.",
+   "requisiten": [
+    {
+     "id": "sw",
+     "typ": "schattenwink",
+     "pos": [
+      1.25,
+      0.6,
+      -3.0
+     ],
+     "groesse": 1.05
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "statue",
+     "ausdruck": "zwinkern",
+     "von": "S75.ende+1.7"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sw",
+     "von": "S75~waves-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI :)",
+     "von": "S75.ende+0.6",
+     "bis": "S75.ende+2.9",
+     "bild_y": 0.12,
+     "breite": 0.4,
+     "farbe": "#ff6a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.1,
+       4.2
+      ],
+      "blick": [
+       0.75,
+       2.3,
+       -2.4
+      ],
+      "pos_ende": [
+       0.55,
+       2.2,
+       3.4
+      ],
+      "blick_ende": [
+       0.7,
+       2.4,
+       -2.4
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
