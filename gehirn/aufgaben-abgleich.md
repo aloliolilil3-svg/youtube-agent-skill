@@ -39,7 +39,7 @@ Fehlendes dazunehmen, im Gehirn speichern, dann direkt produzieren.
 | 🆕 **Charakter- und Serien-Datenbank** | `studio/serien/figuren.json` (Aussehen, Stimme, Fähigkeiten, Zustand) und `studio/serien/serien.json` (Episoden, offene Geheimnisse, Cliffhanger) – wird bei jedem Video gepflegt. |
 | 🆕 **„PART N COMING SOON…“-Endbild** | in den letzten 2–3 s bei Serien-Folgen (Schwarzblende, große weiße Schrift, richtige Nummer). |
 | 🆕 **Kategorie-abhängige Untertitel** (rote Schlüsselwörter, 2–5 Wörter bei Körper-Theorien, kinetische Typografie bei Motivation) | als Untertitel-Stile in `make_video.py` (Standard bleibt unser Ein-Wort-Stil). |
-| 🆕 **Einheitliches Kronen-Thumbnail** | Datei liegt beim Besitzer (nicht bei uns) – sobald er „Crown.png“ schickt, legen wir sie für alle Kategorien fest. |
+| 🆕 **Einheitliches Kronen-Thumbnail** | ✅ 23.12. erhalten: `studio/marke/thumbnail-brief.png` (roter Brief mit Kronen-Siegel) = Vorschaubild für alle Videos; `studio/marke/profilbild-krone.png` = Profilbild. Bei jeder Übergabe mitschicken. |
 | 🆕 **Wöchentlicher Bericht (freitags, Deutsch)** | als Teil des Tageslaufs jeden Freitag: was produziert wurde, Zahlen, offene Punkte. |
 | 🆕 **Referenz-Verzeichnis** (Dauer, Auflösung, Hook … je hochgeladener Datei) | `gehirn/referenzen.md`, jede neue Datei des Besitzers wird so eingetragen. |
 
