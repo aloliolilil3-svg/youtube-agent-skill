@@ -1,588 +1,1075 @@
 {
-  "hinweis": "Steckbriefe der Figuren. „aussehen“ = genau der Block für „figuren“ im Drehbuch (python3 studio/serien.py figur ID). Nach jedem Film ergänzen – siehe README.md.",
-  "figuren": {
-    "jack": {
-      "name": "Jack",
-      "serie": "zauberuhr",
-      "rolle": "Teenager, neugierig und vorwitzig; am Ende mutig – er rettet Emma, obwohl er den Preis kennt",
-      "faehigkeit": "hält mit der goldenen Uhr die Zeit an",
-      "schwaeche": "jeder Klick macht ihn älter (graue Strähne → grauer Bart → Opa mit Stock)",
-      "merkmale": "gelber Kapuzenpulli – daran erkennt Emma den alten Mann; Alterung über Feld alterung (0 = jung)",
-      "varianten": {
-        "jack_alt": "älter durch die Uhr"
-      },
-      "aussehen": {
-        "alter": "teen",
-        "haut": "hell",
-        "haare": "strubbel",
-        "haarfarbe": "#7a4a2a",
-        "oberteil": "gelb",
-        "aermel": "lang",
-        "hose": "#26262c",
-        "schuhe": "#f2f2ee",
-        "extras": [
-          "kapuzenpulli"
-        ],
-        "alterung": 0
-      }
-    },
-    "emma": {
-      "name": "Emma",
-      "serie": "zauberuhr",
-      "rolle": "Jacks kleine Schwester, macht ihm alles nach",
-      "faehigkeit": "ihre Umarmung dreht die Uhr zurück (Herz auf dem Deckel leuchtet)",
-      "merkmale": "klebt sich einen Wattebart an; will am Ende selbst die Uhr („Not until you're eighty“)",
-      "varianten": {
-        "emma_bart": "mit Wattebart"
-      },
-      "aussehen": {
-        "alter": "kind",
-        "haut": "hell",
-        "haare": "zoepfe",
-        "haarfarbe": "#7a4a2a",
-        "oberteil": "lila",
-        "aermel": "lang",
-        "hose": "#3d4f8a",
-        "schuhe": "#f3a6c4",
-        "motiv": "herz",
-        "motivfarbe": "rosa",
-        "extras": [
-          "kapuzenpulli",
-          "zopfgummis"
-        ],
-        "extra_farbe": "#ff6fae"
-      }
-    },
-    "uhrmacher": {
-      "name": "The clockmaker",
-      "serie": "zauberuhr",
-      "rolle": "geheimnisvoller alter Mann, verschenkt die Uhr und löst sich in Goldstaub auf",
-      "merkmale": "flüstert „Emergencies only“; auf dem Uhrendeckel ein Herz",
-      "englisch": "the clockmaker",
-      "aussehen": {
-        "alter": "senior",
-        "haut": "hell",
-        "haare": "zauselkranz",
-        "haarfarbe": "#d9d6d0",
-        "oberteil": "#4a5e3a",
-        "motiv": "weste",
-        "aermel": "lang",
-        "hose": "#3b3430",
-        "schuhe": "#2a2420",
-        "extras": [
-          "mantel",
-          "uhrkette",
-          "brille",
-          "schnauzbart",
-          "spitzbart",
-          "falten"
-        ],
-        "extra_farbe": "#6e4a2c"
-      }
-    },
-    "finn": {
-      "name": "Finn",
-      "serie": "gemalt-lebendig",
-      "rolle": "Ich-Erzähler, liebt seinen Hund Buddy über alles",
-      "faehigkeit": "zeichnet – in dieser Stadt wird jede Zeichnung für 60 Sekunden lebendig (roter Countdown)",
-      "merkmale": "blauer Pulli mit weißem Blitz, roter Stift (in Teil 2 aufgebraucht)",
-      "aussehen": {
-        "alter": "kind",
-        "haut": "hell",
-        "haare": "stufenschnitt",
-        "haarfarbe": "#8a5a33",
-        "oberteil": "#1e88ff",
-        "motiv": "blitz_klein",
-        "motivfarbe": "weiss",
-        "hose": "#1d1d22",
-        "schuhe": "weiss",
-        "extras": [
-          "kapuzenpulli"
-        ]
-      }
-    },
-    "buddy": {
-      "name": "Buddy",
-      "serie": "gemalt-lebendig",
-      "rolle": "Finns Welpe; verschwindet und rettet den anderen Jungen vor dem Riesenhuhn",
-      "faehigkeit": "mutig; feine Nase",
-      "merkmale": "rotes Halsband. Ein GEZEICHNETER Buddy trägt immer den roten Countdown über dem Kopf und den gemalten Look",
-      "aussehen": {
-        "koerper": "welpe",
-        "fell": "#c98a3a",
-        "ohren": "#5a3920",
-        "halsbandfarbe": "rot"
-      }
-    },
-    "kein_talent": {
-      "name": "The no-talent kid",
-      "serie": "gemalt-lebendig",
-      "rolle": "zeichnet furchtbar – sein Riesenhuhn jagt ihn (Teil 1); zeichnet danach Buddy, um Finn zu holen (Teil 2–3)",
-      "schluessel": "junge",
-      "merkmale": "Brille, gestreiftes grünes Shirt; nie ausgelacht – seine Zeichnungen retten am Ende Buddy",
-      "aussehen": {
-        "alter": "kind",
-        "haut": "dunkel",
-        "haare": "locken",
-        "haarfarbe": "#2b1d14",
-        "oberteil": "#46a83a",
-        "motiv": "streifen",
-        "motivfarbe": "#f7cf2d",
-        "hose": "dunkelblau",
-        "schuhe": "rot",
-        "extras": [
-          "brille"
-        ]
-      }
-    },
-    "max": {
-      "name": "Max",
-      "serie": "made-to-match",
-      "rolle": "Ich-Erzähler, das stärkste Kind der Stadt; einsam, weil sich niemand traut, mit ihm zu spielen",
-      "faehigkeit": "hebt Schulbusse",
-      "schwaeche": "Angst, aus Versehen jemandem wehzutun (bewegt die Hände ganz vorsichtig)",
-      "merkmale": "rotes Trikot mit weißer 1; nie Gold oder Rüstung (Design-Sperre Fate)",
-      "aussehen": {
-        "alter": "kind",
-        "haut": "hell",
-        "haare": "stoppeln",
-        "haarfarbe": "#e3c16f",
-        "augenfarbe": "#1f3a6b",
-        "oberteil": "rot",
-        "motiv": "zahl",
-        "motiv_text": "1",
-        "motivfarbe": "weiss",
-        "unterteil": "shorts",
-        "hose": "schwarz",
-        "schuhe": "weiss"
-      }
-    },
-    "fern": {
-      "name": "Fern",
-      "serie": "made-to-match",
-      "rolle": "Mädchen, das die Götter aus Lehm für Max gemacht haben – damit er nie allein ist",
-      "faehigkeit": "genauso stark wie Max; macht jede Bewegung im selben Moment nach (Spiegel)",
-      "merkmale": "Blätter im Haar, barfuß, schnuppert an allem; nie langes grünes Haar oder weißes Gewand (Design-Sperre Fate)",
-      "varianten": {
-        "fern_lehm": "ganz aus Lehm, Augen zu – nur bei der Entstehung"
-      },
-      "aussehen": {
-        "alter": "kind",
-        "haut": "mittel",
-        "haare": "lang",
-        "haarfarbe": "#4a2c17",
-        "augenfarbe": "#1f4d2b",
-        "oberteil": "#3f6b2a",
-        "aermel": "lang",
-        "hose": "braun",
-        "schuhe": "#e8b48a",
-        "extras": [
-          "blaetter_haar"
-        ]
-      }
-    },
-    "wolkenstier": {
-      "name": "The thundercloud bull",
-      "serie": "made-to-match",
-      "rolle": "Stier aus Gewitterwolken, Gegenstück der Götter für beide – wird ihr Freund",
-      "schluessel": "stier",
-      "faehigkeit": "drückt genau so stark zurück, wie man drückt; Streicheln macht er auch nach; Regen lässt den Wald wachsen",
-      "merkmale": "goldene Hörner, runde freundliche Augen wie ein Welpe; Größe im Film 2",
-      "aussehen": {
-        "koerper": "wolkenstier",
-        "groesse": 1
-      }
-    },
-    "fire_god": {
-      "name": "Fire God",
-      "serie": "one-drop",
-      "schluessel": "feuer",
-      "rolle": "Gott aus dem All (nicht einer der „Sky Twelve“); will den einzigen Tropfen Wasser, weil es ihm auf seinem Planeten viel zu heiß ist",
-      "faehigkeit": "Feuerstrahl aus den Händen",
-      "schwaeche": "denkt nur an seinen Planeten, meint es aber nicht böse",
-      "merkmale": "etwa 4 m hoch, dunkler Fels mit glühenden Fugen, Flammenhaar und Flammenbart; am Ende badet er mit Ente im See",
-      "aussehen": {
-        "koerper": "wuerfelgott"
-      }
-    },
-    "ice_goddess": {
-      "name": "Ice Goddess",
-      "serie": "one-drop",
-      "schluessel": "eis",
-      "rolle": "Göttin aus dem All (nicht eine der „Sky Twelve“); will aus dem Tropfen eine Eiskrone machen",
-      "faehigkeit": "Eisstrahl, riesige Eiszacken",
-      "schwaeche": "ein bisschen hochnäsig",
-      "merkmale": "Würfel aus Eis, Haar aus Eiszapfen, Gewand aus Eisringen; nie Zopf, nie blaues Glitzerkleid",
-      "varianten": {
-        "eis_krone": "am Ende mit Schneekrone"
-      },
-      "aussehen": {
-        "koerper": "wuerfelgott",
-        "stein": "#86c4ee",
-        "glut": "#3fb4ff",
-        "haar": "kristalle",
-        "bart": false,
-        "gewand": true,
-        "glas": 0.3,
-        "leuchten": 0.6,
-        "gesicht": "#c6e4f8",
-        "augenfarbe": "#0d3b66"
-      }
-    },
-    "lotta": {
-      "name": "Lotta",
-      "serie": "eckhausen",
-      "rolle": "Ich-Erzählerin (008), Haustier ist ein Kühlschrank",
-      "aussehen": {
-        "alter": "kind",
-        "haut": "hell",
-        "haare": "zwei_dutts",
-        "haarfarbe": "#b5562a",
-        "oberteil": "pink",
-        "motiv": "herz",
-        "motivfarbe": "weiss",
-        "hose": "dunkelblau",
-        "schuhe": "gelb"
-      }
-    },
-    "brummi": {
-      "name": "Brummi",
-      "serie": "eckhausen",
-      "rolle": "Lottas Haustier: ein Kühlschrank, der wie ein Hund hüpft und mit der Tür wedelt",
-      "faehigkeit": "friert alles ein, voller Eis",
-      "varianten": {
-        "brummi_voll": "Tür offen, voller Eis"
-      },
-      "aussehen": {
-        "koerper": "kuehlschrank",
-        "farbe": "#9fe8d0",
-        "akzent": "#3a8fd6",
-        "inhalt": "eis"
-      }
-    },
-    "ben": {
-      "name": "Ben",
-      "serie": "eckhausen",
-      "rolle": "Lottas bester Freund; sein Haustier ist das Sofa Schnurri",
-      "aussehen": {
-        "alter": "kind",
-        "haut": "dunkel",
-        "haare": "afro",
-        "haarfarbe": "schwarz",
-        "oberteil": "gruen",
-        "motiv": "dino",
-        "motivfarbe": "gelb",
-        "unterteil": "shorts",
-        "hose": "beige",
-        "schuhe": "rot"
-      }
-    },
-    "schnurri": {
-      "name": "Schnurri",
-      "serie": "eckhausen",
-      "rolle": "Bens Sofa, schnurrt",
-      "aussehen": {
-        "koerper": "sofa",
-        "farbe": "#e36f4f",
-        "kissen": "#ffd166"
-      }
-    },
-    "toasti": {
-      "name": "Toasti",
-      "serie": "eckhausen",
-      "rolle": "Toaster der kleinen Schwester, läuft gern weg",
-      "aussehen": {
-        "koerper": "toaster",
-        "farbe": "#ff5a3d",
-        "groesse": 1.6
-      }
-    },
-    "jori": {
-      "name": "Jori",
-      "serie": "eckhausen",
-      "rolle": "Ich-Erzähler (010), neugierig; erst keine Atemwolke, dann die größte der Stadt",
-      "faehigkeit": "malt mit Atemwolken",
-      "varianten": {
-        "jori_heilig": "mit Heiligenschein",
-        "jori_frei": "Schal unten (010)"
-      },
-      "aussehen": {
-        "alter": "kind",
-        "haut": "hell",
-        "haare": "kurz",
-        "haarfarbe": "#9a5a2e",
-        "oberteil": "gelb",
-        "aermel": "lang",
-        "motiv": "blitz",
-        "motivfarbe": "#e0403a",
-        "hose": "dunkelblau",
-        "schuhe": "rot"
-      }
-    },
-    "pia": {
-      "name": "Pia",
-      "serie": "eckhausen",
-      "rolle": "Joris große Schwester, macht immer Pläne; heimlich selbst neugierig",
-      "faehigkeit": "haucht Herzen",
-      "aussehen": {
-        "alter": "kind",
-        "groesse": 1.12,
-        "haut": "hell",
-        "haare": "flechtzopf",
-        "haarfarbe": "#9a5a2e",
-        "oberteil": "tuerkis",
-        "aermel": "lang",
-        "motiv": "herz",
-        "motivfarbe": "weiss",
-        "hose": "lila",
-        "schuhe": "weiss"
-      }
-    },
-    "papa_jori": {
-      "name": "Papa (Joris Familie)",
-      "serie": "eckhausen",
-      "rolle": "haucht funkelnde Sterne",
-      "schluessel": "papa",
-      "aussehen": {
-        "alter": "erwachsen",
-        "haut": "hell",
-        "haare": "locken",
-        "haarfarbe": "#9a5a2e",
-        "oberteil": "gruen",
-        "aermel": "lang",
-        "hose": "braun",
-        "schuhe": "dunkelbraun",
-        "extras": [
-          "brille"
-        ]
-      },
-      "drehbuecher": [
-        "010-atemwolken.json",
-        "011-geschenk-nicht-anschauen.json"
-      ]
-    },
-    "mama_jori": {
-      "name": "Mama (Joris Familie)",
-      "serie": "eckhausen",
-      "rolle": "Mutter von Pia und Jori",
-      "schluessel": "mama",
-      "aussehen": {
-        "alter": "erwachsen",
-        "haut": "hell",
-        "haare": "bob",
-        "haarfarbe": "#3b2416",
-        "oberteil": "#c0392b",
-        "motiv": "stern",
-        "motivfarbe": "#f2c14e",
-        "aermel": "lang",
-        "hose": "dunkelblau",
-        "schuhe": "schwarz"
-      },
-      "drehbuecher": [
-        "010-atemwolken.json",
-        "011-geschenk-nicht-anschauen.json"
-      ]
-    },
-    "oma_bolzen": {
-      "name": "Oma Bolzen",
-      "serie": "eckhausen",
-      "rolle": "Erfinder-Oma, schenkt das Geduldsspiel",
-      "schluessel": "oma",
-      "englisch": "Grandma Bolzen",
-      "merkmale": "Schwimmbrille auf der Stirn, Schürze",
-      "aussehen": {
-        "alter": "senior",
-        "haut": "hell",
-        "haare": "dutt",
-        "oberteil": "#2f6fdb",
-        "aermel": "lang",
-        "unterteil": "rock",
-        "hose": "#6d4c8a",
-        "schuhe": "braun",
-        "extras": [
-          "schwimmbrille_stirn",
-          "schuerze"
-        ],
-        "extra_farbe": "#8a5a33"
-      },
-      "drehbuecher": [
-        "010-atemwolken.json",
-        "011-geschenk-nicht-anschauen.json"
-      ]
-    },
-    "eckbert": {
-      "name": "Bürgermeister Eckbert",
-      "serie": "eckhausen",
-      "rolle": "redet ganze Wolkenberge",
-      "englisch": "Mayor Eckbert",
-      "aussehen": {
-        "alter": "erwachsen",
-        "groesse": 1.05,
-        "haut": "gebraeunt",
-        "haare": "haarkranz",
-        "haarfarbe": "grau",
-        "oberteil": "dunkelblau",
-        "aermel": "lang",
-        "hose": "dunkelgrau",
-        "schuhe": "schwarz",
-        "extras": [
-          "hut",
-          "schnurrbart",
-          "fliege"
-        ],
-        "extra_farbe": "rot"
-      }
-    },
-    "sam": {
-      "name": "Sam",
-      "serie": "pond-champion",
-      "rolle": "Ich-Erzähler, 9; das Tablett-Kind, das nie mitspielen darf – Enkel des Kappa",
-      "faehigkeit": "nichts, was er trägt, läuft je aus",
-      "schwaeche": "versteckt sein Geheimnis unter der Kappe",
-      "merkmale": "orange Kappe, die zu hoch sitzt; weiß-orange Streifen; nie grüne Kappe (Design-Sperre Touhou)",
-      "varianten": {
-        "sam_schale": "ohne Kappe, kleine Wasserschale mit blauem Wellenrand"
-      },
-      "aussehen": {
-        "alter": "kind",
-        "groesse": 0.95,
-        "haut": "mittel",
-        "haare": "kurz",
-        "haarfarbe": "#3b2616",
-        "augenfarbe": "#2b1d14",
-        "oberteil": "weiss",
-        "motiv": "streifen",
-        "motivfarbe": "orange",
-        "hose": "dunkelblau",
-        "unterteil": "shorts",
-        "schuhe": "weiss",
-        "extras": [
-          "kappe_hoch"
-        ],
-        "extra_farbe": "orange"
-      }
-    },
-    "kappa": {
-      "name": "Champ",
-      "serie": "pond-champion",
-      "rolle": "freundlicher Teich-Kappa, 3 m, Sumo-Meister der Stadt – Sams Opa",
-      "faehigkeit": "unschiebbar, solange Wasser in seiner Kopfschale ist",
-      "schwaeche": "muss jede Verbeugung erwidern; kopflastig; Gurken",
-      "merkmale": "teichgrün, Schnauzbart statt Schnabel, roter Sumo-Gürtel, Porzellan-Schale mit blauem Wellenrand; nie Blume, Seerosenblatt oder Schwert",
-      "varianten": {
-        "kappa_deckel": "Holzdeckel auf der Schale",
-        "kappa_leer": "leere Schale"
-      },
-      "aussehen": {
-        "alter": "erwachsen",
-        "groesse": 1.55,
-        "haut": "#5fb98a",
-        "haare": "haarkranz",
-        "haarfarbe": "#5d6b2f",
-        "augenfarbe": "#1d2b22",
-        "oberteil": "#5fb98a",
-        "aermel": "keine",
-        "hose": "rot",
-        "unterteil": "badehose",
-        "schuhe": "#5fb98a",
-        "extras": [
-          "schnauzbart",
-          "kopfschale",
-          "kappa_panzer",
-          "mawashi"
-        ]
-      }
-    },
-    "mama_sam": {
-      "name": "Rina (Sams Mama)",
-      "serie": "pond-champion",
-      "schluessel": "mom",
-      "rolle": "Limonaden-Stand am Ring; Tochter des Kappa",
-      "merkmale": "Sonnenhut mit rotem Band, den sie nie abnimmt (bis zur Wendung)",
-      "varianten": {
-        "mom_schale": "ohne Hut, kleine Wasserschale mit blauem Wellenrand"
-      },
-      "aussehen": {
-        "alter": "erwachsen",
-        "haut": "mittel",
-        "haare": "lang",
-        "haarfarbe": "#3b2616",
-        "oberteil": "#fff1d6",
-        "unterteil": "kleid",
-        "schuhe": "braun",
-        "extras": [
-          "sonnenhut"
-        ],
-        "extra_farbe": "rot"
-      }
-    },
-    "nia": {
-      "name": "Nia",
-      "serie": "moon-games",
-      "rolle": "Ich-Erzählerin, 11; fordert den Mond heraus, damit ihr bester Freund einen Tag länger bleibt",
-      "faehigkeit": "schaut genau hin",
-      "schwaeche": "kann nicht Abschied nehmen",
-      "merkmale": "zwei Dutts, Koralle mit gelbem Stern, gelbe Stiefel; nie Zöpfe oder Lila (Emma, 012)",
-      "varianten": {
-        "nia_s": "kräftigere Farben, nur in der Lichtstimmung silbertag"
-      },
-      "aussehen": {
-        "alter": "kind",
-        "haut": "dunkel",
-        "haare": "zwei_dutts",
-        "haarfarbe": "#1d1714",
-        "augenfarbe": "#2b1d14",
-        "oberteil": "#ff7a4d",
-        "aermel": "lang",
-        "motiv": "stern",
-        "motivfarbe": "#ffd95a",
-        "hose": "#2b3a67",
-        "schuhe": "#ffd23f"
-      }
-    },
-    "toby": {
-      "name": "Toby",
-      "serie": "moon-games",
-      "rolle": "Nias bester Freund, zieht weg; kommt jeden Vollmond im Mondstrahl zurück",
-      "merkmale": "rotbraune Locken, Sommersprossen, petrolgrüner Kapuzenpulli",
-      "varianten": {
-        "toby_s": "kräftigere Farben, nur in der Lichtstimmung silbertag"
-      },
-      "aussehen": {
-        "alter": "kind",
-        "haut": "hell",
-        "haare": "locken",
-        "haarfarbe": "#a4501f",
-        "augenfarbe": "#3a2a1c",
-        "oberteil": "#2a9d8f",
-        "aermel": "lang",
-        "hose": "#5a5f73",
-        "schuhe": "#f2f2ee",
-        "extras": [
-          "kapuzenpulli",
-          "sommersprossen"
-        ]
-      }
-    },
-    "mond": {
-      "name": "Old Moon",
-      "serie": "moon-games",
-      "rolle": "Gott der Nacht, eigene Figur der Himmels-Zwölf; uralt, müde, lieb",
-      "faehigkeit": "schiebt, trägt und leuchtet mit Mondstrahlen; hält die Welt für einen Tag an",
-      "schwaeche": "keine Arme, juckender Rücken, zu schüchtern zum Fragen",
-      "merkmale": "silberner Würfel, blaue Schlafmütze mit Pelzrand und drei Sternen; zeigt nie den Rücken; nie Arme",
-      "varianten": {
-        "mond_g": "am Himmel (groesse 2)",
-        "mond_r": "über der Stadt, E13 (groesse 4, leuchten 0.6)",
-        "mond_m": "Schlussbild (groesse 1.5)",
-        "mond_f": "Flug, E34 (leuchten 0.15)",
-        "mond_e": "Rückblende, E30/E31 (leuchten 0.05, farbe #aeb9cf, akzent #7f8cab)"
-      },
-      "aussehen": {
-        "koerper": "himmelswuerfel",
-        "groesse": 1,
-        "stueck_seite": "rechts"
-      }
-    }
+ "hinweis": "Steckbriefe der Figuren. „aussehen“ = genau der Block für „figuren“ im Drehbuch (python3 studio/serien.py figur ID). Nach jedem Film ergänzen – siehe README.md.",
+ "figuren": {
+  "jack": {
+   "name": "Jack",
+   "serie": "zauberuhr",
+   "rolle": "Teenager, neugierig und vorwitzig; am Ende mutig – er rettet Emma, obwohl er den Preis kennt",
+   "faehigkeit": "hält mit der goldenen Uhr die Zeit an",
+   "schwaeche": "jeder Klick macht ihn älter (graue Strähne → grauer Bart → Opa mit Stock)",
+   "merkmale": "gelber Kapuzenpulli – daran erkennt Emma den alten Mann; Alterung über Feld alterung (0 = jung)",
+   "varianten": {
+    "jack_alt": "älter durch die Uhr"
+   },
+   "aussehen": {
+    "alter": "teen",
+    "haut": "hell",
+    "haare": "strubbel",
+    "haarfarbe": "#7a4a2a",
+    "oberteil": "gelb",
+    "aermel": "lang",
+    "hose": "#26262c",
+    "schuhe": "#f2f2ee",
+    "extras": [
+     "kapuzenpulli"
+    ],
+    "alterung": 0
+   }
+  },
+  "emma": {
+   "name": "Emma",
+   "serie": "zauberuhr",
+   "rolle": "Jacks kleine Schwester, macht ihm alles nach",
+   "faehigkeit": "ihre Umarmung dreht die Uhr zurück (Herz auf dem Deckel leuchtet)",
+   "merkmale": "klebt sich einen Wattebart an; will am Ende selbst die Uhr („Not until you're eighty“)",
+   "varianten": {
+    "emma_bart": "mit Wattebart"
+   },
+   "aussehen": {
+    "alter": "kind",
+    "haut": "hell",
+    "haare": "zoepfe",
+    "haarfarbe": "#7a4a2a",
+    "oberteil": "lila",
+    "aermel": "lang",
+    "hose": "#3d4f8a",
+    "schuhe": "#f3a6c4",
+    "motiv": "herz",
+    "motivfarbe": "rosa",
+    "extras": [
+     "kapuzenpulli",
+     "zopfgummis"
+    ],
+    "extra_farbe": "#ff6fae"
+   }
+  },
+  "uhrmacher": {
+   "name": "The clockmaker",
+   "serie": "zauberuhr",
+   "rolle": "geheimnisvoller alter Mann, verschenkt die Uhr und löst sich in Goldstaub auf",
+   "merkmale": "flüstert „Emergencies only“; auf dem Uhrendeckel ein Herz",
+   "englisch": "the clockmaker",
+   "aussehen": {
+    "alter": "senior",
+    "haut": "hell",
+    "haare": "zauselkranz",
+    "haarfarbe": "#d9d6d0",
+    "oberteil": "#4a5e3a",
+    "motiv": "weste",
+    "aermel": "lang",
+    "hose": "#3b3430",
+    "schuhe": "#2a2420",
+    "extras": [
+     "mantel",
+     "uhrkette",
+     "brille",
+     "schnauzbart",
+     "spitzbart",
+     "falten"
+    ],
+    "extra_farbe": "#6e4a2c"
+   }
+  },
+  "finn": {
+   "name": "Finn",
+   "serie": "gemalt-lebendig",
+   "rolle": "Ich-Erzähler, liebt seinen Hund Buddy über alles",
+   "faehigkeit": "zeichnet – in dieser Stadt wird jede Zeichnung für 60 Sekunden lebendig (roter Countdown)",
+   "merkmale": "blauer Pulli mit weißem Blitz, roter Stift (in Teil 2 aufgebraucht)",
+   "aussehen": {
+    "alter": "kind",
+    "haut": "hell",
+    "haare": "stufenschnitt",
+    "haarfarbe": "#8a5a33",
+    "oberteil": "#1e88ff",
+    "motiv": "blitz_klein",
+    "motivfarbe": "weiss",
+    "hose": "#1d1d22",
+    "schuhe": "weiss",
+    "extras": [
+     "kapuzenpulli"
+    ]
+   }
+  },
+  "buddy": {
+   "name": "Buddy",
+   "serie": "gemalt-lebendig",
+   "rolle": "Finns Welpe; verschwindet und rettet den anderen Jungen vor dem Riesenhuhn",
+   "faehigkeit": "mutig; feine Nase",
+   "merkmale": "rotes Halsband. Ein GEZEICHNETER Buddy trägt immer den roten Countdown über dem Kopf und den gemalten Look",
+   "aussehen": {
+    "koerper": "welpe",
+    "fell": "#c98a3a",
+    "ohren": "#5a3920",
+    "halsbandfarbe": "rot"
+   }
+  },
+  "kein_talent": {
+   "name": "The no-talent kid",
+   "serie": "gemalt-lebendig",
+   "rolle": "zeichnet furchtbar – sein Riesenhuhn jagt ihn (Teil 1); zeichnet danach Buddy, um Finn zu holen (Teil 2–3)",
+   "schluessel": "junge",
+   "merkmale": "Brille, gestreiftes grünes Shirt; nie ausgelacht – seine Zeichnungen retten am Ende Buddy",
+   "aussehen": {
+    "alter": "kind",
+    "haut": "dunkel",
+    "haare": "locken",
+    "haarfarbe": "#2b1d14",
+    "oberteil": "#46a83a",
+    "motiv": "streifen",
+    "motivfarbe": "#f7cf2d",
+    "hose": "dunkelblau",
+    "schuhe": "rot",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  "max": {
+   "name": "Max",
+   "serie": "made-to-match",
+   "rolle": "Ich-Erzähler, das stärkste Kind der Stadt; einsam, weil sich niemand traut, mit ihm zu spielen",
+   "faehigkeit": "hebt Schulbusse",
+   "schwaeche": "Angst, aus Versehen jemandem wehzutun (bewegt die Hände ganz vorsichtig)",
+   "merkmale": "rotes Trikot mit weißer 1; nie Gold oder Rüstung (Design-Sperre Fate)",
+   "aussehen": {
+    "alter": "kind",
+    "haut": "hell",
+    "haare": "stoppeln",
+    "haarfarbe": "#e3c16f",
+    "augenfarbe": "#1f3a6b",
+    "oberteil": "rot",
+    "motiv": "zahl",
+    "motiv_text": "1",
+    "motivfarbe": "weiss",
+    "unterteil": "shorts",
+    "hose": "schwarz",
+    "schuhe": "weiss"
+   }
+  },
+  "fern": {
+   "name": "Fern",
+   "serie": "made-to-match",
+   "rolle": "Mädchen, das die Götter aus Lehm für Max gemacht haben – damit er nie allein ist",
+   "faehigkeit": "genauso stark wie Max; macht jede Bewegung im selben Moment nach (Spiegel)",
+   "merkmale": "Blätter im Haar, barfuß, schnuppert an allem; nie langes grünes Haar oder weißes Gewand (Design-Sperre Fate)",
+   "varianten": {
+    "fern_lehm": "ganz aus Lehm, Augen zu – nur bei der Entstehung"
+   },
+   "aussehen": {
+    "alter": "kind",
+    "haut": "mittel",
+    "haare": "lang",
+    "haarfarbe": "#4a2c17",
+    "augenfarbe": "#1f4d2b",
+    "oberteil": "#3f6b2a",
+    "aermel": "lang",
+    "hose": "braun",
+    "schuhe": "#e8b48a",
+    "extras": [
+     "blaetter_haar"
+    ]
+   }
+  },
+  "wolkenstier": {
+   "name": "The thundercloud bull",
+   "serie": "made-to-match",
+   "rolle": "Stier aus Gewitterwolken, Gegenstück der Götter für beide – wird ihr Freund",
+   "schluessel": "stier",
+   "faehigkeit": "drückt genau so stark zurück, wie man drückt; Streicheln macht er auch nach; Regen lässt den Wald wachsen",
+   "merkmale": "goldene Hörner, runde freundliche Augen wie ein Welpe; Größe im Film 2",
+   "aussehen": {
+    "koerper": "wolkenstier",
+    "groesse": 1
+   }
+  },
+  "fire_god": {
+   "name": "Fire God",
+   "serie": "one-drop",
+   "schluessel": "feuer",
+   "rolle": "Gott aus dem All (nicht einer der „Sky Twelve“); will den einzigen Tropfen Wasser, weil es ihm auf seinem Planeten viel zu heiß ist",
+   "faehigkeit": "Feuerstrahl aus den Händen",
+   "schwaeche": "denkt nur an seinen Planeten, meint es aber nicht böse",
+   "merkmale": "etwa 4 m hoch, dunkler Fels mit glühenden Fugen, Flammenhaar und Flammenbart; am Ende badet er mit Ente im See",
+   "aussehen": {
+    "koerper": "wuerfelgott"
+   }
+  },
+  "ice_goddess": {
+   "name": "Ice Goddess",
+   "serie": "one-drop",
+   "schluessel": "eis",
+   "rolle": "Göttin aus dem All (nicht eine der „Sky Twelve“); will aus dem Tropfen eine Eiskrone machen",
+   "faehigkeit": "Eisstrahl, riesige Eiszacken",
+   "schwaeche": "ein bisschen hochnäsig",
+   "merkmale": "Würfel aus Eis, Haar aus Eiszapfen, Gewand aus Eisringen; nie Zopf, nie blaues Glitzerkleid",
+   "varianten": {
+    "eis_krone": "am Ende mit Schneekrone"
+   },
+   "aussehen": {
+    "koerper": "wuerfelgott",
+    "stein": "#86c4ee",
+    "glut": "#3fb4ff",
+    "haar": "kristalle",
+    "bart": false,
+    "gewand": true,
+    "glas": 0.3,
+    "leuchten": 0.6,
+    "gesicht": "#c6e4f8",
+    "augenfarbe": "#0d3b66"
+   }
+  },
+  "lotta": {
+   "name": "Lotta",
+   "serie": "eckhausen",
+   "rolle": "Ich-Erzählerin (008), Haustier ist ein Kühlschrank",
+   "aussehen": {
+    "alter": "kind",
+    "haut": "hell",
+    "haare": "zwei_dutts",
+    "haarfarbe": "#b5562a",
+    "oberteil": "pink",
+    "motiv": "herz",
+    "motivfarbe": "weiss",
+    "hose": "dunkelblau",
+    "schuhe": "gelb"
+   }
+  },
+  "brummi": {
+   "name": "Brummi",
+   "serie": "eckhausen",
+   "rolle": "Lottas Haustier: ein Kühlschrank, der wie ein Hund hüpft und mit der Tür wedelt",
+   "faehigkeit": "friert alles ein, voller Eis",
+   "varianten": {
+    "brummi_voll": "Tür offen, voller Eis"
+   },
+   "aussehen": {
+    "koerper": "kuehlschrank",
+    "farbe": "#9fe8d0",
+    "akzent": "#3a8fd6",
+    "inhalt": "eis"
+   }
+  },
+  "ben": {
+   "name": "Ben",
+   "serie": "eckhausen",
+   "rolle": "Lottas bester Freund; sein Haustier ist das Sofa Schnurri",
+   "aussehen": {
+    "alter": "kind",
+    "haut": "dunkel",
+    "haare": "afro",
+    "haarfarbe": "schwarz",
+    "oberteil": "gruen",
+    "motiv": "dino",
+    "motivfarbe": "gelb",
+    "unterteil": "shorts",
+    "hose": "beige",
+    "schuhe": "rot"
+   }
+  },
+  "schnurri": {
+   "name": "Schnurri",
+   "serie": "eckhausen",
+   "rolle": "Bens Sofa, schnurrt",
+   "aussehen": {
+    "koerper": "sofa",
+    "farbe": "#e36f4f",
+    "kissen": "#ffd166"
+   }
+  },
+  "toasti": {
+   "name": "Toasti",
+   "serie": "eckhausen",
+   "rolle": "Toaster der kleinen Schwester, läuft gern weg",
+   "aussehen": {
+    "koerper": "toaster",
+    "farbe": "#ff5a3d",
+    "groesse": 1.6
+   }
+  },
+  "jori": {
+   "name": "Jori",
+   "serie": "eckhausen",
+   "rolle": "Ich-Erzähler (010), neugierig; erst keine Atemwolke, dann die größte der Stadt",
+   "faehigkeit": "malt mit Atemwolken",
+   "varianten": {
+    "jori_heilig": "mit Heiligenschein",
+    "jori_frei": "Schal unten (010)"
+   },
+   "aussehen": {
+    "alter": "kind",
+    "haut": "hell",
+    "haare": "kurz",
+    "haarfarbe": "#9a5a2e",
+    "oberteil": "gelb",
+    "aermel": "lang",
+    "motiv": "blitz",
+    "motivfarbe": "#e0403a",
+    "hose": "dunkelblau",
+    "schuhe": "rot"
+   }
+  },
+  "pia": {
+   "name": "Pia",
+   "serie": "eckhausen",
+   "rolle": "Joris große Schwester, macht immer Pläne; heimlich selbst neugierig",
+   "faehigkeit": "haucht Herzen",
+   "aussehen": {
+    "alter": "kind",
+    "groesse": 1.12,
+    "haut": "hell",
+    "haare": "flechtzopf",
+    "haarfarbe": "#9a5a2e",
+    "oberteil": "tuerkis",
+    "aermel": "lang",
+    "motiv": "herz",
+    "motivfarbe": "weiss",
+    "hose": "lila",
+    "schuhe": "weiss"
+   }
+  },
+  "papa_jori": {
+   "name": "Papa (Joris Familie)",
+   "serie": "eckhausen",
+   "rolle": "haucht funkelnde Sterne",
+   "schluessel": "papa",
+   "aussehen": {
+    "alter": "erwachsen",
+    "haut": "hell",
+    "haare": "locken",
+    "haarfarbe": "#9a5a2e",
+    "oberteil": "gruen",
+    "aermel": "lang",
+    "hose": "braun",
+    "schuhe": "dunkelbraun",
+    "extras": [
+     "brille"
+    ]
+   },
+   "drehbuecher": [
+    "010-atemwolken.json",
+    "011-geschenk-nicht-anschauen.json"
+   ]
+  },
+  "mama_jori": {
+   "name": "Mama (Joris Familie)",
+   "serie": "eckhausen",
+   "rolle": "Mutter von Pia und Jori",
+   "schluessel": "mama",
+   "aussehen": {
+    "alter": "erwachsen",
+    "haut": "hell",
+    "haare": "bob",
+    "haarfarbe": "#3b2416",
+    "oberteil": "#c0392b",
+    "motiv": "stern",
+    "motivfarbe": "#f2c14e",
+    "aermel": "lang",
+    "hose": "dunkelblau",
+    "schuhe": "schwarz"
+   },
+   "drehbuecher": [
+    "010-atemwolken.json",
+    "011-geschenk-nicht-anschauen.json"
+   ]
+  },
+  "oma_bolzen": {
+   "name": "Oma Bolzen",
+   "serie": "eckhausen",
+   "rolle": "Erfinder-Oma, schenkt das Geduldsspiel",
+   "schluessel": "oma",
+   "englisch": "Grandma Bolzen",
+   "merkmale": "Schwimmbrille auf der Stirn, Schürze",
+   "aussehen": {
+    "alter": "senior",
+    "haut": "hell",
+    "haare": "dutt",
+    "oberteil": "#2f6fdb",
+    "aermel": "lang",
+    "unterteil": "rock",
+    "hose": "#6d4c8a",
+    "schuhe": "braun",
+    "extras": [
+     "schwimmbrille_stirn",
+     "schuerze"
+    ],
+    "extra_farbe": "#8a5a33"
+   },
+   "drehbuecher": [
+    "010-atemwolken.json",
+    "011-geschenk-nicht-anschauen.json"
+   ]
+  },
+  "eckbert": {
+   "name": "Bürgermeister Eckbert",
+   "serie": "eckhausen",
+   "rolle": "redet ganze Wolkenberge",
+   "englisch": "Mayor Eckbert",
+   "aussehen": {
+    "alter": "erwachsen",
+    "groesse": 1.05,
+    "haut": "gebraeunt",
+    "haare": "haarkranz",
+    "haarfarbe": "grau",
+    "oberteil": "dunkelblau",
+    "aermel": "lang",
+    "hose": "dunkelgrau",
+    "schuhe": "schwarz",
+    "extras": [
+     "hut",
+     "schnurrbart",
+     "fliege"
+    ],
+    "extra_farbe": "rot"
+   }
+  },
+  "sam": {
+   "name": "Sam",
+   "serie": "pond-champion",
+   "rolle": "Ich-Erzähler, 9; das Tablett-Kind, das nie mitspielen darf – Enkel des Kappa",
+   "faehigkeit": "nichts, was er trägt, läuft je aus",
+   "schwaeche": "versteckt sein Geheimnis unter der Kappe",
+   "merkmale": "orange Kappe, die zu hoch sitzt; weiß-orange Streifen; nie grüne Kappe (Design-Sperre Touhou)",
+   "varianten": {
+    "sam_schale": "ohne Kappe, kleine Wasserschale mit blauem Wellenrand"
+   },
+   "aussehen": {
+    "alter": "kind",
+    "groesse": 0.95,
+    "haut": "mittel",
+    "haare": "kurz",
+    "haarfarbe": "#3b2616",
+    "augenfarbe": "#2b1d14",
+    "oberteil": "weiss",
+    "motiv": "streifen",
+    "motivfarbe": "orange",
+    "hose": "dunkelblau",
+    "unterteil": "shorts",
+    "schuhe": "weiss",
+    "extras": [
+     "kappe_hoch"
+    ],
+    "extra_farbe": "orange"
+   }
+  },
+  "kappa": {
+   "name": "Champ",
+   "serie": "pond-champion",
+   "rolle": "freundlicher Teich-Kappa, 3 m, Sumo-Meister der Stadt – Sams Opa",
+   "faehigkeit": "unschiebbar, solange Wasser in seiner Kopfschale ist",
+   "schwaeche": "muss jede Verbeugung erwidern; kopflastig; Gurken",
+   "merkmale": "teichgrün, Schnauzbart statt Schnabel, roter Sumo-Gürtel, Porzellan-Schale mit blauem Wellenrand; nie Blume, Seerosenblatt oder Schwert",
+   "varianten": {
+    "kappa_deckel": "Holzdeckel auf der Schale",
+    "kappa_leer": "leere Schale"
+   },
+   "aussehen": {
+    "alter": "erwachsen",
+    "groesse": 1.55,
+    "haut": "#5fb98a",
+    "haare": "haarkranz",
+    "haarfarbe": "#5d6b2f",
+    "augenfarbe": "#1d2b22",
+    "oberteil": "#5fb98a",
+    "aermel": "keine",
+    "hose": "rot",
+    "unterteil": "badehose",
+    "schuhe": "#5fb98a",
+    "extras": [
+     "schnauzbart",
+     "kopfschale",
+     "kappa_panzer",
+     "mawashi"
+    ]
+   }
+  },
+  "mama_sam": {
+   "name": "Rina (Sams Mama)",
+   "serie": "pond-champion",
+   "schluessel": "mom",
+   "rolle": "Limonaden-Stand am Ring; Tochter des Kappa",
+   "merkmale": "Sonnenhut mit rotem Band, den sie nie abnimmt (bis zur Wendung)",
+   "varianten": {
+    "mom_schale": "ohne Hut, kleine Wasserschale mit blauem Wellenrand"
+   },
+   "aussehen": {
+    "alter": "erwachsen",
+    "haut": "mittel",
+    "haare": "lang",
+    "haarfarbe": "#3b2616",
+    "oberteil": "#fff1d6",
+    "unterteil": "kleid",
+    "schuhe": "braun",
+    "extras": [
+     "sonnenhut"
+    ],
+    "extra_farbe": "rot"
+   }
+  },
+  "nia": {
+   "name": "Nia",
+   "serie": "moon-games",
+   "rolle": "Ich-Erzählerin, 11; fordert den Mond heraus, damit ihr bester Freund einen Tag länger bleibt",
+   "faehigkeit": "schaut genau hin",
+   "schwaeche": "kann nicht Abschied nehmen",
+   "merkmale": "zwei Dutts, Koralle mit gelbem Stern, gelbe Stiefel; nie Zöpfe oder Lila (Emma, 012)",
+   "varianten": {
+    "nia_s": "kräftigere Farben, nur in der Lichtstimmung silbertag"
+   },
+   "aussehen": {
+    "alter": "kind",
+    "haut": "dunkel",
+    "haare": "zwei_dutts",
+    "haarfarbe": "#1d1714",
+    "augenfarbe": "#2b1d14",
+    "oberteil": "#ff7a4d",
+    "aermel": "lang",
+    "motiv": "stern",
+    "motivfarbe": "#ffd95a",
+    "hose": "#2b3a67",
+    "schuhe": "#ffd23f"
+   }
+  },
+  "toby": {
+   "name": "Toby",
+   "serie": "moon-games",
+   "rolle": "Nias bester Freund, zieht weg; kommt jeden Vollmond im Mondstrahl zurück",
+   "merkmale": "rotbraune Locken, Sommersprossen, petrolgrüner Kapuzenpulli",
+   "varianten": {
+    "toby_s": "kräftigere Farben, nur in der Lichtstimmung silbertag"
+   },
+   "aussehen": {
+    "alter": "kind",
+    "haut": "hell",
+    "haare": "locken",
+    "haarfarbe": "#a4501f",
+    "augenfarbe": "#3a2a1c",
+    "oberteil": "#2a9d8f",
+    "aermel": "lang",
+    "hose": "#5a5f73",
+    "schuhe": "#f2f2ee",
+    "extras": [
+     "kapuzenpulli",
+     "sommersprossen"
+    ]
+   }
+  },
+  "mond": {
+   "name": "Old Moon",
+   "serie": "moon-games",
+   "rolle": "Gott der Nacht, eigene Figur der Himmels-Zwölf; uralt, müde, lieb",
+   "faehigkeit": "schiebt, trägt und leuchtet mit Mondstrahlen; hält die Welt für einen Tag an",
+   "schwaeche": "keine Arme, juckender Rücken, zu schüchtern zum Fragen",
+   "merkmale": "silberner Würfel, blaue Schlafmütze mit Pelzrand und drei Sternen; zeigt nie den Rücken; nie Arme",
+   "varianten": {
+    "mond_g": "am Himmel (groesse 2)",
+    "mond_r": "über der Stadt, E13 (groesse 4, leuchten 0.6)",
+    "mond_m": "Schlussbild (groesse 1.5)",
+    "mond_f": "Flug, E34 (leuchten 0.15)",
+    "mond_e": "Rückblende, E30/E31 (leuchten 0.05, farbe #aeb9cf, akzent #7f8cab)"
+   },
+   "aussehen": {
+    "koerper": "himmelswuerfel",
+    "groesse": 1,
+    "stueck_seite": "rechts"
+   }
+  },
+  "wukong": {
+   "name": "Monkey King (Wukong)",
+   "serie": "monkey-king",
+   "rolle": "Held und Erzähler; frech, stark, eigentlich einsam",
+   "faehigkeit": "72 Verwandlungen, Haar-Doppelgänger, Reitwolke, goldener Stab, Wolkensalto",
+   "schwaeche": "Stolz; ab Teil 6 das Stirnband – im Teil 8 ist es weg",
+   "merkmale": "rotbraunes Fell, helles Gesicht, roter Schal; würdig, nie eine Witzfigur; nie wie eine bekannte Film- oder Spielfigur",
+   "schluessel": "king",
+   "varianten": {
+    "baby": "aus dem Stein geschlüpft",
+    "jung": "ohne Krone",
+    "sucher": "Wanderung",
+    "baertig": "zehn Jahre später",
+    "schueler": "beim Meister",
+    "gold": "goldene Rüstung mit Federkappe",
+    "heute": "Erzähler heute, orange Robe – NIE mit Stirnband (Hinweis auf Teil 8)",
+    "k2": "Doppelgänger",
+    "k3": "Doppelgänger",
+    "k4": "Doppelgänger",
+    "k5": "Doppelgänger"
+   },
+   "aussehen": {
+    "koerper": "affe",
+    "fell": "#b8732f",
+    "gesicht": "#ffdcae",
+    "alter": "teen",
+    "unterteil": "badehose",
+    "schopf": false,
+    "extras": [
+     "blattkrone",
+     "schal",
+     "blattrock"
+    ],
+    "extra_farbe": "rot"
+   }
+  },
+  "mk_freund": {
+   "name": "Best friend",
+   "serie": "monkey-king",
+   "rolle": "bester Freund mit blauem Schal, stirbt in Teil 2 vor Alter – Auslöser der Reise",
+   "faehigkeit": "hält zu ihm",
+   "schwaeche": "sterblich",
+   "merkmale": "blauer Schal; der Junge mit dem Pfirsich in Teil 5 spiegelt ihn",
+   "schluessel": "freund",
+   "varianten": {
+    "freund_alt": "alt, mit Bart"
+   },
+   "aussehen": {
+    "koerper": "affe",
+    "fell": "#d9a05a",
+    "gesicht": "#ffe9c8",
+    "alter": "teen",
+    "unterteil": "badehose",
+    "extras": [
+     "schal",
+     "blattrock"
+    ],
+    "extra_farbe": "#2f7fd0"
+   }
+  },
+  "mk_meister": {
+   "name": "The Master",
+   "serie": "monkey-king",
+   "rolle": "geheimnisvoller Lehrer im Bergtempel",
+   "faehigkeit": "weiß alles",
+   "schwaeche": "schickt ihn für immer weg",
+   "merkmale": "weiße Robe, Wattebart",
+   "schluessel": "meister",
+   "aussehen": {
+    "alter": "erwachsen",
+    "haut": "hell",
+    "haare": "glatze",
+    "haarfarbe": "#f2f2ee",
+    "oberteil": "#e8e4da",
+    "aermel": "lang",
+    "hose": "#e8e4da",
+    "extras": [
+     "robe",
+     "wattebart"
+    ],
+    "extra_farbe": "#3f7fa0"
+   }
+  },
+  "mk_beamter": {
+   "name": "Heaven clerk",
+   "serie": "monkey-king",
+   "rolle": "Himmels-Beamter mit Liste; taucht überall auf",
+   "faehigkeit": "findet jede Nummer",
+   "schwaeche": "Vorschriften",
+   "merkmale": "Beamtenhut, Schnurrbart, Robe",
+   "schluessel": "beamter",
+   "aussehen": {
+    "haut": "mittel",
+    "haare": "glatze",
+    "haarfarbe": "schwarz",
+    "oberteil": "#2f7f6a",
+    "aermel": "lang",
+    "hose": "#2f7f6a",
+    "extras": [
+     "robe",
+     "beamtenhut",
+     "schnurrbart"
+    ],
+    "extra_farbe": "#2f7f6a"
+   }
+  },
+  "mk_drache": {
+   "name": "Dragon King",
+   "serie": "monkey-king",
+   "rolle": "König unter dem Meer, verliert den goldenen Stab",
+   "faehigkeit": "Meer, Sturm",
+   "schwaeche": "jammert beim Himmel",
+   "merkmale": "Drachenhörner, Goldkette, Robe",
+   "schluessel": "drache",
+   "aussehen": {
+    "alter": "erwachsen",
+    "groesse": 1.22,
+    "haut": "#46b89a",
+    "haare": "glatze",
+    "haarfarbe": "#1c5f78",
+    "augenfarbe": "#7a3f00",
+    "oberteil": "#1d5f9a",
+    "aermel": "lang",
+    "hose": "#1d5f9a",
+    "schuhe": "#e8c14a",
+    "extras": [
+     "robe",
+     "drachenhoerner",
+     "goldkette"
+    ],
+    "extra_farbe": "#1d5f9a"
+   }
+  },
+  "mk_richter": {
+   "name": "King of the Dead",
+   "serie": "monkey-king",
+   "rolle": "Chef im Totenamt",
+   "faehigkeit": "führt das Buch der Namen",
+   "schwaeche": "ängstlich vor dem Himmel",
+   "merkmale": "Perlenkrone, Schnurrbart",
+   "schluessel": "richter",
+   "aussehen": {
+    "alter": "erwachsen",
+    "groesse": 1.25,
+    "haut": "#7f6ab8",
+    "haare": "glatze",
+    "haarfarbe": "#1d1a2b",
+    "augenfarbe": "#c8a010",
+    "oberteil": "#2a5a4a",
+    "aermel": "lang",
+    "hose": "#2a5a4a",
+    "schuhe": "#1a1c28",
+    "extras": [
+     "robe",
+     "perlenkrone",
+     "schnurrbart"
+    ],
+    "extra_farbe": "#2a5a4a"
+   }
+  },
+  "mk_daemon": {
+   "name": "Demon King",
+   "serie": "monkey-king",
+   "rolle": "erster Gegner (Teil 1), bekommt einen Schlag",
+   "faehigkeit": "Größe",
+   "schwaeche": "nur ein Schlag nötig",
+   "merkmale": "schwarze Rüstung, Hörner, Umhang",
+   "schluessel": "daemon",
+   "aussehen": {
+    "alter": "erwachsen",
+    "groesse": 1.5,
+    "haut": "#7a55b8",
+    "haare": "glatze",
+    "haarfarbe": "#2a1a3a",
+    "augenfarbe": "#c8102a",
+    "oberteil": "#2a2436",
+    "aermel": "lang",
+    "hose": "#2a2436",
+    "schuhe": "#1a1620",
+    "extras": [
+     "dunkelruestung",
+     "daemonenhoerner",
+     "umhang"
+    ],
+    "extra_farbe": "#4a1a5a"
+   }
+  },
+  "ashura": {
+   "name": "Ashura",
+   "serie": "god-of-wrath",
+   "rolle": "Gott des Zorns: drei Gesichter, sechs Arme – in Wahrheit ein verletzter Vater",
+   "faehigkeit": "sechs Arme, kämpft allein gegen den Himmel",
+   "schwaeche": "sein Zorn; er hält die eigenen Ketten",
+   "merkmale": "rote Haut, Haarknoten, goldener Kragen, türkises Tuch (nach der alten Tempelfigur von 734); nie Waffen-Gore, nie wie ein Spiel- oder Manga-Held",
+   "varianten": {
+    "ashura_g": "drei Stimmungen",
+    "ashura_party": "mit Partyhut",
+    "ashura_krieg": "schwarze Rüstung"
+   },
+   "aussehen": {
+    "koerper": "asura",
+    "alter": "erwachsen",
+    "groesse": 1.2,
+    "haut": "#d8432f",
+    "haare": "dutt",
+    "haarfarbe": "#2a1512",
+    "unterteil": "badehose",
+    "extras": [
+     "goldkragen"
+    ],
+    "extra_farbe": "#2f7f86",
+    "augenfarbe": "#3a0f0a"
+   }
+  },
+  "ashura_tochter": {
+   "name": "Daughter",
+   "serie": "god-of-wrath",
+   "rolle": "wählt selbst ihren Mann; niemand hat sie gestohlen (Auflösung Teil 5)",
+   "faehigkeit": "wirft den Blumenkranz mit Absicht",
+   "schwaeche": "kommt an den wütenden Vater nicht heran",
+   "merkmale": "zwinkert in Teil 1 (Hinweis), Goldkette",
+   "schluessel": "tochter",
+   "varianten": {
+    "klein": "als Kind",
+    "tochter_f": "verliebt"
+   },
+   "aussehen": {
+    "alter": "teen",
+    "groesse": 1.03,
+    "haut": "#f2a58c",
+    "haarfarbe": "#1d1a2b",
+    "oberteil": "#2fb3b0",
+    "unterteil": "kleid",
+    "schuhe": "#e8c14a",
+    "augenfarbe": "#17324a",
+    "haare": "lang",
+    "aermel": "lang",
+    "extras": [
+     "goldkette"
+    ]
+   }
+  },
+  "thunder_king": {
+   "name": "Thunder King",
+   "serie": "god-of-wrath",
+   "rolle": "König des Himmels, in Teil 1 als alter Mann verkleidet",
+   "faehigkeit": "Donner, Heer",
+   "schwaeche": "sein Bart hing verkehrt herum (Hinweis)",
+   "merkmale": "Silberrüstung, Perlenkrone, Umhang",
+   "schluessel": "thunder",
+   "varianten": {
+    "alter": "verkleidet als armer Mann, Krone leuchtet unter der Kapuze"
+   },
+   "aussehen": {
+    "alter": "erwachsen",
+    "groesse": 1.1,
+    "haut": "#f0c39a",
+    "haare": "lang",
+    "haarfarbe": "#dfe3f2",
+    "augenfarbe": "#1f5fc0",
+    "oberteil": "#2b5fb0",
+    "aermel": "lang",
+    "hose": "#2b5fb0",
+    "schuhe": "#e8c14a",
+    "extras": [
+     "silberruestung",
+     "perlenkrone",
+     "umhang"
+    ],
+    "extra_farbe": "#2b6fe0"
+   }
+  },
+  "whistler": {
+   "name": "The Whistler",
+   "serie": "never-whistle",
+   "rolle": "das Monster, das Pfeifende holt – in Wahrheit versteckt es sie vor dem Mond",
+   "faehigkeit": "pfeift zurück: laut = weit weg, leise = direkt hinter dir; Mantel voller Sterne",
+   "schwaeche": "kann ohne Antwort nicht schlafen",
+   "merkmale": "langer Mantel, Schlapphut, hohle Augen, sehr lange Finger; ruhig, spricht nie",
+   "schluessel": "pf",
+   "varianten": {
+    "pf_gut": "sanfte Augen",
+    "pf_offen": "Mantel offen",
+    "pf_klein": "klein (weit weg)",
+    "pf_schlaf": "schläft mit Nachtmütze"
+   },
+   "aussehen": {
+    "koerper": "pfeifer",
+    "alter": "erwachsen",
+    "haut": "#cbc4bb",
+    "haare": "glatze",
+    "haarfarbe": "#2a2040",
+    "oberteil": "#41365a",
+    "aermel": "lang",
+    "hose": "#2b2340",
+    "schuhe": "#3a2846",
+    "extras": [
+     "hohlaugen",
+     "schlapphut",
+     "pfeifermantel",
+     "langfinger"
+    ]
+   }
+  },
+  "nina_w": {
+   "name": "Nina",
+   "serie": "never-whistle",
+   "rolle": "große Schwester, Heldin und Erzählerin",
+   "faehigkeit": "lernt, mit dem Pfiff zu kämpfen",
+   "schwaeche": "kann zuerst gar nicht pfeifen",
+   "merkmale": "Bob, oranger Kapuzenpulli",
+   "schluessel": "nina",
+   "varianten": {
+    "nina_p": "mit Mundpflaster"
+   },
+   "aussehen": {
+    "alter": "teen",
+    "haut": "#f3c6a0",
+    "haare": "bob",
+    "haarfarbe": "#2b1a2e",
+    "oberteil": "#ff8a2e",
+    "aermel": "lang",
+    "hose": "#3a4a7a",
+    "schuhe": "#f2f2f2",
+    "extras": [
+     "kapuzenpulli"
+    ]
+   }
+  },
+  "susie": {
+   "name": "Susie",
+   "serie": "never-whistle",
+   "rolle": "kleine Schwester, Zahnlücke – pfeift aus Versehen beim S",
+   "faehigkeit": "ihr Zahnlücken-Pfiff ist der stärkste",
+   "schwaeche": "bekommt neue Zähne: kann nicht mehr pfeifen (offenes Ende)",
+   "merkmale": "Zahnlücke",
+   "varianten": {
+    "susie_v": "Teil vor der Lücke",
+    "susie_p": "mit Mundpflaster",
+    "susie_z": "neue Zähne",
+    "susie_s": "im Schlafanzug"
+   },
+   "aussehen": {
+    "alter": "kind",
+    "haut": "#f3c6a0",
+    "haare": "zoepfe",
+    "haarfarbe": "#a2521f",
+    "oberteil": "#8fd0ff",
+    "aermel": "lang",
+    "hose": "#8fd0ff",
+    "extras": [
+     "zahnluecke"
+    ],
+    "schuhe": "#ff8ac0"
+   }
+  },
+  "theo": {
+   "name": "Theo",
+   "serie": "minus-one",
+   "rolle": "Held mit der Zahl −1, Erzähler",
+   "faehigkeit": "ein einziger Schlag, den ihm der Himmel schuldet",
+   "schwaeche": "schwächster der Stadt, verliert gegen eine Taube",
+   "merkmale": "Locken, türkiser Pulli mit gelbem Blitz, Pflaster",
+   "varianten": {
+    "theo_b": "mit Partyhut"
+   },
+   "aussehen": {
+    "koerper": "mensch",
+    "alter": "teen",
+    "groesse": 0.94,
+    "haut": "#d9a06f",
+    "haare": "locken",
+    "haarfarbe": "#2a1c16",
+    "oberteil": "#16a394",
+    "motiv": "blitz",
+    "motivfarbe": "#ffe27a",
+    "aermel": "lang",
+    "hose": "#2b3350",
+    "schuhe": "#f2f2ee",
+    "augenfarbe": "#4a2d18",
+    "extras": [
+     "pflaster"
+    ]
+   }
+  },
+  "oma_minus": {
+   "name": "Grandma",
+   "serie": "minus-one",
+   "rolle": "Theos Oma, nimmt nie den Hut ab – hat dem Himmel die Sonne geliehen (−9 Milliarden)",
+   "faehigkeit": "der Riese weicht vor ihr zurück",
+   "schwaeche": "sagt es niemandem",
+   "merkmale": "lila Pulli, gelbe Schürze, Sonnenhut, runde Brille, trinkt immer Eistee",
+   "schluessel": "oma",
+   "varianten": {
+    "oma_o": "ohne Hut",
+    "oma_b": "Mitternacht",
+    "oma_g": "Augen leuchten grün"
+   },
+   "aussehen": {
+    "koerper": "mensch",
+    "alter": "senior",
+    "groesse": 0.97,
+    "haut": "#d9a679",
+    "haare": "dutt",
+    "haarfarbe": "#eceaf2",
+    "oberteil": "#8a4fc0",
+    "aermel": "lang",
+    "hose": "#6b3f94",
+    "unterteil": "rock",
+    "schuhe": "#7a4a2c",
+    "augenfarbe": "#5a3a20",
+    "extras": [
+     "sonnenhut",
+     "brille",
+     "schuerze"
+    ],
+    "extra_farbe": "#ffcf4a"
+   }
+  },
+  "titus": {
+   "name": "Titus",
+   "serie": "minus-one",
+   "rolle": "stärkster Mann der Welt (9.999) – also mit den meisten Schulden",
+   "faehigkeit": "niest Berge weg",
+   "schwaeche": "jeder Schlag macht seine Schuld größer",
+   "merkmale": "blonde Tolle, rotes Hemd mit Stern, Umhang, Goldkette",
+   "varianten": {
+    "titus_m": "nach der Rückzahlung, schwach"
+   },
+   "aussehen": {
+    "koerper": "mensch",
+    "alter": "erwachsen",
+    "groesse": 1.22,
+    "haut": "#c98d5e",
+    "haare": "tolle",
+    "haarfarbe": "#f3cf5b",
+    "oberteil": "#c3202f",
+    "motiv": "stern",
+    "motivfarbe": "#ffd24a",
+    "hose": "#1d1d2b",
+    "schuhe": "#f0b02c",
+    "augenfarbe": "#2f6fdb",
+    "extras": [
+     "umhang",
+     "goldkette"
+    ],
+    "extra_farbe": "#ffd24a"
+   }
+  },
+  "collector": {
+   "name": "The Collector",
+   "serie": "minus-one",
+   "rolle": "Schuldeneintreiber des Himmels, Münze als Kopf",
+   "faehigkeit": "macht jeden zur Münze, den er berührt; wächst mit jeder Schuld",
+   "schwaeche": "hat zwei Seiten: man kann ihn nicht zerbrechen, aber umdrehen",
+   "merkmale": "schwarzer Mantel aus Kassenbons, Rechenbrett in der Brust, Münzfinger; Münzkopf mit böser und fröhlicher Seite",
+   "schluessel": "riese",
+   "varianten": {
+    "froh": "fröhliche Seite",
+    "gross": "gewachsen (groesse 3.4)"
+   },
+   "aussehen": {
+    "koerper": "eintreiber",
+    "groesse": 2.2,
+    "extras": [
+     "eintreibermantel",
+     "muenzfinger"
+    ],
+    "muenzseite": "zorn"
+   }
+  },
+  "pigeon": {
+   "name": "Pigeon",
+   "serie": "minus-one",
+   "rolle": "ungeschlagen",
+   "faehigkeit": "gewinnt jeden Kampf",
+   "schwaeche": "keine bekannt",
+   "merkmale": "graublaue runde Taube",
+   "schluessel": "taube",
+   "aussehen": {
+    "koerper": "vogel",
+    "groesse": 1.15,
+    "gefieder": "#8f9ab5",
+    "bauch": "#cfd6e6",
+    "schnabel": "#f29a3a"
+   }
   }
+ }
 }
