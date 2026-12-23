@@ -54,7 +54,7 @@
   },
   "kid": {
    "name": "You",
-   "koerper": "mensch",
+   "koerper": "lebens_mensch",
    "alter": "teen",
    "groesse": 1.0,
    "haut": "#f0c49c",
@@ -68,11 +68,12 @@
   },
   "nach": {
    "name": "Neighbor",
-   "koerper": "mensch",
+   "iris": "#7a4a2a",
+   "koerper": "lebens_mensch",
    "alter": "erwachsen",
    "groesse": 1.05,
    "haut": "#d9a27a",
-   "haare": "kurz",
+   "haare": "glatze",
    "haarfarbe": "#8a8f99",
    "oberteil": "#8e44ad",
    "aermel": "lang",
@@ -88,7 +89,7 @@
    "ort": {
     "name": "lebens_schrank"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "staub": {
      "pos": [
@@ -105,7 +106,7 @@
      "wer": "staub",
      "was": "reden",
      "von": 0.05,
-     "dauer": 1.86,
+     "dauer": 1.22,
      "gesten": false
     },
     {
@@ -120,7 +121,7 @@
     {
      "typ": "lebens_wellen",
      "von": 0,
-     "dauer": 1.9,
+     "dauer": 1.48,
      "pos": [
       0,
       1.35,
@@ -155,7 +156,7 @@
    "ort": {
     "name": "lebens_schrank"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "staub": {
      "pos": [
@@ -172,7 +173,7 @@
      "wer": "staub",
      "was": "reden",
      "von": "S02",
-     "dauer": 0.86,
+     "dauer": 0.88,
      "gesten": false
     },
     {
@@ -186,7 +187,7 @@
     {
      "typ": "lebens_wellen",
      "von": "S02-0.05",
-     "dauer": 1.06,
+     "dauer": 1.14,
      "pos": [
       0,
       1.3,
@@ -220,7 +221,7 @@
    "ort": {
     "name": "lebens_schrank"
    },
-   "licht": "schreckdunkel",
+   "licht": "lebens_studio_dunkel",
    "figuren": {
     "staub": {
      "pos": [
@@ -237,7 +238,7 @@
      "wer": "staub",
      "was": "reden",
      "von": "S03",
-     "dauer": 2.06,
+     "dauer": 1.64,
      "gesten": false
     },
     {
@@ -273,7 +274,7 @@
     "name": "lebens_tisch",
     "stil": "leer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "you": {
      "pos": [
@@ -297,10 +298,10 @@
    "aktionen": [
     {
      "wer": "you",
-     "was": "zittern",
+     "was": "kopfschuetteln",
      "von": "S04~yell-0.1",
      "dauer": 1.6,
-     "staerke": 1.3
+     "tempo": 1.6
     }
    ],
    "effekte": [
@@ -339,7 +340,7 @@
    "ort": {
     "name": "lebens_schrank"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "staub": {
      "pos": [
@@ -356,7 +357,7 @@
      "wer": "staub",
      "was": "reden",
      "von": "S05",
-     "dauer": 0.26,
+     "dauer": 0.68,
      "gesten": false
     }
    ],
@@ -386,13 +387,13 @@
     "name": "lebens_schrank",
     "tueren": true
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {},
    "effekte": [
     {
      "typ": "lebens_wellen",
      "von": "S06-0.1",
-     "dauer": 2.01,
+     "dauer": 2.37,
      "pos": [
       0,
       1.3,
@@ -439,7 +440,7 @@
     "name": "lebens_tisch",
     "stil": "leer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "wand": {
      "pos": [
@@ -465,7 +466,7 @@
      "wer": "wand",
      "was": "reden",
      "von": "S07~takes-0.1",
-     "dauer": 1.86,
+     "dauer": 1.56,
      "gesten": false
     },
     {
@@ -526,7 +527,7 @@
     "stil": "kueche",
     "wandfarbe": "#bfe6dc"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "mikro": {
      "pos": [
@@ -552,7 +553,7 @@
      "wer": "mikro",
      "was": "reden",
      "von": "S08~shouts-0.1",
-     "dauer": 0.96,
+     "dauer": 1.22,
      "gesten": false
     },
     {
@@ -566,7 +567,7 @@
     {
      "typ": "lebens_wellen",
      "von": "S08-0.05",
-     "dauer": 1.66,
+     "dauer": 1.8,
      "pos": [
       0.0,
       0.65,
@@ -612,7 +613,7 @@
    "ort": {
     "name": "lebens_erde"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "ro": {
      "pos": [
@@ -629,7 +630,7 @@
      "wer": "ro",
      "was": "reden",
      "von": "S09",
-     "dauer": 2.96,
+     "dauer": 3.06,
      "gesten": false
     },
     {
@@ -643,7 +644,7 @@
     {
      "typ": "lebens_wellen",
      "von": "S09~shine-0.1",
-     "dauer": 1.41,
+     "dauer": 1.86,
      "pos": [
       0,
       3.5,
@@ -689,7 +690,7 @@
    "ort": {
     "name": "lebens_erde"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "w1": {
      "pos": [
@@ -722,7 +723,7 @@
     {
      "typ": "lebens_wellen",
      "von": "S10-0.12",
-     "dauer": 1.43,
+     "dauer": 1.41,
      "pos": [
       0,
       2.5,
@@ -758,7 +759,7 @@
    "ort": {
     "name": "lebens_erde"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "w1": {
      "pos": [
@@ -838,7 +839,7 @@
     "name": "lebens_tisch",
     "stil": "leer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "ro": {
      "pos": [
@@ -855,7 +856,7 @@
      "wer": "ro",
      "was": "reden",
      "von": "S12",
-     "dauer": 0.86,
+     "dauer": 0.91,
      "gesten": false
     },
     {
@@ -869,7 +870,7 @@
     {
      "typ": "konfetti",
      "von": "S12~free-0.1",
-     "dauer": 0.81,
+     "dauer": 0.93,
      "pos": [
       0,
       2,
@@ -900,9 +901,10 @@
    "id": "mitte",
    "von": "S13-0.12",
    "ort": {
-    "name": "wohnzimmer"
+    "name": "lebens_wohnzimmer",
+    "tisch": true
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "kid": {
      "pos": [
@@ -914,18 +916,6 @@
      "richtung": 0
     }
    },
-   "requisiten": [
-    {
-     "id": "kom",
-     "typ": "kommode",
-     "pos": [
-      0,
-      0,
-      0.95
-     ],
-     "groesse": 0.75
-    }
-   ],
    "aktionen": [
     {
      "wer": "kid",
@@ -971,7 +961,7 @@
     "name": "lebens_tisch",
     "stil": "leer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "ro": {
      "pos": [
@@ -986,13 +976,13 @@
    "requisiten": [
     {
      "id": "ki1",
-     "typ": "holzkiste",
+     "typ": "lebens_regal",
      "pos": [
       0,
-      0.45,
+      0,
       0.4
      ],
-     "groesse": 1.3
+     "hoehe": 1.35
     }
    ],
    "aktionen": [
@@ -1047,7 +1037,7 @@
     "name": "lebens_tisch",
     "stil": "leer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "ro": {
      "pos": [
@@ -1064,7 +1054,7 @@
      "wer": "ro",
      "was": "reden",
      "von": "S15",
-     "dauer": 1.16,
+     "dauer": 1.0,
      "gesten": false
     },
     {
@@ -1079,7 +1069,7 @@
     {
      "typ": "lebens_wellen",
      "von": "S15~open-0.1",
-     "dauer": 0.51,
+     "dauer": 0.88,
      "pos": [
       0,
       1.2,
@@ -1116,7 +1106,7 @@
     "name": "lebens_tisch",
     "stil": "leer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "ro": {
      "pos": [
@@ -1133,7 +1123,7 @@
      "wer": "ro",
      "was": "reden",
      "von": "S16",
-     "dauer": 0.86,
+     "dauer": 0.91,
      "gesten": false
     },
     {
@@ -1169,7 +1159,7 @@
     "name": "lebens_tisch",
     "stil": "leer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "ro": {
      "pos": [
@@ -1193,14 +1183,14 @@
     {
      "typ": "aura",
      "von": "S17-0.1",
-     "dauer": 0.81,
+     "dauer": 1.2,
      "an": "ro",
      "farbe": "#39b6ff"
     },
     {
      "typ": "lebens_wellen",
      "von": "S17-0.1",
-     "dauer": 0.81,
+     "dauer": 1.2,
      "pos": [
       0,
       1.25,
@@ -1246,9 +1236,9 @@
    "id": "raeume",
    "von": "S18-0.12",
    "ort": {
-    "name": "wohnzimmer"
+    "name": "lebens_wohnzimmer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "kid": {
      "pos": [
@@ -1280,7 +1270,7 @@
     {
      "typ": "lebens_wellen",
      "von": "S18-0.1",
-     "dauer": 1.11,
+     "dauer": 1.14,
      "pos": [
       0,
       1.1,
@@ -1314,9 +1304,9 @@
    "id": "nachbar",
    "von": "S19-0.12",
    "ort": {
-    "name": "garten_haus"
+    "name": "lebens_garten"
    },
-   "licht": "tag",
+   "licht": "lebens_studio",
    "figuren": {
     "nach": {
      "pos": [
@@ -1340,7 +1330,7 @@
     {
      "typ": "goldstaub",
      "von": "S19~smiles-0.1",
-     "dauer": 1.11,
+     "dauer": 1.2,
      "pos": [
       0,
       1.4,
@@ -1372,9 +1362,9 @@
    "id": "maerz",
    "von": "S20-0.12",
    "ort": {
-    "name": "garten_haus"
+    "name": "lebens_garten"
    },
-   "licht": "gruselabend",
+   "licht": "lebens_studio_dunkel",
    "figuren": {
     "nach": {
      "pos": [
@@ -1419,12 +1409,12 @@
      "kamera": {
       "pos": [
        0,
-       1.35,
-       2.6
+       1.4,
+       3.6
       ],
       "blick": [
        0,
-       1.25,
+       1.32,
        0.4
       ],
       "fov": 42,
@@ -1440,7 +1430,7 @@
     "name": "lebens_tisch",
     "stil": "leer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "ro": {
      "pos": [
@@ -1457,7 +1447,7 @@
      "wer": "ro",
      "was": "reden",
      "von": "S21",
-     "dauer": 1.46,
+     "dauer": 2.23,
      "gesten": false
     },
     {
@@ -1505,7 +1495,7 @@
     "name": "lebens_tisch",
     "stil": "leer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "ro": {
      "pos": [
@@ -1522,7 +1512,7 @@
      "wer": "ro",
      "was": "reden",
      "von": "S22",
-     "dauer": 0.56,
+     "dauer": 0.69,
      "gesten": false
     },
     {
@@ -1560,9 +1550,9 @@
    "id": "winken",
    "von": "S23-0.1",
    "ort": {
-    "name": "wohnzimmer"
+    "name": "lebens_wohnzimmer"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "kid": {
      "pos": [
@@ -1605,9 +1595,9 @@
    "id": "weg",
    "von": "S23.ende+0.25",
    "ort": {
-    "name": "garten_haus"
+    "name": "lebens_garten"
    },
-   "licht": "tag",
+   "licht": "lebens_studio",
    "figuren": {
     "nach": {
      "pos": [
@@ -1630,9 +1620,9 @@
    "aktionen": [
     {
      "wer": "nach",
-     "was": "zittern",
+     "was": "umschauen",
      "von": "S23.ende+0.35",
-     "dauer": 1.0
+     "dauer": 1.1
     }
    ],
    "effekte": [
@@ -1651,12 +1641,12 @@
      "kamera": {
       "pos": [
        0,
-       1.35,
-       2.9
+       1.4,
+       3.7
       ],
       "blick": [
        0,
-       1.2,
+       1.3,
        0.4
       ],
       "fov": 42,
@@ -1671,7 +1661,7 @@
    "ort": {
     "name": "lebens_schrank"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "lebens_studio",
    "figuren": {
     "staub": {
      "pos": [

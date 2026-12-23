@@ -130,8 +130,8 @@
     "milchk": {
      "pos": [
       0.06,
-      0.62,
-      0.35
+      0.45,
+      0.4
      ],
      "ausdruck": "schreien",
      "richtung": 0,
@@ -154,17 +154,17 @@
     },
     {
      "wer": "milchk",
-     "was": "weggeschleudert",
-     "von": 0,
-     "dauer": 1.0,
+     "was": "schweben_zu",
+     "von": 0.1,
+     "dauer": 0.6,
      "ziel": [
-      0.5,
-      0.2,
-      0.95
+      0.95,
+      0,
+      1.7
      ],
-     "hoehe": 0.02,
-     "drehungen": 1,
-     "art": "steht"
+     "hoehe": 0.1,
+     "ausrichten": false,
+     "drehen": 1
     }
    ],
    "effekte": [
@@ -608,9 +608,9 @@
      "id": "ha",
      "typ": "lebens_hand",
      "pos": [
-      0.05,
-      0.5,
-      2.3
+      -0.62,
+      0.6,
+      2.0
      ],
      "haltung": "flach",
      "haut": "#f0c49c",
@@ -643,9 +643,9 @@
      "von": "S06~goes-0.1",
      "dauer": 0.99,
      "nach": [
-      0.05,
-      0.5,
-      0.0
+      -0.62,
+      0.6,
+      -0.1
      ],
      "ausrichten": false
     }
