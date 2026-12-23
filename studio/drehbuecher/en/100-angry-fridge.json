@@ -18,6 +18,11 @@
    "name": "Milk",
    "koerper": "ding_milch"
   },
+  "milchk": {
+   "name": "Milk",
+   "koerper": "ding_milch",
+   "groesse": 0.62
+  },
   "heiss": {
    "name": "Milk",
    "koerper": "ding_milch",
@@ -122,10 +127,10 @@
      "ausdruck": "schreien",
      "richtung": 0
     },
-    "milch": {
+    "milchk": {
      "pos": [
-      0.02,
-      1.05,
+      0.06,
+      0.62,
       0.35
      ],
      "ausdruck": "schreien",
@@ -148,16 +153,16 @@
      "dauer": 1.5
     },
     {
-     "wer": "milch",
+     "wer": "milchk",
      "was": "weggeschleudert",
      "von": 0,
      "dauer": 1.0,
      "ziel": [
-      0.28,
-      0.75,
-      1.75
+      0.5,
+      0.2,
+      0.95
      ],
-     "hoehe": 0.35,
+     "hoehe": 0.02,
      "drehungen": 1,
      "art": "steht"
     }
@@ -167,24 +172,33 @@
      "typ": "tempo_linien",
      "von": 0,
      "dauer": 0.6,
-     "an": "milch"
+     "an": "milchk"
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.15,
-       1.2,
-       3.3
+       0.02,
+       1.3,
+       2.35
       ],
       "blick": [
-       0.05,
+       0,
+       1.22,
+       -0.2
+      ],
+      "pos_ende": [
+       0.15,
+       1.25,
+       3.2
+      ],
+      "blick_ende": [
+       0.08,
        1.0,
        -0.2
       ],
-      "fov": 50,
-      "bewegung": "schnell_ran"
+      "fov": 50
      }
     }
    ]
@@ -217,9 +231,14 @@
     },
     {
      "wer": "zu",
-     "was": "klatschen",
+     "was": "zeigen",
      "von": "S02-0.05",
-     "dauer": 0.9
+     "dauer": 1.1,
+     "ziel": [
+      0,
+      1.3,
+      4
+     ]
     }
    ],
    "einstellungen": [
@@ -260,12 +279,12 @@
     },
     "kid": {
      "pos": [
-      0.62,
+      0.86,
       0,
-      0.25
+      0.3
      ],
      "ausdruck": "unschuldig",
-     "richtung": -55
+     "richtung": -60
     }
    },
    "requisiten": [
@@ -291,12 +310,15 @@
     },
     {
      "id": "bro",
-     "typ": "brot",
+     "typ": "lebens_kaese",
      "pos": [
-      -0.1,
-      1.3,
-      0.15
-     ]
+      -0.12,
+      0.72,
+      0.12
+     ],
+     "laenge": 0.3,
+     "biss": false,
+     "richtung": 25
     }
    ],
    "aktionen": [
@@ -363,13 +385,13 @@
     {
      "kamera": {
       "pos": [
-       0.35,
+       -0.15,
        1.35,
-       3.4
+       3.9
       ],
       "blick": [
-       0.2,
-       0.9,
+       0.18,
+       0.95,
        -0.2
       ],
       "fov": 48,
@@ -386,7 +408,7 @@
     "teil": "tuer",
     "waerme": true
    },
-   "licht": "goldene_stunde_hell",
+   "licht": "lebens_studio",
    "figuren": {
     "heiss": {
      "pos": [
@@ -443,7 +465,7 @@
     "name": "lebens_kuehl",
     "teil": "hinaus"
    },
-   "licht": "innen_nacht",
+   "licht": "lebens_nacht",
    "figuren": {
     "you": {
      "pos": [
@@ -504,7 +526,7 @@
     "teil": "tuer",
     "waerme": true
    },
-   "licht": "ofenglut",
+   "licht": "lebens_hitze",
    "figuren": {
     "heiss": {
      "pos": [
@@ -586,17 +608,17 @@
      "id": "ha",
      "typ": "lebens_hand",
      "pos": [
-      0.1,
-      0.95,
-      3.3
+      0.05,
+      0.5,
+      2.3
      ],
      "haltung": "flach",
      "haut": "#f0c49c",
      "aermel": "#2f6fdb",
      "arm": 6,
-     "kipp": -88,
+     "kipp": -60,
      "roll": 0,
-     "groesse": 0.9
+     "groesse": 0.8
     }
    ],
    "aktionen": [
@@ -621,9 +643,9 @@
      "von": "S06~goes-0.1",
      "dauer": 0.99,
      "nach": [
-      0.1,
-      0.95,
-      1.0
+      0.05,
+      0.5,
+      0.0
      ],
      "ausrichten": false
     }
@@ -632,16 +654,16 @@
     {
      "kamera": {
       "pos": [
-       0.9,
-       1.7,
-       5.4
+       2.1,
+       1.5,
+       4.2
       ],
       "blick": [
-       0,
-       0.8,
-       -0.4
+       -0.1,
+       0.62,
+       0
       ],
-      "fov": 42,
+      "fov": 50,
       "bewegung": "leicht_ran"
      }
     }
@@ -1261,7 +1283,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "regenwetter",
+   "licht": "lebens_nacht",
    "figuren": {
     "fade1": {
      "pos": [
@@ -1383,7 +1405,7 @@
     "name": "lebens_kueche",
     "nacht": true
    },
-   "licht": "innen_nacht",
+   "licht": "lebens_nacht",
    "figuren": {
     "zu": {
      "pos": [
@@ -1450,16 +1472,25 @@
     "name": "lebens_kueche",
     "nacht": true
    },
-   "licht": "innen_nacht",
+   "licht": "lebens_nacht",
    "figuren": {
     "kid": {
      "pos": [
-      0.45,
+      0.62,
       0,
-      -0.2
+      0.1
      ],
      "ausdruck": "schaut_rechts",
      "richtung": -10
+    },
+    "zu": {
+     "pos": [
+      0,
+      0,
+      -0.55
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
     }
    },
    "requisiten": [
@@ -1467,11 +1498,11 @@
      "id": "uhr",
      "typ": "uhr",
      "pos": [
-      -0.45,
-      1.85,
-      -1.35
+      0,
+      2.42,
+      -1.4
      ],
-     "radius": 0.4,
+     "radius": 0.36,
      "uhrzeit": "03:00"
     }
    ],
@@ -1487,13 +1518,13 @@
     {
      "kamera": {
       "pos": [
-       -0.4,
-       1.8,
-       0.9
+       0,
+       2.2,
+       1.6
       ],
       "blick": [
-       -0.45,
-       1.82,
+       0,
+       2.2,
        -1.35
       ],
       "fov": 42,
@@ -1504,16 +1535,16 @@
      "von": "S18~morning-0.1",
      "kamera": {
       "pos": [
-       0.2,
-       1.35,
-       2.9
+       0.25,
+       1.4,
+       3.5
       ],
       "blick": [
-       0.2,
-       1.12,
+       0.28,
+       1.2,
        -0.3
       ],
-      "fov": 46,
+      "fov": 48,
       "bewegung": "leicht_ran"
      }
     }
@@ -1526,7 +1557,7 @@
     "name": "lebens_kuehl",
     "teil": "hinaus"
    },
-   "licht": "innen_nacht",
+   "licht": "lebens_nacht",
    "figuren": {
     "you": {
      "pos": [
@@ -1600,7 +1631,7 @@
     "name": "lebens_kueche",
     "nacht": true
    },
-   "licht": "innen_nacht",
+   "licht": "lebens_nacht",
    "figuren": {
     "kid": {
      "pos": [
@@ -1617,14 +1648,14 @@
      "id": "kae",
      "typ": "lebens_kaese",
      "an": "kid.hand_rechts",
-     "laenge": 0.42,
+     "laenge": 0.3,
      "biss": true
     }
    ],
    "aktionen": [
     {
      "wer": "kid",
-     "was": "trinken",
+     "was": "essen",
      "von": "S20-0.12",
      "dauer": 1.0
     }
@@ -1644,17 +1675,17 @@
     {
      "kamera": {
       "pos": [
-       0.1,
-       1.25,
-       1.75
+       0.45,
+       1.35,
+       2.5
       ],
       "blick": [
        0.1,
-       1.05,
+       1.12,
        0.1
       ],
       "fov": 44,
-      "bewegung": "leicht_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -1666,7 +1697,7 @@
     "name": "lebens_kueche",
     "nacht": true
    },
-   "licht": "innen_nacht",
+   "licht": "lebens_nacht",
    "figuren": {
     "kid": {
      "pos": [
@@ -1931,7 +1962,7 @@
     "name": "lebens_kuehl",
     "teil": "fach"
    },
-   "licht": "schreckdunkel",
+   "licht": "lebens_nacht",
    "figuren": {
     "cool": {
      "pos": [

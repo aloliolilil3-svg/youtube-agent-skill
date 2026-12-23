@@ -63,3 +63,7 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-23 18:00 UTC: 23.12.2026: Film 094 „God of Wrath“ Teil 1 (Ashura, Englisch, 57 s) fertig, geprüft und an den Besitzer geschickt. Neu gebaut: Schwarz-Weiß-Comicblitz, Schallwellen, System-Meldungen und Gruselstadt für die nächste Geschichte.
 - 2026-12-23 18:26 UTC: Wukong Teil 2 („I Deleted My Own Death…“) fertig und geschickt (59 s, −13,1 LUFS). Erster Film mit neuen Anime-Kampf-Bausteinen: Blitzschritt, Comic-Blitz (manga), Wegschleudern, Konter mit MISS. Teil 3–8 folgen – ab jetzt gruseliger und spannender (Wunsch vom 23.12., 17:41).
 - 2026-12-23 22:44 UTC: Film 093 Teil 4 „One Bet Cost Me 500 Years“ (Monkey King, Englisch, 2:38) fertig und geschickt. Zwei zu ruhige Sätze wurden vor dem Schicken durch die Bewegungs-Prüfung gefunden und neu gedreht.
+- 2026-12-23 22:48 UTC: Film 095 „Never Whistle“ (Grusel, Englisch) fertig und geschickt.
+- 2026-12-23 22:48 UTC: Film 096 „My Power Level Is MINUS ONE“ (Englisch) fertig und geschickt.
+- 2026-12-23 22:48 UTC: Film 098 „No Rice!“ (Lebenstipps, Englisch) fertig und geschickt; der Besitzer will Lebenstipps ab jetzt im 3D-Trickfilm-Look, drei Probebilder geschickt.
+- 2026-12-23 22:48 UTC: Monkey King Teil 1 und 2 sowie „Pond Monster“ (085) sind ebenfalls geschickt (Nachtrag).

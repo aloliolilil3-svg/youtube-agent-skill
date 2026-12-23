@@ -2460,3 +2460,12 @@ Meine Gesamtaufgabe entspricht der Kombination folgender Tätigkeiten:
 Dein vollständiges Projekt umfasst derzeit sieben kreative Hauptkategorien, eine tägliche Recherche, detaillierte Produktionspakete, ein einheitliches Branding und einen separaten Statusbericht.
 
 Sechs Hauptkategorien sind tatsächlich automatisiert. Die siebte Kategorie, die vollständige Anime-Bewegungsanimation und einige weitere zuletzt hinzugekommene Produktionsanforderungen sind im Gespräch dokumentiert und müssen noch dauerhaft in den täglichen Auftrag integriert werden.
+
+---
+
+## Nachtrag: Wünsche aus dem Chat vom 23.12.2026 (gelten zusätzlich)
+
+- **Lebenstipps** (Reihe „Your Stuff Is Talking“): Dinge, die man im Alltag falsch oder kaputt macht, wie man sie am besten behebt, Tipps und Tricks; immer auf die persönliche Situation bezogen. **Ab Film 099 im echten 3D-Trickfilm-Look, keine Klötzchen.** Regeln und Quellen: `gehirn/lebenstipps.md`.
+- **Lebensgeschichten im Block-Stil:** Monkey King (6 Teile), God of Wrath/Asura (3 Teile), Kratos (3 Teile), mit Kämpfen, vielen Wendungen, Grusel und kleinen Memes. Pakete: `studio/pakete/093-monkey-king/`, `094-god-of-wrath/`, `104-kratos/`.
+- **Jedes Reel:** erste Sekunde, erstes Bild und Spannungskurve müssen packen; in jedem Satz bewegt sich etwas Passendes (`studio/bewegung.py`).
+- **Anime-Videos mit Higgsfield: Pause**, keine Credits ausgeben, bis der Besitzer es ausdrücklich will (`gehirn/anime-kaempfe.md`).
