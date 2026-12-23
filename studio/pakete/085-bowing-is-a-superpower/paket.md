@@ -671,5 +671,5 @@ genauer zitieren will, sollte Foster ganz lesen):
 - Sumo-Regeln: [Japanischer Sumo-Verband (PDF)](https://www.sumo.or.jp/pdf/en/sumo_introduction.pdf) · Buch zum Abgrenzen: [The Last Kappa of Old Japan](https://kirkusreviews.com/book-reviews/sunny-seki/the-last-kappa-of-old-japan)
 - Eigene Grundlagen: `studio/ideen.md` Idee 85, `gehirn/goetter-top5.md` #3, `gehirn/kraefte-baukasten.md`, `gehirn/mythen-baukasten.md`, `studio/FORMAT.md`, `studio/ENGLISCH.md`, `studio/anim/KATALOG.md`
 
-**Arbeitsdateien im Scratch** (können verschwinden, werden nicht gebraucht): Probe-Stimme mit Wortzeiten `/tmp/claude-0/s/640443428508/scratchpad/pakete/085/stimme/v10/` · Probeschnitt mit Stimme, Geräuschen und Untertiteln (klein gerendert) `/tmp/claude-0/s/640443428508/scratchpad/pakete/085/aktuell/probeschnitt.mp4` ·
-Rohdaten der Suche `/tmp/claude-0/s/640443428508/scratchpad/pakete/085/raw/`.
+**Arbeitsdateien im Scratch** (können verschwinden, werden nicht gebraucht): Probe-Stimme mit Wortzeiten `Arbeitsordner/pakete/085/stimme/v10/` · Probeschnitt mit Stimme, Geräuschen und Untertiteln (klein gerendert) `Arbeitsordner/pakete/085/aktuell/probeschnitt.mp4` ·
+Rohdaten der Suche `Arbeitsordner/pakete/085/raw/`.

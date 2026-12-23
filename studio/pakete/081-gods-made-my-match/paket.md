@@ -541,7 +541,7 @@ Horn-Requisiten für die Griff-Einstellungen. Götterhände notfalls nur als zwe
 ## 17. Vorbild-Check live (23.12.2026) und Quellen
 
 **Live-Suchen mit Shorts-Filter** (nur Metadaten, Werkzeug und Rohdaten in
-`/tmp/claude-0/s/640443428508/scratchpad/recherche_neu/top5_check/` und `…/top5_raw/`):
+`Arbeitsordner/recherche_neu/top5_check/` und `…/top5_raw/`):
 - „gods made someone to match me“: nichts Ähnliches (nur Götter-Liebesgeschichten, Glaubens-Clips).
 - „gilgamesh enkidu“: Nacherzählungen und *Fate*-Edits – „Gilgamesh vs Enkidu: The First Superhero Met His Match“ (4,7 Tsd.,
   vor 12 Tagen), „Made to Stop a King. Became His Best Friend.“ (1,6 Tsd., vor 11 Tagen), *Fate Strange Fake*-Edit
@@ -568,7 +568,7 @@ Horn-Requisiten für die Griff-Einstellungen. Götterhände notfalls nur als zwe
 
 *Geschrieben 23.12.2026 im Workflow „film-081-goetter“ (Schritt Geschichte). Story-Datei
 `studio/stories/en/081-gods-made-my-match-2.json`; Stimme und Zeiten mit gemessenen Wortzeiten in
-`/tmp/claude-0/s/640443428508/scratchpad/filme/081/2/` (`stimme.mp3`, `zeiten.json`). Wo Abschnitt 11 anders plant,
+`Arbeitsordner/filme/081/2/` (`stimme.mp3`, `zeiten.json`). Wo Abschnitt 11 anders plant,
 gilt dieser Abschnitt.*
 
 **Kurz für den Besitzer:** Teil 2 beginnt am Waldrand, wo Teil 1 aufhört. Aus dem Wald kommt ein Riese mit sieben

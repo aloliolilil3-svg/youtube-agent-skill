@@ -603,7 +603,10 @@
     "k2": "Doppelgänger",
     "k3": "Doppelgänger",
     "k4": "Doppelgänger",
-    "k5": "Doppelgänger"
+    "k5": "Doppelgänger",
+    "stall": "grüne Robe mit Beamtenhut (Pferde-Chef, Teil 3)",
+    "blitz": "nach dem Blitz: Afro (Teil 3)",
+    "gold_a": "ab dem Ofen in Teil 3: goldene Augen, die jede Lüge durchschauen"
    },
    "aussehen": {
     "koerper": "affe",
@@ -1069,6 +1072,139 @@
     "gefieder": "#8f9ab5",
     "bauch": "#cfd6e6",
     "schnabel": "#f29a3a"
+   }
+  },
+  "mk_general": {
+   "name": "Three-Eyed General",
+   "serie": "monkey-king",
+   "rolle": "stärkster Kämpfer des Himmels (Teil 3), hat nie verloren; nach dem Riesenkampf ein ehrlicher Freund-Gegner",
+   "faehigkeit": "drittes Auge sieht durch jede Verwandlung und schießt einen Strahl; verwandelt sich mit; wächst zum Riesen",
+   "schwaeche": "zu stolz für einen feigen Schlag von hinten",
+   "merkmale": "silberne Rüstung, türkiser Umhang, Hochzopf, leuchtend blaues Auge auf der Stirn, Dreizack; seine Tiere tragen auch das dritte Auge",
+   "schluessel": "gen",
+   "aussehen": {
+    "alter": "erwachsen",
+    "groesse": 1.12,
+    "haut": "#f0c39a",
+    "haare": "hochzopf",
+    "haarfarbe": "#17141f",
+    "augenfarbe": "#1f7fd0",
+    "oberteil": "#e8edf6",
+    "aermel": "lang",
+    "hose": "#2b6f8a",
+    "schuhe": "#17324a",
+    "extras": [
+     "silberruestung",
+     "drittes_auge",
+     "umhang"
+    ],
+    "extra_farbe": "#1f8a86"
+   }
+  },
+  "mk_kind": {
+   "name": "The Kid (three heads)",
+   "serie": "monkey-king",
+   "rolle": "Himmelskind, das zu früh kämpfen will (Teil 3); ist zum Abendessen wieder zu Hause",
+   "faehigkeit": "drei Köpfe, sechs Arme, Feuerräder an den Füßen",
+   "schwaeche": "ein Fingerschnips reicht; muss um 8 ins Bett",
+   "merkmale": "zwei Dutts, roter Anzug, goldener Kragen; eigene Gestaltung, nie wie eine bekannte Film- oder Spielfigur",
+   "schluessel": "kidd",
+   "varianten": {
+    "kidd_h": "zu Hause, mit Pflaster, weinend"
+   },
+   "aussehen": {
+    "koerper": "asura",
+    "alter": "kind",
+    "groesse": 1.1,
+    "haut": "#ffd9b8",
+    "haare": "zwei_dutts",
+    "haarfarbe": "#1d1720",
+    "oberteil": "#e2473a",
+    "aermel": "keine",
+    "hose": "#f2b632",
+    "schuhe": "#e2473a",
+    "augenfarbe": "#7a2f00",
+    "extras": [
+     "feuerraeder",
+     "goldkragen"
+    ],
+    "extra_farbe": "#e2473a",
+    "gesicht_rechts": "wuetend",
+    "gesicht_links": "zahngrinsen"
+   }
+  },
+  "mk_pferd": {
+   "name": "Heavenly horse",
+   "serie": "monkey-king",
+   "rolle": "die Himmelspferde: die Einzigen, die ihn im Himmel wirklich mögen",
+   "faehigkeit": "laufen über Wolken",
+   "schwaeche": "keine",
+   "merkmale": "cremeweiß mit goldener Mähne; Freunde in Braun und Hellblau",
+   "schluessel": "pferd",
+   "varianten": {
+    "pferd2": "braun",
+    "pferd3": "hellblau",
+    "pferd_r": "mit Reiter (Affenkönig in der grünen Robe)"
+   },
+   "aussehen": {
+    "koerper": "einhorn",
+    "horn": false,
+    "sattel": false,
+    "fell": "#fbfaf4",
+    "fell2": "#ffe9c4",
+    "maehne": "#f2b632",
+    "groesse": 0.8,
+    "augenfarbe": "#5a3a20"
+   }
+  },
+  "mk_himmelskoenig": {
+   "name": "King of Heaven",
+   "serie": "monkey-king",
+   "rolle": "Herrscher des Himmels; tut mächtig, versteckt sich aber unter seinem Thron (Teil 3)",
+   "faehigkeit": "hat 100.000 Soldaten",
+   "schwaeche": "ängstlich",
+   "merkmale": "klein, goldene Robe, Perlenkrone, Schnurrbart",
+   "schluessel": "hkoenig",
+   "aussehen": {
+    "alter": "erwachsen",
+    "groesse": 0.8,
+    "haut": "#f6d2b0",
+    "haare": "glatze",
+    "haarfarbe": "#3a2a1a",
+    "augenfarbe": "#4a2f12",
+    "oberteil": "#f2c23a",
+    "aermel": "lang",
+    "hose": "#f2c23a",
+    "schuhe": "#a81f1c",
+    "extras": [
+     "robe",
+     "perlenkrone",
+     "schnurrbart"
+    ],
+    "extra_farbe": "#e8a92a"
+   }
+  },
+  "mk_wache": {
+   "name": "Heaven guard",
+   "serie": "monkey-king",
+   "rolle": "Soldat des Himmels; steckt in den Riesen-Wächtern, die nur hohle Hüllen sind (Teil 3)",
+   "faehigkeit": "kommt immer zu hunderttausend",
+   "schwaeche": "große Angst",
+   "merkmale": "silberne Rüstung, Helm, blaues Hemd",
+   "schluessel": "wache",
+   "aussehen": {
+    "haut": "hell",
+    "haare": "kurz",
+    "haarfarbe": "dunkelbraun",
+    "oberteil": "#2b5fb0",
+    "aermel": "lang",
+    "hose": "#2b5fb0",
+    "schuhe": "#cfd8e6",
+    "extras": [
+     "silberruestung",
+     "helm"
+    ],
+    "extra_farbe": "#f2b632"
    }
   }
  }

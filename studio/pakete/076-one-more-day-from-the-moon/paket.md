@@ -331,7 +331,7 @@ Sprechen mit `python3 studio/tts.py --story … --out … --zeiten … --pause 0
 Schlussbild: beim Rendern **und** beim Schnitt `--nachlauf 2.4` (Ton-Datei 56,3 s + 2,4 s = Film 58,7 s). Ohne `--pause 0.35` nimmt `tts.py` 0,40 s: Die Stimme
 endet dann rund 1 s später, das Schlussbild muss entsprechend kürzer werden (Film ≤ 59 s).
 
-**Tipp:** Die geprüfte Probe-Aufnahme hat schon die Endfassung des Textes und liegt mit Wortzeiten bereit: `/tmp/claude-0/s/640443428508/scratchpad/pakete/076-review/stimme/v10/` (`stimme.mp3`,
+**Tipp:** Die geprüfte Probe-Aufnahme hat schon die Endfassung des Textes und liegt mit Wortzeiten bereit: `Arbeitsordner/pakete/076-review/stimme/v10/` (`stimme.mp3`,
 `zeiten.json`). Wer sie nimmt, kann alle Zeiten aus 8.1 unverändert benutzen; eine neue Aufnahme weicht um bis zu ±1 s ab.
 
 ### 6.3 Reserven
@@ -501,8 +501,8 @@ Figuren. In jeder dieser Einstellungen `"freie_sicht": false`. +Z zeigt zur Stra
 - **Schlussbild:** Vor dem 6-m-Mond reichen die Besen nicht bis zum Fleck. Mit 4,5 m passt es, und er füllt trotzdem das ganze Bild.
 - **Silbertag:** Haus und Dach grau setzen (`hausfarbe` #dfe5ee, `dachfarbe` #94a2b6, `tuerfarbe` #a9b6c8) – dann leuchten nur die Kinder.
 - **Schornstein:** Der weiße Schornstein des Orts steht hinter dem First und ist kaum zu sehen; gebraucht wird das eigene Requisit weiter vorn.
-- **Dateien** (nur Scratch, können verschwinden – die Zahlen oben reichen auch ohne sie): **das ganze geprüfte Drehbuch** `/tmp/claude-0/s/640443428508/scratchpad/pakete/076-review/trocken/drehbuch_final.json`,
-  Kontaktbögen `/tmp/claude-0/s/640443428508/scratchpad/pakete/076-review/bilder/bogen_1.jpg` bis `bogen_5.jpg` (rote Linien = Untertitel-Band), Probe-Stimme mit Wortzeiten in `/tmp/claude-0/s/640443428508/scratchpad/pakete/076-review/stimme/v10/`.
+- **Dateien** (nur Scratch, können verschwinden – die Zahlen oben reichen auch ohne sie): **das ganze geprüfte Drehbuch** `Arbeitsordner/pakete/076-review/trocken/drehbuch_final.json`,
+  Kontaktbögen `Arbeitsordner/pakete/076-review/bilder/bogen_1.jpg` bis `bogen_5.jpg` (rote Linien = Untertitel-Band), Probe-Stimme mit Wortzeiten in `Arbeitsordner/pakete/076-review/stimme/v10/`.
 
 ## 9. Animation notes
 
@@ -573,7 +573,7 @@ Figuren. In jeder dieser Einstellungen `"freie_sicht": false`. +Z zeigt zur Stra
 vorhanden, geprüft gegen `studio/anim/KATALOG.md` vom 23.12.: `garten_haus`, `stadt_luftbild`, `roter_brief`, `lichtstrahl`, `zeitstopp`, `goldstaub`,
 `feuerwerk`, `konfetti`, `erinnerung`, `tisch`, `karton`, `stehlampe`, `handy`, `auto`, `apfel`, `katze` und alle genannten Gesten und Gesichter.
 
-**Stand 23.12., 14:30 UTC:** Alle acht Teile sind in der Werkstatt-Kopie (`/tmp/claude-0/s/640443428508/scratchpad/zeitlupe/studio/`) gebaut, und der ganze Plan ist
+**Stand 23.12., 14:30 UTC:** Alle acht Teile sind in der Werkstatt-Kopie (`Arbeitsordner/zeitlupe/studio/`) gebaut, und der ganze Plan ist
 damit gelaufen. **Noch zu tun:** ins Repository übernehmen und den Katalog neu erzeugen (macht der Bau-Auftrag). Die Skizzen beschreiben, wie sie gebaut sind.
 
 | # | Neu | Art | Größe | Technische Skizze | Wieder nutzbar für |
@@ -642,7 +642,7 @@ mit `netz_schwingen` · #6 → `zeigen` mit Zielpunkt auf der Tischplatte · #7 
 ## 17. Vorbild-Check live (23.12.2026) und Quellen
 
 **Live geprüft:** beim Schreiben 40 YouTube-Suchen und 28 Video-Seiten, in der Prüfung noch einmal 28 Suchen und 13 Seiten (**nur Metadaten**: Titel, Kanal,
-Aufrufe, Datum), dazu Websuchen nach Büchern. Nichts angesehen, nichts übernommen. Rohdaten: `/tmp/claude-0/s/640443428508/scratchpad/pakete/076-review/raw/` und `…/pakete/076/raw/`.
+Aufrufe, Datum), dazu Websuchen nach Büchern. Nichts angesehen, nichts übernommen. Rohdaten: `Arbeitsordner/pakete/076-review/raw/` und `…/pakete/076/raw/`.
 
 **Zu nah → geändert:**
 

@@ -35,10 +35,18 @@ Nachtkampf-Video alle 1,3 s, die ruhige Grusel-Folge alle 4 s. Bausteine: dunkle
 nah vor dem Gegenschlag, **ganzer Kampfteil nur in Schwarz-Weiß** (schwarze Leere, weißer Boden), Schmierstreifen bei Schlägen, Spritzer als
 gezeichnete Formen, Einschlag von oben mit Kreisriss, lässiger Block mit einer Hand, am Ende alles riesig (Planet) und dann Stille.
 
+## PAUSE (23.12.2026, ca. 20:27 UTC) – gilt zuerst
+Der Look von Clip 1 gefällt dem Besitzer, aber: **vorerst keine Anime-Videos mehr und keine Credits ausgeben.** Erst weitermachen, wenn
+der Besitzer es ausdrücklich sagt. Clip 1 (Kling 4.5), Geschichte 097 und alle Texte bleiben aufgehoben. Danach stünden noch 5 Clips
+mit je 10 s aus (125 Credits, Stand 174,25).
+
 ## Entscheidung (23.12.2026, ca. 20:05 UTC) – ersetzt „eigene Maschine“
 Der Besitzer lehnt den selbst gezeichneten Look ab („sieht nicht wie anime aus“). **Anime-Kämpfe entstehen mit Higgsfield**
-(Seedance 2.6, 9:16, 1080p). Fertige Texte für Krampus gegen Santa: `studio/anime/duelle/05-krampus-gegen-santa-higgsfield.txt`.
+(**Kling 4.5 Preview**, `kling_4_5_preview`, prompt_mode director, 9:16, 1080p: 25 Credits je 10 s; Seedance 2.6 kostet 160). Fertige Texte für Krampus gegen Santa: `studio/anime/duelle/05-krampus-gegen-santa-higgsfield.txt`.
 Stimme, Schnitt, Geräusche und Untertitel machen wir selbst.
+Clip 1 am 23.12. erstellt (sehr guter Anime-Look). Bewährt: 6 Einstellungen in 10 s, je Zeile Kamera + schnelle Handlung, feste
+Figurenbeschreibung, Blöcke SOUND/CHARACTERS/EDITING/LOOK/SHOTS/TALK. Schwarz-Weiß-Treffer kam nicht deutlich → selbst einschneiden.
+Credits nur nach Freigabe durch den Besitzer.
 
 ## Regel: nur eigene Kämpfer
 Berühmte Figuren (z. B. aus Naruto, Dragon Ball, One Piece, Bleach, Hunter x Hunter) gehören den Studios und
