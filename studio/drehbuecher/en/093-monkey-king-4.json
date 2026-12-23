@@ -1808,6 +1808,13 @@
    "aktionen": [
     {
      "wer": "gold",
+     "was": "kopf_kratzen",
+     "von": "S14-0.1",
+     "dauer": 1.5,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "gold",
      "ausdruck": "schock",
      "von": "S14~name"
     },
@@ -1848,17 +1855,26 @@
     {
      "kamera": {
       "pos": [
-       0.2,
-       1.7,
-       3.4
+       0.75,
+       1.5,
+       4.0
       ],
       "blick": [
-       -0.2,
-       2.1,
+       -0.35,
+       1.8,
+       -3.6
+      ],
+      "pos_ende": [
+       0.1,
+       2.0,
+       1.4
+      ],
+      "blick_ende": [
+       -0.15,
+       2.3,
        -4
       ],
-      "fov": 48,
-      "bewegung": "schnell_ran"
+      "fov": 48
      }
     },
     {
@@ -4895,6 +4911,11 @@
    ],
    "aktionen": [
     {
+     "wer": "berg2",
+     "ausdruck": "stern_augen",
+     "von": "S42~paper"
+    },
+    {
      "wer": "moench",
      "was": "strecken",
      "von": "S42~pulled-0.3",
@@ -4910,6 +4931,27 @@
      "dauer": 0.8,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SEAL: REMOVED",
+     "von": "S42~paper",
+     "bis": "S43-0.18",
+     "bild_y": 0.13,
+     "breite": 0.7
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S42~paper",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      0.1,
+      1.9
+     ],
+     "anzahl": 8,
+     "staerke": 0.6
     },
     {
      "typ": "leuchten",
@@ -4956,6 +4998,23 @@
       ],
       "fov": 42,
       "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S42~paper-0.05",
+     "kamera": {
+      "pos": [
+       0.15,
+       1.0,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.85,
+       1.2
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
      }
     }
    ]

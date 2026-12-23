@@ -600,6 +600,125 @@
      }
     }
    ]
+  },
+  {
+   "id": "l",
+   "von": 22,
+   "ort": {
+    "name": "lebens_garten"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "kid": {
+     "pos": [
+      0.12,
+      0,
+      -0.9
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "torte",
+     "typ": "kuchen",
+     "pos": [
+      -0.5,
+      1.8,
+      0.9
+     ],
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kid",
+     "was": "erstarren",
+     "von": 22,
+     "dauer": 2,
+     "haltung": "rennen",
+     "geste": "offene_haende",
+     "moment": 0.4,
+     "hoehe": 0.5,
+     "kippen": 52
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       0.8,
+       3.5
+      ],
+      "blick": [
+       0,
+       1.2,
+       -0.3
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran",
+      "unschaerfe": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "id": "m",
+   "von": 24,
+   "ort": {
+    "name": "lebens_garten"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "b": {
+     "pos": [
+      -0.72,
+      0,
+      -0.5
+     ],
+     "ausdruck": "freude",
+     "richtung": 10
+    },
+    "oma": {
+     "pos": [
+      0.72,
+      0,
+      -0.5
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -10
+    },
+    "kid": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.15,
+       5.2
+      ],
+      "blick": [
+       0,
+       0.75,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran",
+      "unschaerfe": 0.35
+     }
+    }
+   ]
   }
  ],
  "ende": {
