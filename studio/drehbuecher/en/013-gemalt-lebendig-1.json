@@ -145,13 +145,13 @@
           "von": "S01~comes",
           "verzoegerung": 0.3,
           "fallen": 1.6,
-          "bis": "S02-0.1"
+          "bis": "S02-0.25"
         },
         {
           "typ": "countdown",
           "objekt": "finn",
           "von": "S01~comes+1.45",
-          "bis": "S02",
+          "bis": "S02-0.25",
           "start": 60,
           "ende": 60,
           "blinken": false,
@@ -253,7 +253,7 @@
     },
     {
       "id": "auto",
-      "von": "S02-0.05",
+      "von": "S02-0.25",
       "ort": "strasse_vorstadt",
       "licht": "goldene_stunde",
       "figuren": {
@@ -299,7 +299,7 @@
         {
           "typ": "bild_entsteht",
           "requisit": "buch_r",
-          "von": "S02-0.05",
+          "von": "S02-0.25",
           "bis": "S02~drew-0.05",
           "von_fortschritt": 0.85,
           "bis_fortschritt": 1
@@ -325,7 +325,7 @@
         {
           "wer": "reich",
           "was": "zeichnen",
-          "von": "S02-0.05",
+          "von": "S02-0.25",
           "bis": "S02~drew",
           "eifrig": true,
           "ausdruck": "grinsen"
@@ -487,13 +487,13 @@
           "von": "S03~some",
           "verzoegerung": 0.15,
           "staerke": 1.2,
-          "bis": "S05~out-3.05"
+          "bis": "S05~everything-2.75"
         },
         {
           "typ": "countdown",
           "objekt": "huhn",
           "von": "S03~had",
-          "bis": "S05~out-3.05",
+          "bis": "S05~everything-2.75",
           "start": 60
         }
       ],
@@ -529,7 +529,7 @@
           "wer": "junge",
           "was": "panikarme",
           "von": "S03~talent-0.25",
-          "bis": "S05~out-3.05"
+          "bis": "S05~everything-2.75"
         },
         {
           "wer": "huhn",
@@ -581,7 +581,7 @@
     },
     {
       "id": "bank",
-      "von": "S05~out-3.05",
+      "von": "S05~everything-2.75",
       "ort": "park",
       "licht": "goldene_stunde",
       "figuren": {
@@ -598,7 +598,7 @@
           "lage": "flach",
           "bissen": 2,
           "groesse": 0.7,
-          "bis": "S05~out+0.05"
+          "bis": "S05~everything+0.35"
         },
         {
           "id": "buch2",
@@ -621,35 +621,35 @@
         {
           "typ": "countdown",
           "objekt": "finn",
-          "von": "S05~out-3",
-          "bis": "S05~everything+0.5",
+          "von": "S05~everything-2.7",
+          "bis": "S05~everything+0.9",
           "start": 3,
           "ende": 0
         },
         {
           "typ": "wuerfel_zerfall",
           "objekt": "pizza2",
-          "von": "S05~out"
+          "von": "S05~everything+0.3"
         }
       ],
       "aktionen": [
         {
           "wer": "finn",
           "was": "grosser_bissen",
-          "von": "S05~out-0.8",
+          "von": "S05~everything-0.5",
           "bis": "S06-0.3",
           "ausdruck": "bissbereit"
         },
         {
           "wer": "finn",
           "ausdruck": "enttaeuscht",
-          "von": "S05~out+0.25"
+          "von": "S05~everything+0.55"
         },
         {
           "wer": "finn",
           "was": "anschauen",
           "ziel": "kamera",
-          "von": "S05~out+0.45",
+          "von": "S05~everything+0.75",
           "bis": "S06-0.3"
         }
       ],
@@ -671,10 +671,10 @@
             "bewegung": "ranfahren",
             "staerke": 0.7
           },
-          "notiz": "großer Bissen – 00:01, 00:00 (genau auf „time ran out“), die Pizza zerfällt in bunte Würfel"
+          "notiz": "großer Bissen – 00:01, 00:00 (auf „everything just vanished“), die Pizza zerfällt in bunte Würfel"
         },
         {
-          "von": "S05~everything-0.1",
+          "von": "S05~everything+0.5",
           "kamera": {
             "preset": "gross",
             "ziel": "finn",
