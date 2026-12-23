@@ -5,12 +5,15 @@
 //
 // Buddy (Besetzung): { "koerper": "welpe", "fell": "#c98a3a", "ohren": "#5a3920", "halsbandfarbe": "rot" }
 // (alles andere sind schon die Standardwerte). Was er „in der Hand“ hält (Ball), trägt er im Maul.
+// Gezeichneter Buddy (Teile 2 und 3): dazu "gezeichnet": 1 – Bleistift-Umriss, Buntstift-Schraffur, leichtes
+// Papier-Leuchten und zitternde Trickfilm-Linien (013_zeichenstil.js); ohne „gezeichnet“ bleibt alles wie bisher.
 
 import { registriereKoerper } from '../registry.js';
 import { hex, hellig } from '../farben.js';
 import { kiste, zylinder, torus, material } from '../bau.js';
 import { quantisiereGesicht, gesichtsSchluessel } from '../gesicht.js';
 import { baueVierbeiner, vierbeinerMasse } from './tiere.js';
+import { zeichenStil, markiere } from './013_zeichenstil.js';
 
 const PI = Math.PI;
 
@@ -36,6 +39,9 @@ registriereKoerper({
     marke: FARBE('#f2c230', 'runde Hundemarke am Halsband (gold)'),
     augenfarbe: FARBE('#120c0a', 'Augen (schwarz)'),
     runde_augen: { typ: 'bool', standard: true, beschreibung: 'runde schwarze Kulleraugen mit Glanzpunkten (false = ovale Augen wie beim Hund)' },
+    gezeichnet: { typ: 'zahl', min: 0, max: 1, standard: 0, beschreibung: 'lebendige Zeichnung statt echtem Hund: 1 = deutlicher Bleistift-Umriss, Buntstift-Schraffur, leichtes Papier-Leuchten und zitternde Trickfilm-Linien (0.4 = nur angedeutet); 0 = echter Buddy' },
+    strich: FARBE('#2a2422', 'Farbe des Bleistift-Umrisses (nur mit „gezeichnet“)'),
+    zittern: { typ: 'zahl', min: 0, max: 1, standard: 0.5, beschreibung: 'wie sehr die gezeichneten Linien zittern (Trickfilm-Look, nur mit „gezeichnet“)' },
   },
   masse: (a) => vierbeinerMasse(WELPE, a),
   baue: (ctx, a) => baueWelpe(ctx, a),
@@ -80,9 +86,19 @@ function baueWelpe(ctx, a) {
     const rand = torus(0.052 * g, 0.006 * g, '#f2c230', { material: material(hellig(hex(a.marke, '#f2c230'), -0.2), { rau: 0.3, metall: 0.7 }) });
     rand.position.set(0, -0.105 * g, zMarke + 0.009 * g); kopfG.add(rand);
     for (const o of [band, oese, marke, rand]) o.castShadow = true;
+    markiere(band, 'halsband');
+    for (const o of [oese, marke, rand]) markiere(o, 'marke');
   }
 
-  // 4) Gesicht: Schlappohren bleiben schlapp (das Aufstellen bei Staunen/Freude nur gedämpft), Brauen warm braun,
+  // 4) gezeichneter Buddy (lebendige Zeichnung): Umriss, Schraffur, Leuchten – nur mit „gezeichnet“ > 0
+  const stil = (a.gezeichnet ?? 0) > 0.001
+    ? zeichenStil(THREE, fig, { staerke: a.gezeichnet, dicke: 0.0155 * g, strich: hex(a.strich, '#2a2422'), zittern: a.zittern ?? 0.5, leuchten: 0.7, seed: 7 })
+    : null;
+  // Halsband und Marke: Grundmaterial merken – „marke_leuchten“ tauscht es nur für ein Bild aus (jedes Bild zurück)
+  const glanzTeile = [];
+  fig.wurzel.traverse((x) => { if (x.isMesh && (x.userData.halsband || x.userData.marke) && !x.userData.umriss013) { x.userData.mat_basis = x.material; glanzTeile.push(x); } });
+
+  // 5) Gesicht: Schlappohren bleiben schlapp (das Aufstellen bei Staunen/Freude nur gedämpft), Brauen warm braun,
   //    runde schwarze Kulleraugen – über das gezeichnete Gesicht gemalt, mit demselben Cache-Schlüssel wie
   //    gesichtsEbene (das Bild bleibt eine reine Funktion des Ausdrucks)
   const ohren = kopfG.children.filter((o) => o.userData.seite != null);
@@ -95,6 +111,8 @@ function baueWelpe(ctx, a) {
   let letzter = '';
   fig.setzeGesicht = (P0, t) => {
     setzeGesicht(P0, t);
+    for (const x of glanzTeile) x.material = x.userData.mat_basis;
+    if (stil) stil.aktualisiere(t);
     for (const og of ohren) { og.rotation.z *= 0.45; og.rotation.x = Math.min(og.rotation.x, 0.04) + 0.04 * Math.sin(t * 2.7 + og.userData.seite); }
     if (!x) return;
     const P = quantisiereGesicht(P0);
