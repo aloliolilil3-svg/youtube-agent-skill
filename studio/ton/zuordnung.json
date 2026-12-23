@@ -119,7 +119,8 @@
     "oeffnen": [
       {"wenn": {"requisit_typ": ["auspack_geschenk", "geschenk"]}, "geraeusch": "papier", "staerke": 0.5, "spielraum": 0.6, "vorrang": 1, "hinweis": "Geschenk packt sich aus (011)"},
       {"wenn": {"requisit_typ": ["roter_brief"]}, "geraeusch": "papier", "staerke": 0.5, "spielraum": 0.4, "vorrang": 1, "hinweis": "der rote Brief der Götter geht auf (081)"},
-      {"wenn": {"requisit_typ": {"nicht": ["auspack_geschenk", "geschenk", "roter_brief", "goetterhand"]}}, "geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2, "hinweis": "die Götterhand wechselt die Haltung ohne Geräusch (das Licht dazu klingt)"}
+      {"wenn": {"requisit_typ": ["waldbaum"]}, "geraeusch": "plopp", "staerke": 0.4, "spielraum": 0.3, "hinweis": "ein Baum wächst federnd aus dem Boden (081 Teil 2)"},
+      {"wenn": {"requisit_typ": {"nicht": ["auspack_geschenk", "geschenk", "roter_brief", "goetterhand", "waldbaum"]}}, "geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2, "hinweis": "die Götterhand wechselt die Haltung ohne Geräusch (das Licht dazu klingt)"}
     ],
     "platsch": {"geraeusch": "platsch", "staerke": 0.6},
     "puff": [
@@ -182,6 +183,7 @@
       {"wenn": {"art": "fallen"}, "geraeusch": "fallen", "staerke": 0.45},
       {"wenn": {"art": "landen"}, "geraeusch": "plumps", "staerke": 0.6, "zeit": "param:aufprall", "hinweis": "kracht ins Gras – beim Aufschlag"}
     ],
+    "baum_faellt": {"geraeusch": "schockwelle", "staerke": 0.6, "zeit": "param:aufprall", "hinweis": "ein gefällter Baum kracht ins Gras – beim Aufschlag (081 Teil 2)"},
     "fluch_bricht": {"geraeusch": "magie", "staerke": 0.6, "spielraum": 0.3, "vorrang": 1, "hinweis": "warmer Goldwirbel löst den Zauber"},
     "goldstaub": {"geraeusch": "glitzer", "staerke": 0.35, "spielraum": 0.8},
     "regen_steht": null,
@@ -259,6 +261,7 @@
     "anime_schlag": {"geraeusch": "knall", "staerke": 0.55, "zeit": "anteil:0.4", "vorrang": 1},
     "anime_drehschlag": {"geraeusch": "wusch", "staerke": 0.5},
     "anime_stampfen": {"geraeusch": "plumps", "staerke": 0.6, "zeit": "anteil:0.8"},
+    "faust_heben": {"geraeusch": "wusch", "staerke": 0.35, "zeit": "plus:0.1", "hinweis": "Faust schnell hoch über den Kopf (081 Teil 2)"},
     "anime_aufladen": {"geraeusch": "aufladen", "staerke": 0.55},
     "anime_ausholen": {"geraeusch": "wusch", "staerke": 0.3, "zeit": "anteil:0.3"},
     "anime_siegerpose": {"geraeusch": "tada", "staerke": 0.5, "vorrang": 1},
@@ -289,7 +292,8 @@
       "sofort_weg", "sofort_da", "rueckwaerts_zu", "zeitung_hoch", "anime_kampfstellung", "anime_faustgruss",
       "anime_keuchen", "altersstufe", "erstarren", "fluestern", "rutschen_zu", "zeichnen", "panikarme",
       "grosser_bissen", "traene_kullert", "im_arm_halten", "welpenfreude",
-      "mitgezogen_zu", "am_aermel_gezogen", "arme_ausbreiten", "abschlecken", "stemmen", "gegenstemmen", "stupsen"
+      "mitgezogen_zu", "am_aermel_gezogen", "arme_ausbreiten", "abschlecken", "stemmen", "gegenstemmen", "stupsen",
+      "hand_oeffnen", "faust_an_brust", "offene_haende", "ueber_kopf_tragen"
     ]
   },
   "uebergaenge": {

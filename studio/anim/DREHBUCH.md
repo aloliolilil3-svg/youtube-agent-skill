@@ -386,6 +386,10 @@ Steht die Pointe als Text im Bild, sollte die Kamera ihn groß zeigen (`detail` 
 | `flattern` | Flügel bzw. Arme schlagen, hebt leicht ab | `abheben` |
 | `schnappen`, `bellen`, `schnueffeln` | Tier-Gesten (gehen auch bei Menschen: rufen, schnuppern) | `ziel`, `anzahl` |
 | `treiben` | nur die Schwebe-Haltung (für Figuren, die schon in der Luft sind) | `taumeln` |
+| `offene_haende` | lässt die Fäuste sinken, beide Hände offen nach vorn (friedlich) | `weite` |
+| `ueber_kopf_tragen` | trägt etwas Langes hoch über dem Kopf, Beine frei – mit `gehen_zu` (Riesensäge mit `"an": "max.haende"`) | – |
+| `faust_an_brust` / `faust_heben` | Faust schützend vor der Brust / schnell hoch über den Kopf; beim Riesen (`anime_grollo`) mit `glut` Licht zwischen den Fingern | `hand`, `glut` |
+| `hand_oeffnen` | Riese (`anime_grollo`): Arm nach vorn unten, Handfläche nach oben, die Säulen-Faust öffnet sich langsam (was darin liegt, als freies Requisit auf die Handfläche legen) | `neigung`, `warten`, `oeffnen`, `start` |
 
 **Weitere Zustände:**
 
@@ -504,6 +508,7 @@ Schnitt abgeschnitten (Warnung beim Prüfen) – dann `"bis": "S05"` auf den Beg
 | `bewegen`, `oeffnen`, `schweben` | Requisiten fahren, öffnen sich, schweben (Abschnitt 9a) |
 | `leine` | Leine von einer Hand (`an`: `"oma.hand_rechts"`) zu einem Tier/Möbel-Haustier (`zu`), hängt durch und folgt beiden |
 | `lichtstrahl` | weicher Lichtstrahl vom Himmel auf einen Punkt (`an`/`pos`): wächst von oben herab (`aufbau`), Staub im Licht, Lichtfleck am Boden – `farbe` (rot `"#e0403a"` für den Brief der Götter), `radius`; `"boden": false` endet er in der Luft (z. B. an einem schwebenden Brief) |
+| `baum_faellt` | ein Requisit `waldbaum` wird gefällt: neigt sich, kippt immer schneller um den Stumpf (`fallrichtung` des Baums) und kracht nach `aufprall` Sekunden ins Gras – Staub/Ton beim Aufschlag selbst dazulegen |
 
 ---
 
@@ -536,7 +541,8 @@ Drei Effekte verändern ein **vorhandenes Requisit** der Szene (Parameter `requi
 - Öffnen können: `kuehlschrank`, `toaster` (Toast springt), `schrank`, `waschmaschine`, `tiefkuehltruhe`
   (Glasdeckel gleitet), `karton`, `schatztruhe`, `aufzugtuer`, `roter_brief` (Klappe mit Siegel schwingt nach
   hinten, die Karte mit `text` gleitet heraus). Den Grundzustand setzt der Parameter `offen`. Die `goetterhand`
-  wechselt mit `oeffnen` von `haltung` zu `haltung2` (z. B. `offen` → `formen`; Grundzustand: `wechsel`).
+  wechselt mit `oeffnen` von `haltung` zu `haltung2` (z. B. `offen` → `formen`; Grundzustand: `wechsel`). Ein
+  `waldbaum` mit `"wuchs": 0` wächst mit `oeffnen` federnd aus dem Boden (der Wald wächst nach, gestaffelt).
 - Mehrere Bewegungen desselben Requisits nacheinander: in zeitlicher Reihenfolge eintragen – die zweite
   startet dort, wo die erste aufgehört hat.
 - **Die Kamera folgt einem bewegten Requisit nicht** (sie wird vor den Effekten berechnet): auf die

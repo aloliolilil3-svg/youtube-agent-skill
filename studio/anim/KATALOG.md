@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 24 · Requisit: 98 · Effekt: 53 · Aktion: 135 · Ausdruck: 62 · Frisur: 26 · Accessoire: 51 · Motiv: 25 · Körper: 16 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 15 · Übergang: 5
+Stand: Ort: 24 · Requisit: 101 · Effekt: 54 · Aktion: 140 · Ausdruck: 62 · Frisur: 26 · Accessoire: 51 · Motiv: 25 · Körper: 16 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 15 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1350,6 +1350,18 @@ Kleines rundes Auto. · Größe ≈ 3.8 m · Halten: mit beiden Händen · Alias
 |---|---|---|---|
 | `farbe` | Farbe | `#d64545` |  |
 
+### `baeumchen`
+
+Winzige Klötzchen-Zeder (Stufen aus Würfeln) mit braunem Wurzelballen, die von innen grün leuchtet – der letzte kleine Baum, den jemand beschützt (in einer Hand, auf dem Boden eingepflanzt). · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `setzling`, `mini_zeder`, `letzter_baum`, `sapling`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0.1, ≤ 3) | `0.5` | Höhe mit Wurzelballen (m) |
+| `farbe` | Farbe | `#2f8f3e` | Nadelgrün |
+| `glut` | Farbe | `#8dff7a` | Farbe des Leuchtens |
+| `leuchten` | Zahl (≥ 0, ≤ 4) | `1` | wie stark es von innen leuchtet (0 = gar nicht) |
+| `erde` | true/false | `true` | Wurzelballen (false = steckt im Boden) |
+
 ### `ballon`
 
 Luftballon an einer Schnur, schwingt leicht. · Größe ≈ 1.3 m · Halten: mit einer Hand · Aliase: `luftballon`, `balloon`
@@ -1885,6 +1897,18 @@ Riesiges Salami-Pizzastück (≈ 1 m): dicker Rand, Käse mit Tropfen, Salamisch
 | `salami` | ganze Zahl (≥ 0, ≤ 8) | `6` | Anzahl Salamischeiben |
 | `neigung` | Zahl (≥ -60, ≤ 60) | `12` | aufrecht: so viele Grad nach hinten gekippt |
 
+### `riesensaege`
+
+Riesige Zwei-Mann-Säge: langes, unten bauchiges Stahlblatt mit Zähnen und je einem roten Holzgriff an den Enden (läuft entlang x); „saegen“ = Sägezüge hin und her (0 = still – zum Tragen über dem Kopf mit "an": "max.haende", die Unterkante liegt dann auf den Händen). · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `saege`, `zwei_mann_saege`, `giant_saw`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laenge` | Zahl (≥ 1.5, ≤ 12) | `6` | Länge des Blatts (m) |
+| `farbe` | Farbe | `#c9ced6` | Stahl |
+| `griffe` | Farbe | `#c0392b` | Holzgriffe |
+| `saegen` | Zahl (≥ 0, ≤ 4) | `0` | Sägezüge pro Sekunde (0 = still) |
+| `hub` | Zahl (≥ 0.05, ≤ 2) | `0.45` | Weg eines Sägezugs zu jeder Seite (m) |
+
 ### `roboter`
 
 Klötzchen-Roboter mit leuchtenden Augen (≈ 1.2 m; kleiner über „groesse“). · Größe ≈ 1.25 m · Halten: mit beiden Händen · Aliase: `robot`
@@ -2242,6 +2266,21 @@ Vermisst-Plakat (0.42 × 0.59 m, Ursprung unten Mitte, Vorderseite +Z): großes 
 | `schraeg` | Zahl (≥ -30, ≤ 30) | `0` | leicht schief aufgehängt (Grad) |
 | `papier` | Farbe | `#fffdf4` | Papierfarbe |
 
+### `waldbaum`
+
+Eckiger Waldbaum wie im Ort „wald“ (Zeder aus Stufen-Kegeln oder Laubbaum mit Rindenstamm): wird mit dem Effekt „baum_faellt“ gefällt (kippt um den Stumpf in seine „fallrichtung“ und kracht ins Gras) oder wächst mit „oeffnen“ nach (von „wuchs“ mit Überschwingen auf volle Größe). · Größe ≈ 6.5 m · Halten: mit beiden Händen · Aliase: `faellbaum`, `zeder`, `nachwachsender_baum`, `forest_tree`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `zeder` \\| `laub` | `zeder` | Zeder (drei, vier Stufen-Kegel) oder Laubbaum (Kronen-Kugeln) |
+| `hoehe` | Zahl (≥ 1.5, ≤ 16) | `6.5` | Höhe bis zur Spitze (m) |
+| `wuchs` | Zahl (≥ 0, ≤ 1) | `1` | Grundzustand der Größe (0 = noch nicht da, 1 = ausgewachsen); der Effekt „oeffnen“ lässt ihn auf volle Größe wachsen (federt nach) |
+| `gefaellt` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = steht, 1 = liegt gefällt neben seinem Stumpf |
+| `fallrichtung` | Grad | `90` | wohin er fällt (Grad im Requisit: 0 = nach vorn/+Z, 90 = nach +X, −90 = nach −X) |
+| `stumpf` | Zahl (≥ 0.15, ≤ 1.5) | `0.45` | Höhe der Schnittstelle über dem Boden (m) – der Stumpf bleibt stehen |
+| `farbe` | Farbe | `#2f7a3b` | Nadeln/Laub |
+| `stamm` | Farbe | `#6b4426` | Rinde |
+
 ### `waschmaschine`
 
 Waschmaschine mit Bullauge (Tür öffnet mit „oeffnen“). · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `washing_machine`
@@ -2311,6 +2350,7 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `ast_faellt` | Bewegt den schweren Ast eines „baum_mit_ast“: „knacken“ (Ruck, Bruchstelle, Blätter), „fallen“ (reißt ab, fällt bis „ziel_hoehe“ und friert bei „bis“ ein) und „landen“ (kracht ins Gras, Staub und Blätter) – je ein Eintrag, nacheinander. | 0.5 s | nein (um die Kamera) | `ast_bricht`, `ast_abbrechen`, `branch_fall` |
 | `atembild` | Atemwolke strömt aus dem Mund einer Figur ("an": "pia.gesicht") und formt sich zu einem weißen Wolkenbild (Herz, Stern, Tanne, Schneemann, Mond, Fisch, Katze, Wolkenberge, Riesenwolke), das zur Kamera schaut, aufsteigt und funkeln oder schneien kann; dazu „woelkchen“ und „dampf“. | 3 s | ja (`an`/`pos`) | `atemwolke`, `hauchbild`, `wolkenbild` |
 | `atemstrahl` | Dicker Strom aus Atemwolke: quillt aus dem Mund einer Figur ("an": "jori.gesicht") in einem Bogen bis zu einem Punkt in der Welt ("ziel") und wird dabei immer dicker – für „alles kommt auf einmal heraus“. | 2.5 s | ja (`an`/`pos`) | `atemstrom`, `hauchstrahl` |
+| `baum_faellt` | Fällt ein Requisit „waldbaum“: neigt sich erst langsam (knackt), kippt dann immer schneller um den Stumpf in seine „fallrichtung“, kracht nach „aufprall“ Sekunden ins Gras, federt einmal nach und bleibt liegen (Staub und Ton beim Aufschlag als eigene Effekte dazulegen). | 1.6 s | nein (um die Kamera) | `baum_faellen`, `umstuerzen`, `tree_fall`, `timber` |
 | `bewegen` | Bewegt ein Requisit zwischen „von“ und „bis“ an einen Zielpunkt – fahren (Räder drehen sich), rollen, hüpfen, im Bogen fliegen; danach bleibt es dort. | 2 s | nein (um die Kamera) | `fahren`, `fahrt`, `rollen`, `requisit_bewegen` |
 | `bild_entsteht` | Ein Bild entsteht Strich für Strich auf einem „skizzenbuch“ („requisit“ – andere Requisiten bleiben unverändert): erst die Umrisse, dann das Ausmalen – zwischen „von“ und „bis“ vom Fortschritt „von_fortschritt“ zu „bis_fortschritt“; danach bleibt es so (mehrere nacheinander in zeitlicher Reihenfolge eintragen). | 2 s | nein (um die Kamera) | `zeichnung_entsteht`, `strich_fuer_strich` |
 | `blaettern` | Blättert eine Seite eines „skizzenbuch“ um („requisit“): das Blatt mit dem bisherigen Bild hebt sich an der Ecke, dreht sich um die Spirale nach links und bleibt dort liegen – darunter erscheint das nächste Bild („zeichnung“, „fortschritt“). Mehrere nacheinander (in zeitlicher Reihenfolge eintragen) = Seite für Seite; andere Requisiten bleiben unverändert. | 0.55 s | nein (um die Kamera) | `umblaettern`, `seite_umblaettern`, `page_flip` |
@@ -2508,6 +2548,15 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `kamera_abstand` | Zahl (≥ 0, ≤ 20) | `1` | Wölkchen näher an der Kamera als so viele Meter werden ausgeblendet |
 | `variante` | ganze Zahl (≥ 0, ≤ 9999) | `0` | andere Anordnung der Wölkchen |
 
+**`baum_faellt`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits „waldbaum“ dieser Szene |
+| `aufprall` | Zahl (≥ 0.2, ≤ 6) | `1.2` | Sekunden nach „von“ bis zum Aufschlag im Gras (der Rest der Dauer ist Nachfedern) |
+| `federn` | Zahl (≥ 0, ≤ 20) | `6` | so viele Grad hüpft die Krone nach dem Aufschlag wieder hoch |
+| `knacken` | Zahl (≥ 0, ≤ 0.6) | `0.3` | Anteil der Fallzeit, in dem er sich erst nur ein wenig neigt (zögerndes Knacken) |
+
 **`bewegen`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2568,6 +2617,7 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `deckkraft` | Zahl (≥ 0, ≤ 1) | `0.82` | Deckkraft der Pille |
 | `warnen_ab` | ganze Zahl (≥ 0, ≤ 5999) | `3` | ab dieser Zahl hüpft und glüht er stärker |
 | `blinken` | true/false | `true` | am Ende („ende“ erreicht) blinken |
+| `einblenden` | true/false | `true` | ploppt bei „von“ auf (false = ist sofort ganz da, z. B. im ersten Bild eines Folgeteils) |
 
 **`feuerwerk`** – Parameter
 
@@ -3174,6 +3224,27 @@ Springt hoch und fängt etwas in der Luft – Tiere schnappen mit dem Maul (Vord
 | `apex` | Zahl (≥ 0.25, ≤ 2) | `0.42` | Sekunden bis zum höchsten Punkt (dort wird gefangen) |
 | `ziel` | Ziel |  | wohin geschaut wird (Ball, Werfer) |
 
+#### `faust_an_brust`
+
+Hält eine Faust schützend vor die Brust (etwas Kostbares darin), Schultern leicht eingezogen, Kopf etwas gesenkt – beliebig lang (Riese mit dem letzten Bäumchen). · Standarddauer 3 s · Aliase: `faust_schuetzen`, `an_die_brust`, `hug_fist`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `innen` | Zahl (≥ 0, ≤ 60) | `34` | Grad, die der Arm zur Körpermitte zeigt |
+| `hoch` | Zahl (≥ 30, ≤ 120) | `64` | Grad, die der Arm vom Hängen nach vorn oben schwingt |
+| `glut` | Zahl (≥ 0, ≤ 1) | `0` | Riese: in der Faust leuchtet etwas (Licht zwischen den Fingern, Farbe „leuchten“ des Körpers; 0 = nichts) |
+
+#### `faust_heben`
+
+Reißt eine Faust schnell hoch über den Kopf und hält sie dort (außer Reichweite), lehnt sich dabei leicht zurück, der Kopf schaut hinauf; zittert ein wenig (beliebig lang). · Standarddauer 2 s · Aliase: `faust_hoch`, `arm_hochreissen`, `raise_fist`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `zittern` | Zahl (≥ 0, ≤ 1) | `0.3` | Zittern vor Anspannung |
+| `glut` | Zahl (≥ 0, ≤ 1) | `0` | Riese: in der Faust leuchtet etwas (wie bei „faust_an_brust“) |
+
 #### `flattern`
 
 Schlägt mit den Flügeln bzw. Armen (Vogel, Ente – oder ein Kind, das fliegen will), hebt dabei leicht ab. · Standarddauer 1.6 s · Aliase: `flap`, `fluegelschlagen`
@@ -3244,6 +3315,22 @@ Will kräftig abbeißen: führt das mit beiden Händen Gehaltene (vorher „halt
 Hebt beide Hände (ergeben, „Hilfe!“, „Hurra!“). · Standarddauer 1.5 s · Aliase: `hands_up`
 
 _keine Parameter_
+
+#### `hand_oeffnen`
+
+Riese (Körper „anime_grollo“): streckt den Arm langsam nach vorn unten, Handfläche nach oben, und öffnet dann langsam die Faust – zeigt, was darin liegt (das Requisit dafür frei an die Stelle der Handfläche legen); mit "arm": "bleibt" öffnet sich nur die Hand. Bleibt offen, bis die Geste endet. · Standarddauer 3 s · Aliase: `faust_oeffnen`, `hand_aufmachen`, `open_hand`, `zeigen_was_drin_ist`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `arm` | `vorn` \\| `bleibt` | `vorn` | vorn = Arm nach vorn unten (anbieten), bleibt = nur die Hand öffnet sich |
+| `neigung` | Zahl (≥ -30, ≤ 80) | `35` | Grad unter der Waagrechten (Arm vorn) |
+| `innen` | Zahl (≥ -40, ≤ 40) | `8` | Grad, die der Arm zur Körpermitte zeigt |
+| `start` | Zahl (≥ 0, ≤ 1) | `0` | wie offen die Hand am Anfang ist (1 = schon offen, z. B. nach einem Schnitt) |
+| `warten` | Zahl (≥ 0, ≤ 5) | `0.5` | Sekunden, bevor sich die Finger zu öffnen beginnen |
+| `oeffnen` | Zahl (≥ 0.1, ≤ 6) | `1.4` | so lange öffnen sich die Finger (s) |
+| `beugen` | Zahl (≥ 0, ≤ 0.6) | `0.18` | Oberkörper beugt sich zur Hand vor (Radiant) |
+| `glut` | Zahl (≥ 0, ≤ 1) | `0` | Licht in der Faust (wie bei „faust_an_brust“), verblasst, während sie sich öffnet |
 
 #### `hopsen`
 
@@ -3394,6 +3481,14 @@ Nickt zwei-, dreimal (ja). · Standarddauer 1.2 s · wird zur Haltung addiert ·
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
+
+#### `offene_haende`
+
+Lässt die Fäuste langsam sinken und streckt beide Hände offen schräg nach vorn unten, etwas auseinander (friedlich: „ich tue dir nichts“) – beliebig lang. · Standarddauer 2 s · Aliase: `haende_oeffnen`, `friedlich`, `open_palms`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `weite` | Zahl (≥ 0, ≤ 1) | `0.5` | wie weit die Hände auseinander gehen |
 
 #### `panikarme`
 
@@ -3596,6 +3691,12 @@ Trinkt: Hand (mit Becher/Flasche) zum Mund, Kopf in den Nacken. · Standarddauer
 |---|---|---|---|
 | `ziel` | Ziel |  | die Tür (schaut hin) |
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `ueber_kopf_tragen`
+
+Trägt etwas Großes hoch über dem Kopf: beide Arme senkrecht nach oben und etwas gestreckt (die Hände liegen knapp über dem Kopf wie bei „stemmen“), Beine bleiben frei – zusammen mit „gehen_zu“ (z. B. die Riesensäge mit "an": "max.haende" davontragen). · Standarddauer 3 s · Aliase: `hoch_tragen`, `carry_overhead`
+
+_keine Parameter_
 
 #### `uhr_druecken`
 
@@ -3930,7 +4031,7 @@ Geht auf die Knie (mit „fallen“: lässt sich auf die Knie fallen, federt nac
 | `art` | `aufrecht` \\| `fersensitz` | `aufrecht` | aufrecht knien oder auf den Fersen sitzen |
 | `fallen` | true/false | `false` | lässt sich schnell auf die Knie fallen (vor Freude/Verzweiflung), federt kurz nach |
 | `aufstehen` | true/false | `true` | steht in den letzten 0.45 s wieder auf (false: bleibt bis zum Ende knien – dann „bis“ ans Szenenende legen) |
-| `runter` | Zahl (≥ 0.1, ≤ 2) | `0.45` | Sekunden, bis er unten ist (mit „fallen“ höchstens 0.25) |
+| `runter` | Zahl (≥ 0, ≤ 2) | `0.45` | Sekunden, bis er unten ist (mit „fallen“ höchstens 0.25; 0 = kniet schon ab „von“, z. B. im ersten Bild eines Folgeteils) |
 
 #### `landen`
 
