@@ -3,7 +3,7 @@
  "titel": "Jack Can Stop Time – But It Makes Him Older",
  "geschichte": "en/012-zauberuhr",
  "zufall": 1212,
- "notizen": "Englische Fassung von 012 (Wunsch des Besitzers 20.12.2026: alle Videos auf Englisch, gefühlvolle KI-Stimme). Gleiche 27 Sätze in gleicher Reihenfolge wie die deutsche Geschichte – die Satz-Anker gelten weiter, Wort-Anker auf die englischen Wörter. Schrift im Bild englisch: CLOCKS (Ladenschild), CLOCKMAKER (Werkstatt), EMERGENCIES ONLY (Gravur im Deckel), DUCK POND (Parkschild); ECKHAUSEN auf dem Zifferblatt ist ein Name. Figuren wie im deutschen Drehbuch: Jack (gelber Kapuzenpulli, schwarze Hose, eigene braune Strubbelfrisur), Emma (lila Kapuzenpulli mit Herz, braune Zöpfe), der Uhrmacher (langer brauner Mantel, Weste, Brille, Kinnbart). Die Uhr hält Jack immer in der linken Hand (der Stock des alten Jack ist rechts). Altern kinderfreundlich: graue Strähne (S09), grauer Bart (S11), uralter Opa mit Stock (S17–S24), nie gruselig. Licht draußen „regenwetter“ (012_licht.js): grauer Regentag, aber Hautfarben und Jacks gelber Pulli bleiben farbig (bei „sturm“ wurden Gesichter grau und der Pulli oliv). Umarmung S22 mit „kuscheln“ (012_kuscheln.js): Emmas Gesicht zur Kamera. Keine Musik im Film – eigene Geräusche (X1), Ticken im Takt der Uhr über 012-zauberuhr.toene.json. Gebaut aus der Vorlage filme/012/en/werkzeug/vorlage.json (Werte \"@Anker\" = Filmsekunden aus den Satzzeiten). Absolute Sekunden (aus den Satz-Ankern der Stimme berechnet – nach einer neuen Stimme neu berechnen): Szene 2: requisiten[1].stopp = S06+0.05 → 12.344; Szene 2: requisiten[1].weiter = S09+0.05 → 18.356; Szene 2: effekte[0].stopp = S06+0.05 → 12.344; Szene 2: effekte[0].weiter = S09+0.05 → 18.356; Szene 4: requisiten[0].stopp = S15 → 31.523; Szene 4: requisiten[0].weiter = S18 → 39.316; Szene 4: effekte[1].weiter = S18 → 39.316.",
+ "notizen": "Englische Fassung von 012 (Wunsch des Besitzers 20.12.2026: alle Videos auf Englisch, gefühlvolle KI-Stimme). Gleiche 27 Sätze in gleicher Reihenfolge wie die deutsche Geschichte – die Satz-Anker gelten weiter, Wort-Anker auf die englischen Wörter. Schrift im Bild englisch: CLOCKS (Ladenschild), CLOCKMAKER (Werkstatt), EMERGENCIES ONLY (Gravur im Deckel), DUCK POND (Parkschild); ECKHAUSEN auf dem Zifferblatt ist ein Name. Figuren wie im deutschen Drehbuch: Jack (gelber Kapuzenpulli, schwarze Hose, eigene braune Strubbelfrisur), Emma (lila Kapuzenpulli mit Herz, braune Zöpfe), der Uhrmacher (langer brauner Mantel, Weste, Brille, Kinnbart). Die Uhr hält Jack immer in der linken Hand (der Stock des alten Jack ist rechts). Altern kinderfreundlich: graue Strähne (S09), grauer Bart (S11), uralter Opa mit Stock (S17–S24), nie gruselig. Licht draußen „regenwetter“ (012_licht.js): grauer Regentag, aber Hautfarben und Jacks gelber Pulli bleiben farbig (bei „sturm“ wurden Gesichter grau und der Pulli oliv). Umarmung S22 mit „kuscheln“ (012_kuscheln.js): Emmas Gesicht zur Kamera. Keine Musik im Film – eigene Geräusche (X1), Ticken im Takt der Uhr über 012-zauberuhr.toene.json. Gebaut aus der Vorlage filme/012/en/werkzeug/vorlage.json (Werte \"@Anker\" = Filmsekunden aus den Satzzeiten). Absolute Sekunden (aus den Satz-Ankern der Stimme berechnet – nach einer neuen Stimme neu berechnen): Szene 2: requisiten[1].stopp = S06+0.05 → 10.255; Szene 2: requisiten[1].weiter = S09+0.05 → 15.905; Szene 2: effekte[0].stopp = S06+0.05 → 10.255; Szene 2: effekte[0].weiter = S09+0.05 → 15.905; Szene 4: requisiten[0].stopp = S15 → 30.046; Szene 4: requisiten[0].weiter = S18 → 37.139; Szene 4: effekte[1].weiter = S18 → 37.139.",
  "figuren": {
   "jack": {
    "name": "Jack",
@@ -436,8 +436,8 @@
      "breite": 16,
      "tiefe": 2,
      "anzahl": 9,
-     "stopp": 12.344,
-     "weiter": 18.356
+     "stopp": 10.255,
+     "weiter": 15.905
     },
     {
      "id": "schild1",
@@ -545,8 +545,8 @@
      "typ": "regen_steht",
      "von": "S05-0.05",
      "bis": "S10-0.05",
-     "stopp": 12.344,
-     "weiter": 18.356,
+     "stopp": 10.255,
+     "weiter": 15.905,
      "an": "jack",
      "groesse": 2,
      "farbe": "#d6ecff",
@@ -987,8 +987,8 @@
       0,
       6.5
      ],
-     "stopp": 31.523,
-     "weiter": 39.316,
+     "stopp": 30.046,
+     "weiter": 37.139,
      "wind": 0.9
     },
     {
@@ -1396,7 +1396,7 @@
      "art": "fallen",
      "von": "S15-0.45",
      "bis": "S15",
-     "weiter": 39.316,
+     "weiter": 37.139,
      "ziel_hoehe": 1.62
     },
     {
