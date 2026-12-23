@@ -26,7 +26,7 @@
    "licht": "tag",
    "figuren": {
     "kappa": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "entschlossen"},
-    "sam": {"pos": [0.08, 0, 5.0], "richtung": 3, "ausdruck": "neutral", "blick": "kamera"},
+    "sam": {"pos": [0.1, 0, 5.5], "richtung": 3, "ausdruck": "neutral", "blick": "kamera"},
     "gus": {"pos": [1.35, 0, 3.2], "richtung": 240, "ausdruck": "baff"}
    },
    "requisiten": [
@@ -46,7 +46,7 @@
     {"typ": "platsch", "pos": [0, 0.1, -2.6], "von": 0.5, "bis": "S01~never-0.05", "anzahl": 160, "staerke": 2.4}
    ],
    "einstellungen": [
-    {"kamera": {"pos": [1.15, 0.7, 8.0], "blick": [-0.1, 1.42, 1.25], "fov": 58, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [1.2, 0.7, 8.5], "blick": [-0.1, 1.44, 1.25], "fov": 57, "bewegung": "leicht_ran"}},
     {"kamera": {"pos": [0.35, 2.55, 4.9], "blick": [0, 2.45, 1.3], "fov": 40, "bewegung": "schnell_ran"}, "von": "S01~never-0.05"}
    ]
   },
@@ -603,7 +603,7 @@
    ],
    "einstellungen": [
     {"kamera": {"pos": [0.35, 2.1, 6.9], "blick": [0, 2.5, 1.3], "fov": 44, "bewegung": "leicht_ran"}},
-    {"kamera": {"pos": [0.3, 1.6, 8.4], "blick": [0, 1.9, 1.3], "fov": 48, "bewegung": "ranfahren"}, "von": "S23-0.05"}
+    {"kamera": {"pos": [0.3, 1.6, 8.4], "blick": [0, 1.7, 1.3], "fov": 48, "bewegung": "leicht_ran"}, "von": "S23-0.05"}
    ],
    "von": "S22-0.05"
   },

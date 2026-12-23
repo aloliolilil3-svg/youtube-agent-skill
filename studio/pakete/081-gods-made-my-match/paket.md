@@ -745,6 +745,17 @@ E04, E10 und E29 (höchstens 3,5 s).
 | 4 | Baum fällt | Effekt | S | Baum kippt um den Fuß (90° in 0,8 s), Staub beim Aufprall | Säge im Stamm, Schnitt auf den erlöschenden Mantel |
 | 5 | Wald wächst nach | Effekt | S | Bäume wachsen in 1–2 s aus dem Boden (Größe 0 → 1 mit Überschwingen), gestaffelt | `bewegen` von unten herauf + grüner `puff` |
 
+**Stand 23.12. (Film Teil 2 fertig):** alle fünf gebaut, ohne Ersatz – `requisiten/081_wald.js` (`waldbaum`: fällt mit
+dem Effekt `baum_faellt` aus `effekte/081_wald.js`, wächst mit `oeffnen` federnd nach; `baeumchen`; `riesensaege`),
+`figuren-extra/anime_grollo_hand.js` (Grollos Säulen-Faust öffnet sich zu einer Hand mit Fingern; Licht in der fast
+geschlossenen Faust = Hinweis) und `aktionen/081_teil2.js` (`hand_oeffnen`, `faust_an_brust`, `faust_heben`,
+`offene_haende`, `ueber_kopf_tragen`). Drehbuch `studio/drehbuecher/en/081-gods-made-my-match-2.json` (gebaut mit
+`filme/081/2/werkzeug/baue.py`), Ton `…-2.toene.json`. Abweichungen vom Plan 18.4, damit jedes Bild im Hochformat
+liest: E03 = dieselbe Einstellung wie der Hook, nur mit Fern (ohne Götterhände); die sieben Mäntel als Lichtsäulen wie
+in Teil 1; der Stier in der Straße `groesse` 1.5 (mit 2 passt er nicht ins Bild); Stier-Szenen aus Sicht des Riesen
+(vorn die Kinder, dahinter der Stier) statt von der Seite; Leute fliehen erst in E18; Schluss: der Riese wirft Max einen
+Riesen-Wasserball zu (der fliegende Bus verdeckte im Hochformat den Riesen).
+
 ### 18.7 Überlieferung (Ü), eigene Änderungen (E), Respekt, Vorbild-Check
 
 | Ü – Gilgamesch-Epos und sumerische Fassung | E – unsere Geschichte |
@@ -781,5 +792,6 @@ E04, E10 und E29 (höchstens 3,5 s).
   „Ähnliches Video“ = Teil 2. Vorschaubild, „Für Kinder“ und KI-Frage wie Teil 1 (Abschnitt 12).
 - **Prüfung:** Hook 6 Silben bei 0,0 s ✓ · Ereignis bis Sekunde 8 (Riese bei 4,2 s) ✓ · Frage bis 25 % (Mäntel gehen
   aus, 12–16 s) ✓ · Hinweis in Bild und Text (S07) ✓ · Enthüllung bei 70 % ✓ · Auflösung und Pointe ≤ 5 Wörter ✓ ·
-  Stimme 56,8 s (≤ 58 s) ✓ · Video 58,9 s (≤ 59 s) ✓ · Namen richtig ✓ · kein Kampf, kein Tod ✓. Offen: Bauteile
-  18.6, Drehbuch, Kontaktbogen mit Untertitel-Band 54–63 %.
+  Stimme 56,8 s (≤ 58 s) ✓ · Video 58,9 s (≤ 59 s) ✓ · Namen richtig ✓ · kein Kampf, kein Tod ✓. Film fertig 23.12.:
+  `filme/081/2/081-2-en.mp4` – 1080 × 1920, 30 fps, 58,97 s, −13,1 LUFS, Spitze −1,4 dBTP, 39 eigene Geräusche + 4
+  Teppiche, keine Musik, 0,9 s Stille im Halt; Kontaktbogen mit Untertitel-Band `filme/081/2/pruefung/final_mitte.jpg`.

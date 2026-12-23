@@ -1,5 +1,5 @@
 {
-  "notiz": "Teil 3 (Finale): Funkeln, wenn hinter dem Schilf gezeichnet wird; wackliges Boing, wenn der fremde Buddy Finns Ärmel packt; Ticken genau mit dem Zähler „Three… two… one!“ (Tick 00:03, Tack in der Wortlücke, Tick 00:01, Tack 00:00 in der Pause), Plopp und Glitzer, wenn er in Würfel zerplatzt; Blitz in die Erinnerung ans Riesenhuhn und Gackern in der Pause; ein helles Pling für den echten Buddy (Pause nach „Buddy!“), Herz-Blubb in den Armen; weicher Schimmer in die Rückblicke (Weißblenden), Papierrascheln beim Umblättern, Pling für Finns Glühbirne bei der Wendung; Comic-Rennen und Gackern, als das Riesenhuhn vor Buddy flieht; Plopp, wenn ein krakeliger Buddy aus dem Block springt, Trippeln, wenn er losflitzt; am Steg Ticken (00:01), Plopp genau auf „vanish“, Glitzer für die aufsteigenden Würfelchen, Herz-Blubb, als Buddy den Jungen abschleckt. Bellen gibt es in unserer Geräusch-Bibliothek nicht – darum keins. Alles Automatische aus, nur diese Liste. Keine Musik (X1).",
+  "notiz": "Teil 3 (Finale): Funkeln, wenn hinter dem Schilf gezeichnet wird; wackliges Boing, wenn der fremde Buddy Finns Ärmel packt; Ticken genau mit dem Zähler „Three… two… one!“ (Tick 00:03, Tack in der Wortlücke, Tick 00:01, Tack 00:00 in der Pause), Plopp und Glitzer, wenn er in Würfel zerplatzt; Blitz in die Erinnerung ans Riesenhuhn und Gackern in der Pause; ein helles Pling für den echten Buddy (Pause nach „Buddy!“), Herz-Blubb in den Armen; weicher Schimmer in die Rückblicke (Weißblenden), Papierrascheln beim Umblättern, Pling für Finns Glühbirne bei der Wendung; Comic-Rennen und Gackern, als das Riesenhuhn vor Buddy flieht; Plopp, wenn ein krakeliger Buddy aus dem Block springt, Trippeln, wenn er losflitzt; am Steg Ticken (00:01), Plopp gleich nach „vanish.“ in der Pause, Glitzer für die aufsteigenden Würfelchen, Herz-Blubb, als Buddy den Jungen abschleckt. Bellen gibt es in unserer Geräusch-Bibliothek nicht – darum keins. Alles Automatische aus, nur diese Liste. Keine Musik (X1).",
   "aus": [
     "effekt:*",
     "aktion:*",
@@ -64,10 +64,10 @@
       "notiz": "der echte Buddy – kein Zähler über dem Kopf (Pause nach „Buddy!“)"
     },
     {
-      "zeit": "S06~into+0.06",
+      "zeit": "S06.ende+0.03",
       "geraeusch": "herz",
       "staerke": 0.5,
-      "notiz": "Buddy landet in Finns Armen"
+      "notiz": "Buddy in Finns Armen – warmes Blubb in der Pause nach „arms.“"
     },
     {
       "zeit": "S08-0.35",
@@ -124,19 +124,19 @@
       "notiz": "der Zähler der letzten Zeichnung: 00:01 (Tick in der Pause)"
     },
     {
-      "zeit": "S12~vanish",
+      "zeit": "S12.ende+0.01",
       "geraeusch": "plopp",
       "staerke": 0.7,
-      "notiz": "genau auf „vanish“ zerplatzt die letzte Zeichnung"
+      "notiz": "gleich nach „vanish.“ zerplatzt die letzte Zeichnung (Sprechpause)"
     },
     {
-      "zeit": "S12.ende+0.03",
+      "zeit": "S12.ende+0.05",
       "geraeusch": "glitzer",
       "staerke": 0.45,
-      "notiz": "die bunten Würfelchen steigen wie Glühwürmchen auf (Pause vor „Buddies don't.“)"
+      "notiz": "bunte Würfel stieben und steigen wie Glühwürmchen auf"
     },
     {
-      "zeit": "S13~Buddies+0.12",
+      "zeit": "S13~Buddies+0.15",
       "geraeusch": "herz",
       "staerke": 0.45,
       "notiz": "Buddy schleckt dem Jungen die Wange"

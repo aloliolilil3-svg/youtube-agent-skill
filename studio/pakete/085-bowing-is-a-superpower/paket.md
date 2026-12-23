@@ -44,9 +44,9 @@ Der Kern der Idee ist unverändert: Kappa kennt den Trick, Tablett-Kind verbeugt
   - Warum A: verrückte Tatsache + stille Frage („Wer schafft es doch?“), ≤ 50 Zeichen, „…“ am Ende, keine Wendung verraten, gleich dem
     ersten Satz. Kein Titel mit diesem Wortlaut gefunden. Nie in Titel oder Beschreibung: Kappe, Schale unter der Kappe, Enkel, Opa.
 - **Hook (sentence 1, 0.0 s):** “Our pond monster never loses.” (5 words, 8 syllables)
-- **First image (second 0):** a three-meter-tall green pond giant stomps into a sand ring – a shock wave rolls out, the pond jumps up behind
-  him, the red board above him says WINS 10,000 / LOSSES 0. In front, a small boy in an orange cap carries three glasses of lemonade.
-  Everything shakes. **His glasses don't.** Kein Vorlauf, kein Titelbild.
+- **First image (second 0):** a three-meter-tall green pond giant stomps into a sand ring under a red board: WINS 10,000 / LOSSES 0. The shock
+  bounces his next opponent into the air and the pond splashes up behind him. In front, outside the rope, a small boy in an orange cap looks
+  at us, holding a tray with three glasses of lemonade. **Not one drop moves.** Kein Vorlauf, kein Titelbild.
 - **Kurz-Hook** für die Story-Datei (`hook`, ≤ 30 Zeichen): `Our pond monster never loses` (28)
 - **Thumbnail:** unser festes Vorschaubild `studio/marke/thumbnail-brief.png` – **unverändert** und ehrlich: Der rote Brief mit
   Kronen-Siegel landet bei Sekunde 19,3 im roten Lichtstrahl auf Sams Tablett (E14–E16).
@@ -58,7 +58,7 @@ a lid on his bowl. Then the smallest kid – the one who only ever carries the l
 
 **Ablauf (DE):**
 1. **Hook (0–2,1 s):** Der Riese stampft auf, alles wackelt. Er verliert nie.
-2. **Regel + Trick + Gegentrick (2,1–12,1 s):** Kappa, Sumo-Meister, Kraft im Wasser auf dem Kopf. Alle kennen den Verbeugungs-Trick – er auch: Deckel drauf, ein Finger reicht.
+2. **Regel + Trick + Gegentrick (2,1–12,1 s):** Kappa, Sumo-Meister, Kraft im Wasser auf dem Kopf. Alle kennen den Verbeugungs-Trick – er auch: Deckel drauf, ein kleiner Stups reicht.
 3. **Held + Hinweise (12,1–18,6 s):** Sam, das Tablett-Kind. Verschüttet nie etwas, sogar im Freibad nicht. Darf aber nie mitspielen.
 4. **Auslöser (18,6–21,0 s):** Roter Strahl, roter Brief: „YOUR TURN, SAM!“
 5. **Gag (21,0–24,5 s):** Eintritt: eine Gurke. Sam hat seine aufgegessen.
@@ -105,7 +105,7 @@ Die drei Haupthinweise kommen in Wort **und** Bild, und S18 („My cap, my tray,
 - *Woher kommt das neue Wasser?* Aus seinen Freudentränen. Niemand muss ihn retten.
 
 **Warum es gewinnt (Jury aus FORMAT):** Kind – Monster, Sumo, Gurken-Witz, fliegende Hüte; will wissen, wer ihn endlich schlägt. Eltern – im
-entscheidenden Kampf berührt niemand den anderen, der Übersehene gewinnt mit seiner belächelten Gabe, am Ende eine Familie. Shorts-Profi – Riese und Tafel in
+entscheidenden Kampf berührt niemand den anderen, der Übersehene gewinnt mit einer Gabe, die niemand wichtig fand, am Ende steht eine Familie. Shorts-Profi – Riese und Tafel in
 Sekunde 0, Regel in 10 Sekunden, drei Runden mit Steigerung, Wendung im richtigen Fenster, letzter Satz dreht den ersten um (guter Neustart).
 
 ## 3. World rules (EN, mit Notizen)
@@ -152,7 +152,7 @@ Kronen-Siegel. Hier sieht man **keinen** Gott, nur Brief und Strahl. Der Kappa i
 | Outfit | red sumo belt with a short apron (🆕 `mawashi`, darunter `badehose` rot), square mossy shell on his back (🆕 `kappa_panzer`) |
 | The bowl | white porcelain with a **blue wave rim**, full to the brim (🆕 `kopfschale`); Varianten: mit Deckel (`kappa_deckel`), leer (`kappa_leer`) |
 | The lid | round wooden pot lid with a long handle – he holds it with his right hand |
-| Ability | nobody can push him; wins with one finger |
+| Ability | nobody can push him; wins with one gentle nudge |
 | Weakness | politeness, top-heavy, cucumbers – and, since today, his grandson |
 | Personality | proud, playful, big show-off, very soft inside; laughs with the kids, never at them |
 | Movement style | slow, heavy steps, everything jumps when he stomps; sits down with a *plump* |
@@ -173,16 +173,18 @@ Kronen-Siegel. Hier sieht man **keinen** Gott, nur Brief und Strahl. Der Kappa i
 ### Background
 - **Leo** (14, der starke Große): `alter` teen, `haut` gebraeunt, kurze Haare #1f1511, blaues Shirt, schwarze Hose, rotes `stirnband`. Verbeugt sich frech, rutscht raus, lacht mit.
 - **Ada** (`haut` dunkel, `zoepfe`, lila) und **Gus** (`haut` hell, `locken` #c9772f, grün) – zwei Kinder; am Ende mit Bechern auf dem Kopf (🆕 `becher_kopf`, `ada_becher` pink, `gus_becher` gelb).
-- **Tilly** (5): `alter` kleinkind, `dutt` #e3c16f, pink. Schubst am Ende den Riesen um – mit einem Finger.
+- **Tilly** (5): `alter` kleinkind, `dutt` #e3c16f, pink. Wirft am Ende den Riesen um – mit einem kleinen Stups.
 - **Crowd:** zwei `menge` ✅ (12 und 10 Leute), drei Enten auf dem Teich (`park` `enten` 3).
 - **Kleines Extra für Zweitgucker (Kür):** am Pfosten der Tafel hängt ein winziger, ausgeblichener Kinder-Sonnenhut mit demselben roten Band wie Mamas.
 
-**Design-Sperre (Kappa und Schalen):** kein Seerosenblatt, kein Teller-Hut, kein Sombrero (Pokémon Lotad/Lombre/Ludicolo) · keine Blume auf dem Kopf (*Hanakappa*) · keine
-Gitarre, kein Kapitänshut (Kapp'n, *Animal Crossing*) · kein Dieb mit Taxi-Fahrer-Gesicht (*Yo-kai Watch*) · nicht wie Coo aus *Summer Days with Coo* · keine Augenmaske, keine Waffen
+**Design-Sperre (Kappa und Schalen):** kein Seerosenblatt, kein Teller-Hut, kein Sombrero (Pokémon Lotad/Lombre/Ludicolo) · keine Blume auf dem Kopf (*Hanakappa*) · kein
+singender Fährmann, kein Kapitänshut (Kapp'n, *Animal Crossing*) · nicht wie Walkappa (*Yo-kai Watch*) oder Coo (*Summer Days with Coo*) · keine Augenmaske, keine Waffen
 (*Ninja Turtles*) · kein weißer Bart mit Sonnenbrille (*Dragon Ball*) · kein Schwert, keine Holzsandalen (Kawamatsu, *One Piece*) · kein grüner Stachelpanzer (*Super Mario*) · kein Logo
 der Sportmarke Kappa · Kind nie mit grüner Kappe und Rucksack (Nitori, *Touhou*). Unser Kappa hat **keinen Schnabel**, sondern einen Schnauzbart.
 
 ### Fertige Blöcke für `studio/serien/` (nach dem Film eintragen)
+
+Beide Blöcke sind in einer Kopie eingetragen und mit `serien.py pruefen --strikt` geprüft: „alles stimmig“, auch gegen den Drehbuch-Entwurf.
 
 `figuren.json`:
 
@@ -229,13 +231,13 @@ der Sportmarke Kappa · Kind nie mit grüner Kappe und Rucksack (Nitori, *Touhou
 | Es gibt Sagen von Kappas mit Menschen-Familien; an manchen Orten gilt er als Diener oder Gestalt der Wasser-Gottheit (*suijin*) | Mama ist seine Tochter, Sam sein Enkel; darum kennen ihn auch **unsere** Götter und schicken den Brief |
 | – | ganz eigen: Tablett-Kind, Sams Gabe, Verbeugungs-Duell in drei Stufen, beide Hände im Sand, drei gleiche Schalen, Limonaden-Stand, LOSSES 58 |
 
-- **Ampel 🟢:** Volkswesen, keine Figur, die heute angebetet wird. Trotzdem kein Schrein, kein Gebet, kein geweihtes Seil mit Zickzack-Papier, kein Ring-Dach wie im Tempel, keine
-  Fantasie-Schriftzeichen. Der Ring ist ein einfacher Sandkreis mit Strohseil im Stadtpark.
+- **Ampel 🟢:** Der Kappa ist ein Volkswesen und in Japan ein beliebtes Maskottchen, keine Gottheit einer Weltreligion. An einzelnen Orten wird er aber als Schutzgeist verehrt, zum Beispiel im Tempel Sōgen-ji in Tokio, wo Besucher Gurken
+  bringen. Darum ist er bei uns lieb und würdevoll, und es gibt keinen Schrein, kein Gebet, kein geweihtes Seil mit Zickzack-Papier, kein Ring-Dach und keine Fantasie-Schriftzeichen. Der Ring ist ein einfacher Sandkreis im Stadtpark.
 - **Respekt vor Japan:** Die Beschreibung nennt die Herkunft offen. Kein nachgemachter Akzent, keine Witze über Verbeugungen als Sitte: Komisch ist nur, dass der Riese einen
   Topfdeckel benutzt. Die Verbeugung selbst ist das, was am Ende gewinnt und verbindet.
 - **Was wir weglassen:** Alte Kappa-Sagen haben auch dunkle Seiten (Wesen am Fluss, vor denen man Kinder warnt). Nichts davon kommt vor, auch nicht als Anspielung.
 - **Kinderschutz (FORMAT §12):** Niemand wird geworfen oder verletzt. Geschoben wird mit offenen Händen, wer verliert, rutscht auf den Füßen in weichen Sand und
-  lacht. Im wichtigsten Kampf **berühren sich die zwei gar nicht**. Niemand geht in den Teich; im Freibad steht Sam am flachen Rand, Freunde und Erwachsene sind da.
+  lacht. Im wichtigsten Kampf **berühren sich die zwei gar nicht**. Niemand geht in den Teich; im Freibad steht Sam ruhig am flachen Rand, seine Freunde sind dabei (beim Bauen gern einen Bademeister auf den vorhandenen Platz `hochsitz` setzen).
   Niemand lacht über Sams Größe oder über die Schale – im Gegenteil: Am Ende wollen alle eine.
 
 ## 6. Full English narration (25 sentences, 148 words)
@@ -348,7 +350,7 @@ später, das Schlussbild muss entsprechend kürzer werden (Film ≤ 59 s).
 | E16 (S09) | roter Brief | YOUR TURN, SAM! | Karte im Brief, oberes Drittel |
 | E10, E29 | Stand | LEMONADE | nur Kulisse, darf angeschnitten sein |
 
-Mehr Schrift gibt es nicht. Untertitel laufen durch (ein Wort, Mitte bei 58 % Höhe) – Gesichter, Schalen, Karte und Tafel liegen immer **außerhalb** des Bands 54–63 %.
+Mehr Schrift gibt es nicht. Untertitel laufen durch (ein Wort, Mitte bei 58 % Höhe) – Augen und Münder, Schalen, Karte und Tafel liegen **außerhalb** des Bands 54–63 % (im Probeschnitt mit echten Untertiteln geprüft).
 
 ## 8. Shot-by-shot plan for our engine (40 Einstellungen, Ø 1,46 s)
 
@@ -360,7 +362,7 @@ Anker wie in `studio/anim/DREHBUCH.md` (`S03`, `S05~lid`); „ab“ und „Dauer
 
 | E | ab · Dauer | Anker | Bild | Ort · Licht | Kamera | Figuren · Effekte | Ton |
 |---|---|---|---|---|---|---|---|
-| E01 | 0.0 · 0.8 | `start` | **Sekunde 0:** Vorn der kleine Sam mit drei Gläsern Limonade. Hinter ihm stampft der grüne Riese in den Sandring: Druckwelle, Staub, der Teich spritzt hoch, darüber die rote Tafel WINS 10,000 / LOSSES 0. Alles wackelt – **nur Sams Gläser nicht (Hinweis 1)** | `park` ✅ · `tag` | tief, weit, `leicht_ran` | kappa `anime_stampfen` ✅ (0–0.62 s, `heben` 0.3), `entschlossen`; sam schaut hin, 🆕 `tablett`; `anime_druckwelle` ✅ ab 0.55; `platsch` ✅ im Teich | `schockwelle` |
+| E01 | 0.0 · 0.8 | `start` | **Sekunde 0:** Der grüne Riese stampft in den Sandring, über ihm die rote Tafel WINS 10,000 / LOSSES 0. Druckwelle, Staub, der Teich spritzt, sein nächster Gegner Gus fliegt in die Luft. Ganz vorn, **vor dem Seil**, schaut uns Sam ruhig an – **auf seinem Tablett bewegt sich kein Tropfen (Hinweis 1)**, die Kappe sitzt viel zu hoch **(Hinweis 2)** | `park` ✅ · `tag` | tief, weit, `leicht_ran` | kappa `anime_stampfen` ✅ (0–0.62 s, `heben` 0.3), `entschlossen`; gus `huepfen` ✅ ab 0.5, `baff`; sam `neutral`, `blick` kamera, 🆕 `tablett`; `anime_druckwelle` ✅ ab 0.55; `platsch` ✅ im Teich | `schockwelle` |
 | E02 | 0.8 · 1.3 | `S01~never-0.05` | Ran an das stolze Gesicht mit Schnauzbart – und an die Porzellan-Schale mit blauem Wellenrand auf seinem Kopf **(Hinweis 5)** | dito | nah, `schnell_ran` | kappa `stolz` | – |
 | E03 | 2.1 · 1.2 | `S02-0.05` | Siegerpose genau unter der Tafel, die Menge jubelt | dito | weit, `leicht_ran` | kappa `anime_siegerpose` ✅; `menge` ✅ ×2 | – |
 | E04 | 3.3 · 1.5 | `S02~sumo-0.05` | Leo, Ada und Gus schieben zu dritt mit aller Kraft. Er gähnt | dito | amerikanisch, `leicht_ran` | leo, ada, gus `sofort_da`, `schieben` ✅; kappa `gaehnen` | `boing` leise |
@@ -368,11 +370,11 @@ Anker wie in `studio/anim/DREHBUCH.md` (`S03`, `S05~lid`); „ab“ und „Dauer
 | E06 | 7.4 · 1.0 | `S04-0.05` | Leo grinst und verbeugt sich – den alten Trick kennt doch jeder | dito | amerikanisch, `leicht_ran` | leo `frech`, 🆕 `verbeugen_tief` (`tiefe` 0.9) | – |
 | E07 | 8.4 · 2.0 | `S04~he-0.05` | Über Leos Rücken: Der Riese **muss** sich auch verbeugen. Augen groß, das Wasser schwappt bis an den Rand, erste Tropfen fliegen | dito | nah, `ranfahren` | kappa `baff`, `verbeugen_tief` (0.62); `platsch` klein ab S04~spill | `wusch`, `platsch` leise |
 | E08 | 10.4 · 1.0 | `S05-0.05` | **Klonk!** Ein Holzdeckel sitzt auf der Schale, die rechte Hand hält ihn fest. Er zwinkert | dito | nah, `schnell_ran` | `kappa_deckel` `frech`, 🆕 `gebeugt` (`haende` deckel) | `tuer` |
-| E09 | 11.4 · 0.8 | `S05~lid+0.17` | Mit der freien Hand, mit **einem Finger**: Leo rutscht rückwärts aus dem Ring und staunt | dito | weit, `leicht_ran` | kappa_deckel `verbeugen_tief` (`haende` stups); leo `rutschen_zu` ✅, `baff` | `boing` |
+| E09 | 11.4 · 0.8 | `S05~lid+0.17` | Ein kleiner **Stups** mit der freien Hand: Leo rutscht rückwärts aus dem Ring und staunt | dito | weit, `leicht_ran` | kappa_deckel `verbeugen_tief` (`haende` stups); leo `rutschen_zu` ✅, `baff` | `boing` |
 | E10 | 12.2 · 2.1 | `S06-0.05` | Limonaden-Stand am Ring: Sam strahlt mit seinem Tablett. Mama zieht ihm die **viel zu hohe Kappe** fest **(Hinweis 2)**; ihr eigener Sonnenhut sitzt auch bombenfest **(Hinweis 4)** | dito | amerikanisch, `leicht_ran` | sam `freude`, `tablett`; mom `guetig`, `streicheln` ✅ auf `sam.kopf`; `tisch` ✅, `sonnenschirm` ✅, `schild` ✅ LEMONADE | `plopp` leise |
 | E11 | 14.2 · 1.3 | `S07-0.05` | Freibad: Sam steht bis zur Brust im Wasser und serviert – **mit Kappe, sogar hier (Hinweis 2)**. Hinten lachen Ada und Gus | `freibad` ✅ · `tag` | nah, `leicht_ran` | sam am Spot `wasser_vorn`, `stolz`, `gebeugt` (`haende` tablett) | – |
 | E12 | 15.5 · 1.3 | `S07~even-0.05` | Eine Welle kippt das Tablett um 42°. Die Gläser stehen schief – **und die Limonade bleibt drin (Hinweis 1)**. Er zuckt nicht einmal | dito | nah, `leicht_ran` | `tablett` `kippen` 42; `platsch` schräg hinter ihm | `platsch` |
-| E13 | 16.8 · 1.8 | `S08-0.05` | Sam steht mit dem Tablett am Rand. Hinter ihm ringen Leo und Gus lachend vor dem Riesen. Er schaut zu Boden | `park` · `tag` | amerikanisch, `leicht_ran` | sam `traurig`; leo, gus `schieben`, `lachen`; kappa `lachen` | – (still) |
+| E13 | 16.8 · 1.8 | `S08-0.05` | Sam steht mit dem Tablett am Rand. Hinter ihm ringen Leo und Gus lachend vor dem Riesen. Er macht ein trauriges Gesicht | `park` · `tag` | amerikanisch, `leicht_ran` | sam `traurig`; leo, gus `schieben`, `lachen`; kappa `lachen` | – (still) |
 | E14 | 18.6 · 0.7 | `S09-0.05` | Der Himmel wird rot, ein Lichtstrahl trifft Sam. Hinten steht dem Riesen der Mund offen | `park` · `daemmerung` ✅ | weit, `leicht_ran` | `lichtstrahl` ✅ rot #e0403a; sam und kappa `wow` | `strahl` |
 | E15 | 19.3 · 0.7 | `S09~gods+0.24` | Der rote Brief mit dem Kronen-Siegel landet zwischen den Gläsern auf dem Tablett – kein Tropfen **(Hinweis 1)** | dito | nah, `ranfahren` | `roter_brief` ✅ zu, `neigung` 12; dünner Strahl | `papier` |
 | E16 | 20.1 · 1.0 | `S09~picked+0.65` | Der Brief geht auf: **YOUR TURN, SAM!** | dito | Detail, `ranfahren` | `roter_brief` `offen` 1, `text`; `funkeln` golden | `pling` |
@@ -384,7 +386,7 @@ Anker wie in `studio/anim/DREHBUCH.md` (`S03`, `S05~lid`); „ab“ und „Dauer
 | E22 | 28.6 · 0.7 | `S13~he+0.45` | Vier Hüte fliegen aus der Menge. **Mama packt ihren mit beiden Händen (Hinweis 4)** | dito | nah, `leicht_ran` | mom `baff`, `verbeugen_tief` 0.1 (`haende` schale); 🆕 `hut_lose` ×4 mit `bewegen` ✅ | – |
 | E23 | 29.4 · 0.8 | `S14-0.05` | **Duell 3:** Sam liegt fast auf dem Sand. Über ihm zittert der riesige Kopf, der Deckel klappert | dito | groß, tief, `leicht_ran` | sam 1.85; kappa_deckel 1.4 mit `zittern` 1 | `wackeln` |
 | E24 | 30.2 · 1.2 | `S14~needed+0.25` | Er kippt! **Beide Hände** klatschen in den Sand – der Deckel fliegt davon | dito | groß, tief, `wackeln` | Tausch `kappa_deckel` → `kappa_leer` (`entsetzt` → `baff`) bei S14~hands−0.12; `hut_lose` (deckel) mit `bewegen`; `staubwolke` ✅ ×2 | `scheppern` |
-| E25 | 31.4 · 1.0 | `S14.ende-0.02` | **Weißblitz, dann Stille:** Das ganze Wasser steht als Tropfen-Wolke in der Luft über der leeren Schale. Er schaut verdattert, Sam kniet unten | dito | amerikanisch, `leicht_ran` | Übergang `weissblitz`; `spritzer_steht` ✅ (400 Tropfen) | `platsch`, dann **Stille** |
+| E25 | 31.4 · 1.0 | `S14.ende-0.02` | **Weißblitz, dann Stille:** Das ganze Wasser steht als Tropfen-Wolke in der Luft über der leeren Schale. Er schaut verdattert, Sam ist noch tief unten | dito | amerikanisch, `leicht_ran` | Übergang `weissblitz`; `spritzer_steht` ✅ (400 Tropfen) | `platsch`, dann **Stille** |
 | E26 | 32.3 · 2.0 | `S15-0.05` | Vom Boden aus: Sams Kappe rutscht, purzelt davon – darunter blitzt etwas Blau-Weißes | dito | Detail, `leicht_ran` | `sam_schale` `gebeugt` 1.75; `hut_lose` (kappe) mit `bewegen`, `bogen` 0.75 | `hui` |
 | E27 | 34.3 · 2.5 | `S16-0.05` | **WENDUNG 1:** eine kleine Schale mit **demselben blauen Wellenrand**, fast kopfüber zur Kamera – und das Wasser bleibt drin wie Wackelpudding | dito | Detail, `ranfahren` | sam_schale `gebeugt` 1.5 (`nicken` 0.5); `funkeln` hellblau | `schimmer` |
 | E28 | 36.8 · 1.9 | `S17-0.05` | Sam schaut unter der vollen Schale hoch: ertappt | dito | groß, `ranfahren` | sam_schale `wow`, `gebeugt` 1.0 | `tropfen` |
@@ -395,9 +397,9 @@ Anker wie in `studio/anim/DREHBUCH.md` (`S03`, `S05~lid`); „ab“ und „Dauer
 | E33 | 43.3 · 1.8 | `S20-0.05` | Mama hat den Hut in der Hand. Auf ihrem Kopf: die dritte Schale, derselbe Rand | dito | nah, `leicht_ran` | `mom_schale` `schuechtern`; `hut_lose` (sonnenhut) an der Hand; `funkeln` | `glitzer` |
 | E34 | 45.1 · 1.7 | `S21-0.05` | Sie winkt klein und verlegen. Sam starrt zu ihr hoch: Das wusste **er** auch nicht | dito | amerikanisch, `leicht_ran` | mom_schale `winken` ✅; sam_schale `baff`, `blick` mom_schale | – |
 | E35 | 46.8 · 2.2 | `S22-0.05` | Freudentränen spritzen in zwei hohen Bögen in die leere Schale, bis sie wieder voll ist. Regenbogen. Tafel: LOSSES 1 | dito | nah, `leicht_ran` | kappa `traenen_lachen`; 🆕 `traenenbogen`; `regenbogen` ✅ | `blasen`, `regenbogen` |
-| E36 | 49.0 · 2.7 | `S23-0.05` | Familienbild: Sam sitzt auf Opas Schulter und jubelt, Mama lehnt an seiner Seite | dito | weit, `ranfahren` | sam_schale `haltung` sitzen, `jubeln` ✅; kappa `geruehrt`; mom_schale `geruehrt` | `herz` |
+| E36 | 49.0 · 2.7 | `S23-0.05` | Familienbild: Sam sitzt auf Opas Schulter und jubelt, Mama lehnt an seiner Seite | dito | weit, `leicht_ran` | sam_schale `haltung` sitzen, `haende_hoch` ✅; kappa `geruehrt`; mom_schale `geruehrt` | `herz` |
 | E37 | 51.7 · 1.9 | `S24-0.05` | Abendrot, Wochen später: Sam ohne Kappe, die Schale glänzt. Ada und Gus balancieren stolz Becher mit Wasser auf dem Kopf – jetzt wollen **alle** so sein | `park` · `anime_abendrot` ✅ | amerikanisch, `leicht_ran` | sam_schale `jubel`; `ada_becher`, `gus_becher` 🆕 `lachen`; kappa `guetig` | – |
-| E38 | 53.6 · 0.9 | `S25-0.05` | Die winzige Tilly piekst den Riesen mit **einem Finger** (Spiegel von E09) | dito | amerikanisch, `leicht_ran` | tilly `zeigen` ✅ auf kappa, `entschlossen`; kappa `frech` | `boing` |
+| E38 | 53.6 · 0.9 | `S25-0.05` | Die winzige Tilly gibt dem Riesen einen kleinen **Stups** (Spiegel von E09) | dito | amerikanisch, `leicht_ran` | tilly `zeigen` ✅ auf kappa, `entschlossen`; kappa `frech` | `boing` |
 | E39 | 54.5 · 0.8 | `S25~loses-0.05` | Er plumpst mit Absicht auf den Po und lacht | dito | nah, `leicht_ran` | kappa `hinsetzen` ✅ (0.35 s), `jubel`; kleine `anime_druckwelle` | `plumps` |
 | E40 | 55.3 · 3.3 | `S25~day-0.05` | **Schlussbild, Spiegel von Sekunde 0:** dieselbe Tafel, jetzt **LOSSES 58**. Tilly hüpft auf seinen Schoß und reißt die Arme hoch, Sam jubelt, Mama klatscht – drei Schalen, kein Hut mehr. Konfetti, Abblende | dito | weit, `leicht_ran` | tilly `huepfen_zu` ✅, `jubeln`; mom_schale `klatschen` ✅; `konfetti` ✅; `schwarzblende` 0.8 s | `tada` |
 
@@ -409,20 +411,21 @@ Anker wie in `studio/anim/DREHBUCH.md` (`S03`, `S05~lid`); „ab“ und „Dauer
 - **Sechs Effekt-Momente:** Stampfer mit Teich-Fontäne (E01) · roter Strahl mit Brief (E14–E16) · Verbeugungs-Wind mit fliegenden Hüten (E21/E22) · stehende Wasser-Wolke (E25) · Tränen-Bögen mit
   Regenbogen (E35) · Konfetti (E40).
 - **Orte und Licht:** `park` und `freibad`, dazu fünf Stimmungen (Tag, roter Götter-Himmel, goldene Stunde, Erinnerung, Abendrot) – so wirkt es wie sechs Orte.
-- **Spiegel:** Tafel LOSSES 0 → 1 → 58 · ein Finger (E09) → ein Finger (E38) · beide Hände am Hut (E22) → Hut in der Hand (E33) · schiefes Tablett (E12) → schiefe Schale (E27).
+- **Spiegel:** Tafel LOSSES 0 → 1 → 58 · sein Stups (E09) → Tillys Stups (E38) · beide Hände am Hut (E22) → Hut in der Hand (E33) · schiefes Tablett (E12) → schiefe Schale (E27).
 
 ### 8.3 Geprobte Kamerawerte (Trockenlauf 23.12., mit Muster-Teilen)
 
-Der **ganze Plan ist trocken gelaufen**: alle 40 Einstellungen als echtes Drehbuch mit den Wort-Ankern der Probe-Stimme und einfachen, funktionierenden Muster-Teilen in einer **Kopie** der Maschine – `render.cjs --pruefen`
-meldet OK, jede Einstellung wurde am Anfang, in der Mitte und am Ende angesehen, das Untertitel-Band lag dabei als Rahmen im Bild. Die Maschine im Repository blieb unverändert. Der fertige Entwurf liegt neben dieser Datei (Abschnitt 15).
+Der **ganze Plan ist trocken gelaufen**: alle 40 Einstellungen als echtes Drehbuch mit den Wort-Ankern der Probe-Stimme und einfachen, funktionierenden Muster-Teilen in einer **Kopie** der aktuellen Maschine. `render.cjs --pruefen` meldet OK
+ohne Warnung, jede Einstellung wurde am Anfang, in der Mitte und am Ende angesehen, danach kam ein Probeschnitt mit Stimme, Geräuschen und Untertiteln (`make_video.py`). Die Maschine im Repository blieb unverändert. Der fertige Entwurf liegt
+neben dieser Datei (Abschnitt 15).
 
-**Bühne `park` (gilt für alle Szenen dort):** `sumoring` [0, 0, 2.9] · Kappa-Platz [0, 0, 1.25], `richtung` 0 · Sams Duell-Platz [0.3, 0, 4.45], 180 · Tafel `schild` [0, 0, 0.1], `groesse` 1.42, `breite` 3.0, `hoehe` 3 (im
-Schlussbild 2.7), Farbe #7d1f1c, Schrift #ffe9b0, Rand #d9a441 · Schild am Ring [2.74, 0, 0.75], −12, `breite` 1.5 · `menge` [−3.9, 0, 1.6], 70, 12 Leute und [4.6, 0, 0.6], −60, 10 Leute · Stand: `tisch` [4.6, 0, 5.2], `sonnenschirm`
+**Bühne `park` (gilt für alle Szenen dort):** `sumoring` [0, 0, 2.9] · Kappa-Platz [0, 0, 1.25], `richtung` 0 · Sams Duell-Platz [0.3, 0, 4.45], 180 · Tafel `schild` [0, 0, 0.1], `groesse` 1.58, `breite` 2.7, `hoehe` 3 (im
+Schlussbild, wo er sitzt: 1.42 / 3.0 / 2.7), Farbe #7d1f1c, Schrift #ffe9b0, Rand #d9a441 · Schild am Ring [2.74, 0, 0.75], −12, `breite` 1.5 · `menge` [−3.9, 0, 1.6], 70, 12 Leute und [4.6, 0, 0.6], −60, 10 Leute · Stand: `tisch` [4.6, 0, 5.2], `sonnenschirm`
 [5.2, 0, 4.7] gelb, `schild` LEMONADE [3.4, 0, 4.4].
 
 | Einstellung | Kamera `pos` → `blick`, `fov` | Figuren (`pos`, `richtung`) und Besonderes |
 |---|---|---|
-| E01 | [0.9, 0.5, 8.2] → [−0.05, 1.7, 1.25], 58 | sam [0, 0, 5.4], 70; `platsch` [0, 0.1, −2.6], `anzahl` 160, `staerke` 2.4, nur bis S01~never |
+| E01 | [1.2, 0.7, 8.5] → [−0.1, 1.44, 1.25], 57 | sam [0.1, 0, 5.5], 3; gus [1.35, 0, 3.2], 240; ohne Regel-Schild; `platsch` [0, 0.1, −2.6], `anzahl` 160, `staerke` 2.4, nur bis S01~never |
 | E02 | [0.35, 2.55, 4.9] → [0, 2.45, 1.3], 40 | – |
 | E03 | [0.5, 1.5, 9.4] → [0, 2.75, 0.6], 50 | – |
 | E04 | [3.9, 1.15, 5.6] → [0.1, 1.55, 1.8], 48 | leo [0, 0, 2.55], 180; ada [−0.85, 0, 2.35], 160; gus [0.85, 0, 2.35], 200 |
@@ -457,7 +460,7 @@ Schlussbild 2.7), Farbe #7d1f1c, Schrift #ffe9b0, Rand #d9a441 · Schild am Ring
 | E33 | [0.3, 1.55, 1.3] → [0.95, 1.55, 4.5], 36 | mom_schale [1.0, 0, 4.5], 190; sam_schale [0.15, 0, 4.35], 180 |
 | E34 | [−0.1, 1.05, 0.9] → [0.6, 0.98, 4.45], 40 | wie E33; `winken` mit links, sonst verdeckt der Hut das Gesicht |
 | E35 | [0.35, 2.1, 6.9] → [0, 2.5, 1.3], 44 | mom_schale [0.95, 0, 1.75], −28; `traenenbogen` `an` kappa.gesicht; `regenbogen` [0, 0.5, −3], `radius` 4.2 |
-| E36 | [0.3, 1.6, 8.4] → [0, 1.9, 1.3], 48 | sam_schale [−0.8, 1.72, 1.3], 8, `haltung` sitzen |
+| E36 | [0.3, 1.6, 8.4] → [0, 1.7, 1.3], 48 | sam_schale [−0.8, 1.72, 1.3], 8, `haltung` sitzen |
 | E37 | [0.35, 1.0, 9.2] → [0.05, 1.05, 3.4], 42 | sam_schale [0.1, 0, 4.2]; ada_becher [−0.95, 0, 3.7], 15; gus_becher [1.1, 0, 3.6], −12; kappa [0, 0, 1.4] |
 | E38 | [3.9, 0.9, 4.3] → [0.15, 1.6, 1.75], 48 | tilly [0.35, 0, 2.35], 195 |
 | E39 | [2.6, 0.6, 5.4] → [0.05, 1.15, 1.3], 50 | kappa `hinsetzen` ab S25~loses−0.1 |
@@ -466,6 +469,8 @@ Schlussbild 2.7), Farbe #7d1f1c, Schrift #ffe9b0, Rand #d9a441 · Schild am Ring
 Zahlenpaare wie „1.5 / −0.62“ sind `tiefe` / `nicken` der Verbeugung (Bogenmaß; + nickt nach unten, − hebt das Gesicht).
 
 **Was der Trockenlauf gezeigt hat (beim Drehbuch beachten):**
+- **Untertitel wirklich drüberlegen, nicht nur das Band zeichnen.** Beim Probeschnitt lag das Wort in E01 genau auf Sams Gläsern und verdeckte Hinweis 1. Jetzt steht er links vorn, die Gläser liegen **unter** dem Wort, sein Gesicht darüber.
+- **Tafel hoch genug:** Bei der ersten Größe verdeckte die Schale das Wort LOSSES. Mit `groesse` 1.58 ist die Tafel in allen Bildern frei, auch hinter den Tränen-Bögen.
 - **Nie Sams gebeugten Rücken direkt von hinten filmen.** Alle Duell-Kameras stehen schräg auf der +X-Seite. Der Arm am Deckel ist auf der anderen Seite, so bleibt auch das Gesicht des Riesen frei.
 - **Gesicht heben:** Wer sich tief verbeugt, schaut sonst nur in den Sand. Mit negativem `nicken` sieht man in jeder Stufe beide Gesichter.
 - **Weicher Übergang zwischen zwei Verbeugungen:** Gesten blenden 0,3 s ein. Läuft die nächste los, bevor die alte endet (0,2–0,3 s Überlappung), bleibt er unten. Für Schnitte mitten in der Pose gibt es
@@ -480,10 +485,10 @@ Zahlenpaare wie „1.5 / −0.62“ sind `tiefe` / `nicken` der Verbeugung (Boge
 
 ## 9. Animation notes
 
-- **Der Riese ist schwer:** Jede Bewegung beginnt langsam und endet mit einem kleinen Nachfedern. Nach dem Stampfer hüpft alles um ihn 5–10 cm hoch, auch die Menge – **nur Sams Tablett bleibt still** (nicht mitwackeln lassen, das ist
-  Hinweis 1).
+- **Der Riese ist schwer:** Jede Bewegung beginnt langsam und endet mit einem kleinen Nachfedern. Sein Stampfer hebt Gus einen halben Meter hoch – **nur Sams Tablett bleibt still.** Darum in E01 nie die Kamera wackeln lassen,
+  das ist Hinweis 1.
 - **Sam gleitet:** Beim Tragen bewegt sich sein Oberkörper kaum. Ab E12 gilt: Das Tablett darf kippen, der Inhalt nie.
-- **Verbeugung wie ein Klappmesser:** nur aus der Hüfte, Beine gerade. Drei Stufen, immer Sam zuerst, der Riese 0,2 s später: 34° → 72° → 106° (Sam) und 32° → 64° → 80° → 102° (er). Sams Vorteil sieht man: Er ist schon unten, wo der Riese erst hinmuss.
+- **Verbeugung wie ein Klappmesser:** nur aus der Hüfte, Beine gerade. Drei Stufen, immer Sam zuerst, der Riese genau auf sein Wort („he bowed“): 34° → 72° → 106° (Sam) und 32° → 64° → 80° → 102° (er). Sams Vorteil sieht man: Er ist schon unten, wo der Riese erst hinmuss.
 - **Der Deckel erzählt mit:** E08 fest und frech · E19 lässig · E21 eine Hand drückt · E23 klappert (`zittern`) · E24 weg. Nie loslassen vor E24.
 - **E24 in dieser Reihenfolge:** Augen groß → Knie wackeln → linke Hand in den Sand → rechte Hand **auch** (genau auf „hands“) → Deckel fliegt → Wasser. Das Kind muss sehen: Es sind die Hände.
 - **Stille aushalten (E25):** 1,0 s ohne Stimme und ohne Geräusch. Nur ein Tropfen dreht sich. Nicht kürzen.
@@ -508,14 +513,14 @@ drei in drei Sekunden). Sie liegt als fertige Datei neben dem Paket: alle automa
 | S03~bowl−0.05 | `glitzer` | 0.7 | E05 die Schale |
 | S04~he−0.05 · S04~spill | `wusch` · `platsch` | 0.5 · 0.5 | E07 er muss sich verbeugen, Wasser am Rand |
 | S05~lid−0.05 | `tuer` | 0.8 | E08 Holzdeckel: klonk |
-| S05.ende−0.05 | `boing` | 0.7 | E09 ein Finger |
+| S05.ende−0.05 | `boing` | 0.7 | E09 der Stups |
 | S06.ende−0.15 | `plopp` | 0.4 | E10 Kappe fest |
 | S07~even | `platsch` | 0.7 | E12 Welle |
 | S09−0.05 · S09~gods+0.24 · S09~picked+0.65 | `strahl` · `papier` · `pling` | 0.9 · 0.8 · 0.6 | E14–E16 Götter-Brief |
 | S11~ate | 🆕 `knusper` (bis dahin `plopp`) | 0.7 | E18 Biss |
 | S12−0.1 bis S14.ende−0.05 | `wind_teppich` | 0.25 | Spannung im Duell; bricht **vor** der Stille ab |
 | S12~he−0.05 | `wusch` | 0.6 | E19 Verbeugung |
-| S13~he+0.3 | `wind` | 0.9 | E21/E22 Hüte fliegen |
+| S13~he+0.15 | `wind` | 0.9 | E21/E22 Hüte fliegen |
 | S14~needed · S14~hands | `wackeln` · `scheppern` | 0.8 · 1.0 | E23 Deckel klappert · E24 Deckel fliegt |
 | S14.ende−0.02 | `platsch` | 1.0 | E25 das ganze Wasser – **danach 1 s Stille** |
 | S15~cap+0.1 | `hui` | 0.6 | E26 Kappe rutscht |
@@ -525,7 +530,7 @@ drei in drei Sekunden). Sie liegt als fertige Datei neben dem Paket: alle automa
 | S20~hat−0.1 | `glitzer` | 0.7 | E33 Mamas Schale (gleicher Klang wie E05: Familie) |
 | S22~cried · S22~again | `blasen` · `regenbogen` | 0.6 · 0.9 | E35 Tränen füllen die Schale |
 | S23~won | `herz` | 0.9 | E36 |
-| S25~loses−0.15 · S25~loses+0.2 | `boing` · `plumps` | 0.7 · 1.0 | E38 Piekser · E39 Po-Plumps |
+| S25~loses−0.15 · S25~loses+0.2 | `boing` · `plumps` | 0.7 · 1.0 | E38 Tillys Stups · E39 Po-Plumps |
 | S25.ende+0.2 | `tada` | 0.9 | E40 |
 
 - **Drei Stillen:** S08 (Sam allein), E25 (Sieg), kurz vor „Grandson?“ (0,5 s, nur ein Tropfen).
@@ -608,7 +613,7 @@ Feinschliff an Teil 1 (Wasserringe, Deckel-Stiel genau in der Hand).
 | Länge | ✅ gemessen: Stimme 55,9 s, Film 58,6 s (Grenze 59 s); Reserven in 6.3 |
 | Aussprache | ✅ Probe-Aufnahme von der Spracherkennung geprüft; „bow“ richtig wie „wow“ (6.1) |
 | Trockenlauf | ✅ alle 40 Einstellungen mit den gemessenen Wortzeiten gerendert, `--pruefen` OK, Anfang, Mitte und Ende angesehen; schwache Bilder verbessert (unter anderem E07, E12, E16, E17, E19–E25, E32, E38–E40) |
-| Untertitel-Band 54–63 % frei | ✅ im Trockenlauf mit eingezeichnetem Band geprüft |
+| Untertitel-Band 54–63 % frei | ✅ Probeschnitt mit echten Untertiteln (`make_video.py`) angesehen; Gesichter, Schalen, Tafel, Brief frei |
 | Handy-lesbar | ✅ Tafel, Karte und Schild haben höchstens vier Wörter; die drei Schalen sind an der blauen Welle auch klein zu erkennen |
 | Kinderschutz · Respekt | ✅ keine Berührung im Duell, niemand im Teich, nichts Dunkles aus den Sagen, keine religiösen Zeichen (Abschnitt 5) |
 | Keine fremden Marken/Figuren | ✅ Design-Sperre Abschnitt 4; kein „Roblox“ in Titel, Text oder Hashtags |
@@ -632,7 +637,7 @@ Feinschliff an Teil 1 (Wasserringe, Deckel-Stiel genau in der Hand).
 | **Was ist unter dem Hut?** | „The Man Who Never Took Off His Hat“ (Clipzy clip, 21.12., 2,0 Tsd.) · „He Refused to Take Off His Hat in Class…“ (Twist in the Bricks, 21.12., 2,2 Tsd.) | Bei uns fragt **niemand** nach der Kappe; sie steht nie in Titel oder Beschreibung. Sie ist Hinweis, nicht Rätsel |
 
 **Ähnlich, aber anders genug:** Monster, das nie verliert („In this town monster It never lost“, 1,1 Tsd.; „In This Town, The Wendigo Never Loses“, 23.12.; „In This Town, Beat the Lake Monster and You Wear the CROWN“, 8 Aufrufe) – andere Monster, andere Spiele, düster statt
-warm; darum steht bei uns „Our Pond Monster“ und „at Sumo“ im Titel. Monster als Verwandter („The Monster Was My DAD“, 475; „My Grandpa Became a Monster“, 4,8 Mio.) – Grusel oder Verwandlung, kein Kappa, keine Schale. „Bowing battle“-Clips aus dem echten Leben (34 Mio. und 22 Mio.) zeigen: Immer
+warm; darum steht bei uns „Our Pond Monster“ und „at Sumo“ im Titel. Monster als Verwandter („The Monster Was My DAD“, rund 470 Aufrufe; „My Grandpa Became a Monster“, 4,8 Mio.) – Grusel oder Verwandlung, kein Kappa, keine Schale. „Bowing battle“-Clips aus dem echten Leben (34 Mio. und 22 Mio.) zeigen: Immer
 tiefer verbeugen finden Leute von allein lustig.
 
 **Ohne Treffer:** Kappa mit Deckel · Tablett-Kind, das nie etwas verschüttet, als Held · Schale unter der Kappe eines Kindes · Kappa erkennt seinen Enkel (auf Englisch keine Treffer, auf Japanisch nur Bücher mit anderem Inhalt: 『パパはカッパか!?』, 『かっぱのすもう』) · unser Titel im Wortlaut.
@@ -641,14 +646,15 @@ tiefer verbeugen finden Leute von allein lustig.
 
 **Grenze der Prüfung:** Ganz ausschließen lässt sich eine unbekannte Ähnlichkeit nie. Kappa-Shorts kommen im Moment fast täglich dazu: Kommt der Film erst in einigen Wochen, die Suchen „kappa sumo bow“, „kappa lid“ und „pond monster never loses“ kurz wiederholen.
 
-**Quellen zur Überlieferung** (Wikipedia und World History Encyclopedia waren aus dieser Sitzung nicht direkt erreichbar, gelesen wurden dort nur Suchauszüge):
+**Quellen zur Überlieferung** (alle nur als **Suchauszüge** gelesen, nicht als ganze Seiten; Wikipedia und World History Encyclopedia sind in den Netzwerk-Einstellungen dieser Sitzung gesperrt. Für ein frei erfundenes Märchen reicht das; wer die Vorlage
+genauer zitieren will, sollte Foster ganz lesen):
 - Michael Dylan Foster, „The Metamorphosis of the Kappa“, *Asian Folklore Studies* 57 (1998): [asianethnology.org](https://asianethnology.org/articles/732) – Wasser-Wesen, Schale, Sumo, Gurken, Wandel zum freundlichen Maskottchen
 - [Kappa (folklore), Wikipedia](https://en.wikipedia.org/wiki/Kappa_(folklore)) · [Kappa, World History Encyclopedia](https://www.worldhistory.org/Kappa/) · [USC Folklore Archives](https://folklore.usc.edu/kappa-the-river-child/) ·
   [Tofugu](https://www.tofugu.com/japan/kappa/) · [Kids Web Japan](https://web-japan.org/kidsweb/folk/spooky/kappa/kappa01.html) · [American Museum of Natural History](https://amnh.org/exhibitions/mythic-creatures/water/taming-monsters)
 - Sumo mit Kappas in Kurume: [Stadt Kurume (PDF)](https://www.city.kurume.fukuoka.jp/1080kankou/2015bunkazai/3050kurumeshishi/files/No.29FolktalesofKappaWaterSpiritsinKurumeretake.pdf) · Kappa als Gestalt der Wasser-Gottheit:
-  [Kokugakuin-Universität](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9611)
+  [Kokugakuin-Universität](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9611) · Tempel Sōgen-ji: [Atlas Obscura](https://atlasobscura.com/places/sougenji-kappa-dera-temple)
 - Sumo-Regeln: [Japanischer Sumo-Verband (PDF)](https://www.sumo.or.jp/pdf/en/sumo_introduction.pdf) · Buch zum Abgrenzen: [The Last Kappa of Old Japan](https://kirkusreviews.com/book-reviews/sunny-seki/the-last-kappa-of-old-japan)
 - Eigene Grundlagen: `studio/ideen.md` Idee 85, `gehirn/goetter-top5.md` #3, `gehirn/kraefte-baukasten.md`, `gehirn/mythen-baukasten.md`, `studio/FORMAT.md`, `studio/ENGLISCH.md`, `studio/anim/KATALOG.md`
 
-**Arbeitsdateien im Scratch** (können verschwinden, werden nicht gebraucht): Probe-Stimme mit Wortzeiten `/tmp/claude-0/s/640443428508/scratchpad/pakete/085/stimme/v10/` · Probe-Film und Kontaktbögen `/tmp/claude-0/s/640443428508/scratchpad/pakete/085/muster/bogen/` ·
+**Arbeitsdateien im Scratch** (können verschwinden, werden nicht gebraucht): Probe-Stimme mit Wortzeiten `/tmp/claude-0/s/640443428508/scratchpad/pakete/085/stimme/v10/` · Probeschnitt mit Stimme, Geräuschen und Untertiteln (klein gerendert) `/tmp/claude-0/s/640443428508/scratchpad/pakete/085/aktuell/probeschnitt.mp4` ·
 Rohdaten der Suche `/tmp/claude-0/s/640443428508/scratchpad/pakete/085/raw/`.

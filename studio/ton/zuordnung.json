@@ -119,8 +119,7 @@
     "oeffnen": [
       {"wenn": {"requisit_typ": ["auspack_geschenk", "geschenk"]}, "geraeusch": "papier", "staerke": 0.5, "spielraum": 0.6, "vorrang": 1, "hinweis": "Geschenk packt sich aus (011)"},
       {"wenn": {"requisit_typ": ["roter_brief"]}, "geraeusch": "papier", "staerke": 0.5, "spielraum": 0.4, "vorrang": 1, "hinweis": "der rote Brief der Götter geht auf (081)"},
-      {"wenn": {"requisit_typ": ["waldbaum"]}, "geraeusch": "plopp", "staerke": 0.4, "spielraum": 0.3, "hinweis": "ein Baum wächst federnd aus dem Boden (081 Teil 2)"},
-      {"wenn": {"requisit_typ": {"nicht": ["auspack_geschenk", "geschenk", "roter_brief", "goetterhand", "waldbaum"]}}, "geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2, "hinweis": "die Götterhand wechselt die Haltung ohne Geräusch (das Licht dazu klingt)"}
+      {"wenn": {"requisit_typ": {"nicht": ["auspack_geschenk", "geschenk", "roter_brief", "goetterhand", "waldbaum"]}}, "geraeusch": "tuer", "staerke": 0.45, "spielraum": 0.2, "hinweis": "die Götterhand wechselt die Haltung ohne Geräusch (das Licht dazu klingt); ein nachwachsender waldbaum bleibt still (081 Teil 2: Ton in der Korrektur-Datei)"}
     ],
     "platsch": {"geraeusch": "platsch", "staerke": 0.6},
     "puff": [

@@ -1972,16 +1972,16 @@
           "typ": "countdown",
           "objekt": "k4",
           "von": "S12-0.12",
-          "bis": "S12~vanish",
+          "bis": "S12.ende+0.01",
           "start": 1,
           "ende": 0,
-          "takt": 0.62,
+          "takt": 1.17,
           "min_bild": 0.24
         },
         {
           "typ": "wuerfel_zerfall",
           "objekt": "k4",
-          "von": "S12~vanish"
+          "von": "S12.ende+0.01"
         },
         {
           "typ": "wuerfel_gluehwuermchen",
@@ -1990,7 +1990,7 @@
             0.5,
             -4.1
           ],
-          "von": "S12~vanish+0.25",
+          "von": "S12.ende+0.2",
           "bis": "ende+0.66",
           "anzahl": 90,
           "radius": 1.5,
@@ -2002,7 +2002,7 @@
           "wer": "k4",
           "was": "wedeln",
           "von": "S12-0.12",
-          "bis": "S12~vanish"
+          "bis": "S12.ende"
         },
         {
           "wer": "finn",
@@ -2025,23 +2025,23 @@
           "was": "anschauen",
           "ziel": "k4",
           "von": "S12-0.12",
-          "bis": "S12~vanish+0.1"
+          "bis": "S12.ende+0.1"
         },
         {
           "wer": "buddy",
           "was": "schnappen",
-          "von": "S12~vanish+0.15",
-          "dauer": 0.6
+          "von": "S12.ende+0.12",
+          "dauer": 0.5
         },
         {
           "wer": "finn",
           "ausdruck": "lachen",
-          "von": "S12~vanish+0.1"
+          "von": "S12.ende+0.08"
         },
         {
           "wer": "junge",
           "ausdruck": "lachen",
-          "von": "S12~vanish+0.1"
+          "von": "S12.ende+0.08"
         },
         {
           "wer": "buddy",
@@ -2101,7 +2101,7 @@
             "art": "ueberblendung",
             "dauer": 0.4
           },
-          "notiz": "„Drawings vanish.“ – Gegenwart am Steg: die letzte kleine Zeichnung des Jungen (00:01 → 00:00) zerplatzt in bunte Würfel, Buddy schnappt danach, die Kinder lachen. „Buddies don't.“ – die Kamera fährt langsam zurück und hoch: zwei Kinder und Buddy auf dem Steg, Buddy schleckt dem Jungen die Wange, die bunten Würfelchen steigen wie Glühwürmchen in den lila Abendhimmel – über Buddy kein Zähler"
+          "notiz": "„Drawings vanish.“ – Gegenwart am Steg: die letzte kleine Zeichnung des Jungen (00:01 → 00:00) zerplatzt gleich nach „vanish“ in bunte Würfel (Sprechpause), Buddy schnappt danach, die Kinder lachen. „Buddies don't.“ – die Kamera fährt langsam zurück und hoch: zwei Kinder und Buddy auf dem Steg, Buddy schleckt dem Jungen die Wange, die bunten Würfelchen steigen wie Glühwürmchen in den lila Abendhimmel – über Buddy kein Zähler"
         }
       ]
     }

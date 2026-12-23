@@ -1,72 +1,40 @@
 # Arbeitsstand (Sicherung, nicht für main)
 
-Dieser Zweig `arbeit/animation-wip` ist nur eine Sicherung des unfertigen Stands, damit nach einem
-Nutzungslimit oder einem neuen Container direkt weitergearbeitet werden kann. Nicht nach main mergen,
-ohne vorher alles zu prüfen (Tests, Geheimnis-Scan). Diese Datei gehört nicht nach main.
-Ausführlicher Stand: `gehirn/stand.md` (Arbeitsgehirn).
+Dieser Zweig `arbeit/animation-wip` ist nur eine Sicherung des unfertigen Stands, damit nach einem Nutzungslimit oder in einem
+neuen Container direkt weitergearbeitet werden kann. Nicht nach main mergen, ohne vorher alles zu prüfen (Tests, Geheimnis-Scan).
+Diese Datei gehört nicht nach main. Ausführlicher Stand: `gehirn/stand.md`.
 
-*Stand: 20.12.2026, 04:00 UTC*
+*Stand: 23.12.2026, 14:58 UTC (vor dem Nutzungslimit gespeichert)*
 
-## Ziel (Wünsche des Besitzers)
-- Animierte Klötzchen-Geschichten wie sein TikTok-Beispiel, vollautomatisch in der Cloud, ohne Gameplay.
-- Eigene, verrückte, lustige, kinderfreundliche Geschichten. Nichts kopieren.
-- NEU 20.12.: mehr Spektakel (krasse Fähigkeiten, Weltraum, Idee 40 „Im Weltraum gibt's nur einen
-  Tropfen“) und Hintergrund-Ton – aber nur eigene Geräusche/Musik (fremden Sound nicht übernehmen).
-- Bis Google verbunden ist: Videos werden ihm übergeben, er lädt mit der YouTube-App hoch.
-- Google verbinden macht er später ZUSAMMEN mit Claude („Ich bin zuhause“), Klick für Klick.
+## Wünsche des Besitzers (gelten weiter)
+- Englische Klötzchen-Geschichten über GÖTTER und FÄHIGKEITEN mit unserer eigenen Maschine, 9:16, 50–60 s (Finn-Teile 30 s).
+- Gefühlvolle Stimme (Hörprobe 1), eigene Geräusche, KEINE Musik. Vorbild ist Film 012 EN. Jedes Video mit echtem Plot-Twist.
+- „mach weiter und schick mir die videos wenn sie fertig sind“.
 
-## Fertig
-- Filme 008 „Möbel-Haustier“ und 009 „Schwerkraft-Dienstag“ (scratch/filme/008, 009), am 20.12.
-  03:13 UTC geschickt und als übergeben eingetragen (published.json).
-- Animations-Maschine studio/anim/ (Kern, Orte, Figuren, KATALOG, Tests), Stimme, Schnitt, Übergabe.
-- Arbeitsgehirn gehirn/, Sicherung, Sitzungsstart-Hook (auf main).
+## Schon geschickt (23.12.)
+012 EN · 013 Teil 1 EN (erst hochladen, wenn Teil 2 da ist) · 040 EN · Obsidian-Gehirn.
 
-## In Arbeit (Sitzung session_01B8m6HPwAJv48FDPWNzSCbg; Stand 20.12. 08:25 UTC, nach Limit-Pause 04:50–08:10)
-- Filme FERTIG gerendert: scratch/filme/010/short.mp4 (Atemwolken, 37,1 s), filme/011/short.mp4 (Geschenk),
-  filme/anime-blitz-gegen-stein/short.mp4 (Kampf-Test). Noch ohne Endprüfung und ohne Geräusche.
-- FERTIG 08:57: zusatz-videos (wf_c7627288-83d) – Endprüfung durch; 011 und Anime-Test neu gerendert (Kameras),
-  010 unverändert. Neue bild.mp4 von 011 (08:43) und Anime (08:51) – die Geräusche-Fassungen müssen daraus gemischt sein!
-- LÄUFT: ton-werkstatt (wf_66d60b16-d91) – Bau fertig (studio/ton/geraeusche.py, musik.py, studio/anim/toene.cjs,
-  studio/ton/zuordnung.json); jetzt Mischen: Standard X1 (Geräusche, KEINE Musik), Fassungen
-  „-geraeusche.mp4“ für 008, 009, 010, 011, Anime-Test; dann Prüfung + Verbesserung.
-- LÄUFT seit 09:00: in-this-world-recherche (wf_c4de8663-724; 3 von 5 Sammlungen aus dem Zwischenspeicher).
-- WARTET (absichtlich nacheinander, damit das Limit nicht mitten in der Arbeit kommt):
-  klotz-animation-2 (wf_8e369b06-c38; nur pruefen:anim offen) → danach fortsetzen.
-- LÄUFT: film-012-zeituhr (wf_6bae2247-f30) – Jack/Emma/Uhrmacher aus Prompt des Besitzers (gehirn/prompt-vorlagen.md A3).
-- LÄUFT: film-013-gemalt-lebendig (wf_56fe4429-dac) – Finn + Buddy, Teil 1 (30 s), Prompt A4; danach Teil 2 + 3 selbst schreiben.
-- LÄUFT: ton-werkstatt nur noch „verbessern“ (Geräusche lauter/hörbar machen, fünf -geraeusche.mp4 neu) → dann schicken.
-- LÄUFT: englische-stimme (wf_70a2a13b-de6) – Besitzer will ENGLISCH + gefühlvollere KI-Stimme; danach alle Videos
-  englisch neu (Satz für Satz übersetzen → Anker passen; studio/ENGLISCH.md). ton-werkstatt FERTIG, 5 Videos geschickt.
-- FOKUS des Besitzers: nur Roblox-/Klötzchen-Videos; Wissenschaft/Higgsfield/Obsidian zurückgestellt.
-- Gestoppt: traumhaft-probe (Besitzer will keine Hintergrundmusik von uns).
-- Fortsetzen nach Abbruch: Workflow({scriptPath: ~/.claude/projects/-home-user/<sitzung>/workflows/
-  scripts/<name>-<lauf>.js, resumeFromRunId: <lauf>}).
+## Als Nächstes (in dieser Reihenfolge)
+1. **Film 076 Mond** – Rendern war um 14:57 bei 90 % (`filme/076/bild.mp4`, 1761 Bilder). Danach nur die Szenen E06, E35, E39 neu
+   rechnen (Drehbuch `arbeit-kopie/076-film/drehbuch_v2.json`), mit dem neuen Schnell-Modus:
+   `render.cjs … --nachlauf 2.4 --alt bild.mp4 --neu E06_…,E35_…,E39_… --out bild_v2.mp4` (Szenen heißen im Drehbuch genau E06, E35, E39).
+   Dann Ton-Plan (`toene.cjs --out ton.json`), Schnitt (`make_video.py … --captions wort --nachlauf 2.4 --ton-plan ton.json`), prüfen, schicken.
+   Text, Titel, Beschreibung: Paket `studio/pakete/076-one-more-day-from-the-moon/paket.md` §6.2 (geprüft, 90 von 100 Punkten).
+2. **Film 081 Teil 1 + 2** – beide Filme sind fertig geschnitten, aber Nacht, Dämmerung und Sturm sind fürs Handy zu dunkel.
+   Lösung liegt bereit: `arbeit-kopie/081-hell/` (Lichtdatei + `hell_machen.py`, ändert beide Drehbücher). Erst ausführen, wenn der
+   Film-Agent fertig ist. Danach mit dem Schnell-Modus nur die geänderten Szenen neu rechnen, neu schneiden, zusammen schicken.
+3. **Finn Teil 2 + 3** – Teil 2 ist fertig, Teil 3 wird gerade noch einmal gerechnet. Nach der Prüfung zusammen schicken.
+4. **Film 085 Teich-Monster/Verbeugung** – Paket geschrieben, Prüfung läuft; danach Stimme, Rendern, Schnitt.
+5. Danach Bauteile aus der Arbeitskopie übernehmen (`arbeit-kopie/*.patch`, `arbeit-kopie/uebernahme.py`), alle Tests, Stand auffrischen,
+   alles nach main, Tageslauf 2× am Tag einrichten.
 
-## LÄUFT (23.12. 11:20 UTC): film-081-goetter (wf_e4fea93c-0c3, Teil 1+2), film-013-teil2-3 (wf_3842b8a3-db9).
-- FERTIG + geschickt: 012 EN „Jack Can Stop Time“ (Referenz, „perfekt“), 013 EN Teil 1.
-- Fertig: englische Stimme (Chatterbox), Recherche Götter & Fähigkeiten (Top 5: gehirn/goetter-top5.md).
+## Laufende Workflows (nach einem Limit mit resumeFromRunId fortsetzen, nicht neu starten)
+- film-081-goetter `wf_e4fea93c-0c3` · film-013-teil2-3 `wf_3842b8a3-db9` · pakete-mond-und-verbeugung `wf_ff0de144-3b1`
 
-## WIEDER IN ARBEIT seit 23.12. 06:00 UTC (Wochen-Limit vom Besitzer als zurückgesetzt gemeldet, Agenten laufen)
-- Danach: neue Kategorien laut gehirn/aufgaben-abgleich.md Abschnitt 4.
+## Ordner arbeit-kopie/ (nur Sicherung)
+- `zeitlupe-und-kraefte.patch`, `geraeusche-076.patch`: Bauteile und Geräusche für 040 und 076.
+- `film085-und-schnellmodus.patch`: kommt danach (Bauteile 085, Geräusch `knusper`, Schnell-Modus `--alt/--neu` in render.cjs).
+- `076-film/`: Drehbuch, Ton-Regie, Wortzeiten, Text. `081-hell/`: helles Licht. `uebernahme.py`, `bogen.cjs`: Werkzeuge.
 
-## LÄUFT (seit 20.12. 18:15 UTC, nach Limit-Pause 15:30–18:10)
-Skripte: ~/.claude/projects/-home-user/988aaab4-9125-5ef6-ae50-58f4ec30b768/workflows/scripts/ – bei Abbruch jeweils
-Workflow({scriptPath: <Skript>, resumeFromRunId: <Lauf>}):
-1. englisch-umstellung-wf_6ee74733-22a.js (Lauf wf_6ee74733-22a): englische Stimme wählen + einbauen (Marker
-   scratch/stimmen/.englisch_bereit), dann 008–011 + Anime-Test englisch (studio/ENGLISCH.md), Prüfung.
-2. film-012-zeituhr-wf_6bae2247-f30.js (Lauf wf_6bae2247-f30): Film + Prüfung jetzt ENGLISCH (wartet auf Marker).
-3. film-013-gemalt-lebendig-wf_56fe4429-dac.js (Lauf wf_56fe4429-dac): Film + Prüfung jetzt ENGLISCH, genau 30 s.
-Danach: in-this-world-recherche (wf_c4de8663-724, ab „ideen:schreiben“), klotz-animation-2 (wf_8e369b06-c38).
-Achtung: gemeinsames Prompt-Stück (CTX) nie ändern – sonst ist der Zwischenspeicher weg.
-
-## Danach
-1. Standard „Musik aus, Geräusche an“ (X1) in studio/config.json; 008, 009, 010, 011 und den Anime-Test
-   mit eigenen Geräuschen OHNE Musik mischen, prüfen, dem Besitzer schicken (SendUserFile); 010/011 mit
-   studio/uebergabe.py eintragen (nicht den Anime-Test).
-2. Nach den Probe-Videos: neue Geschichten aus den Top 10 der Recherche produzieren (Wunsch des Besitzers).
-3. Spektakel-Teil 2 (wenn die Film-Workflows fertig sind; Bau-Liste aus der Recherche): Aura, Druckwelle, Strahl, „+1“-Zahlen,
-   Zeitlupe, Weltraum-Ort mit Riesen-Wassertropfen → Film zu Idee 40.
-4. Abschluss: gehirn/tageslauf.md von stand.md trennen, alle Tests, E2E-Tageslauf, Commit + Push main.
-5. Neuen Tageslauf 2×/Tag in die Sitzung „Rryum Tageslauf“ (session_01B8m6HQ9A8V3LCiVMnNwMCX) anlegen,
-   alten pausierten Auftrag trig_01VhW13RAVFKEMk51r8xtGRw löschen, Wächter trig_01ACcVt8w6tg6Scct3oWex8C
-   ausschalten, wenn alles fertig ist.
+## Noch offen mit dem Besitzer (zu Hause)
+Google verbinden · Higgsfield ganz verbinden · „Für Kinder“ ja oder nein.

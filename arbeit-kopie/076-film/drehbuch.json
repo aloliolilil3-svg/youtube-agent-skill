@@ -1,0 +1,4210 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "I Challenged the Moon for One More Day…",
+ "sprechtext": "I have to beat the Moon by midnight. One win means one more day. Tomorrow, my best friend Toby moves away. I'm not ready. The Moon plays checkers with moonbeams. I lose. Then he does a victory wiggle on our chimney. Game two is my lamp against a god. Another victory wiggle. The last game is my pick. Arm wrestling! The Moon looks left, then right. No arms! I win! But the Moon cheers louder than me. At midnight, the world stops for our extra day. Then the Moon turns around. Nobody ever sees his back. “It's been itching for a hundred years,” he sighs. He wasn't celebrating. He was scratching! He needed somebody with arms. So we scratch the Moon all day long. Toby lives far away now. But every full moon, the itch comes back. And so does Toby. “A little to the left,” says the Moon.",
+ "zufall": 76,
+ "figuren": {
+  "nia": {
+   "name": "Nia",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#1d1714",
+   "augenfarbe": "#2b1d14",
+   "oberteil": "#ff7a4d",
+   "aermel": "lang",
+   "motiv": "stern",
+   "motivfarbe": "#ffd95a",
+   "hose": "#2b3a67",
+   "schuhe": "#ffd23f"
+  },
+  "toby": {
+   "name": "Toby",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#a4501f",
+   "augenfarbe": "#3a2a1c",
+   "oberteil": "#2a9d8f",
+   "aermel": "lang",
+   "hose": "#5a5f73",
+   "schuhe": "#f2f2ee",
+   "extras": [
+    "kapuzenpulli",
+    "sommersprossen"
+   ]
+  },
+  "nia_s": {
+   "name": "Nia",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#1d1714",
+   "augenfarbe": "#2b1d14",
+   "oberteil": "#ff5a1f",
+   "aermel": "lang",
+   "motiv": "stern",
+   "motivfarbe": "#ffc800",
+   "hose": "#1f3aa8",
+   "schuhe": "#ffc400"
+  },
+  "toby_s": {
+   "name": "Toby",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#c65a10",
+   "augenfarbe": "#3a2a1c",
+   "oberteil": "#00b89f",
+   "aermel": "lang",
+   "hose": "#4a62b0",
+   "schuhe": "#f2f2ee",
+   "extras": [
+    "kapuzenpulli",
+    "sommersprossen"
+   ]
+  },
+  "mond": {
+   "koerper": "himmelswuerfel",
+   "groesse": 1,
+   "stueck_seite": "rechts"
+  },
+  "mond_g": {
+   "koerper": "himmelswuerfel",
+   "groesse": 2,
+   "stueck_seite": "rechts"
+  },
+  "mond_m": {
+   "koerper": "himmelswuerfel",
+   "groesse": 1.5,
+   "stueck_seite": "rechts"
+  },
+  "mond_r": {
+   "koerper": "himmelswuerfel",
+   "groesse": 4,
+   "leuchten": 0.6,
+   "stueck_seite": "rechts"
+  },
+  "mond_f": {
+   "koerper": "himmelswuerfel",
+   "groesse": 1,
+   "leuchten": 0.15,
+   "stueck_seite": "rechts"
+  },
+  "mond_e": {
+   "koerper": "himmelswuerfel",
+   "groesse": 1,
+   "leuchten": 0.05,
+   "farbe": "#aeb9cf",
+   "akzent": "#7f8cab",
+   "stueck_seite": "rechts"
+  },
+  "katze": {
+   "koerper": "katze",
+   "fell": "orange",
+   "muster": "streifen"
+  }
+ },
+ "szenen": [
+  {
+   "id": "E01",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.45,
+      0,
+      0.2
+     ],
+     "richtung": 2
+    },
+    "mond_g": {
+     "pos": [
+      0.6,
+      3.5,
+      9.4
+     ],
+     "richtung": 180,
+     "ausdruck": "muede"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mond_g",
+     "was": "schweben_zu",
+     "ziel": [
+      0.6,
+      2.1,
+      9.4
+     ],
+     "hoehe": 2.1,
+     "drehen": 0,
+     "taumeln": 0,
+     "wippen": 0,
+     "von": "start",
+     "bis": 0.9
+    },
+    {
+     "wer": "mond_g",
+     "was": "schubbern",
+     "tempo": 0.8,
+     "weite": 0.3,
+     "von": 0.45,
+     "bis": "S01~by-0.05",
+     "ausdruck": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "pos": [
+      0.6,
+      4.5,
+      5
+     ],
+     "von": "start",
+     "bis": "S01~by-0.05",
+     "anzahl": 60,
+     "radius": 4,
+     "farbe": "#e8eeff",
+     "farbe2": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       -3.3
+      ],
+      "blick": [
+       0.5,
+       4.25,
+       8
+      ],
+      "fov": 74,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E02",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S01~by-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.45,
+      0,
+      0.2
+     ],
+     "richtung": 2,
+     "ausdruck": "entschlossen"
+    },
+    "mond_g": {
+     "pos": [
+      0.6,
+      2.1,
+      9.4
+     ],
+     "richtung": 180,
+     "ausdruck": "muede"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "anschauen",
+     "von": "S01~by-0.05",
+     "bis": "S02-0.1",
+     "ziel": "mond_g"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.42,
+       1.38,
+       2.12
+      ],
+      "blick": [
+       0.47,
+       1.02,
+       0.2
+      ],
+      "fov": 47,
+      "bewegung": "statisch",
+      "freie_sicht": false,
+      "pos_ende": [
+       1.22,
+       1.36,
+       1.78
+      ],
+      "blick_ende": [
+       0.47,
+       1.08,
+       0.2
+      ],
+      "easing": "raus"
+     }
+    }
+   ]
+  },
+  {
+   "id": "E03",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S02-0.1",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.45,
+      0,
+      0.2
+     ],
+     "richtung": 2,
+     "ausdruck": "wow"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "brief",
+     "typ": "roter_brief",
+     "pos": [
+      0.8,
+      6.5,
+      3.4
+     ],
+     "neigung": 80,
+     "groesse": 1.7,
+     "leuchten": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "haende_hoch",
+     "von": "S02-0.1",
+     "bis": "S02~means+0.25"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.45,
+      0,
+      0.3
+     ],
+     "von": "S02-0.1",
+     "bis": "S02~means+0.25",
+     "farbe": "#e0403a",
+     "radius": 0.8,
+     "hoehe": 30,
+     "aufbau": 0,
+     "boden": true,
+     "staub": 40,
+     "helligkeit": 0.7,
+     "licht": 0.6
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "brief",
+     "nach": [
+      0.6,
+      2.2,
+      1.0
+     ],
+     "von": "S02-0.1",
+     "bis": "S02~means+0.25",
+     "ausrichten": false,
+     "verlauf": "linear"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       8.2,
+       5.4
+      ],
+      "blick": [
+       0.5,
+       0.9,
+       0.3
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E04",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S02~means+0.25",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.45,
+      0,
+      0.2
+     ],
+     "richtung": 2
+    }
+   },
+   "requisiten": [
+    {
+     "id": "brief",
+     "typ": "roter_brief",
+     "an": "nia.haende",
+     "offen": 1,
+     "leuchten": 1,
+     "text": "BEAT ME ONCE, FAIR AND SQUARE."
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "detail",
+      "ziel": "brief",
+      "bild_y": 0.36,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "E05",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S03-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      1.25,
+      0,
+      0.9
+     ],
+     "richtung": 165,
+     "ausdruck": "traurig"
+    },
+    "toby": {
+     "pos": [
+      0.25,
+      0.42,
+      0.9
+     ],
+     "richtung": 180,
+     "haltung": "sitzen",
+     "ausdruck": "besorgt"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "karton",
+     "pos": [
+      0.25,
+      0,
+      1.0
+     ],
+     "masse": [
+      0.7,
+      0.42,
+      0.6
+     ]
+    },
+    {
+     "id": "auto",
+     "typ": "auto",
+     "pos": [
+      0.6,
+      0,
+      7.2
+     ],
+     "richtung": 90
+    },
+    {
+     "id": "kd",
+     "typ": "karton",
+     "pos": [
+      0.4,
+      1.62,
+      7.2
+     ],
+     "masse": [
+      0.9,
+      0.5,
+      0.7
+     ]
+    },
+    {
+     "id": "kd2",
+     "typ": "karton",
+     "pos": [
+      -0.5,
+      1.62,
+      7.2
+     ],
+     "masse": [
+      0.6,
+      0.4,
+      0.6
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "schulterzucken",
+     "von": "S03~Toby",
+     "dauer": 1.2
+    },
+    {
+     "wer": "nia",
+     "was": "anschauen",
+     "von": "S03-0.05",
+     "bis": "S04-0.05",
+     "ziel": "toby"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       1.85,
+       -2.6
+      ],
+      "blick": [
+       0.65,
+       0.62,
+       3
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E06",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S04-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.45,
+      0,
+      0.2
+     ],
+     "richtung": 2,
+     "ausdruck": "den_traenen_nah"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "ausdruck": "entschlossen",
+     "von": "S04~ready+0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.1,
+       1.42,
+       1.78
+      ],
+      "blick": [
+       0.46,
+       1.12,
+       0.2
+      ],
+      "fov": 45,
+      "bewegung": "statisch",
+      "freie_sicht": false,
+      "pos_ende": [
+       0.98,
+       1.41,
+       1.52
+      ],
+      "blick_ende": [
+       0.46,
+       1.17,
+       0.2
+      ],
+      "easing": "sanft"
+     }
+    }
+   ]
+  },
+  {
+   "id": "E07",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S05-0.1",
+   "requisiten": [
+    {
+     "id": "tisch",
+     "typ": "tisch",
+     "pos": [
+      0.35,
+      0,
+      0.1
+     ],
+     "breite": 1.2,
+     "tiefe": 0.8
+    },
+    {
+     "id": "brett",
+     "typ": "spielbrett",
+     "pos": [
+      0.35,
+      0.752,
+      0.1
+     ]
+    },
+    {
+     "id": "s1",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.22,
+      0.79,
+      -0.117
+     ]
+    },
+    {
+     "id": "s2",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.393,
+      0.79,
+      -0.117
+     ]
+    },
+    {
+     "id": "s3",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.307,
+      0.79,
+      -0.03
+     ]
+    },
+    {
+     "id": "s4",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.48,
+      0.79,
+      0.143
+     ]
+    },
+    {
+     "id": "s5",
+     "typ": "spielstein",
+     "farbe": "#ff6a3d",
+     "pos": [
+      0.22,
+      0.79,
+      0.23
+     ]
+    },
+    {
+     "id": "s6",
+     "typ": "spielstein",
+     "farbe": "#ff6a3d",
+     "pos": [
+      0.393,
+      0.79,
+      0.23
+     ]
+    },
+    {
+     "id": "s7",
+     "typ": "spielstein",
+     "farbe": "#ff6a3d",
+     "pos": [
+      0.48,
+      0.79,
+      0.317
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.307,
+      0.8,
+      -0.03
+     ],
+     "von": "S05-0.1",
+     "bis": "S05~with-0.05",
+     "farbe": "#dfe8ff",
+     "radius": 0.1,
+     "hoehe": 4,
+     "aufbau": 0,
+     "boden": false,
+     "staub": 12,
+     "helligkeit": 0.35,
+     "licht": 0
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.48,
+      0.8,
+      0.143
+     ],
+     "von": "S05-0.1",
+     "bis": "S05~with-0.05",
+     "farbe": "#dfe8ff",
+     "radius": 0.1,
+     "hoehe": 4,
+     "aufbau": 0,
+     "boden": false,
+     "staub": 12,
+     "helligkeit": 0.35,
+     "licht": 0
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s3",
+     "nach": [
+      0.307,
+      0.79,
+      0.057
+     ],
+     "bogen": 0.1,
+     "von": "S05-0.1",
+     "bis": "S05~plays+0.4",
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s4",
+     "nach": [
+      0.393,
+      0.79,
+      0.143
+     ],
+     "bogen": 0.1,
+     "von": "S05~plays",
+     "bis": "S05~with-0.05",
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.62,
+       1.62,
+       1.0
+      ],
+      "blick": [
+       0.35,
+       0.7,
+       0.12
+      ],
+      "fov": 38,
+      "bewegung": "statisch",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E08",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S05~with-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      1.02,
+      0,
+      0.95
+     ],
+     "richtung": 190
+    },
+    "mond": {
+     "pos": [
+      0.35,
+      0.35,
+      -2.2
+     ],
+     "richtung": 4,
+     "ausdruck": "hochnaesig"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tisch",
+     "typ": "tisch",
+     "pos": [
+      0.35,
+      0,
+      0.1
+     ],
+     "breite": 1.2,
+     "tiefe": 0.8
+    },
+    {
+     "id": "brett",
+     "typ": "spielbrett",
+     "pos": [
+      0.35,
+      0.752,
+      0.1
+     ]
+    },
+    {
+     "id": "s1",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.22,
+      0.79,
+      -0.117
+     ]
+    },
+    {
+     "id": "s2",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.393,
+      0.79,
+      -0.117
+     ]
+    },
+    {
+     "id": "s3",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.133,
+      0.92,
+      -0.03
+     ]
+    },
+    {
+     "id": "s4",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.48,
+      0.79,
+      0.143
+     ]
+    },
+    {
+     "id": "s5",
+     "typ": "spielstein",
+     "farbe": "#ff6a3d",
+     "pos": [
+      0.22,
+      0.79,
+      0.23
+     ]
+    },
+    {
+     "id": "s6",
+     "typ": "spielstein",
+     "farbe": "#ff6a3d",
+     "pos": [
+      0.393,
+      0.79,
+      0.23
+     ]
+    },
+    {
+     "id": "s7",
+     "typ": "spielstein",
+     "farbe": "#ff6a3d",
+     "pos": [
+      0.48,
+      0.79,
+      0.317
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.113,
+      0.8,
+      -0.03
+     ],
+     "von": "S05~with-0.05",
+     "bis": "S06-0.05",
+     "farbe": "#dfe8ff",
+     "radius": 0.1,
+     "hoehe": 4,
+     "aufbau": 0,
+     "boden": false,
+     "staub": 10,
+     "helligkeit": 0.18,
+     "licht": 0
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s1",
+     "nach": [
+      0.22,
+      0.79,
+      0.057
+     ],
+     "bogen": 0.1,
+     "von": "S05~moonbeams",
+     "dauer": 0.5,
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.35,
+       2.45,
+       2.42
+      ],
+      "blick": [
+       0.25,
+       1.25,
+       -0.8
+      ],
+      "fov": 66,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E09",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S06-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.35,
+      0,
+      0.8
+     ],
+     "richtung": 180,
+     "ausdruck": "enttaeuscht"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tisch",
+     "typ": "tisch",
+     "pos": [
+      0.35,
+      0,
+      0.1
+     ],
+     "breite": 1.2,
+     "tiefe": 0.8
+    },
+    {
+     "id": "brett",
+     "typ": "spielbrett",
+     "pos": [
+      0.35,
+      0.752,
+      0.1
+     ]
+    },
+    {
+     "id": "s1",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.22,
+      0.79,
+      -0.117
+     ]
+    },
+    {
+     "id": "s2",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.393,
+      0.79,
+      -0.117
+     ]
+    },
+    {
+     "id": "s3",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.307,
+      0.79,
+      -0.03
+     ]
+    },
+    {
+     "id": "s4",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.48,
+      0.79,
+      0.143
+     ]
+    },
+    {
+     "id": "s5",
+     "typ": "spielstein",
+     "farbe": "#ff6a3d",
+     "pos": [
+      0.2,
+      0.85,
+      0.3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "verbeugen",
+     "von": "S06+0.2",
+     "bis": "S07-0.05",
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "pos": [
+      0.35,
+      2.6,
+      -3.2
+     ],
+     "von": "S06-0.05",
+     "bis": "S07-0.05",
+     "farbe": "#dfe8ff",
+     "staerke": 1.5,
+     "pulsieren": false
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.2,
+      0.8,
+      0.3
+     ],
+     "von": "S06-0.05",
+     "bis": "S07-0.05",
+     "farbe": "#dfe8ff",
+     "radius": 0.1,
+     "hoehe": 4,
+     "aufbau": 0,
+     "boden": false,
+     "staub": 12,
+     "helligkeit": 0.3,
+     "licht": 0
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s5",
+     "nach": [
+      0.2,
+      2.6,
+      0.3
+     ],
+     "von": "S06-0.05",
+     "bis": "S07-0.05",
+     "ausrichten": false,
+     "verlauf": "rein"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.95,
+       1.4,
+       -1.75
+      ],
+      "blick": [
+       0.35,
+       0.95,
+       0.75
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E10",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S07-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.1,
+      0,
+      0.9
+     ],
+     "richtung": 172
+    },
+    "toby": {
+     "pos": [
+      1.0,
+      0,
+      0.9
+     ],
+     "richtung": 176
+    },
+    "mond": {
+     "pos": [
+      2.2,
+      3.4,
+      -0.6
+     ],
+     "richtung": -2,
+     "ausdruck": "vertraeumt"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kamin",
+     "typ": "schornstein",
+     "pos": [
+      1.5,
+      4.2,
+      -5.8
+     ],
+     "schief": 0.1,
+     "luecke": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "anschauen",
+     "von": "S07-0.05",
+     "bis": "S07~on-0.05",
+     "ziel": "mond"
+    },
+    {
+     "wer": "toby",
+     "was": "anschauen",
+     "von": "S07-0.05",
+     "bis": "S07~on-0.05",
+     "ziel": "mond"
+    },
+    {
+     "wer": "mond",
+     "was": "schweben_zu",
+     "ziel": [
+      3.0,
+      4.6,
+      -3.9
+     ],
+     "hoehe": 4.6,
+     "drehen": 0,
+     "taumeln": 0,
+     "von": "S07-0.05",
+     "bis": "S07~does"
+    },
+    {
+     "wer": "mond",
+     "was": "schubbern",
+     "tempo": 1,
+     "weite": 1,
+     "von": "S07~does",
+     "bis": "S07~on-0.05",
+     "ausdruck": "vertraeumt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       3.6,
+       10.4
+      ],
+      "blick": [
+       1.95,
+       4.1,
+       -4
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E11",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S07~on-0.05",
+   "figuren": {
+    "mond": {
+     "pos": [
+      3.2,
+      4.6,
+      -3.9
+     ],
+     "richtung": -8,
+     "ausdruck": "vertraeumt"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kamin",
+     "typ": "schornstein",
+     "pos": [
+      1.5,
+      4.2,
+      -5.8
+     ],
+     "schief": 0.3,
+     "luecke": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mond",
+     "ausdruck": "kichern",
+     "von": "S07~chimney"
+    },
+    {
+     "wer": "mond",
+     "was": "schubbern",
+     "tempo": 1,
+     "weite": 1,
+     "von": "S07~on-0.05",
+     "bis": "S08-0.05",
+     "ausdruck": "kichern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "pos": [
+      1.6,
+      7.3,
+      -5.2
+     ],
+     "von": "S07~on-0.05",
+     "bis": "S08-0.05",
+     "farben": [
+      "#c0452f",
+      "#d9603f"
+     ],
+     "anzahl": 45,
+     "staerke": 2.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.4,
+       2.3
+      ],
+      "blick": [
+       2.35,
+       5.5,
+       -4
+      ],
+      "fov": 58,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E12",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S08-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.15,
+      0,
+      1.1
+     ],
+     "richtung": -120,
+     "ausdruck": "stolz"
+    },
+    "mond": {
+     "pos": [
+      0.45,
+      0.5,
+      -2.2
+     ],
+     "richtung": 0,
+     "ausdruck": "skeptisch"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "l0",
+     "typ": "stehlampe",
+     "pos": [
+      -0.75,
+      0,
+      0.9
+     ],
+     "leuchtet": false,
+     "bis": "S08~lamp"
+    },
+    {
+     "id": "l1",
+     "typ": "stehlampe",
+     "pos": [
+      -0.75,
+      0,
+      0.9
+     ],
+     "leuchtet": true,
+     "von": "S08~lamp"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "zeigen",
+     "von": "S08-0.05",
+     "bis": "S08~against-0.05",
+     "ziel": [
+      -0.75,
+      1.35,
+      0.9
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       3.0,
+       6.6
+      ],
+      "blick": [
+       0.2,
+       0.6,
+       -0.6
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E13",
+   "ort": {
+    "name": "stadt_luftbild",
+    "wolken": false
+   },
+   "licht": {
+    "stimmung": "vollmondnacht",
+    "wechsel": [
+     {
+      "zu": "tag",
+      "von": "S08~god-0.05",
+      "dauer": 0.12
+     }
+    ]
+   },
+   "von": "S08~against-0.05",
+   "figuren": {
+    "mond_r": {
+     "pos": [
+      0,
+      20,
+      -14
+     ],
+     "richtung": 0,
+     "ausdruck": "hochnaesig"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mond_r",
+     "ausdruck": "jubel",
+     "von": "S08~god"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "pos": [
+      0,
+      30,
+      -4
+     ],
+     "von": "S08~god-0.05",
+     "dauer": 0.45,
+     "staerke": 2.5
+    },
+    {
+     "typ": "leuchten",
+     "pos": [
+      0,
+      27,
+      -6
+     ],
+     "von": "S08~god",
+     "bis": "S09-0.05",
+     "farbe": "#ffffff",
+     "staerke": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       29,
+       40
+      ],
+      "blick": [
+       0,
+       22.6,
+       -10
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E14",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S09-0.05",
+   "figuren": {
+    "mond": {
+     "pos": [
+      3.2,
+      4.6,
+      -3.9
+     ],
+     "richtung": -8,
+     "ausdruck": "kichern"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kamin",
+     "typ": "schornstein",
+     "pos": [
+      1.5,
+      4.2,
+      -5.8
+     ],
+     "schief": 0.6,
+     "luecke": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mond",
+     "was": "schubbern",
+     "tempo": 1.5,
+     "weite": 1,
+     "von": "S09-0.05",
+     "bis": "S09~wiggle",
+     "ausdruck": "kichern"
+    },
+    {
+     "wer": "mond",
+     "ausdruck": "unschuldig",
+     "von": "S09~wiggle-0.1"
+    },
+    {
+     "wer": "mond",
+     "was": "hopsen",
+     "hoehe": 0.15,
+     "von": "S09~wiggle+0.2",
+     "bis": "S10-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "pos": [
+      1.6,
+      7.3,
+      -5.2
+     ],
+     "von": "S09-0.05",
+     "bis": "S10-0.05",
+     "farben": [
+      "#c0452f",
+      "#d9603f"
+     ],
+     "anzahl": 45,
+     "staerke": 2.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.4,
+       2.3
+      ],
+      "blick": [
+       2.45,
+       5.7,
+       -4
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E15",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S10-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.4,
+      0,
+      0.2
+     ],
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h",
+     "typ": "handy",
+     "an": "nia.hand_rechts",
+     "text": "11:55"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "detail",
+      "ziel": "h",
+      "bild_y": 0.36,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "E16",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S10~is+0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.35,
+      0,
+      0.95
+     ],
+     "richtung": 180,
+     "ausdruck": "nachdenklich"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tisch",
+     "typ": "tisch",
+     "pos": [
+      0.35,
+      0,
+      0.1
+     ],
+     "breite": 1.2,
+     "tiefe": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "pos": [
+      0.35,
+      2.6,
+      -3.2
+     ],
+     "von": "S10~is+0.05",
+     "bis": "S11-0.1",
+     "farbe": "#dfe8ff",
+     "staerke": 1.5,
+     "pulsieren": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "ausdruck": "idee",
+     "von": "S10~pick-0.05"
+    },
+    {
+     "wer": "nia",
+     "ausdruck": "grinsen",
+     "von": "S10~pick+0.35"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.55,
+       1.3,
+       -0.85
+      ],
+      "blick": [
+       0.35,
+       1.0,
+       0.95
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E17",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S11-0.1",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.3,
+      0,
+      0.78
+     ],
+     "richtung": 180,
+     "ausdruck": "frech"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tisch",
+     "typ": "tisch",
+     "pos": [
+      0.35,
+      0,
+      0.1
+     ],
+     "breite": 1.2,
+     "tiefe": 0.8
+    },
+    {
+     "id": "brett",
+     "typ": "spielbrett",
+     "pos": [
+      0.35,
+      0.752,
+      0.1
+     ]
+    },
+    {
+     "id": "s1",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.22,
+      0.79,
+      -0.117
+     ]
+    },
+    {
+     "id": "s2",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.393,
+      0.79,
+      -0.117
+     ]
+    },
+    {
+     "id": "s3",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.307,
+      0.79,
+      -0.03
+     ]
+    },
+    {
+     "id": "s4",
+     "typ": "spielstein",
+     "farbe": "#e6ecf8",
+     "pos": [
+      0.48,
+      0.79,
+      0.143
+     ]
+    },
+    {
+     "id": "s5",
+     "typ": "spielstein",
+     "farbe": "#ff6a3d",
+     "pos": [
+      0.22,
+      0.79,
+      0.23
+     ]
+    },
+    {
+     "id": "s6",
+     "typ": "spielstein",
+     "farbe": "#ff6a3d",
+     "pos": [
+      0.393,
+      0.79,
+      0.23
+     ]
+    },
+    {
+     "id": "s7",
+     "typ": "spielstein",
+     "farbe": "#ff6a3d",
+     "pos": [
+      0.48,
+      0.79,
+      0.317
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "armdruecken",
+     "von": "S11-0.1",
+     "bis": "S12-0.05",
+     "ziel": [
+      -0.02,
+      1.12,
+      0.2
+     ],
+     "hand": "links",
+     "gewinnt": 0.3,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "pos": [
+      0.35,
+      2.6,
+      -3.2
+     ],
+     "von": "S11-0.1",
+     "bis": "S12-0.05",
+     "farbe": "#dfe8ff",
+     "staerke": 1.5,
+     "pulsieren": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s1",
+     "nach": [
+      0.224,
+      0.79,
+      -0.117
+     ],
+     "bogen": 0.06999999999999999,
+     "von": "S11~wrestling+0.02",
+     "dauer": 0.4,
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s2",
+     "nach": [
+      0.397,
+      0.79,
+      -0.117
+     ],
+     "bogen": 0.08,
+     "von": "S11~wrestling+0.02",
+     "dauer": 0.4,
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s3",
+     "nach": [
+      0.311,
+      0.79,
+      -0.03
+     ],
+     "bogen": 0.09,
+     "von": "S11~wrestling+0.02",
+     "dauer": 0.4,
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s4",
+     "nach": [
+      0.484,
+      0.79,
+      0.143
+     ],
+     "bogen": 0.06,
+     "von": "S11~wrestling+0.02",
+     "dauer": 0.4,
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s5",
+     "nach": [
+      0.224,
+      0.79,
+      0.23
+     ],
+     "bogen": 0.06999999999999999,
+     "von": "S11~wrestling+0.02",
+     "dauer": 0.4,
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s6",
+     "nach": [
+      0.397,
+      0.79,
+      0.23
+     ],
+     "bogen": 0.08,
+     "von": "S11~wrestling+0.02",
+     "dauer": 0.4,
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "s7",
+     "nach": [
+      0.484,
+      0.79,
+      0.317
+     ],
+     "bogen": 0.09,
+     "von": "S11~wrestling+0.02",
+     "dauer": 0.4,
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.25,
+       1.45,
+       -1.7
+      ],
+      "blick": [
+       0.25,
+       0.92,
+       0.7
+      ],
+      "fov": 54,
+      "bewegung": "schnell_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E18",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S12-0.05",
+   "figuren": {
+    "mond": {
+     "pos": [
+      0.35,
+      0.7,
+      -2.3
+     ],
+     "richtung": 0,
+     "ausdruck": "neutral"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mond",
+     "ausdruck": "schaut_links",
+     "von": "S12~left"
+    },
+    {
+     "wer": "mond",
+     "ausdruck": "schaut_rechts",
+     "von": "S12~right"
+    },
+    {
+     "wer": "mond",
+     "ausdruck": "verwirrt",
+     "von": "S12.ende"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       2.5,
+       5.7
+      ],
+      "blick": [
+       0.35,
+       1.5,
+       -0.8
+      ],
+      "fov": 50,
+      "bewegung": "statisch",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E19",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S13-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.75,
+      0,
+      0.95
+     ],
+     "richtung": 190,
+     "ausdruck": "frech"
+    },
+    "toby": {
+     "pos": [
+      -0.95,
+      0,
+      0.5
+     ],
+     "richtung": 150,
+     "ausdruck": "baff"
+    },
+    "mond": {
+     "pos": [
+      0.35,
+      0.35,
+      -2.3
+     ],
+     "richtung": 0,
+     "ausdruck": "verwirrt"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tisch",
+     "typ": "tisch",
+     "pos": [
+      0.35,
+      0,
+      0.1
+     ],
+     "breite": 1.2,
+     "tiefe": 0.8
+    },
+    {
+     "id": "k1",
+     "typ": "karton",
+     "pos": [
+      -0.05,
+      0,
+      1.15
+     ],
+     "masse": [
+      0.5,
+      0.4,
+      0.45
+     ],
+     "richtung": 12
+    },
+    {
+     "id": "k2",
+     "typ": "karton",
+     "pos": [
+      1.6,
+      0,
+      0.35
+     ],
+     "masse": [
+      0.5,
+      0.4,
+      0.5
+     ],
+     "richtung": -15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "armdruecken",
+     "von": "S13-0.05",
+     "bis": "S14-0.1",
+     "ziel": [
+      0.3,
+      0.9,
+      0.1
+     ],
+     "hand": "links",
+     "ausdruck": "frech"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.45,
+       3.3,
+       6.6
+      ],
+      "blick": [
+       0.4,
+       1.45,
+       -0.6
+      ],
+      "fov": 50,
+      "bewegung": "statisch",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E20",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S14-0.1",
+   "figuren": {
+    "nia": {
+     "pos": [
+      1.05,
+      0,
+      0.5
+     ],
+     "richtung": 170,
+     "ausdruck": "jubel"
+    },
+    "toby": {
+     "pos": [
+      0.05,
+      0,
+      0.5
+     ],
+     "richtung": 190,
+     "ausdruck": "lachen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "jubeln",
+     "von": "S14-0.1",
+     "bis": "S15-0.05"
+    },
+    {
+     "wer": "toby",
+     "was": "jubeln",
+     "von": "S14-0.1",
+     "bis": "S15-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "pos": [
+      0.35,
+      2.6,
+      -3.2
+     ],
+     "von": "S14-0.1",
+     "bis": "S15-0.05",
+     "farbe": "#dfe8ff",
+     "staerke": 1.5,
+     "pulsieren": false
+    },
+    {
+     "typ": "feuerwerk",
+     "pos": [
+      0.5,
+      2,
+      12
+     ],
+     "von": "S14-0.1",
+     "dauer": 0.6,
+     "raketen": 6,
+     "hoehe": 9,
+     "breite": 12,
+     "staerke": 1.2
+    },
+    {
+     "typ": "goldstaub",
+     "pos": [
+      0.5,
+      2.0,
+      0.4
+     ],
+     "von": "S14-0.1",
+     "bis": "S15-0.05",
+     "anzahl": 160,
+     "radius": 1.8,
+     "farbe": "#e8eeff",
+     "farbe2": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.55,
+       0.6,
+       -2.3
+      ],
+      "blick": [
+       0.55,
+       1.28,
+       1.3
+      ],
+      "fov": 78,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     },
+     "uebergang": "weissblitz"
+    }
+   ]
+  },
+  {
+   "id": "E21",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S15-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      1.25,
+      0,
+      0.75
+     ],
+     "richtung": 195,
+     "ausdruck": "baff"
+    },
+    "toby": {
+     "pos": [
+      -0.75,
+      0,
+      0.75
+     ],
+     "richtung": 160,
+     "ausdruck": "baff"
+    },
+    "mond": {
+     "pos": [
+      0.35,
+      0.35,
+      -2.3
+     ],
+     "richtung": 0,
+     "ausdruck": "jubel"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "karton",
+     "pos": [
+      -0.05,
+      0,
+      1.15
+     ],
+     "masse": [
+      0.5,
+      0.4,
+      0.45
+     ],
+     "richtung": 12
+    },
+    {
+     "id": "k2",
+     "typ": "karton",
+     "pos": [
+      1.6,
+      0,
+      0.35
+     ],
+     "masse": [
+      0.5,
+      0.4,
+      0.5
+     ],
+     "richtung": -15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mond",
+     "was": "hopsen",
+     "von": "S15-0.05",
+     "bis": "S15~louder-0.05",
+     "hoehe": 0.9,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "k1",
+     "nach": [
+      -0.04,
+      0,
+      1.15
+     ],
+     "huepfer": 2,
+     "huepfhoehe": 0.25,
+     "von": "S15-0.05",
+     "bis": "S15~louder-0.05",
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "k2",
+     "nach": [
+      1.59,
+      0,
+      0.35
+     ],
+     "huepfer": 2,
+     "huepfhoehe": 0.25,
+     "von": "S15-0.05",
+     "bis": "S15~louder-0.05",
+     "ausrichten": false
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      0.35,
+      0,
+      -0.9
+     ],
+     "von": "S15~the",
+     "dauer": 0.6
+    },
+    {
+     "typ": "sterne",
+     "pos": [
+      -1.6,
+      2.6,
+      -0.9
+     ],
+     "von": "S15+0.05",
+     "dauer": 0.9
+    },
+    {
+     "typ": "sterne",
+     "pos": [
+      2.3,
+      2.6,
+      -0.9
+     ],
+     "von": "S15+0.15",
+     "dauer": 0.8
+    },
+    {
+     "typ": "goldstaub",
+     "pos": [
+      0.35,
+      2.6,
+      -0.4
+     ],
+     "von": "S15-0.05",
+     "bis": "S15~louder-0.05",
+     "anzahl": 200,
+     "radius": 2.4,
+     "farbe": "#e8eeff",
+     "farbe2": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.45,
+       2.8,
+       6.0
+      ],
+      "blick": [
+       0.4,
+       1.15,
+       -0.8
+      ],
+      "fov": 54,
+      "bewegung": "statisch",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E22",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S15~louder-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      1.0,
+      0,
+      0.55
+     ],
+     "richtung": 165,
+     "ausdruck": "skeptisch"
+    },
+    "toby": {
+     "pos": [
+      0.15,
+      0,
+      0.55
+     ],
+     "richtung": 195,
+     "ausdruck": "verwirrt"
+    }
+   },
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "pos": [
+      0.35,
+      2.6,
+      -3.2
+     ],
+     "von": "S15~louder-0.05",
+     "bis": "S16-0.1",
+     "farbe": "#dfe8ff",
+     "staerke": 1.5,
+     "pulsieren": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "anschauen",
+     "von": "S15~louder-0.05",
+     "bis": "S16-0.1",
+     "ziel": [
+      0.57,
+      1.0,
+      -0.1
+     ]
+    },
+    {
+     "wer": "toby",
+     "was": "anschauen",
+     "von": "S15~louder-0.05",
+     "bis": "S16-0.1",
+     "ziel": [
+      0.57,
+      1.0,
+      -0.1
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.58,
+       1.4,
+       -1.35
+      ],
+      "blick": [
+       0.57,
+       0.9,
+       0.55
+      ],
+      "fov": 62,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E23",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S16-0.1",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.05,
+      0,
+      0.2
+     ],
+     "richtung": 20,
+     "ausdruck": "entschlossen"
+    },
+    "toby": {
+     "pos": [
+      1.11,
+      0,
+      0.2
+     ],
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "zeigen",
+     "von": "S16-0.1",
+     "bis": "S16~world-0.1",
+     "ziel": [
+      0.53,
+      0.55,
+      0.4
+     ],
+     "hand": "links"
+    },
+    {
+     "wer": "toby",
+     "was": "zeigen",
+     "von": "S16-0.1",
+     "bis": "S16~world-0.1",
+     "ziel": [
+      0.53,
+      0.55,
+      0.4
+     ],
+     "hand": "rechts"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.55,
+       1.05,
+       2.2
+      ],
+      "blick": [
+       0.53,
+       0.6,
+       0.4
+      ],
+      "fov": 36,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E24",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": {
+    "stimmung": "vollmondnacht",
+    "wechsel": [
+     {
+      "zu": "silbertag",
+      "von": "S16~stops",
+      "dauer": 0.6
+     }
+    ]
+   },
+   "von": "S16~world-0.1",
+   "figuren": {
+    "nia_s": {
+     "pos": [
+      0.0,
+      0,
+      -0.6
+     ],
+     "richtung": 15,
+     "ausdruck": "wow"
+    },
+    "toby_s": {
+     "pos": [
+      0.85,
+      0,
+      -0.6
+     ],
+     "richtung": -15,
+     "ausdruck": "baff"
+    },
+    "katze": {
+     "pos": [
+      1.3,
+      0,
+      0.35
+     ],
+     "richtung": -60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "apfel",
+     "typ": "apfel",
+     "pos": [
+      0.02,
+      1.62,
+      0.7
+     ],
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "katze",
+     "was": "erstarren",
+     "haltung": "springen",
+     "hoehe": 0.3,
+     "von": "S16~world-0.1",
+     "bis": "S16~extra+0.15"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "zeitstopp",
+     "pos": [
+      0.5,
+      1.2,
+      -0.5
+     ],
+     "von": "S16~stops",
+     "bis": "S16~extra+0.15",
+     "farbe": "#dfe8ff",
+     "farbe2": "#ffffff",
+     "kuehl": 0.6,
+     "weiter": false,
+     "blitz": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.55,
+       1.7,
+       2.42
+      ],
+      "blick": [
+       0.5,
+       0.95,
+       -0.4
+      ],
+      "fov": 74,
+      "bewegung": "rausfahren",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E25",
+   "ort": {
+    "name": "stadt_luftbild",
+    "wolken": false
+   },
+   "licht": {
+    "stimmung": "vollmondnacht",
+    "wechsel": [
+     {
+      "zu": "silberstadt",
+      "von": "S16~extra+0.15",
+      "dauer": 0.5
+     }
+    ]
+   },
+   "von": "S16~extra+0.15",
+   "effekte": [
+    {
+     "typ": "zeitstopp",
+     "pos": [
+      0,
+      20,
+      -20
+     ],
+     "von": "S16~extra+0.15",
+     "bis": "S17-0.1",
+     "farbe": "#dfe8ff",
+     "farbe2": "#ffffff",
+     "radius": 200,
+     "welle": 1.0,
+     "kuehl": 0.4,
+     "weiter": false,
+     "blitz": 0
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S16~extra+0.15",
+     "bis": "S17-0.1",
+     "anzahl": 300,
+     "radius": 14,
+     "farbe": "#e8eeff",
+     "farbe2": "#ffffff",
+     "groesse": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "ansicht": "totale",
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "E26",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#dfe5ee",
+    "dachfarbe": "#94a2b6",
+    "tuerfarbe": "#a9b6c8",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "silbertag",
+   "von": "S17-0.1",
+   "figuren": {
+    "nia_s": {
+     "pos": [
+      0.72,
+      0,
+      0.7
+     ],
+     "richtung": 0
+    },
+    "toby_s": {
+     "pos": [
+      -0.32,
+      0,
+      0.7
+     ],
+     "richtung": 0
+    },
+    "mond_g": {
+     "pos": [
+      0.6,
+      1.6,
+      5.8
+     ],
+     "richtung": 180,
+     "ausdruck": "schuechtern"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mond_g",
+     "was": "drehen",
+     "um": 180,
+     "von": "S17-0.1",
+     "dauer": 1.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       -3.3
+      ],
+      "blick": [
+       0.5,
+       3.95,
+       8
+      ],
+      "fov": 70,
+      "bewegung": "statisch",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E27",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#dfe5ee",
+    "dachfarbe": "#94a2b6",
+    "tuerfarbe": "#a9b6c8",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "silbertag",
+   "von": "S18-0.05",
+   "figuren": {
+    "nia_s": {
+     "pos": [
+      0.72,
+      0,
+      0.7
+     ],
+     "richtung": 0
+    },
+    "toby_s": {
+     "pos": [
+      -0.32,
+      0,
+      0.7
+     ],
+     "richtung": 0
+    },
+    "mond_g": {
+     "pos": [
+      0.6,
+      1.6,
+      5.6
+     ],
+     "richtung": 0
+    }
+   },
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       -3.3
+      ],
+      "blick": [
+       0.5,
+       3.95,
+       8
+      ],
+      "fov": 70,
+      "bewegung": "statisch",
+      "freie_sicht": false,
+      "pos_ende": [
+       0.35,
+       2.6,
+       -1.2
+      ],
+      "blick_ende": [
+       0.6,
+       3.9,
+       2.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "E28",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#dfe5ee",
+    "dachfarbe": "#94a2b6",
+    "tuerfarbe": "#a9b6c8",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "silbertag",
+   "von": "S19-0.05",
+   "figuren": {
+    "mond": {
+     "pos": [
+      0.35,
+      0.35,
+      -2.3
+     ],
+     "richtung": 0,
+     "ausdruck": "peinlich"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mond",
+     "was": "reden",
+     "von": "S19-0.05",
+     "bis": "S19~he-0.05",
+     "gesten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       1.9,
+       3.1
+      ],
+      "blick": [
+       0.42,
+       1.3,
+       -0.8
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E29",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#dfe5ee",
+    "dachfarbe": "#94a2b6",
+    "tuerfarbe": "#a9b6c8",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "silbertag",
+   "von": "S19~he-0.05",
+   "figuren": {
+    "nia_s": {
+     "pos": [
+      0.1,
+      0,
+      -0.4
+     ],
+     "richtung": 0,
+     "ausdruck": "wow"
+    },
+    "toby_s": {
+     "pos": [
+      1.05,
+      0,
+      -0.4
+     ],
+     "richtung": 0,
+     "ausdruck": "baff"
+    }
+   },
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "pos": [
+      0.57,
+      1.4,
+      0.6
+     ],
+     "von": "S19~he-0.05",
+     "bis": "S20-0.1",
+     "anzahl": 140,
+     "radius": 1.0,
+     "farbe": "#e8eeff",
+     "farbe2": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.25,
+       2.2
+      ],
+      "blick": [
+       0.57,
+       0.8,
+       -0.4
+      ],
+      "fov": 64,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E30",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "erinnerung",
+   "von": "S20-0.1",
+   "figuren": {
+    "mond_e": {
+     "pos": [
+      3.2,
+      4.6,
+      -3.9
+     ],
+     "richtung": -8,
+     "ausdruck": "kichern"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kamin",
+     "typ": "schornstein",
+     "pos": [
+      1.5,
+      4.2,
+      -5.8
+     ],
+     "schief": 0.4,
+     "luecke": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mond_e",
+     "was": "schubbern",
+     "tempo": 1.2,
+     "weite": 1,
+     "von": "S20-0.1",
+     "bis": "S21-0.1",
+     "ausdruck": "kichern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "pos": [
+      1.6,
+      7.3,
+      -5.2
+     ],
+     "von": "S20-0.1",
+     "bis": "S21-0.1",
+     "farben": [
+      "#c0452f",
+      "#d9603f"
+     ],
+     "anzahl": 45,
+     "staerke": 2.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.4,
+       2.3
+      ],
+      "blick": [
+       2.35,
+       5.5,
+       -4
+      ],
+      "fov": 58,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     },
+     "uebergang": "weissblende"
+    }
+   ]
+  },
+  {
+   "id": "E31",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "erinnerung",
+   "von": "S21-0.1",
+   "figuren": {
+    "mond_e": {
+     "pos": [
+      2.6,
+      4.6,
+      -3.9
+     ],
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kamin",
+     "typ": "schornstein",
+     "pos": [
+      1.5,
+      4.2,
+      -5.8
+     ],
+     "schief": 0.4,
+     "luecke": false,
+     "bis": "S21~scratching"
+    },
+    {
+     "id": "kamin2",
+     "typ": "schornstein",
+     "pos": [
+      1.5,
+      4.2,
+      -5.8
+     ],
+     "schief": 0.6,
+     "luecke": true,
+     "luecke_seite": "rechts",
+     "von": "S21~scratching"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mond_e",
+     "was": "schubbern",
+     "tempo": 1.4,
+     "weite": 1,
+     "von": "S21-0.1",
+     "bis": "S22-0.05",
+     "ausdruck": "vertraeumt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "pos": [
+      1.8,
+      6.9,
+      -5.7
+     ],
+     "von": "S21-0.1",
+     "bis": "S22-0.05",
+     "farben": [
+      "#c0452f",
+      "#d9603f"
+     ],
+     "anzahl": 45,
+     "staerke": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       3.2,
+       6.9,
+       -12.4
+      ],
+      "blick": [
+       2.1,
+       6.1,
+       -5.4
+      ],
+      "fov": 42,
+      "bewegung": "statisch",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E32",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#dfe5ee",
+    "dachfarbe": "#94a2b6",
+    "tuerfarbe": "#a9b6c8",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "silbertag",
+   "von": "S22-0.05",
+   "figuren": {
+    "nia_s": {
+     "pos": [
+      0.15,
+      0,
+      -0.5
+     ],
+     "richtung": 8,
+     "ausdruck": "staunen"
+    },
+    "toby_s": {
+     "pos": [
+      1.0,
+      0,
+      -0.5
+     ],
+     "richtung": -8,
+     "ausdruck": "staunen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "f1",
+     "typ": "besen",
+     "pos": [
+      -0.28,
+      2.6,
+      -0.35
+     ],
+     "bis": "S22~arms"
+    },
+    {
+     "id": "f2",
+     "typ": "besen",
+     "pos": [
+      1.43,
+      2.6,
+      -0.35
+     ],
+     "bis": "S22~arms"
+    },
+    {
+     "id": "b1",
+     "typ": "besen",
+     "an": "nia_s.hand_rechts",
+     "von": "S22~arms"
+    },
+    {
+     "id": "b2",
+     "typ": "besen",
+     "an": "toby_s.hand_links",
+     "von": "S22~arms"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia_s",
+     "was": "haende_hoch",
+     "von": "S22-0.05",
+     "bis": "S22~arms-0.1"
+    },
+    {
+     "wer": "toby_s",
+     "was": "haende_hoch",
+     "von": "S22-0.05",
+     "bis": "S22~arms-0.1"
+    },
+    {
+     "wer": "nia_s",
+     "ausdruck": "grinsen",
+     "von": "S22~with"
+    },
+    {
+     "wer": "toby_s",
+     "ausdruck": "grinsen",
+     "von": "S22~with"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -0.28,
+      0,
+      -0.35
+     ],
+     "von": "S22-0.05",
+     "bis": "S23-0.05",
+     "farbe": "#dfe8ff",
+     "radius": 0.22,
+     "hoehe": 6,
+     "aufbau": 0,
+     "boden": false,
+     "staub": 16,
+     "helligkeit": 0.3,
+     "licht": 0
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      1.43,
+      0,
+      -0.35
+     ],
+     "von": "S22-0.05",
+     "bis": "S23-0.05",
+     "farbe": "#dfe8ff",
+     "radius": 0.22,
+     "hoehe": 6,
+     "aufbau": 0,
+     "boden": false,
+     "staub": 16,
+     "helligkeit": 0.3,
+     "licht": 0
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "f1",
+     "nach": [
+      -0.28,
+      0.35,
+      -0.35
+     ],
+     "von": "S22~somebody",
+     "bis": "S22~arms",
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "f2",
+     "nach": [
+      1.43,
+      0.35,
+      -0.35
+     ],
+     "von": "S22~somebody",
+     "bis": "S22~arms",
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.58,
+       1.4300000000000002,
+       2.9699999999999998
+      ],
+      "blick": [
+       0.57,
+       0.95,
+       -0.5
+      ],
+      "fov": 66,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E33",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#dfe5ee",
+    "dachfarbe": "#94a2b6",
+    "tuerfarbe": "#a9b6c8",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "silbertag",
+   "von": "S23-0.05",
+   "figuren": {
+    "nia_s": {
+     "pos": [
+      -0.45,
+      0,
+      0.35
+     ],
+     "richtung": 175,
+     "ausdruck": "lachen"
+    },
+    "toby_s": {
+     "pos": [
+      1.25,
+      0,
+      0.35
+     ],
+     "richtung": 185,
+     "ausdruck": "lachen"
+    },
+    "mond": {
+     "pos": [
+      0.4,
+      0.3,
+      -2.1
+     ],
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b1",
+     "typ": "besen",
+     "an": "nia_s.hand_rechts",
+     "neigen": 0.3
+    },
+    {
+     "id": "b2",
+     "typ": "besen",
+     "an": "toby_s.hand_links",
+     "neigen": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia_s",
+     "was": "schrubben",
+     "von": "S23-0.05",
+     "bis": "S23~all-0.05"
+    },
+    {
+     "wer": "toby_s",
+     "was": "schrubben",
+     "von": "S23-0.05",
+     "bis": "S23~all-0.05",
+     "hand": "links"
+    },
+    {
+     "wer": "mond",
+     "was": "brummen",
+     "von": "S23-0.05",
+     "bis": "S23~all-0.05",
+     "staerke": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "pos": [
+      0.4,
+      2.2,
+      -0.4
+     ],
+     "von": "S23-0.05",
+     "bis": "S23~all-0.05",
+     "anzahl": 160,
+     "radius": 1.6,
+     "farbe": "#e8eeff",
+     "farbe2": "#ffffff",
+     "steigen": -0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.45,
+       1.6,
+       2.42
+      ],
+      "blick": [
+       0.4,
+       1.75,
+       -1
+      ],
+      "fov": 80,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E34",
+   "ort": {
+    "name": "stadt_luftbild",
+    "wolken": false
+   },
+   "licht": "silberflug",
+   "von": "S23~all-0.05",
+   "figuren": {
+    "mond_f": {
+     "pos": [
+      0,
+      30,
+      0
+     ],
+     "richtung": 8,
+     "ausdruck": "kichern"
+    },
+    "nia_s": {
+     "pos": [
+      -0.55,
+      33.25,
+      1.5
+     ],
+     "richtung": 8,
+     "haltung": "sitzen",
+     "ausdruck": "jubel"
+    },
+    "toby_s": {
+     "pos": [
+      0.5,
+      33.25,
+      1.36
+     ],
+     "richtung": 8,
+     "haltung": "sitzen",
+     "ausdruck": "lachen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia_s",
+     "was": "winken",
+     "von": "S23~all-0.05",
+     "bis": "S24-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "pos": [
+      0,
+      32,
+      0
+     ],
+     "von": "S23~all-0.05",
+     "bis": "S24-0.1",
+     "anzahl": 200,
+     "radius": 4,
+     "farbe": "#e8eeff",
+     "farbe2": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       3.8,
+       32.4,
+       9.0
+      ],
+      "blick": [
+       0.0,
+       30.95,
+       0.4
+      ],
+      "fov": 58,
+      "bewegung": "statisch",
+      "freie_sicht": false,
+      "pos_ende": [
+       1.9,
+       31.8,
+       8.8
+      ],
+      "blick_ende": [
+       0.1,
+       31.0,
+       0.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "E35",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "morgen",
+   "von": "S24-0.1",
+   "figuren": {
+    "nia": {
+     "pos": [
+      1.75,
+      0,
+      3.35
+     ],
+     "richtung": 22,
+     "ausdruck": "den_traenen_nah"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "karton",
+     "pos": [
+      3.0,
+      1.35,
+      5.35
+     ],
+     "masse": [
+      0.5,
+      0.35,
+      0.4
+     ],
+     "richtung": 25
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "winken",
+     "von": "S24-0.1",
+     "bis": "S25-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "pos": [
+      2.7,
+      1.6,
+      3.9
+     ],
+     "von": "S24-0.1",
+     "bis": "S25-0.1",
+     "farbe": "#ffe9c8",
+     "staerke": 0.7,
+     "pulsieren": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "k1",
+     "nach": [
+      5.7,
+      1.9,
+      7.55
+     ],
+     "von": "S24-0.1",
+     "bis": "S25-0.1",
+     "ausrichten": false,
+     "verlauf": "reinraus"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       3.3,
+       2.75,
+       6.3
+      ],
+      "blick": [
+       2.0,
+       0.6,
+       1.9
+      ],
+      "fov": 50,
+      "bewegung": "statisch",
+      "freie_sicht": false,
+      "pos_ende": [
+       6.0,
+       3.3,
+       8.5
+      ],
+      "blick_ende": [
+       2.3,
+       0.5,
+       1.9
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "E36",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S25-0.1",
+   "figuren": {
+    "mond_g": {
+     "pos": [
+      0.4,
+      3.4,
+      9.5
+     ],
+     "richtung": 172,
+     "ausdruck": "unschuldig"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mond_g",
+     "was": "schubbern",
+     "tempo": 0.9,
+     "weite": 0.5,
+     "von": "S25-0.1",
+     "bis": "S25~itch-0.05",
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       0.5,
+       -2.6
+      ],
+      "blick": [
+       0.45,
+       5.0,
+       8
+      ],
+      "fov": 72,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E37",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S25~itch-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0.4,
+      0,
+      0.2
+     ],
+     "richtung": 0,
+     "ausdruck": "grinsen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b1",
+     "typ": "besen",
+     "an": "nia.hand_rechts"
+    },
+    {
+     "id": "b2",
+     "typ": "besen",
+     "an": "nia.hand_links"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.42,
+       1.42,
+       2.75
+      ],
+      "blick": [
+       0.4,
+       0.98,
+       0.2
+      ],
+      "fov": 62,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E38",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S25.ende+0.02",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.35,
+      0,
+      0.6
+     ],
+     "richtung": 70,
+     "ausdruck": "jubel"
+    },
+    "toby": {
+     "pos": [
+      0.91,
+      0.5,
+      0.55
+     ],
+     "richtung": -55,
+     "ausdruck": "lachen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "schweben_zu",
+     "ziel": [
+      0.91,
+      0,
+      0.55
+     ],
+     "hoehe": 0,
+     "drehen": -65,
+     "taumeln": 0.1,
+     "wippen": 0,
+     "von": "S25.ende+0.02",
+     "bis": "S26~so+0.05"
+    },
+    {
+     "wer": "nia",
+     "was": "rennen_zu",
+     "ziel": [
+      0.19,
+      0,
+      0.55
+     ],
+     "ende_richtung": 88,
+     "von": "S26-0.25",
+     "bis": "S26~so+0.05"
+    },
+    {
+     "wer": "nia",
+     "was": "kuscheln",
+     "ziel": "toby",
+     "seite": "rechts",
+     "drehung": 1.35,
+     "von": "S26~so+0.05",
+     "bis": "S27-0.05"
+    },
+    {
+     "wer": "toby",
+     "was": "kuscheln",
+     "ziel": "nia",
+     "seite": "links",
+     "drehung": 1.35,
+     "von": "S26~so+0.05",
+     "bis": "S27-0.05"
+    },
+    {
+     "wer": "nia",
+     "ausdruck": "geruehrt",
+     "von": "S26~does"
+    },
+    {
+     "wer": "toby",
+     "ausdruck": "geruehrt",
+     "von": "S26~does"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.91,
+      0,
+      0.55
+     ],
+     "von": "S25.ende+0.02",
+     "bis": "S27-0.05",
+     "farbe": "#dfe8ff",
+     "radius": 0.7,
+     "hoehe": 30,
+     "aufbau": 0,
+     "boden": true,
+     "staub": 40,
+     "helligkeit": 0.14,
+     "licht": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.55,
+       1.6,
+       2.42
+      ],
+      "blick": [
+       0.55,
+       1.2,
+       0.55
+      ],
+      "fov": 70,
+      "bewegung": "statisch",
+      "freie_sicht": false,
+      "pos_ende": [
+       0.55,
+       1.35,
+       2.1
+      ],
+      "blick_ende": [
+       0.55,
+       0.86,
+       0.55
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "E39",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S27-0.05",
+   "figuren": {
+    "mond": {
+     "pos": [
+      0.35,
+      0.6,
+      -2.3
+     ],
+     "richtung": 0,
+     "ausdruck": "kichern"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mond",
+     "was": "reden",
+     "von": "S27-0.05",
+     "bis": "S27~says",
+     "gesten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       0.95,
+       2.35
+      ],
+      "blick": [
+       0.45,
+       1.45,
+       -0.8
+      ],
+      "fov": 78,
+      "bewegung": "leicht_ran",
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "E40",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#e9dccb",
+    "dachfarbe": "#a8483a",
+    "tuerfarbe": "#2f6f73",
+    "hundehuette": false,
+    "tuer_offen": 1,
+    "wolken": 0
+   },
+   "licht": "vollmondnacht",
+   "von": "S27~says-0.05",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.25,
+      0.95,
+      2.0
+     ],
+     "richtung": 0
+    },
+    "toby": {
+     "pos": [
+      -1.05,
+      0.8,
+      2.0
+     ],
+     "richtung": 0
+    },
+    "mond_m": {
+     "pos": [
+      0.5,
+      0.25,
+      5.3
+     ],
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b1",
+     "typ": "besen",
+     "an": "nia.hand_rechts",
+     "neigen": 0
+    },
+    {
+     "id": "b2",
+     "typ": "besen",
+     "an": "toby.hand_rechts",
+     "neigen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "schrubben",
+     "hoch": 2.3,
+     "von": "S27~says-0.05",
+     "dauer": 3.5
+    },
+    {
+     "wer": "toby",
+     "was": "schrubben",
+     "hoch": 2.3,
+     "von": "S27~says-0.05",
+     "dauer": 3.5
+    },
+    {
+     "wer": "mond_m",
+     "was": "brummen",
+     "staerke": 2,
+     "von": "S27.ende",
+     "dauer": 2.3
+    },
+    {
+     "wer": "nia",
+     "was": "schweben_zu",
+     "ziel": [
+      1.2,
+      0.95,
+      2.0
+     ],
+     "hoehe": 0.95,
+     "drehen": 0,
+     "taumeln": 0.05,
+     "von": "S27~Moon-0.15",
+     "dauer": 0.7
+    },
+    {
+     "wer": "toby",
+     "was": "schweben_zu",
+     "ziel": [
+      0.52,
+      0.8,
+      2.0
+     ],
+     "hoehe": 0.8,
+     "drehen": 0,
+     "taumeln": 0.05,
+     "von": "S27~Moon-0.15",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.0,
+      0,
+      2.0
+     ],
+     "von": "S27~says-0.05",
+     "bis": "S27.ende+2.4",
+     "farbe": "#dfe8ff",
+     "radius": 1.6,
+     "hoehe": 14,
+     "aufbau": 0,
+     "boden": true,
+     "staub": 40,
+     "helligkeit": 0.12,
+     "licht": 0.3
+    },
+    {
+     "typ": "goldstaub",
+     "pos": [
+      0.5,
+      3.0,
+      2.6
+     ],
+     "von": "S27.ende-0.1",
+     "bis": "S27.ende+2.4",
+     "anzahl": 220,
+     "radius": 1.8,
+     "farbe": "#e8eeff",
+     "farbe2": "#ffffff",
+     "steigen": -0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       -2.4
+      ],
+      "blick": [
+       0.25,
+       2.7,
+       8
+      ],
+      "fov": 70,
+      "bewegung": "statisch",
+      "freie_sicht": false,
+      "pos_ende": [
+       0.05,
+       1.7,
+       -3.4
+      ],
+      "blick_ende": [
+       0.25,
+       2.9,
+       8
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 1
+ }
+}

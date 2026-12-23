@@ -36,10 +36,8 @@ registriereEffekt({
     return {
       objekt,
       update(l, info) {
-        if (!inner) {
-          inner = huelle(objekt, o.requisit).children[0];
-          if (!inner || typeof inner.userData.faellen !== 'function') throw new Error(`Effekt „baum_faellt“: Requisit „${o.requisit}“ kann nicht gefällt werden (geht mit „waldbaum“).`);
-        }
+        if (!inner) inner = huelle(objekt, o.requisit).children[0] || null;
+        if (!inner || typeof inner.userData.faellen !== 'function') return;   // kein „waldbaum“: nichts tun (wie ast_faellt)
         const T = Math.max(0.05, Math.min(o.aufprall, Math.max(info.dauer, 0.06) - 0.01));
         let w;
         if (l < T) {
