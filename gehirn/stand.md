@@ -53,6 +53,10 @@
 - **PAUSE (Wochen-Limit) bis 25.12. 13:00 UTC** – danach automatisch weiter (einmaliger Auftrag 25.12. 13:20 UTC):
   englische Stimme + 008–011/Anime auf Englisch, dann 012 und 013 auf Englisch.
 
+- **Aufgabenliste des Besitzers (23.12.)** wörtlich in `gehirn/aufgaben-besitzer.md`, abgeglichen in
+  `gehirn/aufgaben-abgleich.md`: 7 Kategorien, tägliche Viral-Recherche (72 h), Masterprompts + 30-s-Prompts,
+  Serien-/Figuren-Datenbank, Freitagsbericht. Reihenfolge ab 25.12.: dort Abschnitt 4.
+
 ## Als Nächstes
 **NEU (Besitzer, 20.12. ca. 14:50 UTC): alle Videos auf ENGLISCH mit einer gefühlvolleren KI-Stimme** (Workflow
 englische-stimme; danach 008–013 + Anime-Test englisch neu). **FOKUS (Besitzer, 20.12. nachmittags): nur die Klötzchen-/Roblox-Videos.** Immer als **Short: 9:16, 1080 × 1920, 30 fps, höchstens 60 s**

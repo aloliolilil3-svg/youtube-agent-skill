@@ -43,6 +43,7 @@ Ausführlicher Stand: `gehirn/stand.md` (Arbeitsgehirn).
   scripts/<name>-<lauf>.js, resumeFromRunId: <lauf>}).
 
 ## PAUSE WEGEN WOCHEN-LIMIT (bis 25.12. 13:00 UTC)
+- NEU 23.12.: Aufgabenliste des Besitzers → gehirn/aufgaben-abgleich.md (Abschnitt 4 = Reihenfolge nach dem Reset).
 - Am 25.12. 13:20 UTC weckt der einmalige Auftrag trig_01TR6WSTgYLpL4rWJyaSxioY diese Sitzung: Wächter
   trig_01ACcVt8w6tg6Scct3oWex8C wieder einschalten, dann die Workflows unten fortsetzen.
 
