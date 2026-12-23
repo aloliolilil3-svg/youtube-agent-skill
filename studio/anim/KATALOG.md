@@ -4264,7 +4264,7 @@ Riesiger, freundlicher Stier aus Gewitterwolken (Film 081): Körper aus dicken, 
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
-| `groesse` | Zahl (≥ 0.3, ≤ 3) | `1` | Skalierung (1 = Schulter ≈ 4 m, Hörner ≈ 4.3 m; 2 = 8 m) |
+| `groesse` | Zahl (≥ 0.3, ≤ 3) | `1` | Skalierung (1 = Schulter ≈ 4 m, Hörner 4.4 m breit; 2 = 8 m) |
 | `sturm` | Zahl (≥ 0, ≤ 1) | `1` | 1 = dunkles Gewittergrau mit Blitzen … 0 = weiße Schönwetterwolke |
 | `blitze` | true/false | `true` | Blitze zucken im Inneren (nur bei sturm > 0.25) |
 | `hornfarbe` | Farbe | `#f2c230` | Hörner (gold, leuchten leicht) |

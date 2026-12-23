@@ -58,7 +58,7 @@ function wolkenstierMasse(a) {
     arm_b: W.beinB * g, arm_l: W.beinL * g, arm_x: W.beinX * g, arm_y: W.rumpf.h * g,
     kopf_b: W.kopf.b * g, kopf_h: W.kopf.h * g, kopf_t: W.kopf.t * g, hals: W.hals.y * g,
     kopfMitte, augen: kopfMitte + 0.25 * g, hoehe: 4.35 * g, brust: 2.7 * g,
-    breite: 3.0 * g, schritt: 1.5 * g, reichweite: 0.9 * g,
+    breite: 4.0 * g, schritt: 1.5 * g, reichweite: 0.9 * g,
   });
 }
 
@@ -565,7 +565,7 @@ registriereKoerper({
   name: 'wolkenstier', aliase: ['gewitterstier', 'himmelsstier', 'cloud_bull', 'thundercloud_bull'],
   beschreibung: 'Riesiger, freundlicher Stier aus Gewitterwolken (Film 081): Körper aus dicken, leicht quellenden Wolkenkugeln, innen zucken weiße Blitze (die Wolken leuchten auf), zwei glänzende goldene Hörner mit Griff-Ringen (Anker „hand_rechts“/„hand_links“ = Horngriffe), große runde, leuchtend weiße Kulleraugen, dunkle Hufe mit knisterndem Lichtrand; galoppiert mit gesenktem Kopf, „schieben“ = Kopf tief gegen die Hörner-Halter, „stupsen“ = Nase sanft anstupsen, „wolken_aufhellen“ = wird zur weißen Schönwetterwolke.',
   parameter: {
-    groesse: { typ: 'zahl', min: 0.3, max: 3, standard: 1, beschreibung: 'Skalierung (1 = Schulter ≈ 4 m, Hörner ≈ 4.3 m; 2 = 8 m)' },
+    groesse: { typ: 'zahl', min: 0.3, max: 3, standard: 1, beschreibung: 'Skalierung (1 = Schulter ≈ 4 m, Hörner 4.4 m breit; 2 = 8 m)' },
     sturm: { typ: 'zahl', min: 0, max: 1, standard: 1, beschreibung: '1 = dunkles Gewittergrau mit Blitzen … 0 = weiße Schönwetterwolke' },
     blitze: { typ: 'bool', standard: true, beschreibung: 'Blitze zucken im Inneren (nur bei sturm > 0.25)' },
     hornfarbe: { typ: 'farbe', standard: '#f2c230', beschreibung: 'Hörner (gold, leuchten leicht)' },
