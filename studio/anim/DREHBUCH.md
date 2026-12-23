@@ -690,6 +690,62 @@ Erwachsener in Grün, 1.55-mal so groß:
 
 ---
 
+## 9e. Kampf, Grusel, Sagen und Meme-Fenster
+
+Bauteile aus den Filmen 093–096 (Affenkönig, Gott des Zorns, „Never Whistle“, „Minus One“), überall nutzbar. Alle
+Schalter mit Werten stehen im KATALOG; hier steht, **wie man sie zusammensetzt**.
+
+**Kampf-Bauplan** (vier Einstellungen, zusammen 2–4 s; für 15–25 s Kampf mehrfach, jedes Mal größer):
+
+| Einstellung | Bausteine |
+|---|---|
+| 1 Ansturm (0.5–0.9 s) | Aktion `blitzschritt` (`ziel`, `hoehe`, `bogen`) + `anime_ausholen`, Effekt `anime_tempolinien` |
+| 2 Treffer (0.7–1.2 s) | `anime_schlag`/`anime_drehschlag`; Effekt `manga` 0.18–0.26 s mit `wechsel: 6`, **danach** `anime_aufprall` (≈ 0.25 s später) und `anime_druckwelle`; der Getroffene bekommt `weggeschleudert` |
+| 3 Konter | `sofort_weg` / `sofort_da` hinter dem Gegner, `zurueckrutschen` (`arme`: `block` oder `bremsen`), `abschirmen` |
+| 4 Trümmer | `wuerfel_zerfall` mit `pos` oder `objekt` (zerlegt ein Requisit), `staubwolke`, `anime_risse` |
+
+- `manga` macht das ganze Bild kurz schwarz-weiß (höchstens 4–5-mal je Film, höchstens 4 weiße Blitze, 3 Zeitlupen).
+- `anime_druckwelle` nachts mit `staerke` ≤ 0.6 und dunklem `staub`, sonst wird das Bild weiß; `rauch`, `puff` und `wind`
+  sehen vor Gesichtern wie weiße Bälle und Striche aus.
+- **`landen`**: `hoehe` ist die Höhe **am Ziel**. Für einen Sturz die Figur hoch hinstellen (`"pos": [0, 9, 2]`) und
+  `"ziel": [0, 0, 2], "hoehe": 0` angeben. `blitzschritt` und `weggeschleudert` halten es genauso.
+- Fliegt oder schwebt jemand aufrecht: `schweben_zu` mit `"ausrichten": false, "drehen": 0`.
+- **`muenzsturm`**: `geschosse` (von `pos` nach `zu`, `luecke` = freier Kreis um das Ziel – der Sturm macht einen Bogen um jemanden),
+  `wirbel`, `fontaene`. Münzen nah an der Kamera werden riesig: `groesse` 0.09–0.12.
+- `pfeifwelle` (Schallringe), `laserblick`, `goldfaden` (leuchtende Schnur von einer Figur zu `zu`) brauchen `an` oder `pos` und `zu`.
+
+**Meme-Fenster** – Effekt `meme`, liegt immer vor dem Bild (Bild-Anteile 0–1 von links und oben):
+
+```json
+{ "typ": "meme", "stil": "label",  "text": "DAMAGE: 0", "bild_y": 0.71, "von": "S12", "bis": "S13" }
+{ "typ": "meme", "stil": "system", "text": "HEAVEN OWES YOU: 1|Take it back. Once.", "text2": "ABILITY UNLOCKED", "balkenfarbe": "#7dff8a", "bild_y": 0.72, "breite": 0.92, "von": "S34", "bis": "S35" }
+{ "typ": "meme", "stil": "balken", "text": "COURAGE", "start": 2, "ende": 9, "zaehlzeit": 1.4, "von": "S29", "bis": "S30" }
+```
+
+`stil`: `label` (Aufkleber-Schrift), `system` und `fenster` (Kästen, `nacht: true` = dunkel, `knoepfe: "YES|NO"`), `erfolg`, `quest`,
+`chat`, `tasten`, `balken`, `zaehler`. Plätze, an denen nichts verdeckt wird: `bild_y` 0.10–0.17 oder 0.70–0.72 (dazwischen stehen Gesichter
+und Untertitel). Zwischen zwei Fenstern mindestens 0.25 s Pause.
+
+**Zahl über dem Kopf** – Requisit `kopfzahl` mit `"an": "figur.kopf"`: fester `text` oder Zähler (`von_zahl`, `bis_zahl`, `start`, `dauer` in
+Film-Sekunden, `farbe` → `farbe2`). **Riesen**: Körper `himmelsriese` (`faktor` 1–30) macht aus jeder Mensch-Figur einen Riesen,
+`eintreiber` ist der Münzen-Riese (`groesse` 1 = 3.8 m; Gesten `gebeugt`, `muenze_drehen`), `muenzhand` seine große Hand für Nahaufnahmen (`lage`: `offen`,
+`schlag`, `kante`; Effekt `oeffnen` schließt die Finger).
+
+**Grusel**: Orte `gruselstadt` und `gruseldaecher` (`uhrzeit` 0–12), Licht `gruselabend`, `gruselnacht`, `schreckdunkel`; Körper `pfeifer`; Requisiten `mondauge`,
+`nachthand`, `schuhpaar`, `regeltafel`, `langhand`. Gesten setzen ihr eigenes Gesicht – wer dabei gruselig bleiben soll, bekommt
+`"ausdruck": "leer"` direkt an der Aktion.
+
+**Sagen**: Körper `affe` und `asura` (drei Gesichter, sechs Arme), Kleidung aus `sagenkleidung.js` (Rüstungen, Kronen, Roben), Orte `blumenberg`, `wasserfallhoehle`,
+`meistertempel`, `himmelsreich`, `himmelsweite`, `riesenmeer`, `asurapalast`, `drachenpalast`, `totenamt`; Requisiten `goldstab`, `reitwolke`, `goetterhand`, `heer`, `seelenbuch`.
+Götter und Buddha nur als Licht, Hand oder Stimme zeigen, nie als Witzfigur.
+
+- Anker `figur.fuesse` (für Effekte am Boden) gibt es neben `kopf`, `gesicht`, `hand_rechts`, `hand_links`, `haende`.
+- Höchstens fünf helle Punktlichter (`leuchten`, `lichtblitz`, Laternen) wirken gleichzeitig; weitere bleiben dunkel.
+- In kleinen Räumen bleibt die Kamera im Zimmer: Küche x ±3.05, z ±2.65 · Kinderzimmer x ±2.65, z ±2.35. Figuren deshalb nach hinten stellen
+  (Küche z ≈ −0.5, Kinderzimmer z ≈ −0.8) und `fov` 46–54 nehmen.
+
+---
+
 ## 10. Einstellungen und Kamera (`einstellungen`)
 
 Eine Einstellung = ein Kamerablick von `von` bis zur nächsten Einstellung. Die erste Einstellung
@@ -954,6 +1010,11 @@ Warnung: …, Zeile 88 · Szene 3 › Aktion 2 (mia: gehen_zu): mia müsste mit 
 - Deterministisch: Jedes Bild ist eine reine Funktion der Zeit; Zufall nur mit festem Startwert
   (`zufall`, sonst aus dem Titel). Gleiches Drehbuch + gleiche Zeiten → Byte-gleiche Bilder, egal in
   welcher Reihenfolge oder in welchem Browser sie entstehen (Test: `tests/determinismus.test.mjs`).
+- **Nur Geändertes neu rechnen**: `--alt FERTIG.mp4 --neu szene1,szene2,12.5-14` zeichnet nur diese Szenen (Namen) und Zeitstücke (Sekunden)
+  neu und übernimmt den Rest aus dem fertigen Film. Länge, Bildgröße und fps müssen gleich sein.
+- **Absturz-Schutz**: Stirbt ein Browser (meist zu wenig Arbeitsspeicher), startet das Programm ihn neu und zeichnet dasselbe Bild noch einmal –
+  bis zu 12-mal je Film (Test: `tests/cli.test.mjs`). Jeder Browser braucht 2–3 GB: neben einem Film mit 3 Browsern höchstens eine kleine Vorschau rechnen
+  und nicht gleichzeitig eine Stimme aufnehmen.
 - Bildanzahl = ⌈(Sprechdauer + Nachlauf) × fps⌉ – das Video ist höchstens ein Bild länger als die
   Stimme + Nachlauf, nie kürzer (Test: `tests/dauer.test.mjs`).
 - Zeiten-Datei der Stimme: `{"saetze": [{"nr": 1, "text": "…", "start": 0.0, "ende": 2.41}, …], "dauer": 38.2}`.

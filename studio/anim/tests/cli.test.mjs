@@ -76,3 +76,17 @@ test('--bild außerhalb des Films / falscher Anker → 1', () => {
   assert.equal(r.code, 1);
   assert.match(r.err, /Satz 12 gibt es nicht/);
 });
+
+test('Browser stürzt mitten im Film ab → Neustart, Film wird trotzdem Bild für Bild gleich fertig', () => {
+  const d = ausgabeOrdner('absturz');
+  const mini = ['--drehbuch', path.join(DATEN, 'mini.json'), '--zeiten', path.join(DATEN, 'mini.zeiten.json'), '--breite', '108', '--hoehe', '192', '--fps', '5', '--worker', '1'];
+  const ganz = path.join(d, 'ganz.mp4'); const geflickt = path.join(d, 'geflickt.mp4');
+  let r = cli(...mini, '--out', ganz);
+  assert.equal(r.code, 0, r.err);
+  assert.ok(!/abgestürzt/.test(r.out));
+  process.env.ANIM_TEST_ABSTURZ = '4'; process.env.ANIM_NEUSTART_PAUSE_MS = '50';
+  try { r = cli(...mini, '--out', geflickt); } finally { delete process.env.ANIM_TEST_ABSTURZ; delete process.env.ANIM_NEUSTART_PAUSE_MS; }
+  assert.equal(r.code, 0, r.err);
+  assert.match(r.out, /Browser abgestürzt bei Bild 4 .* – Neustart 1 von höchstens 12/);
+  assert.deepEqual(fs.readFileSync(geflickt), fs.readFileSync(ganz), 'Film nach dem Neustart muss gleich sein');
+});

@@ -27,6 +27,9 @@ const ENGINE = path.join(ANIM, 'engine');
 const STUDIO = path.resolve(ANIM, '..');
 const STORIES = path.join(STUDIO, 'stories');
 const BROWSER_ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
+const ABSTURZ = /crash|has been closed|Target closed|disconnected|Grafik verloren/i;   // so meldet sich ein abgestürzter Browser
+const NEUSTARTS = 12;             // so oft darf ein Film insgesamt einen Browser neu starten
+const NEUSTART_PAUSE_MS = Number(process.env.ANIM_NEUSTART_PAUSE_MS || 5000);
 const FENSTER = 48;   // so viele Bilder dürfen die Browser dem Encoder höchstens voraus sein
 
 class NutzerFehler extends Error {}
@@ -384,6 +387,15 @@ async function rendereVideo(a, plan, mod) {
     const weiter = [];   // wartende Browser (Gegendruck: nicht mehr als FENSTER Bilder vorauslaufen)
     const wecke = () => { while (weiter.length) weiter.shift()(); };
     const tStart = Date.now();
+    let neustarts = 0;
+    let testAbsturz = Number(process.env.ANIM_TEST_ABSTURZ || -1);
+    const neuerBrowser = async (alter) => {
+      try { await Promise.race([alter.browser.close(), new Promise((r) => setTimeout(r, 5000))]); } catch (_) { /* egal */ }
+      for (let versuch = 1; ; versuch++) {
+        await new Promise((r) => setTimeout(r, NEUSTART_PAUSE_MS * versuch));   // dem Speicher Zeit geben
+        try { const n = await oeffneSeite(pw, port, a, plan, mod); seiten.push(Promise.resolve(n)); return n; } catch (e) { if (versuch >= 4 || abbruch) throw e; }
+      }
+    };
     const arbeite = async (s) => {
       while (!abbruch) {
         while (!abbruch && naechstes - geschrieben >= FENSTER) await new Promise((r) => weiter.push(r));
@@ -392,7 +404,19 @@ async function rendereVideo(a, plan, mod) {
         const nr = naechstes++;
         if (nr >= N) return;
         try {
-          await s.page.evaluate(([t, url]) => window.__anim.bild(t, url), [nr / a.fps, `/__bild?nr=${nr}`]);
+          for (;;) {
+            try {
+              if (nr === testAbsturz) { testAbsturz = -1; await s.browser.close(); }   // nur für den Test des Absturz-Schutzes
+              await s.page.evaluate(([t, url]) => window.__anim.bild(t, url), [nr / a.fps, `/__bild?nr=${nr}`]);
+              break;
+            } catch (e) {
+              // Browser abgestürzt (meist: Arbeitsspeicher kurz voll) → neuen Browser öffnen und dasselbe Bild noch einmal zeichnen
+              if (abbruch || !ABSTURZ.test(e.message) || neustarts >= NEUSTARTS) throw e;
+              neustarts++;
+              console.log(`  Browser abgestürzt bei Bild ${nr} (${kurz(e.message)}) – Neustart ${neustarts} von höchstens ${NEUSTARTS}`);
+              s = await neuerBrowser(s);
+            }
+          }
         } catch (e) {
           abbruch = `Bild ${nr} (${(nr / a.fps).toFixed(2)} s) konnte nicht gezeichnet werden: ${kurz(e.message)}${s.fehlerListe.length ? ' | ' + s.fehlerListe.join(' | ') : ''}`;
           wecke();

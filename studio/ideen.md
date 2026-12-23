@@ -95,7 +95,7 @@ am Ende des Abschnitts).
   Kultur). FORMAT §10 sagt noch „genau 3“ – bis das geändert ist, den vierten weglassen.
 - Bau: `augenfarbe` färbt auch die Mundlinien – darum dunkle Töne wählen (z. B. dunkelgrün #1f4d2b). ✅ = gibt es
   wirklich in `studio/anim/KATALOG.md`, 🆕 = muss gebaut werden (oder Ersatz wie angegeben). Nicht vorhanden (nicht
-  abhaken!): Insel und Eiche im Park, Brunnen im Garten, Zeitlupe, Rückwärts-Abspielen, Schwarm-Effekt, sinkender
+  abhaken!): Insel und Eiche im Park, Brunnen im Garten, Rückwärts-Abspielen (Zeitlupe gibt es seit 23.12.), Schwarm-Effekt, sinkender
   Wasserstand; Menschen gehen nur bis `groesse` 1.6 (≈ 3 m), Tiere bis 4; `motiv_text` hat höchstens 3 Zeichen;
   `countdown` zeigt nur eine rote Uhr („00:60“).
 
@@ -344,7 +344,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
   - **Orte/Bau:** Orte `wald` ✅, `park` ✅ (Abend; eine Teich-Insel gibt es nicht); `hund`/`welpe` ✅ grau, `katze` ✅;
     Götter als Erwachsene mit `umhang` ✅ und `leuchten` ✅; Band = `leine` ✅ in Gold; 🆕 Größen-Freigabe. Gut machbar.
 
-- [ ] **76 · I Challenged the Moon for One More Day…** – Wendung (Trick, gefühlvoll) · Spiel-Duell · ägyptisch (Thoth,
+- [x] **76 · I Challenged the Moon for One More Day…** – Wendung (Trick, gefühlvoll) · Spiel-Duell · ägyptisch (Thoth, → 076
   bei Plutarch) + eigener Gott (Old Moon) · Vollmond-Nächte ideal, geht immer · Platz 2
   - **Hook (Satz 1, EN):** „You can win an extra day from the Moon.“ (9 Wörter), danach „Beat it in just one of three
     games.“ – Bild: Old Moon, ein eckiger silberner Mond mit Schlafmütze, senkt sich über einen Garten und legt mit
@@ -594,7 +594,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
     neugeborener Gott an seinem ersten Tag einen Streich.
   - **Spektakel:** 1) Detektiv-Blick: Spuren leuchten golden im Gras (`leuchten` ✅, `funkeln` ✅), Kamera `ranfahren`
     ✅. 2) Die Spuren-Wende: Die Abdrücke leuchten nacheinander golden auf – vom Ende zum Anfang, aus der Scheune
-    heraus (🆕 Effekt „Fußspuren“, S–M; Zeitlupe und Rückwärts-Abspielen gibt es nicht), `weissblitz` ✅. 3) Das
+    heraus (🆕 Effekt „Fußspuren“, S–M; `zeitlupe` ✅ gibt es, Rückwärts-Abspielen nicht), `weissblitz` ✅. 3) Das
     Enten-Konzert: viele `ente` ✅ tanzen im Kreis (`ententanz` ✅), `noten` ✅, warmes Götter-Licht (`fluch_bricht` ✅).
   - **Länge · Hashtags:** 50–55 s · #BlockyAnimation #AnimatedStory #InThisTown #GreekMythology
   - **Besser als das Vorbild:** Detektiv- und Mitrate-Geschichten fehlen fast ganz (1 von 3.831 im Katalog). Bei uns:
@@ -610,7 +610,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
     (im Bild reichen 15–20), Baby `kleinkind` ✅ + `leuchten` ✅; Fuchs 🆕 (oder weglassen); 🆕 Leier, 🆕 Fußspuren-Effekt,
     🆕 Lichtstrahl (Paket 081).
 
-- [ ] **81 · I Lift Buses, So the Gods Made My Match…** – Teil 2 · Superkraft + Trick-Wendung · mesopotamisch
+- [x] **81 · I Lift Buses, So the Gods Made My Match…** – Teil 2 · Superkraft + Trick-Wendung · mesopotamisch → 081
   (Gilgamesch) + eigene Götter (roter Brief) · immer · **Platz 1 – Paket fertig**
   - **Paket:** `studio/pakete/081-gods-made-my-match/paket.md` (23.12.): Erzähltext mit 25 Sätzen, Figuren-Blätter, 37
     Einstellungen für unsere Maschine, Geräusche, Masterprompt mit 35 Punkten, zwei 30-s-Prompts, Bau-Liste. Titel im
@@ -758,7 +758,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
   - **Ende (Wendung):** Jetzt wissen zwei Leute alles. Schluss-Gag: Bei der Stadtversammlung halten beide gleichzeitig
     den Daumen an die Lippen. „Now our town has two know-it-alls. And nobody loses their keys anymore.“
   - **Spektakel:** 1) Der Lachs springt in einem goldenen Bogen aus dem Teich, Tropfen bleiben in der Luft stehen (🆕
-    Lachs-Körper; den Sprung mit `spritzer_steht` ✅ einfrieren statt Zeitlupe, `funkeln` ✅). 2) Wissens-Blitz: Daumen
+    Lachs-Körper; den Sprung mit `spritzer_steht` ✅ einfrieren oder `zeitlupe` ✅, `funkeln` ✅). 2) Wissens-Blitz: Daumen
     an die Lippen, `lichtblitz` ✅ + `leuchten` ✅, die Antwort schwebt als Schild im Bild (`schild` ✅; Untertitel dann
     aus). 3) Fragen-Sturm: Die ganze Stadt drängt sich um Maeve (`menge` ✅, `passanten` ✅, Kamera `vogel` ✅,
     `anime_tempolinien` ✅).
@@ -819,7 +819,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
   - **Orte/Bau:** Orte `strand` ✅ (Meer; Riesenbaum = vergrößerter `baum_mit_ast` ✅), `marktplatz` ✅, `park` ✅; `eis`
     ✅; 🆕 Sonnen (Himmelswürfel wie 76).
 
-- [ ] **85 · In This Town, Bowing Is a Superpower…** – Teil 2 · Wettkampf + Familien-Geheimnis · japanisch (Kappa) ·
+- [x] **85 · In This Town, Bowing Is a Superpower…** – Teil 2 · Wettkampf + Familien-Geheimnis · japanisch (Kappa) · → 085
   Sommer ideal, geht immer · Platz 3
   - **Hook (Satz 1, EN):** „Our pond monster has never lost at sumo.“ (8 Wörter), danach „It's a kappa. Not once in
     three hundred years.“ (das Wort „kappa“ kennen US-Kinder kaum – darum erst in Satz 2) – Bild: ein grünes
@@ -855,7 +855,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
     Kappa – sei böse auf sie. Sam bringt die beiden am Teich zusammen (alle bleiben am Ufer). Ende: Sumo-Revanche der
     Geschwister – Oma gewinnt, mit einer Gurke als Pokal.
   - **Spektakel:** 1) Kappa-Stampfer: `anime_druckwelle` ✅ + `platsch` ✅ (Teichwasser spritzt), Kinder landen weich im
-    Sand (`staubwolke` ✅). 2) Die Verbeugung (ohne Zeitlupe): Wasser kippt aus der Schale und bleibt in der Luft
+    Sand (`staubwolke` ✅). 2) Die Verbeugung (mit `zeitlupe` ✅ möglich): Wasser kippt aus der Schale und bleibt in der Luft
     stehen (`spritzer_steht` ✅), `weissblitz` ✅. 3) Sams Kappe fällt: die glitzernde Mini-Schale (`funkeln` ✅), Kamera
     `schnell_ran` ✅, alle mit Ausdruck `baff` ✅.
   - **Länge · Hashtags:** 50–55 s (Teil 1) · #BlockyAnimation #AnimatedStory #InThisTown #JapaneseFolklore
@@ -1211,7 +1211,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
     time it rains, I know he's saying hi.“ Schlussbild: der erste Regen und ein goldener Schimmer im Regenbogen – kein
     kleiner Drache am Haus oder am Fischglas.
   - **Spektakel:** 1) Der Wasserfall mit dem Drachentor, springende Fische, im Sprung eingefroren (`spritzer_steht` ✅
-    statt Zeitlupe; 🆕 Wasserfall, 🆕 rotes Tor, 🆕 Fisch-Körper). 2) Pips Verwandlung in der Luft: goldener Lichtwirbel
+    oder `zeitlupe` ✅; 🆕 Wasserfall, 🆕 rotes Tor, 🆕 Fisch-Körper). 2) Pips Verwandlung in der Luft: goldener Lichtwirbel
     (`magie` ✅ in Gold, `lichtblitz` ✅, `weissblitz` ✅; 🆕 Drachen-Körper). 3) Der erste Regen: Licht `sturm` ✅ → `tag`
     ✅, `regen` ✅, `regenbogen` ✅, die Blumen richten sich auf (🆕).
   - **Länge · Hashtags:** 50–55 s · #BlockyAnimation #AnimatedStory #InThisTown #ChineseMythology
@@ -1228,6 +1228,24 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
     Schlussbild.
   - **Orte/Bau:** `park` ✅ (🆕 Fluss mit Wasserfall und rotem Tor als Park-Variante oder Teil des Orts „Götterhimmel“),
     🆕 Fisch-Körper, 🆕 Drachen-Körper (Segment-Körper, geteilt mit 73 und 89). Groß (L).
+
+- [ ] **93 · Monkey King – die ganze Geschichte von Wukong** – Serie (Wunsch des Besitzers, 23.12.) · viele Wendungen + Memes · chinesisch → 093
+  - **Hook:** „My mom is a rock.“ – Ein Affe wird aus einem Stein geboren und will jemand sein. Frei nach der „Reise nach Westen“.
+  - **Große Wendung (Schluss):** Das „Kind“, dem er alles erzählt, ist ein zweites Affenbaby aus demselben Stein – sein kleiner Bruder.
+    In jeder Folge steckt am Bildrand eine kleine Affenhand als fairer Hinweis.
+  - **Stand:** Teil 1 + 2 geschickt (23.12.). Teil 3 und weiter nach `studio/FORMAT.md` 3b: gruseliger, mehr Wendungen, langer Kampf.
+- [ ] **94 · God of Wrath – die ganze Geschichte von Ashura** – Serie (Wunsch des Besitzers, 23.12.) · viele Wendungen + Memes · buddhistisch → 094
+  - **Hook:** „They took my daughter. So I declared war on heaven.“ – Je wütender er wird, desto stärker – und desto mehr verliert er.
+  - **Große Wendung (Schluss):** Sie wurde nie geraubt, sie hat selbst gewählt. Die berühmte Statue schaut nicht wütend: Es tut ihr leid.
+  - **Stand:** Teil 1 geschickt (23.12.), Teil 2 und weiter wie bei 93.
+- [ ] **95 · If You Whistle, He Comes for You…** – Grusel + 2 Kämpfe (Wunsch des Besitzers, 23.12.: „wenn du pfeifst kommt das monster dich holen“) → 095
+  - **Hook:** Wer nachts pfeift, bekommt eine Antwort. Laut heißt weit weg. Leise heißt: direkt hinter dir.
+  - **Wendungen:** Der Pfeifer versteckt die Kinder, statt sie zu fressen · Der Mond ist ein Auge · Susies Zahnlücke rettet die Stadt · Neue
+    Zähne, zwei Monde.
+- [ ] **96 · My Power Level Is MINUS ONE…** – Anime-Kampf + 6 Wendungen (nach den Kampf-Vorgaben des Besitzers) · eigene Welt → 096
+  - **Hook:** Über jedem Kopf schwebt eine Zahl. Meine ist minus eins.
+  - **Wendungen:** Die Zahlen sind Schulden · Der Stärkste wird zuerst geholt · Minus heißt: Der Himmel schuldet mir einen Schlag · Die Münze
+    umdrehen statt zerschlagen · Das geteilte Brot · Der Riese hatte Angst vor Oma (minus neun Milliarden – sie hat dem Himmel die Sonne geliehen).
 
 **Quellen der Faktenprüfung (Websuche 23.12.2026, nur Suchergebnisse und Textseiten):** Plutarch, Über Isis und Osiris 12 ([Perseus](https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0007.tlg089.perseus-eng3:12/text)) · Homerischer Hymnus an Hermes ([theoi](https://ftp.theoi.com/Text/HomericHymns2.html)) · Amduat, 7. Stunde ([Royal Collection Trust](https://www.rct.uk/collection/1145260/section-of-the-papyrus-belonging-to-nesmin-with-the-seventh-hour-of-the-amduat)) · Kappa ([World History Encyclopedia](https://www.worldhistory.org/Kappa/)) · Tsukumogami ([Nationalbibliothek Japan](https://www.ndl.go.jp/en/imagebank/theme/tsukumogami)) · Drachentor ([Wikipedia](https://en.wikipedia.org/wiki/Longmen_(mythology))) · Argos ([theoi](https://www.theoi.com/Gigante/GiganteArgosPanoptes.html)) · Antero Vipunen ([Wikipedia](https://en.wikipedia.org/wiki/Antero_Vipunen)) · Lachs des Wissens ([Wikipedia](https://en.wikipedia.org/wiki/Salmon_of_Knowledge)) · Anansi und die Weisheit ([African Guide](https://pressbooks.pub/africanguide/chapter/2-wisdom-and-the-human-race/)) · Zehn Sonnen ([Wikipedia: Fusang](https://en.wikipedia.org/wiki/Fusang)) · Grímnismál 20 ([Study Guide](https://germanicmythology.com/PoeticEdda/GRM20.html)). Die übrigen Sagen (Útgarða-Loki, Gleipnir, Atlas, Koschei, Gilgamesch, Quetzalcoatl, Simurgh) stehen mit Quellen im Mythen-Baukasten. Ähnliche Werke: [In a Jar](https://bookshop.org/p/books/in-a-jar-deborah-marcero/06c708ac74301012) · [Moongame](https://www.simonandschuster.co.uk/books/Moongame/Frank-Asch/Moonbear/9781442494084) · [Moonday](https://bookshop.org/p/books/moonday-adam-rex/f669fcbf1010459e) · [Too Many Suns](https://www.thriftbooks.com/w/too-many-suns_julie-lawson/2361998) · [Idea Jar](https://www.simonandschuster.ca/books/Idea-Jar/Adam-Lehrhaupt/9781481451673) · [Kai and the Kappas](https://www.kirkusreviews.com/book-reviews/stefanie-gamarra/kai-and-the-kappas) · [The Last Kappa of Old Japan](https://www.kirkusreviews.com/book-reviews/sunny-seki/the-last-kappa-of-old-japan) · [The Heart and the Bottle](https://www.kirkusreviews.com/book-reviews/oliver-jeffers/the-heart-and-the-bottle/) · [The Longest Night in Egypt](https://africaaccessreview.org/2023/11/the-longest-night-in-egypt/) · [The Feather](https://readingaustralia.com.au/books/the-feather/) · [The Koi That Jumped Over the Dragon Gate](https://bookscloud.io/products/the-koi-that-jumped-over-the-dragon-gate-paperback). Protokoll und Abgleich-Skript: `arbeitsordner/recherche_neu/ideen73_check/`. **Zweite Prüfung (23.12.2026):** Prüf-Protokolle in `arbeitsordner/recherche_neu/originalitaet_respekt/` und `…/originalitaet_raw/`, Live-Check der Top 5 und der neuen Ideen in `arbeitsordner/recherche_neu/top5_check/` und `…/top5_raw/` (nur Metadaten). Quellen dazu: [Barker & Sinclair 1917 (Gutenberg 66923)](https://gutenberg.org/ebooks/66923) · [The Throne of Fire](https://wikipedia.com/wiki/The_Throne_of_Fire) · [Wish / King Magnifico](https://en.wikipedia.org/wiki/King_Magnifico) · [Song of the Sea](https://www.Wikipedia.org/wiki/Song_of_the_Sea_(2014_film)) · [The Brave Little Toaster](https://en.wikipedia.org/wiki/The_Brave_Little_Toaster) · [The Hammer of Thor](https://wikipedia.com/wiki/The_Hammer_of_Thor) · [Valhalla (1986)](https://en.wikipedia.org/wiki/Valhalla_(1986_film)) · [Mehen](https://en.Wikipedia.com/wiki/Mehen) · [Argus Panoptes](https://en.wikipedia.org/wiki/Argus_Panoptes) · [Bull of Heaven](https://en.wikipedia.org/wiki/Bull_of_Heaven) · [Gilgamesh and the Bull of Heaven](https://www.worldhistory.org/article/2133) · [The Lonely Mailman](https://bookroo.com/books/the-lonely-mailman) · [Aruru](https://wikipedia.com/wiki/Aruru_(goddess)). Atalanta: Ovid, Metamorphosen 10 (gedruckt); Frau Holle: Grimm, KHM 24.
 
@@ -1723,7 +1741,7 @@ mit „Mach zuerst Idee NN“ holt der Besitzer eine nach vorn. 31 und 32 sind s
 
 Wunsch: spannender, mit krassen Fähigkeiten und großen Effekt-Momenten (Varianten S in `gehirn/varianten.md`).
 
-- [ ] **40 · Im Weltraum gibt's nur einen Tropfen** – Wendung (warm) · Spektakel-Abenteuer (G13, S1 + S5) · immer
+- [x] **40 · Im Weltraum gibt's nur einen Tropfen** – Wendung (warm) · Spektakel-Abenteuer (G13, S1 + S5) · immer → 040
   - **Hook (0–2 s):** „Im Weltraum gibt's nur einen Tropfen.“ (9 Silben) – dann: „Und er ist so groß wie ein
     Haus.“ – Bild: Sterne, ein riesiger, schimmernder Wassertropfen schwebt langsam ins Bild; davor winzig Oma
     Bolzens Rakete.

@@ -31,6 +31,7 @@ const anim = {
   /** Ein Bild zur Zeit t zeichnen und als JPEG/PNG an url schicken (POST). */
   async bild(t, url, typ = 'image/jpeg') {
     this.film.renderAt(t);
+    if (this.welt.renderer.getContext().isContextLost()) throw new Error('Grafik verloren (WebGL-Kontext weg)');   // render.cjs startet dann den Browser neu
     const blob = await new Promise((r) => this.welt.canvas.toBlob(r, typ, this.qualitaet));
     const antwort = await fetch(url, { method: 'POST', body: blob });
     if (!antwort.ok) throw new Error(`Bild konnte nicht übertragen werden (${antwort.status})`);
