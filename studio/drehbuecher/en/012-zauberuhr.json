@@ -1030,7 +1030,7 @@
       3.4,
       7.1
      ],
-     "von": "S13~snaps",
+     "von": "S13~snaps+0.1",
      "bis": "S15-0.05",
      "notiz": "schaut hoch zum Ast (Ziel leicht vor ihr, damit das Gesicht zur Kamera bleibt)"
     },
@@ -1500,13 +1500,26 @@
      "notiz": "Sturm im Park: Emma spielt unter dem großen Baum, der Ast knackt"
     },
     {
-     "von": "S13~branch-0.05",
+     "von": "S13~snaps-0.05",
      "kamera": {
-      "preset": "frosch",
-      "ziel": "emma",
-      "bewegung": "statisch"
+      "pos": [
+       -0.9,
+       0.6,
+       9
+      ],
+      "pos_ende": [
+       -0.95,
+       0.62,
+       8.75
+      ],
+      "blick": [
+       -2.9,
+       2.4,
+       6.4
+      ],
+      "fov": 58
      },
-     "notiz": "Froschperspektive: Emma schaut erschrocken hoch zum knackenden Ast"
+     "notiz": "snaps above Emma: von unten – der Ast knackt (Splitter oben links), Emma schaut erschrocken hoch"
     },
     {
      "von": "S14-0.05",
