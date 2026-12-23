@@ -54,7 +54,7 @@ void main() {
   // ruhiges Flimmern: Lichtfäden, die langsam nach unten fließen
   float faeden = 0.9 + 0.1 * sin(vA * 7.0 + zeit * 0.8) * sin(vY * hoehe * 0.35 + zeit * 3.5);
   // ganz nah an der Kamera (oder wenn sie im Strahl steht) ausblenden – sonst wird das ganze Bild weiß
-  float nah = smoothstep(0.6, 3.5, length(vV));
+  float nah = smoothstep(0.15, 1.2, length(vV));
   float a = staerke * nah * mitte * oben * (fuss * faeden * da + spitze * da);
   gl_FragColor = vec4(farbe, clamp(a, 0.0, 3.0));
 }`;
@@ -160,7 +160,7 @@ registriereEffekt({
         // steht die Kamera im Strahl oder direkt daneben, leiser (sonst überstrahlt er das ganze Bild)
         const kam0 = info.kamera;
         const dKam = kam0 ? Math.hypot(kam0.position.x - g.position.x, kam0.position.z - g.position.z) : 99;
-        const imStrahl = 0.3 + 0.7 * EASING.sanft(clamp((dKam - 0.6 * R) / (1.6 * R)));
+        const imStrahl = 0.35 + 0.65 * EASING.sanft(clamp((dKam - 0.7 * R) / (0.7 * R)));
         const k = aus * puls * o.helligkeit * imStrahl;
         g.visible = aus > 0.002;
         if (!g.visible) return;

@@ -87,7 +87,7 @@ langsamer sprechen, das Drehbuch passt trotzdem.
 | `"S03+0.5"` / `"S03-0.3"` | 0.5 s nach / 0.3 s vor dem Beginn von Satz 3 |
 | `"S03.ende"` | Ende von Satz 3 (`"S03.ende+0.2"`) |
 | `"S03.mitte"` | Mitte von Satz 3 |
-| `"S03~Kuchen"` | geschätzter Zeitpunkt des Worts „Kuchen“ in Satz 3 (anteilig nach Buchstaben; Umlaute dürfen als ae/oe/ue/ss geschrieben werden) |
+| `"S03~Kuchen"` | Zeitpunkt des Worts „Kuchen“ in Satz 3 (Wortanfang reicht; Umlaute dürfen als ae/oe/ue/ss geschrieben werden): **gemessen**, wenn die Zeiten-Datei `"woerter"` hat (`python3 studio/wortzeiten.py`, englische Stimme – die Untertitel nehmen dieselben Zeiten), sonst geschätzt (anteilig nach Buchstaben; bei Piper gut genug) |
 | `"start"`, `"start+1"` | Filmanfang (0 s) |
 | `"ende"`, `"ende-1"` | Ende der Sprache (nicht des Videos – danach kommt noch der Nachlauf) |
 | `3.5` oder `"3.5"` | Sekunden ab Filmanfang |

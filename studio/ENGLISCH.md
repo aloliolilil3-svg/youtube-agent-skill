@@ -125,6 +125,14 @@ python3 studio/tts.py --story studio/stories/en/NNN-slug.json \
   richtet der Sitzungsstart die Stimme im Hintergrund ein (Protokoll `~/.cache/rryum/englisch-vorbereiten.log`).
 - Am Ende steht „Prüfung (Spracherkennung): …“. Ein „Hinweis: Satz N klingt evtl. nicht ganz sauber“ heißt:
   diesen Satz anhören, notfalls Wort ändern oder `"aussprache"` ergänzen und die Stimme neu machen.
+- **Gleich danach die echten Wortzeiten messen** (ca. 1 min, Spracherkennung wie oben):
+  `python3 studio/wortzeiten.py --stimme …/filme/NNN/en/stimme.mp3 --zeiten …/filme/NNN/en/zeiten.json`.
+  Es schreibt `"woerter"` (Anfang jedes Worts) in die Zeiten-Datei; Untertitel und Wort-Anker (`S03~wort`, auch
+  die Geräusche) nehmen dann die gemessenen Zeiten statt der Schätzung nach der Position im Satz. Warum: Die
+  Stimme erzählt mit Gefühl (langsamer Anfang, Pause nach dem Komma, gedehntes Schlusswort) – geschätzt lagen
+  die Untertitel bei 013 im Mittel 0,21 s, oft 0,4–0,6 s hinter dem gesprochenen Wort. Nach jeder neuen Stimme
+  wieder ausführen (tts.py schreibt die Zeiten-Datei neu, dann ohne `"woerter"`) und die Wort-Anker im
+  Drehbuch prüfen: Einstellungen können kürzer werden (`render.cjs --pruefen`, Kontaktbogen).
 - Danach wie immer: Drehbuch rendern (mit `--zeiten` der englischen Stimme), `make_video.py` mit
   `--story studio/stories/en/NNN-slug.json` und denselben Zeiten.
 

@@ -54,12 +54,12 @@ function rippenGeo(b, h, t) {
 //          Gier (Grad, 0 = Spitze nach vorn +z, 90 = nach +x), Neigung (Grad, + = Spitze nach oben), Drehung um die eigene Achse (Grad),
 //          Größe, Anzahl Blätter, Farbton]
 const ZWEIGE = [
-  [-0.5, 0.075, 0.5, -35, 28, -20, 1.0, 2, 0],    // oben vorn links (über der Stirn)
-  [0.42, 0.08, -0.05, 70, 34, 15, 0.95, 2, 1],    // oben rechts
-  [-1.0, -0.06, 0.3, -95, 22, 70, 0.9, 1, 2],     // links über dem Ohr, steht seitlich ab
-  [1.0, -0.2, 0.12, 100, -8, -70, 0.85, 2, 0],    // rechts tiefer
-  [-0.08, 0.06, -0.9, 175, 38, 0, 0.9, 1, 1],     // oben hinten
-  [-1.0, -0.33, -0.45, -120, -12, 60, 0.8, 1, 0], // links hinten tiefer
+  [-0.55, -0.02, 0.55, -40, 30, -25, 1.1, 2, 0],   // oben vorn links (über der Stirn)
+  [0.45, -0.02, 0.1, 65, 34, 15, 1.0, 2, 1],       // oben rechts
+  [-0.97, -0.1, 0.35, -95, 24, 70, 1.0, 1, 2],     // links über dem Ohr, steht seitlich ab
+  [0.97, -0.24, 0.2, 100, -6, -70, 0.95, 2, 0],    // rechts tiefer
+  [-0.1, -0.02, -0.85, 175, 40, 0, 1.0, 1, 1],     // oben hinten
+  [-0.97, -0.36, -0.45, -120, -10, 60, 0.9, 1, 0], // links hinten tiefer
 ];
 
 function blattZweig(g, laenge, anzahl, mats, ton, zweigMat) {
@@ -102,7 +102,7 @@ registriereAccessoire({
     const gr = new THREE.Group(); gr.name = 'blaetter_haar';
     const hx = k.b / 2 + 0.045, hz = k.t / 2 + 0.04, top = oben(k) + 0.085;
     for (const [ux, y, uz, gier, neig, roll, s, n, ton] of ZWEIGE) {
-      const z = blattZweig(g, 0.105 * g * s, n, mats, ton, zweigMat);
+      const z = blattZweig(g, 0.12 * g * s, n, mats, ton, zweigMat);
       z.position.set(ux * hx, top + y * g, uz * hz);
       z.rotation.order = 'YXZ';
       z.rotation.set(-neig * PI / 180, gier * PI / 180, roll * PI / 180);
