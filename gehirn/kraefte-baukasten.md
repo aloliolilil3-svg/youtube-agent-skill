@@ -4,8 +4,9 @@ Stand 23.12.2026 · Wunsch des Besitzers: keine alten Videos nachbauen, sondern 
 besonderen Fähigkeiten**. Dieses Blatt ist der Werkzeugkasten dafür: Was in fremden Shorts wirkt (Zahlen), was
 ausgelutscht ist, **25 eigene Fähigkeiten** und **10 Welt-Regeln mit Göttern**.
 
-**Grundlage:** der Katalog vom 20.12. (`recherche_itw/katalog.json`, 4.698 Videos, davon 3.831 Geschichten-Shorts),
-die Kraft-Linse (`recherche_itw/linse_kraefte.md`), `statistik.md` und 22 Websuchen zur Vorbild-Prüfung am 23.12.
+**Grundlage:** der Katalog vom 20.12. (`katalog.json`, 4.698 Videos, davon 3.831 Geschichten-Shorts), die Kraft-Linse
+(`linse_kraefte.md`) und `statistik.md` – alle im Scratchpad unter
+`/tmp/claude-0/s/640443428508/scratchpad/recherche_itw/` – sowie 22 Websuchen zur Vorbild-Prüfung am 23.12.
 **Nur Metadaten** (Titel, Datum, Aufrufe, Beschreibung). Kein Video, kein Ton, kein Bild geladen. Keine Geschichte
 kopiert – alle Fähigkeiten, Götter und Regeln unten sind eigene Ideen. Erklärungen auf Deutsch, Hooks auf Englisch.
 
@@ -43,8 +44,9 @@ kopiert – alle Fähigkeiten, Götter und Regeln unten sind eigene Ideen. Erkl�
 6. **Titel-Form:** Die **Du-Form** („Your Superpower Is Your …“) hat 8 Titel, Median 1,8 Mio., 5 über 1 Mio. – und
    **keinen** Nachahmer im Dezember (fast nur ein großer Kanal, Gneef → als Hinweis lesen). „In this world/town …“
    bleibt solide (1,21×, n = 53), ist aber voll.
-7. **Konkrete Fähigkeit im Titel, ohne Haken-Halbsatz:** fair 1,26× (n = 73), 47 Millionen-Videos. Dieselbe Idee
-   mit „… but mine …“: Median 1,6 Tsd. Der Haken gehört in den **ersten Satz des Videos**, nicht in den Titel.
+7. **Konkrete Fähigkeit im Titel, ohne Haken-Halbsatz:** fair 1,26× (n = 73), 47 Millionen-Videos. Mit
+   Haken-Halbsatz („… but mine …“, „… except me“) nur noch Median 3,2 Tsd. und ein einziges Millionen-Video. Der
+   Haken gehört in den **ersten Satz des Videos**, nicht in den Titel.
 8. **Haken als Spielregel** („nur einmal“, „nur wenn keiner hinschaut“, „außer eine Stunde im Jahr“) holt große
    Treffer (8,8 Mio., 931 Tsd., 890 Tsd.), traurige Preise („kostet eine Erinnerung“, „kostet jemanden, der dich
    liebt“) bleiben klein und sind für Kinder zu schwer.
@@ -424,8 +426,8 @@ Jede Fähigkeit: **Kraft** (klare Regel) · **Sichtbar** (Bausteine der Maschine
 - **Sichtbar:** 🆕 Schutzblase (durchsichtig, Regenbogen-Schimmer); bis dahin `anime_kuppel` ✅; `blasen` ✅,
   `zittern` ✅.
 - **Preis/Grenze:** wirkt nur mit echter Angst – mutige Kinder haben keins; lacht sie, platzt die Blase.
-- **Dreh:** Goldene Hagelkörner aus einem Götter-Feuerwerk regnen auf das Fest. Die Mutigsten haben die winzigsten
-  Blasen, die Ängstliche schützt alle. Botschaft ohne Predigt: Angst haben ist okay. Hinweis vorher: Beim Bellen des
+- **Dreh:** Der Sturmtrommler stößt seine Schale mit Sternen-Kieseln um – ein goldener Kiesel-Schauer prasselt auf
+  das Fest. Die Mutigsten haben die winzigsten Blasen, die Ängstliche schützt alle. Botschaft ohne Predigt: Angst haben ist okay. Hinweis vorher: Beim Bellen des
   Hundes sitzt sie schon in einer Blase.
 - **Hook:** „The more scared I get, the bigger my shield.“
 - **Beleg:** Angst als Kraft zieht („Your Superpower Is Your Fear“ 1,9 Mio., „Everyone Can Turn Off Fear“ 6,1 Mio.);
@@ -560,8 +562,8 @@ Jede Fähigkeit: **Kraft** (klare Regel) · **Sichtbar** (Bausteine der Maschine
   `nacht` ✅, Nebel mit `rauch` ✅.
 - **Preis/Grenze:** Er kann im Dunkeln keine Geheimnisse flüstern; beim Übernachten leuchtet er, wenn er im Schlaf
   redet; und er ist so schüchtern, dass er nie ruft.
-- **Dreh:** Nebelnacht, der Schulbus findet den Weg nicht. Der Schüchterne muss zum ersten Mal laut rufen. Hinweis:
-  In der Klasse heißt es immer „Lauter, bitte!“.
+- **Dreh:** Nebelnacht, Papas Fischerboot findet den Hafen nicht. Der Schüchterne muss zum ersten Mal laut rufen.
+  Hinweis: In der Klasse heißt es immer „Lauter, bitte!“. (Kein Kind in Not – FORMAT §12.)
 - **Hook:** „When I shout, I shine.“
 - **Beleg:** Schwäche wird Stärke (häufigste Auflösung); Licht-Spektakel (S2).
 - **Vorbild-Check:** Schrei-Helden gibt es in Comics (Schall) – bei uns Licht. Unser Kämpfer Enno (Leuchtturm-Licht)
@@ -585,9 +587,9 @@ Jede Fähigkeit: **Kraft** (klare Regel) · **Sichtbar** (Bausteine der Maschine
 - **Sichtbar:** Licht `nacht` ✅ (Mondlicht), `schweben` ✅ / `schweben_zu` ✅, silberner `goldstaub` ✅; optional
   🆕 Mondlicht-Kegel. **Sofort machbar.**
 - **Preis/Grenze:** nur nachts, nur im Mondlicht; Wolken verderben alles.
-- **Dreh:** Ausgerechnet in der Nacht, in der der Schulbus im Schnee feststeckt, ist der Himmel voller Wolken. Nur eine
-  kleine Lücke. Die Kinder halten Spiegel und Alufolie und lenken den einen Mondstrahl genau auf den Bus.
-  Köpfchen und Teamwork statt Kampf.
+- **Dreh:** Der große Weihnachtsbaum für den Marktplatz ist nachts umgefallen und muss bis zum Morgen stehen – aber
+  der Himmel ist voller Wolken. Nur eine kleine Lücke. Die Kinder halten Spiegel und Alufolie und lenken den einen
+  Mondstrahl genau auf den Baum. Köpfchen und Teamwork statt Kampf.
 - **Hook:** „I can lift anything moonlit.“
 - **Beleg:** Superstärke 2,28× (n = 6); kluge Lösung statt Kampf („Köpfchen und Herz“, Kraft-Linse §9).
 - **Gott:** der alte Mond.
@@ -730,8 +732,9 @@ verbrannte „mit 16 kriegt jeder …“ oder „außer mir“ als Haken.
 - **Dreier-Liste:** „At sunset, Leo's shadow grows storm clouds. Mia's shadow turns into waves. Mine wears a crown.“
 - **Hook:** „At sunset, my shadow wears a crown.“
 - **Bau:** 🆕 geformte Schatten-Silhouette auf Wand und Boden, Licht `sonnenuntergang` ✅.
-- **Beleg:** Schatten-Regeln sind beliebt (56 Titel im Katalog, z. B. „The Boy Whose Shadow Was Alive“ 1,8 Mio.) – gut,
-  aber voll → unser Dreh muss klar anders sein (Gott + Krone, passt zum Kronen-Siegel). Websuche: nichts Gleiches.
+- **Beleg:** Schatten sind ein beliebtes Thema (56 Titel mit „Schatten“ im Katalog, z. B. „The Boy Whose Shadow Was
+  Alive“ 1,8 Mio., „Your Shadow Tells the Future“ 358 Tsd.) – gut, aber voll → unser Dreh muss klar anders sein
+  (Gott + Krone, passt zum Kronen-Siegel). Websuche: nichts Gleiches.
 
 ### W10 · Kids rate the gods – „Kinder geben den Göttern Sterne“
 - **Regel:** Every month the kids rate the gods with stars. More stars = a bigger, brighter god = stronger powers for
@@ -805,8 +808,9 @@ Portal), 11 (`anime_kuppel` statt Blase), 14 (Ersatz-Stempel), 17 (Wolken aus `a
 
 - **Titel:** „My God Is the Size of a Crumb“ (29 Zeichen) oder Du-Form „Your God Is as Big as What It Rules“.
 - **Hinweis vorher:** In Szene 5 landen zwei Schneeflocken auf ihrem Ärmel und bleiben brav liegen.
-- **Spektakel:** Meeres-Gott taucht riesig hinter dem Hafen auf (S1), Schneeflocken bleiben stehen (`regen_steht` weiß
-  getönt ✅), formen einen Stern (S5 Zeitlupe).
+- **Spektakel:** Meeres-Gott taucht riesig hinter dem Strand auf (`strand` ✅, Riesen-Gott 🆕, S1), die Flocken bleiben
+  in der Luft stehen (`regen_steht` weiß getönt als Ersatz für Flocken – vorher testen) und formen einen Stern
+  (S5 Zeitlupe).
 
 ## 13. Vorbild-Check: was geprüft und geändert wurde
 
@@ -834,13 +838,15 @@ Portal), 11 (`anime_kuppel` statt Blase), 14 (Ersatz-Stempel), 17 (Wolken aus `a
 
 - Dieses Blatt: `gehirn/kraefte-baukasten.md`
 - Zahlen (alle Tabellen, ungekürzt): `/tmp/claude-0/s/640443428508/scratchpad/recherche_neu/kraefte_out/zahlen.md`
-  und `.../kraefte_out/zahlen.json`
+  und `/tmp/claude-0/s/640443428508/scratchpad/recherche_neu/kraefte_out/zahlen.json` (Scratchpad – kann beim
+  Aufräumen verschwinden; die wichtigen Zahlen stehen in diesem Blatt)
 - Skripte: `/tmp/claude-0/s/640443428508/scratchpad/recherche_neu/kraefte_scripts/` (`basis.py` = Laden und Kennzahlen,
   `drehs.py` = Regeln für Dreh-Arten und Titel-Formen, `auswertung.py` = Tabellen, `pruefen.py` = Stichproben zum
   Nachprüfen, `nahe.py` = Ähnlichkeits-Suche im Katalog)
-- Grundlage: `recherche_itw/katalog.json`, `linse_kraefte.md` (mit Hand-Kodierung der 89 Beschreibungen),
-  `statistik.md`, `kraefte_details.jsonl`; Maschine: `studio/anim/KATALOG.md`; Regeln: `studio/FORMAT.md`,
-  `gehirn/aufgaben-abgleich.md` §3.
+- Grundlage (Scratchpad `/tmp/claude-0/s/640443428508/scratchpad/recherche_itw/`): `katalog.json`, `linse_kraefte.md`
+  (mit Hand-Kodierung der 89 Beschreibungen aus `/tmp/claude-0/s/640443428508/scratchpad/linse_kraefte/`),
+  `statistik.md`, `kraefte_details.jsonl`; im Repo: Maschine `studio/anim/KATALOG.md`, Regeln `studio/FORMAT.md`
+  und `gehirn/aufgaben-abgleich.md` §3.
 - Websuchen zur Vorbild-Prüfung (23.12.2026), u. a.:
   [The Star Painter](https://books.apple.com/au/book/the-star-painter/id6752812999) ·
   [Skyfishing](https://wonderlit.co/book/skyfishing-a-grand-tale-with-grandpa-unknown) ·
