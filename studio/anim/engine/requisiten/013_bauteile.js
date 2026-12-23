@@ -23,16 +23,18 @@ export function grund013(inner) {
   if (h && h.userData.basis_skala != null) h.scale.setScalar(h.userData.basis_skala);
 }
 
-/** Großer roter Buntstift (Spitze im Ursprung, Stift zeigt nach +Y). */
+/** Großer roter Buntstift (Spitze im Ursprung, Stift zeigt nach +Y). Sehr kurz (< 6.4 × Dicke) = Stummel: die
+ *  angespitzte Spitze wird kürzer, Ring und Radiergummi bleiben (normale Längen bauen genau wie bisher). */
 export function rotstift(ctx, o = {}) {
   const { THREE, bau } = ctx;
   const g = new THREE.Group();
   const L = o.laenge ?? 0.42, r = o.dicke ?? 0.022;
   const f = o.farbe || '#e0302a';
-  const mine = bau.zylinder(0.0001, r * 0.3, r * 0.9, f, { segmente: 8, rau: 0.5 }); mine.position.y = r * 0.45; g.add(mine);
-  const holz = bau.zylinder(r * 0.3, r, r * 2.6, '#f0c78a', { segmente: 6, rau: 0.8, flach: true }); holz.position.y = r * 0.9 + r * 1.3; g.add(holz);
-  const kL = L - r * 3.5 - r * 2.6;
-  const koerper = bau.zylinder(r, r, kL, f, { segmente: 6, rau: 0.35, flach: true }); koerper.position.y = r * 3.5 + kL / 2; g.add(koerper);
+  const tau = L >= 6.4 * r ? 1 : Math.max(0.3, (L - 2.9 * r) / (3.5 * r));
+  const mine = bau.zylinder(0.0001, r * 0.3, r * 0.9 * tau, f, { segmente: 8, rau: 0.5 }); mine.position.y = r * 0.45 * tau; g.add(mine);
+  const holz = bau.zylinder(r * 0.3, r, r * 2.6 * tau, '#f0c78a', { segmente: 6, rau: 0.8, flach: true }); holz.position.y = r * 0.9 * tau + r * 1.3 * tau; g.add(holz);
+  const kL = Math.max(0.002, L - r * 3.5 * tau - r * 2.6);
+  const koerper = bau.zylinder(r, r, kL, f, { segmente: 6, rau: 0.35, flach: true }); koerper.position.y = r * 3.5 * tau + kL / 2; g.add(koerper);
   // dunklere Kanten-Streifen (Sechskant-Glanz)
   const streif = bau.zylinder(r * 1.004, r * 1.004, kL * 0.98, '#b81f1a', { segmente: 6, rau: 0.4, flach: true, seite: 'hinten' }); streif.position.y = koerper.position.y; g.add(streif);
   const band = bau.zylinder(r * 1.06, r * 1.06, r * 1.4, '#e9b52b', { segmente: 14, rau: 0.25, metall: 0.55 }); band.position.y = L - r * 2.1; g.add(band);

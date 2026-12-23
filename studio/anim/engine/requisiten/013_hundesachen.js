@@ -106,7 +106,7 @@ registriereRequisit({
   animiere: grund013,
 });
 
-function plakatTextur(ctx, o) {
+export function plakatTextur(ctx, o) {
   return ctx.bau.canvasTextur(`013|plakat|${o.ueberschrift}|${o.name}|${o.text}|${o.papier}`, 840, 1188, (x) => {
     x.fillStyle = o.papier; x.fillRect(0, 0, 840, 1188);
     // VERMISST

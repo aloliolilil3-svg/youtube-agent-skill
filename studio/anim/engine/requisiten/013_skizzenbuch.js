@@ -4,13 +4,15 @@
 //                 Strich entsteht. Auf Wunsch liegt der große rote Stift mit der Spitze genau dort, wo gerade
 //                 gezeichnet wird („stift“: true).
 //   rotstift    – großer roter Buntstift (≈ 0.42 m) mit Goldring und Radiergummi: aufrecht, zum Zeichnen geneigt, liegend.
-// animiere() setzt jedes Bild den Grundzustand (Deckel, Zeichnung, Stift) – danach wirken „oeffnen“ und „bild_entsteht“.
+// animiere() setzt jedes Bild den Grundzustand (Deckel, Zeichnung, Stift, kein umgeblättertes Blatt) – danach wirken
+// „oeffnen“, „bild_entsteht“ und „blaettern“ (eine Seite wird umgeblättert: ein Blatt dreht sich um die Spirale nach
+// links, darunter liegt das nächste Bild; Blatt und umgeblätterter Stapel entstehen erst beim ersten Umblättern).
 // Die Seite (Canvas 1024 × 1324) wird nur neu gemalt, wenn sich Bild oder Fortschritt ändern (kurz vor dem Rendern).
 
 import { registriereRequisit } from '../registry.js';
 import { hellig } from '../farben.js';
 import { grund013, rotstift } from './013_bauteile.js';
-import { ZEICHNUNG_NAMEN, zeichneSeite, spitzeBei } from './013_zeichnungen.js';
+import { ZEICHNUNG_NAMEN, zeichneSeite, spitzeBei, BLATT_ENDE } from './013_zeichnungen.js';
 
 const PI = Math.PI;
 const BB = 0.34, TT = 0.44;          // Blockgröße (x quer, z tief), Seite 1000 × 1300 Entwurfseinheiten
@@ -19,7 +21,7 @@ const SPIRALE = 11;
 
 registriereRequisit({
   name: 'skizzenbuch', aliase: ['zeichenblock', 'sketchbook'],
-  beschreibung: 'Gelber Zeichenblock (0.34 × 0.44 m) mit Spirale links: Deckel klappt auf („offen“ bzw. Effekt „oeffnen“), auf der Seite ein Buntstift-Bild (leer, pizza, sportwagen, einhorn, huhn, buddy), das mit dem Effekt „bild_entsteht“ Strich für Strich entsteht – auf Wunsch mit großem rotem Stift an der Zeichenspitze.',
+  beschreibung: 'Gelber Zeichenblock (0.34 × 0.44 m) mit Spirale links: Deckel klappt auf („offen“ bzw. Effekt „oeffnen“), auf der Seite ein Buntstift-Bild (leer, pizza, sportwagen, einhorn, huhn, buddy; die Hunde des Jungen buddy_krakelig, buddy_krakelig2, buddy_mittel, buddy_besser), das mit dem Effekt „bild_entsteht“ Strich für Strich entsteht und mit „blaettern“ umgeblättert wird – auf Wunsch mit großem rotem Stift an der Zeichenspitze.',
   groesse: 0.45, griff: 'beide', halte_versatz: [0, 0.1, 0.1],
   parameter: {
     zeichnung: { typ: 'wahl', werte: ZEICHNUNG_NAMEN, standard: 'leer', beschreibung: 'Bild auf der Seite' },
@@ -29,6 +31,7 @@ registriereRequisit({
     farbe: { typ: 'farbe', standard: '#f7c600', beschreibung: 'Einband' },
     stift: { typ: 'bool', standard: false, beschreibung: 'großer roter Stift liegt auf dem Block – die Spitze folgt dem Zeichnen' },
     stift_farbe: { typ: 'farbe', standard: '#e0302a', beschreibung: 'Farbe des Stifts' },
+    stift_laenge: { typ: 'zahl', min: 0.04, max: 0.6, standard: 0.36, beschreibung: 'Länge des Stifts in m (kürzer = abgenutzt; 0.08 = Stummel)' },
     hand: { typ: 'bool', standard: false, beschreibung: 'Zeichenhand für Nahaufnahmen: Klötzchen-Hand mit Ärmel hält den Stift und kommt von rechts ins Bild (schaltet „stift“ ein) – die echte Figur dann außerhalb des Bilds lassen' },
     aermel: { typ: 'farbe', standard: '#1e88ff', beschreibung: 'Ärmelfarbe der Zeichenhand (wie das Oberteil der Figur)' },
     haut: { typ: 'farbe', haut: true, standard: 'hell', beschreibung: 'Hautfarbe der Zeichenhand (hell, mittel … oder #rrggbb)' },
@@ -88,7 +91,7 @@ registriereRequisit({
 
     // großer roter Stift (Spitze an der Zeichenstelle)
     let stift = null, hand = null;
-    if (o.stift || o.hand) { stift = rotstift(ctx, { farbe: o.stift_farbe, laenge: 0.36, dicke: 0.019 }); inhalt.add(stift); }
+    if (o.stift || o.hand) { stift = rotstift(ctx, { farbe: o.stift_farbe, laenge: o.stift_laenge ?? 0.36, dicke: 0.019 }); inhalt.add(stift); }
     if (o.hand) {
       // wie der Arm einer Klötzchen-Figur (figuren.js): Hand-Klotz in Hautfarbe, Ärmel-Klotz dahinter
       const k = o.hand_groesse, ab = 0.27 * k, at = 0.29 * k, rr = 0.045 * k;
@@ -119,7 +122,8 @@ registriereRequisit({
       if (hand) {
         // Hand greift den Stift ein Stück über der Spitze; Ärmel zeigt aus dem Bild (rechts, zum Zeichner)
         const d = sp ? schraeg : liegend;
-        hand.position.copy(stift.position).addScaledVector(d, sp ? 0.25 : 0.27);
+        const sl = o.stift_laenge ?? 0.36;
+        hand.position.copy(stift.position).addScaledVector(d, sl >= 0.36 ? (sp ? 0.25 : 0.27) : (sp ? sl * 0.7 : sl * 0.75));
         HQ.setFromUnitVectors(Y, armRichtung);
         HQ2.setFromAxisAngle(armRichtung, 0.5);
         hand.quaternion.copy(HQ2).multiply(HQ);
@@ -128,24 +132,102 @@ registriereRequisit({
     g.userData.zeichnung_standard = o.zeichnung;
     g.userData.fortschritt_standard = o.fortschritt;
     g.userData.zeichne(o.zeichnung, o.fortschritt);
+
+    // Umblättern (Effekt „blaettern“): Blatt mit dem alten Bild dreht um die Spirale nach links; links bleibt ein
+    // Stapel umgeblätterter Seiten liegen. Beides wird erst beim ersten Umblättern gebaut (Teil 1 bleibt unverändert).
+    g.userData.seite_jetzt = () => ({ name: soll.name, p: soll.p });
+    let blatt = null, stapel = null;
+    const pivot = [-BB / 2 + 0.006, SEITE_Y + 0.0009, 0];
+    g.userData.blatt = (winkel, name, p) => {
+      if (!blatt) { blatt = umblattBlatt(ctx, sb - 0.008, st, lochZ, true); blatt.gruppe.position.set(...pivot); inhalt.add(blatt.gruppe); }
+      blatt.setze(winkel, name, p);
+    };
+    g.userData.stapel = () => {
+      if (!stapel) { stapel = umblattBlatt(ctx, sb - 0.008, st, lochZ, false); stapel.gruppe.position.set(pivot[0], pivot[1] - 0.0004, pivot[2]); inhalt.add(stapel.gruppe); stapel.setze(BLATT_ENDE, null, 0); }
+      stapel.gruppe.visible = true;
+      g.userData.stapel_an = true;
+    };
+    g.userData.grund = () => {
+      if (blatt) blatt.gruppe.visible = false;
+      if (stapel) stapel.gruppe.visible = false;
+      g.userData.stapel_an = false;
+    };
     return g;
   },
   animiere: grund013,
 });
 
+/**
+ * Ein Blatt Papier, das sich um die Spirale (lokale z-Achse bei x = 0) dreht: Vorderseite mit Bild (bild = true:
+ * eigenes Canvas, nur neu gemalt, wenn sich Bild/Fortschritt ändern), Rückseite Papier. setze(winkel, name, p):
+ * winkel 0 = liegt auf der Seite, π = liegt links; das Blatt biegt sich beim Umblättern (Ecke führt, fällt zuletzt).
+ */
+function umblattBlatt(ctx, B, T, lochZ, bild) {
+  const { THREE } = ctx;
+  const N = 16;
+  const geo = new THREE.PlaneGeometry(1, 1, N, 1);
+  const pos = geo.attributes.position;
+  const gruppe = new THREE.Group();
+  gruppe.visible = false;
+  let tex = null, c = null, x2 = null;
+  if (bild) {
+    c = document.createElement('canvas'); c.width = 1024; c.height = 1324;
+    x2 = c.getContext('2d');
+    tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  }
+  const vorne = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: tex, color: bild ? 0xffffff : 0xfbf7ec, roughness: 0.92, side: THREE.FrontSide }));
+  const hinten = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: 0xf6f0e2, roughness: 0.95, side: THREE.BackSide }));
+  for (const m of [vorne, hinten]) { m.castShadow = true; m.receiveShadow = true; m.userData.keine_verdeckung = true; gruppe.add(m); }
+  const ist = { name: null, p: -1 };
+  const P = [];
+  return {
+    gruppe,
+    setze(winkel, name, p) {
+      gruppe.visible = true;
+      // Bild der Vorderseite (wie die Seite: Papier, Bild, Spirallöcher)
+      if (bild && name != null && (ist.name !== name || Math.abs(ist.p - p) > 1e-5)) {
+        zeichneSeite(x2, c.width, c.height, name, p);
+        x2.fillStyle = '#6d6257';
+        for (const z of lochZ) { x2.beginPath(); x2.arc(14, ((z + T / 2) / T) * c.height, 7, 0, 2 * PI); x2.fill(); }
+        ist.name = name; ist.p = p;
+        tex.needsUpdate = true;
+      }
+      // Biegung: Spalte i hat den Winkel w(s) = winkel + 0.5·sin(2·winkel)·(s/B)^1.3 (Ecke führt, fällt zuletzt)
+      let x = 0, y = 0;
+      P.length = 0;
+      P.push([0, 0]);
+      for (let i = 1; i <= N; i++) {
+        const sm = (i - 0.5) / N;
+        const w = winkel + 0.5 * Math.sin(2 * winkel) * Math.pow(sm, 1.3);
+        x += Math.cos(w) * (B / N); y += Math.sin(w) * (B / N);
+        P.push([x, y]);
+      }
+      // PlaneGeometry: Reihe 0 = oben (+y → hier −z, die ferne Kante), Spalten von links (Spirale) nach rechts
+      for (let r = 0; r <= 1; r++) {
+        const z = r === 0 ? -T / 2 : T / 2;
+        for (let i = 0; i <= N; i++) pos.setXYZ(r * (N + 1) + i, P[i][0], P[i][1], z);
+      }
+      pos.needsUpdate = true;
+      geo.computeVertexNormals();
+      geo.computeBoundingSphere();
+    },
+  };
+}
+
 registriereRequisit({
   name: 'rotstift', aliase: ['roter_stift', 'zauberstift'],
-  beschreibung: 'Großer roter Buntstift (≈ 0.42 m) mit Goldring und Radiergummi – „aufrecht“ getragen (Spitze oben), zum „zeichnen“ geneigt (Spitze unten vorn) oder „liegend“.',
+  beschreibung: 'Großer roter Buntstift (≈ 0.42 m) mit Goldring und Radiergummi – „aufrecht“ getragen (Spitze oben), zum „zeichnen“ geneigt (Spitze unten vorn) oder „liegend“; kurz mit fester „dicke“ = abgenutzter Stummel.',
   groesse: 0.42, griff: 'hand', halte_versatz: [0, 0.02, 0.03],
   parameter: {
     haltung: { typ: 'wahl', werte: ['aufrecht', 'zeichnen', 'liegend'], standard: 'aufrecht', beschreibung: 'aufrecht = Spitze nach oben, zeichnen = Spitze nach unten vorn, liegend = flach (z. B. auf dem Tisch)' },
     farbe: { typ: 'farbe', standard: '#e0302a' },
-    laenge: { typ: 'zahl', min: 0.1, max: 2, standard: 0.42, beschreibung: 'Länge in Metern' },
+    laenge: { typ: 'zahl', min: 0.03, max: 2, standard: 0.42, beschreibung: 'Länge in Metern (abgenutzt: 0.25, 0.14, Stummel 0.06 – dazu „dicke“ 0.022, sonst wird er auch dünner)' },
+    dicke: { typ: 'zahl', min: 0, max: 0.2, standard: 0, beschreibung: 'Dicke (Radius) in m; 0 = passend zur Länge wie bisher (0.022 bei 0.42 m) – für einen kurzen, abgenutzten Stift 0.022' },
   },
   baue(ctx, o) {
     const { THREE } = ctx;
     const g = new THREE.Group();
-    const d = 0.022 * (o.laenge / 0.42);
+    const d = o.dicke > 0 ? o.dicke : 0.022 * (o.laenge / 0.42);
     const s = rotstift(ctx, { laenge: o.laenge, farbe: o.farbe, dicke: d });
     if (o.haltung === 'aufrecht') { s.rotation.x = PI; s.position.y = o.laenge; }
     else if (o.haltung === 'zeichnen') { s.rotation.x = -0.55; s.rotation.z = -0.25; }

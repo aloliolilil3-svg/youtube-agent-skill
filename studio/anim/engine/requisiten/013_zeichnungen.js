@@ -2,7 +2,8 @@
 // Diese Datei registriert NICHTS – sie wird von 013_skizzenbuch.js und 013_hundesachen.js importiert (und vom
 // Lader harmlos mitgeladen). Beim Import kein DOM: alles läuft erst beim Zeichnen in ein Canvas.
 //
-//   ZEICHNUNG_NAMEN                     Namen der Bilder: leer, pizza, sportwagen, einhorn, huhn, buddy
+//   ZEICHNUNG_NAMEN                     Namen der Bilder: leer, pizza, sportwagen, einhorn, huhn, buddy (Finns Bild) und
+//                                       die Buddys des Jungen: buddy_krakelig, buddy_krakelig2, buddy_mittel, buddy_besser
 //   zeichneSeite(x2d, b, h, name, p)    Papier + Bild bis Fortschritt p (0..1) in ein Canvas (b × h px, Hochformat
 //                                       1000 × 1300 Entwurfseinheiten). Liefert die Stiftspitze {u, v} (0..1) oder null.
 //   zeichneBuddyBild(x2d, x, y, b, h)   „Foto“ von Buddy (sauber gemalt, mit Hintergrund) – für Plakate und Fotos.
@@ -13,6 +14,9 @@
 // Alles ist eine reine Funktion von (Bild, Fortschritt): gleiche Werte → gleiche Pixel.
 
 export const SEITE_B = 1000, SEITE_H = 1300;
+
+/** So weit liegt ein umgeblättertes Blatt im Skizzenbuch links (Radiant, leicht aufgefächert über dem Deckel). */
+export const BLATT_ENDE = Math.PI * 0.972;
 
 export const BUDDY_FARBEN = {
   fell: '#c98a3a', fell_dunkel: '#a87028', ohren: '#5a3920', weiss: '#fff8ee', halsband: '#e0403a',
@@ -229,6 +233,108 @@ BILDER.buddy = () => {
   ];
   return s;
 };
+
+// ---------------------------------------------------------------- Buddy, vom Jungen „ohne Talent“ gezeichnet (Teile 2 + 3)
+// Ganzer Hund von der Seite, wie Kinder Hunde malen: Kartoffel-Körper, runder Kopf, Strichbeine, Schwanz – und IMMER
+// rotes Halsband mit großer runder Goldmarke (der Hinweis für die Wendung). q = Qualität 0 (schrecklich: krumm, ein
+// Riesenohr, ungleiche Glubschaugen, über den Rand gemalt) … 1 (fast perfekt: wie Buddy, sauber ausgemalt).
+// Wie beim Huhn des Jungen (BILDER.huhn): wackelige Linien, Farbe absichtlich über den Rand.
+
+/** Verbeulte Ellipse (geschlossene Punktliste) – rau = Beulen (Anteil des Radius), key = fester Zufall. */
+function beule(cx, cy, rx, ry, n, rau, key, dreh = 0) {
+  const p = [];
+  for (let i = 0; i < n; i++) {
+    const a = (i / n) * 2 * PI;
+    const k = 1 + rau * (0.6 * Math.sin(a * 2 + hash(`${key}a`) * 6.28) + 0.4 * Math.sin(a * 3 + hash(`${key}b`) * 6.28) + 0.3 * (hash(`${key}|${i}`) - 0.5));
+    const x = Math.cos(a) * rx * k, y = Math.sin(a) * ry * k;
+    p.push(cx + x * Math.cos(dreh) - y * Math.sin(dreh), cy + x * Math.sin(dreh) + y * Math.cos(dreh));
+  }
+  return p;
+}
+const mix = (a, b, u) => a + (b - a) * u;
+
+function buddyKind(q, key) {
+  const C = BUDDY_FARBEN;
+  const s = 1 - q;                                  // wie schlecht
+  const R = (k) => hash(`${key}|${k}`) - 0.5;        // feste Zufallszahl −0.5 … 0.5
+  const wack = mix(9, 2.5, q);                      // Zittern der Linien
+  const W = { wackel: wack, breite: mix(12, 10, q) };
+  const raus = (pts, dx, dy, k = 1) => {            // Farbe über den Rand (verschoben, etwas größer)
+    let cx = 0, cy = 0; for (let i = 0; i < pts.length; i += 2) { cx += pts[i]; cy += pts[i + 1]; }
+    cx /= pts.length / 2; cy /= pts.length / 2;
+    return pts.map((w, i) => (i % 2 ? cy + (w - cy) * k + dy : cx + (w - cx) * k + dx));
+  };
+  const fx = (k) => 26 * s * R(k), fk = 1 + 0.07 * s;
+  // Körper (Kartoffel), Kopf, Schnauze
+  const koerper = beule(575 + 25 * s, 780, mix(250, 215, q), mix(165, 135, q), 18, mix(0.12, 0.025, q), `${key}k`, 0.12 * s * Math.sign(R(1) + 0.01));
+  const kopfR = mix(150, 158, q);
+  const kopf = beule(335, 545 - 12 * s, kopfR * (1 + 0.12 * s), kopfR * (1 - 0.06 * s), 16, mix(0.09, 0.02, q), `${key}h`, 0.15 * s);
+  const schnauze = beule(318 - 14 * s, 628, mix(58, 78, q), mix(40, 54, q), 12, 0.05 * s, `${key}s`);
+  const nase = beule(312 - 14 * s, 594, mix(22, 30, q), mix(16, 20, q), 10, 0.1 * s, `${key}n`);
+  const zunge = [304, 664, 300, 700, 318, 722, 338, 702, 336, 664];
+  // Ohren: bei schlechten Bildern eins riesig, eins winzig
+  const ohrA = mix(1.85, 1.05, q), ohrB = mix(0.55, 1.0, q);
+  const ohr = (x0, y0, k, sx) => [x0, y0, x0 - 60 * k * sx, y0 + 30 * k, x0 - 92 * k * sx, y0 + 120 * k, x0 - 70 * k * sx, y0 + 190 * k, x0 - 18 * k * sx, y0 + 168 * k, x0 + 8 * k * sx, y0 + 70 * k];
+  const ohrL = ohr(222, 430, ohrA, 1), ohrR = ohr(448, 425, ohrB, -1);
+  // Halsband (rot) + Marke (gold) – immer da
+  const bandY = 692 - 6 * s;
+  const band = [262, bandY + 10 * s * R(3), 470, bandY - 22 - 14 * s * R(4), 478, bandY + 26 - 14 * s * R(4), 270, bandY + 50 + 10 * s * R(3)];
+  const marke = beule(378, bandY + 78, mix(52, 40, q), mix(50, 40, q), 14, 0.06 * s, `${key}m`);
+  // Beine: schlecht = Striche (krumm, ungleich), gut = dicke Beine mit weißen Pfoten
+  const beinX = [420, 495, 655, 730];
+  const beine = beinX.map((x, i) => {
+    const lang = mix(170 + 60 * R(10 + i), 170, q), schief = 60 * s * R(20 + i);
+    return [x + 6 * s * R(30 + i), 880 + 14 * s * R(40 + i), x + schief, 880 + lang];
+  });
+  // Schwanz: Zickzack (schlecht) bis Bogen (gut)
+  const schwanz = q < 0.5 ? [800, 730, 860, 690, 830, 650, 900, 600, 870, 560] : [805, 735, 860, 700, 900, 640, 905, 585];
+  const st = [];
+  st.push(Z(koerper, W), Z(kopf, W), Z(schnauze, { ...W, breite: 9 }));
+  st.push(Z(ohrL, W), Z(ohrR, W));
+  if (q < 0.5) beine.forEach(([x0, y0, x1, y1]) => st.push(L([x0, y0, (x0 + x1) / 2 + 10 * s, (y0 + y1) / 2, x1, y1], { ...W, glatt: true })));
+  else beine.forEach(([x0, y0, x1, y1]) => st.push(Z([x0 - 26, y0, x0 + 26, y0, x1 + 24, y1 - 30, x1 + 26, y1, x1 - 26, y1, x1 - 24, y1 - 30], { ...W, glatt: false })));
+  st.push(L(schwanz, { ...W, glatt: q >= 0.5 }));
+  st.push(Z(band, { ...W, glatt: false }), Z(kreis(378, bandY + 26, 12, 8), { breite: 6, wackel: wack * 0.5 }), Z(marke, { ...W, breite: 9 }));
+  // Augen: ungleich (groß/klein, schielend) oder dunkle Kulleraugen mit Glanz
+  const augen = [[262, 508 - 18 * s, mix(46, 32, q)], [392, 500 + 14 * s, mix(22, 32, q)]];
+  if (q < 0.7) {
+    augen.forEach(([x, y, r], i) => {
+      st.push(Z(kreis(x, y, r, 14), { breite: 8, wackel: wack * 0.6 }));
+      st.push(P(C.augen, kreis(x + (i ? -1 : 1) * r * 0.35 * s + 4, y + (i ? 8 : -6) * s, r * mix(0.42, 0.55, q), 10)));
+      st.push(P('#ffffff', kreis(x + r * 0.2, y - r * 0.25, r * 0.16, 8), { ebene: 2 }));
+    });
+  } else {
+    augen.forEach(([x, y, r]) => {
+      st.push(P(C.augen, kreis(x, y, r, 16)));
+      st.push(P('#ffffff', kreis(x + r * 0.35, y - r * 0.38, r * 0.33, 10), { ebene: 2 }), P('#ffffff', kreis(x - r * 0.3, y + r * 0.35, r * 0.15, 8), { ebene: 2 }));
+    });
+  }
+  st.push(P(C.nase, nase));
+  st.push(L([318 - 14 * s, 610, 316 - 14 * s, 640], { breite: 8, wackel: wack * 0.5, glatt: false }));
+  st.push(L([262 + 10 * s, 640 - 10 * s, 290, 662, 318, 646, 346, 664, 376, 640 + 12 * s], { breite: 8, wackel: wack * 0.6 }));
+  st.push(Z(zunge, { breite: 7, wackel: wack * 0.5 }));
+  st.push(L([224, 446 - 14 * s, 262, 430 - 10 * s, 300, 446], { breite: 8, wackel: wack * 0.6 }), L([360, 440 + 8 * s, 396, 426, 432, 442 + 10 * s], { breite: 8, wackel: wack * 0.6 }));
+  // weißer Brustfleck und weiße Pfoten erst bei besseren Bildern
+  const fleck = beule(470, 820, 70, 62, 10, 0.06 * s, `${key}f`);
+  if (q >= 0.5) st.push(Z(fleck, { breite: 7, wackel: wack * 0.6 }));
+  // Ausmalen – je schlechter, desto weiter über den Rand und grober schraffiert
+  const ab = mix(22, 13, q);
+  st.push(F('#d0903e', raus(koerper, fx(50), fx(51), fk), { winkel: 62, abstand: ab, wackel: 6 * s, loecher: q >= 0.5 ? [fleck] : [] }));
+  st.push(F('#d0903e', raus(kopf, fx(52), fx(53), fk), { winkel: 62, abstand: ab, wackel: 6 * s, loecher: [schnauze] }));
+  st.push(F(C.ohren, raus(ohrL, fx(54), fx(55), fk), { winkel: -50, abstand: ab * 0.8, wackel: 5 * s }));
+  st.push(F(C.ohren, raus(ohrR, fx(56), fx(57), fk), { winkel: -50, abstand: ab * 0.8, wackel: 5 * s }));
+  st.push(F(C.halsband, raus(band, fx(58) * 0.6, fx(59) * 0.6, 1 + 0.12 * s), { winkel: 8, abstand: 12, glatt: false }));
+  st.push(F(C.marke, raus(marke, fx(60) * 0.5, fx(61) * 0.5, 1 + 0.1 * s), { winkel: -30, abstand: 10 }));
+  st.push(F(C.zunge, zunge, { abstand: 10 }));
+  if (q >= 0.5) beine.forEach(([x0, y0, x1, y1]) => st.push(F('#d0903e', [x0 - 26, y0, x0 + 26, y0, x1 + 24, y1 - 30, x1 - 24, y1 - 30], { glatt: false, winkel: 60, abstand: ab }), F('#fff8ee', [x1 - 24, y1 - 30, x1 + 24, y1 - 30, x1 + 26, y1, x1 - 26, y1], { glatt: false, abstand: 10 })));
+  if (q >= 0.5) st.push(F('#fff8ee', fleck, { abstand: 11 }));
+  return st;
+}
+
+BILDER.buddy_krakelig = () => buddyKind(0.04, 'k1');   // die allererste: schrecklich
+BILDER.buddy_krakelig2 = () => buddyKind(0.3, 'k2');   // schon ein bisschen besser
+BILDER.buddy_mittel = () => buddyKind(0.6, 'k3');      // geht so
+BILDER.buddy_besser = () => buddyKind(0.92, 'k4');     // fast perfekt – die letzte Seite
 
 export const ZEICHNUNG_NAMEN = Object.keys(BILDER);
 

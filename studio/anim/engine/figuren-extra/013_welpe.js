@@ -14,6 +14,7 @@ import { kiste, zylinder, torus, material } from '../bau.js';
 import { quantisiereGesicht, gesichtsSchluessel } from '../gesicht.js';
 import { baueVierbeiner, vierbeinerMasse } from './tiere.js';
 import { zeichenStil, markiere } from './013_zeichenstil.js';
+import { kopfGeo013 } from './013_hundekopf.js';
 
 const PI = Math.PI;
 
@@ -43,7 +44,7 @@ registriereKoerper({
     strich: FARBE('#2a2422', 'Farbe des Bleistift-Umrisses (nur mit „gezeichnet“)'),
     zittern: { typ: 'zahl', min: 0, max: 1, standard: 0.5, beschreibung: 'wie sehr die gezeichneten Linien zittern (Trickfilm-Look, nur mit „gezeichnet“)' },
   },
-  masse: (a) => vierbeinerMasse(WELPE, a),
+  masse: (a) => ({ ...vierbeinerMasse(WELPE, a), kopfgeo013: kopfGeo013(WELPE, a) }),
   baue: (ctx, a) => baueWelpe(ctx, a),
 });
 

@@ -110,7 +110,7 @@ export function farbenVon(THREE, wurzel, n = 6) {
   const gewicht = new Map();
   const B = new THREE.Box3(), S = new THREE.Vector3();
   wurzel.traverse((o) => {
-    if (!(o.isMesh && o.material && o.visible !== false)) return;
+    if (!(o.isMesh && o.material && o.visible !== false) || o.userData.keine_farbe) return;   // keine_farbe: z. B. Bleistift-Umrisse
     const m = Array.isArray(o.material) ? o.material[0] : o.material;
     if (!m.color || m.transparent && m.opacity < 0.5) return;
     if (!o.geometry.boundingBox) o.geometry.computeBoundingBox();
