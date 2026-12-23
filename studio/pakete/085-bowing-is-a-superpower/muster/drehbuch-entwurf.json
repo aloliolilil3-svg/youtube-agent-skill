@@ -26,18 +26,19 @@
    "licht": "tag",
    "figuren": {
     "kappa": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "entschlossen"},
-    "sam": {"pos": [0.0, 0, 5.4], "richtung": 70, "ausdruck": "neutral", "blick": "kappa"}
+    "sam": {"pos": [0.08, 0, 5.0], "richtung": 3, "ausdruck": "neutral", "blick": "kamera"},
+    "gus": {"pos": [1.35, 0, 3.2], "richtung": 240, "ausdruck": "baff"}
    },
    "requisiten": [
     {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
-    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
     {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
     {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
-    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"},
+    {"id": "tafel", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.58, "text": "WINS 10,000\nLOSSES 0", "breite": 2.7, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"},
     {"id": "tab", "typ": "tablett", "an": "sam.haende"}
    ],
    "aktionen": [
     {"wer": "kappa", "was": "anime_stampfen", "von": 0, "dauer": 0.62, "heben": 0.3},
+    {"wer": "gus", "was": "huepfen", "von": 0.5, "dauer": 0.45},
     {"wer": "kappa", "ausdruck": "stolz", "von": "S01~never-0.05"}
    ],
    "effekte": [
@@ -45,7 +46,7 @@
     {"typ": "platsch", "pos": [0, 0.1, -2.6], "von": 0.5, "bis": "S01~never-0.05", "anzahl": 160, "staerke": 2.4}
    ],
    "einstellungen": [
-    {"kamera": {"pos": [0.9, 0.5, 8.2], "blick": [-0.05, 1.7, 1.25], "fov": 58, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [1.15, 0.7, 8.0], "blick": [-0.1, 1.42, 1.25], "fov": 58, "bewegung": "leicht_ran"}},
     {"kamera": {"pos": [0.35, 2.55, 4.9], "blick": [0, 2.45, 1.3], "fov": 40, "bewegung": "schnell_ran"}, "von": "S01~never-0.05"}
    ]
   },
@@ -64,7 +65,7 @@
     {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
     {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
     {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
-    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
+    {"id": "tafel", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.58, "text": "WINS 10,000\nLOSSES 0", "breite": 2.7, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
    ],
    "aktionen": [
     {"wer": "kappa", "was": "anime_siegerpose", "von": "S02-0.05", "bis": "S02~champion"},
@@ -118,7 +119,7 @@
     {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
     {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
     {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
-    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
+    {"id": "tafel", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.58, "text": "WINS 10,000\nLOSSES 0", "breite": 2.7, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
    ],
    "aktionen": [
     {"wer": "leo", "was": "verbeugen_tief", "tiefe": 0.9, "nicken": -0.2, "haende": "seite", "von": "S04", "bis": "S05"},
@@ -146,7 +147,7 @@
     {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
     {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
     {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
-    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
+    {"id": "tafel", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.58, "text": "WINS 10,000\nLOSSES 0", "breite": 2.7, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
    ],
    "aktionen": [
     {"wer": "kappa_deckel", "was": "gebeugt", "tiefe": 0.02, "nicken": 0, "haende": "deckel", "von": "S05-0.05", "bis": "S05~lid+0.12"},
@@ -329,7 +330,7 @@
     {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
     {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
     {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
-    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"},
+    {"id": "tafel", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.58, "text": "WINS 10,000\nLOSSES 0", "breite": 2.7, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"},
     {"id": "h0", "typ": "hut_lose", "art": "kappe", "farbe": "blau", "pos": [3.6, 1.5, 1.5], "von": "S13~he+0.3", "bis": "S14"},
     {"id": "h1", "typ": "hut_lose", "art": "sonnenhut", "farbe": "gruen", "pos": [4.3, 1.9, 1.2], "von": "S13~he+0.3", "bis": "S14"},
     {"id": "h2", "typ": "hut_lose", "art": "kappe", "farbe": "lila", "pos": [2.2, 1.4, 1.0], "von": "S13~he+0.3", "bis": "S14"},
@@ -341,8 +342,8 @@
     {"wer": "kappa_deckel", "was": "verbeugen_tief", "tiefe": 0.55, "nicken": 0, "haende": "deckel", "von": "S12~he-0.1", "bis": "S13"},
     {"wer": "sam", "was": "verbeugen_tief", "tiefe": 1.25, "nicken": -0.5, "haende": "ruecken", "von": "S13", "bis": "S14"},
     {"wer": "kappa_deckel", "was": "verbeugen_tief", "tiefe": 1.12, "nicken": -0.35, "haende": "deckel", "von": "S13~he-0.1", "bis": "S14"},
-    {"wer": "sam", "was": "verbeugen_tief", "tiefe": 1.85, "nicken": -0.2, "haende": "ruecken", "von": "S14-0.05", "bis": "S15"},
-    {"wer": "mom", "was": "verbeugen_tief", "tiefe": 0.1, "haende": "schale", "von": "S13~he", "bis": "S15"},
+    {"wer": "sam", "was": "verbeugen_tief", "tiefe": 1.85, "nicken": -0.2, "haende": "ruecken", "von": "S14-0.05", "bis": "S14~needed+0.25"},
+    {"wer": "mom", "was": "verbeugen_tief", "tiefe": 0.1, "haende": "schale", "von": "S13~he", "bis": "S14~needed+0.25"},
     {"wer": "kappa_deckel", "ausdruck": "konzentriert", "von": "S13~he"},
     {"wer": "kappa_deckel", "was": "verbeugen_tief", "tiefe": 1.4, "nicken": -0.55, "haende": "deckel", "zittern": 1, "von": "S14-0.05", "bis": "S14~needed+0.25"}
    ],
@@ -377,7 +378,7 @@
     {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
     {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
     {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
-    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"},
+    {"id": "tafel", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.58, "text": "WINS 10,000\nLOSSES 0", "breite": 2.7, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"},
     {"id": "deckel", "typ": "hut_lose", "art": "deckel", "pos": [0.0, 1.55, 2.75], "von": "S14~hands-0.12", "bis": "S15"}
    ],
    "aktionen": [
@@ -589,7 +590,7 @@
     {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
     {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
     {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
-    {"id": "tafel823", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 1", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
+    {"id": "tafel", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.58, "text": "WINS 10,000\nLOSSES 1", "breite": 2.7, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
    ],
    "aktionen": [
     {"wer": "sam_schale", "was": "sofort_da", "von": "S23-0.05"},
@@ -597,7 +598,7 @@
     {"wer": "sam_schale", "was": "haende_hoch", "von": "S23~won", "bis": "S24-0.05"}
    ],
    "effekte": [
-    {"typ": "regenbogen", "pos": [0, 0.5, -3], "von": "S22", "bis": "S24", "radius": 4.2},
+    {"typ": "regenbogen", "pos": [0, 0.5, -3], "von": "S22", "bis": "S24-0.05", "radius": 4.2},
     {"typ": "traenenbogen", "an": "kappa.gesicht", "von": "S22", "bis": "S23-0.05"}
    ],
    "einstellungen": [
@@ -644,7 +645,7 @@
     {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
     {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
     {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
-    {"id": "tafel510", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 58", "breite": 3.0, "hoehe": 2.7, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
+    {"id": "tafel", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 58", "breite": 3.0, "hoehe": 2.7, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
    ],
    "aktionen": [
     {"wer": "sam_schale", "was": "sofort_da", "von": "S25~day-0.05"},
