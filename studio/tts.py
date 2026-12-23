@@ -137,7 +137,7 @@ FADE = 0.004          # weiche Kante (Sekunden), wo die Stille eines Satzes abge
 GOOGLE_HZ = 24000     # Abtastrate, auf die Googles MP3-Sätze für --zeiten dekodiert werden
 SATZ_RE = re.compile(r"(?<=[.!?:])\s+")  # Satzgrenzen wie studio/queue.py und die Animations-Engine
 LOUDNORM = "loudnorm=I=-16:TP=-1.5:LRA=11"  # Ziel-Lautheit, etwa wie die Google-Stimme
-PLR_MAX = 14.5        # Spitze minus Lautheit (dB), mit der −16 LUFS bei −1,5 dBTP noch linear gehen (englisch: sonst Limiter)
+PLR_MAX = 14.5        # Spitze minus Lautheit (dB), bis zu der −16 LUFS bei −1,5 dBTP linear gehen (sonst Limiter)
 PEAK_LIMIT = -2.5     # so hoch (dBFS) dürfen Spitzen nach dem Limiter sein (Rand für True Peak)
 ENV_NAME = "youtube-agent-skill"  # Cloud-Umgebung, in deren Einstellungen Hosts erlaubt werden
 HELPER = Path(__file__).resolve().with_name("piper_sprechen.py")  # läuft im piper-venv
@@ -1430,7 +1430,10 @@ EN_VENVS = {  # alles mit fester Version, damit jeder Lauf gleich klingt (nur in
         "ordner": "kokoro-venv", "marker": "rryum-kokoro.txt", "helper": KOKORO_HELPER, "name": "Kokoro",
         "versionen": {"kokoro-onnx": "0.6.1", "misaki": "0.9.4", "onnxruntime": "1.32.0", "numpy": "2.5.5",
                       "spacy": "3.8.21", "en_core_web_sm": "3.8.0"},
-        "extra": ("num2words==0.5.6",),
+        "extra": ("num2words==0.5.6", "addict==2.4.0", "regex==2026.12.19"),
+        # misaki 0.9.4 verlangt laut PyPI Python < 3.13, läuft aber mit 3.13 (Stimmen-Vergleich) – darum ohne
+        # Abhängigkeiten und ohne Versions-Sperre nachinstalliert (addict und regex stehen oben)
+        "ohne_abhaengigkeiten": ("misaki==0.9.4",),
         "url": {"en_core_web_sm": "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/"
                                   "en_core_web_sm-3.8.0-py3-none-any.whl#sha256="
                                   "1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85"}},
@@ -1501,10 +1504,15 @@ def en_pip_install(venv: Path, art: str) -> None:
     """Die festen Pakete in venv installieren (pip lässt Vorhandenes stehen) und die Fertig-Marke schreiben."""
     spec = EN_VENVS[art]
     reqs = en_requirements(art)
-    r = _run([str(venv_python(venv)), "-m", "pip", "install", "--disable-pip-version-check", "--no-input",
-              "--only-binary=:all:", *reqs], timeout=2400)
-    if r.returncode != 0:
-        raise PiperError(pip_problem(r.stdout + "\n" + r.stderr, f"die Pakete für {spec['name']}"))
+    ohne = list(spec.get("ohne_abhaengigkeiten", ()))
+    pip = [str(venv_python(venv)), "-m", "pip", "install", "--disable-pip-version-check", "--no-input",
+           "--only-binary=:all:"]
+    for cmd in ([*pip, *(r for r in reqs if r not in ohne)], [*pip, "--no-deps", "--ignore-requires-python", *ohne]):
+        if cmd[-1] == "--ignore-requires-python":
+            continue  # nichts nachzuinstallieren
+        r = _run(cmd, timeout=2400)
+        if r.returncode != 0:
+            raise PiperError(pip_problem(r.stdout + "\n" + r.stderr, f"die Pakete für {spec['name']}"))
     (venv / spec["marker"]).write_text("\n".join(reqs) + "\n", encoding="utf-8")
 
 
@@ -1736,7 +1744,7 @@ def report_check(items: list[dict], sentences: list[str], zeit: dict | None = No
     line = f"Prüfung (Spracherkennung): {first} von {len(items)} Sätzen beim 1. Versuch richtig"
     if redo:
         line += ", neu gesprochen: " + ", ".join(f"Satz {i} ({x['versuche']} Versuche)" for i, x in redo)
-    print(line + ("." if not bad else "."), flush=True)
+    print(line + ".", flush=True)
     for i, x in bad:
         print(f"Hinweis: Satz {i} klingt evtl. nicht ganz sauber (bester von {x.get('versuche', 1)} Versuchen) – "
               f"gehört: „{x.get('gehoert', '')}“, Text: „{sentences[i - 1]}“. Bitte anhören.", file=sys.stderr)
@@ -2015,7 +2023,7 @@ def main() -> None:
     if a.sprache and story_sprache and a.sprache != story_sprache:
         print(f"Hinweis: Die Geschichte hat \"sprache\": \"{story_sprache}\" – gesprochen wird wie verlangt "
               f"(--sprache {a.sprache}).", file=sys.stderr)
-    if (sprache or story_sprache or "de") == "en":
+    if (a.sprache or story_sprache or sprache or "de") == "en":  # --sprache, dann die Geschichte, dann --engine
         a.voice, a.rate = given["voice"], given["rate"]
         main_en(a, story, text, aussprache)
         return

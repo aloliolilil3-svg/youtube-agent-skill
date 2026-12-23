@@ -1332,7 +1332,8 @@ class EnglishSpeechTextTest(unittest.TestCase):
 
     def test_abbreviations_symbols_and_caps(self):
         self.check((
-            ("Mr Funkel and Mrs Kreide wave, Dr Bolzen too.", "Mister Funkel and Missus Kreide wave, Doctor Bolzen too."),
+            ("Mr Funkel and Mrs Kreide wave, Dr Bolzen too.",
+             "Mister Funkel and Missus Kreide wave, Doctor Bolzen too."),
             ("OK, ok!", "okay, okay!"),
             ("Rock & roll, etc.", "Rock and roll, et cetera"),
             ("STOP! The TV is ON.", "Stop! The TV is On."),
@@ -1498,6 +1499,11 @@ class EnglishMainTest(unittest.TestCase):
         code, _, stderr = self.main(["--story", str(german), "--out", str(self.tmp / "x.mp3"), "--engine", "kokoro",
                                      "--sprache", "en"])
         self.assertEqual(code, 0, stderr)  # ausdrücklich englisch: geht
+        german_story = write_en_story(self.tmp, "Hallo.", name="013-de.json", sprache="de")
+        code, _, stderr = self.main(["--story", str(german_story), "--out", str(self.tmp / "x.mp3"),
+                                     "--engine", "chatterbox"])
+        self.assertEqual(code, 1)  # die Geschichte sagt ausdrücklich deutsch
+        self.assertIn("spricht nur Englisch – die Geschichte 013-de.json ist deutsch", stderr)
         bad = write_en_story(self.tmp, "Bonjour.", name="014-fr.json", sprache="fr")
         code, _, stderr = self.main(["--story", str(bad), "--out", str(self.tmp / "x.mp3")])
         self.assertEqual(code, 1)
@@ -1696,6 +1702,18 @@ class EnglishVenvTest(unittest.TestCase):
         model = next(r for r in reqs if r.startswith("en_core_web_sm @ "))
         self.assertIn("github.com/explosion/spacy-models/releases/download/", model)
         self.assertIn("#sha256=", model)
+
+    def test_kokoro_installs_misaki_without_its_python_limit(self):
+        venv = self.tmp / ".cache" / "rryum" / "kokoro-venv"
+        tts.venv_python(venv).parent.mkdir(parents=True)
+        with mock.patch.object(tts.subprocess, "run", side_effect=self.system):
+            tts.en_pip_install(venv, "kokoro")
+        first, second = self.calls
+        self.assertNotIn("misaki==0.9.4", first)
+        self.assertIn("spacy==3.8.21", first)
+        self.assertNotIn("--ignore-requires-python", first)  # alles andere mit der normalen Versions-Prüfung
+        self.assertEqual(second[-3:], ["--no-deps", "--ignore-requires-python", "misaki==0.9.4"])
+        self.assertIn("misaki==0.9.4", (venv / "rryum-kokoro.txt").read_text())
 
 
 class EnglishDownloadTest(unittest.TestCase):
@@ -1966,7 +1984,7 @@ class EnglishCaptionTest(unittest.TestCase):
 
 
 class SessionStartHookTest(unittest.TestCase):
-    """.claude/hooks/session-start.sh: englische Stimme in Cloud-Sitzungen im Hintergrund einrichten (nie blockieren)."""
+    """.claude/hooks/session-start.sh: englische Stimme in Cloud-Sitzungen im Hintergrund einrichten, nie blockieren."""
     HOOK = STUDIO.parent / ".claude" / "hooks" / "session-start.sh"
 
     def run_hook(self, ready: bool):

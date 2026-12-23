@@ -10,7 +10,8 @@ kostenlose Erzählstimme, Animation aus einem Drehbuch, Untertitel Wort für Wor
   (geplant zweimal am Tag in der Sitzung „Rryum Tageslauf“, oder auf „Mach jetzt ein Video“).
 - **Inhalt:** [FORMAT.md](FORMAT.md) (Regelbuch für gute Videos) · [ideen.md](ideen.md) (Ideen-Liste) ·
   [anim/DREHBUCH.md](anim/DREHBUCH.md) (Drehbücher schreiben) · [anim/KATALOG.md](anim/KATALOG.md) (alle
-  Orte, Figuren, Requisiten, Effekte – automatisch erzeugt).
+  Orte, Figuren, Requisiten, Effekte – automatisch erzeugt) · [ENGLISCH.md](ENGLISCH.md) (englische Videos:
+  Übersetzen, Glossar, englische Stimme).
 - **Google (freiwillig):** [GOOGLE-VERBINDEN.md](GOOGLE-VERBINDEN.md) – Anleitung für den Besitzer.
 - **Arbeitsgehirn:** [../gehirn/README.md](../gehirn/README.md) – Stand, Entscheidungen, Varianten,
   Erfahrungen, Verlauf.
@@ -35,8 +36,9 @@ Python-Skripte laufen mit `python3 studio/<name>.py`, brauchen nur die Standardb
 | Programm | Aufgabe | braucht |
 |---|---|---|
 | `queue.py` | Warteschlange: Reihenfolge (`reihenfolge.json` → neue → „alt“), Status, ob es ein Drehbuch gibt, nächste Geschichte, freie Nummer, letzter Upload oder letzte Übergabe, nötige neue Geschichten (`--json`); `--timings` = geschätzte Satzzeiten | – |
-| `tts.py` | Erzählstimme als MP3 – kostenlos mit Piper (`de_DE-thorsten-medium`), Google nur mit `"stimme": "google"`; `--zeiten` = echte Satzzeiten, `--vorbereiten` = Stimme einrichten | ffmpeg; lädt die Stimme einmalig nach `~/.cache/rryum/` |
+| `tts.py` | Erzählstimme als MP3 – kostenlos mit Piper (`de_DE-thorsten-medium`), Google nur mit `"stimme": "google"`, englisch (`"sprache": "en"`) mit Chatterbox; `--zeiten` = echte Satzzeiten, `--vorbereiten [--sprache en]` = Stimme einrichten | ffmpeg; lädt die Stimme einmalig nach `~/.cache/rryum/` |
 | `piper_sprechen.py` | Helfer von `tts.py`, läuft in der eigenen Piper-Umgebung; `--phonemize` zeigt die Aussprache neuer Namen | – |
+| `chatterbox_sprechen.py`, `kokoro_sprechen.py` | Helfer von `tts.py` für die englische Stimme (`"sprache": "en"`, [ENGLISCH.md](ENGLISCH.md)): Chatterbox mit Prüfung jedes Satzes durch eine Spracherkennung, Kokoro als Alternative | eigene Umgebungen in `~/.cache/rryum/` (`tts.py --vorbereiten --sprache en`) |
 | `anim/render.cjs` | Drehbuch → stummer Animationsfilm 1080 × 1920; `--pruefen`, `--vorschau` (Kontaktbogen), `--bild`, `--worker` (`node studio/anim/render.cjs --hilfe`) | Node, Playwright/Chromium (im Container), `npm ci` in `anim/` |
 | `make_video.py` | fertiges Short: Film + Stimme + Ein-Wort-Untertitel (`--film --zeiten --captions wort`), eigener Ton mit `--ton DREHBUCH` (Geräusche; `--musik` nur auf Wunsch) und `VIDEO.ton.json` daneben; auch Gameplay (`--gameplay`) oder Studio-Aufnahme (`--scene`) | ffmpeg; für `--ton` numpy und Node |
 | `anim/toene.cjs` | Drehbuch → Ton-Plan: wann welches eigene Geräusch, Teppiche, Musik-Stimmung (`--liste` zeigt alles mit Quelle); Korrektur-Datei `DREHBUCH.toene.json` | Node |
