@@ -128,7 +128,7 @@ async function messen(a, mod) {
       const aufbau = Date.now() - t0;
       const info = await s.page.evaluate(() => {
         let meshes = 0, dreiecke = 0, lichter = 0, schattenwerfer = 0;
-        const sz = window.__anim.film.szenen[0];
+        const sz = window.__anim.film.szene(0);
         sz.gruppe.traverse((o) => {
           if (o.isLight && o.type !== 'AmbientLight') lichter++;
           if (o.isMesh) { meshes++; if (o.castShadow) schattenwerfer++; const g = o.geometry; const n = g.index ? g.index.count / 3 : g.attributes.position.count / 3; dreiecke += n * (o.isInstancedMesh ? o.count : 1); }

@@ -252,7 +252,18 @@ function pruefeAbhaengigkeiten() {
 
 function kurz(m) { return String(m).replace(/^page\.evaluate: /, '').replace(/^Error: /, '').split('\n')[0]; }
 
+/** Seite öffnen und Film vorbereiten; stürzt der Browser dabei ab (Arbeitsspeicher kurz voll), noch höchstens dreimal versuchen. */
 async function oeffneSeite(pw, port, o, plan, mod) {
+  for (let versuch = 1; ; versuch++) {
+    try { return await oeffneSeiteEinmal(pw, port, o, plan, mod); } catch (e) {
+      if (!ABSTURZ.test(e.message) || versuch >= 4) throw e;
+      console.log(`  Browser beim Start abgestürzt – neuer Versuch ${versuch} von 3`);
+      await new Promise((r) => setTimeout(r, NEUSTART_PAUSE_MS * versuch));
+    }
+  }
+}
+
+async function oeffneSeiteEinmal(pw, port, o, plan, mod) {
   let browser;
   try { browser = await pw.chromium.launch({ args: BROWSER_ARGS }); } catch (e) { fehler(`Chromium startet nicht: ${kurz(e.message)}`); }
   const page = await browser.newPage({ viewport: { width: Math.min(o.breite, 1920), height: Math.min(o.hoehe, 1920) } });
@@ -272,7 +283,7 @@ async function oeffneSeite(pw, port, o, plan, mod) {
   }
   let info;
   try {
-    info = await page.evaluate((arg) => window.__anim.laden(arg), { plan, breite: o.breite, hoehe: o.hoehe, msaa: o.msaa ?? 4, schatten: 2048, tonemapping: process.env.ANIM_TONEMAP || 'aces', erweiterungen: mod.erweiterungen, qualitaet: o.qualitaet ?? 0.95, aufwaermen: o.aufwaermen });
+    info = await page.evaluate((arg) => window.__anim.laden(arg), { plan, breite: o.breite, hoehe: o.hoehe, msaa: o.msaa ?? 4, schatten: 2048, tonemapping: process.env.ANIM_TONEMAP || 'aces', erweiterungen: mod.erweiterungen, qualitaet: o.qualitaet ?? 0.95, probebau: !!o.probebau, aufwaermen: o.aufwaermen });
   } catch (e) {
     await browser.close();
     fehler(`Fehler beim Aufbauen der Szenen im Browser: ${kurz(e.message)}${fehlerListe.length ? ' | ' + fehlerListe.join(' | ') : ''}`);
@@ -372,7 +383,7 @@ async function rendereVideo(a, plan, mod) {
   const t0 = Date.now();
   let ffmpeg = null;
   try {
-    for (let w = 0; w < worker; w++) seiten.push(oeffneSeite(pw, port, a, plan, mod));
+    for (let w = 0; w < worker; w++) seiten.push(oeffneSeite(pw, port, { ...a, probebau: w === 0 }, plan, mod));   // der erste baut jede Szene einmal zur Probe
     const offen = await Promise.all(seiten);
     console.log(`Grafik: ${offen[0].info.renderer} · Szenen aufgebaut in ${((Date.now() - t0) / 1000).toFixed(1)} s`);
     ffmpeg = spawn('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(a.fps), '-i', 'pipe:0',

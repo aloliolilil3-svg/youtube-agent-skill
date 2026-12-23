@@ -17,12 +17,12 @@ const anim = {
     const welt = new Welt({ breite: o.breite, hoehe: o.hoehe, msaa: o.msaa ?? 4, schatten: o.schatten ?? 2048, tonemapping: o.tonemapping || 'aces' });
     document.body.appendChild(welt.canvas);
     const film = new Film(o.plan, welt);
-    film.aufbauen();
+    film.aufbauen(!!o.probebau);
     this.welt = welt;
     this.film = film;
     this.qualitaet = o.qualitaet ?? 0.95;
-    // Aufwärmen: jede Einstellung einmal zeichnen (Shader, Texturen) – ändert keine späteren Bilder
-    if (o.aufwaermen !== false) for (const e of o.plan.einstellungen) film.renderAt(e.von + 0.001);
+    // Aufwärmen: das erste Bild einmal zeichnen (Shader, Texturen) – ändert keine späteren Bilder
+    if (o.aufwaermen !== false && o.plan.einstellungen.length) film.renderAt(o.plan.einstellungen[0].von + 0.001);
     const gl = welt.renderer.getContext();
     const dbg = gl.getExtension('WEBGL_debug_renderer_info');
     return { renderer: dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : 'unbekannt', three: THREE.REVISION };

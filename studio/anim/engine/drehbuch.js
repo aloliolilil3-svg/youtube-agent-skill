@@ -80,11 +80,14 @@ function sammleVerdecker(wurzel) {
   return out;
 }
 
+const SZENEN_MAX = 6;   // so viele Szenen bleiben höchstens gleichzeitig aufgebaut (Überblendungen brauchen zwei)
+
 export class Film {
   constructor(plan, welt) {
     this.plan = plan;
     this.welt = welt;
-    this.szenen = [];
+    this.szenen = plan.szenen.map(() => null);   // entstehen erst bei Bedarf (szene(i)) und werden wieder abgebaut
+    this.zuletzt = [];                            // Nummern der aufgebauten Szenen, zuletzt gebrauchte am Ende
     this.aspekt = welt.breite / welt.hoehe;
     this.leer = new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1);
     this.leer.needsUpdate = true;
@@ -94,9 +97,49 @@ export class Film {
     this.treffer = [];
   }
 
-  aufbauen() {
-    for (const s of this.plan.szenen) this.szenen.push(this.baueSzene(s));
+  /**
+   * Bereitet den Film vor. Szenen werden erst gebaut, wenn das erste Bild sie braucht: Ein Film von drei Minuten hat über
+   * hundert Szenen – alle zugleich brauchten je Browser mehr als 2 GB Arbeitsspeicher. alle = true baut jede Szene einmal
+   * zur Probe (findet Baufehler gleich am Anfang und nicht erst nach einer halben Stunde).
+   */
+  aufbauen(alle = false) {
+    if (alle) for (let i = 0; i < this.szenen.length; i++) this.szene(i);
     if (this.plan.szenen.some((s) => s.einstellungen.some((e) => e.kamera.unschaerfe))) this.welt.aktiviereUnschaerfe();
+  }
+
+  /** Szene Nr. i (Index in plan.szenen): bei Bedarf bauen, die am längsten nicht gebrauchten abbauen. */
+  szene(i) {
+    if (!this.szenen[i]) this.szenen[i] = this.baueSzene(this.plan.szenen[i]);
+    if (this.zuletzt[this.zuletzt.length - 1] !== i) {
+      this.zuletzt = this.zuletzt.filter((x) => x !== i); this.zuletzt.push(i);
+      while (this.zuletzt.length > SZENEN_MAX) this.baueSzeneAb(this.zuletzt.shift());
+    }
+    return this.szenen[i];
+  }
+
+  /** Szene abbauen: Speicher von Formen, Oberflächen, Bildern und Schatten freigeben. Geteiltes legt three.js bei Bedarf neu an. */
+  baueSzeneAb(i) {
+    const sz = this.szenen[i];
+    if (!sz) return;
+    this.szenen[i] = null;
+    this.welt.szene.remove(sz.gruppe);
+    const bilder = new Set();
+    const merke = (x) => { if (x && x.isTexture && x !== this.leer) bilder.add(x); };
+    const freiMaterial = (m) => {
+      for (const w of Object.values(m)) merke(w);
+      if (m.uniforms) for (const u of Object.values(m.uniforms)) { if (u && Array.isArray(u.value)) u.value.forEach(merke); else merke(u && u.value); }
+      m.dispose();
+    };
+    sz.gruppe.traverse((o) => {
+      if (o.geometry && o.geometry.dispose) o.geometry.dispose();
+      for (const m of [].concat(o.material || [], o.customDepthMaterial || [], o.customDistanceMaterial || [])) freiMaterial(m);
+      if (o.skeleton && o.skeleton.dispose) o.skeleton.dispose();
+      if (typeof o.dispose === 'function') o.dispose();   // Lichter (Schattenbild), Spiegel, InstancedMesh
+    });
+    for (const liste of Object.values(sz.texte)) for (const t of liste) merke(t.tex);
+    for (const e of sz.effekte) if (e.inst && typeof e.inst.dispose === 'function') e.inst.dispose();
+    for (const b of bilder) b.dispose();
+    sz.gruppe.clear();
   }
 
   baueSzene(s) {
@@ -428,10 +471,10 @@ export class Film {
    */
   bereiteVor(index, tBild) {
     const E = this.plan.einstellungen[index];
-    const sz = this.szenen[E.szene];
+    const sz = this.szene(E.szene);
     const spec = sz.s.einstellungen.find((x) => x.nr === E.nr);
     const t = weltzeit(spec.zeitlupe, tBild);
-    for (const x of this.szenen) x.gruppe.visible = x === sz;
+    for (const x of this.szenen) if (x) x.gruppe.visible = x === sz;
     this.t = t;
     const welt = this.welt;
 
@@ -573,7 +616,7 @@ export class Film {
     let best = null;
     for (const j of [i, i + 1]) {
       if (j <= 0 || j >= E.length) continue;
-      const sp = this.szenen[E[j].szene].s.einstellungen.find((x) => x.nr === E[j].nr);
+      const sp = this.plan.szenen[E[j].szene].einstellungen.find((x) => x.nr === E[j].nr);
       const ue = hole('uebergaenge', sp.uebergang.art);
       if (!ue || !ue.overlay) continue;
       const o = ue.overlay(t - E[j].von, sp.uebergang.dauer);
@@ -598,7 +641,7 @@ export class Film {
     const E = this.plan.einstellungen;
     for (const [j, alt, neu] of [[i + 1, i, i + 1], [i, i - 1, i]]) {
       if (j <= 0 || j >= E.length || alt < 0) continue;
-      const sp = this.szenen[E[j].szene].s.einstellungen.find((x) => x.nr === E[j].nr);
+      const sp = this.plan.szenen[E[j].szene].einstellungen.find((x) => x.nr === E[j].nr);
       const ue = hole('uebergaenge', sp.uebergang.art);
       if (!ue || !ue.ueberblenden) continue;
       const gAlt = ue.mischung(t - E[j].von, sp.uebergang.dauer);
