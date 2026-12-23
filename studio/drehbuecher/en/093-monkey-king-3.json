@@ -459,7 +459,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -490,7 +493,7 @@
      "id": "pf",
      "typ": "pfirsich",
      "an": "gold.hand_rechts",
-     "groesse": 2.6,
+     "groesse": 1.5,
      "angebissen": true
     }
    ],
@@ -600,7 +603,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -619,7 +625,7 @@
      "id": "pf",
      "typ": "pfirsich",
      "an": "gold.hand_rechts",
-     "groesse": 2.2,
+     "groesse": 1.45,
      "angebissen": true
     }
    ],
@@ -730,7 +736,7 @@
    "texte": [
     {
      "flaeche": "tor",
-     "text": "MAGIC PEACHES"
+     "text": "PEACH GARDEN"
     }
    ],
    "aktionen": [
@@ -783,9 +789,10 @@
     {
      "typ": "meme",
      "stil": "quest",
-     "text": "NEW JOB: PEACH GUARD|Rule #1: DON'T eat them",
+     "text": "DON'T EAT THEM",
      "von": "S02-0.08",
      "bis": "S03-0.2",
+     "text2": "NEW JOB: PEACH GUARD",
      "bild_y": 0.14,
      "breite": 0.9
     }
@@ -834,7 +841,7 @@
      "typ": "pfirsich",
      "an": "gold.haende",
      "zauber": true,
-     "groesse": 2.6
+     "groesse": 1.35
     }
    ],
    "aktionen": [
@@ -893,6 +900,12 @@
       "bewegung": "schnell_ran"
      }
     }
+   ],
+   "texte": [
+    {
+     "flaeche": "tor",
+     "text": "PEACH GARDEN"
+    }
    ]
   },
   {
@@ -932,7 +945,7 @@
      "id": "p1",
      "typ": "pfirsich",
      "an": "gold.hand_rechts",
-     "groesse": 2.0,
+     "groesse": 1.45,
      "angebissen": true
     }
    ],
@@ -1026,6 +1039,12 @@
       "fov": 46,
       "bewegung": "leicht_ran"
      }
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "tor",
+     "text": "PEACH GARDEN"
     }
    ]
   },
@@ -1269,6 +1288,12 @@
       "fov": 46
      }
     }
+   ],
+   "texte": [
+    {
+     "flaeche": "tor",
+     "text": "PEACH GARDEN"
+    }
    ]
   },
   {
@@ -1291,7 +1316,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -1405,24 +1433,24 @@
      "von": "S05~soldiers-0.05",
      "kamera": {
       "pos": [
-       -0.5,
-       1.35,
-       4.9
+       0.35,
+       2.0,
+       6.6
       ],
       "blick": [
-       0,
-       1.35,
-       0
+       0.001,
+       1.232,
+       0.017
       ],
       "pos_ende": [
-       0.4,
-       1.3,
-       5.3
+       0.2,
+       1.7,
+       5.8
       ],
       "blick_ende": [
-       0.1,
-       1.35,
-       0
+       0.0,
+       1.252,
+       0.01
       ],
       "fov": 46
      }
@@ -1459,7 +1487,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -1479,7 +1510,7 @@
      "id": "pf",
      "typ": "pfirsich",
      "an": "gold.hand_rechts",
-     "groesse": 2.2,
+     "groesse": 1.45,
      "angebissen": true
     }
    ],
@@ -1520,23 +1551,23 @@
      "kamera": {
       "pos": [
        0.25,
-       3.5,
-       11.6
+       5.0,
+       11.0
       ],
       "blick": [
-       0,
-       1.4,
-       -2
+       0.003,
+       0.814,
+       -3.435
       ],
       "pos_ende": [
-       0.15,
-       2.7,
-       8.4
+       0.1,
+       3.6,
+       7.0
       ],
       "blick_ende": [
-       0,
-       1.35,
-       -3
+       0.001,
+       0.982,
+       -3.498
       ],
       "fov": 46
      }
@@ -1584,11 +1615,11 @@
      "id": "hand",
      "typ": "affenhand",
      "pos": [
-      -1.1,
-      0.55,
-      5.35
+      -0.55,
+      0.7,
+      4.9
      ],
-     "groesse": 0.62,
+     "groesse": 0.5,
      "richtung": 22,
      "winken": 1
     },
@@ -1619,9 +1650,9 @@
      "von": "S06~start-0.15",
      "dauer": 0.6,
      "nach": [
-      -0.62,
-      0.92,
-      5.35
+      -0.24,
+      1.06,
+      4.9
      ],
      "ausrichten": false
     },
@@ -1930,7 +1961,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.1
+     "korn": 1.1,
+     "glut": 0,
+     "farbe": "#f3e2d4",
+     "leucht": "#c9b09a"
     }
    ],
    "aktionen": [
@@ -1987,24 +2021,24 @@
     {
      "kamera": {
       "pos": [
-       0.6,
+       0.5,
        1.1,
-       4.6
+       3.6
       ],
       "blick": [
-       -0.2,
-       1.9,
-       -4
+       -0.39,
+       0.747,
+       -6.289
       ],
       "pos_ende": [
        0.2,
-       1.3,
-       9.0
+       1.4,
+       8.2
       ],
       "blick_ende": [
-       0,
-       1.9,
-       1.5
+       0.083,
+       1.312,
+       3.055
       ],
       "fov": 52
      }
@@ -2111,6 +2145,12 @@
       "fov": 46,
       "bewegung": "ranfahren"
      }
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "tor",
+     "text": "PEACH GARDEN"
     }
    ]
   },
@@ -2227,8 +2267,8 @@
      "id": "ra",
      "typ": "rangtafel",
      "pos": [
-      0.25,
-      0,
+      0.2,
+      1.5,
       -1.6
      ],
      "hoehe": 7.4,
@@ -2269,17 +2309,17 @@
       ],
       "blick": [
        0.1,
-       1.9,
+       4.2,
        -1.4
       ],
       "pos_ende": [
        0.4,
-       5.2,
+       5.8,
        5.6
       ],
       "blick_ende": [
        0.25,
-       6.6,
+       8.0,
        -1.6
       ],
       "fov": 56
@@ -2469,16 +2509,6 @@
      "richtung": -12
     }
    },
-   "requisiten": [
-    {
-     "id": "rs",
-     "typ": "regenschirm",
-     "an": "freund.hand_rechts",
-     "farbe": "#4f9f3a",
-     "farbe2": "#6fc04a",
-     "groesse": 1.15
-    }
-   ],
    "aktionen": [
     {
      "wer": "freund",
@@ -2581,8 +2611,8 @@
      "id": "ra",
      "typ": "rangtafel",
      "pos": [
-      0.35,
-      0,
+      0.2,
+      1.5,
       -1.6
      ],
      "hoehe": 7.4,
@@ -2639,25 +2669,25 @@
      "kamera": {
       "pos": [
        0.2,
-       6.4,
-       3.6
+       7.4,
+       4.0
       ],
       "blick": [
-       0.35,
-       6.6,
+       0.2,
+       8.0,
        -1.6
       ],
       "pos_ende": [
-       0.25,
-       1.55,
-       4.3
+       0.15,
+       1.9,
+       5.6
       ],
       "blick_ende": [
-       0.25,
-       1.45,
+       0.15,
+       1.95,
        -1.6
       ],
-      "fov": 52,
+      "fov": 54,
       "easing": "reinraus"
      }
     },
@@ -2666,15 +2696,15 @@
      "kamera": {
       "pos": [
        0.1,
-       1.5,
-       5.2
+       1.7,
+       5.4
       ],
       "blick": [
-       0.25,
-       1.35,
+       0.12,
+       1.8,
        -1.0
       ],
-      "fov": 48,
+      "fov": 54,
       "bewegung": "leicht_ran"
      }
     }
@@ -3003,11 +3033,12 @@
      "id": "fa",
      "typ": "kriegsfahne",
      "pos": [
-      -0.98,
+      -1.15,
       0,
-      2.4
+      2.2
      ],
-     "text": "EQUAL TO|HEAVEN"
+     "text": "EQUAL TO|HEAVEN",
+     "groesse": 0.85
     },
     {
      "id": "st",
@@ -3088,8 +3119,8 @@
        8.8
       ],
       "blick": [
-       -0.098,
-       1.246,
+       -0.071,
+       1.293,
        3.302
       ],
       "pos_ende": [
@@ -3099,8 +3130,8 @@
       ],
       "blick_ende": [
        -0.145,
-       1.352,
-       3.312
+       1.392,
+       3.314
       ],
       "fov": 46
      }
@@ -3162,7 +3193,7 @@
       2.1
      ],
      "zauber": true,
-     "groesse": 2.6
+     "groesse": 1.3
     }
    ],
    "aktionen": [
@@ -3220,8 +3251,8 @@
      "dauer": 0.36,
      "nach": [
       0.0,
-      1.36,
-      2.86
+      1.24,
+      2.78
      ],
      "ausrichten": false,
      "bogen": 0.25
@@ -3283,6 +3314,12 @@
       "bewegung": "schnell_ran"
      }
     }
+   ],
+   "texte": [
+    {
+     "flaeche": "tor",
+     "text": "PEACH GARDEN"
+    }
    ]
   },
   {
@@ -3320,7 +3357,7 @@
      "id": "p1",
      "typ": "pfirsich",
      "an": "gold.hand_rechts",
-     "groesse": 2.0,
+     "groesse": 1.45,
      "angebissen": true
     }
    ],
@@ -3375,6 +3412,12 @@
       ],
       "fov": 46
      }
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "tor",
+     "text": "PEACH GARDEN"
     }
    ]
   },
@@ -3508,6 +3551,12 @@
       "fov": 50
      }
     }
+   ],
+   "texte": [
+    {
+     "flaeche": "tor",
+     "text": "PEACH GARDEN"
+    }
    ]
   },
   {
@@ -3533,11 +3582,11 @@
      "id": "hand",
      "typ": "affenhand",
      "pos": [
-      1.05,
       0.6,
-      5.3
+      0.7,
+      4.9
      ],
-     "groesse": 0.62,
+     "groesse": 0.5,
      "richtung": -22,
      "winken": 0.4,
      "haelt": "pfirsich"
@@ -3563,9 +3612,9 @@
      "von": "S17~should",
      "dauer": 0.7,
      "nach": [
-      0.6,
-      0.92,
-      5.3
+      0.25,
+      1.06,
+      4.9
      ],
      "ausrichten": false
     }
@@ -3613,14 +3662,14 @@
      "id": "p1",
      "typ": "pfirsich",
      "an": "gold.hand_rechts",
-     "groesse": 2.3,
+     "groesse": 1.4,
      "angebissen": true
     },
     {
      "id": "p2",
      "typ": "pfirsich",
      "an": "gold.hand_links",
-     "groesse": 2.3
+     "groesse": 1.4
     },
     {
      "id": "kern0",
@@ -3771,6 +3820,12 @@
       "bewegung": "schnell_ran"
      }
     }
+   ],
+   "texte": [
+    {
+     "flaeche": "tor",
+     "text": "PEACH GARDEN"
+    }
    ]
   },
   {
@@ -3797,7 +3852,7 @@
      "id": "p1",
      "typ": "pfirsich",
      "an": "gold.hand_rechts",
-     "groesse": 2.2,
+     "groesse": 1.45,
      "angebissen": true
     }
    ],
@@ -3831,6 +3886,12 @@
       "fov": 50,
       "bewegung": "leicht_ran"
      }
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "tor",
+     "text": "PEACH GARDEN"
     }
    ]
   },
@@ -3962,6 +4023,12 @@
       "bewegung": "wackeln"
      }
     }
+   ],
+   "texte": [
+    {
+     "flaeche": "tor",
+     "text": "PEACH GARDEN"
+    }
    ]
   },
   {
@@ -3985,7 +4052,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h1",
@@ -4189,7 +4259,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "st",
@@ -4318,7 +4391,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -4403,7 +4479,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -4530,7 +4609,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -4680,7 +4762,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "sf",
@@ -4846,7 +4931,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "hl",
@@ -4998,7 +5086,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "hl",
@@ -5167,7 +5258,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -5286,7 +5380,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -5511,7 +5608,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -5800,7 +5900,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "hl",
@@ -5832,7 +5935,7 @@
      "id": "pf",
      "typ": "pfirsich",
      "an": "gold.hand_rechts",
-     "groesse": 2.0,
+     "groesse": 1.45,
      "angebissen": true
     }
    ],
@@ -5948,7 +6051,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "hl",
@@ -6073,7 +6179,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "hl",
@@ -6180,7 +6289,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "hl",
@@ -6367,7 +6479,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.5
+     "korn": 1.5,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "hl",
@@ -7723,7 +7838,10 @@
      ],
      "radius": 40,
      "anzahl": 700,
-     "korn": 1.2
+     "korn": 1.2,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     },
     {
      "id": "h",
@@ -9778,7 +9896,10 @@
      ],
      "radius": 46,
      "anzahl": 620,
-     "korn": 1.2
+     "korn": 1.2,
+     "glut": 0,
+     "farbe": "#c9988e",
+     "leucht": "#8a5a58"
     }
    ],
    "aktionen": [

@@ -297,12 +297,13 @@ function neueBilder(liste, plan, N, fps) {
   const neu = new Uint8Array(N);
   // ein Bild Rand auf beiden Seiten (Rundung an Schnitten)
   const markiere = (von, bis) => { for (let i = Math.max(0, Math.floor(von * fps) - 1); i < Math.min(N, Math.ceil(bis * fps) + 1); i++) neu[i] = 1; };
-  const szenen = new Map(plan.szenen.map((s) => [s.id, s]));
+  // Szenen-Namen dürfen mehrfach vorkommen: dann gelten alle Szenen mit diesem Namen
+  const szenen = new Map(); for (const s of plan.szenen) szenen.set(s.id, [...(szenen.get(s.id) || []), s]);
   for (const teil of liste.split(',').map((x) => x.trim()).filter(Boolean)) {
     let von; let bis;
     const m = teil.match(/^(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)$/);
     if (m) { von = Number(m[1]); bis = Number(m[2]); if (bis <= von) fehler(`--neu: „${teil}“ – das Ende liegt nicht nach dem Anfang.`); }
-    else if (szenen.has(teil)) { ({ von, bis } = szenen.get(teil)); }
+    else if (szenen.has(teil)) { for (const s of szenen.get(teil)) markiere(s.von, s.bis); continue; }
     else fehler(`--neu: „${teil}“ ist weder eine Szene noch „von-bis“ in Sekunden. Szenen: ${[...szenen.keys()].join(', ')}`);
     markiere(von, bis);
   }
