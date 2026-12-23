@@ -3,7 +3,7 @@
   "titel": "In This Town, Everything You Draw Comes Alive (Part 1)",
   "geschichte": "en/013-gemalt-lebendig-1",
   "zufall": 1301,
-  "notizen": "Englische Fassung von 013 (Teil 1 von 3), Prompt des Besitzers gehirn/prompt-vorlagen.md A4: sechs 5-s-Beats, genau 30,0 s, kein Abblenden am Ende (darum kein \"ende\"). Orte: Park (Zeichnen + Bank), Vorstadtstraße (Nachbarn), Finns Haus (Rückblick + Morgen), Kinderzimmer bei Sonnenuntergang (Schlussbild über die Schulter). Englische Schrift im Bild (MISSING-Plakate, DUCK POND, BUDDY).",
+  "notizen": "Englische Fassung von 013 (Teil 1 von 3), Prompt des Besitzers gehirn/prompt-vorlagen.md A4: sechs 5-s-Beats, genau 30,0 s (900 Bilder: render.cjs --nachlauf = 30 − Sprechdauer), kein Abblenden am Ende (darum kein \"ende\"). Orte: Park (Zeichnen + Bank), Vorstadtstraße (Nachbarn), Finns Haus (Rückblick auf Hundehöhe + Morgen), Kinderzimmer bei Sonnenuntergang (Bett mit Foto und Plakaten, Träne, dann von oben zeichnet der Stift Buddy und die Kamera gleitet über die rechte Schulter ins Schlussbild). Englische Schrift im Bild (MISSING-Plakate, DUCK POND, BUDDY). Gesichter über dem Untertitel-Band (54–63 %).",
   "figuren": {
     "finn": {
       "name": "Finn",
@@ -144,7 +144,7 @@
           "objekt": "pizza",
           "von": "S01~comes",
           "verzoegerung": 0.3,
-          "fallen": 1.0,
+          "fallen": 1.6,
           "bis": "S02-0.1"
         },
         {
@@ -177,18 +177,18 @@
           "was": "anschauen",
           "ziel": "pizza",
           "von": "S01~comes+0.3",
-          "bis": "S01~comes+0.85"
+          "bis": "S01~comes+0.95"
         },
         {
           "wer": "finn",
           "was": "auffangen",
-          "von": "S01~comes+0.51",
+          "von": "S01~comes+0.61",
           "fang": 0.45
         },
         {
           "wer": "finn",
           "ausdruck": "baff",
-          "von": "S01~comes+0.95"
+          "von": "S01~comes+1.05"
         }
       ],
       "einstellungen": [
@@ -667,8 +667,9 @@
           "kamera": {
             "preset": "amerikanisch",
             "ziel": "finn",
-            "bild_y": 0.45,
-            "bewegung": "ranfahren"
+            "bild_y": 0.41,
+            "bewegung": "ranfahren",
+            "staerke": 0.7
           },
           "notiz": "großer Bissen – 00:01, 00:00 (genau auf „time ran out“), die Pizza zerfällt in bunte Würfel"
         },
@@ -677,7 +678,8 @@
           "kamera": {
             "preset": "gross",
             "ziel": "finn",
-            "bewegung": "statisch"
+            "bewegung": "statisch",
+            "bild_y": 0.32
           },
           "notiz": "„everything just vanished again“: Mund noch offen, total enttäuschter Blick in die Kamera"
         }
@@ -958,16 +960,16 @@
           "von": "S09-0.05",
           "kamera": {
             "pos": [
-              1.75,
-              0.32,
-              1.75
+              1.9,
+              0.65,
+              2.45
             ],
             "blick": [
-              1.5,
-              0.15,
-              0.4
+              1.55,
+              -0.12,
+              0.35
             ],
-            "fov": 48
+            "fov": 50
           },
           "notiz": "der rote Ball liegt allein im Gras – Buddy ist weg"
         },
