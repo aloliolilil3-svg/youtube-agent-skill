@@ -195,7 +195,7 @@ class UebergabeTest(unittest.TestCase):
         self.assertNotIn("Sound hinzufügen“", schritt)       # kein Knopf-Hinweis „Sound hinzufügen“
         self.assertNotIn("YouTube-Bibliothek", r.stdout)
         self.assertIn("Ton: X2 – 12 eigene Geräusche, eigene Musik „festlich“", r.stdout)
-        self.assertEqual(re.findall(r"^(\d)\. ", r.stdout, re.M), ["1", "2", "3", "4", "5", "6"])
+        self.assertEqual(re.findall(r"^(\d)\. ", r.stdout, re.M), ["1", "2", "3", "4", "5", "6", "7"])
         # --nur-text mit --video zeigt denselben Schritt
         r = self.handover("--nur-text")
         self.assertIn("keinen Sound hinzufügen", self.schritt2(r.stdout))

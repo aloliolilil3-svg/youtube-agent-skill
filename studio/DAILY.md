@@ -63,8 +63,8 @@ Bei **Befehlen und Technik** gilt dieses Runbook, wo FORMAT.md abweicht (Stimme 
     40 Minuten. Wird es knapp: heute kein Video (Regel 6) – Gespeichertes bleibt für morgen.
 11. **Arbeitsgehirn:** Der Tageslauf liest `gehirn/stand.md` (Schritt 0.2) und schreibt nur: seinen
     Abschnitt `## Tageslauf` in `gehirn/stand.md`, Zeilen in `gehirn/verlauf.md` und `gehirn/gelernt.md`
-    – nur mit `python3 studio/gehirn.py verlauf|gelernt "…"` – und in `gehirn/varianten.md` neue
-    Varianten (Schritt 2.3) und Bewertungen (Schritt 1.3), nur anhängen. Aufgaben aus den anderen
+    – nur mit `python3 studio/gehirn.py verlauf|gelernt "…"` –, in `gehirn/varianten.md` neue
+    Varianten (Schritt 2.3) und Bewertungen (Schritt 1.3), nur anhängen, und `gehirn/viral/DATUM.md` (1.1b). Aufgaben aus den anderen
     Abschnitten von `stand.md` sind für Arbeitssitzungen, nicht für den Tageslauf. Nie Schlüssel,
     E-Mail-Adressen oder private Daten ins Gehirn – das Repository ist öffentlich.
 
@@ -94,7 +94,8 @@ ein Schritt unten verschieden sind, gilt dieser Abschnitt:
 `TZ=Europe/Berlin date +%u` (1 = Montag). `MODUS` = `ÜBERGABE` oder `UPLOAD` (Schritt 0.7).
 `STORY` = Pfad der heutigen Geschichte, `SLUG` = ihr Dateiname ohne `.json` (z. B. `010-mond-schluckauf`),
 `NNN` = ihre dreistellige Nummer, `DREHBUCH` = `studio/drehbuecher/en/SLUG.json` (deutsche Geschichten:
-`studio/drehbuecher/SLUG.json`; gleicher Name wie die Geschichte), `TITEL` = ihr Titel, `MAX` = `max_seconds` aus `studio/config.json`, `VARIANTEN` = die
+`studio/drehbuecher/SLUG.json`; gleicher Name wie die Geschichte), `TITEL` = ihr Titel,
+`MAX` = `max_seconds` aus `studio/config.json`, `VARIANTEN` = die
 Kürzel aus dem Feld `varianten` der Geschichte plus O, L, K (Schritt 4) und V (Schritt 3).
 
 **Selbst gestartet:** Hat der Besitzer den Lauf in dieser Sitzung verlangt („Mach jetzt ein Video“),
@@ -126,7 +127,8 @@ Arbeitssitzungen, und getrennte Stellen lassen sich beim Push ohne Konflikt zusa
 
 ```bash
 for p in studio/stories studio/drehbuecher studio/ideen.md studio/reihenfolge.json studio/published.json \
-         studio/trends studio/reports gehirn/stand.md gehirn/verlauf.md gehirn/gelernt.md gehirn/varianten.md; do
+         studio/trends studio/reports studio/serien/figuren.json studio/serien/serien.json gehirn/viral \
+         gehirn/stand.md gehirn/verlauf.md gehirn/gelernt.md gehirn/varianten.md; do
   if [ -e "$p" ]; then git add -- "$p"; fi
 done
 git reset -q -- work gameplay aufnahmen studio/anim/node_modules
@@ -355,6 +357,12 @@ EOF
   100 von 10.000 Einheiten pro Tag). Der Pfad des Berichts steht in der Ausgabe.
 - Netzwerkfehler: einmal wiederholen; `quotaExceeded`/403: nicht. Scheitert es: Warnung, 1.2 überspringen.
 
+**1.1b Ohne `GOOGLE_API_KEY` – kurze 72-Stunden-Suche:** Gibt es `gehirn/viral/DATUM.md` noch nicht: 3–4 Websuchen
+(`WebSearch`, `mode` „standard“) nach neuen viralen Shorts zu Göttern, besonderen Fähigkeiten, „in this town/world“ und
+Klötzchen-Animation. `gehirn/viral/DATUM.md` schreiben, höchstens 15 Zeilen: was gerade gut läuft (nur Muster, keine
+fremden Titel oder Sätze), Datum und Links der Quellen, 2–3 Folgerungen für unsere nächsten Geschichten. Nichts
+herunterladen. Findet die Suche nichts Neues: eine Zeile „nichts Neues“.
+
 **1.2 Muster notieren.** Der Bericht ist zu groß, um ihn am Stück zu lesen. Diese Übersicht zeigt die
 30 am schnellsten wachsenden Shorts mit Länge, Tags und Top-Kommentaren:
 
@@ -388,13 +396,15 @@ keine fremden Titel oder Sätze wörtlich, keine Kanal- oder Nutzernamen. Vorlag
 - Für die nächsten Geschichten: (2–3 konkrete, abstrakte Vorgaben)
 ```
 
-**1.3 Wochenbericht – nur wenn `WOCHENTAG` = 1 und es `studio/reports/WEEK-DATUM.md` noch nicht gibt:**
+**1.3 Wochenbericht – nur wenn `WOCHENTAG` = 5 (Freitag, Wunsch des Besitzers) und es `studio/reports/WEEK-DATUM.md` noch nicht gibt:**
 
 - UPLOAD: `python3 studio/stats.py` – Aufrufe, Likes, Kommentare und Aufrufe pro Tag unserer Videos
   (speichert `studio/reports/stats-DATUM.json`, wird nie committet). Ein `Hinweis` zu übergebenen
   Videos ohne Video-ID ist normal. Scheitert es: Warnung, kein Abbruch.
 - ÜBERGABE: Zahlen gibt es nur, wenn der Besitzer in dieser Sitzung Screenshots aus YouTube Studio
-  geschickt hat (`FORMAT.md` §13). Sonst keinen Bericht schreiben.
+  geschickt hat (`FORMAT.md` §13). Ohne Zahlen trotzdem ein kurzer Bericht (höchstens 10 Zeilen): fertige Videos der
+  Woche, was wir gelernt haben, was offen ist – und die freundliche Bitte um einen Screenshot aus YouTube Studio.
+- Der Bericht kommt freitags auch in den Abschluss (einfaches Deutsch).
 - Mit Zahlen: `studio/reports/WEEK-DATUM.md`, **höchstens 20 Zeilen**: pro Video eine Zeile wie in
   `FORMAT.md` §14 (soweit bekannt) samt seinen Varianten-Kürzeln (aus `gehirn/verlauf.md`), was
   funktioniert hat, was wir ändern, und 2–3 konkrete Vorgaben für die nächsten Geschichten. Nur mit
