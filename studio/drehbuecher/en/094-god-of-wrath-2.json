@@ -1,0 +1,5013 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "I Stole the Sun",
+ "geschichte": "en/094-god-of-wrath-2",
+ "zufall": 942,
+ "figuren": {
+  "ashura": {
+   "name": "Ashura",
+   "koerper": "asura",
+   "alter": "erwachsen",
+   "groesse": 1.2,
+   "haut": "#d8432f",
+   "haare": "dutt",
+   "haarfarbe": "#2a1512",
+   "unterteil": "badehose",
+   "extras": [
+    "goldkragen"
+   ],
+   "extra_farbe": "#2f7f86",
+   "augenfarbe": "#3a0f0a"
+  },
+  "ashura_krieg": {
+   "name": "Ashura (war)",
+   "koerper": "asura",
+   "alter": "erwachsen",
+   "groesse": 1.2,
+   "haut": "#d8432f",
+   "haare": "dutt",
+   "haarfarbe": "#2a1512",
+   "unterteil": "badehose",
+   "extras": [
+    "goldkragen",
+    "dunkelruestung"
+   ],
+   "extra_farbe": "#2f7f86",
+   "augenfarbe": "#3a0f0a",
+   "gesicht_rechts": "angst",
+   "gesicht_links": "weinen"
+  },
+  "klein": {
+   "name": "Daughter (little)",
+   "alter": "kind",
+   "groesse": 0.85,
+   "haut": "#f2a58c",
+   "haarfarbe": "#1d1a2b",
+   "oberteil": "#2fb3b0",
+   "unterteil": "kleid",
+   "schuhe": "#e8c14a",
+   "augenfarbe": "#17324a",
+   "haare": "zwei_dutts"
+  },
+  "tochter": {
+   "name": "Daughter",
+   "alter": "teen",
+   "groesse": 1.03,
+   "haut": "#f2a58c",
+   "haarfarbe": "#1d1a2b",
+   "oberteil": "#2fb3b0",
+   "unterteil": "kleid",
+   "schuhe": "#e8c14a",
+   "augenfarbe": "#17324a",
+   "haare": "lang",
+   "aermel": "lang",
+   "extras": [
+    "goldkette"
+   ]
+  },
+  "thunder": {
+   "name": "Thunder King",
+   "alter": "erwachsen",
+   "groesse": 1.1,
+   "haut": "#f0c39a",
+   "haare": "lang",
+   "haarfarbe": "#dfe3f2",
+   "augenfarbe": "#1f5fc0",
+   "oberteil": "#2b5fb0",
+   "aermel": "lang",
+   "hose": "#2b5fb0",
+   "schuhe": "#e8c14a",
+   "extras": [
+    "silberruestung",
+    "perlenkrone",
+    "umhang"
+   ],
+   "extra_farbe": "#2b6fe0"
+  },
+  "huhn": {
+   "name": "Chicken",
+   "koerper": "riesenhuhn",
+   "groesse": 0.5
+  },
+  "huhn2": {
+   "name": "Chicken",
+   "koerper": "riesenhuhn",
+   "groesse": 0.5
+  },
+  "mini": {
+   "name": "Ashura (tiny)",
+   "koerper": "asura",
+   "alter": "erwachsen",
+   "groesse": 0.5,
+   "haut": "#d8432f",
+   "haare": "dutt",
+   "haarfarbe": "#2a1512",
+   "unterteil": "badehose",
+   "extras": [
+    "goldkragen"
+   ],
+   "extra_farbe": "#2f7f86",
+   "augenfarbe": "#3a0f0a"
+  },
+  "riese": {
+   "name": "Ashura (giant)",
+   "koerper": "asura",
+   "alter": "erwachsen",
+   "groesse": 1.6,
+   "haut": "#d8432f",
+   "haare": "dutt",
+   "haarfarbe": "#2a1512",
+   "unterteil": "badehose",
+   "extras": [
+    "goldkragen",
+    "dunkelruestung"
+   ],
+   "extra_farbe": "#2f7f86",
+   "augenfarbe": "#3a0f0a",
+   "gesicht_rechts": "angst",
+   "gesicht_links": "weinen"
+  }
+ },
+ "szenen": [
+  {
+   "id": "klau",
+   "von": 0,
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      2.9,
+      0.9
+     ],
+     "groesse": 1.7,
+     "gesicht": "froh",
+     "kraft": 0.6,
+     "licht": 2.0,
+     "bis": "S01~sun+0.12"
+    },
+    {
+     "id": "so2",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      2.9,
+      0.9
+     ],
+     "groesse": 1.7,
+     "gesicht": "schlaeft",
+     "kraft": 0.1,
+     "licht": 0.2,
+     "von": "S01~sun+0.12"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "haende_hoch",
+     "von": 0,
+     "dauer": 1.4,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S01~sun",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~sun+0.1",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      3.4,
+      0.6
+     ],
+     "farbe": "#ffd23f",
+     "radius": 4.5,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "SUN: STOLEN",
+     "von": "S01~sun+0.1",
+     "bis": "S02-0.15",
+     "text2": "THIS WAS A BAD IDEA",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.7,
+       6.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       0.3
+      ],
+      "pos_ende": [
+       0.3,
+       1.2,
+       5.4
+      ],
+      "blick_ende": [
+       0,
+       2.5,
+       0.4
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "groesse": 1.75,
+     "offen": 0,
+     "laut": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "schaut_links",
+     "von": "S02~something"
+    },
+    {
+     "wer": "ashura",
+     "was": "erstarren",
+     "von": "S02~said-0.1",
+     "dauer": 1.2
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "angst",
+     "von": "S02~name-0.2"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zs",
+     "von": "S02~something-0.1",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…ASHURA…",
+     "von": "S02~name-0.1",
+     "bis": "S03-0.15",
+     "bild_y": 0.12,
+     "breite": 0.62,
+     "farbe": "#ff6a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       9.0
+      ],
+      "blick": [
+       0,
+       2.4,
+       1
+      ],
+      "pos_ende": [
+       0.15,
+       1.7,
+       7.8
+      ],
+      "blick_ende": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "rueck",
+   "von": "S03-0.12",
+   "ort": {
+    "name": "asurapalast",
+    "banner": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "ashura_krieg": {
+     "pos": [
+      0,
+      0,
+      6.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h",
+     "typ": "heer",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "art": "riesen",
+     "reihen": 5,
+     "spalten": 9,
+     "abstand": 1.7,
+     "hoehe": 2.5,
+     "tempo": 1.2,
+     "gang": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura_krieg",
+     "was": "anime_siegerpose",
+     "von": "S03~war-0.1",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "◄◄ EARLIER THAT DAY",
+     "von": "S03-0.05",
+     "bis": "S04-0.15",
+     "bild_y": 0.12,
+     "breite": 0.84
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S03-0.1",
+     "dauer": 1.55,
+     "pos": [
+      0,
+      2,
+      5
+     ],
+     "anzahl": 110,
+     "radius": 5,
+     "farbe": "#ff6a1a",
+     "farbe2": "#ffd23f",
+     "steigen": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       11.2
+      ],
+      "blick": [
+       0,
+       2.3,
+       4.5
+      ],
+      "fov": 54,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wachs",
+   "von": "S04-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "riese": {
+     "pos": [
+      0,
+      -4.2,
+      -2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "riese",
+     "was": "schweben_zu",
+     "von": "S04-0.1",
+     "dauer": 1.6,
+     "ziel": [
+      0,
+      -0.35,
+      -2
+     ],
+     "tempo": 7
+    },
+    {
+     "wer": "riese",
+     "was": "brust_trommeln",
+     "von": "S04~knees-0.2",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "aura",
+     "von": "S04",
+     "dauer": 2.4,
+     "an": "riese",
+     "staerke": 0.8,
+     "farbe": "#ff2a10",
+     "farbe_innen": "#ff8a3a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEIGHT: TOO MUCH",
+     "von": "S04~clouds",
+     "bis": "S05-0.15",
+     "bild_y": 0.12,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.0,
+       -2
+      ],
+      "pos_ende": [
+       0.4,
+       0.7,
+       8.8
+      ],
+      "blick_ende": [
+       0,
+       2.2,
+       -2
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "heer",
+   "von": "S05-0.12",
+   "ort": {
+    "name": "asurapalast",
+    "banner": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "ashura_krieg": {
+     "pos": [
+      0,
+      0,
+      9.5
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h",
+     "typ": "heer",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "art": "riesen",
+     "reihen": 9,
+     "spalten": 13,
+     "abstand": 1.7,
+     "hoehe": 2.5,
+     "tempo": 1.2,
+     "gang": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura_krieg",
+     "was": "gehen_zu",
+     "von": "S05-0.1",
+     "dauer": 2.2,
+     "ziel": [
+      0,
+      0,
+      11.2
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SQUAD: 10,000",
+     "von": "S05~thousand",
+     "bis": "S06-0.15",
+     "bild_y": 0.12,
+     "breite": 0.72
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.6,
+       16.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       6
+      ],
+      "pos_ende": [
+       0.4,
+       3.8,
+       17.6
+      ],
+      "blick_ende": [
+       0,
+       1.4,
+       4
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "tor1",
+   "von": "S06-0.12",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "tor"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "ashura_krieg": {
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ashura_krieg",
+     "was": "stupsen",
+     "von": "S06~finger-0.45",
+     "dauer": 0.6,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S06~finger-0.05",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      2.6,
+      -4
+     ],
+     "anzahl": 230,
+     "farben": [
+      "#f0b83c",
+      "#e0382a",
+      "#f7f0e0"
+     ],
+     "staerke": 2.4,
+     "blitz": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S06~finger-0.05",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      1,
+      -3.6
+     ],
+     "farbe": "#ffd98a",
+     "radius": 7,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GATE 1: GONE",
+     "von": "S06~finger",
+     "bis": "S07-0.12",
+     "bild_y": 0.12,
+     "breite": 0.68
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       1.4,
+       6.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       -2.4
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tor2",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "tor"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "ashura_krieg": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ashura_krieg",
+     "was": "anime_aufladen",
+     "von": "S07-0.05",
+     "dauer": 0.8
+    },
+    {
+     "wer": "ashura_krieg",
+     "was": "pusten",
+     "von": "S07~sneezed-0.05",
+     "dauer": 0.7,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S07~sneezed+0.05",
+     "dauer": 0.75,
+     "pos": [
+      0,
+      2.6,
+      -3.4
+     ],
+     "anzahl": 200,
+     "farben": [
+      "#f0b83c",
+      "#e0382a",
+      "#f7f0e0"
+     ],
+     "staerke": 2.6,
+     "blitz": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOO",
+     "von": "S07~sneezed",
+     "bis": 17.89,
+     "bild_y": 0.12,
+     "breite": 0.5
+    },
+    {
+     "typ": "tempo_linien",
+     "von": "S07~sneezed",
+     "dauer": 0.7,
+     "an": "ashura_krieg",
+     "anzahl": 40
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       6.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       0.8
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "donner",
+   "von": "S08-0.12",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "palast"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "gehen_zu",
+     "von": "S08-0.1",
+     "dauer": 1.7,
+     "ziel": [
+      0,
+      0,
+      2.8
+     ]
+    },
+    {
+     "wer": "thunder",
+     "was": "anime_kampfstellung",
+     "von": "S08~alone",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S08~king",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      3.6,
+      0.6
+     ],
+     "radius": 2.6,
+     "anzahl": 8,
+     "farbe": "#7fd8ff",
+     "kern": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 vs 10,000",
+     "von": "S08~alone-0.1",
+     "bis": "S09-0.15",
+     "bild_y": 0.12,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.8,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       2
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faust",
+   "von": "S09-0.12",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "palast"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "ashura_krieg": {
+     "pos": [
+      -1.0,
+      0,
+      2.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 70
+    },
+    "thunder": {
+     "pos": [
+      0.95,
+      0,
+      2.0
+     ],
+     "ausdruck": "schock",
+     "richtung": -70
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ashura_krieg",
+     "was": "anime_schlag",
+     "von": "S09~six-0.15",
+     "dauer": 0.45,
+     "hand": "rechts",
+     "staerke": 1.3
+    },
+    {
+     "wer": "ashura_krieg",
+     "was": "anime_schlag",
+     "von": "S09~fists-0.05",
+     "dauer": 0.5,
+     "hand": "links",
+     "staerke": 1.5
+    },
+    {
+     "wer": "thunder",
+     "was": "weggeschleudert",
+     "von": "S09~once-0.05",
+     "dauer": 0.8,
+     "ziel": [
+      7.5,
+      3.5,
+      -3
+     ],
+     "bogen": 1.5,
+     "hoehe": 3.5,
+     "drehungen": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "x6 COMBO",
+     "von": "S09~six",
+     "bis": "S10-0.15",
+     "bild_y": 0.12,
+     "breite": 0.56,
+     "farbe": "#ff7a5a"
+    },
+    {
+     "typ": "manga",
+     "von": "S09~fists",
+     "dauer": 0.22,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S09~fists+0.24",
+     "dauer": 0.35,
+     "pos": [
+      0.6,
+      1.6,
+      1.4
+     ],
+     "farbe": "#ff9a3a",
+     "staerke": 0.55
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S09~once",
+     "dauer": 0.8,
+     "pos": [
+      0.3,
+      0.4,
+      1.8
+     ],
+     "farbe": "#ff9a4a",
+     "radius": 6,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       1.8
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "berge",
+   "von": "S10-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      -5.5,
+      2.6,
+      0
+     ],
+     "ausdruck": "panik",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b1",
+     "typ": "klotzberg",
+     "pos": [
+      -2.2,
+      -1.6,
+      0
+     ],
+     "hoehe": 6,
+     "radius": 2.3,
+     "stein": "#7a8aa0",
+     "bis": "S10~flew+0.1"
+    },
+    {
+     "id": "b2",
+     "typ": "klotzberg",
+     "pos": [
+      1.4,
+      -1.6,
+      0
+     ],
+     "hoehe": 6,
+     "radius": 2.3,
+     "stein": "#7a8aa0",
+     "bis": "S10~three"
+    },
+    {
+     "id": "b3",
+     "typ": "klotzberg",
+     "pos": [
+      5.0,
+      -1.6,
+      0
+     ],
+     "hoehe": 6,
+     "radius": 2.3,
+     "stein": "#7a8aa0",
+     "bis": "S10~mountains"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "schweben_zu",
+     "von": "S10-0.1",
+     "dauer": 1.7,
+     "ziel": [
+      8.5,
+      2.2,
+      0
+     ],
+     "tempo": 8.6,
+     "ausrichten": false,
+     "drehen": 360
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S10~flew+0.1",
+     "dauer": 1.0,
+     "pos": [
+      -2.2,
+      1.6,
+      0
+     ],
+     "anzahl": 120,
+     "farben": [
+      "#7a8aa0",
+      "#8b9ab0",
+      "#f4f8ff"
+     ],
+     "staerke": 2.2,
+     "blitz": false
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S10~three",
+     "dauer": 1.0,
+     "pos": [
+      1.4,
+      1.6,
+      0
+     ],
+     "anzahl": 120,
+     "farben": [
+      "#7a8aa0",
+      "#8b9ab0",
+      "#f4f8ff"
+     ],
+     "staerke": 2.2,
+     "blitz": false
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S10~mountains",
+     "dauer": 1.0,
+     "pos": [
+      5.0,
+      1.6,
+      0
+     ],
+     "anzahl": 120,
+     "farben": [
+      "#7a8aa0",
+      "#8b9ab0",
+      "#f4f8ff"
+     ],
+     "staerke": 2.2,
+     "blitz": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STRIKE!",
+     "von": "S10~through",
+     "bis": "S11-0.15",
+     "bild_y": 0.12,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -3.4,
+       2.0,
+       11
+      ],
+      "blick": [
+       -2.8,
+       2.0,
+       0
+      ],
+      "pos_ende": [
+       5.2,
+       2.0,
+       11.5
+      ],
+      "blick_ende": [
+       5.8,
+       2.0,
+       0
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "flucht",
+   "von": "S11-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      -0.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "rennen_zu",
+     "von": "S11-0.1",
+     "dauer": 1.5,
+     "ziel": [
+      0.3,
+      0,
+      3.4
+     ],
+     "tempo": 4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S11~then",
+     "bis": 28.47,
+     "bild_y": 0.12,
+     "breite": 0.44
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.5
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jagd",
+   "von": "S12-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0.75,
+      0,
+      3.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "ashura_krieg": {
+     "pos": [
+      -1.0,
+      0,
+      -1.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h",
+     "typ": "heer",
+     "pos": [
+      0,
+      0,
+      -5.5
+     ],
+     "art": "riesen",
+     "reihen": 4,
+     "spalten": 7,
+     "abstand": 1.7,
+     "hoehe": 2.5,
+     "tempo": 1.2,
+     "gang": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "rennen_zu",
+     "von": "S12-0.1",
+     "dauer": 2.0,
+     "ziel": [
+      0.85,
+      0,
+      5.6
+     ],
+     "tempo": 2.4
+    },
+    {
+     "wer": "ashura_krieg",
+     "was": "rennen_zu",
+     "von": "S12-0.1",
+     "dauer": 2.0,
+     "ziel": [
+      -1.0,
+      0,
+      1.8
+     ],
+     "tempo": 2.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.2,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "pos_ende": [
+       0.4,
+       1.2,
+       11.0
+      ],
+      "blick_ende": [
+       0,
+       1.8,
+       2
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S13-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "zurueckrutschen",
+     "von": "S13-0.1",
+     "dauer": 0.7,
+     "ziel": [
+      0,
+      0,
+      2.4
+     ],
+     "arme": "bremsen"
+    },
+    {
+     "wer": "thunder",
+     "ausdruck": "schock",
+     "von": "S13~stopped"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S13~he",
+     "dauer": 0.6,
+     "pos": [
+      0,
+      0.1,
+      2.9
+     ],
+     "anzahl": 7,
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "!",
+     "von": "S13~stopped",
+     "bis": 32.9,
+     "bild_y": 0.12,
+     "breite": 0.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boden",
+   "von": "S14-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "notiz": "Hinweis: Er schaut auf etwas am Boden, das wir noch nicht sehen (die Ameisen).",
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "gebeugt",
+     "von": "S14~looked-0.1",
+     "dauer": 1.4,
+     "tiefe": 0.9,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "???",
+     "von": "S14~ground-0.1",
+     "bis": 34.81,
+     "bild_y": 0.12,
+     "breite": 0.34
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       0.28,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.2
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kehrt",
+   "von": "S15-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "drehen",
+     "von": "S15~turned-0.1",
+     "dauer": 0.5,
+     "um": 180
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S15~turned",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      2.6,
+      1.6
+     ],
+     "radius": 1.8,
+     "anzahl": 6,
+     "farbe": "#7fd8ff",
+     "kern": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sturm",
+   "von": "S16-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0,
+      0,
+      -3.5
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "rennen_zu",
+     "von": "S16-0.1",
+     "dauer": 2.2,
+     "ziel": [
+      0,
+      0,
+      4.2
+     ],
+     "tempo": 4.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "aura",
+     "von": "S16",
+     "dauer": 2.2,
+     "an": "thunder",
+     "farbe": "#2f7fff",
+     "farbe_innen": "#7fc8ff",
+     "staerke": 0.7
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S16~straight",
+     "dauer": 1.4,
+     "farbe": "#bfe8ff",
+     "anzahl": 70,
+     "innen": 0.62,
+     "deckkraft": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       0.8,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "denkt",
+   "von": "S17-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura_krieg": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ashura_krieg",
+     "was": "denken",
+     "von": "S17-0.05",
+     "dauer": 1.8,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "IQ",
+     "von": "S17~losing",
+     "bis": 41.36,
+     "start": 0,
+     "ende": 9000,
+     "zaehlzeit": 0.6,
+     "bild_y": 0.12,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.7,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       2.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "falle",
+   "von": "S18-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura_krieg": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ashura_krieg",
+     "was": "angstsprung",
+     "von": "S18~trap-0.1",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT'S A TRAP!",
+     "von": "S18~trap-0.1",
+     "bis": "S19-0.12",
+     "bild_y": 0.12,
+     "breite": 0.78,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       2.2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lauft",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura_krieg": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h",
+     "typ": "heer",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "art": "riesen",
+     "reihen": 4,
+     "spalten": 7,
+     "abstand": 1.7,
+     "hoehe": 2.5,
+     "tempo": 1.2,
+     "gang": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura_krieg",
+     "was": "panikarme",
+     "von": "S19-0.08",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUUUUN!",
+     "von": "S19~run-0.05",
+     "bis": 44.65,
+     "bild_y": 0.12,
+     "breite": 0.66,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.1,
+       7.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       1.5
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S20-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura_krieg": {
+     "pos": [
+      -0.4,
+      0,
+      0.5
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "thunder": {
+     "pos": [
+      0.5,
+      0,
+      -7.5
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h",
+     "typ": "heer",
+     "pos": [
+      0,
+      0,
+      -3.2
+     ],
+     "art": "riesen",
+     "reihen": 4,
+     "spalten": 7,
+     "abstand": 1.7,
+     "hoehe": 2.5,
+     "tempo": 2,
+     "gang": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura_krieg",
+     "was": "rennen_zu",
+     "von": "S20-0.1",
+     "dauer": 2.6,
+     "ziel": [
+      -0.4,
+      0,
+      8.0
+     ],
+     "tempo": 3.2
+    },
+    {
+     "wer": "ashura_krieg",
+     "was": "haende_hoch",
+     "von": "S20-0.05",
+     "dauer": 2.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h",
+     "von": "S20-0.1",
+     "dauer": 2.6,
+     "nach": [
+      0,
+      0,
+      4.6
+     ],
+     "ausrichten": false,
+     "verlauf": "linear"
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S20",
+     "dauer": 2.0,
+     "pos": [
+      0,
+      0.1,
+      1
+     ],
+     "anzahl": 10,
+     "staerke": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 MAN : 10,000 GIANTS",
+     "von": "S20~giants",
+     "bis": 48.06,
+     "bild_y": 0.12,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.8,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "pos_ende": [
+       0.4,
+       2.2,
+       15
+      ],
+      "blick_ende": [
+       0,
+       1.8,
+       3
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "versteck",
+   "von": "S21-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lo",
+     "typ": "lotusbluete",
+     "pos": [
+      1.35,
+      0,
+      1.6
+     ],
+     "groesse": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "umschauen",
+     "von": "S21-0.1",
+     "dauer": 1.1,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "idee",
+     "von": "S21~hide"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.2,
+       6.4
+      ],
+      "blick": [
+       0.35,
+       1.4,
+       1.9
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klein",
+   "von": "S22-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      -0.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    },
+    "mini": {
+     "pos": [
+      0,
+      0.27,
+      2.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lo",
+     "typ": "lotusbluete",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "wachsen",
+     "von": "S22~small-0.35",
+     "dauer": 0.6,
+     "faktor": 0.3
+    },
+    {
+     "wer": "ashura",
+     "was": "sofort_weg",
+     "von": "S22~fit-0.1",
+     "dauer": 0.05
+    },
+    {
+     "wer": "mini",
+     "was": "sofort_da",
+     "von": "S22~fit-0.05",
+     "dauer": 0.05
+    },
+    {
+     "wer": "mini",
+     "was": "umschauen",
+     "von": "S22~inside-0.2",
+     "dauer": 1.0,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S22~fit-0.12",
+     "dauer": 0.4,
+     "pos": [
+      0,
+      0.9,
+      2.4
+     ],
+     "anzahl": 5,
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIZE: SNACK",
+     "von": "S22~small",
+     "bis": "S23-0.15",
+     "bild_y": 0.12,
+     "breite": 0.58
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.7,
+       6.8
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.0
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich",
+   "von": "S23-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "mini": {
+     "pos": [
+      0,
+      0.27,
+      2.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lo",
+     "typ": "lotusbluete",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mini",
+     "was": "anime_siegerpose",
+     "von": "S24~god-0.05",
+     "dauer": 0.8,
+     "ausdruck": "stolz"
+    },
+    {
+     "wer": "mini",
+     "ausdruck": "heulen",
+     "von": "S25~salad-0.15"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CAMOUFLAGE: 100 %",
+     "von": "S23",
+     "bis": "S24~wrath-0.05",
+     "bild_y": 0.12,
+     "breite": 0.82
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "TODAY: GOD SALAD",
+     "von": "S25-0.02",
+     "bis": "S26-0.15",
+     "text2": "SERVED WITH TEARS",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.8,
+       5.6
+      ],
+      "blick": [
+       0,
+       0.8,
+       2.0
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S25-0.05",
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       4.5
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.0
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieht",
+   "von": "S26-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "mini": {
+     "pos": [
+      0,
+      0.27,
+      2.0
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lo",
+     "typ": "lotusbluete",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mini",
+     "was": "spaehen",
+     "von": "S26~saw-0.1",
+     "dauer": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.6,
+       5.0
+      ],
+      "blick": [
+       0,
+       0.85,
+       2.0
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ameisen",
+   "von": "S27-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "ameisenzug",
+     "pos": [
+      0,
+      0.02,
+      2.6
+     ],
+     "anzahl": 9,
+     "laenge": 2.7,
+     "masse": 1.15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANTS?!",
+     "von": "S27-0.05",
+     "bis": "S28~carrying",
+     "bild_y": 0.12,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.42,
+       4.9
+      ],
+      "blick": [
+       0,
+       0.16,
+       2.6
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S28-0.08",
+     "kamera": {
+      "pos": [
+       -0.3,
+       0.34,
+       4.1
+      ],
+      "blick": [
+       -0.25,
+       0.14,
+       2.6
+      ],
+      "pos_ende": [
+       0.3,
+       0.34,
+       4.1
+      ],
+      "blick_ende": [
+       0.25,
+       0.14,
+       2.6
+      ],
+      "fov": 34
+     }
+    }
+   ]
+  },
+  {
+   "id": "umweg",
+   "von": "S29-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "thunder": {
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "ameisenzug",
+     "pos": [
+      0,
+      0.02,
+      2.6
+     ],
+     "anzahl": 13,
+     "laenge": 3.8,
+     "masse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thunder",
+     "was": "gebeugt",
+     "von": "S29-0.05",
+     "dauer": 1.4,
+     "tiefe": 0.7,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "thunder",
+     "was": "winken",
+     "von": "S29~step-0.3",
+     "dauer": 1.2,
+     "hand": "links",
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S29~didnt",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      0.9,
+      2.4
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       0.55,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.15,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verloren",
+   "von": "S30-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "mini": {
+     "pos": [
+      0,
+      0.27,
+      2.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lo",
+     "typ": "lotusbluete",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "groesse": 1.15
+    },
+    {
+     "id": "am",
+     "typ": "ameisenzug",
+     "pos": [
+      0,
+      0.02,
+      3.75
+     ],
+     "anzahl": 8,
+     "laenge": 2.0,
+     "masse": 1.5,
+     "jubel": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mini",
+     "was": "facepalm",
+     "von": "S30~lost",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANTS 1 : GIANTS 0",
+     "von": "S30~war-0.1",
+     "bis": "S31-0.15",
+     "bild_y": 0.12,
+     "breite": 0.8
+    },
+    {
+     "typ": "konfetti",
+     "von": "S30~war",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1.0,
+      3.7
+     ],
+     "anzahl": 40
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.5,
+       6.6
+      ],
+      "blick": [
+       0,
+       0.7,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mag",
+   "von": "S31-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "mini": {
+     "pos": [
+      0,
+      0.27,
+      2.0
+     ],
+     "ausdruck": "schmollen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lo",
+     "typ": "lotusbluete",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mini",
+     "ausdruck": "geruehrt",
+     "von": "S31~kind"
+    },
+    {
+     "wer": "mini",
+     "ausdruck": "schuechtern",
+     "von": "S31~liked"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RESPECT +1",
+     "von": "S31~liked-0.05",
+     "bis": "S32-0.15",
+     "bild_y": 0.12,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.6,
+       4.7
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.0
+      ],
+      "fov": 38,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wut",
+   "von": "S32-0.12",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "arme_ausbreiten",
+     "von": "S32~angrier-0.2",
+     "dauer": 1.0,
+     "weite": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "aura",
+     "von": "S32",
+     "dauer": 1.6,
+     "an": "ashura",
+     "staerke": 1.0,
+     "farbe": "#ff2a10",
+     "farbe_innen": "#ff8a3a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S32~angrier",
+     "dauer": 0.8,
+     "an": "ashura",
+     "radius": 7,
+     "staerke": 0.5,
+     "farbe": "#ff7a3a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANGER: MAX",
+     "von": "S32~angrier-0.1",
+     "bis": "S33-0.15",
+     "bild_y": 0.12,
+     "breite": 0.62,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       6.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       1.6
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keine",
+   "von": "S33-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "meer"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      1.5,
+      4.2,
+      -3
+     ],
+     "groesse": 2.2,
+     "gesicht": "froh",
+     "kraft": 0.6,
+     "licht": 2.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "zeigen",
+     "von": "S34~no-0.2",
+     "dauer": 1.4,
+     "ziel": [
+      1.5,
+      5,
+      -3
+     ],
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAUGHTER: NO",
+     "von": "S33~daughter-0.1",
+     "bis": "S34-0.1",
+     "bild_y": 0.12,
+     "breite": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MORNING: ALSO NO",
+     "von": "S34~morning-0.1",
+     "bis": "S35-0.15",
+     "bild_y": 0.12,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       7.0
+      ],
+      "blick": [
+       0.25,
+       2.4,
+       -0.6
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprung",
+   "von": "S35-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      -4.5,
+      1.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      5.4,
+      -2.0
+     ],
+     "groesse": 3.2,
+     "gesicht": "froh",
+     "kraft": 0.6,
+     "licht": 2.0,
+     "bis": "S35~closed+0.1"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "schweben_zu",
+     "von": "S35-0.1",
+     "dauer": 1.1,
+     "ziel": [
+      0,
+      2.6,
+      -0.3
+     ],
+     "tempo": 8
+    },
+    {
+     "wer": "ashura",
+     "was": "haende_hoch",
+     "von": "S35~jumped",
+     "dauer": 2.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S35~jumped-0.1",
+     "dauer": 1.0,
+     "farbe": "#ffffff",
+     "anzahl": 70,
+     "innen": 0.6,
+     "deckkraft": 0.4
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S35~closed+0.05",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      6,
+      -1
+     ],
+     "farbe": "#ffd23f",
+     "radius": 6,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "pos_ende": [
+       0.4,
+       3.0,
+       6.6
+      ],
+      "blick_ende": [
+       0,
+       4.6,
+       -1
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "aus",
+   "von": "S36-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fd",
+     "typ": "feuerdorf",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      8.0,
+      -16
+     ],
+     "groesse": 4,
+     "gesicht": "froh",
+     "kraft": 0.6,
+     "licht": 2.0,
+     "bis": "S36~dark-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "WHO TURNED OFF THE SUN?",
+     "von": "S36~dark",
+     "bis": 80.73,
+     "bild_y": 0.12,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       3.4,
+       -6
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "huhn",
+   "von": "S37-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "huhn": {
+     "pos": [
+      -0.7,
+      0,
+      2.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 20
+    },
+    "huhn2": {
+     "pos": [
+      0.8,
+      0,
+      2.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "huhn",
+     "was": "umschauen",
+     "von": "S37-0.05",
+     "dauer": 1.6,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "huhn2",
+     "was": "rennen_zu",
+     "von": "S38~chickens-0.1",
+     "dauer": 1.6,
+     "ziel": [
+      -1.4,
+      0,
+      3.2
+     ],
+     "tempo": 3
+    },
+    {
+     "wer": "huhn",
+     "was": "erschrecken",
+     "von": "S38~breakdown-0.1",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "IS IT MORNING?",
+     "von": "S37~first",
+     "bis": "S38-0.1",
+     "bild_y": 0.12,
+     "breite": 0.72
+    },
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "CHICKEN.EXE STOPPED",
+     "von": "S38~breakdown-0.1",
+     "bis": "S39-0.15",
+     "text2": "Error: no sunrise",
+     "bild_y": 0.13,
+     "breite": 0.78
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       6.4
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eis",
+   "von": "S39-0.12",
+   "ort": {
+    "name": "erdnacht",
+    "schnee": true
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "klein": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fd",
+     "typ": "feuerdorf",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "klein",
+     "was": "zittern",
+     "von": "S39-0.08",
+     "dauer": 2.0,
+     "ausdruck": "frieren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "-99 °C",
+     "von": "S39~froze-0.1",
+     "bis": 86.33,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#9fe0ff"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S39-0.1",
+     "dauer": 1.93,
+     "pos": [
+      0,
+      1.6,
+      2.6
+     ],
+     "anzahl": 70,
+     "radius": 2,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.2,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.0,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lampen",
+   "von": "S40-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fd",
+     "typ": "feuerdorf",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    },
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      -0.4,
+      -13
+     ],
+     "groesse": 2.5,
+     "offen": 0,
+     "laut": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fd",
+     "von": "S40~lamps",
+     "dauer": 2.74,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "zs",
+     "von": "S40~somebody-0.2",
+     "dauer": 1.4,
+     "weit": 0.9,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.4,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       -4
+      ],
+      "pos_ende": [
+       0.1,
+       2.9,
+       8.6
+      ],
+      "blick_ende": [
+       0,
+       2.4,
+       -6
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "atem",
+   "von": "S41-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0.2,
+      0,
+      0.4
+     ],
+     "groesse": 1.25,
+     "offen": 0,
+     "laut": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "schaut_links",
+     "von": "S41~quiet"
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "schaut_rechts",
+     "von": "S41~hear"
+    },
+    {
+     "wer": "ashura",
+     "was": "erstarren",
+     "von": "S42-0.1",
+     "dauer": 0.8
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "angst",
+     "von": "S42~wasnt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zs",
+     "von": "S41~breathing-0.1",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BREATHS: 2",
+     "von": "S42-0.05",
+     "bis": 94.54,
+     "bild_y": 0.12,
+     "breite": 0.54
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       7.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       2.6
+      ],
+      "pos_ende": [
+       0.15,
+       1.8,
+       6.4
+      ],
+      "blick_ende": [
+       0,
+       2.3,
+       2.0
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "danke",
+   "von": "S43-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "groesse": 1.75,
+     "laut": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THANK YOU.",
+     "von": "S43~thank-0.1",
+     "bis": "S44-0.12",
+     "bild_y": 0.11,
+     "breite": 0.6,
+     "farbe": "#ff6a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       4.6,
+       -1
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S44-0.1",
+     "kamera": {
+      "pos": [
+       1.4,
+       4.2,
+       5.8
+      ],
+      "blick": [
+       0,
+       5.6,
+       -1
+      ],
+      "pos_ende": [
+       0.6,
+       4.8,
+       4.4
+      ],
+      "blick_ende": [
+       0,
+       5.7,
+       -1
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "stimme",
+   "von": "S45-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      -0.4,
+      0,
+      3.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 170
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "groesse": 1.625,
+     "laut": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "zurueckrutschen",
+     "von": "S45~voice",
+     "dauer": 0.9,
+     "ziel": [
+      -0.4,
+      0,
+      4.4
+     ],
+     "arme": "block"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       1.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       3.2,
+       -0.6
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S46-0.08",
+     "kamera": {
+      "pos": [
+       0.2,
+       4.0,
+       4.2
+      ],
+      "blick": [
+       0,
+       5.1,
+       -1.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S47-0.08",
+     "kamera": {
+      "pos": [
+       0.1,
+       5.6,
+       2.9
+      ],
+      "blick": [
+       0,
+       5.9,
+       -1.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlag",
+   "von": "S48-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -2.0
+     ],
+     "groesse": 1.75,
+     "laut": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "anime_schlag",
+     "von": "S48-0.05",
+     "dauer": 0.4,
+     "hand": "rechts",
+     "staerke": 1.4
+    },
+    {
+     "wer": "ashura",
+     "was": "anime_schlag",
+     "von": "S48~six",
+     "dauer": 0.4,
+     "hand": "links",
+     "staerke": 1.4
+    },
+    {
+     "wer": "ashura",
+     "was": "anime_drehschlag",
+     "von": "S48~fists+0.1",
+     "dauer": 0.7,
+     "hand": "rechts",
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S48-0.05",
+     "dauer": 1.3,
+     "farbe": "#ff7a3a",
+     "anzahl": 70,
+     "innen": 0.55,
+     "deckkraft": 0.45
+    },
+    {
+     "typ": "manga",
+     "von": "S48~fists",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MISS",
+     "von": "S49~nothing-0.1",
+     "bis": "S50-0.15",
+     "bild_y": 0.12,
+     "breite": 0.4
+    },
+    {
+     "typ": "rauch",
+     "von": "S49~hit",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      2,
+      0.6
+     ],
+     "anzahl": 5,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       1.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waechst",
+   "von": "S50-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "rasend",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "z1",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "groesse": 1.75,
+     "laut": 0.6,
+     "bis": "S50~angry"
+    },
+    {
+     "id": "z2",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "groesse": 2.5,
+     "laut": 0.8,
+     "von": "S50~angry",
+     "bis": "S50~bigger-0.1"
+    },
+    {
+     "id": "z3",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -4.5
+     ],
+     "groesse": 3.625,
+     "laut": 1,
+     "von": "S50~bigger-0.1"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "anime_stampfen",
+     "von": "S50~time",
+     "dauer": 0.7
+    },
+    {
+     "wer": "ashura",
+     "was": "anime_stampfen",
+     "von": "S50~angry",
+     "dauer": 0.7,
+     "ausdruck": "rasend"
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "schock",
+     "von": "S50~bigger"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S50~angry",
+     "dauer": 0.6,
+     "pos": [
+      0,
+      0.2,
+      -1
+     ],
+     "farbe": "#ff3018",
+     "radius": 6,
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S50~bigger-0.1",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      0.2,
+      -1
+     ],
+     "farbe": "#ff3018",
+     "radius": 9,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "YOUR ANGER = ITS FOOD",
+     "von": "S50~got",
+     "bis": "S51-0.15",
+     "bild_y": 0.11,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       0.9,
+       9.4
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "pos_ende": [
+       0.5,
+       0.7,
+       10.6
+      ],
+      "blick_ende": [
+       0,
+       5.8,
+       -2
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht",
+   "von": "S51-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "tochter": {
+     "pos": [
+      0.2,
+      0,
+      -9
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ke",
+     "typ": "handkerze",
+     "an": "tochter.hand_rechts",
+     "licht": 6,
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tochter",
+     "was": "gehen_zu",
+     "von": "S51-0.1",
+     "dauer": 3.6,
+     "ziel": [
+      0.1,
+      0,
+      -4.4
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       5.0
+      ],
+      "blick": [
+       0.1,
+       1.4,
+       -6
+      ],
+      "pos_ende": [
+       0.2,
+       1.4,
+       0.6
+      ],
+      "blick_ende": [
+       0.1,
+       1.3,
+       -6
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "vorbei",
+   "von": "S53-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "tochter": {
+     "pos": [
+      -1.9,
+      0,
+      1.4
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 80
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0.2,
+      0,
+      -1.6
+     ],
+     "groesse": 1.625,
+     "laut": 0.9
+    },
+    {
+     "id": "ke",
+     "typ": "handkerze",
+     "an": "tochter.hand_rechts",
+     "licht": 5,
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tochter",
+     "was": "gehen_zu",
+     "von": "S53-0.1",
+     "dauer": 2.0,
+     "ziel": [
+      1.3,
+      0,
+      1.9
+     ]
+    },
+    {
+     "wer": "tochter",
+     "ausdruck": "genervt",
+     "von": "S53~monster"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAUGHTER: NOT IMPRESSED",
+     "von": "S53~right",
+     "bis": "S54-0.15",
+     "bild_y": 0.11,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       8.4
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "fahrt_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "halt",
+   "von": "S54-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "tochter": {
+     "pos": [
+      0.75,
+      0,
+      2.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": -25
+    },
+    "ashura": {
+     "pos": [
+      -0.85,
+      0,
+      1.9
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ds",
+     "typ": "dreispiegel",
+     "pos": [
+      0.05,
+      0.85,
+      2.75
+     ],
+     "groesse": 0.75,
+     "zeigt": 0,
+     "licht": 0.2
+    },
+    {
+     "id": "ke",
+     "typ": "handkerze",
+     "an": "tochter.hand_links",
+     "groesse": 0.5,
+     "licht": 4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tochter",
+     "was": "zeigen",
+     "von": "S54~hold-0.2",
+     "dauer": 1.2,
+     "ziel": "ashura"
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "baff",
+     "von": "S55~mirror-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "ITEM: MIRROR",
+     "von": "S55~mirror-0.1",
+     "bis": "S56-0.15",
+     "text2": "WARNING: SHOWS THE TRUTH",
+     "bild_y": 0.12,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.2
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spiegel",
+   "von": "S56-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "d1",
+     "typ": "dreispiegel",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "zeigt": 1,
+     "licht": 0.5,
+     "bis": "S57~sad-0.05"
+    },
+    {
+     "id": "d2",
+     "typ": "dreispiegel",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "zeigt": 2,
+     "licht": 0.5,
+     "von": "S57~sad-0.05",
+     "bis": "S58~afraid-0.05"
+    },
+    {
+     "id": "d3",
+     "typ": "dreispiegel",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "zeigt": 3,
+     "licht": 0.5,
+     "von": "S58~afraid-0.05"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       5.6
+      ],
+      "blick": [
+       0,
+       0.9,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ichselbst",
+   "von": "S59-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "groesse": 1.55,
+     "laut": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "entsetzt",
+     "von": "S59~behind"
+    },
+    {
+     "wer": "ashura",
+     "ausdruck": "traurig_traene",
+     "von": "S59~me"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT WAS ME?",
+     "von": "S59~me-0.05",
+     "bis": 130.69,
+     "bild_y": 0.11,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.8,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       3.0
+      ],
+      "pos_ende": [
+       0.3,
+       1.5,
+       9.4
+      ],
+      "blick_ende": [
+       0,
+       3.0,
+       1
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "auf",
+   "von": "S60-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      2.75,
+      2.6
+     ],
+     "groesse": 0.7,
+     "gesicht": "froh",
+     "kraft": 0.8,
+     "licht": 4,
+     "von": "S60~opened"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "haende_hoch",
+     "von": "S60~opened-0.2",
+     "dauer": 1.4,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "von": "S60~hand",
+     "dauer": 0.3,
+     "pos": [
+      0,
+      3,
+      2.4
+     ],
+     "farbe": "#ffe2a0",
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       6.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       2.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hell",
+   "von": "S61-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      -0.5,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    },
+    "tochter": {
+     "pos": [
+      0.6,
+      0,
+      3.1
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      2.6,
+      1.6
+     ],
+     "groesse": 0.8,
+     "gesicht": "froh",
+     "kraft": 0.6,
+     "licht": 3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "so",
+     "von": "S61~jumped-0.1",
+     "dauer": 1.2,
+     "nach": [
+      0,
+      8.6,
+      -14
+     ],
+     "ausrichten": false,
+     "bogen": 2,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S61~jumped",
+     "dauer": 1.6,
+     "pos": [
+      0,
+      4,
+      -2
+     ],
+     "anzahl": 130,
+     "radius": 3
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUN: BACK ONLINE",
+     "von": "S61~back",
+     "bis": 134.46,
+     "bild_y": 0.11,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       8.8
+      ],
+      "blick": [
+       0,
+       3.0,
+       -1
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brennt",
+   "von": "S62-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sagentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zs",
+     "typ": "zornschatten",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "groesse": 1.75,
+     "laut": 1,
+     "bis": "S62~burned"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S62~screamed",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      4.5,
+      1.5
+     ],
+     "farbe": "#ffd98a",
+     "staerke": 0.4
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S62~burned",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      3.2,
+      -1
+     ],
+     "anzahl": 300,
+     "farben": [
+      "#0c0a12",
+      "#171320",
+      "#ff5a1a"
+     ],
+     "staerke": 2.4,
+     "blitz": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       9.4
+      ],
+      "blick": [
+       0,
+       3.6,
+       -1
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S63-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "tochter": {
+     "pos": [
+      0.6,
+      0,
+      2.5
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "ashura": {
+     "pos": [
+      -0.6,
+      0,
+      1.9
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "offene_haende",
+     "von": "S63-0.05",
+     "dauer": 1.2,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S63~smiled",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      2.4,
+      2.2
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.55,
+       2.3
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick",
+   "von": "S64-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.6,
+      4.800000000000001,
+      0.6
+     ],
+     "zu": [
+      2.45,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.6,
+      4.2,
+      0.6
+     ],
+     "zu": [
+      2.1500000000000004,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.6,
+      3.5,
+      0.6
+     ],
+     "zu": [
+      2.25,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.6,
+      4.800000000000001,
+      0.6
+     ],
+     "zu": [
+      -2.45,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.6,
+      4.2,
+      0.6
+     ],
+     "zu": [
+      -2.1500000000000004,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.6,
+      3.5,
+      0.6
+     ],
+     "zu": [
+      -2.25,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35,
+     "wachsend": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "gegenstemmen",
+     "von": "S65~golden",
+     "dauer": 1.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "g0",
+     "von": "S64~click",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g1",
+     "von": "S64~click+0.09",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g2",
+     "von": "S64~click+0.18",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g3",
+     "von": "S64~click+0.27",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g4",
+     "von": "S64~click+0.36",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g5",
+     "von": "S64~click+0.45",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "manga",
+     "von": "S64~click+0.3",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "HEAVEN: GOTCHA",
+     "von": "S65~golden",
+     "bis": "S66-0.15",
+     "text2": "ARMS LOCKED: 6 / 6",
+     "bild_y": 0.12,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       2.2
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S65~arms-0.05",
+     "kamera": {
+      "pos": [
+       -0.8,
+       1.2,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.8,
+       2.2
+      ],
+      "fov": 48,
+      "bewegung": "kreisen_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S66-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      -0.62,
+      0,
+      1.8
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 25
+    },
+    "tochter": {
+     "pos": [
+      0.72,
+      0,
+      2.5
+     ],
+     "ausdruck": "traurig",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "was": "anschauen",
+     "von": "S66-0.05",
+     "dauer": 2.2,
+     "ziel": "tochter"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.2
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kein",
+   "von": "S68-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "tochter": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tochter",
+     "ausdruck": "schaut_links",
+     "von": "S68~didnt"
+    },
+    {
+     "wer": "tochter",
+     "ausdruck": "den_traenen_nah",
+     "von": "S68~no"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "… typing …",
+     "von": "S68~say",
+     "bis": "S69-0.15",
+     "bild_y": 0.13,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.45,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S69-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "ashura": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "notiz": "Schluss: Im Schatten unter seinen Füßen öffnet sich ein roter Grinsemund (Teil 3).",
+   "requisiten": [
+    {
+     "id": "g0",
+     "typ": "felskette",
+     "pos": [
+      -3.6,
+      4.800000000000001,
+      0.6
+     ],
+     "zu": [
+      2.45,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g1",
+     "typ": "felskette",
+     "pos": [
+      -3.6,
+      4.2,
+      0.6
+     ],
+     "zu": [
+      2.1500000000000004,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g2",
+     "typ": "felskette",
+     "pos": [
+      -3.6,
+      3.5,
+      0.6
+     ],
+     "zu": [
+      2.25,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g3",
+     "typ": "felskette",
+     "pos": [
+      3.6,
+      4.800000000000001,
+      0.6
+     ],
+     "zu": [
+      -2.45,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g4",
+     "typ": "felskette",
+     "pos": [
+      3.6,
+      4.2,
+      0.6
+     ],
+     "zu": [
+      -2.1500000000000004,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35
+    },
+    {
+     "id": "g5",
+     "typ": "felskette",
+     "pos": [
+      3.6,
+      3.5,
+      0.6
+     ],
+     "zu": [
+      -2.25,
+      -2.6,
+      1.75
+     ],
+     "farbe": "#ffc23d",
+     "glut": 0.8,
+     "dicke": 1.2,
+     "durchhang": 0.35
+    },
+    {
+     "id": "m1",
+     "typ": "schattengrinsen",
+     "pos": [
+      0,
+      0.03,
+      2.75
+     ],
+     "groesse": 1.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ashura",
+     "ausdruck": "erschoepft",
+     "von": "S69~shadow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "m1",
+     "von": "S69~smiling-0.35",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANGER: STILL HUNGRY",
+     "von": "S69.ende+0.7",
+     "bis": "S69.ende+3.0",
+     "bild_y": 0.12,
+     "breite": 0.86,
+     "farbe": "#ff6a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.6,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       1.4
+      ],
+      "pos_ende": [
+       0.2,
+       3.2,
+       6.4
+      ],
+      "blick_ende": [
+       0,
+       0.75,
+       2.0
+      ],
+      "fov": 48
+     }
+    },
+    {
+     "von": "S69.ende+0.45",
+     "kamera": {
+      "pos": [
+       0.2,
+       3.0,
+       6.6
+      ],
+      "blick": [
+       0,
+       0.6,
+       2.2
+      ],
+      "pos_ende": [
+       0.1,
+       2.6,
+       5.4
+      ],
+      "blick_ende": [
+       0,
+       0.15,
+       2.7
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

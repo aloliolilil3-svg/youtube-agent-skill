@@ -1,7 +1,7 @@
 // Sprechende Dinge, Teil 3 (Lebenstipps 101 ff.): ding_auto, ding_router, ding_pfanne, ding_ei, ding_tropfen, ding_wurm.
 // Bauweise wie lebens_dinge.js. Eigene Entwürfe, keine Marken.
 import { hex, hellig } from '../farben.js';
-import { kiste, kugel, zylinder, torus, material, canvasTextur } from '../bau.js';
+import { kiste, kugel, zylinder, torus, material, canvasTextur } from '../bibliothek/lebens_bau.js';
 import { ding, F, Z, J, rnd } from './lebens_dinge.js';
 const PI = Math.PI, klemm = (x, a = 0, b = 1) => (x < a ? a : x > b ? b : x);
 

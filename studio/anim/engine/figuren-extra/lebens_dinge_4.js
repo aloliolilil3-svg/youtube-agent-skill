@@ -1,6 +1,6 @@
 // Sprechende Dinge, Teil 4 (Lebenstipp 102): ding_mikrowelle, ding_wand (Mauer mit Appetit auf WLAN).
 import { hex, hellig } from '../farben.js';
-import { kiste, material, canvasTextur } from '../bau.js';
+import { kiste, material, canvasTextur } from '../bibliothek/lebens_bau.js';
 import { ding, F, J } from './lebens_dinge.js';
 ding('ding_mikrowelle', ['talking_microwave'], 'Mikrowelle mit Gesicht in der Tür, Tastenfeld rechts, leuchtet.', { farbe: F('#e9edf2', 'Gehäuse') }, {
   geometrie: (g) => ({ b: 1.3 * g, h: 0.78 * g, t: 0.7 * g, gb: 0.78 * g, gh: 0.54 * g, gy: 0.4 * g, gz: 0.375 * g, armY: 0.36 * g, beinX: 0.32 * g }),

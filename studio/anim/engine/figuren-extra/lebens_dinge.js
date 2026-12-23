@@ -7,8 +7,9 @@
 
 import { registriereKoerper, hole } from '../registry.js';
 import { hex, hellig } from '../farben.js';
-import { kiste, kugel, zylinder, torus, material, canvasTextur } from '../bau.js';
-import { gesichtsEbene } from './gesicht_extra.js';
+import { kiste, kugel, zylinder, torus, material, canvasTextur } from '../bibliothek/lebens_bau.js';
+import { stoff, weich, kapsel, ball, ring, schlauch, kontakt, symbole3d } from '../bibliothek/lebens_studio.js';
+import { gesicht3d } from '../bibliothek/lebens_gesicht.js';
 import { symbolGruppe, masseObjekt, anker, clamp } from './koerper_werkzeug.js';
 
 const PI = Math.PI;
@@ -19,7 +20,7 @@ const GRUND = {
   groesse: Z(0.05, 14, 1, 'Skalierung (1 = Ding-Welt, Handy 1 m hoch)'),
   arme: J(true, 'Cartoon-Arme mit Handschuhen'), beine: J(true, 'kurze Beine mit Schuhen'),
   schuhfarbe: F('#e0403a', 'Farbe der Schuhe'), augenfarbe: F('#1f1a24', 'Augen- und Mundfarbe'),
-  sonnenbrille: J(false, 'coole Sonnenbrille'),
+  sonnenbrille: J(false, 'coole Sonnenbrille'), iris: F('#4a9be0', 'Augenfarbe (Iris)'), bodenschatten: J(true, 'weicher Schatten unter dem Ding'),
   neigung: Z(-180, 180, 0, 'ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen)'),
   rolle: Z(-180, 180, 0, 'ganzes Ding dauerhaft zur Seite drehen (Grad)'),
 };
@@ -45,37 +46,35 @@ export function baueDing(ctx, a, S) {
   const dreh = gr(kipp, 0, G.h / 2); dreh.rotation.set((a.neigung || 0) * PI / 180, 0, (a.rolle || 0) * PI / 180);
   const becken = gr(dreh, 0, -G.h / 2), koerper = gr(becken); koerper.rotation.order = 'YXZ';
   const add = (o, x = 0, y = 0, z = 0, p = koerper) => { o.position.set(x, y, z); p.add(o); return o; };
-  const dunkel = material('#23252e', { rau: 0.7 }), weiss = material('#ffffff', { rau: 0.55 });
-  // Arme (Drehpunkt an der Schulter, hängen nach unten) mit Handschuh
+  const dunkel = stoff('#2b2730', { rau: 0.55, samt: 0.4 }), weiss = stoff('#ffffff', { rau: 0.6, samt: 0.6, spiegel: 0.4 });
+  const eigen = (f, o = {}) => { const { leuchten, ...r } = o, q = stoff(f, { ...r, eigen: true }); q.userData.basis = q.color.clone(); haut.push(q); return q; }, haut = [];
+  // Arme: gebogener Schlauch (Drehpunkt an der Schulter, hängt nach unten) mit rundem Trickfilm-Handschuh
   const arm = (s) => {
-    const q = gr(koerper, -s * (G.b / 2 + G.armD * 0.5), G.armY, G.armZ); q.rotation.order = 'YXZ';
+    const q = gr(koerper, -s * (G.b / 2 + G.armD * 0.2), G.armY, G.armZ); q.rotation.order = 'YXZ';
     const hand = new THREE.Object3D(); q.add(hand); hand.position.y = -G.armL - 0.05 * g; if (a.arme === false) return { q, hand };
-    const d = G.armD, L = G.armL;
-    add(kiste(d, L, d, '#fff', { rund: d * 0.45, material: dunkel }), 0, -L / 2 + d * 0.3, 0, q);
-    const h = gr(q, 0, -L, 0);
-    add(kiste(0.135 * g, 0.05 * g, 0.135 * g, '#fff', { rund: 0.022 * g, material: weiss }), 0, 0.01 * g, 0, h);
-    add(kiste(0.15 * g, 0.13 * g, 0.1 * g, '#fff', { rund: 0.035 * g, material: weiss }), 0, -0.075 * g, 0, h);
-    for (let i = 0; i < 3; i++) add(kiste(0.045 * g, 0.1 * g, 0.075 * g, '#fff', { rund: 0.02 * g, material: weiss }), (i - 1) * 0.05 * g, -0.165 * g, 0, h);
-    const dau = add(kiste(0.045 * g, 0.1 * g, 0.06 * g, '#fff', { rund: 0.02 * g, material: weiss }), s * 0.085 * g, -0.085 * g, 0.02 * g, h); dau.rotation.z = s * 0.6;
+    const d = G.armD, L = G.armL, x = -s * 0.055 * g; q.add(schlauch([[s * d * 0.6, 0.01 * g, 0], [x * 0.6, -L * 0.3, 0.012 * g], [x, -L * 0.6, 0.02 * g], [0, -L - 0.01 * g, 0]], d * 0.43, dunkel, { n: 26, s: 14 }));
+    const h = gr(q, 0, -L, 0); const cu = ring(0.05 * g, 0.027 * g, weiss, 32, 12); cu.rotation.x = PI / 2; cu.scale.z = 0.9; add(cu, 0, -0.004 * g, 0, h); add(weich(0.165 * g, 0.165 * g, 0.115 * g, weiss, 0.85, 0.9, 32), 0, -0.088 * g, 0, h);
+    for (let i = 0; i < 3; i++) { const f = add(kapsel(0.029 * g, 0.062 * g, weiss), (i - 1) * 0.05 * g, (-0.178 - (i === 1 ? 0.012 : 0)) * g, 0.008 * g, h); f.rotation.set(-0.16, 0, (i - 1) * 0.13); add(weich(0.008 * g, 0.05 * g, 0.006 * g, dunkel, 0.9, 0.9, 10), (i - 1) * 0.036 * g, -0.09 * g, -0.056 * g, h); }
+    const dau = add(kapsel(0.03 * g, 0.055 * g, weiss), s * 0.088 * g, -0.095 * g, 0.022 * g, h); dau.rotation.z = s * 0.75;
     return { q, hand };
   };
   const bein = (s) => {
     const q = gr(becken, -s * G.beinX, 0, 0); q.rotation.order = 'YXZ'; if (a.beine === false || S.ohneBeine) return q;
-    const L = G.bein; add(kiste(0.08 * g, L, 0.08 * g, '#fff', { rund: 0.035 * g, material: dunkel }), 0, -L / 2 + 0.03 * g, 0, q);
-    add(kiste(0.17 * g, 0.09 * g, 0.26 * g, a.schuhfarbe || '#e0403a', { rund: 0.04 * g, rau: 0.5 }), 0, -L + 0.065 * g, 0.045 * g, q);
-    add(kiste(0.18 * g, 0.03 * g, 0.27 * g, '#fff', { rund: 0.012 * g, material: weiss }), 0, -L + 0.015 * g, 0.045 * g, q); return q;
+    const L = G.bein, mf = stoff(a.schuhfarbe || '#e0403a', { rau: 0.35, lack: 0.6 }); q.add(schlauch([[0, 0.05 * g, 0], [-s * 0.012 * g, -L * 0.45, 0.008 * g], [0, -L + 0.07 * g, 0]], 0.034 * g, dunkel, { n: 14 }));
+    add(weich(0.165 * g, 0.115 * g, 0.27 * g, mf, 0.8, 0.85, 32), 0, -L + 0.075 * g, 0.045 * g, q); const kn = ring(0.043 * g, 0.018 * g, weiss, 28, 10); kn.rotation.x = PI / 2; add(kn, 0, -L + 0.128 * g, 0, q); add(weich(0.185 * g, 0.045 * g, 0.29 * g, weiss, 0.45, 0.85, 32), 0, -L + 0.022 * g, 0.045 * g, q); add(weich(0.13 * g, 0.075 * g, 0.1 * g, weiss, 0.9, 0.9, 24), 0, -L + 0.07 * g, 0.135 * g, q); return q;
   };
   const ar = arm(1), al = arm(-1), br = bein(1), bl = bein(-1);
-  const augen = hex(a.augenfarbe, '#1f1a24'), gesicht = gesichtsEbene(THREE, { breite: G.gb, hoehe: G.gh, augenfarbe: augen, braue: augen });
-  const eigen = (f, o = {}) => { const q = material(f, { ...o, eigen: true }); q.userData.basis = q.color.clone(); haut.push(q); return q; }, haut = [];
+  const GS = S.gesicht ? S.gesicht({ a, g, G }) : {}, hautf = hex(GS.haut || a.farbe, '#f0c49c');
+  const gesicht = gesicht3d({ ...GS, breite: G.gb, hoehe: G.gh, haut: hautf, lid: eigen(GS.lid || hautf, { rau: 0.45, spiegel: 0.4 }), iris: a.iris || GS.iris });
+  if (S.schatten !== false && a.bodenschatten !== false) wurzel.add(kontakt(G.b * 1.8, Math.max(G.t * 1.6, G.b * 1.1), 0.85));
   const T = S.baue({ THREE, ctx, g, G, a, koerper, kipp, becken, wurzel, gesicht, add, gr, eigen, seed: ctx.seed }) || {};
   if (!T.gesichtPlatziert) { gesicht.mesh.position.set(0, G.gy, G.gz + 0.004 * g); if (G.gneigung) gesicht.mesh.rotation.x = -G.gneigung; koerper.add(gesicht.mesh); }
-  if (a.sonnenbrille) { const sb = material('#16181f', { rau: 0.12, metall: 0.3 }), y = G.gy + 0.045 * G.gh, z = G.gz + 0.03 * g; for (const s of [-1, 1]) { const q = add(kiste(G.gb * 0.4, G.gh * 0.26, 0.035 * g, '#fff', { rund: 0.017 * g, material: sb }), s * G.gb * 0.215, y, z); q.rotation.z = -s * 0.04; const gl = add(kiste(G.gb * 0.13, G.gh * 0.035, 0.004 * g, '#ffffff', { leuchten: 0.5, schatten: false }), s * G.gb * 0.215 - G.gb * 0.08, y + G.gh * 0.07, z + 0.019 * g); gl.rotation.z = 0.5; } add(kiste(G.gb * 0.9, G.gh * 0.05, 0.03 * g, '#fff', { material: sb }), 0, y + G.gh * 0.1, z - 0.004 * g); }
+  if (a.sonnenbrille) { const sb = stoff('#14161d', { rau: 0.06, lack: 1, lackrau: 0.02, spiegel: 1 }), y = G.gy + 0.12 * G.gh, z = G.gz + 0.13 * G.gb; for (const s of [-1, 1]) { const q = add(weich(G.gb * 0.46, G.gh * 0.42, 0.06 * g, sb, 0.7, 0.8, 36), s * G.gb * 0.235, y, z); q.rotation.set(0, s * 0.12, -s * 0.06); } koerper.add(schlauch([[-G.gb * 0.12, y + G.gh * 0.08, z], [0, y + G.gh * 0.12, z + 0.01 * g], [G.gb * 0.12, y + G.gh * 0.08, z]], 0.014 * g, sb, { n: 12 })); }
   const A = {}, an = (n, p, x) => { A[n] = anker(THREE, p, x); };
   an('kopf', koerper, [0, G.gy, G.gz - 0.1 * g]); an('gesicht', koerper, [0, G.gy, G.gz]); an('augen', koerper, [0, G.gy + 0.04 * g, G.gz]); an('oben', koerper, [0, G.h + 0.2 * g, 0]);
   an('brust', koerper, [0, G.h * 0.4, G.t / 2]); an('mitte', koerper, [0, G.h / 2, 0]); an('fuesse', wurzel, [0, 0.03 * g, 0]); an('ruecken', koerper, [0, G.h * 0.55, -G.t / 2]);
   A.hand_rechts = ar.hand; A.hand_links = al.hand;
-  const sym = symbolGruppe(THREE, m.kopfSkala); sym.gruppe.position.set(0, G.h + 0.14 * g, 0); koerper.add(sym.gruppe);
+  const sym = symbole3d(m.kopfSkala); sym.gruppe.position.set(0, G.h + 0.14 * g, 0); koerper.add(sym.gruppe);
   const ton = new THREE.Color(); let pose = null;
   return {
     id: ctx.id, masse: m, wurzel, kipp, becken, gelenke: { koerper, kopf: koerper, arm_r: ar.q, arm_l: al.q, bein_r: br, bein_l: bl }, anker: A,
@@ -88,7 +87,7 @@ export function baueDing(ctx, a, S) {
       if (T.pose) T.pose(p);
     },
     setzeGesicht(P0, t) {
-      const P = gesicht.setze(P0, t); sym.zeige(P, t);
+      const P = gesicht.setze(P0, t), sq = 0.022 * Math.min(1, P.mund_offen * 1.4); sym.zeige(P, t); koerper.scale.set(1 - sq * 0.6, 1 + sq, 1 - sq * 0.6);
       const k = P.farbe_ton ? clamp((P.farbe_ton_staerke || 0) * 0.85) : 0; if (k > 0.001) ton.set(hex(P.farbe_ton));
       for (const q of haut) { q.color.copy(q.userData.basis); if (k > 0.001) q.color.lerp(ton, k); }
       if (T.zeit) T.zeit(t, P, pose);
@@ -164,11 +163,3 @@ ding('ding_reis', ['evil_rice'], 'Reissack als grinsender Bösewicht: Jutesack m
 });
 
 // ---------------------------------------------------------------- YOU: der Zuschauer als Riese
-const mensch = () => hole('koerper', 'mensch');
-registriereKoerper({
-  name: 'lebens_du', aliase: ['giant_you'],
-  beschreibung: 'Der Zuschauer („YOU“) als Riese in der Welt der Dinge: Klötzchen-Mensch wie immer, aber groesse bis 14 (6 = passend zur Ding-Welt).',
-  parameter: { ...mensch().parameter, groesse: Z(0.3, 14, 6, 'Skalierung (6 = passend zu Dingen mit groesse 1)') },
-  masse: (a) => mensch().masse({ ...a, groesse: a.groesse ?? 6 }),
-  baue: (ctx, a) => mensch().baue(ctx, { ...a, groesse: a.groesse ?? 6 }),
-});
