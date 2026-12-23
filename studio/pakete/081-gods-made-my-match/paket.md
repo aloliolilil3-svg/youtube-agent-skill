@@ -176,7 +176,7 @@ unsere Maschine gelten ohnehin die echten Zeiten (`tts.py --zeiten`, Satz-Anker 
 | S17 | 36.4 | A match copies you. | 4 | **Wendung** |
 | S18 | 37.9 | So I stopped pushing. | 4 | Wendung |
 | S19 | 39.5 | I patted its nose. | 4 | Wendung |
-| S20 | 41.0 | The bull copied me. | 4 | Wendung (71 %) |
+| S20 | 41.0 | And the bull copied me. | 5 | Wendung (71 %) – „And“ seit der Stimm-Probe (Teil 2, Abschnitt 18.5) |
 | S21 | 42.5 | It melted into warm rain. | 5 | Auflösung |
 | S22 | 44.5 | The gods didn't make Fern to beat me. | 8 | Auflösung |
 | S23 | 47.5 | They made her so I'd never be alone. | 8 | Gefühls-Satz |
@@ -187,7 +187,7 @@ unsere Maschine gelten ohnehin die echten Zeiten (`tts.py --zeiten`, Satz-Anker 
 Als ein Text für `studio/stories/en/NNN-…json` (Feld `text`):
 
 ```text
-I can lift a school bus. So nobody plays with me. Then a red letter fell from the sky. Too strong? The gods make your match, just as strong. That night, golden hands made a girl from clay. The next morning, Fern blocked the school door. I pushed. She pushed back. Every move I made, she made too. Then we both laughed. But together, we were too strong. So the gods sent a thundercloud bull. We grabbed its horns. The harder we pushed, the harder it pushed. Then I remembered the door. A match copies you. So I stopped pushing. I patted its nose. The bull copied me. It melted into warm rain. The gods didn't make Fern to beat me. They made her so I'd never be alone. “Max, look,” Fern whispered. Something huge stepped out of the forest.
+I can lift a school bus. So nobody plays with me. Then a red letter fell from the sky. Too strong? The gods make your match, just as strong. That night, golden hands made a girl from clay. The next morning, Fern blocked the school door. I pushed. She pushed back. Every move I made, she made too. Then we both laughed. But together, we were too strong. So the gods sent a thundercloud bull. We grabbed its horns. The harder we pushed, the harder it pushed. Then I remembered the door. A match copies you. So I stopped pushing. I patted its nose. And the bull copied me. It melted into warm rain. The gods didn't make Fern to beat me. They made her so I'd never be alone. “Max, look,” Fern whispered. Something huge stepped out of the forest.
 ```
 
 - Längster Satz 9 Wörter (Regel ≤ 12), Median 5. Kein Wort über 18 Buchstaben. Keine Abkürzungen mit Punkt.
