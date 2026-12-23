@@ -1,0 +1,1995 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Your Fridge Has Had ENOUGH Of You 😤",
+ "geschichte": "en/100-angry-fridge",
+ "zufall": 1001,
+ "figuren": {
+  "auf": {
+   "name": "Fridge",
+   "koerper": "kuehlschrank",
+   "farbe": "#dff3ff",
+   "tuer": 100,
+   "inhalt": "essen"
+  },
+  "zu": {
+   "name": "Fridge",
+   "koerper": "kuehlschrank",
+   "farbe": "#dff3ff"
+  },
+  "milch": {
+   "name": "Milk",
+   "koerper": "ding_milch"
+  },
+  "heiss": {
+   "name": "Milk",
+   "koerper": "ding_milch",
+   "schwitzt": true,
+   "sonnenbrille": true
+  },
+  "cool": {
+   "name": "Milk",
+   "koerper": "ding_milch",
+   "sonnenbrille": true
+  },
+  "ket": {
+   "name": "Ketchup",
+   "koerper": "ding_flasche"
+  },
+  "brot": {
+   "name": "Bread",
+   "koerper": "ding_brot"
+  },
+  "opa": {
+   "name": "Old Bread",
+   "koerper": "ding_brot",
+   "alt": true
+  },
+  "to1": {
+   "name": "Tomato",
+   "koerper": "ding_tomate",
+   "groesse": 0.85
+  },
+  "to2": {
+   "name": "Tomato 2",
+   "koerper": "ding_tomate",
+   "groesse": 0.75
+  },
+  "to3": {
+   "name": "Tomato 3",
+   "koerper": "ding_tomate",
+   "groesse": 0.7
+  },
+  "fade1": {
+   "name": "Tomato",
+   "koerper": "ding_tomate",
+   "groesse": 0.85,
+   "farbe": "#c4a79a"
+  },
+  "fade2": {
+   "name": "Tomato 2",
+   "koerper": "ding_tomate",
+   "groesse": 0.75,
+   "farbe": "#c9b2a4"
+  },
+  "fade3": {
+   "name": "Tomato 3",
+   "koerper": "ding_tomate",
+   "groesse": 0.7,
+   "farbe": "#bfa79c"
+  },
+  "kid": {
+   "name": "You",
+   "koerper": "mensch",
+   "alter": "teen",
+   "groesse": 1.0,
+   "haut": "#f0c49c",
+   "haare": "strubbel",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "motiv": "keins",
+   "schuhe": "#f7f7f2"
+  },
+  "you": {
+   "name": "You",
+   "koerper": "lebens_du",
+   "alter": "teen",
+   "groesse": 6.4,
+   "haut": "#f0c49c",
+   "haare": "strubbel",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "motiv": "keins",
+   "schuhe": "#f7f7f2"
+  }
+ },
+ "szenen": [
+  {
+   "id": "raus",
+   "von": 0,
+   "ort": {
+    "name": "kueche",
+    "kuehlschrank": false
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "auf": {
+     "pos": [
+      -0.35,
+      0,
+      -0.55
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "milch": {
+     "pos": [
+      0.02,
+      1.05,
+      0.35
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0,
+     "sichtbar": true
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "auf",
+     "was": "reden",
+     "von": 0.02,
+     "dauer": 2.19,
+     "gesten": false
+    },
+    {
+     "wer": "auf",
+     "was": "haende_hoch",
+     "von": 0,
+     "dauer": 1.5
+    },
+    {
+     "wer": "milch",
+     "was": "weggeschleudert",
+     "von": 0,
+     "dauer": 1.0,
+     "ziel": [
+      0.28,
+      0.75,
+      1.75
+     ],
+     "hoehe": 0.35,
+     "drehungen": 1,
+     "art": "steht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "tempo_linien",
+     "von": 0,
+     "dauer": 0.6,
+     "an": "milch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.12,
+       1.25,
+       2.6
+      ],
+      "blick": [
+       -0.1,
+       1.1,
+       -0.2
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich",
+   "von": "S02-0.12",
+   "ort": {
+    "name": "kueche",
+    "kuehlschrank": false
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "zu": {
+     "pos": [
+      -0.35,
+      0,
+      -0.55
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zu",
+     "was": "reden",
+     "von": "S02",
+     "dauer": 0.86,
+     "gesten": false
+    },
+    {
+     "wer": "zu",
+     "was": "klatschen",
+     "von": "S02-0.05",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.45,
+       2.0
+      ],
+      "blick": [
+       -0.35,
+       1.25,
+       -0.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "falsch",
+   "von": "S03-0.12",
+   "ort": {
+    "name": "kueche",
+    "kuehlschrank": false
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "auf": {
+     "pos": [
+      -0.35,
+      0,
+      -0.55
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    },
+    "kid": {
+     "pos": [
+      0.62,
+      0,
+      0.25
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -55
+    }
+   },
+   "requisiten": [
+    {
+     "id": "piz",
+     "typ": "pizza",
+     "pos": [
+      0.1,
+      1.0,
+      0.1
+     ],
+     "radius": 0.2
+    },
+    {
+     "id": "kuc",
+     "typ": "kuchen",
+     "pos": [
+      0.02,
+      0.62,
+      0.2
+     ],
+     "groesse": 0.6
+    },
+    {
+     "id": "bro",
+     "typ": "brot",
+     "pos": [
+      -0.1,
+      1.3,
+      0.15
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "auf",
+     "was": "reden",
+     "von": "S03",
+     "dauer": 1.5,
+     "gesten": false
+    },
+    {
+     "wer": "kid",
+     "was": "schieben",
+     "von": "S03-0.05",
+     "dauer": 1.9
+    },
+    {
+     "wer": "auf",
+     "was": "zittern",
+     "von": "S03~wrong-0.1",
+     "dauer": 1.2,
+     "staerke": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "piz",
+     "von": "S03~filling",
+     "dauer": 0.6,
+     "nach": [
+      0.35,
+      0.05,
+      0.9
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "kuc",
+     "von": "S03~wrong",
+     "dauer": 0.55,
+     "nach": [
+      -0.25,
+      0.05,
+      0.95
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "bro",
+     "von": "S03~years-0.15",
+     "dauer": 0.5,
+     "nach": [
+      0.1,
+      0.05,
+      1.1
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       1.3,
+       2.62
+      ],
+      "blick": [
+       0.02,
+       0.95,
+       -0.2
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tuer",
+   "von": "S04-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "tuer",
+    "waerme": true
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "heiss": {
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "heiss",
+     "was": "offene_haende",
+     "von": "S04~warmest-0.15",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WARMEST SPOT",
+     "von": "S04~warmest-0.05",
+     "bis": "S05-0.22",
+     "bild_y": 0.13,
+     "farbe": "#ff8a3d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.1,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "starren",
+   "von": "S05-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "hinaus"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "you": {
+     "pos": [
+      0,
+      -5.35,
+      4.7
+     ],
+     "ausdruck": "leer",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "you",
+     "was": "kopf_kratzen",
+     "von": "S05~stare-0.1",
+     "dauer": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "TODAY",
+     "von": "S05~time-0.1",
+     "bis": 10.3,
+     "start": 1,
+     "ende": 27,
+     "zaehlzeit": 1.0,
+     "bild_y": 0.13,
+     "farbe": "#ffe14a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       -2.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       3
+      ],
+      "fov": 60,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hitze",
+   "von": "S05~milk-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "tuer",
+    "waerme": true
+   },
+   "licht": "ofenglut",
+   "figuren": {
+    "heiss": {
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "ausdruck": "heiss",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "heiss",
+     "was": "zittern",
+     "von": "S05~gets",
+     "dauer": 1.1,
+     "staerke": 1.2
+    },
+    {
+     "wer": "heiss",
+     "was": "panikarme",
+     "von": "S05~heat-0.05",
+     "dauer": 1.0,
+     "zurueckschauen": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEAT WAVE",
+     "von": "S05~heat-0.05",
+     "bis": "S06-0.22",
+     "bild_y": 0.13,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       3.5
+      ],
+      "blick": [
+       0,
+       0.75,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinten",
+   "von": "S06-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "milch": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ha",
+     "typ": "lebens_hand",
+     "pos": [
+      0.1,
+      0.95,
+      3.3
+     ],
+     "haltung": "flach",
+     "haut": "#f0c49c",
+     "aermel": "#2f6fdb",
+     "arm": 6,
+     "kipp": -88,
+     "roll": 0,
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "milch",
+     "was": "schweben_zu",
+     "von": "S06~goes-0.1",
+     "dauer": 1.1,
+     "ziel": [
+      0,
+      0,
+      -1.1
+     ],
+     "hoehe": 0,
+     "ausrichten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ha",
+     "von": "S06~goes-0.1",
+     "dauer": 1.1,
+     "nach": [
+      0.1,
+      0.95,
+      1.0
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       1.7,
+       5.4
+      ],
+      "blick": [
+       0,
+       0.8,
+       -0.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuehl",
+   "von": "S06~shelf-0.35",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "cool": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "cool",
+     "was": "strecken",
+     "von": "S06~shelf-0.3",
+     "dauer": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "kaelte",
+     "von": "S06~shelf-0.3",
+     "dauer": 0.71,
+     "an": "cool"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.05,
+       3.0
+      ],
+      "blick": [
+       0,
+       0.72,
+       -0.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ketchup",
+   "von": "S07-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "tuer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "ket": {
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ket",
+     "was": "verbeugen",
+     "von": "S07~ketchup-0.1",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S07~ketchup-0.1",
+     "dauer": 0.51,
+     "pos": [
+      0,
+      1.2,
+      0.4
+     ],
+     "anzahl": 40
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.05,
+       3.7
+      ],
+      "blick": [
+       0,
+       0.8,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brot",
+   "von": "S08-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "brot": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "brot",
+     "was": "zittern",
+     "von": "S08-0.05",
+     "dauer": 1.9,
+     "staerke": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "kaelte",
+     "von": "S08~bread-0.2",
+     "dauer": 1.21,
+     "an": "brot"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO DID THIS?",
+     "von": "S08~bread-0.05",
+     "bis": "S09-0.22",
+     "bild_y": 0.13,
+     "farbe": "#9fd8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.15,
+       4.0
+      ],
+      "blick": [
+       0,
+       0.75,
+       0.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alt1",
+   "von": "S09-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "brot": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "brot",
+     "was": "haende_hoch",
+     "von": "S09~makes-0.1",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       3.3
+      ],
+      "blick": [
+       0,
+       0.72,
+       0.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alt2",
+   "von": "S09~old-0.1",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S09~old+0.05",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S09~old-0.1",
+     "dauer": 0.28,
+     "pos": [
+      0,
+      0.7,
+      0.6
+     ],
+     "anzahl": 7,
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       3.3
+      ],
+      "blick": [
+       0,
+       0.7,
+       0.2
+      ],
+      "fov": 38,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "theke",
+   "von": "S09~faster-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "kueche",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "brot": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "brot",
+     "was": "tanzen",
+     "von": "S09~faster-0.1",
+     "dauer": 2.0,
+     "stil": "huepfen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAME DAY. STILL YOUNG.",
+     "von": "S09~faster-0.02",
+     "bis": "S10-0.22",
+     "bild_y": 0.13,
+     "farbe": "#7ce38b",
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.15,
+       3.9
+      ],
+      "blick": [
+       0,
+       0.72,
+       0.4
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gefrier",
+   "von": "S10-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "gefrier"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "brot": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "brot",
+     "was": "jubeln",
+     "von": "S11-0.12",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FREEZER: YES",
+     "von": "S11-0.04",
+     "bis": "S12-0.2",
+     "bild_y": 0.13,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.05,
+       4.1
+      ],
+      "blick": [
+       0,
+       0.78,
+       0.3
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S12-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S13-0.1",
+     "dauer": 0.8,
+     "tempo": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FRIDGE: NEVER",
+     "von": "S13-0.04",
+     "bis": "S14-0.2",
+     "bild_y": 0.13,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       3.4
+      ],
+      "blick": [
+       0,
+       0.72,
+       0.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tomaten",
+   "von": "S14-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "to1": {
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    },
+    "to2": {
+     "pos": [
+      -0.8,
+      0,
+      -0.1
+     ],
+     "ausdruck": "traurig",
+     "richtung": 14
+    },
+    "to3": {
+     "pos": [
+      0.78,
+      0,
+      -0.1
+     ],
+     "ausdruck": "heulen",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "to1",
+     "was": "umschauen",
+     "von": "S14-0.05",
+     "dauer": 1.4
+    },
+    {
+     "wer": "to3",
+     "was": "zittern",
+     "von": "S14",
+     "dauer": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.62,
+       0.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "woche",
+   "von": "S15-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "to1": {
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "to2": {
+     "pos": [
+      -0.8,
+      0,
+      -0.1
+     ],
+     "ausdruck": "panik",
+     "richtung": 14
+    },
+    "to3": {
+     "pos": [
+      0.78,
+      0,
+      -0.1
+     ],
+     "ausdruck": "angst",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "to1",
+     "was": "zittern",
+     "von": "S15-0.1",
+     "dauer": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "DAY",
+     "von": "S15-0.06",
+     "bis": "S15~taste-0.3",
+     "start": 1,
+     "ende": 7,
+     "zaehlzeit": 0.8,
+     "vorzeichen": false,
+     "bild_y": 0.13,
+     "farbe": "#9fd8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.05,
+       4.2
+      ],
+      "blick": [
+       0,
+       0.62,
+       0.2
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fade",
+   "von": "S15~taste-0.2",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "fade1": {
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    },
+    "fade2": {
+     "pos": [
+      -0.8,
+      0,
+      -0.1
+     ],
+     "ausdruck": "leer",
+     "richtung": 14
+    },
+    "fade3": {
+     "pos": [
+      0.78,
+      0,
+      -0.1
+     ],
+     "ausdruck": "leer",
+     "richtung": -14
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "TASTE",
+     "von": "S15~taste-0.1",
+     "bis": "S16-0.22",
+     "start": 100,
+     "ende": 0,
+     "zaehlzeit": 0.7,
+     "balkenfarbe": "#ff5a4a",
+     "bild_y": 0.13
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.95,
+       3.5
+      ],
+      "blick": [
+       0,
+       0.6,
+       0.3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochwas",
+   "von": "S16-0.12",
+   "ort": {
+    "name": "kueche",
+    "kuehlschrank": false
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "zu": {
+     "pos": [
+      -0.35,
+      0,
+      -0.55
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zu",
+     "was": "reden",
+     "von": "S16",
+     "dauer": 1.46,
+     "gesten": false
+    },
+    {
+     "wer": "zu",
+     "was": "fluestern",
+     "von": "S16~one-0.1",
+     "dauer": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.25,
+       1.35,
+       2.2
+      ],
+      "blick": [
+       -0.35,
+       1.25,
+       -0.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gesehen",
+   "von": "S17-0.12",
+   "ort": {
+    "name": "kueche",
+    "kuehlschrank": false
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "zu": {
+     "pos": [
+      -0.35,
+      0,
+      -0.55
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    },
+    "kid": {
+     "pos": [
+      1.35,
+      0,
+      0.3
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": -75
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zu",
+     "was": "reden",
+     "von": "S17",
+     "dauer": 1.46,
+     "gesten": false
+    },
+    {
+     "wer": "kid",
+     "was": "schleichen_zu",
+     "von": "S17-0.12",
+     "dauer": 1.7,
+     "ziel": [
+      0.45,
+      0,
+      0.35
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       1.3,
+       2.62
+      ],
+      "blick": [
+       0.1,
+       1.0,
+       -0.1
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drei",
+   "von": "S18-0.12",
+   "ort": {
+    "name": "kueche",
+    "kuehlschrank": false
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "kid": {
+     "pos": [
+      0.45,
+      0,
+      -0.2
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "uhr",
+     "typ": "uhr",
+     "pos": [
+      -0.35,
+      1.75,
+      -0.7
+     ],
+     "radius": 0.42,
+     "uhrzeit": "03:00"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kid",
+     "was": "umschauen",
+     "von": "S18-0.1",
+     "dauer": 1.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.7,
+       1.4
+      ],
+      "blick": [
+       -0.35,
+       1.72,
+       -0.7
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S18~morning-0.1",
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       2.4
+      ],
+      "blick": [
+       0.15,
+       1.15,
+       -0.3
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kaese",
+   "von": "S19-0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "hinaus"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "you": {
+     "pos": [
+      0,
+      -5.35,
+      4.7
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kae",
+     "typ": "lebens_kaese",
+     "pos": [
+      0,
+      1.25,
+      2.6
+     ],
+     "laenge": 2.0,
+     "biss": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "you",
+     "was": "haende_hoch",
+     "von": "S19-0.1",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "kae",
+     "von": "S19~cheese-0.1",
+     "dauer": 0.35,
+     "nach": [
+      0,
+      1.7,
+      2.9
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       -2.2
+      ],
+      "blick": [
+       0,
+       2.1,
+       3
+      ],
+      "fov": 60,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teller",
+   "von": "S20-0.12",
+   "ort": {
+    "name": "kueche",
+    "kuehlschrank": false
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "kid": {
+     "pos": [
+      0.1,
+      0,
+      0.1
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kae",
+     "typ": "lebens_kaese",
+     "an": "kid.hand_rechts",
+     "laenge": 0.42,
+     "biss": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kid",
+     "was": "trinken",
+     "von": "S20-0.12",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLATES USED: 0",
+     "von": "S20~plate-0.05",
+     "bis": "S21-0.2",
+     "bild_y": 0.13,
+     "farbe": "#ffe14a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.25,
+       1.75
+      ],
+      "blick": [
+       0.1,
+       1.05,
+       0.1
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "scham",
+   "von": "S21-0.12",
+   "ort": {
+    "name": "kueche",
+    "kuehlschrank": false
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "kid": {
+     "pos": [
+      0.1,
+      0,
+      0.1
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "auf": {
+     "pos": [
+      -0.75,
+      0,
+      -0.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kae",
+     "typ": "lebens_kaese",
+     "an": "kid.hand_rechts",
+     "laenge": 0.42,
+     "biss": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kid",
+     "was": "tanzen",
+     "von": "S21-0.12",
+     "dauer": 1.3,
+     "stil": "disco"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.05,
+       1.3,
+       2.62
+      ],
+      "blick": [
+       -0.1,
+       0.95,
+       -0.1
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "foto",
+   "von": "S22-0.12",
+   "ort": {
+    "name": "kueche",
+    "kuehlschrank": false
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "zu": {
+     "pos": [
+      -0.35,
+      0,
+      -0.55
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fo",
+     "typ": "lebens_foto",
+     "pos": [
+      0.32,
+      0.95,
+      0.25
+     ],
+     "breite": 0.42,
+     "text": "3:07 AM"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zu",
+     "was": "reden",
+     "von": "S22",
+     "dauer": 1.16,
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "fo",
+     "von": "S22-0.12",
+     "dauer": 0.4,
+     "nach": [
+      0.22,
+      1.3,
+      0.35
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.02,
+       1.4,
+       2.05
+      ],
+      "blick": [
+       -0.08,
+       1.28,
+       -0.2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwinkern",
+   "von": "S23-0.12",
+   "ort": {
+    "name": "kueche",
+    "kuehlschrank": false
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "zu": {
+     "pos": [
+      -0.35,
+      0,
+      -0.55
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zu",
+     "was": "reden",
+     "von": "S23",
+     "dauer": 1.46,
+     "gesten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.25,
+       1.42,
+       1.8
+      ],
+      "blick": [
+       -0.35,
+       1.32,
+       -0.4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "innen",
+   "von": "S23.ende+0.12",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "cool": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    },
+    "to1": {
+     "pos": [
+      -0.95,
+      0,
+      0.4
+     ],
+     "ausdruck": "kichern",
+     "richtung": 10
+    },
+    "ket": {
+     "pos": [
+      0.95,
+      0,
+      0.3
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "cool",
+     "was": "schulterzucken",
+     "von": "S23.ende+0.3",
+     "dauer": 1.0
+    },
+    {
+     "wer": "to1",
+     "was": "nicken",
+     "von": "S23.ende+0.3",
+     "dauer": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE SAW IT TOO.",
+     "von": "S23.ende+0.35",
+     "bis": "S23.ende+1.65",
+     "bild_y": 0.13,
+     "farbe": "#ffe14a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       4.7
+      ],
+      "blick": [
+       0,
+       0.72,
+       0.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S23.ende+1.75",
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "fach"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "cool": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    },
+    "to1": {
+     "pos": [
+      -0.95,
+      0,
+      0.4
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 10
+    },
+    "ket": {
+     "pos": [
+      0.95,
+      0,
+      0.3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": -10
+    }
+   },
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       4.0
+      ],
+      "blick": [
+       0,
+       0.72,
+       0.2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
