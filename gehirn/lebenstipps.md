@@ -60,3 +60,16 @@ Wunsch des Besitzers (23.12.2026): Tipps fürs Leben aus dem Alltag. Was macht m
 ## Bausteine (in der Animations-Maschine)
 
 Eigene Dateien, alle mit `lebens_` am Anfang: sprechende Dinge (`ding_handy`, `ding_reis`, `ding_schuh`, `ding_milch`, `ding_brot`, `ding_tomate`, `ding_flasche`, `ding_auto`, `ding_router`, `ding_pfanne`, `ding_ei`, `ding_tropfen`, `ding_wurm`), der Zuschauer als Riese (`lebens_du`), Orte aus der Sicht der Dinge (`lebens_bad`, `lebens_tisch`, `lebens_boden`, `lebens_kuehl`, `lebens_winter`) und Requisiten (`lebens_hand`, `lebens_schleife`, `lebens_scheibe` …). Neue Folge = neuer Text + neues Drehbuch, die Dinge kann man wiederverwenden.
+
+**3D-Look (ab Film 099), alles mit weichen Formen:**
+- Grundlage: `lebens_studio.js` (weiche Formen, Materialien, Spiegelung, Licht), `lebens_gesicht.js` (3D-Gesicht), `lebens_bau.js`.
+- Figuren: `lebens_mensch` (runder Trickfilm-Mensch statt Klötzchen-Figur), `lebens_du` (Zuschauer als Riese), dazu `ding_kuehlschrank`, `ding_mikrowelle`, `ding_wand`.
+- Orte: `lebens_kueche`, `lebens_wohnzimmer`, `lebens_garten`, `lebens_schrank`, `lebens_erde`, `lebens_spuele`, `lebens_winter`.
+- Requisiten: `lebens_torte`, `lebens_kanne`, `lebens_regal`, `lebens_pfanne` (mit Gasbrenner).
+- Licht: nur die eigenen nehmen: `lebens_studio`, `lebens_studio_dunkel`, `lebens_nacht`, `lebens_hitze`, `lebens_wintertag`. Die alten Lichter machen die neuen Materialien zu hell.
+
+**Gelernt beim Umbau:**
+- `zittern` macht Menschen grau und schließt die Augen. Bei Wut lieber `kopfschuetteln`, bei Schreck `umschauen`.
+- Flache Dinge (Pfanne) nie von hinten zeigen, sonst schauen die Augen durch.
+- Beschriftung nie über die Augen: Kamera etwas weiter weg.
+- Das erste Bild nah am Gesicht beginnen, nichts darf in der ersten Sekunde den Mund verdecken.
