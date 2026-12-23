@@ -49,6 +49,994 @@ jemanden aus, Engine-Namen bei 02, 10 und 30 berichtigt, zu lange Wörter in 17 
 11 (erinnert an den „Zauberlehrling“, Ausführung ist eigen) und 08 (es gibt einen Gedichtband „Die Kuh vom Eis“,
 aber keine Kuh-Geschichte dazu).
 
+## Götter & besondere Fähigkeiten (Wunsch des Besitzers, 23.12.2026)
+
+**Wunsch des Besitzers (23.12.):** keine alten Videos mehr nachbauen, sondern Geschichten mit **Göttern und
+besonderen Fähigkeiten** statt der „langweiligen Sachen“. Hier stehen 20 eigene Ideen (73–92). Titel, Hook und alle
+Sätze für die Geschichte sind englisch (der Kanal ist jetzt englisch), die Notizen deutsch. Der Abschnitt steht
+**ganz oben**, weil der Tageslauf die oberste freie Idee nimmt – so kommen diese Ideen vor den alten 01–40.
+
+**Grundlage** (nur Metadaten, nichts kopiert): Viral-Recherche vom 23.12. (`gehirn/viral/2026-12-23.md`), Quellen und
+Respekt-Ampel aus `gehirn/mythen-baukasten.md`, Zahlen zu Kräften und Wendungen aus `gehirn/kraefte-baukasten.md`,
+der Katalog vom 20.12. (4.698 Shorts) und 22 Websuchen am 23.12. (Sagen-Fakten und ähnliche Bücher und Filme, Liste
+am Ende des Abschnitts).
+
+**Regeln für alle 20** (`gehirn/aufgaben-abgleich.md` §3, `studio/FORMAT.md` §10 und §12):
+- Nie „Roblox“ in Titel, Text oder Hashtags – unsere Videos sind nicht in Roblox gemacht.
+- Nur eigene Figuren. Gestalten aus alten, gemeinfreien Sagen ja – aber im eigenen Klötzchen-Design, nie wie in
+  Filmen, Comics oder Spielen (Sperrliste: Mythen-Baukasten §4).
+- Respekt: Götter heute gelebter Religionen werden nie verspottet; gerungen und gekämpft wird nur mit Helden, Riesen
+  und Sagen-Wesen. Keine 🔴-Figur aus dem Mythen-Baukasten; 🟡-Götter treten würdevoll auf oder werden nur erzählt. Ü =
+  Überlieferung, E = unsere Änderung (wie im Mythen-Baukasten).
+- Kinderfreundlich: kein Tod, keine Verletzung, nichts zum Nachmachen (kein Feuer, keine Höhen, niemand eingesperrt);
+  Grusel light nur mit hellem Ende. Keine Musik von uns (Ton X1).
+- Beschreibung: ein neugierig machender Satz, dann „Inspired by [Sage/Märchen]. Our own story.“ und die feste
+  Hinweis-Zeile aus FORMAT §10.
+- Hashtags: je 4 Vorschläge nach dem Muster der Aufgabenliste (#BlockyAnimation #AnimatedStory + Rahmen oder Thema +
+  Kultur). FORMAT §10 sagt noch „genau 3“ – bis das geändert ist, den vierten weglassen.
+- Bau: `augenfarbe` färbt auch die Mundlinien – darum dunkle Töne wählen (z. B. dunkelgrün #1f4d2b). ✅ = gibt es in
+  `studio/anim/KATALOG.md`, 🆕 = muss gebaut werden (oder Ersatz wie angegeben).
+
+**Mischung:** Rahmen 4 × „In this world…“, 5 × „In this town…“, 3 × „Everyone is born with…“, 2 × „At sixteen…“, 2 ×
+„I was the only one…“, 4 andere. 12 Überlieferungen (nordisch 3, griechisch 3, ägyptisch 2, chinesisch 2, japanisch
+2, je 1 × mesopotamisch, Akan/Ghana, persisch, slawisch, aztekisch, irisch, finnisch) und 1 × eigene Götter (Test
+„bekannte Sage gegen eigene Götter“, Mythen-Baukasten §5). „Alle haben eine Kraft – außer mir“ kommt wörtlich nie
+vor; eine kleine oder belächelte Gabe haben nur 3 Ideen (85, 87, 90). Enden: 15 × abgeschlossen, 5 × Teil 2 mit „PART
+2 COMING SOON…“ (73, 77, 81, 85, 89 – also nur jede 4.; Teil 2 ist jeweils schon mitgeplant, FORMAT §8).
+
+**Reihenfolge:** 73 zuerst – die Thor-Welle (Kinostart „Avengers: Doomsday“ am 18.12.) ist kurz; dafür lohnt es sich,
+Riese, Hammer, Weltschlange und Boote zu bauen. 74 passt am besten vom 27.12. bis 6.1. (Silvester-Putz). Fast nur mit
+vorhandenen Bauteilen gehen 79 (gar nichts Neues), 74, 75, 78, 80, 82 und 83. 89 braucht am meisten Neues.
+
+**Vorbild-Check** (Katalog, 72-h-Liste, Websuche; Stichprobe, keine Rechtsprüfung). Umgebaut wurden: 77 (den Titel
+„In This World, Everyone Holds Up the Sky“ gibt es seit 19.12. → bei uns hält ein Kind mit Lächel-Kraft den Himmel),
+81 („Everyone Gets A RIVAL“ → neuer Hook „The gods made someone just to match me“), 75 (Bilderbuch „In a Jar“ → Fäden
+statt Gläser), 82 („Idea Jar“ → Topf statt Glas), 84 („Too Many Suns“ → keine jüngste Sonne im Mittelpunkt) und 85
+(„The Last Kappa of Old Japan“ → keine Rettung mit Wasser, dafür ein Familien-Geheimnis). Weitere Funde stehen bei
+jeder Idee.
+
+**Jury** (Grundsatz vom 20.12., drei Blickwinkel): Kind (8 Jahre) – versteht die Regel sofort und will das Ende
+wissen? Eltern – nichts Verstörendes, Respekt vor den Kulturen, eine Botschaft ohne Predigt? Shorts-Profi – Regel und
+Spektakel im ersten Bild, Wendung bei 70–80 %, Lust auf mehr? Alle 20 bestehen; die Zeile „Besser als das Vorbild“
+sagt, warum.
+
+**Neue Bauteile, die am häufigsten gebraucht werden** (passt zur offenen Aufgabe „Spektakel-Effekte“):
+
+| Neues Bauteil | für Ideen |
+|---|---|
+| Riese / Größe animieren (Figuren über 1,6 m, Wachsen und Schrumpfen) | 73, 75, 77, 81 (Teil 2), 90, 91 |
+| neue Wesen: Schlange · Fisch + Drache · Riesenvogel · Kappa · Hase · Spinne · Insekten | 73, 89 · 83, 92 · 88 · 85 · 78 · 82 · 87 |
+| Himmel mit Gesicht: Mond, Würfel-Sonnen · Wolken-Stier | 76, 84 · 81 |
+| Wasser: Meeresspiegel sinkt · Fluss unter der Welt · Wasserfall | 73 · 89 · 92 |
+| goldenes Tor / Portal-Ring | 86, 89, 92 |
+| Licht: Strahl · Polarlicht · Hitzeflimmern · Farb-Welle | 76, 86 · 91 · 84 · 78 |
+| Requisiten: roter Brief mit Kronen-Siegel (= Vorschaubild), Hammer, Boote, Schirm-Körper, Band, Spielbrett, Ei, Leier, Tontopf, Muschel, Drachen (Kites), Laterne, Barke, Aquarium | je 1–2 |
+
+### Überblick
+
+| Nr | Titel | Sage / Kultur | Rahmen | Ende |
+|---|---|---|---|---|
+| 73 | At Sixteen, Every Kid Plays the Giant Games… | nordisch (Thor) | „At sixteen…“ | Teil 2 |
+| 74 | In This Town, Things That Turn 100 Wake Up… | japanisch (Tsukumogami) | „In this town…“ | abgeschlossen |
+| 75 | I Can Catch Things That Don't Exist… | nordisch (Fenrir) | „I was the only one…“ | abgeschlossen |
+| 76 | In This World, You Can Win a Day From the Moon… | ägyptisch (Thoth) | „In this world…“ | abgeschlossen |
+| 77 | Once a Year, a Kid Holds Up the Sky… | griechisch (Atlas) | „In this world…“ | Teil 2 |
+| 78 | Our Grumpy Neighbor Hid His Heart in an Egg… | slawisch (Koschei) | anderer | abgeschlossen |
+| 79 | Everyone Is Born With Two Ravens… | nordisch (Odin) | „Everyone is born with…“ | abgeschlossen |
+| 80 | Fifty Ducks Vanished, and the Footprints Lied… | griechisch (Hermes) | „In this town…“ | abgeschlossen |
+| 81 | The Gods Made Someone Just to Match Me… | mesopotamisch (Gilgamesch) | anderer | Teil 2 |
+| 82 | In This Town, Ideas Float Above Our Heads… | westafrikanisch (Anansi) | „In this town…“ | abgeschlossen |
+| 83 | When I Touch My Thumb, I Know Everything… | irisch (Fionn) | anderer | abgeschlossen |
+| 84 | In This World, There Are Ten Suns… | chinesisch (zehn Sonnen) | „In this world…“ | abgeschlossen |
+| 85 | The Pond Kappa Has Never Lost at Sumo… | japanisch (Kappa) | „In this town…“ | Teil 2 |
+| 86 | At Sixteen, You Give Your Power Back… | eigene Götter (Himmels-Zwölf) | „At sixteen…“ | abgeschlossen |
+| 87 | I Was the Only One Who Could Talk to Bugs… | aztekisch (Quetzalcoatl) | „I was the only one…“ | abgeschlossen |
+| 88 | Everyone Is Born With One Magic Feather… | persisch (Simurgh) | „Everyone is born with…“ | abgeschlossen |
+| 89 | Every Night, the Sun Needs a Kid on Its Boat… | ägyptisch (Ra) | „In this world…“ | Teil 2 |
+| 90 | The Giant With 100 Eyes Never Sleeps… | griechisch (Argos) | anderer | abgeschlossen |
+| 91 | In This World, Every Kid Is Born With a Song… | finnisch (Kalevala) | „Everyone is born with…“ | abgeschlossen |
+| 92 | Jump the Waterfall, Become a Dragon… | chinesisch (Drachentor) | „In this town…“ | abgeschlossen |
+
+### Die 20 Ideen
+
+- [ ] **73 · At Sixteen, Every Kid Plays the Giant Games…** – Teil 2 · Wettkampf mit Wendung · nordisch (Thor) ·
+  sofort (Thor-Welle seit dem 18.12.)
+  - **Hook (Satz 1, EN):** „At sixteen, every kid in our town plays the Giant Games.“ (11 Wörter), danach „Win one
+    game, and the giants give you a spark of their strength.“ – Bild: ein Steintor so hoch wie der Kirchturm,
+    dahinter ein Riese auf dem Thron, davor winzige Jugendliche in einer Reihe.
+  - **Welt-Regel:** Mit 16 tritt jedes Kind in der Halle der Riesen zu Spielen an. Wer eins gewinnt, bekommt ein Jahr
+    lang Riesenkraft. Dreier-Liste: „My best friend won the stone toss. My brother won the tug-of-war. I lost all
+    three games.“
+  - **Hauptfigur:** Liv (16) · rotbraune Haare im hohen Zopf · graue Augen · dunkelgrüner Kapuzenpulli, schwarze
+    Hose, rote Turnschuhe · still, stur, gibt nie auf · Ziel: einmal nicht „die Kleine“ sein · Angst: vor allen
+    ausgelacht zu werden · Geheimnis: stemmt jeden Morgen heimlich die Fischkisten ihres Opas am Hafen. Bau: `alter`
+    teen, `haare` hochzopf (#8a3a1c), `oberteil` dunkelgruen + `kapuzenpulli`, `hose` schwarz, `schuhe` rot.
+  - **Gott/Legende:** Thor beim Riesenkönig Útgarða-Loki (Prosa-Edda, Gylfaginning 44–47, um 1220): Thor verliert
+    drei Spiele – das Trinkhorn hängt am Meer (darum gibt es Ebbe), die „Katze“ ist die Weltschlange, die alte Amme
+    Elli ist das Alter selbst; am Ende geben die Riesen zu, dass sie Angst vor ihm hatten. Ü: die drei Täuschungen,
+    Ebbe, Elli. E: Liv statt Thor, unsere Stadt, Thor erst am Schluss. Ampel 🟡 Thor (stark, freundlich, nie
+    lächerlich), 🟢 Riesen. Design: roter Bart, Eisenhandschuhe, Kraftgürtel, kurzer Hammer in eigener Form – kein
+    Flügel- oder Hörnerhelm, kein Marvel-Look (blond, roter Umhang, Eckhammer), nicht wie „God of War“, keine Runen
+    als Deko.
+  - **Fähigkeit:** Der Preis der Spiele ist Riesenkraft für ein Jahr. Regel: nur wer gewinnt. Preis: Man wird
+    tollpatschig wie ein Riese (Türklinken brechen ab – Gag bei Bruder und Freundin). Livs eigene, unsichtbare Kraft
+    ist die Wendung.
+  - **Konflikt:** Liv will endlich zeigen, dass sie stark ist – aber die Riesen geben ihr die drei schwersten Spiele.
+    **Steigerung:** 1) Einen Becher in drei Schlucken leeren – er bleibt fast voll. 2) Die Katze des Riesenkönigs
+    heben – nur eine Pfote hebt sich. 3) Ringen mit der winzigen Oma Elli – Liv geht in die Knie. Die ganze Halle
+    lacht, Liv geht allein nach Hause.
+  - **Wendung + früher Hinweis:** Am Morgen steht der Riesenkönig blass vor ihrer Tür: „We tricked you.“ Der Becher
+    hing am Meer – Liv trank so viel, dass im Hafen alle Boote auf dem Sand liegen. Die Katze war die Weltschlange –
+    Liv hob sie bis an den Himmel. Oma Elli ist das Alter selbst – gegen das Alter gewinnt keiner, Liv fiel nur auf
+    ein Knie. Hinweise vorher (im Rückblick dieselben Bilder plus Detail): Bei jedem Schluck kippen hinten im Fenster
+    die Boote; der Schwanz der Katze hört nicht auf und führt aus der Halle ins Meer; auf Ellis Schürze steht „ELLI“
+    (altnordisch: „Alter“).
+  - **Ende (Teil 2):** „You're the strongest kid we've ever seen. Please never come back.“ – „And that's why the sea
+    still goes out twice a day.“ Dann klopft es: Thor. „I heard you lifted the World Serpent. Want to go fishing?“ →
+    Schwarzblende, „PART 2 COMING SOON…“
+  - **Teil 2 (mitgeplant):** Liv und Thor rudern mit dem Riesen Hymir aufs Meer (Lieder-Edda, Hymiskviða). Die
+    Weltschlange beißt an, Hymir bekommt Angst. Liv und Thor ziehen sie an die Oberfläche – sie wollte nur einmal den
+    Himmel sehen – und lassen sie frei (E: in der Sage schneidet Hymir die Schnur). Kein Kampf, kein Gift. Pointe:
+    „Thor finally caught his fish. We let it go.“
+  - **Spektakel:** 1) Halle der Riesen: Riesenkönig 20 m hoch (🆕 Riese/Größe animieren), Kamera `frosch` ✅,
+    `staubwolke` ✅ bei jedem Schritt. 2) Ebbe-Rückblick: Das Meer weicht zurück, Boote liegen auf dem Sand (🆕
+    Wasserstand sinkt, 🆕 Boote; Ort `strand` ✅), `weissblitz` ✅ in den Rückblick. 3) Die Katze (`katze` mit `groesse`
+    4 ✅) wird im Rückblick zur Weltschlange, deren Windung aus dem Meer bis in die Wolken steigt (🆕 Schlange); Thor
+    kommt mit `anime_blitze` ✅ und `lichtblitz` ✅.
+  - **Länge · Hashtags:** 56–59 s (Teil 1, etwa 165 Wörter) · #BlockyAnimation #AnimatedStory #Thor #NorseMythology
+  - **Besser als das Vorbild:** „Hammer Mountain“ und „They Laughed at His Weapon…“ (7- bis 19-mal der
+    Kanal-Normalwert) zeigen nur: Der Außenseiter bekommt die kleinste Gabe. Bei uns verliert sie sichtbar alles –
+    und hatte doch die größte Kraft. Drei faire Hinweise, echtes Sagen-Wissen (Ebbe!) und der echte Thor der Edda
+    statt Marvel.
+  - **Vorbilder geprüft:** Katalog und 72-h-Liste: keine „Giant Games“, kein Útgarða-Loki. Die Sage selbst ist
+    gemeinfrei.
+  - **Orte/Bau:** Orte `strand` ✅, `marktplatz` ✅, `garten_haus` ✅ (Haustür); Liv ✅, Oma Elli `senior` + `alterung` 1
+    ✅, Katze ✅, Thor = Mensch mit `bart` (rot) ✅ + 🆕 Hammer, 🆕 Gürtel, 🆕 Eisenhandschuhe (oder weglassen); 🆕 Riese, 🆕
+    Weltschlange, 🆕 Boote, 🆕 Becher. Trotzdem zuerst bauen – die Welle ist kurz.
+
+- [ ] **74 · In This Town, Things That Turn 100 Wake Up…** – Wendung (warm) · Stadt-Regel · Grusel light · japanisch
+  (Tsukumogami) · am besten 27.12.–6.1. (Jahresend-Putz)
+  - **Hook (Satz 1, EN):** „In this town, things that turn one hundred wake up.“ (10 Wörter), danach „So before New
+    Year, everyone throws their old stuff out.“ – Bild: Omas alte Stehlampe im dunklen Wohnzimmer öffnet die Augen
+    und gähnt.
+  - **Welt-Regel:** Alles, was 100 Jahre alt wird, bekommt eine Seele. Darum stellen die Leute beim großen
+    Silvester-Putz alte Sachen an die Straße, bevor es so weit ist.
+  - **Hauptfigur:** Rosa (10) · dunkle Locken mit gelber Schleife · braune Augen · gelbe Latzhose, hellblaues T-Shirt
+    · Bastlerin, geduldig, redet mit Dingen · Ziel: dass nichts mehr weggeworfen wird · Angst: dass ihre Sachen
+    allein sind · Geheimnis: hat ihren alten Regenschirm 100-mal geflickt, zuletzt mit einem Herz-Flicken. Bau:
+    `alter` kind, `haut` mittel, `haare` locken (dunkelbraun), `extras` schleife (gelb), `unterteil` latzhose, `hose`
+    gelb, `oberteil` hellblau.
+  - **Gott/Legende:** Tsukumogami aus der japanischen Volkssage (Bildrolle „Tsukumogami-ki“, Muromachi-Zeit, 14.–16.
+    Jh.): Werkzeuge und Geräte bekommen nach 100 Jahren eine Seele; was beim Jahresend-Putz (susuharai) weggeworfen
+    wurde, zieht nachts als grollender Umzug durch die Straßen. Ü: 100 Jahre, Putz, nächtlicher Umzug der Dinge. E:
+    unsere Stadt, Rosa, Reparieren als Lösung. Ampel 🟢 (Volkswesen). Design: eigene Klötzchen-Dinge mit Gesichtern –
+    nicht wie „Yo-kai Watch“, „GeGeGe no Kitarō“ oder „Pom Poko“, nicht der klassische einäugige Schirm-Geist mit
+    langer Zunge.
+  - **Fähigkeit:** Rosa hört, was alte Dinge denken. Regel: nur Dinge über 50 Jahre. Preis: Sie meckern ständig (das
+    Sofa stöhnt, der Kühlschrank summt nachts Oper), und Rosa bringt es nicht übers Herz, etwas wegzuwerfen – ihr
+    Zimmer ist ein Museum.
+  - **Konflikt:** Silvester: Die ganze Stadt stellt alte Sachen an den Straßenrand. Um Mitternacht wird die Stadt
+    selbst 100 Jahre alt – und alles Weggeworfene auf einmal auch. **Steigerung:** Sofas hüpfen, Toaster klappern,
+    Lampen blinken, ein Kühlschrank führt den Umzug an: „You threw us away!“ Die Leute retten sich ins Rathaus. Nur
+    Rosa hört, was die Dinge wirklich sagen: „We're old. Nobody wants us.“
+  - **Wendung + früher Hinweis:** Vorne im Umzug hüpft ein alter Regenschirm – mit Rosas Herz-Flicken. Papa hatte ihn
+    heimlich an die Straße gestellt (Hinweis: Am Anfang sucht Rosa ihren Schirm, im Hintergrund trägt Papa ein Bündel
+    hinaus). Der Schirm erkennt Rosa und bleibt stehen. Rosa: „Nobody's throwing you away. I fix things.“ Die Stadt
+    baut auf dem Marktplatz eine Reparatur-Werkstatt, jedes alte Ding bekommt ein Zuhause.
+  - **Ende (Wendung):** „In this town, we don't throw things away anymore. We fix them.“ Schluss-Gag: Opa zwinkert in
+    die Kamera – „Grandpa turns one hundred next week. He's already awake.“
+  - **Spektakel:** 1) Mitternacht: Glockenschlag, eine goldene Welle läuft über die Stadt (`zeitstopp` ✅ als
+    „Weck-Welle“), alle Dinge öffnen gleichzeitig die Augen. 2) Nacht-Umzug: Körper `sofa`, `kuehlschrank`,
+    `stehlampe`, `toaster` ✅ hüpfen hintereinander, `staubwolke` ✅, Licht `nacht` ✅, Kamera `vogel` ✅; 🆕
+    Schirm-Körper mit Herz-Flicken. 3) Reparatur-Fest: bei jedem geflickten Ding warmes Goldlicht (`fluch_bricht` ✅),
+    `funkeln` ✅, `konfetti` ✅.
+  - **Länge · Hashtags:** 52–56 s · #BlockyAnimation #AnimatedStory #InThisTown #JapaneseFolklore
+  - **Besser als das Vorbild:** „Ding lebt“ ist im Katalog fast leer (20 von 3.831), fremde Grusel-Umzüge enden
+    offen. Bei uns: eine echte japanische Sage als Regel, Grusel light mit warmem Ende, eine Heldin, deren nervige
+    Gabe die Stadt rettet – und ein Ende, das Kinder zu Hause nachmachen können (reparieren statt wegwerfen), ohne
+    Predigt.
+  - **Vorbilder geprüft:** „The Yellow Umbrella“ (Katalog, 302 Tsd.) – nur der Titel, anderer Inhalt; lebendes
+    Spielzeug („Toy Story“) – anderes Thema; „Pom Poko“ (Tanuki-Umzug) – nicht nachbauen.
+  - **Orte/Bau:** Orte `strasse_vorstadt` ✅ (Licht `nacht`), `marktplatz` ✅, `kinderzimmer` ✅; Körper `sofa`,
+    `kuehlschrank`, `stehlampe`, `toaster` ✅; Opa `senior` ✅; 🆕 Schirm-Körper. Fast sofort machbar.
+
+- [ ] **75 · I Can Catch Things That Don't Exist…** – Wendung (warm) · Kraft + Tier · nordisch (Fenrir) · immer
+  - **Hook (Satz 1, EN):** „I was the only kid who could catch things that don't exist.“ (12 Wörter), danach „Like
+    the sound of a cat's footsteps.“ – Bild: Wren hält leuchtende Luft zwischen beiden Händen; neben ihr schleicht
+    eine Katze – völlig lautlos.
+  - **Welt-Regel:** Es gibt Dinge, die es nicht gibt: das Geräusch von Katzenschritten, den Atem eines Fisches, die
+    Wurzeln eines Berges. Wer sie fängt, kann daraus das stärkste Band der Welt spinnen.
+  - **Hauptfigur:** Wren (11) · silberblonder Flechtzopf · hellgrüne Augen · dunkelblauer Strickpulli mit Stern,
+    graue Hose, gelbe Gummistiefel · leise, geduldig, träumt viel · Ziel: dass ihre Gabe zu etwas gut ist · Angst:
+    große, laute Tiere · Geheimnis: spinnt das Gefangene nachts zu goldenem Faden. Bau: `alter` kind, `haare`
+    flechtzopf (#e8dcb0), `oberteil` dunkelblau, `aermel` lang, `motiv` stern, `hose` grau, `schuhe` gelb.
+  - **Gott/Legende:** Fenrir und das Band Gleipnir (Prosa-Edda, Gylfaginning 34, um 1220): Der Wolf wuchs immer
+    weiter und zerriss jede Kette. Zwerge machten den Göttern ein seidenweiches Band aus sechs Dingen, die es nicht
+    gibt – Katzenschritte, Bart einer Frau, Wurzeln eines Berges, Sehnen eines Bären, Atem eines Fisches, Spucke
+    eines Vogels; darum, sagt Snorri, gibt es sie heute nicht mehr. Fenrir traute den Göttern nicht. Ü: wachsender
+    Wolf, unmögliche Zutaten, Misstrauen. E: Wren spinnt das Band, das Versprechen wird gehalten, keine Fessel, keine
+    Hand im Maul. Ampel 🟢 Fenrir, 🟡 die Götter (würdevoll: ängstlich, nicht böse). Design: grauer Klötzchen-Wolf mit
+    großen Augen – nicht wie in „Thor: Ragnarok“, „God of War“ oder „Final Fantasy“; Titel nie „Gleipnir“ (so heißt
+    ein Anime).
+  - **Fähigkeit:** Wren fängt Unmögliches mit beiden Händen und spinnt es zu Faden. Regel: nur ganz still und mit
+    Geduld – ein Niesen, und alles fliegt davon. Preis: Was sie fängt, gibt es danach nicht mehr.
+  - **Konflikt:** Der Wolfswelpe der Götter wächst jeden Tag: hundegroß, pferdegroß, hausgroß. Die Götter bitten Wren
+    um ein Band, das ihn hält. **Steigerung:** Wren fängt Katzenschritte, Fischatem, Bergwurzeln und Vogelspucke
+    (Gag: „Gross.“). Das Band glänzt. Aber der Riesenwolf lässt sich nicht fesseln, knurrt und wächst weiter – die
+    Bäume biegen sich, die Götter weichen zurück.
+  - **Wendung + früher Hinweis:** Wren merkt: Der Wolf wächst nur, wenn er Angst hat (Hinweis: Als Wren dem Welpen
+    ein Lied summt, wird er kleiner; als die Götter schreien, wächst er). Statt ihn zu fesseln, bindet sie das Band
+    locker um seine Pfote und ihr Handgelenk – ein Freundschaftsband – und verspricht: „I'll never trick you.“ Der
+    Wolf schrumpft zum Welpen und rollt sich in ihren Armen ein.
+  - **Ende (Wendung):** „The strongest rope in the world isn't made of impossible things. It's a promise you keep.“
+    Schluss-Gag: Eine Katze schleicht lautlos vorbei. „Oh. That's why cats are so quiet. Sorry.“
+  - **Spektakel:** 1) Unmögliches fangen: leuchtende Luft-Fäden zwischen den Händen (`goldstaub` ✅, `funkeln` ✅,
+    `blasen` ✅ als Fischatem), 🆕 goldener Faden/Band. 2) Der Wolf wächst über den Wald: `hund` mit grauem `fell`,
+    `groesse` 1 → 4 in Schnitten ✅ (🆕 fließendes Wachsen, größer als 4), Kamera `frosch` ✅, `staubwolke` ✅. 3)
+    Freundschaftsband: `fluch_bricht` ✅ in Gold, der Wolf schrumpft zum `welpe` ✅ (🆕 Größe animieren).
+  - **Länge · Hashtags:** 52–56 s · #BlockyAnimation #AnimatedStory #NorseMythology #Fenrir
+  - **Besser als das Vorbild:** Fenrir-Shorts erzählen nur die Sage nach („Why the Gods Chained the Wolf“,
+    72-h-Liste). Bei uns spinnt ein Kind das Band und hält das Versprechen, das in der Sage gebrochen wird –
+    Spannung, Herz und ein echtes Edda-Detail (darum sind Katzen leise).
+  - **Vorbilder geprüft:** Bilderbuch „In a Jar“ (Deborah Marcero: ein Hase sammelt Wunder in Gläsern) – darum bei
+    uns keine Gläser, sondern Fäden; 72-h-Liste: ein Fenrir-Short (24 Aufrufe), reine Nacherzählung.
+  - **Orte/Bau:** Orte `wald` ✅, `park` ✅ (Abend, Teich-Insel); `hund`/`welpe` ✅ grau, `katze` ✅; Götter als
+    Erwachsene mit `umhang` ✅ und `leuchten` ✅; 🆕 Band. Gut machbar.
+
+- [ ] **76 · In This World, You Can Win a Day From the Moon…** – Wendung (gefühlvoll) · Spiel-Duell · ägyptisch
+  (Thoth) · Vollmond-Nächte ideal, geht immer
+  - **Hook (Satz 1, EN):** „In this world, you can win an extra day from the Moon.“ (12 Wörter), danach „Beat it in
+    just one of three games.“ – Bild: der eckige Mond senkt sich über einen Garten und legt ein Spielbrett auf den
+    Tisch.
+  - **Welt-Regel:** Bei jedem Vollmond spielt der Mond mit einem Kind drei Runden. Die ersten zwei Spiele sucht der
+    Mond aus, das dritte das Kind. Wer eine Runde gewinnt, bekommt einen Extra-Tag, den sonst niemand hat. Seit 100
+    Jahren hat keiner gewonnen.
+  - **Hauptfigur:** Nia (11) · schwarze Zöpfe mit lila Haargummis · dunkelbraune Augen · lila Kapuzenpulli mit Mond,
+    graue Hose, weiße Turnschuhe · mutig, schnell, chaotisch · Ziel: noch ein Tag mit ihrem besten Freund Sam, der
+    morgen wegzieht · Angst: Abschiede · Geheimnis: verliert jedes Brettspiel, sogar gegen ihren kleinen Bruder. Bau:
+    `alter` kind, `haut` dunkel, `haare` zoepfe (schwarz), `extras` zopfgummis (lila) + kapuzenpulli, `oberteil`
+    lila, `motiv` mond, `hose` grau.
+  - **Gott/Legende:** Altägyptische Sage, aufgeschrieben vom Griechen Plutarch („Über Isis und Osiris“, Kap. 12, um
+    100 n. Chr.): Thoth, der Gott der Weisheit, gewann beim Brettspiel gegen den Mond so viel Licht, dass er daraus
+    fünf neue Tage machte – darum hat das ägyptische Jahr 365 Tage. Ü: Spiel gegen den Mond, gewonnene Tage. E:
+    Kinder, Extra-Tag, die drei Runden, Schere-Stein-Papier. Ampel 🟡 (Thoth wird nur würdevoll erzählt). Der Mond ist
+    eine eigene Figur (eckig, müde, gutmütig). Keine echten Hieroglyphen als Deko.
+  - **Fähigkeit:** Der Extra-Tag. Regel: 24 Stunden, in denen die ganze Welt silbern stillsteht – nur du bewegst dich
+    und wer um Mitternacht deine Hand hält. Preis: nur ein Versuch im Leben; wer verliert, trägt eine Woche lang eine
+    silberne Mondstaub-Strähne.
+  - **Konflikt:** Sam zieht morgen weg. Nia will noch einen Tag mit ihm – also fordert sie den Mond heraus, obwohl
+    sie jedes Spiel verliert. **Steigerung:** Runde 1: das uralte Brettspiel mit 30 Feldern – der Mond ist ein Genie,
+    Nia verliert. Runde 2: Wer zuerst blinzelt – der Mond blinzelt nie. Nia hat schon eine silberne Strähne. Jetzt
+    darf sie wählen.
+  - **Wendung + früher Hinweis:** „Rock, paper, scissors!“ Der Mond hat keine Hände – er kann nur eine runde Faust
+    zeigen: Stein. Nia nimmt Papier und gewinnt. Hinweis vorher: Der Mond schiebt die Spielsteine mit Mondstrahlen,
+    „because, well, the Moon has no hands.“ Der Mond lacht, dass die Sterne wackeln, und hält sein Wort.
+  - **Ende (Wendung):** Um Mitternacht nimmt Nia Sams Hand. Die Welt bleibt silbern stehen: Eis essen, schaukeln, ihr
+    Baum – nur die beiden. Am Morgen fährt der Umzugswagen. „We didn't win more time. We won one perfect day.“
+  - **Spektakel:** 1) Der riesige eckige Mond senkt sich über den Garten, ein Mondstrahl schiebt Spielsteine (🆕 Mond
+    mit Gesicht, 🆕 Strahl, 🆕 Spielbrett; Licht `nacht` ✅, `goldstaub` ✅ silbern). 2) Schere-Stein-Papier: Nias Papier
+    gegen den runden Mond-Stein, `weissblitz` ✅, die Sterne wackeln (`sterne` ✅), beim Mond Ausdruck `baff` ✅. 3) Der
+    stille Silber-Tag: `zeitstopp` ✅ mit `kuehl` und `weiter`: false, stehende Tropfen am Brunnen (`regen_steht` ✅),
+    Nia und Sam laufen hindurch.
+  - **Länge · Hashtags:** 55–58 s · #BlockyAnimation #AnimatedStory #InThisWorld #EgyptianMythology
+  - **Besser als das Vorbild:** Zeit-Kräfte im Katalog sind meist Tricks für einen selbst („Pause Button“). Bei uns:
+    ein ehrliches Spiel-Duell gegen den Mond, eine Wendung, die jedes Kind sofort versteht (der Mond hat keine
+    Hände), ein echtes Gefühl (Abschied vom besten Freund) und ein Stück echtes Wissen (warum das Jahr 365 Tage hat).
+  - **Vorbilder geprüft:** „Moongame“ (Frank Asch: ein Bär spielt Verstecken mit dem Mond) und „Moonday“ (Adam Rex) –
+    andere Handlung; 72-h-Liste: „The Moon Comes Down Every Friday Night“ (107 Aufrufe) – nur ähnliches Bild;
+    Katalog: „If You Lose Rock Paper Scissors, You Lose Your Power“ (25 Tsd.) – dort Kraft-Regel, bei uns ein Trick.
+  - **Orte/Bau:** Orte `garten_haus` ✅ (Licht `nacht`; bewusst kein Dach – keine Höhe zum Nachmachen), `park` ✅
+    (Schaukel), `strasse_vorstadt` ✅; Sam = Mensch ✅; 🆕 Mond mit Gesicht, 🆕 Spielbrett, 🆕 Umzugswagen (oder `auto`
+    ✅).
+
+- [ ] **77 · Once a Year, a Kid Holds Up the Sky…** – Teil 2 · Welt-Regel + Spektakel · griechisch (Atlas) · immer
+  - **Hook (Satz 1, EN):** „In this world, someone has to hold up the sky.“ (10 Wörter), danach „It's Atlas. But once
+    a year, he gets one minute off.“ – Bild: ein moosgrüner Stein-Riese kniet am Stadtrand, der eckige blaue Himmel
+    liegt auf seinen Schultern.
+  - **Welt-Regel:** In der einen Minute nimmt ein Kind aus der Stadt seinen Platz ein – das Los entscheidet.
+    Dreier-Liste: „Last year, the strongest girl in school held it. The year before, the weightlifter's son. This
+    year, the lottery picked me.“
+  - **Hauptfigur:** Nell (10) · kurze braune Haare mit Pony, Sommersprossen · haselnussbraune Augen · himmelblaues
+    T-Shirt mit Regenbogen, orange Shorts, grüne Turnschuhe · lacht über alles, „stark wie eine Nudel“ · Ziel: einmal
+    etwas Großes schaffen · Angst: dass wegen ihr allen der Himmel auf den Kopf fällt · Geheimnis: Was sie trägt,
+    wird federleicht, solange sie lächelt – sie hält das für nutzlos. Bau: `alter` kind, `haare` kurz (braun),
+    `extras` sommersprossen, `oberteil` hellblau, `motiv` regenbogen, `unterteil` shorts, `hose` orange, `schuhe`
+    gruen.
+  - **Gott/Legende:** Atlas, der Titan, der den Himmel trägt (Hesiod, Theogonie, um 700 v. Chr.). Einmal hielt
+    Herakles den Himmel für ihn, und Atlas wollte ihn danach nicht zurücknehmen (Apollodor, Bibliothek 2.5.11). Ü:
+    Atlas trägt den Himmel, jemand vertritt ihn, Atlas kommt nicht zurück. E: die Jahres-Minute, das Los, Nell und
+    ihre Lächel-Kraft. Ampel 🟡 (Titan; freundlich und würdevoll, nie als Witzfigur). Design: Riese aus moosigem Stein
+    mit gutmütigem Bart, der Himmel ist eckig (bei uns ist alles eckig) – nicht wie Disneys „Hercules“, „God of War
+    III“ oder „Percy Jackson“.
+  - **Fähigkeit:** Regel: Alles, was Nell trägt, wird federleicht – solange sie lächelt. Preis: Ist sie traurig oder
+    ängstlich, wird alles doppelt so schwer (Gag: Nach einer schlechten Note zieht die Einkaufstüte sie zu Boden).
+  - **Konflikt:** Die Minute beginnt (`countdown` 60 → 0). Der Himmel ist schwer, alle schauen zu, Nell bekommt
+    Angst. **Steigerung:** Der Himmel sinkt: Wolken liegen auf den Dächern, Vögel gehen zu Fuß, der Mond stößt an den
+    Kirchturm. Panik auf dem Marktplatz, Nell geht in die Knie.
+  - **Wendung + früher Hinweis:** Ihr kleiner Bruder drängelt sich nach vorn und macht sein Fischgesicht. Nell muss
+    lachen – und der Himmel schwebt nach oben, leicht wie ein Luftballon. Hinweis vorher: In Szene 2 lacht Nell über
+    genau dieses Fischgesicht, und ihre schwere Schultasche schwebt kurz hoch.
+  - **Ende (Teil 2):** Die Stadt jubelt. „Sixty seconds passed. Then two minutes. Then ten.“ – „Atlas didn't come
+    back.“ → Schwarzblende, „PART 2 COMING SOON…“
+  - **Teil 2 (mitgeplant):** Nell muss weiter lächeln: Die ganze Stadt erzählt ihr Witze, die Bäckerin bringt Kuchen
+    (Running Gag: Ihre Wangen tun weh). Die Kinder finden Atlas am Strand – er baut seine erste Sandburg seit 10.000
+    Jahren und hat Angst, nie wieder frei zu haben. Nell: „One day off every year. I'll hold it – smiling.“ Atlas
+    lacht zum ersten Mal, und der Himmel wird auch für ihn leichter. Pointe: „The sky isn't heavy. It's just lonely.“
+  - **Spektakel:** 1) Atlas-Totale: Stein-Riese mit dem Himmel auf den Schultern (🆕 Riese, 🆕 Himmels-Platte), Kamera
+    `frosch` ✅ und `kran_hoch` ✅. 2) Der Himmel sinkt: Wolken auf den Dächern (`atembild` ✅ Form `riesenwolke`), der
+    Mond am Kirchturm (🆕), Kamera `wackeln` ✅ (nur hier), `countdown` ✅ über Nell. 3) Nell lacht – der Himmel schwebt
+    hoch: `lichtblitz` ✅, `goldstaub` ✅, `konfetti` ✅ beim Jubel.
+  - **Länge · Hashtags:** 55–58 s (Teil 1) · #BlockyAnimation #AnimatedStory #InThisWorld #GreekMythology
+  - **Besser als das Vorbild:** „In This World, Everyone Holds Up the Sky“ (Katalog, 56 Tsd., 19.12.) zeigt die Regel
+    für alle. Bei uns hält ein einziges schwaches Kind den Himmel – und ihre belächelte Lächel-Kraft ist die Lösung
+    (fair vorbereitet), mit dem echten Atlas der Sage und einem Teil 2, der warm auflöst.
+  - **Vorbilder geprüft:** siehe oben; in „Percy Jackson“ (Rick Riordan) halten Jugendliche den Himmel für Atlas –
+    darum bei uns kein Trick, kein Kampf, kein Percy-Look; Atlas ist freundlich.
+  - **Orte/Bau:** Orte `marktplatz` ✅, `stadt_luftbild` ✅, `strand` ✅ (Teil 2); Nell + Bruder ✅; 🆕 Riese, 🆕
+    Himmels-Platte, 🆕 Mond am Turm.
+
+- [ ] **78 · Our Grumpy Neighbor Hid His Heart in an Egg…** – Wendung (gefühlvoll) · Such-Rätsel in fünf Stufen ·
+  slawisch (Koschei) · immer
+  - **Hook (Satz 1, EN):** „Our grumpy neighbor hid his heart inside an egg.“ (9 Wörter), danach „The egg is in a
+    duck. The duck is in a hare. The hare is in a chest. Under an oak. On an island.“ – Bild: ein graues Haus in
+    einer bunten Straße; am Fenster ein alter Mann, der nie lächelt.
+  - **Welt-Regel:** In dieser Stadt kann man sein Herz verstecken. Dann tut nichts mehr weh – aber man kann sich auch
+    nicht mehr freuen, und alles um einen herum wird grau.
+  - **Hauptfigur:** Ivy (10) · blonder Bob mit roter Schleife · blaue Augen · roter Wintermantel, gelber Schal,
+    Jeans, braune Stiefel · beharrlich, findet alles · Ziel: dass Herr Kass einmal lächelt · Angst: der dunkle Wald ·
+    Geheimnis: Ihr Opa Walt geht nie an Herrn Kass' Haus vorbei. Bau: `alter` kind, `haare` bob (#e8c86a), `extras`
+    schleife (rot) + mantel (rot) + schal (gelb), `hose` blau, `schuhe` braun.
+  - **Gott/Legende:** Koschei der Unsterbliche aus russischen Volksmärchen (gesammelt von Alexander Afanassjew,
+    1855–1863): Sein Tod steckt in einer Nadel, die Nadel in einem Ei, das Ei in einer Ente, die Ente in einem Hasen,
+    der Hase in einer Truhe, die Truhe unter einer Eiche auf einer Insel; Tiere, denen der Held geholfen hat, helfen
+    ihm. Ü: die Verschachtelung, die Tier-Helfer. E: Herz statt Tod, kein Bösewicht, ein Foto statt der Nadel. Ampel
+    🟢 (Märchenfigur). Design: Herr Kass ist ein ganz normaler alter Mann – kein Skelett-Zauberer, nicht wie in
+    „Hellboy II“ oder in Spielen.
+  - **Fähigkeit:** Ivy findet alles Versteckte. Regel: Ihre Ohren werden warm und leuchten, je näher sie kommt
+    („warm… warmer… hot!“). Preis: Niemand spielt mehr Verstecken mit ihr, und eine Überraschungsparty kann man ihr
+    nie machen.
+  - **Konflikt:** Herr Kass hat sein Herz versteckt; sein Haus ist grau, sein Garten verwelkt. Ivy beschließt, das
+    Herz zu finden. **Steigerung:** Über den alten Holzsteg zur Insel im Parkteich, unter die Eiche: Die Truhe
+    springt auf, ein Hase flitzt davon und wird mit „Puff“ zur Ente, die Ente flattert los, ein goldenes Ei fällt ins
+    Wasser. Die Parkente, die Ivy jeden Tag füttert, taucht und bringt es zurück (Tier-Helfer wie im Märchen).
+  - **Wendung + früher Hinweis:** Im Ei ist kein Herz – nur eine halbe, alte Fotohälfte: zwei Jungen, Arm in Arm. Die
+    andere Hälfte hängt an Opa Walts Kühlschrank (Hinweis: In Szene 3 holt Ivy Milch, die Fotohälfte ist kurz zu
+    sehen). Die beiden waren beste Freunde und haben sich vor 60 Jahren gestritten. Ivy bringt Opa zu Herrn Kass –
+    die Hälften passen.
+  - **Ende (Wendung):** Herr Kass lächelt zum ersten Mal – Farbe flutet zurück in sein Haus, die Blumen richten sich
+    auf. „He didn't need his heart back. He needed his friend.“
+  - **Spektakel:** 1) Die Kette in schnellen Bildern: Truhe springt auf (`schatztruhe` ✅ + `oeffnen` ✅), ein Hase
+    flitzt (🆕 Hase), `puff` ✅, eine Ente flattert los (`ente` ✅ + `fliegen_zu` ✅), das goldene Ei fällt (🆕 Ei,
+    `platsch` ✅). 2) Ivys Ohren glühen beim Suchen (`leuchten` ✅ an `ivy.kopf`). 3) Farb-Welle: Das graue Haus wird
+    bunt (🆕 Haus in Grau; Ersatz: `zeitstopp` ✅ mit warmem Puls bei „bis“), `fluch_bricht` ✅.
+  - **Länge · Hashtags:** 52–56 s · #BlockyAnimation #AnimatedStory #FairyTale #SlavicFolklore
+  - **Besser als das Vorbild:** Märchen-Ketten enden mit einem Sieg über einen Bösewicht. Bei uns ist der „Böse“ nur
+    traurig, die Suche ist ein Rätsel in fünf Stufen (perfekt für Spannung), und die Wendung trifft ins Herz – mit
+    einem fairen Hinweis am Kühlschrank.
+  - **Vorbilder geprüft:** „The Heart and the Bottle“ (Oliver Jeffers: ein Herz in einer Flasche nach einem Verlust)
+    – nur das Bild „Herz verstecken“ ist ähnlich; bei uns Märchen-Kette, Freundschaft statt Trauer, keine Flasche.
+    Katalog und 72-h-Liste: nichts.
+  - **Orte/Bau:** Orte `park` ✅ (Teich, Holzsteg), `strasse_vorstadt` ✅, `kueche` ✅; `schatztruhe` ✅, `ente` ✅, Herr
+    Kass und Opa Walt `senior` ✅; 🆕 Hase, 🆕 goldenes Ei, 🆕 halbes Foto, 🆕 graues Haus. Gut machbar.
+
+- [ ] **79 · Everyone Is Born With Two Ravens…** – Wendung (gefühlvoll) · Rätsel · nordisch (Odin) · immer
+  - **Hook (Satz 1, EN):** „Everyone is born with two ravens.“ (6 Wörter), danach „One for your thoughts. One for
+    your memories.“ – Bild: Morgengrauen: aus jedem Fenster der Stadt fliegen zwei schwarze Raben.
+  - **Welt-Regel:** Jeden Morgen fliegen die Raben los. Abends bringt der Gedanken-Rabe neue Ideen und der
+    Erinnerungs-Rabe alles, was du vergessen hast (Hausaufgaben, Mamas Geburtstag).
+  - **Hauptfigur:** Tilda (10) · rote Zöpfe · grüne Augen · gelber Regenmantel, blau-weiß gestreiftes Shirt,
+    dunkelblaue Hose · vergesslich, fröhlich, treu · Ziel: herausfinden, wohin ihr Erinnerungs-Rabe jeden Nachmittag
+    fliegt · Angst: dass er sie nicht mehr mag · Geheimnis: Sie hat Oma schon lange nicht mehr besucht. Bau: `alter`
+    kind, `haare` zoepfe (#b5532a), `extras` mantel (gelb), `oberteil` weiss, `motiv` streifen (`motivfarbe` blau),
+    `hose` dunkelblau; Raben = `vogel` ✅ in Schwarz.
+  - **Gott/Legende:** Odins Raben Huginn („Gedanke“) und Muninn („Erinnerung“) fliegen jeden Tag über die Welt und
+    erzählen ihm alles (Lieder-Edda, Grímnismál 20; Prosa-Edda). Odin sagt: Er fürchtet um den Gedanken – aber noch
+    mehr um die Erinnerung. Ü: zwei Raben, Gedanke und Erinnerung, Odins Sorge. E: jeder Mensch hat zwei, die Oma.
+    Ampel 🟡 (Odin nur im Schluss-Satz, würdevoll). Design: Klötzchen-Raben – keine Runen, kein Valknut, keine
+    Raben-Logos aus Serien oder Spielen.
+  - **Fähigkeit:** Regel: Was der Erinnerungs-Rabe dir ins Ohr flüstert, fällt dir sofort wieder ein. Preis: Ist er
+    weg, vergisst du Kleinigkeiten (Tilda zieht zwei verschiedene Schuhe an und nennt den Hund „Kitty“ – Gags).
+  - **Konflikt:** Jeden Nachmittag fliegt Tildas Erinnerungs-Rabe weg und kommt spät zurück – mit Mehl auf den
+    Federn. Tilda vergisst immer mehr kleine Dinge. **Steigerung:** Tilda folgt dem Raben durch die Stadt: über den
+    Marktplatz, am Bäcker vorbei, durch den Park. Sie glaubt, er hat ein anderes Kind lieber.
+  - **Wendung + früher Hinweis:** Der Rabe fliegt zu Omas Haus. Omas eigener Erinnerungs-Rabe ist alt und langsam
+    geworden. Tildas Rabe flüstert Oma ein, was Tilda über sie weiß: ihr Kuchen-Rezept, ihr Lieblingslied, Tildas
+    Namen. Hinweise vorher: Omas Kuchen schmeckt seit Wochen wieder „wie früher“ (Szene 2), und auf den Federn liegt
+    Mehl.
+  - **Ende (Wendung):** Tilda besucht Oma jetzt jeden Nachmittag selbst. Oma: „My raven is slow now. Yours is quick.“
+    – „Now my raven has two homes.“ Schluss-Satz: „Odin worried most about his memory raven. Now I know why.“
+  - **Spektakel:** 1) Morgen-Schwarm: Hunderte Raben fliegen aus allen Fenstern (`vogel` ✅ schwarz, `fliegen_zu` ✅,
+    Ort `stadt_luftbild` ✅, Kamera `kran_hoch` ✅). 2) Verfolgung durch die Stadt: Kamerafahrt `fahrt_rechts` ✅,
+    `wind` ✅, `tempo_linien` ✅ hinter Tilda. 3) Das Flüstern: goldene Funken vom Raben in Omas Ohr (`goldstaub` ✅,
+    warmes `fluch_bricht` ✅), Oma mit Ausdruck `geruehrt` ✅.
+  - **Länge · Hashtags:** 50–55 s · #BlockyAnimation #AnimatedStory #NorseMythology #Odin
+  - **Besser als das Vorbild:** Raben-Shorts im Katalog („The RAVENS…“, 82 Tsd.) setzen auf Grusel. Bei uns: eine
+    echte Edda-Strophe als Welt-Regel, ein Rätsel mit zwei Hinweisen (Mehl, Kuchen) und ein Ende, das Familien
+    zusammen anschauen – ohne eine Krankheit zu erklären und ohne Ratschläge (FORMAT §12).
+  - **Vorbilder geprüft:** Websuche: keine Geschichte mit Raben-Paar und Oma gefunden; „The RAVENS…“ (Katalog) – nur
+    der Titel ist bekannt.
+  - **Orte/Bau:** Orte `stadt_luftbild` ✅, `marktplatz` ✅, `park` ✅, `kueche` ✅ (Omas Küche); Oma `senior` ✅; `vogel`
+    ✅ schwarz; `hund` ✅ (Gag „Kitty“); `kuchen` ✅. Sofort machbar, nichts Neues nötig.
+
+- [ ] **80 · Fifty Ducks Vanished, and the Footprints Lied…** – Wendung · Detektiv-Rätsel zum Mitraten · griechisch
+  (Hermes) · immer
+  - **Hook (Satz 1, EN):** „In this town, fifty ducks vanished in one night.“ (9 Wörter), danach „The same night, a
+    new god was born.“ – Bild: leerer Ententeich im Morgennebel, nur eine Feder dreht sich auf dem Wasser.
+  - **Welt-Regel:** Alle hundert Jahre wird in dieser Stadt ein neuer Gott geboren – niemand weiß, wo und wofür.
+  - **Hauptfigur:** Ollie (10) · rote Haare mit Seitenscheitel · grüne Augen · beiger Detektiv-Mantel über kariertem
+    Hemd, braune Hose · genau, neugierig, ein bisschen besserwisserisch · Ziel: der beste Detektiv der Stadt werden ·
+    Angst: sich vor allen zu irren · Geheimnis: hat noch nie einen Fall gelöst. Bau: `alter` kind, `haare`
+    seitenscheitel (#c0592b), `extras` mantel (beige), `oberteil` creme, `motiv` karo, `hose` braun.
+  - **Gott/Legende:** Homerischer Hymnus an Hermes (um das 6. Jh. v. Chr.): Am Tag seiner Geburt erfindet der kleine
+    Hermes die Leier, am Abend stiehlt er 50 Rinder des Apollon, treibt sie mit umgedrehten Spuren und trägt Sandalen
+    aus Zweigen; am Ende schenkt er Apollon die Leier, und sie werden Freunde. Ü: 50 Tiere, falsche Spuren,
+    Zweig-Sandalen, Musik als Versöhnung. E: Enten statt Rinder, ein eigenes Götter-Baby ohne Namen, die Leier aus
+    einer leeren Muschel (in der Sage eine Schildkröte). Ampel 🟡 (Hermes nur im Schluss-Satz, würdevoll). Design:
+    eigenes leuchtendes Klötzchen-Baby mit Flügel-Söckchen – nicht wie Disneys „Hercules“ oder „Percy Jackson“.
+  - **Fähigkeit:** Ollies Detektiv-Blick. Regel: Wenn er die Augen zusammenkneift, leuchten Spuren golden. Preis: Er
+    kann nicht wegsehen – er sieht jeden Fleck und jedes kleine Geheimnis (Spinat zwischen Papas Zähnen) und muss es
+    sagen.
+  - **Konflikt:** Der Bürgermeister will die ganze Stadt durchsuchen lassen; Ollie will den Fall vorher lösen.
+    **Steigerung:** Verdächtige: der Fuchs (hat geschlafen), Bauer Bruno (seine Enten sind ja weg), der Bürgermeister
+    (heimlicher Enten-Fan). Die Fußspuren führen in die alte Scheune – aber die Scheune ist leer. Alle lachen über
+    Ollie.
+  - **Wendung + früher Hinweis:** Die Spuren zeigen rückwärts: Wer sie gemacht hat, ging aus der Scheune heraus,
+    nicht hinein – und daneben sind winzige Abdrücke von Sandalen aus Zweigen. Hinweise vorher: In Szene 2 hängt eine
+    winzige Babysocke an einem Zweig am Teich; in einer Detail-Einstellung zeigen alle Entenspuren mit den Zehen zur
+    Scheune. Die Spur führt in den Wald: Dort sitzt ein leuchtendes Baby im Moos, spielt auf einer Leier aus einer
+    leeren Muschel, und 50 Enten tanzen im Kreis – für sein allererstes Konzert.
+  - **Ende (Wendung):** Bauer Bruno stapft wütend heran – das Baby spielt, und Bruno tanzt mit. Das Baby schenkt ihm
+    die Leier. „On his very first day, he invented music – and walking backwards.“ Schluss-Satz: „The ancient Greeks
+    told this story about baby Hermes. Ours just has more ducks.“
+  - **Spektakel:** 1) Detektiv-Blick: Spuren leuchten golden im Gras (`leuchten` ✅, `funkeln` ✅), Kamera `ranfahren`
+    ✅. 2) Die Spuren-Wende: Die Abdrücke laufen in Zeitlupe rückwärts aus der Scheune heraus (🆕 Fußspuren-Abdrücke, 🆕
+    Bild rückwärts abspielen), `weissblitz` ✅. 3) Das Enten-Konzert: viele `ente` ✅ tanzen im Kreis (`ententanz` ✅),
+    `noten` ✅, warmes Götter-Licht (`fluch_bricht` ✅).
+  - **Länge · Hashtags:** 50–55 s · #BlockyAnimation #AnimatedStory #InThisTown #GreekMythology
+  - **Besser als das Vorbild:** Detektiv- und Mitrate-Geschichten fehlen fast ganz (1 von 3.831 im Katalog). Bei uns:
+    ein fairer Fall zum Mitraten mit zwei sichtbaren Hinweisen, ein lustiger Täter ohne Bösewicht und eine 2.500
+    Jahre alte Sage als Auflösung.
+  - **Vorbilder geprüft:** Katalog: viele leuchtende Fußspuren („Footprints Glow at Night“), aber kein
+    Rückwärts-Rätsel; die Sage ist gemeinfrei.
+  - **Orte/Bau:** Orte `park` ✅ (Ententeich), `wald` ✅, `marktplatz` ✅, Scheune 🆕 (Ersatz: `garten_haus` ✅); `ente` ✅
+    (im Bild reichen 15–20), Baby `kleinkind` ✅ + `leuchten` ✅; Fuchs 🆕 (oder weglassen); 🆕 Leier, 🆕 Fußspuren.
+
+- [ ] **81 · The Gods Made Someone Just to Match Me…** – Teil 2 · Superkraft + Freundschaft · mesopotamisch
+  (Gilgamesch) · immer
+  - **Hook (Satz 1, EN):** „I was so strong, the gods made someone just to match me.“ (12 Wörter), danach „She walked
+    out of the forest on a Tuesday.“ – Bild: Max hebt mit einer Hand einen Schulbus an, die anderen Kinder rennen
+    weg.
+  - **Welt-Regel:** Wenn jemand zu stark wird, schicken die Götter jemanden, der genauso stark ist – damit die Welt
+    im Gleichgewicht bleibt.
+  - **Hauptfigur:** Max (12) · blonde Stoppelhaare · blaue Augen · rotes Trikot mit der Nummer 1, schwarze Shorts,
+    weiße Turnschuhe · freundlich, einsam, übervorsichtig · Ziel: ein Freund, der keine Angst vor ihm hat · Angst:
+    aus Versehen jemanden zu verletzen · Geheimnis: übt jeden Abend, Seifenblasen zu fangen, ohne dass sie platzen.
+    Zweite Figur: Fern (12), wilde lange dunkle Haare mit Blättern, grüne Augen, moosgrüner Pulli, barfuß – lebte bei
+    den Hirschen im Wald. Bau: Max: `alter` kind, `haare` stoppeln (blond), `oberteil` rot, `motiv` zahl
+    (`motiv_text` 1), `unterteil` shorts, `hose` schwarz. Fern: `haare` lang (dunkelbraun), `oberteil` dunkelgruen,
+    `aermel` lang.
+  - **Gott/Legende:** Das Gilgamesch-Epos (Mesopotamien, heute Irak; älteste Gedichte um 2100 v. Chr.): Weil König
+    Gilgamesch zu stark war, erschufen die Götter Enkidu, der genauso stark war und bei den Tieren lebte. Sie rangen
+    in einer Tür, bis die Wände bebten, und wurden beste Freunde; zusammen besiegten sie den Himmelsstier. Ü:
+    Gegenstück von den Göttern, Ringen in der Tür, Freundschaft, Himmelsstier. E: Schule statt Uruk, der Stier wird
+    zu Regen statt getötet. Ampel 🟢 (Kulturerbe des Irak, würdevoll). Design: eigene Figuren – nicht wie Gilgamesch
+    in „Fate“ (goldene Rüstung, goldenes Tor).
+  - **Fähigkeit:** Superstärke. Regel: Max hebt alles bis zu einem Bus. Preis: Er muss alles ganz sanft anfassen
+    (Türklinken, Stifte, Hände) – und keiner will mit ihm spielen. Fern hat genau dieselbe Kraft.
+  - **Konflikt:** Fern stellt sich in die Schultür und lässt Max nicht vorbei. Sie ringen – zum ersten Mal ist jemand
+    so stark wie er. **Steigerung:** Die Wände beben, Risse laufen über den Schulhof, keiner gewinnt – beide müssen
+    lachen. Dann donnert ein Stier aus Sturmwolken vom Himmel und stürmt auf die Stadt zu. Max allein: zu schwach.
+    Fern allein: zu schwach. Zusammen halten sie die Hörner – aber er drückt weiter.
+  - **Wendung + früher Hinweis:** Max lässt los und streichelt dem Wolkenstier ganz sanft die Nase – so, wie er jeden
+    Abend Seifenblasen fängt (Hinweis: In Szene 3 landet eine Seifenblase heil auf seinem Finger). Der Stier wird
+    ruhig und zerfällt in warmen Regen und einen Regenbogen. „The gods didn't make her to beat me. They made her so
+    I'd never be alone.“
+  - **Ende (Teil 2):** Max und Fern klatschen ab – der Boden bebt ein bisschen. Dann zeigt Fern zum Wald: Zwischen
+    den Bäumen steht ein Riese mit sieben leuchtenden Mänteln. → „PART 2 COMING SOON…“
+  - **Teil 2 (mitgeplant):** Der Wächter des Zedernwalds (im Epos Humbaba mit sieben Schreckens-Glanzen). Alle
+    erwarten einen Kampf. Max und Fern merken: Er schützt die Bäume vor dem neuen Sägewerk der Stadt. Die Freunde
+    helfen ihm, die Stadt pflanzt neue Bäume, der Wächter schenkt ihnen einen Zedernzweig. Kein Kampf, kein Tod (E:
+    im Epos wird Humbaba getötet).
+  - **Spektakel:** 1) Ringen in der Schultür: `anime_risse` ✅, `anime_druckwelle` ✅, `staubwolke` ✅, Kamera `wackeln`
+    ✅ (nur hier). 2) Der Wolkenstier stürmt über die Stadt (🆕 neue `atembild`-Form „stier“ oder 🆕 Wolken-Körper),
+    Licht `sturm` ✅, `anime_blitze` ✅, Kamera `frosch` ✅. 3) Der Stier wird Regen: `regen` ✅ → `regenbogen` ✅; im
+    Rückblick `blasen` ✅ (die Seifenblase auf dem Finger).
+  - **Länge · Hashtags:** 55–58 s (Teil 1) · #BlockyAnimation #AnimatedStory #Superpowers #Mythology
+  - **Besser als das Vorbild:** „In This World, Everyone Gets A RIVAL“ (Katalog, 196 Tsd.) verspricht Gegner für
+    alle. Bei uns ist einer zu stark und bekommt sein Gegenstück – aus dem Rivalen wird der beste Freund, und
+    gewonnen wird mit Sanftheit statt Kraft (fair vorbereitet mit der Seifenblase). Dazu die älteste Geschichte der
+    Welt.
+  - **Vorbilder geprüft:** siehe oben (darum der Hook „The gods made someone just to match me“ statt „Everyone
+    gets…“); Superstärke ist im Katalog stark (fair 2,28×), Freundschafts-Wendungen sind selten.
+  - **Orte/Bau:** Orte `schulhof` ✅, `wald` ✅, `stadt_luftbild` ✅; `bus` ✅; 🆕 Wolkenstier; Teil 2: 🆕 Wald-Riese mit
+    Lichtmänteln.
+
+- [ ] **82 · In This Town, Ideas Float Above Our Heads…** – Wendung · Stadt-Regel · westafrikanisch (Anansi) ·
+  Schulzeit
+  - **Hook (Satz 1, EN):** „In this town, ideas float above your head like bubbles.“ (10 Wörter), danach „And I can
+    catch them.“ – Bild: Klassenzimmer: über jedem Kopf schweben leuchtende Blasen, in einer steckt eine winzige
+    Rakete.
+  - **Welt-Regel:** Jede Idee schwebt als Blase über dem Kopf, bis man sie benutzt. Ama kann fremde Ideen fangen.
+  - **Hauptfigur:** Ama (11) · schwarzer Afro mit orangem Stirnband · dunkelbraune Augen · oranger Kapuzenpulli mit
+    Blitz, lila Hose, weiße Turnschuhe · ehrgeizig, schlau, will immer gewinnen · Ziel: der Erfinder-Preis der Stadt
+    · Angst: dass ihr selbst nie etwas einfällt · Geheimnis: Seit Wochen hatte sie keine einzige eigene Idee. Zweite
+    Figur: Kofi (6), ihr kleiner Bruder, Zahnlücke, gelbes T-Shirt. Bau: `alter` kind, `haut` sehr_dunkel, `haare`
+    afro (schwarz), `extras` stirnband (orange) + kapuzenpulli, `oberteil` orange, `motiv` blitz, `hose` lila; Kofi
+    `alter` kleinkind, `oberteil` gelb.
+  - **Gott/Legende:** Anansi und der Topf der Weisheit (Volksmärchen der Akan in Ghana, u. a. aufgeschrieben von R.
+    S. Rattray, 1930): Anansi – in den Geschichten mal Spinne, mal Mensch – sammelte alle Weisheit der Welt in einen
+    Topf und wollte ihn oben in einem Baum verstecken. Mit dem Topf vor dem Bauch kam er nicht hinauf – bis sein
+    kleiner Sohn sagte: „Bind ihn doch auf den Rücken.“ Da merkte Anansi, dass er nicht alle Weisheit hatte, und warf
+    den Topf hinunter; seitdem hat jeder ein bisschen davon. Ü: Topf, Sammeln, der kleine Sohn, Verteilen. E:
+    Ideen-Blasen, Ama, Erfinder-Preis, Anansi als kleine Spinne am Topf. Ampel 🟢 (Volksfigur; der Himmelsgott Nyame
+    kommt nicht vor). Design: kleine freundliche Klötzchen-Spinne mit Weste – keine Spider-Man-Netze, nicht wie
+    „Anansi Boys“, „American Gods“ oder die Bilderbücher von Gerald McDermott und Gail E. Haley.
+  - **Fähigkeit:** Regel: Ama fängt Ideen-Blasen mit Omas altem Tontopf vom Dachboden. Preis: Wem sie eine Idee
+    wegfängt, der vergisst sie – und eine gestohlene Idee funktioniert nicht (das weiß Ama noch nicht).
+  - **Konflikt:** Ama fängt für den Erfinder-Preis die Ideen der ganzen Klasse – dann die der ganzen Stadt.
+    **Steigerung:** Der Topf glüht, aber die Stadt wird grau: Die Bäckerin vergisst ihre Rezepte, die Band spielt nur
+    noch einen Ton, der Bürgermeister weiß nicht mehr, wie man eine Rede anfängt. Und Amas Erfindung? Klappt nicht –
+    die geklauten Ideen passen nicht zusammen.
+  - **Wendung + früher Hinweis:** Nur Kofis winzige Blase rutscht immer wieder aus dem Topf (Hinweis: Schon in Szene
+    2 hüpft eine kleine Blase von Kofi zurück). Ama fragt: „What's your idea?“ Kofi: „Why don't you just share them?“
+    – die einzige Idee, die man nicht fangen kann. Ama öffnet den Topf auf dem Marktplatz: Die Ideen regnen auf alle
+    zurück, jeder bekommt seine eigene und eine neue dazu. Auf dem Topfrand winkt eine kleine Spinne: „I tried that
+    once too.“
+  - **Ende (Wendung):** „The smartest thing I ever caught… was letting go.“ Schluss-Satz: „The Akan people of Ghana
+    tell this story about Anansi the spider. That's how wisdom got into the world.“
+  - **Spektakel:** 1) Ideen-Blasen über allen Köpfen (`blasen` ✅ + `leuchten` ✅; 🆕 kleine Bilder in den Blasen). 2)
+    Der Sog: Alle Blasen fliegen in den Topf, die Stadt wird grau (`magie` ✅ als Wirbel, 🆕 Tontopf; Grau als Ersatz
+    mit `zeitstopp` ✅ und `kuehl`). 3) Ideen-Regen auf dem Marktplatz: `funkeln` ✅, `konfetti` ✅, `goldstaub` ✅,
+    Licht zurück auf `goldene_stunde` ✅.
+  - **Länge · Hashtags:** 52–56 s · #BlockyAnimation #AnimatedStory #InThisTown #AfricanFolklore
+  - **Besser als das Vorbild:** „Etwas Inneres wird sichtbar“ zieht im Katalog stark („One Word Above Everyone's
+    Head“, 16 Mio.) – meist als Urteil über Menschen. Bei uns zeigen die Blasen etwas Schönes (Ideen), die Heldin
+    macht einen echten Fehler und repariert ihn selbst, und die Lösung kommt vom Kleinsten – wie im alten
+    Akan-Märchen.
+  - **Vorbilder geprüft:** Bilderbuch „Idea Jar“ (Adam Lehrhaupt: Ideen der Klasse in einem Glas werden lebendig) –
+    darum bei uns ein Topf statt Glas, keine Ideen-Figuren, die ganze Stadt; Katalog: nichts.
+  - **Orte/Bau:** Orte `klassenzimmer` ✅, `marktplatz` ✅, `kinderzimmer` ✅, `kueche` ✅; 🆕 Tontopf, 🆕 Spinne, 🆕 Bilder
+    in den Blasen.
+
+- [ ] **83 · When I Touch My Thumb, I Know Everything…** – Wendung (lustig) · Kraft mit Haken · irisch (Fionn) ·
+  Schulzeit
+  - **Hook (Satz 1, EN):** „When I touch my thumb to my lips, I know everything.“ (11 Wörter), danach „Long story. It
+    involves a salmon.“ – Bild: Maeve im Klassenzimmer, Daumen an den Lippen, über ihr leuchten Zahlen und Antworten
+    auf.
+  - **Welt-Regel:** Im Teich der Stadt lebt ein alter Lachs, der die Nüsse vom Baum der Weisheit gefressen hat. Wer
+    als Erster etwas von seiner Weisheit abbekommt, weiß alles.
+  - **Hauptfigur:** Maeve (11) · lange rote Haare, Sommersprossen · grüne Augen · gelber Pulli mit Punkten,
+    dunkelblauer Rock, weiße Strumpfhose, braune Schuhe · vorlaut, lustig, hilfsbereit · Ziel: einmal die Klügste
+    sein · Angst: dass alle sie wegen des Daumens auslachen · Geheimnis: Sie füttert jeden Morgen die Enten am Teich
+    – und der Lachs schaut ihr zu. Bau: `alter` kind, `haare` lang (#c0392b), `extras` sommersprossen, `oberteil`
+    gelb, `motiv` punkte, `unterteil` rock, `hose` dunkelblau, `beine` weiss, `schuhe` braun.
+  - **Gott/Legende:** Fionn mac Cumhaill und der Lachs des Wissens (irisch, „Die Jugendtaten des Fionn“, Text aus dem
+    12. Jh.): Ein Lachs fraß neun Haselnüsse der Weisheit; der Dichter Finnegas fischte sieben Jahre nach ihm. Der
+    junge Fionn verbrannte sich beim Braten den Daumen, steckte ihn in den Mund – und wusste alles. Danach musste er
+    nur an seinem Daumen kauen, um eine Antwort zu finden. Ü: Lachs, Haselnüsse, sieben Jahre, der Daumen. E: Maeve,
+    ein Wassertropfen statt Braten (kein Fisch wird gegessen), Herr Finnegan. Ampel 🟢. Design: eigene Figuren – kein
+    Kobold-, Kleeblatt- oder Klischee-Irland.
+  - **Fähigkeit:** Regel: Daumen an die Lippen – sie weiß die Antwort auf jede Frage. Preis: Sie muss es vor allen
+    tun (sie ist elf!), und die Antwort kommt laut heraus, auch wenn sie peinlich ist („Who ate the last cookie?“ –
+    „Dad.“).
+  - **Konflikt:** Erst Gags in der Schule (Mathe-Test, Hauptstädte). Dann will die ganze Stadt Antworten von ihr: Wo
+    ist mein Schlüssel? Wie gewinnen wir das Fußballspiel? **Steigerung:** Niemand denkt mehr selbst, vor Maeves Haus
+    steht eine Schlange bis zur Ecke. Und am Teich sitzt der alte Herr Finnegan, der sieben Jahre lang nach dem Lachs
+    gefischt hat – die Weisheit war für ihn gedacht. Er ist traurig, nicht böse.
+  - **Wendung + früher Hinweis:** Maeve fragt ihren Daumen: „How do I give it back?“ Antwort: „You can't. But the
+    salmon jumps for anyone who feeds the ducks.“ Hinweis vorher: In Szene 2 springt der Lachs genau, als Maeve die
+    Enten füttert; Herr Finnegan angelt nur und füttert nie. Maeve gibt ihm ihr Entenfutter. Er füttert die Enten,
+    der Lachs springt – ein Tropfen landet auf seinem Daumen.
+  - **Ende (Wendung):** Jetzt wissen zwei Leute alles. Schluss-Gag: Bei der Stadtversammlung halten beide
+    gleichzeitig den Daumen an die Lippen. „Now our town has two know-it-alls. And nobody loses their keys anymore.“
+  - **Spektakel:** 1) Der Lachs springt in einem goldenen Bogen aus dem Teich, Tropfen bleiben in der Luft stehen (🆕
+    Lachs-Körper; `spritzer_steht` ✅, `funkeln` ✅, Zeitlupe). 2) Wissens-Blitz: Daumen an die Lippen, `lichtblitz` ✅
+    + `leuchten` ✅, die Antwort schwebt als Schild im Bild (`schild` ✅; Untertitel dann aus). 3) Fragen-Sturm: Die
+    ganze Stadt drängt sich um Maeve (`menge` ✅, `passanten` ✅, Kamera `vogel` ✅, `anime_tempolinien` ✅).
+  - **Länge · Hashtags:** 48–52 s · #BlockyAnimation #AnimatedStory #IrishMythology #Superpowers
+  - **Besser als das Vorbild:** „Weiß alles“-Kräfte im Katalog sind meist Gedankenlesen mit Streit. Bei uns: eine 800
+    Jahre alte irische Sage als Ursprung, eine lustige, peinliche Regel und eine Wendung, die Freundlichkeit belohnt
+    (Enten füttern) statt Klugheit – fair vorbereitet.
+  - **Vorbilder geprüft:** Katalog: „Thumb WAR“ (1,4 Mio.) – anderes Thema; die Sage ist gemeinfrei.
+  - **Orte/Bau:** Orte `park` ✅ (Teich, `ente` ✅), `klassenzimmer` ✅, `marktplatz` ✅, `strasse_vorstadt` ✅; Herr
+    Finnegan `senior` ✅ mit 🆕 Angel; 🆕 Lachs. Fürs Drehbuch: Entenfutter, kein Brot.
+
+- [ ] **84 · In This World, There Are Ten Suns…** – Wendung · Welt-Regel · chinesisch (zehn Sonnen) · Sommer ideal,
+  geht immer
+  - **Hook (Satz 1, EN):** „In this world, there are ten suns.“ (7 Wörter), danach „They take turns.“ – Bild: ein
+    riesiger Baum am Meer; in seinen Ästen schlafen neun kleine leuchtende Würfel-Sonnen, eine steigt auf.
+  - **Welt-Regel:** Neun Sonnen schlafen im Riesenbaum am Meer, eine zieht jeden Tag über den Himmel. Ein Kind aus
+    der Stadt ist Sonnen-Hüterin und weckt jeden Morgen genau eine.
+  - **Hauptfigur:** June (12) · schwarzer Bob · dunkelbraune Augen · dicker roter Schal und Wollmütze – sogar im
+    Sommer –, hellgelbes T-Shirt, grüne Shorts · ruhig, verantwortungsvoll, friert immer · Ziel: ihren ersten Tag als
+    Sonnen-Hüterin gut machen · Angst: einen Fehler zu machen, den alle sehen · Geheimnis: Hitze tut ihr nichts – Eis
+    schmilzt nie in ihrer Hand. Bau: `alter` kind, `haut` hell, `haare` bob (schwarz), `extras` schal (rot) + muetze
+    (rot), `oberteil` gelb, `unterteil` shorts, `hose` gruen.
+  - **Gott/Legende:** Die zehn Sonnen aus alten chinesischen Texten: Im „Shanhaijing“ ruhen die Sonnen in einem
+    Riesenbaum (Fusang) im Osten – neun warten, eine zieht los. Im „Huainanzi“ (2. Jh. v. Chr.) erscheinen zur Zeit
+    des Kaisers Yao alle zehn zugleich, die Erde verbrennt fast, und der Bogenschütze Hou Yi schießt neun vom Himmel.
+    Ü: zehn Sonnen, Riesenbaum, alle zugleich, der Bogenschütze. E: June, ein Versteckspiel statt Pfeilen. Ampel 🟢.
+    Design: kleine Würfel-Sonnen mit freundlichen Gesichtern (in der Sage goldene Sonnenvögel) – nicht wie Figuren
+    aus Filmen oder Spielen.
+  - **Fähigkeit:** Regel: Hitze kann June nichts anhaben – nur sie kommt nah an die Sonnen. Preis: Ihr ist immer kalt
+    (Schal im Juli, Handschuhe am Strand), und alle betteln um ihr Eis, das nie schmilzt.
+  - **Konflikt:** Junes erster Morgen: Alle zehn Sonnen springen gleichzeitig aus dem Baum. Die ganze Stadt sieht
+    Junes Fehler – am Himmel. **Steigerung:** Die Stadt glüht: Eis tropft, der Brunnen dampft, die Straße flimmert,
+    alle verstecken sich drinnen. Der Bürgermeister holt den alten Bogen aus dem Rathaus: „Last time, the great
+    archer had to chase nine of them away.“ Alle rufen nach einem Bogenschützen.
+  - **Wendung + früher Hinweis:** June geht als Einzige durch die Hitze zum Baum und fragt: „Why?“ Die Sonnen:
+    „Waiting nine days is soooo boring!“ June hat eine Idee: Verstecken! Eine Sonne sucht am Himmel, die neun
+    verstecken sich in den Blättern, am Abend findet sie die anderen. Hinweis vorher: In Szene 2 spielt June mit
+    ihren kleinen Brüdern Verstecken – einer versteckt sich im Baum und leuchtet mit der Taschenlampe (dasselbe Bild
+    wie später).
+  - **Ende (Wendung):** Die neun Sonnen kichern und springen in den Baum, nur eine bleibt am Himmel. Der Bogen kommt
+    zurück an die Wand. „That's what a sunset is: the sun finding his brothers.“
+  - **Spektakel:** 1) Zehn Sonnen auf einmal (🆕 Würfel-Sonnen mit Gesicht, 🆕 mehrere Sonnen am Himmel), Licht `tag` ✅
+    überhell, `lichtblitz` ✅, `anime_tempolinien` ✅ beim Sprung. 2) Hitze-Chaos: `eis` ✅ tropft (🆕 Schmelzen),
+    `rauch` ✅ als Dampf über dem Brunnen (`marktplatz` ✅), 🆕 Hitzeflimmern. 3) Versteck-Finale: Licht
+    `sonnenuntergang` ✅, die Sonnen funkeln im Baum (`funkeln` ✅), warmes `fluch_bricht` ✅.
+  - **Länge · Hashtags:** 50–54 s · #BlockyAnimation #AnimatedStory #InThisWorld #ChineseMythology
+  - **Besser als das Vorbild:** In der Sage löst ein Pfeil das Problem, und Hitze-Regeln im Katalog sind meist
+    Gefahr. Bei uns löst ein Kind es mit einem Spiel, ohne dass jemand verletzt wird, und erklärt nebenbei den
+    Sonnenuntergang – Sagen-Gefühl mit eigenem Ende.
+  - **Vorbilder geprüft:** Bilderbücher erzählen die Sage nach, z. B. „Too Many Suns“ (Julie Lawson: die jüngste von
+    zehn Sonnen) – darum bei uns keine jüngste Sonne im Mittelpunkt, sondern das Versteckspiel als eigene Lösung;
+    Katalog: nichts.
+  - **Orte/Bau:** Orte `strand` ✅ (Meer; 🆕 Riesenbaum), `marktplatz` ✅, `park` ✅; `eis` ✅; 🆕 Sonnen, 🆕 Schmelzen, 🆕
+    Hitzeflimmern.
+
+- [ ] **85 · The Pond Kappa Has Never Lost at Sumo…** – Teil 2 · Wettkampf + Familien-Geheimnis · japanisch (Kappa) ·
+  Sommer ideal, geht immer
+  - **Hook (Satz 1, EN):** „In this town, a kappa lives in the pond.“ (9 Wörter), danach „It has never lost at sumo.
+    Not once in three hundred years.“ – Bild: ein grünes Wasser-Wesen mit Schildkrötenpanzer steigt aus dem
+    Parkteich, auf dem Kopf eine Schale voll glitzerndem Wasser.
+  - **Welt-Regel:** Jeden Sommer fordert der Kappa die Kinder zum Sumo heraus. Seine Kraft steckt im Wasser auf
+    seinem Kopf – verschüttet er es, ist er schwach. Und Kappas sind so höflich, dass sie jede Verbeugung erwidern.
+  - **Hauptfigur:** Sam (9) · Haare nie zu sehen – immer eine grüne Kappe · dunkle Augen · gelbes T-Shirt, blaue
+    Shorts, grüne Badeschlappen · klein, höflich (verbeugt sich vor allem, sogar vor dem Bus), liebt Gurken · Ziel:
+    einmal gegen den Kappa antreten · Angst: dass jemand ihm die Kappe abnimmt · Geheimnis: Unter der Kappe ist
+    etwas, das niemand sehen darf. Bau: `alter` kind, `haut` gebraeunt, `extras` kappe (gruen), `oberteil` gelb,
+    `unterteil` shorts, `hose` blau, `schuhe` gruen.
+  - **Gott/Legende:** Der Kappa aus japanischen Volkssagen: ein Wasser-Wesen mit einer Schale voll Wasser auf dem
+    Kopf (sara); verschüttet er sie, verliert er seine Kraft. Er liebt Gurken und Sumo – und weil er so höflich ist,
+    verbeugt er sich zurück, wenn man sich vor ihm verbeugt, und verschüttet dabei das Wasser. Ü: Schale,
+    Höflichkeit, Sumo, Gurken. E: der Parkteich, Sam, das Familien-Geheimnis. Ampel 🟢 (Volkswesen; als stolzer,
+    freundlicher Hüter gezeigt, nie gefährlich). Design: eigener Klötzchen-Kappa – nicht wie Pokémon-Figuren, „Kappa
+    no Coo“ oder Werbe-Maskottchen.
+  - **Fähigkeit:** Sams kleine Gabe: Nichts, was er trägt, verschüttet je. Regel: kein einziger Tropfen (Suppe auf
+    dem Skateboard, Limo im Handstand – Gags). Preis: Bei jedem Fest ist er das „Tablett-Kind“ und darf nie
+    mitspielen.
+  - **Konflikt:** Sam will endlich gegen den Kappa antreten – alle sagen, er ist zu klein. **Steigerung:** Die großen
+    Kinder versuchen alle denselben Trick: verbeugen, damit der Kappa sein Wasser verschüttet. Aber der Kappa hat
+    gelernt: Er verbeugt sich zurück und hält dabei eine Hand über die Schale. Einer nach dem anderen landet weich im
+    Sand. Dann ist Sam dran. Alle lachen.
+  - **Wendung + früher Hinweis:** Sam verbeugt sich tief, der Kappa auch – und Sams Kappe fällt herunter: Darunter
+    ist eine kleine Schale voll Wasser, und kein Tropfen fällt. Sam ist ein halber Kappa. Hinweise vorher: Er nimmt
+    die Kappe nie ab, sogar im Freibad nicht; er liebt Gurken; er verschüttet nie etwas. Der Kappa starrt ihn an:
+    „Grandson?“
+  - **Ende (Teil 2):** Das Duell endet unentschieden, weil sich beide nicht mehr aufhören zu verbeugen (Gag). Dann
+    sagt der Kappa leise: „Your grandmother left this pond fifty years ago.“ → „PART 2 COMING SOON…“
+  - **Teil 2 (mitgeplant):** Sam fragt Oma. Sie nimmt ihren Hut ab: darunter eine alte, trockene Schale. Sie ging vor
+    50 Jahren an Land, um Bäckerin zu werden, und traute sich nie zurück, weil sie dachte, ihr großer Bruder – der
+    Kappa – sei böse auf sie. Sam bringt die beiden am Teich zusammen (alle bleiben am Ufer). Ende: Sumo-Revanche der
+    Geschwister – Oma gewinnt, mit einer Gurke als Pokal.
+  - **Spektakel:** 1) Kappa-Stampfer: `anime_druckwelle` ✅ + `platsch` ✅ (Teichwasser spritzt), Kinder landen weich
+    im Sand (`staubwolke` ✅). 2) Die Verbeugung in Zeitlupe: Wasser kippt aus der Schale und bleibt in der Luft
+    stehen (`spritzer_steht` ✅), `weissblitz` ✅. 3) Sams Kappe fällt: die glitzernde Mini-Schale (`funkeln` ✅),
+    Kamera `schnell_ran` ✅, alle mit Ausdruck `baff` ✅.
+  - **Länge · Hashtags:** 50–55 s (Teil 1) · #BlockyAnimation #AnimatedStory #InThisTown #JapaneseFolklore
+  - **Besser als das Vorbild:** Kappa-Bücher erzählen den Verbeugungs-Trick oder eine Rettung mit Wasser. Bei uns
+    kennt der Kappa den Trick längst, und die Wendung ist ein Familien-Geheimnis mit drei fairen Hinweisen (Kappe,
+    Gurken, nie verschüttet) – das ruft nach Teil 2.
+  - **Vorbilder geprüft:** „Kai and the Kappas“ (Stefanie Gamarra: Verbeugung), „The Last Kappa of Old Japan“ (Sunny
+    Seki: ein Junge rettet einen Kappa mit Wasser, Freundschaft) – darum bei uns keine Wasser-Rettung; „Kappa no Coo“
+    (Film 2007, Freundschaft mit einem Kappa) – andere Handlung.
+  - **Orte/Bau:** Orte `park` ✅ (Teich, Sand am Spielplatz), `freibad` ✅ (Hinweis-Szene); Kappa = 🆕 Körper (Mensch
+    mit grüner `haut` #6fbf73 ✅ + 🆕 Panzer + 🆕 Schale); 🆕 Mini-Schale unter Sams Kappe.
+
+- [ ] **86 · At Sixteen, You Give Your Power Back…** – Wendung (gefühlvoll) · geerbte Kraft · eigene Götter
+  (Himmels-Zwölf) · immer
+  - **Hook (Satz 1, EN):** „At sixteen, every kid has to give their power back.“ (10 Wörter), danach „The gods only
+    lend them to us.“ – Bild: ein roter Brief mit goldenem Kronen-Siegel fällt in einem roten Lichtstrahl in Hazels
+    Garten.
+  - **Welt-Regel:** Jedes Baby bekommt von einem Gott eine Gabe geliehen. Am 16. Geburtstag fällt ein roter Brief mit
+    Kronen-Siegel vom Himmel: morgen Rückgabe am goldenen Tor.
+  - **Hauptfigur:** Hazel (16) · lange braune Haare im Seitenzopf · grüne Augen · grüne Latzhose, weißes Shirt mit
+    Blume, gelbe Gummistiefel · warmherzig, stur, Gärtnerin · Ziel: ihre Gabe behalten · Angst: ohne sie „niemand“ zu
+    sein · Geheimnis: hat heimlich einen kleinen Wald auf dem Schuldach wachsen lassen. Bau: `alter` teen, `haare`
+    seitenzopf (braun), `unterteil` latzhose, `hose` gruen, `oberteil` weiss, `motiv` blume, `schuhe` gelb.
+  - **Gott/Legende:** Eigene Götter, keine echte Religion: Der Zeitgärtner aus den Himmels-Zwölf
+    (`gehirn/kraefte-baukasten.md` §7) verleiht die Gabe; das Kronen-Siegel der Gekrönten ist unser Vorschaubild.
+    Bewusst eine Idee ohne alte Sage – als Test „bekannte Sage gegen eigene Götter“ (Mythen-Baukasten §5). Design:
+    Würfel-Riese aus leuchtenden, halb durchsichtigen Würfeln mit Gießkanne.
+  - **Fähigkeit:** Regel: Alles, was Hazel pflanzt, blüht über Nacht. Preis: Die Gabe ist nur geliehen – und wenn
+    Hazel wütend ist, wachsen Disteln statt Blumen (Gag).
+  - **Konflikt:** Der rote Brief fällt: Rückgabe morgen. Hazel will nicht. **Steigerung:** Sie versteckt sich und
+    pflanzt verzweifelt so viel wie möglich, damit etwas von ihr bleibt: Blumen auf Autos, ein Baum im Klassenzimmer,
+    Efeu über dem Rathaus. Mama sagt nur: „I gave mine back the day before you were born.“
+  - **Wendung + früher Hinweis:** Am goldenen Tor sieht Hazel, wohin die Gaben fliegen: zu den neuen Babys in
+    derselben Familie. Mamas Gabe ging an Hazel – und Hazels kleiner Bruder kommt nächste Woche. Hinweise vorher: In
+    Szene 2 baut Papa eine Wiege zusammen, Hazel ist zu beschäftigt, um hinzusehen; dazu Mamas Satz. Hazel gibt die
+    Gabe freiwillig – sie fliegt als grünes Licht nach Hause.
+  - **Ende (Wendung):** Eine Woche später greift das Baby nach Hazels Finger – und auf der Fensterbank geht eine
+    Blüte auf. „My power didn't end. It just got a little brother.“
+  - **Spektakel:** 1) Der rote Brief fällt im roten Lichtstrahl – das erste Bild ist unser Vorschaubild (🆕 Brief mit
+    Kronen-Siegel, 🆕 Lichtstrahl; `funkeln` ✅). 2) Über-Nacht-Wald: Bäume wachsen durchs Klassenzimmer, Blumen über
+    die Straße (🆕 Pflanzen wachsen lassen; `pflanze` ✅, `magie` ✅ in Grün, `goldstaub` ✅). 3) Rückgabe am goldenen
+    Würfel-Tor: Lichter steigen aus allen Händen (🆕 Portal-Ring, `anime_aura` ✅ grün, `fluch_bricht` ✅), ein grünes
+    Licht fliegt nach Hause.
+  - **Länge · Hashtags:** 52–56 s · #BlockyAnimation #AnimatedStory #Superpowers #Gods
+  - **Besser als das Vorbild:** „Mit 16 kriegt jeder eine Kraft“ ist ausgelutscht (38 Titel, Dezember-Median 1,1
+    Tsd.). Wir drehen es um: Mit 16 gibt man sie zurück – das gibt es im Katalog nicht. Dazu geerbte Kraft (fast
+    leeres Feld, Median 226 Tsd.) und unser Kronen-Brief als erstes Bild, passend zum Vorschaubild.
+  - **Vorbilder geprüft:** „Encanto“ (Disney: Gaben in einer Familie) – darum kein Zauberhaus, keine Tür-Zeremonie,
+    keine Kerze; Jugendbücher, in denen man mit 16 seine Magie verliert, gibt es – bei uns freiwillige Rückgabe an
+    das Geschwisterchen; Katalog: „Borrowed Stuff GROWS Until You Give It Back“ (74 Tsd.) – andere Regel.
+  - **Orte/Bau:** Orte `garten_haus` ✅, `klassenzimmer` ✅, `strasse_vorstadt` ✅, `kinderzimmer` ✅; `pflanze` ✅; 🆕
+    roter Brief, 🆕 Portal, 🆕 Wachsen, 🆕 Wiege, 🆕 Würfel-Gott.
+
+- [ ] **87 · I Was the Only One Who Could Talk to Bugs…** – Wendung · kleine Gabe wird Gegenmittel · aztekisch
+  (Quetzalcoatl) · Frühling/Sommer (Drachen steigen)
+  - **Hook (Satz 1, EN):** „I was the only one who could talk to bugs.“ (10 Wörter), danach „Great gift, right? Ants
+    have so many opinions.“ – Bild: Bea flüstert einer Ameise etwas zu – die Ameise salutiert.
+  - **Welt-Regel:** Auf dem Hügel über der Stadt liegt die riesige Wind-Muschel. Jeden Frühling muss jemand
+    hineinblasen – dann wacht der Wind auf und bleibt ein Jahr. Dieses Jahr ist die Muschel zugewachsen: kein
+    einziges Loch.
+  - **Hauptfigur:** Bea (10) · honigblonde Haare in zwei Knoten · braune Augen · gelb-schwarz gestreifter Pulli,
+    schwarze Hose, rote Turnschuhe · fröhlich, schräg, Tierfreundin · Ziel: dass ihre Gabe einmal ernst genommen wird
+    · Angst: ausgelacht zu werden · Geheimnis: Die Bienen im Schulgarten summen ihr etwas vor, wenn sie traurig ist.
+    Bau: `alter` kind, `haare` zwei_dutts (#e0b04a), `oberteil` gelb, `aermel` lang, `motiv` streifen (`motivfarbe`
+    schwarz), `hose` schwarz, `schuhe` rot.
+  - **Gott/Legende:** Aus einer aztekischen Erzählung (Leyenda de los Soles, aufgeschrieben 1558): Der Herr der
+    Unterwelt verlangte von der Federschlange Quetzalcoatl, auf einem Muschelhorn ohne Löcher zu blasen. Würmer
+    bohrten Löcher, Bienen summten hinein – und es klang. Quetzalcoatl ist auch der Windgott; sein Zeichen ist ein
+    Wind-Juwel aus Muschel. Ü: Muschel ohne Löcher, Würmer und Bienen als Helfer, Wind. E: Wind-Muschel über der
+    Stadt, Bea, ein alter Wind-Hüter statt der Unterwelt. Ampel 🟡 (Quetzalcoatl nur im Schluss-Satz, würdevoll; keine
+    Totenwelt, keine Opfer). Design: eigene Muschel und eigener Wind-Hüter – nicht wie „Maya and the Three“, „Smite“
+    oder „Coco“.
+  - **Fähigkeit:** Regel: Bea versteht alle Krabbeltiere, und sie hören auf sie. Preis: Sie reden ständig (Würmer
+    tratschen, Ameisen tragen höflich ihr Pausenbrot weg), und sie kann keiner Mücke etwas tun, weil die bettelt.
+  - **Konflikt:** Ohne Wind fallen die Drachen vom Himmel, die Windräder stehen, die Wolken bewegen sich nicht – kein
+    Regen für die Felder. **Steigerung:** Die Starken blasen, bis sie rot werden: nichts. Die Klugen wollen bohren:
+    Die Muschel ist zu hart. Der alte Wind-Hüter schüttelt den Kopf: „Only someone with very small friends can play
+    it.“ Alle schauen auf Bea – und lachen.
+  - **Wendung + früher Hinweis:** Bea bittet die Würmer, winzige Löcher zu bohren, und die Bienen, hineinzusummen
+    (Hinweis: In Szene 2 summen Bienen in Beas Brotdose, und die Dose „singt“ – die Klasse lacht). Die Muschel tönt,
+    ein tiefer Ton rollt über die Stadt, und der Wind wacht auf.
+  - **Ende (Wendung):** Hundert Drachen steigen gleichzeitig in den Himmel. „Small friends make the biggest sounds.“
+    Schluss-Gag: „Now the bees want a concert every Friday.“ Schluss-Satz: „Five hundred years ago, the Aztecs told a
+    story about a feathered serpent and a shell with no holes. He asked the bugs, too.“
+  - **Spektakel:** 1) Die Starken blasen mit roten Backen (`kraft_hauchen` ✅ + Ausdruck `hauchen_kraft` ✅) – nichts
+    passiert. 2) Krabbel-Armee: Würmer, Bienen und Ameisen strömen in die Muschel (🆕 Insekten-Schwarm; Ersatz
+    `goldstaub` ✅ dunkel getönt), 🆕 Riesenmuschel. 3) Der Ton: ein Schallring über die Stadt (`anime_druckwelle` ✅),
+    `wind` ✅, `noten` ✅, 🆕 Drachen (Kites) steigen.
+  - **Länge · Hashtags:** 50–54 s · #BlockyAnimation #AnimatedStory #AztecMythology #Superpowers
+  - **Besser als das Vorbild:** „Meine Kraft ist nutzlos“ ist als Titel verbrannt (fair 0,62×). Bei uns verrät der
+    Titel nichts davon, die Gabe ist von Anfang an lustig, und die Lösung kommt aus einer echten, fast 500 Jahre
+    alten Aufzeichnung – Teamwork mit den Kleinsten statt Kraft.
+  - **Vorbilder geprüft:** Katalog und 72-h-Liste: keine Insekten-Sprecherin, keine Muschel; die Erzählung ist
+    gemeinfrei.
+  - **Orte/Bau:** Orte `park` ✅ (🆕 Hügel mit Muschel), `marktplatz` ✅, `klassenzimmer` ✅; Wind-Hüter `senior` ✅; 🆕
+    Riesenmuschel, 🆕 Insekten, 🆕 Drachen (Kites).
+
+- [ ] **88 · Everyone Is Born With One Magic Feather…** – Wendung (gefühlvoll) · Welt-Regel · persisch (Simurgh) ·
+  immer
+  - **Hook (Satz 1, EN):** „Everyone in our town is born with one magic feather.“ (10 Wörter), danach „Blow it into
+    the wind, and the giant bird comes to help. Once.“ – Bild: eine goldene Feder schwebt über einer Wiege; draußen
+    über den Bergen kreist ein riesiger türkis-goldener Vogel.
+  - **Welt-Regel:** Der Riesenvogel schenkt jedem Baby eine Feder; einmal im Leben bringt sie Hilfe. Dreier-Liste:
+    „My brother used his to get his kite out of a tree. My best friend used hers to find her cat. I've saved mine for
+    twelve years.“
+  - **Hauptfigur:** Darya (12) · lange schwarze Wellen · bernsteinfarbene Augen · türkiser Mantel, weißes Shirt,
+    braune Stiefel, immer ihr Vogel-Buch unter dem Arm · vorsichtig, klug, Vogel-Fan · Ziel: ihre Feder für etwas
+    wirklich Großes aufheben · Angst: die Feder zu verschwenden · Geheimnis: zählt jedes Jahr heimlich die Federn des
+    Vogels – es werden weniger. Bau: `alter` kind, `haut` gebraeunt, `haare` wellen (schwarz), `extras` mantel
+    (tuerkis), `oberteil` weiss, `hose` dunkelbraun, `schuhe` braun; Requisit `buch` ✅.
+  - **Gott/Legende:** Der Simurgh aus dem persischen Schahname (Ferdowsi, um 1010): ein weiser Riesenvogel im
+    Alborz-Gebirge. Wer eine seiner Federn verbrennt, ruft ihn herbei, und mit seinen Federn heilt er, etwa den
+    Helden Rostam und sein Pferd Rakhsch. Ü: Feder als Ruf, Hilfe, Heilen. E: Feder in den Wind pusten statt
+    verbrennen (kein Feuer zum Nachmachen), die Drachenschnüre, die Kinder helfen dem Vogel. Ampel 🟢 (Sagenvogel aus
+    dem Nationalepos, würdevoll). Design: eigener türkis-goldener Klötzchen-Vogel; alte Buchmalereien nur als Gefühl.
+  - **Fähigkeit:** Die Feder. Regel: einmal pusten – der Vogel kommt und hilft. Preis: nur ein einziges Mal im Leben,
+    danach zerfällt die Feder zu Goldstaub.
+  - **Konflikt:** Seit Wochen kommt der Vogel nicht mehr. Kinder pusten ihre Federn – nichts. Darya hat als Einzige
+    noch eine, und alle wollen, dass sie sie benutzt. **Steigerung:** Darya benutzt sie nicht. Sie folgt den Notizen
+    in ihrem Vogel-Buch zur Bergwiese am Waldrand. Dort liegt der Riesenvogel, eingewickelt in Hunderte
+    Drachenschnüre, Hundeleinen und Schals.
+  - **Wendung + früher Hinweis:** Von jeder Rettung blieb ein Stück an seinen Krallen hängen – jetzt kann er nicht
+    mehr fliegen. Hinweis vorher: In Szene 2 fliegt der Vogel mit dem geretteten Drachen davon, die Schnur noch an
+    der Kralle, und Darya notiert es in ihr Buch. Darya pustet ihre Feder nicht – sie fängt an, die Knoten zu lösen.
+    Die anderen Kinder kommen nach, jedes löst „seine“ Schnur.
+  - **Ende (Wendung):** Bei Sonnenaufgang breitet der Vogel die Flügel aus, kreist über der Stadt, und eine neue
+    Feder schwebt in Daryas Hände. „For once, we helped her.“ Schluss-Satz: „I still have two feathers. I don't think
+    I'll need them.“
+  - **Spektakel:** 1) Der Riesenvogel über den Bergen, die Feder glüht (🆕 Riesenvogel; `wind` ✅, `leuchten` ✅, Kamera
+    `frosch` ✅). 2) Knoten lösen im Morgenlicht: Kinder ziehen an den Schnüren (`leine` ✅ als einzelne Schnur, 🆕
+    Schnur-Netz), `goldstaub` ✅, Licht `morgen` ✅. 3) Der Start: Der Vogel hebt ab, Federn regnen über die Stadt (🆕
+    Feder-Teilchen oder `funkeln` ✅), Kamera `kran_hoch` ✅, Licht `goldene_stunde` ✅.
+  - **Länge · Hashtags:** 50–55 s · #BlockyAnimation #AnimatedStory #PersianMythology #Legends
+  - **Besser als das Vorbild:** Schutzgeist- und Begleiter-Geschichten im Katalog (482 Tsd., 7 Mio.) zeigen, was das
+    Wesen für uns tut. Bei uns dreht es sich um: Die Kinder retten ihren Helfer, und die Wendung steckt schon im
+    zweiten Bild (die Schnur an der Kralle).
+  - **Vorbilder geprüft:** „The Feather“ (Margaret Wild: ein Dorf und eine riesige Feder) – andere Handlung; Katalog:
+    nichts.
+  - **Orte/Bau:** Orte `wald` ✅ (Bergwiese), `anime_steinbruch` ✅ als Felsen-Kulisse, `marktplatz` ✅, `park` ✅;
+    `buch` ✅, `leine` ✅; 🆕 Riesenvogel, 🆕 Federn, 🆕 Drachen (Kites).
+
+- [ ] **89 · Every Night, the Sun Needs a Kid on Its Boat…** – Teil 2 · Mut-Abenteuer · Grusel light · ägyptisch (Ra)
+  · immer
+  - **Hook (Satz 1, EN):** „In this world, the sun sails under the earth every night.“ (11 Wörter), danach „And every
+    night, it needs one kid to hold the lantern.“ – Bild: eine goldene Barke mit der Sonnenscheibe gleitet am
+    Horizont in ein dunkles Tor.
+  - **Welt-Regel:** Die Sonne fährt nachts in einer Barke über einen schwarzen Fluss unter der Welt – zwölf Tore,
+    eins für jede Stunde. Vorne hält ein Kind die Laterne. Im Dunkeln wartet eine Riesenschlange.
+  - **Hauptfigur:** Theo (9) · braune Locken · blaue Augen · roter Schlafanzug-Pulli mit Sternen, blaue Hose, graue
+    Hausschuhe · liebt Sterne, hat Angst im Dunkeln · Ziel: einmal mutig sein · Angst: Dunkelheit · Geheimnis:
+    schläft jede Nacht mit einem Sternen-Nachtlicht und Omas Summ-Lied. Bau: `alter` kind, `haare` locken (braun),
+    `oberteil` rot, `aermel` lang, `motiv` stern, `hose` blau, `schuhe` grau.
+  - **Gott/Legende:** Die Nachtfahrt des Sonnengottes Ra (altägyptische Unterwelt-Bücher wie das „Amduat“ in
+    Königsgräbern, ab etwa 1500 v. Chr.): Die Sonnenbarke fährt durch die zwölf Stunden der Nacht; die Riesenschlange
+    Apep will sie aufhalten – in der siebten Stunde, so zeigen es die Bilder, verschluckt sie dafür den Wasserweg; am
+    Morgen geht die Sonne trotzdem auf. Ü: Barke, zwölf Stunden, Apep, das fehlende Wasser, der Sonnenaufgang. E:
+    Theo, die Laterne, das Summ-Lied. Ampel 🟡 (Ra würdevoll als Licht und Falken-Kapitän; Apep als Dunkelheit, kein
+    Blut). Design: keine echten Hieroglyphen als Deko; nicht wie „Gods of Egypt“, „Moon Knight“, „The Mummy“ oder
+    „Assassin's Creed“.
+  - **Fähigkeit:** Die Laterne. Regel: Sie leuchtet so hell, wie du mutig bist. Preis: Hast du Angst, flackert sie –
+    geht sie aus, bleibt die Barke stehen.
+  - **Konflikt:** Theo, der Angst im Dunkeln hat, wird ausgerechnet heute als Laternen-Kind gerufen. **Steigerung:**
+    Tor 1 bis 6: Theo zittert, die Laterne flackert, aber sie schaffen es. Tor 7: Der Fluss ist weg, die Barke sitzt
+    auf Sand, zwei riesige gelbe Augen öffnen sich im Dunkeln. Die Laterne geht fast aus.
+  - **Wendung + früher Hinweis:** Theo summt Omas Lied – wie jede Nacht zu Hause (Hinweis: In Szene 2 summt Oma es
+    ihm am Steg vor, und die Laterne in seiner Hand wird hell). Die Laterne strahlt, die Schlange blinzelt und weicht
+    zurück, das Wasser rauscht zurück in den Fluss. „Brave doesn't mean not scared. It means humming anyway.“
+  - **Ende (Teil 2):** Sonnenaufgang wie eine Explosion, Theo steht strahlend am Bug; zu Hause zwinkert ihm die
+    Morgensonne zu. Dann, im Kinderzimmer: Unter seinem Bett blinzeln zwei kleine gelbe Augen – eine Schlange, so
+    klein wie ein Schal: „Can I stay? I'm scared of the dark.“ → „PART 2 COMING SOON…“
+  - **Teil 2 (mitgeplant):** Die kleine Schatten-Schlange (eigene Figur, nicht Apep) hat Angst vor der Dunkelheit, in
+    der sie lebt. Theo bringt ihr Omas Lied bei; nachts summen sie zusammen, und die Schlange wird sein
+    Nachtlicht-Freund. In der nächsten Nacht fährt sie auf der Barke mit – als erste Schlange, die der Sonne hilft
+    (E). Pointe: „Even the dark gets scared sometimes.“
+  - **Spektakel:** 1) Die goldene Barke gleitet durch zwölf Tore auf schwarzem Fluss (🆕 Barke, 🆕 Tore, 🆕 Fluss unter
+    der Welt; `goldstaub` ✅, `leuchten` ✅ an der Laterne, `countdown` ✅ als Stunden 12 → 1). 2) Tor 7: Riesenaugen im
+    Dunkeln, das Wasser verschwindet, die Barke sitzt auf Sand (🆕 Schlangen-Augen, Licht `nacht` ✅, Kamera
+    `ranfahren` ✅). 3) Summen → Laterne strahlt → Sonnenaufgang: `noten` ✅, `lichtblitz` ✅, `weissblitz` ✅, Licht
+    `morgen` ✅.
+  - **Länge · Hashtags:** 55–58 s (Teil 1) · #BlockyAnimation #AnimatedStory #EgyptianMythology #Legends
+  - **Besser als das Vorbild:** Laternen-Geschichten im Katalog sind meist Grusel („Never Let The Lantern Go Out“).
+    Bei uns: die echte ägyptische Nachtfahrt mit zwölf Stunden als Zähler, ein ängstliches Kind als Held, und Mut
+    wird durch ein Summen sichtbar – kribbelig, aber hell.
+  - **Vorbilder geprüft:** „The Longest Night in Egypt“ (David Anthony Durham, 2023: ein Junge fährt mit der
+    Nachtbarke in die Unterwelt) – Kinderbuch mit anderer Handlung; bei uns Laterne, Summ-Lied, Stunden-Zähler.
+    Katalog: Laternen-Regeln ohne Ägypten.
+  - **Orte/Bau:** Viel Neues: 🆕 Barke, 🆕 Fluss unter der Welt, 🆕 Tore, 🆕 Schlange; vorhanden: `kinderzimmer` ✅,
+    `strand` ✅ (Steg), Licht `nacht`/`morgen` ✅. Erst nach der Götter-Bau-Liste.
+
+- [ ] **90 · The Giant With 100 Eyes Never Sleeps…** – Wendung (warm) · kleine Gabe wird Gegenmittel · griechisch
+  (Argos) · Abend-Stimmung, immer
+  - **Hook (Satz 1, EN):** „Our town's watchman is a giant with a hundred eyes.“ (10 Wörter), danach „He has never
+    closed all of them at once.“ – Bild: Nacht: Am Stadtrand steht ein Riese wie ein moosiger Turm mit hundert warm
+    leuchtenden runden Fenstern – seinen Augen.
+  - **Welt-Regel:** Seit tausend Jahren wacht der Riese über die Stadt. Immer schlafen nur zwei Augen, die anderen
+    passen auf. Er ist so müde, dass er schwankt.
+  - **Hauptfigur:** Ben (9) · hellbrauner Topfschnitt, runde Brille · braune Augen · beige Weste über weißem Hemd,
+    braune Cordhose, graue Schuhe · freundlich, erzählt gern und lang · Ziel: dass ihm einmal jemand bis zum Ende
+    zuhört · Angst: allein zu sein · Geheimnis: Seine Geschichten sind so langweilig, dass jeder einschläft – sogar
+    die Lehrerin, sogar der Hamster. Bau: `alter` kind, `haare` topfschnitt (hellbraun), `extras` brille, `oberteil`
+    beige, `motiv` weste, `hose` braun, `schuhe` grau.
+  - **Gott/Legende:** Argos mit den hundert Augen (griechische Sage; hundert Augen bei Ovid, Metamorphosen 1, um 8 n.
+    Chr.): ein Wächter, der nie ganz schlief – nur einige Augen ruhten, die anderen wachten. Ü: hundert Augen, nie
+    alle zugleich zu. E: ein freundlicher Stadt-Wächter, Ben, die Gute-Nacht-Geschichte. Ampel 🟢 (Riese, kein Gott).
+    Design: Turm-Riese mit runden Fenster-Augen, die warm leuchten – nicht gruselig, keine Augen am ganzen Körper.
+  - **Fähigkeit:** Bens Gabe. Regel: Erzählt er eine wahre Geschichte über seinen Tag, schläft jeder ein, der zuhört.
+    Preis: Niemand will ihm zuhören, und er hat kaum Freunde.
+  - **Konflikt:** Der Riese schwankt immer mehr – einmal kippt er fast auf den Bahnhof. **Steigerung:** Die Stadt
+    probiert alles: Schlaflieder, eine Badewanne voll warmer Milch, Schäfchen zählen (die Schafe schlafen ein, der
+    Riese nicht). Nichts hilft, der Riese stöhnt vor Müdigkeit.
+  - **Wendung + früher Hinweis:** Ben stellt sich vor den Riesen: „Today, I ate toast. Then I ate more toast.“ Ein
+    Auge nach dem anderen fällt zu – 100, 99, 98… Hinweis vorher: In Szene 2 schlafen bei genau dieser
+    Toast-Geschichte die ganze Klasse und der Hamster ein. Das hundertste Auge zwinkert noch einmal – dann schläft
+    der Riese zum ersten Mal seit tausend Jahren.
+  - **Ende (Wendung):** Die Stadt schleicht auf Zehenspitzen; die Kinder halten mit ihren Eltern und Taschenlampen
+    Wache – für ihn. „For one night, we watched over him.“ Schluss-Gag: Am Morgen will der Riese die Toast-Geschichte
+    noch einmal hören. „He's my biggest fan.“
+  - **Spektakel:** 1) Der Turm-Riese mit hundert leuchtenden Augen in der Nacht (🆕 Riese mit Fenster-Augen; Licht
+    `nacht` ✅, Kamera `frosch` ✅). 2) Er kippt fast auf den Bahnhof (`bahnsteig` ✅): Kamera `wackeln` ✅, `staubwolke`
+    ✅, alle mit Ausdruck `panik` ✅. 3) Hundert Augen gehen nacheinander aus: `countdown` ✅ 100 → 0 über dem Riesen
+    (Takt immer schneller), die Lichter erlöschen (🆕), `sterne` ✅, Zeitlupe beim letzten Zwinkern.
+  - **Länge · Hashtags:** 50–54 s · #BlockyAnimation #AnimatedStory #GreekMythology #Superpowers
+  - **Besser als das Vorbild:** „Nutzlose Kraft“-Titel sind verbrannt – bei uns steht die Gabe nicht im Titel, und
+    sie wird zum Gegenmittel (fair vorbereitet in Szene 2). Dazu ein eingebauter Zähler (100 Augen), der bis zur
+    Pointe trägt, und ein Ende mit Herz statt Sieg.
+  - **Vorbilder geprüft:** Websuche: kein Buch mit hundertäugigem Riesen und langweiligen Geschichten; Katalog:
+    nichts.
+  - **Orte/Bau:** Orte `strasse_vorstadt` ✅ (Nacht), `bahnsteig` ✅, `klassenzimmer` ✅; `hamster` ✅; 🆕 Turm-Riese mit
+    Fenster-Augen, 🆕 Badewanne, 🆕 Schafe (oder weglassen).
+
+- [ ] **91 · In This World, Every Kid Is Born With a Song…** – Wendung (warm) · leise schlägt laut · finnisch
+  (Kalevala) · Winter ideal
+  - **Hook (Satz 1, EN):** „Everyone is born with one magic song.“ (7 Wörter), danach „Mine is so quiet, nobody has
+    ever heard it.“ – Bild: ein Junge singt, und ein Schneemann baut sich von selbst; eine Bäckerin singt, und das
+    Brot geht im Ofen auf.
+  - **Welt-Regel:** Jedes Lied kann eine Sache (Türen öffnen, Brot backen, Schnee schippen). Das Lichter-Lied lässt
+    im Winter alle Laternen der Stadt leuchten. Nur der uralte Riese unter dem Hügel kennt alle Lieder ganz – und er
+    schläft.
+  - **Hauptfigur:** Lumi (10) · weißblonde Zöpfe · hellblaue Augen · roter Strickpulli mit Stern, dunkelblaue Hose,
+    weiße Bommelmütze · schüchtern, aufmerksam, flüstert · Ziel: dass einmal jemand ihr Lied hört · Angst: vor vielen
+    Leuten zu singen · Geheimnis: Wenn sie flüsternd singt, schläft ihr kleiner Bruder sofort ein, und die Katze
+    kommt angelaufen. Bau: `alter` kind, `haare` zoepfe (#f3ead0), `extras` muetze (weiss), `oberteil` rot, `aermel`
+    lang, `motiv` stern, `hose` dunkelblau.
+  - **Gott/Legende:** Aus dem finnischen Epos „Kalevala“ (von Elias Lönnrot aus alten Liedern zusammengestellt,
+    1835/1849): Der Sänger Väinämöinen singt Dinge herbei. Um ein Boot fertig zu bauen, fehlen ihm drei Zauberworte;
+    er sucht den uralten Riesen Antero Vipunen, auf dem schon Bäume wachsen und der alle Lieder kennt. Ü:
+    Zauberlieder, drei fehlende Worte, schlafender Riese mit Bäumen. E: Lumi weckt ihn sanft (in der Sage mit Gewalt
+    – dann verschluckt der Riese Väinämöinen; nicht bei uns), das Lichterfest. Ampel 🟢. Design: Hügel-Riese mit
+    Birken auf den Schultern, eigene Form.
+  - **Fähigkeit:** Lumis Lied. Regel: Es wirkt nur geflüstert und weckt oder beruhigt alles, was schläft oder Angst
+    hat. Preis: Niemand hört es je – Lumi glaubt, sie hat gar kein richtiges Lied.
+  - **Konflikt:** Vor dem Lichterfest merkt die Stadt: Vom Lichter-Lied fehlen die letzten drei Worte. Keine Laterne
+    geht an, die längste Nacht bleibt schwarz. **Steigerung:** Nur der Riese unter dem Hügel kennt die Worte. Der
+    Bürgermeister singt laut: Der Hügel grummelt, Schnee rutscht. Der ganze Chor singt lauter: Die Erde bebt, die
+    Birken auf dem Hügel schwanken, der Riese brummt böse im Schlaf.
+  - **Wendung + früher Hinweis:** Lumi kniet sich ans Ohr des Hügels und singt flüsternd (Hinweis: In Szene 2 lässt
+    ihr Flüsterlied den kleinen Bruder einschlafen, und die Katze kommt). Der Riese öffnet sanft die Augen: „Finally,
+    someone who doesn't shout.“ Er singt die drei fehlenden Worte.
+  - **Ende (Wendung):** Alle Laternen gehen gleichzeitig an, ein Polarlicht zieht über die Stadt. „The quietest song
+    woke the oldest giant.“ Der Riese flüstert zurück: „Sing me back to sleep?“ Lumi nickt.
+  - **Spektakel:** 1) Lieder-Magie im Alltag: Ein Schneemann baut sich (`atembild` ✅ Form `schneemann`), Brot geht
+    auf (`magie` ✅), `noten` ✅. 2) Der Hügel-Riese grummelt: Die Erde bebt, Birken wackeln, Schnee rutscht (🆕 Riese
+    als Hügel mit Gesicht; Kamera `wackeln` ✅, `staubwolke` ✅ in Weiß, `schnee` ✅). 3) Die drei Worte: Alle Laternen
+    gehen an (`lichtblitz` ✅, `funkeln` ✅, Licht `nacht` ✅), 🆕 Polarlicht.
+  - **Länge · Hashtags:** 52–56 s · #BlockyAnimation #AnimatedStory #InThisWorld #FinnishMythology
+  - **Besser als das Vorbild:** Gesangs-Kräfte im Katalog sind laut oder gefährlich („In a world where singing is
+    used to kill“, 7,2 Mio.) – nichts für Kinder. Bei uns gewinnt das leiseste Kind, die Welt-Regel kommt aus einem
+    echten Epos, und der Riese wird geweckt statt bekämpft.
+  - **Vorbilder geprüft:** Katalog siehe oben; Websuche: keine Geschichte mit Flüsterlied und schlafendem Riesen
+    gefunden.
+  - **Orte/Bau:** Orte `strasse_vorstadt` ✅ (Schnee, Nacht), `marktplatz` ✅, `wald` ✅, `kinderzimmer` ✅; `katze` ✅; 🆕
+    Hügel-Riese, 🆕 Polarlicht.
+
+- [ ] **92 · Jump the Waterfall, Become a Dragon…** – Wendung (gefühlvoll) · Tier + Verwandlung · chinesisch
+  (Drachentor) · Frühling ideal, geht immer
+  - **Hook (Satz 1, EN):** „In this town, any fish that jumps the waterfall becomes a dragon.“ (12 Wörter), danach
+    „My goldfish, Pip, has been training all year.“ – Bild: ein Wasserfall mit einem roten Tor oben; ein Karpfen
+    springt, wird in der Luft golden und fliegt als Drache davon.
+  - **Welt-Regel:** Einmal im Jahr versuchen alle Fische den Sprung über das Drachentor. Wer es schafft, wird ein
+    Drache und bringt Regen – kann aber nie wieder ein Fisch sein.
+  - **Hauptfigur:** Leo (8) · schwarze Stachelhaare · dunkelbraune Augen · roter Kapuzenpulli mit Stern, blaue
+    Shorts, gelbe Gummistiefel · lauter, begeisterter Trainer · Ziel: dass Pip ein Drache wird · Angst: dass Pip ihn
+    dann verlässt · Geheimnis: Er wünscht es sich mehr als Pip. Bau: `alter` kind, `haare` stachel (schwarz),
+    `extras` kapuzenpulli, `oberteil` rot, `motiv` stern, `unterteil` shorts, `hose` blau, `schuhe` gelb.
+  - **Gott/Legende:** Das Drachentor (Longmen) aus chinesischen Sagen: Ein Karpfen, der den Wasserfall am Drachentor
+    des Gelben Flusses hinaufspringt, wird zum Drachen – bis heute ein Bild für Fleiß und Durchhalten. In der
+    chinesischen Überlieferung bringen Drachen den Regen. Ü: Sprung, Verwandlung, Regen-Drachen. E: der Goldfisch
+    Pip, Leo, die trockene Stadt. Ampel 🟢. Design: eigener eckiger Klötzchen-Drache – nicht wie Drachen aus „Mulan“,
+    „Chihiros Reise“, „Kung Fu Panda“ oder „Raya“.
+  - **Fähigkeit:** Die Drachentor-Regel. Regel: Wer den Sprung schafft, wird ein Drache. Preis: nie wieder Fisch – er
+    muss in den Himmel. Pip springt höher als jeder Goldfisch (Training im Garten-Planschbecken – Gags).
+  - **Konflikt:** Die Stadt ist ausgetrocknet: der Brunnen leer, die Blumen welk. Am Tag des Drachentors springen die
+    großen Karpfen – und scheitern. **Steigerung:** Pip, der Kleinste, springt dreimal und fällt dreimal zurück. Leo
+    merkt, dass er Pip nicht verlieren will, und flüstert: „You don't have to.“
+  - **Wendung + früher Hinweis:** Pip springt trotzdem – nicht für sich, sondern für Leos welke Sonnenblumen
+    (Hinweis: In Szene 2 schaut Pip jeden Tag aus dem Aquarium auf die vertrockneten Blumen, und Oma sagt: „Only a
+    dragon can bring the rain.“). Er schafft es, wird ein kleiner goldener Drache und fliegt in die Wolken.
+  - **Ende (Wendung):** Es regnet zum ersten Mal seit Monaten. Leo steht im Regen und lacht und weint zugleich.
+    „Every time it rains, I know he's saying hi.“ Schlussbild: Ein winziger goldener Drache malt einen Regenbogen
+    über Leos Haus.
+  - **Spektakel:** 1) Der Wasserfall mit dem Drachentor, springende Fische in Zeitlupe (🆕 Wasserfall, 🆕 rotes Tor, 🆕
+    Fisch-Körper; `spritzer_steht` ✅). 2) Pips Verwandlung in der Luft: goldener Lichtwirbel (`magie` ✅ in Gold,
+    `lichtblitz` ✅, `weissblitz` ✅; 🆕 Drachen-Körper). 3) Der erste Regen: Licht `sturm` ✅ → `tag` ✅, `regen` ✅,
+    `regenbogen` ✅, die Blumen richten sich auf (🆕).
+  - **Länge · Hashtags:** 50–55 s · #BlockyAnimation #AnimatedStory #InThisTown #ChineseMythology
+  - **Besser als das Vorbild:** Drachentor-Bücher erzählen den Sprung als Fleiß-Geschichte eines Fisches. Bei uns
+    kommt ein Kind dazu, das loslassen muss – mit echtem Preis (nie wieder Fisch), fairem Hinweis (die welken Blumen)
+    und einem Ende, bei dem Familien beim nächsten Regen daran denken.
+  - **Vorbilder geprüft:** Bilderbücher zur Sage („The Koi That Jumped Over the Dragon Gate“, „Good Jump, Little
+    Carp“) – nur die Sage ist gleich; „Ponyo“ (Goldfisch-Mädchen) – andere Geschichte; Katalog: „Never Keep a
+    Goldfish in a Bowl“ (Tierschutz) – darum bei uns ein großes Aquarium, kein Glas.
+  - **Orte/Bau:** Orte `garten_haus` ✅, `wohnzimmer` ✅ (🆕 Aquarium), `park` ✅; 🆕 Wasserfall, 🆕 Fisch, 🆕 Drache.
+
+**Quellen der Faktenprüfung (Websuche 23.12.2026, nur Suchergebnisse und Textseiten):** Plutarch, Über Isis und Osiris 12 ([Perseus](https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0007.tlg089.perseus-eng3:12/text)) · Homerischer Hymnus an Hermes ([theoi](https://ftp.theoi.com/Text/HomericHymns2.html)) · Amduat, 7. Stunde ([Royal Collection Trust](https://www.rct.uk/collection/1145260/section-of-the-papyrus-belonging-to-nesmin-with-the-seventh-hour-of-the-amduat)) · Kappa ([World History Encyclopedia](https://www.worldhistory.org/Kappa/)) · Tsukumogami ([Nationalbibliothek Japan](https://www.ndl.go.jp/en/imagebank/theme/tsukumogami)) · Drachentor ([Wikipedia](https://en.wikipedia.org/wiki/Longmen_(mythology))) · Argos ([theoi](https://www.theoi.com/Gigante/GiganteArgosPanoptes.html)) · Antero Vipunen ([Wikipedia](https://en.wikipedia.org/wiki/Antero_Vipunen)) · Lachs des Wissens ([Wikipedia](https://en.wikipedia.org/wiki/Salmon_of_Knowledge)) · Anansi und die Weisheit ([African Guide](https://pressbooks.pub/africanguide/chapter/2-wisdom-and-the-human-race/)) · Zehn Sonnen ([Wikipedia: Fusang](https://en.wikipedia.org/wiki/Fusang)) · Grímnismál 20 ([Study Guide](https://germanicmythology.com/PoeticEdda/GRM20.html)). Die übrigen Sagen (Útgarða-Loki, Gleipnir, Atlas, Koschei, Gilgamesch, Quetzalcoatl, Simurgh) stehen mit Quellen im Mythen-Baukasten. Ähnliche Werke: [In a Jar](https://bookshop.org/p/books/in-a-jar-deborah-marcero/06c708ac74301012) · [Moongame](https://www.simonandschuster.co.uk/books/Moongame/Frank-Asch/Moonbear/9781442494084) · [Moonday](https://bookshop.org/p/books/moonday-adam-rex/f669fcbf1010459e) · [Too Many Suns](https://www.thriftbooks.com/w/too-many-suns_julie-lawson/2361998) · [Idea Jar](https://www.simonandschuster.ca/books/Idea-Jar/Adam-Lehrhaupt/9781481451673) · [Kai and the Kappas](https://www.kirkusreviews.com/book-reviews/stefanie-gamarra/kai-and-the-kappas) · [The Last Kappa of Old Japan](https://www.kirkusreviews.com/book-reviews/sunny-seki/the-last-kappa-of-old-japan) · [The Heart and the Bottle](https://www.kirkusreviews.com/book-reviews/oliver-jeffers/the-heart-and-the-bottle/) · [The Longest Night in Egypt](https://africaaccessreview.org/2023/11/the-longest-night-in-egypt/) · [The Feather](https://readingaustralia.com.au/books/the-feather/) · [The Koi That Jumped Over the Dragon Gate](https://bookscloud.io/products/the-koi-that-jumped-over-the-dragon-gate-paperback). Protokoll und Abgleich-Skript: `/tmp/claude-0/s/640443428508/scratchpad/recherche_neu/ideen73_check/`.
+
 ## Die 30 Ideen
 
 - [x] **01 · Schau dieses Geschenk nicht zu lange an** – Wendung · Stadt-Regel · nur 20.–24.12. → 011
