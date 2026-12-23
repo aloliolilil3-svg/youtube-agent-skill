@@ -1488,6 +1488,8 @@ class EnglishSentenceTest(unittest.TestCase):
             self.assertIsNone(tts.original_satzzahl({}, tmp / "x.json"))
         for path in EN_STORIES:  # die echten Übersetzungen haben so viele Sätze wie ihr Original
             story = json.loads(path.read_text(encoding="utf-8"))
+            if "original" not in story:
+                continue  # gleich auf Englisch geschrieben (081, 013 Teil 2/3) – es gibt kein Original zum Vergleichen
             with self.subTest(story=path.name):
                 count, original = tts.original_satzzahl(story, path)
                 self.assertEqual(count, len(tts.split_sentences(story["text"])), original)

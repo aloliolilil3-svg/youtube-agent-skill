@@ -20,5 +20,6 @@
   "naechster": "studio/stories/en/081-gods-made-my-match-2.json",
   "paket": "studio/pakete/081-gods-made-my-match/paket.md"
  },
- "varianten": "G4 H-G A1 E3 F-Max T6 B1 S2 S3 X1"
+ "varianten": "G4 H-G A1 E3 F-Max T6 B1 S2 S3 X1",
+ "stimme": "python3 studio/tts.py --story studio/stories/en/081-gods-made-my-match-1.json --out …/filme/081/1/stimme.mp3 --zeiten …/filme/081/1/zeiten.json – Chatterbox-Standardstimme, Satzpause 0,4 s, „pausen“ nach S15 1,0 s (Halt vor dem Rückblick). Stand 23.12.2026: alle 25 Sätze von der Spracherkennung bestätigt (21 im 1. Versuch; S02, S04, S08 und S20 neu gesprochen), Sprache bis 54,14 s, Datei 54,23 s, −15,9 LUFS. S20 heißt „And the bull copied me.“ – ohne „And“ hörte die Erkennung in 7 Versuchen „The bowl copied me.“. Dazu render.cjs und make_video.py mit --nachlauf 3.3 (→ 57,5 s): die Teil-Karte „PART 2 COMING SOON…“ (--teilkarte) füllt die letzten 2,5 s, das letzte Bild steht 0,9 s nach dem letzten Wort. Wortzeiten gemessen: python3 studio/wortzeiten.py --stimme …/stimme.mp3 --zeiten …/zeiten.json (141 von 141 Wörtern) – nach jeder neuen Stimme wieder ausführen und die Wort-Anker im Drehbuch prüfen (tts.py liest dieses Feld nicht)"
 }

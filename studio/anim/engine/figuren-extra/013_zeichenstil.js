@@ -5,8 +5,8 @@
 //
 //   zeichenStil(THREE, fig, o)   macht aus einer fertig gebauten Figur eine lebendige Buntstift-Zeichnung:
 //     · Bleistift-Umriss: jede Fläche bekommt einen dunklen Grafit-Rand (umgestülpte Hülle, unbeleuchtet),
-//     · Buntstift-Schraffur: schräge Striche und Papierkörnung auf allen Farben (Shader in Objekt-Koordinaten –
-//       die Striche kleben am Körper; zu feine Striche blenden weich aus, kein Flimmern in der Totale),
+//     · Buntstift-Schraffur: kurze schräge Striche je Fläche und Papierkörnung auf allen Farben (Shader in Objekt-
+//       Koordinaten – die Striche kleben am Körper; zu feine Striche blenden weich aus, kein Flimmern in der Totale),
 //     · Papier-Leuchten: die Farben glühen ein wenig von selbst (magisch, auch in der Dämmerung gut zu sehen),
 //     · „Linien-Zittern“ wie im Trickfilm: die Umrisse wackeln 8-mal pro Sekunde ein kleines bisschen,
 //     · auf Wunsch (Kinderzeichnung) „über den Rand gemalt“ und doppelte Krakel-Linien.
@@ -42,28 +42,35 @@ function stilMaterial(THREE, basis, o) {
   const S = o.schraffur.toFixed(3), K = o.koernung.toFixed(3);
   m.onBeforeCompile = (sh) => {
     sh.vertexShader = sh.vertexShader
-      .replace('#include <common>', '#include <common>\nvarying vec3 vStrichPos;')
-      .replace('#include <begin_vertex>', '#include <begin_vertex>\nvStrichPos = position;');
+      .replace('#include <common>', '#include <common>\nvarying vec3 vStrichPos;\nvarying vec3 vStrichN;')
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\nvStrichPos = position;\nvStrichN = normal;');
     sh.fragmentShader = sh.fragmentShader
-      .replace('#include <common>', '#include <common>\nvarying vec3 vStrichPos;')
+      .replace('#include <common>', `#include <common>
+varying vec3 vStrichPos;
+varying vec3 vStrichN;
+float strichHash(vec2 q) { return fract(sin(dot(q, vec2(127.1, 311.7))) * 43758.5453); }`)
       .replace('#include <map_fragment>', `#include <map_fragment>
   {
-    // Buntstift-Striche: schräge Linien (≈ 1.6 cm) mit leichter Welle, dazu feine Querstriche und Papierkörnung
-    vec3 p = vStrichPos * 62.0;
-    float ph = dot(p, vec3(0.82, 0.48, 0.31)) + 0.45 * sin(dot(p, vec3(0.09, 0.23, 0.05)) * 6.2831);
+    // Buntstift-Striche: kurze schräge Striche (≈ 1.7 cm Abstand) in der Ebene der jeweiligen Fläche, jeder Strich
+    // etwas anders kräftig, manche fehlen (Papier blitzt durch); dazu helle Papierkörnung. Zu fein → weich aus.
+    vec3 an = abs(normalize(vStrichN));
+    vec2 uv = an.z >= max(an.x, an.y) ? vStrichPos.xy : (an.x >= an.y ? vStrichPos.zy : vStrichPos.xz);
+    uv *= 60.0;
+    float ph = uv.x * 0.766 + uv.y * 0.643;
+    float laengs = -uv.x * 0.643 + uv.y * 0.766;
+    float idx = floor(ph);
+    float seg = floor(laengs * 0.3 + strichHash(vec2(idx, 3.1)) * 9.0);
+    float zuf = strichHash(vec2(idx, seg));
     float w = fwidth(ph);
     float f = abs(fract(ph) - 0.5) * 2.0;
-    float linie = 1.0 - smoothstep(0.42 - w, 0.42 + w, f);
-    float sicht = 1.0 - smoothstep(0.22, 0.55, w);
-    float ph2 = dot(p, vec3(-0.35, 0.86, 0.37)) * 1.7;
-    float w2 = fwidth(ph2);
-    float f2 = abs(fract(ph2) - 0.5) * 2.0;
-    float quer = (1.0 - smoothstep(0.2 - w2, 0.2 + w2, f2)) * (1.0 - smoothstep(0.22, 0.55, w2));
-    vec3 q = floor(vStrichPos * 420.0);
-    float korn = fract(sin(dot(q, vec3(12.9898, 78.233, 37.719))) * 43758.5453);
-    float kornSicht = 1.0 - smoothstep(0.15, 0.6, fwidth(vStrichPos.x * 420.0) + fwidth(vStrichPos.y * 420.0));
-    diffuseColor.rgb *= 1.0 - ${S} * (0.26 * linie * sicht + 0.1 * quer);
-    diffuseColor.rgb = mix(diffuseColor.rgb, vec3(1.0, 0.985, 0.95), ${K} * step(0.86, korn) * kornSicht * 0.55);
+    float b = 0.3 + 0.28 * zuf;
+    float linie = (1.0 - smoothstep(b - w, b + w, f)) * step(0.22, zuf);
+    float sicht = 1.0 - smoothstep(0.25, 0.6, w);
+    vec2 kq = floor(uv * 7.0);
+    float korn = strichHash(kq);
+    float kornSicht = 1.0 - smoothstep(0.2, 0.7, fwidth(uv.x * 7.0) + fwidth(uv.y * 7.0));
+    diffuseColor.rgb *= 1.0 - ${S} * (0.16 + 0.14 * zuf) * linie * sicht;
+    diffuseColor.rgb = mix(diffuseColor.rgb, vec3(1.0, 0.985, 0.95), ${K} * step(0.9, korn) * kornSicht * 0.5);
   }`);
   };
   m.customProgramCacheKey = () => `013_strich_${S}_${K}`;

@@ -28,12 +28,12 @@ function bauplan(stufe) {
   const u = klemm01(stufe ?? 0.2);
   return {
     name: 'kritzelhund', skala: 0.72, fell: '#c98a3a', fell2: '#f6ead2',
-    beinL: lerp(0.15, 0.2, u), beinB: lerp(0.085, 0.11, u),
-    rumpf: { b: lerp(0.4, 0.32, u), h: lerp(0.33, 0.26, u), l: lerp(0.43, 0.48, u) },
-    kopf: { b: lerp(0.4, 0.44, u), h: lerp(0.43, 0.38, u), t: lerp(0.33, 0.36, u) },
-    schnauze: { b: lerp(0.15, 0.22, u), h: lerp(0.11, 0.13, u), t: lerp(0.16, 0.11, u) },
+    beinL: lerp(0.17, 0.2, u), beinB: lerp(0.05, 0.11, u),
+    rumpf: { b: lerp(0.42, 0.32, u), h: lerp(0.34, 0.26, u), l: lerp(0.44, 0.48, u) },
+    kopf: { b: lerp(0.5, 0.44, u), h: lerp(0.46, 0.38, u), t: lerp(0.32, 0.36, u) },
+    schnauze: { b: lerp(0.14, 0.22, u), h: lerp(0.11, 0.13, u), t: lerp(0.17, 0.11, u) },
     ohren: 'schlapp',
-    schwanz: { l: lerp(0.36, 0.2, u), d: lerp(0.045, 0.07, u), winkel: lerp(0.12, 0.9, u), spitze: false },
+    schwanz: { l: lerp(0.44, 0.2, u), d: lerp(0.035, 0.07, u), winkel: lerp(0.05, 0.9, u), spitze: false },
   };
 }
 
@@ -90,7 +90,8 @@ function baueKritzelhund(ctx, a) {
   const v = (a.variante ?? 0) | 0;
   const S = bauplan(u);
   const g = (a.groesse ?? 1) * S.skala;
-  const fig = baueVierbeiner(ctx, { ...a, halsband: false, muster: 'einfarbig' }, S);
+  const fellFarbe = '#' + new THREE.Color(hex(a.fell, '#d49440')).lerp(new THREE.Color('#f09a22'), 0.75 * (1 - u)).getHexString();
+  const fig = baueVierbeiner(ctx, { ...a, fell: fellFarbe, halsband: false, muster: 'einfarbig' }, S);
   const kopfG = fig.gelenke.kopf;
   const huefte = fig.gelenke.koerper.parent;
   const kh = S.kopf.h * g, kt = S.kopf.t * g, kb = S.kopf.b * g;
@@ -119,18 +120,37 @@ function baueKritzelhund(ctx, a) {
     krumm.scale.y = 1 + (zf(30 + i) - 0.5) * 0.16 * schlecht;
   });
 
-  // 3) Kopf schief, Ohren ungleich (eins riesig), dunkle Ohren
+  // 3) Kopf: verbeultes, rundes Kissen (Kinder malen Köpfe als Kreis), schief; Schnauze verrutscht; Ohren ungleich
   const kopfMesh = kopfG.children[0];
   if (kopfMesh && kopfMesh.isMesh) {
-    kopfMesh.rotation.z = seite * 0.1 * schlecht;
-    kopfMesh.scale.set(1 + 0.08 * schlecht, 1 - 0.04 * schlecht, 1);
+    if (schlecht > 0.25) {
+      const rr = Math.min(kb, kh, kt) * lerp(0.3, 0.47, klemm01((schlecht - 0.25) / 0.6));
+      const geo = kiste(kb, kh, kt, '#ffffff', { rund: rr }).geometry.clone();
+      const pos = geo.attributes.position;
+      const ph = [0, 1, 2].map((k) => hash01(v + 5, 61, k) * 2 * PI);
+      for (let i = 0; i < pos.count; i++) {
+        const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i);
+        const vorne = 1 - klemm01((z - kt * 0.18) / (kt * 0.3));      // Gesichtsfläche bleibt eben
+        const k = 1 + 0.07 * schlecht * vorne * (Math.sin(9 * x / kb + ph[0]) * Math.cos(7 * y / kh + ph[1]) + 0.6 * Math.sin(11 * z / kt + ph[2]));
+        pos.setXYZ(i, x * k, y * k, z * (vorne < 1 ? k : 1));
+      }
+      geo.computeVertexNormals(); geo.computeBoundingBox();
+      kopfMesh.geometry = geo;
+    }
+    kopfMesh.rotation.z = seite * 0.16 * schlecht;
+    kopfMesh.scale.set(1 + 0.1 * schlecht, 1 - 0.05 * schlecht, 1);
+  }
+  // Schnauze, Nase und Maul-Fläche rutschen zur Seite (Kinder treffen die Mitte nicht)
+  for (const idx of [1, 2, 4]) {
+    const t = kopfG.children[idx];
+    if (t && t.isMesh) { t.position.x += -seite * 0.03 * g * schlecht; if (idx === 1) t.rotation.z = -seite * 0.12 * schlecht; }
   }
   const ohrMat = material(hex(a.ohren, '#5a3920'), { rau: 0.85 });
   for (const og of kopfG.children) {
     if (og.userData.seite == null) continue;
     og.traverse((o) => { if (o.isMesh) o.material = ohrMat; });
     const gross = og.userData.seite === seite;
-    og.scale.set(gross ? lerp(1.35, 1.1, u) : lerp(0.8, 1.1, u), gross ? lerp(2.1, 1.12, u) : lerp(0.62, 1.12, u), gross ? lerp(1.5, 1.15, u) : lerp(0.75, 1.15, u));
+    og.scale.set(gross ? lerp(1.6, 1.1, u) : lerp(0.75, 1.1, u), gross ? lerp(2.6, 1.12, u) : lerp(0.5, 1.12, u), gross ? lerp(1.7, 1.15, u) : lerp(0.7, 1.15, u));
   }
 
   // 4) Halsband rot + große runde Goldmarke (der Hinweis!) – bei schlechten Zeichnungen sogar extra groß
@@ -148,8 +168,8 @@ function baueKritzelhund(ctx, a) {
 
   // 5) Zeichnungs-Look (dicke Kinder-Striche, über den Rand gemalt, doppelte Krakel-Linien)
   const stil = zeichenStil(THREE, fig, {
-    staerke: 1, dicke: lerp(0.026, 0.017, u) * g, strich: hex(a.strich, '#2a2422'), zittern: a.zittern ?? 0.6,
-    leuchten: 0.75, daneben: lerp(0.024, 0.003, u) * g, doppelt: klemm01((0.62 - u) / 0.5), schraffur: lerp(1.25, 1, u), seed: 101 + v,
+    staerke: 1, dicke: lerp(0.032, 0.017, u) * g, strich: hex(a.strich, '#2a2422'), zittern: a.zittern ?? 0.6,
+    leuchten: 0.75, daneben: lerp(0.05, 0.003, u) * g, doppelt: klemm01((0.7 - u) / 0.5), schraffur: lerp(1.8, 1, u), koernung: lerp(1.6, 1, u), seed: 101 + v,
   });
   const glanzTeile = [];
   fig.wurzel.traverse((x) => { if (x.isMesh && (x.userData.halsband || x.userData.marke) && !x.userData.umriss013) { x.userData.mat_basis = x.material; glanzTeile.push(x); } });
@@ -208,9 +228,9 @@ function maleKritzelGesicht(x, P, gf, k) {
   const zu = P.augen === 'zu' || P.augen === 'bogen' || P.augen === 'kneifen' || P.auge_offen < 0.32;
   for (const s of [-1, 1]) {
     const gross = s === -seite;   // im Bild: Figur-links = Bild-rechts
-    const r = 34 * (gross ? lerp(1.45, 1.0, u) : lerp(0.72, 1.0, u)) * (P.auge_groesse || 1);
-    const cx = 256 + s * (AUGE_X + (gross ? 10 : -6) * schlecht) + P.blick_x * 10;
-    const cy = AUGE_Y + (gross ? -16 : 12) * schlecht - P.blick_y * 9;
+    const r = 34 * (gross ? lerp(1.75, 1.0, u) : lerp(0.55, 1.0, u)) * (P.auge_groesse || 1);
+    const cx = 256 + s * (AUGE_X + (gross ? 14 : -10) * schlecht) + P.blick_x * 10;
+    const cy = AUGE_Y + (gross ? -22 : 18) * schlecht - P.blick_y * 9;
     if (zu) {
       x.lineWidth = 9;
       const froh = P.augen === 'bogen' || P.mund_kurve > 0.3;

@@ -18,7 +18,7 @@ Unser rotes Kronen-Vorschaubild kommt im Video wirklich vor (Sekunde 4–7).
 | Ton | X1: Stimme + eigene Geräusche, **keine Musik** (der Besitzer legt Musik in der YouTube-App darüber) |
 | Vorlage | Gilgamesch-Epos (Ü) + eigene Götter mit rotem Brief (E) · Ampel 🟢 |
 | Bau | S–M: 4 neue Teile (roter Brief, Lichtstrahl, Götterhände, Wolkenstier) + 4 Kleinigkeiten (Liste Abschnitt 15) |
-| Teil 2 | „The Guardian of the Forest“ – Konzept in Abschnitt 11; **Teil 1 erst hochladen, wenn Teil 2 fertig ist** (FORMAT §8) |
+| Teil 2 | geschrieben und gesprochen: Abschnitt 18 (Riese in sieben leuchtenden Mänteln, Wolkenstier, abgeschlossenes Ende; Konzept in Abschnitt 11); **Teil 1 erst hochladen, wenn Teil 2 fertig ist** (FORMAT §8) |
 
 ---
 
@@ -284,7 +284,8 @@ Weißblende) – unter der Grenze von 4.
 ## 11. Ending and sequel
 
 - **Ende Teil 1:** Gefühls-Satz S23, dann der Haken S24–S25, Schwarzblende, Karte **„PART 2 COMING SOON…“** (letzte 2,5 s).
-- **Teil 2 – „The Guardian of the Forest“ (Konzept, gleiche Länge):**
+- **Teil 2 – „The Guardian of the Forest“ (Konzept, gleiche Länge)** – ausgearbeitet in **Abschnitt 18**; dort neu: der
+  Wolkenstier kommt zurück (Showdown Stier gegen Riese), die Wendung ist die Faust mit dem letzten Bäumchen, kein Teil 3:
   - Hook: “The giant in seven glowing coats wasn't here to fight us.” Ü: Humbaba, Wächter des Zedernwalds, sieben
     Schreckensglanze (Tafel V). E: kein Kampf, kein Tod.
   - Die Stadt will die alten Bäume für ein neues Sägewerk fällen. Der Riese verliert bei jedem gefällten Baum einen seiner
@@ -406,7 +407,7 @@ braucht ihn nicht. Empfohlenes Modell laut `gehirn/higgsfield.md`: Seedance 2.6 
 
 25. DIALOGUE: Fern whispers "Max, look." at 00:50.6 – this line is spoken by the narrator in post; Fern only moves her lips softly. On-screen text, added as overlay in post (keep the letter paper blank during generation): letter 1 at 00:07.3 "YOU ARE TOO STRONG."; letter 2 at 00:25.0 "NOW YOU ARE BOTH TOO STRONG."; bus destination sign "SCHOOL".
 
-26. VOICEOVER: Recorded separately (first-person narrator Max, warm, emotional US English); do not generate any speech. For timing: 00:00.0 "I can lift a school bus." 00:02.3 "So nobody plays with me." 00:04.2 "Then a red letter fell from the sky." 00:07.3 "Too strong?" 00:08.1 "The gods make your match, just as strong." 00:11.2 "That night, golden hands made a girl from clay." 00:14.6 "The next morning, Fern blocked the school door." 00:17.7 "I pushed." 00:18.5 "She pushed back." 00:19.6 "Every move I made, she made too." 00:22.3 "Then we both laughed." 00:23.8 "But together, we were too strong." 00:26.2 "So the gods sent a thundercloud bull." 00:28.8 "We grabbed its horns." 00:30.4 "The harder we pushed, the harder it pushed." 00:34.5 "Then I remembered the door." 00:36.4 "A match copies you." 00:37.9 "So I stopped pushing." 00:39.5 "I patted its nose." 00:41.0 "The bull copied me." 00:42.5 "It melted into warm rain." 00:44.5 "The gods didn't make Fern to beat me." 00:47.5 "They made her so I'd never be alone." 00:50.6 "Max, look," Fern whispered. 00:52.2 "Something huge stepped out of the forest."
+26. VOICEOVER: Recorded separately (first-person narrator Max, warm, emotional US English); do not generate any speech. For timing: 00:00.0 "I can lift a school bus." 00:02.3 "So nobody plays with me." 00:04.2 "Then a red letter fell from the sky." 00:07.3 "Too strong?" 00:08.1 "The gods make your match, just as strong." 00:11.2 "That night, golden hands made a girl from clay." 00:14.6 "The next morning, Fern blocked the school door." 00:17.7 "I pushed." 00:18.5 "She pushed back." 00:19.6 "Every move I made, she made too." 00:22.3 "Then we both laughed." 00:23.8 "But together, we were too strong." 00:26.2 "So the gods sent a thundercloud bull." 00:28.8 "We grabbed its horns." 00:30.4 "The harder we pushed, the harder it pushed." 00:34.5 "Then I remembered the door." 00:36.4 "A match copies you." 00:37.9 "So I stopped pushing." 00:39.5 "I patted its nose." 00:41.0 "And the bull copied me." 00:42.5 "It melted into warm rain." 00:44.5 "The gods didn't make Fern to beat me." 00:47.5 "They made her so I'd never be alone." 00:50.6 "Max, look," Fern whispered. 00:52.2 "Something huge stepped out of the forest."
 
 27. SUBTITLES: Not rendered by the model. Added in post: one word at a time, bold white letters with a thick black outline, centered at 58 percent of the frame height; key words in red ("strong", "match", "copies", "copied"). Keep faces, letters and key actions out of the band between 54 and 63 percent of the frame height.
 
@@ -495,7 +496,7 @@ CONNECTION: Part 2 will start at the forest edge at sunset, the giant in seven g
 SPLIT AT 15 s (for 15-second models): part A ends at 14.5 on the wide golden shot: rainbow over the school, warm rain, Max and Fern standing where the bull was; part B starts on that frame and moves to the steps.
 
 SOUND: No music. No speech. If the model creates audio, only soft effects: stone scrape, electric zing, shockwave, total silence 03.5–04.5, shimmer, small ping, soft whoosh, gentle rain bed, rising sparkle, soft wind, distant soft thunder. All effects can also be added in post.
-VOICEOVER (recorded separately, timing only – do not speak): 00.4 "The harder we pushed, the harder it pushed." 04.5 "Then I remembered the door." 06.4 "A match copies you." 07.9 "So I stopped pushing." 09.5 "I patted its nose." 11.0 "The bull copied me." 12.5 "It melted into warm rain." 14.5 "The gods didn't make Fern to beat me." 17.5 "They made her so I'd never be alone." 20.6 "Max, look," Fern whispered. 22.2 "Something huge stepped out of the forest."
+VOICEOVER (recorded separately, timing only – do not speak): 00.4 "The harder we pushed, the harder it pushed." 04.5 "Then I remembered the door." 06.4 "A match copies you." 07.9 "So I stopped pushing." 09.5 "I patted its nose." 11.0 "And the bull copied me." 12.5 "It melted into warm rain." 14.5 "The gods didn't make Fern to beat me." 17.5 "They made her so I'd never be alone." 20.6 "Max, look," Fern whispered. 22.2 "Something huge stepped out of the forest."
 SUBTITLES: none in the video (one-word subtitles are added in post at 58 percent of the frame height – keep faces out of the band between 54 and 63 percent).
 NEGATIVE: no Roblox avatars, no LEGO minifigures, no Minecraft look, no logos, no watermarks, no UI, no captions, no readable text, no realistic humans, no gold armor, no golden portals, no weapons, no punches or kicks, no injuries, no scary faces, no sharp teeth, no narrow evil eyes, no extra fingers or limbs, no morphing faces, no outfit changes, no long green hair, no white robe, no wings, no fire, no camera shake after 03.5, no frozen frames except 03.5–04.5, no music.
 ```
@@ -535,7 +536,7 @@ Horn-Requisiten für die Griff-Einstellungen. Götterhände notfalls nur als zwe
 | Quellen geprüft | ✅ Abschnitt 5 (Ü/E) |
 | Modellgrenzen | ✅ 15-s-Teilung angegeben; Schrift im Bild nur nachträglich |
 | Kinderschutz · Respekt | ✅ keine Schläge, kein Tod, freundlicher Stier, Götter nur als Hände/Briefe, kein Fremd-Design |
-| Offen | Stimme messen, Kontaktbogen (`render.cjs --vorschau`), Untertitel-Band, Teil 2 schreiben und bauen |
+| Offen | ~~Stimme messen~~ (54,2 s, Abschnitt 18.5), ~~Teil 2 schreiben~~ (Abschnitt 18) · offen: Kontaktbogen (`render.cjs --vorschau`), Untertitel-Band, Bauteile Teil 2 (18.6) |
 
 ## 17. Vorbild-Check live (23.12.2026) und Quellen
 
@@ -560,3 +561,225 @@ Horn-Requisiten für die Griff-Einstellungen. Götterhände notfalls nur als zwe
 - [Aruru – Wikipedia](https://wikipedia.com/wiki/Aruru_(goddess)) · [EBSCO Research Starter: Creation of Enkidu](https://www.ebsco.com/research-starters/religion-and-philosophy/creation-enkidu)
 - Andrew George, *The Epic of Gilgamesh* (Penguin Classics, 1999) – gedruckt, Tafeln I, II, V, VI
 - Eigene Grundlagen: `gehirn/mythen-baukasten.md` #16, `gehirn/kraefte-baukasten.md` §1–§7, `gehirn/viral/2026-12-23.md`
+
+---
+
+## 18. Teil 2 – „I Lift Buses, So the Gods Made My Match (Part 2/2)“
+
+*Geschrieben 23.12.2026 im Workflow „film-081-goetter“ (Schritt Geschichte). Story-Datei
+`studio/stories/en/081-gods-made-my-match-2.json`; Stimme und Zeiten mit gemessenen Wortzeiten in
+`/tmp/claude-0/s/640443428508/scratchpad/filme/081/2/` (`stimme.mp3`, `zeiten.json`). Wo Abschnitt 11 anders plant,
+gilt dieser Abschnitt.*
+
+**Kurz für den Besitzer:** Teil 2 beginnt am Waldrand, wo Teil 1 aufhört. Aus dem Wald kommt ein Riese mit sieben
+leuchtenden Mänteln. Die Stadt sägt seine Bäume ab, und mit jedem Baum geht ein Mantel aus. Er stapft in die Stadt,
+Max und Fern stellen sich ihm in den Weg, und der Wolkenstier galoppiert vom Himmel. Der Riese hebt die Faust – aber
+darin hält er sein letztes kleines Bäumchen. Die zwei tragen die Säge weg, der Stier regnet, der Wald wächst nach.
+Abgeschlossenes Ende, kein Teil 3.
+
+### 18.1 Titel · Hook · Ablauf
+
+- **Title (EN, 50 Zeichen):** `I Lift Buses, So the Gods Made My Match (Part 2/2)` – gleicher Titel wie Teil 1 (FORMAT §8.2).
+- **Hook (S01, 0,0 s):** “I can lift a school bus.” – Hook und Rückblick zugleich (FORMAT §8.3), nach 1,4 s gesprochen;
+  S02 holt Götter und Fern nach (“So the gods made Fern, just as strong.”, bis 3,8 s).
+- **Erstes Bild:** Max stemmt den gelben Schulbus, zwei Kinder an der Haltestelle rennen weg – dieses Bild kommt in S15
+  als Rückblick wieder. **Vorschaubild** wieder `studio/marke/thumbnail-brief.png`: der rote Brief fällt in S02 im
+  roten Lichtstrahl (E02).
+- **Ablauf** (Zeiten gemessen, Video 58,9 s):
+  1. **Rückblick (0–4 s):** Bus, roter Brief, Fern stemmt einen zweiten Bus.
+  2. **Riese (4–9 s):** Waldrand im Sonnenuntergang (Anschluss an Teil 1, E35), sieben farbige Lichtmäntel.
+  3. **Gefahr (9–22 s):** Die Stadt sägt seine Bäume ab; mit jedem Baum erlischt ein Mantel. Nur noch einer leuchtet –
+     grün, zwischen den Fingern seiner Faust (**Hinweis** in Bild und Text). Er zittert und stapft nachts in die Stadt,
+     der Boden bebt.
+  4. **Showdown (22–33 s):** Max und Fern stellen sich in den Weg (Fäuste bereit), der Wolkenstier galoppiert vom Himmel
+     und senkt die goldenen Hörner gegen den Riesen, der Riese reißt die Faust hoch. Weißblitz, 1 s Stille.
+  5. **Wendung (34–45 s):** “Everybody ran from him. Just like they ran from me.” Max öffnet die Fäuste – Fern macht es
+     im selben Moment nach, der Stier hebt den Kopf (ein Gegenstück macht alles nach). Die Faust öffnet sich: ein
+     winziges Bäumchen, der letzte leuchtende Mantel. Er hat es geschützt, nicht gedroht. **Enthüllung bei 41,5 s = 70 %.**
+  6. **Auflösung (45–53 s):** Max und Fern tragen die Riesensäge weg; der Stier wird weiß und regnet warm, der Wald
+     wächst nach, alle sieben Mäntel leuchten wieder.
+  7. **Ende (53–58,9 s):** “Now everybody plays with us. Even the giant.” – dreht Teil 1 um (“So nobody plays with
+     me.”). Keine Teil-Karte.
+- **Warum es gewinnt:** Kind – versteht sofort „ein Baum = ein Mantel“ und fürchtet die Faust; Eltern – kein Schlag,
+  Hilfe statt Kampf, keine Predigt; Shorts-Profi – Spektakel in Sekunde 0, Riese gegen Wolkenstier im Showdown,
+  Wendung bei 70 %, Pointe in drei Wörtern.
+
+### 18.2 Welt-Regeln und Figuren in Teil 2
+
+1. **Der Wächter des Waldes trägt sieben leuchtende Mäntel.** Fällt ein Baum, erlischt ein Mantel; wächst der Wald
+   nach, leuchten sie wieder. (Ü: Humbabas sieben Auren, die er in der sumerischen Fassung eine nach der anderen
+   hergibt, während die Zedern fallen · E: Mantel = Baum)
+2. **Ein Gegenstück macht alles nach** (Teil 1): Fern und der Stier machen Max' offene Hände im selben Moment nach –
+   so wird aus dem Showdown Stille. Der Riese ist kein Gegenstück; er öffnet die Hand, weil Max ihm vertraut.
+3. **Der Wolkenstier regnet warm, wenn er sanft wird** (Teil 1: “It melted into warm rain.”) – sein Regen lässt Bäume
+   in Sekunden wachsen. (E)
+4. Die Götter bleiben unsichtbar – in Teil 2 nur im Rückblick (roter Brief, goldene Hände).
+
+- **Max, Fern, Wolkenstier:** wie Abschnitt 4 und die Bau-Berichte (Max `stemmen`, Fern mit `blaetter_haar`, Stier
+  `wolkenstier`; am Himmel `groesse` 2.5 wie `stier_gross`, in der Straße `groesse` 2 – die Maße für Schieben und
+  Streicheln aus dem Bau-Bericht gelten nur für `groesse` 1).
+- **Der Riese in sieben leuchtenden Mänteln** (“the giant”, Figuren-ID `waechter`):
+
+| Feld | Angabe |
+|---|---|
+| Größe · Bau | ≈ 9 m: `anime_grollo` mit `groesse` 2, `stein` #2b2f36, `moos` #24402a, `leuchten` #c8f56a (ruhige hellgrüne Augen); Vogelnest auf der Schulter bleibt – ein Waldwesen |
+| Sieben Mäntel | 7 × `anime_aura` um ihn, Radien gestaffelt; von innen nach außen rot #ff5a4f, orange #ff9a3c, gelb #ffd84a, grün #6fe07a, blau #5ab4ff, lila #b07cff, weiß #f4f1ff; jeder Mantel endet mit seinem Baum (`bis`) – der grüne bleibt, klein um die Faust |
+| Faust (Hinweis) | rechte Faust an der Brust, grüner Schimmer zwischen den Fingern (`leuchten` grün, klein, an `waechter.hand_rechts`) |
+| Gesicht | nie böse, nie schmale Augen: `traurig` / `frieren`, im Showdown `entschlossen`, am Ende `freude` |
+| Bewegung | schwer und langsam: `zittern` (friert), `anime_stampfen`, `melden` (Faust hoch = schützt das Bäumchen vor den Hörnern), Arm langsam nach vorn unten, Hand öffnen (🆕, 18.6) |
+
+- **Das Bäumchen:** ≈ 0,4 m, kleine Zeder aus Klötzchen (dunkelgrüne Stufen-Kegel), leuchtet grün wie der letzte Mantel (🆕).
+- **Die Riesensäge:** ≈ 6 m lange Zwei-Mann-Säge (Stahlblatt mit Zähnen, zwei rote Holzgriffe) – läuft nie, wird nur
+  gezogen und getragen (🆕).
+- **Stadtleute:** `menge` / `passanten` (Erwachsene und Kinder) – erschrecken und rennen weg; am Ende spielen alle mit.
+
+### 18.3 Erzähltext (24 Sätze, 142 Wörter, Zeiten gemessen)
+
+| Nr | Start (s) | Satz (EN) | Wörter | Beat |
+|---|---|---|---|---|
+| S01 | 0.03 | I can lift a school bus. | 6 | Hook + Rückblick |
+| S02 | 1.78 | So the gods made Fern, just as strong. | 8 | Rückblick: Götter, Fern |
+| S03 | 4.20 | Then a giant stepped out of the forest. | 8 | Anschluss an Teil 1 |
+| S04 | 7.23 | He wore seven glowing coats. | 5 | Spektakel: sieben Mäntel |
+| S05 | 9.47 | But the town was sawing down his trees. | 8 | Konflikt |
+| S06 | 11.88 | With every tree, one coat went dark. | 7 | Regel (Mantel = Baum) |
+| S07 | 14.61 | Only one coat still glowed. | 5 | **Hinweis** (Licht in der Faust) |
+| S08 | 17.18 | The giant shivered and stomped into town. | 7 | Gefahr |
+| S09 | 20.34 | The ground shook with every step. | 6 | Gefahr |
+| S10 | 22.64 | Fern and I stood in his way. | 7 | Mut |
+| S11 | 24.58 | Then our thundercloud bull charged from the sky! | 8 | Showdown: Stier |
+| S12 | 28.05 | It lowered its golden horns. | 5 | Showdown |
+| S13 | 30.74 | The giant raised his huge fist. | 6 | Höhepunkt → Halt 1,0 s |
+| S14 | 33.79 | Everybody ran from him. | 4 | Wendung beginnt |
+| S15 | 35.43 | Just like they ran from me. | 6 | Gefühls-Satz (Rückblick) |
+| S16 | 37.25 | So I opened my hands. | 5 | Wendung: Max handelt |
+| S17 | 38.91 | And slowly, his fist opened. | 5 | Wendung |
+| S18 | 41.45 | Inside was a tiny tree. | 5 | **Enthüllung** (70 %) |
+| S19 | 44.03 | He needed help. | 3 | Deutung |
+| S20 | 45.29 | So we carried the saw away. | 6 | Auflösung |
+| S21 | 47.54 | Our thundercloud bull rained, and the forest grew back! | 9 | Auflösung: Stier |
+| S22 | 51.24 | All seven coats glowed again. | 5 | Auflösung: Mäntel |
+| S23 | 53.41 | Now everybody plays with us. | 5 | Freundschaft |
+| S24 | 55.40 | Even the giant. | 3 | Pointe (dreht Teil 1 um) |
+| – | 56.76 | Stimme endet (Datei 56.84 s); Schlussbild bis 58,9 s, kurze Schwarzblende | – | Ende |
+
+Als ein Text (Feld `text` der Story-Datei):
+
+```text
+I can lift a school bus. So the gods made Fern, just as strong. Then a giant stepped out of the forest. He wore seven glowing coats. But the town was sawing down his trees. With every tree, one coat went dark. Only one coat still glowed. The giant shivered and stomped into town. The ground shook with every step. Fern and I stood in his way. Then our thundercloud bull charged from the sky! It lowered its golden horns. The giant raised his huge fist. Everybody ran from him. Just like they ran from me. So I opened my hands. And slowly, his fist opened. Inside was a tiny tree. He needed help. So we carried the saw away. Our thundercloud bull rained, and the forest grew back! All seven coats glowed again. Now everybody plays with us. Even the giant.
+```
+
+- Längster Satz 9 Wörter, Median 6; keine wörtliche Rede, keine Abkürzungen; `"pausen": {"13": 1.0}` (Halt nach der Faust).
+- **Kürzungs-Reserve**, falls eine neue Stimme über 57 s braucht: S09 streichen (−2,3 s, das Beben nur im Bild).
+
+### 18.4 Einstellungsplan Teil 2 (29 Einstellungen, Ø 2,0 s)
+
+Anker wie in `studio/anim/DREHBUCH.md` §3; Zeiten = gemessene Satz- bzw. Wortanfänge. Figuren-IDs `max`, `fern`,
+`stier`, `stier_gross`, `waechter`; Statisten über `menge`/`passanten`. 🆕 = Bau-Liste 18.6.
+
+| E | ab | Satz | Bild (was man sieht) | Ort · Licht | Kamera | Figuren · Effekte | Ton |
+|---|---|---|---|---|---|---|---|
+| E01 | S01 (0.0) | S01 | Max stemmt den gelben Schulbus „SCHOOL“ über den Kopf, Staub; zwei Kinder an der Haltestelle rennen erschrocken weg | `bushaltestelle` · `goldene_stunde` | Hook-Kamera aus dem Bau-Bericht (`frosch`, Gesicht ≈ 50 %) | max `stemmen` (`zittern` 0.15), `bus` + `bewegen` 0.4 s (Werte Bau-Bericht E01), `staubwolke` an max.fuesse; 2 Kinder `rennen_zu` + `panikarme` | `stein`, `wusch` |
+| E02 | S02 (1.8) | S02 | Roter Lichtstrahl, der rote Brief mit Kronen-Siegel schwebt herab – das Vorschaubild | `schulhof` · `daemmerung` | `detail` auf den Brief | `roter_brief` frei schwebend + `lichtstrahl` rot (`boden` false, Werte „Marken-Look“ im Bau-Bericht), `funkeln` | `schimmer` |
+| E03 | S02~Fern (2.6) | S02 | Neben Max stemmt Fern einen zweiten Bus, beide grinsen sich an; hoch oben verblassen zwei goldene Götterhände | `bushaltestelle` · `goldene_stunde` | `halbtotale`, leicht von unten | fern `stemmen` + zweiter `bus`; 2 × `goetterhand` weit oben (`haltung` offen, ausblenden) | `stein`, `magie` |
+| E04 | S03-0.15 (4.0) | S03 | Anschluss an Teil 1 E35: zwischen den Bäumen tritt der riesige dunkle Umriss hervor, zwei ruhige Augen; die rechte Faust liegt an der Brust und schimmert grün (**Hinweis**) | `wald` · `sonnenuntergang` | `totale`, `ranfahren` | waechter `gehen_zu` 2 m; `leuchten` grün, klein, an waechter.hand_rechts | `donner` (fern), `stein` |
+| E05 | S04 (7.2) | S04 | Sieben Lichtmäntel flammen von innen nach außen auf | `wald` · `daemmerung` | `frosch` von der Lichtung, `leicht_ran` | 7 × `anime_aura` (Farben 18.2), `goldstaub` | `schimmer`, `magie` |
+| E06 | S05 (9.5) | S05 | Am Waldrand frisst sich die Riesensäge in einen Stamm, zwei Erwachsene ziehen, Sägemehl stäubt | `wald` · `daemmerung` | `halbtotale` | 🆕 `riesensaege` am Baum, 2 `passanten` `ziehen`, `staubwolke` hell und klein | `wusch` (2× kurz), `stein` leise |
+| E07 | S06 (11.9) | S06 | Der Baum kippt – beim Aufprall (S06~one) erlischt der rote Mantel, der Riese zuckt zusammen | `wald` · `daemmerung` | `totale` (Baum vorn, Riese hinten) | 🆕 Baum fällt; rote `anime_aura` endet; waechter `erschrecken` | `knall` (weich) |
+| E08 | S06~coat (13.2) | S06 | Weitere Mäntel erlöschen nacheinander (je 0,35 s), es wird Nacht | `wald` · Wechsel → `nacht` (1.5 s) | `nah` auf den Riesen | `anime_aura` orange … weiß enden gestaffelt | `wind` leise |
+| E09 | S07 (14.6) | S07 | Nur noch ein Licht: klein und grün zwischen den Steinfingern an seiner Brust (**Hinweis**) | `wald` · `nacht` | `gross` auf Faust und Gesicht, `ranfahren` | grüne `anime_aura` klein um die Faust + `leuchten` | `schimmer` leise |
+| E10 | S08 (17.2) | S08 | Der Riese zittert und stapft die Straße entlang, die Laternen flackern | `strasse_vorstadt` · `nacht` | `totale` die Straße entlang | waechter `zittern` + `gehen_zu` | `stein`, `wind` |
+| E11 | S09 (20.3) | S09 | Der riesige Fuß kracht auf: Risse, Fenster wackeln, Leute rennen weg | dito | `frosch`, `wackeln` 0.3 s | `anime_risse`, `staubwolke`, `menge` / `passanten` `rennen_zu` + `panikarme` | `schockwelle`, `trippeln` |
+| E12 | S10 (22.6) | S10 | Max und Fern stellen sich mitten auf die Straße, Fäuste bereit, vor ihnen der Riese | dito | `frosch` hinter den Kindern (Riese groß im Bild) | max/fern `anime_kampfstellung`, `entschlossen` | `wusch` |
+| E13 | S11 (24.6) | S11 | Blitze – der Wolkenstier galoppiert aus den Gewitterwolken herab | `stadt_luftbild` · `nacht` | Ansicht `unten` | stier_gross `rennen_zu` in 30 m (Bau-Bericht), `anime_blitze`, `puff` grau | `donner` |
+| E14 | S11~sky (27.1) | S11 | Der Stier landet hinter den Kindern, Druckwelle | `strasse_vorstadt` · `nacht` | `halbtotale` | stier `landen` (`plumps`), `staubwolke` an stier.fuesse, `anime_druckwelle` | `schockwelle` |
+| E15 | S12 (28.0) | S12 | Der Stier senkt die goldenen Hörner gegen den Riesen – genau wie die Kinder ihre Fäuste (Spiegel) | dito | `amerikanisch` seitlich: Kinder vorn, Stier dahinter, Riese im Anschnitt | stier `schieben` (Kopf tief, ohne Gegner), `anime_blitze` (pos am Kopf); Kinder weiter `anime_kampfstellung` | `schnauben`, `blitz_zing` |
+| E16 | S13 (30.7) | S13 | Der Riese reißt die Faust hoch, grüner Schimmer zwischen den Fingern | dito | `frosch`, `schnell_ran` | waechter `melden` (Faust hoch), `entschlossen` | `wusch` |
+| E17 | S13.ende (32.8) | – | **Halt:** Weißblitz, alles steht still, 1 s Stille | dito | `nah` auf Max, `statisch` | Übergang `weissblitz`; max `nachdenklich` | **Stille** |
+| E18 | S14 (33.8) | S14 | Die Leute rennen vor dem Riesen davon (Blick zurück auf E11) | dito | `totale` | `menge` `rennen_zu` | `trippeln` leise |
+| E19 | S15 (35.4) | S15 | **Rückblick:** dieselbe Einstellung wie E01 – die Kinder rennen vor Max weg; neu: Max' trauriges Gesicht | `bushaltestelle` · `goldene_stunde` | wie E01, `ranfahren` | Übergang `weissblende`; max `traurig` | `schimmer` |
+| E20 | S16 (37.3) | S16 | Max öffnet langsam die Fäuste, Handflächen nach vorn – Fern im selben Moment, der Stier hebt den Kopf | `strasse_vorstadt` · `nacht` | `amerikanisch` (Max, Fern, Stierkopf) | max/fern gleiche Startzeit, Hände offen (z. B. `nehmen` mit beiden Händen), `guetig`; stier `schieben` endet, `guetig` | `herz` leise |
+| E21 | S17 (38.9) | S17 | Der Riese senkt den Arm bis vor Max und öffnet langsam die Hand | dito | `frosch` → `halbtotale` | waechter Arm nach vorn unten, 🆕 offene Riesenhand | `stein` leise |
+| E22 | S18 (41.5) | S18 | **Enthüllung:** auf der riesigen Steinhand steht ein winziges, grün leuchtendes Bäumchen | dito | `detail`, `ranfahren` | 🆕 `baeumchen`, `funkeln` grün | `glitzer` |
+| E23 | S19 (44.0) | S19 | Die ruhigen Augen des Riesen; Max versteht | dito | `gross` | waechter `traurig`; max `wow` → `guetig` | – |
+| E24 | S20 (45.3) | S20 | Max und Fern stemmen die Riesensäge über die Köpfe und tragen sie aus dem Wald, die Erwachsenen staunen | `wald` · `morgen` | `halbtotale` | max/fern `stemmen` + `gehen_zu`, 🆕 `riesensaege`; `passanten` `wow` | `stein`, `wusch` |
+| E25 | S21 (47.5) | S21 | Der Wolkenstier wird weiß und regnet warmen goldenen Regen auf das eingepflanzte Bäumchen | `wald` · Wechsel `morgen` → `goldene_stunde` | `totale`, `kran_hoch` | stier `wolken_aufhellen` (bis Szenenende), `regen_steht` (`farbe` #ffd27a, `stopp` 600), `regenbogen` | `regen_teppich`, `regenbogen` |
+| E26 | S21~forest (49.6) | S21 | Überall wachsen die Bäume wieder aus dem Boden | dito | `totale` | 🆕 Bäume wachsen | `magie` |
+| E27 | S22 (51.2) | S22 | Alle sieben Mäntel flammen wieder auf, der Riese lächelt | `wald` · `goldene_stunde` | `frosch` | 7 × `anime_aura`, `fluch_bricht` (warm, ohne Herzen) | `schimmer` |
+| E28 | S23 (53.4) | S23 | Schulhof in der Sonne: Max, Fern und die ganze Klasse spielen, der weiße Wolkenstier schwebt darüber | `schulhof` · `goldene_stunde` | `halbtotale` | `menge` (`kinder` 1.0) `jubeln`, Ball `zuwerfen` | `boing` |
+| E29 | S24 (55.4) | S24 | Der Riese spielt mit: er wirft Max und Fern sanft den Schulbus zu, sie fangen ihn zusammen – alle jubeln; Bild hält bis zum Ende, kurze Schwarzblende | dito | `totale`, `kran_hoch` | `bus` `bewegen` im Bogen, max/fern `stemmen`; Ende `schwarzblende` 0.6 s | `wusch_lang`, `tada` |
+
+**Bildgrößen:** weit 13 · nah/amerikanisch 4 · gross 2 · detail 2 · frosch 8 – mehr Froschperspektive als üblich, weil
+Riese und Stier groß wirken müssen. `wackeln` nur in E11, Weißblitz 1× (E17), Weißblende 1× (E19). Länger als 3 s nur
+E04, E10 und E29 (höchstens 3,5 s).
+
+### 18.5 Stimm-Probe (beide Teile, 23.12.2026)
+
+- **Teil 1** neu gesprochen, weil S20 seit der ersten Probe “And the bull copied me.” heißt (ohne „And“ hörte die
+  Erkennung in 7 Versuchen „The bowl copied me.“): 25 von 25 Sätzen bestätigt (21 im 1. Versuch), Datei 54,23 s,
+  −15,9 LUFS, Spitze −1,5 dBFS, Halt nach S15 genau 1,0 s. Satzanfänge (s): S01 0.03 · S03 3.54 · S05 7.57 ·
+  S06 10.37 · S07 13.63 · S10 18.93 · S13 25.73 · S15 30.33 · S16 33.76 · S17 35.44 · S20 40.53 · S21 42.14 ·
+  S22 44.38 · S24 49.08 · S25 51.57 · Ende 54.14. Schnitt mit `--nachlauf 3.3` → 57,5 s, Karte ab 55,0 s.
+- **Teil 2:** 24 von 24 bestätigt (20 im 1. Versuch; S08 „stomped“ brauchte 6 Versuche, sonst „stumped“; S21 einmal
+  „thundercloud bowl“), Datei 56,84 s, −16,0 LUFS, −1,6 dBFS, Halt nach S13 genau 1,0 s. Schnitt mit `--nachlauf 2.1`
+  → 58,9 s (max_seconds 59 erlaubt höchstens 2,16 s).
+- **Gegenprobe:** jeder Satz beider Teile noch einmal mit derselben Spracherkennung, einzeln und mit dem Satz davor
+  als Vorgabe – alle wortgleich, „Fern“ und „Max“ richtig. Wortzeiten gemessen (`studio/wortzeiten.py`): 141 von 141
+  und 142 von 142 Wörtern.
+- **Für später:** „bull“ in einem kurzen Satz hört die Erkennung oft als „bowl“ – „thundercloud bull“ oder ein Wort
+  davor („And the bull …“) hilft.
+
+### 18.6 Ton und Bau-Liste Teil 2
+
+- **Ton (X1, keine Musik):** Geräusche wie in der Tabelle; Korrektur-Datei
+  `studio/drehbuecher/en/081-gods-made-my-match-2.toene.json` für `schnauben` (E15, Stier), `donner` (E13), `stein` /
+  `schockwelle` bei den Schritten (E10, E11), `schimmer` beim letzten Mantel (E09) und bei allen sieben (E27); ab E25
+  `regen_teppich`. E17 = 1,0 s ganz still. Musik-Tipp für den Besitzer steht in der Story-Datei.
+- **Bau-Liste** (S = bis ½ Tag; alles Übrige ✅ aus Teil 1 und `studio/anim/KATALOG.md`):
+
+| # | Neu | Art | Aufwand | Skizze | Ersatz, falls die Zeit drängt |
+|---|---|---|---|---|---|
+| 1 | `riesensaege` | Requisit | S | ≈ 6 m Stahlblatt mit Zähnen, zwei rote Griffe; Halten mit beiden Händen (zwei Träger: an `max.haende`, Fern läuft mit) | – |
+| 2 | `baeumchen` | Requisit | S | 0,4 m Klötzchen-Zeder, grünes Eigenleuchten | `pflanze` ohne Topf, grün leuchtend |
+| 3 | offene Riesenhand | Körper `anime_grollo` | S | Grollos Faust ist ein fester Block (`anime_grollo.js`): Parameter für eine offene Hand (flache Handfläche + Säulen-Finger) oder ein Tausch-Requisit am Anker `hand_rechts`, genau auf dem Schnitt zu E21 | Riese legt die Faust auf den Boden, Schnitt auf das Bäumchen im Gras davor |
+| 4 | Baum fällt | Effekt | S | Baum kippt um den Fuß (90° in 0,8 s), Staub beim Aufprall | Säge im Stamm, Schnitt auf den erlöschenden Mantel |
+| 5 | Wald wächst nach | Effekt | S | Bäume wachsen in 1–2 s aus dem Boden (Größe 0 → 1 mit Überschwingen), gestaffelt | `bewegen` von unten herauf + grüner `puff` |
+
+### 18.7 Überlieferung (Ü), eigene Änderungen (E), Respekt, Vorbild-Check
+
+| Ü – Gilgamesch-Epos und sumerische Fassung | E – unsere Geschichte |
+|---|---|
+| Humbaba (sumerisch Huwawa) bewacht im Auftrag des Gottes Enlil den Zedernwald; sieben Schreckensglanze (Auren) sind fast nur bei ihm belegt (Tafel V) | der Riese in sieben leuchtenden Mänteln, Wächter des Waldes; kein Gott im Bild |
+| In „Gilgamesch und Huwawa“ (sumerisch) lässt sich Huwawa durch eine List überreden, seine sieben Auren eine nach der anderen abzugeben, während die Zedern gefällt werden | die Stadt sägt seine Bäume; mit jedem Baum erlischt ein Mantel |
+| Humbaba bittet um sein Leben und wird getötet; Enlil zürnt und verteilt die sieben Auren – eine davon an den Wald | kein Kampf, kein Tod: die zwei Stärksten helfen ihm, tragen die Säge weg, der Wald wächst nach, alle sieben Mäntel kehren zurück |
+| der Himmelsstier (Tafel VI) | unser Wolkenstier aus Teil 1 kommt als Freund zurück; sein warmer Regen lässt den Wald wachsen |
+
+- **Ampel 🟢**, würdevoll: Der Wächter ist kein Monster, sondern jemand, dem geholfen wird – das nimmt die Sage ernst
+  (sie selbst lässt Enlil über den Tod zürnen). Keine Humbaba-Fratze, kein Löwengesicht, keine Waffe; unser Riese aus
+  Basalt und Moos.
+- **Kinderschutz:** Die Faust schlägt nie, die Hörner treffen niemanden, keiner wird verletzt; die Säge läuft nicht,
+  sie wird nur getragen; Gesichter des Riesen nie böse. Grusel light: Mäntel gehen aus, Schritte beben – warme Auflösung.
+- **Quellen (Websuche 23.12.2026, nur Suchergebnisse; ETCSL und worldhistory.org sind aus dieser Cloud-Sitzung
+  nicht erreichbar):** [ETCSL t.1.8.1.5 „Gilgamesh and Huwawa (Version A)“](https://etcsl.orinst.ox.ac.uk/section1/tr18151.htm) ·
+  [Huwawa – Wikipedia](https://en.wikipedia.org/wiki/Humbaba) · [EBSCO Research Starters: Gilgames and Huwawa](https://ebsco.com/research-starters/literature-and-writing/gilgames-and-huwawa) ·
+  Andrew George, *The Epic of Gilgamesh* (Penguin 1999), Tafel V.
+- **Vorbild-Check live 23.12. (Teil 2, Shorts-Filter, Werkzeug wie Abschnitt 17):** „humbaba forest guardian“ – nur
+  Nacherzählungen (Humbaba als Dämon oder Wächter, höchstens 1 Tsd. Aufrufe); „giant protects the last tree“ –
+  allgemeine Natur-Clips („Giant Hand Saves Earth's Last Tree“ 21, „What If There Were No Trees?“ 5 Tsd.), keiner mit
+  Faust, Mänteln oder starken Kindern; „giant seven glowing coats“ – kein Treffer. → Wendung (die Faust schützt den
+  letzten Baum = den letzten Mantel) ist eigen.
+
+### 18.8 Beschreibung · Hashtags · Hochladen · Prüfung
+
+- **Description (2 lines):**
+  ```text
+  A giant in seven glowing coats stomps into town – and only Max and Fern stand in his way. 🌲 Inspired by the Epic of Gilgamesh, one of the oldest stories in the world. Our own story.
+  Animation and narration are computer-generated. All stories are original ideas of this channel.
+  ```
+- **Hashtags:** `#BlockyAnimation #AnimatedStory #Superpowers` (wie Teil 1, nie `#roblox`).
+- **Hochladen:** Teil 1 erst, wenn Teil 2 fertig ist; Teil 2 am nächsten Tag, spätestens nach 48 h; in Studio bei Teil 1
+  „Ähnliches Video“ = Teil 2. Vorschaubild, „Für Kinder“ und KI-Frage wie Teil 1 (Abschnitt 12).
+- **Prüfung:** Hook 6 Silben bei 0,0 s ✓ · Ereignis bis Sekunde 8 (Riese bei 4,2 s) ✓ · Frage bis 25 % (Mäntel gehen
+  aus, 12–16 s) ✓ · Hinweis in Bild und Text (S07) ✓ · Enthüllung bei 70 % ✓ · Auflösung und Pointe ≤ 5 Wörter ✓ ·
+  Stimme 56,8 s (≤ 58 s) ✓ · Video 58,9 s (≤ 59 s) ✓ · Namen richtig ✓ · kein Kampf, kein Tod ✓. Offen: Bauteile
+  18.6, Drehbuch, Kontaktbogen mit Untertitel-Band 54–63 %.
