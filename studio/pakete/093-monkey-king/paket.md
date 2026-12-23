@@ -24,7 +24,7 @@
 |---|---|---|---|
 | 1 | My Mom Is a Rock… · Monkey King 1 | `studio/stories/en/093-monkey-king-1.json` | geschickt 23.12.2026 |
 | 2 | I Deleted My Own Death… · Monkey King 2 | `studio/stories/en/093-monkey-king-2.json` | geschickt 23.12.2026 |
-| 3 | 100,000 Soldiers vs ME… · Monkey King 3 | `studio/stories/en/093-monkey-king-3.json` | in Arbeit |
+| 3 | 100,000 Soldiers vs ME… · Monkey King 3 | `studio/stories/en/093-monkey-king-3.json` | geschickt 23.12.2026 |
 | 4 | One Bet Cost Me 500 Years… · Monkey King 4 | `studio/stories/en/093-monkey-king-4.json` | geschickt 23.12.2026 |
 | 5 | There Are Two of Me… · Monkey King 5 | `studio/stories/en/093-monkey-king-5.json` | in Arbeit |
 | 6 | My Last Secret… · Monkey King 6 (End) | `studio/stories/en/093-monkey-king-6.json` | in Arbeit |

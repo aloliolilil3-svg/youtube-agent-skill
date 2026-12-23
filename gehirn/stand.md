@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 23.12.2026, 23:25 UTC*
+*Zuletzt aktualisiert: 23.12.2026, 23:42 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -16,16 +16,15 @@
   sofort schicken.
 
 ## Fertig
-- **Geschickt:** 008–011 (Deutsch), 012, 013 Teil 1–3, 040, 076, 081 Teil 1 + 2, 085, 093 Teil 1 + 2 + 4, 094 Teil 1,
+- **Geschickt:** 008–011 (Deutsch), 012, 013 Teil 1–3, 040, 076, 081 Teil 1 + 2, 085, 093 Teil 1–4, 094 Teil 1,
   095, 096, 098, 104 Teil 1 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
 - **Maschine:** Animation `studio/anim/`, Geräusche `studio/ton/`, englische Gefühls-Stimme (Chatterbox, „Hörprobe 1“)
   mit gemessenen Wortzeiten, Schnitt mit Teil-Karte, Prüfung für Bewegung und Anfang.
 - Tageslauf auf Englisch, Warteschlange, Serien- und Figuren-Datenbank, Freitagsbericht, 72-Stunden-Suche, Marke.
 
 ## In Arbeit (Reihenfolge)
-1. **Monkey King** (093, 6 Teile): Teil 3 rechnet (danach prüfen und schicken – Teil 4 wartet beim Besitzer auf Teil 3),
-   Teil 5 + 6 haben Drehbücher, die Stimmen folgen.
-2. **God of Wrath / Asura** (094, 3 Teile): Teil 2 rechnet als Nächstes, Stimme für Teil 3 wird aufgenommen.
+1. **Monkey King** (093, 6 Teile): Teil 1–4 geschickt, Teil 5 + 6 haben Drehbücher, die Stimmen folgen.
+2. **God of Wrath / Asura** (094, 3 Teile): Teil 2 rechnet, Teil 3 steht fertig in der Schlange.
 3. **Lebenstipps in 3D** (099–103): 099 steht in der Schlange; 100–103 sind umgebaut und kommen, wenn 099 fertig und
    angesehen ist (vorher die neueren `lebens_*`-Dateien einbauen; 100 + 101 brauchen neue Stimmen).
 4. **Kratos** (104, 3 Teile): Teil 2 + 3 haben Drehbücher, die Stimmen folgen.
