@@ -102,7 +102,7 @@ class UebergabeTest(unittest.TestCase):
         self.assertIn("als „übergeben“", out)
         self.assertIn("1080x1920", out)
         steps = re.findall(r"^(\d)\. ", out, re.M)
-        self.assertEqual(steps, ["1", "2", "3", "4", "5", "6"])  # 5–6 ganz einfache Schritte
+        self.assertEqual(steps, ["1", "2", "3", "4", "5", "6", "7"])  # einfache Schritte, 7 = Vorschaubild
         for words in ("YouTube-App", "„Short“", "YouTube-Bibliothek", "„Zielgruppe“", "speziell für Kinder",
                       "das entscheidest nur du", "„Öffentlich“", "„Privat“", "„Nein“", "Kommentare aus"):
             self.assertIn(words, out)

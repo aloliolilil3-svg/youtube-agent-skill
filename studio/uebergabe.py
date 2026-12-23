@@ -155,6 +155,10 @@ def owner_text(texts: dict, eigene_musik: bool = False) -> str:
         "echt aussehende Videos; dass alles computergemacht ist, steht schon in der Beschreibung.",
         "6. „Sichtbarkeit“: „Öffentlich“, damit alle es sehen – oder erst „Privat“, um es selbst anzuschauen. "
         "Dann „Short hochladen“.",
+        "7. Vorschaubild (das Brief-Bild mit der Krone, liegt beim Video dabei): App „YouTube Studio“ öffnen → dein "
+        "Short antippen → Stift („Bearbeiten“) → beim Vorschaubild „Ändern“ → das Brief-Bild aus der Galerie wählen → "
+        "„Speichern“. Fehlt der Knopf: einmal auf youtube.com/verify mit deiner Handynummer bestätigen und morgen "
+        "noch einmal schauen.",
         "(Die Knöpfe können in der App etwas anders heißen.)",
         "",
         "TITEL (kopieren):",
