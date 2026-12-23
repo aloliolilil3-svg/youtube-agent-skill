@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Erzeugt die deutsche Stimme: kostenlos mit Piper oder mit Google Cloud Text-to-Speech.
+"""Erzeugt die Erzählstimme: deutsch kostenlos mit Piper oder mit Google Cloud Text-to-Speech, englisch mit
+Chatterbox (Standard) oder Kokoro.
 
 Benutzung:
   python3 studio/tts.py --story studio/stories/001-zahl-ueber-dem-kopf.json --out work/001.mp3 \
       [--zeiten work/001-zeiten.json] [--pause 0.4] [--engine auto|google|piper] \
       [--voice de-DE-Neural2-B] [--rate 1.1]
-  python3 studio/tts.py --vorbereiten     kostenlose Stimme einrichten + Testsatz (Exit 0 = bereit)
-  python3 studio/tts.py --list-voices
+  python3 studio/tts.py --story studio/stories/en/012-zauberuhr.json --out work/en-012.mp3 \
+      --zeiten work/en-012-zeiten.json      Englisch ("sprache": "en" in der Geschichte oder --sprache en)
+  python3 studio/tts.py --vorbereiten [--sprache en]   Stimme einrichten + Testsatz (Exit 0 = bereit)
+  python3 studio/tts.py --list-voices [--sprache en]
 
 Satz für Satz: Der Text wird an denselben Stellen in Sätze geteilt wie in studio/queue.py und der
 Animations-Engine (re.split(r"(?<=[.!?:])\\s+", text)). Jeder Satz wird einzeln gesprochen, Stille am
@@ -46,12 +49,25 @@ Satzzeiten behalten das Wort aus dem Text.
 Lizenzen: Piper (GPL-3.0) wird nur installiert und ausgeführt, nicht mit diesem Repository
 verteilt. Stimme thorsten-medium: Datensatz CC0 und Basismodell (rdh) CC0 laut Model-Card –
 bewusst nicht thorsten-high, das auf einem nicht frei lizenzierten englischen Modell aufbaut.
+
+Englisch (studio/ENGLISCH.md): Hat die Geschichte "sprache": "en" (oder --sprache en), spricht die englische
+Stimme aus "stimme_en" in studio/config.json – Standard Chatterbox (Resemble AI, MIT, eingebaute Standardstimme,
+kein Klonen) mit exaggeration 0.6, cfg 0.4, Temperatur 0.8; Alternative Kokoro (Apache-2.0), z. B.
+{"engine": "kokoro", "voice": "am_santa", "speed": 1.2} oder {"engine": "kokoro", "voice": "af_heart"}.
+Gleicher Ablauf wie oben: Satz für Satz (gleiche Satzgrenzen), Satzpause, −16 LUFS, dieselbe Zeiten-Datei.
+Jeder Chatterbox-Satz wird mit einer Spracherkennung (faster-whisper small.en) angehört und bei einem falschen
+Wort neu gesprochen. Nur fürs Sprechen: Zahlen als Wörter („60“ → „sixty“, „3rd“ → „third“, „$5“ → „five
+dollars“), 911 als Ziffern, Emojis weg; "aussprache" gilt auch hier. Abkürzungen mit Punkt („Mr. Funkel“)
+würden den Satz teilen – dann bricht tts.py mit einer Meldung ab, ebenso wenn die Übersetzung mehr oder weniger
+Sätze hat als das Original ("original"). --vorbereiten --sprache en richtet alles ein (einmalig ca. 4 GB nach
+~/.cache/rryum/: Python-Umgebung, Modelle von huggingface.co mit Größe und SHA-256 geprüft, 8-Bit-Sprachmodell).
 """
 from __future__ import annotations
 
 import argparse
 import array
 import base64
+import contextlib
 import hashlib
 import http.client
 import json
@@ -63,12 +79,18 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 import wave
 from pathlib import Path
+
+try:
+    import fcntl  # Sperre, damit nie zwei Einrichtungen der englischen Stimme gleichzeitig laufen
+except ImportError:  # pragma: no cover – nur unter Windows
+    fcntl = None
 
 BASE = "https://texttospeech.googleapis.com/v1"
 DEFAULT_VOICE = "de-DE-Neural2-B"
@@ -115,6 +137,8 @@ FADE = 0.004          # weiche Kante (Sekunden), wo die Stille eines Satzes abge
 GOOGLE_HZ = 24000     # Abtastrate, auf die Googles MP3-Sätze für --zeiten dekodiert werden
 SATZ_RE = re.compile(r"(?<=[.!?:])\s+")  # Satzgrenzen wie studio/queue.py und die Animations-Engine
 LOUDNORM = "loudnorm=I=-16:TP=-1.5:LRA=11"  # Ziel-Lautheit, etwa wie die Google-Stimme
+PLR_MAX = 14.5        # Spitze minus Lautheit (dB), mit der −16 LUFS bei −1,5 dBTP noch linear gehen (englisch: sonst Limiter)
+PEAK_LIMIT = -2.5     # so hoch (dBFS) dürfen Spitzen nach dem Limiter sein (Rand für True Peak)
 ENV_NAME = "youtube-agent-skill"  # Cloud-Umgebung, in deren Einstellungen Hosts erlaubt werden
 HELPER = Path(__file__).resolve().with_name("piper_sprechen.py")  # läuft im piper-venv
 VENV_MARKER = "rryum-piper.txt"  # liegt im venv, sobald die Installation fertig ist
@@ -624,8 +648,9 @@ def venv_problem(venv: Path) -> str | None:
     return None
 
 
-def pip_problem(output: str) -> str:
-    """Deutsche Meldung zu einem fehlgeschlagenen pip install."""
+def pip_problem(output: str, paket: str | None = None) -> str:
+    """Deutsche Meldung zu einem fehlgeschlagenen pip install (paket: was installiert werden sollte)."""
+    paket = paket or f"piper-tts {PIPER_VERSION}"
     out = _redact(output)
     hosts = sorted(set(re.findall(r"https?://([A-Za-z0-9.-]+)", out)) & {"pypi.org", "files.pythonhosted.org"})
     m = re.search(r"Tunnel connection failed: (403|407)", out)
@@ -638,9 +663,9 @@ def pip_problem(output: str) -> str:
                 f"files.pythonhosted.org müssen in den Einstellungen der Cloud-Umgebung „{ENV_NAME}“ "
                 "erlaubt sein (Netzwerkzugriff → erlaubte Hosts oder Paket-Registries).")
     if "No matching distribution" in out or "Could not find a version" in out:
-        return (f"piper-tts {PIPER_VERSION} gibt es für dieses System nicht als fertiges Paket "
+        return (f"{paket} gibt es für dieses System nicht als fertiges Paket "
                 f"(Python {platform.python_version()}, {platform.machine()}):\n{_tail(out, 6)}")
-    return f"pip konnte piper-tts {PIPER_VERSION} nicht installieren:\n{_tail(out)}"
+    return f"pip konnte {paket} nicht installieren:\n{_tail(out)}"
 
 
 def build_venv(venv: Path) -> None:
@@ -710,9 +735,25 @@ def _ffmpeg(args: list[str]) -> None:
         raise PiperError(f"ffmpeg konnte die Stimme nicht verarbeiten:\n{_tail(r.stderr, 6)}")
 
 
-def finish_audio(raw: Path, out: Path) -> None:
-    """Lautheit angleichen (2 Durchgänge loudnorm) und als MP3 oder – bei .wav – als WAV speichern."""
+def limit_peaks(raw: Path, m: dict) -> Path:
+    """Zu hohe Spitzen weich begrenzen (englisch, z. B. Kokoro am_santa: raue Stimme mit sehr hohen Spitzen), damit
+    loudnorm −16 LUFS linear erreicht. Vorher auf etwa −16 LUFS anheben, dann bei PEAK_LIMIT dBFS begrenzen;
+    latency=1 gleicht die Vorausschau aus – die Länge und alle Satzzeiten bleiben gleich."""
+    limited = raw.with_name(raw.stem + "-begrenzt.wav")
+    af = (f"volume={-16.0 - m['i']:.2f}dB,"
+          f"alimiter=limit={10 ** (PEAK_LIMIT / 20):.4f}:attack=2:release=50:level=0:latency=1")
+    _ffmpeg(["-i", str(raw), "-af", af, "-c:a", "pcm_f32le", str(limited)])
+    return limited
+
+
+def finish_audio(raw: Path, out: Path, limiter: bool = False) -> None:
+    """Lautheit angleichen (2 Durchgänge loudnorm) und als MP3 oder – bei .wav – als WAV speichern.
+    limiter=True (englische Stimmen): Liegen die Spitzen so hoch, dass −16 LUFS bei −1,5 dBTP nicht linear gehen,
+    werden sie vorher weich begrenzt (limit_peaks)."""
     m = loudness(raw)
+    if limiter and m and m["tp"] - m["i"] > PLR_MAX:
+        raw = limit_peaks(raw, m)
+        m = loudness(raw)
     af = LOUDNORM
     if m:
         af += (f":measured_I={m['i']}:measured_TP={m['tp']}:measured_LRA={m['lra']}"
@@ -906,10 +947,13 @@ def synth_google(sentences: list[str], voice: str, rate: float) -> tuple[list[by
 
 
 def make_voice(sentences: list[tuple[str, str]], out: Path, *, engine: str = "piper", rate: float = 1.1,
-               voice: str = DEFAULT_VOICE, pause: float | None = None) -> dict:
+               voice: str = DEFAULT_VOICE, pause: float | None = None, einstellung: dict | None = None,
+               namen: list[str] | None = None) -> dict:
     """Spricht die Sätze (Text, Sprechtext) einzeln, setzt sie mit der Satzpause zusammen, gleicht die Lautheit
     an und speichert out (MP3, bei .wav WAV). Gibt die Satzzeiten zurück, gemessen am fertigen Audio:
-    {"saetze": [{"nr", "text", "start", "ende"}], "dauer"} – dauer = Länge von out (wie make_video.py)."""
+    {"saetze": [{"nr", "text", "start", "ende"}], "dauer"} – dauer = Länge von out (wie make_video.py).
+    Englisch: engine "chatterbox" (einstellung = "stimme_en", namen = Namen für die Prüfung) oder "kokoro"
+    (voice = Kokoro-Stimme, rate = Tempo)."""
     for tool in ("ffmpeg", "ffprobe"):
         if not shutil.which(tool):
             raise PiperError(f"{tool} ist nicht installiert (z. B. apt-get install -y ffmpeg); die Stimme braucht "
@@ -921,8 +965,14 @@ def make_voice(sentences: list[tuple[str, str]], out: Path, *, engine: str = "pi
         raise PiperError("Es gibt keinen Sprechtext (nur Leerzeichen oder Emojis?).")
     if engine == "google":
         pcm, sample_rate = synth_google(todo, voice, rate)
+    elif engine == "chatterbox":
+        pcm, sample_rate = synth_chatterbox(todo, en_setting_or_default(einstellung, "chatterbox"), namen or [])
+    elif engine == "kokoro":
+        pcm, sample_rate = synth_kokoro(todo, voice, rate, en_setting_or_default(einstellung, "kokoro"))
     else:
         pcm, sample_rate = synth_piper(todo, rate)
+    if len(pcm) != len(todo):
+        raise PiperError(f"Die Stimme hat {len(pcm)} statt {len(todo)} Sätze geliefert.")
     chunks = iter(pcm)
     audio, spans = assemble([next(chunks) if said else None for said in spoken], sample_rate, pause)
     if not audio:
@@ -930,7 +980,7 @@ def make_voice(sentences: list[tuple[str, str]], out: Path, *, engine: str = "pi
     with tempfile.TemporaryDirectory(prefix="tts-stimme-") as tmp:
         raw = Path(tmp) / "roh.wav"
         write_wav(raw, audio, sample_rate)
-        finish_audio(raw, out)
+        finish_audio(raw, out, limiter=engine in EN_ENGINES)
     return {"saetze": [{"nr": i, "text": text, "start": round(a / sample_rate, 3), "ende": round(b / sample_rate, 3)}
                        for i, ((text, _), (a, b)) in enumerate(zip(sentences, spans), 1)],
             "dauer": round(audio_seconds(out), 3)}
@@ -974,6 +1024,853 @@ def voice_or_fail(sentences: list[tuple[str, str]], out: Path, **kwargs) -> dict
     return {}
 
 
+# ---------------------------------------------------------------- Englisch: Einstellung (config.json „stimme_en“)
+SPRACHEN = ("de", "en")
+EN_ENGINES = ("chatterbox", "kokoro")
+CHATTERBOX_STIMME = "standard"  # die eingebaute Standardstimme des Modells (default_voice.wav) – nie eine geklonte
+KOKORO_STANDARD = "af_heart"
+KOKORO_STIMMEN = ("af_alloy", "af_aoede", "af_bella", "af_heart", "af_jessica", "af_kore", "af_nicole", "af_nova",
+                  "af_river", "af_sarah", "am_adam", "am_echo", "am_eric", "am_fenrir", "am_liam", "am_michael",
+                  "am_onyx", "am_puck", "am_santa", "bf_alice", "bf_emma", "bf_isabella", "bf_lily", "bm_daniel",
+                  "bm_fable", "bm_george", "bm_lewis")
+KOKORO_GESPERRT = {"af_sky": "klingt nach einer bekannten Stimme eines Anbieters (Lizenzrisiko)"}
+# Standard = Platz 1 des Stimmen-Vergleichs vom 23.12.2026 (Gefühl 74, Klarheit 93 von 100)
+EN_STANDARD = {"engine": "chatterbox", "voice": CHATTERBOX_STIMME, "speed": 1.0, "satzpause": None,
+               "exaggeration": 0.6, "cfg": 0.4, "temperature": 0.8, "pruefen": 6, "threads": 4}
+EN_ZAHLEN = {"speed": (0.5, 2.0, float), "exaggeration": (0.25, 2.0, float), "cfg": (0.0, 1.0, float),
+             "temperature": (0.05, 2.0, float), "pruefen": (0, 12, int), "threads": (1, 16, int)}
+EN_TESTSATZ = "Hello! The English voice is ready."
+EN_WORTBUDGET = 170  # mehr Wörter werden mit dieser Stimme meist länger als 59 s (185 Wörter = 64,8 s)
+
+
+def en_voice_problem(engine: str, voice: object) -> str | None:
+    """None = Stimme passt zur Engine, sonst der Grund (deutsch)."""
+    if engine == "chatterbox":
+        if voice != CHATTERBOX_STIMME:
+            return (f"Chatterbox spricht nur mit seiner eingebauten Standardstimme („{CHATTERBOX_STIMME}“) – "
+                    f"„{voice}“ gibt es nicht (keine fremden oder geklonten Stimmen).")
+        return None
+    if voice in KOKORO_GESPERRT:
+        return f"Die Kokoro-Stimme {voice} wird nicht benutzt: {KOKORO_GESPERRT[voice]}."
+    if voice not in KOKORO_STIMMEN:
+        return (f"Die Kokoro-Stimme „{voice}“ gibt es nicht (englisch: af_…, am_…, bf_…, bm_…; "
+                "Liste: python3 studio/tts.py --list-voices --sprache en).")
+    return None
+
+
+def en_setting_from(raw: object) -> dict:
+    """„stimme_en“ (Objekt aus config.json) mit Standardwerten. Ungültige Angaben → Standard, der Grund steht in
+    "hinweise" (Liste deutscher Sätze)."""
+    hinweise = []
+    if not isinstance(raw, dict):
+        if raw is not None:
+            hinweise.append("„stimme_en“ in studio/config.json muss ein Objekt sein – nehme die Standardstimme.")
+        raw = {}
+    out = dict(EN_STANDARD)
+    engine = raw.get("engine", out["engine"])
+    if engine not in EN_ENGINES:
+        hinweise.append(f"„stimme_en.engine“ {json.dumps(engine, ensure_ascii=False)} gibt es nicht "
+                        "(chatterbox oder kokoro) – nehme chatterbox.")
+        engine = "chatterbox"
+    out["engine"] = engine
+    standard = CHATTERBOX_STIMME if engine == "chatterbox" else KOKORO_STANDARD
+    voice = raw.get("voice", standard)
+    problem = en_voice_problem(engine, voice)
+    if problem:
+        hinweise.append(f"{problem} Nehme {standard}.")
+        voice = standard
+    out["voice"] = voice
+    for key, (lo, hi, typ) in EN_ZAHLEN.items():
+        if key not in raw:
+            continue
+        v = raw[key]
+        if (isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v) and lo <= v <= hi
+                and (typ is float or float(v).is_integer())):
+            out[key] = typ(v)
+        else:
+            hinweise.append(f"„stimme_en.{key}“ = {json.dumps(v, ensure_ascii=False)} geht nicht "
+                            f"({lo}–{hi}) – nehme {out[key]}.")
+    if "satzpause" in raw:
+        v = raw["satzpause"]
+        if v is None or (isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v)
+                         and 0 <= v <= MAX_PAUSE):
+            out["satzpause"] = None if v is None else float(v)
+        else:
+            hinweise.append(f"„stimme_en.satzpause“ = {json.dumps(v, ensure_ascii=False)} geht nicht "
+                            f"(0–{MAX_PAUSE:g} s) – nehme „satzpause“.")
+    unbekannt = sorted(k for k in raw if k not in EN_STANDARD and not k.startswith("_"))
+    if unbekannt:
+        hinweise.append(f"„stimme_en“: {', '.join(unbekannt)} kenne ich nicht – wird ignoriert.")
+    out["hinweise"] = hinweise
+    return out
+
+
+def stimme_en_setting(path: Path | None = None) -> dict:
+    """„stimme_en“ aus studio/config.json (fehlt es: Standard Chatterbox) – siehe en_setting_from()."""
+    try:
+        raw = json.loads(Path(path or CONFIG).read_text(encoding="utf-8")).get("stimme_en")
+    except (OSError, ValueError, AttributeError):
+        raw = None
+    return en_setting_from(raw)
+
+
+def en_setting_or_default(einstellung: dict | None, engine: str) -> dict:
+    return einstellung if einstellung else en_setting_from({"engine": engine})
+
+
+def en_label(engine: str, voice: str, speed: float, einstellung: dict) -> str:
+    if engine == "chatterbox":
+        return (f"Chatterbox, Standardstimme (exaggeration {einstellung['exaggeration']:g}, "
+                f"cfg {einstellung['cfg']:g}, Temperatur {einstellung['temperature']:g})")
+    return f"Kokoro {voice}, Tempo {speed:g}"
+
+
+# ---------------------------------------------------------------- Englisch: Sprechtext
+_EN_ONES = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
+            "sixteen seventeen eighteen nineteen").split()
+_EN_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+_EN_ORDINAL = {"one": "first", "two": "second", "three": "third", "five": "fifth", "eight": "eighth",
+               "nine": "ninth", "twelve": "twelfth"}
+
+
+def en_number(n: int) -> str:
+    """Ganze Zahl als englische Wörter (US): 21 → twenty-one, 115 → one hundred fifteen, 2500 → two thousand five
+    hundred. Ab einer Billion Ziffer für Ziffer."""
+    if n < 0:
+        return "minus " + en_number(-n)
+    if n < 20:
+        return _EN_ONES[n]
+    if n < 100:
+        return _EN_TENS[n // 10] + ("" if n % 10 == 0 else "-" + _EN_ONES[n % 10])
+    if n < 1000:
+        return _EN_ONES[n // 100] + " hundred" + ("" if n % 100 == 0 else " " + en_number(n % 100))
+    if n >= 10 ** 12:
+        return " ".join(_EN_ONES[int(c)] for c in str(n))
+    for value, name in ((10 ** 9, "billion"), (10 ** 6, "million"), (1000, "thousand")):
+        if n >= value:
+            head, rest = divmod(n, value)
+            return en_number(head) + " " + name + ("" if rest == 0 else " " + en_number(rest))
+    return str(n)  # pragma: no cover
+
+
+def en_ordinal(n: int) -> str:
+    """1 → first, 22 → twenty-second, 40 → fortieth, 101 → one hundred first."""
+    words = en_number(n)
+    m = re.match(r"(.*?)([a-z]+)$", words)
+    head, last = m.group(1), m.group(2)
+    if last in _EN_ORDINAL:
+        last = _EN_ORDINAL[last]
+    elif last.endswith("y"):
+        last = last[:-1] + "ieth"
+    else:
+        last += "th"
+    return head + last
+
+
+def en_year(n: int) -> str:
+    """Jahreszahl: 1984 → nineteen eighty-four, 1905 → nineteen oh five, 2000 → two thousand, 2026 → twenty
+    twenty-six."""
+    if 2000 <= n <= 2009:
+        return "two thousand" + ("" if n == 2000 else " " + en_number(n - 2000))
+    hi, lo = divmod(n, 100)
+    if lo == 0:
+        return en_number(hi) + " hundred"
+    return en_number(hi) + " " + ("oh " + en_number(lo) if lo < 10 else en_number(lo))
+
+
+def _en_plural(words: str) -> str:
+    return words[:-1] + "ies" if words.endswith("y") else words + "s"
+
+
+def _en_digits(text: str) -> str:
+    return " ".join(_EN_ONES[int(c)] for c in text if c.isdigit())
+
+
+_EN_ANFUEHRUNG = str.maketrans({"„": '"', "“": '"', "”": '"', "«": '"', "»": '"', "″": '"',
+                                "‚": "'", "‘": "'", "’": "'", "′": "'"})
+_EN_BRUCH = {"½": ("a half", "half"), "¼": ("a quarter", "a quarter"), "¾": ("three quarters", "three quarters")}
+_EN_BRUCH_RE = re.compile(r"(\d*)\s?([½¼¾])")
+_EN_NOTRUF = re.compile(r"(?<![\w.,$€£#])911(?![\w%°]|[.,:]\d)")
+_EN_NOTRUF_RUF = re.compile(r"\b((?:call|calls|called|calling|dial|dials|dialed|dialled|dialing|dialling|ring|phone)"
+                            r"(?:\s+the)?\s+)(112|999)\b(?![.,:]\d)", re.I)
+_EN_GELD = re.compile(r"([$€£])\s?(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{2}))?(?![\d.,]\d)")
+_EN_GELD_NACH = re.compile(r"(?<![\w.,])(\d+)(?:[.,](\d{2}))?\s?€")
+_EN_WAEHRUNG = {"$": ("dollar", "dollars", "cent", "cents"), "€": ("euro", "euros", "cent", "cents"),
+                "£": ("pound", "pounds", "penny", "pence")}
+_EN_PROZENT = re.compile(r"(?<![\w.,])(\d+(?:\.\d+)?)\s?%")
+_EN_GRAD = re.compile(r"(?<![\w.,])(\d+)\s?°\s?([CF](?![a-z]))?")
+_EN_UHR = re.compile(r"(?<![\w.:])([01]?\d|2[0-3]):([0-5]\d)(?![\d:])(?:\s?([ap])\.?\s?m\b\.?)?", re.I)
+_EN_AMPM = re.compile(r"(?<![\w.,:])(\d{1,2})\s?([ap])\.?\s?m\b\.?", re.I)
+_EN_BIS = re.compile(r"(?<![\w.,])(\d+)\s?[–—]\s?(\d+)(?![\w]|[.,]\d)|(?<![\w.,-])(\d+)-(\d+)(?![\w-]|[.,]\d)")
+_EN_MAL = re.compile(r"(?<![\w.,])(\d+)\s?[×x·]\s?(\d+)(?![\w]|[.,]\d)")
+_EN_MAL_WORT = re.compile(r"(?<![\w.,])(\d+)x\b")
+_EN_ORD = re.compile(r"(?<![\w.,])(\d+)(st|nd|rd|th)\b", re.I)
+_EN_JAHRZEHNT = re.compile(r"(?<![\w.,])'?(\d0|1[1-9]\d0|20\d0)'?s\b")
+_EN_NUMMER = re.compile(r"#\s?(\d+)\b")
+_EN_JAHR = re.compile(r"\b(in|since|from|until|till|by|of|year|summer|winter|spring|fall|autumn|around)(\s+)"
+                      r"(1[1-9]\d\d|20\d\d)(?![\w]|[.,]\d)", re.I)
+_EN_KOMMAZAHL = re.compile(r"(?<![\w.,])(\d+)\.(\d+)(?![\w]|[.,]\d)")
+_EN_TAUSEND = re.compile(r"(?<![\w.,])\d{1,3}(?:,\d{3})+(?![\w]|[.,]\d)")
+_EN_GANZ = re.compile(r"(?<![\w.,])\d+(?![\w]|[.,]\d)")
+_EN_KURZ = (  # nur fürs Sprechen; mit Punkt mitten im Satz bricht englisch_probleme() vorher ab
+    (re.compile(r"\bMrs\b\.?"), "Missus"), (re.compile(r"\bMr\b\.?"), "Mister"), (re.compile(r"\bMs\b\.?"), "Miz"),
+    (re.compile(r"\bDr\b\.?(?=\s+[A-Z])"), "Doctor"), (re.compile(r"\bSt\b\.?(?=\s+[A-Z])"), "Saint"),
+    (re.compile(r"\bMt\b\.?(?=\s+[A-Z])"), "Mount"), (re.compile(r"\bProf\b\.?(?=\s+[A-Z])"), "Professor"),
+    (re.compile(r"\betc\b\.?", re.I), "et cetera"), (re.compile(r"\be\.g\.,?", re.I), "for example,"),
+    (re.compile(r"\bi\.e\.,?", re.I), "that is,"), (re.compile(r"\bvs\b\.?", re.I), "versus"),
+    (re.compile(r"(?<![\w'])(?:OK|O\.K\.|ok|Ok)(?![\w'])"), "okay"), (re.compile(r"\s&\s"), " and "),
+)
+_EN_STRICH = re.compile(r"\s*[—–]\s*|\s+-\s+")
+_EN_GROSS = re.compile(r"\b[A-Z]{2,}\b")
+_EN_KUERZEL = frozenset({"TV", "UK", "US", "USA", "DJ", "ID", "UFO", "CD", "DVD", "PC", "SOS", "DNA", "ABC", "II",
+                         "III", "IV", "VI", "VII", "VIII", "IX", "XI", "XII", "XL", "XXL", "BFF", "PE", "ATM"})
+
+
+def _en_geld(m: re.Match) -> str:
+    one, many, cent_one, cents = _EN_WAEHRUNG[m.group(1)]
+    whole = int(m.group(2).replace(",", ""))
+    words = f"{en_number(whole)} {one if whole == 1 else many}"
+    if m.group(3) and int(m.group(3)):
+        c = int(m.group(3))
+        words += f" and {en_number(c)} {cent_one if c == 1 else cents}"
+    return words
+
+
+def _en_euro_nach(m: re.Match) -> str:
+    whole = int(m.group(1))
+    words = f"{en_number(whole)} {'euro' if whole == 1 else 'euros'}"
+    if m.group(2) and int(m.group(2)):
+        c = int(m.group(2))
+        words += f" and {en_number(c)} {'cent' if c == 1 else 'cents'}"
+    return words
+
+
+def _en_uhr(m: re.Match) -> str:
+    h, mi = int(m.group(1)), int(m.group(2))
+    h12 = h - 12 if h > 12 else (12 if h == 0 else h)
+    words = en_number(h12) + (" o'clock" if mi == 0 and not m.group(3) else
+                              "" if mi == 0 else f" oh {en_number(mi)}" if mi < 10 else f" {en_number(mi)}")
+    return words + (f" {m.group(3).upper()} M" if m.group(3) else "") + ("." if m.group().endswith(".") else "")
+
+
+def _en_kommazahl(m: re.Match) -> str:
+    return f"{en_number(int(m.group(1)))} point {_en_digits(m.group(2))}"
+
+
+def speech_text_en(text: str) -> str:
+    """Englischen Text nur fürs Sprechen anpassen; die Untertitel behalten den Text der Geschichte.
+
+    Zahlen als Wörter (60 → sixty, 3rd → third, 3.5 → three point five, $5 → five dollars, 50% → fifty percent,
+    7:30 → seven thirty, 10–11 → ten to eleven, in 1984 → in nineteen eighty-four), 911 als Ziffern („nine one
+    one“, 112/999 nach call/dial), Abkürzungen ausgeschrieben (Mr → Mister), Gedankenstriche als Pause, Wörter in
+    GROSSBUCHSTABEN normal geschrieben (sonst buchstabiert die Stimme sie), Emojis weg, Anführungszeichen gerade.
+    """
+    text = _KEYCAP.sub(r"\1", str(text or ""))
+    text = _EMOJI.sub(lambda m: "" if re.match(r"[.,!?;:…]|$", m.string[m.end():]) else " ", text)
+    text = text.translate(_EN_ANFUEHRUNG)
+    text = _EN_BRUCH_RE.sub(lambda m: (f"{en_number(int(m.group(1)))} and {_EN_BRUCH[m.group(2)][0]}" if m.group(1)
+                                       else f" {_EN_BRUCH[m.group(2)][1]}"), text)
+    text = _EN_NOTRUF.sub("nine one one", text)
+    text = _EN_NOTRUF_RUF.sub(lambda m: m.group(1) + _en_digits(m.group(2)), text)
+    text = _EN_GELD.sub(_en_geld, text)
+    text = _EN_GELD_NACH.sub(_en_euro_nach, text)
+    text = _EN_PROZENT.sub(lambda m: (_en_kommazahl(re.match(r"(\d+)\.(\d+)", m.group(1))) if "." in m.group(1)
+                                      else en_number(int(m.group(1)))) + " percent", text)
+    text = _EN_GRAD.sub(lambda m: en_number(int(m.group(1))) + (" degree" if m.group(1) == "1" else " degrees")
+                        + {"C": " Celsius", "F": " Fahrenheit"}.get(m.group(2) or "", ""), text)
+    text = _EN_UHR.sub(_en_uhr, text)
+    text = _EN_AMPM.sub(lambda m: f"{en_number(int(m.group(1)))} {m.group(2).upper()} M"
+                        + ("." if m.group().endswith(".") else ""), text)
+    text = _EN_BIS.sub(lambda m: (f"{en_number(int(m.group(1)))} to {en_number(int(m.group(2)))}" if m.group(1)
+                                  else f"{en_number(int(m.group(3)))} to {en_number(int(m.group(4)))}"), text)
+    text = _EN_MAL.sub(lambda m: f"{en_number(int(m.group(1)))} times {en_number(int(m.group(2)))}", text)
+    text = _EN_MAL_WORT.sub(lambda m: f"{en_number(int(m.group(1)))} times", text)
+    text = _EN_ORD.sub(lambda m: en_ordinal(int(m.group(1))), text)
+    text = _EN_JAHRZEHNT.sub(lambda m: _en_plural(en_year(int(m.group(1))) if len(m.group(1)) == 4
+                                                  else en_number(int(m.group(1)))), text)
+    text = _EN_NUMMER.sub(lambda m: f"number {en_number(int(m.group(1)))}", text)
+    text = _EN_JAHR.sub(lambda m: m.group(1) + m.group(2) + en_year(int(m.group(3))), text)
+    text = _EN_KOMMAZAHL.sub(_en_kommazahl, text)
+    text = _EN_TAUSEND.sub(lambda m: en_number(int(m.group().replace(",", ""))), text)
+    text = _EN_GANZ.sub(lambda m: en_number(int(m.group())), text)
+    for pattern, worte in _EN_KURZ:
+        text = pattern.sub(worte, text)
+    text = _EN_STRICH.sub(", ", text)
+    text = _EN_GROSS.sub(lambda m: m.group() if m.group() in _EN_KUERZEL else m.group().capitalize(), text)
+    text = re.sub(r"\s+([,.!?;:…])", r"\1", " ".join(text.split()))
+    return re.sub(r",(?=[,.!?])", "", text).strip(" ,")
+
+
+def voice_sentences_en(text: str, aussprache: dict[str, str] | None = None) -> list[tuple[str, str]]:
+    """Wie voice_sentences(), englisch: je Satz (Text wie in der Geschichte, Text wie gesprochen). Das Feld
+    "aussprache" wirkt zuerst – auf die Wörter, wie sie im Text stehen –, danach speech_text_en()."""
+    return [(sentence, speech_text_en(aussprechen(sentence, aussprache))) for sentence in split_sentences(text)]
+
+
+# ---------------------------------------------------------------- Englisch: Prüfung des Textes vor dem Sprechen
+_EN_TITEL_PUNKT = re.compile(r"\b(Mr|Mrs|Ms|Mx|Dr|St|Mt|Prof|Jr|Sr|Lt|Capt|Sgt|Col|Gen|Gov|Rev|Hon|vs|Fig)\.(?=\s+\S)")
+_EN_NR_PUNKT = re.compile(r"\bNo\.(?=\s*\d)")
+_EN_KUERZEL_PUNKT = re.compile(r"(?<![\w.])(?:[A-Za-z]\.){2,}(?=\s+\S)")
+_EN_KLEIN_NACH_PUNKT = re.compile(r"\b(etc|approx|incl|min|max|ca|esp)\.(?=\s+[a-z])", re.I)
+_EN_DREI_PUNKTE = re.compile(r"\.\.\.(?=\s+[a-z])")
+_EN_AUSGESCHRIEBEN = {"Mr": "Mister", "Mrs": "Missus", "Ms": "Miss", "Mx": "Mix", "Dr": "Doctor",
+                      "St": "Saint oder Street", "Mt": "Mount", "Prof": "Professor", "Jr": "Junior", "Sr": "Senior",
+                      "Lt": "Lieutenant", "Capt": "Captain", "Sgt": "Sergeant", "Col": "Colonel", "Gen": "General",
+                      "Gov": "Governor", "Rev": "Reverend", "Hon": "Honorable", "vs": "versus", "Fig": "figure"}
+REPO = Path(__file__).resolve().parents[1]
+
+
+def englisch_probleme(text: str) -> list[str]:
+    """Stellen, an denen die gemeinsame Satzgrenze (nach . ! ? : und Leerzeichen – wie Engine, Untertitel und
+    Original) einen englischen Satz falsch teilen würde. Leer = alles gut."""
+    probleme = []
+    for m in _EN_TITEL_PUNKT.finditer(text):
+        wort = m.group(1)
+        probleme.append(f"„{wort}.“ würde den Satz teilen (nach jedem Punkt mit Leerzeichen beginnt ein neuer "
+                        f"Satz) – schreib „{_EN_AUSGESCHRIEBEN.get(wort, wort)}“ aus.")
+    for _ in _EN_NR_PUNKT.finditer(text):
+        probleme.append("„No.“ vor einer Zahl würde den Satz teilen – schreib „number“ aus.")
+    for m in _EN_KUERZEL_PUNKT.finditer(text):
+        probleme.append(f"„{m.group()}“ würde den Satz teilen – ohne Punkte oder ausgeschrieben schreiben "
+                        "(z. B. „in the morning“ statt „a.m.“, „for example“ statt „e.g.“).")
+    for m in _EN_KLEIN_NACH_PUNKT.finditer(text):
+        probleme.append(f"„{m.group()}“ mitten im Satz würde den Satz teilen – ausschreiben oder anders sagen.")
+    for _ in _EN_DREI_PUNKTE.finditer(text):
+        probleme.append("„...“ mitten im Satz würde den Satz teilen – „…“ (ein Zeichen) oder ein Komma nehmen.")
+    return list(dict.fromkeys(probleme))
+
+
+def original_satzzahl(story: dict, story_path: Path) -> tuple[int, Path] | None:
+    """(Satzzahl, Pfad) der Original-Geschichte aus dem Feld "original" – oder None (kein Feld, nicht lesbar)."""
+    orig = story.get("original") if isinstance(story, dict) else None
+    if not isinstance(orig, str) or not orig.strip():
+        return None
+    p = Path(orig.strip())
+    for cand in ([p] if p.is_absolute() else [REPO / p, story_path.resolve().parent / p]):
+        if cand.is_file():
+            try:
+                data = json.loads(cand.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                return None
+            text = data.get("text") if isinstance(data, dict) else None
+            return (len(split_sentences(text)), cand) if isinstance(text, str) and text.strip() else None
+    return None
+
+
+EN_NAMEN = ("Jori", "Pia", "Bolzen", "Cubey", "Eckbert", "Eckhausen", "Kreide", "Mehlig", "Funkel", "Berta",
+            "Rosine", "Wolle", "Brummi", "Grollo", "Jaro", "Sparkfist", "Buddy", "Finn", "Emma", "Jack")
+
+
+def asr_namen(spoken: list[str], aussprache: dict[str, str] | None = None) -> list[str]:
+    """Namen für die Prüfung mit der Spracherkennung (dort zählt eine ähnliche Schreibweise als richtig): die
+    wiederkehrenden Namen (ENGLISCH.md), großgeschriebene Wörter mitten im Satz und die Schreibweisen aus
+    "aussprache"."""
+    found = set(EN_NAMEN) | {w for laut in (aussprache or {}).values() for w in re.findall(r"[^\W\d_]+", laut)}
+    for sentence in spoken:
+        for word in re.findall(r"[^\W\d_][\w'’-]*", sentence)[1:]:
+            if word[0].isupper() and len(word) >= 3 and not word.isupper():
+                found.add(word.strip("'’"))
+    return sorted(found)
+
+
+# ---------------------------------------------------------------- Englisch: Einrichtung (Umgebungen, Modelle)
+HF = "https://huggingface.co/"
+CB_REV = "3cab09af388d3f02bba43443fce88c1f4525ac43"  # onnx-community/chatterbox-ONNX (Export von ResembleAI/chatterbox)
+CB_URL = f"{HF}onnx-community/chatterbox-ONNX/resolve/{CB_REV}/"
+CB_FILES = {  # Datei: (Bytes, SHA-256) – MIT (Model-Card), fester Stand
+    "tokenizer.json": (28543, "ecddf6aaae85e271610a2743409f7e447886957d0b0836687c1eaec5ccac2891"),
+    "default_voice.wav": (714320, "3ebc531cdaba358a327099c1c4f0448026719957bcf4d8e9868767f227e02f4e"),
+    "onnx/embed_tokens.onnx": (13286, "160722ec14789f616abdb1e31916cbbf9223c03fde0ab546d64ca74fb72e430b"),
+    "onnx/embed_tokens.onnx_data": (61640704, "898c563c3a5ca1b9ea10ce89b0cdcf252b0bb5ab460dfc4eadea003b56e5d2ee"),
+    "onnx/speech_encoder.onnx": (1184608, "8f1c8a0f89b77bf9cd5dd8f2e034eb2c79dc00fe70d41196b28c257643b00ccb"),
+    "onnx/speech_encoder.onnx_data": (591274880, "04431dcef6325c54b02de2219845888b464bcd1f1ac2f8839c2fecd1ed2ef294"),
+}
+CB_LM_FILES = {  # nur, um das 8-Bit-Sprachmodell zu bauen
+    "onnx/language_model.onnx": (171387, "861a34585605e8ad671051788afc495dcbeaee833a41523a1b33aded9c3babc7"),
+    "onnx/language_model.onnx_data": (2080632832, "efe9a1173c40d50bc651cb96ebff9f23d6f20d5b3a11b0685510e3a3facdbcf1"),
+}
+CB_Q8_FILES = {  # so hat quantisieren() es am 20.12.2026 gebaut (gemessener Stand)
+    "language_model_q8.onnx": (217138, "2075e36b74f408480418fbd0401b2b9671c23cf3196b2e6efcefc393e7932e71"),
+    "language_model_q8.onnx_data": (609474816, "9bc751157ec8f21afa970aed9a5705fc7cc3d65e9acf980bbd422061348e7c79"),
+}
+CB_TURBO_REV = "d21799bd0354adb85e348b8a0442a8405110a2cf"  # ResembleAI/chatterbox-turbo-ONNX (MIT)
+CB_TURBO_URL = f"{HF}ResembleAI/chatterbox-turbo-ONNX/resolve/{CB_TURBO_REV}/"
+CB_TURBO_FILES = {
+    "onnx/conditional_decoder.onnx": (1889468, "8c43f3a1d0ddb1a86e226a244d7cda5396c67f5c6412789c23900c646e3ffc50"),
+    "onnx/conditional_decoder.onnx_data": (768593792,
+                                           "05f162a519f3e9abaf0b7337ae037f4af8b2b30c4455d39b2c61ed3a9b2b5476"),
+}
+WHISPER_REV = "d1d751a5f8271d482d14ca55d9e2deeebbae577f"  # Systran/faster-whisper-small.en (MIT) – nur zum Prüfen
+WHISPER_URL = f"{HF}Systran/faster-whisper-small.en/resolve/{WHISPER_REV}/"
+WHISPER_FILES = {
+    "config.json": (2657, "666a9605530ac1f61fa8177f3702b4dacec9966749e42610839fcc32661d5fae"),
+    "model.bin": (483545366, "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a"),
+    "tokenizer.json": (2128466, "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df"),
+    "vocabulary.txt": (422309, "ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf"),
+}
+KOKORO_URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"  # Kokoro-82M, Apache-2.0
+KOKORO_FILES = {
+    "kokoro-v1.0.onnx": (325505369, "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a"),
+    "voices-v1.0.bin": (28214398, "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"),
+}
+CB_HELPER = Path(__file__).resolve().with_name("chatterbox_sprechen.py")  # läuft im chatterbox-venv
+KOKORO_HELPER = Path(__file__).resolve().with_name("kokoro_sprechen.py")  # läuft im kokoro-venv
+EN_VENVS = {  # alles mit fester Version, damit jeder Lauf gleich klingt (nur installiert und ausgeführt)
+    "chatterbox": {
+        "ordner": "chatterbox-venv", "marker": "rryum-chatterbox.txt", "helper": CB_HELPER, "name": "Chatterbox",
+        "versionen": {"numpy": "2.5.5", "onnxruntime": "1.32.0", "onnx": "1.24.0", "tokenizers": "0.23.3",
+                      "faster-whisper": "1.2.1", "ctranslate2": "4.9.4", "av": "19.1.0"},
+        "extra": ()},
+    "kokoro": {
+        "ordner": "kokoro-venv", "marker": "rryum-kokoro.txt", "helper": KOKORO_HELPER, "name": "Kokoro",
+        "versionen": {"kokoro-onnx": "0.6.1", "misaki": "0.9.4", "onnxruntime": "1.32.0", "numpy": "2.5.5",
+                      "spacy": "3.8.21", "en_core_web_sm": "3.8.0"},
+        "extra": ("num2words==0.5.6",),
+        "url": {"en_core_web_sm": "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/"
+                                  "en_core_web_sm-3.8.0-py3-none-any.whl#sha256="
+                                  "1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85"}},
+}
+EN_UNFERTIG = "Installation nicht abgeschlossen"
+EN_BEREIT = "englisch-bereit.txt"  # liegt in ~/.cache/rryum/, sobald die englische Stimme einmal gesprochen hat
+
+
+def en_requirements(art: str) -> list[str]:
+    spec = EN_VENVS[art]
+    urls = spec.get("url", {})
+    return [f"{name} @ {urls[name]}" if name in urls else f"{name}=={version}"
+            for name, version in spec["versionen"].items()] + list(spec["extra"])
+
+
+@contextlib.contextmanager
+def en_lock():
+    """Nur eine Einrichtung der englischen Stimme gleichzeitig (z. B. Sitzungsstart im Hintergrund + Tageslauf)."""
+    folder = cache_dir()
+    folder.mkdir(parents=True, exist_ok=True)
+    fd = os.open(folder / ".englisch.lock", os.O_CREAT | os.O_RDWR, 0o644)
+    try:
+        if fcntl is not None:
+            try:
+                fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                print("Die englische Stimme wird gerade schon eingerichtet (z. B. beim Sitzungsstart) – warte …",
+                      flush=True)
+                fcntl.flock(fd, fcntl.LOCK_EX)
+        yield
+    finally:
+        if fcntl is not None:
+            fcntl.flock(fd, fcntl.LOCK_UN)
+        os.close(fd)
+
+
+def en_venv_problem(art: str) -> str | None:
+    """None = die Python-Umgebung art ("chatterbox"/"kokoro") ist in Ordnung, sonst der Grund."""
+    spec = EN_VENVS[art]
+    venv = cache_dir() / spec["ordner"]
+    py = venv_python(venv)
+    if not py.exists():
+        return "Python fehlt"
+    try:
+        complete = (venv / spec["marker"]).read_text(encoding="utf-8") == "\n".join(en_requirements(art)) + "\n"
+    except OSError:
+        complete = False
+    if not complete:
+        return EN_UNFERTIG
+    try:
+        r = _run([str(py), "-I", str(spec["helper"]), "--check"], timeout=300)
+    except PiperError as e:
+        return str(e)
+    if r.returncode != 0:
+        return _tail(r.stderr, 1)
+    try:
+        found = json.loads(r.stdout.strip().splitlines()[-1])
+    except (ValueError, IndexError):
+        return "die Prüfung lieferte keine Antwort"
+    if not isinstance(found, dict):
+        return "die Prüfung lieferte keine Antwort"
+    wrong = [f"{name} {found.get(name)} statt {version}" for name, version in spec["versionen"].items()
+             if found.get(name) != version]
+    return ", ".join(wrong) or None
+
+
+def en_pip_install(venv: Path, art: str) -> None:
+    """Die festen Pakete in venv installieren (pip lässt Vorhandenes stehen) und die Fertig-Marke schreiben."""
+    spec = EN_VENVS[art]
+    reqs = en_requirements(art)
+    r = _run([str(venv_python(venv)), "-m", "pip", "install", "--disable-pip-version-check", "--no-input",
+              "--only-binary=:all:", *reqs], timeout=2400)
+    if r.returncode != 0:
+        raise PiperError(pip_problem(r.stdout + "\n" + r.stderr, f"die Pakete für {spec['name']}"))
+    (venv / spec["marker"]).write_text("\n".join(reqs) + "\n", encoding="utf-8")
+
+
+def ensure_en_venv(art: str) -> Path:
+    """Python für Chatterbox bzw. Kokoro bereitstellen. Eine vorhandene Umgebung ohne Fertig-Marke wird nur ergänzt
+    (pip installiert, was fehlt); eine kaputte wird einmal neu gebaut."""
+    spec = EN_VENVS[art]
+    venv = cache_dir() / spec["ordner"]
+    if venv.exists() or venv.is_symlink():
+        problem = en_venv_problem(art)
+        if problem is None:
+            return venv_python(venv)
+        if problem == EN_UNFERTIG:
+            print(f"Ergänze die Python-Umgebung für {spec['name']} ({venv}; pip lädt nur, was fehlt) …", flush=True)
+            en_pip_install(venv, art)
+            problem = en_venv_problem(art)
+            if problem is None:
+                return venv_python(venv)
+        print(f"Die Python-Umgebung für {spec['name']} ist kaputt ({problem}) – sie wird neu gebaut …", flush=True)
+        _remove(venv)
+    else:
+        print(f"Richte die Python-Umgebung für {spec['name']} ein (einmalig, 1–5 Minuten): {venv}", flush=True)
+    venv.parent.mkdir(parents=True, exist_ok=True)
+    r = _run([sys.executable, "-m", "venv", str(venv)], timeout=600)
+    if r.returncode != 0:
+        shutil.rmtree(venv, ignore_errors=True)
+        raise PiperError("Eine eigene Python-Umgebung ließ sich nicht anlegen (python3 -m venv):\n"
+                         f"{_tail(r.stderr or r.stdout, 6)}\n"
+                         "Auf Debian/Ubuntu fehlt dann meist das Paket python3-venv (apt-get install -y python3-venv).")
+    en_pip_install(venv, art)
+    problem = en_venv_problem(art)
+    if problem:
+        raise PiperError(f"Die Python-Umgebung {venv} ist auch nach dem Neubau nicht nutzbar: {problem}")
+    return venv_python(venv)
+
+
+def _datei_ok(path: Path, size: int, sha256: str, gruendlich: bool = False) -> bool:
+    """Datei da, richtige Größe und Prüfsumme. Schnell über die Prüfdatei <name>.sha256 (nach dem ersten
+    vollständigen Prüfen geschrieben); gruendlich=True rechnet die Prüfsumme immer neu."""
+    try:
+        if not path.is_file() or path.stat().st_size != size:
+            return False
+    except OSError:
+        return False
+    mark = path.with_name(path.name + ".sha256")
+    if not gruendlich:
+        try:
+            if mark.read_text(encoding="utf-8").split()[0] == sha256:
+                return True
+        except (OSError, IndexError):
+            pass
+    if _sha256_file(path) != sha256:
+        return False
+    with contextlib.suppress(OSError):
+        mark.write_text(sha256 + "\n", encoding="utf-8")
+    return True
+
+
+def fetch_en(url: str, dest: Path, size: int, sha256: str, gruendlich: bool = False) -> Path:
+    """Wie fetch(): lädt url nach dest (Temp-Datei + Umbenennen), Größe und SHA-256 geprüft, 2 Wiederholungen."""
+    for old in dest.parent.glob(f"{dest.name}.*.part") if dest.parent.is_dir() else ():
+        with contextlib.suppress(OSError):
+            if time.time() - old.stat().st_mtime > 600:
+                old.unlink()
+    if _datei_ok(dest, size, sha256, gruendlich):
+        return dest
+    if dest.exists():
+        print(f"{dest.name} ist unvollständig oder beschädigt – wird neu geladen.", flush=True)
+        _remove(dest)
+        dest.with_name(dest.name + ".sha256").unlink(missing_ok=True)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    shown = f"{size / 1e6:.0f} MB" if size >= 1e6 else f"{max(round(size / 1000), 1)} KB"
+    for attempt in range(len(RETRY_WAITS) + 1):
+        part = dest.with_name(f"{dest.name}.{os.getpid()}.part")
+        print(f"Lade {dest.name} ({shown}) …", end="", flush=True)
+        try:
+            try:
+                _download(url, part, size, sha256)
+            finally:
+                print(flush=True)
+            os.replace(part, dest)
+            with contextlib.suppress(OSError):
+                dest.with_name(dest.name + ".sha256").write_text(sha256 + "\n", encoding="utf-8")
+            return dest
+        except _Transient as e:
+            part.unlink(missing_ok=True)
+            if attempt == len(RETRY_WAITS):
+                host = e.host or urllib.parse.urlsplit(url).hostname
+                raise PiperError(
+                    f"{dest.name} ließ sich nach {attempt + 1} Versuchen nicht laden: {e}.\n"
+                    f"Tipp: Bleibt das so, prüfe, ob {host} in den Einstellungen der Cloud-Umgebung "
+                    f"„{ENV_NAME}“ erlaubt ist (Netzwerkzugriff → erlaubte Hosts).") from None
+            print(f"{e} – neuer Versuch in {RETRY_WAITS[attempt]} s …", file=sys.stderr, flush=True)
+            time.sleep(RETRY_WAITS[attempt])
+        except BaseException:
+            part.unlink(missing_ok=True)
+            raise
+    raise AssertionError("unreachable")
+
+
+def ensure_q8(py: Path, modelle: Path, gruendlich: bool = False) -> None:
+    """8-Bit-Sprachmodell bereitstellen: vorhanden und geprüft – sonst aus dem fp32-Modell (2 GB) bauen."""
+    d = modelle / "onnx"
+    mark = d / "language_model_q8.ok"
+    files = [d / name for name in CB_Q8_FILES]
+    try:
+        known = json.loads(mark.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        known = None
+    if isinstance(known, dict) and all(isinstance(known.get(p.name), list) and len(known[p.name]) == 2
+                                       and p.is_file() and p.stat().st_size == known[p.name][0] for p in files):
+        if not gruendlich or all(_sha256_file(p) == known[p.name][1] for p in files):
+            return
+    if all(_datei_ok(p, *CB_Q8_FILES[p.name], gruendlich=True) for p in files):  # schon da (gemessener Stand)
+        mark.write_text(json.dumps({p.name: list(CB_Q8_FILES[p.name]) for p in files}) + "\n", encoding="utf-8")
+        return
+    mark.unlink(missing_ok=True)
+    for name, (size, sha256) in CB_LM_FILES.items():
+        fetch_en(CB_URL + name, modelle / name, size, sha256)
+    print("Baue das 8-Bit-Sprachmodell (einmalig, einige Minuten) …", flush=True)
+    r = _run([str(py), "-I", str(CB_HELPER), "--quantisieren", "--modelle", str(modelle)], timeout=5400)
+    if r.returncode != 0 or not all(p.is_file() for p in files):
+        raise PiperError(f"Das 8-Bit-Sprachmodell ließ sich nicht bauen:\n{_tail(r.stderr, 6)}")
+    found = {p.name: [p.stat().st_size, _sha256_file(p)] for p in files}
+    if any(found[name] != list(want) for name, want in CB_Q8_FILES.items()):
+        print("Hinweis: Das 8-Bit-Sprachmodell weicht vom gemessenen Stand ab (andere Paket-Version?). Es wird "
+              "trotzdem benutzt – die Prüfung jedes Satzes bleibt an.", file=sys.stderr)
+    mark.write_text(json.dumps(found) + "\n", encoding="utf-8")
+
+
+def ensure_chatterbox(gruendlich: bool = False) -> dict:
+    """Alles für Chatterbox in ~/.cache/rryum/: Python-Umgebung, Modelle, Turbo-Decoder, 8-Bit-Sprachmodell und
+    die Spracherkennung für die Prüfung. Gibt die Pfade zurück."""
+    with en_lock():
+        py = ensure_en_venv("chatterbox")
+        modelle = cache_dir() / "chatterbox-onnx" / CB_REV
+        for name, (size, sha256) in CB_FILES.items():
+            fetch_en(CB_URL + name, modelle / name, size, sha256, gruendlich)
+        turbo = cache_dir() / "chatterbox-turbo-onnx" / CB_TURBO_REV
+        for name, (size, sha256) in CB_TURBO_FILES.items():
+            fetch_en(CB_TURBO_URL + name, turbo / name, size, sha256, gruendlich)
+        ensure_q8(py, modelle, gruendlich)
+        whisper = cache_dir() / "whisper-small.en" / WHISPER_REV
+        for name, (size, sha256) in WHISPER_FILES.items():
+            fetch_en(WHISPER_URL + name, whisper / name, size, sha256, gruendlich)
+    return {"python": py, "modelle": modelle, "decoder": turbo / "onnx" / "conditional_decoder.onnx", "asr": whisper}
+
+
+def ensure_kokoro(gruendlich: bool = False) -> dict:
+    """Alles für Kokoro in ~/.cache/rryum/: Python-Umgebung, Modell und Stimmen."""
+    with en_lock():
+        py = ensure_en_venv("kokoro")
+        folder = cache_dir() / "kokoro"
+        for name, (size, sha256) in KOKORO_FILES.items():
+            fetch_en(KOKORO_URL + name, folder / name, size, sha256, gruendlich)
+    return {"python": py, "modell": folder / "kokoro-v1.0.onnx", "stimmen": folder / "voices-v1.0.bin"}
+
+
+def mark_en_ready(engine: str) -> None:
+    with contextlib.suppress(OSError):
+        (cache_dir() / EN_BEREIT).write_text(f"{engine}\n", encoding="utf-8")
+
+
+# ---------------------------------------------------------------- Englisch: Sprechen
+def _run_live(cmd: list[str], timeout: float, stdin: str | None = None) -> subprocess.CompletedProcess:
+    """Wie _run(), aber die Fortschritts-Zeilen des Hilfsskripts (stderr) erscheinen sofort, eingerückt auf
+    stdout – ein langer Lauf ist so nie stumm. stderr steht danach trotzdem im Ergebnis (für Fehlermeldungen)."""
+    try:
+        proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL if stdin is None else subprocess.PIPE,
+                                stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, encoding="utf-8",
+                                errors="replace")
+    except OSError as e:
+        raise PiperError(f"{cmd[0]} lässt sich nicht starten ({e}).") from None
+    out, err = [], []
+
+    def pump_err():
+        for line in proc.stderr:
+            err.append(line)
+            print("  " + _redact(line.rstrip()), flush=True)
+
+    readers = [threading.Thread(target=lambda: out.append(proc.stdout.read()), daemon=True),
+               threading.Thread(target=pump_err, daemon=True)]
+    for t in readers:
+        t.start()
+    try:
+        if stdin is not None:
+            with contextlib.suppress(BrokenPipeError, OSError):
+                proc.stdin.write(stdin)
+            with contextlib.suppress(BrokenPipeError, OSError):
+                proc.stdin.close()
+        proc.wait(timeout=timeout)
+    except subprocess.TimeoutExpired:
+        proc.kill()
+        proc.wait()
+        raise PiperError(f"{Path(cmd[0]).name} hat nach {timeout:.0f} s nicht geantwortet und wurde "
+                         "abgebrochen.") from None
+    finally:
+        for t in readers:
+            t.join(timeout=30)
+    return subprocess.CompletedProcess(cmd, proc.returncode, "".join(out), "".join(err))
+
+
+def _helper_report(r: subprocess.CompletedProcess, label: str, count: int) -> dict:
+    if r.returncode != 0:
+        raise PiperError(f"{label} konnte den Text nicht sprechen:\n{_tail(r.stderr, 6)}")
+    try:
+        info = json.loads(r.stdout.strip().splitlines()[-1])
+        names = [Path(str(item["datei"])).name for item in info["saetze"]]
+        sample_rate = int(info["abtastrate"])
+    except (ValueError, IndexError, KeyError, TypeError):
+        raise PiperError(f"{label} hat keine verständliche Antwort geliefert:\n{_tail(r.stdout, 3)}") from None
+    if len(names) != count or sample_rate <= 0:
+        raise PiperError(f"{label} hat {len(names)} statt {count} Sätze geliefert.")
+    info["_namen"], info["_rate"] = names, sample_rate
+    return info
+
+
+def report_check(items: list[dict], sentences: list[str], zeit: dict | None = None) -> None:
+    """Ergebnis der Prüfung mit der Spracherkennung, kurz und deutsch (auf stdout; Problemsätze auf stderr)."""
+    checked = [x for x in items if "fehler" in x]
+    if not checked:
+        return
+    first = sum(1 for x in checked if x.get("versuche", 1) == 1 and x.get("fehler") == 0)
+    redo = [(i, x) for i, x in enumerate(items, 1) if x.get("versuche", 1) > 1]
+    bad = [(i, x) for i, x in enumerate(items, 1) if x.get("fehler", 0) > 0 or not x.get("anfang_ok", True)]
+    line = f"Prüfung (Spracherkennung): {first} von {len(items)} Sätzen beim 1. Versuch richtig"
+    if redo:
+        line += ", neu gesprochen: " + ", ".join(f"Satz {i} ({x['versuche']} Versuche)" for i, x in redo)
+    print(line + ("." if not bad else "."), flush=True)
+    for i, x in bad:
+        print(f"Hinweis: Satz {i} klingt evtl. nicht ganz sauber (bester von {x.get('versuche', 1)} Versuchen) – "
+              f"gehört: „{x.get('gehoert', '')}“, Text: „{sentences[i - 1]}“. Bitte anhören.", file=sys.stderr)
+    if zeit and zeit.get("faktor"):
+        print(f"Rechenzeit: {zeit.get('gesamt_s')} s für {zeit.get('sprache_s')} s Sprache "
+              f"({zeit['faktor']:g}-fach).", flush=True)
+
+
+def synth_chatterbox(sentences: list[str], einstellung: dict, namen: list[str]) -> tuple[list[bytes], int]:
+    """Spricht jeden Satz einzeln mit Chatterbox (ein Aufruf, Modelle einmal geladen) und prüft jeden Satz mit der
+    Spracherkennung (bis zu "pruefen" Runden mit neuen Versuchen): (Audio je Satz, Abtastrate)."""
+    if not CB_HELPER.is_file():
+        raise PiperError(f"Das Hilfsskript {CB_HELPER} fehlt (gehört zum Repository).")
+    teile = ensure_chatterbox()
+    with tempfile.TemporaryDirectory(prefix="tts-chatterbox-") as tmp:
+        cmd = [str(teile["python"]), "-I", str(CB_HELPER), "--saetze", "--modelle", str(teile["modelle"]),
+               "--decoder", str(teile["decoder"]), "--ordner", tmp,
+               "--exaggeration", f"{einstellung['exaggeration']:g}", "--cfg", f"{einstellung['cfg']:g}",
+               "--temperature", f"{einstellung['temperature']:g}", "--threads", str(einstellung["threads"]),
+               "--asr", str(teile["asr"]), "--pruefen", str(einstellung["pruefen"])]
+        r = _run_live(cmd, timeout=1200 + 300 * len(sentences),
+                      stdin=json.dumps({"saetze": sentences, "namen": namen}, ensure_ascii=False))
+        info = _helper_report(r, "Chatterbox", len(sentences))
+        pcm = [read_wav(Path(tmp) / name, info["_rate"]) for name in info["_namen"]]
+    report_check(info["saetze"], sentences, info.get("zeit"))
+    mark_en_ready("chatterbox")
+    return pcm, info["_rate"]
+
+
+def synth_kokoro(sentences: list[str], voice: str, speed: float, einstellung: dict) -> tuple[list[bytes], int]:
+    """Spricht jeden Satz einzeln mit Kokoro (ein Aufruf, Modell einmal geladen): (Audio je Satz, Abtastrate)."""
+    if not KOKORO_HELPER.is_file():
+        raise PiperError(f"Das Hilfsskript {KOKORO_HELPER} fehlt (gehört zum Repository).")
+    problem = en_voice_problem("kokoro", voice)
+    if problem:
+        raise PiperError(problem)
+    teile = ensure_kokoro()
+    with tempfile.TemporaryDirectory(prefix="tts-kokoro-") as tmp:
+        r = _run([str(teile["python"]), "-I", str(KOKORO_HELPER), "--saetze", "--modell", str(teile["modell"]),
+                  "--stimmen", str(teile["stimmen"]), "--stimme", voice, "--tempo", f"{speed:g}",
+                  "--threads", str(min(4, einstellung.get("threads", 2))), "--ordner", tmp],
+                 timeout=600 + 60 * len(sentences), stdin=json.dumps(sentences, ensure_ascii=False))
+        info = _helper_report(r, "Kokoro", len(sentences))
+        pcm = [read_wav(Path(tmp) / name, info["_rate"]) for name in info["_namen"]]
+    mark_en_ready("kokoro")
+    return pcm, info["_rate"]
+
+
+def list_en_voices() -> None:
+    print("Englische Stimmen (studio/ENGLISCH.md; Auswahl in studio/config.json „stimme_en“):")
+    print(f"  {'chatterbox':<11} {'standard':<12} Erzähler mit viel Gefühl – Standard (eingebaute Stimme, kein Klonen)")
+    print(f"  {'kokoro':<11} {'am_santa':<12} fröhlicher älterer Mann, lebhaft – mit \"speed\": 1.2")
+    print(f"  {'kokoro':<11} {'af_heart':<12} warme, sehr deutliche Frauenstimme – schnell, wenig Gefühl")
+    print(f"  {'kokoro':<11} {'bm_lewis':<12} britischer Mann, deutlich, wenig Gefühl")
+    print("  weitere Kokoro-Stimmen: " + ", ".join(v for v in KOKORO_STIMMEN if v not in ("am_santa", "af_heart",
+                                                                                          "bm_lewis")))
+
+
+def prepare_en(engine: str, voice: str, speed: float, einstellung: dict) -> None:
+    """--vorbereiten --sprache en: englische Stimme installieren (gründlich geprüft) und mit einem Testsatz prüfen."""
+    print(f"Stimme: englisch – {en_label(engine, voice, speed, einstellung)}", flush=True)
+    try:
+        if engine == "chatterbox":
+            ensure_chatterbox(gruendlich=True)
+        else:
+            ensure_kokoro(gruendlich=True)
+        with tempfile.TemporaryDirectory(prefix="tts-test-en-") as tmp:
+            timings = make_voice([(EN_TESTSATZ, EN_TESTSATZ)], Path(tmp) / "test.mp3", engine=engine, rate=speed,
+                                 voice=voice, pause=0.4, einstellung=einstellung, namen=[])
+    except PiperError as e:
+        fail(str(e))
+    except OSError as e:
+        fail(f"Dateifehler bei der englischen Stimme: {e}")
+    mark_en_ready(engine)
+    print(f"Bereit: englische Stimme {engine} (Testsatz {timings['dauer']:.1f} s, Ablage {cache_dir()}).")
+
+
+def main_en(a, story: dict, text: str, aussprache: dict[str, str]) -> None:
+    """Englischer Teil von main(): Stimme aus „stimme_en“ (oder --engine/--voice/--rate), Prüfungen, Sprechen."""
+    einstellung = stimme_en_setting()
+    for hinweis in einstellung.get("hinweise", []):
+        print(f"Hinweis: {hinweis}", file=sys.stderr)
+    if a.engine in ("google", "piper"):
+        fail(f"--engine {a.engine} spricht nur Deutsch. Englisch: --engine chatterbox (Standard) oder kokoro.")
+    engine = a.engine if a.engine in EN_ENGINES else einstellung["engine"]
+    if engine != einstellung["engine"]:  # andere Engine als in config.json: deren Standard, Rest bleibt
+        keep = {k: einstellung[k] for k in ("satzpause", "pruefen", "threads")}
+        einstellung = {**en_setting_from({"engine": engine}), **keep}
+    voice = a.voice or einstellung["voice"]
+    problem = en_voice_problem(engine, voice)
+    if problem:
+        fail(problem)
+    if engine == "kokoro":
+        speed = einstellung["speed"] if a.rate is None else a.rate
+        if not 0.5 <= speed <= 2.0:
+            fail(f"Das Tempo der Kokoro-Stimme muss zwischen 0.5 und 2.0 liegen (ist {speed:g}).")
+    else:
+        speed = 1.0
+        if a.rate is not None:
+            print("Hinweis: --rate gilt bei Chatterbox nicht – es spricht in seinem eigenen, gemessenen Tempo.",
+                  file=sys.stderr)
+    pause = (a.pause if a.pause is not None else einstellung["satzpause"] if einstellung["satzpause"] is not None
+             else pause_setting())
+    probleme = englisch_probleme(text)
+    if probleme:
+        fail(f"Story {a.story}: Der englische Text würde falsch in Sätze geteilt:\n  - " + "\n  - ".join(probleme))
+    sentences = voice_sentences_en(text, aussprache)
+    orig = original_satzzahl(story, a.story)
+    if orig and orig[0] != len(sentences):
+        fail(f"Story {a.story} hat {len(sentences)} Sätze, das Original {orig[1].name} hat {orig[0]}. Übersetzt wird "
+             "Satz für Satz (gleiche Zahl, gleiche Reihenfolge) – sonst passen die Satz-Anker der Drehbücher (S03) "
+             "nicht mehr. Ein Satz endet nach . ! ? : und Leerzeichen (studio/ENGLISCH.md).")
+    if isinstance(story.get("original"), str) and story["original"].strip() and orig is None:
+        print(f"Hinweis: Das Original {story['original']} ist nicht lesbar – die Satzzahl ist nicht geprüft.",
+              file=sys.stderr)
+    if not any(said for _, said in sentences):
+        fail(f"Story {a.story} hat keinen Sprechtext im Feld „text“.")
+    if aussprache:
+        print("Aussprache nur für die Stimme: " + ", ".join(f"{wort} → {laut}" for wort, laut in aussprache.items()))
+        for wort, laut in aussprache.items():
+            if aussprechen(text, {wort: laut}) == text:
+                print(f"Hinweis: „{wort}“ aus „aussprache“ kommt im Text nicht vor.", file=sys.stderr)
+    words = len(re.findall(r"[^\W_][\w'’-]*", text))
+    if words > EN_WORTBUDGET:
+        print(f"Hinweis: {words} Wörter – mit dieser Stimme wird das meist länger als 59 s "
+              f"(Ziel ≤ {EN_WORTBUDGET} Wörter).", file=sys.stderr)
+    label = en_label(engine, voice, speed, einstellung)
+    print(f"Stimme: englisch – {label}", flush=True)
+    timings = voice_or_fail(sentences, a.out, engine=engine, rate=speed, voice=voice, pause=pause,
+                            einstellung=einstellung, namen=asr_namen([said for _, said in sentences], aussprache))
+    print(f"Stimme gespeichert: {a.out} ({a.out.stat().st_size // 1024} KB, {timings['dauer']:.1f} s, "
+          f"Stimme {engine} {voice}, Satzpause {pause:.2f} s)")
+    if a.zeiten is not None:
+        try:
+            write_timings(a.zeiten, timings)
+        except OSError as e:
+            fail(f"Die Satzzeiten lassen sich nicht nach {a.zeiten} schreiben ({e}).")
+        last = timings["saetze"][-1]["ende"] if timings["saetze"] else 0.0
+        print(f"Satzzeiten gespeichert: {a.zeiten} ({len(timings['saetze'])} Sätze, Sprache bis {last:.2f} s, "
+              f"Datei {timings['dauer']:.2f} s)")
+
+
 def list_piper_voice() -> None:
     print(f"1 kostenlose deutsche Stimme (Piper {PIPER_VERSION}, offline):")
     print(f"  {PIPER_VOICE:<34} {'männlich':<9} 22050 Hz  <- Standard")
@@ -994,8 +1891,9 @@ def prepare(engine: str, voice: str) -> None:
 
 
 def main() -> None:
-    ap = Parser(description="Erzeugt die deutsche Stimme (MP3) – kostenlos mit Piper oder mit "
-                            "Google Cloud Text-to-Speech – und auf Wunsch die echten Satzzeiten (--zeiten).",
+    ap = Parser(description="Erzeugt die Erzählstimme (MP3) – deutsch kostenlos mit Piper oder mit "
+                            "Google Cloud Text-to-Speech, englisch mit Chatterbox oder Kokoro – und auf Wunsch die "
+                            "echten Satzzeiten (--zeiten).",
                 formatter_class=argparse.RawDescriptionHelpFormatter, add_help=False,
                 epilog="--engine auto: kostenlos Piper; Google nur mit \"stimme\": \"google\" in "
                        "studio/config.json UND GOOGLE_API_KEY.\n"
@@ -1010,7 +1908,12 @@ def main() -> None:
                        "Feld \"aussprache\" der Geschichte, z. B. {\"Jack\": \"Dschäck\"}, gilt nur für die "
                        "Stimme (Untertitel bleiben \"Jack\").\n"
                        "Lizenzen: Piper (GPL-3.0) wird nur installiert und ausgeführt, nicht mitgeliefert;\n"
-                       "Stimme thorsten-medium: Datensatz und Basismodell CC0.")
+                       "Stimme thorsten-medium: Datensatz und Basismodell CC0.\n"
+                       "Englisch (\"sprache\": \"en\" in der Geschichte oder --sprache en, studio/ENGLISCH.md): "
+                       "Stimme aus \"stimme_en\"\nin studio/config.json – Standard Chatterbox (MIT, eingebaute "
+                       "Standardstimme, jeder Satz mit Spracherkennung\ngeprüft), Alternative Kokoro (Apache-2.0, "
+                       "z. B. --engine kokoro --voice am_santa --rate 1.2). Gleiche Zeiten-Datei.\n"
+                       "Einrichten: --vorbereiten --sprache en (einmalig ca. 4 GB nach ~/.cache/rryum/).")
     ap.add_argument("-h", "--help", action="help", help="diese Hilfe anzeigen und beenden")
     ap.add_argument("--story", type=Path, help="Story-JSON mit dem Sprechtext im Feld „text“")
     ap.add_argument("--out", type=Path, help="Ziel-Datei, z. B. work/001.mp3 (.wav = WAV)")
@@ -1020,16 +1923,52 @@ def main() -> None:
     ap.add_argument("--pause", type=float, metavar="S",
                     help=f"hörbare Pause zwischen zwei Sätzen in Sekunden, 0–{MAX_PAUSE:g} (Standard: "
                          f"\"satzpause\" aus studio/config.json, sonst {DEFAULT_PAUSE})")
-    ap.add_argument("--engine", choices=ENGINES, default="auto",
-                    help="auto (Standard): kostenlos (Piper); Google nur mit \"stimme\": \"google\" in config.json")
-    ap.add_argument("--voice", default=DEFAULT_VOICE,
-                    help=f"Google-Stimme (Standard: {DEFAULT_VOICE}); Piper hat nur {PIPER_LABEL}")
-    ap.add_argument("--rate", type=float, default=1.1, help="Sprechtempo 0.25–4.0 (Standard: 1.1)")
+    ap.add_argument("--sprache", choices=SPRACHEN,
+                    help="de oder en (Standard: Feld \"sprache\" der Geschichte, sonst de); en = englische Stimme")
+    ap.add_argument("--engine", choices=ENGINES + EN_ENGINES, default="auto",
+                    help="auto (Standard): kostenlos (Piper); Google nur mit \"stimme\": \"google\" in config.json; "
+                         "englisch: chatterbox oder kokoro (Standard aus \"stimme_en\")")
+    ap.add_argument("--voice",
+                    help=f"Google-Stimme (Standard: {DEFAULT_VOICE}); Piper hat nur {PIPER_LABEL}; englisch: "
+                         f"{CHATTERBOX_STIMME} (Chatterbox) oder eine Kokoro-Stimme wie {KOKORO_STANDARD}")
+    ap.add_argument("--rate", type=float,
+                    help="Sprechtempo 0.25–4.0 (Standard: 1.1; englisch nur Kokoro, Standard \"speed\" aus stimme_en)")
     ap.add_argument("--vorbereiten", action="store_true",
-                    help="kostenlose Stimme einrichten + Testsatz, dann beenden (Exit 0 = bereit, 1 = Fehler)")
-    ap.add_argument("--list-voices", action="store_true", help="deutsche Stimmen anzeigen und beenden")
+                    help="Stimme einrichten + Testsatz, dann beenden (Exit 0 = bereit, 1 = Fehler); "
+                         "mit --sprache en die englische")
+    ap.add_argument("--list-voices", action="store_true",
+                    help="deutsche (mit --sprache en: englische) Stimmen anzeigen und beenden")
     a = ap.parse_args()
+    sprache = a.sprache or ("en" if a.engine in EN_ENGINES else None)  # --engine chatterbox/kokoro heißt Englisch
+    if a.sprache == "de" and a.engine in EN_ENGINES:
+        ap.error(f"--engine {a.engine} spricht nur Englisch (--sprache en).")
+    if a.rate is not None and not 0.25 <= a.rate <= 4.0:
+        ap.error("--rate muss zwischen 0.25 und 4.0 liegen.")
+
+    if (a.vorbereiten or a.list_voices) and sprache == "en":
+        if a.vorbereiten and (a.story or a.out):
+            print("Hinweis: --vorbereiten richtet nur ein; --story/--out werden ignoriert.", file=sys.stderr)
+        if a.list_voices and not a.vorbereiten:
+            list_en_voices()
+            return
+        einstellung = stimme_en_setting()
+        engine = a.engine if a.engine in EN_ENGINES else einstellung["engine"]
+        if engine != einstellung["engine"]:
+            einstellung = {**en_setting_from({"engine": engine}),
+                           **{k: einstellung[k] for k in ("satzpause", "pruefen", "threads")}}
+        voice = a.voice or einstellung["voice"]
+        problem = en_voice_problem(engine, voice)
+        if problem:
+            fail(problem)
+        speed = einstellung["speed"] if a.rate is None or engine != "kokoro" else a.rate
+        prepare_en(engine, voice, speed, einstellung)
+        return
     engine = choose_engine(a.engine)
+    given = {"voice": a.voice, "rate": a.rate}  # für Englisch: was wirklich angegeben wurde
+    if a.voice is None:
+        a.voice = DEFAULT_VOICE
+    if a.rate is None:
+        a.rate = 1.1
 
     if a.vorbereiten:
         if a.story or a.out:
@@ -1044,13 +1983,11 @@ def main() -> None:
         return
     if a.story is None or a.out is None:
         ap.error("--story und --out sind nötig (oder --vorbereiten bzw. --list-voices).")
-    if not 0.25 <= a.rate <= 4.0:
-        ap.error("--rate muss zwischen 0.25 und 4.0 liegen.")
     if a.pause is not None and not (math.isfinite(a.pause) and 0 <= a.pause <= MAX_PAUSE):
         ap.error(f"--pause muss zwischen 0 und {MAX_PAUSE:g} Sekunden liegen.")
     if a.zeiten is not None and a.zeiten.resolve() == a.out.resolve():
         ap.error("--zeiten und --out müssen verschiedene Dateien sein.")
-    if engine == "google":
+    if engine == "google" and sprache != "en":
         api_key()  # früh prüfen, bevor irgendetwas anderes passiert
     try:
         story = json.loads(a.story.read_text(encoding="utf-8"))
@@ -1064,6 +2001,18 @@ def main() -> None:
         aussprache = aussprache_lesen(story)  # z. B. {"Jack": "Dschäck"} – nur für die Stimme
     except ValueError as e:
         fail(f"Story {a.story}: {e}")
+    story_sprache = story.get("sprache") if isinstance(story, dict) else None
+    if story_sprache is not None and story_sprache not in SPRACHEN:
+        fail(f"Story {a.story}: „sprache“ muss \"de\" oder \"en\" sein (ist {json.dumps(story_sprache)}).")
+    if a.sprache and story_sprache and a.sprache != story_sprache:
+        print(f"Hinweis: Die Geschichte hat \"sprache\": \"{story_sprache}\" – gesprochen wird wie verlangt "
+              f"(--sprache {a.sprache}).", file=sys.stderr)
+    if (sprache or story_sprache or "de") == "en":
+        a.voice, a.rate = given["voice"], given["rate"]
+        main_en(a, story, text, aussprache)
+        return
+    if a.engine in EN_ENGINES:
+        fail(f"--engine {a.engine} spricht nur Englisch – die Geschichte {a.story.name} ist deutsch.")
     # nur fürs Sprechen; die Untertitel nimmt make_video.py aus dem Story-Text (über die Satzzeiten)
     spoken = aussprechen(speech_text(text), aussprache)
     if not spoken:

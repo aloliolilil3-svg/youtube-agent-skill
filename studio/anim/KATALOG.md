@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 24 · Requisit: 93 · Effekt: 49 · Aktion: 123 · Ausdruck: 62 · Frisur: 26 · Accessoire: 50 · Motiv: 25 · Körper: 14 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 13 · Übergang: 5
+Stand: Ort: 24 · Requisit: 93 · Effekt: 49 · Aktion: 124 · Ausdruck: 62 · Frisur: 26 · Accessoire: 50 · Motiv: 25 · Körper: 14 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 14 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3142,6 +3142,16 @@ Holt tief Luft und haucht mit aller Kraft: zurücklehnen, dann nach vorn beugen,
 
 _keine Parameter_
 
+#### `kuscheln`
+
+Umarmt eine Figur ganz fest und legt die Wange an: Arme um den anderen, Kopf zur Seite gedreht (so bleibt das Gesicht auch in der Seitenansicht sichtbar), sanftes Wiegen. Beide nah voreinander (ca. 0.55 m). · Standarddauer 2 s · Gesicht dabei: `geruehrt` · Aliase: `umarmen_wange`, `wange_anlegen`, `hug_cheek`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` | Ziel |  | wen (Figur) – nur zur Orientierung, der Kopf dreht zur Seite statt hinzuschauen |
+| `seite` | `links` \\| `rechts` | `links` | wohin der Kopf sich dreht (dorthin zeigt das Gesicht: zur Kamera) |
+| `drehung` | Zahl (≥ 0, ≤ 1.4) | `1` | wie weit der Kopf zur Seite dreht (Bogenmaß, 1.0 ≈ 57°) |
+
 #### `lachen`
 
 Lacht laut: Hände am Bauch, Oberkörper wackelt. · Standarddauer 1.8 s · Gesicht dabei: `lachen` · Mund bewegt sich · Aliase: `laugh`
@@ -4326,6 +4336,7 @@ Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren i
 | `innen_nacht` | Drinnen nachts: Lampen an, draußen dunkel. | `night_interior` |
 | `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
+| `regenwetter` | Regentag, aber freundlich: grauer Himmel und kühles, flaches Licht, dazu warmes Fülllicht von vorn – Gesichter und Kleidung behalten ihre Farben (anders als bei „sturm“). | `regentag`, `regen_freundlich` |
 | `sonnenuntergang` | Sonnenuntergang: orange-pinker Himmel, sehr tiefe rote Sonne. | `sunset` |
 | `sonnenuntergang_innen` | Zimmer bei Sonnenuntergang: tiefe orange Sonne fällt flach durchs Fenster (im Kinderzimmer auf den Schreibtisch), Lampen aus, warm und etwas dunkler, draußen orange glühender Himmel. | `abendsonne_zimmer`, `zimmer_abendrot` |
 | `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
