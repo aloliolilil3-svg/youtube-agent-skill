@@ -4,6 +4,8 @@
 //   größer als 0, wird die Faust gegen eine Hand aus Handfläche, vier zweigliedrigen Säulen-Fingern und einem
 //   Daumen getauscht; die Finger rollen sich mit dem Wert auf bzw. strecken sich. Die Handfläche zeigt nach vorn
 //   (+Z des hängenden Arms) – mit dem Arm nach vorn gestreckt also nach oben (etwas darauf legen/zeigen).
+//   Posen-Schlüssel „faust_glut“ = [rechts, links, 0] (0..1, Farbe „leuchten“ des Körpers): in der fast geschlossenen
+//   Faust leuchtet etwas – das Licht scheint zwischen Fingern und Handfläche heraus (nur mit „faust_offen“ > 0).
 //   Gesten dafür: „hand_oeffnen“, „faust_an_brust“, „faust_heben“ (aktionen/081_teil2.js).
 // Ohne den Schlüssel bleibt alles genau wie gebaut (die neue Hand ist unsichtbar).
 // Technik wie figuren-extra/081_figuren.js: umhüllt baue() und setzePose() des registrierten Körpers. Diese Datei
@@ -29,7 +31,7 @@ function saeulenGeo(THREE, r, laenge) {
 }
 
 /** Offene Hand am Arm-Gelenk „arm“ (sx = 1 rechter Arm, −1 linker Arm) – gibt { setze(k) } zurück. */
-function baueHand(THREE, arm, sx) {
+function baueHand(THREE, arm, sx, glutFarbe) {
   const inner = arm.children.find((c) => c.isGroup);
   if (!inner) return { setze() {} };
   const faust = inner.children.filter((m) => m.isMesh && m.position.y < -1.2);
@@ -55,15 +57,22 @@ function baueHand(THREE, arm, sx) {
   const d2 = new THREE.Group(); d2.position.set(0, -0.24, 0); d1.add(d2);
   d2.add(new THREE.Mesh(saeulenGeo(THREE, 0.095, 0.22), mat2));
   hand.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } });
+  // Glut in der Faust (etwas Leuchtendes liegt darin): heller Kern vor der Handfläche, wirft keinen Schatten
+  const glutMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(glutFarbe || '#c8f56a'), transparent: true, opacity: 1, depthWrite: false });
+  const glut = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.46, 0.26), glutMat);
+  glut.position.set(0, -1.38, 0.2); glut.visible = false; glut.castShadow = false; glut.userData.keine_verdeckung = true;
+  hand.add(glut);
 
   let offen = false;
   return {
-    setze(k0) {
+    setze(k0, g0 = 0) {
       const k = k0 > 1 ? 1 : k0;
       if (!(k > 0.001)) {
-        if (offen) { for (const m of faust) m.visible = true; hand.visible = false; offen = false; }
+        if (offen) { for (const m of faust) m.visible = true; hand.visible = false; glut.visible = false; offen = false; }
         return;
       }
+      glut.visible = g0 > 0.01;
+      glutMat.opacity = Math.min(1, Math.max(0, g0));
       if (!offen) { for (const m of faust) m.visible = false; hand.visible = true; offen = true; }
       const u = glatt(k);
       const c1 = ZU.c1 + (AUF.c1 - ZU.c1) * u, c2 = ZU.c2 + (AUF.c2 - ZU.c2) * u;
@@ -79,13 +88,14 @@ const baueVorher = grollo.baue;
 grollo.baue = (ctx, a) => {
   const fig = baueVorher(ctx, a);
   const THREE = ctx.THREE;
-  const haende = [baueHand(THREE, fig.gelenke.arm_r, 1), baueHand(THREE, fig.gelenke.arm_l, -1)];
+  const glutFarbe = typeof a.leuchten === 'string' ? a.leuchten : '#c8f56a';
+  const haende = [baueHand(THREE, fig.gelenke.arm_r, 1, glutFarbe), baueHand(THREE, fig.gelenke.arm_l, -1, glutFarbe)];
   const setzePose = fig.setzePose;
   fig.setzePose = (p) => {
     setzePose(p);
-    const f = p.faust_offen;
-    haende[0].setze(Array.isArray(f) ? f[0] : 0);
-    haende[1].setze(Array.isArray(f) ? f[1] : 0);
+    const f = p.faust_offen, g = p.faust_glut;
+    haende[0].setze(Array.isArray(f) ? f[0] : 0, Array.isArray(g) ? g[0] : 0);
+    haende[1].setze(Array.isArray(f) ? f[1] : 0, Array.isArray(g) ? g[1] : 0);
   };
   return fig;
 };

@@ -251,6 +251,11 @@ Gottheiten. Jeder Gott sieht aus wie ein riesiger, leuchtender Würfel-Riese in 
 | The Mender / Die Flickerin | repariert mit Gold | goldene Nähte am ganzen Körper | sanft | 10 Gold Mend, 15 Unbuild, 02 Origin Ray |
 | The Crowned One / Die Gekrönte | über allen Göttern | nie gesehen – nur ihr Kronen-Siegel | geheimnisvoll | W3, W6, W9 |
 
+**Gäste aus dem All (Film 040, gehören NICHT zu den Zwölf):** The Fire God (Fels mit glühenden Fugen, Flammenhaar; ihm ist
+einfach nur heiß), The Ice Goddess (Eis-Würfel, Kristallhaar, ein bisschen hochnäsig; liebt Kronen) und Space selbst (zwei stille
+Monde, die in Wahrheit seine Augen sind). Sie wohnen im Weltall, nicht über Eckhausen. Körper `wuerfelgott`, Gesicht
+`weltallgesicht`. Der Körper `wuerfelgott` passt auch als Grundform für die Zwölf (eigene Farben, `haar`, `krone`).
+
 **Marke:** Das Kronen-Siegel der Gekrönten ist das Siegel auf unserem einheitlichen Vorschaubild (roter Brief mit
 goldener Krone in einem roten Lichtstrahl, `studio/marke/thumbnail-brief.png`). So passt das Vorschaubild zu
 jeder Götter-Folge. Das Bild selbst bleibt unverändert.

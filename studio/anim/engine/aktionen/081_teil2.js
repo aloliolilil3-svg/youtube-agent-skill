@@ -25,6 +25,7 @@ function seite(p, hand) {
   const o = { ...p };
   if (p.arm_r) { o.arm_l = [p.arm_r[0], -p.arm_r[1], -p.arm_r[2]]; delete o.arm_r; }
   if (p.faust_offen) o.faust_offen = [p.faust_offen[1], p.faust_offen[0], 0];
+  if (p.faust_glut) o.faust_glut = [p.faust_glut[1], p.faust_glut[0], 0];
   if (p.koerper) o.koerper = [p.koerper[0], -p.koerper[1], -p.koerper[2]];
   if (p.kopf) o.kopf = [p.kopf[0], -p.kopf[1], -p.kopf[2]];
   return o;
@@ -44,11 +45,13 @@ geste({
     warten: { typ: 'zahl', min: 0, max: 5, standard: 0.5, beschreibung: 'Sekunden, bevor sich die Finger zu öffnen beginnen' },
     oeffnen: { typ: 'zahl', min: 0.1, max: 6, standard: 1.4, beschreibung: 'so lange öffnen sich die Finger (s)' },
     beugen: { typ: 'zahl', min: 0, max: 0.6, standard: 0.18, beschreibung: 'Oberkörper beugt sich zur Hand vor (Radiant)' },
+    glut: { typ: 'zahl', min: 0, max: 1, standard: 0, beschreibung: 'Licht in der Faust (wie bei „faust_an_brust“), verblasst, während sie sich öffnet' },
   },
-  maske: ['arm_r', 'koerper', 'kopf', 'faust_offen'],
+  maske: ['arm_r', 'koerper', 'kopf', 'faust_offen', 'faust_glut'],
   pose(l, d, p) {
     const k = (p.start ?? 0) + (1 - (p.start ?? 0)) * sanft(clamp((l - (p.warten ?? 0.5)) / (p.oeffnen ?? 1.4)));
-    const out = { faust_offen: [k, 0, 0] };
+    const out = { faust_offen: [Math.max(k, (p.glut ?? 0) > 0 ? 0.22 : 0), 0, 0] };
+    if ((p.glut ?? 0) > 0) out.faust_glut = [p.glut * (1 - k), 0, 0];
     if (p.arm !== 'bleibt') {
       const ax = -(PI / 2 - (p.neigung ?? 35) * PI / 180);
       out.arm_r = [ax, (p.innen ?? 8) * PI / 180, 0.04];
@@ -68,14 +71,17 @@ geste({
     hand: HAND,
     innen: { typ: 'zahl', min: 0, max: 60, standard: 34, beschreibung: 'Grad, die der Arm zur Körpermitte zeigt' },
     hoch: { typ: 'zahl', min: 30, max: 120, standard: 64, beschreibung: 'Grad, die der Arm vom Hängen nach vorn oben schwingt' },
+    glut: { typ: 'zahl', min: 0, max: 1, standard: 0, beschreibung: 'Riese: in der Faust leuchtet etwas (Licht zwischen den Fingern, Farbe „leuchten“ des Körpers; 0 = nichts)' },
   },
-  maske: ['arm_r', 'koerper', 'kopf'],
+  maske: ['arm_r', 'koerper', 'kopf', 'faust_offen', 'faust_glut'],
   pose(l, d, p) {
-    return seite({
+    const out = {
       arm_r: [-(p.hoch ?? 64) * PI / 180, (p.innen ?? 34) * PI / 180, 0.12],
       koerper: [0.1, 0.06, 0],
       kopf: [0.16, 0.05, 0],
-    }, p.hand);
+    };
+    if ((p.glut ?? 0) > 0) { out.faust_offen = [0.22, 0, 0]; out.faust_glut = [p.glut * (0.85 + 0.15 * Math.sin(2 * PI * 0.8 * l)), 0, 0]; }
+    return seite(out, p.hand);
   },
 });
 
@@ -87,15 +93,18 @@ geste({
   parameter: {
     hand: HAND,
     zittern: { typ: 'zahl', min: 0, max: 1, standard: 0.3, beschreibung: 'Zittern vor Anspannung' },
+    glut: { typ: 'zahl', min: 0, max: 1, standard: 0, beschreibung: 'Riese: in der Faust leuchtet etwas (wie bei „faust_an_brust“)' },
   },
-  maske: ['arm_r', 'koerper', 'kopf'],
+  maske: ['arm_r', 'koerper', 'kopf', 'faust_offen', 'faust_glut'],
   pose(l, d, p) {
     const z = (p.zittern ?? 0.3) * Math.sin(2 * PI * 9 * l);
-    return seite({
+    const out = {
       arm_r: [-2.75 + 0.02 * z, 0.1, 0.18],
       koerper: [-0.1 + 0.01 * z, 0.08, 0],
       kopf: [-0.32, 0.12, 0],
-    }, p.hand);
+    };
+    if ((p.glut ?? 0) > 0) { out.faust_offen = [0.22, 0, 0]; out.faust_glut = [p.glut, 0, 0]; }
+    return seite(out, p.hand);
   },
 });
 

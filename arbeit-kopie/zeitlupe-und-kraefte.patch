@@ -1,8 +1,36 @@
 diff --git a/studio/anim/DREHBUCH.md b/studio/anim/DREHBUCH.md
-index 5d4455a..1381743 100644
+index 5d4455a..b475544 100644
 --- a/studio/anim/DREHBUCH.md
 +++ b/studio/anim/DREHBUCH.md
-@@ -503,6 +503,13 @@ Schnitt abgeschnitten (Warnung beim Prüfen) – dann `"bis": "S05"` auf den Beg
+@@ -151,6 +151,7 @@ Ein anderer Körper wird mit `"koerper"` gewählt; jeder hat eigene Felder (KATA
+ | `sofa` | Gesicht auf der Rückenlehne, schnurrt (`brummen`), Quaste als Schwanz | `farbe`, `kissen` |
+ | `stehlampe` | Gesicht auf dem leuchtenden Schirm, der Schirm schaut sich um; Kabel als Schwanz | `farbe`, `mast` |
+ | `toaster` | Toast springt bei Freude heraus (Arme hoch, Sprünge) | `farbe` |
++| `wuerfelgott` | freundlicher, etwa 4 m großer Gott aus Würfeln mit leuchtendem Kern (Standard: Feuergott; Eisgöttin: `"haar": "kristalle"`, `"bart": false`, `"gewand": true`, `"glas": 0.3`, blaue Farben) | `stein`, `glut`, `leuchten`, `glas`, `gesicht`, `haar` (`flammen`, `kristalle`, `wolken`, `keins`), `bart`, `gewand`, `krone` (`schnee`, `eis`, `gold`), `groesse` |
+ 
+ - Alle Aktionen funktionieren: `gehen_zu` (Möbel hüpfen dabei wie ein Hund), `rennen_zu`, `jagen`,
+   `springen`, `hinsetzen`, `hinlegen`, `umfallen` (Möbel kippen um), `winken`/`jubeln` (Tiere heben die
+@@ -200,7 +201,10 @@ Szenen folgen zeitlich aufeinander; die erste beginnt bei 0, jede weitere brauch
+ 
+ **Lichtstimmungen:** `goldene_stunde` (Standard draußen, warm), `tag`, `morgen`, `sonnenuntergang`,
+ `daemmerung`, `nacht`, `innen_gemuetlich` (Standard drinnen), `innen_kalt`, `innen_nacht`, `sturm`.
+-Wechsel werden weich überblendet (z. B. Sonnenuntergang während der Gefahr).
++Wechsel werden weich überblendet (z. B. Sonnenuntergang während der Gefahr). Dabei wandert auch die Sonne
++durchs Bild: Ist der Himmel groß zu sehen, lieber eine eigene Szene mit dem neuen Licht anfangen.
++Soll am Himmel etwas Großes erscheinen (Gesicht, Mond), im Ort `garten_haus` `"wolken": 0` und
++`"nachbarn": false` setzen – sonst verdecken Wolken und Dächer es.
+ 
+ **Orte im Überblick** (Spots, Ansichten, Textflächen und Parameter: KATALOG → Orte, mit Standbild).
+ Manche Spots liegen nicht auf Bodenhöhe (Steg, Sprungbrett, im Wasser mit negativem y, `luft_…` in 30 m):
+@@ -228,6 +232,7 @@ Figuren dort per `spot`/`platzieren` hinstellen – `gehen_zu` behält die Höhe
+ | `stadt_luftbild` | die ganze Stadt von oben; Spots in 30 m Höhe | `luft_1` … `luft_5`, `liegestuhl_luft`; Ansichten `schweben`, `unten` |
+ | `dach_nacht` | Flachdach bei Nacht, Mond, Lichterkette | `mitte`, `bruestung_sitzen`, `teleskop` |
+ | `raumschiff` | Brücke mit Panoramafenster ins All | `kapitaen`, `pult_rechts`, `fenster`; Ansicht `kapitaen` |
++| `weltall` | offenes All: Nebel-Himmel, links ein kleiner Feuerplanet, rechts ein kleiner Eisplanet, in der Mitte viel Platz (`"see": 1`, `"schnee": 1`; ohne Planeten: `"feuerplanet": false, "eisplanet": false`); Abschnitt 9b | `feuerplanet`, `eisplanet`, `see`, `mitte`, `vor_mitte`; Ansichten `totale`, `weit`, `feuer`, `eis` |
+ | `labor` | Erfinderwerkstatt, Maschine mit Hebel, Formeltafel | `werkbank`, `hebel`, `tafel` |
+ 
+ 
+@@ -503,7 +508,16 @@ Schnitt abgeschnitten (Warnung beim Prüfen) – dann `"bis": "S05"` auf den Beg
  | `feuerwerk` | Raketen platzen in Funkenkugeln (am schönsten bei Licht `nacht`) |
  | `bewegen`, `oeffnen`, `schweben` | Requisiten fahren, öffnen sich, schweben (Abschnitt 9a) |
  | `leine` | Leine von einer Hand (`an`: `"oma.hand_rechts"`) zu einem Tier/Möbel-Haustier (`zu`), hängt durch und folgt beiden |
@@ -14,9 +42,57 @@ index 5d4455a..1381743 100644
 +| `plus_eins` | „+1“ (oder kurzer Text) ploppt über dem Kopf auf und steigt hoch: Kraft gesammelt, Punkt gewonnen – `anzahl`, `takt`, `hochzaehlen` (+1, +2, +3); `"an": "leo.oben"` |
 +| `zahlen` | Kraft-Zähler über dem Kopf: `"start": 7, "ende": 99, "vor": "POWER "` zählt hoch (oder herunter, z. B. Alter) und leuchtet am Ziel auf; `"an": "leo.oben"`. Über dem Kopf muss Platz sein: `totale`, oder `halbtotale` mit `"bild_y": 0.5` |
  | `lichtstrahl` | weicher Lichtstrahl vom Himmel auf einen Punkt (`an`/`pos`): wächst von oben herab (`aufbau`), Staub im Licht, Lichtfleck am Boden – `farbe` (rot `"#e0403a"` für den Brief der Götter), `radius`; `"boden": false` endet er in der Luft (z. B. an einem schwebenden Brief) |
++| `gedankenbild` | Denkblase über einer Figur mit einem einfachen Bild: zeigt ohne Worte, was jemand sich wünscht – `bild` (`krone`, `eiskrone`, `see`, `tropfen`, `blume`, `sternblume`, `herz`, `stern`, `mond`, `pizza`, `blitz`, `frage`, `haus`), `"an": "leo.gesicht"`, `min_bild` (Größe im Bild, 0.44 = gut lesbar), `versatz` [rechts, hoch] |
++| `riesentropfen`, `tropfen_platzt`, `weltallgesicht` | der große Wassertropfen und das Gesicht des Weltalls (Abschnitt 9b) |
  
  ---
-@@ -641,6 +648,28 @@ Der Übergang gehört zum Schnitt **in** diese Einstellung: `"uebergang": "weiss
+ 
+@@ -547,6 +561,44 @@ Drei Effekte verändern ein **vorhandenes Requisit** der Szene (Parameter `requi
+ 
+ ---
+ 
++## 9b. Weltall, Riesentropfen und das Gesicht des Himmels
++
++Bauteile aus Film 040 („There's Only One Drop of Water in Space“), überall nutzbar:
++
++```json
++"ort": "weltall",
++"requisiten": [
++  { "id": "tropfen", "typ": "riesentropfen", "groesse": 2.4, "pos": [0, 4.8, 0] },
++  { "id": "gesicht", "typ": "weltallgesicht", "groesse": 7, "pos": [0, 38, -60] }
++],
++"effekte": [
++  { "typ": "riesentropfen", "requisit": "tropfen", "von": "S10~boiled", "kochen": 1, "hitze": 1, "dampf": 36, "ein": 0.8, "bleibt": true },
++  { "typ": "riesentropfen", "requisit": "tropfen", "von": "S11", "eis": 1.25, "frost": 1, "federn": true, "ein": 0.4, "bleibt": true },
++  { "typ": "weltallgesicht", "requisit": "gesicht", "was": "blinzeln", "zu": "augen", "von": "S13", "dauer": 1.05 },
++  { "typ": "tropfen_platzt", "requisit": "tropfen", "von": "S20~burst", "blitz": 0.45 }
++]
++```
++
++| Teil | Was | wichtige Parameter |
++|---|---|---|
++| Requisit `riesentropfen` | schwebender Wassertropfen (`groesse` = Radius in m, Mitte liegt einen Radius über `pos`) | Farben, `leuchten`; Zustände wie im Effekt |
++| Effekt `riesentropfen` | verändert ihn über die Zeit, mehrere Zustände auf einmal | `wackeln`, `kochen`, `hitze`, `frost`, `eis`, `dehnen`, `taille`, `traene`, `klein` (je 0–1), `ein` (s), `federn`, `dampf`, `bleibt` |
++| Effekt `tropfen_platzt` | er platzt in viele Tropfen, die im All schweben – mit `zeitlupe` der große Moment | `blitz` (0.45 reicht), `tempo`, `bremsen`, `anzahl` |
++| Requisit `weltallgesicht` | zwei stille Monde am Himmel, die in Wahrheit Augen sind; Sterne formen Brauen und Mund | `zustand` (`monde`, `augen`, `traurig`, `froh`, `staunen`, `zu`), `glanz`, `hof`, `abstand` |
++| Effekt `weltallgesicht` | `"was"`: `blinzeln` (danach Zustand `zu`), `zustand` (weicher Wechsel), `zwinkern` (`seite`), `blick` ([x, y]) | `zu`, `dauer`, `blick`, `seite` |
++| Extra `waschmaschinenrakete`, `glashelm` | Kind fliegt in einer Waschmaschine, Gesicht im Helm bleibt sichtbar – mit `schweben` oder `schweben_zu` (`"wippen": 0, "taumeln": 0` = ruhig) | `"extras": ["waschmaschinenrakete", "glashelm"]` |
++| Requisit `topfblume`, `blumenbeet` | Blume in der Teekanne bzw. ganzer Garten; blühen mit dem Effekt `oeffnen` auf | `form` (`rund`, `stern`), `leuchten`, `offen`; Beet: `breite`, `tiefe`, `anzahl`, `freihalten` [[x, z, Radius]] |
++| Requisit `strohhalm` | langer Halm mit Schleife (Mundstück am Ursprung) | `laenge`, `schleife` |
++
++- **Große Dinge weit weg:** Beim Gesicht des Himmels liegt der Blickpunkt 60 m entfernt. Ohne eigenes
++  `"bewegung"` fährt die Kamera dann mehrere Meter – bei eigenen Punkten immer `"bewegung": "statisch"`
++  dazuschreiben (die Fahrt kommt von `pos_ende`/`blick_ende`).
++- Helles Eis, Schnee und Denkblasen überstrahlen leicht: immer ein Probebild ansehen (`--bild`).
++- In jeder neuen Szene fängt der Tropfen wieder rund an: Soll er gleich gekocht oder als Träne zu sehen sein,
++  den Effekt mit `"ein": 0.03, "bleibt": true` am Szenenanfang wiederholen.
++
++---
++
+ ## 10. Einstellungen und Kamera (`einstellungen`)
+ 
+ Eine Einstellung = ein Kamerablick von `von` bis zur nächsten Einstellung. Die erste Einstellung
+@@ -641,6 +693,28 @@ Der Übergang gehört zum Schnitt **in** diese Einstellung: `"uebergang": "weiss
  
  Am Filmende: `"ende": {"uebergang": "schwarzblende", "dauer": 0.6}` (blendet in den letzten 0.6 s ab).
  
@@ -453,6 +529,87 @@ index 02d65ac..66ec54f 100644
    beschreibung: 'Ringförmige Druckwelle fegt über den Boden: heller Ring, durchsichtige Wand und eine Staubwalze nach außen.',
    standard_dauer: 1.2, braucht_ort: true, nachlauf: 0.4,
    parameter: { farbe: FARBE('#ffffff'), staub: FARBE('#d8ccb4', 'Farbe der Staubwalze'), radius: { typ: 'zahl', min: 0.5, max: 60, standard: 8, beschreibung: 'Radius am Ende (m)' }, hoehe: { typ: 'zahl', min: 0, max: 10, standard: 1.1, beschreibung: 'Höhe der Druckwand (m)' }, staerke: STAERKE, boden: BODEN },
+diff --git a/studio/anim/engine/effekte/gedankenbild.js b/studio/anim/engine/effekte/gedankenbild.js
+new file mode 100644
+index 0000000..74fa7a5
+--- /dev/null
++++ b/studio/anim/engine/effekte/gedankenbild.js
+@@ -0,0 +1,75 @@
++// Effekt „gedankenbild“ (überall nutzbar): eine Denkblase aus weichen weißen Würfelwolken ploppt über einer Figur auf und
++// zeigt ein einfaches Bild ("an": "leo.oben") – was die Figur sich wünscht, woran sie denkt, was sie sucht. Versteht jeder ohne Text.
++// Schaut immer zur Kamera, bleibt auf dem Handy groß genug („min_bild“ der Bildbreite). Reine Funktion der Zeit.
++
++import { registriereEffekt } from '../registry.js';
++import { klemm, glatt, feder } from './013_bausteine.js';
++
++const G = 512;
++const farbe = (x, f) => { x.fillStyle = f; };
++const eck = (x, a, b, c, d, f, r = 14) => { farbe(x, f); x.beginPath(); x.roundRect(a, b, c, d, r); x.fill(); };
++function stern(x, cx, cy, R, r, n, f) { farbe(x, f); x.beginPath(); for (let i = 0; i < n * 2; i++) { const a = -Math.PI / 2 + (i * Math.PI) / n, q = i % 2 ? r : R; x[i ? 'lineTo' : 'moveTo'](cx + Math.cos(a) * q, cy + Math.sin(a) * q); } x.closePath(); x.fill(); }
++
++/** Bilder in einem Feld von 512 × 512 (Mitte 256, nutzbar etwa 90 … 420). */
++export const BILDER = {
++  krone(x) { farbe(x, '#f5b91f'); x.beginPath(); x.moveTo(110, 360); x.lineTo(92, 180); x.lineTo(180, 262); x.lineTo(256, 130); x.lineTo(332, 262); x.lineTo(420, 180); x.lineTo(402, 360); x.closePath(); x.fill(); eck(x, 108, 340, 296, 52, '#e39a10', 10); for (const [a, b, c] of [[92, 172, '#4db8ff'], [256, 122, '#ff5a6e'], [420, 172, '#4db8ff']]) { farbe(x, c); x.beginPath(); x.arc(a, b, 24, 0, 7); x.fill(); } for (const [a, c] of [[176, '#ff5a6e'], [256, '#4db8ff'], [336, '#ff5a6e']]) eck(x, a - 16, 350, 32, 32, c, 6); },
++  eiskrone(x) { for (const [a, h, b] of [[126, 170, 44], [190, 220, 50], [256, 286, 60], [322, 220, 50], [386, 170, 44]]) { farbe(x, '#5cc3ff'); x.beginPath(); x.moveTo(a - b, 372); x.lineTo(a, 372 - h); x.lineTo(a + b, 372); x.closePath(); x.fill(); farbe(x, '#c4ecff'); x.beginPath(); x.moveTo(a - b * 0.55, 372); x.lineTo(a, 372 - h); x.lineTo(a, 372); x.closePath(); x.fill(); } eck(x, 82, 350, 348, 50, '#3aa3ee', 12); eck(x, 96, 360, 320, 14, '#a9e0ff', 7); },
++  see(x) { eck(x, 74, 250, 364, 140, '#3fb0f2', 60); x.strokeStyle = '#c9efff'; x.lineWidth = 12; x.lineCap = 'round'; for (const [a, b] of [[130, 300], [260, 340], [330, 296]]) { x.beginPath(); x.moveTo(a, b); x.quadraticCurveTo(a + 22, b - 16, a + 44, b); x.quadraticCurveTo(a + 66, b + 16, a + 88, b); x.stroke(); } eck(x, 200, 196, 110, 72, '#ffd23f', 24); eck(x, 268, 138, 74, 74, '#ffd23f', 24); eck(x, 334, 166, 40, 24, '#ff8a1f', 8); farbe(x, '#1d1d22'); x.beginPath(); x.arc(316, 168, 8, 0, 7); x.fill(); },
++  tropfen(x) { farbe(x, '#3fb0f2'); x.beginPath(); x.moveTo(256, 96); x.bezierCurveTo(300, 190, 370, 240, 370, 306); x.arc(256, 306, 114, 0, Math.PI); x.bezierCurveTo(142, 240, 212, 190, 256, 96); x.fill(); farbe(x, 'rgba(255,255,255,0.75)'); x.beginPath(); x.ellipse(212, 296, 20, 46, 0.35, 0, 7); x.fill(); },
++  blume(x) { eck(x, 246, 270, 20, 140, '#3f9b3a', 8); farbe(x, '#3f9b3a'); x.beginPath(); x.ellipse(300, 350, 46, 20, -0.5, 0, 7); x.fill(); for (let i = 0; i < 6; i++) { const a = (i / 6) * 2 * Math.PI; farbe(x, '#ff5fa2'); x.beginPath(); x.arc(256 + Math.cos(a) * 62, 200 + Math.sin(a) * 62, 42, 0, 7); x.fill(); } farbe(x, '#ffd23f'); x.beginPath(); x.arc(256, 200, 40, 0, 7); x.fill(); },
++  sternblume(x) { eck(x, 246, 280, 20, 130, '#3f9b3a', 8); farbe(x, '#3f9b3a'); x.beginPath(); x.ellipse(302, 356, 46, 20, -0.5, 0, 7); x.fill(); stern(x, 256, 206, 124, 56, 5, '#ffc928'); farbe(x, '#fff6d0'); x.beginPath(); x.arc(256, 206, 30, 0, 7); x.fill(); },
++  herz(x) { farbe(x, '#ff4d6d'); x.beginPath(); x.moveTo(256, 390); x.bezierCurveTo(60, 260, 110, 110, 256, 200); x.bezierCurveTo(402, 110, 452, 260, 256, 390); x.fill(); },
++  stern(x) { stern(x, 256, 262, 160, 74, 5, '#ffc928'); },
++  mond(x) { farbe(x, '#ffd86a'); x.beginPath(); x.arc(256, 256, 140, 0, 7); x.fill(); x.globalCompositeOperation = 'destination-out'; x.beginPath(); x.arc(322, 216, 118, 0, 7); x.fill(); x.globalCompositeOperation = 'source-over'; },
++  pizza(x) { farbe(x, '#e8a44a'); x.beginPath(); x.moveTo(256, 410); x.lineTo(110, 150); x.quadraticCurveTo(256, 90, 402, 150); x.closePath(); x.fill(); farbe(x, '#ffd86a'); x.beginPath(); x.moveTo(256, 384); x.lineTo(136, 172); x.quadraticCurveTo(256, 124, 376, 172); x.closePath(); x.fill(); for (const [a, b] of [[210, 200], [300, 210], [256, 284]]) { farbe(x, '#e0403a'); x.beginPath(); x.arc(a, b, 26, 0, 7); x.fill(); } },
++  blitz(x) { farbe(x, '#ffc928'); x.beginPath(); x.moveTo(286, 90); x.lineTo(150, 286); x.lineTo(246, 286); x.lineTo(216, 420); x.lineTo(366, 212); x.lineTo(266, 212); x.closePath(); x.fill(); },
++  frage(x) { x.fillStyle = '#4a6bff'; x.font = '400 330px "Lilita One", "Fredoka", sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('?', 256, 270); },
++  haus(x) { eck(x, 138, 240, 236, 160, '#ffdca8', 10); farbe(x, '#e0403a'); x.beginPath(); x.moveTo(104, 252); x.lineTo(256, 118); x.lineTo(408, 252); x.closePath(); x.fill(); eck(x, 226, 300, 60, 100, '#8a5a34', 6); eck(x, 160, 276, 46, 46, '#9fd8ff', 6); eck(x, 306, 276, 46, 46, '#9fd8ff', 6); },
++};
++
++registriereEffekt({
++  name: 'gedankenbild', aliase: ['denkblase', 'wunschblase', 'thought_bubble'],
++  beschreibung: 'Denkblase aus weißen Würfelwolken über einer Figur mit einem einfachen Bild darin – zeigt ohne Worte, was jemand sich wünscht oder woran er denkt; ploppt auf und verschwindet bei „bis“.',
++  standard_dauer: 2, nachlauf: 0.3,
++  parameter: {
++    bild: { typ: 'wahl', werte: Object.keys(BILDER), standard: 'herz', beschreibung: 'was in der Blase zu sehen ist' },
++    groesse: { typ: 'zahl', min: 0.1, max: 40, standard: 1, beschreibung: 'Breite der Blase (m)' },
++    versatz: { typ: 'liste', element: { typ: 'zahl', min: -3, max: 3 }, beschreibung: 'Verschiebung im Bild [rechts, hoch] in Blasenbreiten (Standard [0.45, 0.5])' },
++    min_bild: { typ: 'zahl', min: 0, max: 0.9, standard: 0.3, beschreibung: 'mindestens so viel der Bildbreite' },
++  },
++  erzeuge(ctx, o) {
++    const { THREE } = ctx;
++    const objekt = new THREE.Group();
++    const c = document.createElement('canvas'); c.width = c.height = G; const x = c.getContext('2d');
++    // Blase: abgerundete Quadrate ringsum (eckige Wolke) mit weichem Schatten, dann das Bild
++    const wolke = (f, r) => { farbe(x, f); for (const [a, b, s] of [[256, 256, 330], [130, 200, 170], [382, 200, 170], [150, 330, 170], [362, 330, 170], [256, 130, 190], [256, 390, 180]]) { x.beginPath(); x.roundRect(a - s / 2 - r, b - s / 2 - r, s + 2 * r, s + 2 * r, 54); x.fill(); } };
++    wolke('rgba(70,84,130,0.55)', 9); wolke('#ffffff', 0);
++    x.save(); x.translate(256, 262); x.scale(0.84, 0.84); x.translate(-256, -256); BILDER[o.bild](x); x.restore();
++    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
++    const mk = (map) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map, transparent: true, depthWrite: false, depthTest: false, fog: false, toneMapped: false, color: new THREE.Color(0.80, 0.82, 0.86) })); s.renderOrder = 29; s.userData.keine_verdeckung = true; objekt.add(s); return s; };
++    const blase = mk(t);
++    const p = document.createElement('canvas'); p.width = p.height = 64; const px = p.getContext('2d'); px.fillStyle = 'rgba(70,84,130,0.55)'; px.beginPath(); px.roundRect(2, 2, 60, 60, 18); px.fill(); px.fillStyle = '#ffffff'; px.beginPath(); px.roundRect(6, 6, 52, 52, 15); px.fill();
++    const pt = new THREE.CanvasTexture(p); pt.colorSpace = THREE.SRGBColorSpace;
++    const punkte = [0.2, 0.55].map((k) => ({ s: mk(pt), k }));
++    const R = new THREE.Vector3(), U = new THREE.Vector3(), V = new THREE.Vector3(), W = new THREE.Vector3(), pos = new THREE.Vector3(), q0 = new THREE.Quaternion();
++    const [vx, vy] = o.versatz || [0.45, 0.5];
++    return {
++      objekt,
++      update(l, info) {
++        const D = info.dauer, k = feder(klemm(l), 0.3, 1.9) * (1 - glatt((l - D) / 0.25)), kam = info.kamera;
++        objekt.visible = l >= 0 && k > 0.004; if (!objekt.visible) return;
++        kam.updateMatrixWorld(); objekt.updateWorldMatrix(true, false); objekt.getWorldPosition(pos); objekt.getWorldQuaternion(q0).invert();
++        const tief = Math.max(0.1, V.copy(pos).sub(kam.position).dot(U.set(0, 0, -1).applyQuaternion(kam.quaternion)));
++        const bildBreite = 2 * tief * Math.tan((kam.fov * Math.PI) / 360) * kam.aspect;
++        const b = Math.max(o.groesse, o.min_bild * bildBreite);
++        R.set(1, 0, 0).applyQuaternion(kam.quaternion).applyQuaternion(q0); U.set(0, 1, 0).applyQuaternion(kam.quaternion).applyQuaternion(q0);
++        const schwebt = 0.02 * Math.sin(l * 2.4);
++        // Blase ins Bild schieben (oben Platz lassen, nie angeschnitten); die Punkte führen von ihr zum Kopf
++        const H = bildBreite / kam.aspect; V.copy(pos).sub(kam.position); W.set(1, 0, 0).applyQuaternion(kam.quaternion); const cx = V.dot(W); W.set(0, 1, 0).applyQuaternion(kam.quaternion); const cy = V.dot(W);
++        const bx = klemm(cx + vx * b, -bildBreite / 2 + b * 0.54, bildBreite / 2 - b * 0.54) - cx, by = klemm(cy + vy * b, -H / 2 + b * 0.54, H * 0.46 - b * 0.54) - cy;
++        blase.position.copy(R).multiplyScalar(bx).addScaledVector(U, by + schwebt * b); blase.scale.setScalar(b * k);
++        for (const q of punkte) { q.s.position.copy(R).multiplyScalar(bx * q.k * 0.55).addScaledVector(U, by * q.k * 0.42 - 0.02 * b); q.s.visible = by > 0.3 * b; q.s.scale.setScalar(b * (0.06 + 0.07 * q.k) * glatt((l - q.k * 0.12) / 0.12) * (1 - glatt((l - D) / 0.2))); }
++      },
++    };
++  },
++});
 diff --git a/studio/anim/engine/effekte/kraefte.js b/studio/anim/engine/effekte/kraefte.js
 new file mode 100644
 index 0000000..f5cec4f
@@ -973,7 +1130,7 @@ index 0000000..0c6dd38
 +});
 diff --git a/studio/anim/engine/figuren-extra/040_raketen_sachen.js b/studio/anim/engine/figuren-extra/040_raketen_sachen.js
 new file mode 100644
-index 0000000..a0e282f
+index 0000000..e1dc0f4
 --- /dev/null
 +++ b/studio/anim/engine/figuren-extra/040_raketen_sachen.js
 @@ -0,0 +1,130 @@
@@ -1068,11 +1225,11 @@ index 0000000..a0e282f
 +varying vec3 vN; varying vec3 vV; varying vec3 vO;
 +void main(){
 +  float c = clamp(dot(normalize(vN), normalize(vV)), 0.0, 1.0);
-+  float rand = pow(1.0 - c, 2.4);
++  float rand = pow(1.0 - c, 3.4);
 +  float fleck = smoothstep(0.90, 0.94, dot(normalize(vO), normalize(vec3(-0.52, 0.62, 0.58)))) * (1.0 - smoothstep(0.975, 0.985, dot(normalize(vO), normalize(vec3(-0.44, 0.60, 0.66)))));
 +  float fleck2 = smoothstep(0.985, 0.992, dot(normalize(vO), normalize(vec3(0.55, -0.30, 0.78))));
 +  vec3 col = mix(vec3(0.72, 0.90, 1.0), vec3(1.0), fleck + fleck2) * 1.12;
-+  gl_FragColor = vec4(col, clamp(0.05 + rand * 0.85 + fleck * 0.75 + fleck2 * 0.6, 0.0, 0.95));
++  gl_FragColor = vec4(col, clamp(0.015 + rand * 0.72 + fleck * 0.55 + fleck2 * 0.45, 0.0, 0.9));
 +}`;
 +
 +registriereAccessoire({ name: 'glashelm', aliase: ['raumhelm', 'weltraumhelm', 'space_helmet'], ort: 'kopf', beschreibung: 'Durchsichtiger runder Raumhelm mit Ring und kleiner Antenne; Gesicht und Haare bleiben sichtbar.', baue: (c, o) => {
@@ -1322,9 +1479,30 @@ index 0000000..f1582b3
 +  masse: (a) => masse(a),
 +  baue: (ctx, a) => baue(ctx, a),
 +});
+diff --git a/studio/anim/engine/orte/013_garten_haus.js b/studio/anim/engine/orte/013_garten_haus.js
+index bd0aebb..d38ffd8 100644
+--- a/studio/anim/engine/orte/013_garten_haus.js
++++ b/studio/anim/engine/orte/013_garten_haus.js
+@@ -35,6 +35,7 @@ registriereOrt({
+     tor_offen: { typ: 'zahl', min: 0, max: 1, standard: 0, beschreibung: 'eingebautes Tor: 0 = zu, 1 = weit offen (in den Garten)' },
+     hundehuette: { typ: 'bool', standard: true, beschreibung: 'Hundehütte im Garten' },
+     nachbarn: { typ: 'bool', standard: true, beschreibung: 'bunte Nachbarhäuser und Häuser gegenüber' },
++    wolken: { typ: 'ganzzahl', min: 0, max: 8, standard: 8, beschreibung: 'Wolken am Himmel (0 = klarer Himmel, z. B. für Sterne und Monde)' },
+   },
+   spots: {
+     tuer_innen: spot([TUER_X, 0, -4.75], 0, 'stehen', 'gleich hinter der Haustür im Flur (zum Herauskommen)'),
+@@ -192,7 +193,7 @@ registriereOrt({
+     }
+     // Hügel und Wolken
+     for (const [x, z, s] of [[-60, -70, 30], [10, -85, 40], [70, -65, 28], [-70, 80, 30], [60, 90, 35]]) add(huegel(ctx, x, z, s, '#6fae56'));
+-    for (let i = 0; i < 8; i++) add(wolke(ctx, -70 + i * 22 + r() * 8, 24 + r() * 10, -50 - r() * 40 + (i % 2) * 95, 1 + r() * 0.8));
++    for (let i = 0; i < o.wolken; i++) add(wolke(ctx, -70 + i * 22 + r() * 8, 24 + r() * 10, -50 - r() * 40 + (i % 2) * 95, 1 + r() * 0.8));
+     return welt;
+   },
+ });
 diff --git a/studio/anim/engine/orte/040_weltall.js b/studio/anim/engine/orte/040_weltall.js
 new file mode 100644
-index 0000000..1090bf2
+index 0000000..09f2140
 --- /dev/null
 +++ b/studio/anim/engine/orte/040_weltall.js
 @@ -0,0 +1,166 @@
@@ -1346,9 +1524,9 @@ index 0000000..1090bf2
 +  name: 'weltall', aliase: ['outer_space', 'sternenlicht'],
 +  beschreibung: 'Offenes Weltall: kühles, klares Hauptlicht, violettes Fülllicht, dunkler Himmel, leuchtende Farben (passt zum Ort „weltall“).',
 +  werte: {
-+    himmel_oben: '#070a24', himmel_horizont: '#161a4a', himmel_unten: '#070a22', sonne_farbe: '#dfe8ff', sonne_staerke: 2.1, sonne_hoehe: 46, sonne_richtung: -28, sonne_glanz: 0,
-+    hemi_himmel: '#8f9dff', hemi_boden: '#4a2a72', hemi_staerke: 0.95, fuell_farbe: '#c79bff', fuell_staerke: 0.7, nebel_farbe: '#0b0f30', nebel_nah: 300, nebel_fern: 900,
-+    belichtung: 1.12, bloom_staerke: 0.6, bloom_schwelle: 0.78, lampen: 1, sterne: 0, saettigung: 1.12, waerme: -0.06, kontrast: 1.05, vignette: 0.32, fenster_himmel: '#141a44',
++    himmel_oben: '#070a24', himmel_horizont: '#161a4a', himmel_unten: '#070a22', sonne_farbe: '#fff1de', sonne_staerke: 2.35, sonne_hoehe: 46, sonne_richtung: -28, sonne_glanz: 0,
++    hemi_himmel: '#b9c2ff', hemi_boden: '#6b4a86', hemi_staerke: 1.0, fuell_farbe: '#d9b6ff', fuell_staerke: 0.6, nebel_farbe: '#0b0f30', nebel_nah: 300, nebel_fern: 900,
++    belichtung: 1.12, bloom_staerke: 0.5, bloom_schwelle: 0.92, lampen: 1, sterne: 0, saettigung: 1.12, waerme: 0.0, kontrast: 1.05, vignette: 0.32, fenster_himmel: '#141a44',
 +  },
 +});
 +
@@ -1466,13 +1644,13 @@ index 0000000..1090bf2
 +      Z.forEach(([a, w, l], i) => { const q = aufKugel(PR - 0.05, a, w); P.set(...q); n.copy(P).normalize(); Q.setFromUnitVectors(up, n); E.set((r() - 0.5) * 0.7, r() * 6, (r() - 0.5) * 0.7); Q.multiply(D.setFromEuler(E)); S.set(0.42 * l, 1.3 * l, 0.42 * l); zm.setMatrixAt(i, M.compose(P, Q, S)); });
 +      p.add(zm);
 +      // Schneeflecken (flache, weiße Kappen); mit „schnee“ eine dicke Decke obendrauf
-+      const kappe = new THREE.Mesh(new THREE.SphereGeometry(PR + 0.035, 22, 6, 0, 2 * PI, 0, 0.42 + 0.75 * o.schnee), bau.material('#f7fcff', { rau: 0.85, flach: true, leuchten: 0.12 })); kappe.receiveShadow = true; kappe.scale.y = 0.99; p.add(kappe);
++      const kappe = new THREE.Mesh(new THREE.SphereGeometry(PR + 0.035, 22, 6, 0, 2 * PI, 0, 0.42 + 0.75 * o.schnee), bau.material('#a8c6e6', { rau: 0.9, flach: true })); kappe.receiveShadow = true; kappe.scale.y = 0.99; p.add(kappe);
 +      if (o.schnee > 0) {
 +        const hauf = [];
 +        for (let i = 0; i < 46; i++) { const q = aufKugel(PR + 0.0, r() * 360, 18 + r() * 60), s = (0.16 + r() * 0.3) * (0.5 + 0.5 * o.schnee); hauf.push({ pos: q, rot: [r() * 40, r() * 360, r() * 40], s: [s * 1.3, s * 0.8, s * 1.3] }); }
-+        p.add(instanzen(ctx, bau.kiste(1, 1, 1, '#ffffff', { rund: 0.2 }).geometry, bau.material('#ffffff', { rau: 0.9, leuchten: 0.1 }), hauf, {}));
++        p.add(instanzen(ctx, bau.kiste(1, 1, 1, '#ffffff', { rund: 0.2 }).geometry, bau.material('#b4cee9', { rau: 0.95 }), hauf, {}));
 +      }
-+      punktlicht(ctx, p, [-0.6, PR + 1.6, 2.8], { farbe: '#8fd8ff', basis: 5, weite: 8, abfall: 1.6 });
++      punktlicht(ctx, p, [-0.6, PR + 1.6, 2.8], { farbe: '#8fd8ff', basis: 2.6, weite: 8, abfall: 1.6 });
 +    }
 +
 +    // ------------------------------------------------ Heimatplanet weit hinten unten (Würfel-Erde mit Wolken)
@@ -1561,13 +1739,14 @@ index 1c13e93..c7a0826 100644
    if (einstellungen.length && einstellungen[0].bis - einstellungen[0].von > 2.6) {
 diff --git a/studio/anim/engine/requisiten/040_blumen.js b/studio/anim/engine/requisiten/040_blumen.js
 new file mode 100644
-index 0000000..9aa48fb
+index 0000000..03b3d00
 --- /dev/null
 +++ b/studio/anim/engine/requisiten/040_blumen.js
-@@ -0,0 +1,118 @@
+@@ -0,0 +1,153 @@
 +// Requisiten Blumen (Film 040, auch sonst nutzbar) – beide reagieren auf den Effekt „oeffnen“ (0 → 1):
 +//   topfblume   – eine einzelne Blume in einer Teekanne oder im Topf: 0 = verwelkt (Stiel hängt, Blätter braun) … 1 = blüht
-+//   blumenbeet  – ein ganzer Garten, der in einer Welle aus dem Boden ploppt: 0 = nur Erde … 1 = alles blüht
++//   blumenbeet  – (Blüten rund oder als leuchtende Sternblumen) ein ganzer Garten, der in einer Welle aus dem Boden ploppt: 0 = nur Erde … 1 = alles blüht
++//   strohhalm   – langer gestreifter Strohhalm mit Looping
 +// "offen" = Anfangszustand. Beispiel: { "typ": "oeffnen", "requisit": "garten", "von": "S21~garden", "dauer": 1.6, "federn": false }
 +
 +import { registriereRequisit } from '../registry.js';
@@ -1579,6 +1758,10 @@ index 0000000..9aa48fb
 +const glatt = (x) => { const u = klemm(x); return u * u * (3 - 2 * u); };
 +const plopp = (x) => { const u = klemm(x); return u <= 0 ? 0 : u >= 1 ? 1 : 1 + 2.4 * (u - 1) ** 3 + 1.4 * (u - 1) ** 2; };   // schießt leicht über
 +
++/** Zacke einer Sternblume: flache, eckige Spitze nach +Y (Breite, Höhe, Dicke = 1). */
++let ZACKE = null;
++function zackenGeo(THREE) { if (!ZACKE) { ZACKE = new THREE.ConeGeometry(0.62, 1, 4); ZACKE.rotateY(PI / 4); ZACKE.translate(0, 0.5, 0); ZACKE = ZACKE.toNonIndexed(); ZACKE.computeVertexNormals(); } return ZACKE; }
++
 +registriereRequisit({
 +  name: 'topfblume', aliase: ['blume_im_topf', 'teekannenblume', 'flower_pot'],
 +  beschreibung: 'Einzelne große Blume in einer gelben Teekanne (oder im Topf); mit dem Effekt „oeffnen“ blüht sie auf (0 = verwelkt … 1 = blüht), mit "zu": true verwelkt sie.',
@@ -1586,6 +1769,8 @@ index 0000000..9aa48fb
 +  parameter: {
 +    farbe: { typ: 'farbe', standard: '#ff5fa2', beschreibung: 'Blütenblätter' },
 +    mitte: { typ: 'farbe', standard: '#ffd23f', beschreibung: 'Blütenmitte' },
++    form: { typ: 'wahl', werte: ['rund', 'stern'], standard: 'rund', beschreibung: 'Blüte: rund (8 Blätter) oder stern (Sternblume mit 5 Zacken)' },
++    leuchten: { typ: 'zahl', min: 0, max: 3, standard: 0.18, beschreibung: 'wie stark die Blüte glüht, wenn sie blüht (Sternblume bei Nacht 1.2)' },
 +    gefaess: { typ: 'wahl', werte: ['teekanne', 'topf'], standard: 'teekanne', beschreibung: 'worin sie steht' },
 +    gefaessfarbe: { typ: 'farbe', standard: '#ffd23f', beschreibung: 'Farbe von Kanne oder Topf' },
 +    offen: { typ: 'zahl', min: 0, max: 1, standard: 1, beschreibung: 'Anfangszustand (0 = verwelkt, 1 = blüht)' },
@@ -1608,10 +1793,15 @@ index 0000000..9aa48fb
 +    for (let i = 0; i < NG; i++) { const k = new THREE.Group(); if (i) k.position.y = L; eltern.add(k); const s = bau.kiste(0.026, L * 1.15, 0.026, '#3f9b3a', { rund: 0.008, material: stielMat }); s.position.y = L / 2; k.add(s); glied.push(k); eltern = k; }
 +    const blatt = [-1, 1].map((sei, i) => { const b = new THREE.Group(); b.position.set(0, L * 0.6, 0); const m = bau.kiste(0.12, 0.014, 0.055, '#3f9b3a', { rund: 0.006, material: stielMat }); m.position.x = sei * 0.062; b.add(m); glied[1 + i].add(b); return { b, sei }; });
 +    const kopf = new THREE.Group(); kopf.position.y = L; glied[NG - 1].add(kopf);
-+    const bl = new THREE.Color(o.farbe), blMat = bau.material(o.farbe, { rau: 0.6, eigen: true, leuchten: 0.18 }), miMat = bau.material(o.mitte, { rau: 0.6, eigen: true, leuchten: 0.35 });
++    const bl = new THREE.Color(o.farbe), blMat = bau.material(o.farbe, { rau: 0.6, eigen: true, leuchten: Math.max(0.01, o.leuchten) }), miMat = bau.material(o.mitte, { rau: 0.6, eigen: true, leuchten: 0.35 });
 +    const mitte = bau.kiste(0.075, 0.075, 0.055, o.mitte, { rund: 0.02, material: miMat }); mitte.position.z = 0.022; kopf.add(mitte);
-+    const blaetter = [];
-+    for (let i = 0; i < 8; i++) { const h = new THREE.Group(); h.rotation.z = (i / 8) * 2 * PI; const k = new THREE.Group(); k.position.y = 0.034; const m = bau.kiste(0.064, 0.095, 0.024, o.farbe, { rund: 0.012, material: blMat }); m.position.y = 0.045; k.add(m); h.add(k); kopf.add(h); blaetter.push(k); }
++    const blaetter = [], stern = o.form === 'stern', NP = stern ? 5 : 8;
++    for (let i = 0; i < NP; i++) {
++      const h = new THREE.Group(); h.rotation.z = (i / NP) * 2 * PI; const k = new THREE.Group(); k.position.y = stern ? 0.026 : 0.034;
++      const m = stern ? new THREE.Mesh(zackenGeo(THREE), blMat) : bau.kiste(0.064, 0.095, 0.024, o.farbe, { rund: 0.012, material: blMat });
++      if (stern) { m.scale.set(0.105, 0.135, 0.05); m.castShadow = true; } else m.position.y = 0.045;
++      k.add(m); h.add(k); kopf.add(h); blaetter.push(k);
++    }
 +    const miF = new THREE.Color(o.mitte), dunkel = new THREE.Color(mische(o.farbe, '#7a5a3a', 0.72));
 +    g.userData.oeffnen = (k0) => {
 +      const k = klemm(k0, 0, 1.08), w = 1 - Math.min(1, k);
@@ -1620,7 +1810,7 @@ index 0000000..9aa48fb
 +      for (const b of blaetter) b.rotation.x = -0.10 + w * 1.15;
 +      for (const b of blatt) b.b.rotation.z = b.sei * (0.45 - w * 1.25);
 +      stielMat.color.copy(gruen).lerp(braun, w * 0.8); blMat.color.copy(bl).lerp(dunkel, w * 0.85); miMat.color.copy(miF).lerp(dunkel, w * 0.6);
-+      blMat.emissiveIntensity = 0.18 * k;
++      blMat.emissiveIntensity = o.leuchten * k * k; miMat.emissiveIntensity = 0.35 * k;
 +    };
 +    g.userData.offen_standard = o.offen; g.userData.oeffnen(o.offen);
 +    return g;
@@ -1638,6 +1828,8 @@ index 0000000..9aa48fb
 +    anzahl: { typ: 'ganzzahl', min: 3, max: 600, standard: 130, beschreibung: 'Anzahl Blumen' },
 +    hoehe: { typ: 'zahl', min: 0.1, max: 3, standard: 0.5, beschreibung: 'Höhe der Blumen (m)' },
 +    farben: { typ: 'liste', element: { typ: 'farbe' }, beschreibung: 'Blütenfarben (Standard bunt)' },
++    form: { typ: 'wahl', werte: ['rund', 'stern'], standard: 'rund', beschreibung: 'Blüten: rund oder stern (Sternblumen)' },
++    leuchten: { typ: 'zahl', min: 0, max: 3, standard: 0, beschreibung: 'Blüten glühen in ihrer Farbe (Sternblumen bei Nacht 0.5, kräftige Farben)' },
 +    freihalten: { typ: 'liste', element: { typ: 'liste', element: { typ: 'zahl' } }, beschreibung: 'Kreise ohne Blumen [[x, z, radius], …] relativ zur Beetmitte (z. B. wo Figuren stehen)' },
 +    offen: { typ: 'zahl', min: 0, max: 1, standard: 0, beschreibung: 'Anfangszustand (0 = nichts zu sehen, 1 = alles blüht)' },
 +  },
@@ -1656,7 +1848,11 @@ index 0000000..9aa48fb
 +    }
 +    const n = blumen.length, box = bau.kiste(1, 1, 1, '#ffffff', { rund: 0.12 }).geometry;
 +    const gruppe = (zahl, mat) => { const m = new THREE.InstancedMesh(box, mat, Math.max(1, zahl)); m.castShadow = true; m.receiveShadow = true; m.frustumCulled = false; m.userData.keine_verdeckung = true; g.add(m); return m; };
-+    const stiele = gruppe(n * 3, bau.material('#4aa53f', { rau: 0.85 })), NB = 6, blaetter = gruppe(n * NB, bau.material('#ffffff', { rau: 0.6, eigen: true })), herz = gruppe(n, bau.material('#ffe27a', { rau: 0.6, leuchten: 0.25 }));
++    const stern = o.form === 'stern', NB = stern ? 5 : 6;
++    const stiele = gruppe(n * 3, bau.material('#4aa53f', { rau: 0.85 }));
++    const blMat = o.leuchten > 0 ? new THREE.MeshBasicMaterial({ color: new THREE.Color(1, 1, 1).multiplyScalar(0.3 + 0.6 * o.leuchten) }) : bau.material('#ffffff', { rau: 0.6, eigen: true });
++    const blaetter = new THREE.InstancedMesh(stern ? zackenGeo(THREE) : box, blMat, Math.max(1, n * NB)); blaetter.castShadow = o.leuchten <= 0; blaetter.receiveShadow = o.leuchten <= 0; blaetter.frustumCulled = false; blaetter.userData.keine_verdeckung = true; g.add(blaetter);
++    const herz = gruppe(n, bau.material(stern ? '#fff6d0' : '#ffe27a', { rau: 0.6, leuchten: stern ? 0.8 : 0.25 }));
 +    const C = new THREE.Color(); blumen.forEach((b, i) => { for (let j = 0; j < NB; j++) blaetter.setColorAt(i * NB + j, C.set(hellig(b.f, (j % 2) * 0.08))); });
 +    const M = new THREE.Matrix4(), B = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), P = new THREE.Vector3(), S = new THREE.Vector3(), X = new THREE.Matrix4();
 +    const stand = { k: o.offen, t: 0 };
@@ -1671,7 +1867,7 @@ index 0000000..9aa48fb
 +        const bs = Math.max(1e-4, b.s * auf);
 +        X.makeRotationFromEuler(E.set(-0.75, -b.w + 0.5 * Math.sin(b.ph), 0)); X.setPosition(0, h, 0); X.premultiply(B); const K = X.clone();
 +        herz.setMatrixAt(i, M.compose(P.set(0, 0, 0.02 * bs), Q.identity(), S.set(0.075 * bs, 0.075 * bs, 0.055 * bs)).premultiply(K));
-+        for (let j = 0; j < NB; j++) { const w = (j / NB) * 2 * PI; blaetter.setMatrixAt(i * NB + j, M.compose(P.set(Math.sin(w) * 0.078 * bs, Math.cos(w) * 0.078 * bs, 0), Q.setFromEuler(E.set(0, 0, -w)), S.set(0.066 * bs, 0.092 * bs, 0.026 * bs)).premultiply(K)); }
++        for (let j = 0; j < NB; j++) { const w = (j / NB) * 2 * PI; blaetter.setMatrixAt(i * NB + j, stern ? M.compose(P.set(Math.sin(w) * 0.022 * bs, Math.cos(w) * 0.022 * bs, 0), Q.setFromEuler(E.set(0, 0, -w)), S.set(0.10 * bs, 0.135 * bs, 0.05 * bs)).premultiply(K) : M.compose(P.set(Math.sin(w) * 0.078 * bs, Math.cos(w) * 0.078 * bs, 0), Q.setFromEuler(E.set(0, 0, -w)), S.set(0.066 * bs, 0.092 * bs, 0.026 * bs)).premultiply(K)); }
 +      });
 +      for (const m of [stiele, blaetter, herz]) m.instanceMatrix.needsUpdate = true;
 +      g.visible = stand.k > 0.001;
@@ -1683,9 +1879,26 @@ index 0000000..9aa48fb
 +  },
 +  animiere(g, t) { g.userData.setzeZeit(t); grundzustand(g); },
 +});
++
++registriereRequisit({
++  name: 'strohhalm', aliase: ['trinkhalm', 'straw'],
++  beschreibung: 'Langer, rot-weiß gestreifter Knick-Strohhalm: Mundstück am Ursprung (zeigt nach −Z zum Gesicht), der Halm reicht „laenge“ Meter nach +Z.',
++  groesse: 1, griff: 'eine',
++  parameter: { laenge: { typ: 'zahl', min: 0.2, max: 6, standard: 1.2, beschreibung: 'Länge (m)' }, farbe: { typ: 'farbe', standard: '#e0403a', beschreibung: 'Streifen' }, schleife: { typ: 'bool', standard: true, beschreibung: 'mit lustigem Looping in der Mitte' } },
++  baue(ctx, o) {
++    const { THREE, bau } = ctx;
++    const g = new THREE.Group(), L = o.laenge, P = [new THREE.Vector3(0, 0, 0), new THREE.Vector3(0, 0.0, L * 0.28)];
++    if (o.schleife) { const R = Math.min(0.13, L * 0.13), z = L * 0.42; for (let i = 0; i <= 12; i++) { const a = -PI / 2 + (i / 12) * 2 * PI; P.push(new THREE.Vector3(0.05 * (i / 12), R + Math.sin(a) * R, z + Math.cos(a) * R)); } }
++    P.push(new THREE.Vector3(0.05, 0.0, L * 0.66), new THREE.Vector3(0.05, 0.02, L));
++    const t = bau.canvasTextur(`strohhalm|${o.farbe}`, 64, 64, (x) => { x.fillStyle = '#ffffff'; x.fillRect(0, 0, 64, 64); x.fillStyle = o.farbe; x.fillRect(0, 0, 32, 64); });
++    const tx = t.clone(); tx.wrapS = tx.wrapT = THREE.RepeatWrapping; tx.repeat.set(Math.round(L * 12), 1); tx.needsUpdate = true;
++    const m = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P, false, 'catmullrom', 0.4), 90, 0.017, 8), new THREE.MeshStandardMaterial({ map: tx, roughness: 0.4 })); m.castShadow = true; m.userData.keine_verdeckung = true; g.add(m);
++    return g;
++  },
++});
 diff --git a/studio/anim/engine/requisiten/040_riesentropfen.js b/studio/anim/engine/requisiten/040_riesentropfen.js
 new file mode 100644
-index 0000000..f7ffb5b
+index 0000000..e2e0ccb
 --- /dev/null
 +++ b/studio/anim/engine/requisiten/040_riesentropfen.js
 @@ -0,0 +1,174 @@
@@ -1740,7 +1953,7 @@ index 0000000..f7ffb5b
 +}`;
 +
 +const FS = `
-+uniform sampler2D uHimmel; uniform vec3 uTief; uniform vec3 uHell; uniform float uHitze; uniform float uFrost; uniform float uLeuchten; uniform float uBlitz;
++uniform sampler2D uHimmel; uniform vec3 uTief; uniform vec3 uHell; uniform float uHitze; uniform float uFrost; uniform float uLeuchten; uniform float uBlitz; uniform float uKochen;
 +varying vec3 vWelt; varying vec3 vN; varying vec3 vNB; varying vec3 vO;
 +${HIMMEL_GLSL}
 +void main(){
@@ -1764,7 +1977,7 @@ index 0000000..f7ffb5b
 +  float g1 = smoothstep(0.945, 0.965, dot(B, normalize(vec3(-0.46, 0.56, 0.69))));
 +  float g2 = smoothstep(0.988, 0.993, dot(B, normalize(vec3(-0.10, 0.74, 0.66))));
 +  float g3 = smoothstep(0.984, 0.992, dot(B, normalize(vec3(0.58, -0.50, 0.64))));
-+  col += vec3(1.35 * g1 + 1.2 * g2 + 0.7 * g3);
++  col += vec3(1.35 * g1 + 1.2 * g2 + 0.7 * g3) * (1.0 - 0.78 * clamp(uKochen, 0.0, 1.0)) * (1.0 - 0.45 * uFrost);
 +  col = mix(col, vec3(1.6), uBlitz);
 +  gl_FragColor = vec4(col, 1.0);
 +}`;
@@ -1865,10 +2078,10 @@ index 0000000..f7ffb5b
 +});
 diff --git a/studio/anim/engine/requisiten/040_weltallgesicht.js b/studio/anim/engine/requisiten/040_weltallgesicht.js
 new file mode 100644
-index 0000000..7066691
+index 0000000..c082b04
 --- /dev/null
 +++ b/studio/anim/engine/requisiten/040_weltallgesicht.js
-@@ -0,0 +1,154 @@
+@@ -0,0 +1,157 @@
 +// Requisit „weltallgesicht“ (Film 040 „There's Only One Drop of Water in Space“): das Gesicht des Weltalls. Am Anfang
 +// sieht man nur zwei stille Monde am Himmel – in Wahrheit sind es Augen: Sie können blinzeln, bekommen Pupillen mit
 +// einer Galaxie darin, schauen traurig, froh oder zur Seite; Sterne fliegen zu Brauen und einem Mund zusammen.
@@ -1933,13 +2146,16 @@ index 0000000..7066691
 +  col = mix(col, au, uAuge * step(0.0, vO.z)) * uGlanz;
 +  // Lider: oben kommt herunter (traurig: außen tiefer), unten kommt hoch, lachend: Bogen
 +  float kreis = sqrt(max(0.0, 1.0 - x * x));
-+  float yo = mix(1.05, -0.06, uOben) - uSchraeg * uSeite * x * 0.52 - uSchraeg * 0.06 - uOben * 0.10 * x * x;
-+  float yu = mix(-1.05, -0.06, uUnten);
++  float yl = 0.02 - 0.54 * (1.0 - x * x);                                  // geschlossen: ein weicher Bogen nach unten
++  float yo = mix(1.05, yl, uOben) - uSchraeg * uSeite * x * 0.52 * (1.0 - uUnten) - uSchraeg * 0.06;
++  float yu = mix(-1.05, yl, uUnten);
 +  yu = mix(yu, kreis - 0.62, uBogen);
 +  col = mix(col, vec3(0.96, 0.94, 1.0) * uGlanz * 1.18, uBogen);          // lachend: ein heller, voller Bogen ohne Iris
 +  float a = smoothstep(-aa, aa, yo - y) * smoothstep(-aa, aa, y - yu);
 +  float saum = 1.0 - smoothstep(0.0, 0.055, min(yo - y, y - yu));
 +  col += vec3(0.75, 0.80, 1.0) * saum * 0.55 * clamp(uOben + uUnten + uBogen + abs(uSchraeg), 0.0, 1.0);
++  float linie = smoothstep(0.82, 1.0, min(uOben, uUnten)) * smoothstep(0.050 + aa, 0.050 - aa, abs(y - yl)) * smoothstep(0.96, 0.84, abs(x));
++  col = mix(col, vec3(0.88, 0.92, 1.0) * uGlanz * 1.15, linie); a = max(a, linie);
 +  if (a < 0.004) discard;
 +  gl_FragColor = vec4(col, a);
 +}`;
