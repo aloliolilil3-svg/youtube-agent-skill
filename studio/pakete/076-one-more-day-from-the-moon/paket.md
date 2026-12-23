@@ -310,12 +310,12 @@ And so does Toby. “A little to the left,” says the Moon.
  "musik_tipp": "Leises, verspieltes Spieluhr- oder Klavierstück wie ein Schlaflied, ab Sekunde 31 (silberne Welle) träumerisch und weit, zum Schluss warm – leise aus der YouTube-Bibliothek, Filter „keine Namensnennung erforderlich“.",
  "twist": "Der Mond hat nie getanzt: Ihm juckt seit hundert Jahren der Rücken, und er hat nur gespielt, um jemanden mit Armen zu finden – darum kommt mit dem Jucken auch Toby jeden Vollmond zurück.",
  "hinweis": "S05: Spielsteine gleiten in Mondstrahlen (keine Arme) · S07 und S09: der „Siegestanz“ immer mit dem Rücken am Schornstein, Krümel fallen · E10 nur im Bild: er schwebt rückwärts und zeigt nie den Rücken · S15: er jubelt lauter als die Siegerin.",
- "varianten": "G11 H-G A3 E1 F-Nia K2 T4 B1 S1 S5 S7 X1"
+ "varianten": "G11 H-J A3 E1 F-Nia K2 T4 B1 S1 S7 X1"
 }
 ```
 
 Sprechen mit `python3 studio/tts.py --story … --out … --zeiten … --pause 0.35`, danach `python3 studio/wortzeiten.py` (Wort-Anker und Untertitel).
-Ohne `--pause 0.35` nimmt `tts.py` 0,40 s: Die Stimme endet dann rund 1 s später, das Schlussbild muss entsprechend kürzer werden (Film ≤ 59 s).
+Schlussbild: beim Rendern **und** beim Schnitt `--nachlauf 2.4` (Ton-Datei 55,5 s + 2,4 s = Film 57,9 s). Ohne `--pause 0.35` nimmt `tts.py` 0,40 s: Die Stimme endet dann rund 1 s später, das Schlussbild muss entsprechend kürzer werden (Film ≤ 59 s).
 
 ### 6.3 Reserven
 
@@ -355,23 +355,23 @@ Figuren-IDs: `nia`, `toby`, `mond` (3 m), `mond_g` (6 m), `mond_m` (4,5 m), `nia
 | E06 | 7.6 · 1.0 | `S04-0.05` | Nias Augen glänzen – sie schluckt und nickt | dito | `gross` auf nia, `ranfahren` | nia `den_traenen_nah` → `entschlossen` | – (still) |
 | E07 | 8.7 · 1.1 | `S05-0.1` | **Hinweis 1:** das Spielbrett. Silberne Steine gleiten in dünnen Mondstrahlen über Nias Steine – weit und breit keine Hand | dito | frei (8.3), `statisch` | 🆕 `spielbrett`, 🆕 `spielstein` silber/koralle; `bewegen` ✅ `bogen` 0.1; 2 dünne `lichtstrahl` ✅ (Werte 8.3) | `plopp` ×2, `schimmer` |
 | E08 | 9.8 · 1.3 | `S05~with-0.05` | Über Nias Schulter: Der Mond schwebt am Tisch, Augen zu, hochnäsig – der nächste Stein hüpft von ganz allein | dito | frei (8.3), `leicht_ran` | `mond` 🆕 (3 m) `hochnaesig`; ein `spielstein` `bewegen`; ein dünner Strahl ganz außen, nie vor dem Gesicht | `plopp`, `pling` |
-| E09 | 11.1 · 1.2 | `S06-0.05` | Hand vor die Stirn: Ihr letzter Stein schwebt im Strahl davon | dito | `nah` auf nia | nia `facepalm`, `enttaeuscht`; ein koralle `spielstein` `bewegen` nach oben aus dem Bild | `boing` leise |
+| E09 | 11.1 · 1.2 | `S06-0.05` | **Gegenschuss vom Platz des Mondes:** Ihr letzter Stein schwebt im Strahl davon, Nia sackt nach vorn und legt die Stirn aufs Brett | dito | frei (8.3), `leicht_ran` | nia `enttaeuscht`, `verbeugen` ✅ (S06+0.2 bis zum Schnitt); ein koralle `spielstein` `bewegen` nach oben aus dem Bild; `leuchten` ✅ als Mondlicht (8.3) | `boing` leise |
 | E10 | 12.2 · 1.4 | `S07-0.05` | **Hinweis 2 + 3:** vom Gehweg aus. Der Mond schwebt **rückwärts** aufs Dach (nie zeigt er den Rücken), legt den Rücken an den Schornstein und wackelt hin und her; unten schauen zwei kleine Kinder hoch | dito | frei (8.3), `leicht_ran` | mond `schweben_zu` ✅ rückwärts (`drehen` 0, `taumeln` 0), 🆕 Geste `schubbern`; 🆕 `schornstein`; nia/toby `anschauen` | `schweben`, 🆕 `kratzen` |
 | E11 | 13.6 · 1.3 | `S07~on-0.05` | Von unten: seliges Gesicht, der Schornstein wackelt mit, rote Krümel rieseln | dito | frei (8.3), `leicht_ran` | mond `schubbern`, `vertraeumt` → `kichern`; schornstein `schief` 0 → 0.4; `konfetti` ✅ (`farben` #a8483a und #bb5a48, `anzahl` 25) | 🆕 `kratzen`, `stein` |
 | E12 | 14.9 · 1.0 | `S08-0.05` | Nia knipst stolz eine Stehlampe auf dem Rasen an – ein kleiner gelber Schirm. Der Mond gegenüber hebt nur eine Braue | dito | frei (8.3), `leicht_ran` | zwei `stehlampe` ✅ am selben Platz: `leuchtet` false `bis` S08~two, true `von` S08~two; nia `zeigen`, `stolz`; mond `skeptisch` | `pling` |
 | E13 | 15.9 · 1.4 | `S08~shining-0.1` | **Effekt 1 – Weißblitz:** Der Mond leuchtet auf, und die ganze Stadt ist mitten in der Nacht taghell | `stadt_luftbild` ✅ · `tag` | Ansicht `totale`, `zoom_raus` | Übergang `weissblitz`; `leuchten` ✅ weiß am Himmel | `blitz_zing`, `magie` |
 | E14 | 17.4 · 1.4 | `S09-0.05` | **Hinweis 2 noch einmal:** wieder der Schornstein, jetzt schneller, er steht schon schief. Der Mond merkt, dass die Kinder schauen – Unschuldsmiene, schnell ein kleiner Tanzhopser | `garten_haus` · `vollmondnacht` | frei (8.3), `leicht_ran` | mond `schubbern` (`tempo` 1.6) → `unschuldig` → `hopsen` ✅ klein; schornstein `schief` 0.6 | 🆕 `kratzen`, `boing` |
 | E15 | 18.8 · 0.8 | `S10-0.05` | Das Handy in Nias Hand: **11:55** | dito | `detail` auf das Handy, `bild_y` 0.36, `statisch` | `handy` ✅ `text` „11:55“ | `ticken` |
-| E16 | 19.5 · 0.9 | `S10~is+0.05` | Nia mustert den Mond von links nach rechts … Glühbirne … Grinsen | dito | `gross` auf nia, `leicht_ran` | nia `anschauen` Punkt links/rechts, `idee` → `grinsen` | `pling` |
-| E17 | 20.5 · 1.3 | `S11-0.1` | Ihr Arm knallt auf den Tisch – alle Spielsteine hüpfen | dito | frei (8.3), `schnell_ran` | nia 🆕 `armdruecken`, `frech`; `tisch` ✅; `spielstein` `bewegen` (ein Hüpfer, 6–10 cm) | `knall` weich |
+| E16 | 19.5 · 0.9 | `S10~is+0.05` | Nia mustert den Mond … Glühbirne … Grinsen | dito | frei (8.3), `leicht_ran` | nia von vorn, `nachdenklich`, `idee` (S10~pick−0.05) → `grinsen` (+0.4); `leuchten` als Mondlicht | `pling` |
+| E17 | 20.5 · 1.3 | `S11-0.1` | Ihr Arm knallt auf den Tisch – alle Spielsteine hüpfen | dito | frei (8.3), `schnell_ran` | nia 🆕 `armdruecken`, `frech`; `tisch` ✅; alle `spielstein` `bewegen` (ein Hüpfer, `bogen` 0.06–0.1, S11~wrestling); `leuchten` als Mondlicht | `knall` weich |
 | E18 | 21.7 · 2.3 | `S12-0.05` | Der Mond ganz groß und ganz still: Augen nach links … Augen nach rechts … da ist nichts. Der Mund wird zur Wellenlinie | dito | frei (8.3), `statisch` | mond 🆕 `schaut_links` (S12~left), 🆕 `schaut_rechts` (S12~right), dann `verwirrt` ✅ (S12.ende); der Würfel dreht sich nicht | `wusch` ×2 leise |
-| E19 | 24.1 · 1.3 | `S13-0.05` | **Der Lacher:** weit und unbewegt – ein winziger Arm auf dem Tisch, gegenüber ein riesiger Würfel ohne Arme | dito | frei (8.3), `statisch` | nia `armdruecken`; toby `kichern`; mond `verwirrt`, der Bommel fällt zur Seite | nur `wind`, sonst Stille |
-| E20 | 25.4 · 1.6 | `S14-0.1` | **Effekt 2 – Weißblitz:** Feuerwerk über dem Haus, Silberstaub, beide Kinder springen hoch | dito | frei (8.3), `kran_hoch` | Übergang `weissblitz`; `feuerwerk` ✅ (6 Raketen), `goldstaub` silbern; beide `jubeln` | `tada`, `feuerwerk` |
-| E21 | 27.0 · 1.0 | `S15-0.05` | **Hinweis 4:** Der Mond hüpft wie verrückt – Kartons und Tisch hopsen mit, Staub fliegt | dito | frei (8.3), `statisch` | mond `jubel`, `hopsen` ✅ `hoehe` 0.6; zwei `karton` am Bildrand `bewegen` `huepfer` 2; `staubwolke` ✅ je Landung | `plumps` ×2, `scheppern` |
-| E22 | 28.0 · 1.6 | `S15~louder-0.05` | Die zwei schauen sich an: Warum freut der sich so? | dito | frei (8.3), `leicht_ran` | nia `skeptisch`, toby `verwirrt`, beide `anschauen` | `wind` kurz |
+| E19 | 24.1 · 1.3 | `S13-0.05` | **Der Lacher:** weit und unbewegt – ein winziger Arm auf dem Tisch, gegenüber ein riesiger Würfel ohne Arme | dito | frei (8.3), `statisch` | nia `armdruecken`; toby `kichern`; mond `verwirrt`, der Bommel fällt zur Seite; die zwei `karton` stehen schon da | nur `wind`, sonst Stille |
+| E20 | 25.4 · 1.6 | `S14-0.1` | **Effekt 2 – Weißblitz:** von unten zur Straße hin: beide Kinder springen hoch, über den Dächern platzt Feuerwerk, Silberstaub regnet | dito | frei (8.3), `kran_hoch` | Übergang `weissblitz`; `feuerwerk` ✅ (Werte 8.3, startet mit dem Bild), `goldstaub` silbern; beide `jubeln` | `tada`, `feuerwerk` |
+| E21 | 27.0 · 1.0 | `S15-0.05` | **Hinweis 4:** Der Mond hüpft wie verrückt – die Kartons hopsen mit, Staub fliegt | dito | frei (8.3), `statisch` | mond `jubel`, `hopsen` ✅ `hoehe` 0.6; zwei `karton` `bewegen` mit `huepfer` 2, `huepfhoehe` 0.18; `staubwolke` ✅ bei der Landung | `plumps` ×2, `scheppern` |
+| E22 | 28.0 · 1.6 | `S15~louder-0.05` | **Gegenschuss:** Die zwei stecken die Köpfe zusammen und schauen skeptisch zu ihm hin: Warum freut der sich so? | dito | frei (8.3), `leicht_ran` | nia `skeptisch`, toby `verwirrt`, beide `anschauen` denselben Punkt vor sich (so sieht man beide Gesichter); `leuchten` als Mondlicht | `wind` kurz |
 | E23 | 29.6 · 1.0 | `S16-0.1` | Glockenschlag. Nia nimmt schnell Tobys Hand | dito | frei (8.3), `leicht_ran` | beide `zeigen` ✅ auf denselben Punkt (Hände treffen sich) | `uhrschlag` |
 | E24 | 30.5 · 1.2 | `S16~world-0.1` | **Effekt 3:** Eine silberne Welle läuft durch den Garten. Die Katze hängt mitten im Sprung, ein Apfel bleibt in der Luft stehen – alles silbern, nur die zwei bleiben bunt | dito · Wechsel → 🆕 `silbertag` (0.6 s, ab S16~stops) | frei (8.3), `rausfahren` | `zeitstopp` ✅ silbern (`farbe` #dfe8ff, `farbe2` #ffffff, `kuehl` 0.6, `weiter` false); `katze` ✅ `erstarren` (`haltung` springen, `hoehe` 0.3); `apfel` ✅ in der Luft; nia_s `wow`, toby_s `baff` | `schockwelle`, `schimmer` |
-| E25 | 31.8 · 1.1 | `S16~extra+0.15` | Die Welle rollt über die ganze Stadt: Dächer, Straßen, Bäume werden silbern und still | `stadt_luftbild` · `vollmondnacht` → `silbertag` (0.5 s, gleich am Anfang) | Ansicht `totale`, `leicht_ran` | `zeitstopp` silbern, `radius` 200, `welle` 1.0, `kuehl` 1, `weiter` false | `wusch_lang` |
+| E25 | 31.8 · 1.1 | `S16~extra+0.15` | Die Welle rollt über die ganze Stadt: Dächer, Straßen, Bäume werden silbern und still | `stadt_luftbild` · `vollmondnacht` → 🆕 `silberstadt` (0.5 s, gleich am Anfang) | Ansicht `totale`, `leicht_ran` | `zeitstopp` silbern, `radius` 200, `welle` 1.0, `kuehl` 0.4, `blitz` 0, `weiter` false; `goldstaub` silbern (`anzahl` 300, `radius` 14) | `wusch_lang` |
 | E26 | 32.9 · 2.2 | `S17-0.1` | Dasselbe Bild wie ganz am Anfang, jetzt silbern und zu zweit: Der riesige Mond dreht sich ganz langsam um | `garten_haus` (silbergraue Farben) · `silbertag` | frei (8.3), `statisch` | mond_g `schuechtern`, `drehen` ✅ `um` 180 über 1.8 s; nia_s, toby_s von hinten | `stein` leise |
 | E27 | 35.1 · 2.2 | `S18-0.05` | **Der Rücken:** Krater, ein rosa Fleck mit Kringeln – und daneben steckt ein rotes Stück von **unserem Schornstein**. 0,9 s Stille | dito | frei (8.3), Fahrt auf den Fleck zu (`pos_ende`, `blick_ende`) | mond_g Rückseite, Anker `ruecken` | **Stille** |
 | E28 | 37.3 · 2.2 | `S19-0.05` | Der Mond von vorn, sehr nah: rote Bäckchen, Schweißtropfen, Wellenmund – er schaut verlegen zur Seite und gibt es zu | dito | frei (8.3), `leicht_ran` | mond `peinlich`, `reden` (`gesten` false) | – (Stimme) |
@@ -381,17 +381,17 @@ Figuren-IDs: `nia`, `toby`, `mond` (3 m), `mond_g` (6 m), `mond_m` (4,5 m), `nia
 | E32 | 43.6 · 0.9 | `S22-0.05` | Zwei Besen schrubben den Rücken, Silberstaub rieselt wie Schnee | dito | frei (8.3), `leicht_ran` | mond Rückseite; nia_s/toby_s 🆕 `schrubben`; `goldstaub` ✅ silbern, `steigen` −0.4 | 🆕 `kratzen` ×2 |
 | E33 | 44.5 · 0.9 | `S22~Moon-0.05` | Gegenschuss: der Mond ganz groß, Augen zu, er schnurrt, der ganze Würfel vibriert | dito | frei (8.3), `leicht_ran` | mond `brummen` ✅ `staerke` 2, `kichern` | 🆕 `schnurren` |
 | E34 | 45.4 · 1.2 | `S22~long-0.05` | Ein Mondstrahl hebt die zwei sanft vom Rasen – sie schrubben schwebend weiter und lachen. Kurzer Halt ohne Stimme | dito | frei (8.3), `kran_hoch` | breiter `lichtstrahl` ✅ (Werte 8.3); beide `schweben_zu` auf 0.7–1.1 m, `lachen`; Silberstaub | `schweben`, `glitzer` |
-| E35 | 46.6 · 1.9 | `S23-0.1` | Morgen, alles wieder bunt: Blick aus dem abfahrenden Auto zurück. Nia winkt hinter dem Gartentor und wird kleiner | `garten_haus` · `morgen` | frei (8.3), Fahrt weg (`pos_ende`, `blick_ende`) | nia `winken`, `den_traenen_nah`; ein `karton` im Vordergrund fährt mit (`bewegen`) | `wusch_lang` leise |
+| E35 | 46.6 · 1.9 | `S23-0.1` | Morgen, alles wieder bunt: Blick aus dem abfahrenden Auto zurück. Nia winkt hinter dem Gartentor und wird kleiner | `garten_haus` · `morgen` | frei (8.3), Fahrt weg (`pos_ende`, `blick_ende`) | nia `winken`, `den_traenen_nah`; ein `karton` im Vordergrund fährt mit (`bewegen`); `leuchten` warm auf ihrem Gesicht (8.3) | `wusch_lang` leise |
 | E36 | 48.6 · 1.4 | `S24-0.1` | Vollmond: Er schwebt wieder über der Straße, windet sich und schaut hoffnungsvoll herunter | `garten_haus` · `vollmondnacht` | frei (8.3), `leicht_ran` | mond_g `schubbern` ohne Schornstein, `unschuldig` | `wackeln` |
-| E37 | 50.0 · 1.3 | `S24~itch-0.05` | Nia steht schon bereit – in jeder Hand einen Besen | dito | frei (8.3), `leicht_ran` | nia `grinsen`, 2 × `besen` (Köpfe neben den Ohren, nicht vor dem Gesicht) | `pling` |
-| E38 | 51.2 · 1.8 | `S25-0.1` | Ein silberner Mondstrahl setzt Toby sanft auf dem Rasen ab, wie vorhin die Spielsteine – Umarmung | dito | frei (8.3), `leicht_ran` | `lichtstrahl` ✅ (Werte 8.3); toby `schweben_zu` 1.2 → 0 m, `jubel`; dann beide `umarmen` ✅ | `strahl` leise, `herz` |
+| E37 | 50.0 · 1.1 | `S24~itch-0.05` | Nia steht schon bereit – in jeder Hand einen Besen | dito | frei (8.3), `leicht_ran` | nia `grinsen`, 2 × `besen` (Köpfe neben den Ohren, nicht vor dem Gesicht) | `pling` |
+| E38 | 51.0 · 2.0 | `S24.ende+0.02` | Ein silberner Mondstrahl setzt Toby sanft auf dem Rasen ab, wie vorhin die Spielsteine. Nia rennt los – **Umarmung, Wange an Wange, beide Gesichter zur Kamera** | dito | frei (8.3), Fahrt heran (`pos_ende`, `blick_ende`) | `lichtstrahl` ✅ (Werte 8.3); toby `lachen`, `schweben_zu` 0.5 → 0 m bis S25~so; nia `jubel`, `rennen_zu` (S25−0.25 bis S25~so); dann beide `kuscheln` ✅ (`drehung` 1.35, nia `seite` rechts, toby links), `geruehrt` | `strahl` leise, `herz` |
 | E39 | 53.0 · 1.4 | `S26-0.05` | Der Mond, selig, ganz groß | dito | frei (8.3), `leicht_ran` | mond `kichern`, `reden` (`gesten` false) | 🆕 `schnurren` |
-| E40 | 54.4 · 3.5 | `S26~says-0.05` | **Spiegel des ersten Bilds:** der riesige Rücken, davor zwei winzige Kinder. Beide Besen rücken gleichzeitig nach links, Silberstaub fällt | dito | frei (8.3), langsames `rausfahren` | `mond_m` (4,5 m) Rückseite; beide `schrubben` (`seite` nach links bei S26~Moon); `goldstaub` silbern; Schwarzblende in der letzten Sekunde | 🆕 `kratzen` ×2, `glitzer` |
+| E40 | 54.4 · 3.5 | `S26~says-0.05` | **Spiegel des ersten Bilds:** der riesige Rücken, davor zwei winzige Kinder. Beide Besen rücken gleichzeitig nach links, Silberstaub fällt | dito | frei (8.3), langsame Fahrt zurück (`pos_ende`) | `mond_m` (4,5 m) Rückseite; beide `schrubben` (`seite` nach links bei S26~Moon); `goldstaub` silbern; Schwarzblende in der letzten Sekunde | 🆕 `kratzen` ×2, `glitzer` |
 
 ### 8.2 Kontrolle
 
 - **Dauern:** 0,75 s (E15) bis 3,49 s (E40, Schlussbild samt Abblende), Median 1,29 s (Regel: 0,7–3,5 s, Referenz 012: Ø 1,55 s). Erster Schnitt nach 1,2 s.
-- **Bildgrößen:** weit 17 (42 %) · nah 7 (18 %) · groß 6 (15 %) · Detail 5 (12 %) · von unten 4 (10 %) · über die Schulter 1 (2 %).
+- **Bildgrößen:** weit 16 (40 %) · nah 8 (20 %) · groß 6 (15 %) · Detail 5 (12 %) · von unten 4 (10 %) · über die Schulter 1 (2 %).
   Weites liegt im Rahmen (Totale + Halbtotale zusammen rund 40 %), etwas weniger Nahes als üblich: Der Mond ist so riesig, dass er auch in der Totale
   das halbe Bild füllt.
 - **Still stehende Kamera:** 8 Einstellungen (20 %), alle bei Schrift, Hinweis oder Lacher. Kein `wackeln` (FORMAT §5) – beim Freudenhüpfen
@@ -400,11 +400,12 @@ Figuren-IDs: `nia`, `toby`, `mond` (3 m), `mond_g` (6 m), `mond_m` (4,5 m), `nia
 - **Vier Effekt-Momente:** Stadt taghell (E13) · Feuerwerk mit Silberstaub (E20) · silberne Welle über Garten und Stadt (E24/E25) · schweben im Mondstrahl (E34).
 - **Orte:** `garten_haus` und `stadt_luftbild`, dazu vier Lichtstimmungen (Mondnacht, Silbertag, Erinnerung, Morgen) – so wirkt es wie sechs Orte.
 
-### 8.3 Geprobte Kamerawerte (Bildproben 23.12., mit Platzhaltern)
+### 8.3 Geprobte Kamerawerte (Trockenlauf 23.12., mit Platzhaltern)
 
-Alle freien Einstellungen wurden mit schnellen Platzhaltern (Mond, Schornstein, Brett, Steine, Besen) in einer **Kopie** der Maschine gerendert und
-angesehen; das Repository blieb unverändert. Schreibweise: Kamera `pos` → `blick`, `fov`; danach Position und Blickrichtung der Figuren. In jeder dieser
-Einstellungen `"freie_sicht": false`. +Z zeigt zur Straße; schaut die Kamera zur Straße, liegt +X links im Bild.
+Der **ganze Plan ist einmal trocken gelaufen**: alle 40 Einstellungen als echtes Drehbuch mit den Wort-Ankern der Probe-Stimme und schnellen Platzhaltern
+(Mond, Schornstein, Brett, Steine, Besen) in einer **Kopie** der Maschine – `render.cjs --pruefen` meldet OK, jede Einstellung wurde am Anfang, in der
+Mitte und am Ende angesehen. Das Repository blieb unverändert. Schreibweise: Kamera `pos` → `blick`, `fov`; danach Position und Blickrichtung der Figuren. In
+jeder dieser Einstellungen `"freie_sicht": false`. +Z zeigt zur Straße; schaut die Kamera zur Straße, liegt +X links im Bild.
 
 | Einstellung | Kamera `pos` → `blick`, `fov` | Mond (`pos`, `richtung`) | Kinder und Dinge (`pos`, `richtung`) |
 |---|---|---|---|
@@ -413,15 +414,16 @@ Einstellungen `"freie_sicht": false`. +Z zeigt zur Straße; schaut die Kamera zu
 | E05 | [0.9, 1.85, −2.6] → [0.65, 0.62, 3], 58 | – | nia [1.25, 0, 0.9], 165; toby [0.25, 0.42, 0.9], 180, `haltung` sitzen; karton [0.25, 0, 1.0], `masse` [0.7, 0.42, 0.6]; auto [0.6, 0, 7.2], 90, Kartons darauf bei y = 1.62 |
 | E07 | [0.62, 1.62, 1.0] → [0.35, 0.7, 0.12], 38 | – | tisch [0.35, 0, 0.1], 1.2 × 0.8 m; spielbrett [0.35, 0.752, 0.1]; Steine auf y = 0.79 (gehoben 0.9); Nia steht hier nicht im Bild |
 | E08 | [1.35, 2.45, 2.42] → [0.25, 1.25, −0.8], 66 | mond [0.35, 0.35, −2.2], 4 | nia [1.02, 0, 0.95], 190; Tisch und Brett wie E07; der Strahl nur auf der linken Brettkante |
+| E09 · E17 | [0.95, 1.4, −1.75] → [0.35, 0.95, 0.75], 52 | – (hinter der Kamera) | E09: nia [0.35, 0, 0.8], 180; letzter Stein [0.2, 0.85, 0.3] steigt auf y = 2.6 · E17: nia [0.35, 0, 0.95], 180, Arm auf [0.42, 0.82, 0.12]; Tisch und Brett wie E07 |
 | E10 | [1.2, 3.6, 10.4] → [1.95, 4.1, −4], 47 | mond [3.0, 4.6, −3.9], −2 | nia [−0.1, 0, 0.9], toby [1.0, 0, 0.9]; schornstein [1.5, 4.2, −5.8], 0.8 m breit, 3.4 m hoch |
 | E11 · E14 | [0.6, 1.4, 2.3] → [2.35, 5.5, −4], 58 · → [2.45, 5.7, −4], 48 | mond [3.2, 4.6, −3.9], −8 | schornstein wie E10 (schaut links neben dem Mond hervor) |
 | E12 | [0.35, 3.0, 6.6] → [0.2, 1.5, −0.6], 50 | mond [0.45, 0.5, −2.2], 0 | nia [0.15, 0, 1.1], −120, `zeigen` auf [−0.75, 1.35, 0.9]; stehlampe [−0.75, 0, 0.9] |
-| E17 | [0.9, 1.35, 1.9] → [0.35, 0.95, −0.6], 52 | – | nia [0.35, 0, −0.65], 0; Arm auf [0.3, 0.82, 0]; Tisch und Brett wie E07 |
+| E16 | [0.55, 1.3, −0.85] → [0.35, 1.0, 0.95], 44 | – (hinter der Kamera) | nia [0.35, 0, 0.95], 180 |
 | E18 · E28 · E33 · E39 | [0.9, 1.9, 2.4] → [0.35, 1.75, −0.8], 50 (E39: 46) | mond [0.35, 0.35, −2.3], 0 | – (Gesicht füllt die Breite, Mund bei 50 %) |
-| E19 · E21 | [0.45, 3.3, 6.6] → [0.4, 1.45, −0.6], 50 | mond [0.35, 0.35, −2.3], 0 | nia [0.75, 0, 0.95], 190, Arm auf [0.35, 0.8, 0.1]; toby [−0.95, 0, 0.5], 150; Tisch wie E07 |
-| E20 | [0.55, 0.45, 2.42] → [0.55, 1.55, −0.6], 80 | – | nia [0.05, 0, 0.2], 10; toby [1.05, 0, 0.2], −10; feuerwerk [0.5, 0, −9], `hoehe` 9, `breite` 7, `staerke` 1.6 |
-| E22 | [0.58, 1.4, 2.42] → [0.57, 0.85, 0.5], 62 | – | nia [0.15, 0, 0.6], 40; toby [1.0, 0, 0.6], −40 |
-| E23 | [0.55, 1.05, 2.2] → [0.53, 0.6, 0.4], 36 | – | nia [0.1, 0, 0.2], 35 (linke Hand); toby [0.95, 0, 0.2], −35 (rechte Hand); Treffpunkt [0.53, 0.62, 0.45] |
+| E19 · E21 | [0.45, 3.3, 6.6] → [0.4, 1.45, −0.6], 50 | mond [0.35, 0.35, −2.3], 0 | nia [0.75, 0, 0.95], 190, Arm auf [0.35, 0.8, 0.1]; toby [−0.95, 0, 0.5], 150; Tisch wie E07; Kartons [−0.05, 0, 1.15], 12, `masse` [0.5, 0.4, 0.45] und [1.6, 0, 0.35], −15, `masse` [0.5, 0.4, 0.5] |
+| E20 | [0.55, 0.4, −1.9] → [0.55, 1.75, 1.3], 80 | – (hinter der Kamera) | nia [1.05, 0, 0.5], 170; toby [0.05, 0, 0.5], 190; feuerwerk [0.5, 2, 12], `raketen` 6, `dauer` 0.6, `hoehe` 9, `breite` 12, `staerke` 1.2 |
+| E22 | [0.58, 1.4, −1.35] → [0.57, 0.9, 0.55], 62 | – (hinter der Kamera) | nia [1.0, 0, 0.55], 165; toby [0.15, 0, 0.55], 195; beide schauen auf [0.57, 1.0, −0.1] |
+| E23 | [0.55, 1.05, 2.2] → [0.53, 0.6, 0.4], 36 | – | nia [−0.05, 0, 0.2], 20 (linke Hand); toby [1.11, 0, 0.2], −20 (rechte Hand); Treffpunkt [0.53, 0.55, 0.4] |
 | E24 | [0.55, 1.7, 2.42] → [0.5, 0.95, −0.4], 74 | – | nia_s [0, 0, −0.6], 15; toby_s [0.85, 0, −0.6], −15; katze [1.3, 0, 0.35], −60; apfel [0.02, 1.62, 0.7], `groesse` 1.6 |
 | E26 | [0, 1.6, −3.3] → [0.5, 3.95, 8], 70 | mond_g [0.6, 1.6, 5.8], 180 → 0 | nia_s [0.72, 0, 0.7], toby_s [−0.32, 0, 0.7], beide 0 |
 | E27 | wie E26 → Ende [0.35, 2.6, −1.2] → [0.6, 4.25, 2.6], 66 | mond_g [0.6, 1.6, 5.6], 0 | wie E26; am Ende liegt der Fleck bei 26–53 % Bildhöhe, frei über den Untertiteln |
@@ -433,15 +435,25 @@ Einstellungen `"freie_sicht": false`. +Z zeigt zur Straße; schaut die Kamera zu
 | E35 | [3.3, 2.75, 6.3] → [2.0, 0.6, 1.9], 50; Ende [6.0, 3.3, 8.5] → [2.3, 0.5, 1.9] | – | nia [2.0, 0, 1.9], 14 (hinter dem Tor); karton [3.0, 1.35, 5.35] → [5.7, 1.9, 7.55], `masse` [0.5, 0.35, 0.4]; das Auto selbst ist nicht im Bild |
 | E36 | [−0.3, 0.5, −2.6] → [0.45, 5.0, 8], 72 | mond_g [0.4, 3.4, 9.5], 172 | – |
 | E37 | [0.42, 1.3, 2.42] → [0.4, 0.9, 0.2], 62 | – | nia [0.4, 0, 0.2], 0 |
-| E38 | [−1.9, 1.7, 2.35] → [0.35, 1.25, 0.4], 62 | – | nia [−0.35, 0, 0.5], 80; toby [0.95, 1.2 → 0, 0.6], −60 |
-| E40 | [0, 1.6, −2.6] → [0.25, 2.75, 8], 66 | mond_m [0.25, 0.25, 5.3], 0 | nia [0.72, 0, 1.75], toby [−0.35, 0, 1.75], beide 0; Besen hoch auf [0.6 bzw. −0.2, 3.0, 3.0] – so erreichen sie den Fleck |
+| E38 | [0.55, 1.6, 2.42] → [0.55, 1.2, 0.55], 70; Ende [0.55, 1.35, 2.1] → [0.55, 0.86, 0.55] | – | nia [−0.35, 0, 0.6], 70 → [0.19, 0, 0.55], 88; toby [0.91, 0.5 → 0, 0.55], −55 → −88 (`drehen` −65, `wippen` 0, `taumeln` 0.1); Abstand am Ende 0,72 m |
+| E40 | [0.1, 1.75, −1.35] → [0.25, 2.75, 8], 66; Ende [0, 1.6, −2.55], gleicher Blick | mond_m [0.25, 0.25, 5.3], 0 | nia [0.72, 0, 1.75], toby [−0.35, 0, 1.75], beide 0; Besen hoch auf [0.6 bzw. −0.2, 3.0, 3.0] – so erreichen sie den Fleck |
 
-**Was die Proben gezeigt haben (beim Drehbuch beachten):**
+**Was der Trockenlauf gezeigt hat (beim Drehbuch beachten):**
+- **Umarmung (E38):** `umarmen` versteckt beide Gesichter. `kuscheln` mit **0,72 m Abstand** und `drehung` 1.35 zeigt sie über eine Sekunde lang Wange an
+  Wange; enger zusammen schieben sich die Würfelköpfe ineinander, und aus zwei Gesichtern wird eines. Toby im Strahl nicht mehr drehen als angegeben.
+- **Gegenschuss vom Platz des Mondes (E09, E16, E17, E20, E22):** Nia bleibt auf ihrer Seite des Tisches, die Kamera wechselt. Dazu `leuchten` als Mondlicht
+  auf den Gesichtern, sonst ist Nia zu dunkel: `pos` [0.35, 2.6, −3.2] (hinter der Kamera), `farbe` #dfe8ff, `staerke` 1.5, `pulsieren` false. Beim Abschied
+  (E35) dasselbe in Warm: `pos` [2.7, 1.6, 3.9], `farbe` #ffe9c8, `staerke` 0.7.
+- **Blicke:** Schauen sich zwei Figuren gegenseitig an, sieht man leere Würfelseiten. Beide auf **einen gemeinsamen Punkt** vor sich schauen lassen (E22).
+- **Feuerwerk (E20):** Die erste Kugel platzt 0,55 s nach dem Start – also mit dem Bild starten; bis dahin tragen Weißblitz und Silberstaub. Mit mehr als
+  6 Raketen oder `staerke` über 1.2 brennt der Himmel weiß aus. Steht eine Wolke im Weg, `zufall` im Drehbuch ändern.
+- **Silberne Stadt (E25):** Mit `silbertag` bleiben die bunten Dächer bunt, auch mit `kuehl` 1. Darum das eigene Licht `silberstadt` (Abschnitt 15).
+- **Schlussfahrt (E40):** nicht `rausfahren` – die Kamera fährt sonst rückwärts ins Haus. Mit `pos_ende` bei z = −2.55 bleibt das Bild bis zur Abblende frei.
 - **Nachtlicht:** Mit der vorhandenen Stimmung `nacht` verschwindet Nias Gesicht im Dunkeln. Mit `vollmondnacht` (Werte in Abschnitt 15) ist es auch klein gut
   zu lesen.
 - **Lichtstrahl:** überstrahlt nachts und im Silberlicht sofort alles. Bewährt: Spielstein-Strahl `radius` 0.1, `hoehe` 4, `boden` false, `licht` 0,
-  `helligkeit` 0.35 (in E08 0.18) · Trage-Strahl (E34) `radius` 1.3, `hoehe` 14, `helligkeit` 0.1 (geprobt 0.14, noch etwas milchig), `licht` 0.2 · Tobys Strahl (E38) `radius` 0.7,
-  `hoehe` 30, `helligkeit` 0.2, `licht` 0.4.
+  `helligkeit` 0.35 (in E08 0.18) · Trage-Strahl (E34) `radius` 1.3, `hoehe` 14, `helligkeit` 0.1 (mit 0.14 wird es milchig), `licht` 0.2 · Tobys Strahl (E38) auf [0.91, 0, 0.55],
+  `radius` 0.7, `hoehe` 30, `helligkeit` 0.14, `licht` 0.4.
 - **Stehlampe (E12):** ohne `licht` und ohne `leuchten`-Effekt – sonst frisst das Lampenlicht das weiße Mondgesicht. Der eigene Schirm leuchtet genug.
 - **Mondgesicht:** sitzt etwas **über** der Würfelmitte (57 % der Höhe); so bleibt der Mund auch in der Großaufnahme über dem Untertitel-Band. Das Preset
   `gross` trifft den Würfel schräg am Rand – für den Mond immer die freie Kamera nehmen.
@@ -449,8 +461,8 @@ Einstellungen `"freie_sicht": false`. +Z zeigt zur Straße; schaut die Kamera zu
 - **Schlussbild:** Vor dem 6-m-Mond reichen die Besen nicht bis zum Fleck. Mit 4,5 m passt es, und er füllt trotzdem das ganze Bild.
 - **Silbertag:** Haus und Dach grau setzen (`hausfarbe` #dfe5ee, `dachfarbe` #94a2b6, `tuerfarbe` #a9b6c8) – dann leuchten nur die Kinder.
 - **Schornstein:** Der weiße Schornstein des Orts steht hinter dem First und ist kaum zu sehen; gebraucht wird das eigene Requisit weiter vorn.
-- **Dateien** (nur Scratch, können verschwinden): Bilder `/tmp/claude-0/s/640443428508/scratchpad/pakete/076/probe/bogen3.jpg` bis `bogen11.jpg` mit den Drehbüchern `probe3.json` bis
-  `probe11.json` · Platzhalter-Mond, Requisiten (`076_probe.js`) und Lichtwerte (`076_licht.js`) in `/tmp/claude-0/s/640443428508/scratchpad/pakete/076/engine_kopie/anim/engine/` ·
+- **Dateien** (nur Scratch, können verschwinden – die Zahlen oben reichen auch ohne sie): **Entwurf des ganzen Drehbuchs** `/tmp/claude-0/s/640443428508/scratchpad/pakete/076/trocken/drehbuch6.json`
+  mit Kontaktbogen `bogen_v6.jpg` · Platzhalter-Mond, Requisiten (`076_probe.js`) und Lichtwerte (`076_licht.js`) in `/tmp/claude-0/s/640443428508/scratchpad/pakete/076/engine_kopie/anim/engine/` ·
   Probe-Stimme mit Wortzeiten in `/tmp/claude-0/s/640443428508/scratchpad/pakete/076/stimme/v9/`.
 
 ## 9. Animation notes
@@ -466,9 +478,11 @@ Einstellungen `"freie_sicht": false`. +Z zeigt zur Straße; schaut die Kamera zu
   völlig still; nur der Bommel fällt einmal zur Seite.
 - **Armdrücken:** Die Figuren haben keine Ellbogen: Arm gestreckt schräg nach vorn auf die Tischplatte (geprobt mit `zeigen` auf einen Punkt der Platte),
   der Körper lehnt sich hinein, die andere Hand liegt am Tisch.
+- **Wiedersehen (E38):** alles in **einer** Einstellung – Toby sinkt im Strahl herab, Nia rennt, ab „so“ liegen sie sich in den Armen, ab „Toby“ sieht man beide
+  Gesichter mit Freudentränen. Nicht kürzen und nicht schneiden: Das ist das wärmste Bild des Films.
 - **Größenwechsel des Mondes:** nur über Schnitte, nie sichtbar schrumpfen. Am Himmel riesig, im Garten klein genug für den Tisch.
 - **Silber gegen Bunt:** Ab E24 bewegt sich außer Nia, Toby und dem Mond **nichts** – auch Bäume, Wolken und Fahnen nicht (`zeitstopp`, `erstarren`).
-- **Gesichter-Bogen Nia:** entschlossen (E02) → den Tränen nah (E06) → enttäuscht (E09) → stolz (E12) → Idee (E16) → frech (E17) → Jubel (E20) → skeptisch (E22) →
+- **Gesichter-Bogen Nia:** entschlossen (E02) → den Tränen nah (E06) → Stirn aufs Brett (E09) → stolz (E12) → Idee (E16) → frech (E17) → Jubel (E20) → skeptisch (E22) →
   staunend (E29) → grinsend (E31) → lachend (E34) → Tränen (E35) → glücklich (E37/E38).
 - **Gesichter-Bogen Mond:** müde (E01) → hochnäsig (E08) → selig (E11) → ertappt (E14) → verwirrt (E18) → außer sich vor Freude (E21) → verlegen (E28) →
   schnurrend (E33) → hoffnungsvoll (E36) → selig (E39).
@@ -520,13 +534,13 @@ vorhanden, geprüft gegen `studio/anim/KATALOG.md` vom 23.12.: `garten_haus`, `s
 
 | # | Neu | Art | Größe | Technische Skizze | Wieder nutzbar für |
 |---|---|---|---|---|---|
-| 1 | `himmelswuerfel` (Old Moon) | Körper | **M** | Neue Registrierung nach dem Muster „toaster“ in `engine/figuren-extra/moebel_tiere.js` (gemeinsamer Bau `baueMoebel`, Gesicht über `gesichtsEbene`, alle Ausdrücke laufen sofort). Kante k = 3 m × `groesse` (0.3–4), Ecken 0.09 k rund, `farbe` #d9dee8, eigenes Leuchten 0.35; Gesichtsfläche 0.66 k × 0.5 k, Mitte bei **57 % der Höhe**; eckige Krater (3 vorn, 5 hinten, 3 je Seite) #b4bccb; Mütze (`muetze` an/aus): Rand 1.04 k × 0.12 k weiß, drei schiefe Blöcke 0.86/0.56/0.30 k #2b3a78, 3 Sterne, Bommel 0.17 k; Rückseite: rosa Fleck 0.34 k × 0.28 k in der Rückenmitte (56 % der Höhe) mit Kringeln, rotes Schornstein-Stück oben rechts am Rand (`stueck` an/aus); Anker `ruecken`; schwebt sanft; Mütze und Bommel schwingen nach; Gesten **`schubbern`** (Rücken links–rechts reiben, `tempo`, `weite`); zwei Ausdrücke `schaut_links`/`schaut_rechts` für E18 (je eine Zeile in `gesicht.js`, `blick_x` −0.9/+0.9 – der Würfel selbst dreht sich nicht); `brummen`, `hopsen`, `schweben_zu`, `drehen` laufen über den gemeinsamen Bau. Der Platzhalter der Bildprobe (rund 50 Zeilen, noch ohne `schubbern`, Anker und Nachschwingen) läuft schon | 84 („The Sun Quit“: goldene Würfel-Sonnen = gleicher Körper, `farbe` gold, `muetze` aus), jede Folge mit Old Moon, Planeten |
-| 2 | `vollmondnacht` + `silbertag` | 2 Lichtstimmungen | S | `registriereLicht` wie in `engine/effekte/013_licht.js`; geprobte Werte unter der Tabelle | alle Nacht-Folgen mit dunkler Haut oder Himmelsfiguren; jeder Zeit-Halt |
-| 3 | `schornstein` | Requisit | S | Backsteine mit hellen Fugen und Kappe (`breite` 0.8, `hoehe` 3.4, `farbe` #a8483a), `schief` 0–1 (bis 8° kippen, soll sich animieren lassen, z. B. über den Effekt `oeffnen`), `luecke` (ein Stein fehlt oben), steht mit `pos` auf jedem Dach; Skizze geprobt | Weihnachten, Drachen, Hexen, alle Dach-Szenen |
+| 1 | `himmelswuerfel` (Old Moon) | Körper | **M** | Neue Registrierung nach dem Muster „toaster“ in `engine/figuren-extra/moebel_tiere.js` (gemeinsamer Bau `baueMoebel`, Gesicht über `gesichtsEbene`, alle Ausdrücke laufen sofort). Kante k = 3 m × `groesse` (0.3–4), Ecken 0.09 k rund, `farbe` #d9dee8, eigenes Leuchten 0.35; Gesichtsfläche 0.66 k × 0.5 k, Mitte bei **57 % der Höhe**; eckige Krater (3 vorn, 5 hinten, 3 je Seite) #b4bccb; Mütze (`muetze` an/aus): Rand 1.04 k × 0.12 k weiß, drei schiefe Blöcke 0.86/0.56/0.30 k #2b3a78, 3 Sterne, Bommel 0.17 k; Rückseite: rosa Fleck 0.34 k × 0.28 k in der Rückenmitte (56 % der Höhe) mit Kringeln, rotes Schornstein-Stück an der linken oberen Ecke des Flecks (von hinten gesehen, in E27 gut zu erkennen) (`stueck` an/aus); Anker `ruecken`; schwebt sanft; Mütze und Bommel schwingen nach; Gesten **`schubbern`** (Rücken links–rechts reiben, `tempo`, `weite`); zwei Ausdrücke `schaut_links`/`schaut_rechts` für E18 (je eine Zeile in `gesicht.js`, `blick_x` −0.9/+0.9 – der Würfel selbst dreht sich nicht); `brummen`, `hopsen`, `schweben_zu`, `drehen` laufen über den gemeinsamen Bau. Der Platzhalter der Bildprobe (rund 50 Zeilen, noch ohne `schubbern`, Anker und Nachschwingen) läuft schon | 84 („The Sun Quit“: goldene Würfel-Sonnen = gleicher Körper, `farbe` gold, `muetze` aus), jede Folge mit Old Moon, Planeten |
+| 2 | `vollmondnacht` + `silbertag` + `silberstadt` | 3 Lichtstimmungen | S | `registriereLicht` wie in `engine/effekte/013_licht.js`; geprobte Werte unter der Tabelle (`silberstadt` = `silbertag` mit vier anderen Zahlen, nur für das Stadt-Luftbild E25) | alle Nacht-Folgen mit dunkler Haut oder Himmelsfiguren; jeder Zeit-Halt |
+| 3 | `schornstein` | Requisit | S | Backsteine mit hellen Fugen und Kappe (`breite` 0.8, `hoehe` 3.4, `farbe` #a8483a; Ziegel-Textur fertig vorhanden: `bau.klotz` + `bau.TEXTUREN.ziegel` wie in `engine/orte/dach_nacht.js`), `schief` 0–1 (bis 8° kippen, soll sich animieren lassen, z. B. über den Effekt `oeffnen`), `luecke` (ein Stein fehlt oben), steht mit `pos` auf jedem Dach; Skizze geprobt | Weihnachten, Drachen, Hexen, alle Dach-Szenen |
 | 4 | `spielbrett` + `spielstein` | 2 Requisiten | S | Brett 0.6 × 0.03 × 0.6 m, 6 × 6 Felder creme/blau (#f4e9cf / #33508f), Holzrand; Steine eckig wie alles bei uns, 0.07 m breit, mit kleiner Stufe, Silber #e6ecf8 / Koralle #ff6a3d, kaum eigenes Leuchten (0.05); bewegen mit `bewegen` + `bogen`; Skizze geprobt | alle Götter-Spiele, Duell-Folgen |
 | 5 | `besen` + Geste `schrubben` | Requisit + Geste | S | Stiel 1.2 m, roter Kopf 0.42 m mit hellen Borsten **oben**; Haltung wie `schmetterlingsnetz`, aber 0.15 m weiter außen (Kopf neben dem Ohr); `schrubben`: Arme hoch auf einen Zielpunkt, links–rechts ±0.25 m, 2 Mal pro Sekunde, `seite` (Versatz nach links für E40); Skizze geprobt | Putz-Gags, Stall, Hexenbesen |
 | 6 | Geste `armdruecken` | Geste | S | rechter Arm gestreckt auf einen Zielpunkt der Tischplatte (wie `zeigen`), Oberkörper 12° vor, linke Hand an den Tisch, `kraft` 0–1 = leichtes Zittern | jede Kraft-Folge (73, 81) |
-| 7 | `kratzen`, `schnurren` | 2 Geräusche | S | `studio/ton/geraeusche.py`: `kratzen` = 3 kurze gefilterte Rausch-Striche (600–2500 Hz); `schnurren` = tiefer Ton 55–70 Hz mit 25-Hz-Flattern, Tiefpass 400 Hz | Tiere, Fell, Bürsten |
+| 7 | `kratzen`, `schnurren` | 2 Geräusche | S | `studio/ton/geraeusche.py` (als Zweitnamen von Gesten gibt es beide Wörter schon, als Geräusch noch nicht): `kratzen` = 3 kurze gefilterte Rausch-Striche (600–2500 Hz); `schnurren` = tiefer Ton 55–70 Hz mit 25-Hz-Flattern, Tiefpass 400 Hz | Tiere, Fell, Bürsten |
 
 **Geprobte Lichtwerte** (direkt übernehmbar, Reihenfolge wie `werte` in `013_licht.js`):
 
@@ -536,11 +550,13 @@ himmel_oben: '#0a1238', himmel_horizont: '#3a55a8', himmel_unten: '#18204a', son
 sonne_richtung: -25, sonne_glanz: 0, hemi_himmel: '#8fa6ff', hemi_boden: '#2a3054', hemi_staerke: 1.0, fuell_farbe: '#ffe6cf', fuell_staerke: 1.0,
 nebel_farbe: '#1c2a63', nebel_nah: 22, nebel_fern: 120, belichtung: 1.15, bloom_staerke: 0.6, bloom_schwelle: 0.72, lampen: 0.8, sterne: 1,
 saettigung: 1.12, waerme: -0.06, vignette: 0.32, fenster_himmel: '#24346e'
-// silbertag: hell, kühl, blass – der angehaltene Extratag (für E25 saettigung 0.35 oder zusätzlich zeitstopp mit kuehl 1)
+// silbertag: hell, kühl, blass – der angehaltene Extratag im Garten
 himmel_oben: '#8fa3c4', himmel_horizont: '#eef3fb', himmel_unten: '#c9d2df', sonne_farbe: '#ffffff', sonne_staerke: 2.4, sonne_hoehe: 48,
 sonne_richtung: -25, sonne_glanz: 0, hemi_himmel: '#eef4ff', hemi_boden: '#8d96a5', hemi_staerke: 1.0, fuell_farbe: '#f3f6ff', fuell_staerke: 0.5,
 nebel_farbe: '#c9d5e6', nebel_nah: 70, nebel_fern: 420, belichtung: 0.92, bloom_staerke: 0.45, bloom_schwelle: 0.86, lampen: 0.2, sterne: 0.8,
 saettigung: 0.62, waerme: -0.12, kontrast: 1.05, vignette: 0.26, fenster_himmel: '#dfe8f6'
+// silberstadt: wie silbertag, nur diese vier Werte anders – sonst bleiben die Dächer im Stadt-Luftbild (E25) bunt
+hemi_staerke: 1.4, belichtung: 1.25, saettigung: 0.12, waerme: -0.35
 ```
 
 **Nicht nötig:** Lichtstrahl, roter Brief und Teil-Karte aus 081 sind da; der Silber-Halt ist `zeitstopp` aus 012 mit anderen Farben; ein Umzugswagen
@@ -565,8 +581,9 @@ mit `netz_schwingen` · #6 → `zeigen` mit Zielpunkt auf der Tischplatte (gepro
 | Story originell | ✅ live geprüft, zwei Spiele deshalb ausgetauscht (Abschnitt 17) |
 | Länge | ✅ gemessen: Stimme 55,4 s, Film 57,9 s (Grenze 59 s); Reserven in 6.3 |
 | Aussprache | ✅ Probe-Aufnahme von der Spracherkennung geprüft (6.1) |
-| Untertitel-Band 54–63 % frei | ✅ alle freien Einstellungen in der Bildprobe angesehen: Gesichter, Brief, Handy, Brett und Fleck liegen darüber |
-| Handy-lesbar | ✅ Mond füllt in fast jedem Bild mindestens ein Drittel; Schrift nur zweimal und groß |
+| Trockenlauf | ✅ alle 40 Einstellungen mit den gemessenen Wortzeiten und Platzhaltern gerendert, geprüft (`--pruefen` OK) und angesehen, Anfang, Mitte und Ende; zwölf schwache Bilder danach verbessert (E09, E16, E17, E19 bis E23, E25, E35, E38, E40; Hinweise in 8.3) |
+| Untertitel-Band 54–63 % frei | ✅ im Trockenlauf angesehen: Gesichter, Brief, Handy, Brett und Fleck liegen darüber |
+| Handy-lesbar | ✅ Wo der Mond im Bild ist (19 von 40 Einstellungen), füllt er mindestens ein Drittel der Breite; sonst ein Gesicht oder Ding groß im Bild. Schrift nur zweimal und groß |
 | Kinderschutz · Respekt | ✅ Garten statt Dach, Besen statt Hände, kein Auslachen, kein echter Gott im Bild (Abschnitt 5) |
 | Keine fremden Marken/Figuren | ✅ Design-Sperre Abschnitt 4; kein „Roblox“ in Titel, Text oder Hashtags |
 | Titel ≤ 50 Zeichen, 3 Hashtags, Pflichtsatz | ✅ 39 Zeichen, Abschnitt 12 |
