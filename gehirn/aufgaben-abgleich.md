@@ -54,7 +54,11 @@ Fehlendes dazunehmen, im Gehirn speichern, dann direkt produzieren.
 | ⚠️ Automatisches Posten auf TikTok/Instagram | dafür gibt es hier keinen Zugang | YouTube nach Google-Verbindung; sonst Übergabe mit Texten |
 | ⚠️ 9 volle Pakete jeden Tag | unser Nutzungslimit (Wochen-Limit am 20.12. erreicht) | täglich: Viral-Recherche + **1 fertiges Klötzchen-Video** + **1–2 Text-Pakete** (Prompts/Skripte) im Wechsel der 7 Kategorien; Rest im Wochenplan |
 
-## 4. Reihenfolge ab dem 25.12. (nach dem Wochen-Limit)
+**Besitzer, 23.12.:** einverstanden – „generiere es halt nicht mit Roblox, mir egal, den Rest kannst du übernehmen,
+mache die Sache nicht kompliziert“. Alle seine früheren Ideen sind ebenfalls Aufgaben (Wissenschafts-Video,
+Higgsfield-Kämpfe, Obsidian, Spektakel-Effekte, Finn Teil 2/3).
+
+## 4. Reihenfolge (seit 23.12., Wochen-Limit zurückgesetzt)
 1. Laufende Arbeit fertig: englische Stimme → 008–011 + Anime-Test auf Englisch → 012 „Zauberuhr“ und 013 Teil 1 (Englisch).
 2. Bausteine für die neuen Kategorien: Serien-/Figuren-Datenbank, Masterprompt-Vorlage C, Untertitel-Stile,
    Strichfiguren-Stil (Motivation), Götter-Bauteile (Mythologie), Spektakel-Effekte (Bau-Liste).

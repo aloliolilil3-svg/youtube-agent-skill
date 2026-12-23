@@ -59,7 +59,7 @@
 
 ## Als Nächstes
 **NEU (Besitzer, 20.12. ca. 14:50 UTC): alle Videos auf ENGLISCH mit einer gefühlvolleren KI-Stimme** (Workflow
-englische-stimme; danach 008–013 + Anime-Test englisch neu). **FOKUS (Besitzer, 20.12. nachmittags): nur die Klötzchen-/Roblox-Videos.** Immer als **Short: 9:16, 1080 × 1920, 30 fps, höchstens 60 s**
+englische-stimme; danach 008–013 + Anime-Test englisch neu). **FOKUS (aktualisiert 23.12.): alle Aufgaben des Besitzers (gehirn/aufgaben-abgleich.md), ohne Roblox-Bezug, einfach halten.** Immer als **Short: 9:16, 1080 × 1920, 30 fps, höchstens 60 s**
 (so rendern, schneiden und speichern; vor der Übergabe mit ffprobe prüfen). Wissenschafts-Video (Higgsfield) und
 Obsidian sind zurückgestellt, bis er sie wieder will.
 
