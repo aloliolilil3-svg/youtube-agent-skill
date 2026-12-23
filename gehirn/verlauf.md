@@ -67,3 +67,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-23 22:48 UTC: Film 096 „My Power Level Is MINUS ONE“ (Englisch) fertig und geschickt.
 - 2026-12-23 22:48 UTC: Film 098 „No Rice!“ (Lebenstipps, Englisch) fertig und geschickt; der Besitzer will Lebenstipps ab jetzt im 3D-Trickfilm-Look, drei Probebilder geschickt.
 - 2026-12-23 22:48 UTC: Monkey King Teil 1 und 2 sowie „Pond Monster“ (085) sind ebenfalls geschickt (Nachtrag).
+- 2026-12-23 23:23 UTC: Film 104 Teil 1 „I Had to Chain My Best Friend…“ (Kratos, Englisch, 2:35) fertig und geschickt.

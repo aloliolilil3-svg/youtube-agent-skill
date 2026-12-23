@@ -19,7 +19,7 @@
 
 | Teil | Titel | Geschichte | Stand |
 |---|---|---|---|
-| 1 | I Had to Chain My Best Friend… · KRATOS 1 | `studio/stories/en/104-kratos-1.json` | in Arbeit |
+| 1 | I Had to Chain My Best Friend… · KRATOS 1 | `studio/stories/en/104-kratos-1.json` | geschickt 23.12.2026 |
 | 2 | I Broke the Only Thing I Ever Made · KRATOS 2 | `studio/stories/en/104-kratos-2.json` | in Arbeit |
 | 3 | I Said NO to Zeus · KRATOS 3 (End) | `studio/stories/en/104-kratos-3.json` | in Arbeit |
 
