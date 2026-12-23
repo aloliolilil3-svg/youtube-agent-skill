@@ -251,7 +251,15 @@
           "wer": "zb",
           "was": "schnueffeln",
           "von": "S02~with",
-          "bis": "S03-0.3"
+          "bis": "S02~nose-0.1"
+        },
+        {
+          "wer": "zb",
+          "was": "anschauen",
+          "ziel": "kamera",
+          "von": "S02~nose-0.15",
+          "bis": "S03-0.3",
+          "notiz": "auf „nose!“ schaut er mit seiner großen schwarzen Nase in die Kamera"
         }
       ],
       "einstellungen": [
@@ -302,7 +310,17 @@
               0.84,
               0.92
             ],
-            "fov": 40
+            "fov": 40,
+            "pos_ende": [
+              2.2,
+              1.2,
+              1.97
+            ],
+            "blick_ende": [
+              2.29,
+              0.98,
+              0.92
+            ]
           },
           "notiz": "„with Buddy's nose!“ – Detail: die Nase schnüffelt an Buddys rotem Ball in Finns Hand"
         }
