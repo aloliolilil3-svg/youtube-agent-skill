@@ -1,5 +1,5 @@
 {
-  "notiz": "Teil 3 (Finale): Funkeln, wenn hinter dem Schilf gezeichnet wird; wackliges Boing, wenn der fremde Buddy Finns Ärmel packt; Ticken genau mit dem Zähler „Three… two… one!“ (Tick 00:03, Tack in der Wortlücke, Tick 00:01, Tack 00:00 in der Pause), Plopp und Glitzer, wenn er in Würfel zerplatzt; Blitz in die Erinnerung ans Riesenhuhn und Gackern in der Pause; ein helles Pling für den echten Buddy (Pause nach „Buddy!“), Herz-Blubb in den Armen; weicher Schimmer in die Rückblicke (Weißblenden), Papierrascheln beim Umblättern, Pling für Finns Glühbirne bei der Wendung; Comic-Rennen und Gackern, als das Riesenhuhn vor Buddy flieht; Plopp, wenn ein krakeliger Buddy aus dem Block springt, Trippeln, wenn er losflitzt; am Steg Ticken (00:01), Plopp gleich nach „vanish.“ in der Pause, Glitzer für die aufsteigenden Würfelchen, Herz-Blubb, als Buddy den Jungen abschleckt. Bellen gibt es in unserer Geräusch-Bibliothek nicht – darum keins. Alles Automatische aus, nur diese Liste. Keine Musik (X1).",
+  "notiz": "Teil 3 (Finale): Funkeln, wenn hinter dem Schilf gezeichnet wird; wackliges Boing, wenn der fremde Buddy Finns Ärmel packt; Ticken genau mit dem Zähler „Three… two… one!“ (Tick 00:03, Tack in der Wortlücke, Tick 00:01, Tack 00:00 in der Pause), Plopp und Glitzer, wenn er in Würfel zerplatzt; Blitz in die Erinnerung ans Riesenhuhn und Gackern in der Pause; ein helles Pling für den echten Buddy (Pause nach „Buddy!“), Herz-Blubb in den Armen; weicher Schimmer in die Rückblicke (Weißblenden), Papierrascheln beim Umblättern, Pling für Finns Glühbirne bei der Wendung; panisches Gackern, als das Riesenhuhn vor Buddy flieht; Plopp, wenn ein krakeliger Buddy aus dem Block springt, Trippeln, wenn er losflitzt; am Steg Ticken (00:01), Plopp gleich nach „vanish.“ in der Pause, Glitzer für die aufsteigenden Würfelchen, Herz-Blubb, als Buddy den Jungen abschleckt. Bellen gibt es in unserer Geräusch-Bibliothek nicht – darum keins. Alles Automatische aus, nur diese Liste. Keine Musik (X1).",
   "aus": [
     "effekt:*",
     "aktion:*",
@@ -95,15 +95,9 @@
     },
     {
       "zeit": "S10~chicken+0.05",
-      "geraeusch": "trippeln",
-      "staerke": 0.55,
-      "notiz": "das Riesenhuhn flieht vor dem kleinen Welpen"
-    },
-    {
-      "zeit": "S10.ende-0.02",
       "geraeusch": "gackern",
       "staerke": 0.65,
-      "notiz": "panisches Gackern in der Pause"
+      "notiz": "das Riesenhuhn flieht panisch gackernd vor dem kleinen Welpen (das „ba-GAAK!“ fällt in die Pause)"
     },
     {
       "zeit": "S11~drew+0.2",
@@ -112,10 +106,10 @@
       "notiz": "ein krakeliger Buddy ploppt aus dem Block"
     },
     {
-      "zeit": "S11~me",
+      "zeit": "S11.ende",
       "geraeusch": "trippeln",
       "staerke": 0.5,
-      "notiz": "er flitzt los, um Finn zu finden (läuft in die Pause aus)"
+      "notiz": "er flitzt los, um Finn zu finden (in der Pause nach „me.“)"
     },
     {
       "zeit": "S12-0.12",

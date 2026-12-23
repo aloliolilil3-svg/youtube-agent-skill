@@ -1,0 +1,25 @@
+{
+ "title": "I Challenged the Moon for One More Day…",
+ "hook": "I have to beat the Moon",
+ "sprache": "en",
+ "text": "I have to beat the Moon by midnight. One win means one more day. Tomorrow, my best friend Toby moves away. I'm not ready. The Moon plays checkers with moonbeams. I lose. Then he does a victory wiggle on our chimney. Game two is my lamp against a god. Another victory wiggle. The last game is my pick. Arm wrestling! The Moon looks left, then right. No arms! I win! But the Moon cheers louder than me. At midnight, the world stops for our extra day. Then the Moon turns around. Nobody ever sees his back. “It's been itching for a hundred years,” he sighs. He wasn't celebrating. He was scratching! He needed somebody with arms. So we scratch the Moon all day long. Toby lives far away now. But every full moon, the itch comes back. And so does Toby. “A little to the left,” says the Moon.",
+ "pausen": {
+  "14": 0.5,
+  "16": 0.45,
+  "18": 0.7,
+  "23": 0.6,
+  "26": 0.5
+ },
+ "description": "Long ago, the Moon lost a board game – and the year got five extra days. He's been practicing ever since. 🌕 Inspired by an ancient Egyptian story told by Plutarch. Our own story.\nAnimation and narration are computer-generated. All stories are original ideas of this channel.",
+ "hashtags": [
+  "#BlockyAnimation",
+  "#story",
+  "#mythology"
+ ],
+ "musik_tipp": "Leises, verspieltes Spieluhr- oder Klavierstück wie ein Schlaflied, ab Sekunde 31 (silberne Welle) träumerisch und weit, zum Schluss warm – leise aus der YouTube-Bibliothek, Filter „keine Namensnennung erforderlich“.",
+ "twist": "Das „victory wiggle“ war nie Jubel: Dem Mond juckt seit hundert Jahren der Rücken, und er hat nur gespielt, um jemanden mit Armen zu finden – darum kommt mit dem Jucken auch Toby jeden Vollmond zurück.",
+ "hinweis": "S05: Spielsteine gleiten in Mondstrahlen (keine Arme) · S07 und S09: das „victory wiggle“ immer mit dem Rücken am Schornstein, rote Krümel fallen · E10 nur im Bild: er schwebt rückwärts und zeigt nie den Rücken · S15: er jubelt lauter als die Siegerin · E01 nur im Bild: er windet sich schon ein wenig.",
+ "varianten": "G11 H-J A3 E1 F-Nia K2 T4 B1 S1 S7 X1",
+ "paket": "studio/pakete/076-one-more-day-from-the-moon/paket.md",
+ "stimme": "python3 studio/tts.py --story studio/stories/en/076-one-more-day-from-the-moon.json --out …/filme/076/stimme.mp3 --zeiten …/filme/076/zeiten.json --pause 0.35 – Chatterbox-Standardstimme, dazu „pausen“ (Stille vor der Wendung). Stand 23.12.2026: 27 Sätze, Sprache bis 56,2 s. render.cjs und make_video.py mit --nachlauf 2.4 (→ 58,7 s). Wortzeiten gemessen (149 von 149 Wörtern) – nach jeder neuen Stimme wieder ausführen"
+}

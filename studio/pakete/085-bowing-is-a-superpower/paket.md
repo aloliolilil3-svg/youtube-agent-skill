@@ -322,7 +322,8 @@ He lost one match, and won a family. Now my cap stays off. Our pond monster lose
  "twist": "Unter Sams Kappe steckt dieselbe Wasserschale wie auf dem Kopf des Monsters: Der Kappa ist sein Opa, und Mama ist die Tochter, die sich nie getraut hat, Hallo zu sagen.",
  "hinweis": "E01, S07, E15: nichts, was Sam trägt, läuft aus · E10–E12: Kappe sitzt zu hoch und bleibt sogar im Freibad auf · S10/S11: er isst die Gurke, das Lieblingsessen des Kappa · nur im Bild: E22 Mama hält ihren Hut mit beiden Händen fest, alle Schalen haben denselben blauen Wellenrand.",
  "varianten": "G11 H-A A3 E1 F-Sam K2 K4 T2 B1 S5 X1",
- "paket": "studio/pakete/085-bowing-is-a-superpower/paket.md"
+ "paket": "studio/pakete/085-bowing-is-a-superpower/paket.md",
+ "stimme": "python3 studio/tts.py --story studio/stories/en/085-bowing-is-a-superpower.json --out STIMME.mp3 --zeiten ZEITEN.json --pause 0.35, danach studio/wortzeiten.py – Chatterbox-Standardstimme, „pausen“ nach S09 0,8 s, S14 1,0 s (stehende Wasser-Wolke) und S18 0,5 s. Probe 23.12.2026: alle 25 Sätze von der Spracherkennung bestätigt, Sprache bis 55,85 s; render.cjs und make_video.py mit --nachlauf 2.6."
 }
 ```
 
@@ -491,7 +492,7 @@ Zahlenpaare wie „1.5 / −0.62“ sind `tiefe` / `nicken` der Verbeugung (Boge
 - **Verbeugung wie ein Klappmesser:** nur aus der Hüfte, Beine gerade. Drei Stufen, immer Sam zuerst, der Riese genau auf sein Wort („he bowed“): 34° → 72° → 106° (Sam) und 32° → 64° → 80° → 102° (er). Sams Vorteil sieht man: Er ist schon unten, wo der Riese erst hinmuss.
 - **Der Deckel erzählt mit:** E08 fest und frech · E19 lässig · E21 eine Hand drückt · E23 klappert (`zittern`) · E24 weg. Nie loslassen vor E24.
 - **E24 in dieser Reihenfolge:** Augen groß → Knie wackeln → linke Hand in den Sand → rechte Hand **auch** (genau auf „hands“) → Deckel fliegt → Wasser. Das Kind muss sehen: Es sind die Hände.
-- **Stille aushalten (E25):** 1,0 s ohne Stimme und ohne Geräusch. Nur ein Tropfen dreht sich. Nicht kürzen.
+- **Stille aushalten (E25):** Nach dem Platsch 1,0 s ohne Stimme und ohne neues Geräusch. Nur ein Tropfen dreht sich. Nicht kürzen.
 - **Wendung ohne Eile (E26–E28):** Kappe fällt → Schale, Wasser bleibt → Gesicht. In E27 dreht sich nichts außer den Lichtringen; so liest man „kopfüber und trotzdem voll“.
 - **Gleiche Bewegung (E31):** Sam und der Riese führen die Gurke im selben Moment zum Mund. Beide `essen` starten beim selben Anker.
 - **Absicht zeigen (E38/E39):** Vor dem Umfallen zwinkert er in die Kamera (`frech`). So merkt jedes Kind: Er **lässt** sie gewinnen – anders als bei Sam, der echt gewonnen hat.
@@ -594,10 +595,23 @@ Feinschliff an Teil 1 (Wasserringe, Deckel-Stiel genau in der Hand).
 
 **Nicht nötig:** neuer Körper, neuer Ort, neues Licht, Flüssigkeits-Simulation. Roter Brief und Lichtstrahl aus 081 sind da. Eine Teil-Karte wird nicht gebraucht.
 
-**Reihenfolge:** 1 → 2 → 3 (damit stehen alle Hinweise und die Wendung), dann 4 bis 8. Solange die Teile nicht im Katalog stehen, überspringt der Tageslauf dieses Paket von selbst (`studio/DAILY.md`, Schritt 2.3.1) – der Film braucht also einen eigenen Bau-Auftrag.
+**Reihenfolge:** 1 → 2 → 3 → 7 → 4 (damit stehen alle Hinweise und die Wendung), dann 5, 6, 8 und zuletzt 9. Solange die Teile nicht im Katalog stehen, überspringt der Tageslauf dieses Paket von selbst (`studio/DAILY.md`, Schritt 2.3.1) – der Film braucht also einen eigenen Bau-Auftrag.
 
-**Ersatz, falls die Zeit drängt** (Pflicht sind nur 1, 2 und 3): 4 → ✅ `kappe`, die Schale sitzt dann beim Wechsel einfach da · 5 → nur `badehose` rot und ✅ `rucksack` in Moosgrün · 6 → weglassen, Sand am Spielplatz des Parks · 7 → E17/E18 ohne Gurke geht **nicht** (Hinweis 3) ·
-8 → Gesicht `traenen_lachen` ✅ + `platsch` klein über der Schale · 9 → `plopp`.
+**Ersatz, falls die Zeit drängt** (Pflicht sind 1, 2, 3, 4 und 7, daran hängen die Hinweise): 5 → nur `badehose` rot und ✅ `rucksack` in Moosgrün · 6 → weglassen, zwei weiße Linien auf der Wiese reichen · 8 → Gesicht `traenen_lachen` ✅ + `platsch` klein über
+der Schale · 9 → `plopp`.
+
+**Vom Paket zum Film** (Reihenfolge und Befehle wie in `studio/DAILY.md`, Schritte 3 bis 6; beim Probelauf genau so benutzt):
+
+```bash
+# 1 Teile aus muster/engine/ übernehmen, Katalog und Tests; 2 Story, Drehbuch und Ton-Liste an ihre Plätze (Tabelle oben)
+STORY=studio/stories/en/085-bowing-is-a-superpower.json; DREHBUCH=studio/drehbuecher/en/085-bowing-is-a-superpower.json
+python3 studio/tts.py --story $STORY --out work/085.mp3 --zeiten work/085.zeiten.json --pause 0.35      # Besonderheit 1: Pause
+python3 studio/wortzeiten.py --stimme work/085.mp3 --zeiten work/085.zeiten.json                        # Wort-Anker messen
+node studio/anim/render.cjs --drehbuch $DREHBUCH --zeiten work/085.zeiten.json --nachlauf 2.6 --pruefen
+node studio/anim/render.cjs --drehbuch $DREHBUCH --zeiten work/085.zeiten.json --nachlauf 2.6 --out work/085-film.mp4
+python3 studio/make_video.py --story $STORY --voice work/085.mp3 --zeiten work/085.zeiten.json --film work/085-film.mp4 \
+    --captions wort --ton $DREHBUCH --nachlauf 2.6 --out work/085.mp4                                    # Besonderheit 2: Nachlauf
+```
 
 ## 16. Qualitätskontrolle vor dem Rendern
 
@@ -607,12 +621,13 @@ Feinschliff an Teil 1 (Wasserringe, Deckel-Stiel genau in der Hand).
 | Echter Plot-Twist, fair vorbereitet (Regel 13) | ✅ zwei Stufen, fünf Hinweise mit Stelle (Abschnitt 2); die drei wichtigsten in Wort und Bild, dazu ein Rückblick |
 | Starker Einstieg | ✅ Riese, Stampfer und Tafel in Sekunde 0; Satz 1 bei 0,0 s, 5 Wörter, 8 Silben |
 | Etwas Konkretes bis Sekunde 8, Frage klar bis 25 % | ✅ Regel bei 4,9 s, Trick bei 7,5 s; Frage „Wie schlägt man ihn dann?“ bei 12 s (20 %) |
-| Wendung im Fenster | ✅ Kappe 56 %, Schale 60 %, „Grandson?“ 71 %, „Hi, Dad“ 77 % (FORMAT: 70–80 %, der Kern liegt drin) |
+| Wendung im Fenster | ✅ Kappe 56 %, Schale 61 %, „Grandson?“ 71 %, „Hi, Dad“ 77 % (FORMAT: 70–80 %, der Kern liegt drin) |
 | Logik | ✅ sieben Kinderfragen beantwortet (Abschnitt 2) |
 | Story originell | ✅ live geprüft, Titel, Zahl, Trick und Ende deshalb geändert (Abschnitt 17) |
 | Länge | ✅ gemessen: Stimme 55,9 s, Film 58,6 s (Grenze 59 s); Reserven in 6.3 |
 | Aussprache | ✅ Probe-Aufnahme von der Spracherkennung geprüft; „bow“ richtig wie „wow“ (6.1) |
-| Trockenlauf | ✅ alle 40 Einstellungen mit den gemessenen Wortzeiten gerendert, `--pruefen` OK, Anfang, Mitte und Ende angesehen; schwache Bilder verbessert (unter anderem E07, E12, E16, E17, E19–E25, E32, E38–E40) |
+| Trockenlauf | ✅ alle 40 Einstellungen mit den gemessenen Wortzeiten gerendert, `--pruefen` OK ohne Warnung, Anfang, Mitte und Ende angesehen; schwache Bilder verbessert (unter anderem E01, E07, E12, E16, E17, E19–E25, E32, E35, E36, E38–E40) |
+| Passt in die Werkzeuge | ✅ in einer Kopie geprüft: `queue.py` meldet die Geschichte „bereit“, `serien.py pruefen --strikt` „alles stimmig“, `toene.cjs` und `make_video.py` laufen durch |
 | Untertitel-Band 54–63 % frei | ✅ Probeschnitt mit echten Untertiteln (`make_video.py`) angesehen; Gesichter, Schalen, Tafel, Brief frei |
 | Handy-lesbar | ✅ Tafel, Karte und Schild haben höchstens vier Wörter; die drei Schalen sind an der blauen Welle auch klein zu erkennen |
 | Kinderschutz · Respekt | ✅ keine Berührung im Duell, niemand im Teich, nichts Dunkles aus den Sagen, keine religiösen Zeichen (Abschnitt 5) |
