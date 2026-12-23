@@ -1,0 +1,674 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Pond Monster Never Loses at Sumo…",
+ "geschichte": "en/085-bowing-is-a-superpower",
+ "zufall": 65830800,
+ "notizen": "ENTWURF zu Film 085 (englisch), Paket studio/pakete/085-bowing-is-a-superpower/paket.md §8. Trockenlauf 23.12.2026 mit der Probe-Stimme: 23 Szenen, 40 Einstellungen, 58,55 s mit --nachlauf 2.6. Braucht die Muster-Teile aus muster/engine/. Nach der neuen Stimme die Wort-Anker prüfen (wortzeiten.py). Gesichter und Schalen außerhalb des Untertitel-Bands 54–63 %.",
+ "figuren": {
+  "kappa": {"alter": "erwachsen", "groesse": 1.55, "haut": "#5fb98a", "haare": "haarkranz", "haarfarbe": "#5d6b2f", "augenfarbe": "#1d2b22", "oberteil": "#5fb98a", "aermel": "keine", "hose": "rot", "unterteil": "badehose", "schuhe": "#5fb98a", "extras": ["schnauzbart", "kopfschale", "kappa_panzer", "mawashi"]},
+  "kappa_deckel": {"alter": "erwachsen", "groesse": 1.55, "haut": "#5fb98a", "haare": "haarkranz", "haarfarbe": "#5d6b2f", "augenfarbe": "#1d2b22", "oberteil": "#5fb98a", "aermel": "keine", "hose": "rot", "unterteil": "badehose", "schuhe": "#5fb98a", "extras": ["schnauzbart", "kopfschale_deckel", "kappa_panzer", "mawashi"]},
+  "kappa_leer": {"alter": "erwachsen", "groesse": 1.55, "haut": "#5fb98a", "haare": "haarkranz", "haarfarbe": "#5d6b2f", "augenfarbe": "#1d2b22", "oberteil": "#5fb98a", "aermel": "keine", "hose": "rot", "unterteil": "badehose", "schuhe": "#5fb98a", "extras": ["schnauzbart", "kopfschale_leer", "kappa_panzer", "mawashi"]},
+  "sam": {"alter": "kind", "groesse": 0.95, "haut": "mittel", "haare": "kurz", "haarfarbe": "#3b2616", "augenfarbe": "#2b1d14", "oberteil": "weiss", "motiv": "streifen", "motivfarbe": "orange", "hose": "dunkelblau", "unterteil": "shorts", "schuhe": "weiss", "extra_farbe": "orange", "extras": ["kappe_hoch"]},
+  "sam_schale": {"alter": "kind", "groesse": 0.95, "haut": "mittel", "haare": "kurz", "haarfarbe": "#3b2616", "augenfarbe": "#2b1d14", "oberteil": "weiss", "motiv": "streifen", "motivfarbe": "orange", "hose": "dunkelblau", "unterteil": "shorts", "schuhe": "weiss", "extra_farbe": "orange", "extras": ["kopfschale_klein"]},
+  "mom": {"alter": "erwachsen", "haut": "mittel", "haare": "lang", "haarfarbe": "#3b2616", "oberteil": "#fff1d6", "unterteil": "kleid", "schuhe": "braun", "extra_farbe": "rot", "extras": ["sonnenhut"]},
+  "mom_schale": {"alter": "erwachsen", "haut": "mittel", "haare": "lang", "haarfarbe": "#3b2616", "oberteil": "#fff1d6", "unterteil": "kleid", "schuhe": "braun", "extra_farbe": "rot", "extras": ["kopfschale_klein"]},
+  "leo": {"alter": "teen", "groesse": 1.0, "haut": "gebraeunt", "haare": "kurz", "haarfarbe": "#1f1511", "oberteil": "blau", "hose": "schwarz", "extras": ["stirnband"], "extra_farbe": "rot"},
+  "ada": {"alter": "kind", "haut": "dunkel", "haare": "zoepfe", "haarfarbe": "#1f1511", "oberteil": "lila", "hose": "dunkelblau"},
+  "gus": {"alter": "kind", "haut": "hell", "haare": "locken", "haarfarbe": "#c9772f", "oberteil": "gruen", "hose": "braun"},
+  "ada_becher": {"alter": "kind", "haut": "dunkel", "haare": "zoepfe", "haarfarbe": "#1f1511", "oberteil": "lila", "hose": "dunkelblau", "extras": ["becher_kopf"], "extra_farbe": "pink"},
+  "gus_becher": {"alter": "kind", "haut": "hell", "haare": "locken", "haarfarbe": "#c9772f", "oberteil": "gruen", "hose": "braun", "extras": ["becher_kopf"], "extra_farbe": "gelb"},
+  "tilly": {"alter": "kleinkind", "haut": "hell", "haare": "dutt", "haarfarbe": "#e3c16f", "oberteil": "pink", "hose": "weiss"}
+ },
+ "szenen": [
+  {
+   "id": "E01_stampfer",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "tag",
+   "figuren": {
+    "kappa": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "entschlossen"},
+    "sam": {"pos": [0.0, 0, 5.4], "richtung": 70, "ausdruck": "neutral", "blick": "kappa"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"},
+    {"id": "tab", "typ": "tablett", "an": "sam.haende"}
+   ],
+   "aktionen": [
+    {"wer": "kappa", "was": "anime_stampfen", "von": 0, "dauer": 0.62, "heben": 0.3},
+    {"wer": "kappa", "ausdruck": "stolz", "von": "S01~never-0.05"}
+   ],
+   "effekte": [
+    {"typ": "anime_druckwelle", "pos": [0, 0, 1.3], "von": 0.55, "radius": 9, "staerke": 1.6},
+    {"typ": "platsch", "pos": [0, 0.1, -2.6], "von": 0.5, "bis": "S01~never-0.05", "anzahl": 160, "staerke": 2.4}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [0.9, 0.5, 8.2], "blick": [-0.05, 1.7, 1.25], "fov": 58, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [0.35, 2.55, 4.9], "blick": [0, 2.45, 1.3], "fov": 40, "bewegung": "schnell_ran"}, "von": "S01~never-0.05"}
+   ]
+  },
+  {
+   "id": "E03_tafel",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "tag",
+   "figuren": {
+    "kappa": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "stolz"},
+    "leo": {"pos": [0.0, 0, 2.55], "richtung": 180, "ausdruck": "entschlossen", "sichtbar": false},
+    "ada": {"pos": [-0.85, 0, 2.35], "richtung": 160, "ausdruck": "entschlossen", "sichtbar": false},
+    "gus": {"pos": [0.85, 0, 2.35], "richtung": 200, "ausdruck": "entschlossen", "sichtbar": false}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
+   ],
+   "aktionen": [
+    {"wer": "kappa", "was": "anime_siegerpose", "von": "S02-0.05", "bis": "S02~champion"},
+    {"wer": "leo", "was": "sofort_da", "von": "S02~sumo-0.05"},
+    {"wer": "ada", "was": "sofort_da", "von": "S02~sumo-0.05"},
+    {"wer": "gus", "was": "sofort_da", "von": "S02~sumo-0.05"},
+    {"wer": "leo", "was": "schieben", "von": "S02~sumo-0.05", "bis": "S03-0.05"},
+    {"wer": "ada", "was": "schieben", "von": "S02~sumo-0.05", "bis": "S03-0.05"},
+    {"wer": "gus", "was": "schieben", "von": "S02~sumo-0.05", "bis": "S03-0.05"},
+    {"wer": "kappa", "ausdruck": "gaehnen", "von": "S02~sumo"}
+   ],
+   "effekte": [],
+   "einstellungen": [
+    {"kamera": {"pos": [0.5, 1.5, 9.4], "blick": [0, 2.75, 0.6], "fov": 50, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [3.9, 1.15, 5.6], "blick": [0.1, 1.55, 1.8], "fov": 48, "bewegung": "leicht_ran"}, "von": "S02~sumo-0.05"}
+   ],
+   "von": "S02-0.05"
+  },
+  {
+   "id": "E05_schale",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "tag",
+   "figuren": {
+    "kappa": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "stolz"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"}
+   ],
+   "aktionen": [],
+   "effekte": [
+    {"typ": "funkeln", "an": "kappa.oben", "von": "S03", "anzahl": 16, "farbe": "#bfe9ff"}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [0.75, 4.55, 4.1], "blick": [0, 2.95, 1.25], "fov": 34, "bewegung": "ranfahren"}}
+   ],
+   "von": "S03-0.05"
+  },
+  {
+   "id": "E06_bow",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "tag",
+   "figuren": {
+    "kappa": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "baff"},
+    "leo": {"pos": [0.2, 0, 4.3], "richtung": 180, "ausdruck": "frech"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
+   ],
+   "aktionen": [
+    {"wer": "leo", "was": "verbeugen_tief", "tiefe": 0.9, "nicken": -0.2, "haende": "seite", "von": "S04", "bis": "S05"},
+    {"wer": "kappa", "was": "verbeugen_tief", "tiefe": 0.62, "nicken": 0.1, "von": "S04~he-0.1", "bis": "S05"}
+   ],
+   "effekte": [
+    {"typ": "platsch", "pos": [0.1, 2.75, 2.7], "von": "S04~spill", "anzahl": 60, "staerke": 1.2}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [-1.5, 0.85, 1.7], "blick": [0.12, 1.02, 3.95], "fov": 50, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [1.3, 1.7, 6.7], "blick": [0.05, 2.0, 1.7], "fov": 46, "bewegung": "ranfahren"}, "von": "S04~he-0.05"}
+   ],
+   "von": "S04-0.05"
+  },
+  {
+   "id": "E08_deckel",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "tag",
+   "figuren": {
+    "kappa_deckel": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "frech"},
+    "leo": {"pos": [0.1, 0, 2.75], "richtung": 180, "ausdruck": "baff"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
+   ],
+   "aktionen": [
+    {"wer": "kappa_deckel", "was": "gebeugt", "tiefe": 0.02, "nicken": 0, "haende": "deckel", "von": "S05-0.05", "bis": "S05~lid+0.12"},
+    {"wer": "kappa_deckel", "was": "verbeugen_tief", "tiefe": 0.12, "nicken": 0.1, "haende": "stups", "von": "S05~lid+0.12", "bis": "S06-0.05"},
+    {"wer": "leo", "was": "rutschen_zu", "ziel": [0.6, 0, 4.6], "von": "S05~lid+0.42", "bis": "S06-0.05"}
+   ],
+   "effekte": [],
+   "einstellungen": [
+    {"kamera": {"pos": [0.2, 2.35, 6.0], "blick": [-0.22, 2.32, 1.3], "fov": 42, "bewegung": "schnell_ran"}},
+    {"kamera": {"pos": [3.7, 1.1, 6.3], "blick": [0.15, 1.5, 2.3], "fov": 50, "bewegung": "leicht_ran"}, "von": "S05~lid+0.17"}
+   ],
+   "von": "S05-0.05"
+  },
+  {
+   "id": "E10_stand",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "tag",
+   "figuren": {
+    "sam": {"pos": [3.55, 0, 6.3], "richtung": 5, "ausdruck": "freude"},
+    "mom": {"pos": [4.35, 0, 6.0], "richtung": -40, "ausdruck": "guetig", "blick": "sam"}
+   },
+   "requisiten": [
+    {"id": "tisch", "typ": "tisch", "pos": [4.6, 0, 5.2], "breite": 1.5},
+    {"id": "schirm", "typ": "sonnenschirm", "pos": [5.2, 0, 4.7], "farbe": "gelb"},
+    {"id": "limo", "typ": "schild", "pos": [3.4, 0, 4.4], "richtung": 5, "text": "LEMONADE", "breite": 1.3, "hoehe": 1.25},
+    {"id": "tab", "typ": "tablett", "an": "sam.haende"}
+   ],
+   "aktionen": [
+    {"wer": "mom", "was": "streicheln", "ziel": "sam.kopf", "hoehe": "mittel", "hand": "beide", "von": "S06-0.05", "bis": "S07"}
+   ],
+   "effekte": [],
+   "einstellungen": [
+    {"kamera": {"pos": [3.6, 1.2, 10.0], "blick": [3.9, 0.97, 6.1], "fov": 38, "bewegung": "leicht_ran"}}
+   ],
+   "von": "S06-0.05"
+  },
+  {
+   "id": "E11_pool",
+   "ort": "freibad",
+   "licht": "tag",
+   "figuren": {
+    "sam": {"spot": "wasser_vorn", "richtung": 0, "ausdruck": "stolz"},
+    "ada": {"pos": [0.9, -0.75, -3.2], "richtung": -20, "ausdruck": "lachen"},
+    "gus": {"pos": [-2.3, -0.75, -3.4], "richtung": 20, "ausdruck": "lachen"}
+   },
+   "requisiten": [
+    {"id": "tab1", "typ": "tablett", "an": "sam.haende", "bis": "S07~even-0.05"},
+    {"id": "tab2", "typ": "tablett", "an": "sam.haende", "kippen": 42, "von": "S07~even-0.05"}
+   ],
+   "aktionen": [
+    {"wer": "sam", "was": "gebeugt", "tiefe": 0, "nicken": 0, "haende": "tablett", "von": "S07-0.05", "bis": "S08-0.05"}
+   ],
+   "effekte": [
+    {"typ": "platsch", "pos": [0.55, 0, -3.1], "von": "S07~even-0.05", "anzahl": 90, "staerke": 1.6}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [0.25, 1.35, 1.3], "blick": [-0.72, 0.25, -2.2], "fov": 42, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [-0.35, 0.75, 0.9], "blick": [-0.8, 0.28, -2.0], "fov": 40, "bewegung": "leicht_ran"}, "von": "S07~even-0.05"}
+   ],
+   "von": "S07-0.05"
+  },
+  {
+   "id": "E13_traurig",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "tag",
+   "figuren": {
+    "sam": {"pos": [1.0, 0, 6.3], "richtung": 15, "ausdruck": "traurig"},
+    "leo": {"pos": [-0.4, 0, 3.3], "richtung": 90, "ausdruck": "lachen"},
+    "gus": {"pos": [0.45, 0, 3.3], "richtung": -90, "ausdruck": "lachen"},
+    "kappa": {"pos": [0, 0, 0.9], "richtung": 0, "ausdruck": "lachen"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "tab", "typ": "tablett", "an": "sam.haende"}
+   ],
+   "aktionen": [
+    {"wer": "leo", "was": "schieben", "von": "S08-0.05", "bis": "S09"},
+    {"wer": "gus", "was": "schieben", "von": "S08-0.05", "bis": "S09"}
+   ],
+   "effekte": [],
+   "einstellungen": [
+    {"kamera": {"pos": [1.5, 1.0, 9.3], "blick": [0.75, 1.0, 5.0], "fov": 40, "bewegung": "leicht_ran"}}
+   ],
+   "von": "S08-0.05"
+  },
+  {
+   "id": "E14_brief",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "daemmerung",
+   "figuren": {
+    "sam": {"pos": [1.0, 0, 6.3], "richtung": 15, "ausdruck": "wow"},
+    "kappa": {"pos": [0, 0, 0.9], "richtung": 0, "ausdruck": "wow"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "tab", "typ": "tablett", "an": "sam.haende", "glaeser": 2, "bis": "S09~picked+0.65"},
+    {"id": "brief", "typ": "roter_brief", "pos": [1.12, 0.52, 6.72], "groesse": 1.0, "neigung": 12, "von": "S09~gods+0.24", "bis": "S09~picked+0.65"},
+    {"id": "karte", "typ": "roter_brief", "an": "sam.kopf", "versatz": [0, -0.42, 0.42], "groesse": 1.2, "offen": 1, "text": "YOUR TURN, SAM!", "von": "S09~picked+0.65"}
+   ],
+   "aktionen": [],
+   "effekte": [
+    {"typ": "lichtstrahl", "pos": [1.0, 0, 6.4], "farbe": "#e0403a", "radius": 0.9, "aufbau": 0.15, "helligkeit": 0.55, "licht": 0.5, "von": "S09-0.05", "bis": "S09~gods+0.2", "ausblenden": 0.05},
+    {"typ": "lichtstrahl", "an": "brief", "boden": false, "farbe": "#e0403a", "radius": 0.1, "aufbau": 0, "staub": 30, "helligkeit": 0.3, "licht": 0.1, "von": "S09~gods+0.24", "bis": "S09~picked+0.6", "ausblenden": 0.05},
+    {"typ": "funkeln", "an": "karte", "farbe": "#ffd76a", "anzahl": 12, "von": "S09~picked+0.67", "bis": "S10-0.1"}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [2.6, 2.4, 11.0], "blick": [0.6, 1.93, 5.5], "fov": 50, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [2.3, 1.2, 8.6], "blick": [1.06, 0.92, 6.55], "fov": 33, "bewegung": "ranfahren"}, "von": "S09~gods+0.24"},
+    {"kamera": {"pos": [1.6, 1.08, 8.55], "blick": [1.09, 0.93, 6.6], "fov": 38, "bewegung": "ranfahren"}, "von": "S09~picked+0.65"}
+   ],
+   "von": "S09-0.05"
+  },
+  {
+   "id": "E17_gebuehr",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "goldene_stunde",
+   "figuren": {
+    "kappa_deckel": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "frech"},
+    "sam": {"pos": [0.42, 0, 4.0], "richtung": 60, "ausdruck": "frech"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "g", "typ": "gurke", "an": "sam.hand_rechts", "groesse": 1.3}
+   ],
+   "aktionen": [
+    {"wer": "kappa_deckel", "was": "gebeugt", "tiefe": 0.18, "nicken": 0.12, "haende": "stups", "von": "S10-0.05", "bis": "S11-0.05"},
+    {"wer": "sam", "was": "haende_hoch", "von": "S10~costs", "bis": "S11-0.05"}
+   ],
+   "effekte": [],
+   "einstellungen": [
+    {"kamera": {"pos": [-0.5, 1.0, 8.9], "blick": [0.98, 1.1, 2.3], "fov": 50, "bewegung": "leicht_ran"}}
+   ],
+   "von": "S10-0.05"
+  },
+  {
+   "id": "E18_mampf",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "goldene_stunde",
+   "figuren": {
+    "sam": {"pos": [0.3, 0, 4.45], "richtung": 180, "ausdruck": "lecker"},
+    "mom": {"pos": [2.9, 0, 6.2], "richtung": 200, "ausdruck": "peinlich"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "tisch", "typ": "tisch", "pos": [4.6, 0, 5.2], "breite": 1.5},
+    {"id": "schirm", "typ": "sonnenschirm", "pos": [5.2, 0, 4.7], "farbe": "gelb"},
+    {"id": "limo", "typ": "schild", "pos": [3.4, 0, 4.4], "richtung": 5, "text": "LEMONADE", "breite": 1.3, "hoehe": 1.25},
+    {"id": "g", "typ": "gurke", "an": "sam.hand_rechts", "bisse": 2, "quer": -80}
+   ],
+   "aktionen": [
+    {"wer": "sam", "was": "essen", "von": "S11-0.05", "bis": "S12-0.05"}
+   ],
+   "effekte": [],
+   "einstellungen": [
+    {"kamera": {"pos": [-0.35, 1.05, 2.1], "blick": [0.3, 0.95, 4.45], "fov": 36, "bewegung": "leicht_ran"}}
+   ],
+   "von": "S11-0.05"
+  },
+  {
+   "id": "E19_duell",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "goldene_stunde",
+   "figuren": {
+    "kappa_deckel": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "frech"},
+    "sam": {"pos": [0.3, 0, 4.45], "richtung": 180, "ausdruck": "entschlossen"},
+    "mom": {"pos": [2.95, 0, 2.6], "richtung": -70, "ausdruck": "baff", "blick": "sam"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"},
+    {"id": "h0", "typ": "hut_lose", "art": "kappe", "farbe": "blau", "pos": [3.6, 1.5, 1.5], "von": "S13~he+0.3", "bis": "S14"},
+    {"id": "h1", "typ": "hut_lose", "art": "sonnenhut", "farbe": "gruen", "pos": [4.3, 1.9, 1.2], "von": "S13~he+0.3", "bis": "S14"},
+    {"id": "h2", "typ": "hut_lose", "art": "kappe", "farbe": "lila", "pos": [2.2, 1.4, 1.0], "von": "S13~he+0.3", "bis": "S14"},
+    {"id": "h3", "typ": "hut_lose", "art": "kappe", "farbe": "gruen", "pos": [3.2, 1.3, 1.9], "von": "S13~he+0.3", "bis": "S14"}
+   ],
+   "aktionen": [
+    {"wer": "kappa_deckel", "was": "gebeugt", "tiefe": 0, "nicken": 0, "haende": "deckel", "von": "S12-0.05", "bis": "S12~he+0.2"},
+    {"wer": "sam", "was": "verbeugen_tief", "tiefe": 0.6, "nicken": 0.1, "von": "S12", "bis": "S13"},
+    {"wer": "kappa_deckel", "was": "verbeugen_tief", "tiefe": 0.55, "nicken": 0, "haende": "deckel", "von": "S12~he-0.1", "bis": "S13"},
+    {"wer": "sam", "was": "verbeugen_tief", "tiefe": 1.25, "nicken": -0.5, "haende": "ruecken", "von": "S13", "bis": "S14"},
+    {"wer": "kappa_deckel", "was": "verbeugen_tief", "tiefe": 1.12, "nicken": -0.35, "haende": "deckel", "von": "S13~he-0.1", "bis": "S14"},
+    {"wer": "sam", "was": "verbeugen_tief", "tiefe": 1.85, "nicken": -0.2, "haende": "ruecken", "von": "S14-0.05", "bis": "S15"},
+    {"wer": "mom", "was": "verbeugen_tief", "tiefe": 0.1, "haende": "schale", "von": "S13~he", "bis": "S15"},
+    {"wer": "kappa_deckel", "ausdruck": "konzentriert", "von": "S13~he"},
+    {"wer": "kappa_deckel", "was": "verbeugen_tief", "tiefe": 1.4, "nicken": -0.55, "haende": "deckel", "zittern": 1, "von": "S14-0.05", "bis": "S14~needed+0.25"}
+   ],
+   "effekte": [
+    {"typ": "anime_druckwelle", "pos": [0, 0, 2.9], "von": "S13~he+0.35", "radius": 9, "staerke": 1.4},
+    {"typ": "wind", "von": "S13~he+0.35", "bis": "S14", "staerke": 2},
+    {"typ": "bewegen", "requisit": "h0", "nach": [5.2, 2.6, 0.9], "von": "S13~he+0.3", "bis": "S14", "bogen": 0.5, "drehen": 1, "ausrichten": false},
+    {"typ": "bewegen", "requisit": "h1", "nach": [5.9, 2.95, 0.6], "von": "S13~he+0.3", "bis": "S14", "bogen": 0.5, "drehen": 1, "ausrichten": false},
+    {"typ": "bewegen", "requisit": "h2", "nach": [3.8000000000000003, 3.3, 0.4], "von": "S13~he+0.3", "bis": "S14", "bogen": 0.5, "drehen": 1, "ausrichten": false},
+    {"typ": "bewegen", "requisit": "h3", "nach": [4.800000000000001, 3.65, 1.2999999999999998], "von": "S13~he+0.3", "bis": "S14", "bogen": 0.5, "drehen": 1, "ausrichten": false}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [3.3, 1.2, 8.2], "blick": [0.18, 1.0, 2.85], "fov": 44, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [1.55, 0.42, 2.0], "blick": [0.38, 0.58, 3.95], "fov": 44, "bewegung": "leicht_ran"}, "von": "S13-0.05"},
+    {"kamera": {"pos": [3.5, 0.8, 8.0], "blick": [0.15, 0.8, 2.85], "fov": 46, "bewegung": "leicht_ran"}, "von": "S13~he-0.25"},
+    {"kamera": {"pos": [0.9, 1.35, 5.3], "blick": [3.0, 1.45, 2.5], "fov": 44, "bewegung": "leicht_ran"}, "von": "S13~he+0.45"},
+    {"kamera": {"pos": [4.0, 0.5, 4.9], "blick": [0.28, 0.75, 3.28], "fov": 48, "bewegung": "leicht_ran"}, "von": "S14-0.05"}
+   ],
+   "von": "S12-0.05"
+  },
+  {
+   "id": "E24_loslassen",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "goldene_stunde",
+   "figuren": {
+    "kappa_deckel": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "entsetzt"},
+    "kappa_leer": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "baff", "sichtbar": false},
+    "sam": {"pos": [0.3, 0, 4.45], "richtung": 180, "ausdruck": "wow"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "tafel432", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 0", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"},
+    {"id": "deckel", "typ": "hut_lose", "art": "deckel", "pos": [0.0, 1.55, 2.75], "von": "S14~hands-0.12", "bis": "S15"}
+   ],
+   "aktionen": [
+    {"wer": "kappa_deckel", "was": "gebeugt", "tiefe": 1.5, "nicken": -0.62, "haende": "deckel", "zittern": 1, "von": "S14~needed+0.25", "bis": "S14~hands-0.12"},
+    {"wer": "kappa_deckel", "was": "sofort_weg", "von": "S14~hands-0.12"},
+    {"wer": "kappa_leer", "was": "sofort_da", "von": "S14~hands-0.12"},
+    {"wer": "kappa_leer", "was": "gebeugt", "tiefe": 1.5, "nicken": -0.62, "haende": "deckel", "von": "S14~needed+0.25", "bis": "S14~hands+0.18"},
+    {"wer": "kappa_leer", "was": "verbeugen_tief", "tiefe": 1.78, "nicken": -0.85, "haende": "boden", "von": "S14~hands-0.12", "bis": "S15-0.05"},
+    {"wer": "sam", "was": "gebeugt", "tiefe": 1.85, "nicken": 0.2, "haende": "ruecken", "von": "S14~needed+0.25", "bis": "S15-0.05"}
+   ],
+   "effekte": [
+    {"typ": "bewegen", "requisit": "deckel", "nach": [-1.9, 0.1, 1.6], "von": "S14~hands-0.12", "bis": "S14.ende+0.3", "bogen": 1.0, "drehen": 1},
+    {"typ": "staubwolke", "pos": [-0.75, 0, 2.3], "von": "S14~hands+0.12", "staerke": 0.6},
+    {"typ": "staubwolke", "pos": [0.75, 0, 2.3], "von": "S14~hands+0.12", "staerke": 0.6},
+    {"typ": "spritzer_steht", "pos": [0, 0.35, 3.0], "von": "S14.ende-0.12", "bis": "S15-0.05", "anzahl": 400, "radius": 0.7, "staerke": 2.6, "groesse": 5}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [1.5, 0.4, 4.9], "blick": [-0.05, 0.98, 2.2], "fov": 54, "bewegung": "wackeln"}},
+    {"kamera": {"pos": [2.4, 0.6, 6.2], "blick": [0.05, 0.66, 2.6], "fov": 50, "bewegung": "leicht_ran"}, "von": "S14.ende-0.02", "uebergang": "weissblitz"}
+   ],
+   "von": "S14~needed+0.25"
+  },
+  {
+   "id": "E27_kappe",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "goldene_stunde",
+   "figuren": {
+    "kappa_leer": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "baff"},
+    "sam_schale": {"pos": [0.3, 0, 4.45], "richtung": 180, "ausdruck": "wow"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "tisch", "typ": "tisch", "pos": [4.6, 0, 5.2], "breite": 1.5},
+    {"id": "schirm", "typ": "sonnenschirm", "pos": [5.2, 0, 4.7], "farbe": "gelb"},
+    {"id": "limo", "typ": "schild", "pos": [3.4, 0, 4.4], "richtung": 5, "text": "LEMONADE", "breite": 1.3, "hoehe": 1.25},
+    {"id": "kappe", "typ": "hut_lose", "art": "kappe", "mass": 0.82, "pos": [0.3, 0.55, 3.7], "richtung": 180}
+   ],
+   "aktionen": [
+    {"wer": "sam_schale", "was": "gebeugt", "tiefe": 1.75, "nicken": 0.3, "haende": "ruecken", "von": "S15-0.05", "bis": "S16-0.05"},
+    {"wer": "kappa_leer", "was": "gebeugt", "tiefe": 1.78, "nicken": -1.0, "haende": "boden", "von": "S15-0.05", "bis": "S16-0.05"}
+   ],
+   "effekte": [
+    {"typ": "bewegen", "requisit": "kappe", "nach": [-0.75, 0.08, 3.9], "von": "S15~cap-0.1", "bis": "S15.ende+0.25", "bogen": 0.75, "drehen": 1, "ausrichten": false}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [2.9, 0.7, 2.4], "blick": [0.1, 0.75, 3.75], "fov": 48, "bewegung": "leicht_ran"}}
+   ],
+   "von": "S15-0.05"
+  },
+  {
+   "id": "E28_schale",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "goldene_stunde",
+   "figuren": {
+    "sam_schale": {"pos": [0.3, 0, 4.45], "richtung": 180, "ausdruck": "wow"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "tisch", "typ": "tisch", "pos": [4.6, 0, 5.2], "breite": 1.5},
+    {"id": "schirm", "typ": "sonnenschirm", "pos": [5.2, 0, 4.7], "farbe": "gelb"},
+    {"id": "limo", "typ": "schild", "pos": [3.4, 0, 4.4], "richtung": 5, "text": "LEMONADE", "breite": 1.3, "hoehe": 1.25}
+   ],
+   "aktionen": [
+    {"wer": "sam_schale", "was": "gebeugt", "tiefe": 1.5, "nicken": 0.5, "haende": "ruecken", "von": "S16-0.05", "bis": "S17-0.05"},
+    {"wer": "sam_schale", "was": "gebeugt", "tiefe": 1.0, "nicken": -0.35, "haende": "ruecken", "von": "S17-0.05", "bis": "S18-0.05"}
+   ],
+   "effekte": [
+    {"typ": "funkeln", "pos": [0.3, 0.4, 3.55], "von": "S16", "bis": "S17", "farbe": "#bfe9ff", "anzahl": 14}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [0.1, 0.3, 1.75], "blick": [0.3, 0.16, 3.7], "fov": 40, "bewegung": "ranfahren"}},
+    {"kamera": {"pos": [-0.05, 0.95, 2.1], "blick": [0.26, 0.93, 4.0], "fov": 32, "bewegung": "ranfahren"}, "von": "S17-0.05"}
+   ],
+   "von": "S16-0.05"
+  },
+  {
+   "id": "E30_rueck1",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "erinnerung",
+   "figuren": {
+    "sam": {"pos": [3.55, 0, 6.3], "richtung": 5, "ausdruck": "freude"},
+    "mom": {"pos": [4.35, 0, 6.0], "richtung": -40, "ausdruck": "guetig", "blick": "sam"}
+   },
+   "requisiten": [
+    {"id": "tisch", "typ": "tisch", "pos": [4.6, 0, 5.2], "breite": 1.5},
+    {"id": "schirm", "typ": "sonnenschirm", "pos": [5.2, 0, 4.7], "farbe": "gelb"},
+    {"id": "limo", "typ": "schild", "pos": [3.4, 0, 4.4], "richtung": 5, "text": "LEMONADE", "breite": 1.3, "hoehe": 1.25}
+   ],
+   "aktionen": [
+    {"wer": "mom", "was": "streicheln", "ziel": "sam.kopf", "hoehe": "mittel", "hand": "beide", "von": "S18-0.05", "bis": "S18~tray-0.2"}
+   ],
+   "effekte": [
+    {"typ": "funkeln", "an": "sam.oben", "von": "S18-0.05", "bis": "S18~tray-0.2", "farbe": "#ffd76a", "anzahl": 14}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [3.6, 1.2, 9.4], "blick": [3.85, 0.98, 6.1], "fov": 35, "bewegung": "leicht_ran"}}
+   ],
+   "von": "S18-0.05"
+  },
+  {
+   "id": "E31_rueck2",
+   "ort": "freibad",
+   "licht": "erinnerung",
+   "figuren": {
+    "sam": {"spot": "wasser_vorn", "richtung": 0, "ausdruck": "stolz"}
+   },
+   "requisiten": [
+    {"id": "tab2", "typ": "tablett", "an": "sam.haende", "kippen": 42}
+   ],
+   "aktionen": [
+    {"wer": "sam", "was": "gebeugt", "tiefe": 0, "nicken": 0, "haende": "tablett", "von": "S18~tray-0.2", "bis": "S18~cucumber-0.17"}
+   ],
+   "effekte": [
+    {"typ": "funkeln", "an": "tab2", "von": "S18~tray-0.15", "farbe": "#ffd76a"}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [-0.45, 0.6, 0.3], "blick": [-0.8, 0.15, -1.7], "fov": 34, "bewegung": "leicht_ran"}}
+   ],
+   "von": "S18~tray-0.2"
+  },
+  {
+   "id": "E32_rueck3",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "erinnerung",
+   "figuren": {
+    "sam": {"pos": [0.85, 0, 4.9], "richtung": 10, "ausdruck": "lecker"},
+    "kappa": {"pos": [-0.55, 0, 1.2], "richtung": 10, "ausdruck": "lecker"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "g1", "typ": "gurke", "an": "sam.hand_rechts", "bisse": 2, "quer": -80},
+    {"id": "g2", "typ": "gurke", "an": "kappa.hand_rechts", "bisse": 1, "groesse": 2.2, "quer": -80}
+   ],
+   "aktionen": [
+    {"wer": "sam", "was": "essen", "von": "S18~cucumber-0.17", "bis": "S18.ende+0.05"},
+    {"wer": "kappa", "was": "essen", "von": "S18~cucumber-0.17", "bis": "S18.ende+0.05"}
+   ],
+   "effekte": [],
+   "einstellungen": [
+    {"kamera": {"pos": [0.4, 1.35, 8.8], "blick": [0.12, 0.74, 3.0], "fov": 46, "bewegung": "leicht_ran"}}
+   ],
+   "von": "S18~cucumber-0.17"
+  },
+  {
+   "id": "E33_enkel",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "goldene_stunde",
+   "figuren": {
+    "kappa_leer": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "geruehrt"},
+    "sam_schale": {"pos": [0.35, 0, 4.15], "richtung": 185, "ausdruck": "schuechtern"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"}
+   ],
+   "aktionen": [
+    {"wer": "kappa_leer", "was": "gebeugt", "tiefe": 1.5, "nicken": -1.35, "haende": "boden", "von": "S18.ende+0.05", "bis": "S20-0.05"}
+   ],
+   "effekte": [],
+   "einstellungen": [
+    {"kamera": {"pos": [1.05, 1.9, 5.9], "blick": [0.05, 1.13, 2.6], "fov": 42, "bewegung": "leicht_ran"}}
+   ],
+   "von": "S18.ende+0.05"
+  },
+  {
+   "id": "E34_mama",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mom_schale": {"pos": [1.0, 0, 4.5], "richtung": 190, "ausdruck": "schuechtern"},
+    "sam_schale": {"pos": [0.15, 0, 4.35], "richtung": 180, "ausdruck": "baff", "blick": "mom_schale"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "tisch", "typ": "tisch", "pos": [4.6, 0, 5.2], "breite": 1.5},
+    {"id": "schirm", "typ": "sonnenschirm", "pos": [5.2, 0, 4.7], "farbe": "gelb"},
+    {"id": "limo", "typ": "schild", "pos": [3.4, 0, 4.4], "richtung": 5, "text": "LEMONADE", "breite": 1.3, "hoehe": 1.25},
+    {"id": "hut", "typ": "hut_lose", "art": "sonnenhut", "farbe": "rot", "an": "mom_schale.hand_rechts"}
+   ],
+   "aktionen": [
+    {"wer": "mom_schale", "was": "winken", "hand": "links", "von": "S21", "bis": "S22"}
+   ],
+   "effekte": [
+    {"typ": "funkeln", "an": "mom_schale.oben", "von": "S20", "farbe": "#bfe9ff"}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [0.3, 1.55, 1.3], "blick": [0.95, 1.55, 4.5], "fov": 36, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [-0.1, 1.05, 0.9], "blick": [0.6, 0.98, 4.45], "fov": 40, "bewegung": "leicht_ran"}, "von": "S21-0.05"}
+   ],
+   "von": "S20-0.05"
+  },
+  {
+   "id": "E36_traenen",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "goldene_stunde",
+   "figuren": {
+    "kappa": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "traenen_lachen"},
+    "mom_schale": {"pos": [0.95, 0, 1.75], "richtung": -28, "ausdruck": "geruehrt"},
+    "sam_schale": {"pos": [-0.8, 1.72, 1.3], "richtung": 8, "haltung": "sitzen", "ausdruck": "jubel", "sichtbar": false}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "tafel823", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 1", "breite": 3.0, "hoehe": 3, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
+   ],
+   "aktionen": [
+    {"wer": "sam_schale", "was": "sofort_da", "von": "S23-0.05"},
+    {"wer": "kappa", "ausdruck": "geruehrt", "von": "S23~won"},
+    {"wer": "sam_schale", "was": "haende_hoch", "von": "S23~won", "bis": "S24-0.05"}
+   ],
+   "effekte": [
+    {"typ": "regenbogen", "pos": [0, 0.5, -3], "von": "S22", "bis": "S24", "radius": 4.2},
+    {"typ": "traenenbogen", "an": "kappa.gesicht", "von": "S22", "bis": "S23-0.05"}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [0.35, 2.1, 6.9], "blick": [0, 2.5, 1.3], "fov": 44, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [0.3, 1.6, 8.4], "blick": [0, 1.9, 1.3], "fov": 48, "bewegung": "ranfahren"}, "von": "S23-0.05"}
+   ],
+   "von": "S22-0.05"
+  },
+  {
+   "id": "E38_becher",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "anime_abendrot",
+   "figuren": {
+    "sam_schale": {"pos": [0.1, 0, 4.2], "richtung": 5, "ausdruck": "jubel"},
+    "ada_becher": {"pos": [-0.95, 0, 3.7], "richtung": 15, "ausdruck": "lachen"},
+    "gus_becher": {"pos": [1.1, 0, 3.6], "richtung": -12, "ausdruck": "lachen"},
+    "kappa": {"pos": [0, 0, 1.4], "richtung": 0, "ausdruck": "guetig"}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"}
+   ],
+   "aktionen": [],
+   "effekte": [],
+   "einstellungen": [
+    {"kamera": {"pos": [0.35, 1.0, 9.2], "blick": [0.05, 1.05, 3.4], "fov": 42, "bewegung": "leicht_ran"}}
+   ],
+   "von": "S24-0.05"
+  },
+  {
+   "id": "E39_stups",
+   "ort": {"name": "park", "enten": 3},
+   "licht": "anime_abendrot",
+   "figuren": {
+    "kappa": {"pos": [0, 0, 1.25], "richtung": 0, "ausdruck": "frech"},
+    "tilly": {"pos": [0.35, 0, 2.35], "richtung": 195, "ausdruck": "entschlossen"},
+    "sam_schale": {"pos": [1.25, 0, 2.4], "richtung": -30, "ausdruck": "lachen", "sichtbar": false},
+    "mom_schale": {"pos": [-1.35, 0, 1.7], "richtung": 25, "ausdruck": "lachen", "sichtbar": false}
+   },
+   "requisiten": [
+    {"id": "ring", "typ": "sumoring", "pos": [0, 0, 2.9]},
+    {"id": "regel", "typ": "schild", "pos": [2.74, 0, 0.75], "richtung": -12, "text": "HANDS\nDOWN\n= OUT!", "breite": 1.5, "hoehe": 1.75},
+    {"id": "m1", "typ": "menge", "pos": [-3.9, 0, 1.6], "richtung": 70, "anzahl": 12, "breite": 4, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "m2", "typ": "menge", "pos": [4.6, 0, 0.6], "richtung": -60, "anzahl": 10, "breite": 3.2, "tiefe": 1.4, "kinder": 0.7, "stil": "gemischt"},
+    {"id": "tafel510", "typ": "schild", "pos": [0, 0, 0.1], "groesse": 1.42, "text": "WINS 10,000\nLOSSES 58", "breite": 3.0, "hoehe": 2.7, "farbe": "#7d1f1c", "textfarbe": "#ffe9b0", "rand": "#d9a441"}
+   ],
+   "aktionen": [
+    {"wer": "sam_schale", "was": "sofort_da", "von": "S25~day-0.05"},
+    {"wer": "mom_schale", "was": "sofort_da", "von": "S25~day-0.05"},
+    {"wer": "tilly", "was": "zeigen", "ziel": "kappa", "von": "S25-0.05", "bis": "S25~loses-0.05"},
+    {"wer": "tilly", "was": "huepfen_zu", "ziel": [0.0, 0.42, 1.75], "ende_richtung": 5, "von": "S25~day+0.25", "dauer": 0.5},
+    {"wer": "kappa", "was": "hinsetzen", "von": "S25~loses-0.1", "dauer": 0.35},
+    {"wer": "kappa", "ausdruck": "jubel", "von": "S25~loses+0.2"},
+    {"wer": "kappa", "was": "haende_hoch", "von": "S25~loses+0.3", "bis": "S25.ende+2.4"},
+    {"wer": "tilly", "was": "jubeln", "von": "S25~day+0.8", "bis": "S25.ende+2.4"},
+    {"wer": "sam_schale", "was": "jubeln", "von": "S25~day", "bis": "S25.ende+2.4"},
+    {"wer": "mom_schale", "was": "klatschen", "von": "S25~day", "bis": "S25.ende+2.4"}
+   ],
+   "effekte": [
+    {"typ": "anime_druckwelle", "pos": [0, 0, 0.6], "von": "S25~loses+0.2", "radius": 5, "staerke": 0.8},
+    {"typ": "konfetti", "pos": [0, 3.5, 2], "von": "S25~day-0.05", "bis": "S25.ende+2.4"}
+   ],
+   "einstellungen": [
+    {"kamera": {"pos": [3.9, 0.9, 4.3], "blick": [0.15, 1.6, 1.75], "fov": 48, "bewegung": "leicht_ran"}},
+    {"kamera": {"pos": [2.6, 0.6, 5.4], "blick": [0.05, 1.15, 1.3], "fov": 50, "bewegung": "leicht_ran"}, "von": "S25~loses-0.05"},
+    {"kamera": {"pos": [0.5, 1.15, 8.6], "blick": [0, 1.2, 1.2], "fov": 54, "bewegung": "leicht_ran"}, "von": "S25~day-0.05"}
+   ],
+   "von": "S25-0.05"
+  }
+ ],
+ "ende": {"uebergang": "schwarzblende", "dauer": 0.8}
+}

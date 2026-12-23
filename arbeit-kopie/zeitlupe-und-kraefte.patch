@@ -1,20 +1,23 @@
 diff --git a/studio/anim/DREHBUCH.md b/studio/anim/DREHBUCH.md
-index 5d4455a..b475544 100644
+index 5d4455a..5819b15 100644
 --- a/studio/anim/DREHBUCH.md
 +++ b/studio/anim/DREHBUCH.md
-@@ -151,6 +151,7 @@ Ein anderer Körper wird mit `"koerper"` gewählt; jeder hat eigene Felder (KATA
+@@ -151,6 +151,8 @@ Ein anderer Körper wird mit `"koerper"` gewählt; jeder hat eigene Felder (KATA
  | `sofa` | Gesicht auf der Rückenlehne, schnurrt (`brummen`), Quaste als Schwanz | `farbe`, `kissen` |
  | `stehlampe` | Gesicht auf dem leuchtenden Schirm, der Schirm schaut sich um; Kabel als Schwanz | `farbe`, `mast` |
  | `toaster` | Toast springt bei Freude heraus (Arme hoch, Sprünge) | `farbe` |
 +| `wuerfelgott` | freundlicher, etwa 4 m großer Gott aus Würfeln mit leuchtendem Kern (Standard: Feuergott; Eisgöttin: `"haar": "kristalle"`, `"bart": false`, `"gewand": true`, `"glas": 0.3`, blaue Farben) | `stein`, `glut`, `leuchten`, `glas`, `gesicht`, `haar` (`flammen`, `kristalle`, `wolken`, `keins`), `bart`, `gewand`, `krone` (`schnee`, `eis`, `gold`), `groesse` |
++| `himmelswuerfel` | Old Moon, der Gott der Nacht: großer schwebender Würfel mit Gesicht, Kratern, Schlafmütze, Juckfleck am Rücken (Standard 3 m, `groesse` 2 = Riese am Himmel; goldene Sonne: Werte im Dateikopf); keine Arme – Abschnitt 9c | `farbe`, `akzent`, `leuchten`, `schein`, `scheinfarbe`, `augenfarbe`, `krater`, `muetze`, `fleck`, `stueck`, `stueck_seite` |
  
  - Alle Aktionen funktionieren: `gehen_zu` (Möbel hüpfen dabei wie ein Hund), `rennen_zu`, `jagen`,
    `springen`, `hinsetzen`, `hinlegen`, `umfallen` (Möbel kippen um), `winken`/`jubeln` (Tiere heben die
-@@ -200,7 +201,10 @@ Szenen folgen zeitlich aufeinander; die erste beginnt bei 0, jede weitere brauch
+@@ -200,7 +202,12 @@ Szenen folgen zeitlich aufeinander; die erste beginnt bei 0, jede weitere brauch
  
  **Lichtstimmungen:** `goldene_stunde` (Standard draußen, warm), `tag`, `morgen`, `sonnenuntergang`,
  `daemmerung`, `nacht`, `innen_gemuetlich` (Standard drinnen), `innen_kalt`, `innen_nacht`, `sturm`.
 -Wechsel werden weich überblendet (z. B. Sonnenuntergang während der Gefahr).
++Für Mond-Geschichten: `vollmondnacht` (helle blaue Nacht, Gesichter gut zu sehen), `silbertag` (die Welt
++steht still: alles silbrig), `silberstadt` und `silberflug` (dasselbe für Luftbilder und Flüge).
 +Wechsel werden weich überblendet (z. B. Sonnenuntergang während der Gefahr). Dabei wandert auch die Sonne
 +durchs Bild: Ist der Himmel groß zu sehen, lieber eine eigene Szene mit dem neuen Licht anfangen.
 +Soll am Himmel etwas Großes erscheinen (Gesicht, Mond), im Ort `garten_haus` `"wolken": 0` und
@@ -22,7 +25,7 @@ index 5d4455a..b475544 100644
  
  **Orte im Überblick** (Spots, Ansichten, Textflächen und Parameter: KATALOG → Orte, mit Standbild).
  Manche Spots liegen nicht auf Bodenhöhe (Steg, Sprungbrett, im Wasser mit negativem y, `luft_…` in 30 m):
-@@ -228,6 +232,7 @@ Figuren dort per `spot`/`platzieren` hinstellen – `gehen_zu` behält die Höhe
+@@ -228,6 +235,7 @@ Figuren dort per `spot`/`platzieren` hinstellen – `gehen_zu` behält die Höhe
  | `stadt_luftbild` | die ganze Stadt von oben; Spots in 30 m Höhe | `luft_1` … `luft_5`, `liegestuhl_luft`; Ansichten `schweben`, `unten` |
  | `dach_nacht` | Flachdach bei Nacht, Mond, Lichterkette | `mitte`, `bruestung_sitzen`, `teleskop` |
  | `raumschiff` | Brücke mit Panoramafenster ins All | `kapitaen`, `pult_rechts`, `fenster`; Ansicht `kapitaen` |
@@ -30,7 +33,26 @@ index 5d4455a..b475544 100644
  | `labor` | Erfinderwerkstatt, Maschine mit Hebel, Formeltafel | `werkbank`, `hebel`, `tafel` |
  
  
-@@ -503,7 +508,16 @@ Schnitt abgeschnitten (Warnung beim Prüfen) – dann `"bis": "S05"` auf den Beg
+@@ -261,7 +269,7 @@ Standard-Kamera), +X ist im Standardbild rechts. Spots benutzen statt Zahlen!
+ | Feld | Bedeutung |
+ |---|---|
+ | `id`, `typ` | Pflicht: eigene ID und Requisit-Typ (KATALOG → Requisiten: `kuchen`, `geschenk`, `handy`, `schild` …) |
+-| `spot` / `pos` / `an` | wo: Spot (z. B. Ablage `"tisch"`), Punkt `[x, y, z]` oder in der Hand: `"mia.hand_rechts"`, `"mia.hand_links"`, `"mia.haende"` (beide), `"mia.kopf"` (auf dem Kopf) |
++| `spot` / `pos` / `an` | wo: Spot (z. B. Ablage `"tisch"`), Punkt `[x, y, z]` oder in der Hand: `"mia.hand_rechts"`, `"mia.hand_links"`, `"mia.haende"` (beide), `"mia.kopf"` (auf dem Kopf). Lange Dinge wie der `besen` hängen neben dem Kopf und neigen sich mit dem Arm (`neigen` 0–1) |
+ | `richtung` | Drehung in Grad (0 = Vorderseite zur Kamera) |
+ | `groesse` | Faktor (1 = normal; 3 = Riesen-Kuchen) |
+ | `von`, `bis` | nur in dieser Zeit sichtbar |
+@@ -371,6 +379,9 @@ Steht die Pointe als Text im Bild, sollte die Kamera ihn groß zeigen (`detail`
+ | `knopf_druecken` | Knopf/Klingel drücken (schaut hin) | `ziel`, `anzahl` |
+ | `tuer_oeffnen` | greift zur Klinke und zieht auf (pantomimisch) | `ziel` |
+ | `leine_fuehren` | Arm hält eine Leine (mit `gehen_zu` und Effekt `leine`) | `hand` |
++| `schrubben` | Besen/Bürste/Lappen: kräftige Striche an etwas Großem vor sich | `hand` (`beide` = zwei Hände), `hoch` (1.57 = waagrecht, 2.6 = weit oben), `weite`, `auf_ab` |
++| `schubbern` | reibt sich den Rücken links–rechts an etwas (Mond am Schornstein, Bär am Baum); geht auch im Schweben | `weite`, `druck`, `tempo` |
++| `armdruecken` | Armdrücken auf der Tischplatte, zittert, gewinnt mit einem Ruck | `ziel` (Punkt auf dem Tisch), `kraft`, `gewinnt` (s nach Beginn) |
+ | `netz_schwingen` | Gehaltenes in großen Bögen schwingen (Kescher, Schläger) | `tempo` |
+ | `schieben` / `ziehen` | mit aller Kraft schieben / ziehen | – |
+ | `treten` | kräftiger Tritt nach vorn (Ball: zugleich Effekt `bewegen` mit `bogen` am Ball) | `bein` |
+@@ -503,7 +514,16 @@ Schnitt abgeschnitten (Warnung beim Prüfen) – dann `"bis": "S05"` auf den Beg
  | `feuerwerk` | Raketen platzen in Funkenkugeln (am schönsten bei Licht `nacht`) |
  | `bewegen`, `oeffnen`, `schweben` | Requisiten fahren, öffnen sich, schweben (Abschnitt 9a) |
  | `leine` | Leine von einer Hand (`an`: `"oma.hand_rechts"`) zu einem Tier/Möbel-Haustier (`zu`), hängt durch und folgt beiden |
@@ -47,7 +69,7 @@ index 5d4455a..b475544 100644
  
  ---
  
-@@ -547,6 +561,44 @@ Drei Effekte verändern ein **vorhandenes Requisit** der Szene (Parameter `requi
+@@ -547,6 +567,83 @@ Drei Effekte verändern ein **vorhandenes Requisit** der Szene (Parameter `requi
  
  ---
  
@@ -89,10 +111,49 @@ index 5d4455a..b475544 100644
 +
 +---
 +
++## 9c. Der Mond als Figur, Spielbrett, Schornstein und Besen
++
++Bauteile aus Film 076 („I Challenged the Moon for One More Day…“), überall nutzbar:
++
++```json
++"figuren": {
++  "mond":   { "koerper": "himmelswuerfel" },
++  "mond_g": { "koerper": "himmelswuerfel", "groesse": 2 }
++},
++"szenen": [{
++  "licht": "vollmondnacht",
++  "ort": { "name": "garten_haus", "wolken": 0 },
++  "requisiten": [
++    { "id": "kamin", "typ": "schornstein", "pos": [1.5, 4.2, -5.8], "schief": 0.3 },
++    { "id": "b1", "typ": "besen", "an": "nia.hand_rechts" }
++  ],
++  "aktionen": [
++    { "wer": "mond", "was": "schubbern", "von": "S07~dance", "bis": "S07.ende" },
++    { "wer": "nia", "was": "schrubben", "hand": "rechts", "hoch": 2.05, "von": "S22", "bis": "S23" },
++    { "wer": "mond", "ausdruck": "schaut_links", "von": "S12~left" }
++  ]
++}]
++```
++
++- **Der Mond** steht nicht, er schwebt: `pos` ist die Mitte seiner Unterseite. Er hat keine Arme – Gesten, die
++  auf den ganzen Körper wirken, gehen (`hopsen`, `brummen`, `drehen`, `schweben_zu`, `schubbern`); Mütze und
++  Bommel schwingen nach. `"mond.ruecken"` ist ein Ziel (für `zeigen`, `anschauen`, Kamera): die Mitte des Juckflecks.
++- **`schaut_links` / `schaut_rechts`** (vom Zuschauer aus): das ganze Gesicht wandert mit. Bei Nahaufnahmen
++  höchstens 5° dazu `drehen`, sonst rutscht ein Auge aus dem Bild. Geht mit allen Figuren.
++- **`besen`**: Kinder 0.9–1.1 m vor die Fläche stellen, dann treffen die Borsten; `hoch` 2.05 = Fleck in 2 m
++  Höhe, 2.6 = bis 2.6 m. Beide Hände voll? Kamera mindestens 2.4 m weg, sonst sind die Besenköpfe abgeschnitten.
++- **`schornstein`**: `schief` 0–1, `luecke` + `luecke_seite` (die fehlenden Ziegel sind so groß wie der Brocken im
++  Mondrücken), kippt mit dem Effekt `oeffnen`. So tief setzen, dass er im Dach steckt.
++- **`spielbrett`** liegt auf dem Tisch (`pos` y = Tischhöhe + 0.002), Felder alle 8.8 cm, Steine (`spielstein`)
++  4 cm höher; `"dame": true` = doppelter Stein.
++- Geräusche kommen von selbst: `schubbern` und `schrubben` kratzen, `brummen` schnurrt.
++
++---
++
  ## 10. Einstellungen und Kamera (`einstellungen`)
  
  Eine Einstellung = ein Kamerablick von `von` bis zur nächsten Einstellung. Die erste Einstellung
-@@ -641,6 +693,28 @@ Der Übergang gehört zum Schnitt **in** diese Einstellung: `"uebergang": "weiss
+@@ -641,6 +738,28 @@ Der Übergang gehört zum Schnitt **in** diese Einstellung: `"uebergang": "weiss
  
  Am Filmende: `"ende": {"uebergang": "schwarzblende", "dauer": 0.6}` (blendet in den letzten 0.6 s ab).
  
@@ -121,6 +182,135 @@ index 5d4455a..b475544 100644
  ---
  
  ## 11. Faustregeln (gemessen am Vorbild-Format)
+diff --git a/studio/anim/engine/ablauf.js b/studio/anim/engine/ablauf.js
+index 44ad206..4115f65 100644
+--- a/studio/anim/engine/ablauf.js
++++ b/studio/anim/engine/ablauf.js
+@@ -21,6 +21,7 @@ export function teilHoehe(masse, teil) {
+     case 'kopf': case 'gesicht': return masse.kopfMitte;
+     case 'augen': return masse.augen;
+     case 'brust': return masse.brust;
++    case 'ruecken': return masse.ruecken ? masse.ruecken[0] : masse.brust;
+     case 'hand_rechts': case 'hand_links': case 'hand': return masse.huefte * 0.95;
+     case 'fuesse': case 'boden': return 0.05;
+     case 'oben': return masse.hoehe + 0.25;
+diff --git a/studio/anim/engine/aktionen/076_aktionen.js b/studio/anim/engine/aktionen/076_aktionen.js
+new file mode 100644
+index 0000000..19e2b25
+--- /dev/null
++++ b/studio/anim/engine/aktionen/076_aktionen.js
+@@ -0,0 +1,111 @@
++// Gesten für Film 076 „I Challenged the Moon …“ (auch sonst nutzbar):
++//   schubbern    – reibt den Rücken links–rechts an etwas (Mond am Schornstein, Bär am Baum); wird addiert, geht also auch
++//                  im Schweben. Beim Körper „himmelswuerfel“ schwingen Mütze und Bommel verzögert nach.
++//   schrubben    – schrubbt mit einem Besen/einer Bürste etwas Großes vor sich: Arm(e) hoch, kräftige Striche links–rechts,
++//                  der ganze Körper arbeitet mit
++//   armdruecken  – drückt den Arm auf der Tischplatte nieder: rechter Arm gestreckt auf einen Punkt, Oberkörper vor,
++//                  zittert vor Anstrengung und gewinnt am Ende auf Wunsch mit einem Ruck
++// Alles reine Funktionen der Zeit (l = Sekunden seit Beginn der Geste).
++
++import { registriereAktion } from '../registry.js';
++import { clamp, EASING } from '../zeit.js';
++
++const PI = Math.PI;
++const sanft = EASING.sanft;
++const rampe = (u, a, b) => sanft(clamp((u - a) / Math.max(b - a, 1e-6)));
++function geste(e) { return registriereAktion({ art: 'geste', modus: 'ersetzen', ein: 0.2, aus: 0.25, ...e }); }
++const TEMPO = { typ: 'zahl', min: 0.2, max: 3, standard: 1, beschreibung: 'Geschwindigkeit (1 = normal)' };
++
++// ---------------------------------------------------------------- schubbern (Rücken reiben)
++// Striche pro Sekunde und Weg als Anteil der Körperbreite; Mütze schwingt um diese Phase später.
++export const SCHUBBERN = { takt: 1.7, weg: 0.085, kippen: 0.26, nach: 1.15, muetze: 0.34 };
++
++geste({
++  name: 'schubbern', aliase: ['ruecken_reiben', 'scratch_back', 'sich_kratzen_am_baum'], modus: 'addieren', ein: 0.18, aus: 0.3,
++  beschreibung: 'Reibt sich den Rücken genüsslich links–rechts an etwas, das hinter ihm steht (Mond am Schornstein, Bär am Baum): schiebt sich hin und her, kippt mit, drückt nach hinten; Mütze und Bommel schwingen nach.',
++  standard_dauer: 2, ausdruck: 'gluecklich',
++  parameter: {
++    tempo: TEMPO,
++    weite: { typ: 'zahl', min: 0, max: 2, standard: 1, beschreibung: 'wie weit er hin und her reibt (1 = normal)' },
++    druck: { typ: 'zahl', min: 0, max: 2, standard: 1, beschreibung: 'wie stark er sich nach hinten lehnt' },
++  },
++  maske: ['wurzel', 'koerper', 'kopf', 'skala'],
++  pose(l, d, p, info) {
++    const w = 2 * PI * SCHUBBERN.takt * p.tempo * l;
++    // Striche mit kurzem Stopp an den Enden (nicht reiner Sinus): wirkt kräftiger
++    const s0 = Math.sin(w), s = Math.sign(s0) * Math.pow(Math.abs(s0), 0.75), hub = Math.abs(Math.cos(w));
++    const b = (info && info.masse ? info.masse.torso.b : 0.5) * p.weite;
++    return {
++      wurzel: [SCHUBBERN.weg * b * s, 0.028 * b * hub, -0.012 * b * p.druck],
++      koerper: [-0.16 * p.druck, 0.10 * p.weite * s, SCHUBBERN.kippen * p.weite * s],
++      kopf: [0, 0, -0.05 * p.weite * s],
++      skala: [1 - 0.012 * hub, 1 + 0.014 * hub, 1],
++      muetze: [0.06 * p.druck, 0, -SCHUBBERN.muetze * p.weite * Math.sin(w - SCHUBBERN.nach)],
++    };
++  },
++});
++
++// ---------------------------------------------------------------- schrubben (Besen, Bürste, Lappen)
++geste({
++  name: 'schrubben', aliase: ['scrub', 'buersten', 'kehren_hoch', 'wischen_hoch'],
++  beschreibung: 'Schrubbt mit Besen, Bürste oder Lappen etwas Großes vor sich (Mondrücken, Wand, Auto): Arm(e) hoch nach vorn, kräftige Striche links–rechts, der Körper arbeitet mit. Mit „beide“ halten beide Hände den Stiel.',
++  standard_dauer: 2, ausdruck: 'freude',
++  parameter: {
++    hand: { typ: 'wahl', werte: ['rechts', 'links', 'beide'], standard: 'rechts', beschreibung: 'welche Hand hält den Besen' },
++    tempo: TEMPO,
++    hoch: { typ: 'zahl', min: 0.4, max: 3, standard: 1.9, beschreibung: 'Armhöhe (1.57 = waagrecht nach vorn, 3 = senkrecht nach oben)' },
++    seite: { typ: 'zahl', min: -1, max: 1, standard: 0, beschreibung: 'Versatz zur Seite (+ = zur eigenen linken Seite)' },
++    weite: { typ: 'zahl', min: 0, max: 2, standard: 1, beschreibung: 'Länge der Striche' },
++    auf_ab: { typ: 'bool', standard: false, beschreibung: 'true = Striche auf und ab statt links–rechts' },
++  },
++  maske: ['arm_r', 'arm_l', 'koerper', 'kopf', 'bein_r', 'bein_l', 'wurzel'],
++  pose(l, d, p) {
++    const w = 2 * PI * 2 * p.tempo * l, s = Math.sin(w), c = Math.cos(w);
++    const quer = p.auf_ab ? 0 : 0.34 * p.weite * s, hub = p.auf_ab ? 0.32 * p.weite * s : 0.07 * p.weite * Math.abs(c);
++    const arm = (sx) => [-(p.hoch + hub), 0.55 * p.seite + quer - 0.06 * sx, 0];
++    const o = {
++      koerper: [0.06 + 0.02 * Math.abs(c), 0.30 * quer + 0.25 * p.seite, -0.05 * p.weite * s],
++      kopf: [-0.16, 0.12 * p.seite, 0.05 * s],
++      bein_r: [-0.16, 0, -0.10], bein_l: [0.12, 0, 0.10],
++      wurzel: [0.018 * p.weite * s, -0.012 - 0.012 * Math.abs(c), 0],
++    };
++    if (p.hand !== 'links') o.arm_r = arm(1);
++    if (p.hand !== 'rechts') o.arm_l = arm(-1);
++    if (p.hand === 'rechts') o.arm_l = [-0.25 - 0.1 * s, 0, 0.22 + 0.05 * c];
++    if (p.hand === 'links') o.arm_r = [-0.25 + 0.1 * s, 0, -0.22 - 0.05 * c];
++    return o;
++  },
++});
++
++// ---------------------------------------------------------------- armdruecken
++geste({
++  name: 'armdruecken', aliase: ['arm_wrestling', 'arm_wrestle'],
++  beschreibung: 'Armdrücken am Tisch: ein Arm gestreckt auf einen Zielpunkt der Tischplatte (sonst schräg nach vorn), Oberkörper vorgebeugt, die andere Hand stützt sich ab, zittert vor Anstrengung. „gewinnt“ = Ruck nach unten zu diesem Zeitpunkt.',
++  standard_dauer: 1.6, ausdruck: 'entschlossen', ein: 0.18, aus: 0.25,
++  parameter: {
++    ziel: { typ: 'ziel', beschreibung: 'Punkt auf der Tischplatte (Figur, Requisit, Spot oder [x,y,z])' },
++    hand: { typ: 'wahl', werte: ['rechts', 'links'], standard: 'rechts', beschreibung: 'drückender Arm' },
++    kraft: { typ: 'zahl', min: 0, max: 1, standard: 0.6, beschreibung: 'wie stark er zittert und sich hineinlehnt' },
++    gewinnt: { typ: 'zahl', min: 0, max: 20, beschreibung: 'nach so vielen Sekunden kracht der Arm auf den Tisch (weglassen = nur drücken)' },
++  },
++  maske: ['arm_r', 'arm_l', 'koerper', 'kopf', 'bein_r', 'bein_l', 'wurzel'],
++  pose(l, d, p, info) {
++    const r = p.ziel && info.zielRichtung ? info.zielRichtung(p.ziel) : null;
++    const gier = r ? clamp(r.gier, -1.1, 1.1) : 0, nick = r ? clamp(r.nick, -0.9, 0.9) : 0.35;
++    const L = p.hand === 'links' ? -1 : 1, k = p.kraft;
++    const z = k * (0.020 * Math.sin(2 * PI * 12 * l) + 0.014 * Math.sin(2 * PI * 7.3 * l + 1));
++    const w = p.gewinnt != null ? EASING.rein(clamp((l - p.gewinnt) / 0.12)) : 0;          // Ruck nach unten
++    const nach = p.gewinnt != null ? Math.sin(PI * clamp((l - p.gewinnt - 0.12) / 0.25)) : 0; // federt kurz nach
++    const drueck = 0.10 * k * (0.5 - 0.5 * Math.cos(2 * PI * 0.9 * l)) * (1 - w);
++    const arm = [-PI / 2 + nick + z - 0.16 * (1 - w) + 0.18 * w - 0.05 * nach, gier + 0.24 * L * w, 0];
++    const stuetz = [-0.85 + 0.3 * nick, -0.30 * L, 0.10 * L];
++    const o = {
++      koerper: [0.20 + drueck + 0.10 * w, 0.22 * L + 0.18 * L * w, 0.03 * L * Math.sin(2 * PI * 0.9 * l) * k],
++      kopf: [-0.12 - 0.05 * w, -0.14 * L, z],
++      bein_r: [0.18, 0, -0.10], bein_l: [-0.14, 0, 0.10],
++      wurzel: [0, -0.02 - 0.015 * w, 0.02 + 0.02 * w],
++    };
++    o[L > 0 ? 'arm_r' : 'arm_l'] = arm; o[L > 0 ? 'arm_l' : 'arm_r'] = stuetz;
++    return o;
++  },
++});
 diff --git a/studio/anim/engine/bibliothek/weltall_teile.js b/studio/anim/engine/bibliothek/weltall_teile.js
 new file mode 100644
 index 0000000..7445494
@@ -214,10 +404,10 @@ index 0000000..7445494
 +             mix(mix(h31(i + vec3(0,0,1)), h31(i + vec3(1,0,1)), f.x), mix(h31(i + vec3(0,1,1)), h31(i + vec3(1,1,1)), f.x), f.y), f.z); }
 +`;
 diff --git a/studio/anim/engine/drehbuch.js b/studio/anim/engine/drehbuch.js
-index df868eb..eed52e7 100644
+index df868eb..8ace96a 100644
 --- a/studio/anim/engine/drehbuch.js
 +++ b/studio/anim/engine/drehbuch.js
-@@ -15,6 +15,7 @@ import * as bau from './bau.js';
+@@ -15,11 +15,29 @@ import * as bau from './bau.js';
  import { textTextur } from './texte.js';
  import { partikel } from './partikel.js';
  import { zufall, hash32, rauschen, clamp, EASING } from './zeit.js';
@@ -225,7 +415,37 @@ index df868eb..eed52e7 100644
  import { GRAD, normWinkel } from './pose.js';
  
  const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
-@@ -328,19 +329,20 @@ export class Film {
+ const EFFEKT_NACHLAUF = 1.6;
+ 
++// ---------------------------------------------------------------- Langes Ding im Arm (Besen, Speer, Fahne)
++const Q_AUF = new THREE.Quaternion(), Q_ARM = new THREE.Quaternion(), Q_WENDE = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), Math.PI);
++/**
++ * Requisiten mit userData.folgt_hand (0…1): Hängt der Arm, stehen sie senkrecht neben der Figur; zeigt er nach vorn oder
++ * oben, neigen sie sich in Armrichtung mit (ihre Oberseite zeigt dann vom Körper weg). Reine Funktion der Pose.
++ */
++function haltImArm(R, hand, versatz, richtung, folgt) {
++  hand.getWorldQuaternion(Q_ARM);
++  const armY = -new THREE.Vector3(0, 1, 0).applyQuaternion(Q_ARM).y;         // −1 = Arm hängt, 0 = waagrecht, 1 = oben
++  Q_ARM.multiply(Q_WENDE);
++  Q_AUF.setFromEuler(new THREE.Euler(0, richtung + (R.r.richtung || 0) * GRAD, 0));
++  Q_AUF.slerp(Q_ARM, folgt * EASING.sanft(clamp((armY + 0.8) / 0.65)));
++  versatz.y -= R.groesse * 0.25;
++  hand.getWorldPosition(R.obj.position).add(versatz.applyQuaternion(Q_AUF));
++  R.obj.quaternion.copy(Q_AUF);
++}
++
+ // ---------------------------------------------------------------- Sichtprüfung (Kamera-Planung)
+ /** Kürzester Abstand² eines Punkts c zur Strecke a + dir·[0, L]. */
+ function abstand2ZurStrecke(a, dir, L, c) {
+@@ -207,6 +225,7 @@ export class Film {
+         if (teil === 'kopf' || teil === 'gesicht') p = k.kopf.clone();
+         else if (teil === 'augen') p = k.augen.clone();
+         else if (teil === 'brust') p = k.mitte.clone().lerp(k.kopf, 0.45);
++        else if (teil === 'ruecken') { const [rh, rt] = m.ruecken || [m.brust, m.torso.t / 2]; p = k.punkt.clone().addScaledVector(k.dir, -rt * s).add(V(0, rh * s, 0)); }
+         else if (teil === 'fuesse') p = k.punkt.clone();
+         else if (teil === 'oben') p = k.kopf.clone().add(V(0, 0.45 * m.kopfSkala * s, 0));
+         else if ((teil === 'hand_rechts' || teil === 'hand_links') && exakt) p = F.fig.anker[teil].getWorldPosition(V());
+@@ -328,19 +347,20 @@ export class Film {
      if (this.kameraPlaene.has(spec.nr)) return this.kameraPlaene.get(spec.nr);
      let plan = null;
      const k = spec.kamera;
@@ -249,7 +469,27 @@ index df868eb..eed52e7 100644
        };
        if (globalThis.__ANIM_DEBUG) ctx.protokoll = [];
        plan = planeKamera(k, spec, ctx);
-@@ -394,11 +396,15 @@ export class Film {
+@@ -372,9 +392,16 @@ export class Film {
+         else if (rz.an.hand === 'kopf') p = a.oben.getWorldPosition(V()).add(V(0, -0.3 * F.spur.masse.kopfSkala, 0));
+         else p = a[rz.an.hand === 'links' ? 'hand_links' : 'hand_rechts'].getWorldPosition(V()).add(V(0, -R.groesse * 0.25, 0));
+         const rr = F.z.richtung;
+-        p.add(V(halte[0], halte[1], halte[2]).applyAxisAngle(V(0, 1, 0), rr));
+-        R.obj.position.copy(p);
+-        R.obj.rotation.set(0, rr + (R.r.richtung || 0) * GRAD, 0);
++        // „halte_aussen“: so weit neben der Hand (vom Körper weg), damit z. B. ein Besenkopf nicht vor dem Gesicht steht
++        const seite = rz.an.hand === 'links' ? 1 : rz.an.hand === 'rechts' ? -1 : 0;
++        const ver = V(halte[0] + seite * (R.e.halte_aussen || 0), halte[1], halte[2]);
++        const folgt = seite ? R.inner?.userData?.folgt_hand || 0 : 0;
++        if (folgt > 0) haltImArm(R, a[seite > 0 ? 'hand_links' : 'hand_rechts'], ver, rr, folgt);
++        else {
++          p.add(ver.applyAxisAngle(V(0, 1, 0), rr));
++          R.obj.position.copy(p);
++          R.obj.rotation.set(0, rr + (R.r.richtung || 0) * GRAD, 0);
++        }
+         R.obj.visible = rz.sichtbar && F.z.sichtbar;
+       } else if (rz.flug) {
+         const f = rz.flug;
+@@ -394,11 +421,15 @@ export class Film {
      }
    }
  
@@ -267,7 +507,7 @@ index df868eb..eed52e7 100644
      for (const x of this.szenen) x.gruppe.visible = x === sz;
      this.t = t;
      const welt = this.welt;
-@@ -430,8 +436,8 @@ export class Film {
+@@ -430,8 +461,8 @@ export class Film {
  
      // 3) Kamera
      const plan = this.kameraPlan(sz, spec);
@@ -278,7 +518,7 @@ index df868eb..eed52e7 100644
        ansicht: (name, optional) => { const a = sz.ansichten[name]; if (!a && !optional) throw new Error(`Ansicht „${name}“ fehlt im Ort`); return a || null; },
        grenzen: sz.ort.kamera_grenzen || null, aspekt: this.aspekt, seed: this.plan.seed, figurenIds: Object.keys(sz.figuren),
      }, plan);
-@@ -500,7 +506,9 @@ export class Film {
+@@ -500,7 +531,9 @@ export class Film {
          if (p) inst.objekt.position.copy(p);
          if (inst.folge_richtung) inst.objekt.rotation.set(0, richtung, 0);
        }
@@ -514,6 +754,68 @@ index 0000000..84a61a8
 +        if (o.blick && o.was !== 'blick') { const k = glatt(x); u.setze({ bx: z.bx + ((o.blick[0] || 0) - z.bx) * k, by: z.by + ((o.blick[1] || 0) - z.by) * k }); }
 +      },
 +    };
++  },
++});
+diff --git a/studio/anim/engine/effekte/076_licht.js b/studio/anim/engine/effekte/076_licht.js
+new file mode 100644
+index 0000000..485f56d
+--- /dev/null
++++ b/studio/anim/engine/effekte/076_licht.js
+@@ -0,0 +1,56 @@
++// Lichtstimmungen für Film 076 „I Challenged the Moon …“ (auch sonst nutzbar):
++//   vollmondnacht – helle Mondnacht ohne Mondscheibe am Himmel: dunkle Haut, Farben und Gesichter bleiben gut zu sehen; das
++//                   Licht kommt gefühlt von einer Himmelsfigur (Körper „himmelswuerfel“)
++//   silbertag     – die Welt ist angehalten: hell, kühl, blass, Sterne am Tag (Garten, Gesichter)
++//   silberstadt   – wie silbertag, aber fast ohne Farben – für das Stadt-Luftbild, dessen Dächer sonst bunt bleiben
++//   silberflug    – silbertag hoch in der Luft: dunklerer Himmel, damit sich der silberne Mond abhebt
++
++import { registriereLicht, hole } from '../registry.js';
++
++const SILBER = {
++  himmel_oben: '#8fa3c4', himmel_horizont: '#eef3fb', himmel_unten: '#c9d2df',
++  sonne_farbe: '#ffffff', sonne_staerke: 2.4, sonne_hoehe: 48, sonne_richtung: -25, sonne_glanz: 0,
++  hemi_himmel: '#eef4ff', hemi_boden: '#8d96a5', hemi_staerke: 1.0,
++  fuell_farbe: '#f3f6ff', fuell_staerke: 0.5,
++  nebel_farbe: '#c9d5e6', nebel_nah: 70, nebel_fern: 420,
++  belichtung: 0.92, bloom_staerke: 0.45, bloom_schwelle: 0.86,
++  lampen: 0.2, sterne: 0.8, saettigung: 0.62, waerme: -0.12, kontrast: 1.05, vignette: 0.26,
++  fenster_himmel: '#dfe8f6',
++};
++
++const neu = (e) => { if (!hole('licht', e.name)) registriereLicht(e); };
++
++neu({
++  name: 'vollmondnacht', aliase: ['mondhell', 'full_moon_night'],
++  beschreibung: 'Helle Vollmondnacht ohne Mondscheibe am Himmel: tiefblau mit vielen Sternen, aber Gesichter (auch dunkle Haut) und Farben bleiben klar – für Mondfiguren und alle Nacht-Szenen mit viel Handlung.',
++  werte: {
++    himmel_oben: '#0a1238', himmel_horizont: '#3a55a8', himmel_unten: '#18204a',
++    sonne_farbe: '#cfdcff', sonne_staerke: 1.9, sonne_hoehe: 38, sonne_richtung: -25, sonne_glanz: 0,
++    hemi_himmel: '#8fa6ff', hemi_boden: '#2a3054', hemi_staerke: 1.0,
++    fuell_farbe: '#ffe6cf', fuell_staerke: 1.0,
++    nebel_farbe: '#1c2a63', nebel_nah: 22, nebel_fern: 120,
++    belichtung: 1.15, bloom_staerke: 0.6, bloom_schwelle: 0.72,
++    lampen: 0.8, sterne: 1, saettigung: 1.12, waerme: -0.06, vignette: 0.32,
++    fenster_himmel: '#24346e',
++  },
++});
++neu({
++  name: 'silbertag', aliase: ['stille_welt', 'silver_day'],
++  beschreibung: 'Die Welt steht still: heller, kühler, blasser Tag mit Sternen – für angehaltene Zeit im Garten oder auf der Straße (Kleidung der Hauptfiguren etwas kräftiger wählen, dann bleiben sie die einzigen Farbtupfer).',
++  werte: { ...SILBER },
++});
++neu({
++  name: 'silberstadt', aliase: ['silberne_stadt', 'silver_city'],
++  beschreibung: 'Wie „silbertag“, aber fast ohne Farben – für das Luftbild der angehaltenen Stadt.',
++  werte: { ...SILBER, hemi_staerke: 1.4, belichtung: 1.25, saettigung: 0.12, waerme: -0.35 },
++});
++neu({
++  name: 'silberflug', aliase: ['silver_flight'],
++  beschreibung: 'Wie „silbertag“, aber hoch in der Luft mit dunklerem Himmel und Sternen – eine helle Himmelsfigur hebt sich gut ab.',
++  werte: {
++    ...SILBER, himmel_oben: '#3f5a94', himmel_horizont: '#b9c9e6', himmel_unten: '#aab6cc',
++    sonne_staerke: 1.9, sonne_hoehe: 42, sonne_richtung: 35, hemi_himmel: '#dfe8ff', hemi_staerke: 0.8,
++    nebel_farbe: '#aebdd8', nebel_nah: 60, nebel_fern: 260, belichtung: 0.9, bloom_staerke: 0.35, bloom_schwelle: 0.9,
++    sterne: 1, saettigung: 0.5, waerme: -0.2, kontrast: 1.08,
 +  },
 +});
 diff --git a/studio/anim/engine/effekte/anime_effekte.js b/studio/anim/engine/effekte/anime_effekte.js
@@ -1479,6 +1781,304 @@ index 0000000..f1582b3
 +  masse: (a) => masse(a),
 +  baue: (ctx, a) => baue(ctx, a),
 +});
+diff --git a/studio/anim/engine/figuren-extra/076_himmelswuerfel.js b/studio/anim/engine/figuren-extra/076_himmelswuerfel.js
+new file mode 100644
+index 0000000..5813598
+--- /dev/null
++++ b/studio/anim/engine/figuren-extra/076_himmelswuerfel.js
+@@ -0,0 +1,178 @@
++// Körper „himmelswuerfel“ (Film 076 „I Challenged the Moon …“, für alle Himmelsfiguren nutzbar): ein großer, runder
++// Würfel mit Gesicht, der sanft schwebt – Old Moon, der Gott der Nacht. Silberner Stein mit eckigen Kratern, blaue
++// Schlafmütze mit Pelzrand, drei Sternen und Bommel; hinten ein rosa Juckfleck mit Kringeln und ein Brocken Schornstein.
++//   Old Moon:       { "koerper": "himmelswuerfel" }                       (Kante 3 m; "groesse": 2 = 6 m am Himmel)
++//   goldene Sonne:  { "koerper": "himmelswuerfel", "farbe": "#ffa91a", "krater": false, "muetze": false, "fleck": false,
++//                     "stueck": false, "leuchten": 0.12, "schein": 1.2, "leuchtfarbe": "#ff9d1a", "scheinfarbe": "#ffd98a",
++//                     "augenfarbe": "#5a2a08" }
++// Er hat KEINE Arme und Beine (Ursprung = Mitte der Unterseite, Blick nach +Z). Gesten, die auf den ganzen Körper wirken,
++// gehen (nicken, kopfschuetteln, hopsen, brummen, drehen, schweben_zu, schubbern). Mütze und Bommel schwingen über den
++// Posen-Schlüssel „muetze“ = [vor/zurück, 0, seitlich] nach (aktionen/076_aktionen.js) und immer ein wenig von selbst.
++// Körperteil-Ziel „mond.ruecken“ = Mitte der Rückseite (Juckfleck). Alles ist eine reine Funktion der Zeit.
++
++import { registriereKoerper, registriereAusdruck } from '../registry.js';
++import { hex, hellig, mische } from '../farben.js';
++import { kiste, material, canvasTextur } from '../bau.js';
++import { baueMoebel, moebelMasse } from './moebel_tiere.js';
++
++const PI = Math.PI;
++/** Höhe der Rückenmitte (Juckfleck) als Anteil der Kante – auch für ablauf/drehbuch („mond.ruecken“). */
++export const RUECKEN_HOEHE = 0.56;
++
++const HIMMEL = {
++  fuesse: false,
++  geometrie(g) {
++    const k = 3 * g;
++    return { b: k, t: k, h: k, k, fuss: 0.03 * g, hoehe: k, gb: 0.80 * k, gh: 0.62 * k, gy: 0.57 * k, gz: k / 2 + 0.002 * k, hop: 0.05 * g, ruecken: RUECKEN_HOEHE * k, leine: [0, 0.3 * k, k / 2] };
++  },
++  baue({ THREE, g, G, a, koerper }) {
++    const k = G.k, L = a.leuchten ?? 0.22, S = a.schein ?? 0.6;
++    const f = hex(a.farbe, '#d9dee8'), kr = hex(a.akzent, '#a7b2cc');
++    const schwebe = new THREE.Group(); koerper.add(schwebe);
++    const add = (o, x, y, z, p = schwebe) => { o.position.set(x, y, z); p.add(o); return o; };
++
++    // ------------------------------------------------ Stein: Kachel-Textur (weiche Quadrate), unten etwas dunkler
++    const tex = canvasTextur(`himmelswuerfel|${f}`, 512, 512, (x, b, h, r) => {
++      x.fillStyle = f; x.fillRect(0, 0, b, h);
++      for (let i = 0; i < 74; i++) {
++        const s = 16 * (1 + Math.floor(r() * 5)), px = 16 * Math.floor(r() * 32), py = 16 * Math.floor(r() * 32);
++        x.globalAlpha = 0.30 + 0.3 * r(); x.fillStyle = hellig(f, r() < 0.6 ? -0.055 : 0.05);
++        x.beginPath(); x.roundRect(px, py, s, s * (r() < 0.5 ? 1 : 0.75), 5); x.fill();
++      }
++      x.globalAlpha = 1;
++      const v = x.createLinearGradient(0, 0, 0, h); v.addColorStop(0, 'rgba(255,255,255,0.10)'); v.addColorStop(0.45, 'rgba(255,255,255,0)'); v.addColorStop(1, 'rgba(40,52,110,0.22)');
++      x.fillStyle = v; x.fillRect(0, 0, b, h);
++    });
++    const leucht = hex(a.leuchtfarbe, mische(f, '#7f98ea', 0.55));
++    const stein = material('#ffffff', { rau: 0.78, map: tex, leuchten: L, leucht_farbe: leucht });
++    add(kiste(k, k, k, f, { rund: 0.10 * k, material: stein }), 0, k / 2, 0);
++
++    // ------------------------------------------------ Krater: erhöhter runder Rand, dunklerer Boden
++    if (a.krater !== false) {
++      const q = (r, s) => { const p = s === 'loch' ? new THREE.Path() : new THREE.Shape(), c = 0.42 * r; p.moveTo(-r + c, -r); p.lineTo(r - c, -r); p.quadraticCurveTo(r, -r, r, -r + c); p.lineTo(r, r - c); p.quadraticCurveTo(r, r, r - c, r); p.lineTo(-r + c, r); p.quadraticCurveTo(-r, r, -r, r - c); p.lineTo(-r, -r + c); p.quadraticCurveTo(-r, -r, -r + c, -r); return p; };
++      const form = q(1); form.holes.push(q(0.66, 'loch'));
++      const ring = new THREE.ExtrudeGeometry(form, { depth: 0.10, bevelEnabled: true, bevelThickness: 0.10, bevelSize: 0.10, bevelSegments: 3, curveSegments: 6 });
++      const boden = new THREE.ShapeGeometry(q(0.78), 6);
++      const mR = material(mische(f, kr, 0.45), { rau: 0.8, leuchten: L * 0.8, leucht_farbe: leucht }), mB = material(hellig(kr, -0.10), { rau: 0.95, leuchten: L * 0.45, leucht_farbe: leucht });
++      const krater = (pos, r, ry) => {
++        const c = new THREE.Group(); c.rotation.y = ry; add(c, ...pos);
++        const m1 = new THREE.Mesh(ring, mR); m1.scale.set(r, r, r * 0.8); m1.castShadow = m1.receiveShadow = true; m1.position.z = -0.02 * r; c.add(m1);
++        const m2 = new THREE.Mesh(boden, mB); m2.scale.set(r, r, 1); m2.position.z = 0.012 * r; m2.receiveShadow = true; c.add(m2);
++      };
++      const h = k / 2;
++      for (const [x, y, r] of [[-0.365, 0.845, 0.056], [0.355, 0.135, 0.070], [-0.385, 0.155, 0.040]]) krater([x * k, y * k, h], r * k, 0);
++      for (const [x, y, r] of [[-0.33, 0.80, 0.085], [0.37, 0.20, 0.070], [-0.34, 0.24, 0.100], [0.385, 0.62, 0.042], [0.03, 0.125, 0.052]]) krater([x * k, y * k, -h], r * k, PI);
++      for (const s of [-1, 1]) for (const [z, y, r] of [[-0.24 * s, 0.72, 0.095], [0.20 * s, 0.34, 0.070], [0.31 * s, 0.80, 0.042]]) krater([s * h, y * k, z * k], r * k, s * PI / 2);
++    }
++
++    // ------------------------------------------------ Rückseite: rosa Juckfleck mit Kringeln, Brocken Schornstein
++    const hy = RUECKEN_HOEHE * k;
++    if (a.fleck !== false) {
++      const rosa = material('#f48ba6', { rau: 0.85, leuchten: 0.28, leucht_farbe: '#f0708f' }), hell = material('#ffb3c4', { rau: 0.85, leuchten: 0.22, leucht_farbe: '#f0708f' }), strich = material('#c22a50', { rau: 0.8, leuchten: 0.12, leucht_farbe: '#c22a50' });
++      add(kiste(0.34 * k, 0.28 * k, 0.020 * k, '#f48ba6', { rund: 0.0095 * k, material: rosa }), 0, hy, -k / 2);
++      // Ränder nicht ganz gerade: kleine Kästchen ringsum (wie eine gerötete Stelle)
++      for (const [x, y, b, h] of [[-0.17, 0.05, 0.05, 0.13], [0.175, -0.04, 0.045, 0.14], [-0.06, 0.145, 0.16, 0.035], [0.07, -0.145, 0.15, 0.035]]) add(kiste(b * k, h * k, 0.016 * k, '#f48ba6', { rund: 0.007 * k, material: rosa }), x * k, hy + y * k, -k / 2);
++      add(kiste(0.25 * k, 0.19 * k, 0.026 * k, '#ffb3c4', { rund: 0.012 * k, material: hell }), 0, hy, -k / 2);
++      // drei Kringel-Linien (Zickzack aus runden Kästchen)
++      for (let i = 0; i < 3; i++) for (let j = 0; j < 4; j++) {
++        const w = kiste(0.066 * k, 0.017 * k, 0.014 * k, '#c22a50', { rund: 0.007 * k, material: strich });
++        w.rotation.z = j % 2 ? 0.62 : -0.62; add(w, (j - 1.5) * 0.050 * k, hy + (i - 1) * 0.062 * k, -k / 2 - 0.016 * k);
++      }
++    }
++    if (a.stueck !== false) {
++      // drei Ziegel mit hellen Fugen, steckt schräg im Stein (links = vom Betrachter hinter ihm aus gesehen)
++      const st = new THREE.Group(), z = hex(a.ziegel, '#a8483a'), s = a.stueck_seite === 'rechts' ? -1 : 1;
++      add(st, s * 0.205 * k, hy + 0.17 * k, -k / 2 - 0.022 * k); st.rotation.set(0.10, 0, s * 0.34);
++      const zm = material(z, { rau: 0.85, leuchten: 0.30, leucht_farbe: z }), zm2 = material(hellig(z, 0.10), { rau: 0.85, leuchten: 0.30, leucht_farbe: z });
++      const mo = kiste(0.205 * k, 0.148 * k, 0.060 * k, '#e8dccb', { rund: 0.008 * k, rau: 0.95, leuchten: 0.16, leucht_farbe: '#e8dccb' }); st.add(mo);
++      const zg = (x, y, b, m) => add(kiste(b * k, 0.064 * k, 0.080 * k, z, { rund: 0.009 * k, material: m }), x * k, y * k, -0.004 * k, st);
++      zg(0, 0.036, 0.196, zm); zg(-0.053, -0.036, 0.090, zm2); zg(0.049, -0.036, 0.098, zm);
++      for (const [x, y, w] of [[0.115, 0.055, 0.5], [-0.12, -0.05, -0.4]]) { const b = kiste(0.030 * k, 0.026 * k, 0.03 * k, z, { rund: 0.006 * k, material: zm }); b.rotation.z = w; add(b, x * k, y * k, 0, st); }
++    }
++
++    // ------------------------------------------------ Schlafmütze: Pelzrand aus Würfeln, drei Blöcke, Sterne, Bommel
++    const M = [];
++    let bommel = null;
++    if (a.muetze !== false) {
++      const blau = hex(a.muetzenfarbe, '#3a50b4');
++      const stoff = material(blau, { rau: 0.9, leuchten: 0.16, leucht_farbe: '#4a63d8' }), stoff2 = material(hellig(blau, -0.10), { rau: 0.9, leuchten: 0.14, leucht_farbe: '#4a63d8' });
++      const pelz = material('#f4f6ff', { rau: 1, leuchten: 0.14, leucht_farbe: '#c9d6ff' });
++      const m0 = new THREE.Group(); add(m0, 0, 0.985 * k, 0); M.push(m0);
++      add(kiste(1.03 * k, 0.12 * k, 1.03 * k, '#f4f6ff', { rund: 0.055 * k, material: pelz }), 0, 0.02 * k, 0, m0);
++      // Pelzwürfel ringsum (leicht verschieden groß und gedreht)
++      const n = 8, geo = kiste(1, 1, 1, '#ffffff', { rund: 0.32 }).geometry, im = new THREE.InstancedMesh(geo, pelz, 4 * n);
++      const MM = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler();
++      for (let s = 0; s < 4; s++) for (let i = 0; i < n; i++) {
++        const u = ((i + 0.5) / n - 0.5) * 1.03 * k, w = s * PI / 2, v = 0.515 * k, zf = (((i * 7 + s * 3) % 5) / 5 - 0.4);
++        Q.setFromEuler(E.set(0.12 * zf, w + 0.16 * zf, 0.2 * zf));
++        im.setMatrixAt(s * n + i, MM.compose(new THREE.Vector3(Math.cos(w) * u + Math.sin(w) * v, (0.02 + 0.010 * zf) * k, -Math.sin(w) * u + Math.cos(w) * v), Q, new THREE.Vector3(0.150 * k, (0.142 + 0.018 * zf) * k, 0.10 * k)));
++      }
++      im.castShadow = im.receiveShadow = true; m0.add(im);
++      const m1 = new THREE.Group(); add(m1, 0, 0.06 * k, 0, m0); M.push(m1);
++      add(kiste(0.87 * k, 0.27 * k, 0.87 * k, blau, { rund: 0.085 * k, material: stoff }), 0.01 * k, 0.125 * k, 0, m1);
++      const m2 = new THREE.Group(); add(m2, 0.09 * k, 0.24 * k, 0, m1); M.push(m2);
++      const b2 = kiste(0.60 * k, 0.26 * k, 0.60 * k, blau, { rund: 0.080 * k, material: stoff2 }); b2.rotation.z = -0.24; add(b2, 0.05 * k, 0.085 * k, 0, m2);
++      const m3 = new THREE.Group(); add(m3, 0.27 * k, 0.12 * k, 0, m2); M.push(m3);
++      const b3 = kiste(0.36 * k, 0.24 * k, 0.36 * k, blau, { rund: 0.070 * k, material: stoff }); b3.rotation.z = -0.80; add(b3, 0.08 * k, 0.0, 0, m3);
++      // Bommel hängt an einem kurzen Faden vom Zipfel
++      bommel = new THREE.Group(); add(bommel, 0.20 * k, -0.07 * k, 0.02 * k, m3);
++      add(kiste(0.022 * k, 0.10 * k, 0.022 * k, '#f4f6ff', { material: pelz }), 0, -0.05 * k, 0, bommel);
++      add(kiste(0.175 * k, 0.175 * k, 0.175 * k, '#ffffff', { rund: 0.062 * k, material: pelz }), 0, -0.165 * k, 0, bommel);
++      // Sterne vorn auf dem großen Block (flach, golden, leuchten leicht)
++      const stern = new THREE.Shape(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 0.46 : 1, w = PI / 2 + (i * PI) / 5; if (i) stern.lineTo(Math.cos(w) * r, Math.sin(w) * r); else stern.moveTo(Math.cos(w) * r, Math.sin(w) * r); }
++      const sg = new THREE.ExtrudeGeometry(stern, { depth: 0.25, bevelEnabled: true, bevelThickness: 0.08, bevelSize: 0.08, bevelSegments: 2 }), gold = material('#ffd45e', { rau: 0.4, metall: 0.15, leuchten: 0.55, leucht_farbe: '#ffc63a' });
++      for (const [x, y, r, w] of [[-0.27, 0.115, 0.048, 0.2], [0.0, 0.150, 0.056, -0.12], [0.27, 0.110, 0.046, 0.25]]) for (const v of [1, -1]) { const m = new THREE.Mesh(sg, gold); m.scale.set(r * k, r * k, 0.05 * k); m.rotation.set(0, v < 0 ? PI : 0, w * v); m.castShadow = false; add(m, (x + 0.01) * k, y * k, v * 0.432 * k, m1); }
++    }
++
++    // ------------------------------------------------ Mondschein: weicher Lichthof hinter dem Würfel
++    let hof = null;
++    if (S > 0.001) {
++      const st = canvasTextur('himmelsschein', 256, 256, (x) => { const v = x.createRadialGradient(128, 128, 20, 128, 128, 128); v.addColorStop(0, 'rgba(255,255,255,0.85)'); v.addColorStop(0.42, 'rgba(255,255,255,0.40)'); v.addColorStop(0.72, 'rgba(255,255,255,0.10)'); v.addColorStop(1, 'rgba(255,255,255,0)'); x.clearRect(0, 0, 256, 256); x.fillStyle = v; x.fillRect(0, 0, 256, 256); });
++      hof = new THREE.Sprite(new THREE.SpriteMaterial({ map: st, color: new THREE.Color(hex(a.scheinfarbe, '#8fb0ff')), transparent: true, opacity: 0.34 * S, blending: THREE.AdditiveBlending, depthWrite: false, fog: false }));
++      hof.scale.setScalar(3.0 * k); hof.renderOrder = -1; add(hof, 0, 0.55 * k, 0);
++    }
++
++    let neig = [0, 0];
++    return {
++      pose({ p }) { neig = p && Array.isArray(p.muetze) ? [p.muetze[0], p.muetze[2]] : [0, 0]; },
++      zeit({ t }) {
++        schwebe.position.y = 0.045 * g * Math.sin(t * 1.7);
++        if (M.length) {
++          // Peitschen-Bewegung: jeder Teil schwingt etwas weiter und später (nur aus der Zeit und dem Posen-Schlüssel „muetze“)
++          const w = (i) => 0.022 * i * Math.sin(t * 1.9 - 0.55 * i);
++          M.forEach((m, i) => { const q = [0.10, 0.35, 0.60, 0.95][i] || 0; m.rotation.set(neig[0] * q * 0.7, 0, neig[1] * q + (i ? w(i) : 0)); });
++          bommel.rotation.set(0.10 * Math.sin(t * 2.1) + neig[0] * 1.1, 0, 0.14 * Math.sin(t * 2.5 - 0.6) + neig[1] * 1.5 - koerper.rotation.z);
++        }
++        if (hof) hof.material.opacity = 0.34 * S * (0.94 + 0.06 * Math.sin(t * 1.3));
++      },
++    };
++  },
++};
++
++registriereKoerper({
++  name: 'himmelswuerfel', aliase: ['mond_figur', 'old_moon', 'sonnen_figur', 'moon_cube'],
++  beschreibung: 'Himmelsfigur ohne Arme und Beine: großer, schwebender Würfel mit Gesicht (Kante 3 m × groesse). Standard = Old Moon, der Gott der Nacht: silberner Stein mit eckigen Kratern, blaue Schlafmütze mit Sternen und Bommel, hinten ein rosa Juckfleck und ein Stück Schornstein; mit "farbe" gold, "muetze": false, "krater": false, "fleck": false, "stueck": false eine Würfel-Sonne. Geste „schubbern“, Ziel "figur.ruecken".',
++  parameter: {
++    groesse: { typ: 'zahl', min: 0.3, max: 4, standard: 1, beschreibung: 'Skalierung (1 = Kante 3 m, 2 = 6 m am Himmel)' },
++    farbe: { typ: 'farbe', standard: '#d9dee8', beschreibung: 'Farbe des Steins' },
++    akzent: { typ: 'farbe', standard: '#a7b2cc', beschreibung: 'Farbe der Krater' },
++    leuchten: { typ: 'zahl', min: 0, max: 2, standard: 0.22, beschreibung: 'eigenes Leuchten des Steins' },
++    leuchtfarbe: { typ: 'farbe', beschreibung: 'Farbe des Leuchtens (Standard: bläulich, passend zum Stein)' },
++    schein: { typ: 'zahl', min: 0, max: 3, standard: 0.6, beschreibung: 'weicher Lichthof um den Würfel (0 = aus)' },
++    scheinfarbe: { typ: 'farbe', standard: '#8fb0ff', beschreibung: 'Farbe des Lichthofs' },
++    augenfarbe: { typ: 'farbe', standard: '#1c2340', beschreibung: 'Augen- und Mundfarbe' },
++    krater: { typ: 'bool', standard: true, beschreibung: 'eckige Krater' },
++    muetze: { typ: 'bool', standard: true, beschreibung: 'Schlafmütze mit Pelzrand, Sternen und Bommel' },
++    muetzenfarbe: { typ: 'farbe', standard: '#3a50b4', beschreibung: 'Farbe der Schlafmütze' },
++    fleck: { typ: 'bool', standard: true, beschreibung: 'rosa Juckfleck mit Kringeln in der Rückenmitte' },
++    stueck: { typ: 'bool', standard: true, beschreibung: 'Brocken Schornstein neben dem Juckfleck' },
++    stueck_seite: { typ: 'wahl', werte: ['links', 'rechts'], standard: 'links', beschreibung: 'Ecke des Brockens, von hinten gesehen' },
++    ziegel: { typ: 'farbe', standard: '#a8483a', beschreibung: 'Farbe des Brockens (wie der Schornstein)' },
++  },
++  masse: (a) => moebelMasse(HIMMEL.geometrie(a.groesse ?? 1, a)),
++  baue: (ctx, a) => baueMoebel(ctx, a, HIMMEL),
++});
++
++// ---------------------------------------------------------------- Blicke zur Seite (für alle Körper mit Gesicht)
++registriereAusdruck({ name: 'schaut_links', aliase: ['look_left'], beschreibung: 'Schaut deutlich nach links (vom Zuschauer aus), das ganze Gesicht wandert mit, Brauen leicht hoch, kleiner gerader Mund – sucht etwas.', werte: { blick_x: -1, seitenblick: -1, blick_y: -0.15, auge_groesse: 1.1, braue_hoehe: 0.35, braue_schief: 0.35, mund_breite: 0.6, mund_kurve: -0.05, wangen: 0.1 } });
++registriereAusdruck({ name: 'schaut_rechts', aliase: ['look_right'], beschreibung: 'Schaut deutlich nach rechts (vom Zuschauer aus), das ganze Gesicht wandert mit, Brauen leicht hoch, kleiner gerader Mund – sucht etwas.', werte: { blick_x: 1, seitenblick: 1, blick_y: -0.15, auge_groesse: 1.1, braue_hoehe: 0.35, braue_schief: -0.35, mund_breite: 0.6, mund_kurve: -0.05, wangen: 0.1 } });
+diff --git a/studio/anim/engine/figuren-extra/gesicht_extra.js b/studio/anim/engine/figuren-extra/gesicht_extra.js
+index dd56e16..870881a 100644
+--- a/studio/anim/engine/figuren-extra/gesicht_extra.js
++++ b/studio/anim/engine/figuren-extra/gesicht_extra.js
+@@ -79,7 +79,7 @@ export function zeichneZusatz(x, P) {
+   if (P.glitzer > 0.01 && ['oval', 'kreis'].includes(augenForm(P)) && P.auge_offen > 0.3) {
+     x.fillStyle = `rgba(255,255,255,${0.95 * P.glitzer})`;
+     for (const s of [-1, 1]) {
+-      const cx = 256 + s * AUGE_X + P.blick_x * 13, cy = AUGE_Y - P.blick_y * 11;
++      const cx = 256 + s * AUGE_X + P.blick_x * 13 + 36 * (P.seitenblick || 0), cy = AUGE_Y - P.blick_y * 11;
+       stern4(x, cx + 12 * P.auge_groesse, cy - 6 * P.auge_groesse, 15 * P.auge_groesse); x.fill();
+       x.beginPath(); x.arc(cx - 10 * P.auge_groesse, cy + 14 * P.auge_groesse, 5 * P.auge_groesse, 0, 7); x.fill();
+     }
+diff --git a/studio/anim/engine/figuren-extra/koerper_werkzeug.js b/studio/anim/engine/figuren-extra/koerper_werkzeug.js
+index 4705307..907fd42 100644
+--- a/studio/anim/engine/figuren-extra/koerper_werkzeug.js
++++ b/studio/anim/engine/figuren-extra/koerper_werkzeug.js
+@@ -119,6 +119,7 @@ export function masseObjekt(o) {
+     reichweite: o.reichweite ?? 0.4,
+     art: o.art,
+   };
++  if (o.ruecken) m.ruecken = o.ruecken;   // [Höhe, Abstand nach hinten] für das Ziel „figur.ruecken“
+   return m;
+ }
+ 
+diff --git a/studio/anim/engine/figuren-extra/moebel_tiere.js b/studio/anim/engine/figuren-extra/moebel_tiere.js
+index 87ae1b6..d0cc526 100644
+--- a/studio/anim/engine/figuren-extra/moebel_tiere.js
++++ b/studio/anim/engine/figuren-extra/moebel_tiere.js
+@@ -16,7 +16,7 @@ import { symbolGruppe, masseObjekt, anker, clamp, zahlAus } from './koerper_werk
+ const PI = Math.PI;
+ const SITZ_BEIN = PI / 2 - 0.06;
+ 
+-function moebelMasse(G) {
++export function moebelMasse(G) {
+   // Breite Möbel (Sofa, Toaster) passen sonst nicht ins Hochformat: die Kamera rahmt nach der Höhe
+   // (Höhe / 1.95 m = Bildgröße) – deshalb zählt die Breite mit.
+   const rahmen = Math.max(G.hoehe, G.b * 1.6);
+@@ -29,6 +29,7 @@ function moebelMasse(G) {
+     kopf_b: G.gb, kopf_h: G.gh, kopf_t: 0.1, hals: G.gy - G.gh / 2,
+     kopfMitte: G.gy, augen: G.gy + 0.04 * G.gh / 0.47, hoehe: rahmen, brust: G.hoehe * 0.55,
+     breite: G.b, schritt: Math.max(0.2, 0.28 * Math.sqrt(G.hoehe)), reichweite: 0.45,
++    ruecken: [G.ruecken ?? G.hoehe * 0.55, G.t / 2],
+   });
+ }
+ 
+@@ -36,7 +37,7 @@ function moebelMasse(G) {
+  * Gemeinsamer Bau. S.geometrie(g, a) → { b, t, hoehe, fuss, gb, gh, gy, gz, gneigung, hop, leine: [x,y,z] };
+  * S.baue(teile) baut das Möbel in teile.koerper und liefert { tuer?, toast?, schirm?, schwanz? }.
+  */
+-function baueMoebel(ctx, a, S) {
++export function baueMoebel(ctx, a, S) {
+   const THREE = ctx.THREE;
+   const g = a.groesse ?? 1;
+   const G = S.geometrie(g, a);
+@@ -73,6 +74,7 @@ function baueMoebel(ctx, a, S) {
+   A.hand_links = anker(THREE, koerper, [G.b / 2 + 0.02, G.hoehe * 0.55, G.t / 2 - 0.05]);
+   A.brust = anker(THREE, koerper, [0, G.hoehe * 0.55, G.t / 2]);
+   A.mitte = anker(THREE, koerper, [0, G.hoehe * 0.5, 0]);
++  A.ruecken = anker(THREE, koerper, [0, m.ruecken[0], -m.ruecken[1]]);
+   A.fuesse = anker(THREE, wurzel, [0, 0.03, 0]);
+   wurzel.userData.leinen_punkt = anker(THREE, koerper, G.leine || [0, G.hoehe * 0.4, G.t / 2]);
+   const sym = symbolGruppe(THREE, Math.max(0.7, m.kopfSkala));
+@@ -104,7 +106,7 @@ function baueMoebel(ctx, a, S) {
+       const hebL = clamp(clamp((Math.abs(p.arm_l[2]) - 0.7) / 1.4) + clamp((-p.arm_l[0] - 1.0) / 1.0));
+       heb = Math.max(hebR, hebL);
+       schwanzPose = p.schwanz || [0, 0, 0];
+-      if (teile.pose) teile.pose({ heb, hebR, hebL, hop: hopNorm, schwanz: schwanzPose, sitzen: s, liegen: q });
++      if (teile.pose) teile.pose({ heb, hebR, hebL, hop: hopNorm, schwanz: schwanzPose, sitzen: s, liegen: q, p });
+     },
+     setzeGesicht(P0, t) {
+       const P = gesicht.setze(P0, t);
+diff --git a/studio/anim/engine/gesicht.js b/studio/anim/engine/gesicht.js
+index d371232..a3ff5d9 100644
+--- a/studio/anim/engine/gesicht.js
++++ b/studio/anim/engine/gesicht.js
+@@ -15,6 +15,7 @@ export const GESICHT_STANDARD = {
+   glanz: 1,             // Lichtpunkte in den Augen 0..1
+   blick_x: 0,           // −1..1 Augen nach links/rechts (aus Sicht der Kamera)
+   blick_y: 0,           // −1..1 Augen nach unten/oben
++  seitenblick: 0,       // −1..1 ganzes Gesicht wandert zur Seite wie bei gedrehtem Kopf (Augen am weitesten, Mund am wenigsten)
+   braue_winkel: 0,      // −1 böse (\ /) .. +1 traurig (/ \)
+   braue_hoehe: 0,       // −1..1
+   braue_schief: 0,      // −1..1 eine Braue höher
+@@ -173,7 +174,7 @@ function zeichneAuge(x, stil, cx, cy, P, o, seite) {
+ 
+ function zeichneMund(x, form, P, o) {
+   const w = 118 * P.mund_breite;
+-  const cx = 256 + P.mund_schief * 22;
++  const cx = 256 + P.mund_schief * 22 + 20 * (P.seitenblick || 0);
+   const cy = MUND_Y;
+   const c = P.mund_kurve, op = P.mund_offen;
+   const dunkel = o.augenfarbe || '#2b1d14';
+@@ -244,9 +245,10 @@ export function zeichneGesicht(ctx, P, o = {}) {
+     }
+   }
+   // Brauen
++  const seit = P.seitenblick || 0;
+   const braue = o.braue_farbe || o.augenfarbe || '#2b1d14';
+   for (const s of [-1, 1]) {
+-    const bx = 256 + s * AUGE_X, by = BRAUE_Y - P.braue_hoehe * 24 - P.braue_schief * s * 13;
++    const bx = 256 + s * AUGE_X + 27 * seit, by = BRAUE_Y - P.braue_hoehe * 24 - P.braue_schief * s * 13;
+     const a = 0.48 * s * P.braue_winkel;
+     x.save(); x.translate(bx, by); x.rotate(a);
+     x.strokeStyle = braue; x.lineCap = 'round'; x.lineWidth = 15 * P.braue_dicke;
+@@ -255,7 +257,7 @@ export function zeichneGesicht(ctx, P, o = {}) {
+   }
+   // Augen (Formen ggf. überblenden)
+   for (const s of [-1, 1]) {
+-    const cx = 256 + s * AUGE_X;
++    const cx = 256 + s * AUGE_X + 36 * seit;
+     const zw = s > 0 ? P.zwinkern : 0;
+     const alle = [[P.augen, 1 - (P.augen_k || 0)]];
+     if (P.augen_b) alle.push([P.augen_b, P.augen_k]);
 diff --git a/studio/anim/engine/orte/013_garten_haus.js b/studio/anim/engine/orte/013_garten_haus.js
 index bd0aebb..d38ffd8 100644
 --- a/studio/anim/engine/orte/013_garten_haus.js
@@ -1673,10 +2273,10 @@ index 0000000..09f2140
 +  },
 +});
 diff --git a/studio/anim/engine/pruefen.js b/studio/anim/engine/pruefen.js
-index 1c13e93..c7a0826 100644
+index 1c13e93..523eaa7 100644
 --- a/studio/anim/engine/pruefen.js
 +++ b/studio/anim/engine/pruefen.js
-@@ -10,6 +10,7 @@ import { loeseAnker, hash32, zeitText } from './zeit.js';
+@@ -10,12 +10,13 @@ import { loeseAnker, hash32, zeitText } from './zeit.js';
  import { hex, HAUT } from './farben.js';
  import { zeileVon } from './json.js';
  import { kompiliereSzene } from './ablauf.js';
@@ -1684,6 +2284,13 @@ index 1c13e93..c7a0826 100644
  import { GRAD } from './pose.js';
  
  export const FORMAT = 'rryum-drehbuch/1';
+ export const STANDARD_NACHLAUF = 0.6;
+ export const MIN_EINSTELLUNG = 0.3;
+-export const TEILE = ['kopf', 'gesicht', 'augen', 'brust', 'hand_rechts', 'hand_links', 'fuesse', 'oben'];
++export const TEILE = ['kopf', 'gesicht', 'augen', 'brust', 'ruecken', 'hand_rechts', 'hand_links', 'fuesse', 'oben'];
+ const ID_MUSTER = '^[a-z][a-z0-9_]{0,23}$';
+ const ID_TEXT = 'IDs: Kleinbuchstaben a-z, Ziffern, _ (max. 24 Zeichen), beginnend mit einem Buchstaben – z. B. "mia", "opa_otto", "kuchen1".';
+ 
 @@ -118,8 +119,14 @@ const UEBERGANG = { typ: 'eins_von', text: '„uebergang“ muss ein Name ("weis
    { wenn: (w) => w && typeof w === 'object' && !Array.isArray(w), spec: { typ: 'objekt', pflicht: ['art'], wo: '„uebergang“', felder: { art: { typ: 'name', art: 'uebergaenge' }, dauer: { typ: 'dauer', max: 3 } } } },
  ] };
@@ -2239,6 +2846,162 @@ index 0000000..c082b04
 +  },
 +  animiere(g, t) { g.userData.weltallgesicht.grund(t); },
 +});
+diff --git a/studio/anim/engine/requisiten/076_mondspiele.js b/studio/anim/engine/requisiten/076_mondspiele.js
+new file mode 100644
+index 0000000..9b3e9a9
+--- /dev/null
++++ b/studio/anim/engine/requisiten/076_mondspiele.js
+@@ -0,0 +1,150 @@
++// Requisiten für Film 076 „I Challenged the Moon …“ (auch sonst nutzbar):
++//   schornstein – gemauerter Schornstein für jedes Dach: einzelne Ziegel mit hellen Fugen, Kappe und Tontopf; steht mit
++//                 „pos“ auf dem First, kann schief stehen („schief“ 0–1 = bis 8°, im Film kippen mit dem Effekt „oeffnen“)
++//                 und eine Lücke haben, in die genau der Brocken aus dem Mondrücken passt („luecke“)
++//   spielbrett  – Damebrett 6 × 6 mit Holzrahmen (0.6 m), liegt auf einem Tisch
++//   spielstein  – eckiger Spielstein (7 cm) mit Stufe, Silber oder Koralle; bewegen mit dem Effekt „bewegen“ + „bogen“
++//   besen       – Besen mit rotem Kopf, Borsten oben; steht gehalten neben dem Kopf und neigt sich nach vorn, wenn der Arm
++//                 nach vorn zeigt (Geste „schrubben“)
++
++import { registriereRequisit } from '../registry.js';
++import { hex, hellig } from '../farben.js';
++
++const FARBE = (standard, beschreibung) => ({ typ: 'farbe', standard, beschreibung });
++const ZAHL = (min, max, standard, beschreibung) => ({ typ: 'zahl', min, max, standard, beschreibung });
++const JA = (standard, beschreibung) => ({ typ: 'bool', standard, beschreibung });
++const GRAD = Math.PI / 180;
++
++/** Viele gleiche Klötze mit eigener Größe/Farbe als eine Gruppe: liste [{ p, s, dreh?, farbe }]. */
++function klotzSchar(ctx, liste, rund, opts = {}) {
++  const { THREE, bau } = ctx;
++  const geo = bau.kiste(1, 1, 1, '#ffffff', { rund }).geometry;
++  const im = new THREE.InstancedMesh(geo, bau.material('#ffffff', { rau: 0.85, ...opts }), Math.max(1, liste.length));
++  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), C = new THREE.Color();
++  liste.forEach((w, i) => {
++    Q.setFromEuler(E.set(...(w.dreh || [0, 0, 0])));
++    im.setMatrixAt(i, M.compose(new THREE.Vector3(...w.p), Q, new THREE.Vector3(...w.s)));
++    im.setColorAt(i, C.set(hex(w.farbe)));
++  });
++  im.castShadow = im.receiveShadow = true;
++  return im;
++}
++
++// ---------------------------------------------------------------- Schornstein
++const SEITEN = ['vorn', 'rechts', 'hinten', 'links'];
++registriereRequisit({
++  name: 'schornstein', aliase: ['kamin_dach', 'chimney', 'schlot'],
++  beschreibung: 'Gemauerter Schornstein fürs Dach: einzelne Ziegel mit hellen Fugen, Kappe und Tontopf; auf Wunsch schief und mit einer Lücke (genau so groß wie der Brocken im Mondrücken). Kippen im Film: Effekt „oeffnen“ (0 = gerade, 1 = 8° schief).',
++  groesse: 3.4, griff: 'beide',
++  parameter: {
++    farbe: FARBE('#a8483a', 'Ziegelfarbe (wie das Dach)'),
++    fuge: FARBE('#e4d8c6', 'Fugenfarbe'),
++    breite: ZAHL(0.3, 3, 0.8, 'Kantenlänge (m)'),
++    hoehe: ZAHL(0.5, 8, 3.4, 'Höhe ohne Kappe (m) – so weit nach unten bauen, dass er im Dach steckt'),
++    schief: ZAHL(0, 1, 0, 'wie schief er von Anfang an steht (1 = 8° zur eigenen rechten Seite)'),
++    luecke: JA(false, 'oben fehlen drei Ziegel'),
++    luecke_seite: { typ: 'wahl', werte: SEITEN, standard: 'vorn', beschreibung: 'Seite der Lücke' },
++    topf: JA(true, 'Tontopf oben'),
++  },
++  baue(ctx, o) {
++    const { THREE, bau } = ctx, g = new THREE.Group(), r = ctx.zufall;
++    const b = o.breite, h = o.hoehe, f = hex(o.farbe);
++    const reihen = Math.max(3, Math.round(h / 0.17)), rh = h / reihen, tief = 0.055, kern = b - 2 * tief + 0.016;
++    const lr = SEITEN.indexOf(o.luecke_seite), innen = o.luecke ? 0.10 : 0;
++    const kopf = new THREE.Group(); g.add(kopf);
++    const add = (m, x, y, z) => { m.position.set(x, y, z); kopf.add(m); return m; };
++    add(bau.kiste(kern, h, kern, o.fuge, { rau: 0.98 }), 0, h / 2, 0);
++    const L = [];
++    for (let i = 0; i < reihen; i++) {
++      const y = (i + 0.5) * rh, lang = Math.max(1, Math.round(b / 0.40));
++      for (let s = 0; s < 4; s++) {
++        const w = s * Math.PI / 2, c = Math.cos(w), n = Math.sin(w), versetzt = (i + s) % 2 === 1;
++        // Läuferverband: Reihen abwechselnd um einen halben Stein versetzt, die Ecken greifen ineinander
++        const von = -b / 2 + (versetzt ? tief : 0), bis = b / 2 - (versetzt ? 0 : tief), stein = b / lang;
++        const kanten = [von];
++        for (let q = versetzt ? 0.5 * stein : stein; q < b - 0.08; q += stein) { const x = -b / 2 + q; if (x > von + 0.09 && x < bis - 0.09) kanten.push(x); }
++        kanten.push(bis);
++        for (let j = 0; j < kanten.length - 1; j++) {
++          const x = (kanten[j] + kanten[j + 1]) / 2, bx = kanten[j + 1] - kanten[j] - 0.022;
++          if (o.luecke && s === lr && ((i === reihen - 4 && Math.abs(x) < b * 0.36) || (i === reihen - 5 && x > -b * 0.42 && x < b * 0.18))) continue;
++          const v = b / 2 - tief / 2 + 0.004 * (r() - 0.5);
++          L.push({ p: [c * x + n * v, y, -n * x + c * v], s: [bx, rh - 0.022, tief], dreh: [0, w, 0.012 * (r() - 0.5)], farbe: hellig(f, -0.10 + 0.24 * r()) });
++        }
++      }
++    }
++    kopf.add(klotzSchar(ctx, L, 0.10, { rau: 0.9 }));
++    if (innen) { // dunkles Loch hinter der Lücke
++      const w = lr * Math.PI / 2, l = bau.kiste(b * 0.56, rh * 1.7, 0.02, '#4a2a26', { rund: 0.008, rau: 1 });
++      l.rotation.y = w; add(l, Math.sin(w) * (b / 2 - tief + 0.004), (reihen - 4) * rh, Math.cos(w) * (b / 2 - tief + 0.004));
++    }
++    add(bau.kiste(b * 1.10, 0.07, b * 1.10, hellig(f, -0.12), { rund: 0.02, rau: 0.9 }), 0, h + 0.02, 0);
++    add(bau.kiste(b * 1.24, 0.12, b * 1.24, '#efe7da', { rund: 0.035, rau: 0.9 }), 0, h + 0.11, 0);
++    if (o.topf) { add(bau.kiste(b * 0.60, 0.26, b * 0.60, '#c46a48', { rund: 0.05, rau: 0.85 }), 0, h + 0.29, 0); add(bau.kiste(b * 0.70, 0.07, b * 0.70, '#d57c58', { rund: 0.03, rau: 0.85 }), 0, h + 0.42, 0); add(bau.kiste(b * 0.42, 0.02, b * 0.42, '#2a1a18', { rau: 1 }), 0, h + 0.455, 0); }
++    // schief: dreht sich um die Mitte der Unterseite; „oeffnen“ (0…1) kippt ihn im Film
++    const kipp = (k) => { kopf.rotation.z = -8 * GRAD * k; };
++    kipp(o.schief || 0);
++    g.userData.oeffnen = kipp; g.userData.offen_jetzt = o.schief || 0;
++    return g;
++  },
++});
++
++// ---------------------------------------------------------------- Spielbrett und Spielstein
++registriereRequisit({
++  name: 'spielbrett', aliase: ['damebrett', 'game_board', 'checkers_board'],
++  beschreibung: 'Damebrett 6 × 6 mit dickem Holzrahmen und Messingecken (0.6 m breit), liegt auf dem Tisch. Oberkante 4 cm über der Unterseite; Feldmitten im Abstand von 8.8 cm (x und z = ±0.044, ±0.132, ±0.22).',
++  groesse: 0.56, griff: 'beide',
++  parameter: { farbe: FARBE('#f4e9cf', 'helle Felder'), farbe2: FARBE('#33508f', 'dunkle Felder'), rand: FARBE('#7a4a2a', 'Holzrahmen') },
++  baue(ctx, o) {
++    const { THREE, bau } = ctx, g = new THREE.Group(), n = 6, f = 0.088, r = ctx.zufall;
++    const add = (m, x, y, z) => { m.position.set(x, y, z); g.add(m); return m; };
++    add(bau.kiste(0.60, 0.028, 0.60, o.rand, { rund: 0.010, rau: 0.6 }), 0, 0.014, 0);
++    const L = [];
++    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) L.push({ p: [(i - 2.5) * f, 0.032, (j - 2.5) * f], s: [f - 0.003, 0.014, f - 0.003], farbe: hellig(hex((i + j) % 2 ? o.farbe2 : o.farbe), 0.05 * (r() - 0.5)) });
++    g.add(klotzSchar(ctx, L, 0.06, { rau: 0.55 }));
++    for (const s of [-1, 1]) {
++      add(bau.kiste(0.60, 0.024, 0.034, hellig(hex(o.rand), 0.06), { rund: 0.009, rau: 0.55 }), 0, 0.034, s * 0.283);
++      add(bau.kiste(0.034, 0.024, 0.60, hellig(hex(o.rand), 0.06), { rund: 0.009, rau: 0.55 }), s * 0.283, 0.034, 0);
++      for (const z of [-1, 1]) add(bau.kiste(0.046, 0.028, 0.046, '#e2b84a', { rund: 0.009, rau: 0.35, metall: 0.55 }), s * 0.281, 0.036, z * 0.281);
++    }
++    return g;
++  },
++});
++
++registriereRequisit({
++  name: 'spielstein', aliase: ['damestein', 'game_piece', 'checker'],
++  beschreibung: 'Eckiger Spielstein (7 cm) mit Stufe für das Spielbrett (steht mit y = 0.04 über der Brett-Unterseite), z. B. Silber "#e6ecf8" oder Koralle "#ff6a3d"; als Dame doppelt so hoch.',
++  groesse: 0.07, griff: 'hand',
++  parameter: { farbe: FARBE('#e6ecf8'), leuchten: ZAHL(0, 2, 0.05, 'eigenes Leuchten'), dame: JA(false, 'zwei Steine übereinander') },
++  baue(ctx, o) {
++    const { THREE, bau } = ctx, g = new THREE.Group(), f = hex(o.farbe);
++    const m = { rau: 0.35, metall: 0.12, leuchten: o.leuchten, leucht_farbe: f };
++    for (let e = 0; e < (o.dame ? 2 : 1); e++) {
++      const y = e * 0.030;
++      const a = bau.kiste(0.070, 0.022, 0.070, f, { rund: 0.007, ...m }); a.position.y = y + 0.011; g.add(a);
++      const c = bau.kiste(0.052, 0.012, 0.052, hellig(f, -0.10), { rund: 0.005, ...m }); c.position.y = y + 0.023; g.add(c);
++      const d = bau.kiste(0.030, 0.010, 0.030, hellig(f, 0.10), { rund: 0.004, ...m }); d.position.y = y + 0.028; d.rotation.y = Math.PI / 4; g.add(d);
++    }
++    return g;
++  },
++});
++
++// ---------------------------------------------------------------- Besen
++registriereRequisit({
++  name: 'besen', aliase: ['broom', 'schrubber', 'hexenbesen'],
++  beschreibung: 'Besen (1.45 m) mit rotem Kopf, Borsten oben. In der hängenden Hand steht er senkrecht neben dem Kopf (Gesicht frei), zeigt der Arm nach vorn, neigt er sich mit nach vorn (Geste „schrubben“).',
++  groesse: 1.5, griff: 'hand', halte_versatz: [0, 0.06, 0.05], halte_aussen: 0.12,
++  parameter: { farbe: FARBE('#f0cf73', 'Borsten'), kopf: FARBE('#d9402f', 'Besenkopf'), stiel: FARBE('#b9834f', 'Stiel'), neigen: ZAHL(0, 1, 0.45, 'wie stark er dem Arm folgt (0 = bleibt senkrecht)') },
++  baue(ctx, o) {
++    const { THREE, bau } = ctx, g = new THREE.Group(), r = ctx.zufall, f = hex(o.farbe);
++    const add = (m, x, y, z) => { m.position.set(x, y, z); g.add(m); return m; };
++    add(bau.zylinder(0.019, 0.019, 1.18, o.stiel, { segmente: 10, rau: 0.7 }), 0, 0.59, 0);
++    add(bau.zylinder(0.022, 0.022, 0.05, o.kopf, { segmente: 10, rau: 0.6 }), 0, 0.02, 0);
++    add(bau.kiste(0.075, 0.10, 0.075, hellig(hex(o.kopf), -0.14), { rund: 0.018, rau: 0.6 }), 0, 1.165, 0);
++    add(bau.kiste(0.40, 0.075, 0.135, o.kopf, { rund: 0.026, rau: 0.55 }), 0, 1.235, 0);
++    const L = [];
++    for (let i = 0; i < 9; i++) for (let j = 0; j < 2; j++) { const x = -0.17 + i * 0.0425, hh = 0.165 + 0.018 * r(); L.push({ p: [x * 1.035, 1.262 + hh / 2, (j - 0.5) * 0.060], s: [0.043, hh, 0.054], dreh: [(j - 0.5) * 0.14, 0, -x * 0.28], farbe: hellig(f, -0.14 + 0.24 * r()) }); }
++    g.add(klotzSchar(ctx, L, 0.14, { rau: 0.95 }));
++    g.userData.folgt_hand = o.neigen;
++    return g;
++  },
++});
 diff --git a/studio/anim/engine/zeitlupe.js b/studio/anim/engine/zeitlupe.js
 new file mode 100644
 index 0000000..87f9660
@@ -2460,9 +3223,18 @@ index 0000000..877aa0f
 +  } finally { await n.zu(); await l.zu(); }
 +});
 diff --git a/studio/anim/toene.cjs b/studio/anim/toene.cjs
-index 390b273..da9c5d3 100644
+index 390b273..93b8ef9 100644
 --- a/studio/anim/toene.cjs
 +++ b/studio/anim/toene.cjs
+@@ -67,7 +67,7 @@ const GERAEUSCHE = ['wusch', 'wusch_lang', 'pling', 'muenze', 'glitzer', 'schimm
+   'plopp', 'blasen', 'platsch', 'tropfen', 'klirr', 'kaelte', 'rauch', 'wind', 'noten', 'feuerwerk', 'regenbogen',
+   'boing', 'fallen', 'plumps', 'knall', 'donner', 'aufladen', 'schockwelle', 'strahl', 'stein', 'schweben', 'tuer',
+   'tada', 'hui', 'wackeln', 'herz', 'zisch', 'papier', 'ticken', 'uhrschlag', 'gackern', 'scheppern', 'trippeln',
+-  'schnauben'];
++  'schnauben', 'kratzen', 'schnurren', 'bellen'];
+ const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich'];
+ const STIMMUNGEN = ['froehlich', 'gemuetlich', 'spannend', 'geheimnisvoll', 'weltraum', 'festlich', 'kampf'];
+ const ZEITEN_MOMENT = /^(start|ende|mitte|abheben|aufsetzen|aufprall|blende_start|(anteil|plus):\d+(\.\d+)?|param:[a-z][a-z0-9_]*)$/;
 @@ -312,6 +312,11 @@ function sammle(plan, db, Z, ablauf, mod) {
      if (!regel.teppich || !(bis > von)) return;
      teppiche.push({ von, bis, g: regel.teppich, staerke: staerkeVon(regel, werte), quelle, mindestens: regel.mindestens || 0 });

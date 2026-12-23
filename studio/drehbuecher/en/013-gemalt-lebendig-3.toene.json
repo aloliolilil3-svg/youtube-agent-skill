@@ -1,0 +1,146 @@
+{
+  "notiz": "Teil 3 (Finale): Funkeln, wenn hinter dem Schilf gezeichnet wird; wackliges Boing, wenn der fremde Buddy Finns Ärmel packt; Ticken genau mit dem Zähler „Three… two… one!“ (Tick 00:03, Tack in der Wortlücke, Tick 00:01, Tack 00:00 in der Pause), Plopp und Glitzer, wenn er in Würfel zerplatzt; Blitz in die Erinnerung ans Riesenhuhn und Gackern in der Pause; ein helles Pling für den echten Buddy (Pause nach „Buddy!“), Herz-Blubb in den Armen; weicher Schimmer in die Rückblicke (Weißblenden), Papierrascheln beim Umblättern, Pling für Finns Glühbirne bei der Wendung; Comic-Rennen und Gackern, als das Riesenhuhn vor Buddy flieht; Plopp, wenn ein krakeliger Buddy aus dem Block springt, Trippeln, wenn er losflitzt; am Steg Ticken (00:01), Plopp genau auf „vanish“, Glitzer für die aufsteigenden Würfelchen, Herz-Blubb, als Buddy den Jungen abschleckt. Bellen gibt es in unserer Geräusch-Bibliothek nicht – darum keins. Alles Automatische aus, nur diese Liste. Keine Musik (X1).",
+  "aus": [
+    "effekt:*",
+    "aktion:*",
+    "uebergang:*",
+    "ortswechsel:*",
+    "kamera:*",
+    "schnitt:luecke@*"
+  ],
+  "dazu": [
+    {
+      "zeit": "S01~drawing-0.08",
+      "geraeusch": "glitzer",
+      "staerke": 0.5,
+      "notiz": "Schnitt zum Schilf: dort sprühen goldene Funken – jemand zeichnet"
+    },
+    {
+      "zeit": "S01.ende+0.05",
+      "geraeusch": "wackeln",
+      "staerke": 0.4,
+      "notiz": "der fremde Buddy hat Finns Ärmel gepackt und zerrt (Sprechpause nach „dog!“)"
+    },
+    {
+      "zeit": "S03-0.06",
+      "geraeusch": "ticken",
+      "staerke": 0.75,
+      "notiz": "Tick = 00:03 (Schnitt), Tack in der Wortlücke vor „two“"
+    },
+    {
+      "zeit": "S03~one-0.12",
+      "geraeusch": "ticken",
+      "staerke": 0.75,
+      "notiz": "Tick = 00:01 auf „one“, Tack = 00:00 in der Pause danach"
+    },
+    {
+      "zeit": "S03.ende+0.24",
+      "geraeusch": "plopp",
+      "staerke": 0.75,
+      "notiz": "00:00 – der fremde Buddy zerplatzt vor dem Schilf (Sprechpause)"
+    },
+    {
+      "zeit": "S03.ende+0.27",
+      "geraeusch": "glitzer",
+      "staerke": 0.45,
+      "notiz": "bunte Würfel stieben"
+    },
+    {
+      "zeit": "S04~that-0.05",
+      "geraeusch": "blitz_zing",
+      "staerke": 0.45,
+      "notiz": "Weißblitz in die Erinnerung ans Riesenhuhn (Teil 1)"
+    },
+    {
+      "zeit": "S04.ende-0.05",
+      "geraeusch": "gackern",
+      "staerke": 0.6,
+      "notiz": "das Riesenhuhn gackert – in der Pause nach „chicken“"
+    },
+    {
+      "zeit": "S05.ende+0.02",
+      "geraeusch": "pling",
+      "staerke": 0.4,
+      "notiz": "der echte Buddy – kein Zähler über dem Kopf (Pause nach „Buddy!“)"
+    },
+    {
+      "zeit": "S06~into+0.06",
+      "geraeusch": "herz",
+      "staerke": 0.5,
+      "notiz": "Buddy landet in Finns Armen"
+    },
+    {
+      "zeit": "S08-0.35",
+      "geraeusch": "schimmer",
+      "staerke": 0.45,
+      "notiz": "Weißblende in den Rückblick: die krakeligen Hunde aus Teil 2 (Halsband und Marke leuchten)"
+    },
+    {
+      "zeit": "S09-0.02",
+      "geraeusch": "papier",
+      "staerke": 0.45,
+      "notiz": "der Junge blättert um"
+    },
+    {
+      "zeit": "S09~Buddy+0.02",
+      "geraeusch": "pling",
+      "staerke": 0.4,
+      "notiz": "Wendung: Finns Glühbirne geht an"
+    },
+    {
+      "zeit": "S10-0.33",
+      "geraeusch": "schimmer",
+      "staerke": 0.4,
+      "notiz": "Weißblende in den Rückblick: Buddy rettet den Jungen (Pause nach „Buddy!“)"
+    },
+    {
+      "zeit": "S10~chicken+0.05",
+      "geraeusch": "trippeln",
+      "staerke": 0.55,
+      "notiz": "das Riesenhuhn flieht vor dem kleinen Welpen"
+    },
+    {
+      "zeit": "S10.ende-0.02",
+      "geraeusch": "gackern",
+      "staerke": 0.65,
+      "notiz": "panisches Gackern in der Pause"
+    },
+    {
+      "zeit": "S11~drew+0.2",
+      "geraeusch": "plopp",
+      "staerke": 0.6,
+      "notiz": "ein krakeliger Buddy ploppt aus dem Block"
+    },
+    {
+      "zeit": "S11~me",
+      "geraeusch": "trippeln",
+      "staerke": 0.5,
+      "notiz": "er flitzt los, um Finn zu finden (läuft in die Pause aus)"
+    },
+    {
+      "zeit": "S12-0.12",
+      "geraeusch": "ticken",
+      "staerke": 0.6,
+      "notiz": "der Zähler der letzten Zeichnung: 00:01 (Tick in der Pause)"
+    },
+    {
+      "zeit": "S12~vanish",
+      "geraeusch": "plopp",
+      "staerke": 0.7,
+      "notiz": "genau auf „vanish“ zerplatzt die letzte Zeichnung"
+    },
+    {
+      "zeit": "S12.ende+0.03",
+      "geraeusch": "glitzer",
+      "staerke": 0.45,
+      "notiz": "die bunten Würfelchen steigen wie Glühwürmchen auf (Pause vor „Buddies don't.“)"
+    },
+    {
+      "zeit": "S13~Buddies+0.12",
+      "geraeusch": "herz",
+      "staerke": 0.45,
+      "notiz": "Buddy schleckt dem Jungen die Wange"
+    }
+  ],
+  "musik": "aus"
+}
