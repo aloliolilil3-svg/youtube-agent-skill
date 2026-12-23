@@ -414,8 +414,215 @@
  },
  "szenen": [
   {
-   "id": "markt",
+   "id": "knall0",
    "von": 0,
+   "ort": {
+    "name": "marktplatz",
+    "uhrzeit": "0:00",
+    "wolken": false,
+    "tauben": false,
+    "wimpel": false,
+    "marktstaende": false
+   },
+   "licht": "goldriss",
+   "figuren": {
+    "theo": {
+     "pos": [
+      0.0,
+      0,
+      3.5
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "himmelsriss",
+     "pos": [
+      9,
+      25,
+      -62
+     ],
+     "offen": 1,
+     "laenge": 62,
+     "breite": 12
+    },
+    {
+     "id": "ha",
+     "typ": "muenzhand",
+     "pos": [
+      0.15,
+      6.2,
+      3.0
+     ],
+     "masse": 1.7,
+     "lage": "schlag",
+     "arm": 8,
+     "arm_neigung": 38
+    },
+    {
+     "id": "zm",
+     "typ": "kopfzahl",
+     "an": "theo.kopf",
+     "text": "−1",
+     "farbe": "#ff3a3a",
+     "farbe2": "#ff3a3a",
+     "hoehe": 0.44,
+     "ueber": 0.3,
+     "pochen": 0.5
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "rathaus_schild",
+     "text": "TOWN HALL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "theo",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 0.8,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "theo",
+     "was": "abschirmen",
+     "von": 0.82,
+     "dauer": 1.05,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ha",
+     "von": 0,
+     "dauer": 0.8,
+     "nach": [
+      0.1,
+      2.6,
+      3.0
+     ],
+     "ausrichten": false,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.82,
+     "farbe": "#ffd98a",
+     "innen": 0.62,
+     "deckkraft": 0.5
+    },
+    {
+     "typ": "lichtblitz",
+     "von": 0.8,
+     "dauer": 0.3,
+     "pos": [
+      0.1,
+      2.5,
+      3.6
+     ],
+     "farbe": "#ffc24a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0.8,
+     "dauer": 0.8,
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "farbe": "#ffd98a",
+     "staub": "#5a628a",
+     "radius": 6,
+     "staerke": 0.5
+    },
+    {
+     "typ": "anime_risse",
+     "von": 0.82,
+     "dauer": 0.95,
+     "pos": [
+      0,
+      0.03,
+      3.3
+     ],
+     "farbe": "#ffb02e",
+     "radius": 3.2
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": 0.82,
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0.2,
+      3.6
+     ],
+     "anzahl": 60,
+     "farben": [
+      "#8a7a66",
+      "#6b6070",
+      "#a4937a"
+     ],
+     "staerke": 1.5,
+     "blitz": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.75,
+       0.55,
+       9.6
+      ],
+      "blick": [
+       0.1,
+       2.9,
+       3.2
+      ],
+      "pos_ende": [
+       0.5,
+       0.7,
+       7.9
+      ],
+      "blick_ende": [
+       0.05,
+       2.0,
+       3.3
+      ],
+      "fov": 52
+     }
+    },
+    {
+     "von": 0.88,
+     "kamera": {
+      "pos": [
+       -0.75,
+       0.95,
+       7.3
+      ],
+      "blick": [
+       0.02,
+       1.95,
+       3.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "markt",
+   "von": "S02-0.12",
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "3:00"
@@ -477,7 +684,8 @@
      "farbe": "#ffd24a",
      "farbe2": "#ffd24a",
      "hoehe": 0.4,
-     "ueber": 0.62
+     "ueber": 0.62,
+     "von": "S02~number-0.05"
     },
     {
      "id": "z2",
@@ -487,7 +695,8 @@
      "farbe": "#ffd24a",
      "farbe2": "#ffd24a",
      "hoehe": 0.36,
-     "ueber": 0.62
+     "ueber": 0.62,
+     "von": "S02~number+0.05"
     },
     {
      "id": "z3",
@@ -498,18 +707,7 @@
      "farbe2": "#ffd24a",
      "hoehe": 0.3,
      "ueber": 0.62,
-     "bis": "S01~number-0.1"
-    },
-    {
-     "id": "z4",
-     "typ": "kopfzahl",
-     "an": "frau2.kopf",
-     "text": "1,250",
-     "farbe": "#ffd24a",
-     "farbe2": "#ffd24a",
-     "hoehe": 0.36,
-     "ueber": 0.62,
-     "von": "S01~number-0.1"
+     "von": "S02~number+0.12"
     },
     {
      "id": "z5",
@@ -519,7 +717,8 @@
      "farbe": "#ffd24a",
      "farbe2": "#ffd24a",
      "hoehe": 0.3,
-     "ueber": 0.62
+     "ueber": 0.62,
+     "von": "S02~number+0.24"
     }
    ],
    "texte": [
@@ -532,24 +731,24 @@
     {
      "wer": "kid2",
      "was": "winken",
-     "von": 0.1,
-     "dauer": 1.6
+     "von": "S02-0.1",
+     "dauer": 1.0
     },
     {
      "wer": "frau2",
      "was": "tanzen",
-     "von": 0,
-     "dauer": 3.0
+     "von": "S02-0.1",
+     "dauer": 1.0
     },
     {
      "wer": "mann1",
      "was": "gehen_zu",
-     "von": 0,
-     "dauer": 3.0,
+     "von": "S02-0.1",
+     "dauer": 1.0,
      "ziel": [
       1.0,
       0,
-      3.4
+      3.0
      ]
     }
    ],
@@ -558,58 +757,32 @@
      "kamera": {
       "pos": [
        0.5,
-       0.75,
-       9.4
+       0.85,
+       8.9
       ],
       "blick": [
        0,
-       1.7,
+       1.8,
        3
       ],
       "pos_ende": [
        0.2,
-       0.95,
-       8.0
+       1.0,
+       7.6
       ],
       "blick_ende": [
        0,
-       1.95,
+       2.0,
        3
       ],
       "fov": 50
-     }
-    },
-    {
-     "von": "S01~number-0.1",
-     "kamera": {
-      "pos": [
-       -1.3,
-       2.9,
-       5.6
-      ],
-      "blick": [
-       -0.6,
-       2.25,
-       2.4
-      ],
-      "pos_ende": [
-       0.9,
-       2.75,
-       5.2
-      ],
-      "blick_ende": [
-       0.5,
-       2.2,
-       2.2
-      ],
-      "fov": 46
      }
     }
    ]
   },
   {
    "id": "auto",
-   "von": "S02-0.12",
+   "von": "S02~how-0.12",
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "3:00"
@@ -681,20 +854,48 @@
     {
      "wer": "frau1",
      "was": "haende_hoch",
-     "von": "S02-0.12",
+     "von": "S02~how-0.12",
      "dauer": 3
     },
     {
      "wer": "kid3",
      "was": "klatschen",
      "von": "S02~strong",
-     "dauer": 1.2
+     "dauer": 1.1
     },
     {
      "wer": "kid2",
      "was": "jubeln",
      "von": "S02~strong",
-     "dauer": 1.2
+     "dauer": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "au",
+     "von": "S02~strong",
+     "dauer": 0.5,
+     "nach": [
+      0,
+      2.3,
+      2.6
+     ],
+     "ausrichten": false,
+     "verlauf": "sanft"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "au",
+     "von": "S02~strong+0.52",
+     "dauer": 0.4,
+     "nach": [
+      0,
+      2.02,
+      2.6
+     ],
+     "ausrichten": false,
+     "verlauf": "sanft"
     }
    ],
    "einstellungen": [
@@ -745,7 +946,7 @@
      "farbe2": "#ff3a3a",
      "hoehe": 0.5,
      "ueber": 0.62,
-     "von": "S03~minus",
+     "von": "S03~below",
      "pochen": 0.5
     }
    ],
@@ -760,24 +961,24 @@
      "wer": "theo",
      "was": "anime_siegerpose",
      "von": "S03-0.1",
-     "dauer": 0.9
+     "dauer": 0.95
     },
     {
      "wer": "theo",
      "ausdruck": "peinlich",
-     "von": "S03~minus+0.12"
+     "von": "S03~below+0.1"
     },
     {
      "wer": "theo",
      "was": "kopf_kratzen",
-     "von": "S03~one",
-     "dauer": 1.6
+     "von": "S03~zero-0.05",
+     "dauer": 1.0
     }
    ],
    "effekte": [
     {
      "typ": "rauch",
-     "von": "S03~minus",
+     "von": "S03~below",
      "dauer": 0.8,
      "pos": [
       0,
@@ -806,7 +1007,7 @@
      }
     },
     {
-     "von": "S03~one+0.1",
+     "von": "S03~below+0.05",
      "kamera": {
       "pos": [
        -0.35,
@@ -1098,7 +1299,7 @@
      "ueber": 0.8,
      "von_zahl": 0,
      "bis_zahl": 9999,
-     "start": 10.201,
+     "start": 10.068,
      "dauer": 1.5
     }
    ],
@@ -1424,7 +1625,7 @@
      "stil": "label",
      "text": "ROUND 1",
      "von": "S07-0.05",
-     "bis": 17.38,
+     "bis": 17.25,
      "bild_y": 0.14,
      "farbe": "#ffd24a"
     }
@@ -2076,7 +2277,7 @@
     {
      "typ": "herzen",
      "von": "S10~sweetheart",
-     "dauer": 0.78,
+     "dauer": 0.77,
      "pos": [
       6.0,
       1.7,
@@ -2300,7 +2501,7 @@
      "farbe2": "#ff3a3a",
      "hoehe": 0.34,
      "ueber": 0.4,
-     "start": 32.293,
+     "start": 32.16,
      "dauer": 0.25,
      "pochen": 0.8
     }
@@ -3885,7 +4086,7 @@
      "schrift": "840",
      "kreiseln": 11,
      "faellt": true,
-     "start": 50.78,
+     "start": 50.647,
      "dauer": 1.5
     }
    ],
@@ -5211,7 +5412,7 @@
      "ueber": 0.8,
      "von_zahl": 9999,
      "bis_zahl": 31500,
-     "start": 68.976,
+     "start": 68.84299999999999,
      "dauer": 2.378,
      "pochen": 0.6
     }
@@ -5408,7 +5609,7 @@
      "ueber": 0.75,
      "von_zahl": 31500,
      "bis_zahl": 99999,
-     "start": 71.604,
+     "start": 71.471,
      "dauer": 1.4,
      "pochen": 1
     }
@@ -5657,7 +5858,7 @@
      "schrift": "TITUS",
      "kreiseln": 15,
      "faellt": true,
-     "start": 75.303,
+     "start": 75.17,
      "dauer": 2.3
     }
    ],
@@ -6040,7 +6241,7 @@
     {
      "wer": "theo",
      "was": "drehen",
-     "von": 84.14500000000001,
+     "von": 84.012,
      "dauer": 0.16,
      "richtung": 0
     },
@@ -6661,7 +6862,7 @@
      "farbe2": "#7dff8a",
      "hoehe": 0.46,
      "ueber": 0.62,
-     "start": 95.007,
+     "start": 94.874,
      "dauer": 0.5
     }
    ],
@@ -6905,7 +7106,7 @@
   },
   {
    "id": "k1",
-   "von": 99.422,
+   "von": 99.289,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -6951,7 +7152,7 @@
     {
      "wer": "theo",
      "was": "springen",
-     "von": 99.642,
+     "von": 99.509,
      "dauer": 0.55,
      "hoehe": 1.1,
      "ziel": [
@@ -6963,7 +7164,7 @@
     {
      "wer": "theo",
      "was": "gebeugt",
-     "von": 100.202,
+     "von": 100.069,
      "dauer": 0.4,
      "tiefe": 0.8,
      "ausdruck": "entschlossen"
@@ -6973,7 +7174,7 @@
     {
      "typ": "bewegen",
      "requisit": "ha",
-     "von": 99.422,
+     "von": 99.289,
      "dauer": 0.52,
      "nach": [
       0.0,
@@ -6985,7 +7186,7 @@
     },
     {
      "typ": "anime_druckwelle",
-     "von": 99.942,
+     "von": 99.809,
      "dauer": 0.58,
      "pos": [
       0,
@@ -6999,7 +7200,7 @@
     },
     {
      "typ": "anime_risse",
-     "von": 99.942,
+     "von": 99.809,
      "dauer": 0.58,
      "pos": [
       0,
@@ -7011,7 +7212,7 @@
     },
     {
      "typ": "wuerfel_zerfall",
-     "von": 99.942,
+     "von": 99.809,
      "dauer": 0.58,
      "pos": [
       0,
@@ -7049,7 +7250,7 @@
   },
   {
    "id": "k2",
-   "von": 100.542,
+   "von": 100.409,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -7089,7 +7290,7 @@
     {
      "wer": "theo",
      "was": "rennen_zu",
-     "von": 100.542,
+     "von": 100.409,
      "dauer": 1.1,
      "ziel": [
       0.0,
@@ -7102,7 +7303,7 @@
    "effekte": [
     {
      "typ": "anime_tempolinien",
-     "von": 100.542,
+     "von": 100.409,
      "dauer": 0.98,
      "farbe": "#bfe9ff",
      "innen": 0.6,
@@ -7110,7 +7311,7 @@
     },
     {
      "typ": "muenzsturm",
-     "von": 100.542,
+     "von": 100.409,
      "dauer": 0.98,
      "pos": [
       0,
@@ -7159,7 +7360,7 @@
   },
   {
    "id": "k3",
-   "von": 101.542,
+   "von": 101.409,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -7190,7 +7391,7 @@
     {
      "wer": "theo",
      "was": "zurueckrutschen",
-     "von": 101.542,
+     "von": 101.409,
      "dauer": 0.6,
      "ziel": [
       0.2,
@@ -7202,7 +7403,7 @@
     {
      "wer": "theo",
      "was": "abschirmen",
-     "von": 102.16199999999999,
+     "von": 102.029,
      "dauer": 0.8,
      "ausdruck": "angst"
     }
@@ -7210,7 +7411,7 @@
    "effekte": [
     {
      "typ": "muenzsturm",
-     "von": 101.542,
+     "von": 101.409,
      "dauer": 0.98,
      "pos": [
       0,
@@ -7230,7 +7431,7 @@
     },
     {
      "typ": "wuerfel_zerfall",
-     "von": 101.972,
+     "von": 101.839,
      "dauer": 0.55,
      "pos": [
       0,
@@ -7248,7 +7449,7 @@
     },
     {
      "typ": "platsch",
-     "von": 102.02199999999999,
+     "von": 101.889,
      "dauer": 0.5,
      "pos": [
       0,
@@ -7279,7 +7480,7 @@
   },
   {
    "id": "k4",
-   "von": 102.542,
+   "von": 102.409,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -7316,19 +7517,19 @@
     {
      "wer": "oma",
      "was": "trinken",
-     "von": 102.542,
+     "von": 102.409,
      "dauer": 1.4
     },
     {
      "wer": "oma",
      "ausdruck": "lecker",
-     "von": 103.322
+     "von": 103.18900000000001
     }
    ],
    "effekte": [
     {
      "typ": "muenzsturm",
-     "von": 102.542,
+     "von": 102.409,
      "dauer": 1.28,
      "pos": [
       -6.4,
@@ -7351,8 +7552,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "UNBOTHERED.",
-     "von": 102.872,
-     "bis": 103.80199999999999,
+     "von": 102.739,
+     "bis": 103.669,
      "bild_y": 0.72,
      "farbe": "#ffffff"
     }
@@ -7378,7 +7579,7 @@
   },
   {
    "id": "k5",
-   "von": 103.842,
+   "von": 103.709,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -7432,13 +7633,13 @@
     {
      "wer": "gross",
      "was": "anime_stampfen",
-     "von": 103.842,
+     "von": 103.709,
      "dauer": 0.7
     },
     {
      "wer": "theo",
      "was": "weggeschleudert",
-     "von": 104.282,
+     "von": 104.149,
      "dauer": 1.0,
      "ziel": [
       -0.7,
@@ -7454,7 +7655,7 @@
    "effekte": [
     {
      "typ": "anime_druckwelle",
-     "von": 104.262,
+     "von": 104.129,
      "dauer": 0.64,
      "pos": [
       0,
@@ -7468,7 +7669,7 @@
     },
     {
      "typ": "wuerfel_zerfall",
-     "von": 104.262,
+     "von": 104.129,
      "dauer": 0.64,
      "pos": [
       0.3,
@@ -7488,8 +7689,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "IT GREW.",
-     "von": 103.872,
-     "bis": 104.422,
+     "von": 103.739,
+     "bis": 104.289,
      "bild_y": 0.14,
      "farbe": "#ff5a4a"
     }
@@ -7515,7 +7716,7 @@
   },
   {
    "id": "k6",
-   "von": 104.922,
+   "von": 104.789,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -7596,7 +7797,7 @@
     {
      "wer": "theo",
      "was": "springen",
-     "von": 105.042,
+     "von": 104.909,
      "dauer": 0.5,
      "hoehe": 0.9,
      "ziel": [
@@ -7608,7 +7809,7 @@
     {
      "wer": "theo",
      "was": "springen",
-     "von": 105.622,
+     "von": 105.489,
      "dauer": 0.5,
      "hoehe": 1.0,
      "ziel": [
@@ -7621,7 +7822,7 @@
    "effekte": [
     {
      "typ": "goldstaub",
-     "von": 104.922,
+     "von": 104.789,
      "dauer": 1.23,
      "pos": [
       0,
@@ -7633,7 +7834,7 @@
     },
     {
      "typ": "anime_tempolinien",
-     "von": 105.02199999999999,
+     "von": 104.889,
      "dauer": 1.0,
      "farbe": "#ffe9b8",
      "innen": 0.65,
@@ -7670,7 +7871,7 @@
   },
   {
    "id": "k7",
-   "von": 106.172,
+   "von": 106.039,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -7724,7 +7925,7 @@
     {
      "wer": "gross",
      "was": "zeigen",
-     "von": 106.172,
+     "von": 106.039,
      "dauer": 1.8,
      "ziel": [
       20,
@@ -7736,7 +7937,7 @@
     {
      "wer": "theo",
      "was": "rennen_zu",
-     "von": 106.192,
+     "von": 106.059,
      "dauer": 1.3,
      "ziel": [
       -4.5,
@@ -7749,7 +7950,7 @@
    "effekte": [
     {
      "typ": "aura",
-     "von": 106.192,
+     "von": 106.059,
      "dauer": 1.31,
      "an": "theo",
      "farbe": "#5dff9a",
@@ -7757,7 +7958,7 @@
     },
     {
      "typ": "goldstaub",
-     "von": 106.172,
+     "von": 106.039,
      "dauer": 1.33,
      "pos": [
       -2.4,
@@ -7789,7 +7990,7 @@
   },
   {
    "id": "k8",
-   "von": 107.52199999999999,
+   "von": 107.389,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -7856,7 +8057,7 @@
     {
      "wer": "gross",
      "was": "zeigen",
-     "von": 107.52199999999999,
+     "von": 107.389,
      "dauer": 1.2,
      "ziel": [
       20,
@@ -7868,7 +8069,7 @@
     {
      "wer": "theo",
      "was": "salto",
-     "von": 107.722,
+     "von": 107.589,
      "dauer": 0.75,
      "richtung": "vorwaerts",
      "hoehe": 1.9
@@ -7878,7 +8079,7 @@
     {
      "typ": "bewegen",
      "requisit": "ha",
-     "von": 107.52199999999999,
+     "von": 107.389,
      "dauer": 0.55,
      "nach": [
       -2.5,
@@ -7890,13 +8091,13 @@
     },
     {
      "typ": "manga",
-     "von": 108.02199999999999,
+     "von": 107.889,
      "dauer": 0.2,
      "wechsel": 6
     },
     {
      "typ": "anime_aufprall",
-     "von": 108.222,
+     "von": 108.089,
      "dauer": 0.23,
      "pos": [
       -3.4,
@@ -7928,7 +8129,7 @@
   },
   {
    "id": "k9",
-   "von": 108.472,
+   "von": 108.339,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -7982,7 +8183,7 @@
     {
      "wer": "gross",
      "was": "muenze_drehen",
-     "von": 108.472,
+     "von": 108.339,
      "dauer": 1.2,
      "umdrehungen": 0.5,
      "dreh_dauer": 2.0,
@@ -7991,13 +8192,13 @@
     {
      "wer": "theo",
      "was": "schweben",
-     "von": 108.472,
+     "von": 108.339,
      "dauer": 1.2
     },
     {
      "wer": "theo",
      "was": "anime_ausholen",
-     "von": 108.472,
+     "von": 108.339,
      "dauer": 1.1,
      "ausdruck": "schreien"
     }
@@ -8005,7 +8206,7 @@
    "effekte": [
     {
      "typ": "leuchten",
-     "von": 108.472,
+     "von": 108.339,
      "dauer": 0.98,
      "an": "theo.hand_rechts",
      "farbe": "#7dff8a",
@@ -8013,7 +8214,7 @@
     },
     {
      "typ": "anime_tempolinien",
-     "von": 108.472,
+     "von": 108.339,
      "dauer": 0.98,
      "farbe": "#c8ffd8",
      "innen": 0.6,
@@ -8023,8 +8224,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "NOT YET…",
-     "von": 108.872,
-     "bis": 109.422,
+     "von": 108.739,
+     "bis": 109.289,
      "bild_y": 0.72,
      "farbe": "#7dff8a"
     }
@@ -8050,7 +8251,7 @@
   },
   {
    "id": "k10",
-   "von": 109.472,
+   "von": 109.339,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -8107,7 +8308,7 @@
     {
      "wer": "theo",
      "was": "schweben_zu",
-     "von": 109.472,
+     "von": 109.339,
      "dauer": 0.6,
      "ziel": [
       0,
@@ -8124,13 +8325,13 @@
     {
      "wer": "theo",
      "was": "panikarme",
-     "von": 109.472,
+     "von": 109.339,
      "dauer": 0.55
     },
     {
      "wer": "theo",
      "was": "gebeugt",
-     "von": 110.042,
+     "von": 109.909,
      "dauer": 0.9,
      "tiefe": 1.0,
      "haende": "boden",
@@ -8141,7 +8342,7 @@
     {
      "typ": "bewegen",
      "requisit": "ha",
-     "von": 109.472,
+     "von": 109.339,
      "dauer": 0.55,
      "nach": [
       0,
@@ -8154,14 +8355,14 @@
     {
      "typ": "oeffnen",
      "requisit": "ha",
-     "von": 110.042,
+     "von": 109.909,
      "dauer": 0.35,
      "weit": 0.55,
      "federn": false
     },
     {
      "typ": "staubwolke",
-     "von": 110.02199999999999,
+     "von": 109.889,
      "dauer": 0.68,
      "pos": [
       0,
@@ -8193,7 +8394,7 @@
   },
   {
    "id": "k11",
-   "von": 110.722,
+   "von": 110.589,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -8248,14 +8449,14 @@
     {
      "wer": "theo",
      "was": "zittern",
-     "von": 110.722,
+     "von": 110.589,
      "dauer": 1.4
     }
    ],
    "effekte": [
     {
      "typ": "lichtblitz",
-     "von": 111.422,
+     "von": 111.289,
      "dauer": 0.5,
      "pos": [
       0,
@@ -8506,7 +8707,7 @@
      "stil": "fenster",
      "text": "TAKE ALL THE POWER?",
      "von": "S37~power",
-     "bis": 115.71,
+     "bis": 115.58,
      "text2": "…and owe us forever*",
      "knoepfe": "YES|NO",
      "nacht": true,
@@ -8935,7 +9136,7 @@
      "farbe": "#7dff8a",
      "hoehe": 0.7,
      "ueber": 0,
-     "bis": 119.434
+     "bis": 119.301
     }
    ],
    "texte": [
@@ -8954,7 +9155,7 @@
     {
      "wer": "theo",
      "was": "anime_schlag",
-     "von": 119.034,
+     "von": 118.90100000000001,
      "dauer": 0.9,
      "staerke": 1.5,
      "ausdruck": "schreien"
@@ -8962,7 +9163,7 @@
     {
      "wer": "gross",
      "was": "muenze_drehen",
-     "von": 119.56400000000001,
+     "von": 119.43100000000001,
      "dauer": 3,
      "umdrehungen": 14.5,
      "dreh_dauer": 4.5,
@@ -8980,13 +9181,13 @@
     },
     {
      "typ": "manga",
-     "von": 119.384,
+     "von": 119.251,
      "dauer": 0.24,
      "wechsel": 6
     },
     {
      "typ": "anime_aufprall",
-     "von": 119.644,
+     "von": 119.51100000000001,
      "dauer": 0.55,
      "pos": [
       2.0,
@@ -8998,7 +9199,7 @@
     },
     {
      "typ": "anime_druckwelle",
-     "von": 119.644,
+     "von": 119.51100000000001,
      "dauer": 0.73,
      "pos": [
       1.6,
@@ -9012,7 +9213,7 @@
     },
     {
      "typ": "lichtblitz",
-     "von": 119.644,
+     "von": 119.51100000000001,
      "dauer": 0.5,
      "pos": [
       1.8,
@@ -9044,7 +9245,7 @@
   },
   {
    "id": "dreh1",
-   "von": 120.396,
+   "von": 120.263,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -9098,7 +9299,7 @@
     {
      "wer": "gross",
      "was": "muenze_drehen",
-     "von": 120.396,
+     "von": 120.263,
      "dauer": 2.4,
      "umdrehungen": 15,
      "dreh_dauer": 5.4,
@@ -9107,7 +9308,7 @@
     {
      "wer": "theo",
      "was": "schweben_zu",
-     "von": 120.396,
+     "von": 120.263,
      "dauer": 1.2,
      "ziel": [
       0.6,
@@ -9125,7 +9326,7 @@
    "effekte": [
     {
      "typ": "muenzsturm",
-     "von": 120.476,
+     "von": 120.343,
      "dauer": 0.98,
      "pos": [
       0,
@@ -9165,7 +9366,7 @@
   },
   {
    "id": "dreh2",
-   "von": 121.476,
+   "von": 121.343,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -9196,7 +9397,7 @@
     {
      "wer": "gross",
      "was": "muenze_drehen",
-     "von": 121.476,
+     "von": 121.343,
      "dauer": 2,
      "umdrehungen": 9,
      "dreh_dauer": 4.6,
@@ -9224,7 +9425,7 @@
   },
   {
    "id": "dreh3",
-   "von": 122.426,
+   "von": 122.293,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -9263,7 +9464,7 @@
     {
      "wer": "theo",
      "was": "zittern",
-     "von": 122.426,
+     "von": 122.293,
      "dauer": 1.0,
      "ausdruck": "schock"
     }
@@ -9271,7 +9472,7 @@
    "effekte": [
     {
      "typ": "leuchten",
-     "von": 122.426,
+     "von": 122.293,
      "dauer": 1.03,
      "pos": [
       0,
@@ -9285,8 +9486,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "HEADS OR TAILS?",
-     "von": 122.526,
-     "bis": 123.376,
+     "von": 122.393,
+     "bis": 123.24300000000001,
      "bild_y": 0.72,
      "farbe": "#ffd24a"
     }
@@ -9312,7 +9513,7 @@
   },
   {
    "id": "dreh4",
-   "von": 123.476,
+   "von": 123.343,
    "ort": {
     "name": "marktplatz",
     "uhrzeit": "0:00",
@@ -9343,7 +9544,7 @@
     {
      "wer": "gross",
      "was": "muenze_drehen",
-     "von": 123.476,
+     "von": 123.343,
      "dauer": 1.8699999999999943,
      "umdrehungen": 2.5,
      "dreh_dauer": 1.55,
@@ -9433,7 +9634,7 @@
      "stil": "label",
      "text": "TAILS. PAID IN FULL.",
      "von": "S41~smiling",
-     "bis": 127.28,
+     "bis": 127.14,
      "bild_y": 0.72,
      "farbe": "#ffd24a"
     }
@@ -9755,7 +9956,7 @@
      "ueber": 0.62,
      "von_zahl": 4700,
      "bis_zahl": 0,
-     "start": 130.56799999999998,
+     "start": 130.435,
      "dauer": 0.8
     },
     {
@@ -9769,7 +9970,7 @@
      "ueber": 0.62,
      "von_zahl": 840,
      "bis_zahl": 0,
-     "start": 130.56799999999998,
+     "start": 130.435,
      "dauer": 0.8
     },
     {
@@ -9783,7 +9984,7 @@
      "ueber": 0.62,
      "von_zahl": 9999,
      "bis_zahl": 0,
-     "start": 130.56799999999998,
+     "start": 130.435,
      "dauer": 0.8
     },
     {
@@ -9795,7 +9996,7 @@
      "farbe2": "#ff3a3a",
      "hoehe": 0.32,
      "ueber": 0.62,
-     "bis": 130.91799999999998
+     "bis": 130.785
     },
     {
      "id": "z6",
@@ -9806,7 +10007,7 @@
      "farbe2": "#ffffff",
      "hoehe": 0.36,
      "ueber": 0.62,
-     "von": 130.91799999999998
+     "von": 130.785
     }
    ],
    "texte": [
@@ -9833,7 +10034,7 @@
     {
      "typ": "konfetti",
      "von": "S43~zero-0.05",
-     "dauer": 0.8,
+     "dauer": 0.79,
      "pos": [
       0,
       3.2,
@@ -10203,7 +10404,7 @@
      "stil": "label",
      "text": "9 YEARS AGO",
      "von": "S46-0.05",
-     "bis": 137.91,
+     "bis": 137.78,
      "bild_y": 0.13,
      "farbe": "#ffffff"
     }

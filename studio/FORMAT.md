@@ -38,6 +38,22 @@ Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 15. **Drei Beispielvideos sind Maßstab für neue Storys** (Besitzer 23.12.2026: „weil ich diese selber zuende geschaut
     habe“). Ihre gemessenen Regeln stehen in Abschnitt 3b; abgeschaut wird nur die Bauweise, nie Figuren, Texte, Bilder.
 
+16. **Pflicht für jedes einzelne Reel, egal welche Kategorie** (Besitzer 23.12.2026, 19:45–20:00 UTC; ohne diese drei
+    Punkte geht kein Video raus):
+    - **Das allererste Bild ist der spannendste Moment** des Films (Angriff, Riese, Sturz, Gesicht im Schock) – so cool wie
+      möglich gestaltet, in voller Bewegung ab Bild 1, nie eine ruhige Straße oder ein Hallo.
+    - **Der erste Satz packt innerhalb einer Sekunde** und macht sofort eine Frage auf, deren Antwort man noch sehen will
+      (Drohung, unmögliche Zahl, „du“ statt „man“). Beispiele: „Whistle in this town, and you vanish.“ · „My power level is
+      minus one.“ Schwach wäre: „In this town, nobody whistles.“
+    - **In jedem Satz bewegt sich etwas, und zwar genau das, was gerade erzählt wird.** Nie ein Standbild, nie Leerlauf.
+      Prüfen mit `python3 studio/bewegung.py --film FILM.mp4 --zeiten zeiten.json` (muss „0 zu ruhig“ und „Anfang … gut“ sagen).
+    - **Spannungskurve:** neue Frage oder Wendung spätestens alle 15–20 s, stärkster Moment bei 70–85 %, letztes Bild mit Wucht.
+17. **Lebenstipps** (Besitzer 23.12.2026): Themen aus dem täglichen Alltag – was fast jeder falsch macht, kaputt macht oder was
+    schiefgehen kann –, dazu wie man es am besten behebt, mit Tipps und Tricks. Immer die **persönliche Situation des
+    Zuschauers** ansprechen („you“, „your phone“, „right now“), sodass man sofort denkt: „Was habe ich mein ganzes Leben lang
+    falsch gemacht?“ Jeder Tipp ist vorher mit einer guten Quelle geprüft; nichts Gefährliches, keine Gesundheits-, Geld- oder
+    Rechtsratschläge. Regel 16 gilt genauso.
+
 ## 2. Länge und Wortbudget
 
 Alle Werte (S), umgerechnet mit unserem gemessenen Sprechtempo (Q2; gilt auch mit der heutigen Satzpause von 0,4 s):
@@ -367,6 +383,7 @@ Die Tabelle ist ein Startpunkt (Erfahrungswerte), keine belegte Regel:
 
 ## 15. Checkliste vor jedem Video
 
+- [ ] **Regel 16 erfüllt:** erstes Bild = spannendster Moment, erster Satz packt in 1 s, `studio/bewegung.py` ohne Beanstandung
 - [ ] Oberste freie Idee aus `ideen.md`, deren Orte und Figuren es gibt; dort mit `[x]` und Nummer abgehakt
 - [ ] Anders als die letzten 3 Videos: Format, Ende, Hauptfigur, Ort; nichts doppelt zu 001–009
 - [ ] Hook ≤ 10 Silben, verrückte Sache in Satz 1 und Bild 1, erstes Wort bei 0,0 s
