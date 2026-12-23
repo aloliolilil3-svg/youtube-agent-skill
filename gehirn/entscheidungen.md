@@ -46,3 +46,11 @@ Neueste unten. Format: `- JJJJ-MM-TT: Entscheidung – Grund`.
 - 2026-12-23: Besitzer 23.12., 17:41 UTC: Storys ab jetzt spannender und gruseliger, mit mehr Plot-Twists („wenn du pfeifst, kommt das Monster dich holen – und von dort aus weiter“) und mit spannenden Anime-Kämpfen nach seinen Prompts (aufgaben-besitzer.md §10, §11, §13, §19). Drei Beispielvideos, die er selbst zu Ende geschaut hat, sind der Maßstab: Bauplan in studio/FORMAT.md, Abschnitt 3b. Erste Umsetzung: 095 „Never Whistle“.
 - 2026-12-23: Besitzer 23.12.2026, 19:45–20:00 UTC, gilt für jedes einzelne Reel: (1) erstes Bild = spannendster Moment, so cool wie möglich; (2) erster Satz packt in einer Sekunde und gibt einen Grund zu bleiben; (3) in jedem Satz bewegt sich etwas, das genau zum Satz passt; (4) Spannungskurve. Steht als Regel 16 in studio/FORMAT.md, geprüft mit studio/bewegung.py.
 - 2026-12-23: Besitzer 23.12.2026: Neue Kategorie Lebenstipps sofort anfangen. Themen: was man im Alltag falsch macht, kaputt macht oder was schiefgehen kann, wie man es behebt, Tipps und Tricks; immer auf die persönliche Situation des Zuschauers bezogen („was habe ich mein ganzes Leben lang falsch gemacht?“). Regel 17 in studio/FORMAT.md. Außerdem: Anime-Video, Block-Videos und Lebenstipps alle gleichzeitig, so viele wie möglich.
+
+## 23.12.2026, ca. 20:40 UTC – Reihenfolge und Kratos/Asura
+- Reihenfolge des Besitzers: Never Whistle, Minus One, Monkey King 3, Lebenstipps schicken → Monkey King 4 → Kratos und Asura.
+- **Kein Kampf „Kratos gegen Asura“**, sondern die **Lebensgeschichte von Kratos und die von Asura**, jeweils mit Kampfszenen, **alles im
+  Block-Stil** und ohne Credits. Kratos nach der alten griechischen Sage mit eigenem Aussehen; Asura = Serie „God of Wrath“ (Teil 2 + 3).
+- Nachtrag ca. 20:42 UTC: Der Besitzer möchte Kratos wie im Spiel samt Kampfszenen. Spielfigur, Spielhandlung und Spielszenen gehören dem
+  Hersteller → nicht nacherzählen. Stattdessen dieselbe Wucht aus der freien griechischen Sage: Hydra, Medusa, Minotaurus, Kerberos, Hades,
+  Poseidon, Ares, Titanen, Zeus; tragischer Kern aus der Herakles-Sage (von Göttern in den Wahnsinn getrieben). Eigener Handlungsbogen.

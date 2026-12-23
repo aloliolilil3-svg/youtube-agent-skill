@@ -1,0 +1,60 @@
+# Lebenstipps – Serie „Your Stuff Is Talking“ (ab Film 098)
+
+Wunsch des Besitzers (23.12.2026): Tipps fürs Leben aus dem Alltag. Was macht man täglich falsch, was geht dabei kaputt, wie behebt man es am besten, welche Tricks gibt es? Immer auf die **persönliche Situation des Zuschauers** bezogen, damit jeder denkt: „Was habe ich mein ganzes Leben lang falsch gemacht?“
+
+## Das Konzept (so bleibt es)
+
+- Ein **Alltagsgegenstand mit Gesicht** redet den Zuschauer direkt an, in der Ich-Form: „I'm your phone. You dropped me in the toilet.“
+- Sprache: Englisch, Erzählstimme „Hörprobe 1“, 35–50 Sekunden, 9:16, keine Musik (die legt der Besitzer darüber), eigene Geräusche.
+- **Ablauf:** 1. Vorwurf oder Schock in der ersten Sekunde → 2. der Fehler als lustige Katastrophe → 3. warum es schiefgeht (im Bild gezeigt, gern von innen) → 4. so geht es richtig, Schritt für Schritt → 5. Bonus-Trick oder echte Wendung → 6. starkes Schlussbild, das wieder in den Anfang läuft (Endlos-Schleife).
+- **Persönlich:** „you“, „right now“, „your whole life“, „look at your shoes“. Am Ende eine Frage oder ein kleiner Auftrag, den man sofort ausprobieren will.
+- Zu jedem Satz passiert genau das im Bild, was gesagt wird. Schilder kurz halten (2–4 Wörter).
+- **Nicht:** Gesundheit, Geld, Recht, Gefährliches, Markennamen in Titeln, erfundene Zahlen. Jeder Tipp braucht mindestens eine gute Quelle.
+
+## Filme und geprüfte Fakten
+
+### 098 – Handy im Wasser: kein Reis!
+- Kein Reis: kleine Teilchen können dem Gerät schaden. Anschluss nach unten, sanft gegen die Hand klopfen, an einen trockenen Ort mit Luftbewegung legen, mindestens 30 Minuten warten (bis zu einem Tag), vorher nicht laden, kein Föhn und keine Druckluft. Quelle: [Apple Support 102643](https://support.apple.com/en-by/102643)
+- „Wasserfest“ ist nicht „wasserdicht“, und der Schutz lässt mit der Zeit nach. Quelle: [Apple Support 108039](https://support.apple.com/en-ae/108039)
+
+### 099 – Schau auf deine Schuhe (Oma-Knoten)
+- Liegt die Schleife längs (Zehe–Ferse), ist es ein Oma-Knoten; liegt sie quer, ist es der stabile Kreuzknoten. Quellen: [NPR](https://www.npr.org/sections/health-shots/2017/04/17/523636317/untangling-the-mystery-of-why-shoelaces-come-untied), [Ian's Shoelace Site bei Cool Tools](https://kk.org/cooltools/ians-shoelace-s/)
+- Lösung: nur die allererste Kreuzung umdrehen (links über rechts wird rechts über links). Quelle: [CSIRO Double Helix](https://blog.doublehelix.csiro.au/tie-shoelaces-properly)
+- Jeder Schritt lockert den Knoten. Quelle: [UC Berkeley](https://engineering.berkeley.edu/news/2017/11/shoestring-theory/)
+
+### 100 – Der wütende Kühlschrank
+- Die Tür ist der wärmste Platz, Milch gehört nach hinten ins Fach. Quellen: [Universität Florida](https://blogs.ifas.ufl.edu/jacksonco/?p=439), [Lebensmittelbehörde Singapur](https://sfa.gov.sg/food-for-thought/article/detail/should-milk-and-eggs-be-stored-in-the-fridge-door), [Consumer Reports](https://www.consumerreports.org/refrigerators/how-to-organize-a-refrigerator/)
+- Brot wird im Kühlschrank schneller altbacken als auf der Theke, einfrieren ist in Ordnung. Quelle: [America's Test Kitchen](https://www.americastestkitchen.com/articles/7819-don%27t-refrigerate-baked-goods)
+- Tomaten verlieren nach etwa einer Woche Kälte ihr Aroma. Quelle: [Studie in PNAS 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5098663)
+
+### 101 – Kein heißes Wasser auf die Autoscheibe
+- Heißes Wasser kann die Scheibe reißen lassen, und das Wasser friert wieder an. Quellen: [AA](https://www.theaa.com/driving-advice/seasonal/defrosting-car-windscreen), [RAC](https://www.rac.co.uk/drive/news/motoring-news/winter-tiktok-hack-could-leave-your-windscreen-damaged-rac-warns)
+- Richtig: Enteiser und Schaber; am Abend vorher abdecken, morgens geht das Eis mit ab. Quelle: [RAC](https://www.rac.co.uk/drive/advice/driving-advice/how-to-keep-your-windscreen-clear-in-winter/)
+- Eingefrorenes Schloss: Handdesinfektionsmittel auf den Schlüssel, der Alkohol taut das Eis. Quelle: [AAA bei 6abc](https://6abc.com/post/frozen-locks-car-tips-aaa-keep-handy-during-cold-snowy-weather/18485727/)
+
+### 102 – WLAN im Schrank eingesperrt
+- Der Router strahlt in alle Richtungen: mittig in die Wohnung, erhöht, frei stehend, nicht in den Schrank, nicht auf den Boden. Wände schwächen das Signal, Mikrowellen stören. Quellen: [Ofcom](https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/advice-for-consumers/improving-your-wifi-experience), [Sky](https://www.sky.com/hello-sky/broadband/router-placement)
+
+### 103 – Heiße Pfanne unter kaltes Wasser
+- Das Metall zieht sich ungleichmäßig zusammen, die Pfanne verzieht sich dauerhaft. Erst abkühlen lassen, dann warmes Wasser. Quellen: [Made In](https://madeincookware.com/blogs/thermal-shock), [Circulon](https://circulon.com/blogs/blog/what-is-thermal-shock), [HuffPost mit Hersteller-Aussage](https://www.huffingtonpost.in/entry/hot-pan-under-water_in_5db7f887e4b02aee7d359682)
+- Tropfentest bei Edelstahl: Tanzt der Wassertropfen, ist die Pfanne heiß genug. Quellen: [Forks Over Knives](https://www.forksoverknives.com/how-tos/make-stainless-steel-pans-nonstick-with-mercury-ball-water-drop-test/), [Popular Science](https://www.popsci.com/diy/make-stainless-steel-non-stick/)
+
+## Themen für später
+
+**Fakten schon gefunden:**
+- Weichspüler macht Handtücher weniger saugfähig ([Which?](https://www.which.co.uk/news/article/how-to-get-fluffy-towels-a5ydt2V9VHsn)) → „I'm your towel. You made me waterproof.“
+- Mikrowelle: Essen als Ring statt als Berg in der Mitte, zwischendurch umrühren ([Whirlpool](https://producthelp.whirlpool.com/Cooking/Microwaves/Countertop_Microwave/Cooking_Performance/Microwave_Cooking_Tips_-_Countertop_Microwave)). Achtung: Ein Test von Consumer Reports war nicht eindeutig, also vorsichtig formulieren.
+
+**Noch prüfen, bevor ein Film daraus wird:**
+- USB-Stecker: Symbol nach oben (und warum man trotzdem dreimal dreht)
+- Ladekabel: warum es immer am Stecker bricht, richtig aufwickeln
+- Ausgeleierte Schraube + Gummiband
+- Klemmender Reißverschluss + Bleistift
+- Glasdeckel, der nicht aufgeht: Unterdruck lösen
+- Geschirr vorspülen: braucht die Spülmaschine das?
+- Rucksack packen: Schweres nah an den Rücken
+- Bananen neben anderem Obst: warum alles schneller reift
+
+## Bausteine (in der Animations-Maschine)
+
+Eigene Dateien, alle mit `lebens_` am Anfang: sprechende Dinge (`ding_handy`, `ding_reis`, `ding_schuh`, `ding_milch`, `ding_brot`, `ding_tomate`, `ding_flasche`, `ding_auto`, `ding_router`, `ding_pfanne`, `ding_ei`, `ding_tropfen`, `ding_wurm`), der Zuschauer als Riese (`lebens_du`), Orte aus der Sicht der Dinge (`lebens_bad`, `lebens_tisch`, `lebens_boden`, `lebens_kuehl`, `lebens_winter`) und Requisiten (`lebens_hand`, `lebens_schleife`, `lebens_scheibe` …). Neue Folge = neuer Text + neues Drehbuch, die Dinge kann man wiederverwenden.

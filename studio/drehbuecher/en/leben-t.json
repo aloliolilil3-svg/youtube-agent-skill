@@ -2,30 +2,54 @@
  "format": "rryum-drehbuch/1",
  "titel": "Test",
  "geschichte": "en/leben-t",
- "zufall": 982,
+ "zufall": 983,
  "figuren": {
-  "s1": {
-   "name": "schuh",
-   "koerper": "ding_schuh",
-   "schleife": "laengs",
-   "bein": true
+  "kuehl": {
+   "name": "Fridge",
+   "koerper": "kuehlschrank",
+   "tuer": 95
   },
-  "s2": {
-   "name": "schuh",
-   "koerper": "ding_schuh",
-   "farbe": "#2f7fe0",
-   "schleife": "quer"
+  "kuehl0": {
+   "name": "Fridge",
+   "koerper": "kuehlschrank"
   },
-  "s3": {
-   "name": "schuh",
-   "koerper": "ding_schuh",
-   "schleife": "offen"
+  "kid": {
+   "name": "You",
+   "koerper": "mensch",
+   "alter": "teen",
+   "groesse": 1.0,
+   "haut": "#f0c49c",
+   "haare": "strubbel",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "motiv": "keins",
+   "schuhe": "#f7f7f2"
+  },
+  "you": {
+   "name": "You",
+   "koerper": "lebens_du",
+   "alter": "teen",
+   "groesse": 6.4,
+   "haut": "#f0c49c",
+   "haare": "strubbel",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "motiv": "keins",
+   "schuhe": "#f7f7f2"
   },
   "m": {
    "name": "milch",
    "koerper": "ding_milch",
    "schwitzt": true,
    "sonnenbrille": true
+  },
+  "ke": {
+   "name": "flasche",
+   "koerper": "ding_flasche"
   },
   "b": {
    "name": "brot",
@@ -36,60 +60,47 @@
    "koerper": "ding_brot",
    "alt": true
   },
-  "to": {
+  "t1": {
    "name": "tomate",
    "koerper": "ding_tomate",
    "groesse": 0.8
   },
-  "a1": {
+  "t2": {
+   "name": "tomate",
+   "koerper": "ding_tomate",
+   "groesse": 0.75,
+   "farbe": "#c9a090"
+  },
+  "auto": {
    "name": "auto",
    "koerper": "ding_auto",
    "eis": 0.9,
    "groesse": 1.8
   },
-  "a2": {
+  "autod": {
    "name": "auto",
    "koerper": "ding_auto",
-   "riss": true,
-   "groesse": 1.8,
-   "farbe": "#e0403a"
+   "eis": 0.5,
+   "decke": true,
+   "groesse": 1.8
   },
-  "ro": {
-   "name": "router",
-   "koerper": "ding_router"
-  },
-  "ro2": {
-   "name": "router",
-   "koerper": "ding_router",
-   "staub": true
-  },
-  "pf": {
-   "name": "pfanne",
-   "koerper": "ding_pfanne",
-   "heiss": 0.8
-  },
-  "pf2": {
-   "name": "pfanne",
-   "koerper": "ding_pfanne",
-   "krumm": 1
-  },
-  "ei": {
-   "name": "ei",
-   "koerper": "ding_ei",
-   "kufen": true
-  },
-  "tr": {
-   "name": "tropfen",
-   "koerper": "ding_tropfen"
-  },
-  "wu": {
-   "name": "wurm",
-   "koerper": "ding_wurm"
-  },
-  "wu2": {
-   "name": "wurm",
-   "koerper": "ding_wurm",
-   "farbe": "#e07a6a"
+  "kidw": {
+   "name": "You",
+   "koerper": "mensch",
+   "alter": "teen",
+   "groesse": 1.0,
+   "haut": "#f0c49c",
+   "haare": "strubbel",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "motiv": "keins",
+   "schuhe": "#f7f7f2",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "#e0403a"
   }
  },
  "szenen": [
@@ -97,43 +108,44 @@
    "id": "a",
    "von": 0,
    "ort": {
-    "name": "lebens_boden"
+    "name": "kueche",
+    "kuehlschrank": false
    },
    "licht": "innen_gemuetlich",
    "figuren": {
-    "s1": {
+    "kuehl": {
      "pos": [
-      -0.75,
+      -0.3,
       0,
-      0
+      -0.4
      ],
-     "ausdruck": "frech",
-     "richtung": 8
+     "ausdruck": "schreien",
+     "richtung": 0
     },
-    "s2": {
+    "kid": {
      "pos": [
-      0.75,
+      0.65,
       0,
-      0
+      0.5
      ],
-     "ausdruck": "grinsen",
-     "richtung": -8
+     "ausdruck": "schock",
+     "richtung": -40
     }
    },
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0,
-       1.7,
-       4.6
+       0.3,
+       1.35,
+       2.6
       ],
       "blick": [
        0,
-       0.85,
-       0
+       0.95,
+       -0.3
       ],
-      "fov": 40,
+      "fov": 50,
       "bewegung": "leicht_ran"
      }
     }
@@ -143,42 +155,35 @@
    "id": "b",
    "von": 2,
    "ort": {
-    "name": "lebens_boden"
+    "name": "kueche",
+    "kuehlschrank": false
    },
    "licht": "innen_gemuetlich",
    "figuren": {
-    "s3": {
+    "kuehl0": {
      "pos": [
+      -0.2,
       0,
-      0,
-      0
+      -0.4
      ],
-     "ausdruck": "schreien",
+     "ausdruck": "wuetend",
      "richtung": 0
     }
    },
-   "aktionen": [
-    {
-     "wer": "s3",
-     "was": "haende_hoch",
-     "von": 2,
-     "dauer": 1.9
-    }
-   ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.3,
+       0,
        1.5,
-       3.4
+       2.4
       ],
       "blick": [
-       0,
-       0.6,
-       0
+       -0.15,
+       1.2,
+       -0.3
       ],
-      "fov": 40,
+      "fov": 46,
       "bewegung": "leicht_ran"
      }
     }
@@ -188,44 +193,33 @@
    "id": "c",
    "von": 4,
    "ort": {
-    "name": "lebens_tisch",
-    "stil": "schreibtisch"
+    "name": "lebens_kuehl",
+    "teil": "tuer",
+    "waerme": true
    },
    "licht": "innen_gemuetlich",
-   "figuren": {},
-   "requisiten": [
-    {
-     "id": "k",
-     "typ": "lebens_kreuz",
+   "figuren": {
+    "m": {
      "pos": [
       0,
-      2.2,
+      0,
       0
      ],
-     "oben": "links"
+     "ausdruck": "schreien",
+     "richtung": 0
     }
-   ],
-   "effekte": [
-    {
-     "typ": "oeffnen",
-     "requisit": "k",
-     "von": 4.3,
-     "dauer": 0.8,
-     "weit": 1,
-     "federn": false
-    }
-   ],
+   },
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0,
-       2.3,
-       7
+       0.2,
+       1.2,
+       4.4
       ],
       "blick": [
        0,
-       2.2,
+       0.85,
        0
       ],
       "fov": 42,
@@ -238,261 +232,27 @@
    "id": "d",
    "von": 6,
    "ort": {
-    "name": "lebens_tisch",
-    "stil": "kueche",
-    "wandfarbe": "#bfe6dc"
+    "name": "lebens_kuehl",
+    "teil": "fach"
    },
    "licht": "innen_gemuetlich",
    "figuren": {
-    "m": {
-     "pos": [
-      -0.8,
-      0,
-      0
-     ],
-     "ausdruck": "grinsen",
-     "richtung": 8
-    },
     "b": {
-     "pos": [
-      0.15,
-      0,
-      0.1
-     ],
-     "ausdruck": "angst",
-     "richtung": 0
-    },
-    "to": {
-     "pos": [
-      1.05,
-      0,
-      0.1
-     ],
-     "ausdruck": "traurig_traene",
-     "richtung": -8
-    }
-   },
-   "einstellungen": [
-    {
-     "kamera": {
-      "pos": [
-       0,
-       1.0,
-       4.6
-      ],
-      "blick": [
-       0.1,
-       0.6,
-       0
-      ],
-      "fov": 40,
-      "bewegung": "leicht_ran"
-     }
-    }
-   ]
-  },
-  {
-   "id": "e",
-   "von": 8,
-   "ort": {
-    "name": "lebens_tisch",
-    "stil": "kueche",
-    "wandfarbe": "#bfe6dc"
-   },
-   "licht": "innen_gemuetlich",
-   "figuren": {
-    "b2": {
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "ausdruck": "genervt",
-     "richtung": 0
-    }
-   },
-   "einstellungen": [
-    {
-     "kamera": {
-      "pos": [
-       0,
-       0.9,
-       2.9
-      ],
-      "blick": [
-       0,
-       0.62,
-       0
-      ],
-      "fov": 40,
-      "bewegung": "leicht_ran"
-     }
-    }
-   ]
-  },
-  {
-   "id": "f",
-   "von": 10,
-   "ort": {
-    "name": "strasse_vorstadt"
-   },
-   "licht": "morgen",
-   "figuren": {
-    "a1": {
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "ausdruck": "frieren",
-     "richtung": 0
-    }
-   },
-   "einstellungen": [
-    {
-     "kamera": {
-      "pos": [
-       0.2,
-       1.5,
-       5.2
-      ],
-      "blick": [
-       0,
-       0.95,
-       0
-      ],
-      "fov": 42,
-      "bewegung": "leicht_ran"
-     }
-    }
-   ]
-  },
-  {
-   "id": "g",
-   "von": 12,
-   "ort": {
-    "name": "strasse_vorstadt"
-   },
-   "licht": "morgen",
-   "figuren": {
-    "a2": {
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "ausdruck": "schreien",
-     "richtung": 0
-    }
-   },
-   "aktionen": [
-    {
-     "wer": "a2",
-     "was": "haende_hoch",
-     "von": 12,
-     "dauer": 1.9
-    }
-   ],
-   "einstellungen": [
-    {
-     "kamera": {
-      "pos": [
-       -1.2,
-       2.4,
-       4.6
-      ],
-      "blick": [
-       0,
-       1.1,
-       0
-      ],
-      "fov": 42,
-      "bewegung": "leicht_ran"
-     }
-    }
-   ]
-  },
-  {
-   "id": "h",
-   "von": 14,
-   "ort": {
-    "name": "lebens_tisch",
-    "stil": "schreibtisch"
-   },
-   "licht": "innen_gemuetlich",
-   "figuren": {
-    "ro": {
      "pos": [
       -0.7,
       0,
-      0.1
+      0.2
      ],
-     "ausdruck": "freude",
-     "richtung": 10
-    },
-    "ro2": {
-     "pos": [
-      0.7,
-      0,
-      0.1
-     ],
-     "ausdruck": "wuetend",
-     "richtung": -10
-    }
-   },
-   "aktionen": [
-    {
-     "wer": "ro",
-     "was": "jubeln",
-     "von": 14,
-     "dauer": 1.9
-    }
-   ],
-   "einstellungen": [
-    {
-     "kamera": {
-      "pos": [
-       0,
-       1.1,
-       4.4
-      ],
-      "blick": [
-       0,
-       0.65,
-       0
-      ],
-      "fov": 40,
-      "bewegung": "leicht_ran"
-     }
-    }
-   ]
-  },
-  {
-   "id": "i",
-   "von": 16,
-   "ort": {
-    "name": "lebens_tisch",
-    "stil": "kueche",
-    "wandfarbe": "#bfe6dc"
-   },
-   "licht": "innen_gemuetlich",
-   "figuren": {
-    "pf": {
-     "pos": [
-      -0.75,
-      0,
-      0
-     ],
-     "ausdruck": "schreien",
+     "ausdruck": "frieren",
      "richtung": 8
     },
-    "pf2": {
+    "b2": {
      "pos": [
-      0.75,
+      0.6,
       0,
-      0
+      0.2
      ],
-     "ausdruck": "traurig",
+     "ausdruck": "genervt",
      "richtung": -8
     }
    },
@@ -506,10 +266,252 @@
       ],
       "blick": [
        0,
-       0.85,
+       0.9,
        0
       ],
-      "fov": 40,
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "von": 8,
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "gefrier"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "b": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "von": 10,
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "hinaus"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "you": {
+     "pos": [
+      0,
+      -5.2,
+      4.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kae",
+     "typ": "lebens_kaese",
+     "pos": [
+      0,
+      1.6,
+      2.9
+     ],
+     "laenge": 1.6,
+     "biss": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       -2.2
+      ],
+      "blick": [
+       0,
+       1.9,
+       3
+      ],
+      "fov": 62,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "von": 12,
+   "ort": {
+    "name": "lebens_kuehl",
+    "teil": "tuer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "ke": {
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 6
+    },
+    "t1": {
+     "pos": [
+      0.4,
+      0,
+      0.1
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "t2": {
+     "pos": [
+      1.2,
+      0,
+      0.1
+     ],
+     "ausdruck": "leer",
+     "richtung": -8
+    }
+   },
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       4.6
+      ],
+      "blick": [
+       0.2,
+       0.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "von": 14,
+   "ort": {
+    "name": "lebens_winter"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "auto": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    },
+    "kidw": {
+     "pos": [
+      -1.6,
+      0,
+      0.9
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "lebens_kanne",
+     "pos": [
+      -1.1,
+      1.5,
+      1.2
+     ],
+     "offen": 1,
+     "fall": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.5,
+       5.4
+      ],
+      "blick": [
+       -0.25,
+       0.95,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "von": 16,
+   "ort": {
+    "name": "lebens_winter",
+    "nacht": true
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "autod": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       0
+      ],
+      "fov": 44,
       "bewegung": "leicht_ran"
      }
     }
@@ -519,45 +521,46 @@
    "id": "j",
    "von": 18,
    "ort": {
-    "name": "lebens_tisch",
-    "stil": "kueche",
-    "wandfarbe": "#bfe6dc"
+    "name": "lebens_winter"
    },
-   "licht": "innen_gemuetlich",
-   "figuren": {
-    "ei": {
+   "licht": "morgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "lebens_scheibe",
      "pos": [
-      -0.7,
       0,
+      1.6,
       0
      ],
-     "ausdruck": "freude",
-     "richtung": 8
-    },
-    "tr": {
-     "pos": [
-      0.6,
-      0,
-      0
-     ],
-     "ausdruck": "grinsen",
-     "richtung": -8
+     "art": "riss"
     }
-   },
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sch",
+     "von": 18.2,
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
        0,
-       0.9,
-       3.9
+       1.7,
+       4.6
       ],
       "blick": [
        0,
-       0.6,
+       1.6,
        0
       ],
-      "fov": 38,
+      "fov": 44,
       "bewegung": "leicht_ran"
      }
     }
@@ -567,44 +570,56 @@
    "id": "k",
    "von": 20,
    "ort": {
-    "name": "lebens_tisch",
-    "stil": "schreibtisch"
+    "name": "lebens_winter"
    },
-   "licht": "innen_gemuetlich",
-   "figuren": {
-    "wu": {
+   "licht": "morgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "lebens_scheibe",
      "pos": [
-      -0.4,
       0,
+      1.6,
       0
      ],
-     "ausdruck": "verliebt",
-     "richtung": 8
+     "art": "frei"
     },
-    "wu2": {
+    {
+     "id": "sab",
+     "typ": "lebens_schaber",
      "pos": [
-      0.4,
-      0,
-      0
+      0.1,
+      1.5,
+      0.3
      ],
-     "ausdruck": "wow",
-     "richtung": -8
+     "roll": -80
     }
-   },
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sch",
+     "von": 20.2,
+     "dauer": 1.6,
+     "weit": 0.6,
+     "federn": false
+    }
+   ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
        0,
-       0.9,
-       3.2
+       1.7,
+       4.6
       ],
       "blick": [
        0,
-       0.6,
+       1.6,
        0
       ],
-      "fov": 38,
+      "fov": 44,
       "bewegung": "leicht_ran"
      }
     }
@@ -614,62 +629,28 @@
    "id": "l",
    "von": 22,
    "ort": {
-    "name": "lebens_boden"
+    "name": "lebens_winter"
    },
-   "licht": "innen_gemuetlich",
+   "licht": "morgen",
    "figuren": {},
    "requisiten": [
     {
-     "id": "sl",
-     "typ": "lebens_schleife",
+     "id": "pla",
+     "typ": "lebens_plane",
      "pos": [
       0,
-      1.7,
-      0
-     ],
-     "winkel": 78,
-     "winkel2": 0
-    },
-    {
-     "id": "pfe",
-     "typ": "lebens_pfeil",
-     "pos": [
-      0,
-      0.6,
-      0
-     ],
-     "doppelt": true,
-     "roll": 90,
-     "laenge": 2
-    },
-    {
-     "id": "ra",
-     "typ": "lebens_rahmen",
-     "pos": [
-      0,
-      1.7,
-      0.4
-     ],
-     "breite": 1.6,
-     "hoehe": 1.3,
-     "text": "GRANNY KNOT"
+      1.5,
+      0.3
+     ]
     }
    ],
    "effekte": [
     {
      "typ": "oeffnen",
-     "requisit": "sl",
-     "von": 22.4,
-     "dauer": 0.6,
-     "weit": 1,
-     "federn": false
-    },
-    {
-     "typ": "oeffnen",
-     "requisit": "ra",
-     "von": 22.1,
-     "dauer": 0.4,
-     "weit": 1,
+     "requisit": "pla",
+     "von": 22.2,
+     "dauer": 1.6,
+     "weit": 0.8,
      "federn": false
     }
    ],
@@ -678,15 +659,113 @@
      "kamera": {
       "pos": [
        0,
-       1.5,
+       1.7,
        4.6
       ],
       "blick": [
        0,
-       1.4,
+       1.2,
        0
       ],
-      "fov": 38,
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "m",
+   "von": 24,
+   "ort": {
+    "name": "lebens_winter"
+   },
+   "licht": "morgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "slo",
+     "typ": "lebens_schloss",
+     "pos": [
+      0,
+      1.6,
+      0
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "slo",
+     "von": 24.2,
+     "dauer": 1.6,
+     "weit": 0.62,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       2.0,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       0.5
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "von": 26,
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "schreibtisch"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "spr",
+     "typ": "lebens_spray",
+     "pos": [
+      0.7,
+      1.3,
+      0
+     ],
+     "offen": 1
+    },
+    {
+     "id": "fo",
+     "typ": "lebens_foto",
+     "pos": [
+      -0.5,
+      1.2,
+      0.5
+     ],
+     "breite": 1.1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       4.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       0
+      ],
+      "fov": 40,
       "bewegung": "leicht_ran"
      }
     }
