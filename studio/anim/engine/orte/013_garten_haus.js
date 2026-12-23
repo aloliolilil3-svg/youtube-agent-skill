@@ -35,6 +35,7 @@ registriereOrt({
     tor_offen: { typ: 'zahl', min: 0, max: 1, standard: 0, beschreibung: 'eingebautes Tor: 0 = zu, 1 = weit offen (in den Garten)' },
     hundehuette: { typ: 'bool', standard: true, beschreibung: 'Hundehütte im Garten' },
     nachbarn: { typ: 'bool', standard: true, beschreibung: 'bunte Nachbarhäuser und Häuser gegenüber' },
+    wolken: { typ: 'ganzzahl', min: 0, max: 8, standard: 8, beschreibung: 'Wolken am Himmel (0 = klarer Himmel, z. B. für Sterne und Monde)' },
   },
   spots: {
     tuer_innen: spot([TUER_X, 0, -4.75], 0, 'stehen', 'gleich hinter der Haustür im Flur (zum Herauskommen)'),
@@ -192,7 +193,7 @@ registriereOrt({
     }
     // Hügel und Wolken
     for (const [x, z, s] of [[-60, -70, 30], [10, -85, 40], [70, -65, 28], [-70, 80, 30], [60, 90, 35]]) add(huegel(ctx, x, z, s, '#6fae56'));
-    for (let i = 0; i < 8; i++) add(wolke(ctx, -70 + i * 22 + r() * 8, 24 + r() * 10, -50 - r() * 40 + (i % 2) * 95, 1 + r() * 0.8));
+    for (let i = 0; i < o.wolken; i++) add(wolke(ctx, -70 + i * 22 + r() * 8, 24 + r() * 10, -50 - r() * 40 + (i % 2) * 95, 1 + r() * 0.8));
     return welt;
   },
 });

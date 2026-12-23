@@ -52,6 +52,9 @@ Optionen:
   --vorschau DATEI   Kontaktbogen: je Einstellung ein Bild aus der Mitte (mit Nr., Zeit, Satz)
   --bild SEKUNDE DATEI   ein Einzelbild (Sekunden oder Anker wie S03+0.5); .png oder .jpg
   --worker N         parallele Browser (Standard: Anzahl CPU-Kerne, höchstens 4)
+  --alt VIDEO.mp4 --neu LISTE   nur Geändertes neu rechnen: LISTE = Szenen-Namen und/oder Sekunden, mit Komma
+                     ("E05_strahl,E18_himmel" oder "3.4-10.3,25.6-43"); alle anderen Bilder kommen aus dem alten
+                     Video (gleiche Stimme, gleicher --nachlauf, gleiche Größe). Spart bei kleinen Korrekturen viel Zeit.
   --hilfe            diese Hilfe
 
 Videolänge = (Sprechdauer + Nachlauf), auf ganze Bilder aufgerundet (nie kürzer als die Stimme).
@@ -81,6 +84,8 @@ function argumente(argv) {
       case '--vorschau': a.vorschau = text(k, argv[++i]); break;
       case '--bild': a.bild = { zeit: text(k, argv[++i]), datei: text(k, argv[++i]) }; break;
       case '--worker': a.worker = zahl(k, argv[++i], 1, 16, true); break;
+      case '--alt': a.alt = text(k, argv[++i]); break;
+      case '--neu': a.neu = text(k, argv[++i]); break;
       case '--qualitaet': a.qualitaet = zahl(k, argv[++i], 0.5, 1); break;
       case '--msaa': a.msaa = zahl(k, argv[++i], 0, 8, true); break;
       case '-h': case '--help': case '--hilfe': a.hilfe = true; break;
@@ -94,6 +99,10 @@ function argumente(argv) {
   if (modi > 1) fehler('Bitte nur eines von --out, --pruefen, --vorschau, --bild angeben.');
   if (a.breite % 2 || a.hoehe % 2) fehler('--breite und --hoehe müssen gerade Zahlen sein (H.264).');
   if (a.out && !/\.mp4$/i.test(a.out)) fehler('--out muss auf .mp4 enden.');
+  if (Boolean(a.alt) !== Boolean(a.neu)) fehler('--alt VIDEO.mp4 und --neu LISTE gehören zusammen.');
+  if (a.alt && !a.out) fehler('--alt/--neu gehen nur zusammen mit --out VIDEO.mp4.');
+  if (a.alt && !fs.existsSync(a.alt)) fehler(`--alt: ${a.alt} gibt es nicht.`);
+  if (a.alt && path.resolve(a.alt) === path.resolve(a.out)) fehler('--alt und --out dürfen nicht dieselbe Datei sein.');
   if (a.bild && !/\.(jpe?g|png)$/i.test(a.bild.datei)) fehler('--bild: Zieldatei muss auf .jpg oder .png enden.');
   if (a.vorschau && !/\.jpe?g$/i.test(a.vorschau)) fehler('--vorschau: Zieldatei muss auf .jpg enden.');
   return a;
@@ -119,6 +128,7 @@ async function ladeEngine() {
     zeit: await imp(path.join(ENGINE, 'zeit.js')),
     pruefen: await imp(path.join(ENGINE, 'pruefen.js')),
     registry: await imp(path.join(ENGINE, 'registry.js')),
+    zeitlupe: await imp(path.join(ENGINE, 'zeitlupe.js')),
   };
   mod.erweiterungen = dateien.map((d) => '/' + path.relative(ANIM, d).split(path.sep).join('/'));
   engineCache = mod;
@@ -267,17 +277,93 @@ async function oeffneSeite(pw, port, o, plan, mod) {
   return { browser, page, info, fehlerListe };
 }
 
+// ---------------------------------------------------------------- nur Geändertes neu rechnen (--alt/--neu)
+/** Welche Bilder neu gezeichnet werden: Uint8Array mit 1 = neu. Liste aus Szenen-Namen und "von-bis" in Sekunden. */
+function neueBilder(liste, plan, N, fps) {
+  const neu = new Uint8Array(N);
+  // ein Bild Rand auf beiden Seiten (Rundung an Schnitten)
+  const markiere = (von, bis) => { for (let i = Math.max(0, Math.floor(von * fps) - 1); i < Math.min(N, Math.ceil(bis * fps) + 1); i++) neu[i] = 1; };
+  const szenen = new Map(plan.szenen.map((s) => [s.id, s]));
+  for (const teil of liste.split(',').map((x) => x.trim()).filter(Boolean)) {
+    let von; let bis;
+    const m = teil.match(/^(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)$/);
+    if (m) { von = Number(m[1]); bis = Number(m[2]); if (bis <= von) fehler(`--neu: „${teil}“ – das Ende liegt nicht nach dem Anfang.`); }
+    else if (szenen.has(teil)) { ({ von, bis } = szenen.get(teil)); }
+    else fehler(`--neu: „${teil}“ ist weder eine Szene noch „von-bis“ in Sekunden. Szenen: ${[...szenen.keys()].join(', ')}`);
+    markiere(von, bis);
+  }
+  // Überblendungen zeigen zwei Einstellungen zugleich: Ist eine davon neu, wird die ganze Blende neu gerechnet.
+  for (const s of plan.szenen) for (const e of s.einstellungen) {
+    const u = e.uebergang;
+    if (!u || !['ueberblendung', 'dissolve', 'crossfade'].includes(u.art)) continue;
+    const von = e.von - u.dauer / 2; const bis = e.von + u.dauer / 2;
+    let betroffen = false;
+    for (let i = Math.max(0, Math.floor(von * fps)); i < Math.min(N, Math.ceil(bis * fps)); i++) if (neu[i]) betroffen = true;
+    if (betroffen) markiere(von, bis);
+  }
+  return neu;
+}
+
+/** Liest ein Video Bild für Bild als JPEG (der Reihe nach): naechstes() → Buffer oder null am Ende. */
+function altesVideo(datei) {
+  const p = spawn('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-i', datei, '-an', '-f', 'image2pipe', '-c:v', 'mjpeg', '-q:v', '1', '-qmin', '1', 'pipe:1'], { stdio: ['ignore', 'pipe', 'pipe'] });
+  let err = ''; p.stderr.on('data', (d) => { err += d; });
+  const fertig = []; let rest = Buffer.alloc(0); let ende = false; let warte = null;
+  const melde = () => { if (warte) { const w = warte; warte = null; w(); } };
+  const ENDE = Buffer.from([0xff, 0xd9]);
+  p.stdout.on('data', (d) => {
+    let ab = Math.max(0, rest.length - 1);
+    rest = rest.length ? Buffer.concat([rest, d]) : d;
+    for (;;) {
+      const i = rest.indexOf(ENDE, ab);
+      if (i < 0) break;
+      fertig.push(rest.subarray(0, i + 2)); rest = rest.subarray(i + 2); ab = 0;
+    }
+    if (fertig.length > 24) p.stdout.pause();
+    melde();
+  });
+  p.on('close', () => { ende = true; melde(); });
+  return {
+    async naechstes() {
+      while (!fertig.length && !ende) await new Promise((r) => { warte = r; });
+      const b = fertig.shift() || null;
+      if (fertig.length < 8) p.stdout.resume();
+      return b;
+    },
+    fehler: () => err.trim(),
+    stop() { try { p.kill('SIGKILL'); } catch (_) { /* egal */ } },
+  };
+}
+
+function pruefeAltesVideo(datei, a, N) {
+  const r = spawnSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_packets', '-of', 'json', datei], { encoding: 'utf8' });
+  let v = null; try { v = JSON.parse(r.stdout).streams[0]; } catch (_) { /* unten */ }
+  if (!v) fehler(`--alt: ${datei} lässt sich nicht lesen.`);
+  const [z, n] = v.r_frame_rate.split('/').map(Number);
+  if (v.width !== a.breite || v.height !== a.hoehe) fehler(`--alt: ${v.width}×${v.height} statt ${a.breite}×${a.hoehe}.`);
+  if (Math.abs(z / n - a.fps) > 1e-6) fehler(`--alt: ${z / n} fps statt ${a.fps}.`);
+  if (Number(v.nb_read_packets) !== N) fehler(`--alt: ${v.nb_read_packets} Bilder statt ${N} – andere Stimme oder anderer --nachlauf? Dann den ganzen Film rendern.`);
+}
+
 // ---------------------------------------------------------------- Modi
 async function rendereVideo(a, plan, mod) {
   const ff = spawnSync('ffmpeg', ['-version']);
   if (ff.error) fehler('ffmpeg ist nicht installiert (wird für das Video gebraucht).');
   const N = bildAnzahl(plan.dauer, a.fps);
+  let neu = null; let alt = null; let zahlNeu = N;
+  if (a.alt) {
+    pruefeAltesVideo(a.alt, a, N);
+    neu = neueBilder(a.neu, plan, N, a.fps);
+    zahlNeu = neu.reduce((x, y) => x + y, 0);
+    if (!zahlNeu) fehler('--neu: kein einziges Bild betroffen.');
+    console.log(`Nur Geändertes: ${zahlNeu} von ${N} Bildern neu, der Rest aus ${rel(path.resolve(a.alt))}`);
+  }
   const out = path.resolve(a.out);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   const tmp = out.replace(/\.mp4$/i, '.teil.mp4');
   const pw = ladePlaywright();
   const { srv, port, holeBild } = await starteServer();
-  const worker = Math.max(1, Math.min(a.worker, N));
+  const worker = Math.max(1, Math.min(a.worker, zahlNeu));
   console.log(`Rendere ${rel(out)}: ${N} Bilder, ${a.breite}×${a.hoehe}, ${a.fps} fps, ${(N / a.fps).toFixed(2)} s, ${worker} Browser parallel …`);
   const seiten = [];
   const t0 = Date.now();
@@ -302,6 +388,7 @@ async function rendereVideo(a, plan, mod) {
       while (!abbruch) {
         while (!abbruch && naechstes - geschrieben >= FENSTER) await new Promise((r) => weiter.push(r));
         if (abbruch) return;
+        while (neu && naechstes < N && !neu[naechstes]) naechstes++;
         const nr = naechstes++;
         if (nr >= N) return;
         try {
@@ -316,9 +403,12 @@ async function rendereVideo(a, plan, mod) {
     const arbeiter = offen.map((s) => arbeite(s));
     const alleFertig = Promise.all(arbeiter);
     let naechsteMeldung = 0.1;
+    if (a.alt) alt = altesVideo(a.alt);
     for (let nr = 0; nr < N; nr++) {
       if (abbruch) break;
-      const buf = await Promise.race([holeBild(nr), alleFertig.then(() => (abbruch ? null : holeBild(nr)))]);
+      const altesBild = alt ? await alt.naechstes() : null;
+      if (alt && !altesBild) { abbruch = `--alt: Bild ${nr} fehlt im alten Video ${alt.fehler()}`; wecke(); break; }
+      const buf = neu && !neu[nr] ? altesBild : await Promise.race([holeBild(nr), alleFertig.then(() => (abbruch ? null : holeBild(nr)))]);
       if (!buf) break;
       if (!ffmpeg.stdin.write(buf)) await new Promise((r) => ffmpeg.stdin.once('drain', r));
       geschrieben = nr + 1;
@@ -340,6 +430,7 @@ async function rendereVideo(a, plan, mod) {
     const gesamt = (Date.now() - t0) / 1000;
     console.log(`Fertig: ${rel(out)} · ${N} Bilder = ${(N / a.fps).toFixed(3)} s (Sprache ${plan.sprechdauer.toFixed(2)} s + Nachlauf ${plan.nachlauf} s) · ${a.breite}×${a.hoehe} · ${a.fps} fps · ${dauerText(gesamt)} gesamt (${Math.round(((Date.now() - tStart) / N))} ms/Bild, ${worker} Browser)`);
   } finally {
+    if (alt) alt.stop();
     if (ffmpeg && ffmpeg.exitCode === null) { try { ffmpeg.stdin.end(); } catch (_) { /* egal */ } ffmpeg.kill('SIGKILL'); }
     for (const s of seiten) { try { const x = await s; await x.browser.close(); } catch (_) { /* egal */ } }
     srv.close();

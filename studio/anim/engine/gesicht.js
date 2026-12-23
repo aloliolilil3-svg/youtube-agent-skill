@@ -15,6 +15,7 @@ export const GESICHT_STANDARD = {
   glanz: 1,             // Lichtpunkte in den Augen 0..1
   blick_x: 0,           // −1..1 Augen nach links/rechts (aus Sicht der Kamera)
   blick_y: 0,           // −1..1 Augen nach unten/oben
+  seitenblick: 0,       // −1..1 ganzes Gesicht wandert zur Seite wie bei gedrehtem Kopf (Augen am weitesten, Mund am wenigsten)
   braue_winkel: 0,      // −1 böse (\ /) .. +1 traurig (/ \)
   braue_hoehe: 0,       // −1..1
   braue_schief: 0,      // −1..1 eine Braue höher
@@ -173,7 +174,7 @@ function zeichneAuge(x, stil, cx, cy, P, o, seite) {
 
 function zeichneMund(x, form, P, o) {
   const w = 118 * P.mund_breite;
-  const cx = 256 + P.mund_schief * 22;
+  const cx = 256 + P.mund_schief * 22 + 20 * (P.seitenblick || 0);
   const cy = MUND_Y;
   const c = P.mund_kurve, op = P.mund_offen;
   const dunkel = o.augenfarbe || '#2b1d14';
@@ -244,9 +245,10 @@ export function zeichneGesicht(ctx, P, o = {}) {
     }
   }
   // Brauen
+  const seit = P.seitenblick || 0;
   const braue = o.braue_farbe || o.augenfarbe || '#2b1d14';
   for (const s of [-1, 1]) {
-    const bx = 256 + s * AUGE_X, by = BRAUE_Y - P.braue_hoehe * 24 - P.braue_schief * s * 13;
+    const bx = 256 + s * AUGE_X + 27 * seit, by = BRAUE_Y - P.braue_hoehe * 24 - P.braue_schief * s * 13;
     const a = 0.48 * s * P.braue_winkel;
     x.save(); x.translate(bx, by); x.rotate(a);
     x.strokeStyle = braue; x.lineCap = 'round'; x.lineWidth = 15 * P.braue_dicke;
@@ -255,7 +257,7 @@ export function zeichneGesicht(ctx, P, o = {}) {
   }
   // Augen (Formen ggf. überblenden)
   for (const s of [-1, 1]) {
-    const cx = 256 + s * AUGE_X;
+    const cx = 256 + s * AUGE_X + 36 * seit;
     const zw = s > 0 ? P.zwinkern : 0;
     const alle = [[P.augen, 1 - (P.augen_k || 0)]];
     if (P.augen_b) alle.push([P.augen_b, P.augen_k]);

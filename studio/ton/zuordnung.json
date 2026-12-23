@@ -56,14 +56,18 @@
     "gackern": {"vorlauf": 0.01, "laenge": 0.95, "pause": 1.2, "beschreibung": "Huhn gackert „Bok, bok, ba-GAAK!“ (dazu seit 20.12.2026, Film 013: das Riesenhuhn)"},
     "scheppern": {"vorlauf": 0.0, "laenge": 1.72, "ausklang": 0.9, "pause": 2.0, "beschreibung": "Metallnapf fällt: Klong und Scheppern, bis er still liegt (dazu seit 20.12.2026, Film 013)"},
     "trippeln": {"vorlauf": 0.0, "laenge": 1.27, "pause": 1.2, "beschreibung": "Comic-Rennen: schnelle, trippelnde Schritte (dazu seit 20.12.2026, Film 013)"},
-    "schnauben": {"vorlauf": 0.01, "laenge": 1.47, "pause": 1.5, "beschreibung": "Stier schnaubt: zwei tiefe, weiche Luftstöße (dazu seit 23.12.2026, Film 081: der Wolkenstier)"}
+    "schnauben": {"vorlauf": 0.01, "laenge": 1.47, "pause": 1.5, "beschreibung": "Stier schnaubt: zwei tiefe, weiche Luftstöße (dazu seit 23.12.2026, Film 081: der Wolkenstier)"},
+    "kratzen": {"vorlauf": 0.02, "laenge": 0.73, "beschreibung": "Kratzen/Schrubben: drei kurze Bürstenstriche hin und her (dazu seit 23.12.2026, Film 076: der Mond am Schornstein)"},
+    "schnurren": {"vorlauf": 0.05, "laenge": 2.05, "ausklang": 1.0, "pause": 2.2, "beschreibung": "zufriedenes, tiefes Schnurren: einmal ein, einmal aus (dazu seit 23.12.2026, Film 076: der gekratzte Mond)"},
+    "bellen": {"vorlauf": 0.03, "laenge": 0.6, "beschreibung": "kleiner Hund bellt freundlich „Wuff, wuff!“ (dazu seit 23.12.2026)"},
+    "knusper": {"vorlauf": 0.0, "laenge": 0.55, "beschreibung": "Biss in etwas Knackiges: heller Knack, dann einmal Kauen (dazu seit 23.12.2026, Film 085: die Gurke)"}
   },
   "teppiche": ["regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"],
   "stimmungen": ["froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"],
   "wichtigkeit": [
     "knall", "platsch", "scheppern", "feuerwerk", "blitz_zing", "schockwelle", "magie", "aufladen", "strahl", "stein",
-    "plopp", "gackern", "schnauben", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "uhrschlag", "klirr",
-    "noten", "papier", "tuer", "ticken", "pling", "trippeln", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch",
+    "plopp", "gackern", "schnauben", "bellen", "muenze", "boing", "plumps", "hui", "fallen", "tada", "donner", "regenbogen", "uhrschlag", "klirr",
+    "noten", "papier", "kratzen", "knusper", "schnurren", "tuer", "ticken", "pling", "trippeln", "puff", "wackeln", "herz", "tropfen", "blasen", "zisch", "rauch",
     "glitzer", "kaelte", "schimmer", "schweben", "wind", "wusch_lang", "wusch"
   ],
   "regeln": {
@@ -176,7 +180,14 @@
     "verwandlung": {"geraeusch": "magie", "staerke": 0.6, "spielraum": 0.3},
     "eis_zacken": {"geraeusch": "klirr", "staerke": 0.6},
     "feuerstrahl": {"geraeusch": "zisch", "staerke": 0.55},
-    "tropfen_platzt": {"geraeusch": "tropfen", "staerke": 0.6},
+    "tropfen_platzt": [
+      {"geraeusch": "platsch", "staerke": 0.6, "vorrang": 1, "hinweis": "der Riesentropfen zerplatzt (040)"},
+      {"geraeusch": "glitzer", "staerke": 0.4, "schicht": true, "hinweis": "Tausende Tropfen funkeln"}
+    ],
+    "riesentropfen": {"geraeusch": "blasen", "staerke": 0.4, "spielraum": 0.8, "hinweis": "der eine Wassertropfen im All wabert (040)"},
+    "traenenbogen": {"geraeusch": "blasen", "staerke": 0.45, "spielraum": 0.3, "hinweis": "Freudentränen füllen die Wasserschale (085)"},
+    "weltallgesicht": {"geraeusch": "schimmer", "staerke": 0.5, "spielraum": 0.5, "vorrang": 1, "hinweis": "das Weltall schaut herein (040)"},
+    "gedankenbild": {"geraeusch": "plopp", "staerke": 0.35, "spielraum": 0.3, "hinweis": "die Gedankenblase ploppt auf"},
     "ast_faellt": [
       {"wenn": {"art": "knacken"}, "geraeusch": "tuer", "staerke": 0.45, "hinweis": "der Ast knackt und knarrt"},
       {"wenn": {"art": "fallen"}, "geraeusch": "fallen", "staerke": 0.45},
@@ -276,6 +287,10 @@
     "steigen": {"geraeusch": "hui", "staerke": 0.4, "zeit": "anteil:0.2"},
     "aermel_zerren": {"geraeusch": "wackeln", "staerke": 0.35, "zeit": "param:anlauf", "spielraum": 0.3, "hinweis": "die Hunde-Zeichnung packt den Ärmel und zerrt (013, Teile 2 und 3)"},
     "losreissen": {"geraeusch": "wusch", "staerke": 0.4, "zeit": "anteil:0.15", "hinweis": "reißt den Arm vom zerrenden Hund los (013)"},
+    "schubbern": {"geraeusch": "kratzen", "staerke": 0.5, "spielraum": 0.3, "vorrang": 1, "hinweis": "reibt sich den Rücken am Schornstein (076); weitere Striche über die Korrektur-Datei"},
+    "schrubben": {"geraeusch": "kratzen", "staerke": 0.5, "spielraum": 0.3, "vorrang": 1, "hinweis": "schrubbt mit Besen oder Hand (076)"},
+    "brummen": {"wenn": {"koerper": {"nicht": ["anime_grollo"]}}, "geraeusch": "schnurren", "staerke": 0.4, "spielraum": 0.4, "hinweis": "brummt zufrieden (Kühlschrank, Mond)"},
+    "bellen": {"geraeusch": "bellen", "staerke": 0.5, "zeit": "anteil:0.1", "spielraum": 0.2, "hinweis": "freundliches „Wuff, wuff!“"},
     "knien": {"wenn": {"fallen": true}, "geraeusch": "plumps", "staerke": 0.4, "zeit": "plus:0.25", "hinweis": "fällt auf die Knie (013); ruhiges Hinknien bleibt still"}
   },
   "ohne_geraeusch": {
@@ -287,12 +302,11 @@
       "facepalm", "denken", "arme_verschraenken", "haende_hoch", "umarmen", "kuscheln", "klatschen", "tanzen", "roboter_tanz",
       "ententanz", "schlafen", "warten", "nehmen", "essen", "trinken", "lesen", "schreiben", "telefonieren", "melden",
       "streicheln", "leine_fuehren", "schieben", "ziehen", "verbeugen", "gaehnen", "strecken", "kopf_kratzen",
-      "fuss_tippen", "umschauen", "spaehen", "zappeln", "zittern", "brummen", "bellen", "schnueffeln", "treiben",
+      "fuss_tippen", "umschauen", "spaehen", "zappeln", "zittern", "schnueffeln", "treiben",
       "sofort_weg", "sofort_da", "rueckwaerts_zu", "zeitung_hoch", "anime_kampfstellung", "anime_faustgruss",
       "anime_keuchen", "altersstufe", "erstarren", "fluestern", "rutschen_zu", "zeichnen", "panikarme",
       "grosser_bissen", "traene_kullert", "im_arm_halten", "welpenfreude",
-      "mitgezogen_zu", "am_aermel_gezogen", "arme_ausbreiten", "abschlecken", "stemmen", "gegenstemmen", "stupsen",
-      "hand_oeffnen", "faust_an_brust", "offene_haende", "ueber_kopf_tragen"
+      "mitgezogen_zu", "am_aermel_gezogen", "arme_ausbreiten", "abschlecken", "stemmen", "gegenstemmen", "stupsen", "hand_oeffnen", "faust_an_brust", "offene_haende", "ueber_kopf_tragen", "armdruecken", "verbeugen_tief", "gebeugt", "deckel_halten"
     ]
   },
   "uebergaenge": {
@@ -311,9 +325,10 @@
       "wechsel": {"geraeusch": "wusch_lang", "staerke": 0.4},
       "teppich": {"teppich": "wind_teppich", "staerke": 0.2, "mindestens": 2.5}
     },
-    "raumschiff": {
-      "teppich": {"teppich": "weltraum_teppich", "staerke": 0.35}
-    }
+"raumschiff": {
+      "teppich": {"teppich": "weltraum_teppich", "staerke": 0.35}},
+    "weltall": {
+      "teppich": {"teppich": "weltraum_teppich", "staerke": 0.35}}
   },
   "licht": {
     "sturm": [

@@ -21,6 +21,7 @@ export function teilHoehe(masse, teil) {
     case 'kopf': case 'gesicht': return masse.kopfMitte;
     case 'augen': return masse.augen;
     case 'brust': return masse.brust;
+    case 'ruecken': return masse.ruecken ? masse.ruecken[0] : masse.brust;
     case 'hand_rechts': case 'hand_links': case 'hand': return masse.huefte * 0.95;
     case 'fuesse': case 'boden': return 0.05;
     case 'oben': return masse.hoehe + 0.25;

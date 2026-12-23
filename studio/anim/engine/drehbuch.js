@@ -15,10 +15,28 @@ import * as bau from './bau.js';
 import { textTextur } from './texte.js';
 import { partikel } from './partikel.js';
 import { zufall, hash32, rauschen, clamp, EASING } from './zeit.js';
+import { weltzeit } from './zeitlupe.js';
 import { GRAD, normWinkel } from './pose.js';
 
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 const EFFEKT_NACHLAUF = 1.6;
+
+// ---------------------------------------------------------------- Langes Ding im Arm (Besen, Speer, Fahne)
+const Q_AUF = new THREE.Quaternion(), Q_ARM = new THREE.Quaternion(), Q_WENDE = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), Math.PI);
+/**
+ * Requisiten mit userData.folgt_hand (0…1): Hängt der Arm, stehen sie senkrecht neben der Figur; zeigt er nach vorn oder
+ * oben, neigen sie sich in Armrichtung mit (ihre Oberseite zeigt dann vom Körper weg). Reine Funktion der Pose.
+ */
+function haltImArm(R, hand, versatz, richtung, folgt) {
+  hand.getWorldQuaternion(Q_ARM);
+  const armY = -new THREE.Vector3(0, 1, 0).applyQuaternion(Q_ARM).y;         // −1 = Arm hängt, 0 = waagrecht, 1 = oben
+  Q_ARM.multiply(Q_WENDE);
+  Q_AUF.setFromEuler(new THREE.Euler(0, richtung + (R.r.richtung || 0) * GRAD, 0));
+  Q_AUF.slerp(Q_ARM, folgt * EASING.sanft(clamp((armY + 0.8) / 0.65)));
+  versatz.y -= R.groesse * 0.25;
+  hand.getWorldPosition(R.obj.position).add(versatz.applyQuaternion(Q_AUF));
+  R.obj.quaternion.copy(Q_AUF);
+}
 
 // ---------------------------------------------------------------- Sichtprüfung (Kamera-Planung)
 /** Kürzester Abstand² eines Punkts c zur Strecke a + dir·[0, L]. */
@@ -207,6 +225,7 @@ export class Film {
         if (teil === 'kopf' || teil === 'gesicht') p = k.kopf.clone();
         else if (teil === 'augen') p = k.augen.clone();
         else if (teil === 'brust') p = k.mitte.clone().lerp(k.kopf, 0.45);
+        else if (teil === 'ruecken') { const [rh, rt] = m.ruecken || [m.brust, m.torso.t / 2]; p = k.punkt.clone().addScaledVector(k.dir, -rt * s).add(V(0, rh * s, 0)); }
         else if (teil === 'fuesse') p = k.punkt.clone();
         else if (teil === 'oben') p = k.kopf.clone().add(V(0, 0.45 * m.kopfSkala * s, 0));
         else if ((teil === 'hand_rechts' || teil === 'hand_links') && exakt) p = F.fig.anker[teil].getWorldPosition(V());
@@ -328,19 +347,20 @@ export class Film {
     if (this.kameraPlaene.has(spec.nr)) return this.kameraPlaene.get(spec.nr);
     let plan = null;
     const k = spec.kamera;
+    const welt = (zeit) => weltzeit(spec.zeitlupe, zeit);   // Kamera fragt in Bildzeit, die Welt lebt in Weltzeit
     const totaleDesOrts = k.preset === 'totale' && k.ziel == null && sz.ansichten.totale;
     if (k.preset && !totaleDesOrts) {
       const ctx = {
-        zielInfo: (ref, zeit) => this.zielInfo(sz, ref, zeit, false),
+        zielInfo: (ref, zeit) => this.zielInfo(sz, ref, welt(zeit), false),
         ansicht: (name, optional) => { const a = sz.ansichten[name]; if (!a && !optional) throw new Error(`Ansicht ${name} fehlt`); return a || null; },
         grenzen: sz.ort.kamera_grenzen || null, aspekt: this.aspekt, seed: this.plan.seed, vorne: sz.vorne,
         figurenIds: Object.keys(sz.figuren),
         sichtTest: (pos, ziele, ausser, zeit) => {
           let summe = 0, zu = 0;
-          for (const z of ziele) { summe += z.gewicht; if (this.strahlVersperrt(sz, pos, z.punkt, ausser, zeit)) zu += z.gewicht; }
+          for (const z of ziele) { summe += z.gewicht; if (this.strahlVersperrt(sz, pos, z.punkt, ausser, welt(zeit))) zu += z.gewicht; }
           return summe ? zu / summe : 0;
         },
-        vordergrund: (kam, motiv, ausser, zeit) => this.vordergrund(sz, kam, motiv, ausser, zeit),
+        vordergrund: (kam, motiv, ausser, zeit) => this.vordergrund(sz, kam, motiv, ausser, welt(zeit)),
       };
       if (globalThis.__ANIM_DEBUG) ctx.protokoll = [];
       plan = planeKamera(k, spec, ctx);
@@ -372,9 +392,16 @@ export class Film {
         else if (rz.an.hand === 'kopf') p = a.oben.getWorldPosition(V()).add(V(0, -0.3 * F.spur.masse.kopfSkala, 0));
         else p = a[rz.an.hand === 'links' ? 'hand_links' : 'hand_rechts'].getWorldPosition(V()).add(V(0, -R.groesse * 0.25, 0));
         const rr = F.z.richtung;
-        p.add(V(halte[0], halte[1], halte[2]).applyAxisAngle(V(0, 1, 0), rr));
-        R.obj.position.copy(p);
-        R.obj.rotation.set(0, rr + (R.r.richtung || 0) * GRAD, 0);
+        // „halte_aussen“: so weit neben der Hand (vom Körper weg), damit z. B. ein Besenkopf nicht vor dem Gesicht steht
+        const seite = rz.an.hand === 'links' ? 1 : rz.an.hand === 'rechts' ? -1 : 0;
+        const ver = V(halte[0] + seite * (R.e.halte_aussen || 0), halte[1], halte[2]);
+        const folgt = seite ? R.inner?.userData?.folgt_hand || 0 : 0;
+        if (folgt > 0) haltImArm(R, a[seite > 0 ? 'hand_links' : 'hand_rechts'], ver, rr, folgt);
+        else {
+          p.add(ver.applyAxisAngle(V(0, 1, 0), rr));
+          R.obj.position.copy(p);
+          R.obj.rotation.set(0, rr + (R.r.richtung || 0) * GRAD, 0);
+        }
         R.obj.visible = rz.sichtbar && F.z.sichtbar;
       } else if (rz.flug) {
         const f = rz.flug;
@@ -394,11 +421,15 @@ export class Film {
     }
   }
 
-  /** Einstellung (Index in plan.einstellungen) zur Zeit t vorbereiten (Szene, Figuren, Kamera, Licht …). */
-  bereiteVor(index, t) {
+  /**
+   * Einstellung (Index in plan.einstellungen) zur Bildzeit vorbereiten (Szene, Figuren, Kamera, Licht …).
+   * t = Weltzeit: gleich der Bildzeit – außer in einer Zeitlupe (zeitlupe.js); nur die Kamera bleibt in Bildzeit.
+   */
+  bereiteVor(index, tBild) {
     const E = this.plan.einstellungen[index];
     const sz = this.szenen[E.szene];
     const spec = sz.s.einstellungen.find((x) => x.nr === E.nr);
+    const t = weltzeit(spec.zeitlupe, tBild);
     for (const x of this.szenen) x.gruppe.visible = x === sz;
     this.t = t;
     const welt = this.welt;
@@ -430,8 +461,8 @@ export class Film {
 
     // 3) Kamera
     const plan = this.kameraPlan(sz, spec);
-    const kam = kameraBei(spec.kamera, spec, t, {
-      zielInfo: (ref, zeit) => this.zielInfo(sz, ref, zeit, Math.abs(zeit - t) < 1e-9),
+    const kam = kameraBei(spec.kamera, spec, tBild, {
+      zielInfo: (ref, zeit) => this.zielInfo(sz, ref, weltzeit(spec.zeitlupe, zeit), Math.abs(zeit - tBild) < 1e-9),
       ansicht: (name, optional) => { const a = sz.ansichten[name]; if (!a && !optional) throw new Error(`Ansicht „${name}“ fehlt im Ort`); return a || null; },
       grenzen: sz.ort.kamera_grenzen || null, aspekt: this.aspekt, seed: this.plan.seed, figurenIds: Object.keys(sz.figuren),
     }, plan);
@@ -500,7 +531,9 @@ export class Film {
         if (p) inst.objekt.position.copy(p);
         if (inst.folge_richtung) inst.objekt.rotation.set(0, richtung, 0);
       }
-      inst.update(t - ef.von, { dauer: ef.bis - ef.von, u: clamp((t - ef.von) / Math.max(ef.bis - ef.von, 1e-3)), kamera: welt.kamera, t, zielGroesse: this.zielGroesse(sz, ef.an) });
+      // ziel(ref): Mitte eines zweiten Ziels (Figur, „figur.teil“, Requisit, Spot, [x, y, z]) in Weltkoordinaten – z. B. für „strahl“
+      const ziel = (ref) => { const i = this.zielInfo(sz, ref, t, true); return i ? (i.art === 'spot' ? i.punkt : i.mitte).clone() : null; };
+      inst.update(t - ef.von, { dauer: ef.bis - ef.von, u: clamp((t - ef.von) / Math.max(ef.bis - ef.von, 1e-3)), kamera: welt.kamera, t, zielGroesse: this.zielGroesse(sz, ef.an), ziel });
     }
 
     // 6) Texte in der Welt

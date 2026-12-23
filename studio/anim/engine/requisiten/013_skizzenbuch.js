@@ -36,6 +36,7 @@ registriereRequisit({
     aermel: { typ: 'farbe', standard: '#1e88ff', beschreibung: 'Ärmelfarbe der Zeichenhand (wie das Oberteil der Figur)' },
     haut: { typ: 'farbe', haut: true, standard: 'hell', beschreibung: 'Hautfarbe der Zeichenhand (hell, mittel … oder #rrggbb)' },
     hand_groesse: { typ: 'zahl', min: 0.3, max: 1.6, standard: 0.66, beschreibung: 'Größe der Hand wie die Figur (0.66 = Kind, 1 = Erwachsener)' },
+    papier: { typ: 'zahl', min: 0.4, max: 1, standard: 1, beschreibung: 'Helligkeit des Papiers – kleiner (z. B. 0.7), wenn das Blatt in hellem Licht weiß überstrahlt' },
   },
   baue(ctx, o) {
     const { THREE, bau } = ctx;
@@ -55,6 +56,7 @@ registriereRequisit({
     const sb = BB - 0.012, st = TT - 0.01;
     const seite = new THREE.Mesh(new THREE.PlaneGeometry(sb, st), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.92 }));
     seite.rotation.x = -PI / 2; seite.position.set(0.006, SEITE_Y, 0);
+    if (o.papier < 1) seite.material.color.multiplyScalar(o.papier);
     seite.receiveShadow = true; seite.castShadow = false;
     inhalt.add(seite);
     g.userData.seite = seite;
@@ -139,11 +141,11 @@ registriereRequisit({
     let blatt = null, stapel = null;
     const pivot = [-BB / 2 + 0.006, SEITE_Y + 0.0009, 0];
     g.userData.blatt = (winkel, name, p) => {
-      if (!blatt) { blatt = umblattBlatt(ctx, sb - 0.008, st, lochZ, true); blatt.gruppe.position.set(...pivot); inhalt.add(blatt.gruppe); }
+      if (!blatt) { blatt = umblattBlatt(ctx, sb - 0.008, st, lochZ, true, o.papier); blatt.gruppe.position.set(...pivot); inhalt.add(blatt.gruppe); }
       blatt.setze(winkel, name, p);
     };
     g.userData.stapel = () => {
-      if (!stapel) { stapel = umblattBlatt(ctx, sb - 0.008, st, lochZ, false); stapel.gruppe.position.set(pivot[0], pivot[1] - 0.0004, pivot[2]); inhalt.add(stapel.gruppe); stapel.setze(BLATT_ENDE, null, 0); }
+      if (!stapel) { stapel = umblattBlatt(ctx, sb - 0.008, st, lochZ, false, o.papier); stapel.gruppe.position.set(pivot[0], pivot[1] - 0.0004, pivot[2]); inhalt.add(stapel.gruppe); stapel.setze(BLATT_ENDE, null, 0); }
       stapel.gruppe.visible = true;
       g.userData.stapel_an = true;
     };
@@ -162,7 +164,7 @@ registriereRequisit({
  * eigenes Canvas, nur neu gemalt, wenn sich Bild/Fortschritt ändern), Rückseite Papier. setze(winkel, name, p):
  * winkel 0 = liegt auf der Seite, π = liegt links; das Blatt biegt sich beim Umblättern (Ecke führt, fällt zuletzt).
  */
-function umblattBlatt(ctx, B, T, lochZ, bild) {
+function umblattBlatt(ctx, B, T, lochZ, bild, papier = 1) {
   const { THREE } = ctx;
   const N = 16;
   const geo = new THREE.PlaneGeometry(1, 1, N, 1);
@@ -177,7 +179,7 @@ function umblattBlatt(ctx, B, T, lochZ, bild) {
   }
   const vorne = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: tex, color: bild ? 0xffffff : 0xfbf7ec, roughness: 0.92, side: THREE.FrontSide }));
   const hinten = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: 0xf6f0e2, roughness: 0.95, side: THREE.BackSide }));
-  for (const m of [vorne, hinten]) { m.castShadow = true; m.receiveShadow = true; m.userData.keine_verdeckung = true; gruppe.add(m); }
+  for (const m of [vorne, hinten]) { if (papier < 1) m.material.color.multiplyScalar(papier); m.castShadow = true; m.receiveShadow = true; m.userData.keine_verdeckung = true; gruppe.add(m); }
   const ist = { name: null, p: -1 };
   const P = [];
   return {

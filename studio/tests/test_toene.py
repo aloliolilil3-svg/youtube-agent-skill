@@ -39,7 +39,9 @@ GERAEUSCHE = {"wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "
               "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier",   # papier: dazu am 20.12.2026
               "ticken", "uhrschlag",   # ticken, uhrschlag: dazu am 20.12.2026 (Film 012, die Zauberuhr)
               "gackern", "scheppern", "trippeln",   # dazu am 20.12.2026 (Film 013: Riesenhuhn, Hundenapf, Comic-Rennen)
-              "schnauben"}   # dazu am 23.12.2026 (Film 081: der Wolkenstier)
+              "schnauben",   # dazu am 23.12.2026 (Film 081: der Wolkenstier)
+              "kratzen", "schnurren", "bellen",   # dazu am 23.12.2026 (Film 076: der Mond am Schornstein; Hunde)
+              "knusper"}   # dazu am 23.12.2026 (Film 085: der Biss in die Gurke)
 TEPPICHE = {"regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"}
 STIMMUNGEN = {"froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"}
 SPEKTAKEL = ("aura", "aufladen", "schockwelle", "strahl", "zahlen", "plus_eins", "zeitlupe", "explosion",

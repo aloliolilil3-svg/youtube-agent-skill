@@ -38,12 +38,13 @@ finally:
 # Vereinbarte Namen (gelten für alle Teile: Zuordnung, Engine, Mischer) – genau diese, in dieser Reihenfolge;
 # „papier“ kam am 20.12.2026 dazu (Geschenk packt sich aus, Film 011), „ticken“ und „uhrschlag“ am selben Tag
 # (die Zauberuhr, Film 012), „gackern“, „scheppern“ und „trippeln“ auch (Riesenhuhn, Hundenapf, Comic-Rennen, Film 013),
-# „schnauben“ am 23.12.2026 (der Wolkenstier, Film 081)
+# „schnauben“ am 23.12.2026 (der Wolkenstier, Film 081), „kratzen“, „schnurren“ und „bellen“ am selben Tag (Film 076),
+# „knusper“ ebenso (Film 085: der Biss in die Gurke)
 EINZEL = ("wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magie", "blitz_zing", "puff", "plopp",
           "blasen", "platsch", "tropfen", "klirr", "kaelte", "rauch", "wind", "noten", "feuerwerk", "regenbogen",
           "boing", "fallen", "plumps", "knall", "donner", "aufladen", "schockwelle", "strahl", "stein", "schweben",
           "tuer", "tada", "hui", "wackeln", "herz", "zisch", "papier", "ticken", "uhrschlag", "gackern", "scheppern",
-          "trippeln", "schnauben")
+          "trippeln", "schnauben", "kratzen", "schnurren", "bellen", "knusper")
 TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich")
 RATE = 48000
 SPITZE = 10 ** (-3 / 20)
@@ -377,6 +378,88 @@ class Film081Test(unittest.TestCase):
                 self.assertLess(p[f > 6000].sum() / gesamt, 0.01)
                 self.assertLess(h[int(1.0 * RATE):].max(initial=0.0), 0.15 * h.max())
         self.assertNotIn("schnauben", g.MUSIKALISCH)
+
+
+class Film076Test(unittest.TestCase):
+    """„kratzen“, „schnurren“ und „bellen“ (dazu am 23.12.2026: der Mond am Schornstein, Film 076; Hunde)."""
+
+    @staticmethod
+    def huelle(x, fenster=0.02):
+        b = int(fenster * RATE)
+        return np.convolve(np.abs(np.asarray(x, dtype=float)).max(axis=1), np.ones(b) / b, mode="same")
+
+    @staticmethod
+    def anteil(x, unten, oben):
+        f, p = spektrum(x)
+        return float(p[(f >= unten) & (f < oben)].sum() / p[f > 20].sum())
+
+    def test_kratzen_drei_striche_ohne_kreischen(self):
+        # drei Bürstenstriche mit deutlichen Lücken, gut auf dem Handy hörbar (über die Hälfte zwischen 500 und
+        # 4000 Hz), nichts Schrilles darüber, kein Rumpeln darunter
+        for v in range(4):
+            with self.subTest(variante=v):
+                x = g.erzeuge("kratzen", v)
+                h = self.huelle(x, 0.03)
+                an = h > 0.28 * h.max()
+                starts = np.flatnonzero(np.diff(an.astype(int)) == 1) / RATE
+                gruppen = [s for i, s in enumerate(starts) if i == 0 or s - starts[i - 1] > 0.12]
+                self.assertEqual(len(gruppen), 3, starts)
+                self.assertTrue(all(0.18 <= d <= 0.3 for d in np.diff(gruppen)), gruppen)
+                self.assertGreater(self.anteil(x, 500, 4000), 0.5)
+                self.assertLess(self.anteil(x, 5000, RATE / 2), 0.02)
+                self.assertLess(self.anteil(x, 20, 100), 0.03)
+                self.assertTrue(0.6 <= len(x) / RATE <= 0.95, len(x) / RATE)
+
+    def test_schnurren_tief_weich_im_schnellen_takt(self):
+        # zwei Atemzüge (kurze Pause dazwischen), 20–32 Tupfer pro Sekunde, tief und weich – aber mit genug Klang über
+        # 150 Hz, damit ein Handy-Lautsprecher es zeigt
+        for v in range(4):
+            with self.subTest(variante=v):
+                x = g.erzeuge("schnurren", v)
+                h = self.huelle(x, 0.004)
+                h = h - np.convolve(h, np.ones(9600) / 9600, mode="same")
+                mitte = h[int(1.2 * RATE):int(1.7 * RATE)] * np.hanning(int(1.7 * RATE) - int(1.2 * RATE))
+                f = np.fft.rfftfreq(len(mitte) * 8, 1 / RATE)
+                s = np.abs(np.fft.rfft(mitte, len(mitte) * 8))
+                takt = f[(f > 10) & (f < 60)][np.argmax(s[(f > 10) & (f < 60)])]
+                self.assertTrue(20 <= takt <= 32, takt)
+                breit = self.huelle(x, 0.08)
+                self.assertLess(breit[int(0.6 * RATE):int(1.15 * RATE)].min(), 0.25 * breit.max(), "Pause zwischen Ein und Aus")
+                self.assertGreater(self.anteil(x, 150, 1000), 0.35)
+                self.assertLess(self.anteil(x, 1200, RATE / 2), 0.02)
+                self.assertTrue(1.6 <= len(x) / RATE <= 2.4)
+
+    def test_bellen_zwei_freundliche_wuffs(self):
+        # „Wuff – wuff!“: zwei kurze Beller, der zweite kräftiger; Stimme eines kleinen Hundes (Grundton 280–650 Hz),
+        # nichts Bedrohliches (kaum etwas unter 100 Hz) und nichts Schrilles
+        for v in range(4):
+            with self.subTest(variante=v):
+                x = g.erzeuge("bellen", v)
+                h = self.huelle(x)
+                erster, zweiter = h[:int(0.2 * RATE)].max(), h[int(0.22 * RATE):].max()
+                self.assertGreater(zweiter, erster)
+                self.assertLess(h[int(0.16 * RATE):int(0.24 * RATE)].min(), 0.35 * erster)
+                self.assertGreater(self.anteil(x, 250, 3000), 0.7)
+                self.assertLess(self.anteil(x, 20, 100), 0.06)
+                self.assertLess(self.anteil(x, 5000, RATE / 2), 0.02)
+                self.assertTrue(0.5 <= len(x) / RATE <= 0.8)
+
+    def test_knusper_ein_knack_dann_kauen(self):
+        # Film 085: der Biss kommt sofort (Treffpunkt ganz vorn), danach Knackser, die verklingen; nach 0,3 s einmal Kauen,
+        # leiser als der Biss; hell und saftig (vor allem 500–4000 Hz), nicht spitz, kein Rumpeln
+        for v in range(4):
+            with self.subTest(variante=v):
+                x = g.erzeuge("knusper", v)
+                h = self.huelle(x, 0.01)
+                self.assertLess(g.treffpunkt("knusper", v), 0.01)
+                biss, pause, kauen = h[:int(0.08 * RATE)].max(), h[int(0.22 * RATE):int(0.26 * RATE)].max(), h[int(0.28 * RATE):].max()
+                self.assertLess(pause, 0.25 * biss)
+                self.assertGreater(kauen, 2 * pause)
+                self.assertLess(kauen, 0.75 * biss)
+                self.assertGreater(self.anteil(x, 500, 4000), 0.75)
+                self.assertLess(self.anteil(x, 6000, RATE / 2), 0.03)
+                self.assertLess(self.anteil(x, 20, 150), 0.02)
+                self.assertTrue(0.45 <= len(x) / RATE <= 0.65, len(x) / RATE)
 
 
 class TeppichTest(unittest.TestCase):

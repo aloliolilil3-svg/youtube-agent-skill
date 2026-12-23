@@ -67,7 +67,7 @@ const GERAEUSCHE = ['wusch', 'wusch_lang', 'pling', 'muenze', 'glitzer', 'schimm
   'plopp', 'blasen', 'platsch', 'tropfen', 'klirr', 'kaelte', 'rauch', 'wind', 'noten', 'feuerwerk', 'regenbogen',
   'boing', 'fallen', 'plumps', 'knall', 'donner', 'aufladen', 'schockwelle', 'strahl', 'stein', 'schweben', 'tuer',
   'tada', 'hui', 'wackeln', 'herz', 'zisch', 'papier', 'ticken', 'uhrschlag', 'gackern', 'scheppern', 'trippeln',
-  'schnauben'];
+  'schnauben', 'kratzen', 'schnurren', 'bellen', 'knusper'];
 const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich'];
 const STIMMUNGEN = ['froehlich', 'gemuetlich', 'spannend', 'geheimnisvoll', 'weltraum', 'festlich', 'kampf'];
 const ZEITEN_MOMENT = /^(start|ende|mitte|abheben|aufsetzen|aufprall|blende_start|(anteil|plus):\d+(\.\d+)?|param:[a-z][a-z0-9_]*)$/;
@@ -312,6 +312,11 @@ function sammle(plan, db, Z, ablauf, mod) {
     if (!regel.teppich || !(bis > von)) return;
     teppiche.push({ von, bis, g: regel.teppich, staerke: staerkeVon(regel, werte), quelle, mindestens: regel.mindestens || 0 });
   };
+  // Zeitlupe einer Einstellung: Ereignisse der Welt sieht man früher oder später als im Drehbuch (engine/zeitlupe.js)
+  const bild = (s, w) => {
+    for (const e of s.einstellungen) if (e.zeitlupe && w >= e.von && w < e.bis) return mod.zeitlupe.bildzeit(e.zeitlupe, w);
+    return w;
+  };
   // Wann sieht man den Moment? „fang“: ein Effekt dieser Art beginnt gleich daneben (Schuss → der Ball
   // fliegt los). Sonst beim Start eines Ereignisses: kommt kurz danach ein Schnitt derselben Szene und läuft
   // es weiter, sieht man es erst ab dem Schnitt (z. B. Brummi erscheint 0.1 s vor dem Schnitt auf ihn).
@@ -321,9 +326,10 @@ function sammle(plan, db, Z, ablauf, mod) {
       let best = null;
       for (const ef of s.effekte) {
         if (regs.kanonisch('effekte', ef.typ) !== regel.fang) continue;
-        if (Math.abs(ef.von - t) <= (rg.fang_fenster ?? 0.3) + 1e-9 && (!best || Math.abs(ef.von - t) < Math.abs(best.von - t))) best = ef;
+        const ab = bild(s, ef.von);
+        if (Math.abs(ab - t) <= (rg.fang_fenster ?? 0.3) + 1e-9 && (best === null || Math.abs(ab - t) < Math.abs(best - t))) best = ab;
       }
-      if (best) return best.von;
+      if (best !== null) return best;
     }
     if (regel.zeit && regel.zeit !== 'start') return t;
     let schnitt = Infinity;
@@ -332,11 +338,12 @@ function sammle(plan, db, Z, ablauf, mod) {
   };
   // Regeln eines Eintrags auf ein Ereignis anwenden
   const anwenden = (eintrag, ev, quelle, s) => {
+    const gesehen = { von: bild(s, ev.von), bis: bild(s, ev.bis) };   // wie lange man es im Film sieht
     for (const regel of regelnVon(eintrag)) {
       if (!regel || !passt(regel.wenn, ev.werte)) continue;
-      if (regel.teppich) { teppich(regel, Math.max(ev.von, s.von), Math.min(ev.bis, s.bis), ev.werte, quelle); continue; }
-      const t = sichtbarAb(regel, momentZeit(regel.zeit, ev), ev, s);
-      neu(regel, t, t + (regel.spielraum || 0), ev.werte, quelle, s, ev.bis);
+      if (regel.teppich) { teppich(regel, Math.max(gesehen.von, s.von), Math.min(gesehen.bis, s.bis), ev.werte, quelle); continue; }
+      const t = sichtbarAb(regel, bild(s, momentZeit(regel.zeit, ev)), gesehen, s);
+      neu(regel, t, t + (regel.spielraum || 0), ev.werte, quelle, s, gesehen.bis);
     }
   };
   const schnitte = [];   // nur zum Anschauen (--liste): Start jeder Einstellung mit ihrem Übergang
@@ -409,6 +416,10 @@ function sammle(plan, db, Z, ablauf, mod) {
       if (kam.bewegung && Z.kamera[kam.bewegung]) {
         for (const regel of regelnVon(Z.kamera[kam.bewegung])) neu(regel, e.von, e.von, {}, `kamera:${kam.bewegung}@${anker}`, s);
       }
+      if (e.zeitlupe) {   // die Zeit wird langsam: ein tiefer, langer Wusch, wenn das Tempo fällt
+        const ab = mod.zeitlupe.strecken(e.zeitlupe).ab;
+        for (const regel of regelnVon(Z.effekte.zeitlupe)) if (regel) neu(regel, ab, ab + (regel.spielraum ?? 0.15), {}, `effekt:zeitlupe@${anker}`, s, e.bis);
+      }
       if (e.nr === 1) return;
       const art = (e.uebergang && e.uebergang.art) || 'schnitt';
       schnitte.push({ t: e.von, art, wo: `${s.id ?? s.index}#${e.nr}`, anker, ort: i === 0 && vorher && vorher.ort.name !== s.ort.name ? s.ort.name : null });
@@ -434,7 +445,7 @@ function sammle(plan, db, Z, ablauf, mod) {
     const rohLicht = (db.szenen[s.index] || {}).licht;
     (s.licht.wechsel || []).forEach((w, wi) => {
       const roh = rohLicht && rohLicht.wechsel && rohLicht.wechsel[wi];
-      lichtStrecken.push({ zu: w.zu, von: w.von, neu: true, anker: roh && roh.von != null ? String(roh.von).replace(/\s+/g, '') : String(r3(w.von)) });
+      lichtStrecken.push({ zu: w.zu, von: bild(s, w.von), neu: true, anker: roh && roh.von != null ? String(roh.von).replace(/\s+/g, '') : String(r3(w.von)) });
     });
     lichtStrecken.sort((a, b) => a.von - b.von);
     lichtStrecken.forEach((l, li) => {

@@ -108,6 +108,10 @@ NAMEN = {
     "scheppern": "Metallnapf fällt auf den Boden – Klong und Scheppern, bis er still liegt",
     "trippeln": "Comic-Rennen – schnelle, trippelnde Schritte",
     "schnauben": "Stier schnaubt – zwei tiefe, weiche Luftstöße durch die Nüstern",
+    "kratzen": "Kratzen, Schrubben – drei kurze Bürstenstriche hin und her",
+    "schnurren": "zufriedenes, tiefes Schnurren – einmal ein, einmal aus",
+    "bellen": "kleiner Hund bellt freundlich – „Wuff, wuff!“",
+    "knusper": "Biss in etwas Knackiges (Gurke, Apfel, Keks) – ein heller Knack und kurzes Kauen",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
@@ -1554,6 +1558,140 @@ def _schnauben(k):
     flattern = 1.0 + 0.3 * np.sin(2 * np.pi * 26.0 * k.ton * t + rng.uniform(0, 2 * np.pi))
     k.treff = 0.01
     return _hall(x * flattern[:, None], 0.4, 0.1, hell=0.25, samen=47)
+
+
+@_rezept("kratzen")
+def _kratzen(k):
+    # Bürste/Rücken an Backsteinen (dazugekommen am 23.12.2026 für Film 076 – der Mond reibt sich den Rücken, Besen
+    # schrubben): drei Striche hin – her – hin (0,17 s, alle 0,235 s), jeder gemaltes Rauschen 600–2600 Hz, dessen Mitte
+    # beim Hin steigt (900 → 1700 Hz) und beim Her fällt; darin rattern einzelne Borsten (62 → 88 Hz, unregelmäßig).
+    # Darunter ein weicher Körper um 250 Hz, damit es rund und wohlig bleibt. Wandert links ↔ rechts mit. Über 5 kHz
+    # fast nichts, kleiner Raum – ein gemütliches „krrz-krrz-krrz“, kein Kreischen.
+    rng = k.rng
+    z = k.zeit
+    lang, takt = 0.17 * z, 0.235 * z
+    d = 2 * takt + lang + 0.1
+    y = np.zeros((_n(d), 2))
+    for i, laut in enumerate((0.85, 0.8, 1.0)):
+        hin = i % 2 == 0
+
+        def verlauf(t, f, hin=hin):
+            u = np.clip(t / lang, 0.0, 1.0)
+            mitte = 900.0 * (1700.0 / 900.0) ** (u if hin else 1.0 - u) * k.ton
+            huelle = _rampe(t / 0.018) * _rampe((lang - t) / 0.05) * (t <= lang)
+            borsten = _band(f, mitte, 0.55) * _hp(f, 500.0, 2) * _tp(f, 3600.0, 3)
+            return huelle * (borsten + 0.5 * _band(f, 250.0 * k.ton, 0.5) * _tp(f, 420.0, 2)) * _hp(f, 130.0, 3)
+        strich = _malen(rng, lang + 0.04, verlauf, fenster=512, kanaele=1)[:, 0]
+        t = _t(lang + 0.04)
+        u = t / lang
+        ph = _phase((62.0 + 26.0 * u) * k.ton * (1.0 + 0.10 * np.interp(t, np.linspace(0, t[-1], 12), rng.uniform(-1, 1, 12))))
+        rattern = 0.32 + 0.68 * (0.5 + 0.5 * np.sin(ph + rng.uniform(0, 2 * np.pi))) ** 1.6
+        x = strich[:len(t)] * rattern
+        weg = np.clip(u, 0, 1) if hin else 1.0 - np.clip(u, 0, 1)
+        _lege(y, _pan(x, (weg - 0.5) * 0.9 * k.seite), i * takt, 0.0, laut)
+    k.treff = 0.02
+    return _hall(y, 0.25, 0.06, hell=0.35, samen=48)
+
+
+@_rezept("schnurren")
+def _schnurren(k):
+    # Zufriedenes Schnurren (dazugekommen am 23.12.2026 für Film 076 – der gekratzte Mond, auch Katze und Kühlschrank):
+    # Kehlkopf-Impulse mit 25 Hz (jeder ein weicher Tupfer bei 82, 172 und 344 Hz – die höheren, damit man es auch auf
+    # dem Handy hört), dazu im selben Takt ein leiser Atemhauch um 520 Hz. Erst einatmen (0,8 s, etwas höher und
+    # leiser), kurze Pause, dann ausatmen (1,1 s, tiefer, voller). Tiefpass 900 Hz – ganz weich, warm und schläfrig.
+    rng = k.rng
+    z = k.zeit
+    zuege = [(0.0, 0.80 * z, 27.0, 1.06, 0.75), (0.90 * z, 1.10 * z, 24.0, 0.96, 1.0)]   # (Beginn, Länge, Takt Hz, Ton, Stärke)
+    d = zuege[-1][0] + zuege[-1][1] + 0.12
+    y = np.zeros((_n(d), 2))
+    tt = _t(0.085)
+    for t0, lang, takt, ton, laut in zuege:
+        f = ton * k.ton
+        tupfer = (0.65 * np.sin(2 * np.pi * 82.0 * f * tt) * np.exp(-tt / 0.018) + np.sin(2 * np.pi * 172.0 * f * tt) * np.exp(-tt / 0.014)
+                  + 0.8 * np.sin(2 * np.pi * 344.0 * f * tt) * np.exp(-tt / 0.010) + 0.25 * np.sin(2 * np.pi * 520.0 * f * tt) * np.exp(-tt / 0.007)) * _rampe(tt / 0.003)
+        zeit = 0.0
+        while zeit < lang - 0.03:
+            u = zeit / lang
+            huelle = _rampe(u / 0.16) * _rampe((1.0 - u) / 0.24)
+            _lege(y, tupfer, t0 + zeit, 0.0, laut * float(huelle) * rng.uniform(0.86, 1.0))
+            zeit += rng.uniform(0.97, 1.03) / takt
+    t = _t(d)
+    hauch = _filter(rng.standard_normal(len(t)), ("bp", 520.0 * k.ton, 0.9), ("tp", 900.0), nachlauf=0.0)[:len(t)]
+    stark = np.zeros(len(t))
+    for t0, lang, takt, _ton, laut in zuege:
+        u = (t - t0) / lang
+        innen = (u >= 0) & (u <= 1)
+        puls = (0.5 + 0.5 * np.sin(2 * np.pi * takt * (t - t0))) ** 2
+        stark += innen * laut * _rampe(np.clip(u, 0, 1) / 0.2) * _rampe((1.0 - np.clip(u, 0, 1)) / 0.3) * (0.25 + 0.75 * puls)
+    y = _norm(y[:, 0]) + 0.16 * _norm(hauch) * stark
+    y = _filter(y, ("tp", 900.0), ("hp", 45.0), nachlauf=0.05)
+    k.treff = 0.05
+    return _hall(y, 0.3, 0.06, hell=0.2, samen=49)
+
+
+@_rezept("bellen")
+def _bellen(k):
+    # Kleiner, freundlicher Hund (dazugekommen am 23.12.2026 – Buddy und alle Hunde): „Wuff – wuff!“. Jeder Beller ein
+    # obertonreicher Ton (Teiltöne 1/r^0,8), dessen Höhe schnell hoch- und wieder herunterspringt (330 → 560 → 300 Hz in
+    # 0,13 s) und dessen Mund sich öffnet und schließt (Formanten „u“ 420/900 Hz → „a“ 850/1500 Hz → „u“); vorn ein
+    # weicher Luftstoß (w), hinten ein Hauch (ff, 900 Hz). Der zweite Beller etwas höher und kräftiger. Kleiner Raum –
+    # fröhlich, nie bedrohlich (kein Knurren, nichts über 5 kHz).
+    rng = k.rng
+    z = k.zeit
+    beller = [(0.0, 0.135, 1.0, 0.85), (0.27 * z, 0.15, 1.07, 1.0)]   # (Beginn s, Länge s, Tonfaktor, Stärke)
+    d = beller[-1][0] + 0.15 + 0.3
+    y = np.zeros((_n(d), 2))
+    for t0, lang, ton, laut in beller:
+        t = _t(lang)
+        u = t / lang
+        f0 = np.where(u < 0.32, 330.0 * (560.0 / 330.0) ** _rampe(u / 0.32), 560.0 * (300.0 / 560.0) ** _rampe((u - 0.32) / 0.68))
+        f0 = f0 * ton * k.ton * (1.0 + 0.018 * np.sin(2 * np.pi * 43.0 * t + rng.uniform(0, 2 * np.pi)))
+        auf = _rampe(np.clip(u / 0.35, 0, 1)) * _rampe(np.clip((1.0 - u) / 0.5, 0, 1))
+        f1, f2 = 420.0 + 430.0 * auf, 900.0 + 600.0 * auf
+
+        def gewicht(r, fr, f1=f1, f2=f2):
+            return r ** -0.8 * (_band(fr, f1, 0.30) + 0.65 * _band(fr, f2, 0.26) + 0.14 * _band(fr, 2500.0, 0.25))
+        stimme = _norm(_harmonisch(f0, gewicht, grenze=5000.0) * _rampe(t / 0.010) * _aus(t, lang - 0.05, 0.05))
+        th = _t(lang + 0.09)
+        hauch = _filter(rng.standard_normal(len(th)), ("bp", 900.0 * k.ton, 0.7), ("tp", 3000.0), nachlauf=0.0)[:len(th)]
+        hauch = _norm(hauch) * (0.30 * np.exp(-((th - 0.012) / 0.014) ** 2) + 0.17 * np.exp(-((th - lang) / 0.035) ** 2))
+        wuff = np.zeros(len(th))
+        wuff[:len(t)] += stimme
+        wuff += hauch
+        tupf = np.sin(2 * np.pi * 150.0 * ton * th) * np.exp(-th / 0.030) * _rampe(th / 0.004)
+        _lege(y, wuff + 0.30 * tupf, t0, 0.10 * k.seite * (1 if t0 else -1), laut)
+    k.treff = 0.03
+    return _hall(y, 0.35, 0.09, hell=0.35, samen=50)
+
+
+@_rezept("knusper")
+def _knusper(k):
+    # Biss in eine Gurke (dazugekommen am 23.12.2026 für Film 085 – gilt für alles Knackige): ein kräftiger, heller Knack
+    # (drei Klicks in 12 ms über Rauschen um 2,4 kHz, darunter ein kurzer Körper um 620 Hz = der Biss), sofort danach
+    # 12–16 kleine Knackser, die in 0,17 s verklingen; 0,3 s später einmal Kauen: dasselbe weicher und tiefer. Über
+    # 6 kHz fast nichts, winziger Raum – ein saftiges „Knack-krsch … krsch“, nicht spitz.
+    rng = k.rng
+    z = k.zeit
+    y = np.zeros((_n(0.30 * z + 0.26), 2))
+    for start, laut, mitte, zahl in ((0.0, 1.0, 2400.0, int(rng.integers(12, 17))), (0.30 * z, 0.42, 1700.0, int(rng.integers(9, 13)))):
+        def biss(t, f, mitte=mitte):
+            huelle = _rampe(t / 0.0015) * np.exp(-t / 0.016)
+            return huelle * (_band(f, mitte * k.ton, 0.8) * _hp(f, 700.0) + 0.7 * _band(f, 620.0 * k.ton, 0.5)) * _tp(f, 5500.0, 4)
+
+        def krsch(t, f, mitte=mitte):
+            huelle = _rampe((t - 0.012) / 0.02) * np.exp(-np.maximum(t - 0.02, 0.0) / 0.055)
+            return 0.30 * huelle * _band(f, 0.9 * mitte * k.ton, 0.9) * _hp(f, 700.0) * _tp(f, 5000.0, 4)
+        seite = 0.12 * k.seite * (1 if start else -1)
+        _lege(y, _malen(rng, 0.09, biss, fenster=128, kanaele=1)[:, 0], start, seite, laut)
+        _lege(y, _malen(rng, 0.22, krsch, fenster=256, kanaele=1)[:, 0], start, -seite, laut)
+        for versatz in (0.0, 0.005, 0.012):
+            _lege(y, _klick(rng, 1500.0, 4200.0, tau=0.0011), start + versatz, seite, 0.9 * laut)
+        for _ in range(zahl):
+            u = rng.random() ** 1.5
+            _lege(y, _klick(rng, 1100.0, 3900.0, tau=rng.uniform(0.0007, 0.0016)), start + 0.02 + 0.17 * u,
+                  rng.uniform(-0.35, 0.35), laut * (1.0 - 0.75 * u) * rng.uniform(0.25, 0.6))
+    k.treff = 0.004
+    return _hall(y, 0.22, 0.05, hell=0.4, samen=52)
 
 
 # --------------------------------------------------------------------------- Rezepte: Teppiche (nahtlos)

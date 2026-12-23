@@ -119,6 +119,7 @@ export function masseObjekt(o) {
     reichweite: o.reichweite ?? 0.4,
     art: o.art,
   };
+  if (o.ruecken) m.ruecken = o.ruecken;   // [Höhe, Abstand nach hinten] für das Ziel „figur.ruecken“
   return m;
 }
 

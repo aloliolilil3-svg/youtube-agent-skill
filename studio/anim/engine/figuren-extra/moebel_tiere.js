@@ -16,7 +16,7 @@ import { symbolGruppe, masseObjekt, anker, clamp, zahlAus } from './koerper_werk
 const PI = Math.PI;
 const SITZ_BEIN = PI / 2 - 0.06;
 
-function moebelMasse(G) {
+export function moebelMasse(G) {
   // Breite Möbel (Sofa, Toaster) passen sonst nicht ins Hochformat: die Kamera rahmt nach der Höhe
   // (Höhe / 1.95 m = Bildgröße) – deshalb zählt die Breite mit.
   const rahmen = Math.max(G.hoehe, G.b * 1.6);
@@ -29,6 +29,7 @@ function moebelMasse(G) {
     kopf_b: G.gb, kopf_h: G.gh, kopf_t: 0.1, hals: G.gy - G.gh / 2,
     kopfMitte: G.gy, augen: G.gy + 0.04 * G.gh / 0.47, hoehe: rahmen, brust: G.hoehe * 0.55,
     breite: G.b, schritt: Math.max(0.2, 0.28 * Math.sqrt(G.hoehe)), reichweite: 0.45,
+    ruecken: [G.ruecken ?? G.hoehe * 0.55, G.t / 2],
   });
 }
 
@@ -36,7 +37,7 @@ function moebelMasse(G) {
  * Gemeinsamer Bau. S.geometrie(g, a) → { b, t, hoehe, fuss, gb, gh, gy, gz, gneigung, hop, leine: [x,y,z] };
  * S.baue(teile) baut das Möbel in teile.koerper und liefert { tuer?, toast?, schirm?, schwanz? }.
  */
-function baueMoebel(ctx, a, S) {
+export function baueMoebel(ctx, a, S) {
   const THREE = ctx.THREE;
   const g = a.groesse ?? 1;
   const G = S.geometrie(g, a);
@@ -73,6 +74,7 @@ function baueMoebel(ctx, a, S) {
   A.hand_links = anker(THREE, koerper, [G.b / 2 + 0.02, G.hoehe * 0.55, G.t / 2 - 0.05]);
   A.brust = anker(THREE, koerper, [0, G.hoehe * 0.55, G.t / 2]);
   A.mitte = anker(THREE, koerper, [0, G.hoehe * 0.5, 0]);
+  A.ruecken = anker(THREE, koerper, [0, m.ruecken[0], -m.ruecken[1]]);
   A.fuesse = anker(THREE, wurzel, [0, 0.03, 0]);
   wurzel.userData.leinen_punkt = anker(THREE, koerper, G.leine || [0, G.hoehe * 0.4, G.t / 2]);
   const sym = symbolGruppe(THREE, Math.max(0.7, m.kopfSkala));
@@ -104,7 +106,7 @@ function baueMoebel(ctx, a, S) {
       const hebL = clamp(clamp((Math.abs(p.arm_l[2]) - 0.7) / 1.4) + clamp((-p.arm_l[0] - 1.0) / 1.0));
       heb = Math.max(hebR, hebL);
       schwanzPose = p.schwanz || [0, 0, 0];
-      if (teile.pose) teile.pose({ heb, hebR, hebL, hop: hopNorm, schwanz: schwanzPose, sitzen: s, liegen: q });
+      if (teile.pose) teile.pose({ heb, hebR, hebL, hop: hopNorm, schwanz: schwanzPose, sitzen: s, liegen: q, p });
     },
     setzeGesicht(P0, t) {
       const P = gesicht.setze(P0, t);

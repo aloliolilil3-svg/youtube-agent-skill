@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 24 · Requisit: 101 · Effekt: 54 · Aktion: 140 · Ausdruck: 62 · Frisur: 26 · Accessoire: 51 · Motiv: 25 · Körper: 16 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 15 · Übergang: 5
+Stand: Ort: 25 · Requisit: 114 · Effekt: 65 · Aktion: 146 · Ausdruck: 64 · Frisur: 26 · Accessoire: 61 · Motiv: 25 · Körper: 18 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 24 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -322,6 +322,7 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `haus_mit_garten`,
 | `tor_offen` | Zahl (≥ 0, ≤ 1) | `0` | eingebautes Tor: 0 = zu, 1 = weit offen (in den Garten) |
 | `hundehuette` | true/false | `true` | Hundehütte im Garten |
 | `nachbarn` | true/false | `true` | bunte Nachbarhäuser und Häuser gegenüber |
+| `wolken` | ganze Zahl (≥ 0, ≤ 8) | `8` | Wolken am Himmel (0 = klarer Himmel, z. B. für Sterne und Monde) |
 
 **Spots**
 
@@ -1230,6 +1231,53 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `forest`, `lichtun
 |---|---|
 | `wegweiser` | Brett am Wegweiser (1.0 × 0.3 m), ohne Text „ZUM SEE“ |
 
+### `weltall`
+
+Offenes Weltall mit buntem Nebel-Himmel und Sternen; links ein kleiner Feuerplanet mit Lava und Vulkanen, rechts ein kleiner Eisplanet, auf denen Figuren stehen – in der Mitte viel Platz (z. B. für den „riesentropfen“).
+
+Art: **außen** · Standardlicht: `weltall` · Aliase: `offenes_all`, `sternenmeer`, `outer_space`, `galaxie`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `feuerplanet` | true/false | `true` | kleiner Feuerplanet links |
+| `eisplanet` | true/false | `true` | kleiner Eisplanet rechts |
+| `see` | Zahl (≥ 0, ≤ 1) | `0` | See oben auf dem Feuerplaneten (0 = trocken, 1 = voll; Spot „see“) |
+| `schnee` | Zahl (≥ 0, ≤ 1) | `0` | dicke Schneedecke auf dem Eisplaneten (0 … 1) |
+| `heimat` | true/false | `false` | kleiner blau-grüner Heimatplanet weit hinten unten |
+| `brocken` | ganze Zahl (≥ 0, ≤ 80) | `26` | eckige Felsbrocken, die ringsum schweben |
+| `himmel` | Zahl (≥ 0.2, ≤ 2) | `1` | Helligkeit der Nebel und Sterne |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `eisplanet` | `[5.4,0,0]` | -30° | stehen | – | oben auf dem Eisplaneten, Blick schräg zur Kamera |
+| `fern_oben` | `[2,26,-14]` | 0° | stehen | – | weit oben hinten |
+| `fern_unten` | `[-1.5,-16,14]` | 180° | stehen | – | weit unten (zum Heranfliegen von zu Hause) |
+| `feuerplanet` | `[-5.4,0,0]` | 30° | stehen | – | oben auf dem Feuerplaneten, Blick schräg zur Kamera |
+| `links_schweben` | `[-2.6,5,4.6]` | 60° | stehen | – | schwebt links vor der Mitte |
+| `mitte` | `[0,7,0]` | 0° | ablage | – | freie Mitte zwischen den Planeten (großer Tropfen: Mitte etwa hier) |
+| `rechts_schweben` | `[2.6,5,4.6]` | -60° | stehen | – | schwebt rechts vor der Mitte |
+| `see` | `[-5.4,0,0]` | 20° | sitzen | 0.02 | im See auf dem Feuerplaneten (mit "see": 1) |
+| `vor_mitte` | `[0,5.4,5.5]` | 180° | stehen | – | schwebt vor der Mitte, Blick hinein (Rakete vor dem Tropfen) |
+| `vor_mitte_vorn` | `[0,5.4,5.5]` | 0° | stehen | – | schwebt vor der Mitte, Blick zur Kamera |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `eis` | auf den Eisplaneten |
+| `feuer` | auf den Feuerplaneten |
+| `mitte` | auf die Mitte (den Tropfen) |
+| `totale` | alles auf einmal: beide Planeten, die Mitte und der Himmel darüber |
+| `weit` | von weit weg, viel Himmel über der Mitte (für das Gesicht des Weltalls) |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `wohnzimmer`
 
 Gemütliches Wohnzimmer: Sofa, Couchtisch, Sessel, Stehlampe, Fenster mit Sonne, Fernseher, Regal, Tür.
@@ -1385,6 +1433,17 @@ Großer, eckiger Parkbaum mit einem schweren Ast, der zur Seite (+X) ragt – kn
 | `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der auch der Wind stillsteht (Zeit angehalten; 0 = nie) |
 | `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der er wieder weht (0 = bleibt still) |
 
+### `besen`
+
+Besen (1.45 m) mit rotem Kopf, Borsten oben. In der hängenden Hand steht er senkrecht neben dem Kopf (Gesicht frei), zeigt der Arm nach vorn, neigt er sich mit nach vorn (Geste „schrubben“). · Größe ≈ 1.5 m · Halten: mit einer Hand · Aliase: `broom`, `schrubber`, `hexenbesen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f0cf73` | Borsten |
+| `kopf` | Farbe | `#d9402f` | Besenkopf |
+| `stiel` | Farbe | `#b9834f` | Stiel |
+| `neigen` | Zahl (≥ 0, ≤ 1) | `0.45` | wie stark er dem Arm folgt (0 = bleibt senkrecht) |
+
 ### `bett`
 
 Kinderbett mit Kissen und Decke (Liegehöhe ≈ 0.52 m, Kopfende hinten). · Größe ≈ 2.1 m · Halten: mit beiden Händen · Aliase: `bed`
@@ -1393,6 +1452,22 @@ Kinderbett mit Kissen und Decke (Liegehöhe ≈ 0.52 m, Kopfende hinten). · Gr�
 |---|---|---|---|
 | `farbe` | Farbe | `#7ec8f2` | Bettdecke |
 | `rahmen` | Farbe | `#c08a5a` | Holzrahmen |
+
+### `blumenbeet`
+
+Garten aus vielen eckigen Blumen, der mit dem Effekt „oeffnen“ in einer Welle von der Mitte nach außen aus dem Boden ploppt (0 = nichts … 1 = alles blüht). · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `garten_waechst`, `blumengarten`, `flower_garden`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `breite` | Zahl (≥ 0.5, ≤ 30) | `6` | Breite (m) |
+| `tiefe` | Zahl (≥ 0.5, ≤ 30) | `3` | Tiefe (m) |
+| `anzahl` | ganze Zahl (≥ 3, ≤ 600) | `130` | Anzahl Blumen |
+| `hoehe` | Zahl (≥ 0.1, ≤ 3) | `0.5` | Höhe der Blumen (m) |
+| `farben` | Liste |  | Blütenfarben (Standard bunt) |
+| `form` | `rund` \\| `stern` | `rund` | Blüten: rund oder stern (Sternblumen) |
+| `leuchten` | Zahl (≥ 0, ≤ 3) | `0` | Blüten glühen in ihrer Farbe (Sternblumen bei Nacht 0.5, kräftige Farben) |
+| `freihalten` | Liste |  | Kreise ohne Blumen [[x, z, radius], …] relativ zur Beetmitte (z. B. wo Figuren stehen) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Anfangszustand (0 = nichts zu sehen, 1 = alles blüht) |
 
 ### `bonbonglas`
 
@@ -1573,6 +1648,15 @@ Riesige Götterhand aus leuchtenden, halb durchsichtigen Goldwürfeln (1 = etwa 
 | `licht` | Zahl (≥ 0, ≤ 4) | `1` | warmes Licht vor der Handfläche auf die Umgebung (0 = keins, spart Rechenzeit) |
 | `schweben` | ganze Zahl (≥ 0, ≤ 120) | `28` | kleine Goldwürfel, die vom Arm aufsteigen |
 
+### `gurke`
+
+Salatgurke zum Essen; „bisse“ 0–3 macht sie kürzer (helle Schnittfläche) · Größe ≈ 0.36 m · Halten: mit einer Hand · Aliase: `cucumber`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `bisse` | ganze Zahl (≥ 0, ≤ 3) | `0` | wie oft abgebissen |
+| `quer` | Zahl (≥ -180, ≤ 180) | `0` | Drehung in der Hand (Grad) |
+
 ### `handy`
 
 Smartphone mit leuchtendem Bildschirm und eigenem Text (z. B. „1 neue Nachricht“). · Größe ≈ 0.22 m · Halten: mit einer Hand · Aliase: `smartphone`, `phone`, `telefon`
@@ -1629,6 +1713,16 @@ Sofortbild (0.2 × 0.24 m) von Buddy, dem golden-braunen Klötzchen-Welpen mit r
 |---|---|---|---|
 | `zeigt` | `vorne` \\| `figur` | `vorne` | Bild zeigt nach vorn (zum Zuschauer) oder zur haltenden Figur |
 | `rahmen` | Farbe | `#fbfaf5` | weißer Rand |
+
+### `hut_lose`
+
+einzelner Hut zum Fliegen, Fallen oder Halten: Kappe, Sonnenhut, Holzdeckel oder kleine Schale · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `loose_hat`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `kappe` \\| `sonnenhut` \\| `deckel` \\| `schale` | `kappe` | was |
+| `farbe` | Farbe | `#ff8a1f` | Farbe / Band |
+| `mass` | Zahl (≥ 0.3, ≤ 3) | `1` | Größe |
 
 ### `karton`
 
@@ -1909,6 +2003,26 @@ Riesige Zwei-Mann-Säge: langes, unten bauchiges Stahlblatt mit Zähnen und je e
 | `saegen` | Zahl (≥ 0, ≤ 4) | `0` | Sägezüge pro Sekunde (0 = still) |
 | `hub` | Zahl (≥ 0.05, ≤ 2) | `0.45` | Weg eines Sägezugs zu jeder Seite (m) |
 
+### `riesentropfen`
+
+Riesiger, schimmernder Wassertropfen, der schwebt ("groesse" = Radius in m): bricht den Sternenhimmel, glänzt und wabert; kocht, vereist mit Zacken, wird auseinandergezogen oder zur Träne mit dem Effekt „riesentropfen“, platzt mit „tropfen_platzt“. · Größe ≈ 2 m · Halten: mit beiden Händen · Aliase: `grosser_tropfen`, `wasserkugel`, `giant_drop`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#0f5fd0` | Tiefe des Wassers |
+| `farbe_hell` | Farbe | `#5fe0ff` | helles, durchleuchtetes Wasser |
+| `leuchten` | Zahl (≥ 0, ≤ 3) | `1` | wie hell das Wasser von innen leuchtet |
+| `wackeln` | Zahl (≥ 0, ≤ 1) | `0.04` | Grund-Wabern (0.04 = ruhig, 0.2 = zittert stark) |
+| `kochen` | Zahl (≥ 0, ≤ 1) | `0` | brodelt (0 … 1) |
+| `hitze` | Zahl (≥ 0, ≤ 1) | `0` | linke Seite glüht orange (0 … 1) |
+| `frost` | Zahl (≥ 0, ≤ 1) | `0` | rechte Seite weiß gefroren (0 … 1) |
+| `eis` | Zahl (≥ 0, ≤ 1.5) | `0` | Eiszacken aus der rechten Hälfte (0 … 1) |
+| `dehnen` | Zahl (≥ 0, ≤ 2) | `0` | zur Seite gezogen (0.6 = deutlich) |
+| `taille` | Zahl (≥ 0, ≤ 0.95) | `0` | in der Mitte eingeschnürt (0 … 0.9) |
+| `traene` | Zahl (≥ 0, ≤ 1) | `0` | Tränenform: oben spitz (0 … 1) |
+| `klein` | Zahl (≥ 0, ≤ 1) | `0` | geschrumpft (0 = volle Größe, 1 = weg) |
+| `zacken` | ganze Zahl (≥ 0, ≤ 80) | `34` | Anzahl Eiszacken |
+
 ### `roboter`
 
 Klötzchen-Roboter mit leuchtenden Augen (≈ 1.2 m; kleiner über „groesse“). · Größe ≈ 1.25 m · Halten: mit beiden Händen · Aliase: `robot`
@@ -2015,6 +2129,21 @@ Schmetterlingsnetz am langen Stiel. · Größe ≈ 1.4 m · Halten: mit einer Ha
 | `farbe` | Farbe | `#ffffff` | Netz |
 | `stiel` | Farbe | `#b9834f` |  |
 
+### `schornstein`
+
+Gemauerter Schornstein fürs Dach: einzelne Ziegel mit hellen Fugen, Kappe und Tontopf; auf Wunsch schief und mit einer Lücke (genau so groß wie der Brocken im Mondrücken). Kippen im Film: Effekt „oeffnen“ (0 = gerade, 1 = 8° schief). · Größe ≈ 3.4 m · Halten: mit beiden Händen · Aliase: `kamin_dach`, `chimney`, `schlot`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#a8483a` | Ziegelfarbe (wie das Dach) |
+| `fuge` | Farbe | `#e4d8c6` | Fugenfarbe |
+| `breite` | Zahl (≥ 0.3, ≤ 3) | `0.8` | Kantenlänge (m) |
+| `hoehe` | Zahl (≥ 0.5, ≤ 8) | `3.4` | Höhe ohne Kappe (m) – so weit nach unten bauen, dass er im Dach steckt |
+| `schief` | Zahl (≥ 0, ≤ 1) | `0` | wie schief er von Anfang an steht (1 = 8° zur eigenen rechten Seite) |
+| `luecke` | true/false | `false` | oben fehlen drei Ziegel |
+| `luecke_seite` | `vorn` \\| `rechts` \\| `hinten` \\| `links` | `vorn` | Seite der Lücke |
+| `topf` | true/false | `true` | Tontopf oben |
+
 ### `schrank`
 
 Kleiderschrank mit zwei Türen (öffnen mit „oeffnen“ – zum Verstecken!). · Größe ≈ 2 m · Halten: mit beiden Händen · Aliase: `kleiderschrank`, `wardrobe`
@@ -2104,6 +2233,26 @@ Großer gestreifter Sonnenschirm mit Ständer. · Größe ≈ 2.5 m · Halten: m
 | `farbe2` | Farbe | `#ffffff` |  |
 | `radius` | Zahl (≥ 0.5, ≤ 3) | `1.2` |  |
 
+### `spielbrett`
+
+Damebrett 6 × 6 mit dickem Holzrahmen und Messingecken (0.6 m breit), liegt auf dem Tisch. Oberkante 4 cm über der Unterseite; Feldmitten im Abstand von 8.8 cm (x und z = ±0.044, ±0.132, ±0.22). · Größe ≈ 0.56 m · Halten: mit beiden Händen · Aliase: `damebrett`, `game_board`, `checkers_board`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f4e9cf` | helle Felder |
+| `farbe2` | Farbe | `#33508f` | dunkle Felder |
+| `rand` | Farbe | `#7a4a2a` | Holzrahmen |
+
+### `spielstein`
+
+Eckiger Spielstein (7 cm) mit Stufe für das Spielbrett (steht mit y = 0.04 über der Brett-Unterseite), z. B. Silber "#e6ecf8" oder Koralle "#ff6a3d"; als Dame doppelt so hoch. · Größe ≈ 0.07 m · Halten: mit einer Hand · Aliase: `damestein`, `game_piece`, `checker`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e6ecf8` |  |
+| `leuchten` | Zahl (≥ 0, ≤ 2) | `0.05` | eigenes Leuchten |
+| `dame` | true/false | `false` | zwei Steine übereinander |
+
 ### `sportwagen`
 
 Flacher Sportwagen (≈ 4.3 m) in glänzendem Gold mit rotem Rennstreifen, Heckspoiler und Goldfelgen – fährt mit „bewegen“ (Räder drehen sich). · Größe ≈ 4.3 m · Halten: mit beiden Händen · Aliase: `goldener_sportwagen`, `sports_car`
@@ -2144,6 +2293,16 @@ Bleistift mit Radiergummi – liegend (Standard, z. B. auf dem Tisch) oder aufre
 | `farbe` | Farbe | `#f7cf2d` |  |
 | `liegend` | true/false | `true` | liegt flach (false = steht aufrecht) |
 
+### `strohhalm`
+
+Langer, rot-weiß gestreifter Knick-Strohhalm: Mundstück am Ursprung (zeigt nach −Z zum Gesicht), der Halm reicht „laenge“ Meter nach +Z. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `trinkhalm`, `straw`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laenge` | Zahl (≥ 0.2, ≤ 6) | `1.2` | Länge (m) |
+| `farbe` | Farbe | `#e0403a` | Streifen |
+| `schleife` | true/false | `true` | mit lustigem Looping in der Mitte |
+
 ### `stuhl`
 
 Holzstuhl (Sitzhöhe 0.45 m; Figur mit "pos" und "haltung": "sitzen" daraufsetzen). · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `chair`
@@ -2151,6 +2310,25 @@ Holzstuhl (Sitzhöhe 0.45 m; Figur mit "pos" und "haltung": "sitzen" daraufsetze
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#a0683c` |  |
+
+### `sumoring`
+
+Sumo-Ring: runder Sandkreis mit Strohseil und zwei weißen Startlinien · Größe ≈ 4.5 m · Halten: mit beiden Händen · Aliase: `dohyo`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 1, ≤ 4) | `2.28` | Innenradius (m) |
+
+### `tablett`
+
+Holztablett mit Gläsern voll Limonade; „kippen“ und „vor“ neigen es – die Limonade bleibt trotzdem im Glas · Größe ≈ 0.6 m · Halten: mit beiden Händen · Aliase: `tray`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kippen` | Zahl (≥ -80, ≤ 80) | `0` | zur Seite kippen (Grad) |
+| `vor` | Zahl (≥ -80, ≤ 80) | `0` | nach vorn kippen (Grad) |
+| `glaeser` | ganze Zahl (≥ 0, ≤ 5) | `3` | Gläser |
+| `groesse_glas` | Zahl (≥ 0.5, ≤ 3) | `1.25` | Glasgröße |
 
 ### `taschenuhr`
 
@@ -2220,6 +2398,20 @@ Roter Toaster mit zwei Toastscheiben – mit „oeffnen“ springt der Toast her
 |---|---|---|---|
 | `farbe` | Farbe | `#d9534f` | Gehäuse |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = ganz offen (animiert öffnen: Effekt „oeffnen“) |
+
+### `topfblume`
+
+Einzelne große Blume in einer gelben Teekanne (oder im Topf); mit dem Effekt „oeffnen“ blüht sie auf (0 = verwelkt … 1 = blüht), mit "zu": true verwelkt sie. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `blume_im_topf`, `teekannenblume`, `flower_pot`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff5fa2` | Blütenblätter |
+| `mitte` | Farbe | `#ffd23f` | Blütenmitte |
+| `form` | `rund` \\| `stern` | `rund` | Blüte: rund (8 Blätter) oder stern (Sternblume mit 5 Zacken) |
+| `leuchten` | Zahl (≥ 0, ≤ 3) | `0.18` | wie stark die Blüte glüht, wenn sie blüht (Sternblume bei Nacht 1.2) |
+| `gefaess` | `teekanne` \\| `topf` | `teekanne` | worin sie steht |
+| `gefaessfarbe` | Farbe | `#ffd23f` | Farbe von Kanne oder Topf |
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | Anfangszustand (0 = verwelkt, 1 = blüht) |
 
 ### `uhr`
 
@@ -2307,6 +2499,20 @@ Großer, glänzender Regentropfen, der in der Luft hängt (Zeit angehalten) – 
 | `radius` | Zahl (≥ 0.01, ≤ 1) | `0.04` | Radius des runden Teils (m); hängt mit der Unterseite auf „pos“ |
 | `farbe` | Farbe | `#a8d8ff` | Farbe |
 
+### `weltallgesicht`
+
+Das Gesicht des Weltalls: zwei stille Monde, die in Wahrheit Augen sind – blinzeln, schauen traurig, froh oder zur Seite, Sterne formen Brauen und Mund (Zustand wechselt der Effekt „weltallgesicht“; Ursprung zwischen den Augen, 1 = Radius eines Auges). · Größe ≈ 6 m · Halten: mit beiden Händen · Aliase: `himmelsaugen`, `mond_augen`, `space_face`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zustand` | `monde` \\| `augen` \\| `traurig` \\| `froh` \\| `staunen` \\| `zu` | `monde` | Anfangszustand (monde = man sieht nur zwei Monde) |
+| `abstand` | Zahl (≥ 2.1, ≤ 12) | `3.7` | Abstand der Augenmitten (in Augen-Radien) |
+| `mund_tiefe` | Zahl (≥ 1.5, ≤ 10) | `4.6` | wie weit der Mund unter den Augen sitzt (in Augen-Radien) |
+| `iris` | Farbe | `#6a4dff` | Farbe der Iris |
+| `glanz` | Zahl (≥ 0.2, ≤ 3) | `0.9` | Helligkeit der Monde |
+| `hof` | Zahl (≥ 0, ≤ 2) | `0.6` | Lichthof um die Monde |
+| `nebel` | Farbe | `#7a4dff` | Schimmer des Gesichts im Nebel |
+
 ### `zauberstab`
 
 Zauberstab mit leuchtendem Stern (passt zu den Effekten „magie“ und „funkeln“). · Größe ≈ 0.45 m · Halten: mit einer Hand · Aliase: `magic_wand`
@@ -2343,23 +2549,27 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `anime_blitze` | Knisternde Zickzack-Blitze (Funken) flackern um ein Ziel – Funkenfaust, geladene Spulen, Energie. | 1.2 s | ja (`an`/`pos`) | `anime_funkenblitze`, `anime_sparks` |
 | `anime_bodenring` | Leuchtender Ring am Boden, der sich im Kreis aufbaut und immer heller wird (jemand rennt im Kreis und lädt sich auf). | 2 s | ja (`an`/`pos`) | `anime_ladering` |
 | `anime_dreisprung` | Signatur-Attacke „Dreisprung-Funke“: ein dicker Lichtbogen springt dreimal über den Boden wie ein flacher Stein übers Wasser – jeder Aufsetzer ein leuchtender Ring, jeder Sprung größer, der dritte endet in einer Funkenkuppel. | 1.4 s | ja (`an`/`pos`) | `anime_dreisprung_funke` |
-| `anime_druckwelle` | Ringförmige Druckwelle fegt über den Boden: heller Ring, durchsichtige Wand und eine Staubwalze nach außen. | 1.2 s | ja (`an`/`pos`) | `anime_shockwave` |
+| `anime_druckwelle` | Ringförmige Druckwelle fegt über den Boden: heller Ring, durchsichtige Wand und eine Staubwalze nach außen. | 1.2 s | ja (`an`/`pos`) | `anime_shockwave`, `schockwelle`, `druckwelle` |
 | `anime_kuppel` | Kuppelförmige Energie-Explosion: zwei leuchtende Halbkugeln (zwei Farben) wachsen über den Ort, dazu Staubkuppel und Funken. | 1.6 s | ja (`an`/`pos`) | `anime_dome` |
 | `anime_risse` | Leuchtende Sechseck-Risse breiten sich vom Ziel im Boden aus, glühen auf und bleiben liegen (Stampfen, Säulenbeben). | 1.5 s | ja (`an`/`pos`) | `anime_cracks` |
 | `anime_tempolinien` | Anime-Fokuslinien: weiße Strahlen vom Bildrand zur Mitte, die schnell flackern (Tempo, Spannung, Aufprall) – um die Kamera. | 1 s | nein (um die Kamera) | `anime_fokuslinien`, `anime_speedlines` |
 | `ast_faellt` | Bewegt den schweren Ast eines „baum_mit_ast“: „knacken“ (Ruck, Bruchstelle, Blätter), „fallen“ (reißt ab, fällt bis „ziel_hoehe“ und friert bei „bis“ ein) und „landen“ (kracht ins Gras, Staub und Blätter) – je ein Eintrag, nacheinander. | 0.5 s | nein (um die Kamera) | `ast_bricht`, `ast_abbrechen`, `branch_fall` |
 | `atembild` | Atemwolke strömt aus dem Mund einer Figur ("an": "pia.gesicht") und formt sich zu einem weißen Wolkenbild (Herz, Stern, Tanne, Schneemann, Mond, Fisch, Katze, Wolkenberge, Riesenwolke), das zur Kamera schaut, aufsteigt und funkeln oder schneien kann; dazu „woelkchen“ und „dampf“. | 3 s | ja (`an`/`pos`) | `atemwolke`, `hauchbild`, `wolkenbild` |
 | `atemstrahl` | Dicker Strom aus Atemwolke: quillt aus dem Mund einer Figur ("an": "jori.gesicht") in einem Bogen bis zu einem Punkt in der Welt ("ziel") und wird dabei immer dicker – für „alles kommt auf einmal heraus“. | 2.5 s | ja (`an`/`pos`) | `atemstrom`, `hauchstrahl` |
+| `aufladen` | Energie sammeln: Lichtstreifen fliegen immer schneller von allen Seiten ins Ziel (z. B. "an": "leo.hand_rechts"), eine Lichtkugel wächst und entlädt sich genau bei „bis“ in einem Blitz – direkt danach passt „strahl“ oder „schockwelle“. | 1.5 s | ja (`an`/`pos`) | `energie_sammeln`, `kraft_sammeln`, `charge`, `charge_up` |
+| `aura` | Kraft-Aura um eine Figur: helle Flammen-Hülle hinter dem Körper, Funken steigen auf, Lichtschein am Boden – auch bei Tageslicht gut zu sehen. "wachsen": 1.6 = wird bis zum Ende immer größer (Kraft steigt). | 2 s | ja (`an`/`pos`) | `kraft_aura`, `power_aura`, `energie_aura`, `superkraft` |
 | `baum_faellt` | Fällt ein Requisit „waldbaum“: neigt sich erst langsam (knackt), kippt dann immer schneller um den Stumpf in seine „fallrichtung“, kracht nach „aufprall“ Sekunden ins Gras, federt einmal nach und bleibt liegen (Staub und Ton beim Aufschlag als eigene Effekte dazulegen). | 1.6 s | nein (um die Kamera) | `baum_faellen`, `umstuerzen`, `tree_fall`, `timber` |
 | `bewegen` | Bewegt ein Requisit zwischen „von“ und „bis“ an einen Zielpunkt – fahren (Räder drehen sich), rollen, hüpfen, im Bogen fliegen; danach bleibt es dort. | 2 s | nein (um die Kamera) | `fahren`, `fahrt`, `rollen`, `requisit_bewegen` |
 | `bild_entsteht` | Ein Bild entsteht Strich für Strich auf einem „skizzenbuch“ („requisit“ – andere Requisiten bleiben unverändert): erst die Umrisse, dann das Ausmalen – zwischen „von“ und „bis“ vom Fortschritt „von_fortschritt“ zu „bis_fortschritt“; danach bleibt es so (mehrere nacheinander in zeitlicher Reihenfolge eintragen). | 2 s | nein (um die Kamera) | `zeichnung_entsteht`, `strich_fuer_strich` |
 | `blaettern` | Blättert eine Seite eines „skizzenbuch“ um („requisit“): das Blatt mit dem bisherigen Bild hebt sich an der Ecke, dreht sich um die Spirale nach links und bleibt dort liegen – darunter erscheint das nächste Bild („zeichnung“, „fortschritt“). Mehrere nacheinander (in zeitlicher Reihenfolge eintragen) = Seite für Seite; andere Requisiten bleiben unverändert. | 0.55 s | nein (um die Kamera) | `umblaettern`, `seite_umblaettern`, `page_flip` |
 | `blasen` | Schillernde Seifenblasen steigen auf und wackeln dabei (verträumt, „wie Seifenblasen treiben wir …“). | 3 s | ja (`an`/`pos`) | `seifenblasen`, `bubbles`, `luftblasen` |
 | `countdown` | Leuchtend roter, schwebender Zeitzähler „00:60“ über einer Schöpfung („objekt“ oder „an“): zählt jede Sekunde von „start“ bis „ende“ herunter (00:03 → 00:02 → 00:01 → 00:00), hüpft bei jedem Schritt, blinkt am Ende, schaut immer zur Kamera und bleibt auf dem Handy lesbar. | 3 s | nein | `zeitzaehler`, `timer`, `rote_uhr` |
+| `eis_zacken` | Zacken schießen aus dem Boden: im Kreis um das Ziel (Schutzwall) oder als Reihe in eine Richtung (Eis-Kraft) – nacheinander von innen nach außen; bleiben bis „bis“ stehen und sinken dann ein. Farbe hellblau = Eis, violett = Kristall, grau = Stein. | 3 s | ja (`an`/`pos`) | `zacken`, `kristalle`, `eiskristalle`, `ice_spikes` |
 | `feuerwerk` | Feuerwerk: Raketen steigen auf und platzen in bunten Funkenkugeln (Fest, Held der Stadt) – am schönsten bei Licht „nacht“ oder „daemmerung“. | 3 s | ja (`an`/`pos`) | `fireworks`, `raketen` |
 | `fluch_bricht` | Warmer, goldener Lichtausbruch, der einen Zauber löst (Umarmung): Licht glimmt auf, Goldwirbel steigt, dann warmer Blitz mit drehenden Strahlen, Lichtkugel, Herzen und Funken – das Bild wird eine Weile wärmer. | 3 s | ja (`an`/`pos`) | `zauber_loest_sich`, `liebeslicht`, `umarmungslicht` |
 | `frost` | Eis breitet sich kreisförmig über den Boden oder eine Wasserfläche aus (Teich friert zu) – mit Glitzern am Rand; das Eis bleibt liegen. | 1.6 s | ja (`an`/`pos`) | `vereisen`, `eis_ausbreiten`, `frost_spread` |
 | `funkeln` | Glitzernde Sternchen um ein Ziel (Magie, etwas ist besonders). | 1.6 s | ja (`an`/`pos`) | `sparkles`, `glitzer` |
+| `gedankenbild` | Denkblase aus weißen Würfelwolken über einer Figur mit einem einfachen Bild darin – zeigt ohne Worte, was jemand sich wünscht oder woran er denkt; ploppt auf und verschwindet bei „bis“. | 2 s | nein | `denkblase`, `wunschblase`, `thought_bubble` |
 | `goldstaub` | Schwebende, funkelnde Goldteilchen (Zauberstaub, Staub im Lichtstrahl): treiben langsam, drehen sich um die Mitte und blinken – mit "an"/"pos" um das Ziel, ohne Ziel überall um die Kamera. | 3 s | nein | `zauberstaub`, `goldglitzer`, `staub_im_licht`, `gold_dust` |
 | `herzen` | Herzchen steigen auf (verliebt, Freude, Danke). | 2 s | ja (`an`/`pos`) | `hearts` |
 | `kaelte` | Eisiger Kältenebel quillt heraus, dazu Glitzer-Flocken (offener Kühlschrank, Tiefkühltruhe, eiskalte Figur). | 2 s | ja (`an`/`pos`) | `kaeltenebel`, `frostnebel`, `eisnebel`, `cold` |
@@ -2374,22 +2584,29 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `noten` | Bunte Musiknoten steigen tanzend auf (Eiswagen-Melodie, Singen, Radio, Spieluhr). | 2.5 s | ja (`an`/`pos`) | `musik`, `musiknoten`, `melodie` |
 | `oeffnen` | Öffnet Tür, Deckel oder Klappe eines Requisits (Kühlschrank, Toaster, Schrank, Truhe, Waschmaschine, Karton, Aufzugtür …) zwischen „von“ und „bis“; danach bleibt es offen – mit "zu": true schließt es. | 0.6 s | nein (um die Kamera) | `aufgehen`, `aufmachen`, `open` |
 | `platsch` | Wasser spritzt auf und Ringwellen laufen über die Oberfläche (jemand springt oder fällt ins Wasser). | 1.2 s | ja (`an`/`pos`) | `splash`, `spritzer`, `wasserspritzer` |
+| `plus_eins` | „+1“ (oder ein kurzer Text) ploppt über einer Figur auf, steigt hoch und verschwindet – mehrere hintereinander mit „anzahl“, zählend mit „hochzaehlen“. Schaut immer zur Kamera. Am besten "an": "leo.oben". | 0.95 s | nein | `plus`, `punkte`, `plus_zahl` |
 | `puff` | Rauchwölkchen „Plopp“ (Auftauchen, Verschwinden, Aufprall). | 0.9 s | ja (`an`/`pos`) | `rauchwolke`, `smoke_puff`, `plopp` |
 | `rauch` | Aufsteigende Rauch- oder Dampfsäule (Schornstein, verbrannter Toast, heißer Kaffee, Maschine). | 3 s | ja (`an`/`pos`) | `qualm`, `smoke`, `dampf` |
 | `regen` | Regen um die Kamera herum (traurig, Sturm). Am besten mit Licht „sturm“. | 4 s | nein (um die Kamera) | `rain` |
 | `regen_steht` | Regen, der in der Welt hängen bleibt: Tropfen fallen, bremsen bei „stopp“ (Filmsekunde) und schweben glitzernd still in der Luft – fest in der Welt, auch bei Kamerafahrten; ab „weiter“ fallen sie wieder. Mit "an": Figur teilen sich die Tropfen um sie. | 6 s | nein | `regen_stopp`, `stehender_regen`, `regen_eingefroren`, `frozen_rain` |
 | `regenbogen` | Ein Regenbogen wächst als Bogen über dem Ziel auf und leuchtet sanft (Happy End, Wunder). | 2.5 s | ja (`an`/`pos`) | `rainbow` |
+| `riesentropfen` | Verändert den schwebenden „riesentropfen“ („requisit“): wackeln, kochen mit Dampf, Hitze links, Frost und Eiszacken rechts, auseinanderziehen, einschnüren, Tränenform, schrumpfen – mehrere Zustände auf einmal, mit "bleibt": true für den Rest der Szene. | 1.5 s | nein (um die Kamera) | `tropfen_zustand`, `grosser_tropfen_effekt` |
 | `schnee` | Leise fallender Schnee um die Kamera (Winter, Weihnachten, Stille). | 4 s | nein (um die Kamera) | `snow` |
 | `schweben` | Requisiten (Stifte, Hefte, Pausenbrot …) heben ab, schweben sanft auf und ab, drehen sich langsam und treiben auf Wunsch davon; sie bleiben bis Szenenende in der Luft (Figuren schweben mit der Aktion „schweben“). | 1.5 s | nein (um die Kamera) | `schwerelos`, `abheben`, `float` |
 | `spritzer_steht` | Wasserspritzer, der mitten in der Luft stehen bleibt: Krone über einer Pfütze („spritzer“) oder Tropfenkranz rund um eine Figur, die sich schüttelt („kranz“) – bei „stopp“ eingefroren, ab „weiter“ fällt er herunter. | 3 s | ja (`an`/`pos`) | `spritzer_stopp`, `tropfenkranz`, `platsch_steht` |
 | `staubwolke` | Bodennahe Staubwolke, die zur Seite aufquillt (Bremsen, Landung, Aufprall, Davonrennen). | 1 s | ja (`an`/`pos`) | `staub`, `dust`, `bremswolke` |
 | `sterne` | Sterne platzen heraus (Treffer, Erfolg, Aha-Moment). | 1.2 s | ja (`an`/`pos`) | `stars` |
+| `strahl` | Energie-Strahl von „an“ (z. B. "leo.hand_rechts") zu „zu“ (Figur, "figur.teil", Requisit, Spot oder [x, y, z]) – schießt los, wabert, leuchtet beim Auftreffen und folgt beiden Enden. Niemand wird verletzt: für Schilde, Steine, Wolken, Türen. | 1.2 s | ja (`an`/`pos`) | `energie_strahl`, `energiestrahl`, `power_beam`, `laser` |
 | `tempo_linien` | Weiße Tempo-Linien hinter einer rennenden Figur (Comic-Geschwindigkeit). | 1.5 s | ja (`an`/`pos`) | `speed_lines`, `speedlines` |
+| `traenenbogen` | zwei hohe Bögen Freudentränen aus den Augen in ein Ziel über dem Kopf, z. B. in eine Wasserschale (an: "figur.gesicht") | 2 s | ja (`an`/`pos`) | `happy_tears` |
 | `tropfen_antippen` | Ein Requisit „wassertropfen“ wird angetippt: es wackelt mit Quetschen und Strecken nach, schaukelt ein wenig und glitzert. | 1.2 s | nein (um die Kamera) | `tropfen_anstupsen`, `tropfen_wackeln` |
+| `tropfen_platzt` | Der „riesentropfen“ („requisit“) platzt bei „von“ in viele glitzernde Tropfen, die nach allen Seiten fliegen, langsamer werden und im All schweben – mit Lichtblitz und Ring; in Zeitlupe der große Moment. | 3 s | nein (um die Kamera) | `riesentropfen_platzt`, `wasser_explosion`, `drop_burst` |
 | `uhrwerk` | Steuert eine Taschenuhr (Requisit „taschenuhr“): Zeiger bleiben stehen, laufen rückwärts oder vorwärts, das Herz auf dem Deckel leuchtet, die Krone wird gedrückt („Klick“ mit Goldfunken) – danach tickt sie ohne Sprung weiter. | 1.5 s | nein (um die Kamera) | `uhr_steuern`, `taschenuhr_zauber` |
+| `weltallgesicht` | Steuert das „weltallgesicht“ („requisit“): "was": "blinzeln" (die Monde gehen zu und als Augen wieder auf, „zu“ = Zustand danach), "zustand" (weicher Wechsel zu „zu“: traurig, froh, staunen …), "zwinkern" oder "blick" (schaut zu [x, y]). | 0.9 s | nein (um die Kamera) | `himmelsaugen`, `mond_augen` |
 | `wind` | Windstoß rund um die Kamera: weiße Windlinien und wirbelnde Blätter fliegen quer durchs Bild. | 2.5 s | nein (um die Kamera) | `windstoss`, `sturmboee`, `gust` |
 | `wuerfel_gluehwuermchen` | Bunte Würfelchen schweben wie Glühwürmchen langsam in den (Abend-)Himmel: leuchtende kleine Würfel in Regenbogenfarben steigen in sanften Schlangenlinien um „an“/„pos“ auf, drehen sich, blinken weich und verglimmen oben – das warme Schlussbild nach einem Würfel-Zerfall (am schönsten mit Licht „daemmerung“ oder „nacht“). | 4 s | nein | `gluehwuermchen`, `wuerfel_steigen`, `fireflies` |
 | `wuerfel_zerfall` | Die Zeit ist um: das Ding („objekt“: Requisit oder Figur) zerplatzt in viele kleine bunte Würfel (in seinen eigenen Farben und bunt), die auseinanderfliegen, trudeln und verschwinden – das Ding ist ab dann bis zum Szenenende weg. | 1.2 s | nein | `zerfallen`, `in_wuerfel_zerfallen`, `pixel_zerfall` |
+| `zahlen` | Kraft-Zähler über einer Figur: zählt von „start“ bis „ende“ (z. B. „POWER 7“ → „POWER 99“ oder das Alter 9 → 19), wechselt dabei die Farbe, hüpft bei jedem Schritt und leuchtet am Ziel groß auf. Schaut immer zur Kamera. Am besten "an": "leo.oben". | 2 s | nein | `kraftzaehler`, `zaehler`, `level` |
 | `zeichnung_lebt` | Eine Zeichnung wird lebendig: goldene Funken explodieren aus dem Papier („an“, z. B. das Skizzenbuch), ein Blitz, ein Funkenstrom fliegt los – und das Ding („objekt“: Requisit oder Figur) ploppt nach „verzoegerung“ Sekunden mit Überschwingen in die Welt; mit „fallen“ erscheint es höher und fällt an seinen Platz (z. B. in die Arme). | 1.2 s | nein | `wird_lebendig`, `zeichnung_wird_echt` |
 | `zeitstopp` | Die Zeit bleibt stehen: Gold-Blitz und Strahlen an der Uhr, ein goldener Ring rast als Welle über die Welt, Goldfunken bleiben schwebend hängen, die Farben werden kühler und blasser – bei „bis“ läuft die Zeit mit einem warmen Puls weiter. | 3 s | ja (`an`/`pos`) | `zeit_anhalten`, `zeitstillstand`, `time_stop` |
 
@@ -2548,6 +2765,28 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `kamera_abstand` | Zahl (≥ 0, ≤ 20) | `1` | Wölkchen näher an der Kamera als so viele Meter werden ausgeblendet |
 | `variante` | ganze Zahl (≥ 0, ≤ 9999) | `0` | andere Anordnung der Wölkchen |
 
+**`aufladen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#55c8ff` | Farbe der Energie |
+| `farbe_innen` | Farbe | `#ffffff` | heller Kern |
+| `radius` | Zahl (≥ 0.3, ≤ 30) | `1.7` | von so weit kommen die Streifen (m) |
+| `kugel` | Zahl (≥ 0, ≤ 10) | `0.32` | Radius der Lichtkugel am Ende (m); 0 = keine Kugel |
+| `anzahl` | ganze Zahl (≥ 5, ≤ 300) | `60` | Anzahl Lichtstreifen |
+| `entladen` | true/false | `true` | bei „bis“ ein Blitz mit Ring (false = die Kugel schrumpft still) |
+
+**`aura`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffb52e` | Farbe der Flammen (Gold; Wasser "#3aa8ff", Wut "#ff4a3a", Natur "#5fd34a", Magie "#b06bff") |
+| `farbe_innen` | Farbe | `#fff6cf` | heller Kern |
+| `staerke` | Zahl (≥ 0.2, ≤ 6) | `1` | Größe (1 = passt genau um die Figur) |
+| `wachsen` | Zahl (≥ 0.2, ≤ 4) | `1` | Größe am Ende im Vergleich zum Anfang |
+| `funken` | ganze Zahl (≥ 0, ≤ 200) | `26` | aufsteigende Funken |
+| `licht` | Zahl (≥ 0, ≤ 4) | `1` | farbiges Licht auf Boden und Figur (0 = keins) |
+
 **`baum_faellt`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2619,6 +2858,18 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `blinken` | true/false | `true` | am Ende („ende“ erreicht) blinken |
 | `einblenden` | true/false | `true` | ploppt bei „von“ auf (false = ist sofort ganz da, z. B. im ersten Bild eines Folgeteils) |
 
+**`eis_zacken`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#9fe3ff` | Farbe der Zacken |
+| `form` | `kreis` \\| `reihe` | `kreis` | kreis = rundherum, reihe = in eine Richtung |
+| `richtung` | Zahl (≥ -360, ≤ 360) | `0` | bei „reihe“: Grad (0 = nach vorn/+Z, 90 = nach rechts/+X) |
+| `laenge` | Zahl (≥ 0.2, ≤ 60) | `1.6` | Radius des Kreises bzw. Länge der Reihe (m) |
+| `hoehe` | Zahl (≥ 0.1, ≤ 30) | `1.1` | Höhe der größten Zacke (m) |
+| `anzahl` | ganze Zahl (≥ 3, ≤ 120) | `18` | Anzahl Zacken |
+| `tempo` | Zahl (≥ 0.05, ≤ 10) | `0.5` | Sekunden, bis alle aus dem Boden sind |
+
 **`feuerwerk`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2658,6 +2909,15 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `farbe` | Farbe | `#fff3a0` |  |
 | `anzahl` | ganze Zahl (≥ 1, ≤ 400) | `26` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`gedankenbild`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `bild` | `krone` \\| `eiskrone` \\| `see` \\| `tropfen` \\| `blume` \\| `sternblume` \\| `herz` \\| `stern` \\| `mond` \\| `pizza` \\| `blitz` \\| `frage` \\| `haus` | `herz` | was in der Blase zu sehen ist |
+| `groesse` | Zahl (≥ 0.1, ≤ 40) | `1` | Breite der Blase (m) |
+| `versatz` | Liste |  | Verschiebung im Bild [rechts, hoch] in Blasenbreiten (Standard [0.45, 0.5]) |
+| `min_bild` | Zahl (≥ 0, ≤ 0.9) | `0.3` | mindestens so viel der Bildbreite |
 
 **`goldstaub`** – Parameter
 
@@ -2788,6 +3048,21 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `anzahl` | ganze Zahl (≥ 1, ≤ 300) | `60` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
 
+**`plus_eins`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 8 Zeichen) | `+1` | kurzer Text, z. B. "+1", "-1", "MAX" |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 20) | `1` | so viele hintereinander |
+| `takt` | Zahl (≥ 0.08, ≤ 3) | `0.28` | Sekunden zwischen zwei Zahlen |
+| `hochzaehlen` | true/false | `false` | +1, +2, +3 … (nur wenn „text“ mit einer Zahl endet) |
+| `breite` | Zahl (≥ 0.1, ≤ 6) | `0.9` | Breite in m |
+| `min_bild` | Zahl (≥ 0, ≤ 0.8) | `0.3` | mindestens dieser Anteil der Bildbreite (Lesbarkeit auf dem Handy) |
+| `steigen` | Zahl (≥ 0, ≤ 5) | `0.8` | so weit steigt jede Zahl (m) |
+| `streuung` | Zahl (≥ 0, ≤ 2) | `0.3` | seitlich versetzt, damit mehrere nebeneinander lesbar bleiben (m) |
+| `farbe` | Farbe | `#ffb400` | Farbe der Zahl |
+| `kontur` | Farbe | `#3a1c00` | dunkler Rand |
+
 **`puff`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2833,6 +3108,26 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 |---|---|---|---|
 | `radius` | Zahl (≥ 0.5, ≤ 80) | `3` | Radius des Bogens in m |
 | `richtung` | Grad | `0` | Drehung des Bogens (0 = quer zur Kamera) |
+
+**`riesentropfen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits „riesentropfen“ dieser Szene |
+| `wackeln` | Zahl (≥ 0, ≤ 1) | `0` | zittert und wabert stärker (0.1 = deutlich, 0.25 = heftig) |
+| `kochen` | Zahl (≥ 0, ≤ 1) | `0` | brodelt, Blasen platzen |
+| `hitze` | Zahl (≥ -1, ≤ 1) | `0` | linke Seite glüht orange |
+| `frost` | Zahl (≥ -1, ≤ 1) | `0` | rechte Seite friert weiß |
+| `eis` | Zahl (≥ -1.5, ≤ 1.5) | `0` | Eiszacken schießen aus der rechten Hälfte (1 = alle) |
+| `dehnen` | Zahl (≥ -0.9, ≤ 2) | `0` | wird zur Seite gezogen (0.5 = deutlich) |
+| `taille` | Zahl (≥ -0.95, ≤ 0.95) | `0` | schnürt sich in der Mitte ein (0.6 = fast durch) |
+| `traene` | Zahl (≥ -1, ≤ 1) | `0` | wird oben spitz wie eine Träne |
+| `klein` | Zahl (≥ -1, ≤ 1) | `0` | schrumpft (0.5 = halb so groß) |
+| `ein` | Zahl (≥ 0.02, ≤ 10) | `0.35` | Sekunden, bis die Änderung voll da ist |
+| `aus` | Zahl (≥ 0.02, ≤ 10) | `0.5` | Sekunden zum Abklingen nach „bis“ |
+| `bleibt` | true/false | `false` | bleibt nach „bis“ so (bis Szenenende) |
+| `federn` | true/false | `false` | schwingt beim Einblenden über (gut für Eiszacken und Ziehen) |
+| `dampf` | ganze Zahl (≥ 0, ≤ 200) | `0` | Dampfwolken, die oben aufsteigen (beim Kochen 50) |
 
 **`schnee`** – Parameter
 
@@ -2881,12 +3176,36 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `anzahl` | ganze Zahl (≥ 1, ≤ 80) | `16` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
 
+**`strahl`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zu` **(Pflicht)** | Ziel |  | wo der Strahl hingeht: Figur, "figur.teil", Requisit, Spot oder [x, y, z] |
+| `farbe` | Farbe | `#55c8ff` | Farbe des Strahls |
+| `farbe_innen` | Farbe | `#ffffff` | heller Kern |
+| `dicke` | Zahl (≥ 0.02, ≤ 10) | `0.26` | Dicke (m) |
+| `tempo` | Zahl (≥ 0.02, ≤ 5) | `0.16` | Sekunden, bis er das Ziel erreicht |
+| `auftreffen` | true/false | `true` | Leuchten und Funken am Ziel |
+| `funken` | ganze Zahl (≥ 0, ≤ 200) | `36` | Funken rund um den Strahl und am Ziel |
+
 **`tempo_linien`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `anzahl` | ganze Zahl (≥ 1, ≤ 80) | `18` | Anzahl Teilchen |
 | `farbe` | Farbe | `#ffffff` |  |
+
+**`traenenbogen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` | [x, y, z] | `[0.12,0.66,-0.4]` | Ziel relativ zu „an“ [seitlich, hoch, vorn] |
+| `weite` | Zahl (≥ 0.1, ≤ 4) | `1.15` | wie weit die Bögen zur Seite gehen |
+| `hoehe` | Zahl (≥ 0.1, ≤ 6) | `1.7` | wie hoch die Bögen gehen |
+| `anzahl` | ganze Zahl (≥ 4, ≤ 120) | `34` | Tropfen je Auge |
+| `groesse` | Zahl (≥ 0.2, ≤ 6) | `1.5` | Tropfengröße |
+| `fluss` | Zahl (≥ 0.2, ≤ 4) | `1.25` | Durchläufe pro Sekunde |
+| `farbe` | Farbe | `#58bdf7` | Farbe |
 
 **`tropfen_antippen`** – Parameter
 
@@ -2895,6 +3214,19 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `requisit` **(Pflicht)** | Text |  | ID eines Requisits „wassertropfen“ dieser Szene |
 | `staerke` | Zahl (≥ 0.1, ≤ 3) | `1` | wie heftig er wackelt |
 | `funken` | ganze Zahl (≥ 0, ≤ 60) | `12` | Glitzer-Funken beim Antippen |
+
+**`tropfen_platzt`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits „riesentropfen“ dieser Szene |
+| `anzahl` | ganze Zahl (≥ 20, ≤ 3000) | `1100` | Anzahl kleiner Tropfen |
+| `grosse` | ganze Zahl (≥ 0, ≤ 60) | `16` | dazu so viele dicke, wabernde Tropfen |
+| `tempo` | Zahl (≥ 0.5, ≤ 80) | `15` | Anfangstempo der schnellsten Tropfen (m/s) |
+| `bremsen` | Zahl (≥ 0, ≤ 10) | `0.9` | wie schnell sie langsamer werden (0 = fliegen ewig) |
+| `farbe` | Farbe | `#1c7be8` | Tiefe des Wassers |
+| `farbe_hell` | Farbe | `#8ff0ff` | helles Wasser |
+| `blitz` | Zahl (≥ 0, ≤ 2) | `1` | Lichtblitz und Ring beim Platzen (0 = keiner) |
 
 **`uhrwerk`** – Parameter
 
@@ -2906,6 +3238,17 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `herz` | Zahl (≥ 0, ≤ 4) | `0` | Herz auf dem Deckel leuchtet von „von“ bis „bis“ so stark (0 = unverändert, 1.5 = kräftig, 3 = gleißend) |
 | `knopf` | true/false | `false` | Krone wird bei „von“ gedrückt (Klick) – mit kleinen Goldfunken |
 | `funken` | ganze Zahl (≥ 0, ≤ 80) | `14` | Anzahl Goldfunken beim Klick (nur mit "knopf": true) |
+
+**`weltallgesicht`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits „weltallgesicht“ dieser Szene |
+| `was` | `blinzeln` \\| `zustand` \\| `zwinkern` \\| `blick` | `blinzeln` | was passiert |
+| `zu` | `` \\| `monde` \\| `augen` \\| `traurig` \\| `froh` \\| `staunen` \\| `zu` | "" | Zustand danach (leer = wie vorher) |
+| `seite` | `links` \\| `rechts` | `rechts` | Auge beim Zwinkern (im Bild) |
+| `blick` | Liste |  | Blickrichtung [x, y] von −1 bis 1 (z. B. [0.4, -0.8] = nach rechts unten) |
+| `schluss` | Zahl (≥ 0.05, ≤ 0.9) | `0.42` | beim Blinzeln: Anteil der Dauer, bis die Augen ganz zu sind |
 
 **`wind`** – Parameter
 
@@ -2941,6 +3284,23 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `schwerkraft` | Zahl (≥ 0, ≤ 30) | `5` | wie schnell sie fallen (m/s²) |
 | `blitz` | true/false | `true` | kurzer heller Blitz und Funken |
 | `groesse` | Zahl (≥ 0.1, ≤ 10) | `1` | Größe der Wolke ohne „objekt“ (m) |
+
+**`zahlen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `start` | ganze Zahl (≥ -9999, ≤ 99999) | `1` | erste Zahl |
+| `ende` | ganze Zahl (≥ -9999, ≤ 99999) | `100` | letzte Zahl (auch kleiner als „start“) |
+| `zaehlzeit` | Zahl (≥ 0, ≤ 20) | `0` | Sekunden zum Zählen (0 = zwei Drittel der Dauer); danach bleibt die Zahl stehen |
+| `warten` | Zahl (≥ 0, ≤ 10) | `0.3` | so lange steht die erste Zahl, bevor es losgeht |
+| `vor` | Text (≤ 10 Zeichen) | "" | Text davor, z. B. "POWER " oder "AGE " |
+| `nach` | Text (≤ 6 Zeichen) | "" | Text dahinter, z. B. "%" |
+| `breite` | Zahl (≥ 0.1, ≤ 8) | `1.4` | Breite in m |
+| `min_bild` | Zahl (≥ 0, ≤ 0.9) | `0.42` | mindestens dieser Anteil der Bildbreite (Lesbarkeit auf dem Handy) |
+| `hoehe` | Zahl (≥ -2, ≤ 10) | `0.25` | Abstand über dem Ziel (m) |
+| `farbe` | Farbe | `#ffffff` | Farbe am Anfang |
+| `farbe_ende` | Farbe | `#ffb400` | Farbe am Ziel |
+| `kontur` | Farbe | `#1c0d14` | dunkler Rand |
 
 **`zeichnung_lebt`** – Parameter
 
@@ -3122,6 +3482,17 @@ Dreht den Kopf zu einem Ziel ("kamera" = schaut in die Kamera); mit_koerper dreh
 | `ziel` **(Pflicht)** | Ziel |  | wohin: Figur, Requisit, Spot, Punkt oder "kamera" |
 | `mit_koerper` | true/false | `false` |  |
 
+#### `armdruecken`
+
+Armdrücken am Tisch: ein Arm gestreckt auf einen Zielpunkt der Tischplatte (sonst schräg nach vorn), Oberkörper vorgebeugt, die andere Hand stützt sich ab, zittert vor Anstrengung. „gewinnt“ = Ruck nach unten zu diesem Zeitpunkt. · Standarddauer 1.6 s · Gesicht dabei: `entschlossen` · Aliase: `arm_wrestling`, `arm_wrestle`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` | Ziel |  | Punkt auf der Tischplatte (Figur, Requisit, Spot oder [x,y,z]) |
+| `hand` | `rechts` \\| `links` | `rechts` | drückender Arm |
+| `kraft` | Zahl (≥ 0, ≤ 1) | `0.6` | wie stark er zittert und sich hineinlehnt |
+| `gewinnt` | Zahl (≥ 0, ≤ 20) |  | nach so vielen Sekunden kracht der Arm auf den Tisch (weglassen = nur drücken) |
+
 #### `arme_ausbreiten`
 
 Breitet die Arme weit aus – „Komm her!“ (Wiedersehen, Willkommen); mit „winken“ winken beide Hände heran. Geht auch im Knien und Sitzen (Gesicht selbst setzen, z. B. „jubel“). · Standarddauer 2 s · Aliase: `arme_auf`, `arms_wide`, `komm_her`
@@ -3161,6 +3532,12 @@ Brummt/schnurrt zufrieden: feines, schnelles Vibrieren (Kühlschrank, Sofa, Katz
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `staerke` | Zahl (≥ 0.2, ≤ 3) | `1` |  |
+
+#### `deckel_halten`
+
+rechte Hand hält den Deckel auf der Kopfschale (Accessoire kopfschale_deckel) fest · Standarddauer 1.6 s · Aliase: –
+
+_keine Parameter_
 
 #### `denken`
 
@@ -3290,6 +3667,18 @@ Gackert wie ein Huhn: Kopf ruckt vor und zurück, Schnabel bzw. Mund geht auf un
 Gähnt herzhaft und reckt die Arme. · Standarddauer 2.2 s · Gesicht dabei: `gaehnen` · Aliase: `yawn`
 
 _keine Parameter_
+
+#### `gebeugt`
+
+schon tief verbeugt (wie verbeugen_tief, aber ohne Ein- und Ausschwingen) – für Schnitte mitten in der Bewegung · Standarddauer 1.6 s · Aliase: `bowed_already`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tiefe` | Zahl (≥ 0, ≤ 2.4) | `0.95` | Oberkörper (rad) |
+| `nicken` | Zahl (≥ -1.6, ≤ 1.2) | `0.15` | Kopf (rad) |
+| `drehen` | Zahl (≥ -1.2, ≤ 1.2) | `0` | Kopf zur Seite (rad) |
+| `haende` | `seite` \\| `deckel` \\| `boden` \\| `ruecken` \\| `schale` \\| `tablett` \\| `stups` | `seite` | wo die Hände sind |
+| `zittern` | Zahl (≥ 0, ≤ 1) | `0` | zittern |
 
 #### `gegenstemmen`
 
@@ -3574,6 +3963,29 @@ Schreibt (am Tisch/Pult oder in der Luft): Hand kritzelt, Kopf gesenkt, konzentr
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
 | `tempo` | Zahl (≥ 0.25, ≤ 4) | `1` | Geschwindigkeit der Bewegung (1 = normal) |
 
+#### `schrubben`
+
+Schrubbt mit Besen, Bürste oder Lappen etwas Großes vor sich (Mondrücken, Wand, Auto): Arm(e) hoch nach vorn, kräftige Striche links–rechts, der Körper arbeitet mit. Mit „beide“ halten beide Hände den Stiel. · Standarddauer 2 s · Gesicht dabei: `freude` · Aliase: `scrub`, `buersten`, `kehren_hoch`, `wischen_hoch`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` \\| `beide` | `rechts` | welche Hand hält den Besen |
+| `tempo` | Zahl (≥ 0.2, ≤ 3) | `1` | Geschwindigkeit (1 = normal) |
+| `hoch` | Zahl (≥ 0.4, ≤ 3) | `1.9` | Armhöhe (1.57 = waagrecht nach vorn, 3 = senkrecht nach oben) |
+| `seite` | Zahl (≥ -1, ≤ 1) | `0` | Versatz zur Seite (+ = zur eigenen linken Seite) |
+| `weite` | Zahl (≥ 0, ≤ 2) | `1` | Länge der Striche |
+| `auf_ab` | true/false | `false` | true = Striche auf und ab statt links–rechts |
+
+#### `schubbern`
+
+Reibt sich den Rücken genüsslich links–rechts an etwas, das hinter ihm steht (Mond am Schornstein, Bär am Baum): schiebt sich hin und her, kippt mit, drückt nach hinten; Mütze und Bommel schwingen nach. · Standarddauer 2 s · Gesicht dabei: `gluecklich` · wird zur Haltung addiert · Aliase: `ruecken_reiben`, `scratch_back`, `sich_kratzen_am_baum`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.2, ≤ 3) | `1` | Geschwindigkeit (1 = normal) |
+| `weite` | Zahl (≥ 0, ≤ 2) | `1` | wie weit er hin und her reibt (1 = normal) |
+| `druck` | Zahl (≥ 0, ≤ 2) | `1` | wie stark er sich nach hinten lehnt |
+
 #### `schulterzucken`
 
 Zuckt mit den Schultern, Handflächen nach oben („keine Ahnung“). · Standarddauer 1.3 s · Gesicht dabei: `verwirrt` · Aliase: `shrug`
@@ -3727,6 +4139,18 @@ _keine Parameter_
 Verbeugt sich tief (Danke, Applaus, Begrüßung). · Standarddauer 1.6 s · Gesicht dabei: `stolz` · Aliase: `bow`, `verneigen`, `diener`
 
 _keine Parameter_
+
+#### `verbeugen_tief`
+
+tiefe Verbeugung mit einstellbarer Tiefe; bleibt unten, bis die Aktion endet (haende: wo die Hände sind) · Standarddauer 1.6 s · Aliase: `deep_bow`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tiefe` | Zahl (≥ 0, ≤ 2.4) | `0.95` | Oberkörper (rad) |
+| `nicken` | Zahl (≥ -1.6, ≤ 1.2) | `0.15` | Kopf (rad) |
+| `drehen` | Zahl (≥ -1.2, ≤ 1.2) | `0` | Kopf zur Seite (rad) |
+| `haende` | `seite` \\| `deckel` \\| `boden` \\| `ruecken` \\| `schale` \\| `tablett` \\| `stups` | `seite` | wo die Hände sind |
+| `zittern` | Zahl (≥ 0, ≤ 1) | `0` | zittern |
 
 #### `verjuengen`
 
@@ -4284,6 +4708,8 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | `peinlich` | Peinlich berührt: Blick weg, Wellenmund, knallrote Wangen mit Strichen, Schweiß. | `embarrassed`, `verlegen` |
 | `pusten` | Pustet: dicke Backen, spitzer Mund. | `blow`, `backen` |
 | `rasend` | Rasend vor Wut: knallroter Kopf, Wutader, Zähne, „Wut“-Zeichen. | `furious`, `kocht` |
+| `schaut_links` | Schaut deutlich nach links (vom Zuschauer aus), das ganze Gesicht wandert mit, Brauen leicht hoch, kleiner gerader Mund – sucht etwas. | `look_left` |
+| `schaut_rechts` | Schaut deutlich nach rechts (vom Zuschauer aus), das ganze Gesicht wandert mit, Brauen leicht hoch, kleiner gerader Mund – sucht etwas. | `look_right` |
 | `schlafen` | Schläft: Augen zu, kleiner offener Mund, „Zzz“. | `sleeping` |
 | `schmollen` | Schmollt beleidigt: Blick zur Seite, Schnute, rote Wangen. | `pout`, `beleidigt` |
 | `schock` | Schock: riesige Augen, winzige Pupillen, Mund weit auf, „!“. | `shock`, `schreck` |
@@ -4359,6 +4785,28 @@ Pummeliger Klötzchen-Hamster, steht aufrecht (Pfötchen wie Arme), mit dicken B
 | `fell` | Farbe | `#e7b26a` | Fellfarbe |
 | `fell2` | Farbe | `#fff3df` | Bauch und Backen |
 | `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
+
+### Körper `himmelswuerfel`
+
+Himmelsfigur ohne Arme und Beine: großer, schwebender Würfel mit Gesicht (Kante 3 m × groesse). Standard = Old Moon, der Gott der Nacht: silberner Stein mit eckigen Kratern, blaue Schlafmütze mit Sternen und Bommel, hinten ein rosa Juckfleck und ein Stück Schornstein; mit "farbe" gold, "muetze": false, "krater": false, "fleck": false, "stueck": false eine Würfel-Sonne. Geste „schubbern“, Ziel "figur.ruecken". Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = Kante 3 m, 2 = 6 m am Himmel) |
+| `farbe` | Farbe | `#d9dee8` | Farbe des Steins |
+| `akzent` | Farbe | `#a7b2cc` | Farbe der Krater |
+| `leuchten` | Zahl (≥ 0, ≤ 2) | `0.22` | eigenes Leuchten des Steins |
+| `leuchtfarbe` | Farbe |  | Farbe des Leuchtens (Standard: bläulich, passend zum Stein) |
+| `schein` | Zahl (≥ 0, ≤ 3) | `0.6` | weicher Lichthof um den Würfel (0 = aus) |
+| `scheinfarbe` | Farbe | `#8fb0ff` | Farbe des Lichthofs |
+| `augenfarbe` | Farbe | `#1c2340` | Augen- und Mundfarbe |
+| `krater` | true/false | `true` | eckige Krater |
+| `muetze` | true/false | `true` | Schlafmütze mit Pelzrand, Sternen und Bommel |
+| `muetzenfarbe` | Farbe | `#3a50b4` | Farbe der Schlafmütze |
+| `fleck` | true/false | `true` | rosa Juckfleck mit Kringeln in der Rückenmitte |
+| `stueck` | true/false | `true` | Brocken Schornstein neben dem Juckfleck |
+| `stueck_seite` | `links` \\| `rechts` | `links` | Ecke des Brockens, von hinten gesehen |
+| `ziegel` | Farbe | `#a8483a` | Farbe des Brockens (wie der Schornstein) |
 
 ### Körper `hund`
 
@@ -4540,6 +4988,26 @@ Riesiger, freundlicher Stier aus Gewitterwolken (Film 081): Körper aus dicken, 
 | `hornfarbe` | Farbe | `#f2c230` | Hörner (gold, leuchten leicht) |
 | `augenfarbe` | Farbe | `#1b2340` | Pupillen (dunkles Nachtblau) in den weißen Augen |
 
+### Körper `wuerfelgott`
+
+Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem Kern; Haar aus Flammen, Eiskristallen oder Wolken, auf Wunsch Flammenbart, Gewand und Krone (Standard = Feuergott; Eisgöttin: "haar": "kristalle", "gewand": true, "bart": false, "stein": "#cdeeff", "glut": "#4fc3ff", "glas": 0.35). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.2, ≤ 6) | `1` | Skalierung (1 = etwa 4 m) |
+| `stein` | Farbe | `#4a3432` | Farbe der Würfel (Fels, Eis, Wolke, Gold …) |
+| `glut` | Farbe | `#ff7a1c` | leuchtender Kern zwischen den Würfeln |
+| `leuchten` | Zahl (≥ 0, ≤ 3) | `1` | wie stark der Kern leuchtet |
+| `glas` | Zahl (≥ 0, ≤ 1) | `0` | glasig und durchscheinend (Eis 0.35) |
+| `gesicht` | Farbe |  | Farbe des Kopfs (Standard: hellere Mischung aus Würfel- und Kernfarbe) |
+| `augenfarbe` | Farbe | `#2a0f08` | Augen- und Mundfarbe (dunkel wählen) |
+| `brauenfarbe` | Farbe |  | Farbe der Augenbrauen |
+| `haar` | `flammen` \\| `kristalle` \\| `wolken` \\| `keins` | `flammen` | Haar |
+| `flamme` | Farbe |  | andere Flammenfarbe (z. B. "#4fc3ff" = blaues Feuer) |
+| `bart` | true/false | `true` | Flammenbart |
+| `gewand` | true/false | `false` | langes Gewand aus Würfel-Ringen statt Beinen |
+| `krone` | `keine` \\| `schnee` \\| `eis` \\| `gold` | `keine` | Krone auf dem Kopf |
+
 ### Frisuren (`haare`)
 
 | Frisur | Beschreibung |
@@ -4581,25 +5049,34 @@ Riesiger, freundlicher Stier aus Gewitterwolken (Film 081): Körper aus dicken, 
 | `anime_langschal` | koerper | Sehr langer Strickschal ohne Streifen mit Fransen – ein Ende hängt vorn, das lange Ende weht wie eine Fahne nach hinten (Farbe: extra_farbe). |
 | `badekappe` | kopf | Glatte Badekappe mit Streifen (Farbe: extra_farbe). |
 | `bart` | kopf | Rauschebart unter dem Mund (Haarfarbe) – Opa, Zwerg, Weihnachtsmann. |
+| `becher_kopf` | kopf | Becher Wasser auf dem Kopf (Farbe: extra_farbe) |
 | `blaetter_haar` | kopf | Kleine grüne Blätter und Zweiglein stecken oben, an den Seiten und hinten im Haar und stehen ein wenig ab – Waldkind, Mädchen aus Lehm (passt zu langen Frisuren wie „lang“, „wellen“, „locken“; Farbe: Blattgrün, mit extra_farbe z. B. "orange" für Herbstlaub). |
 | `brille` | kopf | Runde Brille. |
 | `falten` | gesicht | Freundliche Falten für alte Leute: Krähenfüße, zwei Stirnfalten, Lachfalten, kleine Tränensäcke (bei „alterung“ nicht nötig – das macht die Alterung selbst). |
 | `fliege` | koerper | Fliege am Kragen (Farbe: extra_farbe). |
 | `gesichts_extras` | gesicht | Bekommt jede Figur automatisch (nicht eintragen): zeichnet Wutader, Tränentropfen, Glitzeraugen, Schattenstriche, Verlegenheits-Striche, Schweißperlen und Augenringe, wenn ein Ausdruck sie verlangt. |
+| `glashelm` | kopf | Durchsichtiger runder Raumhelm mit Ring und kleiner Antenne; Gesicht und Haare bleiben sichtbar. |
 | `goldkette` | koerper | Dicke goldene Gliederkette um den Hals mit großem runden Stern-Anhänger – sieht reich und lässig aus. |
 | `heiligenschein` | kopf | Leuchtender goldener Heiligenschein über dem Kopf („Ich war’s nicht!“). |
 | `helm` | kopf | Fahrradhelm mit Lüftungsschlitzen und Schirm (Farbe: extra_farbe). |
 | `hut` | kopf | Zylinderhut (Zauberer, feiner Herr). |
+| `kappa_panzer` | koerper | eckiger, moosgrüner Panzer auf dem Rücken |
 | `kappe` | kopf | Baseballkappe mit Schirm (Farbe: extra_farbe). |
+| `kappe_hoch` | kopf | Baseballkappe, die verdächtig hoch sitzt – als wäre etwas darunter versteckt |
 | `kappe_rueckwaerts` | kopf | Baseballkappe verkehrt herum, Schirm hinten (Farbe: extra_farbe). |
 | `kapuzenpulli` | koerper | Kapuzenpulli: Kapuze im Nacken, weiße Kordeln, Bauchtasche und Bündchen – immer mit langen Ärmeln, in der Farbe des Oberteils. |
 | `katzenohren` | kopf | Haarreif mit Katzenohren (Farbe: extra_farbe, innen rosa). |
 | `kochmuetze` | kopf | Weiße Kochmütze (Bäcker, Köchin). |
 | `kopfhoerer` | kopf | Große Kopfhörer. |
+| `kopfschale` | kopf | große Wasserschale mit blauem Wellenrand auf dem Kopf, randvoll; das Wasser kippt mit und läuft nie aus |
+| `kopfschale_deckel` | kopf | große Wasserschale mit Holzdeckel; der Stiel reicht zur rechten Hand (Geste deckel_halten) |
+| `kopfschale_klein` | kopf | kleine Wasserschale mit blauem Wellenrand auf dem Kopf (Kind, Erwachsene), voll |
+| `kopfschale_leer` | kopf | dieselbe große Schale, aber leer |
 | `krawatte` | koerper | Krawatte (Farbe: extra_farbe). |
 | `krone` | kopf | Goldene Krone mit Edelsteinen. |
 | `laborkittel` | koerper | Weißer Laborkittel (Forscher, Ärztin) mit langen Ärmeln, Kragen und Stift in der Brusttasche. |
 | `mantel` | koerper | Langer, offener Mantel bis über die Knie mit hohem Stehkragen, Revers, Messingknöpfen und Taschen – schwingt beim Gehen (Farbe: extra_farbe, z. B. "braun"). |
+| `mawashi` | koerper | roter Sumo-Gürtel (Mawashi) mit kurzem Schurz vorn und Knoten hinten |
 | `muetze` | kopf | Wollmütze mit Bommel (Farbe: extra_farbe). |
 | `partyhut` | kopf | Spitzer Partyhut mit Streifen und Bommel (Farbe: extra_farbe). |
 | `pflaster` | gesicht | Pflaster auf der Wange (nach einem Sturz). |
@@ -4623,6 +5100,7 @@ Riesiger, freundlicher Stier aus Gewitterwolken (Film 081): Körper aus dicken, 
 | `stirnband` | kopf | Sport-Stirnband (Farbe: extra_farbe). |
 | `uhrkette` | koerper | Goldene Uhrkette quer über die Weste bis in die Westentasche (passt zu „mantel“ und Motiv „weste“). |
 | `umhang` | koerper | Superhelden-Umhang (Farbe: extra_farbe). |
+| `waschmaschinenrakete` | koerper | Fliegende Waschmaschine, in der die Figur bis zur Hüfte steckt: Bullauge, Flossen, Düse mit Flamme (nur in der Luft), Sockenleine und Seifenblasen (Flossen: extra_farbe). |
 | `wattebart` | kopf | Flauschiger weißer Watte-Bart zum Verkleiden, mit Gummiband über die Ohren (Kind spielt Opa). |
 | `zauberhut` | kopf | Spitzer Zauberhut mit breiter Krempe und Sternen (Farbe: extra_farbe, z. B. "lila"). |
 | `zopfgummis` | kopf | Zwei bunte Haargummis mit Kugel oben an den Zöpfen (für Frisur „zoepfe“; Farbe: extra_farbe). |
@@ -4703,6 +5181,7 @@ Riesiger, freundlicher Stier aus Gewitterwolken (Film 081): Körper aus dicken, 
 
 | Stimmung | Beschreibung | Aliase |
 |---|---|---|
+| `abendrot_hell` | Sonnenuntergang mit hellem Vordergrund: orange-rosa Himmel, warme Kante, aber Haut und Kleidung bleiben natürlich. | `bright_sunset` |
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
 | `erinnerung` | Rückblick wie eine Erinnerung: warmes, weiches Licht, verblasste Farben, goldener Schimmer und starke Vignette – man sieht sofort, dass das früher war (am schönsten mit dem Übergang „weissblende“). | `rueckblick`, `flashback` |
@@ -4713,11 +5192,19 @@ Riesiger, freundlicher Stier aus Gewitterwolken (Film 081): Körper aus dicken, 
 | `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
 | `regenwetter` | Regentag, aber freundlich: grauer Himmel und kühles, flaches Licht, dazu warmes Fülllicht von vorn – Gesichter und Kleidung behalten ihre Farben (anders als bei „sturm“). | `regentag`, `regen_freundlich` |
+| `riesendaemmerung` | Lila Dämmerung mit hellem Vordergrund: der Himmel wie „daemmerung“, aber Riesen, Bäume und Kinder bleiben klar zu sehen. | `giant_dusk` |
+| `riesennacht` | Helle Mondnacht für dunkle Riesen: tiefblauer Sternenhimmel, kräftiges Mondlicht von der Seite – Fels, Moos und Gesichter bleiben auch auf dem Handy gut zu sehen. | `giant_night` |
+| `silberflug` | Wie „silbertag“, aber hoch in der Luft mit dunklerem Himmel und Sternen – eine helle Himmelsfigur hebt sich gut ab. | `silver_flight` |
+| `silberstadt` | Wie „silbertag“, aber fast ohne Farben – für das Luftbild der angehaltenen Stadt. | `silberne_stadt`, `silver_city` |
+| `silbertag` | Die Welt steht still: heller, kühler, blasser Tag mit Sternen – für angehaltene Zeit im Garten oder auf der Straße (Kleidung der Hauptfiguren etwas kräftiger wählen, dann bleiben sie die einzigen Farbtupfer). | `stille_welt`, `silver_day` |
 | `sonnenuntergang` | Sonnenuntergang: orange-pinker Himmel, sehr tiefe rote Sonne. | `sunset` |
 | `sonnenuntergang_innen` | Zimmer bei Sonnenuntergang: tiefe orange Sonne fällt flach durchs Fenster (im Kinderzimmer auf den Schreibtisch), Lampen aus, warm und etwas dunkler, draußen orange glühender Himmel. | `abendsonne_zimmer`, `zimmer_abendrot` |
 | `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
+| `sturm_hell` | Gewitter, bei dem man alles sieht: blaugrauer Himmel und dunkle Wolken, aber Gesichter, Kleidung und Farben bleiben klar – für Kämpfe und Action (statt „sturm“). | `bright_storm` |
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
+| `vollmondnacht` | Helle Vollmondnacht ohne Mondscheibe am Himmel: tiefblau mit vielen Sternen, aber Gesichter (auch dunkle Haut) und Farben bleiben klar – für Mondfiguren und alle Nacht-Szenen mit viel Handlung. | `mondhell`, `full_moon_night` |
 | `weihnachtsnacht` | Drinnen mitten in der Nacht: Lampen fast aus, nur Weihnachtsbaum und Lichterketten glühen warm, draußen tiefe Nacht. | `baumlicht`, `lichterglanz` |
+| `weltall` | Offenes Weltall: kühles, klares Hauptlicht, violettes Fülllicht, dunkler Himmel, leuchtende Farben (passt zum Ort „weltall“). | `outer_space`, `sternenlicht` |
 
 ## Übergänge
 
@@ -4733,7 +5220,7 @@ In einer Einstellung: `"uebergang": "weissblitz"` oder `{"art": "schwarzblende",
 
 ## Ziele und Körperteile
 
-Ein Ziel (für `ziel`, `an`, `blick`, `zu` …) ist: eine Figur der Szene (`"mia"`), ein Körperteil (`"mia.kopf"`), eine Requisit-ID, ein Spot des Orts oder ein Punkt `[x, y, z]` in Metern. Körperteile: `kopf`, `gesicht`, `augen`, `brust`, `hand_rechts`, `hand_links`, `fuesse`, `oben`. `"kamera"` ist bei `anschauen`, `blick` und Richtungen erlaubt.
+Ein Ziel (für `ziel`, `an`, `blick`, `zu` …) ist: eine Figur der Szene (`"mia"`), ein Körperteil (`"mia.kopf"`), eine Requisit-ID, ein Spot des Orts oder ein Punkt `[x, y, z]` in Metern. Körperteile: `kopf`, `gesicht`, `augen`, `brust`, `ruecken`, `hand_rechts`, `hand_links`, `fuesse`, `oben`. `"kamera"` ist bei `anschauen`, `blick` und Richtungen erlaubt.
 
 ## Farben
 

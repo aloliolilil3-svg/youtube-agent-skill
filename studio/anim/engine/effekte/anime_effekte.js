@@ -266,7 +266,7 @@ registriereEffekt({
 });
 
 registriereEffekt({
-  name: 'anime_druckwelle', aliase: ['anime_shockwave'],
+  name: 'anime_druckwelle', aliase: ['anime_shockwave', 'schockwelle', 'druckwelle'],
   beschreibung: 'Ringförmige Druckwelle fegt über den Boden: heller Ring, durchsichtige Wand und eine Staubwalze nach außen.',
   standard_dauer: 1.2, braucht_ort: true, nachlauf: 0.4,
   parameter: { farbe: FARBE('#ffffff'), staub: FARBE('#d8ccb4', 'Farbe der Staubwalze'), radius: { typ: 'zahl', min: 0.5, max: 60, standard: 8, beschreibung: 'Radius am Ende (m)' }, hoehe: { typ: 'zahl', min: 0, max: 10, standard: 1.1, beschreibung: 'Höhe der Druckwand (m)' }, staerke: STAERKE, boden: BODEN },

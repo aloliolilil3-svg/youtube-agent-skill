@@ -10,12 +10,13 @@ import { loeseAnker, hash32, zeitText } from './zeit.js';
 import { hex, HAUT } from './farben.js';
 import { zeileVon } from './json.js';
 import { kompiliereSzene } from './ablauf.js';
+import { planeZeitlupe } from './zeitlupe.js';
 import { GRAD } from './pose.js';
 
 export const FORMAT = 'rryum-drehbuch/1';
 export const STANDARD_NACHLAUF = 0.6;
 export const MIN_EINSTELLUNG = 0.3;
-export const TEILE = ['kopf', 'gesicht', 'augen', 'brust', 'hand_rechts', 'hand_links', 'fuesse', 'oben'];
+export const TEILE = ['kopf', 'gesicht', 'augen', 'brust', 'ruecken', 'hand_rechts', 'hand_links', 'fuesse', 'oben'];
 const ID_MUSTER = '^[a-z][a-z0-9_]{0,23}$';
 const ID_TEXT = 'IDs: Kleinbuchstaben a-z, Ziffern, _ (max. 24 Zeichen), beginnend mit einem Buchstaben – z. B. "mia", "opa_otto", "kuchen1".';
 
@@ -118,8 +119,14 @@ const UEBERGANG = { typ: 'eins_von', text: '„uebergang“ muss ein Name ("weis
   { wenn: (w) => w && typeof w === 'object' && !Array.isArray(w), spec: { typ: 'objekt', pflicht: ['art'], wo: '„uebergang“', felder: { art: { typ: 'name', art: 'uebergaenge' }, dauer: { typ: 'dauer', max: 3 } } } },
 ] };
 
+const ZEITLUPE = { typ: 'eins_von', text: '„zeitlupe“ muss true oder {"bei": "S12~fängt", "dauer": 1.2, "tempo": 0.3} sein.', varianten: [
+  { wenn: (w) => typeof w === 'boolean', spec: { typ: 'bool' } },
+  { wenn: (w) => w && typeof w === 'object' && !Array.isArray(w), spec: { typ: 'objekt', wo: '„zeitlupe“', felder: {
+    bei: ZEIT, dauer: { typ: 'dauer', min: 0.4, max: 3 }, tempo: { typ: 'zahl', min: 0.1, max: 0.8 }, notiz: TEXT } } },
+] };
+
 const EINSTELLUNG = { typ: 'objekt', wo: 'einer Einstellung', pflicht: ['kamera'], felder: {
-  von: ZEIT, kamera: KAMERA, uebergang: UEBERGANG, notiz: TEXT,
+  von: ZEIT, kamera: KAMERA, uebergang: UEBERGANG, zeitlupe: ZEITLUPE, notiz: TEXT,
 } };
 
 const SZENE = { typ: 'objekt', wo: 'einer Szene', pflicht: ['ort', 'einstellungen'], felder: {
@@ -472,7 +479,12 @@ export function pruefeDrehbuch(db, { zeilen = null, zeiten, nachlauf = STANDARD_
         ueb = { art, dauer: (typeof e.uebergang === 'object' && e.uebergang.dauer) || ue.standard_dauer || 0 };
         if (nr === 1 && art !== 'schnitt') W(`${EP}.uebergang`, 'Die allererste Einstellung braucht keinen Übergang – der Hook soll ab dem ersten Bild wirken.');
       }
-      s.einstellungen.push({ nr, von, bis: null, kamera, uebergang: ueb, pfad: EP });
+      let zeitlupe = null;
+      if (e.zeitlupe) {
+        const z = e.zeitlupe === true ? {} : e.zeitlupe;
+        zeitlupe = { bei: z.bei != null ? zeit(z.bei, `${EP}.zeitlupe.bei`) : null, dauer: z.dauer, tempo: z.tempo };
+      }
+      s.einstellungen.push({ nr, von, bis: null, kamera, uebergang: ueb, pfad: EP, ...(zeitlupe ? { zeitlupe } : {}) });
     });
   }
   if (fehler.length) return ergebnis();
@@ -487,8 +499,22 @@ export function pruefeDrehbuch(db, { zeilen = null, zeiten, nachlauf = STANDARD_
       else if (e.bis - e.von < MIN_EINSTELLUNG - 1e-6) F(`${e.pfad}.von`, `Einstellung ist nur ${zeitText(Math.max(0, e.bis - e.von))} lang (mindestens ${MIN_EINSTELLUNG} s; Einstellungen müssen zeitlich aufeinander folgen).`);
       else if (e.bis - e.von > 4.0 + 1e-6) W(`${e.pfad}.von`, `Einstellung dauert ${zeitText(e.bis - e.von)} – länger als 4 s. Faustregel: alle 1,5–3 s ein neuer Blickwinkel (Schnitt am Satzende).`);
       einstellungen.push({ nr: e.nr, szene: s.index, von: e.von, bis: e.bis });
+      if (e.zeitlupe && e.bis - e.von >= MIN_EINSTELLUNG - 1e-6) {
+        const z = e.zeitlupe, ZP = `${e.pfad}.zeitlupe`;
+        const bei = z.bei ?? (e.von + e.bis) / 2;
+        if (bei < e.von - 1e-6 || bei > e.bis + 1e-6) {
+          F(ZP, `Die Zeitlupe liegt bei ${zeitText(bei)} – außerhalb ihrer Einstellung (${zeitText(e.von)}–${zeitText(e.bis)}).`);
+          delete e.zeitlupe;
+          continue;
+        }
+        e.zeitlupe = planeZeitlupe({ bei, dauer: z.dauer, tempo: z.tempo }, e.von, e.bis);
+        const sprung = Math.max(e.zeitlupe.sprung_vor, e.zeitlupe.sprung_nach);
+        if (sprung > 0.4) W(ZP, `Die Einstellung ist zu kurz für diese Zeitlupe: Am Schnitt springt die Welt um ${zeitText(sprung)}. Einstellung länger machen, „dauer“ kürzer oder „bei“ weiter in die Mitte legen.`);
+      }
     }
   }
+  const zeitlupen = szenen.flatMap((s) => s.einstellungen).filter((e) => e.zeitlupe);
+  if (zeitlupen.length > 3) W(zeitlupen[3].pfad, `${zeitlupen.length} Zeitlupen – höchstens 3 pro Video, nur für die größten Momente (sonst nutzt sich der Effekt ab).`);
   const blitze = szenen.flatMap((s) => s.einstellungen).filter((e) => ['weissblitz', 'weissblende'].includes(e.uebergang.art));
   if (blitze.length > 4) W(blitze[4].pfad, `${blitze.length} weiße Blitze/Blenden – höchstens 4 pro Video, nur für Wunder-Momente (sonst nutzt sich der Effekt ab).`);
   if (einstellungen.length && einstellungen[0].bis - einstellungen[0].von > 2.6) {

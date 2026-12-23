@@ -85,7 +85,7 @@
     {
       "id": "anschluss",
       "ort": "park",
-      "licht": "daemmerung",
+      "licht": "riesendaemmerung",
       "figuren": {
         "finn": {
           "pos": [
@@ -128,7 +128,7 @@
             -0.45
           ],
           "richtung": 60,
-          "licht": 14
+          "licht": 4
         },
         {
           "id": "stummel",
@@ -392,7 +392,7 @@
       "id": "drei",
       "von": "S03-0.05",
       "ort": "park",
-      "licht": "daemmerung",
+      "licht": "riesendaemmerung",
       "figuren": {
         "finn": {
           "pos": [
@@ -437,7 +437,7 @@
             -0.45
           ],
           "richtung": 60,
-          "licht": 14
+          "licht": 4
         }
       ],
       "texte": [
@@ -508,7 +508,7 @@
       "id": "eins",
       "von": "S03~one-0.12",
       "ort": "park",
-      "licht": "daemmerung",
+      "licht": "riesendaemmerung",
       "figuren": {
         "finn": {
           "pos": [
@@ -553,7 +553,7 @@
             -0.45
           ],
           "richtung": 60,
-          "licht": 14
+          "licht": 4
         }
       ],
       "texte": [
@@ -627,7 +627,7 @@
       "id": "schilf",
       "von": "S04~reeds-0.1",
       "ort": "park",
-      "licht": "daemmerung",
+      "licht": "riesendaemmerung",
       "figuren": {
         "finn": {
           "pos": [
@@ -683,7 +683,7 @@
             -0.45
           ],
           "richtung": 60,
-          "licht": 14
+          "licht": 4
         },
         {
           "id": "knaeuel",
@@ -860,7 +860,7 @@
       "id": "echt",
       "von": "S05-0.08",
       "ort": "park",
-      "licht": "daemmerung",
+      "licht": "riesendaemmerung",
       "figuren": {
         "finn": {
           "pos": [
@@ -917,7 +917,7 @@
             -0.45
           ],
           "richtung": 60,
-          "licht": 14
+          "licht": 4
         },
         {
           "id": "knaeuel",
@@ -1008,7 +1008,7 @@
       "id": "arme",
       "von": "S06-0.1",
       "ort": "park",
-      "licht": "daemmerung",
+      "licht": "riesendaemmerung",
       "figuren": {
         "finn": {
           "pos": [
@@ -1065,7 +1065,7 @@
             -0.45
           ],
           "richtung": 60,
-          "licht": 14
+          "licht": 2
         },
         {
           "id": "knaeuel",
@@ -1084,7 +1084,8 @@
           "an": "junge.hand_links",
           "zeichnung": "buddy_krakelig",
           "neigung": -30,
-          "bis": "S07-0.08"
+          "bis": "S07-0.08",
+          "papier": 0.72
         },
         {
           "id": "buch_j",
@@ -1092,7 +1093,8 @@
           "an": "junge.haende",
           "zeichnung": "buddy_krakelig",
           "neigung": 70,
-          "von": "S07-0.08"
+          "von": "S07-0.08",
+          "papier": 0.72
         }
       ],
       "effekte": [
@@ -1138,11 +1140,6 @@
           "wer": "junge",
           "ausdruck": "schuechtern",
           "von": "S07"
-        },
-        {
-          "wer": "finn",
-          "ausdruck": "verwirrt",
-          "von": "S07~sketchbook"
         }
       ],
       "einstellungen": [
@@ -1167,38 +1164,102 @@
           "von": "S07-0.08",
           "kamera": {
             "pos": [
-              -5.13,
-              1.45,
-              0.5
+              -4.92,
+              1.42,
+              0.35
             ],
             "blick": [
-              -5.66,
-              0.92,
-              -1.15
+              -5.6,
+              0.9,
+              -1.2
             ],
-            "fov": 42,
+            "fov": 40,
             "bewegung": "leicht_ran"
           },
           "notiz": "„Then the kid showed me“ – über Finns Schulter (Buddy im Arm): der Junge steht auf und hält ihm schüchtern sein Skizzenbuch hin"
+        }
+      ]
+    },
+    {
+      "id": "buch_zeigen",
+      "von": "S07~his-0.05",
+      "ort": "park",
+      "licht": "riesendaemmerung",
+      "figuren": {
+        "junge": {
+          "pos": [
+            -5.75,
+            0,
+            -1.45
+          ],
+          "richtung": 4,
+          "ausdruck": "schuechtern",
+          "blick": "kamera"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "lampe",
+          "typ": "parklaterne",
+          "pos": [
+            -7.0,
+            0,
+            -0.45
+          ],
+          "richtung": 60,
+          "licht": 0
         },
         {
+          "id": "knaeuel",
+          "typ": "papierknaeuel",
+          "pos": [
+            -6.0,
+            0,
+            -1.65
+          ],
+          "anzahl": 8,
+          "streuung": 0.75
+        },
+        {
+          "id": "buch_j",
+          "typ": "skizzenbuch",
+          "pos": [
+            -5.73,
+            0.65,
+            -1.0
+          ],
+          "richtung": 4,
+          "zeichnung": "buddy_krakelig",
+          "neigung": 80,
+          "papier": 0.68
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "junge",
+          "was": "offene_haende",
           "von": "S07~his-0.05",
+          "bis": "S08-0.1"
+        }
+      ],
+      "einstellungen": [
+        {
           "kamera": {
             "pos": [
-              -5.4,
-              1.06,
-              -0.2
+              -5.68,
+              0.98,
+              0.42
             ],
             "blick": [
-              -5.8,
-              0.8,
-              -0.95
+              -5.75,
+              0.79,
+              -1.2
             ],
-            "fov": 40,
+            "fov": 35,
             "bewegung": "ranfahren",
-            "staerke": 0.4
+            "staerke": 0.35
           },
-          "notiz": "„his sketchbook“ – Finns Blick: eine furchtbar krakelige Hunde-Zeichnung – rotes Halsband, runde Goldmarke"
+          "notiz": "„his sketchbook“ – Finns Blick: der Junge hält schüchtern sein Buch hoch: ein furchtbar krakeliger Hund – rotes Halsband, runde Goldmarke"
         }
       ]
     },
@@ -1239,22 +1300,7 @@
           "ausdruck": "entschlossen"
         }
       },
-      "effekte": [
-        {
-          "typ": "marke_leuchten",
-          "objekt": "k1",
-          "von": "S08~those",
-          "bis": "S09-0.1",
-          "staerke": 1.4
-        },
-        {
-          "typ": "marke_leuchten",
-          "objekt": "k2",
-          "von": "S08~those+0.1",
-          "bis": "S09-0.1",
-          "staerke": 1.4
-        }
-      ],
+      "effekte": [],
       "aktionen": [
         {
           "wer": "k1",
@@ -1262,7 +1308,7 @@
           "ziel": "finn",
           "hand": "rechts",
           "von": "S08-0.1",
-          "bis": "S09-0.1",
+          "bis": "S08~terrible+0.12",
           "anlauf": 0
         },
         {
@@ -1271,7 +1317,7 @@
           "ziel": "finn",
           "hand": "links",
           "von": "S08-0.1",
-          "bis": "S09-0.1",
+          "bis": "S08~terrible+0.12",
           "anlauf": 0
         }
       ],
@@ -1279,24 +1325,106 @@
         {
           "kamera": {
             "pos": [
-              1.9,
-              0.55,
-              2.75
+              1.75,
+              1.62,
+              5.0
             ],
             "blick": [
-              0.0,
-              0.45,
-              3.1
+              0.02,
+              0.62,
+              2.95
             ],
-            "fov": 42,
-            "bewegung": "ranfahren",
-            "staerke": 0.6
+            "fov": 41,
+            "bewegung": "leicht_ran"
           },
           "uebergang": {
             "art": "weissblende",
             "dauer": 0.45
           },
-          "notiz": "Rückblick (Teil 2): die krakeligen Hunde zerren an Finns Ärmeln – jetzt leuchten ihre roten Halsbänder und Goldmarken auf"
+          "notiz": "Rückblick (Teil 2, gleiche Kamera): die krakeligen Hunde zerren an Finns Ärmeln"
+        }
+      ]
+    },
+    {
+      "id": "rueckblick_marken",
+      "von": "S08~terrible+0.12",
+      "ort": {
+        "name": "strasse_vorstadt",
+        "autos": false
+      },
+      "licht": "erinnerung",
+      "figuren": {
+        "k1": {
+          "pos": [
+            -0.27,
+            0,
+            3.7
+          ],
+          "richtung": 184,
+          "ausdruck": "hecheln",
+          "blick": "kamera"
+        },
+        "k2": {
+          "pos": [
+            0.3,
+            0,
+            3.82
+          ],
+          "richtung": 176,
+          "ausdruck": "hecheln",
+          "blick": "kamera"
+        }
+      },
+      "effekte": [
+        {
+          "typ": "marke_leuchten",
+          "objekt": "k1",
+          "von": "S08~dogs?-0.05",
+          "bis": "S09-0.1",
+          "staerke": 1.0
+        },
+        {
+          "typ": "marke_leuchten",
+          "objekt": "k2",
+          "von": "S08~dogs?+0.1",
+          "bis": "S09-0.1",
+          "staerke": 1.0
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "k1",
+          "was": "welpenfreude",
+          "von": "S08~terrible+0.12",
+          "bis": "S09-0.1",
+          "tempo": 0.8
+        },
+        {
+          "wer": "k2",
+          "was": "welpenfreude",
+          "von": "S08~terrible+0.12",
+          "bis": "S09-0.1",
+          "tempo": 0.9
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              0.02,
+              0.6,
+              1.95
+            ],
+            "blick": [
+              0.02,
+              0.12,
+              3.7
+            ],
+            "fov": 46,
+            "bewegung": "ranfahren",
+            "staerke": 0.35
+          },
+          "notiz": "„terrible dogs?“ – Finns Blick: die Kritzelhunde schauen uns an, ihre roten Halsbänder und Goldmarken leuchten auf (HINWEIS löst sich ein)"
         }
       ]
     },
@@ -1304,7 +1432,7 @@
       "id": "wendung",
       "von": "S09-0.1",
       "ort": "park",
-      "licht": "daemmerung",
+      "licht": "riesendaemmerung",
       "figuren": {
         "finn": {
           "pos": [
@@ -1317,12 +1445,13 @@
         },
         "junge": {
           "pos": [
-            -6.25,
+            -5.75,
             0,
-            -1.05
+            -2.4
           ],
-          "richtung": 34.0,
-          "ausdruck": "stolz"
+          "richtung": 4,
+          "ausdruck": "stolz",
+          "blick": "kamera"
         },
         "buddy": {
           "pos": [
@@ -1359,7 +1488,7 @@
             -0.45
           ],
           "richtung": 60,
-          "licht": 14
+          "licht": 0
         },
         {
           "id": "knaeuel",
@@ -1375,10 +1504,16 @@
         {
           "id": "buch_j",
           "typ": "skizzenbuch",
-          "an": "junge.haende",
+          "pos": [
+            -5.73,
+            0.65,
+            -1.95
+          ],
+          "richtung": 4,
           "zeichnung": "buddy_krakelig",
-          "neigung": 70,
-          "bis": "S09~Buddy-0.1"
+          "neigung": 80,
+          "papier": 0.68,
+          "bis": "S09~Buddy!-0.1"
         }
       ],
       "effekte": [
@@ -1406,6 +1541,12 @@
       ],
       "aktionen": [
         {
+          "wer": "junge",
+          "was": "offene_haende",
+          "von": "S09-0.1",
+          "bis": "S09~Buddy!-0.1"
+        },
+        {
           "wer": "buddy",
           "was": "in_die_arme",
           "ziel": "finn",
@@ -1431,22 +1572,23 @@
         {
           "kamera": {
             "pos": [
-              -5.45,
-              1.06,
-              -0.2
+              -5.7,
+              0.96,
+              -0.65
             ],
             "blick": [
-              -6.08,
-              0.8,
-              -0.8
+              -5.75,
+              0.79,
+              -2.15
             ],
-            "fov": 40,
-            "bewegung": "statisch"
+            "fov": 34,
+            "bewegung": "ranfahren",
+            "staerke": 0.3
           },
-          "notiz": "„They were all“ – Finns Blick: der Junge blättert – Seite für Seite krakelige Buddys, jeder etwas besser …"
+          "notiz": "„They were all“ – der Junge blättert – Seite für Seite krakelige Buddys, jeder etwas besser …"
         },
         {
-          "von": "S09~Buddy-0.1",
+          "von": "S09~Buddy!-0.1",
           "kamera": {
             "pos": [
               -5.68,
@@ -1912,7 +2054,7 @@
         "name": "park",
         "enten": 0
       },
-      "licht": "daemmerung",
+      "licht": "riesendaemmerung",
       "figuren": {
         "finn": {
           "pos": [

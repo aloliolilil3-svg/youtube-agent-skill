@@ -3,6 +3,7 @@
 //   riesendaemmerung – lila Dämmerung, aber der Vordergrund bleibt hell
 //   sturm_hell       – dramatisches Gewitterlicht, in dem Gesichter und Farben klar bleiben
 //   abendrot_hell    – Sonnenuntergang mit hellem Vordergrund
+//   goldene_stunde_hell – warmes Sonnenlicht ohne schwarze Schatten (Straße, unter Bussen und Bäumen)
 import { registriereLicht, hole } from '../registry.js';
 const neu = (e) => { if (!hole('licht', e.name)) registriereLicht(e); };
 neu({
@@ -58,5 +59,18 @@ neu({
     nebel_farbe: '#f0a98c', nebel_nah: 30, nebel_fern: 140,
     belichtung: 1.02, bloom_staerke: 0.4, bloom_schwelle: 0.84,
     lampen: 0.4, saettigung: 1.05, waerme: 0.12, vignette: 0.24, fenster_himmel: '#ffd4b0',
+  },
+});
+neu({
+  name: 'goldene_stunde_hell', aliase: ['bright_golden_hour'],
+  beschreibung: 'Warmes Sonnenlicht wie „goldene_stunde“, aber ohne schwarze Schatten: Straße, Gesichter und alles unter einem Bus oder Baum bleibt hell – gut für das erste Bild.',
+  werte: {
+    himmel_oben: '#4f97ea', himmel_horizont: '#ffe2ae', himmel_unten: '#dccfb2',
+    sonne_farbe: '#ffd9a6', sonne_staerke: 3.1, sonne_hoehe: 30, sonne_richtung: -28, sonne_glanz: 0.5,
+    hemi_himmel: '#fff4e0', hemi_boden: '#a99a7c', hemi_staerke: 1.75,
+    fuell_farbe: '#fff0dd', fuell_staerke: 1.0,
+    nebel_farbe: '#f5dfba', nebel_nah: 40, nebel_fern: 180,
+    belichtung: 1.04, bloom_staerke: 0.3, bloom_schwelle: 0.88,
+    saettigung: 1.16, waerme: 0.12, kontrast: 1.03, vignette: 0.2, fenster_himmel: '#fff4d8',
   },
 });

@@ -79,7 +79,7 @@ export function zeichneZusatz(x, P) {
   if (P.glitzer > 0.01 && ['oval', 'kreis'].includes(augenForm(P)) && P.auge_offen > 0.3) {
     x.fillStyle = `rgba(255,255,255,${0.95 * P.glitzer})`;
     for (const s of [-1, 1]) {
-      const cx = 256 + s * AUGE_X + P.blick_x * 13, cy = AUGE_Y - P.blick_y * 11;
+      const cx = 256 + s * AUGE_X + P.blick_x * 13 + 36 * (P.seitenblick || 0), cy = AUGE_Y - P.blick_y * 11;
       stern4(x, cx + 12 * P.auge_groesse, cy - 6 * P.auge_groesse, 15 * P.auge_groesse); x.fill();
       x.beginPath(); x.arc(cx - 10 * P.auge_groesse, cy + 14 * P.auge_groesse, 5 * P.auge_groesse, 0, 7); x.fill();
     }

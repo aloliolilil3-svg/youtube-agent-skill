@@ -333,7 +333,7 @@
         "name": "garten_haus",
         "tor_offen": 1
       },
-      "licht": "sonnenuntergang",
+      "licht": "abendrot_hell",
       "figuren": {
         "zb": {
           "pos": [
@@ -472,7 +472,7 @@
         "name": "strasse_vorstadt",
         "autos": false
       },
-      "licht": "sonnenuntergang",
+      "licht": "abendrot_hell",
       "figuren": {
         "zb": {
           "pos": [
@@ -588,7 +588,7 @@
         "name": "strasse_vorstadt",
         "autos": false
       },
-      "licht": "sonnenuntergang",
+      "licht": "abendrot_hell",
       "figuren": {
         "finn": {
           "pos": [
@@ -616,7 +616,8 @@
           "typ": "skizzenbuch",
           "an": "finn.hand_links",
           "zeichnung": "buddy",
-          "neigung": -30
+          "neigung": -30,
+          "papier": 0.72
         },
         {
           "id": "stift5",
@@ -705,7 +706,7 @@
         "name": "strasse_vorstadt",
         "autos": false
       },
-      "licht": "sonnenuntergang",
+      "licht": "abendrot_hell",
       "figuren": {
         "finn": {
           "pos": [
@@ -741,7 +742,8 @@
           "fortschritt": 0,
           "hand": true,
           "aermel": "#1e88ff",
-          "stift_laenge": 0.12
+          "stift_laenge": 0.12,
+          "papier": 0.72
         }
       ],
       "effekte": [
@@ -816,7 +818,7 @@
         "name": "strasse_vorstadt",
         "autos": false
       },
-      "licht": "sonnenuntergang",
+      "licht": "abendrot_hell",
       "figuren": {
         "finn": {
           "pos": [
@@ -963,16 +965,17 @@
           "von": "S06~dog",
           "kamera": {
             "pos": [
-              2.0,
-              0.95,
+              1.75,
+              1.62,
               5.0
             ],
             "blick": [
-              0.0,
-              0.65,
-              3.0
+              0.02,
+              0.62,
+              2.95
             ],
-            "fov": 42
+            "fov": 41,
+            "bewegung": "leicht_ran"
           },
           "notiz": "„kept tugging my hoodie“ – sie beißen in Finns Ärmel und zerren, Finn genervt, reißt sich los"
         }
@@ -985,7 +988,7 @@
         "name": "strasse_vorstadt",
         "autos": false
       },
-      "licht": "sonnenuntergang",
+      "licht": "abendrot_hell",
       "figuren": {
         "finn": {
           "pos": [
@@ -1106,7 +1109,7 @@
       "id": "park",
       "von": "S08-0.3",
       "ort": "park",
-      "licht": "daemmerung",
+      "licht": "riesendaemmerung",
       "figuren": {
         "finn": {
           "pos": [
