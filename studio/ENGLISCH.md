@@ -2,7 +2,8 @@
 
 Wunsch des Besitzers (20.12.2026): Die Videos kommen auf Englisch, mit einer KI-Stimme, die mit mehr Gefühl
 erzählt. Alles andere bleibt wie in `FORMAT.md` (Hochformat, ≤ 59 s, ein Wort als Untertitel, eigene Geräusche,
-keine Musik). Deutsch geht weiter wie bisher.
+keine Musik). **Seit 23.12.2026 ist Englisch der Standard** für alle neuen Videos; die alten deutschen (008–011)
+werden nicht neu gemacht. Deutsch bleibt technisch möglich, falls der Besitzer es einmal wünscht.
 
 ## 1. Wo die Dateien liegen
 
