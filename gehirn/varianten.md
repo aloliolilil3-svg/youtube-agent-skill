@@ -81,7 +81,8 @@ O-park · O-schwimmbad · O-stadt-oben · weitere aus dem Katalog. 2–4 Orte pr
 
 ## L – Licht – `studio/FORMAT.md` §5
 L-goldene_stunde (Hook) · L-tag · L-innen_gemuetlich · L-daemmerung (Spannung) · L-nacht · L-weissblitz (Wunder,
-höchstens 3–4 pro Video) · L-weihnachtsnacht (warm-festliche Nacht, 011) · L-anime_abendrot (Duell-Abendrot, Anime-Test)
+höchstens 3–4 pro Video) · L-weihnachtsnacht (warm-festliche Nacht, 011) · L-anime_abendrot (Duell-Abendrot, Anime-Test) · L-regenwetter (grauer Regentag, aber Haut und
+Kleidung behalten ihre Farben – statt Licht „sturm“, wenn Hauptfiguren im Regen spielen; 012)
 
 ## K – Kamera-Stil
 | Kürzel | Stil |
