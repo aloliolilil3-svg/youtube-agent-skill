@@ -18,8 +18,8 @@
 import { registriereKoerper } from '../registry.js';
 import { hex, hellig, mische } from '../farben.js';
 import { THREE, kiste, zylinder, torus, material } from '../bau.js';
-import { braueFarbe, quantisiereGesicht, gesichtsSchluessel } from '../gesicht.js';
-import { gesichtsEbene } from './gesicht_extra.js';
+import { zeichneGesicht, gesichtsSchluessel } from '../gesicht.js';
+import { gesichtsEbene, zeichneZusatz } from './gesicht_extra.js';
 import { symbolGruppe, masseObjekt, anker, clamp, zahlAus } from './koerper_werkzeug.js';
 
 const PI = Math.PI;
@@ -545,6 +545,8 @@ function baueWolkenstier(ctx, a) {
     const key = gesichtsSchluessel(P, P.traenen > 0.01 ? Math.floor(t * 30) : 0) + '|' + stufe;
     if (key === letzter) return;
     letzter = key;
+    // ganz neu zeichnen (reine Funktion von Ausdruck + Stufe – unabhängig davon, welches Bild vorher dran war)
+    zeichneGesicht(gx, P, { augenfarbe: '#1d2330', braue_farbe: '#e9eff8', zusatz: [zeichneZusatz], t: (P.traenen > 0.01 ? Math.floor(t * 30) : 0) / 30 });
     maleStierAugen(gx, P, augenFarbe, LINIE[stufe], RAND[stufe]);
     gesicht.textur.needsUpdate = true;
   }
