@@ -56,7 +56,7 @@ Fehlendes dazunehmen, im Gehirn speichern, dann direkt produzieren.
 
 **Besitzer, 23.12.:** einverstanden – „generiere es halt nicht mit Roblox, mir egal, den Rest kannst du übernehmen,
 mache die Sache nicht kompliziert“. Alle seine früheren Ideen sind ebenfalls Aufgaben (Wissenschafts-Video,
-Higgsfield-Kämpfe, Obsidian, Spektakel-Effekte, Finn Teil 2/3).
+Higgsfield-Kämpfe, Obsidian (✅ 23.12.: `studio/obsidian.py`, jeden Freitag neu), Spektakel-Effekte, Finn Teil 2/3).
 
 ## 4. Reihenfolge (seit 23.12., Wochen-Limit zurückgesetzt)
 1. Laufende Arbeit fertig: englische Stimme → 008–011 + Anime-Test auf Englisch → 012 „Zauberuhr“ und 013 Teil 1 (Englisch).

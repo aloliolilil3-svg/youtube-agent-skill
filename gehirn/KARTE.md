@@ -2,14 +2,16 @@
 
 Die Mitte ist der Kanal. Jeder Ast wird nach außen kleiner; am Ende jedes Astes steht, **wo** das Wissen liegt.
 Für jeden Arbeitsschritt gibt es viele **Varianten**: [varianten.md](varianten.md).
+Dieselbe Karte zum Anfassen in Obsidian: `python3 studio/obsidian.py` (baut Ordner und Paket in `work/`).
 
 ```mermaid
 mindmap
   root((Rryum))
     Ziel
       Kanal selbstständig führen
-      Verrückte eigene Geschichten
-      Für alle, auch Kinder
+      Götter und besondere Fähigkeiten auf Englisch
+      So gut wie Video 012
+      Immer ein Plot-Twist
     Inhalte
       Ideen-Liste
       Geschichtentypen
@@ -26,7 +28,7 @@ mindmap
       Stimme
       Drehbuch
       Animation
-      Ton eigene Geräusche und Musik
+      Eigene Geräusche ohne Musik
       Schnitt und Untertitel
       Kontrolle
     Veröffentlichung
@@ -49,16 +51,21 @@ mindmap
 ```
 
 ## 1. Ziel
-- **Kanal selbstständig führen** – so viel wie möglich ohne den Besitzer → [stand.md](stand.md), `CLAUDE.md`
-- **Verrückte, eigene Geschichten**, lustig, für alle und besonders Kinder → `studio/FORMAT.md` §1
+- **Kanal selbstständig führen** – so viel wie möglich ohne den Besitzer, selbst mitdenken und besser werden → [stand.md](stand.md), `CLAUDE.md`
+- **Götter und besondere Fähigkeiten** – englische Klötzchen-Geschichten, eigene Figuren → [goetter-top5.md](goetter-top5.md)
+- **So gut wie Video 012** – vom Besitzer „perfekt“ genannt, das ist der Maßstab → `studio/FORMAT.md` Regel 12
+- **Immer ein echter Plot-Twist** mit fairem Hinweis am Anfang → `studio/FORMAT.md` Regel 13
 - **Nichts kopieren**, ehrliche Angaben → [entscheidungen.md](entscheidungen.md)
 
 ## 2. Inhalte
 - **Ideen**
-  - Ideen-Liste mit Terminen (Idee 01 bis 23.12., Idee 07 28.–31.12.) → `studio/ideen.md`
+  - Ideen-Liste, neue Richtung ab Idee 73 → `studio/ideen.md`
+  - Rangliste der Götter-Geschichten → [goetter-top5.md](goetter-top5.md)
+  - Mythen-Baukasten → [mythen-baukasten.md](mythen-baukasten.md)
+  - Kräfte-Baukasten → [kraefte-baukasten.md](kraefte-baukasten.md)
   - Neue Ideen erfinden aus Geschichtentyp × Hook × Ende → [varianten.md](varianten.md) G, H, E
 - **Geschichte**
-  - Länge und Wortbudget → `studio/FORMAT.md` §2
+  - Länge und Wortbudget → `studio/FORMAT.md` §2, Englisch `studio/ENGLISCH.md` §2
   - Beats mit Sekunden → `studio/FORMAT.md` §3
   - Hook-Formeln → `studio/FORMAT.md` §4, [varianten.md](varianten.md) H
   - Enden (Wendung, Loop, ehrlicher Teil 2) → `studio/FORMAT.md` §8, [varianten.md](varianten.md) E
@@ -80,16 +87,17 @@ mindmap
 
 ## 3. Produktion (ein Video, Schritt für Schritt)
 1. **Geschichte schreiben** → `studio/DAILY.md`, `studio/FORMAT.md`; Varianten G, H, A, E, F
-2. **Stimme** (kostenlos, Piper) → `studio/tts.py`; Varianten V; Ausspracheprobleme → [gelernt.md](gelernt.md)
+2. **Stimme** – englische Gefühls-Stimme „Hörprobe 1“, danach Wortzeiten messen → `studio/ENGLISCH.md`, `studio/tts.py`, `studio/wortzeiten.py`
 3. **Drehbuch** (ein Satz = ein Bild) → `studio/anim/DREHBUCH.md`, `studio/anim/KATALOG.md`; Varianten O, L, K
 4. **Animation rendern** → `node studio/anim/render.cjs`
 5. **Schnitt + Untertitel Wort für Wort** → `studio/make_video.py`, `studio/FORMAT.md` §6
-   - **Ton**: nur eigene Geräusche und Musik (im Bau: `studio/ton/`), nie fremde → [varianten.md](varianten.md) X
+   - **Ton**: eigene Geräusche, keine Musik (die legt der Besitzer in der YouTube-App darüber), nie fremde Töne →
+     `studio/ton/`, [varianten.md](varianten.md) X
 6. **Kontrolle** (Bilder ansehen, Zeiten, Ton) → `studio/DAILY.md`, `studio/FORMAT.md` §15
 - Wenn ein Schritt scheitert → [varianten.md](varianten.md) N (Notfall-Varianten)
 
 ## 4. Veröffentlichung
-- **Übergabe** (ohne Google): Video an den Besitzer, er lädt per YouTube-App hoch → `studio/uebergabe.py`
+- **Übergabe** – Video, Vorschaubild und Texte an den Besitzer, er lädt per YouTube-App hoch → `studio/uebergabe.py`
 - **Upload** (nach Google-Verbindung) → `studio/upload.py`, `studio/GOOGLE-VERBINDEN.md`
 - **Titel, Beschreibung, Hashtags** → `studio/FORMAT.md` §10, [varianten.md](varianten.md) T, B, #
 - **„Für Kinder“** entscheidet nur der Besitzer → `studio/FORMAT.md` §13

@@ -22,6 +22,10 @@ neu herauszufinden oder doppelt zu machen. Es wird nach jedem erfolgreichen Schr
 | [anleitungen.md](anleitungen.md) | Kurzanleitungen für wiederkehrende Aufgaben | gepflegt |
 | [verlauf.md](verlauf.md) | Was wann gemacht wurde (Videos, Läufe, Zahlen) | ergänzt |
 
+**In Obsidian ansehen** (Wunsch des Besitzers): `python3 studio/obsidian.py` baut aus diesen Dateien einen Obsidian-Ordner
+mit Gedankenkarte, Videos, Serien und Figuren (`work/Rryum-Gehirn.zip`). Das Original bleibt hier; die Obsidian-Fassung
+ist eine Kopie zum Anschauen und kommt jeden Freitag neu (DAILY.md 1.3).
+
 **Werkzeug** (trägt mit Datum ein und weist alles zurück, was wie ein Schlüssel aussieht):
 
 ```bash

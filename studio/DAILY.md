@@ -79,6 +79,7 @@ ein Schritt unten verschieden sind, gilt dieser Abschnitt:
 | Schritt | Englisch |
 |---|---|
 | 2.1 | `queue.py` zeigt englische Geschichten aus `studio/stories/en/` (eine deutsche mit gleichem Namen fällt weg). Teile einer Serie teilen sich eine Nummer (`013-…-1`, `013-…-2`): Teil 2 kommt von selbst nach Teil 1. |
+| 2.2 Regel 3 | Termin-Ideen nur noch aus den Ideen 73–92 (Götter und Fähigkeiten) und den laufenden Serien; ältere Termin-Ideen überspringen, sie bleiben in der Liste. |
 | 2.3.1 Idee | Reihenfolge aus `gehirn/stand.md` „Als Nächstes“, dann `gehirn/goetter-top5.md`, dann die offenen Ideen 73–92. Gibt es `studio/pakete/NNN-…/paket.md`: Geschichte, Bilder-Plan und Titel **daraus** nehmen. Braucht das Paket neue Bauteile („Bauliste“), die es in `KATALOG.md` noch nicht gibt: nicht bauen, die nächste Idee nehmen. |
 | 2.3 Datei | `studio/stories/en/NNN-stichwort.json` mit `"sprache": "en"`; `NNN` = Nummer der Idee (z. B. `076`), wenn frei, sonst die `Nächste freie Nummer`. Zusätzliche Felder: `"twist"` (Wendung in einem Satz) und `"hinweis"` (wo der frühe Hinweis steckt). |
 | 2.3.4 Text | 120–150 Wörter, viele kurze Sätze (`ENGLISCH.md` §2, natürliches US-Englisch). `queue.py --timings` schätzt die Länge (Ziel 50–57 s Sprache). |
@@ -404,7 +405,8 @@ keine fremden Titel oder Sätze wörtlich, keine Kanal- oder Nutzernamen. Vorlag
 - ÜBERGABE: Zahlen gibt es nur, wenn der Besitzer in dieser Sitzung Screenshots aus YouTube Studio
   geschickt hat (`FORMAT.md` §13). Ohne Zahlen trotzdem ein kurzer Bericht (höchstens 10 Zeilen): fertige Videos der
   Woche, was wir gelernt haben, was offen ist – und die freundliche Bitte um einen Screenshot aus YouTube Studio.
-- Der Bericht kommt freitags auch in den Abschluss (einfaches Deutsch).
+- Der Bericht kommt freitags auch in den Abschluss (einfaches Deutsch). Dazu das frische Obsidian-Gehirn:
+  `python3 studio/obsidian.py` und `work/Rryum-Gehirn.zip` mit `SendUserFile` schicken (scheitert es: Hinweis, weiter).
 - Mit Zahlen: `studio/reports/WEEK-DATUM.md`, **höchstens 20 Zeilen**: pro Video eine Zeile wie in
   `FORMAT.md` §14 (soweit bekannt) samt seinen Varianten-Kürzeln (aus `gehirn/verlauf.md`), was
   funktioniert hat, was wir ändern, und 2–3 konkrete Vorgaben für die nächsten Geschichten. Nur mit
