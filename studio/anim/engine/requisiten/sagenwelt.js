@@ -60,13 +60,13 @@ registriereRequisit({
   name: 'goldstab', aliase: ['golden_staff', 'wunschstab'],
   beschreibung: 'Zauberstab des Affenkönigs: dunkelroter Schaft, dicke goldene Enden mit Ringen (Länge 2 m bei „laenge“ 2). In der Hand steht er neben dem Körper und neigt sich mit dem Arm. Effekt „oeffnen“ lässt ihn von „klein“ auf volle Größe wachsen; „gluehen“ = leuchtet golden.',
   groesse: 2, griff: 'hand', halte_versatz: [0, -0.45, 0.06], halte_aussen: 0.1,
-  parameter: { laenge: Z(0.05, 40, 2, 'Länge (m)'), dicke: Z(0.3, 6, 1, 'Dicke (1 = normal)'), farbe: F('#7a1a1e', 'Schaft'), gluehen: Z(0, 3, 0.12, 'Leuchten'), klein: Z(0.02, 1, 1, 'Größe im Grundzustand für „oeffnen“ (1 = gleich voll)'), neigen: Z(0, 1, 0.9, 'wie stark er dem Arm folgt'), wirbel: Z(0, 12, 0, 'Runden pro Sekunde um die Mitte (0 = steht still)') },
+  parameter: { laenge: Z(0.05, 40, 2, 'Länge (m)'), dicke: Z(0.3, 24, 1, 'Dicke (1 = normal, 16 = Riesen-Säule)'), farbe: F('#7a1a1e', 'Schaft'), gluehen: Z(0, 3, 0.12, 'Leuchten'), klein: Z(0.02, 1, 1, 'Größe im Grundzustand für „oeffnen“ (1 = gleich voll)'), neigen: Z(0, 1, 0.9, 'wie stark er dem Arm folgt'), gross: B(false, 'mit „klein“: am Anfang groß („oeffnen“ mit zu: true lässt ihn schrumpfen)'), wirbel: Z(0, 12, 0, 'Runden pro Sekunde um die Mitte (0 = steht still)') },
   baue(ctx, o) {
     const { THREE, bau } = ctx, g = new THREE.Group(), q = new THREE.Group(), L = o.laenge, d = 0.036 * o.dicke, e = Math.min(0.26 * o.dicke, L * 0.17), gold = { metall: 0.45, rau: 0.3, leuchten: o.gluehen, leucht_farbe: '#ffb52a', segmente: 14 };
     q.add(leg(bau.zylinder(d, d, L * 0.98, o.farbe, { segmente: 14, rau: 0.35, leuchten: o.gluehen * 0.7, leucht_farbe: '#ff7a2a' }), 0, L / 2, 0));
     for (const s of [0, 1]) { const y = s ? L - e / 2 : e / 2; q.add(leg(bau.zylinder(d * 1.5, d * 1.5, e, '#ffc031', gold), 0, y, 0)); for (const k of [-0.5, 0.5]) q.add(leg(bau.zylinder(d * 1.85, d * 1.85, d * 0.9, '#ffd766', gold), 0, y + k * e * 0.92, 0)); }
     for (const u of [0.36, 0.64]) q.add(leg(bau.zylinder(d * 1.18, d * 1.18, d * 1.4, '#ffc031', gold), 0, L * u, 0));
-    g.add(q); g.userData.wirbel = o.wirbel; g.userData.laenge = L; g.userData.folgt_hand = o.neigen; g.userData.offen_standard = o.klein >= 0.999 ? 1 : 0; g.userData.oeffnen = (k) => { const s = o.klein + (1 - o.klein) * k; q.scale.setScalar(Math.max(0.01, s)); }; return g;
+    g.add(q); g.userData.wirbel = o.wirbel; g.userData.laenge = L; g.userData.folgt_hand = o.neigen; g.userData.offen_standard = o.klein >= 0.999 || o.gross ? 1 : 0; g.userData.oeffnen = (k) => { const s = o.klein + (1 - o.klein) * k; q.scale.setScalar(Math.max(0.01, s)); }; return g;
   },
   animiere(obj, t) { grundzustand(obj, t); const { wirbel, laenge: L } = obj.userData; if (wirbel > 0) { const w = 2 * PI * wirbel * t; obj.children[0].rotation.z = w; obj.children[0].position.set(Math.sin(w) * L / 2, L / 2 - Math.cos(w) * L / 2, 0); } },
 });

@@ -125,3 +125,9 @@ acc('lumpenkapuze', 'kopf', 'Geflickte Kapuze (Farbe: extra_farbe), unter der go
   for (let i = -2; i <= 2; i++) t.push(leg(kiste(0.055 * s, (0.17 - Math.abs(i) * 0.02) * s, 0.055 * s, '#ffc93c', { rund: 0.012 * s, material: m }), i * k.b * 0.2, y1 + 0.13 * s, k.t * 0.3 - Math.abs(i) * 0.02, 0, 0, -i * 0.1));
   return G(c, ...t);
 });
+acc('fischflossen', 'kopf', 'Fisch-Soldat: große Rückenflosse auf dem Kopf, Kiemen-Flossen an den Wangen, runde Glupschaugen-Hügel (Farbe: extra_farbe).', (c, o) => {
+  const k = o.kopf, s = c.skala, f = o.farbe, t = [], y = oben(k);
+  for (let i = 0; i < 5; i++) t.push(leg(kiste(0.05 * s, (0.34 - Math.abs(i - 1.5) * 0.06) * s, 0.12 * s, i % 2 ? hellig(f, 0.16) : f, { rund: 0.02 * s }), 0, y + 0.12 * s, (0.2 - i * 0.115) * s, -0.35));
+  for (const sx of [-1, 1]) { for (let i = 0; i < 3; i++) t.push(leg(kiste(0.22 * s, 0.1 * s, 0.035 * s, i % 2 ? hellig(f, 0.16) : f, { rund: 0.02 * s }), sx * (k.b / 2 + 0.09 * s), k.mitte + (i - 1) * 0.13 * s, -0.06 * s, 0, sx * 0.55, sx * (0.4 - 0.4 * i))); t.push(leg(kugel(0.085 * s, f, { ikosaeder: false }), sx * k.b * 0.27, y + 0.02 * s, k.t * 0.36)); }
+  return G(c, ...t);
+});
