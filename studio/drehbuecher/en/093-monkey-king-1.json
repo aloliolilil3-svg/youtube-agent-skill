@@ -1,0 +1,3078 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "My Mom Is a Rock",
+ "geschichte": "en/093-monkey-king-1",
+ "zufall": 931,
+ "figuren": {
+  "baby": {
+   "name": "Baby Monkey King",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "kind",
+   "groesse": 0.8,
+   "unterteil": "badehose",
+   "extras": [
+    "blattrock"
+   ]
+  },
+  "jung": {
+   "name": "Monkey King (young)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "extras": [
+    "blattrock"
+   ]
+  },
+  "king": {
+   "name": "Monkey King",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "schopf": false,
+   "extras": [
+    "blattkrone",
+    "schal",
+    "blattrock"
+   ],
+   "extra_farbe": "rot"
+  },
+  "sucher": {
+   "name": "Monkey King (traveler)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "oberteil": "#8a6a45",
+   "aermel": "lang",
+   "hose": "#5a4632",
+   "schuhe": "#4a3626",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "rot"
+  },
+  "baertig": {
+   "name": "Monkey King (ten years later)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "oberteil": "#7a5c3c",
+   "aermel": "lang",
+   "hose": "#5a4632",
+   "schuhe": "#4a3626",
+   "extras": [
+    "schal",
+    "wattebart"
+   ],
+   "extra_farbe": "rot",
+   "haarfarbe": "#8a4f20"
+  },
+  "schueler": {
+   "name": "Monkey King (student)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "oberteil": "#d9862f",
+   "aermel": "lang",
+   "hose": "#7a4a22",
+   "schuhe": "#4a3626",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "rot"
+  },
+  "gold": {
+   "name": "Monkey King (gold armor)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "schopf": false,
+   "augenfarbe": "#7a3f00",
+   "hose": "#7a1f1c",
+   "oberteil": "#7a1f1c",
+   "schuhe": "#2a1a1a",
+   "aermel": "lang",
+   "extras": [
+    "goldruestung",
+    "federkappe",
+    "umhang"
+   ],
+   "extra_farbe": "#d62f28"
+  },
+  "heute": {
+   "name": "Monkey King (today)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "augenfarbe": "#a86a00",
+   "oberteil": "#a3231f",
+   "aermel": "lang",
+   "hose": "#7a1f1c",
+   "schuhe": "#2a1a1a",
+   "extras": [
+    "robe"
+   ],
+   "extra_farbe": "#a3231f"
+  },
+  "freund": {
+   "name": "Best friend",
+   "koerper": "affe",
+   "fell": "#d9a05a",
+   "gesicht": "#ffe9c8",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "extras": [
+    "schal",
+    "blattrock"
+   ],
+   "extra_farbe": "#2f7fd0"
+  },
+  "freund_alt": {
+   "name": "Best friend (old)",
+   "koerper": "affe",
+   "fell": "#b9b4ab",
+   "gesicht": "#f2e6d6",
+   "haarfarbe": "#e9e6df",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "extras": [
+    "schal",
+    "blattrock",
+    "spitzbart"
+   ],
+   "extra_farbe": "#2f7fd0"
+  },
+  "affe2": {
+   "name": "Monkey",
+   "koerper": "affe",
+   "fell": "#8a5530",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "groesse": 0.92,
+   "unterteil": "badehose",
+   "extras": [
+    "blattrock"
+   ]
+  },
+  "affe3": {
+   "name": "Little monkey",
+   "koerper": "affe",
+   "fell": "#e08a3c",
+   "gesicht": "#ffdcae",
+   "alter": "kind",
+   "groesse": 0.9,
+   "unterteil": "badehose",
+   "extras": [
+    "blattrock"
+   ]
+  },
+  "meister": {
+   "name": "The Master",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "glatze",
+   "haarfarbe": "#f2f2ee",
+   "oberteil": "#e8e4da",
+   "aermel": "lang",
+   "hose": "#e8e4da",
+   "extras": [
+    "robe",
+    "wattebart"
+   ],
+   "extra_farbe": "#3f7fa0"
+  },
+  "lehrling1": {
+   "name": "Student",
+   "alter": "teen",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "schwarz",
+   "oberteil": "#e8e4da",
+   "aermel": "lang",
+   "hose": "#d8d2c4",
+   "extras": [
+    "robe"
+   ],
+   "extra_farbe": "#d8cfae"
+  },
+  "lehrling2": {
+   "name": "Student",
+   "alter": "teen",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#e8e4da",
+   "aermel": "lang",
+   "hose": "#d8d2c4",
+   "extras": [
+    "robe"
+   ],
+   "extra_farbe": "#b9cfd8"
+  },
+  "beamter": {
+   "name": "Heaven clerk",
+   "haut": "mittel",
+   "haare": "glatze",
+   "haarfarbe": "schwarz",
+   "oberteil": "#2f7f6a",
+   "aermel": "lang",
+   "hose": "#2f7f6a",
+   "extras": [
+    "robe",
+    "beamtenhut",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#2f7f6a"
+  },
+  "daemon": {
+   "name": "Demon King",
+   "alter": "erwachsen",
+   "groesse": 1.5,
+   "haut": "#7a55b8",
+   "haare": "glatze",
+   "haarfarbe": "#2a1a3a",
+   "augenfarbe": "#c8102a",
+   "oberteil": "#2a2436",
+   "aermel": "lang",
+   "hose": "#2a2436",
+   "schuhe": "#1a1620",
+   "extras": [
+    "dunkelruestung",
+    "daemonenhoerner",
+    "umhang"
+   ],
+   "extra_farbe": "#4a1a5a"
+  },
+  "wache": {
+   "name": "Heaven guard",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#2b5fb0",
+   "aermel": "lang",
+   "hose": "#2b5fb0",
+   "schuhe": "#cfd8e6",
+   "extras": [
+    "silberruestung",
+    "helm"
+   ],
+   "extra_farbe": "#f2b632"
+  }
+ },
+ "szenen": [
+  {
+   "id": "mama",
+   "von": 0,
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "baby": {
+     "pos": [
+      4.2,
+      1.15,
+      -1.6
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "stein",
+     "typ": "steinei",
+     "spot": "ei",
+     "herz": true
+    },
+    {
+     "id": "fall",
+     "typ": "wasserfall",
+     "spot": "wasserfall",
+     "hoehe": 9.5,
+     "breite": 2.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "baby",
+     "was": "erscheinen",
+     "von": "S02~cracked+0.55",
+     "dauer": 0.2,
+     "puff": false
+    },
+    {
+     "wer": "baby",
+     "was": "jubeln",
+     "von": "S02~cracked+0.9",
+     "dauer": 1.1
+    },
+    {
+     "wer": "baby",
+     "ausdruck": "freude",
+     "von": "S02~cracked+0.6"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "stein",
+     "von": 0.15,
+     "dauer": 1.2,
+     "nach": [
+      4.2,
+      1.15,
+      -1.6
+     ],
+     "ausrichten": false,
+     "wackeln": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY MOM",
+     "von": 0.2,
+     "bis": "S02+0.1",
+     "pfeil": "unten",
+     "bild_y": 0.11,
+     "breite": 0.84
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "stein",
+     "von": "S02",
+     "dauer": 1.0,
+     "weit": 0.5,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "stein",
+     "von": "S02~cracked+0.35",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S02~cracked+0.35",
+     "dauer": 0.6,
+     "pos": [
+      4.2,
+      2.0,
+      -1.2
+     ],
+     "farbe": "#ffd97a"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S02~cracked+0.4",
+     "dauer": 1.11,
+     "pos": [
+      4.2,
+      2.2,
+      -1.4
+     ],
+     "anzahl": 160,
+     "radius": 2
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S02~cracked+0.38",
+     "dauer": 0.9,
+     "pos": [
+      4.2,
+      1.3,
+      -1.6
+     ],
+     "farbe": "#ffe6a0",
+     "radius": 4,
+     "hoehe": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4.5,
+       1.75,
+       2.7
+      ],
+      "blick": [
+       4.2,
+       1.98,
+       -1.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S02-0.1",
+     "kamera": {
+      "pos": [
+       3.35,
+       1.45,
+       1.0
+      ],
+      "blick": [
+       4.2,
+       1.95,
+       -1.6
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S02~cracked+0.3",
+     "kamera": {
+      "pos": [
+       3.6,
+       1.9,
+       3.6
+      ],
+      "blick": [
+       4.15,
+       1.95,
+       -1.6
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laser",
+   "von": "S03",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "baby": {
+     "pos": [
+      4.2,
+      1.15,
+      -1.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fall",
+     "typ": "wasserfall",
+     "spot": "wasserfall",
+     "hoehe": 9.5,
+     "breite": 2.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "baby",
+     "ausdruck": "entschlossen",
+     "von": "S03+0.1"
+    },
+    {
+     "wer": "baby",
+     "was": "anschauen",
+     "von": "S03+0.2",
+     "dauer": 2.6,
+     "ziel": [
+      5.2,
+      14,
+      2.5
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S03+0.15",
+     "dauer": 1.0,
+     "an": "baby.augen",
+     "farbe": "#ffd23f",
+     "staerke": 1.2
+    },
+    {
+     "typ": "laserblick",
+     "von": "S03~shot",
+     "dauer": 2.08,
+     "an": "baby.augen",
+     "zu": [
+      8.5,
+      34,
+      -16
+     ],
+     "dicke": 0.02,
+     "abstand": 0.07
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S03~shot",
+     "dauer": 0.5,
+     "an": "baby.augen",
+     "farbe": "#ffd97a"
+    },
+    {
+     "typ": "aura",
+     "von": "S03~shot",
+     "dauer": 2.08,
+     "an": "baby",
+     "staerke": 0.8,
+     "farbe": "#ffb52e"
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "AURA",
+     "von": "S03~lasers",
+     "bis": "S04-0.25",
+     "start": 0,
+     "ende": 1000,
+     "bild_y": 0.72,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4.75,
+       2.1,
+       0.75
+      ],
+      "blick": [
+       4.2,
+       1.98,
+       -1.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S03~shot+0.25",
+     "kamera": {
+      "pos": [
+       3.55,
+       1.35,
+       1.35
+      ],
+      "blick": [
+       4.75,
+       3.2,
+       -2.2
+      ],
+      "fov": 60,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "himmel",
+   "von": "S04",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "rand"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "beamter": {
+     "pos": [
+      -0.75,
+      0,
+      3.95
+     ],
+     "ausdruck": "baff",
+     "richtung": 10
+    },
+    "wache": {
+     "pos": [
+      0.85,
+      0,
+      3.95
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "beamter",
+     "was": "anschauen",
+     "von": "S04+0.1",
+     "dauer": 1.4,
+     "ziel": [
+      0,
+      -7,
+      9
+     ]
+    },
+    {
+     "wer": "wache",
+     "was": "anschauen",
+     "von": "S04+0.1",
+     "dauer": 3.2,
+     "ziel": [
+      0,
+      -7,
+      9
+     ]
+    },
+    {
+     "wer": "wache",
+     "was": "zittern",
+     "von": "S04+0.2",
+     "dauer": 1.6
+    },
+    {
+     "wer": "beamter",
+     "ausdruck": "gelangweilt",
+     "von": "S04~relax-0.1"
+    },
+    {
+     "wer": "beamter",
+     "was": "winken",
+     "von": "S04~relax",
+     "dauer": 1.4
+    },
+    {
+     "wer": "wache",
+     "ausdruck": "peinlich",
+     "von": "S04~just"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "laserblick",
+     "von": "S04",
+     "dauer": 1.5,
+     "pos": [
+      0.1,
+      -9,
+      5.2
+     ],
+     "zu": [
+      0.0,
+      30,
+      4.9
+     ],
+     "dicke": 0.03,
+     "abstand": 0.1
+    },
+    {
+     "typ": "rauch",
+     "von": "S04+0.5",
+     "dauer": 2.6,
+     "pos": [
+      0.05,
+      0.1,
+      5.1
+     ],
+     "anzahl": 14,
+     "staerke": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "THREAT LEVEL: 0|It's just a monkey.",
+     "von": "S04~relax+0.15",
+     "bis": 10.65,
+     "text2": "HeavenRadar.exe",
+     "knoepfe": "OK",
+     "bild_y": 0.19,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       -0.9,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       3.9
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S04~relax-0.05",
+     "kamera": {
+      "pos": [
+       -0.35,
+       1.15,
+       7.5
+      ],
+      "blick": [
+       -0.35,
+       1.75,
+       3.95
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heute1",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "heute": {
+     "pos": [
+      0,
+      0,
+      4.2
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "notiz": "Rahmen: Er redet mit „kid“ – die kleine Affenhand am Bildrand ist der Hinweis auf den Schluss (Teil 8).",
+   "requisiten": [
+    {
+     "id": "fall",
+     "typ": "wasserfall",
+     "spot": "wasserfall",
+     "hoehe": 9.5,
+     "breite": 2.8
+    },
+    {
+     "id": "hand",
+     "typ": "affenhand",
+     "pos": [
+      -0.2,
+      0.98,
+      5.75
+     ],
+     "groesse": 0.55,
+     "richtung": 0,
+     "winken": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "heute",
+     "was": "zeigen",
+     "von": "S05+0.1",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      1.7,
+      7
+     ],
+     "hand": "rechts"
+    },
+    {
+     "wer": "heute",
+     "ausdruck": "zwinkern",
+     "von": "S05~that"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       6.75
+      ],
+      "blick": [
+       0,
+       1.28,
+       4.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "von": "S06",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "jung": {
+     "pos": [
+      0.55,
+      0,
+      -0.6
+     ],
+     "ausdruck": "baff",
+     "richtung": -35
+    },
+    "freund": {
+     "pos": [
+      -0.6,
+      0,
+      -0.4
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 40
+    },
+    "affe2": {
+     "pos": [
+      -2.1,
+      0,
+      -1.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 60
+    },
+    "affe3": {
+     "pos": [
+      1.9,
+      0,
+      -1.7
+     ],
+     "ausdruck": "angst",
+     "richtung": -60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fall",
+     "typ": "wasserfall",
+     "spot": "wasserfall",
+     "hoehe": 9.5,
+     "breite": 2.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "freund",
+     "was": "melden",
+     "von": "S06+0.2",
+     "dauer": 1.6
+    },
+    {
+     "wer": "affe2",
+     "was": "zeigen",
+     "von": "S07",
+     "dauer": 2.2,
+     "ziel": [
+      0,
+      4,
+      -7.6
+     ]
+    },
+    {
+     "wer": "affe3",
+     "was": "zittern",
+     "von": "S07",
+     "dauer": 2.4
+    },
+    {
+     "wer": "freund",
+     "was": "zeigen",
+     "von": "S07+0.05",
+     "dauer": 1.8,
+     "ziel": [
+      0,
+      5,
+      -7.6
+     ],
+     "hand": "links"
+    },
+    {
+     "wer": "jung",
+     "was": "anschauen",
+     "von": "S07",
+     "dauer": 1.6,
+     "ziel": [
+      0,
+      5,
+      -7.6
+     ],
+     "mit_koerper": true
+    },
+    {
+     "wer": "jung",
+     "was": "drehen",
+     "von": "S07~become-0.1",
+     "dauer": 0.35,
+     "zu": [
+      0.75,
+      1.6,
+      3
+     ]
+    },
+    {
+     "wer": "jung",
+     "ausdruck": "frech",
+     "von": "S07~become"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RULE #1",
+     "von": "S06+0.35",
+     "bis": "S07-0.2",
+     "bild_y": 0.13,
+     "breite": 0.55
+    },
+    {
+     "typ": "gedankenbild",
+     "von": "S07~king-0.15",
+     "dauer": 0.66,
+     "an": "jung.oben",
+     "bild": "krone",
+     "groesse": 0.55,
+     "min_bild": 0.2,
+     "versatz": [
+      0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.55,
+       3.3
+      ],
+      "blick": [
+       0,
+       1.2,
+       -0.5
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S07",
+     "kamera": {
+      "pos": [
+       0.4,
+       0.9,
+       2.6
+      ],
+      "blick": [
+       0,
+       4.0,
+       -8
+      ],
+      "fov": 60,
+      "bewegung": "kippen"
+     }
+    },
+    {
+     "von": "S07~become-0.05",
+     "kamera": {
+      "pos": [
+       0.8,
+       1.6,
+       2.5
+      ],
+      "blick": [
+       0.55,
+       1.55,
+       -0.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprung",
+   "von": "S08-0.3",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "jung": {
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    },
+    "freund": {
+     "pos": [
+      -2.3,
+      0,
+      -2.2
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 150
+    },
+    "affe3": {
+     "pos": [
+      -3.3,
+      0,
+      -3.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 140
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fall",
+     "typ": "wasserfall",
+     "spot": "wasserfall",
+     "hoehe": 9.5,
+     "breite": 2.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "rennen_zu",
+     "von": "S08-0.3",
+     "dauer": 0.62,
+     "ziel": [
+      0,
+      0,
+      -4.3
+     ],
+     "tempo": 5
+    },
+    {
+     "wer": "jung",
+     "was": "springen",
+     "von": "S08~jumped-0.02",
+     "dauer": 0.85,
+     "ziel": [
+      0,
+      0.6,
+      -8.6
+     ],
+     "hoehe": 2.0
+    },
+    {
+     "wer": "freund",
+     "was": "haende_hoch",
+     "von": "S08~jumped",
+     "dauer": 1.6
+    },
+    {
+     "wer": "affe3",
+     "was": "erschrecken",
+     "von": "S08~jumped",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fall",
+     "von": "S08~jumped+0.25",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "platsch",
+     "von": "S08~jumped+0.5",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      2.2,
+      -7.3
+     ],
+     "anzahl": 150,
+     "staerke": 2.2
+    },
+    {
+     "typ": "tempo_linien",
+     "von": "S08~jumped",
+     "dauer": 0.75,
+     "an": "jung"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       0.9,
+       -0.4
+      ],
+      "blick": [
+       0,
+       1.95,
+       -7.0
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     },
+     "zeitlupe": {
+      "bei": "S08~jumped+0.3",
+      "dauer": 0.5,
+      "tempo": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "id": "fest",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "wasserfallhoehle",
+    "fest": true
+   },
+   "licht": "hoehlenlicht",
+   "figuren": {
+    "king": {
+     "spot": "thron",
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "freund": {
+     "pos": [
+      -1.2,
+      0,
+      1.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 20
+    },
+    "affe2": {
+     "pos": [
+      1.45,
+      0,
+      0.7
+     ],
+     "ausdruck": "lachen",
+     "richtung": -20
+    },
+    "affe3": {
+     "pos": [
+      2.3,
+      0,
+      -0.4
+     ],
+     "ausdruck": "freude",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vorh",
+     "typ": "wasserfall",
+     "spot": "vorhang",
+     "hoehe": 5.4,
+     "breite": 5.4,
+     "gischt": false
+    },
+    {
+     "id": "pf",
+     "typ": "pfirsich",
+     "an": "king.hand_links",
+     "groesse": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "arme_ausbreiten",
+     "von": "S09+0.2",
+     "dauer": 1.3
+    },
+    {
+     "wer": "king",
+     "ausdruck": "jubel",
+     "von": "S09~home"
+    },
+    {
+     "wer": "freund",
+     "was": "tanzen",
+     "von": "S09~partied-0.3",
+     "dauer": 2.6,
+     "stil": "disco"
+    },
+    {
+     "wer": "affe2",
+     "was": "tanzen",
+     "von": "S09~partied-0.2",
+     "dauer": 2.6,
+     "stil": "huepfen"
+    },
+    {
+     "wer": "affe3",
+     "was": "jubeln",
+     "von": "S09+0.3",
+     "dauer": 3.2
+    },
+    {
+     "wer": "king",
+     "was": "tanzen",
+     "von": "S09~partied",
+     "dauer": 2.2,
+     "stil": "wackeln"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "KING SPEEDRUN 0:01",
+     "von": "S09-0.05",
+     "bis": "S09~partied-0.12",
+     "text2": "NEW WORLD RECORD",
+     "bild_y": 0.13,
+     "breite": 0.9
+    },
+    {
+     "typ": "konfetti",
+     "von": "S09~partied-0.1",
+     "dauer": 1.96,
+     "pos": [
+      0,
+      4.6,
+      0.4
+     ],
+     "anzahl": 170,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEAR",
+     "von": "S09~partied+0.05",
+     "bis": 22.36,
+     "start": 1,
+     "ende": 300,
+     "vorzeichen": false,
+     "zaehlzeit": 1.3,
+     "bild_y": 0.14,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       -3
+      ],
+      "pos_ende": [
+       0,
+       2.1,
+       6.4
+      ],
+      "blick_ende": [
+       0,
+       1.95,
+       -3
+      ],
+      "fov": 52
+     }
+    },
+    {
+     "von": "S09~partied-0.05",
+     "kamera": {
+      "pos": [
+       0.2,
+       1.35,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       0.2
+      ],
+      "fov": 50,
+      "bewegung": "kreisen_links"
+     }
+    },
+    {
+     "von": "S09~three",
+     "kamera": {
+      "pos": [
+       0.35,
+       1.9,
+       0.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       -3.0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jungtanz",
+   "von": "S10-0.12",
+   "ort": {
+    "name": "wasserfallhoehle",
+    "fest": true
+   },
+   "licht": "hoehlenlicht",
+   "figuren": {
+    "freund": {
+     "pos": [
+      -0.2,
+      0,
+      1.0
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    },
+    "affe2": {
+     "pos": [
+      1.5,
+      0,
+      -0.6
+     ],
+     "ausdruck": "lachen",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vorh",
+     "typ": "wasserfall",
+     "spot": "vorhang",
+     "hoehe": 5.4,
+     "breite": 5.4,
+     "gischt": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "freund",
+     "was": "tanzen",
+     "von": "S10-0.1",
+     "dauer": 1.0,
+     "stil": "wackeln"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "nah",
+      "ziel": "freund",
+      "bewegung": "statisch",
+      "winkel": 0,
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "altfreund",
+   "von": "S10~got-0.05",
+   "ort": {
+    "name": "wasserfallhoehle",
+    "fest": false
+   },
+   "licht": "hoehlenlicht",
+   "figuren": {
+    "freund_alt": {
+     "pos": [
+      -0.2,
+      0,
+      1.0
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    },
+    "king": {
+     "pos": [
+      0.95,
+      0,
+      1.35
+     ],
+     "ausdruck": "besorgt",
+     "richtung": -50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vorh",
+     "typ": "wasserfall",
+     "spot": "vorhang",
+     "hoehe": 5.4,
+     "breite": 5.4,
+     "gischt": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "freund_alt",
+     "ausdruck": "guetig",
+     "von": "S10.ende"
+    },
+    {
+     "wer": "freund_alt",
+     "ausdruck": "muede",
+     "von": "S10~got"
+    },
+    {
+     "wer": "king",
+     "was": "anschauen",
+     "von": "S11-0.3",
+     "ziel": "freund_alt",
+     "bis": "S11~but-0.1"
+    },
+    {
+     "wer": "king",
+     "was": "anime_kampfstellung",
+     "von": "S11~fight-0.15",
+     "dauer": 0.75
+    },
+    {
+     "wer": "king",
+     "ausdruck": "entschlossen",
+     "von": "S11~fight-0.2"
+    },
+    {
+     "wer": "king",
+     "ausdruck": "traurig_traene",
+     "von": "S11~but"
+    },
+    {
+     "wer": "freund_alt",
+     "was": "anschauen",
+     "von": "S11",
+     "dauer": 2.2,
+     "ziel": "king"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "nah",
+      "ziel": "freund_alt",
+      "bewegung": "leicht_ran",
+      "winkel": 0,
+      "freie_sicht": false
+     },
+     "uebergang": "weissblitz"
+    },
+    {
+     "von": "S11-0.25",
+     "kamera": {
+      "pos": [
+       0.15,
+       1.55,
+       5.1
+      ],
+      "blick": [
+       0.38,
+       1.22,
+       1.1
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S11~but-0.05",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "king",
+      "bewegung": "leicht_ran",
+      "winkel": 12,
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "suche",
+   "von": "S12-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "meer",
+    "tiefe": 0.35
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "sucher": {
+     "pos": [
+      0,
+      0.14,
+      0.25
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fl",
+     "typ": "floss",
+     "pos": [
+      0,
+      0.02,
+      0
+     ],
+     "richtung": 35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sucher",
+     "was": "spaehen",
+     "von": "S12+0.2",
+     "dauer": 2.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "quest",
+     "text": "FIND THE CHEAT CODE",
+     "von": "S12+0.15",
+     "bis": "S13-0.2",
+     "text2": "Reward: live forever",
+     "bild_y": 0.15,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4.6,
+       1.5,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "pos_ende": [
+       2.7,
+       1.45,
+       5.0
+      ],
+      "blick_ende": [
+       0.1,
+       1.35,
+       0.1
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "ankunft",
+   "von": "S13-0.12",
+   "ort": {
+    "name": "meistertempel",
+    "tor": true
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "baertig": {
+     "pos": [
+      0,
+      0,
+      7.2
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 180
+    },
+    "meister": {
+     "spot": "podest",
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    },
+    "lehrling1": {
+     "pos": [
+      -1.55,
+      0,
+      2.2
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    },
+    "lehrling2": {
+     "pos": [
+      1.55,
+      0,
+      2.2
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baertig",
+     "was": "gehen_zu",
+     "von": "S13-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      0,
+      5.6
+     ],
+     "tempo": 1.4
+    },
+    {
+     "wer": "baertig",
+     "ausdruck": "stern_augen",
+     "von": "S13~found"
+    },
+    {
+     "wer": "meister",
+     "was": "anschauen",
+     "von": "S13~found",
+     "dauer": 1.4,
+     "ziel": "baertig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10 YEARS LATER…",
+     "von": "S13-0.05",
+     "bis": "S13~found-0.1",
+     "bild_y": 0.14,
+     "breite": 0.84
+    },
+    {
+     "typ": "lichtstrahl",
+     "von": "S13~found-0.1",
+     "dauer": 1.23,
+     "an": "meister",
+     "radius": 1.3,
+     "hoehe": 20,
+     "helligkeit": 0.16,
+     "licht": 0.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.5,
+       3.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       7.2
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S13~found-0.1",
+     "kamera": {
+      "pos": [
+       0.5,
+       1.75,
+       2.3
+      ],
+      "blick": [
+       0,
+       1.95,
+       -1.9
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bonk",
+   "von": "S14-0.12",
+   "ort": {
+    "name": "meistertempel"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "baertig": {
+     "pos": [
+      0.62,
+      0,
+      1.7
+     ],
+     "ausdruck": "baff",
+     "richtung": -42
+    },
+    "meister": {
+     "pos": [
+      -0.78,
+      0,
+      1.35
+     ],
+     "ausdruck": "genervt",
+     "richtung": 68
+    },
+    "lehrling1": {
+     "pos": [
+      -1.9,
+      0,
+      -0.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 35
+    },
+    "lehrling2": {
+     "pos": [
+      1.8,
+      0,
+      -0.3
+     ],
+     "ausdruck": "baff",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "klopfstock",
+     "an": "meister.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "meister",
+     "was": "hau_drauf",
+     "von": "S14+0.05",
+     "dauer": 0.5,
+     "tief": -0.32
+    },
+    {
+     "wer": "meister",
+     "was": "hau_drauf",
+     "von": "S14~head+0.02",
+     "dauer": 0.45,
+     "tief": -0.32
+    },
+    {
+     "wer": "meister",
+     "was": "hau_drauf",
+     "von": "S14~times-0.12",
+     "dauer": 0.5,
+     "tief": -0.32
+    },
+    {
+     "wer": "baertig",
+     "ausdruck": "schwindelig",
+     "von": "S14~three"
+    },
+    {
+     "wer": "meister",
+     "was": "gehen_zu",
+     "von": "S14~left-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      -0.8,
+      0,
+      -2.6
+     ],
+     "tempo": 2.2
+    },
+    {
+     "wer": "lehrling1",
+     "ausdruck": "traenen_lachen",
+     "von": "S14~times"
+    },
+    {
+     "wer": "lehrling2",
+     "ausdruck": "lachen",
+     "von": "S14~times"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "plus_eins",
+     "von": "S14+0.27",
+     "dauer": 0.45,
+     "an": "baertig.oben",
+     "text": "BONK",
+     "breite": 0.8
+    },
+    {
+     "typ": "plus_eins",
+     "von": "S14~head+0.24",
+     "dauer": 0.5,
+     "an": "baertig.oben",
+     "text": "BONK",
+     "breite": 0.8
+    },
+    {
+     "typ": "plus_eins",
+     "von": "S14~times+0.1",
+     "dauer": 0.8,
+     "an": "baertig.oben",
+     "text": "BONK",
+     "breite": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       5.3
+      ],
+      "blick": [
+       0,
+       1.25,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S14~times-0.1",
+     "kamera": {
+      "pos": [
+       1.15,
+       1.5,
+       3.9
+      ],
+      "blick": [
+       0.45,
+       1.3,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "idee",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "meistertempel"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "baertig": {
+     "pos": [
+      0,
+      0,
+      1.7
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    },
+    "lehrling1": {
+     "pos": [
+      -1.7,
+      0,
+      -0.4
+     ],
+     "ausdruck": "lachen",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baertig",
+     "was": "melden",
+     "von": "S15+0.1",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3x BONK = 3 AM",
+     "von": "S15+0.1",
+     "bis": "S15~three-0.12",
+     "bild_y": 0.7,
+     "breite": 0.86,
+     "farbe": "#ffe04a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.55,
+       4.3
+      ],
+      "blick": [
+       0,
+       1.36,
+       1.7
+      ],
+      "fov": 41,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hintertuer",
+   "von": "S15~three-0.1",
+   "ort": {
+    "name": "meistertempel"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "baertig": {
+     "pos": [
+      3.4,
+      0,
+      0.9
+     ],
+     "ausdruck": "frech",
+     "richtung": 110
+    },
+    "meister": {
+     "pos": [
+      6.6,
+      0,
+      -1.6
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": -60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "u",
+     "typ": "uhr",
+     "pos": [
+      4.55,
+      1.55,
+      -2.52
+     ],
+     "uhrzeit": "3:00",
+     "radius": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "baertig",
+     "was": "schleichen_zu",
+     "von": "S15~three-0.1",
+     "dauer": 2.4,
+     "ziel": [
+      5.3,
+      0,
+      -0.6
+     ],
+     "tempo": 1.5
+    },
+    {
+     "wer": "meister",
+     "was": "winken",
+     "von": "S15~back",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S15~three",
+     "dauer": 1.66,
+     "an": "u",
+     "farbe": "#ffe08a",
+     "staerke": 0.22
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4.8,
+       1.8,
+       0.3
+      ],
+      "blick": [
+       4.7,
+       1.62,
+       -2.6
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S15~back-0.1",
+     "kamera": {
+      "pos": [
+       4.6,
+       1.35,
+       3.9
+      ],
+      "blick": [
+       5.5,
+       1.15,
+       -1.2
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lernen",
+   "von": "S16-0.12",
+   "ort": {
+    "name": "meistertempel"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "schueler": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "meister": {
+     "pos": [
+      -2.1,
+      0,
+      0.1
+     ],
+     "ausdruck": "stolz",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "v1",
+     "typ": "ente",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "von": "S16~taught",
+     "bis": "S16~become-0.1",
+     "groesse": 2.2
+    },
+    {
+     "id": "sw1",
+     "typ": "affenschwanz",
+     "pos": [
+      0.42,
+      0.42,
+      1.5
+     ],
+     "von": "S16~taught",
+     "bis": "S16~become-0.1"
+    },
+    {
+     "id": "v2",
+     "typ": "kuehlschrank",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "von": "S16~become-0.1",
+     "bis": "S16~seventy",
+     "groesse": 0.62
+    },
+    {
+     "id": "sw2",
+     "typ": "affenschwanz",
+     "pos": [
+      0.28,
+      0.35,
+      1.5
+     ],
+     "von": "S16~become-0.1",
+     "bis": "S16~seventy"
+    },
+    {
+     "id": "v3",
+     "typ": "topfblume",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "von": "S16~seventy",
+     "bis": "S16~things-0.05",
+     "groesse": 1.7
+    },
+    {
+     "id": "sw3",
+     "typ": "affenschwanz",
+     "pos": [
+      0.3,
+      0.3,
+      1.6
+     ],
+     "von": "S16~seventy",
+     "bis": "S16~things-0.05"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "schueler",
+     "was": "sofort_weg",
+     "von": "S16~taught",
+     "dauer": 0.05
+    },
+    {
+     "wer": "schueler",
+     "was": "sofort_da",
+     "von": "S16~things-0.05",
+     "dauer": 0.05
+    },
+    {
+     "wer": "schueler",
+     "was": "jubeln",
+     "von": "S16~things",
+     "dauer": 1.1
+    },
+    {
+     "wer": "meister",
+     "was": "nicken",
+     "von": "S16~become",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S16~taught-0.05",
+     "dauer": 0.3,
+     "pos": [
+      0,
+      0.8,
+      1.8
+     ],
+     "anzahl": 9,
+     "staerke": 0.75
+    },
+    {
+     "typ": "puff",
+     "von": "S16~become-0.15",
+     "dauer": 0.3,
+     "pos": [
+      0,
+      0.8,
+      1.8
+     ],
+     "anzahl": 9,
+     "staerke": 0.75
+    },
+    {
+     "typ": "puff",
+     "von": "S16~seventy-0.05",
+     "dauer": 0.3,
+     "pos": [
+      0,
+      0.8,
+      1.8
+     ],
+     "anzahl": 9,
+     "staerke": 0.75
+    },
+    {
+     "typ": "puff",
+     "von": "S16~things-0.1",
+     "dauer": 0.3,
+     "pos": [
+      0,
+      0.9,
+      1.8
+     ],
+     "anzahl": 9,
+     "staerke": 0.75
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "FORMS",
+     "von": "S16~taught",
+     "bis": 39.3,
+     "start": 1,
+     "ende": 72,
+     "vorzeichen": false,
+     "zaehlzeit": 1.7,
+     "bild_y": 0.14,
+     "breite": 0.66
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S16~become-0.1",
+     "kamera": {
+      "pos": [
+       -0.9,
+       1.0,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.95,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S16~seventy-0.02",
+     "kamera": {
+      "pos": [
+       0.8,
+       0.9,
+       4.3
+      ],
+      "blick": [
+       0,
+       0.75,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S16~things-0.05",
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       4.7
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "welt",
+   "von": "S17-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "kugel"
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "schueler": {
+     "pos": [
+      -2.5,
+      0.1,
+      0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rw",
+     "typ": "reitwolke",
+     "an": "schueler.fuesse"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "schueler",
+     "was": "schweben_zu",
+     "von": "S17-0.1",
+     "dauer": 2.55,
+     "ziel": [
+      11,
+      1.2,
+      1.5
+     ],
+     "hoehe": 1.2,
+     "tempo": 6,
+     "ausrichten": false,
+     "drehen": 0,
+     "taumeln": 0,
+     "wippen": 0.05
+    },
+    {
+     "wer": "schueler",
+     "was": "jubeln",
+     "von": "S17+0.2",
+     "dauer": 2.2,
+     "huepfen": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S17",
+     "dauer": 2.4,
+     "an": "schueler.fuesse",
+     "anzahl": 150,
+     "radius": 1.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.2,
+       9.2
+      ],
+      "blick": [
+       0.3,
+       0.35,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S17~world+0.05",
+     "kamera": {
+      "preset": "halbtotale",
+      "ziel": "schueler",
+      "bewegung": "statisch",
+      "winkel": -40,
+      "hoehe": 0.2,
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "angeben",
+   "von": "S18-0.12",
+   "ort": {
+    "name": "meistertempel"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "schueler": {
+     "pos": [
+      0.2,
+      0,
+      1.5
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0,
+     "sichtbar": false
+    },
+    "lehrling1": {
+     "pos": [
+      -1.15,
+      0,
+      2.5
+     ],
+     "ausdruck": "jubel",
+     "richtung": 75
+    },
+    "lehrling2": {
+     "pos": [
+      1.5,
+      0,
+      2.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": -75
+    },
+    "meister": {
+     "pos": [
+      -0.9,
+      0.5,
+      -1.9
+     ],
+     "ausdruck": "schock",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "waldbaum",
+     "pos": [
+      0.2,
+      0,
+      1.5
+     ],
+     "hoehe": 2.9,
+     "stumpf": 0.2,
+     "bis": "S18~threw-0.1"
+    },
+    {
+     "id": "sw4",
+     "typ": "affenschwanz",
+     "pos": [
+      0.5,
+      0.35,
+      1.7
+     ],
+     "bis": "S18~threw-0.1"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lehrling1",
+     "was": "klatschen",
+     "von": "S18-0.1",
+     "dauer": 1.6
+    },
+    {
+     "wer": "lehrling2",
+     "was": "klatschen",
+     "von": "S18-0.1",
+     "dauer": 1.6
+    },
+    {
+     "wer": "meister",
+     "ausdruck": "rasend",
+     "von": "S18+0.35"
+    },
+    {
+     "wer": "schueler",
+     "was": "sofort_da",
+     "von": "S18~threw-0.1",
+     "dauer": 0.05
+    },
+    {
+     "wer": "schueler",
+     "was": "fliegen_zu",
+     "von": "S18~threw+0.08",
+     "dauer": 0.95,
+     "ziel": [
+      0.5,
+      2.6,
+      6.4
+     ],
+     "hoehe": 2.6,
+     "bogen": 0.5
+    },
+    {
+     "wer": "schueler",
+     "was": "panikarme",
+     "von": "S18~threw+0.08",
+     "dauer": 0.95,
+     "zurueckschauen": false
+    },
+    {
+     "wer": "schueler",
+     "ausdruck": "entsetzt",
+     "von": "S18~threw-0.05"
+    },
+    {
+     "wer": "meister",
+     "was": "zeigen",
+     "von": "S18~threw-0.2",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      2,
+      12
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S18~threw-0.15",
+     "dauer": 0.4,
+     "pos": [
+      0.2,
+      0.9,
+      1.6
+     ],
+     "anzahl": 7,
+     "staerke": 0.7
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S18~threw",
+     "dauer": 0.8,
+     "an": "meister",
+     "radius": 6,
+     "hoehe": 0.4,
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "AURA",
+     "von": "S18~threw+0.15",
+     "bis": "S19-0.15",
+     "start": 1000,
+     "ende": 0,
+     "bild_y": 0.72,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0.1,
+       1.5,
+       0.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S18~threw-0.1",
+     "kamera": {
+      "pos": [
+       -0.9,
+       1.0,
+       6.6
+      ],
+      "blick": [
+       0.1,
+       1.75,
+       0.2
+      ],
+      "fov": 52,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "meistertempel"
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "meister": {
+     "pos": [
+      0,
+      0.5,
+      -1.9
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "meister",
+     "ausdruck": "entsetzt",
+     "von": "S19~scared-0.2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "nah",
+      "ziel": "meister",
+      "bewegung": "ranfahren",
+      "winkel": 0,
+      "freie_sicht": false
+     }
+    },
+    {
+     "von": "S19~scared-0.25",
+     "kamera": {
+      "preset": "gross",
+      "ziel": "meister",
+      "bewegung": "wackeln",
+      "winkel": -8,
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "vision",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "palast",
+    "zerstoert": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0.35,
+      -0.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    },
+    "wache": {
+     "pos": [
+      -2.3,
+      0,
+      1.9
+     ],
+     "ausdruck": "ko",
+     "richtung": 60,
+     "haltung": "liegen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "stab",
+     "typ": "goldstab",
+     "an": "gold.hand_rechts",
+     "laenge": 2.6,
+     "dicke": 1.7,
+     "gluehen": 2.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "anime_siegerpose",
+     "von": "S20~seen",
+     "dauer": 1.9,
+     "hand": "rechts"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S20",
+     "dauer": 2.14,
+     "an": "gold.augen",
+     "farbe": "#ff2a10",
+     "staerke": 0.35
+    },
+    {
+     "typ": "aura",
+     "von": "S20",
+     "dauer": 2.14,
+     "an": "gold",
+     "staerke": 1.4,
+     "farbe": "#ff7a1a"
+    },
+    {
+     "typ": "rauch",
+     "von": "S20",
+     "dauer": 2.14,
+     "pos": [
+      -4,
+      0.4,
+      -4
+     ],
+     "anzahl": 30,
+     "staerke": 2,
+     "farbe": "#5a3a3a"
+    },
+    {
+     "typ": "rauch",
+     "von": "S20",
+     "dauer": 2.14,
+     "pos": [
+      4.2,
+      0.4,
+      -5
+     ],
+     "anzahl": 30,
+     "staerke": 2,
+     "farbe": "#5a3a3a"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S20",
+     "dauer": 2.14,
+     "pos": [
+      0,
+      2,
+      1
+     ],
+     "anzahl": 200,
+     "radius": 5,
+     "farbe": "#ff6a1a",
+     "farbe2": "#ffd23f",
+     "steigen": 0.5
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S20~heaven-0.1",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      6,
+      -6
+     ],
+     "farbe": "#ff5a2a",
+     "radius": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.9,
+       0.75,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       -1.0
+      ],
+      "pos_ende": [
+       -0.35,
+       0.7,
+       3.5
+      ],
+      "blick_ende": [
+       0,
+       1.85,
+       -0.8
+      ],
+      "fov": 54
+     },
+     "uebergang": "weissblitz"
+    }
+   ]
+  },
+  {
+   "id": "heimflug",
+   "von": "S21-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "meer"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "schueler": {
+     "pos": [
+      -5.2,
+      0.3,
+      0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rw",
+     "typ": "reitwolke",
+     "an": "schueler.fuesse"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "schueler",
+     "was": "schweben_zu",
+     "von": "S21-0.1",
+     "dauer": 1.9,
+     "ziel": [
+      9,
+      0.9,
+      0.5
+     ],
+     "hoehe": 0.9,
+     "tempo": 8,
+     "ausrichten": false,
+     "drehen": 0,
+     "taumeln": 0,
+     "wippen": 0.05
+    },
+    {
+     "wer": "schueler",
+     "was": "spaehen",
+     "von": "S21",
+     "dauer": 1.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S21-0.1",
+     "dauer": 1.86,
+     "an": "schueler.fuesse",
+     "anzahl": 130,
+     "radius": 1.2
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 SECOND LATER",
+     "von": "S21~one",
+     "bis": "S22-0.16",
+     "bild_y": 0.14,
+     "breite": 0.78
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "halbtotale",
+      "ziel": "schueler",
+      "bewegung": "leicht_ran",
+      "winkel": -38,
+      "hoehe": 0.1,
+      "freie_sicht": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S22-0.14",
+   "ort": {
+    "name": "blumenberg",
+    "verwuestet": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "schueler": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    },
+    "daemon": {
+     "pos": [
+      0.15,
+      1.5,
+      -6.3
+     ],
+     "ausdruck": "fies",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "schueler",
+     "was": "umschauen",
+     "von": "S22-0.1",
+     "dauer": 1.2
+    },
+    {
+     "wer": "schueler",
+     "was": "drehen",
+     "von": "S22~stolen-0.1",
+     "dauer": 0.4,
+     "zu": [
+      0.2,
+      1.6,
+      5
+     ]
+    },
+    {
+     "wer": "schueler",
+     "ausdruck": "entsetzt",
+     "von": "S22~stolen"
+    },
+    {
+     "wer": "daemon",
+     "was": "erscheinen",
+     "von": "S22.ende-0.1",
+     "dauer": 0.2,
+     "puff": false
+    },
+    {
+     "wer": "daemon",
+     "was": "anime_siegerpose",
+     "von": "S22.ende+0.1",
+     "dauer": 2.6,
+     "hand": "links"
+    },
+    {
+     "wer": "daemon",
+     "ausdruck": "grinsen",
+     "von": "S22.ende+0.4"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "rauch",
+     "von": "S22-0.1",
+     "dauer": 4,
+     "pos": [
+      -4,
+      0.2,
+      -3
+     ],
+     "anzahl": 34,
+     "staerke": 2.2,
+     "farbe": "#4a3a3a"
+    },
+    {
+     "typ": "rauch",
+     "von": "S22-0.1",
+     "dauer": 4,
+     "pos": [
+      4.4,
+      0.2,
+      -3.4
+     ],
+     "anzahl": 34,
+     "staerke": 2.2,
+     "farbe": "#4a3a3a"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S22-0.1",
+     "dauer": 4,
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "anzahl": 110,
+     "radius": 6,
+     "farbe": "#ff6a1a",
+     "farbe2": "#ffb43a",
+     "steigen": 0.4
+    },
+    {
+     "typ": "aura",
+     "von": "S22.ende-0.05",
+     "dauer": 3.2,
+     "an": "daemon",
+     "staerke": 1.7,
+     "farbe": "#a03aff",
+     "farbe_innen": "#ffb0ff"
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S22.ende+0.1",
+     "dauer": 1.0,
+     "an": "daemon",
+     "farbe": "#c86bff",
+     "radius": 2.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       7.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       -4.5
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S22~stolen-0.05",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "schueler",
+      "bewegung": "ranfahren",
+      "winkel": 6,
+      "freie_sicht": false
+     }
+    },
+    {
+     "von": "S22.ende+0.02",
+     "kamera": {
+      "pos": [
+       0.75,
+       1.15,
+       4.4
+      ],
+      "blick": [
+       0.25,
+       2.35,
+       -5
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

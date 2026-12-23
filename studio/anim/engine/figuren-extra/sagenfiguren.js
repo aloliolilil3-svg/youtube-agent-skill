@@ -5,7 +5,7 @@
 //   asura   – dreiköpfig und sechsarmig: Mensch plus zwei Köpfe (eigene Ausdrücke) und vier Arme, die der Pose der Hauptarme
 //             versetzt folgen. „gesicht_rechts/gesicht_links“ = eigener Ausdruck oder „gleich“.
 // Eigene Entwürfe nach den alten Sagen (Reise nach Westen, buddhistische Asura-Figuren), kein Film-/Spiel-Vorbild.
-import { registriereKoerper, hole } from '../registry.js';
+import { registriereAusdruck, registriereKoerper, hole } from '../registry.js';
 import { kiste, kugel, zylinder, material, torus, gruppe } from '../bau.js';
 import { hex, hellig } from '../farben.js';
 import { zeichneGesicht, gesichtsSchluessel, quantisiereGesicht, ausdruckWerte, braueFarbe } from '../gesicht.js';
@@ -107,3 +107,20 @@ registriereKoerper({
   },
 });
 void kugel; void torus; void gruppe;
+
+// ---------------------------------------------------------------- Ausdrücke für die Sagen-Serien
+registriereAusdruck({
+  name: 'schreien', aliase: ['wutschrei', 'yelling'],
+  beschreibung: 'Schreit vor Wut: Brauen tief und schräg, Mund riesengroß offen, roter Kopf, „Wut“-Zeichen.',
+  werte: { auge_offen: 0.8, braue_winkel: -1, braue_hoehe: -0.4, braue_dicke: 1.4, mund_form: 'o', mund_offen: 1.55, mund_breite: 1.5, farbe_ton: '#ff3b30', farbe_ton_staerke: 0.3, symbol: 'wut', wangen: 0 },
+});
+registriereAusdruck({
+  name: 'heulen', aliase: ['wailing'],
+  beschreibung: 'Heult laut mit offenem Mund: traurige Brauen, Tränenbäche, Mund groß offen.',
+  werte: { auge_offen: 0.7, braue_winkel: 1, braue_hoehe: 0.3, mund_kurve: -0.7, mund_offen: 0.95, mund_breite: 1.2, traenen: 1, wangen: 0.35 },
+});
+registriereAusdruck({
+  name: 'kinnlade', aliase: ['jaw_drop'],
+  beschreibung: 'Die Kinnlade fällt herunter: Kulleraugen mit winzigen Pupillen, Mund als langes „O“ (sprachlos).',
+  werte: { augen: 'kreis', auge_groesse: 1.3, pupille: 0.32, braue_hoehe: 1, mund_form: 'o', mund_offen: 1.7, mund_breite: 0.95, wangen: 0 },
+});

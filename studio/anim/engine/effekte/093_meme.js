@@ -106,7 +106,8 @@ registriereEffekt({
       update(l, info) {
         const kam = info.kamera, D = info.dauer; kam.updateMatrixWorld();
         const u = o.zaehlzeit > 0 ? klemm(l / Math.min(o.zaehlzeit, Math.max(0.05, D))) : 1, wert = o.start + (o.ende - o.start) * (1 - Math.pow(1 - u, 2));
-        const w = o.stil === 'zaehler' ? Math.round(wert / 7) * 7 * (u < 1 ? 1 : 0) + (u < 1 ? 0 : o.ende) : o.stil === 'balken' ? Math.round(wert) : 0;
+        const schritt = Math.abs(o.ende - o.start) > 400 ? 7 : 1, lo = Math.min(o.start, o.ende), hi = Math.max(o.start, o.ende);
+        const w = o.stil === 'zaehler' ? (u < 1 ? Math.min(hi, Math.max(lo, Math.round(wert / schritt) * schritt)) : o.ende) : o.stil === 'balken' ? Math.round(wert) : 0;
         if (gemalt !== w) { x.clearRect(0, 0, CB, CH); MALE[o.stil](x, CB, CH, o, w); tex.needsUpdate = true; gemalt = w; }
         const d = 1, H = 2 * d * Math.tan((kam.fov * Math.PI) / 360), B = H * (kam.aspect || 9 / 16);
         v.set((o.bild_x - 0.5) * B, (0.5 - o.bild_y) * H, -d).applyMatrix4(kam.matrixWorld);

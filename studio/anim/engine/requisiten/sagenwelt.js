@@ -187,3 +187,14 @@ registriereRequisit({
     g.userData.folgt_hand = 1; return g;
   },
 });
+
+registriereRequisit({
+  name: 'falschbart', aliase: ['fake_beard'],
+  beschreibung: 'Abgenommener falscher Bart mit Gummiband (in der Hand oder am Boden).',
+  groesse: 0.45, griff: 'hand',
+  baue(ctx) {
+    const { THREE, bau } = ctx, g = new THREE.Group(), w = bau.material('#ddd8cc', { rau: 1 });
+    for (const [x, y, r] of [[0, 0.3, 0.1], [-0.12, 0.31, 0.09], [0.12, 0.31, 0.09], [-0.065, 0.2, 0.085], [0.065, 0.2, 0.085], [0, 0.12, 0.066], [-0.19, 0.28, 0.065], [0.19, 0.28, 0.065], [0, 0.05, 0.045]]) g.add(leg(bau.kugel(r, '#ddd8cc', { material: w, detail: 1 }), x, y, 0));
+    g.add(leg(bau.torus(0.2, 0.012, '#ff5a7a'), 0, 0.42, 0)); return g;
+  },
+});

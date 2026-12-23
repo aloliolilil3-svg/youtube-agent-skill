@@ -1688,13 +1688,13 @@ def _bonk(k):
 
 @_rezept("bumm")
 def _bumm(k):
-    # Der tiefe „Bumm“ für Pointen (dazugekommen am 23.12.2026, eigenes Rezept): Sinus fällt in 90 ms von 118 auf 49 Hz
-    # und schwingt lange nach (Abklingen 0,42 s), leicht gesättigt – die Obertöne 100–250 Hz tragen ihn auf dem Handy;
+    # Der tiefe „Bumm“ für Pointen (dazugekommen am 23.12.2026, eigenes Rezept): Sinus fällt in 90 ms von 150 auf 74 Hz
+    # und schwingt lange nach (Abklingen 0,42 s), leicht gesättigt – die Obertöne 150–300 Hz tragen ihn auf dem Handy, unter 60 Hz dröhnt nichts;
     # vorn ein dumpfer Schlag (Rauschen um 260 Hz, 30 ms); großer, dunkler Hall.
     rng = k.rng
     t = _t(1.9)
-    ph = _phase(k.ton * (49.0 + 69.0 * np.exp(-t / 0.04)))
-    koerper = _rund(1.5 * np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.22 * np.sin(3 * ph), 1.8) * _rampe(t / 0.002) * np.exp(-t / (0.42 * k.zeit)) * _aus(t, 1.4, 0.45)
+    ph = _phase(k.ton * (74.0 + 76.0 * np.exp(-t / 0.04)))
+    koerper = _rund(1.3 * np.sin(ph) + 0.6 * np.sin(2 * ph) + 0.26 * np.sin(3 * ph), 1.8) * _rampe(t / 0.002) * np.exp(-t / (0.42 * k.zeit)) * _aus(t, 1.4, 0.45)
     schlag = _filter(rng.standard_normal(len(t)) * np.exp(-t / 0.03) * _rampe(t / 0.001), ("bp", 260.0, 0.6), ("tp", 1200.0))
     return _hall(koerper + 0.55 * _norm(schlag), 2.0, 0.28, hell=0.12, samen=62)
 

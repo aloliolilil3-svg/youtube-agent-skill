@@ -108,3 +108,20 @@ acc('schweinsgesicht', 'kopf', 'Schweineschnauze und große Schlappohren (Pigsy)
 acc('feuerraeder', 'koerper', 'Zwei brennende Räder unter den Füßen (junger Himmelsheld).', (c, o) => { const m = o.masse, s = m.skala, t = []; for (const wo of ['bein_r', 'bein_l']) { const g = new c.THREE.Group(); g.add(leg(torus(0.16 * s, 0.042 * s, '#ffb02a', { leuchten: 1.1, leucht_farbe: '#ff7a1a' }), 0, 0, 0, 0, PI / 2)); for (let i = 0; i < 8; i++) { const a = (i / 8) * 2 * PI; g.add(leg(kiste(0.05 * s, 0.1 * s, 0.05 * s, i % 2 ? '#ff5a1a' : '#ffd23f', { rund: 0.01 * s, leuchten: 1, leucht_farbe: '#ff6a1a' }), 0, Math.cos(a) * 0.2 * s, Math.sin(a) * 0.2 * s, a)); } g.position.y = -m.bein.l - 0.2 * s; const h = new c.THREE.Group(); h.add(g); t.push(haengen(h, wo)); } return G(c, ...t); });
 acc('sonnenkrone', 'kopf', 'Goldener Strahlenkranz hinter dem Kopf (Götter, Erleuchtete).', (c, o) => { const k = o.kopf, s = c.skala, t = [leg(torus(0.47 * s, 0.03 * s, '#ffd76a', { leuchten: 0.9, leucht_farbe: '#ffc23d' }), 0, 0, 0)]; for (let i = 0; i < 16; i++) { const a = (i / 16) * 2 * PI, L = (i % 2 ? 0.13 : 0.2) * s; t.push(leg(kiste(0.035 * s, L, 0.025 * s, '#ffd76a', { leuchten: 0.9, leucht_farbe: '#ffc23d' }), Math.sin(a) * (0.5 * s + L / 2), Math.cos(a) * (0.5 * s + L / 2), 0, 0, 0, -a)); } const g = G(c, ...t); g.position.set(0, k.mitte + 0.03 * s, -k.t / 2 - 0.07 * s); return g; });
 void gruppe;
+
+// ---------------------------------------------------------------- Verkleidung des Donnerkönigs (094 Teil 1)
+acc('falschbart', 'kopf', 'Falscher weißer Bart, verkehrt herum angeklebt (die Spitze steht nach oben über die Nase), mit Gummiband – die schlechteste Verkleidung der Welt.', (c, o) => {
+  const k = o.kopf, s = k.h / 0.52, w = material('#ddd8cc', { rau: 1 }), t = [], y0 = k.mitte - 0.34 * k.h, z0 = k.t / 2 + 0.03 * s;
+  for (const [x, y, r] of [[0, 0.02, 0.1], [-0.12, 0, 0.09], [0.12, 0, 0.09], [-0.065, 0.1, 0.085], [0.065, 0.1, 0.085], [0, 0.17, 0.066], [-0.19, 0.03, 0.065], [0.19, 0.03, 0.065], [0, 0.235, 0.042], [-0.09, -0.06, 0.06], [0.09, -0.06, 0.06]]) t.push(leg(kugel(r * s, '#ddd8cc', { material: w, detail: 1 }), x * s, y0 + y * s, z0 - r * 0.3 * s));
+  for (const sx of [-1, 1]) t.push(leg(kiste(0.016 * s, 0.016 * s, k.t * 0.8, '#ff5a7a', { rau: 0.7 }), sx * (k.b / 2 + 0.009), y0 + 0.03 * s, 0.02 * s, sx * 0.12));
+  const g = G(c, ...t); g.rotation.z = 0; return g;
+});
+acc('lumpenkapuze', 'kopf', 'Geflickte Kapuze (Farbe: extra_farbe), unter der goldene Kronenzacken hervorschauen – so versteckt sich ein König schlecht.', (c, o) => {
+  const k = o.kopf, s = c.skala, f = o.farbe || '#7a6a55', y1 = oben(k), d = hellig(f, -0.18), t = [];
+  t.push(leg(kiste(k.b + 0.16 * s, 0.1 * s, k.t + 0.16 * s, f, { rund: 0.05 * s, rau: 0.95 }), 0, y1 + 0.03 * s, -0.01 * s), leg(kiste(k.b + 0.17 * s, k.h * 1.06, 0.09 * s, f, { rund: 0.04 * s, rau: 0.95 }), 0, k.mitte, -k.t / 2 - 0.05 * s));
+  for (const sx of [-1, 1]) t.push(leg(kiste(0.085 * s, k.h * 1.02, k.t + 0.08 * s, f, { rund: 0.035 * s, rau: 0.95 }), sx * (k.b / 2 + 0.05 * s), k.mitte, -0.02 * s));
+  t.push(leg(kiste(0.13 * s, 0.13 * s, 0.02 * s, d, { rund: 0.02 * s }), k.b * 0.28, y1 + 0.03 * s, k.t / 2 + 0.075 * s, 0, 0, 0.3), leg(kiste(k.b + 0.3 * s, 0.13 * s, k.t + 0.28 * s, d, { rund: 0.06 * s, rau: 0.95 }), 0, k.mitte - k.h * 0.56, -0.02 * s));
+  const m = material('#ffc93c', { metall: 0.45, rau: 0.3, leuchten: 0.55, leucht_farbe: '#ffb52a' });
+  for (let i = -2; i <= 2; i++) t.push(leg(kiste(0.055 * s, (0.17 - Math.abs(i) * 0.02) * s, 0.055 * s, '#ffc93c', { rund: 0.012 * s, material: m }), i * k.b * 0.2, y1 + 0.13 * s, k.t * 0.3 - Math.abs(i) * 0.02, 0, 0, -i * 0.1));
+  return G(c, ...t);
+});
