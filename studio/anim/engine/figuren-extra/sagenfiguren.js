@@ -23,11 +23,12 @@ registriereKoerper({
     ohren: { typ: 'ganzzahl', min: 2, max: 6, standard: 2, beschreibung: 'Zahl der Ohren (6 = der falsche Affenkönig)' },
     schwanz: { typ: 'bool', standard: true, beschreibung: 'Schwanz zeigen' },
     schopf: { typ: 'bool', standard: true, beschreibung: 'Haarschopf (aus bei Mützen/Helmen)' },
+    frisur: { typ: 'text', max_laenge: 20, standard: 'keine', beschreibung: 'Menschen-Frisur statt Schopf, z. B. afro nach dem Blitz (dann schopf: false)' },
   },
   masse: (a) => mensch().masse(a),
   baue(ctx, a) {
     const { THREE } = ctx, fell = hex(a.fell, '#b8732f'), hell = hex(a.gesicht, '#ffdcae');
-    const fig = mensch().baue(ctx, { ...a, haut: fell, haare: a.schopf === false ? 'glatze' : 'glatze', haarfarbe: a.haarfarbe && a.haarfarbe !== 'dunkelbraun' ? a.haarfarbe : hellig(fell, -0.32) });
+    const fig = mensch().baue(ctx, { ...a, haut: fell, haare: a.frisur && a.frisur !== 'keine' ? a.frisur : 'glatze', haarfarbe: a.haarfarbe && a.haarfarbe !== 'dunkelbraun' ? a.haarfarbe : hellig(fell, -0.32) });
     const m = fig.masse, k = m.kopf, s = m.kopfSkala, K = fig.gelenke.kopf, mitte = k.h / 2 + 0.01 * s, z = k.t / 2;
     const mat = material(hell, { rau: 0.65 }), fm = material(fell, { rau: 0.85 }), fh = material(hellig(fell, 0.13), { rau: 0.9 }), d = 0.05 * s;
     const teil = (b, h, t, x, y, zz, mm, rot = 0, rund = 0.05) => { const q = kiste(b, h, t, '#ffffff', { rund: rund * s, material: mm }); q.position.set(x, y, zz); q.rotation.z = rot; K.add(q); return q; };

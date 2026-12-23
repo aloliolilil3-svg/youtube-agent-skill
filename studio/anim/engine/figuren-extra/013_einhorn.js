@@ -37,15 +37,16 @@ function geo(g) {
 
 const mensch = () => hole('koerper', 'mensch');
 /** Aussehen der Reiterin mit Standardwerten und Farben als Hex (wie die Besetzung im Prüfer). */
+const reiterKoerper = (r) => hole('koerper', (r && r.koerper) || 'mensch');
 function reiterAussehen(r) {
-  const M = mensch();
+  const M = reiterKoerper(r);
   const P = M.parameter;
   const o = mitStandards(P, r || {});
   for (const [n, spec] of Object.entries(P)) {
     if (o[n] === undefined) continue;
     if (spec.typ === 'farbe') o[n] = hex(o[n], '#ff00ff', spec.haut ? HAUT : {});
   }
-  return { ...o, koerper: 'mensch' };
+  return { ...o, koerper: (r && r.koerper) || 'mensch' };
 }
 
 function einhornMasse(a) {
@@ -54,7 +55,7 @@ function einhornMasse(a) {
   const hoehe = G.hornTop;
   let kopfMitte = G.kopfY, kopfSkala = 1.35 * g, kopfB = 0.44 * g, kopfH = 0.46 * g;
   if (a.reiter && typeof a.reiter === 'object') {
-    const rm = mensch().masse(reiterAussehen(a.reiter));
+    const rm = reiterKoerper(a.reiter).masse(reiterAussehen(a.reiter));
     kopfMitte = G.sattel + 0.03 * g + (rm.kopfMitte - rm.huefte);
     kopfSkala = rm.kopfSkala; kopfB = rm.kopf.b; kopfH = rm.kopf.h;
   }
@@ -173,7 +174,7 @@ function baueEinhorn(ctx, a) {
     og.userData.seite = sx; ohren.push(og);
   }
   // Horn (goldene Spirale) und Stirnlocke
-  const horn = new THREE.Group(); horn.position.set(0, kc.y + kh / 2 - 0.01 * g, kc.z + kt * 0.18); horn.rotation.x = 0.32; kopf.add(horn);
+  const horn = new THREE.Group(); horn.position.set(0, kc.y + kh / 2 - 0.01 * g, kc.z + kt * 0.18); horn.rotation.x = 0.32; kopf.add(horn); if (a.horn === false) horn.visible = false;
   const hornM = new THREE.Mesh(new THREE.ConeGeometry(0.075 * g, 0.46 * g, 16, 1), material('#ffffff', { rau: 0.25, metall: 0.35, leuchten: 0.35, leucht_farbe: '#ffd76a', map: hornTextur() }));
   hornM.position.y = 0.23 * g; hornM.castShadow = true; horn.add(hornM);
   const ring = torus(0.08 * g, 0.018 * g, '#f2c230', { material: gold }); ring.rotation.x = PI / 2; ring.position.y = 0.01 * g; horn.add(ring);
@@ -193,7 +194,7 @@ function baueEinhorn(ctx, a) {
   let reiter = null, reiterP = null;
   if (a.reiter && typeof a.reiter === 'object') {
     const ra = reiterAussehen(a.reiter);
-    reiter = mensch().baue({ ...ctx, id: `${ctx.id}_reiter`, zufall: ctx.zufall }, ra);
+    reiter = reiterKoerper(a.reiter).baue({ ...ctx, id: `${ctx.id}_reiter`, zufall: ctx.zufall }, ra);
     reiter.wurzel.name = `figur:${ctx.id}_reiter`;
     reiter.wurzel.position.set(0, G.sattel - G.rumpfY - reiter.masse.huefte + 0.03 * g, (SATTEL_Z - 0.01) * g);
     koerper.add(reiter.wurzel);
@@ -306,8 +307,9 @@ registriereKoerper({
     maehne: { typ: 'text', standard: 'regenbogen', beschreibung: '"regenbogen" oder eine Farbe für Mähne und Schweif' },
     augenfarbe: { typ: 'farbe', standard: '#4b2266', beschreibung: 'Augen (dunkellila)' },
     sattel: { typ: 'bool', standard: true },
+    horn: { typ: 'bool', standard: true, beschreibung: 'goldenes Horn (aus = ein Pferd, z. B. die Himmelspferde in Monkey King 3)' },
     sattelfarbe: { typ: 'farbe', standard: '#8a4fd6', beschreibung: 'Sattel und Decke' },
-    reiter: { typ: 'objekt', felder: mensch().parameter, beschreibung: 'Aussehen der Reiterin/des Reiters wie eine Menschen-Figur ({"alter": "kind", "haare": …}) – sitzt im Sattel und reitet mit' },
+    reiter: { typ: 'objekt', felder: (w) => ({ ...reiterKoerper(w).parameter, koerper: { typ: 'wahl', werte: ['mensch', 'affe'], standard: 'mensch' } }), beschreibung: 'Aussehen der Reiterin/des Reiters wie eine Menschen-Figur (oder koerper affe) ({"alter": "kind", "haare": …}) – sitzt im Sattel und reitet mit' },
     reiter_ausdruck: { typ: 'name', art: 'ausdruecke', standard: 'jubel', beschreibung: 'Gesichtsausdruck der Reiterin (lacht beim Reiten)' },
     reiter_pose: { typ: 'wahl', werte: ['jubeln', 'winken', 'festhalten', 'arme_hoch'], standard: 'jubeln', beschreibung: 'jubeln = rechter Arm hoch, links an der Mähne; winken; festhalten = beide Hände an der Mähne; arme_hoch = beide Arme hoch' },
     reiter_blick: { typ: 'wahl', werte: ['vorne', 'links', 'rechts'], standard: 'vorne', beschreibung: 'Kopf der Reiterin: geradeaus oder zur linken/rechten Seite (zur Kamera drehen)' },
