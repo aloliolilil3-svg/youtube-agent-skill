@@ -341,7 +341,7 @@
    "haut": "#3a2a30",
    "haare": "strubbel",
    "haarfarbe": "#4a2418",
-   "augenfarbe": "#157f74",
+   "augenfarbe": "#ff3a1a",
    "oberteil": "#1f3a3a",
    "aermel": "keine",
    "hose": "#5a3420",
@@ -370,23 +370,14 @@
      "ausdruck": "schock",
      "richtung": 0
     },
-    "zeus_r": {
-     "pos": [
-      1.5,
-      -2.5,
-      -13
-     ],
-     "ausdruck": "rasend",
-     "richtung": 0
-    },
     "mann": {
      "pos": [
-      -1.55,
+      -1.35,
       0,
-      1.7
+      1.9
      ],
      "ausdruck": "den_traenen_nah",
-     "richtung": 140
+     "richtung": 150
     }
    },
    "requisiten": [
@@ -427,18 +418,10 @@
    ],
    "aktionen": [
     {
-     "wer": "zeus_r",
-     "was": "zeigen",
-     "von": 0,
-     "dauer": 1.5,
-     "ziel": "prom",
-     "ausdruck": "rasend"
-    },
-    {
      "wer": "prom",
      "was": "gegenstemmen",
      "von": 0.3,
-     "dauer": 1.2,
+     "dauer": 0.9,
      "ausdruck": "schreien"
     }
    ],
@@ -446,51 +429,50 @@
     {
      "typ": "oeffnen",
      "requisit": "k1",
-     "von": 0.02,
-     "dauer": 0.3,
+     "von": 0,
+     "dauer": 0.26,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "oeffnen",
      "requisit": "k2",
-     "von": 0.16,
-     "dauer": 0.3,
+     "von": 0.12,
+     "dauer": 0.26,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "manga",
-     "von": 0.34,
+     "von": 0.3,
      "dauer": 0.2,
      "wechsel": 6
     },
     {
-     "typ": "anime_blitze",
-     "von": 0,
-     "dauer": 1.4,
+     "typ": "lichtblitz",
+     "von": 0.02,
+     "dauer": 0.25,
      "pos": [
-      1.5,
-      8,
-      -9
+      0,
+      9,
+      -8
      ],
-     "farbe": "#9fd0ff",
-     "anzahl": 7,
-     "radius": 6
+     "farbe": "#cfe0ff",
+     "staerke": 0.4
     },
     {
      "typ": "anime_druckwelle",
-     "von": 0.46,
-     "dauer": 0.8,
+     "von": 0.4,
+     "dauer": 0.7,
      "pos": [
       0,
       0.7,
       0
      ],
      "farbe": "#cfe0ff",
-     "radius": 5,
-     "hoehe": 0.5,
-     "staerke": 0.5
+     "radius": 4,
+     "hoehe": 0.4,
+     "staerke": 0.35
     }
    ],
    "einstellungen": [
@@ -498,25 +480,103 @@
      "kamera": {
       "pos": [
        0.5,
-       0.6,
-       8.6
+       1.2,
+       7.0
       ],
       "blick": [
-       0.2,
-       4.4,
-       -3
+       0.05,
+       2.5,
+       -0.8
       ],
       "pos_ende": [
        0.3,
-       0.9,
-       7.4
+       1.4,
+       5.4
       ],
       "blick_ende": [
-       0.1,
-       3.6,
-       -2.5
+       0,
+       2.35,
+       -0.8
       ],
-      "fov": 62
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "zeusbefehl",
+   "von": "S01~order-0.12",
+   "ort": {
+    "name": "weltende"
+   },
+   "licht": "sturmende",
+   "figuren": {
+    "zeus_r": {
+     "pos": [
+      2.0,
+      -9,
+      27
+     ],
+     "ausdruck": "rasend",
+     "richtung": 188.0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zeus_r",
+     "was": "anime_schlag",
+     "von": "S01~order-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "von": "S01~order-0.1",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      9,
+      20
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.4
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S01~order-0.1",
+     "dauer": 0.53,
+     "pos": [
+      2,
+      9,
+      20
+     ],
+     "farbe": "#9fd0ff",
+     "anzahl": 7,
+     "radius": 6
+    },
+    {
+     "typ": "regen",
+     "von": "S01~order-0.12",
+     "dauer": 0.55
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       3.6
+      ],
+      "blick": [
+       2.0,
+       4.6,
+       27
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
      }
     }
    ]
@@ -598,9 +658,10 @@
     {
      "typ": "meme",
      "stil": "quest",
-     "text": "ORDER FROM ZEUS|CHAIN HIM. FOREVER.",
+     "text": "CHAIN HIM. FOREVER.",
      "von": "S02~chain",
-     "bis": "S03-0.2",
+     "bis": "S02~mountain-0.1",
+     "text2": "ORDER FROM ZEUS",
      "bild_y": 0.13,
      "breite": 0.86
     },
@@ -615,6 +676,11 @@
      ],
      "farbe": "#cfe0ff",
      "staerke": 0.35
+    },
+    {
+     "typ": "regen",
+     "von": "S02-0.1",
+     "dauer": 2.64
     }
    ],
    "einstellungen": [
@@ -987,7 +1053,7 @@
     "styx_r": {
      "pos": [
       0,
-      -5.4,
+      -3.4,
       -3.2
      ],
      "ausdruck": "guetig",
@@ -1011,10 +1077,10 @@
      "dauer": 1.0,
      "ziel": [
       0,
-      -1.7,
+      -0.7,
       -3.2
      ],
-     "tempo": 5
+     "tempo": 7
     },
     {
      "wer": "styx_r",
@@ -1027,15 +1093,15 @@
    "effekte": [
     {
      "typ": "platsch",
-     "von": "S07~mother",
-     "dauer": 1.0,
+     "von": "S07-0.02",
+     "dauer": 0.9,
      "pos": [
       0,
       0,
       -2.6
      ],
-     "anzahl": 60,
-     "staerke": 2.4
+     "anzahl": 26,
+     "staerke": 1.2
     }
    ],
    "einstellungen": [
@@ -1487,12 +1553,12 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "chat",
-     "text": "BIA: …",
+     "stil": "label",
+     "text": "…",
      "von": "S12~never-0.1",
      "bis": 25.82,
      "bild_y": 0.13,
-     "breite": 0.7
+     "breite": 0.4
     }
    ],
    "einstellungen": [
@@ -1693,8 +1759,8 @@
      "kamera": {
       "pos": [
        0.3,
-       0.9,
-       9.6
+       1.9,
+       8.6
       ],
       "blick": [
        0,
@@ -1703,8 +1769,8 @@
       ],
       "pos_ende": [
        0.3,
-       0.7,
-       9.0
+       1.8,
+       8.2
       ],
       "blick_ende": [
        0,
@@ -2413,9 +2479,10 @@
     {
      "typ": "meme",
      "stil": "quest",
-     "text": "NEW HOME: OLYMPUS|FOR HOW LONG? FOREVER",
+     "text": "NEW HOME: OLYMPUS",
      "von": "S21~house-0.3",
      "bis": "S22-0.15",
+     "text2": "RENT: FREE. TIME: FOREVER",
      "bild_y": 0.12,
      "breite": 0.88
     },
@@ -2425,11 +2492,11 @@
      "dauer": 0.46,
      "pos": [
       0,
-      0.98,
-      3.0
+      0.86,
+      3.05
      ],
      "farbe": "#ffc23d",
-     "staerke": 0.35
+     "staerke": 0.14
     }
    ],
    "einstellungen": [
@@ -2699,11 +2766,11 @@
     {
      "typ": "meme",
      "stil": "label",
-     "text": "LOL",
+     "text": "LOL LOL LOL",
      "von": "S24~laughed",
      "bis": "S24.ende+0.15",
      "bild_y": 0.1,
-     "breite": 0.3
+     "breite": 0.6
     }
    ],
    "einstellungen": [
@@ -3014,15 +3081,15 @@
    "aktionen": [
     {
      "wer": "kind",
-     "was": "blitzschritt",
-     "von": "S24.ende+2.5",
-     "dauer": 0.75,
+     "was": "schweben_zu",
+     "von": "S24.ende+2.47",
+     "dauer": 0.95,
      "ziel": [
-      0.8,
-      12.2,
-      -10.4
+      0.9,
+      12.6,
+      -9.4
      ],
-     "hoehe": 2
+     "tempo": 17.5
     },
     {
      "wer": "titan",
@@ -3060,24 +3127,24 @@
     {
      "kamera": {
       "pos": [
-       2.2,
-       1.0,
-       5.6
+       1.8,
+       1.4,
+       4.2
       ],
       "blick": [
-       0.6,
-       3.4,
+       0.7,
+       2.6,
        -6
       ],
       "pos_ende": [
        2.6,
-       8.0,
-       1.0
+       10.6,
+       -3.4
       ],
       "blick_ende": [
-       0.4,
-       13.0,
-       -14
+       0.5,
+       13.2,
+       -13
       ],
       "fov": 62
      }
@@ -3476,6 +3543,11 @@
      "bis": "S27-0.15",
      "bild_y": 0.12,
      "breite": 0.82
+    },
+    {
+     "typ": "regen",
+     "von": "S26-0.14",
+     "dauer": 1.74
     }
    ],
    "einstellungen": [
@@ -3572,6 +3644,11 @@
      ],
      "anzahl": 60,
      "radius": 0.9
+    },
+    {
+     "typ": "regen",
+     "von": "S27-0.14",
+     "dauer": 3.55
     }
    ],
    "einstellungen": [
@@ -3596,15 +3673,15 @@
      "kamera": {
       "pos": [
        0.1,
-       0.55,
-       6.0
+       0.62,
+       6.5
       ],
       "blick": [
        0,
-       0.38,
+       0.36,
        3.2
       ],
-      "fov": 36,
+      "fov": 40,
       "bewegung": "leicht_ran"
      }
     }
@@ -3688,6 +3765,13 @@
       "fov": 45,
       "bewegung": "leicht_ran"
      }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S28-0.12",
+     "dauer": 2.34
     }
    ]
   },
@@ -3883,6 +3967,11 @@
      "text2": "KIND OF UGLY. PERFECT.",
      "bild_y": 0.12,
      "breite": 0.8
+    },
+    {
+     "typ": "regen",
+     "von": "S30-0.12",
+     "dauer": 2.64
     }
    ],
    "einstellungen": [
@@ -3962,6 +4051,11 @@
      "text2": "",
      "bild_y": 0.12,
      "breite": 0.72
+    },
+    {
+     "typ": "regen",
+     "von": "S31-0.12",
+     "dauer": 1.44
     }
    ],
    "einstellungen": [
@@ -4051,6 +4145,11 @@
      "bis": "S33-0.18",
      "bild_y": 0.12,
      "breite": 0.56
+    },
+    {
+     "typ": "regen",
+     "von": "S32-0.12",
+     "dauer": 1.72
     }
    ],
    "einstellungen": [
@@ -4577,7 +4676,7 @@
    "figuren": {
     "prom": {
      "pos": [
-      1.9,
+      2.5,
       0,
       0.4
      ],
@@ -4601,7 +4700,7 @@
      "von": "S38-0.1",
      "dauer": 1.5,
      "ziel": [
-      -0.4,
+      0.35,
       0,
       1.2
      ],
@@ -4821,14 +4920,14 @@
       "pos": [
        0.1,
        1.7,
-       7.6
+       8.6
       ],
       "blick": [
-       0,
-       1.75,
+       -0.05,
+       1.8,
        2.4
       ],
-      "fov": 44,
+      "fov": 46,
       "bewegung": "leicht_ran"
      }
     }
@@ -4929,14 +5028,14 @@
       "pos": [
        0.2,
        1.7,
-       7.4
+       8.2
       ],
       "blick": [
-       -0.1,
-       1.75,
+       -0.15,
+       1.8,
        2.4
       ],
-      "fov": 44,
+      "fov": 46,
       "bewegung": "leicht_ran"
      }
     },
@@ -4965,7 +5064,7 @@
    "ort": {
     "name": "olymp"
    },
-   "licht": "zornhimmel",
+   "licht": "titanensturm",
    "figuren": {
     "zeus": {
      "pos": [
@@ -5049,7 +5148,7 @@
    "ort": {
     "name": "olymp"
    },
-   "licht": "zornhimmel",
+   "licht": "titanensturm",
    "figuren": {
     "mann": {
      "pos": [
@@ -5071,11 +5170,11 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "chat",
+     "stil": "label",
      "text": "N…",
      "von": "S43~no-0.1",
      "bis": 108.15,
-     "bild_y": 0.13,
+     "bild_y": 0.12,
      "breite": 0.4
     }
    ],
@@ -5132,11 +5231,11 @@
      "dauer": 1.41,
      "pos": [
       0,
-      1.55,
-      3.1
+      1.5,
+      3.0
      ],
      "farbe": "#ffc23d",
-     "staerke": 0.3
+     "staerke": 0.1
     },
     {
      "typ": "meme",
@@ -5220,11 +5319,11 @@
      "dauer": 1.31,
      "pos": [
       0,
-      0.98,
-      3.0
+      0.86,
+      3.05
      ],
      "farbe": "#ffc23d",
-     "staerke": 0.4
+     "staerke": 0.16
     },
     {
      "typ": "meme",
@@ -5509,6 +5608,11 @@
      "anzahl": 70,
      "radius": 2.6,
      "farbe": "#9fc0ff"
+    },
+    {
+     "typ": "regen",
+     "von": "S48-0.14",
+     "dauer": 3.53
     }
    ],
    "einstellungen": [
@@ -5581,12 +5685,6 @@
       0.62
      ],
      "dicke": 1.7
-    },
-    {
-     "id": "ham",
-     "typ": "berghammer",
-     "an": "heph.hand_rechts",
-     "groesse": 0.9
     }
    ],
    "aktionen": [
@@ -5607,6 +5705,11 @@
      "bis": "S50-0.15",
      "bild_y": 0.13,
      "breite": 0.76
+    },
+    {
+     "typ": "regen",
+     "von": "S49-0.14",
+     "dauer": 2.35
     }
    ],
    "einstellungen": [
@@ -5697,6 +5800,11 @@
      "anzahl": 60,
      "innen": 0.65,
      "deckkraft": 0.35
+    },
+    {
+     "typ": "regen",
+     "von": "S50-0.12",
+     "dauer": 1.46
     }
    ],
    "einstellungen": [
@@ -5845,8 +5953,13 @@
      "von": "S51~click-0.08",
      "bis": 125.15,
      "bild_y": 0.17,
-     "bild_x": 0.72,
-     "breite": 0.3
+     "bild_x": 0.66,
+     "breite": 0.5
+    },
+    {
+     "typ": "regen",
+     "von": "S51-0.1",
+     "dauer": 3.51
     }
    ],
    "einstellungen": [
@@ -5978,6 +6091,11 @@
      "bis": "S53-0.15",
      "bild_y": 0.13,
      "breite": 0.62
+    },
+    {
+     "typ": "regen",
+     "von": "S52-0.12",
+     "dauer": 2.34
     }
    ],
    "einstellungen": [
@@ -6038,12 +6156,17 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "chat",
+     "stil": "label",
      "text": "RUN.",
      "von": "S53-0.02",
      "bis": "S54-0.15",
-     "bild_y": 0.13,
-     "breite": 0.4
+     "bild_y": 0.12,
+     "breite": 0.5
+    },
+    {
+     "typ": "regen",
+     "von": "S53-0.12",
+     "dauer": 1.14
     }
    ],
    "einstellungen": [
@@ -6159,6 +6282,13 @@
       ],
       "fov": 42
      }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S54-0.12",
+     "dauer": 1.74
     }
    ]
   },
@@ -6276,6 +6406,11 @@
      "bis": "S56-0.15",
      "bild_y": 0.12,
      "breite": 0.88
+    },
+    {
+     "typ": "regen",
+     "von": "S55-0.12",
+     "dauer": 2.04
     }
    ],
    "einstellungen": [
@@ -6351,7 +6486,7 @@
      "typ": "augenpaar",
      "pos": [
       0,
-      2.98,
+      3.17,
       -0.28
      ],
      "farbe": "#8fe8ff",
@@ -6381,6 +6516,11 @@
      "bild_y": 0.12,
      "breite": 0.82,
      "balkenfarbe": "#8fe8ff"
+    },
+    {
+     "typ": "regen",
+     "von": "S56-0.12",
+     "dauer": 1.74
     }
    ],
    "einstellungen": [
@@ -6537,7 +6677,7 @@
    "ort": {
     "name": "erdnacht"
    },
-   "licht": "schreckdunkel",
+   "licht": "gruselnacht",
    "figuren": {
     "dunkel": {
      "pos": [
@@ -6545,7 +6685,7 @@
       0,
       2.6
      ],
-     "ausdruck": "leer",
+     "ausdruck": "neutral",
      "richtung": 0
     }
    },
@@ -6560,75 +6700,53 @@
      ],
      "offen": 1,
      "anzahl": 60
-    },
+    }
+   ],
+   "aktionen": [
     {
-     "id": "au",
-     "typ": "augenpaar",
-     "pos": [
-      0,
-      1.83,
-      2.98
-     ],
-     "farbe": "#ff4a1a",
-     "abstand": 0.22,
-     "offen": 0,
-     "boese": 0.7,
-     "schwanken": 0,
-     "groesse": 0.62
-    },
-    {
-     "id": "ham",
-     "typ": "berghammer",
-     "an": "dunkel.hand_rechts",
-     "groesse": 1.3
+     "wer": "dunkel",
+     "ausdruck": "fies",
+     "von": "S58~terrible-0.1"
     }
    ],
    "effekte": [
-    {
-     "typ": "oeffnen",
-     "requisit": "au",
-     "von": "S58~terrible-0.1",
-     "dauer": 0.3,
-     "weit": 1,
-     "federn": false
-    },
     {
      "typ": "leuchten",
      "von": "S58-0.1",
      "dauer": 2.31,
      "pos": [
       0,
-      1.2,
-      0.6
+      1.0,
+      0.4
      ],
      "farbe": "#ff5a1a",
-     "staerke": 0.35
+     "staerke": 0.3
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.2,
-       0.9,
-       8.4
+       0.3,
+       3.6,
+       9.6
       ],
       "blick": [
        0,
-       1.4,
-       2.4
+       1.1,
+       0.5
       ],
       "pos_ende": [
-       0.1,
-       1.3,
-       5.8
+       0.15,
+       2.6,
+       6.6
       ],
       "blick_ende": [
        0,
-       1.6,
-       2.6
+       1.5,
+       1.6
       ],
-      "fov": 44
+      "fov": 48
      }
     }
    ]
@@ -6672,6 +6790,11 @@
      ],
      "farbe": "#cfe0ff",
      "staerke": 0.35
+    },
+    {
+     "typ": "regen",
+     "von": "S59-0.12",
+     "dauer": 1.44
     }
    ],
    "einstellungen": [
@@ -6800,6 +6923,13 @@
       "bewegung": "schnell_ran"
      }
     }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S60-0.12",
+     "dauer": 3.56
+    }
    ]
   },
   {
@@ -6812,12 +6942,12 @@
    "figuren": {
     "zeus_r": {
      "pos": [
-      0.5,
-      -2.5,
-      -13
+      1.2,
+      -9,
+      27
      ],
      "ausdruck": "fies",
-     "richtung": 0
+     "richtung": 184.8
     }
    },
    "effekte": [
@@ -6828,7 +6958,7 @@
      "pos": [
       0,
       9,
-      -11
+      20
      ],
      "farbe": "#cfe0ff",
      "staerke": 0.35
@@ -6838,29 +6968,34 @@
      "von": "S61-0.05",
      "dauer": 1.08,
      "pos": [
-      0.5,
+      1,
       9,
-      -10
+      20
      ],
      "farbe": "#9fd0ff",
      "anzahl": 6,
      "radius": 6
+    },
+    {
+     "typ": "regen",
+     "von": "S61-0.1",
+     "dauer": 1.14
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.4,
-       2.6,
-       11
+       0.2,
+       1.6,
+       3.6
       ],
       "blick": [
-       0.4,
-       8.8,
-       -8
+       1.2,
+       4.6,
+       27
       ],
-      "fov": 58,
+      "fov": 42,
       "bewegung": "schnell_ran"
      }
     }
@@ -6960,6 +7095,11 @@
      "bis": "S62.ende+2.9",
      "bild_y": 0.12,
      "breite": 0.8
+    },
+    {
+     "typ": "regen",
+     "von": "S62-0.1",
+     "dauer": 4.19
     }
    ],
    "einstellungen": [

@@ -1,5 +1,7 @@
 # Lebenstipps – Serie „Your Stuff Is Talking“ (ab Film 098)
 
+**Regel:** Lebenstipps immer im echten 3D-Trickfilm-Look, keine Klötzchen (Wunsch des Besitzers, 23.12.2026).
+
 Wunsch des Besitzers (23.12.2026): Tipps fürs Leben aus dem Alltag. Was macht man täglich falsch, was geht dabei kaputt, wie behebt man es am besten, welche Tricks gibt es? Immer auf die **persönliche Situation des Zuschauers** bezogen, damit jeder denkt: „Was habe ich mein ganzes Leben lang falsch gemacht?“
 
 ## Das Konzept (so bleibt es)
