@@ -432,6 +432,157 @@
         ],
         "extra_farbe": "rot"
       }
+    },
+    "sam": {
+      "name": "Sam",
+      "serie": "pond-champion",
+      "rolle": "Ich-Erzähler, 9; das Tablett-Kind, das nie mitspielen darf – Enkel des Kappa",
+      "faehigkeit": "nichts, was er trägt, läuft je aus",
+      "schwaeche": "versteckt sein Geheimnis unter der Kappe",
+      "merkmale": "orange Kappe, die zu hoch sitzt; weiß-orange Streifen; nie grüne Kappe (Design-Sperre Touhou)",
+      "varianten": {
+        "sam_schale": "ohne Kappe, kleine Wasserschale mit blauem Wellenrand"
+      },
+      "aussehen": {
+        "alter": "kind",
+        "groesse": 0.95,
+        "haut": "mittel",
+        "haare": "kurz",
+        "haarfarbe": "#3b2616",
+        "augenfarbe": "#2b1d14",
+        "oberteil": "weiss",
+        "motiv": "streifen",
+        "motivfarbe": "orange",
+        "hose": "dunkelblau",
+        "unterteil": "shorts",
+        "schuhe": "weiss",
+        "extras": [
+          "kappe_hoch"
+        ],
+        "extra_farbe": "orange"
+      }
+    },
+    "kappa": {
+      "name": "Champ",
+      "serie": "pond-champion",
+      "rolle": "freundlicher Teich-Kappa, 3 m, Sumo-Meister der Stadt – Sams Opa",
+      "faehigkeit": "unschiebbar, solange Wasser in seiner Kopfschale ist",
+      "schwaeche": "muss jede Verbeugung erwidern; kopflastig; Gurken",
+      "merkmale": "teichgrün, Schnauzbart statt Schnabel, roter Sumo-Gürtel, Porzellan-Schale mit blauem Wellenrand; nie Blume, Seerosenblatt oder Schwert",
+      "varianten": {
+        "kappa_deckel": "Holzdeckel auf der Schale",
+        "kappa_leer": "leere Schale"
+      },
+      "aussehen": {
+        "alter": "erwachsen",
+        "groesse": 1.55,
+        "haut": "#5fb98a",
+        "haare": "haarkranz",
+        "haarfarbe": "#5d6b2f",
+        "augenfarbe": "#1d2b22",
+        "oberteil": "#5fb98a",
+        "aermel": "keine",
+        "hose": "rot",
+        "unterteil": "badehose",
+        "schuhe": "#5fb98a",
+        "extras": [
+          "schnauzbart",
+          "kopfschale",
+          "kappa_panzer",
+          "mawashi"
+        ]
+      }
+    },
+    "mama_sam": {
+      "name": "Rina (Sams Mama)",
+      "serie": "pond-champion",
+      "schluessel": "mom",
+      "rolle": "Limonaden-Stand am Ring; Tochter des Kappa",
+      "merkmale": "Sonnenhut mit rotem Band, den sie nie abnimmt (bis zur Wendung)",
+      "varianten": {
+        "mom_schale": "ohne Hut, kleine Wasserschale mit blauem Wellenrand"
+      },
+      "aussehen": {
+        "alter": "erwachsen",
+        "haut": "mittel",
+        "haare": "lang",
+        "haarfarbe": "#3b2616",
+        "oberteil": "#fff1d6",
+        "unterteil": "kleid",
+        "schuhe": "braun",
+        "extras": [
+          "sonnenhut"
+        ],
+        "extra_farbe": "rot"
+      }
+    },
+    "nia": {
+      "name": "Nia",
+      "serie": "moon-games",
+      "rolle": "Ich-Erzählerin, 11; fordert den Mond heraus, damit ihr bester Freund einen Tag länger bleibt",
+      "faehigkeit": "schaut genau hin",
+      "schwaeche": "kann nicht Abschied nehmen",
+      "merkmale": "zwei Dutts, Koralle mit gelbem Stern, gelbe Stiefel; nie Zöpfe oder Lila (Emma, 012)",
+      "varianten": {
+        "nia_s": "kräftigere Farben, nur in der Lichtstimmung silbertag"
+      },
+      "aussehen": {
+        "alter": "kind",
+        "haut": "dunkel",
+        "haare": "zwei_dutts",
+        "haarfarbe": "#1d1714",
+        "augenfarbe": "#2b1d14",
+        "oberteil": "#ff7a4d",
+        "aermel": "lang",
+        "motiv": "stern",
+        "motivfarbe": "#ffd95a",
+        "hose": "#2b3a67",
+        "schuhe": "#ffd23f"
+      }
+    },
+    "toby": {
+      "name": "Toby",
+      "serie": "moon-games",
+      "rolle": "Nias bester Freund, zieht weg; kommt jeden Vollmond im Mondstrahl zurück",
+      "merkmale": "rotbraune Locken, Sommersprossen, petrolgrüner Kapuzenpulli",
+      "varianten": {
+        "toby_s": "kräftigere Farben, nur in der Lichtstimmung silbertag"
+      },
+      "aussehen": {
+        "alter": "kind",
+        "haut": "hell",
+        "haare": "locken",
+        "haarfarbe": "#a4501f",
+        "augenfarbe": "#3a2a1c",
+        "oberteil": "#2a9d8f",
+        "aermel": "lang",
+        "hose": "#5a5f73",
+        "schuhe": "#f2f2ee",
+        "extras": [
+          "kapuzenpulli",
+          "sommersprossen"
+        ]
+      }
+    },
+    "mond": {
+      "name": "Old Moon",
+      "serie": "moon-games",
+      "rolle": "Gott der Nacht, eigene Figur der Himmels-Zwölf; uralt, müde, lieb",
+      "faehigkeit": "schiebt, trägt und leuchtet mit Mondstrahlen; hält die Welt für einen Tag an",
+      "schwaeche": "keine Arme, juckender Rücken, zu schüchtern zum Fragen",
+      "merkmale": "silberner Würfel, blaue Schlafmütze mit Pelzrand und drei Sternen; zeigt nie den Rücken; nie Arme",
+      "varianten": {
+        "mond_g": "am Himmel (groesse 2)",
+        "mond_r": "über der Stadt, E13 (groesse 4, leuchten 0.6)",
+        "mond_m": "Schlussbild (groesse 1.5)",
+        "mond_f": "Flug, E34 (leuchten 0.15)",
+        "mond_e": "Rückblende, E30/E31 (leuchten 0.05, farbe #aeb9cf, akzent #7f8cab)"
+      },
+      "aussehen": {
+        "koerper": "himmelswuerfel",
+        "groesse": 1,
+        "stueck_seite": "rechts"
+      }
     }
   }
 }
