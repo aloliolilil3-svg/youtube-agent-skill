@@ -206,6 +206,9 @@
       {"geraeusch": "plopp", "staerke": 0.65, "vorrang": 1, "hinweis": "die Zeit ist um: komischer Plopp (013)"},
       {"geraeusch": "glitzer", "staerke": 0.45, "schicht": true, "hinweis": "bunte Würfel zerstieben"}
     ],
+    "blaettern": {"geraeusch": "papier", "staerke": 0.5, "zeit": "plus:0.05", "hinweis": "eine Seite im Skizzenbuch wird umgeblättert (013, Teil 3)"},
+    "wuerfel_gluehwuermchen": {"geraeusch": "glitzer", "staerke": 0.35, "spielraum": 0.8, "hinweis": "bunte Würfelchen steigen wie Glühwürmchen in den Abendhimmel (013, Schlussbild Teil 3)"},
+    "marke_leuchten": {"geraeusch": "schimmer", "staerke": 0.45, "spielraum": 0.4, "vorrang": 1, "hinweis": "Halsband und Hundemarke leuchten golden auf (013, Teil 3: der Hinweis im Rückblick)"},
     "lichtstrahl": {"geraeusch": "schimmer", "staerke": 0.5, "spielraum": 0.5, "vorrang": 1, "hinweis": "Lichtstrahl vom Himmel (081: roter Brief, Götterhände)"}
   },
   "aktionen": {
@@ -267,7 +270,10 @@
     "fangsprung": {"geraeusch": "boing", "staerke": 0.4, "zeit": "plus:0.15"},
     "in_die_arme": {"geraeusch": "herz", "staerke": 0.45, "zeit": "plus:0.68", "hinweis": "der Welpe landet in den Armen (013)"},
     "auffangen": {"geraeusch": "plumps", "staerke": 0.5, "zeit": "param:fang", "hinweis": "etwas Großes landet in den Armen (013)"},
-    "steigen": {"geraeusch": "hui", "staerke": 0.4, "zeit": "anteil:0.2"}
+    "steigen": {"geraeusch": "hui", "staerke": 0.4, "zeit": "anteil:0.2"},
+    "aermel_zerren": {"geraeusch": "wackeln", "staerke": 0.35, "zeit": "param:anlauf", "spielraum": 0.3, "hinweis": "die Hunde-Zeichnung packt den Ärmel und zerrt (013, Teile 2 und 3)"},
+    "losreissen": {"geraeusch": "wusch", "staerke": 0.4, "zeit": "anteil:0.15", "hinweis": "reißt den Arm vom zerrenden Hund los (013)"},
+    "knien": {"wenn": {"fallen": true}, "geraeusch": "plumps", "staerke": 0.4, "zeit": "plus:0.25", "hinweis": "fällt auf die Knie (013); ruhiges Hinknien bleibt still"}
   },
   "ohne_geraeusch": {
     "hinweis": "Gehen, Reden, Leerlauf und kleine Gesten bekommen kein Geräusch (die Stimme erzählt).",
@@ -281,7 +287,8 @@
       "fuss_tippen", "umschauen", "spaehen", "zappeln", "zittern", "brummen", "bellen", "schnueffeln", "treiben",
       "sofort_weg", "sofort_da", "rueckwaerts_zu", "zeitung_hoch", "anime_kampfstellung", "anime_faustgruss",
       "anime_keuchen", "altersstufe", "erstarren", "fluestern", "rutschen_zu", "zeichnen", "panikarme",
-      "grosser_bissen", "traene_kullert", "im_arm_halten", "welpenfreude"
+      "grosser_bissen", "traene_kullert", "im_arm_halten", "welpenfreude",
+      "mitgezogen_zu", "am_aermel_gezogen", "arme_ausbreiten", "abschlecken"
     ]
   },
   "uebergaenge": {

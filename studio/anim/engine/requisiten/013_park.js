@@ -23,7 +23,7 @@ registriereRequisit({
     hoehe: { typ: 'zahl', min: 0.4, max: 3, standard: 1.5, beschreibung: 'Höhe der Halme in m (ein Kind ist 1.38 m)' },
     dichte: { typ: 'zahl', min: 5, max: 200, standard: 85, beschreibung: 'Halme pro m² (85 = dicht genug, um ein sitzendes Kind zu verstecken)' },
     offen: { typ: 'zahl', min: 0, max: 1, standard: 0, beschreibung: '0 = geschlossen, 1 = in der Mitte weit auseinandergebogen (Effekt „oeffnen“ macht es live)' },
-    luecke: { typ: 'zahl', min: 0.1, max: 1, standard: 0.5, beschreibung: 'Anteil der Breite, der sich öffnet' },
+    luecke: { typ: 'zahl', min: 0.1, max: 1, standard: 0.6, beschreibung: 'Anteil der Breite, der sich öffnet' },
     farbe: { typ: 'farbe', standard: '#5f9a3a', beschreibung: 'Halme' },
     kolben: { typ: 'bool', standard: true, beschreibung: 'braune Rohrkolben an den Spitzen' },
     kolbenfarbe: { typ: 'farbe', standard: '#6b4426' },
@@ -75,7 +75,7 @@ registriereRequisit({
         // nach außen biegen (um z) und etwas nach hinten (um x); Fuß rückt mit auseinander
         E.set(h.lx - 0.25 * w * Math.abs(seite) * 0.3, 0, h.lz - seite * w, 'XYZ');
         Q.setFromEuler(E);
-        P.set(h.x + seite * 0.12 * k * nah, 0, h.z);
+        P.set(h.x + seite * 0.2 * k * nah, 0, h.z);
         S.set(h.d, h.h, h.d);
         M.compose(P, Q, S); mH.setMatrixAt(i, M);
       });
@@ -84,7 +84,7 @@ registriereRequisit({
         const w = k * 0.9 * nah;
         E.set(b.neig * Math.cos(b.az), b.az, b.neig * Math.sin(b.az) - seite * w, 'XYZ');
         Q.setFromEuler(E);
-        P.set(b.x + seite * 0.12 * k * nah, 0, b.z);
+        P.set(b.x + seite * 0.2 * k * nah, 0, b.z);
         S.set(b.b, b.h, 1);
         M.compose(P, Q, S); mB.setMatrixAt(i, M);
       });
@@ -97,7 +97,7 @@ registriereRequisit({
           E.set(h.lx - 0.25 * w * 0.3, 0, h.lz - seite * w, 'XYZ');
           Q.setFromEuler(E);
           TIP.set(0, h.h * 0.86, 0).applyQuaternion(Q);
-          P.set(h.x + seite * 0.12 * k * nah + TIP.x, TIP.y, h.z + TIP.z);
+          P.set(h.x + seite * 0.2 * k * nah + TIP.x, TIP.y, h.z + TIP.z);
           S.set(0.032, 0.2, 0.032);
           M.compose(P, Q, S); mK.setMatrixAt(j++, M);
         });

@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 24 · Requisit: 95 · Effekt: 50 · Aktion: 128 · Ausdruck: 62 · Frisur: 26 · Accessoire: 51 · Motiv: 25 · Körper: 15 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 14 · Übergang: 5
+Stand: Ort: 24 · Requisit: 98 · Effekt: 53 · Aktion: 135 · Ausdruck: 62 · Frisur: 26 · Accessoire: 51 · Motiv: 25 · Körper: 16 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 15 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1746,6 +1746,17 @@ Glänzender Hundenapf aus Metall (Ø ≈ 0.34 m), mit Futter – stehend, umgeki
 | `verstreut` | true/false | `false` | Futterbröckchen liegen verstreut am Boden |
 | `farbe` | Farbe | `#dfe4ea` | Metall |
 
+### `papierknaeuel`
+
+Zerknüllte Zeichenblätter (misslungene Bilder mit Bleistift-Krakeln) – eins oder mehrere um den Platz verstreut („anzahl“, „streuung“). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `papierkugel`, `paper_ball`, `papierball`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 14) | `5` | wie viele Knäuel |
+| `streuung` | Zahl (≥ 0, ≤ 3) | `0.6` | verstreut im Umkreis von so vielen Metern |
+| `ball` | Zahl (≥ 0.04, ≤ 0.4) | `0.11` | Durchmesser eines Knäuels (m) |
+| `farbe` | Farbe | `#fbf8ef` | Papier |
+
 ### `parkbank`
 
 Parkbank aus Holzlatten (Sitzhöhe 0.45 m). · Größe ≈ 1.8 m · Halten: mit beiden Händen · Aliase: `bank`, `bench`
@@ -1754,6 +1765,22 @@ Parkbank aus Holzlatten (Sitzhöhe 0.45 m). · Größe ≈ 1.8 m · Halten: mit 
 |---|---|---|---|
 | `farbe` | Farbe | `#a0522d` | Holz |
 | `gestell` | Farbe | `#2f3238` |  |
+
+### `parklaterne`
+
+Altmodische Parklaterne (≈ 3.3 m): dunkelgrüner Mast mit Sockel und Glaskopf, der in Dämmerung und Nacht warm leuchtet (auf Wunsch mit echtem Licht); mit „plakat“ klebt ein Vermisst-Plakat in Kinder-Augenhöhe vorn am Mast (Buddys Bild, Abreißzettel mit „Finn“). · Größe ≈ 3.3 m · Halten: mit beiden Händen · Aliase: `laternenpfahl`, `lamp_post`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 1.5, ≤ 6) | `3.3` | Höhe in m |
+| `farbe` | Farbe | `#2f4a3a` | Mast und Laternenkopf (dunkelgrün) |
+| `licht` | Zahl (≥ 0, ≤ 30) | `0` | echtes warmes Licht (Stärke; 0 = nur der leuchtende Glaskopf) – höchstens 2–3 Lichter pro Szene, kostet Rechenzeit |
+| `plakat` | true/false | `false` | Vermisst-Plakat vorn am Mast |
+| `plakat_hoehe` | Zahl (≥ 0.3, ≤ 2.5) | `0.95` | Unterkante des Plakats über dem Boden (m) – 0.95 = Augenhöhe eines Kinds |
+| `ueberschrift` | Text (≤ 16 Zeichen) | `MISSING` | Überschrift des Plakats |
+| `name` | Text (≤ 14 Zeichen) | `BUDDY` | Name auf dem Plakat |
+| `text` | Text (≤ 80 Zeichen) | `Golden-brown puppy with a red collar` | Beschreibung auf dem Plakat (höchstens 2 Zeilen) |
+| `schraeg` | Zahl (≥ -30, ≤ 30) | `-4` | Plakat leicht schief (Grad) |
 
 ### `passanten`
 
@@ -1886,13 +1913,14 @@ Roter Brief der Götter wie unser Vorschaubild: dunkelroter Umschlag mit Goldkan
 
 ### `rotstift`
 
-Großer roter Buntstift (≈ 0.42 m) mit Goldring und Radiergummi – „aufrecht“ getragen (Spitze oben), zum „zeichnen“ geneigt (Spitze unten vorn) oder „liegend“. · Größe ≈ 0.42 m · Halten: mit einer Hand · Aliase: `roter_stift`, `zauberstift`
+Großer roter Buntstift (≈ 0.42 m) mit Goldring und Radiergummi – „aufrecht“ getragen (Spitze oben), zum „zeichnen“ geneigt (Spitze unten vorn), „liegend“ oder in der „faust“ (Stummel zeigen: Spitze ragt oben aus der Hand); kurz mit fester „dicke“ = abgenutzter Stummel. · Größe ≈ 0.42 m · Halten: mit einer Hand · Aliase: `roter_stift`, `zauberstift`
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
-| `haltung` | `aufrecht` \\| `zeichnen` \\| `liegend` | `aufrecht` | aufrecht = Spitze nach oben, zeichnen = Spitze nach unten vorn, liegend = flach (z. B. auf dem Tisch) |
+| `haltung` | `aufrecht` \\| `zeichnen` \\| `liegend` \\| `faust` | `aufrecht` | aufrecht = Spitze nach oben, zeichnen = Spitze nach unten vorn, liegend = flach (z. B. auf dem Tisch), faust = in der Faust, Spitze ragt oben schräg nach vorn heraus – Arm dazu nach vorn heben (z. B. „zeigen“ zur Kamera), sonst steckt sie im Ärmel (Stummel: laenge 0.12, dicke 0.022) |
 | `farbe` | Farbe | `#e0302a` |  |
-| `laenge` | Zahl (≥ 0.1, ≤ 2) | `0.42` | Länge in Metern |
+| `laenge` | Zahl (≥ 0.03, ≤ 2) | `0.42` | Länge in Metern (abgenutzt: 0.25, 0.14, Stummel 0.06 – dazu „dicke“ 0.022, sonst wird er auch dünner) |
+| `dicke` | Zahl (≥ 0, ≤ 0.2) | `0` | Dicke (Radius) in m; 0 = passend zur Länge wie bisher (0.022 bei 0.42 m) – für einen kurzen, abgenutzten Stift 0.022 |
 
 ### `rucksack`
 
@@ -1937,6 +1965,22 @@ Schild auf einem Pfosten mit eigenem Text (z. B. „Zu verkaufen“, „Achtung!
 | `schrift` | `fredoka` \\| `lilita` \\| `hand` | `lilita` |  |
 | `breite` | Zahl (≥ 0.3, ≤ 4) | `1.1` | Breite des Schilds in Metern |
 | `hoehe` | Zahl (≥ 0, ≤ 3) | `1.2` | Höhe der Schildmitte über dem Boden (0 = ohne Pfosten, liegt am Boden) |
+
+### `schilf`
+
+Dichter Schilfbusch am Ufer (Ursprung unten Mitte, Breite entlang x): Halme, Blätter und Rohrkolben – man kann sich dahinter verstecken; mit „oeffnen“ (oder „offen“) biegen sich die Halme in der Mitte zur Seite, wie von Händen beiseitegeschoben. · Größe ≈ 1.5 m · Halten: mit beiden Händen · Aliase: `reeds`, `schilfrohr`, `schilfbusch`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `breite` | Zahl (≥ 0.4, ≤ 8) | `1.8` | Breite in m (entlang x) |
+| `tiefe` | Zahl (≥ 0.2, ≤ 3) | `0.6` | Tiefe in m (entlang z) |
+| `hoehe` | Zahl (≥ 0.4, ≤ 3) | `1.5` | Höhe der Halme in m (ein Kind ist 1.38 m) |
+| `dichte` | Zahl (≥ 5, ≤ 200) | `85` | Halme pro m² (85 = dicht genug, um ein sitzendes Kind zu verstecken) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 = geschlossen, 1 = in der Mitte weit auseinandergebogen (Effekt „oeffnen“ macht es live) |
+| `luecke` | Zahl (≥ 0.1, ≤ 1) | `0.6` | Anteil der Breite, der sich öffnet |
+| `farbe` | Farbe | `#5f9a3a` | Halme |
+| `kolben` | true/false | `true` | braune Rohrkolben an den Spitzen |
+| `kolbenfarbe` | Farbe | `#6b4426` |  |
 
 ### `schmetterlingsnetz`
 
@@ -1999,17 +2043,18 @@ Dicker Ohrensessel. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: 
 
 ### `skizzenbuch`
 
-Gelber Zeichenblock (0.34 × 0.44 m) mit Spirale links: Deckel klappt auf („offen“ bzw. Effekt „oeffnen“), auf der Seite ein Buntstift-Bild (leer, pizza, sportwagen, einhorn, huhn, buddy), das mit dem Effekt „bild_entsteht“ Strich für Strich entsteht – auf Wunsch mit großem rotem Stift an der Zeichenspitze. · Größe ≈ 0.45 m · Halten: mit beiden Händen · Aliase: `zeichenblock`, `sketchbook`
+Gelber Zeichenblock (0.34 × 0.44 m) mit Spirale links: Deckel klappt auf („offen“ bzw. Effekt „oeffnen“), auf der Seite ein Buntstift-Bild (leer, pizza, sportwagen, einhorn, huhn, buddy; die Hunde des Jungen buddy_krakelig, buddy_krakelig2, buddy_mittel, buddy_besser), das mit dem Effekt „bild_entsteht“ Strich für Strich entsteht und mit „blaettern“ umgeblättert wird – auf Wunsch mit großem rotem Stift an der Zeichenspitze. · Größe ≈ 0.45 m · Halten: mit beiden Händen · Aliase: `zeichenblock`, `sketchbook`
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
-| `zeichnung` | `leer` \\| `pizza` \\| `sportwagen` \\| `einhorn` \\| `huhn` \\| `buddy` | `leer` | Bild auf der Seite |
+| `zeichnung` | `leer` \\| `pizza` \\| `sportwagen` \\| `einhorn` \\| `huhn` \\| `buddy` \\| `buddy_krakelig` \\| `buddy_krakelig2` \\| `buddy_mittel` \\| `buddy_besser` | `leer` | Bild auf der Seite |
 | `fortschritt` | Zahl (≥ 0, ≤ 1) | `1` | wie weit das Bild gezeichnet ist (0 = leer, 0.95 = fast fertig, 1 = fertig); der Effekt „bild_entsteht“ ändert es mit der Zeit |
 | `offen` | Zahl (≥ 0, ≤ 1) | `1` | 0 = zu (gelber Deckel oben), 1 = aufgeschlagen (Deckel links daneben) |
 | `neigung` | Zahl (≥ -90, ≤ 90) | `0` | Kippen um die vordere Kante: 0 = liegt flach, 60–80 = Seite zeigt nach vorn (Bild herzeigen) |
 | `farbe` | Farbe | `#f7c600` | Einband |
 | `stift` | true/false | `false` | großer roter Stift liegt auf dem Block – die Spitze folgt dem Zeichnen |
 | `stift_farbe` | Farbe | `#e0302a` | Farbe des Stifts |
+| `stift_laenge` | Zahl (≥ 0.04, ≤ 0.6) | `0.36` | Länge des Stifts in m (kürzer = abgenutzt; 0.08 = Stummel) |
 | `hand` | true/false | `false` | Zeichenhand für Nahaufnahmen: Klötzchen-Hand mit Ärmel hält den Stift und kommt von rechts ins Bild (schaltet „stift“ ein) – die echte Figur dann außerhalb des Bilds lassen |
 | `aermel` | Farbe | `#1e88ff` | Ärmelfarbe der Zeichenhand (wie das Oberteil der Figur) |
 | `haut` | Farbe | `hell` | Hautfarbe der Zeichenhand (hell, mittel … oder #rrggbb) |
@@ -2268,6 +2313,7 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `atemstrahl` | Dicker Strom aus Atemwolke: quillt aus dem Mund einer Figur ("an": "jori.gesicht") in einem Bogen bis zu einem Punkt in der Welt ("ziel") und wird dabei immer dicker – für „alles kommt auf einmal heraus“. | 2.5 s | ja (`an`/`pos`) | `atemstrom`, `hauchstrahl` |
 | `bewegen` | Bewegt ein Requisit zwischen „von“ und „bis“ an einen Zielpunkt – fahren (Räder drehen sich), rollen, hüpfen, im Bogen fliegen; danach bleibt es dort. | 2 s | nein (um die Kamera) | `fahren`, `fahrt`, `rollen`, `requisit_bewegen` |
 | `bild_entsteht` | Ein Bild entsteht Strich für Strich auf einem „skizzenbuch“ („requisit“ – andere Requisiten bleiben unverändert): erst die Umrisse, dann das Ausmalen – zwischen „von“ und „bis“ vom Fortschritt „von_fortschritt“ zu „bis_fortschritt“; danach bleibt es so (mehrere nacheinander in zeitlicher Reihenfolge eintragen). | 2 s | nein (um die Kamera) | `zeichnung_entsteht`, `strich_fuer_strich` |
+| `blaettern` | Blättert eine Seite eines „skizzenbuch“ um („requisit“): das Blatt mit dem bisherigen Bild hebt sich an der Ecke, dreht sich um die Spirale nach links und bleibt dort liegen – darunter erscheint das nächste Bild („zeichnung“, „fortschritt“). Mehrere nacheinander (in zeitlicher Reihenfolge eintragen) = Seite für Seite; andere Requisiten bleiben unverändert. | 0.55 s | nein (um die Kamera) | `umblaettern`, `seite_umblaettern`, `page_flip` |
 | `blasen` | Schillernde Seifenblasen steigen auf und wackeln dabei (verträumt, „wie Seifenblasen treiben wir …“). | 3 s | ja (`an`/`pos`) | `seifenblasen`, `bubbles`, `luftblasen` |
 | `countdown` | Leuchtend roter, schwebender Zeitzähler „00:60“ über einer Schöpfung („objekt“ oder „an“): zählt jede Sekunde von „start“ bis „ende“ herunter (00:03 → 00:02 → 00:01 → 00:00), hüpft bei jedem Schritt, blinkt am Ende, schaut immer zur Kamera und bleibt auf dem Handy lesbar. | 3 s | nein | `zeitzaehler`, `timer`, `rote_uhr` |
 | `feuerwerk` | Feuerwerk: Raketen steigen auf und platzen in bunten Funkenkugeln (Fest, Held der Stadt) – am schönsten bei Licht „nacht“ oder „daemmerung“. | 3 s | ja (`an`/`pos`) | `fireworks`, `raketen` |
@@ -2283,6 +2329,7 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `lichtblitz` | Greller Lichtblitz am Ziel mit Strahlen (Erleuchtung, Explosion, Foto, Wunder) – klingt schnell ab. | 0.6 s | ja (`an`/`pos`) | `blitzlicht`, `flash`, `aufblitzen` |
 | `lichtstrahl` | Weicher Lichtstrahl vom Himmel auf einen Punkt am Boden („an“ oder „pos“): heller Kern, weicher Rand, Lichtfleck am Boden, Staub im Licht, sanftes Pulsieren – wächst von oben herab („aufbau“) und blendet nach „bis“ weich aus (roter Brief der Götter: "farbe": "#e0403a"; Wunder: gold). | 3 s | ja (`an`/`pos`) | `himmelsstrahl`, `lichtsaeule`, `light_beam`, `beam` |
 | `magie` | Glitzernder Zauberwirbel, der sich spiralförmig um das Ziel nach oben dreht (Verwandlung, Zauberspruch). | 2 s | ja (`an`/`pos`) | `zauber`, `magic`, `magie_wirbel` |
+| `marke_leuchten` | Halsband und runde Hundemarke einer Figur („objekt“, z. B. welpe oder kritzelhund) glühen auf – golden mit Lichthof und Glitzerstern an der Marke, sanft pulsierend (Rückblick: „Das war Buddys Halsband!“); bei Figuren ohne Halsband nur der Lichthof am Hals. | 1.6 s | nein | `halsband_leuchten`, `hundemarke_leuchtet`, `collar_glow` |
 | `muenzen` | Goldmünzen regnen glitzernd herab (Gewinn, Schatz, „Bezahlt hat natürlich Papa“). | 2.5 s | ja (`an`/`pos`) | `geldregen`, `coins`, `geld` |
 | `noten` | Bunte Musiknoten steigen tanzend auf (Eiswagen-Melodie, Singen, Radio, Spieluhr). | 2.5 s | ja (`an`/`pos`) | `musik`, `musiknoten`, `melodie` |
 | `oeffnen` | Öffnet Tür, Deckel oder Klappe eines Requisits (Kühlschrank, Toaster, Schrank, Truhe, Waschmaschine, Karton, Aufzugtür …) zwischen „von“ und „bis“; danach bleibt es offen – mit "zu": true schließt es. | 0.6 s | nein (um die Kamera) | `aufgehen`, `aufmachen`, `open` |
@@ -2301,6 +2348,7 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `tropfen_antippen` | Ein Requisit „wassertropfen“ wird angetippt: es wackelt mit Quetschen und Strecken nach, schaukelt ein wenig und glitzert. | 1.2 s | nein (um die Kamera) | `tropfen_anstupsen`, `tropfen_wackeln` |
 | `uhrwerk` | Steuert eine Taschenuhr (Requisit „taschenuhr“): Zeiger bleiben stehen, laufen rückwärts oder vorwärts, das Herz auf dem Deckel leuchtet, die Krone wird gedrückt („Klick“ mit Goldfunken) – danach tickt sie ohne Sprung weiter. | 1.5 s | nein (um die Kamera) | `uhr_steuern`, `taschenuhr_zauber` |
 | `wind` | Windstoß rund um die Kamera: weiße Windlinien und wirbelnde Blätter fliegen quer durchs Bild. | 2.5 s | nein (um die Kamera) | `windstoss`, `sturmboee`, `gust` |
+| `wuerfel_gluehwuermchen` | Bunte Würfelchen schweben wie Glühwürmchen langsam in den (Abend-)Himmel: leuchtende kleine Würfel in Regenbogenfarben steigen in sanften Schlangenlinien um „an“/„pos“ auf, drehen sich, blinken weich und verglimmen oben – das warme Schlussbild nach einem Würfel-Zerfall (am schönsten mit Licht „daemmerung“ oder „nacht“). | 4 s | nein | `gluehwuermchen`, `wuerfel_steigen`, `fireflies` |
 | `wuerfel_zerfall` | Die Zeit ist um: das Ding („objekt“: Requisit oder Figur) zerplatzt in viele kleine bunte Würfel (in seinen eigenen Farben und bunt), die auseinanderfliegen, trudeln und verschwinden – das Ding ist ab dann bis zum Szenenende weg. | 1.2 s | nein | `zerfallen`, `in_wuerfel_zerfallen`, `pixel_zerfall` |
 | `zeichnung_lebt` | Eine Zeichnung wird lebendig: goldene Funken explodieren aus dem Papier („an“, z. B. das Skizzenbuch), ein Blitz, ein Funkenstrom fliegt los – und das Ding („objekt“: Requisit oder Figur) ploppt nach „verzoegerung“ Sekunden mit Überschwingen in die Welt; mit „fallen“ erscheint es höher und fällt an seinen Platz (z. B. in die Arme). | 1.2 s | nein | `wird_lebendig`, `zeichnung_wird_echt` |
 | `zeitstopp` | Die Zeit bleibt stehen: Gold-Blitz und Strahlen an der Uhr, ein goldener Ring rast als Welle über die Welt, Goldfunken bleiben schwebend hängen, die Farben werden kühler und blasser – bei „bis“ läuft die Zeit mit einem warmen Puls weiter. | 3 s | ja (`an`/`pos`) | `zeit_anhalten`, `zeitstillstand`, `time_stop` |
@@ -2480,10 +2528,18 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `requisit` **(Pflicht)** | Text |  | ID eines Requisits „skizzenbuch“ dieser Szene |
-| `zeichnung` | `leer` \\| `pizza` \\| `sportwagen` \\| `einhorn` \\| `huhn` \\| `buddy` |  | Bild (ohne Angabe: das Bild des Skizzenbuchs) |
+| `zeichnung` | `leer` \\| `pizza` \\| `sportwagen` \\| `einhorn` \\| `huhn` \\| `buddy` \\| `buddy_krakelig` \\| `buddy_krakelig2` \\| `buddy_mittel` \\| `buddy_besser` |  | Bild (ohne Angabe: das Bild des Skizzenbuchs) |
 | `von_fortschritt` | Zahl (≥ 0, ≤ 1) | `0` | Fortschritt bei „von“ |
 | `bis_fortschritt` | Zahl (≥ 0, ≤ 1) | `1` | Fortschritt bei „bis“ (0.95 = fast fertig) |
 | `verlauf` | `linear` \\| `sanft` \\| `raus` \\| `rein` | `linear` | Tempo beim Zeichnen |
+
+**`blaettern`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits „skizzenbuch“ dieser Szene |
+| `zeichnung` | `leer` \\| `pizza` \\| `sportwagen` \\| `einhorn` \\| `huhn` \\| `buddy` \\| `buddy_krakelig` \\| `buddy_krakelig2` \\| `buddy_mittel` \\| `buddy_besser` | `leer` | Bild auf der nächsten Seite |
+| `fortschritt` | Zahl (≥ 0, ≤ 1) | `1` | wie weit das nächste Bild gezeichnet ist (1 = fertig) |
 
 **`blasen`** – Parameter
 
@@ -2640,6 +2696,15 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `farbe2` | Farbe | `#7fd8ff` |  |
 | `anzahl` | ganze Zahl (≥ 1, ≤ 300) | `70` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`marke_leuchten`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `objekt` | Ziel |  | Figur mit Halsband (welpe, kritzelhund); ohne: Lichthof an „an“/„pos“ |
+| `farbe` | Farbe | `#ffd23f` | Farbe des Glühens (gold) |
+| `staerke` | Zahl (≥ 0.2, ≤ 3) | `1` | wie hell und groß |
+| `puls` | true/false | `true` | sanft pulsieren |
 
 **`muenzen`** – Parameter
 
@@ -2801,6 +2866,18 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `blaetter` | true/false | `true` |  |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
 
+**`wuerfel_gluehwuermchen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 5, ≤ 300) | `60` | Anzahl Würfelchen |
+| `radius` | Zahl (≥ 0.2, ≤ 15) | `2.2` | Umkreis, in dem sie aufsteigen (m) |
+| `hoehe` | Zahl (≥ 0.5, ≤ 20) | `3.5` | so hoch steigen sie, bis sie verglimmen (m) |
+| `tempo` | Zahl (≥ 0.05, ≤ 3) | `0.32` | Steiggeschwindigkeit (m/s) |
+| `wuerfel` | Zahl (≥ 0.01, ≤ 0.3) | `0.04` | Kantenlänge eines Würfelchens (m) |
+| `farben` | Liste von Farben |  | eigene Farben (Standard: Regenbogen wie beim Würfel-Zerfall) |
+| `leuchten` | Zahl (≥ 0, ≤ 3) | `1.2` | wie stark sie glühen (Lichthof) |
+
 **`wuerfel_zerfall`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2862,6 +2939,14 @@ High five: Hand hoch und abklatschen (Partner macht am besten gleichzeitig dasse
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
 | `ziel` | Ziel |  | mit wem (Figur) |
 
+#### `abschlecken`
+
+Schleckt jemanden ab (Hund, Welpe): der Kopf stupst schnell nach vorn und oben, Maul auf, Zunge raus (Gesicht dabei: „hecheln“) – geht auch auf dem Arm nach „in_die_arme“. · Standarddauer 1.6 s · Gesicht dabei: `hecheln` · wird zur Haltung addiert · Mund bewegt sich · Aliase: `ablecken`, `lecken`, `lick`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.3, ≤ 3) | `1` | wie schnell (1 = vier Schlecker pro Sekunde) |
+
 #### `altern`
 
 Figur altert mit goldenem Glitzer von „ab“ bis „stufe“ (0 = jung … 1 = uralter Opa mit weißem Rauschebart, Falten, krummem Rücken und Stock); „dauer“/„bis“ = Dauer der Verwandlung, danach bleibt die Stufe bis zum Szenenende. · Standarddauer 1.2 s · Aliase: `aelter_werden`, `age`
@@ -2882,6 +2967,17 @@ Figur hat ab „von“ sofort diese Alterungsstufe (ohne Verwandlung, ohne Glitz
 |---|---|---|---|
 | `stufe` **(Pflicht)** | Zahl (≥ 0, ≤ 1) |  | 0 = jung · 0.25 graue Strähne · 0.5 grauer Bart · 0.75 alter Mann · 1 uralter Opa mit Stock |
 | `stock` | true/false | `true` | Gehstock in der rechten Hand ab Stufe ≈ 0.85 |
+
+#### `am_aermel_gezogen`
+
+Wird am Ärmel gezogen: der Arm streckt sich nach vorn unten (zum Hund), der Oberkörper lehnt mit, bei jedem Ruck ein Stück mehr, der andere Arm rudert (kommt bei „aermel_zerren“ automatisch). · Standarddauer 2 s · Aliase: `gezerrt_werden`, `sleeve_pulled`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welcher Arm gezogen wird |
+| `staerke` | Zahl (≥ 0, ≤ 2) | `1` | Stärke der Rucke |
+| `anlauf` | Zahl (≥ 0, ≤ 1.5) | `0` | erst nach so vielen Sekunden geht das Rucken los |
+| `ziel` | Ziel |  | wohin geschaut wird (der Hund) |
 
 #### `angstsprung`
 
@@ -2975,6 +3071,15 @@ Dreht den Kopf zu einem Ziel ("kamera" = schaut in die Kamera); mit_koerper dreh
 |---|---|---|---|
 | `ziel` **(Pflicht)** | Ziel |  | wohin: Figur, Requisit, Spot, Punkt oder "kamera" |
 | `mit_koerper` | true/false | `false` |  |
+
+#### `arme_ausbreiten`
+
+Breitet die Arme weit aus – „Komm her!“ (Wiedersehen, Willkommen); mit „winken“ winken beide Hände heran. Geht auch im Knien und Sitzen (Gesicht selbst setzen, z. B. „jubel“). · Standarddauer 2 s · Aliase: `arme_auf`, `arms_wide`, `komm_her`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `weite` | Zahl (≥ 0.3, ≤ 1.5) | `1` | wie weit die Arme auseinander gehen (1 = ganz weit) |
+| `winken` | true/false | `false` | die Hände winken heran („komm, komm!“) |
 
 #### `arme_verschraenken`
 
@@ -3240,6 +3345,14 @@ Liest: hält etwas (Zeitung, Buch – vorher „halten“ mit beiden Händen) vo
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `blaettern` | true/false | `true` | zwischendurch umblättern |
+
+#### `losreissen`
+
+Reißt den Arm mit einem Ruck los (z. B. vom zerrenden Hund): Arm schnellt hoch und nach hinten, der Körper dreht sich weg und lehnt zurück, dann wieder normal (Gesicht dabei: „genervt“). · Standarddauer 0.75 s · Gesicht dabei: `genervt` · Aliase: `arm_losreissen`, `yank_free`, `freireissen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` \\| `beide` | `rechts` | welcher Arm (beide = beide Ärmel) |
 
 #### `luftkuss`
 
@@ -3632,6 +3745,20 @@ Stellt ein gehaltenes Requisit ab – auf einen Spot/Punkt oder vor sich auf den
 | `requisit` **(Pflicht)** | Ziel |  | Requisit-ID (muss gehalten werden) |
 | `auf` | Ziel |  | Spot (z. B. Tisch) oder [x, y, z]; ohne = 0.5 m vor der Figur auf den Boden |
 
+#### `aermel_zerren`
+
+Ein Hund (welpe, kritzelhund, hund …) beißt in den Ärmel einer Person („ziel“) und zerrt in kräftigen Rucken – Vorderbeine gestemmt, Kopf hoch und schüttelnd, das Maul genau am Handgelenk; die Person bekommt „am_aermel_gezogen“ automatisch. Mit „nach“ läuft der Hund rückwärts voran und zieht die Person mit (die Person braucht dazu „mitgezogen_zu“ mit demselben Ziel und denselben von/bis). · Standarddauer 2.5 s · Aliase: `am_aermel_ziehen`, `sleeve_tug`, `aermel_beissen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | an wessen Ärmel (Figur, steht) |
+| `hand` | `rechts` \\| `links` | `rechts` | welcher Ärmel (rechts = rechte Hand der Person) |
+| `nach` | Ziel |  | wohin die Person gezogen wird (Spot/Punkt) – dann zieht der Hund sie mit; die Person braucht „mitgezogen_zu“ mit demselben Ziel und denselben von/bis |
+| `staerke` | Zahl (≥ 0, ≤ 2) | `1` | wie heftig gezerrt wird (Rucke, Kopfschütteln) |
+| `anlauf` | Zahl (≥ 0, ≤ 1.5) | `0.3` | Sekunden, in denen der Hund vom Startplatz an den Ärmel springt (0 = hält schon fest) |
+| `abstand` | Zahl (≥ -0.4, ≤ 0.4) | `0` | Feinabstimmung: Hund steht so viel weiter weg (+) bzw. näher (−) (m) |
+| `tempo` | Zahl (≥ 0.3, ≤ 4) | `1.5` | nur mit „nach“ ohne dauer/bis: Meter pro Sekunde (wie bei „mitgezogen_zu“) |
+
 #### `aufheben`
 
 Bückt sich bzw. greift und nimmt ein Requisit in die Hand (es muss in Reichweite sein, ca. 1 m). · Standarddauer 1 s · Aliase: `pick_up`, `nehmen_auf`
@@ -3794,6 +3921,17 @@ Jagt hinter jemandem/etwas her: rennt mit nach vorn greifenden Armen (Ziel = wo 
 | `abstand` | Zahl (≥ 0, ≤ 5) |  | bleibt so weit vor dem Ziel stehen (Standard wie gehen_zu) |
 | `ende_richtung` | Grad / "kamera" / Ziel |  | Blickrichtung am Ende: Grad, "kamera" oder Ziel |
 
+#### `knien`
+
+Geht auf die Knie (mit „fallen“: lässt sich auf die Knie fallen, federt nach) und bleibt dort bis „bis“; mit „aufstehen“ (Standard) steht er am Ende wieder auf. „aufrecht“ = Oberkörper aufrecht, „fersensitz“ = sitzt auf den Fersen (z. B. zum Zeichnen auf dem Gehweg). Gesten wie zeichnen, arme_ausbreiten, winken gehen dabei weiter. Nur für Menschen. · Standarddauer 2.5 s · Aliase: `hinknien`, `auf_die_knie`, `kneel`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `aufrecht` \\| `fersensitz` | `aufrecht` | aufrecht knien oder auf den Fersen sitzen |
+| `fallen` | true/false | `false` | lässt sich schnell auf die Knie fallen (vor Freude/Verzweiflung), federt kurz nach |
+| `aufstehen` | true/false | `true` | steht in den letzten 0.45 s wieder auf (false: bleibt bis zum Ende knien – dann „bis“ ans Szenenende legen) |
+| `runter` | Zahl (≥ 0.1, ≤ 2) | `0.45` | Sekunden, bis er unten ist (mit „fallen“ höchstens 0.25) |
+
 #### `landen`
 
 Kommt aus der Luft herunter und landet (sanft oder „plumps“) – am Boden, auf einem Spot oder im Wasser (Spot im Becken oder „wasser“: mit Platsch). · Aliase: `land`, `herunterfallen`, `runterkommen`
@@ -3804,6 +3942,17 @@ Kommt aus der Luft herunter und landet (sanft oder „plumps“) – am Boden, a
 | `hoehe` | Zahl (≥ -20, ≤ 200) |  | Landehöhe der Füße (m); Standard: Höhe des Ziels bzw. 0 |
 | `wasser` | Zahl (≥ -20, ≤ 50) |  | landet im Wasser mit dieser Oberflächenhöhe (steht danach bis zur Brust im Wasser) |
 | `art` | `sanft` \\| `plumps` | `sanft` | sanft = schwebt herunter, plumps = fällt und federt |
+
+#### `mitgezogen_zu`
+
+Wird am Ärmel zu einem Ziel gezogen: stolpert vorgebeugt mit kleinen schnellen Schritten hinterher, der Arm zeigt nach vorn unten zum Zieher, der andere Arm rudert – zusammen mit „aermel_zerren“ des Hundes (dort „nach“ = dasselbe Ziel, dieselben von/bis). · Aliase: `hinterhergezogen_zu`, `pulled_to`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin (Spot oder [x, y, z]) – gleich wie „nach“ beim Hund |
+| `hand` | `rechts` \\| `links` | `rechts` | welcher Arm gezogen wird (wie „hand“ beim Hund) |
+| `tempo` | Zahl (≥ 0.3, ≤ 4) | `1.5` | Meter pro Sekunde (nur ohne dauer/bis; gleich wie beim Hund) |
+| `staerke` | Zahl (≥ 0, ≤ 2) | `1` | Stärke der Rucke |
 
 #### `paddeln_zu`
 
@@ -4138,6 +4287,23 @@ Klötzchen-Katze mit Spitzohren, Schnurrhaaren und langem Schwanz. Zusätzlich i
 | `halsbandfarbe` | Farbe | `blau` | Halsband |
 | `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
 
+### Körper `kritzelhund`
+
+Lebendig gewordene Kinderzeichnung von Buddy (die krakeligen Hunde aus Film 013): je nach „stufe“ schrecklich (Kartoffel-Körper, krumme Strichbeine, Riesenohr, schiefe Glubschaugen, über den Rand gemalt) bis fast perfekt – immer mit rotem Halsband und großer runder Goldmarke, im Zeichnungs-Look (Bleistift-Umriss, Buntstift-Schraffur, zitternde Linien). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stufe` | Zahl (≥ 0, ≤ 1) | `0.2` | wie gut gezeichnet: 0 = schrecklich, 0.5 = geht so, 1 = fast perfekt (beinahe wie der gezeichnete Buddy) |
+| `variante` | ganze Zahl (≥ 0, ≤ 99) | `0` | andere Krakel bei gleicher Stufe (welches Ohr riesig ist, wie die Beine stehen, wie die Augen schielen) – für mehrere Zeichnungen nebeneinander |
+| `groesse` | Zahl (≥ 0.3, ≤ 4) | `1` | Skalierung (1 = so groß wie Buddy) |
+| `fell` | Farbe | `#d49440` | Fellfarbe (Buntstift goldbraun) |
+| `fell2` | Farbe | `#f6ead2` | Schnauze, Bauch und Pfoten |
+| `ohren` | Farbe | `#5a3920` | Ohren (dunkelbraun) |
+| `halsbandfarbe` | Farbe | `#e3261f` | Halsband (rot wie bei Buddy) |
+| `marke` | Farbe | `#f2c230` | runde Hundemarke (gold wie bei Buddy) |
+| `strich` | Farbe | `#2a2422` | Farbe der Bleistift-Linien |
+| `zittern` | Zahl (≥ 0, ≤ 1) | `0.6` | wie sehr die Linien zittern (Trickfilm-Look) |
+
 ### Körper `kuehlschrank`
 
 Kühlschrank als Haustier: Gesicht auf der Gefrierfachtür, hüpft beim Gehen, wedelt mit der großen Tür (innen beleuchtet, voll Eis oder Essen). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -4257,6 +4423,9 @@ Kleiner, knuddeliger Klötzchen-Welpe: großer Kopf, kurze Beine, Schlappohren i
 | `marke` | Farbe | `#f2c230` | runde Hundemarke am Halsband (gold) |
 | `augenfarbe` | Farbe | `#120c0a` | Augen (schwarz) |
 | `runde_augen` | true/false | `true` | runde schwarze Kulleraugen mit Glanzpunkten (false = ovale Augen wie beim Hund) |
+| `gezeichnet` | Zahl (≥ 0, ≤ 1) | `0` | lebendige Zeichnung statt echtem Hund: 1 = deutlicher Bleistift-Umriss, Buntstift-Schraffur, leichtes Papier-Leuchten und zitternde Trickfilm-Linien (0.4 = nur angedeutet); 0 = echter Buddy |
+| `strich` | Farbe | `#2a2422` | Farbe des Bleistift-Umrisses (nur mit „gezeichnet“) |
+| `zittern` | Zahl (≥ 0, ≤ 1) | `0.5` | wie sehr die gezeichneten Linien zittern (Trickfilm-Look, nur mit „gezeichnet“) |
 
 ### Körper `wolkenstier`
 
@@ -4435,6 +4604,7 @@ Riesiger, freundlicher Stier aus Gewitterwolken (Film 081): Körper aus dicken, 
 |---|---|---|
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
+| `erinnerung` | Rückblick wie eine Erinnerung: warmes, weiches Licht, verblasste Farben, goldener Schimmer und starke Vignette – man sieht sofort, dass das früher war (am schönsten mit dem Übergang „weissblende“). | `rueckblick`, `flashback` |
 | `goldene_stunde` | Warmes, tiefes Sonnenlicht, lange weiche Schatten, cremiger Himmel (Standard-Look). | `golden_hour`, `golden` |
 | `innen_gemuetlich` | Gemütlich drinnen: warmes Lampenlicht, Sonne fällt durchs Fenster. | `cozy`, `innen` |
 | `innen_kalt` | Kühl drinnen: bläuliches Licht (Büro, Krankenhaus, Regentag). | `cold_interior` |
