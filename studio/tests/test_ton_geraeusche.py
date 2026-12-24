@@ -48,8 +48,10 @@ EINZEL = ("wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magi
           "bonk", "bumm", "fehler", "gong", "affe", "bruellen",   # Sagen-Serien 093/094, 23.12.2026
           "kichern",   # Serien 093, 094 und 104, 24.12.2026
           "pfiff", "pfiff_echo", "pfiff_leise", "pfiff_welle", "pfiff_luft", "herzschlag", "knarren", "licht_aus", "tiefdroehn",   # Film 095, 23.12.2026
-          "muenzregen", "muenze_dreht", "kasse")   # Film 096, 23.12.2026
-TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich")
+          "muenzregen", "muenze_dreht", "kasse",
+          "silbon", "silbon_fern", "silbon_nah", "knurren", "winseln", "knochen", "riegel", "koerner", "absatz", "schrecken", "klopfen", "hauch", "weinen", "schere", "fluestern", "stuhl_rueckt", "hexenhaus", "eisenzaehne", "altern", "nasse_schritte", "weinen_nah", "kobold", "krallen", "banshee", "kamm")   # Legenden der Welt, 24.12.2026
+#   # Film 096, 23.12.2026
+TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich", "grusel_teppich", "grillen_teppich")
 RATE = 48000
 SPITZE = 10 ** (-3 / 20)
 
@@ -117,7 +119,7 @@ class EinzelTest(unittest.TestCase):
                 self.assertEqual(x.dtype, np.float32)
                 self.assertEqual(x.ndim, 2)
                 self.assertEqual(x.shape[1], 2)
-                self.assertTrue(0.08 <= len(x) / RATE <= 2.5, len(x) / RATE)
+                self.assertTrue(0.08 <= len(x) / RATE <= g.LANGE.get(name, 2.5), len(x) / RATE)
                 self.assertTrue(np.isfinite(x).all())
                 self.assertAlmostEqual(db(x), -3.0, delta=0.1)
                 self.assertLess(np.abs(x[0]).max(), 1e-4)        # beginnt bei 0
@@ -136,7 +138,7 @@ class EinzelTest(unittest.TestCase):
                 self.assertFalse(len(b) == len(c) and np.array_equal(b, c))
                 for v, x in ((1, b), (2, c)):
                     self.assertAlmostEqual(db(x), -3.0, delta=0.1)
-                    self.assertTrue(0.08 <= len(x) / RATE <= 2.5)
+                    self.assertTrue(0.08 <= len(x) / RATE <= g.LANGE.get(name, 2.5))
                     self.assertLess(np.abs(x[[0, -1]]).max(), 1e-4)
         # negative und sehr große Varianten gehen auch
         self.assertEqual(g.erzeuge("pling", -3).shape[1], 2)

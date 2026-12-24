@@ -1,0 +1,202 @@
+{
+ "aus": [
+  "ortswechsel:*",
+  "schnitt:*",
+  "effekt:*",
+  "kamera:*",
+  "auto:*",
+  "aktion:*",
+  "licht:*",
+  "ort:*"
+ ],
+ "dazu": [
+  {
+   "zeit": 0.02,
+   "geraeusch": "schrecken",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S01~sound+0.34",
+   "geraeusch": "silbon",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S02~silbón-0.1",
+   "geraeusch": "silbon_nah",
+   "staerke": 0.55
+  },
+  {
+   "zeit": "S02",
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S03",
+   "geraeusch": "trippeln",
+   "staerke": 0.4
+  },
+  {
+   "zeit": "S04~ears",
+   "geraeusch": "winseln",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S05.ende+0.02",
+   "geraeusch": "silbon_fern",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S06",
+   "geraeusch": "trippeln",
+   "staerke": 0.45
+  },
+  {
+   "zeit": "S07+0.4",
+   "geraeusch": "silbon_fern",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S07~shaking",
+   "geraeusch": "winseln",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S08",
+   "geraeusch": "knurren",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S08~beside",
+   "geraeusch": "schrecken",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S09",
+   "geraeusch": "knarren",
+   "staerke": 0.4
+  },
+  {
+   "zeit": "S10~silbón-0.1",
+   "geraeusch": "silbon_nah",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S11",
+   "geraeusch": "silbon_fern",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S11~close-0.05",
+   "geraeusch": "hauch",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S12~stops",
+   "geraeusch": "licht_aus",
+   "staerke": 0.4
+  },
+  {
+   "zeit": "S12~behind",
+   "geraeusch": "herzschlag",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S13.ende+0.1",
+   "geraeusch": "hauch",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S14~turn-0.1",
+   "geraeusch": "wusch",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S15-0.05",
+   "geraeusch": "schrecken",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S16~bones-0.1",
+   "geraeusch": "knochen",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S17~throw",
+   "geraeusch": "wusch",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S17~throw+0.45",
+   "geraeusch": "koerner",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S18~counts",
+   "geraeusch": "koerner",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S19",
+   "geraeusch": "trippeln",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S20",
+   "geraeusch": "trippeln",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S20~lock-0.05",
+   "geraeusch": "riegel",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S21",
+   "geraeusch": "hauch",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S22.ende+0.02",
+   "geraeusch": "silbon_fern",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S23~staring",
+   "geraeusch": "knurren",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S24~behind-0.05",
+   "geraeusch": "herzschlag",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S24.ende+0.75",
+   "geraeusch": "schrecken",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S24.ende-0.45",
+   "geraeusch": "silbon_nah",
+   "staerke": 0.6
+  },
+  {
+   "von": "S01",
+   "bis": "S13-0.05",
+   "geraeusch": "grillen_teppich",
+   "staerke": 0.5
+  },
+  {
+   "von": "S01",
+   "bis": "S13-0.05",
+   "geraeusch": "grusel_teppich",
+   "staerke": 0.6
+  },
+  {
+   "von": "S14",
+   "bis": "S24.ende+3",
+   "geraeusch": "grusel_teppich",
+   "staerke": 0.75
+  }
+ ]
+}

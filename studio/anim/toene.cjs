@@ -68,7 +68,7 @@ const GERAEUSCHE = ['wusch', 'wusch_lang', 'pling', 'muenze', 'glitzer', 'schimm
   'boing', 'fallen', 'plumps', 'knall', 'donner', 'aufladen', 'schockwelle', 'strahl', 'stein', 'schweben', 'tuer',
   'tada', 'hui', 'wackeln', 'herz', 'zisch', 'papier', 'ticken', 'uhrschlag', 'gackern', 'scheppern', 'trippeln',
   'schnauben', 'kratzen', 'schnurren', 'bellen', 'knusper'];
-const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich'];
+const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich', 'grusel_teppich', 'grillen_teppich'];
 const STIMMUNGEN = ['froehlich', 'gemuetlich', 'spannend', 'geheimnisvoll', 'weltraum', 'festlich', 'kampf'];
 const ZEITEN_MOMENT = /^(start|ende|mitte|abheben|aufsetzen|aufprall|blende_start|(anteil|plus):\d+(\.\d+)?|param:[a-z][a-z0-9_]*)$/;
 const REGEL_FELDER = ['geraeusch', 'teppich', 'staerke', 'zeit', 'spielraum', 'wenn', 'staerke_param', 'fang', 'mindestens', 'vorrang', 'schicht', 'hinweis', 'warum'];
@@ -154,7 +154,7 @@ function ladeZuordnung(datei) {
   const S = Array.isArray(Z.stimmungen) ? Z.stimmungen : [];
   for (const [g, o] of Object.entries(Z.geraeusche || {})) {
     if (!o || typeof o.vorlauf !== 'number' || o.vorlauf < 0) F.push(`geraeusche.${g}.vorlauf fehlt (Sekunden ≥ 0).`);
-    if (o && !(typeof o.laenge === 'number' && o.laenge > 0 && o.laenge <= 3)) F.push(`geraeusche.${g}.laenge fehlt (Sekunden, höchstens 3).`);
+    if (o && !(typeof o.laenge === 'number' && o.laenge > 0 && o.laenge <= 4)) F.push(`geraeusche.${g}.laenge fehlt (Sekunden, höchstens 4).`);
     for (const [k, max] of [['satzanfang', 0.2], ['ausklang', 3]]) {   // freiwillig
       if (o && o[k] !== undefined && !(typeof o[k] === 'number' && o[k] >= 0 && o[k] <= max)) F.push(`geraeusche.${g}.${k}: Sekunden 0–${max}.`);
     }

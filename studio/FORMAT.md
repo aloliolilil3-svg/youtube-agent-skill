@@ -507,3 +507,36 @@ Gelernt wird nur der Bauplan. Figuren, Welten, Namen, Sätze, Klänge und Musik 
 4. **Falsche Fährte:** Bis kurz vor Schluss glaubt der Zuschauer fest an eine andere Erklärung.
 5. **Zeitpunkt:** Haupt-Wendung in den letzten 20–30 Sekunden, dann als letztes Bild noch ein zweiter, kleiner Schlag (ein Satz, ein Gegenstand).
 6. **Probe vor dem Vertonen:** Kann man den Schluss nach der Hälfte erraten? Dann neu erfinden. Will man sofort nochmal von vorne schauen? Dann ist er gut.
+
+## Legenden der Welt (neue Serie, Wunsch des Besitzers, 24.12.2026: „genau diese animationsart … neue serie … neue kategorie … immer gruselige stimme und gruselige musik“)
+
+Je Folge eine echte Legende aus einem anderen Land, ≤ 1 Minute, Englisch, im flachen dunklen Cartoon-Stil – **nicht** in
+Blöcken. Alles dazu (Stil, Ton, Ablauf, nächste Länder): `studio/legenden/LIES-MICH.md`. Immer Gruselstimme, immer eigene
+Gruselmusik, immer passende Geräusche. Folgen entstehen automatisch, ohne Nachfrage. El Silbón (130) ist dieselbe Art
+Geschichte in Blockart; sein Pfiff (`silbon`, `silbon_fern`, `silbon_nah`) kommt jedes Mal, wenn sein Name fällt.
+
+## Bereiche im Video-Ordner (Wunsch des Besitzers, 24.12.2026)
+
+Jedes neue Video kommt in den einen Ordner (Link bleibt gleich) **und in seinen Bereich**: Blockstorys · Gruselstorys ·
+Grusel-Legenden · Götterstorys · Battles · Lebenstipps · Anime-Kämpfe. Zuordnung: `studio/ordner/kategorien.json`; jede neue
+Geschichten-Nummer sofort dort eintragen.
+
+## Kennklänge und Namen (Wunsch des Besitzers, 24.12.2026) – Pflicht für JEDES Video
+
+„füge zu jedem Video, egal was, spezielle Soundeffekte, die auch dazu passen … so wie bei El Silbón das Pfeifen“ und „Betone auch
+die verschiedenen Figuren von den Namen her sehr speziell und einzigartig. Und in einem gruseligen Ton.“
+
+- **Jede Figur hat ihr eigenes Geräusch**, das nur zu ihr gehört und aus ihrer Geschichte kommt. Es klingt im ersten Bild, jedes
+  Mal beim Namen und beim Schluss-Twist. Bisher: El Silbón = Tonleiter-Pfiff (`silbon…`), Kuchisake-onna = `schere` + `absatz`,
+  Baba Vanga (der Mann hinter dir) = `fluestern` + `stuhl_rueckt`, Baba Yaga = `eisenzaehne` + `hexenhaus` + `altern`,
+  La Llorona = `weinen`/`weinen_nah` + `nasse_schritte`. Neue Figur → neues eigenes Geräusch in `ton/geraeusche.py` bauen.
+- **Jeder Handlung im Bild ein passendes Geräusch**; in Grusel-Filmen so gewählt, dass es die Lage gruseliger macht.
+- **Der Name wird gruselig und einzigartig ausgesprochen:** `legenden/gruselstimme.py … --zeiten zeiten.json --name "Name=stil"`
+  (Stile: pfeifer, schnitt, seherin, hexe, wasser, riese, eis; neue Figur → eigener Stil). Nach dem Namen 0,5 s Pause (`pausen.py`). Danach nachhören: Der Name muss verständlich bleiben.
+- **Der Name steht groß und zitternd im Bild** (Legenden: `namen: ['…']` im Film; Block-Filme: Name als großes Schild).
+- Battles und lustige Geschichten: ebenfalls eigenes Geräusch je Name, dort passend zur Figur statt gruselig.
+- **Stimme IMMER ohne Echo und ohne Hall** (Besitzer, 24.12.2026: „ohne Echo, aber genau gleiche Tonlage“). Standard in
+  `gruselstimme.py`; `--echo`/`--raum` nicht benutzen.
+- **Pfiff von El Silbón:** halbes Tempo (zweimal „um 0,25 langsamer“), gleiche Tonhöhe, gleiche Lautstärke.
+- **Spricht der Satz von einem Geräusch („this sound…“), kommt genau dort eine kurze Sprechpause und das Geräusch voll
+  hörbar mit passendem Bild** – nicht erst nach dem Satz. Vorbild: Intro von 130.

@@ -57,6 +57,7 @@ RATE = 48000                      # Abtastrate (Hz)
 SPITZE_DB = -3.0                  # jedes Geräusch ist an seiner lautesten Stelle genau so laut
 SPITZE = 10 ** (SPITZE_DB / 20)
 MIN_DAUER, MAX_DAUER = 0.08, 2.5  # Länge der Einzelgeräusche (Sekunden)
+LANGE = {"silbon": 3.7, "silbon_fern": 3.7, "silbon_nah": 3.7}  # dürfen länger sein: der langsame Pfiff von El Silbón
 TEPPICH_MIN, TEPPICH_MAX = 0.1, 600.0  # erlaubte Länge der Teppiche (Sekunden)
 SCHLEIFE = 60.0                   # längere Teppiche: ein 60-s-Stück, nahtlos wiederholt
 STILLE_DB = -55.0                 # so weit unter der Spitze zählt das Ende als Stille (wird abgeschnitten)
@@ -131,16 +132,43 @@ NAMEN = {
     "muenzregen": "viele Münzen prasseln – ein heller Schauer aus Klimpern",
     "muenze_dreht": "große Münze dreht sich – singendes Metall, die Umdrehungen werden immer langsamer",
     "kasse": "alte Ladenkasse – „Ka-ching!“ mit Klingel und klimpernder Schublade",
+    "silbon": "El Silbón pfeift: sieben Töne aufwärts wie eine Tonleiter, der letzte kippt müde weg (Legende aus Venezuela)",
+    "silbon_fern": "derselbe Tonleiter-Pfiff weit weg über dem Feld – leise, dunkel, viel Hall",
+    "silbon_nah": "derselbe Tonleiter-Pfiff direkt am Ohr – trocken und voller Atem",
+    "knurren": "Hund knurrt tief und lange",
+    "winseln": "Hund winselt ängstlich",
+    "knochen": "trockene Knochen klappern im Sack",
+    "riegel": "schwerer Eisenriegel schiebt zu – „Schrrk-Klack!“",
+    "koerner": "viele kleine Kerne fallen auf die Straße",
+    "absatz": "zwei Absatz-Schritte auf nasser Straße – „Klack … Klack“",
+    "schrecken": "Schreck-Schlag: kurzer Sog, dann dunkler Schlag mit schiefem Klang",
+    "klopfen": "drei langsame Schläge an eine Holztür",
+    "hauch": "jemand atmet direkt hinter dir",
+    "weinen": "ferne Frau weint klagend – „Aaah … ah“ mit viel Hall",
+    "schere": "große Schere schnappt zweimal zu – „Schnipp … Schnapp“ (Kennklang Kuchisake-onna)",
+    "fluestern": "unverständliches Flüstern direkt am Ohr (Kennklang des Mannes hinter dir, Baba-Vanga-Folge)",
+    "stuhl_rueckt": "Holzstuhl rückt ein Stück über den Boden – „Rrrrrt!“",
+    "hexenhaus": "Riesen-Hühnerbein stampft, Krallen kratzen, das Haus ächzt (Kennklang Baba Yaga)",
+    "eisenzaehne": "eiserne Zähne schleifen aufeinander und schnappen zu (Kennklang Baba Yaga)",
+    "altern": "Zeit rast: Ticken wird immer schneller und endet in einem schiefen Glockenton",
+    "nasse_schritte": "drei nasse Schritte kommen näher – „Patsch … Patsch … Patsch“ (Kennklang La Llorona)",
+    "weinen_nah": "Frau schluchzt leise ganz nah – kurze, zitternde Atemzüge",
+    "kobold": "kleiner Kobold kichert heiser – „Hähä-hähähä“ (Kennklang Kallikantzaroi)",
+    "krallen": "viele kleine Krallen kratzen und trippeln an Holz (Kennklang Kallikantzaroi)",
+    "banshee": "Banshee schreit: langer, kippender Klageschrei mit weitem Hall (Kennklang Banshee)",
+    "kamm": "Finger streicht über Kammzinken – „Zrrrip“, silbern, einmal hoch, einmal runter (Kennklang Banshee)",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
     "schnee_teppich": "leiser Winter mit Schneeflocken-Funkeln (Teppich, beliebig lang)",
+    "grusel_teppich": "eigene Gruselmusik: tiefes Dröhnen, schiefe Streicher, einzelne verstimmte Spieluhr-Töne (Teppich, beliebig lang)",
+    "grillen_teppich": "warme Nacht mit Grillen (Teppich, beliebig lang)",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
 # Klänge mit festen Tönen: Varianten verstimmen sie höchstens um ±6 Cent (passt weiter zur Musik)
 MUSIKALISCH = frozenset({"pling", "muenze", "glitzer", "schimmer", "magie", "noten", "regenbogen", "tada",
-                         "schweben", "aufladen", "uhrschlag", "gong", "fehler", "pfiff", "pfiff_echo", "pfiff_leise"})
+                         "schweben", "aufladen", "uhrschlag", "gong", "fehler", "pfiff", "pfiff_echo", "pfiff_leise", "silbon", "silbon_fern", "silbon_nah"})
 
 __all__ = ["EINZEL", "MUSIKALISCH", "NAMEN", "RATE", "SPITZE_DB", "TEPPICHE", "erzeuge",
            "erzeuge_teppich", "lautheit", "schreibe_wav", "treffpunkt", "zeichne_bild"]
@@ -1888,6 +1916,378 @@ def _pfiff_luft(k):
     return luft * (_rampe(t / 0.02) * np.exp(-t / 0.2) * _aus(t, d - 0.12, 0.12))[:, None] + 0.12 * _stereo(rest)
 
 
+# ------------------------------------------------ Reihe „Legenden der Welt“ (24.12.2026): alles selbst erzeugt
+def _leiterpfiff(k, atem: float) -> np.ndarray:
+    # El Silbón: Die Sage erzählt, dass er wie eine Tonleiter pfeift (do re mi fa sol la si). Eigene Fassung: sieben kurze Töne
+    # aufwärts (D6-Dur), jeder rutscht weich in den nächsten, der letzte bleibt stehen, zittert und kippt einen Viertelton ab.
+    # Wunsch des Besitzers (24.12.2026): zweimal um 0,25 langsamer (halbes Tempo), gleiche Tonhöhe, gleiche Lautstärke.
+    z = k.zeit / 0.5
+    punkte, t0 = [], 0.0
+    for i, st in enumerate((0, 2, 4, 5, 7, 9, 11)):
+        f = 1174.7 * 2 ** (st / 12)
+        lang = (0.17 if i < 6 else 0.72) * z
+        punkte += [(t0 + 0.035, f), (t0 + lang - 0.02, f * (1.0 if i < 6 else 0.955))]
+        t0 += lang
+    t = _t(t0)
+    d = t[-1]
+    f = _gleiten(t, [(0.0, 1080.0)] + punkte) * k.ton
+    f = f * (1 + 0.008 * _rampe((t - 1.0 * z) / 0.3) * np.sin(2 * np.pi * 5.4 * t + k.rng.uniform(0, 6.28)))
+    stoss = np.ones(len(t))
+    for i in range(1, 7):
+        stoss -= 0.55 * np.exp(-((t - 0.17 * z * i) / 0.018) ** 2)
+    h = _rampe(t / 0.04) * _aus(t, d - 0.35, 0.35) * stoss
+    luft = _malen(k.rng, len(t) / RATE + 0.01, lambda tt, ff: _band(ff, 2100.0, 0.9) * _tp(ff, 5500.0), kanaele=1)[:len(t), 0]
+    return _pfeife(k.rng, f, h) + atem * luft * _rampe(t / 0.05) * _aus(t, d - 0.3, 0.3)
+
+
+@_rezept("silbon")
+def _silbon(k):
+    k.treff = 0.03
+    y = _hall(_leiterpfiff(k, 0.05), 1.0, 0.22, hell=0.35, samen=81)[:_n(3.9)]
+    return y * _aus(_t(4.0)[:len(y)], len(y) / RATE - 0.65, 0.65)[:, None]
+
+
+@_rezept("silbon_fern")
+def _silbon_fern(k):
+    x = _filter(_leiterpfiff(k, 0.01), ("tp", 1900.0), ("hp", 500.0))
+    k.treff = 0.06
+    y = 0.45 * _hall(_echo(x, 0.37, 0.42, 2, tp=1500.0), 1.8, 0.75, hell=0.2, samen=82)[:_n(3.9)]
+    return y * _aus(_t(4.0)[:len(y)], len(y) / RATE - 0.85, 0.85)[:, None]
+
+
+@_rezept("silbon_nah")
+def _silbon_nah(k):
+    k.treff = 0.03
+    return _pan(_leiterpfiff(k, 0.24), 0.55 * k.seite)
+
+
+@_rezept("knurren")
+def _knurren(k):
+    # Hund: 78-Hz-Ton, der 26-mal pro Sekunde flattert, offene Schnauze (500/1100 Hz), schwillt an und ab.
+    d = 1.7 * k.zeit
+    t = _t(d)
+    u = t / d
+    fl = 1 + 0.06 * np.sin(2 * np.pi * 26.0 * t) + 0.03 * _glatt(k.rng, len(t), 12.0, 1)[:, 0]
+    f0 = (74.0 + 16.0 * np.sin(np.pi * u)) * k.ton * fl
+    y = _norm(_harmonisch(f0, lambda r, fr: r ** -0.7 * (_band(fr, 480.0, 0.5) + 0.6 * _band(fr, 1100.0, 0.35)), grenze=3500.0))
+    y = y * (0.55 + 0.45 * np.sin(2 * np.pi * 26.0 * t)) + 0.12 * _norm(_filter(k.rng.standard_normal(len(t)), ("bp", 1300.0, 0.6), nachlauf=0.0)[:len(t)])
+    k.treff = 0.15
+    return _hall(_rund(y * _rampe(u / 0.25) * _aus(t, d - 0.5, 0.5), 1.8), 0.4, 0.1, hell=0.25, samen=83)
+
+
+@_rezept("winseln")
+def _winseln(k):
+    t = _t(1.0 * k.zeit)
+    d = t[-1]
+    f = _gleiten(t, [(0.0, 620.0), (0.18, 930.0), (0.42, 700.0), (0.5, 760.0), (0.68, 1010.0), (d, 640.0)]) * k.ton
+    h = _rampe(t / 0.05) * _aus(t, d - 0.2, 0.2) * (1 - 0.92 * np.exp(-((t - 0.47) / 0.035) ** 2))
+    y = _harmonisch(f, lambda r, fr: r ** -1.6 * (0.3 + _band(fr, 1500.0, 0.6)), grenze=5000.0)
+    k.treff = 0.05
+    return _hall(_norm(y) * h, 0.4, 0.12, hell=0.3, samen=84)
+
+
+@_rezept("knochen")
+def _knochen(k):
+    y = np.zeros((_n(1.0), 2))
+    for i in range(11):
+        f = k.rng.uniform(620.0, 1500.0) * k.ton
+        t = _t(0.12)
+        s = (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * 2.72 * f * t)) * np.exp(-t / 0.014) * _rampe(t / 0.0006)
+        _lege(y, s, min(0.8, i * 0.062 + k.rng.uniform(0, 0.035)), k.rng.uniform(-0.5, 0.5), k.rng.uniform(0.4, 1.0))
+    k.treff = 0.02
+    return _hall(y, 0.6, 0.16, hell=0.35, samen=85)
+
+
+@_rezept("riegel")
+def _riegel(k):
+    y = _malen(k.rng, 1.0, lambda tt, ff: np.where(tt < 0.32, _rampe(tt / 0.05) * (0.5 + 0.5 * np.sin(2 * np.pi * 31 * tt) ** 2), 0) * _band(ff, 1500.0 + 1500.0 * tt, 0.5), korrelation=0.6) * 0.35
+    t = _t(0.62)
+    s = sum(a * np.sin(2 * np.pi * f * k.ton * t) * np.exp(-t / q) for f, a, q in ((170.0, 1.0, 0.07), (412.0, 0.6, 0.06), (1130.0, 0.35, 0.09), (2210.0, 0.18, 0.05))) * _rampe(t / 0.001)
+    _lege(y, s, 0.34, 0.0, 1.5)
+    k.treff = 0.34
+    return _hall(y, 0.8, 0.2, hell=0.3, samen=86)
+
+
+@_rezept("koerner")
+def _koerner(k):
+    y = np.zeros((_n(1.1), 2))
+    for i in range(70):
+        t = _t(0.03)
+        f = k.rng.uniform(1700.0, 3900.0)
+        s = np.sin(2 * np.pi * f * t) * np.exp(-t / 0.004) * _rampe(t / 0.0004)
+        _lege(y, s, float(np.clip(abs(k.rng.normal(0.18, 0.24)), 0, 1.05)), k.rng.uniform(-0.7, 0.7), k.rng.uniform(0.2, 1.0))
+    k.treff = 0.12
+    return _hall(y, 0.35, 0.1, hell=0.4, samen=87)
+
+
+@_rezept("absatz")
+def _absatz(k):
+    y = np.zeros((_n(1.25), 2))
+    for t0, a in ((0.0, 1.0), (0.62 * k.zeit, 0.9)):
+        t = _t(0.2)
+        s = (np.sin(2 * np.pi * 980.0 * k.ton * t) * np.exp(-t / 0.012) + 0.7 * np.sin(2 * np.pi * 300.0 * t) * np.exp(-t / 0.03)) * _rampe(t / 0.0006)
+        s[:_n(0.006)] += 0.4 * _klick(k.rng, 1500.0, 6000.0)[0]*0
+        _lege(y, s, t0, 0.15 if t0 else -0.15, a)
+    k.treff = 0.0
+    return _hall(y, 1.3, 0.3, hell=0.4, samen=88)
+
+
+@_rezept("schrecken")
+def _schrecken(k):
+    # 0,35 s Sog aufwärts, dann ein dunkler Schlag (136 → 74 Hz, am Handy hörbar) mit schiefem Streicher-Haufen (kleine Sekunden).
+    y = _malen(k.rng, 2.4, lambda tt, ff: np.where(tt < 0.35, (tt / 0.35) ** 2.2, np.exp(-(tt - 0.35) / 0.12)) * _band(ff, 500.0 + 2600.0 * np.clip(tt / 0.35, 0, 1), 0.7) * _tp(ff, 6000.0), korrelation=0.3) * 0.5
+    t = _t(2.0)
+    s = 1.3 * np.sin(_phase(74.0 + 62.0 * np.exp(-t / 0.06))) * np.exp(-t / 0.5)
+    for f in (311.1, 329.6, 466.2, 493.9, 698.5):
+        s += 0.16 * _harmonisch(np.full(len(t), f * k.ton) * (1 + 0.004 * np.sin(2 * np.pi * 6 * t + f)), lambda r, fr: r ** -1.2, grenze=3500.0) * np.exp(-t / 0.55)
+    _lege(y, s * _rampe(t / 0.004) * _aus(t, 1.5, 0.5), 0.35, 0.0, 1.0)
+    k.treff = 0.35
+    return (_hall(_rund(y, 1.3), 1.2, 0.2, hell=0.3, samen=89))[:_n(2.5)] * _aus(_t(2.5), 1.9, 0.6)[:, None]
+
+
+@_rezept("klopfen")
+def _klopfen(k):
+    y = np.zeros((_n(1.7), 2))
+    for i in range(3):
+        t = _t(0.25)
+        s = (np.sin(2 * np.pi * 118.0 * k.ton * t) * np.exp(-t / 0.055) + 0.5 * np.sin(2 * np.pi * 263.0 * t) * np.exp(-t / 0.03) + 0.2 * np.sin(2 * np.pi * 610.0 * t) * np.exp(-t / 0.012)) * _rampe(t / 0.001)
+        _lege(y, s, 0.5 * i * k.zeit, 0.0, 0.85 + 0.08 * i)
+    k.treff = 0.0
+    return _hall(y, 1.0, 0.22, hell=0.2, samen=90)
+
+
+@_rezept("hauch")
+def _hauch_nah(k):
+    y = _malen(k.rng, 1.7, lambda tt, ff: (np.exp(-((tt - 0.4) / 0.2) ** 2) * _band(ff, 1500.0, 0.6) + 0.9 * np.exp(-((tt - 1.1) / 0.28) ** 2) * _band(ff, 800.0, 0.6)) * _tp(ff, 5000.0), korrelation=0.7)
+    k.treff = 0.3
+    return _balance(y, 0.5 * k.seite)
+
+
+@_rezept("weinen")
+def _weinen(k):
+    t = _t(1.9)
+    d = t[-1]
+    f = _gleiten(t, [(0.0, 420.0), (0.35, 640.0), (0.9, 590.0), (1.15, 470.0), (1.3, 560.0), (d, 380.0)]) * k.ton * (1 + 0.017 * np.sin(2 * np.pi * 5.6 * t))
+    y = _norm(_harmonisch(f, lambda r, fr: r ** -1.0 * (_band(fr, 780.0, 0.35) + 0.5 * _band(fr, 1250.0, 0.25) + 0.12 * _band(fr, 2900.0, 0.2)), grenze=5000.0))
+    luft = _norm(_filter(k.rng.standard_normal(len(t)), ("bp", 1400.0, 0.6), nachlauf=0.0)[:len(t)])
+    y = (y + 0.13 * luft) * _rampe(t / 0.22) * _aus(t, d - 0.6, 0.6) * (1 - 0.7 * np.exp(-((t - 1.18) / 0.05) ** 2))
+    k.treff = 0.2
+    return _hall(_filter(y, ("tp", 2600.0))[:len(t)], 1.6, 0.6, hell=0.25, samen=92)[:_n(2.5)] * _aus(_t(2.5), 1.8, 0.7)[:, None]
+
+
+# ------------------------------------------------ Kennklänge der Legenden (24.12.2026, Wunsch des Besitzers: „spezielle Soundeffekte … wie bei El Silbón das Pfeifen“)
+@_rezept("schere")
+def _schere(k):
+    # Zwei Klingen gleiten (Rauschen 2,5 → 6 kHz, 0,14 s) und treffen sich: heller Stahl-Klack mit schiefen Teiltönen.
+    y = np.zeros((_n(1.35), 2))
+    for i, t0 in enumerate((0.0, 0.55 * k.zeit)):
+        g = _malen(k.rng, 0.2, lambda tt, ff: _rampe(tt / 0.02) * (tt < 0.15) * (0.3 + tt / 0.15) * _band(ff, 2500.0 + 20000.0 * tt, 0.35) * _tp(ff, 7000.0), fenster=512, korrelation=0.7)
+        _lege(y, g, t0, 0.0, 0.3)
+        t = _t(0.5)
+        s = sum(a * np.sin(2 * np.pi * f * k.ton * (1 + 0.03 * i) * t + a) * np.exp(-t / q) for f, a, q in ((1730.0, 1.0, 0.05), (2870.0, 0.7, 0.08), (4310.0, 0.45, 0.06), (5630.0, 0.22, 0.03), (640.0, 0.4, 0.02))) * _rampe(t / 0.0008)
+        _lege(y, s, t0 + 0.15, 0.2 - 0.4 * i, 0.8 + 0.2 * i)
+    k.treff = 0.15
+    return _hall(y, 0.9, 0.18, hell=0.45, samen=101)
+
+
+@_rezept("fluestern")
+def _fluestern(k):
+    # Geflüsterte Silben ohne Sinn: Rauschen durch wandernde Vokal-Bänder (zwei Formanten je Silbe), dazwischen Zischlaute.
+    d = 1.8 * k.zeit
+    vok = [(720, 1250), (420, 2100), (520, 950), (380, 1900), (650, 1150), (450, 1700), (700, 1200)]
+    plan, p = [], 0.05
+    for i in range(7):
+        l = k.rng.uniform(0.13, 0.24) * k.zeit
+        plan.append((p, l, *vok[(i + int(k.rng.integers(7))) % 7], k.rng.random() < 0.55))
+        p += l + k.rng.uniform(0.015, 0.05)
+
+    def verlauf(tt, ff):
+        a = 0.0
+        for q, l, f1, f2, s in plan:
+            h = np.exp(-((tt - q - l * 0.55) / (l * 0.33)) ** 2)
+            a = a + h * (_band(ff, f1 * k.ton, 0.22) + 0.8 * _band(ff, f2 * k.ton, 0.2) + 0.14 * _band(ff, 3200.0, 0.4))
+            if s:
+                a = a + 0.4 * np.exp(-((tt - q) / 0.03) ** 2) * _band(ff, 5200.0, 0.25)
+        return a * _hp(ff, 260.0) * _tp(ff, 7000.0)
+    y = _malen(k.rng, min(2.2, p + 0.15), verlauf, korrelation=0.9)
+    k.treff = 0.1
+    return _hall(_balance(y, 0.6 * k.seite), 0.7, 0.12, hell=0.3, samen=102)
+
+
+@_rezept("stuhl_rueckt")
+def _stuhl_rueckt(k):
+    # Stuhlbein rattert über Dielen: Haftreib-Impulse 95 → 60 je Sekunde auf Holz-Resonanzen, am Ende steht er mit einem Tock.
+    d = 0.75 * k.zeit
+    n = _n(1.1)
+    t = _t(1.1)[:n]
+    impuls = np.zeros(n)
+    p = 0.01
+    while p < d:
+        impuls[int(p * RATE)] = _rampe(p / 0.06) * k.rng.uniform(0.6, 1.0)
+        p += 1.0 / ((95.0 - 35.0 * p / d) * k.rng.uniform(0.85, 1.18))
+    y = sum(g * _filter(impuls, ("bp", f * k.ton, q), ("tp", 3600.0), nachlauf=0.0)[:n] * RATE / f for f, q, g in ((240.0, 5.0, 0.8), (520.0, 7.0, 1.0), (980.0, 8.0, 0.7), (1900.0, 6.0, 0.35)))
+    y = _norm(y)
+    tock = _t(0.2)
+    _s = (np.sin(2 * np.pi * 210.0 * k.ton * tock) * np.exp(-tock / 0.035) + 0.5 * np.sin(2 * np.pi * 560.0 * tock) * np.exp(-tock / 0.015)) * _rampe(tock / 0.001)
+    aus = np.zeros((n, 2))
+    _lege(aus, y * _aus(t, 1.0, 0.1), 0.0, 0.0, 0.8)
+    _lege(aus, _s, d + 0.02, 0.0, 0.8)
+    k.treff = 0.05
+    return _hall(aus, 0.9, 0.2, hell=0.3, samen=103)
+
+
+@_rezept("hexenhaus")
+def _hexenhaus(k):
+    # Schwerer Tritt (150 → 78 Hz) mit Erde, 60 ms später drei Krallen, danach ächzt das Gebälk.
+    y = np.zeros((_n(1.9), 2))
+    t = _t(0.5)
+    s = _rund(np.sin(_phase(78.0 * k.ton + 85.0 * np.exp(-t / 0.035))) * np.exp(-t / 0.13) * _rampe(t / 0.003), 1.6)
+    _lege(y, s, 0.0, 0.0, 1.0)
+    _lege(y, _malen(k.rng, 0.4, lambda tt, ff: _rampe(tt / 0.004) * np.exp(-tt / 0.07) * _band(ff, 420.0, 0.8), korrelation=0.6), 0.0, 0.0, 0.3)
+    for i in range(3):
+        g = _malen(k.rng, 0.22, lambda tt, ff: _rampe(tt / 0.01) * np.exp(-tt / 0.06) * (0.5 + 0.5 * np.sin(2 * np.pi * 70 * tt)) * _band(ff, 2300.0 + 350.0 * i, 0.35), fenster=512, korrelation=0.4)
+        _lege(y, g, 0.07 + 0.055 * i, -0.4 + 0.4 * i, 0.26)
+    n = _n(1.1)
+    impuls = np.zeros(n)
+    p = 0.02
+    while p < 0.95:
+        impuls[int(p * RATE)] = np.sin(np.pi * p) * k.rng.uniform(0.6, 1.0)
+        p += 1.0 / ((15.0 + 24.0 * np.sin(np.pi * p)) * k.rng.uniform(0.8, 1.25))
+    h = sum(g * _filter(impuls, ("bp", f * k.ton, q), ("tp", 2500.0), nachlauf=0.0)[:n] * RATE / f for f, q, g in ((210.0, 9.0, 1.0), (470.0, 11.0, 0.8), (880.0, 9.0, 0.35)))
+    _lege(y, _norm(h) * _aus(_t(1.1)[:n], 0.95, 0.15), 0.42, 0.25, 0.4)
+    k.treff = 0.01
+    return _hall(y, 1.1, 0.2, hell=0.25, samen=104)
+
+
+@_rezept("eisenzaehne")
+def _eisenzaehne(k):
+    # Metall schleift auf Metall (flatternde, schiefe Teiltöne 1,1–4,6 kHz, 0,55 s), dann schnappt das Gebiss zu.
+    d = 0.6 * k.zeit
+    t = _t(d)
+    fl = 0.35 + 0.65 * np.abs(np.sin(2 * np.pi * (21.0 + 9.0 * t / d) * t)) ** 1.5
+    s = np.zeros(len(t))
+    for f, a in ((1130.0, 0.7), (1490.0, 0.8), (2210.0, 1.0), (3170.0, 0.6), (4570.0, 0.3)):
+        s += a * np.sin(_phase(f * k.ton * (1 + 0.05 * t / d) * (1 + 0.012 * _glatt(k.rng, len(t), 40.0, 1)[:, 0])))
+    s = _norm(s) * fl * _rampe(t / 0.08) * _aus(t, d - 0.05, 0.05)
+    y = np.zeros((_n(1.5), 2))
+    _lege(y, s, 0.0, 0.0, 0.32)
+    _lege(y, _malen(k.rng, d, lambda tt, ff: _rampe(tt / 0.08) * _band(ff, 3000.0, 0.4) * _tp(ff, 6500.0), korrelation=0.5), 0.0, 0.0, 0.12)
+    q = _t(0.55)
+    c = sum(a * np.sin(2 * np.pi * f * k.ton * q + a) * np.exp(-q / z) for f, a, z in ((390.0, 0.9, 0.05), (1210.0, 1.0, 0.09), (1990.0, 0.7, 0.11), (3140.0, 0.4, 0.07))) * _rampe(q / 0.0008)
+    _lege(y, c, d + 0.03, 0.0, 1.0)
+    k.treff = d + 0.03
+    return _hall(y, 1.0, 0.2, hell=0.4, samen=105)
+
+
+@_rezept("altern")
+def _altern(k):
+    # Uhr rast: 15 Ticks, Abstand 0,19 → 0,035 s, höher werdend; dann tiefe, schiefe Glocke (Tritonus).
+    y = np.zeros((_n(2.5), 2))
+    p, ab = 0.0, 0.19 * k.zeit
+    for i in range(15):
+        t = _t(0.07)
+        f = (1250.0 if i % 2 else 1650.0) * (1 + 0.02 * i) * k.ton
+        _lege(y, (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(2 * np.pi * 2.6 * f * t)) * np.exp(-t / 0.009) * _rampe(t / 0.0008), p, 0.3 if i % 2 else -0.3, 0.35 + 0.02 * i)
+        p += ab
+        ab *= 0.885
+    for f, a in ((220.0, 1.0), (311.1, 0.7)):
+        _lege(y, _glocke(f * k.ton, 1.2, [(1, 1.0, 0.6), (2.0, 0.5, 0.4), (2.76, 0.4, 0.25), (5.4, 0.12, 0.1)], anschlag=0.004), p + 0.02, 0.0, 0.55 * a)
+    k.treff = p + 0.02
+    return _hall(y, 1.3, 0.25, hell=0.3, samen=106)[:_n(2.5)] * _aus(_t(2.5), 2.0, 0.5)[:, None]
+
+
+@_rezept("nasse_schritte")
+def _nasse_schritte(k):
+    # Nackte, nasse Füße: dumpfer Tritt (170 → 95 Hz), heller Patsch, danach zwei Tropfen; jeder Schritt etwas lauter (kommt näher).
+    y = np.zeros((_n(2.3), 2))
+    for i in range(3):
+        t0 = 0.66 * i * k.zeit
+        t = _t(0.2)
+        _lege(y, np.sin(_phase(95.0 * k.ton + 75.0 * np.exp(-t / 0.02))) * np.exp(-t / 0.05) * _rampe(t / 0.002), t0, 0.0, 0.5 + 0.2 * i)
+        _lege(y, _malen(k.rng, 0.3, lambda tt, ff: _rampe(tt / 0.004) * np.exp(-tt / 0.045) * _band(ff, 1500.0 + 900.0 * np.exp(-tt / 0.03), 0.8) * _tp(ff, 6500.0), fenster=512, korrelation=0.5), t0 + 0.005, (-0.25, 0.25, 0.0)[i], 0.32 + 0.12 * i)
+        for _ in range(2):
+            _lege(y, _blubb(k.rng.uniform(900.0, 1700.0) * k.ton, k.rng.uniform(0.02, 0.04)), t0 + k.rng.uniform(0.2, 0.45), k.rng.uniform(-0.6, 0.6), 0.16)
+    k.treff = 0.01
+    return _hall(y, 1.0, 0.24, hell=0.35, samen=107)
+
+
+@_rezept("weinen_nah")
+def _weinen_nah(k):
+    # Leises Schluchzen: vier kurze Laute (520 → 380 Hz, zitternd), jeder mit einem ziehenden Atemzug davor.
+    y = np.zeros((_n(2.3), 2))
+    p = 0.0
+    for i, (l, f0) in enumerate(((0.3, 560.0), (0.22, 500.0), (0.2, 530.0), (0.6, 470.0))):
+        t = _t(l * k.zeit)
+        d = t[-1]
+        atem = _malen(k.rng, 0.16, lambda tt, ff: _rampe(tt / 0.12) * _band(ff, 1900.0, 0.5) * _tp(ff, 5000.0), korrelation=0.8)
+        _lege(y, atem, p, 0.1, 0.13)
+        f = _gleiten(t, [(0.0, f0 * 0.86), (0.25 * d, f0), (d, f0 * 0.72)]) * k.ton * (1 + 0.02 * np.sin(2 * np.pi * 7.0 * t))
+        s = _norm(_harmonisch(f, lambda r, fr: r ** -1.0 * (_band(fr, 700.0, 0.35) + 0.45 * _band(fr, 1300.0, 0.25) + 0.12 * _band(fr, 2800.0, 0.2)), grenze=5000.0))
+        s = s + 0.2 * _norm(_filter(k.rng.standard_normal(len(t)), ("bp", 1500.0, 0.6), nachlauf=0.0)[:len(t)])
+        _lege(y, s * _rampe(t / 0.05) * _aus(t, 0.55 * d, 0.45 * d), p + 0.15, 0.1, 0.8 if i < 3 else 1.0)
+        p += 0.15 + d + (0.05 if i < 2 else 0.12)
+    k.treff = 0.16
+    return _hall(y, 0.7, 0.16, hell=0.3, samen=108)
+
+
+@_rezept("kobold")
+def _kobold(k):
+    # Heiseres Kichern: sieben kurze Laute (430 → 330 Hz, je 0,1 s), Kehle schnarrt mit halber Frequenz, viel Luft.
+    y = np.zeros((_n(1.4), 2))
+    p = 0.0
+    for i in range(7):
+        t = _t(0.12 * k.zeit)
+        d = t[-1]
+        f0 = (470.0, 400.0, 480.0, 440.0, 410.0, 380.0, 330.0)[i] * k.ton
+        f = f0 * (1.08 - 0.25 * t / d) * (1 + 0.03 * _glatt(k.rng, len(t), 50.0, 1)[:, 0])
+        s = _norm(_harmonisch(f, lambda r, fr: r ** -0.6 * (_band(fr, 900.0, 0.3) + 0.7 * _band(fr, 2300.0, 0.22)), grenze=6000.0)) * (0.55 + 0.45 * np.sign(np.sin(np.pi * np.cumsum(f) / RATE)))
+        s = _filter(s, ("tp", 5000.0), nachlauf=0.0)[:len(t)] + 0.25 * _norm(_filter(k.rng.standard_normal(len(t)), ("bp", 2600.0, 0.6), ("tp", 6000.0), nachlauf=0.0)[:len(t)])
+        _lege(y, s * _rampe(t / 0.012) * _aus(t, 0.5 * d, 0.5 * d), p, -0.25 + 0.08 * i, (0.7, 1.0, 0.9, 1.0, 0.85, 0.7, 0.6)[i])
+        p += (0.17 if i != 1 else 0.3) * k.zeit
+    k.treff = 0.02
+    return _hall(y, 0.6, 0.14, hell=0.35, samen=111)
+
+
+@_rezept("krallen")
+def _krallen(k):
+    y = np.zeros((_n(1.6), 2))
+    for i in range(16):
+        t = _t(0.05)
+        f = k.rng.uniform(1500.0, 2900.0) * k.ton
+        _lege(y, (np.sin(2 * np.pi * f * t) + 0.8 * np.sin(2 * np.pi * 0.31 * f * t)) * np.exp(-t / 0.006) * _rampe(t / 0.0007), 0.055 * i * k.zeit + k.rng.uniform(0, 0.02), -0.6 + 0.075 * i, k.rng.uniform(0.25, 0.55))
+    for t0, l in ((0.92, 0.2), (1.18, 0.26)):
+        g = _malen(k.rng, l + 0.05, lambda tt, ff: _rampe(tt / 0.02) * _aus(tt, l - 0.05, 0.05) * (0.45 + 0.55 * np.sin(2 * np.pi * 58 * tt) ** 2) * (_band(ff, 2300.0 + 2500.0 * tt, 0.4) + 0.5 * _band(ff, 700.0, 0.3)) * _tp(ff, 6500.0), fenster=512, korrelation=0.6)
+        _lege(y, g, t0 * k.zeit, 0.2, 0.7)
+    k.treff = 0.01
+    return _hall(y, 0.6, 0.14, hell=0.35, samen=112)
+
+
+@_rezept("banshee")
+def _banshee(k):
+    # Klageschrei: 520 → 1180 Hz hinauf, zittert, kippt zweimal um eine Terz, fällt klagend ab; zweite Stimme eine kleine Sekunde daneben.
+    t = _t(2.0)
+    d = t[-1]
+    f = _gleiten(t, [(0.0, 520.0), (0.32, 1120.0), (0.75, 1180.0), (0.82, 940.0), (1.15, 1060.0), (1.24, 860.0), (d, 560.0)]) * k.ton * (1 + (0.012 + 0.02 * t / d) * np.sin(2 * np.pi * 6.3 * t)) * (1 + 0.006 * _glatt(k.rng, len(t), 30.0, 1)[:, 0])
+    form = lambda r, fr: r ** -0.8 * (_band(fr, 1150.0, 0.35) + 0.55 * _band(fr, 2700.0, 0.22) + 0.15 * _band(fr, 600.0, 0.4))
+    y = _norm(_harmonisch(f, form, grenze=6500.0)) + 0.35 * _norm(_harmonisch(f * 1.058, form, grenze=6500.0)) + 0.16 * _norm(_filter(k.rng.standard_normal(len(t)), ("bp", 2500.0, 0.6), ("tp", 6000.0), nachlauf=0.0)[:len(t)])
+    y = _rund(_norm(y) * _rampe(t / 0.16) * _aus(t, d - 0.7, 0.7), 1.4)
+    k.treff = 0.15
+    return _hall(_filter(y, ("tp", 4800.0))[:len(t)], 1.9, 0.45, hell=0.35, samen=113)[:_n(2.5)] * _aus(_t(2.5), 1.8, 0.7)[:, None]
+
+
+@_rezept("kamm")
+def _kamm(k):
+    y = np.zeros((_n(1.5), 2))
+    for lauf, t0 in ((1, 0.0), (-1, 0.62 * k.zeit)):
+        for i in range(17):
+            q = i if lauf > 0 else 16 - i
+            t = _t(0.3)
+            f = 880.0 * 2 ** (q / 12) * k.ton * k.rng.uniform(0.995, 1.005)
+            _lege(y, (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t / 0.02)) * np.exp(-t / 0.07) * _rampe(t / 0.001), t0 + 0.021 * i, -0.5 + q / 16, 0.5 + 0.03 * i)
+    k.treff = 0.01
+    return _hall(y, 1.3, 0.3, hell=0.45, samen=114)
+
+
 @_rezept("herzschlag")
 def _herzschlag(k):
     # Zwei Herzschläge „bu-bumm … bu-bumm“: weiche Sinus-Stöße 128 → 80 Hz mit dumpfem Klopfen, 0,62 s auseinander.
@@ -2128,6 +2528,53 @@ def _schnee_teppich(k, n):
     return _pegel(hauch, -40.0) + _pegel(luft, -33.0) + 0.1 * _hall_kreis(funkeln, 2.5, 0.5, hell=0.6, samen=41)
 
 
+@_teppich("grusel_teppich")
+def _grusel_teppich(k, n):
+    # Eigene Gruselmusik (24.12.2026, Reihe „Legenden der Welt“): tiefes D mit schiefer Schwebung, darüber leise Streicher in
+    # kleinen Sekunden (D4/Es4, As4/A4), die nacheinander an- und abschwellen; alle ~3,5 s ein verstimmter Spieluhr-Ton aus
+    # einer Moll-/Tritonus-Reihe (nie zweimal gleich, keine Melodie) und selten ein dumpfer Herzschlag. Dunkel, langsam, leer.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    bass = np.zeros((n, 2))
+    for hz, a in ((55.2, 0.16), (73.4, 0.9), (77.9, 0.4), (110.0, 0.55), (146.8, 0.4), (155.6, 0.2)):
+        for cent, pos in ((-9, -0.4), (9, 0.4)):
+            f = _kreis_hz(hz * 2 ** (cent / 1200), n)
+            bass += _pan(a * (np.sin(2 * np.pi * f * t + rng.uniform(0, 6.28)) + 0.35 * np.sin(4 * np.pi * f * t + rng.uniform(0, 6.28)) + 0.15 * np.sin(6 * np.pi * f * t)), pos)
+    bass *= 0.7 + 0.3 * np.tanh(_glatt(rng, n, 0.09, 1))
+    streicher = np.zeros((n, 2))
+    for hz, pos in ((293.7, -0.6), (311.1, 0.6), (415.3, -0.3), (440.0, 0.3), (622.3, 0.0)):
+        laut = np.clip(_glatt(rng, n, 0.11, 1)[:, 0], 0, 2) ** 1.3
+        for r, a in ((1, 1.0), (2, 0.4), (3, 0.22), (4, 0.1)):
+            f = _kreis_hz(hz * r, n)
+            streicher += _pan(a * laut * np.sin(2 * np.pi * f * t + 0.05 * r * np.sin(2 * np.pi * _kreis_hz(4.6, n) * t) + rng.uniform(0, 6.28)), pos)
+    uhr = np.zeros((n, 2))
+    reihe = [587.3, 622.3, 698.5, 830.6, 880.0, 932.3, 1174.7]
+    i, zuletzt = int(rng.uniform(0.6, 1.6) * RATE), -1
+    while i < n - RATE:
+        w = int(rng.integers(len(reihe)))
+        w = (w + 1) % len(reihe) if w == zuletzt else w
+        zuletzt = w
+        g = _glocke(reihe[w] * 2 ** (rng.uniform(-22, 22) / 1200), 2.2, [(1, 1.0, 0.8), (2.76, 0.25, 0.25), (5.4, 0.07, 0.08)], anschlag=0.003)
+        _lege_kreis(uhr, g, i, rng.uniform(-0.6, 0.6), rng.uniform(0.5, 1.0))
+        i += int(rng.uniform(2.4, 4.6) * RATE)
+    luft = _kreis_rauschen(rng, n, lambda f: _band(f, 260.0, 0.8))
+    luft *= 0.5 + 0.5 * np.tanh(_glatt(rng, n, 0.1, 2))
+    return 0.16 * bass + _hall_kreis(0.05 * streicher + 0.12 * uhr, 3.0, 0.7, hell=0.25, samen=93) + 0.05 * luft
+
+
+@_teppich("grillen_teppich")
+def _grillen_teppich(k, n):
+    rng = k.rng
+    t = np.arange(n) / RATE
+    y = np.zeros((n, 2))
+    for hz, takt, pos, a in ((3900.0, 2.1, -0.7, 0.8), (4300.0, 1.6, 0.6, 1.0), (4650.0, 2.7, 0.1, 0.5)):
+        f, q, z = _kreis_hz(hz, n), _kreis_hz(takt, n), _kreis_hz(38.0, n)
+        an = _rampe(np.clip((np.sin(2 * np.pi * q * t + rng.uniform(0, 6.28)) - 0.1) / 0.3, 0, 1))
+        y += _pan(a * np.sin(2 * np.pi * f * t) * an * (0.5 + 0.5 * np.sin(2 * np.pi * z * t)) ** 2 * (0.7 + 0.3 * np.tanh(_glatt(rng, n, 0.15, 1)[:, 0])), pos)
+    luft = _kreis_rauschen(rng, n, lambda f: _band(f, 300.0, 0.9))
+    return 0.35 * y + 0.25 * luft
+
+
 # --------------------------------------------------------------------------- öffentliche Schnittstelle
 def _variante(variante) -> int:
     try:
@@ -2146,7 +2593,7 @@ def _pruefe(name: str, teppich: bool) -> None:
         raise ValueError(f"„{name}“ ist ein Teppich – dafür erzeuge_teppich(name, dauer) benutzen.")
 
 
-def _fertig(x: np.ndarray) -> np.ndarray:
+def _fertig(x: np.ndarray, laengstens: float = MAX_DAUER) -> np.ndarray:
     """Letzter Schliff jedes Einzelgeräuschs: Stereo, kein Gleichanteil/Unterschall (Hochpass 22 Hz), Stille am
     Ende weg, Länge 0,08–2,5 s, weiche Ränder (2 ms an, 20 ms aus – bei Kürzung 0,25 s), Spitze -3 dBFS."""
     x = _filter(_stereo(np.asarray(x, dtype=float)), ("hp", 22.0), nachlauf=0.1)
@@ -2156,8 +2603,8 @@ def _fertig(x: np.ndarray) -> np.ndarray:
         raise RuntimeError("Geräusch ist leer oder ungültig")
     laut = int(np.flatnonzero(betrag > spitze * 10 ** (STILLE_DB / 20))[-1])
     ende = laut + int(0.01 * RATE)
-    ausblende = 0.25 if ende > _n(MAX_DAUER) else 0.02
-    ende = min(max(ende, _n(MIN_DAUER)), _n(MAX_DAUER))
+    ausblende = 0.25 if ende > _n(laengstens) else 0.02
+    ende = min(max(ende, _n(MIN_DAUER)), _n(laengstens))
     if len(x) < ende:
         x = np.vstack([x, np.zeros((ende - len(x), 2))])
     x = x[:ende].copy()
@@ -2170,7 +2617,7 @@ def _fertig(x: np.ndarray) -> np.ndarray:
 @functools.lru_cache(maxsize=96)
 def _einzel(name: str, variante: int):
     k = _kontext(name, variante)
-    x = _fertig(_REZEPTE[name](k))
+    x = _fertig(_REZEPTE[name](k), LANGE.get(name, MAX_DAUER))
     x.setflags(write=False)
     return x, float(min(max(k.treff, 0.0), len(x) / RATE))
 
