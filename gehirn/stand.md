@@ -12,7 +12,7 @@
   etwas Passendes (Prüfung: `studio/bewegung.py`), echter Plot-Twist, spannender und gruseliger, kleine Memes.
 - **Jedes Video höchstens 1 Minute** (seit 24.12.2026); längere Geschichten in Parts (`studio/teilen.py`, `studio/raus_parts.py`,
   FORMAT.md 3a). Sätze für den Schnitt: 126-1 nach 31, 69 (Part 1–3) · 127 nach 27, 64 · 128 nach 32, 63 · 124 nach 38, 73 ·
-  125 nach 22, 57, 87 · 126-2 nach 34, 55 (Part 4–6, `teilen.py 126 2 126-spoon-2 34,55 4`). · 119 und 121 noch aussuchen.
+  125 nach 22, 57, 87 · 126-2 nach 34, 55 (Part 4–6, `teilen.py 126 2 126-spoon-2 34,55 4`). · 119 nach 33, 68 · 121 nach 29, 64, 84 (4 Parts).
 - **Anime-Kampf OHNE Credits** (Wunsch 24.12.2026): eigener Rechner malt und bewegt, siehe `studio/anime/werkzeug/LIES-MICH.md`;
   Kampf 06 „Kuro gegen Shishi“ = 31 Bilder, 23 Clips (`kampf06.py`). Keine Higgsfield-Credits ausgeben.
 - Kurz, einfach, ohne Fachbegriffe reden (Deutsch); nur bei Geld, Rechten oder Geschmack fragen. Jedes fertige Video
