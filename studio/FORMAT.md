@@ -521,20 +521,17 @@ Jedes neue Video kommt in den einen Ordner (Link bleibt gleich) **und in seinen 
 Grusel-Legenden · Götterstorys · Battles · Lebenstipps · Anime-Kämpfe. Zuordnung: `studio/ordner/kategorien.json`; jede neue
 Geschichten-Nummer sofort dort eintragen.
 
-## Kennklänge und Namen (Wunsch des Besitzers, 24.12.2026) – Pflicht für JEDES Video
+## Geräusche und Namen (Wunsch des Besitzers, neu seit 24.12.2026 abends) – Pflicht für JEDES Video
 
-„füge zu jedem Video, egal was, spezielle Soundeffekte, die auch dazu passen … so wie bei El Silbón das Pfeifen“ und „Betone auch
-die verschiedenen Figuren von den Namen her sehr speziell und einzigartig. Und in einem gruseligen Ton.“
+„in Zukunft diese Nebengeräusche vermeiden von den anderen Kreaturen. Einfach ganz normal die Story so weiter erzählen.“ Das
+ersetzt die frühere Regel „jede Figur hat ihr eigenes Geräusch“.
 
-- **Jede Figur hat ihr eigenes Geräusch**, das nur zu ihr gehört und aus ihrer Geschichte kommt. Es klingt im ersten Bild, jedes
-  Mal beim Namen und beim Schluss-Twist. Bisher: El Silbón = Tonleiter-Pfiff (`silbon…`), Kuchisake-onna = `schere` + `absatz`,
-  Baba Vanga (der Mann hinter dir) = `fluestern` + `stuhl_rueckt`, Baba Yaga = `eisenzaehne` + `hexenhaus` + `altern`,
-  La Llorona = `weinen`/`weinen_nah` + `nasse_schritte`. Neue Figur → neues eigenes Geräusch in `ton/geraeusche.py` bauen.
-- **Jeder Handlung im Bild ein passendes Geräusch**; in Grusel-Filmen so gewählt, dass es die Lage gruseliger macht.
-- **Der Name wird gruselig und einzigartig ausgesprochen:** `legenden/gruselstimme.py … --zeiten zeiten.json --name "Name=stil"`
-  (Stile: pfeifer, schnitt, seherin, hexe, wasser, riese, eis; neue Figur → eigener Stil). Nach dem Namen 0,5 s Pause (`pausen.py`). Danach nachhören: Der Name muss verständlich bleiben.
+- **Keine Laute von Wesen:** kein Schreien, Kichern, Knurren, Flüstern, Weinen, Schnurren, keine Krallen, kein Kennklang beim
+  Namen. `ton/mischen.py` (`KREATUREN`) lässt sie automatisch weg, auch wenn sie im Plan stehen.
+- **Die Stimme erzählt ganz normal weiter:** Namen werden nicht verzerrt (`gruselstimme.py` OHNE `--name`).
+- **Bleibt:** Gruselstimme, eigene Gruselmusik (Legenden) und normale Geräusche zur Handlung (Tür, Wind, Schritte, Uhr, Schläge,
+  Schreckmoment). El Silbóns Pfiff gehört nur in seinen eigenen Film (130).
 - **Der Name steht groß und zitternd im Bild** (Legenden: `namen: ['…']` im Film; Block-Filme: Name als großes Schild).
-- Battles und lustige Geschichten: ebenfalls eigenes Geräusch je Name, dort passend zur Figur statt gruselig.
 - **Stimme IMMER ohne Echo und ohne Hall** (Besitzer, 24.12.2026: „ohne Echo, aber genau gleiche Tonlage“). Standard in
   `gruselstimme.py`; `--echo`/`--raum` nicht benutzen.
 - **Pfiff von El Silbón:** halbes Tempo (zweimal „um 0,25 langsamer“), gleiche Tonhöhe, gleiche Lautstärke.

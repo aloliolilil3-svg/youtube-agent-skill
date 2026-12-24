@@ -116,6 +116,12 @@ class Spuren:
 
 
 # --------------------------------------------------------------------------- Plan lesen
+# Wunsch des Besitzers, 24.12.2026: „in Zukunft diese Nebengeräusche vermeiden von den anderen Kreaturen. Einfach ganz normal
+# die Story so weiter erzählen.“ Stimmen und Laute von Wesen kommen deshalb in KEINEN Film mehr, auch wenn sie im Plan stehen.
+KREATUREN = frozenset(("affe", "banshee", "bellen", "bruellen", "eisenzaehne", "fluestern", "gackern", "hauch", "hexenhaus", "kichern", "knurren", "kobold", "krallen",
+                       "nasse_schritte", "riesenkatze", "riesenschnurren", "schnauben", "schnurren", "weinen", "weinen_nah", "winseln"))
+
+
 def lade_plan(pfad) -> dict:
     """Ton-Plan von studio/anim/toene.cjs lesen und prüfen: {"version", "dauer", "cues", "teppiche",
     "musik_vorschlag"}. Unbekannte Geräusche oder kaputte Zeiten → PlanFehler (deutsche Meldung)."""
@@ -127,6 +133,7 @@ def lade_plan(pfad) -> dict:
     except (OSError, ValueError) as e:
         raise PlanFehler(f"Ton-Plan {pfad} ist kein gültiges JSON ({e}).") from None
     pruefe_plan(plan, pfad)
+    plan["cues"] = [c for c in plan["cues"] if c["geraeusch"] not in KREATUREN]
     return plan
 
 
