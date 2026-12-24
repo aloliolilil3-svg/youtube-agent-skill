@@ -1181,7 +1181,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
     Wolken-Backstube (Götterhimmel-Variante), 🆕 Schneebäckerin (Riesen-Gott), 🆕 Portal-Ring, 🆕 Schnee nach oben (S).
     Mittel bis groß.
 
-- [ ] **92 · My Best Friend Is a Fish. Tomorrow He Leaves…** – Wendung (gefühlvoll) · Tier + Verwandlung · chinesisch
+- [x] (= 117) **92 · My Best Friend Is a Fish. Tomorrow He Leaves…** – Wendung (gefühlvoll) · Tier + Verwandlung · chinesisch
   (Drachentor) · Frühling ideal, geht immer · erst nach dem Drachen-Körper (73, 89)
   - **Hook (Satz 1, EN):** „My best friend is a fish.“ (6 Wörter), danach „Tomorrow, he wants to leave me – to bring
     back the rain.“ – Bild: Leo kniet auf der Brücke über dem Fluss im Park und streut Fischfutter; der kleinste

@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 67 · Requisit: 295 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 134 · Motiv: 25 · Körper: 68 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 70 · Übergang: 5
+Stand: Ort: 68 · Requisit: 298 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 135 · Motiv: 25 · Körper: 69 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 73 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -350,6 +350,41 @@ Art: **außen** · Standardlicht: `nacht` · Aliase: `dach`, `rooftop`, `dachter
 | Fläche | Beschreibung |
 |---|---|
 | `schild` | Blechschild an der Dachtür (0.6 × 0.3 m), ohne Text „DACH“ |
+
+### `drachenfluss`
+
+Fluss durch eine kleine Stadt, hinten eine Felswand (oben y 10, z −12; davor gehört die Requisite wasserfall bei [0,−0.5,−10.4], darauf das drachentor bei [0,10,−12.4]). Holzsteg links vorn bis x 0.4 (z 2.2–4.4, y 0), Wasser rechts davon. wasser 0 = ausgetrocknet mit Pfütze bei [0.9,−1.6,6.4]; gruen 0 = verdorrtes Gras.
+
+Art: **außen** · Standardlicht: `duerretag` · Aliase: `dragon_river` · Kamera bleibt im Raum: x -14…14, y -1…24, z -10…32
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wasser` | Zahl (≥ 0, ≤ 1) | `1` | Wasserstand |
+| `gruen` | Zahl (≥ 0, ≤ 1) | `0` | Gras und Bäume: 0 dürr, 1 grün |
+| `bruecke` | true/false | `false` | rote Bogenbrücke hinten (z −4.5, Lauffläche y 0.9) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `im_wasser` | `[1.6,-0.5,4]` | 0° | schweben | 0 | im Fluss |
+| `klippe` | `[4.6,10,-11.6]` | -15° | stehen | – | oben auf der Klippe |
+| `steg` | `[-0.5,0,3.4]` | 0° | stehen | – | auf dem Steg |
+| `steg_links` | `[-2,0,3.2]` | 0° | stehen | – | Steg links |
+| `ufer_links` | `[-5.5,0,1]` | 25° | stehen | – | linkes Ufer |
+| `ufer_rechts` | `[5.5,0,1]` | -25° | stehen | – | rechtes Ufer |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Fluss mit Felswand |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `drachenpalast`
 
@@ -3085,6 +3120,19 @@ Riesige Wand aus Dornenranken mit wütenden Rosen, Blick +Z, Mitte = Ursprung. �
 | `farbe` | Farbe | `#c81f3f` | Rosen |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
 
+### `drachentor`
+
+Das lebendige Drachentor (9 m breit, 9 m hoch, Blick +Z): rote Säulen, zwei türkise Dächer, zwei große Türflügel mit Goldknöpfen, auf dem Balken zwei goldene Augen. art auge: oeffnen schlägt die Augen auf; art tor: Augen offen, oeffnen öffnet die Türen und goldenes Licht strahlt heraus. redet = die Türflügel klappern wie ein Mund. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `dragon_gate`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `auge` \\| `tor` | `tor` | was „oeffnen“ bewegt |
+| `wach` | true/false | `true` | Augen offen |
+| `redet` | true/false | `false` | Türen klappern beim Reden |
+| `stimmung` | `streng` \\| `staunen` \\| `sanft` | `streng` | Augenausdruck |
+| `blick` | Zahl (≥ -1, ≤ 1) | `-0.4` | Pupillen: -1 unten, 1 oben |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `drei_taeler`
 
 Breiter Bergrücken (26 × 11 m) mit Schnee. oeffnen = drei Hammerschläge: nacheinander brechen drei eckige Täler hinein, das letzte am tiefsten. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `three_valleys`
@@ -3567,6 +3615,20 @@ Kurzes, helles Schwert der Götter mit kleinem Sichelhaken und Goldgriff (Perseu
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `glut` | Zahl (≥ 0, ≤ 2) | `0.25` | Leuchten |
+
+### `himmelsdrache`
+
+Riesiger freundlicher Himmelsdrache aus Würfeln (Kopf 3 m, Körper schlängelt sich nach hinten oben, Blick +Z): große runde Augen, Barteln, Hörnchen, weißer Bauch. oeffnen = Maul auf. Pip nach der Verwandlung (orange-gold) oder Miss Long früher (türkis). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sky_dragon`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff9a2e` | Schuppen |
+| `farbe2` | Farbe | `#fff6e8` | Bauch und Flecken |
+| `horn` | Farbe | `#4fd6c0` | Hörnchen und Mähne |
+| `glieder` | Zahl (≥ 8, ≤ 60) | `48` | Anzahl Körperwürfel |
+| `stimmung` | `froh` \\| `traurig` \\| `staunen` | `froh` | Gesicht |
+| `weite` | Zahl (≥ 0.3, ≤ 3) | `1` | Breite der Schlaufen |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Maul |
 
 ### `himmelsriss`
 
@@ -5226,6 +5288,16 @@ Goldenes Boot der Sonne (9 m, Bug nach +Z): niedriger Bug (Gesichter bleiben fre
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 gerade, 1 gestrandet und schief |
+
+### `sonnenblumen`
+
+Reihe großer Würfel-Sonnenblumen im Holzkasten: offen 0 = welk, braun, Kopf hängt; oeffnen richtet sie auf, sie werden grün und gelb. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sunflowers`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | Zahl (≥ 1, ≤ 12) | `5` | Blumen |
+| `breite` | Zahl (≥ 0.5, ≤ 8) | `2.4` | Breite (m) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 welk, 1 blüht |
 
 ### `sonnenruder`
 
@@ -9409,6 +9481,18 @@ Klötzchen-Hund mit Schlappohren, Schnauze, Halsband und Wedelschwanz (wedelt me
 | `halsbandfarbe` | Farbe | `rot` | Halsband |
 | `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
 
+### Körper `karpfen`
+
+Würfel-Karpfen mit großem Gesicht vorn, weißem Bauch, Barteln, Flossen als Arme und wedelndem Schwanz (1 m hoch bei Größe 1). stark = Muskelflossen (Angeber Brutus). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.15, ≤ 6) | `1` | Skalierung |
+| `stark` | true/false | `false` | Muskelflossen |
+| `augenfarbe` | Farbe | `#241510` | Augen und Mund |
+| `farbe` | Farbe | `#ff8a2a` | Schuppen |
+| `farbe2` | Farbe | `#fff6e8` | Bauch und Flecken |
+
 ### Körper `katze`
 
 Klötzchen-Katze mit Spitzohren, Schnurrhaaren und langem Schwanz. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -9790,6 +9874,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `heiligenschein` | kopf | Leuchtender goldener Heiligenschein über dem Kopf („Ich war’s nicht!“). |
 | `heldenbund` | kopf | Goldenes Diadem mit Stern und Federbusch (junge Himmelshelden). |
 | `helm` | kopf | Fahrradhelm mit Lüftungsschlitzen und Schirm (Farbe: extra_farbe). |
+| `hoernchen` | kopf | Zwei kleine leuchtende Drachenhörnchen auf dem Kopf (Farbe: extra_farbe). |
 | `hohlaugen` | gesicht | Tiefe schwarze Augenhöhlen mit winzigem Lichtpunkt (unheimlich). |
 | `hohlaugen_sanft` | gesicht | Große schwarze Augen mit warmem, großem Lichtpunkt (dieselbe Figur, aber gütig). |
 | `hut` | kopf | Zylinderhut (Zauberer, feiner Herr). |
@@ -9955,6 +10040,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `abendrot_hell` | Sonnenuntergang mit hellem Vordergrund: orange-rosa Himmel, warme Kante, aber Haut und Kleidung bleiben natürlich. | `bright_sunset` |
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
+| `drachenregen` | Erster Regen: kühles, helles Blaugrün, alles frisch und satt. | – |
+| `duerretag` | Dürre: heißer heller Tag, blassgelber Himmel, trockenes Licht. | – |
 | `erinnerung` | Rückblick wie eine Erinnerung: warmes, weiches Licht, verblasste Farben, goldener Schimmer und starke Vignette – man sieht sofort, dass das früher war (am schönsten mit dem Übergang „weissblende“). | `rueckblick`, `flashback` |
 | `ewigkeit` | Am Ende des Himmels: zartes Gold und Lavendel, überall sanftes Licht (große Hand, fünf Säulen). | – |
 | `flickdunkel` | Werkstatt, Licht aus: blaues Fensterlicht, noch gut lesbar. | – |
@@ -10014,6 +10101,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
 | `tempelglut` | Im Tempel der Athena: warmes Feuerlicht von unten, dunkelblaue Tiefe. | – |
 | `titanensturm` | Schlacht der Titanen: dunkelroter Himmel, glühender Horizont, hartes warmes Licht von der Seite. | – |
+| `tornacht` | Die Nacht des Drachentors: tiefes Türkisblau, warmes Gold von oben, Gesichter hell. | – |
 | `totenlicht` | Amt der Toten: violett-grünes Dunkel mit warmen Laternen; Figuren bleiben gut zu sehen. | – |
 | `unterwasser` | Unter dem Meer: türkisblauer Nebel, Licht von oben, Gold und Korallen leuchten. | – |
 | `vollmondnacht` | Helle Vollmondnacht ohne Mondscheibe am Himmel: tiefblau mit vielen Sternen, aber Gesichter (auch dunkle Haut) und Farben bleiben klar – für Mondfiguren und alle Nacht-Szenen mit viel Handlung. | `mondhell`, `full_moon_night` |

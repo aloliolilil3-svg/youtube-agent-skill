@@ -77,3 +77,4 @@ Erfahrungen, Fallen und ihre Lösungen. Neueste unten.
 - 2026-12-24: Der schnelle Zoom „schnell_ran“ blieb nach 0,3 s stehen – jetzt fährt er langsam weiter. Dunkle, flächige Bilder brauchen eine echte Kamerafahrt oder eine Handlung, „leicht_ran“ allein reicht dort nicht. Vor dem Rechnen Sätze ohne Handlung suchen.
 - 2026-12-24: Sturm und Wirbel sind Bewegung, kein Schnitt: bewegung.py zählt nur eine einzelne Spitze als Schnitt (24.12., Film 077).
 - 2026-12-24: Helle Hausfenster überstrahlen nachts Gesichter und Schrift: für Vorstadt-Nächte das Licht vorstadtnacht nehmen (Fenster sanft, wenig Bloom).
+- 2026-12-24: Bewährt (117): Wendung über einen Namen verstecken (Miss Long = chinesisch Drache) und den Hinweis zweimal lustig zeigen (nasse Schuhe). Steg-Pfosten und Kästen vorn nie höher als die Füße, sonst verdecken sie im schmalen Bild die Gesichter.
