@@ -13,7 +13,7 @@
 
 - Teil 1: Drei Gesichter, sechs Arme; auf dem Fest wirft die Tochter ihre Blumen einem alten Mann zu – es ist der Donnerkönig. Krieg gegen den Himmel.
 - Teil 2: Zehntausend Riesen laufen vor einem Mann weg, der nur Ameisen schützen wollte; er versteckt sich winzig in einer Blume, stiehlt die Sonne, im Dunkeln wächst sein Schatten aus Zorn.
-- Teil 3: Goldenes Gefängnis aus eigenen Ketten, die Enkelin, „Ask me what you never asked“, er nimmt den Schatten mit nach Hause, die Statue ist nicht wütend – sie sagt Entschuldigung.
+- Teil 3: Goldenes Gefängnis aus eigenen Ketten, die Enkelin, „Ask me what you never asked“, er nimmt den Schatten mit nach Hause, die Statue ist nicht wütend – sie sagt Entschuldigung. **Geschickt am 24.12.2026 – Serie fertig.**
 
 ## Texte und Stand
 

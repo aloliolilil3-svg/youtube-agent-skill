@@ -73,3 +73,4 @@ Erfahrungen, Fallen und ihre Lösungen. Neueste unten.
 - 2026-12-23: Effekt wuerfel_zerfall: das Ding mit objekt= angeben, dann verschwindet es von selbst. Mit an= oder pos= entsteht nur eine Würfelwolke, und das Ding bleibt stehen (bei Kratos 1 an der Säule bemerkt und neu gerechnet).
 - 2026-12-24: Hinweis zu Hintergrund-Aufträgen: Wartezeit zählt zum 2-Stunden-Limit. Lange Aufnahmen einzeln starten, wenn die vorige fertig ist, nicht alle auf einmal in die Warteschlange stellen.
 - 2026-12-24: Reden Gegenstände mit großem Gesicht, liegt das Untertitel-Wort bei 58 % genau auf Augen oder Mund: in der Geschichte untertitel_hoehe 0.74 setzen und Schilder aus der Zone 70–78 % heraushalten.
+- 2026-12-24: Vor dem Rechnen auch den Ton-Plan prüfen (node studio/anim/toene.cjs): Ein erfundener Geräuschname fällt sonst erst nach dem fertigen Bild beim Schnitt auf.
