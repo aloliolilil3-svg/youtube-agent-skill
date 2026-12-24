@@ -17,16 +17,16 @@
 
 ## Fertig
 - **Geschickt:** 008–011 (Deutsch), 012, 013 Teil 1–3, 040, 076, 077, 081 Teil 1 + 2, 085, 093 Teil 1–6, 094 Teil 1–3,
-  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 110 Teil 1 + 2, 111, 112, 113 Teil 1 + 2, 114, 115 Teil 1 + 2, 116, 118 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
+  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 110 Teil 1 + 2, 111, 112, 113 Teil 1 + 2, 114, 115 Teil 1 + 2, 116, 118, 122 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
 - **Maschine:** Animation `studio/anim/`, Geräusche `studio/ton/`, englische Gefühls-Stimme (Chatterbox, „Hörprobe 1“)
   mit gemessenen Wortzeiten, Schnitt mit Teil-Karte, Prüfung für Bewegung und Anfang.
 - Tageslauf auf Englisch, Warteschlange, Serien- und Figuren-Datenbank, Freitagsbericht, 72-Stunden-Suche, Marke.
 
 ## In Arbeit (Reihenfolge)
-1. **Video-Ordner** (`studio/ordner/LIESMICH.md`): alle Videos ab Monkey King 3 liegen in drei privaten Seiten; jedes neue dazu.
+1. **Video-Ordner** (`studio/ordner/LIESMICH.md`): EIN Ordner mit allen Videos, der Link bleibt immer gleich; jedes neue Video sofort hinein.
 2. **Texte:** nur noch Titel, kleiner Text, Hashtags – ohne Überschrift und ohne Hinweis-Satz.
 3. **Neue Regeln:** Kämpfe mit mehr Wucht und Wendungen; Pip, der verirrte Postbote, in jeder neuen Block-Geschichte.
-4. **Rechenliste (in dieser Reihenfolge):** 122 Kartoffel gegen Sofa (rechnet), 117 Fisch, 123 Socke, 119 Schnee, 120 Handy hat Fieber, 121 Gähnen. Jedes fertige Video prüfen, sofort schicken, in den Video-Ordner legen.
+4. **Rechenliste (in dieser Reihenfolge):** 117 Fisch (rechnet), 123 Socke, 119 Schnee, 120 Handy hat Fieber, 121 Gähnen. Jedes fertige Video prüfen, sofort schicken, in den Video-Ordner legen.
 5. **Stimmen (in dieser Reihenfolge):** 126 Teil 1 Löffel (wird gesprochen), 127 Trauben (Silvester – muss vor dem 31.12. raus, in der Rechenliste vorziehen), 124 Waschmaschine, 125 Schatten, 126 Teil 2. Alle Drehbücher sind fertig und in der Vorschau angesehen; nach der Stimme: kürzen, prüfen, in die Rechenliste.
 6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
 
