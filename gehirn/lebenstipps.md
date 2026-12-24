@@ -121,3 +121,10 @@ Eigene Dateien, alle mit `lebens_` am Anfang: sprechende Dinge (`ding_handy`, `d
 - Nicht im Film, weil nicht belegt: „mit geschlossenem Reißverschluss waschen“.
 - Hinweis: Fakten stammen aus den Zusammenfassungen der Websuche.
 - Figuren: ding_zipper (Zip), ding_bleistift (Doktor), ding_seife, ding_zange, ding_jacke; Bühne: lebens_reissbahn, lebens_futter.
+
+## 120 „Your Phone Has a FEVER. Not the Fridge!“ (24.12.2026)
+- **Fehler der Zuschauer:** heißes Handy in den Kühlschrank legen, im Auto liegen lassen, beim Laden spielen, unter dem Kissen laden.
+- **Hilfe:** Schatten, Spiel aus, ausschalten, ruhen lassen; auf einem harten, freien Tisch laden.
+- **Hinweis und Wendung:** Der Akku ist mittags leer (Satz 4) – nicht weil er alt ist, sondern weil er zu oft zu heiß war (Satz 35/36). Letzter Satz: Der Zuschauer hält das Handy gerade in der Hand.
+- **Quellen:** Apple (0–35 °C, nicht im Auto lassen, ausschalten, kühler Ort; große Hitze verkürzt die Akkulaufzeit dauerhaft): https://support.apple.com/en-us/118431 · Kondenswasser im Kühlschrank: https://www.engadget.com/2226193/dont-put-phone-in-refrigerator-heres-why/ · Laden im Bett: https://www.cbsnews.com/philadelphia/news/phone-charging-dangers/
+- **Neu gebaut:** Sonne, Controller, Kopfkissen, Feuerwehrhelm als Figuren; Thermometer, Eisbeutel, Autositz, Wand für die Gegenüberstellung.

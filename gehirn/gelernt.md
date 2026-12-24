@@ -78,3 +78,5 @@ Erfahrungen, Fallen und ihre Lösungen. Neueste unten.
 - 2026-12-24: Sturm und Wirbel sind Bewegung, kein Schnitt: bewegung.py zählt nur eine einzelne Spitze als Schnitt (24.12., Film 077).
 - 2026-12-24: Helle Hausfenster überstrahlen nachts Gesichter und Schrift: für Vorstadt-Nächte das Licht vorstadtnacht nehmen (Fenster sanft, wenig Bloom).
 - 2026-12-24: Bewährt (117): Wendung über einen Namen verstecken (Miss Long = chinesisch Drache) und den Hinweis zweimal lustig zeigen (nasse Schuhe). Steg-Pfosten und Kästen vorn nie höher als die Füße, sonst verdecken sie im schmalen Bild die Gesichter.
+- 2026-12-24: Blockgeschichten: Riesen in dunkler Kleidung brauchen in der Nacht mittelblaue statt schwarze Farben, sonst verschwinden Gesicht und Krone; fallende Sterne/Flocken bei Nahaufnahmen hinter die Figur legen (z -3.4), sonst verdecken sie das Gesicht (119).
+- 2026-12-24: Klingt ein kurzer Satz falsch (z. B. Fight my grandma): drei Varianten in einem kleinen Extra-Auftrag sprechen, anhören, nur diesen Satz austauschen (satz_neu.py) statt die ganze Stimme neu zu machen (110 Teil 2).
