@@ -175,7 +175,7 @@ bew('statisch', 'Kamera steht völlig still (folgt aber dem Motiv, außer "folge
 bew('leicht_ran', 'Kaum merkliches Heranfahren (≈ 6 %) – Standard, wenn keine Bewegung angegeben ist.', (m, u, s) => { m.abstand *= 1 + 0.03 * s - 0.06 * s * u; }, ['standard', 'atmen']);
 bew('ranfahren', 'Heranfahren (≈ 25 %): Spannung, Gefühl wird stärker, Hinweis.', (m, u, s) => { m.abstand *= 1 + 0.12 * s - 0.25 * s * u; }, ['push_in', 'heran']);
 bew('rausfahren', 'Wegfahren (≈ 30 %): Enthüllung, Einsamkeit, Ende.', (m, u, s) => { m.abstand *= 1 - 0.1 * s + 0.3 * s * u; }, ['pull_out', 'zurueck']);
-bew('schnell_ran', 'Ruckartiger Zoom aufs Motiv in den ersten 0.3 s (Comedy, Schreck).', (m, u, s, l) => { const k = EASING.raus(clamp(l / 0.3)); m.abstand *= 1 + 0.9 * s * (1 - k); m.fov *= 1 + 0.15 * s * (1 - k); }, ['crash_zoom'], true);
+bew('schnell_ran', 'Ruckartiger Zoom aufs Motiv in den ersten 0.3 s, danach langsam weiter heran (≈ 10 %, damit das Bild nie steht) – Comedy, Schreck.', (m, u, s, l) => { const k = EASING.raus(clamp(l / 0.3)); m.abstand *= (1 + 0.9 * s * (1 - k)) * (1 + 0.03 * s - 0.10 * s * u); m.fov *= 1 + 0.15 * s * (1 - k); }, ['crash_zoom'], true);
 bew('fahrt_links', 'Seitliche Kamerafahrt nach links (Motiv bleibt im Bild).', (m, u, s) => { m.seit += -0.35 * s * (u - 0.5) * m.d; }, ['truck_left', 'dolly_left']);
 bew('fahrt_rechts', 'Seitliche Kamerafahrt nach rechts.', (m, u, s) => { m.seit += 0.35 * s * (u - 0.5) * m.d; }, ['truck_right', 'dolly_right']);
 bew('schwenk_links', 'Schwenk nach links (Kamera dreht sich, Motiv wandert nach rechts).', (m, u, s) => { m.blick_seit += -0.4 * s * (u - 0.5) * m.d; }, ['pan_left']);
