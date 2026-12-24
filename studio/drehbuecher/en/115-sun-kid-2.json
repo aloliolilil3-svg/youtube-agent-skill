@@ -1,0 +1,7637 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Snake Ate the Sun. And Me. 🐍",
+ "geschichte": "en/115-sun-kid-2",
+ "zufall": 1152,
+ "figuren": {
+  "ich": {
+   "name": "Theo",
+   "alter": "kind",
+   "groesse": 1.05,
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#6b4226",
+   "augenfarbe": "#2f6fc0",
+   "oberteil": "#d8342f",
+   "aermel": "lang",
+   "motiv": "stern",
+   "motivfarbe": "#ffd34d",
+   "hose": "#2f5fb0",
+   "schuhe": "#9aa0ac"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "groesse": 0.98,
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#c9ccd6",
+   "augenfarbe": "#4a7a6a",
+   "oberteil": "#3a55a8",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#2c4288",
+   "schuhe": "#ff8fb8",
+   "extras": [
+    "falten",
+    "brille"
+   ]
+  },
+  "omah": {
+   "name": "Grandma",
+   "alter": "senior",
+   "groesse": 0.98,
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#c9ccd6",
+   "augenfarbe": "#4a7a6a",
+   "oberteil": "#8a6ab0",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#6a4a90",
+   "schuhe": "#ff8fb8",
+   "extras": [
+    "falten",
+    "brille"
+   ]
+  },
+  "kapitaen": {
+   "name": "Captain",
+   "alter": "senior",
+   "groesse": 0.98,
+   "haut": "#3a3560",
+   "haare": "kurz",
+   "haarfarbe": "#c9ccd6",
+   "augenfarbe": "#4a7a6a",
+   "oberteil": "#3a55a8",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#2c4288",
+   "schuhe": "#1c2c5a",
+   "extras": [
+    "faehrkapuze",
+    "hohlaugen"
+   ],
+   "extra_farbe": "#3a55a8"
+  },
+  "noodle": {
+   "name": "Noodle",
+   "koerper": "nudelschlange",
+   "groesse": 0.8
+  },
+  "noodlek": {
+   "name": "Noodle",
+   "koerper": "nudelschlange",
+   "groesse": 0.6
+  },
+  "noodleg": {
+   "name": "Noodle",
+   "koerper": "nudelschlange",
+   "groesse": 1.3
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.75,
+      0.55,
+      2.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      -0.75,
+      0.55,
+      1.9
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "schreck"
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      -13
+     ],
+     "offen": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "panikarme",
+     "von": 0.03,
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "oma",
+     "was": "haende_hoch",
+     "von": 0.03,
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sc",
+     "von": 0.03,
+     "dauer": 1.5,
+     "nach": [
+      0,
+      0,
+      -6.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sc",
+     "von": 0.9,
+     "dauer": 0.7,
+     "weit": 0.5,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       10.4
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boot2",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 8
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.4
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "schreck",
+     "kraft": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "panikarme",
+     "von": "S02-0.05",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S02-0.05",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mich",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 8
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "winken",
+     "von": "S03-0.05",
+     "dauer": 0.9,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELP?",
+     "von": "S03-0.03",
+     "bis": 3.77,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.75,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.3
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": -12
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "schreck",
+     "kraft": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "drehen",
+     "von": "S04~back-0.1",
+     "dauer": 1.2,
+     "um": -360
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "<< REWIND 0:10",
+     "von": "S04-0.03",
+     "bis": 5.82,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_aus",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 0,
+     "gesicht": "schreck",
+     "kraft": 0.01
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S05-0.05",
+     "dauer": 1.3,
+     "ausdruck": "angst"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       9
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopf",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_aus",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.15,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0
+    },
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      0.9,
+      1.5,
+      2.0
+     ],
+     "farbe": "#7ce3e8",
+     "abstand": 0.34,
+     "boese": 0,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "zittern",
+     "von": "S06~knocked-0.1",
+     "dauer": 1.6,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S06~ear-0.3",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S06~knocked-0.05",
+     "bis": 9.92,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.8,
+       6.6
+      ],
+      "blick": [
+       0.35,
+       1.55,
+       2.2
+      ],
+      "pos_ende": [
+       0.38,
+       1.75,
+       5.7
+      ],
+      "blick_ende": [
+       0.38,
+       1.55,
+       2.2
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "stimme",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_aus",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.25,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "schock",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0
+    },
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      0.8,
+      1.45,
+      2.3
+     ],
+     "farbe": "#7ce3e8",
+     "abstand": 0.34,
+     "boese": 0,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "erstarren",
+     "von": "S07-0.05",
+     "dauer": 1.6,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "don't scream",
+     "von": "S07-0.03",
+     "bis": 11.97,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.7,
+       5.9
+      ],
+      "blick": [
+       0.3,
+       1.55,
+       2.3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrei",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_schwach",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "angstsprung",
+     "von": "S08-0.05",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!",
+     "von": "S08-0.03",
+     "bis": 12.82,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.3
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "funke",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_aus",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S09~spark-0.2",
+     "dauer": 0.8,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "la",
+     "von": "S09~spark-0.15",
+     "dauer": 0.35,
+     "weit": 0.4,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S09~spark-0.1",
+     "dauer": 0.53,
+     "pos": [
+      -0.4,
+      1.1,
+      2.8
+     ],
+     "anzahl": 20,
+     "radius": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.4,
+       5.6
+      ],
+      "blick": [
+       -0.15,
+       1.25,
+       2.4
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "da",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_schwach",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0.55,
+      2.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 30
+    },
+    "noodle": {
+     "pos": [
+      0.5,
+      0.55,
+      2.4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodle",
+     "was": "winken",
+     "von": "S10~he-0.1",
+     "dauer": 0.9,
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "ich",
+     "was": "erschrecken",
+     "von": "S10~there-0.2",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlange",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "noodleg": {
+     "pos": [
+      0,
+      0.55,
+      2.5
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodleg",
+     "was": "hopsen",
+     "von": "S11-0.05",
+     "dauer": 0.8,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNAKE!!",
+     "von": "S11-0.03",
+     "bis": 17.17,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       6
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.5
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schal",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.45,
+      0.55,
+      2.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 20
+    },
+    "noodlek": {
+     "pos": [
+      0.55,
+      0.55,
+      2.4
+     ],
+     "ausdruck": "stolz",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodlek",
+     "was": "jubeln",
+     "von": "S12-0.05",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    },
+    {
+     "wer": "ich",
+     "was": "spaehen",
+     "von": "S12-0.05",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIZE: SCARF",
+     "von": "S12~scarf-0.2",
+     "bis": 18.92,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       6.8
+      ],
+      "blick": [
+       0.05,
+       1.1,
+       2.2
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "noodle",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "noodleg": {
+     "pos": [
+      0,
+      0.55,
+      2.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodleg",
+     "was": "verbeugen",
+     "von": "S13-0.05",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOODLE",
+     "von": "S13~noodle-0.05",
+     "bis": 20.37,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#c9a6ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       6
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sechs",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "noodle": {
+     "pos": [
+      0.5,
+      0.55,
+      2.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": -15
+    },
+    "ich": {
+     "pos": [
+      -0.55,
+      0.55,
+      2.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodle",
+     "was": "hopsen",
+     "von": "S14-0.05",
+     "dauer": 1.6,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "ich",
+     "was": "schulterzucken",
+     "von": "S14~six-0.1",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "KNOCKS",
+     "von": "S14~knocking-0.1",
+     "bis": 22.72,
+     "start": 1,
+     "ende": 18,
+     "zaehlzeit": 1.1,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#c9a6ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       7
+      ],
+      "blick": [
+       0,
+       1.15,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keiner",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "noodleg": {
+     "pos": [
+      0,
+      0.55,
+      2.4
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodleg",
+     "was": "zappeln",
+     "von": "S15-0.05",
+     "dauer": 1.0,
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUDE!",
+     "von": "S15~opens-0.1",
+     "bis": 23.87,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "was",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.5,
+      0.55,
+      2.1
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 25
+    },
+    "noodle": {
+     "pos": [
+      0.55,
+      0.55,
+      2.4
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "offene_haende",
+     "von": "S16-0.05",
+     "dauer": 1.0,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.6,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warnen",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_schwach",
+   "figuren": {
+    "noodleg": {
+     "pos": [
+      0,
+      0.55,
+      2.4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodleg",
+     "was": "umschauen",
+     "von": "S17-0.05",
+     "dauer": 0.9,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WARNING",
+     "von": "S17~warn-0.1",
+     "bis": 26.47,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.4
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keintor",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_schwach",
+   "figuren": {
+    "noodle": {
+     "pos": [
+      0.55,
+      0.55,
+      2.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 180
+    },
+    "ich": {
+     "pos": [
+      -0.5,
+      0.55,
+      2.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.4
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      18
+     ],
+     "richtung": 180,
+     "offen": 1,
+     "wach": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodle",
+     "was": "kopfschuetteln",
+     "von": "S18-0.05",
+     "dauer": 1.2,
+     "ausdruck": "besorgt"
+    },
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S18~seven-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       -2.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       9
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "papa",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "noodle": {
+     "pos": [
+      0,
+      0.55,
+      2.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      15
+     ],
+     "richtung": 180,
+     "offen": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodle",
+     "was": "schulterzucken",
+     "von": "S19-0.05",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI DAD.",
+     "von": "S19~dad-0.05",
+     "bis": 29.07,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#c9a6ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1,
+       -1.6
+      ],
+      "blick": [
+       0,
+       3.2,
+       9
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maul",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_schwach",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.3
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      16
+     ],
+     "richtung": 180,
+     "offen": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "abschirmen",
+     "von": "S20~mouth-0.2",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sc",
+     "von": "S20-0.05",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "sc",
+     "von": "S20~came-0.1",
+     "dauer": 0.83,
+     "nach": [
+      0,
+      0.6,
+      11.5
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       -2.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       9
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprung",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "kapitaen": {
+     "pos": [
+      -0.9,
+      0.55,
+      -0.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    },
+    "ich": {
+     "pos": [
+      0.35,
+      0.55,
+      1.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "kapitaen.hand_rechts"
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      15
+     ],
+     "richtung": 180,
+     "offen": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kapitaen",
+     "was": "fangsprung",
+     "von": "S21~jumped-0.2",
+     "dauer": 0.9,
+     "ziel": [
+      -0.35,
+      0.55,
+      2.8
+     ],
+     "ausdruck": "neutral"
+    },
+    {
+     "wer": "ich",
+     "was": "zurueckrutschen",
+     "von": "S21~front-0.2",
+     "dauer": 0.7,
+     "ziel": [
+      0.7,
+      0.55,
+      0.9
+     ],
+     "ausdruck": "baff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       -3.0
+      ],
+      "blick": [
+       0,
+       2.7,
+       8
+      ],
+      "fov": 54,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruder",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "kapitaen": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "kapitaen.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kapitaen",
+     "was": "anime_kampfstellung",
+     "von": "S22-0.05",
+     "dauer": 1.0,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WEAPON: 1 STICK",
+     "von": "S22~one-0.1",
+     "bis": 34.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.1,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       2.3
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "clang",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "kapitaen": {
+     "pos": [
+      0,
+      0.55,
+      3.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "kapitaen.hand_rechts"
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      11.5
+     ],
+     "richtung": 180,
+     "offen": 0.25
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kapitaen",
+     "was": "anime_schlag",
+     "von": "S23-0.08",
+     "dauer": 0.7,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sc",
+     "von": "S23+0.1",
+     "dauer": 0.33,
+     "nach": [
+      0,
+      0.3,
+      14
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S23+0.05",
+     "dauer": 0.38,
+     "pos": [
+      0,
+      2.4,
+      7.5
+     ],
+     "radius": 3,
+     "staerke": 0.45
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLANG!",
+     "von": "S23-0.03",
+     "bis": 35.17,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.4,
+       2.2,
+       -1.8
+      ],
+      "blick": [
+       0,
+       2.7,
+       8
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kapuze",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "kapitaen": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "kapitaen.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kapitaen",
+     "was": "drehen",
+     "von": "S24~fell-0.4",
+     "dauer": 0.9,
+     "um": 180
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S24~fell-0.1",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      2.4,
+      2.4
+     ],
+     "anzahl": 40,
+     "radius": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.85,
+       2.3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haar",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "umschauen",
+     "von": "S25-0.05",
+     "dauer": 0.8,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.3,
+       4.6
+      ],
+      "blick": [
+       0,
+       2.25,
+       2.3
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "puschen",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "fuss_tippen",
+     "von": "S26-0.05",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FLUFFY",
+     "von": "S26-0.1",
+     "bis": 38.62,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff9ac2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.35,
+       5.0
+      ],
+      "blick": [
+       0,
+       0.85,
+       2.6
+      ],
+      "fov": 32,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.55,
+      0.55,
+      2.0
+     ],
+     "ausdruck": "frech",
+     "richtung": 10
+    },
+    "ich": {
+     "pos": [
+      0.6,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "erschrecken",
+     "von": "S27-0.05",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    },
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S27-0.05",
+     "dauer": 0.9,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA?!",
+     "von": "S27-0.03",
+     "bis": 39.17,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.6,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tag",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "schulterzucken",
+     "von": "S28-0.05",
+     "dauer": 1.1,
+     "ausdruck": "frech"
+    },
+    {
+     "wer": "oma",
+     "was": "reden",
+     "von": "S28~day-0.2",
+     "dauer": 0.9,
+     "ausdruck": "frech"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.9,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       2.3
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nachts",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "froh"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "anime_siegerpose",
+     "von": "S29-0.05",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NIGHT SHIFT",
+     "von": "S29~nights-0.1",
+     "bis": 43.27,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       2.1,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sechzig",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "faust_an_brust",
+     "von": "S30-0.05",
+     "dauer": 0.9,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS",
+     "von": "S30-0.03",
+     "bis": 44.12,
+     "start": 0,
+     "ende": 60,
+     "zaehlzeit": 0.8,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.8,
+       6
+      ],
+      "blick": [
+       0,
+       1.8,
+       2.3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jede",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 8
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "schlaeft"
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "oma.hand_rechts",
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "gaehnen",
+     "von": "S31-0.05",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "NIGHTS",
+     "von": "S31-0.03",
+     "bis": 45.27,
+     "start": 1,
+     "ende": 21915,
+     "zaehlzeit": 1.0,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       9
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nieverloren",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0.0,
+      0.55,
+      1.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "froh"
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "faust_heben",
+     "von": "S32-0.05",
+     "dauer": 1.3,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUNS LOST: 0",
+     "von": "S32~lost-0.2",
+     "bis": 47.32,
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       8.2
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nase",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      3.2
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      12
+     ],
+     "richtung": 180,
+     "offen": 0.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "hau_drauf",
+     "von": "S33~hit-0.15",
+     "dauer": 0.9,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sc",
+     "von": "S33~nose-0.1",
+     "dauer": 0.35,
+     "nach": [
+      0,
+      0.4,
+      14
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "sterne",
+     "von": "S33~nose-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      4.4,
+      8
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BONK!",
+     "von": "S33~nose-0.1",
+     "bis": 49.37,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.4,
+       2.0,
+       -1.6
+      ],
+      "blick": [
+       0,
+       2.9,
+       8
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zunge",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -1.6,
+      0.3,
+      6.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "salto",
+     "von": "S34~jumped-0.15",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.0,
+       16.5
+      ],
+      "blick": [
+       -0.2,
+       2.7,
+       2
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gesicht",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      2.2,
+      5.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0.05
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "rennen_zu",
+     "von": "S35~ran-0.15",
+     "dauer": 1.3,
+     "ziel": [
+      0,
+      5.35,
+      1.2
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA SPEEDRUN",
+     "von": "S35~ran-0.1",
+     "bis": 53.17,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.4,
+       3.2,
+       17
+      ],
+      "blick": [
+       0,
+       3.2,
+       3
+      ],
+      "pos_ende": [
+       -0.6,
+       5.4,
+       14
+      ],
+      "blick_ende": [
+       0,
+       4.6,
+       2
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "puschen2",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      5.35,
+      2.2
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "stimmung": "niesen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "anime_siegerpose",
+     "von": "S36-0.05",
+     "dauer": 1.2,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IN SLIPPERS!",
+     "von": "S36~slippers-0.1",
+     "bis": 54.02,
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#ff9ac2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       5.6,
+       11.5
+      ],
+      "blick": [
+       0,
+       6.0,
+       2.2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laenger",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 4
+   },
+   "licht": "nachtfahrt",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      13
+     ],
+     "offen": 0.05
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.5,
+       29
+      ],
+      "blick": [
+       0,
+       3.6,
+       8
+      ],
+      "pos_ende": [
+       0,
+       10.4,
+       25
+      ],
+      "blick_ende": [
+       0,
+       1.5,
+       -4
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "weit",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_schwach",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.6,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 180
+    },
+    "oma": {
+     "pos": [
+      -0.55,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "ru",
+     "typ": "sonnenruder",
+     "an": "oma.hand_rechts"
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      15
+     ],
+     "richtung": 180,
+     "offen": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "panikarme",
+     "von": "S38-0.05",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "oma",
+     "was": "haende_hoch",
+     "von": "S38~wide-0.2",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sc",
+     "von": "S38~opened-0.15",
+     "dauer": 0.88,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "sc",
+     "von": "S38~wide-0.2",
+     "dauer": 0.63,
+     "nach": [
+      0,
+      0,
+      10.5
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       -2.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       9
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gulp",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0,
+    "trocken": true
+   },
+   "licht": "laterne_schwach",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sc",
+     "von": "S39-0.05",
+     "dauer": 0.35,
+     "weit": 0.05,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GULP.",
+     "von": "S39-0.02",
+     "bis": 58.37,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#c9a6ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8,
+       20
+      ],
+      "blick": [
+       0,
+       4,
+       4
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "innen",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "laterne_aus",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      -0.9,
+      0.55,
+      1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 0,
+     "gesicht": "schreck",
+     "kraft": 0.05
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.12
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S40-0.05",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warm",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "heiss",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "schulterzucken",
+     "von": "S41-0.05",
+     "dauer": 0.8,
+     "ausdruck": "heiss"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "98 °F",
+     "von": "S41-0.03",
+     "bis": 60.67,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.75,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.3
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eklig",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.45,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "ekel",
+     "richtung": 15
+    },
+    "noodle": {
+     "pos": [
+      0.55,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "kopfschuetteln",
+     "von": "S42~really-0.1",
+     "dauer": 1.3,
+     "ausdruck": "ekel"
+    },
+    {
+     "wer": "noodle",
+     "was": "umschauen",
+     "von": "S42-0.05",
+     "dauer": 1.4,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "blasen",
+     "von": "S42-0.05",
+     "dauer": 1.38,
+     "pos": [
+      0,
+      0.4,
+      3.4
+     ],
+     "anzahl": 14
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SMELL: DAD",
+     "von": "S42~gross-0.15",
+     "bis": 62.12,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       7
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "setzt",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.45,
+      0.62,
+      2.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": -5,
+     "haltung": "sitzen"
+    },
+    "oma": {
+     "pos": [
+      -1.0,
+      0.55,
+      0.9
+     ],
+     "ausdruck": "guetig",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "gehen_zu",
+     "von": "S43-0.05",
+     "dauer": 1.0,
+     "ziel": [
+      -0.5,
+      0.55,
+      1.8
+     ],
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fragt",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.45,
+      0.62,
+      2.4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": -15,
+     "haltung": "sitzen"
+    },
+    "oma": {
+     "pos": [
+      -0.5,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "streicheln",
+     "von": "S44-0.05",
+     "dauer": 1.4,
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ja",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.62,
+      2.4
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "nicken",
+     "von": "S45-0.05",
+     "dauer": 0.7,
+     "ausdruck": "traurig_traene"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.4
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gut",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S46-0.05",
+     "dauer": 0.9,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD.",
+     "von": "S46-0.03",
+     "bis": 67.32,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.95,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.95,
+       2.3
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auch",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.45,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 15
+    },
+    "ich": {
+     "pos": [
+      0.5,
+      0.62,
+      2.3
+     ],
+     "ausdruck": "baff",
+     "richtung": -20,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "faust_an_brust",
+     "von": "S47-0.05",
+     "dauer": 1.0,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAME.",
+     "von": "S47-0.03",
+     "bis": 68.17,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jedenacht",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 3
+   },
+   "licht": "laterne_schwach",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "oma.hand_rechts",
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "zittern",
+     "von": "S48-0.05",
+     "dauer": 1.3,
+     "ausdruck": "angst"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.75,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.3
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wie",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.12
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "offene_haende",
+     "von": "S49-0.05",
+     "dauer": 1.6,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.6,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S50-0.05",
+     "dauer": 0.9,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S50~smiled-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0.3,
+      2.4,
+      2.5
+     ],
+     "anzahl": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.0,
+       4.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       2.3
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtangst",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.5,
+      0.55,
+      2.1
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 15
+    },
+    "ich": {
+     "pos": [
+      0.55,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.12
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S51-0.05",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "oma",
+     "was": "zeigen",
+     "von": "S51~scared-0.3",
+     "dauer": 0.7,
+     "ziel": [
+      0.3,
+      1.0,
+      2.8
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT SCARED = NO",
+     "von": "S51~not-0.1",
+     "bis": 74.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       7
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trotzdem",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.5,
+      0.55,
+      2.1
+     ],
+     "ausdruck": "guetig",
+     "richtung": 15
+    },
+    "ich": {
+     "pos": [
+      0.55,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.12
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "faust_heben",
+     "von": "S52~going-0.2",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "la",
+     "von": "S52~anyway-0.2",
+     "dauer": 0.6,
+     "weit": 0.35,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOING ANYWAY = YES",
+     "von": "S52~going-0.1",
+     "bis": 76.62,
+     "bild_y": 0.12,
+     "breite": 0.94,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.2
+      ],
+      "blick": [
+       0.05,
+       1.45,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "steht",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.62,
+      2.3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "aufstehen",
+     "von": "S53-0.05",
+     "dauer": 0.9,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knie",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 0.4
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "zittern",
+     "von": "S54-0.05",
+     "dauer": 1.3,
+     "ausdruck": "angst"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.1,
+       5.6
+      ],
+      "blick": [
+       -0.05,
+       1.0,
+       2.6
+      ],
+      "fov": 34,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ging",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 1.5
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      0.9
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 2,
+     "gesicht": "schreck",
+     "kraft": 0.2
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "gehen_zu",
+     "von": "S55-0.05",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      0.55,
+      2.6
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "la",
+     "von": "S55~anyway-0.2",
+     "dauer": 0.6,
+     "weit": 0.3,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 2
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.25
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "faust_an_brust",
+     "von": "S56-0.05",
+     "dauer": 0.9,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 %",
+     "von": "S56-0.03",
+     "bis": 81.82,
+     "bild_y": 0.12,
+     "breite": 0.45,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.75,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.3
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 3
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.45
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "faust_heben",
+     "von": "S57-0.05",
+     "dauer": 0.7,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10 %",
+     "von": "S57-0.03",
+     "bis": 82.37,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.4,
+       6
+      ],
+      "blick": [
+       -0.1,
+       1.35,
+       2.3
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p50",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 5
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "schreck",
+     "kraft": 0.5
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 0.75
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "anime_aufladen",
+     "von": "S58-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "50 %",
+     "von": "S58-0.03",
+     "bis": 82.92,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       7
+      ],
+      "blick": [
+       0,
+       1.6,
+       1.8
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p100",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 8
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "froh",
+     "kraft": 0.9
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "haende_hoch",
+     "von": "S59-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S59-0.05",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      1.8,
+      3
+     ],
+     "anzahl": 80,
+     "radius": 1.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "100 %!",
+     "von": "S59-0.03",
+     "bis": 83.77,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       9
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1000",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 12
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      -0.95,
+      0.55,
+      0.7
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    },
+    "noodle": {
+     "pos": [
+      0.95,
+      0.55,
+      1.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "froh",
+     "kraft": 1.2
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "jubeln",
+     "von": "S60-0.05",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S60-0.05",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "noodle",
+     "was": "hopsen",
+     "von": "S60-0.05",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S60-0.05",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      2.4,
+      1.5
+     ],
+     "anzahl": 140,
+     "radius": 2.4
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S60-0.05",
+     "dauer": 0.78
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1000 %!!",
+     "von": "S60-0.03",
+     "bis": 84.62,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       10
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waende",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 3
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S61-0.05",
+     "dauer": 1.4,
+     "ausdruck": "wow"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.3
+      ],
+      "pos_ende": [
+       0,
+       1.0,
+       8.6
+      ],
+      "blick_ende": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "keine",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 4
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "la",
+     "typ": "mutlaterne",
+     "an": "ich.hand_rechts",
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S62-0.05",
+     "dauer": 1.1,
+     "ausdruck": "baff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       -2.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       9
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rippen",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 6
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.6
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "froh",
+     "kraft": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "zeigen",
+     "von": "S63-0.05",
+     "dauer": 1.0,
+     "ziel": [
+      2.4,
+      5,
+      3
+     ],
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIBS!",
+     "von": "S63~ribs-0.1",
+     "bis": 89.27,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.9,
+       8
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahl",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 3
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "to",
+     "typ": "stundentor",
+     "pos": [
+      0,
+      0,
+      14
+     ],
+     "nummer": "8",
+     "art": "rippe"
+    },
+    {
+     "id": "t2",
+     "typ": "stundentor",
+     "pos": [
+      0,
+      0,
+      20
+     ],
+     "nummer": "9",
+     "art": "rippe"
+    },
+    {
+     "id": "t3",
+     "typ": "stundentor",
+     "pos": [
+      0,
+      0,
+      26
+     ],
+     "nummer": "10",
+     "art": "rippe"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S64-0.05",
+     "dauer": 1.3,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "to",
+     "von": "S64-0.05",
+     "dauer": 1.6,
+     "nach": [
+      0,
+      0,
+      10.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "t2",
+     "von": "S64-0.05",
+     "dauer": 1.6,
+     "nach": [
+      0,
+      0,
+      16.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "t3",
+     "von": "S64-0.05",
+     "dauer": 1.6,
+     "nach": [
+      0,
+      0,
+      22.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S64~number-0.2",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       -2.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       9
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nr8",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 7
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "to",
+     "typ": "stundentor",
+     "pos": [
+      0,
+      0,
+      13
+     ],
+     "nummer": "8",
+     "art": "rippe"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "faust_heben",
+     "von": "S65-0.05",
+     "dauer": 0.8,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "to",
+     "von": "S65-0.05",
+     "dauer": 0.48,
+     "nach": [
+      0,
+      0,
+      6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S65-0.03",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       -2.2
+      ],
+      "blick": [
+       0,
+       3.6,
+       7
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nr9",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 9
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "noodle": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "to",
+     "typ": "stundentor",
+     "pos": [
+      0,
+      0,
+      13
+     ],
+     "nummer": "9",
+     "art": "rippe"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodle",
+     "was": "hopsen",
+     "von": "S66-0.05",
+     "dauer": 0.8,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "to",
+     "von": "S66-0.05",
+     "dauer": 0.48,
+     "nach": [
+      0,
+      0,
+      6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S66-0.03",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       -2.2
+      ],
+      "blick": [
+       0,
+       3.6,
+       7
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nr10",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 11
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.1
+     ],
+     "ausdruck": "lachen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "to",
+     "typ": "stundentor",
+     "pos": [
+      0,
+      0,
+      13
+     ],
+     "nummer": "10",
+     "art": "rippe"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "klatschen",
+     "von": "S67-0.05",
+     "dauer": 0.8,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "to",
+     "von": "S67-0.05",
+     "dauer": 0.48,
+     "nach": [
+      0,
+      0,
+      6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S67-0.03",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       -2.2
+      ],
+      "blick": [
+       0,
+       3.6,
+       7
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nr11",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 13
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "to",
+     "typ": "stundentor",
+     "pos": [
+      0,
+      0,
+      13
+     ],
+     "nummer": "11",
+     "art": "rippe"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "jubeln",
+     "von": "S68-0.05",
+     "dauer": 0.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "to",
+     "von": "S68-0.05",
+     "dauer": 0.48,
+     "nach": [
+      0,
+      0,
+      6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S68-0.03",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       -2.2
+      ],
+      "blick": [
+       0,
+       3.6,
+       7
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nr12",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 15
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "to",
+     "typ": "stundentor",
+     "pos": [
+      0,
+      0,
+      13
+     ],
+     "nummer": "12",
+     "art": "rippe"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "jubeln",
+     "von": "S69-0.05",
+     "dauer": 0.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "to",
+     "von": "S69-0.05",
+     "dauer": 0.48,
+     "nach": [
+      0,
+      0,
+      6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S69-0.03",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       -2.2
+      ],
+      "blick": [
+       0,
+       3.6,
+       7
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blockiert",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 3
+   },
+   "licht": "nachtfahrt",
+   "figuren": {
+    "noodleg": {
+     "pos": [
+      0,
+      0.55,
+      2.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      -13
+     ],
+     "offen": 0,
+     "stimmung": "traurig"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodleg",
+     "was": "umschauen",
+     "von": "S70-0.05",
+     "dauer": 1.5,
+     "ausdruck": "baff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 8
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.6,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      -0.6,
+      0.55,
+      1.9
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    },
+    "noodlek": {
+     "pos": [
+      0,
+      0.55,
+      3.0
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "froh"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodlek",
+     "was": "hopsen",
+     "von": "S71~way-0.1",
+     "dauer": 1.0,
+     "ausdruck": "geruehrt"
+    },
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S71-0.05",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE LAST 5 GATES",
+     "von": "S71~way-0.15",
+     "bis": 97.57,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.8,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sagen",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 2
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.55,
+      2.3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "zeigen",
+     "von": "S72-0.05",
+     "dauer": 1.4,
+     "ziel": [
+      0,
+      2.0,
+      6
+     ],
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3,000+ YEARS OLD",
+     "von": "S72~oldest-0.1",
+     "bis": 99.62,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       6
+      ],
+      "blick": [
+       0,
+       1.85,
+       2.3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fahrt",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 9
+   },
+   "licht": "laterne_tausend",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.6,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      -0.6,
+      0.55,
+      1.6
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "froh"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S73-0.05",
+     "dauer": 1.4,
+     "ausdruck": "wow"
+    },
+    {
+     "wer": "ich",
+     "was": "jubeln",
+     "von": "S73~sails-0.1",
+     "dauer": 1.8,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S73~sun-0.1",
+     "dauer": 1.6,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S73~sun-0.2",
+     "dauer": 2.13,
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "anzahl": 90,
+     "radius": 2.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.7,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S73~sails-0.1",
+     "kamera": {
+      "pos": [
+       2.6,
+       3.4,
+       10
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "pos_ende": [
+       -1.6,
+       1.3,
+       8.4
+      ],
+      "blick_ende": [
+       0,
+       2.4,
+       -1
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "neu",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 9
+   },
+   "licht": "laterne_tausend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -2.5
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "froh",
+     "kraft": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "sterne",
+     "von": "S74~brand-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      3.4,
+      -1
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUN 2.0",
+     "von": "S74~brand-0.1",
+     "bis": 105.82,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       8
+      ],
+      "blick": [
+       0,
+       2.4,
+       -2.5
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 2
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "noodleg": {
+     "pos": [
+      0,
+      0.55,
+      2.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodleg",
+     "was": "umschauen",
+     "von": "S75-0.05",
+     "dauer": 1.6,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.5,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sodbrennen",
+   "von": "S76-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 1
+   },
+   "licht": "nachtfahrt",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "stimmung": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sc",
+     "von": "S76~heartburn-0.1",
+     "dauer": 0.5,
+     "weit": 0.2,
+     "federn": false
+    },
+    {
+     "typ": "rauch",
+     "von": "S76~heartburn",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      2.6,
+      6.5
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEARTBURN",
+     "von": "S76~heartburn-0.1",
+     "bis": 109.32,
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       3.6,
+       19
+      ],
+      "blick": [
+       0,
+       4,
+       3
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kitzelt",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "schlangenbauch",
+    "tempo": 1
+   },
+   "licht": "schlangenbauchlicht",
+   "figuren": {
+    "noodle": {
+     "pos": [
+      2.6,
+      0.2,
+      3.0
+     ],
+     "ausdruck": "frech",
+     "richtung": 60
+    },
+    "ich": {
+     "pos": [
+      -0.2,
+      0.55,
+      2.2
+     ],
+     "ausdruck": "kichern",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "sonnenbarke",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodle",
+     "was": "zappeln",
+     "von": "S77~tickled-0.2",
+     "dauer": 1.2,
+     "ausdruck": "frech"
+    },
+    {
+     "wer": "ich",
+     "was": "lachen",
+     "von": "S77~tickled",
+     "dauer": 1.0,
+     "ausdruck": "kichern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TICKLE TICKLE",
+     "von": "S77~tickled-0.1",
+     "bis": 110.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       1.5,
+       8.6
+      ],
+      "blick": [
+       1.1,
+       1.2,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vonin",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 1
+   },
+   "licht": "nachtfahrt",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0.02,
+     "stimmung": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sc",
+     "von": "S78-0.05",
+     "dauer": 0.35,
+     "nach": [
+      0.25,
+      0,
+      1
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "sc",
+     "von": "S78+0.35",
+     "dauer": 0.35,
+     "nach": [
+      -0.25,
+      0,
+      1
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       3.8,
+       18
+      ],
+      "blick": [
+       0,
+       4.2,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ah1",
+   "von": "S79-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 1
+   },
+   "licht": "nachtfahrt",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0.05,
+     "stimmung": "niesen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sc",
+     "von": "S79-0.05",
+     "dauer": 0.4,
+     "weit": 0.35,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "Ah...",
+     "von": "S79-0.03",
+     "bis": 112.47,
+     "bild_y": 0.1,
+     "breite": 0.45,
+     "farbe": "#c9a6ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8,
+       18.5
+      ],
+      "blick": [
+       0,
+       4.3,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ah2",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 1
+   },
+   "licht": "nachtfahrt",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0.15,
+     "stimmung": "niesen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sc",
+     "von": "S80-0.05",
+     "dauer": 0.48,
+     "weit": 0.65,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAH...",
+     "von": "S80-0.03",
+     "bis": 113.02,
+     "bild_y": 0.1,
+     "breite": 0.65,
+     "farbe": "#c9a6ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16
+      ],
+      "blick": [
+       0,
+       4.6,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hatschi",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "nachtfluss",
+    "tempo": 0
+   },
+   "licht": "laterne_tausend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "schlinger",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "offen": 1,
+     "stimmung": "niesen"
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.4,
+      2
+     ],
+     "groesse": 2.6,
+     "licht": 10,
+     "gesicht": "froh",
+     "kraft": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "so",
+     "von": "S81-0.05",
+     "dauer": 0.48,
+     "nach": [
+      0,
+      4.6,
+      15
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S81-0.05",
+     "dauer": 0.48
+    },
+    {
+     "typ": "platsch",
+     "von": "S81-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      0,
+      8
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOO!",
+     "von": "S81-0.03",
+     "bis": 113.57,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       25
+      ],
+      "blick": [
+       0,
+       4.4,
+       2
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "morgen",
+   "von": "S82-0.1",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.55,
+      0,
+      1.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    },
+    "oma": {
+     "pos": [
+      -0.6,
+      0,
+      1.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      0,
+      1.0,
+      -9
+     ],
+     "groesse": 5,
+     "licht": 0,
+     "gesicht": "froh"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "jubeln",
+     "von": "S82-0.05",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "klatschen",
+     "von": "S82-0.05",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "so",
+     "von": "S82-0.05",
+     "dauer": 1.08,
+     "nach": [
+      0,
+      3.0,
+      -9
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S82-0.05",
+     "dauer": 1.08,
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "anzahl": 60,
+     "radius": 2
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10 / 10",
+     "von": "S82~sunrise-0.1",
+     "bis": 114.72,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fruehstueck",
+   "von": "S83-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.0,
+      0,
+      0.4
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "gaehnen",
+     "von": "S83-0.05",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "6:59 AM",
+     "von": "S83~breakfast-0.2",
+     "bis": 116.47,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       2.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.2
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaf",
+   "von": "S84-0.1",
+   "ort": {
+    "name": "wohnzimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.55,
+      0.46,
+      -2.25
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 90,
+     "haltung": "liegen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "schlafen",
+     "von": "S84-0.05",
+     "dauer": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3:00 PM. Zzz.",
+     "von": "S84~day-0.3",
+     "bis": 118.22,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.5,
+       2.0
+      ],
+      "blick": [
+       0.3,
+       0.75,
+       -2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wieoma",
+   "von": "S85-0.1",
+   "ort": {
+    "name": "wohnzimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.35,
+      0.46,
+      -2.2
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "omah": {
+     "pos": [
+      0.85,
+      0.46,
+      -2.2
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "omah",
+     "was": "gaehnen",
+     "von": "S85-0.05",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TEAM NIGHT SHIFT",
+     "von": "S85~grandma-0.4",
+     "bis": 119.37,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       1.4,
+       2.6
+      ],
+      "blick": [
+       0.25,
+       0.95,
+       -2
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bett",
+   "von": "S86-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -1.2,
+      0,
+      0.1
+     ],
+     "ausdruck": "baff",
+     "richtung": -60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      -1.75,
+      0.12,
+      -0.3
+     ],
+     "richtung": 60,
+     "farbe": "#7ce3e8",
+     "abstand": 0.24,
+     "boese": 0,
+     "offen": 0,
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S86-0.05",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "ich",
+     "was": "erschrecken",
+     "von": "S86~knocked-0.05",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S86~bed-0.3",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S86~knocked-0.1",
+     "bis": 122.02,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       1.3,
+       2.2
+      ],
+      "blick": [
+       -1.1,
+       0.75,
+       -0.1
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wieder",
+   "von": "S87-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "noodle": {
+     "pos": [
+      -0.6,
+      0,
+      0.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 20
+    },
+    "ich": {
+     "pos": [
+      0.35,
+      0,
+      -0.2
+     ],
+     "ausdruck": "freude",
+     "richtung": -25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "noodle",
+     "was": "hopsen",
+     "von": "S87-0.05",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "ich",
+     "was": "winken",
+     "von": "S87~noodle-0.1",
+     "dauer": 0.9,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOODLE!",
+     "von": "S87~noodle-0.05",
+     "bis": 123.17,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#c9a6ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       2.3
+      ],
+      "blick": [
+       -0.15,
+       0.75,
+       -0.1
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gbrief",
+   "von": "S88-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "noodle": {
+     "pos": [
+      -0.45,
+      0,
+      0.2
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "pos": [
+      0.45,
+      0.5,
+      0.5
+     ],
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 0.8,
+     "offen": 0,
+     "groesse": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noodle",
+     "was": "umschauen",
+     "von": "S88-0.05",
+     "dauer": 1.2,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "gb",
+     "von": "S88-0.05",
+     "dauer": 1.0,
+     "nach": [
+      0.4,
+      0.72,
+      0.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S88~golden-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0.4,
+      0.9,
+      0.7
+     ],
+     "anzahl": 30,
+     "radius": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.0,
+       2.3
+      ],
+      "blick": [
+       0,
+       0.65,
+       0.2
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtich",
+   "von": "S89-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.3,
+      0,
+      0.1
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -5
+    },
+    "noodle": {
+     "pos": [
+      -0.55,
+      0,
+      0.35
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "an": "ich.haende",
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 0.8,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "kopfschuetteln",
+     "von": "S89-0.05",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "ich",
+     "was": "erschrecken",
+     "von": "S89~time-0.3",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.25,
+       2.3
+      ],
+      "blick": [
+       -0.05,
+       0.8,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dein",
+   "von": "S90-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.45,
+      0,
+      -0.5
+     ],
+     "ausdruck": "schock",
+     "richtung": -5
+    },
+    "noodle": {
+     "pos": [
+      -0.5,
+      0,
+      -0.4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      0.75,
+      0.75
+     ],
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 0.8,
+     "groesse": 1.7,
+     "text": "YOU",
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "zeigen",
+     "von": "S90~your-0.1",
+     "dauer": 2.2,
+     "ziel": [
+      0,
+      1.3,
+      6
+     ],
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "noodle",
+     "was": "hopsen",
+     "von": "S90~name-0.2",
+     "dauer": 1.4,
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "noodle",
+     "was": "winken",
+     "von": "S90.ende+0.7",
+     "dauer": 1.8,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gb",
+     "von": "S90~your-0.2",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "gb",
+     "von": "S90.ende+0.1",
+     "dauer": 2.6,
+     "nach": [
+      0,
+      0.8,
+      1.1
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S90~name-0.2",
+     "dauer": 3.2,
+     "pos": [
+      0,
+      1.1,
+      0.9
+     ],
+     "anzahl": 60,
+     "radius": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       2.35
+      ],
+      "blick": [
+       0,
+       0.95,
+       0
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S90.ende+0.4",
+     "kamera": {
+      "pos": [
+       0.15,
+       1.1,
+       2.3
+      ],
+      "blick": [
+       0,
+       1.0,
+       0.4
+      ],
+      "pos_ende": [
+       0,
+       1.3,
+       2.35
+      ],
+      "blick_ende": [
+       0,
+       0.98,
+       0.1
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
