@@ -230,6 +230,15 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(s["naechste"]["nummer"], "005")
         self.assertEqual((s["nutzbar_ohne_alt"], s["neue_geschichten_noetig"]), (0, 3))
 
+    def test_paused_story_is_never_next(self):
+        self.alt_queue()
+        self.write("studio/stories/003-drei.json", dict(story("Drei"), pause=True))
+        self.recording("003.mp4")  # auch mit Aufnahme bleibt sie angehalten
+        s = self.state()
+        self.assertEqual({e["nummer"]: e["status"] for e in s["unveroeffentlicht"]}["003"], "pause")
+        self.assertEqual(s["naechste"]["nummer"], "004")
+        self.assertEqual(s["nutzbar_ohne_alt"], 1)
+
     def test_wished_story_waiting_for_recording_is_skipped(self):
         self.alt_queue()
         self.write("studio/reihenfolge.json", ["002-zwei", "003-drei"])

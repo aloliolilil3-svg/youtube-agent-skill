@@ -47,7 +47,7 @@ Bei **Befehlen und Technik** gilt dieses Runbook, wo FORMAT.md abweicht (Stimme 
    nichts gebaut – dann eine andere Idee. Hat ein Skript einen Fehler: abbrechen und ihn im Abschluss
    melden.
 5. **Entscheidungen des Besitzers** ändert der Tageslauf nie: Sichtbarkeit (`privacy`), „Für Kinder“
-   (`made_for_kids`), die Markierungen `"studio"` und `"alt"` in Geschichten, die Reihenfolge der
+   (`made_for_kids`), die Markierungen `"studio"`, `"alt"` und `"pause"` in Geschichten, die Reihenfolge der
    Ideen in `studio/ideen.md`. Der Tageslauf darf nur: Ideen abhaken (Schritt 2) und eine Termin-Idee
    in ihrem Zeitfenster nach vorn in `studio/reihenfolge.json` setzen.
 6. **Im Zweifel nicht veröffentlichen.** Ein ausgefallener Tag ist besser als ein schlechtes oder
@@ -454,7 +454,7 @@ Ist `STORY` ein Teil 1 („(Part 1)“, „(Part 1/2)“ oder „(Teil 1/2)“ i
 **2.3 Neue Geschichten schreiben** – so viele, wie `Neue Geschichten nötig` sagt (plus die aus 2.2,
 falls nötig), mit den nächsten freien Nummern, **eine nach der anderen** – jede wird gleich gespeichert.
 Dateiname `studio/stories/NNN-stichwort.json` (2–5 Wörter, klein, nur a–z, 0–9 und Bindestriche,
-ä→ae, ö→oe, ü→ue, ß→ss). Format (Deutsch, UTF-8, **nie** `"studio"` oder `"alt"` – die setzt nur
+ä→ae, ö→oe, ü→ue, ß→ss). Format (Deutsch, UTF-8, **nie** `"studio"`, `"alt"` oder `"pause"` – die setzt nur
 der Besitzer):
 
 ```json
