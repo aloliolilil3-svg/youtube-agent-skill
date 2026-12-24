@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 24.12.2026, 18:05 UTC*
+*Zuletzt aktualisiert: 24.12.2026, 19:31 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -29,8 +29,8 @@
 1. **Video-Ordner** (`studio/ordner/LIESMICH.md`): EIN Ordner mit allen Videos, der Link bleibt immer gleich; jedes neue Video sofort hinein.
 2. **Texte:** nur noch Titel, kleiner Text, Hashtags – ohne Überschrift und ohne Hinweis-Satz.
 3. **Neue Regeln:** Kämpfe mit mehr Wucht und Wendungen; Pip, der verirrte Postbote, in jeder neuen Block-Geschichte.
-4. **Rechenliste (in dieser Reihenfolge):** 117 Fisch (rechnet), 123 Socke, 126 Teil 1 Löffel, 119 Schnee, 120 Handy hat Fieber, 121 Gähnen. 127 und 128 vorziehen, sobald ihre Stimme fertig ist. Jedes fertige Video prüfen, sofort schicken, in den Video-Ordner legen.
-5. **Stimmen (in dieser Reihenfolge):** 127 Trauben (Silvester – muss vor dem 31.12. raus), 128 Opa darf nicht einschlafen, 124 Waschmaschine, 125 Schatten, 126 Teil 2. Alle Drehbücher sind fertig und in der Vorschau angesehen.
+4. **Rechenliste (in dieser Reihenfolge):** 128 Opa (rechnet), 124 Waschmaschine, 125 Schatten, 119 Schnee, 120 Handy hat Fieber, 121 Gähnen. Jedes fertige Video prüfen, in Parts teilen, sofort schicken, in den Video-Ordner legen. 126 (Part 1–6) und 127 (Part 1–3) sind geschickt.
+5. **Anime-Kampf 06 ohne Credits:** `nacht1.sh` läuft (Bilder → Nachbesserung → Texte → 8 Clips), danach weitere Clips, dann `schnitt.py t06.py` (ca. 49 s), prüfen, schicken, Ordner. Alle Stimmen der Block-Filme sind fertig.
 6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
 7. **Schluss-Twist (Wunsch vom 24.12.):** jede neue Geschichte endet mit einer wirklich unerwarteten Wendung, Regeln in `studio/FORMAT.md` („Der Schluss-Twist“), Muster: 128.
 
