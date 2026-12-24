@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 25 · Requisit: 114 · Effekt: 65 · Aktion: 146 · Ausdruck: 64 · Frisur: 26 · Accessoire: 61 · Motiv: 25 · Körper: 18 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 24 · Übergang: 5
+Stand: Ort: 55 · Requisit: 226 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 112 · Motiv: 25 · Körper: 41 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 50 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -47,6 +47,42 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `anime_quarry`
 | `seite` | von der Seite quer über den Kampfplatz |
 | `terrassen` | auf die Terrassen hinten |
 | `totale` | schräg von oben über den ganzen Steinbruch |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `asurapalast`
+
+Ashuras Palast am Meer: große Terrasse aus dunkelrotem Stein mit goldenen Säulen, Stufen-Thron, Laternen, Meer und ferne Berge dahinter. „fest“ = Hochzeitsfest mit Lichterketten, Tafeln und rotem Teppich; „nacht_bett“ = Kinderbett aus Wolken statt Fest.
+
+Art: **außen** · Standardlicht: `abendrot_hell` · Aliase: `asura_palace`, `zornpalast` · Kamera bleibt im Raum: x -15…15, y 0.3…14, z -6.4…20
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fest` | true/false | `false` | Lichterketten, Tafeln, roter Teppich, Blüten |
+| `bett` | true/false | `false` | großes Wolken-Kinderbett in der Mitte (Spot „bett“) |
+| `banner` | true/false | `false` | Kriegsbanner an den Säulen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `bett` | `[0,0.72,-0.6]` | 0° | liegen | 0.72 | im Wolkenbett |
+| `hinten_rechts` | `[4.6,0,-1.6]` | -40° | stehen | – | hinten rechts am Rand |
+| `links` | `[-2.5,0,1]` | 35° | stehen | – | links |
+| `mitte` | `[0,0,1.2]` | 0° | stehen | – | Terrassenmitte |
+| `rechts` | `[2.5,0,1]` | -35° | stehen | – | rechts |
+| `thron` | `[0,1.2,-3.8]` | 0° | stehen | – | auf den Stufen vor dem Thron |
+| `vorne` | `[0,0,5.4]` | 180° | stehen | – | vorn auf dem Teppich |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | ganze Terrasse |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -150,6 +186,45 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `bahnhof`, `statio
 | `anzeige` | Abfahrtsanzeige (leuchtend, 2.4 × 0.6 m), z. B. „Zug fällt aus“ |
 | `stationsschild` | Stationsschild (3 × 0.6 m), ohne Text der Parameter „station“ |
 
+### `blumenberg`
+
+Blumen-Frucht-Berg der Affen: rundes Wiesen-Plateau hoch über dem Meer, dahinter ein Würfel-Berg mit Felsspalte für den Wasserfall (Requisit „wasserfall“ auf Spot „wasserfall“), Becken, Pfirsichbäume, ferne Berge. „verwuestet“ = nach dem Überfall.
+
+Art: **außen** · Standardlicht: `sagentag` · Aliase: `flower_mountain`, `affenberg` · Kamera bleibt im Raum: x -26…26, y 0.25…24, z -13…30
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `verwuestet` | true/false | `false` | umgestürzte Bäume, Trümmer, Rauchspuren, keine Blüten |
+| `podest` | true/false | `true` | Felspodest für das Steinei (Spot „ei“) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `ei` | `[4.2,1.15,-1.6]` | 0° | ablage | 0 | auf dem Felspodest rechts |
+| `klippe` | `[-7.8,0,4.6]` | -50° | stehen | – | Klippe links vorn mit Meerblick |
+| `links` | `[-2.4,0,0.6]` | 40° | stehen | – | links auf der Wiese |
+| `mitte` | `[0,0,0.5]` | 0° | stehen | – | Wiesenmitte |
+| `rechts` | `[2.4,0,0.6]` | -40° | stehen | – | rechts auf der Wiese |
+| `vor_ei` | `[4.2,0,0.9]` | 180° | stehen | – | vor dem Podest |
+| `vor_fall` | `[0,0,-2.6]` | 180° | stehen | – | vor dem Becken, Blick zum Wasserfall |
+| `vorne` | `[0,0,4.5]` | 0° | stehen | – | ganz vorn |
+| `wasserfall` | `[0,0,-7.6]` | 0° | ablage | 0 | Fuß des Wasserfalls im Becken |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `ei` | Steinei auf dem Podest |
+| `fall` | von der Wiese hoch zum Wasserfall |
+| `totale` | Berg, Wasserfall und Wiese |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `bushaltestelle`
 
 Bushaltestelle: Wartehäuschen mit Bank und Werbeplakat, Haltestellenschild mit Fahrplan, Bordstein, Straße, Häuser dahinter.
@@ -244,6 +319,71 @@ Art: **außen** · Standardlicht: `nacht` · Aliase: `dach`, `rooftop`, `dachter
 |---|---|
 | `schild` | Blechschild an der Dachtür (0.6 × 0.3 m), ohne Text „DACH“ |
 
+### `drachenpalast`
+
+Palast des Drachenkönigs auf dem Meeresgrund: Saal ohne Dach aus türkisen Platten, Muschel-Thron links, freier Platz für die Riesen-Säule rechts hinten (Spot „saeule“), Korallenbäume, Gold-Schätze, Seetang, Türme im Hintergrund.
+
+Art: **außen** · Standardlicht: `unterwasser` · Aliase: `dragon_palace`, `meerespalast` · Kamera bleibt im Raum: x -12…12, y 0.25…13, z -5.4…18
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schaetze` | true/false | `true` | Goldhaufen und Truhen neben dem Thron |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `eingang` | `[0,0,8]` | 180° | stehen | – | Eingang vorn |
+| `links` | `[-2,0,1.2]` | 35° | stehen | – | links |
+| `mitte` | `[0,0,1.4]` | 0° | stehen | – | Saalmitte |
+| `rechts` | `[2,0,1.2]` | -35° | stehen | – | rechts |
+| `saeule` | `[2.8,0,-3.9]` | 0° | ablage | 0 | Platz der Riesen-Säule |
+| `thron` | `[-3.4,0.9,-3]` | 20° | stehen | – | auf den Stufen vor dem Muschel-Thron |
+| `vor_saeule` | `[2.6,0,-0.8]` | 180° | stehen | – | vor der Säule |
+| `vor_thron` | `[-1.9,0,0.2]` | 200° | stehen | – | vor dem Thron |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `thron` | Muschel-Thron |
+| `totale` | ganzer Saal |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `erdnacht`
+
+Die Erde der ersten Menschen bei Nacht: weite, dunkle Hügel mit Kiefern unter dem Sternenhimmel, ohne ein einziges Licht (dazu das Requisit „feuerdorf“). „schnee“ = Winter.
+
+Art: **außen** · Standardlicht: `sternennacht` · Aliase: `dark_earth` · Kamera bleibt im Raum: x -20…20, y 0.12…16, z -14…26
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schnee` | true/false | `false` | verschneit |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `huegel` | `[0,0,3]` | 180° | stehen | – | vorn auf dem Hügel, Blick ins Tal |
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Tal bis zum Horizont |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `freibad`
 
 Freibad: großes Becken mit klarem Wasser und Bahnleinen, Sprungbrett, Bademeister-Hochsitz, Liegewiese mit Liegestühlen und Sonnenschirmen, Kiosk.
@@ -300,6 +440,43 @@ Art: **außen** · Standardlicht: `tag` · Aliase: `schwimmbad`, `pool`, `bad`
 |---|---|
 | `kiosk_schild` | Schild über dem Kiosk (2.4 × 0.6 m), ohne Text „KIOSK“ |
 | `tafel` | Tafel am Beckenrand (1.0 × 0.7 m), ohne Text „BADEREGELN“ |
+
+### `fuenfgipfelberg`
+
+Berg-Gefängnis: riesiger Felsberg mit fünf Gipfeln wie Finger, unten ein Felsspalt, aus dem nur der Kopf des Affenkönigs schaut (Spot „kopf“: Figur mit y ≈ −1.12, der Körper steckt im Boden), rechts daneben ein Loch für die Hand. „wald“ lässt Pfirsichbäume wachsen, „schnee“ und „herbst“ wechseln die Jahreszeit, „gesprengt“ = nach der Befreiung.
+
+Art: **außen** · Standardlicht: `sagentag` · Aliase: `five_peak_mountain`, `berg_gefaengnis` · Kamera bleibt im Raum: x -24…24, y 0.12…22, z -3…30
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wald` | Zahl (≥ 0, ≤ 1) | `0` | wie viele Pfirsichbäume stehen (0 = keine, 1 = Wald) |
+| `schnee` | true/false | `false` | Schnee auf Boden und Fels |
+| `herbst` | true/false | `false` | trockenes, gelbes Gras |
+| `gesprengt` | true/false | `false` | Berg zerborsten: nur noch Trümmer am Boden |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `davor` | `[0,0,2.6]` | 180° | stehen | – | direkt vor dem Kopf, Blick zum Berg |
+| `hand` | `[1.05,0.15,1.75]` | 0° | ablage | 0 | Loch für die Hand |
+| `kopf` | `[0,-1.12,1]` | 0° | stehen | – | im Felsspalt – nur der Kopf schaut heraus |
+| `links` | `[-1.7,0,2.6]` | 140° | stehen | – | links vor dem Berg |
+| `siegel` | `[0,2.35,1.72]` | 0° | ablage | 0 | Siegelzettel am Fels über dem Kopf |
+| `weg` | `[0,0,9]` | 180° | stehen | – | auf dem Weg zum Berg |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `nah` | der Kopf im Fels |
+| `totale` | der ganze Berg |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `garten_haus`
 
@@ -372,6 +549,190 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `haus_mit_garten`,
 | Fläche | Beschreibung |
 |---|---|
 | `huette` | Namensschild über der Tür der Hundehütte (0.62 × 0.18 m), ohne Text unsichtbar – z. B. „BUDDY“ |
+
+### `goetterofen`
+
+Der Ofen der Götter. „ansicht“ aussen: haushoher achteckiger Bronze-Ofen (Mitte [0,0,−3], runde Tür vorn auf 2 m Höhe) in einer dunklen Halle mit roten Säulen, Feuer darunter; „tuer“ 0–1 öffnet die Tür. „ansicht“ innen: dunkle Kammer (Radius 3), Glut am Boden, hinten eine polierte Wand; „tuer“ > 0 = helles Licht fällt durch die runde Öffnung rechts.
+
+Art: **innen** · Standardlicht: `ofenglut` · Aliase: `oven_of_the_gods`, `himmelsofen` · Kamera bleibt im Raum: x -7.5…7.5, y 0.2…8, z -2.6…14
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ansicht` | `aussen` \\| `innen` | `aussen` | Ofen von außen oder die Kammer innen |
+| `tuer` | Zahl (≥ 0, ≤ 1) | `0` | Tür offen (0–1) |
+| `feuer` | Zahl (≥ 0, ≤ 2) | `1` | Stärke der Glut |
+| `spiegel` | true/false | `false` | nur innen: hintere Wand als Spiegel – das Spiegelbild ist eine zweite Figur hinter der Scheibe (Scheibe bei z = −3.0; Figur bei z = a → Spiegelbild bei z = −6 − a, richtung = 180 − richtung) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `innen_mitte` | `[0,0,0]` | 0° | stehen | – | Mitte der Kammer (ansicht innen) |
+| `links` | `[-2.6,0,1.4]` | 35° | stehen | – | links |
+| `mitte` | `[0,0,1.6]` | 0° | stehen | – | vor dem Ofen |
+| `rechts` | `[2.6,0,1.4]` | -35° | stehen | – | rechts |
+| `spiegel` | `[0,1.3,-2.55]` | 0° | ablage | 1.3 | polierte Wand (ansicht innen) |
+| `tuer` | `[0,1.5,-0.55]` | 0° | stehen | – | in der offenen Tür |
+| `vor_tuer` | `[0,0,0.6]` | 180° | stehen | – | direkt vor der Tür |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | ganzer Ofen |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `schild` | Schild über der Ofentür (nur aussen) |
+
+### `gruseldaecher`
+
+Hoch über der Gruselstadt: breites, flaches Dach als Bühne für Kämpfe (9 × 6 m) mit Brüstung und zwei Schornsteinen, dahinter ein Meer aus schiefen Dächern mit hellen Dachfenstern und der Uhrturm links. Spots „first“ (Nachbardach hinten, erhöht) und „turm“ (oben auf dem Uhrturm). Mond = Requisit „mondauge“.
+
+Art: **außen** · Standardlicht: `gruselnacht` · Aliase: `spooky_rooftops`, `daecher_nacht` · Kamera bleibt im Raum: x -9…9, y 0.15…14, z -9…16
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fenster` | Zahl (≥ 0, ≤ 1) | `0.55` | Anteil heller Dachfenster |
+| `truemmer` | true/false | `false` | kaputte Ziegel, ein Schornstein umgestürzt (nach dem Kampf) |
+| `uhrzeit` | Zahl (≥ 0, ≤ 12) | `11.9` | Uhrzeit am Turm |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `first` | `[1.6,1.62,-7.6]` | 0° | stehen | 1.62 | First des Nachbardachs hinten |
+| `kamin_links` | `[-3.5,2.06,-1.7]` | 20° | stehen | 2.06 | oben auf dem linken Schornstein |
+| `kamin_rechts` | `[3.6,1.86,-1.9]` | -20° | stehen | 1.86 | oben auf dem rechten Schornstein |
+| `links` | `[-2.2,0,0.6]` | 40° | stehen | – | links |
+| `mitte` | `[0,0,0.6]` | 0° | stehen | – | Dachmitte |
+| `rechts` | `[2.2,0,0.6]` | -40° | stehen | – | rechts |
+| `turm` | `[-8.2,13.75,-20.4]` | 25° | stehen | 13.75 | oben auf dem Dachfirst des Uhrturms |
+| `vorne` | `[0,0,2.2]` | 180° | stehen | – | vorn, Blick nach hinten |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Dachbühne mit Dächermeer |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `gruselstadt`
+
+Enge Gasse einer unheimlichen Kleinstadt: schiefe Fachwerkhäuser, leuchtende Fenster, krumme Laternen, Kopfsteinpflaster, Uhrturm am Ende, Schilder „NO WHISTLING“. „fenster“ = Anteil heller Fenster, „laternen“ = wie viele Laternen-Paare vorn noch brennen (6 = alle, 0 = dunkel). Mond = Requisit „mondauge“.
+
+Art: **außen** · Standardlicht: `gruselnacht` · Aliase: `spooky_town`, `geisterstadt` · Kamera bleibt im Raum: x -3.4…3.4, y 0.2…14, z -22…15
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fenster` | Zahl (≥ 0, ≤ 1) | `0.65` | Anteil heller Fenster |
+| `laternen` | ganze Zahl (≥ 0, ≤ 6) | `6` | brennende Laternen-Paare, von vorn gezählt |
+| `schilder` | true/false | `true` | Schilder „NO WHISTLING“ |
+| `uhrzeit` | Zahl (≥ 0, ≤ 12) | `9` | Uhrzeit am Turm (9.5 = halb zehn) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `haustuer` | `[2,0.2,-0.75]` | -35° | stehen | 0.2 | auf der Stufe vor der Haustür der Schwestern (rechts) |
+| `hinten` | `[0,0,-8]` | 0° | stehen | – | weiter hinten |
+| `links` | `[-1.6,0,1.2]` | 25° | stehen | – | links |
+| `mitte` | `[0,0,1.5]` | 0° | stehen | – | Gassenmitte |
+| `rechts` | `[1.6,0,1.2]` | -25° | stehen | – | rechts |
+| `schild` | `[-2.35,0,2.6]` | 20° | stehen | – | beim Schild |
+| `weit` | `[0,0,-17]` | 0° | stehen | – | ganz hinten vor dem Uhrturm |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | die ganze Gasse mit Uhrturm |
+| `turm` | Blick hinauf zum Uhrturm |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `himmelsreich`
+
+Das Himmelsreich: Platz aus hellen Steinplatten auf einem Wolkenmeer, dahinter der große Palast, seitlich Säulen und Laternen, schwebende Felsen; „tor“ = großes Himmelstor hinten statt Palast (Textfläche „tor“), „thron“ = Thron des Himmels in der Mitte hinten, „zerstoert“ = Vision vom Angriff.
+
+Art: **außen** · Standardlicht: `himmelslicht` · Aliase: `heaven_palace`, `wolkenreich` · Kamera bleibt im Raum: x -22…22, y -4…20, z -7…28
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `aufbau` | `palast` \\| `tor` \\| `thron` \\| `rand` \\| `garten` | `palast` | palast = großer Palast hinten; tor = Himmelstor; thron = Thronhalle; rand = Wolkenrand zum Hinunterschauen; garten = Pfirsichgarten mit Tor |
+| `zerstoert` | true/false | `false` | umgestürzte Säulen und Trümmer |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `hinten` | `[0,0,-3.2]` | 0° | stehen | – | hinten vor dem Palast |
+| `links` | `[-2.4,0,1]` | 35° | stehen | – | links |
+| `mitte` | `[0,0,1]` | 0° | stehen | – | Platzmitte |
+| `rand` | `[0,0,4.6]` | 0° | stehen | – | vorderer Wolkenrand |
+| `rand_links` | `[-1.1,0,4.4]` | 10° | stehen | – | Rand links |
+| `rand_rechts` | `[1.1,0,4.4]` | -10° | stehen | – | Rand rechts |
+| `rechts` | `[2.4,0,1]` | -35° | stehen | – | rechts |
+| `thron` | `[0,1.3,-4.4]` | 0° | stehen | – | auf der Thronstufe (aufbau thron) |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `rand` | von unten auf den Wolkenrand |
+| `totale` | Platz mit Palast |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `tor` | Schild am Himmelstor (aufbau tor/garten) |
+
+### `himmelsweite`
+
+Weite Fluglandschaft für Wolkenritte und Sprünge: Wolken ringsum, unten Meer mit Inseln („unten: meer“), eine große Weltkugel („kugel“) oder nur Wolken („wolken“).
+
+Art: **außen** · Standardlicht: `sagentag` · Aliase: `cloud_sky`, `flugwelt` · Kamera bleibt im Raum: x -60…60, y -12…60, z -50…60
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `unten` | `meer` \\| `kugel` \\| `wolken` | `meer` | was unter den Wolken liegt |
+| `tiefe` | Zahl (≥ 0.1, ≤ 40) | `11` | „meer“: so weit liegt der Meeresspiegel unter y = 0 (0.3 = Bootsfahrt auf dem Meer) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-9,-0.5,0]` | 90° | schweben | – | links im Bild |
+| `mitte` | `[0,0,0]` | 90° | schweben | – | freie Luft |
+| `rechts` | `[9,1.2,0]` | 90° | schweben | – | rechts im Bild |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Seitenblick auf den Flug |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `kinderzimmer`
 
@@ -600,6 +961,359 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `erfinderwerkstat
 | `schild` | Warnschild an der Maschine (0.6 × 0.4 m), ohne Text „VORSICHT!“ |
 | `tafel` | Tafel an der linken Wand (2.4 × 1.2 m) – Formeln, Pläne, „E = Eis²“ |
 
+### `lebens_bad`
+
+Badezimmer aus Sicht eines Handys: riesige offene Toilette mit Wasser (Schüssel-Mitte x 0, z 0, Wasser bei y 1.5, Rand bei y 2.6), Spülkasten, Papierrolle rechts, Fenster links, Fliesen.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `giant_bathroom`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wandfarbe` | Farbe | `#a9dfe6` | Wandfliesen |
+| `wandfarbe2` | Farbe | `#8fd0da` | zweite Wandfliesen-Farbe |
+| `boden` | Farbe | `#f3f6f8` | Bodenfliesen |
+| `boden2` | Farbe | `#5f7f95` | zweite Bodenfliesen-Farbe |
+| `deckel` | true/false | `true` | Deckel hochgeklappt sichtbar |
+| `wasser` | Farbe | `#6fc6f2` | Wasserfarbe |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `boden` | `[1.6,0,3.4]` | 0° | stehen | – | auf dem Boden vor der Toilette |
+| `rand` | `[0,2.72,1.45]` | 0° | stehen | – | auf dem vorderen Rand der Brille |
+| `wasser` | `[0,0.75,0.05]` | 0° | stehen | – | steht im Wasser der Schüssel (Füße unter Wasser) |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `schuessel` | von oben in die Schüssel |
+| `totale` | auf die Toilette |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_boden`
+
+Schulflur aus Sicht eines Schuhs (etwa 5-mal so groß wie echt): glänzende Bodenfliesen, riesige Spinde mit Lüftungsschlitzen, Sockelleiste, Licht von der Tür rechts.
+
+Art: **innen** · Standardlicht: `lebens_studio` · Aliase: `giant_floor`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `spinde` | Farbe | `#3f7fd0` | Spinde |
+| `spinde2` | Farbe | `#f2b134` | jeder dritte Spind |
+| `boden` | Farbe | `#dfc9a2` | Fliesen |
+| `boden2` | Farbe | `#c2a476` | zweite Fliesenfarbe |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-1.1,0,0.1]` | 10° | stehen | – | links |
+| `mitte` | `[0,0,0]` | 0° | stehen | – | mitten auf dem Boden |
+| `rechts` | `[1.1,0,0.1]` | -10° | stehen | – | rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | über den Boden |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_erde`
+
+Schnitt durch Fußboden und Erde: oben Zimmerboden bei y 3.6 (Platz für den Router), darunter Erde mit Steinen und eine Wurm-Höhle (Boden y 0, x −1.7…1.7).
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `underground_section`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `erde` | Farbe | `#6b4327` | Erde |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `hoehle` | `[0,0,0.2]` | 0° | stehen | – | in der Höhle |
+| `oben` | `[0,3.6,0.2]` | 0° | stehen | – | auf dem Zimmerboden |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Schnitt |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_garten`
+
+Vorgarten im 3D-Trickfilm-Look, echte Größe: Plattenweg zur Kamera, Rasen mit Halmen und Blumen, rundes Häuschen mit Tür (z −4), Büsche, Zaun, Bäume, Wolken.
+
+Art: **außen** · Standardlicht: `lebens_studio` · Aliase: `cartoon_garden`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `haus` | Farbe | `#ff8a6b` | Hauswand |
+| `dach` | Farbe | `#4c6fb5` | Dach |
+| `tuer` | Farbe | `#2fa58c` | Haustür |
+| `rasen` | Farbe | `#6cc04a` | Rasen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-1.1,0,-0.4]` | 10° | stehen | – | links |
+| `rechts` | `[1.1,0,-0.4]` | -10° | stehen | – | rechts |
+| `weg` | `[0,0,0]` | 0° | stehen | – | auf dem Weg |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | auf das Haus |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_kueche`
+
+Freie Küche in echter Größe ohne Tisch und Stühle (viel Platz vor der Kamera): Schrankzeile links und rechts, Lücke für den sprechenden Kühlschrank bei x 0, z −0.9, Fenster, Schachbrettboden.
+
+Art: **innen** · Standardlicht: `lebens_studio` · Aliase: `open_kitchen`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wandfarbe` | Farbe | `#ffe3b8` | Wand |
+| `schrank` | Farbe | `#4fb3a2` | Schränke |
+| `nacht` | true/false | `false` | dunkles Fenster |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `davor` | `[0.8,0,0.3]` | -40° | stehen | – | davor |
+| `luecke` | `[0,0,-0.9]` | 0° | stehen | – | Kühlschrank-Platz |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | in die Küche |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_kuehl`
+
+Im Kühlschrank (Ding-Welt). teil fach = Glasfach bei y 0 (x −2.4…2.4, Rückwand z −2), darüber zweites Fach bei y 2.7; teil tuer = Innenseite der Kühlschranktür mit Flaschenbügel (Stehfläche y 0, Bügel bei z 0.75); teil gefrier = vereistes Gefrierfach; teil hinaus = Blick aus dem Kühlschrank in die dunkle Küche (Kamera bei z ≈ −2, Riese „lebens_du“ bei z ≈ 4).
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `inside_fridge`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `teil` | `fach` \\| `tuer` \\| `gefrier` \\| `hinaus` | `fach` | welcher Teil |
+| `essen` | true/false | `true` | Riesen-Lebensmittel im Hintergrund |
+| `waerme` | true/false | `false` | Tür: warmes Sonnenlicht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `hinten` | `[0,0,-1.2]` | 0° | stehen | – | ganz hinten an der Rückwand |
+| `links` | `[-1.1,0,0.1]` | 10° | stehen | – | links |
+| `mitte` | `[0,0,0]` | 0° | stehen | – | auf dem Glasfach |
+| `rechts` | `[1.1,0,0.1]` | -10° | stehen | – | rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | ins Fach |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_schrank`
+
+Enger Holzschrank (x −1.7…1.7, Rückwand z −1.4, Decke y 2.7) mit Schuhkarton, Staubsauger-Schlauch und Kabeln; „tueren“ = geschlossene Türen von außen (Vorderseite z 1.3).
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `dark_cupboard`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `holz` | Farbe | `#8a5a38` | Holz |
+| `tueren` | true/false | `false` | Türen zu, Blick von außen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | im Schrank |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | in den Schrank |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_spuele`
+
+Riesiges Spülbecken (Beckenboden y 0, x −3…3, Rückwand z −2.2), Fliesen dahinter; „wasser“ = Becken voll mit warmem Wasser und Schaum (Oberfläche y 0.55).
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `giant_sink`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fliese` | Farbe | `#bfe6dc` | Fliesen |
+| `wasser` | true/false | `false` | Wasser und Schaum |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | im Becken |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | ins Becken |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_tisch`
+
+Tischplatte aus Sicht eines Handys (y = 0, x −8…8, z −3…4.5), dahinter Platz für den Riesen „lebens_du“ (z ≈ −5, y ≈ −5.2), Wand mit Fenster; je nach „stil“ Küchen- oder Schreibtisch-Sachen in Riesengröße.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `giant_table`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stil` | `schreibtisch` \\| `kueche` \\| `leer` | `schreibtisch` | was auf dem Tisch steht |
+| `wandfarbe` | Farbe | `#ffd9a8` | Wandfarbe |
+| `holz` | Farbe | `#c98f55` | Tischplatte |
+| `fenster` | true/false | `true` | Fenster hinten links |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `kante` | `[0,0,4.2]` | 0° | stehen | – | an der vorderen Tischkante |
+| `links` | `[-1.1,0,0.1]` | 15° | stehen | – | links |
+| `mitte` | `[0,0,0]` | 0° | stehen | – | mitten auf dem Tisch |
+| `rechts` | `[1.1,0,0.1]` | -15° | stehen | – | rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | über den Tisch |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_winter`
+
+Verschneite Einfahrt in echter Größe: eigenes Haus links (Tür x −3.6, z −2.6), Nachbarhaus rechts (Tür x 4.2, z −4.6), Auto-Platz bei (0,0,0) mit Front nach +Z, Schneehaufen, Laterne, Zaun. „eisbahn“ = spiegelglatte Eisfläche vor dem Auto; „nacht“ = beleuchtete Fenster.
+
+Art: **außen** · Standardlicht: `lebens_wintertag` · Aliase: `snowy_driveway`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `haus` | Farbe | `#e2874c` | eigenes Haus |
+| `haus2` | Farbe | `#7fb3d5` | Nachbarhaus |
+| `eisbahn` | true/false | `false` | Eisfläche vor dem Auto |
+| `nacht` | true/false | `false` | Fenster und Laterne leuchten |
+| `himmel` | Farbe | `#8cc2f2` | Himmel |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `auto` | `[0,0,0]` | 0° | stehen | – | Auto-Platz |
+| `fahrer` | `[-1.5,0,0.7]` | 60° | stehen | – | neben dem Auto links |
+| `haustuer` | `[-3.6,0.16,-2]` | 20° | stehen | – | vor der eigenen Haustür |
+| `nachbar` | `[4.1,0.16,-4]` | -20° | stehen | – | vor der Tür des Nachbarn |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | auf die Einfahrt |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_wohnzimmer`
+
+Rundes Trickfilm-Wohnzimmer in echter Größe: Sofa hinten (z −1.6), Teppich, Fenster, Lampe, Pflanze, Bilder; viel Platz vorn. „tisch“ = runder Tisch mit kleinem Router in der Mitte (0, 0, 0.95).
+
+Art: **innen** · Standardlicht: `lebens_studio` · Aliase: `cartoon_living_room`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wandfarbe` | Farbe | `#8fc7c2` | Wand |
+| `sofa` | Farbe | `#f08a5d` | Sofa |
+| `teppich` | Farbe | `#f6d58a` | Teppich |
+| `tisch` | true/false | `false` | runder Tisch mit Router vorn |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0.2]` | 0° | stehen | – | auf dem Teppich |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | ins Zimmer |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `marktplatz`
 
 Autofreier Marktplatz: Kopfsteinpflaster, Brunnen, Rathaus mit Uhrturm, bunte Giebelhäuser, Marktstände, Café, Wimpelketten.
@@ -616,6 +1330,7 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `marktplatz_stadt`
 | `wimpel` | true/false | `true` | Wimpelketten über dem Platz |
 | `marktstaende` | true/false | `true` |  |
 | `tauben` | true/false | `true` |  |
+| `wolken` | true/false | `true` | Wolken am Himmel (nachts besser false) |
 
 **Spots**
 
@@ -657,6 +1372,77 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `marktplatz_stadt`
 | `marktstand_schild` | Schild am Obststand (1.4 × 0.45 m), ohne Text „FRISCH!“ |
 | `rathaus_schild` | Schild über den Rathaus-Arkaden (5 × 0.9 m), ohne Text „RATHAUS“ |
 
+### `meistertempel`
+
+Tempelhof des alten Meisters auf einem Berggipfel über den Wolken: Steinhof mit Sitzkissen, Lehrpodest, Pagode mit Vordertür und kleiner Hintertür, Laternen, Kiefern, Tor.
+
+Art: **außen** · Standardlicht: `sagentag` · Aliase: `master_temple`, `bergtempel` · Kamera bleibt im Raum: x -14…14, y 0.3…14, z -4.6…20
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tor` | true/false | `false` | Tor vorn (z = 9.4) zeigen – Kamera dann im Hof oder draußen davor |
+| `kissen` | true/false | `true` | Reihen roter Sitzkissen im Hof |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `hintertuer` | `[5.7,0,-1.4]` | 180° | stehen | – | vor der kleinen Hintertür rechts |
+| `links` | `[-2.2,0,1.6]` | 150° | stehen | – | links im Hof |
+| `mitte` | `[0,0,1.6]` | 180° | stehen | – | Hofmitte, Blick zum Podest |
+| `podest` | `[0,0.5,-1.9]` | 0° | stehen | – | Lehrpodest |
+| `rand` | `[-6.6,0,3.6]` | -60° | stehen | – | Rand mit Wolkenblick |
+| `rechts` | `[2.2,0,1.6]` | -150° | stehen | – | rechts im Hof |
+| `tor` | `[0,0,8.6]` | 0° | stehen | – | am Tor vorn |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `hintertuer` | kleine Hintertür |
+| `totale` | Hof mit Pagode |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `olymp`
+
+Der Olymp: runder Marmorplatz über den Wolken, Halbkreis aus riesigen weißen Säulen mit goldenen Kapitellen, hinten der Stufen-Thron des Zeus unter einem Giebel mit goldenem Blitz, links und rechts Feuerschalen.
+
+Art: **außen** · Standardlicht: `himmelslicht` · Aliase: `olympus`, `house_of_zeus` · Kamera bleibt im Raum: x -15…15, y 0.12…13, z -9…24
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `thron` | true/false | `true` | Thron und Giebel hinten |
+| `feuer` | true/false | `true` | Feuer in den Schalen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-2.2,0,1.4]` | 60° | stehen | – | links |
+| `mitte` | `[0,0,1]` | 0° | stehen | – | Platzmitte |
+| `rechts` | `[2.2,0,1.4]` | -60° | stehen | – | rechts |
+| `thron` | `[0,1.95,-5.1]` | 0° | sitzen | 1.95 | auf dem Thron |
+| `vor_thron` | `[0,0,-1.6]` | 180° | stehen | – | vor den Stufen, Blick zum Thron |
+| `vorn` | `[0,0,4]` | 0° | stehen | – | vorn |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `thron` | von unten zum Thron |
+| `totale` | Platz mit Thron |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `park`
 
 Stadtpark mit Ententeich (auch gefroren), Holzsteg, Bänken, Kiesweg, Bäumen und Spielplatz.
@@ -672,6 +1458,7 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `stadtpark`, `ente
 | `teich` | `wasser` \\| `eis` | `wasser` | Teich mit Wasser oder zugefroren (Eisfläche zum Schlittschuhfahren) |
 | `enten` | ganze Zahl (≥ 0, ≤ 6) | `3` | feste Enten auf dem Teich (bewegte Enten: Requisit „ente“) |
 | `seerosen` | true/false | `true` | Seerosen auf dem Wasser (nicht bei Eis) |
+| `wolken` | true/false | `true` | Wolken am Himmel (nachts und bei rotem Himmel besser false) |
 | `spielplatz` | true/false | `true` |  |
 
 **Spots**
@@ -763,6 +1550,37 @@ Art: **innen** · Standardlicht: `innen_nacht` · Aliase: `weltraum`, `raumschif
 | Fläche | Beschreibung |
 |---|---|
 | `bildschirm` | großer Bildschirm an der linken Wand (2.2 × 1.2 m), leuchtend |
+
+### `riesenmeer`
+
+Das Meer aus Sicht eines Riesen (alles winzig): Wasser bis zum Horizont, kleine Inseln mit Häuschen und Leuchtturm, Segelschiffchen, Wölkchen auf Brusthöhe. Der Riese steht mit den Knien im Wasser (Wasserlinie bei y = 0.52).
+
+Art: **außen** · Standardlicht: `sagentag` · Aliase: `giant_sea`, `miniwelt` · Kamera bleibt im Raum: x -20…20, y 0.62…14, z -12…24
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schiffe` | ganze Zahl (≥ 0, ≤ 14) | `8` | Zahl der Segelschiffchen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-2.6,0,-0.4]` | 30° | stehen | – | zweiter Riese links |
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Riese im Wasser |
+| `rechts` | `[2.6,0,-0.4]` | -30° | stehen | – | zweiter Riese rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `schiff` | von einem Schiffchen hoch zum Riesen |
+| `totale` | Riese im Meer |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `schulflur`
 
@@ -1128,6 +1946,110 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `l
 | `schild_gang` | Hängeschild über dem mittleren Gang (1.6 × 0.5 m), ohne Text „SÜSSES“ |
 | `schild_truhen` | Hängeschild über den Truhen (1.6 × 0.5 m), ohne Text „TIEFKÜHL“ |
 
+### `titanenfeld`
+
+Schlachtfeld im Krieg der Titanen: verbrannte Ebene mit glühenden Rissen, zersplitterte Zackenberge, in der Luft schwebende Bergbrocken, zerbrochene Marmorsäulen. „brocken“ = wie viele Felsen fliegen, „glut“ = Risse leuchten.
+
+Art: **außen** · Standardlicht: `titanensturm` · Aliase: `titan_war`, `battlefield` · Kamera bleibt im Raum: x -26…26, y 0.12…26, z -14…34
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `brocken` | ganze Zahl (≥ 0, ≤ 30) | `12` | schwebende Bergbrocken |
+| `glut` | Zahl (≥ 0, ≤ 2) | `1` | Leuchten der Risse |
+| `matsch` | true/false | `false` | nasser Lehmboden mit Pfützen (Regen-Szenen) statt Glut |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `hinten` | `[0,0,-10]` | 0° | stehen | – | hinten, Platz für einen Titanen |
+| `links` | `[-2,0,2]` | 40° | stehen | – | links |
+| `mitte` | `[0,0,2]` | 0° | stehen | – | Mitte |
+| `rechts` | `[2,0,2]` | -40° | stehen | – | rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von unten zu den Bergen |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `totenamt`
+
+Das Amt der Toten: dunkler Amts-Saal mit endlosen Rollen-Regalen, Schalter-Tresen, Anzeige „NOW SERVING …“, Warteschlangen-Seil, Laternen mit grünem Feuer. Spot „buch“ = Pult für das große Buch. „nummer“ = Zahl auf der Anzeige.
+
+Art: **innen** · Standardlicht: `totenlicht` · Aliase: `office_of_the_dead`, `amt_der_toten` · Kamera bleibt im Raum: x -7.4…7.4, y 0.3…6.6, z -4.2…14
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nummer` | Text (≤ 8 Zeichen) | `342` | Zahl auf der Aufruf-Anzeige |
+| `chaos` | true/false | `false` | Rollen liegen überall herum (nach dem Löschen) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `buch` | `[0,1.22,-1.5]` | 0° | ablage | 1.22 | auf dem Tresen |
+| `links` | `[-2,0,1.2]` | 150° | stehen | – | links |
+| `mitte` | `[0,0,1.4]` | 180° | stehen | – | Mitte, Blick zum Tresen |
+| `rechts` | `[2,0,1.2]` | -150° | stehen | – | rechts |
+| `richter` | `[0,0.55,-2.9]` | 0° | stehen | – | Richter hinter dem Tresen |
+| `schreiber` | `[-2.6,0.55,-2.9]` | 0° | stehen | – | Schreiber links hinter dem Tresen |
+| `schreiber2` | `[2.6,0.55,-2.9]` | 0° | stehen | – | Schreiber rechts hinter dem Tresen |
+| `tresen` | `[0,1.22,-1.5]` | 0° | stehen | – | oben auf dem Tresen |
+| `warten` | `[-4.6,0,3.6]` | 120° | stehen | – | Wartebereich links |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | ganzer Amts-Saal |
+| `tresen` | Tresen mit Richter |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+| Fläche | Beschreibung |
+|---|---|
+| `anzeige` | Aufruf-Anzeige über dem Tresen |
+
+### `totenfluss`
+
+Der Totenfluss Styx in der Unterwelt: schwarze Schlucht mit Zackenfelsen und hängenden Steinspitzen, in der Mitte ein türkis leuchtender Fluss von hinten nach vorn, links und rechts flaches Ufer, blaue Kristall-Lichter.
+
+Art: **außen** · Standardlicht: `stygisch` · Aliase: `river_styx`, `styx` · Kamera bleibt im Raum: x -6.5…6.5, y 0.12…7.5, z -10…16
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `glut` | Zahl (≥ 0, ≤ 2) | `1` | Leuchten des Flusses |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `ufer` | `[-2.3,0,1.6]` | 60° | stehen | – | linkes Ufer, Blick zum Fluss |
+| `ufer_rechts` | `[2.4,0,1.6]` | -60° | stehen | – | rechtes Ufer |
+| `vorn` | `[-2.2,0,4]` | 0° | stehen | – | linkes Ufer vorn |
+| `wasser` | `[0,-0.35,-0.6]` | 0° | stehen | – | mitten im Fluss |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Flusslauf in die Schlucht |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `uhrmacherwerkstatt`
 
 Gemütliche, geheimnisvolle Uhrmacher-Werkstatt: Wand voller Uhren, große Standuhr, Werkbank mit Bankerlampe und Lupe, Ladentheke mit Taschenuhren, Schaufenster mit Regen draußen, Staub im Licht.
@@ -1231,6 +2153,41 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `forest`, `lichtun
 |---|---|
 | `wegweiser` | Brett am Wegweiser (1.0 × 0.3 m), ohne Text „ZUM SEE“ |
 
+### `wasserfallhoehle`
+
+Geheime Höhle hinter dem Wasserfall: großer Raum mit Steinthron, langer Festtafel voller Früchte, Laternen, Hängebrücke aus Fels; hinten leuchtet der Wasservorhang (Requisit „wasserfall“ auf Spot „vorhang“). „fest“ = Party mit Wimpeln.
+
+Art: **innen** · Standardlicht: `hoehlenlicht` · Aliase: `water_curtain_cave`, `affenhoehle` · Kamera bleibt im Raum: x -6.4…6.4, y 0.3…6.4, z -5.6…11
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fest` | true/false | `true` | Wimpel, Früchteberge, viele Laternen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `lager` | `[3.3,0,0.6]` | -60° | stehen | – | ruhige Ecke rechts mit Strohlager |
+| `links` | `[-2.3,0,1]` | 35° | stehen | – | links |
+| `mitte` | `[0,0,0.8]` | 0° | stehen | – | Höhlenmitte |
+| `rechts` | `[2.3,0,1]` | -35° | stehen | – | rechts |
+| `thron` | `[0,0.92,-2.9]` | 0° | stehen | – | auf dem Thronpodest |
+| `tisch` | `[-3.4,0.86,-0.6]` | 90° | ablage | 0.86 | Festtafel links |
+| `vorhang` | `[0,0,-6.4]` | 0° | ablage | 0 | Wasservorhang hinten |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `thron` | Thron |
+| `totale` | ganze Höhle |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `weltall`
 
 Offenes Weltall mit buntem Nebel-Himmel und Sternen; links ein kleiner Feuerplanet mit Lava und Vulkanen, rechts ein kleiner Eisplanet, auf denen Figuren stehen – in der Mitte viel Platz (z. B. für den „riesentropfen“).
@@ -1273,6 +2230,71 @@ Art: **außen** · Standardlicht: `weltall` · Aliase: `offenes_all`, `sternenme
 | `mitte` | auf die Mitte (den Tropfen) |
 | `totale` | alles auf einmal: beide Planeten, die Mitte und der Himmel darüber |
 | `weit` | von weit weg, viel Himmel über der Mitte (für das Gesicht des Weltalls) |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `weltende`
+
+Der Felsen am Ende der Welt: schmale Klippe über einem dunklen Meer, hinten eine hohe, glatte Felswand (Vorderseite bei z ≈ −1.6) mit Platz für Ketten, ringsum Zackenfelsen im Wasser.
+
+Art: **außen** · Standardlicht: `sturmende` · Aliase: `end_of_the_world`, `caucasus_cliff` · Kamera bleibt im Raum: x -12…12, y 0.12…14, z -1…24
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schnee` | true/false | `false` | Schnee auf den Kanten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `davor` | `[0,0,1.4]` | 180° | stehen | – | vor dem Felsen, Blick zur Wand |
+| `fels` | `[0,0.55,-1.05]` | 0° | stehen | 0.55 | auf dem Vorsprung direkt vor der Felswand (hier wird gefesselt) |
+| `kante` | `[0,0,4.6]` | 0° | stehen | – | Klippenkante, Blick aufs Meer |
+| `links` | `[-1.7,0,0.9]` | 130° | stehen | – | links, Blick zum Felsen |
+| `rechts` | `[1.8,0,0.8]` | -130° | stehen | – | rechts, Blick zum Felsen |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Klippe und Wand |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `weststrasse`
+
+Die endlos lange Straße nach Westen: heller Sandweg durch grüne Hügel bis zu den fernen Bergen, rechts ein breiter Fluss (Wasserkante bei x ≈ 3.4), links Bäume und ein Meilenstein.
+
+Art: **außen** · Standardlicht: `sagentag` · Aliase: `road_west`, `journey_road` · Kamera bleibt im Raum: x -22…22, y 0.15…18, z -30…26
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stein` | Text (≤ 24 Zeichen) | `INDIA\|108,000 LI` | Text auf dem Meilenstein („\|“ = neue Zeile, leer = ohne Stein) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `fluss` | `[6,-0.5,0]` | -90° | ablage | 0 | mitten im Fluss |
+| `rast` | `[-3.2,0,1.6]` | 30° | stehen | – | Rastplatz im Gras links |
+| `ufer` | `[2.7,0,1]` | 90° | stehen | – | am Flussufer, Blick zum Wasser |
+| `weg` | `[0,0,2]` | 0° | stehen | – | auf dem Weg |
+| `weg_links` | `[-1.2,0,2]` | 0° | stehen | – | auf dem Weg links |
+| `weg_rechts` | `[1.2,0,2]` | 0° | stehen | – | auf dem Weg rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße bis zum Horizont |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -1337,6 +2359,54 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `living_room`, `s
 
 Im Drehbuch unter `"requisiten"` einer Szene: `{"id": "kuchen1", "typ": "kuchen", "spot": "tisch"}` (oder `"pos"`, oder `"an": "mia.hand_rechts"`), dazu die Parameter flach im selben Objekt. Allgemeine Felder: `id`, `typ`, `spot`, `pos`, `richtung`, `groesse` (Faktor), `an`, `von`, `bis`, `notiz`.
 
+### `affenhand`
+
+Kleiner Affenarm mit Hand, der vom Bildrand hereinragt (Ursprung = Schulterende, Arm zeigt nach oben); wackelt sachte. „haelt“ = Pfirsich, Plüschaffe oder nichts. · Größe ≈ 0.6 m · Halten: mit einer Hand · Aliase: `monkey_hand`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fell` | Farbe | `#c98a45` | Fell |
+| `haelt` | `nichts` \\| `pfirsich` \\| `pluesch` | `nichts` | was die Hand hält |
+| `winken` | Zahl (≥ 0, ≤ 1) | `0.5` | wie stark sie winkt |
+
+### `affenschwanz`
+
+Verräterischer Affenschwanz, der hinter einem Ding hervorschaut und wedelt (für Verwandlungen; Ursprung = Ansatz). · Größe ≈ 0.8 m · Halten: mit einer Hand · Aliase: `monkey_tail`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fell` | Farbe | `#b8732f` | Fell |
+
+### `affentempel`
+
+Kleiner roter Tempel (3 m breit), der in Wahrheit der Affenkönig ist: zwei runde Fenster als Augen, die nervös hin und her schauen, ein Tor als Mund mit Zähnen – und hinten ragt statt einer Fahnenstange ein pelziger Affenschwanz hoch (mit Fähnchen). Effekt „oeffnen“: die Augen werden riesig (erwischt!). · Größe ≈ 3 m · Halten: mit einer Hand · Aliase: `monkey_temple`, `verwandlungstempel`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fell` | Farbe | `#b8732f` | Farbe des Schwanzes |
+| `dach` | Farbe | `#1f8a86` | Dachfarbe |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (1 = erwischt) |
+
+### `ameisenzug`
+
+Winzige Block-Ameisen (0.16 m lang) laufen in einer Reihe von links nach rechts über den Weg und tragen weiße Babys über dem Kopf. „jubel“ = sie bleiben stehen und hüpfen. Ursprung = Boden, Mitte der Reihe. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `ants`, `ant_parade`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 60) | `14` | wie viele |
+| `laenge` | Zahl (≥ 0.4, ≤ 14) | `3` | Länge der Reihe (m) |
+| `tempo` | Zahl (≥ 0, ≤ 2) | `0.25` | Laufgeschwindigkeit (m/s) |
+| `jubel` | true/false | `false` | stehen bleiben und hüpfen |
+| `masse` | Zahl (≥ 0.3, ≤ 6) | `1` | Größe jeder Ameise |
+
+### `amtshut`
+
+Loser schwarzer Beamtenhut mit zwei langen Flügeln (zum Wegwerfen oder Aufsetzen; Ursprung = Unterkante). · Größe ≈ 0.8 m · Halten: mit einer Hand · Aliase: `official_hat`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stein` | Farbe | `#7fe8c0` | Edelstein vorn |
+
 ### `anime_basaltsaeule`
 
 Sechseckige Basaltsäule mit hellgrün leuchtender Spitze (Säulenbeben) – mit „bewegen“ aus dem Boden schießen lassen. · Größe ≈ 2 m · Halten: mit einer Hand · Aliase: –
@@ -1374,6 +2444,18 @@ Zwei Aufzug-Schiebetüren im Rahmen (fahren mit „oeffnen“ auseinander). · G
 |---|---|---|---|
 | `farbe` | Farbe | `#b9c0c8` | Stahl |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = offen (animiert: Effekt „oeffnen“) |
+
+### `augenpaar`
+
+Zwei leuchtende Augen, die im Dunkeln aufgehen (Effekt „oeffnen“; schließen mit zu=true = blinzeln). Ursprung = Mitte zwischen den Augen, schauen nach +Z. · Größe ≈ 0.7 m · Halten: mit einer Hand · Aliase: `eyes_in_the_dark`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffb81f` | Augenfarbe |
+| `abstand` | Zahl (≥ 0.1, ≤ 4) | `0.36` | Abstand der Augenmitten |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+| `boese` | Zahl (≥ 0, ≤ 1) | `0.35` | Schräge der Lider |
+| `schwanken` | Zahl (≥ 0, ≤ 1) | `0.3` | leichtes Schweben |
 
 ### `auspack_geschenk`
 
@@ -1433,6 +2515,15 @@ Großer, eckiger Parkbaum mit einem schweren Ast, der zur Seite (+X) ragt – kn
 | `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der auch der Wind stillsteht (Zeit angehalten; 0 = nie) |
 | `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der er wieder weht (0 = bleibt still) |
 
+### `berghammer`
+
+Großer Kriegshammer: Holzstiel mit Lederband, Kopf aus einem Felsblock mit Bronzebändern. „groesse“ macht ihn riesig (das Kind schleppt ihn). · Größe ≈ 1.6 m · Halten: mit einer Hand · Aliase: `mountain_hammer`, `giant_hammer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stein` | Farbe | `#6f7688` | Farbe des Steins |
+| `glut` | Zahl (≥ 0, ≤ 2) | `0` | Leuchten der Bronze |
+
 ### `besen`
 
 Besen (1.45 m) mit rotem Kopf, Borsten oben. In der hängenden Hand steht er senkrecht neben dem Kopf (Gesicht frei), zeigt der Arm nach vorn, neigt er sich mit nach vorn (Geste „schrubben“). · Größe ≈ 1.5 m · Halten: mit einer Hand · Aliase: `broom`, `schrubber`, `hexenbesen`
@@ -1452,6 +2543,23 @@ Kinderbett mit Kissen und Decke (Liegehöhe ≈ 0.52 m, Kopfende hinten). · Gr�
 |---|---|---|---|
 | `farbe` | Farbe | `#7ec8f2` | Bettdecke |
 | `rahmen` | Farbe | `#c08a5a` | Holzrahmen |
+
+### `bisssonne`
+
+Große Block-Sonne (Ø 5 m) aus leuchtenden Würfeln; „oeffnen“ 0 = ganz, 1 = rechts oben fehlt ein großer Biss mit Zahnspuren, das Licht wird schwächer. Ursprung = Mitte. · Größe ≈ 5 m · Halten: mit einer Hand · Aliase: `bitten_sun`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | abgebissen |
+| `helligkeit` | Zahl (≥ 0, ≤ 4) | `1` | Licht |
+
+### `bluetenkranz`
+
+Kranz aus rosa und weißen Blüten (0.5 m) zum Werfen oder Umhängen. · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `garland`, `flower_wreath`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff8fbf` | Blüten |
 
 ### `blumenbeet`
 
@@ -1478,6 +2586,16 @@ Glas voller bunter Bonbons mit Deckel. · Größe ≈ 0.35 m · Halten: mit beid
 | `deckel` | Farbe | `#e0403a` |  |
 | `radius` | Zahl (≥ 0.06, ≤ 0.5) | `0.12` |  |
 | `hoehe` | Zahl (≥ 0.1, ≤ 1) | `0.3` |  |
+
+### `bruchschwert`
+
+Großes Klötzchen-Schwert (1.3 m); Effekt „oeffnen“: die Klinge bricht ab und die Spitze fällt herunter. · Größe ≈ 1.3 m · Halten: mit einer Hand · Aliase: `breaking_sword`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#cfd8e6` | Klinge |
+| `griff` | Farbe | `#7a4a2a` | Griff |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (1 = zerbrochen) |
 
 ### `buch`
 
@@ -1516,6 +2634,26 @@ Donut mit Zuckerguss. · Größe ≈ 0.15 m · Halten: mit einer Hand · Aliase:
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#f6a5c0` | Guss |
+
+### `dreikopfhund`
+
+Riesiger dunkler Block-Hund mit drei Köpfen (3.2 m hoch), glühende Augen, Bronze-Halsbänder. „oeffnen“ 0 = böse (knurrt, Augen rot, Schwanz steif), 1 = fröhlich (Zungen raus, Schwanz wedelt, Augen gelb, hüpft). „tempo“ > 0 = läuft auf der Stelle (mit „bewegen“ kombinieren). „hammer“ = trägt einen Hammer im mittleren Maul. Ursprung = Boden, blickt nach +Z. · Größe ≈ 3.2 m · Halten: mit einer Hand · Aliase: `three_headed_dog`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | fröhlich |
+| `tempo` | Zahl (≥ 0, ≤ 4) | `0` | Laufbewegung |
+| `hammer` | true/false | `false` | Hammer im Maul |
+| `farbe` | Farbe | `#443d5a` | Fell |
+
+### `dreispiegel`
+
+Goldener Handspiegel aus drei Feldern: links ein blaues trauriges, in der Mitte ein rotes wütendes, rechts ein violettes ängstliches Gesicht. „zeigt“ = welche Felder leuchten (0 = keins, 1 = wütend, 2 = + traurig, 3 = alle), „licht“ = Leuchten. Ursprung = Unterkante des Griffs; Vorderseite +Z. · Größe ≈ 1.4 m · Halten: mit einer Hand · Aliase: `truth_mirror`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zeigt` | ganze Zahl (≥ 0, ≤ 3) | `3` | 0–3 Felder leuchten |
+| `licht` | Zahl (≥ 0, ≤ 2) | `0.5` | Leuchten |
 
 ### `einkaufswagen`
 
@@ -1568,6 +2706,40 @@ Fahrrad mit Korb. · Größe ≈ 1.6 m · Halten: mit beiden Händen · Aliase: 
 |---|---|---|---|
 | `farbe` | Farbe | `#2ec4b6` | Rahmen |
 
+### `falschbart`
+
+Abgenommener falscher Bart mit Gummiband (in der Hand oder am Boden). · Größe ≈ 0.45 m · Halten: mit einer Hand · Aliase: `fake_beard`
+
+_keine Parameter_
+
+### `felsgang`
+
+Langer Gang aus dunklen Felsblöcken (4.4 m breit, 5 m hoch) entlang der Z-Achse, mit bläulichen Kristallen; „ausgang“ = helles Sonnenloch am hinteren Ende (−Z). Kamera und Figuren stehen im Gang (Boden y=0). Ursprung = Mitte des Bodens. · Größe ≈ 26 m · Halten: mit einer Hand · Aliase: `rock_tunnel`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laenge` | Zahl (≥ 8, ≤ 60) | `26` | Länge |
+| `ausgang` | true/false | `false` | Licht am hinteren Ende (−Z) |
+| `kristall` | Farbe | `#4fd0e0` | Farbe der Kristalle |
+| `glut` | Zahl (≥ 0, ≤ 3) | `1` | Leuchten der Kristalle |
+
+### `felskette`
+
+Dicke Kette aus eckigen Gliedern vom Ursprung (Ringöse) bis „zu“ (Versatz in m), hängt durch; am Ende eine Schelle fürs Handgelenk. „offen“ 1 = Schelle steht offen und die Kette hängt schlaff nach unten, 0 = straff und zu; Effekt „oeffnen“ bewegt es. „lang“ 0–1 (Grundstand) lässt sie nicht wachsen – dafür „wachsend“: dann schießt sie mit „oeffnen“ von 0 auf volle Länge. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `chain`, `rock_chain`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zu` | [x, y, z] | `[1,-1,0.3]` | Ende relativ zum Ursprung |
+| `farbe` | Farbe | `#9aa2b4` | Farbe |
+| `glut` | Zahl (≥ 0, ≤ 3) | `0` | Leuchten |
+| `leucht` | Farbe | `#ffb62e` | Leuchtfarbe |
+| `dicke` | Zahl (≥ 0.2, ≤ 6) | `1` | Dicke |
+| `durchhang` | Zahl (≥ 0, ≤ 4) | `0.15` | Durchhang (m) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 1 = Schelle offen, Kette schlaff |
+| `wachsend` | true/false | `false` | „oeffnen“ zieht die Kette vom Ursprung bis zum Ende aus |
+| `schelle` | true/false | `true` | Schelle am Ende |
+| `oese` | true/false | `true` | Ringöse am Anfang |
+
 ### `fernseher`
 
 Fernseher auf einem Lowboard mit eigenem Bildschirmtext (z. B. „EILMELDUNG“). · Größe ≈ 1.2 m · Halten: mit beiden Händen · Aliase: `tv`, `fernsehen`
@@ -1578,6 +2750,104 @@ Fernseher auf einem Lowboard mit eigenem Bildschirmtext (z. B. „EILMELDUNG“)
 | `hintergrund` | Farbe | `#1f6fd1` | Bildschirmfarbe bei Text |
 | `textfarbe` | Farbe | `#ffffff` |  |
 | `lowboard` | true/false | `true` | mit Möbel darunter |
+
+### `fesselpfahl`
+
+Rote Säule mit goldenen Ringen und dicken Seilen (Figur 0.42 m davor stellen, dann laufen die Seile um den Bauch). · Größe ≈ 3.4 m · Halten: mit einer Hand · Aliase: `rope_pillar`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `seile` | ganze Zahl (≥ 1, ≤ 8) | `4` | Seilwindungen |
+| `breite` | Zahl (≥ 0.3, ≤ 2) | `0.56` | Seilradius |
+| `tief` | Zahl (≥ 0.1, ≤ 3) | `0.62` | Höhe des untersten Seils |
+
+### `feuerdorf`
+
+Viele kleine Feuer mit Hütten im dunklen Tal (für den Ort „erdnacht“): „offen“ 0 = alles dunkel, 1 = überall Feuer; Effekt „oeffnen“ zündet sie nacheinander von vorn nach hinten an, sodass die Erde wie ein Sternenhimmel aussieht. Ursprung = Talmitte am Boden. · Größe ≈ 20 m · Halten: mit einer Hand · Aliase: `first_fires`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 4, ≤ 220) | `110` | wie viele Feuer |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Anteil der brennenden Feuer |
+| `huetten` | true/false | `true` | kleine Hütten daneben |
+
+### `feuerhalm`
+
+Hohler grüner Stängel (Riesen-Fenchel), oben glimmt das gestohlene Götterfeuer als kantige Flamme mit warmem Licht. „flamme“ = Größe. · Größe ≈ 0.9 m · Halten: mit einer Hand · Aliase: `fire_stalk`, `fennel_stalk`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `flamme` | Zahl (≥ 0, ≤ 4) | `1` | Größe der Flamme |
+| `licht` | Zahl (≥ 0, ≤ 3) | `1` | Stärke des Lichts |
+
+### `feuerkreis`
+
+Viele kleine Lehmmenschen (0.45 m) stehen in zwei Ringen (Radius „radius“) und halten kleine Feuer hoch; „oeffnen“ 0 = weit außen und dunkel, 1 = der Kreis ist geschlossen, alle Feuer brennen hell. Vorn (+Z) ist eine Lücke für die Kamera. Ursprung = Mitte am Boden. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `circle_of_fires`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.8, ≤ 8) | `2.2` | Radius (m) |
+| `anzahl` | ganze Zahl (≥ 6, ≤ 60) | `26` | wie viele |
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | Kreis geschlossen |
+| `helligkeit` | Zahl (≥ 0, ≤ 4) | `1` | Licht |
+
+### `fingerhimmel`
+
+Riesiger Fingerabdruck am Himmel (leuchtende Rillen, wächst mit dem Effekt „oeffnen“ von innen nach außen auf). Groß und weit weg hinstellen („breite“ 40–120 m), schaut nach +Z. · Größe ≈ 60 m · Halten: mit einer Hand · Aliase: `fingerprint_sky`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `breite` | Zahl (≥ 1, ≤ 400) | `60` | Durchmesser in Metern |
+| `farbe` | Farbe | `#ffcf6a` | Farbe der Rillen |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+| `staerke` | Zahl (≥ 0.1, ≤ 1) | `0.8` | Deckkraft |
+
+### `fingersaeulen`
+
+Fünf riesige Säulen am Ende der Welt, die in Wahrheit die Finger einer Hand sind: drei Glieder mit Rillen, oben runde Kuppen. Mit „oeffnen“ (0 → 1) krümmen sie sich nach vorn (+Z) und schließen sich über der Mitte zur Faust. „schrift“ steht vorn auf der mittleren Säule. Ursprung = Boden in der Mitte. · Größe ≈ 24 m · Halten: mit einer Hand · Aliase: `five_pillars`, `giant_fingers`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d9a24c` | Farbe |
+| `rille` | Farbe | `#8f5f22` | Farbe der Rillen |
+| `glut` | Zahl (≥ 0, ≤ 1) | `0.12` | Leuchten |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Krümmung: 0 = gerade Säulen, 1 = Faust |
+| `schrift` | Text (≤ 40 Zeichen) | "" | Text auf der mittleren Säule, „\|“ = neue Zeile (leer = nichts) |
+| `schrifthoehe` | Zahl (≥ 0, ≤ 14) | `1.3` | Höhe der Schriftmitte |
+| `schriftbreite` | Zahl (≥ 0.5, ≤ 4) | `2.4` | Breite der Schrift |
+
+### `fischschwarm`
+
+Bunte Klötzchen-Fische, die im Kreis um die Mitte schwimmen („radius“, „hoehe“ = Streuung nach oben). · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `fish_school`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | Zahl (≥ 1, ≤ 80) | `18` | Fische |
+| `radius` | Zahl (≥ 0.5, ≤ 20) | `5` | Kreisradius (m) |
+| `hoehe` | Zahl (≥ 0, ≤ 10) | `2.5` | Höhenstreuung (m) |
+| `tempo` | Zahl (≥ 0.02, ≤ 3) | `0.35` | Runden-Tempo |
+| `masse` | Zahl (≥ 0.3, ≤ 4) | `1` | Größe der Fische |
+
+### `floss`
+
+Kleines Holzfloß mit Mast und geflicktem Segel (2 m), schaukelt auf den Wellen. · Größe ≈ 2.2 m · Halten: mit beiden Händen · Aliase: `raft`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `segel` | Farbe | `#ffe9c2` | Segel |
+
+### `flussdrache`
+
+Weißer Würfel-Drache mit goldener Mähne: Kopf mit Maul (Effekt „oeffnen“ = Maul auf), langer Leib aus Würfeln, der in Bögen aus dem Boden/Wasser ragt und sich schlängelt. Ursprung = Boden unter dem Kopf, schaut nach +Z. · Größe ≈ 7 m · Halten: mit einer Hand · Aliase: `river_dragon`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f4f1e6` | Leib |
+| `maehne` | Farbe | `#f2b632` | Mähne und Hörner |
+| `hoehe` | Zahl (≥ 0.5, ≤ 8) | `3` | Höhe des Kopfes |
+| `glieder` | ganze Zahl (≥ 6, ≤ 40) | `22` | Anzahl Würfel im Leib |
+| `tempo` | Zahl (≥ 0, ≤ 4) | `1` | Schlängel-Tempo |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0.15` | Maul offen |
 
 ### `fussball`
 
@@ -1648,6 +2918,52 @@ Riesige Götterhand aus leuchtenden, halb durchsichtigen Goldwürfeln (1 = etwa 
 | `licht` | Zahl (≥ 0, ≤ 4) | `1` | warmes Licht vor der Handfläche auf die Umgebung (0 = keins, spart Rechenzeit) |
 | `schweben` | ganze Zahl (≥ 0, ≤ 120) | `28` | kleine Goldwürfel, die vom Arm aufsteigen |
 
+### `goldfischglas`
+
+Rundes Goldfischglas mit Klötzchen-Goldfisch, Kies und Pflanze (Ursprung = Boden). „glas“ false = nur der Fisch in einer Wasserkugel (Ursprung = Mitte). „erschrocken“ = riesige Augen. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `goldfish_bowl`, `goldfisch`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse_glas` | Zahl (≥ 0.05, ≤ 6) | `0.42` | Durchmesser (m) |
+| `glas` | true/false | `true` | mit Glas |
+| `erschrocken` | true/false | `false` | guckt entsetzt |
+| `schwimmt` | Zahl (≥ 0, ≤ 4) | `1` | wie schnell er seine Runden dreht (0 = schaut zur Kamera) |
+| `fisch` | Farbe | `#ff8a1f` | Farbe |
+
+### `goldgefaengnis`
+
+Runde Steinplattform (Ø 9 m) mit goldenem Muster und einem Ring aus hohen goldenen Gitterstäben hinten und an den Seiten; vorn offen für die Kamera. „tuer“ = Lücke rechts hinten. „kaputt“ = umgeknickte Stäbe hinten. Ursprung = Oberkante des Bodens. · Größe ≈ 9 m · Halten: mit einer Hand · Aliase: `golden_prison`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tuer` | true/false | `false` | Lücke als Tür |
+| `kaputt` | true/false | `false` | Loch in den Stäben |
+| `hoehe` | Zahl (≥ 2, ≤ 12) | `6` | Höhe der Stäbe (m) |
+
+### `goldreif_geschenk`
+
+Goldener Stirnreif auf rotem Samtkissen, funkelt und schwebt leicht (ohne „kissen“ nur der Reif). Ursprung = Unterseite. · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `headband_gift`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kissen` | true/false | `true` | mit Samtkissen |
+| `enge` | Zahl (≥ 0.2, ≤ 1.5) | `1` | Durchmesser des Reifs (1 = 0.42 m) |
+
+### `goldstab`
+
+Zauberstab des Affenkönigs: dunkelroter Schaft, dicke goldene Enden mit Ringen (Länge 2 m bei „laenge“ 2). In der Hand steht er neben dem Körper und neigt sich mit dem Arm. Effekt „oeffnen“ lässt ihn von „klein“ auf volle Größe wachsen; „gluehen“ = leuchtet golden. · Größe ≈ 2 m · Halten: mit einer Hand · Aliase: `golden_staff`, `wunschstab`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laenge` | Zahl (≥ 0.05, ≤ 40) | `2` | Länge (m) |
+| `dicke` | Zahl (≥ 0.3, ≤ 24) | `1` | Dicke (1 = normal, 16 = Riesen-Säule) |
+| `farbe` | Farbe | `#7a1a1e` | Schaft |
+| `gluehen` | Zahl (≥ 0, ≤ 3) | `0.12` | Leuchten |
+| `klein` | Zahl (≥ 0.02, ≤ 1) | `1` | Größe im Grundzustand für „oeffnen“ (1 = gleich voll) |
+| `neigen` | Zahl (≥ 0, ≤ 1) | `0.9` | wie stark er dem Arm folgt |
+| `gross` | true/false | `false` | mit „klein“: am Anfang groß („oeffnen“ mit zu: true lässt ihn schrumpfen) |
+| `wirbel` | Zahl (≥ 0, ≤ 12) | `0` | Runden pro Sekunde um die Mitte (0 = steht still) |
+
 ### `gurke`
 
 Salatgurke zum Essen; „bisse“ 0–3 macht sie kürzer (helle Schnittfläche) · Größe ≈ 0.36 m · Halten: mit einer Hand · Aliase: `cucumber`
@@ -1656,6 +2972,25 @@ Salatgurke zum Essen; „bisse“ 0–3 macht sie kürzer (helle Schnittfläche)
 |---|---|---|---|
 | `bisse` | ganze Zahl (≥ 0, ≤ 3) | `0` | wie oft abgebissen |
 | `quer` | Zahl (≥ -180, ≤ 180) | `0` | Drehung in der Hand (Grad) |
+
+### `handkerze`
+
+Kerze auf kleinem Goldteller mit flackernder Flamme und warmem Licht (für die Hand). Ursprung = Unterkante. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hand_candle`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `licht` | Zahl (≥ 0, ≤ 6) | `2.2` | Stärke des Lichts |
+| `flamme` | Zahl (≥ 0, ≤ 3) | `1` | Größe der Flamme |
+
+### `handlinien`
+
+Drei lange, geschwungene Rillen im Boden (3.6 m), die ganz leicht pulsieren wie warme Haut – man ahnt nicht, dass es Handlinien sind (früher Hinweis in Monkey King 3). Flach auf den Boden legen. · Größe ≈ 3.6 m · Halten: mit einer Hand · Aliase: `palm_lines`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#b06a3a` | Farbe der Rillen |
+| `puls` | Zahl (≥ 0, ≤ 2) | `1` | Stärke des Pulsierens |
+| `glut` | Farbe | `#ff9a4a` | Farbe des warmen Schimmers |
 
 ### `handy`
 
@@ -1679,6 +3014,22 @@ Haustür mit weißem Rahmen, kleinem Fenster und Messingknauf (1.1 × 2.2 m); ö
 | `farbe` | Farbe | `#e2574c` | Türblatt |
 | `rahmen` | Farbe | `#ffffff` | Rahmen |
 
+### `heer`
+
+Ganze Armee als leichte Menge (bis 400 Kämpfer, marschiert auf der Stelle, Blick +Z): „art“ himmel (Silber/Gold mit Speeren), riesen (rote Hörner-Riesen mit Keulen), affen (Affen mit Stäben, z. B. Haar-Doppelgänger), daemonen. Bogenform mit „bogen“. · Größe ≈ 6 m · Halten: mit beiden Händen · Aliase: `army`, `armee`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `himmel` \\| `riesen` \\| `affen` \\| `daemonen` | `himmel` | wer marschiert |
+| `reihen` | ganze Zahl (≥ 1, ≤ 20) | `6` | Reihen nach hinten |
+| `spalten` | ganze Zahl (≥ 1, ≤ 30) | `12` | Kämpfer je Reihe |
+| `abstand` | Zahl (≥ 0.5, ≤ 6) | `1.3` | Abstand (m) |
+| `hoehe` | Zahl (≥ 0.2, ≤ 6) | `1.7` | Größe eines Kämpfers (m) |
+| `bogen` | Zahl (≥ 0, ≤ 20) | `0` | Reihen biegen sich nach vorn (m am Rand) |
+| `fahnen` | true/false | `true` | Fahnen in den Reihen |
+| `tempo` | Zahl (≥ 0, ≤ 6) | `1` | Marsch-Tempo (0 = steht) |
+| `gang` | Zahl (≥ 0, ≤ 1) | `1` | wie stark sie hüpfen |
+
 ### `heft`
 
 Schulheft mit Namensschild. · Größe ≈ 0.29 m · Halten: mit einer Hand · Aliase: `schulheft`, `notebook`
@@ -1686,6 +3037,39 @@ Schulheft mit Namensschild. · Größe ≈ 0.29 m · Halten: mit einer Hand · A
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#f7cf2d` | Umschlag |
+
+### `himmelsriss`
+
+Zackiger Riss im Nachthimmel, dahinter goldenes Licht (Ursprung = Mitte, schaut nach +Z). Effekt „oeffnen“ 0→1 = er reißt auf; schwebende Himmels-Scherben treiben auseinander. · Größe ≈ 20 m · Halten: mit beiden Händen · Aliase: `sky_crack`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laenge` | Zahl (≥ 1, ≤ 200) | `44` | Länge (m) |
+| `breite` | Zahl (≥ 0.1, ≤ 60) | `9` | größte Breite, ganz offen (m) |
+| `neigung` | Zahl (≥ -90, ≤ 90) | `14` | Schräglage (Grad) |
+| `farbe` | Farbe | `#ffc64a` | Licht dahinter |
+| `rand` | Farbe | `#ff4a2a` | glühender Rand |
+| `nacht` | Farbe | `#10153a` | Farbe der Scherben |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | schon beim Start offen |
+| `strahlen` | true/false | `true` | Lichtstrahlen nach unten |
+
+### `himmelsspiegel`
+
+Runder goldener Zauberspiegel auf einem Sockel (3 m hoch, blickt nach +Z). „oeffnen“ 0 = Nebel, 1 = zwei haargenau gleiche Affengesichter mit Reif erscheinen und gucken sich an. · Größe ≈ 3 m · Halten: mit einer Hand · Aliase: `heaven_mirror_two`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Bild klar |
+| `fell` | Farbe | `#b8732f` | Fell |
+| `helligkeit` | Zahl (≥ 0, ≤ 4) | `1` | Licht |
+
+### `himmelsthron`
+
+Goldener Thron (2.4 m breit, Sitz auf 1.25 m) mit hohen Beinen – darunter kann sich jemand verstecken. Ursprung = Boden, schaut nach +Z. · Größe ≈ 3.6 m · Halten: mit einer Hand · Aliase: `heaven_throne`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `polster` | Farbe | `#c8323a` | Polster |
 
 ### `holzkiste`
 
@@ -1742,6 +3126,40 @@ Ellenlanger Kassenbon mit fetter Summe (Pointe: „Bezahlt hat Papa“). · Grö
 | `summe` | Text (≤ 14 Zeichen) | `999,99 €` | Summe unten auf dem Bon |
 | `laenge` | Zahl (≥ 0.2, ≤ 3) | `0.9` | Länge in m |
 
+### `klopfstock`
+
+Kurzer Bambusstock zum Kopfklopfen („BONK“): in der Hand steht er neben dem Körper und schwingt mit dem Arm mit (Aktion „hau_drauf“). · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `bonk_stick`, `bambusstock`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laenge` | Zahl (≥ 0.2, ≤ 4) | `0.95` | Länge (m) |
+| `dicke` | Zahl (≥ 0.3, ≤ 5) | `1` | Dicke |
+| `farbe` | Farbe | `#c9a24a` | Bambus |
+
+### `klotzberg`
+
+Berg aus großen Klötzen mit Schneekappe (Ursprung = Bodenmitte). Zerfällt mit dem Effekt „wuerfel_zerfall“ (objekt). · Größe ≈ 20 m · Halten: mit beiden Händen · Aliase: `block_mountain`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0.5, ≤ 200) | `22` | Höhe (m) |
+| `radius` | Zahl (≥ 0.5, ≤ 200) | `17` | Radius am Boden (m) |
+| `stein` | Farbe | `#6f7f9c` | Steinfarbe |
+| `schnee` | Farbe | `#f4f8ff` | Schneefarbe |
+
+### `knochengerippe`
+
+Klotziges Gerippe (1.8 m) mit glühenden Augen, blickt nach +Z; trägt Haare/Tuch der Verkleidung. „oeffnen“ 0 = Kiefer zu, 1 = Kiefer weit auf und Arme greifen nach vorn. Klappert von selbst. · Größe ≈ 1.8 m · Halten: mit beiden Händen · Aliase: `white_bone_spirit`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `haar` | `lang` \\| `dutt` \\| `bart` \\| `keins` | `lang` | Rest der Verkleidung |
+| `haarfarbe` | Farbe | `#241c22` | Haarfarbe |
+| `tuch` | Farbe | `#e58ab0` | Rockfarbe |
+| `augen` | Farbe | `#b04aff` | Augenglut |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | greift zu |
+| `tempo` | Zahl (≥ 0, ≤ 4) | `1` | wie stark es klappert |
+
 ### `koffer`
 
 Rollkoffer mit Griff. · Größe ≈ 0.78 m · Halten: mit einer Hand · Aliase: `suitcase`
@@ -1757,6 +3175,50 @@ Kommode mit Schubladen (klein = Nachttisch über „groesse“). · Größe ≈ 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#f2e6d0` |  |
+
+### `kopfzahl`
+
+Leuchtende Zahl, die über einem Kopf schwebt (an: „figur.kopf“, schaut immer zur Kamera). Feste Zahl mit „text“ oder Zähler: „von_zahl“ → „bis_zahl“ ab „start“ (Filmsekunde) in „dauer“ Sekunden; dabei wechselt die Farbe von „farbe“ zu „farbe2“ (bei festem Text nur, wenn „start“ > 0 ist). · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `number_above_head`, `level_zahl`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 24 Zeichen) | "" | fester Text (leer = Zähler) |
+| `von_zahl` | Zahl (≥ -1000000000000, ≤ 1000000000000) | `0` | Zähler: Startzahl |
+| `bis_zahl` | Zahl (≥ -1000000000000, ≤ 1000000000000) | `100` | Zähler: Endzahl |
+| `start` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der gezählt wird |
+| `dauer` | Zahl (≥ 0, ≤ 60) | `1` | Zähldauer (s) |
+| `farbe` | Farbe | `#ffd24a` | Farbe |
+| `farbe2` | Farbe | `#ffd24a` | Farbe am Ende (Wechsel ab „start“) |
+| `hoehe` | Zahl (≥ 0.05, ≤ 60) | `0.42` | Schrifthöhe (m) |
+| `ueber` | Zahl (≥ -5, ≤ 80) | `0.62` | so weit über dem Kopf (m) |
+| `wippen` | Zahl (≥ 0, ≤ 1) | `0.3` | sanftes Auf und Ab |
+| `pochen` | Zahl (≥ 0, ≤ 1) | `0` | pulsiert (Gefahr) |
+| `schein` | Zahl (≥ 0, ≤ 1) | `0.55` | Lichtschein |
+| `vorn` | true/false | `false` | immer vor allem anderen zeichnen |
+
+### `kratzspuren`
+
+Drei bis fünf tiefe Kratzer im Fels, die mit „oeffnen“ von oben nach unten entstehen (dunkel, innen mit Glut). Ursprung = Mitte, schaut nach +Z, dicht vor eine Wand setzen. · Größe ≈ 0.8 m · Halten: mit einer Hand · Aliase: `claw_marks`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 2, ≤ 6) | `4` | Anzahl Kratzer |
+| `glut` | Farbe | `#ff9a3a` | Glut in der Tiefe |
+| `leuchten` | Zahl (≥ 0, ≤ 1) | `0.5` | Stärke der Glut |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 = nichts, 1 = ganz |
+
+### `kriegsfahne`
+
+Hohe goldene Stange (4.2 m) mit wehender Fahne und Text (bis 3 Zeilen, „\|“ trennt), z. B. „EQUAL TO\|HEAVEN“. · Größe ≈ 4.2 m · Halten: mit einer Hand · Aliase: `war_flag`, `banner_text`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 48 Zeichen) | `EQUAL TO\|HEAVEN` | Text, „\|“ = neue Zeile |
+| `farbe` | Farbe | `#d62f28` | Fahne |
+| `textfarbe` | Farbe | `#ffe27a` | Schrift |
+| `breite` | Zahl (≥ 0.8, ≤ 4) | `2.3` | Fahnenbreite |
+| `hoehe` | Zahl (≥ 0.6, ≤ 3) | `1.5` | Fahnenhöhe |
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | Schrift: 0 = leer, 1 = fertig – mit „oeffnen“ wird sie von links nach rechts gemalt |
 
 ### `kuchen`
 
@@ -1780,6 +3242,26 @@ Runder Retro-Kühlschrank mit Tür, Fächern und Licht innen – Inhalt Essen, E
 | `inhalt` | `essen` \\| `eis` \\| `leer` | `essen` | was drin ist |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = ganz offen (animiert öffnen: Effekt „oeffnen“) |
 
+### `lagerfeuer`
+
+Lagerfeuer aus Holzscheiten im Steinkreis mit kantigen Flammen (bewegt) und warmem, flackerndem Licht. Ursprung = Boden. · Größe ≈ 0.9 m · Halten: mit einer Hand · Aliase: `campfire`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `staerke` | Zahl (≥ 0, ≤ 2) | `1` | Größe der Flammen |
+| `licht` | Zahl (≥ 0, ≤ 3) | `1` | Stärke des Lichts |
+
+### `langhand`
+
+Eine einzelne lange, blasse Hand mit Klötzchen-Fingern in einem geflickten Ärmel, hängt von oben ins Bild (Ursprung = Spitze des Zeigefingers, Arm geht nach oben). Für Großaufnahmen: mit dem Effekt „bewegen“ hereinführen; „oeffnen“ 0→1 = die Finger krümmen sich. · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `long_hand`, `pfeiferhand`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `aermel` | Farbe | `#41365a` | Ärmelfarbe |
+| `haut` | Farbe | `#cbc4bb` | Farbe der Finger |
+| `arm` | Zahl (≥ 0.2, ≤ 6) | `2.2` | Länge des Ärmels nach oben (m) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (1 = gekrümmt) |
+
 ### `laptop`
 
 Aufgeklappter Laptop mit eigenem Bildschirmtext. · Größe ≈ 0.36 m · Halten: mit beiden Händen · Aliase: `notebook_pc`, `computer`
@@ -1789,6 +3271,288 @@ Aufgeklappter Laptop mit eigenem Bildschirmtext. · Größe ≈ 0.36 m · Halten
 | `text` | Text (≤ 40 Zeichen) | "" | Text auf dem Bildschirm |
 | `farbe` | Farbe | `#c8ccd4` | Gehäuse |
 | `bildschirm` | Farbe | `#3ec1d3` |  |
+
+### `lebens_anschluss`
+
+Riesenblick in die Ladebuchse eines Handys (Öffnung zeigt nach +Z, Ursprung = Mitte der Öffnung): Metallrahmen, goldene Kontakte, dunkler Tunnel. „oeffnen“ 0..1 lässt Reiskörner und Staub hineinrutschen, „wasser“ = Tropfen an den Wänden. · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `charging_port`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wasser` | true/false | `false` | nasse Wände |
+| `rahmen` | Farbe | `#aeb6c4` | Rahmen |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (0 = sauber, 1 = voller Krümel) |
+
+### `lebens_blase`
+
+Durchsichtige blaue Schutzblase um ein Ding (Ursprung = Mitte). „oeffnen“ 0..0.8 lässt Risse wachsen, ab 0.85 platzt sie in Scherben auseinander. · Größe ≈ 2 m · Halten: mit beiden Händen · Aliase: `water_shield`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.2, ≤ 8) | `0.95` | Radius (m) |
+| `farbe` | Farbe | `#5ec2ff` | Farbe |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_foen`
+
+Riesiger Föhn (Ursprung = Düse, bläst nach +Z): glühende Düse, orange Hitzewellen, Griff nach unten. · Größe ≈ 2 m · Halten: mit einer Hand · Aliase: `hair_dryer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff5fa2` | Gehäuse |
+| `heiss` | true/false | `true` | bläst heiße Luft |
+| `weite` | Zahl (≥ 0.5, ≤ 10) | `2.6` | Reichweite der Hitze (m) |
+| `kipp` | Zahl (≥ -180, ≤ 180) | `0` | kippen (Grad, + = Düse nach unten) |
+
+### `lebens_foto`
+
+Sofortbild als Beweisfoto: nachts um 3 im Kühlschranklicht mit riesigem Käse erwischt (gezeichnet), darunter Schrift. Ursprung = Mitte, Bild nach +Z. · Größe ≈ 0.6 m · Halten: mit einer Hand · Aliase: `evidence_photo`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 14 Zeichen) | `3:07 AM` | Unterschrift |
+| `breite` | Zahl (≥ 0.05, ≤ 6) | `0.6` | Breite (m) |
+| `haut` | Farbe | `#f0c49c` | Haut |
+| `haare` | Farbe | `#5a3920` | Haare |
+| `hemd` | Farbe | `#2f6fdb` | Hemd |
+
+### `lebens_hahn`
+
+Riesiger Wasserhahn (Ursprung = Auslauf, Strahl nach unten). „oeffnen“ dreht auf; „farbe“ des Wassers (blau = kalt, warm = orange Griff). · Größe ≈ 2 m · Halten: mit beiden Händen · Aliase: `giant_tap`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#8fd4ff` | Wasser |
+| `griff` | Farbe | `#2f7fe0` | Griff |
+| `fall` | Zahl (≥ 0.1, ≤ 12) | `2` | Strahllänge (m) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_hand`
+
+Riesige runde Trickfilm-Hand des Zuschauers mit Ärmel. „flach“ = Handfläche nach oben (Finger nach hinten, Arm kommt von der Kamera), „halten“ = umgreift ein stehendes Handy (Ursprung = Mitte des Geräts, Arm nach unten), „greifen“ = kommt von oben (Ursprung = zwischen den Fingerspitzen, Arm nach oben), „zeigen“ = Zeigefinger nach unten. „oeffnen“ schließt die Finger (1 = zu). · Größe ≈ 1.2 m · Halten: mit beiden Händen · Aliase: `giant_hand`, `deine_hand`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `haltung` | `flach` \\| `halten` \\| `greifen` \\| `zeigen` | `flach` | Haltung |
+| `haut` | Farbe | `#f0c49c` | Hautfarbe |
+| `aermel` | Farbe | `#2f6fdb` | Ärmel |
+| `buendchen` | Farbe | `#ffffff` | Bündchen |
+| `arm` | Zahl (≥ 0.3, ≤ 14) | `3` | Länge des Ärmels (m) |
+| `links` | true/false | `false` | linke Hand (gespiegelt) |
+| `kipp` | Zahl (≥ -180, ≤ 180) | `0` | um die Querachse kippen (Grad) |
+| `roll` | Zahl (≥ -180, ≤ 180) | `0` | zur Seite rollen (Grad) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = offen, 1 = Finger zu |
+
+### `lebens_kabel`
+
+Ladestecker (Ursprung = Spitze, zeigt nach +Y) mit Kabel, das nach unten weghängt und leicht schwingt; „funken“ = kleine gelbe Funken an der Spitze. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `charging_cable`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f7f7f2` | Stecker und Kabel |
+| `laenge` | Zahl (≥ 0.5, ≤ 12) | `4` | Kabellänge (m) |
+| `funken` | true/false | `false` | Funken an der Spitze |
+| `roll` | Zahl (≥ -180, ≤ 180) | `0` | zur Seite rollen (Grad) |
+| `kipp` | Zahl (≥ -180, ≤ 180) | `0` | nach vorn/hinten kippen (Grad) |
+
+### `lebens_kaese`
+
+Käse-Ecke mit Löchern (Ursprung = Mitte); „biss“ = angebissen. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `giant_cheese`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffc83d` | Käse |
+| `biss` | true/false | `false` | angebissen |
+| `laenge` | Zahl (≥ 0.1, ≤ 5) | `0.5` | Länge (m) |
+
+### `lebens_kanne`
+
+Dampfender Wasserkessel (Ursprung = Griff oben, Tülle nach +X). „oeffnen“ 0..1 kippt ihn und gießt einen Strahl kochendes Wasser („fall“ = Fallhöhe). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `pouring_kettle`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e0403a` | Kessel |
+| `fall` | Zahl (≥ 0, ≤ 12) | `0.6` | Länge des Wasserstrahls (m) |
+| `dampf` | true/false | `true` | Dampf aus der Tülle |
+| `spiegeln` | true/false | `false` | Tülle nach −X |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_kreuz`
+
+Der allererste Knoten beim Schuhebinden, riesig und zweifarbig (Ansicht von +Z, Ursprung = Kreuzung): linker Senkel rot, rechter blau. „oben“ links = links über rechts, rechts = rechts über links. „oeffnen“: 0 = Senkel hängen auseinander, 0.7 = gekreuzt, 1 = festgezogen. · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `first_cross`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `oben` | `links` \\| `rechts` | `links` | welcher Senkel vorn liegt |
+| `farbe` | Farbe | `#ff4d4d` | linker Senkel |
+| `farbe2` | Farbe | `#3f9bff` | rechter Senkel |
+| `tafel` | true/false | `true` | Schuhzunge dahinter |
+| `tafelfarbe` | Farbe | `#f6e7cf` | Zunge |
+| `schuh` | Farbe | `#e0403a` | Schuhrand |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_pfanne`
+
+Liegende Riesenpfanne (Ursprung = Bodenmitte innen, Radius 1.5, Griff nach −Z/hinten). „inhalt“ ei\|keine; „krumm“ wölbt den Boden; „oeffnen“ lässt das Ei von der Mitte nach +X rutschen; „flamme“ = Gasflammen darunter; „heiss“ glüht. · Größe ≈ 2.4 m · Halten: mit einer Hand · Aliase: `giant_pan`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `inhalt` | `keine` \\| `ei` | `keine` | was drin liegt |
+| `krumm` | Zahl (≥ 0, ≤ 1) | `0` | gewölbter Boden |
+| `flamme` | Zahl (≥ 0, ≤ 1) | `0` | Gasflammen |
+| `heiss` | Zahl (≥ 0, ≤ 1) | `0` | glüht |
+| `oel` | Zahl (≥ 0, ≤ 1) | `0` | Ölfilm |
+| `nur_brenner` | true/false | `false` | nur der Gasbrenner, ohne Pfanne |
+| `farbe` | Farbe | `#c3cad4` | Stahl |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_pfeil`
+
+Leuchtender Pfeil in der Bildebene (zeigt nach +Y, Ursprung = Mitte), „doppelt“ = Spitzen an beiden Enden, pulsiert; „roll“ dreht ihn, „kipp“ legt ihn flach. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `glow_arrow`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffe14a` | Farbe |
+| `laenge` | Zahl (≥ 0.1, ≤ 20) | `1.6` | Länge (m) |
+| `dicke` | Zahl (≥ 0.02, ≤ 3) | `0.14` | Dicke (m) |
+| `doppelt` | true/false | `false` | zwei Spitzen |
+| `roll` | Zahl (≥ -360, ≤ 360) | `0` | Drehung in der Bildebene (Grad) |
+| `kipp` | Zahl (≥ -180, ≤ 180) | `0` | nach hinten kippen (Grad) |
+
+### `lebens_plane`
+
+Abdeckung der Frontscheibe mit Eis und Schnee obendrauf (Ursprung = Mitte der Scheibe, Normale +Z, wird mit „kipp“ schräg gelegt). „oeffnen“ zieht sie mitsamt dem Eis nach vorn weg (Eisbrocken fliegen). · Größe ≈ 1.6 m · Halten: mit beiden Händen · Aliase: `windshield_cover`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#3f6fd0` | Stoff |
+| `breite` | Zahl (≥ 0.2, ≤ 8) | `1.7` | Breite (m) |
+| `hoehe` | Zahl (≥ 0.2, ≤ 8) | `0.86` | Höhe (m) |
+| `kipp` | Zahl (≥ -90, ≤ 90) | `34` | Schräge (Grad nach hinten) |
+| `eis` | true/false | `true` | Eis und Schnee darauf |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_rahmen`
+
+Such-Rahmen wie im Roboterblick (vier Ecken in der Bildebene, Ursprung = Mitte): schnappt mit „oeffnen“ von groß auf Maß zu und trägt unten ein Schild mit Text. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `target_frame`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `breite` | Zahl (≥ 0.1, ≤ 20) | `1` | Breite (m) |
+| `hoehe` | Zahl (≥ 0.1, ≤ 20) | `1` | Höhe (m) |
+| `farbe` | Farbe | `#ff3b30` | Farbe |
+| `text` | Text (≤ 16 Zeichen) | "" | Schild unter dem Rahmen |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (0 = unsichtbar) |
+
+### `lebens_regal`
+
+Rundes Holzregal mit Büchern, Vase und Pflanze (Ursprung = Boden Mitte, Oberkante = hoehe). · Größe ≈ 1.4 m · Halten: mit beiden Händen · Aliase: `cartoon_shelf`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0.3, ≤ 4) | `1.35` | Oberkante (m) |
+| `breite` | Zahl (≥ 0.4, ≤ 4) | `1.7` | Breite (m) |
+| `farbe` | Farbe | `#b9763f` | Holz |
+
+### `lebens_schaber`
+
+Eisschaber (Ursprung = Griffmitte, Klinge nach +Y). · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `ice_scraper`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e0403a` | Griff |
+| `roll` | Zahl (≥ -180, ≤ 180) | `0` | Drehung (Grad) |
+
+### `lebens_scheibe`
+
+Riesige vereiste Frontscheibe als Tafel (Ursprung = Mitte, Vorderseite +Z). „art“ riss = heißes Wasser: Fleck dampft, dann schießt der Sprung durch die Scheibe; art frei = „oeffnen“ schabt das Eis von links nach rechts weg; art spray = Eis löst sich fleckig auf. · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `icy_windshield`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `riss` \\| `frei` \\| `spray` | `riss` | was „oeffnen“ tut |
+| `breite` | Zahl (≥ 0.2, ≤ 14) | `3` | Breite (m) |
+| `hoehe` | Zahl (≥ 0.2, ≤ 10) | `1.7` | Höhe (m) |
+| `rahmen` | Farbe | `#45c4d6` | Lack rundum |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_schleife`
+
+Riesige Schnürsenkel-Schleife (liegt in der Bildebene, Normale +Z, Ursprung = Knoten). „winkel“ → „winkel2“ (Grad) dreht sie mit „oeffnen“ (z. B. 78 = Oma-Knoten längs → 0 = quer); „locker“ = schon halb aufgegangen. · Größe ≈ 1.2 m · Halten: mit beiden Händen · Aliase: `giant_bow`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffffff` | Senkel |
+| `winkel` | Zahl (≥ -180, ≤ 180) | `0` | Lage bei 0 |
+| `winkel2` | Zahl (≥ -180, ≤ 180) | `0` | Lage bei 1 |
+| `locker` | Zahl (≥ 0, ≤ 1) | `0` | geht auf |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_schloss`
+
+Riesiges vereistes Auto-Türschloss mit Griff (Ursprung = Schlüsselloch, Vorderseite +Z) und Schlüssel. „oeffnen“ 0..1: Eis schmilzt, Schlüssel gleitet hinein und dreht sich. · Größe ≈ 2 m · Halten: mit einer Hand · Aliase: `frozen_lock`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#45c4d6` | Lack |
+| `eis` | true/false | `true` | Eisklumpen |
+| `schluessel` | true/false | `true` | Schlüssel |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_spray`
+
+Sprühflasche (Ursprung = Griffmitte, sprüht nach −X) mit Etikett; „oeffnen“ > 0.1 = Sprühnebel, „weite“ = Reichweite. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `spray_bottle`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#35b6e8` | Flasche |
+| `text` | Text (≤ 12 Zeichen) | `ICE SPRAY` | Etikett |
+| `weite` | Zahl (≥ 0, ≤ 8) | `1.2` | Reichweite (m) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_torte`
+
+Geburtstagstorte im 3D-Trickfilm-Look: zwei Stockwerke, tropfender Guss, Sahnetupfen, Kirschen, brennende Kerzen. Ursprung = Unterseite. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `cartoon_cake`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `teig` | Farbe | `#f7d9a8` | Creme |
+| `guss` | Farbe | `#ff7fa8` | Guss |
+| `kerzen` | true/false | `true` | brennende Kerzen |
+| `matsch` | true/false | `false` | plattgedrückte Torte |
+
+### `lebens_ventilator`
+
+Tischventilator (Ursprung = Fuß, bläst nach +Z) mit drehenden Flügeln und sichtbaren, weichen Luftstreifen. · Größe ≈ 2.2 m · Halten: mit beiden Händen · Aliase: `desk_fan`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#7fd3c4` | Gehäuse |
+| `fluegel` | Farbe | `#ffffff` | Flügel |
+| `tempo` | Zahl (≥ 0, ≤ 40) | `16` | Drehtempo |
+| `luft` | Zahl (≥ 0, ≤ 12) | `3.4` | Länge der Luftstreifen (m, 0 = aus) |
+
+### `leerbuch`
+
+Goldenes heiliges Buch (1.2 m breit), zum Betrachter geneigt; „oeffnen“ blättert durch: 0 = zu und glänzend, 1 = offen, alle Seiten schneeweiß und leer, eine kleine Motte fliegt heraus. · Größe ≈ 1.2 m · Halten: mit beiden Händen · Aliase: `empty_book`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | offen |
+| `farbe` | Farbe | `#c8352c` | Einband |
+
+### `lehmmenschen`
+
+Gruppe winziger Menschen aus Lehm (0.42 m) mit Punkt-Augen, in Reihen. „leben“ 0 = steife Figuren, 1 = sie hüpfen und winken (mit „oeffnen“ werden sie nacheinander lebendig: springen hoch und bekommen helle Augen). „frieren“ = sie zittern eng beisammen und werden blau. Ursprung = Boden. · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `mud_people`, `clay_people`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 1, ≤ 40) | `7` | wie viele |
+| `breite` | Zahl (≥ 0.3, ≤ 12) | `2.4` | Breite der Gruppe (m) |
+| `tiefe` | Zahl (≥ 0, ≤ 8) | `0.7` | Tiefe der Gruppe (m) |
+| `leben` | Zahl (≥ 0, ≤ 1) | `0` | 0 = Lehmfiguren, 1 = lebendig |
+| `frieren` | true/false | `false` | zittern und blau |
+| `jubel` | true/false | `false` | Arme hoch und hüpfen |
+| `farbe` | Farbe | `#a8683f` | Lehm |
+| `krumm` | true/false | `false` | die erste Figur ist schief und dick geraten (Kratos’ erster Versuch) |
 
 ### `leuchtkugel`
 
@@ -1810,6 +3574,15 @@ Liegestuhl mit gestreiftem Stoff (Sitzhöhe ≈ 0.38 m; Figur mit "haltung": "si
 | `farbe2` | Farbe | `#ffffff` | Streifen 2 |
 | `holz` | Farbe | `#c08a5a` |  |
 
+### `lotusbluete`
+
+Große rosa Lotusblüte auf einem Seerosenblatt (Ø etwa 1.6 m). „offen“ 0 = Knospe, 1 = weit offen (mit „oeffnen“ animiert); in der Mitte ist Platz für eine kleine Figur (Boden der Mitte y = 0.22). Ursprung = Boden. · Größe ≈ 1.6 m · Halten: mit einer Hand · Aliase: `lotus_flower`, `giant_lotus`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | wie weit offen |
+| `blatt` | true/false | `true` | grünes Seerosenblatt darunter |
+
 ### `lutscher`
 
 Großer Spirallutscher am Stiel. · Größe ≈ 0.55 m · Halten: mit einer Hand · Aliase: `lolli`, `lollipop`
@@ -1818,6 +3591,23 @@ Großer Spirallutscher am Stiel. · Größe ≈ 0.55 m · Halten: mit einer Hand
 |---|---|---|---|
 | `farbe` | Farbe | `#e9489e` | Spirale |
 | `farbe2` | Farbe | `#ffffff` | Grund |
+
+### `mantelbeule`
+
+Etwas bewegt sich unter dem Stoff: eine kleine Beule mit Flicken, die zuckt und wandert (unter Mantel, Decke, Teppich). · Größe ≈ 0.3 m · Halten: mit beiden Händen · Aliase: `something_moves`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#41365a` | Stofffarbe |
+| `zucken` | Zahl (≥ 0, ≤ 2) | `1` | wie stark sie sich bewegt |
+
+### `marshmallowstab`
+
+Langer Stock mit zwei Marshmallows an der Spitze (in der Hand, zeigt nach vorn). · Größe ≈ 1.2 m · Halten: mit einer Hand · Aliase: `marshmallow_stick`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `braun` | Zahl (≥ 0, ≤ 1) | `0.4` | wie stark geröstet |
 
 ### `menge`
 
@@ -1833,6 +3623,33 @@ Menschenmenge im Hintergrund: viele einfache Klötzchen-Leute (sparsam gerechnet
 | `farben` | Liste von Farben |  | Farben der Oberteile (Standard: bunt) |
 | `tempo` | Zahl (≥ 0.2, ≤ 3) | `1` | Geschwindigkeit der Bewegungen |
 
+### `mondauge`
+
+Riesiger Vollmond, der in Wahrheit ein Auge ist (Ursprung = Mitte, schaut immer zur Kamera). „zustand“ mond: Effekt „oeffnen“ 0→1 = er blinzelt und schlägt als Auge auf; „zustand“ auge: Effekt „oeffnen“ 0→1 = das Auge geht zu. „suchen“ = Pupille wandert, „blick_x/blick_y“ = Blickrichtung. · Größe ≈ 16 m · Halten: mit beiden Händen · Aliase: `moon_eye`, `riesenmond`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.3, ≤ 90) | `8` | Radius (m) |
+| `zustand` | `mond` \\| `auge` | `mond` | Ausgangszustand |
+| `blick_x` | Zahl (≥ -1, ≤ 1) | `0` | Pupille links/rechts |
+| `blick_y` | Zahl (≥ -1, ≤ 1) | `-0.3` | Pupille unten/oben |
+| `suchen` | Zahl (≥ 0, ≤ 1) | `0` | wie weit die Pupille suchend wandert |
+| `pupille` | Zahl (≥ 0, ≤ 1) | `0.16` | 0 = Schlitz, 1 = weit |
+| `wut` | Zahl (≥ 0, ≤ 1) | `0.5` | rote Adern |
+| `hell` | Zahl (≥ 0.2, ≤ 1.6) | `0.92` | Helligkeit |
+| `schein` | Zahl (≥ 0, ≤ 1.5) | `0.55` | Lichtschein ringsum |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (siehe Beschreibung) |
+
+### `mondball`
+
+Großer heller Mond mit Kratern (Durchmesser 1 m × Größe, Ursprung Mitte unten). Effekt „oeffnen“: rot glühende Risse breiten sich aus (0–0.6), dann rutschen zwei Hälften auseinander (0.6–1). · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `cracked_moon`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+| `farbe` | Farbe | `#f6efd6` | Mond |
+| `glut` | Farbe | `#ff5a2a` | Risse |
+
 ### `muelltonne`
 
 Grüne Mülltonne mit Deckel und Rädern. · Größe ≈ 1.05 m · Halten: mit beiden Händen · Aliase: `tonne`, `trash_can`
@@ -1840,6 +3657,49 @@ Grüne Mülltonne mit Deckel und Rädern. · Größe ≈ 1.05 m · Halten: mit b
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#3f7a46` |  |
+
+### `muenzhand`
+
+Riesige Hand des Eintreibers: dunkle Handfläche, Finger aus Münzstapeln, Ärmel mit Schuldscheinen (Ursprung = Mitte der Handfläche, Handfläche oben, Finger nach +Z, Arm nach −Z). Effekt „oeffnen“ 0→1 = die Finger schließen sich. „lage“ schlag = Handfläche nach unten (haut auf den Boden), kante = Finger greifen über eine Kante. · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `coin_hand`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `masse` | Zahl (≥ 0.1, ≤ 20) | `1` | Größe (1 = Handfläche 1,5 m breit) |
+| `lage` | `offen` \\| `schlag` \\| `kante` | `offen` | Haltung |
+| `arm` | Zahl (≥ 0, ≤ 40) | `5` | Länge des Ärmels (Handgrößen) |
+| `arm_neigung` | Zahl (≥ -90, ≤ 90) | `0` | Ärmel nach oben (+) oder unten (−) geneigt (Grad) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | schon beim Start so weit geschlossen |
+| `spiegeln` | true/false | `false` | andere Hand |
+
+### `muenzmensch`
+
+Goldmünze mit geprägtem Porträt eines Klötzchen-Menschen (Ursprung = Boden, steht hochkant, Porträt nach +Z). „kreiseln“ dreht sie; mit „faellt“ kreiselt sie ab „start“ aus, eiert und kippt in „dauer“ Sekunden um (Porträt oben). „bild“ zorn/froh = die Gesichter des Eintreibers. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `coin_person`, `portraitmuenze`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.02, ≤ 20) | `0.5` | Radius (m) |
+| `bild` | `mensch` \\| `zorn` \\| `froh` | `mensch` | Prägung |
+| `haar` | `kurz` \\| `zopf` \\| `bob` \\| `tolle` | `kurz` | Frisur des Porträts |
+| `gefuehl` | `schock` \\| `froh` | `schock` | Ausdruck |
+| `schrift` | Text (≤ 40 Zeichen) | "" | Umschrift am Rand |
+| `kreiseln` | Zahl (≥ -40, ≤ 40) | `0` | Drehung (rad/s) |
+| `faellt` | true/false | `false` | kreiselt aus und fällt um |
+| `start` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde des Umfallens |
+| `dauer` | Zahl (≥ 0.3, ≤ 20) | `2` | Dauer bis sie liegt |
+| `liegt` | true/false | `false` | liegt flach |
+
+### `nachthand`
+
+Riesige schwarze Hand aus Nacht mit langen Klötzchen-Fingern und violett glühenden Kanten; greift von oben nach unten (Ursprung = Handfläche, Arm geht nach oben). Effekt „oeffnen“ 0→1 = die Finger packen zu. Mit dem Effekt „bewegen“ herunterstoßen lassen. · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `shadow_hand`, `schattenhand`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `arm` | Zahl (≥ 0, ≤ 40) | `12` | Länge des Arms nach oben (m) |
+| `farbe` | Farbe | `#160a2c` | Farbe der Nacht |
+| `glut` | Farbe | `#c04bff` | Farbe der glühenden Kanten |
+| `spiegeln` | true/false | `false` | linke statt rechte Hand |
+| `neigung` | Zahl (≥ -90, ≤ 90) | `0` | Arm zur Seite neigen (Grad) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (1 = Faust) |
 
 ### `napf`
 
@@ -1851,6 +3711,26 @@ Glänzender Hundenapf aus Metall (Ø ≈ 0.34 m), mit Futter – stehend, umgeki
 | `lage` | `stehend` \\| `umgekippt` \\| `seitlich` | `stehend` | stehend, umgekippt (Boden oben) oder seitlich (rollt aus) |
 | `verstreut` | true/false | `false` | Futterbröckchen liegen verstreut am Boden |
 | `farbe` | Farbe | `#dfe4ea` | Metall |
+
+### `nudelsuppe`
+
+Große Schüssel Nudelsuppe mit Stäbchen und Ei. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `noodle_bowl`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#2f6fd0` | Schüssel |
+
+### `palmhimmel`
+
+Der ganze Himmel – Platz, Palast, Wölkchen, Fähnchen – winzig klein auf einer riesigen, golden leuchtenden offenen Hand (20 m breit, Finger ragen hinten wie fünf Säulen hoch). Ursprung = Mitte der Handfläche. · Größe ≈ 20 m · Halten: mit einer Hand · Aliase: `heaven_in_palm`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f2b84a` | Hand |
+| `glut` | Zahl (≥ 0, ≤ 2) | `0.35` | Leuchten der Hand |
+| `schliessen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 1 = Finger biegen sich über den Palast |
+| `palast` | true/false | `true` | Palast auf der Hand |
+| `abdruck` | Zahl (≥ 0, ≤ 1.5) | `0.8` | Fingerabdrücke und Handlinien: Leuchtstärke (0 = aus) |
 
 ### `papierknaeuel`
 
@@ -1912,6 +3792,44 @@ Pausenbrot: Toast mit Salat, Käse und Schinken. · Größe ≈ 0.17 m · Halten
 
 _keine Parameter_
 
+### `pfeifkessel`
+
+Bauchiger Wasserkessel mit Gesicht; „pflaster“ = der Schnabel ist zugeklebt (darf nicht pfeifen), sonst dampft er beim Pfeifen. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `kettle`, `wasserkessel`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#23a3a3` | Farbe |
+| `pflaster` | true/false | `true` | Schnabel zugeklebt |
+
+### `pfeifvogel`
+
+Kleiner runder Klötzchen-Vogel; „pflaster“ = der Schnabel ist zugeklebt. Wippt leicht, ohne Pflaster singt er mit offenem Schnabel. · Größe ≈ 0.35 m · Halten: mit beiden Händen · Aliase: `songbird`, `zwitschervogel`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#3f8fe0` | Federn |
+| `pflaster` | true/false | `true` | Schnabel zugeklebt |
+
+### `pfirsich`
+
+Pfirsich mit Blatt (0.24 m); „zauber“ = goldenes Leuchten (Unsterblichkeits-Pfirsich). · Größe ≈ 0.24 m · Halten: mit einer Hand · Aliase: `peach`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zauber` | true/false | `false` | leuchtet golden |
+| `angebissen` | true/false | `false` | mit Biss |
+
+### `pfirsichberg`
+
+Berg aus angebissenen Pfirsichen und Kernen, der mit dem Effekt „oeffnen“ in die Höhe wächst (oben kann eine Figur sitzen: hoehe = Gipfel). · Größe ≈ 3 m · Halten: mit einer Hand · Aliase: `peach_mountain`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0.4, ≤ 8) | `2` | Höhe |
+| `radius` | Zahl (≥ 0.4, ≤ 8) | `1.9` | Radius unten |
+| `anzahl` | ganze Zahl (≥ 20, ≤ 700) | `300` | Teile |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
 ### `pflanze`
 
 Grüne Topfpflanze. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `topfpflanze`, `plant`
@@ -1949,6 +3867,18 @@ Goldener Pokal mit Henkeln und Stern. · Größe ≈ 0.5 m · Halten: mit beiden
 |---|---|---|---|
 | `farbe` | Farbe | `#e9b52b` |  |
 
+### `prunkwaffe`
+
+Schwere Prunkwaffe des Drachenkönigs: „art“ dreizack \| hellebarde \| hammer; „laenge“ in Metern. In der Hand steht sie neben dem Körper. · Größe ≈ 2.2 m · Halten: mit einer Hand · Aliase: `royal_weapon`, `dreizack`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `dreizack` \\| `hellebarde` \\| `hammer` | `dreizack` | Waffe |
+| `laenge` | Zahl (≥ 0.5, ≤ 8) | `2.2` | Länge (m) |
+| `farbe` | Farbe | `#5fd0e0` | Klingen |
+| `schaft` | Farbe | `#24506a` | Schaft |
+| `neigen` | Zahl (≥ 0, ≤ 1) | `0.9` | wie stark sie dem Arm folgt |
+
 ### `rakete`
 
 Rakete mit Flossen und Bullauge (optional mit Flamme). · Größe ≈ 2.6 m · Halten: mit beiden Händen · Aliase: `rocket`
@@ -1959,6 +3889,19 @@ Rakete mit Flossen und Bullauge (optional mit Flamme). · Größe ≈ 2.6 m · H
 | `farbe2` | Farbe | `#e0403a` | Spitze und Flossen |
 | `hoehe` | Zahl (≥ 0.3, ≤ 30) | `2.6` | Höhe in m (Spielzeug: 0.5) |
 | `flamme` | true/false | `false` |  |
+
+### `rangtafel`
+
+Turmhohe goldene Tafel mit einer Rangliste (Zeilen mit „\|“, je Zeile „Nummer Titel“). Ein leuchtender Rahmen wandert mit dem Effekt „oeffnen“ von der ersten bis zur letzten Zeile. Ursprung = Mitte unten. · Größe ≈ 6 m · Halten: mit einer Hand · Aliase: `rank_board`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `titel` | Text (≤ 24 Zeichen) | `RANKS OF HEAVEN` | Überschrift |
+| `text` | Text (≤ 400 Zeichen) | `1 KING OF HEAVEN\|2 THE GENERAL\|3 STAR WARRIORS\|500 CLOUD PAINTER\|2,041 DOOR HOLDER\|7,777 SOUP TASTER\|9,998 THE MOP\|9,999 THE HORSES\|10,000 HORSE MANAGER` | Zeilen |
+| `breite` | Zahl (≥ 1, ≤ 6) | `2.6` | Breite |
+| `hoehe` | Zahl (≥ 2, ≤ 16) | `6.4` | Höhe |
+| `farbe` | Farbe | `#7a1f1c` | Tafel |
+| `rahmen` | true/false | `true` | leuchtender Rahmen |
 
 ### `regal`
 
@@ -1971,6 +3914,17 @@ Regal mit Büchern oder Spielzeug. · Größe ≈ 1.9 m · Halten: mit beiden H�
 | `breite` | Zahl (≥ 0.5, ≤ 3) | `1.2` | Breite in m |
 | `hoehe` | Zahl (≥ 0.6, ≤ 2.6) | `1.9` | Höhe in m |
 
+### `regeltafel`
+
+Verwitterte Holztafel „THE 3 RULES“ auf zwei Pfosten; „zeilen“ = bis zu vier Regeln (mit \| getrennt), „sichtbar“ = wie viele schon da stehen, „rot“ = Nummer der rot leuchtenden Regel. · Größe ≈ 1.7 m · Halten: mit beiden Händen · Aliase: `rules_board`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `titel` | Text (≤ 24 Zeichen) | `THE 3 RULES` | Überschrift |
+| `zeilen` | Text (≤ 120 Zeichen) | `1  NEVER WHISTLE\|2  HEAR HIM? HIDE\|3  QUIET = CLOSE` | Regeln, getrennt mit \| |
+| `sichtbar` | ganze Zahl (≥ 0, ≤ 4) | `3` | Anzahl sichtbarer Regeln |
+| `rot` | ganze Zahl (≥ 0, ≤ 4) | `0` | diese Regel ist rot (0 = keine) |
+
 ### `regenschirm`
 
 Aufgespannter Regenschirm in zwei Farben. · Größe ≈ 1.25 m · Halten: mit einer Hand · Aliase: `schirm`, `umbrella`
@@ -1979,6 +3933,16 @@ Aufgespannter Regenschirm in zwei Farben. · Größe ≈ 1.25 m · Halten: mit e
 |---|---|---|---|
 | `farbe` | Farbe | `#e0403a` |  |
 | `farbe2` | Farbe | `#ffffff` |  |
+
+### `reitwolke`
+
+Weiße Zauberwolke mit rosa-blauen Spiral-Locken zum Draufstehen (1.6 m breit, Oberkante = Ursprung); mit an: "figur.fuesse" fliegt sie unter der Figur mit. „schweif“ = wehende Wolkenfahne nach hinten. · Größe ≈ 1.6 m · Halten: mit beiden Händen · Aliase: `cloud_ride`, `zauberwolke`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffffff` | Wolke |
+| `locken` | Farbe | `#ff9fc4` | Spiral-Locken |
+| `schweif` | true/false | `true` | Wolkenfahne nach hinten (−Z) |
 
 ### `riesenpizza`
 
@@ -2003,6 +3967,17 @@ Riesige Zwei-Mann-Säge: langes, unten bauchiges Stahlblatt mit Zähnen und je e
 | `saegen` | Zahl (≥ 0, ≤ 4) | `0` | Sägezüge pro Sekunde (0 = still) |
 | `hub` | Zahl (≥ 0.05, ≤ 2) | `0.45` | Weg eines Sägezugs zu jeder Seite (m) |
 
+### `riesenschildkroete`
+
+Riesige uralte Schildkröte (Panzer 4.4 m lang, Oberseite begehbar auf 1.2 m Höhe), schwimmt mit Blick nach +Z. „oeffnen“ 0 = freundlich, 1 = beleidigt: Lider halb zu, Mund nach unten, schaut nach hinten. „taxi“ = gelbes Schild auf dem Panzer. Ursprung = Wasserlinie Mitte. · Größe ≈ 5 m · Halten: mit einer Hand · Aliase: `giant_turtle`, `turtle_taxi`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | beleidigt |
+| `taxi` | true/false | `true` | Taxi-Schild |
+| `farbe` | Farbe | `#5f9a4a` | Haut |
+| `panzer` | Farbe | `#6a4a2c` | Panzer |
+
 ### `riesentropfen`
 
 Riesiger, schimmernder Wassertropfen, der schwebt ("groesse" = Radius in m): bricht den Sternenhimmel, glänzt und wabert; kocht, vereist mit Zacken, wird auseinandergezogen oder zur Träne mit dem Effekt „riesentropfen“, platzt mit „tropfen_platzt“. · Größe ≈ 2 m · Halten: mit beiden Händen · Aliase: `grosser_tropfen`, `wasserkugel`, `giant_drop`
@@ -2022,6 +3997,17 @@ Riesiger, schimmernder Wassertropfen, der schwebt ("groesse" = Radius in m): bri
 | `traene` | Zahl (≥ 0, ≤ 1) | `0` | Tränenform: oben spitz (0 … 1) |
 | `klein` | Zahl (≥ 0, ≤ 1) | `0` | geschrumpft (0 = volle Größe, 1 = weg) |
 | `zacken` | ganze Zahl (≥ 0, ≤ 80) | `34` | Anzahl Eiszacken |
+
+### `riesenwaechter`
+
+Furchterregender goldener Riesen-Wächter (4.3 m) mit Dämonenmaske – in Wahrheit nur eine hohle Pappfigur: Der Effekt „oeffnen“ klappt die Vorderseite wie zwei Türen auf, innen (Boden bei y = 0.2) steht dann ein kleiner Soldat (eigene Figur an dieselbe Stelle stellen). · Größe ≈ 4.3 m · Halten: mit einer Hand · Aliase: `fake_giant_guard`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d9a02e` | Rüstung |
+| `maske` | Farbe | `#b3261e` | Maske |
+| `auge` | Farbe | `#fff04a` | Augen |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
 
 ### `roboter`
 
@@ -2068,6 +4054,22 @@ Schulrucksack mit Vordertasche. · Größe ≈ 0.45 m · Halten: mit einer Hand 
 |---|---|---|---|
 | `farbe` | Farbe | `#e0403a` |  |
 
+### `saeulenstueck`
+
+Einzelne griechische Marmorsäule (2 m) mit goldenem Kapitell, zum Umwerfen und Zerschlagen. Ursprung = Boden. · Größe ≈ 2 m · Halten: mit einer Hand · Aliase: `broken_column`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0.5, ≤ 8) | `1.5` | Höhe des Schafts (m) |
+
+### `sagentelefon`
+
+Lustiges Sagen-Telefon ans Ohr: „art“ muschel (Drachenkönig) \| knochen (König der Toten) \| gold (Himmel, mit Gabel). · Größe ≈ 0.3 m · Halten: mit einer Hand · Aliase: `shell_phone`, `bone_phone`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `muschel` \\| `knochen` \\| `gold` | `muschel` | Form |
+
 ### `sandburg`
 
 Sandburg mit vier Türmen und Fähnchen. · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `sandschloss`
@@ -2081,6 +4083,22 @@ Sandeimer mit Schaufel. · Größe ≈ 0.3 m · Halten: mit einer Hand · Aliase
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#f7cf2d` |  |
+
+### `schattengrinsen`
+
+Schwarzer, zackiger Schatten flach auf dem Boden, in dem ein breiter roter Mund mit Zähnen aufgeht („oeffnen“ 0 = nur Schatten, 1 = Grinsen). Ursprung = Boden, Mund zeigt zur Kamera (+Z). · Größe ≈ 1.4 m · Halten: mit einer Hand · Aliase: `shadow_grin`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grinsen offen |
+
+### `schattenwink`
+
+Flacher schwarzer Schatten an einer Wand mit drei Köpfen und sechs Armen; „oeffnen“ 0 = starr wie die Statue, 1 = ein Arm geht hoch und winkt, dazu ein kleines rotes Lächeln. Ursprung = Unterkante Mitte, Vorderseite +Z. · Größe ≈ 3.4 m · Halten: mit einer Hand · Aliase: `waving_shadow`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | winkt |
 
 ### `schatztruhe`
 
@@ -2153,6 +4171,16 @@ Kleiderschrank mit zwei Türen (öffnen mit „oeffnen“ – zum Verstecken!). 
 | `farbe` | Farbe | `#f2e6d0` |  |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = ganz offen (animiert öffnen: Effekt „oeffnen“) |
 
+### `schuhpaar`
+
+Ein Paar Schuhe, ordentlich nebeneinander (Spitzen nach vorn). „art“ kind (bunte Turnschuhe) \| riese (fast ein Meter lange, geflickte Schnabelschuhe des Pfeifers). Effekt „oeffnen“ mit zu=true: der schiefe Schuh rückt gerade. · Größe ≈ 0.45 m · Halten: mit beiden Händen · Aliase: `pair_of_shoes`, `kinderschuhe`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `kind` \\| `riese` | `kind` | welche Schuhe |
+| `farbe` | Farbe | `#ff6fa5` | Schuhfarbe |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 1 = ein Schuh liegt schief |
+
 ### `schulbank`
 
 Schultisch für Kinder mit Ablagefach (Platte 0.62 m hoch). · Größe ≈ 0.8 m · Halten: mit beiden Händen · Aliase: `schultisch`, `pult`
@@ -2161,6 +4189,19 @@ Schultisch für Kinder mit Ablagefach (Platte 0.62 m hoch). · Größe ≈ 0.8 m
 |---|---|---|---|
 | `farbe` | Farbe | `#d9b27c` | Tischplatte |
 | `gestell` | Farbe | `#4a6fa5` |  |
+
+### `schuldenrolle`
+
+Endlos langer Papierstreifen (Kleingedrucktes) – hängt von oben (Ursprung = obere Kante, Papier geht nach unten, schaut nach +Z) und rollt sich mit dem Effekt „oeffnen“ 0→1 ab; unten bleibt die Papierrolle. · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `endless_receipt`, `terms`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laenge` | Zahl (≥ 0.5, ≤ 60) | `8` | Länge ganz ausgerollt (m) |
+| `breite` | Zahl (≥ 0.1, ≤ 20) | `1.6` | Breite (m) |
+| `titel` | Text (≤ 28 Zeichen) | `TERMS & CONDITIONS` | Überschrift |
+| `rot` | Text (≤ 28 Zeichen) | `YOU OWE US EVERYTHING` | rote Zeile (wiederholt) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | schon beim Start ausgerollt |
+| `wehen` | Zahl (≥ 0, ≤ 1) | `0.3` | flattert |
 
 ### `schulstuhl`
 
@@ -2186,6 +4227,19 @@ Rot-weiß gestreifter Schwimmring. · Größe ≈ 0.7 m · Halten: mit beiden H�
 |---|---|---|---|
 | `farbe` | Farbe | `#e0403a` |  |
 
+### `seelenbuch`
+
+Riesiges aufgeschlagenes Buch der Toten (1.7 m breit, Ursprung = Unterkante, zum Betrachter geneigt). Rechte Seite: großer Name („name“) mit Unterzeile („zeile“); „viele“ = beide Seiten voller Namen. Effekt „oeffnen“ zieht den roten Strich durch den Namen (0–1). · Größe ≈ 1.7 m · Halten: mit beiden Händen · Aliase: `book_of_the_dead`, `buch_der_toten`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `name` | Text (≤ 24 Zeichen) | `WUKONG` | großer Name rechts |
+| `zeile` | Text (≤ 30 Zeichen) | `AGE: 342` | kleine Zeile darunter |
+| `seite` | Text (≤ 24 Zeichen) | `BOOK OF\|THE DEAD` | Text links („\|“ = neue Zeile) |
+| `viele` | true/false | `false` | viele Namen auf beiden Seiten |
+| `neigung` | Zahl (≥ -90, ≤ 90) | `58` | Neigung (0 = flach, 90 = senkrecht) |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Strich im Grundzustand |
+
 ### `sessel`
 
 Dicker Ohrensessel. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `armchair`
@@ -2193,6 +4247,15 @@ Dicker Ohrensessel. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#8f4f8f` | Bezug |
+
+### `siegelzettel`
+
+Schmaler gelber Papierstreifen mit rotem Siegel (eigene Zeichen: ein Berg über einem Affenkopf), glüht. Mit „oeffnen“ rollt er sich von unten ab und löst sich. Ursprung = Mitte, schaut nach +Z. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `paper_seal`, `talisman`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `glut` | Zahl (≥ 0, ≤ 1) | `0.45` | Leuchten |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 = klebt, 1 = gelöst |
 
 ### `skizzenbuch`
 
@@ -2212,6 +4275,7 @@ Gelber Zeichenblock (0.34 × 0.44 m) mit Spirale links: Deckel klappt auf („of
 | `aermel` | Farbe | `#1e88ff` | Ärmelfarbe der Zeichenhand (wie das Oberteil der Figur) |
 | `haut` | Farbe | `hell` | Hautfarbe der Zeichenhand (hell, mittel … oder #rrggbb) |
 | `hand_groesse` | Zahl (≥ 0.3, ≤ 1.6) | `0.66` | Größe der Hand wie die Figur (0.66 = Kind, 1 = Erwachsener) |
+| `papier` | Zahl (≥ 0.4, ≤ 1) | `1` | Helligkeit des Papiers – kleiner (z. B. 0.7), wenn das Blatt in hellem Licht weiß überstrahlt |
 
 ### `sofa`
 
@@ -2223,6 +4287,35 @@ Gemütliches Sofa mit Kissen (Sitzhöhe ≈ 0.46 m) – auch als Möbel-Haustier
 | `plaetze` | ganze Zahl (≥ 2, ≤ 3) | `3` | Sitzplätze |
 | `kissenfarbe` | Farbe | `#f2c14e` | Kissen |
 
+### `soldatenflug`
+
+Reihen kleiner Himmelssoldaten, die mit dem Effekt „oeffnen“ (federn aus, dauer = „flugzeit“) im hohen Bogen davonfliegen wie Kegel: „schlag“ links/rechts = der Schlag fegt durch die Reihen, mitte = Explosion nach außen. Landen weich auf den Wolken (nichts passiert ihnen). · Größe ≈ 6 m · Halten: mit einer Hand · Aliase: `flying_soldiers`, `kegelsoldaten`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `himmel` \\| `affen` | `himmel` | wer fliegt |
+| `reihen` | ganze Zahl (≥ 1, ≤ 16) | `5` | Reihen |
+| `spalten` | ganze Zahl (≥ 1, ≤ 24) | `12` | je Reihe |
+| `abstand` | Zahl (≥ 0.2, ≤ 4) | `1.2` | Abstand |
+| `hoehe` | Zahl (≥ 0.1, ≤ 4) | `1.7` | Größe |
+| `schlag` | `links` \\| `rechts` \\| `mitte` | `links` | Schlagrichtung: der Schlag kommt von … |
+| `wucht` | Zahl (≥ 0.1, ≤ 8) | `1` | Flugweite |
+| `flugzeit` | Zahl (≥ 0.3, ≤ 6) | `1.6` | Sekunden für den ganzen Flug |
+| `tempo` | Zahl (≥ 0, ≤ 6) | `1.4` | Marschieren davor |
+| `fall` | Zahl (≥ 0, ≤ 40) | `9` | Schwerkraft |
+| `boden` | Zahl (≥ -60, ≤ 60) | `0` | Höhe, auf der sie landen |
+
+### `sonnenball`
+
+Die Sonne als leuchtender Ball mit drehenden Würfel-Strahlen (Durchmesser 1 m bei Größe 1, Ursprung Mitte unten), wahlweise mit Gesicht. „kraft“ 0–1 = Helligkeit (kleiner Wert = fast aus). · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `mini_sun`, `sonne`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kraft` | Zahl (≥ 0, ≤ 1.6) | `1` | Helligkeit |
+| `strahlen` | true/false | `true` | Würfel-Strahlen |
+| `licht` | Zahl (≥ 0, ≤ 40) | `6` | Lampe auf die Umgebung (0 = keine) |
+| `gesicht` | `keins` \\| `schlaeft` \\| `froh` \\| `schreck` | `keins` | kleines Gesicht vorn |
+
 ### `sonnenschirm`
 
 Großer gestreifter Sonnenschirm mit Ständer. · Größe ≈ 2.5 m · Halten: mit beiden Händen · Aliase: `parasol`
@@ -2232,6 +4325,24 @@ Großer gestreifter Sonnenschirm mit Ständer. · Größe ≈ 2.5 m · Halten: m
 | `farbe` | Farbe | `#e0403a` |  |
 | `farbe2` | Farbe | `#ffffff` |  |
 | `radius` | Zahl (≥ 0.5, ≤ 3) | `1.2` |  |
+
+### `speerkranz`
+
+Viele Speere, die von allen Seiten auf einen Punkt zeigen (Ursprung = der Punkt, z. B. auf Gesichtshöhe). Effekt „oeffnen“ mit zu=true stößt sie bis kurz vor das Ziel; offen = weit weg. Zittern leicht. · Größe ≈ 3 m · Halten: mit einer Hand · Aliase: `spear_ring`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 2, ≤ 24) | `10` | Speere |
+| `radius` | Zahl (≥ 0.2, ≤ 3) | `0.62` | Abstand der Spitzen vom Ziel (zu) |
+| `weite` | Zahl (≥ 0.2, ≤ 8) | `2.4` | so weit sind sie offen zusätzlich weg |
+| `laenge` | Zahl (≥ 0.8, ≤ 6) | `2.6` | Speerlänge |
+| `winkel_von` | Zahl (≥ -180, ≤ 180) | `-22` | Bogen von (Grad, 0 = rechts, 90 = oben) |
+| `winkel_bis` | Zahl (≥ -180, ≤ 360) | `202` | Bogen bis |
+| `tiefe` | Zahl (≥ 0, ≤ 1.4) | `0.5` | wie stark sie auch von vorn/hinten kommen |
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | Grundzustand |
+| `dicke` | Zahl (≥ 0.4, ≤ 3) | `1` | Dicke |
+| `farbe` | Farbe | `#e8f2ff` | Spitzen |
+| `band` | Farbe | `#d62f28` | Quasten |
 
 ### `spielbrett`
 
@@ -2283,6 +4394,39 @@ Stehlampe mit warm leuchtendem Schirm (optional mit eigenem Licht). · Größe �
 | `farbe` | Farbe | `#fff0d0` | Lampenschirm |
 | `leuchtet` | true/false | `true` | Schirm leuchtet |
 | `licht` | true/false | `false` | zusätzlich echtes Licht (kostet Rechenzeit) |
+
+### `steinei`
+
+Zauberstein in Ei-Form (1.7 m) aus Felswürfeln. Effekt „oeffnen“: erst glühen goldene Risse auf (0–0.5), dann fliegen die Schalen auseinander (0.5–1). „herz“ = kleines Herz vorn (Mama Stein). · Größe ≈ 1.7 m · Halten: mit beiden Händen · Aliase: `stone_egg`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (0 = heil, 0.5 = Risse, 1 = zersprungen) |
+| `farbe` | Farbe | `#8f97a6` | Stein |
+| `glut` | Farbe | `#ffc93c` | Farbe der Risse |
+| `herz` | true/false | `false` | rotes Herz vorn |
+| `moos` | true/false | `true` | Moos und Blümchen |
+
+### `sternenmeer`
+
+Himmel voller kleiner Sterne mit Milchstraße (Ursprung = Bodenmitte, immer an [0,0,0] stellen). Effekt „oeffnen“ 0→1: die Sterne gehen nach und nach an, von der Mitte nach außen. Dazu ein Licht ohne eigene Sterne. · Größe ≈ 90 m · Halten: mit beiden Händen · Aliase: `stars_appear`, `sternenhimmel`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 20, ≤ 900) | `460` | Sterne |
+| `mitte_x` | Zahl (≥ -60, ≤ 60) | `0` | wo der erste Stern erscheint (m) |
+| `mitte_y` | Zahl (≥ 0, ≤ 90) | `38` | Höhe des ersten Sterns (m) |
+| `sterngroesse` | Zahl (≥ 0.2, ≤ 4) | `1` | Größe der Sterne |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (1 = alle Sterne da) |
+
+### `sternfackel`
+
+Kleine Fackel (0.6 m) mit warmer Block-Flamme für die Hand eines Kindes; „oeffnen“ 0 = brennt, 1 = erloschen (nur Rauchkohle). Ursprung = Griffmitte. · Größe ≈ 0.7 m · Halten: mit einer Hand · Aliase: `torch`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | erloschen |
+| `helligkeit` | Zahl (≥ 0, ≤ 4) | `1` | Licht |
 
 ### `stift`
 
@@ -2390,6 +4534,27 @@ Holztisch (eckig oder rund, Höhe 0.75 m). · Größe ≈ 1.4 m · Halten: mit b
 | `breite` | Zahl (≥ 0.4, ≤ 4) | `1.4` | Breite (bzw. Durchmesser) in m |
 | `tiefe` | Zahl (≥ 0.4, ≤ 3) | `0.85` |  |
 
+### `titanentor`
+
+Riesiges Bronze-Doppeltor des Titanen-Gefängnisses (8 m breit, 9 m hoch) in einem Felsrahmen, mit Nieten und Querriegel. „offen“ 1 = Flügel weit auf (dahinter glüht es), 0 = zu; Effekt „oeffnen“ bewegt es. „beulen“ = so viele Faustabdrücke von innen drücken sich vor. Ursprung = Boden Mitte, schaut nach +Z. · Größe ≈ 9 m · Halten: mit einer Hand · Aliase: `titan_prison`, `tartarus_gate`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 = zu, 1 = auf |
+| `beulen` | ganze Zahl (≥ 0, ≤ 6) | `0` | Beulen von innen |
+| `glut` | Zahl (≥ 0, ≤ 2) | `1` | Leuchten hinter dem Tor |
+| `riegel` | true/false | `true` | Querriegel davor |
+
+### `titanschatten`
+
+Flacher schwarzer Umriss eines Titanen mit Hörnern (10 m hoch, 5 m breit), blickt nach +Z; „oeffnen“ 0 = Augen zu, 1 = zwei glühende rote Augen offen. „liegen“ = liegt als Schatten auf dem Boden (Füße am Ursprung, Kopf nach −Z). Ursprung = Füße. · Größe ≈ 10 m · Halten: mit einer Hand · Aliase: `titan_shadow`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Augen offen |
+| `liegen` | true/false | `false` | liegt am Boden |
+| `augen` | Farbe | `#ff2a14` | Augen |
+
 ### `toaster`
 
 Roter Toaster mit zwei Toastscheiben – mit „oeffnen“ springt der Toast heraus. · Größe ≈ 0.35 m · Halten: mit beiden Händen · Aliase: –
@@ -2412,6 +4577,14 @@ Einzelne große Blume in einer gelben Teekanne (oder im Topf); mit dem Effekt �
 | `gefaess` | `teekanne` \\| `topf` | `teekanne` | worin sie steht |
 | `gefaessfarbe` | Farbe | `#ffd23f` | Farbe von Kanne oder Topf |
 | `offen` | Zahl (≥ 0, ≤ 1) | `1` | Anfangszustand (0 = verwelkt, 1 = blüht) |
+
+### `totenthron`
+
+Thron aus schwarzem Stein (4.6 m hoch) mit Goldrand, zwei Säulen mit violetten Flammenschalen und Stufen. Sitzfläche bei y=1.35, z=0.1. Ursprung = Boden. · Größe ≈ 5 m · Halten: mit einer Hand · Aliase: `throne_of_the_dead`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `glut` | Zahl (≥ 0, ≤ 3) | `1` | Flammen |
 
 ### `uhr`
 
@@ -2458,6 +4631,39 @@ Vermisst-Plakat (0.42 × 0.59 m, Ursprung unten Mitte, Vorderseite +Z): großes 
 | `schraeg` | Zahl (≥ -30, ≤ 30) | `0` | leicht schief aufgehängt (Grad) |
 | `papier` | Farbe | `#fffdf4` | Papierfarbe |
 
+### `verwandeltier`
+
+Verwandeltes Tier für die Verwandlungs-Jagd: „art“ spatz \| habicht \| fisch \| reiher (0.5–1.6 m, Ursprung = Mitte, schaut nach +Z). Der Affenkönig behält immer seinen Affenschwanz („schwanz“); der General hat ein drittes Auge („drittes_auge“). Vögel flattern, Fische schlängeln. Mit dem Effekt „bewegen“ fliegen lassen. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `shapeshift_animal`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `spatz` \\| `habicht` \\| `fisch` \\| `reiher` | `spatz` | welches Tier |
+| `schwanz` | true/false | `false` | Affenschwanz (verrät den Affenkönig) |
+| `drittes_auge` | true/false | `false` | drittes Auge auf der Stirn (der General) |
+| `farbe` | Text (≤ 12 Zeichen) | "" | Hauptfarbe (#rrggbb; leer = typisch) |
+| `fell` | Farbe | `#b8732f` | Farbe des Affenschwanzes |
+| `flug` | Zahl (≥ 0, ≤ 4) | `1` | Flatter-Tempo (0 = Gleiten) |
+
+### `vielkopf`
+
+Riesenschlange mit „koepfe“ Block-Hälsen (5 m hoch), die sich wiegen und zuschnappen. „oeffnen“ 0 = frei, 1 = alle Hälse zu einem dicken Knoten mit Schleife verknotet, die Köpfe gucken verdutzt. „neu“ = so viele Köpfe (die letzten) sind frisch nachgewachsen (heller). Ursprung = Boden (Wasserlinie), blickt nach +Z. · Größe ≈ 5 m · Halten: mit einer Hand · Aliase: `hydra`, `many_heads`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `koepfe` | ganze Zahl (≥ 1, ≤ 13) | `9` | Zahl der Köpfe |
+| `neu` | ganze Zahl (≥ 0, ≤ 6) | `0` | frisch gewachsene, hellere Köpfe |
+| `farbe` | Farbe | `#2f7d5a` | Schuppen |
+| `bauch` | Farbe | `#d9c98a` | Bauch |
+| `augen` | Farbe | `#ffd23a` | Augen |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | verknotet |
+| `wut` | Zahl (≥ 0, ≤ 2) | `1` | wie wild sie schnappt |
+
+### `vollmondkalender`
+
+Wandkalender „MOON CALENDAR“: an jedem einzelnen Tag derselbe Vollmond (unheimlicher Hinweis). Ursprung = Unterkante, steht oder hängt. · Größe ≈ 1.2 m · Halten: mit beiden Händen · Aliase: `moon_calendar`
+
+_keine Parameter_
+
 ### `waldbaum`
 
 Eckiger Waldbaum wie im Ort „wald“ (Zeder aus Stufen-Kegeln oder Laubbaum mit Rindenstamm): wird mit dem Effekt „baum_faellt“ gefällt (kippt um den Stumpf in seine „fallrichtung“ und kracht ins Gras) oder wächst mit „oeffnen“ nach (von „wuchs“ mit Überschwingen auf volle Größe). · Größe ≈ 6.5 m · Halten: mit beiden Händen · Aliase: `faellbaum`, `zeder`, `nachwachsender_baum`, `forest_tree`
@@ -2472,6 +4678,17 @@ Eckiger Waldbaum wie im Ort „wald“ (Zeder aus Stufen-Kegeln oder Laubbaum mi
 | `stumpf` | Zahl (≥ 0.15, ≤ 1.5) | `0.45` | Höhe der Schnittstelle über dem Boden (m) – der Stumpf bleibt stehen |
 | `farbe` | Farbe | `#2f7a3b` | Nadeln/Laub |
 | `stamm` | Farbe | `#6b4426` | Rinde |
+
+### `wartegeister`
+
+Schlange kleiner, freundlicher Geister mit Wartenummer in der Hand, die leise auf und ab schweben (Reihe entlang Z, Blick −Z). · Größe ≈ 1.2 m · Halten: mit beiden Händen · Aliase: `ghost_queue`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | Zahl (≥ 1, ≤ 24) | `5` | Geister |
+| `abstand` | Zahl (≥ 0.4, ≤ 3) | `0.95` | Abstand (m) |
+| `blick` | Zahl (≥ -180, ≤ 180) | `180` | Blickrichtung (Grad) |
+| `farbe` | Farbe | `#dfe9ff` | Geister |
 
 ### `waschmaschine`
 
@@ -2489,6 +4706,25 @@ Bunter Wasserball. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase:
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `radius` | Zahl (≥ 0.1, ≤ 1.5) | `0.25` |  |
+
+### `wasserfall`
+
+Strömender Wasserfall (Vorhang aus fallenden Wasserstreifen, Gischt unten). Ursprung unten Mitte. Effekt „oeffnen“ teilt den Vorhang in der Mitte (jemand springt hindurch). · Größe ≈ 6 m · Halten: mit beiden Händen · Aliase: `waterfall`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `breite` | Zahl (≥ 0.5, ≤ 14) | `2.6` | Breite (m) |
+| `hoehe` | Zahl (≥ 0.5, ≤ 24) | `9` | Höhe (m) |
+| `farbe` | Farbe | `#5cc3ee` | Wasser |
+| `gischt` | true/false | `true` | Gischt-Bällchen unten |
+
+### `wasserschale`
+
+Goldene Schale auf einem Marmorfuß, gefüllt mit türkis leuchtendem Wasser des Totenflusses (für Schwüre der Götter). Ursprung = Boden. · Größe ≈ 1.2 m · Halten: mit einer Hand · Aliase: `oath_bowl`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `glut` | Zahl (≥ 0, ≤ 2) | `1` | Leuchten des Wassers |
 
 ### `wassertropfen`
 
@@ -2513,6 +4749,30 @@ Das Gesicht des Weltalls: zwei stille Monde, die in Wahrheit Augen sind – blin
 | `hof` | Zahl (≥ 0, ≤ 2) | `0.6` | Lichthof um die Monde |
 | `nebel` | Farbe | `#7a4dff` | Schimmer des Gesichts im Nebel |
 
+### `wolkendecke`
+
+Dichter Boden aus Wolken (Radius bis 60 m) für Riesen-Kämpfe: Der Effekt „oeffnen“ drückt die Wolken von der Mitte weg und reißt ein rundes Loch auf (Radius „loch“) – wie nach einem gewaltigen Schlag. · Größe ≈ 20 m · Halten: mit einer Hand · Aliase: `cloud_floor`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 4, ≤ 90) | `34` | Radius der Decke |
+| `anzahl` | ganze Zahl (≥ 40, ≤ 900) | `420` | Wolkenballen |
+| `loch` | Zahl (≥ 1, ≤ 60) | `12` | Radius des Lochs |
+| `korn` | Zahl (≥ 0.2, ≤ 6) | `1.4` | Größe der Ballen |
+| `farbe` | Farbe | `#fff8f4` | Wolken |
+| `leucht` | Farbe | `#ffeadd` | Schimmer |
+| `glut` | Zahl (≥ 0, ≤ 2) | `0.3` | Stärke des Schimmers |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `wurfring`
+
+Goldener Zauber-Ring (0.8 m), der sich im Flug dreht und leuchtet – trifft den Affenkönig von hinten am Kopf. Mit „bewegen“ werfen. · Größe ≈ 0.8 m · Halten: mit einer Hand · Aliase: `magic_ring`, `diamantring`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffd24a` | Farbe |
+| `drehen` | Zahl (≥ 0, ≤ 12) | `5` | Umdrehungen je Sekunde |
+
 ### `zauberstab`
 
 Zauberstab mit leuchtendem Stern (passt zu den Effekten „magie“ und „funkeln“). · Größe ≈ 0.45 m · Halten: mit einer Hand · Aliase: `magic_wand`
@@ -2528,6 +4788,18 @@ Aufgeschlagene Zeitung mit Schlagzeile (mit beiden Händen halten). · Größe �
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `titel` | Text (≤ 18 Zeichen) | `TAGESBLATT` | Schlagzeile/Zeitungsname |
+
+### `zornschatten`
+
+Das Ding aus der Dunkelheit: schwarzer Schattenriese aus Klötzen (4 m) mit sechs langen Armen, OHNE Augen, aber mit drei glühenden Mündern übereinander, die auf- und zugehen. „oeffnen“ = es richtet sich vom Boden auf (0 = flacher Schatten, 1 = ganz groß). „laut“ = wie weit die Münder aufgehen, „nur_muender“ = man sieht nur die Münder im Dunkeln. Ursprung = Boden. · Größe ≈ 4 m · Halten: mit einer Hand · Aliase: `wrath_shadow`, `faceless`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | aufgerichtet |
+| `laut` | Zahl (≥ 0, ≤ 1) | `0.5` | Münder |
+| `nur_muender` | true/false | `false` | Körper unsichtbar |
+| `farbe` | Farbe | `#f01c0c` | Glut in den Mündern |
+| `grinsen` | true/false | `false` | Münder bleiben als breites Grinsen offen |
 
 ### `zug`
 
@@ -2570,19 +4842,28 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `frost` | Eis breitet sich kreisförmig über den Boden oder eine Wasserfläche aus (Teich friert zu) – mit Glitzern am Rand; das Eis bleibt liegen. | 1.6 s | ja (`an`/`pos`) | `vereisen`, `eis_ausbreiten`, `frost_spread` |
 | `funkeln` | Glitzernde Sternchen um ein Ziel (Magie, etwas ist besonders). | 1.6 s | ja (`an`/`pos`) | `sparkles`, `glitzer` |
 | `gedankenbild` | Denkblase aus weißen Würfelwolken über einer Figur mit einem einfachen Bild darin – zeigt ohne Worte, was jemand sich wünscht oder woran er denkt; ploppt auf und verschwindet bei „bis“. | 2 s | nein | `denkblase`, `wunschblase`, `thought_bubble` |
+| `goldfaden` | Leuchtender Faden vom Ort („an“, z. B. "mama.kopf") zu „zu“ (Welt-Punkt am Himmel): zieht Menschen an ihrer Zahl nach oben. Dünn, pulsiert, Lichtperlen laufen hinauf. | 2 s | ja (`an`/`pos`) | `gold_thread` |
 | `goldstaub` | Schwebende, funkelnde Goldteilchen (Zauberstaub, Staub im Lichtstrahl): treiben langsam, drehen sich um die Mitte und blinken – mit "an"/"pos" um das Ziel, ohne Ziel überall um die Kamera. | 3 s | nein | `zauberstaub`, `goldglitzer`, `staub_im_licht`, `gold_dust` |
 | `herzen` | Herzchen steigen auf (verliebt, Freude, Danke). | 2 s | ja (`an`/`pos`) | `hearts` |
 | `kaelte` | Eisiger Kältenebel quillt heraus, dazu Glitzer-Flocken (offener Kühlschrank, Tiefkühltruhe, eiskalte Figur). | 2 s | ja (`an`/`pos`) | `kaeltenebel`, `frostnebel`, `eisnebel`, `cold` |
 | `konfetti` | Bunter Konfetti-Regen (Party, Gewinn, Geburtstag). | 3 s | ja (`an`/`pos`) | `confetti` |
+| `laserblick` | Zwei Laserstrahlen aus den Augen einer Figur („an“: "figur.augen") zu „zu“ (Figur, Requisit, Spot oder [x, y, z]) – für Zauberblicke; „abstand“ = halber Augenabstand in m. | 1.6 s | ja (`an`/`pos`) | `eye_lasers`, `augenstrahl` |
+| `lebens_koerner` | Körner (Reis, Krümel, Salz …) regnen von oben herab, prallen ab und wachsen zu einem Haufen um den Ort (bleiben liegen, bis die Szene endet). | 1.6 s | ja (`an`/`pos`) | `rice_pour` |
+| `lebens_spritzer` | Wasser spritzt auseinander: Krone aus Tropfen nach oben und außen (Klatscher), fällt in Bögen zurück; „krone“ zeichnet dazu einen hohen Wasserkranz. | 1 s | ja (`an`/`pos`) | `water_burst` |
+| `lebens_wellen` | WLAN-Bögen laufen vom Ort weg (in der Bildebene, Normale +Z). „richtung“ in Grad: 90 = nach oben, 0 = nach rechts, −90 = nach unten; „bogen“ = Öffnung (360 = volle Ringe). | 2 s | ja (`an`/`pos`) | `wifi_waves` |
 | `leine` | Leine von einer Hand („an“, z. B. "oma.hand_rechts") zu einem Tier oder Möbel-Haustier („zu“) – hängt locker durch und folgt beiden. | 4 s | ja (`an`/`pos`) | `hundeleine`, `leash` |
 | `leuchten` | Ziel strahlt in einer Farbe (pulsierendes Licht + Lichthof) – Magie, Erkenntnis, „rot leuchten“. | 2 s | ja (`an`/`pos`) | `glow`, `gluehen` |
 | `lichtblitz` | Greller Lichtblitz am Ziel mit Strahlen (Erleuchtung, Explosion, Foto, Wunder) – klingt schnell ab. | 0.6 s | ja (`an`/`pos`) | `blitzlicht`, `flash`, `aufblitzen` |
 | `lichtstrahl` | Weicher Lichtstrahl vom Himmel auf einen Punkt am Boden („an“ oder „pos“): heller Kern, weicher Rand, Lichtfleck am Boden, Staub im Licht, sanftes Pulsieren – wächst von oben herab („aufbau“) und blendet nach „bis“ weich aus (roter Brief der Götter: "farbe": "#e0403a"; Wunder: gold). | 3 s | ja (`an`/`pos`) | `himmelsstrahl`, `lichtsaeule`, `light_beam`, `beam` |
 | `magie` | Glitzernder Zauberwirbel, der sich spiralförmig um das Ziel nach oben dreht (Verwandlung, Zauberspruch). | 2 s | ja (`an`/`pos`) | `zauber`, `magic`, `magie_wirbel` |
+| `manga` | Treffer-Bild wie im Anime: das ganze Bild wird kurz zum Schwarz-Weiß-Comic mit Tuschelinien und Rasterpunkten. „wechsel“ > 0 = springt so oft pro Sekunde zwischen normal und umgekehrt (weiß auf schwarz). Kurz halten (0,1–0,6 s), höchstens 3–4 Mal im Film. | 0.35 s | nein (um die Kamera) | `impact_frame`, `comicbild`, `schwarzweiss` |
 | `marke_leuchten` | Halsband und runde Hundemarke einer Figur („objekt“, z. B. welpe oder kritzelhund) glühen auf – golden mit Lichthof und Glitzerstern an der Marke, sanft pulsierend (Rückblick: „Das war Buddys Halsband!“); bei Figuren ohne Halsband nur der Lichthof am Hals. | 1.6 s | nein | `halsband_leuchten`, `hundemarke_leuchtet`, `collar_glow` |
+| `meme` | Lustige Einblendung wie in Spielen/im Internet, fest im Bild und immer lesbar: „stil“ label (fette Schrift, optional Pfeil), erfolg (ACHIEVEMENT UNLOCKED), fenster (altes Computer-Fenster), zaehler (AURA +1000), balken (LOADING…), tasten (Ctrl+C), chat (… left the server), quest (SIDE QUEST), system (dunkle Neon-Tafel „ABILITY UNLOCKED“, „\|“ = zweite Zeile, balkenfarbe = Rahmen) – ploppt auf und verschwindet mit „bis“. | 1.6 s | nein (um die Kamera) | `einblendung`, `hud`, `pop_up` |
 | `muenzen` | Goldmünzen regnen glitzernd herab (Gewinn, Schatz, „Bezahlt hat natürlich Papa“). | 2.5 s | ja (`an`/`pos`) | `geldregen`, `coins`, `geld` |
+| `muenzsturm` | Hunderte Goldmünzen: „geschosse“ rasen vom Ort zu „zu“ (Angriff), „wirbel“ kreisen als Sturm um den Ort, „fontaene“ schießt nach oben und regnet herab (alle kommen frei). Mit „luecke“ > 0 biegen die Geschosse um das Ziel herum (unsichtbarer Schutz). | 1.6 s | ja (`an`/`pos`) | `coin_storm`, `muenzhagel` |
 | `noten` | Bunte Musiknoten steigen tanzend auf (Eiswagen-Melodie, Singen, Radio, Spieluhr). | 2.5 s | ja (`an`/`pos`) | `musik`, `musiknoten`, `melodie` |
 | `oeffnen` | Öffnet Tür, Deckel oder Klappe eines Requisits (Kühlschrank, Toaster, Schrank, Truhe, Waschmaschine, Karton, Aufzugtür …) zwischen „von“ und „bis“; danach bleibt es offen – mit "zu": true schließt es. | 0.6 s | nein (um die Kamera) | `aufgehen`, `aufmachen`, `open` |
+| `pfeifwelle` | Schallringe, die von „an“ (z. B. "ich.gesicht") zu „zu“ rasen und dabei von „radius_start“ auf „radius“ wachsen – für Pfiffe, Rufe und Schall-Kräfte. Ohne „zu“ breiten sie sich als stehende Ringe um den Ursprung aus („flach“ = über den Boden). | 0.9 s | ja (`an`/`pos`) | `whistle_wave`, `schallwelle`, `schallringe` |
 | `platsch` | Wasser spritzt auf und Ringwellen laufen über die Oberfläche (jemand springt oder fällt ins Wasser). | 1.2 s | ja (`an`/`pos`) | `splash`, `spritzer`, `wasserspritzer` |
 | `plus_eins` | „+1“ (oder ein kurzer Text) ploppt über einer Figur auf, steigt hoch und verschwindet – mehrere hintereinander mit „anzahl“, zählend mit „hochzaehlen“. Schaut immer zur Kamera. Am besten "an": "leo.oben". | 0.95 s | nein | `plus`, `punkte`, `plus_zahl` |
 | `puff` | Rauchwölkchen „Plopp“ (Auftauchen, Verschwinden, Aufprall). | 0.9 s | ja (`an`/`pos`) | `rauchwolke`, `smoke_puff`, `plopp` |
@@ -2919,6 +5200,15 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `versatz` | Liste |  | Verschiebung im Bild [rechts, hoch] in Blasenbreiten (Standard [0.45, 0.5]) |
 | `min_bild` | Zahl (≥ 0, ≤ 0.9) | `0.3` | mindestens so viel der Bildbreite |
 
+**`goldfaden`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zu` | Ziel |  | oberes Ende |
+| `farbe` | Farbe | `#ff4a3a` | Farbe |
+| `dicke` | Zahl (≥ 0.002, ≤ 1) | `0.018` | Dicke (m) |
+| `ueber` | Zahl (≥ -2, ≤ 20) | `1` | beginnt so weit über dem Ort (m) |
+
 **`goldstaub`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -2957,6 +5247,55 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `farben` | Liste von Farben | `["#ff4d6d","#ffd23f","#3ec1d3","#7ad151","#9b5de5","#ff8a1f"]` |  |
 | `anzahl` | ganze Zahl (≥ 1, ≤ 400) | `110` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`laserblick`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zu` **(Pflicht)** | Ziel |  | wohin die Strahlen gehen |
+| `farbe` | Farbe | `#ffb21f` | Farbe der Strahlen |
+| `dicke` | Zahl (≥ 0.005, ≤ 3) | `0.05` | Dicke des hellen Kerns (m) |
+| `abstand` | Zahl (≥ 0, ≤ 5) | `0.07` | halber Augenabstand (m) |
+| `tempo` | Zahl (≥ 0.02, ≤ 3) | `0.14` | Sekunden, bis die Strahlen am Ziel sind |
+
+**`lebens_koerner`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 10, ≤ 3000) | `900` | Körner |
+| `radius` | Zahl (≥ 0.05, ≤ 10) | `0.9` | Radius des Haufens (m) |
+| `hoehe` | Zahl (≥ 0.2, ≤ 20) | `3.4` | Fallhöhe (m) |
+| `haufen` | Zahl (≥ 0, ≤ 6) | `0.75` | Höhe des Haufens in der Mitte (m) |
+| `koernung` | Zahl (≥ 0.005, ≤ 1) | `0.055` | Größe eines Korns (m) |
+| `farbe` | Farbe | `#fff8e6` | Farbe |
+| `strahl` | Zahl (≥ 0.02, ≤ 6) | `0.32` | Breite des fallenden Strahls (m) |
+
+**`lebens_spritzer`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `anzahl` | ganze Zahl (≥ 4, ≤ 600) | `90` | Tropfen |
+| `kraft` | Zahl (≥ 0.2, ≤ 30) | `5` | Wurfkraft nach oben (m/s) |
+| `weite` | Zahl (≥ 0.1, ≤ 20) | `2` | Tempo nach außen (m/s) |
+| `tropfen` | Zahl (≥ 0.005, ≤ 1) | `0.07` | Tropfengröße (m) |
+| `radius` | Zahl (≥ 0, ≤ 6) | `0.4` | Startradius (m) |
+| `krone` | true/false | `true` | Wasserkranz |
+| `farbe` | Farbe | `#8fd6ff` | Farbe |
+| `schwere` | Zahl (≥ 0, ≤ 40) | `9.8` | Schwerkraft (m/s²) |
+
+**`lebens_wellen`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `radius` | Zahl (≥ 0.1, ≤ 60) | `1.6` | größter Radius (m) |
+| `start` | Zahl (≥ 0, ≤ 20) | `0.2` | kleinster Radius (m) |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 12) | `4` | Bögen gleichzeitig |
+| `dicke` | Zahl (≥ 0.005, ≤ 2) | `0.07` | Strichdicke (m) |
+| `richtung` | Zahl (≥ -360, ≤ 360) | `90` | Richtung (Grad) |
+| `bogen` | Zahl (≥ 5, ≤ 360) | `90` | Öffnung (Grad) |
+| `tempo` | Zahl (≥ 0.05, ≤ 5) | `0.8` | Durchläufe je Sekunde |
+| `farbe` | Farbe | `#39b6ff` | Farbe |
+| `staerke` | Zahl (≥ 0.05, ≤ 1) | `1` | Deckkraft |
 
 **`leine`** – Parameter
 
@@ -3007,6 +5346,14 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `anzahl` | ganze Zahl (≥ 1, ≤ 300) | `70` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
 
+**`manga`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `staerke` | Zahl (≥ 0, ≤ 1) | `1` | 1 = ganz Comic, 0.5 = gemischt |
+| `invers` | true/false | `false` | startet umgekehrt (weiße Linien auf Schwarz) |
+| `wechsel` | Zahl (≥ 0, ≤ 15) | `0` | Wechsel pro Sekunde zwischen normal und umgekehrt (0 = keiner, höchstens etwa 6: Flackerschutz) |
+
 **`marke_leuchten`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
@@ -3016,12 +5363,51 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `staerke` | Zahl (≥ 0.2, ≤ 3) | `1` | wie hell und groß |
 | `puls` | true/false | `true` | sanft pulsieren |
 
+**`meme`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stil` | `label` \\| `erfolg` \\| `fenster` \\| `zaehler` \\| `balken` \\| `tasten` \\| `chat` \\| `quest` \\| `system` | `label` | Aussehen (siehe Beschreibung) |
+| `text` **(Pflicht)** | Text (≤ 60 Zeichen) |  | Text (Englisch, GROSS wirkt am besten; bei „fenster“ trennt \| zwei Zeilen, bei „tasten“ trennt + die Tasten) |
+| `text2` | Text (≤ 50 Zeichen) |  | zweite Zeile bzw. Fenstertitel / Zeile über dem Erfolg |
+| `nacht` | true/false | `false` | nur „fenster“: dunkles Fenster (für Nacht- und Gruselszenen, überstrahlt nicht) |
+| `knoepfe` | Text (≤ 24 Zeichen) |  | nur „fenster“: Knöpfe, getrennt mit \| (z. B. "YES\|YES") |
+| `bild_x` | Zahl (≥ 0, ≤ 1) | `0.5` | Mitte im Bild, 0 = links, 1 = rechts |
+| `bild_y` | Zahl (≥ 0, ≤ 1) | `0.17` | Mitte im Bild, 0 = oben, 1 = unten (Untertitel liegen bei 0.54–0.63, ab 0.8 verdeckt YouTube) |
+| `breite` | Zahl (≥ 0.15, ≤ 0.98) | `0.78` | Breite als Anteil der Bildbreite |
+| `start` | Zahl | `0` | „zaehler“/„balken“: Anfangswert |
+| `ende` | Zahl | `100` | „zaehler“/„balken“: Endwert (Balken 0–100) |
+| `zaehlzeit` | Zahl (≥ 0, ≤ 20) | `0.7` | Sekunden, in denen gezählt wird |
+| `vorzeichen` | true/false | `true` | „zaehler“: + vor positiven Zahlen |
+| `farbe` | Farbe | `#ffffff` | Schriftfarbe |
+| `balkenfarbe` | Farbe | `#5dff7a` | Farbe des Ladebalkens |
+| `pfeil` | `kein` \\| `unten` \\| `oben` \\| `links` \\| `rechts` | `kein` | nur „label“: roter Pfeil |
+| `schraeg` | Zahl (≥ -30, ≤ 30) | `0` | Drehung (Grad) |
+| `einblenden` | true/false | `true` | ploppt auf (false = sofort da, z. B. nach einem Schnitt) |
+
 **`muenzen`** – Parameter
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `anzahl` | ganze Zahl (≥ 1, ≤ 300) | `40` | Anzahl Teilchen |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
+
+**`muenzsturm`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `geschosse` \\| `wirbel` \\| `fontaene` | `geschosse` | Bewegung |
+| `zu` | Ziel |  | Ziel der Geschosse (Figur, Requisit, Spot oder [x, y, z]) |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 900) | `160` | Münzen |
+| `groesse` | Zahl (≥ 0.01, ≤ 5) | `0.13` | Radius einer Münze (m) |
+| `radius` | Zahl (≥ 0, ≤ 40) | `1.2` | Streuung am Start / Radius des Wirbels (m) |
+| `streuung` | Zahl (≥ 0, ≤ 40) | `1.4` | Streuung am Ziel (m) / Weite der Fontäne |
+| `tempo` | Zahl (≥ 0.5, ≤ 80) | `20` | Meter pro Sekunde (Geschosse) / Umdrehungstempo (Wirbel) / Wurfkraft (Fontäne) |
+| `hoehe` | Zahl (≥ 0, ≤ 60) | `5` | Höhe des Wirbels (m) |
+| `weiter` | Zahl (≥ 0, ≤ 40) | `5` | so weit fliegen die Geschosse am Ziel vorbei (m) |
+| `luecke` | Zahl (≥ 0, ≤ 20) | `0` | Radius, in dem die Münzen um das Ziel herumfliegen (m) |
+| `farbe` | Farbe | `#ffb92e` | Farbe |
+| `boden` | Zahl (≥ -50, ≤ 200) | `0` | Bodenhöhe, auf der Fontänen-Münzen liegen bleiben (Welt-y) |
 
 **`noten`** – Parameter
 
@@ -3039,6 +5425,22 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `zu` | true/false | `false` | true = schließen statt öffnen |
 | `federn` | true/false | `true` | federt am Ende nach (Comic) |
 | `weit` | Zahl (≥ 0.05, ≤ 1) | `1` | wie weit (1 = ganz offen) |
+
+**`pfeifwelle`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zu` | Ziel |  | wohin die Ringe fliegen (Figur, Requisit, Spot oder [x, y, z]); leer = Ringe wachsen am Ort |
+| `farbe` | Farbe | `#6ff2ff` | Farbe der Ringe |
+| `farbe2` | Farbe | `#ffffff` | Farbe des hellen Kerns |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 40) | `6` | Ringe |
+| `radius_start` | Zahl (≥ 0.01, ≤ 20) | `0.12` | Ringradius am Mund (m) |
+| `radius` | Zahl (≥ 0.05, ≤ 80) | `1.1` | Ringradius am Ziel (m) |
+| `dicke` | Zahl (≥ 0.005, ≤ 3) | `0.05` | Dicke des Rings am Ziel (m) |
+| `flug` | Zahl (≥ 0.05, ≤ 6) | `0.45` | Sekunden vom Mund bis zum Ziel |
+| `deckkraft` | Zahl (≥ 0.05, ≤ 1) | `0.85` | Deckkraft |
+| `flach` | true/false | `false` | nur ohne „zu“: Ringe liegen flach (über Boden oder Dächer) |
+| `wellig` | Zahl (≥ 0, ≤ 1) | `0.25` | wie stark die Ringe zittern |
 
 **`platsch`** – Parameter
 
@@ -3349,6 +5751,14 @@ High five: Hand hoch und abklatschen (Partner macht am besten gleichzeitig dasse
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
 | `ziel` | Ziel |  | mit wem (Figur) |
 
+#### `abschirmen`
+
+Wölbt sich mit ausgebreiteten Armen schützend über etwas, das vor den Füßen ist (Mantel als Dach), stemmt sich gegen Druck von oben. · Standarddauer 2 s · Gesicht dabei: `entschlossen` · Aliase: `shield`, `beschuetzen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `druck` | Zahl (≥ 0, ≤ 1) | `0.5` | wie stark er zusammengedrückt wird |
+
 #### `abschlecken`
 
 Schleckt jemanden ab (Hund, Welpe): der Kopf stupst schnell nach vorn und oben, Maul auf, Zunge raus (Gesicht dabei: „hecheln“) – geht auch auf dem Arm nach „in_die_arme“. · Standarddauer 1.6 s · Gesicht dabei: `hecheln` · wird zur Haltung addiert · Mund bewegt sich · Aliase: `ablecken`, `lecken`, `lick`
@@ -3532,6 +5942,14 @@ Brummt/schnurrt zufrieden: feines, schnelles Vibrieren (Kühlschrank, Sofa, Katz
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `staerke` | Zahl (≥ 0.2, ≤ 3) | `1` |  |
+
+#### `brust_trommeln`
+
+Trommelt sich stolz oder wütend auf die Brust. · Standarddauer 1.4 s · Gesicht dabei: `rasend` · Aliase: `chest_beat`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.5, ≤ 6) | `3` | Schläge pro Sekunde |
 
 #### `deckel_halten`
 
@@ -3721,6 +6139,17 @@ Riese (Körper „anime_grollo“): streckt den Arm langsam nach vorn unten, Han
 | `beugen` | Zahl (≥ 0, ≤ 0.6) | `0.18` | Oberkörper beugt sich zur Hand vor (Radiant) |
 | `glut` | Zahl (≥ 0, ≤ 1) | `0` | Licht in der Faust (wie bei „faust_an_brust“), verblasst, während sie sich öffnet |
 
+#### `hau_drauf`
+
+Holt über dem Kopf aus und haut von oben nach vorn (Stock, Stab, Hammer in der Hand schwingt mit). Der Treffer liegt bei etwa 45 % der Dauer. · Standarddauer 0.6 s · Gesicht dabei: `entschlossen` · Aliase: `bonk`, `overhead_strike`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `tief` | Zahl (≥ -1, ≤ 1) | `0` | 0 = Treffer auf Kopfhöhe, + = tiefer (Boden), − = höher |
+| `beide` | true/false | `false` | beide Hände am Stab |
+| `staerke` | Zahl (≥ 0.3, ≤ 1.5) | `1` | Wucht (Oberkörper geht mit) |
+
 #### `hopsen`
 
 Hüpft ein paar Mal auf der Stelle (fröhlich, ungeduldig oder wie ein Hund). · Standarddauer 1.6 s · Gesicht dabei: `freude` · Aliase: `hop`, `hops`, `huepfer`
@@ -3765,6 +6194,14 @@ Drückt einen Knopf/eine Klingel: Arm nach vorn (zum Ziel), kurzer Stoß. · Sta
 | `ziel` | Ziel |  | wo der Knopf ist (sonst nach vorn) |
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
 | `anzahl` | ganze Zahl (≥ 1, ≤ 6) | `1` | wie oft gedrückt wird |
+
+#### `kopf_halten`
+
+Hält sich mit beiden Händen den Kopf und krümmt sich (Kopfschmerz, Stirnreif drückt, Verzweiflung). · Standarddauer 1.8 s · Gesicht dabei: `ko` · Aliase: `headache`, `hold_head`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `staerke` | Zahl (≥ 0.2, ≤ 2) | `1` | wie stark er sich krümmt |
 
 #### `kopf_kratzen`
 
@@ -3838,6 +6275,15 @@ Wirft eine Kusshand: Hand zum Mund, dann schwungvoll nach vorn (Herzchen). · St
 |---|---|---|---|
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
 
+#### `mantel_zuhalten`
+
+Hält sich mit beiden Armen den Mantel vor der Brust zu, beugt sich schützend darüber und zittert (verbirgt etwas). · Standarddauer 2 s · Gesicht dabei: `besorgt` · Aliase: `clutch_coat`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zittern` | Zahl (≥ 0, ≤ 1) | `0.4` | wie stark das Zittern ist |
+| `beugen` | Zahl (≥ 0, ≤ 1) | `0.5` | wie weit vorgebeugt |
+
 #### `melden`
 
 Meldet sich (Schule): reckt einen Arm gerade nach oben und wippt eifrig. · Standarddauer 1.8 s · Aliase: `raise_hand`, `aufzeigen`, `finger_hoch`
@@ -3845,6 +6291,16 @@ Meldet sich (Schule): reckt einen Arm gerade nach oben und wippt eifrig. · Stan
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `muenze_drehen`
+
+Nur für den Körper „eintreiber“: Der Münzkopf wirbelt um die eigene Achse, wird langsamer und bleibt nach „umdrehungen“ stehen (…,5 = die andere Seite schaut nach vorn). Dauer bis zum Ende der Szene wählen, sonst springt der Kopf zurück. · Standarddauer 3 s · Aliase: `coin_flip`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `umdrehungen` | Zahl (≥ 0.5, ≤ 60) | `9.5` | halbe Zahlen = Seite gewechselt |
+| `dreh_dauer` | Zahl (≥ 0.2, ≤ 12) | `2.6` | Sekunden bis zum Stillstand |
+| `taumeln` | Zahl (≥ 0, ≤ 1) | `0.5` | wie stark der Körper taumelt |
 
 #### `nehmen`
 
@@ -3887,6 +6343,15 @@ Rudert in Panik mit beiden Armen über dem Kopf und schaut sich dabei um (zusamm
 |---|---|---|---|
 | `tempo` | Zahl (≥ 0.3, ≤ 3) | `1` | Geschwindigkeit (1 = normal) |
 | `zurueckschauen` | true/false | `true` | Kopf dreht sich immer wieder nach hinten (zum Verfolger) |
+
+#### `pfiff`
+
+Holt tief Luft (0–30 %), legt die Finger an den Mund und pfeift (ab 35 % bis zum Ende). Dazu den Effekt „pfeifwelle“ ab 35 % der Dauer. „kraft“ > 1 = mit ganzem Körper (Kampf). · Standarddauer 1.1 s · Gesicht dabei: `pfeifen` · Aliase: `whistle`, `fingerpfiff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `kraft` | Zahl (≥ 0.3, ≤ 2) | `1` | 1 = normal, 2 = der ganze Körper schnellt nach vorn |
 
 #### `pirouette`
 
@@ -3948,6 +6413,14 @@ Schnappt blitzschnell nach etwas (Kopf/Körper ruckt nach vorn, Maul auf). · St
 |---|---|---|---|
 | `ziel` | Ziel |  | wonach geschnappt wird |
 
+#### `schneidersitz`
+
+Sitzt im Schneidersitz mit den Händen auf den Knien (Meditation, brav warten). „hoehe“ > 0 = schwebt dabei. · Standarddauer 3 s · Gesicht dabei: `neutral` · Aliase: `meditate`, `lotus`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0, ≤ 5) | `0` | Schwebehöhe (m) |
+
 #### `schnueffeln`
 
 Schnüffelt neugierig (Tiere mit der Nase am Boden, Menschen schnuppern in der Luft). · Standarddauer 2 s · Gesicht dabei: `nachdenklich` · Aliase: `sniff`, `riechen`, `schnuppern`
@@ -3992,6 +6465,14 @@ Zuckt mit den Schultern, Handflächen nach oben („keine Ahnung“). · Standar
 
 _keine Parameter_
 
+#### `sechs_sieben`
+
+Wackelt mit beiden offenen Händen abwechselnd auf und ab, als wöge er etwas ab (der „6-7“-Witz). · Standarddauer 1.6 s · Gesicht dabei: `grinsen` · Aliase: `six_seven`, `waage`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0.3, ≤ 4) | `1.6` | Wackler pro Sekunde |
+
 #### `spaehen`
 
 Hält die Hand über die Augen und späht in die Ferne. · Standarddauer 2.2 s · Gesicht dabei: `nachdenklich` · Aliase: `look_out`, `ausschau`
@@ -3999,6 +6480,15 @@ Hält die Hand über die Augen und späht in die Ferne. · Standarddauer 2.2 s �
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+
+#### `stab_wirbeln`
+
+Hält beide Arme nach vorn und kreist mit den Händen – mit einem Stab, dessen „wirbel“ > 0 ist, wirbelt er wie ein Propeller. · Standarddauer 1.6 s · Gesicht dabei: `entschlossen` · Aliase: `spin_staff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `tempo` | Zahl (≥ 0.3, ≤ 6) | `2.4` | Runden pro Sekunde |
 
 #### `steigen`
 
@@ -4259,6 +6749,15 @@ Zittert (vor Kälte oder Angst): schnelles Beben, Arme um den Körper geschlunge
 | `staerke` | Zahl (≥ 0.2, ≤ 3) | `1` |  |
 | `arme` | true/false | `true` | Arme um den Körper |
 
+#### `zugreifen`
+
+Streckt langsam einen (langen) Arm nach vorn, hält kurz still und zieht ihn ruckartig zu sich (Griff bei 60 % der Dauer). · Standarddauer 1.6 s · Gesicht dabei: `neutral` · Aliase: `grab`, `langer_griff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hand` | `rechts` \\| `links` | `rechts` | welche Hand |
+| `hoehe` | Zahl (≥ -1, ≤ 1) | `-0.2` | 0 = waagerecht, − = nach unten, + = nach oben |
+
 ### Zustände (Bewegung, Haltung, Requisiten)
 
 #### `ablegen`
@@ -4306,6 +6805,18 @@ Rutscht aus (Bananenschale, Eis): Beine fliegen nach vorn hoch, landet auf dem R
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `rutschen` | Zahl (≥ 0, ≤ 4) | `0.6` | so weit rutscht die Figur nach vorn (m) |
+
+#### `blitzschritt`
+
+Rast in Sekundenbruchteilen zum Ziel (Oberkörper weit vorgebeugt, Arme nach hinten), bremst hart ab und steht. Auch von Dach zu Dach („hoehe“ = Höhe der Füße am Ziel). Tipp: dazu „anime_tempolinien“ und danach „anime_schlag“. · Aliase: `dash`, `anime_dash`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `hoehe` | Zahl (≥ -20, ≤ 200) |  | Höhe der Füße am Ziel (m); Standard: Höhe des Ziels bzw. jetzige Höhe |
+| `bogen` | Zahl (≥ 0, ≤ 30) | `0.15` | Bogenhöhe unterwegs (m) |
+| `abstand` | Zahl (≥ 0, ≤ 10) | `0` | so weit vor dem Ziel anhalten (m) |
+| `blick` | Zahl (≥ -360, ≤ 360) |  | Blickrichtung danach in Grad (0 = zur Kamera); Standard: zum Ziel |
 
 #### `drehen`
 
@@ -4638,6 +7149,27 @@ Versinkt langsam (im Wasser, Treibsand, Schnee) – blubbernd, am Ende ragt nur 
 | `weg` | true/false | `false` | am Ende unsichtbar |
 | `arme` | true/false | `true` | Arme hoch beim Versinken |
 
+#### `wachsen`
+
+Wächst (oder schrumpft) auf das „faktor“-Fache der eigenen Größe und bleibt bis zum Szenenende so. Mit drei Rucken wie im Anime („rucke“). Soll die Figur von Anfang an riesig sein: dauer 0.05 beim Szenenstart. · Aliase: `grow`, `riesig_werden`, `schrumpfen_auf`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `faktor` | Zahl (≥ 0.05, ≤ 40) | `4` | Zielgröße (1 = normal) |
+| `rucke` | ganze Zahl (≥ 1, ≤ 6) | `3` | in so vielen Rucken |
+
+#### `weggeschleudert`
+
+Wird getroffen und fliegt im Bogen rückwärts zum Ziel, überschlägt sich und schlägt auf. „art“ liegt = bleibt auf dem Rücken liegen, steht = fängt sich und landet in der Hocke. Beginn = Augenblick des Treffers. · Aliase: `knockback`, `blasted_away`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `bogen` | Zahl (≥ 0, ≤ 30) | `1.4` | Bogenhöhe (m) |
+| `hoehe` | Zahl (≥ -30, ≤ 200) |  | Höhe der Füße am Ziel (m) |
+| `drehungen` | Zahl (≥ 0, ≤ 8) | `1` | Überschläge |
+| `art` | `liegt` \\| `steht` | `liegt` | liegt \| steht |
+
 #### `werfen`
 
 Wirft ein gehaltenes Requisit im Bogen zu einem Ziel; ist das Ziel eine Figur, fängt sie es. · Standarddauer 0.7 s · Aliase: `throw`
@@ -4647,6 +7179,15 @@ Wirft ein gehaltenes Requisit im Bogen zu einem Ziel; ist das Ziel eine Figur, f
 | `requisit` **(Pflicht)** | Ziel |  | Requisit-ID (muss gehalten werden) |
 | `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
 | `bogen` | Zahl (≥ 0, ≤ 10) | `1.2` | Bogenhöhe in Metern |
+
+#### `zurueckrutschen`
+
+Wird auf den Füßen nach hinten geschoben (Schallwelle, Block): tief in der Hocke, Arme vor dem Gesicht oder zum Bremsen am Boden, Blick bleibt vorn; Staub unter den Füßen. · Aliase: `slide_back`, `abbremsen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ziel` **(Pflicht)** | Ziel |  | wohin: Spot, Figur, Requisit oder [x, y, z] |
+| `arme` | `block` \\| `bremsen` | `block` | block = Arme gekreuzt vor dem Gesicht, bremsen = eine Hand am Boden |
 
 #### `zuwerfen`
 
@@ -4692,20 +7233,25 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | `hauchen_kraft` | Haucht mit aller Kraft: zugekniffene Augen, tiefe Brauen, dicke rote Backen, Kopf leicht rot. | `anstrengen`, `pressen`, `mit_aller_kraft` |
 | `hecheln` | Fröhlich hechelnd (vor allem Hunde): Augen weit offen mit Glitzer, Maul offen, Zunge hängt heraus. | `panting`, `hechelnd` |
 | `heiss` | Viel zu heiß: halb geschlossene Augen, Zunge raus, rot, Schweiß überall. | `hot`, `schwitzen` |
+| `heulen` | Heult laut mit offenem Mund: traurige Brauen, Tränenbäche, Mund groß offen. | `wailing` |
 | `hochnaesig` | Hochnäsig: Augen zu, Brauen hoch, schiefes Lächeln. | `snooty`, `eingebildet` |
 | `idee` | Hat eine Idee: Augen auf, Lächeln, Glühbirne über dem Kopf. | `idea` |
 | `jubel` | Überglücklich: Augen ^^, Mund ganz weit auf, knallrote Wangen. | `overjoyed`, `uebergluecklich` |
 | `kichern` | Kichert verschmitzt: Augen ^^, kleiner offener Mund, rote Wangen. | `giggle` |
+| `kinnlade` | Die Kinnlade fällt herunter: Kulleraugen mit winzigen Pupillen, Mund als langes „O“ (sprachlos). | `jaw_drop` |
 | `ko` | K.o.: X-Augen, Wellenmund, Sterne kreisen. | `knocked_out` |
 | `konzentriert` | Konzentriert: Augen schmal, Zungenspitze im Mundwinkel. | `focused` |
 | `kuss` | Kussmund: Augen zu, gespitzte Lippen, Herzchen. | `kiss`, `kussmund` |
 | `lachen` | Lacht herzhaft, Augen zu Bögen (^^), Mund weit offen. | `laugh` |
 | `lecker` | Lecker: Augen ^^, Zunge leckt die Lippen, rote Wangen. | `yummy`, `hungrig` |
+| `leer` | Starrt ausdruckslos (unheimlich): kleiner, runder, dunkler Mund wie beim Pfeifen, keine Wangen, Blick geradeaus. | `blank_stare` |
 | `muede` | Müde: halb geschlossene Augen, flacher Mund. | `tired` |
 | `nachdenklich` | Denkt nach: Blick nach oben zur Seite, schiefer Mund. | `thinking` |
 | `neutral` | Ruhig, leichtes Lächeln (Standard). | – |
 | `panik` | Panik: Kulleraugen, Mund weit auf, Schweiß, Schattenstriche, „!“. | `panic` |
 | `peinlich` | Peinlich berührt: Blick weg, Wellenmund, knallrote Wangen mit Strichen, Schweiß. | `embarrassed`, `verlegen` |
+| `pfeifen` | Pfeift: gespitzter kleiner Mund, Backen aufgeblasen, Augen offen. | `whistling` |
+| `pfeifen_stark` | Pfeift mit ganzer Kraft: Brauen böse, gespitzter Mund, rote Backen. | `power_whistle` |
 | `pusten` | Pustet: dicke Backen, spitzer Mund. | `blow`, `backen` |
 | `rasend` | Rasend vor Wut: knallroter Kopf, Wutader, Zähne, „Wut“-Zeichen. | `furious`, `kocht` |
 | `schaut_links` | Schaut deutlich nach links (vom Zuschauer aus), das ganze Gesicht wandert mit, Brauen leicht hoch, kleiner gerader Mund – sucht etwas. | `look_left` |
@@ -4713,6 +7259,7 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | `schlafen` | Schläft: Augen zu, kleiner offener Mund, „Zzz“. | `sleeping` |
 | `schmollen` | Schmollt beleidigt: Blick zur Seite, Schnute, rote Wangen. | `pout`, `beleidigt` |
 | `schock` | Schock: riesige Augen, winzige Pupillen, Mund weit auf, „!“. | `shock`, `schreck` |
+| `schreien` | Schreit vor Wut: Brauen tief und schräg, Mund riesengroß offen, roter Kopf, „Wut“-Zeichen. | `wutschrei`, `yelling` |
 | `schuechtern` | Schüchtern: Blick zur Seite nach unten, knallrote Wangen. | `shy` |
 | `schwindelig` | Schwindelig: Spiralaugen, Wellenmund, Sterne kreisen. | `dizzy` |
 | `skeptisch` | Skeptisch: eine Braue hoch, Augen schmal, schiefer Mund („Ja, klar …“). | `skeptical`, `misstrauisch` |
@@ -4729,11 +7276,51 @@ Gesichtsausdrücke (weich überblendet, ≈ 0.22 s): in der Platzierung `"ausdru
 | `weinen` | Weint: zugekniffene Augen, Tränenbäche, offener Mund. | `cry` |
 | `wow` | Staunt: große Augen, hochgezogene Brauen, Mund „O“. | `staunen`, `ueberrascht` |
 | `wuetend` | Wütend: Brauen tief und schräg, Zähne zusammen, roter Kopf. | `angry`, `sauer` |
+| `zahngrinsen` | Breites Grinsen mit allen Zähnen (zeigt die Zahnlücke). | `toothy_grin` |
 | `zwinkern` | Zwinkert verschmitzt mit einem Auge. | `wink` |
 
 ## Figuren
 
 Die Besetzung steht oben im Drehbuch: `"figuren": {"mia": {"alter": "kind", "haare": "zopf", …}}`. Felder je Körper:
+
+### Körper `affe`
+
+Klötzchen-Affe (Mensch-Gelenke, alle Kleider/Aktionen/Ausdrücke möglich): Fell, helle Gesichtsplatte, runde Ohren (2 oder 6), Schopf, Backenbart, schwingender Schwanz. Baby: alter "kind", groesse 0.7, unterteil "badehose". Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `alter` | `erwachsen` \\| `teen` \\| `kind` \\| `senior` \\| `kleinkind` | `erwachsen` | Körpergröße/Proportionen: erwachsen ≈ 1.95 m, teen ≈ 1.7 m, kind ≈ 1.4 m, kleinkind ≈ 1.1 m (großer Kopf), senior ≈ 1.85 m (graue Haare, wenn keine Haarfarbe angegeben) |
+| `groesse` | Zahl (≥ 0.5, ≤ 1.6) | `1` | Skalierung (1 = normal) |
+| `haut` | Farbe | `hell` | Hautfarbe: hell, mittel, gebraeunt, dunkel, sehr_dunkel, gelb oder #rrggbb |
+| `haare` | Frisur-Name | `kurz` |  |
+| `haarfarbe` | Farbe | (automatisch) | Haarfarbe (Standard: dunkelbraun, bei „senior“ hellgrau) |
+| `oberteil` | Farbe | `blau` | Farbe von Shirt/Pulli |
+| `aermel` | `kurz` \\| `lang` \\| `keine` | `kurz` | kurz, lang oder keine (ärmellos) |
+| `motiv` | Motiv-Name | `keins` | Aufdruck vorne auf dem Oberteil |
+| `motivfarbe` | Farbe | `weiss` |  |
+| `motiv_text` | Text (≤ 3 Zeichen) |  | Buchstaben für Motiv „buchstabe“, z. B. "M" |
+| `hose` | Farbe | `dunkelblau` |  |
+| `schuhe` | Farbe | `weiss` |  |
+| `augenfarbe` | Farbe | `#2b1d14` | Farbe von Augen und Mund-Linien |
+| `extras` | Liste |  | Accessoires, z. B. ["brille","kappe"] |
+| `extra_farbe` | Farbe | `rot` | Farbe der Accessoires (Mütze, Kappe, Schleife …) |
+| `alterung` | Zahl (≥ 0, ≤ 1) |  | Alterung (Grundstufe in allen Szenen, für die Aktionen „altern“/„verjuengen“/„altersstufe“): 0 = wie besetzt · 0.25 graue Strähne · 0.5 grauer Bart · 0.75 alter Mann · 1 uralter Opa mit Rauschebart, Falten, krummem Rücken und Stock |
+| `unterteil` | `hose` \\| `shorts` \\| `rock` \\| `kleid` \\| `latzhose` \\| `badehose` \\| `badeanzug` | `hose` | hose; shorts; rock (Farbe „hose“); kleid (Farbe „oberteil“); latzhose; badehose (Oberkörper frei, barfuß); badeanzug (Farbe „oberteil“, barfuß) |
+| `beine` | Farbe |  | Farbe der Beine unter Rock/Shorts/Kleid (Standard: Hautfarbe; z. B. "weiss" = Strumpfhose) |
+| `fell` | Farbe | `#b8732f` | Fellfarbe (Kopf, Arme, Ohren, Schwanz) |
+| `gesicht` | Farbe | `#ffdcae` | helle Gesichtsplatte |
+| `ohren` | ganze Zahl (≥ 2, ≤ 6) | `2` | Zahl der Ohren (6 = der falsche Affenkönig) |
+| `schwanz` | true/false | `true` | Schwanz zeigen |
+| `schopf` | true/false | `true` | Haarschopf (aus bei Mützen/Helmen) |
+| `frisur` | Text (≤ 20 Zeichen) | `keine` | Menschen-Frisur statt Schopf, z. B. afro nach dem Blitz (dann schopf: false) |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 1.935 | 1.695 | 0.74 | 1 |
+| `teen` | 1.726 | 1.498 | 0.644 | 0.95 |
+| `kind` | 1.383 | 1.177 | 0.488 | 0.86 |
+| `senior` | 1.851 | 1.611 | 0.696 | 1 |
+| `kleinkind` | 1.116 | 0.929 | 0.37 | 0.78 |
 
 ### Körper `anime_grollo`
 
@@ -4745,6 +7332,370 @@ Grollo der Berg (Anime-Duell): 4,5 m großer, sanfter Wächter aus sechseckigen 
 | `stein` | Farbe | `#3b4049` | Basaltgrau |
 | `moos` | Farbe | `#5f8f34` | Moosgrün |
 | `leuchten` | Farbe | `#c8f56a` | Leuchtmoos: Augen und Fugen |
+
+### Körper `asura`
+
+Dreiköpfige, sechsarmige Sagenfigur (Mensch-Gelenke, alle Kleider/Aktionen/Ausdrücke möglich). Die Seitenköpfe haben eigene Ausdrücke („gesicht_rechts/gesicht_links“, „gleich“ = wie das mittlere Gesicht), die vier Zusatzarme folgen den Hauptarmen im Fächer. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `alter` | `erwachsen` \\| `teen` \\| `kind` \\| `senior` \\| `kleinkind` | `erwachsen` | Körpergröße/Proportionen: erwachsen ≈ 1.95 m, teen ≈ 1.7 m, kind ≈ 1.4 m, kleinkind ≈ 1.1 m (großer Kopf), senior ≈ 1.85 m (graue Haare, wenn keine Haarfarbe angegeben) |
+| `groesse` | Zahl (≥ 0.5, ≤ 1.6) | `1` | Skalierung (1 = normal) |
+| `haut` | Farbe | `hell` | Hautfarbe: hell, mittel, gebraeunt, dunkel, sehr_dunkel, gelb oder #rrggbb |
+| `haare` | Frisur-Name | `kurz` |  |
+| `haarfarbe` | Farbe | (automatisch) | Haarfarbe (Standard: dunkelbraun, bei „senior“ hellgrau) |
+| `oberteil` | Farbe | `blau` | Farbe von Shirt/Pulli |
+| `aermel` | `kurz` \\| `lang` \\| `keine` | `kurz` | kurz, lang oder keine (ärmellos) |
+| `motiv` | Motiv-Name | `keins` | Aufdruck vorne auf dem Oberteil |
+| `motivfarbe` | Farbe | `weiss` |  |
+| `motiv_text` | Text (≤ 3 Zeichen) |  | Buchstaben für Motiv „buchstabe“, z. B. "M" |
+| `hose` | Farbe | `dunkelblau` |  |
+| `schuhe` | Farbe | `weiss` |  |
+| `augenfarbe` | Farbe | `#2b1d14` | Farbe von Augen und Mund-Linien |
+| `extras` | Liste |  | Accessoires, z. B. ["brille","kappe"] |
+| `extra_farbe` | Farbe | `rot` | Farbe der Accessoires (Mütze, Kappe, Schleife …) |
+| `alterung` | Zahl (≥ 0, ≤ 1) |  | Alterung (Grundstufe in allen Szenen, für die Aktionen „altern“/„verjuengen“/„altersstufe“): 0 = wie besetzt · 0.25 graue Strähne · 0.5 grauer Bart · 0.75 alter Mann · 1 uralter Opa mit Rauschebart, Falten, krummem Rücken und Stock |
+| `unterteil` | `hose` \\| `shorts` \\| `rock` \\| `kleid` \\| `latzhose` \\| `badehose` \\| `badeanzug` | `hose` | hose; shorts; rock (Farbe „hose“); kleid (Farbe „oberteil“); latzhose; badehose (Oberkörper frei, barfuß); badeanzug (Farbe „oberteil“, barfuß) |
+| `beine` | Farbe |  | Farbe der Beine unter Rock/Shorts/Kleid (Standard: Hautfarbe; z. B. "weiss" = Strumpfhose) |
+| `gesicht_rechts` | Text | `gleich` | Ausdruck des Kopfs auf der rechten Körperseite (im Bild links) oder „gleich“ |
+| `gesicht_links` | Text | `gleich` | Ausdruck des Kopfs auf der linken Körperseite (im Bild rechts) oder „gleich“ |
+| `zusatzarme` | true/false | `true` | vier weitere Arme (false = nur zwei Arme) |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 1.935 | 1.695 | 0.74 | 1 |
+| `teen` | 1.726 | 1.498 | 0.644 | 0.95 |
+| `kind` | 1.383 | 1.177 | 0.488 | 0.86 |
+| `senior` | 1.851 | 1.611 | 0.696 | 1 |
+| `kleinkind` | 1.116 | 0.929 | 0.37 | 0.78 |
+
+### Körper `ding_auto`
+
+Sprechendes kleines Auto (Front zur Kamera, Gesicht auf der Front, Frontscheibe als Stirn, Arme mit Handschuhen). groesse 1.8 = echte Größe. „eis“ 0..1 = Scheibe vereist + Schnee auf dem Dach + Eiszapfen, „riss“ = Scheibe gesprungen, „decke“ = Abdeckung liegt auf der Scheibe. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#45c4d6` | Lack |
+| `eis` | Zahl (≥ 0, ≤ 1) | `0` | Eis auf Scheibe, Schnee, Zapfen |
+| `riss` | true/false | `false` | Scheibe gesprungen |
+| `decke` | true/false | `false` | Abdeckung auf der Scheibe |
+| `schild` | Text (≤ 8 Zeichen) | `BRRR 1` | „-“ = ohne; Nummernschild |
+
+### Körper `ding_brot`
+
+Toastbrot-Scheibe mit Gesicht; „alt“ = grauer Opa mit weißem Bart, buschigen Brauen, Brille und Krückstock (Brot aus dem Kühlschrank). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#f3d59b` | Krume |
+| `kruste` | Farbe | `#b06a2c` | Kruste |
+| `alt` | true/false | `false` | altbacken: Opa-Brot |
+
+### Körper `ding_ei`
+
+Spiegelei mit Gesicht im Dotter, steht aufrecht; „kufen“ = Schlittschuhe. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `kufen` | true/false | `false` | Schlittschuhe |
+| `farbe` | Farbe | `#ffc62e` | Dotter |
+
+### Körper `ding_flasche`
+
+Flasche mit Gesicht: „form“ ketchup (rot, weiße Kappe), gel (durchsichtige Handgel-Flasche mit Pumpe), spray (Sprühkopf). „text“ = Etikett unter dem Gesicht. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `form` | `ketchup` \\| `gel` \\| `spray` | `ketchup` | Art der Flasche |
+| `farbe` | Farbe | `#d9342b` | Farbe |
+| `text` | Text (≤ 14 Zeichen) | `KETCHUP` | Etikett |
+
+### Körper `ding_handy`
+
+Sprechendes Handy: Gesicht auf dem hellen Bildschirm, Arme, Beine. „wasser“ = Wasserstand hinter dem Glas (0..1, schwappt), „tropft“ = Tropfen fallen unten heraus, „pudel“ = Pudelfrisur (nach dem Föhn). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#2b2f3a` | Gehäuse |
+| `schirm` | Farbe | `#bfeaff` | Bildschirmfarbe |
+| `wasser` | Zahl (≥ 0, ≤ 1) | `0` | Wasserstand im Gerät |
+| `nass` | true/false | `false` | Wassertropfen auf dem Gehäuse |
+| `tropft` | true/false | `false` | Tropfen fallen unten aus dem Anschluss |
+| `riss` | true/false | `false` | Sprung im Glas |
+| `pudel` | true/false | `false` | weiße Pudel-Pompons |
+| `akku` | Zahl (≥ 0.02, ≤ 1) | `0.12` | Akkustand oben rechts |
+
+### Körper `ding_kuehlschrank`
+
+Sprechender Kühlschrank (runde Retro-Form, 1.95 m): Gesicht auf der oberen Tür, untere Tür schwingt auf („tuer“ = Winkel), innen beleuchtete Fächer mit Essen. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#7fd3cf` | Lack |
+| `tuer` | Zahl (≥ 0, ≤ 130) | `0` | untere Tür offen (Grad) |
+| `wippt` | Zahl (≥ 0, ≤ 25) | `0` | Tür schwingt um so viel Grad hin und her |
+| `voll` | Zahl (≥ 0, ≤ 1) | `1` | wie voll die Fächer sind |
+
+### Körper `ding_mikrowelle`
+
+Mikrowelle mit Gesicht in der Tür, Tastenfeld rechts, leuchtet. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#e9edf2` | Gehäuse |
+
+### Körper `ding_milch`
+
+Milchtüte mit Giebel, Aufdruck MILK und Gesicht; „schwitzt“ = Schweißperlen. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#ffffff` | Karton |
+| `akzent` | Farbe | `#2f7fe0` | Band und Giebel |
+| `schwitzt` | true/false | `false` | Schweißperlen |
+
+### Körper `ding_pfanne`
+
+Sprechende Pfanne: steht aufrecht, Gesicht im Pfannenboden, Griff nach oben. „heiss“ 0..1 = glüht rot, „krumm“ 0..1 = verbeult/verbogen, „flecken“ = eingebrannt. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#c3cad4` | Stahl |
+| `griff` | Farbe | `#2b2f3a` | Griff |
+| `heiss` | Zahl (≥ 0, ≤ 1) | `0` | glüht |
+| `krumm` | Zahl (≥ 0, ≤ 1) | `0` | verbogen |
+| `flecken` | true/false | `false` | eingebrannte Flecken |
+
+### Körper `ding_reis`
+
+Reissack als grinsender Bösewicht: Jutesack mit Aufdruck, oben offen, voller Reiskörner. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#d9c39a` | Sack |
+| `text` | Text (≤ 14 Zeichen) | `RICE` | Aufdruck |
+
+### Körper `ding_router`
+
+Sprechender Router: Kasten mit Gesicht, zwei wackelnden Antennen und blinkenden Lämpchen. „staub“ = Spinnweben und Staub (aus dem Schrank). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#f4f6fb` | Gehäuse |
+| `akzent` | Farbe | `#2f7fe0` | Streifen |
+| `staub` | true/false | `false` | staubig mit Spinnweben |
+| `antennen` | Zahl (≥ 0, ≤ 4) | `2` | Anzahl Antennen |
+
+### Körper `ding_schuh`
+
+Sprechender Turnschuh im 3D-Trickfilm-Look (Zehen zeigen zur Kamera, Gesicht auf der Gummikappe, Schleife gut sichtbar). „schleife“ quer = richtig (liegt von Seite zu Seite), laengs = Oma-Knoten (Zehe–Ferse), offen = aufgegangen; „bein“ = Hosenbein des Trägers. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#e0403a` | Oberteil |
+| `kappe` | Farbe | `#fff3dc` | Zehenkappe |
+| `sohle` | Farbe | `#ffffff` | Sohle |
+| `senkel` | Farbe | `#ffffff` | Schnürsenkel |
+| `schleife` | `quer` \\| `laengs` \\| `offen` \\| `keine` | `quer` | Lage der Schleife |
+| `schief` | Zahl (≥ -90, ≤ 90) | `0` | Schleife zusätzlich drehen (Grad) |
+| `locker` | Zahl (≥ 0, ≤ 1) | `0` | Schleife geht auf |
+| `bein` | true/false | `false` | Socke und Hosenbein nach oben |
+| `hose` | Farbe | `#2b4a8c` | Hosenbein |
+| `socke` | Farbe | `#ffffff` | Socke |
+
+### Körper `ding_tomate`
+
+Tomate mit gewölbtem Gesicht und grünem Stern. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#e5352b` | Farbe |
+| `blaetter` | Farbe | `#3f9a3f` | Blätter |
+
+### Körper `ding_tropfen`
+
+Wassertropfen mit Gesicht (tanzt auf der heißen Pfanne). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#4aa8f0` | Farbe |
+
+### Körper `ding_wand`
+
+Backsteinmauer mit Gesicht, die WLAN frisst. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#c96a4a` | Ziegel |
+| `biss` | true/false | `false` | unbenutzt |
+
+### Körper `ding_wurm`
+
+Regenwurm mit Gesicht, sitzt aufrecht und wiegt sich; keine Arme. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#ef8fa0` | Farbe |
 
 ### Körper `einhorn`
 
@@ -4758,11 +7709,43 @@ Riesiges rosa Klötzchen-Einhorn zum Reiten: goldenes Spiral-Horn, Regenbogen-M�
 | `maehne` | Text | `regenbogen` | "regenbogen" oder eine Farbe für Mähne und Schweif |
 | `augenfarbe` | Farbe | `#4b2266` | Augen (dunkellila) |
 | `sattel` | true/false | `true` |  |
+| `horn` | true/false | `true` | goldenes Horn (aus = ein Pferd, z. B. die Himmelspferde in Monkey King 3) |
 | `sattelfarbe` | Farbe | `#8a4fd6` | Sattel und Decke |
-| `reiter` | objekt |  | Aussehen der Reiterin/des Reiters wie eine Menschen-Figur ({"alter": "kind", "haare": …}) – sitzt im Sattel und reitet mit |
+| `reiter` | objekt |  | Aussehen der Reiterin/des Reiters wie eine Menschen-Figur (oder koerper affe) ({"alter": "kind", "haare": …}) – sitzt im Sattel und reitet mit |
 | `reiter_ausdruck` | Ausdruck-Name | `jubel` | Gesichtsausdruck der Reiterin (lacht beim Reiten) |
 | `reiter_pose` | `jubeln` \\| `winken` \\| `festhalten` \\| `arme_hoch` | `jubeln` | jubeln = rechter Arm hoch, links an der Mähne; winken; festhalten = beide Hände an der Mähne; arme_hoch = beide Arme hoch |
 | `reiter_blick` | `vorne` \\| `links` \\| `rechts` | `vorne` | Kopf der Reiterin: geradeaus oder zur linken/rechten Seite (zur Kamera drehen) |
+
+### Körper `eintreiber`
+
+Riese mit einer Goldmünze als Kopf (Mensch-Gelenke: alle Aktionen möglich; groesse 1 = 3,8 m, Standard 2.2 = 8,3 m). „muenzseite“ zorn = böse Seite mit glühenden Augen, froh = freundliche Rückseite. Mit der Geste „muenze_drehen“ wirbelt der Kopf herum und zeigt am Ende die andere Seite. Dazu passen „eintreibermantel“ und „muenzfinger“. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `alter` | `erwachsen` \\| `teen` \\| `kind` \\| `senior` \\| `kleinkind` | `erwachsen` | Körpergröße/Proportionen: erwachsen ≈ 1.95 m, teen ≈ 1.7 m, kind ≈ 1.4 m, kleinkind ≈ 1.1 m (großer Kopf), senior ≈ 1.85 m (graue Haare, wenn keine Haarfarbe angegeben) |
+| `groesse` | Zahl (≥ 0.3, ≤ 6) | `2.2` | 1 = 3,8 m hoch |
+| `haut` | Farbe | `hell` | Hautfarbe: hell, mittel, gebraeunt, dunkel, sehr_dunkel, gelb oder #rrggbb |
+| `haare` | Frisur-Name | `kurz` |  |
+| `haarfarbe` | Farbe | (automatisch) | Haarfarbe (Standard: dunkelbraun, bei „senior“ hellgrau) |
+| `oberteil` | Farbe | `blau` | Farbe von Shirt/Pulli |
+| `aermel` | `kurz` \\| `lang` \\| `keine` | `kurz` | kurz, lang oder keine (ärmellos) |
+| `motiv` | Motiv-Name | `keins` | Aufdruck vorne auf dem Oberteil |
+| `motivfarbe` | Farbe | `weiss` |  |
+| `motiv_text` | Text (≤ 3 Zeichen) |  | Buchstaben für Motiv „buchstabe“, z. B. "M" |
+| `hose` | Farbe | `dunkelblau` |  |
+| `schuhe` | Farbe | `weiss` |  |
+| `augenfarbe` | Farbe | `#2b1d14` | Farbe von Augen und Mund-Linien |
+| `extras` | Liste |  | Accessoires, z. B. ["brille","kappe"] |
+| `extra_farbe` | Farbe | `rot` | Farbe der Accessoires (Mütze, Kappe, Schleife …) |
+| `muenzseite` | `zorn` \\| `froh` | `zorn` | welche Seite der Münze vorn ist |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 8.294 | 7.04 | 3.08 | 2.64 |
+| `teen` | 8.294 | 7.04 | 3.08 | 2.64 |
+| `kind` | 8.294 | 7.04 | 3.08 | 2.64 |
+| `senior` | 8.294 | 7.04 | 3.08 | 2.64 |
+| `kleinkind` | 8.294 | 7.04 | 3.08 | 2.64 |
 
 ### Körper `ente`
 
@@ -4785,6 +7768,37 @@ Pummeliger Klötzchen-Hamster, steht aufrecht (Pfötchen wie Arme), mit dicken B
 | `fell` | Farbe | `#e7b26a` | Fellfarbe |
 | `fell2` | Farbe | `#fff3df` | Bauch und Backen |
 | `augenfarbe` | Farbe | `#2b1d14` | Augenfarbe |
+
+### Körper `himmelsriese`
+
+Ganz normaler Klötzchen-Mensch (alle Kleider, Haare, Aktionen), aber als Riese: „faktor“ 1–30 = so viel größer als ein Mensch. Für Götter am Horizont. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `alter` | `erwachsen` \\| `teen` \\| `kind` \\| `senior` \\| `kleinkind` | `erwachsen` | Körpergröße/Proportionen: erwachsen ≈ 1.95 m, teen ≈ 1.7 m, kind ≈ 1.4 m, kleinkind ≈ 1.1 m (großer Kopf), senior ≈ 1.85 m (graue Haare, wenn keine Haarfarbe angegeben) |
+| `groesse` | Zahl (≥ 0.5, ≤ 1.6) | `1` | Skalierung (1 = normal) |
+| `haut` | Farbe | `hell` | Hautfarbe: hell, mittel, gebraeunt, dunkel, sehr_dunkel, gelb oder #rrggbb |
+| `haare` | Frisur-Name | `kurz` |  |
+| `haarfarbe` | Farbe | (automatisch) | Haarfarbe (Standard: dunkelbraun, bei „senior“ hellgrau) |
+| `oberteil` | Farbe | `blau` | Farbe von Shirt/Pulli |
+| `aermel` | `kurz` \\| `lang` \\| `keine` | `kurz` | kurz, lang oder keine (ärmellos) |
+| `motiv` | Motiv-Name | `keins` | Aufdruck vorne auf dem Oberteil |
+| `motivfarbe` | Farbe | `weiss` |  |
+| `motiv_text` | Text (≤ 3 Zeichen) |  | Buchstaben für Motiv „buchstabe“, z. B. "M" |
+| `hose` | Farbe | `dunkelblau` |  |
+| `schuhe` | Farbe | `weiss` |  |
+| `augenfarbe` | Farbe | `#2b1d14` | Farbe von Augen und Mund-Linien |
+| `extras` | Liste |  | Accessoires, z. B. ["brille","kappe"] |
+| `extra_farbe` | Farbe | `rot` | Farbe der Accessoires (Mütze, Kappe, Schleife …) |
+| `faktor` | Zahl (≥ 1, ≤ 30) | `8` | Vergrößerung gegenüber einem Menschen |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 15.48 | 13.56 | 5.92 | 8 |
+| `teen` | 13.807 | 11.983 | 5.15 | 7.6 |
+| `kind` | 11.065 | 9.414 | 3.907 | 6.88 |
+| `senior` | 14.806 | 12.886 | 5.565 | 8 |
+| `kleinkind` | 8.927 | 7.43 | 2.96 | 6.24 |
 
 ### Körper `himmelswuerfel`
 
@@ -4867,6 +7881,74 @@ Kühlschrank als Haustier: Gesicht auf der Gefrierfachtür, hüpft beim Gehen, w
 | `magnete` | true/false | `true` | bunte Magnete an der Tür |
 | `augenfarbe` | Farbe | `#2b1d14` | Augen- und Mundfarbe |
 
+### Körper `lebens_du`
+
+Der Zuschauer („YOU“) als Riese in der Welt der Dinge: runder 3D-Trickfilm-Mensch, groesse bis 14 (6 = passend zur Ding-Welt). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `alter` | `erwachsen` \\| `teen` \\| `kind` \\| `senior` \\| `kleinkind` | `erwachsen` | Körpergröße/Proportionen: erwachsen ≈ 1.95 m, teen ≈ 1.7 m, kind ≈ 1.4 m, kleinkind ≈ 1.1 m (großer Kopf), senior ≈ 1.85 m (graue Haare, wenn keine Haarfarbe angegeben) |
+| `groesse` | Zahl (≥ 0.3, ≤ 14) | `6` | Skalierung (6 = passend zu Dingen mit groesse 1) |
+| `haut` | Farbe | `hell` | Hautfarbe: hell, mittel, gebraeunt, dunkel, sehr_dunkel, gelb oder #rrggbb |
+| `haare` | Frisur-Name | `kurz` |  |
+| `haarfarbe` | Farbe | (automatisch) | Haarfarbe (Standard: dunkelbraun, bei „senior“ hellgrau) |
+| `oberteil` | Farbe | `blau` | Farbe von Shirt/Pulli |
+| `aermel` | `kurz` \\| `lang` \\| `keine` | `kurz` | kurz, lang oder keine (ärmellos) |
+| `motiv` | Motiv-Name | `keins` | Aufdruck vorne auf dem Oberteil |
+| `motivfarbe` | Farbe | `weiss` |  |
+| `motiv_text` | Text (≤ 3 Zeichen) |  | Buchstaben für Motiv „buchstabe“, z. B. "M" |
+| `hose` | Farbe | `dunkelblau` |  |
+| `schuhe` | Farbe | `weiss` |  |
+| `augenfarbe` | Farbe | `#2b1d14` | Farbe von Augen und Mund-Linien |
+| `extras` | Liste |  | Accessoires, z. B. ["brille","kappe"] |
+| `extra_farbe` | Farbe | `rot` | Farbe der Accessoires (Mütze, Kappe, Schleife …) |
+| `alterung` | Zahl (≥ 0, ≤ 1) |  | Alterung (Grundstufe in allen Szenen, für die Aktionen „altern“/„verjuengen“/„altersstufe“): 0 = wie besetzt · 0.25 graue Strähne · 0.5 grauer Bart · 0.75 alter Mann · 1 uralter Opa mit Rauschebart, Falten, krummem Rücken und Stock |
+| `unterteil` | `hose` \\| `shorts` \\| `rock` \\| `kleid` \\| `latzhose` \\| `badehose` \\| `badeanzug` | `hose` | hose; shorts; rock (Farbe „hose“); kleid (Farbe „oberteil“); latzhose; badehose (Oberkörper frei, barfuß); badeanzug (Farbe „oberteil“, barfuß) |
+| `beine` | Farbe |  | Farbe der Beine unter Rock/Shorts/Kleid (Standard: Hautfarbe; z. B. "weiss" = Strumpfhose) |
+| `iris` | Farbe | `#5a8f4a` | Augenfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 11.61 | 10.17 | 4.44 | 6 |
+| `teen` | 10.355 | 8.987 | 3.863 | 5.7 |
+| `kind` | 8.299 | 7.06 | 2.93 | 5.16 |
+| `senior` | 11.104 | 9.664 | 4.174 | 6 |
+| `kleinkind` | 6.695 | 5.572 | 2.22 | 4.68 |
+
+### Körper `lebens_mensch`
+
+Runder 3D-Trickfilm-Mensch (Lebenstipps): großer Kopf, 3D-Gesicht, Strähnen, Pulli, runde Hände. Gleiche Angaben wie „mensch“ (alter, haut, haare, haarfarbe, oberteil, aermel, hose, schuhe), dazu iris. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `alter` | `erwachsen` \\| `teen` \\| `kind` \\| `senior` \\| `kleinkind` | `erwachsen` | Körpergröße/Proportionen: erwachsen ≈ 1.95 m, teen ≈ 1.7 m, kind ≈ 1.4 m, kleinkind ≈ 1.1 m (großer Kopf), senior ≈ 1.85 m (graue Haare, wenn keine Haarfarbe angegeben) |
+| `groesse` | Zahl (≥ 0.5, ≤ 1.6) | `1` | Skalierung (1 = normal) |
+| `haut` | Farbe | `hell` | Hautfarbe: hell, mittel, gebraeunt, dunkel, sehr_dunkel, gelb oder #rrggbb |
+| `haare` | Frisur-Name | `kurz` |  |
+| `haarfarbe` | Farbe | (automatisch) | Haarfarbe (Standard: dunkelbraun, bei „senior“ hellgrau) |
+| `oberteil` | Farbe | `blau` | Farbe von Shirt/Pulli |
+| `aermel` | `kurz` \\| `lang` \\| `keine` | `kurz` | kurz, lang oder keine (ärmellos) |
+| `motiv` | Motiv-Name | `keins` | Aufdruck vorne auf dem Oberteil |
+| `motivfarbe` | Farbe | `weiss` |  |
+| `motiv_text` | Text (≤ 3 Zeichen) |  | Buchstaben für Motiv „buchstabe“, z. B. "M" |
+| `hose` | Farbe | `dunkelblau` |  |
+| `schuhe` | Farbe | `weiss` |  |
+| `augenfarbe` | Farbe | `#2b1d14` | Farbe von Augen und Mund-Linien |
+| `extras` | Liste |  | Accessoires, z. B. ["brille","kappe"] |
+| `extra_farbe` | Farbe | `rot` | Farbe der Accessoires (Mütze, Kappe, Schleife …) |
+| `alterung` | Zahl (≥ 0, ≤ 1) |  | Alterung (Grundstufe in allen Szenen, für die Aktionen „altern“/„verjuengen“/„altersstufe“): 0 = wie besetzt · 0.25 graue Strähne · 0.5 grauer Bart · 0.75 alter Mann · 1 uralter Opa mit Rauschebart, Falten, krummem Rücken und Stock |
+| `unterteil` | `hose` \\| `shorts` \\| `rock` \\| `kleid` \\| `latzhose` \\| `badehose` \\| `badeanzug` | `hose` | hose; shorts; rock (Farbe „hose“); kleid (Farbe „oberteil“); latzhose; badehose (Oberkörper frei, barfuß); badeanzug (Farbe „oberteil“, barfuß) |
+| `beine` | Farbe |  | Farbe der Beine unter Rock/Shorts/Kleid (Standard: Hautfarbe; z. B. "weiss" = Strumpfhose) |
+| `iris` | Farbe | `#5a8f4a` | Augenfarbe |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 1.935 | 1.695 | 0.74 | 1 |
+| `teen` | 1.726 | 1.498 | 0.644 | 0.95 |
+| `kind` | 1.383 | 1.177 | 0.488 | 0.86 |
+| `senior` | 1.851 | 1.611 | 0.696 | 1 |
+| `kleinkind` | 1.116 | 0.929 | 0.37 | 0.78 |
+
 ### Körper `mensch`
 
 Klötzchen-Mensch mit Kopf, Oberkörper, Armen und Beinen (ohne Knie/Ellbogen). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -4899,6 +7981,39 @@ Klötzchen-Mensch mit Kopf, Oberkörper, Armen und Beinen (ohne Knie/Ellbogen). 
 | `kind` | 1.383 | 1.177 | 0.488 | 0.86 |
 | `senior` | 1.851 | 1.611 | 0.696 | 1 |
 | `kleinkind` | 1.116 | 0.929 | 0.37 | 0.78 |
+
+### Körper `pfeifer`
+
+Über drei Meter große, dünne Gruselgestalt mit langen Beinen und Armen (Mensch-Gelenke: alle Aktionen, Ausdrücke, Kleider möglich). Dazu passen die Accessoires hohlaugen/hohlaugen_sanft, schlapphut, pfeifermantel/pfeifermantel_offen, langfinger. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `alter` | `erwachsen` \\| `teen` \\| `kind` \\| `senior` \\| `kleinkind` | `erwachsen` | Körpergröße/Proportionen: erwachsen ≈ 1.95 m, teen ≈ 1.7 m, kind ≈ 1.4 m, kleinkind ≈ 1.1 m (großer Kopf), senior ≈ 1.85 m (graue Haare, wenn keine Haarfarbe angegeben) |
+| `groesse` | Zahl (≥ 0.5, ≤ 1.6) | `1` | Skalierung (1 = normal) |
+| `haut` | Farbe | `hell` | Hautfarbe: hell, mittel, gebraeunt, dunkel, sehr_dunkel, gelb oder #rrggbb |
+| `haare` | Frisur-Name | `kurz` |  |
+| `haarfarbe` | Farbe | (automatisch) | Haarfarbe (Standard: dunkelbraun, bei „senior“ hellgrau) |
+| `oberteil` | Farbe | `blau` | Farbe von Shirt/Pulli |
+| `aermel` | `kurz` \\| `lang` \\| `keine` | `kurz` | kurz, lang oder keine (ärmellos) |
+| `motiv` | Motiv-Name | `keins` | Aufdruck vorne auf dem Oberteil |
+| `motivfarbe` | Farbe | `weiss` |  |
+| `motiv_text` | Text (≤ 3 Zeichen) |  | Buchstaben für Motiv „buchstabe“, z. B. "M" |
+| `hose` | Farbe | `dunkelblau` |  |
+| `schuhe` | Farbe | `weiss` |  |
+| `augenfarbe` | Farbe | `#2b1d14` | Farbe von Augen und Mund-Linien |
+| `extras` | Liste |  | Accessoires, z. B. ["brille","kappe"] |
+| `extra_farbe` | Farbe | `rot` | Farbe der Accessoires (Mütze, Kappe, Schleife …) |
+| `alterung` | Zahl (≥ 0, ≤ 1) |  | Alterung (Grundstufe in allen Szenen, für die Aktionen „altern“/„verjuengen“/„altersstufe“): 0 = wie besetzt · 0.25 graue Strähne · 0.5 grauer Bart · 0.75 alter Mann · 1 uralter Opa mit Rauschebart, Falten, krummem Rücken und Stock |
+| `unterteil` | `hose` \\| `shorts` \\| `rock` \\| `kleid` \\| `latzhose` \\| `badehose` \\| `badeanzug` | `hose` | hose; shorts; rock (Farbe „hose“); kleid (Farbe „oberteil“); latzhose; badehose (Oberkörper frei, barfuß); badeanzug (Farbe „oberteil“, barfuß) |
+| `beine` | Farbe |  | Farbe der Beine unter Rock/Shorts/Kleid (Standard: Hautfarbe; z. B. "weiss" = Strumpfhose) |
+
+| Alter | Höhe (m) | Augenhöhe (m) | Hüfte (m) | Kopf-Skala |
+|---|---|---|---|---|
+| `erwachsen` | 3.26 | 2.94 | 1.5 | 1.08 |
+| `teen` | 3.26 | 2.94 | 1.5 | 1.08 |
+| `kind` | 3.26 | 2.94 | 1.5 | 1.08 |
+| `senior` | 3.26 | 2.94 | 1.5 | 1.08 |
+| `kleinkind` | 3.26 | 2.94 | 1.5 | 1.08 |
 
 ### Körper `riesenhuhn`
 
@@ -5049,16 +8164,39 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `anime_langschal` | koerper | Sehr langer Strickschal ohne Streifen mit Fransen – ein Ende hängt vorn, das lange Ende weht wie eine Fahne nach hinten (Farbe: extra_farbe). |
 | `badekappe` | kopf | Glatte Badekappe mit Streifen (Farbe: extra_farbe). |
 | `bart` | kopf | Rauschebart unter dem Mund (Haarfarbe) – Opa, Zwerg, Weihnachtsmann. |
+| `beamtenhut` | kopf | Schwarzer Hut mit zwei waagrechten Flügeln (himmlische Beamte, Amt der Toten). |
 | `becher_kopf` | kopf | Becher Wasser auf dem Kopf (Farbe: extra_farbe) |
 | `blaetter_haar` | kopf | Kleine grüne Blätter und Zweiglein stecken oben, an den Seiten und hinten im Haar und stehen ein wenig ab – Waldkind, Mädchen aus Lehm (passt zu langen Frisuren wie „lang“, „wellen“, „locken“; Farbe: Blattgrün, mit extra_farbe z. B. "orange" für Herbstlaub). |
+| `blattkrone` | kopf | Krone aus Blättern mit kleinen Blüten (König der Affen). |
+| `blattrock` | koerper | Rock aus großen Blättern (Affen vom Blumen-Berg). |
+| `blitzbart` | kopf | Langer, eckig gelockter silberweißer Bart (Zeus); der Mund bleibt frei. |
 | `brille` | kopf | Runde Brille. |
+| `bronzeruestung` | koerper | Bronze-Brustpanzer mit Sonnenrad, Schulterplatten, Armschienen und Lederstreifen-Rock in „extra_farbe“ (Kämpfer der Götter). |
+| `daemonenhoerner` | kopf | Zwei kräftige, geschwungene Hörner (Dämonen, Riesen). |
+| `drachenhoerner` | kopf | Goldene Geweih-Hörner, Schnurrbart-Fäden und Kiemen-Flossen (Drachenkönig). |
+| `drittes_auge` | gesicht | Leuchtendes drittes Auge senkrecht auf der Stirn (der Gott, der alles sieht). |
+| `dunkelruestung` | koerper | Schwarze Rüstung mit goldenen Kanten (düstere Gegner, falscher Affenkönig). |
+| `eintreibermantel` | koerper | Bodenlanger nachtblauer Mantel aus Schuldscheinen: Schultern aus Münzstapeln, goldener Rechenschieber als Brust, hoher Kragen, am Gürtel hängen Menschen als Münzen. Für den Körper „eintreiber“. |
+| `falschbart` | kopf | Falscher weißer Bart, verkehrt herum angeklebt (die Spitze steht nach oben über die Nase), mit Gummiband – die schlechteste Verkleidung der Welt. |
 | `falten` | gesicht | Freundliche Falten für alte Leute: Krähenfüße, zwei Stirnfalten, Lachfalten, kleine Tränensäcke (bei „alterung“ nicht nötig – das macht die Alterung selbst). |
+| `federkappe` | kopf | Goldene Kappe mit rotem Bommel und zwei sehr langen, geschwungenen Federn (Affenkönig im Himmel). |
+| `feuerraeder` | koerper | Zwei brennende Räder unter den Füßen (junger Himmelsheld). |
+| `fischflossen` | kopf | Fisch-Soldat: große Rückenflosse auf dem Kopf, Kiemen-Flossen an den Wangen, runde Glupschaugen-Hügel (Farbe: extra_farbe). |
 | `fliege` | koerper | Fliege am Kragen (Farbe: extra_farbe). |
+| `gebetskette` | koerper | Kette aus großen Holzperlen um den Hals (Farbe: extra_farbe). |
+| `geisterhut` | kopf | Sehr hoher spitzer Papierhut (Boten der Unterwelt); Farbe: extra_farbe. |
 | `gesichts_extras` | gesicht | Bekommt jede Figur automatisch (nicht eintragen): zeichnet Wutader, Tränentropfen, Glitzeraugen, Schattenstriche, Verlegenheits-Striche, Schweißperlen und Augenringe, wenn ein Ausdruck sie verlangt. |
 | `glashelm` | kopf | Durchsichtiger runder Raumhelm mit Ring und kleiner Antenne; Gesicht und Haare bleiben sichtbar. |
+| `goldhalsband` | koerper | Glühendes goldenes Halsband mit Ring vorn (die unsichtbare Leine des Zeus). |
 | `goldkette` | koerper | Dicke goldene Gliederkette um den Hals mit großem runden Stern-Anhänger – sieht reich und lässig aus. |
+| `goldkragen` | koerper | Breiter goldener Halskragen mit Anhängern, goldene Armreifen und Schärpe (Sagen-Gott, Oberkörper frei). |
+| `goldreif` | kopf | Goldener Stirnreif (der Zauberreif des Affenkönigs) mit zwei Schnörkeln. |
+| `goldruestung` | koerper | Goldene Sagen-Rüstung mit roten Kanten: Brustplatte, Schulterstücke, Armschienen, Plattenrock (Affenkönig). |
 | `heiligenschein` | kopf | Leuchtender goldener Heiligenschein über dem Kopf („Ich war’s nicht!“). |
+| `heldenbund` | kopf | Goldenes Diadem mit Stern und Federbusch (junge Himmelshelden). |
 | `helm` | kopf | Fahrradhelm mit Lüftungsschlitzen und Schirm (Farbe: extra_farbe). |
+| `hohlaugen` | gesicht | Tiefe schwarze Augenhöhlen mit winzigem Lichtpunkt (unheimlich). |
+| `hohlaugen_sanft` | gesicht | Große schwarze Augen mit warmem, großem Lichtpunkt (dieselbe Figur, aber gütig). |
 | `hut` | kopf | Zylinderhut (Zauberer, feiner Herr). |
 | `kappa_panzer` | koerper | eckiger, moosgrüner Panzer auf dem Rücken |
 | `kappe` | kopf | Baseballkappe mit Schirm (Farbe: extra_farbe). |
@@ -5067,6 +8205,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `kapuzenpulli` | koerper | Kapuzenpulli: Kapuze im Nacken, weiße Kordeln, Bauchtasche und Bündchen – immer mit langen Ärmeln, in der Farbe des Oberteils. |
 | `katzenohren` | kopf | Haarreif mit Katzenohren (Farbe: extra_farbe, innen rosa). |
 | `kochmuetze` | kopf | Weiße Kochmütze (Bäcker, Köchin). |
+| `kohlebart` | kopf | Kurzer, eckig gelockter schwarzer Bart (Schmied der Götter). |
 | `kopfhoerer` | kopf | Große Kopfhörer. |
 | `kopfschale` | kopf | große Wasserschale mit blauem Wellenrand auf dem Kopf, randvoll; das Wasser kippt mit und läuft nie aus |
 | `kopfschale_deckel` | kopf | große Wasserschale mit Holzdeckel; der Stiel reicht zur rechten Hand (Geste deckel_halten) |
@@ -5075,33 +8214,60 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `krawatte` | koerper | Krawatte (Farbe: extra_farbe). |
 | `krone` | kopf | Goldene Krone mit Edelsteinen. |
 | `laborkittel` | koerper | Weißer Laborkittel (Forscher, Ärztin) mit langen Ärmeln, Kragen und Stift in der Brusttasche. |
+| `langbart` | kopf | Langer schwarzer Block-Bart mit Goldring, Farbe = „extra_farbe“ des Accessoires (dunkel). |
+| `langer_arm` | koerper | Der linke Arm ist zu lang geraten: ein krummes Stück Lehm mit dicker Hand am Ende, Farbe = „extra_farbe“. |
+| `langfinger` | koerper | Sehr lange, dünne Finger an beiden Händen (Gruselgestalten). |
+| `lehmflecken` | koerper | Fingerabdrücke und Risse aus dunklem Lehm auf Bauch und Rücken. |
+| `lorbeerkranz` | kopf | Goldener Lorbeerkranz. |
+| `lumpenkapuze` | kopf | Geflickte Kapuze (Farbe: extra_farbe), unter der goldene Kronenzacken hervorschauen – so versteckt sich ein König schlecht. |
 | `mantel` | koerper | Langer, offener Mantel bis über die Knie mit hohem Stehkragen, Revers, Messingknöpfen und Taschen – schwingt beim Gehen (Farbe: extra_farbe, z. B. "braun"). |
 | `mawashi` | koerper | roter Sumo-Gürtel (Mawashi) mit kurzem Schurz vorn und Knoten hinten |
+| `moenchsrobe` | koerper | Orange-rote Mönchsrobe mit goldenen Linien (der sanfte Mönch). |
+| `moos` | kopf | Moos, Gras und eine kleine Blume auf dem Kopf (500 Jahre unter dem Berg). |
+| `muenzfinger` | koerper | Hände aus Münzstapeln: jeder Finger ein Stapel Goldmünzen (Körper „eintreiber“). |
 | `muetze` | kopf | Wollmütze mit Bommel (Farbe: extra_farbe). |
+| `mundpflaster` | gesicht | Zwei gekreuzte Pflaster über dem Mund (niemand darf pfeifen/reden). |
+| `nachtmuetze` | kopf | Schlafmütze mit Bommel, hängt zur Seite (Farbe: extra_farbe). |
+| `neue_zaehne` | gesicht | Zwei riesige, blitzende neue Schneidezähne (Hasenzähne). |
 | `partyhut` | kopf | Spitzer Partyhut mit Streifen und Bommel (Farbe: extra_farbe). |
+| `perlenkrone` | kopf | Flache Kaiserkrone mit Perlenschnüren vorn (Himmelskaiser, König der Toten). |
+| `pfeifermantel` | koerper | Langer, geschlossener Flickenmantel des Pfeifers: hoher Kragen, Knöpfe, bunte Flicken, zerfranste Säume, vorn eine rätselhafte Beule. |
+| `pfeifermantel_offen` | koerper | Der Flickenmantel weit geöffnet: innen warmes, goldenes Futter mit vielen Taschen, in jeder schläft ein vermisstes Kind (Schlafmützen, Ringelsocken). Passt nur zum Körper „pfeifer“. |
 | `pflaster` | gesicht | Pflaster auf der Wange (nach einem Sturz). |
+| `robe` | koerper | Lange Robe mit weiten Ärmeln und Goldkante in „extra_farbe“ (Meister, Beamte, Könige). |
 | `rucksack` | koerper | Rucksack auf dem Rücken (Farbe: extra_farbe). |
 | `sakko` | koerper | Kurzes, offenes Sakko mit Revers, zwei Goldknöpfen, weißem Einstecktuch und langen Ärmeln (Farbe: extra_farbe, z. B. dunkelblau) – darunter sieht man das Oberteil als Hemd. |
 | `schal` | koerper | Dicker Schal um den Hals mit zwei Enden vorne (Farbe: extra_farbe). |
 | `schal_mund` | kopf | Schal bis über den Mund hochgezogen (Mund und Kinn verdeckt, Augen frei) – mit „schal“ zusammen ein dicker Winterschal (Farbe: extra_farbe). |
+| `schlapphut` | kopf | Riesiger Schlapphut mit breiter, hängender Krempe und eingedrückter Krone (der Pfeifer). |
 | `schleife` | kopf | Haarschleife oben seitlich (Farbe: extra_farbe). |
+| `schmiedeschuerze` | koerper | Lederschürze mit Brandflecken und Werkzeuggürtel (Schmied). |
 | `schnauzbart` | gesicht | Buschiger Schnurrbart in Haarfarbe mit feiner dunkler Kontur – auch weiß/grau gut sichtbar (Opa, Uhrmacher). |
 | `schnurrbart` | gesicht | Schnurrbart (in Haarfarbe). |
 | `schuerze` | koerper | Schürze mit Latz, Bändern und Tasche (Farbe: extra_farbe – "weiss" für Köche). |
+| `schweinsgesicht` | kopf | Schweineschnauze und große Schlappohren (Pigsy); Farbe: extra_farbe = Hautfarbe. |
 | `schwimmbrille` | kopf | Schwimmbrille über den Augen mit Gummiband (Rahmenfarbe: extra_farbe, Gläser getönt). |
 | `schwimmbrille_stirn` | kopf | Schwimmbrille hochgeschoben auf der Stirn – lässig, Augen frei (Farbe: extra_farbe). |
 | `schwimmfluegel` | koerper | Aufblasbare Schwimmflügel an beiden Oberarmen (Farbe: extra_farbe, z. B. "orange"). |
 | `schwimmring` | koerper | Rot-weißer Schwimmring um den Bauch (Farbe: extra_farbe). |
+| `siegesfluegel` | koerper | Zwei große Flügel aus eckigen Federn in „extra_farbe“ (Nike, die Siegerin). |
+| `silberruestung` | koerper | Silberne Himmels-Rüstung mit blauen Kanten (Himmelssoldaten, Donnerkönig). |
 | `sommersprossen` | gesicht | Sommersprossen auf den Wangen. |
 | `sonnenbrille` | kopf | Coole dunkle Sonnenbrille. |
 | `sonnenbrille_stirn` | kopf | Dunkle Sonnenbrille, hochgeschoben auf die Stirn – Augen frei („Sie hat doch geguckt!“). |
 | `sonnenhut` | kopf | Strohhut mit breiter Krempe und Band (Bandfarbe: extra_farbe) – Sommer, Strand, Garten. |
+| `sonnenkrone` | kopf | Goldener Strahlenkranz hinter dem Kopf (Götter, Erleuchtete). |
 | `spitzbart` | kopf | Kleiner, spitzer Kinnbart in Haarfarbe – Uhrmacher, Zauberer, feiner Herr. |
 | `stirnband` | kopf | Sport-Stirnband (Farbe: extra_farbe). |
+| `stirnmal` | gesicht | Kleines goldenes Zeichen auf der Stirn (Sagenwesen). |
+| `tigerrock` | koerper | Kurzer Rock aus Tigerfell (orange mit schwarzen Streifen) und Gürtel. |
+| `totenkrone` | kopf | Hohe schwarze Krone mit Goldzacken und violetten Steinen. |
+| `tunika` | koerper | Griechische Tunika: Faltenrock in „extra_farbe“, Bronzegürtel und Stoffbahn über einer Schulter. |
 | `uhrkette` | koerper | Goldene Uhrkette quer über die Weste bis in die Westentasche (passt zu „mantel“ und Motiv „weste“). |
 | `umhang` | koerper | Superhelden-Umhang (Farbe: extra_farbe). |
 | `waschmaschinenrakete` | koerper | Fliegende Waschmaschine, in der die Figur bis zur Hüfte steckt: Bullauge, Flossen, Düse mit Flamme (nur in der Luft), Sockenleine und Seifenblasen (Flossen: extra_farbe). |
 | `wattebart` | kopf | Flauschiger weißer Watte-Bart zum Verkleiden, mit Gummiband über die Ohren (Kind spielt Opa). |
+| `zahnluecke` | gesicht | Die zwei oberen Schneidezähne fehlen (sichtbar beim Lachen und beim Ausdruck „zahngrinsen“). |
 | `zauberhut` | kopf | Spitzer Zauberhut mit breiter Krempe und Sternen (Farbe: extra_farbe, z. B. "lila"). |
 | `zopfgummis` | kopf | Zwei bunte Haargummis mit Kugel oben an den Zöpfen (für Frisur „zoepfe“; Farbe: extra_farbe). |
 
@@ -5167,7 +8333,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `leicht_ran` | Kaum merkliches Heranfahren (≈ 6 %) – Standard, wenn keine Bewegung angegeben ist. | `standard`, `atmen` |
 | `ranfahren` | Heranfahren (≈ 25 %): Spannung, Gefühl wird stärker, Hinweis. | `push_in`, `heran` |
 | `rausfahren` | Wegfahren (≈ 30 %): Enthüllung, Einsamkeit, Ende. | `pull_out`, `zurueck` |
-| `schnell_ran` | Ruckartiger Zoom aufs Motiv in den ersten 0.3 s (Comedy, Schreck). | `crash_zoom` |
+| `schnell_ran` | Ruckartiger Zoom aufs Motiv in den ersten 0.3 s, danach langsam weiter heran (≈ 10 %, damit das Bild nie steht) – Comedy, Schreck. | `crash_zoom` |
 | `schwenk_links` | Schwenk nach links (Kamera dreht sich, Motiv wandert nach rechts). | `pan_left` |
 | `schwenk_rechts` | Schwenk nach rechts. | `pan_right` |
 | `statisch` | Kamera steht völlig still (folgt aber dem Motiv, außer "folgen": false). | `static`, `keine` |
@@ -5185,26 +8351,52 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
 | `erinnerung` | Rückblick wie eine Erinnerung: warmes, weiches Licht, verblasste Farben, goldener Schimmer und starke Vignette – man sieht sofort, dass das früher war (am schönsten mit dem Übergang „weissblende“). | `rueckblick`, `flashback` |
+| `ewigkeit` | Am Ende des Himmels: zartes Gold und Lavendel, überall sanftes Licht (große Hand, fünf Säulen). | – |
 | `goldene_stunde` | Warmes, tiefes Sonnenlicht, lange weiche Schatten, cremiger Himmel (Standard-Look). | `golden_hour`, `golden` |
+| `goldene_stunde_hell` | Warmes Sonnenlicht wie „goldene_stunde“, aber ohne schwarze Schatten: Straße, Gesichter und alles unter einem Bus oder Baum bleibt hell – gut für das erste Bild. | `bright_golden_hour` |
+| `goldfriede` | Nach dem Kampf: warmer, goldener Morgen, der Himmel wird hell, sanftes Gegenlicht. | – |
+| `goldriss` | Kampf-Nacht: tiefes Nachtblau, goldenes Streiflicht von hinten (der Himmel ist aufgerissen), dunkelblauer Nebel in der Tiefe, warmes Licht auf den Gesichtern. | – |
+| `gruselabend` | Unheimlicher Abend: glühend oranger Horizont unter violettem Himmel, lange Schatten, erste Lichter in den Fenstern. | – |
+| `gruselnacht` | Grusel-Nacht: tiefvioletter Himmel mit Magenta am Horizont, Mondlicht als Streiflicht von hinten, violetter Nebel, leuchtende Fenster – KEINE Sterne. | – |
+| `himmelslicht` | Himmelspalast: türkis-rosa-goldener Himmel, weiches helles Licht von überall, Gold glänzt. | – |
+| `hoehlenlicht` | Höhle hinter dem Wasserfall: warmes Laternenlicht, kühles Blau vom Wasser. | – |
 | `innen_gemuetlich` | Gemütlich drinnen: warmes Lampenlicht, Sonne fällt durchs Fenster. | `cozy`, `innen` |
 | `innen_kalt` | Kühl drinnen: bläuliches Licht (Büro, Krankenhaus, Regentag). | `cold_interior` |
 | `innen_nacht` | Drinnen nachts: Lampen an, draußen dunkel. | `night_interior` |
+| `lebens_hitze` | Trickfilm-Studio, Hitze: tiefes Orange, starke warme Sonne. | `studio_hitze` |
+| `lebens_nacht` | Trickfilm-Studio, Nacht: Mondblau mit warmem Restlicht, Gesichter gut lesbar. | `studio_nacht` |
+| `lebens_studio` | Trickfilm-Studio: weiches warmes Hauptlicht von links vorn, kühle Kante von hinten, klare Farben (Lebenstipps in 3D). | `studio_film` |
+| `lebens_studio_dunkel` | Trickfilm-Studio, dramatisch: dunkles Blauviolett, hartes Licht von unten rechts – für fiese Momente. | `studio_boese` |
+| `lebens_wintertag` | Trickfilm-Studio, Wintermorgen: tiefe warme Sonne, blaue Schatten, blauer Himmel. | `studio_winter` |
+| `mantellicht` | Warmes Laternenlicht mitten in der Nacht: der Blick in den Mantel des Pfeifers (geborgen, golden), hinten violette Nacht. | – |
 | `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
+| `ofenglut` | Feuerschein: glühend rot-oranger Raum, warmes Licht von vorn (Götter-Ofen). | – |
 | `regenwetter` | Regentag, aber freundlich: grauer Himmel und kühles, flaches Licht, dazu warmes Fülllicht von vorn – Gesichter und Kleidung behalten ihre Farben (anders als bei „sturm“). | `regentag`, `regen_freundlich` |
 | `riesendaemmerung` | Lila Dämmerung mit hellem Vordergrund: der Himmel wie „daemmerung“, aber Riesen, Bäume und Kinder bleiben klar zu sehen. | `giant_dusk` |
 | `riesennacht` | Helle Mondnacht für dunkle Riesen: tiefblauer Sternenhimmel, kräftiges Mondlicht von der Seite – Fels, Moos und Gesichter bleiben auch auf dem Handy gut zu sehen. | `giant_night` |
+| `rotalarm` | Mitternacht-Alarm: fast schwarzer Himmel, blutroter Horizont, rotes Streiflicht (alle Zahlen werden rot). | – |
+| `sagentag` | Märchenhafter Sagen-Tag: tiefblauer Himmel, warmer Horizont, klare Sonne, satte Farben. | – |
+| `schreckdunkel` | Fast ganz dunkel: nur die Gesichter vorn bekommen kaltes Licht (Lampen aus, etwas steht im Dunkeln). | – |
 | `silberflug` | Wie „silbertag“, aber hoch in der Luft mit dunklerem Himmel und Sternen – eine helle Himmelsfigur hebt sich gut ab. | `silver_flight` |
 | `silberstadt` | Wie „silbertag“, aber fast ohne Farben – für das Luftbild der angehaltenen Stadt. | `silberne_stadt`, `silver_city` |
 | `silbertag` | Die Welt steht still: heller, kühler, blasser Tag mit Sternen – für angehaltene Zeit im Garten oder auf der Straße (Kleidung der Hauptfiguren etwas kräftiger wählen, dann bleiben sie die einzigen Farbtupfer). | `stille_welt`, `silver_day` |
+| `sonnenlos` | Die Sonne ist weg: tiefblaue Dunkelheit ohne Mond und Sterne, nur kaltes Licht – trotzdem gut zu erkennen. | – |
 | `sonnenuntergang` | Sonnenuntergang: orange-pinker Himmel, sehr tiefe rote Sonne. | `sunset` |
 | `sonnenuntergang_innen` | Zimmer bei Sonnenuntergang: tiefe orange Sonne fällt flach durchs Fenster (im Kinderzimmer auf den Schreibtisch), Lampen aus, warm und etwas dunkler, draußen orange glühender Himmel. | `abendsonne_zimmer`, `zimmer_abendrot` |
+| `sternennacht` | Tiefblaue, klare Nacht mit sanftem, warmem Licht auf den Gesichtern (Aufatmen nach dem Grusel). Sterne = Requisit „sternenmeer“. | – |
 | `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
 | `sturm_hell` | Gewitter, bei dem man alles sieht: blaugrauer Himmel und dunkle Wolken, aber Gesichter, Kleidung und Farben bleiben klar – für Kämpfe und Action (statt „sturm“). | `bright_storm` |
+| `sturmende` | Ende der Welt im Sturm: stahlblauer Himmel, kaltes Seitenlicht, dunkles Meer. | – |
+| `stygisch` | Unterwelt am Totenfluss: fast schwarz, türkisgrünes Licht von unten, violette Schatten. | – |
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
+| `titanensturm` | Schlacht der Titanen: dunkelroter Himmel, glühender Horizont, hartes warmes Licht von der Seite. | – |
+| `totenlicht` | Amt der Toten: violett-grünes Dunkel mit warmen Laternen; Figuren bleiben gut zu sehen. | – |
+| `unterwasser` | Unter dem Meer: türkisblauer Nebel, Licht von oben, Gold und Korallen leuchten. | – |
 | `vollmondnacht` | Helle Vollmondnacht ohne Mondscheibe am Himmel: tiefblau mit vielen Sternen, aber Gesichter (auch dunkle Haut) und Farben bleiben klar – für Mondfiguren und alle Nacht-Szenen mit viel Handlung. | `mondhell`, `full_moon_night` |
 | `weihnachtsnacht` | Drinnen mitten in der Nacht: Lampen fast aus, nur Weihnachtsbaum und Lichterketten glühen warm, draußen tiefe Nacht. | `baumlicht`, `lichterglanz` |
 | `weltall` | Offenes Weltall: kühles, klares Hauptlicht, violettes Fülllicht, dunkler Himmel, leuchtende Farben (passt zum Ort „weltall“). | `outer_space`, `sternenlicht` |
+| `zornhimmel` | Zorn eines Gottes: dunkelroter Himmel mit glühendem Horizont, die Figuren hell davor. | – |
 
 ## Übergänge
 
