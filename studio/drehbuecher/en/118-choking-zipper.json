@@ -1,0 +1,3404 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "STOP Pulling! Your Zipper Is Choking 🤐",
+ "geschichte": "en/118-choking-zipper",
+ "zufall": 1818,
+ "figuren": {
+  "zip": {
+   "name": "Zip",
+   "koerper": "ding_zipper",
+   "groesse": 1.35
+  },
+  "voll": {
+   "name": "Zip",
+   "koerper": "ding_zipper",
+   "groesse": 1.35,
+   "stoff": 1
+  },
+  "halb": {
+   "name": "Zip",
+   "koerper": "ding_zipper",
+   "groesse": 1.35,
+   "stoff": 0.45
+  },
+  "zk": {
+   "name": "Zip",
+   "koerper": "ding_zipper",
+   "groesse": 0.62
+  },
+  "zkv": {
+   "name": "Zip",
+   "koerper": "ding_zipper",
+   "groesse": 0.62,
+   "stoff": 1
+  },
+  "zz": {
+   "name": "Zip",
+   "koerper": "ding_zipper",
+   "groesse": 0.8
+  },
+  "doc": {
+   "name": "Dr. Pencil",
+   "koerper": "ding_bleistift",
+   "groesse": 1.25
+  },
+  "dk": {
+   "name": "Dr. Pencil",
+   "koerper": "ding_bleistift",
+   "groesse": 0.7
+  },
+  "seife": {
+   "name": "Soap",
+   "koerper": "ding_seife",
+   "groesse": 1.4
+  },
+  "zange": {
+   "name": "Pliers",
+   "koerper": "ding_zange",
+   "groesse": 1.3
+  },
+  "zg": {
+   "name": "Pliers",
+   "koerper": "ding_zange",
+   "groesse": 1.1,
+   "schnapp": 1
+  },
+  "jacke": {
+   "name": "Jacket",
+   "koerper": "ding_jacke",
+   "groesse": 1.15
+  },
+  "jk": {
+   "name": "Jacket",
+   "koerper": "ding_jacke",
+   "groesse": 0.95
+  },
+  "du": {
+   "name": "You",
+   "koerper": "lebens_mensch",
+   "alter": "teen",
+   "groesse": 1.0,
+   "haut": "#f0c49c",
+   "haare": "strubbel",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "motiv": "keins",
+   "schuhe": "#f7f7f2"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zkv": {
+     "pos": [
+      0,
+      1.35,
+      0.5
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.8
+    },
+    {
+     "id": "h",
+     "typ": "lebens_hand",
+     "pos": [
+      0.52,
+      2.35,
+      0.62
+     ],
+     "haltung": "greifen",
+     "arm": 4,
+     "roll": -30
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zkv",
+     "was": "panikarme",
+     "von": 0.05,
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h",
+     "von": 0.05,
+     "dauer": 0.83,
+     "nach": [
+      0.5,
+      2.75,
+      0.62
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.88
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STOP PULLING!",
+     "von": "S01-0.0",
+     "bis": "S02-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.95,
+       3.9
+      ],
+      "blick": [
+       0.05,
+       1.85,
+       0.3
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wuerg",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "voll": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "voll",
+     "was": "zappeln",
+     "von": "S02-0.05",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CAN'T BREATHE",
+     "von": "S02-0.03",
+     "bis": 1.72,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       4.4
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "halb": {
+     "pos": [
+      -0.0,
+      0,
+      0.2
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h",
+     "typ": "lebens_hand",
+     "pos": [
+      0.75,
+      2.15,
+      0.35
+     ],
+     "haltung": "greifen",
+     "arm": 4,
+     "roll": -20
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "halb",
+     "was": "reden",
+     "von": "S03",
+     "dauer": 2.36,
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h",
+     "von": "S03~strangling-0.2",
+     "dauer": 0.8,
+     "nach": [
+      0.7,
+      2.5,
+      0.35
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I'M YOUR ZIPPER",
+     "von": "S03-0.03",
+     "bis": "S03~strangling-0.1",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.45,
+       5.6
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "winter",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "lebens_winter"
+   },
+   "licht": "lebens_wintertag",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.45,
+      0,
+      0.6
+     ],
+     "ausdruck": "frieren",
+     "richtung": 10
+    },
+    "jk": {
+     "pos": [
+      0.5,
+      0,
+      0.4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "zittern",
+     "von": "S04-0.05",
+     "dauer": 1.3,
+     "ausdruck": "frieren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S04-0.1",
+     "dauer": 1.43,
+     "anzahl": 200
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY. WINTER.",
+     "von": "S04-0.03",
+     "bis": 5.82,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       0.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spaet",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "du": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "panikarme",
+     "von": "S05-0.05",
+     "dauer": 0.7,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LATE: 12 MIN",
+     "von": "S05-0.03",
+     "bis": 6.67,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.55,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wut",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_hitze",
+   "figuren": {
+    "du": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "haende_hoch",
+     "von": "S06-0.05",
+     "dauer": 0.7,
+     "ausdruck": "rasend"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.5,
+       3.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reissen",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zkv": {
+     "pos": [
+      0,
+      1.15,
+      0.5
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.6
+    },
+    {
+     "id": "h",
+     "typ": "lebens_hand",
+     "pos": [
+      0.5,
+      2.15,
+      0.62
+     ],
+     "haltung": "greifen",
+     "arm": 4,
+     "roll": -30
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zkv",
+     "was": "zittern",
+     "von": "S07-0.05",
+     "dauer": 0.5,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h",
+     "von": "S07-0.05",
+     "dauer": 0.4,
+     "nach": [
+      0.5,
+      2.6,
+      0.62
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.0,
+       4.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fester",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_hitze",
+   "figuren": {
+    "zkv": {
+     "pos": [
+      0,
+      1.15,
+      0.5
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.6
+    },
+    {
+     "id": "h",
+     "typ": "lebens_hand",
+     "pos": [
+      0.5,
+      2.15,
+      0.62
+     ],
+     "haltung": "greifen",
+     "arm": 4,
+     "roll": -30
+    },
+    {
+     "id": "h2",
+     "typ": "lebens_hand",
+     "pos": [
+      -0.55,
+      2.15,
+      0.62
+     ],
+     "haltung": "greifen",
+     "arm": 4,
+     "links": true,
+     "roll": 30
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zkv",
+     "was": "panikarme",
+     "von": "S08-0.05",
+     "dauer": 0.7,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h",
+     "von": "S08-0.05",
+     "dauer": 0.48,
+     "nach": [
+      0.5,
+      2.65,
+      0.62
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "h2",
+     "von": "S08-0.05",
+     "dauer": 0.48,
+     "nach": [
+      -0.5,
+      2.65,
+      0.62
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HARDER?!",
+     "von": "S08-0.03",
+     "bis": 8.92,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S08-0.05",
+     "dauer": 0.48
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.05,
+       3.9
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mund",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#c9b4ea"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {
+    "voll": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lu",
+     "typ": "lebens_lupe",
+     "pos": [
+      0.9,
+      1.0,
+      1.3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "voll",
+     "was": "reden",
+     "von": "S09",
+     "dauer": 2.06,
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "lu",
+     "von": "S09-0.05",
+     "dauer": 1.2,
+     "nach": [
+      0.18,
+      0.42,
+      1.3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT'S IN HERE?",
+     "von": "S09~mouth-0.3",
+     "bis": 11.27,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.45,
+       5.2
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jacke",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#c9b4ea"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "jacke": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "lebens_futter",
+     "pos": [
+      0.45,
+      0.75,
+      0.6
+     ],
+     "offen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jacke",
+     "was": "schulterzucken",
+     "von": "S10-0.05",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOUR JACKET!",
+     "von": "S10-0.03",
+     "bis": 12.42,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       5.4
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biss",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "voll": {
+     "pos": [
+      -0.3,
+      0,
+      0.2
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "lebens_futter",
+     "pos": [
+      -0.1,
+      0.42,
+      0.75
+     ],
+     "offen": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "voll",
+     "was": "schulterzucken",
+     "von": "S11-0.05",
+     "dauer": 0.9,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fu",
+     "von": "S11-0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS. LINING.",
+     "von": "S11-0.03",
+     "bis": 13.87,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.45,
+       5.2
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehne",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zk": {
+     "pos": [
+      0,
+      1.15,
+      0.5
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.6,
+     "platzt": true,
+     "zahnfarbe": "#f6d06a"
+    },
+    {
+     "id": "h",
+     "typ": "lebens_hand",
+     "pos": [
+      0.5,
+      2.15,
+      0.62
+     ],
+     "haltung": "greifen",
+     "arm": 4,
+     "roll": -30
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zk",
+     "was": "kopf_halten",
+     "von": "S12~teeth-0.4",
+     "dauer": 1.2,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h",
+     "von": "S12~harder-0.1",
+     "dauer": 0.9,
+     "nach": [
+      0.5,
+      2.6,
+      0.62
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "b",
+     "von": "S12~teeth-0.2",
+     "dauer": 0.7,
+     "weit": 0.8,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "TEETH LOST",
+     "von": "S12~more-0.1",
+     "bis": 17.12,
+     "start": 0,
+     "ende": 6,
+     "zaehlzeit": 0.7,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.75,
+       5
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f4d88a"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "halb": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "halb",
+     "was": "haende_hoch",
+     "von": "S13-0.05",
+     "dauer": 0.7,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO: STOP.",
+     "von": "S13-0.03",
+     "bis": 17.97,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       4.4
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stoff",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "halb": {
+     "pos": [
+      -0.35,
+      0,
+      0.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "lebens_futter",
+     "pos": [
+      -0.15,
+      0.42,
+      0.75
+     ]
+    },
+    {
+     "id": "h",
+     "typ": "lebens_hand",
+     "pos": [
+      1.5,
+      0.45,
+      0.95
+     ],
+     "haltung": "greifen",
+     "arm": 4,
+     "roll": -80
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h",
+     "von": "S14-0.05",
+     "dauer": 0.5,
+     "nach": [
+      1.2,
+      0.4,
+      0.95
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "fu",
+     "von": "S14~out-0.1",
+     "dauer": 0.8,
+     "nach": [
+      0.1,
+      0.42,
+      0.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PULL THE CLOTH",
+     "von": "S14~cloth-0.2",
+     "bis": 20.32,
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       1.35,
+       5.6
+      ],
+      "blick": [
+       0.2,
+       0.85,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sanft",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "halb": {
+     "pos": [
+      -0.45,
+      0,
+      0.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "lebens_futter",
+     "pos": [
+      0.0,
+      0.42,
+      0.8
+     ],
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "halb",
+     "was": "nicken",
+     "von": "S15-0.05",
+     "dauer": 0.6,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "fu",
+     "von": "S15-0.05",
+     "dauer": 0.48,
+     "nach": [
+      0.2,
+      0.42,
+      0.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GENTLY",
+     "von": "S15-0.03",
+     "bis": 20.87,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       4.8
+      ],
+      "blick": [
+       0.05,
+       0.8,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtich",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zip": {
+     "pos": [
+      -0.1,
+      0,
+      0.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h",
+     "typ": "lebens_hand",
+     "pos": [
+      0.6,
+      1.95,
+      0.3
+     ],
+     "haltung": "greifen",
+     "arm": 4,
+     "roll": -20
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zip",
+     "was": "kopfschuetteln",
+     "von": "S16-0.05",
+     "dauer": 0.6,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT ME!",
+     "von": "S16-0.03",
+     "bis": 21.72,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       4.9
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tuch",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zip": {
+     "pos": [
+      -0.45,
+      0,
+      0.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "lebens_futter",
+     "pos": [
+      0.15,
+      0.5,
+      0.8
+     ],
+     "offen": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zip",
+     "was": "panikarme",
+     "von": "S17-0.05",
+     "dauer": 0.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "fu",
+     "von": "S17-0.05",
+     "dauer": 0.6,
+     "nach": [
+      0.4,
+      0.75,
+      0.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE CLOTH!",
+     "von": "S17-0.03",
+     "bis": 22.57,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       5.0
+      ],
+      "blick": [
+       0.05,
+       0.85,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ahh",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#9cc4ee"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zip": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zip",
+     "was": "arme_ausbreiten",
+     "von": "S18-0.05",
+     "dauer": 0.6,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S18-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      1.0,
+      0.8
+     ],
+     "anzahl": 40,
+     "radius": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       4.3
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "atmen",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#9cc4ee"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zk": {
+     "pos": [
+      0,
+      1.0,
+      0.5
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.45,
+     "ziel": 3.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zk",
+     "was": "schweben_zu",
+     "von": "S19-0.05",
+     "dauer": 0.8,
+     "ziel": [
+      0,
+      2.55,
+      0.5
+     ],
+     "hoehe": 2.55,
+     "taumeln": 0,
+     "wippen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "b",
+     "von": "S19-0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FREEEE!",
+     "von": "S19-0.03",
+     "bis": 24.27,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.0,
+       6.0
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klemmt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#c9b4ea"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zk": {
+     "pos": [
+      0,
+      1.0,
+      0.5
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.45
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zk",
+     "was": "zappeln",
+     "von": "S20-0.05",
+     "dauer": 0.7,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL STUCK?",
+     "von": "S20-0.03",
+     "bis": 25.12,
+     "bild_y": 0.12,
+     "breite": 0.78,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.7,
+       4.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "arzt",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zip": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zip",
+     "was": "winken",
+     "von": "S21-0.05",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DOCTOR!",
+     "von": "S21-0.03",
+     "bis": 26.27,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stift",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#9cc4ee"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "doc": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "doc",
+     "was": "arme_ausbreiten",
+     "von": "S22-0.05",
+     "dauer": 0.6,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DR. PENCIL",
+     "von": "S22-0.03",
+     "bis": 27.12,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "lichtstrahl",
+     "von": "S22-0.05",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      0,
+      -0.2
+     ],
+     "radius": 0.7,
+     "hoehe": 4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wirklich",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#9cc4ee"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zz": {
+     "pos": [
+      -0.5,
+      0,
+      0.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 25
+    },
+    "doc": {
+     "pos": [
+      0.35,
+      0,
+      0.1
+     ],
+     "ausdruck": "frech",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "doc",
+     "was": "nicken",
+     "von": "S23-0.05",
+     "dauer": 0.7,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       6.0
+      ],
+      "blick": [
+       -0.05,
+       1.05,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reiben",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zk": {
+     "pos": [
+      0,
+      1.0,
+      0.5
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "dk": {
+     "pos": [
+      0.75,
+      1.9,
+      0.75
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.45
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "dk",
+     "was": "schweben_zu",
+     "von": "S24-0.05",
+     "dauer": 0.45,
+     "ziel": [
+      0.4,
+      2.5,
+      0.75
+     ],
+     "hoehe": 2.5,
+     "taumeln": 0
+    },
+    {
+     "wer": "dk",
+     "was": "schweben_zu",
+     "von": "S24+0.45",
+     "dauer": 0.4,
+     "ziel": [
+      0.7,
+      1.9,
+      0.75
+     ],
+     "hoehe": 1.9,
+     "taumeln": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S24-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0.3,
+      2.4,
+      0.4
+     ],
+     "farbe": "#5a6070",
+     "anzahl": 50,
+     "radius": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUB THE TEETH",
+     "von": "S24-0.03",
+     "bis": 29.72,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.1,
+       5.0
+      ],
+      "blick": [
+       0.15,
+       2.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "seiten",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zk": {
+     "pos": [
+      0,
+      1.0,
+      0.5
+     ],
+     "ausdruck": "kichern",
+     "richtung": 0
+    },
+    "dk": {
+     "pos": [
+      -0.75,
+      2.4,
+      0.75
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.45,
+     "graphit": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "dk",
+     "was": "schweben_zu",
+     "von": "S25-0.05",
+     "dauer": 0.6,
+     "ziel": [
+      -0.5,
+      1.8,
+      0.75
+     ],
+     "hoehe": 1.8,
+     "taumeln": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S25-0.05",
+     "dauer": 0.7,
+     "pos": [
+      -0.3,
+      2.3,
+      0.4
+     ],
+     "farbe": "#5a6070",
+     "anzahl": 50,
+     "radius": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOTH SIDES",
+     "von": "S25-0.03",
+     "bis": 30.57,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       2.1,
+       5.0
+      ],
+      "blick": [
+       -0.15,
+       2.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rutscht",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#9cc4ee"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zk": {
+     "pos": [
+      0,
+      0.75,
+      0.5
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.2,
+     "ziel": 3.7,
+     "graphit": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zk",
+     "was": "schweben_zu",
+     "von": "S26~slide-0.35",
+     "dauer": 0.8,
+     "ziel": [
+      0,
+      3.25,
+      0.5
+     ],
+     "hoehe": 3.25,
+     "taumeln": 0,
+     "wippen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "b",
+     "von": "S26~slide-0.35",
+     "dauer": 0.78,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S26~slide-0.3",
+     "dauer": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHEEEE!",
+     "von": "S26~slide-0.1",
+     "bis": 32.02,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.0,
+       6.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinstift",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f4d88a"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "du": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "offene_haende",
+     "von": "S27-0.05",
+     "dauer": 0.7,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO PENCIL?",
+     "von": "S27-0.03",
+     "bis": 32.87,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.55,
+       4.8
+      ],
+      "blick": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "seife",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#c9b4ea"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "seife": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "seife",
+     "was": "springen",
+     "von": "S28-0.05",
+     "dauer": 0.8,
+     "hoehe": 0.5,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DRY SOAP",
+     "von": "S28-0.03",
+     "bis": 34.32,
+     "bild_y": 0.12,
+     "breite": 0.68,
+     "farbe": "#ffa9cc"
+    },
+    {
+     "typ": "blasen",
+     "von": "S28-0.05",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      0.8,
+      0.5
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       5.0
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "offen",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zk": {
+     "pos": [
+      0,
+      0.75,
+      0.5
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.2,
+     "ziel": 3.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zk",
+     "was": "schweben_zu",
+     "von": "S29-0.05",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      2.55,
+      0.5
+     ],
+     "hoehe": 2.55,
+     "taumeln": 0,
+     "wippen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "b",
+     "von": "S29-0.05",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.0,
+       6.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "platzt",
+   "von": "S29~pop-0.12",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_hitze",
+   "figuren": {
+    "zk": {
+     "pos": [
+      0,
+      2.55,
+      0.5
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 3.0,
+     "platzt": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zk",
+     "was": "erschrecken",
+     "von": "S29~open-0.1",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "b",
+     "von": "S29~pop-0.05",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP!",
+     "von": "S29~pop-0.05",
+     "bis": 37.87,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.9,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehneok",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zip": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zip",
+     "was": "arme_ausbreiten",
+     "von": "S30-0.05",
+     "dauer": 0.8,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TEETH: OK",
+     "von": "S30-0.03",
+     "bis": 39.32,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       3.9
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kiefer",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#c9b4ea"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {
+    "zip": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zip",
+     "was": "kopf_halten",
+     "von": "S31-0.05",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JAW: LOOSE",
+     "von": "S31~jaw-0.2",
+     "bis": 40.77,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.45,
+       4.3
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zange",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {
+    "zange": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zange",
+     "was": "springen",
+     "von": "S32-0.05",
+     "dauer": 0.8,
+     "hoehe": 0.3,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLIERS",
+     "von": "S32-0.03",
+     "bis": 41.62,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.8,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "druecken",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zz": {
+     "pos": [
+      -0.45,
+      0,
+      0.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 15
+    },
+    "zange": {
+     "pos": [
+      0.45,
+      0,
+      0.1
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zz",
+     "was": "zittern",
+     "von": "S33-0.05",
+     "dauer": 0.8,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TINY BIT",
+     "von": "S33~tiny-0.1",
+     "bis": 43.37,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "links",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zip": {
+     "pos": [
+      0.2,
+      0,
+      0.1
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "zg": {
+     "pos": [
+      -0.75,
+      0,
+      0.9
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 45
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zg",
+     "was": "stupsen",
+     "von": "S34-0.05",
+     "dauer": 0.35
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFT",
+     "von": "S34-0.03",
+     "bis": 43.92,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.4,
+       5.4
+      ],
+      "blick": [
+       -0.1,
+       0.95,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechts",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zip": {
+     "pos": [
+      -0.2,
+      0,
+      0.1
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "zg": {
+     "pos": [
+      0.75,
+      0,
+      0.9
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": -45
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zg",
+     "was": "stupsen",
+     "von": "S35-0.05",
+     "dauer": 0.35
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIGHT",
+     "von": "S35-0.03",
+     "bis": 44.47,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       5.4
+      ],
+      "blick": [
+       0.1,
+       0.95,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zuviel",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_hitze",
+   "figuren": {
+    "zip": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zip",
+     "was": "panikarme",
+     "von": "S36-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT TOO MUCH!",
+     "von": "S36-0.03",
+     "bis": 45.62,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       4.2
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#9cc4ee"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zk": {
+     "pos": [
+      0,
+      0.75,
+      0.5
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b",
+     "typ": "lebens_reissbahn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "stand": 1.2,
+     "ziel": 3.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zk",
+     "was": "schweben_zu",
+     "von": "S37-0.02",
+     "dauer": 0.7,
+     "ziel": [
+      0,
+      3.25,
+      0.5
+     ],
+     "hoehe": 3.25,
+     "taumeln": 0,
+     "wippen": 0
+    },
+    {
+     "wer": "zk",
+     "was": "faust_heben",
+     "von": "S38-0.02",
+     "dauer": 0.6,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "b",
+     "von": "S37-0.02",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIKE NEW!",
+     "von": "S38-0.03",
+     "bis": 47.02,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.3,
+       6.6
+      ],
+      "blick": [
+       0,
+       2.65,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wegwerf",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f4d88a"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.62,
+      0,
+      0.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 10
+    },
+    "jk": {
+     "pos": [
+      0.55,
+      0,
+      0.2
+     ],
+     "ausdruck": "heulen",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jk",
+     "was": "weinen",
+     "von": "S39~threw-0.3",
+     "dauer": 1.4,
+     "ausdruck": "heulen"
+    },
+    {
+     "wer": "du",
+     "was": "kopf_kratzen",
+     "von": "S39-0.05",
+     "dauer": 1.6,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALMOST TRASH",
+     "von": "S39~jacket-0.3",
+     "bis": 49.67,
+     "bild_y": 0.12,
+     "breite": 0.78,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.55,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "letztes",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#c9b4ea"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zip": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zip",
+     "was": "fluestern",
+     "von": "S40-0.05",
+     "dauer": 0.9,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jackeok",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#bfe6dc"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "du": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "arme_ausbreiten",
+     "von": "S41-0.05",
+     "dauer": 1.1,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JACKET: OK",
+     "von": "S41-0.03",
+     "bis": 52.27,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hose",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "zip": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "lebens_pfeil",
+     "pos": [
+      0.0,
+      1.95,
+      0.4
+     ],
+     "roll": 180,
+     "laenge": 0.7,
+     "dicke": 0.16,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zip",
+     "was": "reden",
+     "von": "S42",
+     "dauer": 1.76,
+     "gesten": false
+    },
+    {
+     "wer": "zip",
+     "was": "zeigen",
+     "von": "S42~pants-0.35",
+     "dauer": 0.9,
+     "ziel": [
+      0,
+      -1,
+      3
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "pf",
+     "von": "S42~pants-0.2",
+     "dauer": 0.6,
+     "nach": [
+      0,
+      1.7,
+      0.6
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       5.0
+      ],
+      "blick": [
+       0,
+       0.92,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S42.ende+0.15",
+   "ort": {
+    "name": "lebens_tisch",
+    "stil": "leer",
+    "wandfarbe": "#f0a898"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.42,
+      0,
+      0.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "zz": {
+     "pos": [
+      0.55,
+      0,
+      0.5
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "erstarren",
+     "von": "S42.ende+0.15",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "du",
+     "was": "panikarme",
+     "von": "S42.ende+0.9",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    },
+    {
+     "wer": "zz",
+     "was": "lachen",
+     "von": "S42.ende+0.3",
+     "dauer": 2.6,
+     "ausdruck": "traenen_lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOK. DOWN.",
+     "von": "S42.ende+0.2",
+     "bis": "S42.ende+3.1",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S42.ende+1.6",
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.5,
+       3.8
+      ],
+      "blick": [
+       -0.42,
+       1.25,
+       0.2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
