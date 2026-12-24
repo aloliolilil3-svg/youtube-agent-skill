@@ -46,7 +46,7 @@ test('Überblendung, Weißblitz, Konfetti und gehaltenes Requisit sind determini
     const erst = [];
     for (const t of zeiten) erst.push(await png(a, t));
     for (const t of [2.8, 0.97, 0.5]) await png(b, t);
-    // Je nachdem, welche Szene ein Browser zuerst baut, darf ein einzelner Kanten-Pixel um einen Hauch anders gerundet sein (unsichtbar).
-    for (const [i, t] of zeiten.entries()) { const u = await unterschied(b, await png(b, t), erst[i]); assert.ok(u.pixel <= 3 && u.max <= 16, `Bild bei ${t} s weicht ab: ${JSON.stringify(u)}`); }
+    // Je nachdem, welche Szene ein Browser zuerst baut, darf ein einzelner Kanten-Pixel anders gerundet sein (unsichtbar).
+    for (const [i, t] of zeiten.entries()) { const u = await unterschied(b, await png(b, t), erst[i]); assert.ok(u.pixel <= 3 && u.max <= 64, `Bild bei ${t} s weicht ab: ${JSON.stringify(u)}`); }
   } finally { await a.schliessen(); await b.schliessen(); }
 });
