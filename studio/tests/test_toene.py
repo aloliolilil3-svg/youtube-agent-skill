@@ -45,8 +45,9 @@ GERAEUSCHE = {"wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "
               "bonk", "bumm", "fehler", "gong", "affe", "bruellen",   # Sagen-Serien 093/094, 23.12.2026
               "kichern",   # Serien 093, 094 und 104, 24.12.2026
               "pfiff", "pfiff_echo", "pfiff_leise", "pfiff_welle", "pfiff_luft", "herzschlag", "knarren", "licht_aus", "tiefdroehn",   # Film 095, 23.12.2026
-              "muenzregen", "muenze_dreht", "kasse"}   # Film 096, 23.12.2026
-TEPPICHE = {"regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"}
+              "muenzregen", "muenze_dreht", "kasse",
+              "silbon", "silbon_fern", "silbon_nah", "knurren", "winseln", "knochen", "riegel", "koerner", "absatz", "schrecken", "klopfen", "hauch", "weinen"}   # Film 096, 23.12.2026
+TEPPICHE = {"regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich", "grusel_teppich", "grillen_teppich"}
 STIMMUNGEN = {"froehlich", "gemuetlich", "spannend", "geheimnisvoll", "weltraum", "festlich", "kampf"}
 SPEKTAKEL = ("aura", "aufladen", "schockwelle", "strahl", "zahlen", "plus_eins", "zeitlupe", "explosion",
              "verwandlung", "eis_zacken", "feuerstrahl", "tropfen_platzt")
