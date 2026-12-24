@@ -1,0 +1,6595 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "If You Yawn, It Gets You… 🥱",
+ "geschichte": "en/121-dont-yawn",
+ "zufall": 1211,
+ "figuren": {
+  "ben": {
+   "name": "Ben",
+   "alter": "kind",
+   "groesse": 1.12,
+   "haut": "hell",
+   "haare": "topfschnitt",
+   "haarfarbe": "#b98a54",
+   "augenfarbe": "#7a4a24",
+   "oberteil": "#e2cfa4",
+   "aermel": "lang",
+   "motiv": "weste",
+   "motivfarbe": "#ffffff",
+   "hose": "#7a5a3a",
+   "schuhe": "#8a8f98",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#3a2a20"
+  },
+  "hermes": {
+   "name": "Stranger",
+   "alter": "erwachsen",
+   "groesse": 1.04,
+   "haut": "mittel",
+   "haare": "wellen",
+   "haarfarbe": "#2a1c14",
+   "augenfarbe": "#2f9a7a",
+   "oberteil": "#3fa890",
+   "aermel": "lang",
+   "hose": "#2c4a5a",
+   "schuhe": "#f0b93a",
+   "extras": [
+    "fluegelhut",
+    "umhang"
+   ],
+   "extra_farbe": "#1f6f64"
+  },
+  "lehrer": {
+   "name": "Teacher",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "dutt",
+   "haarfarbe": "#1c1412",
+   "oberteil": "#c8584a",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#4a3a62",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "#ffd34d"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0eef6",
+   "oberteil": "#4a3a90",
+   "aermel": "lang",
+   "hose": "#2c2a40",
+   "extras": [
+    "schnurrbart",
+    "umhang"
+   ],
+   "extra_farbe": "#c8342f"
+  },
+  "baecker": {
+   "name": "Baker",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#5a3a24",
+   "oberteil": "#ffffff",
+   "aermel": "lang",
+   "hose": "#6a8ab8",
+   "extras": [
+    "kochmuetze",
+    "schuerze"
+   ],
+   "extra_farbe": "#ffffff"
+  },
+  "hund": {
+   "name": "Dog",
+   "koerper": "hund",
+   "groesse": 1.35,
+   "fell": "#c08a52",
+   "fell2": "#fff0d8",
+   "muster": "flecken",
+   "halsbandfarbe": "#d8342f"
+  },
+  "uhr": {
+   "name": "Alarm Clock",
+   "koerper": "alt_uhr",
+   "groesse": 1.0,
+   "farbe": "#d8583f"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.2
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      5.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "offen": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "panikarme",
+     "von": 0.05,
+     "dauer": 1.5,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ya",
+     "von": 0.02,
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.1,
+     "dauer": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       12.2
+      ],
+      "blick": [
+       0,
+       2.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.2
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "kopfschuetteln",
+     "von": "S02~don't-0.2",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DON'T.",
+     "von": "S02~don't-0.05",
+     "bis": 4.12,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       16.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ichweiss",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.2
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "nicken",
+     "von": "S03-0.05",
+     "dauer": 0.7,
+     "ausdruck": "genervt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       14.6
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jetzt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.2
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "gruselig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ya",
+     "von": "S04~want-0.1",
+     "dauer": 0.6,
+     "weit": 0.6,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "🥱 LEVEL: RISING",
+     "von": "S04-0.03",
+     "bis": 6.42,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       3.0,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ben",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "winken",
+     "von": "S05-0.05",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "ben",
+     "was": "schulterzucken",
+     "von": "S05~all-0.2",
+     "dauer": 0.9,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEN",
+     "von": "S05-0.03",
+     "bis": "S05~this-0.1",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS",
+     "von": "S05~fault-0.2",
+     "bis": 9.67,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       16.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kraft",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "anime_siegerpose",
+     "von": "S06~superpower-0.4",
+     "dauer": 1.3,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aura",
+     "von": "S06~superpower-0.3",
+     "dauer": 0.73,
+     "an": "ben.brust",
+     "farbe": "#9aa0aa"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUPERPOWER",
+     "von": "S06~superpower-0.1",
+     "bis": 11.42,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.8,
+       16
+      ],
+      "blick": [
+       0,
+       1.3,
+       10
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "langweilig",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "offene_haende",
+     "von": "S07-0.05",
+     "dauer": 0.9,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BORING: LVL 999",
+     "von": "S07-0.03",
+     "bis": 12.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       14.6
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schau",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "klassenzimmer"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "stupsen",
+     "von": "S08-0.05",
+     "dauer": 0.6,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       4.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       0.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socken1",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "klassenzimmer"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.35,
+      0,
+      0.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "socken",
+     "pos": [
+      0.5,
+      0.6,
+      0.9
+     ],
+     "offen": 0,
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "reden",
+     "von": "S09-0.05",
+     "dauer": 1.6,
+     "ausdruck": "freude",
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRAY SOCKS (2)",
+     "von": "S09~socks-0.1",
+     "bis": 14.27,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       4.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.4
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lehrerin",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "klassenzimmer"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "lehrer": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lehrer",
+     "was": "umfallen",
+     "von": "S10-0.02",
+     "dauer": 0.8,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "K.O.",
+     "von": "S10~teacher",
+     "bis": 15.12,
+     "bild_y": 0.12,
+     "breite": 0.4,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.15,
+       0.2
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hund1",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "hund": {
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hund",
+     "was": "umfallen",
+     "von": "S11-0.02",
+     "dauer": 0.8,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "K.O.",
+     "von": "S11~dog",
+     "bis": 15.97,
+     "bild_y": 0.12,
+     "breite": 0.4,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       2.3
+      ],
+      "blick": [
+       0,
+       0.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uhr1",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "uhr": {
+     "pos": [
+      0,
+      0,
+      -0.2
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "uhr",
+     "was": "umfallen",
+     "von": "S12~alarm-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNOOZE: FOREVER",
+     "von": "S12~alarm-0.1",
+     "bis": 17.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       2.3
+      ],
+      "blick": [
+       0,
+       1.0,
+       -0.3
+      ],
+      "fov": 56,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende0",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "hand_oeffnen",
+     "von": "S13~heard-0.2",
+     "dauer": 1.4,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REMEMBER THIS.",
+     "von": "S13~end-0.2",
+     "bis": 20.37,
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       16.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waechter",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      16
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 100,
+     "wach_bis": 100,
+     "blick": "links"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "zeigen",
+     "von": "S14~town-0.1",
+     "dauer": 1.6,
+     "ziel": [
+      0,
+      8,
+      -7
+     ],
+     "ausdruck": "wow"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       25
+      ],
+      "blick": [
+       0,
+       2.4,
+       -7
+      ],
+      "pos_ende": [
+       0.3,
+       1.5,
+       25.5
+      ],
+      "blick_ende": [
+       0,
+       7.6,
+       -7
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundert",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 100,
+     "wach_bis": 100,
+     "blick": "wild"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "EYES",
+     "von": "S15~hundred-0.4",
+     "bis": 24.47,
+     "start": 0,
+     "ende": 100,
+     "zaehlzeit": 0.8,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.6,
+       3.5
+      ],
+      "blick": [
+       0,
+       10.6,
+       -7
+      ],
+      "pos_ende": [
+       0,
+       9.5,
+       9.5
+      ],
+      "blick_ende": [
+       0,
+       9.4,
+       -7
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 100,
+     "wach_bis": 92,
+     "blick": "wild"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ri",
+     "von": "S16~never-0.2",
+     "dauer": 1.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3,000 YEARS AWAKE",
+     "von": "S16~three-0.1",
+     "bis": 28.02,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4.6,
+       8,
+       9
+      ],
+      "blick": [
+       0,
+       9.4,
+       -7
+      ],
+      "pos_ende": [
+       -3.4,
+       9,
+       11
+      ],
+      "blick_ende": [
+       0,
+       9.4,
+       -7
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "warum",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -0.6,
+      0,
+      10
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 15
+    },
+    "baecker": {
+     "pos": [
+      0.6,
+      0,
+      10
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "schulterzucken",
+     "von": "S17-0.05",
+     "dauer": 0.9,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "baecker",
+     "was": "kopf_kratzen",
+     "von": "S17-0.05",
+     "dauer": 1.0,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       18.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muede",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 64,
+     "wach_bis": 24,
+     "wackeln": 1,
+     "mund": "klein"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ri",
+     "von": "S18~got-0.2",
+     "dauer": 1.23,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "COFFEE NEEDED",
+     "von": "S18~tired-0.3",
+     "bis": 31.52,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.5,
+       27
+      ],
+      "blick": [
+       0,
+       8,
+       -7
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -8.5
+     ],
+     "wach": 24,
+     "wach_bis": 24,
+     "bewegt": "hocke"
+    },
+    {
+     "id": "sh",
+     "typ": "schulhaus_klein",
+     "pos": [
+      0,
+      0,
+      -6.4
+     ],
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ri",
+     "von": "S19~almost-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sh",
+     "von": "S19~almost",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT TODAY",
+     "von": "S19~school-0.05",
+     "bis": 33.57,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       2.2,
+       12
+      ],
+      "blick": [
+       0,
+       4.4,
+       -7
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "milch",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "baecker": {
+     "pos": [
+      1.5,
+      0,
+      8
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 40,
+     "wach_bis": 40,
+     "blick": "unten"
+    },
+    {
+     "id": "mi",
+     "typ": "milcheimer",
+     "pos": [
+      -0.9,
+      0,
+      6.8
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "baecker",
+     "was": "arme_ausbreiten",
+     "von": "S20-0.05",
+     "dauer": 1.1,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAN A",
+     "von": "S20-0.03",
+     "bis": 35.02,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       17.5
+      ],
+      "blick": [
+       0.1,
+       2.6,
+       4
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 40,
+     "wach_bis": 40,
+     "blick": "unten"
+    },
+    {
+     "id": "de",
+     "typ": "riesendecke",
+     "pos": [
+      0,
+      3.6,
+      -4.6
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "de",
+     "von": "S21-0.05",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAN B",
+     "von": "S21-0.03",
+     "bis": 37.67,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.4,
+       29
+      ],
+      "blick": [
+       0,
+       7.4,
+       -6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sang",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "arme_ausbreiten",
+     "von": "S22-0.05",
+     "dauer": 1.5,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "noten",
+     "von": "S22~sang-0.2",
+     "dauer": 0.63,
+     "an": "bgm.kopf"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAN C",
+     "von": "S22-0.03",
+     "bis": 39.12,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       15.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       10
+      ],
+      "fov": 40,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niewieder",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.5,
+      0,
+      10
+     ],
+     "ausdruck": "ekel",
+     "richtung": 10
+    },
+    "baecker": {
+     "pos": [
+      0.55,
+      0,
+      10
+     ],
+     "ausdruck": "genervt",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "kopfschuetteln",
+     "von": "S23-0.05",
+     "dauer": 0.9,
+     "ausdruck": "ekel"
+    },
+    {
+     "wer": "baecker",
+     "was": "facepalm",
+     "von": "S23-0.05",
+     "dauer": 0.9,
+     "ausdruck": "genervt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       17.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fremder",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.6
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "gehen_zu",
+     "von": "S24-0.05",
+     "dauer": 1.9,
+     "ziel": [
+      0,
+      0,
+      6.5
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.9,
+       13
+      ],
+      "blick": [
+       0,
+       1.4,
+       5
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hut",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.6
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "verbeugen",
+     "von": "S25-0.05",
+     "dauer": 1.0,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUSPICIOUS HAT",
+     "von": "S25~hat-0.4",
+     "bis": 44.67,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d",
+     "pfeil": "unten"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       14.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dubist",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.6
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      -0.6,
+      0,
+      10
+     ],
+     "ausdruck": "fies",
+     "richtung": 30
+    },
+    "ben": {
+     "pos": [
+      0.6,
+      0,
+      10.2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "zeigen",
+     "von": "S26-0.05",
+     "dauer": 1.3,
+     "ziel": [
+      0.6,
+      1.2,
+      10.2
+     ],
+     "ausdruck": "fies"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       18.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "willhoeren",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.6
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "reden",
+     "von": "S27-0.05",
+     "dauer": 1.8,
+     "ausdruck": "fies",
+     "gesten": false
+    },
+    {
+     "wer": "hermes",
+     "was": "fluestern",
+     "von": "S27~hear-0.2",
+     "dauer": 1.0,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.55,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warte",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.6
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "erstarren",
+     "von": "S28-0.02",
+     "dauer": 0.5,
+     "ausdruck": "baff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       14.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jemand",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.6
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "hopsen",
+     "von": "S29~wants-0.2",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S29~hear-0.2",
+     "dauer": 1.23,
+     "an": "ben.oben",
+     "anzahl": 8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FIRST FAN",
+     "von": "S29~hear-0.1",
+     "bis": 51.37,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       15.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "davor",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      16
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 100,
+     "wach_bis": 100,
+     "blick": "unten"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "winken",
+     "von": "S30~front-0.2",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "100 vs 1",
+     "von": "S30~hundred-0.1",
+     "bis": 54.32,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       25
+      ],
+      "blick": [
+       0,
+       6.2,
+       -7
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.35,
+      0,
+      10
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "socken",
+     "pos": [
+      0.7,
+      0.5,
+      10.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "reden",
+     "von": "S31-0.05",
+     "dauer": 1.6,
+     "ausdruck": "freude",
+     "gesten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.45,
+       16.2
+      ],
+      "blick": [
+       0.15,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zehn",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 100,
+     "wach_bis": 90
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ri",
+     "von": "S32-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "EYES OPEN",
+     "von": "S32-0.03",
+     "bis": 56.92,
+     "start": 100,
+     "ende": 90,
+     "zaehlzeit": 0.6,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.62,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.5,
+       9
+      ],
+      "blick": [
+       0,
+       9.4,
+       -7
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.35,
+      0,
+      10
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "socken",
+     "pos": [
+      0.7,
+      0.5,
+      10.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "zeigen",
+     "von": "S33-0.05",
+     "dauer": 0.8,
+     "ziel": [
+      0.7,
+      1,
+      10.6
+     ],
+     "ausdruck": "stolz"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.45,
+       14.8
+      ],
+      "blick": [
+       0.15,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuenfzig",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 90,
+     "wach_bis": 50,
+     "wackeln": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ri",
+     "von": "S34-0.1",
+     "dauer": 0.53,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "EYES OPEN",
+     "von": "S34-0.03",
+     "bis": 58.32,
+     "start": 90,
+     "ende": 50,
+     "zaehlzeit": 0.4,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.62,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.5,
+       7.5
+      ],
+      "blick": [
+       0,
+       9.4,
+       -7
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gefaltet",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.4,
+      0,
+      10
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "socken",
+     "pos": [
+      0.6,
+      0.5,
+      10.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "klatschen",
+     "von": "S35~folded-0.2",
+     "dauer": 0.8,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "so",
+     "von": "S35~folded-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.45,
+       14.8
+      ],
+      "blick": [
+       0.1,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neunzig",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 50,
+     "wach_bis": 1,
+     "wackeln": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ri",
+     "von": "S36-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "EYES OPEN",
+     "von": "S36-0.03",
+     "bis": 60.92,
+     "start": 50,
+     "ende": 1,
+     "zaehlzeit": 0.6,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.62,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.5,
+       9
+      ],
+      "blick": [
+       0,
+       9.4,
+       -7
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eins",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 1,
+     "wach_bis": 1,
+     "angst": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       9.4,
+       7
+      ],
+      "blick": [
+       0.42,
+       9.4,
+       -7
+      ],
+      "pos_ende": [
+       0.4,
+       9.4,
+       0.6
+      ],
+      "blick_ende": [
+       0.42,
+       9.4,
+       -7
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 1,
+     "wach_bis": 1,
+     "angst": true,
+     "blick": "wild"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S38~scared-0.15",
+     "dauer": 0.58
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.42,
+       9.6,
+       -1.2
+      ],
+      "blick": [
+       0.42,
+       9.4,
+       -7
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      16
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 1,
+     "wach_bis": 1,
+     "angst": true,
+     "mund": "klein"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "erschrecken",
+     "von": "S39~stop-0.1",
+     "dauer": 0.8,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STOP. PLEASE.",
+     "von": "S39~stop-0.1",
+     "bis": 65.57,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       20
+      ],
+      "blick": [
+       0,
+       5.6,
+       -7
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nahdran",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "schmollen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "zappeln",
+     "von": "S40~so-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schmollen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       14.8
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schub",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.75,
+      0,
+      10
+     ],
+     "ausdruck": "stolz",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "sockenschrank",
+     "pos": [
+      0.55,
+      0,
+      10
+     ],
+     "offen": 1,
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "stupsen",
+     "von": "S41~drawer-0.3",
+     "dauer": 0.8,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S41~drawer-0.05",
+     "dauer": 0.45,
+     "requisit": "sch",
+     "zu": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       17
+      ],
+      "blick": [
+       0,
+       1.0,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.4
+   },
+   "licht": "waechternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 1,
+     "wach_bis": 0,
+     "angst": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ri",
+     "von": "S42-0.05",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.42,
+       9.6,
+       -2.2
+      ],
+      "blick": [
+       0.42,
+       9.4,
+       -7
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "waechternacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      16
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 0,
+     "wach_bis": 0,
+     "schlaf": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "umschauen",
+     "von": "S43-0.05",
+     "dauer": 1.6,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S43-0.05",
+     "dauer": 1.68,
+     "anzahl": 160
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0 / 100",
+     "von": "S43~silent-0.2",
+     "bis": 73.17,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       25
+      ],
+      "blick": [
+       0,
+       6.2,
+       -7
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tuer",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      1.2,
+      0,
+      3
+     ],
+     "ausdruck": "schock",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 0,
+     "wach_bis": 0,
+     "schlaf": true
+    },
+    {
+     "id": "tu",
+     "typ": "gaehntuer",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0,
+     "klopft": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "rueckwaerts_zu",
+     "von": "S44~door-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      1.4,
+      0,
+      5
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "tu",
+     "von": "S44~door-0.1",
+     "dauer": 0.83,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.5,
+       11
+      ],
+      "blick": [
+       0,
+       2.5,
+       -6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtstadt",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 0,
+     "wach_bis": 0,
+     "schlaf": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "kopfschuetteln",
+     "von": "S45~never-0.1",
+     "dauer": 1.0,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       16.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dietuer",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 0,
+     "wach_bis": 0,
+     "schlaf": true
+    },
+    {
+     "id": "tu",
+     "typ": "gaehntuer",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE DOOR!",
+     "von": "S46~door-0.1",
+     "bis": 78.72,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S46~door-0.1",
+     "dauer": 0.53
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4,
+       16
+      ],
+      "blick": [
+       0,
+       5,
+       -6
+      ],
+      "pos_ende": [
+       0,
+       2.2,
+       3.4
+      ],
+      "blick_ende": [
+       0,
+       2.2,
+       -6
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoerten",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.55,
+      0,
+      10
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "baecker": {
+     "pos": [
+      0.6,
+      0,
+      10
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "zittern",
+     "von": "S47-0.05",
+     "dauer": 1.5,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "baecker",
+     "was": "umschauen",
+     "von": "S47-0.05",
+     "dauer": 1.5,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…aaaAAAH…",
+     "von": "S47~heard-0.2",
+     "bis": 80.17,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#c8a0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       17.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sahen",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 0,
+     "wach_bis": 0,
+     "schlaf": true
+    },
+    {
+     "id": "tu",
+     "typ": "gaehntuer",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 1
+    },
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -6.4
+     ],
+     "offen": 0,
+     "dunkel": 1,
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ya",
+     "von": "S48-0.05",
+     "dauer": 1.3,
+     "nach": [
+      0,
+      0,
+      -3.6
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       6.5
+      ],
+      "blick": [
+       0,
+       2.3,
+       -6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "derGaehn",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "welle": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ya",
+     "von": "S49-0.1",
+     "dauer": 0.55,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE YAWN",
+     "von": "S49-0.03",
+     "bis": 82.47,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#d8b0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       3.1,
+       -3
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gaehnt",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.6
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "panik",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "welle": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "erschrecken",
+     "von": "S50~yawn-0.1",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ya",
+     "von": "S50~yawns-0.3",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CONTAGIOUS",
+     "von": "S50~you-0.05",
+     "bis": 84.52,
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.7,
+       11.5
+      ],
+      "blick": [
+       0,
+       2.9,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundertjahre",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.6
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "lehrer": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lehrer",
+     "was": "umfallen",
+     "von": "S51~sleep-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS ASLEEP",
+     "von": "S51~hundred-0.4",
+     "bis": 87.77,
+     "start": 0,
+     "ende": 100,
+     "zaehlzeit": 0.9,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#d8b0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       16.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       10
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.5
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "baecker": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baecker",
+     "was": "umfallen",
+     "von": "S52~baker",
+     "dauer": 0.7,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       15.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       10
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.4
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "arme_ausbreiten",
+     "von": "S53-0.05",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "bgm",
+     "was": "umfallen",
+     "von": "S53~middle",
+     "dauer": 0.9,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "noten",
+     "von": "S53-0.05",
+     "dauer": 1.0,
+     "an": "bgm.kopf"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THANK YOU, YAWN",
+     "von": "S53~song-0.4",
+     "bis": 91.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       15.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       10
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.3
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "hund": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hund",
+     "was": "umfallen",
+     "von": "S54~dog-0.05",
+     "dauer": 0.6,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       14
+      ],
+      "blick": [
+       0,
+       0.55,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.3
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "hund": {
+     "pos": [
+      0,
+      0.25,
+      10
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0,
+     "haltung": "liegen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hund",
+     "was": "zappeln",
+     "von": "S55-0.02",
+     "dauer": 0.6,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "K.O. x2",
+     "von": "S55-0.03",
+     "bis": 92.67,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       13
+      ],
+      "blick": [
+       0,
+       0.4,
+       10
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lacht",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.2
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "lachen",
+     "von": "S56-0.05",
+     "dauer": 1.6,
+     "ausdruck": "lachen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       14.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       10
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hermes",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.2
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "arme_ausbreiten",
+     "von": "S57~hermes-0.15",
+     "dauer": 1.6,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aura",
+     "von": "S57~hermes-0.1",
+     "dauer": 1.73,
+     "an": "hermes.brust",
+     "farbe": "#f0b93a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HERMES",
+     "von": "S57~hermes-0.1",
+     "bis": "S57~thieves-0.3",
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOD OF THIEVES",
+     "von": "S57~thieves-0.25",
+     "bis": 96.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.9,
+       15.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       10
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stehlen",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.2
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "hopsen",
+     "von": "S58~steal-0.2",
+     "dauer": 1.3,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S58~steal-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      2.4,
+      10
+     ],
+     "anzahl": 70,
+     "radius": 1.2
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "100% OFF",
+     "von": "S58~everything-0.2",
+     "bis": 98.82,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       14.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       10
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gaehnthermes",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.2
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "gaehnen",
+     "von": "S59-0.05",
+     "dauer": 0.8,
+     "ausdruck": "gaehnen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       13.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "genie",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.1
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "umfallen",
+     "von": "S60-0.02",
+     "dauer": 0.7,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GENIUS.",
+     "von": "S60-0.03",
+     "bis": 100.52,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.8,
+       16.2
+      ],
+      "blick": [
+       0,
+       1.0,
+       10
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allein",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "umschauen",
+     "von": "S61-0.05",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAYERS LEFT: 1",
+     "von": "S61~just-0.1",
+     "bis": 102.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       18.5
+      ],
+      "blick": [
+       0,
+       2.0,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "naeher",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      9
+     ],
+     "ausdruck": "panik",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "offen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "zittern",
+     "von": "S62-0.05",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ya",
+     "von": "S62-0.05",
+     "dauer": 0.8,
+     "nach": [
+      0,
+      0,
+      0
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.6,
+       15.6
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochnaeher",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "offen": 0.3,
+     "welle": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ya",
+     "von": "S63-0.05",
+     "dauer": 0.78,
+     "nach": [
+      0,
+      0,
+      2.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ya",
+     "von": "S63~closer-0.1",
+     "dauer": 0.53,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       11.5
+      ],
+      "blick": [
+       0,
+       2.7,
+       1
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mund",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "gaehnen",
+     "von": "S64~started-0.1",
+     "dauer": 1.4,
+     "ausdruck": "gaehnen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "YAWN",
+     "von": "S64~mouth-0.1",
+     "bis": 106.02,
+     "start": 10,
+     "ende": 97,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       14.2
+      ],
+      "blick": [
+       0,
+       1.25,
+       10
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gemerkt",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "haende_hoch",
+     "von": "S65~remembered-0.2",
+     "dauer": 0.8,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S65~remembered-0.1",
+     "dauer": 0.53
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reden",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "faust_an_brust",
+     "von": "S66~yawn-0.1",
+     "dauer": 1.5,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TALKING = CAN'T YAWN",
+     "von": "S66~yawn-0.1",
+     "bis": 109.22,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       15.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "redete",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "arme_ausbreiten",
+     "von": "S67-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.9,
+      0,
+      8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "offen": 1
+    },
+    {
+     "id": "so",
+     "typ": "socken",
+     "pos": [
+      1.3,
+      0.6,
+      8
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "reden",
+     "von": "S68-0.05",
+     "dauer": 1.4,
+     "ausdruck": "schreien",
+     "gesten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       15.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 1,
+     "miene": "lauscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S69~stopped-0.3",
+     "dauer": 0.5,
+     "requisit": "ya",
+     "zu": true
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…?",
+     "von": "S69~stopped",
+     "bis": 113.27,
+     "bild_y": 0.12,
+     "breite": 0.4,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       3.0,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.35,
+      0,
+      10
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "socken",
+     "pos": [
+      0.7,
+      0.5,
+      10.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "zeigen",
+     "von": "S70-0.05",
+     "dauer": 0.8,
+     "ziel": [
+      0.7,
+      1,
+      10.6
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.45,
+       14.8
+      ],
+      "blick": [
+       0.15,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "setzt",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      1.7,
+      0,
+      3
+     ],
+     "ausdruck": "baff",
+     "richtung": 200
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "lauscht",
+     "sitzt": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "erstarren",
+     "von": "S71~sat",
+     "dauer": 0.6,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S71~sat-0.05",
+     "dauer": 0.6,
+     "pos": [
+      0,
+      0.2,
+      -1.4
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*FLOMP*",
+     "von": "S71~sat-0.05",
+     "bis": 115.27,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       10.5
+      ],
+      "blick": [
+       0,
+       2.4,
+       -3
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtschlaf",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "lauscht",
+     "sitzt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ASLEEP: 0%",
+     "von": "S72~asleep-0.2",
+     "bis": 117.02,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       7.4
+      ],
+      "blick": [
+       0,
+       3.0,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lehnt",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "miene": "lauscht",
+     "sitzt": true,
+     "beugen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "zittern",
+     "von": "S73-0.05",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ya",
+     "von": "S73-0.05",
+     "dauer": 1.2,
+     "nach": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.5,
+       9.8
+      ],
+      "blick": [
+       0,
+       2.3,
+       -1
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unddann",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "lauscht",
+     "sitzt": true,
+     "beugen": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AND THEN?",
+     "von": "S74-0.03",
+     "bis": 119.62,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "herzen",
+     "von": "S74~then",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      4.6,
+      0
+     ],
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       4.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niegefragt",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "faust_an_brust",
+     "von": "S75~asked-0.3",
+     "dauer": 1.4,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       15
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allepennen",
+   "von": "S76-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "baecker": {
+     "pos": [
+      -3.0,
+      0,
+      4
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 30
+    },
+    "lehrer": {
+     "pos": [
+      3.0,
+      0,
+      4
+     ],
+     "ausdruck": "schlafen",
+     "richtung": -30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "traurig"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "baecker",
+     "was": "umfallen",
+     "von": "S76~falls-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schlafen"
+    },
+    {
+     "wer": "lehrer",
+     "was": "umfallen",
+     "von": "S76~asleep-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       15
+      ],
+      "blick": [
+       0,
+       2.6,
+       -2
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niefertig",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "sitzt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEDTIME STORIES FINISHED: 0",
+     "von": "S77~nobody-0.1",
+     "bis": 126.37,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#d8b0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       3.0,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niegehoert",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "sitzt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S78-0.05",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      4,
+      0
+     ],
+     "anzahl": 40,
+     "radius": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       3.6
+      ],
+      "blick": [
+       0,
+       3.5,
+       -3
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemeins",
+   "von": "S79-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -1.2,
+      0,
+      3
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "lauscht",
+     "sitzt": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "winken",
+     "von": "S79~never-0.1",
+     "dauer": 1.2,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PERFECT MATCH",
+     "von": "S79~mine-0.4",
+     "bis": 129.87,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.9,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.4,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alles",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "lauscht",
+     "sitzt": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "arme_ausbreiten",
+     "von": "S80-0.05",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       11
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.4,
+      0,
+      10
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "socken",
+     "pos": [
+      0.65,
+      0.5,
+      10.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "zeigen",
+     "von": "S81-0.05",
+     "dauer": 0.7,
+     "ziel": [
+      0.7,
+      1,
+      10.6
+     ],
+     "ausdruck": "freude"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.12,
+       1.45,
+       14.8
+      ],
+      "blick": [
+       0.12,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "von": "S82-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.75,
+      0,
+      10
+     ],
+     "ausdruck": "freude",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "sockenschrank",
+     "pos": [
+      0.55,
+      0,
+      10
+     ],
+     "offen": 0,
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "ziehen",
+     "von": "S82-0.05",
+     "dauer": 0.8,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sch",
+     "von": "S82~drawer-0.2",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       17
+      ],
+      "blick": [
+       0,
+       1.0,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "von": "S83-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.75,
+      0,
+      10
+     ],
+     "ausdruck": "jubel",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "sockenschrank",
+     "pos": [
+      0.55,
+      0,
+      10
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "lade": 2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "haende_hoch",
+     "von": "S83~second-0.1",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sch",
+     "von": "S83~second-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLOT TWIST",
+     "von": "S83~second-0.1",
+     "bis": 134.47,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       16.2
+      ],
+      "blick": [
+       0,
+       0.95,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zweiworte",
+   "von": "S84-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "faust_an_brust",
+     "von": "S84~two-0.1",
+     "dauer": 1.8,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.5,
+       16.6
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "pos_ende": [
+       -0.2,
+       1.4,
+       14.2
+      ],
+      "blick_ende": [
+       0,
+       1.2,
+       10
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "dasende",
+   "von": "S85-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      1.7,
+      0,
+      3
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 200
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "lauscht",
+     "sitzt": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "verbeugen",
+     "von": "S85-0.05",
+     "dauer": 1.0,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE END",
+     "von": "S85-0.03",
+     "bis": 138.87,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S85-0.05",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      4,
+      1
+     ],
+     "anzahl": 80,
+     "radius": 2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       10.2
+      ],
+      "blick": [
+       0,
+       2.6,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S86-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.2
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "lacht",
+     "sitzt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S86~smiled-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      4.8,
+      0
+     ],
+     "anzahl": 8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       7
+      ],
+      "blick": [
+       0,
+       3.0,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlief",
+   "von": "S87-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.3
+   },
+   "licht": "gaehnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "schlaeft",
+     "sitzt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "Zzz",
+     "von": "S87~slept-0.1",
+     "bis": 141.17,
+     "bild_y": 0.12,
+     "breite": 0.4,
+     "farbe": "#d8b0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wach",
+   "von": "S88-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "baecker": {
+     "pos": [
+      -1.05,
+      0,
+      10
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "hund": {
+     "pos": [
+      1.05,
+      0,
+      10.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baecker",
+     "was": "jubeln",
+     "von": "S88~town-0.2",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "bgm",
+     "was": "haende_hoch",
+     "von": "S88~woke-0.2",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "hund",
+     "was": "hopsen",
+     "von": "S88~one",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       21.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riese",
+   "von": "S89-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      16
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 0,
+     "wach_bis": 0,
+     "schlaf": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "winken",
+     "von": "S89-0.05",
+     "dauer": 1.6,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "Zzz…",
+     "von": "S89~sleeping-0.2",
+     "bis": 145.27,
+     "bild_y": 0.12,
+     "breite": 0.45,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       25
+      ],
+      "blick": [
+       0,
+       6.2,
+       -7
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verdient",
+   "von": "S90-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "goldene_stunde",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "hundertaug",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "wach": 0,
+     "wach_bis": 0,
+     "schlaf": true
+    },
+    {
+     "id": "de",
+     "typ": "riesendecke",
+     "pos": [
+      0,
+      3.6,
+      -4.6
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "de",
+     "von": "S90-0.05",
+     "dauer": 1.08,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAYS OFF: ALL",
+     "von": "S90-0.03",
+     "bis": 146.42,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.6,
+       29
+      ],
+      "blick": [
+       0,
+       7.4,
+       -6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "undhermes",
+   "von": "S91-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "umschauen",
+     "von": "S91-0.05",
+     "dauer": 0.9,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WANTED",
+     "von": "S91-0.03",
+     "bis": 147.27,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       14.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       10
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einding",
+   "von": "S92-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "hermes": {
+     "pos": [
+      -1.6,
+      0,
+      10
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "socken",
+     "pos": [
+      -1.0,
+      0.55,
+      10.4
+     ],
+     "offen": 0,
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hermes",
+     "was": "rennen_zu",
+     "von": "S92-0.05",
+     "dauer": 1.7,
+     "ziel": [
+      2.6,
+      0,
+      10
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "so",
+     "von": "S92-0.05",
+     "dauer": 1.68,
+     "nach": [
+      3.2,
+      0.55,
+      10.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S92~stole-0.1",
+     "dauer": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.6,
+       18.4
+      ],
+      "blick": [
+       0.5,
+       1.2,
+       10
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meinesocken",
+   "von": "S93-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 1
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "panikarme",
+     "von": "S93-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY SOCKS!",
+     "von": "S93-0.03",
+     "bis": 149.87,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jedenacht",
+   "von": "S94-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.8
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tu",
+     "typ": "gaehntuer",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 1
+    },
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -5.6
+     ],
+     "offen": 0,
+     "miene": "lauscht",
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "winken",
+     "von": "S94~tell-0.1",
+     "dauer": 1.5,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S94-0.05",
+     "dauer": 3,
+     "anzahl": 140
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "loeffel",
+   "von": "S95-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.8
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.35,
+      0,
+      3
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tu",
+     "typ": "gaehntuer",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 1
+    },
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -5.6
+     ],
+     "offen": 0,
+     "miene": "lauscht",
+     "groesse": 0.6
+    },
+    {
+     "id": "lo",
+     "typ": "goldloeffel",
+     "pos": [
+      0.5,
+      0.6,
+      3.4
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "reden",
+     "von": "S95-0.05",
+     "dauer": 1.6,
+     "ausdruck": "geheimnisvoll",
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EPISODE 2: SPOON",
+     "von": "S95~spoon-0.3",
+     "bis": 155.17,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S95~spoon-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0.5,
+      1.5,
+      3.5
+     ],
+     "anzahl": 20,
+     "radius": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "also",
+   "von": "S96-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.4
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "spaehen",
+     "von": "S96-0.02",
+     "dauer": 0.5,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       14.6
+      ],
+      "blick": [
+       0,
+       1.15,
+       10
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ehrlich",
+   "von": "S97-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.4
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "zeigen",
+     "von": "S97-0.05",
+     "dauer": 0.9,
+     "ziel": [
+      0,
+      1.4,
+      15
+     ],
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.28,
+       10
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hastdu",
+   "von": "S98-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.3
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "spaehen",
+     "von": "S98-0.05",
+     "dauer": 1.0,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DID YOU YAWN?",
+     "von": "S98-0.03",
+     "bis": 157.72,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       10
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohnein",
+   "von": "S99-0.1",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0.1
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      5.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "offen": 0,
+     "dunkel": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "erstarren",
+     "von": "S99-0.02",
+     "dauer": 0.8,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       11.8
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S99.ende+0.5",
+   "ort": {
+    "name": "waechterplatz",
+    "licht": 0
+   },
+   "licht": "gaehnnacht",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      5.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ya",
+     "typ": "gaehner",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "rennen_zu",
+     "von": "S99.ende+0.7",
+     "dauer": 0.9,
+     "ziel": [
+      3.4,
+      0,
+      8.4
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ya",
+     "von": "S99.ende+0.6",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "ya",
+     "von": "S99.ende+0.9",
+     "dauer": 1.7,
+     "nach": [
+      0,
+      0,
+      4.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT'S BEHIND YOU",
+     "von": "S99.ende+0.8",
+     "bis": "S99.ende+3.1",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       12.4
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
