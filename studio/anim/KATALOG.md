@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 76 · Requisit: 366 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
+Stand: Ort: 76 · Requisit: 369 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3037,6 +3037,14 @@ _keine_
 
 Im Drehbuch unter `"requisiten"` einer Szene: `{"id": "kuchen1", "typ": "kuchen", "spot": "tisch"}` (oder `"pos"`, oder `"an": "mia.hand_rechts"`), dazu die Parameter flach im selben Objekt. Allgemeine Felder: `id`, `typ`, `spot`, `pos`, `richtung`, `groesse` (Faktor), `an`, `von`, `bis`, `notiz`.
 
+### `abendsonne`
+
+Große eckige Abendsonne (8 m, Mitte y 9, Blick +Z) mit Neonstreifen. oeffnen = sinkt um 9 m und wird rot. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `setting_sun`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `affenhand`
 
 Kleiner Affenarm mit Hand, der vom Bildrand hereinragt (Ursprung = Schulterende, Arm zeigt nach oben); wackelt sachte. „haelt“ = Pfirsich, Plüschaffe oder nichts. · Größe ≈ 0.6 m · Halten: mit einer Hand · Aliase: `monkey_hand`
@@ -5219,6 +5227,15 @@ Der ganze Himmel – Platz, Palast, Wölkchen, Fähnchen – winzig klein auf ei
 | `palast` | true/false | `true` | Palast auf der Hand |
 | `abdruck` | Zahl (≥ 0, ≤ 1.5) | `0.8` | Fingerabdrücke und Handlinien: Leuchtstärke (0 = aus) |
 
+### `papierglied`
+
+Flach gewordener Körperteil von Nia aus wackelndem Papier: art arm (1.1 m, hängt von y 1.2 nach unten, Blick +Z) oder beine (0.9 m hoch, Fuß y 0). oeffnen = flattert stark. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `paper_limb`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `arm` \\| `beine` | `arm` | Körperteil |
+
 ### `papierknaeuel`
 
 Zerknüllte Zeichenblätter (misslungene Bilder mit Bleistift-Krakeln) – eins oder mehrere um den Platz verstreut („anzahl“, „streuung“). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `papierkugel`, `paper_ball`, `papierball`
@@ -5690,6 +5707,19 @@ Lebender Schatten eines Kindes mit zwei Dutts (flach, 1.9 m hoch, steht senkrech
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `augen` | true/false | `false` | Augen und Grinsen |
+
+### `schattenwesen`
+
+Lebender 3D-Schatten aus dunklen Klötzen mit leuchtendem Neonrand (Fuß y 0, Blick +Z). art nia (1.9 m, zwei Dutts, Jacke, Stiefel), klonk (Glockenritter mit Hammer, 3 m), socke (2 m), sofa (3 m breit), pip (Postbote mit Hut, Tasche und leuchtender Karte). pose steht\|winkt\|stiefel\|springt\|faellt\|liegt\|weint\|kampf\|jubelt\|liest\|faengt\|traegt: oeffnen steuert, wie weit die Pose ausgeführt ist (faellt = kippt nach vorn um, sofa/klonk/socke: Schlag bzw. Hüpfer). gesicht leer\|schlitz\|laecheln\|traenen. halter = Schild in beiden Händen (Text). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shadow_fighter`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `nia` \\| `klonk` \\| `socke` \\| `sofa` \\| `pip` | `nia` | wessen Schatten |
+| `pose` | `steht` \\| `winkt` \\| `stiefel` \\| `springt` \\| `faellt` \\| `liegt` \\| `weint` \\| `kampf` \\| `jubelt` \\| `liest` \\| `faengt` \\| `traegt` | `steht` | Haltung |
+| `gesicht` | `leer` \\| `schlitz` \\| `laecheln` \\| `traenen` | `leer` | Gesicht |
+| `rand` | Farbe | `#a04aff` | Neonrand |
+| `halter` | Text | `-` | Text auf dem Schild, - = keins |
 
 ### `schattenwink`
 
