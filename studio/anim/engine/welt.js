@@ -77,7 +77,9 @@ licht('sturm', 'Sturm: grau-dunkler Himmel, flaches Licht, entsättigt.', {
 
 export function stimmungWerte(name) {
   const e = hole('licht', name) || hole('licht', 'goldene_stunde');
-  return { ...STIMMUNG_STANDARD, ...e.werte };
+  // Neon-Look für alle Block-Geschichten: Lichter ohne eigene Randlichter bekommen sanfte rosa/blaue Kanten (Lebenstipps nicht)
+  const kante = e.werte.kante_staerke === undefined && !String(e.name).startsWith('lebens') ? { kante_farbe: '#ff8ecb', kante_staerke: 2.4, kante2_farbe: '#6cb4ff', kante2_staerke: 2.8 } : {};
+  return { ...STIMMUNG_STANDARD, ...kante, ...e.werte };
 }
 export function mischeStimmung(A, B, k) {
   if (k <= 0) return A;

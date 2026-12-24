@@ -445,3 +445,19 @@ Die YouTube-Regeln sind deshalb nur über Suchauszüge dieser Seiten und über P
 - Q24 Modellkarten piper-voices `de_DE/thorsten/high` und `medium`, selbst abgerufen von huggingface.co am
   19.12.2026 (high: Daten CC0, weitertrainiert aus `en_US-lessac`; medium: aus der CC0-Basis „rdh“); Lizenz der
   lessac-Daten (Blizzard 2013, nur Forschung) und Diskussion rhasspy/piper #271 nur als Suchauszug
+
+## Neon-Look und Spiel-Tafeln (Wunsch des Besitzers, 24.12.2026: „Auch die animationsart bitte mit den lichtern so übernehmen“)
+
+Vorbild sind 7 Referenz-Videos des Besitzers. Übernommen wird nur die Machart, nie Figuren, Namen, Sätze oder Bilder.
+
+- **Licht:** dunkle, satte Umgebung; Gesichter klar; farbige Leuchtkanten von hinten (`kante_*`, `kante2_*` in `welt.js`).
+  Stimmungen: `neontag` (Anfang, Humor), `neonabend` (Arena), `neonnacht` (Geheimnis, Grusel), `neonboss` (Endgegner),
+  `neongold` (Sieg). Alle anderen Block-Lichter haben sanfte Kanten automatisch. Lebenstipps bleiben ohne.
+- **Mindestens drei Licht-Welten je Film**; der Wechsel kommt genau auf die Wendung.
+- **Spiel-Tafeln** (`meme`, Stil `system`): Level/Rang beim ersten Auftritt, Level-Sprung nach jedem Sieg, „FINAL BOSS“
+  beim Endgegner. Nie mehr als eine Tafel gleichzeitig, nie über Augen.
+- **Größe:** Der Gegner ist mindestens 3-mal so groß wie der Held, Kamera tief, Zuschauer auf den Rängen.
+- **Aufbau:** Regel der Stadt in Satz 1 bis 3 → Rang-Prüfung → Held bekommt das Schwächste („ERROR“) → Spott →
+  echter Grund, warum er gewinnen muss → verliert zuerst → kleines Zeichen → Verwandlung → der Stärkste hat plötzlich
+  Angst → Geheimnis → offenes Ende mit einer Frage.
+- **Tempo:** ein Schnitt alle 1,3 bis 2,3 Sekunden (gemessen: 55 bis 175 Schnitte in 95 bis 237 s).

@@ -1863,3 +1863,9 @@ Alles eigene Quatsch-Kämpfer aus „The Loudest Town“ (Nia = Schiedsrichterin
 - 123: One Sock – Lefty (Socke) gegen Klonk (Glocken-Ritter) und Mama Magma (Vulkan-Oma); Lord Stomp hat nur einen kalten Fuß.
 - 124: Die Waschmaschine, die „Next“ flüstert: Was passiert mit allem, was sie verschluckt? Kämpfer treten im Schleudergang an. **Text fertig** (`124-next`): Jeder hat ein Waschetikett mit seiner Schwäche; Gulp jagt niemanden, er sucht Hilfe gegen Fuzz, den Flusenkönig; Pip drückt draußen aus Versehen 60 Grad; Schluss: Nia hat selbst ein Etikett – „property of your shadow“.
 - 125: Der Schatten der Schiedsrichterin fordert Nia selbst heraus – sie muss zum ersten Mal selbst kämpfen.
+
+## Trend-Reihe im Neon-Look (24.12.2026)
+
+- 126: **Everyone Got a Weapon. I Got a Spoon** – der See gibt jedem eine Waffe; der Löffel ist der Griff eines Schwerts, so lang wie der See, und es hielt ein Auge verschlossen. Teil 1 Text fertig (`126-spoon-1`).
+- 127: **The 12 Grapes** (Silvester, bis 31.12.) – in dieser Stadt frisst jede Traube um Mitternacht ein Unglück des neuen Jahres; der Held hat nur elf. Die zwölfte Traube läuft weg.
+- 128: **The Statue Dances at Midnight** – wer die Bewegung falsch macht, wird selbst zur Statue; ein Kind mit zwei linken Füßen bringt der Statue das Lachen bei.
