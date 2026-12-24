@@ -532,7 +532,11 @@ die verschiedenen Figuren von den Namen her sehr speziell und einzigartig. Und i
   La Llorona = `weinen`/`weinen_nah` + `nasse_schritte`. Neue Figur → neues eigenes Geräusch in `ton/geraeusche.py` bauen.
 - **Jeder Handlung im Bild ein passendes Geräusch**; in Grusel-Filmen so gewählt, dass es die Lage gruseliger macht.
 - **Der Name wird gruselig und einzigartig ausgesprochen:** `legenden/gruselstimme.py … --zeiten zeiten.json --name "Name=stil"`
-  (Stile: pfeifer, schnitt, seherin, hexe, wasser, riese, eis; neue Figur → eigener Stil). Vor dem Namen schwillt ein
-  Rückwärts-Hall an, danach 0,5 s Pause (`pausen.py`). Danach nachhören: Der Name muss verständlich bleiben.
+  (Stile: pfeifer, schnitt, seherin, hexe, wasser, riese, eis; neue Figur → eigener Stil). Nach dem Namen 0,5 s Pause (`pausen.py`). Danach nachhören: Der Name muss verständlich bleiben.
 - **Der Name steht groß und zitternd im Bild** (Legenden: `namen: ['…']` im Film; Block-Filme: Name als großes Schild).
 - Battles und lustige Geschichten: ebenfalls eigenes Geräusch je Name, dort passend zur Figur statt gruselig.
+- **Stimme IMMER ohne Echo und ohne Hall** (Besitzer, 24.12.2026: „ohne Echo, aber genau gleiche Tonlage“). Standard in
+  `gruselstimme.py`; `--echo`/`--raum` nicht benutzen.
+- **Pfiff von El Silbón:** halbes Tempo (zweimal „um 0,25 langsamer“), gleiche Tonhöhe, gleiche Lautstärke.
+- **Spricht der Satz von einem Geräusch („this sound…“), kommt genau dort eine kurze Sprechpause und das Geräusch voll
+  hörbar mit passendem Bild** – nicht erst nach dem Satz. Vorbild: Intro von 130.
