@@ -46,7 +46,8 @@ Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
       (Drohung, unmögliche Zahl, „du“ statt „man“). Beispiele: „Whistle in this town, and you vanish.“ · „My power level is
       minus one.“ Schwach wäre: „In this town, nobody whistles.“
     - **In jedem Satz bewegt sich etwas, und zwar genau das, was gerade erzählt wird.** Nie ein Standbild, nie Leerlauf.
-      Prüfen mit `python3 studio/bewegung.py --film FILM.mp4 --zeiten zeiten.json` (muss „0 zu ruhig“ und „Anfang … gut“ sagen).
+      Vor dem Rechnen `python3 studio/ruhe.py --drehbuch X.json --zeiten zeiten.json` (Hinweis auf stille Sätze, dauert unter 1 s).
+      Danach prüfen mit `python3 studio/bewegung.py --film FILM.mp4 --zeiten zeiten.json` (muss „0 zu ruhig“ und „Anfang … gut“ sagen).
     - **Spannungskurve:** neue Frage oder Wendung spätestens alle 15–20 s, stärkster Moment bei 70–85 %, letztes Bild mit Wucht.
 17. **Lebenstipps – immer im echten 3D-Trickfilm-Look (runde Formen, plastische Augen), keine Klötzchen (Besitzer 23.12.2026)** (Besitzer 23.12.2026): Themen aus dem täglichen Alltag – was fast jeder falsch macht, kaputt macht oder was
     schiefgehen kann –, dazu wie man es am besten behebt, mit Tipps und Tricks. Immer die **persönliche Situation des
