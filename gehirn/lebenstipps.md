@@ -52,7 +52,7 @@ Wunsch des Besitzers (23.12.2026): Tipps fürs Leben aus dem Alltag. Was macht m
 
 **Fakten schon gefunden:**
 - Weichspüler macht Handtücher weniger saugfähig ([Which?](https://www.which.co.uk/news/article/how-to-get-fluffy-towels-a5ydt2V9VHsn)) → „I'm your towel. You made me waterproof.“
-- Mikrowelle: Essen als Ring statt als Berg in der Mitte, zwischendurch umrühren ([Whirlpool](https://producthelp.whirlpool.com/Cooking/Microwaves/Countertop_Microwave/Cooking_Performance/Microwave_Cooking_Tips_-_Countertop_Microwave)). Achtung: Ein Test von Consumer Reports war nicht eindeutig, also vorsichtig formulieren.
+- ✅ (= 116) Mikrowelle: Essen als Ring statt als Berg in der Mitte, zwischendurch umrühren ([Whirlpool](https://producthelp.whirlpool.com/Cooking/Microwaves/Countertop_Microwave/Cooking_Performance/Microwave_Cooking_Tips_-_Countertop_Microwave)). Achtung: Ein Test von Consumer Reports war nicht eindeutig, also vorsichtig formulieren.
 
 **Geprüft und verwendet (108 Handtuch, 24.12.):**
 - Weichspüler legt einen Film auf die Fasern, das Handtuch saugt schlechter ([Which?](https://www.which.co.uk/news/article/how-to-get-fluffy-towels-a5ydt2V9VHsn)). Eine Tasse weißer Essig bei warmer Wäsche löst ihn ([Homes & Gardens](https://www.homesandgardens.com/life-design/how-to-wash-towels-with-vinegar)). Nie mit Bleiche mischen (giftiges Gas). Zu viel Waschmittel macht hart. Breit aufhängen ([Cleveland Clinic](https://health.clevelandclinic.org/how-often-should-you-wash-your-germ-magnet-of-a-bath-towel/amp)).
@@ -106,3 +106,10 @@ Eigene Dateien, alle mit `lebens_` am Anfang: sprechende Dinge (`ding_handy`, `d
 ## 114 „Your Charger Is NOT Broken. Look Inside!“ (24.12.2026)
 - Am Stecker ziehen, nicht am Kabel; Knicke vermeiden, locker aufwickeln ([BGR](https://www.bgr.com/2194704/why-do-usb-cables-fray-how-to-fix/), [Engadget](https://www.engadget.com/2322030/make-usb-c-cables-last-longer/)). Blanke Drähte → wegwerfen ([CBS News](https://cbsnews.com/baltimore/news/check-your-phone-chargers-frayed-cables-can-create-fire-risk-officials-warn)). Nicht unter dem Kissen oder im Bett laden ([Feuerwehren](https://creators.yahoo.com/lifestyle/story/stop-charging-your-phone-like-thisfire-departments-say-this-one-habit-is-causing-house-fires-152300768.html)). Flusen aus der Buchse: Handy aus, Holz-Zahnstocher, nie Metall ([Tom's Guide](https://www.tomsguide.com/how-to/how-to-clean-iphone-charging-port)).
 - Hinweis/Wendung: Kichern in der Hosentasche → das Flusenmonster sitzt im Handy, das Kabel war nie kaputt. Neue Bausteine: ding_kabel, ding_flusen, lebens_kissen, lebens_zahnstocher, lebens_leuchte, lebens_kabelschnitt, lebens_kabelrolle, Ort lebens_buchse.
+
+## 116 „Somebody Cold Lives in Your Leftovers“ (24.12.2026)
+
+- Außen Lava, innen eiskalt: In der Mitte des Essens wohnt Frank, der kalte Fleck. Wendung: Die Mikrowelle war nie schuld, der hohe Berg war es. Letzter Witz: Frank zieht in die Tiefkühl-Lasagne.
+- Vier Regeln: als Ring mit leerer Mitte ([Food Republic](https://www.foodrepublic.com/1645586/best-way-microwave-leftovers/)), abdecken und einen Spalt für den Dampf lassen, zur Halbzeit umrühren ([USDA](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens)), 2 Minuten stehen lassen ([University of Minnesota](https://extension.umn.edu/preserving-and-preparing/storing-and-reheating-leftovers)). Durch und durch dampfend heiß: 165 °F / 74 °C.
+- Bewusst weggelassen: „Wellen dringen nur 1 Zoll ein“ (nicht belegt) und „Teller an den Rand stellen“ (je nach Gerät verschieden).
+- Neue Bausteine: `ding_nudeln` (Berg oder Ring), `ding_eiskern` (Frank), `lebens_nudelberg`, `lebens_haube`, `lebens_kochloeffel`, `lebens_lasagne`, Ort `lebens_mikrowelle_innen`.
