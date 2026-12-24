@@ -29,11 +29,11 @@
 1. **Video-Ordner** (`studio/ordner/LIESMICH.md`): EIN Ordner mit allen Videos, der Link bleibt immer gleich; jedes neue Video sofort hinein.
 2. **Texte:** nur noch Titel, kleiner Text, Hashtags – ohne Überschrift und ohne Hinweis-Satz.
 3. **Neue Regeln:** Kämpfe mit mehr Wucht und Wendungen; Pip, der verirrte Postbote, in jeder neuen Block-Geschichte.
-4. **Rechenliste (in dieser Reihenfolge):** 125 Schatten (rechnet; `S/neu/125a/nach.sh` tauscht danach automatisch den neuen Anfang ein, dann in Parts teilen nach Satz 22, 57, 87), 119 Schnee, 120 Handy hat Fieber, 121 Gähnen. Jedes fertige Video prüfen, in Parts teilen (≤ 1 Min), schicken, in den Ordner.
+4. **Rechenliste (in dieser Reihenfolge):** 119 Schnee (rechnet), 120 Handy hat Fieber, 121 Gähnen. Jedes fertige Video prüfen, in Parts teilen (≤ 1 Min), schicken, in den Ordner.
 5. **Anime-Kampf 06 ohne Credits:** `nacht1.sh` läuft (Bilder → Nachbesserung → Texte → 8 Clips), danach weitere Clips, dann `schnitt.py t06.py` (ca. 49 s), prüfen, schicken, Ordner. Alle Stimmen der Block-Filme sind fertig.
 6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
 7. **Schluss-Twist (Wunsch vom 24.12.):** jede neue Geschichte endet mit einer wirklich unerwarteten Wendung, Regeln in `studio/FORMAT.md` („Der Schluss-Twist“), Muster: 128.
-8. **Reihe „Legenden der Welt“** (`studio/legenden/LIES-MICH.md`): 131 Japan bis 139 Malaysia geschickt. Danach: Drekavac (Serbien), Adze (Ghana/Togo), Teke Teke (Japan).
+8. **Reihe „Legenden der Welt“** (`studio/legenden/LIES-MICH.md`): 131 Japan bis 139 Malaysia geschickt. 140 Philippinen (Tikbalang) in Arbeit: Film gezeichnet, Stimme läuft, `S/neu/140w.sh` macht sie fertig. Danach: Drekavac (Serbien), Adze (Ghana/Togo), Teke Teke (Japan).
 9. **Stimme immer ohne Echo**; El Silbón (130) mit Pfiff im Intro geschickt.
 10. **Keine Kreaturen-Geräusche mehr** (Wunsch 24.12., `mischen.py` lässt sie automatisch weg).
 11. **Die ersten 2 Sekunden** müssen maximal packen (Wunsch 24.12., `FORMAT.md` Abschnitt 4): Prüfbogen vor jedem Rechnen.
