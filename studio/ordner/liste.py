@@ -12,11 +12,16 @@ json.dump(B,open(O+'/blobs.json','w'))
 A=lade(O+'/alle.json',[]); voll={}
 for v in A:                                   # einmal zugeteilt bleibt zugeteilt
     if v['id'] in F: voll[F[v['id']]]=voll.get(F[v['id']],0)+v['mb']
-k=max(voll,default=1)
+HAUPT=3                                       # Wunsch des Besitzers 24.12.: Neues kommt IMMER in Ordner 3, sein Link bleibt für immer gleich
 for v in A:
-    if v['id'] in F: continue
+    if v['id'] not in F: F[v['id']]=HAUPT; voll[HAUPT]=voll.get(HAUPT,0)+v['mb']
+for v in A:                                   # Hauptordner voll: die ältesten Videos ziehen ins Archiv (Ordner 4, 5, …) um
+    if voll.get(HAUPT,0)<=1000: break
+    if F[v['id']]!=HAUPT: continue
+    k=HAUPT+1
     while voll.get(k,0)+v['mb']>1000: k+=1
-    F[v['id']]=k; voll[k]=voll.get(k,0)+v['mb']
+    F[v['id']]=k; voll[HAUPT]-=v['mb']; voll[k]=voll.get(k,0)+v['mb']
+    print(f"UMZUG: {v['id']} von Ordner {HAUPT} nach Ordner {k} (erst dort ablegen und prüfen, dann hier entfernen)")
 json.dump(F,open(O+'/fest.json','w'))
 offen={}
 for v in A:
@@ -32,12 +37,22 @@ json.dump(H,open(O+'/summen.json','w'))
 for n in sorted(set(F.values())):
     os.makedirs(f'{O}/seite{n}',exist_ok=True)
     L=[{x:v[x] for x in('id','titel','text','tags','musik','sek','mb','urls','da','klein')} for v in A if F[v['id']]==n]
-    json.dump({'nr':n,'videos':L,'ordner':[{'nr':int(a),'url':b} for a,b in LINK.items()]},open(f'{O}/seite{n}/videos.json','w'),ensure_ascii=False,indent=0)
+    if n==HAUPT:                              # Hauptordner zeigt ALLE Videos: neueste Geschichte oben, Teile in Reihenfolge; ältere liegen im Lager (wo)
+        L=[]; g={}; mb=0
+        for v in A: g.setdefault(v['id'][:3],[]).append(v)
+        for w in sorted(g.values(),key=lambda w:-max(A.index(v) for v in w)):
+            for v in sorted(w,key=lambda v:v['id']):
+                e={x:v[x] for x in('id','titel','text','tags','musik','sek','mb','urls','da','klein')}; m=os.path.getsize(f"{O}/d/{v['id']}/klein.mp4")/1e6 if v['klein'] else 0
+                if F[v['id']]!=HAUPT: e['wo']=LINK.get(str(F[v['id']]),''); e['urls']=[]
+                if mb+m>215: e['klein']=False
+                else: mb+=m
+                L.append(e)
+    json.dump({'nr':n,'haupt':n==HAUPT,'videos':L,'ordner':[] if n==HAUPT else [{'nr':HAUPT,'url':LINK[str(HAUPT)]}]},open(f'{O}/seite{n}/videos.json','w'),ensure_ascii=False,indent=0)
     schub=[];g=0;S=[]
     for p in offen.get(n,[]):
         s=os.path.getsize(p)
         if g+s>63*1024*1024: S.append(schub);schub=[];g=0
         schub.append(p);g+=s
     if schub:S.append(schub)
-    print(f"Ordner {n}: {len(L)} Videos, {voll[n]} MB, fertig {sum(v['da'] for v in L)}, offen {len(S)} Schübe"); 
+    print(f"Ordner {n}: {sum(F[v['id']]==n for v in A)} Videos, {voll[n]} MB, fertig {sum(v['da'] for v in A if F[v['id']]==n)}, offen {len(S)} Schübe"); 
     for s in S: print('  ',' '.join(x[len(O)+3:] for x in s))
