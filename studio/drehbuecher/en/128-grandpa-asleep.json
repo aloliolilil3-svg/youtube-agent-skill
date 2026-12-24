@@ -1,0 +1,6560 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Don't Let Grandpa Fall Asleep… 😴",
+ "geschichte": "en/128-grandpa-asleep",
+ "zufall": 1281,
+ "figuren": {
+  "toby": {
+   "name": "Toby",
+   "alter": "kind",
+   "groesse": 1.14,
+   "haut": "hell",
+   "haare": "strubbel",
+   "haarfarbe": "#7a4a24",
+   "augenfarbe": "#2a9a5a",
+   "oberteil": "#ffcf4a",
+   "aermel": "lang",
+   "hose": "#3a5a9a",
+   "schuhe": "#c8402e",
+   "extras": [
+    "heldenaugen",
+    "zahnluecke",
+    "schal"
+   ],
+   "extra_farbe": "#2fae72"
+  },
+  "opa": {
+   "name": "Opa",
+   "alter": "senior",
+   "groesse": 1.0,
+   "haut": "hell",
+   "haare": "strubbel",
+   "haarfarbe": "#f0eef4",
+   "augenfarbe": "#2a9a5a",
+   "oberteil": "#8ab0e0",
+   "aermel": "lang",
+   "hose": "#8ab0e0",
+   "schuhe": "#a86a4a",
+   "extras": [
+    "heldenaugen",
+    "zahnluecke",
+    "schal",
+    "nachtmuetze"
+   ],
+   "extra_farbe": "#2fae72"
+  },
+  "enkel": {
+   "name": "Enkelin",
+   "alter": "kind",
+   "groesse": 1.0,
+   "haut": "hell",
+   "haare": "zoepfe",
+   "haarfarbe": "#7a4a24",
+   "augenfarbe": "#2a9a5a",
+   "oberteil": "#ff9ac0",
+   "aermel": "lang",
+   "hose": "#ff9ac0",
+   "schuhe": "#ffffff",
+   "extras": [
+    "heldenaugen"
+   ],
+   "extra_farbe": "#ffd84a"
+  },
+  "n1": {
+   "name": "Nachbarin",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#1a1214",
+   "oberteil": "#ffb83a",
+   "hose": "#6a2a5a",
+   "schuhe": "#3a1a2a"
+  },
+  "n2": {
+   "name": "Nachbar",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e8e8f0",
+   "oberteil": "#3a9a7a",
+   "hose": "#4a4a6a",
+   "schuhe": "#3a2a2a"
+  },
+  "n3": {
+   "name": "Kind",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zoepfe",
+   "haarfarbe": "#3a2418",
+   "oberteil": "#ff5a8a",
+   "hose": "#3a4a9a",
+   "schuhe": "#ffffff",
+   "extras": [
+    "heldenaugen"
+   ],
+   "extra_farbe": "#ff8ad0"
+  },
+  "hund": {
+   "name": "Hund",
+   "koerper": "hund",
+   "groesse": 1.35,
+   "fell": "#c08a52",
+   "fell2": "#fff0d8",
+   "muster": "flecken",
+   "halsbandfarbe": "#d8342f"
+  },
+  "pip": {
+   "name": "Pip",
+   "alter": "erwachsen",
+   "groesse": 0.86,
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#e8e0f0",
+   "augenfarbe": "#3a2418",
+   "oberteil": "#ff8a2a",
+   "aermel": "lang",
+   "hose": "#ff8a2a",
+   "schuhe": "#6a4ab8",
+   "extras": [
+    "posttasche",
+    "kompasshut"
+   ],
+   "extra_farbe": "#6a4ab8"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    },
+    "toby": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "ausdruck": "schlafen",
+     "von": 0.45
+    },
+    {
+     "wer": "toby",
+     "was": "erschrecken",
+     "von": 0.5,
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "Zzz",
+     "von": "S01~closed-0.05",
+     "bis": 1.47,
+     "bild_y": 0.12,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.75,
+       9.8
+      ],
+      "blick": [
+       -0.05,
+       1.6,
+       4
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundweg",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "hund": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "toby": {
+     "pos": [
+      -0.9,
+      0,
+      3
+     ],
+     "ausdruck": "schock",
+     "richtung": 25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hund",
+     "was": "sofort_weg",
+     "von": "S02~disappeared-0.02",
+     "dauer": 0.1
+    },
+    {
+     "wer": "toby",
+     "was": "erschrecken",
+     "von": "S02~disappeared",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S02~disappeared-0.02",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      0.6,
+      4.2
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DOG: GONE",
+     "von": "S02~disappeared-0.03",
+     "bis": 2.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       10
+      ],
+      "blick": [
+       -0.3,
+       1.0,
+       3.6
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "toby",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "winken",
+     "von": "S03-0.05",
+     "dauer": 1.3,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "TOBY",
+     "von": "S03~toby-0.1",
+     "bis": 4.67,
+     "text2": "AGE: 7",
+     "balkenfarbe": "#3af0c8",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "langesieben",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "kopf_kratzen",
+     "von": "S04-0.05",
+     "dauer": 1.6,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL 7. AGAIN.",
+     "von": "S04~very-0.3",
+     "bis": 7.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#b05aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.12,
+       1.42,
+       9.6
+      ],
+      "blick": [
+       0.12,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemandfragt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "n1": {
+     "pos": [
+      -0.65,
+      0,
+      3
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": 0
+    },
+    "n2": {
+     "pos": [
+      0.65,
+      0,
+      3
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "schulterzucken",
+     "von": "S05-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schaut_links"
+    },
+    {
+     "wer": "n2",
+     "was": "schulterzucken",
+     "von": "S05+0.1",
+     "dauer": 1.0,
+     "ausdruck": "schaut_rechts"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.8,
+       11
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "murmel",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "glueckskugel",
+     "an": "toby.hand_rechts",
+     "groesse": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "zeigen",
+     "von": "S06~lucky-0.2",
+     "dauer": 1.2,
+     "ziel": [
+      0.6,
+      1.2,
+      6
+     ],
+     "ausdruck": "stern_augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S06~red-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "+1 LUCK",
+     "von": "S06~lucky-0.1",
+     "bis": 11.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.35,
+       8.6
+      ],
+      "blick": [
+       -0.05,
+       1.05,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "n1": {
+     "pos": [
+      -1.05,
+      0,
+      2.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "n3": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "n2": {
+     "pos": [
+      1.05,
+      0,
+      2.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "n3",
+     "was": "melden",
+     "von": "S07~one-0.2",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "TOWN RULE #1",
+     "von": "S07~rule-0.3",
+     "bis": 13.47,
+     "text2": "LISTEN!",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       13
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemals",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "gaehnen",
+     "von": "S08-0.05",
+     "dauer": 1.8,
+     "ausdruck": "gaehnen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DON'T SLEEP!",
+     "von": "S08~never-0.05",
+     "bis": 15.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "genickt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S09~nodded-0.15",
+     "dauer": 0.7,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "ASLEEP",
+     "von": "S09~nodded-0.1",
+     "bis": 17.57,
+     "start": 0,
+     "ende": 1,
+     "zaehlzeit": 0.8,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "poof1",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "th",
+     "typ": "traumhaus",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "schule"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "th",
+     "von": "S10-0.08",
+     "dauer": 0.51,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~poof",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.5,
+      1
+     ],
+     "radius": 9,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.9,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.4,
+       -1
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuleweg",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "n3": {
+     "pos": [
+      0.9,
+      0,
+      3
+     ],
+     "ausdruck": "baff",
+     "richtung": -150
+    },
+    "toby": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "baff",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "umschauen",
+     "von": "S11-0.05",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SCHOOL: GONE",
+     "von": "S11~gone-0.2",
+     "bis": 19.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nett",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.6,
+      0,
+      4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "n3": {
+     "pos": [
+      0.6,
+      0,
+      4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "jubeln",
+     "von": "S12~nice-0.4",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "n3",
+     "was": "jubeln",
+     "von": "S12~nice-0.3",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO HOMEWORK",
+     "von": "S12~nice-0.2",
+     "bis": 21.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "konfetti",
+     "von": "S12~nice-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      5,
+      4
+     ],
+     "anzahl": 60
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gaehnt",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "gaehnen",
+     "von": "S13~yawned-0.4",
+     "dauer": 1.4,
+     "ausdruck": "gaehnen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~yawned-0.1",
+     "dauer": 0.53
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baeckerei",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -1.2,
+      0,
+      4.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 170
+    }
+   },
+   "requisiten": [
+    {
+     "id": "th",
+     "typ": "traumhaus",
+     "pos": [
+      0.3,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "baeckerei"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "erstarren",
+     "von": "S14-0.05",
+     "dauer": 1.6,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "th",
+     "von": "S14~turned-0.15",
+     "dauer": 0.88,
+     "weit": 0.47,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.8,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnee",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "kopfschuetteln",
+     "von": "S15-0.05",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNOW? NO.",
+     "von": "S15-0.03",
+     "bis": 25.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8d8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichts",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "th",
+     "typ": "traumhaus",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0.47,
+     "art": "baeckerei"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "th",
+     "von": "S16-0.05",
+     "dauer": 0.2,
+     "nach": [
+      0,
+      0,
+      -0.7
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.7,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       -1
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gemalt",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.9,
+      0,
+      3.2
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "th",
+     "typ": "traumhaus",
+     "pos": [
+      0.4,
+      0,
+      -1
+     ],
+     "offen": 0.47,
+     "art": "baeckerei"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "zeigen",
+     "von": "S17~forgot-0.2",
+     "dauer": 1.3,
+     "ziel": [
+      0.4,
+      2,
+      0
+     ],
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "th",
+     "von": "S17~draw-0.1",
+     "dauer": 0.83,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DRAWING: 0 %",
+     "von": "S17~forgot-0.1",
+     "bis": 28.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#b05aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.8,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blank",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "nw",
+     "von": "S18-0.05",
+     "dauer": 1.6,
+     "weit": 0.6,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "THE BLANK",
+     "von": "S18~blank-0.2",
+     "bis": 30.32,
+     "text2": "LEVEL: ???",
+     "balkenfarbe": "#ffffff",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       15
+      ],
+      "blick": [
+       0,
+       4.4,
+       -8
+      ],
+      "fov": 56,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hunger",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      7
+     ],
+     "ausdruck": "angst",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "offen": 0,
+     "hunger": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "erstarren",
+     "von": "S19-0.05",
+     "dauer": 1.6,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "nw",
+     "von": "S19~hungry-0.3",
+     "dauer": 0.73,
+     "weit": 0.7,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUNGER: 100 %",
+     "von": "S19~hungry-0.1",
+     "bis": 32.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.3,
+       15
+      ],
+      "blick": [
+       0,
+       4.6,
+       -8
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wach",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "n1": {
+     "pos": [
+      -1.15,
+      0,
+      3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 40
+    },
+    "n2": {
+     "pos": [
+      1.15,
+      0,
+      3
+     ],
+     "ausdruck": "schreien",
+     "richtung": -40
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "klatschen",
+     "von": "S20-0.05",
+     "dauer": 1.8,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "n2",
+     "was": "winken",
+     "von": "S20-0.05",
+     "dauer": 1.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "MISSION",
+     "von": "S20~kept-0.3",
+     "bis": 34.42,
+     "text2": "KEEP HIM AWAKE",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trompeten",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "n1": {
+     "pos": [
+      -1.1,
+      0,
+      3.2
+     ],
+     "ausdruck": "pusten",
+     "richtung": 50
+    },
+    "n3": {
+     "pos": [
+      1.1,
+      0,
+      3.2
+     ],
+     "ausdruck": "pusten",
+     "richtung": -50
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "erschrecken",
+     "von": "S21~trumpets-0.05",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "noten",
+     "von": "S21~trumpets-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      1.7,
+      3
+     ]
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S21~trumpets",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.6,
+      2.6
+     ],
+     "radius": 5,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOOOOT!",
+     "von": "S21~trumpets-0.05",
+     "bis": 35.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.8,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasser",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    },
+    "toby": {
+     "pos": [
+      -1.1,
+      0,
+      3.4
+     ],
+     "ausdruck": "frech",
+     "richtung": 60
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "hau_drauf",
+     "von": "S22~cold-0.25",
+     "dauer": 0.7,
+     "ausdruck": "frech"
+    },
+    {
+     "wer": "opa",
+     "was": "zittern",
+     "von": "S22~cold+0.1",
+     "dauer": 1.0,
+     "ausdruck": "frieren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S22~cold",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      1.9,
+      3.3
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "-20 °C",
+     "von": "S22~cold-0.05",
+     "bis": 37.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.7,
+       10.2
+      ],
+      "blick": [
+       -0.2,
+       1.4,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hahn",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mh",
+     "typ": "mikrohahn",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mh",
+     "von": "S23~rooster-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "MC ROOSTER",
+     "von": "S23~rooster-0.1",
+     "bis": 39.37,
+     "text2": "LEVEL 99",
+     "balkenfarbe": "#ff3ab0",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S23~microphone-0.1",
+     "dauer": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tag1",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.55,
+      0,
+      3
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "toby": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "tanzen",
+     "von": "S24-0.05",
+     "dauer": 1.2,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "toby",
+     "was": "tanzen",
+     "von": "S24-0.05",
+     "dauer": 1.2,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 1",
+     "von": "S24-0.03",
+     "bis": 40.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tag2",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "n3": {
+     "pos": [
+      -1.1,
+      0,
+      3.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mh",
+     "typ": "mikrohahn",
+     "pos": [
+      1.05,
+      0,
+      2.4
+     ],
+     "offen": 1,
+     "groesse": 0.8,
+     "richtung": -20
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n3",
+     "was": "jubeln",
+     "von": "S25-0.05",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "kopf_halten",
+     "von": "S25-0.05",
+     "dauer": 1.1,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 2: 140 dB",
+     "von": "S25-0.03",
+     "bis": 42.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      3.6
+     ]
+    },
+    {
+     "id": "su",
+     "typ": "nudelsuppe",
+     "pos": [
+      0,
+      0.82,
+      3.5
+     ],
+     "groesse": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "gebeugt",
+     "von": "S26~fell-0.1",
+     "dauer": 1.8,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S26~soup-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      1.15,
+      3.6
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 3",
+     "von": "S26-0.03",
+     "bis": "S26~fell",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "Zzz",
+     "von": "S26~asleep-0.1",
+     "bis": 45.22,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "kopf_halten",
+     "von": "S27-0.05",
+     "dauer": 0.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "nw",
+     "von": "S27-0.05",
+     "dauer": 0.48,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GONE!",
+     "von": "S27-0.03",
+     "bis": 45.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bruecke",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "th",
+     "typ": "traumhaus",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "art": "bruecke",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "th",
+     "von": "S28-0.05",
+     "dauer": 0.78,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S28~bridge",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1,
+      1
+     ],
+     "radius": 7,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.0,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mond",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "mondball",
+     "pos": [
+      0,
+      8.5,
+      -20
+     ],
+     "groesse": 3.2,
+     "bis": "S29~moon+0.12"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S29~moon+0.1",
+     "dauer": 0.33,
+     "pos": [
+      0,
+      8.5,
+      -19
+     ]
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S29~moon+0.1",
+     "dauer": 0.33,
+     "pos": [
+      0,
+      8.5,
+      -18
+     ],
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       14
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "halb",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hb",
+     "typ": "halbmeister",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "hb",
+     "von": "S30-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MAYOR: 50 %",
+     "von": "S30~mayor-0.2",
+     "bis": 48.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wut",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hb",
+     "typ": "halbmeister",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 1,
+     "wut": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANGER: 200 %",
+     "von": "S31~angry-0.2",
+     "bis": 50.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.7,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frisst",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0.7,
+      0,
+      2.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -20
+    },
+    "toby": {
+     "pos": [
+      -0.1,
+      0,
+      3.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hb",
+     "typ": "halbmeister",
+     "pos": [
+      -1.15,
+      0,
+      3
+     ],
+     "offen": 1,
+     "wut": true,
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "arme_ausbreiten",
+     "von": "S32~eating-0.3",
+     "dauer": 1.5,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONSTER GRANDPA?",
+     "von": "S32~grandpa-0.1",
+     "bis": 53.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.8,
+       12
+      ],
+      "blick": [
+       -0.1,
+       1.45,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pip",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      1.9,
+      0,
+      3
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -90
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "gehen_zu",
+     "von": "S33-0.05",
+     "dauer": 2.0,
+     "ziel": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       11
+      ],
+      "blick": [
+       0.2,
+       1.3,
+       3.3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weiss",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "jubeln",
+     "von": "S34~know-0.2",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOCATION FOUND",
+     "von": "S34~know-0.1",
+     "bis": 58.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.35,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "poofpip",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "sofort_weg",
+     "von": "S35~poof-0.02",
+     "dauer": 0.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S35~poof-0.02",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      1,
+      4.2
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOCATION LOST",
+     "von": "S35~poof",
+     "bis": 59.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       4
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohpip",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "facepalm",
+     "von": "S36-0.05",
+     "dauer": 0.9,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uhren",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "w1",
+     "typ": "wecker_drei",
+     "pos": [
+      -1.5,
+      1.4,
+      0
+     ],
+     "offen": 0.2,
+     "groesse": 1.3
+    },
+    {
+     "id": "w2",
+     "typ": "wecker_drei",
+     "pos": [
+      1.5,
+      2.2,
+      -0.5
+     ],
+     "offen": 0.4,
+     "groesse": 1.3,
+     "farbe": "#c8402e"
+    },
+    {
+     "id": "w3",
+     "typ": "wecker_drei",
+     "pos": [
+      0,
+      3.4,
+      -1.5
+     ],
+     "offen": 0,
+     "groesse": 1.8,
+     "farbe": "#5a4ac8"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "umschauen",
+     "von": "S37-0.05",
+     "dauer": 1.4,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "w1",
+     "von": "S37~stopped-0.25",
+     "dauer": 0.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "w2",
+     "von": "S37~stopped-0.1",
+     "dauer": 0.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "w3",
+     "von": "S37~stopped+0.05",
+     "dauer": 0.2,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       11
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreisieben",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wecker_drei",
+     "pos": [
+      0,
+      0.4,
+      3
+     ],
+     "offen": 1,
+     "groesse": 1.7,
+     "farbe": "#5a4ac8"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3:07",
+     "von": "S38-0.1",
+     "bis": 64.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jedeuhr",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "w1",
+     "typ": "wecker_drei",
+     "pos": [
+      -0.95,
+      0.1,
+      3
+     ],
+     "offen": 1,
+     "farbe": "#c8402e",
+     "klingelt": true
+    },
+    {
+     "id": "w2",
+     "typ": "wecker_drei",
+     "pos": [
+      0.95,
+      0.1,
+      3
+     ],
+     "offen": 1,
+     "klingelt": true
+    },
+    {
+     "id": "w3",
+     "typ": "wecker_drei",
+     "pos": [
+      0,
+      1.3,
+      2.4
+     ],
+     "offen": 1,
+     "farbe": "#e8a02a",
+     "klingelt": true
+    },
+    {
+     "id": "w4",
+     "typ": "wecker_drei",
+     "pos": [
+      -1.0,
+      2.5,
+      2
+     ],
+     "offen": 1,
+     "farbe": "#5a4ac8",
+     "klingelt": true
+    },
+    {
+     "id": "w5",
+     "typ": "wecker_drei",
+     "pos": [
+      1.0,
+      2.5,
+      2
+     ],
+     "offen": 1,
+     "farbe": "#d85a9a",
+     "klingelt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S39-0.03",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.8,
+       10
+      ],
+      "blick": [
+       0,
+       1.8,
+       2.6
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blickt",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": -30
+    },
+    "toby": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 35
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "drehen",
+     "von": "S40~looked-0.1",
+     "dauer": 0.6,
+     "um": -15
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahn",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zeigen",
+     "von": "S41~tooth-0.2",
+     "dauer": 1.4,
+     "ziel": [
+      -1.2,
+      1.5,
+      5
+     ],
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SECRET #1",
+     "von": "S41~tooth-0.1",
+     "bis": 71.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#b05aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niegesagt",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "ausdruck": "schock",
+     "von": "S42-0.02"
+    },
+    {
+     "wer": "toby",
+     "was": "rueckwaerts_zu",
+     "von": "S42~never-0.1",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      0,
+      3.3
+     ],
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "???",
+     "von": "S42~never-0.05",
+     "bis": 73.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.9
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riss",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "traumdorf",
+    "risse": true
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.7,
+      0,
+      4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.7,
+      0,
+      4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "angstsprung",
+     "von": "S43~cracked-0.1",
+     "dauer": 0.7,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S43~cracked",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.2,
+      3
+     ],
+     "radius": 8,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S43~cracked",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.05,
+      3
+     ],
+     "radius": 6,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.2,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       2
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kommt",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "traumdorf",
+    "risse": true
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "offen": 0,
+     "hunger": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "nw",
+     "von": "S44-0.05",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "nw",
+     "von": "S44-0.05",
+     "dauer": 1.38,
+     "nach": [
+      0,
+      0,
+      -5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN!",
+     "von": "S44~coming-0.1",
+     "bis": 76.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.1,
+       14
+      ],
+      "blick": [
+       0,
+       4.8,
+       -6
+      ],
+      "fov": 58,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rad",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -1.2,
+      0,
+      3.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 60
+    },
+    "opa": {
+     "pos": [
+      -1.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tf",
+     "typ": "tandemflucht",
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "offen": 0
+    },
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "rennen_zu",
+     "von": "S45-0.05",
+     "dauer": 0.8,
+     "ziel": [
+      -0.1,
+      0,
+      3.4
+     ],
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "opa",
+     "was": "mitgezogen_zu",
+     "von": "S45+0.05",
+     "dauer": 0.9,
+     "ziel": [
+      -0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "tf",
+     "von": "S45~bike-0.2",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "nw",
+     "von": "S45-0.05",
+     "dauer": 2.0,
+     "weit": 0.8,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       11.4
+      ],
+      "blick": [
+       -0.1,
+       1.3,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kerzen",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "traumdorf",
+    "fahrt": 9
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0.42,
+      3.1
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0.9,
+      2.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tf",
+     "typ": "tandemflucht",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0
+    },
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -26
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "nw",
+     "von": "S46-0.05",
+     "dauer": 2.4,
+     "nach": [
+      0,
+      0,
+      -20
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S46-0.1",
+     "dauer": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.6,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.4
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aus47",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "traumdorf",
+    "fahrt": 9
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "th",
+     "typ": "traumhaus",
+     "pos": [
+      -1.5,
+      0,
+      1
+     ],
+     "offen": 0,
+     "groesse": 0.95,
+     "art": "haus"
+    },
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -22
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "th",
+     "von": "S47-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S47~poof",
+     "dauer": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.5,
+       10.4
+      ],
+      "blick": [
+       -1.1,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aus48",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "traumdorf",
+    "fahrt": 9
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "th",
+     "typ": "traumhaus",
+     "pos": [
+      1.5,
+      0,
+      1
+     ],
+     "offen": 0,
+     "groesse": 0.95,
+     "art": "baeckerei"
+    },
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -20
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "th",
+     "von": "S48-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S48~poof",
+     "dauer": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.5,
+       10.4
+      ],
+      "blick": [
+       1.1,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aus49",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "traumdorf",
+    "fahrt": 9
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "th",
+     "typ": "traumhaus",
+     "pos": [
+      -1.5,
+      0,
+      1
+     ],
+     "offen": 0,
+     "groesse": 0.95,
+     "art": "haus"
+    },
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -18
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "th",
+     "von": "S49-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S49~poof",
+     "dauer": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.5,
+       10.4
+      ],
+      "blick": [
+       -1.1,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "links",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "traumdorf",
+    "fahrt": 12
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0.42,
+      3.1
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0.9,
+      2.2
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tf",
+     "typ": "tandemflucht",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0
+    },
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -20
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zeigen",
+     "von": "S50-0.05",
+     "dauer": 0.9,
+     "ziel": [
+      3,
+      2,
+      6
+     ],
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "← LEFT",
+     "von": "S50~left-0.05",
+     "bis": 84.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       1.6,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechts",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "traumdorf",
+    "fahrt": 12
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0.42,
+      3.1
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0.9,
+      2.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tf",
+     "typ": "tandemflucht",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0
+    },
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -20
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zeigen",
+     "von": "S51-0.05",
+     "dauer": 0.9,
+     "ziel": [
+      -3,
+      2,
+      6
+     ],
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIGHT →",
+     "von": "S51~right-0.05",
+     "bis": 85.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       1.6,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ecke",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "traumdorf",
+    "fahrt": 10
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0.42,
+      3.1
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0.9,
+      2.2
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tf",
+     "typ": "tandemflucht",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0
+    },
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -20
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GRANDPA GPS",
+     "von": "S52~knew-0.1",
+     "bis": 87.72,
+     "text2": "ACCURACY: 100 %",
+     "balkenfarbe": "#3af0c8",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.0,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.8,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strasse",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "traumdorf",
+    "fahrt": 12
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0.42,
+      3.1
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0.9,
+      2.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tf",
+     "typ": "tandemflucht",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0
+    },
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -17
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "nw",
+     "von": "S53-0.05",
+     "dauer": 1.2,
+     "weit": 0.9,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROAD: GONE",
+     "von": "S53~road-0.1",
+     "bis": 89.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.6,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "himmel",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -8
+     ],
+     "offen": 0.2,
+     "hunger": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "nw",
+     "von": "S54-0.05",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "nw",
+     "von": "S54-0.05",
+     "dauer": 1.4,
+     "nach": [
+      0,
+      1.5,
+      -3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SKY: GONE",
+     "von": "S54~sky-0.1",
+     "bis": 91.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       13
+      ],
+      "blick": [
+       0,
+       6.4,
+       -6
+      ],
+      "fov": 62,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einzige",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "letzter_huegel"
+   },
+   "licht": "neontag",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S55-0.03",
+     "dauer": 2.4,
+     "pos": [
+      0,
+      2,
+      3
+     ],
+     "anzahl": 40,
+     "radius": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       9
+      ],
+      "blick": [
+       1.0,
+       3.0,
+       0
+      ],
+      "pos_ende": [
+       0.6,
+       3.2,
+       18
+      ],
+      "blick_ende": [
+       0.6,
+       2.4,
+       0
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "baum",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "letzter_huegel"
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.6,
+      0,
+      1.5
+     ],
+     "ausdruck": "wow",
+     "richtung": 150
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "umschauen",
+     "von": "S56-0.05",
+     "dauer": 1.3,
+     "ausdruck": "wow"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       11
+      ],
+      "blick": [
+       0.6,
+       3.6,
+       -1
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "undwir",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "letzter_huegel"
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.55,
+      0,
+      3
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 25
+    },
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "muede",
+     "richtung": -25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "gaehnen",
+     "von": "S57-0.05",
+     "dauer": 1.0,
+     "ausdruck": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAYERS LEFT: 2",
+     "von": "S57~us-0.1",
+     "bis": 96.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "letzter_huegel"
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "offene_haende",
+     "von": "S58-0.05",
+     "dauer": 1.6,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allesweg",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.8
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.55,
+      0,
+      3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 25
+    },
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "guetig",
+     "richtung": -25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "arme_ausbreiten",
+     "von": "S59~everything-0.2",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.9,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.8
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.55,
+      0,
+      3
+     ],
+     "ausdruck": "traurig",
+     "richtung": 25
+    },
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "guetig",
+     "richtung": -25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "streicheln",
+     "von": "S60~hand-0.4",
+     "dauer": 1.3,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S60~hand",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.9,
+      3.2
+     ],
+     "anzahl": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtein",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.8
+   },
+   "licht": "neontag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S61~not-0.1",
+     "dauer": 1.2,
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wachauf",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.8
+   },
+   "licht": "neongold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "arme_ausbreiten",
+     "von": "S62~waking-0.2",
+     "dauer": 1.2,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S62~waking",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      1.6,
+      2.6
+     ],
+     "radius": 6,
+     "farbe": "#ffd84a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAKING UP: 1 %",
+     "von": "S62~waking-0.1",
+     "bis": 105.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "was",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.8
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "erschrecken",
+     "von": "S63-0.05",
+     "dauer": 0.7,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "siebzig",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "dorf": true
+   },
+   "licht": "neongold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.7,
+      0,
+      3.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 170
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zeigen",
+     "von": "S64~town-0.1",
+     "dauer": 1.6,
+     "ziel": [
+      -3,
+      1,
+      -8
+     ],
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS",
+     "von": "S64~seventy-0.5",
+     "bis": 109.02,
+     "start": 0,
+     "ende": 70,
+     "zaehlzeit": 1.0,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.6,
+       14
+      ],
+      "blick": [
+       -0.4,
+       1.6,
+       -2
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "traum",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.7
+   },
+   "licht": "neontag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "vertraeumt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S65~dream-0.4",
+     "dauer": 1.0,
+     "ausdruck": "vertraeumt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "THIS WORLD",
+     "von": "S65~dream-0.15",
+     "bis": 111.37,
+     "text2": "STATUS: DREAM",
+     "balkenfarbe": "#b05aff",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "werbinich",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.7
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "faust_an_brust",
+     "von": "S66-0.05",
+     "dauer": 1.4,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOBY = ???",
+     "von": "S66~who-0.1",
+     "bis": 112.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.9
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.7
+   },
+   "licht": "neongold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "ausdruck": "zahngrinsen",
+     "von": "S67~smiled-0.1"
+    },
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S67~smiled-0.05",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.85,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       3
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "luecke",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.7
+   },
+   "licht": "neongold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0.45,
+      0,
+      3
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": -6
+    },
+    "toby": {
+     "pos": [
+      -0.45,
+      0.32,
+      3.3
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "nicken",
+     "von": "S68~same-0.1",
+     "dauer": 0.9,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAME SMILE",
+     "von": "S68~same-0.1",
+     "bis": 116.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.65,
+       3.1
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dubistich",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.7
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.55,
+      0,
+      3
+     ],
+     "ausdruck": "schock",
+     "richtung": 25
+    },
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "knien",
+     "von": "S69-0.05",
+     "dauer": 2.0,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "TOBY",
+     "von": "S69~me-0.15",
+     "bis": 117.77,
+     "text2": "= GRANDPA",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S69~me",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1.2,
+      3
+     ],
+     "radius": 7,
+     "farbe": "#ffd84a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       10
+      ],
+      "blick": [
+       0,
+       1.1,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alssieben",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.7
+   },
+   "licht": "neongold",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.55,
+      0,
+      3
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 25
+    },
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "guetig",
+     "richtung": -25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "faust_an_brust",
+     "von": "S70-0.05",
+     "dauer": 1.3,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "AGE",
+     "von": "S70~seven-0.6",
+     "bis": 119.22,
+     "start": 77,
+     "ende": 7,
+     "zaehlzeit": 0.8,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#3af0c8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       8.8
+      ],
+      "blick": [
+       -0.1,
+       1.15,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuhe",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.42
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "anschauen",
+     "von": "S71-0.05",
+     "dauer": 1.4,
+     "ziel": [
+      0,
+      0.1,
+      4
+     ],
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S71~shoes",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.1,
+      3
+     ],
+     "radius": 3,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       2.3,
+       9.4
+      ],
+      "blick": [
+       0,
+       0.7,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.42
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "zittern",
+     "von": "S72-0.05",
+     "dauer": 1.2,
+     "ausdruck": "traurig_traene"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gibt",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.42
+   },
+   "licht": "neongold",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.55,
+      0,
+      3
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 55
+    },
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -55
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "glueckskugel",
+     "an": "toby.hand_rechts",
+     "groesse": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "geben",
+     "von": "S73~gave-0.2",
+     "dauer": 1.4,
+     "requisit": "gk",
+     "an": "opa",
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S73~gave",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.1,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vergiss",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.42
+   },
+   "licht": "neongold",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "offene_haende",
+     "von": "S74-0.05",
+     "dauer": 1.5,
+     "ausdruck": "traurig_traene"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.14,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemals2",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.36
+   },
+   "licht": "neongold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "glueckskugel",
+     "an": "opa.hand_rechts",
+     "groesse": 1.3,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_an_brust",
+     "von": "S75-0.05",
+     "dauer": 1.3,
+     "ausdruck": "traurig_traene"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S75~never",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      2.2,
+      3.3
+     ],
+     "anzahl": 4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weissalles",
+   "von": "S76-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "rest": 0.32
+   },
+   "licht": "neontag",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.45,
+      0,
+      2.2
+     ],
+     "ausdruck": "traurig",
+     "richtung": 20
+    },
+    "opa": {
+     "pos": [
+      0.5,
+      0,
+      2.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "nw",
+     "typ": "nichtswand",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "winken",
+     "von": "S76-0.05",
+     "dauer": 1.8,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "nw",
+     "von": "S76~everything-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "nw",
+     "von": "S76~everything-0.1",
+     "dauer": 1.13,
+     "nach": [
+      0,
+      0,
+      9
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       15
+      ],
+      "blick": [
+       0,
+       1.6,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wecker_drei",
+     "pos": [
+      1.62,
+      0.86,
+      -1.8
+     ],
+     "offen": 1,
+     "groesse": 0.72
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "ausdruck": "baff",
+     "von": "S77~opened-0.05"
+    },
+    {
+     "wer": "opa",
+     "was": "erschrecken",
+     "von": "S77~opened",
+     "dauer": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.45,
+       2.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       -1.2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haende",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "offene_haende",
+     "von": "S78-0.1",
+     "dauer": 1.5,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOBY, AGE 77",
+     "von": "S78~old-0.15",
+     "bis": 132.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.0,
+       2.85
+      ],
+      "blick": [
+       0,
+       1.0,
+       -1.1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wecker",
+   "von": "S79-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wecker_drei",
+     "pos": [
+      1.62,
+      0.86,
+      -1.8
+     ],
+     "offen": 1,
+     "groesse": 0.72,
+     "klingelt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3:07",
+     "von": "S79~seven-0.1",
+     "bis": 134.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       1.5,
+       1.6
+      ],
+      "blick": [
+       1.55,
+       1.2,
+       -1.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nurtraum",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wecker_drei",
+     "pos": [
+      1.62,
+      0.86,
+      -1.8
+     ],
+     "offen": 1,
+     "groesse": 0.72
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S80-0.05",
+     "dauer": 1.0,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GAME OVER?",
+     "von": "S80~dream-0.1",
+     "bis": 135.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       2.05,
+       3.05
+      ],
+      "blick": [
+       0,
+       1.15,
+       -1.2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "enkel",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "enkel": {
+     "pos": [
+      -1.7,
+      0,
+      1.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wecker_drei",
+     "pos": [
+      1.62,
+      0.86,
+      -1.8
+     ],
+     "offen": 1,
+     "groesse": 0.72
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "enkel",
+     "was": "gleiten_zu",
+     "von": "S81~climbed-0.2",
+     "dauer": 0.7,
+     "ziel": [
+      -0.78,
+      0.2,
+      -0.1
+     ],
+     "ausdruck": "freude"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.25,
+       4.15
+      ],
+      "blick": [
+       -0.2,
+       0.8,
+       -0.6
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erzaehl",
+   "von": "S82-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -15
+    },
+    "enkel": {
+     "pos": [
+      -0.8,
+      0.2,
+      -0.3
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 35
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "enkel",
+     "was": "hopsen",
+     "von": "S82~tell-0.2",
+     "dauer": 1.2,
+     "ausdruck": "stern_augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN! AGAIN!",
+     "von": "S82~again-0.2",
+     "bis": 141.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.15,
+       3.65
+      ],
+      "blick": [
+       -0.25,
+       1.05,
+       -0.7
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zu",
+   "von": "S83-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "ausdruck": "schlafen",
+     "von": "S83~closed-0.05"
+    },
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S83~closed-0.05",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S83~closed",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1.6,
+      -0.8
+     ],
+     "anzahl": 50,
+     "radius": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       2.8
+      ],
+      "blick": [
+       0,
+       1.35,
+       -1.2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck1",
+   "von": "S84-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "n1": {
+     "pos": [
+      -1.5,
+      0,
+      4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "th",
+     "typ": "traumhaus",
+     "pos": [
+      0.4,
+      0,
+      -1
+     ],
+     "offen": 1,
+     "art": "baeckerei"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "jubeln",
+     "von": "S84~back-0.2",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S84-0.05",
+     "dauer": 1.0,
+     "requisit": "th",
+     "zu": true
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BAKERY: BACK",
+     "von": "S84~back-0.2",
+     "bis": 144.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.8,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck2",
+   "von": "S85-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "mondball",
+     "pos": [
+      0,
+      8,
+      -20
+     ],
+     "groesse": 3.2,
+     "von": "S85~moon-0.1"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "haende_hoch",
+     "von": "S85~moon-0.1",
+     "dauer": 0.8,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S85~moon-0.12",
+     "dauer": 0.55,
+     "pos": [
+      0,
+      8,
+      -19
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       14
+      ],
+      "blick": [
+       0,
+       5.4,
+       -10
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck3",
+   "von": "S86-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "toby": {
+     "pos": [
+      -0.7,
+      0,
+      4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 40
+    },
+    "hund": {
+     "pos": [
+      1.9,
+      0,
+      3.6
+     ],
+     "ausdruck": "freude",
+     "richtung": -90
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hund",
+     "was": "rennen_zu",
+     "von": "S86-0.05",
+     "dauer": 0.7,
+     "ziel": [
+      0.25,
+      0,
+      4
+     ],
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "toby",
+     "was": "jubeln",
+     "von": "S86~dog-0.1",
+     "dauer": 0.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S86~dog",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.4,
+      4.2
+     ],
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       9.6
+      ],
+      "blick": [
+       0,
+       0.95,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueckpip",
+   "von": "S87-0.1",
+   "ort": {
+    "name": "traumdorf"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "kopf_kratzen",
+     "von": "S87-0.05",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOST AGAIN",
+     "von": "S87~pip-0.05",
+     "bis": 147.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "junge",
+   "von": "S88-0.1",
+   "ort": {
+    "name": "letzter_huegel",
+    "dorf": true
+   },
+   "licht": "neongold",
+   "figuren": {
+    "toby": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "toby",
+     "was": "winken",
+     "von": "S88~waved-0.6",
+     "dauer": 1.8,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S88-0.03",
+     "dauer": 2.4,
+     "pos": [
+      0,
+      2,
+      3
+     ],
+     "anzahl": 50,
+     "radius": 2.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.6,
+       15
+      ],
+      "blick": [
+       0.4,
+       2.0,
+       0
+      ],
+      "pos_ende": [
+       0.1,
+       1.6,
+       9
+      ],
+      "blick_ende": [
+       0,
+       1.3,
+       3
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "beste",
+   "von": "S89-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": -10
+    },
+    "enkel": {
+     "pos": [
+      -0.8,
+      0.2,
+      -0.3
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S89-0.05",
+     "dauer": 1.2,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST ENDING?",
+     "von": "S89~best-0.05",
+     "bis": 152.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.15,
+       3.85
+      ],
+      "blick": [
+       -0.25,
+       1.0,
+       -0.7
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "handauf",
+   "von": "S90-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "offene_haende",
+     "von": "S90~opened-0.1",
+     "dauer": 1.2,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       2.05,
+       2.65
+      ],
+      "blick": [
+       0,
+       1.1,
+       -1.2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dawar",
+   "von": "S91-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "erstarren",
+     "von": "S91-0.05",
+     "dauer": 1.2,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S91-0.03",
+     "dauer": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       2.3
+      ],
+      "blick": [
+       0,
+       1.35,
+       -1.2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rote",
+   "von": "S92-0.1",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "glueckskugel",
+     "pos": [
+      0,
+      0.84,
+      -0.55
+     ],
+     "offen": 0,
+     "groesse": 1.25
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S92-0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S92-0.03",
+     "dauer": 1.47,
+     "pos": [
+      0,
+      1.1,
+      -0.5
+     ],
+     "anzahl": 40,
+     "radius": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       3.25
+      ],
+      "blick": [
+       0,
+       0.95,
+       0.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S92.ende+0.6",
+   "ort": {
+    "name": "opazimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      -0.05,
+      -1.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "glueckskugel",
+     "pos": [
+      0,
+      0.84,
+      -0.55
+     ],
+     "offen": 1,
+     "groesse": 1.25
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S92.ende+0.9",
+     "dauer": 1.0,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT WAS REAL?!",
+     "von": "S92.ende+1.1",
+     "bis": "S92.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "manga",
+     "von": "S92.ende+1.1",
+     "dauer": 0.18
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       3.85
+      ],
+      "blick": [
+       0,
+       1.1,
+       -0.3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

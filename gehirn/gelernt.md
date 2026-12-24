@@ -86,3 +86,4 @@ Erfahrungen, Fallen und ihre Lösungen. Neueste unten.
 - 2026-12-24: Bekannte Figuren aus Animes, Filmen und Spielen (auch als Blockfigur oder leicht verändert) bauen wir nicht nach: Umbauen schützt nicht vor Copyright. Stattdessen eigene Figur mit gleichem Witz.
 - 2026-12-24: Meme-Battles: eigene Quatsch-Kämpfer mit eigenem Namens-Sound bei jeder Namensnennung; keine Original-Tonspuren.
 - 2026-12-24: Sieben Referenz-Videos ausgewertet: Regel mit Zahl in Satz 1, Held bekommt das Schlechteste, eine sichtbare Zahl durch den Film, Schwäche ist der Schlüssel, stärkster Zug kostet etwas, nach dem Sieg noch eine Wendung (Regeln in studio/FORMAT.md)
+- 2026-12-24: Jede neue Geschichte braucht am Schluss eine richtig unerwartete Wendung, die alles umdreht (Regeln: FORMAT.md, Der Schluss-Twist)

@@ -489,3 +489,13 @@ Gelernt wird nur der Bauplan. Figuren, Welten, Namen, Sätze, Klänge und Musik 
 9. **Nach dem Sieg wird es noch einmal groß:** Etwas Neues verbeugt sich, lacht unter dem Bett oder kennt den Namen des Helden.
 10. **Letzter Satz** = Treue („Immer an deiner Seite“) oder neue Tür („Kein Limit“). Er greift den Anfang wieder auf, damit der Film von vorn beginnen kann.
 11. **Mehrteiler:** Schnitt mitten vor dem nächsten, stärkeren Gegner – nicht nach dem Kampf.
+
+## Der Schluss-Twist (Wunsch des Besitzers, 24.12.2026) – Pflicht für jede neue Geschichte
+„Mache Storys, bei denen man am Schluss einen richtig, richtig unerwarteten Plot-Twist hat.“
+1. **Der Schluss zuerst:** Erst die Wendung erfinden, dann die Geschichte rückwärts darauf bauen.
+2. **Sie dreht alles um:** Danach bedeutet die ganze Geschichte etwas anderes (wer erzählt, wer der Böse ist, wo oder wann wir sind) –
+   nicht nur „noch ein Monster kommt“.
+3. **Drei faire Hinweise**, gut sichtbar, aber lustig oder nebenbei erzählt, damit niemand sie verdächtig findet.
+4. **Falsche Fährte:** Bis kurz vor Schluss glaubt der Zuschauer fest an eine andere Erklärung.
+5. **Zeitpunkt:** Haupt-Wendung in den letzten 20–30 Sekunden, dann als letztes Bild noch ein zweiter, kleiner Schlag (ein Satz, ein Gegenstand).
+6. **Probe vor dem Vertonen:** Kann man den Schluss nach der Hälfte erraten? Dann neu erfinden. Will man sofort nochmal von vorne schauen? Dann ist er gut.
