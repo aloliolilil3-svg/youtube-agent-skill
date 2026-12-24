@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 66 · Requisit: 291 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 134 · Motiv: 25 · Körper: 66 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 70 · Übergang: 5
+Stand: Ort: 67 · Requisit: 295 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 134 · Motiv: 25 · Körper: 68 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 70 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1247,6 +1247,36 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `inside_fridge`
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | ins Fach |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_mikrowelle_innen`
+
+Im Inneren der Mikrowelle (Ding-Welt): helle runde Wände, rechts die Lampe hinter einem Lochgitter, unten ein großer Glas-Drehteller. „an“ = warmes Licht und der Teller dreht sich.
+
+Art: **innen** · Standardlicht: `lebens_studio` · Aliase: `inside_microwave`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `an` | true/false | `true` | läuft (warmes Licht, Teller dreht) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-0.8,0.12,0.6]` | 10° | stehen | – | links |
+| `mitte` | `[0,0.12,0.4]` | 0° | stehen | – | Mitte des Drehtellers |
+| `rechts` | `[0.8,0.12,0.6]` | -10° | stehen | – | rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von der Tür hinein |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3967,6 +3997,15 @@ Riesige runde Trickfilm-Hand des Zuschauers mit Ärmel. „flach“ = Handfläch
 | `roll` | Zahl (≥ -180, ≤ 180) | `0` | zur Seite rollen (Grad) |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = offen, 1 = Finger zu |
 
+### `lebens_haube`
+
+Durchsichtige Mikrowellen-Haube mit Griff und Lüftungsschlitzen (Radius 1.5, Höhe 1.9 m; Ursprung = Rand unten). oeffnen = sie kippt schräg, ein Spalt für den Dampf bleibt offen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `microwave_cover`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 zu, 1 schräg mit Spalt |
+| `farbe` | Farbe | `#ff7f6a` | Rand und Griff |
+
 ### `lebens_kabel`
 
 Ladestecker (Ursprung = Spitze, zeigt nach +Y) mit Kabel, das nach unten weghängt und leicht schwingt; „funken“ = kleine gelbe Funken an der Spitze. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `charging_cable`
@@ -4037,6 +4076,14 @@ Riesiger Klodeckel zum Ort lebens_bad (mit deckel: false; hinstellen auf [0, 2.7
 | `farbe` | Farbe | `#ffffff` | Deckel |
 | `offen` | Zahl (≥ 0, ≤ 1) | `1` | 1 offen, 0 zu |
 
+### `lebens_kochloeffel`
+
+Riesiger Holz-Kochlöffel (2.6 m, Löffel unten; Ursprung = Löffelspitze). oeffnen = er rührt im Kreis. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `wooden_spoon`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | rührt |
+
 ### `lebens_kreuz`
 
 Der allererste Knoten beim Schuhebinden, riesig und zweifarbig (Ansicht von +Z, Ursprung = Kreuzung): linker Senkel rot, rechter blau. „oben“ links = links über rechts, rechts = rechts über links. „oeffnen“: 0 = Senkel hängen auseinander, 0.7 = gekreuzt, 1 = festgezogen. · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `first_cross`
@@ -4050,6 +4097,14 @@ Der allererste Knoten beim Schuhebinden, riesig und zweifarbig (Ansicht von +Z, 
 | `tafelfarbe` | Farbe | `#f6e7cf` | Zunge |
 | `schuh` | Farbe | `#e0403a` | Schuhrand |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_lasagne`
+
+Tiefgekühlte Lasagne in der Auflaufform (2.6 m breit, Oberkante 0.92 m): Schichten, Käse, dicker Frost und Schnee, Eiszapfen am Rand. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `frozen_lasagna`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `frost` | Zahl (≥ 0, ≤ 1) | `1` | Schnee und Eis |
 
 ### `lebens_leuchte`
 
@@ -4068,6 +4123,15 @@ Lupe (Ursprung = Griffmitte, Glas oben). · Größe ≈ 0.9 m · Halten: mit ein
 |---|---|---|---|
 | `farbe` | Farbe | `#2b2f3a` | Griff |
 | `kipp` | Zahl (≥ -180, ≤ 180) | `0` | zur Seite kippen (Grad) |
+
+### `lebens_nudelberg`
+
+Riesiger Nudelberg im Schnitt (3.6 m breit): vorn eine Höhle, innen eiskaltes blaues Schlafzimmer mit Bett (Franks Zimmer). oeffnen = der Rand glüht rot auf (Hitze von außen), innen bleibt es blau. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `pasta_cave`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 kalt, 1 Rand glüht |
+| `bett` | true/false | `true` | Bett und Teppich |
 
 ### `lebens_obstschale`
 
@@ -8592,6 +8656,26 @@ Spiegelei mit Gesicht im Dotter, steht aufrecht; „kufen“ = Schlittschuhe. Zu
 | `kufen` | true/false | `false` | Schlittschuhe |
 | `farbe` | Farbe | `#ffc62e` | Dotter |
 
+### Körper `ding_eiskern`
+
+Frank, der kalte Fleck: frecher kleiner Eiswürfel mit Schlafmütze, Schneehaube und Eiszapfen. „muetze“ = Schlafmütze. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#8fd4ff` | Eis |
+| `muetze` | true/false | `true` | Schlafmütze |
+| `mfarbe` | Farbe | `#5b6fe0` | Farbe der Mütze |
+
 ### Körper `ding_flasche`
 
 Flasche mit Gesicht: „form“ ketchup (rot, weiße Kappe), gel (durchsichtige Handgel-Flasche mit Pumpe), spray (Sprühkopf). „text“ = Etikett unter dem Gesicht. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -8817,6 +8901,29 @@ Milchtüte mit Giebel, Aufdruck MILK und Gesicht; „schwitzt“ = Schweißperle
 | `farbe` | Farbe | `#ffffff` | Karton |
 | `akzent` | Farbe | `#2f7fe0` | Band und Giebel |
 | `schwitzt` | true/false | `false` | Schweißperlen |
+
+### Körper `ding_nudeln`
+
+Spaghetti-Rest auf dem Teller mit Gesicht. „ring“ = als Ring mit Loch in der Mitte, sonst hoher Berg mit Fleischbällchen. „glut“ = Ränder glühen heiß, „hart“ = Ränder braun und vertrocknet, „kalt“ = bläulich ausgekühlt. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#f3c95a` | Nudeln |
+| `sosse` | Farbe | `#d8401f` | Soße |
+| `ring` | true/false | `false` | Ring mit Loch |
+| `glut` | Zahl (≥ 0, ≤ 1) | `0` | heiß |
+| `hart` | Zahl (≥ 0, ≤ 1) | `0` | vertrocknet |
+| `kalt` | Zahl (≥ 0, ≤ 1) | `0` | ausgekühlt |
 
 ### Körper `ding_pfanne`
 
