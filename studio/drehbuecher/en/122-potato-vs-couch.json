@@ -149,7 +149,7 @@
      "stil": "label",
      "text": "Zzz…",
      "von": "S01~couch-0.1",
-     "bis": 2.67,
+     "bis": 2.49,
      "bild_y": 0.12,
      "breite": 0.7,
      "farbe": "#7ce3e8"
@@ -208,7 +208,7 @@
      "stil": "label",
      "text": "REFEREE",
      "von": "S02-0.03",
-     "bis": 4.12,
+     "bis": 3.69,
      "bild_y": 0.12,
      "breite": 0.7,
      "farbe": "#ffd34d"
@@ -312,7 +312,7 @@
     {
      "typ": "konfetti",
      "von": "S04-0.05",
-     "dauer": 2.2,
+     "dauer": 2.18,
      "pos": [
       0,
       7,
@@ -395,7 +395,7 @@
      "typ": "oeffnen",
      "requisit": "kr",
      "von": "S04~crown-0.2",
-     "dauer": 0.63,
+     "dauer": 0.7,
      "weit": 1,
      "federn": false
     },
@@ -488,7 +488,7 @@
      "stil": "label",
      "text": "REMEMBER THIS.",
      "von": "S05~missing-0.1",
-     "bis": 10.87,
+     "bis": 10.26,
      "bild_y": 0.12,
      "breite": 0.85,
      "farbe": "#ffd34d"
@@ -561,7 +561,7 @@
     {
      "typ": "oeffnen",
      "von": "S06~ding+0.1",
-     "dauer": 0.33,
+     "dauer": 0.35,
      "requisit": "ge",
      "zu": true
     },
@@ -570,7 +570,7 @@
      "stil": "label",
      "text": "DING: 404",
      "von": "S06~ding+0.1",
-     "bis": 12.62,
+     "bis": 11.88,
      "bild_y": 0.12,
      "breite": 0.7,
      "farbe": "#ff5a4a"
@@ -754,7 +754,7 @@
     {
      "typ": "anime_risse",
      "von": "S09~one",
-     "dauer": 0.43,
+     "dauer": 0.54,
      "pos": [
       0,
       0.05,
@@ -766,7 +766,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S09~one",
-     "dauer": 0.43,
+     "dauer": 0.54,
      "pos": [
       0,
       0.2,
@@ -822,13 +822,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "DON CRISPO",
+     "stil": "system",
+     "text": "DON CRISPO|LEVEL 88",
      "von": "S10-0.03",
-     "bis": 16.62,
-     "bild_y": 0.12,
-     "breite": 0.88,
-     "farbe": "#ffd34d"
+     "bis": 16.39,
+     "text2": "CONTESTANT 1",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -886,7 +887,7 @@
      "stil": "label",
      "text": "100% CARBS",
      "von": "S11~potato-0.1",
-     "bis": 18.07,
+     "bis": 18.26,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#ffa94a"
@@ -956,7 +957,7 @@
      "stil": "label",
      "text": "VOCABULARY: 2",
      "von": "S12~two-0.2",
-     "bis": 19.82,
+     "bis": 20.06,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -1032,14 +1033,14 @@
      "typ": "oeffnen",
      "requisit": "ps",
      "von": "S13~papas",
-     "dauer": 0.73,
+     "dauer": 1.27,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "anime_druckwelle",
      "von": "S13~papas",
-     "dauer": 0.73,
+     "dauer": 1.0,
      "pos": [
       0,
       1,
@@ -1052,7 +1053,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S13~papas",
-     "dauer": 0.73
+     "dauer": 1.0
     }
    ],
    "einstellungen": [
@@ -1111,13 +1112,14 @@
     },
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "HUSS",
+     "stil": "system",
+     "text": "HUSS|LEVEL 90",
      "von": "S14~huss-0.1",
-     "bis": 22.42,
-     "bild_y": 0.12,
-     "breite": 0.5,
-     "farbe": "#7ce3e8"
+     "bis": 23.41,
+     "text2": "CONTESTANT 2",
+     "balkenfarbe": "#5ab4ff",
+     "bild_y": 0.13,
+     "breite": 0.82
     },
     {
      "typ": "anime_tempolinien",
@@ -1172,7 +1174,7 @@
      "stil": "label",
      "text": "???",
      "von": "S15~what-0.1",
-     "bis": 24.17,
+     "bis": 25.4,
      "bild_y": 0.12,
      "breite": 0.6,
      "farbe": "#ffd34d"
@@ -1235,7 +1237,7 @@
      "typ": "bewegen",
      "requisit": "hu",
      "von": "S16-0.05",
-     "dauer": 1.38,
+     "dauer": 1.55,
      "nach": [
       3.4,
       0,
@@ -1246,14 +1248,14 @@
     {
      "typ": "anime_tempolinien",
      "von": "S16-0.03",
-     "dauer": 1.36
+     "dauer": 1.5
     },
     {
      "typ": "meme",
      "stil": "label",
      "text": "NEVER STOPS",
      "von": "S16~never-0.1",
-     "bis": 25.62,
+     "bis": 27.01,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#ffa94a"
@@ -1313,7 +1315,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S17-0.03",
-     "dauer": 0.46
+     "dauer": 0.5
     }
    ],
    "einstellungen": [
@@ -1370,7 +1372,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S18-0.03",
-     "dauer": 0.46
+     "dauer": 0.5
     }
    ],
    "einstellungen": [
@@ -1427,7 +1429,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S19-0.03",
-     "dauer": 0.46
+     "dauer": 0.5
     }
    ],
    "einstellungen": [
@@ -1486,13 +1488,14 @@
     },
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "GUS",
+     "stil": "system",
+     "text": "GUS|LEVEL Zzz",
      "von": "S20~gus-0.1",
-     "bis": 29.02,
-     "bild_y": 0.12,
-     "breite": 0.45,
-     "farbe": "#ffd34d"
+     "bis": 30.84,
+     "text2": "CONTESTANT 3",
+     "balkenfarbe": "#8a7cff",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -1551,7 +1554,7 @@
      "stil": "label",
      "text": "STATUS: NAP",
      "von": "S21~couch-0.1",
-     "bis": 30.47,
+     "bis": 32.34,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#7ce3e8"
@@ -1717,7 +1720,7 @@
      "stil": "label",
      "text": "FIGHT!",
      "von": "S24-0.02",
-     "bis": 32.12,
+     "bis": 34.2,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#ff5a4a"
@@ -1725,7 +1728,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S24",
-     "dauer": 0.43
+     "dauer": 0.6
     }
    ],
    "einstellungen": [
@@ -1802,7 +1805,7 @@
     {
      "typ": "oeffnen",
      "requisit": "ps",
-     "von": "S25~thousand-0.2",
+     "von": "S25-0.1",
      "dauer": 1.6,
      "weit": 1,
      "federn": false
@@ -1815,7 +1818,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S25~couch-0.1",
-     "dauer": 0.53,
+     "dauer": 0.69,
      "pos": [
       0,
       0.4,
@@ -1904,7 +1907,7 @@
      "typ": "oeffnen",
      "requisit": "zb",
      "von": "S26~wall-0.1",
-     "dauer": 1.13,
+     "dauer": 0.9,
      "weit": 1,
      "federn": false
     },
@@ -1996,7 +1999,7 @@
      "typ": "oeffnen",
      "requisit": "zb",
      "von": "S27~tower-0.1",
-     "dauer": 1.13,
+     "dauer": 1.14,
      "weit": 1,
      "federn": false
     },
@@ -2064,7 +2067,7 @@
     {
      "typ": "staubwolke",
      "von": "S28-0.05",
-     "dauer": 0.78,
+     "dauer": 0.92,
      "pos": [
       0,
       0.2,
@@ -2119,7 +2122,7 @@
      "stil": "label",
      "text": "DAMAGE: 0",
      "von": "S29~wake-0.2",
-     "bis": 40.27,
+     "bis": 41.47,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#7ce38b"
@@ -2199,7 +2202,7 @@
     {
      "typ": "oeffnen",
      "von": "S30.ende-0.2",
-     "dauer": 0.3,
+     "dauer": 0.26,
      "requisit": "gu",
      "zu": true
     },
@@ -2208,7 +2211,7 @@
      "stil": "label",
      "text": "GULP",
      "von": "S30~cushions-0.1",
-     "bis": 42.62,
+     "bis": 44.11,
      "bild_y": 0.12,
      "breite": 0.5,
      "farbe": "#ffd34d"
@@ -2326,7 +2329,7 @@
      "stil": "label",
      "text": "REMEMBER THIS TOO.",
      "von": "S32-0.03",
-     "bis": 45.22,
+     "bis": 47.02,
      "bild_y": 0.12,
      "breite": 0.92,
      "farbe": "#ffd34d"
@@ -2379,14 +2382,14 @@
      "typ": "oeffnen",
      "requisit": "hu",
      "von": "S33~breathes-0.1",
-     "dauer": 0.83,
+     "dauer": 0.9,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "anime_tempolinien",
      "von": "S33~breathes",
-     "dauer": 0.73
+     "dauer": 0.8
     }
    ],
    "einstellungen": [
@@ -2442,7 +2445,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S34~out",
-     "dauer": 0.43,
+     "dauer": 0.65,
      "pos": [
       0,
       1,
@@ -2455,7 +2458,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S34~out",
-     "dauer": 0.43
+     "dauer": 0.6
     }
    ],
    "einstellungen": [
@@ -2525,7 +2528,7 @@
      "stil": "label",
      "text": "A TORNADO!",
      "von": "S35~tornado-0.05",
-     "bis": 48.37,
+     "bis": 50.93,
      "bild_y": 0.12,
      "breite": 0.85,
      "farbe": "#7ce3e8"
@@ -2675,7 +2678,7 @@
     {
      "typ": "anime_risse",
      "von": "S37~lands",
-     "dauer": 0.73,
+     "dauer": 0.55,
      "pos": [
       0,
       0.05,
@@ -2687,7 +2690,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S37~lands",
-     "dauer": 0.73,
+     "dauer": 0.55,
      "pos": [
       0,
       0.2,
@@ -2746,7 +2749,7 @@
      "stil": "label",
      "text": "SALTY",
      "von": "S37~mad-0.1",
-     "bis": 53.67,
+     "bis": 55.95,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#ff5a4a"
@@ -2807,7 +2810,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S38~papas",
-     "dauer": 0.43,
+     "dauer": 0.77,
      "pos": [
       0,
       1,
@@ -2873,7 +2876,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S39~fritas",
-     "dauer": 0.43,
+     "dauer": 0.82,
      "pos": [
       0,
       1,
@@ -2934,14 +2937,14 @@
      "typ": "oeffnen",
      "requisit": "ko",
      "von": "S40-0.05",
-     "dauer": 0.78,
+     "dauer": 0.8,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "anime_risse",
      "von": "S40~grows",
-     "dauer": 0.43,
+     "dauer": 0.72,
      "pos": [
       0,
       0.05,
@@ -3012,14 +3015,14 @@
      "typ": "oeffnen",
      "requisit": "ko",
      "von": "S41-0.05",
-     "dauer": 0.78,
+     "dauer": 0.8,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "anime_risse",
      "von": "S41~grows",
-     "dauer": 0.43,
+     "dauer": 0.7,
      "pos": [
       0,
       0.05,
@@ -3107,13 +3110,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
+     "stil": "system",
      "text": "KING SIZE",
      "von": "S42~bigger-0.1",
-     "bis": 59.12,
-     "bild_y": 0.12,
-     "breite": 0.8,
-     "farbe": "#ffd34d"
+     "bis": 62.08,
+     "text2": "DON CRISPO LEVELED UP",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -3320,7 +3324,7 @@
      "typ": "oeffnen",
      "requisit": "zb",
      "von": "S44~bakery-0.1",
-     "dauer": 0.28,
+     "dauer": 0.49,
      "weit": 1,
      "federn": false
     },
@@ -3332,7 +3336,7 @@
     {
      "typ": "anime_aufprall",
      "von": "S44~bakery-0.1",
-     "dauer": 0.28,
+     "dauer": 0.49,
      "pos": [
       0,
       1.4,
@@ -3344,7 +3348,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S44~bakery-0.1",
-     "dauer": 0.28
+     "dauer": 0.49
     }
    ],
    "einstellungen": [
@@ -3420,7 +3424,7 @@
      "typ": "oeffnen",
      "requisit": "zb",
      "von": "S44~fence-0.05",
-     "dauer": 0.58,
+     "dauer": 0.53,
      "weit": 1,
      "federn": false
     },
@@ -3432,7 +3436,7 @@
     {
      "typ": "anime_aufprall",
      "von": "S44~fence-0.05",
-     "dauer": 0.58,
+     "dauer": 0.53,
      "pos": [
       0,
       1.4,
@@ -3444,7 +3448,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S44~fence-0.05",
-     "dauer": 0.58
+     "dauer": 0.53
     }
    ],
    "einstellungen": [
@@ -3520,7 +3524,7 @@
      "typ": "oeffnen",
      "requisit": "zb",
      "von": "S44~cake-0.15",
-     "dauer": 0.58,
+     "dauer": 0.7,
      "weit": 1,
      "federn": false
     },
@@ -3532,7 +3536,7 @@
     {
      "typ": "anime_aufprall",
      "von": "S44~cake-0.15",
-     "dauer": 0.58,
+     "dauer": 0.6,
      "pos": [
       0,
       1.4,
@@ -3544,7 +3548,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S44~cake-0.15",
-     "dauer": 0.58
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -3651,7 +3655,7 @@
      "typ": "bewegen",
      "requisit": "hu",
      "von": "S45~runs-0.12",
-     "dauer": 0.85,
+     "dauer": 0.99,
      "nach": [
       3.2,
       0,
@@ -3662,7 +3666,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S45~runs",
-     "dauer": 0.73
+     "dauer": 0.87
     }
    ],
    "einstellungen": [
@@ -3784,7 +3788,7 @@
      "stil": "label",
      "text": "WRONG WAY?",
      "von": "S47~king-0.2",
-     "bis": 70.27,
+     "bis": 73.36,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#ffa94a"
@@ -3935,7 +3939,7 @@
      "typ": "bewegen",
      "requisit": "hu",
      "von": "S50-0.05",
-     "dauer": 1.38,
+     "dauer": 1.29,
      "nach": [
       0,
       0,
@@ -3946,14 +3950,14 @@
     {
      "typ": "anime_tempolinien",
      "von": "S50~running-0.1",
-     "dauer": 0.83
+     "dauer": 0.93
     },
     {
      "typ": "meme",
      "stil": "label",
      "text": "RUN.",
      "von": "S50~running-0.1",
-     "bis": 74.62,
+     "bis": 77.66,
      "bild_y": 0.12,
      "breite": 0.7,
      "farbe": "#ff5a4a"
@@ -4133,7 +4137,7 @@
     {
      "typ": "oeffnen",
      "von": "S53~stopped-0.2",
-     "dauer": 0.63,
+     "dauer": 0.8,
      "requisit": "wi",
      "zu": true
     }
@@ -4191,7 +4195,7 @@
      "stil": "label",
      "text": "VOLUME: 0",
      "von": "S54~quiet-0.2",
-     "bis": 80.12,
+     "bis": 83.18,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#ffffff"
@@ -4274,7 +4278,7 @@
     {
      "typ": "staubwolke",
      "von": "S55~huge",
-     "dauer": 1.03,
+     "dauer": 1.2,
      "pos": [
       0,
       0.2,
@@ -4334,13 +4338,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "THE MUTE",
+     "stil": "system",
+     "text": "THE MUTE|LEVEL ???",
      "von": "S56-0.03",
-     "bis": 83.62,
-     "bild_y": 0.12,
-     "breite": 0.85,
-     "farbe": "#ffffff"
+     "bis": 86.89,
+     "text2": "FINAL BOSS",
+     "balkenfarbe": "#ff3a5c",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -4400,7 +4405,7 @@
     {
      "typ": "oeffnen",
      "von": "S57~eats-0.05",
-     "dauer": 0.78,
+     "dauer": 0.9,
      "requisit": "ge",
      "zu": true
     },
@@ -4408,7 +4413,7 @@
      "typ": "bewegen",
      "requisit": "ge",
      "von": "S57~eats-0.05",
-     "dauer": 0.78,
+     "dauer": 0.9,
      "nach": [
       2.4,
       5,
@@ -4518,7 +4523,7 @@
      "stil": "label",
      "text": "…",
      "von": "S59~came",
-     "bis": 87.97,
+     "bis": 91.31,
      "bild_y": 0.12,
      "breite": 0.3,
      "farbe": "#ffffff"
@@ -4580,7 +4585,7 @@
      "stil": "label",
      "text": "VOCABULARY: 0",
      "von": "S60~gone-0.25",
-     "bis": 89.72,
+     "bis": 92.89,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -4779,7 +4784,7 @@
      "stil": "label",
      "text": "SMALL FRIES",
      "von": "S62~potato-0.2",
-     "bis": 94.12,
+     "bis": 97.88,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#ffa94a"
@@ -5039,7 +5044,7 @@
      "stil": "label",
      "text": "Zzz…",
      "von": "S65~snored-0.05",
-     "bis": 100.57,
+     "bis": 104.0,
      "bild_y": 0.12,
      "breite": 0.75,
      "farbe": "#7ce3e8"
@@ -5090,7 +5095,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S66-0.03",
-     "dauer": 0.46,
+     "dauer": 0.69,
      "pos": [
       0,
       1,
@@ -5184,7 +5189,7 @@
      "stil": "label",
      "text": "SNORE: UNLIMITED",
      "von": "S67~and-0.05",
-     "bis": 102.87,
+     "bis": 106.79,
      "bild_y": 0.12,
      "breite": 0.92,
      "farbe": "#ffd34d"
@@ -5354,7 +5359,7 @@
      "stil": "label",
      "text": "OH. OHHH.",
      "von": "S69~got-0.1",
-     "bis": 108.17,
+     "bis": 111.51,
      "bild_y": 0.12,
      "breite": 0.75,
      "farbe": "#ffd34d"
@@ -5437,7 +5442,7 @@
     {
      "typ": "goldstaub",
      "von": "S70~inside",
-     "dauer": 1.03,
+     "dauer": 1.17,
      "pos": [
       0,
       1.8,
@@ -5506,7 +5511,7 @@
      "typ": "oeffnen",
      "requisit": "ps",
      "von": "S71-0.05",
-     "dauer": 0.48,
+     "dauer": 0.6,
      "weit": 0.8,
      "federn": false
     }
@@ -5646,7 +5651,7 @@
      "stil": "zaehler",
      "text": "COINS",
      "von": "S73-0.03",
-     "bis": 112.47,
+     "bis": 116.76,
      "start": 0,
      "ende": 999,
      "zaehlzeit": 0.4,
@@ -5724,7 +5729,7 @@
      "stil": "label",
      "text": "SOUNDS: ALL OF THEM",
      "von": "S74~every-0.05",
-     "bis": 114.82,
+     "bis": 119.46,
      "bild_y": 0.12,
      "breite": 0.94,
      "farbe": "#ffd34d"
@@ -5781,7 +5786,7 @@
     {
      "typ": "anime_aura",
      "von": "S75~bravest-0.2",
-     "dauer": 0.58,
+     "dauer": 0.57,
      "an": "nia.brust",
      "farbe": "#ffd34d"
     }
@@ -5964,7 +5969,7 @@
      "stil": "label",
      "text": "STICKY",
      "von": "S77-0.03",
-     "bis": 120.97,
+     "bis": 124.74,
      "bild_y": 0.12,
      "breite": 0.75,
      "farbe": "#7ce38b"
@@ -6042,7 +6047,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S78~pulled-0.1",
-     "dauer": 0.53
+     "dauer": 0.7
     },
     {
      "typ": "bewegen",
@@ -6144,7 +6149,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S79~thunderstorm",
-     "dauer": 0.43,
+     "dauer": 0.93,
      "pos": [
       0,
       1,
@@ -6241,7 +6246,7 @@
      "typ": "oeffnen",
      "requisit": "ge",
      "von": "S80-0.1",
-     "dauer": 1.13,
+     "dauer": 1.2,
      "weit": 1,
      "federn": false
     },
@@ -6249,7 +6254,7 @@
      "typ": "oeffnen",
      "requisit": "g2",
      "von": "S80-0.05",
-     "dauer": 1.08,
+     "dauer": 1.3,
      "weit": 1,
      "federn": false
     }
@@ -6344,14 +6349,14 @@
      "typ": "oeffnen",
      "requisit": "ge",
      "von": "S81~biggest-0.05",
-     "dauer": 0.78,
+     "dauer": 1.13,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "anime_druckwelle",
      "von": "S81~sneeze",
-     "dauer": 0.43,
+     "dauer": 0.81,
      "pos": [
       0,
       1,
@@ -6364,14 +6369,14 @@
     {
      "typ": "anime_tempolinien",
      "von": "S81~sneeze",
-     "dauer": 0.43
+     "dauer": 0.7
     },
     {
      "typ": "meme",
      "stil": "label",
      "text": "BLESS YOU",
      "von": "S81~sneeze",
-     "bis": 125.87,
+     "bis": 130.91,
      "bild_y": 0.12,
      "breite": 0.75,
      "farbe": "#7ce38b"
@@ -6454,7 +6459,7 @@
      "stil": "label",
      "text": "DING: FOUND",
      "von": "S82~ding-0.05",
-     "bis": 126.72,
+     "bis": 131.74,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#7ce38b"
@@ -6555,7 +6560,7 @@
     {
      "typ": "goldstaub",
      "von": "S83~little-0.1",
-     "dauer": 0.83,
+     "dauer": 1.0,
      "pos": [
       0.42,
       0.8,
@@ -6620,7 +6625,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S84~papas",
-     "dauer": 0.73,
+     "dauer": 1.0,
      "pos": [
       0,
       1,
@@ -6633,14 +6638,14 @@
     {
      "typ": "anime_tempolinien",
      "von": "S84~papas",
-     "dauer": 0.73
+     "dauer": 1.0
     },
     {
      "typ": "meme",
      "stil": "label",
      "text": "PAPAS FRITAS!",
      "von": "S84~papas-0.03",
-     "bis": 129.32,
+     "bis": 135.26,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#ffd34d"
@@ -6713,7 +6718,7 @@
     {
      "typ": "anime_risse",
      "von": "S85~king",
-     "dauer": 1.03,
+     "dauer": 0.98,
      "pos": [
       0,
       0.05,
@@ -6776,7 +6781,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S86~blows",
-     "dauer": 0.68,
+     "dauer": 0.82,
      "pos": [
       0,
       1,
@@ -6789,7 +6794,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S86~blows",
-     "dauer": 0.68
+     "dauer": 0.8
     }
    ],
    "einstellungen": [
@@ -6857,7 +6862,7 @@
      "typ": "oeffnen",
      "requisit": "ps",
      "von": "S86~fries-0.18",
-     "dauer": 1.51,
+     "dauer": 1.87,
      "weit": 1,
      "federn": false
     },
@@ -6871,7 +6876,7 @@
      "stil": "label",
      "text": "EXTRA HOT",
      "von": "S86~comets-0.2",
-     "bis": 133.42,
+     "bis": 139.55,
      "bild_y": 0.12,
      "breite": 0.92,
      "farbe": "#ffa94a"
@@ -6931,7 +6936,7 @@
     {
      "typ": "anime_risse",
      "von": "S87~stands",
-     "dauer": 0.73,
+     "dauer": 0.74,
      "pos": [
       0,
       0.05,
@@ -7049,14 +7054,14 @@
      "typ": "oeffnen",
      "requisit": "gu",
      "von": "S89~unfolds-0.2",
-     "dauer": 0.63,
+     "dauer": 0.9,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "anime_tempolinien",
      "von": "S89~unfolds",
-     "dauer": 0.43
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -7117,7 +7122,7 @@
      "stil": "label",
      "text": "SOFA BED MODE: ON",
      "von": "S90-0.03",
-     "bis": 138.32,
+     "bis": 144.97,
      "bild_y": 0.12,
      "breite": 0.94,
      "farbe": "#ffd34d"
@@ -7125,7 +7130,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S90~sofa",
-     "dauer": 0.73,
+     "dauer": 0.87,
      "pos": [
       0,
       0.4,
@@ -7308,7 +7313,7 @@
      "typ": "oeffnen",
      "requisit": "ps",
      "von": "S92-0.1",
-     "dauer": 0.53,
+     "dauer": 0.56,
      "weit": 1,
      "federn": false
     },
@@ -7320,7 +7325,7 @@
     {
      "typ": "anime_aufprall",
      "von": "S92+0.05",
-     "dauer": 0.38,
+     "dauer": 0.41,
      "pos": [
       0,
       6,
@@ -7332,7 +7337,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S92+0.05",
-     "dauer": 0.38,
+     "dauer": 0.41,
      "pos": [
       0,
       1,
@@ -7346,7 +7351,7 @@
      "typ": "bewegen",
      "requisit": "mu",
      "von": "S92+0.08",
-     "dauer": 0.35,
+     "dauer": 0.38,
      "nach": [
       0,
       0.6,
@@ -7359,7 +7364,7 @@
      "stil": "label",
      "text": "BOOM",
      "von": "S92-0.02",
-     "bis": 140.62,
+     "bis": 147.11,
      "bild_y": 0.12,
      "breite": 0.7,
      "farbe": "#ff5a4a"
@@ -7441,7 +7446,7 @@
     {
      "typ": "anime_risse",
      "von": "S93~fell+0.05",
-     "dauer": 0.83,
+     "dauer": 0.53,
      "pos": [
       0,
       0.05,
@@ -7453,7 +7458,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S93~fell+0.05",
-     "dauer": 0.83,
+     "dauer": 0.53,
      "pos": [
       0,
       0.2,
@@ -7569,7 +7574,7 @@
     {
      "typ": "goldstaub",
      "von": "S94~button-0.2",
-     "dauer": 0.63,
+     "dauer": 0.85,
      "pos": [
       0,
       3.6,
@@ -7732,7 +7737,7 @@
     {
      "typ": "anime_bodenring",
      "von": "S97~pressed",
-     "dauer": 0.73,
+     "dauer": 0.49,
      "pos": [
       0,
       3.3,
@@ -7747,7 +7752,7 @@
      "stil": "label",
      "text": "CLICK",
      "von": "S97~pressed",
-     "bis": 148.17,
+     "bis": 153.67,
      "bild_y": 0.12,
      "breite": 0.55,
      "farbe": "#7ce38b"
@@ -7914,7 +7919,7 @@
      "stil": "label",
      "text": "hi.",
      "von": "S99-0.02",
-     "bis": 151.97,
+     "bis": 157.8,
      "bild_y": 0.12,
      "breite": 0.5,
      "farbe": "#ffffff"
@@ -8046,7 +8051,7 @@
     {
      "typ": "herzen",
      "von": "S101~one-0.1",
-     "dauer": 1.2,
+     "dauer": 1.01,
      "pos": [
       0,
       12,
@@ -8144,7 +8149,7 @@
      "stil": "label",
      "text": "AND THE WINNER IS…",
      "von": "S102~won-0.1",
-     "bis": 158.42,
+     "bis": 163.36,
      "bild_y": 0.12,
      "breite": 0.94,
      "farbe": "#ffd34d"
@@ -8289,7 +8294,7 @@
     {
      "typ": "bewegen",
      "requisit": "kr",
-     "von": "S104~snore-0.35",
+     "von": "S104-0.1",
      "dauer": 0.35,
      "nach": [
       0,
@@ -8301,7 +8306,7 @@
     {
      "typ": "konfetti",
      "von": "S104~snore",
-     "dauer": 0.43,
+     "dauer": 0.62,
      "pos": [
       0,
       5,
@@ -8311,13 +8316,14 @@
     },
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "WINNER: Zzz",
+     "stil": "system",
+     "text": "GUS|LEVEL Zzz",
      "von": "S104~snore-0.05",
-     "bis": 161.02,
-     "bild_y": 0.12,
-     "breite": 0.8,
-     "farbe": "#ffd34d"
+     "bis": 165.69,
+     "text2": "WINNER",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -8424,7 +8430,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {
     "nia": {
      "pos": [
@@ -8476,7 +8482,7 @@
     "name": "krachplatz",
     "licht": 0.9
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -8536,7 +8542,7 @@
     "name": "krachplatz",
     "licht": 0.9
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {
     "nia": {
      "pos": [
@@ -8595,7 +8601,7 @@
     "name": "krachplatz",
     "licht": 0.9
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -8662,7 +8668,7 @@
      "stil": "label",
      "text": "TOO LATE.",
      "von": "S108.ende+1.0",
-     "bis": 168.63,
+     "bis": 173.08,
      "bild_y": 0.12,
      "breite": 0.75,
      "farbe": "#ffd34d"
@@ -8694,7 +8700,7 @@
     "name": "krachplatz",
     "licht": 0.9
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
