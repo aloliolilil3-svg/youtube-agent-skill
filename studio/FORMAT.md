@@ -146,6 +146,15 @@ Wärme oder ein geheimnisvolles Augenzwinkern.
 
 ## 4. Hook-Formeln für Sekunde 0–2
 
+**Pflicht seit 24.12.2026 (Wunsch des Besitzers): „So spannend wie möglich in den ersten 2 Sekunden, sonst floppt das ganze Video.“** Gilt für jeden neuen Film und jede Reihe:
+
+1. **Satz 1 (höchstens 1,7 s) ist Gefahr, Rätsel oder etwas Unmögliches** – nie Ort, Land, Name oder Erklärung. Statt „In Iceland, never go to bed in old clothes“ → „Look at your shirt. If it is old, this cat will eat you tonight!“. Statt „In Sweden, never climb on a white horse“ → „Five kids came home. Only four are human!“. Das Land kommt erst in Satz 3.
+2. **Bild 0,00 s ist schon der Höhepunkt:** riesiges Gesicht, riesige Gefahr oder etwas, das gerade passiert (Tür fliegt auf, Scheibe splittert). Keine kleinen Figuren in der Ferne, kein langsames Hinfahren.
+3. **Bis 2,0 s mindestens ein harter Bildwechsel oder ein zweiter Schlag** (Blitz, Schreckklang, Zahl, Augen gehen auf).
+4. **Den Zuschauer hineinziehen:** „du“, sein Hemd, sein Zimmer – oder ihn suchen lassen (wer von den fünf ist es?).
+5. **Den Schluss nicht verraten:** Der Anfang stellt die Frage, die Wendung am Ende antwortet anders als gedacht.
+6. **Prüfen vor dem Rechnen:** Bogen bei 0,00 / 0,3 / 0,6 / 0,9 / 1,2 / 1,6 / 2,0 s ansehen. Wer nach diesen Bildern nicht wissen will, wie es weitergeht, baut den Anfang neu.
+
 Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1–1,9 s · 9–10 Silben 1,4–1,9 s ·
 11–12 Silben bis 2,3 s.
 
