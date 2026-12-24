@@ -25,6 +25,7 @@ export const STIMMUNG_STANDARD = {
   belichtung: 1.0, bloom_staerke: 0.38, bloom_radius: 0.55, bloom_schwelle: 0.82,
   lampen: 0, sterne: 0, fenster_himmel: '#fff4d8',
   saettigung: 1.18, waerme: 0.22, kontrast: 1.05, vignette: 0.28,
+  kante_farbe: '#ffffff', kante_staerke: 0, kante2_farbe: '#ffffff', kante2_staerke: 0, // farbige Randlichter von hinten (links / rechts), 0 = aus
 };
 
 const licht = (name, beschreibung, werte, aliase) => registriereLicht({ name, beschreibung, werte, aliase });
@@ -76,7 +77,9 @@ licht('sturm', 'Sturm: grau-dunkler Himmel, flaches Licht, entsättigt.', {
 
 export function stimmungWerte(name) {
   const e = hole('licht', name) || hole('licht', 'goldene_stunde');
-  return { ...STIMMUNG_STANDARD, ...e.werte };
+  // Neon-Look für alle Block-Geschichten: Lichter ohne eigene Randlichter bekommen sanfte rosa/blaue Kanten (Lebenstipps nicht)
+  const kante = e.werte.kante_staerke === undefined && !String(e.name).startsWith('lebens') ? { kante_farbe: '#ff8ecb', kante_staerke: 2.4, kante2_farbe: '#6cb4ff', kante2_staerke: 2.8 } : {};
+  return { ...STIMMUNG_STANDARD, ...kante, ...e.werte };
 }
 export function mischeStimmung(A, B, k) {
   if (k <= 0) return A;
@@ -219,6 +222,7 @@ export class Welt {
     s.add(sonne); s.add(sonne.target);
     this.sonne = sonne;
     this.fuell = new THREE.DirectionalLight(0xffffff, 0.4); s.add(this.fuell); s.add(this.fuell.target);
+    this.kanten = [0, 1].map(() => { const l = new THREE.DirectionalLight(0xffffff, 0); l.visible = false; s.add(l); s.add(l.target); return l; });
 
     const rt = new THREE.WebGLRenderTarget(breite, hoehe, { type: THREE.HalfFloatType, samples: msaa });
     const c = new EffectComposer(r, rt);
@@ -261,6 +265,7 @@ export class Welt {
     this.sonne.color.set(hex(w.sonne_farbe)); this.sonne.intensity = w.sonne_staerke;
     this.hemi.color.set(hex(w.hemi_himmel)); this.hemi.groundColor.set(hex(w.hemi_boden)); this.hemi.intensity = w.hemi_staerke;
     this.fuell.color.set(hex(w.fuell_farbe)); this.fuell.intensity = w.fuell_staerke;
+    this.kanten.forEach((l, i) => { const st = (i ? w.kante2_staerke : w.kante_staerke) || 0; l.visible = st > 0.001; l.intensity = st; l.color.set(hex((i ? w.kante2_farbe : w.kante_farbe) || '#ffffff')); });
     this.szene.fog.color.set(hex(w.nebel_farbe)); this.szene.fog.near = w.nebel_nah; this.szene.fog.far = w.nebel_fern;
     this.renderer.toneMappingExposure = w.belichtung;
     this.bloom.strength = w.bloom_staerke; this.bloom.radius = w.bloom_radius; this.bloom.threshold = w.bloom_schwelle;
@@ -288,6 +293,9 @@ export class Welt {
     this.fuell.position.copy(kamPos).add(new THREE.Vector3(0, 2.5, 0));
     this.fuell.target.position.copy(ziel);
     this.fuell.target.updateMatrixWorld();
+    // Randlichter: immer hinter der Figur, links und rechts aus Sicht der Kamera
+    const v = new THREE.Vector3().subVectors(ziel, kamPos); v.y = 0; if (v.lengthSq() < 1e-6) v.set(0, 0, -1); v.normalize();
+    this.kanten.forEach((l, i) => { const s = i ? 1 : -1; l.position.copy(ziel).addScaledVector(v, 8); l.position.x += -v.z * s * 9; l.position.z += v.x * s * 9; l.position.y += i ? 1.6 : 2.4; l.target.position.copy(ziel); l.target.updateMatrixWorld(); });
   }
 
   setzeOverlay(farbe, staerke) {

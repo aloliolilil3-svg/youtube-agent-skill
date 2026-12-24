@@ -55,10 +55,11 @@
      "pos": [
       0,
       0,
-      6.2
+      6.0
      ],
-     "offen": 0.5,
-     "miene": "mut"
+     "offen": 0.1,
+     "miene": "mut",
+     "groesse": 0.95
     },
     {
      "id": "ma",
@@ -78,7 +79,7 @@
      "requisit": "le",
      "von": 0.02,
      "dauer": 0.3,
-     "weit": 1,
+     "weit": 0.42,
      "federn": false
     },
     {
@@ -116,15 +117,15 @@
      "kamera": {
       "pos": [
        0.25,
-       1.4,
-       10.4
+       1.5,
+       10.6
       ],
       "blick": [
-       0,
-       1.35,
+       0.05,
+       1.45,
        4
       ],
-      "fov": 46,
+      "fov": 48,
       "bewegung": "ranfahren"
      }
     }
@@ -160,7 +161,7 @@
      "von": "S02-0.03",
      "bis": 3.22,
      "bild_y": 0.12,
-     "breite": 0.6,
+     "breite": 0.95,
      "farbe": "#ffd34d"
     }
    ],
@@ -226,7 +227,7 @@
      "von": "S03~referee-0.2",
      "bis": 7.07,
      "bild_y": 0.12,
-     "breite": 0.7,
+     "breite": 0.95,
      "farbe": "#ffd34d"
     }
    ],
@@ -533,13 +534,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "PRIZE: 1 WISH",
+     "stil": "system",
+     "text": "1 WISH",
      "von": "S07~wish-0.3",
      "bis": 12.87,
-     "bild_y": 0.12,
-     "breite": 0.85,
-     "farbe": "#ffd34d"
+     "text2": "THE PRIZE",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -622,13 +624,14 @@
     },
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "KLONK",
+     "stil": "system",
+     "text": "KLONK|LEVEL 40",
      "von": "S08~klonk",
      "bis": 14.62,
-     "bild_y": 0.12,
-     "breite": 0.65,
-     "farbe": "#ffd34d"
+     "text2": "CONTESTANT 1",
+     "balkenfarbe": "#ffb53a",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -733,13 +736,14 @@
     },
     {
      "typ": "meme",
-     "stil": "label",
+     "stil": "system",
      "text": "+10 POWER",
-     "von": "S10~stronger-0.2",
+     "von": "S10~stronger-0.3",
      "bis": 18.42,
-     "bild_y": 0.12,
-     "breite": 0.75,
-     "farbe": "#7ce38b"
+     "text2": "SKILL: SELF BONK",
+     "balkenfarbe": "#7ce38b",
+     "bild_y": 0.13,
+     "breite": 0.82
     },
     {
      "typ": "anime_aufprall",
@@ -867,13 +871,14 @@
     },
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "MAMA MAGMA",
+     "stil": "system",
+     "text": "MAMA MAGMA|LEVEL 75",
      "von": "S12~mama-0.05",
      "bis": 21.02,
-     "bild_y": 0.12,
-     "breite": 0.9,
-     "farbe": "#ffa94a"
+     "text2": "CONTESTANT 2",
+     "balkenfarbe": "#ff6a3a",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -1060,13 +1065,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "LEFTY",
+     "stil": "system",
+     "text": "LEFTY|LEVEL 1",
      "von": "S15~lefty-0.1",
      "bis": 26.57,
-     "bild_y": 0.12,
-     "breite": 0.6,
-     "farbe": "#7ce3e8"
+     "text2": "CONTESTANT 3",
+     "balkenfarbe": "#5ab4ff",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -1193,7 +1199,7 @@
      "von": "S17~feet-0.2",
      "bis": 29.47,
      "bild_y": 0.12,
-     "breite": 0.8,
+     "breite": 0.88,
      "farbe": "#7ce38b"
     }
    ],
@@ -1246,7 +1252,7 @@
      "von": "S18~clapped-0.1",
      "bis": 30.32,
      "bild_y": 0.12,
-     "breite": 0.7,
+     "breite": 0.95,
      "farbe": "#c8ccd6"
     }
    ],
@@ -1357,7 +1363,7 @@
      "von": "S20-0.02",
      "bis": 31.42,
      "bild_y": 0.12,
-     "breite": 0.8,
+     "breite": 0.95,
      "farbe": "#ff5a4a"
     },
     {
@@ -1821,7 +1827,7 @@
      "requisit": "le",
      "von": "S26~wraps-0.15",
      "dauer": 0.35,
-     "weit": 1,
+     "weit": 0.5,
      "federn": false
     },
     {
@@ -1831,7 +1837,7 @@
      "dauer": 0.5,
      "nach": [
       0.95,
-      1.6,
+      1.1,
       1.0
      ],
      "ausrichten": false
@@ -1887,10 +1893,10 @@
      "typ": "sockenheld",
      "pos": [
       1.2,
-      1.7,
+      1.2,
       0.9
      ],
-     "offen": 1,
+     "offen": 0.6,
      "miene": "froh"
     }
    ],
@@ -1914,7 +1920,7 @@
      "von": "S27-0.02",
      "bis": 38.87,
      "bild_y": 0.12,
-     "breite": 0.7,
+     "breite": 0.95,
      "farbe": "#7ce3e8"
     }
    ],
@@ -1982,13 +1988,14 @@
     },
     {
      "typ": "meme",
-     "stil": "label",
+     "stil": "system",
      "text": "+9999 POWER",
      "von": "S28~himself-0.05",
      "bis": 40.02,
-     "bild_y": 0.12,
-     "breite": 0.85,
-     "farbe": "#ff5a4a"
+     "text2": "SKILL: SELF BONK",
+     "balkenfarbe": "#ff4b45",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -2078,7 +2085,7 @@
      "id": "kl",
      "typ": "glockenritter",
      "pos": [
-      -0.6,
+      0.7,
       0,
       0
      ],
@@ -2119,7 +2126,7 @@
      "von": "S30~dong-0.05",
      "bis": 41.72,
      "bild_y": 0.12,
-     "breite": 0.8,
+     "breite": 0.95,
      "farbe": "#ff5a4a"
     }
    ],
@@ -2156,9 +2163,9 @@
      "id": "kl",
      "typ": "glockenritter",
      "pos": [
-      -1.0,
+      0.5,
       0,
-      0
+      -0.4
      ],
      "offen": 0,
      "ko": true
@@ -2167,9 +2174,9 @@
      "id": "le",
      "typ": "sockenheld",
      "pos": [
-      0.9,
+      1.0,
       0,
-      3.4
+      3.6
      ],
      "offen": 0,
      "miene": "froh",
@@ -2179,13 +2186,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "1 DOWN",
+     "stil": "system",
+     "text": "LEVEL 1 → 40",
      "von": "S31-0.03",
      "bis": 42.57,
-     "bild_y": 0.12,
-     "breite": 0.6,
-     "farbe": "#7ce38b"
+     "text2": "LEFTY LEVELED UP",
+     "balkenfarbe": "#5ab4ff",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -2657,7 +2665,7 @@
      "von": "S37-0.03",
      "bis": 50.07,
      "bild_y": 0.12,
-     "breite": 0.8,
+     "breite": 0.95,
      "farbe": "#ff5a4a"
     }
    ],
@@ -2717,7 +2725,7 @@
      "von": "S38~fire-0.1",
      "bis": 51.52,
      "bild_y": 0.12,
-     "breite": 0.75,
+     "breite": 0.95,
      "farbe": "#ffa94a"
     }
    ],
@@ -2865,7 +2873,7 @@
      "von": "S41~wet-0.1",
      "bis": 54.97,
      "bild_y": 0.12,
-     "breite": 0.7,
+     "breite": 0.95,
      "farbe": "#7ce3e8"
     }
    ],
@@ -3119,7 +3127,7 @@
      "von": "S44-0.02",
      "bis": 59.62,
      "bild_y": 0.12,
-     "breite": 0.55,
+     "breite": 0.95,
      "farbe": "#7ce3e8"
     }
    ],
@@ -3173,7 +3181,7 @@
      "von": "S45~hiccuped-0.05",
      "bis": 60.47,
      "bild_y": 0.12,
-     "breite": 0.5,
+     "breite": 0.95,
      "farbe": "#ffd34d"
     }
    ],
@@ -3227,7 +3235,7 @@
      "von": "S46~hiccuped-0.05",
      "bis": 61.62,
      "bild_y": 0.12,
-     "breite": 0.65,
+     "breite": 0.95,
      "farbe": "#ffa94a"
     },
     {
@@ -3294,7 +3302,7 @@
      "von": "S47~out-0.05",
      "bis": 63.37,
      "bild_y": 0.12,
-     "breite": 0.8,
+     "breite": 0.95,
      "farbe": "#ff5a4a"
     }
    ],
@@ -3410,13 +3418,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "2 DOWN",
+     "stil": "system",
+     "text": "LEVEL 40 → 75",
      "von": "S49-0.03",
      "bis": 65.07,
-     "bild_y": 0.12,
-     "breite": 0.6,
-     "farbe": "#7ce38b"
+     "text2": "LEFTY LEVELED UP",
+     "balkenfarbe": "#5ab4ff",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -3585,7 +3594,7 @@
      "von": "S52~feet-0.2",
      "bis": 69.42,
      "bild_y": 0.12,
-     "breite": 0.85,
+     "breite": 0.88,
      "farbe": "#ffd34d"
     }
    ],
@@ -3747,13 +3756,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "MISSING: 1",
+     "stil": "system",
+     "text": "FIND RIGHTY",
      "von": "S55~someone-0.2",
      "bis": 73.47,
-     "bild_y": 0.12,
-     "breite": 0.8,
-     "farbe": "#ff9ac8"
+     "text2": "SECRET QUEST",
+     "balkenfarbe": "#ff9ac8",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -3782,7 +3792,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {
     "nia": {
      "pos": [
@@ -3856,7 +3866,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -3960,7 +3970,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4035,7 +4045,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {
     "nia": {
      "pos": [
@@ -4118,7 +4128,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4135,13 +4145,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "LORD STOMP",
+     "stil": "system",
+     "text": "LORD STOMP|LEVEL 9999",
      "von": "S60-0.03",
      "bis": 78.62,
-     "bild_y": 0.12,
-     "breite": 0.9,
-     "farbe": "#ff5a4a"
+     "text2": "FINAL BOSS",
+     "balkenfarbe": "#ff3a5c",
+     "bild_y": 0.13,
+     "breite": 0.82
     }
    ],
    "einstellungen": [
@@ -4170,7 +4181,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4231,7 +4242,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4295,7 +4306,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4335,7 +4346,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {
     "nia": {
      "pos": [
@@ -4369,7 +4380,7 @@
      "von": "S63-0.03",
      "bis": 85.37,
      "bild_y": 0.12,
-     "breite": 0.7,
+     "breite": 0.95,
      "farbe": "#ffd34d"
     }
    ],
@@ -4399,7 +4410,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4448,7 +4459,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4513,7 +4524,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4524,7 +4535,7 @@
       0,
       5
      ],
-     "offen": 1,
+     "offen": 0.4,
      "miene": "froh"
     }
    ],
@@ -4549,7 +4560,7 @@
      "von": "S66-0.03",
      "bis": 90.92,
      "bild_y": 0.12,
-     "breite": 0.65,
+     "breite": 0.95,
      "farbe": "#ff9ac8"
     }
    ],
@@ -4579,7 +4590,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4651,7 +4662,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4756,7 +4767,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4780,7 +4791,7 @@
      "von": "S69~missed-0.1",
      "bis": 93.17,
      "bild_y": 0.12,
-     "breite": 0.55,
+     "breite": 0.95,
      "farbe": "#7ce38b"
     }
    ],
@@ -4810,7 +4821,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4876,11 +4887,11 @@
      "dauer": 0.43,
      "pos": [
       0,
-      0.6,
-      1.2
+      0.5,
+      0.8
      ],
-     "farbe": "#ffffff",
-     "staerke": 1.2
+     "farbe": "#ffb0b0",
+     "staerke": 0.7
     }
    ],
    "einstellungen": [
@@ -4909,7 +4920,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {
     "nia": {
      "pos": [
@@ -4956,7 +4967,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -4980,7 +4991,7 @@
      "von": "S72~flat-0.1",
      "bis": 96.02,
      "bild_y": 0.12,
-     "breite": 0.55,
+     "breite": 0.95,
      "farbe": "#c8ccd6"
     }
    ],
@@ -5010,7 +5021,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {
     "nia": {
      "pos": [
@@ -5103,7 +5114,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {
     "nia": {
      "pos": [
@@ -5178,7 +5189,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -5238,7 +5249,7 @@
      "von": "S75~moved-0.1",
      "bis": 100.97,
      "bild_y": 0.12,
-     "breite": 0.3,
+     "breite": 0.95,
      "farbe": "#ffd34d"
     }
    ],
@@ -6056,7 +6067,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "krachabend",
+   "licht": "neongold",
    "figuren": {
     "nia": {
      "pos": [
@@ -6146,7 +6157,7 @@
      "von": "S87~winner-0.1",
      "bis": 115.67,
      "bild_y": 0.12,
-     "breite": 0.75,
+     "breite": 0.95,
      "farbe": "#ffd34d"
     }
    ],
@@ -6210,7 +6221,7 @@
      "von": "S88~wish-0.2",
      "bis": 117.12,
      "bild_y": 0.12,
-     "breite": 0.65,
+     "breite": 0.95,
      "farbe": "#ffd34d"
     }
    ],
@@ -6305,7 +6316,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -6397,7 +6408,7 @@
      "von": "S91~blue-0.1",
      "bis": 122.97,
      "bild_y": 0.12,
-     "breite": 0.75,
+     "breite": 0.95,
      "farbe": "#7ce3e8"
     }
    ],
@@ -6725,30 +6736,31 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "krachfinale",
+   "licht": "neongold",
    "figuren": {},
    "requisiten": [
     {
      "id": "le",
      "typ": "sockenheld",
      "pos": [
-      0,
+      -1.0,
       0,
       5
      ],
-     "offen": 1,
-     "miene": "froh"
+     "offen": 0.1,
+     "miene": "froh",
+     "groesse": 0.8
     },
     {
      "id": "l2",
      "typ": "sockenheld",
      "pos": [
-      0,
+      0.5,
       0,
       -3
      ],
      "offen": 0,
-     "groesse": 4,
+     "groesse": 3.4,
      "miene": "froh"
     }
    ],
@@ -6803,7 +6815,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "krachabend",
+   "licht": "neongold",
    "figuren": {},
    "requisiten": [
     {
@@ -6880,7 +6892,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "krachabend",
+   "licht": "neongold",
    "figuren": {
     "pip": {
      "pos": [
@@ -6944,7 +6956,7 @@
      "von": "S99~big-0.2",
      "bis": 138.47,
      "bild_y": 0.12,
-     "breite": 0.8,
+     "breite": 0.95,
      "farbe": "#7ce38b"
     }
    ],
@@ -7053,7 +7065,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "krachabend",
+   "licht": "neongold",
    "figuren": {},
    "requisiten": [
     {
@@ -7188,7 +7200,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "goldene_stunde",
+   "licht": "neongold",
    "figuren": {},
    "requisiten": [
     {
@@ -7266,7 +7278,7 @@
     "name": "krachplatz",
     "licht": 0.3
    },
-   "licht": "goldene_stunde",
+   "licht": "neongold",
    "figuren": {
     "nia": {
      "pos": [
@@ -7295,7 +7307,7 @@
      "von": "S104~right-0.2",
      "bis": 143.32,
      "bild_y": 0.12,
-     "breite": 0.7,
+     "breite": 0.95,
      "farbe": "#ffd34d"
     }
    ],
@@ -7325,7 +7337,7 @@
     "name": "krachplatz",
     "licht": 0.9
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {
     "nia": {
      "pos": [
@@ -7399,7 +7411,7 @@
     "name": "krachplatz",
     "licht": 0.9
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -7421,7 +7433,7 @@
      "von": "S106~empty-0.2",
      "bis": 146.52,
      "bild_y": 0.12,
-     "breite": 0.7,
+     "breite": 0.95,
      "farbe": "#ff5a4a"
     }
    ],
@@ -7451,7 +7463,7 @@
     "name": "krachplatz",
     "licht": 0.9
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -7474,7 +7486,7 @@
      "von": "S107~burped-0.1",
      "bis": 147.37,
      "bild_y": 0.12,
-     "breite": 0.7,
+     "breite": 0.95,
      "farbe": "#7ce38b"
     },
     {
@@ -7517,7 +7529,7 @@
     "name": "krachplatz",
     "licht": 0.9
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {
     "nia": {
      "pos": [
@@ -7564,7 +7576,7 @@
     "name": "krachplatz",
     "licht": 0.2
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -7587,7 +7599,7 @@
      "von": "S109-0.03",
      "bis": "S109.ende+0.9",
      "bild_y": 0.12,
-     "breite": 0.6,
+     "breite": 0.95,
      "farbe": "#ff5a4a"
     }
    ],
@@ -7596,8 +7608,8 @@
      "kamera": {
       "pos": [
        0,
-       1.35,
-       7.2
+       1.4,
+       8.3
       ],
       "blick": [
        0,
@@ -7617,7 +7629,7 @@
     "name": "krachplatz",
     "licht": 0.2
    },
-   "licht": "gruselabend",
+   "licht": "neonnacht",
    "figuren": {},
    "requisiten": [
     {
