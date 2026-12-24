@@ -175,16 +175,10 @@ def owner_text(texts: dict, eigene_musik: bool = False) -> str:
     return "\n".join(lines)
 
 
-def kurzer_text(story: dict, texts: dict) -> str:
-    """Nur der kleine Text: erste Zeile der Beschreibung, ohne Hinweis- und Herkunftssätze (Wunsch des Besitzers, 24.12.2026)."""
-    zeile = str(story.get("description") or texts["description"]).strip().split("\n", 1)[0]
-    return re.sub(r"\s*(Inspired by .*|Our own story\.|Animation (and|und) .*)$", "", zeile).strip()
-
-
 def zettel_text(story: dict, texts: dict, eigene_musik: bool = False) -> str:
     """Inhalt der Datei für --zettel: nur Titel, kleiner Text und Hashtags – ohne Überschriften, direkt kopierbar."""
     marken = re.findall(r"#\w+", texts["description"].rsplit("\n\n", 1)[-1])
-    return "\n\n".join(x for x in (texts["title"], kurzer_text(story, texts), " ".join(marken)) if x) + "\n"
+    return "\n\n".join(x for x in (texts["title"], upload.kurzer_text(texts["description"]), " ".join(marken)) if x) + "\n"
 
 
 def schreibe_zettel(pfad: Path, story: dict, texts: dict, eigene_musik: bool) -> None:

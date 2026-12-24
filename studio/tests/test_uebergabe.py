@@ -30,7 +30,6 @@ OLD_STORY = {"title": "In dieser Stadt leuchtest du rot", "hook": "Rot", "text":
              "description": "Würdest du hier überleben?", "hashtags": ["#roblox", "#robloxstory", "#indieserstadt"],
              "alt": True}
 CONFIG = {"privacy": "private", "category_id": "1", "made_for_kids": False, "queue_min": 3, "modus": "animation"}
-DISCLOSURE = "Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals."
 
 
 @unittest.skipUnless(HAVE_FFMPEG, "ffmpeg/ffprobe fehlen")
@@ -110,8 +109,8 @@ class UebergabeTest(unittest.TestCase):
         title_block = out.split("TITEL (kopieren):\n", 1)[1].split("\n\n", 1)[0]
         self.assertEqual(title_block, STORY["title"])
         description = out.split("BESCHREIBUNG + HASHTAGS (alles zusammen kopieren):\n", 1)[1].rstrip("\n")
-        self.assertEqual(description, f"{STORY['description']}\n{DISCLOSURE}\n\n#animation #geschichte #lustig")
-        self.assertIn("Hinweis: Zeile „Animation und Erzählstimme sind computergeneriert", out)
+        self.assertEqual(description, f"{STORY['description']}\n\n#animation #geschichte #lustig")
+        self.assertNotIn("computergeneriert", out)
         meta = json.loads(self.run_script("upload.py", "--video", "work/008.mp4", "--story",
                                           "studio/stories/009-schwerkraft-dienstag.json", "--dry-run").stdout)
         self.assertEqual(meta["snippet"]["description"], description)  # dieselbe Beschreibung wie beim Upload

@@ -282,8 +282,8 @@ Nebenfiguren: Mama, Papa (schusselig), Kuh Berta, Henne Rosine, Katze Wolle, Ham
   keine GROSSBUCHSTABEN-Köder, keine fremden Marken – Titel, Vorschaubild und Beschreibung dürfen nicht über den
   Inhalt täuschen (Q20). Muster: „Was wäre, wenn …?“ · „Bei uns …“ · „Wer hat …?“ · „<Figur> und <Problem>“ ·
   „… (Teil 1/2)“.
-- **Beschreibung**, 2 Zeilen (S): ein neugierig machender Satz oder – nur ohne „Für Kinder“ – eine echte Frage; dann
-  immer: „Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals.“
+- **Beschreibung**, 1 Zeile (Besitzer, 24.12.2026): nur ein kleiner, neugierig machender Text oder – nur ohne „Für
+  Kinder“ – eine echte Frage. Kein Hinweis-Satz („computergeneriert“, „frei nacherzählt“ …).
 - **Genau 3 Hashtags** (unsere Regel, S): `#animation` + eins von `#geschichte`, `#lustig`, `#kurzgeschichte`,
   `#waswärewenn` (nur Was-wäre-wenn), `#indieserstadt` (nur Stadt-Regel) + `#eckhausen`. **Nie** `#roblox`,
   `#robloxstory`, `#brookhaven`, `#bloxburg`, `#minecraft`, `#lego`, `#skibidi`, `#brainrot`: Wir animieren selbst,

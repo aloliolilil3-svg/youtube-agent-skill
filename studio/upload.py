@@ -10,9 +10,8 @@ Benutzung:
 
 - Titel (max. 100 Zeichen), Beschreibung + Hashtags und Tags kommen aus der Story-Datei,
   Kategorie, „Für Kinder“ und Standard-Sichtbarkeit aus studio/config.json. Mit "modus":
-  "animation" (FORMAT.md, Abschnitt 10) kommt die Zeile „Animation und Erzählstimme sind
-  computergeneriert …“ in die Beschreibung, falls sie fehlt, und fremde Marken-Hashtags
-  (#roblox, #minecraft …) fallen weg.
+  "animation" (FORMAT.md, Abschnitt 10) steht in der Beschreibung nur der kleine Text
+  (erste Zeile, ohne Hinweis-Sätze) plus Hashtags; fremde Marken-Hashtags (#roblox …) fallen weg.
 - Upload in Teilen à 8 MiB. Abbrüche und Serverfehler (5xx) werden bis zu 5-mal mit wachsender
   Wartezeit wiederholt; der Upload macht dort weiter, wo YouTube stehen geblieben ist.
 - Danach: Video-ID und Link ausgeben, Eintrag in studio/published.json anhängen.
@@ -54,10 +53,8 @@ PRIVACY_DE = {"private": "privat", "unlisted": "nicht gelistet", "public": "öff
 DEFAULT_CONFIG = {"privacy": "private", "category_id": "1", "made_for_kids": False}
 STORIES_DIR = STUDIO / "stories"
 ABGLEICH_UPLOADS = 50  # so viele neueste Kanal-Uploads vergleicht --abgleich
-# FORMAT.md, Abschnitt 10: diese Zeile steht immer in der Beschreibung (Animation, Computerstimme)
-DISCLOSURE = "Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals."
-# Englische Geschichten ("sprache": "en") bekommen die englische Zeile (ENGLISCH.md)
-DISCLOSURE_EN = "Animation and narration are computer-generated. All stories are original ideas of this channel."
+# Wunsch des Besitzers (24.12.2026): Beschreibung = nur der kleine Text + Hashtags, ohne Hinweis- oder Herkunftssatz
+HINWEIS_SAETZE = re.compile(r"\s*(?:Animation (?:and|und) .*|Inspired by .*|Our own story\.)$")
 # FORMAT.md, Abschnitt 10: nie diese Hashtags – wir animieren selbst, fremde Marken wären irreführend
 FOREIGN_TAGS = {"roblox", "robloxstory", "robloxstories", "robloxanimation", "brookhaven", "bloxburg", "minecraft",
                 "minecraftanimation", "skibidi", "skibiditoilet", "brainrot", "italianbrainrot", "lego"}
@@ -244,10 +241,16 @@ def is_animation(cfg: dict) -> bool:
     return str(cfg.get("modus") or "").strip().lower() == "animation"
 
 
+def kurzer_text(beschreibung: str) -> str:
+    """Nur der kleine Text: erste Zeile, ohne Hinweis- und Herkunftssätze."""
+    zeile = str(beschreibung or "").strip().split("\n", 1)[0]
+    return HINWEIS_SAETZE.sub("", zeile).strip()
+
+
 def story_texts(story: dict, cfg: dict) -> dict:
     """Titel, Beschreibung (mit Hashtags), Tags und Hinweise – gleich für upload.py und uebergabe.py.
 
-    Mit "modus": "animation": Hinweis-Zeile „computergeneriert“ ergänzen, falls sie fehlt, und fremde
+    Mit "modus": "animation": nur der kleine Text (ohne Hinweis-Zeile „computergeneriert“), und fremde
     Marken-Hashtags weglassen (FORMAT.md, Abschnitt 10)."""
     hashtags = normalize_hashtags(story.get("hashtags"))
     description = str(story.get("description") or "").strip()
@@ -258,14 +261,7 @@ def story_texts(story: dict, cfg: dict) -> dict:
             hashtags = [h for h in hashtags if h not in foreign]
             notes.append(f"{' '.join(foreign)} weggelassen – wir animieren selbst, fremde Marken-Hashtags wären "
                          "irreführend (FORMAT.md, Abschnitt 10).")
-        englisch = str(story.get("sprache") or "").strip().lower().startswith("en")
-        zeile = DISCLOSURE_EN if englisch else DISCLOSURE
-        klein = description.casefold()
-        if "computergeneriert" not in klein and not (englisch and "computer-generated" in klein):
-            description = f"{description}\n{zeile}" if description else zeile
-            anfang = "Animation and narration are computer-generated …" if englisch else \
-                "Animation und Erzählstimme sind computergeneriert …"
-            notes.append(f"Zeile „{anfang}“ in der Beschreibung ergänzt (FORMAT.md, Abschnitt 10).")
+        description = kurzer_text(description)
     return {"title": make_title(story.get("title", "")), "description": make_description(description, hashtags),
             "hashtags": hashtags, "tags": make_tags(hashtags), "notes": notes}
 

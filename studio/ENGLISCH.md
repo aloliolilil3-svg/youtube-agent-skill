@@ -46,8 +46,8 @@ werden nicht neu gemacht. Deutsch bleibt technisch möglich, falls der Besitzer 
 
 - **Titel** ≤ 50 Zeichen, höchstens 1 Emoji, ehrlich (`FORMAT.md` §10). Muster: „What if …?“, „In this town …“,
   „Who …?“, „<Name> and <problem>“, „… (Part 1/2)“.
-- **Beschreibung**, 2 Zeilen: ein neugierig machender Satz (eine echte Frage nur ohne „Für Kinder“), dann immer:
-  `Animation and narration are computer-generated. All stories are original ideas of this channel.`
+- **Beschreibung**, 1 Zeile: nur ein kleiner, neugierig machender Text (eine echte Frage nur ohne „Für Kinder“).
+  **Kein** Hinweis-Satz („computer-generated“, „freely retold“, „original ideas“ …) – Wunsch des Besitzers, 24.12.2026.
 - **Genau 3 Hashtags:** `#animation` (oder `#BlockyAnimation`, `#AnimatedStory`) + eins von `#story`, `#funny`, `#shortstory`, `#whatif` (nur Was-wäre-wenn) +
   ein drittes, das wirklich passt: `#inthistown` (Stadt-Regel), `#mythology` (Götter-Geschichte) oder `#eckhausen`
   (nur wenn die Stadt vorkommt). **Nie** `#roblox`, `#robloxstory`, `#brookhaven`, `#bloxburg`,
@@ -114,8 +114,7 @@ Zeitung „ECKHAUSER BOTE“ → **ECKHAUSEN HERALD**.
 nie eine geklonte oder nachgemachte Stimme. Einstellung (`studio/config.json`, `"stimme_en"`): exaggeration 0.6,
 cfg 0.4, Temperatur 0.8, Satzpause 0.4 s. Platz 1 im Stimmen-Vergleich vom 23.12.2026: viel Gefühl (aufgeregte
 Sätze höher und schneller, traurige tiefer und ruhiger), sehr deutlich. Jeder Satz wird mit einer
-Spracherkennung angehört und neu gesprochen, wenn ein Wort nicht stimmt (bis zu 6 Runden). Kein Wasserzeichen –
-darum steht in jeder Beschreibung, dass die Erzählstimme computergeneriert ist.
+Spracherkennung angehört und neu gesprochen, wenn ein Wort nicht stimmt (bis zu 6 Runden). Kein Wasserzeichen.
 
 ```bash
 python3 studio/tts.py --vorbereiten --sprache en          # einmalig: ca. 4 GB laden (5 GB in ~/.cache/rryum/), wenige Minuten
