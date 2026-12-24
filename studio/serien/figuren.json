@@ -2725,6 +2725,102 @@
         "farbe2": "#cfdcf2",
         "stark": true
       }
+    },
+    "sb_mia": {
+      "name": "Mia",
+      "serie": "snow-baker",
+      "rolle": "Mia, 11, Vertretung der Schneebäckerin; kann keinen Toast machen",
+      "merkmale": "blonder Pferdeschwanz, Sommersprossen, roter Pulli mit weißem Stern, grüne Hose, braune Schuhe; in der Backstube Kochmütze (mm)",
+      "schluessel": "mia",
+      "aussehen": {
+        "alter": "kind",
+        "groesse": 1.1,
+        "haut": "hell",
+        "haare": "hochzopf",
+        "haarfarbe": "#f0cf6a",
+        "augenfarbe": "#2f6fc0",
+        "oberteil": "#d8342f",
+        "aermel": "lang",
+        "motiv": "stern",
+        "motivfarbe": "#ffffff",
+        "hose": "#2f8a5a",
+        "schuhe": "#7a4a2a",
+        "extras": [
+          "sommersprossen"
+        ]
+      }
+    },
+    "sb_oma": {
+      "name": "Grandma",
+      "serie": "snow-baker",
+      "rolle": "Oma Rosie, vergisst viel, aber nie das Zimtstern-Rezept; war vor 60 Jahren selbst das Schnee-Kind",
+      "merkmale": "weißer Dutt, runde Brille, lila Pulli und Rock, cremefarbene Schürze",
+      "schluessel": "oma",
+      "aussehen": {
+        "alter": "senior",
+        "groesse": 1,
+        "haut": "hell",
+        "haare": "dutt",
+        "haarfarbe": "#f0eef6",
+        "augenfarbe": "#4a78b8",
+        "oberteil": "#a87ad0",
+        "aermel": "lang",
+        "unterteil": "rock",
+        "hose": "#6a4a90",
+        "schuhe": "#5a3a4a",
+        "extras": [
+          "brille",
+          "schuerze"
+        ],
+        "extra_farbe": "#fff2dc"
+      }
+    },
+    "sb_baeckerin": {
+      "name": "Snow Baker",
+      "serie": "snow-baker",
+      "rolle": "die Schneebäckerin, 900 Jahre alt, lieb und vergesslich",
+      "merkmale": "mehlweiße Riesin (5 m), Kochmütze, hellblaues Kleid, weiße Schürze, orange Flip-Flops",
+      "schluessel": "bak",
+      "aussehen": {
+        "koerper": "himmelsriese",
+        "faktor": 2.6,
+        "haut": "#f2f6ff",
+        "haare": "dutt",
+        "haarfarbe": "#ffffff",
+        "augenfarbe": "#4a8ae0",
+        "oberteil": "#cfe2fb",
+        "aermel": "lang",
+        "hose": "#b8d0f4",
+        "schuhe": "#ff8a5a",
+        "extras": [
+          "kochmuetze",
+          "schuerze"
+        ],
+        "extra_farbe": "#ffffff"
+      }
+    },
+    "sb_frost": {
+      "name": "Black Frost",
+      "serie": "snow-baker",
+      "rolle": "Black Frost, kommt nur ohne Schnee; sucht seit 100 Jahren eine Decke",
+      "merkmale": "blauer Riese (6 m), Zackenkrone aus dunklem Eis, Kragen aus Eiszapfen",
+      "schluessel": "frost",
+      "aussehen": {
+        "koerper": "himmelsriese",
+        "faktor": 3.0,
+        "haut": "#7c9cd8",
+        "haare": "glatze",
+        "augenfarbe": "#bff4ff",
+        "oberteil": "#2c4274",
+        "aermel": "lang",
+        "hose": "#22335c",
+        "schuhe": "#0f1830",
+        "extras": [
+          "frostkrone",
+          "frostschultern"
+        ],
+        "extra_farbe": "#44669f"
+      }
     }
   }
 }
