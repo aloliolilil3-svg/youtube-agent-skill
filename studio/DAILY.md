@@ -854,8 +854,8 @@ realpath work/NNN.mp4 studio/marke/thumbnail-brief.png work/NNN-hochladen.md
 ```
 
 - **Video-Ordner (Wunsch des Besitzers, 24.12.2026):** Jedes fertige Video kommt auch in den Video-Ordner:
-  https://claude.ai/artifact/2NfdoLZenKxWf3HoY5wH48 (von dort geht es zu Ordner 2 und 3). Den Link bei jedem neuen
-  Video mitschicken. Eingelegt wird es in der Haupt-Sitzung; hier nur melden, welches Video neu ist.
+  die privaten Seiten „Rryum Video-Ordner“, „… 2“ und „… 3“ (Link über die Artefakt-Liste, nie ins Repo). Den Link bei
+  jedem neuen Video mitschicken. Eingelegt wird es in der Haupt-Sitzung; hier nur melden, welches Video neu ist.
 
 - Exit-Code 0: Die Geschichte steht als „übergeben“ in `studio/published.json` (ohne Video-ID), und die
   Ausgabe enthält die Schritte für die YouTube-App, den Block `TITEL` und den Block
