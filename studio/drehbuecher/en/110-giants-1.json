@@ -178,25 +178,25 @@
      "pos": [
       0,
       0,
-      0.4
+      4.7
      ],
      "ausdruck": "schreien",
      "richtung": 0
     },
     "thor": {
      "pos": [
-      -1.25,
+      -0.9,
       0,
-      -1.4
+      2.7
      ],
-     "ausdruck": "baff",
+     "ausdruck": "schreien",
      "richtung": 0
     },
     "loki": {
      "pos": [
-      1.25,
+      0.9,
       0,
-      -1.4
+      2.7
      ],
      "ausdruck": "schreien",
      "richtung": 0
@@ -224,34 +224,37 @@
      "wer": "ich",
      "was": "rennen_zu",
      "von": 0.02,
-     "dauer": 1.5,
+     "dauer": 1.6,
      "ziel": [
       0,
       0,
-      5.4
-     ]
+      6.6
+     ],
+     "ausdruck": "schreien"
     },
     {
      "wer": "thor",
      "was": "rennen_zu",
      "von": 0.02,
-     "dauer": 1.5,
+     "dauer": 1.6,
      "ziel": [
-      -1.1,
+      -0.85,
       0,
-      3.2
-     ]
+      4.4
+     ],
+     "ausdruck": "schreien"
     },
     {
      "wer": "loki",
      "was": "rennen_zu",
      "von": 0.02,
-     "dauer": 1.5,
+     "dauer": 1.6,
      "ziel": [
-      1.1,
+      0.85,
       0,
-      3.2
-     ]
+      4.4
+     ],
+     "ausdruck": "schreien"
     }
    ],
    "effekte": [
@@ -270,26 +273,41 @@
      "pos": [
       0,
       0.05,
-      1.5
+      2.6
      ],
-     "anzahl": 8
+     "anzahl": 6
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUUUN!",
+     "von": 0,
+     "bis": "S02-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.3,
-       1.5,
-       13
+       0.1,
+       1.1,
+       11.2
       ],
       "blick": [
        0,
-       2.3,
-       0
+       1.1,
+       4
       ],
-      "fov": 50,
-      "bewegung": "wackeln"
+      "fov": 35,
+      "bewegung": "ranfahren"
      }
     }
    ]
