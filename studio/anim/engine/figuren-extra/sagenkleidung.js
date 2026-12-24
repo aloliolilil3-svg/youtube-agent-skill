@@ -77,7 +77,7 @@ function robe(c, o, f, kante, schaerpe) {
   t.push(leg(kiste(T.b + 0.035 * s, T.h, T.t + 0.04 * s, f, { rund: 0.04 * s, material: mat }), 0, T.h / 2, 0));
   t.push(leg(kiste(0.12 * s, T.h * 1.02, 0.03 * s, kante, { rund: 0.01 * s }), 0.05 * s, T.h * 0.55, T.t / 2 + 0.03 * s, 0, 0, 0.42), leg(kiste(T.b + 0.06 * s, 0.1 * s, T.t + 0.065 * s, schaerpe, { rund: 0.02 * s }), 0, 0.07 * s, 0));
   const u = new c.THREE.Mesh(new c.THREE.CylinderGeometry(0.62, 0.8, L, 4, 1), mat); u.rotation.y = PI / 4; u.castShadow = u.receiveShadow = true; const ug = new c.THREE.Group(); ug.add(u); u.position.y = -L / 2 + 0.05 * s; ug.scale.set((T.b + 0.06 * s) / (0.62 * Math.SQRT2), 1, (T.t + 0.1 * s) / (0.62 * Math.SQRT2));
-  const kb = new c.THREE.Mesh(new c.THREE.CylinderGeometry(0.797, 0.815, 0.07 * s, 4, 1), material(kante, { rau: 0.7 })); kb.rotation.y = PI / 4; kb.position.y = -L + 0.085 * s; ug.add(kb);
+  const kb = new c.THREE.Mesh(new c.THREE.CylinderGeometry(0.797, 0.815, 0.07 * s, 4, 1), material(kante, { rau: 0.7 })); kb.rotation.y = PI / 4; kb.position.y = -L + 0.093 * s; /* etwas höher als der Rock-Boden: im Sitzen lagen beide Böden genau aufeinander und flackerten */ ug.add(kb);
   t.push(haengen(ug, 'becken', true));
   for (const [sx, wo] of [[-1, 'arm_r'], [1, 'arm_l']]) { const a = m.arm, l = a.l * 0.86; t.push(haengen(G(c, leg(kiste(a.b + 0.05 * s, l, a.t + 0.05 * s, f, { rund: 0.04 * s, material: mat }), 0, 0.055 * s - l / 2, 0), leg(kiste(a.b + 0.1 * s, 0.09 * s, a.t + 0.1 * s, kante, { rund: 0.02 * s }), 0, 0.055 * s - l, 0)), wo)); void sx; }
   return G(c, ...t);
