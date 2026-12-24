@@ -94,3 +94,11 @@ Eigene Dateien, alle mit `lebens_` am Anfang: sprechende Dinge (`ding_handy`, `d
 ## Untertitel bei Lebenstipps
 
 - `"untertitel_hoehe": 0.74` in jede Geschichte dieser Reihe schreiben: Das Wort steht dann unter dem Gesicht statt darauf. Schilder deshalb nicht zwischen 71 und 77 % der Bildhöhe setzen.
+
+## 111 „Your Dishwasher Is STARVING“ (24.12.2026)
+- Nur abkratzen, nicht vorspülen ([Reviewed](https://www.reviewed.com/dishwashers/features/10-mistakes-everyone-makes-with-their-dishwasher), Sensor: [Chowhound](https://chowhound.com/stories/common-mistakes-youre-making-when-loading-a-dishwasher)). Sprüharm muss frei drehen ([AAA](https://cluballiance.aaa.com/the-extra-mile/advice/home/are-you-loading-your-dishwasher-wrong)). Teller zur Mitte (Reviewed). Filter ein- bis zweimal im Monat ([Which?](https://www.which.co.uk/news/article/4-signs-your-dishwasher-filter-needs-cleaning-aZaby8q4zQgP)).
+- Neue Bausteine: ding_spuelmaschine, ding_teller, ding_sieb, ding_schmodder, lebens_spruecharm, lebens_tellerstapel, Ort lebens_spuelraum.
+
+## 112 „Your Christmas Tree Is Dying of THIRST“ (24.12.2026, Heiligabend)
+- Täglich Wasser prüfen, ca. 1 Quart je Zoll Stammdurchmesser ([Verband der US-Christbaumbauern](https://realchristmastrees.org/education/care-tips/)); nur Wasser und Nadel-Test ([National Park Service](https://home.nps.gov/articles/p52-deck-the-halls-safely.htm)); trockener Baum brennt in gut einer Minute ab ([NIST](https://www.nist.gov/fire/holiday-fire-safety/why-you-should-water-your-christmas-tree)); Lichter nachts aus ([WPI/NFPA](https://www.wpi.edu/news/seasonal-safety-wpi-fire-protection-engineering-researchers-show-dangers-dry-and-neglected)).
+- Hinweis/Wendung: 41 von 42 Kugeln, zwei Augen im Baum → die Katze. Neue Bausteine: ding_tannenbaum, ding_heizung, lebens_baumstaender, lebens_giesskanne, lebens_zweig.

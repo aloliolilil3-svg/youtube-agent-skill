@@ -2106,6 +2106,265 @@
         "groesse": 1.35,
         "augenfarbe": "#3f7a3c"
       }
+    },
+    "tg_ich": {
+      "name": "Tjalfi",
+      "serie": "giants",
+      "rolle": "der Junge, der erzählt – der schnellste Läufer",
+      "merkmale": "Sommersprossen, rotes Stirnband, Blitz auf dem grünen Shirt",
+      "schluessel": "ich",
+      "aussehen": {
+        "alter": "kind",
+        "groesse": 1.05,
+        "haut": "hell",
+        "haare": "strubbel",
+        "haarfarbe": "#e6bd52",
+        "augenfarbe": "#2f7fd0",
+        "oberteil": "#3fae6a",
+        "aermel": "kurz",
+        "motiv": "blitz",
+        "motivfarbe": "#ffe14a",
+        "hose": "#6b4a2e",
+        "schuhe": "#e0403a",
+        "extras": [
+          "sommersprossen",
+          "stirnband"
+        ],
+        "extra_farbe": "#e0403a"
+      }
+    },
+    "tg_hugi": {
+      "name": "Hugi – The Thought",
+      "serie": "giants",
+      "rolle": "läuft gegen Tjalfi: sein eigener Gedanke",
+      "merkmale": "sieht aus wie Tjalfi, bläulich mit hellen Augen",
+      "schluessel": "hugi",
+      "aussehen": {
+        "alter": "kind",
+        "groesse": 1.05,
+        "haut": "#dfe6f2",
+        "haare": "strubbel",
+        "haarfarbe": "#e6bd52",
+        "augenfarbe": "#9fe4ff",
+        "oberteil": "#3fae6a",
+        "aermel": "kurz",
+        "motiv": "blitz",
+        "motivfarbe": "#ffe14a",
+        "hose": "#6b4a2e",
+        "schuhe": "#e0403a",
+        "extras": [
+          "sommersprossen",
+          "stirnband"
+        ],
+        "extra_farbe": "#e0403a"
+      }
+    },
+    "tg_thor": {
+      "name": "Thor",
+      "serie": "giants",
+      "rolle": "Donnergott ohne Geduld, isst alles",
+      "merkmale": "roter Flechtbart, Bärenfell, eiserner Stirnreif, Hammer (nichts wie Marvel oder God of War)",
+      "schluessel": "thor",
+      "aussehen": {
+        "alter": "erwachsen",
+        "groesse": 1.18,
+        "haut": "hell",
+        "haare": "lang",
+        "haarfarbe": "#c8431c",
+        "augenfarbe": "#2f8fd0",
+        "oberteil": "#35506e",
+        "aermel": "kurz",
+        "hose": "#4a3a2c",
+        "schuhe": "#5a3a22",
+        "extras": [
+          "flechtbart",
+          "stirnreif_eisen",
+          "baerenfell"
+        ],
+        "extra_farbe": "#6b4a30"
+      }
+    },
+    "tg_loki": {
+      "name": "Loki",
+      "serie": "giants",
+      "rolle": "der Listige",
+      "merkmale": "schwarze Locken, Fuchsmantel, Spitzbart",
+      "schluessel": "loki",
+      "aussehen": {
+        "alter": "erwachsen",
+        "groesse": 1.02,
+        "haut": "hell",
+        "haare": "wellen",
+        "haarfarbe": "#1d1a26",
+        "augenfarbe": "#3fae5a",
+        "oberteil": "#2c2440",
+        "aermel": "lang",
+        "hose": "#2a2434",
+        "schuhe": "#8a4a2a",
+        "extras": [
+          "fuchsmantel",
+          "spitzbart"
+        ],
+        "extra_farbe": "#4b2f6b"
+      }
+    },
+    "tg_skry": {
+      "name": "Skrymir",
+      "serie": "giants",
+      "rolle": "der Riese, dessen Handschuh ein Haus ist",
+      "merkmale": "Bergbart, 9-fache Größe",
+      "schluessel": "skry",
+      "aussehen": {
+        "koerper": "himmelsriese",
+        "faktor": 9,
+        "alter": "erwachsen",
+        "aermel": "lang",
+        "hose": "#4a3f35",
+        "schuhe": "#5a4030",
+        "haut": "#c9b49a",
+        "haare": "zauselkranz",
+        "haarfarbe": "#8f9a8c",
+        "oberteil": "#6f7f52",
+        "extras": [
+          "bergbart"
+        ],
+        "augenfarbe": "#4a6a3a"
+      }
+    },
+    "tg_koenig": {
+      "name": "Utgard-Loki, The King",
+      "serie": "giants",
+      "rolle": "König der Riesen, Meister der Täuschung (= Skrymir)",
+      "merkmale": "blaue Haut, Steinkrone, lila Umhang",
+      "schluessel": "koenig",
+      "aussehen": {
+        "koerper": "himmelsriese",
+        "faktor": 3.2,
+        "alter": "erwachsen",
+        "aermel": "lang",
+        "hose": "#2a3a66",
+        "schuhe": "#5a4030",
+        "haut": "#b9c8dc",
+        "haare": "lang",
+        "haarfarbe": "#e8eef6",
+        "oberteil": "#2f4f8a",
+        "extras": [
+          "steinkrone",
+          "bart",
+          "umhang"
+        ],
+        "extra_farbe": "#7a3fa8",
+        "augenfarbe": "#4aa0d8"
+      }
+    },
+    "tg_logi": {
+      "name": "Logi – Wildfire",
+      "serie": "giants",
+      "rolle": "gewinnt das Wettessen gegen Loki",
+      "merkmale": "Flammenhaar, rote Kleidung",
+      "schluessel": "logi",
+      "aussehen": {
+        "alter": "erwachsen",
+        "groesse": 1.08,
+        "haut": "#f09060",
+        "haare": "glatze",
+        "augenfarbe": "#ff5a10",
+        "oberteil": "#a8261a",
+        "aermel": "lang",
+        "hose": "#5a1a14",
+        "schuhe": "#2a1210",
+        "extras": [
+          "flammenhaar"
+        ]
+      }
+    },
+    "tg_oma": {
+      "name": "Grandma Elli – Old Age",
+      "serie": "giants",
+      "rolle": "ringt Thor auf ein Knie",
+      "merkmale": "kleine alte Frau mit Dutt und Schal",
+      "schluessel": "oma",
+      "aussehen": {
+        "alter": "senior",
+        "groesse": 0.86,
+        "haut": "#e8d2bc",
+        "haare": "dutt",
+        "haarfarbe": "weiss",
+        "augenfarbe": "#6a7a9a",
+        "oberteil": "#7a6a9a",
+        "aermel": "lang",
+        "unterteil": "rock",
+        "hose": "#5a4a78",
+        "schuhe": "#4a3a4a",
+        "extras": [
+          "falten",
+          "schal"
+        ],
+        "extra_farbe": "#b9a6d8"
+      }
+    },
+    "tg_r1": {
+      "name": "Giant 1",
+      "serie": "giants",
+      "rolle": "Zuschauer",
+      "merkmale": "Zöpfe, Schnauzbart",
+      "schluessel": "r1",
+      "aussehen": {
+        "koerper": "himmelsriese",
+        "faktor": 2.7,
+        "alter": "erwachsen",
+        "aermel": "lang",
+        "hose": "#4a3f35",
+        "schuhe": "#5a4030",
+        "haut": "#c9b49a",
+        "haare": "zoepfe",
+        "haarfarbe": "#8a5a2c",
+        "oberteil": "#8a4a3a",
+        "extras": [
+          "schnauzbart"
+        ]
+      }
+    },
+    "tg_r2": {
+      "name": "Giant 2",
+      "serie": "giants",
+      "rolle": "Zuschauer",
+      "merkmale": "Glatze, langer Bart",
+      "schluessel": "r2",
+      "aussehen": {
+        "koerper": "himmelsriese",
+        "faktor": 3.0,
+        "alter": "erwachsen",
+        "aermel": "lang",
+        "hose": "#4a3f35",
+        "schuhe": "#5a4030",
+        "haut": "#a9b8a0",
+        "haare": "glatze",
+        "oberteil": "#4f6f4a",
+        "extras": [
+          "langbart"
+        ]
+      }
+    },
+    "tg_r3": {
+      "name": "Giant 3",
+      "serie": "giants",
+      "rolle": "Zuschauerin",
+      "merkmale": "Dutt",
+      "schluessel": "r3",
+      "aussehen": {
+        "koerper": "himmelsriese",
+        "faktor": 2.5,
+        "alter": "erwachsen",
+        "aermel": "lang",
+        "hose": "#4a3f35",
+        "schuhe": "#5a4030",
+        "haut": "#c2ccdc",
+        "haare": "dutt",
+        "haarfarbe": "#5a4a3a",
+        "oberteil": "#a8743a",
+        "extras": []
+      }
     }
   }
 }
