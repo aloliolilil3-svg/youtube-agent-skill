@@ -12,7 +12,8 @@ Quellen:
   eine deutsche Geschichte mit gleichem Namen, zählt nur die englische.
 - studio/stories/NNN-*.json – ältere deutsche Geschichten. "studio": true = für eine Studio-Aufnahme
   reserviert: Sie wird nie ohne ihre Aufnahme gemacht, sondern wartet darauf. "alt": true = alte
-  Geschichte aus der Gameplay-Zeit: kommt ganz zuletzt und zählt nicht für queue_min.
+  Geschichte aus der Gameplay-Zeit: kommt ganz zuletzt und zählt nicht für queue_min. "pause": true =
+  vom Besitzer angehalten (z. B. Anime mit Credits): wird nie automatisch gemacht.
 - studio/reihenfolge.json – Liste der Geschichten, die der Besitzer zuerst will, z. B.
   ["008-moebel-haustier", "009-schwerkraft-dienstag"] (Dateiname ohne .json oder Nummer).
 - studio/published.json – schon veröffentlichte Geschichten, auch die dem Besitzer übergebenen
@@ -88,6 +89,7 @@ STATUS_TEXT = {
     "bereit": "bereit",
     "reserviert": "reserviert – wartet auf Aufnahme",
     "aufnahme": "Aufnahme vorhanden",
+    "pause": "Pause – Wunsch des Besitzers",
     "fehler": "FEHLER",
 }
 ARGPARSE_DE = {
@@ -285,7 +287,7 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
             continue
         screenplay = find_screenplay(number, path)
         entry = {"nummer": number, "story": rel(path), "titel": "", "reserviert": False, "aufnahme": None,
-                 "alt": False, "drehbuch": rel(screenplay) if screenplay else None,
+                 "alt": False, "pause": False, "drehbuch": rel(screenplay) if screenplay else None,
                  "wunsch": wishes[path.name] + 1 if path.name in wishes else None}
         try:
             story = json.loads(path.read_text(encoding="utf-8"))
@@ -305,12 +307,19 @@ def build_state(recordings_dir: Path = RECORDINGS, now: datetime | None = None) 
         if not isinstance(old, bool):
             warnings.append(f"{rel(path)}: \"alt\" muss true oder false sein – gilt als alt.")
         entry["alt"] = old is not False
+        halt = story.get("pause", False)
+        if not isinstance(halt, bool):
+            warnings.append(f"{rel(path)}: \"pause\" muss true oder false sein – gilt als pausiert.")
+        entry["pause"] = halt is not False
         files = recordings.get(number) or []
         if len(files) > 1:
             warnings.append(f"Mehrere Aufnahmen für {number}: {', '.join(p.name for p in files)} – "
                             f"nehme {files[-1].name}.")
         if files:
             entry["aufnahme"] = rel(files[-1])
+        if entry["pause"]:
+            entry["status"] = "pause"
+        elif files:
             entry["status"] = "aufnahme"
         else:
             entry["status"] = "reserviert" if entry["reserviert"] else "bereit"

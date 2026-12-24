@@ -65,7 +65,7 @@ Wunsch des Besitzers (23.12.2026): Tipps fürs Leben aus dem Alltag. Was macht m
 
 **Noch prüfen, bevor ein Film daraus wird:**
 - USB-Stecker: Symbol nach oben (und warum man trotzdem dreimal dreht)
-- Ladekabel: warum es immer am Stecker bricht, richtig aufwickeln
+- ~~Ladekabel~~ → 114
 - Ausgeleierte Schraube + Gummiband
 - Klemmender Reißverschluss + Bleistift
 - Glasdeckel, der nicht aufgeht: Unterdruck lösen
@@ -102,3 +102,7 @@ Eigene Dateien, alle mit `lebens_` am Anfang: sprechende Dinge (`ding_handy`, `d
 ## 112 „Your Christmas Tree Is Dying of THIRST“ (24.12.2026, Heiligabend)
 - Täglich Wasser prüfen, ca. 1 Quart je Zoll Stammdurchmesser ([Verband der US-Christbaumbauern](https://realchristmastrees.org/education/care-tips/)); nur Wasser und Nadel-Test ([National Park Service](https://home.nps.gov/articles/p52-deck-the-halls-safely.htm)); trockener Baum brennt in gut einer Minute ab ([NIST](https://www.nist.gov/fire/holiday-fire-safety/why-you-should-water-your-christmas-tree)); Lichter nachts aus ([WPI/NFPA](https://www.wpi.edu/news/seasonal-safety-wpi-fire-protection-engineering-researchers-show-dangers-dry-and-neglected)).
 - Hinweis/Wendung: 41 von 42 Kugeln, zwei Augen im Baum → die Katze. Neue Bausteine: ding_tannenbaum, ding_heizung, lebens_baumstaender, lebens_giesskanne, lebens_zweig.
+
+## 114 „Your Charger Is NOT Broken. Look Inside!“ (24.12.2026)
+- Am Stecker ziehen, nicht am Kabel; Knicke vermeiden, locker aufwickeln ([BGR](https://www.bgr.com/2194704/why-do-usb-cables-fray-how-to-fix/), [Engadget](https://www.engadget.com/2322030/make-usb-c-cables-last-longer/)). Blanke Drähte → wegwerfen ([CBS News](https://cbsnews.com/baltimore/news/check-your-phone-chargers-frayed-cables-can-create-fire-risk-officials-warn)). Nicht unter dem Kissen oder im Bett laden ([Feuerwehren](https://creators.yahoo.com/lifestyle/story/stop-charging-your-phone-like-thisfire-departments-say-this-one-habit-is-causing-house-fires-152300768.html)). Flusen aus der Buchse: Handy aus, Holz-Zahnstocher, nie Metall ([Tom's Guide](https://www.tomsguide.com/how-to/how-to-clean-iphone-charging-port)).
+- Hinweis/Wendung: Kichern in der Hosentasche → das Flusenmonster sitzt im Handy, das Kabel war nie kaputt. Neue Bausteine: ding_kabel, ding_flusen, lebens_kissen, lebens_zahnstocher, lebens_leuchte, lebens_kabelschnitt, lebens_kabelrolle, Ort lebens_buchse.

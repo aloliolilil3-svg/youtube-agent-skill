@@ -47,7 +47,7 @@ Bei **Befehlen und Technik** gilt dieses Runbook, wo FORMAT.md abweicht (Stimme 
    nichts gebaut – dann eine andere Idee. Hat ein Skript einen Fehler: abbrechen und ihn im Abschluss
    melden.
 5. **Entscheidungen des Besitzers** ändert der Tageslauf nie: Sichtbarkeit (`privacy`), „Für Kinder“
-   (`made_for_kids`), die Markierungen `"studio"` und `"alt"` in Geschichten, die Reihenfolge der
+   (`made_for_kids`), die Markierungen `"studio"`, `"alt"` und `"pause"` in Geschichten, die Reihenfolge der
    Ideen in `studio/ideen.md`. Der Tageslauf darf nur: Ideen abhaken (Schritt 2) und eine Termin-Idee
    in ihrem Zeitfenster nach vorn in `studio/reihenfolge.json` setzen.
 6. **Im Zweifel nicht veröffentlichen.** Ein ausgefallener Tag ist besser als ein schlechtes oder
@@ -88,7 +88,7 @@ ein Schritt unten verschieden sind, gilt dieser Abschnitt:
 | 2.3.8 | Piper-Lautschrift gilt nur für Deutsch. Meldet Schritt 3 „Satz N klingt evtl. nicht ganz sauber“: Wort ändern oder `"aussprache"` ergänzen. |
 | 3 Stimme | Dieselben Befehle – `"sprache": "en"` genügt; dauert etwa 3–5 Minuten. Fehlt die Stimme: `python3 studio/tts.py --vorbereiten --sprache en` (einmal, ca. 4 GB). **Direkt danach** Wortzeiten messen, sonst laufen die Untertitel nach: `python3 studio/wortzeiten.py --stimme work/NNN.mp3 --zeiten work/NNN.zeiten.json`. V2/V3 (`--rate`) gibt es hier nicht. |
 | 4 Drehbuch | `studio/drehbuecher/en/`; Schilder und Texte im Bild englisch, deutsche Standard-Schilder überschreiben (`ENGLISCH.md` §5). Bekannte Figuren: `python3 studio/serien.py figur ID`. |
-| 5 und 6 Schlusskarte | Nur wenn ein weiterer Teil folgt, der schon geschrieben ist: beim Rendern **und** beim Schnitt `--nachlauf 3.3`, beim Schnitt dazu `--teilkarte "PART 2 COMING SOON…"` (richtige Nummer). Die Stimme darf dann höchstens `MAX` − 3,3 s lang sein. Sonst keine Karte und kein `--nachlauf`. |
+| 5 und 6 Schlusskarte | Nur wenn ein weiterer Teil folgt, der schon geschrieben ist: beim Rendern **und** beim Schnitt `--nachlauf 3.3`, beim Schnitt dazu `--teilkarte "PART 2 COMING SOON…"` (richtige Nummer). Die Stimme darf dann höchstens `MAX` − 3,3 s lang sein. Sonst keine Karte und kein `--nachlauf` – Ausnahme: fertige Drehbücher, deren Schluss über das letzte Wort hinausläuft (`--pruefen` meldet am Filmende „Einstellung ist nur … s lang“ oder „wird abgeschnitten“): dann überall `--nachlauf 3.3`, auch ohne Karte. |
 | 8 Übergabe | Zusammen mit dem Video auch `studio/marke/thumbnail-brief.png` senden (Vorschaubild für **alle** Videos) – `files` = [Video, Vorschaubild]. |
 | Zweiteiler | Dateien mit **derselben** Nummer: `NNN-stichwort-1.json`, `NNN-stichwort-2.json`; Titel „(Part 1/2)“, „(Part 2/2)“ bzw. „(Part 1)“, „(Part 2)“ … – sonst wie im Abschnitt „Zweiteiler“. |
 
@@ -454,7 +454,7 @@ Ist `STORY` ein Teil 1 („(Part 1)“, „(Part 1/2)“ oder „(Teil 1/2)“ i
 **2.3 Neue Geschichten schreiben** – so viele, wie `Neue Geschichten nötig` sagt (plus die aus 2.2,
 falls nötig), mit den nächsten freien Nummern, **eine nach der anderen** – jede wird gleich gespeichert.
 Dateiname `studio/stories/NNN-stichwort.json` (2–5 Wörter, klein, nur a–z, 0–9 und Bindestriche,
-ä→ae, ö→oe, ü→ue, ß→ss). Format (Deutsch, UTF-8, **nie** `"studio"` oder `"alt"` – die setzt nur
+ä→ae, ö→oe, ü→ue, ß→ss). Format (Deutsch, UTF-8, **nie** `"studio"`, `"alt"` oder `"pause"` – die setzt nur
 der Besitzer):
 
 ```json
