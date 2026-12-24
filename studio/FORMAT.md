@@ -507,3 +507,16 @@ Gelernt wird nur der Bauplan. Figuren, Welten, Namen, Sätze, Klänge und Musik 
 4. **Falsche Fährte:** Bis kurz vor Schluss glaubt der Zuschauer fest an eine andere Erklärung.
 5. **Zeitpunkt:** Haupt-Wendung in den letzten 20–30 Sekunden, dann als letztes Bild noch ein zweiter, kleiner Schlag (ein Satz, ein Gegenstand).
 6. **Probe vor dem Vertonen:** Kann man den Schluss nach der Hälfte erraten? Dann neu erfinden. Will man sofort nochmal von vorne schauen? Dann ist er gut.
+
+## Legenden der Welt (neue Serie, Wunsch des Besitzers, 24.12.2026: „genau diese animationsart … neue serie … neue kategorie … immer gruselige stimme und gruselige musik“)
+
+Je Folge eine echte Legende aus einem anderen Land, ≤ 1 Minute, Englisch, im flachen dunklen Cartoon-Stil – **nicht** in
+Blöcken. Alles dazu (Stil, Ton, Ablauf, nächste Länder): `studio/legenden/LIES-MICH.md`. Immer Gruselstimme, immer eigene
+Gruselmusik, immer passende Geräusche. Folgen entstehen automatisch, ohne Nachfrage. El Silbón (130) ist dieselbe Art
+Geschichte in Blockart; sein Pfiff (`silbon`, `silbon_fern`, `silbon_nah`) kommt jedes Mal, wenn sein Name fällt.
+
+## Bereiche im Video-Ordner (Wunsch des Besitzers, 24.12.2026)
+
+Jedes neue Video kommt in den einen Ordner (Link bleibt gleich) **und in seinen Bereich**: Blockstorys · Gruselstorys ·
+Grusel-Legenden · Götterstorys · Battles · Lebenstipps · Anime-Kämpfe. Zuordnung: `studio/ordner/kategorien.json`; jede neue
+Geschichten-Nummer sofort dort eintragen.

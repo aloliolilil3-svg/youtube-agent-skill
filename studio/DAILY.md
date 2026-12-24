@@ -68,6 +68,9 @@ Bei **Befehlen und Technik** gilt dieses Runbook, wo FORMAT.md abweicht (Stimme 
     Varianten (Schritt 2.3) und Bewertungen (Schritt 1.3), nur anhängen, und `gehirn/viral/DATUM.md` (1.1b). Aufgaben aus den anderen
     Abschnitten von `stand.md` sind für Arbeitssitzungen, nicht für den Tageslauf. Nie Schlüssel,
     E-Mail-Adressen oder private Daten ins Gehirn – das Repository ist öffentlich.
+12. **Serie „Legenden der Welt“ (Wunsch des Besitzers, 24.12.2026):** automatisch weiterführen, mindestens jede zweite neue Geschichte
+   ist eine Folge – neues Land, flacher dunkler Cartoon-Stil, Gruselstimme, eigene Gruselmusik, ≤ 1 Minute, Englisch. Ablauf und
+   nächste Länder: `studio/legenden/LIES-MICH.md`. (Statt Schritt 4–6 gilt der Ablauf dort.)
 
 ## Englisch – was bei jedem Schritt anders ist (Standard seit 23.12.2026)
 

@@ -9,15 +9,25 @@ def zettel(n):
     a,*r=n.split('-'); k=[a+'-'+n.split('-')[-1],a,a+'-'+'-'.join(r)] if n.split('-')[-1].isdigit() else [a]
     return next((p for x in k for p in [f'{S}/uebergabe/upload-{x}-en.md'] if os.path.exists(p)),None)
 L=[]
-for v in glob.glob(S+'/filme/*/*/*-en.mp4'):
-    n=os.path.basename(v)[:-7]; s=f'{S}/gh-check/studio/stories/en/{n}.json'
+PA={}   # Parts bis 1 Minute (teilen.py): ersetzen den langen Film
+for f in glob.glob(S+'/filme/*/*/parts/parts.json'):
+    for q in json.load(open(f)): PA[q['name']]=q; PA[q['story']]=None
+for v in glob.glob(S+'/filme/*/*/*-en.mp4')+glob.glob(S+'/filme/*/*/parts/*-en.mp4'):
+    n=os.path.basename(v)[:-7]
+    if n in PA:
+        q=PA[n]; z=f'{S}/uebergabe/upload-{n}-en.md'
+        if q and os.path.exists(z): L.append((1,os.path.getmtime(z),n,v,f"{S}/gh-check/studio/stories/en/{q['story']}.json"))
+        continue
+    s=f'{S}/gh-check/studio/stories/en/{n}.json'
     if not os.path.exists(s) or n[:3] in VOR or n in('093-monkey-king-1','093-monkey-king-2','094-god-of-wrath-1'): continue
     z=zettel(n)
     if not z: continue
     L.append((0 if n in ERSTE else 1,ERSTE.index(n) if n in ERSTE else os.path.getmtime(z),n,v,s))
 L.sort(); out=[]
 for _,_,n,v,s in L:
-    d=json.load(open(s)); q=f'{D}/{n}'; os.makedirs(q,exist_ok=True)
+    d=json.load(open(s))
+    if PA.get(n): d['title']=PA[n]['titel']; d['description']=PA[n]['text']+'\n'+d['description'].split('\n',1)[-1]; d['musik_tipp']=re.sub(r' *WICHTIG.*$','',d.get('musik_tipp','')).strip()
+    q=f'{D}/{n}'; os.makedirs(q,exist_ok=True)
     dauer=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v],capture_output=True,text=True).stdout)
     if not os.path.exists(q+'/bild.jpg'): subprocess.run(['ffmpeg','-v','error','-y','-ss','0.7','-i',v,'-frames:v','1','-vf','scale=360:-2','-q:v','4',q+'/bild.jpg'],check=True)
     if '--ohne' not in sys.argv and not os.path.exists(q+'/klein.mp4'):

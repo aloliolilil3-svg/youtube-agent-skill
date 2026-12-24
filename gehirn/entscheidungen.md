@@ -60,3 +60,4 @@ Neueste unten. Format: `- JJJJ-MM-TT: Entscheidung – Grund`.
 - 2026-12-23: Monkey King hat 6 statt 8 Teile, God of Wrath 3 statt 5: weniger, dafür dichtere und spannendere Teile (23.12.).
 - 2026-12-24: Ein Video-Ordner mit allen Videos, Link bleibt für immer gleich (Wunsch des Besitzers)
 - 2026-12-24: Ab sofort ist jedes Video höchstens 1 Minute lang; längere Geschichten kommen in mehreren Parts (Wunsch des Besitzers 24.12.2026).
+- 2026-12-24: Neue Serie „Legenden der Welt“ (131 Japan, 132 Bulgarien, dann weitere Länder): flacher dunkler Cartoon-Stil, immer Gruselstimme und eigene Gruselmusik, Englisch, ≤ 1 Minute, entsteht automatisch. Video-Ordner hat jetzt Bereiche; jedes neue Video kommt in seinen Bereich.

@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 79 · Requisit: 376 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
+Stand: Ort: 81 · Requisit: 382 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 91 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1092,6 +1092,39 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `erfinderwerkstat
 | `schild` | Warnschild an der Maschine (0.6 × 0.4 m), ohne Text „VORSICHT!“ |
 | `tafel` | Tafel an der linken Wand (2.4 × 1.2 m) – Formeln, Pläne, „E = Eis²“ |
 
+### `landstrasse_nacht`
+
+Feldweg der Llanos bei Nacht (Boden y 0, Weg x ±2.6, z 18 bis −46): dunkles hohes Gras, Holzzaun, Palmen, ferne Hügel, riesiger Vollmond hinten (z −50). mond = Durchmesser in m, mond_x/mond_y = Lage. lauf (m/s) = Landschaft zieht auf die Kamera zu (Gehen/Rennen). huette = beleuchtete Hütte hinten auf dem Weg (z −9).
+
+Art: **außen** · Standardlicht: `llanonacht` · Aliase: `dirt_road_night` · Kamera bleibt im Raum: x -6…6, y 0.12…18, z -20…30
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `mond` | Zahl (≥ 0, ≤ 40) | `13` | Durchmesser des Monds |
+| `mond_x` | Zahl (≥ -30, ≤ 30) | `6` | Mond seitlich |
+| `mond_y` | Zahl (≥ 0, ≤ 40) | `17` | Mond Höhe |
+| `lauf` | Zahl (≥ -20, ≤ 20) | `0` | Tempo der Landschaft |
+| `huette` | true/false | `false` | Hütte mit Licht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `hinten` | `[0,0,-6]` | 0° | stehen | – | weit hinten |
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte des Wegs |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Weg mit Mond |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `lebens_bad`
 
 Badezimmer aus Sicht eines Handys: riesige offene Toilette mit Wasser (Schüssel-Mitte x 0, z 0, Wasser bei y 1.5, Rand bei y 2.6), Spülkasten, Papierrolle rechts, Fenster links, Fliesen.
@@ -1759,6 +1792,35 @@ Art: **außen** · Standardlicht: `nachtfahrt` · Aliase: `river_under_the_world
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Boot von vorn, dahinter die Säulen |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `nachthuette`
+
+Holzhütte innen bei Nacht (Rückwand z −2.4, x ±3.2, Decke 3.5). Tür links hinten (Mitte x −1.5, 1.5 × 2.5 m), kleines Fenster rechts hinten (Mitte (1.5,1.75), roter Vorhang, der sich leise bewegt, dahinter Mondnacht), Tisch mit brennender Kerze rechts vorn (2.1,0,−0.9), Laterne an der Decke.
+
+Art: **innen** · Standardlicht: `kerzenhuette` · Aliase: `cabin_night` · Kamera bleibt im Raum: x -2.9…2.9, y 0.2…3.2, z -2…6.4
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kerze` | true/false | `true` | Kerze brennt |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0.6]` | 0° | stehen | – | mitten im Raum |
+| `tuer` | `[-1.5,0,-1.6]` | 0° | stehen | – | vor der Tür |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Hütte von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3428,6 +3490,14 @@ Gelber Stadtbus mit leuchtender Zielanzeige (Text) und Türen rechts. · Größe
 | `farbe` | Farbe | `#f7c600` |  |
 | `ziel` | Text (≤ 24 Zeichen) | `Linie 3  Schule` | Zielanzeige vorn |
 
+### `chilikerne`
+
+Rote Chilis und viele helle Kerne: oeffnen 0→1 = sie fliegen von vorn (0,1.3,3) in hohem Bogen und landen verstreut um den Ursprung (Radius 1.3 m) auf dem Boden. menge = wie viele liegen bleiben (gezählt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `chili_seeds`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `christbaum`
 
 Eckiger Weihnachtsbaum in vier quadratischen Etagen mit Würfel-Kugeln, funkelnder Lichterkette, goldener Girlande und eckigem Stern. · Größe ≈ 2.3 m · Halten: mit beiden Händen · Aliase: `eckbaum`
@@ -3571,6 +3641,16 @@ Eistüte mit ein bis drei bunten Kugeln. · Größe ≈ 0.4 m · Halten: mit ein
 | `kugeln` | ganze Zahl (≥ 1, ≤ 3) | `2` |  |
 | `farben` | Liste von Farben | `["#f6a5c0","#fff3c4","#8b5a3c"]` | Farben der Kugeln (von unten) |
 | `waffel` | true/false | `true` |  |
+
+### `eisenriegel`
+
+Schwerer Eisenriegel für die Hüttentür (Ursprung = Mitte des Riegels, Blick +Z; passt bei (−1.4,1.25,−2.2)); eine Block-Hand schiebt ihn. oeffnen 0→1 = Riegel schiebt zu (nach links ins Schloss). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `iron_bolt`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `hand` | true/false | `true` | Hand schiebt |
+| `haut` | Farbe | `#c98e64` | Hautfarbe |
 
 ### `eiswagen`
 
@@ -4216,6 +4296,15 @@ Holzkiste mit Querlatten. · Größe ≈ 0.6 m · Halten: mit beiden Händen · 
 |---|---|---|---|
 | `kante` | Zahl (≥ 0.2, ≤ 2) | `0.6` | Kantenlänge in m |
 
+### `hundeauge`
+
+Riesige Nahaufnahme eines Hundeauges (6 × 10 m Wand aus Fell-Würfeln, Auge Mitte (0,5,0), Blick +Z). In der Pupille spiegelt sich ein Mensch; oeffnen = daneben taucht die lange Gestalt mit Hut auf (Augen glimmen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `dog_eye`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `fell` | Farbe | `#8a5a34` | Fellfarbe |
+
 ### `hundeball`
 
 Roter Gummiball mit weißem Streifen (Ø ≈ 0.2 m) – zum Werfen, Fangen, allein im Gras liegen. · Größe ≈ 0.2 m · Halten: mit einer Hand · Aliase: `gummiball`, `roter_ball`
@@ -4366,6 +4455,14 @@ Klotziges Gerippe (1.8 m) mit glühenden Augen, blickt nach +Z; trägt Haare/Tuc
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | greift zu |
 | `tempo` | Zahl (≥ 0, ≤ 4) | `1` | wie stark es klappert |
 
+### `knochensack`
+
+Alter Sack voller Knochen mit Totenkopf (1.5 m hoch, Blick +Z). oeffnen = Knochen und Schädel schieben sich klappernd oben heraus. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bone_sack`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `knotenbeutel`
 
 Riesiger Leder-Proviantbeutel (2.4 m) mit einem absurd dicken Knoten. oeffnen = am Knoten wird gezerrt (der Beutel wackelt und dehnt sich, der Knoten hält). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `knotted_bag`
@@ -4465,6 +4562,16 @@ Lagerfeuer aus Holzscheiten im Steinkreis mit kantigen Flammen (bewegt) und warm
 |---|---|---|---|
 | `staerke` | Zahl (≥ 0, ≤ 2) | `1` | Größe der Flammen |
 | `licht` | Zahl (≥ 0, ≤ 3) | `1` | Stärke des Lichts |
+
+### `lampenhand`
+
+Block-Hand hält ein Handy mit eingeschalteter Lampe (Ich-Sicht, Unterarm kommt von unten vorn; Ursprung = Handy-Mitte, 0.5 m hoch, Rückseite mit Lampe zur Kamera +Z). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `phone_light_hand`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `haut` | Farbe | `#c98e64` | Hautfarbe |
+| `aermel` | Farbe | `#2f6f8a` | Ärmel |
 
 ### `langhand`
 
@@ -6902,6 +7009,14 @@ Wecker mit zwei Glocken und großem Zifferblatt (1 m hoch, Fuß y 0, Blick +Z). 
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `farbe` | Farbe | `#3a9a8a` | Gehäuse |
 | `klingelt` | true/false | `false` | klingelt |
+
+### `wegschatten`
+
+Lichtkegel einer Handylampe auf dem Boden (Ursprung = Füße der Kamera-Person, zeigt nach −Z) mit dem eigenen langen Schatten links; oeffnen = daneben wächst ein zweiter, viel längerer Schatten mit breitem Hut und Sack. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `road_shadows`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `weltallgesicht`
 
@@ -11193,6 +11308,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `kappe_rueckwaerts` | kopf | Baseballkappe verkehrt herum, Schirm hinten (Farbe: extra_farbe). |
 | `kapuzenpulli` | koerper | Kapuzenpulli: Kapuze im Nacken, weiße Kordeln, Bauchtasche und Bündchen – immer mit langen Ärmeln, in der Farbe des Oberteils. |
 | `katzenohren` | kopf | Haarreif mit Katzenohren (Farbe: extra_farbe, innen rosa). |
+| `knochensack_ruecken` | koerper | Großer Sack voller Knochen über der Schulter (Schädel und Knochen schauen heraus, Riemen quer über die Brust). |
 | `kochmuetze` | kopf | Weiße Kochmütze (Bäcker, Köchin). |
 | `koenigsumhang` | koerper | Schwerer wehender Umhang in extra_farbe mit hellem Fellkragen und Goldsaum (Könige, Champions). |
 | `kohlebart` | kopf | Kurzer, eckig gelockter schwarzer Bart (Schmied der Götter). |
@@ -11226,11 +11342,13 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `neonstiefel` | koerper | Hohe dunkle Stiefel mit Riemen und leuchtender Sohle (Leuchtfarbe: extra_farbe). |
 | `neonstirnband` | kopf | Dunkles Stirnband mit Metallplatte, Leuchtlinie und zwei wehenden Enden (Leuchtfarbe: extra_farbe). |
 | `neue_zaehne` | gesicht | Zwei riesige, blitzende neue Schneidezähne (Hasenzähne). |
+| `opabart` | gesicht | Voller weißer Großvater-Bart mit Schnurrbart und buschigen Brauen (gemalt). |
 | `partyhut` | kopf | Spitzer Partyhut mit Streifen und Bommel (Farbe: extra_farbe). |
 | `perlenkrone` | kopf | Flache Kaiserkrone mit Perlenschnüren vorn (Himmelskaiser, König der Toten). |
 | `pfeifermantel` | koerper | Langer, geschlossener Flickenmantel des Pfeifers: hoher Kragen, Knöpfe, bunte Flicken, zerfranste Säume, vorn eine rätselhafte Beule. |
 | `pfeifermantel_offen` | koerper | Der Flickenmantel weit geöffnet: innen warmes, goldenes Futter mit vielen Taschen, in jeder schläft ein vermisstes Kind (Schlafmützen, Ringelsocken). Passt nur zum Körper „pfeifer“. |
 | `pflaster` | gesicht | Pflaster auf der Wange (nach einem Sturz). |
+| `poncho_alt` | koerper | Zerfetzter, dunkelroter Poncho mit hellen Streifen und Fransen über dünnem Körper. |
 | `posttasche` | koerper | Pip, der verirrte Postbote: Gurt, große Brieftasche an der Hüfte mit herausschauenden Briefen und breiter Regenkragen (Taschenfarbe: extra_farbe). |
 | `riesenschnauzer` | kopf | Mächtiger geschwungener Schnurrbart (Greg); Farbe: extra_farbe. |
 | `robe` | koerper | Lange Robe mit weiten Ärmeln und Goldkante in „extra_farbe“ (Meister, Beamte, Könige). |
@@ -11256,6 +11374,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `schwimmring` | koerper | Rot-weißer Schwimmring um den Bauch (Farbe: extra_farbe). |
 | `siegesfluegel` | koerper | Zwei große Flügel aus eckigen Federn in „extra_farbe“ (Nike, die Siegerin). |
 | `silberruestung` | koerper | Silberne Himmels-Rüstung mit blauen Kanten (Himmelssoldaten, Donnerkönig). |
+| `silbon_gesicht` | gesicht | Eingefallenes, knochenbleiches Gesicht mit tiefen eckigen Augenhöhlen, glimmenden Bernstein-Punkten und einem langen Riss. |
 | `sommersprossen` | gesicht | Sommersprossen auf den Wangen. |
 | `sonnenbrille` | kopf | Coole dunkle Sonnenbrille. |
 | `sonnenbrille_stirn` | kopf | Dunkle Sonnenbrille, hochgeschoben auf die Stirn – Augen frei („Sie hat doch geguckt!“). |
@@ -11268,6 +11387,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `stirnband` | kopf | Sport-Stirnband (Farbe: extra_farbe). |
 | `stirnmal` | gesicht | Kleines goldenes Zeichen auf der Stirn (Sagenwesen). |
 | `stirnreif_eisen` | kopf | Schlichter Eisenreif mit Blitz-Rune über der Stirn. |
+| `strohhut_alt` | kopf | Breiter, alter Strohhut mit ausgefranster Krempe und dunklem Band (Llanos). |
 | `tarnhelm` | kopf | Dunkler Helm des Totenkönigs mit violettem Glimmen; das Gesicht bleibt frei (Perseus). |
 | `tigerrock` | koerper | Kurzer Rock aus Tigerfell (orange mit schwarzen Streifen) und Gürtel. |
 | `totenkrone` | kopf | Hohe schwarze Krone mit Goldzacken und violetten Steinen. |
@@ -11383,6 +11503,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `innen_nacht` | Drinnen nachts: Lampen an, draußen dunkel. | `night_interior` |
 | `inselabend` | Abendsonne auf der Insel der Medusa: goldrosa Himmel, warmes Seitenlicht, lange Schatten. | – |
 | `inselmond` | Mondnacht auf der Insel der Medusa: tiefblauer Himmel, helles Silberlicht, grünliche Schatten. | – |
+| `kerzenhuette` | Holzhütte bei Kerzenlicht: warmes, enges Licht, dunkle Ecken. | – |
 | `krachabend` | Neon-Abend auf dem Krachplatz (wie neonabend). | – |
 | `krachfinale` | Großes Finale (wie neonboss). | – |
 | `laterne_aus` | Laterne und Sonne sind aus: fast schwarz, nur ein kalter blauer Rand. | – |
@@ -11393,6 +11514,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `lebens_studio` | Trickfilm-Studio: weiches warmes Hauptlicht von links vorn, kühle Kante von hinten, klare Farben (Lebenstipps in 3D). | `studio_film` |
 | `lebens_studio_dunkel` | Trickfilm-Studio, dramatisch: dunkles Blauviolett, hartes Licht von unten rechts – für fiese Momente. | `studio_boese` |
 | `lebens_wintertag` | Trickfilm-Studio, Wintermorgen: tiefe warme Sonne, blaue Schatten, blauer Himmel. | `studio_winter` |
+| `llanogrusel` | Wie llanonacht, aber fast schwarz: Mond im Rücken, nur kaltes Streiflicht auf der Gestalt. | – |
+| `llanonacht` | Vollmondnacht auf dem Land: schwarzblauer Himmel, kaltes Mondlicht, Gesichter lesbar, dunkler Dunst. | – |
 | `mantellicht` | Warmes Laternenlicht mitten in der Nacht: der Blick in den Mantel des Pfeifers (geborgen, golden), hinten violette Nacht. | – |
 | `mitternachtszimmer` | Kinderzimmer um Mitternacht: kleine Lampe an, Fenster schwarzblau, Gesichter gut lesbar. | – |
 | `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |

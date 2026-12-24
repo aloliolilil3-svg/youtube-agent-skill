@@ -1,0 +1,2626 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "El Silbón: If He Sounds Far, He’s Close… 😨",
+ "geschichte": "en/130-el-silbon",
+ "zufall": 1301,
+ "figuren": {
+  "pf": {
+   "name": "El Silbon",
+   "koerper": "pfeifer",
+   "alter": "erwachsen",
+   "haut": "#c9cdc4",
+   "haare": "glatze",
+   "haarfarbe": "#1a1518",
+   "oberteil": "#3c2a26",
+   "aermel": "lang",
+   "hose": "#231d1c",
+   "schuhe": "#17110f",
+   "extras": [
+    "silbon_gesicht",
+    "strohhut_alt",
+    "poncho_alt",
+    "knochensack_ruecken"
+   ]
+  },
+  "pi": {
+   "name": "El Silbon",
+   "koerper": "pfeifer",
+   "alter": "erwachsen",
+   "groesse": 0.84,
+   "haut": "#c9cdc4",
+   "haare": "glatze",
+   "haarfarbe": "#1a1518",
+   "oberteil": "#3c2a26",
+   "aermel": "lang",
+   "hose": "#231d1c",
+   "schuhe": "#17110f",
+   "extras": [
+    "silbon_gesicht",
+    "strohhut_alt",
+    "poncho_alt"
+   ]
+  },
+  "du": {
+   "name": "You",
+   "alter": "teen",
+   "haut": "#c98e64",
+   "haare": "strubbel",
+   "haarfarbe": "#1f1512",
+   "augenfarbe": "#5a3420",
+   "oberteil": "#2f6f8a",
+   "aermel": "lang",
+   "hose": "#2a3350",
+   "schuhe": "#e8e4da",
+   "extras": [
+    "heldenaugen",
+    "kapuzenpulli"
+   ]
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "#b57c54",
+   "haare": "kurz",
+   "haarfarbe": "#e8e4dc",
+   "augenfarbe": "#4a2c1a",
+   "oberteil": "#e4d8bc",
+   "aermel": "lang",
+   "hose": "#5a4634",
+   "schuhe": "#3a2a20",
+   "extras": [
+    "strohhut_alt",
+    "heldenaugen",
+    "opabart"
+   ],
+   "extra_farbe": "#e8e4dc"
+  },
+  "hund": {
+   "name": "Dog",
+   "koerper": "hund",
+   "groesse": 1.35,
+   "fell": "#b9793f",
+   "fell2": "#ecd2a4",
+   "muster": "flecken",
+   "halsbandfarbe": "#d8342f"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 24,
+    "mond_x": 0,
+    "mond_y": 11
+   },
+   "licht": "llanogrusel",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "anschauen",
+     "von": 0.05,
+     "dauer": 1.2,
+     "ziel": "kamera"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.05,
+       7.3
+      ],
+      "blick": [
+       0,
+       3.0,
+       3
+      ],
+      "pos_ende": [
+       0,
+       1.35,
+       12.6
+      ],
+      "blick_ende": [
+       0,
+       2.75,
+       3
+      ],
+      "fov": 40
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": 0.02,
+     "bis": 1.23,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": 0.02,
+     "bis": 1.23,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S01~sound-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 24,
+    "mond_x": 0,
+    "mond_y": 11
+   },
+   "licht": "llanonacht",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.35,
+      0,
+      3
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 180
+    },
+    "hund": {
+     "pos": [
+      0.75,
+      0,
+      3.2
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "umschauen",
+     "von": "S01~sound",
+     "dauer": 1.6,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leine",
+     "von": "S01~sound-0.1",
+     "dauer": 2.4,
+     "an": "du.hand_rechts",
+     "zu": "hund"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S01~sound-0.1",
+     "bis": 3.65,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S01~sound-0.1",
+     "bis": 3.65,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.9,
+       11.5
+      ],
+      "blick": [
+       0,
+       1.75,
+       -4
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pfiff",
+   "von": "S01.ende-0.05",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 24,
+    "mond_x": 0,
+    "mond_y": 11
+   },
+   "licht": "llanogrusel",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "pfiff",
+     "von": "S01.ende",
+     "dauer": 1.5,
+     "ausdruck": "pfeifen_stark"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S01.ende+0.1",
+     "dauer": 0.9,
+     "an": "pf.gesicht"
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S01.ende+0.7",
+     "dauer": 0.86,
+     "an": "pf.gesicht"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S01.ende-0.05",
+     "bis": 5.28,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S01.ende-0.05",
+     "bis": 5.28,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       2.75,
+       7.4
+      ],
+      "blick": [
+       0,
+       2.95,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 24,
+    "mond_x": 0,
+    "mond_y": 11
+   },
+   "licht": "llanogrusel",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "gehen_zu",
+     "von": "S02-0.05",
+     "dauer": 1.9,
+     "ziel": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EL SILBÓN",
+     "von": "S02~Silbón-0.05",
+     "bis": 7.46,
+     "bild_y": 0.13,
+     "breite": 0.86,
+     "farbe": "#ff4a3a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S02-0.1",
+     "bis": 7.46,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S02-0.1",
+     "bis": 7.46,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.75,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heim",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 11,
+    "mond_x": -9,
+    "mond_y": 15
+   },
+   "licht": "llanonacht",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.4,
+      0,
+      5
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    },
+    "hund": {
+     "pos": [
+      0.7,
+      0,
+      5.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "gehen_zu",
+     "von": "S03-0.1",
+     "dauer": 2.2,
+     "ziel": [
+      -0.4,
+      0,
+      1.2
+     ]
+    },
+    {
+     "wer": "hund",
+     "was": "gehen_zu",
+     "von": "S03-0.1",
+     "dauer": 2.2,
+     "ziel": [
+      0.7,
+      0,
+      1.6
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leine",
+     "von": "S03-0.1",
+     "dauer": 2.17,
+     "an": "du.hand_rechts",
+     "zu": "hund"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S03-0.1",
+     "bis": 9.66,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S03-0.1",
+     "bis": 9.66,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.0,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       4
+      ],
+      "pos_ende": [
+       0.6,
+       1.8,
+       9.6
+      ],
+      "blick_ende": [
+       0,
+       1.35,
+       1
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohren",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 11,
+    "mond_x": 9,
+    "mond_y": 15
+   },
+   "licht": "llanonacht",
+   "figuren": {
+    "hund": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hund",
+     "was": "umschauen",
+     "von": "S04-0.05",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.0,
+       7.0
+      ],
+      "blick": [
+       0,
+       0.95,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S04-0.1",
+     "bis": 11.39,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S04-0.1",
+     "bis": 11.39,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  },
+  {
+   "id": "fern",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 22,
+    "mond_x": 0,
+    "mond_y": 9.5
+   },
+   "licht": "llanonacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      -17
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "anschauen",
+     "von": "S05.ende-0.1",
+     "dauer": 1.3,
+     "ziel": "kamera"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S05.ende",
+     "dauer": 1.1,
+     "an": "pf.gesicht"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S05-0.1",
+     "bis": 14.02,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S05-0.1",
+     "bis": 14.02,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.5,
+       13
+      ],
+      "blick": [
+       0,
+       2.6,
+       -6
+      ],
+      "pos_ende": [
+       0.2,
+       1.5,
+       5
+      ],
+      "blick_ende": [
+       0,
+       2.4,
+       -17
+      ],
+      "fov": 34
+     }
+    }
+   ]
+  },
+  {
+   "id": "lampe",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 0
+   },
+   "licht": "llanogrusel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ws",
+     "typ": "wegschatten",
+     "pos": [
+      0,
+      0,
+      5.5
+     ],
+     "offen": 0
+    },
+    {
+     "id": "lh",
+     "typ": "lampenhand",
+     "pos": [
+      0.42,
+      1.38,
+      6.55
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ws",
+     "von": "S06~quieter-0.15",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S06-0.1",
+     "bis": 16.08,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S06-0.1",
+     "bis": 16.08,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       7.7
+      ],
+      "blick": [
+       0,
+       0.1,
+       1.2
+      ],
+      "pos_ende": [
+       0,
+       2.25,
+       7.3
+      ],
+      "blick_ende": [
+       0,
+       0.1,
+       0.8
+      ],
+      "fov": 56,
+      "wackeln": 0.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 11,
+    "mond_x": 9,
+    "mond_y": 15
+   },
+   "licht": "llanonacht",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.65,
+      0,
+      2.6
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 20
+    },
+    "hund": {
+     "pos": [
+      0.65,
+      0,
+      3.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hund",
+     "was": "zittern",
+     "von": "S07~stops-0.05",
+     "dauer": 1.5,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "du",
+     "was": "anschauen",
+     "von": "S07~dog",
+     "dauer": 1.2,
+     "ziel": "hund"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leine",
+     "von": "S07-0.1",
+     "dauer": 2.05,
+     "an": "du.hand_rechts",
+     "zu": "hund"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S07-0.1",
+     "bis": 18.15,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S07-0.1",
+     "bis": 18.15,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.25,
+       9.6
+      ],
+      "blick": [
+       0.15,
+       1.05,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 0
+   },
+   "licht": "llanogrusel",
+   "figuren": {
+    "hund": {
+     "pos": [
+      -0.4,
+      0,
+      3
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 50
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hund",
+     "was": "erstarren",
+     "von": "S08-0.05",
+     "dauer": 1.1,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.05,
+       7.4
+      ],
+      "blick": [
+       0,
+       0.95,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S08-0.1",
+     "bis": 19.57,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S08-0.1",
+     "bis": 19.57,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  },
+  {
+   "id": "auge1",
+   "von": "S08~right-0.12",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 0
+   },
+   "licht": "llanogrusel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "hundeauge",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S08~beside-0.2",
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S08~right-0.12",
+     "bis": 20.85,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S08~right-0.12",
+     "bis": 20.85,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5,
+       9.6
+      ],
+      "blick": [
+       0,
+       5,
+       0
+      ],
+      "pos_ende": [
+       0.05,
+       5,
+       7.2
+      ],
+      "blick_ende": [
+       0.1,
+       5,
+       0
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "nachthuette"
+   },
+   "licht": "kerzenhuette",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "melden",
+     "von": "S09~Grandpas-0.2",
+     "dauer": 1.3,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ],
+   "effekte": []
+  },
+  {
+   "id": "nah",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 20,
+    "mond_x": 0,
+    "mond_y": 9
+   },
+   "licht": "llanonacht",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.5,
+      0,
+      5
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "pf": {
+     "pos": [
+      0.6,
+      0,
+      -16
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "kopf_halten",
+     "von": "S10-0.05",
+     "dauer": 1.6,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "du",
+     "was": "umschauen",
+     "von": "S10~he-0.1",
+     "dauer": 1.5,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S10~he",
+     "dauer": 1.0,
+     "an": "pf.gesicht"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLOSE = FAR",
+     "von": "S10~close-0.1",
+     "bis": 26.62,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S10-0.1",
+     "bis": 26.62,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S10-0.1",
+     "bis": 26.62,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.65,
+       10.8
+      ],
+      "blick": [
+       0.1,
+       1.7,
+       4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weit",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 20,
+    "mond_x": 0,
+    "mond_y": 9
+   },
+   "licht": "llanogrusel",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.45,
+      0,
+      5
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    },
+    "pf": {
+     "pos": [
+      0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "anschauen",
+     "von": "S11-0.05",
+     "dauer": 1.1,
+     "ziel": "kamera",
+     "ausdruck": "besorgt"
+    },
+    {
+     "wer": "du",
+     "was": "erstarren",
+     "von": "S11~close-0.1",
+     "dauer": 0.9,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FAR = CLOSE",
+     "von": "S11~far-0.1",
+     "bis": 29.1,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#ff4a3a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S11-0.1",
+     "bis": 29.1,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S11-0.1",
+     "bis": 29.1,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.5,
+       8.9
+      ],
+      "blick": [
+       -0.45,
+       1.5,
+       5
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S11~close-0.4",
+     "kamera": {
+      "pos": [
+       0.1,
+       1.75,
+       11.4
+      ],
+      "blick": [
+       0.1,
+       2.15,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opanah",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "nachthuette"
+   },
+   "licht": "kerzenhuette",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "fluestern",
+     "von": "S12-0.05",
+     "dauer": 1.3,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.7,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.62,
+       0.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ],
+   "effekte": []
+  },
+  {
+   "id": "schatten2",
+   "von": "S12~he-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 0
+   },
+   "licht": "llanogrusel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ws",
+     "typ": "wegschatten",
+     "pos": [
+      0,
+      0,
+      5.5
+     ],
+     "offen": 1
+    },
+    {
+     "id": "lh",
+     "typ": "lampenhand",
+     "pos": [
+      0.42,
+      1.38,
+      6.55
+     ],
+     "offen": 0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       7.5
+      ],
+      "blick": [
+       0,
+       0.1,
+       1.0
+      ],
+      "pos_ende": [
+       0.25,
+       2.2,
+       6.9
+      ],
+      "blick_ende": [
+       0.6,
+       0.1,
+       0.6
+      ],
+      "fov": 54,
+      "wackeln": 0.3
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S12~he-0.1",
+     "bis": 31.63,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S12~he-0.1",
+     "bis": 31.63,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 0
+   },
+   "licht": "llanogrusel",
+   "figuren": {
+    "du": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "erstarren",
+     "von": "S13-0.05",
+     "dauer": 1.8,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.65,
+       6.9
+      ],
+      "blick": [
+       0,
+       1.6,
+       3
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S13-0.1",
+     "bis": 33.75,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S13-0.1",
+     "bis": 33.75,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  },
+  {
+   "id": "dreh",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 20,
+    "mond_x": 0,
+    "mond_y": 9
+   },
+   "licht": "llanogrusel",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.15,
+      0,
+      4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "hund": {
+     "pos": [
+      0.95,
+      0,
+      4.3
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "drehen",
+     "von": "S14~turn-0.15",
+     "dauer": 0.35,
+     "richtung": 180
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leine",
+     "von": "S14-0.1",
+     "dauer": 1.57,
+     "an": "du.hand_rechts",
+     "zu": "hund"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S14-0.1",
+     "bis": 35.34,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S14-0.1",
+     "bis": 35.34,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.85,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riese",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 24,
+    "mond_x": 0,
+    "mond_y": 11
+   },
+   "licht": "llanogrusel",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "anschauen",
+     "von": "S15~much",
+     "dauer": 1.2,
+     "ziel": "kamera"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.6,
+       8.6
+      ],
+      "blick": [
+       0,
+       0.7,
+       2.4
+      ],
+      "pos_ende": [
+       0.15,
+       1.1,
+       7.6
+      ],
+      "blick_ende": [
+       0,
+       3.0,
+       2.4
+      ],
+      "fov": 46
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S15-0.1",
+     "bis": 37.45,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S15-0.1",
+     "bis": 37.45,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  },
+  {
+   "id": "sack",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 0
+   },
+   "licht": "llanogrusel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "knochensack",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0,
+     "groesse": 1.25
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sa",
+     "von": "S16~sack-0.05",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S16-0.1",
+     "bis": 39.79,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S16-0.1",
+     "bis": 39.79,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.75,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chili",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 20,
+    "mond_x": 0,
+    "mond_y": 9
+   },
+   "licht": "llanonacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    },
+    "du": {
+     "pos": [
+      -0.85,
+      0,
+      5.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ch",
+     "typ": "chilikerne",
+     "pos": [
+      0.25,
+      0,
+      1.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "anime_schlag",
+     "von": "S17~throw-0.2",
+     "dauer": 0.7,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ch",
+     "von": "S17~throw+0.08",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S17-0.1",
+     "bis": 42.07,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S17-0.1",
+     "bis": 42.07,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehlt",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 20,
+    "mond_x": 0,
+    "mond_y": 9
+   },
+   "licht": "llanogrusel",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "pusten",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ch",
+     "typ": "chilikerne",
+     "pos": [
+      0,
+      0,
+      2.9
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "knien",
+     "von": "S18-0.08",
+     "dauer": 2.3,
+     "ausdruck": "pusten"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1… 2… 3…",
+     "von": "S18~counts-0.05",
+     "bis": 44.46,
+     "bild_y": 0.13,
+     "breite": 0.7,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S18-0.1",
+     "bis": 44.46,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S18-0.1",
+     "bis": 44.46,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.5,
+       7.9
+      ],
+      "blick": [
+       0,
+       1.05,
+       1.6
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "renn",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 11,
+    "mond_x": -9,
+    "mond_y": 15,
+    "lauf": 7
+   },
+   "licht": "llanonacht",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.4,
+      0,
+      3
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "hund": {
+     "pos": [
+      0.8,
+      0,
+      3.5
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "rennen_zu",
+     "von": "S19-0.1",
+     "dauer": 1.1,
+     "ziel": [
+      -0.4,
+      0,
+      5.6
+     ],
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "hund",
+     "was": "rennen_zu",
+     "von": "S19-0.1",
+     "dauer": 1.1,
+     "ziel": [
+      0.8,
+      0,
+      6.1
+     ],
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leine",
+     "von": "S19-0.1",
+     "dauer": 1.01,
+     "an": "du.hand_rechts",
+     "zu": "hund"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S19-0.1",
+     "bis": 45.49,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S19-0.1",
+     "bis": 45.49,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       3.4
+      ],
+      "pos_ende": [
+       0.2,
+       1.5,
+       12.4
+      ],
+      "blick_ende": [
+       0,
+       1.25,
+       5.6
+      ],
+      "fov": 42,
+      "wackeln": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 11,
+    "mond_x": -9,
+    "mond_y": 15,
+    "huette": true
+   },
+   "licht": "llanonacht",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.6,
+      0,
+      1
+     ],
+     "ausdruck": "panik",
+     "richtung": 180
+    },
+    "hund": {
+     "pos": [
+      0.5,
+      0,
+      1.5
+     ],
+     "ausdruck": "panik",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "rennen_zu",
+     "von": "S20-0.1",
+     "dauer": 1.3,
+     "ziel": [
+      -0.7,
+      0,
+      -6.6
+     ]
+    },
+    {
+     "wer": "hund",
+     "was": "rennen_zu",
+     "von": "S20-0.1",
+     "dauer": 1.3,
+     "ziel": [
+      0.2,
+      0,
+      -6.2
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       2.3,
+       10
+      ],
+      "blick": [
+       0,
+       1.7,
+       -6
+      ],
+      "pos_ende": [
+       0.4,
+       2.0,
+       3
+      ],
+      "blick_ende": [
+       -0.2,
+       1.6,
+       -9
+      ],
+      "fov": 46
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S20-0.1",
+     "bis": 46.7,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S20-0.1",
+     "bis": 46.7,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  },
+  {
+   "id": "riegel",
+   "von": "S20~lock-0.2",
+   "ort": {
+    "name": "nachthuette"
+   },
+   "licht": "kerzenhuette",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "eisenriegel",
+     "pos": [
+      -1.42,
+      1.25,
+      -2.18
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ri",
+     "von": "S20~lock-0.05",
+     "dauer": 0.28,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S20~lock-0.2",
+     "bis": 47.9,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S20~lock-0.2",
+     "bis": 47.9,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.25,
+       1.45,
+       0.9
+      ],
+      "blick": [
+       -1.4,
+       1.18,
+       -2.2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sicher",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "nachthuette"
+   },
+   "licht": "kerzenhuette",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.55,
+      0,
+      0.2
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    },
+    "hund": {
+     "pos": [
+      0.75,
+      0,
+      0.8
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "anime_keuchen",
+     "von": "S21-0.05",
+     "dauer": 1.4,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.55,
+       6.2
+      ],
+      "blick": [
+       0.1,
+       1.2,
+       0.2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S21-0.1",
+     "bis": 49.65,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S21-0.1",
+     "bis": 49.65,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  },
+  {
+   "id": "fenster",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "nachthuette"
+   },
+   "licht": "kerzenhuette",
+   "figuren": {},
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       1.75,
+       2.8
+      ],
+      "blick": [
+       1.4,
+       1.72,
+       -2.4
+      ],
+      "pos_ende": [
+       1.35,
+       1.75,
+       0.2
+      ],
+      "blick_ende": [
+       1.45,
+       1.74,
+       -2.4
+      ],
+      "fov": 42
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S22-0.1",
+     "bis": 52.99,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S22-0.1",
+     "bis": 52.99,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  },
+  {
+   "id": "knurrt",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "nachthuette"
+   },
+   "licht": "kerzenhuette",
+   "figuren": {
+    "hund": {
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hund",
+     "was": "bellen",
+     "von": "S23~staring-0.1",
+     "dauer": 1.2,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.15,
+       5.2
+      ],
+      "blick": [
+       0,
+       0.95,
+       0.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S23-0.1",
+     "bis": 55.04,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S23-0.1",
+     "bis": 55.04,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  },
+  {
+   "id": "auge2",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "nachthuette"
+   },
+   "licht": "kerzenhuette",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "hundeauge",
+     "pos": [
+      0,
+      -3.3,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S24~behind-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S24-0.1",
+     "bis": 56.63,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S24-0.1",
+     "bis": 56.63,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "pos_ende": [
+       0.1,
+       1.7,
+       4.6
+      ],
+      "blick_ende": [
+       0.25,
+       1.7,
+       0
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinter",
+   "von": "S24.ende+0.75",
+   "ort": {
+    "name": "nachthuette"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "du": {
+     "pos": [
+      -0.35,
+      0,
+      1.1
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    },
+    "pi": {
+     "pos": [
+      0.35,
+      0,
+      -0.5
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "du",
+     "was": "erstarren",
+     "von": "S24.ende+0.8",
+     "dauer": 2.4,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       5.9
+      ],
+      "blick": [
+       0.05,
+       1.85,
+       0.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:51 AM",
+     "von": "S24.ende+0.75",
+     "bis": "S24.ende+3.0",
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S24.ende+0.75",
+     "bis": "S24.ende+3.0",
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
