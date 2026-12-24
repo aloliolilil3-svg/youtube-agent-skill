@@ -176,6 +176,8 @@ Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1�
   Fredoka 700 oder Lilita One); weiß, ≈ 4 px schwarzer Rand (Q1, Q2), weicher Schatten ≈ 5 px nach unten (S); keine
   Animation, keine Satzzeichen. Wechsel genau am Wortanfang, das Wort bleibt in Pausen stehen; aus, wenn Schrift im
   Bild die Pointe trägt (Q1).
+- Reden Gegenstände mit großem Gesicht (Lebenstipps), verdeckt das Wort sonst Augen oder Mund: in der Geschichte
+  `"untertitel_hoehe": 0.74` setzen (erlaubt 0.5–0.78).
 - Für Autoren: **Wörter bis 18 Buchstaben** passen in voller Größe, längere schrumpfen (Q2). Gesichter und Pointen
   nicht in die Bildzone 54–63 % legen (Untertitel-Band des Beispiels plus Rand, S). Viele schauen ohne Ton
   (US-Umfrage 2019: 69 % in der Öffentlichkeit, Q22); dass ein Wort besser wirkt als drei, ist ein Erfahrungswert.

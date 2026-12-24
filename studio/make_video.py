@@ -99,6 +99,7 @@ HOOK_MARGIN = {"gameplay": 260, "scene": 150}  # Abstand des Hooks von oben (Sze
 # Ein-Wort-Untertitel (FORMAT.md, Abschnitt 6; gemessen am Beispielvideo)
 WORD_CAP_PX = 64          # Höhe der Großbuchstaben in Pixeln (bei 1920)
 WORD_CENTER_Y = 0.584     # Mitte der Großbuchstaben bei 58,4 % der Bildhöhe („58 %“)
+WORD_CENTER_MIN, WORD_CENTER_MAX = 0.5, 0.78  # erlaubt für das Story-Feld „untertitel_hoehe“ (darunter: YouTube-Knöpfe)
 WORD_MAX_W = 0.86 * W     # breitere Wörter werden schmaler (bis 18 Buchstaben passen in voller Größe)
 WORD_OUTLINE = 4          # schwarzer Rand (px)
 WORD_SHADOW_Y = 5         # weicher Schatten so weit nach unten (px), halb durchsichtig
@@ -409,11 +410,11 @@ def word_style(font: FontInfo) -> tuple[float, float, float]:
 
 
 def build_word_ass(timings: dict, font: FontInfo | None = None, hook: str | None = None, voice: float = 0.0,
-                   hook_margin: int = HOOK_MARGIN["gameplay"]) -> str:
-    """Untertitel-Datei (ASS) mit genau einem Wort auf einmal (FORMAT.md, Abschnitt 6)."""
+                   hook_margin: int = HOOK_MARGIN["gameplay"], hoehe: float = WORD_CENTER_Y) -> str:
+    """Untertitel-Datei (ASS) mit genau einem Wort auf einmal (FORMAT.md, Abschnitt 6); hoehe = Wortmitte (0–1)."""
     font = font or read_font()
     size, unit, shift = word_style(font)
-    x, y = W // 2, WORD_CENTER_Y * H
+    x, y = W // 2, hoehe * H
     lines = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "ScaledBorderAndShadow: yes",
         "WrapStyle: 2", "",
@@ -560,6 +561,14 @@ def load_story(path: Path) -> dict:
     if not isinstance(story, dict) or not str(story.get("text", "")).strip():
         fail(f"Story {path} hat keinen Sprechtext im Feld „text“.")
     return story
+
+
+def untertitel_hoehe(story: dict) -> float:
+    """Höhe der Wort-Untertitel (0–1) aus dem Story-Feld „untertitel_hoehe“; ohne Feld der Normalwert."""
+    wert = story.get("untertitel_hoehe", WORD_CENTER_Y)
+    if isinstance(wert, bool) or not isinstance(wert, (int, float)) or not WORD_CENTER_MIN <= wert <= WORD_CENTER_MAX:
+        fail(f"„untertitel_hoehe“ in der Story muss eine Zahl von {WORD_CENTER_MIN} bis {WORD_CENTER_MAX} sein, nicht {wert!r}.")
+    return float(wert)
 
 
 def max_seconds(config: Path) -> float:
@@ -1401,7 +1410,7 @@ def main() -> None:
             except (OSError, KeyError, IndexError, struct.error, ZeroDivisionError) as e:
                 fail(f"Die Schrift {WORD_FONT_FILE} ist nicht lesbar ({type(e).__name__}).")
             ass = build_word_ass(timings, font, hook=None if a.film else story.get("hook"), voice=voice,
-                                 hook_margin=hook_margin)
+                                 hook_margin=hook_margin, hoehe=untertitel_hoehe(story))
             source_note += f", Untertitel: ein Wort ({len(caption_words(timings))} Wörter)"
             if karte is not None:
                 ass += karte_ass(karte, karte_start, total + 0.5, font)

@@ -11,6 +11,8 @@ Standbild/Schnitt, Fehlermeldungen und – an echten Bildern des fertigen Videos
 sehen ist, wo es steht, wie groß es ist und dass die Schrift aus studio/fonts/ benutzt wird.
 Temp-Dateien liegen im System-Temp-Ordner (Umgebungsvariable TMPDIR) und werden danach gelöscht.
 """
+import contextlib
+import io
 import json
 import os
 import shutil
@@ -480,6 +482,21 @@ class WordCaptionTest(unittest.TestCase):
         self.assertIn("\\blur", events[0])
         self.assertNotIn("Hook", "\n".join(events))
         self.assertIn("Hook", make_video.build_word_ass(TIMINGS, font, hook="Mein Hook", voice=5.0))
+
+    def test_untertitel_hoehe(self):
+        font = make_video.read_font()
+
+        def y(ass):
+            zeile = [x for x in ass.splitlines() if x.startswith("Dialogue: 1,")][0]
+            return float(zeile.split("\\pos(")[1].split(")")[0].split(",")[1])
+        normal = y(make_video.build_word_ass(TIMINGS, font))
+        tief = y(make_video.build_word_ass(TIMINGS, font, hoehe=0.74))
+        self.assertAlmostEqual(tief - normal, (0.74 - make_video.WORD_CENTER_Y) * make_video.H, delta=0.2)
+        self.assertEqual(make_video.untertitel_hoehe({}), make_video.WORD_CENTER_Y)
+        self.assertEqual(make_video.untertitel_hoehe({"untertitel_hoehe": 0.74}), 0.74)
+        for falsch in (0.9, 0.2, "unten", True, None):
+            with self.subTest(falsch=falsch), self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+                make_video.untertitel_hoehe({"untertitel_hoehe": falsch})
 
     def test_font_file(self):
         font = make_video.read_font()

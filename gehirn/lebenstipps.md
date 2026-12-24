@@ -73,3 +73,7 @@ Eigene Dateien, alle mit `lebens_` am Anfang: sprechende Dinge (`ding_handy`, `d
 - Flache Dinge (Pfanne) nie von hinten zeigen, sonst schauen die Augen durch.
 - Beschriftung nie über die Augen: Kamera etwas weiter weg.
 - Das erste Bild nah am Gesicht beginnen, nichts darf in der ersten Sekunde den Mund verdecken.
+
+## Untertitel bei Lebenstipps
+
+- `"untertitel_hoehe": 0.74` in jede Geschichte dieser Reihe schreiben: Das Wort steht dann unter dem Gesicht statt darauf. Schilder deshalb nicht zwischen 71 und 77 % der Bildhöhe setzen.
