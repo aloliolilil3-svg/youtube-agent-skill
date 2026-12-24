@@ -461,3 +461,15 @@ Vorbild sind 7 Referenz-Videos des Besitzers. Übernommen wird nur die Machart, 
   echter Grund, warum er gewinnen muss → verliert zuerst → kleines Zeichen → Verwandlung → der Stärkste hat plötzlich
   Angst → Geheimnis → offenes Ende mit einer Frage.
 - **Tempo:** ein Schnitt alle 1,3 bis 2,3 Sekunden (gemessen: 55 bis 175 Schnitte in 95 bis 237 s).
+
+## Coole Figuren (Wunsch des Besitzers, 24.12.2026: „mache die figuren bischen cooler auch im grossen und ganzen“)
+
+Ab jetzt trägt jede Hauptfigur in neuen Block-Geschichten etwas aus dem Helden-Paket (`engine/figuren-extra/neonkleidung.js`).
+
+- **Eine Leuchtfarbe je Figur** (`extra_farbe`), im ganzen Film gleich. Held und Gegner haben klar verschiedene Farben.
+- **Immer:** `heldenaugen` (große Augen mit farbiger Iris).
+- **Held:** `kampfjacke`, `neonstiefel`, dazu `neonstirnband` oder `neonkopfhoerer`; `rueckenschwert` oder `doppelklingen`.
+- **Champion, Rivale:** `neonruestung` + `kampfumhang`. **König:** `koenigsumhang` + `neonkrone`. **Endgegner:** `neonhoerner` + `handklinge`.
+- **Geheimnisvoll:** `kampfkapuze`. **Haare:** `heldenmaehne`, `windfrisur`, `kampfzopf`.
+- **Verwandlung sichtbar machen:** Der Held beginnt schlicht und bekommt sein Outfit Stück für Stück mit jedem Sieg.
+- Familie, Nachbarn und Lebenstipps bleiben normal angezogen – dann fallen die Helden mehr auf.

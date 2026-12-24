@@ -126,13 +126,16 @@ function baueMensch(ctx, a) {
   for (const name of a.extras || []) {
     const e = hole('accessoires', name);
     if (!e) continue;
-    if (e.zeichne) zusatz.push((x, P) => e.zeichne(x, P, { haarfarbe, farbe: extraFarbe }));
+    if (e.zeichne) zusatz.push((x, P) => e.zeichne(x, P, { haarfarbe, farbe: extraFarbe, augen: hex(a.augenfarbe, '#2b1d14') }));
     if (e.baue) {
       const o = e.baue(hctx, { farbe: extraFarbe, haarfarbe, kopf: kopfInfo, masse: m });
       if (!o) continue;
       if (e.ort === 'koerper') koerper.add(o); else kopf.add(o);
     }
   }
+
+  // Bewegte Kleidung (wehende Umhänge, pulsierende Lichter): Teile mit userData.lauf(t) laufen mit der Filmzeit
+  const bewegt = []; wurzel.traverse((o) => { if (o.userData && typeof o.userData.lauf === 'function') bewegt.push(o); });
 
   // Anker (Weltpositionen für Kamera, Effekte, Requisiten)
   const anker = {};
@@ -172,6 +175,7 @@ function baueMensch(ctx, a) {
       kipp.scale.set(s[0], s[1], s[2]);
     },
     setzeGesicht(P0, t) {
+      for (const o of bewegt) o.userData.lauf(t || 0);
       const P = quantisiereGesicht(P0);
       const phase = P.traenen > 0.01 ? Math.floor(t * 30) : 0;
       const key = gesichtsSchluessel(P, phase);
