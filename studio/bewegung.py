@@ -31,18 +31,23 @@ def aenderungen(film: pathlib.Path) -> list[float]:
 
 
 def bewerte(werte: list[float], saetze: list[dict], schnitt: float = 9.0) -> list[dict]:
-    """Je Satz: ruhige Bewegung (ohne Schnitte), Zahl der Schnitte, längste Ruhe in Sekunden."""
+    """Je Satz: ruhige Bewegung (ohne Schnitte), Zahl der Schnitte, längste Ruhe in Sekunden.
+
+    Ein Schnitt ist ein einzelner Ausschlag: deutlich größer als das Bild davor und danach. Bleibt die Änderung über
+    viele Bilder hoch (Sturm, Wirbel, schnelle Fahrt), ist das Bewegung und kein Schnitt."""
     aus = []
+    ist = [v >= schnitt and all(n < v * 0.6 for n in werte[max(0, k - 1):k] + werte[k + 1:k + 2]) for k, v in enumerate(werte)]
     for i, s in enumerate(saetze):
         a = int(s['start'] * FPS)
         b = int((saetze[i + 1]['start'] if i + 1 < len(saetze) else s['ende']) * FPS)
         w = werte[a + 1:max(b, a + 2)] or [0.0]
-        ohne = [v for v in w if v < schnitt] or [0.0]
+        cut = ist[a + 1:max(b, a + 2)] or [False]
+        ohne = [v for v, c in zip(w, cut) if not c] or [0.0]
         lang = lauf = 0
         for v in w:
             lauf = lauf + 1 if v < RUHIG * 0.5 else 0
             lang = max(lang, lauf)
-        aus.append({'nr': s['nr'], 'text': s['text'], 'start': s['start'], 'bewegung': sum(ohne) / len(ohne), 'schnitte': sum(v >= schnitt for v in w), 'ruhe': lang / FPS})
+        aus.append({'nr': s['nr'], 'text': s['text'], 'start': s['start'], 'bewegung': sum(ohne) / len(ohne), 'schnitte': sum(cut), 'ruhe': lang / FPS})
     return aus
 
 

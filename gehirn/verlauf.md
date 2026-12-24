@@ -79,3 +79,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-24 03:08 UTC: Lebenstipp 100 (wütender Kühlschrank, 44 s) fertig und geschickt. 105 Obst-Krimi in Arbeit.
 - 2026-12-24 04:12 UTC: 24.12.: Monkey King Teil 5 geschickt (165,6 s, 0 zu ruhige Sätze). Medusa Teil 1 in der Schlange, Teil 2+3 gezeichnet. Neue Geschichte 107 „Red Letter“ (2 Teile) geschrieben, Bauteile gebaut.
 - 2026-12-24 04:19 UTC: 24.12.: Monkey King Teil 6 (Finale) geschickt – Serie komplett.
+- 2026-12-24 04:44 UTC: 24.12.: 077 „The Wind Took My Brother“ geschickt. Prüfung bewegung.py verbessert: Sturm zählt jetzt als Bewegung, nicht als Schnitt.

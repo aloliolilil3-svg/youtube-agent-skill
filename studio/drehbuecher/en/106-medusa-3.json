@@ -238,7 +238,7 @@
     {
      "typ": "regen",
      "von": 0,
-     "dauer": 2.08,
+     "dauer": 2.39,
      "anzahl": 1100,
      "staerke": 1.6
     },
@@ -335,7 +335,7 @@
     {
      "typ": "regen",
      "von": "S02-0.1",
-     "dauer": 2.03,
+     "dauer": 2.01,
      "anzahl": 1100,
      "staerke": 1.6
     },
@@ -418,7 +418,7 @@
     {
      "typ": "regen",
      "von": "S03-0.1",
-     "dauer": 1.38,
+     "dauer": 1.78,
      "anzahl": 1100,
      "staerke": 1.6
     },
@@ -481,7 +481,7 @@
     {
      "typ": "regen",
      "von": "S05-0.1",
-     "dauer": 1.13,
+     "dauer": 1.55,
      "anzahl": 1100,
      "staerke": 1.6
     }
@@ -764,7 +764,7 @@
     {
      "typ": "regen",
      "von": "S09-0.1",
-     "dauer": 1.38,
+     "dauer": 1.84,
      "anzahl": 1100,
      "staerke": 1.6
     }
@@ -830,7 +830,7 @@
     {
      "typ": "platsch",
      "von": "S11~birdbath-0.1",
-     "dauer": 0.53,
+     "dauer": 0.7,
      "pos": [
       0,
       1.95,
@@ -842,7 +842,7 @@
     {
      "typ": "regen",
      "von": "S11-0.1",
-     "dauer": 0.83,
+     "dauer": 1.08,
      "anzahl": 1100,
      "staerke": 1.6
     },
@@ -916,7 +916,7 @@
     {
      "typ": "regen",
      "von": "S12-0.1",
-     "dauer": 1.43,
+     "dauer": 1.64,
      "anzahl": 1100,
      "staerke": 1.6
     },
@@ -1000,7 +1000,7 @@
     {
      "typ": "regen",
      "von": "S13-0.1",
-     "dauer": 1.73,
+     "dauer": 2.24,
      "anzahl": 1100,
      "staerke": 1.6
     },
@@ -1229,7 +1229,7 @@
     {
      "typ": "regen",
      "von": "S16-0.1",
-     "dauer": 2.03,
+     "dauer": 1.94,
      "anzahl": 1100,
      "staerke": 1.6
     },
@@ -1293,7 +1293,7 @@
     {
      "typ": "regen",
      "von": "S17-0.1",
-     "dauer": 2.03,
+     "dauer": 1.93,
      "anzahl": 1100,
      "staerke": 1.6
     },
@@ -1386,7 +1386,7 @@
     {
      "typ": "regen",
      "von": "S18-0.1",
-     "dauer": 2.03,
+     "dauer": 1.62,
      "anzahl": 1100,
      "staerke": 1.6
     },
@@ -1483,14 +1483,14 @@
     {
      "typ": "regen",
      "von": "S19-0.1",
-     "dauer": 1.73,
+     "dauer": 1.59,
      "anzahl": 1100,
      "staerke": 1.6
     },
     {
      "typ": "leuchten",
      "von": "S19~turned",
-     "dauer": 0.73,
+     "dauer": 1.1,
      "an": "medusa.gesicht",
      "farbe": "#7dff9a",
      "staerke": 0.7
@@ -1537,7 +1537,7 @@
     {
      "typ": "leuchten",
      "von": "S20-0.1",
-     "dauer": 0.83,
+     "dauer": 0.94,
      "an": "medusa.gesicht",
      "farbe": "#7dff9a",
      "staerke": 0.8
@@ -1693,7 +1693,7 @@
     {
      "typ": "regen",
      "von": "S22-0.1",
-     "dauer": 1.73,
+     "dauer": 1.84,
      "anzahl": 1100,
      "staerke": 1.6
     },
@@ -1702,7 +1702,7 @@
      "stil": "label",
      "text": "DO IT!",
      "von": "S22~do-0.1",
-     "bis": 35.52,
+     "bis": 38.28,
      "bild_x": 0.36,
      "bild_y": 0.09,
      "breite": 0.68,
@@ -1714,7 +1714,7 @@
      "stil": "label",
      "text": "DO IT!",
      "von": "S22~do+0.12",
-     "bis": 35.52,
+     "bis": 38.28,
      "bild_x": 0.62,
      "bild_y": 0.17,
      "breite": 0.68,
@@ -1791,16 +1791,16 @@
     {
      "kamera": {
       "pos": [
-       0.3,
+       0.05,
        2.05,
-       5.1
+       5.5
       ],
       "blick": [
-       0.22,
-       2.0,
+       0.05,
+       1.98,
        3.1
       ],
-      "fov": 38,
+      "fov": 40,
       "bewegung": "schnell_ran"
      }
     }
@@ -1851,14 +1851,14 @@
     {
      "typ": "regen",
      "von": "S24-0.1",
-     "dauer": 2.03,
+     "dauer": 1.68,
      "anzahl": 1100,
      "staerke": 1.6
     },
     {
      "typ": "funkeln",
      "von": "S24~shield-0.1",
-     "dauer": 0.53,
+     "dauer": 0.83,
      "an": "perseus.hand_links",
      "anzahl": 24
     }
@@ -1976,7 +1976,7 @@
      "stil": "balken",
      "text": "TURNING TO STONE",
      "von": "S26~waited-0.1",
-     "bis": 43.42,
+     "bis": 45.56,
      "start": 0,
      "ende": 100,
      "zaehlzeit": 1.6,
@@ -2090,7 +2090,7 @@
     {
      "typ": "goldstaub",
      "von": "S28-0.1",
-     "dauer": 1.43,
+     "dauer": 1.46,
      "pos": [
       0,
       1.5,
@@ -2575,7 +2575,7 @@
     {
      "typ": "goldstaub",
      "von": "S36-0.1",
-     "dauer": 1.73,
+     "dauer": 1.55,
      "pos": [
       0,
       1.4,
@@ -2657,7 +2657,7 @@
     {
      "typ": "leuchten",
      "von": "S37~right-0.1",
-     "dauer": 0.53,
+     "dauer": 0.79,
      "pos": [
       0.72,
       1.25,
@@ -2736,7 +2736,7 @@
      "typ": "bewegen",
      "requisit": "wt",
      "von": "S38-0.05",
-     "dauer": 0.78,
+     "dauer": 1.0,
      "nach": [
       0,
       0.25,
@@ -2748,14 +2748,14 @@
      "typ": "oeffnen",
      "requisit": "wt",
      "von": "S38~drop+0.35",
-     "dauer": 0.1,
+     "dauer": 0.39,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "anime_druckwelle",
      "von": "S38~drop+0.4",
-     "dauer": 0.1,
+     "dauer": 0.34,
      "pos": [
       0,
       0,
@@ -2891,14 +2891,14 @@
      "typ": "oeffnen",
      "requisit": "s1",
      "von": "S40~crack-0.05",
-     "dauer": 0.48,
+     "dauer": 0.5,
      "weit": 0.14,
      "federn": false
     },
     {
      "typ": "wuerfel_zerfall",
      "von": "S40~crack",
-     "dauer": 0.43,
+     "dauer": 0.59,
      "pos": [
       0,
       1.4,
@@ -2917,7 +2917,7 @@
      "stil": "label",
      "text": "CRACK",
      "von": "S40~crack-0.05",
-     "bis": 62.52,
+     "bis": 66.23,
      "bild_y": 0.12,
      "breite": 0.75
     }
@@ -2973,7 +2973,7 @@
     {
      "typ": "wuerfel_zerfall",
      "von": "S41~finger",
-     "dauer": 0.73,
+     "dauer": 0.8,
      "pos": [
       -0.55,
       1.2,
@@ -2990,7 +2990,7 @@
     {
      "typ": "goldstaub",
      "von": "S41-0.1",
-     "dauer": 1.13,
+     "dauer": 1.2,
      "pos": [
       -0.4,
       1.2,
@@ -3048,14 +3048,14 @@
      "typ": "oeffnen",
      "requisit": "s1",
      "von": "S42-0.05",
-     "dauer": 0.48,
+     "dauer": 0.5,
      "weit": 0.14,
      "federn": false
     },
     {
      "typ": "wuerfel_zerfall",
      "von": "S42~crack",
-     "dauer": 0.43,
+     "dauer": 0.61,
      "pos": [
       0,
       1.4,
@@ -3074,7 +3074,7 @@
      "stil": "label",
      "text": "CRACK",
      "von": "S42-0.05",
-     "bis": 64.22,
+     "bis": 68.36,
      "bild_y": 0.12,
      "breite": 0.85
     }
@@ -3132,7 +3132,7 @@
     {
      "typ": "goldstaub",
      "von": "S43-0.1",
-     "dauer": 1.13,
+     "dauer": 1.2,
      "pos": [
       0,
       1.8,
@@ -3195,7 +3195,7 @@
     {
      "typ": "goldstaub",
      "von": "S44-0.1",
-     "dauer": 2.93,
+     "dauer": 2.79,
      "pos": [
       0,
       1.4,
@@ -3207,7 +3207,7 @@
     {
      "typ": "konfetti",
      "von": "S44~breath-0.2",
-     "dauer": 0.63,
+     "dauer": 0.78,
      "pos": [
       0,
       4,
@@ -3463,7 +3463,7 @@
     {
      "typ": "herzen",
      "von": "S48~tall-0.2",
-     "dauer": 0.63,
+     "dauer": 1.14,
      "pos": [
       0.1,
       2.0,
@@ -3474,7 +3474,7 @@
     {
      "typ": "goldstaub",
      "von": "S48-0.1",
-     "dauer": 2.33,
+     "dauer": 2.4,
      "pos": [
       0,
       1.2,
@@ -3562,7 +3562,7 @@
     {
      "typ": "goldstaub",
      "von": "S49-0.1",
-     "dauer": 2.8,
+     "dauer": 2.55,
      "pos": [
       0,
       1.4,
@@ -3574,7 +3574,7 @@
     {
      "typ": "leuchten",
      "von": "S49~saw",
-     "dauer": 1.33,
+     "dauer": 1.32,
      "an": "medusa",
      "farbe": "#fff0c0",
      "staerke": 0.9
@@ -3824,7 +3824,7 @@
     {
      "typ": "leuchten",
      "von": "S52~took",
-     "dauer": 1.6,
+     "dauer": 1.3,
      "pos": [
       -0.35,
       0.9,
@@ -3899,7 +3899,7 @@
     {
      "typ": "leuchten",
      "von": "S53~looked-0.1",
-     "dauer": 0.53,
+     "dauer": 0.93,
      "pos": [
       0,
       0.8,
@@ -3964,7 +3964,7 @@
     {
      "typ": "frost",
      "von": "S54~once-0.05",
-     "dauer": 0.48,
+     "dauer": 0.81,
      "pos": [
       0,
       0,
@@ -4120,7 +4120,7 @@
     {
      "typ": "platsch",
      "von": "S56~birdbath-0.1",
-     "dauer": 0.53,
+     "dauer": 1.0,
      "pos": [
       0,
       2.8,
@@ -4180,7 +4180,7 @@
     {
      "typ": "goldstaub",
      "von": "S57-0.1",
-     "dauer": 2.33,
+     "dauer": 2.2,
      "pos": [
       0,
       2,
@@ -4257,7 +4257,7 @@
     {
      "typ": "funkeln",
      "von": "S58~shield-0.1",
-     "dauer": 0.53,
+     "dauer": 0.77,
      "an": "athena.hand_links",
      "anzahl": 30
     }
@@ -4384,7 +4384,7 @@
     {
      "typ": "funkeln",
      "von": "S60~me",
-     "dauer": 0.43,
+     "dauer": 0.59,
      "pos": [
       0,
       1.6,
@@ -4564,7 +4564,7 @@
     {
      "typ": "goldstaub",
      "von": "S62-0.1",
-     "dauer": 2.93,
+     "dauer": 2.98,
      "pos": [
       0,
       2,
@@ -4764,7 +4764,7 @@
     {
      "typ": "goldstaub",
      "von": "S65-0.1",
-     "dauer": 5.0,
+     "dauer": 4.78,
      "pos": [
       0,
       1.6,

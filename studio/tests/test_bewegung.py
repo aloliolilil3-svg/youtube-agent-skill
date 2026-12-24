@@ -44,6 +44,11 @@ class Bewertung(unittest.TestCase):
         self.assertEqual(zwei['bewegung'], 0.0)
         self.assertGreater(zwei['ruhe'], 1.0)
 
+    def test_sturm_ist_bewegung_und_kein_schnitt(self):
+        eins, _ = bw.bewerte([0.0] + [14.0, 15.0] * 15 + [2.0] * 30, SAETZE)
+        self.assertEqual(eins['schnitte'], 0)
+        self.assertGreater(eins['bewegung'], 9.0)
+
     def test_sehr_kurzer_satz_stuerzt_nicht_ab(self):
         s = [{'nr': 1, 'text': 'Oh.', 'start': 0.0, 'ende': 0.01}]
         self.assertEqual(len(bw.bewerte([0.0], s)), 1)
