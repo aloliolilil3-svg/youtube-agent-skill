@@ -129,6 +129,10 @@ Sprech-Pausen mit `pausen.py` (Satznummer = Sekunden) nach Schreck, Wendung und 
 **Grenzen:** Monster, Dunkelheit und Schreck sind erlaubt. Nie Blut, Verletzung, Tod oder etwas zum Nachmachen; am Ende
 Wärme oder ein geheimnisvolles Augenzwinkern.
 
+**Neu ab 24.12.2026 (Wunsch des Besitzers):**
+- Kämpfe: Ausholen, Treffer, Rückstoß, Trümmer – jeder Treffer hat Gewicht, die Umgebung reagiert, und jeder Kampf kippt mindestens zweimal.
+- Pip, der verirrte Postbote, läuft in jeder neuen Block-Geschichte 1–2 Mal kurz falsch durchs Bild (nie in den ersten 3 Sekunden, nie im wichtigsten Moment).
+
 ## 4. Hook-Formeln für Sekunde 0–2
 
 Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1–1,9 s · 9–10 Silben 1,4–1,9 s ·
@@ -278,8 +282,8 @@ Nebenfiguren: Mama, Papa (schusselig), Kuh Berta, Henne Rosine, Katze Wolle, Ham
   keine GROSSBUCHSTABEN-Köder, keine fremden Marken – Titel, Vorschaubild und Beschreibung dürfen nicht über den
   Inhalt täuschen (Q20). Muster: „Was wäre, wenn …?“ · „Bei uns …“ · „Wer hat …?“ · „<Figur> und <Problem>“ ·
   „… (Teil 1/2)“.
-- **Beschreibung**, 2 Zeilen (S): ein neugierig machender Satz oder – nur ohne „Für Kinder“ – eine echte Frage; dann
-  immer: „Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals.“
+- **Beschreibung**, 1 Zeile (Besitzer, 24.12.2026): nur ein kleiner, neugierig machender Text oder – nur ohne „Für
+  Kinder“ – eine echte Frage. Kein Hinweis-Satz („computergeneriert“, „frei nacherzählt“ …).
 - **Genau 3 Hashtags** (unsere Regel, S): `#animation` + eins von `#geschichte`, `#lustig`, `#kurzgeschichte`,
   `#waswärewenn` (nur Was-wäre-wenn), `#indieserstadt` (nur Stadt-Regel) + `#eckhausen`. **Nie** `#roblox`,
   `#robloxstory`, `#brookhaven`, `#bloxburg`, `#minecraft`, `#lego`, `#skibidi`, `#brainrot`: Wir animieren selbst,

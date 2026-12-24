@@ -30,7 +30,6 @@ OLD_STORY = {"title": "In dieser Stadt leuchtest du rot", "hook": "Rot", "text":
              "description": "Würdest du hier überleben?", "hashtags": ["#roblox", "#robloxstory", "#indieserstadt"],
              "alt": True}
 CONFIG = {"privacy": "private", "category_id": "1", "made_for_kids": False, "queue_min": 3, "modus": "animation"}
-DISCLOSURE = "Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals."
 
 
 @unittest.skipUnless(HAVE_FFMPEG, "ffmpeg/ffprobe fehlen")
@@ -110,8 +109,8 @@ class UebergabeTest(unittest.TestCase):
         title_block = out.split("TITEL (kopieren):\n", 1)[1].split("\n\n", 1)[0]
         self.assertEqual(title_block, STORY["title"])
         description = out.split("BESCHREIBUNG + HASHTAGS (alles zusammen kopieren):\n", 1)[1].rstrip("\n")
-        self.assertEqual(description, f"{STORY['description']}\n{DISCLOSURE}\n\n#animation #geschichte #lustig")
-        self.assertIn("Hinweis: Zeile „Animation und Erzählstimme sind computergeneriert", out)
+        self.assertEqual(description, f"{STORY['description']}\n\n#animation #geschichte #lustig")
+        self.assertNotIn("computergeneriert", out)
         meta = json.loads(self.run_script("upload.py", "--video", "work/008.mp4", "--story",
                                           "studio/stories/009-schwerkraft-dienstag.json", "--dry-run").stdout)
         self.assertEqual(meta["snippet"]["description"], description)  # dieselbe Beschreibung wie beim Upload
@@ -244,16 +243,11 @@ class UebergabeTest(unittest.TestCase):
         r = self.handover("--nur-text", "--zettel", zettel, story="studio/stories/010-giants-1.json", video=None)
         self.assertEqual(r.returncode, 0, r.stderr)
         text = zettel.read_text(encoding="utf-8")
-        self.assertIn("TITEL:\nGiants (Part 1/2)\n", text)
-        # derselbe Text wie in der Anleitung, die er in der Nachricht bekommt
-        beschreibung = r.stdout.split("BESCHREIBUNG + HASHTAGS (alles zusammen kopieren):\n", 1)[1].rstrip("\n")
-        self.assertIn(f"BESCHREIBUNG + HASHTAGS:\n{beschreibung}\n\nVORSCHAUBILD: ", text)
-        self.assertIn("thumbnail-brief.png", text)
-        self.assertIn("MUSIK-TIPP: In der YouTube-App „Sound hinzufügen“ → Leises Klavier.\n", text)
-        self.assertIn("Teil 1 von 2 – zuerst hochladen", text)
+        # nur Titel, kleiner Text, Hashtags – keine Überschriften, kein Hinweis-Satz (Wunsch des Besitzers)
+        self.assertEqual(text, "Giants (Part 1/2)\n\nWelches Möbelstück wäre DEIN Haustier? 👇\n\n#animation #geschichte #lustig\n")
         self.assertEqual(self.entries(), [])          # --nur-text trägt weiterhin nichts ein
         r = self.handover("--nur-text", "--zettel", zettel, story="studio/stories/010-giants-2.json", video=None)
-        self.assertIn("einen Tag nach Teil 1", zettel.read_text(encoding="utf-8"))
+        self.assertTrue(zettel.read_text(encoding="utf-8").startswith("Giants (Part 2/2)\n\n"))
         # mit Eintrag und Video: eigene Musik im Video → kein Sound dazu; ohne „teil“ keine Reihenfolge
         video = self.root / "work" / "008.mp4"
         self.write("work/008.mp4.ton.json", {"variante": "X2", "geraeusche": 3, "musik": "warm", "eigene_musik": True,
@@ -263,8 +257,8 @@ class UebergabeTest(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertIn("Zettel zum Kopieren: work/008.md", r.stdout)
         text = (self.root / "work" / "008.md").read_text(encoding="utf-8")
-        self.assertIn("schon eigene Musik – keinen Sound hinzufügen", text)
-        self.assertNotIn("REIHENFOLGE", text)
+        for wort in ("MUSIK", "REIHENFOLGE", "BESCHREIBUNG", "computergeneriert"):
+            self.assertNotIn(wort, text)
         self.assertEqual(len(self.entries()), 1)
 
     def test_gameplay_mode_keeps_texts(self):

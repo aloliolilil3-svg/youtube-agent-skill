@@ -457,31 +457,29 @@ class StudioTest(unittest.TestCase):
         snippet = json.loads(proc.stdout)["snippet"]
         self.assertEqual(snippet["categoryId"], "1")
         self.assertEqual(snippet["description"],
-                         STORY["description"] + "\nAnimation und Erzählstimme sind computergeneriert. Die Geschichten "
-                         "sind eigene Ideen dieses Kanals.\n\n#indieserstadt")
+                         STORY["description"].split("\n")[0] + "\n\n#indieserstadt")
         self.assertEqual(snippet["tags"], ["indieserstadt"])  # #roblox und #robloxstory fallen weg
         self.assertIn("#roblox #robloxstory weggelassen", proc.stderr)
-        story = dict(STORY, description="Schon drin: computergeneriert.", hashtags=["#animation"])
+        story = dict(STORY, description="Kleiner Text.\nAnimation und Erzählstimme sind computergeneriert.", hashtags=["#animation"])
         write_json(self.story, story)
         snippet = json.loads(self.run_script("upload.py", "--video", "x.mp4", "--story", self.story,
                                              "--dry-run").stdout)["snippet"]
-        self.assertEqual(snippet["description"], "Schon drin: computergeneriert.\n\n#animation")
+        self.assertEqual(snippet["description"], "Kleiner Text.\n\n#animation")
 
     def test_animation_mode_english_story(self):
-        """Englische Geschichten bekommen die englische Zeile – nie die deutsche dazu."""
+        """Nur der kleine Text und die Hashtags – die Hinweis-Zeile fällt weg (Wunsch des Besitzers)."""
         write_json(self.studio / "config.json", dict(CONFIG, modus="animation", category_id="1"))
         en = "Animation and narration are computer-generated. All stories are original ideas of this channel."
         for desc, erwartet in (
-                ("Would you stop time?\n" + en, "Would you stop time?\n" + en),
-                ("Would you stop time?", "Would you stop time?\n" + en),
-                ("", en)):
+                ("Would you stop time?\n" + en, "Would you stop time?\n\n#story"),
+                ("Would you stop time? " + en, "Would you stop time?\n\n#story"),
+                ("", "#story")):
             write_json(self.story, dict(STORY, sprache="en", description=desc, hashtags=["#story"]))
             proc = self.run_script("upload.py", "--video", "x.mp4", "--story", self.story, "--dry-run")
             self.assertEqual(proc.returncode, 0, proc.stderr)
             snippet = json.loads(proc.stdout)["snippet"]
-            self.assertEqual(snippet["description"], erwartet + "\n\n#story")
-            self.assertNotIn("computergeneriert", snippet["description"])
-            self.assertEqual("Animation and narration" in proc.stderr, desc != erwartet)
+            self.assertEqual(snippet["description"], erwartet)
+            self.assertNotIn("computer", snippet["description"])
             self.assertEqual((snippet["defaultLanguage"], snippet["defaultAudioLanguage"]), ("en", "en"))
 
     # -------------------------------------------------- --abgleich

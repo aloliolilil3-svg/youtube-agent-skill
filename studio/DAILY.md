@@ -84,7 +84,7 @@ ein Schritt unten verschieden sind, gilt dieser Abschnitt:
 | 2.3.1 Idee | Reihenfolge aus `gehirn/stand.md` „Als Nächstes“, dann `gehirn/goetter-top5.md`, dann die offenen Ideen 73–92. Gibt es `studio/pakete/NNN-…/paket.md`: Geschichte, Bilder-Plan und Titel **daraus** nehmen. Braucht das Paket neue Bauteile („Bauliste“), die es in `KATALOG.md` noch nicht gibt: nicht bauen, die nächste Idee nehmen. |
 | 2.3 Datei | `studio/stories/en/NNN-stichwort.json` mit `"sprache": "en"`; `NNN` = Nummer der Idee (z. B. `076`), wenn frei, sonst die `Nächste freie Nummer`. Zusätzliche Felder: `"twist"` (Wendung in einem Satz) und `"hinweis"` (wo der frühe Hinweis steckt). |
 | 2.3.4 Text | 120–150 Wörter, viele kurze Sätze (`ENGLISCH.md` §2, natürliches US-Englisch). `queue.py --timings studio/stories/en/…` schätzt die Länge. Ziel der Schätzung: **46–52 s** – die Stimme braucht mal 5 s mehr, mal weniger; das fertige Video bleibt unter 60 s. |
-| 2.3.6 Felder | Titel ≤ 50 Zeichen ohne „Roblox“, Beschreibung mit „Animation and narration are computer-generated. All stories are original ideas of this channel.“, 3 Hashtags nach `ENGLISCH.md` §3. |
+| 2.3.6 Felder | Titel ≤ 50 Zeichen ohne „Roblox“, Beschreibung = nur ein kleiner Text in einer Zeile (kein Hinweis-Satz), 3 Hashtags nach `ENGLISCH.md` §3. |
 | 2.3.8 | Piper-Lautschrift gilt nur für Deutsch. Meldet Schritt 3 „Satz N klingt evtl. nicht ganz sauber“: Wort ändern oder `"aussprache"` ergänzen. |
 | 3 Stimme | Dieselben Befehle – `"sprache": "en"` genügt; dauert etwa 3–5 Minuten. Fehlt die Stimme: `python3 studio/tts.py --vorbereiten --sprache en` (einmal, ca. 4 GB). **Direkt danach** Wortzeiten messen, sonst laufen die Untertitel nach: `python3 studio/wortzeiten.py --stimme work/NNN.mp3 --zeiten work/NNN.zeiten.json`. V2/V3 (`--rate`) gibt es hier nicht. |
 | 4 Drehbuch | `studio/drehbuecher/en/`; Schilder und Texte im Bild englisch, deutsche Standard-Schilder überschreiben (`ENGLISCH.md` §5). Bekannte Figuren: `python3 studio/serien.py figur ID`. |
@@ -526,8 +526,8 @@ der Besitzer):
    - **`title`** ≤ 50 Zeichen (höchstens 60), höchstens 1 Emoji, verspricht nur, was passiert (§10).
    - **`hook`** = Kurzform des ersten Satzes, ≤ 30 Zeichen (im Film nicht eingeblendet).
    - **`description`**: erste Zeile ein neugierig machender Satz – eine echte Frage an die Zuschauer nur,
-     wenn `made_for_kids` nicht `true` ist –, zweite Zeile genau: „Animation und Erzählstimme sind
-     computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals.“
+     wenn `made_for_kids` nicht `true` ist –. Nur diese eine Zeile, kein Hinweis-Satz
+     („computergeneriert“ …).
    - **`hashtags`** genau 3, **ehrlich**: `#animation` + eins von `#geschichte`, `#lustig`,
      `#kurzgeschichte`, `#waswärewenn` (nur Was-wäre-wenn), `#indieserstadt` (nur Stadt-Regel) +
      `#eckhausen`. Nie `#roblox`, `#minecraft`, `#lego` oder andere fremde Marken – wir animieren selbst;
@@ -561,8 +561,6 @@ kinder = cfg.get("made_for_kids") is True
 pub = json.load(open("studio/published.json", encoding="utf-8")) if os.path.exists("studio/published.json") else []
 done = {os.path.basename(str(p.get("story"))) for p in pub if isinstance(p, dict)}
 VERBOTEN = {"#roblox", "#robloxstory", "#brookhaven", "#bloxburg", "#minecraft", "#lego", "#skibidi", "#brainrot"}
-PFLICHT = {"de": "Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals.",
-           "en": "Animation and narration are computer-generated. All stories are original ideas of this channel."}
 ok = True
 for f in sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json") + glob.glob("studio/stories/en/[0-9][0-9][0-9]-*.json")):
     if os.path.basename(f) in done:
@@ -602,7 +600,7 @@ for f in sorted(glob.glob("studio/stories/[0-9][0-9][0-9]-*.json") + glob.glob("
         lw = sorted({x for x in re.findall(r"[^\W\d_]+", t) if len(x) > 18})
         if lw: hinweis.append("Wörter über 18 Buchstaben: " + ", ".join(lw))
         if re.search(r"\d", t): hinweis.append("Ziffern im Sprechtext (kleine Zahlen als Wort)")
-        if PFLICHT["en" if en else "de"] not in s["description"]: hinweis.append("Hinweis-Zeile fehlt in der Beschreibung")
+        if "computer" in s["description"].lower(): hinweis.append("Hinweis-Satz aus der Beschreibung nehmen (nur kleiner Text)")
         if kinder and "?" in s["description"]: hinweis.append("Frage in der Beschreibung trotz Für Kinder")
         if not str(s.get("varianten", "")).strip(): hinweis.append("Feld varianten fehlt")
     print(f, "OK" if not fehler else "FEHLER: " + "; ".join(fehler), "| Hinweis: " + "; ".join(hinweis) if hinweis else "")
@@ -854,6 +852,10 @@ python3 studio/upload.py --video work/NNN.mp4 --story STORY
 python3 studio/uebergabe.py --story STORY --video work/NNN.mp4 --zettel work/NNN-hochladen.md
 realpath work/NNN.mp4 studio/marke/thumbnail-brief.png work/NNN-hochladen.md
 ```
+
+- **Video-Ordner (Wunsch des Besitzers, 24.12.2026):** Jedes fertige Video kommt auch in den Video-Ordner:
+  die privaten Seiten „Rryum Video-Ordner“, „… 2“ und „… 3“ (Link über die Artefakt-Liste, nie ins Repo). Den Link bei
+  jedem neuen Video mitschicken. Eingelegt wird es in der Haupt-Sitzung; hier nur melden, welches Video neu ist.
 
 - Exit-Code 0: Die Geschichte steht als „übergeben“ in `studio/published.json` (ohne Video-ID), und die
   Ausgabe enthält die Schritte für die YouTube-App, den Block `TITEL` und den Block
