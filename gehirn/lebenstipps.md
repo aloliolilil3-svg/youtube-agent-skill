@@ -54,13 +54,21 @@ Wunsch des Besitzers (23.12.2026): Tipps fürs Leben aus dem Alltag. Was macht m
 - Weichspüler macht Handtücher weniger saugfähig ([Which?](https://www.which.co.uk/news/article/how-to-get-fluffy-towels-a5ydt2V9VHsn)) → „I'm your towel. You made me waterproof.“
 - Mikrowelle: Essen als Ring statt als Berg in der Mitte, zwischendurch umrühren ([Whirlpool](https://producthelp.whirlpool.com/Cooking/Microwaves/Countertop_Microwave/Cooking_Performance/Microwave_Cooking_Tips_-_Countertop_Microwave)). Achtung: Ein Test von Consumer Reports war nicht eindeutig, also vorsichtig formulieren.
 
+**Geprüft und verwendet (108 Handtuch, 24.12.):**
+- Weichspüler legt einen Film auf die Fasern, das Handtuch saugt schlechter ([Which?](https://www.which.co.uk/news/article/how-to-get-fluffy-towels-a5ydt2V9VHsn)). Eine Tasse weißer Essig bei warmer Wäsche löst ihn ([Homes & Gardens](https://www.homesandgardens.com/life-design/how-to-wash-towels-with-vinegar)). Nie mit Bleiche mischen (giftiges Gas). Zu viel Waschmittel macht hart. Breit aufhängen ([Cleveland Clinic](https://health.clevelandclinic.org/how-often-should-you-wash-your-germ-magnet-of-a-bath-towel/amp)).
+
+**Geprüft und verwendet (109 Zahn, 24.12.):**
+- Nach dem Putzen ausspucken, nicht spülen; Mundwasser zu einer anderen Zeit, z. B. nach dem Mittagessen ([NHS](https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/)). Weiche Borsten, wenig Druck, aufrecht trocknen lassen, Spülen schleudert Keime in die Luft ([ADA](https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes)). Borsten nach Wochen gespreizt = zu fest gedrückt.
+
+**Geprüft, noch kein Film:**
+- Geschirr nur abkratzen, nicht vorspülen: Der Schmutz-Fühler wäscht sonst zu schwach, Enzyme brauchen Reste ([Consumer Reports](https://www.consumerreports.org/dishwashers/dont-bother-pre-rinsing-your-dishes)). Gilt für neuere Maschinen.
+
 **Noch prüfen, bevor ein Film daraus wird:**
 - USB-Stecker: Symbol nach oben (und warum man trotzdem dreimal dreht)
 - Ladekabel: warum es immer am Stecker bricht, richtig aufwickeln
 - Ausgeleierte Schraube + Gummiband
 - Klemmender Reißverschluss + Bleistift
 - Glasdeckel, der nicht aufgeht: Unterdruck lösen
-- Geschirr vorspülen: braucht die Spülmaschine das?
 - Rucksack packen: Schweres nah an den Rücken
 
 ## Bausteine (in der Animations-Maschine)
@@ -80,6 +88,8 @@ Eigene Dateien, alle mit `lebens_` am Anfang: sprechende Dinge (`ding_handy`, `d
 - Beschriftung nie über die Augen: Kamera etwas weiter weg.
 - Das erste Bild nah am Gesicht beginnen, nichts darf in der ersten Sekunde den Mund verdecken.
 - Untertitel stehen in dieser Serie auf 74 % der Bildhöhe (Story-Feld `untertitel_hoehe`: 0.74). Zwischen 70 und 78 % keine Gesichter, Schilder oder Beschriftungen; Gesichter also etwas höher ins Bild setzen.
+
+**Neu (24.12.):** Figuren `ding_handtuch`, `ding_knaeuel`, `ding_shirt`, `ding_zahn`, `ding_zahnpasta`, `ding_buerste`, `ding_zucker`; Ort `lebens_mundhoehle` (im Mund); Requisiten `lebens_faeden`, `lebens_abfluss`, `lebens_klodeckel`, `lebens_zahnreihe`. Leere Bühne in jeder Farbe: `lebens_kueche` mit eigener `wandfarbe`.
 
 ## Untertitel bei Lebenstipps
 
