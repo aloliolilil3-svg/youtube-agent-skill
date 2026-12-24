@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 76 · Requisit: 369 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
+Stand: Ort: 79 · Requisit: 376 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1572,6 +1572,35 @@ Art: **innen** · Standardlicht: `lebens_studio` · Aliase: `cartoon_living_room
 
 _keine_
 
+### `letzter_huegel`
+
+Runder grüner Hügel mit dem großen Baum (Baum bei (2.4,0,−2.4), Schaukel, Kuppe y 0, x ±5, z −4 bis 6) mitten im weißen Nichts: nur Weiß ringsum, am Rand zerfällt der Boden in schwebende Würfel. dorf = statt des Nichts liegt das warme Dorf unten im Tal.
+
+Art: **außen** · Standardlicht: `goldene_stunde_hell` · Aliase: `last_hill` · Kamera bleibt im Raum: x -9…9, y 0.12…14, z -7…26
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `dorf` | true/false | `false` | Dorf im Tal statt Nichts |
+| `rest` | Zahl (≥ 0.3, ≤ 1) | `1` | wie viel vom Hügel noch da ist |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | auf der Kuppe |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Hügel und Baum |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `marktplatz`
 
 Autofreier Marktplatz: Kopfsteinpflaster, Brunnen, Rathaus mit Uhrturm, bunte Giebelhäuser, Marktstände, Café, Wimpelketten.
@@ -1765,6 +1794,35 @@ Art: **außen** · Standardlicht: `himmelslicht` · Aliase: `olympus`, `house_of
 |---|---|
 | `thron` | von unten zum Thron |
 | `totale` | Platz mit Thron |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `opazimmer`
+
+Kleines gemütliches Schlafzimmer eines alten Mannes (Rückwand z −2.4, x ±3.2). Großes Bett mittig, Kopfteil an der Rückwand, Blick zur Kamera: Matratze y 0.75, Sitzplatz `bett` (0,0.75,−1.3), Decke bis z 1.0. Nachttisch rechts (1.65,0.8,−1.7), an der Wand gemalte Bilder: Dorf, Hügel mit Baum, Hund. Fenster links mit Morgenhimmel.
+
+Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `grandpa_bedroom` · Kamera bleibt im Raum: x -2.8…2.8, y 0.2…3.1, z -2…4.6
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `decke` | Farbe | `#4a7ab0` | Bettdecke |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `bett` | `[0,0.75,-1.3]` | 0° | stehen | – | im Bett |
+| `daneben` | `[1.7,0,0.6]` | -60° | stehen | – | neben dem Bett |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Bett von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -2572,6 +2630,35 @@ Art: **außen** · Standardlicht: `stygisch` · Aliase: `river_styx`, `styx` · 
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Flusslauf in die Schlucht |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `traumdorf`
+
+Gemütliche alte Dorfstraße (Boden y 0, x ±5, z 16 bis −44) mit bunten Häusern links und rechts, Laternen und dem Hügel mit dem großen Baum ganz hinten (z −46). fahrt (m/s) = Häuser und Pflaster ziehen nach hinten weg (Flucht auf dem Fahrrad, Blick zur Kamera). risse = leuchtend weiße Risse in der Straße.
+
+Art: **außen** · Standardlicht: `goldene_stunde_hell` · Aliase: `dream_town` · Kamera bleibt im Raum: x -5.4…5.4, y 0.12…16, z -10…26
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fahrt` | Zahl (≥ 0, ≤ 20) | `0` | Tempo der vorbeiziehenden Häuser |
+| `risse` | true/false | `false` | weiße Risse |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte der Straße |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße mit Hügel |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3829,6 +3916,14 @@ Klonk: halb Ritter, halb Kirchenglocke (2.4 m breit, 3 m hoch, Blick +Z), Bronze
 | `schwingt` | true/false | `false` | läutet |
 | `ko` | true/false | `false` | umgekippt |
 
+### `glueckskugel`
+
+Leuchtend rote Glasmurmel (0.36 m, Mitte y 0.2) mit goldenem Wirbel innen, dreht sich. oeffnen = leuchtet heller. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `red_marble`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `goetterhand`
 
 Riesige Götterhand aus leuchtenden, halb durchsichtigen Goldwürfeln (1 = etwa 6 m), greift aus einer warm leuchtenden Wolke; Haltung „offen“, „formen“ oder „zeigen“, „seite“ links/rechts, Haltungswechsel zu „haltung2“ mit dem Effekt „oeffnen“, bewegen mit „bewegen“ (Ursprung = unterster Punkt der Hand). · Größe ≈ 6 m · Halten: mit beiden Händen · Aliase: `goetter_hand`, `lichthand`, `god_hand`
@@ -3929,6 +4024,15 @@ Salatgurke zum Essen; „bisse“ 0–3 macht sie kürzer (helle Schnittfläche)
 |---|---|---|---|
 | `bisse` | ganze Zahl (≥ 0, ≤ 3) | `0` | wie oft abgebissen |
 | `quer` | Zahl (≥ -180, ≤ 180) | `0` | Drehung in der Hand (Grad) |
+
+### `halbmeister`
+
+Bürgermeister mit Zylinder, Schnurrbart und goldener Kette (2.4 m, Blick +Z). oeffnen = die rechte Hälfte (vom Betrachter) löst sich in weiße Würfel auf; die andere Hälfte bleibt stehen. wut = schimpft, wackelt und fuchtelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `half_mayor`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wut` | true/false | `false` | schimpft |
 
 ### `handkerze`
 
@@ -5081,6 +5185,14 @@ Menschenmenge im Hintergrund: viele einfache Klötzchen-Leute (sparsam gerechnet
 | `farben` | Liste von Farben |  | Farben der Oberteile (Standard: bunt) |
 | `tempo` | Zahl (≥ 0.2, ≤ 3) | `1` | Geschwindigkeit der Bewegungen |
 
+### `mikrohahn`
+
+Stolzer Klötzchen-Hahn mit Sonnenbrille und Mikrofon auf einer Kiste (2.1 m, Blick +Z). oeffnen = reißt den Schnabel auf und kräht ins Mikrofon, Neon-Schallringe. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `rooster_with_mic`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `milcheimer`
 
 Riesiger Holzeimer voll warmer Milch (2.4 m breit, 2 m hoch) mit Dampf und Herz-Schild. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `warm_milk`
@@ -5206,6 +5318,15 @@ Glänzender Hundenapf aus Metall (Ø ≈ 0.34 m), mit Futter – stehend, umgeki
 | `lage` | `stehend` \\| `umgekippt` \\| `seitlich` | `stehend` | stehend, umgekippt (Boden oben) oder seitlich (rollt aus) |
 | `verstreut` | true/false | `false` | Futterbröckchen liegen verstreut am Boden |
 | `farbe` | Farbe | `#dfe4ea` | Metall |
+
+### `nichtswand`
+
+„The Blank“: eine riesige weiße Wand aus Nichts (40 × 26 m, Blick +Z), die alles dahinter verschluckt. Vorderkante aus zuckenden weißen Würfeln und schwebenden Pixeln mit violettem Rand. oeffnen = kommt um 6 m näher. hunger = zwei leere dunkle Augen und ein Maul in der Wand. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `the_blank`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `hunger` | true/false | `false` | Gesicht in der Wand |
 
 ### `nudelsuppe`
 
@@ -6397,6 +6518,15 @@ Holztablett mit Gläsern voll Limonade; „kippen“ und „vor“ neigen es –
 | `glaeser` | ganze Zahl (≥ 0, ≤ 5) | `3` | Gläser |
 | `groesse_glas` | Zahl (≥ 0.5, ≤ 3) | `1.25` | Glasgröße |
 
+### `tandemflucht`
+
+Rotes Fahrrad von vorn (Blick +Z) für die Flucht: Toby-Sitz bei (0,0.55,0.1), Gepäckträger für Opa bei (0,0.95,−0.75), Lampe, Klingel, wehende Bänder; Räder drehen immer. oeffnen = Lampe an und wackelt stärker. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `escape_bike`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | Farbe | `#e0303a` | Rahmen |
+
 ### `taschenuhr`
 
 Goldene, achteckige Taschenuhr mit Sprungdeckel (Herz außen), leuchtendem Zifferblatt, tickendem Sekundenzeiger, Drückerkrone und Kette – Deckel mit „oeffnen“, Zeiger/Herz/Krone mit dem Effekt „uhrwerk“. · Größe ≈ 0.17 m · Halten: mit einer Hand · Aliase: `zauberuhr`, `pocket_watch`, `goldene_uhr`
@@ -6543,6 +6673,15 @@ Laufende Weintraube mit Gesicht, Armen und Beinen (1.25 m hoch, Fuß y 0, Blick 
 | `laeuft` | true/false | `false` | rennt auf der Stelle |
 | `miene` | `angst` \\| `froh` \\| `traurig` \\| `frech` \\| `schock` | `froh` | Gesicht |
 | `farbe` | Farbe | `#8a3ad8` | Traubenfarbe |
+
+### `traumhaus`
+
+Haus, das verschwindet (Front +Z, Boden y 0): art baeckerei (mit Brezelschild), schule (mit Uhr und SCHOOL), haus. oeffnen 0→0.5 = wird ganz weiß wie nicht ausgemalt, 0.5→1 = zerfällt in weiße Würfel und ist weg. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `vanishing_house`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `baeckerei` \\| `schule` \\| `haus` \\| `bruecke` | `haus` | Gebäude |
 
 ### `trinkhorn`
 
@@ -6753,6 +6892,16 @@ Großer, glänzender Regentropfen, der in der Luft hängt (Zeit angehalten) – 
 |---|---|---|---|
 | `radius` | Zahl (≥ 0.01, ≤ 1) | `0.04` | Radius des runden Teils (m); hängt mit der Unterseite auf „pos“ |
 | `farbe` | Farbe | `#a8d8ff` | Farbe |
+
+### `wecker_drei`
+
+Wecker mit zwei Glocken und großem Zifferblatt (1 m hoch, Fuß y 0, Blick +Z). oeffnen 0 = Zeiger laufen, 1 = stehen genau auf 3:07 und zittern. klingelt = Glocken wackeln. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `clock_0307`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | Farbe | `#3a9a8a` | Gehäuse |
+| `klingelt` | true/false | `false` | klingelt |
 
 ### `weltallgesicht`
 
