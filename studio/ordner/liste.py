@@ -50,7 +50,7 @@ for n in sorted(set(F.values())):
                 if mb+m>215: e['klein']=False
                 else: mb+=m
                 L.append(e)
-    json.dump({'nr':n,'haupt':n==HAUPT,'bereiche':[{'id':b['id'],'name':b['name']} for b in KB],'videos':L,'ordner':[] if n==HAUPT else [{'nr':HAUPT,'url':LINK[str(HAUPT)]}]},open(f'{O}/seite{n}/videos.json','w'),ensure_ascii=False,indent=0)
+    json.dump({'nr':n,'haupt':n==HAUPT,'stand':__import__('datetime').datetime.now(__import__('zoneinfo').ZoneInfo('Europe/Berlin')).strftime('%d.%m., %H:%M Uhr'),'bereiche':[{'id':b['id'],'name':b['name']} for b in KB],'videos':L,'ordner':[] if n==HAUPT else [{'nr':HAUPT,'url':LINK[str(HAUPT)]}]},open(f'{O}/seite{n}/videos.json','w'),ensure_ascii=False,indent=0)
     schub=[];g=0;S=[]
     for p in offen.get(n,[]):
         s=os.path.getsize(p)

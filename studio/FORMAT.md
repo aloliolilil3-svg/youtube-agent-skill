@@ -146,6 +146,15 @@ Wärme oder ein geheimnisvolles Augenzwinkern.
 
 ## 4. Hook-Formeln für Sekunde 0–2
 
+**Pflicht seit 24.12.2026 (Wunsch des Besitzers): „So spannend wie möglich in den ersten 2 Sekunden, sonst floppt das ganze Video.“** Gilt für jeden neuen Film und jede Reihe:
+
+1. **Satz 1 (höchstens 1,7 s) ist Gefahr, Rätsel oder etwas Unmögliches** – nie Ort, Land, Name oder Erklärung. Statt „In Iceland, never go to bed in old clothes“ → „Look at your shirt. If it is old, this cat will eat you tonight!“. Statt „In Sweden, never climb on a white horse“ → „Five kids came home. Only four are human!“. Das Land kommt erst in Satz 3.
+2. **Bild 0,00 s ist schon der Höhepunkt:** riesiges Gesicht, riesige Gefahr oder etwas, das gerade passiert (Tür fliegt auf, Scheibe splittert). Keine kleinen Figuren in der Ferne, kein langsames Hinfahren.
+3. **Bis 2,0 s mindestens ein harter Bildwechsel oder ein zweiter Schlag** (Blitz, Schreckklang, Zahl, Augen gehen auf).
+4. **Den Zuschauer hineinziehen:** „du“, sein Hemd, sein Zimmer – oder ihn suchen lassen (wer von den fünf ist es?).
+5. **Den Schluss nicht verraten:** Der Anfang stellt die Frage, die Wendung am Ende antwortet anders als gedacht.
+6. **Prüfen vor dem Rechnen:** Bogen bei 0,00 / 0,3 / 0,6 / 0,9 / 1,2 / 1,6 / 2,0 s ansehen. Wer nach diesen Bildern nicht wissen will, wie es weitergeht, baut den Anfang neu.
+
 Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1–1,9 s · 9–10 Silben 1,4–1,9 s ·
 11–12 Silben bis 2,3 s.
 
@@ -521,20 +530,17 @@ Jedes neue Video kommt in den einen Ordner (Link bleibt gleich) **und in seinen 
 Grusel-Legenden · Götterstorys · Battles · Lebenstipps · Anime-Kämpfe. Zuordnung: `studio/ordner/kategorien.json`; jede neue
 Geschichten-Nummer sofort dort eintragen.
 
-## Kennklänge und Namen (Wunsch des Besitzers, 24.12.2026) – Pflicht für JEDES Video
+## Geräusche und Namen (Wunsch des Besitzers, neu seit 24.12.2026 abends) – Pflicht für JEDES Video
 
-„füge zu jedem Video, egal was, spezielle Soundeffekte, die auch dazu passen … so wie bei El Silbón das Pfeifen“ und „Betone auch
-die verschiedenen Figuren von den Namen her sehr speziell und einzigartig. Und in einem gruseligen Ton.“
+„in Zukunft diese Nebengeräusche vermeiden von den anderen Kreaturen. Einfach ganz normal die Story so weiter erzählen.“ Das
+ersetzt die frühere Regel „jede Figur hat ihr eigenes Geräusch“.
 
-- **Jede Figur hat ihr eigenes Geräusch**, das nur zu ihr gehört und aus ihrer Geschichte kommt. Es klingt im ersten Bild, jedes
-  Mal beim Namen und beim Schluss-Twist. Bisher: El Silbón = Tonleiter-Pfiff (`silbon…`), Kuchisake-onna = `schere` + `absatz`,
-  Baba Vanga (der Mann hinter dir) = `fluestern` + `stuhl_rueckt`, Baba Yaga = `eisenzaehne` + `hexenhaus` + `altern`,
-  La Llorona = `weinen`/`weinen_nah` + `nasse_schritte`. Neue Figur → neues eigenes Geräusch in `ton/geraeusche.py` bauen.
-- **Jeder Handlung im Bild ein passendes Geräusch**; in Grusel-Filmen so gewählt, dass es die Lage gruseliger macht.
-- **Der Name wird gruselig und einzigartig ausgesprochen:** `legenden/gruselstimme.py … --zeiten zeiten.json --name "Name=stil"`
-  (Stile: pfeifer, schnitt, seherin, hexe, wasser, riese, eis; neue Figur → eigener Stil). Nach dem Namen 0,5 s Pause (`pausen.py`). Danach nachhören: Der Name muss verständlich bleiben.
+- **Keine Laute von Wesen:** kein Schreien, Kichern, Knurren, Flüstern, Weinen, Schnurren, keine Krallen, kein Kennklang beim
+  Namen. `ton/mischen.py` (`KREATUREN`) lässt sie automatisch weg, auch wenn sie im Plan stehen.
+- **Die Stimme erzählt ganz normal weiter:** Namen werden nicht verzerrt (`gruselstimme.py` OHNE `--name`).
+- **Bleibt:** Gruselstimme, eigene Gruselmusik (Legenden) und normale Geräusche zur Handlung (Tür, Wind, Schritte, Uhr, Schläge,
+  Schreckmoment). El Silbóns Pfiff gehört nur in seinen eigenen Film (130).
 - **Der Name steht groß und zitternd im Bild** (Legenden: `namen: ['…']` im Film; Block-Filme: Name als großes Schild).
-- Battles und lustige Geschichten: ebenfalls eigenes Geräusch je Name, dort passend zur Figur statt gruselig.
 - **Stimme IMMER ohne Echo und ohne Hall** (Besitzer, 24.12.2026: „ohne Echo, aber genau gleiche Tonlage“). Standard in
   `gruselstimme.py`; `--echo`/`--raum` nicht benutzen.
 - **Pfiff von El Silbón:** halbes Tempo (zweimal „um 0,25 langsamer“), gleiche Tonhöhe, gleiche Lautstärke.

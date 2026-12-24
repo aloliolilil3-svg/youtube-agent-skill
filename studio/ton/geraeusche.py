@@ -157,6 +157,9 @@ NAMEN = {
     "krallen": "viele kleine Krallen kratzen und trippeln an Holz (Kennklang Kallikantzaroi)",
     "banshee": "Banshee schreit: langer, kippender Klageschrei mit weitem Hall (Kennklang Banshee)",
     "kamm": "Finger streicht über Kammzinken – „Zrrrip“, silbern, einmal hoch, einmal runter (Kennklang Banshee)",
+    "riesenkatze": "Haushohe Katze jault tief „Mrrraaauuu“ (Kennklang Yule Cat)",
+    "riesenschnurren": "riesige Katze schnurrt tief und rau direkt hinter dir (Kennklang Yule Cat)",
+    "stricknadeln": "Stricknadeln klicken eilig – „tick-tack“",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
@@ -2286,6 +2289,54 @@ def _kamm(k):
             _lege(y, (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t / 0.02)) * np.exp(-t / 0.07) * _rampe(t / 0.001), t0 + 0.021 * i, -0.5 + q / 16, 0.5 + 0.03 * i)
     k.treff = 0.01
     return _hall(y, 1.3, 0.3, hell=0.45, samen=114)
+
+
+@_rezept("riesenkatze")
+def _riesenkatze(k):
+    # Haushohe Katze jault tief „Mrrraaauuuu“: Grundton 95 → 210 → 80 Hz, Mund öffnet sich (m → a → u), Kehle rasselt mit 27 Hz, dazu Atem.
+    t = _t(2.1)
+    d = t[-1]
+    u = t / d
+    f = _gleiten(t, [(0.0, 95.0), (0.35, 120.0), (0.85, 212.0), (1.25, 196.0), (1.7, 120.0), (d, 82.0)]) * k.ton * (1 + 0.012 * _glatt(k.rng, len(t), 25.0, 1)[:, 0])
+    auf = np.interp(u, [0.0, 0.16, 0.42, 0.62, 1.0], [0.0, 0.1, 1.0, 0.8, 0.1])
+    mm = _norm(_harmonisch(f, lambda r, fr: r ** -0.9 * (_band(fr, 260.0, 0.5) + 0.25 * _band(fr, 900.0, 0.3)), grenze=5000.0))
+    aa = _norm(_harmonisch(f, lambda r, fr: r ** -0.55 * (_band(fr, 780.0, 0.4) + 0.8 * _band(fr, 1450.0, 0.28) + 0.3 * _band(fr, 2900.0, 0.2)), grenze=6000.0))
+    y = mm * (1 - auf) + aa * auf
+    y = y * (1 - 0.6 * (1 - 0.6 * auf) * (0.5 + 0.5 * np.sin(2 * np.pi * 27.0 * t + 2.0 * np.sin(2 * np.pi * 3.0 * t))))
+    y = y + 0.14 * auf * _norm(_filter(k.rng.standard_normal(len(t)), ("bp", 1700.0, 0.6), ("tp", 5000.0), nachlauf=0.0)[:len(t)])
+    y = _rund(_norm(y) * _rampe(t / 0.12) * _aus(t, d - 0.6, 0.6), 1.7)
+    k.treff = 0.5
+    return _hall(_filter(y, ("tp", 4500.0), ("hp", 60.0))[:len(t)], 1.5, 0.3, hell=0.3, samen=115)[:_n(2.5)] * _aus(_t(2.5), 1.9, 0.6)[:, None]
+
+
+@_rezept("riesenschnurren")
+def _riesenschnurren(k):
+    # Dasselbe Tier schnurrt direkt hinter dir: 19 Schläge je Sekunde, tief (62/124/248/496 Hz), rau, mit Atem – ein Zug ein, ein Zug aus.
+    y = np.zeros((_n(2.4), 2))
+    tt = _t(0.11)
+    for t0, lang, takt, ton, laut in ((0.0, 0.95, 21.0, 1.1, 0.8), (1.05, 1.25, 18.0, 0.95, 1.0)):
+        s = sum(a * np.sin(2 * np.pi * fr * ton * k.ton * tt) * np.exp(-tt / z) for fr, a, z in ((62.0, 0.6, 0.03), (124.0, 0.9, 0.024), (248.0, 1.0, 0.018), (496.0, 0.75, 0.012), (930.0, 0.35, 0.007)))
+        s = s * _rampe(tt / 0.002) + 0.35 * _norm(_filter(k.rng.standard_normal(len(tt)), ("bp", 750.0, 0.7), ("tp", 2200.0), nachlauf=0.0)[:len(tt)]) * np.exp(-tt / 0.014)
+        p = 0.0
+        while p < lang - 0.04:
+            q = p / lang
+            _lege(y, s, t0 + p, -0.35 + 0.7 * q, laut * float(_rampe(q / 0.14) * _rampe((1 - q) / 0.22)) * k.rng.uniform(0.8, 1.0))
+            p += k.rng.uniform(0.96, 1.04) / takt
+    k.treff = 0.05
+    return _hall(_rund(_norm(y), 1.4), 0.4, 0.08, hell=0.2, samen=116)
+
+
+@_rezept("stricknadeln")
+def _stricknadeln(k):
+    # Zwei Metallnadeln klicken eilig aneinander: „tick-tack tick-tack“, dazwischen gleitet Wolle.
+    y = np.zeros((_n(1.5), 2))
+    for i in range(12):
+        t = _t(0.12)
+        f = (2350.0, 1880.0)[i % 2] * k.ton * k.rng.uniform(0.98, 1.02)
+        p = (0.112 * i + (0.022 if i % 2 else 0.0)) * k.zeit
+        _lege(y, (np.sin(2 * np.pi * f * t) * np.exp(-t / 0.016) + 0.5 * np.sin(2 * np.pi * 2.31 * f * t) * np.exp(-t / 0.007) + 0.4 * np.sin(2 * np.pi * 620.0 * t) * np.exp(-t / 0.006)) * _rampe(t / 0.0006), p, -0.2 + 0.4 * (i % 2), k.rng.uniform(0.6, 1.0))
+    k.treff = 0.01
+    return _hall(_filter(y, ("tp", 7500.0)), 0.3, 0.07, hell=0.4, samen=117)
 
 
 @_rezept("herzschlag")
