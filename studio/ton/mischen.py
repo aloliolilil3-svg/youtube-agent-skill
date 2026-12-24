@@ -77,6 +77,7 @@ SCHUTZ_GLAETTEN = 0.25     # Sekunden: so lange wird das Geräusch gemittelt (ku
 SCHUTZ_FENSTER_DB = 6.0    # dazu je 50-ms-Fenster, in dem die Stimme deutlich spricht (höchstens SCHUTZ_TAL_DB unter
 SCHUTZ_TAL_DB = 10.0       # der Sprache ringsum): ein kurzer Schlag bleibt dort so viele dB unter ihr
 SCHUTZ_MAX_DB = 30.0       # höchstens so viel leiser (nur der Sprachband-Anteil – Glanz und Tiefe bleiben)
+SCHUTZ_AUSNAHME = {"silbon": 7.0}  # Geräusche, von denen der Satz gerade spricht („this sound…“): höchstens so viel leiser
 SCHUTZ_RUECK = 0.15        # Sekunden: so langsam wird es nach einem Wort wieder lauter (runter geht es sofort,
 #                            vorausschauend – der Plan kennt die Stimme ja schon)
 VORAUS = 0.03              # so viele Sekunden vorher wird es schon leiser
@@ -243,7 +244,7 @@ class _Stimme:
         still = round(ANSATZ_STILLE / FEIN)
         self.ansaetze = [k for k in range(1, len(ueber)) if ueber[k] and not ueber[max(0, k - still):k].any()]
 
-    def huelle(self, x: np.ndarray, i: int) -> np.ndarray:
+    def huelle(self, x: np.ndarray, i: int, hoechstens: float = SCHUTZ_MAX_DB) -> np.ndarray:
         """Wort-Schutz für das Geräusch x ab Sample i: Faktor je Sample für seinen Sprachband-Anteil (1 = bleibt).
         Wo die Stimme spricht und das Geräusch (über SCHUTZ_GLAETTEN s gemittelt) im Sprachband näher als SCHUTZ_DB
         an die Sprache ringsum heranreicht, wird es so viel leiser (höchstens SCHUTZ_MAX_DB); an Wortanfängen gilt
@@ -274,6 +275,7 @@ class _Stimme:
                 stimme = float(self.roh[k - vor if k >= vor else 0:k + nach].sum())
                 d = min(ANSATZ_DB - 10 * math.log10(max(stimme, 1e-30) / geraeusch), ANSATZ_MAX_DB)
                 fehlt[a - f0:z - f0] = np.maximum(fehlt[a - f0:z - f0], d)
+        fehlt = np.minimum(fehlt, hoechstens)
         voraus = round(VORAUS / FEIN)   # schon etwas vorher leiser werden
         fehlt = np.max([np.concatenate([fehlt[j:], np.zeros(j)]) for j in range(voraus + 1)], axis=0)
         hoch = math.exp(-FEIN / SCHUTZ_RUECK)
@@ -313,7 +315,7 @@ def baue_spuren(plan: dict, dauer: float, stimme_lufs: float = STIMME_LUFS, *, s
             x = x * 10 ** (db / 20)
             leiser, hoerbar = 0.0, lufs + db
             if schutz is not None:   # Wort-Schutz: nur der Sprachband-Anteil wird über einem Wort leiser
-                h = schutz.huelle(x, i)
+                h = schutz.huelle(x, i, SCHUTZ_AUSNAHME.get(name, SCHUTZ_MAX_DB))
                 if h.min() < 1.0:
                     x = x - _band(x) * (1.0 - h)[:, None]
                     leiser = -20 * math.log10(max(float(h.min()), 1e-6))

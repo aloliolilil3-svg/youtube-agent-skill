@@ -57,6 +57,7 @@ RATE = 48000                      # Abtastrate (Hz)
 SPITZE_DB = -3.0                  # jedes Geräusch ist an seiner lautesten Stelle genau so laut
 SPITZE = 10 ** (SPITZE_DB / 20)
 MIN_DAUER, MAX_DAUER = 0.08, 2.5  # Länge der Einzelgeräusche (Sekunden)
+LANGE = {"silbon": 3.7, "silbon_fern": 3.7, "silbon_nah": 3.7}  # dürfen länger sein: der langsame Pfiff von El Silbón
 TEPPICH_MIN, TEPPICH_MAX = 0.1, 600.0  # erlaubte Länge der Teppiche (Sekunden)
 SCHLEIFE = 60.0                   # längere Teppiche: ein 60-s-Stück, nahtlos wiederholt
 STILLE_DB = -55.0                 # so weit unter der Spitze zählt das Ende als Stille (wird abgeschnitten)
@@ -1919,8 +1920,8 @@ def _pfiff_luft(k):
 def _leiterpfiff(k, atem: float) -> np.ndarray:
     # El Silbón: Die Sage erzählt, dass er wie eine Tonleiter pfeift (do re mi fa sol la si). Eigene Fassung: sieben kurze Töne
     # aufwärts (D6-Dur), jeder rutscht weich in den nächsten, der letzte bleibt stehen, zittert und kippt einen Viertelton ab.
-    # Wunsch des Besitzers (24.12.2026): 25 % langsamer (0,75-faches Tempo), gleiche Tonhöhe, gleiche Lautstärke.
-    z = k.zeit / 0.75
+    # Wunsch des Besitzers (24.12.2026): zweimal um 0,25 langsamer (halbes Tempo), gleiche Tonhöhe, gleiche Lautstärke.
+    z = k.zeit / 0.5
     punkte, t0 = [], 0.0
     for i, st in enumerate((0, 2, 4, 5, 7, 9, 11)):
         f = 1174.7 * 2 ** (st / 12)
@@ -1942,16 +1943,16 @@ def _leiterpfiff(k, atem: float) -> np.ndarray:
 @_rezept("silbon")
 def _silbon(k):
     k.treff = 0.03
-    y = _hall(_leiterpfiff(k, 0.05), 1.0, 0.22, hell=0.35, samen=81)[:_n(3.2)]
-    return y * _aus(_t(3.3)[:len(y)], len(y) / RATE - 0.65, 0.65)[:, None]
+    y = _hall(_leiterpfiff(k, 0.05), 1.0, 0.22, hell=0.35, samen=81)[:_n(3.9)]
+    return y * _aus(_t(4.0)[:len(y)], len(y) / RATE - 0.65, 0.65)[:, None]
 
 
 @_rezept("silbon_fern")
 def _silbon_fern(k):
     x = _filter(_leiterpfiff(k, 0.01), ("tp", 1900.0), ("hp", 500.0))
     k.treff = 0.06
-    y = 0.45 * _hall(_echo(x, 0.37, 0.42, 2, tp=1500.0), 1.8, 0.75, hell=0.2, samen=82)[:_n(3.2)]
-    return y * _aus(_t(3.3)[:len(y)], len(y) / RATE - 0.85, 0.85)[:, None]
+    y = 0.45 * _hall(_echo(x, 0.37, 0.42, 2, tp=1500.0), 1.8, 0.75, hell=0.2, samen=82)[:_n(3.9)]
+    return y * _aus(_t(4.0)[:len(y)], len(y) / RATE - 0.85, 0.85)[:, None]
 
 
 @_rezept("silbon_nah")
@@ -2592,7 +2593,7 @@ def _pruefe(name: str, teppich: bool) -> None:
         raise ValueError(f"„{name}“ ist ein Teppich – dafür erzeuge_teppich(name, dauer) benutzen.")
 
 
-def _fertig(x: np.ndarray) -> np.ndarray:
+def _fertig(x: np.ndarray, laengstens: float = MAX_DAUER) -> np.ndarray:
     """Letzter Schliff jedes Einzelgeräuschs: Stereo, kein Gleichanteil/Unterschall (Hochpass 22 Hz), Stille am
     Ende weg, Länge 0,08–2,5 s, weiche Ränder (2 ms an, 20 ms aus – bei Kürzung 0,25 s), Spitze -3 dBFS."""
     x = _filter(_stereo(np.asarray(x, dtype=float)), ("hp", 22.0), nachlauf=0.1)
@@ -2602,8 +2603,8 @@ def _fertig(x: np.ndarray) -> np.ndarray:
         raise RuntimeError("Geräusch ist leer oder ungültig")
     laut = int(np.flatnonzero(betrag > spitze * 10 ** (STILLE_DB / 20))[-1])
     ende = laut + int(0.01 * RATE)
-    ausblende = 0.25 if ende > _n(MAX_DAUER) else 0.02
-    ende = min(max(ende, _n(MIN_DAUER)), _n(MAX_DAUER))
+    ausblende = 0.25 if ende > _n(laengstens) else 0.02
+    ende = min(max(ende, _n(MIN_DAUER)), _n(laengstens))
     if len(x) < ende:
         x = np.vstack([x, np.zeros((ende - len(x), 2))])
     x = x[:ende].copy()
@@ -2616,7 +2617,7 @@ def _fertig(x: np.ndarray) -> np.ndarray:
 @functools.lru_cache(maxsize=96)
 def _einzel(name: str, variante: int):
     k = _kontext(name, variante)
-    x = _fertig(_REZEPTE[name](k))
+    x = _fertig(_REZEPTE[name](k), LANGE.get(name, MAX_DAUER))
     x.setflags(write=False)
     return x, float(min(max(k.treff, 0.0), len(x) / RATE))
 

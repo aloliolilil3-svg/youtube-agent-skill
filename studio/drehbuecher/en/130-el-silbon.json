@@ -148,7 +148,7 @@
      "stil": "label",
      "text": "● 12:38 AM",
      "von": 0.02,
-     "bis": 1.23,
+     "bis": 1.63,
      "bild_x": 0.2,
      "bild_y": 0.052,
      "breite": 0.27,
@@ -159,7 +159,7 @@
      "stil": "label",
      "text": "VENEZUELA",
      "von": 0.02,
-     "bis": 1.23,
+     "bis": 1.63,
      "bild_x": 0.2,
      "bild_y": 0.079,
      "breite": 0.27,
@@ -168,8 +168,93 @@
    ]
   },
   {
+   "id": "pfiff",
+   "von": "S01~sound+0.3",
+   "ort": {
+    "name": "landstrasse_nacht",
+    "mond": 24,
+    "mond_x": 0,
+    "mond_y": 11
+   },
+   "licht": "llanogrusel",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "pfiff",
+     "von": "S01~sound+0.35",
+     "dauer": 1.5,
+     "ausdruck": "pfeifen_stark"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S01~sound+0.42",
+     "dauer": 0.9,
+     "an": "pf.gesicht"
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S01~sound+0.95",
+     "dauer": 0.48,
+     "an": "pf.gesicht"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "● 12:38 AM",
+     "von": "S01~sound+0.3",
+     "bis": 2.78,
+     "bild_x": 0.2,
+     "bild_y": 0.052,
+     "breite": 0.27,
+     "farbe": "#f3ecd8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VENEZUELA",
+     "von": "S01~sound+0.3",
+     "bis": 2.78,
+     "bild_x": 0.2,
+     "bild_y": 0.079,
+     "breite": 0.27,
+     "farbe": "#b9b4a6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       2.75,
+       7.4
+      ],
+      "blick": [
+       0,
+       2.95,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
    "id": "leer",
-   "von": "S01~sound-0.1",
+   "von": "S01~means-0.08",
    "ort": {
     "name": "landstrasse_nacht",
     "mond": 24,
@@ -201,7 +286,7 @@
     {
      "wer": "du",
      "was": "umschauen",
-     "von": "S01~sound",
+     "von": "S01~means",
      "dauer": 1.6,
      "ausdruck": "besorgt"
     }
@@ -209,8 +294,8 @@
    "effekte": [
     {
      "typ": "leine",
-     "von": "S01~sound-0.1",
-     "dauer": 2.4,
+     "von": "S01~means-0.08",
+     "dauer": 2.28,
      "an": "du.hand_rechts",
      "zu": "hund"
     },
@@ -218,8 +303,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "● 12:38 AM",
-     "von": "S01~sound-0.1",
-     "bis": 3.65,
+     "von": "S01~means-0.08",
+     "bis": 5.08,
      "bild_x": 0.2,
      "bild_y": 0.052,
      "breite": 0.27,
@@ -229,8 +314,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "VENEZUELA",
-     "von": "S01~sound-0.1",
-     "bis": 3.65,
+     "von": "S01~means-0.08",
+     "bis": 5.08,
      "bild_x": 0.2,
      "bild_y": 0.079,
      "breite": 0.27,
@@ -251,91 +336,6 @@
        -4
       ],
       "fov": 44,
-      "bewegung": "ranfahren"
-     }
-    }
-   ]
-  },
-  {
-   "id": "pfiff",
-   "von": "S01.ende-0.05",
-   "ort": {
-    "name": "landstrasse_nacht",
-    "mond": 24,
-    "mond_x": 0,
-    "mond_y": 11
-   },
-   "licht": "llanogrusel",
-   "figuren": {
-    "pf": {
-     "pos": [
-      0,
-      0,
-      3
-     ],
-     "ausdruck": "pfeifen_stark",
-     "richtung": 0
-    }
-   },
-   "aktionen": [
-    {
-     "wer": "pf",
-     "was": "pfiff",
-     "von": "S01.ende",
-     "dauer": 1.5,
-     "ausdruck": "pfeifen_stark"
-    }
-   ],
-   "effekte": [
-    {
-     "typ": "pfeifwelle",
-     "von": "S01.ende+0.1",
-     "dauer": 0.9,
-     "an": "pf.gesicht"
-    },
-    {
-     "typ": "pfeifwelle",
-     "von": "S01.ende+0.7",
-     "dauer": 0.67,
-     "an": "pf.gesicht"
-    },
-    {
-     "typ": "meme",
-     "stil": "label",
-     "text": "● 12:38 AM",
-     "von": "S01.ende-0.05",
-     "bis": 5.08,
-     "bild_x": 0.2,
-     "bild_y": 0.052,
-     "breite": 0.27,
-     "farbe": "#f3ecd8"
-    },
-    {
-     "typ": "meme",
-     "stil": "label",
-     "text": "VENEZUELA",
-     "von": "S01.ende-0.05",
-     "bis": 5.08,
-     "bild_x": 0.2,
-     "bild_y": 0.079,
-     "breite": 0.27,
-     "farbe": "#b9b4a6"
-    }
-   ],
-   "einstellungen": [
-    {
-     "kamera": {
-      "pos": [
-       0.25,
-       2.75,
-       7.4
-      ],
-      "blick": [
-       0,
-       2.95,
-       3
-      ],
-      "fov": 40,
       "bewegung": "ranfahren"
      }
     }
