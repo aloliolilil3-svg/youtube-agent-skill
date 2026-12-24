@@ -43,6 +43,7 @@ GERAEUSCHE = {"wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "
               "kratzen", "schnurren", "bellen",   # dazu am 23.12.2026 (Film 076: der Mond am Schornstein; Hunde)
               "knusper",   # dazu am 23.12.2026 (Film 085: der Biss in die Gurke)
               "bonk", "bumm", "fehler", "gong", "affe", "bruellen",   # Sagen-Serien 093/094, 23.12.2026
+              "kichern",   # Serien 093, 094 und 104, 24.12.2026
               "pfiff", "pfiff_echo", "pfiff_leise", "pfiff_welle", "pfiff_luft", "herzschlag", "knarren", "licht_aus", "tiefdroehn",   # Film 095, 23.12.2026
               "muenzregen", "muenze_dreht", "kasse"}   # Film 096, 23.12.2026
 TEPPICHE = {"regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich"}

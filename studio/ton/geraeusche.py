@@ -1782,7 +1782,7 @@ def _kichern(k):
         f0 = f * k.ton * rng.uniform(0.98, 1.02) * (1.05 - 0.14 * u)
 
         def gewicht(r, fr):
-            return r ** -1.2 * (_band(fr, 370.0, 0.45) + 0.45 * _band(fr, 2300.0, 0.22) + 0.12 * _band(fr, 3100.0, 0.2))
+            return r ** -1.2 * (_band(fr, 370.0, 0.45) + 0.7 * _band(fr, 2300.0, 0.22) + 0.12 * _band(fr, 3100.0, 0.2))
         ton = _norm(_harmonisch(f0, gewicht, grenze=5000.0) * _rampe((t - 0.025) / 0.018) * _aus(t, lang - 0.045, 0.045))
         hauch = _filter(rng.standard_normal(len(t)), ("bp", 1900.0, 0.8), ("tp", 4000.0), nachlauf=0.0)[:len(t)]
         silbe = ton + 0.16 * _norm(hauch) * _rampe(t / 0.008) * _aus(t, 0.03, 0.05)
