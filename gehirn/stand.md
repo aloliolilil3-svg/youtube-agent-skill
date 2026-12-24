@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 24.12.2026, 14:35 UTC*
+*Zuletzt aktualisiert: 24.12.2026, 15:35 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -26,12 +26,13 @@
 1. **Video-Ordner** (`studio/ordner/LIESMICH.md`): EIN Ordner mit allen Videos, der Link bleibt immer gleich; jedes neue Video sofort hinein.
 2. **Texte:** nur noch Titel, kleiner Text, Hashtags – ohne Überschrift und ohne Hinweis-Satz.
 3. **Neue Regeln:** Kämpfe mit mehr Wucht und Wendungen; Pip, der verirrte Postbote, in jeder neuen Block-Geschichte.
-4. **Rechenliste (in dieser Reihenfolge):** 117 Fisch (rechnet), 123 Socke, 119 Schnee, 120 Handy hat Fieber, 121 Gähnen. Jedes fertige Video prüfen, sofort schicken, in den Video-Ordner legen.
-5. **Stimmen (in dieser Reihenfolge):** 126 Teil 1 Löffel (wird gesprochen), 127 Trauben (Silvester – muss vor dem 31.12. raus, in der Rechenliste vorziehen), 124 Waschmaschine, 125 Schatten, 126 Teil 2. Alle Drehbücher sind fertig und in der Vorschau angesehen; nach der Stimme: kürzen, prüfen, in die Rechenliste.
+4. **Rechenliste (in dieser Reihenfolge):** 117 Fisch (rechnet), 123 Socke, 126 Teil 1 Löffel, 119 Schnee, 120 Handy hat Fieber, 121 Gähnen. 127 und 128 vorziehen, sobald ihre Stimme fertig ist. Jedes fertige Video prüfen, sofort schicken, in den Video-Ordner legen.
+5. **Stimmen (in dieser Reihenfolge):** 127 Trauben (Silvester – muss vor dem 31.12. raus), 128 Opa darf nicht einschlafen, 124 Waschmaschine, 125 Schatten, 126 Teil 2. Alle Drehbücher sind fertig und in der Vorschau angesehen.
 6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
+7. **Schluss-Twist (Wunsch vom 24.12.):** jede neue Geschichte endet mit einer wirklich unerwarteten Wendung, Regeln in `studio/FORMAT.md` („Der Schluss-Twist“), Muster: 128.
 
 ## Danach
-- Battle 5: Wer trägt den Schatten der goldenen Krone? · 126 Teil 3: die Schwester des Riesen mit der Gabel · 128: The Statue Dances at Midnight.
+- Battle 5: Wer trägt den Schatten der goldenen Krone? · 126 Teil 3: die Schwester des Riesen mit der Gabel · 129: The Statue Dances at Midnight.
 - Ideen 80 (Hermes), 87 (Wind in der Muschel), 90 (Argos); Lebenstipps: Schraube mit Gummiband, Glasdeckel.
 - Tageslauf läuft automatisch (täglich ca. 10:47 und 19:47 Uhr, Sitzung „Rryum Tageslauf“); er macht nur etwas, wenn 20 h kein Video kam.
 
