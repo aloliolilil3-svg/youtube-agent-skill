@@ -172,7 +172,7 @@
     "kessel": {
      "pos": [
       0.35,
-      1.06,
+      0.78,
       0.9
      ],
      "ausdruck": "schreien",
@@ -249,23 +249,23 @@
     {
      "kamera": {
       "pos": [
-       0.35,
-       1.45,
-       3.0
+       0.3,
+       1.3,
+       4.7
       ],
       "blick": [
-       0.3,
-       1.35,
+       0.1,
+       1.1,
        0.9
       ],
       "pos_ende": [
        0.1,
-       1.6,
-       7.0
+       1.5,
+       6.6
       ],
       "blick_ende": [
        0,
-       1.15,
+       1.05,
        0.7
       ],
       "fov": 44
@@ -284,7 +284,7 @@
     "kessel": {
      "pos": [
       0,
-      1.06,
+      0.78,
       1.2
      ],
      "ausdruck": "zahngrinsen",
@@ -316,12 +316,12 @@
      "kamera": {
       "pos": [
        0.1,
-       1.6,
+       1.4,
        4.6
       ],
       "blick": [
        0,
-       1.45,
+       1.15,
        1.2
       ],
       "fov": 42,
@@ -341,7 +341,7 @@
     "kessel": {
      "pos": [
       0,
-      1.06,
+      0.78,
       1.2
      ],
      "ausdruck": "lachen",
@@ -395,12 +395,12 @@
      "kamera": {
       "pos": [
        -0.1,
-       1.3,
-       4.2
+       1.1,
+       4.4
       ],
       "blick": [
        0,
-       1.55,
+       1.25,
        1.2
       ],
       "fov": 44,
@@ -429,7 +429,7 @@
     "kessel": {
      "pos": [
       -0.6,
-      1.06,
+      0.78,
       0.6
      ],
      "ausdruck": "schreien",
@@ -1151,7 +1151,7 @@
      "bis": 20.32,
      "bild_y": 0.12,
      "breite": 0.6,
-     "farbe": "#7ce3e8"
+     "farbe": "#4aa0ff"
     }
    ],
    "einstellungen": [
@@ -2023,15 +2023,15 @@
      "kamera": {
       "pos": [
        0,
-       7,
+       8,
        9
       ],
       "blick": [
        0,
-       9.5,
+       11.4,
        -13
       ],
-      "fov": 36,
+      "fov": 38,
       "bewegung": "schnell_ran"
      }
     }
@@ -2968,12 +2968,12 @@
      "kamera": {
       "pos": [
        0,
-       6.4,
+       8,
        10
       ],
       "blick": [
        0,
-       9.5,
+       11.4,
        -13
       ],
       "fov": 38,
@@ -3113,11 +3113,11 @@
     {
      "typ": "meme",
      "stil": "label",
-     "text": "3",
+     "text": "THREE!",
      "von": "S43-0.05",
      "bis": 68.07,
      "bild_y": 0.12,
-     "breite": 0.3,
+     "breite": 0.7,
      "farbe": "#ffd34d"
     }
    ],
@@ -3172,11 +3172,11 @@
     {
      "typ": "meme",
      "stil": "label",
-     "text": "2",
+     "text": "TWO!",
      "von": "S44-0.05",
      "bis": 68.62,
      "bild_y": 0.12,
-     "breite": 0.3,
+     "breite": 0.6,
      "farbe": "#ffd34d"
     }
    ],
@@ -3510,8 +3510,8 @@
      "kamera": {
       "pos": [
        0.1,
-       1.4,
-       6.0
+       1.5,
+       10.2
       ],
       "blick": [
        0,
@@ -3756,10 +3756,10 @@
      "dauer": 0.22,
      "pos": [
       0,
-      10,
+      12.6,
       -11
      ],
-     "staerke": 0.4
+     "staerke": 0.35
     },
     {
      "typ": "meme",
@@ -3777,15 +3777,15 @@
      "kamera": {
       "pos": [
        0,
-       6.8,
+       9,
        6
       ],
       "blick": [
        0,
-       9.6,
+       11.6,
        -13
       ],
-      "fov": 36,
+      "fov": 38,
       "bewegung": "wackeln"
      }
     }
@@ -4293,9 +4293,23 @@
      "pos": [
       0,
       0,
-      0
+      -1.2
      ],
-     "tempo": 0.8
+     "tempo": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "um",
+     "von": "S60-0.1",
+     "dauer": 1.73,
+     "nach": [
+      0,
+      0,
+      0.6
+     ],
+     "ausrichten": false
     }
    ],
    "einstellungen": [
@@ -4361,9 +4375,10 @@
      "pos": [
       0,
       0,
-      0.6
+      1.0
      ],
-     "reihen": 3
+     "tempo": 0,
+     "reihen": 4
     }
    ],
    "aktionen": [
@@ -4429,8 +4444,9 @@
      "pos": [
       0,
       0,
-      1
+      1.2
      ],
+     "tempo": 0,
      "reihen": 4
     }
    ],
@@ -4527,8 +4543,8 @@
       0,
       -1.5
      ],
-     "reihen": 3,
-     "tempo": 2.4
+     "tempo": 0,
+     "reihen": 3
     }
    ],
    "aktionen": [
@@ -4567,6 +4583,18 @@
     }
    ],
    "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "um",
+     "von": "S63-0.1",
+     "dauer": 0.53,
+     "nach": [
+      0,
+      0,
+      1.6
+     ],
+     "ausrichten": false
+    },
     {
      "typ": "meme",
      "stil": "label",
@@ -5006,6 +5034,15 @@
    },
    "licht": "flickdunkel",
    "figuren": {
+    "schirm": {
+     "pos": [
+      1.45,
+      0,
+      -2.25
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    },
     "tuer": {
      "pos": [
       1.5,
@@ -5043,24 +5080,24 @@
     {
      "kamera": {
       "pos": [
-       0.6,
        0.7,
+       1.2,
        3.6
       ],
       "blick": [
        1.4,
-       1.2,
-       -2.5
+       1.1,
+       -2.4
       ],
       "pos_ende": [
+       1.1,
        1.0,
-       0.6,
-       1.6
+       1.4
       ],
       "blick_ende": [
-       1.5,
-       0.7,
-       -2.5
+       1.45,
+       0.8,
+       -2.3
       ],
       "fov": 44
      }
@@ -5284,8 +5321,8 @@
      "kamera": {
       "pos": [
        0.1,
-       0.8,
-       4.6
+       1.35,
+       4.9
       ],
       "blick": [
        0,
