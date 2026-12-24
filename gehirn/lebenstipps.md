@@ -73,6 +73,7 @@ Eigene Dateien, alle mit `lebens_` am Anfang: sprechende Dinge (`ding_handy`, `d
 - Flache Dinge (Pfanne) nie von hinten zeigen, sonst schauen die Augen durch.
 - Beschriftung nie über die Augen: Kamera etwas weiter weg.
 - Das erste Bild nah am Gesicht beginnen, nichts darf in der ersten Sekunde den Mund verdecken.
+- Untertitel stehen in dieser Serie auf 74 % der Bildhöhe (Story-Feld `untertitel_hoehe`: 0.74). Zwischen 70 und 78 % keine Gesichter, Schilder oder Beschriftungen; Gesichter also etwas höher ins Bild setzen.
 
 ## Untertitel bei Lebenstipps
 

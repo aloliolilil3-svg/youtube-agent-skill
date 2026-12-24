@@ -118,6 +118,7 @@ NAMEN = {
     "gong": "großer Tempelgong – warm und langsam aufblühend",
     "affe": "kleiner Affe ruft – „Uh-uh-ah-AH!“ (lustig)",
     "bruellen": "Riese brüllt – tiefes, raues „Roaar!“ (kinderfreundlich)",
+    "kichern": "Kind kichert – helles, luftiges „Hihihihi!“ (niedlich)",
     "pfiff": "kurzer, frecher Kinder-Pfiff nach oben",
     "pfiff_echo": "unheimlicher, langsamer Pfiff aus der Ferne mit Echo (der Pfeifer antwortet)",
     "pfiff_leise": "derselbe unheimliche Pfiff ganz nah: trocken, viel Atem, kein Hall",
@@ -1763,6 +1764,31 @@ def _affe(k):
         _lege(y, ruf, t0, 0.12 * k.seite * (-1) ** i, laut)
     k.treff = 0.02
     return _hall(y, 0.4, 0.10, hell=0.35, samen=65)
+
+
+@_rezept("kichern")
+def _kichern(k):
+    # Ein Kind kichert (dazugekommen am 24.12.2026 für die Serien 093, 094 und 104): „Hihihihi!“ – fünf kurze Silben,
+    # jede mit etwas Hauch davor („h“), dann ein heller „i“-Klang (370/2300 Hz, Teiltöne 1/r^1,2). Der Ton steigt kurz an
+    # und fällt dann ab (430 → 520 → 370 Hz), jede Silbe rutscht selbst ein wenig nach unten; die letzte ist leiser.
+    rng = k.rng
+    z = k.zeit
+    silben = [(0.0, 430.0, 0.75), (0.13, 500.0, 0.95), (0.255, 520.0, 1.0), (0.385, 450.0, 0.8), (0.525, 375.0, 0.55)]
+    lang = 0.115
+    y = np.zeros((_n(silben[-1][0] * z + lang + 0.25), 2))
+    for i, (t0, f, laut) in enumerate(silben):
+        t = _t(lang)
+        u = t / lang
+        f0 = f * k.ton * rng.uniform(0.98, 1.02) * (1.05 - 0.14 * u)
+
+        def gewicht(r, fr):
+            return r ** -1.2 * (_band(fr, 370.0, 0.45) + 0.45 * _band(fr, 2300.0, 0.22) + 0.12 * _band(fr, 3100.0, 0.2))
+        ton = _norm(_harmonisch(f0, gewicht, grenze=5000.0) * _rampe((t - 0.025) / 0.018) * _aus(t, lang - 0.045, 0.045))
+        hauch = _filter(rng.standard_normal(len(t)), ("bp", 1900.0, 0.8), ("tp", 4000.0), nachlauf=0.0)[:len(t)]
+        silbe = ton + 0.16 * _norm(hauch) * _rampe(t / 0.008) * _aus(t, 0.03, 0.05)
+        _lege(y, silbe, t0 * z, 0.06 * k.seite * (-1) ** i, laut)
+    k.treff = 0.02
+    return _hall(y, 0.35, 0.08, hell=0.4, samen=66)
 
 
 @_rezept("bruellen")
