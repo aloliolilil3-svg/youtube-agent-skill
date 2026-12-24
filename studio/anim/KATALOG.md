@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 73 · Requisit: 348 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
+Stand: Ort: 75 · Requisit: 355 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1834,6 +1834,36 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `stadtpark`, `ente
 |---|---|
 | `schild` | Holzschild am Weg (1.2 × 0.6 m), ohne Text „ENTENTEICH“ |
 
+### `ranglistenarena`
+
+Runde Kampfarena mit vollen Rängen (frei x ±12, z −11 bis 34): heller Steinboden mit leuchtendem Ring um (0,0,0), Mauer mit Neonstreifen, Hunderte Klotz-Zuschauer, hinten Königsloge (Boden y 5, z −15.5, Platz für eine Figur bei (0,5.05,−14.6)), rote und violette Fahnen, vier Lichttürme.
+
+Art: **außen** · Standardlicht: `neonnacht` · Aliase: `rank_arena` · Kamera bleibt im Raum: x -11.5…11.5, y 0.12…15, z -10…34
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-3,0,0]` | 60° | stehen | – | links |
+| `loge` | `[0,5.05,-14.6]` | 0° | stehen | – | Königsloge |
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+| `rechts` | `[3,0,0]` | -60° | stehen | – | rechts |
+| `vorn` | `[0,0,8]` | 0° | stehen | – | vorn |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Arena mit Königsloge |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `raumschiff`
 
 Raumschiff-Brücke mit Panoramafenster ins All (Sterne, Planet, Mond), leuchtenden Steuerpulten, Kapitänssessel und Bildschirm.
@@ -2661,6 +2691,34 @@ Art: **außen** · Standardlicht: `waechternacht` · Aliase: `watchman_square` �
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Platz mit Häusern |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `waffensee`
+
+Magischer See vor einer Stadt mit Schloss. Holzsteg in der Mitte (x ±1.5, z −3 bis 14, Boden y 0) mit leuchtenden Laternen, Seegrund bei y −6 (Mulde x ±13, z −34 bis 14), hinten Stadtmauer, bunte Häuser und das Königsschloss (0,0,−46). Ohne Requisit `seewasser` ist der See leer. Vorn ab z 14 Wiese.
+
+Art: **außen** · Standardlicht: `neonabend` · Aliase: `weapon_lake` · Kamera bleibt im Raum: x -12…12, y -5.2…20, z -12…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `steg` | `[0,0,4]` | 0° | stehen | – | auf dem Steg |
+| `stegende` | `[0,0,-1.5]` | 180° | stehen | – | Ende des Stegs |
+| `ufer` | `[0,0,17]` | 0° | stehen | – | Ufer vorn |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | See, Steg, Stadt und Schloss |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3694,6 +3752,15 @@ Glas Limonade mit Strohhalm. · Größe ≈ 0.2 m · Halten: mit einer Hand · A
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#ffd23f` | Getränk |
+
+### `gewitterhammer`
+
+Eigener Riesenhammer aus Blitzen: gelbe Kristallblöcke als Kopf, violetter Stiel, zuckende Blitze. Griff im Ursprung, Kopf oben (y 0.9). risse 0–3 = Sprünge; oeffnen = zerspringt in Teile, die davonfliegen. · Größe ≈ 1.2 m · Halten: mit einer Hand · Aliase: `storm_maul`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `risse` | ganze Zahl (≥ 0, ≤ 3) | `0` | Sprünge im Kopf |
 
 ### `glockenritter`
 
@@ -5247,6 +5314,16 @@ Rakete mit Flossen und Bullauge (optional mit Flamme). · Größe ≈ 2.6 m · H
 | `hoehe` | Zahl (≥ 0.3, ≤ 30) | `2.6` | Höhe in m (Spielzeug: 0.5) |
 | `flamme` | true/false | `false` |  |
 
+### `rangkristall`
+
+Schwebender Rang-Kristall (Höhe 3.4 m, Mitte y 1.9) mit leuchtender Schrift vorn (text) und kreisenden Splittern auf einem Steinsockel. farbe = Leuchtfarbe. oeffnen = pulsiert und wirft Lichtringe. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `rank_crystal`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `text` | Text | `S` | Schrift, kurz |
+| `farbe` | Farbe | `#5ff0ff` | Leuchtfarbe |
+
 ### `rangtafel`
 
 Turmhohe goldene Tafel mit einer Rangliste (Zeilen mit „\|“, je Zeile „Nummer Titel“). Ein leuchtender Rahmen wandert mit dem Effekt „oeffnen“ von der ersten bis zur letzten Zeile. Ursprung = Mitte unten. · Größe ≈ 6 m · Halten: mit einer Hand · Aliase: `rank_board`
@@ -5686,6 +5763,26 @@ Rot-weiß gestreifter Schwimmring. · Größe ≈ 0.7 m · Halten: mit beiden H�
 |---|---|---|---|
 | `farbe` | Farbe | `#e0403a` |  |
 
+### `seeauge`
+
+Riesiges Auge im Seegrund (13 × 9 m, liegt flach, Blick nach oben; param steht: true = aufrecht, Blick +Z, Mitte y 4.5). Geschlossen sieht es aus wie ein altes Steintor mit Runen und Kette. oeffnen = das Tor klappt als Lider auf, dahinter glüht das Auge und schaut umher. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lake_eye`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `steht` | true/false | `false` | aufrecht statt liegend |
+| `farbe` | Farbe | `#ff5a2a` | Iris |
+
+### `seeklinge`
+
+Riesenschwert, dessen Knauf der Zauberlöffel ist. Ursprung = Griffmitte. laenge = Klinge in Metern; haengt: true = Klinge zeigt nach unten (wird am Griff aus dem See gezogen), sonst nach oben. Leuchtende Runen laufen die Klinge entlang. oeffnen = Runen strahlen hell. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lake_sword`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `laenge` | Zahl (≥ 2, ≤ 40) | `26` | Klingenlänge |
+| `haengt` | true/false | `false` | Klinge nach unten |
+
 ### `seelenbuch`
 
 Riesiges aufgeschlagenes Buch der Toten (1.7 m breit, Ursprung = Unterkante, zum Betrachter geneigt). Rechte Seite: großer Name („name“) mit Unterzeile („zeile“); „viele“ = beide Seiten voller Namen. Effekt „oeffnen“ zieht den roten Strich durch den Namen (0–1). · Größe ≈ 1.7 m · Halten: mit beiden Händen · Aliase: `book_of_the_dead`, `buch_der_toten`
@@ -5698,6 +5795,25 @@ Riesiges aufgeschlagenes Buch der Toten (1.7 m breit, Ursprung = Unterkante, zum
 | `viele` | true/false | `false` | viele Namen auf beiden Seiten |
 | `neigung` | Zahl (≥ -90, ≤ 90) | `58` | Neigung (0 = flach, 90 = senkrecht) |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Strich im Grundzustand |
+
+### `seewaffe`
+
+Leuchtende Waffe aus dem See (Griff im Ursprung, zeigt nach oben): art speer, axt, schild oder bogen, farbe = Leuchtfarbe. · Größe ≈ 1.3 m · Halten: mit einer Hand · Aliase: `lake_weapon`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `speer` \\| `axt` \\| `schild` \\| `bogen` | `speer` | Waffe |
+| `farbe` | Farbe | `#ff7ad8` | Leuchtfarbe |
+
+### `seewasser`
+
+Wasser für den Ort waffensee (Ursprung in die Welt-Mitte setzen: pos [0,0,0]): leuchtende Klotz-Wellen, Oberfläche y −0.35. oeffnen = der See sinkt bis zum Grund und verschwindet. blasen = Blasen steigen bei (0,0,-4) auf. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lake_water`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `blasen` | true/false | `false` | Blasen |
 
 ### `seifenbaron`
 
@@ -6424,6 +6540,7 @@ Unheimliche Waschmaschine (2 m breit, 2.4 m hoch, Blick +Z), mintgrün, Bullauge
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `augen` | true/false | `false` | Augen in der Trommel |
 | `ruelpst` | true/false | `false` | rülpst Blasen |
+| `weint` | true/false | `false` | dicke Tränen aus den Knopfaugen |
 
 ### `waschzettel`
 
@@ -6598,6 +6715,15 @@ Blume(n) mit Gesicht, Blick +Z: „laune“ lieb, bissig (schnappt mit Zähnen) 
 | `tiefe` | Zahl (≥ 0, ≤ 16) | `0` | Tiefe (m) |
 | `topf` | true/false | `false` | im Blumentopf |
 | `offen` | Zahl (≥ 0, ≤ 1) | `1` | gewachsen |
+
+### `zauberloeffel`
+
+Großer silberner Löffel (1.3 m), Kelle oben, kleiner türkiser Stein im Griff. Griff im Ursprung, Blick +Z. glut = Leuchten, oeffnen = leuchtet stark auf. · Größe ≈ 1.2 m · Halten: mit einer Hand · Aliase: `magic_spoon`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `glut` | Zahl (≥ 0, ≤ 2) | `0.15` | Leuchten |
 
 ### `zauberstab`
 
