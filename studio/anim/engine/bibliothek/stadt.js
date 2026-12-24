@@ -85,7 +85,7 @@ export function rathaus(ctx, o = {}) {
   uhr.position.set(0, h + 3.6, -t / 2 + 1 + tb / 2 + 0.01); g.add(uhr);
   g.add(bau.kugel(0.25, '#e9b52b', { detail: 1, pos: [0, h + 7 + 4.6, -t / 2 + 1], metall: 0.3, rau: 0.3 }));
   // Schild über den Arkaden
-  const sf = new THREE.Mesh(new THREE.PlaneGeometry(5, 0.9), new THREE.MeshStandardMaterial({ map: ctx.textTextur({ text: 'RATHAUS', farbe: '#e9b52b', hintergrund: '#3e5b7a', breite: 1000, hoehe: 180, polster: 0.08, schrift: 'lilita', radius: 10 }), roughness: 0.6 }));
+  const sf = new THREE.Mesh(new THREE.PlaneGeometry(5, 0.9), new THREE.MeshStandardMaterial({ map: ctx.textTextur({ text: o.text || 'RATHAUS', farbe: '#e9b52b', hintergrund: '#3e5b7a', breite: 1000, hoehe: 180, polster: 0.08, schrift: 'lilita', radius: 10 }), roughness: 0.6 }));
   sf.position.set(0, 4.4, 0.95); g.add(sf);
   if (ctx.textflaeche && o.schild) ctx.textflaeche(o.schild, sf, { breite: 1000, hoehe: 180, hintergrund: '#3e5b7a', farbe: '#e9b52b', schrift: 'lilita', leer_sichtbar: true });
   return g;

@@ -1,0 +1,5425 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Everything I Fix Wakes Up 🧵",
+ "geschichte": "en/113-fixed-1",
+ "zufall": 1131,
+ "figuren": {
+  "ich": {
+   "name": "Rosa",
+   "alter": "kind",
+   "groesse": 1.05,
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#4a2c1c",
+   "augenfarbe": "#7a4a22",
+   "oberteil": "#7ec8f2",
+   "aermel": "kurz",
+   "unterteil": "latzhose",
+   "hose": "#f2b92e",
+   "schuhe": "#e0503a",
+   "extras": [
+    "schleife_gelb",
+    "goldnaht_arm"
+   ]
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "groesse": 1.0,
+   "haut": "mittel",
+   "haare": "haarkranz",
+   "haarfarbe": "weiss",
+   "augenfarbe": "#5a7a9a",
+   "oberteil": "#5a7a5a",
+   "aermel": "lang",
+   "hose": "#6b5a4a",
+   "schuhe": "#4a3424",
+   "extras": [
+    "schnauzbart",
+    "brille",
+    "falten"
+   ]
+  },
+  "papa": {
+   "name": "Dad",
+   "alter": "erwachsen",
+   "groesse": 1.0,
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#4a2c1c",
+   "augenfarbe": "#5a3a22",
+   "oberteil": "#b5533c",
+   "aermel": "lang",
+   "hose": "#3a4a66",
+   "schuhe": "#2a2a30",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "#f2b92e"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "groesse": 0.9,
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "weiss",
+   "augenfarbe": "#6a5a8a",
+   "oberteil": "#a05a8a",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#6a4a78",
+   "schuhe": "#4a3a4a",
+   "extras": [
+    "falten",
+    "schal"
+   ],
+   "extra_farbe": "#8fd0c0"
+  },
+  "buerger": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "groesse": 1.06,
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "#1d1a1a",
+   "augenfarbe": "#3a2a1a",
+   "oberteil": "#2a3a5a",
+   "aermel": "lang",
+   "hose": "#20283a",
+   "schuhe": "#16161c",
+   "extras": [
+    "amtshut_kette",
+    "schnurrbart"
+   ]
+  },
+  "schirm": {
+   "name": "Umbrella",
+   "koerper": "alt_schirm",
+   "groesse": 1.0
+  },
+  "schirmg": {
+   "name": "Umbrella",
+   "koerper": "alt_schirm",
+   "groesse": 1.0,
+   "gold": true
+  },
+  "uhr": {
+   "name": "Clock",
+   "koerper": "alt_uhr"
+  },
+  "uhr2": {
+   "name": "Clock",
+   "koerper": "alt_uhr",
+   "farbe": "#5a3a44"
+  },
+  "kleinuhr": {
+   "name": "Little Clock",
+   "koerper": "alt_uhr",
+   "groesse": 0.5,
+   "riss": true,
+   "farbe": "#a8743a"
+  },
+  "kleinuhrg": {
+   "name": "Little Clock",
+   "koerper": "alt_uhr",
+   "groesse": 0.5,
+   "riss": true,
+   "gold": true,
+   "farbe": "#a8743a"
+  },
+  "kessel": {
+   "name": "Teapot",
+   "koerper": "alt_kessel"
+  },
+  "stuhl": {
+   "name": "Chair",
+   "koerper": "alt_stuhl"
+  },
+  "wasch": {
+   "name": "Washing Machine",
+   "koerper": "alt_waschmaschine",
+   "glut": true
+  },
+  "rad": {
+   "name": "Bike",
+   "koerper": "alt_rad"
+  },
+  "radg": {
+   "name": "Bike",
+   "koerper": "alt_rad",
+   "gold": true
+  },
+  "tuer": {
+   "name": "Door",
+   "koerper": "alt_tuer"
+  },
+  "sofa": {
+   "name": "Sofa",
+   "koerper": "sofa",
+   "farbe": "#a85a6a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "kessel": {
+     "pos": [
+      0.35,
+      1.06,
+      0.9
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      -0.55,
+      0,
+      0.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "nd",
+     "typ": "nadel_gold",
+     "an": "ich.hand_rechts",
+     "offen": 1
+    },
+    {
+     "id": "ti",
+     "typ": "tisch",
+     "pos": [
+      0.35,
+      0,
+      0.9
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kessel",
+     "was": "jubeln",
+     "von": 0.05,
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "ich",
+     "was": "panikarme",
+     "von": 0.1,
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": 0,
+     "dauer": 1.5,
+     "pos": [
+      0.35,
+      1.6,
+      1.1
+     ],
+     "anzahl": 50,
+     "radius": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT WAKES UP!",
+     "von": 0.02,
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.45,
+       3.0
+      ],
+      "blick": [
+       0.3,
+       1.35,
+       0.9
+      ],
+      "pos_ende": [
+       0.1,
+       1.6,
+       7.0
+      ],
+      "blick_ende": [
+       0,
+       1.15,
+       0.7
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "kessel",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "kessel": {
+     "pos": [
+      0,
+      1.06,
+      1.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kessel",
+     "was": "winken",
+     "von": "S02-0.05",
+     "dauer": 1.0,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.45,
+       1.2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oper",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "kessel": {
+     "pos": [
+      0,
+      1.06,
+      1.2
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kessel",
+     "was": "jubeln",
+     "von": "S03-0.05",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "noten",
+     "von": "S03-0.05",
+     "dauer": 1.08,
+     "pos": [
+      0,
+      2.0,
+      1.3
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAAA LAAA!",
+     "von": "S03~opera-0.2",
+     "bis": 4.37,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.3,
+       4.2
+      ],
+      "blick": [
+       0,
+       1.55,
+       1.2
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drei",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.4,
+      0,
+      1.4
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "kessel": {
+     "pos": [
+      -0.6,
+      1.06,
+      0.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "tisch",
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "kopf_halten",
+     "von": "S04-0.05",
+     "dauer": 1.4,
+     "ausdruck": "genervt"
+    },
+    {
+     "wer": "kessel",
+     "was": "jubeln",
+     "von": "S04-0.05",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3:00 AM",
+     "von": "S04~three-0.1",
+     "bis": 6.12,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       6.9
+      ],
+      "blick": [
+       0,
+       1.2,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stuhl",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "stuhl": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "stuhl",
+     "was": "hopsen",
+     "von": "S05-0.05",
+     "dauer": 1.0,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       5.8
+      ],
+      "blick": [
+       0,
+       0.8,
+       1.5
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "witz",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "stuhl": {
+     "pos": [
+      -0.5,
+      0,
+      1.6
+     ],
+     "ausdruck": "lachen",
+     "richtung": 15
+    },
+    "ich": {
+     "pos": [
+      0.7,
+      0,
+      1.2
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "stuhl",
+     "was": "lachen",
+     "von": "S06-0.05",
+     "dauer": 1.4
+    },
+    {
+     "wer": "ich",
+     "was": "facepalm",
+     "von": "S06~jokes-0.1",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I NEED SUPPORT!",
+     "von": "S06~chair-0.1",
+     "bis": 9.02,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       7.6
+      ],
+      "blick": [
+       0.05,
+       0.95,
+       1.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlecht",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "kopfschuetteln",
+     "von": "S07-0.05",
+     "dauer": 1.1,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0 / 10",
+     "von": "S07~terrible-0.2",
+     "bis": 10.17,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       5
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rosa",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "nd",
+     "typ": "nadel_gold",
+     "an": "ich.hand_rechts",
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "winken",
+     "von": "S08-0.05",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROSA",
+     "von": "S08-0.03",
+     "bis": 11.02,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flickt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.5,
+      0,
+      1.2
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 25
+    },
+    "kleinuhr": {
+     "pos": [
+      0.6,
+      0.0,
+      1.6
+     ],
+     "ausdruck": "weinen",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "nd",
+     "typ": "nadel_gold",
+     "an": "ich.hand_rechts",
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "streicheln",
+     "von": "S09-0.05",
+     "dauer": 2.0,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S09~golden-0.2",
+     "dauer": 0.93,
+     "pos": [
+      0.4,
+      1.0,
+      1.8
+     ],
+     "anzahl": 40,
+     "radius": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.0,
+       1.4
+      ],
+      "pos_ende": [
+       0.35,
+       1.1,
+       4.6
+      ],
+      "blick_ende": [
+       0.25,
+       0.9,
+       1.5
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "stich",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "kleinuhr": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kleinuhr",
+     "was": "zittern",
+     "von": "S10-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S10-0.05",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      0.8,
+      2.1
+     ],
+     "anzahl": 60,
+     "radius": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.95,
+       3.9
+      ],
+      "blick": [
+       0,
+       0.75,
+       1.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pop",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "kleinuhrg": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kleinuhrg",
+     "was": "hopsen",
+     "von": "S11-0.05",
+     "dauer": 0.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S11-0.03",
+     "dauer": 0.76,
+     "pos": [
+      0,
+      1.5,
+      1.9
+     ],
+     "anzahl": 30
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP!",
+     "von": "S11~pop-0.1",
+     "bis": 15.07,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.8,
+       4.2
+      ],
+      "blick": [
+       0,
+       0.8,
+       1.8
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hallo",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "kleinuhrg": {
+     "pos": [
+      -0.35,
+      0,
+      1.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 10
+    },
+    "ich": {
+     "pos": [
+      0.6,
+      0,
+      1.2
+     ],
+     "ausdruck": "freude",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kleinuhrg",
+     "was": "winken",
+     "von": "S12-0.05",
+     "dauer": 1.3,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "ich",
+     "was": "winken",
+     "von": "S12~hello-0.2",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO!",
+     "von": "S12~hello-0.1",
+     "bis": 16.22,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       6.6
+      ],
+      "blick": [
+       0.1,
+       0.95,
+       1.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warum",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "schulterzucken",
+     "von": "S13~why-0.1",
+     "dauer": 1.2,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.2,
+       4.6
+      ],
+      "blick": [
+       0.2,
+       1.0,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalt",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.0,
+      0,
+      3
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "papa": {
+     "pos": [
+      -1.3,
+      0,
+      2.2
+     ],
+     "ausdruck": "frieren",
+     "richtung": 15
+    },
+    "oma": {
+     "pos": [
+      1.3,
+      0,
+      2.2
+     ],
+     "ausdruck": "frieren",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S14-0.05",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "papa",
+     "was": "zittern",
+     "von": "S14-0.05",
+     "dauer": 1.6,
+     "ausdruck": "frieren"
+    },
+    {
+     "wer": "oma",
+     "was": "zittern",
+     "von": "S14-0.05",
+     "dauer": 1.6,
+     "ausdruck": "frieren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S14-0.1",
+     "dauer": 1.73,
+     "pos": [
+      0,
+      8,
+      5
+     ],
+     "anzahl": 110,
+     "staerke": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "-15 °C",
+     "von": "S14~never-0.1",
+     "bis": 20.32,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "krank",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.4,
+      0,
+      1.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    },
+    "papa": {
+     "pos": [
+      -0.65,
+      0,
+      1.0
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "faust_heben",
+     "von": "S15-0.05",
+     "dauer": 1.1,
+     "ausdruck": "stolz"
+    },
+    {
+     "wer": "papa",
+     "was": "facepalm",
+     "von": "S15-0.05",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SICK DAYS: 0",
+     "von": "S15~never-0.1",
+     "bis": 22.07,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "komisch",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "kopf_kratzen",
+     "von": "S16-0.05",
+     "dauer": 0.9,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S16-0.05",
+     "dauer": 0.78,
+     "pos": [
+      0.45,
+      0.8,
+      1.9
+     ],
+     "anzahl": 18,
+     "radius": 0.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.6
+      ],
+      "pos_ende": [
+       0.5,
+       1.0,
+       3.6
+      ],
+      "blick_ende": [
+       0.3,
+       0.8,
+       1.6
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S17-0.05",
+     "dauer": 0.8,
+     "ausdruck": "unschuldig"
+    },
+    {
+     "wer": "opa",
+     "was": "fluestern",
+     "von": "S17~ask-0.3",
+     "dauer": 0.9,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       5
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.5,
+      0,
+      1.6
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -20
+    },
+    "opa": {
+     "pos": [
+      -0.6,
+      0,
+      1.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "hopsen",
+     "von": "S18-0.05",
+     "dauer": 1.4,
+     "ausdruck": "grinsen"
+    },
+    {
+     "wer": "opa",
+     "was": "kopf_halten",
+     "von": "S18~every-0.1",
+     "dauer": 1.1,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHY? x 3,650",
+     "von": "S18~ask-0.05",
+     "bis": 26.12,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       8
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "buerger": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "stadtschild_100",
+     "pos": [
+      0,
+      0,
+      0.6
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "buerger",
+     "was": "zeigen",
+     "von": "S19~one-0.2",
+     "dauer": 1.1,
+     "ziel": [
+      0,
+      2,
+      9
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S19-0.1",
+     "dauer": 2.63,
+     "pos": [
+      0,
+      8,
+      5
+     ],
+     "anzahl": 110,
+     "staerke": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RULE #1",
+     "von": "S19~one-0.1",
+     "bis": 28.77,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       11
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundert",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "uhr": {
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "uhr",
+     "was": "zittern",
+     "von": "S20~wakes-0.35",
+     "dauer": 0.5
+    },
+    {
+     "wer": "uhr",
+     "was": "umschauen",
+     "von": "S20~wakes+0.2",
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGE: 100",
+     "von": "S20~hundred-0.1",
+     "bis": "S20~wakes-0.1",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S20~wakes-0.2",
+     "dauer": 1.5,
+     "pos": [
+      0,
+      1.6,
+      1.4
+     ],
+     "anzahl": 60,
+     "radius": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       0.8
+      ],
+      "pos_ende": [
+       0,
+       1.6,
+       4.2
+      ],
+      "blick_ende": [
+       0,
+       1.55,
+       0.8
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "erinnert",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "uhr": {
+     "pos": [
+      -0.4,
+      0,
+      0.8
+     ],
+     "ausdruck": "fies",
+     "richtung": 10
+    },
+    "papa": {
+     "pos": [
+      0.95,
+      0,
+      1.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "uhr",
+     "was": "zeigen",
+     "von": "S21-0.05",
+     "dauer": 1.4,
+     "ziel": [
+      0.95,
+      1.2,
+      1.6
+     ],
+     "ausdruck": "fies"
+    },
+    {
+     "wer": "papa",
+     "was": "rueckwaerts_zu",
+     "von": "S21~everything-0.2",
+     "dauer": 1.0,
+     "ziel": [
+      1.35,
+      0,
+      1.2
+     ],
+     "ausdruck": "angst"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.4
+      ],
+      "blick": [
+       0.2,
+       1.3,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tritt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "papa": {
+     "pos": [
+      -0.6,
+      0,
+      1.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 60
+    },
+    "wasch": {
+     "pos": [
+      0.65,
+      0,
+      1.2
+     ],
+     "ausdruck": "weinen",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "anime_stampfen",
+     "von": "S22-0.05",
+     "dauer": 0.8,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "wasch",
+     "was": "zittern",
+     "von": "S22~kick-0.05",
+     "dauer": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KICK #4,012",
+     "von": "S22-0.03",
+     "bis": 35.22,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.0,
+       1.3
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kratzer",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "rad": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "rad",
+     "was": "zittern",
+     "von": "S23-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SCRATCH",
+     "von": "S23~scratch-0.15",
+     "bis": 36.07,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       1.8
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tuerdumm",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "tuer": {
+     "pos": [
+      1.5,
+      0,
+      -2.55
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    },
+    "papa": {
+     "pos": [
+      0.35,
+      0,
+      -1.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 145
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "faust_heben",
+     "von": "S24~yelled-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "papa",
+     "was": "anime_stampfen",
+     "von": "S24~stupid",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STUPID DOOR!",
+     "von": "S24~stupid-0.05",
+     "bis": 38.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       4.6
+      ],
+      "blick": [
+       0.95,
+       1.35,
+       -1.8
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raus",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "papa": {
+     "pos": [
+      -1.0,
+      0,
+      4
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 40
+    },
+    "buerger": {
+     "pos": [
+      1.4,
+      0,
+      3.4
+     ],
+     "ausdruck": "frech",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "sperrmuell_berg",
+     "pos": [
+      0,
+      0,
+      -3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "schieben",
+     "von": "S25-0.05",
+     "dauer": 1.8,
+     "ausdruck": "erschoepft"
+    },
+    {
+     "wer": "buerger",
+     "was": "klatschen",
+     "von": "S25~town-0.1",
+     "dauer": 1.6,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S25-0.1",
+     "dauer": 3.4,
+     "pos": [
+      0,
+      8,
+      5
+     ],
+     "anzahl": 110,
+     "staerke": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUT WITH THE OLD!",
+     "von": "S25~throws-0.1",
+     "bis": 41.97,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1,
+       1.5,
+       10.5
+      ],
+      "blick": [
+       0,
+       1.3,
+       2
+      ],
+      "pos_ende": [
+       0,
+       2.2,
+       15
+      ],
+      "blick_ende": [
+       0,
+       1.9,
+       -1
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "vor",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:40"
+   },
+   "licht": "silvesternacht",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "23:40",
+     "von": "S26-0.03",
+     "bis": 42.82,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7,
+       9
+      ],
+      "blick": [
+       0,
+       9.5,
+       -13
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bevor",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50"
+   },
+   "licht": "silvesternacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "sperrmuell_berg",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "be",
+     "von": "S27~wake-0.15",
+     "dauer": 0.8,
+     "weit": 0.3,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.3,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       -2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uhren",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "uhr": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "uhr",
+     "was": "weggeschleudert",
+     "von": "S28-0.08",
+     "dauer": 0.7,
+     "ziel": [
+      0.6,
+      0,
+      1.0
+     ],
+     "hoehe": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       9.5
+      ],
+      "blick": [
+       0.1,
+       1.2,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raeder",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "rad": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "rad",
+     "was": "weggeschleudert",
+     "von": "S29-0.08",
+     "dauer": 0.7,
+     "ziel": [
+      -0.6,
+      0,
+      1.0
+     ],
+     "hoehe": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.3,
+       9.5
+      ],
+      "blick": [
+       -0.1,
+       1.2,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sofa",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "sofa": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0
+    },
+    "papa": {
+     "pos": [
+      -1.15,
+      0,
+      2.4
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 50
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "schieben",
+     "von": "S30-0.05",
+     "dauer": 1.2,
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOFA: OLD",
+     "von": "S30~sofa-0.2",
+     "bis": 46.52,
+     "bild_y": 0.12,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       9.6
+      ],
+      "blick": [
+       -0.1,
+       0.9,
+       3.2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "omasofa",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "sofa": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0,
+      0.44,
+      3.5
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sofa",
+     "was": "hopsen",
+     "von": "S31-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA: ALSO OLD",
+     "von": "S31~grandma-0.1",
+     "bis": 48.27,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.05,
+       3.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sorry",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "papa": {
+     "pos": [
+      0.5,
+      0,
+      3.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -20
+    },
+    "oma": {
+     "pos": [
+      -0.55,
+      0,
+      3.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "haende_hoch",
+     "von": "S32-0.05",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    },
+    {
+     "wer": "oma",
+     "was": "fuss_tippen",
+     "von": "S32-0.05",
+     "dauer": 1.0,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY!",
+     "von": "S32~sorry-0.05",
+     "bis": 49.12,
+     "bild_y": 0.12,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       3.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "berg",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      5.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "sperrmuell_berg",
+     "pos": [
+      0,
+      0,
+      -3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S33~big-0.2",
+     "dauer": 1.3,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S33-0.1",
+     "dauer": 3,
+     "pos": [
+      0,
+      8,
+      7
+     ],
+     "anzahl": 110,
+     "staerke": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.0,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       3
+      ],
+      "pos_ende": [
+       0.2,
+       1.4,
+       14.6
+      ],
+      "blick_ende": [
+       0,
+       2.2,
+       -2
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "suche",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.0,
+      0,
+      1.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S34-0.05",
+     "dauer": 1.7,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UMBRELLA: MISSING",
+     "von": "S34~umbrella-0.2",
+     "bis": 54.42,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundertmal",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      1.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 30
+    },
+    "schirmg": {
+     "pos": [
+      0.55,
+      0,
+      1.4
+     ],
+     "ausdruck": "verliebt",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "nd",
+     "typ": "nadel_gold",
+     "an": "ich.hand_rechts",
+     "offen": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "streicheln",
+     "von": "S35-0.05",
+     "dauer": 1.6,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "schirmg",
+     "was": "hopsen",
+     "von": "S35~hundred-0.1",
+     "dauer": 1.1,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "FIXED",
+     "von": "S35~hundred-0.2",
+     "bis": 56.47,
+     "start": 1,
+     "ende": 100,
+     "zaehlzeit": 0.9,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.0,
+       1.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "herz",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "schirm": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "schirm",
+     "was": "umschauen",
+     "von": "S36~heart-0.1",
+     "dauer": 1.0,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S36~heart-0.15",
+     "dauer": 0.58,
+     "pos": [
+      0,
+      1.5,
+      1.9
+     ],
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       5.4
+      ],
+      "blick": [
+       0,
+       0.95,
+       1.4
+      ],
+      "pos_ende": [
+       0,
+       1.25,
+       3.6
+      ],
+      "blick_ende": [
+       0,
+       1.15,
+       1.5
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "papafrage",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      1.6
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 25
+    },
+    "papa": {
+     "pos": [
+      0.7,
+      0,
+      1.2
+     ],
+     "ausdruck": "schock",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "offene_haende",
+     "von": "S37-0.05",
+     "dauer": 1.4,
+     "ausdruck": "besorgt"
+    },
+    {
+     "wer": "papa",
+     "was": "erstarren",
+     "von": "S37~umbrella-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8
+      ],
+      "blick": [
+       0,
+       1.25,
+       1.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "papa": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "pusten",
+     "von": "S38~looked-0.1",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "noten",
+     "von": "S38~ceiling-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0.4,
+      2.2,
+      1.4
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       4.8
+      ],
+      "blick": [
+       0,
+       1.65,
+       1.2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "noe",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "papa": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "kopfschuetteln",
+     "von": "S39-0.05",
+     "dauer": 0.7,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S39-0.03",
+     "bis": 63.17,
+     "bild_y": 0.12,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.7,
+       3.6
+      ],
+      "blick": [
+       0,
+       1.65,
+       1.2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "luegner",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flicklicht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "arme_verschraenken",
+     "von": "S40-0.05",
+     "dauer": 1.5,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "LIE DETECTOR",
+     "von": "S40-0.05",
+     "bis": 64.92,
+     "start": 10,
+     "ende": 100,
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.25,
+       4.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uhr59",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvesternacht",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S41-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      8,
+      9
+     ],
+     "anzahl": 110,
+     "staerke": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "23:59",
+     "von": "S41-0.03",
+     "bis": 65.77,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       10
+      ],
+      "blick": [
+       0,
+       9.5,
+       -13
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "buerger": {
+     "pos": [
+      -1.1,
+      0,
+      3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    },
+    "ich": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.15,
+      0,
+      3
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mg",
+     "typ": "menge",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "anzahl": 16,
+     "breite": 9,
+     "stil": "jubeln"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "hopsen",
+     "von": "S42-0.05",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "buerger",
+     "was": "klatschen",
+     "von": "S42-0.05",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S42~counted",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      3.4,
+      4
+     ],
+     "anzahl": 50
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drei3",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "buerger": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "buerger",
+     "was": "faust_heben",
+     "von": "S43-0.08",
+     "dauer": 0.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3",
+     "von": "S43-0.05",
+     "bis": 68.07,
+     "bild_y": 0.12,
+     "breite": 0.3,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       8
+      ],
+      "blick": [
+       0,
+       1.7,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei2",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvesternacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "hopsen",
+     "von": "S44-0.08",
+     "dauer": 0.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2",
+     "von": "S44-0.05",
+     "bis": 68.62,
+     "bild_y": 0.12,
+     "breite": 0.3,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       7
+      ],
+      "blick": [
+       0,
+       1.2,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tasse",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ta",
+     "typ": "getraenk",
+     "pos": [
+      0.45,
+      0,
+      4.6
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "erschrecken",
+     "von": "S45~dropped-0.15",
+     "dauer": 0.9,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ta",
+     "von": "S45~dropped-0.1",
+     "dauer": 0.45,
+     "nach": [
+      0.6,
+      0.02,
+      4.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "platsch",
+     "von": "S45~cup",
+     "dauer": 0.43,
+     "pos": [
+      0.6,
+      0.1,
+      4.8
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       8.6
+      ],
+      "blick": [
+       0.1,
+       1.2,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wart",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "haende_hoch",
+     "von": "S46-0.05",
+     "dauer": 0.9,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT.",
+     "von": "S46-0.03",
+     "bis": 71.82,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.65,
+       4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wiealt",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.6,
+      0,
+      4
+     ],
+     "ausdruck": "panik",
+     "richtung": 20
+    },
+    "buerger": {
+     "pos": [
+      0.75,
+      0,
+      3.8
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zeigen",
+     "von": "S47-0.05",
+     "dauer": 1.2,
+     "ziel": [
+      3,
+      1.4,
+      -2
+     ],
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "buerger",
+     "was": "kopf_kratzen",
+     "von": "S47~old",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       3.8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schild",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "buerger": {
+     "pos": [
+      -1.55,
+      0,
+      3.6
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "stadtschild_100",
+     "pos": [
+      0.35,
+      0,
+      2
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "buerger",
+     "was": "lesen",
+     "von": "S48-0.05",
+     "dauer": 1.3,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.6,
+       10.4
+      ],
+      "blick": [
+       -0.3,
+       1.4,
+       2
+      ],
+      "pos_ende": [
+       0.2,
+       1.5,
+       7.8
+      ],
+      "blick_ende": [
+       0.2,
+       1.5,
+       2
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundertj",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "stadtschild_100",
+     "pos": [
+      0,
+      0,
+      2
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sc",
+     "von": "S49-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heute",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "buerger": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "buerger",
+     "was": "erschrecken",
+     "von": "S50-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       4
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ernst",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "papa": {
+     "pos": [
+      -1.1,
+      0,
+      3.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 5
+    },
+    "ich": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.15,
+      0,
+      3.4
+     ],
+     "ausdruck": "angst",
+     "richtung": -5
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "umschauen",
+     "von": "S51-0.05",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "oma",
+     "was": "kopf_halten",
+     "von": "S51-0.05",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       12
+      ],
+      "blick": [
+       0,
+       1.4,
+       3.6
+      ],
+      "pos_ende": [
+       0,
+       1.4,
+       9.8
+      ],
+      "blick_ende": [
+       0,
+       1.25,
+       3.6
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "alles",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:59"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.4,
+      0,
+      5.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "sperrmuell_berg",
+     "pos": [
+      0,
+      0,
+      -3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "rueckwaerts_zu",
+     "von": "S52~everything-0.2",
+     "dauer": 1.4,
+     "ziel": [
+      -0.4,
+      0,
+      6.4
+     ],
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "TOWN AGE",
+     "von": "S52~town-0.1",
+     "bis": "S52~everything-0.1",
+     "start": 99,
+     "ende": 100,
+     "zaehlzeit": 1.0,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.7,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "pos_ende": [
+       0.2,
+       1.5,
+       11
+      ],
+      "blick_ende": [
+       0,
+       2.0,
+       -2
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "dong",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "weckgold",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "von": "S53-0.03",
+     "dauer": 0.22,
+     "pos": [
+      0,
+      10,
+      -11
+     ],
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DONG.",
+     "von": "S53-0.03",
+     "bis": 82.57,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       6
+      ],
+      "blick": [
+       0,
+       9.6,
+       -13
+      ],
+      "fov": 36,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "welle",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "weckgold",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      5.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "erschrecken",
+     "von": "S54~rolled",
+     "dauer": 0.9,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_bodenring",
+     "von": "S54-0.1",
+     "dauer": 2.2,
+     "pos": [
+      0,
+      0.1,
+      -9
+     ],
+     "farbe": "#ffc53d",
+     "radius": 17,
+     "breite": 1.2
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S54-0.05",
+     "dauer": 2.28,
+     "pos": [
+      0,
+      1,
+      1
+     ],
+     "anzahl": 160,
+     "radius": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.4,
+       15
+      ],
+      "blick": [
+       0,
+       1.6,
+       -3
+      ],
+      "pos_ende": [
+       0.2,
+       1.5,
+       11.5
+      ],
+      "blick_ende": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "sperrmuell_berg",
+     "pos": [
+      0,
+      0,
+      -3
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "be",
+     "von": "S55~opened-0.25",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.8,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       -3
+      ],
+      "pos_ende": [
+       0,
+       1.5,
+       5.0
+      ],
+      "blick_ende": [
+       0,
+       1.5,
+       -3
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "alleaugen",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      5.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "sperrmuell_berg",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "rueckwaerts_zu",
+     "von": "S56-0.05",
+     "dauer": 1.1,
+     "ziel": [
+      0,
+      0,
+      6.4
+     ],
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL OF THEM",
+     "von": "S56-0.03",
+     "bis": 88.12,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       -2
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uhren2",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "uhr": {
+     "pos": [
+      -0.65,
+      0,
+      1
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    },
+    "uhr2": {
+     "pos": [
+      0.65,
+      0,
+      0.4
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "uhr",
+     "was": "gehen_zu",
+     "von": "S57-0.1",
+     "dauer": 1.5,
+     "ziel": [
+      -0.65,
+      0,
+      3.6
+     ],
+     "tempo": 1.7,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "uhr2",
+     "was": "gehen_zu",
+     "von": "S57-0.1",
+     "dauer": 1.5,
+     "ziel": [
+      0.65,
+      0,
+      3.2
+     ],
+     "tempo": 1.7,
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLOCKS",
+     "von": "S57~clocks-0.15",
+     "bis": 89.57,
+     "bild_y": 0.12,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.9,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raeder2",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "rad": {
+     "pos": [
+      -0.9,
+      0,
+      -1
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    },
+    "radg": {
+     "pos": [
+      0.9,
+      0,
+      -2
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "rad",
+     "was": "rennen_zu",
+     "von": "S58-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      -0.6,
+      0,
+      4.4
+     ],
+     "ausdruck": "fies"
+    },
+    {
+     "wer": "radg",
+     "was": "rennen_zu",
+     "von": "S58-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      0.7,
+      0,
+      3.8
+     ],
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S58",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0.1,
+      1
+     ],
+     "anzahl": 8,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIKES",
+     "von": "S58~bikes-0.15",
+     "bis": 90.72,
+     "bild_y": 0.12,
+     "breite": 0.55
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.9,
+       10
+      ],
+      "blick": [
+       0,
+       1.0,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasch",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "wasch": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "wasch",
+     "was": "anime_stampfen",
+     "von": "S59-0.05",
+     "dauer": 0.9,
+     "ausdruck": "rasend"
+    },
+    {
+     "wer": "wasch",
+     "was": "faust_heben",
+     "von": "S59~angry",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "rauch",
+     "von": "S59~angry-0.1",
+     "dauer": 1.13,
+     "pos": [
+      0,
+      1.6,
+      1.2
+     ],
+     "anzahl": 7,
+     "farbe": "#ff9a7a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPIN CYCLE: RAGE",
+     "von": "S59~angry-0.1",
+     "bis": 92.77,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.7,
+       7.4
+      ],
+      "blick": [
+       0,
+       0.9,
+       1.4
+      ],
+      "pos_ende": [
+       0,
+       0.6,
+       5.2
+      ],
+      "blick_ende": [
+       0,
+       0.95,
+       1.4
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtoper",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "um",
+     "typ": "ding_umzug",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tempo": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.1,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.0,
+       0
+      ],
+      "pos_ende": [
+       -0.2,
+       0.8,
+       7.6
+      ],
+      "blick_ende": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "sagen",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "uhr": {
+     "pos": [
+      -0.85,
+      0,
+      3
+     ],
+     "ausdruck": "fies",
+     "richtung": 8
+    },
+    "wasch": {
+     "pos": [
+      0.35,
+      0,
+      3.2
+     ],
+     "ausdruck": "fies",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "um",
+     "typ": "ding_umzug",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "reihen": 3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "uhr",
+     "was": "umschauen",
+     "von": "S61-0.05",
+     "dauer": 1.3,
+     "ausdruck": "fies"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       10.4
+      ],
+      "blick": [
+       -0.1,
+       1.2,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wegwerf",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "uhr": {
+     "pos": [
+      -0.75,
+      0,
+      3.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 6
+    },
+    "wasch": {
+     "pos": [
+      0.5,
+      0,
+      3.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "um",
+     "typ": "ding_umzug",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "reihen": 4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "uhr",
+     "was": "faust_heben",
+     "von": "S62~threw-0.15",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "wasch",
+     "was": "faust_heben",
+     "von": "S62~threw-0.15",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOU THREW US AWAY!",
+     "von": "S62-0.03",
+     "bis": 98.02,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.8,
+       9.0
+      ],
+      "blick": [
+       -0.1,
+       1.25,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lauf",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00"
+   },
+   "licht": "silvestergrusel",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "papa": {
+     "pos": [
+      -1.1,
+      0,
+      2.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      1.1,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "um",
+     "typ": "ding_umzug",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "reihen": 3,
+     "tempo": 2.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "rennen_zu",
+     "von": "S63-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      0,
+      7
+     ]
+    },
+    {
+     "wer": "papa",
+     "was": "rennen_zu",
+     "von": "S63-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      -1.0,
+      0,
+      6
+     ]
+    },
+    {
+     "wer": "opa",
+     "was": "rennen_zu",
+     "von": "S63-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      1.0,
+      0,
+      6.2
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN!",
+     "von": "S63-0.03",
+     "bis": 98.57,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rein",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "ich": {
+     "pos": [
+      1.1,
+      0,
+      -1.4
+     ],
+     "ausdruck": "panik",
+     "richtung": -30
+    },
+    "papa": {
+     "pos": [
+      -0.9,
+      0,
+      -1.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 20
+    },
+    "tuer": {
+     "pos": [
+      1.5,
+      0,
+      -2.55
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "rennen_zu",
+     "von": "S64-0.1",
+     "dauer": 1.0,
+     "ziel": [
+      0.3,
+      0,
+      1.2
+     ]
+    },
+    {
+     "wer": "papa",
+     "was": "rennen_zu",
+     "von": "S64-0.05",
+     "dauer": 1.1,
+     "ziel": [
+      -0.8,
+      0,
+      0.8
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0.3,
+       1.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zu",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "papa": {
+     "pos": [
+      0.55,
+      0,
+      -1.5
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 150
+    },
+    "tuer": {
+     "pos": [
+      1.5,
+      0,
+      -2.55
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "gegenstemmen",
+     "von": "S65-0.05",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       4.0
+      ],
+      "blick": [
+       1.1,
+       1.3,
+       -2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "tuer": {
+     "pos": [
+      1.5,
+      0,
+      -2.55
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOCKED ✔",
+     "von": "S66-0.03",
+     "bis": 102.32,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       1.3,
+       1.2
+      ],
+      "blick": [
+       1.5,
+       1.15,
+       -2.5
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "tuer": {
+     "pos": [
+      1.5,
+      0,
+      -2.55
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tuer",
+     "was": "zittern",
+     "von": "S67~opened-0.4",
+     "dauer": 0.35
+    },
+    {
+     "wer": "tuer",
+     "was": "umschauen",
+     "von": "S67~opened",
+     "dauer": 1.3,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       1.5,
+       1.8
+      ],
+      "blick": [
+       1.5,
+       1.6,
+       -2.5
+      ],
+      "pos_ende": [
+       1.45,
+       1.6,
+       0.4
+      ],
+      "blick_ende": [
+       1.5,
+       1.62,
+       -2.5
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "dumm",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "tuer": {
+     "pos": [
+      1.5,
+      0,
+      -2.55
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    },
+    "papa": {
+     "pos": [
+      0.2,
+      0,
+      -1.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 130
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "erschrecken",
+     "von": "S68~stupid",
+     "dauer": 0.8,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "\"STUPID DOOR\"?",
+     "von": "S68-0.1",
+     "bis": 105.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.6,
+       3.8
+      ],
+      "blick": [
+       1.0,
+       1.5,
+       -2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laesst",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "tuer": {
+     "pos": [
+      1.5,
+      0,
+      -2.55
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      -0.3,
+      0,
+      0.9
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    },
+    "papa": {
+     "pos": [
+      -1.3,
+      0,
+      0.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tuer",
+     "was": "jubeln",
+     "von": "S69-0.05",
+     "dauer": 1.6,
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "ich",
+     "was": "rueckwaerts_zu",
+     "von": "S69~let-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      -0.6,
+      0,
+      1.8
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S69",
+     "dauer": 1.4,
+     "pos": [
+      1.4,
+      2.4,
+      -1.5
+     ],
+     "anzahl": 60,
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0.4,
+       1.25,
+       -1
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klein",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "tuer": {
+     "pos": [
+      1.5,
+      0,
+      -2.55
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tuer",
+     "was": "jubeln",
+     "von": "S70-0.1",
+     "dauer": 2.0,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S70-0.05",
+     "dauer": 1.8,
+     "pos": [
+      1.4,
+      0.8,
+      -1.8
+     ],
+     "anzahl": 40,
+     "radius": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       0.7,
+       3.6
+      ],
+      "blick": [
+       1.4,
+       1.2,
+       -2.5
+      ],
+      "pos_ende": [
+       1.0,
+       0.6,
+       1.6
+      ],
+      "blick_ende": [
+       1.5,
+       0.7,
+       -2.5
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "huepft",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "schirm": {
+     "pos": [
+      1.2,
+      0,
+      -1.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "schirm",
+     "was": "gehen_zu",
+     "von": "S71-0.1",
+     "dauer": 1.5,
+     "ziel": [
+      0.2,
+      0,
+      1.2
+     ],
+     "tempo": 2.2,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S71~hopped",
+     "dauer": 0.7,
+     "pos": [
+      0.8,
+      0.05,
+      -0.6
+     ],
+     "anzahl": 4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.6,
+       6.2
+      ],
+      "blick": [
+       0.5,
+       0.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "herz2",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "schirm": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "schirm",
+     "was": "umschauen",
+     "von": "S72-0.05",
+     "dauer": 1.3,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S72~heart-0.2",
+     "dauer": 1.1,
+     "pos": [
+      0,
+      1.2,
+      1.8
+     ],
+     "anzahl": 24,
+     "radius": 0.25
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.9,
+       5.4
+      ],
+      "blick": [
+       0,
+       0.9,
+       1.2
+      ],
+      "pos_ende": [
+       0,
+       1.25,
+       3.3
+      ],
+      "blick_ende": [
+       0,
+       1.17,
+       1.3
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "meins",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "faust_an_brust",
+     "von": "S73-0.05",
+     "dauer": 1.2,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       4.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zeigt",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "schirm": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "schirm",
+     "was": "zeigen",
+     "von": "S74~pointed-0.2",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      1.0,
+      6
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.8,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.85,
+       1.2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einervonuns",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "flickstube"
+   },
+   "licht": "flickdunkel",
+   "figuren": {
+    "schirm": {
+     "pos": [
+      0.45,
+      0,
+      1.6
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": -12
+    },
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      1.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "erstarren",
+     "von": "S75~you-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "ich",
+     "was": "zittern",
+     "von": "S75.ende+0.2",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "schirm",
+     "was": "nicken",
+     "von": "S75~one-0.1",
+     "dauer": 1.0,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S75~one-0.2",
+     "dauer": 3.2,
+     "pos": [
+      -0.25,
+      0.75,
+      1.8
+     ],
+     "anzahl": 40,
+     "radius": 0.25
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE OF US.",
+     "von": "S75~one-0.1",
+     "bis": "S75.ende+3.0",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.05,
+       1.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S75.ende+0.5",
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.3,
+       5.0
+      ],
+      "blick": [
+       -0.5,
+       1.2,
+       1.4
+      ],
+      "pos_ende": [
+       -0.1,
+       0.95,
+       3.3
+      ],
+      "blick_ende": [
+       -0.2,
+       0.8,
+       1.4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
