@@ -248,7 +248,7 @@ class UebergabeTest(unittest.TestCase):
         self.assertEqual(text, "Giants (Part 1/2)\n\nWelches Möbelstück wäre DEIN Haustier? 👇\n\n#animation #geschichte #lustig\n")
         self.assertEqual(self.entries(), [])          # --nur-text trägt weiterhin nichts ein
         r = self.handover("--nur-text", "--zettel", zettel, story="studio/stories/010-giants-2.json", video=None)
-        self.assertIn("einen Tag nach Teil 1", zettel.read_text(encoding="utf-8"))
+        self.assertTrue(zettel.read_text(encoding="utf-8").startswith("Giants (Part 2/2)\n\n"))
         # mit Eintrag und Video: eigene Musik im Video → kein Sound dazu; ohne „teil“ keine Reihenfolge
         video = self.root / "work" / "008.mp4"
         self.write("work/008.mp4.ton.json", {"variante": "X2", "geraeusche": 3, "musik": "warm", "eigene_musik": True,
@@ -258,8 +258,8 @@ class UebergabeTest(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertIn("Zettel zum Kopieren: work/008.md", r.stdout)
         text = (self.root / "work" / "008.md").read_text(encoding="utf-8")
-        self.assertIn("schon eigene Musik – keinen Sound hinzufügen", text)
-        self.assertNotIn("REIHENFOLGE", text)
+        for wort in ("MUSIK", "REIHENFOLGE", "BESCHREIBUNG", "computergeneriert"):
+            self.assertNotIn(wort, text)
         self.assertEqual(len(self.entries()), 1)
 
     def test_gameplay_mode_keeps_texts(self):
