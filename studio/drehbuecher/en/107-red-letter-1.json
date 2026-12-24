@@ -1,0 +1,6209 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "At Midnight the Gods Take My Power",
+ "geschichte": "en/107-red-letter-1",
+ "zufall": 1071,
+ "figuren": {
+  "hazel": {
+   "name": "Hazel",
+   "alter": "teen",
+   "haut": "hell",
+   "haare": "seitenzopf",
+   "haarfarbe": "#7a4a22",
+   "augenfarbe": "#3f8a3c",
+   "oberteil": "#f7f4ea",
+   "aermel": "kurz",
+   "motiv": "blume",
+   "motivfarbe": "#ff5fa2",
+   "unterteil": "latzhose",
+   "hose": "#3da04c",
+   "schuhe": "#f7cf2d",
+   "extras": [
+    "sommersprossen"
+   ]
+  },
+  "mama": {
+   "name": "Mom",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#8a5a2c",
+   "augenfarbe": "#3f8a3c",
+   "oberteil": "#f0a0b4",
+   "aermel": "lang",
+   "hose": "#5a6fb0",
+   "schuhe": "#c98a3a"
+  },
+  "papa": {
+   "name": "Dad",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#4a2c18",
+   "oberteil": "#c0504d",
+   "aermel": "lang",
+   "hose": "#3a4a6a",
+   "schuhe": "#5a3a22",
+   "extras": [
+    "bart"
+   ]
+  },
+  "k1": {
+   "name": "Kid with fire",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "schwarz",
+   "oberteil": "#ff7a3c",
+   "aermel": "kurz",
+   "hose": "#3a4a6a",
+   "schuhe": "weiss",
+   "motiv": "blitz"
+  },
+  "k2": {
+   "name": "Kid who floats",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zoepfe",
+   "haarfarbe": "schwarz",
+   "oberteil": "#7fb3ff",
+   "aermel": "kurz",
+   "hose": "#8a5ad0",
+   "schuhe": "gelb",
+   "motiv": "stern"
+  },
+  "sam": {
+   "name": "The Collector",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "glatze",
+   "haarfarbe": "braun",
+   "oberteil": "#2b2350",
+   "aermel": "lang",
+   "hose": "#2b2350",
+   "schuhe": "#4a3020",
+   "extras": [
+    "sternenkapuze",
+    "sammlermantel"
+   ],
+   "extra_farbe": "#2b2350",
+   "groesse": 1.35
+  }
+ },
+ "szenen": [
+  {
+   "id": "start",
+   "von": 0,
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0.1,
+      0,
+      4.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rb",
+     "typ": "roter_brief",
+     "pos": [
+      0.1,
+      3.9,
+      4.9
+     ],
+     "leuchten": 1.2,
+     "groesse": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "haende_hoch",
+     "von": 0.05,
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "von": 0,
+     "dauer": 2.68,
+     "pos": [
+      0.1,
+      0,
+      4.8
+     ],
+     "farbe": "#ff2a3a",
+     "radius": 0.6,
+     "aufbau": 0.15,
+     "helligkeit": 0.35,
+     "licht": 0.5
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "rb",
+     "von": 0,
+     "dauer": 1.3,
+     "nach": [
+      0.1,
+      2.3,
+      4.95
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MIDNIGHT: 7 HOURS",
+     "von": 0.1,
+     "bis": "S01~take-0.05",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.8,
+       9.8
+      ],
+      "blick": [
+       0.1,
+       2.2,
+       4.7
+      ],
+      "pos_ende": [
+       0.2,
+       1.0,
+       8.8
+      ],
+      "blick_ende": [
+       0.1,
+       1.9,
+       4.7
+      ],
+      "fov": 46
+     }
+    },
+    {
+     "von": "S01~gods-0.05",
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       7.6
+      ],
+      "blick": [
+       0.1,
+       2.4,
+       4.8
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S01~power-0.1",
+     "kamera": {
+      "pos": [
+       0.0,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       0.1,
+       1.4,
+       4.6
+      ],
+      "fov": 40,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hazel",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "z1",
+     "typ": "zahnblume",
+     "pos": [
+      -0.75,
+      0,
+      4.2
+     ],
+     "laune": "lieb",
+     "hoehe": 0.8,
+     "offen": 0
+    },
+    {
+     "id": "z2",
+     "typ": "zahnblume",
+     "pos": [
+      0.75,
+      0,
+      4.2
+     ],
+     "laune": "lieb",
+     "hoehe": 0.8,
+     "farbe": "#ffb52a",
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "winken",
+     "von": "S02-0.1",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "z1",
+     "von": "S02-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "z2",
+     "von": "S02+0.05",
+     "dauer": 0.68,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HAZEL",
+     "von": "S02~hazel-0.1",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.15,
+       4.4
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuenfzehn",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "anime_siegerpose",
+     "von": "S03-0.1",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGE: 15",
+     "von": "S03-0.1",
+     "bis": 4.37,
+     "bild_y": 0.12,
+     "breite": 0.65
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.3,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       4.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieben",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "erschrecken",
+     "von": "S04-0.1",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "07:00:00",
+     "von": "S04-0.1",
+     "bis": "S05-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.35,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       4.4
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "babys",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "k1": {
+     "pos": [
+      -0.75,
+      0,
+      2.6
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 10
+    },
+    "k2": {
+     "pos": [
+      0.75,
+      0,
+      2.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "k2",
+     "was": "schweben",
+     "von": "S05-0.1",
+     "dauer": 2.6,
+     "hoehe": 0.6
+    },
+    {
+     "wer": "k1",
+     "was": "anime_siegerpose",
+     "von": "S05~baby-0.1",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S05~baby",
+     "dauer": 1.33,
+     "an": "k1.hand_rechts",
+     "farbe": "#ff8a3c",
+     "staerke": 0.8
+    },
+    {
+     "typ": "funkeln",
+     "von": "S05~baby",
+     "dauer": 1.33,
+     "an": "k2",
+     "farbe": "#9fd0ff",
+     "anzahl": 20
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BABY = POWER",
+     "von": "S05~power-0.2",
+     "bis": "S06-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.3,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.5
+      ],
+      "pos_ende": [
+       0.1,
+       1.3,
+       7.6
+      ],
+      "blick_ende": [
+       0,
+       1.25,
+       2.5
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "klein",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_nacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rb",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      0.95,
+      0.9
+     ],
+     "leuchten": 1.2,
+     "offen": 1,
+     "text": "TERMS",
+     "groesse": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "loan. loan. loan. loan. loan.",
+     "von": "S06-0.1",
+     "bis": "S07-0.12",
+     "bild_y": 0.13,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       2.65
+      ],
+      "blick": [
+       0,
+       1.25,
+       0.9
+      ],
+      "pos_ende": [
+       0.05,
+       1.4,
+       2.2
+      ],
+      "blick_ende": [
+       0,
+       1.2,
+       0.9
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "leihen",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "k1": {
+     "pos": [
+      -0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 10
+    },
+    "k2": {
+     "pos": [
+      0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "erschrecken",
+     "von": "S07~loan-0.1",
+     "dauer": 0.8
+    },
+    {
+     "wer": "k2",
+     "was": "erschrecken",
+     "von": "S07~loan-0.05",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST A LOAN",
+     "von": "S07~loan-0.15",
+     "bis": "S08-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brief",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "k1": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rb",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      9,
+      2.8
+     ],
+     "leuchten": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "ausdruck": "angst",
+     "von": "S08~falls"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "von": "S08~red-0.3",
+     "dauer": 2.23,
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "farbe": "#ff2a3a",
+     "radius": 0.6,
+     "aufbau": 0.2,
+     "helligkeit": 0.35,
+     "licht": 0.5
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "rb",
+     "von": "S08~letter-0.2",
+     "dauer": 1.4,
+     "nach": [
+      0,
+      1.9,
+      2.9
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGE 16: PAY BACK",
+     "von": "S08~sixteen-0.1",
+     "bis": "S09-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       9.0
+      ],
+      "blick": [
+       0,
+       2.4,
+       2.4
+      ],
+      "pos_ende": [
+       0.1,
+       1.2,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       1.7,
+       2.4
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "kommt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "gehen_zu",
+     "von": "S09-0.1",
+     "dauer": 1.4,
+     "ziel": [
+      0,
+      0,
+      0.2
+     ],
+     "tempo": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "rauch",
+     "von": "S09-0.1",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anzahl": 10
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.6,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sammler",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE COLLECTOR",
+     "von": "S10~collector-0.15",
+     "bis": "S11-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#b48cff"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10-0.1",
+     "dauer": 0.83,
+     "an": "sam",
+     "farbe": "#8a7cff",
+     "radius": 6,
+     "hoehe": 0.4,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.7,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.6
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gesicht",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "umschauen",
+     "von": "S11-0.1",
+     "dauer": 1.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FACE: 404",
+     "von": "S11~face-0.1",
+     "bis": "S12-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#b48cff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.0,
+       6.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       1.6
+      ],
+      "pos_ende": [
+       0,
+       2.1,
+       4.7
+      ],
+      "blick_ende": [
+       0,
+       2.25,
+       1.6
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "pflanzen",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zz",
+     "typ": "zahnblume",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "laune": "lieb",
+     "anzahl": 9,
+     "breite": 4.6,
+     "tiefe": 1.2,
+     "bunt": true,
+     "hoehe": 1.2,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "arme_ausbreiten",
+     "von": "S12-0.1",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zz",
+     "von": "S12~power",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S12~plants-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      1,
+      4
+     ],
+     "radius": 1.6,
+     "anzahl": 90
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       3.8
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beruehrt",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "auto",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "farbe": "#3f7fd8"
+    },
+    {
+     "id": "zz",
+     "typ": "zahnblume",
+     "pos": [
+      0,
+      0.9,
+      2.0
+     ],
+     "laune": "lieb",
+     "anzahl": 11,
+     "breite": 3.2,
+     "tiefe": 1.4,
+     "bunt": true,
+     "hoehe": 1.3,
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zz",
+     "von": "S13~touch-0.1",
+     "dauer": 1.13,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS",
+     "von": "S13~overnight-0.15",
+     "bis": "S14-0.12",
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       1.6,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "pos_ende": [
+       0.2,
+       1.8,
+       8.4
+      ],
+      "blick_ende": [
+       0,
+       1.4,
+       2
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "froh",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.5,
+      0,
+      4.4
+     ],
+     "ausdruck": "lachen",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zz",
+     "typ": "zahnblume",
+     "pos": [
+      0.55,
+      0,
+      4.2
+     ],
+     "laune": "lieb",
+     "hoehe": 1.2,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "klatschen",
+     "von": "S14-0.1",
+     "dauer": 1.2,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zz",
+     "von": "S14~flowers-0.35",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "herzen",
+     "von": "S14~flowers",
+     "dauer": 0.43,
+     "pos": [
+      0.5,
+      1.7,
+      4.3
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       4.3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wuetend",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.55,
+      0,
+      4.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zz",
+     "typ": "zahnblume",
+     "pos": [
+      0.55,
+      0,
+      4.3
+     ],
+     "laune": "bissig",
+     "hoehe": 1.35,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "anime_stampfen",
+     "von": "S15-0.1",
+     "dauer": 1.0,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zz",
+     "von": "S15~flowers-0.3",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S15~teeth-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0.55,
+      1.5,
+      4.4
+     ],
+     "farbe": "#ff5a4a",
+     "radius": 1,
+     "anzahl": 5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHOMP",
+     "von": "S15~teeth-0.1",
+     "bis": "S16-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.3,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       4.3
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "offene_haende",
+     "von": "S16~just-0.1",
+     "dauer": 1.6,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S16-0.1",
+     "dauer": 2.6,
+     "anzahl": 900,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POWER: DIRT",
+     "von": "S16~dirty-0.1",
+     "bis": "S17-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.3,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       4.4
+      ],
+      "pos_ende": [
+       0,
+       1.3,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       1.25,
+       4.4
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlau",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rb",
+     "typ": "roter_brief",
+     "an": "hazel.haende",
+     "leuchten": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "ausdruck": "idee",
+     "von": "S17~smart-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S17~smart",
+     "dauer": 0.7,
+     "an": "hazel.gesicht",
+     "farbe": "#ff5a4a",
+     "staerke": 0.25
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIG BRAIN TIME",
+     "von": "S17~smart-0.1",
+     "bis": "S18-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.45,
+       2.3
+      ],
+      "blick": [
+       0,
+       1.35,
+       -0.6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gegessen",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rb",
+     "typ": "roter_brief",
+     "an": "hazel.hand_rechts",
+     "leuchten": 1.2,
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "essen",
+     "von": "S18-0.1",
+     "dauer": 1.0,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOM",
+     "von": "S18~ate-0.05",
+     "bis": 34.22,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       1.7
+      ],
+      "blick": [
+       0,
+       1.45,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "doom",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopfschuetteln",
+     "von": "S19-0.1",
+     "dauer": 1.2,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TASTE: DOOM",
+     "von": "S19~doom-0.1",
+     "bis": "S20-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#b48cff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       2.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopft",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "erschrecken",
+     "von": "S20~knocked-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.5,
+       2.1
+      ],
+      "blick": [
+       0,
+       1.35,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bauch",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "gebeugt",
+     "von": "S21-0.1",
+     "dauer": 1.3,
+     "tiefe": 0.25,
+     "nicken": 0.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S21~stomach-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      0.95,
+      -0.05
+     ],
+     "farbe": "#ff2a3a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       1.7
+      ],
+      "blick": [
+       0,
+       1.0,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "poch22",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "hopsen",
+     "von": "S22-0.06",
+     "dauer": 0.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S22-0.05",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      0.95,
+      -0.05
+     ],
+     "farbe": "#ff2a3a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK",
+     "von": "S22-0.05",
+     "bis": 39.12,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a",
+     "schraeg": -6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.12,
+       1.2,
+       2.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "poch23",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "hopsen",
+     "von": "S23-0.06",
+     "dauer": 0.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S23-0.05",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      0.95,
+      -0.05
+     ],
+     "farbe": "#ff2a3a",
+     "staerke": 0.75
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK",
+     "von": "S23-0.05",
+     "bis": 39.67,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ff5a4a",
+     "schraeg": 0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.12,
+       1.2,
+       2.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "poch24",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "hopsen",
+     "von": "S24-0.06",
+     "dauer": 0.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S24-0.05",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      0.95,
+      -0.05
+     ],
+     "farbe": "#ff2a3a",
+     "staerke": 1.0
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK",
+     "von": "S24-0.05",
+     "bis": 40.22,
+     "bild_y": 0.12,
+     "breite": 0.84,
+     "farbe": "#ff5a4a",
+     "schraeg": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       1.8000000000000003
+      ],
+      "blick": [
+       0,
+       1.2,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blass",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "mama": {
+     "pos": [
+      -0.9,
+      0,
+      -0.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mama",
+     "was": "erschrecken",
+     "von": "S25-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "frost",
+     "von": "S25~white-0.1",
+     "dauer": 0.53,
+     "pos": [
+      -0.9,
+      0,
+      -0.2
+     ],
+     "radius": 0.8,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       1.6,
+       2.4
+      ],
+      "blick": [
+       -0.9,
+       1.6,
+       -0.2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "mama": {
+     "pos": [
+      -1.35,
+      0,
+      -0.3
+     ],
+     "ausdruck": "traurig",
+     "richtung": 30
+    },
+    "hazel": {
+     "pos": [
+      -0.35,
+      0,
+      -0.1
+     ],
+     "ausdruck": "baff",
+     "richtung": -35
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mama",
+     "was": "reden",
+     "von": "S26-0.1",
+     "dauer": 2.4,
+     "ausdruck": "nachdenklich"
+    },
+    {
+     "wer": "mama",
+     "was": "faust_an_brust",
+     "von": "S26~born-0.3",
+     "dauer": 1.0,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOM HAD A POWER?!",
+     "von": "S26~before-0.2",
+     "bis": "S27-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.5,
+       2.6
+      ],
+      "blick": [
+       -0.85,
+       1.35,
+       -0.2
+      ],
+      "pos_ende": [
+       -0.8,
+       1.5,
+       2.35
+      ],
+      "blick_ende": [
+       -0.85,
+       1.4,
+       -0.2
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasdafuer",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.6,
+      0,
+      -0.2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "schulterzucken",
+     "von": "S27-0.1",
+     "dauer": 1.0,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.45,
+       2.0
+      ],
+      "blick": [
+       -0.6,
+       1.4,
+       -0.2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "besser",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "mama": {
+     "pos": [
+      -0.9,
+      0,
+      -0.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mama",
+     "was": "nicken",
+     "von": "S28-0.1",
+     "dauer": 1.0,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S28-0.1",
+     "dauer": 0.83,
+     "pos": [
+      -0.9,
+      1.5,
+      0
+     ],
+     "radius": 0.8,
+     "anzahl": 50
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "???",
+     "von": "S28~better-0.1",
+     "bis": "S29-0.12",
+     "bild_y": 0.12,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       1.65,
+       1.9
+      ],
+      "blick": [
+       -0.9,
+       1.65,
+       -0.2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtgefragt",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "mama": {
+     "pos": [
+      -1.3,
+      0,
+      -0.6
+     ],
+     "ausdruck": "guetig",
+     "richtung": 20
+    },
+    "hazel": {
+     "pos": [
+      -0.5,
+      0,
+      0.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "gehen_zu",
+     "von": "S29-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      0.5,
+      0,
+      1.0
+     ],
+     "tempo": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.5,
+       2.6
+      ],
+      "blick": [
+       -0.6,
+       1.35,
+       -0.2
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "papa",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "papa": {
+     "pos": [
+      -0.75,
+      0,
+      -0.5
+     ],
+     "ausdruck": "freude",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0.35,
+      0,
+      -0.4
+     ],
+     "haut": "#f7cfa8",
+     "bau": 0.5
+    },
+    {
+     "id": "ha",
+     "typ": "berghammer",
+     "an": "papa.hand_rechts",
+     "groesse": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "hau_drauf",
+     "von": "S30~building-0.1",
+     "dauer": 0.5
+    },
+    {
+     "wer": "papa",
+     "was": "hau_drauf",
+     "von": "S30~building+0.5",
+     "dauer": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "von": "S30~building+0.15",
+     "dauer": 0.6,
+     "pos": [
+      0.1,
+      0.7,
+      -0.2
+     ],
+     "anzahl": 14
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAD.EXE: BUILDING",
+     "von": "S30~building-0.1",
+     "bis": "S31-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       2.3
+      ],
+      "blick": [
+       -0.1,
+       1.05,
+       -0.5
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleinbett",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0,
+      0,
+      -0.3
+     ],
+     "haut": "#f7cfa8",
+     "bau": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BED FOR ANTS?",
+     "von": "S31~small-0.1",
+     "bis": "S32-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.2,
+       2.1
+      ],
+      "blick": [
+       0,
+       0.6,
+       -0.3
+      ],
+      "pos_ende": [
+       0.05,
+       0.95,
+       1.5
+      ],
+      "blick_ende": [
+       0,
+       0.55,
+       -0.3
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "haettesehen",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "papa": {
+     "pos": [
+      -0.7,
+      0,
+      -1.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 30
+    },
+    "hazel": {
+     "pos": [
+      0.35,
+      0,
+      0.7
+     ],
+     "ausdruck": "genervt",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      -0.1,
+      0,
+      -0.9
+     ],
+     "haut": "#f7cfa8",
+     "bau": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "gehen_zu",
+     "von": "S32-0.1",
+     "dauer": 1.3,
+     "ziel": [
+      1.0,
+      0,
+      0.8
+     ],
+     "tempo": 0.8
+    },
+    {
+     "wer": "papa",
+     "was": "winken",
+     "von": "S32-0.1",
+     "dauer": 1.2,
+     "hand": "links",
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REMEMBER THIS",
+     "von": "S32~looked-0.2",
+     "bis": "S33-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       2.35
+      ],
+      "blick": [
+       0.1,
+       1.1,
+       -0.4
+      ],
+      "fov": 56,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elf",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "anime_kampfstellung",
+     "von": "S33-0.1",
+     "dauer": 1.1,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "11:00 PM",
+     "von": "S33-0.1",
+     "bis": "S34-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.9,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       4.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wand",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      5.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dw",
+     "typ": "dornenwand",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "breite": 9,
+     "hoehe": 2.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "haende_hoch",
+     "von": "S34-0.1",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "dw",
+     "von": "S34~built-0.1",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S34~built",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "anzahl": 9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       10.5
+      ],
+      "blick": [
+       0,
+       1.7,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dornen",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "dw",
+     "typ": "dornenwand",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "breite": 9,
+     "hoehe": 6,
+     "offen": 0.35
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "dw",
+     "von": "S35-0.1",
+     "dauer": 0.53,
+     "weit": 0.7,
+     "federn": false
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S35-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      2.4,
+      3.4
+     ],
+     "farbe": "#7de06a",
+     "radius": 2.4,
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.8,
+       7.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       2.6
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baeume",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "dw",
+     "typ": "dornenwand",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "breite": 9,
+     "hoehe": 5,
+     "offen": 1
+    },
+    {
+     "id": "b0",
+     "typ": "waldbaum",
+     "pos": [
+      -2.6,
+      0,
+      3.4
+     ],
+     "hoehe": 5.5,
+     "wuchs": 0.1
+    },
+    {
+     "id": "b1",
+     "typ": "waldbaum",
+     "pos": [
+      -1.3,
+      0,
+      3.8
+     ],
+     "hoehe": 6.5,
+     "wuchs": 0.1
+    },
+    {
+     "id": "b2",
+     "typ": "waldbaum",
+     "pos": [
+      1.4,
+      0,
+      3.4
+     ],
+     "hoehe": 7.5,
+     "wuchs": 0.1
+    },
+    {
+     "id": "b3",
+     "typ": "waldbaum",
+     "pos": [
+      2.7,
+      0,
+      3.8
+     ],
+     "hoehe": 5.5,
+     "wuchs": 0.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S36-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "anzahl": 9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       0.9,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.4,
+       3
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rosen",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      6.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dw",
+     "typ": "dornenwand",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "breite": 12,
+     "hoehe": 8,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "arme_verschraenken",
+     "von": "S37~angry-0.2",
+     "dauer": 1.8,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SECURITY: MAX",
+     "von": "S37~angry-0.1",
+     "bis": "S38-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "wind",
+     "von": "S37-0.1",
+     "dauer": 1.73,
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       5
+      ],
+      "pos_ende": [
+       0.6,
+       1.0,
+       13.5
+      ],
+      "blick_ende": [
+       0,
+       3.2,
+       3
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuenfzig8",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dw",
+     "typ": "dornenwand",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "breite": 9,
+     "hoehe": 5,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "umschauen",
+     "von": "S38-0.1",
+     "dauer": 1.3,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "11:58",
+     "von": "S38-0.1",
+     "bis": "S39-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       4.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schritte",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "gehen_zu",
+     "von": "S39-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      0,
+      1.8
+     ],
+     "tempo": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STEP. STEP.",
+     "von": "S39-0.05",
+     "bis": "S40-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.35,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.5,
+       1.4
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augenzu",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      -2.6,
+      0,
+      4.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "w1",
+     "typ": "zahnblume",
+     "pos": [
+      -0.9,
+      0,
+      3.2
+     ],
+     "anzahl": 3,
+     "breite": 2.4,
+     "tiefe": 0.2,
+     "laune": "schlaf",
+     "hoehe": 1.0
+    },
+    {
+     "id": "w2",
+     "typ": "zahnblume",
+     "pos": [
+      1.5,
+      0,
+      3.2
+     ],
+     "anzahl": 3,
+     "breite": 2.4,
+     "tiefe": 0.2,
+     "laune": "bissig",
+     "hoehe": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "gehen_zu",
+     "von": "S40-0.1",
+     "dauer": 2.6,
+     "ziel": [
+      0.1,
+      0,
+      4.0
+     ],
+     "tempo": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH…",
+     "von": "S40~closed-0.1",
+     "bis": "S41-0.12",
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#b48cff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.5,
+       10.6
+      ],
+      "blick": [
+       -0.8,
+       1.3,
+       3.6
+      ],
+      "pos_ende": [
+       0.2,
+       1.5,
+       9.6
+      ],
+      "blick_ende": [
+       -0.1,
+       1.3,
+       3.6
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "uh",
+     "typ": "standuhr",
+     "pos": [
+      -1.0,
+      0,
+      -1.3
+     ],
+     "uhrzeit": "11:59"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "rueckwaerts_zu",
+     "von": "S41-0.1",
+     "dauer": 1.3,
+     "ziel": [
+      0.2,
+      0,
+      -1.0
+     ],
+     "tempo": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "11:59",
+     "von": "S41-0.1",
+     "bis": "S42-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       2.2
+      ],
+      "blick": [
+       -0.1,
+       1.35,
+       -0.7
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oeffnen",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      6.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dw",
+     "typ": "dornenwand",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "breite": 9,
+     "hoehe": 5,
+     "wirkung": "gasse",
+     "spalt": 1.9,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "gehen_zu",
+     "von": "S42-0.1",
+     "dauer": 2.0,
+     "ziel": [
+      0,
+      0,
+      4.4
+     ],
+     "tempo": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "dw",
+     "von": "S42~opened-0.3",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       12.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       3
+      ],
+      "pos_ende": [
+       0.1,
+       1.6,
+       11.0
+      ],
+      "blick_ende": [
+       0,
+       2.0,
+       3
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "kannten",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "w1",
+     "typ": "zahnblume",
+     "pos": [
+      -0.95,
+      0,
+      4.0
+     ],
+     "laune": "schlaf",
+     "hoehe": 1.5
+    },
+    {
+     "id": "w2",
+     "typ": "zahnblume",
+     "pos": [
+      0.95,
+      0,
+      4.0
+     ],
+     "laune": "schlaf",
+     "hoehe": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "verbeugen",
+     "von": "S43~knew-0.2",
+     "dauer": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S43-0.1",
+     "dauer": 1.43,
+     "pos": [
+      0,
+      1.2,
+      4.2
+     ],
+     "radius": 1.4,
+     "anzahl": 60
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.4,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       4.2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tuer",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -1.75
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tu",
+     "typ": "haustuer",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "farbe": "#5a3a22",
+     "rahmen": "#3a2616",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "tu",
+     "von": "S44~door-0.05",
+     "dauer": 0.78,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchten",
+     "von": "S44~creaked",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.3,
+      -1.3
+     ],
+     "farbe": "#8a7cff",
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       2.3
+      ],
+      "blick": [
+       0,
+       1.35,
+       -1.0
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gross",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "gebeugt",
+     "von": "S45-0.1",
+     "dauer": 2.2,
+     "tiefe": 0.3,
+     "nicken": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEIGHT: ERROR",
+     "von": "S45~taller-0.1",
+     "bis": "S46-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#b48cff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.5,
+       1.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       -1.0
+      ],
+      "pos_ende": [
+       0.1,
+       0.4,
+       2.3
+      ],
+      "blick_ende": [
+       0,
+       1.6,
+       -1.0
+      ],
+      "fov": 60
+     }
+    }
+   ]
+  },
+  {
+   "id": "keingesicht",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       1.5
+      ],
+      "blick": [
+       0,
+       2.2,
+       -1.0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sterne",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "kopfschuetteln",
+     "von": "S47-0.1",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "von": "S47-0.1",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      2.3,
+      -0.4
+     ],
+     "anzahl": 30,
+     "farbe": "#cfe0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       0.95
+      ],
+      "blick": [
+       0,
+       2.3,
+       -1.0
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kanne",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kn",
+     "typ": "sternenkanne",
+     "an": "sam.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "zeigen",
+     "von": "S48~hand-0.1",
+     "dauer": 1.5,
+     "ziel": [
+      -0.3,
+      1.2,
+      1.5
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "von": "S48~watering-0.1",
+     "dauer": 0.83,
+     "an": "sam.hand_rechts",
+     "anzahl": 22
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.3,
+       2.2
+      ],
+      "blick": [
+       -0.15,
+       1.4,
+       -1.0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warte",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopf_kratzen",
+     "von": "S49-0.1",
+     "dauer": 0.9,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       1.5
+      ],
+      "blick": [
+       0,
+       1.45,
+       -0.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "giesskanne",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kn",
+     "typ": "sternenkanne",
+     "pos": [
+      0,
+      0.95,
+      -0.2
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A WATERING CAN?!",
+     "von": "S50~watering-0.15",
+     "bis": "S51-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd23f"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "kn",
+     "von": "S50-0.1",
+     "dauer": 1.13,
+     "nach": [
+      0,
+      1.1,
+      0
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       2.1
+      ],
+      "blick": [
+       0.05,
+       1.35,
+       0.2
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.5,
+      0,
+      -0.2
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 50
+    },
+    "sam": {
+     "pos": [
+      0.55,
+      0,
+      -1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "offene_haende",
+     "von": "S51-0.1",
+     "dauer": 1.7,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.4,
+       2.35
+      ],
+      "blick": [
+       0,
+       1.45,
+       -0.6
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kniet",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.55,
+      0,
+      -0.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 50
+    },
+    "sam": {
+     "pos": [
+      0.5,
+      0,
+      -0.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": -35
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "knien",
+     "von": "S52-0.05",
+     "dauer": 3,
+     "aufstehen": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S52~down",
+     "dauer": 0.43,
+     "pos": [
+      0.5,
+      0,
+      -0.6
+     ],
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       2.35
+      ],
+      "blick": [
+       0,
+       1.3,
+       -0.5
+      ],
+      "fov": 56,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nienehmen",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "kopfschuetteln",
+     "von": "S53-0.1",
+     "dauer": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "I NEVER TAKE",
+     "von": "S53-0.05",
+     "bis": 83.17,
+     "bild_y": 0.12,
+     "breite": 0.75
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       1.7
+      ],
+      "blick": [
+       0,
+       2.2,
+       -0.9
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nurtragen",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "faust_an_brust",
+     "von": "S54-0.1",
+     "dauer": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "I ONLY CARRY",
+     "von": "S54-0.05",
+     "bis": "S55-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S54~carry-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      1.6,
+      -0.4
+     ],
+     "radius": 0.7,
+     "anzahl": 50
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.7,
+       2.2
+      ],
+      "blick": [
+       0,
+       1.85,
+       -0.9
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwoelf",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "uh",
+     "typ": "standuhr",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "uhrzeit": "12:00"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "00:00",
+     "von": "S55~struck-0.1",
+     "bis": "S56-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S55~twelve-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      1.5,
+      -0.7
+     ],
+     "farbe": "#ffd23f",
+     "radius": 2,
+     "hoehe": 0.2,
+     "staerke": 0.4,
+     "boden": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       2.1
+      ],
+      "blick": [
+       0,
+       1.7,
+       -1.0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalt",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "offene_haende",
+     "von": "S56-0.1",
+     "dauer": 1.3,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "frost",
+     "von": "S56~cold-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      0.6,
+      -0.2
+     ],
+     "radius": 0.7,
+     "farbe": "#bfe4ff"
+    },
+    {
+     "typ": "leuchten",
+     "von": "S56~cold-0.2",
+     "dauer": 0.63,
+     "an": "hazel.brust",
+     "farbe": "#9fd0ff",
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POWER: 0 %",
+     "von": "S56~cold-0.1",
+     "bis": "S57-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#9fd0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       1.9
+      ],
+      "blick": [
+       0,
+       1.2,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "staub",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "vollmondnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "dw",
+     "typ": "dornenwand",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "breite": 11,
+     "hoehe": 6,
+     "wirkung": "staub",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "dw",
+     "von": "S57~forest-0.2",
+     "dauer": 1.53,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S57~turned",
+     "dauer": 1.03,
+     "pos": [
+      0,
+      2,
+      3
+     ],
+     "farben": [
+      "#6b7a6b",
+      "#8a8f86",
+      "#4a5a4a"
+     ],
+     "anzahl": 260,
+     "staerke": 2,
+     "blitz": false
+    },
+    {
+     "typ": "wind",
+     "von": "S57-0.1",
+     "dauer": 2.03,
+     "staerke": 1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       11.5
+      ],
+      "blick": [
+       0,
+       2.4,
+       3
+      ],
+      "pos_ende": [
+       -0.2,
+       1.4,
+       10.4
+      ],
+      "blick_ende": [
+       0,
+       2.0,
+       3
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand2",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "weinen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "knien",
+     "von": "S58-0.1",
+     "dauer": 2,
+     "aufstehen": false,
+     "ausdruck": "weinen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S58-0.1",
+     "dauer": 1.43,
+     "anzahl": 900,
+     "staerke": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.8,
+       9.4
+      ],
+      "blick": [
+       0,
+       0.9,
+       4.4
+      ],
+      "pos_ende": [
+       0,
+       2.6,
+       10.6
+      ],
+      "blick_ende": [
+       0,
+       0.7,
+       4.4
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "oben",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "spaehen",
+     "von": "S59~upstairs-0.2",
+     "dauer": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAAAH!",
+     "von": "S59~cried-0.15",
+     "bis": "S60-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd98a",
+     "schraeg": -5
+    },
+    {
+     "typ": "leuchten",
+     "von": "S59~cried-0.1",
+     "dauer": 0.53,
+     "pos": [
+      1.3,
+      1.9,
+      -3.6
+     ],
+     "farbe": "#ffd98a",
+     "staerke": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.4,
+       9.6
+      ],
+      "blick": [
+       0.3,
+       1.9,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false,
+    "tuer_offen": 1
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "rennen_zu",
+     "von": "S60-0.1",
+     "dauer": 0.9,
+     "ziel": [
+      -1.2,
+      0,
+      0.4
+     ],
+     "tempo": 2.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S60-0.1",
+     "dauer": 0.6,
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       8.2
+      ],
+      "blick": [
+       -0.3,
+       1.1,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mama2",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "mama": {
+     "spot": "bett_sitzen",
+     "ausdruck": "geruehrt"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mama",
+     "was": "winken",
+     "von": "S61-0.1",
+     "dauer": 0.8,
+     "hand": "links",
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.3,
+       0.6
+      ],
+      "blick": [
+       -1.7,
+       1.2,
+       -0.9
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "papa2",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "papa": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "papa",
+     "was": "klatschen",
+     "von": "S62-0.1",
+     "dauer": 0.8,
+     "ausdruck": "traenen_lachen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       1.9
+      ],
+      "blick": [
+       0,
+       1.6,
+       -0.6
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bettchen",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "haut": "#f7cfa8",
+     "baby": true,
+     "laune": "schlaf"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S63-0.1",
+     "dauer": 1.43,
+     "pos": [
+      0,
+      1.1,
+      0.5
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.35
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S63-0.1",
+     "dauer": 1.43,
+     "pos": [
+      0,
+      0.8,
+      -0.2
+     ],
+     "radius": 0.7,
+     "anzahl": 60
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.7,
+       2.3
+      ],
+      "blick": [
+       0,
+       0.5,
+       -0.4
+      ],
+      "pos_ende": [
+       0.2,
+       1.2,
+       1.7
+      ],
+      "blick_ende": [
+       0,
+       0.65,
+       -0.4
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "bruder",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "haut": "#f7cfa8",
+     "baby": true,
+     "laune": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S64-0.1",
+     "dauer": 1.13,
+     "pos": [
+      0,
+      1.1,
+      0.5
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "BROTHER UNLOCKED",
+     "von": "S64~brother-0.1",
+     "bis": "S65-0.12",
+     "text2": "AGE: 1 MINUTE",
+     "bild_y": 0.12,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.15,
+       1.4
+      ],
+      "blick": [
+       0,
+       0.95,
+       -0.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "minute",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "erschrecken",
+     "von": "S65-0.1",
+     "dauer": 0.7,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S65-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1.6,
+      -0.2
+     ],
+     "anzahl": 8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.45,
+       1.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       -0.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "finger",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.75,
+      0,
+      -0.3
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 55
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0.25,
+      0,
+      -0.5
+     ],
+     "haut": "#f7cfa8",
+     "baby": true,
+     "laune": "lachen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "zeigen",
+     "von": "S66-0.1",
+     "dauer": 2.0,
+     "ziel": [
+      0.05,
+      0.85,
+      -0.3
+     ],
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S66-0.1",
+     "dauer": 1.43,
+     "pos": [
+      0,
+      1.1,
+      0.5
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.35
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "wi",
+     "von": "S66~grabbed-0.25",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "funkeln",
+     "von": "S66~finger-0.1",
+     "dauer": 0.53,
+     "pos": [
+      -0.05,
+      0.85,
+      -0.1
+     ],
+     "anzahl": 22
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.25,
+       2.0
+      ],
+      "blick": [
+       -0.2,
+       1.0,
+       -0.4
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bluete",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zb",
+     "typ": "zahnblume",
+     "pos": [
+      0.8,
+      0.95,
+      -1.7
+     ],
+     "topf": true,
+     "laune": "lieb",
+     "hoehe": 0.55,
+     "farbe": "#ffd23f",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zb",
+     "von": "S67~flower-0.2",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S67~flower-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0.8,
+      1.5,
+      -1.5
+     ],
+     "radius": 0.7,
+     "anzahl": 90
+    },
+    {
+     "typ": "leuchten",
+     "von": "S67~opened-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0.8,
+      1.6,
+      -1.3
+     ],
+     "farbe": "#ffd23f",
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       1.2
+      ],
+      "blick": [
+       0.8,
+       1.45,
+       -1.7
+      ],
+      "pos_ende": [
+       0.65,
+       1.5,
+       0.3
+      ],
+      "blick_ende": [
+       0.8,
+       1.5,
+       -1.7
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "kraft1",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "mama": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mama",
+     "was": "faust_an_brust",
+     "von": "S68-0.1",
+     "dauer": 1.5,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S68~power",
+     "dauer": 1.03,
+     "an": "mama.brust",
+     "farbe": "#7de06a",
+     "staerke": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOM",
+     "von": "S68-0.02",
+     "bis": 103.42,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       2.0
+      ],
+      "blick": [
+       0,
+       1.55,
+       -0.6
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kraft2",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "faust_an_brust",
+     "von": "S69-0.1",
+     "dauer": 1.2,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S69~me-0.2",
+     "dauer": 0.63,
+     "an": "hazel.brust",
+     "farbe": "#7de06a",
+     "staerke": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOM → ME",
+     "von": "S69-0.05",
+     "bis": 104.87,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.4,
+       1.8
+      ],
+      "blick": [
+       0,
+       1.35,
+       -0.6
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kraft3",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "haut": "#f7cfa8",
+     "baby": true,
+     "laune": "lachen"
+    },
+    {
+     "id": "zb",
+     "typ": "zahnblume",
+     "pos": [
+      -0.75,
+      0,
+      -0.7
+     ],
+     "laune": "lieb",
+     "hoehe": 1.0,
+     "offen": 0
+    },
+    {
+     "id": "zc",
+     "typ": "zahnblume",
+     "pos": [
+      0.8,
+      0,
+      -0.7
+     ],
+     "laune": "lieb",
+     "hoehe": 0.9,
+     "farbe": "#a45cff",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S70-0.1",
+     "dauer": 1.6,
+     "pos": [
+      0,
+      1.1,
+      0.5
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.35
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "zb",
+     "von": "S70~went-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "zc",
+     "von": "S70~went+0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOM → ME → HIM",
+     "von": "S70-0.05",
+     "bis": "S71-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#7de06a"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S70-0.1",
+     "dauer": 1.6,
+     "pos": [
+      0,
+      0.9,
+      -0.2
+     ],
+     "radius": 0.9,
+     "anzahl": 70
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       1.9
+      ],
+      "blick": [
+       0,
+       0.85,
+       -0.4
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bleibt",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "umschauen",
+     "von": "S71-0.1",
+     "dauer": 1.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       2.3
+      ],
+      "blick": [
+       0,
+       1.6,
+       -1.0
+      ],
+      "pos_ende": [
+       0.1,
+       0.9,
+       1.7
+      ],
+      "blick_ende": [
+       0,
+       1.8,
+       -1.0
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "nocheiner",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "an": "sam.hand_rechts",
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "melden",
+     "von": "S72~one-0.1",
+     "dauer": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 NEW MESSAGE",
+     "von": "S72~letter-0.2",
+     "bis": "S73-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.5,
+       2.3
+      ],
+      "blick": [
+       -0.1,
+       1.75,
+       -1.0
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuerihn",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "haut": "#f7cfa8",
+     "baby": true,
+     "laune": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S73~brother-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      1.4,
+      0.2
+     ],
+     "farbe": "#ffd23f",
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       1.1
+      ],
+      "blick": [
+       0,
+       0.8,
+       -0.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      1.0,
+      -0.2
+     ],
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 0.5,
+     "groesse": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "von": "S74-0.1",
+     "dauer": 1.73,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "farbe": "#ffd36b",
+     "radius": 0.4,
+     "hoehe": 3,
+     "aufbau": 0.2,
+     "helligkeit": 0.25,
+     "licht": 0.3
+    },
+    {
+     "typ": "funkeln",
+     "von": "S74~gold-0.15",
+     "dauer": 0.58,
+     "pos": [
+      0,
+      1.3,
+      0.3
+     ],
+     "anzahl": 40
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "gb",
+     "von": "S74-0.1",
+     "dauer": 1.3,
+     "nach": [
+      0,
+      1.1,
+      0
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       2.2
+      ],
+      "blick": [
+       0,
+       1.35,
+       0.1
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zittert",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "an": "sam.haende",
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "zittern",
+     "von": "S75-0.1",
+     "dauer": 2.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE IS SCARED?!",
+     "von": "S75~shaking-0.15",
+     "bis": "S76-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       1.5
+      ],
+      "blick": [
+       0,
+       1.35,
+       -0.9
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "goldfrage",
+   "von": "S76-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "schulterzucken",
+     "von": "S76-0.1",
+     "dauer": 0.9,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       1.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       -0.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tausend",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "kopfschuetteln",
+     "von": "S77~never-0.2",
+     "dauer": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "LETTERS:",
+     "von": "S77-0.1",
+     "bis": "S77~never-0.1",
+     "start": 0,
+     "ende": 999999,
+     "zaehlzeit": 1.2,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.85
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOLD ONES: 0",
+     "von": "S77~never-0.05",
+     "bis": "S78-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.8,
+       2.2
+      ],
+      "blick": [
+       0,
+       2.1,
+       -0.9
+      ],
+      "pos_ende": [
+       0,
+       2.0,
+       1.4
+      ],
+      "blick_ende": [
+       0,
+       2.2,
+       -0.9
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasstehtda",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.55,
+      0,
+      -0.2
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 50
+    },
+    "sam": {
+     "pos": [
+      0.5,
+      0,
+      -1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "an": "sam.haende",
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 1.6,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "erschrecken",
+     "von": "S78-0.1",
+     "dauer": 0.9,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gb",
+     "von": "S78~say-0.1",
+     "dauer": 0.53,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       2.35
+      ],
+      "blick": [
+       0,
+       1.4,
+       -0.6
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liest",
+   "von": "S79-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "an": "sam.haende",
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 1.6,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "gebeugt",
+     "von": "S79-0.1",
+     "dauer": 1.4,
+     "tiefe": 0.25,
+     "nicken": 0.5,
+     "haende": "schale"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S79-0.1",
+     "dauer": 1.4,
+     "an": "sam.brust",
+     "farbe": "#ffd23f",
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.7,
+       1.7
+      ],
+      "blick": [
+       0,
+       1.8,
+       -0.9
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtleihen",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.6,
+      0,
+      -0.1
+     ],
+     "ausdruck": "angst",
+     "richtung": 40
+    },
+    "sam": {
+     "pos": [
+      0.45,
+      0,
+      -1.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "an": "sam.haende",
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 1.6,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "kopfschuetteln",
+     "von": "S80~want-0.1",
+     "dauer": 1.5
+    },
+    {
+     "wer": "hazel",
+     "was": "umschauen",
+     "von": "S80-0.1",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       2.35
+      ],
+      "blick": [
+       0,
+       1.4,
+       -0.6
+      ],
+      "pos_ende": [
+       -0.1,
+       1.6,
+       1.7
+      ],
+      "blick_ende": [
+       0.2,
+       1.7,
+       -0.8
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "leihenvonihm",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "haut": "#f7cfa8",
+     "baby": true,
+     "laune": "wach"
+    },
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      1.35,
+      -0.8
+     ],
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 0.4,
+     "offen": 1,
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "von": "S81~borrow-0.1",
+     "dauer": 4.83,
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "farbe": "#ffd36b",
+     "radius": 0.5,
+     "hoehe": 3,
+     "aufbau": 0.3,
+     "helligkeit": 0.22,
+     "licht": 0.4
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S81~him-0.05",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      0.8,
+      -0.3
+     ],
+     "farbe": "#ffd23f",
+     "radius": 2.2,
+     "hoehe": 0.2,
+     "staerke": 0.45,
+     "boden": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FROM HIM.",
+     "von": "S81~him-0.1",
+     "bis": "S81.ende+2.6",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd23f"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S81-0.1",
+     "dauer": 5,
+     "pos": [
+      0,
+      1,
+      -0.3
+     ],
+     "radius": 0.9,
+     "anzahl": 140
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       2.3
+      ],
+      "blick": [
+       0,
+       1.05,
+       -0.4
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S81~him-0.1",
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       1.7
+      ],
+      "blick": [
+       0,
+       1.0,
+       -0.4
+      ],
+      "pos_ende": [
+       0,
+       1.0,
+       1.05
+      ],
+      "blick_ende": [
+       0,
+       0.92,
+       -0.4
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

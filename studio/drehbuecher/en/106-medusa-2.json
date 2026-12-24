@@ -320,13 +320,20 @@
      "wer": "medusa",
      "was": "zeigen",
      "von": "S03-0.1",
-     "dauer": 1.0,
+     "dauer": 0.9,
      "ziel": [
       0.3,
       1.2,
       6
      ],
      "ausdruck": "kinnlade"
+    },
+    {
+     "wer": "medusa",
+     "was": "kopfschuetteln",
+     "von": "S04-0.05",
+     "dauer": 0.6,
+     "ausdruck": "baff"
     }
    ],
    "einstellungen": [
@@ -344,6 +351,23 @@
       ],
       "fov": 42,
       "bewegung": "wackeln"
+     }
+    },
+    {
+     "von": "S04-0.1",
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.8,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.85,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
      }
     }
    ]
@@ -459,7 +483,7 @@
     {
      "typ": "funkeln",
      "von": "S06~niko-0.1",
-     "dauer": 0.53,
+     "dauer": 0.96,
      "pos": [
       0,
       1.2,
@@ -552,22 +576,22 @@
    ],
    "effekte": [
     {
-     "typ": "anime_aufprall",
+     "typ": "funkeln",
      "von": "S07~statue-0.05",
-     "dauer": 0.4,
+     "dauer": 0.6,
      "pos": [
       0.1,
-      1.0,
-      3.2
+      1.75,
+      3.4
      ],
-     "staerke": 0.4
+     "anzahl": 14
     },
     {
      "typ": "meme",
      "stil": "label",
      "text": "BONK",
      "von": "S07~statue-0.05",
-     "bis": 10.17,
+     "bis": 10.34,
      "bild_y": 0.12,
      "breite": 0.6
     }
@@ -647,22 +671,22 @@
    ],
    "effekte": [
     {
-     "typ": "anime_aufprall",
+     "typ": "funkeln",
      "von": "S08~one-0.05",
-     "dauer": 0.4,
+     "dauer": 0.58,
      "pos": [
       0,
-      1.0,
-      3.2
+      1.75,
+      3.4
      ],
-     "staerke": 0.4
+     "anzahl": 14
     },
     {
      "typ": "meme",
      "stil": "label",
      "text": "BONK x2",
      "von": "S08~one-0.05",
-     "bis": 11.62,
+     "bis": 11.98,
      "bild_y": 0.12,
      "breite": 0.7
     }
@@ -740,7 +764,7 @@
      "stil": "label",
      "text": "BONK x3",
      "von": "S09~me-0.05",
-     "bis": 12.77,
+     "bis": 13.56,
      "bild_y": 0.12,
      "breite": 0.75,
      "farbe": "#ff5a4a"
@@ -794,7 +818,7 @@
     {
      "typ": "leuchten",
      "von": "S10~got",
-     "dauer": 0.6,
+     "dauer": 0.58,
      "an": "medusa.gesicht",
      "farbe": "#ffe08a",
      "staerke": 0.3
@@ -986,7 +1010,7 @@
     {
      "typ": "goldstaub",
      "von": "S13~anything-0.1",
-     "dauer": 0.53,
+     "dauer": 1.07,
      "pos": [
       0,
       1.5,
@@ -1076,7 +1100,7 @@
     {
      "typ": "herzen",
      "von": "S14~somebody",
-     "dauer": 0.73,
+     "dauer": 1.26,
      "pos": [
       0,
       1.8,
@@ -1156,7 +1180,7 @@
      "stil": "label",
      "text": "STEVE",
      "von": "S15~gave-0.1",
-     "bis": 23.27,
+     "bis": 24.24,
      "bild_x": 0.76,
      "bild_y": 0.2,
      "breite": 0.42,
@@ -1167,7 +1191,7 @@
      "stil": "label",
      "text": "LINDA",
      "von": "S15~snakes-0.05",
-     "bis": 23.27,
+     "bis": 24.24,
      "bild_x": 0.55,
      "bild_y": 0.12,
      "breite": 0.42,
@@ -1178,7 +1202,7 @@
      "stil": "label",
      "text": "BOB",
      "von": "S15~names-0.05",
-     "bis": 23.27,
+     "bis": 24.24,
      "bild_x": 0.82,
      "bild_y": 0.34,
      "breite": 0.34,
@@ -1228,39 +1252,27 @@
      "stil": "label",
      "text": "KEVIN",
      "von": "S16~kevin-0.1",
-     "bis": 24.72,
+     "bis": 25.59,
      "bild_x": 0.4,
      "bild_y": 0.13,
      "breite": 0.7,
      "farbe": "#f08a24"
-    },
-    {
-     "typ": "leuchten",
-     "von": "S16~kevin",
-     "dauer": 0.43,
-     "pos": [
-      -0.2,
-      2.1,
-      3.4
-     ],
-     "farbe": "#ffb060",
-     "staerke": 0.25
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       -0.25,
+       0.05,
        2.05,
-       4.7
+       5.5
       ],
       "blick": [
-       -0.12,
-       2.0,
+       0.05,
+       1.98,
        3.1
       ],
-      "fov": 34,
+      "fov": 40,
       "bewegung": "schnell_ran"
      }
     }
@@ -1438,7 +1450,7 @@
     {
      "typ": "goldstaub",
      "von": "S19-0.1",
-     "dauer": 1.73,
+     "dauer": 1.68,
      "pos": [
       0,
       1.5,
@@ -1660,7 +1672,7 @@
     {
      "typ": "leuchten",
      "von": "S22~heartbeat-0.15",
-     "dauer": 0.58,
+     "dauer": 0.92,
      "pos": [
       0.1,
       1.05,
@@ -1809,7 +1821,7 @@
      "stil": "label",
      "text": "2",
      "von": "S24-0.1",
-     "bis": 36.92,
+     "bis": 39.25,
      "bild_y": 0.12,
      "breite": 0.6,
      "farbe": "#ff5a6a"
@@ -1888,7 +1900,7 @@
      "stil": "label",
      "text": "3",
      "von": "S25-0.1",
-     "bis": 38.07,
+     "bis": 40.36,
      "bild_y": 0.12,
      "breite": 0.6,
      "farbe": "#ff5a6a"
@@ -2121,7 +2133,7 @@
      "stil": "label",
      "text": "BOOM",
      "von": "S28-0.05",
-     "bis": 41.82,
+     "bis": 44.54,
      "bild_y": 0.12,
      "breite": 0.6,
      "farbe": "#ff5a6a",
@@ -2130,7 +2142,7 @@
     {
      "typ": "leuchten",
      "von": "S28-0.05",
-     "dauer": 0.48,
+     "dauer": 0.5,
      "pos": [
       0.1,
       1.0,
@@ -2185,7 +2197,7 @@
      "stil": "label",
      "text": "BOOM",
      "von": "S29-0.05",
-     "bis": 42.37,
+     "bis": 45.31,
      "bild_y": 0.12,
      "breite": 0.7,
      "farbe": "#ff5a6a",
@@ -2194,7 +2206,7 @@
     {
      "typ": "leuchten",
      "von": "S29-0.05",
-     "dauer": 0.48,
+     "dauer": 0.5,
      "pos": [
       0.1,
       1.0,
@@ -2249,7 +2261,7 @@
      "stil": "label",
      "text": "BOOM",
      "von": "S30-0.05",
-     "bis": 42.92,
+     "bis": 46.09,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#ff5a6a",
@@ -2258,7 +2270,7 @@
     {
      "typ": "leuchten",
      "von": "S30-0.05",
-     "dauer": 0.48,
+     "dauer": 0.5,
      "pos": [
       0.1,
       1.0,
@@ -2458,7 +2470,7 @@
     {
      "typ": "schnee",
      "von": "S33-0.1",
-     "dauer": 0.83,
+     "dauer": 1.11,
      "anzahl": 240
     },
     {
@@ -2466,7 +2478,7 @@
      "stil": "label",
      "text": "4,380 DAYS",
      "von": "S33-0.1",
-     "bis": 46.37,
+     "bis": 50.42,
      "bild_y": 0.12,
      "breite": 0.75
     }
@@ -2796,7 +2808,7 @@
     {
      "typ": "noten",
      "von": "S38-0.1",
-     "dauer": 1.43,
+     "dauer": 1.34,
      "pos": [
       0,
       2.0,
@@ -3215,7 +3227,7 @@
      "stil": "label",
      "text": "YOUR BLOOD",
      "von": "S44~blood-0.1",
-     "bis": 63.52,
+     "bis": 68.21,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#ff5a6a"
@@ -3302,7 +3314,7 @@
      "stil": "label",
      "text": "HEALS",
      "von": "S45~heals-0.15",
-     "bis": 65.27,
+     "bis": 69.9,
      "bild_x": 0.27,
      "bild_y": 0.2,
      "breite": 0.5,
@@ -3391,7 +3403,7 @@
      "stil": "label",
      "text": "ENDS YOU",
      "von": "S46~kills-0.15",
-     "bis": 67.02,
+     "bis": 71.61,
      "bild_x": 0.7,
      "bild_y": 0.2,
      "breite": 0.6,
@@ -3528,7 +3540,7 @@
     {
      "typ": "leuchten",
      "von": "S48~last",
-     "dauer": 0.73,
+     "dauer": 1.04,
      "pos": [
       0,
       1.0,
@@ -3678,7 +3690,7 @@
     {
      "typ": "wind",
      "von": "S50-0.1",
-     "dauer": 1.43,
+     "dauer": 1.6,
      "staerke": 1.6
     },
     {
@@ -3873,7 +3885,7 @@
      "stil": "erfolg",
      "text": "FLYING SHOES",
      "von": "S52-0.1",
-     "bis": 77.82,
+     "bis": 83.09,
      "text2": "SPEED +100",
      "bild_y": 0.12,
      "breite": 0.85
@@ -3930,7 +3942,7 @@
      "stil": "erfolg",
      "text": "INVISIBLE HELMET",
      "von": "S53-0.1",
-     "bis": 78.97,
+     "bis": 84.68,
      "text2": "(WE CAN SEE IT)",
      "bild_y": 0.1,
      "breite": 0.9
@@ -4217,7 +4229,7 @@
      "stil": "label",
      "text": "MIRROR",
      "von": "S57~mirror-0.1",
-     "bis": 86.27,
+     "bis": 90.81,
      "bild_y": 0.12,
      "breite": 0.7
     },
@@ -4356,7 +4368,7 @@
     {
      "typ": "anime_blitze",
      "von": "S59~perseus-0.1",
-     "dauer": 0.53,
+     "dauer": 0.8,
      "pos": [
       0,
       2.6,
@@ -4369,7 +4381,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S59~perseus-0.1",
-     "dauer": 0.53,
+     "dauer": 0.8,
      "an": "perseus",
      "farbe": "#9fd0ff",
      "radius": 5,
@@ -4718,7 +4730,7 @@
     {
      "typ": "leuchten",
      "von": "S64~island-0.1",
-     "dauer": 0.53,
+     "dauer": 0.89,
      "pos": [
       0.3,
       1.5,
@@ -4796,9 +4808,9 @@
     {
      "typ": "regen",
      "von": "S65-0.1",
-     "dauer": 1.73,
-     "anzahl": 900,
-     "staerke": 1.4
+     "dauer": 2.0,
+     "anzahl": 450,
+     "staerke": 1.2
     }
    ],
    "einstellungen": [
@@ -4896,7 +4908,7 @@
     {
      "typ": "regen",
      "von": "S66-0.1",
-     "dauer": 4.83,
+     "dauer": 4.92,
      "anzahl": 1100,
      "staerke": 1.6
     },
