@@ -178,28 +178,28 @@
      "pos": [
       0,
       0,
-      5.6
+      0.4
      ],
-     "ausdruck": "muede",
-     "richtung": 180
+     "ausdruck": "schreien",
+     "richtung": 0
     },
     "thor": {
      "pos": [
-      -1.5,
+      -1.25,
       0,
-      5.0
+      -1.4
      ],
-     "ausdruck": "muede",
-     "richtung": 170
+     "ausdruck": "baff",
+     "richtung": 0
     },
     "loki": {
      "pos": [
-      1.5,
+      1.25,
       0,
-      5.0
+      -1.4
      ],
-     "ausdruck": "muede",
-     "richtung": 190
+     "ausdruck": "schreien",
+     "richtung": 0
     }
    },
    "requisiten": [
@@ -222,31 +222,74 @@
    "aktionen": [
     {
      "wer": "ich",
-     "was": "gehen_zu",
-     "von": 0.05,
-     "dauer": 1.4,
+     "was": "rennen_zu",
+     "von": 0.02,
+     "dauer": 1.5,
      "ziel": [
       0,
       0,
-      2.4
+      5.4
      ]
+    },
+    {
+     "wer": "thor",
+     "was": "rennen_zu",
+     "von": 0.02,
+     "dauer": 1.5,
+     "ziel": [
+      -1.1,
+      0,
+      3.2
+     ]
+    },
+    {
+     "wer": "loki",
+     "was": "rennen_zu",
+     "von": 0.02,
+     "dauer": 1.5,
+     "ziel": [
+      1.1,
+      0,
+      3.2
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ha",
+     "von": 0,
+     "dauer": 1.4,
+     "weit": 0.06,
+     "federn": false
+    },
+    {
+     "typ": "staubwolke",
+     "von": 0.05,
+     "dauer": 1.2,
+     "pos": [
+      0,
+      0.05,
+      1.5
+     ],
+     "anzahl": 8
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.4,
-       1.6,
-       13.5
+       0.3,
+       1.5,
+       13
       ],
       "blick": [
        0,
-       2.4,
+       2.3,
        0
       ],
       "fov": 50,
-      "bewegung": "ranfahren"
+      "bewegung": "wackeln"
      }
     }
    ]
@@ -365,7 +408,7 @@
      "requisit": "ha",
      "von": "S03~glove-0.25",
      "dauer": 0.68,
-     "weit": 0.75,
+     "weit": 1,
      "federn": false
     },
     {
@@ -385,21 +428,21 @@
       "pos": [
        0.6,
        2.2,
-       16
+       17
       ],
       "blick": [
        0,
-       2.6,
+       3,
        0
       ],
       "pos_ende": [
        0.6,
-       4.2,
-       20
+       3,
+       25
       ],
       "blick_ende": [
        0,
-       6.4,
+       8,
        -2
       ],
       "fov": 56
@@ -475,7 +518,7 @@
    "figuren": {
     "ich": {
      "pos": [
-      -4.5,
+      -2.2,
       0,
       2
      ],
@@ -488,21 +531,25 @@
      "wer": "ich",
      "was": "rennen_zu",
      "von": "S05-0.1",
-     "dauer": 1.1,
+     "dauer": 1.5,
      "ziel": [
-      4.6,
+      2.6,
       0,
       2
-     ],
-     "tempo": 9
+     ]
     }
    ],
    "effekte": [
     {
-     "typ": "tempo_linien",
+     "typ": "staubwolke",
      "von": "S05-0.05",
      "dauer": 1.2,
-     "an": "ich"
+     "pos": [
+      -2,
+      0.05,
+      1.8
+     ],
+     "anzahl": 7
     },
     {
      "typ": "meme",
@@ -712,7 +759,8 @@
       0,
       -2
      ],
-     "radius": 3.2
+     "radius": 3.2,
+     "farbe": "#7fdcff"
     },
     {
      "typ": "meme",
@@ -796,7 +844,7 @@
      "text": "PATIENCE",
      "von": "S09-0.05",
      "bis": "S10-0.12",
-     "start": 0.3,
+     "start": 90,
      "ende": 0,
      "bild_y": 0.12,
      "breite": 0.8
@@ -842,7 +890,7 @@
    "aktionen": [
     {
      "wer": "loki",
-     "was": "verbeugen",
+     "was": "offene_haende",
      "von": "S10-0.05",
      "dauer": 1.1,
      "ausdruck": "grinsen"
@@ -959,7 +1007,7 @@
       "pos": [
        0,
        1.35,
-       7.2
+       8.8
       ],
       "blick": [
        0,
@@ -1076,7 +1124,7 @@
        0
       ],
       "fov": 46,
-      "bewegung": "leicht_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -1417,7 +1465,7 @@
     "name": "riesenheide",
     "polarlicht": true
    },
-   "licht": "schreckdunkel",
+   "licht": "nordnacht",
    "figuren": {
     "ich": {
      "pos": [
@@ -1490,7 +1538,7 @@
     "name": "riesenheide",
     "polarlicht": true
    },
-   "licht": "schreckdunkel",
+   "licht": "nordnacht",
    "figuren": {
     "ich": {
      "pos": [
@@ -1610,7 +1658,7 @@
     "name": "riesenheide",
     "polarlicht": true
    },
-   "licht": "schreckdunkel",
+   "licht": "nordnacht",
    "figuren": {
     "thor": {
      "pos": [
@@ -1674,7 +1722,7 @@
     "name": "riesenheide",
     "polarlicht": true
    },
-   "licht": "schreckdunkel",
+   "licht": "nordnacht",
    "figuren": {
     "loki": {
      "pos": [
@@ -2017,7 +2065,7 @@
       "pos": [
        0,
        1.3,
-       8
+       9.6
       ],
       "blick": [
        0,
@@ -2027,7 +2075,7 @@
       "pos_ende": [
        0,
        0.5,
-       6.6
+       8.6
       ],
       "blick_ende": [
        0,
@@ -2204,7 +2252,7 @@
        -12
       ],
       "fov": 62,
-      "bewegung": "leicht_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -2291,7 +2339,7 @@
        -10
       ],
       "fov": 62,
-      "bewegung": "leicht_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -2452,7 +2500,7 @@
        -11
       ],
       "fov": 60,
-      "bewegung": "leicht_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -2588,7 +2636,7 @@
        -11
       ],
       "fov": 62,
-      "bewegung": "leicht_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -2604,7 +2652,7 @@
    "figuren": {
     "thor": {
      "pos": [
-      -0.95,
+      -0.8,
       0,
       2.9
      ],
@@ -2613,9 +2661,9 @@
     },
     "ich": {
      "pos": [
-      1.5,
+      1.35,
       0,
-      3.2
+      3.0
      ],
      "ausdruck": "baff",
      "richtung": -20
@@ -2677,7 +2725,7 @@
       "pos": [
        0.1,
        1.6,
-       9.4
+       11.4
       ],
       "blick": [
        0.1,
@@ -2741,7 +2789,8 @@
       0,
       2.8
      ],
-     "radius": 1.8
+     "radius": 1.8,
+     "farbe": "#7fdcff"
     }
    ],
    "einstellungen": [
@@ -2821,11 +2870,11 @@
       "pos": [
        0.1,
        1.5,
-       7.6
+       9
       ],
       "blick": [
        0,
-       0.9,
+       1.1,
        2.4
       ],
       "fov": 44,
@@ -2845,7 +2894,7 @@
    "figuren": {
     "loki": {
      "pos": [
-      0.9,
+      0.75,
       0,
       2.6
      ],
@@ -2899,7 +2948,7 @@
       "pos": [
        0.1,
        1.5,
-       7.2
+       8.8
       ],
       "blick": [
        0.1,
@@ -3574,7 +3623,7 @@
       ],
       "blick_ende": [
        0,
-       12.5,
+       11,
        -2
       ],
       "fov": 58
@@ -3629,7 +3678,8 @@
       17.6,
       -4
      ],
-     "radius": 4
+     "radius": 4,
+     "farbe": "#7fdcff"
     },
     {
      "typ": "lichtblitz",
@@ -4186,7 +4236,7 @@
        -11
       ],
       "fov": 62,
-      "bewegung": "leicht_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -4465,7 +4515,7 @@
    "figuren": {
     "thor": {
      "pos": [
-      -0.75,
+      -0.65,
       0,
       2.6
      ],
@@ -4474,7 +4524,7 @@
     },
     "ich": {
      "pos": [
-      0.75,
+      0.65,
       0,
       2.9
      ],
@@ -4514,12 +4564,12 @@
     {
      "kamera": {
       "pos": [
-       -0.4,
+       0,
        1.5,
-       8
+       9
       ],
       "blick": [
-       -0.3,
+       0,
        1.3,
        2.6
       ],
@@ -4563,7 +4613,7 @@
      "text": "YOU",
      "von": "S59-0.03",
      "bis": "S60-0.12",
-     "bild_y": 0.12,
+     "bild_y": 0.08,
      "breite": 0.4,
      "farbe": "#ff5a4a"
     }
@@ -4574,7 +4624,7 @@
       "pos": [
        0.05,
        1.15,
-       5.2
+       7
       ],
       "blick": [
        0,
@@ -4761,7 +4811,7 @@
        -4
       ],
       "fov": 58,
-      "bewegung": "leicht_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -4839,7 +4889,7 @@
    "figuren": {
     "loki": {
      "pos": [
-      -0.8,
+      -0.65,
       0,
       1.6
      ],
@@ -4848,9 +4898,9 @@
     },
     "ich": {
      "pos": [
-      0.9,
+      0.65,
       0,
-      2.2
+      1.9
      ],
      "ausdruck": "angst",
      "richtung": -15
@@ -4889,7 +4939,7 @@
       "pos": [
        0.2,
        2.6,
-       8
+       9
       ],
       "blick": [
        0,
@@ -4899,7 +4949,7 @@
       "pos_ende": [
        0.1,
        3.0,
-       6.4
+       7.8
       ],
       "blick_ende": [
        0,
@@ -4975,7 +5025,7 @@
       "pos": [
        0,
        1.45,
-       7.6
+       9
       ],
       "blick": [
        0,
@@ -5063,7 +5113,7 @@
        -6
       ],
       "fov": 56,
-      "bewegung": "leicht_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -5594,7 +5644,7 @@
       "pos": [
        0,
        1.5,
-       8.2
+       9.6
       ],
       "blick": [
        0,
@@ -5782,7 +5832,8 @@
      "von": "S76~size-0.1",
      "bis": 118.92,
      "bild_y": 0.12,
-     "breite": 0.7
+     "breite": 0.7,
+     "farbe": "#ffd34d"
     }
    ],
    "einstellungen": [
@@ -5850,7 +5901,8 @@
      "von": "S77~clothes-0.1",
      "bis": 119.77,
      "bild_y": 0.12,
-     "breite": 0.8
+     "breite": 0.8,
+     "farbe": "#ffd34d"
     }
    ],
    "einstellungen": [

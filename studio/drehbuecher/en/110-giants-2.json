@@ -1,0 +1,7037 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Thor Fought a Grandma. She WON.",
+ "geschichte": "en/110-giants-2",
+ "zufall": 1102,
+ "figuren": {
+  "ich": {
+   "name": "Tjalfi",
+   "alter": "kind",
+   "groesse": 1.05,
+   "haut": "hell",
+   "haare": "strubbel",
+   "haarfarbe": "#e6bd52",
+   "augenfarbe": "#2f7fd0",
+   "oberteil": "#3fae6a",
+   "aermel": "kurz",
+   "motiv": "blitz",
+   "motivfarbe": "#ffe14a",
+   "hose": "#6b4a2e",
+   "schuhe": "#e0403a",
+   "extras": [
+    "sommersprossen",
+    "stirnband"
+   ],
+   "extra_farbe": "#e0403a"
+  },
+  "hugi": {
+   "name": "The Boy",
+   "alter": "kind",
+   "groesse": 1.05,
+   "haut": "#dfe6f2",
+   "haare": "strubbel",
+   "haarfarbe": "#e6bd52",
+   "augenfarbe": "#9fe4ff",
+   "oberteil": "#3fae6a",
+   "aermel": "kurz",
+   "motiv": "blitz",
+   "motivfarbe": "#ffe14a",
+   "hose": "#6b4a2e",
+   "schuhe": "#e0403a",
+   "extras": [
+    "sommersprossen",
+    "stirnband"
+   ],
+   "extra_farbe": "#e0403a"
+  },
+  "thor": {
+   "name": "Thor",
+   "alter": "erwachsen",
+   "groesse": 1.18,
+   "haut": "hell",
+   "haare": "lang",
+   "haarfarbe": "#c8431c",
+   "augenfarbe": "#2f8fd0",
+   "oberteil": "#35506e",
+   "aermel": "kurz",
+   "hose": "#4a3a2c",
+   "schuhe": "#5a3a22",
+   "extras": [
+    "flechtbart",
+    "stirnreif_eisen",
+    "baerenfell"
+   ],
+   "extra_farbe": "#6b4a30"
+  },
+  "loki": {
+   "name": "Loki",
+   "alter": "erwachsen",
+   "groesse": 1.02,
+   "haut": "hell",
+   "haare": "wellen",
+   "haarfarbe": "#1d1a26",
+   "augenfarbe": "#3fae5a",
+   "oberteil": "#2c2440",
+   "aermel": "lang",
+   "hose": "#2a2434",
+   "schuhe": "#8a4a2a",
+   "extras": [
+    "fuchsmantel",
+    "spitzbart"
+   ],
+   "extra_farbe": "#4b2f6b"
+  },
+  "skry": {
+   "name": "The Giant",
+   "koerper": "himmelsriese",
+   "faktor": 9,
+   "alter": "erwachsen",
+   "aermel": "lang",
+   "hose": "#4a3f35",
+   "schuhe": "#5a4030",
+   "haut": "#c9b49a",
+   "haare": "zauselkranz",
+   "haarfarbe": "#8f9a8c",
+   "oberteil": "#6f7f52",
+   "extras": [
+    "bergbart"
+   ],
+   "augenfarbe": "#4a6a3a"
+  },
+  "koenig": {
+   "name": "The King",
+   "koerper": "himmelsriese",
+   "faktor": 3.2,
+   "alter": "erwachsen",
+   "aermel": "lang",
+   "hose": "#2a3a66",
+   "schuhe": "#5a4030",
+   "haut": "#b9c8dc",
+   "haare": "lang",
+   "haarfarbe": "#e8eef6",
+   "oberteil": "#2f4f8a",
+   "extras": [
+    "steinkrone",
+    "bart",
+    "umhang"
+   ],
+   "extra_farbe": "#7a3fa8",
+   "augenfarbe": "#4aa0d8"
+  },
+  "r1": {
+   "name": "Giant",
+   "koerper": "himmelsriese",
+   "faktor": 2.7,
+   "alter": "erwachsen",
+   "aermel": "lang",
+   "hose": "#4a3f35",
+   "schuhe": "#5a4030",
+   "haut": "#c9b49a",
+   "haare": "zoepfe",
+   "haarfarbe": "#8a5a2c",
+   "oberteil": "#8a4a3a",
+   "extras": [
+    "schnauzbart"
+   ]
+  },
+  "r2": {
+   "name": "Giant",
+   "koerper": "himmelsriese",
+   "faktor": 3.0,
+   "alter": "erwachsen",
+   "aermel": "lang",
+   "hose": "#4a3f35",
+   "schuhe": "#5a4030",
+   "haut": "#a9b8a0",
+   "haare": "glatze",
+   "oberteil": "#4f6f4a",
+   "extras": [
+    "langbart"
+   ]
+  },
+  "r3": {
+   "name": "Giant",
+   "koerper": "himmelsriese",
+   "faktor": 2.5,
+   "alter": "erwachsen",
+   "aermel": "lang",
+   "hose": "#4a3f35",
+   "schuhe": "#5a4030",
+   "haut": "#c2ccdc",
+   "haare": "dutt",
+   "haarfarbe": "#5a4a3a",
+   "oberteil": "#a8743a",
+   "extras": []
+  },
+  "logi": {
+   "name": "Logi",
+   "alter": "erwachsen",
+   "groesse": 1.08,
+   "haut": "#f09060",
+   "haare": "glatze",
+   "augenfarbe": "#ff5a10",
+   "oberteil": "#a8261a",
+   "aermel": "lang",
+   "hose": "#5a1a14",
+   "schuhe": "#2a1210",
+   "extras": [
+    "flammenhaar"
+   ]
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "groesse": 0.86,
+   "haut": "#e8d2bc",
+   "haare": "dutt",
+   "haarfarbe": "weiss",
+   "augenfarbe": "#6a7a9a",
+   "oberteil": "#7a6a9a",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#5a4a78",
+   "schuhe": "#4a3a4a",
+   "extras": [
+    "falten",
+    "schal"
+   ],
+   "extra_farbe": "#b9a6d8"
+  }
+ },
+ "szenen": [
+  {
+   "id": "gesicht",
+   "von": 0,
+   "ort": {
+    "name": "riesenhalle",
+    "thron": false,
+    "tuer_auf": 1
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "hugi": {
+     "pos": [
+      -0.56,
+      0,
+      3.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      0.52,
+      0,
+      3.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hugi",
+     "was": "winken",
+     "von": "S01~my",
+     "dauer": 1.2,
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "ich",
+     "was": "angstsprung",
+     "von": "S01~face-0.2",
+     "dauer": 0.7,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ME VS. ME",
+     "von": 0.05,
+     "bis": "S02-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.45,
+       1.25,
+       5.4
+      ],
+      "blick": [
+       -0.5,
+       1.2,
+       3.2
+      ],
+      "pos_ende": [
+       0,
+       1.35,
+       8.6
+      ],
+      "blick_ende": [
+       0,
+       1.1,
+       3
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennen",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "riesenhalle",
+    "thron": false,
+    "tuer_auf": 1
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "hugi": {
+     "pos": [
+      -0.65,
+      0,
+      3.2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      0.65,
+      0,
+      3.2
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    },
+    "r1": {
+     "pos": [
+      -4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "lachen",
+     "richtung": 30
+    },
+    "r2": {
+     "pos": [
+      4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "lachen",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hugi",
+     "was": "anime_kampfstellung",
+     "von": "S02~race-0.2",
+     "dauer": 1.1,
+     "ausdruck": "grinsen"
+    },
+    {
+     "wer": "ich",
+     "was": "kopfschuetteln",
+     "von": "S02~race-0.2",
+     "dauer": 1.0,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       10
+      ],
+      "blick": [
+       0,
+       1.5,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fertig",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "riesenhalle",
+    "thron": false,
+    "tuer_auf": 1
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "hugi": {
+     "pos": [
+      -0.65,
+      0,
+      3.2
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      0.65,
+      0,
+      3.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "fuss_tippen",
+     "von": "S03-0.05",
+     "dauer": 0.7,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3...2...1",
+     "von": "S03-0.05",
+     "bis": 4.37,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.8,
+       9.2
+      ],
+      "blick": [
+       0,
+       0.9,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "los",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "hugi": {
+     "pos": [
+      -0.7,
+      0,
+      1
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      0.7,
+      0,
+      1
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "rennen_zu",
+     "von": "S04-0.05",
+     "dauer": 0.8,
+     "ziel": [
+      0.7,
+      0,
+      5
+     ]
+    },
+    {
+     "wer": "hugi",
+     "was": "sofort_weg",
+     "von": "S04+0.15"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S04",
+     "dauer": 0.43,
+     "pos": [
+      -0.7,
+      0.05,
+      1
+     ],
+     "anzahl": 9
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GO!",
+     "von": "S04-0.05",
+     "bis": "S05-0.12",
+     "bild_y": 0.12,
+     "breite": 0.45,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "renne",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -2.2,
+      0,
+      1.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 90
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "rennen_zu",
+     "von": "S05-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      2.2,
+      0,
+      1.6
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S05",
+     "dauer": 0.73,
+     "pos": [
+      -1.8,
+      0.05,
+      1.4
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       8.6
+      ],
+      "blick": [
+       0,
+       1,
+       1.6
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S06-0.05",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "jubeln",
+     "von": "S07-0.05",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EASY WIN?",
+     "von": "S07-0.05",
+     "bis": "S08-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vorne",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    },
+    "hugi": {
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw",
+     "typ": "riesensandwich",
+     "an": "hugi.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "rennen_zu",
+     "von": "S08-0.1",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      0,
+      3.4
+     ]
+    },
+    {
+     "wer": "hugi",
+     "was": "winken",
+     "von": "S08~forward",
+     "dauer": 1.1,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       1.5,
+       10
+      ],
+      "blick": [
+       0,
+       1.1,
+       1
+      ],
+      "pos_ende": [
+       0.8,
+       1.5,
+       7.6
+      ],
+      "blick_ende": [
+       0,
+       1.1,
+       -1
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "schonda",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "hugi": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw",
+     "typ": "riesensandwich",
+     "an": "hugi.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hugi",
+     "was": "nicken",
+     "von": "S09-0.05",
+     "dauer": 1.2,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0.2 SECONDS",
+     "von": "S09~already-0.1",
+     "bis": "S10-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#9fe4ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.25,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "isst",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "hugi": {
+     "pos": [
+      -0.6,
+      0,
+      2.4
+     ],
+     "ausdruck": "lecker",
+     "richtung": 10
+    },
+    "ich": {
+     "pos": [
+      0.65,
+      0,
+      2.2
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw",
+     "typ": "riesensandwich",
+     "an": "hugi.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hugi",
+     "was": "essen",
+     "von": "S10-0.05",
+     "dauer": 1.4,
+     "ausdruck": "lecker"
+    },
+    {
+     "wer": "ich",
+     "was": "facepalm",
+     "von": "S10~sandwich",
+     "dauer": 0.8,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sw",
+     "von": "S10-0.05",
+     "dauer": 1.08,
+     "weit": 0.6,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LUNCH BREAK",
+     "von": "S10~sandwich-0.3",
+     "bis": "S11-0.12",
+     "bild_y": 0.12,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.05,
+       2.3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochmal",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "anime_stampfen",
+     "von": "S11-0.05",
+     "dauer": 0.8,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROUND 2",
+     "von": "S11-0.05",
+     "bis": "S12-0.12",
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.8,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "feuer",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -1.6,
+      0,
+      1.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "feuerkreis",
+     "an": "ich.fuesse",
+     "groesse": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "rennen_zu",
+     "von": "S12-0.1",
+     "dauer": 2.0,
+     "ziel": [
+      1.0,
+      0,
+      1.6
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "rauch",
+     "von": "S12~shoes-0.1",
+     "dauer": 1.13,
+     "pos": [
+      -0.4,
+      0.2,
+      1.4
+     ],
+     "anzahl": 8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHOES: ON FIRE",
+     "von": "S12~shoes-0.05",
+     "bis": "S13-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8a2a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       8.6
+      ],
+      "blick": [
+       0,
+       0.9,
+       1.6
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "hugi": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw",
+     "typ": "riesensandwich",
+     "an": "hugi.hand_rechts"
+    },
+    {
+     "id": "sw2",
+     "typ": "riesensandwich",
+     "an": "hugi.hand_links"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hugi",
+     "was": "nicken",
+     "von": "S13-0.05",
+     "dauer": 1.4,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sw",
+     "von": "S13-0.05",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "SANDWICHES",
+     "von": "S13~second-0.1",
+     "bis": "S14-0.12",
+     "start": 1,
+     "ende": 2,
+     "zaehlzeit": 0.5,
+     "bild_y": 0.12,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.25,
+       6
+      ],
+      "blick": [
+       0,
+       1.05,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runde3",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.65,
+      0,
+      3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "hugi": {
+     "pos": [
+      0.65,
+      0,
+      3
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "anime_aufladen",
+     "von": "S14-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "hugi",
+     "was": "gaehnen",
+     "von": "S14-0.05",
+     "dauer": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FINAL ROUND",
+     "von": "S14~more-0.1",
+     "bis": "S15-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schritt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "hugi": {
+     "pos": [
+      0.9,
+      0,
+      1
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "gehen_zu",
+     "von": "S15~took-0.1",
+     "dauer": 0.8,
+     "ziel": [
+      0,
+      0,
+      2.8
+     ]
+    },
+    {
+     "wer": "hugi",
+     "was": "sofort_weg",
+     "von": "S15~step"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S15~step",
+     "dauer": 0.43,
+     "pos": [
+      0.9,
+      0.8,
+      1
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.7,
+       7
+      ],
+      "blick": [
+       0.1,
+       0.9,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fertig2",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "hugi": {
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      0,
+      0,
+      4.2
+     ],
+     "ausdruck": "ko",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t1",
+     "typ": "parkbank",
+     "pos": [
+      0,
+      0,
+      0.1
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umfallen",
+     "von": "S16-0.05",
+     "dauer": 0.8,
+     "ausdruck": "ko"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DONE.",
+     "von": "S16~done-0.1",
+     "bis": "S17-0.12",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#9fe4ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.6,
+       9
+      ],
+      "blick": [
+       0,
+       1,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eins",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      2.6,
+      -6.2
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "r1": {
+     "pos": [
+      -4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "jubel",
+     "richtung": 30
+    },
+    "r2": {
+     "pos": [
+      4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "jubel",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "r1",
+     "was": "jubeln",
+     "von": "S17-0.05",
+     "dauer": 1.0
+    },
+    {
+     "wer": "r2",
+     "was": "jubeln",
+     "von": "S17-0.05",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIANTS 1",
+     "von": "S17-0.05",
+     "bis": 21.07,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.4,
+       14
+      ],
+      "blick": [
+       0,
+       4,
+       -3
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "null",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -1.05,
+      0,
+      2.6
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    },
+    "loki": {
+     "pos": [
+      1.05,
+      0,
+      2.6
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "facepalm",
+     "von": "S18-0.05",
+     "dauer": 1.0,
+     "ausdruck": "genervt"
+    },
+    {
+     "wer": "ich",
+     "was": "kopf_halten",
+     "von": "S18-0.05",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "US 0",
+     "von": "S18-0.05",
+     "bis": "S19-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.7
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "loki",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "loki": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "loki",
+     "was": "gehen_zu",
+     "von": "S19-0.05",
+     "dauer": 1.1,
+     "ziel": [
+      0,
+      0,
+      3.2
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAYER 2: LOKI",
+     "von": "S19~loki-0.05",
+     "bis": "S20-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#d58bff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       8
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prahlt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "loki": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t1",
+     "typ": "festtisch",
+     "pos": [
+      0,
+      0,
+      3.9
+     ],
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "loki",
+     "was": "arme_verschraenken",
+     "von": "S20-0.05",
+     "dauer": 2.0,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EATING CHAMPION",
+     "von": "S20~eats-0.1",
+     "bis": "S21-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       3.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rot",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "logi": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "logi",
+     "was": "gehen_zu",
+     "von": "S21~rival-0.1",
+     "dauer": 1.4,
+     "ziel": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "rauch",
+     "von": "S21~red",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      2.1,
+      2.8
+     ],
+     "anzahl": 5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SKINNY RED GUY",
+     "von": "S21~skinny-0.05",
+     "bis": "S22-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff8a2a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.2,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "isst2",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "loki": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t1",
+     "typ": "festtisch",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "loki",
+     "was": "essen",
+     "von": "S22-0.05",
+     "dauer": 1.7,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "t1",
+     "von": "S22~ate-0.1",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MEAT: 0 LEFT",
+     "von": "S22~meat-0.1",
+     "bis": "S23-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.8,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rotfleisch",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "logi": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t2",
+     "typ": "festtisch",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "art": "alles",
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "logi",
+     "was": "essen",
+     "von": "S23-0.05",
+     "dauer": 1.0,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "t2",
+     "von": "S23~meat-0.1",
+     "dauer": 0.53,
+     "weit": 0.3,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.7,
+       8
+      ],
+      "blick": [
+       0,
+       1.1,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knochen",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "logi": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t2",
+     "typ": "festtisch",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "art": "alles",
+     "groesse": 0.7,
+     "offen": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "logi",
+     "was": "essen",
+     "von": "S24-0.05",
+     "dauer": 0.8,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "t2",
+     "von": "S24-0.05",
+     "dauer": 0.8,
+     "weit": 0.62,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AND THE BONES",
+     "von": "S24-0.05",
+     "bis": 32.72,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff8a2a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tisch",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "logi": {
+     "pos": [
+      -0.55,
+      0,
+      2.2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 10
+    },
+    "loki": {
+     "pos": [
+      0.7,
+      0,
+      2.4
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t2",
+     "typ": "festtisch",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "art": "alles",
+     "groesse": 0.7,
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "loki",
+     "was": "erschrecken",
+     "von": "S25~table",
+     "dauer": 0.8,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "t2",
+     "von": "S25-0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AND THE TABLE?!",
+     "von": "S25~table-0.2",
+     "bis": "S26-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       2.5
+      ],
+      "fov": 40,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zweinull",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      2.6,
+      -6.2
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "r1": {
+     "pos": [
+      -4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 30
+    },
+    "r2": {
+     "pos": [
+      4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "jubel",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "r1",
+     "was": "brust_trommeln",
+     "von": "S26-0.05",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "r2",
+     "was": "jubeln",
+     "von": "S26-0.05",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIANTS 2 : 0 US",
+     "von": "S26-0.05",
+     "bis": "S27-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       2.4,
+       13
+      ],
+      "blick": [
+       0,
+       4,
+       -3
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jetztthor",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "donnerhammer",
+     "an": "thor.hand_rechts",
+     "groesse": 1.05,
+     "offen": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "gehen_zu",
+     "von": "S27-0.05",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAYER 3: THOR",
+     "von": "S27~thor-0.1",
+     "bis": "S28-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7fdcff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.9,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trink",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      2.6,
+      -6.2
+     ],
+     "ausdruck": "fies",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "thor": {
+     "pos": [
+      -1.1,
+      0,
+      3.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "trinkhorn",
+     "pos": [
+      0.6,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "zeigen",
+     "von": "S28-0.1",
+     "dauer": 1.4,
+     "ziel": [
+      0.6,
+      1.4,
+      1.2
+     ],
+     "ausdruck": "fies"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.8,
+       12
+      ],
+      "blick": [
+       0,
+       3.6,
+       -3
+      ],
+      "pos_ende": [
+       0.4,
+       1.9,
+       9.6
+      ],
+      "blick_ende": [
+       0.3,
+       2.0,
+       0
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "kinder",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      2.6,
+      -6.2
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "schulterzucken",
+     "von": "S29~kids-0.1",
+     "dauer": 1.2,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KIDS: 3 SIPS",
+     "von": "S29~three-0.1",
+     "bis": "S30-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.4,
+       1.6
+      ],
+      "blick": [
+       0,
+       6,
+       -6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blau",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.62,
+      0,
+      2.9
+     ],
+     "ausdruck": "pusten",
+     "richtung": 55
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "trinkhorn",
+     "pos": [
+      0.75,
+      0,
+      1.3
+     ],
+     "groesse": 0.88
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "trinken",
+     "von": "S30-0.05",
+     "dauer": 2.5,
+     "ausdruck": "pusten"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ho",
+     "von": "S30-0.05",
+     "dauer": 2.2,
+     "weit": 0.4,
+     "federn": false
+    },
+    {
+     "typ": "blasen",
+     "von": "S30~drank",
+     "dauer": 1.93,
+     "pos": [
+      0.3,
+      1.9,
+      2.2
+     ],
+     "anzahl": 14
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FACE: BLUE",
+     "von": "S30~blue-0.1",
+     "bis": "S31-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7fdcff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.9,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.55,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.75,
+      0,
+      3.0
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 55
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "trinkhorn",
+     "pos": [
+      0.75,
+      0,
+      1.3
+     ],
+     "groesse": 0.88,
+     "offen": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "stupsen",
+     "von": "S31-0.05",
+     "dauer": 1.1,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.4,
+       7
+      ],
+      "blick": [
+       0.2,
+       1.6,
+       2
+      ],
+      "pos_ende": [
+       0.3,
+       3.0,
+       4.6
+      ],
+      "blick_ende": [
+       0.45,
+       1.7,
+       2
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "voll",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.62,
+      0,
+      2.9
+     ],
+     "ausdruck": "schock",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "trinkhorn",
+     "pos": [
+      0.75,
+      0,
+      1.3
+     ],
+     "groesse": 0.88,
+     "offen": 0.1,
+     "fisch": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "erschrecken",
+     "von": "S32-0.05",
+     "dauer": 1.0,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL FULL?!",
+     "von": "S32-0.05",
+     "bis": "S33-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gelaechter",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "r1": {
+     "pos": [
+      -4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 30
+    },
+    "r2": {
+     "pos": [
+      4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "lachen",
+     "richtung": -30
+    },
+    "r3": {
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "r1",
+     "was": "lachen",
+     "von": "S33-0.05",
+     "dauer": 1.4
+    },
+    {
+     "wer": "r2",
+     "was": "lachen",
+     "von": "S33-0.05",
+     "dauer": 1.4
+    },
+    {
+     "wer": "r3",
+     "was": "lachen",
+     "von": "S33-0.05",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HA HA HA",
+     "von": "S33~laughed-0.1",
+     "bis": "S34-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       13.5
+      ],
+      "blick": [
+       0,
+       3.4,
+       -2
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leichter",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      2.6,
+      -6.2
+     ],
+     "ausdruck": "fies",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "thor": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "offene_haende",
+     "von": "S34~something-0.1",
+     "dauer": 1.5,
+     "ausdruck": "fies"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.4,
+       10.5
+      ],
+      "blick": [
+       0,
+       4.4,
+       -4
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "katze",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      1.5,
+      0,
+      3
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -120
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "langkatze",
+     "pos": [
+      0.35,
+      0,
+      1.2
+     ],
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "umschauen",
+     "von": "S35~cat",
+     "dauer": 0.8,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KITTY",
+     "von": "S35~cat-0.1",
+     "bis": "S36-0.12",
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#ff9ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.6,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.6
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zieht",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      2.3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "langkatze",
+     "pos": [
+      0,
+      0,
+      1.0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "stemmen",
+     "von": "S36-0.05",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S36~pulled-0.1",
+     "dauer": 0.53,
+     "weit": 0.25,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       1.5
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zieht2",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      2.3
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "langkatze",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0.25
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "stemmen",
+     "von": "S37-0.05",
+     "dauer": 0.9,
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S37-0.05",
+     "dauer": 0.78,
+     "weit": 0.5,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.6,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       1.5
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laenger",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      2.3
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "langkatze",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "stemmen",
+     "von": "S38-0.05",
+     "dauer": 1.8,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S38~just-0.1",
+     "dauer": 1.13,
+     "weit": 0.82,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOOOONG CAT",
+     "von": "S38~longer-0.1",
+     "bis": "S39-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.8,
+       12
+      ],
+      "blick": [
+       0,
+       2.3,
+       1.5
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pfote",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      2.3
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "langkatze",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0.82,
+     "schuppen": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "stemmen",
+     "von": "S39-0.05",
+     "dauer": 2.0,
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S39~paw-0.2",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "↑ 1 PAW",
+     "von": "S39~paw-0.05",
+     "bis": "S40-0.12",
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.8,
+       12
+      ],
+      "blick": [
+       0,
+       2.2,
+       1.5
+      ],
+      "pos_ende": [
+       1.1,
+       1.1,
+       7
+      ],
+      "blick_ende": [
+       1.1,
+       1.0,
+       1.5
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "stille",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "r1": {
+     "pos": [
+      -4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 30
+    },
+    "r2": {
+     "pos": [
+      4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "schock",
+     "richtung": -30
+    },
+    "r3": {
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "r1",
+     "was": "rueckwaerts_zu",
+     "von": "S40~stopped",
+     "dauer": 1.2,
+     "ziel": [
+      -4.5,
+      0,
+      -2.6
+     ],
+     "ausdruck": "entsetzt"
+    },
+    {
+     "wer": "r2",
+     "was": "erschrecken",
+     "von": "S40~stopped-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S40~stopped-0.1",
+     "bis": "S41-0.12",
+     "bild_y": 0.12,
+     "breite": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       13.5
+      ],
+      "blick": [
+       0,
+       3.4,
+       -2
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haende",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "spaehen",
+     "von": "S41-0.05",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       3.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zittern",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "r1": {
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "r1",
+     "was": "zappeln",
+     "von": "S42-0.05",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHAKING",
+     "von": "S42~shaking-0.1",
+     "bis": "S43-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.4,
+       10
+      ],
+      "blick": [
+       0,
+       3.2,
+       -2
+      ],
+      "pos_ende": [
+       0.8,
+       2.6,
+       7
+      ],
+      "blick_ende": [
+       0.5,
+       3.2,
+       -2
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnellsagt",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      2.6,
+      -6.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "panikarme",
+     "von": "S43~very-0.2",
+     "dauer": 1.1,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEXT GAME!!!",
+     "von": "S43-0.1",
+     "bis": "S44-0.12",
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       1.8
+      ],
+      "blick": [
+       0,
+       5.9,
+       -6
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kampfoma",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "riesenhalle",
+    "thron": false,
+    "tuer_auf": 0.7
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      -5.5
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "gehen_zu",
+     "von": "S44-0.1",
+     "dauer": 1.4,
+     "ziel": [
+      0,
+      0,
+      -3.6
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "rauch",
+     "von": "S44~fight",
+     "dauer": 1.03,
+     "pos": [
+      0,
+      0.1,
+      -6
+     ],
+     "anzahl": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOSS: GRANDMA",
+     "von": "S44~grandma-0.15",
+     "bis": "S45-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       3.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       -5
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "winzig",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0.55,
+      0,
+      2.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "thor": {
+     "pos": [
+      -0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S45-0.05",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEVEL 1",
+     "von": "S45~tiny-0.05",
+     "bis": 63.77,
+     "bild_y": 0.12,
+     "breite": 0.55
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.7
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehne",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "lachen",
+     "von": "S46-0.05",
+     "dauer": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TEETH: 0",
+     "von": "S46~teeth-0.1",
+     "bis": "S47-0.12",
+     "bild_y": 0.12,
+     "breite": 0.65
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       6
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weigert",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 20
+    },
+    "oma": {
+     "pos": [
+      0.6,
+      0,
+      2.8
+     ],
+     "ausdruck": "guetig",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "kopfschuetteln",
+     "von": "S47~fight-0.1",
+     "dauer": 1.2,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       2.7
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "honey",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S48-0.05",
+     "dauer": 1.2,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S48~honey",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1.9,
+      3
+     ],
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "gleiten_zu",
+     "von": "S49-0.05",
+     "dauer": 1.4,
+     "ziel": [
+      0,
+      0,
+      3.9
+     ],
+     "tempo": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.25,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drueckt",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.72,
+      0,
+      2.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 85
+    },
+    "oma": {
+     "pos": [
+      0.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "guetig",
+     "richtung": -85
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "schieben",
+     "von": "S50-0.05",
+     "dauer": 1.1,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "POWER",
+     "von": "S50-0.05",
+     "bis": "S51-0.12",
+     "start": 10,
+     "ende": 50,
+     "bild_y": 0.12,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       7.6
+      ],
+      "blick": [
+       -0.1,
+       1.15,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "steht",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.72,
+      0,
+      2.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 85
+    },
+    "oma": {
+     "pos": [
+      0.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": -60
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "gaehnen",
+     "von": "S51-0.05",
+     "dauer": 1.2
+    },
+    {
+     "wer": "thor",
+     "was": "schieben",
+     "von": "S51-0.05",
+     "dauer": 1.2,
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOVED: 0 cm",
+     "von": "S51~move-0.1",
+     "bis": "S52-0.12",
+     "bild_y": 0.12,
+     "breite": 0.78
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.15,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alles",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.8,
+      0,
+      2.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 85
+    },
+    "oma": {
+     "pos": [
+      0.45,
+      0,
+      2.6
+     ],
+     "ausdruck": "guetig",
+     "richtung": -60
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "anime_aufladen",
+     "von": "S52-0.05",
+     "dauer": 1.7,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S52~all-0.1",
+     "dauer": 1.13,
+     "pos": [
+      -0.8,
+      0.3,
+      2.6
+     ],
+     "radius": 1.8,
+     "farbe": "#7fdcff"
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S52~power",
+     "dauer": 0.43,
+     "pos": [
+      -0.8,
+      0.05,
+      2.6
+     ],
+     "anzahl": 8
+    },
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "POWER",
+     "von": "S52-0.05",
+     "bis": "S53-0.12",
+     "start": 50,
+     "ende": 100,
+     "bild_y": 0.12,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       8
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S53-0.05",
+     "dauer": 0.9,
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.28,
+       3
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knie",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 45
+    },
+    "oma": {
+     "pos": [
+      0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "guetig",
+     "richtung": -60
+    },
+    "r1": {
+     "pos": [
+      -4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 30
+    },
+    "r2": {
+     "pos": [
+      4.3,
+      0,
+      -1.5
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "stupsen",
+     "von": "S54~slowly",
+     "dauer": 0.9,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "thor",
+     "was": "knien",
+     "von": "S54~went-0.2",
+     "dauer": 2.0,
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S54~knee",
+     "dauer": 0.43,
+     "pos": [
+      -0.6,
+      0.05,
+      2.8
+     ],
+     "anzahl": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THOR IS DOWN",
+     "von": "S54~down-0.05",
+     "bis": "S55-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.0,
+       10.5
+      ],
+      "blick": [
+       0,
+       1.7,
+       1.5
+      ],
+      "pos_ende": [
+       0,
+       1.2,
+       7.2
+      ],
+      "blick_ende": [
+       0,
+       1.05,
+       2.6
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "verloren",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "riesenfeuer",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "loki": {
+     "pos": [
+      -1.05,
+      0,
+      2.6
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "kopf_halten",
+     "von": "S55-0.05",
+     "dauer": 0.9,
+     "ausdruck": "traurig"
+    },
+    {
+     "wer": "loki",
+     "was": "facepalm",
+     "von": "S55-0.05",
+     "dauer": 0.9,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIANTS 5 : 0 US",
+     "von": "S55-0.05",
+     "bis": 79.17,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.5,
+       8
+      ],
+      "blick": [
+       -0.45,
+       1.1,
+       2.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "komplett",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "riesenhalle"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "donnerhammer",
+     "an": "thor.hand_rechts",
+     "groesse": 1.05
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "knien",
+     "von": "S56-0.05",
+     "dauer": 1.2,
+     "ausdruck": "traurig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       8.4
+      ],
+      "blick": [
+       0,
+       1,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raus",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      1.6,
+      0,
+      1.5
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    },
+    "thor": {
+     "pos": [
+      -1.5,
+      0,
+      3.0
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      -0.3,
+      0,
+      3.8
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "riesentor",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "gehen_zu",
+     "von": "S57-0.05",
+     "dauer": 1.9,
+     "ziel": [
+      1.6,
+      0,
+      2.8
+     ]
+    },
+    {
+     "wer": "thor",
+     "was": "gehen_zu",
+     "von": "S57-0.05",
+     "dauer": 1.9,
+     "ziel": [
+      -1.4,
+      0,
+      4.4
+     ]
+    },
+    {
+     "wer": "ich",
+     "was": "gehen_zu",
+     "von": "S57-0.05",
+     "dauer": 1.9,
+     "ziel": [
+      -0.3,
+      0,
+      5.4
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.9,
+       14.4
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwitzt",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "umschauen",
+     "von": "S58-0.05",
+     "dauer": 1.1,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SWEAT: 100%",
+     "von": "S58~sweating-0.1",
+     "bis": "S59-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7fdcff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.4,
+       5.4
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wahrheit",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      1.2,
+      0,
+      0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": -10
+    },
+    "ich": {
+     "pos": [
+      -0.75,
+      0,
+      4
+     ],
+     "ausdruck": "baff",
+     "richtung": 160
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "reden",
+     "von": "S59~truth-0.4",
+     "dauer": 1.4,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE TRUTH",
+     "von": "S59~truth-0.1",
+     "bis": "S60-0.12",
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       11.4
+      ],
+      "blick": [
+       0.3,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niewieder",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "riesentor",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "arme_verschraenken",
+     "von": "S60~never-0.1",
+     "dauer": 1.5,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S60~never",
+     "dauer": 1.2,
+     "requisit": "to",
+     "zu": true
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BANNED",
+     "von": "S60~never-0.05",
+     "bis": "S61-0.12",
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       14
+      ],
+      "blick": [
+       0,
+       5.6,
+       -4
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtecht",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.65,
+      0,
+      3
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 10
+    },
+    "ich": {
+     "pos": [
+      0.65,
+      0,
+      3.3
+     ],
+     "ausdruck": "schock",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "kopf_kratzen",
+     "von": "S61-0.05",
+     "dauer": 1.5,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "ich",
+     "was": "kopf_halten",
+     "von": "S61~real-0.2",
+     "dauer": 1.1,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL FAKE?!",
+     "von": "S61~real-0.15",
+     "bis": "S62-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "roter",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "logi": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "logi",
+     "was": "winken",
+     "von": "S62-0.05",
+     "dauer": 1.0,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lauffeuer",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "logi": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "w1",
+     "typ": "lagerfeuer",
+     "pos": [
+      -2.1,
+      0,
+      -0.6
+     ],
+     "groesse": 3.2
+    },
+    {
+     "id": "w2",
+     "typ": "lagerfeuer",
+     "pos": [
+      2.1,
+      0,
+      -0.8
+     ],
+     "groesse": 3.6
+    },
+    {
+     "id": "w3",
+     "typ": "lagerfeuer",
+     "pos": [
+      -3.6,
+      0,
+      -4
+     ],
+     "groesse": 5
+    },
+    {
+     "id": "w4",
+     "typ": "lagerfeuer",
+     "pos": [
+      3.8,
+      0,
+      -4.4
+     ],
+     "groesse": 5.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "logi",
+     "was": "wachsen",
+     "von": "S63-0.05",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "rauch",
+     "von": "S63",
+     "dauer": 1.03,
+     "pos": [
+      0,
+      3,
+      -1
+     ],
+     "anzahl": 8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WILDFIRE",
+     "von": "S63~wildfire-0.1",
+     "bis": "S64-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff8a2a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       13
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "getraenk",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.8,
+      0,
+      3
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 40
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "trinkhorn",
+     "pos": [
+      0.55,
+      0,
+      1.4
+     ],
+     "fisch": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "zeigen",
+     "von": "S64-0.05",
+     "dauer": 1.0,
+     "ziel": [
+      0.5,
+      1.6,
+      2
+     ],
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ozean",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false,
+    "wasser": true,
+    "ebbe": 0
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "trinkhorn",
+     "pos": [
+      1.9,
+      0,
+      -5.6
+     ],
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "haende_hoch",
+     "von": "S65~ocean-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S65-0.1",
+     "dauer": 1.43,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE OCEAN",
+     "von": "S65~ocean-0.1",
+     "bis": "S66-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7fdcff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       2.6
+      ],
+      "blick": [
+       0.3,
+       1.6,
+       -6
+      ],
+      "pos_ende": [
+       0.4,
+       3.2,
+       5
+      ],
+      "blick_ende": [
+       0.2,
+       1.8,
+       -14
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "niedrig",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false,
+    "wasser": true,
+    "ebbe": 1
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.6,
+      0,
+      -5
+     ],
+     "ausdruck": "stolz",
+     "richtung": 180
+    },
+    "ich": {
+     "pos": [
+      0.8,
+      0,
+      -5
+     ],
+     "ausdruck": "jubel",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "jubeln",
+     "von": "S66~how-0.1",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SEA LEVEL ↓",
+     "von": "S66~low-0.2",
+     "bis": "S67-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.6,
+       4
+      ],
+      "blick": [
+       0.2,
+       0.8,
+       -9
+      ],
+      "pos_ende": [
+       0.4,
+       2.0,
+       1.6
+      ],
+      "blick_ende": [
+       0.2,
+       0.2,
+       -11
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "unddiekatze",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordmorgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "langkatze",
+     "pos": [
+      0.3,
+      0,
+      1
+     ],
+     "groesse": 0.85
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       -0.1,
+       1.2,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinekatze",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "langkatze",
+     "pos": [
+      0.3,
+      0,
+      1
+     ],
+     "groesse": 0.85,
+     "schuppen": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S68~no-0.1",
+     "dauer": 0.83,
+     "weit": 0.5,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT A CAT",
+     "von": "S68~no-0.05",
+     "bis": "S69-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.5,
+       7
+      ],
+      "blick": [
+       -0.1,
+       1.3,
+       1
+      ],
+      "pos_ende": [
+       1.4,
+       1.9,
+       6
+      ],
+      "blick_ende": [
+       1.2,
+       1.8,
+       1
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlange",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false,
+    "wasser": true,
+    "ebbe": 0
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -0.7,
+      0,
+      -1
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 180
+    },
+    "ich": {
+     "pos": [
+      0.7,
+      0,
+      -0.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ws",
+     "typ": "weltenschlange",
+     "pos": [
+      0,
+      0,
+      -26
+     ],
+     "offen": 0.05
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "panikarme",
+     "von": "S69~snake",
+     "dauer": 2.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ws",
+     "von": "S69~snake-0.3",
+     "dauer": 1.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S69~whole",
+     "dauer": 0.2,
+     "pos": [
+      0,
+      16,
+      -24
+     ],
+     "staerke": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WORLD SNAKE",
+     "von": "S69~world-0.1",
+     "bis": "S70-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.8,
+       8
+      ],
+      "blick": [
+       0,
+       3,
+       -14
+      ],
+      "pos_ende": [
+       0.4,
+       2.0,
+       10
+      ],
+      "blick_ende": [
+       0,
+       6.4,
+       -20
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "gehoben",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false,
+    "wasser": true,
+    "ebbe": 0
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ws",
+     "typ": "weltenschlange",
+     "pos": [
+      0,
+      0,
+      -26
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "anime_siegerpose",
+     "von": "S70~lifted-0.1",
+     "dauer": 1.1,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIFTED: 1 WORLD",
+     "von": "S70~lifted-0.05",
+     "bis": "S71-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       6.4
+      ],
+      "blick": [
+       0,
+       2.6,
+       -6
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "undoma",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S71-0.05",
+     "dauer": 0.9,
+     "ausdruck": "freude"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alter",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    },
+    "thor": {
+     "pos": [
+      -1.1,
+      0,
+      1.2
+     ],
+     "ausdruck": "angst",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "gleiten_zu",
+     "von": "S72-0.05",
+     "dauer": 1.6,
+     "ziel": [
+      0,
+      0,
+      3.6
+     ],
+     "tempo": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OLD AGE",
+     "von": "S72~old-0.1",
+     "bis": "S73-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#d58bff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7
+      ],
+      "blick": [
+       -0.1,
+       1.35,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaegtniemand",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "schock",
+     "richtung": 10
+    },
+    "loki": {
+     "pos": [
+      0.6,
+      0,
+      2.8
+     ],
+     "ausdruck": "angst",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "kopfschuetteln",
+     "von": "S73~nobody",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "loki",
+     "was": "kopf_halten",
+     "von": "S73~nobody",
+     "dauer": 1.0,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEATEN: 0 TIMES",
+     "von": "S73~beats-0.2",
+     "bis": "S74-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#d58bff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       9
+      ],
+      "blick": [
+       0,
+       1.15,
+       2.9
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "goetter",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "donnerhammer",
+     "an": "thor.hand_rechts",
+     "groesse": 1.05
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "nicken",
+     "von": "S74-0.05",
+     "dauer": 1.1,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       7
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaefer",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "skry": {
+     "pos": [
+      0,
+      0,
+      -13
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "ich": {
+     "pos": [
+      0.6,
+      0,
+      5
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "zeigen",
+     "von": "S75-0.05",
+     "dauer": 1.1,
+     "ziel": [
+      0,
+      6,
+      -12
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       13
+      ],
+      "blick": [
+       0,
+       6.4,
+       -10
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich2",
+   "von": "S76-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "nicken",
+     "von": "S76-0.05",
+     "dauer": 1.0,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S76-0.05",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      4,
+      -1.5
+     ],
+     "anzahl": 8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT WAS ME",
+     "von": "S76~me-0.4",
+     "bis": "S77-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       11
+      ],
+      "blick": [
+       0,
+       4.0,
+       -3
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "taeler",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      4.4,
+      0,
+      -5
+     ],
+     "ausdruck": "besorgt",
+     "richtung": -160
+    },
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      4.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dt",
+     "typ": "drei_taeler",
+     "pos": [
+      0,
+      0,
+      -18
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "zeigen",
+     "von": "S77-0.1",
+     "dauer": 1.5,
+     "ziel": [
+      -3,
+      5,
+      -18
+     ],
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1   2   3",
+     "von": "S77~three-0.1",
+     "bis": "S78-0.12",
+     "bild_y": 0.2,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.4,
+       18
+      ],
+      "blick": [
+       0,
+       4.6,
+       -10
+      ],
+      "pos_ende": [
+       0,
+       3.4,
+       14
+      ],
+      "blick_ende": [
+       0,
+       4.8,
+       -14
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "hammer",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "donnerhammer",
+     "an": "thor.hand_rechts",
+     "groesse": 1.05,
+     "offen": 1
+    },
+    {
+     "id": "dt",
+     "typ": "drei_taeler",
+     "pos": [
+      0,
+      0,
+      -18
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "kopf_halten",
+     "von": "S78~hammer",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "dt",
+     "von": "S78-0.05",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S78~your",
+     "dauer": 0.2,
+     "pos": [
+      0,
+      14,
+      -16
+     ],
+     "staerke": 0.4
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S78~that",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      1,
+      -13
+     ],
+     "anzahl": 10
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.0,
+       13
+      ],
+      "blick": [
+       0,
+       5,
+       -14
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fasttot",
+   "von": "S79-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0.9,
+      0,
+      -1
+     ],
+     "ausdruck": "angst",
+     "richtung": -10
+    },
+    "thor": {
+     "pos": [
+      -1.1,
+      0,
+      4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "kopf_halten",
+     "von": "S79~killed-0.1",
+     "dauer": 1.3,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "thor",
+     "was": "kopf_kratzen",
+     "von": "S79~killed",
+     "dauer": 1.3,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS",
+     "von": "S79~thor-0.1",
+     "bis": "S80-0.12",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       11.4
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hebt",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "donnerhammer",
+     "an": "thor.hand_rechts",
+     "groesse": 1.05,
+     "offen": 1
+    },
+    {
+     "id": "to",
+     "typ": "riesentor",
+     "pos": [
+      0,
+      0,
+      -10
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "faust_heben",
+     "von": "S80~lifted-0.1",
+     "dauer": 1.4,
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S80~hammer-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      0.6,
+      2
+     ],
+     "radius": 2.2,
+     "farbe": "#7fdcff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.8,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "berge": false
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "thor": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "donnerhammer",
+     "an": "thor.hand_rechts",
+     "groesse": 1.05
+    },
+    {
+     "id": "to",
+     "typ": "riesentor",
+     "pos": [
+      0,
+      0,
+      -10
+     ],
+     "bis": "S81~gone-0.05"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "umschauen",
+     "von": "S81~gone+0.1",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "von": "S81~gone-0.1",
+     "dauer": 0.22,
+     "pos": [
+      0,
+      8,
+      -6
+     ],
+     "staerke": 0.4
+    },
+    {
+     "typ": "puff",
+     "von": "S81~gone-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      4,
+      -7
+     ],
+     "anzahl": 10
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CASTLE: OFFLINE",
+     "von": "S81~gone-0.05",
+     "bis": "S82-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       11
+      ],
+      "blick": [
+       0,
+       4.6,
+       -5
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gras",
+   "von": "S82-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -1.0,
+      0,
+      3
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "loki": {
+     "pos": [
+      1.0,
+      0,
+      3
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "donnerhammer",
+     "an": "thor.hand_rechts",
+     "groesse": 1.05
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S82-0.05",
+     "dauer": 0.9,
+     "ausdruck": "traurig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       11
+      ],
+      "blick": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wind",
+   "von": "S83-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 160
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "drehen",
+     "von": "S83-0.05",
+     "dauer": 0.9,
+     "um": 200
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S83-0.1",
+     "dauer": 0.83,
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warte",
+   "von": "S84-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordmorgen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "haende_hoch",
+     "von": "S84-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT!",
+     "von": "S84-0.05",
+     "bis": "S85-0.12",
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "werwar",
+   "von": "S85-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.62,
+      0,
+      3
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    },
+    "hugi": {
+     "pos": [
+      -0.62,
+      0,
+      1.6
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "kopf_kratzen",
+     "von": "S85-0.05",
+     "dauer": 1.2,
+     "ausdruck": "besorgt"
+    },
+    {
+     "wer": "hugi",
+     "was": "winken",
+     "von": "S85~boy-0.1",
+     "dauer": 0.9,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO WAS HE?",
+     "von": "S85~who-0.05",
+     "bis": "S86-0.12",
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#d58bff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "windlacht",
+   "von": "S86-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S86-0.05",
+     "dauer": 1.2,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S86-0.1",
+     "dauer": 1.13,
+     "staerke": 0.9
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEHEHE",
+     "von": "S86~laughed-0.1",
+     "bis": "S87-0.12",
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#9fe4ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.4,
+       1.3,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       3
+      ],
+      "pos_ende": [
+       -1.0,
+       1.3,
+       6.6
+      ],
+      "blick_ende": [
+       0,
+       1.1,
+       3
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "gedanke",
+   "von": "S87-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "nordgewitter",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    },
+    "hugi": {
+     "pos": [
+      -0.7,
+      0.35,
+      2.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hugi",
+     "was": "schweben",
+     "von": "S87-0.05",
+     "dauer": 1.2
+    },
+    {
+     "wer": "ich",
+     "was": "kopf_halten",
+     "von": "S87~thought-0.2",
+     "dauer": 1.2,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S87~thought-0.2",
+     "dauer": 0.63,
+     "pos": [
+      -0.6,
+      2.2,
+      2.4
+     ],
+     "anzahl": 20
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A THOUGHT",
+     "von": "S87~thought-0.1",
+     "bis": "S88-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#9fe4ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       9.6
+      ],
+      "blick": [
+       -0.1,
+       1.6,
+       2.8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schneller",
+   "von": "S88-0.1",
+   "ort": {
+    "name": "riesenheide",
+    "polarlicht": true
+   },
+   "licht": "nordnacht",
+   "figuren": {
+    "hugi": {
+     "pos": [
+      -2.4,
+      0,
+      1
+     ],
+     "ausdruck": "jubel",
+     "richtung": 90
+    },
+    "ich": {
+     "pos": [
+      0.4,
+      0,
+      3
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hugi",
+     "was": "fliegen_zu",
+     "von": "S88~faster-0.3",
+     "dauer": 1.3,
+     "ziel": [
+      2.6,
+      5.5,
+      -4
+     ]
+    },
+    {
+     "wer": "ich",
+     "was": "zeigen",
+     "von": "S88~faster-0.1",
+     "dauer": 1.5,
+     "ziel": [
+      3,
+      5,
+      -4
+     ],
+     "ausdruck": "stern_augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S88~faster-0.2",
+     "dauer": 1.5,
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "anzahl": 26
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPEED: THOUGHT",
+     "von": "S88~faster-0.05",
+     "bis": "S89-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#9fe4ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heim",
+   "von": "S89-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "thor": {
+     "pos": [
+      -1.0,
+      0,
+      2.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    },
+    "ich": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    },
+    "loki": {
+     "pos": [
+      1.0,
+      0,
+      2.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "donnerhammer",
+     "an": "thor.hand_rechts",
+     "groesse": 1.05
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "thor",
+     "was": "gehen_zu",
+     "von": "S89-0.1",
+     "dauer": 1.9,
+     "ziel": [
+      -1.0,
+      0,
+      0
+     ]
+    },
+    {
+     "wer": "ich",
+     "was": "gehen_zu",
+     "von": "S89-0.1",
+     "dauer": 1.9,
+     "ziel": [
+      0,
+      0,
+      0.8
+     ]
+    },
+    {
+     "wer": "loki",
+     "was": "gehen_zu",
+     "von": "S89-0.1",
+     "dauer": 1.9,
+     "ziel": [
+      1.0,
+      0,
+      0
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tipp",
+   "von": "S90-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.02,
+      0,
+      2.0
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "erschrecken",
+     "von": "S90~shoulder-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*TAP TAP*",
+     "von": "S90~tapped-0.1",
+     "bis": "S91-0.12",
+     "bild_y": 0.12,
+     "breite": 0.65
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieists",
+   "von": "S91-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 20
+    },
+    "oma": {
+     "pos": [
+      0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "freude",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "angstsprung",
+     "von": "S91~grandma-0.2",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S91~grandma-0.1",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA?!",
+     "von": "S91~grandma-0.1",
+     "bis": "S92-0.12",
+     "bild_y": 0.12,
+     "breite": 0.78,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       2.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keineeile",
+   "von": "S92-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0.45,
+      0,
+      3
+     ],
+     "ausdruck": "guetig",
+     "richtung": -15
+    },
+    "ich": {
+     "pos": [
+      -0.55,
+      0,
+      3
+     ],
+     "ausdruck": "angst",
+     "richtung": 25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "stupsen",
+     "von": "S92~rush",
+     "dauer": 1.0,
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       8
+      ],
+      "blick": [
+       0,
+       1.15,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bisspaeter",
+   "von": "S93-0.1",
+   "ort": {
+    "name": "riesenheide"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S93-0.05",
+     "dauer": 1.2,
+     "ausdruck": "zwinkern"
+    },
+    {
+     "wer": "oma",
+     "was": "rueckwaerts_zu",
+     "von": "S93.ende+0.4",
+     "dauer": 2.4,
+     "ziel": [
+      0,
+      0,
+      0.4
+     ],
+     "tempo": 0.9,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S93.ende+0.3",
+     "dauer": 2.6,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SEE YOU LATER.",
+     "von": "S93-0.05",
+     "bis": "S93.ende+3.0",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#d58bff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.3,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.22,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S93.ende+0.6",
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.2
+      ],
+      "pos_ende": [
+       0,
+       1.35,
+       6.4
+      ],
+      "blick_ende": [
+       0,
+       1.2,
+       1
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
