@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 75 · Requisit: 361 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
+Stand: Ort: 76 · Requisit: 366 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3004,6 +3004,35 @@ Art: **außen** · Standardlicht: `backhimmel` · Aliase: `cloud_bakery` · Kame
 
 _keine_
 
+### `wolkenmauer`
+
+Breiter Wehrgang einer Stadtmauer hoch über den Wolken (Boden y 0, x ±15, z −3 bis 40), Zinnen mit Neonlampen hinten bei z −4, dahinter Wolkenmeer und ferne Berge. Platz für den `seeriese` bei (0,−9,−17). mauer: false = nur Wolken, Wiesenhügel und Berge (Riese ganz sichtbar bei (0,0,−14)).
+
+Art: **außen** · Standardlicht: `neonabend` · Aliase: `cloud_wall` · Kamera bleibt im Raum: x -14…14, y 0.12…26, z -12…46
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `mauer` | true/false | `true` | Wehrgang mit Zinnen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte des Wehrgangs |
+| `zinne` | `[0,0,-2]` | 180° | stehen | – | an den Zinnen |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wehrgang und Wolken |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ## Requisiten
 
 Im Drehbuch unter `"requisiten"` einer Szene: `{"id": "kuchen1", "typ": "kuchen", "spot": "tisch"}` (oder `"pos"`, oder `"an": "mia.hand_rechts"`), dazu die Parameter flach im selben Objekt. Allgemeine Felder: `id`, `typ`, `spot`, `pos`, `richtung`, `groesse` (Faktor), `an`, `von`, `bis`, `notiz`.
@@ -4138,6 +4167,14 @@ Lustiges Pech-Monster fürs neue Jahr (3–3.6 m hoch, Blick +Z): art grippe (gr
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `art` | `grippe` \\| `hausaufgaben` \\| `montag` \\| `klecks` | `grippe` | Sorte |
 | `farbe` | Farbe | `#ff7a3a` | Farbe des Klecks |
+
+### `kartoffelberg`
+
+Berg Kartoffeln (1.5 m hoch) mit Eimer voller Schalen davor. oeffnen = Kartoffeln kullern nach vorn. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `potato_pile`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `kartoffelkoenig`
 
@@ -5454,6 +5491,14 @@ Einzelnes großes Stück (1 m Radius bei groesse 1, Mitte = Ursprung, Blick +Z, 
 | `dreht` | Zahl (≥ -6, ≤ 6) | `0.6` | Drehung (rad/s) |
 | `kipp` | Zahl (≥ -90, ≤ 90) | `0` | nach vorn gekippt (Grad) |
 
+### `riesengabel`
+
+Riesige leuchtende Gabel (10 m, Ursprung = Stielmitte, Zinken oben), rosa Runen. oeffnen = Runen strahlen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_fork`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `riesenhandschuh`
 
 Riesiger Woll-Handschuh, liegt wie ein Haus auf dem Boden: große Öffnung (Bündchen, 5 × 4.4 m) nach +Z, innen Halle und hinten fünf dunkle Finger-Gänge. Länge ≈ 13 m. oeffnen = er richtet sich auf und steht wie eine winkende Hand (15 m hoch, Finger oben). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_glove`
@@ -5606,6 +5651,14 @@ Lustiges Sagen-Telefon ans Ohr: „art“ muschel (Drachenkönig) \| knochen (K�
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `art` | `muschel` \\| `knochen` \\| `gold` | `muschel` | Form |
+
+### `salzturm`
+
+Riesiger Salzstreuer (2.4 m hoch, Fuß y 0) mit Aufschrift SALT. oeffnen = kippt nach vorn (+X) und Salz rieselt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_salt`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `sandburg`
 
@@ -5834,6 +5887,18 @@ Riesiges aufgeschlagenes Buch der Toten (1.7 m breit, Ursprung = Unterkante, zum
 | `viele` | true/false | `false` | viele Namen auf beiden Seiten |
 | `neigung` | Zahl (≥ -90, ≤ 90) | `58` | Neigung (0 = flach, 90 = senkrecht) |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Strich im Grundzustand |
+
+### `seeriese`
+
+Freundlicher Stein-Moos-Riese (26 m hoch, Fuß y 0, Blick +Z): das Königsschloss sitzt als Hut auf dem Kopf, der See liegt als blauer Kragen um den Hals (y 11), Kopfmitte (0,15,2), Augen y 16, Mund y 12.8. miene muede\|hungrig\|froh\|weint\|staunt, loeffel: true = hält das Seeschwert als Löffel in der rechten Hand (x −8), helm… oeffnen = Mund weit auf. suppe: true = Kragen voller Suppe. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lake_giant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `muede` \\| `hungrig` \\| `froh` \\| `weint` \\| `staunt` | `staunt` | Gesicht |
+| `loeffel` | true/false | `false` | hält den Riesenlöffel |
+| `suppe` | true/false | `false` | Kragen voller Suppe |
+| `schloss` | true/false | `true` | Schloss als Hut |
 
 ### `seewaffe`
 
@@ -6282,6 +6347,14 @@ Sumo-Ring: runder Sandkreis mit Strohseil und zwei weißen Startlinien · Größ
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `radius` | Zahl (≥ 1, ≤ 4) | `2.28` | Innenradius (m) |
+
+### `suppensee`
+
+Suppe für den Ort waffensee (pos [0,0,0]): orange leuchtende Klotz-Wellen mit Möhrenscheiben, Erbsen und Dampf, Oberfläche y −0.35. oeffnen = füllt sich vom Grund bis oben (0 leer, 1 voll). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `soup_lake`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `tablett`
 
