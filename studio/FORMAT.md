@@ -25,8 +25,8 @@ Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 9. **Ehrlich:** Animation, nicht Roblox; Teil 2 nur, wenn er fertig ist; nie „Like für Teil 2“ (Q11, Q20).
 10. **Messen statt raten:** Was wirkt, zeigen erst unsere eigenen Zahlen (Abschnitt 14).
 11. **Immer als Short:** Hochformat **9:16**, **1080 × 1920**, 30 Bilder/s – jedes Video wird so gerendert, geschnitten
-    und gespeichert (Wunsch des Besitzers 20.12.2026). Länge: 50–60 s oder als lange Story **2:00–2:55 min** (nie über
-    3 min). Vor der Übergabe mit ffprobe prüfen. Über 1 min gilt: Musik nur aus YouTube selbst (sonst Sperre möglich).
+    und gespeichert (Wunsch des Besitzers 20.12.2026). Länge: **höchstens 1 Minute**, längere Storys in Parts (Abschnitt 3a,
+    24.12.2026). Vor der Übergabe mit ffprobe prüfen. Über 1 min gilt: Musik nur aus YouTube selbst (sonst Sperre möglich).
 12. **Referenz ist Video 012 EN „Jack Can Stop Time“** (Besitzer 23.12.2026: „perfekt, alle anderen Videos genau so
     weiter“): Englisch mit der gefühlvollen Erzählstimme (Chatterbox, Hörprobe 1), 50–60 s, viele kurze Einstellungen,
     große Effekt-Momente, eigene Geräusche ohne Musik, Ein-Wort-Untertitel, Gefühl + warmes Ende.
@@ -93,7 +93,15 @@ Alle Sekunden sind Startwerte (S), abgeleitet vom gemessenen Beispielvideo (Q1).
   Wendung mit Tod, Geistern, Unfall oder „alles nur geträumt“ (Erfahrungswert). Erzähler: „bei uns“/„unser“ oder
   Ich-Form wie in 008/009; es gibt nur eine Stimme, also höchstens 2 kurze wörtliche Reden („Oma sagt: …“).
 
-## 3b. Bauplan für lange, spannende Storys (2:00–2:55 min)
+## 3a. Längen-Regel (Wunsch des Besitzers, 24.12.2026) – gilt für JEDES Video
+- **Kein Video länger als 1 Minute** (höchstens 59,5 s mit Schlusskarte). Das ersetzt alle älteren Angaben „2:00–2:55 min“.
+- Ist die Geschichte länger: in **mehrere Parts** teilen (3 oder 4 sind völlig in Ordnung). Jeder Part endet mitten in der Spannung
+  (Satz, nach dem man weiterschauen MUSS), dann kurze Karte „PART 2 COMING SOON…“. Ab Part 2 steht am Anfang kurz „PART 2“.
+- Jeder Part beginnt mit einem starken Bild und Satz; der große Schluss-Twist gehört in den letzten Part.
+- Fertige lange Filme werden mit dem Werkzeug an Satzgrenzen geteilt, nicht neu gerechnet. Neue Geschichten gleich in Parts zu je
+  höchstens 55 s Sprache schreiben. Vorteil: bis 1 min sind bei der Musik in YouTube mehr Lieder erlaubt.
+
+## 3b. Bauplan für lange, spannende Storys (auf mehrere Parts verteilt, siehe 3a)
 
 Gemessen an drei Videos, die der Besitzer selbst zu Ende geschaut hat (236 s ≈ 470 Wörter · 173 s ≈ 656 Wörter · 173 s ≈
 400 Wörter; 23.12.2026). Nur die Bauweise übernehmen – eigene Welt, eigene Figuren, eigene Worte.
