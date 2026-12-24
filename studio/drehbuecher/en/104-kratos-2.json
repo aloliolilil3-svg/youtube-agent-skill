@@ -1,0 +1,5438 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "I Broke the Only Thing I Ever Made",
+ "geschichte": "en/104-kratos-2",
+ "zufall": 1042,
+ "figuren": {
+  "kind": {
+   "name": "Kratos (kid)",
+   "alter": "kind",
+   "haut": "gebraeunt",
+   "haare": "strubbel",
+   "haarfarbe": "#4a2418",
+   "augenfarbe": "#157f74",
+   "oberteil": "#2f8f88",
+   "aermel": "keine",
+   "hose": "#5a3420",
+   "schuhe": "#7a4a2c",
+   "extra_farbe": "#2f8f88",
+   "extras": [
+    "tunika"
+   ]
+  },
+  "jung": {
+   "name": "Kratos (fighter)",
+   "alter": "teen",
+   "groesse": 1.05,
+   "haut": "gebraeunt",
+   "haare": "strubbel",
+   "haarfarbe": "#4a2418",
+   "augenfarbe": "#157f74",
+   "oberteil": "#2f8f88",
+   "aermel": "keine",
+   "hose": "#5a3420",
+   "schuhe": "#7a4a2c",
+   "extra_farbe": "#2f8f88",
+   "extras": [
+    "bronzeruestung"
+   ]
+  },
+  "mann": {
+   "name": "Kratos (guard)",
+   "alter": "erwachsen",
+   "groesse": 1.12,
+   "haut": "gebraeunt",
+   "haare": "strubbel",
+   "haarfarbe": "#4a2418",
+   "augenfarbe": "#157f74",
+   "oberteil": "#2f8f88",
+   "aermel": "keine",
+   "hose": "#5a3420",
+   "schuhe": "#7a4a2c",
+   "extra_farbe": "#2f8f88",
+   "extras": [
+    "bronzeruestung",
+    "umhang"
+   ]
+  },
+  "mann_l": {
+   "name": "Kratos (on the leash)",
+   "alter": "erwachsen",
+   "groesse": 1.12,
+   "haut": "gebraeunt",
+   "haare": "strubbel",
+   "haarfarbe": "#4a2418",
+   "augenfarbe": "#157f74",
+   "oberteil": "#2f8f88",
+   "aermel": "keine",
+   "hose": "#5a3420",
+   "schuhe": "#7a4a2c",
+   "extra_farbe": "#2f8f88",
+   "extras": [
+    "bronzeruestung",
+    "goldhalsband"
+   ]
+  },
+  "zeus": {
+   "name": "Zeus",
+   "koerper": "himmelsriese",
+   "faktor": 2.1,
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "wellen",
+   "haarfarbe": "#e8e6ee",
+   "augenfarbe": "#2f7fff",
+   "oberteil": "#f4f0ff",
+   "aermel": "keine",
+   "hose": "#e4def4",
+   "schuhe": "#c4813a",
+   "extras": [
+    "tunika",
+    "blitzbart",
+    "lorbeerkranz"
+   ],
+   "extra_farbe": "#f4f0ff"
+  },
+  "prom": {
+   "name": "Prometheus (the kind Titan)",
+   "koerper": "himmelsriese",
+   "faktor": 1.55,
+   "alter": "erwachsen",
+   "haut": "#c98d62",
+   "haare": "locken",
+   "haarfarbe": "#8a3a1c",
+   "augenfarbe": "#b3560f",
+   "oberteil": "#d0762e",
+   "aermel": "keine",
+   "hose": "#8a4a22",
+   "schuhe": "#6a3a22",
+   "extras": [
+    "tunika"
+   ],
+   "extra_farbe": "#d0762e"
+  },
+  "styx_r": {
+   "name": "Styx (as the river)",
+   "koerper": "himmelsriese",
+   "faktor": 2.4,
+   "alter": "erwachsen",
+   "haut": "#8fdcd2",
+   "haare": "lang",
+   "haarfarbe": "#1c6a78",
+   "augenfarbe": "#0f7f86",
+   "oberteil": "#128a90",
+   "aermel": "lang",
+   "hose": "#0f6f78",
+   "schuhe": "#0f6f78",
+   "extras": [
+    "robe"
+   ],
+   "extra_farbe": "#128a90"
+  },
+  "lehmkind": {
+   "name": "The girl made of mud",
+   "alter": "kind",
+   "groesse": 0.86,
+   "haut": "#a8683f",
+   "haare": "dutt",
+   "haarfarbe": "#6e3f24",
+   "augenfarbe": "#1d1410",
+   "oberteil": "#a8683f",
+   "aermel": "keine",
+   "hose": "#96592f",
+   "schuhe": "#96592f",
+   "extras": [
+    "tunika",
+    "langer_arm",
+    "lehmflecken"
+   ],
+   "extra_farbe": "#b0744a"
+  },
+  "hades": {
+   "name": "Hades (king of the dead)",
+   "koerper": "himmelsriese",
+   "faktor": 1.7,
+   "alter": "erwachsen",
+   "haut": "#b9b4cc",
+   "haare": "lang",
+   "haarfarbe": "#1c1724",
+   "augenfarbe": "#a050ff",
+   "oberteil": "#2a2238",
+   "aermel": "lang",
+   "hose": "#231c30",
+   "schuhe": "#1c1724",
+   "extras": [
+    "robe",
+    "totenkrone",
+    "langbart"
+   ],
+   "extra_farbe": "#352a48"
+  }
+ },
+ "szenen": [
+  {
+   "id": "start",
+   "von": 0,
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vk",
+     "typ": "vielkopf",
+     "pos": [
+      0,
+      -0.3,
+      -2.5
+     ],
+     "wut": 2
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "mann.hand_rechts",
+     "groesse": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "hau_drauf",
+     "von": 0.35,
+     "dauer": 0.7,
+     "beide": true,
+     "staerke": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": 0.75,
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0.8,
+     "dauer": 0.7,
+     "pos": [
+      0,
+      0.2,
+      1.4
+     ],
+     "farbe": "#3fffe0",
+     "radius": 6,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEVEL: THE UNDERWORLD",
+     "von": "S01~broke",
+     "bis": "S01~steal-0.15",
+     "bild_y": 0.11,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       0.9,
+       8.0
+      ],
+      "blick": [
+       0,
+       2.6,
+       -1.5
+      ],
+      "pos_ende": [
+       0.3,
+       1.1,
+       9.4
+      ],
+      "blick_ende": [
+       0,
+       2.8,
+       -1.5
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "klauen",
+   "von": "S01~steal-0.1",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "was": "umschauen",
+     "von": "S01~steal",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S01~girl",
+     "dauer": 0.65,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "anzahl": 5,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       6.0
+      ],
+      "blick": [
+       0,
+       0.85,
+       2.0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "grund",
+   "von": "S02-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "kopfschuetteln",
+     "von": "S02~reason-0.1",
+     "dauer": 1.0,
+     "ausdruck": "den_traenen_nah"
+    },
+    {
+     "wer": "mann",
+     "ausdruck": "traurig_traene",
+     "von": "S02~there-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHOSE FAULT? MINE.",
+     "von": "S02~reason",
+     "bis": "S03-0.15",
+     "bild_y": 0.12,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "befehl",
+   "von": "S03-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "zeus": {
+     "pos": [
+      0,
+      1.95,
+      -5.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "mann": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zeus",
+     "was": "zeigen",
+     "von": "S03~order-0.3",
+     "dauer": 1.2,
+     "ziel": "mann",
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "quest",
+     "text": "NEW ORDER",
+     "von": "S03~order-0.2",
+     "bis": "S04-0.15",
+     "text2": "FROM: THE BOSS OF THE GODS",
+     "bild_y": 0.12,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.5,
+       7.4
+      ],
+      "blick": [
+       0,
+       2.8,
+       -2
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "feuer",
+   "von": "S04-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fd",
+     "typ": "feuerdorf",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    },
+    {
+     "id": "lm",
+     "typ": "lehmmenschen",
+     "pos": [
+      0,
+      0,
+      4.0
+     ],
+     "anzahl": 16,
+     "breite": 2.6,
+     "tiefe": 1.0,
+     "leben": 1,
+     "jubel": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "FIRES",
+     "von": "S04~many-0.1",
+     "bis": 10.8,
+     "start": 1,
+     "ende": 100,
+     "vorzeichen": false,
+     "zaehlzeit": 0.7,
+     "bild_y": 0.12,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.9,
+       7.4
+      ],
+      "blick": [
+       0,
+       0.5,
+       2.5
+      ],
+      "pos_ende": [
+       0.3,
+       2.6,
+       9.6
+      ],
+      "blick_ende": [
+       0,
+       0.8,
+       -2
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "aus",
+   "von": "S05-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "zeus": {
+     "pos": [
+      0,
+      1.95,
+      -5.0
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zeus",
+     "was": "faust_heben",
+     "von": "S05-0.1",
+     "dauer": 0.9,
+     "ausdruck": "rasend"
+    },
+    {
+     "wer": "zeus",
+     "was": "anime_schlag",
+     "von": "S06~all-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PUT. THEM. OUT.",
+     "von": "S05-0.03",
+     "bis": "S06-0.1",
+     "bild_y": 0.11,
+     "breite": 0.76
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL OF THEM.",
+     "von": "S06-0.02",
+     "bis": "S07-0.15",
+     "bild_y": 0.11,
+     "breite": 0.7,
+     "farbe": "#ff7a5a"
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S06~all",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      9,
+      -10
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.4,
+       3.0
+      ],
+      "blick": [
+       0,
+       4.4,
+       -5
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S07-0.12",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "mann_l": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann_l",
+     "was": "kopfschuetteln",
+     "von": "S07~wanted",
+     "dauer": 0.9,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "NO? [Y/N]",
+     "von": "S07~no-0.25",
+     "bis": 16.59,
+     "bild_y": 0.12,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "luft",
+   "von": "S08~breathe-0.4",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "ewigkeit",
+   "figuren": {
+    "mann_l": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lei",
+     "typ": "felskette",
+     "pos": [
+      0.6,
+      3.4,
+      -4.1
+     ],
+     "zu": [
+      -0.6,
+      -1.72,
+      6.6
+     ],
+     "farbe": "#ffc23d",
+     "glut": 1.1,
+     "dicke": 1.5,
+     "durchhang": 0.6,
+     "schelle": false,
+     "oese": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann_l",
+     "was": "kopf_halten",
+     "von": "S08~breathe-0.35",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AIR: 0 %",
+     "von": "S08~breathe-0.35",
+     "bis": 17.61,
+     "bild_y": 0.12,
+     "breite": 0.56,
+     "farbe": "#ff6a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.6,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S09-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "traurig",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fd",
+     "typ": "feuerdorf",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "mann.hand_rechts",
+     "groesse": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "gehen_zu",
+     "von": "S09-0.1",
+     "dauer": 1.3,
+     "ziel": [
+      0,
+      0,
+      1.6
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.9,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlag",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fd",
+     "typ": "feuerdorf",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "mann.hand_rechts",
+     "groesse": 1.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "hau_drauf",
+     "von": "S10-0.08",
+     "dauer": 0.7,
+     "beide": true,
+     "staerke": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S10~hit",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~hit+0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ],
+     "farbe": "#cfe0ff",
+     "radius": 9,
+     "staerke": 0.55
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S10~hit+0.1",
+     "dauer": 1.1,
+     "pos": [
+      0,
+      0.3,
+      -1
+     ],
+     "anzahl": 140,
+     "farben": [
+      "#5a4a3a",
+      "#8a6a4a",
+      "#ff8a2a"
+     ],
+     "staerke": 2.0,
+     "blitz": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fd",
+     "von": "S10~hundred-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "FIRES",
+     "von": "S10~hundred-0.1",
+     "bis": 21.46,
+     "start": 100,
+     "ende": 1,
+     "vorzeichen": false,
+     "zaehlzeit": 0.7,
+     "bild_y": 0.12,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 53,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laufen",
+   "von": "S11-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "lehmmenschen",
+     "pos": [
+      -0.4,
+      0,
+      2.4
+     ],
+     "anzahl": 22,
+     "breite": 2.4,
+     "tiefe": 1.8,
+     "leben": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "lm",
+     "von": "S11-0.1",
+     "dauer": 1.2,
+     "nach": [
+      1.9,
+      0,
+      3.6
+     ],
+     "ausrichten": false,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S11~ran",
+     "dauer": 0.81,
+     "pos": [
+      -0.2,
+      0,
+      2.2
+     ],
+     "anzahl": 8,
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN!!!",
+     "von": "S11~ran-0.1",
+     "bis": 22.71,
+     "bild_y": 0.12,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       6.6
+      ],
+      "blick": [
+       0.2,
+       0.4,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eine",
+   "von": "S12-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    },
+    "mann": {
+     "pos": [
+      -0.85,
+      0,
+      4.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 172
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 PLAYER REMAINING",
+     "von": "S12~girl",
+     "bis": "S13-0.15",
+     "bild_y": 0.12,
+     "breite": 0.84
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       1.9,
+       9.8
+      ],
+      "blick": [
+       -0.1,
+       1.2,
+       2.0
+      ],
+      "pos_ende": [
+       0.8,
+       1.5,
+       8.6
+      ],
+      "blick_ende": [
+       0,
+       1.0,
+       1.6
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "arm",
+   "von": "S13-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "was": "winken",
+     "von": "S13~arms-0.1",
+     "dauer": 1.9,
+     "hand": "links",
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ARM A: 40 cm",
+     "von": "S13~arms-0.1",
+     "bis": "S13~longer-0.1",
+     "bild_y": 0.12,
+     "breite": 0.62
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ARM B: 71 cm",
+     "von": "S13~longer",
+     "bis": 27.36,
+     "bild_y": 0.12,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.0,
+       5.4
+      ],
+      "blick": [
+       0.05,
+       0.85,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fackel",
+   "von": "S14-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "sternfackel",
+     "an": "lehmkind.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "was": "faust_heben",
+     "von": "S14~held-0.1",
+     "dauer": 1.2,
+     "hand": "rechts",
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S14~torch",
+     "dauer": 0.66,
+     "pos": [
+      -0.3,
+      1.4,
+      2.5
+     ],
+     "anzahl": 30,
+     "radius": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.8,
+       5.6
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dad",
+   "von": "S15-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0.1,
+      0,
+      1.7
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 0
+    },
+    "mann": {
+     "pos": [
+      -0.65,
+      0,
+      3.3
+     ],
+     "ausdruck": "schock",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "sternfackel",
+     "an": "lehmkind.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "was": "hopsen",
+     "von": "S15~dad",
+     "dauer": 0.8,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOK, DAD.",
+     "von": "S15~look",
+     "bis": "S16-0.1",
+     "bild_y": 0.12,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.5,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.2
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stern",
+   "von": "S16-0.08",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "sternfackel",
+     "an": "lehmkind.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "was": "faust_heben",
+     "von": "S16~made-0.1",
+     "dauer": 1.0,
+     "hand": "rechts",
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I MADE A STAR ★",
+     "von": "S16-0.02",
+     "bis": "S17-0.15",
+     "bild_y": 0.12,
+     "breite": 0.76,
+     "farbe": "#ffd23f"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S16~star",
+     "dauer": 0.85,
+     "pos": [
+      -0.3,
+      1.5,
+      2.1
+     ],
+     "anzahl": 40,
+     "radius": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       0.8,
+       4.9
+      ],
+      "blick": [
+       0,
+       1.0,
+       2.0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regen",
+   "von": "S17-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "matsch": true,
+    "brocken": 4
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "kind": {
+     "pos": [
+      -0.7,
+      0,
+      2.6
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 50,
+     "haltung": "sitzen"
+    },
+    "prom": {
+     "pos": [
+      1.2,
+      0,
+      1.0
+     ],
+     "ausdruck": "guetig",
+     "richtung": -35,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "le",
+     "typ": "lehmmenschen",
+     "pos": [
+      0.05,
+      0,
+      3.1
+     ],
+     "anzahl": 1,
+     "krumm": true,
+     "leben": 0,
+     "groesse": 0.75
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "was": "klatschen",
+     "von": "S18~mud",
+     "dauer": 0.8,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S17-0.1",
+     "dauer": 3.11,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "platsch",
+     "von": "S18~mud",
+     "dauer": 0.67,
+     "pos": [
+      0,
+      0.05,
+      3.1
+     ],
+     "anzahl": 12,
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "◄◄ PART 1",
+     "von": "S17-0.02",
+     "bis": "S18-0.1",
+     "bild_y": 0.12,
+     "breite": 0.52
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0.1,
+       1.3,
+       2.0
+      ],
+      "pos_ende": [
+       -0.1,
+       1.0,
+       6.4
+      ],
+      "blick_ende": [
+       0.1,
+       0.95,
+       2.2
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "versuch",
+   "von": "S19-0.12",
+   "ort": {
+    "name": "titanenfeld",
+    "matsch": true,
+    "brocken": 4
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "kind": {
+     "pos": [
+      -0.75,
+      0,
+      2.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 30,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "le",
+     "typ": "lehmmenschen",
+     "pos": [
+      0.15,
+      0,
+      2.9
+     ],
+     "anzahl": 1,
+     "krumm": true,
+     "leben": 0,
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind",
+     "ausdruck": "peinlich",
+     "von": "S20~long"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "le",
+     "von": "S20~arm-0.2",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "MADE BY: KRATOS (AGE 6)",
+     "von": "S19~first-0.1",
+     "bis": "S20-0.1",
+     "text2": "FIRST TRY",
+     "bild_y": 0.12,
+     "breite": 0.86
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE ARM: TOO LONG",
+     "von": "S20~arm",
+     "bis": "S21-0.15",
+     "bild_y": 0.12,
+     "breite": 0.78
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.9,
+       5.2
+      ],
+      "blick": [
+       0,
+       0.75,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haende",
+   "von": "S21-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "offene_haende",
+     "von": "S21~hands-0.4",
+     "dauer": 1.2,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "MATCH: 100 %",
+     "von": "S21~made",
+     "bis": 41.72,
+     "bild_y": 0.12,
+     "breite": 0.66
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.75,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       2.4
+      ],
+      "fov": 41,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faellt",
+   "von": "S22-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "sternfackel",
+     "an": "lehmkind.hand_rechts"
+    },
+    {
+     "id": "hf",
+     "typ": "berghammer",
+     "pos": [
+      0.1,
+      4.2,
+      0.7
+     ],
+     "groesse": 1.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "ausdruck": "schock",
+     "von": "S22~falling-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "hf",
+     "von": "S22~but-0.05",
+     "dauer": 1.5,
+     "nach": [
+      0.1,
+      0.95,
+      0.7
+     ],
+     "ausrichten": false,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "tempo_linien",
+     "von": "S22~hammer",
+     "dauer": 0.9,
+     "an": "lehmkind",
+     "anzahl": 30
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fa",
+     "von": "S22.ende-0.05",
+     "dauer": 0.1,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.7,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       1.7
+      ],
+      "pos_ende": [
+       0.15,
+       0.6,
+       5.6
+      ],
+      "blick_ende": [
+       0,
+       1.5,
+       1.7
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {},
+   "notiz": "Nur die erloschene Fackel und ein Häufchen Lehm – mehr zeigen wir nicht.",
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "sternfackel",
+     "pos": [
+      0.1,
+      0.1,
+      2.5
+     ],
+     "offen": 1,
+     "helligkeit": 0
+    },
+    {
+     "id": "st",
+     "typ": "klotzberg",
+     "pos": [
+      0.0,
+      -0.05,
+      2.2
+     ],
+     "hoehe": 0.5,
+     "radius": 0.6,
+     "groesse": 0.6,
+     "schnee": "#b87a50",
+     "stein": "#a8683f"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "fb",
+     "von": "S23-0.1",
+     "dauer": 0.6,
+     "nach": [
+      0.3,
+      0.1,
+      2.7
+     ],
+     "ausrichten": false,
+     "kreiseln": 0.2
+    },
+    {
+     "typ": "leuchten",
+     "von": "S23-0.05",
+     "dauer": 2.4,
+     "pos": [
+      0.2,
+      1.3,
+      3.3
+     ],
+     "farbe": "#ffc79a",
+     "staerke": 0.9
+    },
+    {
+     "typ": "rauch",
+     "von": "S23+0.1",
+     "dauer": 1.6,
+     "pos": [
+      0.3,
+      0.4,
+      2.6
+     ],
+     "anzahl": 5,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.6
+      ],
+      "blick": [
+       0.05,
+       0.3,
+       2.3
+      ],
+      "pos_ende": [
+       0.05,
+       1.1,
+       5.2
+      ],
+      "blick_ende": [
+       0.05,
+       0.25,
+       2.3
+      ],
+      "fov": 34
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S24-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "weinen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ts",
+     "typ": "titanschatten",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "groesse": 0.75,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "knien",
+     "von": "S24-0.1",
+     "dauer": 2.6,
+     "ausdruck": "weinen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ts",
+     "von": "S24~opened-0.15",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "manga",
+     "von": "S24~eyes",
+     "dauer": 0.18,
+     "wechsel": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.1,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       1.6
+      ],
+      "pos_ende": [
+       0.3,
+       0.7,
+       9.0
+      ],
+      "blick_ende": [
+       0,
+       3.4,
+       0.4
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S25-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.3,
+      0,
+      2.8
+     ],
+     "ausdruck": "angst",
+     "richtung": 170
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ts",
+     "typ": "titanschatten",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "groesse": 0.85,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "zurueckrutschen",
+     "von": "S25-0.05",
+     "dauer": 0.7,
+     "ziel": [
+      -0.3,
+      0,
+      3.5
+     ],
+     "arme": "block"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I KNOW THE WAY DOWN.",
+     "von": "S25~know-0.1",
+     "bis": "S26-0.15",
+     "bild_y": 0.11,
+     "breite": 0.88,
+     "farbe": "#ff6a4a"
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S25~down-0.1",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0.03,
+      1.6
+     ],
+     "radius": 2.4,
+     "farbe": "#3fffe0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.0,
+       8.6
+      ],
+      "blick": [
+       0,
+       3.4,
+       0.4
+      ],
+      "fov": 56,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "see",
+   "von": "S26-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.85,
+      0,
+      3.2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 165
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "gebeugt",
+     "von": "S26~bottom-0.2",
+     "dauer": 1.0,
+     "tiefe": 0.6,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DEPTH: YES",
+     "von": "S26~bottom-0.1",
+     "bis": "S27-0.1",
+     "bild_y": 0.12,
+     "breite": 0.56
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BACK DOOR →",
+     "von": "S27~back-0.1",
+     "bis": 55.81,
+     "bild_y": 0.12,
+     "breite": 0.62
+    },
+    {
+     "typ": "platsch",
+     "von": "S27~dead-0.1",
+     "dauer": 0.66,
+     "pos": [
+      0,
+      -0.1,
+      -1.6
+     ],
+     "anzahl": 26,
+     "staerke": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.6,
+       8.4
+      ],
+      "blick": [
+       -0.4,
+       0.6,
+       0
+      ],
+      "pos_ende": [
+       0.3,
+       1.8,
+       8.0
+      ],
+      "blick_ende": [
+       0,
+       0.9,
+       -2
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlange",
+   "von": "S28-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vk",
+     "typ": "vielkopf",
+     "pos": [
+      0,
+      -6.5,
+      -2.5
+     ],
+     "wut": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "zurueckrutschen",
+     "von": "S28~nine-0.1",
+     "dauer": 0.8,
+     "ziel": [
+      0,
+      0,
+      4.2
+     ],
+     "arme": "block"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "vk",
+     "von": "S28~snake-0.25",
+     "dauer": 0.8,
+     "nach": [
+      0,
+      -0.3,
+      -2.5
+     ],
+     "ausrichten": false,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "platsch",
+     "von": "S28~snake-0.1",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "anzahl": 40,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "HEADS",
+     "von": "S28~nine-0.1",
+     "bis": "S29-0.12",
+     "start": 1,
+     "ende": 9,
+     "vorzeichen": false,
+     "zaehlzeit": 0.5,
+     "bild_y": 0.1,
+     "breite": 0.52
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       -1.5
+      ],
+      "pos_ende": [
+       0.3,
+       0.9,
+       9.6
+      ],
+      "blick_ende": [
+       0,
+       2.8,
+       -1.5
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopf1",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.4,
+      0,
+      2.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 175
+    }
+   },
+   "requisiten": [
+    {
+     "id": "v8",
+     "typ": "vielkopf",
+     "pos": [
+      0,
+      -0.3,
+      -2.5
+     ],
+     "koepfe": 9,
+     "wut": 1.4,
+     "bis": "S29~one"
+    },
+    {
+     "id": "v7",
+     "typ": "vielkopf",
+     "pos": [
+      0,
+      -0.3,
+      -2.5
+     ],
+     "koepfe": 8,
+     "wut": 1.4,
+     "von": "S29~one"
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "mann.hand_rechts",
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "anime_schlag",
+     "von": "S29~knocked-0.05",
+     "dauer": 0.7,
+     "hand": "rechts",
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S29~one-0.05",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "puff",
+     "von": "S29~one",
+     "dauer": 0.5,
+     "pos": [
+      1.2,
+      3.6,
+      -1.4
+     ],
+     "anzahl": 9,
+     "staerke": 0.9
+    },
+    {
+     "typ": "sterne",
+     "von": "S29~one",
+     "dauer": 0.8,
+     "pos": [
+      1.2,
+      3.6,
+      -1.2
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEADS: 8",
+     "von": "S29~one",
+     "bis": 60.0,
+     "bild_y": 0.1,
+     "breite": 0.52
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       -1.2
+      ],
+      "fov": 55,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.4,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 175
+    }
+   },
+   "requisiten": [
+    {
+     "id": "v0",
+     "typ": "vielkopf",
+     "pos": [
+      0,
+      -0.3,
+      -2.5
+     ],
+     "koepfe": 10,
+     "neu": 2,
+     "wut": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "kopf_kratzen",
+     "von": "S30~grew",
+     "dauer": 0.9,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S30-0.05",
+     "dauer": 0.4,
+     "pos": [
+      1.6,
+      3.4,
+      -1.6
+     ],
+     "anzahl": 6,
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEADS: 10",
+     "von": "S30-0.02",
+     "bis": 61.54,
+     "bild_y": 0.1,
+     "breite": 0.56,
+     "farbe": "#9fe08a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       2.8,
+       -1.4
+      ],
+      "fov": 53,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopf2",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "v0",
+     "typ": "vielkopf",
+     "pos": [
+      0,
+      -0.3,
+      -2.5
+     ],
+     "koepfe": 10,
+     "wut": 1.6,
+     "bis": "S31~two"
+    },
+    {
+     "id": "v1",
+     "typ": "vielkopf",
+     "pos": [
+      0,
+      -0.3,
+      -2.5
+     ],
+     "koepfe": 8,
+     "wut": 1.6,
+     "von": "S31~two"
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "mann.hand_rechts",
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "anime_drehschlag",
+     "von": "S31-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S31~two-0.05",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "puff",
+     "von": "S31~two",
+     "dauer": 0.5,
+     "pos": [
+      -1.4,
+      3.6,
+      -1.4
+     ],
+     "anzahl": 8,
+     "staerke": 0.9
+    },
+    {
+     "typ": "puff",
+     "von": "S31~two+0.08",
+     "dauer": 0.5,
+     "pos": [
+      1.4,
+      3.8,
+      -1.4
+     ],
+     "anzahl": 8,
+     "staerke": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       2.7,
+       -1.2
+      ],
+      "fov": 55,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vier",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      4.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "v3",
+     "typ": "vielkopf",
+     "pos": [
+      0,
+      -0.3,
+      -2.5
+     ],
+     "koepfe": 12,
+     "neu": 4,
+     "wut": 1.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEADS: 12",
+     "von": "S32-0.02",
+     "bis": 64.49,
+     "bild_y": 0.1,
+     "breite": 0.56,
+     "farbe": "#9fe08a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       10.0
+      ],
+      "blick": [
+       0,
+       3.0,
+       -1.5
+      ],
+      "fov": 56,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mathe",
+   "von": "S33-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "mann.hand_rechts",
+     "groesse": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "faust_heben",
+     "von": "S33~strong-0.1",
+     "dauer": 0.8,
+     "hand": "links",
+     "ausdruck": "stolz"
+    },
+    {
+     "wer": "mann",
+     "was": "schulterzucken",
+     "von": "S34~not-0.1",
+     "dauer": 1.1,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STRENGTH: 9999",
+     "von": "S33~strong-0.1",
+     "bis": "S34-0.08",
+     "bild_y": 0.12,
+     "breite": 0.72
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MATH: 2",
+     "von": "S34~not",
+     "bis": 67.26,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ff7a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.7,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S35-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.3,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "v3",
+     "typ": "vielkopf",
+     "pos": [
+      0,
+      -0.3,
+      -3.2
+     ],
+     "koepfe": 12,
+     "wut": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "denken",
+     "von": "S35~stopped-0.2",
+     "dauer": 0.9,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IDEA +1",
+     "von": "S35~hitting-0.1",
+     "bis": 68.76,
+     "bild_y": 0.1,
+     "breite": 0.5,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       7.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knoten",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -1.05,
+      0,
+      2.4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "v3",
+     "typ": "vielkopf",
+     "pos": [
+      0.25,
+      -0.3,
+      -2.5
+     ],
+     "koepfe": 12,
+     "offen": 0,
+     "wut": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "klatschen",
+     "von": "S36~made",
+     "dauer": 0.7,
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "mann",
+     "was": "anime_siegerpose",
+     "von": "S36.ende+0.1",
+     "dauer": 0.9,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "v3",
+     "von": "S36-0.08",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "tempo_linien",
+     "von": "S36-0.05",
+     "dauer": 0.7,
+     "an": "mann",
+     "anzahl": 40
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "FREE GIFT WRAP",
+     "von": "S36~knot-0.05",
+     "bis": 70.4,
+     "text2": "SNAKE: DONE",
+     "bild_y": 0.1,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       -1.4
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hund",
+   "von": "S37-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.9,
+      0,
+      3.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "dreikopfhund",
+     "pos": [
+      0.2,
+      0,
+      -1.2
+     ]
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "mann.hand_rechts",
+     "groesse": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "zurueckrutschen",
+     "von": "S37~dog-0.1",
+     "dauer": 0.7,
+     "ziel": [
+      -0.9,
+      0,
+      4.0
+     ],
+     "arme": "block"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEXT: DOG",
+     "von": "S37-0.05",
+     "bis": 72.0,
+     "bild_y": 0.1,
+     "breite": 0.56
+    },
+    {
+     "typ": "manga",
+     "von": "S37~dog",
+     "dauer": 0.18,
+     "wechsel": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.9,
+       8.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       -0.4
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hunger",
+   "von": "S38-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "dreikopfhund",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUNGRY x3",
+     "von": "S38~three",
+     "bis": 74.64,
+     "bild_y": 0.1,
+     "breite": 0.56,
+     "farbe": "#ff7a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       2.2,
+       4.8
+      ],
+      "blick": [
+       0.5,
+       2.6,
+       -0.6
+      ],
+      "pos_ende": [
+       -0.7,
+       2.3,
+       4.6
+      ],
+      "blick_ende": [
+       -0.4,
+       2.6,
+       -0.6
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "heben",
+   "von": "S39-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.85,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "dreikopfhund",
+     "pos": [
+      0.45,
+      0,
+      -1.4
+     ]
+    },
+    {
+     "id": "ham",
+     "typ": "berghammer",
+     "an": "mann.hand_rechts",
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "anime_ausholen",
+     "von": "S39~lifted-0.2",
+     "dauer": 1.4,
+     "hand": "rechts",
+     "ausdruck": "schreien"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wedelt",
+   "von": "S40-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "dreikopfhund",
+     "pos": [
+      0.35,
+      0,
+      -1.2
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "kopf_kratzen",
+     "von": "S40~wagged",
+     "dauer": 0.9,
+     "hand": "links",
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "hu",
+     "von": "S40~wagged-0.25",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "herzen",
+     "von": "S40~tail-0.1",
+     "dauer": 0.76,
+     "pos": [
+      0.3,
+      3.4,
+      0
+     ],
+     "anzahl": 8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD BOY x3",
+     "von": "S40~tail-0.1",
+     "bis": 77.77,
+     "bild_y": 0.1,
+     "breite": 0.64,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.6,
+       8.2
+      ],
+      "blick": [
+       0.1,
+       1.9,
+       -0.2
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hol",
+   "von": "S41-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.8,
+      0,
+      2.8
+     ],
+     "ausdruck": "lachen",
+     "richtung": 60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "dreikopfhund",
+     "pos": [
+      0.45,
+      0,
+      -1.0
+     ],
+     "offen": 1
+    },
+    {
+     "id": "hw",
+     "typ": "berghammer",
+     "pos": [
+      -0.3,
+      1.8,
+      2.9
+     ],
+     "groesse": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "hau_drauf",
+     "von": "S41~threw-0.15",
+     "dauer": 0.6,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "mann",
+     "was": "jubeln",
+     "von": "S41~fetch",
+     "dauer": 0.9,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "hw",
+     "von": "S41~threw",
+     "dauer": 1.1,
+     "nach": [
+      3.4,
+      3.0,
+      -7
+     ],
+     "ausrichten": false,
+     "bogen": 1.6,
+     "kreiseln": 3,
+     "verlauf": "linear"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "hu",
+     "von": "S41~yelled-0.1",
+     "dauer": 1.2,
+     "nach": [
+      2.6,
+      0,
+      -5.5
+     ],
+     "ausrichten": false,
+     "huepfer": 3,
+     "huepfhoehe": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FETCH!",
+     "von": "S41~fetch-0.1",
+     "bis": 80.19,
+     "bild_y": 0.1,
+     "breite": 0.52
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.5,
+       8.4
+      ],
+      "blick": [
+       0.3,
+       1.8,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "fahrt_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hades",
+   "von": "S42-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "hades": {
+     "pos": [
+      0,
+      1.35,
+      -2.6
+     ],
+     "ausdruck": "fies",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "mann": {
+     "pos": [
+      0.35,
+      0,
+      3.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tt",
+     "typ": "totenthron",
+     "pos": [
+      0,
+      0,
+      -3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hades",
+     "was": "anschauen",
+     "von": "S42~hades-0.2",
+     "dauer": 1.5,
+     "ziel": "mann"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "quest",
+     "text": "FINAL BOSS: HADES",
+     "von": "S42~hades-0.15",
+     "bis": 83.66,
+     "text2": "KING OF THE DEAD",
+     "bild_y": 0.1,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       -1
+      ],
+      "pos_ende": [
+       0.3,
+       1.3,
+       8.6
+      ],
+      "blick_ende": [
+       0,
+       2.7,
+       -2
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "lacht",
+   "von": "S43-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "hades": {
+     "pos": [
+      0,
+      1.35,
+      -2.6
+     ],
+     "ausdruck": "fies",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tt",
+     "typ": "totenthron",
+     "pos": [
+      0,
+      0,
+      -3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hades",
+     "was": "kopfschuetteln",
+     "von": "S44~nobody",
+     "dauer": 1.0,
+     "ausdruck": "fies"
+    },
+    {
+     "wer": "hades",
+     "ausdruck": "lachen",
+     "von": "S43-0.08"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HA. HA. HA.",
+     "von": "S43-0.05",
+     "bis": "S44-0.1",
+     "bild_y": 0.1,
+     "breite": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "EXIT: NOT FOUND",
+     "von": "S44~leaves-0.1",
+     "bis": 86.45,
+     "bild_y": 0.1,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.0,
+       2.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       -2.6
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mama",
+   "von": "S45-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "styx_r": {
+     "pos": [
+      0.3,
+      -6.2,
+      -2.6
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    },
+    "mann": {
+     "pos": [
+      -0.45,
+      0,
+      2.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "styx_r",
+     "was": "schweben_zu",
+     "von": "S45~black-0.1",
+     "dauer": 1.1,
+     "ziel": [
+      0.3,
+      -0.9,
+      -2.6
+     ],
+     "tempo": 9
+    },
+    {
+     "wer": "mann",
+     "was": "arme_verschraenken",
+     "von": "S45~stood",
+     "dauer": 1.2,
+     "ausdruck": "grinsen"
+    },
+    {
+     "wer": "styx_r",
+     "ausdruck": "wuetend",
+     "von": "S45~up+0.2"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S45~river-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0.3,
+      0,
+      -1.8
+     ],
+     "anzahl": 36,
+     "staerke": 1.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "pos_ende": [
+       0.3,
+       1.2,
+       8.6
+      ],
+      "blick_ende": [
+       0,
+       2.4,
+       -1
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "kennst",
+   "von": "S46-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "styx_r": {
+     "pos": [
+      0.45,
+      -0.9,
+      -1.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    },
+    "mann": {
+     "pos": [
+      -0.5,
+      0,
+      3.0
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "zeigen",
+     "von": "S46~met-0.1",
+     "dauer": 1.2,
+     "ziel": "styx_r",
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOM JOINED THE GAME",
+     "von": "S46~mom-0.2",
+     "bis": 91.03,
+     "bild_y": 0.1,
+     "breite": 0.86,
+     "farbe": "#7ff0e0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       8.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S47-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "hades": {
+     "pos": [
+      0,
+      1.35,
+      -2.6
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tt",
+     "typ": "totenthron",
+     "pos": [
+      0,
+      0,
+      -3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hades",
+     "ausdruck": "schock",
+     "von": "S47~stopped"
+    },
+    {
+     "wer": "hades",
+     "ausdruck": "peinlich",
+     "von": "S48-0.05"
+    },
+    {
+     "wer": "hades",
+     "was": "nicken",
+     "von": "S48~fine-0.1",
+     "dauer": 0.6,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OK, FINE.",
+     "von": "S48~fine-0.1",
+     "bis": 93.54,
+     "bild_y": 0.1,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       3.0,
+       2.2
+      ],
+      "blick": [
+       0,
+       3.3,
+       -2.6
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "von": "S49-0.12",
+   "ort": {
+    "name": "totenfluss"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.35,
+      0,
+      3.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "lehmkind": {
+     "pos": [
+      0.35,
+      0,
+      1.4
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "was": "winken",
+     "von": "S49~girl-0.1",
+     "dauer": 1.3,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "mann",
+     "ausdruck": "den_traenen_nah",
+     "von": "S49~behind"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "RULE: DO NOT LOOK BACK",
+     "von": "S49~behind-0.1",
+     "bis": "S50~once-0.1",
+     "bild_y": 0.1,
+     "breite": 0.9
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "LOOK BACK = GAME OVER",
+     "von": "S50~once",
+     "bis": "S51-0.15",
+     "bild_y": 0.1,
+     "breite": 0.88,
+     "balkenfarbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S50~once-0.06",
+     "kamera": {
+      "pos": [
+       -0.45,
+       1.75,
+       6.6
+      ],
+      "blick": [
+       -0.35,
+       1.75,
+       3.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gang",
+   "von": "S51-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.2,
+      0,
+      0.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "lehmkind": {
+     "pos": [
+      0.25,
+      0,
+      -1.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fg",
+     "typ": "felsgang",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "gehen_zu",
+     "von": "S51-0.1",
+     "dauer": 3.0,
+     "ziel": [
+      -0.2,
+      0,
+      3.2
+     ]
+    },
+    {
+     "wer": "lehmkind",
+     "was": "gehen_zu",
+     "von": "S51-0.1",
+     "dauer": 3.0,
+     "ziel": [
+      0.25,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "HOURS WALKED",
+     "von": "S52-0.05",
+     "bis": 102.37,
+     "start": 1,
+     "ende": 10,
+     "vorzeichen": false,
+     "zaehlzeit": 1.1,
+     "bild_y": 0.1,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.5
+      ],
+      "pos_ende": [
+       0.3,
+       1.4,
+       8.4
+      ],
+      "blick_ende": [
+       0,
+       1.4,
+       2.2
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuesse",
+   "von": "S54-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0.15,
+      0,
+      0.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fg",
+     "typ": "felsgang",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "was": "gehen_zu",
+     "von": "S54-0.1",
+     "dauer": 2.0,
+     "ziel": [
+      0.05,
+      0,
+      1.9
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAP TAP TAP",
+     "von": "S54~two-0.1",
+     "bis": 104.21,
+     "bild_y": 0.1,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.35,
+       4.8
+      ],
+      "blick": [
+       0.05,
+       0.45,
+       1.2
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "luege",
+   "von": "S55-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.3,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fg",
+     "typ": "felsgang",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "kristall": "#ff5a3a",
+     "glut": 0.7
+    },
+    {
+     "id": "ts",
+     "typ": "titanschatten",
+     "pos": [
+      0.3,
+      0,
+      0.4
+     ],
+     "groesse": 0.45,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "kopf_halten",
+     "von": "S55~tricked-0.1",
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE TRICKED YOU.",
+     "von": "S55~tricked-0.15",
+     "bis": "S56-0.08",
+     "bild_y": 0.1,
+     "breite": 0.74,
+     "farbe": "#ff6a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOBODY IS THERE.",
+     "von": "S56-0.02",
+     "bis": "S57-0.08",
+     "bild_y": 0.1,
+     "breite": 0.78,
+     "farbe": "#ff6a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST LOOK.",
+     "von": "S57-0.02",
+     "bis": "S58-0.15",
+     "bild_y": 0.1,
+     "breite": 0.6,
+     "farbe": "#ff3a1a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.8
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S57-0.08",
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.8,
+       5.6
+      ],
+      "blick": [
+       -0.25,
+       1.95,
+       3.0
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "berg",
+   "von": "S58-0.12",
+   "ort": {
+    "name": "titanenfeld"
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "klotzberg",
+     "pos": [
+      0,
+      2.1,
+      2.2
+     ],
+     "hoehe": 4.4,
+     "radius": 2.6,
+     "stein": "#6a5560"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "stemmen",
+     "von": "S58-0.1",
+     "dauer": 1.7,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOUNTAIN: EASY",
+     "von": "S58~mountain-0.1",
+     "bis": 110.98,
+     "bild_y": 0.1,
+     "breite": 0.74
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.7,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       2.2
+      ],
+      "pos_ende": [
+       0.4,
+       0.7,
+       8.8
+      ],
+      "blick_ende": [
+       0,
+       2.7,
+       2.2
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwer",
+   "von": "S59-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "weinen",
+     "richtung": 0
+    },
+    "lehmkind": {
+     "pos": [
+      0.45,
+      0,
+      0.4
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fg",
+     "typ": "felsgang",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "gegenstemmen",
+     "von": "S59-0.1",
+     "dauer": 3.0,
+     "ausdruck": "weinen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT LOOKING: 9999 TONS",
+     "von": "S59~heaviest-0.1",
+     "bis": "S60-0.15",
+     "bild_y": 0.1,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       6.6
+      ],
+      "blick": [
+       0.05,
+       1.6,
+       2.2
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht",
+   "von": "S60-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.2,
+      0,
+      -3.4
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    },
+    "lehmkind": {
+     "pos": [
+      0.35,
+      0,
+      -0.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fg",
+     "typ": "felsgang",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausgang": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "gehen_zu",
+     "von": "S60-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      -0.2,
+      0,
+      -4.4
+     ]
+    },
+    {
+     "wer": "lehmkind",
+     "was": "gehen_zu",
+     "von": "S60-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      0.35,
+      0,
+      -1.4
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       4.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       -4
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stehen",
+   "von": "S61-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.1,
+      0,
+      2.8
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fg",
+     "typ": "felsgang",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "glut": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "zittern",
+     "von": "S61~stopped",
+     "dauer": 1.5,
+     "staerke": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOOTSTEPS: 0",
+     "von": "S61~stopped-0.05",
+     "bis": 118.21,
+     "bild_y": 0.1,
+     "breite": 0.68
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.75,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.8
+      ],
+      "pos_ende": [
+       -0.15,
+       1.85,
+       5.2
+      ],
+      "blick_ende": [
+       0,
+       1.8,
+       2.8
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S62-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "weinen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fg",
+     "typ": "felsgang",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "glut": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "kopfschuetteln",
+     "von": "S62~not-0.1",
+     "dauer": 1.2,
+     "ausdruck": "weinen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.8,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.85,
+       2.8
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S63-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.25,
+      0,
+      -0.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fg",
+     "typ": "felsgang",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausgang": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "arme_ausbreiten",
+     "von": "S63~opened-0.1",
+     "dauer": 5.2,
+     "weite": 0.45
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…",
+     "von": "S64~waited",
+     "bis": 126.21,
+     "bild_y": 0.1,
+     "breite": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.2,
+       3.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       -0.8
+      ],
+      "pos_ende": [
+       0.3,
+       1.1,
+       2.6
+      ],
+      "blick_ende": [
+       0.1,
+       1.15,
+       -0.8
+      ],
+      "fov": 42
+     }
+    },
+    {
+     "von": "S64~waited-0.05",
+     "kamera": {
+      "pos": [
+       1.7,
+       1.5,
+       2.6
+      ],
+      "blick": [
+       0.4,
+       1.0,
+       -0.8
+      ],
+      "pos_ende": [
+       1.4,
+       1.3,
+       2.0
+      ],
+      "blick_ende": [
+       0.45,
+       1.0,
+       -0.8
+      ],
+      "fov": 36
+     }
+    }
+   ]
+  },
+  {
+   "id": "finger",
+   "von": "S65-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "stygisch",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.4,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    },
+    "lehmkind": {
+     "pos": [
+      0.75,
+      0,
+      0.6
+     ],
+     "ausdruck": "schuechtern",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fg",
+     "typ": "felsgang",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausgang": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "arme_ausbreiten",
+     "von": "S65-0.12",
+     "dauer": 3.6,
+     "weite": 0.45
+    },
+    {
+     "wer": "lehmkind",
+     "was": "gehen_zu",
+     "von": "S65-0.05",
+     "dauer": 0.9,
+     "ziel": [
+      0.5,
+      0,
+      -0.5
+     ]
+    },
+    {
+     "wer": "lehmkind",
+     "was": "zugreifen",
+     "von": "S66~then-0.05",
+     "dauer": 2.0,
+     "hoehe": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S66~hand-0.1",
+     "dauer": 0.73,
+     "pos": [
+      0.25,
+      0.95,
+      -0.7
+     ],
+     "anzahl": 70,
+     "radius": 0.8
+    },
+    {
+     "typ": "herzen",
+     "von": "S66~hand",
+     "dauer": 0.63,
+     "pos": [
+      0.2,
+      1.7,
+      -0.6
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.1,
+       3.6
+      ],
+      "blick": [
+       0.15,
+       1.0,
+       -0.6
+      ],
+      "pos_ende": [
+       0.3,
+       1.1,
+       3.0
+      ],
+      "blick_ende": [
+       0.15,
+       1.05,
+       -0.7
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "sonne",
+   "von": "S67-0.12",
+   "ort": {
+    "name": "park"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.55,
+      0,
+      1.2
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    },
+    "lehmkind": {
+     "pos": [
+      0.45,
+      0,
+      1.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "gehen_zu",
+     "von": "S67-0.1",
+     "dauer": 1.4,
+     "ziel": [
+      -0.55,
+      0,
+      2.2
+     ]
+    },
+    {
+     "wer": "lehmkind",
+     "was": "gehen_zu",
+     "von": "S67-0.1",
+     "dauer": 1.4,
+     "ziel": [
+      0.45,
+      0,
+      2.4
+     ]
+    },
+    {
+     "wer": "mann",
+     "was": "anschauen",
+     "von": "S67~finally-0.1",
+     "dauer": 1.0,
+     "ziel": "lehmkind"
+    },
+    {
+     "wer": "mann",
+     "ausdruck": "weinen",
+     "von": "S67~looked"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "arm2",
+   "von": "S68-0.12",
+   "ort": {
+    "name": "park"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "was": "winken",
+     "von": "S68~arm-0.1",
+     "dauer": 2.0,
+     "hand": "links",
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE ARM: PERFECT",
+     "von": "S68~arm",
+     "bis": "S69-0.1",
+     "bild_y": 0.11,
+     "breite": 0.76
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI, DAD.",
+     "von": "S69~hi-0.05",
+     "bis": 135.45,
+     "bild_y": 0.11,
+     "breite": 0.52,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.0,
+       5.2
+      ],
+      "blick": [
+       0.05,
+       0.85,
+       2.4
+      ],
+      "fov": 41,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tag",
+   "von": "S70-0.12",
+   "ort": {
+    "name": "park"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.35,
+      0,
+      2.0
+     ],
+     "ausdruck": "lachen",
+     "richtung": 20
+    },
+    "lehmkind": {
+     "pos": [
+      0.45,
+      0,
+      2.3
+     ],
+     "ausdruck": "jubel",
+     "richtung": -25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "jubeln",
+     "von": "S70~best-0.1",
+     "dauer": 1.2,
+     "ausdruck": "traenen_lachen"
+    },
+    {
+     "wer": "lehmkind",
+     "was": "hopsen",
+     "von": "S70-0.05",
+     "dauer": 1.6,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S70~best",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      3,
+      2
+     ],
+     "anzahl": 60
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "BEST DAY EVER",
+     "von": "S70~best-0.1",
+     "bis": "S71-0.15",
+     "bild_y": 0.11,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.1
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boden",
+   "von": "S71-0.12",
+   "ort": {
+    "name": "park"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "gebeugt",
+     "von": "S71~ground-0.3",
+     "dauer": 1.6,
+     "tiefe": 0.5,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "mann",
+     "ausdruck": "schock",
+     "von": "S72~shadow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "SHADOW: NOT FOUND",
+     "von": "S72~shadow-0.1",
+     "bis": "S73-0.15",
+     "bild_y": 0.11,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.0
+      ],
+      "pos_ende": [
+       0.4,
+       3.0,
+       6.2
+      ],
+      "blick_ende": [
+       0,
+       1.0,
+       2.0
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "tor",
+   "von": "S73-0.12",
+   "ort": {
+    "name": "titanenfeld"
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "jung": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "titanentor",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "beulen": 2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "gehen_zu",
+     "von": "S73-0.1",
+     "dauer": 1.9,
+     "ziel": [
+      0,
+      0,
+      -0.4
+     ]
+    },
+    {
+     "wer": "jung",
+     "was": "erschrecken",
+     "von": "S74~knocked",
+     "dauer": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "◄◄ PART 1",
+     "von": "S73-0.02",
+     "bis": "S74-0.1",
+     "bild_y": 0.1,
+     "breite": 0.52
+    },
+    {
+     "typ": "manga",
+     "von": "S74~knocked",
+     "dauer": 0.18,
+     "wechsel": 5
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S74~knocked",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      2.6,
+      -2.4
+     ],
+     "farbe": "#ff7a3a",
+     "radius": 4,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       3.4,
+       11.0
+      ],
+      "blick": [
+       0,
+       3.9,
+       -3
+      ],
+      "pos_ende": [
+       -0.2,
+       1.2,
+       7.2
+      ],
+      "blick_ende": [
+       0,
+       2.7,
+       -3
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "versteck",
+   "von": "S75-0.12",
+   "ort": {
+    "name": "titanenfeld"
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "jung": {
+     "pos": [
+      0.2,
+      0,
+      2.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "titanentor",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "beulen": 2
+    },
+    {
+     "id": "ts",
+     "typ": "titanschatten",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "groesse": 0.7,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jung",
+     "was": "umschauen",
+     "von": "S75-0.1",
+     "dauer": 1.8,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ts",
+     "von": "S75~shadow-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PASSENGERS: 1",
+     "von": "S75~shadow",
+     "bis": 149.01,
+     "bild_y": 0.1,
+     "breite": 0.68,
+     "farbe": "#ff7a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "traeger",
+   "von": "S76-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.2,
+      0,
+      3.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fg",
+     "typ": "felsgang",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "kristall": "#ff5a3a",
+     "glut": 0.7
+    },
+    {
+     "id": "ts",
+     "typ": "titanschatten",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "groesse": 0.45,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "gehen_zu",
+     "von": "S76-0.1",
+     "dauer": 1.6,
+     "ziel": [
+      -0.2,
+      0,
+      4.0
+     ]
+    },
+    {
+     "wer": "mann",
+     "ausdruck": "kinnlade",
+     "von": "S77~carry"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELPER? NO.",
+     "von": "S76~never-0.1",
+     "bis": "S77-0.1",
+     "bild_y": 0.1,
+     "breite": 0.62
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FREE RIDE? YES.",
+     "von": "S77~carry-0.1",
+     "bis": "S78-0.15",
+     "bild_y": 0.1,
+     "breite": 0.76,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       2
+      ],
+      "fov": 47,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S78-0.12",
+   "ort": {
+    "name": "park"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "ausdruck": "unschuldig",
+     "von": "S78~smiled"
+    },
+    {
+     "wer": "lehmkind",
+     "was": "winken",
+     "von": "S78~smiled-0.1",
+     "dauer": 1.2,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       5.0
+      ],
+      "blick": [
+       0,
+       0.9,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S79-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "lehmkind": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "notiz": "Schluss: der Titan steht hinter dem kleinen Mädchen; rote Augen auf, sie grinst.",
+   "requisiten": [
+    {
+     "id": "ts",
+     "typ": "titanschatten",
+     "pos": [
+      0,
+      -10.5,
+      -3
+     ],
+     "groesse": 1.05,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lehmkind",
+     "ausdruck": "fies",
+     "von": "S79.ende+0.9"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ts",
+     "von": "S79~something-0.2",
+     "dauer": 1.7,
+     "nach": [
+      0,
+      0,
+      -3
+     ],
+     "ausrichten": false,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ts",
+     "von": "S79~opened-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "manga",
+     "von": "S79~eyes",
+     "dauer": 0.2,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S79~opened",
+     "dauer": 2.0,
+     "pos": [
+      0,
+      7,
+      -4
+     ],
+     "radius": 5,
+     "anzahl": 7,
+     "farbe": "#ff5a3a",
+     "kern": "#ffd0a0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       2
+      ],
+      "pos_ende": [
+       0.3,
+       0.7,
+       9.8
+      ],
+      "blick_ende": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

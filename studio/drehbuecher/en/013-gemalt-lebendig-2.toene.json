@@ -1,0 +1,138 @@
+{
+  "notiz": "Teil 2 (Suche gegen die Uhr): Funkeln und Plopp, wenn eine Zeichnung lebendig wird; Ticken nur dort, wo der Zähler wichtig ist und die Stimme Pause macht (00:01/00:00 auf der Straße, der letzte Buddy, der fremde Zähler 00:13, 00:12/00:11 und zuletzt 00:09 nach dem letzten Wort – Cliffhanger, die Schlusskarte kommt ab 27,5 s); Plopp mit Glitzer, wenn ein Buddy in Würfel zerplatzt; Comic-Trippeln für die krakeligen Hunde, Wackeln beim Ärmelzerren, Wusch beim Losreißen; weicher Schimmer in den Park; Funkeln hinter dem Schilf (dort zeichnet jemand). Bellen gibt es in unserer Geräusch-Bibliothek nicht – darum keins. Keine Musik (X1).",
+  "aus": [
+    "effekt:zeichnung_lebt@*",
+    "effekt:countdown@*",
+    "effekt:wuerfel_zerfall@*",
+    "aktion:aermel_zerren:*",
+    "aktion:losreissen:*",
+    "aktion:knien:*",
+    "ortswechsel:*",
+    "uebergang:*",
+    "schnitt:luecke@*",
+    "effekt:funkeln@*"
+  ],
+  "dazu": [
+    {
+      "zeit": "S01~drew",
+      "geraeusch": "glitzer",
+      "staerke": 0.6,
+      "notiz": "der letzte Strich – goldene Funken explodieren aus dem Papier"
+    },
+    {
+      "zeit": "S01~drew+0.6",
+      "geraeusch": "plopp",
+      "staerke": 0.75,
+      "notiz": "der gezeichnete Buddy ploppt auf den Block (in der Sprechpause vor „For sixty seconds“)"
+    },
+    {
+      "zeit": "S03-0.12",
+      "geraeusch": "wusch",
+      "staerke": 0.3,
+      "notiz": "Schnitt zum Gartentor (Wusch ganz in der Sprechpause nach „nose!“)"
+    },
+    {
+      "zeit": "S04-0.3",
+      "geraeusch": "ticken",
+      "staerke": 0.75,
+      "notiz": "00:01 in der Pause, das „Tack“ fällt auf „zero“ (00:00)"
+    },
+    {
+      "zeit": "S04~he-0.14",
+      "geraeusch": "plopp",
+      "staerke": 0.75,
+      "notiz": "mitten im Lauf zerplatzt Buddy"
+    },
+    {
+      "zeit": "S04~he-0.09",
+      "geraeusch": "glitzer",
+      "staerke": 0.45,
+      "notiz": "bunte Würfel stieben"
+    },
+    {
+      "zeit": "S05~him+0.25",
+      "geraeusch": "plopp",
+      "staerke": 0.6,
+      "notiz": "der nächste Buddy ploppt vor Finn"
+    },
+    {
+      "zeit": "S05~and+0.32",
+      "geraeusch": "glitzer",
+      "staerke": 0.5,
+      "notiz": "und noch einer: Funken aus dem Block"
+    },
+    {
+      "zeit": "S06~some+0.15",
+      "geraeusch": "trippeln",
+      "staerke": 0.55,
+      "notiz": "die krakeligen Hunde rennen auf Finn zu"
+    },
+    {
+      "zeit": "S06~dog+0.55",
+      "geraeusch": "wackeln",
+      "staerke": 0.45,
+      "notiz": "sie packen die Ärmel und zerren"
+    },
+    {
+      "zeit": "S06.ende",
+      "geraeusch": "wusch",
+      "staerke": 0.45,
+      "notiz": "Finn reißt sich los (in der Sprechpause)"
+    },
+    {
+      "zeit": "S07~used-0.05",
+      "geraeusch": "ticken",
+      "staerke": 0.6,
+      "notiz": "der Zähler des letzten Buddys: 00:01 → 00:00"
+    },
+    {
+      "zeit": "S07.ende+0.05",
+      "geraeusch": "plopp",
+      "staerke": 0.65,
+      "notiz": "der letzte Buddy zerplatzt (in der Pause nach „used up“)"
+    },
+    {
+      "zeit": "S07.ende+0.1",
+      "geraeusch": "glitzer",
+      "staerke": 0.4,
+      "notiz": "bunte Würfel"
+    },
+    {
+      "zeit": "S08-0.3",
+      "geraeusch": "schimmer",
+      "staerke": 0.35,
+      "notiz": "weiche Überblendung in den Park in der Dämmerung"
+    },
+    {
+      "zeit": "S08~toward+0.15",
+      "geraeusch": "plumps",
+      "staerke": 0.45,
+      "notiz": "Finn fällt auf die Knie"
+    },
+    {
+      "zeit": "S09~head+0.39",
+      "geraeusch": "ticken",
+      "staerke": 0.75,
+      "notiz": "der fremde Zähler springt auf 00:13 – in der Pause nach „head…“"
+    },
+    {
+      "zeit": "S09.ende+0.27",
+      "geraeusch": "ticken",
+      "staerke": 0.75,
+      "notiz": "Finns Lächeln gefriert – Tick (00:12) und Tack auf 00:11, beides in der Pause"
+    },
+    {
+      "zeit": "S09.ende+0.5",
+      "geraeusch": "glitzer",
+      "staerke": 0.55,
+      "notiz": "noch auf Finns erstarrtem Gesicht hört man es funkeln – hinter dem Schilf wird gerade etwas lebendig (in der Sprechpause), Schnitt dorthin bei „Someone“"
+    },
+    {
+      "zeit": "S10.ende+0.05",
+      "geraeusch": "ticken",
+      "staerke": 0.8,
+      "notiz": "00:10 → 00:09 nach dem letzten Wort – das letzte Ticken vor der Schlusskarte (Teil 3 beginnt bei 00:09)"
+    }
+  ],
+  "musik": "aus"
+}

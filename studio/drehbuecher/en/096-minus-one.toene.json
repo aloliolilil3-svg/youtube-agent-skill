@@ -1,0 +1,974 @@
+{
+ "aus": [
+  "ortswechsel:*",
+  "schnitt:*",
+  "effekt:*",
+  "kamera:*",
+  "auto:*",
+  "aktion:*",
+  "licht:*",
+  "ort:*"
+ ],
+ "dazu": [
+  {
+   "zeit": 0.02,
+   "geraeusch": "wusch_lang",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 0.12,
+   "geraeusch": "muenzregen",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 0.8,
+   "geraeusch": "bumm",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 0.86,
+   "geraeusch": "stein",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 1.1,
+   "geraeusch": "fehler",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 2.1,
+   "geraeusch": "muenze",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 2.3,
+   "geraeusch": "muenze",
+   "staerke": 0.4
+  },
+  {
+   "zeit": 2.62,
+   "geraeusch": "wusch",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 2.95,
+   "geraeusch": "tada",
+   "staerke": 0.35
+  },
+  {
+   "zeit": 4.92,
+   "geraeusch": "fehler",
+   "staerke": 0.65
+  },
+  {
+   "zeit": 6.167,
+   "geraeusch": "blasen",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 7.317,
+   "geraeusch": "muenze",
+   "staerke": 0.4
+  },
+  {
+   "zeit": 8.387,
+   "geraeusch": "plumps",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 8.487,
+   "geraeusch": "schockwelle",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 10.067,
+   "geraeusch": "aufladen",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 10.967,
+   "geraeusch": "muenze",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 12.117,
+   "geraeusch": "pfiff_luft",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 12.707,
+   "geraeusch": "knall",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 12.787,
+   "geraeusch": "wusch_lang",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 14.017,
+   "geraeusch": "stein",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 14.817,
+   "geraeusch": "plopp",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 16.137,
+   "geraeusch": "uhrschlag",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 17.317,
+   "geraeusch": "bonk",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 17.617,
+   "geraeusch": "scheppern",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 17.917,
+   "geraeusch": "bonk",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 18.417,
+   "geraeusch": "tada",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 18.817,
+   "geraeusch": "gackern",
+   "staerke": 0.35
+  },
+  {
+   "zeit": 22.067,
+   "geraeusch": "platsch",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 23.017,
+   "geraeusch": "wind",
+   "staerke": 0.65
+  },
+  {
+   "zeit": 23.897,
+   "geraeusch": "plopp",
+   "staerke": 0.4
+  },
+  {
+   "zeit": 27.157,
+   "geraeusch": "herz",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 28.017,
+   "geraeusch": "ticken",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 29.337,
+   "geraeusch": "pfiff_luft",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 30.867,
+   "geraeusch": "uhrschlag",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 31.727,
+   "geraeusch": "licht_aus",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 32.067,
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 32.607,
+   "geraeusch": "gong",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 35.067,
+   "geraeusch": "wusch_lang",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 36.617,
+   "geraeusch": "schweben",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 37.167,
+   "geraeusch": "wind",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 39.267,
+   "geraeusch": "herzschlag",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 39.667,
+   "geraeusch": "wusch",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 40.167,
+   "geraeusch": "wusch",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 40.967,
+   "geraeusch": "blasen",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 42.317,
+   "geraeusch": "donner",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 42.867,
+   "geraeusch": "klirr",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 42.887,
+   "geraeusch": "knall",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 44.067,
+   "geraeusch": "stein",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 44.807,
+   "geraeusch": "bumm",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 44.967,
+   "geraeusch": "muenzregen",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 45.617,
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 47.187,
+   "geraeusch": "muenze",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 47.917,
+   "geraeusch": "gong",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 49.167,
+   "geraeusch": "herzschlag",
+   "staerke": 0.65
+  },
+  {
+   "zeit": 50.287,
+   "geraeusch": "muenze",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 50.417,
+   "geraeusch": "muenzregen",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 51.367,
+   "geraeusch": "muenzregen",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 52.817,
+   "geraeusch": "kasse",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 53.667,
+   "geraeusch": "herzschlag",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 54.567,
+   "geraeusch": "herzschlag",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 55.317,
+   "geraeusch": "papier",
+   "staerke": 0.9
+  },
+  {
+   "zeit": 56.067,
+   "geraeusch": "wusch_lang",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 57.997,
+   "geraeusch": "kasse",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 60.167,
+   "geraeusch": "plopp",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 61.367,
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 62.517,
+   "geraeusch": "blitz_zing",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 64.267,
+   "geraeusch": "aufladen",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 64.767,
+   "geraeusch": "stein",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 64.817,
+   "geraeusch": "wusch",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 66.027,
+   "geraeusch": "knall",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 66.067,
+   "geraeusch": "gong",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 66.167,
+   "geraeusch": "schockwelle",
+   "staerke": 0.9
+  },
+  {
+   "zeit": 66.367,
+   "geraeusch": "muenzregen",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 67.817,
+   "geraeusch": "fehler",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 68.967,
+   "geraeusch": "knall",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 69.167,
+   "geraeusch": "muenze",
+   "staerke": 0.4
+  },
+  {
+   "zeit": 69.327,
+   "geraeusch": "knall",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 69.527,
+   "geraeusch": "muenze",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 69.687,
+   "geraeusch": "knall",
+   "staerke": 0.65
+  },
+  {
+   "zeit": 69.887,
+   "geraeusch": "muenze",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 70.047,
+   "geraeusch": "knall",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 70.247,
+   "geraeusch": "muenze",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 70.407,
+   "geraeusch": "knall",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 70.627,
+   "geraeusch": "kasse",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 71.597,
+   "geraeusch": "stein",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 72.217,
+   "geraeusch": "kasse",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 73.117,
+   "geraeusch": "wusch_lang",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 74.347,
+   "geraeusch": "muenze",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 75.217,
+   "geraeusch": "scheppern",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 78.117,
+   "geraeusch": "knarren",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 78.587,
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 79.137,
+   "geraeusch": "blasen",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 80.717,
+   "geraeusch": "plopp",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 81.167,
+   "geraeusch": "wackeln",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 83.267,
+   "geraeusch": "wusch",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 83.367,
+   "geraeusch": "kratzen",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 85.067,
+   "geraeusch": "knarren",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 86.567,
+   "geraeusch": "herzschlag",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 87.367,
+   "geraeusch": "herzschlag",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 88.957,
+   "geraeusch": "bumm",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 90.217,
+   "geraeusch": "blasen",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 91.517,
+   "geraeusch": "pling",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 94.867,
+   "geraeusch": "magie",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 95.367,
+   "geraeusch": "aufladen",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 96.917,
+   "geraeusch": "blitz_zing",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 97.767,
+   "geraeusch": "wind",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 98.617,
+   "geraeusch": "herzschlag",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 99.317,
+   "geraeusch": "wusch",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 99.807,
+   "geraeusch": "bumm",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 99.867,
+   "geraeusch": "stein",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 100.427,
+   "geraeusch": "trippeln",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 100.487,
+   "geraeusch": "muenzregen",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 101.467,
+   "geraeusch": "muenzregen",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 101.837,
+   "geraeusch": "stein",
+   "staerke": 0.9
+  },
+  {
+   "zeit": 101.917,
+   "geraeusch": "platsch",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 102.767,
+   "geraeusch": "blasen",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 103.747,
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 104.127,
+   "geraeusch": "bumm",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 104.187,
+   "geraeusch": "stein",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 104.367,
+   "geraeusch": "wusch",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 104.987,
+   "geraeusch": "muenze",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 105.527,
+   "geraeusch": "boing",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 105.967,
+   "geraeusch": "muenze",
+   "staerke": 0.55
+  },
+  {
+   "zeit": 106.117,
+   "geraeusch": "trippeln",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 107.417,
+   "geraeusch": "wusch_lang",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 108.087,
+   "geraeusch": "gong",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 108.107,
+   "geraeusch": "knall",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 108.367,
+   "geraeusch": "aufladen",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 108.767,
+   "geraeusch": "fehler",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 109.367,
+   "geraeusch": "wusch",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 109.897,
+   "geraeusch": "knall",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 109.967,
+   "geraeusch": "muenzregen",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 110.817,
+   "geraeusch": "herzschlag",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 111.287,
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 111.817,
+   "geraeusch": "herzschlag",
+   "staerke": 0.9
+  },
+  {
+   "zeit": 112.867,
+   "geraeusch": "schimmer",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 113.837,
+   "geraeusch": "pling",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 115.747,
+   "geraeusch": "plopp",
+   "staerke": 0.65
+  },
+  {
+   "zeit": 116.847,
+   "geraeusch": "bruellen",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 116.917,
+   "geraeusch": "donner",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 117.547,
+   "geraeusch": "wusch_lang",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 118.587,
+   "geraeusch": "herzschlag",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 119.507,
+   "geraeusch": "knall",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 119.527,
+   "geraeusch": "gong",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 119.567,
+   "geraeusch": "schockwelle",
+   "staerke": 0.9
+  },
+  {
+   "zeit": 119.667,
+   "geraeusch": "muenze_dreht",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 120.417,
+   "geraeusch": "muenzregen",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 122.417,
+   "geraeusch": "ticken",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 123.167,
+   "geraeusch": "herzschlag",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 123.617,
+   "geraeusch": "wusch",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 124.117,
+   "geraeusch": "wusch",
+   "staerke": 0.4
+  },
+  {
+   "zeit": 124.667,
+   "geraeusch": "wusch",
+   "staerke": 0.3
+  },
+  {
+   "zeit": 125.197,
+   "geraeusch": "tada",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 125.267,
+   "geraeusch": "schimmer",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 126.237,
+   "geraeusch": "kasse",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 127.267,
+   "geraeusch": "muenzregen",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 127.867,
+   "geraeusch": "glitzer",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 128.427,
+   "geraeusch": "magie",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 128.927,
+   "geraeusch": "herz",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 130.977,
+   "geraeusch": "tada",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 131.167,
+   "geraeusch": "feuerwerk",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 131.857,
+   "geraeusch": "uhrschlag",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 132.997,
+   "geraeusch": "bonk",
+   "staerke": 0.7
+  },
+  {
+   "zeit": 133.217,
+   "geraeusch": "plumps",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 133.667,
+   "geraeusch": "gackern",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 136.717,
+   "geraeusch": "wusch_lang",
+   "staerke": 0.4
+  },
+  {
+   "zeit": 139.167,
+   "geraeusch": "knusper",
+   "staerke": 0.65
+  },
+  {
+   "zeit": 140.167,
+   "geraeusch": "schimmer",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 140.217,
+   "geraeusch": "gong",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 142.717,
+   "geraeusch": "muenze",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 145.407,
+   "geraeusch": "herz",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 146.117,
+   "geraeusch": "wusch_lang",
+   "staerke": 0.4
+  },
+  {
+   "zeit": 146.617,
+   "geraeusch": "licht_aus",
+   "staerke": 0.6
+  },
+  {
+   "zeit": 147.367,
+   "geraeusch": "bumm",
+   "staerke": 0.9
+  },
+  {
+   "zeit": 148.467,
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.75
+  },
+  {
+   "zeit": 149.437,
+   "geraeusch": "wackeln",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 150.167,
+   "geraeusch": "herzschlag",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 150.947,
+   "geraeusch": "tiefdroehn",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 151.817,
+   "geraeusch": "herzschlag",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 153.167,
+   "geraeusch": "wind",
+   "staerke": 0.85
+  },
+  {
+   "zeit": 154.507,
+   "geraeusch": "magie",
+   "staerke": 0.65
+  },
+  {
+   "zeit": 155.567,
+   "geraeusch": "gong",
+   "staerke": 0.65
+  },
+  {
+   "zeit": 163.167,
+   "geraeusch": "magie",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 163.367,
+   "geraeusch": "regenbogen",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 165.467,
+   "geraeusch": "schimmer",
+   "staerke": 0.45
+  },
+  {
+   "zeit": 166.127,
+   "geraeusch": "gong",
+   "staerke": 0.9
+  },
+  {
+   "zeit": 169.887,
+   "geraeusch": "plopp",
+   "staerke": 0.5
+  },
+  {
+   "zeit": 171.427,
+   "geraeusch": "licht_aus",
+   "staerke": 0.8
+  },
+  {
+   "zeit": 171.487,
+   "geraeusch": "muenze_dreht",
+   "staerke": 0.9
+  },
+  {
+   "zeit": 172.167,
+   "geraeusch": "tiefdroehn",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 172.647,
+   "geraeusch": "kasse",
+   "staerke": 0.95
+  },
+  {
+   "zeit": 173.317,
+   "geraeusch": "herzschlag",
+   "staerke": 0.95
+  }
+ ]
+}

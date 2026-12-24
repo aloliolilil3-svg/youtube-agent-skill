@@ -1,0 +1,2863 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Your Christmas Tree Is Dying of THIRST 🎄",
+ "geschichte": "en/112-thirsty-tree",
+ "zufall": 1212,
+ "figuren": {
+  "baum": {
+   "name": "Tree",
+   "koerper": "ding_tannenbaum",
+   "groesse": 1.2,
+   "durst": 0.75
+  },
+  "auge": {
+   "name": "Tree",
+   "koerper": "ding_tannenbaum",
+   "groesse": 1.2,
+   "durst": 0.75,
+   "katze": 1
+  },
+  "braun": {
+   "name": "Tree",
+   "koerper": "ding_tannenbaum",
+   "groesse": 1.2,
+   "durst": 1
+  },
+  "kahl": {
+   "name": "Tree",
+   "koerper": "ding_tannenbaum",
+   "groesse": 1.2,
+   "durst": 1,
+   "lichter": false
+  },
+  "gut": {
+   "name": "Tree",
+   "koerper": "ding_tannenbaum",
+   "groesse": 1.2
+  },
+  "aus": {
+   "name": "Tree",
+   "koerper": "ding_tannenbaum",
+   "groesse": 1.2,
+   "lichter": false
+  },
+  "gutauge": {
+   "name": "Tree",
+   "koerper": "ding_tannenbaum",
+   "groesse": 1.2,
+   "katze": 1
+  },
+  "katz": {
+   "name": "Tree",
+   "koerper": "ding_tannenbaum",
+   "groesse": 1.2,
+   "katze": 2
+  },
+  "heiz": {
+   "name": "Heater",
+   "koerper": "ding_heizung",
+   "groesse": 1.1
+  },
+  "klein": {
+   "name": "Tree",
+   "koerper": "ding_tannenbaum",
+   "groesse": 0.95,
+   "durst": 0.5
+  },
+  "du": {
+   "name": "You",
+   "koerper": "lebens_mensch",
+   "alter": "teen",
+   "groesse": 1.0,
+   "haut": "#f0c49c",
+   "haare": "strubbel",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#d8392f",
+   "aermel": "lang",
+   "hose": "#3f5aa8",
+   "motiv": "keins",
+   "schuhe": "#f7f7f2"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hilfe",
+   "von": 0,
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#e8a598"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "reden",
+     "von": 0.05,
+     "dauer": 0.53,
+     "gesten": false
+    },
+    {
+     "wer": "baum",
+     "was": "panikarme",
+     "von": 0.05,
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELP!",
+     "von": 0,
+     "bis": 0.68,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       3.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       0.5
+      ],
+      "pos_ende": [
+       0.1,
+       1.35,
+       5.0
+      ],
+      "blick_ende": [
+       0,
+       1.15,
+       0.4
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "durst",
+   "von": "S02-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#e8a598"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "reden",
+     "von": "S02",
+     "dauer": 1.03,
+     "gesten": false
+    },
+    {
+     "wer": "baum",
+     "was": "umfallen",
+     "von": "S02~thirsty-0.1",
+     "dauer": 1.0,
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WATER",
+     "von": "S02-0.05",
+     "bis": 1.96,
+     "start": 12,
+     "ende": 0,
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.0,
+       0.6
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich",
+   "von": "S03-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "reden",
+     "von": "S03",
+     "dauer": 0.66,
+     "gesten": false
+    },
+    {
+     "wer": "baum",
+     "was": "winken",
+     "von": "S03-0.05",
+     "dauer": 0.8,
+     "ausdruck": "traurig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.05,
+       0.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "deiner",
+   "von": "S04-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "reden",
+     "von": "S04",
+     "dauer": 1.31,
+     "gesten": false
+    },
+    {
+     "wer": "baum",
+     "was": "haende_hoch",
+     "von": "S04~christmas-0.1",
+     "dauer": 1.0,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOUR TREE",
+     "von": "S04-0.05",
+     "bis": 4.43,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.9,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       0.3
+      ],
+      "pos_ende": [
+       0,
+       1.3,
+       5.8
+      ],
+      "blick_ende": [
+       0,
+       1.1,
+       0.3
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "lichter",
+   "von": "S05-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fb4e0"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "drehen",
+     "von": "S05-0.05",
+     "dauer": 1.1,
+     "um": 360
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHTS ✔",
+     "von": "S05~lights-0.15",
+     "bis": 5.79,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stern",
+   "von": "S06-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fb4e0"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "hopsen",
+     "von": "S06-0.05",
+     "dauer": 0.9,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S06~star-0.1",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      2.4,
+      0.6
+     ],
+     "anzahl": 26
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STAR ✔",
+     "von": "S06~star-0.1",
+     "bis": 7.36,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0.3
+      ],
+      "pos_ende": [
+       0,
+       2.2,
+       3.6
+      ],
+      "blick_ende": [
+       0,
+       2.05,
+       0.3
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "kugeln",
+   "von": "S07-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#f2cf8a"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "auge": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "auge",
+     "was": "reden",
+     "von": "S07",
+     "dauer": 2.31,
+     "gesten": false
+    },
+    {
+     "wer": "auge",
+     "was": "umschauen",
+     "von": "S07~forty-0.2",
+     "dauer": 1.4,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BALLS: 41 / 42",
+     "von": "S07~forty-0.05",
+     "bis": 9.93,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.3
+      ],
+      "pos_ende": [
+       0.1,
+       1.6,
+       4.3
+      ],
+      "blick_ende": [
+       0.05,
+       1.4,
+       0.4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "vergessen",
+   "von": "S08-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#e8a598"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "reden",
+     "von": "S08",
+     "dauer": 1.73,
+     "gesten": false
+    },
+    {
+     "wer": "baum",
+     "was": "zeigen",
+     "von": "S08~one-0.25",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      1.2,
+      6
+     ],
+     "ausdruck": "genervt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasser",
+   "von": "S09-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#e8a598"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "reden",
+     "von": "S09",
+     "dauer": 0.81,
+     "gesten": false
+    },
+    {
+     "wer": "baum",
+     "was": "panikarme",
+     "von": "S09-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WATER!!!",
+     "von": "S09-0.03",
+     "bis": 12.97,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       4.4
+      ],
+      "blick": [
+       0,
+       1.05,
+       0.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runter",
+   "von": "S10-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "lebens_baumstaender",
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "trocken": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0.1
+      ],
+      "pos_ende": [
+       0,
+       2.4,
+       4.8
+      ],
+      "blick_ende": [
+       0,
+       0.7,
+       0.1
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S11-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "lebens_baumstaender",
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "trocken": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0 DROPS LEFT",
+     "von": "S11~empty-0.25",
+     "bis": 15.15,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.3,
+       4.8
+      ],
+      "blick": [
+       0,
+       0.6,
+       0.1
+      ],
+      "pos_ende": [
+       -0.2,
+       1.9,
+       3.4
+      ],
+      "blick_ende": [
+       0,
+       0.45,
+       0.4
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "horch",
+   "von": "S12-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {
+    "auge": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "auge",
+     "was": "reden",
+     "von": "S12",
+     "dauer": 0.65,
+     "gesten": false
+    },
+    {
+     "wer": "auge",
+     "was": "fluestern",
+     "von": "S12-0.05",
+     "dauer": 0.9,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoerst",
+   "von": "S13-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {
+    "braun": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "braun",
+     "was": "erschrecken",
+     "von": "S13-0.05",
+     "dauer": 0.8,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*TIK TIK TIK*",
+     "von": "S13-0.05",
+     "bis": 17.13,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.0,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nadeln",
+   "von": "S14-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#f2cf8a"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "lebens_zweig",
+     "pos": [
+      -0.1,
+      1.45,
+      0.4
+     ],
+     "trocken": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S14-0.05",
+     "dauer": 1.3,
+     "requisit": "zw",
+     "weit": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       3.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0.4
+      ],
+      "pos_ende": [
+       0,
+       1.2,
+       4.2
+      ],
+      "blick_ende": [
+       0,
+       0.95,
+       0.4
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnee",
+   "von": "S15-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#f2cf8a"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "kahl": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kahl",
+     "was": "reden",
+     "von": "S15",
+     "dauer": 1.05,
+     "gesten": false
+    },
+    {
+     "wer": "kahl",
+     "was": "kopfschuetteln",
+     "von": "S15-0.05",
+     "dauer": 1.0,
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNOW ✘",
+     "von": "S15~snow-0.15",
+     "bis": 19.81,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       5.0
+      ],
+      "blick": [
+       0,
+       0.9,
+       0.3
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warnung",
+   "von": "S16-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#e8a598"
+   },
+   "licht": "lebens_hitze",
+   "figuren": {
+    "kahl": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kahl",
+     "was": "reden",
+     "von": "S16",
+     "dauer": 1.04,
+     "gesten": false
+    },
+    {
+     "wer": "kahl",
+     "was": "kopf_halten",
+     "von": "S16-0.05",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WARNING",
+     "von": "S16~warning-0.15",
+     "bis": 21.1,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.25,
+       4.7
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.3
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "minute",
+   "von": "S17-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#e8a598"
+   },
+   "licht": "lebens_hitze",
+   "figuren": {
+    "kahl": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kahl",
+     "was": "reden",
+     "von": "S17",
+     "dauer": 2.46,
+     "gesten": false
+    },
+    {
+     "wer": "kahl",
+     "was": "umschauen",
+     "von": "S17-0.05",
+     "dauer": 1.2,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "kahl",
+     "was": "panikarme",
+     "von": "S17~about-0.1",
+     "dauer": 1.1,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "rauch",
+     "von": "S17~burn-0.2",
+     "dauer": 1.6,
+     "pos": [
+      0.3,
+      1.9,
+      0.1
+     ],
+     "anzahl": 9,
+     "farbe": "#7a7f8c"
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "SECONDS",
+     "von": "S17~burn-0.2",
+     "bis": 23.81,
+     "start": 0,
+     "ende": 60,
+     "zaehlzeit": 1.3,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.3
+      ],
+      "pos_ende": [
+       0,
+       1.25,
+       4.4
+      ],
+      "blick_ende": [
+       0,
+       1.15,
+       0.4
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "retten",
+   "von": "S18-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "reden",
+     "von": "S18",
+     "dauer": 1.22,
+     "gesten": false
+    },
+    {
+     "wer": "baum",
+     "was": "faust_heben",
+     "von": "S18~save-0.2",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAVE ME",
+     "von": "S18~save-0.1",
+     "bis": 25.28,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eins",
+   "von": "S19-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fb4e0"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "lebens_giesskanne",
+     "pos": [
+      0.1,
+      0.75,
+      0.6
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ka",
+     "von": "S19-0.05",
+     "dauer": 0.5,
+     "nach": [
+      0.1,
+      0.95,
+      0.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STEP 1",
+     "von": "S19-0.03",
+     "bis": 26.12,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       3.4
+      ],
+      "blick": [
+       0.05,
+       1.1,
+       0.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "giess",
+   "von": "S20-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fb4e0"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "lebens_baumstaender",
+     "pos": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    {
+     "id": "ka",
+     "typ": "lebens_giesskanne",
+     "pos": [
+      1.4,
+      1.2,
+      0.75
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S20-0.05",
+     "dauer": 0.35,
+     "requisit": "ka",
+     "weit": 1
+    },
+    {
+     "typ": "oeffnen",
+     "von": "S20+0.2",
+     "dauer": 0.5,
+     "requisit": "st",
+     "weit": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       5.4
+      ],
+      "blick": [
+       0.15,
+       0.85,
+       0.1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "taeglich",
+   "von": "S21-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fb4e0"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "trinken",
+     "von": "S21-0.05",
+     "dauer": 1.2,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lebens_spritzer",
+     "von": "S21~single",
+     "dauer": 0.8,
+     "pos": [
+      0.3,
+      0.9,
+      1.0
+     ],
+     "farbe": "#8fd8ff",
+     "radius": 0.4,
+     "kraft": 1.8,
+     "weite": 1.2,
+     "anzahl": 44,
+     "krone": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY DAY",
+     "von": "S21~every-0.05",
+     "bis": 28.6,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.25,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.05,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mass",
+   "von": "S22-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fb4e0"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "lebens_baumstaender",
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "offen": 0.5
+    },
+    {
+     "id": "ka",
+     "typ": "lebens_giesskanne",
+     "pos": [
+      1.4,
+      1.2,
+      0.75
+     ],
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S22-0.05",
+     "dauer": 1.6,
+     "requisit": "st",
+     "weit": 1
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 INCH = 1 QUART",
+     "von": "S22~one-0.05",
+     "bis": 31.0,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.4,
+       5.6
+      ],
+      "blick": [
+       0.15,
+       0.9,
+       0.1
+      ],
+      "pos_ende": [
+       -0.2,
+       2.0,
+       4.4
+      ],
+      "blick_ende": [
+       0.1,
+       0.7,
+       0.1
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "soda",
+   "von": "S23-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#e8a598"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "reden",
+     "von": "S23",
+     "dauer": 0.64,
+     "gesten": false
+    },
+    {
+     "wer": "baum",
+     "was": "kopfschuetteln",
+     "von": "S23-0.05",
+     "dauer": 0.8,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SODA ✘",
+     "von": "S23~soda-0.2",
+     "bis": 31.89,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.25,
+       4.8
+      ],
+      "blick": [
+       0,
+       1.05,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zucker",
+   "von": "S24-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#f2cf8a"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "panikarme",
+     "von": "S24-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schwindelig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lebens_koerner",
+     "von": "S24-0.05",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      0.02,
+      1.0
+     ],
+     "anzahl": 350,
+     "radius": 0.5,
+     "haufen": 0.12,
+     "hoehe": 2.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUGAR ✘",
+     "von": "S24~sugar-0.2",
+     "bis": 32.88,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.05,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nurwasser",
+   "von": "S25-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fb4e0"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "gut": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gut",
+     "was": "jubeln",
+     "von": "S25-0.05",
+     "dauer": 1.0,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lebens_spritzer",
+     "von": "S25~water-0.1",
+     "dauer": 0.76,
+     "pos": [
+      0,
+      0.9,
+      1.0
+     ],
+     "farbe": "#8fd8ff",
+     "radius": 0.4,
+     "kraft": 1.8,
+     "weite": 1.2,
+     "anzahl": 60,
+     "krone": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WATER ✔",
+     "von": "S25~water-0.15",
+     "bis": 33.98,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S26-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#f2cf8a"
+   },
+   "licht": "lebens_hitze",
+   "figuren": {
+    "heiz": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "heiz",
+     "was": "winken",
+     "von": "S26-0.05",
+     "dauer": 0.8,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STEP 2",
+     "von": "S26-0.03",
+     "bis": 35.06,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       4.4
+      ],
+      "blick": [
+       0,
+       0.85,
+       0.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S27-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#f2cf8a"
+   },
+   "licht": "lebens_hitze",
+   "figuren": {
+    "klein": {
+     "pos": [
+      -0.62,
+      0,
+      0.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 10
+    },
+    "heiz": {
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "ausdruck": "fies",
+     "richtung": -12
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "heiz",
+     "was": "umschauen",
+     "von": "S27-0.05",
+     "dauer": 1.2,
+     "ausdruck": "fies"
+    },
+    {
+     "wer": "klein",
+     "was": "rueckwaerts_zu",
+     "von": "S27~away-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      -1.7,
+      0,
+      1.0
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN!",
+     "von": "S27~away-0.05",
+     "bis": 36.79,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       7.0
+      ],
+      "blick": [
+       0,
+       0.95,
+       0.3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "von": "S28-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#e8a598"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "reden",
+     "von": "S28",
+     "dauer": 2.37,
+     "gesten": false
+    },
+    {
+     "wer": "baum",
+     "was": "arme_ausbreiten",
+     "von": "S28~tree-0.1",
+     "dauer": 0.9,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PIZZA ✘",
+     "von": "S28~pizza-0.2",
+     "bis": 39.4,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.25,
+       4.9
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drei",
+   "von": "S29-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fb4e0"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "gut": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gut",
+     "was": "gaehnen",
+     "von": "S29-0.05",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STEP 3",
+     "von": "S29-0.03",
+     "bis": 40.19,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       4.9
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht_an",
+   "von": "S30-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fb4e0"
+   },
+   "licht": "lebens_nacht",
+   "figuren": {
+    "gut": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gut",
+     "was": "gaehnen",
+     "von": "S30-0.05",
+     "dauer": 1.1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.15,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht_weg",
+   "von": "S30~lights-0.05",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fb4e0"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {
+    "aus": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "aus",
+     "was": "schlafen",
+     "von": "S30~lights",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHTS OFF",
+     "von": "S30~lights",
+     "bis": 42.47,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "von": "S31-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#f2cf8a"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baum": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baum",
+     "was": "reden",
+     "von": "S31",
+     "dauer": 0.75,
+     "gesten": false
+    },
+    {
+     "wer": "baum",
+     "was": "arme_verschraenken",
+     "von": "S31-0.05",
+     "dauer": 0.9,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE TEST",
+     "von": "S31~test-0.2",
+     "bis": 43.48,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       4.8
+      ],
+      "blick": [
+       0,
+       1.1,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "halten",
+   "von": "S32-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#f2cf8a"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "lebens_zweig",
+     "pos": [
+      -0.1,
+      1.35,
+      0.4
+     ],
+     "trocken": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S32-0.05",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      1.4,
+      0.6
+     ],
+     "anzahl": 14
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       0.4
+      ],
+      "pos_ende": [
+       0,
+       1.45,
+       3.5
+      ],
+      "blick_ende": [
+       0,
+       1.25,
+       0.4
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "ziehen",
+   "von": "S33-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#f2cf8a"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "lebens_zweig",
+     "pos": [
+      -0.1,
+      1.35,
+      0.4
+     ],
+     "trocken": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S33~pull-0.05",
+     "dauer": 0.88,
+     "requisit": "zw",
+     "weit": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "↓",
+     "von": "S33-0.05",
+     "bis": 45.6,
+     "bild_y": 0.2,
+     "breite": 0.2,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       3.6
+      ],
+      "blick": [
+       0,
+       1.15,
+       0.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ueberall",
+   "von": "S34-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#e8a598"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "lebens_zweig",
+     "pos": [
+      -0.1,
+      1.45,
+      0.4
+     ],
+     "trocken": true,
+     "offen": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S34-0.08",
+     "dauer": 0.9,
+     "requisit": "zw",
+     "weit": 1
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH",
+     "von": "S34~everywhere-0.1",
+     "bis": 46.77,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       3.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       0.4
+      ],
+      "pos_ende": [
+       0,
+       1.2,
+       4.4
+      ],
+      "blick_ende": [
+       0,
+       0.9,
+       0.4
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "trocken",
+   "von": "S35-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#e8a598"
+   },
+   "licht": "lebens_hitze",
+   "figuren": {
+    "kahl": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kahl",
+     "was": "reden",
+     "von": "S35",
+     "dauer": 1.05,
+     "gesten": false
+    },
+    {
+     "wer": "kahl",
+     "was": "umfallen",
+     "von": "S35~dry-0.25",
+     "dauer": 1.0,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO DRY",
+     "von": "S35~too-0.05",
+     "bis": 48.07,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       5.6
+      ],
+      "blick": [
+       0,
+       0.95,
+       0.5
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raus",
+   "von": "S36-0.12",
+   "ort": {
+    "name": "lebens_winter"
+   },
+   "licht": "lebens_wintertag",
+   "figuren": {
+    "kahl": {
+     "pos": [
+      -0.45,
+      0,
+      0.3
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 10
+    },
+    "du": {
+     "pos": [
+      0.85,
+      0,
+      0.7
+     ],
+     "ausdruck": "freude",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kahl",
+     "was": "winken",
+     "von": "S36-0.05",
+     "dauer": 1.0,
+     "ausdruck": "erleichtert"
+    },
+    {
+     "wer": "du",
+     "was": "klatschen",
+     "von": "S36-0.05",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUTSIDE ✔",
+     "von": "S36~outside-0.2",
+     "bis": 49.31,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       7.0
+      ],
+      "blick": [
+       0.05,
+       1.0,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keine",
+   "von": "S37-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "lebens_zweig",
+     "pos": [
+      -0.1,
+      1.35,
+      0.4
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S37-0.08",
+     "dauer": 0.8,
+     "requisit": "zw",
+     "weit": 1
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0 NEEDLES ✔",
+     "von": "S37~needles-0.2",
+     "bis": 50.25,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       3.7
+      ],
+      "blick": [
+       0,
+       1.2,
+       0.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "party",
+   "von": "S38-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "gutauge": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gutauge",
+     "was": "tanzen",
+     "von": "S38-0.05",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S38~party-0.1",
+     "dauer": 0.72,
+     "pos": [
+      0,
+      2.4,
+      0.8
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PARTY!",
+     "von": "S38~party-0.1",
+     "bis": 51.49,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.15,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oh",
+   "von": "S39-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {
+    "gutauge": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gutauge",
+     "was": "reden",
+     "von": "S39",
+     "dauer": 0.77,
+     "gesten": false
+    },
+    {
+     "wer": "gutauge",
+     "was": "erstarren",
+     "von": "S39-0.05",
+     "dauer": 0.6,
+     "ausdruck": "schaut_rechts"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.25,
+       0.3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "noch",
+   "von": "S40-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {
+    "gutauge": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gutauge",
+     "was": "reden",
+     "von": "S40",
+     "dauer": 1.35,
+     "gesten": false
+    },
+    {
+     "wer": "gutauge",
+     "was": "umschauen",
+     "von": "S40-0.05",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       0.3
+      ],
+      "pos_ende": [
+       0.05,
+       1.65,
+       3.6
+      ],
+      "blick_ende": [
+       0.08,
+       1.6,
+       0.4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "katze",
+   "von": "S41-0.12",
+   "ort": {
+    "name": "lebens_wohnzimmer",
+    "wandfarbe": "#8fc7c2"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "katz": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "katz",
+     "was": "reden",
+     "von": "S41",
+     "dauer": 1.98,
+     "gesten": false
+    },
+    {
+     "wer": "katz",
+     "was": "zappeln",
+     "von": "S41~get-0.2",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "katz",
+     "was": "schulterzucken",
+     "von": "S41.ende+0.4",
+     "dauer": 1.1,
+     "ausdruck": "peinlich"
+    },
+    {
+     "wer": "katz",
+     "was": "hopsen",
+     "von": "S41.ende+1.7",
+     "dauer": 1.2,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BALL 42: FOUND",
+     "von": "S41~cat-0.1",
+     "bis": "S41.ende+3.0",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.7,
+       3.4
+      ],
+      "blick": [
+       0.08,
+       1.6,
+       0.4
+      ],
+      "pos_ende": [
+       0,
+       1.45,
+       5.4
+      ],
+      "blick_ende": [
+       0,
+       1.25,
+       0.3
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

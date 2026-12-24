@@ -1,44 +1,42 @@
 # Stand
 
-*Zuletzt aktualisiert: 19.12.2026, 22:30 UTC*
+*Zuletzt aktualisiert: 24.12.2026, 06:28 UTC*
 
 ## Ziel des Besitzers
-- Claude führt den Kanal „Rryum“ so selbstständig wie möglich.
-- Videos: **animierte Klötzchen-Geschichten** (eigene Figuren, Orte, Kamerafahrten, warmes Licht,
-  Erzählerstimme, Untertitel **Wort für Wort**) – vollautomatisch in der Cloud, ohne Gameplay, ohne PC.
-- Geschichten: eigene, **verrückte, lustige**, kinderfreundliche Ideen. Nichts kopieren.
-- Kurz, einfach, ohne Fachbegriffe mit ihm reden; nicht lange diskutieren.
+- Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
+- **Block-Geschichten:** englische animierte Klötzchen-Geschichten über Götter und besondere Fähigkeiten, eigene Figuren,
+  eigene Geräusche, **keine Musik** (die kommt in der YouTube-App darüber), Untertitel Wort für Wort. Referenz: 012 EN.
+- **Lebenstipps:** ab 099 im echten **3D-Trickfilm-Look** (rund, Glasaugen, weiches Licht – keine Klötze), immer über
+  Alltagsfehler und persönlich („Was mache ich da mein ganzes Leben lang falsch?“), siehe `gehirn/lebenstipps.md`.
+- **Jedes Video:** erstes Bild und erster Satz packen innerhalb einer Sekunde, Spannungskurve, in jedem Satz bewegt sich
+  etwas Passendes (Prüfung: `studio/bewegung.py`), echter Plot-Twist, spannender und gruseliger, kleine Memes.
+- **Anime-Videos: PAUSE.** Keine Higgsfield-Credits ausgeben, bis der Besitzer es ausdrücklich sagt
+  (`gehirn/anime-kaempfe.md`).
+- Kurz, einfach, ohne Fachbegriffe reden (Deutsch); nur bei Geld, Rechten oder Geschmack fragen. Jedes fertige Video
+  sofort schicken.
 
 ## Fertig
-- 11 YouTube-Skills + Plugin (`skills/`, `dist/`).
-- Kostenlose Stimme: `studio/tts.py` + `studio/piper_sprechen.py` (Piper, de_DE-thorsten-medium, CC0).
-- Regelbuch `studio/FORMAT.md`, Ideen-Liste `studio/ideen.md` (Idee 01 bis 23.12., Idee 07 28.–31.12.).
-- Analyse des Beispielvideos und Recherche (Retention, Teil 2, Nische, Kinder) → in FORMAT.md.
-- Google-Anleitung (Seite für den Besitzer) + `DATENSCHUTZ.md` auf main.
-- Feste Tageslauf-Sitzung „Rryum Tageslauf“ (Repo-Zugriff + Push getestet).
-- Optionaler Roblox-Studio-Weg: `studio/szenen/`, `skills/roblox-szenen/`.
-- Sicherungs-Werkzeug `studio/sicherung.sh`, dieses Arbeitsgehirn und der Sitzungsstart-Hook
-  `.claude/hooks/session-start.sh` (lädt das Gehirn automatisch) – auf main.
-- Einbau-Code (geprüft, Tests grün): `tts.py --zeiten`, `make_video.py --film --captions wort`,
-  `queue.py` (reihenfolge.json, „alt“), `uebergabe.py`, `google_check.py`, Schrift `studio/fonts/`.
+- **Geschickt:** 008–011 (Deutsch), 012, 013 Teil 1–3, 040, 076, 077, 081 Teil 1 + 2, 085, 093 Teil 1–6, 094 Teil 1–3,
+  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1 + 2, 112 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
+- **Maschine:** Animation `studio/anim/`, Geräusche `studio/ton/`, englische Gefühls-Stimme (Chatterbox, „Hörprobe 1“)
+  mit gemessenen Wortzeiten, Schnitt mit Teil-Karte, Prüfung für Bewegung und Anfang.
+- Tageslauf auf Englisch, Warteschlange, Serien- und Figuren-Datenbank, Freitagsbericht, 72-Stunden-Suche, Marke.
 
-## In Arbeit
-- Animations-Maschine `studio/anim/`: Kern, Orte und Figuren fertig. Die Filme **008 „Möbel-Haustier“** und
-  **009 „Schwerkraft-Dienstag“** entstehen jetzt mit den Produkt-Werkzeugen (Entwürfe der Drehbücher liegen in
-  `studio/drehbuecher/`), danach Prüfung.
-- Doku des Autopiloten (DAILY.md mit Gehirn, Varianten und Sichern nach jedem Schritt, CLAUDE.md, SETUP.md,
-  READMEs), danach Prüfung.
+## In Arbeit (Reihenfolge)
+1. **Lebenstipp 112** (durstiger Weihnachtsbaum): geschickt 24.12.
+2. **Medusa** (106): Teil 3 (Finale) in der Schlange.
+3. **Lebenstipps in 3D:** 108 Handtuch in der Schlange; 109 Zahn, 111 Spülmaschine, 114 Ladekabel: Drehbuch fertig, Stimme folgt.
+4. **Red Letter** (107, 2 Teile): beide in der Schlange.
+5. **Thor and the Giants** (110, 2 Teile): Drehbuch fertig, Stimme folgt.
+6. **Everything I Fix Wakes Up** (113, 2 Teile, Silvester/Neujahr): Drehbuch fertig, Stimme folgt; am besten 27.–31.12. schicken.
 
-## Als Nächstes
-1. Ende-zu-Ende-Test eines Tageslaufs im Übergabe-Modus, Gesamtprüfung.
-2. Alles geprüft nach `main`; Videos 008/009 dem Besitzer schicken und als übergeben eintragen.
-3. Neuen geplanten Tageslauf anlegen, der in die Sitzung „Rryum Tageslauf“ feuert; den alten
-   (pausierten) Auftrag löschen.
-4. Mit dem Besitzer Google verbinden, wenn er schreibt „Ich bin zuhause“ – Klick für Klick.
+## Danach
+- Ideen 80 (Hermes), 87, 89, 90, 91, 92; Lebenstipps: Mikrowellen-Ring, Reißverschluss, Schraube, Glasdeckel.
+- Neuer Tageslauf (2× am Tag), alten pausierten Auftrag löschen.
 
 ## Offen / wartet auf den Besitzer
-- Google verbinden (zusammen, später).
-- Entscheidung „Für Kinder“: ja oder nein (nur er entscheidet).
+- Google verbinden (zusammen am PC), Entscheidung „Für Kinder“: ja oder nein.
+- Anime-Kämpfe und Wissenschafts-Video (brauchen Credits): erst, wenn der Besitzer es sagt.
 
 ## Wo liegt der unfertige Stand?
 - Sicherungszweig `arbeit/animation-wip` auf GitHub (alle 10 Minuten + nach jedem Schritt gesichert).

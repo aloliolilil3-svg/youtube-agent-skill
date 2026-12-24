@@ -1,0 +1,11 @@
+{"title":"In dieser Stadt wird jede Zeichnung lebendig (Teil 1)",
+ "hook":"Zeichnungen leben 60 Sekunden",
+ "text":"In dieser Stadt wird alles, was du zeichnest, für genau sechzig Sekunden lebendig! Die einen zeichneten sich Sportwagen, die anderen Einhörner. Und manche hatten einfach überhaupt kein Talent. Das Problem? Sobald die Zeit abgelaufen war, verschwand einfach alles wieder. Mir war das eigentlich egal. Denn das Wichtigste in meinem Leben war sowieso mein Hund Buddy. Doch eines Morgens stand unser Gartentor offen. Und Buddy war spurlos verschwunden. Nachdem ich ihn überall gesucht hatte, kam mir eine verrückte Idee.",
+ "aussprache":{"Buddy":"Baddy","Gartentor":"Garten-Tor","Sobald":"So-bald"},
+ "description":"Buddy ist spurlos verschwunden – und Finn greift zum roten Stift. Teil 2 folgt!\nAnimation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals.",
+ "hashtags":["#animation","#geschichte","#indieserstadt"],
+ "musik_tipp":"Erst verspielt, dann gefühlvoll (Wunsch aus dem Prompt): ein leichtes, warmes Klavierstück aus der YouTube-Bibliothek, leise unter der Stimme – passt zu den lustigen Zeichnungen und zum traurigen Ende mit Buddy.",
+ "teil":{"nr":1,"von":3,"reihe":"gemalt-lebendig","prompt":"gehirn/prompt-vorlagen.md A4"},
+ "zeitleiste":{"00-05":"S01","05-10":"S02 S03","10-15":"S04 S05","15-20":"S06 S07","20-25":"S08 S09","25-30":"S10"},
+ "stimme":"python3 studio/tts.py --story studio/stories/013-gemalt-lebendig-1.json --out … --zeiten … --rate 1.1 --pause 0.78 – fast doppelte Satzpause, damit der Wortlaut des Besitzers die 30-s-Zeitleiste füllt; Piper schwankt je Lauf um ±0,2 s, darum den Lauf nehmen, dessen Sprache bei 29,0–29,3 s endet (tts.py liest dieses Feld nicht)",
+ "varianten":"G1 H-A A1 E3 F-Finn T6 B1 S3 X1"}

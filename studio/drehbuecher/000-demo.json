@@ -1,0 +1,78 @@
+{
+  "format": "rryum-drehbuch/1",
+  "titel": "Demo: Opas fliegender Kuchen",
+  "sprechtext": "Opas Kuchen kann fliegen. Mia traut ihren Augen nicht. Dann niest Opa, und der Kuchen saust zum Fenster hinaus! Draußen landet er genau vor Mias Füßen. Und Opa? Der backt schon den nächsten.",
+  "zufall": 2026,
+  "figuren": {
+    "mia": { "name": "Mia", "alter": "kind", "haut": "mittel", "haare": "zoepfe", "haarfarbe": "dunkelbraun", "oberteil": "gelb", "motiv": "stern", "motivfarbe": "rot", "hose": "blau", "schuhe": "rot" },
+    "opa": { "name": "Opa Otto", "haare": "haarkranz", "haarfarbe": "hellgrau", "oberteil": "#5b8c5a", "aermel": "lang", "hose": "braun", "extras": ["brille", "schnurrbart"] }
+  },
+  "szenen": [
+    {
+      "id": "kueche",
+      "ort": { "name": "wohnzimmer", "sofafarbe": "#3f6fb5" },
+      "licht": "innen_gemuetlich",
+      "figuren": {
+        "opa": { "spot": "vor_sofa", "richtung": 20, "ausdruck": "stolz" },
+        "mia": { "pos": [1.6, 0, 0.1], "richtung": "opa", "ausdruck": "neutral", "blick": "kuchen" }
+      },
+      "requisiten": [
+        { "id": "kuchen", "typ": "kuchen", "an": "opa.haende", "farbe": "rosa", "kerzen": 3 }
+      ],
+      "aktionen": [
+        { "wer": "mia", "ausdruck": "stern_augen", "von": "S02" },
+        { "wer": "mia", "was": "jubeln", "von": "S02+0.3", "dauer": 1.2 },
+        { "wer": "opa", "was": "erschrecken", "von": "S03+0.2", "ausdruck": "schock", "notiz": "das Niesen" },
+        { "wer": "opa", "was": "werfen", "requisit": "kuchen", "ziel": [-1.6, 1.7, -3.7], "von": "S03+0.6", "bogen": 0.5, "notiz": "durchs offene Fenster hinaus" },
+        { "wer": "mia", "ausdruck": "schock", "von": "S03+0.9" },
+        { "wer": "mia", "was": "drehen", "zu": "fenster", "von": "S03+1.0" }
+      ],
+      "effekte": [
+        { "typ": "leuchten", "an": "kuchen", "von": "S01", "bis": "S03+0.6", "farbe": "#ffd27a" },
+        { "typ": "funkeln", "an": "kuchen", "von": "S01", "bis": "S03+0.6" },
+        { "typ": "puff", "an": "opa.kopf", "von": "S03+0.25", "staerke": 0.6, "notiz": "Nieswolke" }
+      ],
+      "einstellungen": [
+        { "kamera": { "preset": "detail", "ziel": "kuchen", "bewegung": "ranfahren" }, "notiz": "Hook: der glitzernde Kuchen sofort im ersten Bild" },
+        { "von": "S02", "kamera": { "preset": "gross", "ziel": "mia" } },
+        { "von": "S03", "kamera": { "preset": "amerikanisch", "ziel": "opa" } },
+        { "von": "S03+1.15", "kamera": { "ansicht": "fenster", "bewegung": "schnell_ran" } }
+      ]
+    },
+    {
+      "id": "strasse",
+      "von": "S04",
+      "ort": "strasse_vorstadt",
+      "licht": "goldene_stunde",
+      "figuren": {
+        "mia": { "spot": "garten2", "richtung": 0, "ausdruck": "wow" },
+        "opa": { "spot": "haus2_tuer", "richtung": 0, "ausdruck": "lachen" }
+      },
+      "requisiten": [
+        { "id": "kuchen2", "typ": "kuchen", "spot": "gehweg_boden", "farbe": "rosa", "kerzen": 3 },
+        { "id": "kuchen3", "typ": "kuchen", "an": "opa.haende", "farbe": "#7ec8f2", "kerzen": 5, "von": "S06" }
+      ],
+      "texte": [
+        { "flaeche": "schild_haus2", "text": "OPAS BACKSTUBE" }
+      ],
+      "aktionen": [
+        { "wer": "mia", "was": "rennen_zu", "ziel": "kuchen2", "von": "S04+0.4" },
+        { "wer": "mia", "was": "jubeln", "von": "S04+1.9", "dauer": 1.2, "ausdruck": "lachen" },
+        { "wer": "opa", "was": "winken", "von": "S05", "dauer": 1.0 },
+        { "wer": "opa", "ausdruck": "zwinkern", "von": "S06" }
+      ],
+      "effekte": [
+        { "typ": "puff", "an": "kuchen2", "von": "S04", "notiz": "Landung" },
+        { "typ": "konfetti", "an": "kuchen2", "von": "S04+0.25" },
+        { "typ": "funkeln", "an": "kuchen3", "von": "S06", "dauer": 1.8 }
+      ],
+      "einstellungen": [
+        { "kamera": { "preset": "detail", "ziel": "kuchen2", "bewegung": "schnell_ran" }, "uebergang": "weissblitz" },
+        { "von": "S04+1.1", "kamera": { "preset": "halbtotale", "ziel": "mia" } },
+        { "von": "S05", "kamera": { "ansicht": "haus2", "bewegung": "ranfahren" } },
+        { "von": "S06", "kamera": { "preset": "nah", "ziel": "opa", "bewegung": "ranfahren" } }
+      ]
+    }
+  ],
+  "ende": { "uebergang": "schwarzblende", "dauer": 0.6 }
+}

@@ -1,0 +1,3963 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Kleiner Funke gegen riesigen Berg – wer gewinnt?",
+ "geschichte": "blitz-gegen-stein",
+ "zufall": 4242,
+ "notizen": "Anime-Duell als Klötzchen-Prototyp (studio/anime/duelle/01-jaro-gegen-grollo.md, Varianten G12 H-J A7 E5 F-Jaro). Jaro = Mensch (teen) mit anime_antenne, anime_langschal (kornblumenblau #4F7BE8), anime_kupferspulen (magenta #ff2d95); im Tiefpunkt dieselbe Figur als jaro2 mit anime_kupferspulen_leer (Ladung leer). Grollo = Körper anime_grollo (4,5 m, Basaltsäulen, Leuchtmoos #c8f56a, Stein etwas heller für kleine Bildschirme). Ort anime_steinbruch. Licht goldene Stunde, ab dem Tiefpunkt (S11) Übergang zu anime_abendrot. Weißblitze: S04 (Held), S07 (Aufprall), S16 (Drehschlag), S17 (Finale). Die Säulen-Treppe beginnt 4,6 m vor Grollo – außerhalb des Lade-Kreises (Radius 4). Niemand wird verletzt: Jaro landet weich im Kies, am Ende Lachen, Applaus und Faustgruß; der Vogel ist vor dem Kampf in Sicherheit.",
+ "figuren": {
+  "jaro": {
+   "name": "Jaro Funkenfaust",
+   "alter": "teen",
+   "haut": "gebraeunt",
+   "haare": "anime_antenne",
+   "haarfarbe": "#1d1d22",
+   "augenfarbe": "#3a2414",
+   "oberteil": "#3D4450",
+   "hose": "#3D4450",
+   "schuhe": "weiss",
+   "extras": [
+    "anime_langschal",
+    "anime_kupferspulen"
+   ],
+   "extra_farbe": "#4F7BE8"
+  },
+  "jaro2": {
+   "name": "Jaro Funkenfaust (Ladung leer)",
+   "alter": "teen",
+   "haut": "gebraeunt",
+   "haare": "anime_antenne",
+   "haarfarbe": "#1d1d22",
+   "augenfarbe": "#3a2414",
+   "oberteil": "#3D4450",
+   "hose": "#3D4450",
+   "schuhe": "weiss",
+   "extras": [
+    "anime_langschal",
+    "anime_kupferspulen_leer"
+   ],
+   "extra_farbe": "#4F7BE8"
+  },
+  "grollo": {
+   "name": "Grollo der Berg",
+   "koerper": "anime_grollo",
+   "stein": "#5d636e"
+  },
+  "vogel": {
+   "name": "Grollos kleiner Vogel",
+   "koerper": "vogel",
+   "gefieder": "#8a5a33",
+   "bauch": "#f0dcb4",
+   "schnabel": "#ffa62b",
+   "groesse": 0.95
+  }
+ },
+ "szenen": [
+  {
+   "id": "augen",
+   "ort": "anime_steinbruch",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      1.0,
+      0,
+      4.5
+     ],
+     "richtung": 180,
+     "ausdruck": "entschlossen"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "ausdruck": "anime_augen_zu"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "anime_kampfstellung",
+     "von": "start",
+     "bis": "S02"
+    },
+    {
+     "wer": "grollo",
+     "ausdruck": "entschlossen",
+     "von": "S01+0.95"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "an": "jaro.kopf",
+     "von": "start",
+     "bis": "S01+0.72",
+     "radius": 0.85,
+     "anzahl": 5,
+     "staerke": 1.0
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "start",
+     "bis": "S01+0.7",
+     "innen": 0.66,
+     "deckkraft": 0.45
+    },
+    {
+     "typ": "leuchten",
+     "an": "grollo.augen",
+     "von": "S01+0.95",
+     "bis": "S02",
+     "farbe": "#c8f56a",
+     "staerke": 0.8
+    },
+    {
+     "typ": "puff",
+     "an": "grollo.kopf",
+     "von": "S01+0.9",
+     "farbe": "#8f8a80",
+     "staerke": 0.45,
+     "anzahl": 7,
+     "notiz": "Kiesel rieseln von der Steinbraue"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "detail",
+      "ziel": "jaro.augen",
+      "abstand": 1.7,
+      "winkel": 0,
+      "freie_sicht": false,
+      "bewegung": "schnell_ran",
+      "bild_y": 0.26
+     },
+     "notiz": "Hook: Jaros Augen ganz nah, magenta Funken knistern (der kleine Funke)"
+    },
+    {
+     "von": "S01+0.7",
+     "kamera": {
+      "pos": [
+       -0.5,
+       3.57,
+       0.25
+      ],
+      "pos_ende": [
+       -0.5,
+       3.55,
+       -0.35
+      ],
+      "blick": [
+       -0.5,
+       3.5,
+       -2.0
+      ],
+      "fov": 30
+     },
+     "notiz": "Grollos Steinaugen gehen auf und leuchten hellgrün (der riesige Berg) – Endprüfung 20.12.: Kamera 18 cm tiefer, damit die Augen über dem Untertitel-Band liegen"
+    }
+   ]
+  },
+  {
+   "id": "auftakt",
+   "von": "S02",
+   "ort": "anime_steinbruch",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      -1.6,
+      0,
+      3.6
+     ],
+     "richtung": 170,
+     "ausdruck": "entschlossen"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "ausdruck": "entschlossen"
+    },
+    "vogel": {
+     "pos": [
+      -1.55,
+      3.69,
+      -2.9
+     ],
+     "richtung": 30,
+     "ausdruck": "freude"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "anime_kampfstellung",
+     "von": "S02",
+     "bis": "S03"
+    },
+    {
+     "wer": "grollo",
+     "was": "arme_verschraenken",
+     "von": "S02+0.3",
+     "bis": "S03"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "pos": [
+      -1.0,
+      0,
+      0.6
+     ],
+     "von": "S02+0.15",
+     "dauer": 1.6,
+     "staerke": 1.5
+    },
+    {
+     "typ": "leuchten",
+     "an": "grollo.augen",
+     "von": "S02",
+     "bis": "S03",
+     "farbe": "#c8f56a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       0.9,
+       33
+      ],
+      "pos_ende": [
+       1.4,
+       0.95,
+       30.5
+      ],
+      "blick": [
+       -0.6,
+       2.2,
+       -3
+      ],
+      "fov": 14
+     },
+     "notiz": "Tele-Blick hinter Jaro: Grollo steht wie ein Berg im Steinbruch, Jaro winzig davor"
+    }
+   ]
+  },
+  {
+   "id": "vogel",
+   "von": "S03",
+   "ort": "anime_steinbruch",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "ausdruck": "freude"
+    },
+    "vogel": {
+     "pos": [
+      -1.55,
+      3.69,
+      -2.9
+     ],
+     "richtung": 30,
+     "ausdruck": "freude"
+    },
+    "jaro": {
+     "pos": [
+      3.6,
+      0,
+      6.5
+     ],
+     "richtung": 200,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "grollo",
+     "was": "anschauen",
+     "ziel": "vogel",
+     "von": "S03",
+     "bis": "S03+1.0"
+    },
+    {
+     "wer": "vogel",
+     "was": "flattern",
+     "von": "S03+0.15",
+     "dauer": 0.6
+    },
+    {
+     "wer": "grollo",
+     "was": "zeigen",
+     "ziel": "fels_sicher",
+     "hand": "rechts",
+     "von": "S03+0.9",
+     "dauer": 1.2
+    },
+    {
+     "wer": "vogel",
+     "was": "fliegen_zu",
+     "ziel": "fels_sicher",
+     "von": "S03+0.9",
+     "bis": "S03+1.75",
+     "bogen": 0.8
+    },
+    {
+     "wer": "grollo",
+     "was": "anschauen",
+     "ziel": "fels_sicher",
+     "von": "S03+1.0",
+     "bis": "S04"
+    },
+    {
+     "wer": "grollo",
+     "was": "nicken",
+     "von": "S03+1.8",
+     "dauer": 0.55
+    },
+    {
+     "wer": "vogel",
+     "was": "winken",
+     "von": "S03+1.85",
+     "dauer": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "noten",
+     "an": "vogel",
+     "von": "S03+0.1",
+     "dauer": 0.9,
+     "anzahl": 5,
+     "staerke": 0.5
+    },
+    {
+     "typ": "herzen",
+     "an": "vogel",
+     "von": "S03+1.8",
+     "bis": "S04",
+     "anzahl": 3,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.7,
+       3.95,
+       0.9
+      ],
+      "blick": [
+       -1.05,
+       3.65,
+       -2.5
+      ],
+      "fov": 40
+     },
+     "notiz": "Grollo lächelt seinen kleinen Vogel im Nest auf der Schulter an"
+    },
+    {
+     "von": "S03+0.95",
+     "kamera": {
+      "pos": [
+       -2.2,
+       2.7,
+       5.8
+      ],
+      "blick": [
+       -1.9,
+       2.6,
+       -2.4
+      ],
+      "fov": 55
+     },
+     "notiz": "Grollo zeigt auf den sicheren Felsen, der Vogel fliegt hin, Grollo nickt"
+    }
+   ]
+  },
+  {
+   "id": "jaro_intro",
+   "von": "S04",
+   "ort": "anime_steinbruch",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      0.8,
+      0,
+      3.4
+     ],
+     "richtung": 10,
+     "ausdruck": "grinsen"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "anime_kampfstellung",
+     "von": "S04",
+     "bis": "S04+0.95",
+     "tempo": 1.3
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_schlag",
+     "hand": "rechts",
+     "von": "S04+0.95",
+     "dauer": 0.75,
+     "staerke": 1.2
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_kampfstellung",
+     "von": "S04+1.6",
+     "bis": "S05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "an": "jaro.hand_rechts",
+     "von": "S04",
+     "bis": "S04+0.95",
+     "radius": 0.3,
+     "anzahl": 6
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "jaro.hand_links",
+     "von": "S04+0.3",
+     "bis": "S04+0.95",
+     "radius": 0.28,
+     "anzahl": 5
+    },
+    {
+     "typ": "funkeln",
+     "an": "jaro",
+     "von": "S04+0.95",
+     "bis": "S05",
+     "farbe": "#ff2d95",
+     "anzahl": 16,
+     "staerke": 0.6
+    },
+    {
+     "typ": "anime_aura",
+     "an": "jaro",
+     "von": "S04",
+     "bis": "S04+0.95",
+     "staerke": 0.7,
+     "anzahl": 24
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S04+0.95",
+     "bis": "S04+1.55",
+     "innen": 0.6,
+     "deckkraft": 0.45
+    },
+    {
+     "typ": "anime_aufprall",
+     "an": "jaro.hand_rechts",
+     "von": "S04+1.28",
+     "dauer": 0.3,
+     "farbe": "#ff2d95",
+     "staerke": 0.45,
+     "strahlen": 12
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "frosch",
+      "ziel": "jaro",
+      "bewegung": "ranfahren"
+     },
+     "uebergang": "weissblitz",
+     "notiz": "Heldenbild von unten: Jaro, Schal, Funkenfäuste – Grollo groß im Hintergrund"
+    },
+    {
+     "von": "S04+0.95",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "jaro",
+      "winkel": 0,
+      "freie_sicht": false,
+      "abstand": 1.25,
+      "bewegung": "statisch"
+     },
+     "notiz": "Funkenfaust: Schlag direkt auf die Kamera zu"
+    }
+   ]
+  },
+  {
+   "id": "sprint",
+   "von": "S05",
+   "ort": "anime_steinbruch",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      8.0,
+      0,
+      3.9
+     ],
+     "richtung": -90,
+     "ausdruck": "entschlossen"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 15,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "rennen_zu",
+     "ziel": [
+      1.2,
+      0,
+      3.6
+     ],
+     "von": "S05",
+     "bis": "S05+1.05"
+    },
+    {
+     "wer": "jaro",
+     "was": "rennen_zu",
+     "ziel": [
+      -3.6,
+      0,
+      1.4
+     ],
+     "von": "S05+1.05",
+     "bis": "S06"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "tempo_linien",
+     "an": "jaro",
+     "von": "S05",
+     "bis": "S06",
+     "anzahl": 26
+    },
+    {
+     "typ": "funkeln",
+     "an": "jaro.fuesse",
+     "von": "S05",
+     "bis": "S06",
+     "farbe": "#ff2d95",
+     "anzahl": 40,
+     "staerke": 1.2
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "jaro.hand_rechts",
+     "von": "S05",
+     "bis": "S05+1.05",
+     "radius": 0.25,
+     "anzahl": 3
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "jaro",
+     "von": "S05+1.05",
+     "bis": "S06",
+     "radius": 0.75,
+     "anzahl": 9,
+     "staerke": 1.1
+    },
+    {
+     "typ": "anime_aura",
+     "an": "jaro",
+     "von": "S05+1.05",
+     "bis": "S06",
+     "staerke": 1.0,
+     "anzahl": 36
+    },
+    {
+     "typ": "staubwolke",
+     "an": "jaro.fuesse",
+     "von": "S05+0.1",
+     "dauer": 1.6,
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       7.2,
+       1.1,
+       9.9
+      ],
+      "pos_ende": [
+       1.8,
+       1.1,
+       9.6
+      ],
+      "blick": [
+       7.7,
+       1.0,
+       3.9
+      ],
+      "blick_ende": [
+       1.5,
+       1.0,
+       3.6
+      ],
+      "fov": 40,
+      "easing": "linear"
+     },
+     "notiz": "seitliche Mitfahrt: Jaro sprintet, Funkenspur am Boden"
+    },
+    {
+     "von": "S05+1.05",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "jaro",
+      "winkel": 0,
+      "freie_sicht": false,
+      "bewegung": "statisch"
+     },
+     "notiz": "je mehr er rennt, desto mehr Funken: Aura und Blitze"
+    }
+   ]
+  },
+  {
+   "id": "blickduell",
+   "von": "S06",
+   "ort": "anime_steinbruch",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      -0.5,
+      0,
+      1.8
+     ],
+     "richtung": 150,
+     "ausdruck": "entschlossen",
+     "blick": "grollo"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 30,
+     "ausdruck": "entschlossen",
+     "blick": "jaro"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "anime_kampfstellung",
+     "von": "S06",
+     "bis": "S07"
+    },
+    {
+     "wer": "grollo",
+     "was": "anime_kampfstellung",
+     "von": "S06",
+     "bis": "S07",
+     "tempo": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "pos": [
+      -0.5,
+      0,
+      -0.6
+     ],
+     "von": "S06",
+     "bis": "S07",
+     "staerke": 1.3
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "jaro.hand_rechts",
+     "von": "S06",
+     "bis": "S07",
+     "radius": 0.25,
+     "anzahl": 4
+    },
+    {
+     "typ": "leuchten",
+     "an": "grollo.augen",
+     "von": "S06",
+     "bis": "S07",
+     "farbe": "#c8f56a",
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       13.5,
+       1.7,
+       -1.5
+      ],
+      "blick": [
+       -0.5,
+       2.1,
+       -1.4
+      ],
+      "fov": 48,
+      "bewegung": "statisch"
+     },
+     "notiz": "Blickduell von der Seite: klein links, riesig rechts, Staub zwischen ihnen"
+    }
+   ]
+  },
+  {
+   "id": "zusammenprall",
+   "von": "S07",
+   "ort": "anime_steinbruch",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      -1.6,
+      0,
+      4.4
+     ],
+     "richtung": 180,
+     "ausdruck": "entschlossen"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "grollo",
+     "was": "anime_ausholen",
+     "von": "S07",
+     "bis": "S07+0.42"
+    },
+    {
+     "wer": "grollo",
+     "was": "anime_schlag",
+     "von": "S07+0.32",
+     "dauer": 0.9,
+     "hoehe": -0.45,
+     "staerke": 1.1
+    },
+    {
+     "wer": "jaro",
+     "was": "fliegen_zu",
+     "ziel": [
+      -1.75,
+      0,
+      0.35
+     ],
+     "hoehe": 1.45,
+     "bogen": 0.5,
+     "stil": "superheld",
+     "von": "S07",
+     "bis": "S07+0.62"
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_schlag",
+     "hand": "rechts",
+     "von": "S07+0.42",
+     "dauer": 0.75,
+     "staerke": 1.2
+    },
+    {
+     "wer": "jaro",
+     "was": "landen",
+     "ziel": [
+      -1.6,
+      0,
+      2.2
+     ],
+     "art": "plumps",
+     "von": "S07+1.05",
+     "bis": "S07+1.55"
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_kampfstellung",
+     "von": "S07+1.6",
+     "bis": "S08"
+    },
+    {
+     "wer": "grollo",
+     "was": "anime_kampfstellung",
+     "von": "S07+1.3",
+     "bis": "S08",
+     "tempo": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "an": "grollo.hand_rechts",
+     "von": "S07",
+     "bis": "S07+0.75",
+     "farbe": "#c8f56a",
+     "staerke": 1.2
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "jaro.hand_rechts",
+     "von": "S07",
+     "bis": "S07+0.75",
+     "radius": 0.35,
+     "anzahl": 6
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S07+0.55",
+     "bis": "S07+1.2",
+     "innen": 0.42,
+     "deckkraft": 0.55
+    },
+    {
+     "typ": "anime_aufprall",
+     "pos": [
+      -1.68,
+      2.58,
+      -0.55
+     ],
+     "von": "S07+0.76",
+     "dauer": 0.5,
+     "farbe": "#ff2d95",
+     "farbe2": "#ffffff",
+     "staerke": 1.15
+    },
+    {
+     "typ": "anime_druckwelle",
+     "pos": [
+      -1.68,
+      0,
+      -0.55
+     ],
+     "von": "S07+0.78",
+     "bis": "S08",
+     "radius": 17,
+     "hoehe": 2.0,
+     "staerke": 1.6,
+     "farbe": "#ffc2e2"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      -1.68,
+      0,
+      -0.25000000000000006
+     ],
+     "von": "S07+0.8",
+     "dauer": 1.3,
+     "staerke": 2.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "frosch",
+      "ziel": "grollo",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Grollo holt aus, die Faust leuchtet"
+    },
+    {
+     "von": "S07+0.55",
+     "kamera": {
+      "pos": [
+       5.6,
+       2.5,
+       -0.9
+      ],
+      "blick": [
+       -1.7,
+       2.5,
+       -1.2
+      ],
+      "fov": 50,
+      "bewegung": "wackeln",
+      "staerke": 0.6
+     },
+     "uebergang": "weissblitz",
+     "notiz": "Aufprall-Bild: kleine Funkenfaust gegen riesige Steinfaust"
+    },
+    {
+     "von": "S07+1.3",
+     "kamera": {
+      "pos": [
+       12,
+       11,
+       16
+      ],
+      "pos_ende": [
+       11,
+       10,
+       14.5
+      ],
+      "blick": [
+       -2,
+       0,
+       -1
+      ],
+      "fov": 55,
+      "bewegung": "wackeln",
+      "staerke": 0.45
+     },
+     "notiz": "die Druckwelle fegt als Ring durch den Steinbruch"
+    }
+   ]
+  },
+  {
+   "id": "schlagabtausch",
+   "von": "S08",
+   "ort": "anime_steinbruch",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      -0.25,
+      0,
+      -1.25
+     ],
+     "richtung": 180,
+     "ausdruck": "entschlossen"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "ausdruck": "gelangweilt"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "anime_schlag",
+     "hand": "rechts",
+     "von": "S08",
+     "dauer": 0.34,
+     "staerke": 1.1
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_schlag",
+     "hand": "links",
+     "von": "S08+0.28",
+     "dauer": 0.34,
+     "staerke": 1.1
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_schlag",
+     "hand": "rechts",
+     "von": "S08+0.56",
+     "dauer": 0.34,
+     "staerke": 1.1
+    },
+    {
+     "wer": "grollo",
+     "was": "arme_verschraenken",
+     "von": "S08",
+     "bis": "S08+0.8"
+    },
+    {
+     "wer": "grollo",
+     "ausdruck": "entschlossen",
+     "von": "S08+0.8"
+    },
+    {
+     "wer": "grollo",
+     "was": "anime_schlag",
+     "hand": "rechts",
+     "hoehe": -1,
+     "staerke": 1.3,
+     "von": "S08+0.85",
+     "dauer": 0.9
+    },
+    {
+     "wer": "jaro",
+     "ausdruck": "schock",
+     "von": "S08+1.2"
+    },
+    {
+     "wer": "jaro",
+     "was": "springen",
+     "hoehe": 1.0,
+     "ziel": [
+      1.6,
+      0,
+      0.6
+     ],
+     "von": "S08+1.23",
+     "dauer": 0.75
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aufprall",
+     "pos": [
+      -0.32,
+      1.3,
+      -1.95
+     ],
+     "von": "S08+0.12",
+     "dauer": 0.25,
+     "farbe": "#ff2d95",
+     "staerke": 0.55,
+     "strahlen": 10
+    },
+    {
+     "typ": "anime_aufprall",
+     "pos": [
+      -0.12,
+      1.3,
+      -1.95
+     ],
+     "von": "S08+0.4",
+     "dauer": 0.25,
+     "farbe": "#ff2d95",
+     "staerke": 0.55,
+     "strahlen": 10
+    },
+    {
+     "typ": "anime_aufprall",
+     "pos": [
+      -0.32,
+      1.35,
+      -1.95
+     ],
+     "von": "S08+0.68",
+     "dauer": 0.25,
+     "farbe": "#ff2d95",
+     "staerke": 0.6,
+     "strahlen": 10
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "jaro",
+     "von": "S08",
+     "bis": "S08+0.9",
+     "radius": 0.55,
+     "anzahl": 5
+    },
+    {
+     "typ": "anime_risse",
+     "pos": [
+      -1.7,
+      0,
+      -1.55
+     ],
+     "von": "S08+1.22",
+     "bis": "S09",
+     "radius": 3.4,
+     "farbe": "#c8f56a"
+    },
+    {
+     "typ": "anime_aufprall",
+     "pos": [
+      -1.7,
+      0.3,
+      -1.55
+     ],
+     "von": "S08+1.22",
+     "dauer": 0.45,
+     "farbe": "#c8f56a",
+     "farbe2": "#ffffff",
+     "staerke": 1.4
+    },
+    {
+     "typ": "anime_druckwelle",
+     "pos": [
+      -1.7,
+      0,
+      -1.55
+     ],
+     "von": "S08+1.24",
+     "bis": "S09",
+     "radius": 7,
+     "hoehe": 0.9,
+     "farbe": "#c8f56a"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      -1.7,
+      0,
+      -1.55
+     ],
+     "von": "S08+1.24",
+     "dauer": 0.9,
+     "staerke": 2.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       3.3,
+       1.25,
+       2.6
+      ],
+      "blick": [
+       -0.5,
+       2.0,
+       -2.0
+      ],
+      "fov": 58,
+      "bewegung": "statisch"
+     },
+     "notiz": "Jaro ist schneller: drei blitzschnelle Schläge, Grollo verschränkt gelangweilt die Arme"
+    },
+    {
+     "von": "S08+0.85",
+     "kamera": {
+      "pos": [
+       -4.8,
+       0.6,
+       3.3
+      ],
+      "blick": [
+       -0.8,
+       2.0,
+       -1.8
+      ],
+      "fov": 56,
+      "bewegung": "wackeln",
+      "staerke": 0.35
+     },
+     "notiz": "Grollo ist stärker: eine Faust in den Boden, Jaro wird hochgeworfen"
+    }
+   ]
+  },
+  {
+   "id": "saeulenbeben",
+   "von": "S09",
+   "ort": "anime_steinbruch",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "richtung": -128,
+     "ausdruck": "entschlossen"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 25,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      -0.95,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 1.0
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      -1.45,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 1.0
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      -1.95,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 1.0
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      -2.45,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 1.0
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      -2.95,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 1.0
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      -3.45,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 1.0
+    },
+    {
+     "id": "kiesel0",
+     "typ": "anime_kiesel",
+     "pos": [
+      -1.9,
+      0.02,
+      -1.7
+     ],
+     "groesse_m": 0.22
+    },
+    {
+     "id": "kiesel1",
+     "typ": "anime_kiesel",
+     "pos": [
+      0.8,
+      0.02,
+      -1.9
+     ],
+     "groesse_m": 0.18
+    },
+    {
+     "id": "kiesel2",
+     "typ": "anime_kiesel",
+     "pos": [
+      -1.1,
+      0.02,
+      -1.1
+     ],
+     "groesse_m": 0.16
+    },
+    {
+     "id": "kiesel3",
+     "typ": "anime_kiesel",
+     "pos": [
+      0.2,
+      0.02,
+      -1.0
+     ],
+     "groesse_m": 0.24
+    },
+    {
+     "id": "kiesel4",
+     "typ": "anime_kiesel",
+     "pos": [
+      -2.4,
+      0.02,
+      -2.6
+     ],
+     "groesse_m": 0.17
+    },
+    {
+     "id": "kiesel5",
+     "typ": "anime_kiesel",
+     "pos": [
+      1.4,
+      0.02,
+      -2.7
+     ],
+     "groesse_m": 0.2
+    },
+    {
+     "id": "kiesel6",
+     "typ": "anime_kiesel",
+     "pos": [
+      -0.4,
+      0.02,
+      -0.6
+     ],
+     "groesse_m": 0.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "grollo",
+     "was": "anime_stampfen",
+     "bein": "rechts",
+     "von": "S09",
+     "dauer": 1.4,
+     "heben": 0.64
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_kampfstellung",
+     "von": "S09",
+     "bis": "S10+0.75"
+    },
+    {
+     "wer": "jaro",
+     "ausdruck": "schock",
+     "von": "S10+0.65"
+    },
+    {
+     "wer": "jaro",
+     "was": "fliegen_zu",
+     "ziel": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "bogen": 0,
+     "von": "S10+0.75",
+     "bis": "S10+0.91"
+    },
+    {
+     "wer": "jaro",
+     "was": "fliegen_zu",
+     "ziel": [
+      8.8,
+      0,
+      4.6
+     ],
+     "hoehe": 0.62,
+     "bogen": 4.0,
+     "von": "S10+0.93",
+     "bis": "S10+2.45"
+    },
+    {
+     "wer": "jaro",
+     "was": "salto",
+     "richtung": "rueckwaerts",
+     "hoehe": 0,
+     "von": "S10+1.2",
+     "dauer": 0.9
+    },
+    {
+     "wer": "jaro",
+     "was": "umfallen",
+     "nach": "hinten",
+     "von": "S10+2.45",
+     "dauer": 0.45
+    },
+    {
+     "wer": "jaro",
+     "ausdruck": "schwindelig",
+     "von": "S10+2.45"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schweben",
+     "requisiten": [
+      "kiesel0",
+      "kiesel1",
+      "kiesel2",
+      "kiesel3",
+      "kiesel4",
+      "kiesel5",
+      "kiesel6"
+     ],
+     "von": "S09",
+     "dauer": 0.9,
+     "hoehe": 0.9,
+     "wackeln": 0.12
+    },
+    {
+     "typ": "leuchten",
+     "an": "grollo.fuesse",
+     "von": "S09",
+     "bis": "S09+1.13",
+     "farbe": "#c8f56a",
+     "staerke": 1.5
+    },
+    {
+     "typ": "anime_aura",
+     "an": "grollo",
+     "von": "S09",
+     "bis": "S09+1.1",
+     "farbe": "#c8f56a",
+     "farbe2": "#ffffff",
+     "staerke": 0.8,
+     "anzahl": 40
+    },
+    {
+     "typ": "anime_risse",
+     "pos": [
+      -1.3,
+      0,
+      -2.3
+     ],
+     "von": "S09+1.13",
+     "bis": "S11",
+     "radius": 4.6,
+     "farbe": "#c8f56a"
+    },
+    {
+     "typ": "lichtblitz",
+     "pos": [
+      -1.3,
+      0.4,
+      -2.3
+     ],
+     "von": "S09+1.13",
+     "farbe": "#c8f56a",
+     "staerke": 1.4
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      -1.3,
+      0,
+      -2.3
+     ],
+     "von": "S09+1.13",
+     "dauer": 1.0,
+     "staerke": 2.0
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "saeule0",
+     "nach": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "von": "S10+0.10",
+     "dauer": 0.16,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "von": "S10+0.10",
+     "dauer": 0.7,
+     "staerke": 1.1
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      3.12,
+      0.9,
+      -0.17
+     ],
+     "von": "S10+0.20",
+     "farbe": "#9a9488",
+     "staerke": 0.6,
+     "anzahl": 6
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "saeule1",
+     "nach": [
+      3.76,
+      0,
+      0.33
+     ],
+     "von": "S10+0.23",
+     "dauer": 0.16,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "von": "S10+0.23",
+     "dauer": 0.7,
+     "staerke": 1.1
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      3.76,
+      1.4,
+      0.33
+     ],
+     "von": "S10+0.33",
+     "farbe": "#9a9488",
+     "staerke": 0.6,
+     "anzahl": 6
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "saeule2",
+     "nach": [
+      4.39,
+      0,
+      0.82
+     ],
+     "von": "S10+0.36",
+     "dauer": 0.16,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "von": "S10+0.36",
+     "dauer": 0.7,
+     "staerke": 1.1
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      4.39,
+      1.9,
+      0.82
+     ],
+     "von": "S10+0.46",
+     "farbe": "#9a9488",
+     "staerke": 0.6,
+     "anzahl": 6
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "saeule3",
+     "nach": [
+      5.02,
+      0,
+      1.31
+     ],
+     "von": "S10+0.49",
+     "dauer": 0.16,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "von": "S10+0.49",
+     "dauer": 0.7,
+     "staerke": 1.1
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      5.02,
+      2.4,
+      1.31
+     ],
+     "von": "S10+0.59",
+     "farbe": "#9a9488",
+     "staerke": 0.6,
+     "anzahl": 6
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "saeule4",
+     "nach": [
+      5.65,
+      0,
+      1.8
+     ],
+     "von": "S10+0.62",
+     "dauer": 0.16,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "von": "S10+0.62",
+     "dauer": 0.7,
+     "staerke": 1.1
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      5.65,
+      2.9,
+      1.8
+     ],
+     "von": "S10+0.72",
+     "farbe": "#9a9488",
+     "staerke": 0.6,
+     "anzahl": 6
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "saeule5",
+     "nach": [
+      6.28,
+      0,
+      2.3
+     ],
+     "von": "S10+0.75",
+     "dauer": 0.16,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "von": "S10+0.75",
+     "dauer": 0.7,
+     "staerke": 1.1
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      6.28,
+      3.4,
+      2.3
+     ],
+     "von": "S10+0.85",
+     "farbe": "#9a9488",
+     "staerke": 0.6,
+     "anzahl": 6
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S10+1.03",
+     "bis": "S10+1.8",
+     "innen": 0.5,
+     "deckkraft": 0.4
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      8.8,
+      0.62,
+      4.6
+     ],
+     "von": "S10+2.45",
+     "bis": "S11",
+     "staerke": 1.6
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      8.8,
+      0.62,
+      4.6
+     ],
+     "von": "S10+2.47",
+     "farbe": "#d8ccb4",
+     "staerke": 1.3,
+     "anzahl": 14
+    },
+    {
+     "typ": "sterne",
+     "an": "jaro.kopf",
+     "von": "S10+2.55",
+     "bis": "S11",
+     "staerke": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "frosch",
+      "ziel": "grollo",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Säulenbeben: der Fuß geht hoch, grünes Licht, Kiesel schweben"
+    },
+    {
+     "von": "S09+1.0",
+     "kamera": {
+      "pos": [
+       0.9,
+       4.6,
+       2.4
+      ],
+      "blick": [
+       -1.3,
+       0,
+       -1.6
+      ],
+      "fov": 52,
+      "bewegung": "wackeln",
+      "staerke": 0.3
+     },
+     "notiz": "Stampf: Sechseck-Risse leuchten im Boden"
+    },
+    {
+     "von": "S10",
+     "kamera": {
+      "pos": [
+       0.2,
+       2.4,
+       8.6
+      ],
+      "blick": [
+       5.0,
+       2.0,
+       1.2
+      ],
+      "fov": 55,
+      "bewegung": "wackeln",
+      "staerke": 0.25
+     },
+     "notiz": "Säulen schießen nacheinander hoch wie eine Treppe – die letzte wirft Jaro hoch"
+    },
+    {
+     "von": "S10+1.05",
+     "kamera": {
+      "pos": [
+       6.4,
+       0.4,
+       8.6
+      ],
+      "blick": "jaro",
+      "fov": 58,
+      "bewegung": "statisch"
+     },
+     "notiz": "Jaro fliegt hoch, Salto vor dem Himmel"
+    },
+    {
+     "von": "S10+1.8",
+     "kamera": {
+      "pos": [
+       12.2,
+       2.4,
+       9.8
+      ],
+      "blick": [
+       8.8,
+       1.0,
+       4.6
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "er landet weich im Kies"
+    }
+   ]
+  },
+  {
+   "id": "tiefpunkt",
+   "von": "S11",
+   "ort": "anime_steinbruch",
+   "licht": {
+    "stimmung": "goldene_stunde",
+    "wechsel": [
+     {
+      "zu": "anime_abendrot",
+      "von": "S11",
+      "dauer": 2.4
+     }
+    ]
+   },
+   "figuren": {
+    "jaro2": {
+     "pos": [
+      8.8,
+      0.62,
+      4.6
+     ],
+     "richtung": 120,
+     "haltung": "liegen",
+     "ausdruck": "erschoepft"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 50,
+     "ausdruck": "neutral",
+     "blick": "jaro2"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "grollo",
+     "was": "gehen_zu",
+     "ziel": [
+      0.5,
+      0,
+      -2.2
+     ],
+     "von": "S12-0.1",
+     "bis": "S13"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "an": "jaro2.hand_rechts",
+     "von": "S11",
+     "bis": "S11+0.45",
+     "radius": 0.2,
+     "anzahl": 2,
+     "takt": 0.12
+    },
+    {
+     "typ": "rauch",
+     "an": "jaro2.hand_rechts",
+     "von": "S11+0.4",
+     "dauer": 0.9,
+     "farbe": "#8a8580",
+     "staerke": 0.35,
+     "anzahl": 8
+    },
+    {
+     "typ": "rauch",
+     "an": "jaro2.hand_links",
+     "von": "S11+0.5",
+     "dauer": 0.8,
+     "farbe": "#8a8580",
+     "staerke": 0.3,
+     "anzahl": 6
+    },
+    {
+     "typ": "leuchten",
+     "an": "grollo.augen",
+     "von": "S12",
+     "bis": "S13",
+     "farbe": "#c8f56a",
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "vogel",
+      "ziel": "jaro2",
+      "bewegung": "ranfahren",
+      "staerke": 0.6
+     },
+     "notiz": "Jaro liegt im Kies, die Funken gehen aus"
+    },
+    {
+     "von": "S12",
+     "kamera": {
+      "pos": [
+       11.6,
+       2.0,
+       2.0
+      ],
+      "blick": [
+       -0.5,
+       3.0,
+       -3.0
+      ],
+      "fov": 32,
+      "bewegung": "statisch"
+     },
+     "notiz": "Ist der Kampf vorbei? Grollo kommt langsam näher, die Augen glühen"
+    }
+   ]
+  },
+  {
+   "id": "augen_auf",
+   "von": "S13",
+   "ort": "anime_steinbruch",
+   "licht": "anime_abendrot",
+   "figuren": {
+    "jaro2": {
+     "pos": [
+      8.8,
+      0.62,
+      4.6
+     ],
+     "richtung": 120,
+     "haltung": "liegen",
+     "ausdruck": "erschoepft"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jaro2",
+     "ausdruck": "entschlossen",
+     "von": "S13+0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "an": "jaro2.kopf",
+     "von": "S13+0.15",
+     "bis": "S13+0.55",
+     "radius": 0.4,
+     "anzahl": 4
+    },
+    {
+     "typ": "lichtblitz",
+     "an": "jaro2.augen",
+     "von": "S13+0.15",
+     "farbe": "#ff2d95",
+     "staerke": 0.25
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "detail",
+      "ziel": "jaro2.augen",
+      "abstand": 1.7,
+      "bewegung": "schnell_ran"
+     },
+     "notiz": "Jaros Augen gehen auf, ein Funke blitzt"
+    }
+   ]
+  },
+  {
+   "id": "aufladen",
+   "von": "S13+0.55",
+   "ort": "anime_steinbruch",
+   "licht": "anime_abendrot",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      3.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "ausdruck": "entschlossen"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "ausdruck": "verwirrt"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "im_kreis_rennen",
+     "ziel": [
+      -0.5,
+      0,
+      -3
+     ],
+     "radius": 4.0,
+     "runden": 1.2,
+     "versatz": 90,
+     "von": "S13+0.55",
+     "bis": "S13+1.65"
+    },
+    {
+     "wer": "grollo",
+     "was": "drehen",
+     "um": 70,
+     "von": "S13+0.55",
+     "bis": "S13+1.65"
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_aufladen",
+     "von": "S13+1.68",
+     "bis": "S14",
+     "staerke": 1.3
+    },
+    {
+     "wer": "jaro",
+     "ausdruck": "grinsen",
+     "von": "S13+1.68"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_bodenring",
+     "an": "grollo",
+     "von": "S13+0.55",
+     "bis": "S14",
+     "radius": 4.0,
+     "start": 90,
+     "drehsinn": "links"
+    },
+    {
+     "typ": "tempo_linien",
+     "an": "jaro",
+     "von": "S13+0.55",
+     "bis": "S13+1.65"
+    },
+    {
+     "typ": "funkeln",
+     "an": "jaro.fuesse",
+     "von": "S13+0.55",
+     "bis": "S13+1.65",
+     "farbe": "#ff2d95",
+     "anzahl": 40
+    },
+    {
+     "typ": "anime_aura",
+     "an": "jaro",
+     "von": "S13+1.6",
+     "bis": "S14",
+     "staerke": 1.1,
+     "anzahl": 40
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "jaro.hand_rechts",
+     "von": "S13+1.6",
+     "bis": "S14",
+     "radius": 0.45,
+     "anzahl": 8,
+     "staerke": 1.2
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "jaro.hand_links",
+     "von": "S13+1.6",
+     "bis": "S14",
+     "radius": 0.45,
+     "anzahl": 8,
+     "staerke": 1.2
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13+1.65",
+     "bis": "S14",
+     "innen": 0.6,
+     "deckkraft": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -7.0,
+       9.5,
+       8.5
+      ],
+      "blick": [
+       -0.5,
+       0.5,
+       -2.6
+      ],
+      "fov": 55,
+      "bewegung": "statisch"
+     },
+     "notiz": "von schräg oben: Jaro rennt im Kreis, der magenta Ring leuchtet auf"
+    },
+    {
+     "von": "S13+1.65",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "jaro",
+      "winkel": 0,
+      "freie_sicht": false,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "aufgeladen: die Spulen glühen, Grinsen"
+    }
+   ]
+  },
+  {
+   "id": "zu_langsam",
+   "von": "S14",
+   "ort": "anime_steinbruch",
+   "licht": "anime_abendrot",
+   "figuren": {
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 40,
+     "ausdruck": "verwirrt"
+    },
+    "jaro": {
+     "pos": [
+      -4.6,
+      0,
+      -3.6
+     ],
+     "richtung": 110,
+     "ausdruck": "grinsen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 0.6
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "grollo",
+     "was": "drehen",
+     "um": -70,
+     "von": "S14",
+     "bis": "S15"
+    },
+    {
+     "wer": "jaro",
+     "was": "rennen_zu",
+     "ziel": [
+      1.8,
+      0,
+      -6.6
+     ],
+     "von": "S14+0.15",
+     "bis": "S14+1.2"
+    },
+    {
+     "wer": "grollo",
+     "was": "kopf_kratzen",
+     "von": "S14+0.6",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "tempo_linien",
+     "an": "jaro",
+     "von": "S14+0.25",
+     "bis": "S14+1.2",
+     "anzahl": 30
+    },
+    {
+     "typ": "funkeln",
+     "an": "jaro",
+     "von": "S14+0.25",
+     "bis": "S14+1.2",
+     "farbe": "#ff2d95",
+     "anzahl": 30
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.2,
+       8.6,
+       6.8
+      ],
+      "blick": [
+       -0.6,
+       1.4,
+       -4.4
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "Grollo dreht sich zu langsam (Fragezeichen) – Jaro flitzt hinter ihm vorbei"
+    }
+   ]
+  },
+  {
+   "id": "treppe",
+   "von": "S15",
+   "ort": "anime_steinbruch",
+   "licht": "anime_abendrot",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      2.26,
+      0,
+      -0.84
+     ],
+     "richtung": 52,
+     "ausdruck": "entschlossen"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 20,
+     "ausdruck": "verwirrt"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "fliegen_zu",
+     "ziel": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9400000000000001,
+     "bogen": 0.45,
+     "von": "S15+0.00",
+     "dauer": 0.18000000000000002
+    },
+    {
+     "wer": "jaro",
+     "was": "fliegen_zu",
+     "ziel": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.44,
+     "bogen": 0.45,
+     "von": "S15+0.20",
+     "dauer": 0.18000000000000002
+    },
+    {
+     "wer": "jaro",
+     "was": "fliegen_zu",
+     "ziel": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.94,
+     "bogen": 0.45,
+     "von": "S15+0.40",
+     "dauer": 0.18000000000000002
+    },
+    {
+     "wer": "jaro",
+     "was": "fliegen_zu",
+     "ziel": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.44,
+     "bogen": 0.45,
+     "von": "S15+0.60",
+     "dauer": 0.18000000000000002
+    },
+    {
+     "wer": "jaro",
+     "was": "fliegen_zu",
+     "ziel": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.94,
+     "bogen": 0.45,
+     "von": "S15+0.80",
+     "dauer": 0.18000000000000002
+    },
+    {
+     "wer": "jaro",
+     "was": "fliegen_zu",
+     "ziel": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.44,
+     "bogen": 0.45,
+     "von": "S15+1.00",
+     "dauer": 0.18000000000000002
+    },
+    {
+     "wer": "jaro",
+     "was": "drehen",
+     "richtung": -128,
+     "von": "S15+1.22",
+     "dauer": 0.25
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_aufladen",
+     "von": "S15+1.50",
+     "bis": "S16",
+     "staerke": 1.2
+    },
+    {
+     "wer": "grollo",
+     "ausdruck": "entschlossen",
+     "von": "S15+1.2"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "tempo_linien",
+     "an": "jaro",
+     "von": "S15",
+     "bis": "S15+1.20",
+     "anzahl": 22
+    },
+    {
+     "typ": "anime_aura",
+     "an": "jaro",
+     "von": "S15+1.20",
+     "bis": "S16",
+     "staerke": 1.1,
+     "anzahl": 40
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "jaro",
+     "von": "S15",
+     "bis": "S16",
+     "radius": 0.55,
+     "anzahl": 5
+    },
+    {
+     "typ": "lichtblitz",
+     "pos": [
+      3.12,
+      1.0,
+      -0.17
+     ],
+     "von": "S15+0.18",
+     "farbe": "#ff2d95",
+     "staerke": 0.45
+    },
+    {
+     "typ": "lichtblitz",
+     "pos": [
+      3.76,
+      1.5,
+      0.33
+     ],
+     "von": "S15+0.38",
+     "farbe": "#ff2d95",
+     "staerke": 0.45
+    },
+    {
+     "typ": "lichtblitz",
+     "pos": [
+      4.39,
+      2.0,
+      0.82
+     ],
+     "von": "S15+0.58",
+     "farbe": "#ff2d95",
+     "staerke": 0.45
+    },
+    {
+     "typ": "lichtblitz",
+     "pos": [
+      5.02,
+      2.5,
+      1.31
+     ],
+     "von": "S15+0.78",
+     "farbe": "#ff2d95",
+     "staerke": 0.45
+    },
+    {
+     "typ": "lichtblitz",
+     "pos": [
+      5.65,
+      3.0,
+      1.8
+     ],
+     "von": "S15+0.98",
+     "farbe": "#ff2d95",
+     "staerke": 0.45
+    },
+    {
+     "typ": "lichtblitz",
+     "pos": [
+      6.28,
+      3.5,
+      2.3
+     ],
+     "von": "S15+1.18",
+     "farbe": "#ff2d95",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.2,
+       2.4,
+       8.6
+      ],
+      "pos_ende": [
+       0.2,
+       3.4,
+       9.2
+      ],
+      "blick": [
+       4.0,
+       1.6,
+       0.6
+      ],
+      "blick_ende": [
+       5.4,
+       2.6,
+       1.6
+      ],
+      "fov": 52
+     },
+     "notiz": "seitlich: Jaro stürmt die Säulen hoch wie eine Treppe"
+    },
+    {
+     "von": "S15+1.25",
+     "kamera": {
+      "preset": "frosch",
+      "ziel": "jaro",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "oben auf der höchsten Säule vor dem Abendhimmel"
+    }
+   ]
+  },
+  {
+   "id": "dreisprung",
+   "von": "S16",
+   "ort": "anime_steinbruch",
+   "licht": "anime_abendrot",
+   "figuren": {
+    "jaro": {
+     "pos": [
+      6.28,
+      3.44,
+      2.3
+     ],
+     "richtung": -128,
+     "ausdruck": "entschlossen"
+    },
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 50,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "anime_drehschlag",
+     "hand": "rechts",
+     "hoehe": -0.6,
+     "von": "S16",
+     "dauer": 0.75
+    },
+    {
+     "wer": "grollo",
+     "was": "anime_ausholen",
+     "von": "S16+0.4",
+     "bis": "S17"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aura",
+     "an": "jaro",
+     "von": "S16",
+     "bis": "S16+0.8",
+     "staerke": 1.3,
+     "anzahl": 50
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "jaro.hand_rechts",
+     "von": "S16",
+     "bis": "S16+0.7",
+     "radius": 0.5,
+     "anzahl": 9,
+     "staerke": 1.3
+    },
+    {
+     "typ": "anime_dreisprung",
+     "pos": [
+      5.85,
+      4.4,
+      1.96
+     ],
+     "nach": [
+      0.85,
+      0,
+      -0.5
+     ],
+     "von_hand": true,
+     "von": "S16+0.5",
+     "bis": "S17",
+     "hoehe": 1.2,
+     "staerke": 1.4
+    },
+    {
+     "typ": "leuchten",
+     "an": "grollo",
+     "von": "S16+0.4",
+     "bis": "S17",
+     "farbe": "#c8f56a",
+     "staerke": 1.6
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S16+0.5",
+     "bis": "S17",
+     "innen": 0.62,
+     "deckkraft": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "nah",
+      "ziel": "jaro",
+      "winkel": 0,
+      "freie_sicht": false,
+      "bewegung": "schnell_ran"
+     },
+     "notiz": "Drehschlag oben auf der Säule"
+    },
+    {
+     "von": "S16+0.5",
+     "kamera": {
+      "pos": [
+       -2.4,
+       4.4,
+       9.4
+      ],
+      "blick": [
+       1.8,
+       1.2,
+       -1.2
+      ],
+      "fov": 55,
+      "bewegung": "statisch"
+     },
+     "notiz": "der Funke springt dreimal über den Boden auf Grollo zu"
+    }
+   ]
+  },
+  {
+   "id": "finale",
+   "von": "S17",
+   "ort": "anime_steinbruch",
+   "licht": "anime_abendrot",
+   "figuren": {
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 50,
+     "ausdruck": "entschlossen"
+    },
+    "jaro": {
+     "pos": [
+      6.28,
+      3.44,
+      2.3
+     ],
+     "richtung": -128,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 0.8
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "grollo",
+     "was": "anime_schlag",
+     "hand": "rechts",
+     "hoehe": -0.2,
+     "staerke": 1.3,
+     "von": "S17+0.2",
+     "dauer": 1.0
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_kampfstellung",
+     "von": "S17",
+     "bis": "S18"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aura",
+     "an": "grollo",
+     "von": "S17",
+     "bis": "S17+0.7",
+     "farbe": "#c8f56a",
+     "farbe2": "#ffffff",
+     "staerke": 1.0,
+     "anzahl": 50
+    },
+    {
+     "typ": "leuchten",
+     "an": "grollo.hand_rechts",
+     "von": "S17",
+     "bis": "S17+0.75",
+     "farbe": "#c8f56a",
+     "staerke": 2.0
+    },
+    {
+     "typ": "anime_aufprall",
+     "pos": [
+      0.85,
+      2.75,
+      -0.5
+     ],
+     "von": "S17+0.62",
+     "dauer": 0.55,
+     "farbe": "#ff2d95",
+     "farbe2": "#c8f56a",
+     "staerke": 1.25,
+     "strahlen": 22
+    },
+    {
+     "typ": "anime_kuppel",
+     "pos": [
+      0.85,
+      0,
+      -0.5
+     ],
+     "von": "S17+0.95",
+     "bis": "S18",
+     "radius": 16,
+     "farbe": "#ff2d95",
+     "farbe2": "#c8f56a",
+     "staerke": 1.6
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S17+0.55",
+     "bis": "S17+1.15",
+     "innen": 0.4,
+     "deckkraft": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "frosch",
+      "ziel": "grollo",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Grollo antwortet mit der leuchtenden Riesenfaust"
+    },
+    {
+     "von": "S17+0.58",
+     "kamera": {
+      "pos": [
+       5.25,
+       2.5,
+       3.1
+      ],
+      "blick": [
+       0.55,
+       2.5,
+       -0.9
+      ],
+      "fov": 52,
+      "bewegung": "wackeln",
+      "staerke": 0.7
+     },
+     "uebergang": "weissblitz",
+     "notiz": "Funke gegen Fels: Aufprall-Bild magenta gegen grün"
+    },
+    {
+     "von": "S17+1.15",
+     "kamera": {
+      "pos": [
+       24,
+       15,
+       26
+      ],
+      "blick": [
+       -1,
+       2,
+       -2
+      ],
+      "fov": 55,
+      "bewegung": "wackeln",
+      "staerke": 0.5
+     },
+     "notiz": "riesige Kuppel aus Funken und grünem Licht über dem Steinbruch"
+    }
+   ]
+  },
+  {
+   "id": "stille",
+   "von": "S18",
+   "ort": "anime_steinbruch",
+   "licht": "anime_abendrot",
+   "figuren": {
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 30,
+     "ausdruck": "schwindelig"
+    },
+    "jaro": {
+     "pos": [
+      2.6,
+      0,
+      0.6
+     ],
+     "richtung": -130,
+     "ausdruck": "erschoepft"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 0.3
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 0.3
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 0.3
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 0.3
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 0.3
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "anime_keuchen",
+     "von": "S18",
+     "bis": "S19"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "rauch",
+     "pos": [
+      1.0,
+      0,
+      -0.8
+     ],
+     "von": "S18",
+     "bis": "S19",
+     "farbe": "#d8ccb4",
+     "staerke": 3.0,
+     "anzahl": 24
+    },
+    {
+     "typ": "rauch",
+     "pos": [
+      -3.6,
+      0,
+      1.4
+     ],
+     "von": "S18",
+     "bis": "S19",
+     "farbe": "#cfc3ab",
+     "staerke": 2.4,
+     "anzahl": 18
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.4,
+       15,
+       6.0
+      ],
+      "blick": [
+       0.6,
+       0,
+       -1.2
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     },
+     "uebergang": {
+      "art": "weissblende",
+      "dauer": 0.6
+     },
+     "notiz": "Stille: Staub sinkt, zwei kleine Figuren"
+    }
+   ]
+  },
+  {
+   "id": "lachen",
+   "von": "S19",
+   "ort": "anime_steinbruch",
+   "licht": "anime_abendrot",
+   "figuren": {
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "ausdruck": "schwindelig"
+    },
+    "jaro": {
+     "pos": [
+      2.2,
+      0,
+      0.4
+     ],
+     "richtung": -60,
+     "ausdruck": "erschoepft"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "grollo",
+     "was": "hinsetzen",
+     "von": "S19",
+     "dauer": 0.75
+    },
+    {
+     "wer": "grollo",
+     "ausdruck": "lachen",
+     "von": "S19+0.95"
+    },
+    {
+     "wer": "grollo",
+     "was": "lachen",
+     "von": "S19+1.0",
+     "bis": "S20"
+    },
+    {
+     "wer": "jaro",
+     "was": "anime_keuchen",
+     "von": "S19",
+     "bis": "S19+1.2"
+    },
+    {
+     "wer": "jaro",
+     "ausdruck": "freude",
+     "von": "S19+1.3"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "pos": [
+      -0.5,
+      0,
+      -2.6
+     ],
+     "von": "S19+0.65",
+     "dauer": 1.0,
+     "staerke": 2.2
+    },
+    {
+     "typ": "puff",
+     "an": "grollo.kopf",
+     "von": "S19+1.3",
+     "farbe": "#8f8a80",
+     "staerke": 0.8,
+     "anzahl": 10
+    },
+    {
+     "typ": "puff",
+     "an": "grollo.kopf",
+     "von": "S19+1.8",
+     "farbe": "#8f8a80",
+     "staerke": 0.7,
+     "anzahl": 8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "halbtotale",
+      "ziel": [
+       "grollo",
+       "jaro"
+      ],
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "Grollo setzt sich hin – Plumps"
+    },
+    {
+     "von": "S19+1.15",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "grollo",
+      "bewegung": "ranfahren",
+      "staerke": 0.6
+     },
+     "notiz": "lacht wie ein Steinschlag"
+    }
+   ]
+  },
+  {
+   "id": "sieger",
+   "von": "S20",
+   "ort": "anime_steinbruch",
+   "licht": "anime_abendrot",
+   "figuren": {
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "haltung": "sitzen",
+     "ausdruck": "freude"
+    },
+    "jaro": {
+     "pos": [
+      1.6,
+      0,
+      0.6
+     ],
+     "richtung": -20,
+     "ausdruck": "jubel"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "anime_siegerpose",
+     "von": "S20",
+     "bis": "S21"
+    },
+    {
+     "wer": "grollo",
+     "was": "klatschen",
+     "von": "S20+0.9",
+     "bis": "S21"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "an": "jaro.hand_rechts",
+     "von": "S20",
+     "bis": "S20+1.1",
+     "radius": 0.35,
+     "anzahl": 5
+    },
+    {
+     "typ": "funkeln",
+     "an": "jaro",
+     "von": "S20",
+     "bis": "S21",
+     "farbe": "#ff2d95",
+     "anzahl": 30
+    },
+    {
+     "typ": "sterne",
+     "an": "jaro.hand_rechts",
+     "von": "S20+0.15",
+     "farbe": "#ff8cc6",
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "frosch",
+      "ziel": "jaro",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Sieger: Jaro reckt die Faust"
+    },
+    {
+     "von": "S20+0.95",
+     "kamera": {
+      "preset": "halbtotale",
+      "ziel": [
+       "jaro",
+       "grollo"
+      ],
+      "abstand": 0.95,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "Grollo klatscht – Respekt"
+    }
+   ]
+  },
+  {
+   "id": "faustgruss",
+   "von": "S21",
+   "ort": "anime_steinbruch",
+   "licht": "anime_abendrot",
+   "figuren": {
+    "grollo": {
+     "pos": [
+      -0.5,
+      0,
+      -3
+     ],
+     "richtung": 0,
+     "haltung": "sitzen",
+     "ausdruck": "freude"
+    },
+    "jaro": {
+     "pos": [
+      1.59,
+      0,
+      -0.67
+     ],
+     "richtung": -130,
+     "ausdruck": "freude"
+    },
+    "vogel": {
+     "spot": "fels_sicher",
+     "richtung": 60,
+     "ausdruck": "freude"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "saeule0",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.12,
+      0,
+      -0.17
+     ],
+     "hoehe": 0.9,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule1",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      3.76,
+      0,
+      0.33
+     ],
+     "hoehe": 1.4,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule2",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      4.39,
+      0,
+      0.82
+     ],
+     "hoehe": 1.9,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule3",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.02,
+      0,
+      1.31
+     ],
+     "hoehe": 2.4,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule4",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      5.65,
+      0,
+      1.8
+     ],
+     "hoehe": 2.9,
+     "radius": 0.6,
+     "glut": 0.2
+    },
+    {
+     "id": "saeule5",
+     "typ": "anime_basaltsaeule",
+     "pos": [
+      6.28,
+      0,
+      2.3
+     ],
+     "hoehe": 3.4,
+     "radius": 0.6,
+     "glut": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jaro",
+     "was": "anime_faustgruss",
+     "hand": "rechts",
+     "neigung": 45,
+     "von": "S21",
+     "bis": "S21+0.7"
+    },
+    {
+     "wer": "jaro",
+     "was": "platzieren",
+     "spot": [
+      1.3,
+      2.42,
+      -2.9
+     ],
+     "richtung": 10,
+     "haltung": "sitzen",
+     "von": "S21+0.7"
+    },
+    {
+     "wer": "grollo",
+     "was": "anime_faustgruss",
+     "hand": "links",
+     "neigung": -40,
+     "von": "S21",
+     "bis": "S21+1.3"
+    },
+    {
+     "wer": "vogel",
+     "was": "fliegen_zu",
+     "ziel": [
+      -1.55,
+      0,
+      -2.95
+     ],
+     "hoehe": 2.83,
+     "bogen": 1.0,
+     "von": "S21+0.7",
+     "bis": "S21+1.8"
+    },
+    {
+     "wer": "jaro",
+     "was": "anschauen",
+     "ziel": "vogel",
+     "von": "S21+1.25",
+     "bis": "S21+1.95"
+    },
+    {
+     "wer": "jaro",
+     "was": "winken",
+     "von": "S21+1.95",
+     "bis": "ende+0.6"
+    },
+    {
+     "wer": "grollo",
+     "ausdruck": "lachen",
+     "von": "S21+1.85"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "pos": [
+      1.36,
+      1.52,
+      -1.41
+     ],
+     "von": "S21+0.35",
+     "farbe": "#ff2d95",
+     "staerke": 0.45
+    },
+    {
+     "typ": "leuchten",
+     "pos": [
+      1.36,
+      1.52,
+      -1.41
+     ],
+     "von": "S21+0.35",
+     "dauer": 0.8,
+     "farbe": "#c8f56a",
+     "staerke": 0.7
+    },
+    {
+     "typ": "funkeln",
+     "pos": [
+      1.36,
+      1.52,
+      -1.41
+     ],
+     "von": "S21+0.35",
+     "dauer": 0.8,
+     "farbe": "#ff2d95",
+     "anzahl": 18,
+     "staerke": 0.7
+    },
+    {
+     "typ": "herzen",
+     "an": "vogel",
+     "von": "S21+1.85",
+     "bis": "ende+0.6",
+     "anzahl": 6,
+     "staerke": 0.6
+    },
+    {
+     "typ": "noten",
+     "an": "vogel",
+     "von": "S21+1.9",
+     "bis": "ende+0.6",
+     "anzahl": 5,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.9,
+       1.9,
+       0.05
+      ],
+      "blick": [
+       1.36,
+       1.52,
+       -1.41
+      ],
+      "fov": 40,
+      "bewegung": "statisch"
+     },
+     "notiz": "Faustgruß: kleine Faust an riesiger Steinfaust"
+    },
+    {
+     "von": "S21+0.7",
+     "kamera": {
+      "pos": [
+       2.6,
+       2.6,
+       5.4
+      ],
+      "pos_ende": [
+       5.5,
+       4.2,
+       12.5
+      ],
+      "blick": [
+       0.2,
+       2.2,
+       -2.2
+      ],
+      "fov": 48
+     },
+     "uebergang": {
+      "art": "ueberblendung",
+      "dauer": 0.4
+     },
+     "notiz": "der Vogel ist wieder zu Hause, Jaro sitzt auf Grollos Schulter – Sonnenuntergang, Kamera fährt langsam zurück"
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.9
+ }
+}

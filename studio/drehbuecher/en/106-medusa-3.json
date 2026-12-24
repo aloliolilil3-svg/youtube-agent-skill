@@ -1,0 +1,4827 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Monster Was Never Me. I'm Medusa.",
+ "geschichte": "en/106-medusa-3",
+ "zufall": 1063,
+ "figuren": {
+  "medusa": {
+   "name": "Medusa",
+   "alter": "teen",
+   "haut": "mittel",
+   "haare": "glatze",
+   "augenfarbe": "#3f9a4a",
+   "oberteil": "#7a4fa8",
+   "aermel": "keine",
+   "hose": "#5a3a80",
+   "schuhe": "#c98a3a",
+   "extras": [
+    "tunika",
+    "schlangenhaar"
+   ],
+   "extra_farbe": "#4f9a52"
+  },
+  "athena": {
+   "name": "Athena",
+   "koerper": "himmelsriese",
+   "faktor": 2.6,
+   "alter": "erwachsen",
+   "haut": "#e9e3d6",
+   "haare": "lang",
+   "haarfarbe": "#d8cfbd",
+   "augenfarbe": "#e0b030",
+   "oberteil": "#f2ede2",
+   "aermel": "keine",
+   "hose": "#e2dac9",
+   "schuhe": "#e0b030",
+   "extras": [
+    "tunika",
+    "athenahelm"
+   ],
+   "extra_farbe": "#f0c04a"
+  },
+  "niko": {
+   "name": "Niko",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "schwarz",
+   "augenfarbe": "#c4ccd4",
+   "oberteil": "#f2c14e",
+   "aermel": "kurz",
+   "unterteil": "shorts",
+   "hose": "#5a7ad0",
+   "schuhe": "#8a5a2a"
+  },
+  "greg": {
+   "name": "Greg",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "glatze",
+   "haarfarbe": "schwarz",
+   "oberteil": "#d8322c",
+   "aermel": "keine",
+   "hose": "#a02420",
+   "schuhe": "#8a5a2a",
+   "extras": [
+    "tunika",
+    "riesenschnauzer"
+   ],
+   "extra_farbe": "#3a2418"
+  },
+  "perseus": {
+   "name": "Perseus",
+   "alter": "teen",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#7a4a22",
+   "augenfarbe": "#3f7fd8",
+   "oberteil": "#f2efe6",
+   "aermel": "keine",
+   "hose": "#d8d2c2",
+   "schuhe": "#f0b83c",
+   "extras": [
+    "tunika",
+    "fluegelschuhe",
+    "tarnhelm"
+   ],
+   "extra_farbe": "#3f7fd8"
+  },
+  "held1": {
+   "name": "Hero with sword",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#e0b050",
+   "oberteil": "#a8452e",
+   "aermel": "keine",
+   "hose": "#7a3222",
+   "schuhe": "#5a3420",
+   "extras": [
+    "bronzeruestung"
+   ],
+   "extra_farbe": "#b83a2a"
+  },
+  "held2": {
+   "name": "Hero with net",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "schwarz",
+   "oberteil": "#2f6a9a",
+   "aermel": "keine",
+   "hose": "#24527a",
+   "schuhe": "#5a3420",
+   "extras": [
+    "bronzeruestung"
+   ],
+   "extra_farbe": "#2f7fb8"
+  },
+  "koenig": {
+   "name": "The king",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#5a3a22",
+   "oberteil": "#8a2f8a",
+   "aermel": "lang",
+   "hose": "#6a246a",
+   "schuhe": "#f0b83c",
+   "extras": [
+    "robe",
+    "krone"
+   ],
+   "extra_farbe": "#8a2f8a"
+  },
+  "stein_koenig": {
+   "name": "The king (stone)",
+   "alter": "erwachsen",
+   "haut": "#a7abb0",
+   "haare": "kurz",
+   "haarfarbe": "#8f949b",
+   "augenfarbe": "#8f949b",
+   "oberteil": "#999ea5",
+   "aermel": "lang",
+   "hose": "#8a8f96",
+   "schuhe": "#8a8f96",
+   "extras": [
+    "tunika"
+   ],
+   "extra_farbe": "#9da2a8"
+  },
+  "mama": {
+   "name": "Perseus’ mom",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "lang",
+   "haarfarbe": "#7a4a22",
+   "oberteil": "#e88aa8",
+   "aermel": "keine",
+   "hose": "#c86a8a",
+   "schuhe": "#c98a3a",
+   "extras": [
+    "tunika"
+   ],
+   "extra_farbe": "#f0a8c0"
+  }
+ },
+ "szenen": [
+  {
+   "id": "start",
+   "von": 0,
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    },
+    "perseus": {
+     "pos": [
+      0.35,
+      0,
+      -1.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw_perseus",
+     "typ": "heldenschwert",
+     "an": "perseus.hand_rechts",
+     "groesse": 1.4,
+     "glut": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "perseus",
+     "was": "rennen_zu",
+     "von": 0.02,
+     "dauer": 0.9,
+     "ziel": [
+      0.55,
+      0,
+      1.2
+     ],
+     "tempo": 2.7
+    },
+    {
+     "wer": "medusa",
+     "was": "erschrecken",
+     "von": 0.05,
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "von": 0.02,
+     "dauer": 0.3,
+     "pos": [
+      0,
+      8,
+      -8
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "regen",
+     "von": 0,
+     "dauer": 2.39,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.05,
+     "dauer": 0.8,
+     "an": "perseus"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WANTED: 1 HEAD",
+     "von": 0.05,
+     "bis": "S01~sold-0.05",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.45,
+       2
+      ],
+      "pos_ende": [
+       0.1,
+       1.5,
+       7.6
+      ],
+      "blick_ende": [
+       0,
+       1.6,
+       3
+      ],
+      "fov": 42
+     }
+    },
+    {
+     "von": "S01~sold-0.1",
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weh",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "was": "faust_an_brust",
+     "von": "S02~hurt-0.1",
+     "dauer": 1.4,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S02-0.1",
+     "dauer": 2.01,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HP: 1 → 0.5",
+     "von": "S02~snakes-0.2",
+     "bis": "S03-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.8
+      ],
+      "pos_ende": [
+       0,
+       1.6,
+       5.2
+      ],
+      "blick_ende": [
+       0,
+       1.65,
+       2.8
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "warum",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      -0.5,
+      0,
+      2.6
+     ],
+     "ausdruck": "weinen",
+     "richtung": 45
+    },
+    "niko": {
+     "pos": [
+      0.55,
+      0,
+      2.9
+     ],
+     "ausdruck": "traurig",
+     "richtung": -35
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "was": "offene_haende",
+     "von": "S03-0.1",
+     "dauer": 1.2,
+     "ausdruck": "weinen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S03-0.1",
+     "dauer": 1.78,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHY?",
+     "von": "S03-0.05",
+     "bis": "S05-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.7
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nikoweint",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "niko": {
+     "pos": [
+      0,
+      0,
+      2.9
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "niko",
+     "was": "weinen",
+     "von": "S05-0.1",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S05-0.1",
+     "dauer": 1.55,
+     "anzahl": 1100,
+     "staerke": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.15,
+       5.5
+      ],
+      "blick": [
+       0,
+       1.1,
+       2.9
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "papa",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "greg": {
+     "pos": [
+      -0.4,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    },
+    "niko": {
+     "pos": [
+      0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": -160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw_greg",
+     "typ": "heldenschwert",
+     "an": "greg.hand_rechts",
+     "groesse": 1.1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "greg",
+     "was": "winken",
+     "von": "S06-0.1",
+     "dauer": 1.8,
+     "hand": "links",
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "niko",
+     "was": "winken",
+     "von": "S06+0.2",
+     "dauer": 1.5,
+     "hand": "rechts",
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "6 YEARS AGO",
+     "von": "S06-0.1",
+     "bis": "S07-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       3
+      ],
+      "pos_ende": [
+       0.1,
+       1.4,
+       7.6
+      ],
+      "blick_ende": [
+       0,
+       1.35,
+       3
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "nieheim",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "niko": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 160,
+     "haltung": "sitzen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "niko",
+     "was": "umschauen",
+     "von": "S07~never",
+     "dauer": 1.3,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAD: OFFLINE",
+     "von": "S07~never-0.1",
+     "bis": "S08-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.8,
+       8.0
+      ],
+      "blick": [
+       0,
+       0.8,
+       3.2
+      ],
+      "pos_ende": [
+       0.2,
+       1.3,
+       6.0
+      ],
+      "blick_ende": [
+       0,
+       0.75,
+       3.2
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "greg",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "greg": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "greg",
+     "was": "anime_siegerpose",
+     "von": "S08~greg-0.2",
+     "dauer": 1.3,
+     "hand": "rechts",
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GREG",
+     "von": "S08~greg-0.1",
+     "bis": "S09-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.65,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oh",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "ausdruck": "schaut_links",
+     "von": "S09"
+    },
+    {
+     "wer": "medusa",
+     "ausdruck": "kinnlade",
+     "von": "S10-0.05"
+    },
+    {
+     "wer": "medusa",
+     "was": "kopf_halten",
+     "von": "S10~no-0.05",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S09-0.1",
+     "dauer": 1.84,
+     "anzahl": 1100,
+     "staerke": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.65,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       2.8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S10-0.08",
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.7,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       2.8
+      ],
+      "fov": 36,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bad",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "greg_s",
+     "typ": "vogelbad_greg",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "traenen": 1,
+     "puls": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S11~birdbath-0.1",
+     "dauer": 0.7,
+     "pos": [
+      0,
+      1.95,
+      2.5
+     ],
+     "anzahl": 24,
+     "staerke": 0.6
+    },
+    {
+     "typ": "regen",
+     "von": "S11-0.1",
+     "dauer": 1.08,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAD = BIRDBATH",
+     "von": "S11~birdbath-0.15",
+     "bis": "S12-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwert",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "perseus": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw_perseus",
+     "typ": "heldenschwert",
+     "an": "perseus.hand_rechts",
+     "groesse": 1.4,
+     "glut": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "perseus",
+     "was": "anime_ausholen",
+     "von": "S12-0.1",
+     "dauer": 1.4,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S12-0.1",
+     "dauer": 1.64,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S12~lifted",
+     "dauer": 0.9,
+     "an": "perseus.hand_rechts",
+     "farbe": "#9fd0ff",
+     "radius": 1,
+     "anzahl": 6
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S12~sword",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      8,
+      -8
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.8,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       2.2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "persoenlich",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "perseus": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw_perseus",
+     "typ": "heldenschwert",
+     "an": "perseus.hand_rechts",
+     "groesse": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "perseus",
+     "was": "schulterzucken",
+     "von": "S13~personal-0.1",
+     "dauer": 0.9,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S13-0.1",
+     "dauer": 2.24,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "NO HARD FEELINGS :)",
+     "von": "S13~nothing",
+     "bis": "S14-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.6,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koenig",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "olymp",
+    "feuer": true
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    },
+    "mama": {
+     "pos": [
+      1.15,
+      0,
+      0.9
+     ],
+     "ausdruck": "traurig",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kt",
+     "typ": "felskette",
+     "pos": [
+      1.15,
+      4.2,
+      0.2
+     ],
+     "zu": [
+      0,
+      -2.9,
+      0.9
+     ],
+     "dicke": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "arme_verschraenken",
+     "von": "S14-0.1",
+     "dauer": 1.5,
+     "ausdruck": "fies"
+    },
+    {
+     "wer": "mama",
+     "was": "haende_hoch",
+     "von": "S14~mom-0.2",
+     "dauer": 1.0,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOSS OF BAD IDEAS",
+     "von": "S14~king-0.1",
+     "bis": "S15-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       8.2
+      ],
+      "blick": [
+       0.3,
+       1.5,
+       1.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niewieder",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "perseus": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "perseus",
+     "was": "faust_an_brust",
+     "von": "S15~never-0.2",
+     "dauer": 1.4,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S15-0.1",
+     "dauer": 3,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "QUEST: SAVE MOM",
+     "von": "S15~never-0.1",
+     "bis": "S16-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.5,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.4
+      ],
+      "pos_ende": [
+       0,
+       1.65,
+       5.2
+      ],
+      "blick_ende": [
+       0,
+       1.7,
+       2.4
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "jungepapa",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "niko": {
+     "pos": [
+      0,
+      0,
+      2.9
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "niko",
+     "was": "zittern",
+     "von": "S16-0.1",
+     "dauer": 1.4,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S16-0.1",
+     "dauer": 1.94,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WANTS HIS DAD",
+     "von": "S16~dad-0.1",
+     "bis": "S17-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.15,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       2.9
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jungemama",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "perseus": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "perseus",
+     "was": "kopfschuetteln",
+     "von": "S17-0.1",
+     "dauer": 1.3,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S17-0.1",
+     "dauer": 1.93,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WANTS HIS MOM",
+     "von": "S17~mom-0.1",
+     "bis": "S18-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.6
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mitte",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "niko": {
+     "pos": [
+      -1.0,
+      0,
+      1.9
+     ],
+     "ausdruck": "traurig",
+     "richtung": 35
+    },
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "perseus": {
+     "pos": [
+      1.05,
+      0,
+      1.8
+     ],
+     "ausdruck": "traurig",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw_perseus",
+     "typ": "heldenschwert",
+     "an": "perseus.hand_rechts",
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "ausdruck": "schaut_links",
+     "von": "S18~monster"
+    },
+    {
+     "wer": "medusa",
+     "ausdruck": "schaut_rechts",
+     "von": "S18~middle"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S18-0.1",
+     "dauer": 1.62,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ME",
+     "von": "S18~monster-0.05",
+     "bis": "S19-0.12",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#7dff9a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.0,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.2
+      ],
+      "pos_ende": [
+       0,
+       1.5,
+       8.2
+      ],
+      "blick_ende": [
+       0,
+       1.4,
+       2.4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "umdrehen",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "fies",
+     "richtung": 165
+    },
+    "perseus": {
+     "pos": [
+      0.6,
+      0,
+      0.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw_perseus",
+     "typ": "heldenschwert",
+     "an": "perseus.hand_rechts",
+     "groesse": 1.1
+    },
+    {
+     "id": "sh",
+     "typ": "gorgonenschild",
+     "an": "perseus.hand_links",
+     "bild": "spiegel"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "was": "drehen",
+     "von": "S19~turned-0.1",
+     "dauer": 0.8,
+     "um": -40
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S19-0.1",
+     "dauer": 1.59,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "leuchten",
+     "von": "S19~turned",
+     "dauer": 1.1,
+     "an": "medusa.gesicht",
+     "farbe": "#7dff9a",
+     "staerke": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einblick",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S20-0.1",
+     "dauer": 0.94,
+     "an": "medusa.gesicht",
+     "farbe": "#7dff9a",
+     "staerke": 0.8
+    },
+    {
+     "typ": "manga",
+     "von": "S20-0.1",
+     "dauer": 0.18
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.72,
+       4.5
+      ],
+      "blick": [
+       0,
+       1.72,
+       2.8
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nr113",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "perseus": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saeulenstueck",
+     "pos": [
+      -1.5,
+      0,
+      1.2
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "perseus",
+     "was": "erstarren",
+     "von": "S21-0.1",
+     "dauer": 8,
+     "geste": "erschrecken",
+     "moment": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "STATUES:",
+     "von": "S21-0.1",
+     "bis": "S22-0.12",
+     "start": 100,
+     "ende": 113,
+     "zaehlzeit": 1.2,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7dff9a"
+    },
+    {
+     "typ": "frost",
+     "von": "S21-0.1",
+     "dauer": 1.8,
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "radius": 1.2,
+     "farbe": "#cfd4da"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.4
+      ],
+      "pos_ende": [
+       0,
+       1.5,
+       5.8
+      ],
+      "blick_ende": [
+       0,
+       1.5,
+       2.4
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "tues",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "was": "kopf_halten",
+     "von": "S22-0.1",
+     "dauer": 1.5,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S22-0.1",
+     "dauer": 1.84,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO IT!",
+     "von": "S22~do-0.1",
+     "bis": 38.28,
+     "bild_x": 0.36,
+     "bild_y": 0.09,
+     "breite": 0.68,
+     "farbe": "#7dff9a",
+     "schraeg": -6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO IT!",
+     "von": "S22~do+0.12",
+     "bis": 38.28,
+     "bild_x": 0.62,
+     "bild_y": 0.17,
+     "breite": 0.68,
+     "farbe": "#7dff9a",
+     "schraeg": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.95,
+       2.8
+      ],
+      "fov": 40,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kevin",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselabend",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0.35,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 15
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO IT!!!",
+     "von": "S23~screamed-0.1",
+     "bis": "S24-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#f08a24",
+     "schraeg": -5
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S23~screamed",
+     "dauer": 0.7,
+     "pos": [
+      -0.1,
+      1.8,
+      3.2
+     ],
+     "farbe": "#f08a24",
+     "radius": 2.5,
+     "hoehe": 0.2,
+     "staerke": 0.35,
+     "boden": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.05,
+       5.5
+      ],
+      "blick": [
+       0.05,
+       1.98,
+       3.1
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "siehtschild",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "perseus": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw_perseus",
+     "typ": "heldenschwert",
+     "an": "perseus.hand_rechts",
+     "groesse": 1.1
+    },
+    {
+     "id": "sh",
+     "typ": "gorgonenschild",
+     "an": "perseus.hand_links",
+     "bild": "medusa"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "perseus",
+     "was": "anime_kampfstellung",
+     "von": "S24-0.1",
+     "dauer": 1.4,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S24-0.1",
+     "dauer": 1.68,
+     "anzahl": 1100,
+     "staerke": 1.6
+    },
+    {
+     "typ": "funkeln",
+     "von": "S24~shield-0.1",
+     "dauer": 0.83,
+     "an": "perseus.hand_links",
+     "anzahl": 24
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.3,
+       6.8
+      ],
+      "blick": [
+       0.2,
+       1.2,
+       2.2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sehmich",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "s2",
+     "typ": "gorgonenschild",
+     "pos": [
+      0,
+      1.5,
+      2.8
+     ],
+     "groesse": 1.4,
+     "bild": "medusa",
+     "offen": 0.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ME?",
+     "von": "S25~me-0.1",
+     "bis": "S26-0.12",
+     "bild_y": 0.12,
+     "breite": 0.55
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.4,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.8
+      ],
+      "pos_ende": [
+       0.05,
+       1.5,
+       6.0
+      ],
+      "blick_ende": [
+       0,
+       1.5,
+       2.8
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "warte",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "anime_augen_zu",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "was": "abschirmen",
+     "von": "S26-0.1",
+     "dauer": 1.6,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "TURNING TO STONE",
+     "von": "S26~waited-0.1",
+     "bis": 45.56,
+     "start": 0,
+     "ende": 100,
+     "zaehlzeit": 1.6,
+     "bild_y": 0.12,
+     "breite": 0.85
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.7
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichts",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "was": "schulterzucken",
+     "von": "S27-0.1",
+     "dauer": 0.9,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ERROR: STILL ME",
+     "von": "S27-0.1",
+     "bis": "S28-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7dff9a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.65,
+       5.7
+      ],
+      "blick": [
+       0,
+       1.7,
+       2.7
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinmonster",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "ausdruck": "den_traenen_nah",
+     "von": "S28~monster"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S28-0.1",
+     "dauer": 1.46,
+     "pos": [
+      0,
+      1.5,
+      2.7
+     ],
+     "radius": 1.2,
+     "anzahl": 80
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONSTERS: 0",
+     "von": "S28~monster-0.1",
+     "bis": "S29-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.6,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.65,
+       2.7
+      ],
+      "pos_ende": [
+       0,
+       1.68,
+       4.9
+      ],
+      "blick_ende": [
+       0,
+       1.7,
+       2.7
+      ],
+      "fov": 36
+     }
+    }
+   ]
+  },
+  {
+   "id": "muede",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "s2",
+     "typ": "gorgonenschild",
+     "pos": [
+      0,
+      1.5,
+      2.8
+     ],
+     "groesse": 1.3,
+     "bild": "medusa",
+     "offen": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "s2",
+     "von": "S29~weird-0.2",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HAIR: WEIRD",
+     "von": "S29~weird-0.1",
+     "bis": "S30-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7dff9a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.8
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weiss",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "statuengarten",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "anzahl": 8,
+     "breite": 7,
+     "tiefe": 2.4,
+     "gasse": 1.8,
+     "puls": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "was": "faust_an_brust",
+     "von": "S30~knew",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S30~knew",
+     "dauer": 0.9,
+     "an": "medusa",
+     "farbe": "#ffd23f",
+     "radius": 6,
+     "hoehe": 0.4,
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.1,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopf",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      -0.55,
+      0,
+      3.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 30
+    },
+    "perseus": {
+     "pos": [
+      0.65,
+      0,
+      1.6
+     ],
+     "ausdruck": "schock",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw_perseus",
+     "typ": "heldenschwert",
+     "an": "perseus.hand_rechts",
+     "groesse": 1.1
+    },
+    {
+     "id": "sh",
+     "typ": "gorgonenschild",
+     "an": "perseus.hand_links",
+     "bild": "spiegel"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "perseus",
+     "was": "erschrecken",
+     "von": "S31~head-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "medusa",
+     "was": "nicken",
+     "von": "S31~can",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DEAL?",
+     "von": "S31~head",
+     "bis": "S32-0.12",
+     "bild_y": 0.12,
+     "breite": 0.65
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ihnen",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "statuengarten",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "anzahl": 12,
+     "breite": 8,
+     "tiefe": 4,
+     "gasse": 1.8,
+     "puls": 1,
+     "traenen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "was": "arme_ausbreiten",
+     "von": "S32~belongs-0.1",
+     "dauer": 1.5,
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "pos_ende": [
+       0.5,
+       3.6,
+       11.5
+      ],
+      "blick_ende": [
+       0,
+       1.0,
+       1.6
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "welche",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "perseus": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "perseus",
+     "was": "offene_haende",
+     "von": "S33-0.1",
+     "dauer": 1.3,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFT OR RIGHT?",
+     "von": "S33~heals-0.2",
+     "bis": "S35-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "was": "schulterzucken",
+     "von": "S35-0.1",
+     "dauer": 1.0,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SURVIVAL: 50 / 50",
+     "von": "S35~knows-0.1",
+     "bis": "S36-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.65,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.7,
+       2.7
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augenzu",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "ausdruck": "anime_augen_zu",
+     "von": "S36~closed-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S36-0.1",
+     "dauer": 1.55,
+     "pos": [
+      0,
+      1.4,
+      2.7
+     ],
+     "radius": 1.1,
+     "anzahl": 60
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.72,
+       2.7
+      ],
+      "pos_ende": [
+       0,
+       1.72,
+       4.7
+      ],
+      "blick_ende": [
+       0,
+       1.72,
+       2.7
+      ],
+      "fov": 34
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechts",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "anime_augen_zu",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wt",
+     "typ": "wundertropfen",
+     "pos": [
+      0.72,
+      1.2,
+      3.0
+     ],
+     "groesse": 0.7,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "was": "melden",
+     "von": "S37~picked-0.1",
+     "dauer": 1.3,
+     "ausdruck": "anime_augen_zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S37~right-0.1",
+     "dauer": 0.79,
+     "pos": [
+      0.72,
+      1.25,
+      3.2
+     ],
+     "farbe": "#ffd23f",
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIGHT",
+     "von": "S37~right-0.1",
+     "bis": "S38-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       7.0
+      ],
+      "blick": [
+       0.15,
+       1.45,
+       2.7
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tropfen",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wt",
+     "typ": "wundertropfen",
+     "pos": [
+      0,
+      3.4,
+      2.6
+     ],
+     "groesse": 0.9,
+     "farbe": "#ffd23f",
+     "glut": 1.0
+    },
+    {
+     "id": "sg",
+     "typ": "statuengarten",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "anzahl": 3,
+     "breite": 3.4,
+     "tiefe": 0.2,
+     "saat": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wt",
+     "von": "S38-0.05",
+     "dauer": 1.0,
+     "nach": [
+      0,
+      0.25,
+      2.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "wt",
+     "von": "S38~drop+0.35",
+     "dauer": 0.39,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S38~drop+0.4",
+     "dauer": 0.34,
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "farbe": "#ffd23f",
+     "radius": 6,
+     "hoehe": 0.2,
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       8.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       2.2
+      ],
+      "pos_ende": [
+       0.1,
+       1.2,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       1.0,
+       2.2
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "stille",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "niko": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 20
+    },
+    "perseus": {
+     "pos": [
+      0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "besorgt",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "niko",
+     "was": "umschauen",
+     "von": "S39-0.1",
+     "dauer": 0.9,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…",
+     "von": "S39-0.05",
+     "bis": "S40-0.12",
+     "bild_y": 0.12,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       2.8
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knack1",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "s1",
+     "typ": "statuengarten",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "anzahl": 1,
+     "breite": 1,
+     "tiefe": 0,
+     "saat": 2,
+     "offen": 0,
+     "puls": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "s1",
+     "von": "S40~crack-0.05",
+     "dauer": 0.5,
+     "weit": 0.14,
+     "federn": false
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S40~crack",
+     "dauer": 0.59,
+     "pos": [
+      0,
+      1.4,
+      2.7
+     ],
+     "farben": [
+      "#a7abb0",
+      "#8f949b"
+     ],
+     "anzahl": 26,
+     "staerke": 0.7,
+     "blitz": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRACK",
+     "von": "S40~crack-0.05",
+     "bis": 66.23,
+     "bild_y": 0.12,
+     "breite": 0.75
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "finger",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "greg": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "greg",
+     "was": "winken",
+     "von": "S41-0.1",
+     "dauer": 1.0,
+     "hand": "rechts",
+     "ausdruck": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S41~finger",
+     "dauer": 0.8,
+     "pos": [
+      -0.55,
+      1.2,
+      2.8
+     ],
+     "farben": [
+      "#a7abb0",
+      "#8f949b"
+     ],
+     "anzahl": 30,
+     "staerke": 0.7,
+     "blitz": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S41-0.1",
+     "dauer": 1.2,
+     "pos": [
+      -0.4,
+      1.2,
+      2.6
+     ],
+     "radius": 0.8,
+     "anzahl": 70
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.3,
+       5.4
+      ],
+      "blick": [
+       -0.35,
+       1.25,
+       2.4
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knack2",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "s1",
+     "typ": "statuengarten",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "anzahl": 1,
+     "breite": 1,
+     "tiefe": 0,
+     "saat": 3,
+     "puls": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "s1",
+     "von": "S42-0.05",
+     "dauer": 0.5,
+     "weit": 0.14,
+     "federn": false
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S42~crack",
+     "dauer": 0.61,
+     "pos": [
+      0,
+      1.4,
+      2.7
+     ],
+     "farben": [
+      "#a7abb0",
+      "#8f949b"
+     ],
+     "anzahl": 30,
+     "staerke": 0.8,
+     "blitz": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRACK",
+     "von": "S42-0.05",
+     "bis": 68.36,
+     "bild_y": 0.12,
+     "breite": 0.85
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.35,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselmond",
+   "figuren": {
+    "greg": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "greg",
+     "ausdruck": "muede",
+     "von": "S43~eye-0.05"
+    },
+    {
+     "wer": "greg",
+     "ausdruck": "baff",
+     "von": "S43~opened-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S43-0.1",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      1.8,
+      2.6
+     ],
+     "radius": 0.7,
+     "anzahl": 70
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.78,
+       2.4
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "atmen",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "statuengarten",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "anzahl": 24,
+     "breite": 10,
+     "tiefe": 8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sg",
+     "von": "S44-0.1",
+     "dauer": 2.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S44-0.1",
+     "dauer": 2.79,
+     "pos": [
+      0,
+      1.4,
+      1.6
+     ],
+     "radius": 5,
+     "anzahl": 320
+    },
+    {
+     "typ": "konfetti",
+     "von": "S44~breath-0.2",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      4,
+      3
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "PEOPLE:",
+     "von": "S44~hundred-0.1",
+     "bis": "S45-0.12",
+     "start": 0,
+     "ende": 112,
+     "zaehlzeit": 1.5,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.6,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "pos_ende": [
+       0.4,
+       3.8,
+       12
+      ],
+      "blick_ende": [
+       0,
+       0.9,
+       0.8
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "gregfaellt",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselabend",
+   "figuren": {
+    "greg": {
+     "pos": [
+      0,
+      0.75,
+      1.8
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "saeulenstueck",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "hoehe": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "greg",
+     "was": "weggeschleudert",
+     "von": "S45~fell-0.05",
+     "dauer": 0.7,
+     "ziel": [
+      0.4,
+      0,
+      3.4
+     ],
+     "bogen": 0.6,
+     "drehungen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S45~fell+0.1",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      1.4,
+      2.2
+     ],
+     "anzahl": 40,
+     "staerke": 0.9
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S45~fell+0.6",
+     "dauer": 0.7,
+     "pos": [
+      0.4,
+      0,
+      3.4
+     ],
+     "anzahl": 7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOGGED BACK IN",
+     "von": "S45~fountain-0.1",
+     "bis": "S46-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7dff9a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       8.0
+      ],
+      "blick": [
+       0.1,
+       1.2,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dad",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselabend",
+   "figuren": {
+    "niko": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "niko",
+     "ausdruck": "den_traenen_nah",
+     "von": "S46~dad"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAD?",
+     "von": "S46-0.05",
+     "bis": "S48-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.15,
+       5.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       3.0
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gross",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselabend",
+   "figuren": {
+    "greg": {
+     "pos": [
+      0.45,
+      0,
+      2.4
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -35
+    },
+    "niko": {
+     "pos": [
+      -1.3,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 70
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "niko",
+     "was": "rennen_zu",
+     "von": "S48-0.1",
+     "dauer": 0.7,
+     "ziel": [
+      -0.2,
+      0,
+      2.7
+     ],
+     "tempo": 2.2
+    },
+    {
+     "wer": "greg",
+     "was": "umarmen",
+     "von": "S48~you",
+     "dauer": 2.0,
+     "ziel": "niko"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S48~tall-0.2",
+     "dauer": 1.14,
+     "pos": [
+      0.1,
+      2.0,
+      2.6
+     ],
+     "anzahl": 14
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S48-0.1",
+     "dauer": 2.4,
+     "pos": [
+      0,
+      1.2,
+      2.6
+     ],
+     "radius": 1.4,
+     "anzahl": 90
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.6
+      ],
+      "pos_ende": [
+       0.05,
+       1.45,
+       6.8
+      ],
+      "blick_ende": [
+       0.1,
+       1.35,
+       2.6
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "letztes",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "medusa": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "statuengarten",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "anzahl": 8,
+     "breite": 7,
+     "tiefe": 2.4,
+     "gasse": 1.6,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "medusa",
+     "ausdruck": "geruehrt",
+     "von": "S49~last"
+    },
+    {
+     "wer": "medusa",
+     "ausdruck": "anime_augen_zu",
+     "von": "S49~garden"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S49-0.1",
+     "dauer": 2.55,
+     "pos": [
+      0,
+      1.4,
+      3.2
+     ],
+     "radius": 1.4,
+     "anzahl": 200
+    },
+    {
+     "typ": "leuchten",
+     "von": "S49~saw",
+     "dauer": 1.32,
+     "an": "medusa",
+     "farbe": "#fff0c0",
+     "staerke": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "pos_ende": [
+       0,
+       1.7,
+       5.4
+      ],
+      "blick_ende": [
+       0,
+       1.7,
+       3.2
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "pferd",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "fluegelpferd",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "pf",
+     "von": "S50~white-0.3",
+     "dauer": 1.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S50-0.1",
+     "dauer": 3.0,
+     "pos": [
+      0,
+      1,
+      1.8
+     ],
+     "radius": 2,
+     "anzahl": 240
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S50~white",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "farbe": "#fff0c0",
+     "radius": 7,
+     "hoehe": 0.4,
+     "staerke": 0.3
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PEGASUS",
+     "von": "S50~wings-0.2",
+     "bis": "S51-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       1.2,
+       10.6
+      ],
+      "blick": [
+       0.35,
+       1.4,
+       1.6
+      ],
+      "pos_ende": [
+       0.5,
+       1.4,
+       9.6
+      ],
+      "blick_ende": [
+       0.35,
+       1.7,
+       1.6
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "buch",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselabend",
+   "figuren": {
+    "niko": {
+     "pos": [
+      -0.9,
+      0,
+      3.2
+     ],
+     "ausdruck": "wow",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "fluegelpferd",
+     "pos": [
+      0.5,
+      0,
+      0.8
+     ],
+     "offen": 1,
+     "galopp": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "niko",
+     "was": "hopsen",
+     "von": "S51-0.1",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "100 % REAL MYTH",
+     "von": "S51~really-0.1",
+     "bis": "S52-0.12",
+     "text2": "LOOK IT UP!",
+     "bild_y": 0.12,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       9.2
+      ],
+      "blick": [
+       0.1,
+       1.5,
+       1.6
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zumkoenig",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    },
+    "perseus": {
+     "pos": [
+      0.6,
+      0,
+      4.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 170
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "rucksack",
+     "pos": [
+      -0.35,
+      0.55,
+      4.0
+     ],
+     "groesse": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "klatschen",
+     "von": "S52-0.1",
+     "dauer": 1.4,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S52~took",
+     "dauer": 1.3,
+     "pos": [
+      -0.35,
+      0.9,
+      4.2
+     ],
+     "farbe": "#7dff9a",
+     "staerke": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DELIVERY!",
+     "von": "S52~king-0.2",
+     "bis": "S53-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "gebeugt",
+     "von": "S53-0.1",
+     "dauer": 1.0,
+     "tiefe": 0.35,
+     "ausdruck": "fies"
+    },
+    {
+     "wer": "koenig",
+     "ausdruck": "kinnlade",
+     "von": "S53~looked"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S53~looked-0.1",
+     "dauer": 0.93,
+     "pos": [
+      0,
+      0.8,
+      3.2
+     ],
+     "farbe": "#7dff9a",
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einmal",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "erschrecken",
+     "von": "S54-0.1",
+     "dauer": 0.9,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S54~once",
+     "dauer": 0.2
+    },
+    {
+     "typ": "frost",
+     "von": "S54~once-0.05",
+     "dauer": 0.81,
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "radius": 1.3,
+     "farbe": "#cfd4da"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       1.6
+      ],
+      "fov": 36,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlecht",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselabend",
+   "figuren": {
+    "stein_koenig": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "stein_koenig",
+     "was": "erstarren",
+     "von": "S55-0.1",
+     "dauer": 8,
+     "geste": "erschrecken",
+     "moment": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KING: 1 STAR",
+     "von": "S55~king-0.1",
+     "bis": "S56-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vogelbad",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "medusainsel"
+   },
+   "licht": "inselabend",
+   "figuren": {
+    "stein_koenig": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "greg": {
+     "pos": [
+      1.0,
+      0,
+      1.8
+     ],
+     "ausdruck": "lachen",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ws",
+     "typ": "wasserschale",
+     "pos": [
+      0,
+      1.98,
+      2.2
+     ],
+     "groesse": 0.62
+    },
+    {
+     "id": "vo",
+     "typ": "pfeifvogel",
+     "pos": [
+      0,
+      2.7,
+      2.2
+     ],
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "stein_koenig",
+     "was": "erstarren",
+     "von": "S56-0.1",
+     "dauer": 8,
+     "geste": "erschrecken",
+     "moment": 0.4
+    },
+    {
+     "wer": "greg",
+     "was": "klatschen",
+     "von": "S56-0.1",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S56~birdbath-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      2.8,
+      2.3
+     ],
+     "anzahl": 30,
+     "staerke": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "5 STARS. — GREG",
+     "von": "S56~birdbath-0.1",
+     "bis": "S57-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.7,
+       8.0
+      ],
+      "blick": [
+       0.25,
+       1.6,
+       2.0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wererzaehlt",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "?",
+     "von": "S57~who-0.05",
+     "bis": "S58-0.12",
+     "bild_y": 0.14,
+     "breite": 0.5
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S57-0.1",
+     "dauer": 2.2,
+     "pos": [
+      0,
+      2,
+      2
+     ],
+     "radius": 4,
+     "anzahl": 200
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.5,
+       2.0,
+       13
+      ],
+      "blick": [
+       0,
+       2.6,
+       -2
+      ],
+      "pos_ende": [
+       1.0,
+       2.4,
+       9
+      ],
+      "blick_ende": [
+       0,
+       3.2,
+       -5
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "athenaschild",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "athena": {
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wa",
+     "typ": "gorgonenschild",
+     "an": "athena.hand_links",
+     "groesse": 2.4,
+     "bild": "wappen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "athena",
+     "was": "nicken",
+     "von": "S58-0.1",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "von": "S58~shield-0.1",
+     "dauer": 0.77,
+     "an": "athena.hand_links",
+     "anzahl": 30
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.6,
+       13
+      ],
+      "blick": [
+       0,
+       2.6,
+       -1
+      ],
+      "pos_ende": [
+       0.9,
+       1.9,
+       9.6
+      ],
+      "blick_ende": [
+       0.7,
+       2.3,
+       -0.6
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "gesicht",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wa",
+     "typ": "gorgonenschild",
+     "pos": [
+      0,
+      1.6,
+      2.6
+     ],
+     "groesse": 1.5,
+     "bild": "wappen",
+     "offen": 0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.5,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.6
+      ],
+      "pos_ende": [
+       0,
+       1.6,
+       5.4
+      ],
+      "blick_ende": [
+       0,
+       1.6,
+       2.6
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "dasbinich",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "himmelslicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wa",
+     "typ": "gorgonenschild",
+     "pos": [
+      0,
+      1.6,
+      2.6
+     ],
+     "groesse": 1.5,
+     "bild": "wappen",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "wa",
+     "von": "S60~me-0.25",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI.",
+     "von": "S60~me",
+     "bis": "S61-0.12",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd23f"
+    },
+    {
+     "typ": "funkeln",
+     "von": "S60~me",
+     "dauer": 0.59,
+     "pos": [
+      0,
+      1.6,
+      3
+     ],
+     "anzahl": 26
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.6
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erschreckt",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "titanensturm",
+   "figuren": {
+    "held1": {
+     "pos": [
+      -0.7,
+      0,
+      3.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "held2": {
+     "pos": [
+      0.75,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "athena": {
+     "pos": [
+      0,
+      0,
+      -3.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wa",
+     "typ": "gorgonenschild",
+     "an": "athena.hand_links",
+     "groesse": 2.4,
+     "bild": "wappen",
+     "offen": 0.8
+    },
+    {
+     "id": "sw_held1",
+     "typ": "heldenschwert",
+     "an": "held1.hand_rechts",
+     "groesse": 1.1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "held1",
+     "was": "rennen_zu",
+     "von": "S61-0.1",
+     "dauer": 2.2,
+     "ziel": [
+      -1.0,
+      0,
+      7.6
+     ],
+     "tempo": 2.4
+    },
+    {
+     "wer": "held2",
+     "was": "panikarme",
+     "von": "S61-0.1",
+     "dauer": 2.0,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "athena",
+     "was": "anime_stampfen",
+     "von": "S61~scare-0.2",
+     "dauer": 1.0,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ENEMIES: NOPE",
+     "von": "S61~enemies-0.2",
+     "bis": "S62-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       11
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluestert",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "athena": {
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wa",
+     "typ": "gorgonenschild",
+     "an": "athena.hand_links",
+     "groesse": 2.4,
+     "bild": "wappen",
+     "offen": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "athena",
+     "was": "gebeugt",
+     "von": "S62~looking-0.2",
+     "dauer": 2.4,
+     "tiefe": 0.3,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S62-0.1",
+     "dauer": 2.98,
+     "pos": [
+      0,
+      2,
+      0
+     ],
+     "radius": 3,
+     "anzahl": 160
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.0,
+       11.5
+      ],
+      "blick": [
+       0,
+       2.6,
+       -1.4
+      ],
+      "pos_ende": [
+       0.3,
+       3.6,
+       6.6
+      ],
+      "blick_ende": [
+       0,
+       4.2,
+       -1.4
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "sorry",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "athena": {
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "athena",
+     "was": "traene_kullert",
+     "von": "S63-0.1",
+     "dauer": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "I'M SORRY, MEDUSA",
+     "von": "S63-0.05",
+     "bis": "S64-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.2,
+       3.4
+      ],
+      "blick": [
+       0,
+       4.35,
+       -1.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wa",
+     "typ": "gorgonenschild",
+     "pos": [
+      0,
+      1.6,
+      2.6
+     ],
+     "groesse": 1.5,
+     "bild": "wappen",
+     "offen": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "wa",
+     "von": "S64~whisper-0.1",
+     "dauer": 0.5,
+     "weit": 0.8,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.5,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "olymp"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wa",
+     "typ": "gorgonenschild",
+     "pos": [
+      0,
+      1.6,
+      2.6
+     ],
+     "groesse": 1.4,
+     "bild": "wappen",
+     "offen": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "wa",
+     "von": "S65~still-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "funkeln",
+     "von": "S65~prettier-0.1",
+     "dauer": 2.4,
+     "pos": [
+      0,
+      1.8,
+      3
+     ],
+     "anzahl": 40
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HAIR: STILL LEGENDARY",
+     "von": "S65~prettier-0.05",
+     "bis": "S65.ende+3.0",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd23f"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S65-0.1",
+     "dauer": 4.78,
+     "pos": [
+      0,
+      1.6,
+      2.8
+     ],
+     "radius": 1.6,
+     "anzahl": 160
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S65.ende+0.5",
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.6
+      ],
+      "pos_ende": [
+       0.6,
+       2.0,
+       9.0
+      ],
+      "blick_ende": [
+       0,
+       1.7,
+       2.6
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

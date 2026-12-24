@@ -1,0 +1,2781 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "There's Only One Drop of Water in Space",
+ "geschichte": "en/040-only-one-drop",
+ "zufall": 40,
+ "notizen": "Film 040 (Idee des Besitzers): Der einzige Wassertropfen im Weltraum ist eine Träne – die zwei Monde sind die Augen des Weltalls. Hinweise: E01/E10 zwei stille Monde, S09 salzig.",
+ "figuren": {
+  "jori": {
+   "name": "Jori",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "gelb",
+   "aermel": "lang",
+   "motiv": "blitz",
+   "motivfarbe": "#e0403a",
+   "hose": "dunkelblau",
+   "schuhe": "rot",
+   "extras": [
+    "waschmaschinenrakete",
+    "glashelm"
+   ]
+  },
+  "jori_erde": {
+   "name": "Jori",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "gelb",
+   "aermel": "lang",
+   "motiv": "blitz",
+   "motivfarbe": "#e0403a",
+   "hose": "dunkelblau",
+   "schuhe": "rot"
+  },
+  "oma": {
+   "name": "Grandma Bolzen",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#6d4c8a",
+   "schuhe": "braun",
+   "extras": [
+    "schwimmbrille_stirn",
+    "schuerze"
+   ],
+   "extra_farbe": "#8a5a33"
+  },
+  "feuer": {
+   "name": "Fire God",
+   "koerper": "wuerfelgott"
+  },
+  "eis": {
+   "name": "Ice Goddess",
+   "koerper": "wuerfelgott",
+   "stein": "#86c4ee",
+   "glut": "#3fb4ff",
+   "haar": "kristalle",
+   "bart": false,
+   "gewand": true,
+   "glas": 0.3,
+   "leuchten": 0.6,
+   "gesicht": "#c6e4f8",
+   "augenfarbe": "#0d3b66"
+  },
+  "eis_krone": {
+   "name": "Ice Goddess",
+   "koerper": "wuerfelgott",
+   "stein": "#86c4ee",
+   "glut": "#3fb4ff",
+   "haar": "kristalle",
+   "bart": false,
+   "gewand": true,
+   "glas": 0.3,
+   "leuchten": 0.6,
+   "gesicht": "#c6e4f8",
+   "augenfarbe": "#0d3b66",
+   "krone": "schnee"
+  },
+  "ente": {
+   "name": "Duck",
+   "koerper": "ente",
+   "gefieder": "#ffd23f",
+   "schnabel": "#ff8a1f"
+  }
+ },
+ "szenen": [
+  {
+   "id": "A_tropfen",
+   "ort": "weltall",
+   "figuren": {
+    "feuer": {
+     "spot": "feuerplanet",
+     "richtung": 40,
+     "ausdruck": "stern_augen",
+     "blick": "tropfen"
+    },
+    "eis": {
+     "spot": "eisplanet",
+     "richtung": -40,
+     "ausdruck": "stern_augen",
+     "blick": "tropfen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    },
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 7,
+     "pos": [
+      0,
+      38,
+      -60
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "feuer",
+     "was": "haende_hoch",
+     "von": "S01.ende-0.1",
+     "bis": "S03"
+    },
+    {
+     "wer": "eis",
+     "was": "haende_hoch",
+     "von": "S01.ende+0.1",
+     "bis": "S03"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S01+0.9",
+     "bis": "S02",
+     "wackeln": 0.05
+    },
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S02+0.1",
+     "bis": "S03",
+     "dehnen": 0.32,
+     "wackeln": 0.12,
+     "ein": 0.5,
+     "federn": true
+    },
+    {
+     "typ": "funkeln",
+     "an": "tropfen",
+     "von": 0.6,
+     "bis": "S02"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       27
+      ],
+      "blick": [
+       0,
+       6.9,
+       0
+      ],
+      "fov": 52,
+      "pos_ende": [
+       0.5,
+       5.6,
+       11.2
+      ],
+      "bewegung": "statisch",
+      "blick_ende": [
+       0,
+       7.7,
+       0
+      ],
+      "easing": "raus"
+     },
+     "notiz": "E01 Hook: zwei Götter, ein riesiger Tropfen, darüber zwei stille Monde – schnelle Fahrt auf den Tropfen"
+    },
+    {
+     "von": "S02-0.1",
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       26
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 56,
+      "pos_ende": [
+       0,
+       2.9,
+       24
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E02 beide Götter greifen nach dem Tropfen"
+    }
+   ]
+  },
+  {
+   "id": "A2_gierig",
+   "ort": {
+    "name": "weltall",
+    "feuerplanet": false,
+    "eisplanet": false
+   },
+   "von": "S02~god-0.05",
+   "figuren": {
+    "feuer": {
+     "pos": [
+      -1.46,
+      3.75,
+      -0.2
+     ],
+     "richtung": 26,
+     "ausdruck": "stern_augen",
+     "blick": "tropfen"
+    },
+    "eis": {
+     "pos": [
+      1.5,
+      3.75,
+      -0.9
+     ],
+     "richtung": -26,
+     "ausdruck": "stern_augen",
+     "blick": "tropfen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 0.5,
+     "pos": [
+      0,
+      5.92,
+      0.9
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S02~god-0.05",
+     "bis": "S03-0.05",
+     "dehnen": 0.34,
+     "wackeln": 0.16,
+     "ein": 0.4,
+     "federn": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.9,
+       9.7
+      ],
+      "blick": [
+       0,
+       6.45,
+       0
+      ],
+      "fov": 42,
+      "pos_ende": [
+       0,
+       6.9,
+       8.9
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E03 Nase an Nase: zwei riesige Gesichter mit Sternchenaugen, der Tropfen dazwischen"
+    }
+   ]
+  },
+  {
+   "id": "B_feuer",
+   "ort": "weltall",
+   "von": "S03-0.05",
+   "figuren": {
+    "feuer": {
+     "spot": "feuerplanet",
+     "richtung": 12,
+     "ausdruck": "heiss"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "feuer",
+     "was": "hopsen",
+     "von": "S03-0.05",
+     "bis": "S03~cool-0.1"
+    },
+    {
+     "wer": "feuer",
+     "ausdruck": "vertraeumt",
+     "von": "S03~cool+0.15"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "gedankenbild",
+     "an": "feuer.gesicht",
+     "bild": "see",
+     "von": "S03~cool+0.02",
+     "bis": "S04-0.05",
+     "min_bild": 0.44,
+     "versatz": [
+      1.0,
+      0.95
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -3.9,
+       1.2,
+       7.6
+      ],
+      "blick": [
+       -5.4,
+       2.5,
+       0
+      ],
+      "fov": 50,
+      "pos_ende": [
+       -4.1,
+       1.3,
+       7.1
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E03 er hüpft auf seinem glühenden Planeten von einem Fuß auf den anderen"
+    },
+    {
+     "von": "S03~cool-0.1",
+     "kamera": {
+      "pos": [
+       -4.1,
+       3.4,
+       7.6
+      ],
+      "blick": [
+       -4.75,
+       2.95,
+       0
+      ],
+      "fov": 42,
+      "pos_ende": [
+       -4.2,
+       3.4,
+       7.2
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E04 Denkblase: ein kühler See mit Ente"
+    }
+   ]
+  },
+  {
+   "id": "C_eis",
+   "ort": "weltall",
+   "von": "S04-0.05",
+   "figuren": {
+    "eis": {
+     "spot": "eisplanet",
+     "richtung": -12,
+     "ausdruck": "hochnaesig"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "eis",
+     "ausdruck": "vertraeumt",
+     "von": "S04~wants"
+    },
+    {
+     "wer": "eis",
+     "was": "arme_verschraenken",
+     "von": "S04+0.05",
+     "bis": "S05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "gedankenbild",
+     "an": "eis.gesicht",
+     "bild": "eiskrone",
+     "von": "S04~wants-0.1",
+     "bis": "S05-0.05",
+     "min_bild": 0.44,
+     "versatz": [
+      -1.0,
+      0.95
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4.0,
+       3.4,
+       8.0
+      ],
+      "blick": [
+       4.75,
+       2.95,
+       0
+      ],
+      "fov": 42,
+      "pos_ende": [
+       4.2,
+       3.4,
+       7.2
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E05 Denkblase: eine Krone aus Eis"
+    }
+   ]
+  },
+  {
+   "id": "D_oma",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#ffe9c2",
+    "dachfarbe": "#c94f3a",
+    "tuerfarbe": "#3f8f6b",
+    "hundehuette": false
+   },
+   "von": "S05-0.05",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "oma": {
+     "pos": [
+      1.05,
+      0,
+      -0.9
+     ],
+     "richtung": -8,
+     "ausdruck": "traurig"
+    },
+    "jori_erde": {
+     "pos": [
+      0.05,
+      0,
+      -0.35
+     ],
+     "richtung": 14,
+     "ausdruck": "besorgt"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "blume",
+     "typ": "topfblume",
+     "form": "stern",
+     "farbe": "#ffc21a",
+     "mitte": "#fff6d0",
+     "leuchten": 0.7,
+     "gefaessfarbe": "#e8574a",
+     "offen": 0,
+     "an": "oma.haende"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori_erde",
+     "was": "reden",
+     "von": "S05-0.05",
+     "bis": "S05~Grandma's"
+    },
+    {
+     "wer": "oma",
+     "was": "anschauen",
+     "ziel": "blume",
+     "von": "S05-0.05",
+     "bis": "S06"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.25,
+       2.1
+      ],
+      "blick": [
+       0.3,
+       0.92,
+       -0.4
+      ],
+      "fov": 40,
+      "pos_ende": [
+       0.35,
+       1.25,
+       1.9
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E06 Jori: nur ein Schluck"
+    },
+    {
+     "von": "S05~Grandma's-0.05",
+     "kamera": {
+      "pos": [
+       0.75,
+       1.3,
+       1.35
+      ],
+      "blick": [
+       1.0,
+       1.02,
+       -0.9
+      ],
+      "fov": 42,
+      "pos_ende": [
+       0.8,
+       1.3,
+       1.1
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E07 Omas verwelkte Sternblume in der Teekanne"
+    }
+   ]
+  },
+  {
+   "id": "E_start",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#ffe9c2",
+    "dachfarbe": "#c94f3a",
+    "tuerfarbe": "#3f8f6b",
+    "hundehuette": false
+   },
+   "von": "S06-0.05",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "oma": {
+     "pos": [
+      1.25,
+      0,
+      -1.7
+     ],
+     "richtung": -30,
+     "ausdruck": "freude",
+     "blick": "jori"
+    },
+    "jori": {
+     "pos": [
+      0.0,
+      0.12,
+      -0.9
+     ],
+     "richtung": 6,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "blume",
+     "typ": "topfblume",
+     "form": "stern",
+     "farbe": "#ffc21a",
+     "mitte": "#fff6d0",
+     "leuchten": 0.7,
+     "gefaessfarbe": "#e8574a",
+     "offen": 0,
+     "an": "jori.hand_links",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "was": "schweben",
+     "hoehe": 31,
+     "aufstieg": 3.2,
+     "drehen": 0,
+     "taumeln": 0.12,
+     "von": "S06+0.35",
+     "bis": "S06.ende"
+    },
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S06+0.3",
+     "bis": "S06.ende"
+    },
+    {
+     "wer": "jori",
+     "ausdruck": "freude",
+     "von": "S06~flew+0.2"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "an": "jori.fuesse",
+     "von": "S06+0.1",
+     "staerke": 1.2
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      0,
+      0.3,
+      -0.9
+     ],
+     "von": "S06+0.3",
+     "staerke": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.9,
+       0.55,
+       2.0
+      ],
+      "blick": [
+       0.12,
+       1.35,
+       -0.9
+      ],
+      "fov": 62,
+      "pos_ende": [
+       -0.7,
+       0.45,
+       1.9
+      ],
+      "bewegung": "statisch",
+      "blick_ende": [
+       0.12,
+       2.0,
+       -0.9
+      ]
+     },
+     "notiz": "E08 die Waschmaschine hebt ab"
+    },
+    {
+     "von": "S06~washing-0.1",
+     "kamera": {
+      "pos": [
+       2.4,
+       35.0,
+       2.6
+      ],
+      "blick": "jori",
+      "fov": 54
+     },
+     "notiz": "E09 über den Dächern, sie schießt an der Kamera vorbei"
+    }
+   ]
+  },
+  {
+   "id": "F0_flug",
+   "ort": {
+    "name": "weltall",
+    "feuerplanet": false,
+    "eisplanet": false
+   },
+   "von": "S06.ende",
+   "figuren": {
+    "jori": {
+     "pos": [
+      0.2,
+      2.6,
+      12.0
+     ],
+     "richtung": 6,
+     "ausdruck": "freude"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "blume",
+     "typ": "topfblume",
+     "form": "stern",
+     "farbe": "#ffc21a",
+     "mitte": "#fff6d0",
+     "leuchten": 0.7,
+     "gefaessfarbe": "#e8574a",
+     "offen": 0,
+     "an": "jori.hand_links",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "was": "schweben_zu",
+     "ziel": [
+      0.0,
+      3.2,
+      15.6
+     ],
+     "hoehe": 3.2,
+     "drehen": 0,
+     "taumeln": 0.25,
+     "von": "S06.ende",
+     "bis": "S07~floated"
+    },
+    {
+     "wer": "jori",
+     "ausdruck": "wow",
+     "von": "S06.ende+0.25"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       4.3,
+       18.8
+      ],
+      "blick": "jori",
+      "fov": 44
+     },
+     "notiz": "E11 Flug durchs All, das Gesicht wird immer größer vor Staunen"
+    }
+   ]
+  },
+  {
+   "id": "F_ankunft",
+   "ort": "weltall",
+   "von": "S07~floated",
+   "figuren": {
+    "jori": {
+     "pos": [
+      0.9,
+      3.2,
+      10.5
+     ],
+     "richtung": 180,
+     "ausdruck": "wow"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    },
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 7,
+     "pos": [
+      0,
+      38,
+      -60
+     ]
+    },
+    {
+     "id": "blume",
+     "typ": "topfblume",
+     "form": "stern",
+     "farbe": "#ffc21a",
+     "mitte": "#fff6d0",
+     "leuchten": 0.7,
+     "gefaessfarbe": "#e8574a",
+     "offen": 0,
+     "an": "jori.hand_links",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "was": "schweben_zu",
+     "ziel": [
+      0.5,
+      5.0,
+      7.0
+     ],
+     "hoehe": 5.0,
+     "drehen": 0,
+     "taumeln": 0.15,
+     "von": "S07~floated",
+     "bis": "S08"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S07~floated",
+     "bis": "S08",
+     "wackeln": 0.03
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       3.9,
+       17.6
+      ],
+      "blick": [
+       0.1,
+       8.0,
+       0
+      ],
+      "fov": 54,
+      "pos_ende": [
+       0.5,
+       4.1,
+       15.4
+      ],
+      "bewegung": "statisch",
+      "blick_ende": [
+       0.05,
+       9.6,
+       0
+      ]
+     },
+     "notiz": "E10 ganz klein vor dem riesigen Tropfen, darüber zwei stille Monde (der Hinweis)"
+    }
+   ]
+  },
+  {
+   "id": "G_schluck",
+   "ort": "weltall",
+   "von": "S08-0.05",
+   "figuren": {
+    "jori": {
+     "pos": [
+      -0.29,
+      6.05,
+      3.31
+     ],
+     "richtung": 155,
+     "ausdruck": "pusten"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    },
+    {
+     "id": "halm",
+     "typ": "strohhalm",
+     "laenge": 0.95,
+     "pos": [
+      -0.15,
+      7.11,
+      3.01
+     ],
+     "richtung": 155
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "was": "schweben",
+     "hoehe": 0,
+     "drehen": 0,
+     "taumeln": 0.0,
+     "wippen": 0.0,
+     "von": "S08-0.05",
+     "bis": "S09"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S08+0.3",
+     "bis": "S09",
+     "wackeln": 0.07,
+     "klein": 0.02
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.9,
+       7.5,
+       2.35
+      ],
+      "blick": [
+       0,
+       7.1,
+       2.78
+      ],
+      "fov": 54,
+      "pos_ende": [
+       2.7,
+       7.45,
+       2.35
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E11 ein Schluck mit dem Strohhalm"
+    }
+   ]
+  },
+  {
+   "id": "G2_salzig",
+   "ort": "weltall",
+   "von": "S09-0.05",
+   "figuren": {
+    "jori": {
+     "pos": [
+      0,
+      6.0,
+      4.2
+     ],
+     "richtung": 50,
+     "ausdruck": "verwirrt"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "ausdruck": "ekel",
+     "von": "S09~salty-0.05"
+    },
+    {
+     "wer": "jori",
+     "was": "kopfschuetteln",
+     "von": "S09~salty",
+     "bis": "S10"
+    },
+    {
+     "wer": "jori",
+     "was": "schweben",
+     "hoehe": 0,
+     "drehen": 0,
+     "taumeln": 0.1,
+     "von": "S09-0.05",
+     "bis": "S10"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.0,
+       7.25,
+       5.75
+      ],
+      "blick": [
+       0,
+       6.98,
+       4.2
+      ],
+      "fov": 38,
+      "pos_ende": [
+       1.85,
+       7.2,
+       5.6
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E12 bäh, salzig! (der zweite Hinweis)"
+    }
+   ]
+  },
+  {
+   "id": "H_feuer",
+   "ort": "weltall",
+   "von": "S10-0.05",
+   "figuren": {
+    "feuer": {
+     "spot": "feuerplanet",
+     "richtung": 40,
+     "ausdruck": "wuetend"
+    },
+    "jori": {
+     "pos": [
+      0.3,
+      4.0,
+      5.0
+     ],
+     "richtung": 20,
+     "ausdruck": "schock",
+     "sichtbar": true
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "feuer",
+     "was": "zeigen",
+     "ziel": "tropfen",
+     "hand": "links",
+     "von": "S10-0.05",
+     "bis": "S11"
+    },
+    {
+     "wer": "jori",
+     "was": "schweben_zu",
+     "ziel": [
+      1.1,
+      3.5,
+      5.8
+     ],
+     "hoehe": 3.5,
+     "drehen": 190,
+     "taumeln": 0.8,
+     "von": "S10~and-0.05",
+     "bis": "S11"
+    },
+    {
+     "wer": "jori",
+     "ausdruck": "panik",
+     "von": "S10~and"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "strahl",
+     "an": "feuer.hand_links",
+     "zu": "tropfen",
+     "farbe": "#ff7a1c",
+     "dicke": 0.7,
+     "von": "S10~God",
+     "bis": "S11"
+    },
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S10~attacked",
+     "kochen": 1,
+     "hitze": 1,
+     "dampf": 36,
+     "bleibt": true,
+     "ein": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -6.6,
+       2.4,
+       10.6
+      ],
+      "blick": [
+       -3.75,
+       4.7,
+       0
+      ],
+      "fov": 56,
+      "pos_ende": [
+       -6.3,
+       2.4,
+       10.0
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E13 der Feuergott schießt"
+    },
+    {
+     "von": "S10~and-0.05",
+     "kamera": {
+      "pos": [
+       -1.4,
+       6.8,
+       13.4
+      ],
+      "blick": [
+       0.4,
+       6.7,
+       0
+      ],
+      "fov": 50,
+      "pos_ende": [
+       -1.1,
+       6.8,
+       12.4
+      ],
+      "bewegung": "statisch",
+      "wackeln": 0.35
+     },
+     "notiz": "E14 der Tropfen kocht, Jori wirbelt davon"
+    }
+   ]
+  },
+  {
+   "id": "I_eis",
+   "ort": "weltall",
+   "von": "S11-0.05",
+   "figuren": {
+    "eis": {
+     "spot": "eisplanet",
+     "richtung": -40,
+     "ausdruck": "wuetend"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "eis",
+     "was": "zeigen",
+     "ziel": "tropfen",
+     "hand": "rechts",
+     "von": "S11-0.05",
+     "bis": "S11~back"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "strahl",
+     "an": "eis.hand_rechts",
+     "zu": "tropfen",
+     "farbe": "#7fd6ff",
+     "dicke": 0.7,
+     "von": "S11~Goddess",
+     "bis": "S11~back"
+    },
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S11-0.05",
+     "kochen": 0.6,
+     "hitze": 1,
+     "bleibt": true,
+     "ein": 0.05
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       6.6,
+       2.4,
+       10.6
+      ],
+      "blick": [
+       3.75,
+       4.7,
+       0
+      ],
+      "fov": 56,
+      "pos_ende": [
+       6.3,
+       2.4,
+       10.0
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E15 die Eisgöttin schießt Kälte"
+    }
+   ]
+  },
+  {
+   "id": "I2_zacken",
+   "ort": "weltall",
+   "von": "S11~back",
+   "figuren": {
+    "jori": {
+     "pos": [
+      5.35,
+      5.95,
+      1.7
+     ],
+     "richtung": -62,
+     "ausdruck": "schock"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "was": "schweben",
+     "hoehe": 0,
+     "drehen": 0,
+     "taumeln": 0.25,
+     "von": "S11~back",
+     "bis": "S12"
+    },
+    {
+     "wer": "jori",
+     "was": "haende_hoch",
+     "von": "S11~giant+0.1",
+     "bis": "S12"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S11~back",
+     "kochen": 0.6,
+     "hitze": 1,
+     "bleibt": true,
+     "ein": 0.03
+    },
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S11~giant-0.05",
+     "eis": 1.25,
+     "frost": 1,
+     "federn": true,
+     "bleibt": true,
+     "ein": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4.5,
+       7.4,
+       9.4
+      ],
+      "blick": [
+       4.15,
+       6.95,
+       0.9
+      ],
+      "fov": 46,
+      "pos_ende": [
+       4.8,
+       7.3,
+       8.2
+      ],
+      "bewegung": "statisch"
+     },
+     "zeitlupe": {
+      "bei": "S11~giant+0.18",
+      "dauer": 0.9,
+      "tempo": 0.3
+     },
+     "notiz": "E16 riesige Eiszacken – eine stoppt genau vor Joris Helm"
+    }
+   ]
+  },
+  {
+   "id": "J_blinzeln",
+   "ort": "weltall",
+   "von": "S12-0.05",
+   "figuren": {
+    "feuer": {
+     "spot": "feuerplanet",
+     "richtung": 40,
+     "ausdruck": "wuetend"
+    },
+    "eis": {
+     "spot": "eisplanet",
+     "richtung": -40,
+     "ausdruck": "wuetend"
+    },
+    "jori": {
+     "pos": [
+      1.2,
+      4.2,
+      8.5
+     ],
+     "richtung": 15,
+     "ausdruck": "schock"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    },
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 7,
+     "pos": [
+      0,
+      38,
+      -60
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "feuer",
+     "was": "zeigen",
+     "ziel": "tropfen",
+     "hand": "links",
+     "von": "S12-0.05",
+     "bis": "S13"
+    },
+    {
+     "wer": "eis",
+     "was": "zeigen",
+     "ziel": "tropfen",
+     "hand": "rechts",
+     "von": "S12-0.05",
+     "bis": "S13"
+    },
+    {
+     "wer": "jori",
+     "was": "schweben",
+     "hoehe": 0,
+     "drehen": 0,
+     "taumeln": 0.2,
+     "von": "S12-0.05",
+     "bis": "S13"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "strahl",
+     "an": "feuer.hand_links",
+     "zu": "tropfen",
+     "farbe": "#ff7a1c",
+     "dicke": 0.7,
+     "von": "S12-0.05",
+     "bis": "S12~both-0.15"
+    },
+    {
+     "typ": "strahl",
+     "an": "eis.hand_rechts",
+     "zu": "tropfen",
+     "farbe": "#7fd6ff",
+     "dicke": 0.7,
+     "von": "S12-0.05",
+     "bis": "S12~both-0.15"
+    },
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S12-0.05",
+     "eis": 1.25,
+     "frost": 1,
+     "kochen": 0.7,
+     "hitze": 1,
+     "bleibt": true,
+     "ein": 0.03
+    },
+    {
+     "typ": "weltallgesicht",
+     "requisit": "gesicht",
+     "was": "blinzeln",
+     "von": "S12~blinked+0.05",
+     "dauer": 0.75,
+     "schluss": 0.32
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       30
+      ],
+      "blick": [
+       0,
+       9.2,
+       0
+      ],
+      "fov": 52,
+      "pos_ende": [
+       0,
+       4.8,
+       28
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E17 mitten im Kampf"
+    },
+    {
+     "von": "S12~both-0.1",
+     "kamera": {
+      "pos": [
+       0,
+       13,
+       14
+      ],
+      "blick": [
+       0,
+       36.4,
+       -60
+      ],
+      "fov": 54,
+      "pos_ende": [
+       0,
+       14,
+       9
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E18 beide Monde gehen zu – und wieder auf"
+    }
+   ]
+  },
+  {
+   "id": "K_augen",
+   "ort": "weltall",
+   "von": "S13-0.05",
+   "figuren": {
+    "feuer": {
+     "spot": "feuerplanet",
+     "richtung": 40,
+     "ausdruck": "schock"
+    },
+    "eis": {
+     "spot": "eisplanet",
+     "richtung": -40,
+     "ausdruck": "schock"
+    },
+    "jori": {
+     "pos": [
+      0.4,
+      4.2,
+      6.0
+     ],
+     "richtung": 200,
+     "ausdruck": "schock"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    },
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 7,
+     "pos": [
+      0,
+      38,
+      -60
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "was": "schweben",
+     "hoehe": 0,
+     "drehen": 0,
+     "taumeln": 0.1,
+     "von": "S13-0.05",
+     "bis": "S16"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "weltallgesicht",
+     "requisit": "gesicht",
+     "was": "blinzeln",
+     "von": "S13-0.05",
+     "dauer": 1.05,
+     "schluss": 0.12,
+     "zu": "augen"
+    },
+    {
+     "typ": "weltallgesicht",
+     "requisit": "gesicht",
+     "was": "blick",
+     "von": "S14+0.1",
+     "dauer": 0.3,
+     "blick": [
+      0,
+      -0.35
+     ]
+    },
+    {
+     "typ": "weltallgesicht",
+     "requisit": "gesicht",
+     "was": "zustand",
+     "von": "S15-0.05",
+     "dauer": 1.0,
+     "zu": "traurig"
+    },
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S14",
+     "traene": 1,
+     "bleibt": true,
+     "ein": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -8.5,
+       34.5,
+       -30
+      ],
+      "blick": [
+       -12.6,
+       36.2,
+       -60
+      ],
+      "fov": 40,
+      "pos_ende": [
+       -9.2,
+       34.8,
+       -31
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E19 ein Mond von ganz nah: das Lid hebt sich, darunter eine Iris"
+    },
+    {
+     "von": "S14-0.05",
+     "kamera": {
+      "pos": [
+       0,
+       26,
+       16
+      ],
+      "blick": [
+       0,
+       37.0,
+       -60
+      ],
+      "fov": 54,
+      "pos_ende": [
+       0,
+       27,
+       13
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E20 zwei Augen schauen uns an"
+    },
+    {
+     "von": "S15-0.05",
+     "kamera": {
+      "pos": [
+       -1.5,
+       -4,
+       44
+      ],
+      "blick": [
+       0,
+       16.8,
+       -60
+      ],
+      "fov": 50,
+      "pos_ende": [
+       -9.5,
+       -4,
+       44
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E21 die Kamera gleitet zur Seite: der Tropfen sitzt wie eine Träne unter dem Auge"
+    }
+   ]
+  },
+  {
+   "id": "L_weint",
+   "ort": {
+    "name": "weltall",
+    "feuerplanet": false,
+    "eisplanet": false
+   },
+   "von": "S16-0.05",
+   "figuren": {
+    "jori": {
+     "pos": [
+      -5.1,
+      1.85,
+      20.3
+     ],
+     "richtung": 184,
+     "ausdruck": "traurig"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    },
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 7,
+     "pos": [
+      0,
+      38,
+      -60
+     ],
+     "zustand": "traurig"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "was": "schweben",
+     "hoehe": 0,
+     "drehen": 0,
+     "taumeln": 0.1,
+     "von": "S16-0.05",
+     "bis": "S17"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S16-0.05",
+     "traene": 1,
+     "bleibt": true,
+     "ein": 0.03
+    },
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S16",
+     "bis": "S17-0.05",
+     "wackeln": 0.05
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -5.6,
+       3.6,
+       25.4
+      ],
+      "blick": [
+       0,
+       23.0,
+       -60
+      ],
+      "fov": 56,
+      "pos_ende": [
+       -5.6,
+       3.6,
+       28.2
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E22 Jori ganz klein vor dem riesigen traurigen Gesicht"
+    }
+   ]
+  },
+  {
+   "id": "M_goetter",
+   "ort": "weltall",
+   "von": "S17-0.05",
+   "figuren": {
+    "feuer": {
+     "spot": "feuerplanet",
+     "richtung": 20,
+     "ausdruck": "besorgt"
+    },
+    "eis": {
+     "spot": "eisplanet",
+     "richtung": -20,
+     "ausdruck": "traurig"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "feuer",
+     "was": "kopf_kratzen",
+     "von": "S17+0.1",
+     "bis": "S17~his"
+    },
+    {
+     "wer": "feuer",
+     "ausdruck": "peinlich",
+     "von": "S17+0.5"
+    },
+    {
+     "wer": "eis",
+     "ausdruck": "peinlich",
+     "von": "S17~his+0.4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -3.4,
+       5.4,
+       6.4
+      ],
+      "blick": [
+       -5.3,
+       2.75,
+       0
+      ],
+      "fov": 44,
+      "pos_ende": [
+       -3.6,
+       5.2,
+       6.0
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E23 der Feuergott lässt die Hand sinken"
+    },
+    {
+     "von": "S17~his",
+     "kamera": {
+      "pos": [
+       3.4,
+       5.4,
+       6.4
+      ],
+      "blick": [
+       5.3,
+       2.75,
+       0
+      ],
+      "fov": 44,
+      "pos_ende": [
+       3.6,
+       5.2,
+       6.0
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E24 die Eisgöttin schämt sich"
+    }
+   ]
+  },
+  {
+   "id": "M2_jori",
+   "ort": "weltall",
+   "von": "S17~but-0.05",
+   "figuren": {
+    "jori": {
+     "pos": [
+      0,
+      5.6,
+      6.0
+     ],
+     "richtung": 0,
+     "ausdruck": "traurig"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "blume",
+     "typ": "topfblume",
+     "form": "stern",
+     "farbe": "#ffc21a",
+     "mitte": "#fff6d0",
+     "leuchten": 0.7,
+     "gefaessfarbe": "#e8574a",
+     "offen": 0,
+     "pos": [
+      0,
+      6.2,
+      6.24
+     ],
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "was": "schweben",
+     "hoehe": 0,
+     "drehen": 0,
+     "taumeln": 0.0,
+     "wippen": 0.0,
+     "von": "S17~but-0.05",
+     "bis": "S18"
+    },
+    {
+     "wer": "jori",
+     "was": "anschauen",
+     "ziel": "blume",
+     "von": "S17~but+0.1",
+     "bis": "S17~wrong"
+    },
+    {
+     "wer": "jori",
+     "ausdruck": "guetig",
+     "von": "S17~wrong"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       7.0,
+       8.9
+      ],
+      "blick": [
+       0,
+       6.62,
+       6.0
+      ],
+      "fov": 42,
+      "pos_ende": [
+       0.5,
+       7.0,
+       8.4
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E25 Jori schaut auf die Blume – und hat eine Idee"
+    }
+   ]
+  },
+  {
+   "id": "N_blume",
+   "ort": "weltall",
+   "von": "S18-0.05",
+   "figuren": {
+    "jori": {
+     "pos": [
+      8.2,
+      33.5,
+      -46.2
+     ],
+     "richtung": 160,
+     "ausdruck": "guetig"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 7,
+     "pos": [
+      0,
+      38,
+      -60
+     ],
+     "zustand": "traurig"
+    },
+    {
+     "id": "blume",
+     "typ": "topfblume",
+     "form": "stern",
+     "farbe": "#ffc21a",
+     "mitte": "#fff6d0",
+     "leuchten": 0.7,
+     "gefaessfarbe": "#e8574a",
+     "offen": 0,
+     "an": "jori.hand_links",
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "was": "schweben_zu",
+     "ziel": [
+      8.8,
+      34.2,
+      -47.6
+     ],
+     "hoehe": 34.2,
+     "drehen": 0,
+     "taumeln": 0.05,
+     "von": "S18-0.05",
+     "bis": "S19"
+    },
+    {
+     "wer": "jori",
+     "was": "zeigen",
+     "ziel": [
+      12.6,
+      39.5,
+      -58
+     ],
+     "hand": "links",
+     "von": "S18+0.15",
+     "bis": "S19"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "weltallgesicht",
+     "requisit": "gesicht",
+     "was": "blick",
+     "von": "S18-0.05",
+     "dauer": 0.7,
+     "blick": [
+      -0.28,
+      -0.32
+     ]
+    },
+    {
+     "typ": "weltallgesicht",
+     "requisit": "gesicht",
+     "was": "zustand",
+     "von": "S18~flower-0.1",
+     "dauer": 0.6,
+     "zu": "staunen"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "blume",
+     "von": "S18~flower-0.05",
+     "dauer": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       5.5,
+       35.1,
+       -42.0
+      ],
+      "blick": [
+       9.1,
+       35.6,
+       -50
+      ],
+      "fov": 52,
+      "pos_ende": [
+       5.8,
+       35.1,
+       -42.6
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E26 winzig vor dem riesigen Auge hält er ihm die Blume hin"
+    }
+   ]
+  },
+  {
+   "id": "O_laecheln",
+   "ort": "weltall",
+   "von": "S19-0.05",
+   "figuren": {
+    "feuer": {
+     "spot": "feuerplanet",
+     "richtung": 40,
+     "ausdruck": "wow"
+    },
+    "eis": {
+     "spot": "eisplanet",
+     "richtung": -40,
+     "ausdruck": "wow"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    },
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 7,
+     "pos": [
+      0,
+      38,
+      -60
+     ],
+     "zustand": "staunen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "weltallgesicht",
+     "requisit": "gesicht",
+     "was": "zustand",
+     "von": "S19~whole-0.15",
+     "dauer": 0.8,
+     "zu": "froh"
+    },
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S19-0.05",
+     "traene": 1,
+     "bleibt": true,
+     "ein": 0.03
+    },
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S19~smiled",
+     "bis": "S20-0.05",
+     "wackeln": 0.12
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -6.2,
+       0.5,
+       50
+      ],
+      "blick": [
+       0,
+       17.5,
+       -40
+      ],
+      "fov": 52,
+      "pos_ende": [
+       -6.6,
+       0.5,
+       45
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E27 das ganze Gesicht lächelt"
+    }
+   ]
+  },
+  {
+   "id": "P_regen",
+   "ort": "weltall",
+   "von": "S20-0.05",
+   "figuren": {
+    "feuer": {
+     "spot": "feuerplanet",
+     "richtung": 40,
+     "ausdruck": "jubel"
+    },
+    "eis": {
+     "spot": "eisplanet",
+     "richtung": -40,
+     "ausdruck": "jubel"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    },
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 7,
+     "pos": [
+      0,
+      38,
+      -60
+     ],
+     "zustand": "froh"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "feuer",
+     "was": "jubeln",
+     "von": "S20~burst+0.2",
+     "bis": "S20~first-0.05"
+    },
+    {
+     "wer": "eis",
+     "was": "jubeln",
+     "von": "S20~burst+0.3",
+     "bis": "S20~first-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S20-0.05",
+     "traene": 1,
+     "bleibt": true,
+     "ein": 0.03
+    },
+    {
+     "typ": "riesentropfen",
+     "requisit": "tropfen",
+     "von": "S20-0.05",
+     "bis": "S20~burst",
+     "wackeln": 0.22,
+     "ein": 0.5
+    },
+    {
+     "typ": "tropfen_platzt",
+     "requisit": "tropfen",
+     "von": "S20~burst",
+     "bis": "S20~first-0.05",
+     "blitz": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.0,
+       4.6,
+       31
+      ],
+      "blick": [
+       0,
+       10.4,
+       0
+      ],
+      "fov": 52,
+      "pos_ende": [
+       0.6,
+       4.6,
+       29
+      ],
+      "bewegung": "statisch"
+     },
+     "zeitlupe": {
+      "bei": "S20~burst+0.22",
+      "dauer": 0.8,
+      "tempo": 0.3
+     },
+     "notiz": "E28 die Träne platzt – Zeitlupe"
+    }
+   ]
+  },
+  {
+   "id": "P2_jori",
+   "ort": "weltall",
+   "von": "S20~first-0.05",
+   "figuren": {
+    "jori": {
+     "pos": [
+      0,
+      5.3,
+      8.0
+     ],
+     "richtung": 5,
+     "ausdruck": "jubel"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tropfen",
+     "typ": "riesentropfen",
+     "groesse": 2.4,
+     "pos": [
+      0,
+      4.8,
+      0
+     ]
+    },
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 7,
+     "pos": [
+      0,
+      38,
+      -60
+     ],
+     "zustand": "froh"
+    },
+    {
+     "id": "blume",
+     "typ": "topfblume",
+     "form": "stern",
+     "farbe": "#ffc21a",
+     "mitte": "#fff6d0",
+     "leuchten": 0.7,
+     "gefaessfarbe": "#e8574a",
+     "offen": 1,
+     "an": "jori.hand_links"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori",
+     "was": "schweben",
+     "hoehe": 0.3,
+     "drehen": 0,
+     "taumeln": 0.3,
+     "von": "S20~first-0.05",
+     "bis": "S21-0.05"
+    },
+    {
+     "wer": "jori",
+     "was": "haende_hoch",
+     "von": "S20~first+0.05",
+     "bis": "S21-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "tropfen_platzt",
+     "requisit": "tropfen",
+     "von": "S20~first-0.05",
+     "bis": "S21-0.05",
+     "blitz": 0,
+     "tempo": 9,
+     "bremsen": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       6.0,
+       12.2
+      ],
+      "blick": [
+       0,
+       6.4,
+       8.0
+      ],
+      "fov": 46,
+      "pos_ende": [
+       0.4,
+       6.0,
+       11.6
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E29 Jori mitten im ersten Regen im Weltraum"
+    }
+   ]
+  },
+  {
+   "id": "Q_see",
+   "ort": {
+    "name": "weltall",
+    "see": 1
+   },
+   "von": "S21-0.05",
+   "figuren": {
+    "feuer": {
+     "spot": "see",
+     "richtung": 10,
+     "ausdruck": "jubel"
+    },
+    "ente": {
+     "pos": [
+      -4.45,
+      0.05,
+      1.05
+     ],
+     "richtung": 25,
+     "ausdruck": "freude"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "feuer",
+     "was": "haende_hoch",
+     "von": "S21+0.05",
+     "bis": "S21~ice-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "pos": [
+      -5.6,
+      0.1,
+      -0.6
+     ],
+     "von": "S21",
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -3.7,
+       3.7,
+       6.9
+      ],
+      "blick": [
+       -5.3,
+       1.35,
+       0
+      ],
+      "fov": 50,
+      "pos_ende": [
+       -3.9,
+       3.5,
+       6.4
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E30 der Feuergott badet mit Ente"
+    }
+   ]
+  },
+  {
+   "id": "Q2_schnee",
+   "ort": {
+    "name": "weltall",
+    "schnee": 1
+   },
+   "von": "S21~ice-0.05",
+   "figuren": {
+    "eis_krone": {
+     "spot": "eisplanet",
+     "richtung": -12,
+     "ausdruck": "stolz"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "eis_krone",
+     "was": "arme_ausbreiten",
+     "von": "S21~ice",
+     "bis": "S21~and-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S21~ice-0.05",
+     "bis": "S21~and-0.05"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       3.4,
+       3.3,
+       8.0
+      ],
+      "blick": [
+       5.3,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "pos_ende": [
+       3.6,
+       3.4,
+       7.4
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E31 die Eisgöttin mit Krone aus Schnee"
+    }
+   ]
+  },
+  {
+   "id": "Q3_garten",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#ffe9c2",
+    "dachfarbe": "#c94f3a",
+    "tuerfarbe": "#3f8f6b",
+    "hundehuette": false
+   },
+   "von": "S21~and-0.05",
+   "licht": "goldene_stunde",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0.55,
+      0,
+      -1.3
+     ],
+     "richtung": 0,
+     "ausdruck": "baff"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "garten",
+     "typ": "blumenbeet",
+     "pos": [
+      0.5,
+      0,
+      -0.9
+     ],
+     "breite": 7,
+     "tiefe": 4.4,
+     "anzahl": 190,
+     "form": "stern",
+     "leuchten": 0.4,
+     "farben": [
+      "#ffc21a",
+      "#ff6ab8",
+      "#4db8ff",
+      "#b58bff"
+     ],
+     "freihalten": [
+      [
+       0.05,
+       -0.4,
+       0.42
+      ]
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S21~whole",
+     "bis": "S22-0.05"
+    },
+    {
+     "wer": "oma",
+     "ausdruck": "jubel",
+     "von": "S21~whole"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "garten",
+     "von": "S21~Grandma-0.1",
+     "bis": "S21~garden+0.1",
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.7,
+       2.2
+      ],
+      "blick": [
+       0.5,
+       0.95,
+       -1.4
+      ],
+      "fov": 56,
+      "pos_ende": [
+       0.4,
+       2.0,
+       2.4
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E32 der ganze Garten blüht auf"
+    }
+   ]
+  },
+  {
+   "id": "R_winken",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#ffe9c2",
+    "dachfarbe": "#c94f3a",
+    "tuerfarbe": "#3f8f6b",
+    "hundehuette": false,
+    "wolken": 0,
+    "nachbarn": false
+   },
+   "von": "S22-0.05",
+   "licht": "daemmerung",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0.85,
+      0,
+      0.95
+     ],
+     "richtung": -4,
+     "ausdruck": "guetig"
+    },
+    "jori_erde": {
+     "pos": [
+      -0.25,
+      0,
+      1.1
+     ],
+     "richtung": 4,
+     "ausdruck": "freude"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 6,
+     "pos": [
+      0.3,
+      48,
+      76
+     ],
+     "richtung": 180,
+     "glanz": 0.72,
+     "hof": 0.35,
+     "zustand": "froh"
+    },
+    {
+     "id": "garten",
+     "typ": "blumenbeet",
+     "pos": [
+      0.4,
+      0,
+      0.6
+     ],
+     "breite": 8,
+     "tiefe": 3.4,
+     "anzahl": 150,
+     "form": "stern",
+     "leuchten": 0.5,
+     "farben": [
+      "#ffc21a",
+      "#ff6ab8",
+      "#4db8ff",
+      "#b58bff"
+     ],
+     "offen": 1,
+     "freihalten": [
+      [
+       0.45,
+       0.35,
+       0.5
+      ],
+      [
+       -0.65,
+       0.5,
+       0.45
+      ]
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori_erde",
+     "was": "winken",
+     "von": "S22+0.2",
+     "bis": "S22.ende"
+    },
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S22~space",
+     "bis": "S22.ende"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       -3.0
+      ],
+      "blick": [
+       0.3,
+       2.65,
+       3.0
+      ],
+      "fov": 60,
+      "pos_ende": [
+       0.3,
+       1.05,
+       -2.6
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E35 Jori und Oma winken dem Himmel – er lächelt zurück"
+    }
+   ]
+  },
+  {
+   "id": "S_zwinkern",
+   "ort": {
+    "name": "garten_haus",
+    "hausfarbe": "#ffe9c2",
+    "dachfarbe": "#c94f3a",
+    "tuerfarbe": "#3f8f6b",
+    "hundehuette": false,
+    "wolken": 0,
+    "nachbarn": false
+   },
+   "von": "S22.ende",
+   "licht": "nacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gesicht",
+     "typ": "weltallgesicht",
+     "groesse": 6,
+     "pos": [
+      0.3,
+      48,
+      76
+     ],
+     "richtung": 180,
+     "glanz": 0.72,
+     "hof": 0.35,
+     "zustand": "froh"
+    },
+    {
+     "id": "garten",
+     "typ": "blumenbeet",
+     "pos": [
+      0.4,
+      0,
+      0.6
+     ],
+     "breite": 8,
+     "tiefe": 3.4,
+     "anzahl": 150,
+     "form": "stern",
+     "leuchten": 0.7,
+     "farben": [
+      "#ffc21a",
+      "#ff6ab8",
+      "#4db8ff",
+      "#b58bff"
+     ],
+     "offen": 1,
+     "freihalten": [
+      [
+       0.45,
+       0.35,
+       0.5
+      ],
+      [
+       -0.65,
+       0.5,
+       0.45
+      ]
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "weltallgesicht",
+     "requisit": "gesicht",
+     "was": "zwinkern",
+     "von": "S22.ende+0.4",
+     "dauer": 0.75,
+     "seite": "rechts"
+    },
+    {
+     "typ": "weltallgesicht",
+     "requisit": "gesicht",
+     "was": "zustand",
+     "von": "S22.ende+1.3",
+     "dauer": 0.6,
+     "zu": "monde"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.55,
+       -2.5
+      ],
+      "blick": [
+       0.3,
+       13.2,
+       28
+      ],
+      "fov": 58,
+      "pos_ende": [
+       0.3,
+       0.62,
+       -2.35
+      ],
+      "bewegung": "statisch"
+     },
+     "notiz": "E36 ein Auge zwinkert – dann sind es wieder zwei stille Monde (Schleife zum ersten Bild)"
+    }
+   ]
+  }
+ ]
+}

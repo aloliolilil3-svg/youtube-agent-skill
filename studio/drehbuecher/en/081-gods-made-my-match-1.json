@@ -1,0 +1,3648 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "I Lift Buses, So the Gods Made My Match (Part 1/2)",
+ "geschichte": "en/081-gods-made-my-match-1",
+ "zufall": 81,
+ "notizen": "Film 081 Teil 1 (englisch), Paket studio/pakete/081-gods-made-my-match/paket.md §8 (37 Einstellungen). Gebaut mit filme/081/1/werkzeug/baue.py (Hörner-Positionen im Koordinatensystem des Wolkenstiers). Stimme: Chatterbox, Satzzeiten + gemessene Wortzeiten in filme/081/1/zeiten.json; 1,0 s Stille nach S15 (Halt E25). Rendern und Schnitt mit --nachlauf 3.3; make_video.py --teilkarte \"PART 2 COMING SOON…\" legt die Schlusskarte über die letzten 2,5 s. Englische Schrift im Bild (SCHOOL, ICE CREAM FOR ALL!, TO THE LAKE, Briefe). Gesichter über dem Untertitel-Band (54–63 %).",
+ "figuren": {
+  "max": {
+   "name": "Max",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "stoppeln",
+   "haarfarbe": "#e3c16f",
+   "augenfarbe": "#1f3a6b",
+   "oberteil": "rot",
+   "motiv": "zahl",
+   "motiv_text": "1",
+   "motivfarbe": "weiss",
+   "unterteil": "shorts",
+   "hose": "schwarz",
+   "schuhe": "weiss"
+  },
+  "fern": {
+   "name": "Fern",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "lang",
+   "haarfarbe": "#4a2c17",
+   "augenfarbe": "#1f4d2b",
+   "oberteil": "#3f6b2a",
+   "aermel": "lang",
+   "hose": "braun",
+   "schuhe": "#e8b48a",
+   "extras": [
+    "blaetter_haar"
+   ]
+  },
+  "fern_lehm": {
+   "name": "Fern aus Lehm",
+   "alter": "kind",
+   "haut": "#9a6a45",
+   "haare": "lang",
+   "haarfarbe": "#9a6a45",
+   "augenfarbe": "#5a3920",
+   "oberteil": "#9a6a45",
+   "aermel": "lang",
+   "hose": "#9a6a45",
+   "schuhe": "#9a6a45"
+  },
+  "lena": {
+   "name": "Lena",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "zoepfe",
+   "haarfarbe": "#c9772f",
+   "oberteil": "#2ec4b6",
+   "hose": "dunkelblau",
+   "schuhe": "rosa",
+   "extras": [
+    "sommersprossen"
+   ]
+  },
+  "omar": {
+   "name": "Omar",
+   "alter": "kind",
+   "haut": "gebraeunt",
+   "haare": "locken",
+   "haarfarbe": "#2a1a10",
+   "oberteil": "#f7cf2d",
+   "motiv": "stern",
+   "motivfarbe": "#2f6fdb",
+   "hose": "#4a4d55",
+   "schuhe": "weiss"
+  },
+  "mia": {
+   "name": "Mia",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#1d1410",
+   "oberteil": "#e9489e",
+   "unterteil": "rock",
+   "hose": "#8a4fd6",
+   "schuhe": "weiss"
+  },
+  "ben": {
+   "name": "Ben",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "topfschnitt",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#2f6fdb",
+   "motiv": "streifen",
+   "motivfarbe": "weiss",
+   "hose": "beige",
+   "schuhe": "rot",
+   "extras": [
+    "brille"
+   ]
+  },
+  "jonas": {
+   "name": "Jonas",
+   "alter": "kind",
+   "haut": "sehr_dunkel",
+   "haare": "afro",
+   "haarfarbe": "#1d1410",
+   "oberteil": "#ff8a1f",
+   "motiv": "blitz",
+   "motivfarbe": "weiss",
+   "hose": "dunkelblau",
+   "schuhe": "#2f6fdb"
+  },
+  "ella": {
+   "name": "Ella",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "hochzopf",
+   "haarfarbe": "#e3c16f",
+   "oberteil": "#8a4fd6",
+   "motiv": "herz",
+   "motivfarbe": "rosa",
+   "hose": "#2f6fdb",
+   "schuhe": "weiss",
+   "extras": [
+    "schleife"
+   ],
+   "extra_farbe": "pink"
+  },
+  "stier": {
+   "name": "Thundercloud bull",
+   "koerper": "wolkenstier",
+   "groesse": 1
+  },
+  "stier_still": {
+   "name": "Thundercloud bull (Halt, ohne Blitze)",
+   "koerper": "wolkenstier",
+   "groesse": 1,
+   "blitze": false
+  },
+  "stier_gross": {
+   "name": "Thundercloud bull in the sky",
+   "koerper": "wolkenstier",
+   "groesse": 2.5
+  },
+  "waechter": {
+   "name": "The forest giant (Part 2 teaser)",
+   "koerper": "anime_grollo",
+   "groesse": 2,
+   "stein": "#4a5361",
+   "moos": "#3d7038"
+  }
+ },
+ "szenen": [
+  {
+   "id": "E01_bus",
+   "notiz": "Hook (S01): Max stemmt den gelben Schulbus „SCHOOL“ über den Kopf, Staub unter den Schuhen; die Kinder an der Haltestelle rennen weg (E02). Werte aus dem Bau-Bericht (Bus-Unterkante = Hände).",
+   "ort": {
+    "name": "bushaltestelle",
+    "linie": "3"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "max": {
+     "pos": [
+      0.0,
+      0.0,
+      4.2
+     ],
+     "richtung": 12,
+     "ausdruck": "stolz"
+    },
+    "lena": {
+     "pos": [
+      -1.9,
+      0,
+      2.3
+     ],
+     "richtung": 40,
+     "ausdruck": "schock",
+     "blick": "max"
+    },
+    "omar": {
+     "pos": [
+      2.1,
+      0,
+      2.0
+     ],
+     "richtung": -35,
+     "ausdruck": "schock",
+     "blick": "max"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bus",
+     "typ": "bus",
+     "pos": [
+      0.0,
+      0.912,
+      4.2
+     ],
+     "richtung": 32,
+     "ziel": "SCHOOL"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "werbung",
+     "text": "ICE CREAM FOR ALL!"
+    },
+    {
+     "flaeche": "fahrplan",
+     "text": "BUS 3  SCHOOL 7:45"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "stemmen",
+     "von": 0,
+     "bis": "S02-0.05",
+     "zittern": 0.15
+    },
+    {
+     "wer": "max",
+     "ausdruck": "besorgt",
+     "von": "S01~bus+0.2"
+    },
+    {
+     "wer": "max",
+     "was": "anschauen",
+     "ziel": "omar",
+     "von": "S01~bus+0.15",
+     "bis": "S02-0.05"
+    },
+    {
+     "wer": "lena",
+     "was": "rennen_zu",
+     "ziel": [
+      -10.5,
+      0,
+      1.6
+     ],
+     "von": 0.35,
+     "tempo": 4.2
+    },
+    {
+     "wer": "lena",
+     "was": "panikarme",
+     "von": 0.35,
+     "bis": "S02-0.05"
+    },
+    {
+     "wer": "omar",
+     "was": "rennen_zu",
+     "ziel": [
+      11.0,
+      0,
+      2.4
+     ],
+     "von": 0.5,
+     "tempo": 4.2
+    },
+    {
+     "wer": "omar",
+     "was": "panikarme",
+     "von": 0.5,
+     "bis": "S02-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bus",
+     "nach": [
+      0.0,
+      1.006,
+      4.2
+     ],
+     "von": 0,
+     "dauer": 0.4,
+     "verlauf": "raus",
+     "ausrichten": false
+    },
+    {
+     "typ": "staubwolke",
+     "an": "max.fuesse",
+     "von": 0.05,
+     "staerke": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.85,
+       0.45,
+       7.9
+      ],
+      "blick": [
+       0.1,
+       1.12,
+       4.2
+      ],
+      "fov": 68
+     },
+     "notiz": "E01 Froschperspektive: Bus (Seite mit Fenstern, Rad) schon über dem Kopf – Hook im ersten Bild, Gesicht ≈ 45 %"
+    },
+    {
+     "von": "S01~bus+0.12",
+     "kamera": {
+      "pos": [
+       5.7,
+       1.2,
+       11.5
+      ],
+      "blick": [
+       0.43,
+       0.95,
+       4.3
+      ],
+      "fov": 65
+     },
+     "notiz": "E02 die Front mit SCHOOL: es ist ein Schulbus; die Kinder rennen weg, Max schaut besorgt hinterher (Kamera auf Höhe der Bus-Unterkante, Gesicht knapp über dem Band)"
+    }
+   ]
+  },
+  {
+   "id": "E03_ball",
+   "von": "S02-0.05",
+   "notiz": "S02 „So nobody plays with me.“ – Max drückt den Fußball zu fest: PLOPP, weg (sein Preis: was er ohne Vorsicht anfasst, geht kaputt).",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "3:30"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "max": {
+     "pos": [
+      -2.4,
+      0,
+      2.6
+     ],
+     "richtung": 10,
+     "ausdruck": "freude",
+     "blick": "ball"
+    },
+    "mia": {
+     "pos": [
+      -4.4,
+      0,
+      0.4
+     ],
+     "richtung": 55,
+     "ausdruck": "freude",
+     "blick": "max"
+    },
+    "ben": {
+     "pos": [
+      -0.7,
+      0,
+      0.1
+     ],
+     "richtung": -45,
+     "ausdruck": "neutral",
+     "blick": "max"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ball",
+     "typ": "fussball",
+     "an": "max.haende",
+     "bis": "S02~nobody+0.12"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "ausdruck": "peinlich",
+     "von": "S02~nobody+0.18"
+    },
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S02~nobody+0.15",
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "ben",
+     "was": "erschrecken",
+     "von": "S02~nobody+0.2",
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "an": "max.brust",
+     "von": "S02~nobody+0.12",
+     "staerke": 0.55
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "amerikanisch",
+      "ziel": "max",
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E03 der Ball platzt in seinen Händen"
+    }
+   ]
+  },
+  {
+   "id": "E04_bank",
+   "von": "S02~plays+0.25",
+   "notiz": "„… plays with me.“ – von oben: Max sitzt allein auf der Bank, die anderen gehen weg.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "3:30"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "max": {
+     "spot": "bank",
+     "ausdruck": "traurig"
+    },
+    "mia": {
+     "pos": [
+      -9.0,
+      0,
+      -0.5
+     ],
+     "richtung": 120,
+     "ausdruck": "neutral"
+    },
+    "ben": {
+     "pos": [
+      -8.3,
+      0,
+      0.6
+     ],
+     "richtung": 120,
+     "ausdruck": "neutral"
+    },
+    "ella": {
+     "pos": [
+      -9.6,
+      0,
+      1.4
+     ],
+     "richtung": 110,
+     "ausdruck": "neutral"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "gehen_zu",
+     "ziel": [
+      -3.5,
+      0,
+      -5.5
+     ],
+     "von": "S02~plays+0.25"
+    },
+    {
+     "wer": "ben",
+     "was": "gehen_zu",
+     "ziel": [
+      -2.6,
+      0,
+      -4.2
+     ],
+     "von": "S02~plays+0.3"
+    },
+    {
+     "wer": "ella",
+     "was": "gehen_zu",
+     "ziel": [
+      -3.8,
+      0,
+      -3.0
+     ],
+     "von": "S02~plays+0.25"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -9.8,
+       6.0,
+       0.8
+      ],
+      "blick": [
+       -12.4,
+       0.45,
+       -2.5
+      ],
+      "fov": 50,
+      "bewegung": "kran_hoch"
+     },
+     "notiz": "E04 Vogelperspektive: allein auf der Bank, die anderen gehen"
+    }
+   ]
+  },
+  {
+   "id": "E05_strahl",
+   "von": "S03-0.1",
+   "notiz": "S03 „Then a red letter fell from the sky.“ – Dämmerung, ein roter Lichtstrahl schlägt vor der Bank ein; oben im Strahl fällt klein der rote Brief herab. Max schaut staunend hoch.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "6:30"
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "max": {
+     "spot": "bank",
+     "ausdruck": "traurig"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "brief_hoch",
+     "typ": "roter_brief",
+     "pos": [
+      -11.4,
+      11.0,
+      -4.0
+     ],
+     "richtung": 70,
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "ausdruck": "wow",
+     "von": "S03+0.4"
+    },
+    {
+     "wer": "max",
+     "was": "anschauen",
+     "ziel": [
+      -11.4,
+      3.2,
+      -4.0
+     ],
+     "von": "S03+0.3",
+     "bis": "S03~fell"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -11.4,
+      0,
+      -4.0
+     ],
+     "farbe": "#e0403a",
+     "radius": 0.7,
+     "aufbau": 0.6,
+     "von": "S03",
+     "bis": "S03~fell"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "brief_hoch",
+     "nach": [
+      -11.4,
+      2.75,
+      -4.0
+     ],
+     "von": "S03+0.35",
+     "bis": "S03~fell",
+     "verlauf": "raus",
+     "ausrichten": false,
+     "wackeln": 0.1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -8.2,
+       1.2,
+       -0.9
+      ],
+      "blick": [
+       -12.0,
+       0.8,
+       -3.3
+      ],
+      "fov": 68,
+      "bewegung": "statisch"
+     },
+     "notiz": "E05 halbnah von vorn rechts: Max auf der Bank, daneben der rote Strahl, oben fällt der Brief"
+    }
+   ]
+  },
+  {
+   "id": "E06_brief",
+   "von": "S03~fell",
+   "notiz": "Der rote Brief mit Kronen-Siegel schwebt im roten Lichtstrahl herab und öffnet sich – das Vorschaubild (studio/marke/thumbnail-brief.png): der Strahl endet am Brief („boden“: false, „an“ den Brief – steht nach „bewegen“ in der Liste, folgt ihm also). E07: Max hält ihn offen – YOU ARE TOO STRONG.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "6:30"
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "max": {
+     "pos": [
+      -11.4,
+      0,
+      -1.6
+     ],
+     "richtung": 90,
+     "ausdruck": "wow",
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "brief_flug",
+     "typ": "roter_brief",
+     "pos": [
+      -11.4,
+      2.62,
+      -4.0
+     ],
+     "richtung": 66,
+     "groesse": 1.3,
+     "text": "YOU ARE TOO STRONG."
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "brief_flug",
+     "nach": [
+      -11.4,
+      1.98,
+      -4.0
+     ],
+     "von": "S03~fell",
+     "bis": "S03.ende+0.2",
+     "verlauf": "raus",
+     "ausrichten": false,
+     "wackeln": 0.07
+    },
+    {
+     "typ": "lichtstrahl",
+     "an": "brief_flug",
+     "boden": false,
+     "farbe": "#e0403a",
+     "radius": 0.12,
+     "aufbau": 0,
+     "staub": 40,
+     "licht": 0.6,
+     "von": "S03~fell",
+     "bis": "S04-0.1"
+    },
+    {
+     "typ": "funkeln",
+     "an": "brief_flug",
+     "farbe": "#ffd76a",
+     "anzahl": 12,
+     "staerke": 0.7,
+     "von": "S03~sky",
+     "bis": "S04-0.1"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "brief_flug",
+     "von": "S03.ende-0.35",
+     "dauer": 0.55
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -9.25,
+       1.25,
+       -3.05
+      ],
+      "blick": [
+       -11.4,
+       2.0,
+       -4.0
+      ],
+      "fov": 33,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E06 Vorschaubild: der Brief schwebt im roten Strahl herab vor dem Abendhimmel und öffnet sich"
+    }
+   ]
+  },
+  {
+   "id": "E07_offen",
+   "von": "S04-0.1",
+   "notiz": "S04 „Too strong?“ – Max hält den offenen Brief: YOU ARE TOO STRONG. (Schrift über dem Untertitel-Band).",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "6:30"
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "max": {
+     "pos": [
+      -11.0,
+      0,
+      -4.0
+     ],
+     "richtung": 70,
+     "ausdruck": "wow",
+     "blick": "brief"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "brief",
+     "typ": "roter_brief",
+     "an": "max.haende",
+     "groesse": 1.3,
+     "offen": 1,
+     "text": "YOU ARE TOO STRONG."
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "an": "brief",
+     "farbe": "#ffd76a",
+     "anzahl": 10,
+     "staerke": 0.6,
+     "von": "S04-0.1",
+     "bis": "S05-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "detail",
+      "ziel": "brief",
+      "bild_y": 0.6,
+      "bewegung": "statisch"
+     },
+     "notiz": "E07 „Too strong?“ – der offene Brief in seinen Händen, sein Staunen darüber"
+    }
+   ]
+  },
+  {
+   "id": "E08_gold",
+   "von": "S05-0.1",
+   "notiz": "S05 „The gods make your match, just as strong.“ – über der Stadt: am Waldrand hinter der Stadt fällt ein goldener Strahl aus den Wolken.",
+   "ort": {
+    "name": "stadt_luftbild"
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      46.0,
+      0,
+      -70.0
+     ],
+     "farbe": "#ffc94a",
+     "radius": 9,
+     "hoehe": 110,
+     "aufbau": 1.2,
+     "helligkeit": 2.2,
+     "staub": 200,
+     "licht": 0,
+     "von": "S05-0.1",
+     "bis": "S06-0.1"
+    },
+    {
+     "typ": "goldstaub",
+     "pos": [
+      46.0,
+      30,
+      -70.0
+     ],
+     "radius": 30,
+     "anzahl": 400,
+     "groesse": 4,
+     "helligkeit": 2.0,
+     "von": "S05-0.1",
+     "bis": "S06-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -30,
+       30,
+       40
+      ],
+      "blick": [
+       40,
+       16,
+       -60
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "E08 Blick über die Stadt zum goldenen Strahl"
+    }
+   ]
+  },
+  {
+   "id": "E09_haende",
+   "von": "S06-0.1",
+   "notiz": "S06 „That night, golden hands made a girl from clay.“ – zwei riesige goldene Hände kommen aus den Wolken (Bau-Bericht E09).",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "fern_lehm": {
+     "spot": "lichtung",
+     "ausdruck": "anime_augen_zu"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "hand_r",
+     "typ": "goetterhand",
+     "seite": "rechts",
+     "pos": [
+      -1.4,
+      16,
+      0.6
+     ],
+     "richtung": 35,
+     "groesse": 0.55,
+     "neigung": 15
+    },
+    {
+     "id": "hand_l",
+     "typ": "goetterhand",
+     "seite": "links",
+     "pos": [
+      2.4,
+      16,
+      0.6
+     ],
+     "richtung": -35,
+     "groesse": 0.55,
+     "neigung": 15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "hand_r",
+     "nach": [
+      -1.4,
+      3.2,
+      0.6
+     ],
+     "von": "S06-0.1",
+     "bis": "S06~made",
+     "verlauf": "raus"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "hand_l",
+     "nach": [
+      2.4,
+      3.2,
+      0.6
+     ],
+     "von": "S06-0.1",
+     "bis": "S06~made",
+     "verlauf": "raus"
+    },
+    {
+     "typ": "lichtstrahl",
+     "an": "lichtung",
+     "farbe": "#ffc94a",
+     "radius": 0.9,
+     "helligkeit": 1.0,
+     "aufbau": 1.0,
+     "von": "S06-0.1",
+     "bis": "S06~made"
+    },
+    {
+     "typ": "goldstaub",
+     "an": "lichtung",
+     "radius": 2.5,
+     "anzahl": 60,
+     "von": "S06-0.1",
+     "bis": "S06~made"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.9,
+       9.0
+      ],
+      "blick": [
+       0.5,
+       4.4,
+       0.8
+      ],
+      "fov": 60,
+      "bewegung": "statisch"
+     },
+     "notiz": "E09 Froschperspektive von der Lichtung"
+    }
+   ]
+  },
+  {
+   "id": "E10_formen",
+   "von": "S06~made",
+   "notiz": "„… made a girl from clay.“ – die Hände formen das Lehm-Mädchen, Goldblitz genau auf „clay“, beim Blitz Tausch gegen Fern, die staunend die Augen öffnet.",
+   "ort": {
+    "name": "wald"
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "fern_lehm": {
+     "spot": "lichtung",
+     "ausdruck": "anime_augen_zu"
+    },
+    "fern": {
+     "spot": "lichtung",
+     "ausdruck": "wow",
+     "sichtbar": false
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "hand_r2",
+     "typ": "goetterhand",
+     "seite": "rechts",
+     "pos": [
+      -0.75,
+      0.5,
+      1.0
+     ],
+     "richtung": 60,
+     "groesse": 0.4,
+     "neigung": 10
+    },
+    {
+     "id": "hand_l2",
+     "typ": "goetterhand",
+     "seite": "links",
+     "pos": [
+      1.75,
+      0.5,
+      1.0
+     ],
+     "richtung": -60,
+     "groesse": 0.4,
+     "neigung": 10
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "fern_lehm",
+     "was": "sofort_weg",
+     "von": "S06~clay"
+    },
+    {
+     "wer": "fern",
+     "was": "sofort_da",
+     "von": "S06~clay"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "hand_r2",
+     "von": "S06~made+0.05",
+     "dauer": 0.6
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "hand_l2",
+     "von": "S06~made+0.05",
+     "dauer": 0.6
+    },
+    {
+     "typ": "fluch_bricht",
+     "an": "fern_lehm",
+     "herzen": 0,
+     "blitz_bei": 0.45,
+     "blitz": 0.7,
+     "warm": 0.3,
+     "von": "S06~clay-0.45"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.8,
+       5.6
+      ],
+      "blick": [
+       0.5,
+       1.2,
+       1.1
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E10 Halbtotale: die Hände schließen sich, Goldblitz, Fern ist da"
+    }
+   ]
+  },
+  {
+   "id": "E11_morgen",
+   "von": "S07-0.1",
+   "notiz": "S07 „The next morning, Fern blocked the school door.“ – Fern steht mit verschränkten Armen vor der Schultür, Max kommt.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "8:00"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "fern": {
+     "pos": [
+      0.0,
+      0,
+      -8.0
+     ],
+     "richtung": 0,
+     "ausdruck": "frech"
+    },
+    "max": {
+     "pos": [
+      0.6,
+      0,
+      -3.6
+     ],
+     "richtung": 175,
+     "ausdruck": "verwirrt",
+     "blick": "fern"
+    },
+    "lena": {
+     "pos": [
+      -2.4,
+      0,
+      -6.5
+     ],
+     "richtung": 50,
+     "ausdruck": "wow",
+     "blick": "fern"
+    },
+    "omar": {
+     "pos": [
+      -3.0,
+      0,
+      -5.7
+     ],
+     "richtung": 45,
+     "ausdruck": "wow",
+     "blick": "fern"
+    },
+    "jonas": {
+     "pos": [
+      2.6,
+      0,
+      -6.3
+     ],
+     "richtung": -50,
+     "ausdruck": "wow",
+     "blick": "fern"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "fern",
+     "was": "arme_verschraenken",
+     "von": "S07-0.1",
+     "bis": "S08-0.1"
+    },
+    {
+     "wer": "max",
+     "was": "gehen_zu",
+     "ziel": [
+      0.1,
+      0,
+      -6.3
+     ],
+     "von": "S07-0.1",
+     "bis": "S07~Fern+0.6"
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "grinsen",
+     "von": "S07~Fern+0.3"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "ansicht": "schule",
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E11a Morgen: die Schule, Fern vor der Tür, Max kommt"
+    },
+    {
+     "von": "S07~Fern-0.1",
+     "kamera": {
+      "preset": "ueber_schulter",
+      "ziel": "max",
+      "ziel2": "fern"
+     },
+     "notiz": "E11b über Max’ Schulter: Fern versperrt grinsend die Tür"
+    }
+   ]
+  },
+  {
+   "id": "E12_druecken",
+   "von": "S08-0.1",
+   "notiz": "S08 „I pushed.“ / S09 „She pushed back.“ – Handflächen gegen Handflächen (Bau-Bericht Türduell); bei S09 bebt die Schule.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "8:00"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "fern": {
+     "pos": [
+      0.32,
+      0,
+      -8.0
+     ],
+     "richtung": -48,
+     "ausdruck": "frech"
+    },
+    "max": {
+     "pos": [
+      -0.32,
+      0,
+      -8.0
+     ],
+     "richtung": 48,
+     "ausdruck": "entschlossen"
+    },
+    "lena": {
+     "pos": [
+      -2.4,
+      0,
+      -6.5
+     ],
+     "richtung": 50,
+     "ausdruck": "wow",
+     "blick": "fern"
+    },
+    "omar": {
+     "pos": [
+      -3.0,
+      0,
+      -5.7
+     ],
+     "richtung": 45,
+     "ausdruck": "wow",
+     "blick": "fern"
+    },
+    "jonas": {
+     "pos": [
+      2.6,
+      0,
+      -6.3
+     ],
+     "richtung": -50,
+     "ausdruck": "wow",
+     "blick": "fern"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "gegenstemmen",
+     "von": "S08-0.1",
+     "bis": "S10-0.1",
+     "hoehe": 0.95,
+     "vor": 0.42,
+     "lehnen": 0.15
+    },
+    {
+     "wer": "fern",
+     "was": "gegenstemmen",
+     "von": "S08-0.1",
+     "bis": "S10-0.1",
+     "hoehe": 0.95,
+     "vor": 0.42,
+     "lehnen": 0.15
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "entschlossen",
+     "von": "S09-0.1"
+    },
+    {
+     "wer": "max",
+     "ausdruck": "hauchen_kraft",
+     "von": "S08~pushed"
+    },
+    {
+     "wer": "lena",
+     "was": "erschrecken",
+     "von": "S09",
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "omar",
+     "was": "erschrecken",
+     "von": "S09+0.05",
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "jonas",
+     "was": "erschrecken",
+     "von": "S09+0.1",
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_risse",
+     "pos": [
+      0,
+      0,
+      -7.85
+     ],
+     "radius": 1.6,
+     "farbe": "#ffd27a",
+     "von": "S08+0.1"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "pos": [
+      0,
+      0,
+      -7.75
+     ],
+     "radius": 9,
+     "staerke": 0.8,
+     "von": "S09"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      0,
+      0,
+      -7.8
+     ],
+     "staerke": 1.0,
+     "von": "S09+0.05"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       1.15,
+       -5.7
+      ],
+      "blick": [
+       0.0,
+       0.95,
+       -8.0
+      ],
+      "fov": 46
+     },
+     "notiz": "E12 von vorn: Max drückt mit aller Kraft gegen Ferns Hände (beide halb zur Kamera), Risse unter den Füßen"
+    },
+    {
+     "von": "S09-0.1",
+     "kamera": {
+      "pos": [
+       0.6,
+       1.6,
+       -3.2
+      ],
+      "blick": [
+       0.0,
+       1.0,
+       -8.8
+      ],
+      "fov": 64,
+      "wackeln": 0.7
+     },
+     "notiz": "E13 weiter: Fern drückt zurück – die Schule bebt (Wackeln), Staub und Druckwelle, die Kinder erschrecken"
+    }
+   ]
+  },
+  {
+   "id": "E14_spiegel",
+   "von": "S10-0.1",
+   "notiz": "S10 „Every move I made, she made too.“ – HINWEIS: beide machen jede Bewegung im selben Moment (gleiche Startzeiten).",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "8:00"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "max": {
+     "pos": [
+      -0.7,
+      0,
+      -6.6
+     ],
+     "richtung": 38,
+     "ausdruck": "neutral"
+    },
+    "fern": {
+     "pos": [
+      0.7,
+      0,
+      -6.6
+     ],
+     "richtung": -38,
+     "ausdruck": "neutral"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "arme_verschraenken",
+     "von": "S10-0.05",
+     "dauer": 0.9
+    },
+    {
+     "wer": "max",
+     "ausdruck": "skeptisch",
+     "von": "S10+0.6"
+    },
+    {
+     "wer": "max",
+     "was": "kopf_kratzen",
+     "von": "S10+0.95",
+     "dauer": 0.6
+    },
+    {
+     "wer": "max",
+     "ausdruck": "frech",
+     "von": "S10+1.55"
+    },
+    {
+     "wer": "fern",
+     "was": "arme_verschraenken",
+     "von": "S10-0.05",
+     "dauer": 0.9
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "skeptisch",
+     "von": "S10+0.6"
+    },
+    {
+     "wer": "fern",
+     "was": "kopf_kratzen",
+     "von": "S10+0.95",
+     "dauer": 0.6
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "frech",
+     "von": "S10+1.55"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       -3.2
+      ],
+      "blick": [
+       0,
+       0.78,
+       -6.6
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     },
+     "notiz": "E14 beide halb zur Kamera vor der Schultür: jede Bewegung im selben Moment"
+    }
+   ]
+  },
+  {
+   "id": "E15_lachen",
+   "von": "S11-0.1",
+   "notiz": "S11 „Then we both laughed.“ – beide lachen im selben Moment und plumpsen lachend um.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "8:00"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "max": {
+     "pos": [
+      -0.6,
+      0,
+      -6.4
+     ],
+     "richtung": 50,
+     "ausdruck": "lachen"
+    },
+    "fern": {
+     "pos": [
+      0.6,
+      0,
+      -6.4
+     ],
+     "richtung": -50,
+     "ausdruck": "lachen"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "lachen",
+     "von": "S11-0.1",
+     "dauer": 1.0
+    },
+    {
+     "wer": "fern",
+     "was": "lachen",
+     "von": "S11-0.1",
+     "dauer": 1.0
+    },
+    {
+     "wer": "max",
+     "was": "umfallen",
+     "nach": "hinten",
+     "von": "S11~laughed+0.1"
+    },
+    {
+     "wer": "fern",
+     "was": "umfallen",
+     "nach": "hinten",
+     "von": "S11~laughed+0.1"
+    },
+    {
+     "wer": "max",
+     "ausdruck": "traenen_lachen",
+     "von": "S11~laughed+0.4"
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "traenen_lachen",
+     "von": "S11~laughed+0.4"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "pos": [
+      0,
+      0,
+      -7.2
+     ],
+     "staerke": 0.8,
+     "von": "S11~laughed+0.75"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.4,
+       -2.6
+      ],
+      "blick": [
+       0.05,
+       0.0,
+       -6.3
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E15 Halbtotale von schräg oben: beide lachen und plumpsen um (liegend bleiben die Gesichter über dem Untertitel-Band)"
+    }
+   ]
+  },
+  {
+   "id": "E16_klatsch",
+   "von": "S12-0.1",
+   "notiz": "S12 „But together, we were too strong.“ – Abklatschen: der Boden hüpft; dann klatscht der zweite rote Brief Max ins Gesicht.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "8:00"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "max": {
+     "pos": [
+      -0.45,
+      0,
+      -6.4
+     ],
+     "richtung": 60,
+     "ausdruck": "lachen"
+    },
+    "fern": {
+     "pos": [
+      0.45,
+      0,
+      -6.4
+     ],
+     "richtung": -60,
+     "ausdruck": "lachen"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "brief2_flug",
+     "typ": "roter_brief",
+     "pos": [
+      0.9,
+      2.9,
+      -4.9
+     ],
+     "richtung": 10,
+     "groesse": 1.25,
+     "von": "S12~we-0.05",
+     "bis": "S12~we+0.2"
+    },
+    {
+     "id": "brief2",
+     "typ": "roter_brief",
+     "an": "max.kopf",
+     "versatz": [
+      0,
+      -0.3,
+      0.28
+     ],
+     "groesse": 1.25,
+     "offen": 1,
+     "text": "NOW YOU ARE BOTH TOO STRONG.",
+     "von": "S12~we+0.2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "abklatschen",
+     "hand": "links",
+     "von": "S12-0.1",
+     "dauer": 0.9
+    },
+    {
+     "wer": "fern",
+     "was": "abklatschen",
+     "hand": "rechts",
+     "von": "S12-0.1",
+     "dauer": 0.9
+    },
+    {
+     "wer": "max",
+     "ausdruck": "schock",
+     "von": "S12~we+0.2"
+    },
+    {
+     "wer": "max",
+     "was": "platzieren",
+     "spot": [
+      -0.45,
+      0,
+      -6.4
+     ],
+     "richtung": 8,
+     "von": "S12~we-0.05"
+    },
+    {
+     "wer": "fern",
+     "was": "platzieren",
+     "spot": [
+      0.55,
+      0,
+      -6.55
+     ],
+     "richtung": -40,
+     "von": "S12~we-0.05"
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "kichern",
+     "von": "S12~we+0.35"
+    },
+    {
+     "wer": "fern",
+     "was": "anschauen",
+     "ziel": "max",
+     "von": "S12~we",
+     "bis": "S13-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "sterne",
+     "pos": [
+      0,
+      1.45,
+      -6.25
+     ],
+     "staerke": 0.8,
+     "von": "S12+0.25"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "pos": [
+      0,
+      0,
+      -6.4
+     ],
+     "radius": 6,
+     "hoehe": 0.4,
+     "staerke": 0.6,
+     "von": "S12+0.3"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      0,
+      0,
+      -6.4
+     ],
+     "staerke": 0.9,
+     "von": "S12+0.3"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "brief2_flug",
+     "nach": [
+      -0.42,
+      1.0,
+      -6.05
+     ],
+     "von": "S12~we-0.05",
+     "bis": "S12~we+0.2",
+     "verlauf": "rein",
+     "ausrichten": false,
+     "drehen": 1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.15,
+       -4.1
+      ],
+      "blick": [
+       0,
+       1.0,
+       -6.4
+      ],
+      "fov": 50,
+      "wackeln": 0.35
+     },
+     "notiz": "E16 nah von vorn: Abklatschen, der Boden hüpft"
+    },
+    {
+     "von": "S12~we-0.05",
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.05,
+       -4.25
+      ],
+      "blick": [
+       -0.3,
+       1.15,
+       -6.4
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     },
+     "notiz": "E17 der zweite Brief klatscht Max ins Gesicht: NOW YOU ARE BOTH TOO STRONG. – Fern kichert daneben"
+    }
+   ]
+  },
+  {
+   "id": "E18_himmel",
+   "von": "S13-0.1",
+   "notiz": "S13 „So the gods sent a thundercloud bull.“ – der Himmel über der Stadt wird dunkel, aus einer Wolke wird der Stier und galoppiert los.",
+   "ort": {
+    "name": "stadt_luftbild"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "stier_gross": {
+     "pos": [
+      0,
+      34,
+      -12
+     ],
+     "richtung": 25,
+     "ausdruck": "entschlossen",
+     "sichtbar": false
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "stier_gross",
+     "was": "erscheinen",
+     "von": "S13~gods",
+     "puff": true
+    },
+    {
+     "wer": "stier_gross",
+     "was": "rennen_zu",
+     "ziel": [
+      -5,
+      32.5,
+      -6
+     ],
+     "von": "S13~thundercloud",
+     "tempo": 6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "pos": [
+      0,
+      38,
+      -13
+     ],
+     "farbe": "#4a5160",
+     "staerke": 4,
+     "anzahl": 30,
+     "von": "S13~gods-0.1"
+    },
+    {
+     "typ": "anime_blitze",
+     "pos": [
+      0,
+      44,
+      -16
+     ],
+     "farbe": "#bfe3ff",
+     "radius": 6,
+     "staerke": 2.5,
+     "anzahl": 5,
+     "von": "S13-0.1",
+     "bis": "S13~bull-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       12,
+       22,
+       24
+      ],
+      "blick": [
+       -1,
+       36,
+       -10
+      ],
+      "fov": 56,
+      "bewegung": "zoom_rein"
+     },
+     "notiz": "E18 Gewitterhimmel über der Stadt (Dächer unten): aus der Wolke wird der Stier und galoppiert los"
+    }
+   ]
+  },
+  {
+   "id": "E19_landung",
+   "von": "S13~bull-0.1",
+   "notiz": "„… thundercloud bull.“ – der Stier galoppiert vom Himmel und landet auf dem Schulhof: Risse, Staub, Druckwelle; die Kinder fliehen.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "10:00"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "stier": {
+     "pos": [
+      -3.0,
+      9,
+      -8.2
+     ],
+     "richtung": 20,
+     "ausdruck": "entschlossen"
+    },
+    "max": {
+     "pos": [
+      -1.6,
+      0,
+      3.4
+     ],
+     "richtung": 180,
+     "ausdruck": "schock"
+    },
+    "fern": {
+     "pos": [
+      1.6,
+      0,
+      3.4
+     ],
+     "richtung": 180,
+     "ausdruck": "schock"
+    },
+    "lena": {
+     "pos": [
+      -4.5,
+      0,
+      3.0
+     ],
+     "richtung": 30,
+     "ausdruck": "schock"
+    },
+    "omar": {
+     "pos": [
+      4.2,
+      0,
+      3.4
+     ],
+     "richtung": -30,
+     "ausdruck": "schock"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "stier",
+     "was": "landen",
+     "ziel": [
+      0.0,
+      0.0,
+      -1.2
+     ],
+     "art": "plumps",
+     "von": "S13~bull-0.1",
+     "dauer": 0.75
+    },
+    {
+     "wer": "lena",
+     "was": "rennen_zu",
+     "ziel": [
+      -12,
+      0,
+      6
+     ],
+     "von": "S13~bull+0.2",
+     "tempo": 4.5
+    },
+    {
+     "wer": "lena",
+     "was": "panikarme",
+     "von": "S13~bull+0.2",
+     "bis": "S14-0.1"
+    },
+    {
+     "wer": "omar",
+     "was": "rennen_zu",
+     "ziel": [
+      12,
+      0,
+      6
+     ],
+     "von": "S13~bull+0.25",
+     "tempo": 4.5
+    },
+    {
+     "wer": "omar",
+     "was": "panikarme",
+     "von": "S13~bull+0.25",
+     "bis": "S14-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_risse",
+     "pos": [
+      0.0,
+      0,
+      -2.7
+     ],
+     "radius": 5,
+     "farbe": "#bfe3ff",
+     "von": "S13~bull+0.45"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "pos": [
+      0.0,
+      0,
+      -2.7
+     ],
+     "radius": 12,
+     "staerke": 1.2,
+     "von": "S13~bull+0.45"
+    },
+    {
+     "typ": "staubwolke",
+     "an": "stier.fuesse",
+     "staerke": 3,
+     "von": "S13~bull+0.45"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.45,
+       9.5
+      ],
+      "blick": [
+       -0.5,
+       3.4,
+       -2.0
+      ],
+      "fov": 62,
+      "wackeln": 0.5,
+      "bewegung": "statisch"
+     },
+     "notiz": "E19 Froschperspektive: Landung"
+    }
+   ]
+  },
+  {
+   "id": "E20_hoerner",
+   "von": "S14-0.1",
+   "notiz": "S14 „We grabbed its horns.“ – Max und Fern springen und packen je ein goldenes Horn (Hörner-Werte aus dem Bau-Bericht).",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "10:00"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "stier": {
+     "pos": [
+      0.0,
+      0.0,
+      -1.2
+     ],
+     "richtung": 0,
+     "ausdruck": "entschlossen"
+    },
+    "max": {
+     "pos": [
+      -1.7,
+      0,
+      0.19000000000000017
+     ],
+     "richtung": 180,
+     "ausdruck": "entschlossen"
+    },
+    "fern": {
+     "pos": [
+      1.69,
+      0,
+      0.19000000000000017
+     ],
+     "richtung": 180,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "stier",
+     "was": "schieben",
+     "von": "S14-0.1",
+     "bis": "S15-0.1"
+    },
+    {
+     "wer": "max",
+     "was": "springen",
+     "ziel": [
+      -1.4,
+      0.0,
+      -1.41
+     ],
+     "hoehe": 0.6,
+     "von": "S14~grabbed-0.1",
+     "dauer": 0.6
+    },
+    {
+     "wer": "fern",
+     "was": "springen",
+     "ziel": [
+      1.39,
+      0.0,
+      -1.41
+     ],
+     "hoehe": 0.6,
+     "von": "S14~grabbed-0.1",
+     "dauer": 0.6
+    },
+    {
+     "wer": "max",
+     "was": "gegenstemmen",
+     "von": "S14~grabbed+0.45",
+     "bis": "S15-0.1",
+     "hoehe": 1.337,
+     "vor": 0.38
+    },
+    {
+     "wer": "fern",
+     "was": "gegenstemmen",
+     "von": "S14~grabbed+0.45",
+     "bis": "S15-0.1",
+     "hoehe": 1.337,
+     "vor": 0.38
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aufprall",
+     "pos": [
+      -1.4,
+      1.47,
+      -1.88
+     ],
+     "farbe": "#ffd27a",
+     "farbe2": "#ffffff",
+     "staerke": 0.7,
+     "von": "S14~grabbed+0.45"
+    },
+    {
+     "typ": "anime_aufprall",
+     "pos": [
+      1.4,
+      1.47,
+      -1.88
+     ],
+     "farbe": "#ffd27a",
+     "farbe2": "#ffffff",
+     "staerke": 0.7,
+     "von": "S14~grabbed+0.45"
+    },
+    {
+     "typ": "staubwolke",
+     "an": "max.fuesse",
+     "staerke": 0.9,
+     "von": "S14~grabbed+0.5"
+    },
+    {
+     "typ": "staubwolke",
+     "an": "fern.fuesse",
+     "staerke": 0.9,
+     "von": "S14~grabbed+0.5"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -3.0,
+       3.4,
+       4.2
+      ],
+      "blick": [
+       0,
+       0.35,
+       -0.8999999999999999
+      ],
+      "fov": 54,
+      "wackeln": 0.3
+     },
+     "notiz": "E20 schräg von oben vorn: Max und Fern springen und packen je ein goldenes Horn"
+    }
+   ]
+  },
+  {
+   "id": "E21_kraft",
+   "von": "S15-0.1",
+   "notiz": "S15 „The harder we pushed, the harder it pushed.“ – schnelle Schnitte: Schuhe pflügen rückwärts, Max presst, der Stier drückt noch fester (Aufprall-Blitz).",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "10:00"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "stier": {
+     "pos": [
+      0.0,
+      0,
+      -1.2
+     ],
+     "richtung": 0,
+     "ausdruck": "entschlossen"
+    },
+    "max": {
+     "pos": [
+      -1.4,
+      0,
+      -1.41
+     ],
+     "richtung": 180,
+     "ausdruck": "hauchen_kraft"
+    },
+    "fern": {
+     "pos": [
+      1.39,
+      0,
+      -1.41
+     ],
+     "richtung": 180,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "stier",
+     "was": "schieben",
+     "von": "S15-0.1",
+     "bis": "S15.ende"
+    },
+    {
+     "wer": "max",
+     "was": "gegenstemmen",
+     "von": "S15-0.1",
+     "bis": "S15.ende",
+     "hoehe": 1.337,
+     "vor": 0.38,
+     "zittern": 0.8
+    },
+    {
+     "wer": "fern",
+     "was": "gegenstemmen",
+     "von": "S15-0.1",
+     "bis": "S15.ende",
+     "hoehe": 1.337,
+     "vor": 0.38,
+     "zittern": 0.8
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "hauchen_kraft",
+     "von": "S15~it-0.39"
+    },
+    {
+     "wer": "max",
+     "was": "rueckwaerts_zu",
+     "ziel": [
+      -1.4,
+      0,
+      -0.96
+     ],
+     "von": "S15-0.1",
+     "dauer": 0.75
+    },
+    {
+     "wer": "fern",
+     "was": "rueckwaerts_zu",
+     "ziel": [
+      1.39,
+      0,
+      -0.96
+     ],
+     "von": "S15-0.1",
+     "dauer": 0.75
+    },
+    {
+     "wer": "stier",
+     "was": "gehen_zu",
+     "ziel": [
+      0.0,
+      0,
+      -0.75
+     ],
+     "von": "S15-0.1",
+     "dauer": 0.75
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "an": "max.fuesse",
+     "staerke": 1.1,
+     "von": "S15-0.05"
+    },
+    {
+     "typ": "staubwolke",
+     "an": "fern.fuesse",
+     "staerke": 1.1,
+     "von": "S15+0.05"
+    },
+    {
+     "typ": "anime_risse",
+     "pos": [
+      0.0,
+      0,
+      -1.6
+     ],
+     "radius": 3.2,
+     "farbe": "#bfe3ff",
+     "von": "S15-0.05"
+    },
+    {
+     "typ": "anime_blitze",
+     "pos": [
+      0.0,
+      2.0,
+      -1.65
+     ],
+     "farbe": "#bfe3ff",
+     "radius": 1.3,
+     "staerke": 1.6,
+     "anzahl": 8,
+     "von": "S15~pushed-0.15",
+     "bis": "S15~it-0.29"
+    },
+    {
+     "typ": "anime_aufprall",
+     "pos": [
+      0.0,
+      1.5,
+      -1.25
+     ],
+     "farbe": "#bfe3ff",
+     "farbe2": "#ffffff",
+     "staerke": 1.3,
+     "von": "S15~it+0.26"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -5.2,
+       0.85,
+       -0.8099999999999999
+      ],
+      "blick": [
+       0.0,
+       0.85,
+       -1.21
+      ],
+      "fov": 44,
+      "wackeln": 0.5
+     },
+     "notiz": "E21 von der Seite: Max stemmt sich gegen das Horn, die Schuhe pflügen rückwärts durch den Boden, Staub und Risse"
+    },
+    {
+     "von": "S15~pushed-0.08",
+     "kamera": {
+      "pos": [
+       -3.4,
+       1.15,
+       -2.65
+      ],
+      "blick": [
+       -1.4,
+       1.02,
+       -1.01
+      ],
+      "fov": 40,
+      "wackeln": 0.5
+     },
+     "notiz": "E22 groß: Max presst mit aller Kraft, Blitze über dem Stierkopf"
+    },
+    {
+     "von": "S15~it-0.29",
+     "kamera": {
+      "pos": [
+       0.0,
+       0.35,
+       4.8
+      ],
+      "blick": [
+       0,
+       0.42,
+       -1.2
+      ],
+      "fov": 58,
+      "bewegung": "schnell_ran",
+      "wackeln": 0.5
+     },
+     "notiz": "E23 Froschperspektive zwischen den Kindern: der Stier drückt noch fester – Aufprall"
+    }
+   ]
+  },
+  {
+   "id": "E25_halt",
+   "von": "S15.ende",
+   "notiz": "Halt: Weißblitz, alles steht still, 1 s Stille (Pause nach S15 in der Stimme) – Max erstarrt nachdenklich.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "10:00"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "stier_still": {
+     "pos": [
+      0.0,
+      0,
+      -1.2
+     ],
+     "richtung": 0,
+     "ausdruck": "entschlossen"
+    },
+    "max": {
+     "pos": [
+      -1.4,
+      0,
+      -1.41
+     ],
+     "richtung": 180,
+     "ausdruck": "nachdenklich"
+    },
+    "fern": {
+     "pos": [
+      1.39,
+      0,
+      -1.41
+     ],
+     "richtung": 180,
+     "ausdruck": "hauchen_kraft"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "stier_still",
+     "was": "erstarren",
+     "geste": "schieben",
+     "moment": 0.8,
+     "von": "S15.ende"
+    },
+    {
+     "wer": "max",
+     "was": "erstarren",
+     "geste": "gegenstemmen",
+     "moment": 0.8,
+     "von": "S15.ende"
+    },
+    {
+     "wer": "fern",
+     "was": "erstarren",
+     "geste": "gegenstemmen",
+     "moment": 0.8,
+     "von": "S15.ende"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -3.4,
+       1.15,
+       -3.0999999999999996
+      ],
+      "blick": [
+       -1.4,
+       1.2,
+       -1.46
+      ],
+      "fov": 34,
+      "bewegung": "statisch"
+     },
+     "uebergang": "weissblitz",
+     "notiz": "E25 Halt: nah auf Max, ganz still"
+    }
+   ]
+  },
+  {
+   "id": "E26_rueckblick",
+   "von": "S16-0.1",
+   "notiz": "S16 „Then I remembered the door.“ – Rückblick: dieselbe Einstellung wie E14, neu: Fern leuchtet golden, weil sie jede Bewegung spiegelt.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "8:00"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "max": {
+     "pos": [
+      -0.7,
+      0,
+      -6.6
+     ],
+     "richtung": 38,
+     "ausdruck": "neutral"
+    },
+    "fern": {
+     "pos": [
+      0.7,
+      0,
+      -6.6
+     ],
+     "richtung": -38,
+     "ausdruck": "neutral"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "arme_verschraenken",
+     "von": "S16-0.05",
+     "dauer": 0.9
+    },
+    {
+     "wer": "max",
+     "ausdruck": "skeptisch",
+     "von": "S16+0.6"
+    },
+    {
+     "wer": "max",
+     "was": "kopf_kratzen",
+     "von": "S16+0.95",
+     "dauer": 0.6
+    },
+    {
+     "wer": "max",
+     "ausdruck": "frech",
+     "von": "S16+1.55"
+    },
+    {
+     "wer": "fern",
+     "was": "arme_verschraenken",
+     "von": "S16-0.05",
+     "dauer": 0.9
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "skeptisch",
+     "von": "S16+0.6"
+    },
+    {
+     "wer": "fern",
+     "was": "kopf_kratzen",
+     "von": "S16+0.95",
+     "dauer": 0.6
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "frech",
+     "von": "S16+1.55"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "an": "fern",
+     "farbe": "#ffd27a",
+     "staerke": 2.4,
+     "von": "S16-0.1",
+     "bis": "S17-0.1"
+    },
+    {
+     "typ": "leuchten",
+     "an": "max",
+     "farbe": "#ffd27a",
+     "staerke": 1.6,
+     "von": "S16-0.1",
+     "bis": "S17-0.1"
+    },
+    {
+     "typ": "goldstaub",
+     "an": "fern",
+     "radius": 1.2,
+     "anzahl": 140,
+     "helligkeit": 2.0,
+     "groesse": 1.6,
+     "von": "S16-0.1",
+     "bis": "S17-0.1"
+    },
+    {
+     "typ": "goldstaub",
+     "an": "max",
+     "radius": 1.2,
+     "anzahl": 90,
+     "helligkeit": 1.8,
+     "groesse": 1.4,
+     "von": "S16-0.1",
+     "bis": "S17-0.1"
+    },
+    {
+     "typ": "funkeln",
+     "an": "fern",
+     "farbe": "#ffd27a",
+     "anzahl": 30,
+     "von": "S16+0.6",
+     "dauer": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       -3.2
+      ],
+      "blick": [
+       0,
+       0.78,
+       -6.6
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     },
+     "uebergang": {
+      "art": "weissblende",
+      "dauer": 0.5
+     },
+     "notiz": "E26 Rückblick: dieselbe Einstellung wie E14, neu: Fern leuchtet golden (sie spiegelt ihn)"
+    }
+   ]
+  },
+  {
+   "id": "E27_idee",
+   "von": "S17-0.1",
+   "notiz": "S17 „A match copies you.“ – Max versteht (Glühbirne).",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "10:00"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "stier": {
+     "pos": [
+      0.0,
+      0,
+      -1.2
+     ],
+     "richtung": 0,
+     "ausdruck": "entschlossen"
+    },
+    "max": {
+     "pos": [
+      -1.4,
+      0,
+      -1.41
+     ],
+     "richtung": 180,
+     "ausdruck": "nachdenklich"
+    },
+    "fern": {
+     "pos": [
+      1.39,
+      0,
+      -1.41
+     ],
+     "richtung": 180,
+     "ausdruck": "hauchen_kraft"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "stier",
+     "was": "schieben",
+     "von": "S17-0.1",
+     "bis": "S18-0.1"
+    },
+    {
+     "wer": "max",
+     "was": "gegenstemmen",
+     "von": "S17-0.1",
+     "bis": "S18-0.1",
+     "hoehe": 1.337,
+     "vor": 0.38,
+     "zittern": 0.3
+    },
+    {
+     "wer": "fern",
+     "was": "gegenstemmen",
+     "von": "S17-0.1",
+     "bis": "S18-0.1",
+     "hoehe": 1.337,
+     "vor": 0.38
+    },
+    {
+     "wer": "max",
+     "ausdruck": "idee",
+     "von": "S17~match"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "sterne",
+     "an": "max.oben",
+     "staerke": 0.6,
+     "von": "S17~match"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.5999999999999996,
+       0.85,
+       -3.01
+      ],
+      "blick": [
+       -1.45,
+       0.95,
+       -1.41
+      ],
+      "fov": 60,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "E27 von unten vorn links: Max hat die Idee (Lächeln, Glühbirne über dem Kopf am Horn)"
+    }
+   ]
+  },
+  {
+   "id": "E28_loslassen",
+   "von": "S18-0.1",
+   "notiz": "S18 „So I stopped pushing.“ – Max lässt das Horn los und tritt zurück, Fern schaut ihn erschrocken an.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "10:00"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "stier": {
+     "pos": [
+      0.0,
+      0,
+      -1.2
+     ],
+     "richtung": 0,
+     "ausdruck": "entschlossen"
+    },
+    "max": {
+     "pos": [
+      -1.4,
+      0,
+      -1.41
+     ],
+     "richtung": 180,
+     "ausdruck": "guetig"
+    },
+    "fern": {
+     "pos": [
+      1.39,
+      0,
+      -1.41
+     ],
+     "richtung": 180,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "stier",
+     "was": "schieben",
+     "von": "S18-0.1",
+     "bis": "S19-0.1"
+    },
+    {
+     "wer": "fern",
+     "was": "gegenstemmen",
+     "von": "S18-0.1",
+     "bis": "S19-0.1",
+     "hoehe": 1.337,
+     "vor": 0.38
+    },
+    {
+     "wer": "max",
+     "was": "rueckwaerts_zu",
+     "ziel": [
+      -1.5999999999999999,
+      0,
+      -0.6599999999999999
+     ],
+     "von": "S18~stopped",
+     "dauer": 0.7
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "schock",
+     "von": "S18~stopped+0.2"
+    },
+    {
+     "wer": "fern",
+     "was": "anschauen",
+     "ziel": "max",
+     "von": "S18~stopped+0.2",
+     "bis": "S19-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -3.2,
+       3.6,
+       3.3999999999999995
+      ],
+      "blick": [
+       -0.6,
+       0.1,
+       -0.7999999999999999
+      ],
+      "fov": 52
+     },
+     "notiz": "E28 schräg von oben vorn: Max lässt das Horn los und tritt zurück, Fern schaut ihn erschrocken an"
+    }
+   ]
+  },
+  {
+   "id": "E29_streicheln",
+   "von": "S19-0.1",
+   "notiz": "S19 „I patted its nose.“ / S20 „And the bull copied me.“ – ganz langsam streichelt Max dem Stier die Nase; der Stier macht es nach, stupst ihn sanft an und wird hell (Bau-Bericht Streicheln).",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "10:00"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "stier": {
+     "pos": [
+      0.0,
+      0.0,
+      -1.2
+     ],
+     "richtung": 0,
+     "ausdruck": "entschlossen"
+    },
+    "max": {
+     "pos": [
+      0.0,
+      0.0,
+      -0.25
+     ],
+     "richtung": 180,
+     "ausdruck": "guetig"
+    },
+    "fern": {
+     "pos": [
+      1.89,
+      0,
+      -0.010000000000000009
+     ],
+     "richtung": -120,
+     "ausdruck": "schock"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "stier",
+     "was": "stupsen",
+     "von": "S19-0.1",
+     "bis": "S21-0.1",
+     "anzahl": 3,
+     "tief": 0.6
+    },
+    {
+     "wer": "max",
+     "was": "streicheln",
+     "hoehe": "hoch",
+     "hand": "links",
+     "tempo": 0.6,
+     "von": "S19~patted-0.1",
+     "bis": "S20~copied+0.6"
+    },
+    {
+     "wer": "stier",
+     "ausdruck": "guetig",
+     "von": "S20~bull"
+    },
+    {
+     "wer": "stier",
+     "was": "wolken_aufhellen",
+     "uebergang": 1.4,
+     "von": "S20~copied",
+     "bis": "S21-0.1"
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "wow",
+     "von": "S20~copied"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.7,
+       0.75,
+       1.9000000000000001
+      ],
+      "blick": [
+       -0.2,
+       1.4,
+       -0.8999999999999999
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E29 nah neben dem Stierkopf: ganz langsam streichelt Max die Nase"
+    },
+    {
+     "von": "S20-0.1",
+     "kamera": {
+      "pos": [
+       -3.6,
+       1.9,
+       3.2
+      ],
+      "blick": [
+       0.2,
+       1.3,
+       -1.4
+      ],
+      "fov": 54
+     },
+     "notiz": "E30 halbnah: der Stier stupst Max sanft an und wird hell, Fern staunt"
+    }
+   ]
+  },
+  {
+   "id": "E31_regen",
+   "von": "S21-0.1",
+   "notiz": "S21 „It melted into warm rain.“ – der Stier zerfließt (weißer Puff) zu warmem goldenem Regen, Regenbogen über der Schule, die Klasse jubelt; Licht Sturm → goldene Stunde.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "10:00"
+   },
+   "licht": {
+    "stimmung": "sturm_hell",
+    "wechsel": [
+     {
+      "zu": "goldene_stunde",
+      "von": "S21~melted",
+      "dauer": 2
+     }
+    ]
+   },
+   "figuren": {
+    "stier": {
+     "pos": [
+      0.0,
+      0.0,
+      -1.2
+     ],
+     "richtung": 0,
+     "ausdruck": "guetig"
+    },
+    "max": {
+     "pos": [
+      0.0,
+      0.0,
+      -0.25
+     ],
+     "richtung": 180,
+     "ausdruck": "wow"
+    },
+    "fern": {
+     "pos": [
+      1.89,
+      0,
+      -0.010000000000000009
+     ],
+     "richtung": -120,
+     "ausdruck": "wow"
+    },
+    "lena": {
+     "pos": [
+      -3.8,
+      0,
+      -7.6
+     ],
+     "richtung": 20,
+     "ausdruck": "jubel"
+    },
+    "omar": {
+     "pos": [
+      3.6,
+      0,
+      -7.4
+     ],
+     "richtung": -20,
+     "ausdruck": "jubel"
+    },
+    "mia": {
+     "pos": [
+      -2.0,
+      0,
+      -8.4
+     ],
+     "richtung": 10,
+     "ausdruck": "jubel"
+    },
+    "ben": {
+     "pos": [
+      2.2,
+      0,
+      -8.6
+     ],
+     "richtung": -10,
+     "ausdruck": "jubel"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "stier",
+     "was": "wolken_aufhellen",
+     "uebergang": 0.1,
+     "von": "S21-0.1",
+     "bis": "S22-0.1"
+    },
+    {
+     "wer": "stier",
+     "was": "sofort_weg",
+     "von": "S21~melted+0.05"
+    },
+    {
+     "wer": "max",
+     "ausdruck": "lachen",
+     "von": "S21~warm"
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "lachen",
+     "von": "S21~warm"
+    },
+    {
+     "wer": "lena",
+     "was": "jubeln",
+     "von": "S21~warm",
+     "bis": "S22-0.1"
+    },
+    {
+     "wer": "omar",
+     "was": "jubeln",
+     "von": "S21~warm+0.1",
+     "bis": "S22-0.1"
+    },
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S21~warm+0.05",
+     "bis": "S22-0.1"
+    },
+    {
+     "wer": "ben",
+     "was": "jubeln",
+     "von": "S21~warm+0.15",
+     "bis": "S22-0.1"
+    },
+    {
+     "wer": "max",
+     "was": "jubeln",
+     "von": "S21~rain",
+     "bis": "S22-0.1"
+    },
+    {
+     "wer": "fern",
+     "was": "jubeln",
+     "von": "S21~rain",
+     "bis": "S22-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "pos": [
+      0.0,
+      2.6,
+      -3.7
+     ],
+     "farbe": "#ffffff",
+     "staerke": 4,
+     "anzahl": 50,
+     "von": "S21~melted"
+    },
+    {
+     "typ": "lichtblitz",
+     "pos": [
+      0.0,
+      2.6,
+      -3.2
+     ],
+     "von": "S21~melted"
+    },
+    {
+     "typ": "funkeln",
+     "pos": [
+      0.0,
+      3.0,
+      -3.2
+     ],
+     "farbe": "#ffd27a",
+     "anzahl": 60,
+     "staerke": 3,
+     "von": "S21~melted",
+     "dauer": 1.6
+    },
+    {
+     "typ": "regen_steht",
+     "farbe": "#ffd27a",
+     "stopp": 600,
+     "anzahl": 3200,
+     "tempo": 7,
+     "glitzer": 0.6,
+     "von": "S21~melted+0.1"
+    },
+    {
+     "typ": "regenbogen",
+     "pos": [
+      0,
+      0,
+      -8.8
+     ],
+     "radius": 13,
+     "von": "S21~warm",
+     "bis": "S22-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4.6,
+       2.6,
+       9.6
+      ],
+      "blick": [
+       -0.3,
+       3.4,
+       -5.0
+      ],
+      "fov": 62,
+      "bewegung": "kran_hoch"
+     },
+     "notiz": "E31 Totale: der Stier zerfließt zu warmem Regen, Regenbogen über der Schule, die Klasse jubelt"
+    }
+   ]
+  },
+  {
+   "id": "E32_treppe",
+   "von": "S22-0.1",
+   "notiz": "S22 „The gods didn’t make Fern to beat me.“ / S23 „They made her so I’d never be alone.“ – im warmen Regen auf der Schultreppe, die Klasse setzt sich dazu; Faustgruß.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "10:00"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "max": {
+     "pos": [
+      -0.36,
+      0.6,
+      -9.45
+     ],
+     "richtung": 12,
+     "haltung": "sitzen",
+     "ausdruck": "freude"
+    },
+    "fern": {
+     "pos": [
+      0.36,
+      0.6,
+      -9.45
+     ],
+     "richtung": -12,
+     "haltung": "sitzen",
+     "ausdruck": "freude"
+    },
+    "lena": {
+     "pos": [
+      -1.6,
+      0.2,
+      -8.65
+     ],
+     "richtung": 10,
+     "haltung": "sitzen",
+     "ausdruck": "freude"
+    },
+    "omar": {
+     "pos": [
+      1.6,
+      0.2,
+      -8.65
+     ],
+     "richtung": -10,
+     "haltung": "sitzen",
+     "ausdruck": "lachen"
+    },
+    "mia": {
+     "pos": [
+      -1.5,
+      0.4,
+      -9.2
+     ],
+     "richtung": 10,
+     "haltung": "sitzen",
+     "ausdruck": "kichern"
+    },
+    "ben": {
+     "pos": [
+      1.5,
+      0.4,
+      -9.2
+     ],
+     "richtung": -10,
+     "haltung": "sitzen",
+     "ausdruck": "freude"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "drehen",
+     "richtung": 42,
+     "von": "S23-0.1",
+     "dauer": 0.3
+    },
+    {
+     "wer": "fern",
+     "was": "drehen",
+     "richtung": -42,
+     "von": "S23-0.1",
+     "dauer": 0.3
+    },
+    {
+     "wer": "max",
+     "was": "anime_faustgruss",
+     "hand": "links",
+     "von": "S23~so",
+     "dauer": 1.2
+    },
+    {
+     "wer": "fern",
+     "was": "anime_faustgruss",
+     "hand": "rechts",
+     "von": "S23~so",
+     "dauer": 1.2
+    },
+    {
+     "wer": "max",
+     "ausdruck": "lachen",
+     "von": "S23~never"
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "lachen",
+     "von": "S23~never"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen_steht",
+     "farbe": "#ffd27a",
+     "stopp": 600,
+     "anzahl": 3200,
+     "tempo": 7,
+     "glitzer": 0.6,
+     "von": "S22-0.1"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      0,
+      0.6,
+      -9.1
+     ],
+     "staerke": 0.4,
+     "von": "S23~so+0.45"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.1,
+       -3.6
+      ],
+      "blick": [
+       0,
+       0.5,
+       -9.3
+      ],
+      "fov": 54,
+      "bewegung": "kran_runter"
+     },
+     "notiz": "E32 Halbtotale: auf der Treppe im warmen Regen, die Klasse sitzt dabei"
+    },
+    {
+     "von": "S23-0.1",
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       -7.3
+      ],
+      "blick": [
+       0,
+       1.05,
+       -9.45
+      ],
+      "fov": 50
+     },
+     "notiz": "E33 nah von vorn: Faustgruß, ein winziges Beben, beide lachen"
+    }
+   ]
+  },
+  {
+   "id": "E34_zeigen",
+   "von": "S24-0.1",
+   "notiz": "S24 „“Max, look,” Fern whispered.“ – Fern flüstert und zeigt zum Waldrand.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "10:00"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "max": {
+     "pos": [
+      -0.65,
+      0,
+      -5.45
+     ],
+     "richtung": -30,
+     "ausdruck": "freude"
+    },
+    "fern": {
+     "pos": [
+      0.5,
+      0,
+      -5.0
+     ],
+     "richtung": -30,
+     "ausdruck": "wow"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "fern",
+     "was": "zeigen",
+     "ziel": [
+      -12,
+      4.5,
+      3
+     ],
+     "hand": "rechts",
+     "von": "S24-0.1",
+     "bis": "S25-0.1"
+    },
+    {
+     "wer": "max",
+     "was": "anschauen",
+     "ziel": [
+      -12,
+      4.5,
+      3
+     ],
+     "von": "S24~Fern-0.2",
+     "bis": "S25-0.1"
+    },
+    {
+     "wer": "fern",
+     "was": "fluestern",
+     "von": "S24",
+     "dauer": 1.0
+    },
+    {
+     "wer": "max",
+     "ausdruck": "wow",
+     "von": "S24~Fern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.9,
+       1.1,
+       -2.2
+      ],
+      "blick": [
+       -0.1,
+       1.05,
+       -5.2
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E34 nah: Fern flüstert „Max, look“ und zeigt zum Waldrand, Max schaut hin"
+    }
+   ]
+  },
+  {
+   "id": "E35_riese",
+   "von": "S25-0.1",
+   "notiz": "S25 „Something huge stepped out of the forest.“ – zwischen den Bäumen glühen sieben farbige Schichten um einen riesigen dunklen Umriss; er tritt vor, zwei ruhige leuchtende Augen. Danach die Teil-Karte (make_video.py --teilkarte).",
+   "ort": {
+    "name": "wald",
+    "dichte": 220
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      0.5,
+      0,
+      -7.5
+     ],
+     "richtung": 0,
+     "ausdruck": "neutral"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "waechter",
+     "was": "gehen_zu",
+     "ziel": [
+      0.5,
+      0,
+      -5.8
+     ],
+     "von": "S25~stepped-0.1",
+     "dauer": 1.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -4.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#ff5a4f",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "von": "S25-0.1",
+     "bis": "ende+3.3"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -3.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#ff9a3c",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "von": "S25+0.02",
+     "bis": "ende+3.3"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -1.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#ffd84a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "von": "S25+0.14",
+     "bis": "ende+3.3"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.5,
+      0.6,
+      -8.2
+     ],
+     "farbe": "#6fe07a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "von": "S25+0.26",
+     "bis": "ende+3.3"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      2.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#5ab4ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "von": "S25+0.38",
+     "bis": "ende+3.3"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      4.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#b07cff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "von": "S25+0.5",
+     "bis": "ende+3.3"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      5.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#f4f1ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "von": "S25+0.62",
+     "bis": "ende+3.3"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.5,
+       9.5
+      ],
+      "blick": [
+       0.5,
+       4.2,
+       -6.0
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "E35a Totale: sieben Lichtschichten zwischen den Bäumen"
+    },
+    {
+     "von": "S25~out",
+     "kamera": {
+      "pos": [
+       0.5,
+       2.0,
+       4.6
+      ],
+      "blick": [
+       0.5,
+       6.2,
+       -5.8
+      ],
+      "fov": 55,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "E35b näher, von unten: er tritt vor, zwei ruhige leuchtende Augen"
+    }
+   ]
+  }
+ ]
+}

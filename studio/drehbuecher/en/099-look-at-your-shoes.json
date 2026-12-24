@@ -1,0 +1,2353 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Look At Your Shoes. RIGHT NOW. 👟",
+ "geschichte": "en/099-look-at-your-shoes",
+ "zufall": 991,
+ "figuren": {
+  "offen": {
+   "name": "Shoe",
+   "koerper": "ding_schuh",
+   "schleife": "offen",
+   "bein": true,
+   "hose": "#22357a"
+  },
+  "laengs": {
+   "name": "Shoe",
+   "koerper": "ding_schuh",
+   "schleife": "laengs",
+   "bein": true,
+   "hose": "#22357a"
+  },
+  "locker1": {
+   "name": "Shoe",
+   "koerper": "ding_schuh",
+   "schleife": "laengs",
+   "locker": 0.35,
+   "bein": true,
+   "hose": "#22357a"
+  },
+  "locker2": {
+   "name": "Shoe",
+   "koerper": "ding_schuh",
+   "schleife": "laengs",
+   "locker": 0.9,
+   "schief": -22,
+   "bein": true,
+   "hose": "#22357a"
+  },
+  "quer": {
+   "name": "Shoe",
+   "koerper": "ding_schuh",
+   "schleife": "quer",
+   "bein": true,
+   "hose": "#22357a"
+  },
+  "rechts": {
+   "name": "Right",
+   "koerper": "ding_schuh",
+   "schleife": "laengs",
+   "bein": true,
+   "hose": "#22357a",
+   "arme": false
+  },
+  "blau": {
+   "name": "Blue",
+   "koerper": "ding_schuh",
+   "farbe": "#2f7fe0",
+   "schleife": "laengs",
+   "bein": true,
+   "hose": "#5a5f6e"
+  },
+  "gruen": {
+   "name": "Green",
+   "koerper": "ding_schuh",
+   "farbe": "#3fae5a",
+   "schleife": "laengs",
+   "schief": 14,
+   "bein": true,
+   "hose": "#8a6a44"
+  },
+  "kid": {
+   "name": "You",
+   "koerper": "lebens_mensch",
+   "alter": "teen",
+   "groesse": 1.0,
+   "haut": "#f0c49c",
+   "haare": "strubbel",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "motiv": "keins",
+   "schuhe": "#e0403a"
+  },
+  "baby": {
+   "name": "Baby",
+   "koerper": "lebens_mensch",
+   "alter": "kleinkind",
+   "groesse": 1.0,
+   "haut": "#f0c49c",
+   "haare": "strubbel",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "motiv": "keins",
+   "schuhe": "#e0403a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "koerper": "lebens_mensch",
+   "alter": "senior",
+   "groesse": 1.0,
+   "haut": "#f0c49c",
+   "haare": "strubbel",
+   "haarfarbe": "#e8e8ec",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "motiv": "keins",
+   "schuhe": "#e0403a"
+  },
+  "oma": {
+   "name": "Granny",
+   "koerper": "lebens_mensch",
+   "alter": "senior",
+   "groesse": 1.6,
+   "haut": "#f0c49c",
+   "haare": "dutt",
+   "haarfarbe": "#e8e8ec",
+   "oberteil": "#b06fc8",
+   "aermel": "lang",
+   "hose": "#6b4a8c",
+   "motiv": "keins",
+   "schuhe": "#5a3920"
+  },
+  "a": {
+   "name": "A",
+   "koerper": "lebens_mensch",
+   "alter": "teen",
+   "groesse": 1.0,
+   "haut": "#8d5a3b",
+   "haare": "strubbel",
+   "haarfarbe": "#1d1a1a",
+   "oberteil": "#f2b134",
+   "aermel": "lang",
+   "hose": "#3a5a3a",
+   "motiv": "keins",
+   "schuhe": "#e0403a"
+  },
+  "b": {
+   "name": "B",
+   "koerper": "lebens_mensch",
+   "alter": "teen",
+   "groesse": 1.0,
+   "haut": "#f3cfae",
+   "haare": "lang",
+   "haarfarbe": "#c9803a",
+   "oberteil": "#e0407f",
+   "aermel": "lang",
+   "hose": "#4a4f66",
+   "motiv": "keins",
+   "schuhe": "#e0403a"
+  },
+  "c": {
+   "name": "C",
+   "koerper": "lebens_mensch",
+   "alter": "teen",
+   "groesse": 1.0,
+   "haut": "#c98f62",
+   "haare": "strubbel",
+   "haarfarbe": "#2b1d14",
+   "oberteil": "#3fae5a",
+   "aermel": "lang",
+   "hose": "#2b2f3a",
+   "motiv": "keins",
+   "schuhe": "#e0403a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "stopp",
+   "von": 0,
+   "ort": {
+    "name": "lebens_garten"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "kid": {
+     "pos": [
+      0.2,
+      0,
+      -0.7
+     ],
+     "ausdruck": "schock",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "torte",
+     "typ": "lebens_torte",
+     "pos": [
+      -0.62,
+      1.62,
+      0.35
+     ],
+     "groesse": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kid",
+     "was": "erstarren",
+     "von": 0,
+     "dauer": 2,
+     "haltung": "rennen",
+     "geste": "offene_haende",
+     "moment": 0.4,
+     "hoehe": 0.42,
+     "kippen": 24
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "zeitstopp",
+     "von": "S01~stop",
+     "dauer": 0.59,
+     "pos": [
+      0.1,
+      1.2,
+      -0.8
+     ],
+     "funken": 40,
+     "blitz": 0.5
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "torte",
+     "von": 0,
+     "dauer": 0.34,
+     "nach": [
+      -0.5,
+      1.56,
+      0.3
+     ],
+     "ausrichten": false,
+     "wackeln": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       0.62,
+       3.55
+      ],
+      "blick": [
+       -0.02,
+       1.24,
+       -0.3
+      ],
+      "pos_ende": [
+       -0.2,
+       0.62,
+       3.1
+      ],
+      "blick_ende": [
+       -0.02,
+       1.24,
+       -0.3
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "schau",
+   "von": "S02-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "offen": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "offen",
+     "was": "reden",
+     "von": "S02",
+     "dauer": 1.12,
+     "gesten": false
+    },
+    {
+     "wer": "offen",
+     "was": "winken",
+     "von": "S02~your-0.1",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       1.35,
+       3.7
+      ],
+      "blick": [
+       0,
+       0.75,
+       0.1
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "links",
+   "von": "S03-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "laengs": {
+     "pos": [
+      0.45,
+      0,
+      0.1
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -6
+    },
+    "rechts": {
+     "pos": [
+      -0.75,
+      0,
+      -0.35
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "laengs",
+     "was": "reden",
+     "von": "S03",
+     "dauer": 1.32,
+     "gesten": false
+    },
+    {
+     "wer": "laengs",
+     "was": "winken",
+     "von": "S03~left-0.1",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       5.4
+      ],
+      "blick": [
+       -0.12,
+       0.85,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fies",
+   "von": "S04-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio_dunkel",
+   "figuren": {
+    "laengs": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "laengs",
+     "was": "reden",
+     "von": "S04",
+     "dauer": 1.88,
+     "gesten": false
+    },
+    {
+     "wer": "laengs",
+     "was": "offene_haende",
+     "von": "S04~make",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S04~fall-0.1",
+     "dauer": 0.6,
+     "pos": [
+      0,
+      1.1,
+      -1.2
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.5,
+       3.0
+      ],
+      "blick": [
+       0,
+       0.78,
+       0.2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leben1",
+   "von": "S05-0.12",
+   "ort": {
+    "name": "lebens_garten"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "baby": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "baby",
+     "was": "kopf_kratzen",
+     "von": "S05-0.12",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGE 3",
+     "von": "S05-0.1",
+     "bis": "S05~tying-0.08",
+     "bild_y": 0.63
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       0.95,
+       3.0
+      ],
+      "blick": [
+       0,
+       0.55,
+       0.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leben2",
+   "von": "S05~tying-0.05",
+   "ort": {
+    "name": "lebens_garten"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "kid": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kid",
+     "was": "kopf_kratzen",
+     "von": "S05~tying-0.05",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGE 15",
+     "von": "S05~tying+0.2",
+     "bis": "S05~whole-0.1",
+     "bild_y": 0.63
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.2,
+       4.0
+      ],
+      "blick": [
+       0,
+       0.8,
+       0.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leben3",
+   "von": "S05~whole-0.05",
+   "ort": {
+    "name": "lebens_garten"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopf_kratzen",
+     "von": "S05~whole-0.05",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGE 85",
+     "von": "S05~whole+0.18",
+     "bis": "S06-0.2",
+     "bild_y": 0.63
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.2,
+       4.0
+      ],
+      "blick": [
+       0,
+       0.8,
+       0.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schleife",
+   "von": "S06-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "laengs": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "laengs",
+     "was": "reden",
+     "von": "S06",
+     "dauer": 1.06,
+     "gesten": false
+    },
+    {
+     "wer": "laengs",
+     "was": "haende_hoch",
+     "von": "S06~bow-0.15",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4549999999999996,
+       2.8061
+      ],
+      "blick": [
+       0,
+       0.86,
+       0.22
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "richtung",
+   "von": "S07-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "laengs": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "pfeil",
+     "typ": "lebens_pfeil",
+     "pos": [
+      0.52,
+      1.1,
+      0.25
+     ],
+     "doppelt": true,
+     "laenge": 1.2,
+     "kipp": 48,
+     "dicke": 0.09
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "laengs",
+     "was": "reden",
+     "von": "S07",
+     "dauer": 2.02,
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEEL TO TOE",
+     "von": "S07~toe-0.05",
+     "bis": "S08-0.24",
+     "bild_y": 0.12,
+     "farbe": "#ffe14a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.315,
+       2.6633
+      ],
+      "blick": [
+       0.1,
+       0.86,
+       0.22
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S08-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "laengs": {
+     "pos": [
+      -0.45,
+      0,
+      0.3
+     ],
+     "ausdruck": "genervt",
+     "richtung": 8
+    },
+    "oma": {
+     "pos": [
+      0.75,
+      0,
+      -0.7
+     ],
+     "ausdruck": "guetig",
+     "richtung": -14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ra",
+     "typ": "lebens_rahmen",
+     "pos": [
+      -0.45,
+      1.32,
+      0.75
+     ],
+     "breite": 1.1,
+     "hoehe": 0.8,
+     "text": "GRANNY KNOT"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "laengs",
+     "was": "reden",
+     "von": "S08",
+     "dauer": 1.22,
+     "gesten": false
+    },
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S08~granny-0.15",
+     "dauer": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ra",
+     "von": "S08~granny-0.1",
+     "dauer": 0.28,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.2
+      ],
+      "blick": [
+       0.12,
+       1.15,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schritt1",
+   "von": "S09-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "locker1": {
+     "pos": [
+      -0.2,
+      0,
+      -1.9
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "locker1",
+     "was": "reden",
+     "von": "S09",
+     "dauer": 0.79,
+     "gesten": false
+    },
+    {
+     "wer": "locker1",
+     "was": "gehen_zu",
+     "von": "S09-0.12",
+     "dauer": 1.4,
+     "ziel": [
+      0,
+      0,
+      0.3
+     ],
+     "tempo": 2.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "STEPS",
+     "von": "S09-0.08",
+     "bis": 14.79,
+     "start": 0,
+     "ende": 500,
+     "zaehlzeit": 1.4,
+     "bild_y": 0.13,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       4.4
+      ],
+      "blick": [
+       0,
+       0.8,
+       -0.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schritt2",
+   "von": "S09~shakes+0.05",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "locker2": {
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "locker2",
+     "was": "reden",
+     "von": "S09~shakes+0.05",
+     "dauer": 1.11,
+     "gesten": false
+    },
+    {
+     "wer": "locker2",
+     "was": "gehen_zu",
+     "von": "S09~shakes+0.05",
+     "dauer": 1.3,
+     "ziel": [
+      0,
+      0,
+      0.6
+     ],
+     "tempo": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       3.9
+      ],
+      "blick": [
+       0,
+       0.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dann",
+   "von": "S10-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "offen": {
+     "pos": [
+      0.42,
+      0,
+      0.5
+     ],
+     "ausdruck": "angst",
+     "richtung": -6
+    },
+    "rechts": {
+     "pos": [
+      -0.55,
+      1.5,
+      -0.1
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "offen",
+     "was": "reden",
+     "von": "S10",
+     "dauer": 0.75,
+     "gesten": false
+    },
+    {
+     "wer": "rechts",
+     "was": "landen",
+     "von": "S10~then",
+     "dauer": 0.55,
+     "ziel": [
+      -0.5,
+      0,
+      0.1
+     ],
+     "hoehe": 0.05
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       5.2
+      ],
+      "blick": [
+       0,
+       0.85,
+       0.2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bam",
+   "von": "S11-0.08",
+   "ort": {
+    "name": "lebens_garten"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "kid": {
+     "pos": [
+      0,
+      0,
+      -0.9
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "torte",
+     "typ": "lebens_torte",
+     "pos": [
+      0,
+      0.02,
+      0.5
+     ],
+     "groesse": 0.44
+    },
+    {
+     "id": "matsch",
+     "typ": "lebens_torte",
+     "pos": [
+      0,
+      -1.5,
+      0.5
+     ],
+     "groesse": 0.44,
+     "matsch": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kid",
+     "was": "umfallen",
+     "von": "S11-0.08",
+     "dauer": 0.3,
+     "nach": "vorne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "torte",
+     "von": "S11+0.14",
+     "dauer": 0.06,
+     "nach": [
+      0,
+      -1.5,
+      0.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "matsch",
+     "von": "S11+0.14",
+     "dauer": 0.06,
+     "nach": [
+      0,
+      0.02,
+      0.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "lebens_spritzer",
+     "von": "S11+0.16",
+     "dauer": 0.56,
+     "pos": [
+      0,
+      0.12,
+      0.6
+     ],
+     "farbe": "#fff3e4",
+     "radius": 0.25,
+     "kraft": 3.4,
+     "weite": 1.6,
+     "anzahl": 60,
+     "tropfen": 0.035,
+     "krone": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BAM!",
+     "von": "S11+0.05",
+     "bis": "S12-0.22",
+     "bild_y": 0.15,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.95,
+       3.6
+      ],
+      "blick": [
+       0,
+       0.6,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sekunde",
+   "von": "S12-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "laengs": {
+     "pos": [
+      -0.25,
+      0,
+      0.4
+     ],
+     "ausdruck": "idee",
+     "richtung": 4
+    }
+   },
+   "requisiten": [
+    {
+     "id": "uhr",
+     "typ": "uhr",
+     "pos": [
+      0.62,
+      2.0,
+      -0.7
+     ],
+     "radius": 0.5,
+     "uhrzeit": "12:00"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "laengs",
+     "was": "reden",
+     "von": "S12",
+     "dauer": 2.25,
+     "gesten": false
+    },
+    {
+     "wer": "laengs",
+     "was": "jubeln",
+     "von": "S12~one-0.15",
+     "dauer": 1.1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       5.2
+      ],
+      "blick": [
+       0.05,
+       1.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "behalten",
+   "von": "S13-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "laengs": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "laengs",
+     "was": "reden",
+     "von": "S13",
+     "dauer": 0.87,
+     "gesten": false
+    },
+    {
+     "wer": "laengs",
+     "was": "offene_haende",
+     "von": "S13-0.05",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S13~bow-0.1",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      1.5,
+      0.4
+     ],
+     "anzahl": 4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.525,
+       2.8775
+      ],
+      "blick": [
+       0,
+       0.86,
+       0.22
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kreuz0",
+   "von": "S14-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "lebens_kreuz",
+     "pos": [
+      0,
+      2.3,
+      0
+     ],
+     "oben": "links"
+    },
+    {
+     "id": "ra",
+     "typ": "lebens_rahmen",
+     "pos": [
+      0,
+      2.1,
+      0.7
+     ],
+     "breite": 2.1,
+     "hoehe": 1.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S14-0.05",
+     "dauer": 1.3,
+     "weit": 0.62,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ra",
+     "von": "S14~first-0.1",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FIRST CROSS",
+     "von": "S14~first-0.05",
+     "bis": "S15-0.2",
+     "bild_y": 0.13,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       6.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kreuz1",
+   "von": "S15-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "lebens_kreuz",
+     "pos": [
+      0,
+      2.3,
+      0
+     ],
+     "oben": "links"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S15-0.12",
+     "dauer": 1.69,
+     "weit": 0.72,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFT OVER RIGHT",
+     "von": "S15~left-0.05",
+     "bis": "S16-0.22",
+     "bild_y": 0.13,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.45,
+       6.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kreuz2",
+   "von": "S16-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "lebens_kreuz",
+     "pos": [
+      0,
+      2.3,
+      0
+     ],
+     "oben": "rechts"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S16-0.12",
+     "dauer": 1.73,
+     "weit": 0.72,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIGHT OVER LEFT",
+     "von": "S16~right-0.02",
+     "bis": "S17-0.22",
+     "bild_y": 0.13,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.45,
+       6.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ziehen",
+   "von": "S17-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "quer": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h1",
+     "typ": "lebens_hand",
+     "pos": [
+      -0.2,
+      1.22,
+      0.46
+     ],
+     "haltung": "greifen",
+     "offen": 0.55,
+     "haut": "#f0c49c",
+     "aermel": "#2f6fdb",
+     "arm": 5,
+     "roll": 78,
+     "kipp": 0,
+     "groesse": 0.8
+    },
+    {
+     "id": "h2",
+     "typ": "lebens_hand",
+     "pos": [
+      0.2,
+      1.22,
+      0.46
+     ],
+     "haltung": "greifen",
+     "offen": 0.55,
+     "haut": "#f0c49c",
+     "aermel": "#2f6fdb",
+     "arm": 5,
+     "roll": -78,
+     "links": true,
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "quer",
+     "was": "reden",
+     "von": "S17",
+     "dauer": 0.73,
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": "S17~pull-0.05",
+     "dauer": 0.3,
+     "nach": [
+      -0.3,
+      1.27,
+      0.46
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "h2",
+     "von": "S17~pull-0.05",
+     "dauer": 0.3,
+     "nach": [
+      0.3,
+      1.27,
+      0.46
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.8,
+       5.0
+      ],
+      "blick": [
+       0,
+       0.98,
+       0.1
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "siehst",
+   "von": "S18-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "quer": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "quer",
+     "was": "reden",
+     "von": "S18",
+     "dauer": 0.73,
+     "gesten": false
+    },
+    {
+     "wer": "quer",
+     "was": "offene_haende",
+     "von": "S18-0.05",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S18",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      1.2,
+      0.4
+     ],
+     "anzahl": 40
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       3.8
+      ],
+      "blick": [
+       0,
+       0.8,
+       0.1
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flach",
+   "von": "S19-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "quer": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "pfeil",
+     "typ": "lebens_pfeil",
+     "pos": [
+      0,
+      1.72,
+      0.3
+     ],
+     "doppelt": true,
+     "laenge": 1.25,
+     "roll": 90,
+     "dicke": 0.08,
+     "farbe": "#35c759"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "quer",
+     "was": "reden",
+     "von": "S19",
+     "dauer": 2.8,
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIDE TO SIDE",
+     "von": "S19~side-0.05",
+     "bis": "S20-0.22",
+     "bild_y": 0.13,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       4.0
+      ],
+      "blick": [
+       0,
+       0.95,
+       0.1
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gleich1",
+   "von": "S20-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "quer": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 38
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "quer",
+     "was": "reden",
+     "von": "S20",
+     "dauer": 0.95,
+     "gesten": false
+    },
+    {
+     "wer": "quer",
+     "was": "drehen",
+     "von": "S20-0.1",
+     "dauer": 0.8,
+     "um": -76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.8,
+       0.1
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gleich2",
+   "von": "S21-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "quer": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -38
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "quer",
+     "was": "reden",
+     "von": "S21",
+     "dauer": 0.74,
+     "gesten": false
+    },
+    {
+     "wer": "quer",
+     "was": "drehen",
+     "von": "S21-0.1",
+     "dauer": 0.7,
+     "um": 38
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       3.6
+      ],
+      "blick": [
+       0,
+       0.8,
+       0.1
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stark",
+   "von": "S22-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "quer": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "quer",
+     "was": "reden",
+     "von": "S22",
+     "dauer": 0.96,
+     "gesten": false
+    },
+    {
+     "wer": "quer",
+     "was": "faust_heben",
+     "von": "S22~stronger-0.1",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "aura",
+     "von": "S22~stronger-0.05",
+     "dauer": 1.0,
+     "an": "quer",
+     "farbe": "#ffc23a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.75,
+       3.6
+      ],
+      "blick": [
+       0,
+       0.85,
+       0.2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "andere",
+   "von": "S23-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "blau": {
+     "pos": [
+      -0.98,
+      0,
+      -1.5
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 6
+    },
+    "laengs": {
+     "pos": [
+      0.15,
+      0,
+      0.3
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": 0
+    },
+    "gruen": {
+     "pos": [
+      1.35,
+      0,
+      -0.5
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "laengs",
+     "was": "reden",
+     "von": "S23",
+     "dauer": 1.67,
+     "gesten": false
+    },
+    {
+     "wer": "blau",
+     "was": "gehen_zu",
+     "von": "S23-0.12",
+     "dauer": 2.0,
+     "ziel": [
+      -0.92,
+      0,
+      -0.1
+     ],
+     "tempo": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.0,
+       1.5,
+       4.2
+      ],
+      "blick": [
+       -0.8,
+       0.85,
+       -0.2
+      ],
+      "pos_ende": [
+       1.0,
+       1.5,
+       4.2
+      ],
+      "blick_ende": [
+       0.9,
+       0.85,
+       -0.2
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "ungesehen",
+   "von": "S24-0.12",
+   "ort": {
+    "name": "lebens_garten"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "a": {
+     "pos": [
+      -0.72,
+      0,
+      -0.5
+     ],
+     "ausdruck": "freude",
+     "richtung": 10
+    },
+    "b": {
+     "pos": [
+      0.72,
+      0,
+      -0.5
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -10
+    },
+    "kid": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "r1",
+     "typ": "lebens_rahmen",
+     "pos": [
+      -0.7,
+      0.14,
+      -0.2
+     ],
+     "breite": 0.62,
+     "hoehe": 0.5,
+     "text": "GRANNY"
+    },
+    {
+     "id": "r2",
+     "typ": "lebens_rahmen",
+     "pos": [
+      0.7,
+      0.14,
+      -0.2
+     ],
+     "breite": 0.62,
+     "hoehe": 0.5,
+     "text": "GRANNY"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kid",
+     "was": "kopf_halten",
+     "von": "S24~never",
+     "dauer": 1.3
+    },
+    {
+     "wer": "a",
+     "was": "winken",
+     "von": "S24-0.1",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "r1",
+     "von": "S24~will",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "r2",
+     "von": "S24~never",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       1.15,
+       5.2
+      ],
+      "blick": [
+       0,
+       0.75,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sag",
+   "von": "S25-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "quer": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "quer",
+     "was": "reden",
+     "von": "S25",
+     "dauer": 0.64,
+     "gesten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       2.7
+      ],
+      "blick": [
+       0,
+       0.62,
+       0.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S26-0.12",
+   "ort": {
+    "name": "lebens_boden"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "quer": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "quer",
+     "was": "reden",
+     "von": "S26",
+     "dauer": 1.64,
+     "gesten": false
+    },
+    {
+     "wer": "quer",
+     "was": "zeigen",
+     "von": "S26~your-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      1.3,
+      4.5
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       3.6
+      ],
+      "blick": [
+       0,
+       0.8,
+       0.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "domino",
+   "von": "S26.ende+0.12",
+   "ort": {
+    "name": "lebens_garten"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "a": {
+     "pos": [
+      -1.05,
+      0,
+      -1.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "b": {
+     "pos": [
+      -0.35,
+      0,
+      -0.5
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "c": {
+     "pos": [
+      0.35,
+      0,
+      0.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      1.0,
+      0,
+      -0.7
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "a",
+     "was": "umfallen",
+     "von": "S26.ende+0.2",
+     "dauer": 0.6,
+     "nach": "vorne"
+    },
+    {
+     "wer": "b",
+     "was": "umfallen",
+     "von": "S26.ende+0.6",
+     "dauer": 0.6,
+     "nach": "vorne"
+    },
+    {
+     "wer": "c",
+     "was": "umfallen",
+     "von": "S26.ende+1.0",
+     "dauer": 0.6,
+     "nach": "vorne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHECK YOURS.",
+     "von": "S26.ende+0.25",
+     "bis": "S26.ende+1.75",
+     "bild_y": 0.13,
+     "farbe": "#ffe14a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       6.4
+      ],
+      "blick": [
+       0,
+       0.75,
+       -0.3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wieder",
+   "von": "S26.ende+1.95",
+   "ort": {
+    "name": "lebens_garten"
+   },
+   "licht": "lebens_studio",
+   "figuren": {
+    "kid": {
+     "pos": [
+      0.2,
+      0,
+      -0.7
+     ],
+     "ausdruck": "schock",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "torte",
+     "typ": "lebens_torte",
+     "pos": [
+      -0.62,
+      1.62,
+      0.35
+     ],
+     "groesse": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kid",
+     "was": "erstarren",
+     "von": "S26.ende+1.95",
+     "dauer": 1.35,
+     "haltung": "rennen",
+     "geste": "offene_haende",
+     "moment": 0.4,
+     "hoehe": 0.42,
+     "kippen": 24
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "zeitstopp",
+     "von": "S26.ende+2.0",
+     "dauer": 1.3,
+     "pos": [
+      0.1,
+      1.2,
+      -0.8
+     ],
+     "funken": 40,
+     "blitz": 0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       0.62,
+       4.1
+      ],
+      "blick": [
+       -0.02,
+       1.22,
+       -0.3
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

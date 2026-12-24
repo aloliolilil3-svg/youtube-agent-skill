@@ -1,0 +1,2989 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Schau dieses Geschenk nicht zu lange an",
+ "geschichte": "011-geschenk-nicht-anschauen",
+ "zufall": 1124,
+ "notizen": "Eckhausen-Familie wie in Film 010: Pia (türkis, Herz, Flechtzopf), Jori (gelb, Blitz; draußen mit Mütze und rotem Schal), Papa (grün, Locken, Brille), dazu Mama (rot, goldener Stern) und Oma Bolzen (Erfinderin: Werkstattbrille auf der Stirn, Lederschürze). Neue Bausteine (engine/…/011_*.js): christbaum, auspack_geschenk (packt sich mit „offen“/„oeffnen“ Stück für Stück aus, goldene Schachtel), geduldsspiel, Accessoire sonnenbrille_stirn, Aktionen rueckwaerts_zu und zeitung_hoch, Lichtstimmung weihnachtsnacht (nur Baum und Lichterketten). Wiederkehrende Kameras: GESCHENK_POV (aus Sicht des Geschenks, S04 und S18) und WACHE_KAM (hinter dem Geschenk auf Pia, S12 und Rückblick S17). Hinweise fair versteckt: Pia gähnt morgens; im Rückblick (S17) dieselbe Einstellung wie S12 mit hochgeschobener Brille. Countdown im Bilderrahmen (Noch 3/2/1 Tag, Heiligabend). Weißblitze: S16 (Enthüllung), S18 (Heiligabend); Schwarzblende in die Nächte (S12, S14), Weißblende in den Rückblick. Varianten: G9 H-B A3 E1 F-Pia O-wohnzimmer O-marktplatz O-kueche L-innen_gemuetlich L-daemmerung L-morgen L-weihnachtsnacht K2 K4 V1 T8 B1.",
+ "figuren": {
+  "pia": {
+   "name": "Pia",
+   "alter": "kind",
+   "groesse": 1.12,
+   "haut": "hell",
+   "haare": "flechtzopf",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "tuerkis",
+   "aermel": "lang",
+   "motiv": "herz",
+   "motivfarbe": "weiss",
+   "hose": "lila",
+   "schuhe": "weiss"
+  },
+  "pia_sb": {
+   "name": "Pia mit Sonnenbrille",
+   "alter": "kind",
+   "groesse": 1.12,
+   "haut": "hell",
+   "haare": "flechtzopf",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "tuerkis",
+   "aermel": "lang",
+   "motiv": "herz",
+   "motivfarbe": "weiss",
+   "hose": "lila",
+   "schuhe": "weiss",
+   "extras": [
+    "sonnenbrille"
+   ]
+  },
+  "pia_stirn": {
+   "name": "Pia, Sonnenbrille hochgeschoben (sie guckt!)",
+   "alter": "kind",
+   "groesse": 1.12,
+   "haut": "hell",
+   "haare": "flechtzopf",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "tuerkis",
+   "aermel": "lang",
+   "motiv": "herz",
+   "motivfarbe": "weiss",
+   "hose": "lila",
+   "schuhe": "weiss",
+   "extras": [
+    "sonnenbrille_stirn"
+   ]
+  },
+  "jori": {
+   "name": "Jori",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "gelb",
+   "aermel": "lang",
+   "motiv": "blitz",
+   "motivfarbe": "#e0403a",
+   "hose": "dunkelblau",
+   "schuhe": "rot"
+  },
+  "jori_draussen": {
+   "name": "Jori draußen (Mütze, Schal wie in 010)",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "gelb",
+   "aermel": "lang",
+   "motiv": "blitz",
+   "motivfarbe": "#e0403a",
+   "hose": "dunkelblau",
+   "schuhe": "rot",
+   "extras": [
+    "muetze",
+    "schal"
+   ],
+   "extra_farbe": "#e0403a"
+  },
+  "jori_sb": {
+   "name": "Jori mit Sonnenbrille",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "gelb",
+   "aermel": "lang",
+   "motiv": "blitz",
+   "motivfarbe": "#e0403a",
+   "hose": "dunkelblau",
+   "schuhe": "rot",
+   "extras": [
+    "sonnenbrille"
+   ]
+  },
+  "jori_heilig": {
+   "name": "Jori mit Heiligenschein („Ich war's nicht!“)",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "gelb",
+   "aermel": "lang",
+   "motiv": "blitz",
+   "motivfarbe": "#e0403a",
+   "hose": "dunkelblau",
+   "schuhe": "rot",
+   "extras": [
+    "sonnenbrille",
+    "heiligenschein"
+   ]
+  },
+  "papa": {
+   "name": "Papa",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "gruen",
+   "aermel": "lang",
+   "hose": "braun",
+   "schuhe": "dunkelbraun",
+   "extras": [
+    "brille"
+   ]
+  },
+  "papa_sb": {
+   "name": "Papa mit Sonnenbrille",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#9a5a2e",
+   "oberteil": "gruen",
+   "aermel": "lang",
+   "hose": "braun",
+   "schuhe": "dunkelbraun",
+   "extras": [
+    "sonnenbrille"
+   ]
+  },
+  "mama": {
+   "name": "Mama",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "bob",
+   "haarfarbe": "#3b2416",
+   "oberteil": "#c0392b",
+   "motiv": "stern",
+   "motivfarbe": "#f2c14e",
+   "aermel": "lang",
+   "hose": "dunkelblau",
+   "schuhe": "schwarz"
+  },
+  "mama_sb": {
+   "name": "Mama mit Sonnenbrille",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "bob",
+   "haarfarbe": "#3b2416",
+   "oberteil": "#c0392b",
+   "motiv": "stern",
+   "motivfarbe": "#f2c14e",
+   "aermel": "lang",
+   "hose": "dunkelblau",
+   "schuhe": "schwarz",
+   "extras": [
+    "sonnenbrille"
+   ]
+  },
+  "oma": {
+   "name": "Oma Bolzen",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "oberteil": "#2f6fdb",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#6d4c8a",
+   "schuhe": "braun",
+   "extras": [
+    "schwimmbrille_stirn",
+    "schuerze"
+   ],
+   "extra_farbe": "#8a5a33"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "notiz": "S01 „Dieses Geschenk packt sich selbst aus.“ – erstes Bild: Pias Geschenk unter dem Baum zappelt, das Deckel-Papier springt mit der Schleife auf, die Vorderseite klappt herunter. Niemand ist da.",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.0,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "geschenk",
+     "nach": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "von": "start",
+     "bis": 0.5,
+     "wackeln": 0.14,
+     "verlauf": "linear"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "geschenk",
+     "von": 0.5,
+     "dauer": 0.45,
+     "weit": 0.2
+    },
+    {
+     "typ": "funkeln",
+     "an": "geschenk",
+     "von": 0.45,
+     "bis": "S02-0.05",
+     "anzahl": 30
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "geschenk",
+     "von": 1.05,
+     "dauer": 0.6,
+     "weit": 0.27
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.68,
+       0.95,
+       -0.08
+      ],
+      "blick": [
+       2.25,
+       0.52,
+       -1.3
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "Das ganze Geschenk von vorn, etwas von oben, der leuchtende Baum dahinter (Prüfung 20.12.: Kamera höher und weiter weg – vorher sah man von unten nur das hochgeklappte Deckelpapier als leere Fläche mitten im Bild; jetzt sieht man Deckel hoch, goldene Schachtel, Vorderseite klappt herunter)"
+    }
+   ]
+  },
+  {
+   "id": "markt",
+   "von": "S02-0.05",
+   "notiz": "S02 „In Eckhausen tut das jedes Geschenk, das man zu lange anschaut.“ – Rathaus ECKHAUSEN im Schnee, dann Jori am Geschenke-Stand: er starrt, das Geschenk springt auf.",
+   "ort": {
+    "name": "marktplatz",
+    "uhrzeit": "16:30",
+    "tauben": false
+   },
+   "licht": "daemmerung",
+   "figuren": {
+    "jori_draussen": {
+     "pos": [
+      0.05,
+      0,
+      3.62
+     ],
+     "richtung": 0,
+     "ausdruck": "stern_augen",
+     "blick": "g_m2"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "stand",
+     "typ": "tisch",
+     "pos": [
+      0.0,
+      0,
+      4.3
+     ],
+     "breite": 1.5,
+     "tiefe": 0.7,
+     "farbe": "#8a5a33"
+    },
+    {
+     "id": "g_m1",
+     "typ": "auspack_geschenk",
+     "pos": [
+      -0.47,
+      0.75,
+      4.32
+     ],
+     "richtung": 15,
+     "masse": [
+      0.3,
+      0.26,
+      0.28
+     ],
+     "farbe": "#2f6fdb",
+     "muster": "#ffffff",
+     "band": "#e0403a"
+    },
+    {
+     "id": "g_m2",
+     "typ": "auspack_geschenk",
+     "pos": [
+      0.05,
+      0.75,
+      4.38
+     ],
+     "richtung": 90,
+     "masse": [
+      0.34,
+      0.3,
+      0.38
+     ],
+     "schachtel": "#f2c45a"
+    },
+    {
+     "id": "g_m3",
+     "typ": "auspack_geschenk",
+     "pos": [
+      0.55,
+      0.75,
+      4.3
+     ],
+     "richtung": -15,
+     "masse": [
+      0.28,
+      0.24,
+      0.26
+     ],
+     "farbe": "#46a83a",
+     "muster": "#f6c945",
+     "band": "#ffffff"
+    },
+    {
+     "id": "schild_stand",
+     "typ": "schild",
+     "pos": [
+      0.75,
+      0,
+      3.25
+     ],
+     "text": "GESCHENKE",
+     "breite": 0.95,
+     "hoehe": 1.9,
+     "farbe": "#f6ecd4",
+     "textfarbe": "#9e2a2b"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "rathaus_schild",
+     "text": "ECKHAUSEN"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori_draussen",
+     "ausdruck": "wow",
+     "von": "S02~anschaut-0.15"
+    },
+    {
+     "wer": "jori_draussen",
+     "was": "erschrecken",
+     "von": "S02~anschaut"
+    },
+    {
+     "wer": "jori_draussen",
+     "ausdruck": "lachen",
+     "von": "S02~anschaut+0.45"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S02-0.05",
+     "bis": "S03-0.05",
+     "anzahl": 500
+    },
+    {
+     "typ": "funkeln",
+     "an": "g_m2",
+     "von": "S02~Geschenk",
+     "bis": "S02~anschaut",
+     "anzahl": 14
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "g_m2",
+     "von": "S02~anschaut-0.1",
+     "dauer": 0.45,
+     "weit": 0.84
+    },
+    {
+     "typ": "puff",
+     "an": "g_m2",
+     "von": "S02~anschaut-0.05",
+     "staerke": 0.3,
+     "anzahl": 8
+    },
+    {
+     "typ": "konfetti",
+     "an": "g_m2",
+     "von": "S02~anschaut",
+     "staerke": 0.5,
+     "anzahl": 60
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       2.6,
+       -4.6
+      ],
+      "blick": [
+       0,
+       3.7,
+       -14
+      ],
+      "fov": 60,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "In Eckhausen …: Rathaus mit Schild im Schnee (Prüfung 20.12.: Blick tiefer, damit das Schild ECKHAUSEN über dem Untertitel-Band liegt statt dahinter)"
+    },
+    {
+     "von": "S02~jedes",
+     "kamera": {
+      "pos": [
+       0.12,
+       1.8,
+       5.35
+      ],
+      "blick": [
+       0.05,
+       0.98,
+       3.9
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren",
+      "staerke": 0.5
+     },
+     "notiz": "… jedes Geschenk, das man zu lange anschaut: Jori starrt von oben gesehen, das Geschenk springt auf"
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S03-0.05",
+   "notiz": "S03 „Oma Bolzens Geschenk für Pia …“ – Oma Bolzen kommt mit dem Geschenk zur Tür herein, der Anhänger „Für Pia“ zeigt zur Kamera.",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      2.45,
+      0,
+      1.6
+     ],
+     "richtung": -75,
+     "ausdruck": "stolz"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk_oma",
+     "typ": "auspack_geschenk",
+     "an": "oma.haende",
+     "anhaenger": "Für Pia",
+     "schachtel": "#f2c45a",
+     "masse": [
+      0.5,
+      0.38,
+      0.42
+     ]
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "bild",
+     "text": "Noch 3 Tage!",
+     "schrift": "hand"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "halten",
+     "requisit": "geschenk_oma",
+     "hand": "beide"
+    },
+    {
+     "wer": "oma",
+     "ausdruck": "lachen",
+     "von": "S03+0.8"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "an": "geschenk_oma",
+     "von": "S03",
+     "bis": "S03~schon",
+     "anzahl": 16
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.406,
+       1.1,
+       2.104
+      ],
+      "blick": [
+       2.45,
+       1.0,
+       1.6
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "Oma Bolzen mit dem Geschenk „Für Pia“ (Anhänger über dem Untertitel-Band)"
+    }
+   ]
+  },
+  {
+   "id": "ecke_tag",
+   "von": "S03~schon",
+   "notiz": "„… ist schon drei Tage vor Heiligabend da.“ – das Geschenk liegt unter dem Baum, an der Wand der Countdown „Noch 3 Tage!“, Pia davor.",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.0,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "bild",
+     "text": "Noch 3 Tage!",
+     "schrift": "hand"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "an": "geschenk",
+     "von": "S03~schon",
+     "bis": "S04-0.05",
+     "anzahl": 16
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       0.85
+      ],
+      "blick": [
+       2.05,
+       1.05,
+       -2.3
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren",
+      "staerke": 0.5
+     },
+     "notiz": "Weihnachtsecke: Baum, Geschenk, Countdown „Noch 3 Tage!“"
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S04-0.05",
+   "notiz": "S04 „Wie schaut man so lange weg?“ – Pia neben dem Geschenk, schaut hin, dann ratlos weg (Fragezeichen) / S05 „Pia macht natürlich einen Plan.“ – Glühbirne.",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "pia": {
+     "pos": [
+      1.95,
+      0,
+      -0.68
+     ],
+     "richtung": 154.2,
+     "ausdruck": "stern_augen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.0,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "bild",
+     "text": "Noch 3 Tage!",
+     "schrift": "hand"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "anschauen",
+     "ziel": [
+      3.6,
+      1.25,
+      -1.1
+     ],
+     "von": "S04+0.2",
+     "dauer": 0.85
+    },
+    {
+     "wer": "pia",
+     "ausdruck": "verwirrt",
+     "von": "S04+0.2"
+    },
+    {
+     "wer": "pia",
+     "was": "schulterzucken",
+     "von": "S04+0.3",
+     "dauer": 0.8
+    },
+    {
+     "wer": "pia",
+     "ausdruck": "nachdenklich",
+     "von": "S05-0.05"
+    },
+    {
+     "wer": "pia",
+     "was": "denken",
+     "von": "S05-0.05",
+     "dauer": 0.6
+    },
+    {
+     "wer": "pia",
+     "ausdruck": "idee",
+     "von": "S05+0.4"
+    },
+    {
+     "wer": "pia",
+     "was": "melden",
+     "von": "S05+0.45",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.62,
+       1.8,
+       -1.98
+      ],
+      "blick": [
+       1.95,
+       1.03,
+       -0.75
+      ],
+      "fov": 60
+     },
+     "notiz": "Wie schaut man weg? – aus Sicht des Geschenks: Pia starrt, dann schaut sie ratlos weg"
+    },
+    {
+     "von": "S05-0.05",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "pia",
+      "bild_y": 0.46,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Pia hat eine Idee (Glühbirne)"
+    }
+   ]
+  },
+  {
+   "id": "sonnenbrillen",
+   "von": "S06-0.05",
+   "notiz": "S06 „Alle tragen drinnen Sonnenbrillen.“ – Familienfoto: Kinder vorn, Eltern dahinter, alle mit Sonnenbrille.",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "papa_sb": {
+     "pos": [
+      0.0,
+      0,
+      0.3
+     ],
+     "richtung": 8.9,
+     "ausdruck": "grinsen"
+    },
+    "mama_sb": {
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "richtung": -8.9,
+     "ausdruck": "stolz"
+    },
+    "jori_sb": {
+     "pos": [
+      0.07,
+      0,
+      0.92
+     ],
+     "richtung": 9.7,
+     "ausdruck": "lachen"
+    },
+    "pia_sb": {
+     "pos": [
+      0.75,
+      0,
+      0.98
+     ],
+     "richtung": -10.6,
+     "ausdruck": "grinsen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.0,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "papa_sb",
+     "was": "arme_verschraenken",
+     "von": "S06-0.05",
+     "dauer": 1.7
+    },
+    {
+     "wer": "mama_sb",
+     "was": "arme_verschraenken",
+     "von": "S06+0.05",
+     "dauer": 1.6
+    },
+    {
+     "wer": "pia_sb",
+     "was": "arme_verschraenken",
+     "von": "S06+0.15",
+     "dauer": 1.5
+    },
+    {
+     "wer": "jori_sb",
+     "was": "zeigen",
+     "ziel": [
+      0.4,
+      1.62,
+      2.85
+     ],
+     "von": "S06+0.2",
+     "dauer": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.62,
+       2.85
+      ],
+      "blick": [
+       0.4,
+       1.04,
+       0.6
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "Familienfoto mit Sonnenbrillen"
+    }
+   ]
+  },
+  {
+   "id": "rueckwaerts",
+   "von": "S07-0.05",
+   "notiz": "S07 „Die ganze Familie läuft rückwärts durchs Wohnzimmer.“ – im Gänsemarsch rückwärts auf das Geschenk zu, ohne hinzuschauen (Gesichter zur Kamera).",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "jori_sb": {
+     "pos": [
+      -1.229,
+      0,
+      1.19
+     ],
+     "richtung": -62,
+     "ausdruck": "konzentriert"
+    },
+    "pia_sb": {
+     "pos": [
+      -0.699,
+      0,
+      0.908
+     ],
+     "richtung": -62,
+     "ausdruck": "konzentriert"
+    },
+    "mama_sb": {
+     "pos": [
+      -0.169,
+      0,
+      0.627
+     ],
+     "richtung": -62,
+     "ausdruck": "konzentriert"
+    },
+    "papa_sb": {
+     "pos": [
+      0.361,
+      0,
+      0.345
+     ],
+     "richtung": -62,
+     "ausdruck": "konzentriert"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.0,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori_sb",
+     "was": "rueckwaerts_zu",
+     "ziel": [
+      0.361,
+      0,
+      0.345
+     ],
+     "von": "S07-0.05",
+     "bis": "S08-0.05"
+    },
+    {
+     "wer": "pia_sb",
+     "was": "rueckwaerts_zu",
+     "ziel": [
+      0.89,
+      0,
+      0.063
+     ],
+     "von": "S07-0.05",
+     "bis": "S08-0.05"
+    },
+    {
+     "wer": "mama_sb",
+     "was": "rueckwaerts_zu",
+     "ziel": [
+      1.42,
+      0,
+      -0.218
+     ],
+     "von": "S07-0.05",
+     "bis": "S08-0.05"
+    },
+    {
+     "wer": "papa_sb",
+     "was": "rueckwaerts_zu",
+     "ziel": [
+      1.95,
+      0,
+      -0.5
+     ],
+     "von": "S07-0.05",
+     "bis": "S08-0.05"
+    },
+    {
+     "wer": "jori_sb",
+     "ausdruck": "frech",
+     "von": "S07~Wohnzimmer"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.35,
+       1.5,
+       2.8
+      ],
+      "blick": [
+       0.1,
+       1.25,
+       0.15
+      ],
+      "fov": 66,
+      "pos_ende": [
+       -1.05,
+       1.5,
+       2.8
+      ],
+      "blick_ende": [
+       0.6,
+       1.22,
+       -0.1
+      ]
+     },
+     "notiz": "die Familie geht schräg rückwärts aufs Geschenk zu, Gesichter zur Kamera"
+    }
+   ]
+  },
+  {
+   "id": "essen",
+   "von": "S08-0.05",
+   "notiz": "S08 „Papa hält sich sogar beim Essen die Zeitung vors Gesicht.“ – Abendessen in der Küche, alle mit Sonnenbrille, Papa isst hinter der Zeitung.",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "papa_sb": {
+     "spot": "stuhl_hinten_rechts",
+     "ausdruck": "konzentriert"
+    },
+    "mama_sb": {
+     "spot": "stuhl_hinten_links",
+     "ausdruck": "kichern",
+     "blick": "papa_sb"
+    },
+    "jori_sb": {
+     "spot": "stuhl_links",
+     "ausdruck": "lecker"
+    },
+    "pia_sb": {
+     "spot": "stuhl_rechts",
+     "ausdruck": "grinsen",
+     "blick": "papa_sb"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "pizza",
+     "typ": "pizza",
+     "pos": [
+      0.8,
+      0.75,
+      0.35
+     ],
+     "radius": 0.24
+    },
+    {
+     "id": "zeitung",
+     "typ": "zeitung",
+     "an": "papa_sb.hand_links",
+     "titel": "ECKHAUSER BOTE"
+    },
+    {
+     "id": "brot",
+     "typ": "pausenbrot",
+     "an": "papa_sb.hand_rechts"
+    },
+    {
+     "id": "brot2",
+     "typ": "pausenbrot",
+     "an": "jori_sb.hand_rechts"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "kalender",
+     "text": "21. Dez.",
+     "schrift": "hand"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "papa_sb",
+     "was": "halten",
+     "requisit": "zeitung",
+     "hand": "links"
+    },
+    {
+     "wer": "papa_sb",
+     "was": "halten",
+     "requisit": "brot",
+     "hand": "rechts"
+    },
+    {
+     "wer": "papa_sb",
+     "was": "zeitung_hoch",
+     "von": "S08-0.05",
+     "bis": "S09"
+    },
+    {
+     "wer": "jori_sb",
+     "was": "halten",
+     "requisit": "brot2",
+     "hand": "rechts"
+    },
+    {
+     "wer": "jori_sb",
+     "was": "essen",
+     "von": "S08-0.05",
+     "bis": "S09",
+     "hand": "rechts"
+    },
+    {
+     "wer": "mama_sb",
+     "was": "lachen",
+     "von": "S08~Zeitung",
+     "bis": "S09"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.1,
+       1.5,
+       2.35
+      ],
+      "blick": [
+       0.95,
+       1.05,
+       -0.25
+      ],
+      "fov": 54
+     },
+     "notiz": "Abendessen: alle mit Sonnenbrille"
+    },
+    {
+     "von": "S08~Zeitung",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "papa_sb",
+      "winkel": -15,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Papa isst blind hinter der Zeitung"
+    }
+   ]
+  },
+  {
+   "id": "morgen1",
+   "von": "S09-0.05",
+   "notiz": "S09 „Trotzdem ist das Papier jeden Morgen ein Stück weiter offen.“ – Morgenlicht: das Deckel-Papier steht offen, dann klappt die Vorderseite ein Stück herunter.",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "morgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.2,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "bild",
+     "text": "Noch 2 Tage!",
+     "schrift": "hand"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "geschenk",
+     "von": "S09~Stück",
+     "dauer": 0.8,
+     "weit": 0.3
+    },
+    {
+     "typ": "funkeln",
+     "an": "geschenk",
+     "von": "S09~Stück",
+     "bis": "S10-0.05",
+     "anzahl": 14
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       0.85
+      ],
+      "blick": [
+       2.05,
+       1.05,
+       -2.3
+      ],
+      "fov": 56
+     },
+     "notiz": "Weihnachtsecke am Morgen – Papier offen"
+    },
+    {
+     "von": "S09~ein",
+     "kamera": {
+      "pos": [
+       1.709,
+       1.0,
+       0.469
+      ],
+      "blick": [
+       2.25,
+       0.32,
+       -1.3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Papier ein Stück weiter offen"
+    }
+   ]
+  },
+  {
+   "id": "verdacht",
+   "von": "S10-0.05",
+   "notiz": "S10 „Wer guckt da heimlich?“ / S11 „Alle verdächtigen Jori, den Neugierigsten der Familie.“",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "pia_sb": {
+     "pos": [
+      0.1,
+      0,
+      0.3
+     ],
+     "richtung": 20,
+     "ausdruck": "skeptisch"
+    },
+    "papa_sb": {
+     "pos": [
+      -0.75,
+      0,
+      -0.35
+     ],
+     "richtung": 56.3,
+     "ausdruck": "skeptisch"
+    },
+    "mama_sb": {
+     "pos": [
+      -1.25,
+      0,
+      0.6
+     ],
+     "richtung": 78.7,
+     "ausdruck": "skeptisch"
+    },
+    "jori_sb": {
+     "pos": [
+      1.5,
+      0,
+      1.15
+     ],
+     "richtung": -70,
+     "ausdruck": "neutral"
+    },
+    "jori_heilig": {
+     "pos": [
+      1.5,
+      0,
+      1.15
+     ],
+     "richtung": -45,
+     "ausdruck": "unschuldig",
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.3,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pia_sb",
+     "was": "drehen",
+     "zu": "jori_sb",
+     "von": "S11-0.05",
+     "dauer": 0.3
+    },
+    {
+     "wer": "papa_sb",
+     "was": "zeigen",
+     "ziel": "jori_sb",
+     "von": "S11-0.05",
+     "dauer": 1.4
+    },
+    {
+     "wer": "mama_sb",
+     "was": "zeigen",
+     "ziel": "jori_sb",
+     "von": "S11+0.05",
+     "dauer": 1.3
+    },
+    {
+     "wer": "pia_sb",
+     "was": "zeigen",
+     "ziel": "jori_sb",
+     "von": "S11+0.3",
+     "dauer": 1.1
+    },
+    {
+     "wer": "jori_sb",
+     "ausdruck": "schock",
+     "von": "S11+0.2"
+    },
+    {
+     "wer": "jori_sb",
+     "was": "verschwinden",
+     "von": "S11~Neugierigsten-0.05",
+     "dauer": 0.05,
+     "puff": false
+    },
+    {
+     "wer": "jori_heilig",
+     "was": "erscheinen",
+     "von": "S11~Neugierigsten-0.05",
+     "dauer": 0.05,
+     "puff": false
+    },
+    {
+     "wer": "jori_heilig",
+     "was": "haende_hoch",
+     "von": "S11~Neugierigsten",
+     "dauer": 1.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "gross",
+      "ziel": "pia_sb",
+      "bild_y": 0.36
+     },
+     "notiz": "Wer guckt da heimlich? – misstrauischer Blick"
+    },
+    {
+     "von": "S11-0.05",
+     "kamera": {
+      "pos": [
+       2.6,
+       1.55,
+       2.45
+      ],
+      "blick": [
+       -0.5,
+       1.15,
+       -0.1
+      ],
+      "fov": 58
+     },
+     "notiz": "alle zeigen auf Jori (über Joris Schulter)"
+    },
+    {
+     "von": "S11~Neugierigsten-0.05",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "jori_heilig",
+      "bewegung": "schnell_ran",
+      "bild_y": 0.44
+     },
+     "notiz": "Jori mit Heiligenschein: Ich war's nicht!"
+    }
+   ]
+  },
+  {
+   "id": "wache",
+   "von": "S12-0.05",
+   "notiz": "S12 „Also hält Pia jede Nacht Wache.“ – nachts im Sessel vor dem Geschenk, mit Sonnenbrille, Arme verschränkt (vom Geschenk aus gesehen).",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "weihnachtsnacht",
+   "figuren": {
+    "pia_sb": {
+     "pos": [
+      1.51,
+      0.44,
+      0.1
+     ],
+     "haltung": "sitzen",
+     "richtung": 150,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.3,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    },
+    {
+     "id": "wachsessel",
+     "typ": "sessel",
+     "pos": [
+      1.45,
+      0,
+      0.2
+     ],
+     "richtung": 150,
+     "farbe": "#d9a441"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pia_sb",
+     "was": "arme_verschraenken",
+     "von": "S12-0.05",
+     "bis": "S13"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.45,
+       1.14,
+       -1.85
+      ],
+      "blick": [
+       1.6,
+       0.6,
+       0.05
+      ],
+      "fov": 62,
+      "bewegung": "statisch"
+     },
+     "uebergang": {
+      "art": "schwarzblende",
+      "dauer": 0.35
+     },
+     "notiz": "Pia hält Wache, das Geschenk vorn"
+    }
+   ]
+  },
+  {
+   "id": "gaehnen",
+   "von": "S13-0.05",
+   "notiz": "S13 „Morgens gähnt sie, aber das Geschenk geht immer weiter auf.“",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "pia_sb": {
+     "pos": [
+      1.51,
+      0.44,
+      0.1
+     ],
+     "haltung": "sitzen",
+     "richtung": 150,
+     "ausdruck": "erschoepft"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.3,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    },
+    {
+     "id": "wachsessel",
+     "typ": "sessel",
+     "pos": [
+      1.45,
+      0,
+      0.2
+     ],
+     "richtung": 150,
+     "farbe": "#d9a441"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "bild",
+     "text": "Noch 1 Tag!",
+     "schrift": "hand"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pia_sb",
+     "was": "gaehnen",
+     "von": "S13-0.05",
+     "dauer": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "geschenk",
+     "von": "S13~Geschenk",
+     "dauer": 0.9,
+     "weit": 0.42
+    },
+    {
+     "typ": "funkeln",
+     "an": "geschenk",
+     "von": "S13~Geschenk-0.2",
+     "bis": "S14-0.05",
+     "anzahl": 22
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       3.413,
+       1.3,
+       -0.787
+      ],
+      "blick": [
+       1.51,
+       1.05,
+       0.1
+      ],
+      "fov": 54
+     },
+     "notiz": "Pia gähnt und reckt sich im Sessel"
+    },
+    {
+     "von": "S13~Geschenk-0.25",
+     "kamera": {
+      "pos": [
+       2.883,
+       1.0,
+       0.438
+      ],
+      "blick": [
+       2.25,
+       0.32,
+       -1.3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "das Geschenk klappt weiter auf"
+    }
+   ]
+  },
+  {
+   "id": "letzte_nacht",
+   "von": "S14-0.05",
+   "notiz": "S14 „In der letzten Nacht versteckt sich Jori hinter dem Sessel.“ / S15 „Wer sitzt da vor dem Geschenk und guckt?“",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "weihnachtsnacht",
+   "figuren": {
+    "pia_stirn": {
+     "pos": [
+      1.51,
+      0.44,
+      0.1
+     ],
+     "haltung": "sitzen",
+     "richtung": 150,
+     "ausdruck": "stern_augen"
+    },
+    "jori_sb": {
+     "pos": [
+      0.0,
+      0,
+      1.95
+     ],
+     "richtung": 100,
+     "ausdruck": "konzentriert"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.42,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    },
+    {
+     "id": "wachsessel",
+     "typ": "sessel",
+     "pos": [
+      1.45,
+      0,
+      0.2
+     ],
+     "richtung": 150,
+     "farbe": "#d9a441"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jori_sb",
+     "was": "schleichen_zu",
+     "ziel": [
+      1.0,
+      0,
+      1.05
+     ],
+     "von": "S14-0.05",
+     "bis": "S14~hinter",
+     "ende_richtung": 150
+    },
+    {
+     "wer": "jori_sb",
+     "ausdruck": "fies",
+     "von": "S14~hinter"
+    },
+    {
+     "wer": "jori_sb",
+     "was": "spaehen",
+     "von": "S14~hinter",
+     "bis": "S16"
+    },
+    {
+     "wer": "jori_sb",
+     "ausdruck": "schock",
+     "von": "S15~guckt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "geschenk",
+     "von": "S15+0.3",
+     "dauer": 1.0,
+     "weit": 0.68
+    },
+    {
+     "typ": "funkeln",
+     "an": "geschenk",
+     "von": "S15",
+     "bis": "S16-0.05",
+     "anzahl": 30
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.2,
+       1.6,
+       2.75
+      ],
+      "blick": [
+       1.2,
+       0.8,
+       0.3
+      ],
+      "fov": 56
+     },
+     "uebergang": {
+      "art": "schwarzblende",
+      "dauer": 0.35
+     },
+     "notiz": "Jori schleicht hinter den Sessel"
+    },
+    {
+     "von": "S14~hinter",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "jori_sb",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Jori späht über die Lehne"
+    },
+    {
+     "von": "S15-0.05",
+     "kamera": {
+      "pos": [
+       1.78,
+       1.85,
+       0.8
+      ],
+      "blick": [
+       2.15,
+       0.3,
+       -1.15
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "über den Kopf im Sessel hinweg: das Geschenk geht auf – wer sitzt da und guckt?"
+    }
+   ]
+  },
+  {
+   "id": "nachtwache",
+   "von": "S16-0.05",
+   "notiz": "S16 „Die Nachtwache.“ – Pia, Sonnenbrille hochgeschoben, starrt mit Sternchenaugen aufs Geschenk. S17 erwischt: peinlich, Jori grinst.",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "weihnachtsnacht",
+   "figuren": {
+    "pia_stirn": {
+     "pos": [
+      1.51,
+      0.44,
+      0.1
+     ],
+     "haltung": "sitzen",
+     "richtung": 150,
+     "ausdruck": "sternchenaugen"
+    },
+    "jori_sb": {
+     "pos": [
+      1.0,
+      0,
+      1.05
+     ],
+     "richtung": 150,
+     "ausdruck": "schock"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.68,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    },
+    {
+     "id": "wachsessel",
+     "typ": "sessel",
+     "pos": [
+      1.45,
+      0,
+      0.2
+     ],
+     "richtung": 150,
+     "farbe": "#d9a441"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pia_stirn",
+     "ausdruck": "peinlich",
+     "von": "S17-0.05"
+    },
+    {
+     "wer": "pia_stirn",
+     "was": "anschauen",
+     "ziel": "kamera",
+     "von": "S17-0.05",
+     "bis": "S17~nur"
+    },
+    {
+     "wer": "jori_sb",
+     "ausdruck": "grinsen",
+     "von": "S17-0.05"
+    },
+    {
+     "wer": "jori_sb",
+     "was": "zeigen",
+     "ziel": "pia_stirn",
+     "von": "S17-0.05",
+     "bis": "S17~nur"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "an": "pia_stirn.kopf",
+     "von": "S16-0.05",
+     "dauer": 0.8,
+     "anzahl": 12
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.985,
+       1.33,
+       -0.723
+      ],
+      "blick": [
+       1.51,
+       1.3,
+       0.1
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     },
+     "uebergang": "weissblitz",
+     "notiz": "Die Nachtwache: Pia hat geguckt!"
+    },
+    {
+     "von": "S17-0.05",
+     "kamera": {
+      "pos": [
+       1.12,
+       1.28,
+       -1.35
+      ],
+      "blick": [
+       1.36,
+       1.05,
+       0.55
+      ],
+      "fov": 58
+     },
+     "notiz": "erwischt: Pia peinlich, Jori zeigt grinsend (Prüfung 20.12.: Kamera weiter weg und mehr zu Pia, damit ihr ganzes Gesicht und das Herz-Shirt im Bild sind – vorher schnitt der linke Rand ihr Gesicht ab)"
+    }
+   ]
+  },
+  {
+   "id": "rueckblick",
+   "von": "S17~nur",
+   "notiz": "„… nur ganz kurz geguckt.“ – Rückblick (gleiche Einstellung wie S12, neues Detail): Pia hat die Brille hochgeschoben und guckt, das Deckel-Papier springt auf.",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "weihnachtsnacht",
+   "figuren": {
+    "pia_stirn": {
+     "pos": [
+      1.51,
+      0.44,
+      0.1
+     ],
+     "haltung": "sitzen",
+     "richtung": 150,
+     "ausdruck": "stern_augen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.2,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    },
+    {
+     "id": "wachsessel",
+     "typ": "sessel",
+     "pos": [
+      1.45,
+      0,
+      0.2
+     ],
+     "richtung": 150,
+     "farbe": "#d9a441"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "geschenk",
+     "von": "S17~nur+0.25",
+     "dauer": 0.5,
+     "weit": 0.3
+    },
+    {
+     "typ": "funkeln",
+     "an": "geschenk",
+     "von": "S17~nur+0.2",
+     "bis": "S18-0.05",
+     "anzahl": 18
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.45,
+       1.14,
+       -1.85
+      ],
+      "blick": [
+       1.6,
+       0.6,
+       0.05
+      ],
+      "fov": 62,
+      "bewegung": "statisch"
+     },
+     "uebergang": {
+      "art": "weissblende",
+      "dauer": 0.4
+     },
+     "notiz": "Rückblick: dieselbe Einstellung wie S12, jetzt mit hochgeschobener Brille"
+    }
+   ]
+  },
+  {
+   "id": "heiligabend",
+   "von": "S18-0.05",
+   "notiz": "S18 „An Heiligabend packt sie den Rest aus.“ – Familie und Oma Bolzen um den Baum, Pia reißt das letzte Papier ab, der Deckel springt auf.",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "pia": {
+     "pos": [
+      1.95,
+      0,
+      -0.68
+     ],
+     "richtung": 154.2,
+     "ausdruck": "jubel"
+    },
+    "jori": {
+     "pos": [
+      1.45,
+      0,
+      -0.5
+     ],
+     "richtung": 135.0,
+     "ausdruck": "stern_augen"
+    },
+    "oma": {
+     "pos": [
+      2.5,
+      0,
+      -0.1
+     ],
+     "richtung": -168.2,
+     "ausdruck": "stolz"
+    },
+    "mama": {
+     "pos": [
+      1.25,
+      0,
+      0.25
+     ],
+     "richtung": 147.2,
+     "ausdruck": "freude"
+    },
+    "papa": {
+     "pos": [
+      1.95,
+      0,
+      0.5
+     ],
+     "richtung": 170.5,
+     "ausdruck": "freude"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 0.68,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "bild",
+     "text": "Heiligabend!",
+     "schrift": "hand"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "ziehen",
+     "von": "S18-0.05",
+     "dauer": 0.9
+    },
+    {
+     "wer": "jori",
+     "was": "jubeln",
+     "von": "S18+0.6",
+     "dauer": 1.0
+    },
+    {
+     "wer": "oma",
+     "was": "klatschen",
+     "von": "S18+0.5",
+     "dauer": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "geschenk",
+     "von": "S18+0.05",
+     "dauer": 0.7,
+     "weit": 0.86
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "geschenk",
+     "von": "S18~Rest",
+     "dauer": 0.45,
+     "weit": 1.0
+    },
+    {
+     "typ": "lichtblitz",
+     "an": "geschenk",
+     "von": "S18~Rest+0.15",
+     "staerke": 0.3
+    },
+    {
+     "typ": "funkeln",
+     "an": "geschenk",
+     "von": "S18~Rest",
+     "bis": "S19-0.05",
+     "anzahl": 30
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.62,
+       1.8,
+       -1.98
+      ],
+      "blick": [
+       1.95,
+       1.03,
+       -0.75
+      ],
+      "fov": 60
+     },
+     "uebergang": "weissblitz",
+     "notiz": "Heiligabend aus Sicht des Geschenks: Pia packt den Rest aus, die Familie dahinter"
+    }
+   ]
+  },
+  {
+   "id": "inhalt",
+   "von": "S19-0.05",
+   "notiz": "S19 „Drin ist ausgerechnet …“ – Blick in die offene Schachtel: ein Geduldsspiel liegt im Seidenpapier.",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 1.0,
+     "anhaenger": "Für Pia",
+     "inhalt": true,
+     "schachtel": "#f2c45a"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "an": "geschenk",
+     "von": "S19-0.05",
+     "bis": "S19~Geduldsspiel-0.3",
+     "anzahl": 14
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.09,
+       1.08,
+       -0.701
+      ],
+      "blick": [
+       2.25,
+       0.24,
+       -1.3
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren",
+      "staerke": 0.6
+     },
+     "notiz": "Blick in die Schachtel: ein Geduldsspiel"
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S19~Geduldsspiel-0.3",
+   "notiz": "„… ein Geduldsspiel.“ – Pia hält das Geduldsspiel, die ganze Familie lacht (Schlussbild).",
+   "ort": {
+    "name": "wohnzimmer",
+    "tapete": "streifen"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "pia": {
+     "pos": [
+      1.85,
+      0,
+      -0.5
+     ],
+     "richtung": -12,
+     "ausdruck": "peinlich"
+    },
+    "jori": {
+     "pos": [
+      1.42,
+      0,
+      -0.78
+     ],
+     "richtung": 15,
+     "ausdruck": "lachen"
+    },
+    "oma": {
+     "pos": [
+      2.3,
+      0,
+      -0.95
+     ],
+     "richtung": -25,
+     "ausdruck": "zwinkern"
+    },
+    "papa": {
+     "pos": [
+      1.55,
+      0,
+      -1.35
+     ],
+     "richtung": 5,
+     "ausdruck": "lachen"
+    },
+    "mama": {
+     "pos": [
+      2.05,
+      0,
+      -1.55
+     ],
+     "richtung": -15,
+     "ausdruck": "lachen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum",
+     "typ": "christbaum",
+     "pos": [
+      2.8,
+      0,
+      -2.25
+     ]
+    },
+    {
+     "id": "deko1",
+     "typ": "geschenk",
+     "pos": [
+      3.05,
+      0,
+      -1.8
+     ],
+     "richtung": 10,
+     "farbe": "#2f6fdb",
+     "band": "#f2c14e",
+     "masse": [
+      0.32,
+      0.24,
+      0.3
+     ]
+    },
+    {
+     "id": "deko2",
+     "typ": "geschenk",
+     "pos": [
+      1.85,
+      0,
+      -1.72
+     ],
+     "richtung": -15,
+     "farbe": "#46a83a",
+     "band": "#e0403a",
+     "masse": [
+      0.26,
+      0.36,
+      0.26
+     ]
+    },
+    {
+     "id": "geschenk",
+     "typ": "auspack_geschenk",
+     "pos": [
+      2.25,
+      0,
+      -1.3
+     ],
+     "richtung": -25,
+     "offen": 1.0,
+     "anhaenger": "Für Pia",
+     "inhalt": false,
+     "schachtel": "#f2c45a"
+    },
+    {
+     "id": "spiel",
+     "typ": "geduldsspiel",
+     "an": "pia.haende",
+     "kante": 0.32
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "bild",
+     "text": "Heiligabend!",
+     "schrift": "hand"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "halten",
+     "requisit": "spiel",
+     "hand": "beide"
+    },
+    {
+     "wer": "pia",
+     "ausdruck": "grinsen",
+     "von": "S19.ende"
+    },
+    {
+     "wer": "jori",
+     "was": "lachen",
+     "von": "S19~Geduldsspiel-0.3",
+     "bis": "ende+0.6"
+    },
+    {
+     "wer": "papa",
+     "was": "lachen",
+     "von": "S19~Geduldsspiel-0.2",
+     "bis": "ende+0.6"
+    },
+    {
+     "wer": "mama",
+     "was": "lachen",
+     "von": "S19~Geduldsspiel",
+     "bis": "ende+0.6"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "an": "spiel",
+     "von": "S19~Geduldsspiel-0.3",
+     "dauer": 0.9,
+     "anzahl": 10
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.55,
+       1.25,
+       1.3
+      ],
+      "blick": [
+       1.85,
+       1.15,
+       -0.6
+      ],
+      "fov": 60,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "Pia mit dem Geduldsspiel, die Familie lacht – Schlussbild"
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

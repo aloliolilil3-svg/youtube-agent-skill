@@ -423,18 +423,140 @@ class StudioTest(unittest.TestCase):
         self.assertIn("--force", again.stderr)
         self.assertEqual(len(FAKE.sessions), 1)
 
-    def test_public_request_locked_to_private_prints_warning(self):
+    def test_other_privacy_than_requested_prints_neutral_warning(self):
+        # Laut API-Beschreibung (Stand 12/2026) sperrt YouTube Uploads ungeprüfter Projekte nicht mehr auf
+        # „privat“ – meldet YouTube trotzdem etwas anderes, gibt es nur einen neutralen Hinweis.
         FAKE.lock_private = True
         video = self.make_video(300 * 1024)
         proc = self.run_script("upload.py", "--video", video, "--story", self.story, "--privacy", "public")
         self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
         self.assertEqual(FAKE.metadata["status"]["privacyStatus"], "public")
         self.assertEqual(FAKE.chunks, [(0, 300 * 1024 - 1)])  # kleine Datei: ein einziger Teil
-        self.assertIn("WARNUNG", proc.stderr)
-        self.assertIn("Audit", proc.stderr)
-        self.assertIn("SETUP.md", proc.stderr)
+        self.assertIn("WARNUNG: Gewünscht war „public“, YouTube meldet aber „private“", proc.stderr)
+        self.assertIn("YouTube Studio", proc.stderr)
+        self.assertNotIn("Audit", proc.stderr)
+        self.assertNotIn("unaudited", proc.stderr)
+        self.assertNotIn("SETUP.md", proc.stderr)
         entry = json.loads(self.published.read_text(encoding="utf-8"))[0]
         self.assertEqual(entry["privacy"], "private")
+        help_text = self.run_script("upload.py", "--help").stdout
+        self.assertNotIn("Audit", help_text)
+        self.assertIn("GOOGLE-VERBINDEN.md", help_text)
+
+    def test_privacy_comes_from_config(self):
+        for privacy in ("private", "unlisted", "public"):
+            write_json(self.studio / "config.json", dict(CONFIG, privacy=privacy))
+            proc = self.run_script("upload.py", "--video", "x.mp4", "--story", self.story, "--dry-run")
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            self.assertEqual(json.loads(proc.stdout)["status"]["privacyStatus"], privacy)
+
+    def test_animation_mode_texts(self):
+        write_json(self.studio / "config.json", dict(CONFIG, modus="animation", category_id="1"))
+        proc = self.run_script("upload.py", "--video", "x.mp4", "--story", self.story, "--dry-run")
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        snippet = json.loads(proc.stdout)["snippet"]
+        self.assertEqual(snippet["categoryId"], "1")
+        self.assertEqual(snippet["description"],
+                         STORY["description"] + "\nAnimation und Erzählstimme sind computergeneriert. Die Geschichten "
+                         "sind eigene Ideen dieses Kanals.\n\n#indieserstadt")
+        self.assertEqual(snippet["tags"], ["indieserstadt"])  # #roblox und #robloxstory fallen weg
+        self.assertIn("#roblox #robloxstory weggelassen", proc.stderr)
+        story = dict(STORY, description="Schon drin: computergeneriert.", hashtags=["#animation"])
+        write_json(self.story, story)
+        snippet = json.loads(self.run_script("upload.py", "--video", "x.mp4", "--story", self.story,
+                                             "--dry-run").stdout)["snippet"]
+        self.assertEqual(snippet["description"], "Schon drin: computergeneriert.\n\n#animation")
+
+    def test_animation_mode_english_story(self):
+        """Englische Geschichten bekommen die englische Zeile – nie die deutsche dazu."""
+        write_json(self.studio / "config.json", dict(CONFIG, modus="animation", category_id="1"))
+        en = "Animation and narration are computer-generated. All stories are original ideas of this channel."
+        for desc, erwartet in (
+                ("Would you stop time?\n" + en, "Would you stop time?\n" + en),
+                ("Would you stop time?", "Would you stop time?\n" + en),
+                ("", en)):
+            write_json(self.story, dict(STORY, sprache="en", description=desc, hashtags=["#story"]))
+            proc = self.run_script("upload.py", "--video", "x.mp4", "--story", self.story, "--dry-run")
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            snippet = json.loads(proc.stdout)["snippet"]
+            self.assertEqual(snippet["description"], erwartet + "\n\n#story")
+            self.assertNotIn("computergeneriert", snippet["description"])
+            self.assertEqual("Animation and narration" in proc.stderr, desc != erwartet)
+            self.assertEqual((snippet["defaultLanguage"], snippet["defaultAudioLanguage"]), ("en", "en"))
+
+    # -------------------------------------------------- --abgleich
+    def abgleich_setup(self):
+        stories = self.studio / "stories"
+        write_json(stories / "900-test.json", dict(STORY, title="Die Zahl über dem Kopf 😳"))
+        write_json(stories / "901-luegen.json", dict(STORY, title="Lügen leuchten rot"))
+        write_json(stories / "902-neu.json", dict(STORY, title="Gibt es noch nicht"))
+        write_json(self.published, [{"story": "studio/stories/900-test.json", "title": "Die Zahl über dem Kopf 😳",
+                                     "uploaded_at": iso(NOW - timedelta(days=9)), "video_id": None,
+                                     "uebergeben": True}])
+
+    def test_abgleich_fills_in_handed_over_and_missing(self):
+        self.abgleich_setup()
+        proc = self.run_script("upload.py", "--abgleich")
+        self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+        self.assertIn("VIDEO-ID ERGÄNZT – übergeben und selbst hochgeladen: studio/stories/900-test.json → "
+                      "https://youtube.com/shorts/vidA", proc.stdout)
+        self.assertIn("NACHGETRAGEN – schon auf dem Kanal: studio/stories/901-luegen.json → "
+                      "https://youtube.com/shorts/vidB", proc.stdout)
+        self.assertIn("Abgleich: 2 letzte Uploads des Kanals geprüft, 1 Geschichte(n) nachgetragen, "
+                      "1 Video-ID(s) übergebener Videos ergänzt.", proc.stdout)
+        handed, added = json.loads(self.published.read_text(encoding="utf-8"))
+        self.assertEqual((handed["video_id"], handed["privacy"], handed["uebergeben"]), ("vidA", "public", True))
+        self.assertEqual(added["story"], "studio/stories/901-luegen.json")
+        self.assertEqual((added["video_id"], added["title"], added["privacy"]),
+                         ("vidB", "Lügen leuchten rot", "public"))
+        self.assertEqual(added["uploaded_at"], VIDEOS["vidB"]["snippet"]["publishedAt"])
+        gets = [path.split("?")[0] for method, path, _ in FAKE.log if method == "GET"]
+        # 3 Quota-Einheiten: Kanal, Uploads-Liste, Videos
+        self.assertEqual(gets, ["/youtube/v3/channels", "/youtube/v3/playlistItems", "/youtube/v3/videos"])
+        self.assert_no_secrets(proc)
+        # zweiter Lauf: nichts Neues, nichts doppelt
+        again = self.run_script("upload.py", "--abgleich")
+        self.assertIn("0 Geschichte(n) nachgetragen, 0 Video-ID(s)", again.stdout)
+        self.assertEqual(len(json.loads(self.published.read_text(encoding="utf-8"))), 2)
+        # jetzt hat die übergebene Geschichte Zahlen in stats.py
+        stats = self.run_script("stats.py")
+        self.assertEqual(stats.returncode, 0, stats.stderr)
+        report = json.loads(next((self.studio / "reports").glob("stats-*.json")).read_text(encoding="utf-8"))
+        rows = {r["video_id"]: r for r in report["videos"]}
+        self.assertEqual(rows["vidA"]["story"], "studio/stories/900-test.json")
+        self.assertEqual(report["uebergeben_ohne_video_id"], [])
+
+    def test_abgleich_without_work_uses_no_network(self):
+        write_json(self.published, [{"story": "studio/stories/900-test.json", "video_id": "vidA", "title": "x",
+                                     "uploaded_at": iso(NOW)}])
+        proc = self.run_script("upload.py", "--abgleich")
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("nichts zu prüfen", proc.stdout)
+        self.assertEqual(FAKE.log, [])
+
+    def test_abgleich_arguments(self):
+        proc = self.run_script("upload.py", "--abgleich", "--video", "x.mp4")
+        self.assertEqual(proc.returncode, 2)
+        self.assertIn("--abgleich geht nicht zusammen mit --video", proc.stderr)
+        proc = self.run_script("upload.py", "--abgleich", "--dry-run", env=self.env(YT_REFRESH_TOKEN=None))
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("Würde die letzten 50 Uploads", proc.stdout)
+        self.assertIn("YT_REFRESH_TOKEN", proc.stderr)
+        self.assertEqual(FAKE.log, [])
+
+    def test_stats_skips_handed_over_with_note(self):
+        write_json(self.published, [
+            {"story": "studio/stories/900-test.json", "video_id": "vidA", "title": "Die Zahl",
+             "uploaded_at": iso(NOW - timedelta(days=10)), "privacy": "public"},
+            {"story": "studio/stories/903-uebergeben.json", "title": "Übergeben", "uploaded_at": iso(NOW),
+             "video_id": None, "uebergeben": True}])
+        proc = self.run_script("stats.py")
+        self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+        self.assertIn("1 übergebene Geschichte(n) ohne Video-ID übersprungen („Übergeben“)", proc.stdout)
+        report = json.loads(next((self.studio / "reports").glob("stats-*.json")).read_text(encoding="utf-8"))
+        self.assertEqual(report["uebergeben_ohne_video_id"][0]["story"], "studio/stories/903-uebergeben.json")
+        self.assertEqual(FAKE.video_requests, [["vidA", "vidB", "vidC"]])  # nie eine Anfrage mit leerer ID
+        self.assertNotIn("SETUP.md", proc.stdout)
 
     def test_upload_resumes_after_lost_response(self):
         # Der erste Teil kommt an, aber die Verbindung bricht vor der Antwort ab:

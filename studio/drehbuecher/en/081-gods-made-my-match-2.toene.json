@@ -1,0 +1,273 @@
+{
+ "notiz": "Ton-Regie für 081 Teil 2 (englisch, X1 – keine Musik; der Besitzer legt Musik in der YouTube-App darüber). Alle Schlüssel-Geräusche stehen hier fest (die automatische Auswahl hält sonst nur ein Geräusch alle 2–3 s): Bus hoch (Stein-Ruck + Wusch, wie Teil 1), roter Lichtstrahl (Strahl), Fern stemmt ihren Bus (Stein, Glitzer), der Riese (ferner Donner, Schritt), sieben Mäntel (Harfe aufwärts), Säge (zwei Wusch), der Baum kracht ins Gras (Schockwelle in der Komma-Pause), Mäntel gehen aus (kalter Wind), der letzte grüne Mantel (Schimmer), Stapfen und Beben (Stein, Schockwelle), Wolkenstier (Donner, Schnauben, Landung, Blitz, Schnauben), Faust hoch (Wusch), dann der Halt nach S13 = ganz still (kein Wind-Teppich), Leute rennen (Trippeln), Rückblick (Schimmer), Hände auf (Herz), Riese kniet (Stein), Faust öffnet sich (Schimmer), Enthüllung (Glitzer), Säge hoch (Stein), Regen (Magie + Regen-Teppich), Bäume wachsen (Plopp), Regenbogen (Harfe), Mäntel wieder an (Schimmer), Ballspiel (Boing, langes Wusch), Schlussakkord (Tada). Wo es geht, liegen die Geräusche in Sprechpausen (Satz- und Komma-Pausen aus zeiten.json).",
+ "aus": [
+  "effekt:*",
+  "aktion:*",
+  "auto:*",
+  "ortswechsel:*",
+  "uebergang:*",
+  "kamera:*",
+  "schnitt:*",
+  "licht:*",
+  "ort:*"
+ ],
+ "dazu": [
+  {
+   "zeit": 0.0,
+   "geraeusch": "stein",
+   "staerke": 0.8,
+   "notiz": "Hook: Max drückt den Bus hoch – schwerer Ruck"
+  },
+  {
+   "zeit": 0.3,
+   "geraeusch": "wusch",
+   "staerke": 0.55,
+   "notiz": "Staub schießt unter den Schuhen heraus"
+  },
+  {
+   "zeit": "S01.ende-0.05",
+   "geraeusch": "trippeln",
+   "staerke": 0.5,
+   "notiz": "die Kinder rennen weg (Pause nach S01)"
+  },
+  {
+   "zeit": "S02-0.1",
+   "geraeusch": "strahl",
+   "staerke": 0.6,
+   "notiz": "roter Lichtstrahl der Götter mit dem Brief (Pause vor S02)"
+  },
+  {
+   "zeit": "S02~Fern-0.1",
+   "geraeusch": "stein",
+   "staerke": 0.65,
+   "notiz": "Fern stemmt den zweiten Bus hoch"
+  },
+  {
+   "zeit": "S02.ende",
+   "geraeusch": "glitzer",
+   "staerke": 0.5,
+   "notiz": "Goldglitzer der Götter um Fern (Pause nach S02)"
+  },
+  {
+   "zeit": "S03-0.1",
+   "geraeusch": "donner",
+   "staerke": 0.45,
+   "notiz": "ferner Donner: der Riese kommt (Pause vor S03)"
+  },
+  {
+   "zeit": "S03.ende-0.05",
+   "geraeusch": "stein",
+   "staerke": 0.6,
+   "notiz": "sein schwerer Schritt aus dem Wald (Pause nach S03)"
+  },
+  {
+   "zeit": "S04~seven-0.1",
+   "geraeusch": "regenbogen",
+   "staerke": 0.55,
+   "notiz": "Harfe aufwärts: sieben Lichtmäntel flammen nacheinander auf"
+  },
+  {
+   "zeit": "S05~sawing",
+   "geraeusch": "wusch",
+   "staerke": 0.4,
+   "notiz": "Sägezug"
+  },
+  {
+   "zeit": "S05.ende",
+   "geraeusch": "wusch",
+   "staerke": 0.4,
+   "notiz": "Sägezug (Pause nach S05)"
+  },
+  {
+   "zeit": "S06~one-0.25",
+   "geraeusch": "schockwelle",
+   "staerke": 0.8,
+   "notiz": "der Baum kracht ins Gras – in der Komma-Pause nach „tree,“, genau beim Aufschlag"
+  },
+  {
+   "zeit": "S06~went",
+   "geraeusch": "wind",
+   "staerke": 0.45,
+   "notiz": "kalter Wind: ein Mantel nach dem anderen geht aus"
+  },
+  {
+   "zeit": "S07-0.15",
+   "geraeusch": "schimmer",
+   "staerke": 0.55,
+   "notiz": "nur noch der grüne Mantel – Licht in der Faust (Pause vor S07)"
+  },
+  {
+   "zeit": "S08-0.1",
+   "geraeusch": "stein",
+   "staerke": 0.7,
+   "notiz": "der Riese stapft in die Stadt (Pause vor S08)"
+  },
+  {
+   "zeit": "S08.ende",
+   "geraeusch": "stein",
+   "staerke": 0.6,
+   "notiz": "nächster schwerer Schritt (Pause nach S08)"
+  },
+  {
+   "zeit": "S09~shook-0.05",
+   "geraeusch": "schockwelle",
+   "staerke": 0.85,
+   "notiz": "der Fuß kracht auf: Risse, das Bild bebt"
+  },
+  {
+   "zeit": "S10-0.15",
+   "geraeusch": "wusch",
+   "staerke": 0.45,
+   "notiz": "Max und Fern springen in Kampfstellung (Pause vor S10)"
+  },
+  {
+   "zeit": "S11-0.1",
+   "geraeusch": "donner",
+   "staerke": 0.8,
+   "notiz": "Donner: der Wolkenstier erscheint am Himmel (Pause vor S11)"
+  },
+  {
+   "zeit": "S11~bull+0.25",
+   "geraeusch": "schnauben",
+   "staerke": 0.7,
+   "notiz": "der Stier schnaubt im Galopp"
+  },
+  {
+   "zeit": "S11~sky+0.45",
+   "geraeusch": "schockwelle",
+   "staerke": 0.85,
+   "notiz": "Landung hinter den Kindern (Aufsetzen)"
+  },
+  {
+   "zeit": "S12~golden-0.2",
+   "geraeusch": "blitz_zing",
+   "staerke": 0.55,
+   "notiz": "Blitze an den goldenen Hörnern"
+  },
+  {
+   "zeit": "S12.ende",
+   "geraeusch": "schnauben",
+   "staerke": 0.75,
+   "notiz": "der Stier schnaubt mit gesenkten Hörnern (Pause nach S12)"
+  },
+  {
+   "zeit": "S13~raised-0.1",
+   "geraeusch": "wusch",
+   "staerke": 0.6,
+   "notiz": "der Riese reißt die Faust hoch"
+  },
+  {
+   "zeit": "S14-0.1",
+   "geraeusch": "trippeln",
+   "staerke": 0.45,
+   "notiz": "alle rennen weg (Schnitt nach dem stillen Halt)"
+  },
+  {
+   "zeit": "S15-0.1",
+   "geraeusch": "schimmer",
+   "staerke": 0.5,
+   "notiz": "Rückblick (weiß überblendet)"
+  },
+  {
+   "zeit": "S16-0.1",
+   "geraeusch": "herz",
+   "staerke": 0.5,
+   "notiz": "Max öffnet die Hände – weich (Pause vor S16)"
+  },
+  {
+   "zeit": "S17-0.1",
+   "geraeusch": "stein",
+   "staerke": 0.45,
+   "notiz": "der Riese kniet sich hin (Pause vor S17)"
+  },
+  {
+   "zeit": "S17~fist",
+   "geraeusch": "schimmer",
+   "staerke": 0.55,
+   "notiz": "die Faust öffnet sich, grünes Licht strömt heraus"
+  },
+  {
+   "zeit": "S18-0.1",
+   "geraeusch": "glitzer",
+   "staerke": 0.6,
+   "notiz": "ENTHÜLLUNG: das winzige leuchtende Bäumchen (Schnitt in der Pause vor S18)"
+  },
+  {
+   "zeit": "S20-0.1",
+   "geraeusch": "stein",
+   "staerke": 0.5,
+   "notiz": "die Riesensäge wird hochgestemmt (Pause vor S20)"
+  },
+  {
+   "zeit": "S21-0.1",
+   "geraeusch": "magie",
+   "staerke": 0.6,
+   "notiz": "der Wolkenstier wird weiß und regnet (Schnitt in der Pause vor S21)"
+  },
+  {
+   "zeit": "S21~forest-0.1",
+   "geraeusch": "plopp",
+   "staerke": 0.5,
+   "notiz": "die ersten Bäume springen aus dem Boden"
+  },
+  {
+   "zeit": "S21.ende",
+   "geraeusch": "regenbogen",
+   "staerke": 0.5,
+   "notiz": "Regenbogen über dem nachgewachsenen Wald (Pause nach S21)"
+  },
+  {
+   "zeit": "S22-0.1",
+   "geraeusch": "schimmer",
+   "staerke": 0.6,
+   "notiz": "alle sieben Mäntel leuchten wieder (Pause vor S22)"
+  },
+  {
+   "zeit": "S23-0.1",
+   "geraeusch": "boing",
+   "staerke": 0.5,
+   "notiz": "Ballspiel auf dem Schulhof (Pause vor S23)"
+  },
+  {
+   "zeit": "S24-0.1",
+   "geraeusch": "wusch_lang",
+   "staerke": 0.55,
+   "notiz": "der Riese wirft den großen Wasserball (Pause vor S24)"
+  },
+  {
+   "zeit": "S24.ende+0.1",
+   "geraeusch": "tada",
+   "staerke": 0.6,
+   "notiz": "fröhlicher Schlussakkord (nach dem letzten Wort)"
+  },
+  {
+   "von": "S08-0.1",
+   "bis": "S13.ende-0.05",
+   "geraeusch": "wind_teppich",
+   "staerke": 0.18,
+   "notiz": "Nacht in der Stadt, leiser Wind – endet vor dem stillen Halt"
+  },
+  {
+   "von": "S14-0.1",
+   "bis": "S15-0.1",
+   "geraeusch": "wind_teppich",
+   "staerke": 0.18,
+   "notiz": "Nacht in der Stadt"
+  },
+  {
+   "von": "S16-0.1",
+   "bis": "S20-0.1",
+   "geraeusch": "wind_teppich",
+   "staerke": 0.15,
+   "notiz": "Nacht in der Stadt (Wendung)"
+  },
+  {
+   "von": "S21~bull",
+   "bis": "S22-0.1",
+   "geraeusch": "regen_teppich",
+   "staerke": 0.4,
+   "notiz": "warmer goldener Regen des Wolkenstiers"
+  }
+ ],
+ "musik": "aus"
+}

@@ -2,7 +2,8 @@
 # Läuft bei jedem Start einer Claude-Sitzung in diesem Repository.
 # 1) Lädt das Arbeitsgehirn (gehirn/stand.md) und meldet neuere Sicherungszweige arbeit/* von GitHub.
 # 2) In Cloud-Sitzungen: richtet die Werkzeuge ein, aber nur wenn sie fehlen
-#    (npm-Pakete der Animations-Maschine, kostenlose Stimme).
+#    (npm-Pakete der Animations-Maschine, kostenlose Stimme, numpy für den eigenen Ton,
+#    englische Stimme im Hintergrund).
 # Darf die Sitzung nie blockieren oder scheitern lassen: kein "set -e", überall Zeitlimits, immer Exit 0.
 set -uo pipefail
 cd "${CLAUDE_PROJECT_DIR:-.}" 2>/dev/null || exit 0
@@ -21,10 +22,29 @@ if [ "${CLAUDE_CODE_REMOTE:-}" = "true" ]; then
       fi
     fi
   fi
+  # numpy für den eigenen Ton (studio/ton/: Geräusche, Mischung) – nur wenn python3 es nicht laden kann
+  if ! timeout 20 python3 -c "import numpy" >/dev/null 2>&1; then
+    timeout 180 python3 -m pip install --quiet --disable-pip-version-check numpy >/dev/null 2>&1 \
+      || timeout 180 python3 -m pip install --quiet --disable-pip-version-check --break-system-packages numpy >/dev/null 2>&1 \
+      || echo "Hinweis: numpy fehlt – der eigene Ton (make_video.py --ton) geht erst nach 'python3 -m pip install numpy'."
+  fi
   cache="${HOME:-/root}/.cache/rryum"
   if [ -f studio/tts.py ] && { [ ! -f "$cache/piper-venv/rryum-piper.txt" ] || [ ! -f "$cache/de_DE-thorsten-medium.onnx" ]; }; then
     timeout 300 python3 studio/tts.py --vorbereiten >/dev/null 2>&1 \
       || echo "Hinweis: Die kostenlose Stimme ist noch nicht bereit – 'python3 studio/tts.py --vorbereiten' ausführen."
+  fi
+  # Englische Stimme (studio/ENGLISCH.md) – nur wenn sie fehlt. Beim ersten Mal ca. 4 GB laden, einige Minuten,
+  # darum im Hintergrund (eigene Prozessgruppe, höchstens 1 h). tts.py sperrt die Einrichtung: Ein Lauf, der
+  # die Stimme braucht, wartet auf diese Einrichtung und richtet sonst selbst ein, was noch fehlt.
+  if [ -f studio/tts.py ] && [ -f studio/chatterbox_sprechen.py ] && [ ! -f "$cache/englisch-bereit.txt" ]; then
+    mkdir -p "$cache" 2>/dev/null
+    log="$cache/englisch-vorbereiten.log"
+    if command -v setsid >/dev/null 2>&1; then
+      setsid nohup timeout 3600 python3 studio/tts.py --vorbereiten --sprache en >"$log" 2>&1 </dev/null &
+    else
+      nohup timeout 3600 python3 studio/tts.py --vorbereiten --sprache en >"$log" 2>&1 </dev/null &
+    fi
+    echo "Hinweis: Die englische Stimme wird im Hintergrund eingerichtet (Protokoll: $log)."
   fi
 fi
 

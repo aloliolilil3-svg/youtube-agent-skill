@@ -1,0 +1,6 @@
+# Protokolle des Arbeitsgehirns: Tageslauf und Arbeitssitzungen hängen gleichzeitig Zeilen ans Ende an.
+# merge=union behält beim Zusammenführen (git pull --rebase) beide Seiten, statt mit einem Konflikt
+# abzubrechen. Nur für reine Anhänge-Listen – nie für stand.md, ideen.md oder JSON-Dateien.
+gehirn/verlauf.md merge=union
+gehirn/gelernt.md merge=union
+gehirn/entscheidungen.md merge=union

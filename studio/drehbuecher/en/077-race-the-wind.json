@@ -1,0 +1,6947 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Wind Took My Brother. I'm Next.",
+ "geschichte": "en/077-race-the-wind",
+ "zufall": 77,
+ "figuren": {
+  "mia": {
+   "name": "Mia",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zoepfe",
+   "haarfarbe": "schwarz",
+   "oberteil": "#ffc93c",
+   "aermel": "lang",
+   "unterteil": "shorts",
+   "hose": "#2f5fd0",
+   "schuhe": "#d8322c"
+  },
+  "bruder": {
+   "name": "Ben (Mia’s brother)",
+   "alter": "teen",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "schwarz",
+   "oberteil": "#35b06a",
+   "aermel": "kurz",
+   "unterteil": "shorts",
+   "hose": "#3a3f5a",
+   "schuhe": "#ffffff"
+  },
+  "renner": {
+   "name": "Fastest boy in school",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#e8c060",
+   "oberteil": "#ff6a3a",
+   "aermel": "kurz",
+   "unterteil": "shorts",
+   "hose": "#1f1f2e",
+   "schuhe": "#3ec1d3"
+  },
+  "champion": {
+   "name": "The champion",
+   "alter": "teen",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#7a4fd8",
+   "aermel": "kurz",
+   "unterteil": "shorts",
+   "hose": "#7a4fd8",
+   "schuhe": "#ffd23f"
+  },
+  "kind1": {
+   "name": "Runner 1",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "lang",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#ff8ac0",
+   "aermel": "kurz",
+   "unterteil": "shorts",
+   "hose": "#5a6ad0",
+   "schuhe": "#7ad151"
+  },
+  "kind2": {
+   "name": "Runner 2",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "schwarz",
+   "oberteil": "#4aa8ff",
+   "aermel": "kurz",
+   "unterteil": "shorts",
+   "hose": "#4a4a5a",
+   "schuhe": "#ff9a3a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "start",
+   "von": 0,
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.35,
+      0,
+      3.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -2.4
+     ],
+     "groesse": 1.0,
+     "laune": "boese",
+     "arme": "greifen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zurueckrutschen",
+     "von": 0.05,
+     "dauer": 0.7,
+     "ziel": [
+      0.45,
+      0,
+      4.3
+     ],
+     "arme": "block"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "wr",
+     "von": 0,
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "wind",
+     "von": 0,
+     "dauer": 2.6,
+     "anzahl": 70,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOSE = GONE",
+     "von": "S01~wind-0.05",
+     "bis": 2.63,
+     "bild_y": 0.1,
+     "breite": 0.62,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.6,
+       9.2
+      ],
+      "blick": [
+       0,
+       3.8,
+       -1
+      ],
+      "pos_ende": [
+       0.3,
+       0.5,
+       8.0
+      ],
+      "blick_ende": [
+       0,
+       4.6,
+       -2
+      ],
+      "fov": 58
+     }
+    },
+    {
+     "von": "S01~wind-0.1",
+     "kamera": {
+      "pos": [
+       0.5,
+       6.4,
+       3.6
+      ],
+      "blick": [
+       0,
+       7.9,
+       -2.2
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bruder",
+   "von": "S02-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "bruder": {
+     "pos": [
+      0.35,
+      0,
+      1.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "mia": {
+     "pos": [
+      -0.75,
+      0,
+      3.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -3.5
+     ],
+     "groesse": 1.0,
+     "laune": "lachen",
+     "arme": "greifen"
+    },
+    {
+     "id": "sb",
+     "typ": "schuhpaar",
+     "pos": [
+      0.35,
+      0,
+      1.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffffff",
+     "von": "S02~took+0.1"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bruder",
+     "was": "weggeschleudert",
+     "von": "S02~took-0.1",
+     "dauer": 0.9,
+     "ziel": [
+      0.2,
+      7.2,
+      -1.6
+     ],
+     "bogen": 0.6,
+     "hoehe": 7.2,
+     "drehungen": 2
+    },
+    {
+     "wer": "mia",
+     "was": "zeigen",
+     "von": "S02~took",
+     "dauer": 1.0,
+     "ziel": [
+      0.2,
+      6,
+      -1.6
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S02-0.1",
+     "dauer": 1.8,
+     "anzahl": 60,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BROTHER: TAKEN",
+     "von": "S02~brother-0.1",
+     "bis": 4.47,
+     "bild_y": 0.1,
+     "breite": 0.72
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.9,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "pos_ende": [
+       0.3,
+       0.7,
+       8.8
+      ],
+      "blick_ende": [
+       0,
+       4.2,
+       -2
+      ],
+      "fov": 55
+     }
+    }
+   ]
+  },
+  {
+   "id": "reihe",
+   "von": "S03-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "renner": {
+     "pos": [
+      -1.05,
+      0,
+      2.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "kind1": {
+     "pos": [
+      -0.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "kind2": {
+     "pos": [
+      0.35,
+      0,
+      2.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "champion": {
+     "pos": [
+      1.05,
+      0,
+      2.5
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -3.2
+     ],
+     "groesse": 1.0,
+     "laune": "boese",
+     "arme": "greifen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "renner",
+     "was": "zittern",
+     "von": "S03-0.05",
+     "dauer": 2.2,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "kind1",
+     "was": "zittern",
+     "von": "S03+0.05",
+     "dauer": 2.2,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "kind2",
+     "was": "zittern",
+     "von": "S03",
+     "dauer": 2.2,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "champion",
+     "was": "umschauen",
+     "von": "S03",
+     "dauer": 1.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S03-0.1",
+     "dauer": 2.17,
+     "anzahl": 40
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 KID PER YEAR",
+     "von": "S03~picks-0.1",
+     "bis": 6.68,
+     "bild_y": 0.1,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.5,
+       1.4,
+       7.6
+      ],
+      "blick": [
+       -0.4,
+       2.2,
+       0
+      ],
+      "pos_ende": [
+       1.2,
+       1.2,
+       8.2
+      ],
+      "blick_ende": [
+       0.2,
+       3.6,
+       -1
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "renner",
+   "von": "S04-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "renner": {
+     "pos": [
+      -2.6,
+      0,
+      1.4
+     ],
+     "ausdruck": "stolz",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      1.2,
+      0,
+      -6.5
+     ],
+     "groesse": 1.0,
+     "laune": "lachen",
+     "arme": "hoch",
+     "von": "S05-0.05"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "renner",
+     "was": "rennen_zu",
+     "von": "S04-0.08",
+     "dauer": 1.1,
+     "ziel": [
+      0.3,
+      0,
+      1.4
+     ],
+     "tempo": 4.5
+    },
+    {
+     "wer": "renner",
+     "was": "weggeschleudert",
+     "von": "S05-0.08",
+     "dauer": 0.7,
+     "ziel": [
+      2.0,
+      8,
+      -6
+     ],
+     "bogen": 0.5,
+     "hoehe": 8,
+     "drehungen": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "tempo_linien",
+     "von": "S04-0.05",
+     "dauer": 1.0,
+     "an": "renner"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPEED: 100 %",
+     "von": "S04~fastest-0.1",
+     "bis": "S05-0.1",
+     "bild_y": 0.1,
+     "breite": 0.6,
+     "farbe": "#7dff8a"
+    },
+    {
+     "typ": "manga",
+     "von": "S05-0.05",
+     "dauer": 0.16,
+     "wechsel": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GONE.",
+     "von": "S05-0.02",
+     "bis": 9.35,
+     "bild_y": 0.1,
+     "breite": 0.6,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       7.0
+      ],
+      "blick": [
+       -0.2,
+       1.2,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S05-0.1",
+     "kamera": {
+      "pos": [
+       0.3,
+       0.5,
+       7.6
+      ],
+      "blick": [
+       0.6,
+       2.8,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "champ",
+   "von": "S06-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "champion": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "po",
+     "typ": "pokal",
+     "an": "champion.hand_rechts",
+     "groesse": 1.0,
+     "bis": "S07-0.08"
+    },
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "groesse": 1.0,
+     "laune": "lachen",
+     "arme": "greifen",
+     "von": "S07-0.1"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "champion",
+     "was": "anime_siegerpose",
+     "von": "S06-0.05",
+     "dauer": 1.3,
+     "ausdruck": "stolz"
+    },
+    {
+     "wer": "champion",
+     "was": "weggeschleudert",
+     "von": "S07-0.06",
+     "dauer": 0.7,
+     "ziel": [
+      -0.6,
+      8,
+      -3
+     ],
+     "bogen": 0.5,
+     "hoehe": 8,
+     "drehungen": 3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S06",
+     "dauer": 1.2,
+     "an": "champion",
+     "anzahl": 60
+    },
+    {
+     "typ": "manga",
+     "von": "S07-0.04",
+     "dauer": 0.16,
+     "wechsel": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALSO GONE.",
+     "von": "S07-0.02",
+     "bis": 12.4,
+     "bild_y": 0.1,
+     "breite": 0.56,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S07-0.1",
+     "kamera": {
+      "pos": [
+       0.3,
+       0.5,
+       8.0
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 56,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuhe",
+   "von": "S08-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "s1_0_0",
+     "typ": "schuhpaar",
+     "pos": [
+      -2.4,
+      0,
+      3.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff6fa5",
+     "offen": 1
+    },
+    {
+     "id": "s1_1_0",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.5999999999999999,
+      0,
+      3.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#7ad151",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_2_0",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.7999999999999998,
+      0,
+      3.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffffff",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_3_0",
+     "typ": "schuhpaar",
+     "pos": [
+      4.440892098500626e-16,
+      0,
+      3.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#3ec1d3",
+     "offen": 1
+    },
+    {
+     "id": "s1_4_0",
+     "typ": "schuhpaar",
+     "pos": [
+      0.8000000000000003,
+      0,
+      3.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff8a1f",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_5_0",
+     "typ": "schuhpaar",
+     "pos": [
+      1.6,
+      0,
+      3.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#e2574c",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_6_0",
+     "typ": "schuhpaar",
+     "pos": [
+      2.400000000000001,
+      0,
+      3.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffd23f",
+     "offen": 1
+    },
+    {
+     "id": "s1_0_1",
+     "typ": "schuhpaar",
+     "pos": [
+      -2.05,
+      0,
+      2.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#3ec1d3",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_1_1",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.25,
+      0,
+      2.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff8a1f",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_2_1",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.44999999999999984,
+      0,
+      2.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#e2574c",
+     "offen": 1
+    },
+    {
+     "id": "s1_3_1",
+     "typ": "schuhpaar",
+     "pos": [
+      0.3500000000000004,
+      0,
+      2.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffd23f",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_4_1",
+     "typ": "schuhpaar",
+     "pos": [
+      1.1500000000000004,
+      0,
+      2.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#9b5de5",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_5_1",
+     "typ": "schuhpaar",
+     "pos": [
+      1.9500000000000002,
+      0,
+      2.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff6fa5",
+     "offen": 1
+    },
+    {
+     "id": "s1_6_1",
+     "typ": "schuhpaar",
+     "pos": [
+      2.750000000000001,
+      0,
+      2.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#7ad151",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_0_2",
+     "typ": "schuhpaar",
+     "pos": [
+      -2.4,
+      0,
+      1.0
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffd23f",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_1_2",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.5999999999999999,
+      0,
+      1.0
+     ],
+     "groesse": 1.5,
+     "farbe": "#9b5de5",
+     "offen": 1
+    },
+    {
+     "id": "s1_2_2",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.7999999999999998,
+      0,
+      1.0
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff6fa5",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_3_2",
+     "typ": "schuhpaar",
+     "pos": [
+      4.440892098500626e-16,
+      0,
+      1.0
+     ],
+     "groesse": 1.5,
+     "farbe": "#7ad151",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_4_2",
+     "typ": "schuhpaar",
+     "pos": [
+      0.8000000000000003,
+      0,
+      1.0
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffffff",
+     "offen": 1
+    },
+    {
+     "id": "s1_5_2",
+     "typ": "schuhpaar",
+     "pos": [
+      1.6,
+      0,
+      1.0
+     ],
+     "groesse": 1.5,
+     "farbe": "#3ec1d3",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_6_2",
+     "typ": "schuhpaar",
+     "pos": [
+      2.400000000000001,
+      0,
+      1.0
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff8a1f",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_0_3",
+     "typ": "schuhpaar",
+     "pos": [
+      -2.05,
+      0,
+      -0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#7ad151",
+     "offen": 1
+    },
+    {
+     "id": "s1_1_3",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.25,
+      0,
+      -0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffffff",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_2_3",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.44999999999999984,
+      0,
+      -0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#3ec1d3",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_3_3",
+     "typ": "schuhpaar",
+     "pos": [
+      0.3500000000000004,
+      0,
+      -0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff8a1f",
+     "offen": 1
+    },
+    {
+     "id": "s1_4_3",
+     "typ": "schuhpaar",
+     "pos": [
+      1.1500000000000004,
+      0,
+      -0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#e2574c",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_5_3",
+     "typ": "schuhpaar",
+     "pos": [
+      1.9500000000000002,
+      0,
+      -0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffd23f",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_6_3",
+     "typ": "schuhpaar",
+     "pos": [
+      2.750000000000001,
+      0,
+      -0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#9b5de5",
+     "offen": 1
+    },
+    {
+     "id": "s1_0_4",
+     "typ": "schuhpaar",
+     "pos": [
+      -2.4,
+      0,
+      -1.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff8a1f",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_1_4",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.5999999999999999,
+      0,
+      -1.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#e2574c",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_2_4",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.7999999999999998,
+      0,
+      -1.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffd23f",
+     "offen": 1
+    },
+    {
+     "id": "s1_3_4",
+     "typ": "schuhpaar",
+     "pos": [
+      4.440892098500626e-16,
+      0,
+      -1.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#9b5de5",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_4_4",
+     "typ": "schuhpaar",
+     "pos": [
+      0.8000000000000003,
+      0,
+      -1.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff6fa5",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_5_4",
+     "typ": "schuhpaar",
+     "pos": [
+      1.6,
+      0,
+      -1.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#7ad151",
+     "offen": 1
+    },
+    {
+     "id": "s1_6_4",
+     "typ": "schuhpaar",
+     "pos": [
+      2.400000000000001,
+      0,
+      -1.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffffff",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_0_5",
+     "typ": "schuhpaar",
+     "pos": [
+      -2.05,
+      0,
+      -2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#9b5de5",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_1_5",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.25,
+      0,
+      -2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff6fa5",
+     "offen": 1
+    },
+    {
+     "id": "s1_2_5",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.44999999999999984,
+      0,
+      -2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#7ad151",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_3_5",
+     "typ": "schuhpaar",
+     "pos": [
+      0.3500000000000004,
+      0,
+      -2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffffff",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_4_5",
+     "typ": "schuhpaar",
+     "pos": [
+      1.1500000000000004,
+      0,
+      -2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#3ec1d3",
+     "offen": 1
+    },
+    {
+     "id": "s1_5_5",
+     "typ": "schuhpaar",
+     "pos": [
+      1.9500000000000002,
+      0,
+      -2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff8a1f",
+     "offen": 0.0
+    },
+    {
+     "id": "s1_6_5",
+     "typ": "schuhpaar",
+     "pos": [
+      2.750000000000001,
+      0,
+      -2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#e2574c",
+     "offen": 0.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S08-0.1",
+     "dauer": 2.43,
+     "anzahl": 40
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "SHOES LEFT",
+     "von": "S08~leaves-0.1",
+     "bis": 14.87,
+     "start": 0,
+     "ende": 47,
+     "vorzeichen": false,
+     "zaehlzeit": 1.0,
+     "bild_y": 0.1,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       0.45,
+       5.6
+      ],
+      "blick": [
+       0,
+       0.2,
+       1.6
+      ],
+      "pos_ende": [
+       0.5,
+       2.4,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       0.1,
+       0.2
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich",
+   "von": "S09-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "groesse": 1.0,
+     "laune": "boese",
+     "arme": "greifen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "anschauen",
+     "von": "S09~picked-0.4",
+     "dauer": 0.6,
+     "ziel": [
+      0,
+      6,
+      -1
+     ]
+    },
+    {
+     "wer": "mia",
+     "ausdruck": "kinnlade",
+     "von": "S09~me"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S09-0.1",
+     "dauer": 1.8,
+     "anzahl": 40
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOU.",
+     "von": "S09~me-0.05",
+     "bis": 17.07,
+     "bild_y": 0.1,
+     "breite": 0.5,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "pos_ende": [
+       0.1,
+       1.2,
+       5.8
+      ],
+      "blick_ende": [
+       0,
+       1.5,
+       2.4
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "langsam",
+   "von": "S10-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.9,
+      0,
+      1.8
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 90
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "gehen_zu",
+     "von": "S10-0.08",
+     "dauer": 1.8,
+     "ziel": [
+      0.3,
+      0,
+      1.8
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S10+0.2",
+     "dauer": 0.6,
+     "an": "mia",
+     "anzahl": 6,
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOP SPEED: 3 KM/H",
+     "von": "S10~slowest-0.1",
+     "bis": 18.81,
+     "bild_y": 0.1,
+     "breite": 0.78
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       5.8
+      ],
+      "blick": [
+       -0.2,
+       0.95,
+       1.8
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnecke",
+   "von": "S11-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.1,
+      0,
+      1.2
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sn",
+     "typ": "rennschnecke",
+     "pos": [
+      -1.3,
+      0,
+      2.3
+     ],
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "gehen_zu",
+     "von": "S11-0.08",
+     "dauer": 3.4,
+     "ziel": [
+      0.75,
+      0,
+      1.2
+     ],
+     "tempo": 0.3
+    },
+    {
+     "wer": "mia",
+     "ausdruck": "baff",
+     "von": "S12-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sn",
+     "von": "S11-0.1",
+     "dauer": 3.3,
+     "nach": [
+      0.75,
+      0,
+      2.3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sn",
+     "von": "S12~said",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "GOOD LUCK!",
+     "von": "S12~good-0.1",
+     "bis": 22.37,
+     "bild_y": 0.12,
+     "breite": 0.62
+    },
+    {
+     "typ": "tempo_linien",
+     "von": "S11~passed-0.1",
+     "dauer": 1.0,
+     "an": "mia",
+     "anzahl": 8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.75,
+       5.6
+      ],
+      "blick": [
+       0,
+       0.85,
+       1.8
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S12-0.06",
+     "kamera": {
+      "pos": [
+       0.75,
+       0.55,
+       5.0
+      ],
+      "blick": [
+       0.45,
+       0.6,
+       2.0
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fenster",
+   "von": "S13-0.12",
+   "ort": {
+    "name": "kinderzimmer"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.5,
+      0,
+      -0.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "denken",
+     "von": "S13-0.05",
+     "dauer": 1.0,
+     "ausdruck": "idee"
+    },
+    {
+     "wer": "mia",
+     "was": "zeigen",
+     "von": "S13~wind-0.35",
+     "dauer": 1.0,
+     "ziel": [
+      0.8,
+      1.6,
+      -2.4
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SECRET",
+     "von": "S13~something-0.1",
+     "bis": 24.13,
+     "bild_y": 0.1,
+     "breite": 0.5,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.2,
+       2.2
+      ],
+      "blick": [
+       0.5,
+       1.05,
+       -0.4
+      ],
+      "pos_ende": [
+       0.3,
+       1.3,
+       1.5
+      ],
+      "blick_ende": [
+       0.55,
+       1.1,
+       -0.6
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "dach",
+   "von": "S14-0.12",
+   "ort": {
+    "name": "erdnacht"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ha",
+     "typ": "dachlos_haus",
+     "pos": [
+      -0.2,
+      0,
+      -0.5
+     ]
+    },
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      1.2,
+      0,
+      -7
+     ],
+     "groesse": 1.05,
+     "laune": "boese",
+     "arme": "hoch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ha",
+     "von": "S14~eats",
+     "dauer": 1.23,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "wind",
+     "von": "S14-0.1",
+     "dauer": 1.61,
+     "anzahl": 60,
+     "staerke": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       10.2
+      ],
+      "blick": [
+       0,
+       3.8,
+       -1.5
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schiff",
+   "von": "S15-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "sturmende",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sf",
+     "typ": "bruchschiff",
+     "pos": [
+      0,
+      0.1,
+      -13
+     ],
+     "groesse": 1.15
+    },
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0.4,
+      -1,
+      -20
+     ],
+     "groesse": 1.3,
+     "laune": "boese",
+     "arme": "greifen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sf",
+     "von": "S15~breaks-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "platsch",
+     "von": "S15~breaks",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      0.3,
+      -12
+     ],
+     "anzahl": 80,
+     "staerke": 1.5
+    },
+    {
+     "typ": "regen",
+     "von": "S15-0.1",
+     "dauer": 1.9,
+     "anzahl": 900,
+     "staerke": 1.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.6,
+       4.5
+      ],
+      "blick": [
+       0,
+       4.0,
+       -13
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S16-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "sturm_hell",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      -7,
+      0,
+      -6
+     ],
+     "groesse": 1.0,
+     "laune": "lachen",
+     "arme": "offen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S16-0.1",
+     "dauer": 1.75,
+     "nach": [
+      1.4,
+      0,
+      -3.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "wind",
+     "von": "S16-0.1",
+     "dauer": 1.75,
+     "anzahl": 70,
+     "staerke": 1.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRAKES: 0",
+     "von": "S16~nobody-0.15",
+     "bis": 29.5,
+     "bild_y": 0.1,
+     "breite": 0.52
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       8.6
+      ],
+      "blick": [
+       -0.4,
+       4.4,
+       -4
+      ],
+      "fov": 58,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S17-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "hausbriefkasten",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "groesse": 0.95
+    },
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      1.0,
+      0,
+      -8
+     ],
+     "groesse": 1.15,
+     "laune": "boese",
+     "arme": "hoch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S17-0.1",
+     "dauer": 2.0,
+     "anzahl": 60,
+     "staerke": 1.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3:07 AM",
+     "von": "S17-0.05",
+     "bis": 31.89,
+     "bild_y": 0.1,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       1.1,
+       9.4
+      ],
+      "blick": [
+       0.2,
+       3.0,
+       0
+      ],
+      "pos_ende": [
+       0.4,
+       1.2,
+       7.6
+      ],
+      "blick_ende": [
+       0.1,
+       2.6,
+       1
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "faellt",
+   "von": "S18-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "hausbriefkasten",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "groesse": 0.95
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      1.12,
+      3.5
+     ],
+     "groesse": 0.9,
+     "von": "S18~fell-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bk",
+     "von": "S18-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S18~fell-0.02",
+     "dauer": 0.8,
+     "nach": [
+      0.45,
+      0.35,
+      4.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "wind",
+     "von": "S18-0.1",
+     "dauer": 1.8,
+     "anzahl": 50
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S18~fell+0.1",
+     "dauer": 1.4,
+     "pos": [
+      0.4,
+      0.7,
+      4.2
+     ],
+     "anzahl": 24,
+     "radius": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.2,
+       7.4
+      ],
+      "blick": [
+       0.15,
+       1.1,
+       3.5
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S19-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "stygisch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "hausbriefkasten",
+     "pos": [
+      -0.9,
+      0,
+      2.8
+     ],
+     "groesse": 0.95,
+     "offen": 1
+    },
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0.4,
+      0,
+      -1.6
+     ],
+     "groesse": 1.0,
+     "laune": "schock",
+     "arme": "haengen",
+     "tempo": 0.12
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0.35,
+      0.35,
+      4.4
+     ],
+     "groesse": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "zeitstopp",
+     "von": "S19~stood-0.1",
+     "dauer": 1.07,
+     "pos": [
+      0.35,
+      0.5,
+      4.4
+     ],
+     "farbe": "#bfe4ff",
+     "farbe2": "#ffffff",
+     "blitz": 0.3,
+     "funken": 60
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…",
+     "von": "S19~still-0.05",
+     "bis": 35.79,
+     "bild_y": 0.1,
+     "breite": 0.24
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.5,
+       8.8
+      ],
+      "blick": [
+       0.1,
+       1.4,
+       2
+      ],
+      "pos_ende": [
+       0.4,
+       0.6,
+       8.6
+      ],
+      "blick_ende": [
+       0.2,
+       4.6,
+       0
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "sanft",
+   "von": "S20-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "stygisch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -1.8
+     ],
+     "groesse": 1.0,
+     "laune": "traurig",
+     "arme": "greifen",
+     "tempo": 0.35
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0.35,
+      0.35,
+      4.0
+     ],
+     "groesse": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S20~picked-0.1",
+     "dauer": 1.9,
+     "nach": [
+      0,
+      3.2,
+      2.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S20-0.05",
+     "dauer": 2.4,
+     "pos": [
+      0.1,
+      2.0,
+      3.0
+     ],
+     "anzahl": 40,
+     "radius": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.4,
+       1
+      ],
+      "pos_ende": [
+       0.2,
+       2.6,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S21-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.5,
+      0,
+      4.2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "groesse": 1.0,
+     "laune": "traurig",
+     "arme": "greifen"
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      3.2,
+      2.2
+     ],
+     "groesse": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "anschauen",
+     "von": "S21-0.08",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      7,
+      -10
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S21-0.1",
+     "dauer": 1.22,
+     "nach": [
+      1.5,
+      2.5,
+      -26
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S21-0.1",
+     "dauer": 1.22,
+     "nach": [
+      1.5,
+      6.5,
+      -21
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "wind",
+     "von": "S21",
+     "dauer": 1.12,
+     "anzahl": 40
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schreibt",
+   "von": "S22-0.12",
+   "ort": {
+    "name": "kinderzimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.2,
+      0,
+      -0.6
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b1",
+     "typ": "roter_brief",
+     "pos": [
+      -0.13,
+      0.02,
+      0.5
+     ],
+     "groesse": 0.75
+    },
+    {
+     "id": "b2",
+     "typ": "roter_brief",
+     "pos": [
+      0.53,
+      0.02,
+      0.5
+     ],
+     "groesse": 0.75,
+     "von": "S22~started-0.1"
+    },
+    {
+     "id": "b3",
+     "typ": "roter_brief",
+     "pos": [
+      -0.1,
+      0.24,
+      0.46
+     ],
+     "groesse": 0.75,
+     "von": "S22~writing-0.25"
+    },
+    {
+     "id": "b4",
+     "typ": "roter_brief",
+     "pos": [
+      0.5,
+      0.24,
+      0.46
+     ],
+     "groesse": 0.75,
+     "von": "S22~writing+0.05"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "schreiben",
+     "von": "S22-0.1",
+     "dauer": 2.2,
+     "tempo": 1.8,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "LETTERS",
+     "von": "S22~started-0.1",
+     "bis": 41.05,
+     "start": 0,
+     "ende": 4,
+     "vorzeichen": false,
+     "zaehlzeit": 0.8,
+     "bild_y": 0.1,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.2,
+       2.33
+      ],
+      "blick": [
+       0.2,
+       0.62,
+       -0.2
+      ],
+      "pos_ende": [
+       0.3,
+       0.9,
+       2.2
+      ],
+      "blick_ende": [
+       0.2,
+       0.62,
+       -0.2
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "renntag",
+   "von": "S23-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.8,
+      0,
+      2.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zl",
+     "typ": "ziellinie",
+     "pos": [
+      0.4,
+      0,
+      1.0
+     ],
+     "text": "START",
+     "breite": 4.0,
+     "farbe": "#2f8f4a"
+    },
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      -1.4,
+      0,
+      -3.6
+     ],
+     "groesse": 1.0,
+     "laune": "lachen",
+     "arme": "haengen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "anime_kampfstellung",
+     "von": "S23-0.05",
+     "dauer": 0.8,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S23",
+     "dauer": 0.92,
+     "pos": [
+      0,
+      4,
+      0
+     ],
+     "anzahl": 70
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RACE DAY",
+     "von": "S23-0.05",
+     "bis": 42.11,
+     "bild_y": 0.1,
+     "breite": 0.56,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       0.8,
+       9.6
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "pos_ende": [
+       0.5,
+       0.9,
+       8.6
+      ],
+      "blick_ende": [
+       0,
+       3.9,
+       -1
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahl",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.8,
+      0,
+      2.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      -1.4,
+      0,
+      -3.6
+     ],
+     "groesse": 1.0,
+     "laune": "boese",
+     "arme": "haengen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "anime_kampfstellung",
+     "von": "S26-0.08",
+     "dauer": 0.6,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3",
+     "von": "S24-0.05",
+     "bis": "S25-0.1",
+     "bild_y": 0.12,
+     "breite": 0.2,
+     "farbe": "#ff5a3a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2",
+     "von": "S25-0.05",
+     "bis": "S26-0.1",
+     "bild_y": 0.12,
+     "breite": 0.2,
+     "farbe": "#ffd23f"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1",
+     "von": "S26-0.05",
+     "bis": "S27-0.14",
+     "bild_y": 0.12,
+     "breite": 0.2,
+     "farbe": "#7dff8a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       1.25,
+       4.4
+      ],
+      "blick": [
+       0.8,
+       1.2,
+       2.2
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S25-0.1",
+     "kamera": {
+      "pos": [
+       -0.9,
+       7.0,
+       2.4
+      ],
+      "blick": [
+       -1.4,
+       8.0,
+       -3.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S26-0.1",
+     "kamera": {
+      "pos": [
+       1.2,
+       0.35,
+       4.0
+      ],
+      "blick": [
+       0.8,
+       0.2,
+       2.2
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runde1",
+   "von": "S27-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.4,
+      0,
+      2.6
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      9,
+      0,
+      -5
+     ],
+     "groesse": 1.0,
+     "laune": "lachen",
+     "arme": "offen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "knien",
+     "von": "S27-0.1",
+     "dauer": 1.3,
+     "ausdruck": "konzentriert"
+    },
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S27~shoe-0.05",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S27-0.05",
+     "dauer": 0.9,
+     "nach": [
+      0,
+      0,
+      -3.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "wind",
+     "von": "S27-0.1",
+     "dauer": 1.6,
+     "anzahl": 80,
+     "staerke": 2
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WIND: 1 LAP     ME: 0",
+     "von": "S27~before-0.1",
+     "bis": 46.63,
+     "bild_y": 0.1,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.9,
+       8.0
+      ],
+      "blick": [
+       0.2,
+       2.4,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runde2",
+   "von": "S28-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      -6,
+      0,
+      -5
+     ],
+     "groesse": 1.0,
+     "laune": "lachen",
+     "arme": "offen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "gehen_zu",
+     "von": "S28-0.08",
+     "dauer": 2.2,
+     "ziel": [
+      0.3,
+      0,
+      3.0
+     ],
+     "tempo": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S28-0.05",
+     "dauer": 1.9,
+     "nach": [
+      2.6,
+      0,
+      -5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "tempo_linien",
+     "von": "S28",
+     "dauer": 1.5,
+     "an": "mia",
+     "anzahl": 10
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAP 2: BACKWARDS",
+     "von": "S28~backwards-0.2",
+     "bis": 49.25,
+     "bild_y": 0.1,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.9,
+       8.6
+      ],
+      "blick": [
+       -0.3,
+       2.9,
+       0
+      ],
+      "fov": 56,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lacht",
+   "von": "S29-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "groesse": 1.0,
+     "laune": "lachen",
+     "arme": "hoch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HA HA HA HA",
+     "von": "S29~laugh-0.1",
+     "bis": 50.65,
+     "bild_y": 0.1,
+     "breite": 0.62,
+     "schraeg": -6
+    },
+    {
+     "typ": "wind",
+     "von": "S29-0.1",
+     "dauer": 1.36,
+     "anzahl": 50
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.6,
+       3.4
+      ],
+      "blick": [
+       0,
+       7.9,
+       -3
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brief1",
+   "von": "S30-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.35,
+      0,
+      2.4
+     ],
+     "ausdruck": "fies",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0.35,
+      1.35,
+      2.9
+     ],
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zeigen",
+     "von": "S30-0.05",
+     "dauer": 1.2,
+     "ziel": [
+      0.5,
+      0.6,
+      3.4
+     ],
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S30~dropped-0.05",
+     "dauer": 0.55,
+     "nach": [
+      0.45,
+      0.28,
+      3.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S30~letter",
+     "dauer": 0.66,
+     "pos": [
+      0.45,
+      0.5,
+      3.4
+     ],
+     "anzahl": 20,
+     "radius": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.85,
+       6.8
+      ],
+      "blick": [
+       0.05,
+       0.9,
+       2.8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bremst",
+   "von": "S31-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.0,
+      0,
+      4.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      7,
+      0,
+      -4
+     ],
+     "groesse": 1.0,
+     "laune": "schock",
+     "arme": "offen"
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0.45,
+      0.28,
+      3.4
+     ],
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "abschirmen",
+     "von": "S31~hard-0.1",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S31-0.1",
+     "dauer": 0.75,
+     "nach": [
+      0.5,
+      0,
+      -3.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S31~stopped+0.1",
+     "dauer": 0.9,
+     "pos": [
+      0.5,
+      0.2,
+      -3
+     ],
+     "radius": 8,
+     "staerke": 0.5
+    },
+    {
+     "typ": "manga",
+     "von": "S31~stopped+0.1",
+     "dauer": 0.18,
+     "wechsel": 6
+    },
+    {
+     "typ": "platsch",
+     "von": "S31~sea-0.15",
+     "dauer": 1.24,
+     "pos": [
+      -2.5,
+      0.4,
+      -7
+     ],
+     "anzahl": 260,
+     "staerke": 4
+    },
+    {
+     "typ": "platsch",
+     "von": "S31~tipped-0.1",
+     "dauer": 0.95,
+     "pos": [
+      2.6,
+      0.4,
+      -7.5
+     ],
+     "anzahl": 260,
+     "staerke": 4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SKRRRT!",
+     "von": "S31~stopped+0.05",
+     "bis": "S31~sea",
+     "bild_y": 0.1,
+     "breite": 0.5,
+     "schraeg": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OCEAN: SPILLED",
+     "von": "S31~tipped-0.1",
+     "bis": 55.34,
+     "bild_y": 0.1,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.8,
+       10.0
+      ],
+      "blick": [
+       0,
+       3.6,
+       -1
+      ],
+      "fov": 56,
+      "bewegung": "wackeln"
+     }
+    },
+    {
+     "von": "S31~sea-0.1",
+     "kamera": {
+      "pos": [
+       -0.9,
+       1.6,
+       9.2
+      ],
+      "blick": [
+       0,
+       3.2,
+       -4
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liest1",
+   "von": "S32-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "sturm_hell",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "groesse": 1.0,
+     "laune": "schock",
+     "arme": "greifen"
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      5.4,
+      0.9
+     ],
+     "groesse": 2.6,
+     "neigung": -8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TO: THE HIGHEST MOUNTAIN",
+     "von": "S32~highest-0.2",
+     "bis": 58.17,
+     "bild_y": 0.1,
+     "breite": 0.92
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S32-0.1",
+     "dauer": 1.6,
+     "nach": [
+      0,
+      5.9,
+      0.9
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       5.6,
+       6.4
+      ],
+      "blick": [
+       0,
+       6.6,
+       -1
+      ],
+      "pos_ende": [
+       0.2,
+       6.0,
+       5.4
+      ],
+      "blick_ende": [
+       0,
+       7.0,
+       -1.5
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "berg",
+   "von": "S33-0.12",
+   "ort": {
+    "name": "fuenfgipfelberg"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      -6,
+      0.5,
+      6
+     ],
+     "groesse": 0.6,
+     "laune": "schock",
+     "arme": "greifen"
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      -5.6,
+      4.0,
+      8
+     ],
+     "groesse": 2.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S33-0.1",
+     "dauer": 1.3,
+     "nach": [
+      1.5,
+      9,
+      4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S33-0.1",
+     "dauer": 1.3,
+     "nach": [
+      1.9,
+      12.4,
+      6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "wind",
+     "von": "S33-0.1",
+     "dauer": 1.4,
+     "anzahl": 60,
+     "staerke": 1.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHOOOSH",
+     "von": "S33~off-0.1",
+     "bis": 59.77,
+     "bild_y": 0.1,
+     "breite": 0.5,
+     "schraeg": -6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.0,
+       26
+      ],
+      "blick": [
+       0,
+       9.0,
+       0
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brief2",
+   "von": "S34-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.3,
+      0,
+      2.4
+     ],
+     "ausdruck": "frech",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0.35,
+      1.9,
+      3.0
+     ],
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "schulterzucken",
+     "von": "S34-0.08",
+     "dauer": 0.9,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S34-0.05",
+     "dauer": 0.6,
+     "nach": [
+      0.45,
+      0.28,
+      3.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LETTER 2",
+     "von": "S34-0.05",
+     "bis": 60.92,
+     "bild_y": 0.1,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.95,
+       6.4
+      ],
+      "blick": [
+       0.05,
+       0.95,
+       2.8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meer",
+   "von": "S35-0.12",
+   "ort": {
+    "name": "drachenpalast"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0.4,
+      7.5,
+      -2
+     ],
+     "groesse": 0.5,
+     "laune": "schock",
+     "arme": "greifen"
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0.4,
+      8.6,
+      0
+     ],
+     "groesse": 1.6
+    },
+    {
+     "id": "fs",
+     "typ": "fischschwarm",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "radius": 4,
+     "anzahl": 24
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S35-0.1",
+     "dauer": 1.5,
+     "nach": [
+      0.2,
+      0.4,
+      -2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S35-0.1",
+     "dauer": 1.5,
+     "nach": [
+      0.2,
+      1.4,
+      0.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "blasen",
+     "von": "S35",
+     "dauer": 1.74,
+     "pos": [
+      0.2,
+      1.5,
+      -1
+     ],
+     "anzahl": 90,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TO: THE BOTTOM OF THE OCEAN",
+     "von": "S35~bottom-0.1",
+     "bis": 62.8,
+     "bild_y": 0.1,
+     "breite": 0.94
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0.1,
+       2.9,
+       -1
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brief3",
+   "von": "S36-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.3,
+      0,
+      2.4
+     ],
+     "ausdruck": "frech",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0.35,
+      1.9,
+      3.0
+     ],
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "winken",
+     "von": "S36-0.08",
+     "dauer": 0.9,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S36-0.05",
+     "dauer": 0.6,
+     "nach": [
+      0.45,
+      0.28,
+      3.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LETTER 3",
+     "von": "S36-0.05",
+     "bis": 63.97,
+     "bild_y": 0.1,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       0.9,
+       6.6
+      ],
+      "blick": [
+       -0.02,
+       0.95,
+       2.8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mond",
+   "von": "S37-0.12",
+   "ort": {
+    "name": "weltall",
+    "feuerplanet": false,
+    "eisplanet": false
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "mondball",
+     "pos": [
+      1.6,
+      11,
+      -6
+     ],
+     "groesse": 1.8
+    },
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      -3.2,
+      1.0,
+      2
+     ],
+     "groesse": 0.36,
+     "laune": "schock",
+     "arme": "greifen"
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      -2.8,
+      3.6,
+      3
+     ],
+     "groesse": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S37-0.1",
+     "dauer": 1.09,
+     "nach": [
+      0.6,
+      7.6,
+      -3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S37-0.1",
+     "dauer": 1.09,
+     "nach": [
+      0.9,
+      10.0,
+      -2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DELIVERY: 384,400 KM",
+     "von": "S37~moon-0.2",
+     "bis": 65.11,
+     "bild_y": 0.1,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       6.2,
+       12.5
+      ],
+      "blick": [
+       0,
+       7.6,
+       -2
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spaziert",
+   "von": "S38-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      -1.8
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zl",
+     "typ": "ziellinie",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "breite": 3.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "gehen_zu",
+     "von": "S38-0.08",
+     "dauer": 1.9,
+     "ziel": [
+      0,
+      0,
+      -0.6
+     ],
+     "tempo": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPEED: STILL 3 KM/H",
+     "von": "S38~walked-0.1",
+     "bis": 66.3,
+     "bild_y": 0.72,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brot",
+   "von": "S39-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "pb",
+     "typ": "pausenbrot",
+     "an": "mia.hand_rechts",
+     "groesse": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "essen",
+     "von": "S39-0.08",
+     "dauer": 2.2,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S39~sandwich-0.1",
+     "dauer": 0.85,
+     "an": "mia",
+     "anzahl": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNACK BREAK",
+     "von": "S39~sandwich-0.15",
+     "bis": 67.8,
+     "bild_y": 0.1,
+     "breite": 0.56,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.15,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.05,
+       1.6
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fast",
+   "von": "S40-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zl",
+     "typ": "ziellinie",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "breite": 3.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "gehen_zu",
+     "von": "S40-0.08",
+     "dauer": 1.7,
+     "ziel": [
+      0,
+      0,
+      2.4
+     ],
+     "tempo": 1.1
+    },
+    {
+     "wer": "mia",
+     "was": "erstarren",
+     "von": "S40~line",
+     "dauer": 0.6,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 STEP LEFT",
+     "von": "S40~step-0.1",
+     "bis": "S40~dark-0.2",
+     "bild_y": 0.1,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.9,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       1
+      ],
+      "pos_ende": [
+       0.3,
+       0.5,
+       6.6
+      ],
+      "blick_ende": [
+       0,
+       1.3,
+       2.2
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S40~dark-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zl",
+     "typ": "ziellinie",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "breite": 3.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zittern",
+     "von": "S40~dark-0.05",
+     "dauer": 1.0,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S40~dark-0.05",
+     "dauer": 0.7,
+     "anzahl": 50
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.2,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S41-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.2,
+      0,
+      3.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      -9,
+      -2.6
+     ],
+     "groesse": 1.0,
+     "laune": "boese",
+     "arme": "hoch",
+     "augen": "#ff6a4a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "drehen",
+     "von": "S41~back-0.1",
+     "dauer": 0.6,
+     "um": 175
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S41-0.1",
+     "dauer": 0.7,
+     "nach": [
+      0,
+      0,
+      -2.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S41~wind",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0.2,
+      -2.6
+     ],
+     "radius": 8,
+     "staerke": 0.5
+    },
+    {
+     "typ": "wind",
+     "von": "S41",
+     "dauer": 1.09,
+     "anzahl": 70,
+     "staerke": 1.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.6,
+       9.0
+      ],
+      "blick": [
+       0,
+       4.0,
+       -1
+      ],
+      "fov": 56,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ernst",
+   "von": "S42-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "groesse": 1.0,
+     "laune": "boese",
+     "arme": "haengen",
+     "augen": "#ff6a4a"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HA HA: 0",
+     "von": "S42~laughing-0.2",
+     "bis": 73.51,
+     "bild_y": 0.1,
+     "breite": 0.46,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       6.4,
+       5.2
+      ],
+      "blick": [
+       0,
+       7.9,
+       -2
+      ],
+      "pos_ende": [
+       0.2,
+       7.0,
+       3.0
+      ],
+      "blick_ende": [
+       0,
+       8.0,
+       -2
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "maul",
+   "von": "S43-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.3,
+      0,
+      3.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 178
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      -3.2,
+      -1.6
+     ],
+     "groesse": 1.35,
+     "laune": "boese",
+     "arme": "greifen",
+     "augen": "#ff6a4a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "abschirmen",
+     "von": "S43~mouth-0.1",
+     "dauer": 1.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "wr",
+     "von": "S43~opened-0.1",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S43~as-0.1",
+     "dauer": 1.5,
+     "nach": [
+      0,
+      -4.4,
+      -0.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "wind",
+     "von": "S43-0.1",
+     "dauer": 2.6,
+     "anzahl": 100,
+     "staerke": 2.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOUTH: 1 HOUSE",
+     "von": "S43~house-0.2",
+     "bis": 76.61,
+     "bild_y": 0.1,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.8,
+       9.0
+      ],
+      "blick": [
+       0,
+       4.0,
+       -1
+      ],
+      "pos_ende": [
+       0.3,
+       0.9,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       5.4,
+       -1.6
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "letzter",
+   "von": "S44-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0.0,
+      0.45,
+      3.3
+     ],
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "offene_haende",
+     "von": "S44-0.05",
+     "dauer": 1.6,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S44-0.1",
+     "dauer": 1.76,
+     "anzahl": 50
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S44~letter-0.3",
+     "dauer": 0.6,
+     "nach": [
+      0,
+      0.6,
+      3.35
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "leuchten",
+     "von": "S44~letter",
+     "dauer": 1.0,
+     "an": "br",
+     "farbe": "#ffb04a",
+     "staerke": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.35,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       2.9
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "anbruder",
+   "von": "S45-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      1.4,
+      2.4
+     ],
+     "groesse": 3.4,
+     "text": "TO MY BROTHER"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "br",
+     "von": "S45-0.05",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S45",
+     "dauer": 1.62,
+     "pos": [
+      0,
+      2.4,
+      2.6
+     ],
+     "anzahl": 50,
+     "radius": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       2.4
+      ],
+      "pos_ende": [
+       0.1,
+       2.7,
+       6.4
+      ],
+      "blick_ende": [
+       0,
+       2.7,
+       2.4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "wackelt",
+   "von": "S46-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.4,
+      0,
+      3.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 175
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -2.8
+     ],
+     "groesse": 1.0,
+     "laune": "schock",
+     "arme": "offen",
+     "tempo": 2.4
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      -0.1,
+      1.7,
+      2.6
+     ],
+     "groesse": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S46~started",
+     "dauer": 0.12,
+     "nach": [
+      0.18,
+      0,
+      -2.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S46~started+0.13",
+     "dauer": 0.12,
+     "nach": [
+      -0.18,
+      0,
+      -2.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S46~started+0.26",
+     "dauer": 0.12,
+     "nach": [
+      0.18,
+      0,
+      -2.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S46~started+0.39",
+     "dauer": 0.12,
+     "nach": [
+      -0.18,
+      0,
+      -2.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S46~started+0.52",
+     "dauer": 0.12,
+     "nach": [
+      0.15,
+      0,
+      -2.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "wr",
+     "von": "S46~started+0.65",
+     "dauer": 0.12,
+     "nach": [
+      0,
+      0,
+      -2.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "wind",
+     "von": "S46",
+     "dauer": 1.6,
+     "anzahl": 40
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S46~shake-0.2",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      5,
+      -1
+     ],
+     "radius": 2.2,
+     "anzahl": 6,
+     "farbe": "#9fd0ff",
+     "kern": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.8,
+       9.2
+      ],
+      "blick": [
+       0,
+       4.0,
+       -1
+      ],
+      "fov": 56,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stimmen",
+   "von": "S47-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -2.8
+     ],
+     "groesse": 1.0,
+     "laune": "schock",
+     "arme": "offen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "wr",
+     "von": "S47~voices-0.2",
+     "dauer": 0.8,
+     "weit": 0.7,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO?",
+     "von": "S47~thousand-0.2",
+     "bis": "S48-0.14",
+     "bild_x": 0.3,
+     "bild_y": 0.12,
+     "breite": 0.34
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOM?",
+     "von": "S47~thousand+0.15",
+     "bis": "S48-0.14",
+     "bild_x": 0.74,
+     "bild_y": 0.2,
+     "breite": 0.28
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IS IT OVER?",
+     "von": "S47~voices-0.1",
+     "bis": "S48-0.14",
+     "bild_x": 0.32,
+     "bild_y": 0.72,
+     "breite": 0.42
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT FOR ME!",
+     "von": "S47~came",
+     "bis": "S48-0.14",
+     "bild_x": 0.68,
+     "bild_y": 0.8,
+     "breite": 0.46
+    },
+    {
+     "typ": "wind",
+     "von": "S47-0.1",
+     "dauer": 2.2,
+     "anzahl": 40
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       5.6,
+       6.6
+      ],
+      "blick": [
+       0,
+       7.2,
+       -2
+      ],
+      "pos_ende": [
+       0.1,
+       6.6,
+       4.4
+      ],
+      "blick_ende": [
+       0,
+       7.7,
+       -2
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "mia",
+   "von": "S48-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -2.8
+     ],
+     "groesse": 1.0,
+     "laune": "traurig",
+     "arme": "haengen",
+     "tempo": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MIA?",
+     "von": "S48~name-0.15",
+     "bis": 86.39,
+     "bild_y": 0.1,
+     "breite": 0.55,
+     "farbe": "#ffd23f"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S48",
+     "dauer": 1.67,
+     "pos": [
+      0,
+      7.4,
+      -0.6
+     ],
+     "anzahl": 30,
+     "radius": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.0,
+       6.8,
+       5.4
+      ],
+      "blick": [
+       0,
+       7.8,
+       -2
+      ],
+      "pos_ende": [
+       0.1,
+       7.2,
+       3.9
+      ],
+      "blick_ende": [
+       0,
+       7.8,
+       -2
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "versteht",
+   "von": "S49-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S49-0.05",
+     "dauer": 0.9,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "mia",
+     "ausdruck": "heulen",
+     "von": "S49~understood-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S49",
+     "dauer": 1.2,
+     "anzahl": 20
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       4.9
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.8
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rueck1",
+   "von": "S50-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "stygisch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "hausbriefkasten",
+     "pos": [
+      -0.9,
+      0,
+      2.8
+     ],
+     "groesse": 0.95,
+     "offen": 1
+    },
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0.4,
+      0,
+      -1.6
+     ],
+     "groesse": 1.0,
+     "laune": "schock",
+     "arme": "greifen",
+     "tempo": 0.3
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0.35,
+      0.4,
+      4.4
+     ],
+     "groesse": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S50~stopped",
+     "dauer": 1.2,
+     "nach": [
+      0.2,
+      1.9,
+      3.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "◄◄ THAT NIGHT",
+     "von": "S50-0.05",
+     "bis": 90.48,
+     "bild_y": 0.1,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       0.9,
+       8.8
+      ],
+      "blick": [
+       0.1,
+       3.2,
+       0
+      ],
+      "pos_ende": [
+       0.4,
+       1.2,
+       7.2
+      ],
+      "blick_ende": [
+       0.1,
+       3.0,
+       1
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrift",
+   "von": "S51-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "abendrot_hell",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      1.3,
+      3.4
+     ],
+     "groesse": 3.2,
+     "text": "LOVE, MIA",
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S51~my-0.1",
+     "dauer": 1.19,
+     "pos": [
+      0,
+      2.8,
+      3.6
+     ],
+     "anzahl": 8
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S51-0.05",
+     "dauer": 1.91,
+     "pos": [
+      0,
+      2.2,
+      3.7
+     ],
+     "anzahl": 50,
+     "radius": 1.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       3.4
+      ],
+      "pos_ende": [
+       0,
+       2.7,
+       6.8
+      ],
+      "blick_ende": [
+       0,
+       2.8,
+       3.4
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "rueck2",
+   "von": "S52-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "bruder": {
+     "pos": [
+      0.2,
+      3.6,
+      -0.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "groesse": 1.0,
+     "laune": "lachen",
+     "arme": "greifen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bruder",
+     "was": "zappeln",
+     "von": "S52-0.08",
+     "dauer": 1.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "◄◄ LAST YEAR",
+     "von": "S52-0.05",
+     "bis": 94.45,
+     "bild_y": 0.1,
+     "breite": 0.6
+    },
+    {
+     "typ": "wind",
+     "von": "S52-0.1",
+     "dauer": 1.8,
+     "anzahl": 40
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       8.4
+      ],
+      "blick": [
+       0,
+       4.2,
+       -1
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "enthuellt",
+   "von": "S53-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.35,
+      0,
+      3.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 175
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "groesse": 1.0,
+     "laune": "schock",
+     "arme": "offen",
+     "wirkung": "kinder"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "offene_haende",
+     "von": "S53~was",
+     "dauer": 1.4,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "wr",
+     "von": "S53~was-0.15",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S53~was",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      -2.6
+     ],
+     "farbe": "#ffd98a",
+     "radius": 8,
+     "staerke": 0.4
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S53~was",
+     "dauer": 1.02,
+     "pos": [
+      0,
+      4,
+      -1
+     ],
+     "anzahl": 90,
+     "radius": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.8,
+       8.6
+      ],
+      "blick": [
+       0,
+       3.8,
+       -1
+      ],
+      "pos_ende": [
+       0.4,
+       1.4,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       4.4,
+       -1.6
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S54-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "groesse": 1.0,
+     "laune": "traurig",
+     "arme": "offen",
+     "kinder": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KIDS IN THE STORM: 47",
+     "von": "S54~all-0.1",
+     "bis": 97.34,
+     "bild_y": 0.1,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.8,
+       5.2,
+       4.6
+      ],
+      "blick": [
+       0,
+       5.0,
+       -2.4
+      ],
+      "pos_ende": [
+       -0.6,
+       5.0,
+       4.4
+      ],
+      "blick_ende": [
+       0,
+       5.1,
+       -2.4
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennen",
+   "von": "S55-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "bruder": {
+     "pos": [
+      -1.7,
+      4.3,
+      0.9
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "groesse": 1.0,
+     "laune": "traurig",
+     "arme": "haengen",
+     "kinder": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bruder",
+     "was": "rennen_zu",
+     "von": "S55-0.1",
+     "dauer": 2.9,
+     "ziel": [
+      1.5,
+      4.3,
+      0.9
+     ],
+     "tempo": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL RUNNING…",
+     "von": "S55~running-0.2",
+     "bis": 100.3,
+     "bild_y": 0.1,
+     "breite": 0.68
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.0,
+       4.6,
+       6.4
+      ],
+      "blick": [
+       -0.6,
+       5.1,
+       0.2
+      ],
+      "pos_ende": [
+       0.7,
+       4.8,
+       5.8
+      ],
+      "blick_ende": [
+       0.5,
+       5.1,
+       0.2
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S56-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zl",
+     "typ": "ziellinie",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "breite": 3.4
+    },
+    {
+     "id": "s2_0_0",
+     "typ": "schuhpaar",
+     "pos": [
+      -2.0,
+      0,
+      2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff6fa5",
+     "offen": 1
+    },
+    {
+     "id": "s2_1_0",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.2,
+      0,
+      2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#7ad151",
+     "offen": 0.0
+    },
+    {
+     "id": "s2_2_0",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.3999999999999999,
+      0,
+      2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffffff",
+     "offen": 0.0
+    },
+    {
+     "id": "s2_3_0",
+     "typ": "schuhpaar",
+     "pos": [
+      0.40000000000000036,
+      0,
+      2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#3ec1d3",
+     "offen": 1
+    },
+    {
+     "id": "s2_4_0",
+     "typ": "schuhpaar",
+     "pos": [
+      1.2000000000000002,
+      0,
+      2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff8a1f",
+     "offen": 0.0
+    },
+    {
+     "id": "s2_5_0",
+     "typ": "schuhpaar",
+     "pos": [
+      2.0,
+      0,
+      2.6
+     ],
+     "groesse": 1.5,
+     "farbe": "#e2574c",
+     "offen": 0.0
+    },
+    {
+     "id": "s2_0_1",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.65,
+      0,
+      0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#3ec1d3",
+     "offen": 0.0
+    },
+    {
+     "id": "s2_1_1",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.85,
+      0,
+      0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff8a1f",
+     "offen": 0.0
+    },
+    {
+     "id": "s2_2_1",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.04999999999999993,
+      0,
+      0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#e2574c",
+     "offen": 1
+    },
+    {
+     "id": "s2_3_1",
+     "typ": "schuhpaar",
+     "pos": [
+      0.7500000000000003,
+      0,
+      0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffd23f",
+     "offen": 0.0
+    },
+    {
+     "id": "s2_4_1",
+     "typ": "schuhpaar",
+     "pos": [
+      1.5500000000000003,
+      0,
+      0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#9b5de5",
+     "offen": 0.0
+    },
+    {
+     "id": "s2_5_1",
+     "typ": "schuhpaar",
+     "pos": [
+      2.35,
+      0,
+      0.2
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff6fa5",
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PEOPLE WAITING: 0",
+     "von": "S56~nobody-0.1",
+     "bis": 102.85,
+     "bild_y": 0.1,
+     "breite": 0.82
+    },
+    {
+     "typ": "wind",
+     "von": "S56-0.1",
+     "dauer": 2.2,
+     "anzahl": 24
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.2,
+       0.7,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       1
+      ],
+      "pos_ende": [
+       0.8,
+       1.0,
+       6.6
+      ],
+      "blick_ende": [
+       0,
+       1.7,
+       1
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "setzt",
+   "von": "S57-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zl",
+     "typ": "ziellinie",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "breite": 3.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "drehen",
+     "von": "S57-0.08",
+     "dauer": 0.7,
+     "um": 170
+    },
+    {
+     "wer": "mia",
+     "was": "hinsetzen",
+     "von": "S57~kids",
+     "dauer": 0.9,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S57~best",
+     "dauer": 0.6,
+     "an": "mia",
+     "anzahl": 8,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wartet",
+   "von": "S58-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.2,
+      0,
+      3.0
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 178,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "groesse": 1.0,
+     "laune": "traurig",
+     "arme": "haengen",
+     "kinder": 1,
+     "tempo": 0.45
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "winken",
+     "von": "S58~waited-0.1",
+     "dauer": 1.6,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "LOADING BROTHER…",
+     "von": "S58~waited-0.05",
+     "bis": 106.12,
+     "start": 0,
+     "ende": 99,
+     "zaehlzeit": 1.2,
+     "bild_y": 0.1,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.0,
+       10.2
+      ],
+      "blick": [
+       0,
+       3.4,
+       -1
+      ],
+      "pos_ende": [
+       0.4,
+       0.9,
+       8.8
+      ],
+      "blick_ende": [
+       0,
+       3.8,
+       -1
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S59-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.55,
+      0,
+      2.4
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 90
+    },
+    "bruder": {
+     "pos": [
+      1.9,
+      0,
+      2.3
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": -90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      1.4,
+      0,
+      -3.6
+     ],
+     "groesse": 1.0,
+     "laune": "traurig",
+     "arme": "haengen",
+     "kinder": 1,
+     "tempo": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zeigen",
+     "von": "S59-0.08",
+     "dauer": 1.9,
+     "ziel": [
+      0.6,
+      1.1,
+      2.4
+     ],
+     "ausdruck": "erleichtert"
+    },
+    {
+     "wer": "bruder",
+     "was": "gehen_zu",
+     "von": "S59~held-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      0.55,
+      0,
+      2.3
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S59~hand-0.2",
+     "dauer": 0.88,
+     "pos": [
+      0,
+      1.1,
+      2.5
+     ],
+     "anzahl": 50,
+     "radius": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.2,
+       8.4
+      ],
+      "blick": [
+       0.1,
+       1.4,
+       2.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ziel",
+   "von": "S60-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.5,
+      0,
+      -0.4
+     ],
+     "ausdruck": "happy",
+     "richtung": 0
+    },
+    "bruder": {
+     "pos": [
+      0.45,
+      0,
+      -0.4
+     ],
+     "ausdruck": "happy",
+     "richtung": 0
+    },
+    "renner": {
+     "pos": [
+      -1.15,
+      0,
+      -1.5
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "champion": {
+     "pos": [
+      1.15,
+      0,
+      -1.5
+     ],
+     "ausdruck": "happy",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zl",
+     "typ": "ziellinie",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "breite": 3.6
+    },
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -5.5
+     ],
+     "groesse": 1.0,
+     "laune": "schock",
+     "arme": "hoch",
+     "kinder": 1
+    },
+    {
+     "id": "sn",
+     "typ": "rennschnecke",
+     "pos": [
+      -1.1,
+      0,
+      3.4
+     ],
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "gehen_zu",
+     "von": "S60-0.08",
+     "dauer": 2.2,
+     "ziel": [
+      -0.45,
+      0,
+      2.7
+     ],
+     "tempo": 1.5
+    },
+    {
+     "wer": "bruder",
+     "was": "gehen_zu",
+     "von": "S60-0.08",
+     "dauer": 2.2,
+     "ziel": [
+      0.45,
+      0,
+      2.7
+     ],
+     "tempo": 1.5
+    },
+    {
+     "wer": "renner",
+     "was": "gehen_zu",
+     "von": "S60",
+     "dauer": 2.1,
+     "ziel": [
+      -1.05,
+      0,
+      1.0
+     ],
+     "tempo": 1.3
+    },
+    {
+     "wer": "champion",
+     "was": "gehen_zu",
+     "von": "S60",
+     "dauer": 2.1,
+     "ziel": [
+      1.05,
+      0,
+      1.0
+     ],
+     "tempo": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sn",
+     "von": "S60-0.1",
+     "dauer": 2.4,
+     "nach": [
+      -0.1,
+      0,
+      4.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "konfetti",
+     "von": "S60~line-0.1",
+     "dauer": 1.18,
+     "pos": [
+      0,
+      4.0,
+      2
+     ],
+     "anzahl": 160
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1ST PLACE: EVERYBODY",
+     "von": "S60~line-0.1",
+     "bis": 110.12,
+     "bild_y": 0.1,
+     "breite": 0.88,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.9,
+       10.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "pos_ende": [
+       0.2,
+       1.1,
+       8.6
+      ],
+      "blick_ende": [
+       0,
+       2.1,
+       1.4
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "zerfaellt",
+   "von": "S61-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.4,
+      0,
+      3.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 178
+    },
+    "bruder": {
+     "pos": [
+      0.45,
+      0,
+      3.6
+     ],
+     "ausdruck": "happy",
+     "richtung": 182
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wr",
+     "typ": "windriese",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "groesse": 1.0,
+     "laune": "schock",
+     "arme": "offen",
+     "kinder": 1,
+     "wirkung": "zerfall"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bruder",
+     "was": "jubeln",
+     "von": "S61~fell-0.1",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "wr",
+     "von": "S61~fell-0.25",
+     "dauer": 1.41,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S61~fell",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      -3
+     ],
+     "farbe": "#ffffff",
+     "radius": 9,
+     "staerke": 0.45
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S61~fell",
+     "dauer": 1.16,
+     "pos": [
+      0,
+      4,
+      -2
+     ],
+     "anzahl": 120,
+     "radius": 4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.9,
+       9.4
+      ],
+      "blick": [
+       0,
+       3.9,
+       -1.5
+      ],
+      "fov": 56,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "landen",
+   "von": "S62-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "kind1": {
+     "pos": [
+      -1.05,
+      6,
+      1.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "renner": {
+     "pos": [
+      -0.35,
+      7,
+      2.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "champion": {
+     "pos": [
+      0.35,
+      6.5,
+      1.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "kind2": {
+     "pos": [
+      1.05,
+      7.5,
+      2.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "p1",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.05,
+      0,
+      1.8
+     ],
+     "groesse": 1.5,
+     "farbe": "#7ad151",
+     "bis": "S62~stepped+0.1"
+    },
+    {
+     "id": "p2",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.35,
+      0,
+      2.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#3ec1d3",
+     "bis": "S62~stepped+0.4"
+    },
+    {
+     "id": "p3",
+     "typ": "schuhpaar",
+     "pos": [
+      0.35,
+      0,
+      1.8
+     ],
+     "groesse": 1.5,
+     "farbe": "#ffd23f",
+     "bis": "S62~stepped+0.25"
+    },
+    {
+     "id": "p4",
+     "typ": "schuhpaar",
+     "pos": [
+      1.05,
+      0,
+      2.4
+     ],
+     "groesse": 1.5,
+     "farbe": "#ff9a3a",
+     "bis": "S62~stepped+0.55"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kind1",
+     "was": "landen",
+     "von": "S62~stepped-0.4",
+     "dauer": 0.5,
+     "ziel": [
+      -1.05,
+      0,
+      1.8
+     ],
+     "hoehe": 0
+    },
+    {
+     "wer": "champion",
+     "was": "landen",
+     "von": "S62~stepped-0.25",
+     "dauer": 0.5,
+     "ziel": [
+      0.35,
+      0,
+      1.8
+     ],
+     "hoehe": 0
+    },
+    {
+     "wer": "renner",
+     "was": "landen",
+     "von": "S62~stepped-0.1",
+     "dauer": 0.5,
+     "ziel": [
+      -0.35,
+      0,
+      2.4
+     ],
+     "hoehe": 0
+    },
+    {
+     "wer": "kind2",
+     "was": "landen",
+     "von": "S62~stepped+0.05",
+     "dauer": 0.5,
+     "ziel": [
+      1.05,
+      0,
+      2.4
+     ],
+     "hoehe": 0
+    },
+    {
+     "wer": "kind1",
+     "was": "jubeln",
+     "von": "S62~into",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "renner",
+     "was": "hopsen",
+     "von": "S62~into+0.1",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "champion",
+     "was": "jubeln",
+     "von": "S62~into+0.2",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "SHOES LEFT",
+     "von": "S62~back-0.1",
+     "bis": 114.69,
+     "start": 47,
+     "ende": 0,
+     "vorzeichen": false,
+     "zaehlzeit": 0.9,
+     "bild_y": 0.1,
+     "breite": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.8,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.6,
+       2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S63-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.5,
+      0,
+      2.4
+     ],
+     "ausdruck": "heulen",
+     "richtung": 60
+    },
+    "bruder": {
+     "pos": [
+      0.5,
+      0,
+      2.3
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": -60
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umarmen",
+     "von": "S63~looked-0.15",
+     "dauer": 1.4,
+     "ziel": "bruder",
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S63~looked",
+     "dauer": 0.96,
+     "pos": [
+      0,
+      1.9,
+      2.6
+     ],
+     "anzahl": 8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "langsam2",
+   "von": "S64-0.12",
+   "ort": {
+    "name": "strand"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.5,
+      0,
+      2.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 20
+    },
+    "bruder": {
+     "pos": [
+      0.5,
+      0,
+      2.3
+     ],
+     "ausdruck": "fies",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sn",
+     "typ": "rennschnecke",
+     "pos": [
+      -1.2,
+      0,
+      3.3
+     ],
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bruder",
+     "was": "lachen",
+     "von": "S64~slow-0.6",
+     "dauer": 1.5,
+     "ausdruck": "lachen"
+    },
+    {
+     "wer": "mia",
+     "was": "arme_verschraenken",
+     "von": "S64~slow-0.2",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sn",
+     "von": "S64-0.1",
+     "dauer": 2.08,
+     "nach": [
+      0.6,
+      0,
+      3.3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EMOTIONAL DAMAGE",
+     "von": "S64~slow-0.1",
+     "bis": 118.39,
+     "bild_y": 0.1,
+     "breite": 0.8,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.05,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.5
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "abend",
+   "von": "S65-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.6,
+      0,
+      4.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "hausbriefkasten",
+     "pos": [
+      0.5,
+      0,
+      3.0
+     ],
+     "groesse": 0.95,
+     "offen": 0,
+     "nass": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "gehen_zu",
+     "von": "S65-0.05",
+     "dauer": 1.5,
+     "ziel": [
+      -0.4,
+      0,
+      3.5
+     ],
+     "tempo": 1.1
+    },
+    {
+     "wer": "mia",
+     "was": "spaehen",
+     "von": "S65~mailbox-0.4",
+     "dauer": 0.9,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bk",
+     "von": "S65~letter-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "+1 LETTER",
+     "von": "S65~letter-0.1",
+     "bis": 121.38,
+     "bild_y": 0.1,
+     "breite": 0.52
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "pos_ende": [
+       0.4,
+       1.4,
+       6.8
+      ],
+      "blick_ende": [
+       0.05,
+       1.25,
+       3.2
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "nass",
+   "von": "S66-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "hausbriefkasten",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "groesse": 1.0,
+     "offen": 1,
+     "nass": 1
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      1.12,
+      3.5
+     ],
+     "groesse": 0.8,
+     "farbe": "#1f5f9a"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S66-0.05",
+     "dauer": 1.0,
+     "nach": [
+      0,
+      1.25,
+      4.1
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "platsch",
+     "von": "S66~dripping",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0.1,
+      3.9
+     ],
+     "anzahl": 50,
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.1,
+       3.4
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nice",
+   "von": "S67-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      1.3,
+      3.4
+     ],
+     "groesse": 3.2,
+     "text": "NICE RACE.",
+     "farbe": "#1f5f9a",
+     "kante": "#8fd4f4"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "br",
+     "von": "S67-0.08",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "platsch",
+     "von": "S67~race",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      1.0,
+      3.8
+     ],
+     "anzahl": 40,
+     "staerke": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       2.4,
+       3.4
+      ],
+      "pos_ende": [
+       0.1,
+       2.7,
+       6.6
+      ],
+      "blick_ende": [
+       0,
+       2.7,
+       3.4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreht",
+   "von": "S68-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S68~turn-0.25",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S68~turn-0.2",
+     "dauer": 0.87,
+     "pos": [
+      -0.7,
+      0.05,
+      4.0
+     ],
+     "anzahl": 70,
+     "staerke": 1.0
+    },
+    {
+     "typ": "platsch",
+     "von": "S68~turn+0.1",
+     "dauer": 0.57,
+     "pos": [
+      0.8,
+      0.05,
+      3.6
+     ],
+     "anzahl": 70,
+     "staerke": 1.0
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY TURN.",
+     "von": "S68~turn-0.1",
+     "bis": 126.16,
+     "bild_y": 0.1,
+     "breite": 0.52,
+     "farbe": "#7fd0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.35,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S69-0.12",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.3,
+      0,
+      5.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 178
+    }
+   },
+   "requisiten": [
+    {
+     "id": "me",
+     "typ": "meerriese",
+     "pos": [
+      0,
+      1.5,
+      -20
+     ],
+     "groesse": 2.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zurueckrutschen",
+     "von": "S69~sea+0.6",
+     "dauer": 0.9,
+     "ziel": [
+      0.35,
+      0,
+      6.0
+     ],
+     "arme": "block"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "me",
+     "von": "S69-0.1",
+     "dauer": 1.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "platsch",
+     "von": "S69+0.1",
+     "dauer": 1.6,
+     "pos": [
+      -4,
+      9,
+      -14
+     ],
+     "anzahl": 260,
+     "staerke": 4
+    },
+    {
+     "typ": "platsch",
+     "von": "S69+0.4",
+     "dauer": 1.6,
+     "pos": [
+      4,
+      9,
+      -14
+     ],
+     "anzahl": 260,
+     "staerke": 4
+    },
+    {
+     "typ": "regen",
+     "von": "S69",
+     "dauer": 4.5,
+     "anzahl": 700,
+     "staerke": 1.3
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROUND 2?",
+     "von": "S69.ende+1.2",
+     "bis": "S69.ende+3.2",
+     "bild_y": 0.1,
+     "breite": 0.5,
+     "farbe": "#7fd0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.2,
+       9.4
+      ],
+      "blick": [
+       0.1,
+       2.4,
+       2
+      ],
+      "pos_ende": [
+       0.5,
+       0.7,
+       12.5
+      ],
+      "blick_ende": [
+       0,
+       7.6,
+       -6
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

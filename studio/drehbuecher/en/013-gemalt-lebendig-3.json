@@ -1,0 +1,2251 @@
+{
+  "format": "rryum-drehbuch/1",
+  "titel": "In This Town, Everything You Draw Comes Alive (Part 3)",
+  "geschichte": "en/013-gemalt-lebendig-3",
+  "zufall": 1303,
+  "notizen": "Englische Fassung von 013 Teil 3 von 3 (Idee 72 in studio/ideen.md, Bild-Bedarf je Satz im Feld \"bilder\" der Geschichte, Wendung und Hinweise im Feld \"wendung\"; Vorbild für Stil, Kamera und Tempo: Teil 1). Genau 30,0 s = 900 Bilder: render.cjs und make_video.py mit --nachlauf 0.664 (= 30 − 29,336 s Sprache), keine Schlusskarte, kein Abblenden (darum kein \"ende\"). Bild 1 = letztes sichtbares Bild von Teil 2 (27,45 s, vor der Schlusskarte): gleiche Kamera (Position nach „ranfahren“ dort), Finn kniet (knien mit \"runter\": 0), fremder Zähler 00:09 an derselben Stelle (\"im_bild\": false, \"einblenden\": false). Zähler in echten Sekunden 00:09 … 00:04, dann 00:03/00:02/00:01 genau auf „Three… two… one!“ (eigene Szenen je Schnitt, damit sich keine zwei Zähler überblenden), 00:00 und Würfel-Zerfall in der Sprechpause vor S04. Wendung bei S09 (19,5 s): Rückblick S08 = die krakeligen Hunde aus Teil 2 S06, jetzt leuchten rotes Halsband und Goldmarke (marke_leuchten); S09 Seite für Seite immer bessere Buddys im Skizzenbuch, dann Finn mit dem echten Buddy Wange an Wange (Glühbirne). S04-Einschub und S10 = dieselbe Einstellung wie Teil 1 (Riesenhuhn jagt den Jungen), in S10 plus Buddy, der durch das offene Gartentor kommt und das Huhn verjagt (Hinweis aus Teil 1). Lichter: Gegenwart daemmerung (Laterne am Schilf mit echtem Licht), Rückblicke erinnerung (weissblitz/weissblende). Schluss: eine Einstellung 26,44–30,0 s – die letzte kleine Zeichnung zerplatzt, die Kamera fährt zurück, bunte Würfelchen steigen wie Glühwürmchen, über Buddy kein Zähler. Gesichter über dem Untertitel-Band (54–63 %). Wort-Anker nach den gemessenen Wortzeiten (\"woerter\" in zeiten.json, python3 studio/wortzeiten.py) – nach einer neuen Stimme wieder messen und prüfen. Gebaut mit …/filme/013/teil3/werkzeug/baue_drehbuch.py.",
+  "figuren": {
+    "finn": {
+      "name": "Finn",
+      "alter": "kind",
+      "haut": "hell",
+      "haare": "stufenschnitt",
+      "haarfarbe": "#8a5a33",
+      "oberteil": "#1e88ff",
+      "motiv": "blitz_klein",
+      "motivfarbe": "weiss",
+      "hose": "#1d1d22",
+      "schuhe": "weiss",
+      "extras": [
+        "kapuzenpulli"
+      ]
+    },
+    "buddy": {
+      "name": "Buddy",
+      "koerper": "welpe",
+      "fell": "#c98a3a",
+      "ohren": "#5a3920",
+      "halsbandfarbe": "rot"
+    },
+    "fremd": {
+      "name": "Kid's perfect Buddy",
+      "koerper": "welpe",
+      "fell": "#c98a3a",
+      "ohren": "#5a3920",
+      "halsbandfarbe": "rot",
+      "gezeichnet": 0.6
+    },
+    "junge": {
+      "name": "No-talent kid",
+      "alter": "kind",
+      "haut": "dunkel",
+      "haare": "locken",
+      "haarfarbe": "#2b1d14",
+      "oberteil": "#46a83a",
+      "motiv": "streifen",
+      "motivfarbe": "#f7cf2d",
+      "hose": "dunkelblau",
+      "schuhe": "rot",
+      "extras": [
+        "brille"
+      ]
+    },
+    "huhn": {
+      "name": "Giant chicken",
+      "koerper": "riesenhuhn",
+      "groesse": 1.35
+    },
+    "k1": {
+      "name": "Scribble dog 1",
+      "koerper": "kritzelhund",
+      "stufe": 0.05,
+      "variante": 0
+    },
+    "k2": {
+      "name": "Scribble dog 2",
+      "koerper": "kritzelhund",
+      "stufe": 0.3,
+      "variante": 3
+    },
+    "k3": {
+      "name": "Scribble dog 3",
+      "koerper": "kritzelhund",
+      "stufe": 0.2,
+      "variante": 5
+    },
+    "k4": {
+      "name": "Last little scribble",
+      "koerper": "kritzelhund",
+      "stufe": 0.35,
+      "variante": 7,
+      "groesse": 0.6
+    }
+  },
+  "szenen": [
+    {
+      "id": "anschluss",
+      "ort": "park",
+      "licht": "riesendaemmerung",
+      "figuren": {
+        "finn": {
+          "pos": [
+            0.6,
+            0,
+            2.6
+          ],
+          "richtung": -110.6,
+          "ausdruck": "schock"
+        },
+        "fremd": {
+          "pos": [
+            0.02,
+            0,
+            2.38
+          ],
+          "richtung": 69.4,
+          "ausdruck": "freude"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "laterne",
+          "typ": "parklaterne",
+          "pos": [
+            1.9,
+            0,
+            3.75
+          ],
+          "richtung": 160,
+          "plakat": true,
+          "licht": 6
+        },
+        {
+          "id": "lampe",
+          "typ": "parklaterne",
+          "pos": [
+            -7.0,
+            0,
+            -0.45
+          ],
+          "richtung": 60,
+          "licht": 4
+        },
+        {
+          "id": "stummel",
+          "typ": "rotstift",
+          "an": "finn.hand_rechts",
+          "laenge": 0.18,
+          "dicke": 0.035,
+          "haltung": "faust"
+        },
+        {
+          "id": "reeds",
+          "typ": "schilf",
+          "pos": [
+            -5.55,
+            0,
+            0.45
+          ],
+          "breite": 2.0,
+          "tiefe": 0.55,
+          "hoehe": 1.25,
+          "dichte": 80,
+          "luecke": 0.75
+        }
+      ],
+      "texte": [
+        {
+          "flaeche": "schild",
+          "text": "DUCK POND"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "countdown",
+          "objekt": "fremd",
+          "von": 0,
+          "bis": "S01~drawing-0.08",
+          "start": 9,
+          "ende": 9,
+          "blinken": false,
+          "einblenden": false,
+          "hoehe": 0.32,
+          "im_bild": false,
+          "notiz": "Anschluss: Teil 2 endet bei 00:09 (wie dort über dem Hund, nicht ins Bild geschoben)"
+        },
+        {
+          "typ": "countdown",
+          "objekt": "fremd",
+          "von": "S01~drawing-0.08",
+          "bis": "S03-0.05",
+          "start": 8,
+          "ende": 4,
+          "takt": 1.0,
+          "blinken": false,
+          "einblenden": false,
+          "min_bild": 0.26,
+          "notiz": "echte Sekunden: 00:08 … 00:04"
+        },
+        {
+          "typ": "funkeln",
+          "pos": [
+            -5.55,
+            1.15,
+            0.05
+          ],
+          "von": 0,
+          "bis": "S03-0.05",
+          "anzahl": 40,
+          "staerke": 1.6,
+          "farbe": "#ffd76a",
+          "notiz": "hinter dem Schilf zeichnet jemand"
+        },
+        {
+          "typ": "zeichnung_lebt",
+          "pos": [
+            -5.55,
+            0.95,
+            0.0
+          ],
+          "von": "S01~drawing-0.1",
+          "staerke": 2.2,
+          "strom": false,
+          "bis": "S01~drawing+0.8"
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "finn",
+          "was": "knien",
+          "art": "aufrecht",
+          "runter": 0,
+          "von": 0,
+          "bis": "S01~dog+0.07"
+        },
+        {
+          "wer": "fremd",
+          "was": "wedeln",
+          "von": 0,
+          "bis": "S01~dog-0.2"
+        },
+        {
+          "wer": "fremd",
+          "was": "bellen",
+          "von": "S01~dog-0.15",
+          "anzahl": 1,
+          "dauer": 0.35
+        },
+        {
+          "wer": "fremd",
+          "was": "aermel_zerren",
+          "ziel": "finn",
+          "hand": "links",
+          "nach": [
+            -5.0,
+            0,
+            1.75
+          ],
+          "von": "S01~dog+0.07",
+          "bis": "S03-0.05",
+          "anlauf": 0.3,
+          "ausdruck": "entschlossen"
+        },
+        {
+          "wer": "finn",
+          "was": "mitgezogen_zu",
+          "ziel": [
+            -5.0,
+            0,
+            1.75
+          ],
+          "hand": "links",
+          "von": "S01~dog+0.07",
+          "bis": "S03-0.05"
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "wow",
+          "von": "S01~dog+0.1"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -0.248,
+              0.716,
+              0.719
+            ],
+            "blick": [
+              0.27,
+              0.82,
+              2.48
+            ],
+            "fov": 50,
+            "pos_ende": [
+              -0.233,
+              0.719,
+              0.772
+            ],
+            "easing": "raus",
+            "bewegung": "statisch"
+          },
+          "notiz": "Anschluss an das letzte Bild von Teil 2: Finns geschocktes Gesicht, daneben der fremde Zähler 00:09"
+        },
+        {
+          "von": "S01~drawing-0.08",
+          "kamera": {
+            "pos": [
+              -1.3,
+              1.1,
+              3.3
+            ],
+            "blick": [
+              -5.55,
+              0.8,
+              0.45
+            ],
+            "fov": 30,
+            "bewegung": "statisch"
+          },
+          "notiz": "„drawing“ – Finns Blick: hinter dem Schilf am Teich sprühen goldene Funken – dort zeichnet jemand"
+        },
+        {
+          "von": "S01~dog-0.1",
+          "kamera": {
+            "pos": [
+              0.35,
+              1.35,
+              4.8
+            ],
+            "blick": [
+              0.1,
+              0.35,
+              2.45
+            ],
+            "fov": 44,
+            "blick_ende": [
+              -0.95,
+              0.35,
+              2.45
+            ],
+            "easing": "rein",
+            "bewegung": "statisch"
+          },
+          "notiz": "„my lost dog!“ – der gezeichnete Buddy bellt, Finn steht auf, der Hund schnappt nach seinem Ärmel und zieht los"
+        },
+        {
+          "von": "S02-0.08",
+          "kamera": {
+            "pos": [
+              1.2,
+              1.5,
+              4.5
+            ],
+            "blick": [
+              -1.5,
+              0.45,
+              2.6
+            ],
+            "fov": 46,
+            "pos_ende": [
+              -0.9,
+              1.5,
+              4.15
+            ],
+            "blick_ende": [
+              -3.6,
+              0.45,
+              2.25
+            ],
+            "easing": "linear",
+            "bewegung": "statisch"
+          },
+          "notiz": "„And his drawing tugged me“ – hinter Finn mitfahrend: der Hund läuft rückwärts voran und zerrt ihn am Ärmel den Kiesweg entlang"
+        },
+        {
+          "von": "S02~toward-0.1",
+          "kamera": {
+            "pos": [
+              -7.0,
+              1.4,
+              3.9
+            ],
+            "blick": [
+              -4.2,
+              0.6,
+              1.95
+            ],
+            "fov": 46,
+            "blick_ende": [
+              -4.8,
+              0.65,
+              1.85
+            ],
+            "bewegung": "statisch"
+          },
+          "notiz": "„toward the duck pond“ – am Schild DUCK POND vorbei aufs Schilf zu, 00:05 → 00:04"
+        }
+      ]
+    },
+    {
+      "id": "drei",
+      "von": "S03-0.05",
+      "ort": "park",
+      "licht": "riesendaemmerung",
+      "figuren": {
+        "finn": {
+          "pos": [
+            -5.0,
+            0,
+            1.75
+          ],
+          "richtung": -101.0,
+          "ausdruck": "angst"
+        },
+        "fremd": {
+          "pos": [
+            -5.5,
+            0,
+            1.98
+          ],
+          "richtung": 79,
+          "ausdruck": "entschlossen"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "reeds",
+          "typ": "schilf",
+          "pos": [
+            -5.55,
+            0,
+            0.45
+          ],
+          "breite": 2.0,
+          "tiefe": 0.55,
+          "hoehe": 1.25,
+          "dichte": 80,
+          "luecke": 0.75
+        },
+        {
+          "id": "lampe",
+          "typ": "parklaterne",
+          "pos": [
+            -7.0,
+            0,
+            -0.45
+          ],
+          "richtung": 60,
+          "licht": 4
+        }
+      ],
+      "texte": [
+        {
+          "flaeche": "schild",
+          "text": "DUCK POND"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "countdown",
+          "objekt": "fremd",
+          "von": "S03-0.05",
+          "bis": "S03~one-0.12",
+          "start": 3,
+          "ende": 2,
+          "takt": 0.63,
+          "blinken": false,
+          "min_bild": 0.3
+        },
+        {
+          "typ": "funkeln",
+          "pos": [
+            -5.55,
+            1.15,
+            0.05
+          ],
+          "von": "S03-0.05",
+          "bis": "S03~one-0.12",
+          "anzahl": 30,
+          "staerke": 1.3,
+          "farbe": "#ffd76a"
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "fremd",
+          "was": "aermel_zerren",
+          "ziel": "finn",
+          "hand": "links",
+          "von": "S03-0.05",
+          "bis": "S03~one-0.12",
+          "anlauf": 0,
+          "staerke": 1.4
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -5.4,
+              1.0,
+              3.75
+            ],
+            "blick": [
+              -5.35,
+              0.8,
+              1.9
+            ],
+            "fov": 50,
+            "bewegung": "statisch"
+          },
+          "notiz": "„Three… two…“ – nah auf den Hund, der vor dem Schilf zerrt: der Zähler 00:03 → 00:02 genau auf den Wörtern"
+        }
+      ]
+    },
+    {
+      "id": "eins",
+      "von": "S03~one-0.12",
+      "ort": "park",
+      "licht": "riesendaemmerung",
+      "figuren": {
+        "finn": {
+          "pos": [
+            -5.0,
+            0,
+            1.75
+          ],
+          "richtung": -101.0,
+          "ausdruck": "angst"
+        },
+        "fremd": {
+          "pos": [
+            -5.5,
+            0,
+            1.98
+          ],
+          "richtung": 79,
+          "ausdruck": "entschlossen"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "reeds",
+          "typ": "schilf",
+          "pos": [
+            -5.55,
+            0,
+            0.45
+          ],
+          "breite": 2.0,
+          "tiefe": 0.55,
+          "hoehe": 1.25,
+          "dichte": 80,
+          "luecke": 0.75
+        },
+        {
+          "id": "lampe",
+          "typ": "parklaterne",
+          "pos": [
+            -7.0,
+            0,
+            -0.45
+          ],
+          "richtung": 60,
+          "licht": 4
+        }
+      ],
+      "texte": [
+        {
+          "flaeche": "schild",
+          "text": "DUCK POND"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "countdown",
+          "objekt": "fremd",
+          "von": "S03~one-0.12",
+          "bis": "S03.ende+0.24",
+          "start": 1,
+          "ende": 0,
+          "takt": 0.49,
+          "min_bild": 0.26
+        },
+        {
+          "typ": "wuerfel_zerfall",
+          "objekt": "fremd",
+          "von": "S03.ende+0.24"
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "fremd",
+          "was": "aermel_zerren",
+          "ziel": "finn",
+          "hand": "links",
+          "von": "S03~one-0.12",
+          "bis": "S03.ende+0.24",
+          "anlauf": 0,
+          "staerke": 1.4
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "schock",
+          "von": "S03.ende+0.3"
+        },
+        {
+          "wer": "finn",
+          "was": "drehen",
+          "richtung": 180,
+          "von": "S04-0.05",
+          "dauer": 0.35
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -6.55,
+              1.15,
+              3.3
+            ],
+            "blick": [
+              -5.25,
+              0.8,
+              1.8
+            ],
+            "fov": 46,
+            "bewegung": "statisch"
+          },
+          "notiz": "„one!“ – 00:01 → 00:00: der fremde Buddy zerplatzt direkt vor dem Schilf in bunte Würfel"
+        }
+      ]
+    },
+    {
+      "id": "schilf",
+      "von": "S04~reeds-0.1",
+      "ort": "park",
+      "licht": "riesendaemmerung",
+      "figuren": {
+        "finn": {
+          "pos": [
+            -5.55,
+            0,
+            1.25
+          ],
+          "richtung": 180,
+          "ausdruck": "verwirrt"
+        },
+        "junge": {
+          "pos": [
+            -5.75,
+            0,
+            -1.45
+          ],
+          "richtung": 0,
+          "haltung": "sitzen",
+          "ausdruck": "konzentriert"
+        },
+        "buddy": {
+          "pos": [
+            -4.65,
+            0,
+            -1.25
+          ],
+          "richtung": -20,
+          "haltung": "sitzen",
+          "ausdruck": "freude"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "reeds",
+          "typ": "schilf",
+          "pos": [
+            -5.55,
+            0,
+            0.45
+          ],
+          "breite": 2.0,
+          "tiefe": 0.55,
+          "hoehe": 1.25,
+          "dichte": 80,
+          "luecke": 0.75
+        },
+        {
+          "id": "lampe",
+          "typ": "parklaterne",
+          "pos": [
+            -7.0,
+            0,
+            -0.45
+          ],
+          "richtung": 60,
+          "licht": 4
+        },
+        {
+          "id": "knaeuel",
+          "typ": "papierknaeuel",
+          "pos": [
+            -6.0,
+            0,
+            -1.65
+          ],
+          "anzahl": 8,
+          "streuung": 0.75
+        },
+        {
+          "id": "buch_j",
+          "typ": "skizzenbuch",
+          "an": "junge.hand_links",
+          "zeichnung": "buddy_mittel",
+          "neigung": -30
+        },
+        {
+          "id": "stift_j",
+          "typ": "rotstift",
+          "an": "junge.hand_rechts",
+          "haltung": "zeichnen",
+          "farbe": "#e8b923",
+          "laenge": 0.25
+        }
+      ],
+      "texte": [
+        {
+          "flaeche": "schild",
+          "text": "DUCK POND"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "oeffnen",
+          "requisit": "reeds",
+          "von": "S04~reeds",
+          "dauer": 0.6
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "finn",
+          "was": "schieben",
+          "von": "S04~reeds-0.1",
+          "dauer": 0.9
+        },
+        {
+          "wer": "junge",
+          "was": "zeichnen",
+          "eifrig": true,
+          "von": "S04~reeds-0.1",
+          "bis": "S04~sat+0.1"
+        },
+        {
+          "wer": "junge",
+          "ausdruck": "schock",
+          "von": "S04~sat+0.1"
+        },
+        {
+          "wer": "junge",
+          "was": "anschauen",
+          "ziel": "finn",
+          "von": "S04~sat+0.1",
+          "bis": "S04~that-0.05"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -4.75,
+              1.7,
+              2.25
+            ],
+            "blick": [
+              -5.75,
+              0.62,
+              -1.45
+            ],
+            "fov": 40,
+            "bewegung": "ranfahren",
+            "staerke": 0.6
+          },
+          "notiz": "„Behind the reeds sat the kid who drew“ – über Finns Schulter: das Schilf geht auf, dahinter sitzt der Junge aus Teil 1 mit dem Skizzenbuch"
+        }
+      ]
+    },
+    {
+      "id": "huhn_erinnerung",
+      "von": "S04~that-0.05",
+      "ort": {
+        "name": "strasse_vorstadt",
+        "autos": false
+      },
+      "licht": "erinnerung",
+      "figuren": {
+        "junge": {
+          "pos": [
+            2.0,
+            0,
+            6.6
+          ],
+          "richtung": 0,
+          "ausdruck": "panik"
+        },
+        "huhn": {
+          "pos": [
+            2.5,
+            0,
+            4.4
+          ],
+          "richtung": -5,
+          "ausdruck": "wuetend"
+        }
+      },
+      "aktionen": [
+        {
+          "wer": "junge",
+          "was": "rennen_zu",
+          "ziel": [
+            2.1,
+            0,
+            10.6
+          ],
+          "von": "S04~that-0.05",
+          "tempo": 3.4
+        },
+        {
+          "wer": "junge",
+          "was": "panikarme",
+          "von": "S04~that-0.05",
+          "bis": "S05-0.05"
+        },
+        {
+          "wer": "huhn",
+          "was": "rennen_zu",
+          "ziel": [
+            2.4,
+            0,
+            8.6
+          ],
+          "von": "S04~that-0.05",
+          "tempo": 3.3
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              2.2,
+              1.0,
+              15.0
+            ],
+            "blick": [
+              2.4,
+              1.05,
+              7.0
+            ],
+            "fov": 50,
+            "bewegung": "statisch"
+          },
+          "uebergang": {
+            "art": "weissblitz",
+            "dauer": 0.3
+          },
+          "notiz": "„that giant chicken“ – kurze Erinnerung (wie Teil 1): das Riesenhuhn jagt ihn über die Straße"
+        }
+      ]
+    },
+    {
+      "id": "echt",
+      "von": "S05-0.08",
+      "ort": "park",
+      "licht": "riesendaemmerung",
+      "figuren": {
+        "finn": {
+          "pos": [
+            -5.55,
+            0,
+            1.2
+          ],
+          "richtung": 180,
+          "ausdruck": "wow"
+        },
+        "junge": {
+          "pos": [
+            -5.75,
+            0,
+            -1.45
+          ],
+          "richtung": 5,
+          "haltung": "sitzen",
+          "ausdruck": "schuechtern"
+        },
+        "buddy": {
+          "pos": [
+            -4.65,
+            0,
+            -1.25
+          ],
+          "richtung": -15,
+          "haltung": "sitzen",
+          "ausdruck": "hecheln"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "reeds",
+          "typ": "schilf",
+          "pos": [
+            -5.55,
+            0,
+            0.45
+          ],
+          "breite": 2.0,
+          "tiefe": 0.55,
+          "hoehe": 1.25,
+          "dichte": 80,
+          "luecke": 0.75,
+          "offen": 1
+        },
+        {
+          "id": "lampe",
+          "typ": "parklaterne",
+          "pos": [
+            -7.0,
+            0,
+            -0.45
+          ],
+          "richtung": 60,
+          "licht": 4
+        },
+        {
+          "id": "knaeuel",
+          "typ": "papierknaeuel",
+          "pos": [
+            -6.0,
+            0,
+            -1.65
+          ],
+          "anzahl": 8,
+          "streuung": 0.75
+        },
+        {
+          "id": "buch_j",
+          "typ": "skizzenbuch",
+          "an": "junge.hand_links",
+          "zeichnung": "buddy_mittel",
+          "neigung": -30
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "buddy",
+          "was": "wedeln",
+          "von": "S05-0.08",
+          "bis": "S06-0.1",
+          "tempo": 1.4
+        },
+        {
+          "wer": "buddy",
+          "was": "anschauen",
+          "ziel": "kamera",
+          "von": "S05~the-0.3",
+          "bis": "S06-0.1"
+        },
+        {
+          "wer": "junge",
+          "was": "anschauen",
+          "ziel": "buddy",
+          "von": "S05~next",
+          "bis": "S05~the"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -5.2,
+              0.66,
+              0.08
+            ],
+            "blick": [
+              -5.75,
+              0.62,
+              -1.45
+            ],
+            "fov": 50,
+            "blick_ende": [
+              -4.65,
+              0.42,
+              -1.25
+            ],
+            "bewegung": "statisch"
+          },
+          "notiz": "„And next to him –“ – die Kamera schwenkt vom Jungen nach rechts …"
+        },
+        {
+          "von": "S05~the-0.12",
+          "kamera": {
+            "pos": [
+              -4.4,
+              0.2,
+              -0.25
+            ],
+            "blick": [
+              -4.65,
+              0.38,
+              -1.25
+            ],
+            "fov": 48,
+            "bewegung": "statisch"
+          },
+          "notiz": "„the real Buddy!“ – der echte Buddy (kein Bleistift-Strich), und über seinem Kopf: KEIN Zähler, nur Abendhimmel"
+        }
+      ]
+    },
+    {
+      "id": "arme",
+      "von": "S06-0.1",
+      "ort": "park",
+      "licht": "riesendaemmerung",
+      "figuren": {
+        "finn": {
+          "pos": [
+            -5.55,
+            0,
+            0.0
+          ],
+          "richtung": 185.0,
+          "ausdruck": "jubel"
+        },
+        "junge": {
+          "pos": [
+            -5.75,
+            0,
+            -1.45
+          ],
+          "richtung": 6.0,
+          "haltung": "sitzen",
+          "ausdruck": "freude",
+          "blick": "finn"
+        },
+        "buddy": {
+          "pos": [
+            -4.65,
+            0,
+            -1.25
+          ],
+          "richtung": -25,
+          "ausdruck": "hecheln"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "reeds",
+          "typ": "schilf",
+          "pos": [
+            -5.55,
+            0,
+            0.45
+          ],
+          "breite": 2.0,
+          "tiefe": 0.55,
+          "hoehe": 1.25,
+          "dichte": 80,
+          "luecke": 0.75,
+          "offen": 1
+        },
+        {
+          "id": "lampe",
+          "typ": "parklaterne",
+          "pos": [
+            -7.0,
+            0,
+            -0.45
+          ],
+          "richtung": 60,
+          "licht": 2
+        },
+        {
+          "id": "knaeuel",
+          "typ": "papierknaeuel",
+          "pos": [
+            -6.0,
+            0,
+            -1.65
+          ],
+          "anzahl": 8,
+          "streuung": 0.75
+        },
+        {
+          "id": "buch_a",
+          "typ": "skizzenbuch",
+          "an": "junge.hand_links",
+          "zeichnung": "buddy_krakelig",
+          "neigung": -30,
+          "bis": "S07-0.08",
+          "papier": 0.72
+        },
+        {
+          "id": "buch_j",
+          "typ": "skizzenbuch",
+          "an": "junge.haende",
+          "zeichnung": "buddy_krakelig",
+          "neigung": 70,
+          "von": "S07-0.08",
+          "papier": 0.72
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "herzen",
+          "an": "finn.kopf",
+          "von": "S06~into",
+          "bis": "S06.ende-0.3"
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "buddy",
+          "was": "in_die_arme",
+          "ziel": "finn",
+          "seite": "links",
+          "von": "S06~leaped-0.1",
+          "bis": "S08-0.1"
+        },
+        {
+          "wer": "buddy",
+          "was": "abschlecken",
+          "von": "S06~my",
+          "bis": "S07-0.08"
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "traenen_lachen",
+          "von": "S06~into"
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "lachen",
+          "von": "S07-0.08"
+        },
+        {
+          "wer": "junge",
+          "was": "aufstehen",
+          "von": "S07-0.08",
+          "dauer": 0.8
+        },
+        {
+          "wer": "junge",
+          "ausdruck": "schuechtern",
+          "von": "S07"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -5.0,
+              1.05,
+              -2.0
+            ],
+            "blick": [
+              -5.5,
+              0.95,
+              0.0
+            ],
+            "fov": 46,
+            "bewegung": "leicht_ran"
+          },
+          "notiz": "„He leaped into my arms.“ – Buddy springt Finn in die Arme, schleckt ihn ab, Herzchen; Finn lacht mit Freudentränen"
+        },
+        {
+          "von": "S07-0.08",
+          "kamera": {
+            "pos": [
+              -4.92,
+              1.42,
+              0.35
+            ],
+            "blick": [
+              -5.6,
+              0.9,
+              -1.2
+            ],
+            "fov": 40,
+            "bewegung": "leicht_ran"
+          },
+          "notiz": "„Then the kid showed me“ – über Finns Schulter (Buddy im Arm): der Junge steht auf und hält ihm schüchtern sein Skizzenbuch hin"
+        }
+      ]
+    },
+    {
+      "id": "buch_zeigen",
+      "von": "S07~his-0.05",
+      "ort": "park",
+      "licht": "riesendaemmerung",
+      "figuren": {
+        "junge": {
+          "pos": [
+            -5.75,
+            0,
+            -1.45
+          ],
+          "richtung": 4,
+          "ausdruck": "schuechtern",
+          "blick": "kamera"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "lampe",
+          "typ": "parklaterne",
+          "pos": [
+            -7.0,
+            0,
+            -0.45
+          ],
+          "richtung": 60,
+          "licht": 0
+        },
+        {
+          "id": "knaeuel",
+          "typ": "papierknaeuel",
+          "pos": [
+            -6.0,
+            0,
+            -1.65
+          ],
+          "anzahl": 8,
+          "streuung": 0.75
+        },
+        {
+          "id": "buch_j",
+          "typ": "skizzenbuch",
+          "pos": [
+            -5.73,
+            0.65,
+            -1.0
+          ],
+          "richtung": 4,
+          "zeichnung": "buddy_krakelig",
+          "neigung": 80,
+          "papier": 0.68
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "junge",
+          "was": "offene_haende",
+          "von": "S07~his-0.05",
+          "bis": "S08-0.1"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -5.68,
+              0.98,
+              0.42
+            ],
+            "blick": [
+              -5.75,
+              0.79,
+              -1.2
+            ],
+            "fov": 35,
+            "bewegung": "ranfahren",
+            "staerke": 0.35
+          },
+          "notiz": "„his sketchbook“ – Finns Blick: der Junge hält schüchtern sein Buch hoch: ein furchtbar krakeliger Hund – rotes Halsband, runde Goldmarke"
+        }
+      ]
+    },
+    {
+      "id": "rueckblick_zerren",
+      "von": "S08-0.1",
+      "ort": {
+        "name": "strasse_vorstadt",
+        "autos": false
+      },
+      "licht": "erinnerung",
+      "figuren": {
+        "finn": {
+          "pos": [
+            0.0,
+            0,
+            2.6
+          ],
+          "richtung": 0,
+          "ausdruck": "genervt"
+        },
+        "k1": {
+          "pos": [
+            -0.45,
+            0,
+            3.4
+          ],
+          "richtung": 180,
+          "ausdruck": "entschlossen"
+        },
+        "k2": {
+          "pos": [
+            0.5,
+            0,
+            3.4
+          ],
+          "richtung": 180,
+          "ausdruck": "entschlossen"
+        }
+      },
+      "effekte": [],
+      "aktionen": [
+        {
+          "wer": "k1",
+          "was": "aermel_zerren",
+          "ziel": "finn",
+          "hand": "rechts",
+          "von": "S08-0.1",
+          "bis": "S08~terrible+0.12",
+          "anlauf": 0
+        },
+        {
+          "wer": "k2",
+          "was": "aermel_zerren",
+          "ziel": "finn",
+          "hand": "links",
+          "von": "S08-0.1",
+          "bis": "S08~terrible+0.12",
+          "anlauf": 0
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              1.75,
+              1.62,
+              5.0
+            ],
+            "blick": [
+              0.02,
+              0.62,
+              2.95
+            ],
+            "fov": 41,
+            "bewegung": "leicht_ran"
+          },
+          "uebergang": {
+            "art": "weissblende",
+            "dauer": 0.45
+          },
+          "notiz": "Rückblick (Teil 2, gleiche Kamera): die krakeligen Hunde zerren an Finns Ärmeln"
+        }
+      ]
+    },
+    {
+      "id": "rueckblick_marken",
+      "von": "S08~terrible+0.12",
+      "ort": {
+        "name": "strasse_vorstadt",
+        "autos": false
+      },
+      "licht": "erinnerung",
+      "figuren": {
+        "k1": {
+          "pos": [
+            -0.27,
+            0,
+            3.7
+          ],
+          "richtung": 184,
+          "ausdruck": "hecheln",
+          "blick": "kamera"
+        },
+        "k2": {
+          "pos": [
+            0.3,
+            0,
+            3.82
+          ],
+          "richtung": 176,
+          "ausdruck": "hecheln",
+          "blick": "kamera"
+        }
+      },
+      "effekte": [
+        {
+          "typ": "marke_leuchten",
+          "objekt": "k1",
+          "von": "S08~dogs?-0.05",
+          "bis": "S09-0.1",
+          "staerke": 1.0
+        },
+        {
+          "typ": "marke_leuchten",
+          "objekt": "k2",
+          "von": "S08~dogs?+0.1",
+          "bis": "S09-0.1",
+          "staerke": 1.0
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "k1",
+          "was": "welpenfreude",
+          "von": "S08~terrible+0.12",
+          "bis": "S09-0.1",
+          "tempo": 0.8
+        },
+        {
+          "wer": "k2",
+          "was": "welpenfreude",
+          "von": "S08~terrible+0.12",
+          "bis": "S09-0.1",
+          "tempo": 0.9
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              0.02,
+              0.6,
+              1.95
+            ],
+            "blick": [
+              0.02,
+              0.12,
+              3.7
+            ],
+            "fov": 46,
+            "bewegung": "ranfahren",
+            "staerke": 0.35
+          },
+          "notiz": "„terrible dogs?“ – Finns Blick: die Kritzelhunde schauen uns an, ihre roten Halsbänder und Goldmarken leuchten auf (HINWEIS löst sich ein)"
+        }
+      ]
+    },
+    {
+      "id": "wendung",
+      "von": "S09-0.1",
+      "ort": "park",
+      "licht": "riesendaemmerung",
+      "figuren": {
+        "finn": {
+          "pos": [
+            -5.55,
+            0,
+            0.0
+          ],
+          "richtung": 185.0,
+          "ausdruck": "wow"
+        },
+        "junge": {
+          "pos": [
+            -5.75,
+            0,
+            -2.4
+          ],
+          "richtung": 4,
+          "ausdruck": "stolz",
+          "blick": "kamera"
+        },
+        "buddy": {
+          "pos": [
+            -5.96,
+            0.57,
+            -0.27
+          ],
+          "richtung": 252,
+          "ausdruck": "hecheln"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "reeds",
+          "typ": "schilf",
+          "pos": [
+            -5.55,
+            0,
+            0.45
+          ],
+          "breite": 2.0,
+          "tiefe": 0.55,
+          "hoehe": 1.25,
+          "dichte": 80,
+          "luecke": 0.75,
+          "offen": 1
+        },
+        {
+          "id": "lampe",
+          "typ": "parklaterne",
+          "pos": [
+            -7.0,
+            0,
+            -0.45
+          ],
+          "richtung": 60,
+          "licht": 0
+        },
+        {
+          "id": "knaeuel",
+          "typ": "papierknaeuel",
+          "pos": [
+            -6.0,
+            0,
+            -1.65
+          ],
+          "anzahl": 8,
+          "streuung": 0.75
+        },
+        {
+          "id": "buch_j",
+          "typ": "skizzenbuch",
+          "pos": [
+            -5.73,
+            0.65,
+            -1.95
+          ],
+          "richtung": 4,
+          "zeichnung": "buddy_krakelig",
+          "neigung": 80,
+          "papier": 0.68,
+          "bis": "S09~Buddy!-0.1"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "blaettern",
+          "requisit": "buch_j",
+          "zeichnung": "buddy_krakelig2",
+          "von": "S09-0.02",
+          "dauer": 0.3
+        },
+        {
+          "typ": "blaettern",
+          "requisit": "buch_j",
+          "zeichnung": "buddy_mittel",
+          "von": "S09~were",
+          "dauer": 0.3
+        },
+        {
+          "typ": "blaettern",
+          "requisit": "buch_j",
+          "zeichnung": "buddy_besser",
+          "von": "S09~all",
+          "dauer": 0.32
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "junge",
+          "was": "offene_haende",
+          "von": "S09-0.1",
+          "bis": "S09~Buddy!-0.1"
+        },
+        {
+          "wer": "buddy",
+          "was": "in_die_arme",
+          "ziel": "finn",
+          "seite": "links",
+          "von": "S09-0.1",
+          "bis": "S10-0.1",
+          "sprung": 0.25
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "idee",
+          "von": "S09~Buddy"
+        },
+        {
+          "wer": "buddy",
+          "was": "anschauen",
+          "ziel": "kamera",
+          "von": "S09~Buddy-0.1",
+          "bis": "S10-0.1"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -5.7,
+              0.96,
+              -0.65
+            ],
+            "blick": [
+              -5.75,
+              0.79,
+              -2.15
+            ],
+            "fov": 34,
+            "bewegung": "ranfahren",
+            "staerke": 0.3
+          },
+          "notiz": "„They were all“ – der Junge blättert – Seite für Seite krakelige Buddys, jeder etwas besser …"
+        },
+        {
+          "von": "S09~Buddy!-0.1",
+          "kamera": {
+            "pos": [
+              -5.68,
+              1.2,
+              -0.95
+            ],
+            "blick": [
+              -5.72,
+              1.0,
+              0.0
+            ],
+            "fov": 56,
+            "bewegung": "ranfahren",
+            "staerke": 0.3
+          },
+          "notiz": "„Buddy!“ – … die letzte fast perfekt. Finn mit dem echten Buddy Wange an Wange – die Glühbirne geht an"
+        }
+      ]
+    },
+    {
+      "id": "rueckblick_tor",
+      "von": "S10-0.1",
+      "ort": {
+        "name": "garten_haus",
+        "tor_offen": 1
+      },
+      "licht": "erinnerung",
+      "figuren": {
+        "buddy": {
+          "pos": [
+            1.75,
+            0,
+            0.6
+          ],
+          "richtung": 15,
+          "ausdruck": "entschlossen"
+        }
+      },
+      "texte": [
+        {
+          "flaeche": "huette",
+          "text": "BUDDY"
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "buddy",
+          "was": "rennen_zu",
+          "ziel": [
+            3.6,
+            0,
+            4.6
+          ],
+          "weg": [
+            [
+              2.0,
+              0,
+              2.6
+            ]
+          ],
+          "von": "S10-0.1",
+          "tempo": 4.0
+        },
+        {
+          "wer": "buddy",
+          "was": "bellen",
+          "von": "S10~had-0.1",
+          "anzahl": 2,
+          "dauer": 0.6
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              3.0,
+              0.45,
+              4.6
+            ],
+            "blick": [
+              2.0,
+              0.28,
+              2.0
+            ],
+            "fov": 48,
+            "bewegung": "statisch"
+          },
+          "uebergang": {
+            "art": "weissblende",
+            "dauer": 0.45
+          },
+          "notiz": "Rückblick: „Buddy had saved him“ – Buddy schießt bellend durch das offene Gartentor (Teil 1)"
+        }
+      ]
+    },
+    {
+      "id": "rueckblick_huhn",
+      "von": "S10~him-0.08",
+      "ort": {
+        "name": "strasse_vorstadt",
+        "autos": false
+      },
+      "licht": "erinnerung",
+      "figuren": {
+        "junge": {
+          "pos": [
+            2.0,
+            0,
+            8.7
+          ],
+          "richtung": 0,
+          "ausdruck": "panik"
+        },
+        "huhn": {
+          "pos": [
+            2.5,
+            0,
+            5.4
+          ],
+          "richtung": 0,
+          "ausdruck": "wuetend"
+        },
+        "buddy": {
+          "pos": [
+            6.8,
+            0,
+            8.4
+          ],
+          "richtung": -90,
+          "ausdruck": "entschlossen"
+        }
+      },
+      "aktionen": [
+        {
+          "wer": "junge",
+          "was": "rennen_zu",
+          "ziel": [
+            1.55,
+            0,
+            10.6
+          ],
+          "von": "S10~him-0.08",
+          "tempo": 3.0
+        },
+        {
+          "wer": "junge",
+          "was": "panikarme",
+          "von": "S10~him-0.08",
+          "bis": "S10~giant"
+        },
+        {
+          "wer": "junge",
+          "ausdruck": "erleichtert",
+          "von": "S10~chicken+0.15"
+        },
+        {
+          "wer": "huhn",
+          "was": "rennen_zu",
+          "ziel": [
+            2.5,
+            0,
+            7.15
+          ],
+          "von": "S10~him-0.08",
+          "tempo": 3.0
+        },
+        {
+          "wer": "huhn",
+          "ausdruck": "angst",
+          "von": "S10~from+0.1"
+        },
+        {
+          "wer": "huhn",
+          "was": "rennen_zu",
+          "ziel": [
+            3.6,
+            0,
+            -1.5
+          ],
+          "von": "S10~chicken-0.05",
+          "tempo": 4.6
+        },
+        {
+          "wer": "buddy",
+          "was": "rennen_zu",
+          "ziel": [
+            2.6,
+            0,
+            8.3
+          ],
+          "von": "S10~him-0.08",
+          "tempo": 6.5,
+          "ende_richtung": 180
+        },
+        {
+          "wer": "buddy",
+          "was": "bellen",
+          "von": "S10~from-0.05",
+          "anzahl": 3,
+          "dauer": 0.8
+        },
+        {
+          "wer": "buddy",
+          "was": "jagen",
+          "ziel": [
+            3.4,
+            0,
+            0.5
+          ],
+          "von": "S10~chicken+0.15",
+          "tempo": 4.4
+        },
+        {
+          "wer": "buddy",
+          "was": "bellen",
+          "von": "S10~chicken+0.2",
+          "anzahl": 2,
+          "dauer": 0.6
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              2.25,
+              1.1,
+              14.2
+            ],
+            "blick": [
+              2.35,
+              0.9,
+              7.6
+            ],
+            "fov": 44,
+            "bewegung": "leicht_ran"
+          },
+          "notiz": "„him from his giant chicken“ – wie vorhin in der Erinnerung, aber jetzt flitzt Buddy dazwischen und bellt – das Riesenhuhn flieht, Buddy jagt es davon, der Junge atmet auf"
+        }
+      ]
+    },
+    {
+      "id": "rueckblick_zeichnen",
+      "von": "S11-0.08",
+      "ort": "park",
+      "licht": "erinnerung",
+      "figuren": {
+        "junge": {
+          "pos": [
+            -5.75,
+            0,
+            -1.45
+          ],
+          "richtung": 70,
+          "haltung": "sitzen",
+          "ausdruck": "konzentriert"
+        },
+        "buddy": {
+          "pos": [
+            -4.85,
+            0,
+            -1.55
+          ],
+          "richtung": -80,
+          "haltung": "sitzen",
+          "ausdruck": "stolz"
+        },
+        "k3": {
+          "pos": [
+            -5.3,
+            0,
+            -1.3
+          ],
+          "richtung": 20,
+          "ausdruck": "freude",
+          "sichtbar": false
+        }
+      },
+      "requisiten": [
+        {
+          "id": "knaeuel",
+          "typ": "papierknaeuel",
+          "pos": [
+            -6.0,
+            0,
+            -1.65
+          ],
+          "anzahl": 11,
+          "streuung": 0.9
+        },
+        {
+          "id": "buch_r",
+          "typ": "skizzenbuch",
+          "an": "junge.hand_links",
+          "zeichnung": "buddy_krakelig",
+          "neigung": -30
+        },
+        {
+          "id": "stift_r",
+          "typ": "rotstift",
+          "an": "junge.hand_rechts",
+          "haltung": "zeichnen",
+          "farbe": "#e8b923",
+          "laenge": 0.25
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "zeichnung_lebt",
+          "an": "buch_r",
+          "objekt": "k3",
+          "von": "S11~drew",
+          "verzoegerung": 0.2,
+          "staerke": 0.9,
+          "bis": "S11~to-0.1"
+        },
+        {
+          "typ": "countdown",
+          "objekt": "k3",
+          "von": "S11~Buddy+0.2",
+          "bis": "S11~to-0.1",
+          "start": 60,
+          "min_bild": 0.22
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "junge",
+          "was": "zeichnen",
+          "eifrig": true,
+          "von": "S11-0.08",
+          "bis": "S11~drew"
+        },
+        {
+          "wer": "k3",
+          "was": "sofort_da",
+          "von": "S11~drew"
+        },
+        {
+          "wer": "k3",
+          "was": "rennen_zu",
+          "ziel": [
+            -4.0,
+            0,
+            2.6
+          ],
+          "von": "S11~all",
+          "tempo": 4.0
+        },
+        {
+          "wer": "junge",
+          "ausdruck": "freude",
+          "von": "S11~drew+0.2"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -5.0,
+              0.95,
+              1.5
+            ],
+            "blick": [
+              -5.2,
+              0.3,
+              -1.35
+            ],
+            "fov": 46,
+            "bewegung": "leicht_ran"
+          },
+          "uebergang": {
+            "art": "weissblende",
+            "dauer": 0.35
+          },
+          "notiz": "„So he drew Buddy all day,“ – am Teich: Buddy sitzt Modell, der Junge zeichnet, ein krakeliger Buddy ploppt heraus (00:60) und flitzt los"
+        }
+      ]
+    },
+    {
+      "id": "rueckblick_plakat",
+      "von": "S11~to-0.1",
+      "ort": "park",
+      "licht": "erinnerung",
+      "figuren": {
+        "k3": {
+          "pos": [
+            1.6,
+            0,
+            3.45
+          ],
+          "richtung": 70,
+          "ausdruck": "nachdenklich"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "laterne",
+          "typ": "parklaterne",
+          "pos": [
+            1.9,
+            0,
+            3.75
+          ],
+          "richtung": 160,
+          "plakat": true,
+          "licht": 0,
+          "plakat_hoehe": 0.42
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "countdown",
+          "objekt": "k3",
+          "von": "S11~to-0.1",
+          "bis": "S12-0.12",
+          "start": 41,
+          "min_bild": 0.22
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "k3",
+          "was": "schnueffeln",
+          "von": "S11~to-0.1",
+          "bis": "S11.ende-0.04"
+        },
+        {
+          "wer": "k3",
+          "was": "rennen_zu",
+          "ziel": [
+            -3.5,
+            0,
+            2.4
+          ],
+          "von": "S11.ende-0.04",
+          "tempo": 4.2
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              3.1,
+              0.75,
+              2.45
+            ],
+            "blick": [
+              1.9,
+              0.62,
+              3.55
+            ],
+            "fov": 42,
+            "bewegung": "statisch"
+          },
+          "notiz": "„to find me.“ – mit Buddys Nase schnüffelt er an Finns Vermisst-Plakat (Abreißzettel: nur „Finn“) und flitzt los"
+        }
+      ]
+    },
+    {
+      "id": "steg",
+      "von": "S12-0.12",
+      "ort": {
+        "name": "park",
+        "enten": 0
+      },
+      "licht": "riesendaemmerung",
+      "figuren": {
+        "finn": {
+          "pos": [
+            2.05,
+            0.22,
+            -3.3
+          ],
+          "richtung": 180,
+          "haltung": "sitzen",
+          "ausdruck": "freude"
+        },
+        "junge": {
+          "pos": [
+            3.15,
+            0.22,
+            -3.3
+          ],
+          "richtung": 180,
+          "haltung": "sitzen",
+          "ausdruck": "freude"
+        },
+        "buddy": {
+          "pos": [
+            2.6,
+            0.22,
+            -3.4
+          ],
+          "richtung": 180,
+          "haltung": "sitzen",
+          "ausdruck": "hecheln"
+        },
+        "k4": {
+          "pos": [
+            2.6,
+            0.22,
+            -2.45
+          ],
+          "richtung": 0,
+          "ausdruck": "freude"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "lampe2",
+          "typ": "parklaterne",
+          "pos": [
+            4.3,
+            0,
+            -0.4
+          ],
+          "richtung": -30,
+          "licht": 8
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "countdown",
+          "objekt": "k4",
+          "von": "S12-0.12",
+          "bis": "S12.ende+0.01",
+          "start": 1,
+          "ende": 0,
+          "takt": 1.17,
+          "min_bild": 0.24
+        },
+        {
+          "typ": "wuerfel_zerfall",
+          "objekt": "k4",
+          "von": "S12.ende+0.01"
+        },
+        {
+          "typ": "wuerfel_gluehwuermchen",
+          "pos": [
+            2.6,
+            0.5,
+            -4.1
+          ],
+          "von": "S12.ende+0.2",
+          "bis": "ende+0.66",
+          "anzahl": 90,
+          "radius": 1.5,
+          "hoehe": 4.0
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "k4",
+          "was": "wedeln",
+          "von": "S12-0.12",
+          "bis": "S12.ende"
+        },
+        {
+          "wer": "finn",
+          "was": "anschauen",
+          "ziel": "k4",
+          "von": "S12-0.12",
+          "bis": "S13-0.2",
+          "mit_koerper": true
+        },
+        {
+          "wer": "junge",
+          "was": "anschauen",
+          "ziel": "k4",
+          "von": "S12-0.12",
+          "bis": "S13-0.2",
+          "mit_koerper": true
+        },
+        {
+          "wer": "buddy",
+          "was": "anschauen",
+          "ziel": "k4",
+          "von": "S12-0.12",
+          "bis": "S12.ende+0.1"
+        },
+        {
+          "wer": "buddy",
+          "was": "schnappen",
+          "von": "S12.ende+0.12",
+          "dauer": 0.5
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "lachen",
+          "von": "S12.ende+0.08"
+        },
+        {
+          "wer": "junge",
+          "ausdruck": "lachen",
+          "von": "S12.ende+0.08"
+        },
+        {
+          "wer": "buddy",
+          "was": "anschauen",
+          "ziel": "junge",
+          "von": "S13-0.2",
+          "bis": "ende+0.66"
+        },
+        {
+          "wer": "buddy",
+          "was": "abschlecken",
+          "von": "S13~Buddies",
+          "dauer": 1.5
+        },
+        {
+          "wer": "junge",
+          "was": "anschauen",
+          "ziel": "buddy",
+          "von": "S13~Buddies",
+          "bis": "ende+0.66"
+        },
+        {
+          "wer": "finn",
+          "was": "anschauen",
+          "ziel": "buddy",
+          "von": "S13-0.1",
+          "bis": "ende+0.66"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              2.6,
+              0.95,
+              -1.35
+            ],
+            "blick": [
+              2.6,
+              0.62,
+              -3.3
+            ],
+            "fov": 50,
+            "pos_ende": [
+              2.6,
+              1.6,
+              -0.1
+            ],
+            "blick_ende": [
+              2.6,
+              1.05,
+              -4.7
+            ],
+            "bewegung": "statisch"
+          },
+          "uebergang": {
+            "art": "ueberblendung",
+            "dauer": 0.4
+          },
+          "notiz": "„Drawings vanish.“ – Gegenwart am Steg: die letzte kleine Zeichnung des Jungen (00:01 → 00:00) zerplatzt gleich nach „vanish“ in bunte Würfel (Sprechpause), Buddy schnappt danach, die Kinder lachen. „Buddies don't.“ – die Kamera fährt langsam zurück und hoch: zwei Kinder und Buddy auf dem Steg, Buddy schleckt dem Jungen die Wange, die bunten Würfelchen steigen wie Glühwürmchen in den lila Abendhimmel – über Buddy kein Zähler"
+        }
+      ]
+    }
+  ]
+}

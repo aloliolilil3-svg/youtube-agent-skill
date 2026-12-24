@@ -1,0 +1,20 @@
+{
+  "name": "rryum-klotz-animation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Klötzchen-Animationen für Rryum-Shorts: Drehbuch (JSON) → Hochformat-Video, automatisch im Cloud-Container (Three.js + Chromium/SwiftShader + ffmpeg).",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 \"tests/*.test.mjs\"",
+    "katalog": "node katalog.cjs > KATALOG.md",
+    "pruefen": "node render.cjs --pruefen --drehbuch",
+    "bilder": "node ortsbilder.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "@fontsource/fredoka": "5.3.1",
+    "@fontsource/lilita-one": "5.3.1",
+    "@fontsource/patrick-hand": "5.3.1"
+  }
+}

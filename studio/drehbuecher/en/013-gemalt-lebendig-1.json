@@ -1,0 +1,1194 @@
+{
+  "format": "rryum-drehbuch/1",
+  "titel": "In This Town, Everything You Draw Comes Alive (Part 1)",
+  "geschichte": "en/013-gemalt-lebendig-1",
+  "zufall": 1301,
+  "notizen": "Englische Fassung von 013 (Teil 1 von 3), Prompt des Besitzers gehirn/prompt-vorlagen.md A4: sechs 5-s-Beats, genau 30,0 s (900 Bilder: render.cjs --nachlauf = 30 − Sprechdauer), kein Abblenden am Ende (darum kein \"ende\"). Orte: Park (Zeichnen + Bank), Vorstadtstraße (Nachbarn), Finns Haus (Rückblick auf Hundehöhe + Morgen), Kinderzimmer bei Sonnenuntergang (Bett mit Foto und Plakaten, Träne, dann von oben zeichnet der Stift Buddy und die Kamera gleitet über die rechte Schulter ins Schlussbild). Englische Schrift im Bild (MISSING-Plakate, DUCK POND, BUDDY). Gesichter über dem Untertitel-Band (54–63 %). Wort-Anker (S01~comes …) und Untertitel nach den gemessenen Wortzeiten (\"woerter\" in zeiten.json, python3 studio/wortzeiten.py) – nach einer neuen Stimme wieder messen.",
+  "figuren": {
+    "finn": {
+      "name": "Finn",
+      "alter": "kind",
+      "haut": "hell",
+      "haare": "stufenschnitt",
+      "haarfarbe": "#8a5a33",
+      "oberteil": "#1e88ff",
+      "motiv": "blitz_klein",
+      "motivfarbe": "weiss",
+      "hose": "#1d1d22",
+      "schuhe": "weiss",
+      "extras": [
+        "kapuzenpulli"
+      ]
+    },
+    "buddy": {
+      "name": "Buddy",
+      "koerper": "welpe",
+      "fell": "#c98a3a",
+      "ohren": "#5a3920",
+      "halsbandfarbe": "rot"
+    },
+    "reich": {
+      "name": "Rich kid",
+      "alter": "kind",
+      "haut": "mittel",
+      "haare": "tolle",
+      "haarfarbe": "#e8c25a",
+      "oberteil": "weiss",
+      "aermel": "lang",
+      "hose": "beige",
+      "schuhe": "braun",
+      "extras": [
+        "sakko",
+        "goldkette",
+        "sonnenbrille"
+      ],
+      "extra_farbe": "#22357a"
+    },
+    "einhorn_r": {
+      "name": "Unicorn girl",
+      "koerper": "einhorn",
+      "reiter": {
+        "alter": "kind",
+        "haut": "hell",
+        "haare": "hochzopf",
+        "haarfarbe": "#d9822b",
+        "oberteil": "tuerkis",
+        "aermel": "lang",
+        "motiv": "stern",
+        "motivfarbe": "gelb",
+        "hose": "lila",
+        "schuhe": "weiss",
+        "extras": [
+          "schleife"
+        ],
+        "extra_farbe": "pink"
+      },
+      "reiter_ausdruck": "jubel",
+      "reiter_pose": "jubeln",
+      "reiter_blick": "rechts"
+    },
+    "junge": {
+      "name": "No-talent kid",
+      "alter": "kind",
+      "haut": "dunkel",
+      "haare": "locken",
+      "haarfarbe": "#2b1d14",
+      "oberteil": "#46a83a",
+      "motiv": "streifen",
+      "motivfarbe": "#f7cf2d",
+      "hose": "dunkelblau",
+      "schuhe": "rot",
+      "extras": [
+        "brille"
+      ]
+    },
+    "huhn": {
+      "name": "Giant chicken",
+      "koerper": "riesenhuhn",
+      "groesse": 1.35
+    }
+  },
+  "szenen": [
+    {
+      "id": "zeichnen",
+      "ort": "park",
+      "licht": "goldene_stunde",
+      "figuren": {
+        "finn": {
+          "spot": "bank_links",
+          "ausdruck": "konzentriert"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "buch",
+          "typ": "skizzenbuch",
+          "pos": [
+            -3.2,
+            0.47,
+            0.72
+          ],
+          "richtung": 0,
+          "zeichnung": "pizza",
+          "fortschritt": 0.2,
+          "hand": true,
+          "aermel": "#1e88ff"
+        },
+        {
+          "id": "pizza",
+          "typ": "riesenpizza",
+          "an": "finn.haende",
+          "lage": "haengend",
+          "groesse": 0.85,
+          "von": "S01~comes"
+        }
+      ],
+      "texte": [
+        {
+          "flaeche": "schild",
+          "text": "DUCK POND"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "bild_entsteht",
+          "requisit": "buch",
+          "von": 0,
+          "bis": "S01~comes-0.05",
+          "von_fortschritt": 0.35,
+          "bis_fortschritt": 1,
+          "verlauf": "raus"
+        },
+        {
+          "typ": "zeichnung_lebt",
+          "an": "buch",
+          "objekt": "pizza",
+          "von": "S01~comes",
+          "verzoegerung": 0.3,
+          "fallen": 1.6,
+          "bis": "S02-0.35"
+        },
+        {
+          "typ": "countdown",
+          "objekt": "finn",
+          "von": "S01~comes+1.45",
+          "bis": "S02-0.35",
+          "start": 60,
+          "ende": 60,
+          "blinken": false,
+          "breite": 0.42,
+          "hoehe": 0.05
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "finn",
+          "was": "anschauen",
+          "ziel": "buch",
+          "von": 0,
+          "bis": "S01~comes+0.2"
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "wow",
+          "von": "S01~comes+0.15"
+        },
+        {
+          "wer": "finn",
+          "was": "anschauen",
+          "ziel": "pizza",
+          "von": "S01~comes+0.3",
+          "bis": "S01~comes+0.95"
+        },
+        {
+          "wer": "finn",
+          "was": "auffangen",
+          "von": "S01~comes+0.61",
+          "fang": 0.45
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "baff",
+          "von": "S01~comes+1.05"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -3.2,
+              1.42,
+              0.86
+            ],
+            "blick": [
+              -3.2,
+              0.47,
+              0.72
+            ],
+            "pos_ende": [
+              -3.2,
+              0.99,
+              0.77
+            ],
+            "fov": 46,
+            "easing": "rein"
+          },
+          "notiz": "Hook: von oben auf das Skizzenbuch, die Hand zeichnet die Pizza, schneller Zoom; goldene Funken explodieren aus dem Papier"
+        },
+        {
+          "von": "S01~comes+0.22",
+          "kamera": {
+            "pos": [
+              -3.85,
+              1.0,
+              3.9
+            ],
+            "blick": [
+              -3.95,
+              1.05,
+              0.8
+            ],
+            "fov": 46
+          },
+          "notiz": "die Riesenpizza erscheint über Finn und fällt in seine Arme"
+        },
+        {
+          "von": "S01~comes+1.4",
+          "kamera": {
+            "pos": [
+              -3.95,
+              1.08,
+              3.0
+            ],
+            "blick": [
+              -3.98,
+              0.99,
+              0.8
+            ],
+            "fov": 46,
+            "bewegung": "leicht_ran"
+          },
+          "notiz": "Finn baff, der rote Zähler 00:60 ploppt über ihm auf"
+        }
+      ]
+    },
+    {
+      "id": "auto",
+      "von": "S02-0.35",
+      "ort": "strasse_vorstadt",
+      "licht": "goldene_stunde",
+      "figuren": {
+        "reich": {
+          "pos": [
+            2.7,
+            0,
+            5.6
+          ],
+          "richtung": -35,
+          "ausdruck": "grinsen"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "buch_r",
+          "typ": "skizzenbuch",
+          "an": "reich.hand_links",
+          "zeichnung": "sportwagen",
+          "fortschritt": 0.85,
+          "neigung": -35
+        },
+        {
+          "id": "stift_r",
+          "typ": "rotstift",
+          "an": "reich.hand_rechts",
+          "haltung": "zeichnen",
+          "farbe": "#e8b923"
+        },
+        {
+          "id": "wagen",
+          "typ": "sportwagen",
+          "pos": [
+            0.9,
+            0,
+            6.9
+          ],
+          "richtung": -15,
+          "von": "S02~drew"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "bild_entsteht",
+          "requisit": "buch_r",
+          "von": "S02-0.35",
+          "bis": "S02~drew-0.05",
+          "von_fortschritt": 0.85,
+          "bis_fortschritt": 1
+        },
+        {
+          "typ": "zeichnung_lebt",
+          "an": "buch_r",
+          "objekt": "wagen",
+          "von": "S02~drew",
+          "verzoegerung": 0.12,
+          "staerke": 2.2,
+          "bis": "S02~others-0.1"
+        },
+        {
+          "typ": "countdown",
+          "objekt": "wagen",
+          "von": "S02~drew+0.45",
+          "bis": "S02~others-0.1",
+          "start": 60
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "reich",
+          "was": "zeichnen",
+          "von": "S02-0.35",
+          "bis": "S02~drew",
+          "eifrig": true,
+          "ausdruck": "grinsen"
+        },
+        {
+          "wer": "reich",
+          "was": "anschauen",
+          "ziel": "wagen",
+          "von": "S02~drew+0.1",
+          "bis": "S02~others-0.1"
+        },
+        {
+          "wer": "reich",
+          "ausdruck": "stolz",
+          "von": "S02~drew+0.3"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "preset": "amerikanisch",
+            "ziel": "reich",
+            "bild_y": 0.3,
+            "bewegung": "leicht_ran"
+          },
+          "notiz": "ein reicher Junge zeichnet eifrig einen goldenen Sportwagen"
+        },
+        {
+          "von": "S02~drew+0.02",
+          "kamera": {
+            "pos": [
+              1.3,
+              2.2,
+              17.0
+            ],
+            "blick": [
+              1.05,
+              0.8,
+              6.4
+            ],
+            "fov": 44
+          },
+          "notiz": "der goldene Sportwagen ploppt neben ihm auf die Straße, Zähler darüber – Auto ganz im Bild, der Junge rechts daneben"
+        }
+      ]
+    },
+    {
+      "id": "einhorn",
+      "von": "S02~others-0.1",
+      "ort": {
+        "name": "strasse_vorstadt",
+        "autos": false
+      },
+      "licht": "goldene_stunde",
+      "figuren": {
+        "einhorn_r": {
+          "pos": [
+            -4.5,
+            0,
+            7.6
+          ],
+          "richtung": 90
+        }
+      },
+      "requisiten": [
+        {
+          "id": "buch_m",
+          "typ": "skizzenbuch",
+          "an": "einhorn_r.hand_links",
+          "zeichnung": "einhorn",
+          "neigung": 70
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "countdown",
+          "objekt": "einhorn_r",
+          "von": "S02~others-0.1",
+          "bis": "S03-0.05",
+          "start": 57
+        },
+        {
+          "typ": "funkeln",
+          "an": "einhorn_r",
+          "von": "S02~others-0.1",
+          "bis": "S03-0.05"
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "einhorn_r",
+          "was": "rennen_zu",
+          "ziel": [
+            9,
+            0,
+            7.6
+          ],
+          "von": "S02~others-0.1",
+          "tempo": 4.5
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "preset": "halbtotale",
+            "ziel": "einhorn_r",
+            "winkel": -45,
+            "abstand": 1.0,
+            "freie_sicht": false
+          },
+          "notiz": "ein Mädchen reitet auf ihrem gezeichneten rosa Einhorn über die Straße – schräg von vorn: Horn, Regenbogen-Mähne und jubelnde Reiterin im Bild"
+        }
+      ]
+    },
+    {
+      "id": "huhn",
+      "von": "S03-0.05",
+      "ort": {
+        "name": "strasse_vorstadt",
+        "autos": false
+      },
+      "licht": "goldene_stunde",
+      "figuren": {
+        "junge": {
+          "pos": [
+            2.0,
+            0,
+            5.6
+          ],
+          "richtung": 0,
+          "ausdruck": "stolz"
+        },
+        "huhn": {
+          "pos": [
+            3.3,
+            0,
+            3.6
+          ],
+          "richtung": -10,
+          "sichtbar": false,
+          "ausdruck": "wuetend"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "buch_j",
+          "typ": "skizzenbuch",
+          "an": "junge.haende",
+          "zeichnung": "huhn",
+          "neigung": 75,
+          "bis": "S03~talent-0.3"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "zeichnung_lebt",
+          "an": "buch_j",
+          "objekt": "huhn",
+          "von": "S03~some",
+          "verzoegerung": 0.15,
+          "staerke": 1.2,
+          "bis": "S05~everything-3.0"
+        },
+        {
+          "typ": "countdown",
+          "objekt": "huhn",
+          "von": "S03~had",
+          "bis": "S05~everything-3.0",
+          "start": 60
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "huhn",
+          "was": "sofort_da",
+          "von": "S03~some"
+        },
+        {
+          "wer": "huhn",
+          "was": "gackern",
+          "von": "S03~some+0.35",
+          "dauer": 0.8
+        },
+        {
+          "wer": "junge",
+          "ausdruck": "schock",
+          "von": "S03~just"
+        },
+        {
+          "wer": "junge",
+          "was": "rennen_zu",
+          "ziel": [
+            2.1,
+            0,
+            10.6
+          ],
+          "von": "S03~talent-0.25",
+          "tempo": 3.4
+        },
+        {
+          "wer": "junge",
+          "was": "panikarme",
+          "von": "S03~talent-0.25",
+          "bis": "S05~everything-3.0"
+        },
+        {
+          "wer": "huhn",
+          "was": "rennen_zu",
+          "ziel": [
+            2.6,
+            0,
+            8.4
+          ],
+          "von": "S03~talent-0.05",
+          "tempo": 3.3
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              2.5,
+              1.05,
+              11.8
+            ],
+            "blick": [
+              2.75,
+              0.95,
+              4.0
+            ],
+            "fov": 44
+          },
+          "notiz": "ein Junge zeigt stolz sein Huhn – hinter ihm ploppt ein Riesenhuhn (1,35-fach, Kamm ≈ 3,2 m: mehr als doppelt so groß wie er)"
+        },
+        {
+          "von": "S03~talent-0.15",
+          "kamera": {
+            "pos": [
+              2.2,
+              1.0,
+              15.0
+            ],
+            "blick": [
+              2.4,
+              1.05,
+              7.0
+            ],
+            "fov": 50
+          },
+          "notiz": "das Riesenhuhn jagt ihn quer über die Straße"
+        }
+      ]
+    },
+    {
+      "id": "bank",
+      "von": "S05~everything-3.0",
+      "ort": "park",
+      "licht": "goldene_stunde",
+      "figuren": {
+        "finn": {
+          "spot": "bank_links",
+          "ausdruck": "lecker"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "pizza2",
+          "typ": "riesenpizza",
+          "an": "finn.haende",
+          "lage": "flach",
+          "bissen": 2,
+          "groesse": 0.7,
+          "bis": "S05~everything+0.1"
+        },
+        {
+          "id": "buch2",
+          "typ": "skizzenbuch",
+          "pos": [
+            -3.2,
+            0.47,
+            0.72
+          ],
+          "zeichnung": "pizza"
+        }
+      ],
+      "texte": [
+        {
+          "flaeche": "schild",
+          "text": "DUCK POND"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "countdown",
+          "objekt": "finn",
+          "von": "S05~everything-2.95",
+          "bis": "S05~everything+0.65",
+          "start": 3,
+          "ende": 0
+        },
+        {
+          "typ": "wuerfel_zerfall",
+          "objekt": "pizza2",
+          "von": "S05~everything+0.05"
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "finn",
+          "was": "grosser_bissen",
+          "von": "S05~everything-0.75",
+          "bis": "S06-0.3",
+          "ausdruck": "bissbereit"
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "enttaeuscht",
+          "von": "S05~everything+0.3"
+        },
+        {
+          "wer": "finn",
+          "was": "anschauen",
+          "ziel": "kamera",
+          "von": "S05~everything+0.5",
+          "bis": "S06-0.3"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "preset": "halbtotale",
+            "ziel": "finn",
+            "bild_y": 0.45
+          },
+          "notiz": "The problem? – Finn isst auf der Bank, der Zähler zählt 00:03 (Tick in der Pause vor „The“), 00:02 (Tick in der Pause vor „As“)"
+        },
+        {
+          "von": "S05-0.05",
+          "kamera": {
+            "preset": "amerikanisch",
+            "ziel": "finn",
+            "bild_y": 0.41,
+            "bewegung": "ranfahren",
+            "staerke": 0.7
+          },
+          "notiz": "großer Bissen – 00:01, 00:00 genau auf „everything“: die Pizza zerfällt in bunte Würfel"
+        },
+        {
+          "von": "S05~everything+0.25",
+          "kamera": {
+            "preset": "gross",
+            "ziel": "finn",
+            "bewegung": "statisch",
+            "bild_y": 0.32
+          },
+          "notiz": "„everything just vanished again“: Mund noch offen, total enttäuschter Blick in die Kamera"
+        }
+      ]
+    },
+    {
+      "id": "rueckblick",
+      "von": "S06-0.3",
+      "ort": "garten_haus",
+      "licht": "goldene_stunde",
+      "figuren": {
+        "finn": {
+          "pos": [
+            -0.6,
+            0,
+            -1.0
+          ],
+          "richtung": 55,
+          "ausdruck": "freude"
+        },
+        "buddy": {
+          "pos": [
+            0.6,
+            0,
+            -0.6
+          ],
+          "richtung": -70,
+          "ausdruck": "hecheln"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "ball",
+          "typ": "hundeball",
+          "an": "finn.hand_rechts",
+          "bis": "S07-0.05"
+        }
+      ],
+      "texte": [
+        {
+          "flaeche": "huette",
+          "text": "BUDDY"
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "finn",
+          "was": "zuwerfen",
+          "requisit": "ball",
+          "ziel": "buddy",
+          "von": "S06-0.1"
+        },
+        {
+          "wer": "buddy",
+          "ausdruck": "jubel",
+          "von": "S06+1.0"
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "lachen",
+          "von": "S06+1.0"
+        },
+        {
+          "wer": "finn",
+          "was": "drehen",
+          "richtung": 0,
+          "von": "S07-0.45",
+          "dauer": 0.35
+        },
+        {
+          "wer": "buddy",
+          "was": "in_die_arme",
+          "ziel": "finn",
+          "seite": "links",
+          "von": "S07",
+          "bis": "S08-0.3"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              0.0,
+              0.6,
+              2.3
+            ],
+            "blick": [
+              0.05,
+              0.36,
+              -1.0
+            ],
+            "fov": 66,
+            "bewegung": "statisch"
+          },
+          "uebergang": {
+            "art": "weissblende",
+            "dauer": 0.5
+          },
+          "notiz": "warmer Rückblick, Kamera auf Hundehöhe vor dem kleinen weißen Haus mit blauem Dach: Finn wirft Buddy den roten Ball zu, Buddy fängt ihn im Sprung (beide ganz im Bild, Gesichter schräg zur Kamera)"
+        },
+        {
+          "von": "S07-0.05",
+          "kamera": {
+            "pos": [
+              -0.25,
+              1.1,
+              2.1
+            ],
+            "blick": [
+              -0.35,
+              0.95,
+              -1.0
+            ],
+            "fov": 54
+          },
+          "notiz": "Buddy springt von rechts herein und Finn in die Arme"
+        },
+        {
+          "von": "S07~dog-0.2",
+          "kamera": {
+            "preset": "amerikanisch",
+            "ziel": [
+              "finn",
+              "buddy"
+            ],
+            "bild_y": 0.37,
+            "abstand": 0.9
+          },
+          "notiz": "Finn lacht und drückt Buddy, Buddy wedelt – beide Gesichter über dem Untertitel-Band"
+        }
+      ]
+    },
+    {
+      "id": "morgen",
+      "von": "S08-0.3",
+      "ort": {
+        "name": "garten_haus",
+        "tuer": false,
+        "tor_offen": 1
+      },
+      "licht": "morgen",
+      "figuren": {
+        "finn": {
+          "pos": [
+            -1.4,
+            0,
+            -4.22
+          ],
+          "richtung": 0,
+          "ausdruck": "freude"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "tuer",
+          "typ": "haustuer",
+          "spot": "tuer_platz",
+          "offen": 0.35
+        },
+        {
+          "id": "napf",
+          "typ": "napf",
+          "an": "finn.haende",
+          "bis": "S09~without"
+        },
+        {
+          "id": "napf_fall",
+          "typ": "napf",
+          "pos": [
+            -1.22,
+            0.62,
+            -2.33
+          ],
+          "richtung": 30,
+          "von": "S09~without",
+          "bis": "S09~without+0.26"
+        },
+        {
+          "id": "napf_boden",
+          "typ": "napf",
+          "pos": [
+            -1.15,
+            0,
+            -2.18
+          ],
+          "richtung": 30,
+          "lage": "umgekippt",
+          "verstreut": true,
+          "von": "S09~without+0.26"
+        },
+        {
+          "id": "ball2",
+          "typ": "hundeball",
+          "spot": "ball_platz"
+        }
+      ],
+      "texte": [
+        {
+          "flaeche": "huette",
+          "text": "BUDDY"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "oeffnen",
+          "requisit": "tuer",
+          "von": "S08-0.3",
+          "dauer": 0.45
+        },
+        {
+          "typ": "bewegen",
+          "requisit": "napf_fall",
+          "nach": [
+            -1.15,
+            0.02,
+            -2.18
+          ],
+          "von": "S09~without",
+          "dauer": 0.26,
+          "verlauf": "rein",
+          "drehen": 0.4
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "finn",
+          "was": "gehen_zu",
+          "ziel": [
+            -1.4,
+            0,
+            -2.6
+          ],
+          "von": "S08-0.1",
+          "tempo": 1.5,
+          "ende_richtung": 34
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "besorgt",
+          "von": "S09-0.1"
+        },
+        {
+          "wer": "finn",
+          "ausdruck": "angst",
+          "von": "S09~without"
+        },
+        {
+          "wer": "finn",
+          "was": "rennen_zu",
+          "ziel": "vor_tor",
+          "von": "S09~without+0.35",
+          "tempo": 3.2
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              -1.05,
+              1.2,
+              -1.0
+            ],
+            "blick": [
+              -1.4,
+              1.0,
+              -3.9
+            ],
+            "fov": 50
+          },
+          "notiz": "harter Schnitt – plötzlich ist alles anders: am nächsten Morgen kommt Finn mit Buddys Napf zur Tür heraus"
+        },
+        {
+          "von": "S08~garden-0.1",
+          "kamera": "tor",
+          "notiz": "das Gartentor steht offen"
+        },
+        {
+          "von": "S09-0.2",
+          "kamera": {
+            "pos": [
+              1.9,
+              0.65,
+              2.45
+            ],
+            "blick": [
+              1.55,
+              -0.12,
+              0.35
+            ],
+            "fov": 50
+          },
+          "notiz": "der rote Ball liegt allein im Gras – Buddy ist weg"
+        },
+        {
+          "von": "S09~without-0.2",
+          "kamera": {
+            "pos": [
+              0.2,
+              1.15,
+              1.2
+            ],
+            "blick": [
+              -1.3,
+              0.9,
+              -2.4
+            ],
+            "fov": 46
+          },
+          "notiz": "Finn lässt den Napf fallen und rennt los"
+        }
+      ]
+    },
+    {
+      "id": "zimmer_bett",
+      "von": "S10-0.3",
+      "ort": {
+        "name": "kinderzimmer",
+        "geburtstag": false
+      },
+      "licht": "sonnenuntergang_innen",
+      "figuren": {
+        "finn": {
+          "spot": "bett_sitzen",
+          "richtung": 95,
+          "ausdruck": "traurig"
+        }
+      },
+      "requisiten": [
+        {
+          "id": "plakat1",
+          "typ": "vermisst_plakat",
+          "pos": [
+            -2.785,
+            1.1,
+            -0.3
+          ],
+          "richtung": 90,
+          "schraeg": -4,
+          "ueberschrift": "MISSING",
+          "text": "Golden-brown puppy with a red collar"
+        },
+        {
+          "id": "plakat2",
+          "typ": "vermisst_plakat",
+          "pos": [
+            -2.785,
+            1.05,
+            -1.5
+          ],
+          "richtung": 90,
+          "schraeg": 5,
+          "ueberschrift": "MISSING",
+          "text": "Golden-brown puppy with a red collar"
+        },
+        {
+          "id": "plakat3",
+          "typ": "vermisst_plakat",
+          "pos": [
+            -2.785,
+            1.45,
+            0.4
+          ],
+          "richtung": 90,
+          "schraeg": 3,
+          "ueberschrift": "MISSING",
+          "text": "Golden-brown puppy with a red collar"
+        },
+        {
+          "id": "foto",
+          "typ": "hundefoto",
+          "an": "finn.hand_rechts",
+          "zeigt": "vorne"
+        }
+      ],
+      "aktionen": [
+        {
+          "wer": "finn",
+          "was": "traene_kullert",
+          "von": "S10~searching",
+          "bis": "S10~had-0.2",
+          "kopf_senken": 0.12
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              0.45,
+              1.05,
+              -0.4
+            ],
+            "blick": [
+              -1.85,
+              0.95,
+              -0.7
+            ],
+            "pos_ende": [
+              0.1,
+              1.03,
+              -0.5
+            ],
+            "fov": 46
+          },
+          "uebergang": {
+            "art": "ueberblendung",
+            "dauer": 0.4
+          },
+          "notiz": "Finn sitzt allein auf dem Bett bei Sonnenuntergang, MISSING-Plakate an der Wand, ein Foto von Buddy in der Hand (langsam heran)"
+        },
+        {
+          "von": "S10~him-0.05",
+          "kamera": {
+            "pos": [
+              -0.3,
+              1.1,
+              -0.82
+            ],
+            "blick": [
+              -1.85,
+              1.08,
+              -0.9
+            ],
+            "fov": 48
+          },
+          "notiz": "eine Träne kullert über sein Gesicht"
+        }
+      ]
+    },
+    {
+      "id": "zimmer_tisch",
+      "von": "S10~had-0.2",
+      "ort": {
+        "name": "kinderzimmer",
+        "geburtstag": false
+      },
+      "licht": "sonnenuntergang_innen",
+      "figuren": {
+        "finn": {
+          "spot": "schreibtisch",
+          "ausdruck": "entschlossen",
+          "sichtbar": false
+        }
+      },
+      "requisiten": [
+        {
+          "id": "buch3",
+          "typ": "skizzenbuch",
+          "pos": [
+            2.42,
+            0.685,
+            0.86
+          ],
+          "richtung": -90,
+          "zeichnung": "buddy",
+          "fortschritt": 0.3,
+          "hand": true,
+          "aermel": "#1e88ff"
+        }
+      ],
+      "effekte": [
+        {
+          "typ": "bild_entsteht",
+          "requisit": "buch3",
+          "von": "S10~had-0.2",
+          "bis": "S10~idea",
+          "von_fortschritt": 0.3,
+          "bis_fortschritt": 0.952,
+          "verlauf": "linear"
+        },
+        {
+          "typ": "bild_entsteht",
+          "requisit": "buch3",
+          "von": "S10~idea",
+          "bis": "ende+0.77",
+          "von_fortschritt": 0.952,
+          "bis_fortschritt": 0.965,
+          "verlauf": "linear"
+        }
+      ],
+      "einstellungen": [
+        {
+          "kamera": {
+            "pos": [
+              2.25,
+              1.4,
+              0.86
+            ],
+            "blick": [
+              2.43,
+              0.685,
+              0.86
+            ],
+            "pos_ende": [
+              1.95,
+              1.22,
+              1.3
+            ],
+            "blick_ende": [
+              2.44,
+              0.68,
+              0.93
+            ],
+            "fov": 44,
+            "easing": "reinraus"
+          },
+          "notiz": "„I had a crazy idea“: von oben (wie im Hook) zeichnet der große rote Stift Buddy, die Kamera gleitet über Finns rechte Schulter ins Schlussbild: Buddy fast fertig, Stift auf dem Papier, oranges Abendlicht, blauer Ärmel rechts (kein Abblenden)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+ "notiz": "Ton-Regie für 081 Teil 1 (englisch, X1 – keine Musik; der Besitzer legt Musik in der YouTube-App darüber). Alle Schlüssel-Geräusche stehen hier fest (die automatische Auswahl hält sonst nur ein Geräusch alle 2–3 s und würde Brief, Lehm, Türduell oder Landung weglassen): Bus hoch (Stein-Ruck + Wusch), Kinder rennen (Trippeln), Ball platzt (Plopp), roter Strahl (Strahl), Brief öffnet sich (Papier), Gold über der Stadt (Schimmer), Götterhände (Schweben), Lehm wird lebendig (Magie, Blitz, Herz), Türduell (Stein, Schockwelle), Spiegel-Hinweis (leiser Boing in der Komma-Pause), Umplumpsen, Abklatschen (Knall), zweiter Brief (Papier), Wolkenstier (Donner, Schnauben, Landung als Schockwelle, Hörner-Knall, Stein beim Rutschen, Aufprall-Knall auf „pushed“), dann der Halt nach S15 = ganz still (kein Wind-Teppich, kein Blitz-Klang), Rückblick (Schimmer), Idee (Pling statt Donner), Streicheln (Herz), weiß werden (Schimmer), zu Regen (Magie), Regenbogen, warmer Regen als Teppich, Faustgruß (Plopp), Abendwind, Riese (Schimmer, Schritt nach dem letzten Wort, ferner Donner unter der Teil-Karte). Wo es geht, liegen die Geräusche in Sprechpausen (Satz- und Komma-Pausen aus zeiten.json).",
+ "aus": [
+  "effekt:*",
+  "aktion:*",
+  "auto:*",
+  "ortswechsel:*",
+  "uebergang:*",
+  "kamera:*",
+  "schnitt:*",
+  "licht:*",
+  "ort:*"
+ ],
+ "dazu": [
+  {
+   "zeit": 0.0,
+   "geraeusch": "stein",
+   "staerke": 0.8,
+   "notiz": "Hook: Max drückt den Bus hoch – schwerer Ruck"
+  },
+  {
+   "zeit": 0.3,
+   "geraeusch": "wusch",
+   "staerke": 0.55,
+   "notiz": "Staub schießt unter den Schuhen heraus"
+  },
+  {
+   "zeit": "S01.ende-0.05",
+   "geraeusch": "trippeln",
+   "staerke": 0.5,
+   "notiz": "die Kinder rennen weg (Pause nach S01)"
+  },
+  {
+   "zeit": "S02~nobody+0.12",
+   "geraeusch": "plopp",
+   "staerke": 0.85,
+   "notiz": "der Fußball platzt in seinen Händen"
+  },
+  {
+   "zeit": "S03-0.1",
+   "geraeusch": "strahl",
+   "staerke": 0.7,
+   "notiz": "der rote Lichtstrahl schlägt ein (Pause vor S03)"
+  },
+  {
+   "zeit": "S03.ende-0.35",
+   "geraeusch": "papier",
+   "staerke": 0.6,
+   "notiz": "der rote Brief öffnet sich im Strahl"
+  },
+  {
+   "zeit": "S05-0.1",
+   "geraeusch": "schimmer",
+   "staerke": 0.5,
+   "notiz": "über der Stadt fällt ein goldener Strahl aus den Wolken"
+  },
+  {
+   "zeit": "S06-0.1",
+   "geraeusch": "schweben",
+   "staerke": 0.6,
+   "notiz": "die goldenen Götterhände kommen aus den Wolken"
+  },
+  {
+   "zeit": "S06~clay-0.45",
+   "geraeusch": "magie",
+   "staerke": 0.6,
+   "notiz": "die Hände formen den Lehm – Goldwirbel"
+  },
+  {
+   "zeit": "S06~clay",
+   "geraeusch": "blitz_zing",
+   "staerke": 0.5,
+   "notiz": "Goldblitz – aus Lehm wird Fern"
+  },
+  {
+   "zeit": "S06.ende",
+   "geraeusch": "herz",
+   "staerke": 0.45,
+   "notiz": "Fern öffnet die Augen (Pause nach S06)"
+  },
+  {
+   "zeit": "S08+0.1",
+   "geraeusch": "stein",
+   "staerke": 0.6,
+   "notiz": "Max drückt – Risse unter den Füßen"
+  },
+  {
+   "zeit": "S09",
+   "geraeusch": "schockwelle",
+   "staerke": 0.6,
+   "notiz": "Fern drückt zurück – die Schule bebt"
+  },
+  {
+   "zeit": "S10~she-0.12",
+   "geraeusch": "boing",
+   "staerke": 0.55,
+   "notiz": "Hinweis: beide kratzen sich im selben Moment am Kopf (Komma-Pause)"
+  },
+  {
+   "zeit": "S11~laughed+0.5",
+   "geraeusch": "plumps",
+   "staerke": 0.6,
+   "notiz": "beide plumpsen lachend um"
+  },
+  {
+   "zeit": "S12+0.28",
+   "geraeusch": "knall",
+   "staerke": 0.45,
+   "notiz": "Abklatschen – der Boden hüpft"
+  },
+  {
+   "zeit": "S12~we+0.2",
+   "geraeusch": "papier",
+   "staerke": 0.7,
+   "notiz": "der zweite Brief klatscht Max ins Gesicht"
+  },
+  {
+   "zeit": "S13-0.1",
+   "geraeusch": "donner",
+   "staerke": 0.6,
+   "notiz": "der Himmel über der Stadt wird dunkel (Pause vor S13)"
+  },
+  {
+   "zeit": "S13~gods+0.3",
+   "geraeusch": "schnauben",
+   "staerke": 0.75,
+   "notiz": "aus der Wolke wird der Stier – tiefes Schnauben"
+  },
+  {
+   "zeit": "S13~bull+0.45",
+   "geraeusch": "schockwelle",
+   "staerke": 0.75,
+   "notiz": "der Stier landet auf dem Schulhof: Risse, Staub, Druckwelle"
+  },
+  {
+   "zeit": "S14-0.05",
+   "geraeusch": "schnauben",
+   "staerke": 0.55,
+   "notiz": "er senkt die Hörner (Pause vor S14)"
+  },
+  {
+   "zeit": "S14~grabbed+0.45",
+   "geraeusch": "knall",
+   "staerke": 0.55,
+   "notiz": "Max und Fern packen die Hörner"
+  },
+  {
+   "zeit": "S15-0.05",
+   "geraeusch": "stein",
+   "staerke": 0.55,
+   "notiz": "die Schuhe pflügen rückwärts durch den Boden"
+  },
+  {
+   "zeit": "S15~it-0.6",
+   "geraeusch": "schnauben",
+   "staerke": 0.6,
+   "notiz": "der Stier drückt noch fester (Komma-Pause in S15)"
+  },
+  {
+   "zeit": "S15~it+0.26",
+   "geraeusch": "knall",
+   "staerke": 0.7,
+   "notiz": "Aufprall-Blitz auf „pushed“ – danach Stille"
+  },
+  {
+   "zeit": "S16-0.1",
+   "geraeusch": "schimmer",
+   "staerke": 0.5,
+   "notiz": "nach der Stille: weiche Weißblende in den Rückblick"
+  },
+  {
+   "zeit": "S17~match",
+   "geraeusch": "pling",
+   "staerke": 0.55,
+   "notiz": "Max hat die Idee (Sterne über dem Kopf)"
+  },
+  {
+   "zeit": "S20-0.25",
+   "geraeusch": "herz",
+   "staerke": 0.45,
+   "notiz": "er streichelt die Nase (Pause vor S20)"
+  },
+  {
+   "zeit": "S20.ende+0.05",
+   "geraeusch": "schimmer",
+   "staerke": 0.6,
+   "notiz": "der Stier wird weiß und weich (Pause nach S20)"
+  },
+  {
+   "zeit": "S21~melted",
+   "geraeusch": "magie",
+   "staerke": 0.7,
+   "notiz": "der Stier zerfließt zu warmem Regen"
+  },
+  {
+   "zeit": "S21~warm",
+   "geraeusch": "regenbogen",
+   "staerke": 0.5,
+   "notiz": "Regenbogen über der Schule"
+  },
+  {
+   "zeit": "S23~so+0.45",
+   "geraeusch": "plopp",
+   "staerke": 0.45,
+   "notiz": "Faustgruß, winziges Beben"
+  },
+  {
+   "zeit": "S24-0.1",
+   "geraeusch": "wind",
+   "staerke": 0.35,
+   "notiz": "Sonnenuntergang, leiser Wind – Fern flüstert"
+  },
+  {
+   "zeit": "S25-0.3",
+   "geraeusch": "schimmer",
+   "staerke": 0.6,
+   "notiz": "sieben farbige Lichtsäulen zwischen den Bäumen (in der Pause vor S25, kurz vor dem Bild)"
+  },
+  {
+   "zeit": "S25.ende",
+   "geraeusch": "stein",
+   "staerke": 0.65,
+   "notiz": "der riesige Schritt kommt auf (nach dem letzten Wort)"
+  },
+  {
+   "zeit": "ende+0.85",
+   "geraeusch": "donner",
+   "staerke": 0.4,
+   "notiz": "ferner, weicher Donner unter der Karte PART 2 COMING SOON…"
+  },
+  {
+   "von": "S05-0.1",
+   "bis": "S06-0.1",
+   "geraeusch": "wind_teppich",
+   "staerke": 0.2,
+   "notiz": "hoch über der Stadt in der Dämmerung"
+  },
+  {
+   "von": "S13-0.1",
+   "bis": "S15.ende-0.05",
+   "geraeusch": "wind_teppich",
+   "staerke": 0.25,
+   "notiz": "Sturm – endet vor dem stillen Halt"
+  },
+  {
+   "von": "S17-0.1",
+   "bis": "S21~melted",
+   "geraeusch": "wind_teppich",
+   "staerke": 0.25,
+   "notiz": "Sturm, bis der Stier zu Regen wird"
+  },
+  {
+   "von": "S21~melted+0.1",
+   "bis": "S24-0.1",
+   "geraeusch": "regen_teppich",
+   "staerke": 0.4,
+   "notiz": "warmer Regen"
+  }
+ ],
+ "musik": "aus"
+}

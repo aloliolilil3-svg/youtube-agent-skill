@@ -1,0 +1,4673 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "I Deleted My Own Death",
+ "geschichte": "en/093-monkey-king-2",
+ "zufall": 932,
+ "figuren": {
+  "king": {
+   "name": "Monkey King",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "schopf": false,
+   "extras": [
+    "blattkrone",
+    "schal",
+    "blattrock"
+   ],
+   "extra_farbe": "rot"
+  },
+  "gold": {
+   "name": "Monkey King (gold armor)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "schopf": false,
+   "augenfarbe": "#7a3f00",
+   "hose": "#7a1f1c",
+   "oberteil": "#7a1f1c",
+   "schuhe": "#2a1a1a",
+   "aermel": "lang",
+   "extras": [
+    "goldruestung",
+    "federkappe",
+    "umhang"
+   ],
+   "extra_farbe": "#d62f28"
+  },
+  "heute": {
+   "name": "Monkey King (today)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "augenfarbe": "#a86a00",
+   "oberteil": "#a3231f",
+   "aermel": "lang",
+   "hose": "#7a1f1c",
+   "schuhe": "#2a1a1a",
+   "extras": [
+    "robe"
+   ],
+   "extra_farbe": "#a3231f"
+  },
+  "freund": {
+   "name": "Best friend",
+   "koerper": "affe",
+   "fell": "#d9a05a",
+   "gesicht": "#ffe9c8",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "extras": [
+    "schal",
+    "blattrock"
+   ],
+   "extra_farbe": "#2f7fd0"
+  },
+  "freund_alt": {
+   "name": "Best friend (old)",
+   "koerper": "affe",
+   "fell": "#b9b4ab",
+   "gesicht": "#f2e6d6",
+   "haarfarbe": "#e9e6df",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "extras": [
+    "schal",
+    "blattrock",
+    "spitzbart"
+   ],
+   "extra_farbe": "#2f7fd0"
+  },
+  "affe2": {
+   "name": "Monkey",
+   "koerper": "affe",
+   "fell": "#8a5530",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "groesse": 0.92,
+   "unterteil": "badehose",
+   "extras": [
+    "blattrock"
+   ]
+  },
+  "affe3": {
+   "name": "Little monkey",
+   "koerper": "affe",
+   "fell": "#e08a3c",
+   "gesicht": "#ffdcae",
+   "alter": "kind",
+   "groesse": 0.9,
+   "unterteil": "badehose",
+   "extras": [
+    "blattrock"
+   ]
+  },
+  "beamter": {
+   "name": "Heaven clerk",
+   "haut": "mittel",
+   "haare": "glatze",
+   "haarfarbe": "schwarz",
+   "oberteil": "#2f7f6a",
+   "aermel": "lang",
+   "hose": "#2f7f6a",
+   "extras": [
+    "robe",
+    "beamtenhut",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#2f7f6a"
+  },
+  "daemon": {
+   "name": "Demon King",
+   "alter": "erwachsen",
+   "groesse": 1.5,
+   "haut": "#7a55b8",
+   "haare": "glatze",
+   "haarfarbe": "#2a1a3a",
+   "augenfarbe": "#c8102a",
+   "oberteil": "#2a2436",
+   "aermel": "lang",
+   "hose": "#2a2436",
+   "schuhe": "#1a1620",
+   "extras": [
+    "dunkelruestung",
+    "daemonenhoerner",
+    "umhang"
+   ],
+   "extra_farbe": "#4a1a5a"
+  },
+  "drache": {
+   "name": "Dragon King",
+   "alter": "erwachsen",
+   "groesse": 1.22,
+   "haut": "#46b89a",
+   "haare": "glatze",
+   "haarfarbe": "#1c5f78",
+   "augenfarbe": "#7a3f00",
+   "oberteil": "#1d5f9a",
+   "aermel": "lang",
+   "hose": "#1d5f9a",
+   "schuhe": "#e8c14a",
+   "extras": [
+    "robe",
+    "drachenhoerner",
+    "goldkette"
+   ],
+   "extra_farbe": "#1d5f9a"
+  },
+  "fisch1": {
+   "name": "Fish soldier",
+   "alter": "teen",
+   "haut": "#ff8a4a",
+   "haare": "glatze",
+   "haarfarbe": "#c8562a",
+   "augenfarbe": "#17324a",
+   "oberteil": "#2b6f8a",
+   "aermel": "lang",
+   "hose": "#2b6f8a",
+   "schuhe": "#cfd8e6",
+   "extras": [
+    "fischflossen",
+    "silberruestung"
+   ],
+   "extra_farbe": "#ff5f3a"
+  },
+  "fisch2": {
+   "name": "Fish soldier",
+   "alter": "teen",
+   "groesse": 0.92,
+   "haut": "#7fd0e8",
+   "haare": "glatze",
+   "haarfarbe": "#2a7f9a",
+   "augenfarbe": "#17324a",
+   "oberteil": "#2b6f8a",
+   "aermel": "lang",
+   "hose": "#2b6f8a",
+   "schuhe": "#cfd8e6",
+   "extras": [
+    "fischflossen",
+    "silberruestung"
+   ],
+   "extra_farbe": "#2f9fd0"
+  },
+  "geist_w": {
+   "name": "Ghost (white)",
+   "alter": "erwachsen",
+   "haut": "#dfe6ff",
+   "haare": "lang",
+   "haarfarbe": "#1d1d2a",
+   "augenfarbe": "#3a2f6a",
+   "oberteil": "#f2f2f6",
+   "aermel": "lang",
+   "hose": "#f2f2f6",
+   "schuhe": "#d8dcea",
+   "extras": [
+    "robe",
+    "geisterhut"
+   ],
+   "extra_farbe": "#eef0f8"
+  },
+  "geist_s": {
+   "name": "Ghost (black)",
+   "alter": "erwachsen",
+   "groesse": 0.94,
+   "haut": "#a9b0d8",
+   "haare": "kurz",
+   "haarfarbe": "#14141c",
+   "augenfarbe": "#c8102a",
+   "oberteil": "#2a2c3c",
+   "aermel": "lang",
+   "hose": "#2a2c3c",
+   "schuhe": "#1a1c28",
+   "extras": [
+    "robe",
+    "geisterhut"
+   ],
+   "extra_farbe": "#2e3146"
+  },
+  "richter": {
+   "name": "King of the Dead",
+   "alter": "erwachsen",
+   "groesse": 1.25,
+   "haut": "#7f6ab8",
+   "haare": "glatze",
+   "haarfarbe": "#1d1a2b",
+   "augenfarbe": "#c8a010",
+   "oberteil": "#2a5a4a",
+   "aermel": "lang",
+   "hose": "#2a5a4a",
+   "schuhe": "#1a1c28",
+   "extras": [
+    "robe",
+    "perlenkrone",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#2a5a4a"
+  },
+  "schreiber": {
+   "name": "Clerk of the dead",
+   "alter": "erwachsen",
+   "groesse": 0.95,
+   "haut": "#b8c8e8",
+   "haare": "glatze",
+   "haarfarbe": "#22222c",
+   "augenfarbe": "#2a2a4a",
+   "oberteil": "#4a3a6a",
+   "aermel": "lang",
+   "hose": "#4a3a6a",
+   "schuhe": "#1a1c28",
+   "extras": [
+    "robe",
+    "beamtenhut"
+   ],
+   "extra_farbe": "#4a3a6a"
+  },
+  "wache": {
+   "name": "Heaven guard",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#2b5fb0",
+   "aermel": "lang",
+   "hose": "#2b5fb0",
+   "schuhe": "#cfd8e6",
+   "extras": [
+    "silberruestung",
+    "helm"
+   ],
+   "extra_farbe": "#f2b632"
+  },
+  "k2": {
+   "name": "Monkey King (copy)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "schopf": false,
+   "extras": [
+    "blattkrone",
+    "schal",
+    "blattrock"
+   ],
+   "extra_farbe": "rot"
+  },
+  "k3": {
+   "name": "Monkey King (copy)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "schopf": false,
+   "extras": [
+    "blattkrone",
+    "schal",
+    "blattrock"
+   ],
+   "extra_farbe": "rot"
+  },
+  "k4": {
+   "name": "Monkey King (copy)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "schopf": false,
+   "extras": [
+    "blattkrone",
+    "schal",
+    "blattrock"
+   ],
+   "extra_farbe": "rot"
+  },
+  "k5": {
+   "name": "Monkey King (copy)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "unterteil": "badehose",
+   "schopf": false,
+   "extras": [
+    "blattkrone",
+    "schal",
+    "blattrock"
+   ],
+   "extra_farbe": "rot"
+  }
+ },
+ "szenen": [
+  {
+   "id": "start",
+   "von": 0,
+   "ort": {
+    "name": "totenamt"
+   },
+   "licht": "totenlicht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      1.22,
+      -2.05
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    },
+    "geist_w": {
+     "pos": [
+      -1.5,
+      0,
+      -0.35
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 25
+    },
+    "geist_s": {
+     "pos": [
+      1.55,
+      0,
+      -0.35
+     ],
+     "ausdruck": "schock",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bu",
+     "typ": "seelenbuch",
+     "pos": [
+      0,
+      1.24,
+      -1.42
+     ],
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "ausdruck": "grinsen",
+     "von": "S01~deleted"
+    },
+    {
+     "wer": "geist_w",
+     "was": "haende_hoch",
+     "von": "S01~deleted",
+     "dauer": 1.4
+    },
+    {
+     "wer": "geist_w",
+     "ausdruck": "kinnlade",
+     "von": "S01~deleted+0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bu",
+     "von": "S01~deleted-0.05",
+     "dauer": 0.32,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "DELETE DEATH?",
+     "von": 0.08,
+     "bis": "S02-0.2",
+     "text2": "BookOfTheDead.exe",
+     "knoepfe": "YES|YES",
+     "bild_y": 0.17,
+     "breite": 0.8
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S01~deleted+0.2",
+     "dauer": 0.35,
+     "an": "bu",
+     "farbe": "#ff5a4a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.3,
+       2.9
+      ],
+      "blick": [
+       0,
+       2.2,
+       -1.6
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S01~death-0.12",
+     "kamera": {
+      "pos": [
+       0.05,
+       2.85,
+       0.35
+      ],
+      "blick": [
+       0,
+       2.72,
+       -2.0
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heim",
+   "von": "S02-0.16",
+   "ort": {
+    "name": "blumenberg",
+    "verwuestet": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "daemon": {
+     "pos": [
+      0.35,
+      0,
+      -1.7
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    },
+    "affe2": {
+     "pos": [
+      -1.5,
+      0,
+      -0.5
+     ],
+     "ausdruck": "heulen",
+     "richtung": 30
+    },
+    "affe3": {
+     "pos": [
+      1.95,
+      0,
+      -0.3
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": -35
+    },
+    "king": {
+     "pos": [
+      -0.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "schild",
+     "pos": [
+      -1.75,
+      0,
+      0.7
+     ],
+     "text": "MY HOUSE NOW",
+     "richtung": 20,
+     "breite": 1.25,
+     "bis": "S02~stolen-0.05"
+    },
+    {
+     "id": "p1",
+     "typ": "pfirsich",
+     "an": "daemon.hand_rechts",
+     "groesse": 2.2,
+     "bis": "S02~stolen-0.05"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "daemon",
+     "was": "lachen",
+     "von": "S02-0.1",
+     "dauer": 1.9
+    },
+    {
+     "wer": "king",
+     "was": "sofort_da",
+     "von": "S02~stolen-0.05",
+     "dauer": 0.05
+    },
+    {
+     "wer": "king",
+     "was": "landen",
+     "von": "S02~stolen+0.02",
+     "dauer": 0.42,
+     "hoehe": 5.5,
+     "art": "plumps"
+    },
+    {
+     "wer": "king",
+     "ausdruck": "wuetend",
+     "von": "S02~stolen+0.45"
+    },
+    {
+     "wer": "daemon",
+     "ausdruck": "baff",
+     "von": "S02~my"
+    },
+    {
+     "wer": "affe2",
+     "was": "jubeln",
+     "von": "S02~my+0.1",
+     "dauer": 1.2
+    },
+    {
+     "wer": "affe3",
+     "was": "jubeln",
+     "von": "S02~my+0.1",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "aura",
+     "von": "S02-0.1",
+     "dauer": 2.88,
+     "an": "daemon",
+     "staerke": 0.8,
+     "farbe": "#a03aff",
+     "farbe_innen": "#e0a0ff"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S02~stolen+0.34",
+     "dauer": 0.9,
+     "pos": [
+      -0.35,
+      0,
+      2.6
+     ],
+     "farbe": "#ffd08a",
+     "radius": 5,
+     "hoehe": 0.7
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S02~stolen+0.34",
+     "dauer": 0.91,
+     "pos": [
+      -0.35,
+      0.5,
+      2.6
+     ],
+     "anzahl": 90,
+     "radius": 2,
+     "farbe": "#ff9a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       5.0
+      ],
+      "blick": [
+       0.1,
+       1.45,
+       -1.6
+      ],
+      "fov": 47,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S02~stolen-0.06",
+     "kamera": {
+      "pos": [
+       -0.05,
+       0.95,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haar",
+   "von": "S03-0.18",
+   "ort": {
+    "name": "blumenberg",
+    "verwuestet": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "king": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "kopf_kratzen",
+     "von": "S03~pulled-0.35",
+     "dauer": 0.8
+    },
+    {
+     "wer": "king",
+     "ausdruck": "peinlich",
+     "von": "S03~pulled+0.05"
+    },
+    {
+     "wer": "king",
+     "was": "pusten",
+     "von": "S03~blew-0.28",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "tasten",
+     "text": "Ctrl C",
+     "von": "S03~pulled",
+     "bis": "S03~blew-0.1",
+     "bild_y": 0.14,
+     "breite": 0.62
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S03~blew",
+     "dauer": 0.56,
+     "pos": [
+      0,
+      1.45,
+      3.4
+     ],
+     "anzahl": 120,
+     "radius": 0.9,
+     "farbe": "#e09a4a",
+     "farbe2": "#ffd08a",
+     "steigen": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "nah",
+      "ziel": "king",
+      "bewegung": "leicht_ran",
+      "winkel": -10,
+      "freie_sicht": false
+     }
+    },
+    {
+     "von": "S03~blew-0.3",
+     "kamera": {
+      "pos": [
+       0.95,
+       1.4,
+       4.5
+      ],
+      "blick": [
+       0,
+       1.36,
+       2.6
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopie",
+   "von": "S04-0.18",
+   "ort": {
+    "name": "blumenberg",
+    "verwuestet": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "king": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    },
+    "k2": {
+     "pos": [
+      -1.15,
+      0,
+      2.2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 8,
+     "sichtbar": false
+    },
+    "k3": {
+     "pos": [
+      1.15,
+      0,
+      2.2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -8,
+     "sichtbar": false
+    },
+    "k4": {
+     "pos": [
+      -0.65,
+      0,
+      1.2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 4,
+     "sichtbar": false
+    },
+    "k5": {
+     "pos": [
+      0.65,
+      0,
+      1.2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -4,
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h",
+     "typ": "heer",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "art": "affen",
+     "reihen": 8,
+     "spalten": 12,
+     "abstand": 1.15,
+     "hoehe": 1.72,
+     "fahnen": false,
+     "tempo": 1.4,
+     "gang": 1,
+     "von": "S04~hundred"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k2",
+     "was": "erscheinen",
+     "von": "S04~paste",
+     "dauer": 0.25
+    },
+    {
+     "wer": "k3",
+     "was": "erscheinen",
+     "von": "S04~paste",
+     "dauer": 0.25
+    },
+    {
+     "wer": "k4",
+     "was": "erscheinen",
+     "von": "S04~paste+0.14",
+     "dauer": 0.25
+    },
+    {
+     "wer": "k5",
+     "was": "erscheinen",
+     "von": "S04~paste+0.14",
+     "dauer": 0.25
+    },
+    {
+     "wer": "king",
+     "was": "arme_ausbreiten",
+     "von": "S04~paste-0.1",
+     "dauer": 1.0
+    },
+    {
+     "wer": "king",
+     "was": "anime_kampfstellung",
+     "von": "S04~of",
+     "dauer": 0.9
+    },
+    {
+     "wer": "k2",
+     "was": "anime_kampfstellung",
+     "von": "S04~of",
+     "dauer": 0.9
+    },
+    {
+     "wer": "k3",
+     "was": "anime_kampfstellung",
+     "von": "S04~of",
+     "dauer": 0.9
+    },
+    {
+     "wer": "king",
+     "ausdruck": "schreien",
+     "von": "S04~of+0.05"
+    },
+    {
+     "wer": "k2",
+     "ausdruck": "schreien",
+     "von": "S04~of+0.05"
+    },
+    {
+     "wer": "k3",
+     "ausdruck": "schreien",
+     "von": "S04~of+0.05"
+    },
+    {
+     "wer": "k4",
+     "ausdruck": "schreien",
+     "von": "S04~of+0.05"
+    },
+    {
+     "wer": "k5",
+     "ausdruck": "schreien",
+     "von": "S04~of+0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "tasten",
+     "text": "Ctrl V",
+     "von": "S04~paste-0.02",
+     "bis": "S04~hundred-0.05",
+     "bild_y": 0.13,
+     "breite": 0.62
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "MONKEYS",
+     "von": "S04~hundred",
+     "bis": "S05-0.22",
+     "start": 1,
+     "ende": 100,
+     "vorzeichen": false,
+     "zaehlzeit": 0.6,
+     "bild_y": 0.13,
+     "breite": 0.72
+    },
+    {
+     "typ": "puff",
+     "von": "S04~hundred-0.05",
+     "dauer": 0.5,
+     "pos": [
+      0,
+      1,
+      -1
+     ],
+     "anzahl": 26,
+     "staerke": 2.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S04~hundred-0.05",
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "pos_ende": [
+       0,
+       4.4,
+       11.2
+      ],
+      "blick_ende": [
+       0,
+       1.5,
+       -1.5
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "cheat",
+   "von": "S05-0.18",
+   "ort": {
+    "name": "blumenberg",
+    "verwuestet": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "daemon": {
+     "pos": [
+      0,
+      0,
+      -1.7
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "king": {
+     "pos": [
+      -1.25,
+      0,
+      0.9
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 160
+    },
+    "k2": {
+     "pos": [
+      1.35,
+      0,
+      0.7
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 200
+    },
+    "k3": {
+     "pos": [
+      -2.3,
+      0,
+      0.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 130
+    },
+    "k4": {
+     "pos": [
+      2.3,
+      0,
+      -0.1
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 230
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "daemon",
+     "was": "zeigen",
+     "von": "S05~thats-0.1",
+     "dauer": 1.1,
+     "ziel": [
+      -1.0,
+      1.2,
+      3
+     ]
+    },
+    {
+     "wer": "daemon",
+     "ausdruck": "heulen",
+     "von": "S05~cheating"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "DEMON KING: he's using hacks!!",
+     "von": "S05~thats-0.05",
+     "bis": 11.43,
+     "bild_y": 0.13,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       3.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       -1.7
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S05~cheating-0.1",
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       0.9
+      ],
+      "blick": [
+       0,
+       2.45,
+       -1.7
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kampf1",
+   "von": "S05.ende+0.12",
+   "ort": {
+    "name": "blumenberg",
+    "verwuestet": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "daemon": {
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    },
+    "king": {
+     "pos": [
+      0,
+      0,
+      6.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    },
+    "k2": {
+     "pos": [
+      -1.5,
+      0,
+      6.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    },
+    "k3": {
+     "pos": [
+      1.5,
+      0,
+      6.9
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    },
+    "k4": {
+     "pos": [
+      -2.6,
+      0,
+      7.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    },
+    "k5": {
+     "pos": [
+      2.6,
+      0,
+      7.7
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "blitzschritt",
+     "von": "S05.ende+0.14",
+     "dauer": 0.5,
+     "ziel": [
+      0,
+      1.75,
+      -1.5
+     ],
+     "hoehe": 1.75,
+     "bogen": 0.9
+    },
+    {
+     "wer": "k2",
+     "was": "blitzschritt",
+     "von": "S05.ende+0.30",
+     "dauer": 0.7,
+     "ziel": [
+      -1.6,
+      0,
+      -1.4
+     ],
+     "bogen": 0.4
+    },
+    {
+     "wer": "k3",
+     "was": "blitzschritt",
+     "von": "S05.ende+0.35",
+     "dauer": 0.7,
+     "ziel": [
+      1.6,
+      0,
+      -1.3
+     ],
+     "bogen": 0.4
+    },
+    {
+     "wer": "k4",
+     "was": "blitzschritt",
+     "von": "S05.ende+0.40",
+     "dauer": 0.7,
+     "ziel": [
+      -2.6,
+      0,
+      -0.6
+     ],
+     "bogen": 0.4
+    },
+    {
+     "wer": "k5",
+     "was": "blitzschritt",
+     "von": "S05.ende+0.45",
+     "dauer": 0.7,
+     "ziel": [
+      2.7,
+      0,
+      -0.5
+     ],
+     "bogen": 0.4
+    },
+    {
+     "wer": "daemon",
+     "was": "anime_ausholen",
+     "von": "S05.ende+0.14",
+     "dauer": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S05.ende+0.12",
+     "dauer": 0.52,
+     "farbe": "#ffd9a0",
+     "anzahl": 70,
+     "innen": 0.62,
+     "deckkraft": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.7,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       -2.0
+      ],
+      "fov": 54,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kampf2",
+   "von": "S05.ende+0.66",
+   "ort": {
+    "name": "blumenberg",
+    "verwuestet": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "daemon": {
+     "pos": [
+      0,
+      0,
+      -1.9
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "king": {
+     "pos": [
+      -1.0,
+      1.05,
+      -0.35
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "anime_schlag",
+     "von": "S05.ende+0.68",
+     "dauer": 0.55,
+     "staerke": 1.4
+    },
+    {
+     "wer": "king",
+     "ausdruck": "schreien",
+     "von": "S05.ende+0.7"
+    },
+    {
+     "wer": "daemon",
+     "was": "weggeschleudert",
+     "von": "S05.ende+1.08",
+     "dauer": 0.95,
+     "ziel": [
+      2.6,
+      0,
+      -6.2
+     ],
+     "bogen": 1.5,
+     "drehungen": 1
+    },
+    {
+     "wer": "daemon",
+     "ausdruck": "heulen",
+     "von": "S05.ende+1.08"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S05.ende+0.88",
+     "dauer": 0.26,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S05.ende+1.13",
+     "dauer": 0.27,
+     "pos": [
+      -0.2,
+      2.4,
+      -1.0
+     ],
+     "farbe": "#ffb02a",
+     "staerke": 1.3
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S05.ende+1.18",
+     "dauer": 0.22,
+     "pos": [
+      0,
+      1.8,
+      -1.6
+     ],
+     "farbe": "#ffd08a",
+     "radius": 6,
+     "hoehe": 0.4,
+     "boden": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.55,
+       1.45,
+       3.1
+      ],
+      "blick": [
+       -0.3,
+       2.05,
+       -1.2
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kampf3",
+   "von": "S05.ende+1.42",
+   "ort": {
+    "name": "blumenberg",
+    "verwuestet": true
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "daemon": {
+     "pos": [
+      0.2,
+      0,
+      -1.0
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    },
+    "k2": {
+     "pos": [
+      -1.35,
+      0,
+      0.75
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 150
+    },
+    "k3": {
+     "pos": [
+      1.55,
+      0,
+      0.7
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -150
+    },
+    "k4": {
+     "pos": [
+      -0.35,
+      0,
+      1.45
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 175
+    },
+    "king": {
+     "pos": [
+      0.2,
+      6.4,
+      -0.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sws",
+     "typ": "prunkwaffe",
+     "an": "daemon.hand_rechts",
+     "laenge": 2.6,
+     "art": "hammer"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "daemon",
+     "was": "anime_drehschlag",
+     "von": "S05.ende+1.44",
+     "dauer": 0.6
+    },
+    {
+     "wer": "k2",
+     "was": "sofort_weg",
+     "von": "S05.ende+1.66",
+     "dauer": 0.05
+    },
+    {
+     "wer": "k4",
+     "was": "sofort_weg",
+     "von": "S05.ende+1.76",
+     "dauer": 0.05
+    },
+    {
+     "wer": "k3",
+     "was": "sofort_weg",
+     "von": "S05.ende+1.86",
+     "dauer": 0.05
+    },
+    {
+     "wer": "king",
+     "was": "landen",
+     "von": "S05.ende+1.86",
+     "dauer": 0.55,
+     "hoehe": 2.35,
+     "art": "plumps"
+    },
+    {
+     "wer": "daemon",
+     "was": "umfallen",
+     "von": "S05.ende+2.18",
+     "dauer": 0.5,
+     "nach": "vorne"
+    },
+    {
+     "wer": "daemon",
+     "ausdruck": "ko",
+     "von": "S05.ende+2.2"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S05.ende+1.64",
+     "dauer": 0.5,
+     "pos": [
+      -1.35,
+      0.9,
+      0.75
+     ],
+     "anzahl": 16,
+     "staerke": 1.5
+    },
+    {
+     "typ": "puff",
+     "von": "S05.ende+1.74",
+     "dauer": 0.5,
+     "pos": [
+      -0.35,
+      0.9,
+      1.45
+     ],
+     "anzahl": 16,
+     "staerke": 1.5
+    },
+    {
+     "typ": "puff",
+     "von": "S05.ende+1.84",
+     "dauer": 0.5,
+     "pos": [
+      1.55,
+      0.9,
+      0.7
+     ],
+     "anzahl": 16,
+     "staerke": 1.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MISS",
+     "von": "S05.ende+1.66",
+     "bis": "S05.ende+2.04",
+     "bild_y": 0.14,
+     "breite": 0.5,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "manga",
+     "von": "S05.ende+2.1",
+     "dauer": 0.18
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S05.ende+2.27",
+     "dauer": 0.36,
+     "pos": [
+      0.2,
+      2.6,
+      -0.7
+     ],
+     "farbe": "#ffb02a",
+     "staerke": 1.3
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S05.ende+2.3",
+     "dauer": 0.33,
+     "pos": [
+      0.2,
+      0.02,
+      -0.4
+     ],
+     "farbe": "#ffb02a",
+     "radius": 3.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       5.6
+      ],
+      "blick": [
+       0.15,
+       1.9,
+       -0.4
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieg",
+   "von": "S06-0.2",
+   "ort": {
+    "name": "blumenberg",
+    "verwuestet": true
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "daemon": {
+     "pos": [
+      0.1,
+      0,
+      0.2
+     ],
+     "ausdruck": "ko",
+     "richtung": 90,
+     "haltung": "liegen"
+    },
+    "king": {
+     "pos": [
+      0,
+      0.62,
+      0.35
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "k2": {
+     "pos": [
+      -1.5,
+      0,
+      0.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 15
+    },
+    "k3": {
+     "pos": [
+      1.55,
+      0,
+      0.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": -15
+    },
+    "affe3": {
+     "pos": [
+      -0.9,
+      0,
+      1.5
+     ],
+     "ausdruck": "freude",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sw",
+     "typ": "bruchschwert",
+     "an": "king.hand_rechts",
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "anime_siegerpose",
+     "von": "S06-0.1",
+     "dauer": 2.2,
+     "hand": "rechts"
+    },
+    {
+     "wer": "k2",
+     "was": "jubeln",
+     "von": "S06-0.1",
+     "dauer": 2.6
+    },
+    {
+     "wer": "k3",
+     "was": "jubeln",
+     "von": "S06",
+     "dauer": 2.6
+    },
+    {
+     "wer": "affe3",
+     "was": "jubeln",
+     "von": "S06",
+     "dauer": 2.2
+    },
+    {
+     "wer": "king",
+     "ausdruck": "kinnlade",
+     "von": "S06~broke+0.02"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S06-0.1",
+     "dauer": 1.7,
+     "pos": [
+      0,
+      4,
+      1
+     ],
+     "anzahl": 110
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sw",
+     "von": "S06~broke-0.02",
+     "dauer": 0.55,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "SWORD DURABILITY",
+     "von": "S06~sword-0.1",
+     "bis": "S07-0.22",
+     "start": 100,
+     "ende": 0,
+     "zaehlzeit": 0.42,
+     "bild_y": 0.13,
+     "breite": 0.84,
+     "balkenfarbe": "#ff4a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0.3
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S06~sword-0.1",
+     "kamera": {
+      "pos": [
+       -0.35,
+       2.15,
+       3.1
+      ],
+      "blick": [
+       -0.22,
+       2.5,
+       0.35
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tauchen",
+   "von": "S07-0.18",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "meer",
+    "tiefe": 3.2
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "king": {
+     "pos": [
+      -1.8,
+      3.6,
+      -1.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 60
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "fliegen_zu",
+     "von": "S07-0.05",
+     "dauer": 1.15,
+     "ziel": [
+      0.9,
+      -3.0,
+      0.6
+     ],
+     "hoehe": -3.0,
+     "bogen": 1.9,
+     "stil": "superheld"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S07~visited+0.42",
+     "dauer": 0.16,
+     "pos": [
+      0.9,
+      -2.4,
+      0.6
+     ],
+     "anzahl": 190,
+     "staerke": 3.0
+    },
+    {
+     "typ": "tempo_linien",
+     "von": "S07-0.1",
+     "dauer": 0.8,
+     "an": "king"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.4,
+       9.0
+      ],
+      "blick": [
+       -0.1,
+       -0.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "palast",
+   "von": "S07~Dragon-0.1",
+   "ort": {
+    "name": "drachenpalast"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "king": {
+     "pos": [
+      1.0,
+      0.5,
+      7.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    },
+    "drache": {
+     "spot": "thron",
+     "ausdruck": "stolz",
+     "richtung": 20
+    },
+    "fisch1": {
+     "pos": [
+      -1.55,
+      0,
+      -1.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 10
+    },
+    "fisch2": {
+     "pos": [
+      -5.0,
+      0,
+      -1.7
+     ],
+     "ausdruck": "neutral",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fi1",
+     "typ": "fischschwarm",
+     "pos": [
+      0,
+      2.6,
+      -2
+     ],
+     "anzahl": 22,
+     "radius": 6,
+     "hoehe": 3,
+     "tempo": 0.4
+    },
+    {
+     "id": "fi2",
+     "typ": "fischschwarm",
+     "pos": [
+      1.5,
+      1.4,
+      3.5
+     ],
+     "anzahl": 9,
+     "radius": 2.4,
+     "hoehe": 1.6,
+     "tempo": 0.5,
+     "masse": 0.8
+    },
+    {
+     "id": "pil",
+     "typ": "goldstab",
+     "spot": "saeule",
+     "laenge": 9.5,
+     "dicke": 15,
+     "gluehen": 0.02
+    },
+    {
+     "id": "dz",
+     "typ": "prunkwaffe",
+     "an": "fisch1.hand_rechts",
+     "laenge": 2.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "schweben_zu",
+     "von": "S07~Dragon-0.1",
+     "dauer": 2.0,
+     "ziel": [
+      -1.6,
+      0,
+      1.6
+     ],
+     "hoehe": 0.05,
+     "tempo": 3.6,
+     "ausrichten": false,
+     "drehen": 0,
+     "taumeln": 0.1
+    },
+    {
+     "wer": "drache",
+     "was": "winken",
+     "von": "S07~under-0.1",
+     "dauer": 1.4
+    },
+    {
+     "wer": "drache",
+     "ausdruck": "freude",
+     "von": "S07~under-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "blasen",
+     "von": "S07~Dragon-0.1",
+     "dauer": 2.0,
+     "pos": [
+      0.2,
+      1.2,
+      5.5
+     ],
+     "anzahl": 50,
+     "staerke": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.9,
+       13.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       -3
+      ],
+      "pos_ende": [
+       0.0,
+       3.4,
+       11.0
+      ],
+      "blick_ende": [
+       -0.6,
+       2.7,
+       -3
+      ],
+      "fov": 50
+     }
+    },
+    {
+     "von": "S07~under+0.2",
+     "kamera": {
+      "pos": [
+       -2.1,
+       1.9,
+       0.9
+      ],
+      "blick": [
+       -3.35,
+       2.45,
+       -3.0
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwer",
+   "von": "S08-0.18",
+   "ort": {
+    "name": "drachenpalast"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "fisch1": {
+     "pos": [
+      -0.75,
+      0,
+      1.5
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 35
+    },
+    "fisch2": {
+     "pos": [
+      0.75,
+      0,
+      1.4
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": -35
+    },
+    "king": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fi1",
+     "typ": "fischschwarm",
+     "pos": [
+      0,
+      2.6,
+      -2
+     ],
+     "anzahl": 22,
+     "radius": 6,
+     "hoehe": 3,
+     "tempo": 0.4
+    },
+    {
+     "id": "fi2",
+     "typ": "fischschwarm",
+     "pos": [
+      1.5,
+      1.4,
+      3.5
+     ],
+     "anzahl": 9,
+     "radius": 2.4,
+     "hoehe": 1.6,
+     "tempo": 0.5,
+     "masse": 0.8
+    },
+    {
+     "id": "w1",
+     "typ": "prunkwaffe",
+     "pos": [
+      0,
+      0.05,
+      1.5
+     ],
+     "laenge": 2.9,
+     "art": "dreizack",
+     "bis": "S08~got-0.05"
+    },
+    {
+     "id": "w2",
+     "typ": "prunkwaffe",
+     "an": "king.hand_rechts",
+     "laenge": 2.4,
+     "art": "dreizack",
+     "von": "S08~got-0.05"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "fisch1",
+     "was": "gegenstemmen",
+     "von": "S08-0.18",
+     "dauer": 1.0,
+     "hoehe": 1.2
+    },
+    {
+     "wer": "fisch2",
+     "was": "gegenstemmen",
+     "von": "S08-0.18",
+     "dauer": 1.0,
+     "hoehe": 1.2
+    },
+    {
+     "wer": "king",
+     "was": "sofort_da",
+     "von": "S08~got-0.05",
+     "dauer": 0.05
+    },
+    {
+     "wer": "king",
+     "was": "anime_siegerpose",
+     "von": "S08~got+0.02",
+     "dauer": 1.5,
+     "hand": "rechts"
+    },
+    {
+     "wer": "fisch1",
+     "was": "umfallen",
+     "von": "S08~got-0.05",
+     "dauer": 0.6
+    },
+    {
+     "wer": "fisch2",
+     "was": "umfallen",
+     "von": "S08~got",
+     "dauer": 0.6
+    },
+    {
+     "wer": "king",
+     "ausdruck": "gelangweilt",
+     "von": "S08~got+0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3,600 LBS",
+     "von": "S08-0.1",
+     "bis": "S08~got-0.1",
+     "bild_y": 0.13,
+     "breite": 0.62
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BORING.",
+     "von": "S08~anything",
+     "bis": "S09-0.2",
+     "bild_y": 0.13,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       5.3
+      ],
+      "blick": [
+       0,
+       1.35,
+       1.5
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S08~got-0.05",
+     "kamera": {
+      "pos": [
+       0.1,
+       1.45,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.0
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mehr",
+   "von": "S09-0.18",
+   "ort": {
+    "name": "drachenpalast"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "king": {
+     "pos": [
+      0.35,
+      0,
+      1.8
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": -8
+    },
+    "drache": {
+     "pos": [
+      -1.05,
+      0,
+      0.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fi1",
+     "typ": "fischschwarm",
+     "pos": [
+      0,
+      2.6,
+      -2
+     ],
+     "anzahl": 22,
+     "radius": 6,
+     "hoehe": 3,
+     "tempo": 0.4
+    },
+    {
+     "id": "fi2",
+     "typ": "fischschwarm",
+     "pos": [
+      1.5,
+      1.4,
+      3.5
+     ],
+     "anzahl": 9,
+     "radius": 2.4,
+     "hoehe": 1.6,
+     "tempo": 0.5,
+     "masse": 0.8
+    },
+    {
+     "id": "w3",
+     "typ": "prunkwaffe",
+     "an": "king.hand_links",
+     "laenge": 3.6,
+     "art": "hammer"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "anime_siegerpose",
+     "von": "S09-0.15",
+     "dauer": 1.2,
+     "hand": "links"
+    },
+    {
+     "wer": "king",
+     "ausdruck": "gelangweilt",
+     "von": "S09-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "7,200 LBS",
+     "von": "S09-0.1",
+     "bis": "S10-0.22",
+     "bild_y": 0.72,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.2,
+       6.0
+      ],
+      "blick": [
+       -0.1,
+       1.9,
+       1.0
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "saeule",
+   "von": "S10-0.18",
+   "ort": {
+    "name": "drachenpalast"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "king": {
+     "pos": [
+      1.7,
+      0,
+      0.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 165
+    },
+    "drache": {
+     "pos": [
+      0.2,
+      0,
+      -0.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 120
+    },
+    "fisch2": {
+     "pos": [
+      4.6,
+      0,
+      -1.1
+     ],
+     "ausdruck": "schock",
+     "richtung": 215
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fi1",
+     "typ": "fischschwarm",
+     "pos": [
+      0,
+      2.6,
+      -2
+     ],
+     "anzahl": 22,
+     "radius": 6,
+     "hoehe": 3,
+     "tempo": 0.4
+    },
+    {
+     "id": "fi2",
+     "typ": "fischschwarm",
+     "pos": [
+      1.5,
+      1.4,
+      3.5
+     ],
+     "anzahl": 9,
+     "radius": 2.4,
+     "hoehe": 1.6,
+     "tempo": 0.5,
+     "masse": 0.8
+    },
+    {
+     "id": "pil",
+     "typ": "goldstab",
+     "spot": "saeule",
+     "laenge": 9.5,
+     "dicke": 15,
+     "gluehen": 0.03,
+     "bis": "S10~began"
+    },
+    {
+     "id": "pil2",
+     "typ": "goldstab",
+     "spot": "saeule",
+     "laenge": 9.5,
+     "dicke": 15,
+     "gluehen": 0.75,
+     "von": "S10~began"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "anschauen",
+     "von": "S10+0.1",
+     "dauer": 2.4,
+     "ziel": [
+      2.8,
+      6,
+      -3.9
+     ]
+    },
+    {
+     "wer": "drache",
+     "was": "anschauen",
+     "von": "S10+0.2",
+     "dauer": 2.4,
+     "ziel": [
+      2.8,
+      6,
+      -3.9
+     ]
+    },
+    {
+     "wer": "fisch2",
+     "was": "zittern",
+     "von": "S10~began",
+     "dauer": 1.4
+    },
+    {
+     "wer": "king",
+     "was": "drehen",
+     "von": "S10~glow-0.15",
+     "dauer": 0.35,
+     "zu": [
+      1.2,
+      1.6,
+      6
+     ]
+    },
+    {
+     "wer": "king",
+     "ausdruck": "stern_augen",
+     "von": "S10~glow+0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "von": "S10~began",
+     "dauer": 1.22,
+     "pos": [
+      2.8,
+      0,
+      -3.9
+     ],
+     "radius": 1.2,
+     "hoehe": 26,
+     "helligkeit": 0.4,
+     "licht": 0.8
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~began+0.02",
+     "dauer": 1.1,
+     "pos": [
+      2.8,
+      0.1,
+      -3.9
+     ],
+     "farbe": "#ffd97a",
+     "radius": 7,
+     "hoehe": 0.6
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S10~began",
+     "dauer": 1.22,
+     "pos": [
+      2.8,
+      3,
+      -3.4
+     ],
+     "anzahl": 170,
+     "radius": 2.6,
+     "steigen": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "PILLAR is now online",
+     "von": "S10~began+0.25",
+     "bis": "S11-0.22",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.9,
+       0.7,
+       5.6
+      ],
+      "blick": [
+       2.3,
+       3.6,
+       -3.6
+      ],
+      "fov": 58,
+      "bewegung": "kippen"
+     }
+    },
+    {
+     "von": "S10~glow-0.2",
+     "kamera": {
+      "pos": [
+       1.15,
+       1.35,
+       3.4
+      ],
+      "blick": [
+       1.75,
+       1.75,
+       0.2
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warten",
+   "von": "S11-0.16",
+   "ort": {
+    "name": "drachenpalast"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "king": {
+     "pos": [
+      2.5,
+      0,
+      -1.2
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 185
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fi1",
+     "typ": "fischschwarm",
+     "pos": [
+      0,
+      2.6,
+      -2
+     ],
+     "anzahl": 22,
+     "radius": 6,
+     "hoehe": 3,
+     "tempo": 0.4
+    },
+    {
+     "id": "fi2",
+     "typ": "fischschwarm",
+     "pos": [
+      1.5,
+      1.4,
+      3.5
+     ],
+     "anzahl": 9,
+     "radius": 2.4,
+     "hoehe": 1.6,
+     "tempo": 0.5,
+     "masse": 0.8
+    },
+    {
+     "id": "pil2",
+     "typ": "goldstab",
+     "spot": "saeule",
+     "laenge": 9.5,
+     "dicke": 15,
+     "gluehen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "offene_haende",
+     "von": "S11~waited",
+     "dauer": 1.2
+    },
+    {
+     "wer": "king",
+     "was": "anschauen",
+     "von": "S11+0.05",
+     "dauer": 1.9,
+     "ziel": [
+      2.8,
+      7,
+      -3.9
+     ]
+    },
+    {
+     "wer": "king",
+     "was": "drehen",
+     "von": "S11~for-0.2",
+     "dauer": 0.4,
+     "zu": [
+      1.6,
+      1.5,
+      3
+     ]
+    },
+    {
+     "wer": "king",
+     "ausdruck": "geruehrt",
+     "von": "S11~for+0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAST SEEN: 1,000 YEARS AGO",
+     "von": "S11~waited-0.05",
+     "bis": "S11~for-0.15",
+     "bild_y": 0.12,
+     "breite": 0.92
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S11-0.1",
+     "dauer": 2.9,
+     "pos": [
+      2.6,
+      1.6,
+      -2.2
+     ],
+     "anzahl": 110,
+     "radius": 1.8,
+     "steigen": 0.4
+    },
+    {
+     "typ": "herzen",
+     "von": "S11~someone",
+     "dauer": 0.74,
+     "an": "king.oben",
+     "anzahl": 7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       3.5,
+       1.2,
+       2.6
+      ],
+      "blick": [
+       2.7,
+       2.9,
+       -3.4
+      ],
+      "pos_ende": [
+       3.1,
+       1.1,
+       1.8
+      ],
+      "blick_ende": [
+       2.7,
+       2.4,
+       -3.2
+      ],
+      "fov": 56
+     }
+    },
+    {
+     "von": "S11~for-0.2",
+     "kamera": {
+      "pos": [
+       2.0,
+       1.45,
+       1.2
+      ],
+      "blick": [
+       2.45,
+       1.42,
+       -1.2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleiner",
+   "von": "S12-0.16",
+   "ort": {
+    "name": "drachenpalast"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "king": {
+     "pos": [
+      1.9,
+      0,
+      0.4
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    },
+    "gold": {
+     "pos": [
+      1.9,
+      0,
+      0.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fi1",
+     "typ": "fischschwarm",
+     "pos": [
+      0,
+      2.6,
+      -2
+     ],
+     "anzahl": 22,
+     "radius": 6,
+     "hoehe": 3,
+     "tempo": 0.4
+    },
+    {
+     "id": "fi2",
+     "typ": "fischschwarm",
+     "pos": [
+      1.5,
+      1.4,
+      3.5
+     ],
+     "anzahl": 9,
+     "radius": 2.4,
+     "hoehe": 1.6,
+     "tempo": 0.5,
+     "masse": 0.8
+    },
+    {
+     "id": "pil3",
+     "typ": "goldstab",
+     "pos": [
+      2.9,
+      0,
+      -2.6
+     ],
+     "laenge": 9.5,
+     "dicke": 15,
+     "gluehen": 0.55,
+     "klein": 0.03,
+     "gross": true,
+     "bis": "S12~it+0.05"
+    },
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "gold.hand_rechts",
+     "laenge": 2.1,
+     "dicke": 1.2,
+     "gluehen": 0.35,
+     "von": "S12~it+0.05"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "king",
+     "was": "melden",
+     "von": "S12~smaller-0.25",
+     "dauer": 0.9
+    },
+    {
+     "wer": "king",
+     "was": "sofort_weg",
+     "von": "S12~it+0.04",
+     "dauer": 0.05
+    },
+    {
+     "wer": "gold",
+     "was": "sofort_da",
+     "von": "S12~it+0.04",
+     "dauer": 0.05
+    },
+    {
+     "wer": "gold",
+     "was": "stab_wirbeln",
+     "von": "S12~it+0.1",
+     "dauer": 1.2,
+     "tempo": 2.6
+    },
+    {
+     "wer": "gold",
+     "ausdruck": "jubel",
+     "von": "S12~it+0.15"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "pil3",
+     "von": "S12~smaller+0.05",
+     "dauer": 0.62,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S12~it-0.02",
+     "dauer": 0.35,
+     "an": "gold.brust",
+     "farbe": "#ffe08a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S12~it",
+     "dauer": 0.71,
+     "an": "gold",
+     "farbe": "#ffd97a",
+     "radius": 4,
+     "hoehe": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VOICE CONTROL: ON",
+     "von": "S12+0.05",
+     "bis": "S12~it-0.05",
+     "bild_y": 0.13,
+     "breite": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "NEW SKIN UNLOCKED",
+     "von": "S12~it+0.08",
+     "bis": "S13-0.2",
+     "text2": "GOLD ARMOR",
+     "bild_y": 0.13,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       1.3,
+       5.8
+      ],
+      "blick": [
+       2.3,
+       2.3,
+       -1.0
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S12~it-0.05",
+     "kamera": {
+      "pos": [
+       1.95,
+       1.3,
+       4.6
+      ],
+      "blick": [
+       1.9,
+       1.42,
+       0.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohr",
+   "von": "S13-0.16",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "heute": {
+     "pos": [
+      0,
+      0,
+      4.2
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "notiz": "Rahmen „heute“: die kleine Affenhand will den Stab haben – Hinweis auf Teil 8.",
+   "requisiten": [
+    {
+     "id": "hand",
+     "typ": "affenhand",
+     "pos": [
+      -0.62,
+      0.94,
+      5.5
+     ],
+     "groesse": 0.6,
+     "richtung": 20,
+     "winken": 1
+    },
+    {
+     "id": "mini",
+     "typ": "goldstab",
+     "pos": [
+      0.62,
+      1.02,
+      5.0
+     ],
+     "laenge": 0.52,
+     "dicke": 0.6,
+     "gluehen": 0.12
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "heute",
+     "ausdruck": "zwinkern",
+     "von": "S13~ear-0.05"
+    },
+    {
+     "wer": "heute",
+     "was": "melden",
+     "von": "S13+0.05",
+     "dauer": 1.2,
+     "hand": "links"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "mini",
+     "von": "S13~keep+0.12",
+     "dauer": 0.5,
+     "nach": [
+      0.36,
+      1.42,
+      4.3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "sterne",
+     "von": "S13~ear",
+     "dauer": 0.6,
+     "pos": [
+      0.4,
+      1.5,
+      4.4
+     ],
+     "anzahl": 6,
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STORAGE: 1 EAR",
+     "von": "S13~in-0.05",
+     "bis": "S14-0.2",
+     "bild_y": 0.12,
+     "breite": 0.72
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.55,
+       6.5
+      ],
+      "blick": [
+       0,
+       1.32,
+       4.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S14-0.16",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0.1,
+      0,
+      1.6
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 90,
+     "haltung": "liegen"
+    },
+    "geist_w": {
+     "pos": [
+      -0.72,
+      0,
+      0.35
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 12,
+     "sichtbar": false
+    },
+    "geist_s": {
+     "pos": [
+      0.85,
+      0,
+      0.2
+     ],
+     "ausdruck": "fies",
+     "richtung": -12,
+     "sichtbar": false
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "geist_w",
+     "was": "erscheinen",
+     "von": "S14~two-0.1",
+     "dauer": 0.45
+    },
+    {
+     "wer": "geist_s",
+     "was": "erscheinen",
+     "von": "S14~two+0.05",
+     "dauer": 0.45
+    },
+    {
+     "wer": "geist_w",
+     "was": "schweben",
+     "von": "S14~two+0.45",
+     "dauer": 2.0,
+     "hoehe": 0.35,
+     "drehen": 0,
+     "taumeln": 0.05
+    },
+    {
+     "wer": "geist_s",
+     "was": "schweben",
+     "von": "S14~two+0.6",
+     "dauer": 2.0,
+     "hoehe": 0.3,
+     "drehen": 0,
+     "taumeln": 0.05
+    },
+    {
+     "wer": "geist_w",
+     "was": "anschauen",
+     "von": "S14~came",
+     "dauer": 1.0,
+     "ziel": "gold"
+    },
+    {
+     "wer": "geist_s",
+     "was": "anschauen",
+     "von": "S14~came",
+     "dauer": 1.0,
+     "ziel": "gold"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "rauch",
+     "von": "S14~night",
+     "dauer": 1.87,
+     "pos": [
+      0,
+      0.1,
+      0.2
+     ],
+     "anzahl": 34,
+     "staerke": 0.7,
+     "farbe": "#39406e"
+    },
+    {
+     "typ": "leuchten",
+     "von": "S14~two",
+     "dauer": 1.4,
+     "an": "geist_s.augen",
+     "farbe": "#ff3a3a",
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.75,
+       5.2
+      ],
+      "blick": [
+       0,
+       0.55,
+       1.4
+      ],
+      "pos_ende": [
+       0.2,
+       0.7,
+       4.7
+      ],
+      "blick_ende": [
+       0,
+       1.35,
+       0.8
+      ],
+      "fov": 48
+     }
+    },
+    {
+     "von": "S14~came-0.05",
+     "kamera": {
+      "pos": [
+       0.0,
+       0.95,
+       4.1
+      ],
+      "blick": [
+       0.05,
+       1.75,
+       0.25
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zeit",
+   "von": "S15-0.16",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "geist_w": {
+     "pos": [
+      -0.95,
+      0,
+      1.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 20
+    },
+    "geist_s": {
+     "pos": [
+      0.98,
+      0,
+      0.95
+     ],
+     "ausdruck": "fies",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "u",
+     "typ": "uhr",
+     "pos": [
+      -0.78,
+      1.52,
+      1.62
+     ],
+     "uhrzeit": "12:00",
+     "radius": 0.24
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "geist_w",
+     "was": "zeigen",
+     "von": "S15~your",
+     "dauer": 1.1,
+     "ziel": [
+      0,
+      1.5,
+      2.0
+     ]
+    },
+    {
+     "wer": "gold",
+     "was": "arme_verschraenken",
+     "von": "S15~your",
+     "dauer": 1.4
+    },
+    {
+     "wer": "gold",
+     "ausdruck": "genervt",
+     "von": "S15~your+0.05"
+    },
+    {
+     "wer": "geist_s",
+     "was": "winken",
+     "von": "S15~time",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "YOUR TIME IS UP|Please follow the ghosts.",
+     "von": "S15~your-0.05",
+     "bis": "S16-0.2",
+     "text2": "Death.exe",
+     "nacht": true,
+     "knoepfe": "OK|OK",
+     "bild_y": 0.18,
+     "breite": 0.84
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.55,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.4
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liste",
+   "von": "S16-0.18",
+   "ort": {
+    "name": "totenamt"
+   },
+   "licht": "totenlicht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    },
+    "richter": {
+     "spot": "richter",
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "schreiber": {
+     "spot": "schreiber",
+     "ausdruck": "gelangweilt",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wg1",
+     "typ": "wartegeister",
+     "pos": [
+      -4.4,
+      0,
+      1.2
+     ],
+     "anzahl": 6,
+     "abstand": 1.0
+    },
+    {
+     "id": "wg2",
+     "typ": "wartegeister",
+     "pos": [
+      4.4,
+      0,
+      0.8
+     ],
+     "anzahl": 6,
+     "abstand": 1.05
+    },
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "gold.hand_rechts",
+     "laenge": 2.1,
+     "dicke": 1.2,
+     "gluehen": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "hau_drauf",
+     "von": "S16~show-0.12",
+     "dauer": 0.6,
+     "staerke": 1.3
+    },
+    {
+     "wer": "richter",
+     "was": "erschrecken",
+     "von": "S16~show+0.15",
+     "dauer": 1.0
+    },
+    {
+     "wer": "richter",
+     "ausdruck": "kinnlade",
+     "von": "S16~me"
+    },
+    {
+     "wer": "schreiber",
+     "was": "erschrecken",
+     "von": "S16~show+0.15",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S16~show+0.14",
+     "dauer": 0.7,
+     "pos": [
+      0,
+      1.25,
+      -1.1
+     ],
+     "farbe": "#ffd97a",
+     "radius": 4,
+     "hoehe": 0.4,
+     "boden": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       3.1,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       -2.4
+      ],
+      "pos_ende": [
+       0.7,
+       2.6,
+       7.0
+      ],
+      "blick_ende": [
+       0,
+       2.2,
+       -2.2
+      ],
+      "fov": 50
+     }
+    },
+    {
+     "von": "S16~me-0.02",
+     "kamera": {
+      "pos": [
+       -0.75,
+       2.2,
+       0.15
+      ],
+      "blick": [
+       0,
+       2.2,
+       -2.9
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "buch",
+   "von": "S17-0.16",
+   "ort": {
+    "name": "totenamt"
+   },
+   "licht": "totenlicht",
+   "figuren": {
+    "richter": {
+     "spot": "richter",
+     "ausdruck": "besorgt",
+     "richtung": 0
+    },
+    "gold": {
+     "pos": [
+      -1.0,
+      0,
+      -0.35
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bu",
+     "typ": "seelenbuch",
+     "pos": [
+      0,
+      1.24,
+      -1.42
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "richter",
+     "was": "schieben",
+     "von": "S17-0.1",
+     "dauer": 1.0
+    },
+    {
+     "wer": "gold",
+     "was": "anschauen",
+     "von": "S17+0.1",
+     "dauer": 1.4,
+     "ziel": "bu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S17-0.1",
+     "dauer": 2.4,
+     "pos": [
+      0,
+      1.9,
+      -1.1
+     ],
+     "anzahl": 60,
+     "radius": 1.3,
+     "farbe": "#7dffb8",
+     "farbe2": "#d8ffe8",
+     "steigen": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.85,
+       3.0
+      ],
+      "blick": [
+       0.05,
+       1.95,
+       -1.8
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S17~found-0.05",
+     "kamera": {
+      "pos": [
+       0.42,
+       1.86,
+       0.62
+      ],
+      "blick": [
+       0.4,
+       1.68,
+       -1.3
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "del1",
+   "von": "S18-0.18",
+   "ort": {
+    "name": "totenamt"
+   },
+   "licht": "totenlicht",
+   "figuren": {
+    "richter": {
+     "spot": "richter",
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bu",
+     "typ": "seelenbuch",
+     "pos": [
+      0,
+      1.24,
+      -1.42
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "richter",
+     "ausdruck": "kinnlade",
+     "von": "S18+0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "DELETE WUKONG?",
+     "von": "S18-0.16",
+     "bis": 41.88,
+     "text2": "BookOfTheDead.exe",
+     "knoepfe": "YES|YES",
+     "bild_y": 0.17,
+     "breite": 0.82
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "bu",
+     "von": "S18+0.05",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S18+0.22",
+     "dauer": 0.3,
+     "pos": [
+      0.4,
+      1.75,
+      -1.0
+     ],
+     "farbe": "#ff5a4a",
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.95,
+       1.15
+      ],
+      "blick": [
+       0.38,
+       1.78,
+       -1.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "freund",
+   "von": "S19-0.2",
+   "ort": {
+    "name": "totenamt"
+   },
+   "licht": "totenlicht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      -0.35
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bf",
+     "typ": "seelenbuch",
+     "pos": [
+      0,
+      1.24,
+      -1.42
+     ],
+     "name": "BEST FRIEND",
+     "zeile": "TIME LEFT: 1 DAY",
+     "seite": "MONKEYS|PAGE 9"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "ausdruck": "entsetzt",
+     "von": "S19~found+0.05"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       2.1
+      ],
+      "blick": [
+       0,
+       1.42,
+       -0.35
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S19~my-0.05",
+     "kamera": {
+      "pos": [
+       0.42,
+       1.9,
+       0.75
+      ],
+      "blick": [
+       0.4,
+       1.68,
+       -1.3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "del2",
+   "von": "S20-0.2",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "freund_alt": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    },
+    "freund": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fall",
+     "typ": "wasserfall",
+     "spot": "wasserfall",
+     "hoehe": 9.5,
+     "breite": 2.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "freund_alt",
+     "was": "sofort_weg",
+     "von": "S20+0.14",
+     "dauer": 0.05
+    },
+    {
+     "wer": "freund",
+     "was": "sofort_da",
+     "von": "S20+0.14",
+     "dauer": 0.05
+    },
+    {
+     "wer": "freund",
+     "was": "jubeln",
+     "von": "S20+0.2",
+     "dauer": 0.7
+    },
+    {
+     "wer": "freund",
+     "ausdruck": "jubel",
+     "von": "S20+0.2"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "DELETE?",
+     "von": "S20-0.18",
+     "bis": "S21-0.2",
+     "text2": "TIME LEFT: 1 DAY",
+     "knoepfe": "YES|YES",
+     "bild_y": 0.17,
+     "breite": 0.7
+    },
+    {
+     "typ": "magie",
+     "von": "S20+0.05",
+     "dauer": 0.65,
+     "an": "freund",
+     "anzahl": 80,
+     "farbe": "#ffd23f",
+     "farbe2": "#8fffc0"
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S20+0.1",
+     "dauer": 0.3,
+     "an": "freund.brust",
+     "farbe": "#fff0b0",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       4.3
+      ],
+      "blick": [
+       0,
+       1.3,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S21-0.18",
+   "ort": {
+    "name": "totenamt",
+    "chaos": true
+   },
+   "licht": "totenlicht",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0.1,
+      0,
+      2.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    },
+    "richter": {
+     "spot": "richter",
+     "ausdruck": "heulen",
+     "richtung": 0
+    },
+    "schreiber": {
+     "spot": "schreiber2",
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bv",
+     "typ": "seelenbuch",
+     "pos": [
+      0,
+      1.24,
+      -1.42
+     ],
+     "viele": true
+    },
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "gold.hand_rechts",
+     "laenge": 2.1,
+     "dicke": 1.2,
+     "gluehen": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "richter",
+     "was": "haende_hoch",
+     "von": "S21~monkey",
+     "dauer": 1.4
+    },
+    {
+     "wer": "richter",
+     "ausdruck": "heulen",
+     "von": "S21~monkey+0.05"
+    },
+    {
+     "wer": "gold",
+     "was": "gehen_zu",
+     "von": "S21~monkey-0.05",
+     "dauer": 1.4,
+     "ziel": [
+      0.05,
+      0,
+      3.7
+     ],
+     "tempo": 1.1
+    },
+    {
+     "wer": "schreiber",
+     "was": "panikarme",
+     "von": "S21~monkey",
+     "dauer": 1.3,
+     "zurueckschauen": false
+    },
+    {
+     "wer": "gold",
+     "ausdruck": "frech",
+     "von": "S21~world"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bv",
+     "von": "S21-0.05",
+     "dauer": 1.15,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "MONKEYS SAVED",
+     "von": "S21~monkey",
+     "bis": "S22-0.2",
+     "start": 0,
+     "ende": 47000,
+     "zaehlzeit": 0.8,
+     "bild_y": 0.72,
+     "breite": 0.9
+    },
+    {
+     "typ": "konfetti",
+     "von": "S21~monkey-0.05",
+     "dauer": 1.28,
+     "pos": [
+      0,
+      4.4,
+      -0.8
+     ],
+     "anzahl": 130,
+     "farben": [
+      "#efe6cc",
+      "#d9c79a",
+      "#fbf4dd",
+      "#b5533f"
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.98,
+       1.05
+      ],
+      "blick": [
+       0,
+       1.75,
+       -1.35
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S21~monkey-0.05",
+     "kamera": {
+      "pos": [
+       0,
+       1.25,
+       6.9
+      ],
+      "blick": [
+       0,
+       1.75,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "petze1",
+   "von": "S22-0.18",
+   "ort": {
+    "name": "drachenpalast"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "drache": {
+     "pos": [
+      -1.6,
+      0,
+      0.8
+     ],
+     "ausdruck": "heulen",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fi1",
+     "typ": "fischschwarm",
+     "pos": [
+      0,
+      2.6,
+      -2
+     ],
+     "anzahl": 22,
+     "radius": 6,
+     "hoehe": 3,
+     "tempo": 0.4
+    },
+    {
+     "id": "fi2",
+     "typ": "fischschwarm",
+     "pos": [
+      1.5,
+      1.4,
+      3.5
+     ],
+     "anzahl": 9,
+     "radius": 2.4,
+     "hoehe": 1.6,
+     "tempo": 0.5,
+     "masse": 0.8
+    },
+    {
+     "id": "t1",
+     "typ": "sagentelefon",
+     "an": "drache.hand_rechts",
+     "art": "muschel",
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "drache",
+     "was": "telefonieren",
+     "von": "S22-0.15",
+     "dauer": 1.6
+    },
+    {
+     "wer": "drache",
+     "ausdruck": "heulen",
+     "von": "S22+0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CALLING HEAVEN…",
+     "von": "S22",
+     "bis": "S22~and-0.15",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.4,
+       1.9,
+       3.9
+      ],
+      "blick": [
+       -1.6,
+       2.0,
+       0.8
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "petze2",
+   "von": "S22~and-0.05",
+   "ort": {
+    "name": "totenamt",
+    "chaos": true
+   },
+   "licht": "totenlicht",
+   "figuren": {
+    "richter": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t2",
+     "typ": "sagentelefon",
+     "an": "richter.hand_rechts",
+     "art": "knochen",
+     "groesse": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "richter",
+     "was": "telefonieren",
+     "von": "S22~and",
+     "dauer": 1.8
+    },
+    {
+     "wer": "richter",
+     "ausdruck": "heulen",
+     "von": "S22~and+0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CALLING HEAVEN…",
+     "von": "S22~and+0.1",
+     "bis": "S22~called-0.15",
+     "bild_y": 0.12,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.95,
+       4.4
+      ],
+      "blick": [
+       0,
+       2.05,
+       1.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zentrale",
+   "von": "S22~called-0.08",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "palast"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "beamter": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      1.35
+     ],
+     "farbe": "#c8323a",
+     "breite": 1.7
+    },
+    {
+     "id": "g1",
+     "typ": "sagentelefon",
+     "pos": [
+      -0.42,
+      0.78,
+      1.4
+     ],
+     "art": "gold"
+    },
+    {
+     "id": "g2",
+     "typ": "sagentelefon",
+     "pos": [
+      0.42,
+      0.78,
+      1.4
+     ],
+     "art": "gold"
+    },
+    {
+     "id": "job",
+     "typ": "schild",
+     "pos": [
+      1.45,
+      0,
+      -0.5
+     ],
+     "text": "WE'RE HIRING",
+     "breite": 1.1,
+     "hoehe": 1.5,
+     "richtung": -15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "beamter",
+     "was": "kopf_halten",
+     "von": "S22~heaven",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "g1",
+     "von": "S22~called",
+     "dauer": 1.05,
+     "nach": [
+      -0.42,
+      0.78,
+      1.4
+     ],
+     "ausrichten": false,
+     "wackeln": 0.9
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "g2",
+     "von": "S22~called+0.1",
+     "dauer": 0.95,
+     "nach": [
+      0.42,
+      0.78,
+      1.4
+     ],
+     "ausrichten": false,
+     "wackeln": 0.9
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "2 NEW COMPLAINTS",
+     "von": "S22~called+0.05",
+     "bis": "S23-0.2",
+     "text2": "1 STAR. WORST MONKEY EVER.",
+     "bild_y": 0.13,
+     "breite": 0.92
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.6,
+       4.6
+      ],
+      "blick": [
+       0.2,
+       1.32,
+       0.5
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wut",
+   "von": "S23-0.18",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "thron"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "beamter": {
+     "pos": [
+      -0.95,
+      0,
+      1.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 10
+    },
+    "wache": {
+     "pos": [
+      1.0,
+      0,
+      1.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "beamter",
+     "was": "zittern",
+     "von": "S23-0.1",
+     "dauer": 1.6
+    },
+    {
+     "wer": "wache",
+     "was": "zittern",
+     "von": "S23-0.1",
+     "dauer": 1.6
+    },
+    {
+     "wer": "beamter",
+     "ausdruck": "panik",
+     "von": "S23"
+    },
+    {
+     "wer": "wache",
+     "ausdruck": "angst",
+     "von": "S23"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S23-0.1",
+     "dauer": 1.39,
+     "pos": [
+      0,
+      4.2,
+      -4.6
+     ],
+     "farbe": "#ff5a2a",
+     "kern": "#ffe0a0",
+     "radius": 3.0,
+     "anzahl": 9
+    },
+    {
+     "typ": "aura",
+     "von": "S23-0.1",
+     "dauer": 1.39,
+     "pos": [
+      0,
+      2.6,
+      -4.8
+     ],
+     "staerke": 2.2,
+     "farbe": "#ff3a1a",
+     "farbe_innen": "#ffb03a"
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S23~furious",
+     "dauer": 0.35,
+     "pos": [
+      0,
+      4.5,
+      -4.6
+     ],
+     "farbe": "#ff9a4a",
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       6.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       -1.8
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brief",
+   "von": "S23~so-0.05",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "freund": {
+     "pos": [
+      -1.35,
+      0,
+      0.7
+     ],
+     "ausdruck": "angst",
+     "richtung": 15
+    },
+    "affe3": {
+     "pos": [
+      1.3,
+      0,
+      0.7
+     ],
+     "ausdruck": "panik",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fall",
+     "typ": "wasserfall",
+     "spot": "wasserfall",
+     "hoehe": 9.5,
+     "breite": 2.8
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0.9,
+      5.6,
+      0.4
+     ],
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "anschauen",
+     "von": "S23~so+0.05",
+     "dauer": 1.7,
+     "ziel": [
+      0.3,
+      3.6,
+      1.6
+     ]
+    },
+    {
+     "wer": "freund",
+     "was": "zittern",
+     "von": "S23~sent",
+     "dauer": 1.6
+    },
+    {
+     "wer": "affe3",
+     "was": "zittern",
+     "von": "S23~sent",
+     "dauer": 1.6
+    },
+    {
+     "wer": "freund",
+     "ausdruck": "angst",
+     "von": "S23~sent+0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "br",
+     "von": "S23~so",
+     "dauer": 1.5,
+     "nach": [
+      0,
+      1.55,
+      2.35
+     ],
+     "ausrichten": false,
+     "bogen": 0.6
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S23~so",
+     "dauer": 1.49,
+     "an": "br",
+     "anzahl": 80,
+     "radius": 0.7,
+     "farbe": "#ff5a3a"
+    },
+    {
+     "typ": "leuchten",
+     "von": "S23~so",
+     "dauer": 1.49,
+     "an": "br",
+     "farbe": "#ff5a3a",
+     "staerke": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.5,
+       5.6
+      ],
+      "blick": [
+       0.1,
+       2.2,
+       0.9
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S23~me-0.05",
+     "kamera": {
+      "pos": [
+       0.05,
+       1.6,
+       4.3
+      ],
+      "blick": [
+       0,
+       1.6,
+       1.9
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "job",
+   "von": "S24-0.16",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "sagentag",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    },
+    "freund": {
+     "pos": [
+      -1.3,
+      0,
+      0.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 15
+    },
+    "affe3": {
+     "pos": [
+      1.25,
+      0,
+      0.8
+     ],
+     "ausdruck": "baff",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fall",
+     "typ": "wasserfall",
+     "spot": "wasserfall",
+     "hoehe": 9.5,
+     "breite": 2.8
+    },
+    {
+     "id": "br",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      1.02,
+      2.6
+     ],
+     "text": "YOU'RE HIRED.",
+     "groesse": 1.05,
+     "bis": "S24.ende+0.75"
+    },
+    {
+     "id": "hand",
+     "typ": "affenhand",
+     "pos": [
+      0.98,
+      0.2,
+      3.4
+     ],
+     "groesse": 0.8,
+     "richtung": -15,
+     "winken": 1,
+     "von": "S24.ende+0.75"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "ausdruck": "stern_augen",
+     "von": "S24.ende+0.8"
+    },
+    {
+     "wer": "gold",
+     "was": "jubeln",
+     "von": "S24.ende+1.0",
+     "dauer": 2.2
+    },
+    {
+     "wer": "freund",
+     "was": "umfallen",
+     "von": "S24.ende+1.2",
+     "dauer": 0.8
+    },
+    {
+     "wer": "freund",
+     "ausdruck": "ko",
+     "von": "S24.ende+1.3"
+    },
+    {
+     "wer": "affe3",
+     "was": "facepalm",
+     "von": "S24.ende+1.2",
+     "dauer": 1.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "br",
+     "von": "S24-0.12",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "konfetti",
+     "von": "S24.ende+0.9",
+     "dauer": 2.3,
+     "pos": [
+      0,
+      4.2,
+      1.6
+     ],
+     "anzahl": 170
+    },
+    {
+     "typ": "meme",
+     "stil": "fenster",
+     "text": "JOB: ???|Please read the small print.",
+     "von": "S24.ende+1.0",
+     "bis": "S24.ende+3.1",
+     "text2": "HeavenCareers.exe",
+     "knoepfe": "ACCEPT|ACCEPT",
+     "bild_y": 0.18,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.62,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.3
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S24.ende+0.72",
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       1.1
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

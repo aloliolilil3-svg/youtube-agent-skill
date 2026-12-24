@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
-"""Lädt die Gameplay-Videos aus dem GitHub-Release „gameplay“ herunter.
+"""Lädt die Videos eines GitHub-Releases herunter: Gameplay („gameplay“) oder Studio-Aufnahmen („szenen“).
 
 Benutzung:
   python3 studio/fetch_gameplay.py [--dest gameplay] [--repo aloliolilil3-svg/youtube-agent-skill]
+  python3 studio/fetch_gameplay.py --tag szenen --dest aufnahmen
 
-- Fragt das Release mit dem Tag „gameplay“ über die GitHub-API ab. Das
+- Fragt das Release mit dem Tag --tag (Standard „gameplay“) über die GitHub-API ab. Das
   Repository ist öffentlich, eine Anmeldung ist nicht nötig. Ist GITHUB_TOKEN
   gesetzt, wird er für die API-Abfrage benutzt (höheres Abfrage-Limit).
-- Lädt jede Videodatei (.mp4 .mov .mkv .webm) des Releases nach --dest.
+- Lädt jede Videodatei (.mp4 .mov .mkv .webm) des Releases nach --dest (Standard:
+  gameplay/ für „gameplay“, aufnahmen/ für „szenen“).
   Dateien, die dort schon mit derselben Größe liegen, werden übersprungen.
 - Abgebrochene Downloads werden beim nächsten Start fortgesetzt.
+- Release „szenen“: Studio-Aufnahmen NNN.mp4 (NNN = Nummer der Geschichte). Fehlt es, ist das
+  normal (noch keine Aufnahme) – ruhige Meldung, Exit-Code 2.
 
 Exit-Codes: 0 = alles da, 1 = Fehler (Netzwerk, GitHub, Speicherplatz),
-2 = Release „gameplay“ fehlt, 3 = Release enthält keine Videodatei.
+2 = Release fehlt, 3 = Release enthält keine Videodatei.
 """
 from __future__ import annotations
 
@@ -32,7 +36,9 @@ from email.message import Message
 from pathlib import Path
 
 API = "https://api.github.com"
-TAG = "gameplay"
+TAG = "gameplay"            # Standard-Release: eigenes Gameplay
+SCENE_TAG = "szenen"        # Release mit den Studio-Aufnahmen
+DEFAULT_DEST = {TAG: "gameplay", SCENE_TAG: "aufnahmen"}
 DEFAULT_REPO = "aloliolilil3-svg/youtube-agent-skill"
 VIDEO_EXT = (".mp4", ".mov", ".mkv", ".webm")
 CHUNK = 1 << 20  # 1 MiB pro Lesevorgang
@@ -102,30 +108,45 @@ def rate_limited(status: int, headers: Message) -> str | None:
     return None
 
 
-def release_missing(repo: str) -> str:
-    return f"""Das Release „{TAG}“ gibt es im Repository {repo} noch nicht.
+def rerun(tag: str) -> str:
+    return "python3 studio/fetch_gameplay.py" + ("" if tag == TAG else f" --tag {tag}")
+
+
+def release_missing(repo: str, tag: str = TAG) -> str:
+    if tag == SCENE_TAG:
+        return f"""Noch keine Szenen-Aufnahmen: Das Release „{tag}“ gibt es in {repo} noch nicht.
+Das ist in Ordnung – Geschichten ohne Aufnahme bekommen wie bisher Gameplay.
+Eine Aufnahme kommt dazu, sobald du sie als NNN.mp4 (NNN = Nummer der Geschichte) im
+Release „{tag}“ veröffentlichst: https://github.com/{repo}/releases/new?tag={tag}&title={tag}
+(Anleitung: studio/szenen/ANLEITUNG.md)"""
+    return f"""Das Release „{tag}“ gibt es im Repository {repo} noch nicht.
 
 So legst du es einmalig an (im Browser):
-  1. Öffne https://github.com/{repo}/releases/new?tag={TAG}&title={TAG}
-  2. Als Tag „{TAG}“ eintragen bzw. „Create new tag: {TAG} on publish“ wählen.
+  1. Öffne https://github.com/{repo}/releases/new?tag={tag}&title={tag}
+  2. Als Tag „{tag}“ eintragen bzw. „Create new tag: {tag} on publish“ wählen.
   3. Deine eigenen Gameplay-Aufnahmen (.mp4, .mov, .mkv oder .webm, je bis 2 GB)
      in das Feld „Attach binaries by dropping them here or selecting them“ ziehen
      und warten, bis alle Uploads fertig sind.
   4. Auf „Publish release“ klicken („Save draft“ reicht nicht – Entwürfe sind
      für dieses Skript unsichtbar).
 Danach dieses Skript erneut starten:
-  python3 studio/fetch_gameplay.py"""
+  {rerun(tag)}"""
 
 
-def no_videos(repo: str) -> str:
-    return f"""Das Release „{TAG}“ in {repo} enthält noch keine Videodatei ({' '.join(VIDEO_EXT)}).
+def no_videos(repo: str, tag: str = TAG) -> str:
+    if tag == SCENE_TAG:
+        return f"""Noch keine Szenen-Aufnahmen: Das Release „{tag}“ in {repo} enthält noch keine
+Videodatei ({' '.join(VIDEO_EXT)}). Das ist in Ordnung – Geschichten ohne Aufnahme bekommen
+wie bisher Gameplay. Aufnahmen hinzufügen: https://github.com/{repo}/releases/edit/{tag}
+→ Video (Name z. B. 006.mp4) hineinziehen → „Update release“."""
+    return f"""Das Release „{tag}“ in {repo} enthält noch keine Videodatei ({' '.join(VIDEO_EXT)}).
 
 So fügst du Videos hinzu:
-  1. Öffne https://github.com/{repo}/releases/edit/{TAG}
+  1. Öffne https://github.com/{repo}/releases/edit/{tag}
   2. Gameplay-Videos in das Feld „Attach binaries …“ ziehen, Uploads abwarten.
   3. Auf „Update release“ klicken.
 Danach dieses Skript erneut starten:
-  python3 studio/fetch_gameplay.py"""
+  {rerun(tag)}"""
 
 
 class Progress:
@@ -243,26 +264,34 @@ def safe_name(name: str) -> str | None:
 
 def main() -> int:
     ap = Parser(
-        description="Lädt die Gameplay-Videos aus dem GitHub-Release „gameplay“ herunter.",
-        epilog="Exit-Codes: 0 = alles da, 1 = Fehler, 2 = Release „gameplay“ fehlt, "
-               "3 = Release enthält keine Videodatei. GITHUB_TOKEN ist optional.")
-    ap.add_argument("--dest", type=Path, default=Path("gameplay"),
-                    help="Zielordner für die Videos (Standard: gameplay)")
+        description="Lädt die Videos eines GitHub-Releases herunter: eigenes Gameplay (Release "
+                    "„gameplay“) oder Studio-Aufnahmen (Release „szenen“).",
+        epilog="Exit-Codes: 0 = alles da, 1 = Fehler, 2 = Release fehlt (bei „szenen“ normal: noch keine "
+               "Aufnahme), 3 = Release enthält keine Videodatei. GITHUB_TOKEN ist optional.")
+    ap.add_argument("--tag", default=TAG,
+                    help=f"Tag des Releases (Standard: {TAG}; Studio-Aufnahmen: {SCENE_TAG})")
+    ap.add_argument("--dest", type=Path,
+                    help="Zielordner für die Videos (Standard: gameplay, bei --tag szenen: aufnahmen)")
     ap.add_argument("--repo", default=DEFAULT_REPO,
                     help=f"GitHub-Repository als besitzer/name (Standard: {DEFAULT_REPO})")
     a = ap.parse_args()
     repo = a.repo.strip().strip("/")
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
         ap.error(f"--repo muss die Form besitzer/name haben, z. B. {DEFAULT_REPO}")
+    tag = a.tag.strip()
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+", tag):
+        ap.error("--tag darf nur Buchstaben, Ziffern, Punkt, Binde- und Unterstrich enthalten, z. B. szenen")
+    calm = tag == SCENE_TAG  # fehlende Szenen-Aufnahmen sind normal, kein Fehler
+    out = sys.stdout if calm else sys.stderr
 
-    status, rel, headers = api_get(f"/repos/{repo}/releases/tags/{TAG}")
+    status, rel, headers = api_get(f"/repos/{repo}/releases/tags/{tag}")
     if msg := rate_limited(status, headers):
         raise Fatal(msg)
     if status == 404:
         if api_get(f"/repos/{repo}")[0] == 404:
             raise Fatal(f"Das Repository {repo} gibt es auf GitHub nicht (Tippfehler oder privat?). "
                         "Prüfe --repo.")
-        print(release_missing(repo), file=sys.stderr)
+        print(release_missing(repo, tag), file=out)
         return EXIT_NO_RELEASE
     if status != 200 or not isinstance(rel, dict):
         detail = rel.get("message", "") if isinstance(rel, dict) else ""
@@ -282,12 +311,12 @@ def main() -> int:
     if other:
         print(f"Keine Videodatei, übersprungen: {', '.join(other)}")
     if not assets:
-        print(no_videos(repo), file=sys.stderr)
+        print(no_videos(repo, tag), file=out)
         return EXIT_NO_VIDEOS
 
-    dest: Path = a.dest
+    dest: Path = a.dest or Path(DEFAULT_DEST.get(tag, tag))
     dest.mkdir(parents=True, exist_ok=True)
-    print(f"Release „{TAG}“ in {repo}: {len(assets)} Video(s) → {dest.resolve()}")
+    print(f"Release „{tag}“ in {repo}: {len(assets)} Video(s) → {dest.resolve()}")
     todo = []
     for asset in assets:
         target, size = dest / asset["name"], int(asset.get("size") or 0)

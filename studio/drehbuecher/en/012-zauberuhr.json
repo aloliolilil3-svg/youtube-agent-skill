@@ -1,0 +1,1869 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Jack Can Stop Time – But It Makes Him Older",
+ "geschichte": "en/012-zauberuhr",
+ "zufall": 1212,
+ "notizen": "Englische Fassung von 012 (Wunsch des Besitzers 20.12.2026: alle Videos auf Englisch, gefühlvolle KI-Stimme). Gleiche 27 Sätze in gleicher Reihenfolge wie die deutsche Geschichte – die Satz-Anker gelten weiter, Wort-Anker auf die englischen Wörter. Schrift im Bild englisch: CLOCKS (Ladenschild), CLOCKMAKER (Werkstatt), EMERGENCIES ONLY (Gravur im Deckel), DUCK POND (Parkschild); ECKHAUSEN auf dem Zifferblatt ist ein Name. Figuren wie im deutschen Drehbuch: Jack (gelber Kapuzenpulli, schwarze Hose, eigene braune Strubbelfrisur), Emma (lila Kapuzenpulli mit Herz, braune Zöpfe), der Uhrmacher (langer brauner Mantel, Weste, Brille, Kinnbart). Die Uhr hält Jack immer in der linken Hand (der Stock des alten Jack ist rechts). Altern kinderfreundlich: graue Strähne (S09), grauer Bart (S11), uralter Opa mit Stock (S17–S24), nie gruselig. Licht draußen „regenwetter“ (012_licht.js): grauer Regentag, aber Hautfarben und Jacks gelber Pulli bleiben farbig (bei „sturm“ wurden Gesichter grau und der Pulli oliv). Umarmung S22 mit „kuscheln“ (012_kuscheln.js): Emmas Gesicht zur Kamera. Keine Musik im Film – eigene Geräusche (X1), Ticken im Takt der Uhr über 012-zauberuhr.toene.json. Gebaut aus der Vorlage filme/012/en/werkzeug/vorlage.json (Werte \"@Anker\" = Filmsekunden aus den Satzzeiten). Absolute Sekunden (aus den Satz-Ankern der Stimme berechnet – nach einer neuen Stimme neu berechnen): Szene 2: requisiten[1].stopp = S06+0.05 → 10.255; Szene 2: requisiten[1].weiter = S09+0.05 → 15.905; Szene 2: effekte[0].stopp = S06+0.05 → 10.255; Szene 2: effekte[0].weiter = S09+0.05 → 15.905; Szene 4: requisiten[0].stopp = S15 → 30.046; Szene 4: requisiten[0].weiter = S18 → 37.139; Szene 4: effekte[1].weiter = S18 → 37.139.",
+ "figuren": {
+  "jack": {
+   "name": "Jack",
+   "alter": "teen",
+   "haut": "hell",
+   "haare": "strubbel",
+   "haarfarbe": "#7a4a2a",
+   "oberteil": "gelb",
+   "aermel": "lang",
+   "hose": "#26262c",
+   "schuhe": "#f2f2ee",
+   "extras": [
+    "kapuzenpulli"
+   ],
+   "alterung": 0
+  },
+  "emma": {
+   "name": "Emma",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "zoepfe",
+   "haarfarbe": "#7a4a2a",
+   "oberteil": "lila",
+   "aermel": "lang",
+   "hose": "#3d4f8a",
+   "schuhe": "#f3a6c4",
+   "motiv": "herz",
+   "motivfarbe": "rosa",
+   "extras": [
+    "kapuzenpulli",
+    "zopfgummis"
+   ],
+   "extra_farbe": "#ff6fae"
+  },
+  "emma_bart": {
+   "name": "Emma mit Wattebart (will auch einen Bart)",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "zoepfe",
+   "haarfarbe": "#7a4a2a",
+   "oberteil": "lila",
+   "aermel": "lang",
+   "hose": "#3d4f8a",
+   "schuhe": "#f3a6c4",
+   "motiv": "herz",
+   "motivfarbe": "rosa",
+   "extras": [
+    "kapuzenpulli",
+    "zopfgummis",
+    "wattebart"
+   ],
+   "extra_farbe": "#ff6fae"
+  },
+  "uhrmacher": {
+   "name": "The clockmaker (der Uhrmacher)",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "zauselkranz",
+   "haarfarbe": "#d9d6d0",
+   "oberteil": "#4a5e3a",
+   "motiv": "weste",
+   "aermel": "lang",
+   "hose": "#3b3430",
+   "schuhe": "#2a2420",
+   "extras": [
+    "mantel",
+    "uhrkette",
+    "brille",
+    "schnauzbart",
+    "spitzbart",
+    "falten"
+   ],
+   "extra_farbe": "#6e4a2c"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "notiz": "S01 „This watch can stop time.“ – erstes Bild: die goldene Taschenuhr mit dem Herz auf dem Deckel (fairer Hinweis für S23) groß im Regen; Jack drückt die Krone (Klick bei 0.6 s), Goldblitz, die Tropfen bleiben in der Luft stehen. S02 „But every click makes you older.“ – Blick in die Zukunft: Jacks staunendes Gesicht zwischen hängenden Tropfen, Weißblitz auf „makes“, er altert im Goldglitzer zum Opa mit Rauschebart.",
+   "ort": "strasse_vorstadt",
+   "licht": "regenwetter",
+   "figuren": {
+    "jack": {
+     "pos": [
+      0.4,
+      0,
+      3.4
+     ],
+     "richtung": 0,
+     "ausdruck": "konzentriert"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "uhr1",
+     "typ": "taschenuhr",
+     "radius": 0.065,
+     "gravur": "EMERGENCIES ONLY",
+     "an": "jack.hand_links",
+     "richtung": 0,
+     "offen": 0
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "schild_haus2",
+     "text": "CLOCKS"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jack",
+     "was": "uhr_druecken",
+     "hand": "links",
+     "hoch": true,
+     "von": "start",
+     "dauer": 1.1,
+     "notiz": "Klick auf die Krone bei 0.6 s"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "wow",
+     "von": 0.7
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "stern_augen",
+     "von": "S02-0.05"
+    },
+    {
+     "wer": "jack",
+     "was": "altern",
+     "von": "S02~makes",
+     "dauer": 0.5,
+     "stufe": 1,
+     "notiz": "Vorschau auf den Preis: in einer halben Sekunde zum uralten Opa"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "schock",
+     "von": "S02~makes+0.3"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen_steht",
+     "von": "start",
+     "bis": "S03-0.05",
+     "stopp": 0.64,
+     "an": "jack",
+     "groesse": 2,
+     "farbe": "#d6ecff",
+     "notiz": "Tropfen etwas größer und hellblau, damit sie auch in der Totale als Regentropfen (nicht als Schnee) lesbar sind."
+    },
+    {
+     "typ": "uhrwerk",
+     "requisit": "uhr1",
+     "von": 0.6,
+     "bis": "S03-0.05",
+     "knopf": true,
+     "zeiger": "stehen"
+    },
+    {
+     "typ": "zeitstopp",
+     "an": "uhr1",
+     "von": 0.62,
+     "bis": "S03-0.05",
+     "funken": 90,
+     "weiter": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": 0.66,
+     "bis": "S03-0.05",
+     "anzahl": 160,
+     "radius": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "detail",
+      "ziel": "uhr1",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Hook: die Uhr mit dem Herz sofort im ersten Bild, Regen fällt, Klick, alles steht"
+    },
+    {
+     "von": "S02-0.05",
+     "kamera": {
+      "preset": "gross",
+      "ziel": "jack",
+      "bewegung": "statisch"
+     },
+     "notiz": "Jack staunt – die Tropfen hängen um sein Gesicht"
+    },
+    {
+     "von": "S02~makes-0.05",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "jack",
+      "bewegung": "leicht_ran",
+      "bild_y": 0.32
+     },
+     "uebergang": "weissblitz",
+     "notiz": "Zeitsprung: Jack altert im Goldglitzer zum Opa"
+    }
+   ]
+  },
+  {
+   "id": "laden",
+   "von": "S03-0.05",
+   "notiz": "S03 „A mysterious clockmaker gives it to Jack.“ – Werkstatt voller tickender Uhren (Schild CLOCKMAKER), der Uhrmacher reicht Jack die goldene Uhr über die Theke. S04 „Emergencies only, he whispers.“ – er flüstert mit erhobenem Finger und verschwindet in Goldstaub.",
+   "ort": {
+    "name": "uhrmacherwerkstatt",
+    "standuhr": false
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "uhrmacher": {
+     "spot": "theke_hinten",
+     "ausdruck": "geheimnisvoll",
+     "blick": "jack"
+    },
+    "jack": {
+     "spot": "theke_vorn",
+     "ausdruck": "wow",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "uhr2",
+     "typ": "taschenuhr",
+     "radius": 0.065,
+     "gravur": "EMERGENCIES ONLY",
+     "an": "uhrmacher.hand_rechts",
+     "richtung": 180,
+     "offen": 0
+    },
+    {
+     "id": "su",
+     "typ": "standuhr",
+     "spot": "standuhr",
+     "uhrzeit": "11:55"
+    },
+    {
+     "id": "wand",
+     "typ": "uhrenwand",
+     "pos": [
+      0.55,
+      1,
+      -2.74
+     ],
+     "breite": 2.6,
+     "hoehe": 1
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "schild",
+     "text": "CLOCKMAKER"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "uhrmacher",
+     "was": "geben",
+     "requisit": "uhr2",
+     "an": "jack",
+     "von": "S03~gives-0.35"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "stern_augen",
+     "von": "S03~Jack"
+    },
+    {
+     "wer": "uhrmacher",
+     "was": "fluestern",
+     "von": "S04-0.05",
+     "bis": "S04.ende-0.25",
+     "ausdruck": "geheimnisvoll"
+    },
+    {
+     "wer": "uhrmacher",
+     "was": "verschwinden",
+     "von": "S04.ende-0.25",
+     "puff": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "an": "uhr2",
+     "von": "S03~gives-0.35",
+     "bis": "S04-0.05",
+     "anzahl": 16,
+     "staerke": 0.6
+    },
+    {
+     "typ": "goldstaub",
+     "pos": [
+      1.5,
+      1.3,
+      -1.25
+     ],
+     "von": "S04.ende-0.25",
+     "bis": "S05-0.05",
+     "anzahl": 120,
+     "radius": 1.2,
+     "helligkeit": 1.6,
+     "einblenden": 0.1
+    },
+    {
+     "typ": "funkeln",
+     "pos": [
+      1.5,
+      1.4,
+      -1.25
+     ],
+     "von": "S04.ende-0.2",
+     "bis": "S05-0.05",
+     "anzahl": 30
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.45,
+       1
+      ],
+      "pos_ende": [
+       0.75,
+       1.47,
+       0.7
+      ],
+      "blick": [
+       1.5,
+       1.35,
+       -0.9
+      ],
+      "fov": 42
+     },
+     "notiz": "A mysterious clockmaker: sein Gesicht zwischen lauter Uhren, die goldene Uhr in der Hand"
+    },
+    {
+     "von": "S03~gives+0.15",
+     "kamera": {
+      "pos": [
+       2.6,
+       1.45,
+       -0.6
+      ],
+      "pos_ende": [
+       2.5,
+       1.45,
+       -0.5
+      ],
+      "blick": [
+       1.5,
+       1.3,
+       0.32
+      ],
+      "fov": 46
+     },
+     "notiz": "to Jack: Jack greift nach der funkelnden Uhr – große Augen, dann Sternchenaugen"
+    },
+    {
+     "von": "S04-0.05",
+     "kamera": {
+      "pos": [
+       0.6,
+       1.85,
+       1.5
+      ],
+      "pos_ende": [
+       0.66,
+       1.83,
+       1.3
+      ],
+      "blick": [
+       1.5,
+       1.33,
+       -1.25
+      ],
+      "fov": 38
+     },
+     "notiz": "„Only for emergencies“ – mahnender Finger, dann Plopp und Goldstaub"
+    }
+   ]
+  },
+  {
+   "id": "strasse",
+   "von": "S05-0.05",
+   "notiz": "S05 „Of course, Jack clicks it right away.“ – Jack grinst frech und hebt die Uhr. S06 „Click!“ – Weißblitz, Detail. S07 „The whole town freezes, even the rain!“ – Leute mitten im Schritt, ein Mann im Sprung über der Pfütze, ein Hund mit Tropfenkranz, Regen hängt in der Luft – nur Jack bewegt sich. S08 „Jack strolls through the raindrops, totally dry.“ – er spaziert durch die Tropfen und stupst einen an. S09 „Click, and Jack has a gray streak.“ – Klick, alles läuft weiter (der Springer platscht in die Pfütze), Jack hat eine weiße Strähne.",
+   "ort": "strasse_vorstadt",
+   "licht": "regenwetter",
+   "figuren": {
+    "jack": {
+     "pos": [
+      -0.6,
+      0,
+      4.1
+     ],
+     "richtung": 0,
+     "ausdruck": "grinsen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "uhr3",
+     "typ": "taschenuhr",
+     "radius": 0.065,
+     "gravur": "EMERGENCIES ONLY",
+     "an": "jack.hand_links",
+     "richtung": 0,
+     "offen": 1
+    },
+    {
+     "id": "leute",
+     "typ": "passanten",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "breite": 16,
+     "tiefe": 2,
+     "anzahl": 9,
+     "stopp": 10.255,
+     "weiter": 15.905
+    },
+    {
+     "id": "schild1",
+     "typ": "uhrenschild",
+     "pos": [
+      -1.25,
+      2.75,
+      -5.98
+     ],
+     "text": "CLOCKS"
+    },
+    {
+     "id": "tropfen1",
+     "typ": "wassertropfen",
+     "pos": [
+      0.99,
+      1.15,
+      4.75
+     ],
+     "radius": 0.05,
+     "von": "S07",
+     "bis": "S09"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "schild_haus2",
+     "text": "CLOCKS"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jack",
+     "ausdruck": "frech",
+     "von": "S05+0.1"
+    },
+    {
+     "wer": "jack",
+     "was": "uhr_druecken",
+     "hand": "links",
+     "hoch": true,
+     "von": "S06-1.3",
+     "dauer": 2.5,
+     "notiz": "Klick genau auf S06 (Druck bei von + 0.05 + dauer/2)"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "stern_augen",
+     "von": "S07-0.05"
+    },
+    {
+     "wer": "jack",
+     "was": "umschauen",
+     "von": "S07",
+     "dauer": 1.7
+    },
+    {
+     "wer": "jack",
+     "was": "gehen_zu",
+     "ziel": [
+      0.9,
+      0,
+      4.3
+     ],
+     "von": "S08-0.05",
+     "bis": "S08+1.45",
+     "ende_richtung": 35
+    },
+    {
+     "wer": "jack",
+     "was": "knopf_druecken",
+     "ziel": "tropfen1",
+     "hand": "rechts",
+     "von": "S08+1.35",
+     "dauer": 0.75
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "lachen",
+     "von": "S08+1.6"
+    },
+    {
+     "wer": "jack",
+     "was": "uhr_druecken",
+     "hand": "links",
+     "von": "S09-0.65",
+     "dauer": 1.2,
+     "notiz": "Klick genau auf S09"
+    },
+    {
+     "wer": "jack",
+     "was": "altern",
+     "von": "S09+0.05",
+     "dauer": 0.6,
+     "stufe": 0.25
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "verwirrt",
+     "von": "S09+0.7"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen_steht",
+     "von": "S05-0.05",
+     "bis": "S10-0.05",
+     "stopp": 10.255,
+     "weiter": 15.905,
+     "an": "jack",
+     "groesse": 2,
+     "farbe": "#d6ecff",
+     "notiz": "Tropfen etwas größer und hellblau, damit sie auch in der Totale als Regentropfen (nicht als Schnee) lesbar sind."
+    },
+    {
+     "typ": "uhrwerk",
+     "requisit": "uhr3",
+     "von": "S06",
+     "bis": "S09",
+     "knopf": true,
+     "zeiger": "stehen"
+    },
+    {
+     "typ": "zeitstopp",
+     "an": "uhr3",
+     "von": "S06",
+     "bis": "S09"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S06+0.4",
+     "bis": "S09",
+     "anzahl": 260,
+     "radius": 5
+    },
+    {
+     "typ": "tropfen_antippen",
+     "requisit": "tropfen1",
+     "von": "S08+1.6",
+     "dauer": 1
+    },
+    {
+     "typ": "uhrwerk",
+     "requisit": "uhr3",
+     "von": "S09",
+     "dauer": 0.4,
+     "knopf": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "preset": "nah",
+      "ziel": "jack",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Jack grinst frech, hebt die Uhr – hinter ihm der Uhrenladen, Regen und Leute"
+    },
+    {
+     "von": "S06-0.05",
+     "kamera": {
+      "preset": "detail",
+      "ziel": "uhr3",
+      "bewegung": "schnell_ran"
+     },
+     "uebergang": "weissblitz",
+     "notiz": "Click! Die Zeiger bleiben stehen"
+    },
+    {
+     "von": "S07-0.05",
+     "kamera": {
+      "pos": [
+       4.5,
+       1.4,
+       7.5
+      ],
+      "pos_ende": [
+       -1.5,
+       4.8,
+       9.5
+      ],
+      "blick": [
+       -0.6,
+       0.2,
+       2.4
+      ],
+      "blick_ende": [
+       -0.3,
+       -0.6,
+       2.6
+      ],
+      "fov": 54
+     },
+     "notiz": "Kranfahrt über die erstarrte Straße: nur Jack bewegt sich"
+    },
+    {
+     "von": "S07~even-0.05",
+     "kamera": {
+      "pos": [
+       -2.65,
+       0.75,
+       4.5
+      ],
+      "blick": [
+       -3.5,
+       0.5,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     },
+     "notiz": "even the rain: der Hund mit dem stehenden Tropfenkranz"
+    },
+    {
+     "von": "S08-0.05",
+     "kamera": {
+      "preset": "amerikanisch",
+      "ziel": "jack",
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "Fahrt neben Jack her: er spaziert durch die hängenden Tropfen und stupst einen an"
+    },
+    {
+     "von": "S09-0.05",
+     "kamera": {
+      "pos": [
+       0.2,
+       1.45,
+       8.4
+      ],
+      "blick": [
+       1.3,
+       1,
+       3.6
+      ],
+      "fov": 44,
+      "bewegung": "statisch"
+     },
+     "notiz": "Click – die Zeit läuft weiter, der Springer platscht in die Pfütze"
+    },
+    {
+     "von": "S09~gray-0.1",
+     "kamera": {
+      "preset": "gross",
+      "ziel": "jack",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "die weiße Strähne"
+    }
+   ]
+  },
+  {
+   "id": "zimmer",
+   "von": "S10-0.05",
+   "notiz": "S10 „Next morning, he stops time to sleep in.“ – der Wecker klingelt, Jack drückt im Bett die Uhr und schläft weiter (Zzz). S11 „He wakes up with a gray beard!“ – grauer Bart, Schreck. S12 „His little sister Emma wants one too.“ – Emma staunt über den Bart – und hat sich einen aus Watte gemacht.",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "bettfarbe": "#5b8fd6"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "jack": {
+     "spot": "bett_liegen",
+     "ausdruck": "muede"
+    },
+    "emma": {
+     "pos": [
+      -0.95,
+      0,
+      -1.5
+     ],
+     "richtung": 25,
+     "ausdruck": "stern_augen",
+     "blick": "jack",
+     "sichtbar": false
+    },
+    "emma_bart": {
+     "pos": [
+      -0.95,
+      0,
+      -1.5
+     ],
+     "richtung": 25,
+     "ausdruck": "stolz",
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "uhr4",
+     "typ": "taschenuhr",
+     "radius": 0.065,
+     "gravur": "EMERGENCIES ONLY",
+     "an": "jack.hand_links",
+     "richtung": 180,
+     "offen": 1
+    },
+    {
+     "id": "wecker",
+     "typ": "uhr",
+     "pos": [
+      -1.15,
+      1.5,
+      -2.1
+     ],
+     "richtung": 20,
+     "radius": 0.14,
+     "uhrzeit": "7:00",
+     "farbe": "#e0403a"
+    }
+   ],
+   "texte": [],
+   "aktionen": [
+    {
+     "wer": "jack",
+     "was": "altersstufe",
+     "stufe": 0.25
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "genervt",
+     "von": "S10+0.1"
+    },
+    {
+     "wer": "jack",
+     "was": "uhr_druecken",
+     "hand": "links",
+     "von": "S10~stops-0.55",
+     "dauer": 1.2,
+     "notiz": "Klick bei S10~stops+0.1"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "schlafen",
+     "von": "S10~sleep"
+    },
+    {
+     "wer": "jack",
+     "was": "platzieren",
+     "spot": "bett_sitzen",
+     "haltung": "sitzen",
+     "von": "S11-0.05"
+    },
+    {
+     "wer": "jack",
+     "was": "altersstufe",
+     "stufe": 0.5,
+     "von": "S11-0.05"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "schock",
+     "von": "S11-0.05"
+    },
+    {
+     "wer": "jack",
+     "was": "denken",
+     "von": "S11~gray-0.2",
+     "dauer": 1.3,
+     "notiz": "fasst sich an den Bart"
+    },
+    {
+     "wer": "emma",
+     "was": "sofort_da",
+     "von": "S12-0.05"
+    },
+    {
+     "wer": "emma",
+     "was": "zeigen",
+     "ziel": "jack.kopf",
+     "von": "S12+0.2",
+     "dauer": 1.2
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "peinlich",
+     "von": "S12-0.05"
+    },
+    {
+     "wer": "emma",
+     "was": "sofort_weg",
+     "von": "S12~wants-0.05"
+    },
+    {
+     "wer": "emma_bart",
+     "was": "sofort_da",
+     "von": "S12~wants-0.05"
+    },
+    {
+     "wer": "emma_bart",
+     "was": "hopsen",
+     "von": "S12~wants+0.1",
+     "dauer": 1
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "lachen",
+     "von": "S12~wants-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wecker",
+     "nach": [
+      -1.15,
+      1.5,
+      -2.1
+     ],
+     "von": "S10-0.05",
+     "bis": "S10~stops+0.1",
+     "wackeln": 0.05,
+     "verlauf": "linear",
+     "notiz": "der Wecker klingelt"
+    },
+    {
+     "typ": "zeitstopp",
+     "an": "uhr4",
+     "von": "S10~stops+0.1",
+     "bis": "S11-0.05",
+     "funken": 60
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S10~stops+0.35",
+     "bis": "S11-0.05",
+     "anzahl": 90,
+     "radius": 2.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.55,
+       1.85,
+       0.55
+      ],
+      "blick": [
+       -1.68,
+       0.9,
+       -1.6
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     },
+     "uebergang": {
+      "art": "schwarzblende",
+      "dauer": 0.4
+     },
+     "notiz": "Morgen: der Wecker klingelt, Jack drückt im Bett die Uhr"
+    },
+    {
+     "von": "S10~sleep-0.05",
+     "kamera": {
+      "preset": "vogel",
+      "ziel": "jack",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "die Zeit steht – Jack schläft aus (Zzz)"
+    },
+    {
+     "von": "S11-0.05",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "jack",
+      "bewegung": "schnell_ran"
+     },
+     "notiz": "Aufwachen: grauer Bart! (Schnell-Zoom)"
+    },
+    {
+     "von": "S12-0.05",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "emma",
+      "winkel": -25,
+      "abstand": 1.15,
+      "bild_y": 0.35
+     },
+     "notiz": "Emma staunt mit Sternchenaugen über den Bart und zeigt drauf – ganzes Gesicht mittig, der Wecker darüber"
+    },
+    {
+     "von": "S12~wants-0.05",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "emma_bart",
+      "bild_y": 0.42
+     },
+     "notiz": "Emma mit Wattebart, Jack lacht mit"
+    }
+   ]
+  },
+  {
+   "id": "park",
+   "von": "S13-0.05",
+   "notiz": "S13 „In the park, a branch snaps above Emma.“ – Sturm im Park, Emma unter dem großen Baum, der Ast knackt. S14 „Jack knows the price.“ – Jack (grauer Bart) entschlossen. S15 „He clicks it anyway.“ – Goldwelle, alles erstarrt. S16 „The branch hangs frozen above Emma's pigtails.“ S17 „Jack pulls her away, older with every step.“ S18 „Click, and the branch crashes down.“ S19 „Emma is safe.“ S20 „She sees a super old man with a cane.“ S21 „He's wearing Jack's yellow hoodie.“ S22 „Emma hugs him as tight as she can.“ S23 „The heart on the watch lights up.“ S24 „The watch hands spin backwards.“ S25 „Jack is Jack again!“ S26 „Now Emma wants a turn.“ S27 „Not until you're eighty, says Jack.“ – Jack zwinkert; hinten zwischen beiden zwinkert der Uhrmacher und verschwindet im Goldstaub.",
+   "ort": {
+    "name": "park"
+   },
+   "licht": {
+    "stimmung": "regenwetter",
+    "wechsel": [
+     {
+      "zu": "sonnenuntergang",
+      "von": "S20",
+      "dauer": 5
+     }
+    ]
+   },
+   "figuren": {
+    "emma": {
+     "pos": [
+      -2.3,
+      0,
+      6.5
+     ],
+     "richtung": 20,
+     "ausdruck": "freude"
+    },
+    "jack": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "richtung": -26,
+     "ausdruck": "freude"
+    },
+    "uhrmacher": {
+     "pos": [
+      -1.75,
+      0,
+      0.2
+     ],
+     "richtung": 0,
+     "ausdruck": "geheimnisvoll",
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "baum1",
+     "typ": "baum_mit_ast",
+     "pos": [
+      -4.5,
+      0,
+      6.5
+     ],
+     "stopp": 30.046,
+     "weiter": 37.139,
+     "wind": 0.9
+    },
+    {
+     "id": "uhr5",
+     "typ": "taschenuhr",
+     "radius": 0.065,
+     "gravur": "EMERGENCIES ONLY",
+     "an": "jack.hand_links",
+     "richtung": 0,
+     "offen": 0,
+     "bis": "S23-0.05"
+    },
+    {
+     "id": "uhr6",
+     "typ": "taschenuhr",
+     "radius": 0.065,
+     "gravur": "EMERGENCIES ONLY",
+     "an": "jack.hand_links",
+     "richtung": 60,
+     "offen": 0,
+     "von": "S23-0.05",
+     "notiz": "dieselbe Uhr, um 60° gedreht: so sieht man in der Nahaufnahme S23/S24 das ganze leuchtende Herz und das Zifferblatt neben der Hand (bei 90° verdeckte die Hand die Hälfte)"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "schild",
+     "text": "DUCK POND"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jack",
+     "was": "altersstufe",
+     "stufe": 0.5
+    },
+    {
+     "wer": "emma",
+     "was": "hopsen",
+     "von": "S13-0.05",
+     "dauer": 0.8
+    },
+    {
+     "wer": "emma",
+     "was": "anschauen",
+     "ziel": [
+      -2.2,
+      3.4,
+      7.1
+     ],
+     "von": "S13~snaps+0.1",
+     "bis": "S15-0.05",
+     "notiz": "schaut hoch zum Ast (Ziel leicht vor ihr, damit das Gesicht zur Kamera bleibt)"
+    },
+    {
+     "wer": "emma",
+     "ausdruck": "schock",
+     "von": "S13~snaps+0.05"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "schock",
+     "von": "S13~snaps+0.1"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "entschlossen",
+     "von": "S14-0.05"
+    },
+    {
+     "wer": "jack",
+     "was": "uhr_druecken",
+     "hand": "links",
+     "von": "S15-1.21",
+     "dauer": 2.32,
+     "notiz": "Klick genau auf S15"
+    },
+    {
+     "wer": "emma",
+     "was": "erschrecken",
+     "von": "S15-0.45"
+    },
+    {
+     "wer": "emma",
+     "was": "erstarren",
+     "geste": "erschrecken",
+     "moment": 0.3,
+     "von": "S15",
+     "bis": "S18"
+    },
+    {
+     "wer": "jack",
+     "was": "rennen_zu",
+     "ziel": [
+      -1.85,
+      0,
+      5.75
+     ],
+     "von": "S17-0.2",
+     "bis": "S17~away-0.15"
+    },
+    {
+     "wer": "jack",
+     "was": "altern",
+     "ab": 0.5,
+     "stufe": 1,
+     "von": "S17-0.2",
+     "bis": "S17.ende-0.1",
+     "schritte": 4
+    },
+    {
+     "wer": "jack",
+     "was": "rueckwaerts_zu",
+     "ziel": [
+      -1.9,
+      0,
+      3.35
+     ],
+     "von": "S17~away-0.1",
+     "bis": "S17.ende-0.05",
+     "ende_richtung": 20
+    },
+    {
+     "wer": "jack",
+     "was": "ziehen",
+     "von": "S17~away-0.1",
+     "bis": "S17.ende-0.05"
+    },
+    {
+     "wer": "emma",
+     "was": "rutschen_zu",
+     "ziel": [
+      -2.35,
+      0,
+      4.45
+     ],
+     "von": "S17~away-0.05",
+     "bis": "S17.ende-0.05",
+     "huepfer": 3
+    },
+    {
+     "wer": "emma",
+     "was": "erstarren",
+     "geste": "erschrecken",
+     "moment": 0.3,
+     "kippen": -10,
+     "von": "S17~away-0.05",
+     "bis": "S18",
+     "notiz": "steif wie eine Statue nach hinten gekippt"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "erschoepft",
+     "von": "S17.ende"
+    },
+    {
+     "wer": "jack",
+     "was": "uhr_druecken",
+     "hand": "links",
+     "von": "S18-0.65",
+     "dauer": 1.2,
+     "notiz": "Klick genau auf S18"
+    },
+    {
+     "wer": "emma",
+     "ausdruck": "verwirrt",
+     "von": "S18+0.2"
+    },
+    {
+     "wer": "jack",
+     "was": "platzieren",
+     "spot": [
+      -1.45,
+      0,
+      3.55
+     ],
+     "richtung": -45,
+     "von": "S19-0.05",
+     "notiz": "unsichtbar auf dem Schnitt: schräg vor Emma"
+    },
+    {
+     "wer": "emma",
+     "ausdruck": "erleichtert",
+     "von": "S19+0.45"
+    },
+    {
+     "wer": "emma",
+     "was": "drehen",
+     "richtung": 135,
+     "von": "S20-0.3"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "guetig",
+     "von": "S20-0.05"
+    },
+    {
+     "wer": "emma",
+     "ausdruck": "wow",
+     "von": "S20-0.05"
+    },
+    {
+     "wer": "emma",
+     "ausdruck": "den_traenen_nah",
+     "von": "S21-0.05"
+    },
+    {
+     "wer": "emma",
+     "was": "gehen_zu",
+     "ziel": "jack",
+     "abstand": 0.55,
+     "von": "S22-0.45",
+     "bis": "S22-0.02"
+    },
+    {
+     "wer": "emma",
+     "ausdruck": "geruehrt",
+     "von": "S22-0.05"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "geruehrt",
+     "von": "S22+0.3"
+    },
+    {
+     "wer": "emma",
+     "was": "kuscheln",
+     "ziel": "jack",
+     "von": "S22",
+     "bis": "S25-0.05",
+     "notiz": "Emma drückt ihn und legt die Wange an: ihr Kopf dreht sich zur Kamera, man sieht ihr gerührtes Gesicht (bei „umarmen“ im Profil sah man kein Gesicht). Die Uhr hängt in Jacks linker Hand.",
+     "seite": "links"
+    },
+    {
+     "wer": "jack",
+     "was": "verjuengen",
+     "ab": 1,
+     "stufe": 0,
+     "von": "S25-1.0",
+     "bis": "S25",
+     "notiz": "im Goldwirbel: fertig genau im Blitz von fluch_bricht"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "jubel",
+     "von": "S25"
+    },
+    {
+     "wer": "emma",
+     "ausdruck": "jubel",
+     "von": "S25"
+    },
+    {
+     "wer": "emma",
+     "was": "platzieren",
+     "spot": [
+      -2.12,
+      0,
+      4.22
+     ],
+     "richtung": 70,
+     "von": "S25-0.05",
+     "notiz": "unsichtbar im Blitz: einen Schritt zurück und halb zur Kamera gedreht – man sieht Jacks junges Gesicht und Emmas Lachen"
+    },
+    {
+     "wer": "emma",
+     "was": "jubeln",
+     "von": "S25+0.15",
+     "dauer": 1
+    },
+    {
+     "wer": "jack",
+     "was": "jubeln",
+     "von": "S25+0.2",
+     "dauer": 1
+    },
+    {
+     "wer": "jack",
+     "was": "platzieren",
+     "spot": [
+      -2.15,
+      0,
+      3.5
+     ],
+     "richtung": 20,
+     "von": "S26-0.05"
+    },
+    {
+     "wer": "emma",
+     "was": "platzieren",
+     "spot": [
+      -1.25,
+      0,
+      3.75
+     ],
+     "richtung": 5,
+     "von": "S26-0.05"
+    },
+    {
+     "wer": "emma",
+     "ausdruck": "stern_augen",
+     "von": "S26-0.05"
+    },
+    {
+     "wer": "emma",
+     "was": "nehmen",
+     "hand": "rechts",
+     "von": "S26",
+     "dauer": 1.4
+    },
+    {
+     "wer": "emma",
+     "was": "anschauen",
+     "ziel": "uhr6",
+     "von": "S26-0.05",
+     "bis": "S27"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "grinsen",
+     "von": "S26-0.05"
+    },
+    {
+     "wer": "jack",
+     "was": "melden",
+     "hand": "links",
+     "von": "S26",
+     "dauer": 2.4,
+     "notiz": "hält die Uhr hoch über Emmas Kopf"
+    },
+    {
+     "wer": "jack",
+     "ausdruck": "zwinkern",
+     "von": "S27~eighty"
+    },
+    {
+     "wer": "emma",
+     "ausdruck": "kichern",
+     "von": "S27~says"
+    },
+    {
+     "wer": "uhrmacher",
+     "was": "sofort_da",
+     "von": "S27-0.05"
+    },
+    {
+     "wer": "uhrmacher",
+     "ausdruck": "zwinkern",
+     "von": "S27+0.6"
+    },
+    {
+     "wer": "uhrmacher",
+     "was": "verschwinden",
+     "von": "S27~says",
+     "puff": true
+    },
+    {
+     "wer": "jack",
+     "was": "anschauen",
+     "ziel": "kamera",
+     "von": "S27-0.05",
+     "bis": "S27.ende"
+    },
+    {
+     "wer": "emma",
+     "was": "anschauen",
+     "ziel": "kamera",
+     "von": "S27",
+     "bis": "S27.ende"
+    },
+    {
+     "wer": "jack",
+     "was": "gehen_zu",
+     "ziel": [
+      -2,
+      0,
+      1.2
+     ],
+     "von": "S27.ende+0.15",
+     "tempo": 1.1
+    },
+    {
+     "wer": "emma",
+     "was": "gehen_zu",
+     "ziel": [
+      -1.2,
+      0,
+      1.3
+     ],
+     "von": "S27.ende+0.15",
+     "tempo": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "ast_faellt",
+     "requisit": "baum1",
+     "art": "knacken",
+     "von": "S13~snaps",
+     "dauer": 0.5
+    },
+    {
+     "typ": "ast_faellt",
+     "requisit": "baum1",
+     "art": "fallen",
+     "von": "S15-0.45",
+     "bis": "S15",
+     "weiter": 37.139,
+     "ziel_hoehe": 1.62
+    },
+    {
+     "typ": "uhrwerk",
+     "requisit": "uhr5",
+     "von": "S15",
+     "bis": "S18",
+     "knopf": true,
+     "zeiger": "stehen"
+    },
+    {
+     "typ": "zeitstopp",
+     "an": "jack",
+     "von": "S15",
+     "bis": "S18",
+     "funken": 70
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S15+0.3",
+     "bis": "S18",
+     "anzahl": 180,
+     "radius": 4
+    },
+    {
+     "typ": "uhrwerk",
+     "requisit": "uhr5",
+     "von": "S18",
+     "dauer": 0.4,
+     "knopf": true
+    },
+    {
+     "typ": "ast_faellt",
+     "requisit": "baum1",
+     "art": "landen",
+     "von": "S18~crashes-0.18",
+     "dauer": 0.8,
+     "blaetter": 40
+    },
+    {
+     "typ": "herzen",
+     "an": "emma",
+     "von": "S22+0.3",
+     "dauer": 1.6,
+     "notiz": "Herzchen nur in der Umarmung – vor dem Schnitt auf die Uhr vorbei (sonst schwebt ein großes Herz vor dem leuchtenden Uhr-Herz)"
+    },
+    {
+     "typ": "uhrwerk",
+     "requisit": "uhr6",
+     "von": "S23-0.05",
+     "bis": "S25",
+     "herz": 1
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "uhr6",
+     "von": "S24-0.3",
+     "dauer": 0.4,
+     "notiz": "Deckel springt erst nach „lights up“ auf – so leuchtet das Herz den ganzen Satz S23 lang"
+    },
+    {
+     "typ": "uhrwerk",
+     "requisit": "uhr6",
+     "von": "S24-0.05",
+     "bis": "S25",
+     "zeiger": "rueckwaerts",
+     "tempo": 2
+    },
+    {
+     "typ": "fluch_bricht",
+     "an": "emma",
+     "von": "S25-1.2",
+     "blitz_bei": 1.2,
+     "dauer": 3
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S25",
+     "bis": "ende",
+     "anzahl": 200,
+     "radius": 4
+    },
+    {
+     "typ": "goldstaub",
+     "pos": [
+      -1.75,
+      1.2,
+      0.2
+     ],
+     "von": "S27~says",
+     "bis": "ende",
+     "anzahl": 90,
+     "radius": 1.1,
+     "helligkeit": 1.8,
+     "einblenden": 0.1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.2,
+       13
+      ],
+      "blick": [
+       -2.6,
+       2.6,
+       5.5
+      ],
+      "fov": 50
+     },
+     "notiz": "Sturm im Park: Emma spielt unter dem großen Baum, der Ast knackt"
+    },
+    {
+     "von": "S13~snaps-0.05",
+     "kamera": {
+      "pos": [
+       -0.9,
+       0.6,
+       9
+      ],
+      "pos_ende": [
+       -0.95,
+       0.62,
+       8.75
+      ],
+      "blick": [
+       -2.9,
+       2.4,
+       6.4
+      ],
+      "fov": 58
+     },
+     "notiz": "snaps above Emma: von unten – der Ast knackt (Splitter oben links), Emma schaut erschrocken hoch"
+    },
+    {
+     "von": "S14-0.05",
+     "kamera": {
+      "preset": "nah",
+      "ziel": "jack",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "Jack weiß, was es kostet – er hebt die Uhr"
+    },
+    {
+     "von": "S15-0.5",
+     "kamera": {
+      "pos": [
+       -1.2,
+       1.6,
+       11.6
+      ],
+      "blick": [
+       -1.9,
+       1.05,
+       5
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     },
+     "notiz": "der Ast fällt – Jack drückt, Goldwelle, alles erstarrt"
+    },
+    {
+     "von": "S16-0.05",
+     "kamera": {
+      "pos": [
+       -3.9,
+       1.1,
+       10
+      ],
+      "pos_ende": [
+       -0.8,
+       1.25,
+       10
+      ],
+      "blick": [
+       -2.3,
+       1,
+       6.5
+      ],
+      "fov": 46
+     },
+     "notiz": "Kreisfahrt: der Ast hängt still über Emmas Zöpfen"
+    },
+    {
+     "von": "S17-0.05",
+     "kamera": {
+      "pos": [
+       -1.5,
+       1.25,
+       9.6
+      ],
+      "blick": [
+       -1.6,
+       1.05,
+       4.6
+      ],
+      "fov": 40,
+      "bewegung": "statisch"
+     },
+     "notiz": "Jack rennt unter dem hängenden Ast auf uns zu – und altert mit jedem Schritt"
+    },
+    {
+     "von": "S17~away-0.05",
+     "kamera": {
+      "pos": [
+       -1.6,
+       1.45,
+       9.6
+      ],
+      "blick": [
+       -2.1,
+       0.85,
+       5.2
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     },
+     "notiz": "er zieht die erstarrte Emma unter dem Ast weg, wird zum Opa mit Stock"
+    },
+    {
+     "von": "S18-0.05",
+     "kamera": {
+      "preset": "detail",
+      "ziel": "uhr5",
+      "bewegung": "schnell_ran"
+     },
+     "notiz": "Click: die Uhr in der alten Hand – die Zeit läuft wieder"
+    },
+    {
+     "von": "S18~crashes-0.25",
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.9,
+       10.8
+      ],
+      "blick": [
+       -2.4,
+       0.9,
+       5.5
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     },
+     "notiz": "der Ast kracht ins leere Gras"
+    },
+    {
+     "von": "S19-0.05",
+     "kamera": {
+      "pos": [
+       -0.7,
+       1,
+       5.9
+      ],
+      "blick": [
+       -2.35,
+       0.97,
+       4.6
+      ],
+      "fov": 38
+     },
+     "notiz": "Emma ist nichts passiert"
+    },
+    {
+     "von": "S20-0.05",
+     "kamera": {
+      "preset": "amerikanisch",
+      "ziel": "jack",
+      "winkel": 12,
+      "hoehe": -0.3,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "aus Emmas Augenhöhe, fast von vorn (Emmas Schulter am Bildrand): vor ihr steht ein uralter Mann mit Stock – ganz zu sehen, Gesicht lesbar"
+    },
+    {
+     "von": "S21-0.05",
+     "kamera": {
+      "pos": [
+       -0.28,
+       1.25,
+       4.08
+      ],
+      "blick": [
+       -2.35,
+       1,
+       4.45
+      ],
+      "fov": 34
+     },
+     "notiz": "He's wearing … – Emma begreift, Tränen in den Augen (ihr Blick fällt auf den Pulli)"
+    },
+    {
+     "von": "S21~Jack-0.05",
+     "kamera": {
+      "pos": [
+       -2.47,
+       1.3,
+       6.37
+      ],
+      "pos_ende": [
+       -2.4,
+       1.25,
+       6.15
+      ],
+      "blick": [
+       -1.45,
+       1.3,
+       3.55
+      ],
+      "blick_ende": [
+       -1.45,
+       0.95,
+       3.55
+      ],
+      "fov": 40
+     },
+     "notiz": "… Jack's yellow hoodie: vom weißen Bart hinunter auf Jacks gelben Kapuzenpulli und die schwarze Hose – genau bei den Worten"
+    },
+    {
+     "von": "S22-0.05",
+     "kamera": {
+      "pos": [
+       -3.91,
+       1.15,
+       1.48
+      ],
+      "pos_ende": [
+       -3.7,
+       1.15,
+       1.7
+      ],
+      "blick": [
+       -1.645,
+       1,
+       3.745
+      ],
+      "fov": 40
+     },
+     "notiz": "Umarmung im Profil vor dem rosa Abendhimmel: der alte Mann mit Stock, Emma drückt ihn, Herzchen"
+    },
+    {
+     "von": "S23-0.05",
+     "kamera": {
+      "preset": "detail",
+      "ziel": "uhr6",
+      "bewegung": "ranfahren"
+     },
+     "notiz": "das Herz leuchtet, der Deckel springt auf, die Zeiger laufen rückwärts"
+    },
+    {
+     "von": "S24~backwards-0.05",
+     "kamera": {
+      "pos": [
+       -4.3,
+       1.3,
+       1.1
+      ],
+      "pos_ende": [
+       -4,
+       1.3,
+       1.35
+      ],
+      "blick": [
+       -1.645,
+       1.15,
+       3.745
+      ],
+      "fov": 46
+     },
+     "notiz": "Goldwirbel um beide: der alte Jack wird wieder jung"
+    },
+    {
+     "von": "S25-0.05",
+     "kamera": {
+      "pos": [
+       -1.5,
+       1.2,
+       6.4
+      ],
+      "pos_ende": [
+       -1.52,
+       1.21,
+       6.2
+      ],
+      "blick": [
+       -1.75,
+       1.05,
+       3.9
+      ],
+      "fov": 46
+     },
+     "notiz": "Blitz – Jack ist wieder Jack: beide jubeln, beide Gesichter über dem Untertitel-Band"
+    },
+    {
+     "von": "S26-0.05",
+     "kamera": {
+      "pos": [
+       -1.5,
+       1.05,
+       6.4
+      ],
+      "blick": [
+       -1.6,
+       1.35,
+       3.6
+      ],
+      "fov": 44
+     },
+     "notiz": "Emma will auch drücken – Jack hält die Uhr hoch"
+    },
+    {
+     "von": "S27-0.05",
+     "kamera": {
+      "pos": [
+       -1.65,
+       1.6,
+       7
+      ],
+      "pos_ende": [
+       -1.65,
+       1.62,
+       7.25
+      ],
+      "blick": [
+       -1.65,
+       1.2,
+       3.6
+      ],
+      "fov": 46
+     },
+     "notiz": "„Not until you're eighty“: Jack zwinkert, Emma kichert; hinten zwischen ihnen zwinkert der Uhrmacher und verschwindet im Goldstaub"
+    },
+    {
+     "von": "S27.ende+0.1",
+     "kamera": {
+      "pos": [
+       -1.65,
+       1.8,
+       7.3
+      ],
+      "pos_ende": [
+       -1.65,
+       2.5,
+       7.9
+      ],
+      "blick": [
+       -1.6,
+       1,
+       1
+      ],
+      "blick_ende": [
+       -1.6,
+       1.45,
+       -3
+      ],
+      "fov": 46,
+      "easing": "sanft"
+     },
+     "notiz": "Schlussbild (Nachlauf): Jack und Emma gehen zusammen in den Sonnenuntergang, wo der Uhrmacher stand, glitzert noch Goldstaub – Abblende"
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 1
+ }
+}

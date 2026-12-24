@@ -1,0 +1,440 @@
+# FORMAT.md – Bauplan für Rryum-Shorts (Klötzchen-Animation)
+
+Stand 19.12.2026, Faktencheck am selben Tag · für jede Claude-Sitzung, die ab Geschichte 010 Geschichten
+(`studio/stories/NNN-*.json`) oder Drehbücher schreibt. Ideen: `studio/ideen.md` · Ablauf: `studio/DAILY.md` ·
+Drehbuch-Format: `studio/anim/DREHBUCH.md`.
+**Zeichen:** (Q1) = Quelle am Ende · **(S)** = Startwert, abgeleitet aus dem einen Beispielvideo oder unseren
+Messungen – nach 10–15 eigenen Videos mit unseren Zahlen nachstellen (Abschnitt 14) · „Erfahrungswert“ = nicht
+belegt · „unsicher“ = Quelle nicht im Original lesbar oder widersprüchlich.
+**Vorrang:** Für Inhalt und Form gilt diese Datei (DAILY.md nutzt dieselben Wortbereiche, Abschnitt 2).
+Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
+
+## 1. Die 10 wichtigsten Regeln
+
+1. Die verrückte Sache steckt im **ersten Satz und im ersten Bild**. Erstes Wort bei 0,0 s, kein Intro (Q1, Q3).
+2. Hook höchstens **10 Silben** – mit unserer Stimme nach 1,1–1,9 s gesprochen (Q2; Grenze S).
+3. Bis **Sekunde 8** passiert etwas Konkretes (S), bis **25 %** der Laufzeit ist die Frage klar (Beispiel 22 %, Q1).
+4. **Ein Satz = ein Bild**, das zeigt, was gesagt wird; neue Einstellung im Mittel alle **1,5–2 s** (Beispiel
+   1,5 s, Q1; S).
+5. Verrückt, aber mit **innerer Logik** – Kinder schauen weg, wenn sie nicht verstehen, was passiert (Q16, Q21).
+6. Wendung bei **70–80 %** der Laufzeit (Beispiel 73 %, Q1; S), und immer eine **Auflösung** (Q14).
+7. **Kinderfreundlich:** kein Tod, keine Verletzung, kein Blut-Horror, nichts Gefährliches zum Nachmachen (Q16).
+   „Grusel light“ ist erlaubt (Wunsch des Besitzers 20.12.2026): kribbelig und geheimnisvoll, immer mit lustiger
+   oder warmer Auflösung – nichts, was Albträume macht.
+8. **Jedes Video eine neue Idee** mit eigener Situation und eigenem Ende – keine Schablone (Q17).
+9. **Ehrlich:** Animation, nicht Roblox; Teil 2 nur, wenn er fertig ist; nie „Like für Teil 2“ (Q11, Q20).
+10. **Messen statt raten:** Was wirkt, zeigen erst unsere eigenen Zahlen (Abschnitt 14).
+11. **Immer als Short:** Hochformat **9:16**, **1080 × 1920**, 30 Bilder/s – jedes Video wird so gerendert, geschnitten
+    und gespeichert (Wunsch des Besitzers 20.12.2026). Länge: 50–60 s oder als lange Story **2:00–2:55 min** (nie über
+    3 min). Vor der Übergabe mit ffprobe prüfen. Über 1 min gilt: Musik nur aus YouTube selbst (sonst Sperre möglich).
+12. **Referenz ist Video 012 EN „Jack Can Stop Time“** (Besitzer 23.12.2026: „perfekt, alle anderen Videos genau so
+    weiter“): Englisch mit der gefühlvollen Erzählstimme (Chatterbox, Hörprobe 1), 50–60 s, viele kurze Einstellungen,
+    große Effekt-Momente, eigene Geräusche ohne Musik, Ein-Wort-Untertitel, Gefühl + warmes Ende.
+13. **Jedes Video hat einen echten Plot-Twist** (Besitzer 23.12.2026): eine Überraschung, die alles in neues Licht
+    rückt, fair vorbereitet durch einen frühen Hinweis im Bild oder Text – nicht nur eine Pointe.
+14. **Spannender, gruseliger, mehr Plot-Twists, echte Anime-Kämpfe** (Besitzer 23.12.2026, 17:41 UTC): jede neue Story
+    hat mindestens **drei Wendungen** (alle 15–25 s etwas, das man nicht kommen sah), einen Grusel-Moment und – wenn es
+    zur Story passt – einen **fast wortlosen Kampf**. Bauplan: Abschnitt 3b. Referenz: 095 „Never Whistle“.
+15. **Drei Beispielvideos sind Maßstab für neue Storys** (Besitzer 23.12.2026: „weil ich diese selber zuende geschaut
+    habe“). Ihre gemessenen Regeln stehen in Abschnitt 3b; abgeschaut wird nur die Bauweise, nie Figuren, Texte, Bilder.
+
+16. **Pflicht für jedes einzelne Reel, egal welche Kategorie** (Besitzer 23.12.2026, 19:45–20:00 UTC; ohne diese drei
+    Punkte geht kein Video raus):
+    - **Das allererste Bild ist der spannendste Moment** des Films (Angriff, Riese, Sturz, Gesicht im Schock) – so cool wie
+      möglich gestaltet, in voller Bewegung ab Bild 1, nie eine ruhige Straße oder ein Hallo.
+    - **Der erste Satz packt innerhalb einer Sekunde** und macht sofort eine Frage auf, deren Antwort man noch sehen will
+      (Drohung, unmögliche Zahl, „du“ statt „man“). Beispiele: „Whistle in this town, and you vanish.“ · „My power level is
+      minus one.“ Schwach wäre: „In this town, nobody whistles.“
+    - **In jedem Satz bewegt sich etwas, und zwar genau das, was gerade erzählt wird.** Nie ein Standbild, nie Leerlauf.
+      Vor dem Rechnen `python3 studio/ruhe.py --drehbuch X.json --zeiten zeiten.json` (Hinweis auf stille Sätze, dauert unter 1 s).
+      Danach prüfen mit `python3 studio/bewegung.py --film FILM.mp4 --zeiten zeiten.json` (muss „0 zu ruhig“ und „Anfang … gut“ sagen).
+    - **Spannungskurve:** neue Frage oder Wendung spätestens alle 15–20 s, stärkster Moment bei 70–85 %, letztes Bild mit Wucht.
+17. **Lebenstipps – immer im echten 3D-Trickfilm-Look (runde Formen, plastische Augen), keine Klötzchen (Besitzer 23.12.2026)** (Besitzer 23.12.2026): Themen aus dem täglichen Alltag – was fast jeder falsch macht, kaputt macht oder was
+    schiefgehen kann –, dazu wie man es am besten behebt, mit Tipps und Tricks. Immer die **persönliche Situation des
+    Zuschauers** ansprechen („you“, „your phone“, „right now“), sodass man sofort denkt: „Was habe ich mein ganzes Leben lang
+    falsch gemacht?“ Jeder Tipp ist vorher mit einer guten Quelle geprüft; nichts Gefährliches, keine Gesundheits-, Geld- oder
+    Rechtsratschläge. Regel 16 gilt genauso.
+
+## 2. Länge und Wortbudget
+
+Alle Werte (S), umgerechnet mit unserem gemessenen Sprechtempo (Q2; gilt auch mit der heutigen Satzpause von 0,4 s):
+
+| Variante | Video | Stimme | Wörter | Wofür |
+|---|---|---|---|---|
+| kurz | 35–40 s | 32–37 s | 100–115 | einfache Gags, Loops (erfüllt die alte Wortprüfung) |
+| Standard | 45–52 s | 42–49 s | 130–150 | die meisten Geschichten |
+| lang | 55–59 s | 52–56 s | 160–175 | große Geschichten, Zweiteiler |
+
+- **Wörter ≈ 3,1 × Sekunden Stimme** (008/009 mit `tts.py --rate 1.1`: 3,07–3,17 W/s, Q2; mit der heutigen Satzpause
+  von 0,4 s Stille gemessen ≈ 3,2 W/s – viele sehr kurze Sätze machen es langsamer). Nach dem ersten
+  Stimm-Durchlauf die echte Länge ablesen, dann kürzen oder ergänzen.
+- Keine Länge ist belegt besser: YouTube bevorzugt laut seinem Shorts-Chef keine (Q6); laut einer Drittstudie wird
+  ein Short im Schnitt nur ≈ 16 s geschaut (Q9). Also abwechseln; über 59 s warnt `make_video.py`; 75–90 s (Shorts
+  bis 3 min sind erlaubt, Q7) erst nach 10–15 Videos testen (S).
+
+## 3. Bauplan: Beats mit Sekunden
+
+Alle Sekunden sind Startwerte (S), abgeleitet vom gemessenen Beispielvideo (Q1).
+
+| Beat | kurz 35 s | Standard 50 s | lang 58 s | Was passiert |
+|---|---|---|---|---|
+| 1 Hook | 0–2 | 0–2 | 0–2 | verrückte Regel oder verrücktes Ding (Abschnitt 4) |
+| 2 Beweis | 2–5 | 2–7 | 2–8 | erstes konkretes Bild der Regel mit ihrer „Signatur“ (Puff, HICKS, Funkeln) |
+| 3 Held + Frage | 5–8 | 7–12 | 8–14 | Hauptfigur; was steht auf dem Spiel? Die Frage ausdrücklich stellen |
+| 4 Steigerung | 8–16 | 12–22 | 14–26 | 2 Stufen, jede verrückter, je ein Gag; 1–2 versteckte Hinweise |
+| 5 Höhepunkt | 16–23 | 22–32 | 26–37 | größtes Chaos in schnellen Bildern, dann ein ruhiger Halt |
+| 6 Wendung | 23–27 | 32–39 | 37–45 | „Aber …“, dann die Wendung in 2 Mini-Sätzen (je ≤ 4 Wörter) |
+| 7 Auflösung | 27–33 | 39–47 | 45–55 | 2–4 frühere Bilder neu gedeutet; Pointe ≤ 5 Wörter, dreht den Hook um |
+| 8 Ende | 33–35 | 47–50 | 55–58 | Loop-Satz, Teil-2-Frage oder ruhiges Schlussbild (Abschnitt 8) |
+
+- Vorbild ist das gemessene Beispielvideo: Regel nach 2,2 s, Frage bei 22 %, Gefahr bei 49 %, Wendung bei 73 %,
+  Gefühls-Satz bei 93 %, dann nur ein stilles Bild (Q1). Statt Gefahr nehmen wir **Chaos**: lustig, ohne Angst.
+- Fair bleiben: Die Hinweise waren vorher im Bild; Rückblick = gleiche Einstellung plus ein neues Detail (Q1). Keine
+  Wendung mit Tod, Geistern, Unfall oder „alles nur geträumt“ (Erfahrungswert). Erzähler: „bei uns“/„unser“ oder
+  Ich-Form wie in 008/009; es gibt nur eine Stimme, also höchstens 2 kurze wörtliche Reden („Oma sagt: …“).
+
+## 3b. Bauplan für lange, spannende Storys (2:00–2:55 min)
+
+Gemessen an drei Videos, die der Besitzer selbst zu Ende geschaut hat (236 s ≈ 470 Wörter · 173 s ≈ 656 Wörter · 173 s ≈
+400 Wörter; 23.12.2026). Nur die Bauweise übernehmen – eigene Welt, eigene Figuren, eigene Worte.
+
+| Zeit | Was passiert | Beispiel aus 095 „Never Whistle“ |
+|---|---|---|
+| 0–5 s | **Weltregel mit Folge** in einem Satz + das Unmögliche schon im Bild | „In this town, nobody whistles.“ – alle erstarren, Licht aus |
+| 5–20 s | Die Gefahr bekommt einen Namen, eine Gestalt (riesig gegen klein) und eine Regel | „We call him the Whistler.“ Tafel WARNING |
+| 20–45 s | Die Hauptfigur (Ich-Form, Außenseiter) mit einem Gefühl, einem Menschen, den sie liebt, und einem Fehler | kleine Schwester verliert zwei Zähne → pfeift bei jedem S |
+| 45–65 s | **Stille Bedrohung**: Anzeige zählt herunter, Licht geht Bild für Bild aus, Pause ohne Worte, Schreck | WHISTLE VOLUME 100 → 0, Gesicht hinter den Schwestern |
+| 65–75 s | Tiefpunkt → „Ich tue, was noch niemand tat“ | Pflaster ab, sie pfeift zurück |
+| 75–90 s | **Fähigkeit erwacht** (System-Tafel mit genau einer Regel) + **Kampf fast ohne Worte** | ABILITY UNLOCKED: ECHO, Kampf über den Dächern |
+| 90–105 s | **Wendung 1**: Der Gegner ist nicht der Feind (Hinweis war früher im Bild) | HIS ATTACKS: 0 → Mantel voller schlafender Kinder |
+| 105–125 s | **Wendung 2**: Der wahre Feind war die ganze Zeit zu sehen; Rückblick deutet eine frühe Regel um | der Mond blinzelt; laut = weit weg = sicher |
+| 125–145 s | Größter Kampf; der Starke fällt, der Kleinste rettet alle; alle machen mit | „Stop staring at us!“ – drei S, drei Treffer |
+| 145–160 s | Stilles, warmes Bild (Gefühl) + kurzer Gag | zum ersten Mal Sterne; „first nap in 100 years“ |
+| letzte 10 s | **Wendung 3**: ein kleiner Fakt von früher macht die Gefahr wieder echt; letztes Bild schaut uns an; Schleife zum Anfang | neue Zähne → sie kann nicht mehr pfeifen → zwei Monde |
+
+**Satzbau:** 2–8 Wörter je Satz, höchstens 12; jede Zeile bringt ein neues Bild oder eine Reaktion; Ping-Pong statt
+Erklärung; Witz mitten in der Gefahr („PRO HIDER“, „THIS IS FINE“); ein früher Hinweis zahlt sich später aus.
+
+**Kampf (15–25 s, fast wortlos):** 0,7–1,1 s je Einstellung. Ablauf: Ausholen → Blitzschritt mit Tempolinien → Treffer mit
+Comic-Blitz (`manga` 0,2 s, **danach** `anime_aufprall`, sonst wird das Bild weiß) → Gegner fliegt, Umgebung zerbricht →
+überraschender Konter (verschwindet, steht hinter dir) → größerer Angriff → klares Ergebnis. Riesig gegen klein, Kamera
+tief, Umgebung nutzen, Grund für den Kampf spürbar. Höchstens 5 Comic-Blitze je langem Film.
+
+**Bild:** dunkle, satte Nacht (Violett/Blau) mit Randlicht, dazu Lichtinseln in Pink und Türkis; Gesicht groß bei Gefühl,
+Kamera tief bei Macht; 95–110 Einstellungen auf 170 s; nach jedem Höhepunkt 1–2 s Ruhe.
+
+**Ton:** Stille ist ein Geräusch. Vor dem Schreck alles leise, dann Herzschlag, dann ein einziger tiefer Schlag.
+Sprech-Pausen mit `pausen.py` (Satznummer = Sekunden) nach Schreck, Wendung und Kampf einbauen.
+
+**Grenzen:** Monster, Dunkelheit und Schreck sind erlaubt. Nie Blut, Verletzung, Tod oder etwas zum Nachmachen; am Ende
+Wärme oder ein geheimnisvolles Augenzwinkern.
+
+## 4. Hook-Formeln für Sekunde 0–2
+
+Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1–1,9 s · 9–10 Silben 1,4–1,9 s ·
+11–12 Silben bis 2,3 s.
+
+| Formel | Muster | Beispiel (gemessen) |
+|---|---|---|
+| A Stadt-Regel | Bei uns + Regel | „Bei uns wachsen Mützen auf Bäumen.“ (1,6 s) |
+| B Ding mit Eigenschaft | Der/Diese + Ding + Unmögliches | „Der Mond hat Schluckauf.“ (1,1 s) |
+| C Plötzlich weg | Unser(em) + Ding + ist weg / fehlt | „Unserem Rathaus fehlt eine Ecke.“ (1,6 s) |
+| D Kraft mit Haken | Wenn + Figur + tut X, + Folge | „Wenn Pia niest, ist sie weg.“ (1,4 s) |
+| E Rollentausch | Unser neuer + Amt + ist ein + Wesen | „Unser neuer Busfahrer ist ein Bär.“ (1,7 s) |
+| F Was wäre, wenn (sparsam) | Was wäre, wenn + Regel? | „Was wäre, wenn Katzen bellen?“ (1,8 s) |
+
+- Bild 1 (0,0 s) zeigt genau, was der Satz sagt: groß, mittig, in Bewegung – keine leere Totale, kein Logo, kein
+  Titeltext (das Beispiel hat keinen, Q1). Höchstens ein Name, und nur, wenn die Figur zu sehen ist.
+- Formeln abwechseln, nicht jedes Video „In dieser Stadt …“ (Q17). Warum so streng: In einer großen Studie mit Daten
+  aus Kurzvideo-Apps (nicht YouTube) fiel das meiste Wegwischen in die ersten 5 s (Q3); bei TikTok-Werbung entsteht
+  laut TikTok die Hälfte der Wirkung in den ersten 2 s (Q4). Das Feld `hook` ist nur die Kurzform (≤ 30 Zeichen,
+  DAILY.md) für eine Einblendung; gesprochen wird der erste Satz von `text`.
+
+## 5. Tempo und Bild
+
+- Sätze im Median 7–8 Wörter (Beispiel 7,5; 008/009: 8), höchstens 12 (S); Pointe und Wendung 2–4 Wörter (Q1, Q2).
+- Einstellungen: Median 1,5–2 s, Spanne 0,7–3,5 s (S), **nie länger als 3,6 s** (längste im Beispiel 3,57 s; S) – bei
+  50 s also etwa 25–33 Einstellungen. Schnitt ≈ 0,05 s vor dem ersten Wort des neuen Satzes, im Höhepunkt auch auf
+  Schlüsselwörter (Q1).
+- Höhepunkt: 4–6 Einstellungen à 0,7–1 s, dann 2–3 s Halt (`weissblitz`); Schlussbild 2,5–3 s, danach 1 s
+  `schwarzblende` – Dauer ausdrücklich setzen, die Engine nimmt sonst 0,7 s (S; Beispiel: 6 × 0,9 s, Halt 3,6 s,
+  Abblende 1,1 s, Q1). Nicht schneller: Nach 9 Minuten eines sehr schnellen Fantasie-Cartoons schnitten Vierjährige
+  direkt danach bei Konzentrationsaufgaben schlechter ab (Q21), und „erschwert das Verstehen“ zählt bei YouTube als
+  minderwertiger Kinderinhalt (Q16).
+- Einstellungsgrößen (Engine-Namen, Stand 19.12.2026): `totale`/`vogel` 20–25 %, `halbtotale` ≈ 15 %,
+  `amerikanisch`/`nah` ≈ 30 %, `gross` ≈ 13 %, `detail` ≈ 10 %, `ueber_schulter` ≈ 5 %, `frosch` nur für „groß
+  und mächtig“ (Beispiel 25/17/29/13/10/6 %, Q1). Kamera meist `leicht_ran` (≈ 6 %, Standard), `ranfahren` (≈ 25 %)
+  für Hinweise und Enthüllungen (Beispiel: Median +10 %, Einschübe +28 bis +58 %), ≈ 20 % `statisch`, nie `wackeln`
+  (Q1).
+- Licht: Hook `goldene_stunde` (Nacht-Ideen `nacht`, bringt Mond und Sternenhimmel mit), Alltag `tag`/
+  `innen_gemuetlich`, Spannung `daemmerung`, Wunder `weissblitz` (höchstens 3–4 pro Video, Q1), Ende warm. 2–4 Orte
+  pro Video mit vielen Blickwinkeln (S), 1–2 Figuren pro Einstellung (Beispiel 76 %), Gefühle über die Gesichter
+  (`wow`, `schock`, `lachen`, `idee`) (Q1).
+
+## 6. Untertitel: immer ein Wort
+
+- Genau ein Wort, mittig, Wortmitte bei **58 % der Bildhöhe**, Großbuchstaben ≈ 64 px hoch bei 1920 px (≈ 91 px
+  Fredoka 700 oder Lilita One); weiß, ≈ 4 px schwarzer Rand (Q1, Q2), weicher Schatten ≈ 5 px nach unten (S); keine
+  Animation, keine Satzzeichen. Wechsel genau am Wortanfang, das Wort bleibt in Pausen stehen; aus, wenn Schrift im
+  Bild die Pointe trägt (Q1).
+- Reden Gegenstände mit großem Gesicht (Lebenstipps), verdeckt das Wort sonst Augen oder Mund: in der Geschichte
+  `"untertitel_hoehe": 0.74` setzen (erlaubt 0.5–0.78).
+- Für Autoren: **Wörter bis 18 Buchstaben** passen in voller Größe, längere schrumpfen (Q2). Gesichter und Pointen
+  nicht in die Bildzone 54–63 % legen (Untertitel-Band des Beispiels plus Rand, S). Viele schauen ohne Ton
+  (US-Umfrage 2019: 69 % in der Öffentlichkeit, Q22); dass ein Wort besser wirkt als drei, ist ein Erfahrungswert.
+
+## 7. Stimme und Ton
+
+- Piper `de_DE-thorsten-medium`, kostenlos (Standard): `python3 studio/tts.py --story … --out … --zeiten …`.
+  Tempo `--rate 1.1` (length_scale 0,91), lange Geschichten bis `--rate 1.15`, nie über 1.18 (Q1, Erfahrungswert).
+- **Lizenz – darum *medium* (entschieden 19.12.2026):** Thorstens Aufnahmen sind CC0. Das *high*-Modell
+  wurde aber aus der englischen Stimme „lessac“ weitertrainiert, deren Aufnahmen laut ihrer Lizenz nur für Forschung
+  freigegeben sind; ob das auf unsere Videos durchschlägt, ist rechtlich offen. Die *medium*-Stimme stammt ganz aus
+  CC0-Daten (Q24). Wechsel und neue Messungen macht das Stimmen-Team, nicht der Tageslauf.
+- Satzpausen: Ziel 0,35–0,45 s (Beispiel 0,40 s, Q1), Kommapausen 0,15–0,25 s (S); `tts.py` setzt genau
+  `satzpause` aus `config.json` (0,4 s) Stille zwischen die Sätze.
+- Kleine Zahlen als Wort; keine Emojis, Klammern, Abkürzungen. Neue Namen anhören oder mit
+  `studio/piper_sprechen.py --phonemize` prüfen. Englische Namen liest die Stimme deutsch („Jack“ → „Jak“): Dann
+  bekommt die Geschichte das Feld `"aussprache": {"Jack": "Dschäck"}` – gilt nur für die Stimme, Untertitel und
+  Satzzeiten zeigen weiter „Jack“. Endmischung ≈ −14 LUFS (Beispiel −14,3, Q1), Spitzen ≤ −1 dBTP
+  (S); `tts.py` liefert die Stimme allein mit ≈ −16 LUFS.
+
+**Ton** (Wunsch des Besitzers 20.12.2026; Varianten X0–X3 in `gehirn/varianten.md`):
+- **Nur eigener Ton:** Geräusche und Musik rechnet unser Code selbst aus (`studio/ton/`) – nichts aus fremden
+  Videos, keine Samples, keine Downloads, keine bekannten Melodien (auch keine alten Lieder).
+- **Standard X1:** Stimme + eigene Geräusche an den Effekt-Stellen, **keine Musik** (`config.json` `"ton"`);
+  die Musik legt der Besitzer in der YouTube-App leise aus der YouTube-Bibliothek darüber. Eigene Musik (X2)
+  nur, wenn er es wieder will – dann **keinen** Sound in der App hinzufügen (sagt `uebergabe.py`).
+- **Pegel:** Die Stimme bleibt unverändert (fertiges Video ≈ −13 LUFS, True Peak ≤ −1 dBTP). Geräusche
+  5–10 LU unter der Stimme (Akzente 5, normale 7, weiche Flächen 10; „staerke“ ±3 dB). Kurze Schläge (Knall,
+  Plopp, Puff, Plumps) begrenzt ihre Spitze: −6 dBFS bei staerke 0,5, stärkere bis höchstens −3 dBFS – so bleibt
+  ein großer Knall hörbar größer als ein kleiner. Wo die Stimme gerade spricht (Wort-Schutz): im Sprachband
+  15 dB unter der Sprache ringsum (Mittel über eine halbe Sekunde – so viel empfiehlt ANSI S12.60 für Kinder,
+  laut Sprachverständlichkeits-Index geht dann nichts verloren), an Wortanfängen mindestens 9 dB, und ein kurzer
+  Schlag nie näher als 6 dB an eine deutlich gesprochene Silbe. So bleiben Geräusche auch unter der Stimme leise
+  hörbar, in Sprechpausen klingen sie voll. Teppiche 20 LU unter der Stimme, Musik (X2) beim Sprechen etwa 20 LU
+  darunter (mit Wort-Schutz und Ducking), in Pausen ein paar dB lauter. Im Schnitt ein Geräusch alle 2–3 s,
+  kinderfreundlich weich, nie schrill.
+- **Timing:** Ein Wusch, der genau auf einen Satzanfang fiele (Schnitt auf dem ersten Wort), kommt 0,08 s früher
+  – sein Höhepunkt liegt in der Sprechpause. Kein Geräusch wird über den nächsten Schnitt hinaus verschoben;
+  am Filmende nur, was vor der Schluss-Blende noch ausklingen kann; in einer Strecke über 6 s ohne Geräusch
+  bekommt ein Schnitt einen leisen Wusch. Tipp fürs Drehbuch: Schnitte und Effekte mit Geräusch lieber kurz
+  vor den Satz legen (`S05-0.15`) als genau auf das erste Wort – dann klingt das Geräusch frei.
+
+## 8. Enden: Wendung, Loop oder Teil 2
+
+Wendung ist Standard (etwa jedes 2. Video), Loop etwa jedes 4., Zweiteiler höchstens jede 3. Geschichte
+(Erfahrungswert).
+
+- **Wendung:** abgeschlossen, überraschend, fair. Geschichten mit Auflösung gefielen in Leseversuchen besser als
+  offene (Q14), und YouTube misst auch Zufriedenheit, nicht nur Zeit (Q10).
+- **Loop:** nur, wenn die Geschichte von selbst im Kreis läuft (Schluckauf, verlorener Handschuh, verschlafener
+  Wecker); letzter Satz und letztes Bild führen zum ersten. Jede Wiederholung zählt als Aufruf, aber nicht als
+  „Engaged view“ (Q8); ein Vorteil fürs Ausspielen ist unbelegt.
+- **Teil 2** – nur, wenn die Geschichte für zwei ganze Folgen reicht:
+  1. Beide Teile sind **vorher fertig** (zwei Story-Dateien, zwei Videos) – versprochen wird nur, was fertig ist.
+  2. Teil 1 löst seine Hauptfrage und öffnet im letzten Satz **genau eine** neue Frage, nie Abbruch mitten in der
+     Szene (Q14). Titel „… (Teil 1/2)“ und „… (Teil 2/2)“.
+  3. Teil 2 kommt **am nächsten Tag, spätestens nach 48 h** (Erfahrungswert); sein erster Satz ist Hook und
+     Rückblick zugleich, denn die meisten Zuschauer kennen Teil 1 nicht.
+  4. Studio: bei Teil 1 „Ähnliches Video“ = Teil 2 (Links in Shorts-Beschreibungen und -Kommentaren sind nicht
+     klickbar, Q12); Playlist „Eckhausen“; „Shorts-Serien“ (seit 09/2026, laut Presse zuerst für Kanäle im
+     Partnerprogramm) nur, wenn Studio sie dem Kanal anbietet (Q13).
+  5. **Nie** „Teil 2 ab 1000 Likes“ oder „Like für Teil 2“: YouTube verbietet Inhalte, die nur dazu da sind, Likes
+     oder Kommentare einzusammeln; um Likes oder Kommentare *bitten* ist erlaubt (Q11). Ein Teil 2, der von Likes
+     abhängt, wäre trotzdem ein Köder und ein Versprechen, das wir nicht steuern (Einschätzung). Eine echte Frage in
+     der Beschreibung geht nur ohne „Für Kinder“ (sonst gibt es keine Kommentare). Ob mehr Zweiteiler kommen,
+     entscheiden unsere Zahlen (Abschnitt 14; Cliffhanger-Studien sind gemischt, Q14) – ein versprochener Teil 2
+     kommt immer.
+
+## 9. Unsere Serie: Eckhausen
+
+Gemütliche Kleinstadt, in der **alles eckig** ist, sogar Sonne und Mond – passt zum Klötzchen-Look und ist ein Witz.
+
+| Figur | Wer | Running Gag |
+|---|---|---|
+| Jori (8) | neugierig, mutig, chaotisch | hat immer eine Idee – oft eine schlechte |
+| Pia (11) | Joris große Schwester, plant alles | rollt mit den Augen, hat ein großes Herz |
+| Oma Bolzen | Erfinderin, Schraubenschlüssel in der Schürze | ihre Maschinen funktionieren – zu gut |
+| Hund Würfel | eckiger Familienhund | versteht nichts, wird aus Versehen zum Helden |
+| Bürgermeister Eckbert | Chef der Stadt, eigentlich lieb | hält viel zu lange Reden |
+| Frau Kreide | Lehrerin, streng, aber lustig | will heimlich selbst mal Pause |
+| Frau Mehlig | Bäckerin | immer voller Mehl |
+| Herr Funkel | Zauberer | kann nur winzige Zauber (die grüne Erbse) |
+
+Nebenfiguren: Mama, Papa (schusselig), Kuh Berta, Henne Rosine, Katze Wolle, Hamster Herr Nüsschen.
+- Jede Folge allein verständlich; 2–3 Hauptfiguren, die Hauptfigur wechselt. Figuren kommen immer wieder, aber
+  **nie dieselbe Situation mit demselben Ausgang**: Schablonenhafte, sich wiederholende Videos verdienen laut YouTube
+  kein Geld (Q17; welche Beispiele YouTube dafür nennt, ist nur aus Berichten bekannt – unsicher).
+- Eigenes Aussehen: keine LEGO-Minifigur-Form (Zylinderkopf mit Noppe, C-Hände – in der EU als Marke geschützt),
+  kein Roblox-Standardgesicht, keine „Noob“-Farben (Q20); jede Hauptfigur mit eigener Farbe und Frisur.
+- Namen und Ideen per Websuche geprüft (Stichprobe, keine Marken- oder Rechtsrecherche, Q23). Umbenannt: Hund „Keks“
+  → Würfel (so heißt der Hund in ZDF „Löwenzahn“), Henne „Hilde“ → Rosine (Bilderbücher). Fünf Ideen mit bekannten
+  Vorbildern sind ersetzt (`ideen.md`). Neue Figuren und Ideen vorher genauso prüfen.
+
+## 10. Titel, Beschreibung, Hashtags
+
+- **Titel** ≤ 50 Zeichen (Erfahrungswert; DAILY.md erlaubt 60), höchstens 1 Emoji, verspricht nur, was passiert;
+  keine GROSSBUCHSTABEN-Köder, keine fremden Marken – Titel, Vorschaubild und Beschreibung dürfen nicht über den
+  Inhalt täuschen (Q20). Muster: „Was wäre, wenn …?“ · „Bei uns …“ · „Wer hat …?“ · „<Figur> und <Problem>“ ·
+  „… (Teil 1/2)“.
+- **Beschreibung**, 2 Zeilen (S): ein neugierig machender Satz oder – nur ohne „Für Kinder“ – eine echte Frage; dann
+  immer: „Animation und Erzählstimme sind computergeneriert. Die Geschichten sind eigene Ideen dieses Kanals.“
+- **Genau 3 Hashtags** (unsere Regel, S): `#animation` + eins von `#geschichte`, `#lustig`, `#kurzgeschichte`,
+  `#waswärewenn` (nur Was-wäre-wenn), `#indieserstadt` (nur Stadt-Regel) + `#eckhausen`. **Nie** `#roblox`,
+  `#robloxstory`, `#brookhaven`, `#bloxburg`, `#minecraft`, `#lego`, `#skibidi`, `#brainrot`: Wir animieren selbst,
+  das wären irreführende Angaben und fremde Marken; Hashtags ohne Bezug zum Video können zur Entfernung führen (Q20).
+  `#fürkinder` nur bei „Für Kinder“.
+- Kategorie „Film & Animation“ (`category_id` „1“ in `config.json`).
+
+## 11. Rhythmus
+
+- Anfangs **3–5 Shorts pro Woche** (Erfahrungswert), **höchstens 1 pro Tag** (DAILY.md: 20 h Abstand). Die Uhrzeit
+  ist laut YouTubes Shorts-Chef egal, viele Uploads werden nicht belohnt (Q6); eine feste Uhrzeit hilft beim
+  Gewöhnen (Erfahrungswert).
+- Schwache Videos nie löschen und neu hochladen (kann als Spam gelten, Q6). Termin-Ideen nur in ihrem Zeitfenster.
+
+## 12. Leitplanken (YouTube-Regeln und Kinderschutz)
+
+1. **Keine Massenware:** Schablonen-Videos bekommen kein Geld („inauthentic content“ seit 07/2025; 07/2026 in drei
+   Gruppen genauer gefasst: generisch oder wiederholend, abstoßend oder verstörend, KI-Figuren zu heiklen Themen);
+   seit 10/2026 zeigt die Shorts-Empfehlung Originale bevorzugt und Kopien fremder Clips weniger (Q17). Format,
+   Länge, Orte, Licht und Ende wechseln, kein festes Intro; der Besitzer sortiert und ändert `ideen.md` (menschliche
+   Handschrift).
+2. **Nichts Verstörendes:** kein Tod, Unfall, Blut – Gewalt oder Tod in Inhalten für Familien, auch als Zeichentrick,
+   ist ein Lösch-Grund (Q16). Keine Tiere oder Kinder in Not als Köder, kein Horror, keine Schreckmomente, keine
+   Ekel-Schocks – so etwas verdient kein Geld (Q17).
+3. **Nichts zum Nachmachen** (Q16): kein Feuer, keine Steckdosen, kein Spielen auf der Straße, kein Eis auf Seen,
+   keine Höhen, keine Medikamente, niemand wird eingesperrt, kein Luftanhalten; wer hinfällt, steht lachend auf.
+   Weihnachtsmann, Christkind, Osterhase und Zahnfee nie „entlarven“ (Erfahrungswert).
+4. **Qualität für Kinder:** freundlich, fantasievoll, verständlich; Werte in der Handlung statt Predigt; nichts falsch
+   „Lehrreiches“, keine Werbung, kein Clickbait; Witze über Situationen, nie über Aussehen (Q16).
+5. **Keine Ratschläge** der Computerstimme zu Gesundheit, Psyche, Geld, Recht oder Notfällen (vorsichtig nach Q17).
+6. **KI-Hinweis:** Pflicht nur bei realistisch wirkenden Inhalten; klar unrealistische Animation ist ausgenommen
+   (Q18). Ob eine Computerstimme, die eine Zeichentrick-Geschichte erzählt, darunter fällt, sagt YouTube nicht
+   ausdrücklich – wir antworten „Nein“ plus die ehrliche Zeile in der Beschreibung (Einschätzung, unsicher). YouTube
+   kann selbst ein Label setzen, wenn Inhalte täuschen könnten (Q18). **„Für Kinder“** entscheidet nur der Besitzer
+   (Abschnitt 13); Claude ändert `made_for_kids` nie von sich aus.
+7. **Musik:** keine oder nur YouTube-Audio-Mediathek (Filter „keine Namensnennung erforderlich“, Titel notieren;
+   solche Titel bekommen keinen Content-ID-Anspruch, Q19), 11–16 dB unter der Stimme (Q1). Nie Sounds aus der App:
+   Jeder Musiktitel verkleinert den Anteil am Shorts-Werbegeld (bei einem Titel etwa um die Hälfte, Q19), und bei
+   über 1 min Länge sperrt schon ein einziger Content-ID-Anspruch das Short weltweit (Q7). Das Beispielvideo ist nur
+   Bauplan.
+
+## 13. Für den Besitzer (kurz und einfach)
+
+**Einmal entscheiden: „Für Kinder?“** YouTube fragt bei jedem Video, ob es „für Kinder“ gemacht ist. Das musst du
+ehrlich beantworten, auch in Deutschland – die Regel kommt aus einem US-Gesetz zum Schutz von Kindern.
+- **Ja** heißt: Du machst das Video extra für Kinder unter 13, auch wenn Erwachsene mitschauen. Niedliche Figuren,
+  einfache Geschichten und dein Ziel „vor allem für Kinder“ sprechen dafür.
+- **Nein** heißt: Das Video ist für alle oder für Ältere gemacht. Dass es harmlos ist, reicht dafür nicht.
+
+Du entscheidest und sagst es Claude. Wenn du unsicher bist: YouTube rät selbst, jemanden mit Rechtswissen zu fragen.
+
+| | Ja, für Kinder | Nein |
+|---|---|---|
+| Kommentare unter dem Video | aus | an |
+| Glocke (Benachrichtigungen) | aus | an |
+| Werbung | nur allgemeine Werbung, meist weniger Geld | normal |
+| Teil 2 ankündigen | nur im Video und im Titel (ob „Ähnliches Video“ dann geht, ist unklar) | auch mit einer Frage in der Beschreibung |
+| „Nein“ gewählt, obwohl es für Kinder ist | – | YouTube kann es umstellen und dein Konto bestrafen; in den USA drohen hohe Strafen (bis 53.088 $ pro Verstoß) |
+
+Geld spielt am Anfang ohnehin kaum eine Rolle: Ab Februar 2027 gibt es Werbegeld aus Shorts erst ab 10 Millionen
+Shorts-Aufrufen in 90 Tagen. (Quellen: Q15, Q19)
+
+**Beim Hochladen (YouTube-App):**
+1. Titel und Beschreibung von Claudes Zettel kopieren.
+2. „Für Kinder“ so einstellen, wie du entschieden hast.
+3. Ton: Hat das Video eigene Musik, keinen Sound hinzufügen. Sonst (Standard) darfst du leise Musik aus der
+   YouTube-Bibliothek dazulegen („Sound hinzufügen“) – nie Musik von anderswo.
+4. KI-Frage („veränderte oder synthetische Inhalte“): **Nein** – sie gilt nur für echt aussehende Videos.
+5. Nur bei Teil 2: am Computer in YouTube Studio bei Teil 1 unter „Ähnliches Video“ den Teil 2 auswählen.
+
+**Ideen:** In `studio/ideen.md` darfst du Ideen nach oben schieben, streichen oder ändern. **Google verbinden:** Die
+Anleitung kommt kurz vor dem ersten Posten.
+
+**Screenshots pro Short, nach 2 und nach 7 Tagen** (die Kurve ist erst nach 1–2 Tagen fertig; in der App können die
+Namen leicht anders heißen):
+1. App „YouTube Studio“ → Analytics → Inhalte → Shorts: wie oft deine Shorts im Feed gezeigt wurden („Im Feed
+   angezeigt“) und wie viele geblieben sind, statt wegzuwischen („Angesehen vs. weggewischt“). Ein Bild für alle.
+2. Ein Video antippen → Analytics: die Kurve **Zuschauerbindung** (zeigt, wann Leute weggehen), ganz, mit Zeitachse.
+3. Die Übersicht desselben Videos: Aufrufe, durchschnittliche Wiedergabedauer, durchschnittlich angesehener
+   Prozentsatz, neue Abonnenten.
+4. Einmal pro Woche am Computer: Analytics → „Erweitert“, Spalte „Engaged views“ (zählt nur Leute, die wirklich
+   zugeschaut haben) für alle Shorts.
+
+## 14. Auswertung: aus Zahlen werden neue Geschichten (für Claude)
+
+- Pro Video eine Zeile in den nächsten Wochenbericht `studio/reports/WEEK-DATUM.md` (DAILY.md liest ihn): Nr ·
+  Format · Hook-Formel · Ende · Länge · Hauptfigur · im Feed · angesehen % · Ø Dauer · Ø % · Engaged views · Abos.
+- Nur mit **unserem eigenen Median** vergleichen – fremde Kurven sieht niemand, offizielle Zielwerte gibt es nicht
+  (Q5). Erste Hinweise ab 5 Videos, Muster ab 10–15 (Erfahrungswert). Öffentliche Aufrufe zählen jede Wiederholung
+  mit: **Engaged views** vergleichen (Q8). Die Bindungskurve ist nach 1–2 Tagen fertig (Q5); den Bericht „Wichtige
+  Momente“ gibt es laut einem Hilfe-Auszug erst ab 60 s Länge (unsicher). Immer nur **eine Sache auf einmal**
+  ändern (Erfahrungswert) und das Ergebnis als 2–3 Vorgaben in den Wochenbericht schreiben.
+
+Die Tabelle ist ein Startpunkt (Erfahrungswerte), keine belegte Regel:
+
+| Zeichen | Bedeutung | Nächste Geschichten |
+|---|---|---|
+| angesehen % unter unserem Median | Hook oder erstes Bild zieht nicht | andere Hook-Formel, verrückteres erstes Bild, kürzerer Satz |
+| angesehen gut, Kurve fällt bis Sekunde 8 steil | das Versprechen kommt zu spät | erstes Ereignis früher, Beweis kürzen |
+| Knick bei Sekunde X | der Satz bei X (Satzzeiten der Stimme) ist lang, unklar oder langweilig | so ein Muster meiden: kürzer, Bild wechseln, Gag früher |
+| Kurve hoch bis zum Ende, Ø % über 100 % (bei Shorts durch Wiederholungen möglich) | Ende oder Loop wirkt | mehr von diesem Ende-Typ |
+| Teil 2 holt viel von Teil 1 (Engaged views) | Neugier auf Teil 2 ist da | öfter zweiteilig, höchstens jede 3. Geschichte |
+| viele neue Abos pro 1.000 Engaged views bei einer Figur | die Figur zieht | sie öfter zur Hauptfigur machen |
+
+## 15. Checkliste vor jedem Video
+
+- [ ] **Regel 16 erfüllt:** erstes Bild = spannendster Moment, erster Satz packt in 1 s, `studio/bewegung.py` ohne Beanstandung
+- [ ] Oberste freie Idee aus `ideen.md`, deren Orte und Figuren es gibt; dort mit `[x]` und Nummer abgehakt
+- [ ] Anders als die letzten 3 Videos: Format, Ende, Hauptfigur, Ort; nichts doppelt zu 001–009
+- [ ] Hook ≤ 10 Silben, verrückte Sache in Satz 1 und Bild 1, erstes Wort bei 0,0 s
+- [ ] Ereignis bis Sekunde 8, Frage bis 25 %, Wendung bei 70–80 %, Auflösung vorhanden
+- [ ] Wortbudget der Variante; Sätze Median 7–8, höchstens 12 Wörter; kein Wort über 18 Buchstaben
+- [ ] Ein Satz = ein Bild; Einstellungen 0,7–3,5 s; Kontaktbogen (`studio/anim/render.cjs --vorschau`) geprüft
+- [ ] Leitplanken 2–5: nichts Gefährliches oder Verstörendes, keine Ratschläge, niemand wird ausgelacht
+- [ ] Ende nach Abschnitt 8; bei Teil 2 beide Teile fertig, Titel mit „(Teil 1/2)“ bzw. „(Teil 2/2)“
+- [ ] Titel ≤ 50 Zeichen und ehrlich; Beschreibung mit Hinweis-Zeile; genau 3 Hashtags, kein `#roblox`
+- [ ] Stimme gemessen (Länge im Ziel), Namen richtig ausgesprochen; Ton nur eigener (X1: Geräusche, keine Musik)
+- [ ] Untertitel: ein Wort, synchron, Bildzone 54–63 % frei
+- [ ] Zettel für den Besitzer: Titel, Beschreibung, Hashtags, „Für Kinder“ (seine Wahl), KI-Frage „Nein“, kein Sound
+
+## Quellen (kurz)
+
+Faktencheck 19.12.2026: Die offiziellen Seiten (support.google.com, blog.youtube) sind in dieser Umgebung gesperrt.
+Die YouTube-Regeln sind deshalb nur über Suchauszüge dieser Seiten und über Presseberichte geprüft (Stand 19.12.2026)
+– vor wichtigen Entscheidungen im Original nachlesen. Selbst geöffnet wurde nur Q24 (huggingface.co).
+
+- Q1 Eigene Messung des Beispielvideos (19.12.2026; 83 Einstellungen, 482 Wörter) · Q2 eigene Messungen 19.12.2026:
+  51 Hooks je 5-mal (im Faktencheck 11 weitere) mit Piper wie `tts.py`, Tempo 008/009, Untertitel-Breite (Rohdaten
+  nur lokal im Scratchpad)
+- Q3 Lee/Park/Lee, AAAI 2025, arXiv 2504.03107 (Daten aus Kurzvideo-Apps, nicht YouTube) · Q4 TikTok for Business
+  „Resonance“, 09/2023 (eigene Werbedaten von TikTok)
+- Q5 YouTube-Hilfe 12220281, 9314415, 1715160 (Suchauszüge 19.12.2026)
+- Q6 TechCrunch 25.08.2023 (Todd Sherman, Produktchef Shorts) · Q7 YouTube-Blog 03.10.2024; YouTube-Hilfe 15424877
+  (Suchauszug 19.12.2026: bis 3 min seit 15.10.2024; über 1 min plus aktiver Content-ID-Anspruch = weltweit gesperrt)
+- Q8 TechCrunch 26.03.2025; YouTube-Hilfe (Suchauszug 19.12.2026: Aufrufe zählen jeden Start, Engaged views keine
+  Wiederholungen) · Q9 Metricool 2026 (onlinemarketing.de), Drittstudie · Q10 YouTube-Blog 15.09.2021
+- Q11 YouTube-Hilfe 3399767 (Suchauszug 19.12.2026) · Q12 YouTube-Hilfe 14075157, 13748639 (Suchauszüge
+  19.12.2026); TechCrunch 10.08.2023 · Q13 TechCrunch 23.09.2026 und weitere Presse (keine offizielle Hilfeseite
+  gefunden)
+- Q14 Wirz u. a. 2022 (Psychology of Popular Media); Univ. at Buffalo 06/2023; Brewer & Lichtenstein 1981/82
+- Q15 YouTube-Hilfe 9527654, 9528076, 9632097 (Suchauszüge 19.12.2026); FTC-Blog 11/2019; Federal Register
+  17.01.2025 (53.088 $); FTC-Mitteilung 2026 (Beträge für 2026 unverändert)
+- Q16 YouTube-Hilfe 10774223, 2801999 (Suchauszüge 19.12.2026); YouTube-Leitfaden zu Kinderinhalten (PDF,
+  Suchauszug: „Hindering comprehension“); TechCrunch 25.10.2021
+- Q17 TechCrunch 09.07.2025, 20.07.2026; Tubefilter 13.07.2026; YouTube-Hilfe 1311392; 9to5Google 02.10.2026;
+  Android Authority 10/2026
+- Q18 YouTube-Hilfe 14328491 (Suchauszug 19.12.2026); YouTube-Blog 18.03.2024, 27.05.2026
+- Q19 YouTube-Hilfe 3376882, 12504220 (Suchauszüge 19.12.2026; ab 01.02.2027 Shorts-Werbegeld erst ab 10 Mio.
+  qualifizierten Shorts-Aufrufen in 90 Tagen)
+- Q20 YouTube-Hilfe 2801973, 6390658 (Suchauszüge 19.12.2026); Roblox-Markenregeln (DevForum 06/2022); EuG
+  T-395/14, T-396/14 (2015) und T-297/22 (06.12.2023)
+- Q21 Anderson u. a. 1981; McGhee; Buijzen & Valkenburg 2004; Lillard & Peterson 2011 (Pediatrics)
+- Q22 Verizon Media/Publicis Media 04/2019 (USA) · Q23 eigene Websuche 19.12.2026: Namen (zdf.de „Löwenzahn“: Hund
+  Keks; Bilderbücher mit Henne Hilde) und Vorbilder der Ideen (Liste in `ideen.md`); zu Eckhausen (ähnlich nur die
+  Orte Eckenhausen, Eckelshausen) und den anderen Namen nichts gefunden
+- Q24 Modellkarten piper-voices `de_DE/thorsten/high` und `medium`, selbst abgerufen von huggingface.co am
+  19.12.2026 (high: Daten CC0, weitertrainiert aus `en_US-lessac`; medium: aus der CC0-Basis „rdh“); Lizenz der
+  lessac-Daten (Blizzard 2013, nur Forschung) und Diskussion rhasspy/piper #271 nur als Suchauszug

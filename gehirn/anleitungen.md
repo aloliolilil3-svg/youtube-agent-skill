@@ -26,11 +26,27 @@ nach `main` pushen (nie force-push).
 - Entscheidung: `python3 studio/gehirn.py entscheidung "…"`
 - Erfahrung/Falle: `python3 studio/gehirn.py gelernt "…"`
 - Was gemacht wurde: `python3 studio/gehirn.py verlauf "…"`
-- `gehirn/stand.md` nach jedem Schritt neu schreiben (Fertig / In Arbeit / Als Nächstes / Offen).
+- `gehirn/stand.md` nach jedem Schritt neu schreiben (Fertig / In Arbeit / Als Nächstes / Offen) – vorher frisch
+  holen (`git pull --rebase --autostash origin main`) und den Abschnitt `## Tageslauf` am Ende unverändert lassen,
+  nichts dahinter anhängen (den Abschnitt schreibt nur der Tageslauf, `studio/DAILY.md`).
 - Suchen: `python3 studio/gehirn.py suchen WORT`
 
 ## Ein Video jetzt machen
 Der Besitzer schreibt „Mach jetzt ein Video“ → `studio/DAILY.md` Schritt für Schritt (20-Stunden-Regel beachten).
+
+## Eigener Ton (Geräusche, Musik)
+- Im Schnitt: `make_video.py … --ton DREHBUCH` = X1 (eigene Geräusche, keine Musik; Vorgabe `config.json` `"ton"`).
+  `--musik an|STIMMUNG` = X2, `--geraeusche aus` + `--musik aus` = X0 (geht auch ohne numpy und node – der Rückfall).
+  Neben dem Video: `VIDEO.ton.json` (liest `uebergabe.py`; je Geräusch auch `hoerbar_lu` = wie laut es nach dem
+  Wort-Schutz unter der Stimme liegt).
+- Was wann klingt: `node studio/anim/toene.cjs --drehbuch DREHBUCH --zeiten ZEITEN --liste`; Regeln in
+  `studio/ton/zuordnung.json`, Korrektur pro Film in `studio/drehbuecher/SLUG.toene.json` ("aus", "dazu", "musik";
+  `"zeit"` = sichtbarer Moment, der Vorlauf kommt automatisch). „kaum hörbar“-Hinweis von `make_video.py`: das
+  Geräusch liegt mitten im Sprechen – wenn wichtig, mit "dazu" in eine Sprechpause legen.
+- Geräusche messen (ohne Video): Wort-Schutz und Pegel stehen in `studio/ton/mischen.py` (Kopf) und
+  `studio/FORMAT.md` §7 „Ton“.
+- Klänge anhören/ansehen: `python3 studio/ton/geraeusche.py --alle ORDNER` bzw. `--bild BLATT.png`.
+- Nur eigener Ton – nie fremde Musik, Geräusche oder Melodien (`studio/FORMAT.md` §7 „Ton“).
 
 ## Google verbinden (mit dem Besitzer)
 Er schreibt „Ich bin zuhause“ → `studio/GOOGLE-VERBINDEN.md` (Seite für ihn: „Google verbinden“) gemeinsam
@@ -45,9 +61,16 @@ Umgebungsvariablen der Umgebung „youtube-agent-skill“, nie in den Chat. Dana
 ```bash
 python3 studio/trends.py --selftest
 python3 studio/tests/test_upload.py
+python3 studio/tests/test_google_check.py
+python3 studio/tests/test_uebergabe.py
 python3 studio/tests/test_queue.py
 python3 studio/tests/test_tts.py
+python3 studio/tests/test_film.py
 python3 studio/tests/test_scene.py
+python3 studio/tests/test_ton_mischen.py
+python3 studio/tests/test_toene.py
+python3 studio/tests/test_ton_geraeusche.py
+python3 studio/tests/test_ton_musik.py
 python3 studio/tests/test_baukasten.py
 python3 studio/tests/test_gehirn.py
 (cd studio/anim && npm test)

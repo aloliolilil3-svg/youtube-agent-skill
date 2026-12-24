@@ -1,0 +1,4129 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "I Lift Buses, So the Gods Made My Match (Part 2/2)",
+ "geschichte": "en/081-gods-made-my-match-2",
+ "zufall": 82,
+ "notizen": "Film 081 Teil 2 (englisch), Paket studio/pakete/081-gods-made-my-match/paket.md §18.4 (29 Einstellungen). Gebaut mit filme/081/2/werkzeug/baue.py. Stimme: Chatterbox, Satzzeiten + gemessene Wortzeiten in filme/081/2/zeiten.json; 1,0 s Stille nach S13 (Halt E17). Rendern und Schnitt mit --nachlauf 2.1 (58,9 s), abgeschlossenes Ende ohne Teil-Karte. Neue Bauteile: requisiten/081_wald.js, effekte/081_wald.js, figuren-extra/anime_grollo_hand.js, aktionen/081_teil2.js. Englische Schrift im Bild (SCHOOL, ICE CREAM FOR ALL!, TO THE LAKE). Gesichter über dem Untertitel-Band (54–63 %).",
+ "figuren": {
+  "max": {
+   "name": "Max",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "stoppeln",
+   "haarfarbe": "#e3c16f",
+   "augenfarbe": "#1f3a6b",
+   "oberteil": "rot",
+   "motiv": "zahl",
+   "motiv_text": "1",
+   "motivfarbe": "weiss",
+   "unterteil": "shorts",
+   "hose": "schwarz",
+   "schuhe": "weiss"
+  },
+  "fern": {
+   "name": "Fern",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "lang",
+   "haarfarbe": "#4a2c17",
+   "augenfarbe": "#1f4d2b",
+   "oberteil": "#3f6b2a",
+   "aermel": "lang",
+   "hose": "braun",
+   "schuhe": "#e8b48a",
+   "extras": [
+    "blaetter_haar"
+   ]
+  },
+  "lena": {
+   "name": "Lena",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "zoepfe",
+   "haarfarbe": "#c9772f",
+   "oberteil": "#2ec4b6",
+   "hose": "dunkelblau",
+   "schuhe": "rosa",
+   "extras": [
+    "sommersprossen"
+   ]
+  },
+  "omar": {
+   "name": "Omar",
+   "alter": "kind",
+   "haut": "gebraeunt",
+   "haare": "locken",
+   "haarfarbe": "#2a1a10",
+   "oberteil": "#f7cf2d",
+   "motiv": "stern",
+   "motivfarbe": "#2f6fdb",
+   "hose": "#4a4d55",
+   "schuhe": "weiss"
+  },
+  "mia": {
+   "name": "Mia",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#1d1410",
+   "oberteil": "#e9489e",
+   "unterteil": "rock",
+   "hose": "#8a4fd6",
+   "schuhe": "weiss"
+  },
+  "ben": {
+   "name": "Ben",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "topfschnitt",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#2f6fdb",
+   "motiv": "streifen",
+   "motivfarbe": "weiss",
+   "hose": "beige",
+   "schuhe": "rot",
+   "extras": [
+    "brille"
+   ]
+  },
+  "jonas": {
+   "name": "Jonas",
+   "alter": "kind",
+   "haut": "sehr_dunkel",
+   "haare": "afro",
+   "haarfarbe": "#1d1410",
+   "oberteil": "#ff8a1f",
+   "motiv": "blitz",
+   "motivfarbe": "weiss",
+   "hose": "dunkelblau",
+   "schuhe": "#2f6fdb"
+  },
+  "ella": {
+   "name": "Ella",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "hochzopf",
+   "haarfarbe": "#e3c16f",
+   "oberteil": "#8a4fd6",
+   "motiv": "herz",
+   "motivfarbe": "rosa",
+   "hose": "#2f6fdb",
+   "schuhe": "weiss",
+   "extras": [
+    "schleife"
+   ],
+   "extra_farbe": "pink"
+  },
+  "arbeiter1": {
+   "name": "Woodcutter 1",
+   "alter": "erwachsen",
+   "haut": "gebraeunt",
+   "haare": "kurz",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#ff8a1f",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "schuhe": "braun",
+   "extras": [
+    "helm",
+    "bart"
+   ],
+   "extra_farbe": "gelb"
+  },
+  "arbeiter2": {
+   "name": "Woodcutter 2",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "zopf",
+   "haarfarbe": "#c9772f",
+   "oberteil": "#ff8a1f",
+   "aermel": "lang",
+   "hose": "#22357a",
+   "schuhe": "braun",
+   "extras": [
+    "helm"
+   ],
+   "extra_farbe": "gelb"
+  },
+  "frau": {
+   "name": "Townswoman",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "#1d1410",
+   "oberteil": "#7fb3d5",
+   "unterteil": "rock",
+   "hose": "#2e8b57",
+   "schuhe": "weiss"
+  },
+  "mann": {
+   "name": "Townsman",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#8a5a33",
+   "oberteil": "#c0392b",
+   "aermel": "lang",
+   "hose": "#4a4d55",
+   "schuhe": "schwarz",
+   "extras": [
+    "brille"
+   ]
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haare": "haarkranz",
+   "oberteil": "#5b8c5a",
+   "aermel": "lang",
+   "hose": "braun",
+   "extras": [
+    "brille",
+    "bart"
+   ]
+  },
+  "stier": {
+   "name": "Thundercloud bull",
+   "koerper": "wolkenstier",
+   "groesse": 1.5
+  },
+  "stier_still": {
+   "name": "Thundercloud bull (Halt, ohne Blitze)",
+   "koerper": "wolkenstier",
+   "groesse": 1.5,
+   "blitze": false
+  },
+  "stier_gross": {
+   "name": "Thundercloud bull in the sky",
+   "koerper": "wolkenstier",
+   "groesse": 2.5
+  },
+  "stier_weiss": {
+   "name": "Thundercloud bull, calm white cloud",
+   "koerper": "wolkenstier",
+   "groesse": 1.6,
+   "sturm": 0
+  },
+  "waechter": {
+   "name": "The forest giant",
+   "koerper": "anime_grollo",
+   "groesse": 2,
+   "stein": "#4a5361",
+   "moos": "#3d7038",
+   "leuchten": "#c8f56a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "E01_bus",
+   "notiz": "Hook (S01 „I can lift a school bus.“): Max stemmt den gelben Schulbus „SCHOOL“ über den Kopf, Staub unter den Schuhen; die Kinder an der Haltestelle rennen weg – wie Teil 1 (Rückblick und Hook zugleich, FORMAT §8.3).",
+   "ort": {
+    "name": "bushaltestelle",
+    "linie": "3"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "max": {
+     "pos": [
+      0.0,
+      0.0,
+      4.2
+     ],
+     "richtung": 12,
+     "ausdruck": "stolz"
+    },
+    "lena": {
+     "pos": [
+      -1.9,
+      0,
+      2.3
+     ],
+     "richtung": 40,
+     "ausdruck": "schock",
+     "blick": "max"
+    },
+    "omar": {
+     "pos": [
+      2.1,
+      0,
+      2.0
+     ],
+     "richtung": -35,
+     "ausdruck": "schock",
+     "blick": "max"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bus",
+     "typ": "bus",
+     "pos": [
+      0.0,
+      0.912,
+      4.2
+     ],
+     "richtung": 32,
+     "ziel": "SCHOOL"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "werbung",
+     "text": "ICE CREAM FOR ALL!"
+    },
+    {
+     "flaeche": "fahrplan",
+     "text": "BUS 3  SCHOOL 7:45"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "stemmen",
+     "von": 0,
+     "bis": "S02",
+     "zittern": 0.15
+    },
+    {
+     "wer": "max",
+     "ausdruck": "besorgt",
+     "von": "S01~bus+0.2"
+    },
+    {
+     "wer": "max",
+     "was": "anschauen",
+     "ziel": "omar",
+     "von": "S01~bus+0.15",
+     "bis": "S02"
+    },
+    {
+     "wer": "lena",
+     "was": "rennen_zu",
+     "ziel": [
+      -10.5,
+      0,
+      1.6
+     ],
+     "von": 0.35,
+     "tempo": 4.2
+    },
+    {
+     "wer": "lena",
+     "was": "panikarme",
+     "von": 0.35,
+     "bis": "S02"
+    },
+    {
+     "wer": "omar",
+     "was": "rennen_zu",
+     "ziel": [
+      11.0,
+      0,
+      2.4
+     ],
+     "von": 0.5,
+     "tempo": 4.2
+    },
+    {
+     "wer": "omar",
+     "was": "panikarme",
+     "von": 0.5,
+     "bis": "S02"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bus",
+     "nach": [
+      0.0,
+      1.006,
+      4.2
+     ],
+     "von": 0,
+     "dauer": 0.4,
+     "verlauf": "raus",
+     "ausrichten": false
+    },
+    {
+     "typ": "staubwolke",
+     "an": "max.fuesse",
+     "von": 0.05,
+     "staerke": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.85,
+       0.45,
+       7.9
+      ],
+      "blick": [
+       0.1,
+       1.12,
+       4.2
+      ],
+      "fov": 68
+     },
+     "notiz": "E01a Froschperspektive: der Bus schon über dem Kopf – die Gabe im ersten Bild"
+    },
+    {
+     "von": "S01~bus+0.12",
+     "kamera": {
+      "pos": [
+       5.7,
+       1.2,
+       11.5
+      ],
+      "blick": [
+       0.43,
+       0.95,
+       4.3
+      ],
+      "fov": 65
+     },
+     "notiz": "E01b die Front mit SCHOOL: die Kinder rennen weg, Max schaut besorgt hinterher"
+    }
+   ]
+  },
+  {
+   "id": "E02_brief",
+   "von": "S02",
+   "notiz": "S02 „So the gods made Fern …“ – Rückblick: der rote Brief der Götter schwebt im roten Lichtstrahl herab – das Vorschaubild (studio/marke/thumbnail-brief.png).",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "6:30"
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "max": {
+     "pos": [
+      -11.4,
+      0,
+      -1.6
+     ],
+     "richtung": 90,
+     "ausdruck": "wow",
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "brief",
+     "typ": "roter_brief",
+     "pos": [
+      -11.4,
+      2.45,
+      -4.0
+     ],
+     "richtung": 66,
+     "groesse": 1.3
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "brief",
+     "nach": [
+      -11.4,
+      2.05,
+      -4.0
+     ],
+     "von": "S02",
+     "bis": "S02~Fern-0.1",
+     "verlauf": "raus",
+     "ausrichten": false,
+     "wackeln": 0.07
+    },
+    {
+     "typ": "lichtstrahl",
+     "an": "brief",
+     "boden": false,
+     "farbe": "#e0403a",
+     "radius": 0.12,
+     "aufbau": 0,
+     "staub": 40,
+     "licht": 0.6,
+     "von": "S02",
+     "bis": "S02~Fern-0.1"
+    },
+    {
+     "typ": "funkeln",
+     "an": "brief",
+     "farbe": "#ffd76a",
+     "anzahl": 12,
+     "staerke": 0.7,
+     "von": "S02",
+     "bis": "S02~Fern-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -9.25,
+       1.25,
+       -3.05
+      ],
+      "blick": [
+       -11.4,
+       2.0,
+       -4.0
+      ],
+      "fov": 33,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E02 Vorschaubild: der rote Brief mit Kronen-Siegel im roten Strahl vor dem Abendhimmel"
+    }
+   ]
+  },
+  {
+   "id": "E03_fern_bus",
+   "von": "S02~Fern-0.1",
+   "notiz": "„… Fern, just as strong.“ – dieselbe Einstellung wie der Hook, nur mit Fern: sie stemmt den Schulbus genauso hoch und grinst, Goldglitzer der Götter um sie.",
+   "ort": {
+    "name": "bushaltestelle",
+    "linie": "3"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "fern": {
+     "pos": [
+      0.0,
+      0.0,
+      4.2
+     ],
+     "richtung": 12,
+     "ausdruck": "grinsen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bus_f",
+     "typ": "bus",
+     "pos": [
+      0.0,
+      0.912,
+      4.2
+     ],
+     "richtung": 32,
+     "ziel": "SCHOOL"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "werbung",
+     "text": "ICE CREAM FOR ALL!"
+    },
+    {
+     "flaeche": "fahrplan",
+     "text": "BUS 3  SCHOOL 7:45"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "fern",
+     "was": "stemmen",
+     "von": "S02~Fern-0.1",
+     "bis": "S03-0.15",
+     "zittern": 0.1
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "lachen",
+     "von": "S02~just"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bus_f",
+     "nach": [
+      0.0,
+      1.006,
+      4.2
+     ],
+     "von": "S02~Fern-0.1",
+     "dauer": 0.4,
+     "verlauf": "raus",
+     "ausrichten": false
+    },
+    {
+     "typ": "staubwolke",
+     "an": "fern.fuesse",
+     "von": "S02~Fern-0.05",
+     "staerke": 1.1
+    },
+    {
+     "typ": "goldstaub",
+     "an": "fern",
+     "radius": 1.8,
+     "anzahl": 110,
+     "helligkeit": 1.8,
+     "groesse": 1.4,
+     "von": "S02~Fern-0.1",
+     "bis": "S03-0.15"
+    },
+    {
+     "typ": "funkeln",
+     "an": "fern.kopf",
+     "farbe": "#ffd76a",
+     "anzahl": 14,
+     "staerke": 0.8,
+     "von": "S02~just",
+     "bis": "S03-0.15"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.85,
+       0.45,
+       7.9
+      ],
+      "blick": [
+       0.1,
+       1.12,
+       4.2
+      ],
+      "fov": 68,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E03 wie der Hook (E01a), nur mit Fern: sie stemmt den Bus genauso – „just as strong“"
+    }
+   ]
+  },
+  {
+   "id": "E04_riese",
+   "von": "S03-0.15",
+   "notiz": "S03 „Then a giant stepped out of the forest.“ – Anschluss an Teil 1 (E35): zwischen den Bäumen tritt der riesige dunkle Umriss hervor, zwei ruhige Augen; die rechte Faust liegt an der Brust und schimmert grün (Hinweis).",
+   "ort": {
+    "name": "wald",
+    "dichte": 220
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      0.5,
+      0,
+      -8.4
+     ],
+     "richtung": 0,
+     "ausdruck": "traurig"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "waechter",
+     "was": "gehen_zu",
+     "ziel": [
+      0.5,
+      0,
+      -6.6
+     ],
+     "von": "S03~stepped-0.2",
+     "dauer": 1.3
+    },
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S03-0.15",
+     "bis": "S04-0.1",
+     "glut": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 0.55,
+     "von": "S03-0.15",
+     "bis": "S04-0.1",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.5,
+       9.5
+      ],
+      "blick": [
+       0.5,
+       4.2,
+       -6.0
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "E04a Totale (wie Teil 1 E35): der Riese tritt aus dem Wald"
+    },
+    {
+     "von": "S03~stepped",
+     "kamera": {
+      "pos": [
+       0.9,
+       2.2,
+       3.8
+      ],
+      "blick": [
+       0.0,
+       5.4,
+       -5.4
+      ],
+      "fov": 55,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "E04b näher, von unten: ruhige Augen, die Faust an der Brust schimmert grün"
+    }
+   ]
+  },
+  {
+   "id": "E05_maentel",
+   "von": "S04-0.1",
+   "notiz": "S04 „He wore seven glowing coats.“ – sieben Lichtmäntel flammen nacheinander auf (rot … weiß), Goldstaub.",
+   "ort": {
+    "name": "wald",
+    "dichte": 220
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      0.5,
+      0,
+      -6.6
+     ],
+     "richtung": 0,
+     "ausdruck": "neutral",
+     "sichtbar": true
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S04-0.1",
+     "bis": "S05-0.1",
+     "glut": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -4.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#ff5a4f",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S04~seven-0.1",
+     "bis": "S05-0.1",
+     "notiz": "Mantel 1 (#ff5a4f)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -3.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#ff9a3c",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S04~seven+0.03",
+     "bis": "S05-0.1",
+     "notiz": "Mantel 2 (#ff9a3c)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -1.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#ffd84a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S04~seven+0.16",
+     "bis": "S05-0.1",
+     "notiz": "Mantel 3 (#ffd84a)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.5,
+      0.6,
+      -8.2
+     ],
+     "farbe": "#6fe07a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S04~seven+0.29",
+     "bis": "S05-0.1",
+     "notiz": "Mantel 4 (#6fe07a)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      2.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#5ab4ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S04~seven+0.42",
+     "bis": "S05-0.1",
+     "notiz": "Mantel 5 (#5ab4ff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      4.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#b07cff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S04~seven+0.55",
+     "bis": "S05-0.1",
+     "notiz": "Mantel 6 (#b07cff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      5.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#f4f1ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S04~seven+0.68",
+     "bis": "S05-0.1",
+     "notiz": "Mantel 7 (#f4f1ff)"
+    },
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 0.55,
+     "von": "S04-0.1",
+     "bis": "S05-0.1",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    },
+    {
+     "typ": "goldstaub",
+     "pos": [
+      0.5,
+      6,
+      -7
+     ],
+     "radius": 6,
+     "anzahl": 140,
+     "helligkeit": 1.4,
+     "von": "S04-0.1",
+     "bis": "S05-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.6,
+       5.5
+      ],
+      "blick": [
+       0.5,
+       6.0,
+       -7.5
+      ],
+      "fov": 64,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E05 Froschperspektive von der Lichtung: sieben farbige Mäntel flammen auf"
+    }
+   ]
+  },
+  {
+   "id": "E06_saege",
+   "von": "S05-0.1",
+   "notiz": "S05 „But the town was sawing down his trees.“ – zwei Waldarbeiter ziehen die Riesensäge durch einen dicken Stamm, Sägemehl stäubt; dahinter der Riese mit seinen Mänteln.",
+   "ort": {
+    "name": "wald",
+    "dichte": 220
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      0.5,
+      0,
+      -6.6
+     ],
+     "richtung": 0,
+     "ausdruck": "traurig",
+     "sichtbar": true
+    },
+    "arbeiter1": {
+     "pos": [
+      0.9499999999999997,
+      0,
+      -2.4
+     ],
+     "richtung": 90,
+     "ausdruck": "entschlossen"
+    },
+    "arbeiter2": {
+     "pos": [
+      5.85,
+      0,
+      -2.4
+     ],
+     "richtung": -90,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "baum1",
+     "typ": "waldbaum",
+     "pos": [
+      3.4,
+      0,
+      -2.4
+     ],
+     "hoehe": 8,
+     "fallrichtung": -90,
+     "stumpf": 0.5,
+     "farbe": "#3f9a48"
+    },
+    {
+     "id": "saege",
+     "typ": "riesensaege",
+     "pos": [
+      3.4,
+      0.32,
+      -2.4
+     ],
+     "laenge": 4.4,
+     "saegen": 0.9,
+     "hub": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "arbeiter1",
+     "was": "ziehen",
+     "von": "S05-0.1",
+     "bis": "S06-0.1"
+    },
+    {
+     "wer": "arbeiter2",
+     "was": "ziehen",
+     "von": "S05-0.1",
+     "bis": "S06-0.1"
+    },
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S05-0.1",
+     "bis": "S06-0.1",
+     "glut": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -4.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#ff5a4f",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S05-0.1",
+     "bis": "S06-0.1",
+     "notiz": "Mantel 1 (#ff5a4f)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -3.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#ff9a3c",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S05-0.1",
+     "bis": "S06-0.1",
+     "notiz": "Mantel 2 (#ff9a3c)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -1.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#ffd84a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S05-0.1",
+     "bis": "S06-0.1",
+     "notiz": "Mantel 3 (#ffd84a)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.5,
+      0.6,
+      -8.2
+     ],
+     "farbe": "#6fe07a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S05-0.1",
+     "bis": "S06-0.1",
+     "notiz": "Mantel 4 (#6fe07a)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      2.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#5ab4ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S05-0.1",
+     "bis": "S06-0.1",
+     "notiz": "Mantel 5 (#5ab4ff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      4.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#b07cff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S05-0.1",
+     "bis": "S06-0.1",
+     "notiz": "Mantel 6 (#b07cff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      5.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#f4f1ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S05-0.1",
+     "bis": "S06-0.1",
+     "notiz": "Mantel 7 (#f4f1ff)"
+    },
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 0.55,
+     "von": "S05-0.1",
+     "bis": "S06-0.1",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      3.4,
+      0.5,
+      -2.1
+     ],
+     "farbe": "#f3dcb0",
+     "staerke": 0.55,
+     "anzahl": 10,
+     "von": "S05~sawing"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      3.4,
+      0.5,
+      -2.1
+     ],
+     "farbe": "#f3dcb0",
+     "staerke": 0.55,
+     "anzahl": 10,
+     "von": "S05~trees"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.4,
+       1.25,
+       9.4
+      ],
+      "blick": [
+       2.4,
+       3.3,
+       -2.5
+      ],
+      "fov": 62,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E06 Halbtotale: die Säge im Stamm, zwei Waldarbeiter ziehen, dahinter der Riese mit seinen Mänteln"
+    }
+   ]
+  },
+  {
+   "id": "E07_faellt",
+   "von": "S06-0.1",
+   "notiz": "S06 „With every tree, one coat went dark.“ – der Baum kippt; beim Aufschlag (S06~one) erlischt der rote Mantel, der Riese zuckt zusammen.",
+   "ort": {
+    "name": "wald",
+    "dichte": 220
+   },
+   "licht": "riesendaemmerung",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      0.5,
+      0,
+      -6.6
+     ],
+     "richtung": 0,
+     "ausdruck": "traurig",
+     "sichtbar": true
+    },
+    "arbeiter1": {
+     "pos": [
+      1.1499999999999997,
+      0,
+      1.0
+     ],
+     "richtung": -30,
+     "ausdruck": "wow"
+    },
+    "arbeiter2": {
+     "pos": [
+      4.25,
+      0,
+      1.0
+     ],
+     "richtung": 30,
+     "ausdruck": "wow"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "baum1",
+     "typ": "waldbaum",
+     "pos": [
+      3.4,
+      0,
+      -2.4
+     ],
+     "hoehe": 8,
+     "fallrichtung": -90,
+     "stumpf": 0.5,
+     "farbe": "#3f9a48"
+    },
+    {
+     "id": "saege",
+     "typ": "riesensaege",
+     "pos": [
+      6.05,
+      0,
+      -0.7999999999999998
+     ],
+     "laenge": 4.4,
+     "richtung": 15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S06-0.1",
+     "bis": "S06~one-0.25",
+     "glut": 1
+    },
+    {
+     "wer": "waechter",
+     "was": "erschrecken",
+     "von": "S06~one-0.25",
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "baum_faellt",
+     "requisit": "baum1",
+     "von": "S06-0.1",
+     "bis": "S06~coat-0.1",
+     "aufprall": 0.908,
+     "federn": 5
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -4.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#ff5a4f",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.35,
+     "von": "S06-0.1",
+     "bis": "S06~one-0.25",
+     "notiz": "Mantel 1 (#ff5a4f)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -3.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#ff9a3c",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S06-0.1",
+     "bis": "S06~coat-0.1",
+     "notiz": "Mantel 2 (#ff9a3c)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -1.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#ffd84a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S06-0.1",
+     "bis": "S06~coat-0.1",
+     "notiz": "Mantel 3 (#ffd84a)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.5,
+      0.6,
+      -8.2
+     ],
+     "farbe": "#6fe07a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S06-0.1",
+     "bis": "S06~coat-0.1",
+     "notiz": "Mantel 4 (#6fe07a)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      2.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#5ab4ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S06-0.1",
+     "bis": "S06~coat-0.1",
+     "notiz": "Mantel 5 (#5ab4ff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      4.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#b07cff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S06-0.1",
+     "bis": "S06~coat-0.1",
+     "notiz": "Mantel 6 (#b07cff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      5.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#f4f1ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S06-0.1",
+     "bis": "S06~coat-0.1",
+     "notiz": "Mantel 7 (#f4f1ff)"
+    },
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 0.55,
+     "von": "S06-0.1",
+     "bis": "S06~coat-0.1",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      -1.6,
+      0.2,
+      -2.4
+     ],
+     "staerke": 2.6,
+     "von": "S06~one-0.25"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "pos": [
+      -1.1,
+      0,
+      -2.4
+     ],
+     "radius": 7,
+     "hoehe": 0.6,
+     "staerke": 0.7,
+     "von": "S06~one-0.25"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       2.2,
+       12.0
+      ],
+      "blick": [
+       0.0,
+       3.4,
+       -4.0
+      ],
+      "fov": 64,
+      "wackeln": 0.15
+     },
+     "notiz": "E07 Totale: der Baum kracht ins Gras – der rote Mantel geht aus, der Riese zuckt"
+    }
+   ]
+  },
+  {
+   "id": "E08_dunkel",
+   "von": "S06~coat-0.1",
+   "notiz": "„… one coat went dark.“ – die übrigen Mäntel erlöschen nacheinander, nur der grüne bleibt; es wird Nacht.",
+   "ort": {
+    "name": "wald",
+    "dichte": 220
+   },
+   "licht": {
+    "stimmung": "riesendaemmerung",
+    "wechsel": [
+     {
+      "zu": "riesennacht",
+      "von": "S06~coat",
+      "dauer": 1.4
+     }
+    ]
+   },
+   "figuren": {
+    "waechter": {
+     "pos": [
+      0.5,
+      0,
+      -6.6
+     ],
+     "richtung": 0,
+     "ausdruck": "traurig",
+     "sichtbar": true
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S06~coat-0.1",
+     "bis": "S07-0.1",
+     "glut": 1
+    },
+    {
+     "wer": "waechter",
+     "was": "zittern",
+     "arme": false,
+     "staerke": 0.6,
+     "von": "S06~went",
+     "bis": "S07-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -3.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#ff9a3c",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.3,
+     "von": "S06~coat-0.1",
+     "bis": "S06~coat",
+     "notiz": "Mantel 2 (#ff9a3c)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -1.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#ffd84a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.3,
+     "von": "S06~coat-0.1",
+     "bis": "S06~coat+0.2",
+     "notiz": "Mantel 3 (#ffd84a)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      2.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#5ab4ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.3,
+     "von": "S06~coat-0.1",
+     "bis": "S06~coat+0.4",
+     "notiz": "Mantel 5 (#5ab4ff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      4.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#b07cff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.3,
+     "von": "S06~coat-0.1",
+     "bis": "S06~went+0.3",
+     "notiz": "Mantel 6 (#b07cff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      5.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#f4f1ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.3,
+     "von": "S06~coat-0.1",
+     "bis": "S06~dark",
+     "notiz": "Mantel 7 (#f4f1ff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.5,
+      0.6,
+      -8.2
+     ],
+     "farbe": "#6fe07a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S06~coat-0.1",
+     "bis": "S07-0.1",
+     "notiz": "Mantel 4 (#6fe07a)"
+    },
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 0.7,
+     "von": "S06~coat-0.1",
+     "bis": "S07-0.1",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       3.0,
+       6.0
+      ],
+      "blick": [
+       0.5,
+       6.0,
+       -7.0
+      ],
+      "fov": 62,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E08 nah auf den Riesen: ein Mantel nach dem anderen geht aus, es wird Nacht"
+    }
+   ]
+  },
+  {
+   "id": "E09_letzter",
+   "von": "S07-0.1",
+   "notiz": "S07 „Only one coat still glowed.“ – HINWEIS: nur noch der grüne Mantel – und grünes Licht zwischen den Steinfingern seiner Faust an der Brust.",
+   "ort": {
+    "name": "wald",
+    "dichte": 220
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      0.5,
+      0,
+      -6.6
+     ],
+     "richtung": 0,
+     "ausdruck": "traurig",
+     "sichtbar": true
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S07-0.1",
+     "bis": "S08-0.1",
+     "glut": 1
+    },
+    {
+     "wer": "waechter",
+     "was": "zittern",
+     "arme": false,
+     "staerke": 0.5,
+     "von": "S07-0.1",
+     "bis": "S08-0.1"
+    },
+    {
+     "wer": "waechter",
+     "ausdruck": "frieren",
+     "von": "S07~still"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.5,
+      0.6,
+      -8.2
+     ],
+     "farbe": "#6fe07a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S07-0.1",
+     "bis": "S08-0.1",
+     "notiz": "Mantel 4 (#6fe07a)"
+    },
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 1.0,
+     "von": "S07-0.1",
+     "bis": "S08-0.1",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    },
+    {
+     "typ": "funkeln",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "anzahl": 18,
+     "staerke": 1.6,
+     "von": "S07~coat",
+     "bis": "S08-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.9,
+       4.2,
+       1.6
+      ],
+      "blick": [
+       -0.3,
+       5.2,
+       -4.4
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "E09 groß: Gesicht und Faust – das letzte grüne Licht in seiner Hand"
+    }
+   ]
+  },
+  {
+   "id": "E10_stapfen",
+   "von": "S08-0.1",
+   "notiz": "S08 „The giant shivered and stomped into town.“ – nachts die Straße entlang: der Riese zittert und stapft heran, die Faust an der Brust.",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      -28,
+      0,
+      7.5
+     ],
+     "richtung": 90,
+     "ausdruck": "frieren"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "waechter",
+     "was": "gehen_zu",
+     "ziel": [
+      -18,
+      0,
+      7.5
+     ],
+     "von": "S08-0.1",
+     "bis": "S09-0.1"
+    },
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S08-0.1",
+     "bis": "S09-0.1",
+     "glut": 1
+    },
+    {
+     "wer": "waechter",
+     "was": "zittern",
+     "arme": false,
+     "staerke": 0.7,
+     "von": "S08~shivered-0.1",
+     "bis": "S09-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 0.8,
+     "von": "S08-0.1",
+     "bis": "S09-0.1",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -7.5,
+       0.9,
+       12.8
+      ],
+      "blick": [
+       -21.5,
+       5.0,
+       7.5
+      ],
+      "fov": 56,
+      "bewegung": "leicht_ran",
+      "wackeln": 0.15
+     },
+     "notiz": "E10 die Straße entlang: der Riese stapft zitternd heran"
+    }
+   ]
+  },
+  {
+   "id": "E11_beben",
+   "von": "S09-0.1",
+   "notiz": "S09 „The ground shook with every step.“ – der riesige Fuß kracht auf: Risse, Staub, das Bild wackelt, die Leute rennen weg.",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      -13.5,
+      0,
+      7.5
+     ],
+     "richtung": 90,
+     "ausdruck": "frieren"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "waechter",
+     "was": "anime_stampfen",
+     "von": "S09-0.1",
+     "dauer": 0.67,
+     "bein": "rechts",
+     "notiz": "Fuß kracht bei 82 % der Dauer auf = genau auf „shook“ (Risse, Staub, Druckwelle)"
+    },
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S09-0.1",
+     "bis": "S10-0.1",
+     "glut": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_risse",
+     "pos": [
+      -12.8,
+      0,
+      9.1
+     ],
+     "radius": 4.5,
+     "farbe": "#c8f56a",
+     "von": "S09~shook"
+    },
+    {
+     "typ": "staubwolke",
+     "pos": [
+      -12.8,
+      0,
+      9.1
+     ],
+     "staerke": 1.2,
+     "anzahl": 16,
+     "von": "S09~shook"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "pos": [
+      -12.8,
+      0,
+      9.1
+     ],
+     "radius": 12,
+     "staerke": 1.0,
+     "von": "S09~shook"
+    },
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 0.8,
+     "von": "S09-0.1",
+     "bis": "S10-0.1",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -5.6,
+       0.45,
+       12.5
+      ],
+      "blick": [
+       -12.5,
+       3.2,
+       8.2
+      ],
+      "fov": 66,
+      "wackeln": 0.6
+     },
+     "notiz": "E11 Froschperspektive: der Fuß kracht auf, Risse und Staub, das Bild bebt"
+    }
+   ]
+  },
+  {
+   "id": "E12_im_weg",
+   "von": "S10-0.1",
+   "notiz": "S10 „Fern and I stood in his way.“ – Max und Fern mitten auf der Straße, Fäuste bereit, vor ihnen der Riese.",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      -9.0,
+      0,
+      7.3
+     ],
+     "richtung": 90,
+     "ausdruck": "entschlossen"
+    },
+    "max": {
+     "pos": [
+      0.0,
+      0,
+      6.9
+     ],
+     "richtung": -70,
+     "ausdruck": "entschlossen"
+    },
+    "fern": {
+     "pos": [
+      0.0,
+      0,
+      8.1
+     ],
+     "richtung": -70,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "anime_kampfstellung",
+     "von": "S10-0.1",
+     "bis": "S11-0.1"
+    },
+    {
+     "wer": "fern",
+     "was": "anime_kampfstellung",
+     "von": "S10-0.1",
+     "bis": "S11-0.1"
+    },
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S10-0.1",
+     "bis": "S11-0.1",
+     "glut": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 0.8,
+     "von": "S10-0.1",
+     "bis": "S11-0.1",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       6.5,
+       0.6,
+       8.6
+      ],
+      "blick": [
+       -8.0,
+       4.6,
+       7.4
+      ],
+      "fov": 58
+     },
+     "notiz": "E12 Froschperspektive hinter den Kindern: zwei kleine Kinder mit Fäusten gegen den riesigen Riesen"
+    }
+   ]
+  },
+  {
+   "id": "E13_himmel",
+   "von": "S11-0.1",
+   "notiz": "S11 „Then our thundercloud bull charged from the sky!“ – Blitze: der Wolkenstier galoppiert aus den Gewitterwolken über der Stadt herab.",
+   "ort": {
+    "name": "stadt_luftbild"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "stier_gross": {
+     "pos": [
+      0,
+      36,
+      -12
+     ],
+     "richtung": 25,
+     "ausdruck": "entschlossen",
+     "sichtbar": false
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "stier_gross",
+     "was": "erscheinen",
+     "von": "S11~our-0.1",
+     "puff": true
+    },
+    {
+     "wer": "stier_gross",
+     "was": "rennen_zu",
+     "ziel": [
+      -6,
+      30,
+      -4
+     ],
+     "von": "S11~thundercloud",
+     "tempo": 6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "pos": [
+      0,
+      40,
+      -13
+     ],
+     "farbe": "#4a5160",
+     "staerke": 4,
+     "anzahl": 30,
+     "von": "S11~our-0.1"
+    },
+    {
+     "typ": "anime_blitze",
+     "pos": [
+      0,
+      46,
+      -16
+     ],
+     "farbe": "#bfe3ff",
+     "radius": 6,
+     "staerke": 2.5,
+     "anzahl": 5,
+     "von": "S11-0.1",
+     "bis": "S11~sky-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       12,
+       24,
+       24
+      ],
+      "blick": [
+       -1,
+       37,
+       -10
+      ],
+      "fov": 56,
+      "bewegung": "zoom_rein"
+     },
+     "notiz": "E13 Gewitterhimmel über der Stadt: aus der Wolke wird der Stier und galoppiert herab"
+    }
+   ]
+  },
+  {
+   "id": "E14_showdown",
+   "von": "S11~sky-0.1",
+   "notiz": "E14–E17 (eine Szene, durchgehende Handlung): der Stier landet hinter den Kindern (Druckwelle), senkt die goldenen Hörner gegen den Riesen (wie die Kinder ihre Fäuste – Spiegel), der Riese reißt die Faust hoch (grüner Schimmer), dann Halt: Weißblitz, alles erstarrt, 1 s Stille.",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      -9.0,
+      0,
+      7.3
+     ],
+     "richtung": 90,
+     "ausdruck": "entschlossen"
+    },
+    "max": {
+     "pos": [
+      0.0,
+      0,
+      6.9
+     ],
+     "richtung": -65,
+     "ausdruck": "entschlossen"
+    },
+    "fern": {
+     "pos": [
+      0.0,
+      0,
+      8.1
+     ],
+     "richtung": -65,
+     "ausdruck": "entschlossen"
+    },
+    "stier": {
+     "pos": [
+      9.0,
+      9,
+      4.5
+     ],
+     "richtung": -90,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "stier",
+     "was": "landen",
+     "ziel": [
+      7.0,
+      0,
+      7.5
+     ],
+     "art": "plumps",
+     "von": "S11~sky-0.1",
+     "dauer": 0.55
+    },
+    {
+     "wer": "stier",
+     "was": "schieben",
+     "von": "S12~lowered-0.1",
+     "bis": "S13.ende"
+    },
+    {
+     "wer": "stier",
+     "was": "erstarren",
+     "geste": "schieben",
+     "moment": 0.8,
+     "von": "S13.ende"
+    },
+    {
+     "wer": "max",
+     "was": "anime_kampfstellung",
+     "von": "S11~sky-0.1",
+     "bis": "S13.ende"
+    },
+    {
+     "wer": "fern",
+     "was": "anime_kampfstellung",
+     "von": "S11~sky-0.1",
+     "bis": "S13.ende"
+    },
+    {
+     "wer": "max",
+     "was": "erstarren",
+     "geste": "anime_kampfstellung",
+     "moment": 0.6,
+     "von": "S13.ende"
+    },
+    {
+     "wer": "fern",
+     "was": "erstarren",
+     "geste": "anime_kampfstellung",
+     "moment": 0.6,
+     "von": "S13.ende"
+    },
+    {
+     "wer": "max",
+     "ausdruck": "nachdenklich",
+     "von": "S13.ende"
+    },
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S11~sky-0.1",
+     "bis": "S13~raised-0.15",
+     "glut": 1
+    },
+    {
+     "wer": "waechter",
+     "ausdruck": "angst",
+     "von": "S12~golden"
+    },
+    {
+     "wer": "waechter",
+     "was": "faust_heben",
+     "von": "S13~raised-0.15",
+     "bis": "S13.ende",
+     "glut": 1
+    },
+    {
+     "wer": "waechter",
+     "ausdruck": "entschlossen",
+     "von": "S13~raised"
+    },
+    {
+     "wer": "waechter",
+     "was": "erstarren",
+     "geste": "faust_heben",
+     "moment": 0.8,
+     "von": "S13.ende"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_risse",
+     "pos": [
+      5.5,
+      0,
+      7.5
+     ],
+     "radius": 5,
+     "farbe": "#bfe3ff",
+     "von": "S11~sky+0.35"
+    },
+    {
+     "typ": "anime_blitze",
+     "an": "stier.kopf",
+     "farbe": "#bfe3ff",
+     "radius": 2.2,
+     "staerke": 1.6,
+     "anzahl": 7,
+     "von": "S12~golden-0.2",
+     "bis": "S13-0.1"
+    },
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 1.2,
+     "von": "S11~sky-0.1",
+     "bis": "S13.ende",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    },
+    {
+     "typ": "funkeln",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "anzahl": 16,
+     "staerke": 1.8,
+     "von": "S13~fist",
+     "bis": "S13.ende"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -6.0,
+       2.0,
+       11.5
+      ],
+      "blick": [
+       5.0,
+       3.4,
+       7.6
+      ],
+      "fov": 64,
+      "wackeln": 0.4
+     },
+     "notiz": "E14 Totale aus Sicht des Riesen: hinter den Kindern landet der Stier"
+    },
+    {
+     "von": "S12-0.1",
+     "kamera": {
+      "pos": [
+       -6.0,
+       2.3,
+       7.5
+      ],
+      "blick": [
+       6.0,
+       2.6,
+       7.5
+      ],
+      "fov": 50
+     },
+     "notiz": "E15 aus Sicht des Riesen: vorn die Kinder mit Fäusten, dahinter senkt der Stier die goldenen Hörner (Spiegel)"
+    },
+    {
+     "von": "S13-0.1",
+     "kamera": {
+      "pos": [
+       2.5,
+       0.9,
+       8.6
+      ],
+      "blick": [
+       -8.0,
+       6.4,
+       8.4
+      ],
+      "fov": 60,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E16 von unten seitlich: der Riese reißt die Faust hoch über den Kopf – grünes Licht zwischen den Fingern"
+    },
+    {
+     "von": "S13.ende",
+     "kamera": {
+      "pos": [
+       -2.4,
+       1.25,
+       6.3
+      ],
+      "blick": [
+       0.0,
+       0.95,
+       6.9
+      ],
+      "fov": 40,
+      "bewegung": "statisch"
+     },
+     "uebergang": "weissblitz",
+     "notiz": "E17 Halt: nah auf Max, ganz still"
+    }
+   ]
+  },
+  {
+   "id": "E18_alle_rennen",
+   "von": "S14-0.1",
+   "notiz": "S14 „Everybody ran from him.“ – von oben: die Leute rennen vor dem Riesen davon, er steht allein mitten auf der Straße (wie Max in Teil 1 auf der Bank).",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      -6.0,
+      0,
+      7.4
+     ],
+     "richtung": 90,
+     "ausdruck": "traurig"
+    },
+    "frau": {
+     "pos": [
+      -3.0,
+      0,
+      6.2
+     ],
+     "richtung": 90,
+     "ausdruck": "panik"
+    },
+    "mann": {
+     "pos": [
+      -1.2,
+      0,
+      10.0
+     ],
+     "richtung": 90,
+     "ausdruck": "panik"
+    },
+    "opa": {
+     "pos": [
+      -2.8,
+      0,
+      9.0
+     ],
+     "richtung": 90,
+     "ausdruck": "panik"
+    },
+    "lena": {
+     "pos": [
+      -1.8,
+      0,
+      4.6
+     ],
+     "richtung": 90,
+     "ausdruck": "panik"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frau",
+     "was": "rennen_zu",
+     "ziel": [
+      12,
+      0,
+      6.6
+     ],
+     "von": "S14-0.1",
+     "tempo": 4.2
+    },
+    {
+     "wer": "mann",
+     "was": "rennen_zu",
+     "ziel": [
+      14,
+      0,
+      11.4
+     ],
+     "von": "S14-0.05",
+     "tempo": 4.4
+    },
+    {
+     "wer": "opa",
+     "was": "rennen_zu",
+     "ziel": [
+      12,
+      0,
+      9.4
+     ],
+     "von": "S14",
+     "tempo": 3.2
+    },
+    {
+     "wer": "lena",
+     "was": "rennen_zu",
+     "ziel": [
+      12,
+      0,
+      3.6
+     ],
+     "von": "S14-0.1",
+     "tempo": 4.0
+    },
+    {
+     "wer": "frau",
+     "was": "panikarme",
+     "von": "S14-0.1",
+     "bis": "S15-0.1"
+    },
+    {
+     "wer": "mann",
+     "was": "panikarme",
+     "von": "S14-0.05",
+     "bis": "S15-0.1"
+    },
+    {
+     "wer": "lena",
+     "was": "panikarme",
+     "von": "S14-0.1",
+     "bis": "S15-0.1"
+    },
+    {
+     "wer": "waechter",
+     "was": "faust_an_brust",
+     "von": "S14-0.1",
+     "bis": "S15-0.1",
+     "glut": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 0.8,
+     "von": "S14-0.1",
+     "bis": "S15-0.1",
+     "notiz": "Hinweis: grüner Schimmer zwischen den Steinfingern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       7.0,
+       3.6,
+       9.4
+      ],
+      "blick": [
+       -7.0,
+       3.4,
+       7.2
+      ],
+      "fov": 60,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E18 von oben vorn: alle rennen vor dem Riesen weg auf die Kamera zu, er bleibt traurig allein zurück"
+    }
+   ]
+  },
+  {
+   "id": "E19_rueckblick",
+   "von": "S15-0.1",
+   "notiz": "S15 „Just like they ran from me.“ – Rückblick (weiß überblendet): dieselbe Einstellung wie E01b – die Kinder rennen vor Max weg; neu: sein trauriges Gesicht.",
+   "ort": {
+    "name": "bushaltestelle",
+    "linie": "3"
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "max": {
+     "pos": [
+      0.0,
+      0.0,
+      4.2
+     ],
+     "richtung": 12,
+     "ausdruck": "traurig"
+    },
+    "lena": {
+     "pos": [
+      -1.9,
+      0,
+      2.3
+     ],
+     "richtung": 40,
+     "ausdruck": "schock",
+     "blick": "max"
+    },
+    "omar": {
+     "pos": [
+      2.1,
+      0,
+      2.0
+     ],
+     "richtung": -35,
+     "ausdruck": "schock",
+     "blick": "max"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bus",
+     "typ": "bus",
+     "pos": [
+      0.0,
+      1.006,
+      4.2
+     ],
+     "richtung": 32,
+     "ziel": "SCHOOL"
+    }
+   ],
+   "texte": [
+    {
+     "flaeche": "werbung",
+     "text": "ICE CREAM FOR ALL!"
+    },
+    {
+     "flaeche": "fahrplan",
+     "text": "BUS 3  SCHOOL 7:45"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "stemmen",
+     "von": "S15-0.1",
+     "bis": "S16-0.1",
+     "stoss": false,
+     "zittern": 0.05
+    },
+    {
+     "wer": "lena",
+     "was": "rennen_zu",
+     "ziel": [
+      -10.5,
+      0,
+      1.6
+     ],
+     "von": "S15-0.1",
+     "tempo": 4.2
+    },
+    {
+     "wer": "lena",
+     "was": "panikarme",
+     "von": "S15-0.1",
+     "bis": "S16-0.1"
+    },
+    {
+     "wer": "omar",
+     "was": "rennen_zu",
+     "ziel": [
+      11.0,
+      0,
+      2.4
+     ],
+     "von": "S15+0.05",
+     "tempo": 4.2
+    },
+    {
+     "wer": "omar",
+     "was": "panikarme",
+     "von": "S15+0.05",
+     "bis": "S16-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "an": "max",
+     "radius": 3,
+     "anzahl": 80,
+     "helligkeit": 1.4,
+     "von": "S15-0.1",
+     "bis": "S16-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.7,
+       1.35,
+       7.6
+      ],
+      "blick": [
+       0.1,
+       0.95,
+       4.2
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     },
+     "uebergang": {
+      "art": "weissblende",
+      "dauer": 0.5
+     },
+     "notiz": "E19 Rückblick: die Kinder rennen vor Max weg, er schaut traurig"
+    }
+   ]
+  },
+  {
+   "id": "E20_wendung",
+   "von": "S16-0.1",
+   "notiz": "E20–E23 (eine Szene, durchgehende Handlung): S16 Max öffnet langsam die Hände – Fern im selben Moment, der Stier hebt den Kopf (ein Gegenstück macht alles nach); S17 der Riese kniet sich hin, senkt den Arm vor Max und öffnet langsam die Faust; S18 ENTHÜLLUNG: ein winziges, grün leuchtendes Bäumchen auf der Steinhand; S19 seine ruhigen, traurigen Augen – Max versteht.",
+   "ort": {
+    "name": "strasse_vorstadt",
+    "autos": false
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      -5.6,
+      0,
+      4.8
+     ],
+     "richtung": 110,
+     "ausdruck": "entschlossen"
+    },
+    "max": {
+     "pos": [
+      0.0,
+      0,
+      6.9
+     ],
+     "richtung": -75,
+     "ausdruck": "guetig"
+    },
+    "fern": {
+     "pos": [
+      0.0,
+      0,
+      8.1
+     ],
+     "richtung": -75,
+     "ausdruck": "entschlossen"
+    },
+    "stier": {
+     "pos": [
+      7.0,
+      0,
+      7.5
+     ],
+     "richtung": -90,
+     "ausdruck": "entschlossen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zeder",
+     "typ": "baeumchen",
+     "pos": [
+      -2.69,
+      3.4,
+      7.21
+     ],
+     "hoehe": 0.6,
+     "leuchten": 0.6,
+     "von": "S17~his"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "anime_kampfstellung",
+     "von": "S16-0.1",
+     "bis": "S16~opened"
+    },
+    {
+     "wer": "fern",
+     "was": "anime_kampfstellung",
+     "von": "S16-0.1",
+     "bis": "S16~opened"
+    },
+    {
+     "wer": "stier",
+     "was": "schieben",
+     "von": "S16-0.1",
+     "bis": "S16~opened"
+    },
+    {
+     "wer": "max",
+     "was": "offene_haende",
+     "von": "S16~opened-0.2",
+     "bis": "S17~his"
+    },
+    {
+     "wer": "fern",
+     "was": "offene_haende",
+     "von": "S16~opened-0.2",
+     "bis": "S17~his"
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "guetig",
+     "von": "S16~opened"
+    },
+    {
+     "wer": "stier",
+     "ausdruck": "guetig",
+     "von": "S16~opened+0.1"
+    },
+    {
+     "wer": "waechter",
+     "was": "faust_heben",
+     "von": "S16-0.1",
+     "bis": "S16~hands",
+     "glut": 1
+    },
+    {
+     "wer": "waechter",
+     "ausdruck": "traurig",
+     "von": "S16~hands"
+    },
+    {
+     "wer": "waechter",
+     "was": "knien",
+     "von": "S17-0.1",
+     "bis": "S20-0.1",
+     "aufstehen": false,
+     "runter": 0.5
+    },
+    {
+     "wer": "waechter",
+     "was": "hand_oeffnen",
+     "von": "S17-0.1",
+     "bis": "S20-0.1",
+     "neigung": 50,
+     "innen": 8,
+     "warten": 0.9,
+     "oeffnen": 1.5,
+     "beugen": 0.3,
+     "glut": 1
+    },
+    {
+     "wer": "max",
+     "ausdruck": "wow",
+     "von": "S17~fist"
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "wow",
+     "von": "S17~fist+0.1"
+    },
+    {
+     "wer": "max",
+     "ausdruck": "guetig",
+     "von": "S19~needed"
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "guetig",
+     "von": "S19~needed+0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "staerke": 0.9,
+     "von": "S16-0.1",
+     "bis": "S18-0.1"
+    },
+    {
+     "typ": "funkeln",
+     "an": "waechter.hand_rechts",
+     "farbe": "#8dff7a",
+     "anzahl": 24,
+     "staerke": 1.6,
+     "von": "S17~fist",
+     "bis": "S18-0.1"
+    },
+    {
+     "typ": "leuchten",
+     "an": "zeder",
+     "farbe": "#8dff7a",
+     "staerke": 0.35,
+     "von": "S18-0.1",
+     "bis": "S20-0.1"
+    },
+    {
+     "typ": "funkeln",
+     "an": "zeder",
+     "farbe": "#8dff7a",
+     "anzahl": 22,
+     "staerke": 0.8,
+     "von": "S18~tiny-0.2",
+     "bis": "S19-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -6.6,
+       1.1,
+       8.0
+      ],
+      "blick": [
+       1.5,
+       0.85,
+       7.5
+      ],
+      "fov": 60,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E20 vor den Kindern: beide öffnen im selben Moment die Hände, der Stier hebt den Kopf"
+    },
+    {
+     "von": "S17-0.1",
+     "kamera": {
+      "pos": [
+       2.2,
+       0.9,
+       5.9
+      ],
+      "blick": [
+       -2.4,
+       2.9,
+       7.2
+      ],
+      "fov": 62,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E21 von unten hinter Max: die riesige Hand senkt sich und öffnet sich langsam"
+    },
+    {
+     "von": "S18-0.1",
+     "kamera": {
+      "pos": [
+       0.010000000000000231,
+       4.3,
+       9.01
+      ],
+      "blick": [
+       -2.79,
+       3.4499999999999997,
+       7.21
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     },
+     "notiz": "E22 Detail: das winzige grün leuchtende Bäumchen auf der Steinhand"
+    },
+    {
+     "von": "S19-0.1",
+     "kamera": {
+      "pos": [
+       1.2,
+       4.4,
+       2.6
+      ],
+      "blick": [
+       -3.2,
+       5.25,
+       4.1
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E23 groß: die traurigen, ruhigen Augen des Riesen"
+    }
+   ]
+  },
+  {
+   "id": "E24_tragen",
+   "von": "S20-0.1",
+   "notiz": "S20 „So we carried the saw away.“ – Morgen im Wald: Max und Fern tragen die Riesensäge hoch über den Köpfen davon, die Waldarbeiter staunen, der Riese hinten lächelt.",
+   "ort": {
+    "name": "wald",
+    "dichte": 220
+   },
+   "licht": "morgen",
+   "figuren": {
+    "max": {
+     "pos": [
+      -0.9,
+      0,
+      -1.0
+     ],
+     "richtung": 0,
+     "ausdruck": "stolz"
+    },
+    "fern": {
+     "pos": [
+      1.3,
+      0,
+      -1.0
+     ],
+     "richtung": 0,
+     "ausdruck": "lachen"
+    },
+    "arbeiter1": {
+     "pos": [
+      -4.0,
+      0,
+      2.4
+     ],
+     "richtung": 60,
+     "ausdruck": "wow"
+    },
+    "arbeiter2": {
+     "pos": [
+      4.2,
+      0,
+      1.8
+     ],
+     "richtung": -60,
+     "ausdruck": "wow"
+    },
+    "waechter": {
+     "pos": [
+      0.5,
+      0,
+      -9.5
+     ],
+     "richtung": 0,
+     "ausdruck": "freude"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "saege",
+     "typ": "riesensaege",
+     "an": "max.haende",
+     "laenge": 5.4,
+     "richtung": 0,
+     "groesse": 1
+    },
+    {
+     "id": "stumpf1",
+     "typ": "waldbaum",
+     "pos": [
+      3.4,
+      0,
+      -2.4
+     ],
+     "hoehe": 8,
+     "gefaellt": 1,
+     "fallrichtung": -90,
+     "stumpf": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "gehen_zu",
+     "ziel": [
+      -0.9,
+      0,
+      2.0
+     ],
+     "von": "S20-0.1",
+     "bis": "S21-0.1"
+    },
+    {
+     "wer": "fern",
+     "was": "gehen_zu",
+     "ziel": [
+      1.3,
+      0,
+      2.0
+     ],
+     "von": "S20-0.1",
+     "bis": "S21-0.1"
+    },
+    {
+     "wer": "max",
+     "was": "ueber_kopf_tragen",
+     "von": "S20-0.1",
+     "bis": "S21-0.1"
+    },
+    {
+     "wer": "fern",
+     "was": "ueber_kopf_tragen",
+     "von": "S20-0.1",
+     "bis": "S21-0.1"
+    },
+    {
+     "wer": "arbeiter1",
+     "was": "klatschen",
+     "von": "S20~saw",
+     "bis": "S21-0.1"
+    }
+   ],
+   "effekte": [],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.95,
+       7.4
+      ],
+      "blick": [
+       0.2,
+       0.6,
+       -2.0
+      ],
+      "fov": 64,
+      "bewegung": "rausfahren"
+     },
+     "notiz": "E24 Halbtotale: die zwei tragen die Riesensäge über den Köpfen aus dem Wald"
+    }
+   ]
+  },
+  {
+   "id": "E25_regen",
+   "von": "S21-0.1",
+   "notiz": "S21 „Our thundercloud bull rained, and the forest grew back!“ – der Wolkenstier wird weiß und regnet warmen goldenen Regen auf das eingepflanzte Bäumchen; bei „forest“ wachsen überall die Bäume aus dem Boden nach (federnd, nacheinander).",
+   "ort": {
+    "name": "wald",
+    "dichte": 220
+   },
+   "licht": {
+    "stimmung": "morgen",
+    "wechsel": [
+     {
+      "zu": "goldene_stunde",
+      "von": "S21~rained",
+      "dauer": 2.0
+     }
+    ]
+   },
+   "figuren": {
+    "stier_weiss": {
+     "pos": [
+      0.3,
+      4.2,
+      -5.0
+     ],
+     "richtung": 10,
+     "ausdruck": "guetig"
+    },
+    "waechter": {
+     "pos": [
+      6.5,
+      0,
+      -6.5
+     ],
+     "richtung": -30,
+     "ausdruck": "wow"
+    },
+    "max": {
+     "pos": [
+      -1.3,
+      0,
+      2.6
+     ],
+     "richtung": 160,
+     "ausdruck": "wow"
+    },
+    "fern": {
+     "pos": [
+      0.1,
+      0,
+      2.9
+     ],
+     "richtung": -170,
+     "ausdruck": "wow"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "zeder",
+     "typ": "baeumchen",
+     "pos": [
+      0.5,
+      0,
+      0.6
+     ],
+     "hoehe": 0.6,
+     "erde": false
+    },
+    {
+     "id": "neu1",
+     "typ": "waldbaum",
+     "pos": [
+      3.4,
+      0,
+      -2.4
+     ],
+     "hoehe": 9.0,
+     "wuchs": 0,
+     "art": "laub"
+    },
+    {
+     "id": "neu2",
+     "typ": "waldbaum",
+     "pos": [
+      5.2,
+      0,
+      -2.6
+     ],
+     "hoehe": 8.0,
+     "wuchs": 0,
+     "art": "zeder"
+    },
+    {
+     "id": "neu3",
+     "typ": "waldbaum",
+     "pos": [
+      -6.5,
+      0,
+      2.5
+     ],
+     "hoehe": 7.0,
+     "wuchs": 0,
+     "art": "zeder"
+    },
+    {
+     "id": "neu4",
+     "typ": "waldbaum",
+     "pos": [
+      6.6,
+      0,
+      3.2
+     ],
+     "hoehe": 8.5,
+     "wuchs": 0,
+     "art": "laub"
+    },
+    {
+     "id": "neu5",
+     "typ": "waldbaum",
+     "pos": [
+      -5.6,
+      0,
+      -5.2
+     ],
+     "hoehe": 7.6,
+     "wuchs": 0,
+     "art": "zeder"
+    },
+    {
+     "id": "neu6",
+     "typ": "waldbaum",
+     "pos": [
+      4.4,
+      0,
+      -6.4
+     ],
+     "hoehe": 7.2,
+     "wuchs": 0,
+     "art": "zeder"
+    },
+    {
+     "id": "neu7",
+     "typ": "waldbaum",
+     "pos": [
+      -1.8,
+      0,
+      -8.2
+     ],
+     "hoehe": 6.8,
+     "wuchs": 0,
+     "art": "laub"
+    },
+    {
+     "id": "neu8",
+     "typ": "waldbaum",
+     "pos": [
+      2.4,
+      0,
+      6.6
+     ],
+     "hoehe": 6.0,
+     "wuchs": 0,
+     "art": "zeder"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "stier_weiss",
+     "was": "stupsen",
+     "von": "S21-0.1",
+     "bis": "S22-0.1",
+     "anzahl": 1,
+     "tief": 0.3
+    },
+    {
+     "wer": "max",
+     "ausdruck": "lachen",
+     "von": "S21~forest"
+    },
+    {
+     "wer": "fern",
+     "ausdruck": "lachen",
+     "von": "S21~forest"
+    },
+    {
+     "wer": "max",
+     "was": "jubeln",
+     "von": "S21~grew",
+     "bis": "S22-0.1"
+    },
+    {
+     "wer": "fern",
+     "was": "jubeln",
+     "von": "S21~grew",
+     "bis": "S22-0.1"
+    },
+    {
+     "wer": "waechter",
+     "ausdruck": "freude",
+     "von": "S21~forest+0.2"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen_steht",
+     "farbe": "#ffd27a",
+     "stopp": 600,
+     "anzahl": 3200,
+     "tempo": 7,
+     "glitzer": 0.6,
+     "von": "S21~bull"
+    },
+    {
+     "typ": "leuchten",
+     "an": "zeder",
+     "farbe": "#8dff7a",
+     "staerke": 0.9,
+     "von": "S21-0.1",
+     "bis": "S22-0.1"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "neu1",
+     "von": "S21~forest-0.1",
+     "dauer": 0.8
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "neu2",
+     "von": "S21~forest",
+     "dauer": 0.8
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "neu3",
+     "von": "S21~forest+0.1",
+     "dauer": 0.8
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "neu4",
+     "von": "S21~forest+0.2",
+     "dauer": 0.8
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "neu5",
+     "von": "S21~forest+0.3",
+     "dauer": 0.8
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "neu6",
+     "von": "S21~forest+0.4",
+     "dauer": 0.8
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "neu7",
+     "von": "S21~forest+0.5",
+     "dauer": 0.8
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "neu8",
+     "von": "S21~forest+0.6",
+     "dauer": 0.8
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      3.4,
+      0.3,
+      -2.4
+     ],
+     "farbe": "#7fd36a",
+     "staerke": 1.4,
+     "anzahl": 10,
+     "von": "S21~forest-0.1"
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      5.2,
+      0.3,
+      -2.6
+     ],
+     "farbe": "#7fd36a",
+     "staerke": 1.4,
+     "anzahl": 10,
+     "von": "S21~forest"
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      -6.5,
+      0.3,
+      2.5
+     ],
+     "farbe": "#7fd36a",
+     "staerke": 1.4,
+     "anzahl": 10,
+     "von": "S21~forest+0.1"
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      6.6,
+      0.3,
+      3.2
+     ],
+     "farbe": "#7fd36a",
+     "staerke": 1.4,
+     "anzahl": 10,
+     "von": "S21~forest+0.2"
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      -5.6,
+      0.3,
+      -5.2
+     ],
+     "farbe": "#7fd36a",
+     "staerke": 1.4,
+     "anzahl": 10,
+     "von": "S21~forest+0.3"
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      4.4,
+      0.3,
+      -6.4
+     ],
+     "farbe": "#7fd36a",
+     "staerke": 1.4,
+     "anzahl": 10,
+     "von": "S21~forest+0.4"
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      -1.8,
+      0.3,
+      -8.2
+     ],
+     "farbe": "#7fd36a",
+     "staerke": 1.4,
+     "anzahl": 10,
+     "von": "S21~forest+0.5"
+    },
+    {
+     "typ": "puff",
+     "pos": [
+      2.4,
+      0.3,
+      6.6
+     ],
+     "farbe": "#7fd36a",
+     "staerke": 1.4,
+     "anzahl": 10,
+     "von": "S21~forest+0.6"
+    },
+    {
+     "typ": "regenbogen",
+     "pos": [
+      0.5,
+      0,
+      -10
+     ],
+     "radius": 12,
+     "von": "S21~forest",
+     "bis": "S22-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.2,
+       1.6,
+       9.5
+      ],
+      "blick": [
+       0.0,
+       3.4,
+       -3.0
+      ],
+      "fov": 60,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E25 der weiße Wolkenstier regnet golden auf das Bäumchen"
+    },
+    {
+     "von": "S21~forest-0.1",
+     "kamera": {
+      "pos": [
+       1.0,
+       9.0,
+       18.0
+      ],
+      "blick": [
+       0.0,
+       1.5,
+       -2.0
+      ],
+      "fov": 58,
+      "bewegung": "kran_hoch"
+     },
+     "notiz": "E26 Totale: überall wachsen die Bäume nach"
+    }
+   ]
+  },
+  {
+   "id": "E27_maentel",
+   "von": "S22-0.1",
+   "notiz": "S22 „All seven coats glowed again.“ – alle sieben Mäntel flammen wieder auf, warmer Goldblitz, der Riese lächelt; vor ihm das Bäumchen.",
+   "ort": {
+    "name": "wald",
+    "dichte": 220
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "waechter": {
+     "pos": [
+      0.5,
+      0,
+      -6.6
+     ],
+     "richtung": 0,
+     "ausdruck": "freude"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "wegweiser",
+     "text": "TO THE LAKE"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "zeder",
+     "typ": "baeumchen",
+     "pos": [
+      0.5,
+      0,
+      0.6
+     ],
+     "hoehe": 0.6,
+     "erde": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "waechter",
+     "was": "arme_ausbreiten",
+     "von": "S22~seven",
+     "bis": "S23-0.1",
+     "weite": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -4.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#ff5a4f",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S22~seven-0.1",
+     "bis": "S23-0.1",
+     "notiz": "Mantel 1 (#ff5a4f)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -3.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#ff9a3c",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S22~seven",
+     "bis": "S23-0.1",
+     "notiz": "Mantel 2 (#ff9a3c)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      -1.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#ffd84a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S22~seven+0.1",
+     "bis": "S23-0.1",
+     "notiz": "Mantel 3 (#ffd84a)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      0.5,
+      0.6,
+      -8.2
+     ],
+     "farbe": "#6fe07a",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S22~seven+0.2",
+     "bis": "S23-0.1",
+     "notiz": "Mantel 4 (#6fe07a)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      2.71,
+      0.6,
+      -8.37
+     ],
+     "farbe": "#5ab4ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S22~seven+0.3",
+     "bis": "S23-0.1",
+     "notiz": "Mantel 5 (#5ab4ff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      4.37,
+      0.6,
+      -8.84
+     ],
+     "farbe": "#b07cff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S22~seven+0.4",
+     "bis": "S23-0.1",
+     "notiz": "Mantel 6 (#b07cff)"
+    },
+    {
+     "typ": "lichtstrahl",
+     "pos": [
+      5.09,
+      0.6,
+      -9.5
+     ],
+     "farbe": "#f4f1ff",
+     "radius": 0.38,
+     "hoehe": 18,
+     "aufbau": 0.5,
+     "staub": 8,
+     "licht": 0,
+     "helligkeit": 0.9,
+     "boden": false,
+     "pulsieren": 0.15,
+     "ausblenden": 0.6,
+     "von": "S22~seven+0.5",
+     "bis": "S23-0.1",
+     "notiz": "Mantel 7 (#f4f1ff)"
+    },
+    {
+     "typ": "fluch_bricht",
+     "pos": [
+      0.5,
+      0,
+      0.6
+     ],
+     "herzen": 0,
+     "blitz_bei": 0.6,
+     "blitz": 0.7,
+     "warm": 0.5,
+     "hoehe": 4,
+     "radius": 0.9,
+     "von": "S22-0.1"
+    },
+    {
+     "typ": "leuchten",
+     "an": "zeder",
+     "farbe": "#8dff7a",
+     "staerke": 0.7,
+     "von": "S22-0.1",
+     "bis": "S23-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.5,
+       5.0
+      ],
+      "blick": [
+       0.5,
+       6.0,
+       -7.5
+      ],
+      "fov": 66,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E27 Froschperspektive: alle sieben Mäntel leuchten wieder, der Riese lächelt"
+    }
+   ]
+  },
+  {
+   "id": "E28_spielen",
+   "von": "S23-0.1",
+   "notiz": "S23 „Now everybody plays with us.“ – Schulhof in der Sonne: Max, Fern und die ganze Klasse spielen Ball, der weiße Wolkenstier schwebt darüber.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "4:00"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "max": {
+     "pos": [
+      -1.0,
+      0,
+      1.6
+     ],
+     "richtung": 10,
+     "ausdruck": "lachen"
+    },
+    "fern": {
+     "pos": [
+      1.0,
+      0,
+      1.6
+     ],
+     "richtung": -10,
+     "ausdruck": "lachen"
+    },
+    "lena": {
+     "pos": [
+      -3.6,
+      0,
+      2.2
+     ],
+     "richtung": 30,
+     "ausdruck": "lachen"
+    },
+    "omar": {
+     "pos": [
+      3.4,
+      0,
+      2.6
+     ],
+     "richtung": -30,
+     "ausdruck": "lachen"
+    },
+    "mia": {
+     "pos": [
+      -2.4,
+      0,
+      -0.6
+     ],
+     "richtung": 20,
+     "ausdruck": "lachen"
+    },
+    "ben": {
+     "pos": [
+      2.6,
+      0,
+      -0.4
+     ],
+     "richtung": -20,
+     "ausdruck": "lachen"
+    },
+    "stier_weiss": {
+     "pos": [
+      0.5,
+      7.0,
+      -6.0
+     ],
+     "richtung": 0,
+     "ausdruck": "freude"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "ball",
+     "typ": "fussball",
+     "an": "max.haende"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "zuwerfen",
+     "requisit": "ball",
+     "ziel": "lena",
+     "von": "S23~everybody",
+     "bogen": 1.2
+    },
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S23-0.1",
+     "bis": "S24-0.1"
+    },
+    {
+     "wer": "ben",
+     "was": "jubeln",
+     "von": "S23",
+     "bis": "S24-0.1"
+    },
+    {
+     "wer": "omar",
+     "was": "klatschen",
+     "von": "S23",
+     "bis": "S24-0.1"
+    },
+    {
+     "wer": "fern",
+     "was": "hopsen",
+     "von": "S23~plays",
+     "bis": "S24-0.1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.4,
+       10.5
+      ],
+      "blick": [
+       0.0,
+       2.6,
+       -1.0
+      ],
+      "fov": 60,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E28 Halbtotale: alle spielen, der weiße Wolkenstier schwebt darüber"
+    }
+   ]
+  },
+  {
+   "id": "E29_riese_spielt",
+   "von": "S24-0.1",
+   "notiz": "S24 „Even the giant.“ – der Riese spielt mit: er wirft Max einen großen bunten Wasserball zu, Max springt und fängt ihn – alle jubeln, der Riese lacht; Bild hält bis zum Ende, kurze Schwarzblende.",
+   "ort": {
+    "name": "schulhof",
+    "uhrzeit": "4:00"
+   },
+   "licht": "goldene_stunde",
+   "figuren": {
+    "max": {
+     "pos": [
+      -0.6,
+      0,
+      3.0
+     ],
+     "richtung": 50,
+     "ausdruck": "lachen"
+    },
+    "fern": {
+     "pos": [
+      0.6,
+      0,
+      3.4
+     ],
+     "richtung": 30,
+     "ausdruck": "lachen"
+    },
+    "lena": {
+     "pos": [
+      -2.2,
+      0,
+      1.6
+     ],
+     "richtung": 40,
+     "ausdruck": "lachen"
+    },
+    "omar": {
+     "pos": [
+      2.4,
+      0,
+      4.4
+     ],
+     "richtung": -20,
+     "ausdruck": "lachen"
+    },
+    "mia": {
+     "pos": [
+      -1.4,
+      0,
+      0.0
+     ],
+     "richtung": 30,
+     "ausdruck": "lachen"
+    },
+    "ben": {
+     "pos": [
+      1.7,
+      0,
+      1.2
+     ],
+     "richtung": -10,
+     "ausdruck": "lachen"
+    },
+    "waechter": {
+     "pos": [
+      4.5,
+      0,
+      -3.5
+     ],
+     "richtung": -55,
+     "ausdruck": "freude"
+    }
+   },
+   "texte": [
+    {
+     "flaeche": "schulschild",
+     "text": "SCHOOL"
+    }
+   ],
+   "requisiten": [
+    {
+     "id": "riesenball",
+     "typ": "wasserball",
+     "an": "waechter.hand_rechts",
+     "radius": 0.42
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "waechter",
+     "was": "zuwerfen",
+     "requisit": "riesenball",
+     "ziel": "max",
+     "von": "S24-0.1",
+     "bogen": 3.5,
+     "flug": 1.1
+    },
+    {
+     "wer": "waechter",
+     "was": "lachen",
+     "von": "S24~giant+0.3",
+     "bis": "ende+2.1"
+    },
+    {
+     "wer": "fern",
+     "was": "jubeln",
+     "von": "S24~giant",
+     "bis": "ende+2.1"
+    },
+    {
+     "wer": "lena",
+     "was": "jubeln",
+     "von": "S24~giant+0.1",
+     "bis": "ende+2.1"
+    },
+    {
+     "wer": "omar",
+     "was": "jubeln",
+     "von": "S24~giant+0.05",
+     "bis": "ende+2.1"
+    },
+    {
+     "wer": "mia",
+     "was": "klatschen",
+     "von": "S24~giant+0.15",
+     "bis": "ende+2.1"
+    },
+    {
+     "wer": "ben",
+     "was": "jubeln",
+     "von": "S24~giant+0.2",
+     "bis": "ende+2.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "pos": [
+      0.0,
+      3.2,
+      2.6
+     ],
+     "von": "S24~giant+0.4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.9,
+       10.6
+      ],
+      "blick": [
+       1.6,
+       4.0,
+       -2.0
+      ],
+      "fov": 66,
+      "bewegung": "leicht_ran"
+     },
+     "notiz": "E29 Totale: der Riese wirft Max einen Riesen-Wasserball zu, alle jubeln – sogar der Riese spielt mit"
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

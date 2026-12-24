@@ -1,0 +1,26 @@
+{
+ "title": "I Lift Buses, So the Gods Made My Match (Part 2/2)",
+ "hook": "I can lift a school bus",
+ "sprache": "en",
+ "text": "I can lift a school bus. So the gods made Fern, just as strong. Then a giant stepped out of the forest. He wore seven glowing coats. But the town was sawing down his trees. With every tree, one coat went dark. Only one coat still glowed. The giant shivered and stomped into town. The ground shook with every step. Fern and I stood in his way. Then our thundercloud bull charged from the sky! It lowered its golden horns. The giant raised his huge fist. Everybody ran from him. Just like they ran from me. So I opened my hands. And slowly, his fist opened. Inside was a tiny tree. He needed help. So we carried the saw away. Our thundercloud bull rained, and the forest grew back! All seven coats glowed again. Now everybody plays with us. Even the giant.",
+ "pausen": {
+  "13": 1.0
+ },
+ "description": "A giant in seven glowing coats stomps into town – and only Max and Fern stand in his way. 🌲 Inspired by the Epic of Gilgamesh, one of the oldest stories in the world. Our own story.\nAnimation and narration are computer-generated. All stories are original ideas of this channel.",
+ "hashtags": [
+  "#BlockyAnimation",
+  "#AnimatedStory",
+  "#Superpowers"
+ ],
+ "musik_tipp": "Erst geheimnisvoll und leise (tiefe Streicher, Wald in der Dämmerung), ab Sekunde 17 (der Riese stapft in die Stadt) spannend mit dumpfen Trommeln, nach dem stillen Halt (ab Sekunde 34) ruhig und zart, ab dem Regen (Sekunde 47) hell, warm und fröhlich bis zum Schluss – leise aus der YouTube-Bibliothek, Filter „keine Namensnennung erforderlich“.",
+ "teil": {
+  "nr": 2,
+  "von": 2,
+  "reihe": "gods-made-my-match",
+  "vorher": "studio/stories/en/081-gods-made-my-match-1.json",
+  "paket": "studio/pakete/081-gods-made-my-match/paket.md",
+  "ende": "abgeschlossen – keine Teil-Karte"
+ },
+ "varianten": "G13 H-G A1 E1 F-Max T6 B1 S1 S3 X1",
+ "stimme": "python3 studio/tts.py --story studio/stories/en/081-gods-made-my-match-2.json --out …/filme/081/2/stimme.mp3 --zeiten …/filme/081/2/zeiten.json – Chatterbox-Standardstimme, Satzpause 0,4 s, „pausen“ nach S13 1,0 s (stiller Halt nach der erhobenen Faust, vor der Wendung). Stand 23.12.2026: alle 24 Sätze von der Spracherkennung bestätigt (20 im 1. Versuch; S08 brauchte 6 Versuche – „stomped“ wurde mehrmals als „stumped“ gehört –, dazu S15, S16 und S21), Sprache bis 56,76 s, Datei 56,84 s, −16,0 LUFS. Abgeschlossenes Ende, keine Teil-Karte: render.cjs und make_video.py mit --nachlauf 2.1 (→ 58,9 s; max_seconds 59 erlaubt höchstens 2,16 s), Schlussbild ab S24 (55,4 s), am Ende kurze Schwarzblende. Wortzeiten gemessen (142 von 142 Wörtern) – nach jeder neuen Stimme wieder ausführen und die Wort-Anker im Drehbuch prüfen (tts.py liest dieses Feld nicht)"
+}

@@ -1,0 +1,9441 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Never Whistle",
+ "geschichte": "en/095-never-whistle",
+ "zufall": 951,
+ "figuren": {
+  "pf": {
+   "name": "The Whistler",
+   "koerper": "pfeifer",
+   "alter": "erwachsen",
+   "haut": "#cbc4bb",
+   "haare": "glatze",
+   "haarfarbe": "#2a2040",
+   "oberteil": "#41365a",
+   "aermel": "lang",
+   "hose": "#2b2340",
+   "schuhe": "#3a2846",
+   "extras": [
+    "hohlaugen",
+    "schlapphut",
+    "pfeifermantel",
+    "langfinger"
+   ]
+  },
+  "pf_gut": {
+   "name": "The Whistler",
+   "koerper": "pfeifer",
+   "alter": "erwachsen",
+   "haut": "#cbc4bb",
+   "haare": "glatze",
+   "haarfarbe": "#2a2040",
+   "oberteil": "#41365a",
+   "aermel": "lang",
+   "hose": "#2b2340",
+   "schuhe": "#3a2846",
+   "extras": [
+    "hohlaugen_sanft",
+    "schlapphut",
+    "pfeifermantel",
+    "langfinger"
+   ]
+  },
+  "pf_offen": {
+   "name": "The Whistler",
+   "koerper": "pfeifer",
+   "alter": "erwachsen",
+   "haut": "#cbc4bb",
+   "haare": "glatze",
+   "haarfarbe": "#2a2040",
+   "oberteil": "#41365a",
+   "aermel": "lang",
+   "hose": "#2b2340",
+   "schuhe": "#3a2846",
+   "extras": [
+    "hohlaugen_sanft",
+    "schlapphut",
+    "pfeifermantel_offen",
+    "langfinger"
+   ]
+  },
+  "pf_klein": {
+   "name": "The Whistler",
+   "koerper": "pfeifer",
+   "alter": "erwachsen",
+   "haut": "#cbc4bb",
+   "haare": "glatze",
+   "haarfarbe": "#2a2040",
+   "oberteil": "#41365a",
+   "aermel": "lang",
+   "hose": "#2b2340",
+   "schuhe": "#3a2846",
+   "groesse": 0.74,
+   "extras": [
+    "hohlaugen",
+    "schlapphut",
+    "pfeifermantel",
+    "langfinger"
+   ]
+  },
+  "pf_schlaf": {
+   "name": "The Whistler",
+   "koerper": "pfeifer",
+   "alter": "erwachsen",
+   "haut": "#cbc4bb",
+   "haare": "glatze",
+   "haarfarbe": "#2a2040",
+   "oberteil": "#5f7fd0",
+   "aermel": "lang",
+   "hose": "#5f7fd0",
+   "schuhe": "#ff9ac8",
+   "groesse": 0.72,
+   "extras": [
+    "hohlaugen_sanft",
+    "nachtmuetze",
+    "langfinger"
+   ],
+   "extra_farbe": "#5f7fd0"
+  },
+  "nina_p": {
+   "name": "Nina",
+   "alter": "teen",
+   "haut": "#f3c6a0",
+   "haare": "bob",
+   "haarfarbe": "#2b1a2e",
+   "oberteil": "#ff8a2e",
+   "aermel": "lang",
+   "hose": "#3a4a7a",
+   "schuhe": "#f2f2f2",
+   "extras": [
+    "kapuzenpulli",
+    "mundpflaster"
+   ]
+  },
+  "nina": {
+   "name": "Nina",
+   "alter": "teen",
+   "haut": "#f3c6a0",
+   "haare": "bob",
+   "haarfarbe": "#2b1a2e",
+   "oberteil": "#ff8a2e",
+   "aermel": "lang",
+   "hose": "#3a4a7a",
+   "schuhe": "#f2f2f2",
+   "extras": [
+    "kapuzenpulli"
+   ]
+  },
+  "susie": {
+   "name": "Susie",
+   "alter": "kind",
+   "haut": "#f3c6a0",
+   "haare": "zoepfe",
+   "haarfarbe": "#a2521f",
+   "oberteil": "#8fd0ff",
+   "aermel": "lang",
+   "hose": "#8fd0ff",
+   "extras": [
+    "zahnluecke"
+   ],
+   "schuhe": "#ff8ac0"
+  },
+  "susie_v": {
+   "name": "Susie",
+   "alter": "kind",
+   "haut": "#f3c6a0",
+   "haare": "zoepfe",
+   "haarfarbe": "#a2521f",
+   "oberteil": "#8fd0ff",
+   "aermel": "lang",
+   "hose": "#8fd0ff",
+   "extras": [],
+   "schuhe": "#ff8ac0"
+  },
+  "susie_p": {
+   "name": "Susie",
+   "alter": "kind",
+   "haut": "#f3c6a0",
+   "haare": "zoepfe",
+   "haarfarbe": "#a2521f",
+   "oberteil": "#8fd0ff",
+   "aermel": "lang",
+   "hose": "#8fd0ff",
+   "extras": [
+    "mundpflaster"
+   ],
+   "schuhe": "#ff8ac0"
+  },
+  "susie_z": {
+   "name": "Susie",
+   "alter": "kind",
+   "haut": "#f3c6a0",
+   "haare": "zoepfe",
+   "haarfarbe": "#a2521f",
+   "oberteil": "#8fd0ff",
+   "aermel": "lang",
+   "hose": "#8fd0ff",
+   "extras": [
+    "neue_zaehne"
+   ],
+   "schuhe": "#ff8ac0"
+  },
+  "tom": {
+   "name": "Tom",
+   "alter": "kind",
+   "haut": "#f6d2b0",
+   "haare": "kurz",
+   "haarfarbe": "#c8602a",
+   "oberteil": "#54a83f",
+   "aermel": "lang",
+   "hose": "#54a83f",
+   "extras": [
+    "kappe"
+   ],
+   "extra_farbe": "#e0403a",
+   "schuhe": "#e0403a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "erwachsen",
+   "haut": "#f3c6a0",
+   "haare": "dauerwelle",
+   "haarfarbe": "#d8d4e0",
+   "oberteil": "#b04a7a",
+   "aermel": "lang",
+   "hose": "#6a4a7a",
+   "extras": [
+    "brille",
+    "mundpflaster"
+   ]
+  },
+  "mann": {
+   "name": "Neighbor",
+   "alter": "erwachsen",
+   "haut": "#c98a5a",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#2a1a14",
+   "oberteil": "#2f7f88",
+   "aermel": "lang",
+   "hose": "#3a3a4a",
+   "extras": [
+    "schnurrbart"
+   ]
+  },
+  "frau": {
+   "name": "Mother",
+   "alter": "erwachsen",
+   "haut": "#d9a274",
+   "haare": "lang",
+   "haarfarbe": "#3a2418",
+   "oberteil": "#5a4f8a",
+   "aermel": "lang",
+   "hose": "#3a3550"
+  },
+  "k1": {
+   "name": "Kid 1",
+   "alter": "kind",
+   "haut": "#8a5a3a",
+   "haare": "afro",
+   "haarfarbe": "#1f1a18",
+   "oberteil": "#ff6f61",
+   "aermel": "lang",
+   "hose": "#ff6f61",
+   "extras": [],
+   "schuhe": "#f4f1ea"
+  },
+  "k1p": {
+   "name": "Kid 1",
+   "alter": "kind",
+   "haut": "#8a5a3a",
+   "haare": "afro",
+   "haarfarbe": "#1f1a18",
+   "oberteil": "#ff6f61",
+   "aermel": "lang",
+   "hose": "#ff6f61",
+   "extras": [
+    "mundpflaster"
+   ],
+   "schuhe": "#3a3a4a"
+  },
+  "k2": {
+   "name": "Kid 2",
+   "alter": "kind",
+   "haut": "#f6d2b0",
+   "haare": "strubbel",
+   "haarfarbe": "#d9a53a",
+   "oberteil": "#b98aff",
+   "aermel": "lang",
+   "hose": "#b98aff",
+   "extras": [],
+   "schuhe": "#f4f1ea"
+  },
+  "k2p": {
+   "name": "Kid 2",
+   "alter": "kind",
+   "haut": "#f6d2b0",
+   "haare": "strubbel",
+   "haarfarbe": "#d9a53a",
+   "oberteil": "#b98aff",
+   "aermel": "lang",
+   "hose": "#b98aff",
+   "extras": [
+    "mundpflaster"
+   ],
+   "schuhe": "#3a3a4a"
+  },
+  "k3": {
+   "name": "Kid 3",
+   "alter": "kind",
+   "haut": "#d9a274",
+   "haare": "zopf",
+   "haarfarbe": "#3a2418",
+   "oberteil": "#ffd23f",
+   "aermel": "lang",
+   "hose": "#ffd23f",
+   "extras": [],
+   "schuhe": "#f4f1ea"
+  },
+  "k3p": {
+   "name": "Kid 3",
+   "alter": "kind",
+   "haut": "#d9a274",
+   "haare": "zopf",
+   "haarfarbe": "#3a2418",
+   "oberteil": "#ffd23f",
+   "aermel": "lang",
+   "hose": "#ffd23f",
+   "extras": [
+    "mundpflaster"
+   ],
+   "schuhe": "#3a3a4a"
+  },
+  "k4": {
+   "name": "Kid 4",
+   "alter": "kind",
+   "haut": "#5f3d28",
+   "haare": "locken",
+   "haarfarbe": "#17120f",
+   "oberteil": "#6fe0b0",
+   "aermel": "lang",
+   "hose": "#6fe0b0",
+   "extras": [],
+   "schuhe": "#f4f1ea"
+  },
+  "k5": {
+   "name": "Kid 5",
+   "alter": "kind",
+   "haut": "#f3c6a0",
+   "haare": "topfschnitt",
+   "haarfarbe": "#5a3920",
+   "oberteil": "#ff9ac8",
+   "aermel": "lang",
+   "hose": "#ff9ac8",
+   "extras": [],
+   "schuhe": "#f4f1ea"
+  },
+  "susie_s": {
+   "name": "Susie",
+   "alter": "kind",
+   "haut": "#f3c6a0",
+   "haare": "zoepfe",
+   "haarfarbe": "#a2521f",
+   "oberteil": "#8fd0ff",
+   "aermel": "lang",
+   "hose": "#8fd0ff",
+   "extras": [
+    "zahnluecke"
+   ],
+   "schuhe": "#f4f1ea"
+  },
+  "tom_s": {
+   "name": "Tom",
+   "alter": "kind",
+   "haut": "#f6d2b0",
+   "haare": "kurz",
+   "haarfarbe": "#c8602a",
+   "oberteil": "#54a83f",
+   "aermel": "lang",
+   "hose": "#54a83f",
+   "extras": [
+    "kappe"
+   ],
+   "extra_farbe": "#e0403a",
+   "schuhe": "#f4f1ea"
+  }
+ },
+ "szenen": [
+  {
+   "id": "griff",
+   "von": 0,
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 1,
+    "fenster": 0.35,
+    "uhrzeit": 11.9
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "tom": {
+     "pos": [
+      0.05,
+      0,
+      3.2
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 0
+    },
+    "pf": {
+     "pos": [
+      0.1,
+      0,
+      1.75
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      5,
+      27,
+      -62
+     ],
+     "radius": 9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "pfiff",
+     "von": 0,
+     "dauer": 1.25,
+     "kraft": 1.3
+    },
+    {
+     "wer": "pf",
+     "was": "gebeugt",
+     "von": 0,
+     "dauer": 1.25,
+     "tiefe": 0.85,
+     "nicken": -0.25,
+     "ausdruck": "leer"
+    },
+    {
+     "wer": "tom",
+     "ausdruck": "schock",
+     "von": "S01~you-0.02"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": 0,
+     "dauer": 0.9,
+     "an": "tom.gesicht",
+     "radius": 0.8,
+     "anzahl": 5,
+     "flug": 0.42,
+     "dicke": 0.07,
+     "zu": [
+      0.3,
+      1.5,
+      8.4
+     ]
+    },
+    {
+     "typ": "leuchten",
+     "von": 0,
+     "dauer": 1.28,
+     "an": "pf.gesicht",
+     "farbe": "#c04bff",
+     "staerke": 0.18
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEVER WHISTLE AT NIGHT",
+     "von": 0.02,
+     "bis": 1.26,
+     "bild_y": 0.12,
+     "breite": 0.94
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.42,
+       0.62,
+       6.8
+      ],
+      "blick": [
+       0.05,
+       2.02,
+       2.0
+      ],
+      "pos_ende": [
+       0.12,
+       1.0,
+       6.0
+      ],
+      "blick_ende": [
+       0.05,
+       1.75,
+       2.2
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S01~vanish",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 1,
+    "fenster": 0.1,
+    "uhrzeit": 11.9
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "tom": {
+     "pos": [
+      0.05,
+      0,
+      3.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "pf": {
+     "pos": [
+      0.1,
+      0,
+      1.75
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      5,
+      27,
+      -62
+     ],
+     "radius": 9
+    },
+    {
+     "id": "sch",
+     "typ": "schuhpaar",
+     "pos": [
+      0.05,
+      0.03,
+      3.2
+     ],
+     "farbe": "#e0403a",
+     "offen": 1,
+     "groesse": 1.2,
+     "von": "S01~vanish+0.2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "umarmen",
+     "von": "S01~vanish",
+     "dauer": 0.9,
+     "ziel": "tom",
+     "ausdruck": "leer"
+    },
+    {
+     "wer": "tom",
+     "was": "sofort_weg",
+     "von": "S01~vanish+0.2",
+     "dauer": 0.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S01~vanish+0.06",
+     "dauer": 0.16,
+     "invers": true
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~vanish+0.2",
+     "dauer": 0.6,
+     "pos": [
+      0.05,
+      0,
+      3.1
+     ],
+     "farbe": "#c04bff",
+     "staub": "#2a2140",
+     "radius": 4,
+     "staerke": 0.4
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "sch",
+     "von": "S01~vanish+0.2",
+     "dauer": 0.5,
+     "nach": [
+      0.05,
+      0.03,
+      3.2
+     ],
+     "ausrichten": false,
+     "huepfer": 1,
+     "huepfhoehe": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.12,
+       0.75,
+       6.6
+      ],
+      "blick": [
+       0.05,
+       1.25,
+       2.6
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle_starren",
+   "von": "S01~So-0.1",
+   "ort": {
+    "name": "gruselstadt",
+    "uhrzeit": 8.9,
+    "fenster": 0,
+    "laternen": 0
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.95,
+      0,
+      1.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 35
+    },
+    "k3p": {
+     "pos": [
+      1.0,
+      0,
+      1.35
+     ],
+     "ausdruck": "schock",
+     "richtung": -40
+    },
+    "frau": {
+     "pos": [
+      -0.55,
+      0,
+      0.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 10
+    },
+    "mann": {
+     "pos": [
+      0.75,
+      0,
+      0.35
+     ],
+     "ausdruck": "schock",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "schuhpaar",
+     "pos": [
+      0.05,
+      0.03,
+      2.3
+     ],
+     "farbe": "#e0403a",
+     "offen": 1,
+     "groesse": 1.1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frau",
+     "was": "schleichen_zu",
+     "von": "S01~So-0.1",
+     "dauer": 1.1,
+     "ziel": [
+      -0.8,
+      0,
+      -0.6
+     ]
+    },
+    {
+     "wer": "mann",
+     "was": "schleichen_zu",
+     "von": "S01~nobody",
+     "dauer": 0.9,
+     "ziel": [
+      0.95,
+      0,
+      -0.6
+     ]
+    },
+    {
+     "wer": "k3p",
+     "was": "kopfschuetteln",
+     "von": "S01~nobody",
+     "dauer": 0.9
+    },
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S01~nobody+0.1",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "von": "S01~So-0.1",
+     "dauer": 1.41,
+     "pos": [
+      0.05,
+      0,
+      2.3
+     ],
+     "radius": 0.5,
+     "hoehe": 9,
+     "helligkeit": 0.3,
+     "farbe": "#cfd6ff",
+     "licht": 1.0,
+     "aufbau": 0.05
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.15,
+       6.0
+      ],
+      "blick": [
+       0.05,
+       1.25,
+       1.6
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kinder_pflaster",
+   "von": "S02-0.15",
+   "ort": {
+    "name": "gruselstadt",
+    "uhrzeit": 5.5
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "k1p": {
+     "pos": [
+      -0.98,
+      0,
+      1.2
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 8
+    },
+    "k2p": {
+     "pos": [
+      -0.1,
+      0,
+      1.45
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": 0
+    },
+    "k3p": {
+     "pos": [
+      0.76,
+      0,
+      1.2
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": -8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -11,
+      30,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k2p",
+     "was": "schulterzucken",
+     "von": "S02~kids",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.15,
+       5.9
+      ],
+      "blick": [
+       -0.12,
+       1.2,
+       1.3
+      ],
+      "fov": 46,
+      "bewegung": "fahrt_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kessel",
+   "von": "S02~kettles-0.32",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0.95,
+      0,
+      -0.35
+     ],
+     "ausdruck": "genervt",
+     "richtung": -5
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kes",
+     "typ": "pfeifkessel",
+     "pos": [
+      0.62,
+      0.76,
+      0.42
+     ],
+     "farbe": "#23a3a3"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "fluestern",
+     "von": "S02~kettles-0.3",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "kes",
+     "von": "S02~kettles-0.2",
+     "dauer": 0.72,
+     "nach": [
+      0.62,
+      0.77,
+      0.42
+     ],
+     "ausrichten": false,
+     "wackeln": 1
+    },
+    {
+     "typ": "rauch",
+     "von": "S02~kettles",
+     "dauer": 0.52,
+     "pos": [
+      0.95,
+      1.15,
+      0.45
+     ],
+     "anzahl": 14,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.55,
+       1.25,
+       2.35
+      ],
+      "blick": [
+       0.78,
+       1.18,
+       0.1
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vogel",
+   "von": "S02~even-0.18",
+   "ort": {
+    "name": "gruselstadt",
+    "uhrzeit": 5.5
+   },
+   "licht": "gruselabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -11,
+      30,
+      -62
+     ],
+     "radius": 7
+    },
+    {
+     "id": "v1",
+     "typ": "pfeifvogel",
+     "pos": [
+      -2.78,
+      2.93,
+      2.1
+     ],
+     "farbe": "#3f8fe0",
+     "groesse": 1.3
+    },
+    {
+     "id": "v2",
+     "typ": "pfeifvogel",
+     "pos": [
+      -2.28,
+      1.86,
+      2.32
+     ],
+     "farbe": "#e0603a",
+     "groesse": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "v1",
+     "von": "S02~birds",
+     "dauer": 0.6,
+     "nach": [
+      -2.78,
+      2.95,
+      2.1
+     ],
+     "ausrichten": false,
+     "wackeln": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.7,
+       2.5,
+       5.1
+      ],
+      "blick": [
+       -2.5,
+       2.6,
+       2.1
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pfiff_nacht",
+   "von": "S03-0.15",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 1,
+    "fenster": 0.3,
+    "uhrzeit": 10.5
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "tom": {
+     "pos": [
+      0.15,
+      0,
+      2.2
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "pfiff",
+     "von": "S03-0.15",
+     "dauer": 1.5,
+     "kraft": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S03~whistle",
+     "dauer": 0.91,
+     "an": "tom.gesicht",
+     "radius": 1.7,
+     "anzahl": 6,
+     "dicke": 0.1,
+     "zu": [
+      0,
+      3.4,
+      -20
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       0.95,
+       5.9
+      ],
+      "blick": [
+       0.1,
+       2.3,
+       -6
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "antwort",
+   "von": "S03~somebody-0.12",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 1,
+    "fenster": 0.15,
+    "uhrzeit": 10.5
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "tom": {
+     "pos": [
+      0.1,
+      0,
+      2.3
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tom",
+     "ausdruck": "schock",
+     "von": "S03~back+0.05"
+    },
+    {
+     "wer": "tom",
+     "was": "erschrecken",
+     "von": "S03~back+0.05",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S03~somebody",
+     "dauer": 1.1,
+     "pos": [
+      0,
+      4.2,
+      -19
+     ],
+     "radius": 1.0,
+     "radius_start": 0.3,
+     "anzahl": 5,
+     "flug": 0.6,
+     "farbe": "#c04bff",
+     "dicke": 0.08,
+     "zu": [
+      0.1,
+      1.3,
+      2.2
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.25,
+       4.5
+      ],
+      "blick": [
+       0.1,
+       1.5,
+       1.8
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S03.ende+0.12",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 1,
+    "fenster": 0,
+    "uhrzeit": 10.5
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0.0,
+      0,
+      -9.5
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.1,
+       -2.4
+      ],
+      "blick": [
+       0,
+       2.5,
+       -9.5
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "held",
+   "von": "S04-0.15",
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0.5,
+      15,
+      -55
+     ],
+     "radius": 13
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "THE WHISTLER|Threat level: ???",
+     "von": "S04~call",
+     "bis": "S05-0.22",
+     "text2": "WARNING",
+     "balkenfarbe": "#ff4a7a",
+     "bild_y": 0.14,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.75,
+       0.35,
+       4.9
+      ],
+      "blick": [
+       0,
+       2.75,
+       -0.6
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "griff",
+   "von": "S05-0.15",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 1,
+    "fenster": 0.15,
+    "uhrzeit": 10.5
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "tom": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "pf": {
+     "pos": [
+      0.12,
+      0,
+      0.45
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "zugreifen",
+     "von": "S05-0.1",
+     "dauer": 1.5,
+     "hoehe": -0.8,
+     "ausdruck": "leer"
+    },
+    {
+     "wer": "tom",
+     "was": "zittern",
+     "von": "S05-0.1",
+     "dauer": 0.9
+    },
+    {
+     "wer": "tom",
+     "was": "sofort_weg",
+     "von": "S05~kid+0.3",
+     "dauer": 0.05
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S05~kid+0.27",
+     "dauer": 0.4,
+     "pos": [
+      0,
+      0.8,
+      2.0
+     ],
+     "anzahl": 14,
+     "staerke": 1.0,
+     "farbe": "#2a2040"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.25,
+       5.7
+      ],
+      "blick": [
+       0.06,
+       1.85,
+       1.2
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuhe",
+   "von": "S05~leaves-0.15",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 0,
+    "fenster": 0.1,
+    "uhrzeit": 10.5
+   },
+   "licht": "schreckdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "schuhpaar",
+     "pos": [
+      0,
+      0.03,
+      2.2
+     ],
+     "farbe": "#e0403a",
+     "offen": 1,
+     "groesse": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "von": "S05~leaves-0.15",
+     "dauer": 1.44,
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "radius": 0.55,
+     "hoehe": 9,
+     "helligkeit": 0.3,
+     "farbe": "#cfd6ff",
+     "licht": 1.2,
+     "aufbau": 0.05
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.28,
+       0.62,
+       4.5
+      ],
+      "blick": [
+       0.04,
+       0.16,
+       2.2
+      ],
+      "fov": 38,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ordentlich",
+   "von": "S06-0.15",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 0,
+    "fenster": 0.1,
+    "uhrzeit": 10.5
+   },
+   "licht": "schreckdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "schuhpaar",
+     "pos": [
+      0,
+      0.03,
+      2.2
+     ],
+     "farbe": "#e0403a",
+     "offen": 1,
+     "groesse": 1.2
+    },
+    {
+     "id": "hand",
+     "typ": "langhand",
+     "pos": [
+      1.15,
+      1.9,
+      2.3
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "hand",
+     "von": "S06-0.12",
+     "dauer": 0.62,
+     "nach": [
+      0.66,
+      0.2,
+      2.36
+     ],
+     "ausrichten": false,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "hand",
+     "von": "S06~neat+0.02",
+     "dauer": 0.42,
+     "nach": [
+      0.34,
+      0.2,
+      2.28
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "hand",
+     "von": "S06-0.1",
+     "dauer": 0.5,
+     "weit": 0.35,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sch",
+     "von": "S06~neat+0.05",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "lichtstrahl",
+     "von": "S06-0.15",
+     "dauer": 1.64,
+     "pos": [
+      0.1,
+      0,
+      2.2
+     ],
+     "radius": 0.75,
+     "hoehe": 9,
+     "helligkeit": 0.28,
+     "farbe": "#cfd6ff",
+     "licht": 1.3,
+     "aufbau": 0.05
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       0.62,
+       4.6
+      ],
+      "blick": [
+       0.14,
+       0.42,
+       2.2
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reihe",
+   "von": "S06~side-0.12",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 2,
+    "fenster": 0.3,
+    "uhrzeit": 6
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "frau": {
+     "pos": [
+      1.15,
+      0,
+      0.3
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -11,
+      30,
+      -62
+     ],
+     "radius": 7
+    },
+    {
+     "id": "s0",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.75,
+      0.03,
+      1.7
+     ],
+     "farbe": "#e0403a",
+     "groesse": 1.15
+    },
+    {
+     "id": "s1",
+     "typ": "schuhpaar",
+     "pos": [
+      -1.15,
+      0.03,
+      1.7
+     ],
+     "farbe": "#3f8fe0",
+     "groesse": 1.15
+    },
+    {
+     "id": "s2",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.55,
+      0.03,
+      1.7
+     ],
+     "farbe": "#ffd23f",
+     "groesse": 1.15
+    },
+    {
+     "id": "s3",
+     "typ": "schuhpaar",
+     "pos": [
+      0.04999999999999982,
+      0.03,
+      1.7
+     ],
+     "farbe": "#ff8ac0",
+     "groesse": 1.15
+    },
+    {
+     "id": "s4",
+     "typ": "schuhpaar",
+     "pos": [
+      0.6499999999999999,
+      0.03,
+      1.7
+     ],
+     "farbe": "#54a83f",
+     "groesse": 1.15
+    },
+    {
+     "id": "s5",
+     "typ": "schuhpaar",
+     "pos": [
+      1.25,
+      0.03,
+      1.7
+     ],
+     "farbe": "#b98aff",
+     "groesse": 1.15
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.5,
+       0.8,
+       5.6
+      ],
+      "blick": [
+       -0.95,
+       0.55,
+       1.6
+      ],
+      "pos_ende": [
+       0.1,
+       1.0,
+       6.0
+      ],
+      "blick_ende": [
+       0.2,
+       0.95,
+       1.2
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "tafel",
+   "von": "S07-0.15",
+   "ort": {
+    "name": "gruselstadt",
+    "uhrzeit": 6
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      1.05,
+      0,
+      1.25
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -11,
+      30,
+      -62
+     ],
+     "radius": 7
+    },
+    {
+     "id": "ta",
+     "typ": "regeltafel",
+     "pos": [
+      -0.55,
+      0,
+      0.7
+     ],
+     "sichtbar": 0,
+     "rot": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina_p",
+     "was": "zeigen",
+     "von": "S07~three-0.1",
+     "dauer": 1.1,
+     "ziel": [
+      -0.2,
+      1.9,
+      0.8
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.55,
+       8.2
+      ],
+      "blick": [
+       0.08,
+       1.65,
+       0.8
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel1",
+   "von": "S08-0.12",
+   "ort": {
+    "name": "gruselstadt",
+    "uhrzeit": 6
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      1.05,
+      0,
+      1.25
+     ],
+     "ausdruck": "genervt",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -11,
+      30,
+      -62
+     ],
+     "radius": 7
+    },
+    {
+     "id": "ta",
+     "typ": "regeltafel",
+     "pos": [
+      -0.55,
+      0,
+      0.7
+     ],
+     "sichtbar": 1,
+     "rot": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina_p",
+     "was": "kopfschuetteln",
+     "von": "S08~never",
+     "dauer": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.75,
+       6.9
+      ],
+      "blick": [
+       -0.42,
+       1.72,
+       0.7
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel2",
+   "von": "S09-0.12",
+   "ort": {
+    "name": "gruselstadt",
+    "uhrzeit": 6
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      1.05,
+      0,
+      1.25
+     ],
+     "ausdruck": "besorgt",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -11,
+      30,
+      -62
+     ],
+     "radius": 7
+    },
+    {
+     "id": "ta",
+     "typ": "regeltafel",
+     "pos": [
+      -0.55,
+      0,
+      0.7
+     ],
+     "sichtbar": 2,
+     "rot": 2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.8,
+       6.4
+      ],
+      "blick": [
+       -0.52,
+       1.68,
+       0.7
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "versteck",
+   "von": "S09~hide-0.3",
+   "ort": {
+    "name": "gruselstadt",
+    "uhrzeit": 6
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "k1p": {
+     "pos": [
+      -2.75,
+      0,
+      1.62
+     ],
+     "ausdruck": "panik",
+     "richtung": 14
+    },
+    "k2p": {
+     "pos": [
+      -1.5,
+      0,
+      1.9
+     ],
+     "ausdruck": "ko",
+     "richtung": 95,
+     "haltung": "liegen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -11,
+      30,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1p",
+     "was": "erstarren",
+     "von": "S09~hide-0.28",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PRO HIDER",
+     "von": "S09~hide-0.1",
+     "bis": "S10-0.22",
+     "bild_y": 0.13,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.8,
+       1.15,
+       6.2
+      ],
+      "blick": [
+       -2.2,
+       1.2,
+       1.8
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laut_fern",
+   "von": "S10-0.15",
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      1.35,
+      0,
+      2.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 205
+    },
+    "pf": {
+     "spot": "turm",
+     "ausdruck": "leer",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -14,
+      40,
+      -62
+     ],
+     "radius": 8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina_p",
+     "was": "spaehen",
+     "von": "S10-0.1",
+     "dauer": 2.6
+    },
+    {
+     "wer": "pf",
+     "was": "pfiff",
+     "von": "S10~loud-0.5",
+     "dauer": 1.8,
+     "kraft": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S10~loud",
+     "dauer": 1.6,
+     "an": "pf.gesicht",
+     "radius": 3.6,
+     "anzahl": 7,
+     "dicke": 0.16,
+     "flug": 0.9,
+     "farbe": "#8fffc0",
+     "zu": [
+      2,
+      5,
+      4
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WHISTLE VOLUME",
+     "von": "S10~loud-0.05",
+     "bis": "S11-0.22",
+     "start": 0,
+     "ende": 100,
+     "zaehlzeit": 0.7,
+     "bild_y": 0.13,
+     "breite": 0.88,
+     "balkenfarbe": "#5dff7a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAFE",
+     "von": "S10~far",
+     "bis": "S11-0.22",
+     "bild_y": 0.71,
+     "breite": 0.42,
+     "farbe": "#8fffa0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.3,
+       1.1,
+       5.8
+      ],
+      "blick": [
+       -2.0,
+       6.4,
+       -9
+      ],
+      "fov": 56,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leise_nah",
+   "von": "S11-0.15",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 0,
+    "fenster": 0,
+    "uhrzeit": 11
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      -0.1,
+      0,
+      2.4
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    },
+    "pf": {
+     "pos": [
+      0.35,
+      0,
+      1.35
+     ],
+     "ausdruck": "leer",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "sofort_da",
+     "von": "S11~right-0.02",
+     "dauer": 0.05
+    },
+    {
+     "wer": "pf",
+     "was": "gebeugt",
+     "von": "S11~right+0.02",
+     "dauer": 2.4,
+     "tiefe": 0.75,
+     "nicken": -0.55,
+     "ausdruck": "leer"
+    },
+    {
+     "wer": "nina_p",
+     "ausdruck": "panik",
+     "von": "S11~you+0.1"
+    },
+    {
+     "wer": "nina_p",
+     "was": "zittern",
+     "von": "S11~you+0.1",
+     "dauer": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WHISTLE VOLUME",
+     "von": "S11-0.1",
+     "bis": "S12-0.25",
+     "start": 100,
+     "ende": 3,
+     "zaehlzeit": 1.5,
+     "bild_y": 0.13,
+     "breite": 0.88,
+     "balkenfarbe": "#ff4a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       6.3
+      ],
+      "blick": [
+       0.08,
+       2.05,
+       1.9
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brav",
+   "von": "S12-0.12",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      -1.5,
+      0,
+      -0.35
+     ],
+     "ausdruck": "stolz",
+     "richtung": 5
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nina_p",
+     "was": "anime_siegerpose",
+     "von": "S12~never-0.1",
+     "dauer": 1.5,
+     "hand": "links"
+    },
+    {
+     "wer": "nina_p",
+     "ausdruck": "stolz",
+     "von": "S12~never+0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "0 RULES BROKEN",
+     "von": "S12~never-0.05",
+     "bis": "S13-0.25",
+     "text2": "16 YEARS IN A ROW",
+     "bild_y": 0.14,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.35,
+       1.4,
+       2.62
+      ],
+      "blick": [
+       -1.47,
+       1.35,
+       -0.35
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehne",
+   "von": "S13-0.15",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "susie_v": {
+     "pos": [
+      -1.5,
+      0,
+      -0.4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 4
+    },
+    "susie": {
+     "pos": [
+      -1.5,
+      0,
+      -0.4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 4,
+     "sichtbar": false
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "susie_v",
+     "was": "sofort_weg",
+     "von": "S13~lost",
+     "dauer": 0.05
+    },
+    {
+     "wer": "susie",
+     "was": "sofort_da",
+     "von": "S13~lost",
+     "dauer": 0.05
+    },
+    {
+     "wer": "susie",
+     "ausdruck": "zahngrinsen",
+     "von": "S13~lost+0.06"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "sterne",
+     "von": "S13~lost",
+     "dauer": 0.6,
+     "an": "susie.gesicht",
+     "anzahl": 8,
+     "staerke": 0.5,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "TEETH",
+     "von": "S13~lost+0.05",
+     "bis": "S14-0.25",
+     "start": 0,
+     "ende": -2,
+     "zaehlzeit": 0.4,
+     "bild_y": 0.14,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.4,
+       1.25,
+       2.6
+      ],
+      "blick": [
+       -1.5,
+       1.08,
+       -0.4
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S13~lost-0.05",
+     "kamera": {
+      "pos": [
+       -1.46,
+       1.15,
+       1.6
+      ],
+      "blick": [
+       -1.5,
+       1.12,
+       -0.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sss",
+   "von": "S14-0.15",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "susie": {
+     "pos": [
+      -1.42,
+      0,
+      -0.1
+     ],
+     "ausdruck": "freude",
+     "richtung": 4
+    },
+    "oma": {
+     "pos": [
+      -0.82,
+      0,
+      -1.2
+     ],
+     "ausdruck": "neutral",
+     "richtung": -10
+    },
+    "nina_p": {
+     "pos": [
+      -2.1,
+      0,
+      -1.05
+     ],
+     "ausdruck": "neutral",
+     "richtung": 15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "susie",
+     "was": "offene_haende",
+     "von": "S14~says-0.1",
+     "dauer": 1.0
+    },
+    {
+     "wer": "susie",
+     "ausdruck": "pfeifen",
+     "von": "S14~s"
+    },
+    {
+     "wer": "oma",
+     "ausdruck": "schock",
+     "von": "S14~whistles+0.15"
+    },
+    {
+     "wer": "oma",
+     "was": "erschrecken",
+     "von": "S14~whistles+0.15",
+     "dauer": 0.9
+    },
+    {
+     "wer": "nina_p",
+     "ausdruck": "schock",
+     "von": "S14~whistles+0.15"
+    },
+    {
+     "wer": "nina_p",
+     "was": "erschrecken",
+     "von": "S14~whistles+0.15",
+     "dauer": 0.8
+    },
+    {
+     "wer": "susie",
+     "ausdruck": "unschuldig",
+     "von": "S14.ende+0.25"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "chat",
+     "text": "SUSIE: \"SSSAUSAGE!\"",
+     "von": "S14~says-0.05",
+     "bis": "S14.ende+0.95",
+     "bild_y": 0.13,
+     "breite": 0.84
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S14~s",
+     "dauer": 1.5,
+     "an": "susie.gesicht",
+     "radius": 0.9,
+     "anzahl": 8,
+     "farbe": "#ff8ac0",
+     "dicke": 0.06,
+     "zu": [
+      -1.42,
+      1.35,
+      2.5
+     ]
+    },
+    {
+     "typ": "manga",
+     "von": "S14.ende+0.02",
+     "dauer": 0.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.42,
+       1.4,
+       2.62
+      ],
+      "blick": [
+       -1.44,
+       1.25,
+       -0.5
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S14.ende+0.25",
+     "kamera": {
+      "pos": [
+       -1.38,
+       1.25,
+       2.1
+      ],
+      "blick": [
+       -1.42,
+       1.12,
+       -0.1
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schweigen",
+   "von": "S15-0.15",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "susie_p": {
+     "pos": [
+      -1.45,
+      0,
+      -0.45
+     ],
+     "ausdruck": "neutral",
+     "richtung": 5
+    },
+    "oma": {
+     "pos": [
+      -0.85,
+      0,
+      -1.35
+     ],
+     "ausdruck": "neutral",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t1",
+     "typ": "schild",
+     "pos": [
+      -1.42,
+      0,
+      0.0
+     ],
+     "text": "DAY 1: FINE",
+     "breite": 1.15,
+     "hoehe": 0.4,
+     "bis": "S15~whole"
+    },
+    {
+     "id": "t4",
+     "typ": "schild",
+     "pos": [
+      -1.42,
+      0,
+      0.0
+     ],
+     "text": "DAY 4: HUNGRY",
+     "breite": 1.15,
+     "hoehe": 0.4,
+     "von": "S15~whole",
+     "bis": "S15~say-0.25"
+    },
+    {
+     "id": "t7",
+     "typ": "schild",
+     "pos": [
+      -1.42,
+      0,
+      0.0
+     ],
+     "text": "DAY 7: HELP",
+     "breite": 1.15,
+     "hoehe": 0.4,
+     "von": "S15~say-0.25"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "susie_p",
+     "ausdruck": "genervt",
+     "von": "S15~whole"
+    },
+    {
+     "wer": "susie_p",
+     "ausdruck": "weinen",
+     "von": "S15~say-0.25"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.35,
+       1.25,
+       2.62
+      ],
+      "blick": [
+       -1.4,
+       1.05,
+       -0.4
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus_nacht",
+   "von": "S16-0.15",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 2,
+    "fenster": 0.35,
+    "uhrzeit": 11.5
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      15,
+      29,
+      -52
+     ],
+     "radius": 8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.1,
+       4.4
+      ],
+      "blick": [
+       2.6,
+       4.6,
+       -6
+      ],
+      "fov": 56,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "umarmung",
+   "von": "S17-0.12",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "susie": {
+     "pos": [
+      -0.5,
+      0,
+      -0.85
+     ],
+     "ausdruck": "freude",
+     "richtung": 70
+    },
+    "nina_p": {
+     "pos": [
+      0.16,
+      0,
+      -0.85
+     ],
+     "ausdruck": "guetig",
+     "richtung": -75
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "susie",
+     "was": "umarmen",
+     "von": "S17-0.12",
+     "dauer": 1.75,
+     "ziel": "nina_p"
+    },
+    {
+     "wer": "nina_p",
+     "was": "umarmen",
+     "von": "S17-0.12",
+     "dauer": 1.75,
+     "ziel": "susie"
+    },
+    {
+     "wer": "susie",
+     "ausdruck": "pfeifen",
+     "von": "S17~sis"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S17~sis+0.1",
+     "dauer": 0.54,
+     "an": "susie.gesicht",
+     "radius": 1.0,
+     "anzahl": 5,
+     "farbe": "#ff8ac0",
+     "dicke": 0.06,
+     "zu": [
+      -0.3,
+      1.5,
+      2.2
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.35,
+       2.3
+      ],
+      "blick": [
+       -0.18,
+       1.0,
+       -0.85
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oh_nein",
+   "von": "S17.ende+0.35",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "susie": {
+     "pos": [
+      -0.45,
+      0,
+      -0.75
+     ],
+     "ausdruck": "schock",
+     "richtung": 12
+    },
+    "nina_p": {
+     "pos": [
+      0.2,
+      0,
+      -0.85
+     ],
+     "ausdruck": "schock",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "susie",
+     "was": "zittern",
+     "von": "S17.ende+0.4",
+     "dauer": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.3,
+       1.75
+      ],
+      "blick": [
+       -0.13,
+       1.2,
+       -0.8
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "turm",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "gruseldaecher",
+    "uhrzeit": 11.95
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      -8.2,
+      13.75,
+      -20.4
+     ],
+     "ausdruck": "leer",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -17.5,
+      42,
+      -60
+     ],
+     "radius": 10
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "pfiff",
+     "von": "S18~whistled-0.55",
+     "dauer": 2.2,
+     "kraft": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S18~whistled-0.05",
+     "dauer": 1.7,
+     "an": "pf.gesicht",
+     "radius": 5,
+     "anzahl": 8,
+     "dicke": 0.2,
+     "flug": 0.9,
+     "farbe": "#c04bff",
+     "zu": [
+      6,
+      8,
+      8
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -4.4,
+       6.4,
+       -6.6
+      ],
+      "blick": [
+       -8.3,
+       15.6,
+       -20.4
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laut",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "susie": {
+     "pos": [
+      -0.45,
+      0,
+      -0.75
+     ],
+     "ausdruck": "angst",
+     "richtung": 10
+    },
+    "nina_p": {
+     "pos": [
+      0.2,
+      0,
+      -0.85
+     ],
+     "ausdruck": "angst",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "susie",
+     "was": "zittern",
+     "von": "S19",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WHISTLE VOLUME",
+     "von": "S19-0.02",
+     "bis": "S20-0.22",
+     "start": 0,
+     "ende": 100,
+     "zaehlzeit": 0.4,
+     "bild_y": 0.13,
+     "breite": 0.88,
+     "balkenfarbe": "#5dff7a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.35,
+       2.3
+      ],
+      "blick": [
+       -0.13,
+       1.22,
+       -0.8
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laut_gut",
+   "von": "S20-0.15",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "susie": {
+     "pos": [
+      -0.45,
+      0,
+      -0.75
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 15
+    },
+    "nina_p": {
+     "pos": [
+      0.2,
+      0,
+      -0.85
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": -5
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nina_p",
+     "was": "nicken",
+     "von": "S20~good",
+     "dauer": 1.2
+    },
+    {
+     "wer": "susie",
+     "was": "anschauen",
+     "von": "S20~loud",
+     "dauer": 1.6,
+     "ziel": "nina_p"
+    },
+    {
+     "wer": "nina_p",
+     "ausdruck": "peinlich",
+     "von": "S20~far"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THIS IS FINE",
+     "von": "S20~means",
+     "bis": "S21-0.22",
+     "bild_y": 0.13,
+     "breite": 0.74
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.3,
+       1.8
+      ],
+      "blick": [
+       -0.13,
+       1.25,
+       -0.8
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "naeher1",
+   "von": "S21-0.12",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 5,
+    "fenster": 0.4,
+    "uhrzeit": 11.95
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      -15
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WHISTLE VOLUME",
+     "von": "S21-0.1",
+     "bis": "S22-0.18",
+     "start": 100,
+     "ende": 60,
+     "zaehlzeit": 0.6,
+     "bild_y": 0.13,
+     "breite": 0.88,
+     "balkenfarbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.25,
+       6.4
+      ],
+      "blick": [
+       0.05,
+       2.3,
+       -14
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "naeher2",
+   "von": "S22-0.14",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 2,
+    "fenster": 0.2,
+    "uhrzeit": 11.97
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      -6.5
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WHISTLE VOLUME",
+     "von": "S22-0.12",
+     "bis": "S23-0.18",
+     "start": 60,
+     "ende": 20,
+     "zaehlzeit": 0.5,
+     "bild_y": 0.13,
+     "breite": 0.88,
+     "balkenfarbe": "#ff9a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.25,
+       6.4
+      ],
+      "blick": [
+       0.05,
+       2.3,
+       -6.5
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "naeher3",
+   "von": "S23-0.14",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 0,
+    "fenster": 0,
+    "uhrzeit": 12
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0.05,
+      0,
+      1.3
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WHISTLE VOLUME",
+     "von": "S23-0.12",
+     "bis": "S23~hear-0.12",
+     "start": 20,
+     "ende": 0,
+     "zaehlzeit": 0.4,
+     "bild_y": 0.13,
+     "breite": 0.88,
+     "balkenfarbe": "#ff4a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.25,
+       6.4
+      ],
+      "blick": [
+       0.05,
+       2.35,
+       1.3
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinter_uns",
+   "von": "S23~hear-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "susie": {
+     "pos": [
+      -0.52,
+      0,
+      -0.3
+     ],
+     "ausdruck": "angst",
+     "richtung": 10
+    },
+    "nina_p": {
+     "pos": [
+      0.16,
+      0,
+      -0.4
+     ],
+     "ausdruck": "angst",
+     "richtung": -10
+    },
+    "pf_klein": {
+     "pos": [
+      -0.17,
+      -2.7,
+      -1.4
+     ],
+     "ausdruck": "leer",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf_klein",
+     "was": "sofort_da",
+     "von": "S23.ende+0.5",
+     "dauer": 0.05
+    },
+    {
+     "wer": "pf_klein",
+     "was": "schweben_zu",
+     "von": "S23.ende+0.56",
+     "dauer": 1.35,
+     "ziel": [
+      -0.17,
+      0,
+      -1.4
+     ],
+     "hoehe": 0,
+     "tempo": 2,
+     "drehen": 0,
+     "taumeln": 0,
+     "wippen": 0
+    },
+    {
+     "wer": "susie",
+     "was": "zittern",
+     "von": "S23~hear",
+     "dauer": 2.6
+    },
+    {
+     "wer": "nina_p",
+     "was": "zittern",
+     "von": "S23~hear",
+     "dauer": 2.6
+    },
+    {
+     "wer": "susie",
+     "ausdruck": "schaut_rechts",
+     "von": "S23.ende+0.6"
+    },
+    {
+     "wer": "nina_p",
+     "ausdruck": "schaut_links",
+     "von": "S23.ende+0.9"
+    },
+    {
+     "wer": "nina_p",
+     "ausdruck": "panik",
+     "von": "S23.ende+1.5"
+    },
+    {
+     "wer": "susie",
+     "ausdruck": "panik",
+     "von": "S23.ende+1.5"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.17,
+       1.3,
+       2.33
+      ],
+      "blick": [
+       -0.17,
+       1.42,
+       -0.5
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gesicht",
+   "von": "S23.ende+1.98",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "pf_klein": {
+     "pos": [
+      -0.15,
+      0,
+      -1.0
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf_klein",
+     "was": "gebeugt",
+     "von": "S23.ende+1.98",
+     "dauer": 0.6,
+     "tiefe": 0.3,
+     "nicken": -0.2,
+     "ausdruck": "leer"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.15,
+       1.55,
+       1.0
+      ],
+      "blick": [
+       -0.15,
+       1.9,
+       -1.0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S24-0.12",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      0.12,
+      0,
+      -0.8
+     ],
+     "ausdruck": "baff",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.45,
+      0.03,
+      -0.55
+     ],
+     "farbe": "#ff8ac0",
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina_p",
+     "was": "im_arm_halten",
+     "von": "S24-0.12",
+     "dauer": 1.3
+    },
+    {
+     "wer": "nina_p",
+     "was": "anschauen",
+     "von": "S24~there",
+     "dauer": 1.0,
+     "ziel": "sch"
+    },
+    {
+     "wer": "nina_p",
+     "ausdruck": "traurig_traene",
+     "von": "S24~there"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.13,
+       1.35,
+       2.3
+      ],
+      "blick": [
+       -0.13,
+       0.98,
+       -0.75
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ihre_schuhe",
+   "von": "S24~only-0.12",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      0.22,
+      0,
+      -0.9
+     ],
+     "ausdruck": "weinen",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sch",
+     "typ": "schuhpaar",
+     "pos": [
+      -0.3,
+      0.03,
+      -0.3
+     ],
+     "farbe": "#ff8ac0",
+     "groesse": 1.15
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.12,
+       0.62,
+       1.7
+      ],
+      "blick": [
+       -0.2,
+       0.3,
+       -0.4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pflaster_ab",
+   "von": "S25-0.15",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    },
+    "nina": {
+     "pos": [
+      0,
+      0,
+      -0.7
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nina_p",
+     "ausdruck": "wuetend",
+     "von": "S25~did"
+    },
+    {
+     "wer": "nina_p",
+     "was": "fluestern",
+     "von": "S25~nobody",
+     "dauer": 0.85,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "nina_p",
+     "was": "sofort_weg",
+     "von": "S25~ever+0.1",
+     "dauer": 0.05
+    },
+    {
+     "wer": "nina",
+     "was": "sofort_da",
+     "von": "S25~ever+0.1",
+     "dauer": 0.05
+    },
+    {
+     "wer": "nina",
+     "ausdruck": "wuetend",
+     "von": "S25~ever+0.16"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       2.25
+      ],
+      "blick": [
+       0,
+       1.36,
+       -0.7
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S25~ever-0.1",
+     "kamera": {
+      "pos": [
+       0.05,
+       1.46,
+       1.3
+      ],
+      "blick": [
+       0,
+       1.42,
+       -0.7
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raus",
+   "von": "S26-0.12",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 0,
+    "fenster": 0.08,
+    "uhrzeit": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      2.0,
+      0.2,
+      -0.5
+     ],
+     "ausdruck": "wuetend",
+     "richtung": -50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "rennen_zu",
+     "von": "S26-0.1",
+     "ziel": [
+      0.1,
+      0,
+      2.0
+     ],
+     "tempo": 5,
+     "ende_richtung": 0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.9,
+       0.8,
+       5.4
+      ],
+      "blick": [
+       0.7,
+       1.3,
+       0.4
+      ],
+      "fov": 50,
+      "bewegung": "fahrt_links"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pfiff_nina",
+   "von": "S26~whistled-0.32",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 0,
+    "fenster": 0.08,
+    "uhrzeit": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      0.1,
+      0,
+      1.9
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "pfiff",
+     "von": "S26~whistled-0.32",
+     "dauer": 1.5,
+     "kraft": 1.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S26~whistled+0.1",
+     "dauer": 0.3,
+     "an": "nina.gesicht",
+     "radius": 2.2,
+     "anzahl": 8,
+     "dicke": 0.09,
+     "zu": [
+      0.1,
+      1.8,
+      8
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.1,
+       4.7
+      ],
+      "blick": [
+       0.1,
+       1.5,
+       1.9
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lichter_an",
+   "von": "S26~whistled+0.42",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 6,
+    "fenster": 1,
+    "uhrzeit": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      0.1,
+      0,
+      1.9
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S26~whistled+0.42",
+     "dauer": 0.57,
+     "an": "nina.gesicht",
+     "radius": 5,
+     "anzahl": 8,
+     "dicke": 0.14,
+     "flug": 0.8,
+     "zu": [
+      0,
+      3.5,
+      -20
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.5,
+       9.0
+      ],
+      "blick": [
+       0.1,
+       3.0,
+       -6
+      ],
+      "fov": 54,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprung",
+   "von": "S26.ende+0.55",
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      -4.4,
+      0,
+      -2.0
+     ],
+     "ausdruck": "leer",
+     "richtung": 70
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      14,
+      -55
+     ],
+     "radius": 13
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "springen",
+     "von": "S26.ende+0.55",
+     "dauer": 1.05,
+     "hoehe": 3.6,
+     "ziel": [
+      4.4,
+      0,
+      -2.0
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.6,
+       8.2
+      ],
+      "blick": [
+       0,
+       4.9,
+       -4
+      ],
+      "fov": 54,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "landung",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 6,
+    "fenster": 0.7,
+    "uhrzeit": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      0.62,
+      0,
+      3.2
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 180
+    },
+    "pf": {
+     "pos": [
+      -0.1,
+      9,
+      -1.4
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "landen",
+     "von": "S27-0.05",
+     "dauer": 0.45,
+     "ziel": [
+      -0.1,
+      0,
+      -1.4
+     ],
+     "hoehe": 0,
+     "art": "plumps"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_risse",
+     "von": "S27~came+0.2",
+     "dauer": 0.78,
+     "pos": [
+      -0.1,
+      0.02,
+      -1.4
+     ],
+     "farbe": "#c04bff",
+     "radius": 2.6
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S27~came+0.2",
+     "dauer": 0.78,
+     "pos": [
+      -0.1,
+      0,
+      -1.4
+     ],
+     "farbe": "#d9c8ff",
+     "staub": "#6a5a8a",
+     "radius": 6,
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       0.75,
+       7.4
+      ],
+      "blick": [
+       0.05,
+       1.95,
+       -1.4
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riese",
+   "von": "S27.ende+0.45",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 6,
+    "fenster": 0.7,
+    "uhrzeit": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      0.5,
+      0,
+      2.5
+     ],
+     "ausdruck": "angst",
+     "richtung": -10
+    },
+    "pf": {
+     "pos": [
+      -0.5,
+      0,
+      0.8
+     ],
+     "ausdruck": "leer",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "zittern",
+     "von": "S27.ende+0.45",
+     "dauer": 1.1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.4,
+       6.2
+      ],
+      "blick": [
+       0.0,
+       1.95,
+       1.2
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tief_luft",
+   "von": "S28-0.14",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 6,
+    "fenster": 0.7,
+    "uhrzeit": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "pfiff",
+     "von": "S28-0.14",
+     "dauer": 1.4,
+     "kraft": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S28+0.3",
+     "dauer": 0.1,
+     "an": "nina.gesicht",
+     "radius": 1.6,
+     "anzahl": 7,
+     "dicke": 0.08,
+     "zu": [
+      0,
+      1.8,
+      8
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.05,
+       4.5
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zug",
+   "von": "S28~hit-0.1",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 6,
+    "fenster": 0.7,
+    "uhrzeit": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      1.0,
+      0,
+      3.7
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 190
+    },
+    "pf": {
+     "pos": [
+      -0.1,
+      0,
+      0.0
+     ],
+     "ausdruck": "leer",
+     "richtung": 5
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "weggeschleudert",
+     "von": "S28~hit+0.08",
+     "dauer": 1.15,
+     "ziel": [
+      -0.4,
+      0,
+      -13
+     ],
+     "bogen": 1.7,
+     "drehungen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S28~hit",
+     "dauer": 0.24,
+     "wechsel": 6
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S28~hit-0.1",
+     "dauer": 0.7,
+     "an": "nina.gesicht",
+     "radius": 2.2,
+     "anzahl": 7,
+     "dicke": 0.1,
+     "flug": 0.4,
+     "zu": [
+      -0.4,
+      2,
+      -10
+     ]
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S28~hit+0.25",
+     "dauer": 0.4,
+     "pos": [
+      -0.1,
+      2.0,
+      0.3
+     ],
+     "farbe": "#6ff2ff",
+     "staerke": 1.0
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S28~hit+0.25",
+     "dauer": 1.0,
+     "pos": [
+      -0.1,
+      0,
+      0.0
+     ],
+     "farbe": "#c8f6ff",
+     "staub": "#6a5a8a",
+     "radius": 5,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.5,
+       0.95,
+       7.2
+      ],
+      "blick": [
+       0.2,
+       1.95,
+       -1.5
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echo",
+   "von": "S28.ende+0.42",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 6,
+    "fenster": 0.7,
+    "uhrzeit": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "offene_haende",
+     "von": "S28.ende+0.5",
+     "dauer": 1.6
+    },
+    {
+     "wer": "nina",
+     "ausdruck": "grinsen",
+     "von": "S28.ende+1.45"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ECHO|Her whistle = a shock wave",
+     "von": "S28.ende+0.5",
+     "bis": "S29-0.24",
+     "text2": "ABILITY UNLOCKED",
+     "balkenfarbe": "#6ff2ff",
+     "bild_y": 0.14,
+     "breite": 0.92
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.25,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.62,
+       2.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hieb1",
+   "von": "S29-0.12",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 4,
+    "fenster": 0.7,
+    "uhrzeit": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      12,
+      33,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "zurueckrutschen",
+     "von": "S29+0.1",
+     "dauer": 0.8,
+     "ziel": [
+      0,
+      0,
+      -6.5
+     ],
+     "arme": "block"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S29-0.1",
+     "dauer": 0.7,
+     "pos": [
+      0.6,
+      1.4,
+      5.0
+     ],
+     "radius": 2.2,
+     "anzahl": 6,
+     "dicke": 0.12,
+     "flug": 0.35,
+     "zu": [
+      0,
+      2,
+      -7
+     ]
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S29+0.12",
+     "dauer": 0.69,
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "farbe": "#c8f6ff",
+     "staub": "#6a5a8a",
+     "radius": 5,
+     "staerke": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.3,
+       0.7,
+       3.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       -2.5
+      ],
+      "fov": 56,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hieb2",
+   "von": 80.92,
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      -1.7,
+      0,
+      2.6
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 165
+    },
+    "pf": {
+     "pos": [
+      -0.5,
+      2.6,
+      -2.0
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      2,
+      17,
+      -60
+     ],
+     "radius": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "weggeschleudert",
+     "von": 81.1,
+     "dauer": 0.72,
+     "ziel": [
+      1.6,
+      1.62,
+      -7.6
+     ],
+     "bogen": 2.6,
+     "drehungen": 1,
+     "art": "steht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": 80.94,
+     "dauer": 0.7,
+     "an": "nina.gesicht",
+     "radius": 2.2,
+     "anzahl": 6,
+     "dicke": 0.12,
+     "flug": 0.3,
+     "zu": [
+      -0.4,
+      4.4,
+      -3
+     ]
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": 81.1,
+     "dauer": 0.35,
+     "pos": [
+      -0.4,
+      4.2,
+      -1.8
+     ],
+     "farbe": "#6ff2ff",
+     "staerke": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.6,
+       0.6,
+       6.2
+      ],
+      "blick": [
+       0.1,
+       3.4,
+       -3
+      ],
+      "fov": 56,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hieb3",
+   "von": 81.86,
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      14,
+      -55
+     ],
+     "radius": 12
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "springen",
+     "von": 81.86,
+     "dauer": 0.95,
+     "hoehe": 2.4,
+     "ziel": [
+      0,
+      0,
+      1.9
+     ],
+     "ausdruck": "pfeifen_stark"
+    },
+    {
+     "wer": "nina",
+     "ausdruck": "pfeifen_stark",
+     "von": 81.92
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": 82,
+     "dauer": 0.6,
+     "an": "nina.gesicht",
+     "radius": 1.5,
+     "anzahl": 6,
+     "dicke": 0.07,
+     "flug": 0.5,
+     "deckkraft": 0.6,
+     "zu": [
+      0,
+      2.6,
+      9
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.5,
+       6.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0.5
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sturm",
+   "von": 82.62,
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      -3.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 100
+    },
+    "pf": {
+     "pos": [
+      2.2,
+      0,
+      -0.6
+     ],
+     "ausdruck": "leer",
+     "richtung": -60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -6,
+      17,
+      -60
+     ],
+     "radius": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "blitzschritt",
+     "von": 82.7,
+     "dauer": 0.5,
+     "ziel": [
+      0.9,
+      0,
+      0.4
+     ],
+     "bogen": 0.7
+    },
+    {
+     "wer": "pf",
+     "was": "sofort_weg",
+     "von": 83.2,
+     "dauer": 0.05
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 82.62,
+     "dauer": 0.7,
+     "farbe": "#ffffff",
+     "anzahl": 80,
+     "innen": 0.55,
+     "deckkraft": 0.55
+    },
+    {
+     "typ": "puff",
+     "von": 83.18,
+     "dauer": 0.22,
+     "pos": [
+      2.2,
+      1.7,
+      -0.6
+     ],
+     "farbe": "#2a2040",
+     "anzahl": 26,
+     "staerke": 1.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.7,
+       6.4
+      ],
+      "blick": [
+       0.2,
+       1.8,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "fahrt_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinter_ihr",
+   "von": 83.42,
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "nina": {
+     "pos": [
+      0.15,
+      0,
+      2.3
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    },
+    "pf": {
+     "pos": [
+      -0.05,
+      0,
+      0.85
+     ],
+     "ausdruck": "leer",
+     "richtung": 0,
+     "sichtbar": false
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -9,
+      24,
+      -60
+     ],
+     "radius": 9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "anschauen",
+     "von": 83.45,
+     "dauer": 0.5,
+     "ziel": [
+      -3,
+      1.4,
+      3
+     ]
+    },
+    {
+     "wer": "pf",
+     "was": "sofort_da",
+     "von": 83.8,
+     "dauer": 0.05
+    },
+    {
+     "wer": "pf",
+     "was": "zugreifen",
+     "von": 83.9,
+     "dauer": 1.2,
+     "hoehe": -0.7,
+     "ausdruck": "leer"
+    },
+    {
+     "wer": "nina",
+     "ausdruck": "schock",
+     "von": 84.05
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       5.9
+      ],
+      "blick": [
+       0.0,
+       1.95,
+       1.3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "finger",
+   "von": 84.5,
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -9,
+      24,
+      -60
+     ],
+     "radius": 9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "mantel_zuhalten",
+     "von": 84.52,
+     "dauer": 1.2,
+     "zittern": 1,
+     "beugen": 0.5,
+     "ausdruck": "leer"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.3,
+       4.3
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drehung",
+   "von": 85.05,
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      -0.95,
+      0,
+      1.7
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    },
+    "pf": {
+     "pos": [
+      0.6,
+      0,
+      -0.7
+     ],
+     "ausdruck": "leer",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      3,
+      17,
+      -60
+     ],
+     "radius": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "anime_drehschlag",
+     "von": 85.05,
+     "dauer": 0.6
+    },
+    {
+     "wer": "nina",
+     "ausdruck": "pfeifen_stark",
+     "von": 85.1
+    },
+    {
+     "wer": "pf",
+     "was": "weggeschleudert",
+     "von": 85.5,
+     "dauer": 0.8,
+     "ziel": [
+      3.2,
+      0,
+      -1.5
+     ],
+     "bogen": 0.9,
+     "drehungen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": 85.12,
+     "dauer": 0.6,
+     "an": "nina.gesicht",
+     "radius": 2.2,
+     "anzahl": 7,
+     "dicke": 0.12,
+     "flug": 0.25,
+     "zu": [
+      2.2,
+      2.4,
+      -6
+     ]
+    },
+    {
+     "typ": "manga",
+     "von": 85.26,
+     "dauer": 0.22,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": 85.5,
+     "dauer": 0.32,
+     "pos": [
+      0.6,
+      2.1,
+      -0.4
+     ],
+     "farbe": "#6ff2ff",
+     "staerke": 0.8
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 85.5,
+     "dauer": 0.32,
+     "pos": [
+      0.5,
+      0,
+      -0.7
+     ],
+     "farbe": "#c8f6ff",
+     "staub": "#6a5a8a",
+     "radius": 5,
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       0.8,
+       6.6
+      ],
+      "blick": [
+       -0.1,
+       1.95,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kamin",
+   "von": 85.84,
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      1.2,
+      1.2,
+      -0.8
+     ],
+     "ausdruck": "leer",
+     "richtung": -30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -3,
+      17,
+      -60
+     ],
+     "radius": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "weggeschleudert",
+     "von": 85.84,
+     "dauer": 0.42,
+     "ziel": [
+      3.0,
+      0,
+      -1.3
+     ],
+     "bogen": 0.4,
+     "drehungen": 1,
+     "art": "steht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wuerfel_zerfall",
+     "von": 86.16,
+     "dauer": 0.51,
+     "pos": [
+      3.5,
+      1.2,
+      -1.8
+     ],
+     "anzahl": 320,
+     "farben": [
+      "#8a5a62",
+      "#6f4650",
+      "#a56c70"
+     ],
+     "staerke": 3.2,
+     "schwerkraft": 9,
+     "blitz": false,
+     "groesse": 1.6
+    },
+    {
+     "typ": "staubwolke",
+     "von": 86.18,
+     "dauer": 0.49,
+     "pos": [
+      3.2,
+      0.3,
+      -1.2
+     ],
+     "farbe": "#6a5a8a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 86.16,
+     "dauer": 0.51,
+     "pos": [
+      3.2,
+      0,
+      -1.4
+     ],
+     "farbe": "#ffffff",
+     "staub": "#6a5a8a",
+     "radius": 5,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.0,
+       5.6
+      ],
+      "blick": [
+       2.2,
+       1.7,
+       -1.4
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kniet",
+   "von": "S30-0.12",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      -0.95,
+      0,
+      2.7
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 165
+    },
+    "pf": {
+     "pos": [
+      0.4,
+      0,
+      -0.4
+     ],
+     "ausdruck": "leer",
+     "richtung": -8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -1.5,
+      17,
+      -60
+     ],
+     "radius": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "mantel_zuhalten",
+     "von": "S30-0.12",
+     "dauer": 2.4,
+     "zittern": 0.6,
+     "beugen": 0.8,
+     "ausdruck": "leer"
+    },
+    {
+     "wer": "nina",
+     "was": "anime_keuchen",
+     "von": "S30-0.1",
+     "dauer": 2.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIS ATTACKS: 0",
+     "von": "S30~never",
+     "bis": "S31-0.24",
+     "bild_y": 0.13,
+     "breite": 0.78
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.2,
+       6.7
+      ],
+      "blick": [
+       0.05,
+       1.75,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mantel",
+   "von": "S31-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -1.5,
+      17,
+      -60
+     ],
+     "radius": 11
+    },
+    {
+     "id": "beule",
+     "typ": "mantelbeule",
+     "pos": [
+      0.24,
+      1.0,
+      0.12
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "mantel_zuhalten",
+     "von": "S31-0.14",
+     "dauer": 2.6,
+     "zittern": 1,
+     "beugen": 0.3,
+     "ausdruck": "leer"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.15,
+       3.7
+      ],
+      "blick": [
+       0.02,
+       1.65,
+       -0.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S31~coat-0.05",
+     "kamera": {
+      "pos": [
+       0.42,
+       1.1,
+       2.1
+      ],
+      "blick": [
+       0.16,
+       1.05,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reisst",
+   "von": "S32-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -1.5,
+      17,
+      -60
+     ],
+     "radius": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf",
+     "was": "mantel_zuhalten",
+     "von": "S32-0.14",
+     "dauer": 0.9,
+     "zittern": 1,
+     "beugen": 0.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       4.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       -0.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "offen",
+   "von": "S32~ripped",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "mantellicht",
+   "figuren": {
+    "pf_offen": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -1.5,
+      17,
+      -60
+     ],
+     "radius": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf_offen",
+     "was": "arme_ausbreiten",
+     "von": "S32~ripped",
+     "dauer": 2.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtblitz",
+     "von": "S32~ripped",
+     "dauer": 0.4,
+     "pos": [
+      0,
+      1.5,
+      0.1
+     ],
+     "farbe": "#ffd890",
+     "staerke": 0.7
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S32~ripped",
+     "dauer": 2.23,
+     "pos": [
+      0,
+      1.5,
+      0.2
+     ],
+     "anzahl": 160,
+     "radius": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       0.9,
+       6.3
+      ],
+      "blick": [
+       0.0,
+       1.75,
+       -0.2
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kinder",
+   "von": "S33-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "mantellicht",
+   "figuren": {
+    "pf_offen": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf_offen",
+     "was": "arme_ausbreiten",
+     "von": "S33-0.14",
+     "dauer": 2.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S33-0.14",
+     "dauer": 2.42,
+     "pos": [
+      0,
+      1.4,
+      0.3
+     ],
+     "anzahl": 90,
+     "radius": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.75,
+       0.85,
+       1.9
+      ],
+      "blick": [
+       -0.45,
+       0.9,
+       -0.2
+      ],
+      "pos_ende": [
+       0.65,
+       1.75,
+       2.0
+      ],
+      "blick_ende": [
+       0.4,
+       1.65,
+       -0.2
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "socken",
+   "von": "S34-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "mantellicht",
+   "figuren": {
+    "pf_offen": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pf_offen",
+     "was": "arme_ausbreiten",
+     "von": "S34-0.14",
+     "dauer": 2.6,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S34-0.14",
+     "dauer": 2.4,
+     "pos": [
+      0,
+      1.4,
+      0.3
+     ],
+     "anzahl": 60,
+     "radius": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.1,
+       2.5
+      ],
+      "blick": [
+       0.55,
+       1.02,
+       -0.2
+      ],
+      "fov": 38,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "versteckt",
+   "von": "S35-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "mantellicht",
+   "figuren": {
+    "pf_offen": {
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -1.5,
+      17,
+      -60
+     ],
+     "radius": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf_offen",
+     "was": "arme_ausbreiten",
+     "von": "S35-0.14",
+     "dauer": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       1.9,
+       2.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       -0.4
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "huellt_ein",
+   "von": "S35~he+1.15",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      0.3,
+      0,
+      -0.4
+     ],
+     "ausdruck": "angst",
+     "richtung": -8
+    },
+    "nina": {
+     "pos": [
+      -0.85,
+      0,
+      1.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -1.5,
+      17,
+      -60
+     ],
+     "radius": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf_gut",
+     "was": "mantel_zuhalten",
+     "von": "S35~he+1.15",
+     "dauer": 1.2,
+     "zittern": 0.3,
+     "beugen": 0.6,
+     "ausdruck": "angst"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       1.1,
+       5.6
+      ],
+      "blick": [
+       -0.1,
+       1.75,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wovor",
+   "von": "S36-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -12
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "offene_haende",
+     "von": "S36~hiding",
+     "dauer": 1.3
+    },
+    {
+     "wer": "nina",
+     "ausdruck": "besorgt",
+     "von": "S36~from"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       1.4,
+       3.7
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.6
+      ],
+      "fov": 38,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zeigt",
+   "von": "S37-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      -0.8,
+      0,
+      0.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 160
+    },
+    "nina": {
+     "pos": [
+      0.55,
+      0,
+      1.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 185
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      7.5,
+      19,
+      -60
+     ],
+     "radius": 10
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf_gut",
+     "was": "zeigen",
+     "von": "S37-0.1",
+     "dauer": 1.9,
+     "ziel": [
+      1.9,
+      6.2,
+      -3.0
+     ],
+     "hand": "rechts",
+     "ausdruck": "angst"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.6,
+       6.8
+      ],
+      "blick": [
+       0.25,
+       3.3,
+       -4
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blinzelt",
+   "von": "S38-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      17,
+      -60
+     ],
+     "radius": 11
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S38~blinked",
+     "dauer": 0.28,
+     "weit": 0.36,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S38~blinked+0.42",
+     "dauer": 0.34,
+     "weit": 0.36,
+     "federn": false,
+     "zu": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       5
+      ],
+      "blick": [
+       0,
+       15.6,
+       -60
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nope",
+   "von": "S38.ende+0.72",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      -0.5,
+      0,
+      1.5
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 5
+    },
+    "pf_gut": {
+     "pos": [
+      0.5,
+      0,
+      0.2
+     ],
+     "ausdruck": "angst",
+     "richtung": -5
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "erstarren",
+     "von": "S38.ende+0.72",
+     "dauer": 1.1,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S38.ende+0.95",
+     "bis": "S39-0.24",
+     "bild_y": 0.115,
+     "breite": 0.56
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       1.3,
+       5.5
+      ],
+      "blick": [
+       0,
+       2.1,
+       0.8
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalender",
+   "von": "S39-0.14",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      -0.98,
+      0,
+      0.75
+     ],
+     "ausdruck": "neutral",
+     "richtung": 200
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kal",
+     "typ": "vollmondkalender",
+     "pos": [
+      -1.55,
+      1.6,
+      -0.9
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.35,
+       1.5,
+       2.62
+      ],
+      "blick": [
+       -1.45,
+       1.55,
+       -0.9
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "immer_voll",
+   "von": "S39~is-0.1",
+   "ort": {
+    "name": "gruselstadt",
+    "uhrzeit": 5
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "k1p": {
+     "pos": [
+      -0.75,
+      0,
+      0.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 20
+    },
+    "k3p": {
+     "pos": [
+      0.75,
+      0,
+      0.3
+     ],
+     "ausdruck": "freude",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -11,
+      30,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GO BACK. CHECK.",
+     "von": "S39~always",
+     "bis": "S40-0.24",
+     "bild_y": 0.71,
+     "breite": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.0,
+       6.4
+      ],
+      "blick": [
+       -1.1,
+       6.4,
+       -10
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie_gefragt",
+   "von": "S40-0.14",
+   "ort": {
+    "name": "gruselstadt",
+    "uhrzeit": 5
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "nina_p": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -11,
+      30,
+      -62
+     ],
+     "radius": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nina_p",
+     "was": "schulterzucken",
+     "von": "S40~never",
+     "dauer": 1.0
+    },
+    {
+     "wer": "nina_p",
+     "ausdruck": "peinlich",
+     "von": "S40~asked"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       1.3,
+       5.4
+      ],
+      "blick": [
+       -0.15,
+       1.75,
+       2.0
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kein_mond",
+   "von": "S41-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      -0.7,
+      0,
+      -1.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 180
+    },
+    "nina": {
+     "pos": [
+      0.8,
+      0,
+      -1.3
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      17,
+      -60
+     ],
+     "radius": 12
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       7.5
+      ],
+      "blick": [
+       0,
+       5.6,
+       -8
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S41~it+1.12",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      19,
+      -60
+     ],
+     "radius": 12,
+     "wut": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S41~it+1.15",
+     "dauer": 0.75,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       5
+      ],
+      "blick": [
+       0,
+       18.0,
+       -60
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S41.ende+0.35",
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       5
+      ],
+      "blick": [
+       0,
+       18.9,
+       -60
+      ],
+      "fov": 24,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sucht",
+   "von": "S42-0.14",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 3,
+    "fenster": 0.3,
+    "uhrzeit": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "k2p": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      8.5,
+      27,
+      -60
+     ],
+     "radius": 8,
+     "zustand": "auge",
+     "suchen": 1,
+     "wut": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k2p",
+     "was": "zittern",
+     "von": "S42",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "von": "S42-0.1",
+     "dauer": 0.7,
+     "pos": [
+      1.1,
+      0,
+      -2
+     ],
+     "radius": 0.8,
+     "farbe": "#d070ff",
+     "helligkeit": 0.7,
+     "aufbau": 0.05,
+     "ausblenden": 0.15
+    },
+    {
+     "typ": "lichtstrahl",
+     "von": "S42+0.55",
+     "dauer": 0.16,
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "radius": 0.6,
+     "farbe": "#d070ff",
+     "helligkeit": 0.6,
+     "aufbau": 0.05,
+     "ausblenden": 0.15
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.9,
+       7.4
+      ],
+      "blick": [
+       0.5,
+       4.4,
+       -8
+      ],
+      "fov": 56,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand_kommt",
+   "von": "S42~whoever",
+   "ort": {
+    "name": "gruseldaecher",
+    "fenster": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      17,
+      -60
+     ],
+     "radius": 11,
+     "zustand": "auge",
+     "suchen": 0.6,
+     "wut": 0.8
+    },
+    {
+     "id": "h1",
+     "typ": "nachthand",
+     "pos": [
+      -2.0,
+      10,
+      -4.5
+     ],
+     "groesse": 2.4,
+     "neigung": -14
+    },
+    {
+     "id": "h2",
+     "typ": "nachthand",
+     "pos": [
+      2.6,
+      12,
+      -6.5
+     ],
+     "groesse": 2.6,
+     "neigung": 16,
+     "spiegeln": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": "S42~whoever",
+     "dauer": 0.9,
+     "nach": [
+      -1.4,
+      4.6,
+      -3.5
+     ],
+     "ausrichten": false,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "h2",
+     "von": "S42~whoever+0.2",
+     "dauer": 0.9,
+     "nach": [
+      2.0,
+      5.6,
+      -5.5
+     ],
+     "ausrichten": false,
+     "verlauf": "raus"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "h1",
+     "von": "S42~whoever+0.8",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "h2",
+     "von": "S42~whoever+1.0",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.8,
+       7.6
+      ],
+      "blick": [
+       0.1,
+       4.6,
+       -5
+      ],
+      "fov": 58,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lockt",
+   "von": "S43-0.14",
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      -8.2,
+      13.75,
+      -20.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -17.5,
+      42,
+      -60
+     ],
+     "radius": 10,
+     "zustand": "auge",
+     "blick_x": 0.7,
+     "blick_y": -0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf_gut",
+     "was": "pfiff",
+     "von": "S43~always-0.4",
+     "dauer": 1.9,
+     "kraft": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S43~always+0.1",
+     "dauer": 1.25,
+     "an": "pf_gut.gesicht",
+     "radius": 5,
+     "anzahl": 8,
+     "dicke": 0.2,
+     "flug": 0.9,
+     "farbe": "#8fffc0",
+     "zu": [
+      8,
+      12,
+      10
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY. SINGLE. NIGHT.",
+     "von": "S43~always",
+     "bis": "S44-0.24",
+     "bild_y": 0.13,
+     "breite": 0.86
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -4.4,
+       6.4,
+       -6.6
+      ],
+      "blick": [
+       -8.3,
+       15.8,
+       -20.4
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sicher",
+   "von": "S44-0.14",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "susie_v": {
+     "spot": "bett_liegen",
+     "ausdruck": "schlafen",
+     "haltung": "liegen"
+    },
+    "nina_p": {
+     "pos": [
+      -1.12,
+      0,
+      -1.25
+     ],
+     "ausdruck": "schlafen",
+     "richtung": -80
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WHISTLE VOLUME",
+     "von": "S44-0.1",
+     "bis": "S44~far-0.1",
+     "start": 0,
+     "ende": 100,
+     "zaehlzeit": 0.4,
+     "bild_y": 0.13,
+     "breite": 0.88,
+     "balkenfarbe": "#5dff7a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOUD = SAFE",
+     "von": "S44~far+0.17",
+     "bis": "S45-0.24",
+     "bild_y": 0.13,
+     "breite": 0.66,
+     "farbe": "#8fffa0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.9,
+       1.75,
+       1.7
+      ],
+      "blick": [
+       -1.85,
+       0.75,
+       -1.0
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allein",
+   "von": "S45-0.14",
+   "ort": {
+    "name": "gruseldaecher"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      18,
+      -60
+     ],
+     "radius": 13,
+     "zustand": "auge",
+     "wut": 0.9,
+     "blick_y": -0.7
+    },
+    {
+     "id": "h1",
+     "typ": "nachthand",
+     "pos": [
+      -3.4,
+      6.0,
+      -6.5
+     ],
+     "groesse": 2.6,
+     "neigung": -18
+    },
+    {
+     "id": "h2",
+     "typ": "nachthand",
+     "pos": [
+      3.5,
+      6.8,
+      -7.5
+     ],
+     "groesse": 2.8,
+     "neigung": 18,
+     "spiegeln": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": "S45-0.1",
+     "dauer": 1.21,
+     "nach": [
+      -3.0,
+      4.8,
+      -5.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "h2",
+     "von": "S45-0.1",
+     "dauer": 1.21,
+     "nach": [
+      3.1,
+      5.4,
+      -6.5
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       0.5,
+       6.6
+      ],
+      "blick": [
+       0,
+       4.3,
+       -6
+      ],
+      "fov": 58,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundert",
+   "von": "S45~hundred-0.22",
+   "ort": {
+    "name": "gruseldaecher",
+    "fenster": 0.3
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      1.7,
+      0,
+      0.2
+     ],
+     "ausdruck": "wuetend",
+     "richtung": -30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -4,
+      20,
+      -60
+     ],
+     "radius": 10,
+     "zustand": "auge",
+     "wut": 0.9
+    },
+    {
+     "id": "h1",
+     "typ": "nachthand",
+     "pos": [
+      1.7,
+      8.5,
+      -0.2
+     ],
+     "groesse": 1.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf_gut",
+     "was": "blitzschritt",
+     "von": "S45~hundred+0.13",
+     "dauer": 0.4,
+     "ziel": [
+      -1.0,
+      0,
+      0.9
+     ],
+     "bogen": 0.5,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": "S45~hundred-0.02",
+     "dauer": 0.42,
+     "nach": [
+      1.7,
+      3.4,
+      -0.2
+     ],
+     "ausrichten": false,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "NIGHTS FOUGHT",
+     "von": "S45~hundred-0.17",
+     "bis": "S45.ende+0.2",
+     "start": 0,
+     "ende": 36500,
+     "zaehlzeit": 0.9,
+     "bild_y": 0.13,
+     "breite": 0.84
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S45~hundred+0.40",
+     "dauer": 0.8,
+     "pos": [
+      1.7,
+      0.02,
+      0
+     ],
+     "farbe": "#c04bff",
+     "radius": 2.4
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S45~hundred+0.40",
+     "dauer": 0.8,
+     "pos": [
+      1.7,
+      0,
+      0
+     ],
+     "farbe": "#d9a8ff",
+     "staub": "#6a5a8a",
+     "radius": 5,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       0.8,
+       7.4
+      ],
+      "blick": [
+       0.2,
+       2.5,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopft_hand",
+   "von": "S45.ende+0.22",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      -2.6,
+      0,
+      1.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 80
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      6,
+      20,
+      -60
+     ],
+     "radius": 10,
+     "zustand": "auge",
+     "wut": 0.9
+    },
+    {
+     "id": "h1",
+     "typ": "nachthand",
+     "pos": [
+      1.6,
+      3.6,
+      -0.4
+     ],
+     "groesse": 1.9,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf_gut",
+     "was": "blitzschritt",
+     "von": "S45.ende+0.22",
+     "dauer": 0.34,
+     "ziel": [
+      -0.2,
+      1.3,
+      0.2
+     ],
+     "hoehe": 1.3,
+     "bogen": 0.9
+    },
+    {
+     "wer": "pf_gut",
+     "was": "anime_drehschlag",
+     "von": "S45.ende+0.36",
+     "dauer": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S45.ende+0.22",
+     "dauer": 0.4,
+     "farbe": "#ffffff",
+     "anzahl": 80,
+     "innen": 0.55,
+     "deckkraft": 0.55
+    },
+    {
+     "typ": "manga",
+     "von": "S45.ende+0.62",
+     "dauer": 0.22,
+     "wechsel": 6
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S45.ende+0.84",
+     "dauer": 0.4,
+     "pos": [
+      1.1,
+      3.0,
+      0
+     ],
+     "farbe": "#ff5ab8",
+     "staerke": 0.9
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": "S45.ende+0.84",
+     "dauer": 0.42,
+     "nach": [
+      5.5,
+      8.5,
+      -5
+     ],
+     "ausrichten": false,
+     "verlauf": "raus",
+     "drehen": 2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.0,
+       0.7,
+       6.6
+      ],
+      "blick": [
+       0.7,
+       2.7,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "welle_gegen",
+   "von": "S45.ende+1.28",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      20,
+      -60
+     ],
+     "radius": 11,
+     "zustand": "auge",
+     "wut": 0.9
+    },
+    {
+     "id": "h1",
+     "typ": "nachthand",
+     "pos": [
+      -3.4,
+      6.5,
+      -2.0
+     ],
+     "groesse": 1.8,
+     "neigung": -24
+    },
+    {
+     "id": "h2",
+     "typ": "nachthand",
+     "pos": [
+      3.4,
+      6.5,
+      -2.0
+     ],
+     "groesse": 1.8,
+     "neigung": 24,
+     "spiegeln": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf_gut",
+     "was": "pfiff",
+     "von": "S45.ende+1.28",
+     "dauer": 1.2,
+     "kraft": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": "S45.ende+1.28",
+     "dauer": 0.42,
+     "nach": [
+      -1.9,
+      4.3,
+      -0.6
+     ],
+     "ausrichten": false,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "h2",
+     "von": "S45.ende+1.28",
+     "dauer": 0.42,
+     "nach": [
+      1.9,
+      4.3,
+      -0.6
+     ],
+     "ausrichten": false,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S45.ende+1.64",
+     "dauer": 0.7,
+     "an": "pf_gut.gesicht",
+     "radius": 4.5,
+     "anzahl": 9,
+     "dicke": 0.18,
+     "flug": 0.3,
+     "farbe": "#8fffc0",
+     "zu": [
+      0,
+      3.2,
+      8
+     ]
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S45.ende+1.76",
+     "dauer": 0.62,
+     "objekt": "h1",
+     "anzahl": 300,
+     "farben": [
+      "#160a2c",
+      "#c04bff",
+      "#2b1450"
+     ],
+     "staerke": 2.2,
+     "blitz": false
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S45.ende+1.8",
+     "dauer": 0.58,
+     "objekt": "h2",
+     "anzahl": 300,
+     "farben": [
+      "#160a2c",
+      "#c04bff",
+      "#2b1450"
+     ],
+     "staerke": 2.2,
+     "blitz": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.6,
+       6.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "packt_ihn",
+   "von": "S45.ende+2.4",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      26,
+      -60
+     ],
+     "radius": 11,
+     "zustand": "auge",
+     "wut": 1
+    },
+    {
+     "id": "h1",
+     "typ": "nachthand",
+     "pos": [
+      0,
+      11,
+      0.2
+     ],
+     "groesse": 2.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf_gut",
+     "was": "anime_keuchen",
+     "von": "S45.ende+2.4",
+     "dauer": 0.75
+    },
+    {
+     "wer": "pf_gut",
+     "was": "abschirmen",
+     "von": "S45.ende+3.2",
+     "dauer": 1.4,
+     "druck": 1
+    },
+    {
+     "wer": "pf_gut",
+     "ausdruck": "schock",
+     "von": "S45.ende+2.85"
+    },
+    {
+     "wer": "pf_gut",
+     "ausdruck": "pusten",
+     "von": "S45.ende+3.3"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": "S45.ende+2.85",
+     "dauer": 0.38,
+     "nach": [
+      0,
+      6.3,
+      0.2
+     ],
+     "ausrichten": false,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S45.ende+3.23",
+     "dauer": 0.98,
+     "pos": [
+      0,
+      0.02,
+      0.4
+     ],
+     "farbe": "#c04bff",
+     "radius": 3.4
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S45.ende+3.23",
+     "dauer": 0.98,
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "farbe": "#d9a8ff",
+     "staub": "#6a5a8a",
+     "radius": 7,
+     "staerke": 1.1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.5,
+       7.2
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 58,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keine_luft",
+   "von": "S46-0.12",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      26,
+      -60
+     ],
+     "radius": 11,
+     "zustand": "auge",
+     "wut": 1
+    },
+    {
+     "id": "h1",
+     "typ": "nachthand",
+     "pos": [
+      0,
+      6.0,
+      -0.2
+     ],
+     "groesse": 2.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pf_gut",
+     "was": "abschirmen",
+     "von": "S46-0.12",
+     "dauer": 3.0,
+     "druck": 0.6,
+     "ausdruck": "erschoepft"
+    },
+    {
+     "wer": "pf_gut",
+     "ausdruck": "pusten",
+     "von": "S46~out"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "BREATH",
+     "von": "S46-0.05",
+     "bis": "S47-0.24",
+     "start": 9,
+     "ende": 0,
+     "zaehlzeit": 1.6,
+     "bild_y": 0.13,
+     "breite": 0.8,
+     "balkenfarbe": "#ff4a4a"
+    },
+    {
+     "typ": "puff",
+     "von": "S46~breath",
+     "dauer": 0.7,
+     "pos": [
+      0.1,
+      2.45,
+      0.9
+     ],
+     "farbe": "#dfe8ff",
+     "anzahl": 6,
+     "staerke": 0.4
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": "S46~out",
+     "dauer": 1.4,
+     "nach": [
+      0,
+      5.7,
+      -0.2
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.8,
+       4.6
+      ],
+      "blick": [
+       0,
+       2.25,
+       0.2
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "susie_wach",
+   "von": "S47-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "mantellicht",
+   "figuren": {
+    "pf_offen": {
+     "pos": [
+      0.1,
+      0,
+      -0.9
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    },
+    "susie_s": {
+     "pos": [
+      -0.05,
+      0,
+      1.5
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "susie_s",
+     "was": "gaehnen",
+     "von": "S47~susie-0.1",
+     "dauer": 1.2
+    },
+    {
+     "wer": "susie_s",
+     "ausdruck": "genervt",
+     "von": "S47.ende+0.12"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S47-0.14",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      1.0,
+      0.6
+     ],
+     "anzahl": 50,
+     "radius": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       0.6
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klein_gross",
+   "von": "S48-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "susie_s": {
+     "pos": [
+      0.1,
+      0,
+      1.6
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      22,
+      -60
+     ],
+     "radius": 14,
+     "zustand": "auge",
+     "wut": 0.9,
+     "blick_y": -0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       0.35,
+       5.8
+      ],
+      "blick": [
+       0.05,
+       3.7,
+       -6
+      ],
+      "fov": 60,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schreit",
+   "von": "S48~yelled-0.08",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "susie_s": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "susie_s",
+     "was": "haende_hoch",
+     "von": "S48~stop-0.05",
+     "dauer": 1.9
+    },
+    {
+     "wer": "susie_s",
+     "ausdruck": "schreien",
+     "von": "S48~stop"
+    },
+    {
+     "wer": "susie_s",
+     "ausdruck": "pfeifen_stark",
+     "von": "S48~us"
+    },
+    {
+     "wer": "susie_s",
+     "was": "anime_stampfen",
+     "von": "S48~yelled",
+     "dauer": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SSSTOP SSSTARING AT USSS!",
+     "von": "S48~stop-0.02",
+     "bis": "S49-0.2",
+     "bild_y": 0.14,
+     "breite": 0.94,
+     "farbe": "#ffe14a"
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S48~stop+0.02",
+     "dauer": 0.6,
+     "an": "susie_s.gesicht",
+     "radius": 1.2,
+     "anzahl": 5,
+     "farbe": "#ff8ac0",
+     "dicke": 0.08,
+     "zu": [
+      0,
+      1.5,
+      7
+     ]
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S48~staring+0.02",
+     "dauer": 0.6,
+     "an": "susie_s.gesicht",
+     "radius": 1.5,
+     "anzahl": 5,
+     "farbe": "#ff8ac0",
+     "dicke": 0.09,
+     "zu": [
+      0,
+      1.5,
+      7
+     ]
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S48~us+0.05",
+     "dauer": 0.9,
+     "an": "susie_s.gesicht",
+     "radius": 2.0,
+     "anzahl": 6,
+     "farbe": "#ff8ac0",
+     "dicke": 0.1,
+     "zu": [
+      0,
+      1.5,
+      7
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.12,
+       0.95,
+       4.1
+      ],
+      "blick": [
+       0,
+       1.12,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drei_pfiffe",
+   "von": "S49-0.16",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "susie_s": {
+     "pos": [
+      0.2,
+      0,
+      2.0
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      22,
+      -60
+     ],
+     "radius": 13,
+     "zustand": "auge",
+     "wut": 1,
+     "blick_y": -0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S49-0.1",
+     "dauer": 0.55,
+     "an": "susie_s.gesicht",
+     "radius": 6,
+     "anzahl": 5,
+     "farbe": "#ff8ac0",
+     "dicke": 0.35,
+     "flug": 0.45,
+     "zu": [
+      0,
+      22,
+      -58
+     ]
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S49+0.36",
+     "dauer": 0.55,
+     "an": "susie_s.gesicht",
+     "radius": 8,
+     "anzahl": 5,
+     "farbe": "#ff8ac0",
+     "dicke": 0.45,
+     "flug": 0.45,
+     "zu": [
+      0,
+      22,
+      -58
+     ]
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S49+0.82",
+     "dauer": 0.66,
+     "an": "susie_s.gesicht",
+     "radius": 10,
+     "anzahl": 6,
+     "farbe": "#ff8ac0",
+     "dicke": 0.55,
+     "flug": 0.45,
+     "zu": [
+      0,
+      22,
+      -58
+     ]
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S49+0.36",
+     "dauer": 0.14,
+     "weit": 0.5,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S49+0.52",
+     "dauer": 0.14,
+     "weit": 0.5,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S49+0.82",
+     "dauer": 0.14,
+     "weit": 0.65,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S49+0.98",
+     "dauer": 0.14,
+     "weit": 0.65,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S49+1.28",
+     "dauer": 0.16,
+     "weit": 0.85,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIT x1",
+     "von": "S49-0.1",
+     "bis": "S49+0.33",
+     "bild_y": 0.13,
+     "breite": 0.62,
+     "farbe": "#ffe14a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIT x2",
+     "von": "S49+0.34",
+     "bis": "S49+0.79",
+     "bild_y": 0.13,
+     "breite": 0.7,
+     "farbe": "#ffb03a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIT x3",
+     "von": "S49+0.8",
+     "bis": 140.42,
+     "bild_y": 0.13,
+     "breite": 0.8,
+     "farbe": "#ff6a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.5,
+       6.0
+      ],
+      "blick": [
+       0.05,
+       4.4,
+       -8
+      ],
+      "fov": 56,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "was_war_das",
+   "von": "S49+1.5",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      0.45,
+      0,
+      -0.6
+     ],
+     "ausdruck": "baff",
+     "richtung": -8
+    },
+    "nina": {
+     "pos": [
+      -0.6,
+      0,
+      1.1
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 12
+    }
+   },
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       4.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0.2
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle_kinder",
+   "von": "S50-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "pf_offen": {
+     "pos": [
+      0.1,
+      0,
+      -1.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "nina": {
+     "pos": [
+      0.75,
+      0,
+      0.3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "k1": {
+     "pos": [
+      -1.75,
+      0,
+      1.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "k2": {
+     "pos": [
+      -1.05,
+      0,
+      1.7
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "susie_s": {
+     "pos": [
+      -0.25,
+      0,
+      2.1
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "tom_s": {
+     "pos": [
+      0.55,
+      0,
+      1.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "k3": {
+     "pos": [
+      1.25,
+      0,
+      1.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "k4": {
+     "pos": [
+      1.95,
+      0,
+      0.7
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "k5": {
+     "pos": [
+      -0.55,
+      0,
+      0.7
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      30,
+      -60
+     ],
+     "radius": 6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "pfiff",
+     "von": "S50~kids+0.00",
+     "dauer": 1.5,
+     "kraft": 1.5
+    },
+    {
+     "wer": "k2",
+     "was": "pfiff",
+     "von": "S50~kids+0.05",
+     "dauer": 1.5,
+     "kraft": 1.5
+    },
+    {
+     "wer": "susie_s",
+     "was": "pfiff",
+     "von": "S50~kids+0.10",
+     "dauer": 1.5,
+     "kraft": 1.5
+    },
+    {
+     "wer": "tom_s",
+     "was": "pfiff",
+     "von": "S50~kids+0.15",
+     "dauer": 1.5,
+     "kraft": 1.5
+    },
+    {
+     "wer": "k3",
+     "was": "pfiff",
+     "von": "S50~kids+0.20",
+     "dauer": 1.5,
+     "kraft": 1.5
+    },
+    {
+     "wer": "k4",
+     "was": "pfiff",
+     "von": "S50~kids+0.25",
+     "dauer": 1.5,
+     "kraft": 1.5
+    },
+    {
+     "wer": "k5",
+     "was": "pfiff",
+     "von": "S50~kids+0.30",
+     "dauer": 1.5,
+     "kraft": 1.5
+    },
+    {
+     "wer": "nina",
+     "was": "pfiff",
+     "von": "S50~kids+0.1",
+     "dauer": 1.5,
+     "kraft": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S50~whistled+0.35",
+     "dauer": 0.58,
+     "pos": [
+      0,
+      1.3,
+      1.6
+     ],
+     "radius": 3.6,
+     "anzahl": 10,
+     "farbe": "#ffd23f",
+     "farbe2": "#ff8ac0",
+     "dicke": 0.12,
+     "flug": 0.5,
+     "zu": [
+      0,
+      1.4,
+      8
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.75,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.55,
+       0.6
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riesenwelle",
+   "von": "S50.ende+0.08",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "nina": {
+     "pos": [
+      1.0,
+      0,
+      1.1
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 180
+    },
+    "pf_offen": {
+     "pos": [
+      -0.1,
+      0,
+      0.2
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 180
+    },
+    "k1": {
+     "pos": [
+      -1.6624999999999999,
+      0,
+      2.6
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 180
+    },
+    "k2": {
+     "pos": [
+      -0.9974999999999999,
+      0,
+      2.25
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 180
+    },
+    "susie_s": {
+     "pos": [
+      -0.2375,
+      0,
+      2.05
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 180
+    },
+    "tom_s": {
+     "pos": [
+      0.5225,
+      0,
+      2.2
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 180
+    },
+    "k3": {
+     "pos": [
+      1.1875,
+      0,
+      2.5
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 180
+    },
+    "k4": {
+     "pos": [
+      1.8524999999999998,
+      0,
+      2.75
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 180
+    },
+    "k5": {
+     "pos": [
+      -0.5225,
+      0,
+      2.75
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      17,
+      -60
+     ],
+     "radius": 12,
+     "zustand": "auge",
+     "wut": 1,
+     "blick_y": -0.6
+    },
+    {
+     "id": "h1",
+     "typ": "nachthand",
+     "pos": [
+      -3.6,
+      6.5,
+      -6
+     ],
+     "groesse": 2.4,
+     "neigung": -18
+    },
+    {
+     "id": "h2",
+     "typ": "nachthand",
+     "pos": [
+      3.6,
+      7.0,
+      -7
+     ],
+     "groesse": 2.6,
+     "neigung": 18,
+     "spiegeln": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "pfeifwelle",
+     "von": "S50.ende+0.1",
+     "dauer": 1.1,
+     "pos": [
+      0,
+      2.0,
+      0
+     ],
+     "radius": 16,
+     "anzahl": 14,
+     "farbe": "#ffd23f",
+     "farbe2": "#ff8ac0",
+     "dicke": 0.8,
+     "flug": 0.7,
+     "zu": [
+      0,
+      17,
+      -58
+     ]
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": "S50.ende+0.1",
+     "dauer": 0.5,
+     "nach": [
+      -2.8,
+      5.0,
+      -4.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "h2",
+     "von": "S50.ende+0.1",
+     "dauer": 0.5,
+     "nach": [
+      2.9,
+      5.4,
+      -5.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S50.ende+0.62",
+     "dauer": 0.71,
+     "objekt": "h1",
+     "anzahl": 320,
+     "farben": [
+      "#160a2c",
+      "#c04bff",
+      "#ffd23f"
+     ],
+     "staerke": 3,
+     "blitz": false
+    },
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S50.ende+0.72",
+     "dauer": 0.61,
+     "objekt": "h2",
+     "anzahl": 320,
+     "farben": [
+      "#160a2c",
+      "#c04bff",
+      "#ffd23f"
+     ],
+     "staerke": 3,
+     "blitz": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.8,
+       8.2
+      ],
+      "blick": [
+       0,
+       4.4,
+       -6
+      ],
+      "fov": 58,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge_getroffen",
+   "von": "S50.ende+1.35",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      17,
+      -60
+     ],
+     "radius": 12,
+     "zustand": "auge",
+     "wut": 1,
+     "suchen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S50.ende+1.55",
+     "dauer": 0.26,
+     "wechsel": 6
+    },
+    {
+     "typ": "pfeifwelle",
+     "von": "S50.ende+1.35",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      6,
+      -20
+     ],
+     "radius": 13,
+     "anzahl": 8,
+     "farbe": "#ffd23f",
+     "farbe2": "#ffffff",
+     "dicke": 0.7,
+     "flug": 0.25,
+     "zu": [
+      0,
+      17,
+      -58
+     ]
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S50.ende+1.82",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      16,
+      -50
+     ],
+     "farbe": "#ffd23f",
+     "staerke": 6
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S50.ende+1.8",
+     "dauer": 0.2,
+     "weit": 0.6,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S50.ende+2.05",
+     "dauer": 0.25,
+     "weit": 0.6,
+     "federn": false,
+     "zu": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       5
+      ],
+      "blick": [
+       0,
+       16.6,
+       -60
+      ],
+      "fov": 34,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge_zu",
+   "von": "S51-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      0,
+      19,
+      -60
+     ],
+     "radius": 12,
+     "zustand": "auge",
+     "wut": 0.8,
+     "pupille": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S51~eye",
+     "dauer": 1.47,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       5
+      ],
+      "blick": [
+       0,
+       18.4,
+       -60
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S51.ende+0.45",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true,
+    "fenster": 0
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "nina": {
+     "pos": [
+      0.3,
+      0,
+      1.6
+     ],
+     "ausdruck": "baff",
+     "richtung": -6
+    },
+    "susie_s": {
+     "pos": [
+      -0.45,
+      0,
+      1.9
+     ],
+     "ausdruck": "baff",
+     "richtung": 6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nina",
+     "was": "anschauen",
+     "von": "S51.ende+0.45",
+     "dauer": 0.9,
+     "ziel": [
+      0.5,
+      6,
+      6
+     ]
+    },
+    {
+     "wer": "susie_s",
+     "was": "anschauen",
+     "von": "S51.ende+0.45",
+     "dauer": 0.9,
+     "ziel": [
+      -0.5,
+      6,
+      6
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       1.7
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sterne",
+   "von": "S52-0.14",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true,
+    "fenster": 0.12
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "pf_offen": {
+     "pos": [
+      0.35,
+      0,
+      0.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    },
+    "nina": {
+     "pos": [
+      -0.05,
+      0,
+      1.7
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    },
+    "k1": {
+     "pos": [
+      -2.1,
+      0,
+      1.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    },
+    "k2": {
+     "pos": [
+      -1.45,
+      0,
+      1.5
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    },
+    "susie_s": {
+     "pos": [
+      -0.72,
+      0,
+      1.75
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    },
+    "tom_s": {
+     "pos": [
+      1.35,
+      0,
+      1.5
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    },
+    "k3": {
+     "pos": [
+      2.0,
+      0,
+      1.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "sternenmeer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anzahl": 620,
+     "sterngroesse": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "susie_s",
+     "was": "zeigen",
+     "von": "S52~stars-0.3",
+     "dauer": 1.4,
+     "ziel": [
+      -4,
+      14,
+      -30
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "st",
+     "von": "S52",
+     "dauer": 2.99,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.9,
+       6.8
+      ],
+      "blick": [
+       0.05,
+       2.6,
+       -6
+      ],
+      "pos_ende": [
+       0.2,
+       1.1,
+       7.6
+      ],
+      "blick_ende": [
+       0.05,
+       5.0,
+       -6
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen_nass",
+   "von": "S52.ende+0.2",
+   "ort": {
+    "name": "gruseldaecher",
+    "truemmer": true,
+    "fenster": 0.12
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "pf_gut": {
+     "pos": [
+      0.3,
+      0,
+      0.2
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -5
+    },
+    "susie_s": {
+     "pos": [
+      -0.6,
+      0,
+      1.6
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "sternenmeer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anzahl": 620,
+     "sterngroesse": 1.5,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "susie_s",
+     "was": "anschauen",
+     "von": "S52.ende+0.2",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      5,
+      6
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       4.6
+      ],
+      "blick": [
+       -0.1,
+       1.9,
+       0.8
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fest",
+   "von": "S53-0.14",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 6,
+    "fenster": 1,
+    "uhrzeit": 9
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "susie": {
+     "pos": [
+      -0.45,
+      0,
+      2.1
+     ],
+     "ausdruck": "pfeifen_stark",
+     "richtung": 5
+    },
+    "tom": {
+     "pos": [
+      0.45,
+      0,
+      2.0
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": -5
+    },
+    "oma": {
+     "pos": [
+      -1.45,
+      0,
+      0.9
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 15
+    },
+    "nina": {
+     "pos": [
+      1.4,
+      0,
+      1.0
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": -15
+    },
+    "k1": {
+     "pos": [
+      -0.9,
+      0,
+      0.0
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 5
+    },
+    "k3": {
+     "pos": [
+      0.1,
+      0,
+      -0.1
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    },
+    "k4": {
+     "pos": [
+      1.0,
+      0,
+      -0.2
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": -5
+    }
+   },
+   "requisiten": [
+    {
+     "id": "leute",
+     "typ": "menge",
+     "pos": [
+      0,
+      0,
+      -4.0
+     ],
+     "anzahl": 22,
+     "breite": 6.0,
+     "tiefe": 3,
+     "stil": "jubeln"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "susie",
+     "was": "springen",
+     "von": "S53~town",
+     "dauer": 0.8,
+     "hoehe": 0.4
+    },
+    {
+     "wer": "tom",
+     "was": "tanzen",
+     "von": "S53",
+     "dauer": 2.8,
+     "stil": "huepfen"
+    },
+    {
+     "wer": "oma",
+     "was": "tanzen",
+     "von": "S53",
+     "dauer": 2.8
+    },
+    {
+     "wer": "k1",
+     "was": "jubeln",
+     "von": "S53",
+     "dauer": 2.8
+    },
+    {
+     "wer": "k4",
+     "was": "jubeln",
+     "von": "S53+0.2",
+     "dauer": 2.6
+    },
+    {
+     "wer": "k3",
+     "was": "tanzen",
+     "von": "S53",
+     "dauer": 2.8,
+     "stil": "wackeln"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "noten",
+     "von": "S53-0.1",
+     "dauer": 2.9,
+     "pos": [
+      0,
+      1.9,
+      1.4
+     ],
+     "anzahl": 44,
+     "staerke": 1.6
+    },
+    {
+     "typ": "konfetti",
+     "von": "S53~whistles",
+     "dauer": 2.0,
+     "pos": [
+      0,
+      3.6,
+      0.5
+     ],
+     "anzahl": 120
+    },
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WHISTLE VOLUME",
+     "von": "S53~whistles",
+     "bis": "S54-0.24",
+     "start": 0,
+     "ende": 100,
+     "zaehlzeit": 0.5,
+     "bild_y": 0.13,
+     "breite": 0.88,
+     "balkenfarbe": "#5dff7a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0.4
+      ],
+      "fov": 52,
+      "bewegung": "fahrt_links"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaeft",
+   "von": "S54-0.14",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "wandfarbe": "#7466a4",
+    "tapete": "streifen",
+    "bettfarbe": "#ff9ac8",
+    "teppichfarbe": "#4f4580"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "pf_schlaf": {
+     "spot": "bett_liegen",
+     "ausdruck": "schlafen",
+     "haltung": "liegen"
+    },
+    "susie": {
+     "pos": [
+      -1.12,
+      0,
+      -1.45
+     ],
+     "ausdruck": "guetig",
+     "richtung": -80
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "susie",
+     "was": "fluestern",
+     "von": "S54~finally",
+     "dauer": 1.4,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FIRST NAP IN 100 YEARS",
+     "von": "S54~finally",
+     "bis": "S54~shoes-0.3",
+     "bild_y": 0.13,
+     "breite": 0.92
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.75,
+       1.8,
+       2.1
+      ],
+      "blick": [
+       -1.85,
+       0.75,
+       -0.8
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riesenschuhe",
+   "von": "S54~shoes-0.2",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 4,
+    "fenster": 0.6,
+    "uhrzeit": 0.3
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "susie": {
+     "pos": [
+      0.72,
+      0,
+      0.75
+     ],
+     "ausdruck": "freude",
+     "richtung": 75
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ries",
+     "typ": "schuhpaar",
+     "pos": [
+      1.75,
+      0.03,
+      0.75
+     ],
+     "art": "riese",
+     "offen": 1,
+     "groesse": 1.25
+    },
+    {
+     "id": "sk1",
+     "typ": "schuhpaar",
+     "pos": [
+      2.62,
+      0.03,
+      1.0
+     ],
+     "farbe": "#ff8ac0",
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "susie",
+     "was": "gebeugt",
+     "von": "S54~by",
+     "dauer": 2.2,
+     "tiefe": 0.95,
+     "haende": "boden",
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ries",
+     "von": "S54~door+0.35",
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.25,
+       1.05,
+       5.0
+      ],
+      "blick": [
+       1.6,
+       0.72,
+       0.7
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neue_zaehne",
+   "von": "S55-0.14",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "susie_z": {
+     "pos": [
+      -1.72,
+      0,
+      -0.2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 5
+    },
+    "nina": {
+     "pos": [
+      -1.0,
+      0,
+      -0.8
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -12
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "susie_z",
+     "ausdruck": "zahngrinsen",
+     "von": "S55~new"
+    },
+    {
+     "wer": "susie_z",
+     "was": "zeigen",
+     "von": "S55~got",
+     "dauer": 1.5,
+     "ziel": [
+      -1.68,
+      1.05,
+      0.3
+     ],
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "nina",
+     "was": "klatschen",
+     "von": "S55~teeth",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "sterne",
+     "von": "S55~teeth",
+     "dauer": 0.6,
+     "an": "susie_z.gesicht",
+     "anzahl": 10,
+     "staerke": 0.6,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "NEW TEETH UNLOCKED",
+     "von": "S55~new",
+     "bis": "S56-0.24",
+     "text2": "+2 TEETH",
+     "bild_y": 0.14,
+     "breite": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.4,
+       1.35,
+       2.62
+      ],
+      "blick": [
+       -1.4,
+       1.2,
+       -0.4
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S55~new-0.05",
+     "kamera": {
+      "pos": [
+       -1.68,
+       1.15,
+       1.8
+      ],
+      "blick": [
+       -1.72,
+       1.12,
+       -0.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nur_luft",
+   "von": "S56-0.14",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "susie_z": {
+     "pos": [
+      -1.72,
+      0,
+      -0.2
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 5
+    },
+    "nina": {
+     "pos": [
+      -1.0,
+      0,
+      -0.8
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -12
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "susie_z",
+     "ausdruck": "pusten",
+     "von": "S56~whistle"
+    },
+    {
+     "wer": "susie_z",
+     "ausdruck": "traurig",
+     "von": "S56.ende+0.1"
+    },
+    {
+     "wer": "nina",
+     "ausdruck": "besorgt",
+     "von": "S56~anymore"
+    },
+    {
+     "wer": "nina",
+     "ausdruck": "schock",
+     "von": "S56.ende+0.35"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S56~whistle",
+     "dauer": 0.6,
+     "pos": [
+      -1.68,
+      1.05,
+      0.3
+     ],
+     "farbe": "#f4f8ff",
+     "anzahl": 7,
+     "staerke": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WHISTLE VOLUME",
+     "von": "S56-0.1",
+     "bis": "S57-0.24",
+     "start": 100,
+     "ende": 0,
+     "zaehlzeit": 0.9,
+     "bild_y": 0.13,
+     "breite": 0.88,
+     "balkenfarbe": "#ff4a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.4,
+       1.35,
+       2.62
+      ],
+      "blick": [
+       -1.4,
+       1.2,
+       -0.4
+      ],
+      "fov": 52,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S57-0.14",
+   "ort": {
+    "name": "gruselstadt",
+    "laternen": 2,
+    "fenster": 0.4,
+    "uhrzeit": 11.9
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "susie_z": {
+     "pos": [
+      -0.45,
+      0,
+      2.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    },
+    "nina": {
+     "pos": [
+      0.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -10.5,
+      51,
+      -60
+     ],
+     "radius": 5.4
+    },
+    {
+     "id": "mond2",
+     "typ": "mondauge",
+     "pos": [
+      5.0,
+      51,
+      -60
+     ],
+     "radius": 5.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "pos_ende": [
+       0,
+       0.8,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       8.4,
+       -10
+      ],
+      "fov": 60
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S57.ende+0.35",
+   "ort": {
+    "name": "gruseldaecher",
+    "fenster": 0.25
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mond",
+     "typ": "mondauge",
+     "pos": [
+      -7.2,
+      18,
+      -60
+     ],
+     "radius": 6.6
+    },
+    {
+     "id": "mond2",
+     "typ": "mondauge",
+     "pos": [
+      7.2,
+      18,
+      -60
+     ],
+     "radius": 6.6
+    },
+    {
+     "id": "st",
+     "typ": "sternenmeer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "anzahl": 300,
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mond",
+     "von": "S57.ende+0.75",
+     "dauer": 0.95,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mond2",
+     "von": "S57.ende+0.75",
+     "dauer": 0.95,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "st",
+     "von": "S57.ende+0.9",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false,
+     "zu": true
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DON'T WHISTLE.",
+     "von": "S57.ende+1.95",
+     "bis": "S57.ende+3.1",
+     "bild_y": 0.71,
+     "breite": 0.8,
+     "farbe": "#ff9ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       6.0
+      ],
+      "blick": [
+       0,
+       14.5,
+       -60
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S57.ende+2.3",
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       4.0
+      ],
+      "blick": [
+       0,
+       17.0,
+       -60
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
