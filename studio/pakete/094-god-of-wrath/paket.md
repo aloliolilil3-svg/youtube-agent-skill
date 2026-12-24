@@ -20,7 +20,7 @@
 | Teil | Titel | Geschichte | Stand |
 |---|---|---|---|
 | 1 | They Took My Daughter… · God of Wrath 1 | `studio/stories/en/094-god-of-wrath-1.json` | geschickt 23.12.2026 |
-| 2 | I Stole the Sun… Bad Idea · God of Wrath 2 | `studio/stories/en/094-god-of-wrath-2.json` | in Arbeit |
+| 2 | I Stole the Sun… Bad Idea · God of Wrath 2 | `studio/stories/en/094-god-of-wrath-2.json` | geschickt 24.12.2026 |
 | 3 | She Was Never Stolen… · God of Wrath 3 (End) | `studio/stories/en/094-god-of-wrath-3.json` | in Arbeit |
 
 ## Frühe Hinweise, die sich später auszahlen

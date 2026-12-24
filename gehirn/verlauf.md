@@ -69,3 +69,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-23 22:48 UTC: Monkey King Teil 1 und 2 sowie „Pond Monster“ (085) sind ebenfalls geschickt (Nachtrag).
 - 2026-12-23 23:23 UTC: Film 104 Teil 1 „I Had to Chain My Best Friend…“ (Kratos, Englisch, 2:35) fertig und geschickt.
 - 2026-12-23 23:42 UTC: Film 093 Teil 3 „100,000 Soldiers vs ME…“ (Monkey King, Englisch, 2:59, 195 Geräusche) fertig und geschickt.
+- 2026-12-24 00:15 UTC: Film 094 Teil 2 „I Stole the Sun… Bad Idea“ (God of Wrath, Englisch, 2:36) fertig und geschickt.
