@@ -52,12 +52,12 @@ details{border-top:2px solid var(--bg);padding-top:10px}summary{cursor:pointer;f
 <dialog id="fenster" aria-labelledby="titel"><div class="kopf"><button id="zurueck">Vorheriges</button><button id="weiter">Nächstes</button><button id="zu">Schließen</button></div>
 <div class="inhalt"><video id="film" controls playsinline preload="none"></video><div>
 <h2 id="titel"></h2>
-<button class="gross rot" id="speichern">Video speichern</button><div id="fort" hidden><div></div></div>
+<button class="gross rot" id="fotos">In Fotos sichern</button><div id="fort" hidden><div></div></div><button class="gross" id="speichern">Als Datei speichern</button>
 <button class="gross" id="alles">Titel, Text und Hashtags kopieren</button><p id="melde" role="status"></p>
 <div class="block"><p id="t1"></p><button data-k="t1">Titel kopieren</button></div>
 <div class="block"><p id="t2"></p><button data-k="t2">Text kopieren</button></div>
 <div class="block"><p id="t3"></p><button data-k="t3">Hashtags kopieren</button></div>
-<details><summary>Musik-Tipp</summary><p id="musik"></p></details>
+<details id="hilfe"><summary>So kommt das Video in Fotos</summary><p>1. Tippe auf „In Fotos sichern“ und warte, bis das Video geladen ist.</p><p>2. Tippe nochmal. Es öffnet sich das Teilen-Menü. Wähle dort „Video sichern“ (iPhone) oder „Fotos“ / „Galerie“ (Android).</p><p>Kommt kein Teilen-Menü: Speichere das Video als Datei. iPhone: App „Dateien“ öffnen, Ordner „Downloads“, Video antippen, Teilen-Zeichen, „Video sichern“. Android: Das Video liegt in der Galerie im Album „Download“.</p></details><details><summary>Musik-Tipp</summary><p id="musik"></p></details>
 <button id="neu">Wieder als neu markieren</button></div></div></dialog>
 <script>{
 const $=i=>document.getElementById(i),dlg=$('fenster'),film=$('film');
@@ -72,19 +72,26 @@ function zeichne(){const L=sicht(),n=V.filter(v=>!auf[v.id]).length;$('stand').t
   i.src='d/'+v.id+'/bild.jpg';i.alt='';i.loading='lazy';m.textContent=auf[v.id]?'✓ Geöffnet':'Neu';d.textContent=zeit(v.sek);h.textContent=v.titel;s.append(i,m,d);b.append(s,h);b.onclick=()=>oeffne(v.id);return b}))}
 async function setze(id,w){if(w)auf[id]=Date.now();else delete auf[id];merk();zeichne();
  if(db)try{await db.doc('status/'+id).set({offen:!!w,zeit:Date.now()})}catch(e){}}
-function knopf(){const v=jetzt;if(!v||laedt)return;$('speichern').disabled=!v.da;$('speichern').textContent=!v.da?'Video wird noch hochgeladen':fertig.id==v.id?'Jetzt speichern':'Video speichern ('+v.mb+' MB)'}
+const teilbar=(()=>{try{return !!navigator.canShare&&navigator.canShare({files:[new File(['x'],'x.mp4',{type:'video/mp4'})]})}catch(e){return false}})();let teilen=teilbar;
+function knopf(){const v=jetzt;if(!v||laedt)return;const da=fertig.id==v.id;for(const i of['fotos','speichern'])$(i).disabled=!v.da;$('fotos').hidden=!teilen;
+ $('fotos').textContent=!v.da?'Video wird noch hochgeladen':da?'Jetzt in Fotos sichern':'In Fotos sichern ('+v.mb+' MB)';$('speichern').textContent=da?'Jetzt als Datei speichern':'Als Datei speichern'}
 function oeffne(id){jetzt=V.find(v=>v.id==id);if(!jetzt)return;const v=jetzt;$('titel').textContent=$('t1').textContent=v.titel;$('t2').textContent=v.text;$('t3').textContent=v.tags;$('musik').textContent=v.musik;$('melde').textContent='';
  film.pause();film.poster='d/'+id+'/bild.jpg';film.src=v.klein?'d/'+id+'/klein.mp4':(v.urls[0]||'');knopf();if(!dlg.open)dlg.showModal();dlg.scrollTop=0;if(!auf[id])setze(id,true)}
 function geh(r){const i=V.indexOf(jetzt)+r;if(V[i])oeffne(V[i].id)}
 async function kopiere(t,was){let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){}$('melde').textContent=ok?was+' kopiert ✓':'Kopieren ging nicht. Text lange antippen und kopieren.'}
+async function lade(v,k){if(fertig.id==v.id)return;laedt=true;for(const i of['fotos','speichern'])$(i).disabled=true;$('fort').hidden=false;
+ try{const balken=$('fort').firstChild,teile=[];let n=0;balken.style.width='0';
+  for(let i=0;i<v.urls.length;i++){const r=await fetch(v.urls[i]);if(!r.ok)throw{code:'laden'};const rd=r.body.getReader(),st=[];for(;;){const{done,value}=await rd.read();if(done)break;st.push(value);n+=value.length;const p=Math.min(100,n/v.mb/1e4);balken.style.width=p+'%';$(k).textContent='Lädt … '+Math.round(p)+' %'}teile.push(new Blob(st))}
+  fertig={id:v.id,blob:new Blob(teile,{type:'video/mp4'})}}finally{laedt=false;$('fort').hidden=true;knopf()}}
+async function inFotos(){const v=jetzt;if(laedt||!v)return;
+ if(fertig.id!=v.id){try{await lade(v,'fotos');if(jetzt==v)$('melde').textContent='Geladen ✓ Tippe jetzt nochmal auf den roten Knopf.'}catch(e){$('melde').textContent='Das Laden hat nicht geklappt. Bitte nochmal antippen.'}return}
+ try{await navigator.share({files:[new File([fertig.blob],v.id+'.mp4',{type:'video/mp4'})]});$('melde').textContent='Fertig ✓ Wenn du „Video sichern“ gewählt hast, ist es jetzt in Fotos.'}
+ catch(e){if(e.name=='AbortError'){$('melde').textContent='Abgebrochen. Du kannst es nochmal antippen.';return}
+  teilen=false;knopf();$('hilfe').open=true;$('melde').textContent='Diese App öffnet das Teilen-Menü nicht. Speichere das Video als Datei. Wie es dann in Fotos kommt, steht unten.'}}
 async function speichere(){const v=jetzt;if(laedt||!v)return;const D=await claude.use('downloads').catch(()=>null);if(!D){$('melde').textContent='Speichern geht in dieser Ansicht nicht. Bitte die Seite in der Claude-App oder auf claude.ai öffnen.';return}
- try{if(fertig.id!=v.id){laedt=true;$('fort').hidden=false;const balken=$('fort').firstChild,teile=[];let n=0;
-   for(let i=0;i<v.urls.length;i++){const r=await fetch(v.urls[i]);if(!r.ok)throw{code:'laden'};const rd=r.body.getReader(),st=[];for(;;){const{done,value}=await rd.read();if(done)break;st.push(value);n+=value.length;const p=Math.min(100,n/v.mb/1e4);balken.style.width=p+'%';$('speichern').textContent='Lädt … '+Math.round(p)+' %'}teile.push(new Blob(st))}
-   fertig={id:v.id,blob:new Blob(teile,{type:'video/mp4'})}}
-  await D.save({filename:v.id+'.mp4',data:fertig.blob});$('melde').textContent='Video gespeichert ✓'}
- catch(e){$('melde').textContent=e.code=='declined'?'Nicht gespeichert. Du kannst es nochmal antippen.':e.code=='host_unavailable'?'Diese App kann hier nicht speichern. Öffne die Seite im Browser.':'Das hat nicht geklappt. Bitte nochmal antippen.'}
- laedt=false;$('fort').hidden=true;knopf()}
-$('speichern').onclick=speichere;$('alles').onclick=()=>kopiere([jetzt.titel,jetzt.text,jetzt.tags].join('\n\n'),'Alles');
+ try{await lade(v,'speichern');await D.save({filename:v.id+'.mp4',data:fertig.blob});$('melde').textContent='Als Datei gespeichert ✓ Wie sie in Fotos kommt, steht unten.';$('hilfe').open=true}
+ catch(e){$('melde').textContent=e.code=='declined'?'Nicht gespeichert. Du kannst es nochmal antippen.':e.code=='host_unavailable'?'Diese App kann hier nicht speichern. Öffne die Seite im Browser.':'Das hat nicht geklappt. Bitte nochmal antippen.'}knopf()}
+$('fotos').onclick=inFotos;$('speichern').onclick=speichere;$('alles').onclick=()=>kopiere([jetzt.titel,jetzt.text,jetzt.tags].join('\n\n'),'Alles');
 document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>kopiere($(b.dataset.k).textContent,{t1:'Titel',t2:'Text',t3:'Hashtags'}[b.dataset.k]));
 $('zu').onclick=()=>dlg.close();dlg.onclose=()=>film.pause();$('zurueck').onclick=()=>geh(-1);$('weiter').onclick=()=>geh(1);
 $('neu').onclick=()=>{setze(jetzt.id,false);dlg.close()};

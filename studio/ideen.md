@@ -1854,3 +1854,12 @@ Ideen aus der „In this world“-Recherche vorgesehen sind.
 - **Bei uns bezahlt man mit Witzen** (Idee des Besitzers aus dem Chat, Twist: Der schlechteste Witz ist am meisten
   wert, weil alle so lachen müssen) – beim Faktencheck am 19.12. verworfen, weil zu nah an 003 „Zeit ist Geld“
   (alt, nie veröffentlicht). Nur ausarbeiten, wenn der Besitzer sie trotzdem will.
+
+## Battle-Reihe (Wunsch des Besitzers, 24.12.: „direkt mit neuen battle storys weiter“)
+
+Alles eigene Quatsch-Kämpfer aus „The Loudest Town“ (Nia = Schiedsrichterin, Pip = Dauer-Gag, jeder Kämpfer mit eigenem Namens-Sound).
+
+- 122: Kartoffelkönig gegen Sofa (Don Crispo, Huss, Gus, The Mute).
+- 123: One Sock – Lefty (Socke) gegen Klonk (Glocken-Ritter) und Mama Magma (Vulkan-Oma); Lord Stomp hat nur einen kalten Fuß.
+- 124: Die Waschmaschine, die „Next“ flüstert: Was passiert mit allem, was sie verschluckt? Kämpfer treten im Schleudergang an.
+- 125: Der Schatten der Schiedsrichterin fordert Nia selbst heraus – sie muss zum ersten Mal selbst kämpfen.
