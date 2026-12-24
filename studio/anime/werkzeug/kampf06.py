@@ -1,0 +1,40 @@
+import json
+ST="anime screencap, cel shading, sharp lineart, masterpiece, absurdres"
+K="1boy, solo, long white hair, low ponytail, black mask covering mouth, red eyes, indigo kimono, red scarf, bandaged arms"
+L="1boy, solo, white lion man, furry, lion head, huge flowing white mane, glowing green eyes, muscular, dark green hakama, gold bell necklace"
+O="flooded shrine, shallow water, dusk, red maple leaves, stone lantern"
+A="Hand-drawn 2D anime fight animation. "
+Q=[]
+def s(n,p,b=None,seed=1): Q.append(dict(name=f'{len(Q)+1:02d}_{n}',prompt=p+', '+ST,seed=seed,**({'bewegung':A+b} if b else {})))
+s('rennt',f"{K}, running on water toward viewer, holding katana behind, huge water spray, from below, motion lines, {O}","The masked swordsman sprints over the water straight at the camera at full speed, spray explodes behind him, scarf and hair whip in the wind.")
+s('auge_loewe',"lion eye close-up, extreme close-up, glowing green eye, slit pupil, white fur, no humans, dramatic lighting")
+s('schnitt',f"{K}, swinging katana, red energy slash, crescent slash, water splitting, dynamic pose, side view, {O}","The swordsman swings his katana in one huge arc, a glowing red crescent flies out and splits the water, hair and scarf whip around.")
+s('blockt',f"{L}, outstretched hand toward viewer, open palm, green magic barrier, red energy shattering, calm, from below, {O}","The giant lion man calmly raises one open hand, a green barrier flashes and the red energy shatters into glowing pieces.")
+s('schock',f"{K}, close-up, wide eyes, shocked, sweat, face focus, wind, dark background",seed=2)
+s('stampft',f"{L}, punching ground, huge circular water wave, green shockwave, flying debris, {O}, from above","The lion man slams his fist into the water, a giant ring-shaped wave with green light races outward, stones fly up.")
+s('laternen',f"{K}, jumping, mid-air, slashing, floating stone lanterns, broken stone debris, red energy trail, from below, dusk sky","The swordsman leaps through the air from one flying stone lantern to the next and cuts them in half, debris flies past the camera.")
+s('tritt',f"{K}, flying kick toward viewer, foot focus, foreshortening, speed lines, red aura, dusk sky","The swordsman shoots down toward the camera with a flying kick, red aura burning, speed lines rush past.")
+s('treffer',f"{L}, head turned, hit in face, shockwave, saliva, clenched teeth, impact, mane blown, motion blur, close-up","A massive impact hits the lion man in the face, his head snaps to the side, his mane explodes in the shock wave.")
+s('bruellt',f"{L}, roaring, open mouth, fangs, green shockwave, green aura, mane flowing upward, close-up, from below, dusk sky","The lion man roars at the camera, green shock waves burst from his mouth, his mane flares up like fire.")
+s('kopien',"multiple boys, 5boys, clones, long white hair, black mask covering mouth, red eyes, indigo kimono, red scarf, holding katana, mid-air, attacking, red aura, from below, dusk sky","Five identical masked swordsmen dive down at the camera at the same time with their swords drawn, red ink trails behind them.",seed=3)
+s('glocke',"gold bell, close-up, ringing, green light rings, sound waves, white fur, rope, no humans, still life, glowing")
+s('gefesselt',f"{K}, floating in mid-air, arms spread, bound by glowing green rings, wrists restrained, struggling, clenched eyes, from below, dusk sky, green light","The swordsman hangs helpless in the air, glowing green light rings lock his wrists and ankles, he struggles and cannot move.")
+s('faust',"clenched fist, close-up, white fur hand, claws, green energy, cracks of light, no face, dark background","A huge white furred hand slowly closes into a fist, green energy crackles between the claws.")
+s('sinkt',f"{K}, underwater, sinking, closed eyes, floating hair, air bubbles, light rays from above, red maple leaves, dark blue water, from above","The unconscious swordsman sinks slowly into dark blue water, hair and scarf float weightlessly, bubbles rise, light rays from above.")
+s('auge_auf',"close-up of one eye, extreme close-up, glowing red eye, white hair, underwater, air bubbles, dark, 1boy",seed=4)
+s('greift',"hand grabbing katana handle, close-up, bandaged arm, underwater, red glow, red energy, bubbles, dark water","A bandaged hand grabs the sword handle under water, red light explodes from the blade and lights up the dark water.")
+s('durchbruch',f"{K}, bursting out of water, flying upward, huge water explosion, red aura, glowing katana, water pillars, from below, dusk sky","The swordsman bursts out of the water like a rocket, a gigantic red glowing water column explodes around him.")
+s('klinge',f"1boy, white hair, black mask, katana clash, sword against claw, giant lion paw, sparks, monochrome, greyscale, high contrast, ink, speed lines")
+s('risse',f"{L}, body cracking, glowing green cracks on skin, green light bursting out, screaming, power up, floating rocks, {O}","Glowing green cracks spread over the lion man's body, pieces break off and blinding green light bursts out, rocks rise into the air.")
+s('kugel',f"{L}, arms raised, giant black sphere above head, black hole, green burning edge, lightning, wind, trees bending, from below, wide shot, shrine","The lion man lifts both arms, a gigantic black sphere with a burning green edge grows above him, leaves, stones and water are sucked into it.")
+s('blick',f"{K}, close-up, glaring, determined, glowing red eyes, wind, hair blowing, red light",seed=5)
+s('wasserklinge',f"{K}, holding giant glowing red sword overhead, huge blade made of water, red energy, water spiral, from below, dusk sky, epic","The swordsman lifts his sword, all the water of the lake spirals up around it and becomes one gigantic glowing red blade.")
+s('sturm',f"{K}, charging toward viewer, giant red blade, walls of water on both sides, dry riverbed, stones, speed lines, foreshortening","The swordsman charges straight at the camera between two standing walls of water, his giant red blade glows, stones fly up.")
+s('zusammen',"red energy versus green energy, beam struggle, bright white explosion in center, silhouette of swordsman on left, silhouette of giant on right, lightning, water exploding, split screen, epic","Red and green energy crash into each other, the white explosion in the middle grows, lightning and water fly in all directions.")
+s('blatt',"single red maple leaf, mid-air, close-up, still water, white background, simple background, no humans, reflection, minimalism")
+s('ring',"aerial view, forest from above, giant glowing ring of light, shockwave, clouds, mountains, no humans, scenery, night","A gigantic ring of light races outward over the dark forest, trees bend, clouds are pushed away, camera flies up.")
+s('planet',"earth, planet, space, starry sky, glowing red cracks, glowing green cracks, planet breaking apart, no humans, scenery","Glowing red and green cracks race over the whole planet in space, light breaks out of it, pieces begin to lift off.")
+s('murmel',"stone lion statue, komainu, paw on glass ball, small blue glass marble, close-up of paw, moss, sunny garden, sunlight, no humans, bokeh, peaceful","A peaceful sunny garden, the stone paw of a statue rests on a small blue glass ball, light flickers, a little bird hops past, leaves move gently.")
+s('statue',"stone lion statue, komainu, front view, moss, sunny japanese garden, blue sky, small bird on head, no humans, peaceful, scenery")
+s('statue_auge',"stone lion statue, close-up of face, one eye glowing green, looking at viewer, cracked stone, moss, no humans, dramatic shadow","The stone lion statue suddenly opens one glowing green eye and looks straight into the camera, small stones crumble from its face.")
+json.dump(Q,open('k06.json','w'),indent=1); print(len(Q),'Bilder,',sum('bewegung' in q for q in Q),'Clips',max(len(q['prompt'].split(', ')) for q in Q))
