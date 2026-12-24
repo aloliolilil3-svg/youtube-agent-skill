@@ -1919,7 +1919,8 @@ def _pfiff_luft(k):
 def _leiterpfiff(k, atem: float) -> np.ndarray:
     # El Silbón: Die Sage erzählt, dass er wie eine Tonleiter pfeift (do re mi fa sol la si). Eigene Fassung: sieben kurze Töne
     # aufwärts (D6-Dur), jeder rutscht weich in den nächsten, der letzte bleibt stehen, zittert und kippt einen Viertelton ab.
-    z = k.zeit
+    # Wunsch des Besitzers (24.12.2026): 25 % langsamer (0,75-faches Tempo), gleiche Tonhöhe, gleiche Lautstärke.
+    z = k.zeit / 0.75
     punkte, t0 = [], 0.0
     for i, st in enumerate((0, 2, 4, 5, 7, 9, 11)):
         f = 1174.7 * 2 ** (st / 12)
@@ -1941,14 +1942,16 @@ def _leiterpfiff(k, atem: float) -> np.ndarray:
 @_rezept("silbon")
 def _silbon(k):
     k.treff = 0.03
-    return _hall(_leiterpfiff(k, 0.05), 1.0, 0.22, hell=0.35, samen=81)[:_n(2.5)] * _aus(_t(2.5), 1.9, 0.6)[:, None]
+    y = _hall(_leiterpfiff(k, 0.05), 1.0, 0.22, hell=0.35, samen=81)[:_n(3.2)]
+    return y * _aus(_t(3.3)[:len(y)], len(y) / RATE - 0.65, 0.65)[:, None]
 
 
 @_rezept("silbon_fern")
 def _silbon_fern(k):
     x = _filter(_leiterpfiff(k, 0.01), ("tp", 1900.0), ("hp", 500.0))
     k.treff = 0.06
-    return (0.45 * _hall(_echo(x, 0.37, 0.42, 2, tp=1500.0), 1.8, 0.75, hell=0.2, samen=82))[:_n(2.5)] * _aus(_t(2.5), 1.7, 0.8)[:, None]
+    y = 0.45 * _hall(_echo(x, 0.37, 0.42, 2, tp=1500.0), 1.8, 0.75, hell=0.2, samen=82)[:_n(3.2)]
+    return y * _aus(_t(3.3)[:len(y)], len(y) / RATE - 0.85, 0.85)[:, None]
 
 
 @_rezept("silbon_nah")
