@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 55 · Requisit: 226 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 112 · Motiv: 25 · Körper: 41 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 50 · Übergang: 5
+Stand: Ort: 55 · Requisit: 241 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 112 · Motiv: 25 · Körper: 43 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 50 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2587,6 +2587,16 @@ Glas voller bunter Bonbons mit Deckel. · Größe ≈ 0.35 m · Halten: mit beid
 | `radius` | Zahl (≥ 0.06, ≤ 0.5) | `0.12` |  |
 | `hoehe` | Zahl (≥ 0.1, ≤ 1) | `0.3` |  |
 
+### `bruchschiff`
+
+Holzsegelschiff (7 m lang) mit zwei weißen Segeln, schaukelt auf den Wellen, Bug nach +X. Effekt „oeffnen“ 0→1 = es bricht in der Mitte durch, die Hälften kippen, die Segel reißen ab. · Größe ≈ 7 m · Halten: mit einer Hand · Aliase: `breaking_ship`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `segel` | Farbe | `#fff6e0` | Segel |
+| `holz` | Farbe | `#8a5530` | Rumpf |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | zerbrochen |
+
 ### `bruchschwert`
 
 Großes Klötzchen-Schwert (1.3 m); Effekt „oeffnen“: die Klinge bricht ab und die Spitze fällt herunter. · Größe ≈ 1.3 m · Halten: mit einer Hand · Aliase: `breaking_sword`
@@ -2626,6 +2636,16 @@ Eckiger Weihnachtsbaum in vier quadratischen Etagen mit Würfel-Kugeln, funkelnd
 | `topf` | Farbe | `#c0392b` | Kübel |
 | `lichter` | true/false | `true` | bunte Lichterkette |
 | `girlande` | true/false | `true` | goldene Girlande |
+
+### `dachlos_haus`
+
+Kleines Holzhaus (4 m breit) mit leuchtenden Fenstern, blickt nach +Z. Effekt „oeffnen“ 0→1 = das rote Dach hebt ab, dreht sich und fliegt nach rechts oben davon. · Größe ≈ 5 m · Halten: mit einer Hand · Aliase: `flying_roof_house`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f2e2c0` | Wand |
+| `dach` | Farbe | `#c8402e` | Dach |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Dach weg |
 
 ### `donut`
 
@@ -3004,6 +3024,16 @@ Smartphone mit leuchtendem Bildschirm und eigenem Text (z. B. „1 neue Nachrich
 | `textfarbe` | Farbe | `weiss` |  |
 | `zeigt` | `vorne` \\| `figur` | `vorne` | Bildschirm zeigt nach vorne (zum Zuschauer) oder zur haltenden Figur |
 
+### `hausbriefkasten`
+
+Amerikanischer Briefkasten auf einem Pfosten mit roter Fahne, Öffnung nach +Z. Effekt „oeffnen“ 0→1 = Klappe fällt auf, Fahne geht hoch. „nass“ 1 = Wasser läuft heraus und tropft. · Größe ≈ 1.35 m · Halten: mit einer Hand · Aliase: `mailbox`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#3f6fae` | Kasten |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Klappe |
+| `nass` | Zahl (≥ 0, ≤ 1) | `0` | Wasser läuft heraus |
+
 ### `haustuer`
 
 Haustür mit weißem Rahmen, kleinem Fenster und Messingknauf (1.1 × 2.2 m); öffnet nach innen (−Z) – „offen“ 0–1 oder Effekt „oeffnen“. · Größe ≈ 2.3 m · Halten: mit beiden Händen · Aliase: `eingangstuer`, `front_door`
@@ -3272,6 +3302,16 @@ Aufgeklappter Laptop mit eigenem Bildschirmtext. · Größe ≈ 0.36 m · Halten
 | `farbe` | Farbe | `#c8ccd4` | Gehäuse |
 | `bildschirm` | Farbe | `#3ec1d3` |  |
 
+### `lebens_absperrband`
+
+Gelb-schwarzes Absperrband zwischen zwei Gabeln (Ursprung = Boden Mitte), flattert leicht. · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `crime_tape`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 80 Zeichen) | `CRIME SCENE` | Schrift |
+| `breite` | Zahl (≥ 0.5, ≤ 12) | `4` | Breite (m) |
+| `hoehe` | Zahl (≥ 0.1, ≤ 4) | `0.75` | Höhe des Bands (m) |
+
 ### `lebens_anschluss`
 
 Riesenblick in die Ladebuchse eines Handys (Öffnung zeigt nach +Z, Ursprung = Mitte der Öffnung): Metallrahmen, goldene Kontakte, dunkler Tunnel. „oeffnen“ 0..1 lässt Reiskörner und Staub hineinrutschen, „wasser“ = Tropfen an den Wänden. · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `charging_port`
@@ -3281,6 +3321,16 @@ Riesenblick in die Ladebuchse eines Handys (Öffnung zeigt nach +Z, Ursprung = M
 | `wasser` | true/false | `false` | nasse Wände |
 | `rahmen` | Farbe | `#aeb6c4` | Rahmen |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (0 = sauber, 1 = voller Krümel) |
+
+### `lebens_beweiswand`
+
+Beweisfoto riesengroß (Ursprung = Mitte, Bild nach +Z): drei matschige Früchte – und neben jeder steht dieselbe Banane. „oeffnen“ 0..1 zeichnet rote Kreise und Pfeile um die Banane. · Größe ≈ 2.4 m · Halten: mit beiden Händen · Aliase: `evidence_board`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `breite` | Zahl (≥ 0.3, ≤ 8) | `2.4` | Breite (m) |
+| `text` | Text (≤ 80 Zeichen) | `LAST NIGHT, 3 AM` | Unterschrift |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
 
 ### `lebens_blase`
 
@@ -3315,6 +3365,20 @@ Sofortbild als Beweisfoto: nachts um 3 im Kühlschranklicht mit riesigem Käse e
 | `haare` | Farbe | `#5a3920` | Haare |
 | `hemd` | Farbe | `#2f6fdb` | Hemd |
 
+### `lebens_gas`
+
+Grün-gelbes Reife-Gas als kleine freche Geister-Wölkchen mit Gesicht; steigen auf und schweben nach „zug“. „oeffnen“ 0..1 = wie viele. · Größe ≈ 1.4 m · Halten: mit beiden Händen · Aliase: `ghost_gas`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#b9f03a` | Gas |
+| `anzahl` | Zahl (≥ 1, ≤ 12) | `6` | Wölkchen |
+| `weite` | Zahl (≥ 0.2, ≤ 8) | `2.2` | wie weit (m) |
+| `hoehe` | Zahl (≥ 0.1, ≤ 4) | `1` | wie hoch |
+| `zug` | Zahl (≥ -180, ≤ 180) | `0` | 0 = nach rechts (+X), 90 = nach hinten, 180 = nach links |
+| `beide` | true/false | `false` | nach beiden Seiten |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
 ### `lebens_hahn`
 
 Riesiger Wasserhahn (Ursprung = Auslauf, Strahl nach unten). „oeffnen“ dreht auf; „farbe“ des Wassers (blau = kalt, warm = orange Griff). · Größe ≈ 2 m · Halten: mit beiden Händen · Aliase: `giant_tap`
@@ -3325,6 +3389,15 @@ Riesiger Wasserhahn (Ursprung = Auslauf, Strahl nach unten). „oeffnen“ dreht
 | `griff` | Farbe | `#2f7fe0` | Griff |
 | `fall` | Zahl (≥ 0.1, ≤ 12) | `2` | Strahllänge (m) |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_haken`
+
+Bananen-Ständer aus Holz mit Metallhaken (Ursprung = Boden Mitte; Hakenspitze bei x 0, y = hoehe). · Größe ≈ 2.4 m · Halten: mit beiden Händen · Aliase: `banana_hanger`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoehe` | Zahl (≥ 0.4, ≤ 6) | `2.1` | Höhe des Hakens (m) |
+| `holz` | Farbe | `#c98f55` | Holz |
 
 ### `lebens_hand`
 
@@ -3388,6 +3461,37 @@ Der allererste Knoten beim Schuhebinden, riesig und zweifarbig (Ansicht von +Z, 
 | `tafel` | true/false | `true` | Schuhzunge dahinter |
 | `tafelfarbe` | Farbe | `#f6e7cf` | Zunge |
 | `schuh` | Farbe | `#e0403a` | Schuhrand |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_lupe`
+
+Lupe (Ursprung = Griffmitte, Glas oben). · Größe ≈ 0.9 m · Halten: mit einer Hand · Aliase: `magnifier`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#2b2f3a` | Griff |
+| `kipp` | Zahl (≥ -180, ≤ 180) | `0` | zur Seite kippen (Grad) |
+
+### `lebens_obstschale`
+
+Große Obstschale aus Keramik (Ursprung = Boden Mitte, oben offen, Innenboden auf 0.2 m). · Größe ≈ 2.6 m · Halten: mit beiden Händen · Aliase: `fruit_bowl`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#3f8fc9` | Glasur |
+| `radius` | Zahl (≥ 0.3, ≤ 6) | `1.5` | Radius oben (m) |
+
+### `lebens_papiertuete`
+
+Braune Papiertüte (Ursprung = Boden Mitte, vorne +Z) mit Aufschrift; „oeffnen“ 0..1 rollt sie oben zu (0 = offen, 1 = zu). „hell“ = Schaufenster vorne: man sieht hinein. · Größe ≈ 1.6 m · Halten: mit beiden Händen · Aliase: `paper_bag`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `breite` | Zahl (≥ 0.2, ≤ 6) | `1.7` | Breite (m) |
+| `hoehe` | Zahl (≥ 0.2, ≤ 8) | `1.9` | Höhe (m) |
+| `text` | Text (≤ 80 Zeichen) | "" | Aufschrift |
+| `fenster` | true/false | `false` | Sichtfenster vorne |
+| `wackelt` | Zahl (≥ 0, ≤ 1) | `0` | zappelt |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
 
 ### `lebens_pfanne`
@@ -3519,6 +3623,16 @@ Geburtstagstorte im 3D-Trickfilm-Look: zwei Stockwerke, tropfender Guss, Sahnetu
 | `kerzen` | true/false | `true` | brennende Kerzen |
 | `matsch` | true/false | `false` | plattgedrückte Torte |
 
+### `lebens_umriss`
+
+Kreide-Umriss auf dem Tisch wie im Krimi (liegt flach, Ursprung = Mitte) mit Nummern-Schild. · Größe ≈ 1.4 m · Halten: mit beiden Händen · Aliase: `chalk_outline`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `breite` | Zahl (≥ 0.2, ≤ 6) | `1.4` | Breite (m) |
+| `nummer` | Zahl (≥ 1, ≤ 9) | `1` | Zahl auf dem gelben Schild |
+| `schild` | true/false | `true` | gelbes Schild daneben |
+
 ### `lebens_ventilator`
 
 Tischventilator (Ursprung = Fuß, bläst nach +Z) mit drehenden Flügeln und sichtbaren, weichen Luftstreifen. · Größe ≈ 2.2 m · Halten: mit beiden Händen · Aliase: `desk_fan`
@@ -3608,6 +3722,17 @@ Langer Stock mit zwei Marshmallows an der Spitze (in der Hand, zeigt nach vorn).
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `braun` | Zahl (≥ 0, ≤ 1) | `0.4` | wie stark geröstet |
+
+### `meerriese`
+
+Das Meer steht als Riese auf: Kopf und Schultern (13 m breit, 11 m hoch) aus Wasser-Klötzen mit weißem Schaum, blickt nach +Z. Effekt „oeffnen“ 0 = unter Wasser, 0→1 = steigt aus dem Meer, am Ende gehen zwei leuchtende Augen auf und er grinst. Ursprung = Wasserlinie. · Größe ≈ 13 m · Halten: mit einer Hand · Aliase: `sea_giant`, `the_sea`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+| `farbe` | Farbe | `#1f6fae` | Wasser dunkel |
+| `farbe2` | Farbe | `#3f9fdc` | Wasser hell |
+| `augen` | Farbe | `#eafcff` | Augenlicht |
 
 ### `menge`
 
@@ -3943,6 +4068,16 @@ Weiße Zauberwolke mit rosa-blauen Spiral-Locken zum Draufstehen (1.6 m breit, O
 | `farbe` | Farbe | `#ffffff` | Wolke |
 | `locken` | Farbe | `#ff9fc4` | Spiral-Locken |
 | `schweif` | true/false | `true` | Wolkenfahne nach hinten (−Z) |
+
+### `rennschnecke`
+
+Kleine Block-Schnecke mit Stielaugen, Lächeln und Startnummer am Haus, kriecht (streckt und staucht sich); schaut nach +X. Effekt „oeffnen“ 0→1 = sie winkt mit einem Fühler. · Größe ≈ 0.7 m · Halten: mit beiden Händen · Aliase: `snail`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `haus` | Farbe | `#e0703a` | Schneckenhaus |
+| `farbe` | Farbe | `#f2d08a` | Körper |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | winkt |
 
 ### `riesenpizza`
 
@@ -4749,6 +4884,22 @@ Das Gesicht des Weltalls: zwei stille Monde, die in Wahrheit Augen sind – blin
 | `hof` | Zahl (≥ 0, ≤ 2) | `0.6` | Lichthof um die Monde |
 | `nebel` | Farbe | `#7a4dff` | Schimmer des Gesichts im Nebel |
 
+### `windriese`
+
+Der Wind als Riese (10 m hoch): Wirbelsturm-Körper aus kreisenden Klotz-Ringen mit Kopf, glühenden Augen und zwei Wirbel-Armen, blickt nach +Z, Ursprung = Fuß. Effekt „oeffnen“ je nach „wirkung“: maul = Mund geht auf \| kinder = im Sturm werden rennende Kinder sichtbar \| zerfall = die Ringe fliegen auseinander und lösen sich auf. „laune“ boese \| lachen \| schock \| traurig. · Größe ≈ 10 m · Halten: mit einer Hand · Aliase: `wind_giant`, `the_wind`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laune` | `boese` \\| `lachen` \\| `schock` \\| `traurig` | `boese` | Gesicht |
+| `wirkung` | `maul` \\| `kinder` \\| `zerfall` | `maul` | was „oeffnen“ steuert |
+| `arme` | `haengen` \\| `greifen` \\| `offen` \\| `hoch` | `haengen` | Haltung der Arme |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand von „oeffnen“ |
+| `kinder` | Zahl (≥ 0, ≤ 1) | `0` | rennende Kinder im Sturm fest sichtbar (0 = keine) |
+| `tempo` | Zahl (≥ 0, ≤ 4) | `1` | wie schnell er kreist (0 = steht still) |
+| `farbe` | Farbe | `#cfe3f2` | Klötze hell |
+| `farbe2` | Farbe | `#8fb4d0` | Klötze dunkel |
+| `augen` | Farbe | `#ffffff` | Augenlicht |
+
 ### `wolkendecke`
 
 Dichter Boden aus Wolken (Radius bis 60 m) für Riesen-Kämpfe: Der Effekt „oeffnen“ drückt die Wolken von der Mitte weg und reißt ein rundes Loch auf (Radius „loch“) – wie nach einem gewaltigen Schlag. · Größe ≈ 20 m · Halten: mit einer Hand · Aliase: `cloud_floor`
@@ -4788,6 +4939,17 @@ Aufgeschlagene Zeitung mit Schlagzeile (mit beiden Händen halten). · Größe �
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `titel` | Text (≤ 18 Zeichen) | `TAGESBLATT` | Schlagzeile/Zeitungsname |
+
+### `ziellinie`
+
+Zielbogen: zwei rot-weiße Pfosten, Banner mit Text (Standard FINISH) und Schachbrett-Linie am Boden; steht quer (X), Banner schaut nach +Z. · Größe ≈ 3.6 m · Halten: mit einer Hand · Aliase: `finish_line`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text (≤ 16 Zeichen) | `FINISH` | Banner |
+| `breite` | Zahl (≥ 1.5, ≤ 12) | `4.2` | Abstand der Pfosten (m) |
+| `hoehe` | Zahl (≥ 2, ≤ 8) | `3.4` | Höhe (m) |
+| `farbe` | Farbe | `#d8322c` | Banner |
 
 ### `zornschatten`
 
@@ -7391,6 +7553,29 @@ Sprechendes kleines Auto (Front zur Kamera, Gesicht auf der Front, Frontscheibe 
 | `decke` | true/false | `false` | Abdeckung auf der Scheibe |
 | `schild` | Text (≤ 8 Zeichen) | `BRRR 1` | „-“ = ohne; Nummernschild |
 
+### Körper `ding_banane`
+
+Sprechende Banane (steht als Sichel, 1.25 m), Gesicht vorne in der Mitte. „hut“ = Detektiv-Hut, „flecken“ 0..1 = reif mit braunen Punkten, „schwarz“ 0..1 = Schale dunkel (aus dem Kühlschrank), „mantel“ = Detektiv-Kragen. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#ffd62e` | Schale |
+| `hut` | true/false | `false` | Detektiv-Hut |
+| `hutfarbe` | Farbe | `#7a5230` | Farbe des Huts |
+| `flecken` | Zahl (≥ 0, ≤ 1) | `0` | braune Punkte |
+| `schwarz` | Zahl (≥ 0, ≤ 1) | `0` | dunkle Schale |
+| `kragen` | true/false | `false` | hochgestellter Mantelkragen |
+
 ### Körper `ding_brot`
 
 Toastbrot-Scheibe mit Gesicht; „alt“ = grauer Opa mit weißem Bart, buschigen Brauen, Brille und Krückstock (Brot aus dem Kühlschrank). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -7449,6 +7634,27 @@ Flasche mit Gesicht: „form“ ketchup (rot, weiße Kappe), gel (durchsichtige 
 | `form` | `ketchup` \\| `gel` \\| `spray` | `ketchup` | Art der Flasche |
 | `farbe` | Farbe | `#d9342b` | Farbe |
 | `text` | Text (≤ 14 Zeichen) | `KETCHUP` | Etikett |
+
+### Körper `ding_frucht`
+
+Sprechendes Obst: Avocado, Kiwi, Apfel oder Tomate. „matsch“ 0..1 = zusammengesackt, braun, mit Pfütze (liegt „tot“ da). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `sorte` | `avocado` \\| `kiwi` \\| `apfel` \\| `tomate` | `avocado` | welche Frucht |
+| `matsch` | Zahl (≥ 0, ≤ 1) | `0` | matschig |
+| `farbe` | Farbe |  | eigene Farbe |
+| `fliegen` | true/false | `false` | zwei Fliegen kreisen |
 
 ### Körper `ding_handy`
 

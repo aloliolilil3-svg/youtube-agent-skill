@@ -41,6 +41,13 @@ Wunsch des Besitzers (23.12.2026): Tipps fürs Leben aus dem Alltag. Was macht m
 - Das Metall zieht sich ungleichmäßig zusammen, die Pfanne verzieht sich dauerhaft. Erst abkühlen lassen, dann warmes Wasser. Quellen: [Made In](https://madeincookware.com/blogs/thermal-shock), [Circulon](https://circulon.com/blogs/blog/what-is-thermal-shock), [HuffPost mit Hersteller-Aussage](https://www.huffingtonpost.in/entry/hot-pan-under-water_in_5db7f887e4b02aee7d359682)
 - Tropfentest bei Edelstahl: Tanzt der Wassertropfen, ist die Pfanne heiß genug. Quellen: [Forks Over Knives](https://www.forksoverknives.com/how-tos/make-stainless-steel-pans-nonstick-with-mercury-ball-water-drop-test/), [Popular Science](https://www.popsci.com/diy/make-stainless-steel-non-stick/)
 
+### 105 – Obst-Krimi (die Banane ist die Täterin)
+- Bananen geben viel Ethylen ab, das andere Früchte schneller reifen lässt; empfindliches Obst getrennt lagern. Quellen: [Penn State](https://www.psu.edu/news/agricultural-sciences/story/your-produce-may-be-getting-gassed-refrigerator), [UC Davis](https://postharvest.ucdavis.edu/node/7344)
+- Harte Avocado: Papiertüte, gern mit Banane, ein bis vier Tage bei Raumtemperatur. Wie viel die Banane zusätzlich bringt, ist umstritten, darum sagt der Film nur „then wait“ und nennt keine Zeit. Quellen: [America's Test Kitchen](https://www.americastestkitchen.com/articles/3143-ripen-avocado-faster-with-banana), Gegentest [Fox News](https://www.foxnews.com/food-drink/hard-avocados-heres-the-best-way-to-speed-up-the-ripening-process)
+- Reife Bananen dürfen in den Kühlschrank: Schale wird dunkel, innen bleiben sie gut. Nur reife, nie grüne. Quelle: [America's Test Kitchen](https://www.americastestkitchen.com/how-tos/5863-making-bananas-last)
+- Hinweis: Diese Fakten kommen aus den Zusammenfassungen der Websuche; die Seiten selbst waren aus der Arbeitsumgebung nicht erreichbar.
+- Erdbeeren absichtlich nicht im Film: Sie reifen nach der Ernte nicht nach.
+
 ## Themen für später
 
 **Fakten schon gefunden:**
@@ -55,7 +62,6 @@ Wunsch des Besitzers (23.12.2026): Tipps fürs Leben aus dem Alltag. Was macht m
 - Glasdeckel, der nicht aufgeht: Unterdruck lösen
 - Geschirr vorspülen: braucht die Spülmaschine das?
 - Rucksack packen: Schweres nah an den Rücken
-- Bananen neben anderem Obst: warum alles schneller reift
 
 ## Bausteine (in der Animations-Maschine)
 
