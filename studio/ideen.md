@@ -1861,5 +1861,5 @@ Alles eigene Quatsch-Kämpfer aus „The Loudest Town“ (Nia = Schiedsrichterin
 
 - 122: Kartoffelkönig gegen Sofa (Don Crispo, Huss, Gus, The Mute).
 - 123: One Sock – Lefty (Socke) gegen Klonk (Glocken-Ritter) und Mama Magma (Vulkan-Oma); Lord Stomp hat nur einen kalten Fuß.
-- 124: Die Waschmaschine, die „Next“ flüstert: Was passiert mit allem, was sie verschluckt? Kämpfer treten im Schleudergang an.
+- 124: Die Waschmaschine, die „Next“ flüstert: Was passiert mit allem, was sie verschluckt? Kämpfer treten im Schleudergang an. **Text fertig** (`124-next`): Jeder hat ein Waschetikett mit seiner Schwäche; Gulp jagt niemanden, er sucht Hilfe gegen Fuzz, den Flusenkönig; Pip drückt draußen aus Versehen 60 Grad; Schluss: Nia hat selbst ein Etikett – „property of your shadow“.
 - 125: Der Schatten der Schiedsrichterin fordert Nia selbst heraus – sie muss zum ersten Mal selbst kämpfen.
