@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 24.12.2026, 02:20 UTC*
+*Zuletzt aktualisiert: 24.12.2026, 02:48 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -17,16 +17,15 @@
 
 ## Fertig
 - **Geschickt:** 008–011 (Deutsch), 012, 013 Teil 1–3, 040, 076, 081 Teil 1 + 2, 085, 093 Teil 1–4, 094 Teil 1–3,
-  095, 096, 098, 099 (erster ganz in 3D), 104 Teil 1 + 2 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
+  095, 096, 098, 099 (erster ganz in 3D), 102, 103, 104 Teil 1–3 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
 - **Maschine:** Animation `studio/anim/`, Geräusche `studio/ton/`, englische Gefühls-Stimme (Chatterbox, „Hörprobe 1“)
   mit gemessenen Wortzeiten, Schnitt mit Teil-Karte, Prüfung für Bewegung und Anfang.
 - Tageslauf auf Englisch, Warteschlange, Serien- und Figuren-Datenbank, Freitagsbericht, 72-Stunden-Suche, Marke.
 
 ## In Arbeit (Reihenfolge)
 1. **God of Wrath / Asura** (094, 3 Teile): alle drei Teile geschickt – Serie fertig.
-2. **Kratos** (104, 3 Teile): Teil 1 + 2 geschickt; Teil 3 ist gerechnet, Endprüfung läuft.
-3. **Lebenstipps in 3D** (099–103): 099 geschickt; 102, 103, 101, 100 (in dieser Reihenfolge) werden gerade eingebaut
-   und dann in die Schlange gestellt.
+2. **Kratos** (104, 3 Teile): komplett geschickt.
+3. **Lebenstipps in 3D** (099–103): 099, 102, 103 geschickt; 101 + 100 stehen in der Schlange.
 4. **Monkey King** (093, 6 Teile): Teil 1–4 geschickt; Teil 5 + 6 sind geprüft und stehen in der Schlange.
 
 ## Danach
