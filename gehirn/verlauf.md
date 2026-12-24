@@ -83,3 +83,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-24 04:58 UTC: 24.12.: 105 „There's a KILLER in Your Fruit Bowl“ geschickt. Neu begonnen: 108 Handtuch, 109 Zahn (Ort im Mund), 110 Thor bei den Riesen (2 Teile).
 - 2026-12-24 05:28 UTC: 24.12.: 106 Medusa Teil 1 geschickt. Drehbücher 110 Thor Teil 1+2 und 111 Spülmaschine fertig, warten auf die Stimme.
 - 2026-12-24 06:03 UTC: 24.12.: 106 Medusa Teil 2 geschickt (1:51). 112 Weihnachtsbaum gesprochen und in Arbeit. Neujahrs-Serie 113 (2 Teile) gezeichnet, wartet auf die Stimme.
+- 2026-12-24 06:33 UTC: Film 112 „Durstiger Weihnachtsbaum“ (Lebenstipp, 3D, 59 s) fertig, geprüft (0 zu ruhig, Anfang gut) und geschickt.

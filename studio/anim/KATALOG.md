@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 63 · Requisit: 280 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 133 · Motiv: 25 · Körper: 63 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 65 · Übergang: 5
+Stand: Ort: 64 · Requisit: 285 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 133 · Motiv: 25 · Körper: 65 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 65 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1090,6 +1090,37 @@ Art: **innen** · Standardlicht: `lebens_studio` · Aliase: `giant_floor`
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | über den Boden |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `lebens_buchse`
+
+In der Ladebuchse des Handys (Ding-Welt): runder Metalltunnel, hinten die Zunge mit goldenen Kontakten. „staub“ 0..1 = graue Hosentaschen-Flusen verstopfen alles, 0 = blitzsauber.
+
+Art: **innen** · Standardlicht: `lebens_studio` · Aliase: `inside_charging_port`
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `staub` | Zahl (≥ 0, ≤ 1) | `0` | Flusen |
+| `farbe` | Farbe | `#7f93b8` | Metall |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-0.75,0,0.4]` | 10° | stehen | – | links |
+| `mitte` | `[0,0,0.4]` | 0° | stehen | – | in der Buchse |
+| `rechts` | `[0.75,0,0.4]` | -10° | stehen | – | rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von außen hinein |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3874,6 +3905,24 @@ Ladestecker (Ursprung = Spitze, zeigt nach +Y) mit Kabel, das nach unten weghän
 | `roll` | Zahl (≥ -180, ≤ 180) | `0` | zur Seite rollen (Grad) |
 | `kipp` | Zahl (≥ -180, ≤ 180) | `0` | nach vorn/hinten kippen (Grad) |
 
+### `lebens_kabelrolle`
+
+Ladekabel auf dem Tisch (1.6 m): 0 = wirrer Knoten, 1 = sauber in großen Schlaufen aufgerollt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cable_coil`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f4f6fa` | Kabel |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 Knoten, 1 aufgerollt |
+
+### `lebens_kabelschnitt`
+
+Kabel von innen (2.6 m breit, Nahaufnahme): aufgeschnittene Hülle, darin glänzende Kupferdrähte. oeffnen = die Drähte reißen einer nach dem anderen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `inside_cable`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#f4f6fa` | Hülle |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | gerissen |
+
 ### `lebens_kaese`
 
 Käse-Ecke mit Löchern (Ursprung = Mitte); „biss“ = angebissen. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `giant_cheese`
@@ -3895,6 +3944,15 @@ Dampfender Wasserkessel (Ursprung = Griff oben, Tülle nach +X). „oeffnen“ 0
 | `dampf` | true/false | `true` | Dampf aus der Tülle |
 | `spiegeln` | true/false | `false` | Tülle nach −X |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_kissen`
+
+Großes weiches Kopfkissen (2.4 m breit). oeffnen = darunter wird es heiß (glüht rot, wölbt sich). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `big_pillow`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#cfe0ff` | Bezug |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Hitze |
 
 ### `lebens_klodeckel`
 
@@ -3918,6 +3976,15 @@ Der allererste Knoten beim Schuhebinden, riesig und zweifarbig (Ansicht von +Z, 
 | `tafelfarbe` | Farbe | `#f6e7cf` | Zunge |
 | `schuh` | Farbe | `#e0403a` | Schuhrand |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_leuchte`
+
+Trickfilm-Taschenlampe (1.1 m), zeigt nach links hinten. oeffnen = sie geht an (Lichtkegel). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `big_flashlight`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffb52e` | Gehäuse |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | an |
 
 ### `lebens_lupe`
 
@@ -4129,6 +4196,15 @@ Reihe riesiger Backenzähne auf rosa Zahnfleisch (Hintergrund „im Mund“, 5 m
 | `hoehe` | Zahl (≥ 0.3, ≤ 4) | `1.7` | Zahnhöhe |
 | `luecke` | true/false | `false` | mittlerer Zahn fehlt (dort steht die Figur) |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Schutzschicht |
+
+### `lebens_zahnstocher`
+
+Riesiger Holz-Zahnstocher (2 m), zeigt nach hinten unten. oeffnen = stochert vor und zurück. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `big_toothpick`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e2b878` | Holz |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | stochert |
 
 ### `lebens_zweig`
 
@@ -8414,6 +8490,24 @@ Flasche mit Gesicht: „form“ ketchup (rot, weiße Kappe), gel (durchsichtige 
 | `farbe` | Farbe | `#d9342b` | Farbe |
 | `text` | Text (≤ 14 Zeichen) | `KETCHUP` | Etikett |
 
+### Körper `ding_flusen`
+
+Flusenmonster aus der Hosentasche: graue, wuschelige Kugel aus Fasern mit bunten Fädchen, Krümel und Kassenzettel-Schnipsel. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#8f96a8` | Flusen |
+
 ### Körper `ding_frucht`
 
 Sprechendes Obst: Avocado, Kiwi, Apfel oder Tomate. „matsch“ 0..1 = zusammengesackt, braun, mit Pfütze (liegt „tot“ da). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -8502,6 +8596,27 @@ Sprechende Heizung (1.1 m): weiße Rippen, Drehregler, glüht vor Hitze (heiss) 
 | `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
 | `farbe` | Farbe | `#ffffff` | Lack |
 | `heiss` | true/false | `true` | Hitze-Wellen |
+
+### Körper `ding_kabel`
+
+Sprechendes Ladekabel: heller Stecker mit Metallspitze als Hut, Knickschutz als Hals, langes Kabel als Schwanz mit zweitem Stecker. „bruch“ = am Hals schauen Kupferdrähte heraus, „pflaster“ = Klebeband-Verband, „gluehen“ = heiß. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#f4f6fa` | Stecker und Kabel |
+| `bruch` | Zahl (≥ 0, ≤ 1) | `0` | Kupferdrähte schauen heraus |
+| `pflaster` | true/false | `false` | Klebeband am Hals |
+| `gluehen` | Zahl (≥ 0, ≤ 1) | `0` | heiß (rot) |
 
 ### Körper `ding_knaeuel`
 
