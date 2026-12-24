@@ -132,6 +132,9 @@ Wärme oder ein geheimnisvolles Augenzwinkern.
 **Neu ab 24.12.2026 (Wunsch des Besitzers):**
 - Kämpfe: Ausholen, Treffer, Rückstoß, Trümmer – jeder Treffer hat Gewicht, die Umgebung reagiert, und jeder Kampf kippt mindestens zweimal.
 - Pip, der verirrte Postbote, läuft in jeder neuen Block-Geschichte 1–2 Mal kurz falsch durchs Bild (nie in den ersten 3 Sekunden, nie im wichtigsten Moment).
+- Namens-Sound (Wunsch des Besitzers, 24.12.): Jeder Kämpfer hat einen eigenen Erkennungs-Klang, und der kommt JEDES Mal, wenn sein
+  Name oder sein Ruf gesprochen wird (Wortanker, z. B. `S14~huss`). Immer derselbe Klang je Figur, aus der eigenen Geräusch-Bibliothek
+  gemischt – nie die Original-Tonspur eines Memes. Muster: `studio/drehbuecher/en/122-potato-vs-couch.json`.
 
 ## 4. Hook-Formeln für Sekunde 0–2
 

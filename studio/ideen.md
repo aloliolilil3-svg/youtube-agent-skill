@@ -171,7 +171,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
 | 87 | Our Wind Sleeps Inside a Giant Shell… | aztekisch (Quetzalcoatl) + eigener Gott (Windbriefträger) | anderer | abgeschlossen |
 | 88 | Blow the Feather, and the Giant Bird Comes… | persisch (Simurgh) | anderer | abgeschlossen |
 | 89 ✅ (= 115) | In This World, the Sun Needs a Kid Every Night… | ägyptisch (Ra) | „In this world…“ | Teil 2 |
-| 90 | My Boring Stories Can Put Anyone to Sleep… | griechisch (Argos) | Ich-Form | abgeschlossen |
+| 90 | My Boring Stories Can Put Anyone to Sleep… | griechisch (Argos) | Ich-Form | abgeschlossen; umgesetzt als 121 |
 | 91 | I'm in Charge of the Snow Today… (neu) | eigene Götter (Schneebäckerin) | Ich-Form | abgeschlossen |
 | 92 | My Best Friend Is a Fish. Tomorrow He Leaves… | chinesisch (Drachentor) | Ich-Form | abgeschlossen |
 

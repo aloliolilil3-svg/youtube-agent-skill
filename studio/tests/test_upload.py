@@ -140,6 +140,9 @@ class Handler(http.server.BaseHTTPRequestHandler):
     # -------------------------------------------------- Hilfen
     def reply(self, code, payload=None, headers=None, reason=None):
         body = b"" if payload is None else json.dumps(payload).encode("utf-8")
+        with FAKE.lock:  # vor dem Senden zählen, sonst liest der Test bei Last eine zu kleine Zahl
+            FAKE.log.append((self.command, self.path, code))
+            FAKE.served[code] = FAKE.served.get(code, 0) + 1
         self.send_response(code, reason)
         for key, value in (headers or {}).items():
             self.send_header(key, value)
@@ -148,9 +151,6 @@ class Handler(http.server.BaseHTTPRequestHandler):
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
         self.wfile.write(body)
-        with FAKE.lock:
-            FAKE.log.append((self.command, self.path, code))
-            FAKE.served[code] = FAKE.served.get(code, 0) + 1
 
     def error(self, code, message, reason="badRequest"):
         self.reply(code, {"error": {"code": code, "message": message, "errors": [{"reason": reason}]}})
