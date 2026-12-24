@@ -11,13 +11,20 @@
    "haut": "dunkel",
    "haare": "zwei_dutts",
    "haarfarbe": "#2a1a14",
-   "augenfarbe": "#4a2c1a",
+   "augenfarbe": "#1f6a5a",
    "oberteil": "#ffffff",
    "aermel": "lang",
    "motiv": "streifen",
    "motivfarbe": "#2f9a8c",
    "hose": "#f08a3a",
-   "schuhe": "#2f9a8c"
+   "schuhe": "#2f9a8c",
+   "extras": [
+    "kampfjacke",
+    "neonkopfhoerer",
+    "neonstiefel",
+    "heldenaugen"
+   ],
+   "extra_farbe": "#3af0c8"
   },
   "pip": {
    "name": "Pip",
@@ -2163,9 +2170,9 @@
      "id": "kl",
      "typ": "glockenritter",
      "pos": [
-      0.5,
+      -0.1,
       0,
-      -0.4
+      -0.8
      ],
      "offen": 0,
      "ko": true
@@ -2174,13 +2181,14 @@
      "id": "le",
      "typ": "sockenheld",
      "pos": [
-      1.0,
+      0.85,
       0,
       3.6
      ],
      "offen": 0,
      "miene": "froh",
-     "huepft": true
+     "huepft": true,
+     "groesse": 0.75
     }
    ],
    "effekte": [

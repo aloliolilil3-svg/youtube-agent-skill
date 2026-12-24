@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 75 · Requisit: 355 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
+Stand: Ort: 75 · Requisit: 361 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 155 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 88 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3326,6 +3326,16 @@ Kleines Holzhaus (4 m breit) mit leuchtenden Fenstern, blickt nach +Z. Effekt �
 | `dach` | Farbe | `#c8402e` | Dach |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Dach weg |
 
+### `dezemberriese`
+
+Der gesichtslose Dezember (13 m hoch, Fuß y 0, Blick +Z): riesiger Kapuzenmantel aus dunkelblauen Klötzen mit Eiszapfen, leere Kapuze voller kleiner Sterne, zwei große Hände. karte: true = hält vorsichtig eine winzige Einladung vor der Brust. warm: true = Mantel heller, zwei sanfte Lichter als Augen. oeffnen = beugt sich tief herunter (Kopf vorn bei etwa (0,4,5)). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `december_giant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `karte` | true/false | `false` | hält die Einladung |
+| `warm` | true/false | `false` | freundlich |
+
 ### `ding_umzug`
 
 Umzug der aufgewachten Dinge: Reihen alter Sachen hüpfen im Gleichschritt nach vorn (+Z), Augen glühen orange. oeffnen = sie werden friedlich (warme Augen, frohe Brauen, tanzen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `thing_parade`
@@ -3418,6 +3428,15 @@ Einkaufswagen aus Draht mit rotem Griff. · Größe ≈ 1.05 m · Halten: mit be
 |---|---|---|---|
 | `farbe` | Farbe | `#c8ccd4` | Draht |
 | `griff` | Farbe | `#e0403a` | Griff |
+
+### `einladung`
+
+Große Einladungskarte (2.4 × 2.9 m, Mitte y 1.6, Blick +Z): PARTY! 12 friends, Krone, Kuchen. oeffnen = klappt mit Schwung auf. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `invitation`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `text` | Text | `12 FRIENDS` | zweite Zeile |
 
 ### `eis`
 
@@ -4109,6 +4128,16 @@ Alte Pergament-Karte mit Meer, Insel, roter Punktlinie und großem rotem X, Vord
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `1` | aufgerollt |
+
+### `jahresschreck`
+
+Lustiges Pech-Monster fürs neue Jahr (3–3.6 m hoch, Blick +Z): art grippe (grüner Stachelball mit Thermometer), hausaufgaben (Papierberg mit Bleistift-Armen), montag (Kalenderblatt mit Zähnen), klecks (Tropfen in eigener farbe). oeffnen = wird eingesaugt: schrumpft, dreht sich und verschwindet. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `year_monster`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `grippe` \\| `hausaufgaben` \\| `montag` \\| `klecks` | `grippe` | Sorte |
+| `farbe` | Farbe | `#ff7a3a` | Farbe des Klecks |
 
 ### `kartoffelkoenig`
 
@@ -5014,6 +5043,16 @@ Riesiger Holzeimer voll warmer Milch (2.4 m breit, 2 m hoch) mit Dampf und Herz-
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
+### `mitternachtsglocke`
+
+Große Goldglocke in einem Steinbogen (5 m hoch, Glocke bei y 2.6, Blick +Z). zahl = leuchtende Zahl darüber. oeffnen = schwingt kräftig; kaputt: true = oeffnen lässt sie reißen und in zwei Hälften kippen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `midnight_bell`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `zahl` | Text | `1` | Zahl über der Glocke |
+| `kaputt` | true/false | `false` | zerbricht |
 
 ### `mondauge`
 
@@ -6377,6 +6416,30 @@ Thron aus schwarzem Stein (4.6 m hoch) mit Goldrand, zwei Säulen mit violetten 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `glut` | Zahl (≥ 0, ≤ 3) | `1` | Flammen |
+
+### `traubenschale`
+
+Goldene Schale auf einem Tischchen (Höhe 1.5 m) mit kleinen Trauben, die Gesichter haben; menge 0–12. oeffnen = die Trauben hüpfen nacheinander heraus. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `grape_bowl`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `menge` | ganze Zahl (≥ 0, ≤ 12) | `12` | Anzahl |
+
+### `trauberich`
+
+Laufende Weintraube mit Gesicht, Armen und Beinen (1.25 m hoch, Fuß y 0, Blick +Z). rosine: true = braun und schrumpelig, hut, koffer, laeuft = Beine rennen, miene angst\|froh\|traurig\|frech\|schock. oeffnen = riesiger Mund. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `runaway_grape`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `rosine` | true/false | `false` | Rosine statt Traube |
+| `hut` | true/false | `false` | kleiner Hut |
+| `koffer` | true/false | `false` | winziger Koffer |
+| `hut_ab` | true/false | `false` | oeffnen hebt den Hut statt den Mund aufzureißen |
+| `laeuft` | true/false | `false` | rennt auf der Stelle |
+| `miene` | `angst` \\| `froh` \\| `traurig` \\| `frech` \\| `schock` | `froh` | Gesicht |
+| `farbe` | Farbe | `#8a3ad8` | Traubenfarbe |
 
 ### `trinkhorn`
 

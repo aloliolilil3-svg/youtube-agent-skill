@@ -1,0 +1,7074 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "My 12th Grape Ran Away at Midnight… 🍇",
+ "geschichte": "en/127-grape-ran-away",
+ "zufall": 1271,
+ "figuren": {
+  "luca": {
+   "name": "Luca",
+   "alter": "kind",
+   "groesse": 1.14,
+   "haut": "hell",
+   "haare": "kampfzopf",
+   "haarfarbe": "#c8502a",
+   "augenfarbe": "#2a9a5a",
+   "oberteil": "#fff2d8",
+   "aermel": "lang",
+   "hose": "#3a2a6a",
+   "schuhe": "#3a2a6a",
+   "extras": [
+    "kampfjacke",
+    "neonstiefel",
+    "heldenaugen",
+    "schal"
+   ],
+   "extra_farbe": "#b05aff"
+  },
+  "dez": {
+   "name": "Dez",
+   "alter": "kind",
+   "groesse": 1.02,
+   "haut": "#d8efff",
+   "haare": "heldenmaehne",
+   "haarfarbe": "#ffffff",
+   "augenfarbe": "#3a8ae0",
+   "oberteil": "#5a86e0",
+   "aermel": "lang",
+   "hose": "#3a56b0",
+   "schuhe": "#e8f6ff",
+   "extras": [
+    "heldenaugen",
+    "schal"
+   ],
+   "extra_farbe": "#8ae8ff"
+  },
+  "n1": {
+   "name": "Nachbarin",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#1a1214",
+   "oberteil": "#ffb83a",
+   "hose": "#6a2a5a",
+   "schuhe": "#3a1a2a"
+  },
+  "n2": {
+   "name": "Nachbar",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e8e8f0",
+   "oberteil": "#3a9a7a",
+   "hose": "#4a4a6a",
+   "schuhe": "#3a2a2a"
+  },
+  "n3": {
+   "name": "Kind",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zoepfe",
+   "haarfarbe": "#3a2418",
+   "oberteil": "#ff5a8a",
+   "hose": "#3a4a9a",
+   "schuhe": "#ffffff",
+   "extras": [
+    "heldenaugen"
+   ],
+   "extra_farbe": "#ff8ad0"
+  },
+  "hund": {
+   "name": "Hund",
+   "koerper": "hund",
+   "groesse": 1.35,
+   "fell": "#c08a52",
+   "fell2": "#fff0d8",
+   "muster": "flecken",
+   "halsbandfarbe": "#d8342f"
+  },
+  "pip": {
+   "name": "Pip",
+   "alter": "erwachsen",
+   "groesse": 0.86,
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#e8e0f0",
+   "augenfarbe": "#3a2418",
+   "oberteil": "#ff8a2a",
+   "aermel": "lang",
+   "hose": "#ff8a2a",
+   "schuhe": "#6a4ab8",
+   "extras": [
+    "posttasche",
+    "kompasshut"
+   ],
+   "extra_farbe": "#6a4ab8"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.75,
+      0,
+      1.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.35,
+      0,
+      3.6
+     ],
+     "offen": 0,
+     "laeuft": true,
+     "miene": "angst",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "rennen_zu",
+     "von": 0.03,
+     "dauer": 2.2,
+     "ziel": [
+      0.75,
+      0,
+      4.2
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": 0.03,
+     "dauer": 1.2,
+     "nach": [
+      -0.3,
+      0,
+      5.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.1,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.0,
+       4.2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~one-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.5
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "j1",
+     "typ": "jahresschreck",
+     "pos": [
+      -1.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "montag",
+     "groesse": 0.9
+    },
+    {
+     "id": "j2",
+     "typ": "jahresschreck",
+     "pos": [
+      1.6,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "grippe",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "j1",
+     "von": "S01~one-0.1",
+     "dauer": 1.6,
+     "nach": [
+      -1.0,
+      0,
+      2.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "j2",
+     "von": "S01~one-0.1",
+     "dauer": 1.6,
+     "nach": [
+      1.1,
+      0,
+      2.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "60 SECONDS",
+     "von": "S01~one-0.05",
+     "bis": 3.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       1
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwoelf",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50",
+    "lichter": true
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      -0.95,
+      0,
+      3.4
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ts",
+     "typ": "traubenschale",
+     "pos": [
+      0.45,
+      0,
+      4
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "zeigen",
+     "von": "S02~every-0.2",
+     "dauer": 1.4,
+     "ziel": [
+      0.4,
+      1.2,
+      4.6
+     ],
+     "ausdruck": "stern_augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "12 GRAPES",
+     "von": "S02~twelve-0.2",
+     "bis": 7.12,
+     "text2": "NEW YEAR RULE",
+     "balkenfarbe": "#b05aff",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "monate",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50",
+    "lichter": true
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ts",
+     "typ": "traubenschale",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 = 1 MONTH",
+     "von": "S03-0.03",
+     "bis": 8.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.8,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "springt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "offen": 0,
+     "miene": "frech"
+    },
+    {
+     "id": "js",
+     "typ": "jahresschreck",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "offen": 0,
+     "art": "klecks",
+     "farbe": "#ff7a3a"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": "S04~jumps-0.2",
+     "dauer": 0.5,
+     "nach": [
+      0,
+      0.9,
+      3.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "tr",
+     "von": "S04~eats-0.4",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "js",
+     "von": "S04~eats-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "js",
+     "von": "S04~eats-0.1",
+     "dauer": 0.6,
+     "nach": [
+      0,
+      0.6,
+      2.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YUM. BAD LUCK.",
+     "von": "S04~bad-0.1",
+     "bis": 13.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fehlt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:50",
+    "lichter": true
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ts",
+     "typ": "traubenschale",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "offen": 0,
+     "menge": 11
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "1 GRAPE MISSING",
+     "von": "S05~missing-0.4",
+     "bis": 16.57,
+     "text2": "WARNING",
+     "balkenfarbe": "#ff5a4a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.2,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopft",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.4
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ht",
+     "typ": "haustuer",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0
+    },
+    {
+     "id": "js",
+     "typ": "jahresschreck",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "offen": 0,
+     "art": "klecks",
+     "farbe": "#5a3ad8",
+     "groesse": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "js",
+     "von": "S06-0.05",
+     "dauer": 1.2,
+     "nach": [
+      0,
+      0,
+      0.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S06~knocks-0.1",
+     "bis": 18.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.6
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehle",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:55",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "luca": {
+     "pos": [
+      -0.7,
+      0,
+      3.2
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ts",
+     "typ": "traubenschale",
+     "pos": [
+      0.35,
+      0,
+      4
+     ],
+     "offen": 0,
+     "menge": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "zeigen",
+     "von": "S07-0.05",
+     "dauer": 1.0,
+     "ziel": [
+      0.4,
+      1.3,
+      4.6
+     ],
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elf",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:55",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "kopf_kratzen",
+     "von": "S08-0.05",
+     "dauer": 0.8,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "11",
+     "von": "S08-0.03",
+     "bis": 20.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochmal",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:55",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ts",
+     "typ": "traubenschale",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "offen": 0,
+     "menge": 11
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "GRAPES",
+     "von": "S09-0.05",
+     "bis": 22.07,
+     "start": 0,
+     "ende": 11,
+     "zaehlzeit": 0.6,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.6,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.25,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "immerelf",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:55",
+    "lichter": true
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "panikarme",
+     "von": "S10-0.05",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL 11!",
+     "von": "S10-0.03",
+     "bis": 22.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieht",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.5,
+      0,
+      6.5
+     ],
+     "ausdruck": "baff",
+     "richtung": 190
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.4,
+      0,
+      1
+     ],
+     "offen": 0,
+     "laeuft": true,
+     "miene": "angst",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "zeigen",
+     "von": "S11~saw-0.1",
+     "dauer": 0.9,
+     "ziel": [
+      -0.4,
+      0.8,
+      0
+     ],
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": "S11-0.05",
+     "dauer": 1.3,
+     "nach": [
+      -0.5,
+      0,
+      -1.5
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.5,
+       12.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koffer",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.8,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "laeuft": true,
+     "miene": "angst",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": "S12-0.05",
+     "dauer": 2.9,
+     "nach": [
+      0.5,
+      0,
+      4.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "NUMBER 12",
+     "von": "S12~suitcase-0.4",
+     "bis": 27.92,
+     "text2": "STATUS: ESCAPING",
+     "balkenfarbe": "#b05aff",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       9.0
+      ],
+      "blick": [
+       0,
+       0.9,
+       3.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hey",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "winken",
+     "von": "S13-0.06",
+     "dauer": 0.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEY!",
+     "von": "S13-0.03",
+     "bis": 28.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.4,
+      0,
+      2.8
+     ],
+     "offen": 0,
+     "laeuft": true,
+     "miene": "schock",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "rennen_zu",
+     "von": "S14-0.08",
+     "dauer": 0.9,
+     "ziel": [
+      0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": "S14-0.08",
+     "dauer": 0.81,
+     "nach": [
+      -0.4,
+      0,
+      5.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S14-0.05",
+     "dauer": 0.78
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.05,
+       3.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:56",
+    "lichter": true
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      -2.4,
+      0,
+      1.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -1.0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "laeuft": true,
+     "miene": "angst",
+     "richtung": 70,
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "rennen_zu",
+     "von": "S15-0.08",
+     "dauer": 1.9,
+     "ziel": [
+      1.0,
+      0,
+      1.8
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": "S15-0.08",
+     "dauer": 1.9,
+     "nach": [
+      2.2,
+      0,
+      2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S15-0.05",
+     "dauer": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.6
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "markt",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:56",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -1.6,
+      0.2,
+      3
+     ],
+     "offen": 0,
+     "laeuft": true,
+     "miene": "schock",
+     "richtung": 60,
+     "hut": true,
+     "koffer": true
+    },
+    {
+     "id": "t1",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "id": "ku",
+     "typ": "kuchen",
+     "pos": [
+      0.0,
+      0.8,
+      3
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": "S16-0.08",
+     "dauer": 1.0,
+     "nach": [
+      1.4,
+      1.3,
+      3.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PARKOUR",
+     "von": "S16~market-0.1",
+     "bis": 33.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hund",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "23:57",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "hund": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 70
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -1.3,
+      0,
+      3.3
+     ],
+     "offen": 0,
+     "laeuft": true,
+     "miene": "schock",
+     "richtung": 60,
+     "groesse": 0.5,
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hund",
+     "was": "erschrecken",
+     "von": "S17~dog-0.2",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": "S17-0.08",
+     "dauer": 1.0,
+     "nach": [
+      1.4,
+      0,
+      3.5
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.9,
+       7.8
+      ],
+      "blick": [
+       0,
+       0.8,
+       3.2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pip",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.55,
+      0,
+      3.4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkarte",
+     "an": "pip.haende"
+    },
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.9,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "laeuft": true,
+     "miene": "angst",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S18-0.05",
+     "dauer": 1.8,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": "S18-0.08",
+     "dauer": 1.71,
+     "nach": [
+      -0.75,
+      0,
+      5.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PIP: ALSO LOST",
+     "von": "S18~lost-0.1",
+     "bis": 36.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       3.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnell",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "laeuft": true,
+     "miene": "frech",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": "S19-0.08",
+     "dauer": 1.0,
+     "nach": [
+      0,
+      0,
+      4.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S19-0.05",
+     "dauer": 0.9
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPEED: GRAPE",
+     "von": "S19~fast-0.1",
+     "bis": 37.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#b05aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.8,
+       9.6
+      ],
+      "blick": [
+       0,
+       0.9,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rollt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -1.0,
+      0.1,
+      3
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "laeuft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "tr",
+     "von": "S20-0.08",
+     "dauer": 1.1,
+     "nach": [
+      1.0,
+      0.1,
+      3.4
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       0.8,
+       8.2
+      ],
+      "blick": [
+       0,
+       0.85,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bruecke",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.75,
+      0,
+      -14
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": -60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.55,
+      0,
+      -14
+     ],
+     "offen": 0,
+     "miene": "angst",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "fangsprung",
+     "von": "S21~caught-0.2",
+     "dauer": 0.7,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOT YOU!",
+     "von": "S21~caught-0.1",
+     "bis": 40.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       -6.6
+      ],
+      "blick": [
+       0,
+       1.05,
+       -14
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.55,
+      0,
+      -14
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.0,
+       -10.0
+      ],
+      "blick": [
+       -0.55,
+       0.85,
+       -14
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.75,
+      0,
+      -14
+     ],
+     "ausdruck": "besorgt",
+     "richtung": -40
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.55,
+      0,
+      -14
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "kopf_kratzen",
+     "von": "S23-0.05",
+     "dauer": 1.1,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       -7.0
+      ],
+      "blick": [
+       0,
+       1.05,
+       -14
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weiss",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.3
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.55,
+      0,
+      -14
+     ],
+     "offen": 0,
+     "miene": "angst",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "DECEMBER",
+     "von": "S24~december-0.2",
+     "bis": 45.32,
+     "text2": "HE KNOWS",
+     "balkenfarbe": "#ff5a4a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       0.95,
+       -9.8
+      ],
+      "blick": [
+       -0.5,
+       0.85,
+       -14
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "was",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.3
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "schulterzucken",
+     "von": "S25-0.05",
+     "dauer": 0.9,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       -8.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       -14
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluestert",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.5
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.75,
+      0,
+      -14
+     ],
+     "ausdruck": "besorgt",
+     "richtung": -50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.55,
+      0,
+      -14
+     ],
+     "offen": 0,
+     "miene": "angst",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "gebeugt",
+     "von": "S26-0.05",
+     "dauer": 1.0,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.3,
+       -7.6
+      ],
+      "blick": [
+       0,
+       1.0,
+       -14
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keingesicht",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.7
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.55,
+      0,
+      -14
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO FACE.",
+     "von": "S27~face-0.2",
+     "bis": 49.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       0.9,
+       -10.4
+      ],
+      "blick": [
+       -0.55,
+       0.85,
+       -14
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bong",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": true
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mg",
+     "typ": "mitternachtsglocke",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "zahl": "1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mg",
+     "von": "S28-0.08",
+     "dauer": 0.51,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S28-0.02",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      2.8,
+      3
+     ],
+     "radius": 10,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BONG!",
+     "von": "S28-0.02",
+     "bis": 49.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       10.8
+      ],
+      "blick": [
+       0,
+       3.0,
+       2
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erste",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mg",
+     "typ": "mitternachtsglocke",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0.5,
+     "zahl": "1"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.6,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       3.1,
+       2
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohne",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ts",
+     "typ": "traubenschale",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "offen": 0,
+     "menge": 11
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ts",
+     "von": "S30~started-0.3",
+     "dauer": 1.33,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.7,
+       4
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "grippe",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "js",
+     "typ": "jahresschreck",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "grippe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "js",
+     "von": "S31-0.08",
+     "dauer": 1.4,
+     "nach": [
+      0,
+      0,
+      2.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "JANUARY",
+     "von": "S31+0.1",
+     "bis": 55.17,
+     "text2": "BAD LUCK",
+     "balkenfarbe": "#5ac84a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S31+0.3",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      0.05,
+      2
+     ],
+     "radius": 5,
+     "farbe": "#5ac84a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.1,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       1.8
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gulp1",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.35
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "g1",
+     "typ": "trauberich",
+     "pos": [
+      0.4,
+      0,
+      4.2
+     ],
+     "offen": 0.3,
+     "miene": "frech",
+     "groesse": 0.8
+    },
+    {
+     "id": "js",
+     "typ": "jahresschreck",
+     "pos": [
+      -0.24,
+      0.4,
+      2.0
+     ],
+     "offen": 0,
+     "art": "grippe",
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "g1",
+     "von": "S32-0.08",
+     "dauer": 0.25,
+     "weit": 0.75,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "js",
+     "von": "S32-0.05",
+     "dauer": 0.48,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "js",
+     "von": "S32-0.05",
+     "dauer": 0.45,
+     "nach": [
+      0.4,
+      1.0,
+      4.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GULP!",
+     "von": "S32-0.03",
+     "bis": 55.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       3.6
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "js",
+     "typ": "jahresschreck",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "hausaufgaben"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "js",
+     "von": "S33-0.08",
+     "dauer": 1.4,
+     "nach": [
+      0,
+      0,
+      2.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "FEBRUARY",
+     "von": "S33+0.1",
+     "bis": 57.77,
+     "text2": "BAD LUCK",
+     "balkenfarbe": "#ffc42a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S33+0.3",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      0.05,
+      2
+     ],
+     "radius": 5,
+     "farbe": "#ffc42a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.1,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       1.8
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gulp2",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.35
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "g1",
+     "typ": "trauberich",
+     "pos": [
+      -0.4,
+      0,
+      4.2
+     ],
+     "offen": 0.3,
+     "miene": "frech",
+     "groesse": 0.8
+    },
+    {
+     "id": "js",
+     "typ": "jahresschreck",
+     "pos": [
+      0.24,
+      0.4,
+      2.0
+     ],
+     "offen": 0,
+     "art": "hausaufgaben",
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "g1",
+     "von": "S34-0.08",
+     "dauer": 0.25,
+     "weit": 0.75,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "js",
+     "von": "S34-0.05",
+     "dauer": 0.48,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "js",
+     "von": "S34-0.05",
+     "dauer": 0.45,
+     "nach": [
+      -0.4,
+      1.0,
+      4.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GULP!",
+     "von": "S34-0.03",
+     "bis": 58.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       3.6
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "montag",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "js",
+     "typ": "jahresschreck",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "montag"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "js",
+     "von": "S35-0.08",
+     "dauer": 1.4,
+     "nach": [
+      0,
+      0,
+      2.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "MARCH",
+     "von": "S35+0.1",
+     "bis": 60.37,
+     "text2": "BAD LUCK",
+     "balkenfarbe": "#e0303a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S35+0.3",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      0.05,
+      2
+     ],
+     "radius": 5,
+     "farbe": "#e0303a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.1,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       1.8
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gulp3",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.35
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "g1",
+     "typ": "trauberich",
+     "pos": [
+      0.3,
+      0,
+      4.2
+     ],
+     "offen": 0.3,
+     "miene": "frech",
+     "groesse": 0.8
+    },
+    {
+     "id": "js",
+     "typ": "jahresschreck",
+     "pos": [
+      -0.18,
+      0.4,
+      2.0
+     ],
+     "offen": 0,
+     "art": "montag",
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "g1",
+     "von": "S36-0.08",
+     "dauer": 0.25,
+     "weit": 0.75,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "js",
+     "von": "S36-0.05",
+     "dauer": 0.48,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "js",
+     "von": "S36-0.05",
+     "dauer": 0.45,
+     "nach": [
+      0.3,
+      1.0,
+      4.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GULP!",
+     "von": "S36-0.03",
+     "bis": 60.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       3.6
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elfglocken",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mg",
+     "typ": "mitternachtsglocke",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "zahl": "11"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mg",
+     "von": "S37-0.08",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.4,
+       10.4
+      ],
+      "blick": [
+       0,
+       3.0,
+       2
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elfmonster",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.4
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "j1",
+     "typ": "jahresschreck",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "art": "montag",
+     "groesse": 0.7
+    },
+    {
+     "id": "j2",
+     "typ": "jahresschreck",
+     "pos": [
+      -1.5,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "grippe",
+     "groesse": 0.7
+    },
+    {
+     "id": "j3",
+     "typ": "jahresschreck",
+     "pos": [
+      1.5,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "hausaufgaben",
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "j1",
+     "von": "S38~monsters",
+     "dauer": 0.43,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "j2",
+     "von": "S38~monsters-0.15",
+     "dauer": 0.58,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "j3",
+     "von": "S38~monsters+0.1",
+     "dauer": 0.33,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       2
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruelpser",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "g1",
+     "typ": "trauberich",
+     "pos": [
+      -1.0,
+      0,
+      4
+     ],
+     "offen": 0,
+     "miene": "froh"
+    },
+    {
+     "id": "g2",
+     "typ": "trauberich",
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "offen": 0.35,
+     "miene": "froh"
+    },
+    {
+     "id": "g3",
+     "typ": "trauberich",
+     "pos": [
+      1.0,
+      0,
+      4
+     ],
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BURP ×11",
+     "von": "S39~burps-0.1",
+     "bis": 63.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "puff",
+     "von": "S39~burps",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.4,
+      5.2
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       10.2
+      ],
+      "blick": [
+       0,
+       0.95,
+       4.2
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1,
+    "dunkel": 0.5
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "umschauen",
+     "von": "S40-0.05",
+     "dauer": 1.2,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S40-0.05",
+     "dauer": 1.38,
+     "anzahl": 80
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       -8.2
+      ],
+      "blick": [
+       0,
+       1.14,
+       -14
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bricht",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mg",
+     "typ": "mitternachtsglocke",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "zahl": "12",
+     "kaputt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mg",
+     "von": "S41~broke-0.1",
+     "dauer": 0.53,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S41~broke+0.2",
+     "dauer": 0.23,
+     "pos": [
+      0,
+      0.6,
+      3
+     ],
+     "radius": 12,
+     "farbe": "#8ae8ff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S41~broke+0.2",
+     "dauer": 0.23,
+     "pos": [
+      0,
+      0.05,
+      3
+     ],
+     "radius": 7,
+     "farbe": "#8ae8ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRACK",
+     "von": "S41~broke-0.05",
+     "bis": 66.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       10.8
+      ],
+      "blick": [
+       0,
+       2.8,
+       2
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kommt",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.5,
+      0,
+      11
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      -7,
+      -3
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "erstarren",
+     "von": "S42-0.05",
+     "dauer": 1.8,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "de",
+     "von": "S42-0.1",
+     "dauer": 1.7,
+     "nach": [
+      0,
+      0,
+      -2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "schnee",
+     "von": "S42-0.05",
+     "dauer": 1.68,
+     "anzahl": 120
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.2,
+       20
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 60,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gross",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "DECEMBER",
+     "von": "S43-0.03",
+     "bis": 70.47,
+     "text2": "LEVEL: 12",
+     "balkenfarbe": "#8ae8ff",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S43~church",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.05,
+      3
+     ],
+     "radius": 9,
+     "farbe": "#8ae8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.4,
+       0.6,
+       11
+      ],
+      "blick": [
+       0,
+       3.6,
+       -1
+      ],
+      "pos_ende": [
+       0.6,
+       1.0,
+       16
+      ],
+      "blick_ende": [
+       0,
+       7.6,
+       -1
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohneg",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       9.6,
+       9.6
+      ],
+      "blick": [
+       0,
+       10.9,
+       -1.5
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohnem",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S45-0.03",
+     "dauer": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       10.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       11.2,
+       -1.5
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalt",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "zittern",
+     "von": "S46-0.05",
+     "dauer": 1.1,
+     "ausdruck": "frieren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "kaelte",
+     "von": "S46-0.05",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      0.8,
+      8.4
+     ]
+    },
+    {
+     "typ": "schnee",
+     "von": "S46-0.05",
+     "dauer": 0.78,
+     "anzahl": 90
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       13.0
+      ],
+      "blick": [
+       0,
+       1.14,
+       8
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tueren",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "n1": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ht",
+     "typ": "haustuer",
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "erschrecken",
+     "von": "S47-0.05",
+     "dauer": 0.7,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S47~closed-0.1",
+     "dauer": 0.25,
+     "requisit": "ht",
+     "zu": true
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLAM!",
+     "von": "S47~closed-0.05",
+     "bis": 74.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 0,
+    "dunkel": 0.8
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      6
+     ],
+     "ausdruck": "angst",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "umschauen",
+     "von": "S48-0.05",
+     "dauer": 1.2,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHTS: 0",
+     "von": "S48~dark-0.1",
+     "bis": 75.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.2,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "iss",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.7,
+      0,
+      8
+     ],
+     "ausdruck": "schreien",
+     "richtung": -40
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.55,
+      0,
+      8.2
+     ],
+     "offen": 0,
+     "miene": "angst",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "zeigen",
+     "von": "S49-0.06",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      5,
+      0
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EAT IT!",
+     "von": "S49-0.03",
+     "bis": 77.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       14.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       8
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kannnicht",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       12.4
+      ],
+      "blick": [
+       0,
+       0.82,
+       8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keine",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.7,
+      0,
+      8
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -40
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.55,
+      0,
+      8.2
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "hut": true,
+     "koffer": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "kopf_kratzen",
+     "von": "S51-0.05",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.3,
+       14.0
+      ],
+      "blick": [
+       0,
+       1.1,
+       8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hut",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "hut": true,
+     "koffer": true,
+     "hut_ab": true,
+     "farbe": "#7a3a9a"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "tr",
+     "von": "S52~off-0.35",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S52~off-0.2",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1.5,
+      8.2
+     ],
+     "anzahl": 50,
+     "radius": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       12.2
+      ],
+      "blick": [
+       0,
+       0.82,
+       8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rosine",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "offen": 0.35,
+     "miene": "schock",
+     "rosine": true,
+     "koffer": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S53-0.03",
+     "dauer": 0.18
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S53~raisin",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.8,
+      8
+     ],
+     "radius": 6,
+     "farbe": "#ffb04a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "RAISIN",
+     "von": "S53~raisin-0.1",
+     "bis": 83.17,
+     "text2": "TRUE FORM",
+     "balkenfarbe": "#ffb04a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       12.6
+      ],
+      "blick": [
+       0,
+       0.82,
+       8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "was2",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "erschrecken",
+     "von": "S54-0.06",
+     "dauer": 0.7,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT?!",
+     "von": "S54-0.03",
+     "bis": 83.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "letztes",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "rosine": true,
+     "koffer": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST BEFORE: 2025",
+     "von": "S55~year-0.2",
+     "bis": 85.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       12.6
+      ],
+      "blick": [
+       0,
+       0.82,
+       8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auchweg",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "offen": 0,
+     "miene": "angst",
+     "rosine": true,
+     "koffer": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       12.0
+      ],
+      "blick": [
+       0,
+       0.82,
+       8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "letztes2",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "denken",
+     "von": "S57-0.05",
+     "dauer": 1.0,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       8
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schonmal",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.5,
+      0,
+      11
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "erstarren",
+     "von": "S58-0.05",
+     "dauer": 1.5,
+     "ausdruck": "baff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.4,
+       19
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erinnert",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neongold",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "faust_an_brust",
+     "von": "S59-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S59~remembered",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.4,
+      8.2
+     ],
+     "radius": 6,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "party",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "18:00",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t1",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      3.2
+     ]
+    },
+    {
+     "id": "ku",
+     "typ": "kuchen",
+     "pos": [
+      0,
+      0.8,
+      3.2
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "jubeln",
+     "von": "S60~birthday-0.3",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S60~birthday-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      5,
+      4
+     ],
+     "anzahl": 70
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "BIRTHDAY PARTY",
+     "von": "S60~december-0.2",
+     "bis": 93.02,
+     "text2": "ONE YEAR AGO",
+     "balkenfarbe": "#ff8ad0",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       4.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stuehle",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "18:00",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "s0",
+     "typ": "stuhl",
+     "pos": [
+      1.5,
+      0,
+      5.6
+     ],
+     "richtung": -90
+    },
+    {
+     "id": "s1",
+     "typ": "stuhl",
+     "pos": [
+      -1.5,
+      0,
+      5.6
+     ],
+     "richtung": 90
+    },
+    {
+     "id": "s2",
+     "typ": "stuhl",
+     "pos": [
+      1.5,
+      0,
+      4.449999999999999
+     ],
+     "richtung": -90
+    },
+    {
+     "id": "s3",
+     "typ": "stuhl",
+     "pos": [
+      -1.5,
+      0,
+      4.449999999999999
+     ],
+     "richtung": 90
+    },
+    {
+     "id": "s4",
+     "typ": "stuhl",
+     "pos": [
+      1.5,
+      0,
+      3.3
+     ],
+     "richtung": -90
+    },
+    {
+     "id": "s5",
+     "typ": "stuhl",
+     "pos": [
+      -1.5,
+      0,
+      3.3
+     ],
+     "richtung": 90
+    },
+    {
+     "id": "s6",
+     "typ": "stuhl",
+     "pos": [
+      1.5,
+      0,
+      2.15
+     ],
+     "richtung": -90
+    },
+    {
+     "id": "s7",
+     "typ": "stuhl",
+     "pos": [
+      -1.5,
+      0,
+      2.15
+     ],
+     "richtung": 90
+    },
+    {
+     "id": "s8",
+     "typ": "stuhl",
+     "pos": [
+      1.5,
+      0,
+      1.0
+     ],
+     "richtung": -90
+    },
+    {
+     "id": "s9",
+     "typ": "stuhl",
+     "pos": [
+      -1.5,
+      0,
+      1.0
+     ],
+     "richtung": 90
+    },
+    {
+     "id": "s10",
+     "typ": "stuhl",
+     "pos": [
+      1.5,
+      0,
+      -0.15000000000000036
+     ],
+     "richtung": -90
+    },
+    {
+     "id": "s11",
+     "typ": "stuhl",
+     "pos": [
+      -1.5,
+      0,
+      -0.15000000000000036
+     ],
+     "richtung": 90
+    },
+    {
+     "id": "t1",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      4.6
+     ]
+    },
+    {
+     "id": "t2",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      2.6
+     ]
+    },
+    {
+     "id": "t3",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      0.6
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "CHAIRS",
+     "von": "S61-0.05",
+     "bis": 93.87,
+     "start": 0,
+     "ende": 12,
+     "zaehlzeit": 0.6,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       3.4,
+       13
+      ],
+      "blick": [
+       0,
+       0.6,
+       3
+      ],
+      "pos_ende": [
+       -0.4,
+       2.6,
+       11
+      ],
+      "blick_ende": [
+       0,
+       0.6,
+       3
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "einl",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "19:00",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ei",
+     "typ": "einladung",
+     "pos": [
+      0,
+      0,
+      4
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S62-0.08",
+     "dauer": 0.35,
+     "requisit": "ei"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "21:00",
+    "lichter": true
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "s1",
+     "typ": "stuhl",
+     "pos": [
+      -1.3,
+      0,
+      5
+     ],
+     "richtung": 60
+    },
+    {
+     "id": "s2",
+     "typ": "stuhl",
+     "pos": [
+      1.3,
+      0,
+      5
+     ],
+     "richtung": -60
+    },
+    {
+     "id": "s3",
+     "typ": "stuhl",
+     "pos": [
+      -1.7,
+      0,
+      3
+     ],
+     "richtung": 80
+    },
+    {
+     "id": "s4",
+     "typ": "stuhl",
+     "pos": [
+      1.7,
+      0,
+      3
+     ],
+     "richtung": -80
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "gebeugt",
+     "von": "S63~nobody-0.1",
+     "dauer": 1.2,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S63-0.05",
+     "dauer": 1.08,
+     "anzahl": 60
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GUESTS: 0",
+     "von": "S63~nobody-0.1",
+     "bis": 95.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.8,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.1,
+       3.8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hochsehen",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "anschauen",
+     "von": "S64-0.05",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      9,
+      2
+     ],
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.8,
+       13.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haelt",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "karte": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S65~holding-0.2",
+     "dauer": 1.53,
+     "pos": [
+      0,
+      7.8,
+      3.4
+     ],
+     "anzahl": 60,
+     "radius": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       3.4,
+       14
+      ],
+      "blick": [
+       0,
+       6.4,
+       -1
+      ],
+      "pos_ende": [
+       0.4,
+       7.2,
+       12.4
+      ],
+      "blick_ende": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "winzig",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "karte": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       8.4,
+       8.4
+      ],
+      "blick": [
+       0,
+       8.0,
+       2.9
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meine",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neongold",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "faust_an_brust",
+     "von": "S67-0.05",
+     "dauer": 1.1,
+     "ausdruck": "traurig_traene"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY INVITATION",
+     "von": "S67~invitation-0.2",
+     "bis": 101.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       8
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kam",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -13
+     ],
+     "offen": 0,
+     "karte": true,
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S68-0.05",
+     "dauer": 1.08,
+     "anzahl": 90
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GUESTS: 1",
+     "von": "S68~come-0.1",
+     "bis": 102.82,
+     "text2": "LAST YEAR",
+     "balkenfarbe": "#8ae8ff",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.0,
+       12
+      ],
+      "blick": [
+       0,
+       4.4,
+       -10
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "draussen",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -13
+     ],
+     "offen": 0,
+     "karte": true,
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "schnee",
+     "von": "S69-0.05",
+     "dauer": 2.28,
+     "anzahl": 140
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.4,
+       1.2,
+       4
+      ],
+      "blick": [
+       0,
+       3.8,
+       -12
+      ],
+      "pos_ende": [
+       1.2,
+       1.8,
+       6
+      ],
+      "blick_ende": [
+       0,
+       4.8,
+       -12
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "zugemacht",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ht",
+     "typ": "haustuer",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 1
+    },
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -13
+     ],
+     "offen": 0,
+     "karte": true,
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "kopfschuetteln",
+     "von": "S70-0.05",
+     "dauer": 1.0,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S70~closed-0.1",
+     "dauer": 0.35,
+     "requisit": "ht",
+     "zu": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verrueckt",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "anime_kampfstellung",
+     "von": "S71~craziest-0.2",
+     "dauer": 1.4,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S71~craziest-0.1",
+     "dauer": 1.2
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRAZY PLAN",
+     "von": "S71~craziest-0.1",
+     "bis": 109.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auf",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neongold",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.9,
+      0,
+      3.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 200
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ht",
+     "typ": "haustuer",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0
+    },
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -11
+     ],
+     "offen": 0,
+     "karte": true,
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "tuer_oeffnen",
+     "von": "S72-0.1",
+     "dauer": 0.9,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ht",
+     "von": "S72~opened-0.15",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S72~opened",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      1.2,
+      2.4
+     ],
+     "radius": 6,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.5,
+       9.8
+      ],
+      "blick": [
+       0.1,
+       1.7,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rein",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neongold",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      9
+     ],
+     "ausdruck": "guetig",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "karte": true,
+     "warm": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "arme_ausbreiten",
+     "von": "S73-0.05",
+     "dauer": 1.4,
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.6,
+       16.5
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beugt",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neongold",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.4,
+      0,
+      9.4
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "warm": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "erstarren",
+     "von": "S74-0.05",
+     "dauer": 1.4,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "de",
+     "von": "S74-0.05",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.0,
+       2.0,
+       17
+      ],
+      "blick": [
+       0,
+       4.6,
+       1
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleiner1",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neongold",
+   "figuren": {
+    "luca": {
+     "pos": [
+      1.5,
+      0,
+      5
+     ],
+     "ausdruck": "baff",
+     "richtung": 200
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.5,
+     "warm": true,
+     "groesse": 0.7
+    },
+    {
+     "id": "d2",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      -14,
+      0
+     ],
+     "offen": 0.2,
+     "warm": true,
+     "groesse": 0.42
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "erstarren",
+     "von": "S75-0.05",
+     "dauer": 1.2,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "de",
+     "von": "S75~smaller-0.2",
+     "dauer": 0.25,
+     "nach": [
+      0,
+      -9.799999999999999,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "d2",
+     "von": "S75~smaller-0.1",
+     "dauer": 0.25,
+     "nach": [
+      0,
+      0,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S75~smaller-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      1,
+      1
+     ],
+     "radius": 3.5,
+     "farbe": "#8ae8ff",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.0,
+       14.6
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleiner2",
+   "von": "S76-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neongold",
+   "figuren": {
+    "luca": {
+     "pos": [
+      1.5,
+      0,
+      5
+     ],
+     "ausdruck": "baff",
+     "richtung": 200
+    }
+   },
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.5,
+     "warm": true,
+     "groesse": 0.42
+    },
+    {
+     "id": "d2",
+     "typ": "dezemberriese",
+     "pos": [
+      0,
+      -14,
+      0
+     ],
+     "offen": 0.2,
+     "warm": true,
+     "groesse": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "erstarren",
+     "von": "S76-0.05",
+     "dauer": 1.2,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "de",
+     "von": "S76~smaller-0.2",
+     "dauer": 0.25,
+     "nach": [
+      0,
+      -5.88,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "d2",
+     "von": "S76~smaller-0.1",
+     "dauer": 0.25,
+     "nach": [
+      0,
+      0,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S76~smaller-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      1,
+      1
+     ],
+     "radius": 3.5,
+     "farbe": "#8ae8ff",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       1
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "dez": {
+     "pos": [
+      -0.55,
+      0,
+      6
+     ],
+     "ausdruck": "schuechtern",
+     "richtung": 20
+    },
+    "luca": {
+     "pos": [
+      0.7,
+      0,
+      6
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ge",
+     "typ": "geschenk",
+     "an": "dez.haende"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "dez",
+     "was": "geben",
+     "von": "S77~present-0.4",
+     "dauer": 1.2,
+     "requisit": "ge",
+     "an": "luca",
+     "ausdruck": "schuechtern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S77-0.03",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.8,
+      5
+     ],
+     "radius": 4,
+     "farbe": "#8ae8ff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "schnee",
+     "von": "S77-0.05",
+     "dauer": 2.4,
+     "anzahl": 60
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "DEZ",
+     "von": "S77~kid-0.1",
+     "bis": 120.37,
+     "text2": "THE LAST GUEST",
+     "balkenfarbe": "#8ae8ff",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.4,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.1,
+       6
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spaet",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "dez": {
+     "pos": [
+      -0.6,
+      0,
+      6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 25
+    },
+    "luca": {
+     "pos": [
+      0.65,
+      0,
+      6
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "dez",
+     "was": "verbeugen",
+     "von": "S78-0.05",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       13.0
+      ],
+      "blick": [
+       0,
+       1.15,
+       6
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jahr",
+   "von": "S79-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.5,
+      0,
+      6
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": -25
+    },
+    "dez": {
+     "pos": [
+      -0.5,
+      0,
+      6
+     ],
+     "ausdruck": "freude",
+     "richtung": 25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "umarmen",
+     "von": "S79-0.05",
+     "dauer": 1.2,
+     "ziel": "dez",
+     "ausdruck": "traenen_lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S79~year-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      2.0,
+      6.2
+     ],
+     "anzahl": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 YEAR LATE",
+     "von": "S79~year-0.2",
+     "bis": 123.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       12.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       6
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fenster1",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 0.3
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "dez": {
+     "pos": [
+      -0.5,
+      0,
+      5
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 170
+    },
+    "luca": {
+     "pos": [
+      0.5,
+      0,
+      5
+     ],
+     "ausdruck": "freude",
+     "richtung": 190
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "zeigen",
+     "von": "S80~window-0.1",
+     "dauer": 1.0,
+     "ziel": [
+      4,
+      4,
+      -2
+     ],
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHTS: 1",
+     "von": "S80-0.1",
+     "bis": 124.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       12.0
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fenster10",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 1
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "dez": {
+     "pos": [
+      -0.5,
+      0,
+      5
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 170
+    },
+    "luca": {
+     "pos": [
+      0.5,
+      0,
+      5
+     ],
+     "ausdruck": "jubel",
+     "richtung": 190
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "jubeln",
+     "von": "S81-0.05",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S81~ten",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      2,
+      -3
+     ],
+     "radius": 5,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHTS: ALL!",
+     "von": "S81~ten-0.1",
+     "bis": 125.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       11.0
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadtda",
+   "von": "S82-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:10",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "n1": {
+     "pos": [
+      -1.35,
+      0,
+      3.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 15
+    },
+    "n2": {
+     "pos": [
+      1.35,
+      0,
+      3.4
+     ],
+     "ausdruck": "lachen",
+     "richtung": -15
+    },
+    "n3": {
+     "pos": [
+      0.75,
+      0,
+      5
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    },
+    "dez": {
+     "pos": [
+      -0.7,
+      0,
+      5
+     ],
+     "ausdruck": "freude",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t1",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      2.8
+     ]
+    },
+    {
+     "id": "ku",
+     "typ": "kuchen",
+     "pos": [
+      0,
+      0.8,
+      2.8
+     ],
+     "groesse": 1.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "jubeln",
+     "von": "S82-0.05",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "n3",
+     "was": "hopsen",
+     "von": "S82-0.05",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "n2",
+     "was": "klatschen",
+     "von": "S82-0.05",
+     "dauer": 1.6,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "feuerwerk",
+     "von": "S82~cake-0.3",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      9,
+      -4
+     ]
+    },
+    {
+     "typ": "konfetti",
+     "von": "S82-0.05",
+     "dauer": 2.0,
+     "pos": [
+      0,
+      6,
+      4
+     ],
+     "anzahl": 100
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.8,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       3.6
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koenig",
+   "von": "S83-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:20",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "n3": {
+     "pos": [
+      -1.15,
+      0,
+      3
+     ],
+     "ausdruck": "lachen",
+     "richtung": 20
+    },
+    "dez": {
+     "pos": [
+      1.15,
+      0,
+      3
+     ],
+     "ausdruck": "freude",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t1",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      0,
+      0.8,
+      3
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "rosine": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n3",
+     "was": "verbeugen",
+     "von": "S83~king-0.2",
+     "dauer": 1.0,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "KING RAISIN",
+     "von": "S83~king-0.1",
+     "bis": 130.87,
+     "text2": "PARTY RANK",
+     "balkenfarbe": "#ffb04a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S83-0.05",
+     "dauer": 1.8,
+     "pos": [
+      0,
+      1.9,
+      3.2
+     ],
+     "anzahl": 60,
+     "radius": 1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.45,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtessen",
+   "von": "S84-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:20",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "n2": {
+     "pos": [
+      0.95,
+      0,
+      2.4
+     ],
+     "ausdruck": "lecker",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t1",
+     "typ": "tisch",
+     "pos": [
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.2,
+      0.8,
+      3
+     ],
+     "offen": 0,
+     "miene": "angst",
+     "rosine": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n2",
+     "was": "stupsen",
+     "von": "S84~eat-0.2",
+     "dauer": 1.0,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DON'T EAT",
+     "von": "S84~eat-0.2",
+     "bis": 133.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       8.6
+      ],
+      "blick": [
+       0.1,
+       1.45,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beste",
+   "von": "S85-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:50",
+    "lichter": true
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.55,
+      0,
+      5
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    },
+    "dez": {
+     "pos": [
+      -0.55,
+      0,
+      5
+     ],
+     "ausdruck": "lachen",
+     "richtung": 10
+    },
+    "n1": {
+     "pos": [
+      -1.5,
+      0,
+      3
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    },
+    "n3": {
+     "pos": [
+      1.5,
+      0,
+      3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "tanzen",
+     "von": "S85-0.08",
+     "dauer": 2.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "dez",
+     "was": "tanzen",
+     "von": "S85-0.03",
+     "dauer": 2.2,
+     "ausdruck": "lachen"
+    },
+    {
+     "wer": "n1",
+     "was": "tanzen",
+     "von": "S85-0.03",
+     "dauer": 2.2,
+     "ausdruck": "lachen"
+    },
+    {
+     "wer": "n3",
+     "was": "tanzen",
+     "von": "S85-0.03",
+     "dauer": 2.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "feuerwerk",
+     "von": "S85-0.03",
+     "dauer": 2.0,
+     "pos": [
+      0,
+      9,
+      -4
+     ]
+    },
+    {
+     "typ": "konfetti",
+     "von": "S85-0.03",
+     "dauer": 2.0,
+     "pos": [
+      0,
+      6,
+      5
+     ],
+     "anzahl": 90
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       13.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       4.4
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stunde",
+   "von": "S86-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "01:00",
+    "lichter": true
+   },
+   "licht": "neongold",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "freudendrehung",
+     "von": "S86-0.05",
+     "dauer": 1.4,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YEAR: 1 HOUR OLD",
+     "von": "S86~hour-0.3",
+     "bis": 138.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.14,
+       5
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uhr",
+   "von": "S87-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": true
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       4.4,
+       7
+      ],
+      "blick": [
+       0,
+       9.0,
+       -9
+      ],
+      "pos_ende": [
+       0.1,
+       7.0,
+       4
+      ],
+      "blick_ende": [
+       0,
+       10.4,
+       -9
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "bong13",
+   "von": "S88-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": true
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mg",
+     "typ": "mitternachtsglocke",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "zahl": "13"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mg",
+     "von": "S88-0.08",
+     "dauer": 0.51,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S88-0.02",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      2.8,
+      3
+     ],
+     "radius": 12,
+     "farbe": "#ff5a4a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       10.4
+      ],
+      "blick": [
+       0,
+       3.0,
+       2
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S89-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": true
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.55,
+      0,
+      5
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "dez": {
+     "pos": [
+      -0.55,
+      0,
+      5
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "n1": {
+     "pos": [
+      -1.5,
+      0,
+      3
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "n3": {
+     "pos": [
+      1.5,
+      0,
+      3
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "erstarren",
+     "von": "S89-0.05",
+     "dauer": 1.3,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "n3",
+     "was": "erschrecken",
+     "von": "S89-0.05",
+     "dauer": 0.8,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       13.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       4.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreizehn",
+   "von": "S90-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mg",
+     "typ": "mitternachtsglocke",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0.6,
+     "zahl": "13"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BELL 13",
+     "von": "S90~bell-0.2",
+     "bis": 144.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       3.4,
+       7.8
+      ],
+      "blick": [
+       0,
+       4.6,
+       2
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "finger",
+   "von": "S91-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      0,
+      0,
+      8
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "rosine": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "FINGERS",
+     "von": "S91~counted-0.1",
+     "bis": 146.07,
+     "start": 0,
+     "ende": 13,
+     "zaehlzeit": 0.9,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       12.6
+      ],
+      "blick": [
+       0,
+       0.82,
+       8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "welcher",
+   "von": "S92-0.1",
+   "ort": {
+    "name": "schneeplatz",
+    "uhrzeit": "00:00",
+    "lichter": false
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "luca": {
+     "pos": [
+      0.7,
+      0,
+      8
+     ],
+     "ausdruck": "angst",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tr",
+     "typ": "trauberich",
+     "pos": [
+      -0.55,
+      0,
+      8.2
+     ],
+     "offen": 0,
+     "miene": "angst",
+     "rosine": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "luca",
+     "was": "erstarren",
+     "von": "S92-0.05",
+     "dauer": 1.8,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONTH 13?",
+     "von": "S92~thirteen-0.2",
+     "bis": 148.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       14.0
+      ],
+      "blick": [
+       0,
+       1.1,
+       8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopfen",
+   "von": "S93-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 0,
+    "dunkel": 0.6
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ht",
+     "typ": "haustuer",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S93~knocked",
+     "dauer": 0.74,
+     "pos": [
+      0,
+      1.2,
+      2.5
+     ],
+     "radius": 5,
+     "farbe": "#ff5a4a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S93.ende+0.5",
+   "ort": {
+    "name": "schneegasse",
+    "schnee": 1,
+    "licht": 0,
+    "dunkel": 0.7
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ht",
+     "typ": "haustuer",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0
+    },
+    {
+     "id": "js",
+     "typ": "jahresschreck",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "offen": 0,
+     "art": "klecks",
+     "farbe": "#ff2a5a",
+     "groesse": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ht",
+     "von": "S93.ende+1.2",
+     "dauer": 1.2,
+     "weit": 0.35,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONTH 13 IS HERE",
+     "von": "S93.ende+1.5",
+     "bis": "S93.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
