@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
 <title>Rryum Video-Ordner</title>
-<meta name="claude:search" content="Ein Video-Ordner für den YouTube-Kanal Rryum. Jedes Video hat ein Bild, eine Vorschau, einen Knopf zum Speichern und fertigen Text zum Kopieren: Titel, kurzer Text und Hashtags. Geöffnete Videos werden automatisch markiert. Bildergalerie in Gelb, Schwarz und Rot.">
+<meta name="claude:search" content="Ein Video-Ordner für den YouTube-Kanal Rryum mit allen Videos, die neuesten oben. Jedes Video hat ein Bild, eine Vorschau, einen Knopf zum Speichern und fertigen Text zum Kopieren: Titel, kurzer Text und Hashtags. Geöffnete Videos werden automatisch markiert. Bildergalerie in Gelb, Schwarz und Rot.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;700&display=swap">
 <style>
@@ -37,7 +37,7 @@ dialog::backdrop{background:#120b09d9}
 video{width:100%;max-height:70dvh;aspect-ratio:9/16;background:#120b09;border-radius:14px;display:block;object-fit:contain}
 .inhalt>div{display:grid;gap:14px;align-content:start}
 h2{font-size:clamp(26px,4.5vw,34px)}
-.gross{min-height:56px;font-size:18px;width:100%}.gross.rot{background:var(--rot);color:#fff}
+.gross{min-height:56px;font-size:18px;width:100%}.gross.rot{background:var(--rot);color:#fff}a.gross{display:flex;align-items:center;justify-content:center;border-radius:12px;font-weight:700;text-decoration:none;padding:10px 16px;text-align:center}[hidden]{display:none!important}
 #fort{height:10px;border-radius:5px;background:var(--bg);overflow:hidden}#fort div{height:100%;width:0;background:var(--rot)}
 .block{display:flex;gap:12px;justify-content:space-between;align-items:start;border-top:2px solid var(--bg);padding-top:12px}
 .block p{margin:0;overflow-wrap:anywhere;user-select:text}.block button{flex:none}
@@ -52,7 +52,7 @@ details{border-top:2px solid var(--bg);padding-top:10px}summary{cursor:pointer;f
 <dialog id="fenster" aria-labelledby="titel"><div class="kopf"><button id="zurueck">Vorheriges</button><button id="weiter">Nächstes</button><button id="zu">Schließen</button></div>
 <div class="inhalt"><video id="film" controls playsinline preload="none"></video><div>
 <h2 id="titel"></h2>
-<button class="gross rot" id="fotos">In Fotos sichern</button><div id="fort" hidden><div></div></div><button class="gross" id="speichern">Als Datei speichern</button>
+<a class="gross rot" id="lager" target="_blank" rel="noopener" hidden>Video öffnen und sichern</a><button class="gross rot" id="fotos">In Fotos sichern</button><div id="fort" hidden><div></div></div><button class="gross" id="speichern">Als Datei speichern</button>
 <button class="gross" id="alles">Titel, Text und Hashtags kopieren</button><p id="melde" role="status"></p>
 <div class="block"><p id="t1"></p><button data-k="t1">Titel kopieren</button></div>
 <div class="block"><p id="t2"></p><button data-k="t2">Text kopieren</button></div>
@@ -66,17 +66,17 @@ try{auf=JSON.parse(localStorage.getItem('rryum-auf')||'{}')}catch(e){}
 const merk=()=>{try{localStorage.setItem('rryum-auf',JSON.stringify(auf))}catch(e){}};
 const zeit=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
 const sicht=()=>V.filter(v=>filter=='alle'||(filter=='auf')==!!auf[v.id]);
-function zeichne(){const L=sicht(),n=V.filter(v=>!auf[v.id]).length;$('stand').textContent=n?n+' neu, '+(V.length-n)+' geöffnet':'Alle '+V.length+' Videos geöffnet';
+function zeichne(){const L=sicht(),n=V.filter(v=>!auf[v.id]).length;$('stand').textContent=n?V.length+' Videos: '+n+' neu, '+(V.length-n)+' geöffnet':'Alle '+V.length+' Videos geöffnet';
  $('leer').hidden=L.length>0;$('liste').replaceChildren(...L.map(v=>{const b=document.createElement('button');b.className='v'+(auf[v.id]?' auf':'');b.id='v-'+v.id;
   const s=document.createElement('span'),i=document.createElement('img'),m=document.createElement('b'),d=document.createElement('i'),h=document.createElement('h3');
   i.src='d/'+v.id+'/bild.jpg';i.alt='';i.loading='lazy';m.textContent=auf[v.id]?'✓ Geöffnet':'Neu';d.textContent=zeit(v.sek);h.textContent=v.titel;s.append(i,m,d);b.append(s,h);b.onclick=()=>oeffne(v.id);return b}))}
 async function setze(id,w){if(w)auf[id]=Date.now();else delete auf[id];merk();zeichne();
  if(db)try{await db.doc('status/'+id).set({offen:!!w,zeit:Date.now()})}catch(e){}}
 const teilbar=(()=>{try{return !!navigator.canShare&&navigator.canShare({files:[new File(['x'],'x.mp4',{type:'video/mp4'})]})}catch(e){return false}})();let teilen=teilbar;
-function knopf(){const v=jetzt;if(!v||laedt)return;const da=fertig.id==v.id;for(const i of['fotos','speichern'])$(i).disabled=!v.da;$('fotos').hidden=!teilen;
+function knopf(){const v=jetzt;if(!v||laedt)return;const da=fertig.id==v.id;for(const i of['fotos','speichern'])$(i).disabled=!v.da;$('fotos').hidden=!teilen||!!v.wo;$('speichern').hidden=!!v.wo;$('lager').hidden=!v.wo;if(v.wo)$('lager').href=v.wo+'#'+v.id;
  $('fotos').textContent=!v.da?'Video wird noch hochgeladen':da?'Jetzt in Fotos sichern':'In Fotos sichern ('+v.mb+' MB)';$('speichern').textContent=da?'Jetzt als Datei speichern':'Als Datei speichern'}
 function oeffne(id){jetzt=V.find(v=>v.id==id);if(!jetzt)return;const v=jetzt;$('titel').textContent=$('t1').textContent=v.titel;$('t2').textContent=v.text;$('t3').textContent=v.tags;$('musik').textContent=v.musik;$('melde').textContent='';
- film.pause();film.poster='d/'+id+'/bild.jpg';film.src=v.klein?'d/'+id+'/klein.mp4':(v.urls[0]||'');knopf();if(!dlg.open)dlg.showModal();dlg.scrollTop=0;if(!auf[id])setze(id,true)}
+ film.pause();film.poster='d/'+id+'/bild.jpg';{const q=v.klein?'d/'+id+'/klein.mp4':v.wo?'':(v.urls[0]||'');film.controls=!!q;if(q)film.src=q;else film.removeAttribute('src')}knopf();if(!dlg.open)dlg.showModal();dlg.scrollTop=0;if(!auf[id])setze(id,true)}
 function geh(r){const i=V.indexOf(jetzt)+r;if(V[i])oeffne(V[i].id)}
 async function kopiere(t,was){let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){}$('melde').textContent=ok?was+' kopiert ✓':'Kopieren ging nicht. Text lange antippen und kopieren.'}
 async function lade(v,k){if(fertig.id==v.id)return;laedt=true;for(const i of['fotos','speichern'])$(i).disabled=true;$('fort').hidden=false;
@@ -96,7 +96,8 @@ document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>kopiere($(b.datas
 $('zu').onclick=()=>dlg.close();dlg.onclose=()=>film.pause();$('zurueck').onclick=()=>geh(-1);$('weiter').onclick=()=>geh(1);
 $('neu').onclick=()=>{setze(jetzt.id,false);dlg.close()};
 for(const f of['alle','neu','auf'])$('f-'+f).onclick=()=>{filter=f;for(const g of['alle','neu','auf'])$('f-'+g).setAttribute('aria-pressed',g==f);zeichne()};
-fetch('videos.json').then(r=>r.json()).then(d=>{V=d.videos;document.querySelector('h1').textContent='Rryum Video-Ordner '+d.nr;const a=d.ordner.filter(o=>o.nr!=d.nr);$('andere').replaceChildren(...a.map(o=>{const l=document.createElement('a');l.href=o.url;l.target='_blank';l.rel='noopener';l.textContent='Ordner '+o.nr+' öffnen';return l}));zeichne()}).catch(()=>{$('stand').textContent='Die Liste lädt gerade nicht. Bitte die Seite neu öffnen.'});
+const springe=()=>{const id=decodeURIComponent(location.hash.slice(1));if(id&&V.some(v=>v.id==id))oeffne(id)};addEventListener('hashchange',springe);
+fetch('videos.json').then(r=>r.json()).then(d=>{V=d.videos;document.querySelector('h1').textContent=d.haupt?'Rryum Video-Ordner':'Rryum Video-Lager '+d.nr;const a=d.ordner;$('andere').replaceChildren(...a.map(o=>{const l=document.createElement('a');l.href=o.url;l.target='_blank';l.rel='noopener';l.textContent='Zum Ordner mit allen Videos';return l}));zeichne();springe()}).catch(()=>{$('stand').textContent='Die Liste lädt gerade nicht. Bitte die Seite neu öffnen.'});
 if(window.claude?.use)claude.use('db').then(d=>{if(!d)return;db=d;let erst=true;d.collection('status').onSnapshot(s=>{const fremd={};s.docs.forEach(x=>{fremd[x.id]=x.data()});for(const id in fremd){if(fremd[id].offen)auf[id]=fremd[id].zeit||1;else delete auf[id]}
   if(erst&&!s.metadata?.fromCache){erst=false;for(const id in auf)if(!fremd[id])db.doc('status/'+id).set({offen:true,zeit:auf[id]}).catch(()=>{})}merk();if(V.length)zeichne()},()=>{})}).catch(()=>{});
 }</script></body></html>
