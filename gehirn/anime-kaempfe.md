@@ -35,6 +35,16 @@ Nachtkampf-Video alle 1,3 s, die ruhige Grusel-Folge alle 4 s. Bausteine: dunkle
 nah vor dem Gegenschlag, **ganzer Kampfteil nur in Schwarz-Weiß** (schwarze Leere, weißer Boden), Schmierstreifen bei Schlägen, Spritzer als
 gezeichnete Formen, Einschlag von oben mit Kreisriss, lässiger Block mit einer Hand, am Ende alles riesig (Planet) und dann Stille.
 
+## Beispielvideo vom 24.12.2026 (56 s, quer, nur Format gemessen) und Kampf 06
+Wunsch: „mache mir genau so einen fight mit anderen Charakteren, egal welche, Hauptsache der Kampf ist verdammt spannend“.
+**Aufbau:** 0–2 s Verfolgung, Auge ganz nah · 2–5 s der Held kommt ins Spiel · 5–14 s Schlag, Konter, Schlag (jede Attacke wird beantwortet) ·
+14–24 s der Ruhige blockt alles mit einer Hand · 24–28 s Held hängt gefesselt in der Luft (Tiefpunkt) · 28–33 s er befreit sich, erster echter
+Treffer · 33–36 s zwei Energiekugeln, **Tuschebild in Schwarz-Weiß**, Krater von oben · 36–47 s riesige schwarze Kugel gegen Wasserklinge,
+Augen ganz nah · 47–56 s Punkt, Stille, Kamera rast hoch bis zum Planeten, der zerreißt. **Schnitt:** ca. alle 0,5–1 s, zwei Energiefarben
+(Türkis gegen Lila), ein fester Ort mit Wasser (jeder Tritt spritzt), keine Sprache.
+**Unser Kampf:** `studio/anime/duelle/06-schwert-gegen-steinloewe-higgsfield.txt` (Kuro gegen den Steinlöwen Shishi). Schluss-Twist: Der zerreißende
+Planet ist nur die Kugel unter der Pfote einer Löwen-Statue – und ihr Auge bewegt sich. Preis 125 von 174,25 Credits; **wartet auf Freigabe**.
+
 ## PAUSE (23.12.2026, ca. 20:27 UTC) – gilt zuerst
 Der Look von Clip 1 gefällt dem Besitzer, aber: **vorerst keine Anime-Videos mehr und keine Credits ausgeben.** Erst weitermachen, wenn
 der Besitzer es ausdrücklich sagt. Clip 1 (Kling 4.5), Geschichte 097 und alle Texte bleiben aufgehoben. Danach stünden noch 5 Clips
