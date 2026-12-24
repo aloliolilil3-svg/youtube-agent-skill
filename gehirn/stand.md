@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 24.12.2026, 08:45 UTC*
+*Zuletzt aktualisiert: 24.12.2026, 08:57 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -17,14 +17,14 @@
 
 ## Fertig
 - **Geschickt:** 008–011 (Deutsch), 012, 013 Teil 1–3, 040, 076, 077, 081 Teil 1 + 2, 085, 093 Teil 1–6, 094 Teil 1–3,
-  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 112 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
+  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 111, 112 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
 - **Maschine:** Animation `studio/anim/`, Geräusche `studio/ton/`, englische Gefühls-Stimme (Chatterbox, „Hörprobe 1“)
   mit gemessenen Wortzeiten, Schnitt mit Teil-Karte, Prüfung für Bewegung und Anfang.
 - Tageslauf auf Englisch, Warteschlange, Serien- und Figuren-Datenbank, Freitagsbericht, 72-Stunden-Suche, Marke.
 
 ## In Arbeit (Reihenfolge)
 1. **Red Letter** (107): beide Teile geschickt.
-2. **Lebenstipps in 3D:** 111 Spülmaschine in der Rechenliste; 114 Ladekabel, 116 Mikrowelle, 118 Reißverschluss, 120 Handy mit Fieber: Drehbuch fertig, Stimme folgt.
+2. **Lebenstipps in 3D:** 114 Ladekabel, 116 Mikrowelle, 118 Reißverschluss, 120 Handy mit Fieber: Drehbuch fertig, Stimme folgt.
 3. **Thor and the Giants** (110, 2 Teile): beide in der Rechenliste.
 4. **Everything I Fix Wakes Up** (113, 2 Teile, Silvester/Neujahr): Teil 1 in der Rechenliste, Teil 2 wird gesprochen; am besten 27.–31.12. hochladen.
 5. **The Sun Needs a Kid** (115, 2 Teile, Ägypten), **My Best Friend Is a Fish** (117, Drachentor), **I Broke the Snow** (119, Winter): Drehbücher fertig, Stimmen folgen.
