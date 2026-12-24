@@ -59,3 +59,4 @@ Neueste unten. Format: `- JJJJ-MM-TT: Entscheidung – Grund`.
 - 2026-12-23: Lebenstipps ab 099 im echten 3D-Trickfilm-Look (Wunsch des Besitzers, 23.12.): runde Formen, Glasaugen, weiches Licht, keine Klötze, eigene Maschine ohne Credits. Block-Geschichten bleiben Block.
 - 2026-12-23: Monkey King hat 6 statt 8 Teile, God of Wrath 3 statt 5: weniger, dafür dichtere und spannendere Teile (23.12.).
 - 2026-12-24: Ein Video-Ordner mit allen Videos, Link bleibt für immer gleich (Wunsch des Besitzers)
+- 2026-12-24: Ab sofort ist jedes Video höchstens 1 Minute lang; längere Geschichten kommen in mehreren Parts (Wunsch des Besitzers 24.12.2026).
