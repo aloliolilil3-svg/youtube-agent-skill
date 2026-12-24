@@ -1,0 +1,6578 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Gods Are Scared of My Baby Brother",
+ "geschichte": "en/107-red-letter-2",
+ "zufall": 1072,
+ "figuren": {
+  "hazel": {
+   "name": "Hazel",
+   "alter": "teen",
+   "haut": "hell",
+   "haare": "seitenzopf",
+   "haarfarbe": "#7a4a22",
+   "augenfarbe": "#3f8a3c",
+   "oberteil": "#f7f4ea",
+   "aermel": "kurz",
+   "motiv": "blume",
+   "motivfarbe": "#ff5fa2",
+   "unterteil": "latzhose",
+   "hose": "#3da04c",
+   "schuhe": "#f7cf2d",
+   "extras": [
+    "sommersprossen"
+   ]
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "weiss",
+   "oberteil": "#6aa84f",
+   "aermel": "lang",
+   "hose": "#7a5a3a",
+   "schuhe": "#4a3020",
+   "extras": [
+    "brille",
+    "schnauzbart"
+   ]
+  },
+  "k1": {
+   "name": "Kid with fire",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "schwarz",
+   "oberteil": "#ff7a3c",
+   "aermel": "kurz",
+   "hose": "#3a4a6a",
+   "schuhe": "weiss",
+   "motiv": "blitz"
+  },
+  "k2": {
+   "name": "Kid who floats",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zoepfe",
+   "haarfarbe": "schwarz",
+   "oberteil": "#7fb3ff",
+   "aermel": "kurz",
+   "hose": "#8a5ad0",
+   "schuhe": "gelb",
+   "motiv": "stern"
+  },
+  "sam": {
+   "name": "The Collector",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "glatze",
+   "haarfarbe": "braun",
+   "oberteil": "#2b2350",
+   "aermel": "lang",
+   "hose": "#2b2350",
+   "schuhe": "#4a3020",
+   "extras": [
+    "sternenkapuze",
+    "sammlermantel"
+   ],
+   "extra_farbe": "#2b2350",
+   "groesse": 1.35
+  },
+  "gaertner": {
+   "name": "The Collector",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "strubbel",
+   "haarfarbe": "#c8622a",
+   "oberteil": "#2b2350",
+   "aermel": "lang",
+   "hose": "#2b2350",
+   "schuhe": "#4a3020",
+   "extras": [
+    "sternenkragen",
+    "sammlermantel",
+    "sommersprossen",
+    "lehmflecken"
+   ],
+   "extra_farbe": "#2b2350",
+   "groesse": 1.35,
+   "augenfarbe": "#3f7a3c"
+  }
+ },
+ "szenen": [
+  {
+   "id": "start",
+   "von": 0,
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      2.2,
+      -7
+     ],
+     "hoehe": 11,
+     "loecher": 1,
+     "laune": "traurig"
+    },
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "pos": [
+      0,
+      0.35,
+      6.4
+     ],
+     "haut": "#f7cfa8",
+     "laune": "wach",
+     "groesse": 2.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": 0,
+     "dauer": 2.08,
+     "pos": [
+      0,
+      1.4,
+      7.4
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.22
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGE: 1 DAY",
+     "von": "S01~one-0.1",
+     "bis": 2.07,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.0,
+       10.2
+      ],
+      "blick": [
+       0,
+       2.7,
+       2
+      ],
+      "pos_ende": [
+       0.1,
+       1.0,
+       9.4
+      ],
+      "blick_ende": [
+       0,
+       2.4,
+       2
+      ],
+      "fov": 56
+     }
+    },
+    {
+     "von": "S01~old-0.05",
+     "kamera": {
+      "pos": [
+       0,
+       1.15,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       6.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "himmelszwoelf",
+     "pos": [
+      0,
+      5.5,
+      -12
+     ],
+     "loecher": 1,
+     "laune": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GODS: SCARED",
+     "von": "S02~scared-0.15",
+     "bis": "S03-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S02-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      8,
+      -9
+     ],
+     "farbe": "#cfe0ff",
+     "radius": 5,
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.6,
+       12
+      ],
+      "blick": [
+       0,
+       7.4,
+       -10
+      ],
+      "pos_ende": [
+       0,
+       1.6,
+       10.5
+      ],
+      "blick_ende": [
+       0,
+       8.2,
+       -10
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "niest",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "morgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "haut": "#f7cfa8",
+     "baby": true,
+     "laune": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S03-0.1",
+     "dauer": 1.43,
+     "pos": [
+      0,
+      1.1,
+      0.5
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.35
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S03~sneezed-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      0.95,
+      0.2
+     ],
+     "radius": 0.8,
+     "anzahl": 120
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOO!",
+     "von": "S03~sneezed-0.1",
+     "bis": 5.87,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7de06a",
+     "schraeg": -5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.15,
+       1.6
+      ],
+      "blick": [
+       0,
+       0.95,
+       -0.4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "katze",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "flugkatze",
+     "pos": [
+      0,
+      0.2,
+      4.4
+     ],
+     "hoehe": 1.5,
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S04~cat-0.2",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CAT: AIRBORNE",
+     "von": "S04~fly-0.15",
+     "bis": "S05-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       4.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "toaster",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "morgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "toaster",
+     "pos": [
+      0.8,
+      0.78,
+      0.4
+     ],
+     "groesse": 1.6,
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S05-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "noten",
+     "von": "S05~toaster-0.1",
+     "dauer": 1.13,
+     "pos": [
+      0.8,
+      1.5,
+      0.5
+     ],
+     "anzahl": 10
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LA LA LAAA",
+     "von": "S05~sing-0.15",
+     "bis": "S06-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffd23f",
+     "schraeg": 4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.45,
+       2.3
+      ],
+      "blick": [
+       0.8,
+       1.15,
+       0.3
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dach",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      5.4,
+      -4.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "haende_hoch",
+     "von": "S06~roof-0.3",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA: +5 METERS",
+     "von": "S06~roof-0.15",
+     "bis": "S07-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.6,
+       9.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       -4
+      ],
+      "pos_ende": [
+       0.2,
+       3.2,
+       5.0
+      ],
+      "blick_ende": [
+       0,
+       5.8,
+       -4.6
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "gluecklich",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      5.4,
+      -4.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "tanzen",
+     "von": "S07-0.1",
+     "dauer": 2.0,
+     "ausdruck": "traenen_lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "noten",
+     "von": "S07-0.1",
+     "dauer": 1.6,
+     "pos": [
+      0,
+      7.4,
+      -4.4
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       6.2,
+       -0.6
+      ],
+      "blick": [
+       0,
+       6.4,
+       -4.6
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eine",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "k1": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "anime_siegerpose",
+     "von": "S08-0.1",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S08~one-0.1",
+     "dauer": 0.83,
+     "an": "k1.hand_rechts",
+     "farbe": "#ff8a3c",
+     "staerke": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NORMAL BABY: 1",
+     "von": "S08~one-0.1",
+     "bis": "S09-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.0,
+       2.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verschenkt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "k1": {
+     "pos": [
+      -0.75,
+      0,
+      2.2
+     ],
+     "ausdruck": "wow",
+     "richtung": 20
+    },
+    "k2": {
+     "pos": [
+      0.75,
+      0,
+      2.2
+     ],
+     "ausdruck": "wow",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "haut": "#f7cfa8",
+     "laune": "lachen",
+     "groesse": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "haende_hoch",
+     "von": "S09~gives-0.1",
+     "dauer": 1.2,
+     "ausdruck": "wow"
+    },
+    {
+     "wer": "k2",
+     "was": "schweben",
+     "von": "S09~gives-0.1",
+     "dauer": 1.5,
+     "hoehe": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S09~gives-0.1",
+     "dauer": 1.13,
+     "pos": [
+      0,
+      1.2,
+      3
+     ],
+     "radius": 1.4,
+     "anzahl": 150
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.0,
+       2.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jeder",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "morgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "haut": "#f7cfa8",
+     "baby": true,
+     "laune": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S10-0.1",
+     "dauer": 1.73,
+     "pos": [
+      0,
+      1.1,
+      0.5
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "POWERS GIVEN:",
+     "von": "S10-0.1",
+     "bis": "S11-0.12",
+     "start": 0,
+     "ende": 47,
+     "zaehlzeit": 1.3,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.85
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S10~sneeze-0.1",
+     "dauer": 0.7,
+     "pos": [
+      0,
+      0.95,
+      0.2
+     ],
+     "radius": 0.7,
+     "anzahl": 80
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S10~new-0.1",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      0.95,
+      0.2
+     ],
+     "radius": 0.9,
+     "anzahl": 100
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.2,
+       2.1
+      ],
+      "blick": [
+       0,
+       0.85,
+       -0.4
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "undich",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "schmollen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "schulterzucken",
+     "von": "S11-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schmollen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       4.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichts",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "offene_haende",
+     "von": "S12-0.1",
+     "dauer": 1.2,
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POWERS: 0",
+     "von": "S12~nothing-0.1",
+     "bis": "S13-0.12",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.3,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       4.4
+      ],
+      "fov": 38,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tasse",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.45,
+      0,
+      4.3
+     ],
+     "ausdruck": "genervt",
+     "richtung": 50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zz",
+     "typ": "zahnblume",
+     "pos": [
+      0.45,
+      0,
+      4.3
+     ],
+     "laune": "schlaf",
+     "hoehe": 0.8
+    },
+    {
+     "id": "ts",
+     "typ": "eimer",
+     "an": "hazel.hand_rechts",
+     "groesse": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "gebeugt",
+     "von": "S13~water-0.1",
+     "dauer": 1.5,
+     "tiefe": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S13~plants",
+     "dauer": 0.6,
+     "pos": [
+      0.4,
+      0.1,
+      4.5
+     ],
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       8.2
+      ],
+      "blick": [
+       0,
+       0.95,
+       4.3
+      ],
+      "fov": 38,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoehle",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "brust_trommeln",
+     "von": "S14-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOGA. WATER. PLANT.",
+     "von": "S14~caveman-0.15",
+     "bis": "S15-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       4.4
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kueche",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      -0.7,
+      0,
+      -0.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "winken",
+     "von": "S15-0.1",
+     "dauer": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.4,
+       2.55
+      ],
+      "blick": [
+       -0.6,
+       1.4,
+       -0.5
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stuhl",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      -0.7,
+      0,
+      -0.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sl",
+     "typ": "schulstuhl",
+     "pos": [
+      -0.7,
+      0,
+      -0.35
+     ],
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "hopsen",
+     "von": "S16~big-0.1",
+     "dauer": 0.5
+    },
+    {
+     "wer": "sam",
+     "was": "umschauen",
+     "von": "S16~chair-0.1",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHAIR: HELP",
+     "von": "S16~chair-0.15",
+     "bis": "S17-0.12",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.0,
+       2.6
+      ],
+      "blick": [
+       -0.7,
+       1.05,
+       -0.4
+      ],
+      "fov": 58,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brieftisch",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_nacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "pos": [
+      0.8,
+      0.95,
+      0.4
+     ],
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S17~gold-0.1",
+     "dauer": 1.5,
+     "pos": [
+      0.8,
+      1.2,
+      0.4
+     ],
+     "radius": 0.5,
+     "anzahl": 60
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "gb",
+     "von": "S17-0.1",
+     "dauer": 1.6,
+     "nach": [
+      0.8,
+      1.05,
+      0.5
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       2.4
+      ],
+      "blick": [
+       0.8,
+       1.1,
+       0.4
+      ],
+      "pos_ende": [
+       0.7,
+       1.3,
+       1.9
+      ],
+      "blick_ende": [
+       0.8,
+       1.15,
+       0.4
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "leihen",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -1.12,
+      0,
+      0.1
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 35
+    },
+    "sam": {
+     "pos": [
+      -0.3,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "umschauen",
+     "von": "S18-0.1",
+     "dauer": 1.4,
+     "ausdruck": "besorgt"
+    },
+    {
+     "wer": "sam",
+     "was": "zeigen",
+     "von": "S18~borrow-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      0.8,
+      1.0,
+      0.6
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       1.45,
+       2.6
+      ],
+      "blick": [
+       -0.7,
+       1.42,
+       -0.4
+      ],
+      "fov": 64,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "was",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.7,
+      0,
+      -0.1
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "offene_haende",
+     "von": "S19-0.1",
+     "dauer": 0.7,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.5,
+       1.9
+      ],
+      "blick": [
+       -0.7,
+       1.45,
+       -0.1
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weissnicht",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_nacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      -0.7,
+      0,
+      -0.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "schulterzucken",
+     "von": "S20-0.1",
+     "dauer": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IDK. — THE COLLECTOR",
+     "von": "S20~know-0.2",
+     "bis": "S21-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#b48cff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.8,
+       2.2
+      ],
+      "blick": [
+       -0.7,
+       1.95,
+       -0.6
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kommen",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -1.12,
+      0,
+      0.1
+     ],
+     "ausdruck": "angst",
+     "richtung": 30
+    },
+    "sam": {
+     "pos": [
+      -0.3,
+      0,
+      -0.9
+     ],
+     "ausdruck": "neutral",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "rueckwaerts_zu",
+     "von": "S21~coming-0.1",
+     "dauer": 1.2,
+     "ziel": [
+      -1.3,
+      0,
+      -0.1
+     ],
+     "tempo": 0.5
+    },
+    {
+     "wer": "sam",
+     "was": "zeigen",
+     "von": "S21~coming-0.2",
+     "dauer": 1.8,
+     "ziel": [
+      -0.2,
+      3,
+      1.2
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.4,
+       2.62
+      ],
+      "blick": [
+       -0.7,
+       1.4,
+       -0.4
+      ],
+      "pos_ende": [
+       -0.7,
+       1.5,
+       2.4
+      ],
+      "blick_ende": [
+       -0.7,
+       1.5,
+       -0.4
+      ],
+      "fov": 64
+     }
+    }
+   ]
+  },
+  {
+   "id": "heute",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TONIGHT",
+     "von": "S22-0.1",
+     "bis": 37.62,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "wind",
+     "von": "S22-0.1",
+     "dauer": 0.53,
+     "staerke": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       13.5
+      ],
+      "blick": [
+       0,
+       3.4,
+       -3
+      ],
+      "pos_ende": [
+       0,
+       1.4,
+       12
+      ],
+      "blick_ende": [
+       0,
+       5.4,
+       -3
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwoelf",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.7,
+      0,
+      -0.1
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "erschrecken",
+     "von": "S23-0.1",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOSS FIGHT: x12",
+     "von": "S23~twelve-0.1",
+     "bis": "S24-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       1.5,
+       1.9
+      ],
+      "blick": [
+       -0.7,
+       1.45,
+       -0.1
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riss",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hr",
+     "typ": "himmelsriss",
+     "pos": [
+      0,
+      24,
+      -30
+     ],
+     "laenge": 34,
+     "breite": 6,
+     "neigung": 70,
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "hr",
+     "von": "S24~cracked-0.25",
+     "dauer": 0.68,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S24~cracked-0.05",
+     "dauer": 0.35,
+     "pos": [
+      0,
+      9,
+      -9
+     ],
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       12.5
+      ],
+      "blick": [
+       0,
+       5.2,
+       -6
+      ],
+      "pos_ende": [
+       0.1,
+       1.4,
+       11.4
+      ],
+      "blick_ende": [
+       0,
+       9.2,
+       -8
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "ei",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hr",
+     "typ": "himmelsriss",
+     "pos": [
+      0,
+      20,
+      -26
+     ],
+     "laenge": 34,
+     "breite": 8,
+     "neigung": 70,
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wuerfel_zerfall",
+     "von": "S25-0.1",
+     "dauer": 1.13,
+     "pos": [
+      0,
+      8,
+      -8
+     ],
+     "farben": [
+      "#ffffff",
+      "#cfe0ff",
+      "#ffe9a0"
+     ],
+     "anzahl": 120,
+     "staerke": 3,
+     "blitz": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       11.4
+      ],
+      "blick": [
+       0,
+       8.6,
+       -9
+      ],
+      "fov": 56,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riesen",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      6.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "himmelszwoelf",
+     "pos": [
+      0,
+      5.5,
+      -12
+     ],
+     "loecher": 1,
+     "laune": "ernst"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "rueckwaerts_zu",
+     "von": "S26~looked-0.1",
+     "dauer": 1.4,
+     "ziel": [
+      0.2,
+      0,
+      7.0
+     ],
+     "tempo": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "12 / 12 ONLINE",
+     "von": "S26~giants-0.1",
+     "bis": "S27-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "wind",
+     "von": "S26-0.1",
+     "dauer": 2.33,
+     "staerke": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       12.4
+      ],
+      "blick": [
+       0,
+       5.2,
+       -6
+      ],
+      "pos_ende": [
+       0.1,
+       1.2,
+       11.2
+      ],
+      "blick_ende": [
+       0,
+       6.4,
+       -8
+      ],
+      "fov": 60
+     }
+    }
+   ]
+  },
+  {
+   "id": "fenster",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      1.5,
+      -7
+     ],
+     "hoehe": 10,
+     "loecher": 1,
+     "laune": "boese"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "von": "S27~window-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "farbe": "#bfe0ff",
+     "radius": 0.8,
+     "helligkeit": 0.35,
+     "licht": 0.4,
+     "aufbau": 0.2
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOUND YOU",
+     "von": "S27~window-0.15",
+     "bis": "S28-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       11.5
+      ],
+      "blick": [
+       0,
+       4.8,
+       -5
+      ],
+      "pos_ende": [
+       0,
+       1.3,
+       10.0
+      ],
+      "blick_ende": [
+       0,
+       5.6,
+       -6
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -1.6,
+      0,
+      3.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "rennen_zu",
+     "von": "S28-0.1",
+     "dauer": 1.7,
+     "ziel": [
+      1.5,
+      0,
+      3.9
+     ],
+     "tempo": 2.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S28-0.1",
+     "dauer": 1.2,
+     "an": "hazel",
+     "anzahl": 7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       1.2,
+       8.6
+      ],
+      "blick": [
+       -1.0,
+       1.1,
+       3.6
+      ],
+      "pos_ende": [
+       1.1,
+       1.2,
+       8.4
+      ],
+      "blick_ende": [
+       1.0,
+       1.1,
+       3.8
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "kaesten",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk0",
+     "typ": "hausbriefkasten",
+     "pos": [
+      -1.0,
+      0.2,
+      3.4
+     ]
+    },
+    {
+     "id": "bk1",
+     "typ": "hausbriefkasten",
+     "pos": [
+      0.1,
+      0.2,
+      3.6999999999999997
+     ]
+    },
+    {
+     "id": "bk2",
+     "typ": "hausbriefkasten",
+     "pos": [
+      1.1,
+      0.2,
+      4.0
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bk0",
+     "von": "S29-0.1",
+     "dauer": 0.83,
+     "nach": [
+      -1.8,
+      4.8,
+      4.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "bk1",
+     "von": "S29+0.05",
+     "dauer": 0.68,
+     "nach": [
+      0.3,
+      5.6,
+      3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "bk2",
+     "von": "S29+0.1",
+     "dauer": 0.63,
+     "nach": [
+      2.0,
+      4.4,
+      5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "wind",
+     "von": "S29-0.1",
+     "dauer": 0.83,
+     "staerke": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       3.4
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "autos",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "a1",
+     "typ": "auto",
+     "pos": [
+      -1.5,
+      0,
+      2.4
+     ],
+     "farbe": "#3f7fd8"
+    },
+    {
+     "id": "a2",
+     "typ": "auto",
+     "pos": [
+      2.4,
+      0,
+      0.4
+     ],
+     "farbe": "#e2574c"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "a1",
+     "von": "S30-0.1",
+     "dauer": 0.83,
+     "nach": [
+      2.8,
+      0.5,
+      3.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "a2",
+     "von": "S30-0.1",
+     "dauer": 0.83,
+     "nach": [
+      -2.2,
+      0.3,
+      0.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S30-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      0,
+      2.5
+     ],
+     "anzahl": 8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.1,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       2
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laternen",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "pl0",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      2.6
+     ]
+    },
+    {
+     "id": "pl1",
+     "typ": "parklaterne",
+     "pos": [
+      1.25,
+      0,
+      2.6
+     ]
+    },
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "umschauen",
+     "von": "S31-0.1",
+     "dauer": 1.6,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S31~turned-0.1",
+     "dauer": 1.13,
+     "pos": [
+      -1.1,
+      2.9,
+      3
+     ],
+     "farbe": "#ff5a4a",
+     "staerke": 0.8
+    },
+    {
+     "typ": "leuchten",
+     "von": "S31~turned-0.1",
+     "dauer": 1.13,
+     "pos": [
+      1.1,
+      2.9,
+      3
+     ],
+     "farbe": "#ff5a4a",
+     "staerke": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THEY SEE YOU",
+     "von": "S31~heads-0.1",
+     "bis": "S32-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.7,
+       3.2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohne_dornen",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "angst",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopfschuetteln",
+     "von": "S32-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THORNS: 0",
+     "von": "S32-0.05",
+     "bis": 53.02,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       3.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohne_baeume",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.7
+     ],
+     "ausdruck": "panik",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopfschuetteln",
+     "von": "S33-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TREES: 0",
+     "von": "S33-0.05",
+     "bis": 53.87,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.3,
+       6.9
+      ],
+      "blick": [
+       0,
+       1.3,
+       3.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohne_kraft",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.8000000000000003
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopfschuetteln",
+     "von": "S34-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POWER: 0",
+     "von": "S34-0.05",
+     "bis": 54.72,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       6.5
+      ],
+      "blick": [
+       0,
+       1.3,
+       3.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zweiarme",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "lachen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kuscheln",
+     "von": "S35-0.1",
+     "dauer": 1.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S35~baby-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      1.6,
+      4
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.35,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       3.8
+      ],
+      "pos_ende": [
+       0,
+       1.3,
+       6.2
+      ],
+      "blick_ende": [
+       0,
+       1.2,
+       3.8
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "sackgasse",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "rueckwaerts_zu",
+     "von": "S36-0.1",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      0,
+      1.2
+     ],
+     "tempo": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DEAD END",
+     "von": "S36-0.05",
+     "bis": "S37-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.6
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beugt",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      5.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      2.0,
+      -9
+     ],
+     "hoehe": 11,
+     "loecher": 1,
+     "laune": "boese",
+     "neigung": 0
+    },
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "rueckwaerts_zu",
+     "von": "S37-0.1",
+     "dauer": 1.6,
+     "ziel": [
+      0,
+      0,
+      6.3
+     ],
+     "tempo": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "go",
+     "von": "S37-0.1",
+     "dauer": 1.73,
+     "nach": [
+      0,
+      0.6,
+      -5.2
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       11.4
+      ],
+      "blick": [
+       0,
+       4.6,
+       -5
+      ],
+      "pos_ende": [
+       0.1,
+       0.9,
+       10.4
+      ],
+      "blick_ende": [
+       0,
+       4.4,
+       -5
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0.9,
+      0,
+      6.4
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      -4,
+      -9,
+      -14
+     ],
+     "hoehe": 30,
+     "loecher": 1,
+     "laune": "boese"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "umschauen",
+     "von": "S38-0.1",
+     "dauer": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EYE: XXXXL",
+     "von": "S38~larger-0.1",
+     "bis": "S39-0.12",
+     "bild_y": 0.12,
+     "breite": 0.78,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       11.2
+      ],
+      "blick": [
+       0,
+       5.5,
+       -10
+      ],
+      "pos_ende": [
+       0.1,
+       1.2,
+       10.4
+      ],
+      "blick_ende": [
+       0,
+       6.3,
+       -10
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "gibher",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      0.4,
+      -5.5
+     ],
+     "hoehe": 11,
+     "loecher": 1,
+     "laune": "boese"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIVE HIM TO US",
+     "von": "S39-0.1",
+     "bis": "S40-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#cfe0ff"
+    },
+    {
+     "typ": "wind",
+     "von": "S39-0.1",
+     "dauer": 2,
+     "staerke": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       5.4,
+       -5
+      ],
+      "fov": 54,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beine",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopfschuetteln",
+     "von": "S40-0.1",
+     "dauer": 2.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEGS: OFFLINE",
+     "von": "S40~legs-0.2",
+     "bis": "S41-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       3.6
+      ],
+      "pos_ende": [
+       0.1,
+       0.9,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       0.9,
+       3.6
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopfschuetteln",
+     "von": "S41~no-0.15",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S41~no-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      0.3,
+      3.6
+     ],
+     "farbe": "#7de06a",
+     "radius": 4,
+     "hoehe": 0.3,
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO.",
+     "von": "S41~no-0.08",
+     "bis": "S42-0.12",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       3.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nimmmeine",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "nicken",
+     "von": "S42-0.1",
+     "dauer": 1.0,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.2,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       3.6
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtihn",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      5.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      0.4,
+      -6
+     ],
+     "hoehe": 11,
+     "loecher": 1,
+     "laune": "boese"
+    },
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "anime_stampfen",
+     "von": "S43~him-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S43~him",
+     "dauer": 0.43,
+     "an": "hazel",
+     "farbe": "#7de06a",
+     "radius": 4,
+     "hoehe": 0.3,
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOU CAN’T TAKE HIM",
+     "von": "S43~him-0.1",
+     "bis": "S44-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.7,
+       10.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       -3
+      ],
+      "pos_ende": [
+       0,
+       0.7,
+       9.6
+      ],
+      "blick_ende": [
+       0,
+       3.8,
+       -3
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      0.4,
+      -6
+     ],
+     "hoehe": 11,
+     "loecher": 1,
+     "laune": "ernst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S44-0.1",
+     "dauer": 1.43,
+     "pos": [
+      0,
+      2,
+      3
+     ],
+     "radius": 3,
+     "anzahl": 50
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…",
+     "von": "S44~quiet-0.1",
+     "bis": "S45-0.12",
+     "bild_y": 0.12,
+     "breite": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.4,
+       9.6
+      ],
+      "blick": [
+       0,
+       5.0,
+       -6
+      ],
+      "pos_ende": [
+       0.6,
+       1.5,
+       8.8
+      ],
+      "blick_ende": [
+       0,
+       5.6,
+       -6
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "komisch",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "lachen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "umschauen",
+     "von": "S45-0.1",
+     "dauer": 1.4,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLOT TWIST LOADING…",
+     "von": "S45~weird-0.2",
+     "bis": "S46-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.35,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       3.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      0.4,
+      -6
+     ],
+     "hoehe": 11,
+     "loecher": 1,
+     "laune": "traurig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       7.6
+      ],
+      "blick": [
+       0,
+       6.6,
+       -6
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "traene",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rt",
+     "typ": "riesentropfen",
+     "pos": [
+      0,
+      7,
+      3.6
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "spaehen",
+     "von": "S47-0.1",
+     "dauer": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "rt",
+     "von": "S47-0.1",
+     "dauer": 0.83,
+     "nach": [
+      0,
+      2.7,
+      3.9
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       2.8
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flut",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "pfuetze",
+     "pos": [
+      0,
+      0.05,
+      3.6
+     ],
+     "breite": 8,
+     "tiefe": 8
+    },
+    {
+     "id": "e1",
+     "typ": "ente",
+     "pos": [
+      -1.1,
+      0.15,
+      4.6
+     ]
+    },
+    {
+     "id": "a1",
+     "typ": "auto",
+     "pos": [
+      1.6,
+      0.1,
+      1.6
+     ],
+     "farbe": "#3f7fd8"
+    },
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "lachen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "hopsen",
+     "von": "S48~flooded-0.05",
+     "dauer": 0.6,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S48~flooded-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.1,
+      4
+     ],
+     "staerke": 1.2
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "e1",
+     "von": "S48-0.1",
+     "dauer": 1.73,
+     "nach": [
+      1.1,
+      0.25,
+      5.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WATER DAMAGE: 100 %",
+     "von": "S48~street-0.15",
+     "bis": "S49-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#9fd0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       3.6
+      ],
+      "pos_ende": [
+       -0.2,
+       1.8,
+       8.6
+      ],
+      "blick_ende": [
+       0,
+       1.0,
+       3.6
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtversteh",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      0.4,
+      -6
+     ],
+     "hoehe": 11,
+     "loecher": 1,
+     "laune": "traurig",
+     "putz": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S49-0.1",
+     "dauer": 1.73,
+     "anzahl": 300,
+     "staerke": 1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.5,
+       9.0
+      ],
+      "blick": [
+       0,
+       5.8,
+       -6
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      0.4,
+      -6
+     ],
+     "hoehe": 11,
+     "loecher": 1,
+     "laune": "traurig",
+     "putz": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOD BATTERY: 1 %",
+     "von": "S50~empty-0.15",
+     "bis": "S51-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       6.0,
+       -6
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "naeher",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "gehen_zu",
+     "von": "S51-0.1",
+     "dauer": 0.8,
+     "ziel": [
+      0,
+      0,
+      4.3
+     ],
+     "tempo": 1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       3.8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.2
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "spaehen",
+     "von": "S52-0.1",
+     "dauer": 0.9,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       4.2
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "loecher",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      0.4,
+      -6
+     ],
+     "hoehe": 11,
+     "loecher": 1,
+     "laune": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S53~holes-0.1",
+     "dauer": 1.43,
+     "pos": [
+      1.6,
+      3.4,
+      -3.5
+     ],
+     "farbe": "#cfe0ff",
+     "staerke": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.2,
+       6.0
+      ],
+      "blick": [
+       0,
+       5.6,
+       -6
+      ],
+      "pos_ende": [
+       1.0,
+       2.4,
+       3.0
+      ],
+      "blick_ende": [
+       1.6,
+       3.6,
+       -6
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "verschenkten",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false,
+    "lampe_z": 2.0,
+    "wandfarbe": "#a9c8b0",
+    "bettfarbe": "#7ec88a"
+   },
+   "licht": "innen_nacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "wiege",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "haut": "#f7cfa8",
+     "baby": true,
+     "laune": "schlaf"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S54-0.1",
+     "dauer": 2.6,
+     "pos": [
+      0,
+      1.1,
+      0.5
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.35
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S54~power-0.3",
+     "dauer": 1.63,
+     "pos": [
+      0,
+      1.3,
+      -0.1
+     ],
+     "radius": 0.6,
+     "anzahl": 100
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GODS → BABIES",
+     "von": "S54~baby-0.3",
+     "bis": "S55-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       2.3
+      ],
+      "blick": [
+       0,
+       1.0,
+       -0.4
+      ],
+      "pos_ende": [
+       0,
+       1.3,
+       1.7
+      ],
+      "blick_ende": [
+       0,
+       0.95,
+       -0.4
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "tausend",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "himmelszwoelf",
+     "pos": [
+      0,
+      5.5,
+      -12
+     ],
+     "loecher": 1,
+     "laune": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS:",
+     "von": "S55-0.1",
+     "bis": "S56-0.12",
+     "start": 0,
+     "ende": 1000,
+     "zaehlzeit": 1.2,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.75
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.6,
+       11.6
+      ],
+      "blick": [
+       0,
+       7.4,
+       -10
+      ],
+      "pos_ende": [
+       0.4,
+       1.6,
+       10.6
+      ],
+      "blick_ende": [
+       0,
+       8,
+       -10
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "niezurueck",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "an": "hazel.haende",
+     "haut": "#f7cfa8",
+     "groesse": 0.6,
+     "laune": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopfschuetteln",
+     "von": "S56-0.1",
+     "dauer": 1.4,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THANK YOUS: 0",
+     "von": "S56~nobody-0.1",
+     "bis": "S57-0.12",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       3.8
+      ],
+      "pos_ende": [
+       0,
+       1.4,
+       6.1
+      ],
+      "blick_ende": [
+       0,
+       1.4,
+       3.8
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinbefehl",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      1.0,
+      4.0
+     ],
+     "farbe": "#e8b02a",
+     "kante": "#fff0b0",
+     "siegel": "#a3161c",
+     "gold": "#fff6c8",
+     "leuchten": 0.5,
+     "offen": 1,
+     "groesse": 1.4,
+     "text": "PLEASE"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "gb",
+     "von": "S57-0.1",
+     "dauer": 1.6,
+     "nach": [
+      0,
+      1.2,
+      4.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "funkeln",
+     "von": "S57-0.1",
+     "dauer": 1.5,
+     "pos": [
+      0,
+      1.5,
+      4.6
+     ],
+     "anzahl": 22
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       4.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitten",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "himmelszwoelf",
+     "pos": [
+      0,
+      5.5,
+      -12
+     ],
+     "loecher": 1,
+     "laune": "traurig"
+    },
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "pos": [
+      0,
+      0.35,
+      6.6
+     ],
+     "haut": "#f7cfa8",
+     "laune": "wach",
+     "groesse": 2.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S58-0.1",
+     "dauer": 2.93,
+     "pos": [
+      0,
+      1.4,
+      7.6
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.22
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "12 GODS vs 1 BABY",
+     "von": "S58~twelve-0.1",
+     "bis": "S58~asking-0.1",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "12 GODS + 1 BABY",
+     "von": "S58~asking-0.05",
+     "bis": "S59-0.12",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.9,
+       10.6
+      ],
+      "blick": [
+       0,
+       4.6,
+       -4
+      ],
+      "pos_ende": [
+       0,
+       0.9,
+       9.8
+      ],
+      "blick_ende": [
+       0,
+       4.4,
+       -4
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  },
+  {
+   "id": "schauthoch",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "pos": [
+      0,
+      0.2,
+      4.6
+     ],
+     "haut": "#f7cfa8",
+     "laune": "wach",
+     "groesse": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S59-0.1",
+     "dauer": 1.43,
+     "pos": [
+      0,
+      1.4,
+      5.8
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.22
+    },
+    {
+     "typ": "funkeln",
+     "von": "S59-0.1",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      1.2,
+      4.8
+     ],
+     "anzahl": 16
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.2,
+       7.4
+      ],
+      "blick": [
+       0,
+       0.95,
+       4.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nase",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "pos": [
+      0,
+      0.2,
+      4.6
+     ],
+     "haut": "#f7cfa8",
+     "wirkung": "niesen",
+     "groesse": 1.6,
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S60-0.1",
+     "dauer": 1.13,
+     "pos": [
+      0,
+      1.4,
+      5.8
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.22
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ba",
+     "von": "S60-0.1",
+     "dauer": 1.13,
+     "weit": 0.4,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.05,
+       6.4
+      ],
+      "blick": [
+       0,
+       0.95,
+       4.6
+      ],
+      "fov": 36,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohnein",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "haende_hoch",
+     "von": "S61-0.1",
+     "dauer": 0.7,
+     "ausdruck": "panik"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       3.8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohja",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "jubeln",
+     "von": "S62-0.1",
+     "dauer": 0.8,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.3,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.35,
+       3.8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hatschi",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "wickelbaby",
+     "pos": [
+      0,
+      0.2,
+      4.6
+     ],
+     "haut": "#f7cfa8",
+     "wirkung": "niesen",
+     "groesse": 1.6,
+     "offen": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S63-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      1.4,
+      5.8
+     ],
+     "farbe": "#ffe0b0",
+     "staerke": 0.22
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ba",
+     "von": "S63-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S63-0.02",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      1.0,
+      5.2
+     ],
+     "radius": 2,
+     "anzahl": 220
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S63",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.9,
+      4.8
+     ],
+     "farbe": "#ffd23f",
+     "radius": 5,
+     "hoehe": 0.4,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOO!!!",
+     "von": "S63-0.04",
+     "bis": "S64-0.12",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd23f",
+     "schraeg": -6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.1,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       4.6
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "goldhimmel",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "goldhimmel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "himmelszwoelf",
+     "pos": [
+      0,
+      5.5,
+      -12
+     ],
+     "loecher": 1,
+     "laune": "ernst",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zw",
+     "von": "S64~turned-0.1",
+     "dauer": 0.83,
+     "weit": 0.6,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S64-0.1",
+     "dauer": 1.43,
+     "pos": [
+      0,
+      4,
+      2
+     ],
+     "radius": 5,
+     "anzahl": 200
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       12.4
+      ],
+      "blick": [
+       0,
+       4.6,
+       -6
+      ],
+      "pos_ende": [
+       0,
+       1.4,
+       11
+      ],
+      "blick_ende": [
+       0,
+       7,
+       -9
+      ],
+      "fov": 60
+     }
+    }
+   ]
+  },
+  {
+   "id": "zu",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "goldhimmel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "go",
+     "typ": "sternengott",
+     "pos": [
+      0,
+      0.4,
+      -6
+     ],
+     "hoehe": 11,
+     "loecher": 1,
+     "laune": "traurig",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "go",
+     "von": "S65~closed-0.4",
+     "dauer": 0.83,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       8.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       -6
+      ],
+      "fov": 54,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "torte",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "goldhimmel",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      6.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zw",
+     "typ": "himmelszwoelf",
+     "pos": [
+      0,
+      5.5,
+      -12
+     ],
+     "loecher": 1,
+     "laune": "ernst",
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "jubeln",
+     "von": "S66~cake-0.3",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S66~lit-0.1",
+     "dauer": 2.03,
+     "pos": [
+      0,
+      5,
+      4
+     ],
+     "anzahl": 140
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GODS: 100 %",
+     "von": "S66~birthday-0.2",
+     "bis": "S67-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.2,
+       12
+      ],
+      "blick": [
+       0,
+       5.4,
+       -7
+      ],
+      "pos_ende": [
+       0.3,
+       1.2,
+       11
+      ],
+      "blick_ende": [
+       0,
+       6.4,
+       -8
+      ],
+      "fov": 60
+     }
+    }
+   ]
+  },
+  {
+   "id": "kapuze",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "sam": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sam",
+     "was": "kopfschuetteln",
+     "von": "S67-0.1",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "wind",
+     "von": "S67-0.1",
+     "dauer": 1.8,
+     "staerke": 1.6
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S67~fell-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      2.2,
+      2.4
+     ],
+     "radius": 0.8,
+     "anzahl": 120
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       2.0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gesicht",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "gaertner": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gaertner",
+     "was": "umschauen",
+     "von": "S68-0.1",
+     "dauer": 1.4,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FACE: FOUND",
+     "von": "S68~face-0.1",
+     "bis": "S69-0.12",
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.9,
+       6.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       2.0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprossen",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "gaertner": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "schuechtern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gaertner",
+     "was": "nicken",
+     "von": "S69-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schuechtern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.1,
+       4.9
+      ],
+      "blick": [
+       0,
+       2.15,
+       2.0
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erde",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "gaertner": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gaertner",
+     "was": "kopf_kratzen",
+     "von": "S70-0.1",
+     "dauer": 1.1,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.35,
+       2.1,
+       4.4
+      ],
+      "blick": [
+       0,
+       2.15,
+       2.0
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erstes",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "gaertner": {
+     "pos": [
+      0,
+      0,
+      4.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b1",
+     "typ": "roter_brief",
+     "an": "gaertner.haende"
+    },
+    {
+     "id": "zz",
+     "typ": "zahnblume",
+     "pos": [
+      0.85,
+      0,
+      4.0
+     ],
+     "laune": "lieb",
+     "hoehe": 0.8
+    },
+    {
+     "id": "zy",
+     "typ": "zahnblume",
+     "pos": [
+      -0.85,
+      0,
+      4.0
+     ],
+     "laune": "schlaf",
+     "hoehe": 0.7,
+     "farbe": "#ffb52a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gaertner",
+     "was": "verbeugen",
+     "von": "S71~gave-0.2",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FIRST KID EVER",
+     "von": "S71~first-0.1",
+     "bis": "S72-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       4.2
+      ],
+      "pos_ende": [
+       0,
+       1.4,
+       8.4
+      ],
+      "blick_ende": [
+       0,
+       1.4,
+       4.2
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "jahre",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "gaertner": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kn",
+     "typ": "sternenkanne",
+     "an": "gaertner.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gaertner",
+     "was": "gebeugt",
+     "von": "S72-0.1",
+     "dauer": 1.2,
+     "tiefe": 0.2,
+     "nicken": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1,000 YEARS AGO",
+     "von": "S72~thousand-0.15",
+     "bis": "S73-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keindank",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "gaertner": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gaertner",
+     "was": "kopfschuetteln",
+     "von": "S73-0.1",
+     "dauer": 1.6,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.9,
+       6.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       2.0
+      ],
+      "pos_ende": [
+       0,
+       2.0,
+       5.0
+      ],
+      "blick_ende": [
+       0,
+       2.1,
+       2.0
+      ],
+      "fov": 40
+     }
+    }
+   ]
+  },
+  {
+   "id": "dank",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 60
+    },
+    "gaertner": {
+     "pos": [
+      0.55,
+      0,
+      2.0
+     ],
+     "ausdruck": "baff",
+     "richtung": -35
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "verbeugen_tief",
+     "von": "S74-0.1",
+     "dauer": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S74~did-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      2.0,
+      2.8
+     ],
+     "anzahl": 7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THANK YOU",
+     "von": "S74-0.05",
+     "bis": "S75-0.12",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "gaertner": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gaertner",
+     "was": "faust_an_brust",
+     "von": "S75-0.1",
+     "dauer": 1.0,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S75-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      2.2,
+      2.4
+     ],
+     "radius": 0.8,
+     "anzahl": 60
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       5.2
+      ],
+      "blick": [
+       0,
+       2.05,
+       2.0
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kanne",
+   "von": "S76-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.7,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 60
+    },
+    "gaertner": {
+     "pos": [
+      0.6,
+      0,
+      2.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kn",
+     "typ": "sternenkanne",
+     "an": "gaertner.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gaertner",
+     "was": "zeigen",
+     "von": "S76~gave-0.2",
+     "dauer": 1.6,
+     "ziel": [
+      -0.6,
+      1.2,
+      3.0
+     ]
+    },
+    {
+     "wer": "hazel",
+     "was": "haende_hoch",
+     "von": "S76~watering-0.1",
+     "dauer": 1.0,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "von": "S76~watering-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      1.4,
+      3.2
+     ],
+     "anzahl": 22
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.5
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leerekanne",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kn",
+     "typ": "sternenkanne",
+     "pos": [
+      0.0,
+      1.0,
+      4.2
+     ],
+     "leer": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopf_kratzen",
+     "von": "S77-0.1",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kn",
+     "von": "S77-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EMPTY?!",
+     "von": "S77~empty-0.1",
+     "bis": "S78-0.12",
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       3.8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "immerleer",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "strasse_vorstadt"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "gaertner": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gaertner",
+     "was": "nicken",
+     "von": "S78-0.1",
+     "dauer": 1.2,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.95,
+       5.4
+      ],
+      "blick": [
+       0,
+       2.05,
+       2.0
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niekanne",
+   "von": "S79-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "gaertner": {
+     "pos": [
+      -0.6,
+      0,
+      3.8
+     ],
+     "ausdruck": "guetig",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zz",
+     "typ": "zahnblume",
+     "pos": [
+      0.7,
+      0,
+      4.2
+     ],
+     "laune": "lieb",
+     "hoehe": 0.9,
+     "offen": 0
+    },
+    {
+     "id": "zy",
+     "typ": "zahnblume",
+     "pos": [
+      0.1,
+      0,
+      4.8
+     ],
+     "laune": "lieb",
+     "hoehe": 0.6,
+     "farbe": "#a45cff",
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gaertner",
+     "was": "hand_oeffnen",
+     "von": "S79-0.1",
+     "dauer": 1.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zz",
+     "von": "S79~flowers-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "zy",
+     "von": "S79~flowers+0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S79-0.1",
+     "dauer": 1.8,
+     "pos": [
+      0.4,
+      0.8,
+      4.6
+     ],
+     "radius": 0.9,
+     "anzahl": 70
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.5,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       4.0
+      ],
+      "pos_ende": [
+       0.2,
+       1.4,
+       8.8
+      ],
+      "blick_ende": [
+       0,
+       1.35,
+       4.0
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "samen",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tp",
+     "typ": "zahnblume",
+     "pos": [
+      0,
+      0,
+      4.9
+     ],
+     "topf": true,
+     "laune": "schlaf",
+     "hoehe": 0.5,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "knien",
+     "von": "S80-0.1",
+     "dauer": 4,
+     "aufstehen": false,
+     "runter": 0.45,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "funkeln",
+     "von": "S80~seed-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      0.5,
+      5.0
+     ],
+     "anzahl": 8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       8.4
+      ],
+      "blick": [
+       0,
+       0.9,
+       4.3
+      ],
+      "pos_ende": [
+       0.1,
+       1.1,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       0.75,
+       4.5
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "haende",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.2
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "offene_haende",
+     "von": "S81-0.1",
+     "dauer": 1.5,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S81-0.1",
+     "dauer": 1.3,
+     "an": "hazel.brust",
+     "farbe": "#9fd0ff",
+     "staerke": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.15,
+       4.2
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wartet",
+   "von": "S82-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.9
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tp",
+     "typ": "zahnblume",
+     "pos": [
+      0,
+      0,
+      4.9
+     ],
+     "topf": true,
+     "laune": "schlaf",
+     "hoehe": 0.5,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "fuss_tippen",
+     "von": "S82-0.1",
+     "dauer": 1.0,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.0,
+       4.2
+      ],
+      "fov": 38,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tag83",
+   "von": "S83-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.9
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tp",
+     "typ": "zahnblume",
+     "pos": [
+      0,
+      0,
+      4.9
+     ],
+     "topf": true,
+     "laune": "schlaf",
+     "hoehe": 0.5,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopf_kratzen",
+     "von": "S83-0.1",
+     "dauer": 0.8,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 1",
+     "von": "S83-0.05",
+     "bis": 135.37,
+     "bild_y": 0.12,
+     "breite": 0.65
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.0,
+       4.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tag84",
+   "von": "S84-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.9
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tp",
+     "typ": "zahnblume",
+     "pos": [
+      0,
+      0,
+      4.9
+     ],
+     "topf": true,
+     "laune": "schlaf",
+     "hoehe": 0.5,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "facepalm",
+     "von": "S84-0.1",
+     "dauer": 0.8,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S84-0.1",
+     "dauer": 0.83,
+     "anzahl": 900,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 10",
+     "von": "S84-0.05",
+     "bis": 136.22,
+     "bild_y": 0.12,
+     "breite": 0.65
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.2,
+       7.3999999999999995
+      ],
+      "blick": [
+       0,
+       1.0,
+       4.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tag85",
+   "von": "S85-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      3.9
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tp",
+     "typ": "zahnblume",
+     "pos": [
+      0,
+      0,
+      4.9
+     ],
+     "topf": true,
+     "laune": "schlaf",
+     "hoehe": 0.5,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "gaehnen",
+     "von": "S85-0.1",
+     "dauer": 0.8,
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 30",
+     "von": "S85-0.05",
+     "bis": 136.77,
+     "bild_y": 0.12,
+     "breite": 0.65
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.0,
+       4.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gruen",
+   "von": "S86-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tp",
+     "typ": "zahnblume",
+     "pos": [
+      0,
+      0,
+      4.9
+     ],
+     "topf": true,
+     "laune": "schlaf",
+     "hoehe": 0.5,
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "tp",
+     "von": "S86~green-0.4",
+     "dauer": 0.83,
+     "weit": 0.07,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S86~green-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      0.6,
+      5
+     ],
+     "radius": 0.5,
+     "anzahl": 50
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.1,
+       7.8
+      ],
+      "blick": [
+       0,
+       0.6,
+       4.9
+      ],
+      "pos_ende": [
+       0,
+       0.9,
+       6.9
+      ],
+      "blick_ende": [
+       0,
+       0.6,
+       4.9
+      ],
+      "fov": 36
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinezauber",
+   "von": "S87-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "kopfschuetteln",
+     "von": "S87-0.1",
+     "dauer": 0.9,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MAGIC USED: 0 %",
+     "von": "S87-0.05",
+     "bis": 139.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       6.9
+      ],
+      "blick": [
+       0,
+       1.35,
+       4.0
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nurich",
+   "von": "S88-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      0,
+      0,
+      4.0
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "faust_an_brust",
+     "von": "S88-0.1",
+     "dauer": 1.0,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S88-0.1",
+     "dauer": 0.83,
+     "an": "hazel.brust",
+     "farbe": "#ffd23f",
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       4.0
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleinste",
+   "von": "S89-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {
+    "hazel": {
+     "pos": [
+      -0.42,
+      0,
+      3.9
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tp",
+     "typ": "zahnblume",
+     "pos": [
+      0.42,
+      0,
+      4.6
+     ],
+     "topf": true,
+     "laune": "lieb",
+     "hoehe": 0.5,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "hazel",
+     "was": "knien",
+     "von": "S89-0.1",
+     "dauer": 4,
+     "aufstehen": false,
+     "runter": 0.45,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIZE: TINY",
+     "von": "S89~smallest-0.1",
+     "bis": "S90-0.12",
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#7de06a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.2,
+       9.2
+      ],
+      "blick": [
+       0,
+       0.9,
+       4.3
+      ],
+      "pos_ende": [
+       0.1,
+       1.0,
+       8.4
+      ],
+      "blick_ende": [
+       0,
+       0.85,
+       4.4
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehne",
+   "von": "S90-0.1",
+   "ort": {
+    "name": "garten_haus",
+    "wolken": 4,
+    "hundehuette": false
+   },
+   "licht": "morgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tp",
+     "typ": "zahnblume",
+     "pos": [
+      0,
+      0,
+      4.9
+     ],
+     "topf": true,
+     "laune": "bissig",
+     "hoehe": 0.5,
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHOMP.",
+     "von": "S90~teeth-0.05",
+     "bis": "S90.ende+2.6",
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S90~teeth-0.05",
+     "dauer": 0.7,
+     "pos": [
+      0,
+      0.8,
+      5.0
+     ],
+     "farbe": "#ffd23f",
+     "radius": 0.7,
+     "anzahl": 5
+    },
+    {
+     "typ": "konfetti",
+     "von": "S90~teeth",
+     "dauer": 3,
+     "pos": [
+      0,
+      2.6,
+      4.8
+     ],
+     "anzahl": 90
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.05,
+       8.0
+      ],
+      "blick": [
+       0,
+       0.75,
+       4.9
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S90~teeth-0.08",
+     "kamera": {
+      "pos": [
+       0,
+       0.95,
+       7.2
+      ],
+      "blick": [
+       0,
+       0.85,
+       4.9
+      ],
+      "pos_ende": [
+       0,
+       0.95,
+       6.6
+      ],
+      "blick_ende": [
+       0,
+       0.88,
+       4.9
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

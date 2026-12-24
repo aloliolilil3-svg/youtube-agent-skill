@@ -117,11 +117,11 @@
      "typ": "roter_brief",
      "pos": [
       0.1,
-      3.9,
+      3.1,
       4.9
      ],
      "leuchten": 1.2,
-     "groesse": 1.5
+     "groesse": 2.4
     }
    ],
    "aktionen": [
@@ -146,17 +146,17 @@
      "farbe": "#ff2a3a",
      "radius": 0.6,
      "aufbau": 0.15,
-     "helligkeit": 0.35,
-     "licht": 0.5
+     "helligkeit": 0.28,
+     "licht": 0.3
     },
     {
      "typ": "bewegen",
      "requisit": "rb",
      "von": 0,
-     "dauer": 1.3,
+     "dauer": 1.4,
      "nach": [
       0.1,
-      2.3,
+      2.15,
       4.95
      ],
      "ausrichten": false
@@ -178,17 +178,17 @@
       "pos": [
        0.3,
        0.8,
-       9.8
+       10.0
       ],
       "blick": [
        0.1,
-       2.2,
+       2.1,
        4.7
       ],
       "pos_ende": [
        0.2,
        1.0,
-       8.8
+       9.2
       ],
       "blick_ende": [
        0.1,
@@ -203,12 +203,12 @@
      "kamera": {
       "pos": [
        0.1,
-       1.9,
-       7.6
+       1.5,
+       8.6
       ],
       "blick": [
        0.1,
-       2.4,
+       1.95,
        4.8
       ],
       "fov": 42,
@@ -739,8 +739,8 @@
      "farbe": "#ff2a3a",
      "radius": 0.6,
      "aufbau": 0.2,
-     "helligkeit": 0.35,
-     "licht": 0.5
+     "helligkeit": 0.2,
+     "licht": 0.2
     },
     {
      "typ": "bewegen",
@@ -937,9 +937,9 @@
    "aktionen": [
     {
      "wer": "sam",
-     "was": "umschauen",
-     "von": "S11-0.1",
-     "dauer": 1.8
+     "was": "melden",
+     "von": "S11~seen-0.2",
+     "dauer": 1.4
     }
    ],
    "effekte": [
@@ -4024,12 +4024,13 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "chat",
+     "stil": "label",
      "text": "I NEVER TAKE",
      "von": "S53-0.05",
      "bis": 83.17,
      "bild_y": 0.12,
-     "breite": 0.75
+     "breite": 0.82,
+     "farbe": "#cfe0ff"
     }
    ],
    "einstellungen": [
@@ -4084,12 +4085,13 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "chat",
+     "stil": "label",
      "text": "I ONLY CARRY",
      "von": "S54-0.05",
      "bis": "S55-0.12",
      "bild_y": 0.12,
-     "breite": 0.75
+     "breite": 0.82,
+     "farbe": "#cfe0ff"
     },
     {
      "typ": "goldstaub",
@@ -4890,7 +4892,7 @@
    "figuren": {
     "hazel": {
      "pos": [
-      -0.75,
+      -0.85,
       0,
       -0.3
      ],
@@ -4903,7 +4905,7 @@
      "id": "wi",
      "typ": "wiege",
      "pos": [
-      0.25,
+      0.08,
       0,
       -0.5
      ],
@@ -4963,16 +4965,16 @@
     {
      "kamera": {
       "pos": [
-       0,
+       -0.15,
        1.25,
-       2.0
+       2.3
       ],
       "blick": [
-       -0.2,
+       -0.32,
        1.0,
        -0.4
       ],
-      "fov": 52,
+      "fov": 54,
       "bewegung": "ranfahren"
      }
     }
@@ -6102,6 +6104,18 @@
     }
    ],
    "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S81-0.1",
+     "dauer": 5.73,
+     "pos": [
+      0,
+      1.1,
+      0.6
+     ],
+     "farbe": "#ffe6b8",
+     "staerke": 0.6
+    },
     {
      "typ": "lichtstrahl",
      "von": "S81~borrow-0.1",

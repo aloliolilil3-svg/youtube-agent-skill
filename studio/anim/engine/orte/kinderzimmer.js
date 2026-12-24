@@ -25,6 +25,7 @@ registriereOrt({
     wandfarbe: { typ: 'farbe', standard: '#bfe3f2', beschreibung: 'Wandfarbe (Tapete mit Punkten)' },
     tapete: { typ: 'wahl', werte: ['punkte', 'streifen', 'karo', 'keins'], standard: 'punkte' },
     bettfarbe: { typ: 'farbe', standard: '#f6a5c0', beschreibung: 'Bettdecke' },
+    lampe_z: { typ: 'zahl', standard: 0.1, min: -2, max: 2.2, beschreibung: 'Tiefe der Deckenlampe (große Figuren: 2, dann hängt sie hinter der Kamera)' },
     teppichfarbe: { typ: 'farbe', standard: '#f7cf2d' },
     geburtstag: { typ: 'bool', standard: true, beschreibung: 'Geburtstags-Deko: Wimpelkette, Luftballons, Banner' },
   },
@@ -111,7 +112,7 @@ registriereOrt({
       banner.position.set(-W / 2 + 0.015, 1.95, -1.1); banner.rotation.y = Math.PI / 2; add(banner);
       ctx.textflaeche('banner', banner, { breite: 800, hoehe: 200, hintergrund: '#ffffff', farbe: '#e9489e', schrift: 'lilita', leer_sichtbar: true });
     }
-    deckenlampe(ctx, welt, 0, 0.1, H, { basis: 2.4, weite: 8, farbe: '#fff6dc' });
+    deckenlampe(ctx, welt, 0, o.lampe_z ?? 0.1, H, { basis: 2.4, weite: 8, farbe: '#fff6dc' });
     tuer(ctx, welt, { wand: 'rechts', u: 1.75, raum: R, farbe: '#ffffff', map: null });
     return welt;
   },
