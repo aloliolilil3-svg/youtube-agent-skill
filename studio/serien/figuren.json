@@ -2549,6 +2549,106 @@
       "aussehen": {
         "koerper": "alt_tuer"
       }
+    },
+    "sk_theo": {
+      "name": "Theo",
+      "serie": "sunkid",
+      "rolle": "Theo, 9, ängstlich; trägt die Mut-Laterne auf dem Sonnenboot",
+      "merkmale": "braune Locken, roter Pulli mit gelbem Stern",
+      "schluessel": "ich",
+      "aussehen": {
+        "alter": "kind",
+        "groesse": 1.05,
+        "haut": "hell",
+        "haare": "locken",
+        "haarfarbe": "#6b4226",
+        "augenfarbe": "#2f6fc0",
+        "oberteil": "#d8342f",
+        "aermel": "lang",
+        "motiv": "stern",
+        "motivfarbe": "#ffd34d",
+        "hose": "#2f5fb0",
+        "schuhe": "#9aa0ac"
+      }
+    },
+    "sk_oma": {
+      "name": "Grandma",
+      "serie": "sunkid",
+      "rolle": "Oma = Kapitänin des Sonnenboots, seit 60 Jahren Nachtschicht; schläft tagsüber und gähnt immer",
+      "merkmale": "grauer Dutt, runde Brille, blaues Kleid, rosa Puschen",
+      "schluessel": "oma",
+      "aussehen": {
+        "alter": "senior",
+        "groesse": 0.98,
+        "haut": "hell",
+        "haare": "dutt",
+        "haarfarbe": "#c9ccd6",
+        "augenfarbe": "#4a7a6a",
+        "oberteil": "#3a55a8",
+        "aermel": "lang",
+        "unterteil": "rock",
+        "hose": "#2c4288",
+        "schuhe": "#ff8fb8",
+        "extras": [
+          "falten",
+          "brille"
+        ]
+      }
+    },
+    "sk_kapitaen": {
+      "name": "Captain",
+      "serie": "sunkid",
+      "rolle": "Oma mit Fährkapuze: man sieht nur dunkles Gesicht",
+      "merkmale": "blaue Kapuze mit Goldrand, Ruder",
+      "schluessel": "kapitaen",
+      "aussehen": {
+        "alter": "senior",
+        "groesse": 0.98,
+        "haut": "#3a3560",
+        "haare": "kurz",
+        "haarfarbe": "#c9ccd6",
+        "augenfarbe": "#4a7a6a",
+        "oberteil": "#3a55a8",
+        "aermel": "lang",
+        "unterteil": "rock",
+        "hose": "#2c4288",
+        "schuhe": "#1c2c5a",
+        "extras": [
+          "faehrkapuze",
+          "hohlaugen"
+        ],
+        "extra_farbe": "#3a55a8"
+      }
+    },
+    "sk_noodle": {
+      "name": "Noodle",
+      "serie": "sunkid",
+      "rolle": "Noodle, kleine Schlange, klopft um zu warnen; Sohn des Schlingers",
+      "merkmale": "lila, türkise Zacken, so groß wie ein Schal",
+      "schluessel": "noodle",
+      "aussehen": {
+        "koerper": "nudelschlange",
+        "groesse": 0.8
+      }
+    },
+    "sk_mia": {
+      "name": "Mia",
+      "serie": "sunkid",
+      "rolle": "Mia, Freundin von Theo",
+      "merkmale": "zwei Zöpfe, gelber Pulli",
+      "schluessel": "mia",
+      "aussehen": {
+        "alter": "kind",
+        "groesse": 1.05,
+        "haut": "dunkel",
+        "haare": "zoepfe",
+        "haarfarbe": "#1d1a1a",
+        "augenfarbe": "#3a2a1a",
+        "oberteil": "#ffd34d",
+        "aermel": "lang",
+        "hose": "#3a8a7a",
+        "schuhe": "#ffffff"
+      }
     }
   }
 }

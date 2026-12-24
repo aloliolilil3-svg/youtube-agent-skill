@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 64 · Requisit: 285 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 133 · Motiv: 25 · Körper: 65 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 65 · Übergang: 5
+Stand: Ort: 66 · Requisit: 291 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 134 · Motiv: 25 · Körper: 66 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 70 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1605,6 +1605,40 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `master_temple`, `bergte
 
 _keine_
 
+### `nachtfluss`
+
+Der Fluss, auf dem nachts die Sonne unter der Erde fährt: dunkelblaue Felsufer, riesige Säulen mit Goldbändern, funkelnde Deckensterne. Das Boot (sonnenbarke) steht bei [0,0,0] mit Bug nach +Z, alles andere zieht mit „tempo“ vorbei. trocken = nur Sand; haeuser = der Fluss fließt nachts durch eine Wohnstraße (Mond, Häuser mit Fensterlicht).
+
+Art: **außen** · Standardlicht: `nachtfahrt` · Aliase: `river_under_the_world` · Kamera bleibt im Raum: x -8.5…8.5, y 0.15…11, z -14…30
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ -12, ≤ 24) | `2.4` | Fahrt des Bootes in Metern je Sekunde (Umgebung zieht nach hinten; 0 = steht) |
+| `trocken` | true/false | `false` | Fluss ausgetrunken: Sandboden mit Muscheln |
+| `haeuser` | true/false | `false` | Wohnstraße statt Säulenhalle |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `bug` | `[0,0.55,2.3]` | 0° | stehen | 0.55 | vorn auf dem Boot |
+| `deck` | `[0,0.55,0.4]` | 0° | stehen | 0.55 | Mitte des Bootes |
+| `heck` | `[0,0.55,-1.6]` | 0° | stehen | 0.55 | hinten auf dem Boot |
+| `ufer` | `[-6.2,0.25,3]` | 60° | stehen | – | linkes Ufer |
+| `wasser` | `[0,-0.05,9]` | 180° | stehen | – | vor dem Boot |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Boot von vorn, dahinter die Säulen |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `olymp`
 
 Der Olymp: runder Marmorplatz über den Wolken, Halbkreis aus riesigen weißen Säulen mit goldenen Kapitellen, hinten der Stufen-Thron des Zeus unter einem Giebel mit goldenem Blitz, links und rechts Feuerschalen.
@@ -1844,6 +1878,38 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `giant_sea`, `miniwelt` 
 |---|---|
 | `schiff` | von einem Schiffchen hoch zum Riesen |
 | `totale` | Riese im Meer |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schlangenbauch`
+
+Im Inneren der Riesenschlange: runder Tunnel aus rosa-violetten Würfeln mit hellen Rippenbögen, unten seichtes leuchtendes Wasser. Boot bei [0,0,0], Bug nach +Z; „tempo“ lässt die Rippen vorbeiziehen. Zahlen an Rippen: Requisit stundentor (art rippe).
+
+Art: **außen** · Standardlicht: `schlangenbauchlicht` · Aliase: `inside_the_serpent` · Kamera bleibt im Raum: x -3.6…3.6, y 0.15…6.6, z -14…30
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ -12, ≤ 24) | `0` | Fahrt des Bootes in Metern je Sekunde (Umgebung zieht nach hinten; 0 = steht) |
+| `rippen` | true/false | `true` | helle Rippenbögen zeigen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `bug` | `[0,0.55,2.3]` | 0° | stehen | 0.55 | vorn auf dem Boot |
+| `deck` | `[0,0.55,0.4]` | 0° | stehen | 0.55 | Mitte des Bootes |
+| `heck` | `[0,0.55,-1.6]` | 0° | stehen | 0.55 | hinten auf dem Boot |
+| `vorn` | `[0,0,6]` | 180° | stehen | – | vor dem Boot |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Tunnel mit Rippen |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3240,6 +3306,14 @@ Weißer Würfel-Drache mit goldener Mähne: Kopf mit Maul (Effekt „oeffnen“ 
 | `tempo` | Zahl (≥ 0, ≤ 4) | `1` | Schlängel-Tempo |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0.15` | Maul offen |
 
+### `flusswasser`
+
+Wasserfläche für den trockenen nachtfluss (12 × 80 m, auf y 0 stellen). oeffnen = wird ausgetrunken: sinkt weg und fließt nach +Z ab. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `draining_river`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 voll, 1 leer |
+
 ### `fussball`
 
 Fußball, weiß mit schwarzen Fünfecken. · Größe ≈ 0.22 m · Halten: mit einer Hand · Aliase: `ball`, `football`, `soccer_ball`
@@ -4385,6 +4459,16 @@ Goldmünze mit geprägtem Porträt eines Klötzchen-Menschen (Ursprung = Boden, 
 | `dauer` | Zahl (≥ 0.3, ≤ 20) | `2` | Dauer bis sie liegt |
 | `liegt` | true/false | `false` | liegt flach |
 
+### `mutlaterne`
+
+Laterne, die mit Mut leuchtet (0.55 m, Griff oben, hängt an der Hand): goldener Rahmen, innen eine kleine Flamme mit Lampe. oeffnen/offen = Helligkeit: 0 aus, 0.3 schwach (flackert), 1 volle Kraft. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `courage_lantern`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffb83a` | Licht |
+| `staerke` | Zahl (≥ 0, ≤ 30) | `7` | Stärke der Lampe bei voller Kraft |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0.5` | Helligkeit |
+
 ### `nachthand`
 
 Riesige schwarze Hand aus Nacht mit langen Klötzchen-Fingern und violett glühenden Kanten; greift von oben nach unten (Ursprung = Handfläche, Arm geht nach oben). Effekt „oeffnen“ 0→1 = die Finger packen zu. Mit dem Effekt „bewegen“ herunterstoßen lassen. · Größe ≈ 3 m · Halten: mit beiden Händen · Aliase: `shadow_hand`, `schattenhand`
@@ -4881,6 +4965,18 @@ Dichter Schilfbusch am Ufer (Ursprung unten Mitte, Breite entlang x): Halme, Bl�
 | `kolben` | true/false | `true` | braune Rohrkolben an den Spitzen |
 | `kolbenfarbe` | Farbe | `#6b4426` |  |
 
+### `schlinger`
+
+Der Schlinger, eine Riesenschlange (Kopf 9 m breit, offen 10 m hoch, Blick nach +Z): nachtviolette Würfel-Schuppen, türkise Punkte, zwei runde gelbe Augen, stumpfe weiße Zähne, rosa Zunge; dahinter Körperbögen. oeffnen = Maul geht auf. wach false = Augen zu, das offene Maul sieht aus wie ein dunkles Tor. stimmung: hungrig, traurig, froh, niesen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `the_swallower`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#5e4cc0` | Schuppen |
+| `wach` | true/false | `true` | Augen offen und leuchtend |
+| `stimmung` | `hungrig` \\| `traurig` \\| `froh` \\| `niesen` | `hungrig` | Augenausdruck |
+| `koerper` | true/false | `true` | Körperbögen dahinter |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Maul: 0 zu, 1 weit offen |
+
 ### `schmetterlingsnetz`
 
 Schmetterlingsnetz am langen Stiel. · Größe ≈ 1.4 m · Halten: mit einer Hand · Aliase: `kescher`, `netz`, `butterfly_net`
@@ -5058,6 +5154,22 @@ Die Sonne als leuchtender Ball mit drehenden Würfel-Strahlen (Durchmesser 1 m b
 | `strahlen` | true/false | `true` | Würfel-Strahlen |
 | `licht` | Zahl (≥ 0, ≤ 40) | `6` | Lampe auf die Umgebung (0 = keine) |
 | `gesicht` | `keins` \\| `schlaeft` \\| `froh` \\| `schreck` | `keins` | kleines Gesicht vorn |
+
+### `sonnenbarke`
+
+Goldenes Boot der Sonne (9 m, Bug nach +Z): niedriger Bug (Gesichter bleiben frei), kurzes Heck mit Lotus-Knospe, türkis-rote Bänder, Deck auf y 0.55, hinten ein Sockel (y 1.0, z −2.5) für den sonnenball. oeffnen = Boot kippt zur Seite (gestrandet). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sun_boat`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 gerade, 1 gestrandet und schief |
+
+### `sonnenruder`
+
+Langes Ruder (2.3 m) mit goldenem Blatt oben – auch als Kampfstab der Kapitänin. Griff in der Mitte. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `golden_oar`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#8a5a34` | Holz |
 
 ### `sonnenschirm`
 
@@ -5253,6 +5365,16 @@ Holzstuhl (Sitzhöhe 0.45 m; Figur mit "pos" und "haltung": "sitzen" daraufsetze
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#a0683c` |  |
+
+### `stundentor`
+
+Eines der zwölf Stundentore (Durchfahrt 5.6 m breit, 6.4 m hoch) mit leuchtender Zahl oben, von beiden Seiten lesbar. art stein = Felsentor mit Gold, zwei Flügeltüren; rippe = heller Rippenbogen im Schlangenbauch, Zahl leuchtet. oeffnen = Türen gehen auf (stein) bzw. Zahl flammt auf (rippe). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hour_gate`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nummer` | Text (≤ 3 Zeichen) | `1` | Zahl über dem Tor |
+| `art` | `stein` \\| `rippe` | `stein` | Bauart |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 zu / dunkel, 1 offen / hell |
 
 ### `sumoring`
 
@@ -9326,6 +9448,16 @@ Klötzchen-Mensch mit Kopf, Oberkörper, Armen und Beinen (ohne Knie/Ellbogen). 
 | `senior` | 1.851 | 1.611 | 0.696 | 1 |
 | `kleinkind` | 1.116 | 0.929 | 0.37 | 0.78 |
 
+### Körper `nudelschlange`
+
+Noodle: kleine violette Würfel-Schlange (1.05 m bei Größe 1; als Schal-Größe 0.5–0.7), großer Kopf mit Gesicht, zusammengerollter Körper. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.2, ≤ 6) | `1` | Skalierung |
+| `augenfarbe` | Farbe | `#1c1440` | Augen und Mund |
+| `farbe` | Farbe | `#6a56c8` | Schuppen |
+
 ### Körper `pfeifer`
 
 Über drei Meter große, dünne Gruselgestalt mit langen Beinen und Armen (Mensch-Gelenke: alle Aktionen, Ausdrücke, Kleider möglich). Dazu passen die Accessoires hohlaugen/hohlaugen_sanft, schlapphut, pfeifermantel/pfeifermantel_offen, langfinger. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -9525,6 +9657,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `drittes_auge` | gesicht | Leuchtendes drittes Auge senkrecht auf der Stirn (der Gott, der alles sieht). |
 | `dunkelruestung` | koerper | Schwarze Rüstung mit goldenen Kanten (düstere Gegner, falscher Affenkönig). |
 | `eintreibermantel` | koerper | Bodenlanger nachtblauer Mantel aus Schuldscheinen: Schultern aus Münzstapeln, goldener Rechenschieber als Brust, hoher Kragen, am Gürtel hängen Menschen als Münzen. Für den Körper „eintreiber“. |
+| `faehrkapuze` | kopf | Tiefe Kapuze der Sonnenboot-Kapitänin (Farbe: extra_farbe) mit goldenem Saum. |
 | `falschbart` | kopf | Falscher weißer Bart, verkehrt herum angeklebt (die Spitze steht nach oben über die Nase), mit Gummiband – die schlechteste Verkleidung der Welt. |
 | `falten` | gesicht | Freundliche Falten für alte Leute: Krähenfüße, zwei Stirnfalten, Lachfalten, kleine Tränensäcke (bei „alterung“ nicht nötig – das macht die Alterung selbst). |
 | `federkappe` | kopf | Goldene Kappe mit rotem Bommel und zwei sehr langen, geschwungenen Federn (Affenkönig im Himmel). |
@@ -9733,6 +9866,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `innen_nacht` | Drinnen nachts: Lampen an, draußen dunkel. | `night_interior` |
 | `inselabend` | Abendsonne auf der Insel der Medusa: goldrosa Himmel, warmes Seitenlicht, lange Schatten. | – |
 | `inselmond` | Mondnacht auf der Insel der Medusa: tiefblauer Himmel, helles Silberlicht, grünliche Schatten. | – |
+| `laterne_aus` | Laterne und Sonne sind aus: fast schwarz, nur ein kalter blauer Rand. | – |
+| `laterne_schwach` | Die Laterne ist fast aus: dunkles Violettblau, nur Umrisse und Gesichter bleiben lesbar. | – |
+| `laterne_tausend` | Die Laterne strahlt mit voller Kraft: warmes Goldlicht überall. | – |
 | `lebens_hitze` | Trickfilm-Studio, Hitze: tiefes Orange, starke warme Sonne. | `studio_hitze` |
 | `lebens_nacht` | Trickfilm-Studio, Nacht: Mondblau mit warmem Restlicht, Gesichter gut lesbar. | `studio_nacht` |
 | `lebens_studio` | Trickfilm-Studio: weiches warmes Hauptlicht von links vorn, kühle Kante von hinten, klare Farben (Lebenstipps in 3D). | `studio_film` |
@@ -9741,6 +9877,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `mantellicht` | Warmes Laternenlicht mitten in der Nacht: der Blick in den Mantel des Pfeifers (geborgen, golden), hinten violette Nacht. | – |
 | `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
+| `nachtfahrt` | Fluss unter der Erde: tiefes Blau, kühles Streiflicht, Gesichter gut lesbar, Gold leuchtet. | – |
 | `neujahrsmorgen` | Klarer Neujahrsmorgen im Schnee: hellblau, frisch. | – |
 | `nordgewitter` | Gewitter im Riesenland: dunkelgraublauer Himmel, kaltes helles Seitenlicht. | – |
 | `nordmorgen` | Klarer nordischer Morgen: hellblauer Himmel, frisches Sonnenlicht. | – |
@@ -9752,6 +9889,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `riesennacht` | Helle Mondnacht für dunkle Riesen: tiefblauer Sternenhimmel, kräftiges Mondlicht von der Seite – Fels, Moos und Gesichter bleiben auch auf dem Handy gut zu sehen. | `giant_night` |
 | `rotalarm` | Mitternacht-Alarm: fast schwarzer Himmel, blutroter Horizont, rotes Streiflicht (alle Zahlen werden rot). | – |
 | `sagentag` | Märchenhafter Sagen-Tag: tiefblauer Himmel, warmer Horizont, klare Sonne, satte Farben. | – |
+| `schlangenbauchlicht` | Im Bauch der Schlange: warmes Magenta mit goldenem Laternenlicht. | – |
 | `schreckdunkel` | Fast ganz dunkel: nur die Gesichter vorn bekommen kaltes Licht (Lampen aus, etwas steht im Dunkeln). | – |
 | `silberflug` | Wie „silbertag“, aber hoch in der Luft mit dunklerem Himmel und Sternen – eine helle Himmelsfigur hebt sich gut ab. | `silver_flight` |
 | `silberstadt` | Wie „silbertag“, aber fast ohne Farben – für das Luftbild der angehaltenen Stadt. | `silberne_stadt`, `silver_city` |

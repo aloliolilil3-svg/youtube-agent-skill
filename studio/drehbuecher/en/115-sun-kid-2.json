@@ -565,12 +565,13 @@
      "id": "au",
      "typ": "augenpaar",
      "pos": [
-      0.9,
+      0.58,
       1.5,
-      2.0
+      2.1
      ],
+     "groesse": 0.7,
      "farbe": "#7ce3e8",
-     "abstand": 0.34,
+     "abstand": 0.4,
      "boese": 0,
      "offen": 0
     }
@@ -608,23 +609,23 @@
     {
      "kamera": {
       "pos": [
-       0.35,
-       1.8,
-       6.6
+       0.15,
+       1.75,
+       7.2
       ],
       "blick": [
-       0.35,
-       1.55,
+       0.17,
+       1.5,
        2.2
       ],
       "pos_ende": [
-       0.38,
-       1.75,
-       5.7
+       0.18,
+       1.7,
+       6.2
       ],
       "blick_ende": [
-       0.38,
-       1.55,
+       0.18,
+       1.5,
        2.2
       ],
       "fov": 38
@@ -644,12 +645,12 @@
    "figuren": {
     "ich": {
      "pos": [
-      -0.25,
+      -0.15,
       0.55,
       2.3
      ],
      "ausdruck": "schock",
-     "richtung": 30
+     "richtung": 20
     }
    },
    "requisiten": [
@@ -672,12 +673,13 @@
      "id": "au",
      "typ": "augenpaar",
      "pos": [
-      0.8,
-      1.45,
-      2.3
+      0.58,
+      1.5,
+      2.1
      ],
+     "groesse": 0.7,
      "farbe": "#7ce3e8",
-     "abstand": 0.34,
+     "abstand": 0.4,
      "boese": 0,
      "offen": 1
     }
@@ -693,6 +695,18 @@
    ],
    "effekte": [
     {
+     "typ": "bewegen",
+     "requisit": "au",
+     "von": "S07~said-0.2",
+     "dauer": 1.0,
+     "nach": [
+      0.52,
+      1.6,
+      2.3
+     ],
+     "ausrichten": false
+    },
+    {
      "typ": "meme",
      "stil": "label",
      "text": "don't scream",
@@ -707,13 +721,13 @@
     {
      "kamera": {
       "pos": [
-       0.35,
-       1.7,
-       5.9
+       0.25,
+       1.65,
+       6
       ],
       "blick": [
-       0.3,
-       1.55,
+       0.2,
+       1.52,
        2.3
       ],
       "fov": 38,
@@ -898,7 +912,7 @@
    "figuren": {
     "ich": {
      "pos": [
-      -0.6,
+      -0.45,
       0.55,
       2.0
      ],
@@ -953,12 +967,12 @@
      "kamera": {
       "pos": [
        0.1,
-       1.6,
-       7.2
+       1.7,
+       8.3
       ],
       "blick": [
        0,
-       1.2,
+       1.25,
        2.2
       ],
       "fov": 40,
@@ -1050,7 +1064,7 @@
    "figuren": {
     "ich": {
      "pos": [
-      -0.45,
+      -0.38,
       0.55,
       2.0
      ],
@@ -1117,12 +1131,12 @@
      "kamera": {
       "pos": [
        0.1,
-       1.5,
-       6.8
+       1.6,
+       7.8
       ],
       "blick": [
        0.05,
-       1.1,
+       1.15,
        2.2
       ],
       "fov": 38,
@@ -1285,8 +1299,8 @@
      "kamera": {
       "pos": [
        0.05,
-       1.5,
-       7
+       1.6,
+       8.2
       ],
       "blick": [
        0,
@@ -1429,9 +1443,9 @@
     {
      "kamera": {
       "pos": [
-       -0.1,
+       -0.05,
        1.6,
-       6.6
+       8
       ],
       "blick": [
        0,
@@ -1851,7 +1865,7 @@
      "von": "S21~jumped-0.2",
      "dauer": 0.9,
      "ziel": [
-      -0.35,
+      -0.15,
       0.55,
       2.8
      ],
@@ -1863,9 +1877,9 @@
      "von": "S21~front-0.2",
      "dauer": 0.7,
      "ziel": [
-      0.7,
+      0.95,
       0.55,
-      0.9
+      1.7
      ],
      "ausdruck": "baff"
     }
@@ -1876,14 +1890,14 @@
       "pos": [
        0,
        2.6,
-       -3.0
+       -3.4
       ],
       "blick": [
        0,
-       2.7,
+       2.6,
        8
       ],
-      "fov": 54,
+      "fov": 58,
       "bewegung": "schnell_ran"
      }
     }
@@ -2247,11 +2261,6 @@
       0,
       0
      ]
-    },
-    {
-     "id": "ru",
-     "typ": "sonnenruder",
-     "an": "oma.hand_rechts"
     }
    ],
    "aktionen": [
@@ -2279,16 +2288,16 @@
     {
      "kamera": {
       "pos": [
-       0.3,
-       1.35,
-       5.0
+       0.35,
+       2.7,
+       4.9
       ],
       "blick": [
        0,
-       0.85,
-       2.6
+       0.75,
+       2.7
       ],
-      "fov": 32,
+      "fov": 34,
       "bewegung": "ranfahren"
      }
     }
@@ -2925,12 +2934,12 @@
    "figuren": {
     "oma": {
      "pos": [
-      -1.6,
-      0.3,
-      6.2
+      0,
+      0.4,
+      8.6
      ],
      "ausdruck": "entschlossen",
-     "richtung": 90
+     "richtung": 160
     }
    },
    "requisiten": [
@@ -2991,8 +3000,8 @@
     "oma": {
      "pos": [
       0,
-      2.2,
-      5.6
+      4.3,
+      4.9
      ],
      "ausdruck": "entschlossen",
      "richtung": 180
@@ -3023,8 +3032,8 @@
      "dauer": 1.3,
      "ziel": [
       0,
-      5.35,
-      1.2
+      5.7,
+      0.9
      ],
      "ausdruck": "entschlossen"
     }
@@ -3045,26 +3054,26 @@
     {
      "kamera": {
       "pos": [
-       1.4,
-       3.2,
-       17
+       1.6,
+       4.6,
+       14.5
       ],
       "blick": [
        0,
-       3.2,
-       3
+       4.4,
+       3.5
       ],
       "pos_ende": [
        -0.6,
-       5.4,
-       14
+       6.4,
+       12.5
       ],
       "blick_ende": [
        0,
-       4.6,
-       2
+       5.6,
+       1.5
       ],
-      "fov": 46
+      "fov": 44
      }
     }
    ]
@@ -3724,16 +3733,16 @@
       2.4
      ],
      "ausdruck": "den_traenen_nah",
-     "richtung": -15,
+     "richtung": -10,
      "haltung": "sitzen"
     },
     "oma": {
      "pos": [
       -0.5,
       0.55,
-      2.2
+      2.0
      ],
-     "ausdruck": "guetig",
+     "ausdruck": "besorgt",
      "richtung": 25
     }
    },
@@ -3751,26 +3760,26 @@
    "aktionen": [
     {
      "wer": "oma",
-     "was": "streicheln",
+     "was": "reden",
      "von": "S44-0.05",
-     "dauer": 1.4,
-     "ausdruck": "guetig"
+     "dauer": 1.3,
+     "ausdruck": "besorgt"
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.1,
-       1.6,
-       6.2
+       0,
+       1.7,
+       7.2
       ],
       "blick": [
        0,
        1.35,
-       2.3
+       2.2
       ],
-      "fov": 38,
+      "fov": 40,
       "bewegung": "ranfahren"
      }
     }
@@ -4359,12 +4368,12 @@
     {
      "kamera": {
       "pos": [
-       0.1,
-       1.6,
-       6.2
+       0.05,
+       1.7,
+       7.6
       ],
       "blick": [
-       0.05,
+       0.02,
        1.45,
        2.2
       ],
@@ -6490,16 +6499,16 @@
    "figuren": {
     "noodle": {
      "pos": [
-      2.6,
-      0.2,
-      3.0
+      1.75,
+      0.1,
+      3.6
      ],
      "ausdruck": "frech",
-     "richtung": 60
+     "richtung": -40
     },
     "ich": {
      "pos": [
-      -0.2,
+      0.45,
       0.55,
       2.2
      ],
@@ -6550,16 +6559,16 @@
     {
      "kamera": {
       "pos": [
-       1.0,
-       1.5,
-       8.6
+       1.1,
+       1.6,
+       9.4
       ],
       "blick": [
        1.1,
-       1.2,
-       2.4
+       1.1,
+       2.8
       ],
-      "fov": 44,
+      "fov": 42,
       "bewegung": "ranfahren"
      }
     }
@@ -7153,12 +7162,12 @@
    "figuren": {
     "ich": {
      "pos": [
-      -1.2,
+      -0.5,
       0,
-      0.1
+      -0.2
      ],
      "ausdruck": "baff",
-     "richtung": -60
+     "richtung": 60
     }
    },
    "requisiten": [
@@ -7166,16 +7175,15 @@
      "id": "au",
      "typ": "augenpaar",
      "pos": [
-      -1.75,
-      0.12,
-      -0.3
+      -1.32,
+      0.14,
+      -1.05
      ],
-     "richtung": 60,
+     "richtung": 90,
      "farbe": "#7ce3e8",
-     "abstand": 0.24,
+     "abstand": 0.26,
      "boese": 0,
-     "offen": 0,
-     "groesse": 0.8
+     "offen": 0
     }
    ],
    "aktionen": [
@@ -7198,7 +7206,7 @@
     {
      "typ": "oeffnen",
      "requisit": "au",
-     "von": "S86~bed-0.3",
+     "von": "S86~bed-0.4",
      "dauer": 0.4,
      "weit": 1,
      "federn": false
@@ -7218,14 +7226,14 @@
     {
      "kamera": {
       "pos": [
-       1.5,
-       1.3,
-       2.2
+       2.1,
+       1.1,
+       -0.2
       ],
       "blick": [
-       -1.1,
-       0.75,
-       -0.1
+       -1.0,
+       0.62,
+       -0.62
       ],
       "fov": 50,
       "bewegung": "ranfahren"
@@ -7244,18 +7252,18 @@
    "figuren": {
     "noodle": {
      "pos": [
-      -0.6,
+      -0.38,
       0,
-      0.2
+      0.1
      ],
      "ausdruck": "jubel",
      "richtung": 20
     },
     "ich": {
      "pos": [
-      0.35,
+      0.36,
       0,
-      -0.2
+      -0.5
      ],
      "ausdruck": "freude",
      "richtung": -25
@@ -7298,9 +7306,9 @@
        2.3
       ],
       "blick": [
-       -0.15,
-       0.75,
-       -0.1
+       -0.02,
+       0.8,
+       -0.3
       ],
       "fov": 56,
       "bewegung": "schnell_ran"
@@ -7319,9 +7327,9 @@
    "figuren": {
     "noodle": {
      "pos": [
-      -0.45,
+      -0.3,
       0,
-      0.2
+      0.1
      ],
      "ausdruck": "geheimnisvoll",
      "richtung": 15
@@ -7361,9 +7369,9 @@
      "von": "S88-0.05",
      "dauer": 1.0,
      "nach": [
-      0.4,
-      0.72,
-      0.6
+      0.38,
+      0.6,
+      0.45
      ],
      "ausrichten": false
     },
@@ -7385,15 +7393,15 @@
      "kamera": {
       "pos": [
        0.05,
-       1.0,
-       2.3
+       1.05,
+       2.35
       ],
       "blick": [
-       0,
+       0.03,
        0.65,
-       0.2
+       0.1
       ],
-      "fov": 50,
+      "fov": 54,
       "bewegung": "ranfahren"
      }
     }
@@ -7412,16 +7420,16 @@
      "pos": [
       0.3,
       0,
-      0.1
+      -0.4
      ],
      "ausdruck": "verwirrt",
      "richtung": -5
     },
     "noodle": {
      "pos": [
-      -0.55,
+      -0.38,
       0,
-      0.35
+      0
      ],
      "ausdruck": "zahngrinsen",
      "richtung": 10
@@ -7465,11 +7473,11 @@
        2.3
       ],
       "blick": [
-       -0.05,
-       0.8,
-       0
+       0,
+       0.85,
+       -0.2
       ],
-      "fov": 54,
+      "fov": 56,
       "bewegung": "ranfahren"
      }
     }
@@ -7486,7 +7494,7 @@
    "figuren": {
     "ich": {
      "pos": [
-      0.45,
+      0.4,
       0,
       -0.5
      ],
@@ -7495,7 +7503,7 @@
     },
     "noodle": {
      "pos": [
-      -0.5,
+      -0.4,
       0,
       -0.4
      ],
@@ -7509,15 +7517,15 @@
      "typ": "roter_brief",
      "pos": [
       0,
-      0.75,
-      0.75
+      0.3,
+      0.8
      ],
      "farbe": "#e8b02a",
      "kante": "#fff0b0",
      "siegel": "#a3161c",
      "gold": "#fff6c8",
      "leuchten": 0.8,
-     "groesse": 1.7,
+     "groesse": 1.0,
      "text": "YOU",
      "offen": 0
     }
@@ -7544,7 +7552,7 @@
     },
     {
      "wer": "noodle",
-     "was": "winken",
+     "was": "jubeln",
      "von": "S90.ende+0.7",
      "dauer": 1.8,
      "ausdruck": "zahngrinsen"
@@ -7562,12 +7570,12 @@
     {
      "typ": "bewegen",
      "requisit": "gb",
-     "von": "S90.ende+0.1",
-     "dauer": 2.6,
+     "von": "S90.ende+0.3",
+     "dauer": 2.0,
      "nach": [
       0,
-      0.8,
-      1.1
+      0.42,
+      1.05
      ],
      "ausrichten": false
     },
@@ -7577,11 +7585,11 @@
      "dauer": 3.2,
      "pos": [
       0,
-      1.1,
+      0.8,
       0.9
      ],
-     "anzahl": 60,
-     "radius": 0.7
+     "anzahl": 50,
+     "radius": 0.6
     }
    ],
    "einstellungen": [
@@ -7594,7 +7602,7 @@
       ],
       "blick": [
        0,
-       0.95,
+       0.85,
        0
       ],
       "fov": 56,
@@ -7605,14 +7613,14 @@
      "von": "S90.ende+0.4",
      "kamera": {
       "pos": [
-       0.15,
-       1.1,
+       0.12,
+       1.15,
        2.3
       ],
       "blick": [
        0,
-       1.0,
-       0.4
+       0.85,
+       0.3
       ],
       "pos_ende": [
        0,
@@ -7621,7 +7629,7 @@
       ],
       "blick_ende": [
        0,
-       0.98,
+       0.85,
        0.1
       ],
       "fov": 54
