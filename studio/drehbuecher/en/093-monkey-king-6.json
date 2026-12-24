@@ -1,0 +1,4850 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "My Last Secret",
+ "geschichte": "en/093-monkey-king-6",
+ "zufall": 936,
+ "figuren": {
+  "baby": {
+   "name": "Baby Monkey King",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "kind",
+   "groesse": 0.8,
+   "unterteil": "badehose",
+   "extras": [
+    "blattrock"
+   ]
+  },
+  "gold": {
+   "name": "Monkey King (gold armor)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "schopf": false,
+   "augenfarbe": "#7a3f00",
+   "hose": "#7a1f1c",
+   "oberteil": "#7a1f1c",
+   "schuhe": "#2a1a1a",
+   "aermel": "lang",
+   "extras": [
+    "goldruestung",
+    "federkappe",
+    "umhang"
+   ],
+   "extra_farbe": "#d62f28"
+  },
+  "heute": {
+   "name": "Monkey King (today)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "augenfarbe": "#a86a00",
+   "oberteil": "#a3231f",
+   "aermel": "lang",
+   "hose": "#7a1f1c",
+   "schuhe": "#2a1a1a",
+   "extras": [
+    "robe"
+   ],
+   "extra_farbe": "#a3231f"
+  },
+  "affe2": {
+   "name": "Monkey",
+   "koerper": "affe",
+   "fell": "#8a5530",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "groesse": 0.92,
+   "unterteil": "badehose",
+   "extras": [
+    "blattrock"
+   ]
+  },
+  "affe3": {
+   "name": "Little monkey",
+   "koerper": "affe",
+   "fell": "#e08a3c",
+   "gesicht": "#ffdcae",
+   "alter": "kind",
+   "groesse": 0.9,
+   "unterteil": "badehose",
+   "extras": [
+    "blattrock"
+   ]
+  },
+  "beamter": {
+   "name": "Man at the counter",
+   "alter": "erwachsen",
+   "groesse": 0.96,
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "schwarz",
+   "oberteil": "#3f6fae",
+   "aermel": "lang",
+   "hose": "#2f4f7e",
+   "schuhe": "#2a2a3a",
+   "extras": [
+    "beamtenhut",
+    "schnurrbart"
+   ]
+  },
+  "pilger": {
+   "name": "Monkey King (pilgrim)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "augenfarbe": "#c98500",
+   "oberteil": "#7a4a22",
+   "aermel": "lang",
+   "hose": "#5a3a26",
+   "schuhe": "#2a1a1a",
+   "extras": [
+    "goldreif",
+    "tigerrock",
+    "schal"
+   ],
+   "extra_farbe": "rot"
+  },
+  "frei": {
+   "name": "Monkey King (free)",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "augenfarbe": "#c98500",
+   "oberteil": "#7a4a22",
+   "aermel": "lang",
+   "hose": "#5a3a26",
+   "schuhe": "#2a1a1a",
+   "extras": [
+    "tigerrock",
+    "schal"
+   ],
+   "extra_farbe": "rot"
+  },
+  "moench": {
+   "name": "The Monk",
+   "alter": "erwachsen",
+   "groesse": 0.96,
+   "haut": "hell",
+   "haare": "glatze",
+   "haarfarbe": "schwarz",
+   "oberteil": "#e9c46a",
+   "aermel": "lang",
+   "hose": "#e9c46a",
+   "schuhe": "#8a6a45",
+   "extras": [
+    "moenchsrobe",
+    "gebetskette"
+   ],
+   "extra_farbe": "#c8452f"
+  },
+  "schwein": {
+   "name": "Pig (used to be a general)",
+   "alter": "erwachsen",
+   "groesse": 1.12,
+   "haut": "#f4a6b0",
+   "haare": "glatze",
+   "haarfarbe": "#3a2a2a",
+   "oberteil": "#33415c",
+   "aermel": "kurz",
+   "hose": "#28324a",
+   "schuhe": "#2a1f1a",
+   "extras": [
+    "schweinsgesicht"
+   ],
+   "extra_farbe": "#f08a9a"
+  },
+  "fluss": {
+   "name": "River monster",
+   "alter": "erwachsen",
+   "groesse": 1.32,
+   "haut": "#4f86a8",
+   "haare": "haarkranz",
+   "haarfarbe": "#d8472f",
+   "augenfarbe": "#c8a010",
+   "oberteil": "#23404f",
+   "aermel": "keine",
+   "hose": "#23404f",
+   "schuhe": "#1c2c36",
+   "extras": [
+    "fischflossen",
+    "gebetskette"
+   ],
+   "extra_farbe": "#2f7fa0"
+  },
+  "schimmel": {
+   "name": "Travel horse",
+   "koerper": "einhorn",
+   "horn": false,
+   "sattel": true,
+   "fell": "#c98a52",
+   "fell2": "#ffe0b8",
+   "maehne": "#7a3f1c",
+   "groesse": 0.8,
+   "augenfarbe": "#5a3a20"
+  },
+  "sechs": {
+   "name": "Six Ears",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "teen",
+   "augenfarbe": "#c98500",
+   "oberteil": "#7a4a22",
+   "aermel": "lang",
+   "hose": "#5a3a26",
+   "schuhe": "#2a1a1a",
+   "extras": [
+    "goldreif",
+    "tigerrock",
+    "schal"
+   ],
+   "extra_farbe": "rot",
+   "ohren": 6
+  },
+  "general": {
+   "name": "General of heaven",
+   "alter": "erwachsen",
+   "groesse": 1.15,
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "schwarz",
+   "oberteil": "#bcc8da",
+   "aermel": "lang",
+   "hose": "#2b5fb0",
+   "schuhe": "#2a2a3a",
+   "extras": [
+    "silberruestung",
+    "helm",
+    "umhang"
+   ],
+   "extra_farbe": "#c8352c"
+  },
+  "bruder": {
+   "name": "Little brother",
+   "koerper": "affe",
+   "fell": "#b8732f",
+   "gesicht": "#ffdcae",
+   "alter": "kind",
+   "groesse": 0.8,
+   "unterteil": "badehose",
+   "extras": [
+    "blattrock"
+   ]
+  }
+ },
+ "szenen": [
+  {
+   "id": "start",
+   "von": 0,
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "pilger.hand_rechts",
+     "laenge": 1.9,
+     "dicke": 1.1,
+     "gluehen": 0.2
+    },
+    {
+     "id": "h1",
+     "typ": "heer",
+     "pos": [
+      0,
+      0,
+      -5.4
+     ],
+     "art": "daemonen",
+     "spalten": 9,
+     "reihen": 6,
+     "abstand": 1.3,
+     "hoehe": 1.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "rennen_zu",
+     "von": 0,
+     "dauer": 1.1,
+     "ziel": [
+      0,
+      0,
+      4.0
+     ],
+     "tempo": 4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": 0,
+     "dauer": 1.38,
+     "nach": [
+      0,
+      0,
+      -1.4
+     ],
+     "ausrichten": false,
+     "verlauf": "linear"
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 1.0,
+     "farbe": "#ffd9a0",
+     "anzahl": 60,
+     "innen": 0.6,
+     "deckkraft": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "MONSTERS",
+     "von": "S01-0.02",
+     "bis": 1.37,
+     "start": 1,
+     "ende": 80,
+     "vorzeichen": false,
+     "zaehlzeit": 0.6,
+     "bild_y": 0.1,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       2
+      ],
+      "pos_ende": [
+       0.2,
+       1.3,
+       7.8
+      ],
+      "blick_ende": [
+       0,
+       1.5,
+       2.6
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "jahre",
+   "von": "S02-0.08",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      -0.25,
+      0,
+      1.6
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    },
+    "moench": {
+     "pos": [
+      0.7,
+      0,
+      1.0
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    },
+    "schwein": {
+     "pos": [
+      -1.0,
+      0,
+      0.7
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "gehen_zu",
+     "von": "S02-0.08",
+     "dauer": 1.4,
+     "ziel": [
+      -0.2,
+      0,
+      2.4
+     ]
+    },
+    {
+     "wer": "moench",
+     "was": "gehen_zu",
+     "von": "S02-0.08",
+     "dauer": 1.4,
+     "ziel": [
+      0.65,
+      0,
+      1.8
+     ]
+    },
+    {
+     "wer": "schwein",
+     "was": "gehen_zu",
+     "von": "S02-0.08",
+     "dauer": 1.4,
+     "ziel": [
+      -0.95,
+      0,
+      1.5
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS",
+     "von": "S02-0.05",
+     "bis": 2.75,
+     "start": 1,
+     "ende": 14,
+     "vorzeichen": false,
+     "zaehlzeit": 0.6,
+     "bild_y": 0.1,
+     "breite": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       7.4
+      ],
+      "blick": [
+       -0.1,
+       1.4,
+       1.8
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S03-0.12",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "thron"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      -0.5,
+      0,
+      1.2
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 10
+    },
+    "moench": {
+     "pos": [
+      0.5,
+      0,
+      1.2
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lb",
+     "typ": "leerbuch",
+     "pos": [
+      0,
+      0.95,
+      2.3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "ausdruck": "kinnlade",
+     "von": "S03~empty-0.1"
+    },
+    {
+     "wer": "moench",
+     "ausdruck": "schock",
+     "von": "S03~empty"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "lb",
+     "von": "S03~opened-0.1",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PAGES: EMPTY",
+     "von": "S03~empty-0.1",
+     "bis": 6.8,
+     "bild_y": 0.1,
+     "breite": 0.64,
+     "farbe": "#ff7a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.8,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.35,
+       1.8
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "greift",
+   "von": "S04-0.12",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "tor"
+   },
+   "licht": "himmelslicht",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "pilger.hand_rechts",
+     "laenge": 1.9,
+     "dicke": 1.1,
+     "gluehen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "anime_ausholen",
+     "von": "S04~grabbed-0.1",
+     "dauer": 1.2,
+     "hand": "rechts",
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "manga",
+     "von": "S04~staff",
+     "dauer": 0.18,
+     "wechsel": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.3,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.6
+      ],
+      "fov": 43,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "falsch",
+   "von": "S05-0.12",
+   "ort": {
+    "name": "totenamt"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "beamter": {
+     "spot": "richter",
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "l2",
+     "typ": "leerbuch",
+     "pos": [
+      0.55,
+      1.5,
+      -1.4
+     ],
+     "groesse": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "beamter",
+     "was": "facepalm",
+     "von": "S06-0.05",
+     "dauer": 0.9,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH.",
+     "von": "S05~oh",
+     "bis": "S06-0.08",
+     "bild_y": 0.7,
+     "breite": 0.36
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WRONG PILE",
+     "von": "S06-0.03",
+     "bis": 12.01,
+     "bild_y": 0.7,
+     "breite": 0.6,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.2,
+       1.9
+      ],
+      "blick": [
+       0.05,
+       1.95,
+       -2.9
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehlt",
+   "von": "S07-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      0,
+      0.6,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 420,
+     "korn": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "anschauen",
+     "von": "S07-0.08",
+     "dauer": 2.4,
+     "ziel": [
+      0,
+      7,
+      -8
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "DISASTERS",
+     "von": "S07~counted-0.1",
+     "bis": "S09-0.12",
+     "start": 0,
+     "ende": 80,
+     "vorzeichen": false,
+     "zaehlzeit": 1.2,
+     "bild_y": 0.14,
+     "breite": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "RULES: 81",
+     "von": "S09~eighty-0.1",
+     "bis": 17.79,
+     "bild_y": 0.12,
+     "breite": 0.66,
+     "balkenfarbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.3,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.9,
+       -1
+      ],
+      "fov": 50,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S10-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      0,
+      0.6,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 420,
+     "korn": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "kopfschuetteln",
+     "von": "S10~please-0.1",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEASE DON'T",
+     "von": "S10~please-0.05",
+     "bis": 19.23,
+     "bild_y": 0.1,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.1,
+       5.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "taxi",
+   "von": "S11-0.12",
+   "ort": {
+    "name": "riesenmeer"
+   },
+   "licht": "tag",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      -0.55,
+      1.25,
+      0.7
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    },
+    "moench": {
+     "pos": [
+      0.55,
+      1.25,
+      0.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "schwein": {
+     "pos": [
+      -0.2,
+      1.25,
+      -0.7
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "riesenschildkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TURTLE TAXI ★ 4.9",
+     "von": "S11~turtle-0.4",
+     "bis": 21.92,
+     "bild_y": 0.1,
+     "breite": 0.78,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.8,
+       2.3,
+       13.0
+      ],
+      "blick": [
+       0,
+       1.8,
+       1
+      ],
+      "pos_ende": [
+       0.9,
+       2.4,
+       10.8
+      ],
+      "blick_ende": [
+       0,
+       1.9,
+       1
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S12-0.12",
+   "ort": {
+    "name": "riesenmeer"
+   },
+   "licht": "tag",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      -0.55,
+      1.25,
+      0.7
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "moench": {
+     "pos": [
+      0.55,
+      1.25,
+      0.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "riesenschildkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "umschauen",
+     "von": "S12~stopped",
+     "dauer": 1.1,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S12~stopped-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIDE STOPPED",
+     "von": "S12~stopped-0.05",
+     "bis": 24.14,
+     "bild_y": 0.1,
+     "breite": 0.68
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.0,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S13-0.12",
+   "ort": {
+    "name": "riesenmeer"
+   },
+   "licht": "regenwetter",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "riesenschildkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S14~ask",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOU PROMISED.",
+     "von": "S13~promised-0.1",
+     "bis": "S14-0.1",
+     "bild_y": 0.1,
+     "breite": 0.66
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DID YOU ASK?",
+     "von": "S14~ask-0.2",
+     "bis": 28.1,
+     "bild_y": 0.1,
+     "breite": 0.62,
+     "farbe": "#ff7a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       2.6
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vergessen",
+   "von": "S15-0.12",
+   "ort": {
+    "name": "riesenmeer"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      -0.5,
+      1.25,
+      0.7
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 10
+    },
+    "moench": {
+     "pos": [
+      0.5,
+      1.25,
+      0.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "riesenschildkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "kopf_kratzen",
+     "von": "S15-0.08",
+     "dauer": 0.9,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS",
+     "von": "S15~forgot-0.1",
+     "bis": 29.53,
+     "bild_y": 0.1,
+     "breite": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.0,
+       6.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       0.6
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "platsch",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "riesenmeer"
+   },
+   "licht": "regenwetter",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      -0.8,
+      1.25,
+      0.9
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "moench": {
+     "pos": [
+      0.7,
+      1.25,
+      0.7
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "riesenschildkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "weggeschleudert",
+     "von": "S16-0.08",
+     "dauer": 0.6,
+     "ziel": [
+      -1.5,
+      -1.0,
+      3.6
+     ],
+     "bogen": 1.4,
+     "hoehe": -1.0,
+     "drehungen": 1
+    },
+    {
+     "wer": "moench",
+     "was": "weggeschleudert",
+     "von": "S16-0.02",
+     "dauer": 0.65,
+     "ziel": [
+      1.4,
+      -1.1,
+      3.4
+     ],
+     "bogen": 1.2,
+     "hoehe": -1.1,
+     "drehungen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sk",
+     "von": "S16+0.05",
+     "dauer": 1.3,
+     "nach": [
+      0,
+      -1.7,
+      0
+     ],
+     "ausrichten": false,
+     "verlauf": "rein"
+    },
+    {
+     "typ": "platsch",
+     "von": "S16+0.35",
+     "dauer": 0.9,
+     "pos": [
+      -1.4,
+      0,
+      3.6
+     ],
+     "anzahl": 22,
+     "staerke": 1.0
+    },
+    {
+     "typ": "platsch",
+     "von": "S16+0.45",
+     "dauer": 0.9,
+     "pos": [
+      1.4,
+      0,
+      3.4
+     ],
+     "anzahl": 20,
+     "staerke": 1.0
+    },
+    {
+     "typ": "meme",
+     "stil": "erfolg",
+     "text": "81 / 81",
+     "von": "S17-0.05",
+     "bis": 32.05,
+     "text2": "ALL DISASTERS UNLOCKED",
+     "bild_y": 0.1,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.0,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.8
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geschenke",
+   "von": "S18-0.12",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "thron"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "moench": {
+     "pos": [
+      0.55,
+      0,
+      2.0
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    },
+    "pilger": {
+     "pos": [
+      -0.5,
+      0,
+      2.2
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "g1",
+     "typ": "geschenk",
+     "pos": [
+      -1.1,
+      0,
+      3.0
+     ],
+     "farbe": "#c8352c",
+     "band": "#ffd23a"
+    },
+    {
+     "id": "g2",
+     "typ": "geschenk",
+     "pos": [
+      1.1,
+      0,
+      3.0
+     ],
+     "farbe": "#2f7fd0",
+     "band": "#ffd23a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "hopsen",
+     "von": "S18~gift",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S18-0.05",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      3,
+      2
+     ],
+     "anzahl": 70
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REWARDS",
+     "von": "S18~gift-0.2",
+     "bis": 33.95,
+     "bild_y": 0.1,
+     "breite": 0.5,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.2
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drache",
+   "von": "S19-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "schimmel": {
+     "pos": [
+      -0.3,
+      0.4,
+      1.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 30,
+     "sichtbar": true
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 420,
+     "korn": 1.5
+    },
+    {
+     "id": "dr",
+     "typ": "flussdrache",
+     "pos": [
+      0,
+      0.2,
+      -2.2
+     ],
+     "von": "S19~dragon-0.15"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "schimmel",
+     "was": "sofort_weg",
+     "von": "S19~dragon-0.15",
+     "dauer": 0.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "puff",
+     "von": "S19~dragon-0.15",
+     "dauer": 0.5,
+     "pos": [
+      -0.2,
+      1.5,
+      1.0
+     ],
+     "anzahl": 9,
+     "staerke": 0.9
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HORSE → DRAGON",
+     "von": "S19~dragon-0.1",
+     "bis": 35.99,
+     "bild_y": 0.1,
+     "breite": 0.74,
+     "farbe": "#7fd0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.7,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reste",
+   "von": "S20-0.12",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "thron"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "schwein": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ku1",
+     "typ": "kuchen",
+     "pos": [
+      -0.85,
+      0,
+      2.9
+     ],
+     "groesse": 1.3
+    },
+    {
+     "id": "ns",
+     "typ": "nudelsuppe",
+     "pos": [
+      0.85,
+      0.0,
+      2.9
+     ],
+     "groesse": 1.3
+    },
+    {
+     "id": "pf",
+     "typ": "pfirsichberg",
+     "pos": [
+      0,
+      0,
+      0.2
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "schwein",
+     "was": "grosser_bissen",
+     "von": "S20~leftovers-0.3",
+     "dauer": 1.4,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFTOVERS: ALL",
+     "von": "S20~leftovers-0.1",
+     "bis": 38.88,
+     "bild_y": 0.1,
+     "breite": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nimm",
+   "von": "S21-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "pilger": {
+     "pos": [
+      -0.5,
+      0,
+      2.4
+     ],
+     "ausdruck": "genervt",
+     "richtung": 25
+    },
+    "moench": {
+     "pos": [
+      0.55,
+      0,
+      2.3
+     ],
+     "ausdruck": "neutral",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pilger",
+     "was": "zeigen",
+     "von": "S21~crown-0.4",
+     "dauer": 1.0,
+     "ziel": [
+      -0.5,
+      2.4,
+      2.8
+     ],
+     "ausdruck": "genervt"
+    },
+    {
+     "wer": "moench",
+     "ausdruck": "guetig",
+     "von": "S22~smiled-0.05"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CROWN OFF. NOW.",
+     "von": "S21~take-0.1",
+     "bis": "S22-0.1",
+     "bild_y": 0.1,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fass",
+   "von": "S23-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "frei": {
+     "pos": [
+      0,
+      0,
+      2.5
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frei",
+     "was": "kopf_kratzen",
+     "von": "S23~touch-0.1",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    },
+    {
+     "wer": "frei",
+     "ausdruck": "baff",
+     "von": "S24-0.05"
+    },
+    {
+     "wer": "frei",
+     "ausdruck": "kinnlade",
+     "von": "S24~gone"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "CROWN: NOT FOUND",
+     "von": "S24~gone-0.15",
+     "bis": "S25-0.1",
+     "bild_y": 0.1,
+     "breite": 0.78,
+     "balkenfarbe": "#ffc93c"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SINCE WHEN?!",
+     "von": "S25~since-0.1",
+     "bis": 47.05,
+     "bild_y": 0.1,
+     "breite": 0.62
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.5
+      ],
+      "fov": 41,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jahrelang",
+   "von": "S26-0.12",
+   "ort": {
+    "name": "weststrasse"
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "frei": {
+     "pos": [
+      -0.4,
+      0,
+      2.2
+     ],
+     "ausdruck": "lachen",
+     "richtung": 10
+    },
+    "moench": {
+     "pos": [
+      0.6,
+      0,
+      1.8
+     ],
+     "ausdruck": "lachen",
+     "richtung": -10
+    },
+    "schwein": {
+     "pos": [
+      -1.2,
+      0,
+      1.5
+     ],
+     "ausdruck": "lachen",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frei",
+     "was": "hopsen",
+     "von": "S26~years-0.1",
+     "dauer": 0.8
+    },
+    {
+     "wer": "moench",
+     "was": "klatschen",
+     "von": "S26~years",
+     "dauer": 1.0,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOST: 9 YEARS AGO",
+     "von": "S26~years-0.1",
+     "bis": 48.91,
+     "bild_y": 0.1,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       7.2
+      ],
+      "blick": [
+       -0.2,
+       1.4,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wut",
+   "von": "S27-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "moench": {
+     "pos": [
+      0.5,
+      0,
+      2.4
+     ],
+     "ausdruck": "guetig",
+     "richtung": -25
+    },
+    "frei": {
+     "pos": [
+      -0.55,
+      0,
+      2.4
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "moench",
+     "was": "offene_haende",
+     "von": "S27~only-0.1",
+     "dauer": 1.3,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONLY FITS: ANGRY",
+     "von": "S27~angry-0.4",
+     "bis": 52.53,
+     "bild_y": 0.1,
+     "breite": 0.76,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.55,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "umarmt",
+   "von": "S28-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "moench": {
+     "pos": [
+      0.45,
+      0,
+      2.3
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -60
+    },
+    "frei": {
+     "pos": [
+      -0.4,
+      0,
+      2.4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 60
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "moench",
+     "was": "umarmen",
+     "von": "S28-0.05",
+     "dauer": 1.4,
+     "ziel": "frei",
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S28~hugged",
+     "dauer": 0.89,
+     "pos": [
+      0,
+      2.2,
+      2.4
+     ],
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allein",
+   "von": "S29-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "moench": {
+     "pos": [
+      0.6,
+      0,
+      0.8
+     ],
+     "ausdruck": "traurig",
+     "richtung": 180
+    },
+    "frei": {
+     "pos": [
+      -0.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "traurig",
+     "richtung": 160
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "moench",
+     "was": "gehen_zu",
+     "von": "S29-0.1",
+     "dauer": 3.2,
+     "ziel": [
+      1.6,
+      0,
+      -3.4
+     ],
+     "ausdruck": "traurig"
+    },
+    {
+     "wer": "frei",
+     "was": "winken",
+     "von": "S29~walked",
+     "dauer": 0.9,
+     "ausdruck": "traurig"
+    },
+    {
+     "wer": "frei",
+     "was": "drehen",
+     "von": "S30~alone-0.5",
+     "dauer": 0.5,
+     "zu": [
+      0,
+      1.4,
+      9
+     ],
+     "ausdruck": "traurig_traene"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PARTY: 1 / 4",
+     "von": "S30~alone-0.1",
+     "bis": "S31-0.15",
+     "bild_y": 0.1,
+     "breite": 0.58
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       7.0
+      ],
+      "blick": [
+       0.1,
+       1.35,
+       2
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "landet",
+   "von": "S31-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "vollmondnacht",
+   "figuren": {
+    "frei": {
+     "pos": [
+      -0.55,
+      0,
+      2.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 10,
+     "haltung": "sitzen"
+    },
+    "sechs": {
+     "pos": [
+      0.65,
+      5,
+      1.6
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sechs",
+     "was": "landen",
+     "von": "S31~landed-0.4",
+     "dauer": 0.45,
+     "ziel": [
+      0.6,
+      0,
+      2.0
+     ],
+     "hoehe": 0
+    },
+    {
+     "wer": "frei",
+     "ausdruck": "schock",
+     "von": "S31~landed+0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S31~landed",
+     "dauer": 0.8,
+     "pos": [
+      0.6,
+      0.1,
+      2.2
+     ],
+     "anzahl": 6,
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIX EARS JOINED",
+     "von": "S32-0.05",
+     "bis": 59.92,
+     "bild_y": 0.1,
+     "breite": 0.72,
+     "farbe": "#c98aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.2
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "renn",
+   "von": "S33-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "sechs": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "sechs",
+     "was": "panikarme",
+     "von": "S33~run-0.1",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN.",
+     "von": "S33~run-0.05",
+     "bis": "S34-0.08",
+     "bild_y": 0.1,
+     "breite": 0.36,
+     "farbe": "#ff5a3a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT'S CRACKING",
+     "von": "S34-0.03",
+     "bis": 63.14,
+     "bild_y": 0.1,
+     "breite": 0.68,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.6
+      ],
+      "fov": 41,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fliegt",
+   "von": "S35-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "frei": {
+     "pos": [
+      -1.2,
+      3.0,
+      -5
+     ],
+     "ausdruck": "panik",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 420,
+     "korn": 1.5,
+     "farbe": "#6f6a9a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frei",
+     "was": "schweben_zu",
+     "von": "S35-0.1",
+     "dauer": 1.1,
+     "ziel": [
+      0.3,
+      1.1,
+      4.6
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S35-0.1",
+     "dauer": 1.1,
+     "farbe": "#cfd8ff",
+     "anzahl": 60,
+     "innen": 0.55,
+     "deckkraft": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       10
+      ],
+      "blick": [
+       0,
+       2.3,
+       -1
+      ],
+      "fov": 54,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bebt",
+   "von": "S36-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "frei": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "groesse": 1.6,
+     "moos": true,
+     "offen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frei",
+     "was": "umschauen",
+     "von": "S36~shaking",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S36~shaking-0.1",
+     "dauer": 0.96,
+     "pos": [
+      1.2,
+      0.3,
+      -0.6
+     ],
+     "anzahl": 7,
+     "staerke": 0.7
+    },
+    {
+     "typ": "staubwolke",
+     "von": "S36~shaking",
+     "dauer": 0.86,
+     "pos": [
+      -1.4,
+      0.3,
+      -0.6
+     ],
+     "anzahl": 7,
+     "staerke": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verstecken",
+   "von": "S37-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "gruselnacht",
+   "figuren": {
+    "affe2": {
+     "pos": [
+      -0.3,
+      0,
+      2.2
+     ],
+     "ausdruck": "angst",
+     "richtung": 10
+    },
+    "affe3": {
+     "pos": [
+      0.5,
+      0,
+      2.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ki1",
+     "typ": "kiste",
+     "pos": [
+      -0.35,
+      0,
+      2.9
+     ],
+     "groesse": 0.8
+    },
+    {
+     "id": "ki2",
+     "typ": "kiste",
+     "pos": [
+      0.6,
+      0,
+      2.8
+     ],
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "affe2",
+     "was": "zittern",
+     "von": "S37-0.1",
+     "dauer": 1.6,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "affe3",
+     "was": "zittern",
+     "von": "S37-0.1",
+     "dauer": 1.6,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIDE!",
+     "von": "S37~hiding-0.1",
+     "bis": 68.19,
+     "bild_y": 0.1,
+     "breite": 0.42
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       6.2
+      ],
+      "blick": [
+       0.1,
+       1.05,
+       2.4
+      ],
+      "fov": 41,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riss",
+   "von": "S38-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "gruselnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "groesse": 1.5,
+     "moos": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zst",
+     "von": "S38~crack-0.3",
+     "dauer": 0.5,
+     "weit": 0.45,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRACK",
+     "von": "S38~crack-0.05",
+     "bis": "S39-0.12",
+     "bild_y": 0.1,
+     "breite": 0.42,
+     "farbe": "#ffc93c"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "zst",
+     "von": "S39~crack+0.1",
+     "dauer": 0.6,
+     "weit": 0.25,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "zst",
+     "von": "S39~breathing-0.2",
+     "dauer": 0.6,
+     "weit": 0.48,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…IT BREATHES",
+     "von": "S39~breathing-0.1",
+     "bis": 73.7,
+     "bild_y": 0.1,
+     "breite": 0.66,
+     "farbe": "#ff7a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       1.2
+      ],
+      "pos_ende": [
+       0.1,
+       1.3,
+       4.6
+      ],
+      "blick_ende": [
+       0,
+       1.35,
+       1.2
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S40-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "schreckdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "groesse": 1.5,
+     "moos": true,
+     "offen": 0.35
+    },
+    {
+     "id": "aug",
+     "typ": "augenpaar",
+     "pos": [
+      0,
+      1.45,
+      2.3
+     ],
+     "farbe": "#ffc21f",
+     "abstand": 0.42,
+     "boese": 0.15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "aug",
+     "von": "S40~eyes-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "manga",
+     "von": "S40~eyes",
+     "dauer": 0.18,
+     "wechsel": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.4,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       1.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strahl",
+   "von": "S41-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "frei": {
+     "pos": [
+      -1.1,
+      0,
+      3.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0.3,
+      0,
+      0.2
+     ],
+     "groesse": 1.5,
+     "moos": true,
+     "offen": 0.45
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frei",
+     "was": "abschirmen",
+     "von": "S41-0.05",
+     "dauer": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "lichtstrahl",
+     "von": "S41~two-0.1",
+     "dauer": 2.2,
+     "pos": [
+      0.0,
+      1.5,
+      0.6
+     ],
+     "farbe": "#ffc93c"
+    },
+    {
+     "typ": "lichtstrahl",
+     "von": "S41~two",
+     "dauer": 2.1,
+     "pos": [
+      0.6,
+      1.5,
+      0.6
+     ],
+     "farbe": "#ffe08a"
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S41~two-0.1",
+     "dauer": 0.25,
+     "pos": [
+      0.3,
+      2,
+      1
+     ],
+     "farbe": "#ffe0a0",
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "LASER EYES DETECTED",
+     "von": "S41~golden",
+     "bis": 80.21,
+     "bild_y": 0.1,
+     "breite": 0.86,
+     "balkenfarbe": "#ffc93c"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "pos_ende": [
+       0.4,
+       0.6,
+       10.4
+      ],
+      "blick_ende": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "kenne",
+   "von": "S42-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "riesennacht",
+   "figuren": {
+    "frei": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frei",
+     "ausdruck": "geruehrt",
+     "von": "S42~light"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchten",
+     "von": "S42-0.1",
+     "dauer": 1.33,
+     "an": "frei",
+     "farbe": "#ffc93c",
+     "staerke": 0.14
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "damals",
+   "von": "S43-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "baby": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "groesse": 1.4,
+     "moos": true,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "baby",
+     "was": "jubeln",
+     "von": "S43~me-0.2",
+     "dauer": 1.0,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "◄◄ PART 1",
+     "von": "S43-0.02",
+     "bis": 83.24,
+     "bild_y": 0.1,
+     "breite": 0.52
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.05,
+       2
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lacht",
+   "von": "S44-0.12",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "thron"
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "general": {
+     "pos": [
+      -0.55,
+      0,
+      2.2
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 15
+    },
+    "beamter": {
+     "pos": [
+      0.6,
+      0,
+      2.2
+     ],
+     "ausdruck": "lachen",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "general",
+     "was": "klatschen",
+     "von": "S44~laughed-0.1",
+     "dauer": 1.0,
+     "ausdruck": "traenen_lachen"
+    },
+    {
+     "wer": "beamter",
+     "was": "winken",
+     "von": "S45~relax-0.1",
+     "dauer": 1.0,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RELAX. IT'S JUST A MONKEY.",
+     "von": "S45~relax-0.1",
+     "bis": "S47-0.15",
+     "bild_y": 0.1,
+     "breite": 0.92
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.55,
+       2.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keiner",
+   "von": "S47-0.12",
+   "ort": {
+    "name": "himmelsreich",
+    "aufbau": "thron"
+   },
+   "licht": "gruselabend",
+   "figuren": {
+    "general": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HA HA: 0",
+     "von": "S47~nobody-0.1",
+     "bis": 90.5,
+     "bild_y": 0.1,
+     "breite": 0.46,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.8,
+       4.9
+      ],
+      "blick": [
+       0,
+       1.85,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "soldaten",
+   "von": "S48-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 420,
+     "korn": 1.5
+    },
+    {
+     "id": "h1",
+     "typ": "heer",
+     "pos": [
+      0,
+      6.5,
+      -11
+     ],
+     "art": "himmel",
+     "spalten": 15,
+     "reihen": 9,
+     "abstand": 1.3,
+     "hoehe": 2.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "h1",
+     "von": "S48-0.1",
+     "dauer": 2.6,
+     "nach": [
+      0,
+      0.3,
+      -5.5
+     ],
+     "ausrichten": false,
+     "verlauf": "linear"
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "SOLDIERS",
+     "von": "S48~hundred-0.1",
+     "bis": 93.44,
+     "start": 0,
+     "ende": 100000,
+     "vorzeichen": false,
+     "zaehlzeit": 1.1,
+     "bild_y": 0.1,
+     "breite": 0.78
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.6,
+       10
+      ],
+      "blick": [
+       0,
+       3.6,
+       -5
+      ],
+      "fov": 58,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "befehl",
+   "von": "S49-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "general": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "h1",
+     "typ": "heer",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "art": "himmel",
+     "spalten": 9,
+     "reihen": 4,
+     "abstand": 1.2,
+     "hoehe": 1.8,
+     "tempo": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "general",
+     "was": "kopfschuetteln",
+     "von": "S49~not-0.1",
+     "dauer": 0.7,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "general",
+     "was": "zeigen",
+     "von": "S50~break-0.1",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      1.2,
+      9
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN.",
+     "von": "S49~not-0.05",
+     "bis": "S50-0.08",
+     "bild_y": 0.1,
+     "breite": 0.54
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BREAK THE STONE",
+     "von": "S50-0.03",
+     "bis": 96.72,
+     "bild_y": 0.1,
+     "breite": 0.74,
+     "farbe": "#ff5a3a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       1.6
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "davor",
+   "von": "S51-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "frei": {
+     "pos": [
+      -0.35,
+      0,
+      0.9
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "groesse": 1.5,
+     "moos": true,
+     "offen": 0.3
+    },
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "frei.hand_rechts",
+     "laenge": 1.9,
+     "dicke": 1.1,
+     "gluehen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frei",
+     "was": "rennen_zu",
+     "von": "S51-0.1",
+     "dauer": 0.7,
+     "ziel": [
+      0,
+      0,
+      2.5
+     ],
+     "tempo": 4,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "frei",
+     "was": "arme_ausbreiten",
+     "von": "S51~front-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "staubwolke",
+     "von": "S51~stood",
+     "dauer": 0.6,
+     "pos": [
+      0.3,
+      0.1,
+      2.4
+     ],
+     "anzahl": 5,
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO.",
+     "von": "S51~front",
+     "bis": 98.31,
+     "bild_y": 0.1,
+     "breite": 0.3,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.6
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "damals2",
+   "von": "S52-0.12",
+   "ort": {
+    "name": "himmelsweite",
+    "unten": "wolken"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "gold": {
+     "pos": [
+      0,
+      0.4,
+      2.8
+     ],
+     "ausdruck": "rasend",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wd",
+     "typ": "wolkendecke",
+     "pos": [
+      0,
+      -0.15,
+      0
+     ],
+     "radius": 46,
+     "anzahl": 420,
+     "korn": 1.5
+    },
+    {
+     "id": "st",
+     "typ": "goldstab",
+     "an": "gold.hand_rechts",
+     "laenge": 2.1,
+     "dicke": 1.1,
+     "gluehen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "gold",
+     "was": "stab_wirbeln",
+     "von": "S52~fought-0.3",
+     "dauer": 1.6,
+     "ausdruck": "rasend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THEN: BE SOMEBODY",
+     "von": "S52~somebody-0.5",
+     "bis": 101.87,
+     "bild_y": 0.1,
+     "breite": 0.78
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       2.8
+      ],
+      "fov": 44,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heute",
+   "von": "S53-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "frei": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0.2,
+      0,
+      -0.8
+     ],
+     "groesse": 1.5,
+     "moos": true,
+     "offen": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frei",
+     "ausdruck": "stolz",
+     "von": "S53~somebody-0.3"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOW: HAVE SOMEBODY",
+     "von": "S53~have-0.05",
+     "bis": 103.43,
+     "bild_y": 0.1,
+     "breite": 0.84,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       2.4
+      ],
+      "fov": 41,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sechsda",
+   "von": "S54-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "frei": {
+     "pos": [
+      -0.45,
+      0,
+      2.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 10
+    },
+    "sechs": {
+     "pos": [
+      0.95,
+      0,
+      0.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "groesse": 1.5,
+     "moos": true,
+     "offen": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "sechs",
+     "was": "rennen_zu",
+     "von": "S54-0.1",
+     "dauer": 0.7,
+     "ziel": [
+      0.5,
+      0,
+      2.4
+     ],
+     "tempo": 4,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "sechs",
+     "was": "anime_kampfstellung",
+     "von": "S54~stood+0.1",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "frei",
+     "ausdruck": "grinsen",
+     "von": "S54~next"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAYER 2 JOINED",
+     "von": "S54~stood-0.05",
+     "bis": 105.65,
+     "bild_y": 0.1,
+     "breite": 0.72,
+     "farbe": "#c98aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       2.2
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schweinda",
+   "von": "S55-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "schwein": {
+     "pos": [
+      -0.3,
+      0,
+      1.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "schwein",
+     "was": "landen",
+     "von": "S55-0.1",
+     "dauer": 0.3,
+     "ziel": [
+      0,
+      0,
+      2.0
+     ],
+     "hoehe": 0
+    },
+    {
+     "wer": "schwein",
+     "was": "anime_siegerpose",
+     "von": "S55~pig",
+     "dauer": 0.9,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAYER 3",
+     "von": "S55~pig-0.1",
+     "bis": 107.07,
+     "bild_y": 0.1,
+     "breite": 0.44,
+     "farbe": "#ff9ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       2
+      ],
+      "fov": 43,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flussda",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "zornhimmel",
+   "figuren": {
+    "fluss": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "fluss",
+     "was": "anime_stampfen",
+     "von": "S56-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAYER 4",
+     "von": "S56~river-0.1",
+     "bis": 108.84,
+     "bild_y": 0.1,
+     "breite": 0.44,
+     "farbe": "#7fc0e0"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S56~monster",
+     "dauer": 0.7,
+     "pos": [
+      0,
+      0.1,
+      1.8
+     ],
+     "farbe": "#7fc0e0",
+     "radius": 5,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       0.9,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       1.8
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dracheda",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "zornhimmel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "flussdrache",
+     "pos": [
+      0,
+      0.4,
+      -1.6
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAYER 5",
+     "von": "S57~dragon-0.15",
+     "bis": 110.51,
+     "bild_y": 0.1,
+     "breite": 0.44,
+     "farbe": "#7fd0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       -0.6
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "moenchda",
+   "von": "S58-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "moench": {
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "moench",
+     "was": "gehen_zu",
+     "von": "S58-0.1",
+     "dauer": 2.2,
+     "ziel": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WEAPON: NONE",
+     "von": "S58~weapon-0.3",
+     "bis": 113.73,
+     "bild_y": 0.1,
+     "breite": 0.62,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.8
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stille",
+   "von": "S59-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "frei": {
+     "pos": [
+      -0.5,
+      0,
+      2.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "sechs": {
+     "pos": [
+      0.55,
+      0,
+      2.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "schwein": {
+     "pos": [
+      -1.2,
+      0,
+      1.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "fluss": {
+     "pos": [
+      1.2,
+      0,
+      1.7
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "moench": {
+     "pos": [
+      0.02,
+      0,
+      1.9
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "groesse": 1.8,
+     "moos": true,
+     "offen": 0.35
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PARTY: FULL",
+     "von": "S59~quiet-0.1",
+     "bis": 116.28,
+     "bild_y": 0.1,
+     "breite": 0.54,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       1.4
+      ],
+      "pos_ende": [
+       0.1,
+       1.4,
+       9.0
+      ],
+      "blick_ende": [
+       0,
+       1.7,
+       1.6
+      ],
+      "fov": 45
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S60-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "general": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sp",
+     "typ": "prunkwaffe",
+     "an": "general.hand_rechts",
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "general",
+     "was": "anschauen",
+     "von": "S60-0.08",
+     "dauer": 1.1,
+     "ziel": [
+      -1.6,
+      1.5,
+      6
+     ]
+    },
+    {
+     "wer": "general",
+     "was": "anschauen",
+     "von": "S61-0.08",
+     "dauer": 1.1,
+     "ziel": [
+      1.6,
+      1.0,
+      6
+     ]
+    },
+    {
+     "wer": "general",
+     "ausdruck": "nachdenklich",
+     "von": "S61~stone"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.8,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.85,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "legtab",
+   "von": "S62-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "general": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sp",
+     "typ": "prunkwaffe",
+     "an": "general.hand_rechts",
+     "bis": "S62~down"
+    },
+    {
+     "id": "sp2",
+     "typ": "prunkwaffe",
+     "pos": [
+      0.75,
+      0.0,
+      3.0
+     ],
+     "von": "S62~down"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "general",
+     "was": "knien",
+     "von": "S62-0.05",
+     "dauer": 1.2,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FIGHT: CANCELLED",
+     "von": "S62~spear-0.1",
+     "bis": 121.17,
+     "bild_y": 0.1,
+     "breite": 0.74,
+     "farbe": "#7fe07a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.4
+      ],
+      "fov": 43,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sagts",
+   "von": "S63-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "general": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "general",
+     "ausdruck": "zwinkern",
+     "von": "S64~monkey-0.1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TO: HEAVEN",
+     "von": "S63~tell-0.1",
+     "bis": "S63~relax-0.12",
+     "bild_y": 0.1,
+     "breite": 0.52
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RELAX. IT'S JUST A MONKEY.",
+     "von": "S63~relax-0.08",
+     "bis": "S65-0.15",
+     "bild_y": 0.1,
+     "breite": 0.92,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       5.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       2.4
+      ],
+      "fov": 41,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bricht",
+   "von": "S65-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "goldfriede",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "groesse": 1.6,
+     "moos": true,
+     "offen": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zst",
+     "von": "S65~broke-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S65~broke",
+     "dauer": 0.3,
+     "pos": [
+      0,
+      1.6,
+      2.0
+     ],
+     "farbe": "#ffe0a0",
+     "staerke": 0.45
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S65~broke",
+     "dauer": 1.6,
+     "pos": [
+      0,
+      1.4,
+      1.4
+     ],
+     "anzahl": 80,
+     "radius": 1.8
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S65~broke",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0.3,
+      1
+     ],
+     "farbe": "#ffc93c",
+     "radius": 6,
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.2,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       1.0
+      ],
+      "fov": 45,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "da",
+   "von": "S66-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "bruder": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bruder",
+     "was": "umschauen",
+     "von": "S66~there",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "bruder",
+     "was": "zittern",
+     "von": "S68-0.05",
+     "dauer": 0.7,
+     "ausdruck": "frieren"
+    },
+    {
+     "wer": "bruder",
+     "ausdruck": "wuetend",
+     "von": "S69~angry-0.15"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIZE: TINY",
+     "von": "S67-0.03",
+     "bis": "S68-0.05",
+     "bild_y": 0.1,
+     "breite": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STATUS: WET",
+     "von": "S68-0.02",
+     "bis": "S69-0.08",
+     "bild_y": 0.1,
+     "breite": 0.56,
+     "farbe": "#7fd0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOOD: VERY ANGRY",
+     "von": "S69~very-0.05",
+     "bis": 132.61,
+     "bild_y": 0.1,
+     "breite": 0.76,
+     "farbe": "#ff5a3a"
+    },
+    {
+     "typ": "platsch",
+     "von": "S68-0.03",
+     "dauer": 0.5,
+     "pos": [
+      0,
+      0.5,
+      2.6
+     ],
+     "anzahl": 8,
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.8,
+       5.4
+      ],
+      "blick": [
+       0,
+       0.55,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "leicht_ran"
+     }
+    },
+    {
+     "von": "S69-0.05",
+     "kamera": {
+      "pos": [
+       0.05,
+       0.75,
+       4.0
+      ],
+      "blick": [
+       0,
+       0.62,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biss",
+   "von": "S70-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "bruder": {
+     "pos": [
+      0.3,
+      0,
+      2.7
+     ],
+     "ausdruck": "wuetend",
+     "richtung": -55
+    },
+    "heute": {
+     "pos": [
+      -0.55,
+      0,
+      2.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 40
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "heute",
+     "was": "knien",
+     "von": "S70-0.1",
+     "dauer": 2.0,
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "bruder",
+     "was": "hopsen",
+     "von": "S70~bit-0.1",
+     "dauer": 0.5,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "heute",
+     "ausdruck": "schock",
+     "von": "S70~bit"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHOMP",
+     "von": "S70~bit-0.03",
+     "bis": "S71-0.15",
+     "bild_y": 0.1,
+     "breite": 0.42,
+     "farbe": "#ff7a5a"
+    },
+    {
+     "typ": "sterne",
+     "von": "S70~bit",
+     "dauer": 0.7,
+     "pos": [
+      -0.1,
+      1.1,
+      2.8
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       5.8
+      ],
+      "blick": [
+       -0.1,
+       0.95,
+       2.5
+      ],
+      "fov": 41,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kid",
+   "von": "S71-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "heute": {
+     "pos": [
+      -0.4,
+      0,
+      2.3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 25,
+     "haltung": "sitzen"
+    },
+    "bruder": {
+     "pos": [
+      0.5,
+      0,
+      2.6
+     ],
+     "ausdruck": "wow",
+     "richtung": -30,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lf",
+     "typ": "lagerfeuer",
+     "pos": [
+      0.05,
+      0,
+      3.4
+     ],
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "heute",
+     "was": "anschauen",
+     "von": "S71-0.05",
+     "dauer": 2.0,
+     "ziel": "bruder"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOU WERE THE KID",
+     "von": "S71~kid-0.15",
+     "bis": 136.27,
+     "bild_y": 0.1,
+     "breite": 0.76,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.2,
+       6.8
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S72-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "baby": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zst",
+     "typ": "steinei",
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "groesse": 1.3,
+     "moos": true,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "baby",
+     "was": "umschauen",
+     "von": "S72~nobody-0.4",
+     "dauer": 1.6,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAITING FOR ME: 0",
+     "von": "S72~nobody-0.1",
+     "bis": 138.88,
+     "bild_y": 0.1,
+     "breite": 0.76
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       5.0
+      ],
+      "blick": [
+       0,
+       0.7,
+       2
+      ],
+      "pos_ende": [
+       0.2,
+       1.8,
+       8.4
+      ],
+      "blick_ende": [
+       0,
+       0.9,
+       1.4
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S73-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "sternennacht",
+   "figuren": {
+    "heute": {
+     "pos": [
+      -0.35,
+      0,
+      2.3
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 30,
+     "haltung": "sitzen"
+    },
+    "bruder": {
+     "pos": [
+      0.4,
+      0,
+      2.5
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -35,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lf",
+     "typ": "lagerfeuer",
+     "pos": [
+      0.05,
+      0,
+      3.5
+     ],
+     "groesse": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "heute",
+     "was": "stupsen",
+     "von": "S73~know-0.2",
+     "dauer": 0.7,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAITING FOR YOU: EVERYONE",
+     "von": "S73~feels-0.4",
+     "bis": "S74-0.15",
+     "bild_y": 0.1,
+     "breite": 0.9,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.15,
+       5.8
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.4
+      ],
+      "fov": 41,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S74-0.12",
+   "ort": {
+    "name": "blumenberg"
+   },
+   "licht": "goldfriede",
+   "figuren": {
+    "heute": {
+     "pos": [
+      -0.38,
+      0,
+      2.6
+     ],
+     "ausdruck": "lachen",
+     "richtung": 15,
+     "haltung": "sitzen"
+    },
+    "bruder": {
+     "pos": [
+      0.4,
+      0,
+      2.8
+     ],
+     "ausdruck": "freude",
+     "richtung": -10,
+     "haltung": "sitzen"
+    },
+    "sechs": {
+     "pos": [
+      1.0,
+      0,
+      1.5
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    },
+    "moench": {
+     "pos": [
+      -1.0,
+      0,
+      1.4
+     ],
+     "ausdruck": "guetig",
+     "richtung": 10
+    },
+    "schwein": {
+     "pos": [
+      0.45,
+      0,
+      0.4
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    },
+    "fluss": {
+     "pos": [
+      -0.6,
+      0,
+      -0.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "affe3": {
+     "pos": [
+      1.05,
+      0,
+      3.1
+     ],
+     "ausdruck": "jubel",
+     "richtung": -20
+    }
+   },
+   "notiz": "Schluss: alle zusammen, die Kamera fährt langsam zurück.",
+   "aktionen": [
+    {
+     "wer": "heute",
+     "was": "anschauen",
+     "von": "S74-0.08",
+     "dauer": 1.2,
+     "ziel": "bruder"
+    },
+    {
+     "wer": "schwein",
+     "was": "winken",
+     "von": "S74~little",
+     "dauer": 1.4,
+     "ausdruck": "lachen"
+    },
+    {
+     "wer": "affe3",
+     "was": "hopsen",
+     "von": "S74~brother",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "bruder",
+     "ausdruck": "stern_augen",
+     "von": "S74~home"
+    },
+    {
+     "wer": "bruder",
+     "was": "jubeln",
+     "von": "S74~brother+0.5",
+     "dauer": 1.6,
+     "ausdruck": "lachen"
+    },
+    {
+     "wer": "heute",
+     "ausdruck": "geruehrt",
+     "von": "S74~brother"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S74~brother",
+     "dauer": 2.6,
+     "pos": [
+      0,
+      2.4,
+      2.2
+     ],
+     "anzahl": 6
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S74~welcome",
+     "dauer": 3.4,
+     "pos": [
+      0,
+      2.2,
+      2
+     ],
+     "anzahl": 70,
+     "radius": 2.2
+    },
+    {
+     "typ": "konfetti",
+     "von": "S74~brother+0.3",
+     "dauer": 2.6,
+     "pos": [
+      0,
+      3.4,
+      1.6
+     ],
+     "anzahl": 70
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WELCOME HOME",
+     "von": "S74~home-0.1",
+     "bis": "S74.ende+2.9",
+     "bild_y": 0.1,
+     "breite": 0.66,
+     "farbe": "#ffd23f"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       6.6
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.6
+      ],
+      "pos_ende": [
+       0.2,
+       1.7,
+       11.2
+      ],
+      "blick_ende": [
+       0,
+       1.35,
+       1.6
+      ],
+      "fov": 43
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
