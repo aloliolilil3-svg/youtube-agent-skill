@@ -8,24 +8,28 @@
    "name": "Car",
    "koerper": "ding_auto",
    "groesse": 1.5,
+   "schild": "-",
    "eis": 0.95
   },
   "riss": {
    "name": "Car",
    "koerper": "ding_auto",
    "groesse": 1.5,
+   "schild": "-",
    "eis": 0.5,
    "riss": true
   },
   "frei": {
    "name": "Car",
    "koerper": "ding_auto",
-   "groesse": 1.5
+   "groesse": 1.5,
+   "schild": "-"
   },
   "decke": {
    "name": "Car",
    "koerper": "ding_auto",
    "groesse": 1.5,
+   "schild": "-",
    "decke": true,
    "eis": 0.3
   },
@@ -81,9 +85,9 @@
    "name": "Neighbor Car",
    "koerper": "ding_auto",
    "groesse": 1.5,
+   "schild": "OH NO",
    "eis": 0.95,
-   "farbe": "#3f9bd8",
-   "schild": "OH NO"
+   "farbe": "#3f9bd8"
   }
  },
  "szenen": [
