@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 70 · Requisit: 309 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 137 · Motiv: 25 · Körper: 74 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 78 · Übergang: 5
+Stand: Ort: 70 · Requisit: 313 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 137 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 78 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4041,6 +4041,16 @@ Riesenblick in die Ladebuchse eines Handys (Öffnung zeigt nach +Z, Ursprung = M
 | `rahmen` | Farbe | `#aeb6c4` | Rahmen |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (0 = sauber, 1 = voller Krümel) |
 
+### `lebens_autositz`
+
+Autositz von vorn (Sitzfläche y 0.72, z 0.2) mit Gurt, dahinter Rückfenster mit greller Sonne und Dachhimmel; breit genug als ganzer Hintergrund (7 m). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hot_car_seat`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#2f9fb0` | Sitz |
+| `innen` | Farbe | `#e8c79a` | Verkleidung |
+| `gurt` | true/false | `true` | Gurt |
+
 ### `lebens_baumstaender`
 
 Großer Christbaumständer (2.4 m breit, Nahaufnahme): rote Schale mit Schrauben, dicker Stamm, untere Zweige. oeffnen = Wasser steigt in der Schale (0 leer, 1 voll). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `tree_stand`
@@ -4070,6 +4080,14 @@ Durchsichtige blaue Schutzblase um ein Ding (Ursprung = Mitte). „oeffnen“ 0.
 | `radius` | Zahl (≥ 0.2, ≤ 8) | `0.95` | Radius (m) |
 | `farbe` | Farbe | `#5ec2ff` | Farbe |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `lebens_eisbeutel`
+
+Hellblauer Eisbeutel mit Schraubdeckel und Eiswürfeln darunter, etwa 1 m breit (Ursprung = Unterkante). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `ice_bag`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#7cc8ff` | Beutel |
 
 ### `lebens_faeden`
 
@@ -4301,6 +4319,15 @@ Lupe (Ursprung = Griffmitte, Glas oben). · Größe ≈ 0.9 m · Halten: mit ein
 | `farbe` | Farbe | `#2b2f3a` | Griff |
 | `kipp` | Zahl (≥ -180, ≤ 180) | `0` | zur Seite kippen (Grad) |
 
+### `lebens_messwand`
+
+Wand für die Gegenüberstellung: helle Wand mit Größen-Strichen (alle 0.5 m) und einem Lichtkegel-Kreis am Boden; 7 m breit, Vorderseite z 0. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lineup_wall`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e9e2d2` | Wand |
+| `strich` | Farbe | `#7c879e` | Striche |
+
 ### `lebens_nudelberg`
 
 Riesiger Nudelberg im Schnitt (3.6 m breit): vorn eine Höhle, innen eiskaltes blaues Schlafzimmer mit Bett (Franks Zimmer). oeffnen = der Rand glüht rot auf (Hitze von außen), innen bleibt es blau. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `pasta_cave`
@@ -4484,6 +4511,14 @@ Unterer Korb mit Tellern (3.4 m breit). „richtung“ mitte = die Teller schaue
 |---|---|---|---|
 | `schmutz` | true/false | `false` | Reste auf den Tellern |
 | `offen` | Zahl (≥ 0, ≤ 1) | `1` | 0 durcheinander, 1 zur Mitte |
+
+### `lebens_thermometer`
+
+Großes rundes Thermometer, 2.4 m hoch, Vorderseite +Z. oeffnen lässt die rote Säule steigen (0 blau/kalt, 1 rot bis oben). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `fever_thermometer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Stand am Anfang |
 
 ### `lebens_torte`
 
@@ -8943,6 +8978,24 @@ Frank, der kalte Fleck: frecher kleiner Eiswürfel mit Schlafmütze, Schneehaube
 | `muetze` | true/false | `true` | Schlafmütze |
 | `mfarbe` | Farbe | `#5b6fe0` | Farbe der Mütze |
 
+### Körper `ding_feuerhelm`
+
+Roter Feuerwehrhelm mit Gesicht, breiter Krempe, Kamm und gelbem Schild (ohne echtes Wappen). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#e0302a` | Helm |
+
 ### Körper `ding_flasche`
 
 Flasche mit Gesicht: „form“ ketchup (rot, weiße Kappe), gel (durchsichtige Handgel-Flasche mit Pumpe), spray (Sprühkopf). „text“ = Etikett unter dem Gesicht. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -9001,6 +9054,24 @@ Sprechendes Obst: Avocado, Kiwi, Apfel oder Tomate. „matsch“ 0..1 = zusammen
 | `matsch` | Zahl (≥ 0, ≤ 1) | `0` | matschig |
 | `farbe` | Farbe |  | eigene Farbe |
 | `fliegen` | true/false | `false` | zwei Fliegen kreisen |
+
+### Körper `ding_gamepad`
+
+Spiel-Controller mit Gesicht, zwei Sticks als Ohren, bunte Knöpfe blinken. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#7a5cf0` | Gehäuse |
 
 ### Körper `ding_handtuch`
 
@@ -9128,6 +9199,24 @@ Nasses Handtuch als Knäuel auf dem Boden (0.75 m): Falten, Gesicht vorne, „mi
 | `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
 | `farbe` | Farbe | `#3f9fa4` | Frottee |
 | `mief` | true/false | `false` | grüne Wolken und Fliegen |
+
+### Körper `ding_kopfkissen`
+
+Dickes weiches Kopfkissen mit Gesicht, vier Zipfeln und Naht. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#a9bdf2` | Bezug |
 
 ### Körper `ding_kuehlschrank`
 
@@ -9376,6 +9465,25 @@ Filter-Zylinder der Spülmaschine (1.2 m): Sieb aus Metall mit blauem Drehgriff;
 | `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
 | `farbe` | Farbe | `#3f8fe0` | Griff und Rahmen |
 | `schmodder` | Zahl (≥ 0, ≤ 1) | `0` | Dreck im Sieb |
+
+### Körper `ding_sonne`
+
+Runde Sonne mit Gesicht und langsam drehendem Strahlenkranz; „brille“ = Sonnenbrille auf der Stirn. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#ffb31f` | Sonne |
+| `brille` | true/false | `false` | Sonnenbrille auf der Stirn |
 
 ### Körper `ding_spuelmaschine`
 
