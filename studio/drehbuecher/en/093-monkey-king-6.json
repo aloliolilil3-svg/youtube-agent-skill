@@ -76,20 +76,19 @@
    ]
   },
   "beamter": {
-   "name": "Man at the counter",
-   "alter": "erwachsen",
-   "groesse": 0.96,
-   "haut": "hell",
-   "haare": "kurz",
+   "name": "Heaven clerk",
+   "haut": "mittel",
+   "haare": "glatze",
    "haarfarbe": "schwarz",
-   "oberteil": "#3f6fae",
+   "oberteil": "#2f7f6a",
    "aermel": "lang",
-   "hose": "#2f4f7e",
-   "schuhe": "#2a2a3a",
+   "hose": "#2f7f6a",
    "extras": [
+    "robe",
     "beamtenhut",
     "schnurrbart"
-   ]
+   ],
+   "extra_farbe": "#2f7f6a"
   },
   "pilger": {
    "name": "Monkey King (pilgrim)",
@@ -224,6 +223,22 @@
     "umhang"
    ],
    "extra_farbe": "#c8352c"
+  },
+  "theke": {
+   "name": "Man at the counter",
+   "alter": "erwachsen",
+   "groesse": 0.96,
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "schwarz",
+   "oberteil": "#3f6fae",
+   "aermel": "lang",
+   "hose": "#2f4f7e",
+   "schuhe": "#2a2a3a",
+   "extras": [
+    "beamtenhut",
+    "schnurrbart"
+   ]
   },
   "bruder": {
    "name": "Little brother",
@@ -630,7 +645,7 @@
    },
    "licht": "innen_gemuetlich",
    "figuren": {
-    "beamter": {
+    "theke": {
      "spot": "richter",
      "ausdruck": "baff",
      "richtung": 0
@@ -650,7 +665,7 @@
    ],
    "aktionen": [
     {
-     "wer": "beamter",
+     "wer": "theke",
      "was": "facepalm",
      "von": "S06-0.05",
      "dauer": 0.9,

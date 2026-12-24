@@ -72,3 +72,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-24 00:15 UTC: Film 094 Teil 2 „I Stole the Sun… Bad Idea“ (God of Wrath, Englisch, 2:36) fertig und geschickt.
 - 2026-12-24 01:02 UTC: Film 099 „Look At Your Shoes“ (Lebenstipps, Englisch, erster Film ganz im 3D-Trickfilm-Look, 48 s) fertig und geschickt.
 - 2026-12-24 01:28 UTC: God of Wrath Teil 3 (094/3, Finale, 2:37) fertig und geschickt; neues Geräusch „kichern“ eingebaut.
+- 2026-12-24 02:18 UTC: Kratos Teil 2 (104/2, 2:42) fertig und geschickt; drei zu ruhige Stellen vorher neu gerechnet.
