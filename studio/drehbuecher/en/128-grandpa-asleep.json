@@ -175,7 +175,7 @@
      "stil": "label",
      "text": "Zzz",
      "von": "S01~closed-0.05",
-     "bis": 1.47,
+     "bis": 1.52,
      "bild_y": 0.12,
      "farbe": "#ffd34d"
     }
@@ -245,7 +245,7 @@
     {
      "typ": "puff",
      "von": "S02~disappeared-0.02",
-     "dauer": 0.45,
+     "dauer": 0.7,
      "pos": [
       0,
       0.6,
@@ -257,7 +257,7 @@
      "stil": "label",
      "text": "DOG: GONE",
      "von": "S02~disappeared-0.03",
-     "bis": 2.92,
+     "bis": 3.18,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -315,7 +315,7 @@
      "stil": "system",
      "text": "TOBY",
      "von": "S03~toby-0.1",
-     "bis": 4.67,
+     "bis": 5.05,
      "text2": "AGE: 7",
      "balkenfarbe": "#3af0c8",
      "bild_y": 0.13,
@@ -374,7 +374,7 @@
      "stil": "label",
      "text": "STILL 7. AGAIN.",
      "von": "S04~very-0.3",
-     "bis": 7.32,
+     "bis": 7.35,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#b05aff"
@@ -515,7 +515,7 @@
      "stil": "label",
      "text": "+1 LUCK",
      "von": "S06~lucky-0.1",
-     "bis": 11.12,
+     "bis": 12.0,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -591,7 +591,7 @@
      "stil": "system",
      "text": "TOWN RULE #1",
      "von": "S07~rule-0.3",
-     "bis": 13.47,
+     "bis": 14.27,
      "text2": "LISTEN!",
      "balkenfarbe": "#ffd34d",
      "bild_y": 0.13,
@@ -650,7 +650,7 @@
      "stil": "label",
      "text": "DON'T SLEEP!",
      "von": "S08~never-0.05",
-     "bis": 15.22,
+     "bis": 16.41,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -708,7 +708,7 @@
      "stil": "zaehler",
      "text": "ASLEEP",
      "von": "S09~nodded-0.1",
-     "bis": 17.57,
+     "bis": 19.07,
      "start": 0,
      "ende": 1,
      "zaehlzeit": 0.8,
@@ -763,14 +763,14 @@
      "typ": "oeffnen",
      "requisit": "th",
      "von": "S10-0.08",
-     "dauer": 0.51,
+     "dauer": 0.74,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "anime_druckwelle",
      "von": "S10~poof",
-     "dauer": 0.43,
+     "dauer": 0.66,
      "pos": [
       0,
       1.5,
@@ -854,7 +854,7 @@
      "stil": "label",
      "text": "SCHOOL: GONE",
      "von": "S11~gone-0.2",
-     "bis": 19.57,
+     "bis": 21.19,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -928,7 +928,7 @@
      "stil": "label",
      "text": "NO HOMEWORK",
      "von": "S12~nice-0.2",
-     "bis": 21.32,
+     "bis": 23.13,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -936,7 +936,7 @@
     {
      "typ": "konfetti",
      "von": "S12~nice-0.1",
-     "dauer": 0.53,
+     "dauer": 0.81,
      "pos": [
       0,
       5,
@@ -995,7 +995,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S13~yawned-0.1",
-     "dauer": 0.53
+     "dauer": 0.6
     }
    ],
    "einstellungen": [
@@ -1062,7 +1062,7 @@
      "typ": "oeffnen",
      "requisit": "th",
      "von": "S14~turned-0.15",
-     "dauer": 0.88,
+     "dauer": 1.0,
      "weit": 0.47,
      "federn": false
     }
@@ -1119,7 +1119,7 @@
      "stil": "label",
      "text": "SNOW? NO.",
      "von": "S15-0.03",
-     "bis": 25.67,
+     "bis": 27.94,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#c8d8ff"
@@ -1248,7 +1248,7 @@
      "typ": "oeffnen",
      "requisit": "th",
      "von": "S17~draw-0.1",
-     "dauer": 0.83,
+     "dauer": 0.63,
      "weit": 1,
      "federn": false
     },
@@ -1257,7 +1257,7 @@
      "stil": "label",
      "text": "DRAWING: 0 %",
      "von": "S17~forgot-0.1",
-     "bis": 28.57,
+     "bis": 30.57,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#b05aff"
@@ -1316,7 +1316,7 @@
      "stil": "system",
      "text": "THE BLANK",
      "von": "S18~blank-0.2",
-     "bis": 30.32,
+     "bis": 32.31,
      "text2": "LEVEL: ???",
      "balkenfarbe": "#ffffff",
      "bild_y": 0.13,
@@ -1387,7 +1387,7 @@
      "typ": "oeffnen",
      "requisit": "nw",
      "von": "S19~hungry-0.3",
-     "dauer": 0.73,
+     "dauer": 1.12,
      "weit": 0.7,
      "federn": false
     },
@@ -1396,7 +1396,7 @@
      "stil": "label",
      "text": "HUNGER: 100 %",
      "von": "S19~hungry-0.1",
-     "bis": 32.07,
+     "bis": 34.09,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1479,7 +1479,7 @@
      "stil": "system",
      "text": "MISSION",
      "von": "S20~kept-0.3",
-     "bis": 34.42,
+     "bis": 36.2,
      "text2": "KEEP HIM AWAKE",
      "balkenfarbe": "#ffd34d",
      "bild_y": 0.13,
@@ -1554,7 +1554,7 @@
     {
      "typ": "noten",
      "von": "S21~trumpets-0.05",
-     "dauer": 0.48,
+     "dauer": 0.84,
      "pos": [
       0,
       1.7,
@@ -1564,7 +1564,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S21~trumpets",
-     "dauer": 0.43,
+     "dauer": 0.79,
      "pos": [
       0,
       1.6,
@@ -1579,7 +1579,7 @@
      "stil": "label",
      "text": "TOOOOT!",
      "von": "S21~trumpets-0.05",
-     "bis": 35.57,
+     "bis": 37.5,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1651,7 +1651,7 @@
     {
      "typ": "platsch",
      "von": "S22~cold",
-     "dauer": 0.73,
+     "dauer": 0.8,
      "pos": [
       0,
       1.9,
@@ -1663,7 +1663,7 @@
      "stil": "label",
      "text": "-20 °C",
      "von": "S22~cold-0.05",
-     "bis": 37.02,
+     "bis": 38.94,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -1722,7 +1722,7 @@
      "stil": "system",
      "text": "MC ROOSTER",
      "von": "S23~rooster-0.1",
-     "bis": 39.37,
+     "bis": 41.38,
      "text2": "LEVEL 99",
      "balkenfarbe": "#ff3ab0",
      "bild_y": 0.13,
@@ -1802,7 +1802,7 @@
      "stil": "label",
      "text": "DAY 1",
      "von": "S24-0.03",
-     "bis": 40.82,
+     "bis": 42.79,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1890,7 +1890,7 @@
      "stil": "label",
      "text": "DAY 2: 140 dB",
      "von": "S25-0.03",
-     "bis": 42.27,
+     "bis": 44.68,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -1967,7 +1967,7 @@
     {
      "typ": "platsch",
      "von": "S26~soup-0.05",
-     "dauer": 0.48,
+     "dauer": 0.55,
      "pos": [
       0,
       1.15,
@@ -1989,7 +1989,7 @@
      "stil": "label",
      "text": "Zzz",
      "von": "S26~asleep-0.1",
-     "bis": 45.22,
+     "bis": 47.59,
      "farbe": "#ffd34d"
     }
    ],
@@ -2056,7 +2056,7 @@
      "typ": "oeffnen",
      "requisit": "nw",
      "von": "S27-0.05",
-     "dauer": 0.48,
+     "dauer": 0.7,
      "weit": 1,
      "federn": false
     },
@@ -2065,7 +2065,7 @@
      "stil": "label",
      "text": "GONE!",
      "von": "S27-0.03",
-     "bis": 45.77,
+     "bis": 48.46,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -2117,14 +2117,14 @@
      "typ": "oeffnen",
      "requisit": "th",
      "von": "S28-0.05",
-     "dauer": 0.78,
+     "dauer": 0.81,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "anime_druckwelle",
      "von": "S28~bridge",
-     "dauer": 0.43,
+     "dauer": 0.63,
      "pos": [
       0,
       1,
@@ -2179,7 +2179,7 @@
     {
      "typ": "puff",
      "von": "S29~moon+0.1",
-     "dauer": 0.33,
+     "dauer": 0.65,
      "pos": [
       0,
       8.5,
@@ -2189,7 +2189,7 @@
     {
      "typ": "lichtblitz",
      "von": "S29~moon+0.1",
-     "dauer": 0.33,
+     "dauer": 0.4,
      "pos": [
       0,
       8.5,
@@ -2251,7 +2251,7 @@
      "stil": "label",
      "text": "MAYOR: 50 %",
      "von": "S30~mayor-0.2",
-     "bis": 48.92,
+     "bis": 51.57,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -2303,7 +2303,7 @@
      "stil": "label",
      "text": "ANGER: 200 %",
      "von": "S31~angry-0.2",
-     "bis": 50.97,
+     "bis": 53.86,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -2384,7 +2384,7 @@
      "stil": "label",
      "text": "MONSTER GRANDPA?",
      "von": "S32~grandpa-0.1",
-     "bis": 53.62,
+     "bis": 56.42,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -2493,7 +2493,7 @@
      "stil": "label",
      "text": "LOCATION FOUND",
      "von": "S34~know-0.1",
-     "bis": 58.92,
+     "bis": 62.15,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#7ce38b"
@@ -2548,7 +2548,7 @@
     {
      "typ": "puff",
      "von": "S35~poof-0.02",
-     "dauer": 0.45,
+     "dauer": 0.6,
      "pos": [
       0,
       1,
@@ -2560,7 +2560,7 @@
      "stil": "label",
      "text": "LOCATION LOST",
      "von": "S35~poof",
-     "bis": 59.47,
+     "bis": 62.85,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -2768,7 +2768,7 @@
      "stil": "label",
      "text": "3:07",
      "von": "S38-0.1",
-     "bis": 64.12,
+     "bis": 68.18,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -2981,7 +2981,7 @@
      "stil": "label",
      "text": "SECRET #1",
      "von": "S41~tooth-0.1",
-     "bis": 71.47,
+     "bis": 74.34,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#b05aff"
@@ -3049,7 +3049,7 @@
      "stil": "label",
      "text": "???",
      "von": "S42~never-0.05",
-     "bis": 73.22,
+     "bis": 75.88,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -3127,7 +3127,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S43~cracked",
-     "dauer": 0.43,
+     "dauer": 1.0,
      "pos": [
       0,
       0.2,
@@ -3140,7 +3140,7 @@
     {
      "typ": "anime_risse",
      "von": "S43~cracked",
-     "dauer": 0.43,
+     "dauer": 1.07,
      "pos": [
       0,
       0.05,
@@ -3204,7 +3204,7 @@
      "typ": "bewegen",
      "requisit": "nw",
      "von": "S44-0.05",
-     "dauer": 1.38,
+     "dauer": 1.4,
      "nach": [
       0,
       0,
@@ -3217,7 +3217,7 @@
      "stil": "label",
      "text": "RUN!",
      "von": "S44~coming-0.1",
-     "bis": 76.12,
+     "bis": 79.67,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -3713,7 +3713,7 @@
      "stil": "label",
      "text": "← LEFT",
      "von": "S50~left-0.05",
-     "bis": 84.52,
+     "bis": 89.49,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -3808,7 +3808,7 @@
      "stil": "label",
      "text": "RIGHT →",
      "von": "S51~right-0.05",
-     "bis": 85.37,
+     "bis": 90.47,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -3889,7 +3889,7 @@
      "stil": "system",
      "text": "GRANDPA GPS",
      "von": "S52~knew-0.1",
-     "bis": 87.72,
+     "bis": 92.9,
      "text2": "ACCURACY: 100 %",
      "balkenfarbe": "#3af0c8",
      "bild_y": 0.13,
@@ -3979,7 +3979,7 @@
      "stil": "label",
      "text": "ROAD: GONE",
      "von": "S53~road-0.1",
-     "bis": 89.47,
+     "bis": 94.73,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -4051,7 +4051,7 @@
      "stil": "label",
      "text": "SKY: GONE",
      "von": "S54~sky-0.1",
-     "bis": 91.22,
+     "bis": 96.28,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -4088,7 +4088,7 @@
     {
      "typ": "goldstaub",
      "von": "S55-0.03",
-     "dauer": 2.4,
+     "dauer": 2.15,
      "pos": [
       0,
       2,
@@ -4214,7 +4214,7 @@
      "stil": "label",
      "text": "PLAYERS LEFT: 2",
      "von": "S57~us-0.1",
-     "bis": 96.77,
+     "bis": 101.31,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -4382,7 +4382,7 @@
     {
      "typ": "herzen",
      "von": "S60~hand",
-     "dauer": 0.43,
+     "dauer": 0.58,
      "pos": [
       0,
       1.9,
@@ -4489,7 +4489,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S62~waking",
-     "dauer": 0.73,
+     "dauer": 0.72,
      "pos": [
       0,
       1.6,
@@ -4504,7 +4504,7 @@
      "stil": "label",
      "text": "WAKING UP: 1 %",
      "von": "S62~waking-0.1",
-     "bis": 105.82,
+     "bis": 110.92,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -4615,7 +4615,7 @@
      "stil": "zaehler",
      "text": "YEARS",
      "von": "S64~seventy-0.5",
-     "bis": 109.02,
+     "bis": 114.12,
      "start": 0,
      "ende": 70,
      "zaehlzeit": 1.0,
@@ -4678,7 +4678,7 @@
      "stil": "system",
      "text": "THIS WORLD",
      "von": "S65~dream-0.15",
-     "bis": 111.37,
+     "bis": 116.34,
      "text2": "STATUS: DREAM",
      "balkenfarbe": "#b05aff",
      "bild_y": 0.13,
@@ -4738,7 +4738,7 @@
      "stil": "label",
      "text": "TOBY = ???",
      "von": "S66~who-0.1",
-     "bis": 112.82,
+     "bis": 117.51,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -4857,7 +4857,7 @@
      "stil": "label",
      "text": "SAME SMILE",
      "von": "S68~same-0.1",
-     "bis": 116.02,
+     "bis": 121.72,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -4925,7 +4925,7 @@
      "stil": "system",
      "text": "TOBY",
      "von": "S69~me-0.15",
-     "bis": 117.77,
+     "bis": 123.29,
      "text2": "= GRANDPA",
      "balkenfarbe": "#ffd34d",
      "bild_y": 0.13,
@@ -5006,8 +5006,8 @@
      "typ": "meme",
      "stil": "zaehler",
      "text": "AGE",
-     "von": "S70~seven-0.6",
-     "bis": 119.22,
+     "von": "S70-0.1",
+     "bis": 124.55,
      "start": 77,
      "ende": 7,
      "zaehlzeit": 0.8,
@@ -5073,7 +5073,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S71~shoes",
-     "dauer": 0.43,
+     "dauer": 0.67,
      "pos": [
       0,
       0.1,
@@ -5404,7 +5404,7 @@
      "typ": "bewegen",
      "requisit": "nw",
      "von": "S76~everything-0.1",
-     "dauer": 1.13,
+     "dauer": 1.3,
      "nach": [
       0,
       0,
@@ -5528,7 +5528,7 @@
      "stil": "label",
      "text": "TOBY, AGE 77",
      "von": "S78~old-0.15",
-     "bis": 132.32,
+     "bis": 138.09,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -5581,7 +5581,7 @@
      "stil": "label",
      "text": "3:07",
      "von": "S79~seven-0.1",
-     "bis": 134.67,
+     "bis": 140.56,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -5652,7 +5652,7 @@
      "stil": "label",
      "text": "GAME OVER?",
      "von": "S80~dream-0.1",
-     "bis": 135.82,
+     "bis": 141.83,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#c8ccd6"
@@ -5792,7 +5792,7 @@
      "stil": "label",
      "text": "AGAIN! AGAIN!",
      "von": "S82~again-0.2",
-     "bis": 141.12,
+     "bis": 147.15,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -5934,7 +5934,7 @@
      "stil": "label",
      "text": "BAKERY: BACK",
      "von": "S84~back-0.2",
-     "bis": 144.62,
+     "bis": 150.69,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#7ce38b"
@@ -6003,7 +6003,7 @@
     {
      "typ": "puff",
      "von": "S85~moon-0.12",
-     "dauer": 0.55,
+     "dauer": 0.7,
      "pos": [
       0,
       8,
@@ -6082,7 +6082,7 @@
     {
      "typ": "herzen",
      "von": "S86~dog",
-     "dauer": 0.43,
+     "dauer": 0.6,
      "pos": [
       0,
       1.4,
@@ -6143,7 +6143,7 @@
      "stil": "label",
      "text": "LOST AGAIN",
      "von": "S87~pip-0.05",
-     "bis": 147.77,
+     "bis": 153.98,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -6200,7 +6200,7 @@
     {
      "typ": "goldstaub",
      "von": "S88-0.03",
-     "dauer": 2.4,
+     "dauer": 1.84,
      "pos": [
       0,
       2,
@@ -6280,7 +6280,7 @@
      "stil": "label",
      "text": "BEST ENDING?",
      "von": "S89~best-0.05",
-     "bis": 152.17,
+     "bis": 157.82,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#7ce38b"
@@ -6447,7 +6447,7 @@
     {
      "typ": "goldstaub",
      "von": "S92-0.03",
-     "dauer": 1.47,
+     "dauer": 1.56,
      "pos": [
       0,
       1.1,
