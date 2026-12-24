@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 24.12.2026, 08:57 UTC*
+*Zuletzt aktualisiert: 24.12.2026, 10:20 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -24,10 +24,10 @@
 
 ## In Arbeit (Reihenfolge)
 1. **Red Letter** (107): beide Teile geschickt.
-2. **Lebenstipps in 3D:** 114 Ladekabel, 116 Mikrowelle, 118 Reißverschluss, 120 Handy mit Fieber: Drehbuch fertig, Stimme folgt.
-3. **Thor and the Giants** (110, 2 Teile): beide in der Rechenliste.
+2. **Lebenstipps in 3D:** 114 Ladekabel: geprüft, in der Rechenliste. 116 Mikrowelle, 118 Reißverschluss, 120 Handy mit Fieber: Drehbuch fertig, Stimme folgt.
+3. **Thor and the Giants** (110, 2 Teile): beide geschickt am 24.12.
 4. **Everything I Fix Wakes Up** (113, 2 Teile, Silvester/Neujahr): Teil 1 in der Rechenliste, Teil 2 wird gesprochen; am besten 27.–31.12. hochladen.
-5. **The Sun Needs a Kid** (115, 2 Teile, Ägypten), **My Best Friend Is a Fish** (117, Drachentor), **I Broke the Snow** (119, Winter): Drehbücher fertig, Stimmen folgen.
+5. **The Sun Needs a Kid** (115, 2 Teile, Ägypten): beide geprüft, in der Rechenliste. **My Best Friend Is a Fish** (117, Drachentor), **I Broke the Snow** (119, Winter): Drehbücher fertig, Stimmen folgen.
 
 ## Danach
 - Ideen 80 (Hermes), 87 (Wind in der Muschel), 90 (Argos); Lebenstipps: Handy zu heiß, Schraube mit Gummiband, Glasdeckel.
