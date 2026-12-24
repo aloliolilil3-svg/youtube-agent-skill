@@ -129,6 +129,10 @@ Sprech-Pausen mit `pausen.py` (Satznummer = Sekunden) nach Schreck, Wendung und 
 **Grenzen:** Monster, Dunkelheit und Schreck sind erlaubt. Nie Blut, Verletzung, Tod oder etwas zum Nachmachen; am Ende
 Wärme oder ein geheimnisvolles Augenzwinkern.
 
+**Neu ab 24.12.2026 (Wunsch des Besitzers):**
+- Kämpfe: Ausholen, Treffer, Rückstoß, Trümmer – jeder Treffer hat Gewicht, die Umgebung reagiert, und jeder Kampf kippt mindestens zweimal.
+- Pip, der verirrte Postbote, läuft in jeder neuen Block-Geschichte 1–2 Mal kurz falsch durchs Bild (nie in den ersten 3 Sekunden, nie im wichtigsten Moment).
+
 ## 4. Hook-Formeln für Sekunde 0–2
 
 Gemessen (51 Sätze je 5-mal, im Faktencheck 11 weitere, Q2): bis 8 Silben 1,1–1,9 s · 9–10 Silben 1,4–1,9 s ·

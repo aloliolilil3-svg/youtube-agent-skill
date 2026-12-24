@@ -244,13 +244,8 @@ class UebergabeTest(unittest.TestCase):
         r = self.handover("--nur-text", "--zettel", zettel, story="studio/stories/010-giants-1.json", video=None)
         self.assertEqual(r.returncode, 0, r.stderr)
         text = zettel.read_text(encoding="utf-8")
-        self.assertIn("TITEL:\nGiants (Part 1/2)\n", text)
-        # derselbe Text wie in der Anleitung, die er in der Nachricht bekommt
-        beschreibung = r.stdout.split("BESCHREIBUNG + HASHTAGS (alles zusammen kopieren):\n", 1)[1].rstrip("\n")
-        self.assertIn(f"BESCHREIBUNG + HASHTAGS:\n{beschreibung}\n\nVORSCHAUBILD: ", text)
-        self.assertIn("thumbnail-brief.png", text)
-        self.assertIn("MUSIK-TIPP: In der YouTube-App „Sound hinzufügen“ → Leises Klavier.\n", text)
-        self.assertIn("Teil 1 von 2 – zuerst hochladen", text)
+        # nur Titel, kleiner Text, Hashtags – keine Überschriften, kein Hinweis-Satz (Wunsch des Besitzers)
+        self.assertEqual(text, "Giants (Part 1/2)\n\nWelches Möbelstück wäre DEIN Haustier? 👇\n\n#animation #geschichte #lustig\n")
         self.assertEqual(self.entries(), [])          # --nur-text trägt weiterhin nichts ein
         r = self.handover("--nur-text", "--zettel", zettel, story="studio/stories/010-giants-2.json", video=None)
         self.assertIn("einen Tag nach Teil 1", zettel.read_text(encoding="utf-8"))

@@ -175,27 +175,16 @@ def owner_text(texts: dict, eigene_musik: bool = False) -> str:
     return "\n".join(lines)
 
 
+def kurzer_text(story: dict, texts: dict) -> str:
+    """Nur der kleine Text: erste Zeile der Beschreibung, ohne Hinweis- und Herkunftssätze (Wunsch des Besitzers, 24.12.2026)."""
+    zeile = str(story.get("description") or texts["description"]).strip().split("\n", 1)[0]
+    return re.sub(r"\s*(Inspired by .*|Our own story\.|Animation (and|und) .*)$", "", zeile).strip()
+
+
 def zettel_text(story: dict, texts: dict, eigene_musik: bool = False) -> str:
-    """Inhalt der Datei für --zettel: das Wichtigste zum Kopieren, ohne die lange Anleitung."""
-    lines = [f"# {texts['title']} – zum Hochladen (kopieren)", "", "TITEL:", texts["title"], "",
-             "BESCHREIBUNG + HASHTAGS:", texts["description"], "",
-             "VORSCHAUBILD: Nach dem Hochladen App „YouTube Studio“ → dein Short → Stift („Bearbeiten“) → beim "
-             "Vorschaubild „Ändern“ → das Brief-Bild (thumbnail-brief.png) wählen → „Speichern“. Fehlt der Knopf: "
-             "einmal youtube.com/verify mit der Handynummer bestätigen."]
-    tipp = " ".join(str(story.get("musik_tipp") or "").split())
-    if eigene_musik:
-        lines.append("MUSIK: Das Video hat schon eigene Musik – keinen Sound hinzufügen.")
-    else:
-        lines.append("MUSIK-TIPP: In der YouTube-App „Sound hinzufügen“ → "
-                     + (tipp or "etwas Ruhiges aus der YouTube-Bibliothek, leise unter der Stimme."))
-    teil = story.get("teil")
-    if isinstance(teil, dict) and isinstance(teil.get("nr"), int) and isinstance(teil.get("von"), int):
-        if teil["nr"] == 1:
-            lines.append(f"REIHENFOLGE: Das ist Teil 1 von {teil['von']} – zuerst hochladen, Teil 2 am nächsten Tag.")
-        else:
-            lines.append(f"REIHENFOLGE: Das ist Teil {teil['nr']} von {teil['von']} – einen Tag nach "
-                         f"Teil {teil['nr'] - 1} hochladen.")
-    return "\n".join(lines) + "\n"
+    """Inhalt der Datei für --zettel: nur Titel, kleiner Text und Hashtags – ohne Überschriften, direkt kopierbar."""
+    marken = re.findall(r"#\w+", texts["description"].rsplit("\n\n", 1)[-1])
+    return "\n\n".join(x for x in (texts["title"], kurzer_text(story, texts), " ".join(marken)) if x) + "\n"
 
 
 def schreibe_zettel(pfad: Path, story: dict, texts: dict, eigene_musik: bool) -> None:

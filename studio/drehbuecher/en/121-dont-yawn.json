@@ -95,6 +95,24 @@
    "muster": "flecken",
    "halsbandfarbe": "#d8342f"
   },
+  "pip": {
+   "name": "Pip",
+   "alter": "erwachsen",
+   "groesse": 0.86,
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#e8e0f0",
+   "augenfarbe": "#3a2418",
+   "oberteil": "#ff8a2a",
+   "aermel": "lang",
+   "hose": "#ff8a2a",
+   "schuhe": "#6a4ab8",
+   "extras": [
+    "posttasche",
+    "kompasshut"
+   ],
+   "extra_farbe": "#6a4ab8"
+  },
   "uhr": {
    "name": "Alarm Clock",
    "koerper": "alt_uhr",
@@ -557,7 +575,7 @@
      "pos": [
       0,
       0,
-      0.4
+      -2.6
      ],
      "ausdruck": "zwinkern",
      "richtung": 0
@@ -577,15 +595,15 @@
      "kamera": {
       "pos": [
        0,
-       1.5,
-       4.2
+       1.45,
+       -0.35
       ],
       "blick": [
        0,
-       1.15,
-       0.4
+       1.2,
+       -2.6
       ],
-      "fov": 46,
+      "fov": 58,
       "bewegung": "schnell_ran"
      }
     }
@@ -601,9 +619,9 @@
    "figuren": {
     "ben": {
      "pos": [
-      -0.35,
+      -0.32,
       0,
-      0.4
+      -2.6
      ],
      "ausdruck": "freude",
      "richtung": 0
@@ -614,12 +632,12 @@
      "id": "so",
      "typ": "socken",
      "pos": [
-      0.5,
-      0.6,
-      0.9
+      0.38,
+      0.8,
+      -2.2
      ],
      "offen": 0,
-     "groesse": 0.8
+     "groesse": 0.6
     }
    ],
    "aktionen": [
@@ -649,15 +667,15 @@
      "kamera": {
       "pos": [
        0,
-       1.5,
-       4.4
+       1.45,
+       -0.25
       ],
       "blick": [
        0,
-       1.1,
-       0.4
+       1.15,
+       -2.6
       ],
-      "fov": 48,
+      "fov": 62,
       "bewegung": "ranfahren"
      }
     }
@@ -675,7 +693,7 @@
      "pos": [
       0,
       0,
-      0.2
+      -2.7
      ],
      "ausdruck": "muede",
      "richtung": 0
@@ -708,14 +726,14 @@
       "pos": [
        0,
        1.6,
-       4.6
+       -0.25
       ],
       "blick": [
        0,
-       1.15,
-       0.2
+       1.25,
+       -2.7
       ],
-      "fov": 52,
+      "fov": 66,
       "bewegung": "wackeln"
      }
     }
@@ -1137,9 +1155,29 @@
      ],
      "ausdruck": "verwirrt",
      "richtung": -15
+    },
+    "pip": {
+     "pos": [
+      -2.6,
+      0,
+      3
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 90
     }
    },
    "aktionen": [
+    {
+     "wer": "pip",
+     "was": "rennen_zu",
+     "von": "S17-0.05",
+     "dauer": 1.4,
+     "ziel": [
+      2.2,
+      0,
+      3
+     ]
+    },
     {
      "wer": "bgm",
      "was": "schulterzucken",
@@ -2562,16 +2600,16 @@
     {
      "kamera": {
       "pos": [
-       0,
-       1.5,
-       20
+       0.2,
+       1.4,
+       25
       ],
       "blick": [
        0,
-       5.6,
+       6.0,
        -7
       ],
-      "fov": 52,
+      "fov": 54,
       "bewegung": "ranfahren"
      }
     }
@@ -3234,6 +3272,23 @@
      "federn": false
     },
     {
+     "typ": "anime_druckwelle",
+     "von": "S49-0.05",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      2.2,
+      -1
+     ],
+     "staerke": 0.55
+    },
+    {
+     "typ": "wind",
+     "von": "S49-0.05",
+     "dauer": 0.78,
+     "staerke": 0.45
+    },
+    {
      "typ": "meme",
      "stil": "label",
      "text": "THE YAWN",
@@ -3312,6 +3367,12 @@
      "dauer": 0.8,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "wind",
+     "von": "S50~yawns-0.2",
+     "dauer": 1.4,
+     "staerke": 0.45
     },
     {
      "typ": "meme",
@@ -4112,6 +4173,24 @@
      "ausrichten": false
     },
     {
+     "typ": "wind",
+     "von": "S63-0.05",
+     "dauer": 0.78,
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S63~closer-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      0.02,
+      4
+     ],
+     "farbe": "#b07aff",
+     "staerke": 0.5
+    },
+    {
      "typ": "oeffnen",
      "requisit": "ya",
      "von": "S63~closer-0.1",
@@ -4891,21 +4970,21 @@
    "figuren": {
     "baecker": {
      "pos": [
-      -3.0,
+      -1.7,
       0,
-      4
+      6
      ],
-     "ausdruck": "schlafen",
-     "richtung": 30
+     "ausdruck": "gaehnen",
+     "richtung": 20
     },
     "lehrer": {
      "pos": [
-      3.0,
+      1.7,
       0,
-      4
+      6
      ],
-     "ausdruck": "schlafen",
-     "richtung": -30
+     "ausdruck": "gaehnen",
+     "richtung": -20
     }
    },
    "requisiten": [
@@ -4983,7 +5062,7 @@
     {
      "typ": "meme",
      "stil": "label",
-     "text": "BEDTIME STORIES FINISHED: 0",
+     "text": "HAPPY ENDINGS: 0",
      "von": "S77~nobody-0.1",
      "bis": 126.37,
      "bild_y": 0.12,
@@ -5825,7 +5904,17 @@
     "licht": 1
    },
    "licht": "goldene_stunde",
-   "figuren": {},
+   "figuren": {
+    "pip": {
+     "pos": [
+      -1.5,
+      0,
+      15
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 25
+    }
+   },
    "requisiten": [
     {
      "id": "ri",
@@ -5848,6 +5937,20 @@
       -4.6
      ],
      "offen": 0
+    },
+    {
+     "id": "ka",
+     "typ": "stadtkarte",
+     "an": "pip.haende"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S90-0.05",
+     "dauer": 1.1,
+     "ausdruck": "verwirrt"
     }
    ],
    "effekte": [
@@ -5855,35 +5958,35 @@
      "typ": "oeffnen",
      "requisit": "de",
      "von": "S90-0.05",
-     "dauer": 1.08,
+     "dauer": 1.0,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "meme",
      "stil": "label",
-     "text": "DAYS OFF: ALL",
+     "text": "PIP: STILL LOST",
      "von": "S90-0.03",
      "bis": 146.42,
      "bild_y": 0.12,
-     "breite": 0.8,
-     "farbe": "#7ce38b"
+     "breite": 0.85,
+     "farbe": "#ffa94a"
     }
    ],
    "einstellungen": [
     {
      "kamera": {
       "pos": [
-       0.4,
-       3.6,
-       29
+       0.2,
+       1.9,
+       25
       ],
       "blick": [
-       0,
-       7.4,
+       -0.1,
+       5.6,
        -6
       ],
-      "fov": 50,
+      "fov": 54,
       "bewegung": "ranfahren"
      }
     }
