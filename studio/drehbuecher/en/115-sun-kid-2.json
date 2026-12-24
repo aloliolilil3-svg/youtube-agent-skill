@@ -173,8 +173,8 @@
     {
      "typ": "bewegen",
      "requisit": "sc",
-     "von": 0.03,
-     "dauer": 1.5,
+     "von": 0,
+     "dauer": 1.0,
      "nach": [
       0,
       0,
@@ -201,16 +201,16 @@
      "kamera": {
       "pos": [
        0,
-       2.3,
-       10.4
+       2.6,
+       9.6
       ],
       "blick": [
        0,
-       3.3,
+       2.7,
        0
       ],
-      "fov": 56,
-      "bewegung": "schnell_ran"
+      "fov": 38,
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -339,7 +339,7 @@
      "stil": "label",
      "text": "HELP?",
      "von": "S03-0.03",
-     "bis": 3.77,
+     "bis": 3.93,
      "bild_y": 0.12,
      "breite": 0.5,
      "farbe": "#ffd34d"
@@ -422,7 +422,7 @@
      "stil": "label",
      "text": "<< REWIND 0:10",
      "von": "S04-0.03",
-     "bis": 5.82,
+     "bis": 5.59,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#7ce3e8"
@@ -599,7 +599,7 @@
      "stil": "label",
      "text": "KNOCK KNOCK",
      "von": "S06~knocked-0.05",
-     "bis": 9.92,
+     "bis": 9.99,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#7ce3e8"
@@ -711,7 +711,7 @@
      "stil": "label",
      "text": "don't scream",
      "von": "S07-0.03",
-     "bis": 11.97,
+     "bis": 13.1,
      "bild_y": 0.12,
      "breite": 0.75,
      "farbe": "#7ce3e8"
@@ -788,7 +788,7 @@
      "stil": "label",
      "text": "AAAAAH!",
      "von": "S08-0.03",
-     "bis": 12.82,
+     "bis": 14.7,
      "bild_y": 0.12,
      "breite": 0.85,
      "farbe": "#ff5a4a"
@@ -871,7 +871,7 @@
     {
      "typ": "goldstaub",
      "von": "S09~spark-0.1",
-     "dauer": 0.53,
+     "dauer": 0.76,
      "pos": [
       -0.4,
       1.1,
@@ -1027,7 +1027,7 @@
      "stil": "label",
      "text": "SNAKE!!",
      "von": "S11-0.03",
-     "bis": 17.17,
+     "bis": 19.38,
      "bild_y": 0.12,
      "breite": 0.65,
      "farbe": "#ff5a4a"
@@ -1120,7 +1120,7 @@
      "stil": "label",
      "text": "SIZE: SCARF",
      "von": "S12~scarf-0.2",
-     "bis": 18.92,
+     "bis": 21.0,
      "bild_y": 0.12,
      "breite": 0.75,
      "farbe": "#7ce38b"
@@ -1191,7 +1191,7 @@
      "stil": "label",
      "text": "NOODLE",
      "von": "S13~noodle-0.05",
-     "bis": 20.37,
+     "bis": 22.82,
      "bild_y": 0.12,
      "breite": 0.65,
      "farbe": "#c9a6ff"
@@ -1284,7 +1284,7 @@
      "stil": "zaehler",
      "text": "KNOCKS",
      "von": "S14~knocking-0.1",
-     "bis": 22.72,
+     "bis": 25.67,
      "start": 1,
      "ende": 18,
      "zaehlzeit": 1.1,
@@ -1359,7 +1359,7 @@
      "stil": "label",
      "text": "RUDE!",
      "von": "S15~opens-0.1",
-     "bis": 23.87,
+     "bis": 27.67,
      "bild_y": 0.12,
      "breite": 0.55,
      "farbe": "#ff5a4a"
@@ -1504,7 +1504,7 @@
      "stil": "label",
      "text": "WARNING",
      "von": "S17~warn-0.1",
-     "bis": 26.47,
+     "bis": 29.75,
      "bild_y": 0.12,
      "breite": 0.7,
      "farbe": "#ff5a4a"
@@ -1679,7 +1679,7 @@
      "stil": "label",
      "text": "HI DAD.",
      "von": "S19~dad-0.05",
-     "bis": 29.07,
+     "bis": 32.64,
      "bild_y": 0.12,
      "breite": 0.65,
      "farbe": "#c9a6ff"
@@ -1774,7 +1774,7 @@
      "typ": "bewegen",
      "requisit": "sc",
      "von": "S20~came-0.1",
-     "dauer": 0.83,
+     "dauer": 0.98,
      "nach": [
       0,
       0.6,
@@ -1954,7 +1954,7 @@
      "stil": "label",
      "text": "WEAPON: 1 STICK",
      "von": "S22~one-0.1",
-     "bis": 34.62,
+     "bis": 37.74,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -2040,7 +2040,7 @@
      "typ": "bewegen",
      "requisit": "sc",
      "von": "S23+0.1",
-     "dauer": 0.33,
+     "dauer": 0.35,
      "nach": [
       0,
       0.3,
@@ -2051,7 +2051,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S23+0.05",
-     "dauer": 0.38,
+     "dauer": 0.5,
      "pos": [
       0,
       2.4,
@@ -2065,7 +2065,7 @@
      "stil": "label",
      "text": "CLANG!",
      "von": "S23-0.03",
-     "bis": 35.17,
+     "bis": 38.87,
      "bild_y": 0.12,
      "breite": 0.7,
      "farbe": "#ffd34d"
@@ -2278,7 +2278,7 @@
      "stil": "label",
      "text": "FLUFFY",
      "von": "S26-0.1",
-     "bis": 38.62,
+     "bis": 42.43,
      "bild_y": 0.12,
      "breite": 0.6,
      "farbe": "#ff9ac2"
@@ -2370,7 +2370,7 @@
      "stil": "label",
      "text": "GRANDMA?!",
      "von": "S27-0.03",
-     "bis": 39.17,
+     "bis": 43.44,
      "bild_y": 0.12,
      "breite": 0.85,
      "farbe": "#ffd34d"
@@ -2529,7 +2529,7 @@
      "stil": "label",
      "text": "NIGHT SHIFT",
      "von": "S29~nights-0.1",
-     "bis": 43.27,
+     "bis": 47.43,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#ffd34d"
@@ -2605,7 +2605,7 @@
      "stil": "zaehler",
      "text": "YEARS",
      "von": "S30-0.03",
-     "bis": 44.12,
+     "bis": 48.94,
      "start": 0,
      "ende": 60,
      "zaehlzeit": 0.8,
@@ -2696,7 +2696,7 @@
      "stil": "zaehler",
      "text": "NIGHTS",
      "von": "S31-0.03",
-     "bis": 45.27,
+     "bis": 50.3,
      "start": 1,
      "ende": 21915,
      "zaehlzeit": 1.0,
@@ -2788,7 +2788,7 @@
      "stil": "label",
      "text": "SUNS LOST: 0",
      "von": "S32~lost-0.2",
-     "bis": 47.32,
+     "bis": 52.45,
      "bild_y": 0.12,
      "breite": 0.82,
      "farbe": "#7ce38b"
@@ -2885,7 +2885,7 @@
     {
      "typ": "sterne",
      "von": "S33~nose-0.05",
-     "dauer": 0.48,
+     "dauer": 0.79,
      "pos": [
       0,
       4.4,
@@ -2897,7 +2897,7 @@
      "stil": "label",
      "text": "BONK!",
      "von": "S33~nose-0.1",
-     "bis": 49.37,
+     "bis": 54.27,
      "bild_y": 0.12,
      "breite": 0.65,
      "farbe": "#ffd34d"
@@ -3044,7 +3044,7 @@
      "stil": "label",
      "text": "GRANDMA SPEEDRUN",
      "von": "S35~ran-0.1",
-     "bis": 53.17,
+     "bis": 58.25,
      "bild_y": 0.12,
      "breite": 0.92,
      "farbe": "#ffd34d"
@@ -3131,7 +3131,7 @@
      "stil": "label",
      "text": "IN SLIPPERS!",
      "von": "S36~slippers-0.1",
-     "bis": 54.02,
+     "bis": 59.59,
      "bild_y": 0.12,
      "breite": 0.82,
      "farbe": "#ff9ac2"
@@ -3282,7 +3282,7 @@
      "typ": "oeffnen",
      "requisit": "sc",
      "von": "S38~opened-0.15",
-     "dauer": 0.88,
+     "dauer": 0.9,
      "weit": 1,
      "federn": false
     },
@@ -3290,7 +3290,7 @@
      "typ": "bewegen",
      "requisit": "sc",
      "von": "S38~wide-0.2",
-     "dauer": 0.63,
+     "dauer": 0.9,
      "nach": [
       0,
       0,
@@ -3354,7 +3354,7 @@
      "stil": "label",
      "text": "GULP.",
      "von": "S39-0.02",
-     "bis": 58.37,
+     "bis": 63.61,
      "bild_y": 0.12,
      "breite": 0.6,
      "farbe": "#c9a6ff"
@@ -3516,7 +3516,7 @@
      "stil": "label",
      "text": "98 °F",
      "von": "S41-0.03",
-     "bis": 60.67,
+     "bis": 66.61,
      "bild_y": 0.12,
      "breite": 0.5,
      "farbe": "#ff5a4a"
@@ -3606,7 +3606,7 @@
     {
      "typ": "blasen",
      "von": "S42-0.05",
-     "dauer": 1.38,
+     "dauer": 1.6,
      "pos": [
       0,
       0.4,
@@ -3619,7 +3619,7 @@
      "stil": "label",
      "text": "SMELL: DAD",
      "von": "S42~gross-0.15",
-     "bis": 62.12,
+     "bis": 69.28,
      "bild_y": 0.12,
      "breite": 0.75,
      "farbe": "#7ce38b"
@@ -3889,7 +3889,7 @@
      "stil": "label",
      "text": "GOOD.",
      "von": "S46-0.03",
-     "bis": 67.32,
+     "bis": 74.71,
      "bild_y": 0.12,
      "breite": 0.5,
      "farbe": "#7ce38b"
@@ -3969,7 +3969,7 @@
      "stil": "label",
      "text": "SAME.",
      "von": "S47-0.03",
-     "bis": 68.17,
+     "bis": 75.81,
      "bild_y": 0.12,
      "breite": 0.5,
      "farbe": "#ffd34d"
@@ -4165,7 +4165,7 @@
     {
      "typ": "herzen",
      "von": "S50~smiled-0.1",
-     "dauer": 0.53,
+     "dauer": 0.8,
      "pos": [
       0.3,
       2.4,
@@ -4265,7 +4265,7 @@
      "stil": "label",
      "text": "NOT SCARED = NO",
      "von": "S51~not-0.1",
-     "bis": 74.87,
+     "bis": 82.77,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -4358,7 +4358,7 @@
      "stil": "label",
      "text": "GOING ANYWAY = YES",
      "von": "S52~going-0.1",
-     "bis": 76.62,
+     "bis": 84.63,
      "bild_y": 0.12,
      "breite": 0.94,
      "farbe": "#7ce38b"
@@ -4655,7 +4655,7 @@
      "stil": "label",
      "text": "1 %",
      "von": "S56-0.03",
-     "bis": 81.82,
+     "bis": 90.31,
      "bild_y": 0.12,
      "breite": 0.45,
      "farbe": "#ff5a4a"
@@ -4731,7 +4731,7 @@
      "stil": "label",
      "text": "10 %",
      "von": "S57-0.03",
-     "bis": 82.37,
+     "bis": 91.11,
      "bild_y": 0.12,
      "breite": 0.5,
      "farbe": "#ffd34d"
@@ -4820,7 +4820,7 @@
      "stil": "label",
      "text": "50 %",
      "von": "S58-0.03",
-     "bis": 82.92,
+     "bis": 91.94,
      "bild_y": 0.12,
      "breite": 0.6,
      "farbe": "#ffd34d"
@@ -4907,7 +4907,7 @@
     {
      "typ": "goldstaub",
      "von": "S59-0.05",
-     "dauer": 0.78,
+     "dauer": 1.01,
      "pos": [
       0,
       1.8,
@@ -4921,7 +4921,7 @@
      "stil": "label",
      "text": "100 %!",
      "von": "S59-0.03",
-     "bis": 83.77,
+     "bis": 93.02,
      "bild_y": 0.12,
      "breite": 0.7,
      "farbe": "#7ce38b"
@@ -5040,7 +5040,7 @@
     {
      "typ": "goldstaub",
      "von": "S60-0.05",
-     "dauer": 0.78,
+     "dauer": 1.44,
      "pos": [
       0,
       2.4,
@@ -5052,14 +5052,14 @@
     {
      "typ": "anime_tempolinien",
      "von": "S60-0.05",
-     "dauer": 0.78
+     "dauer": 0.9
     },
     {
      "typ": "meme",
      "stil": "label",
      "text": "1000 %!!",
      "von": "S60-0.03",
-     "bis": 84.62,
+     "bis": 94.53,
      "bild_y": 0.12,
      "breite": 0.85,
      "farbe": "#ffd34d"
@@ -5284,7 +5284,7 @@
      "stil": "label",
      "text": "RIBS!",
      "von": "S63~ribs-0.1",
-     "bis": 89.27,
+     "bis": 100.0,
      "bild_y": 0.12,
      "breite": 0.6,
      "farbe": "#ffd34d"
@@ -5501,7 +5501,7 @@
      "typ": "bewegen",
      "requisit": "to",
      "von": "S65-0.05",
-     "dauer": 0.48,
+     "dauer": 0.78,
      "nach": [
       0,
       0,
@@ -5592,7 +5592,7 @@
      "typ": "bewegen",
      "requisit": "to",
      "von": "S66-0.05",
-     "dauer": 0.48,
+     "dauer": 0.78,
      "nach": [
       0,
       0,
@@ -5683,7 +5683,7 @@
      "typ": "bewegen",
      "requisit": "to",
      "von": "S67-0.05",
-     "dauer": 0.48,
+     "dauer": 0.74,
      "nach": [
       0,
       0,
@@ -5774,7 +5774,7 @@
      "typ": "bewegen",
      "requisit": "to",
      "von": "S68-0.05",
-     "dauer": 0.48,
+     "dauer": 0.9,
      "nach": [
       0,
       0,
@@ -5865,7 +5865,7 @@
      "typ": "bewegen",
      "requisit": "to",
      "von": "S69-0.05",
-     "dauer": 0.48,
+     "dauer": 0.79,
      "nach": [
       0,
       0,
@@ -6052,7 +6052,7 @@
      "stil": "label",
      "text": "THE LAST 5 GATES",
      "von": "S71~way-0.15",
-     "bis": 97.57,
+     "bis": 110.17,
      "bild_y": 0.12,
      "breite": 0.92,
      "farbe": "#ffd34d"
@@ -6127,7 +6127,7 @@
      "stil": "label",
      "text": "3,000+ YEARS OLD",
      "von": "S72~oldest-0.1",
-     "bis": 99.62,
+     "bis": 112.14,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#ffd34d"
@@ -6230,7 +6230,7 @@
     {
      "typ": "goldstaub",
      "von": "S73~sun-0.2",
-     "dauer": 2.13,
+     "dauer": 2.6,
      "pos": [
       0,
       2.4,
@@ -6322,7 +6322,7 @@
     {
      "typ": "sterne",
      "von": "S74~brand-0.1",
-     "dauer": 0.83,
+     "dauer": 0.9,
      "pos": [
       0,
       3.4,
@@ -6334,7 +6334,7 @@
      "stil": "label",
      "text": "SUN 2.0",
      "von": "S74~brand-0.1",
-     "bis": 105.82,
+     "bis": 118.34,
      "bild_y": 0.12,
      "breite": 0.65,
      "farbe": "#ffd34d"
@@ -6451,7 +6451,7 @@
     {
      "typ": "rauch",
      "von": "S76~heartburn",
-     "dauer": 0.43,
+     "dauer": 0.87,
      "pos": [
       0,
       2.6,
@@ -6463,7 +6463,7 @@
      "stil": "label",
      "text": "HEARTBURN",
      "von": "S76~heartburn-0.1",
-     "bis": 109.32,
+     "bis": 122.59,
      "bild_y": 0.12,
      "breite": 0.82,
      "farbe": "#ff5a4a"
@@ -6549,7 +6549,7 @@
      "stil": "label",
      "text": "TICKLE TICKLE",
      "von": "S77~tickled-0.1",
-     "bis": 110.77,
+     "bis": 124.06,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff9ac2"
@@ -6677,7 +6677,7 @@
      "stil": "label",
      "text": "Ah...",
      "von": "S79-0.03",
-     "bis": 112.47,
+     "bis": 126.37,
      "bild_y": 0.1,
      "breite": 0.45,
      "farbe": "#c9a6ff"
@@ -6729,7 +6729,7 @@
      "typ": "oeffnen",
      "requisit": "sc",
      "von": "S80-0.05",
-     "dauer": 0.48,
+     "dauer": 0.5,
      "weit": 0.65,
      "federn": false
     },
@@ -6738,7 +6738,7 @@
      "stil": "label",
      "text": "AAAH...",
      "von": "S80-0.03",
-     "bis": 113.02,
+     "bis": 127.1,
      "bild_y": 0.1,
      "breite": 0.65,
      "farbe": "#c9a6ff"
@@ -6803,7 +6803,7 @@
      "typ": "bewegen",
      "requisit": "so",
      "von": "S81-0.05",
-     "dauer": 0.48,
+     "dauer": 0.8,
      "nach": [
       0,
       4.6,
@@ -6814,12 +6814,12 @@
     {
      "typ": "anime_tempolinien",
      "von": "S81-0.05",
-     "dauer": 0.48
+     "dauer": 0.9
     },
     {
      "typ": "platsch",
      "von": "S81-0.05",
-     "dauer": 0.48,
+     "dauer": 1.0,
      "pos": [
       0,
       0,
@@ -6831,7 +6831,7 @@
      "stil": "label",
      "text": "ACHOO!",
      "von": "S81-0.03",
-     "bis": 113.57,
+     "bis": 128.56,
      "bild_y": 0.12,
      "breite": 0.85,
      "farbe": "#ffd34d"
@@ -6918,7 +6918,7 @@
      "typ": "bewegen",
      "requisit": "so",
      "von": "S82-0.05",
-     "dauer": 1.08,
+     "dauer": 1.6,
      "nach": [
       0,
       3.0,
@@ -6929,7 +6929,7 @@
     {
      "typ": "goldstaub",
      "von": "S82-0.05",
-     "dauer": 1.08,
+     "dauer": 1.6,
      "pos": [
       0,
       2.4,
@@ -6943,7 +6943,7 @@
      "stil": "label",
      "text": "10 / 10",
      "von": "S82~sunrise-0.1",
-     "bis": 114.72,
+     "bis": 130.28,
      "bild_y": 0.12,
      "breite": 0.6,
      "farbe": "#ffd34d"
@@ -7000,7 +7000,7 @@
      "stil": "label",
      "text": "6:59 AM",
      "von": "S83~breakfast-0.2",
-     "bis": 116.47,
+     "bis": 132.33,
      "bild_y": 0.12,
      "breite": 0.65,
      "farbe": "#7ce38b"
@@ -7058,7 +7058,7 @@
      "stil": "label",
      "text": "3:00 PM. Zzz.",
      "von": "S84~day-0.3",
-     "bis": 118.22,
+     "bis": 134.14,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#7ce3e8"
@@ -7126,7 +7126,7 @@
      "stil": "label",
      "text": "TEAM NIGHT SHIFT",
      "von": "S85~grandma-0.4",
-     "bis": 119.37,
+     "bis": 135.49,
      "bild_y": 0.12,
      "breite": 0.92,
      "farbe": "#ffd34d"
@@ -7216,7 +7216,7 @@
      "stil": "label",
      "text": "KNOCK KNOCK",
      "von": "S86~knocked-0.1",
-     "bis": 122.02,
+     "bis": 138.36,
      "bild_y": 0.12,
      "breite": 0.8,
      "farbe": "#7ce3e8"
@@ -7291,7 +7291,7 @@
      "stil": "label",
      "text": "NOODLE!",
      "von": "S87~noodle-0.05",
-     "bis": 123.17,
+     "bis": 139.4,
      "bild_y": 0.12,
      "breite": 0.7,
      "farbe": "#c9a6ff"
@@ -7378,7 +7378,7 @@
     {
      "typ": "goldstaub",
      "von": "S88~golden-0.1",
-     "dauer": 0.83,
+     "dauer": 1.2,
      "pos": [
       0.4,
       0.9,
