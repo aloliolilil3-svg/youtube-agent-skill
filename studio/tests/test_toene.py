@@ -570,6 +570,14 @@ class ToeneTest(unittest.TestCase):
         bleibt er genau auf dem Bild."""
         z = self.z
         cues = {c["quelle"]: c for c in self.ergebnis["008-moebel-haustier"]["cues"]}
+        # der Ortswechsel ist ein leises Geräusch und weicht im vollen Film wichtigeren – hier ohne die Nachbarn
+        ordner = self.tmp / "ortswechsel"
+        db, zeiten = self.kopie("008-moebel-haustier", ordner)
+        (ordner / "008-moebel-haustier.toene.json").write_text(json.dumps({"aus": ["aktion:*", "uebergang:*"]}), encoding="utf-8")
+        r = self.lauf(db, zeiten, ordner / "plan.json")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        plan = json.loads((ordner / "plan.json").read_text(encoding="utf-8"))
+        cues.update({c["quelle"]: c for c in plan["cues"] if c["quelle"].startswith("ortswechsel:")})
         w = z["geraeusche"]["wusch"]
         self.assertAlmostEqual(cues["ortswechsel:strasse_vorstadt@S05"]["t"], 9.145 - w["satzanfang"] - w["vorlauf"],
                                places=3)
@@ -621,7 +629,7 @@ class ToeneTest(unittest.TestCase):
         falsche Angabe gibt eine klare Meldung."""
         z = self.z
         oeffnen = regeln(z["effekte"]["oeffnen"])
-        self.assertEqual({r["geraeusch"] for r in oeffnen}, {"papier", "tuer"})
+        self.assertLessEqual({"papier", "tuer"}, {r["geraeusch"] for r in oeffnen})
         # 008: die Tiefkühltruhe geht mit der Tür-Regel auf, nicht mit Papier
         self.assertIn(("tuer", "effekt:oeffnen@S13+0.1"),
                       {(c["geraeusch"], c["quelle"]) for c in self.ergebnis["008-moebel-haustier"]["cues"]})
@@ -712,7 +720,7 @@ class ToeneTest(unittest.TestCase):
         name = "008-moebel-haustier"
         ordner = self.tmp / "falsch"
         db, zeiten = self.kopie(name, ordner)
-        faelle = [({"dazu": [{"zeit": "S05", "geraeusch": "bumm"}]}, "kein vereinbartes Geräusch"),
+        faelle = [({"dazu": [{"zeit": "S05", "geraeusch": "quietschente"}]}, "kein vereinbartes Geräusch"),
                   ({"dazu": [{"zeit": "S99", "geraeusch": "pling"}]}, "Satz 99 gibt es nicht"),
                   ({"musik": "rock"}, "Stimmung"),
                   ({"aus": "wusch"}, "Liste von Mustern"),

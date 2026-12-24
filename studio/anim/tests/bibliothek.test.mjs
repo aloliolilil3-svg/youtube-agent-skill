@@ -22,12 +22,12 @@ test('Umfang: mindestens 14 Orte, 40 Requisiten, 12 Effekte', () => {
 });
 
 test('jeder Ort: Totale, gültige Spots, Ansichten im Raum, bekanntes Standardlicht', () => {
-  const ARTEN = ['stehen', 'sitzen', 'liegen', 'ablage'];
+  const ARTEN = ['stehen', 'sitzen', 'liegen', 'ablage', 'schweben'];
   for (const o of R.eintraege('orte')) {
     const std = schema.mitStandards(o.parameter || {}, {});
     const spots = R.spotsVon(o, std), ans = R.ansichtenVon(o, std), tf = R.textflaechenVon(o, std);
     assert.ok(ans.totale, `${o.name}: Ansicht „totale“ fehlt`);
-    assert.ok(Object.keys(spots).length >= 4, `${o.name}: zu wenige Spots`);
+    assert.ok(Object.values(spots).some((s) => ['stehen', 'schweben'].includes(s.art || 'stehen')), `${o.name}: kein Platz für eine Figur`);   // Bühnen für freie Koordinaten haben oft nur 1–3 Spots
     assert.ok(R.hole('licht', o.standard_licht || 'goldene_stunde'), `${o.name}: Standardlicht unbekannt`);
     for (const [n, s] of Object.entries(spots)) {
       assert.ok(endlich3(s.pos), `${o.name}.${n}: pos`);
@@ -57,7 +57,7 @@ function grossesDrehbuch() {
   for (const n of orte) {
     const o = R.hole('orte', n);
     const spots = R.spotsVon(o, schema.mitStandards(o.parameter || {}, {}));
-    const steh = Object.entries(spots).find(([, s]) => (s.art || 'stehen') === 'stehen');
+    const steh = Object.entries(spots).find(([, s]) => ['stehen', 'schweben'].includes(s.art || 'stehen'));
     const von = satz();
     szenen.push({ von, ort: n, figuren: { kind: { spot: steh[0] } }, einstellungen: [{ kamera: 'totale' }, { von: `${von}+0.5`, kamera: { preset: 'halbtotale', ziel: 'kind' } }] });
   }
