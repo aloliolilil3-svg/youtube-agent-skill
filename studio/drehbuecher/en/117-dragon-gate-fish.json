@@ -1,0 +1,8555 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "My Best Friend Is a Fish. Tonight He Jumps. 🐟",
+ "geschichte": "en/117-dragon-gate-fish",
+ "zufall": 1171,
+ "figuren": {
+  "ich": {
+   "name": "Leo",
+   "alter": "kind",
+   "groesse": 1.1,
+   "haut": "hell",
+   "haare": "stachel",
+   "haarfarbe": "#1d1a22",
+   "augenfarbe": "#4a2f1c",
+   "oberteil": "#d8342f",
+   "aermel": "lang",
+   "motiv": "stern",
+   "motivfarbe": "#ffd34d",
+   "unterteil": "shorts",
+   "hose": "#2f5fb0",
+   "schuhe": "#ffd21f",
+   "extras": [
+    "kapuzenpulli"
+   ]
+  },
+  "long": {
+   "name": "Miss Long",
+   "alter": "erwachsen",
+   "groesse": 1,
+   "haut": "hell",
+   "haare": "lang",
+   "haarfarbe": "#16202c",
+   "augenfarbe": "#1f8a86",
+   "oberteil": "#1f9a94",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#17706c",
+   "schuhe": "#3a55a8",
+   "extras": [
+    "sonnenhut"
+   ],
+   "extra_farbe": "#1f9a94"
+  },
+  "longh": {
+   "name": "Miss Long",
+   "alter": "erwachsen",
+   "groesse": 1,
+   "haut": "hell",
+   "haare": "lang",
+   "haarfarbe": "#16202c",
+   "augenfarbe": "#1f8a86",
+   "oberteil": "#1f9a94",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#17706c",
+   "schuhe": "#3a55a8",
+   "extras": [
+    "hoernchen"
+   ],
+   "extra_farbe": "#4fd6c0"
+  },
+  "pip": {
+   "name": "Pip",
+   "koerper": "karpfen",
+   "groesse": 0.8,
+   "farbe": "#ff8a2a",
+   "farbe2": "#fff6e8"
+  },
+  "brutus": {
+   "name": "Brutus",
+   "koerper": "karpfen",
+   "groesse": 1.9,
+   "farbe": "#3f5fa8",
+   "farbe2": "#cfdcf2",
+   "stark": true
+  },
+  "k1": {
+   "name": "Carp",
+   "koerper": "karpfen",
+   "groesse": 1.25,
+   "farbe": "#d8404a",
+   "farbe2": "#ffe6de"
+  },
+  "k2": {
+   "name": "Carp",
+   "koerper": "karpfen",
+   "groesse": 1.35,
+   "farbe": "#e8b52a",
+   "farbe2": "#fff8e0"
+  },
+  "k3": {
+   "name": "Carp",
+   "koerper": "karpfen",
+   "groesse": 1.15,
+   "farbe": "#8a93a4",
+   "farbe2": "#eef2f8"
+  },
+  "n1": {
+   "name": "Kid",
+   "alter": "kind",
+   "groesse": 1.05,
+   "haut": "mittel",
+   "haare": "zoepfe",
+   "haarfarbe": "#2a1c18",
+   "oberteil": "#ffd34d",
+   "hose": "#6a4a90"
+  },
+  "n2": {
+   "name": "Man",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "#1a1414",
+   "oberteil": "#e8853a",
+   "hose": "#3a4a68"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      11.9,
+      -3.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -1
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "panikarme",
+     "von": 0.05,
+     "dauer": 1.5,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 1.6
+    },
+    {
+     "typ": "anime_blitze",
+     "von": 0.05,
+     "dauer": 1.6,
+     "pos": [
+      0,
+      12.6,
+      -5.2
+     ],
+     "radius": 2.6,
+     "anzahl": 9,
+     "farbe": "#ffd34d",
+     "staerke": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       11.6,
+       -0.3
+      ],
+      "blick": [
+       0,
+       14.0,
+       -12.4
+      ],
+      "pos_ende": [
+       -0.1,
+       11.4,
+       -0.75
+      ],
+      "blick_ende": [
+       0,
+       14.1,
+       -12.4
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "blitz",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.4,
+      3.5,
+      -7
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -1
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "schweben_zu",
+     "von": "S02-0.05",
+     "dauer": 2.2,
+     "ziel": [
+      -0.6,
+      8.6,
+      -7
+     ],
+     "hoehe": 8.6,
+     "taumeln": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S02~lightning-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0.9,
+      7.0,
+      -7.5
+     ],
+     "radius": 2.6,
+     "anzahl": 8,
+     "farbe": "#ffd34d",
+     "staerke": 1.2
+    },
+    {
+     "typ": "strahl",
+     "von": "S02~stop-0.1",
+     "dauer": 0.6,
+     "pos": [
+      0,
+      16,
+      -11.8
+     ],
+     "zu": [
+      1.1,
+      7.4,
+      -7
+     ],
+     "farbe": "#ffd34d",
+     "dicke": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.4,
+       2.2,
+       5.5
+      ],
+      "blick": [
+       0,
+       7.4,
+       -9
+      ],
+      "pos_ende": [
+       0.6,
+       4.4,
+       4.2
+      ],
+      "blick_ende": [
+       0,
+       9.6,
+       -10
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    },
+    {
+     "id": "sb",
+     "typ": "sonnenblumen",
+     "pos": [
+      -2.7,
+      0,
+      2.7
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "winken",
+     "von": "S03-0.05",
+     "dauer": 0.7,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEO",
+     "von": "S03-0.03",
+     "bis": 5.57,
+     "bild_y": 0.12,
+     "breite": 0.45,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       -0.6,
+       1.08,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoeren",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 25
+    },
+    "pip": {
+     "pos": [
+      1.1,
+      -0.85,
+      4.2
+     ],
+     "ausdruck": "neutral",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "fluestern",
+     "von": "S04-0.05",
+     "dauer": 1.1,
+     "ausdruck": "geheimnisvoll"
+    },
+    {
+     "wer": "pip",
+     "was": "reden",
+     "von": "S04~hear-0.1",
+     "dauer": 1.0,
+     "ausdruck": "freude",
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "noten",
+     "von": "S04~hear-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0.9,
+      0.4,
+      4.3
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       1.9,
+       10.6
+      ],
+      "blick": [
+       0.2,
+       0.6,
+       3.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gabe",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "facepalm",
+     "von": "S05-0.05",
+     "dauer": 1.1,
+     "ausdruck": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIFT? NO.",
+     "von": "S05~not-0.1",
+     "bis": 8.47,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       -0.6,
+       1.08,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie_still",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "pip": {
+     "pos": [
+      1.1,
+      -0.85,
+      4.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "k1": {
+     "pos": [
+      2.0,
+      -1.0,
+      1.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "k3": {
+     "pos": [
+      -0.1,
+      -1.0,
+      1.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "reden",
+     "von": "S06-0.05",
+     "dauer": 1.2,
+     "ausdruck": "genervt",
+     "gesten": false
+    },
+    {
+     "wer": "k1",
+     "was": "reden",
+     "von": "S06-0.05",
+     "dauer": 1.2,
+     "ausdruck": "schreien",
+     "gesten": false
+    },
+    {
+     "wer": "k3",
+     "was": "reden",
+     "von": "S06-0.05",
+     "dauer": 1.2,
+     "ausdruck": "schreien",
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLAH BLAH BLAH",
+     "von": "S06-0.03",
+     "bis": 9.92,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.1,
+       1.0,
+       9.2
+      ],
+      "blick": [
+       1.0,
+       -0.25,
+       2.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pip",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "pip": {
+     "pos": [
+      1.1,
+      -0.85,
+      4.2
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "springen",
+     "von": "S07-0.05",
+     "dauer": 0.9,
+     "hoehe": 0.6,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "pip",
+     "was": "winken",
+     "von": "S07~smallest",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PIP",
+     "von": "S07-0.03",
+     "bis": "S07~smallest-0.1",
+     "bild_y": 0.12,
+     "breite": 0.42,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "platsch",
+     "von": "S07-0.05",
+     "dauer": 0.8,
+     "pos": [
+      1.1,
+      -0.7,
+      4.4
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIZE: 80 CM",
+     "von": "S07~smallest-0.05",
+     "bis": 12.87,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.1,
+       0.45,
+       7.9
+      ],
+      "blick": [
+       1.1,
+       -0.38,
+       4.2
+      ],
+      "fov": 34,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meckern",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "pip": {
+     "pos": [
+      1.1,
+      -0.85,
+      4.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "kopfschuetteln",
+     "von": "S08-0.05",
+     "dauer": 1.1,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "COMPLAINTS TODAY",
+     "von": "S08-0.03",
+     "bis": 14.32,
+     "start": 812,
+     "ende": 847,
+     "zaehlzeit": 0.9,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.9000000000000001,
+       0.45,
+       7.9
+      ],
+      "blick": [
+       1.1,
+       -0.38,
+       4.2
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nass",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "pip": {
+     "pos": [
+      1.1,
+      -0.85,
+      4.2
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "offene_haende",
+     "von": "S09-0.05",
+     "dauer": 0.6,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO WET",
+     "von": "S09-0.03",
+     "bis": 15.17,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "platsch",
+     "von": "S09-0.05",
+     "dauer": 0.6,
+     "pos": [
+      1.1,
+      -0.5,
+      4.6
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.30000000000000004,
+       0.45,
+       7.9
+      ],
+      "blick": [
+       1.1,
+       -0.38,
+       4.2
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fischig",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "pip": {
+     "pos": [
+      1.1,
+      -0.85,
+      4.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "k1": {
+     "pos": [
+      1.75,
+      -1.0,
+      2.9
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "kopfschuetteln",
+     "von": "S10-0.05",
+     "dauer": 0.6,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO FISHY",
+     "von": "S10-0.03",
+     "bis": 16.02,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.35,
+       0.7,
+       8.2
+      ],
+      "blick": [
+       1.35,
+       -0.35,
+       3.6
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jeden",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 30
+    },
+    "pip": {
+     "pos": [
+      1.1,
+      -0.85,
+      4.2
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    },
+    {
+     "id": "sb",
+     "typ": "sonnenblumen",
+     "pos": [
+      -2.6,
+      0,
+      2.7
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "springen",
+     "von": "S11~every-0.1",
+     "dauer": 0.9,
+     "hoehe": 0.5,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "ich",
+     "was": "denken",
+     "von": "S11~asks-0.3",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S11~every+0.6",
+     "dauer": 0.7,
+     "pos": [
+      1.1,
+      -0.6,
+      4.4
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.4,
+       1.7,
+       10.4
+      ],
+      "blick": [
+       0.2,
+       0.5,
+       3.6
+      ],
+      "pos_ende": [
+       1.2,
+       1.6,
+       9.8
+      ],
+      "blick_ende": [
+       0.2,
+       0.5,
+       3.6
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage1",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "pip": {
+     "pos": [
+      1.1,
+      -0.85,
+      4.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "reden",
+     "von": "S12-0.05",
+     "dauer": 1.2,
+     "ausdruck": "guetig",
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOW ARE YOUR SUNFLOWERS?",
+     "von": "S12-0.03",
+     "bis": 20.42,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.1,
+       0.4,
+       7.3
+      ],
+      "blick": [
+       1.1,
+       -0.36,
+       4.2
+      ],
+      "fov": 32,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "welk",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -1.35,
+      0,
+      2.9
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sb",
+     "typ": "sonnenblumen",
+     "pos": [
+      -0.35,
+      0,
+      3.3
+     ],
+     "offen": 0.0,
+     "anzahl": 4,
+     "breite": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "kopfschuetteln",
+     "von": "S13-0.05",
+     "dauer": 0.7,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DYING.",
+     "von": "S13-0.03",
+     "bis": 21.27,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.3,
+       6.9
+      ],
+      "blick": [
+       -0.75,
+       0.75,
+       3.1
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sonne",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.4,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "heiss",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 2.2,
+     "hoehe": 10.8
+    },
+    {
+     "id": "so",
+     "typ": "sonnenball",
+     "pos": [
+      1.0,
+      5.4,
+      -6
+     ],
+     "groesse": 2.6,
+     "licht": 0,
+     "gesicht": "froh"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "haende_hoch",
+     "von": "S14~two-0.1",
+     "dauer": 1.1,
+     "ausdruck": "heiss"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "DAYS WITHOUT RAIN",
+     "von": "S14~two-0.2",
+     "bis": 23.62,
+     "start": 1,
+     "ende": 200,
+     "zaehlzeit": 0.9,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       9.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "pos_ende": [
+       0.2,
+       0.9,
+       8.4
+      ],
+      "blick_ende": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleiner",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.12,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.7,
+      -1.4,
+      4.2
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 1.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S15-0.05",
+     "dauer": 1.6,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIVER: 12 %",
+     "von": "S15~smaller-0.1",
+     "bis": 25.67,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       3.6,
+       9.4
+      ],
+      "blick": [
+       0.4,
+       -1.0,
+       3.2
+      ],
+      "pos_ende": [
+       0.7,
+       2.0,
+       8.6
+      ],
+      "blick_ende": [
+       0.6,
+       -1.0,
+       3.8
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "kein",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 0.7,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "angstsprung",
+     "von": "S16~pip-0.2",
+     "dauer": 0.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO RIVER = NO PIP",
+     "von": "S16-0.03",
+     "bis": 27.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       -0.6,
+       1.08,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lachen",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0,
+    "bruecke": true
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "n1": {
+     "pos": [
+      -0.75,
+      0.85,
+      -4.2
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    },
+    "n2": {
+     "pos": [
+      0.6,
+      0.85,
+      -4.2
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 0
+    },
+    "long": {
+     "pos": [
+      -0.7,
+      0,
+      3.2
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    },
+    {
+     "id": "rs",
+     "typ": "regenschirm",
+     "an": "long.hand_rechts",
+     "farbe": "#1f9a94",
+     "farbe2": "#e8f6f2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "lachen",
+     "von": "S17-0.05",
+     "dauer": 1.8,
+     "ausdruck": "lachen"
+    },
+    {
+     "wer": "n2",
+     "was": "lachen",
+     "von": "S17-0.05",
+     "dauer": 1.8,
+     "ausdruck": "traenen_lachen"
+    },
+    {
+     "wer": "long",
+     "was": "winken",
+     "von": "S17~miss-0.2",
+     "dauer": 0.9,
+     "hand": "links",
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HA HA HA",
+     "von": "S17-0.03",
+     "bis": "S17~miss-0.1",
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MISS LONG",
+     "von": "S17~miss-0.05",
+     "bis": 29.17,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       2.0,
+       10.2
+      ],
+      "blick": [
+       -0.1,
+       1.45,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zog",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "morgen",
+   "figuren": {
+    "long": {
+     "pos": [
+      -3.2,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    },
+    {
+     "id": "rs",
+     "typ": "regenschirm",
+     "an": "long.hand_rechts",
+     "farbe": "#1f9a94",
+     "farbe2": "#e8f6f2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "long",
+     "was": "gehen_zu",
+     "von": "S18-0.05",
+     "dauer": 1.4,
+     "ziel": [
+      -1.1,
+      0,
+      3.3
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW IN TOWN",
+     "von": "S18-0.03",
+     "bis": 30.92,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.0,
+       1.6,
+       9.4
+      ],
+      "blick": [
+       -1.3,
+       1.2,
+       3.2
+      ],
+      "fov": 42,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schirm",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "long": {
+     "pos": [
+      -0.6,
+      0,
+      3.3
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    },
+    {
+     "id": "rs",
+     "typ": "regenschirm",
+     "an": "long.hand_rechts",
+     "farbe": "#1f9a94",
+     "farbe2": "#e8f6f2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "long",
+     "was": "haende_hoch",
+     "von": "S19~umbrella-0.2",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RAIN: 0 %",
+     "von": "S19~umbrella-0.1",
+     "bis": 33.27,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.5,
+       8.4
+      ],
+      "blick": [
+       -0.7,
+       1.45,
+       3.3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuhe",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "long": {
+     "pos": [
+      -0.6,
+      0,
+      3.5
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "long",
+     "was": "fuss_tippen",
+     "von": "S20-0.05",
+     "dauer": 1.7,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S20-0.05",
+     "dauer": 0.7,
+     "pos": [
+      -0.72,
+      0.1,
+      3.75
+     ],
+     "anzahl": 26,
+     "staerke": 0.5
+    },
+    {
+     "typ": "platsch",
+     "von": "S20~always",
+     "dauer": 0.73,
+     "pos": [
+      -0.45,
+      0.1,
+      3.75
+     ],
+     "anzahl": 30,
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WET. WHY?",
+     "von": "S20~wet-0.1",
+     "bis": 35.32,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       0.55,
+       5.7
+      ],
+      "blick": [
+       -0.6,
+       0.32,
+       3.5
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "seltsam",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "schulterzucken",
+     "von": "S21-0.05",
+     "dauer": 0.7,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUS.",
+     "von": "S21-0.03",
+     "bis": 36.17,
+     "bild_y": 0.12,
+     "breite": 0.4,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       -0.6,
+       1.08,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "setzt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "long": {
+     "pos": [
+      -1.45,
+      0,
+      3.3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 12
+    },
+    "ich": {
+     "pos": [
+      -0.1,
+      0,
+      3.5
+     ],
+     "ausdruck": "baff",
+     "richtung": -12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    },
+    {
+     "id": "rs",
+     "typ": "regenschirm",
+     "an": "long.hand_rechts",
+     "farbe": "#1f9a94",
+     "farbe2": "#e8f6f2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S22-0.05",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    },
+    {
+     "wer": "long",
+     "was": "zeigen",
+     "von": "S22~pointed-0.2",
+     "dauer": 1.5,
+     "ziel": [
+      0,
+      9,
+      -11
+     ],
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       1.7,
+       10.0
+      ],
+      "blick": [
+       -0.75,
+       1.1,
+       3.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S22~pointed-0.1",
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       10
+      ],
+      "blick": [
+       0,
+       3,
+       -10
+      ],
+      "pos_ende": [
+       0,
+       2.8,
+       9
+      ],
+      "blick_ende": [
+       0,
+       9.4,
+       -11
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "nurdrache",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "long": {
+     "pos": [
+      -0.7,
+      0,
+      3.3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    },
+    {
+     "id": "rs",
+     "typ": "regenschirm",
+     "an": "long.hand_rechts",
+     "farbe": "#1f9a94",
+     "farbe2": "#e8f6f2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "long",
+     "was": "reden",
+     "von": "S23-0.05",
+     "dauer": 2.4,
+     "ausdruck": "geheimnisvoll",
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONLY A DRAGON",
+     "von": "S23~dragon-0.4",
+     "bis": 42.97,
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.6,
+       7.4
+      ],
+      "blick": [
+       -0.7,
+       1.45,
+       3.3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jahre",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS",
+     "von": "S24~hundred-0.3",
+     "bis": "S24~gate-0.1",
+     "start": 1,
+     "ende": 100,
+     "zaehlzeit": 0.6,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S24~appears-0.4",
+     "dauer": 1.43,
+     "pos": [
+      0,
+      13,
+      -11.5
+     ],
+     "anzahl": 140,
+     "radius": 3.2
+    },
+    {
+     "typ": "lichtstrahl",
+     "von": "S24~appears-0.3",
+     "dauer": 1.33,
+     "pos": [
+      0,
+      10,
+      -12
+     ],
+     "radius": 2.2,
+     "hoehe": 30
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       13
+      ],
+      "blick": [
+       0,
+       7.4,
+       -10
+      ],
+      "pos_ende": [
+       0,
+       6.0,
+       7
+      ],
+      "blick_ende": [
+       0,
+       12.4,
+       -11
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "tor",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "wach": false
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE DRAGON GATE",
+     "von": "S25-0.03",
+     "bis": 47.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S25-0.05",
+     "dauer": 1.08,
+     "pos": [
+      0,
+      14.5,
+      -11
+     ],
+     "anzahl": 90,
+     "radius": 3.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       11.6,
+       1.6
+      ],
+      "blick": [
+       0,
+       14.4,
+       -12.4
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "k1": {
+     "pos": [
+      0,
+      8,
+      -7.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "offen": 1
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    },
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      0,
+      17.5,
+      -9
+     ],
+     "farbe": "#d8404a",
+     "weite": 0.55
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "schweben_zu",
+     "von": "S26-0.05",
+     "dauer": 1.3,
+     "ziel": [
+      0,
+      11.6,
+      -11.4
+     ],
+     "hoehe": 11.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S26~becomes-0.3",
+     "dauer": 1.33,
+     "pos": [
+      0,
+      14,
+      -10
+     ],
+     "anzahl": 140,
+     "radius": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.2,
+       1.4
+      ],
+      "blick": [
+       0,
+       12.0,
+       -12
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S26~becomes-0.1",
+     "kamera": {
+      "pos": [
+       0,
+       13.2,
+       10
+      ],
+      "blick": [
+       0,
+       18.2,
+       -9
+      ],
+      "fov": 58,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erschien",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    },
+    "pip": {
+     "pos": [
+      1.1,
+      -0.95,
+      4.2
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "wach": false
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "haende_hoch",
+     "von": "S27~appeared-0.2",
+     "dauer": 1.2,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S27-0.05",
+     "dauer": 1.8,
+     "pos": [
+      0,
+      14,
+      -11
+     ],
+     "anzahl": 120,
+     "radius": 3.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUGE.",
+     "von": "S28-0.03",
+     "bis": "S29-0.05",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RED.",
+     "von": "S29-0.03",
+     "bis": 52.57,
+     "bild_y": 0.12,
+     "breite": 0.42,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       11
+      ],
+      "blick": [
+       0,
+       6.5,
+       -10
+      ],
+      "pos_ende": [
+       0.2,
+       1.8,
+       10
+      ],
+      "blick_ende": [
+       0,
+       8.4,
+       -10
+      ],
+      "fov": 60
+     }
+    },
+    {
+     "von": "S28-0.1",
+     "kamera": {
+      "pos": [
+       -3.4,
+       11.2,
+       -3.4
+      ],
+      "blick": [
+       0,
+       14.4,
+       -12.4
+      ],
+      "fov": 60,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S29-0.1",
+     "kamera": {
+      "pos": [
+       2.8,
+       12.4,
+       -3.2
+      ],
+      "blick": [
+       0.2,
+       14.4,
+       -12.4
+      ],
+      "fov": 58,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "auge",
+     "blick": -0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S30~opened-0.25",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S30~opened-0.1",
+     "dauer": 1.13,
+     "pos": [
+      0,
+      16.2,
+      -11
+     ],
+     "anzahl": 70,
+     "radius": 2.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       15.0,
+       -2.4
+      ],
+      "blick": [
+       0,
+       15.9,
+       -12.4
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reihe",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "brutus": {
+     "pos": [
+      0,
+      -1.25,
+      2.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    },
+    "k1": {
+     "pos": [
+      -1.75,
+      -1.0,
+      0.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "k2": {
+     "pos": [
+      1.85,
+      -1.0,
+      0.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "k3": {
+     "pos": [
+      0,
+      -0.9,
+      -1.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "brutus",
+     "was": "brust_trommeln",
+     "von": "S31-0.05",
+     "dauer": 1.7,
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "k1",
+     "was": "nicken",
+     "von": "S31-0.05",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "k2",
+     "was": "nicken",
+     "von": "S31+0.2",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S31-0.05",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      -0.7,
+      3.2
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       10.6
+      ],
+      "blick": [
+       0,
+       0.1,
+       0.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brutus",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "brutus": {
+     "pos": [
+      0,
+      0.6,
+      -3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "brutus",
+     "was": "schweben_zu",
+     "von": "S32-0.05",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      5.4,
+      -5
+     ],
+     "hoehe": 5.4,
+     "taumeln": 0.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRUTUS",
+     "von": "S32-0.03",
+     "bis": 57.82,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "platsch",
+     "von": "S32-0.05",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "staerke": 2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.8,
+       6.4
+      ],
+      "blick": [
+       0,
+       3.6,
+       -4
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprach",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "brutus": {
+     "pos": [
+      -0.2,
+      10.6,
+      -7.2
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S33-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       12.2,
+       -1.4
+      ],
+      "blick": [
+       0,
+       14.2,
+       -12.4
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage_a",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "redet": true,
+     "blick": -0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT DO YOU GIVE UP?",
+     "von": "S34-0.03",
+     "bis": 61.02,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       14.2,
+       -1.2
+      ],
+      "blick": [
+       0,
+       15.0,
+       -12.4
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichts",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "brutus": {
+     "pos": [
+      0,
+      11.0,
+      -4.6
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "brutus",
+     "was": "kopfschuetteln",
+     "von": "S35-0.05",
+     "dauer": 0.8,
+     "ausdruck": "hochnaesig"
+    },
+    {
+     "wer": "brutus",
+     "was": "arme_ausbreiten",
+     "von": "S37-0.05",
+     "dauer": 0.85,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOTHING!",
+     "von": "S35-0.03",
+     "bis": "S37-0.1",
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I'M THE STRONGEST!",
+     "von": "S37-0.03",
+     "bis": 63.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       12.0,
+       0.2
+      ],
+      "blick": [
+       0,
+       12.0,
+       -4.6
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S37-0.1",
+     "kamera": {
+      "pos": [
+       -0.8,
+       11.4,
+       -0.2
+      ],
+      "blick": [
+       0,
+       12.0,
+       -4.6
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zap1",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "brutus": {
+     "pos": [
+      0,
+      11.0,
+      -6.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "brutus",
+     "was": "weggeschleudert",
+     "von": "S38-0.02",
+     "dauer": 0.85,
+     "ziel": [
+      2.2,
+      7.5,
+      2.5
+     ],
+     "hoehe": 7.5,
+     "drehungen": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "strahl",
+     "von": "S38-0.08",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      16,
+      -11.8
+     ],
+     "zu": [
+      0,
+      12.0,
+      -6.2
+     ],
+     "farbe": "#ffd34d",
+     "dicke": 0.34,
+     "tempo": 0.08,
+     "funken": 60
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZAP!",
+     "von": "S38-0.05",
+     "bis": 64.12,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S38-0.05",
+     "dauer": 0.2,
+     "pos": [
+      0,
+      12.5,
+      -6
+     ],
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       12.4,
+       0.6
+      ],
+      "blick": [
+       0,
+       13.0,
+       -9
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "naechster",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "k2": {
+     "pos": [
+      0,
+      11.2,
+      -4.8
+     ],
+     "ausdruck": "schuechtern",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "redet": true,
+     "blick": -0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k2",
+     "was": "winken",
+     "von": "S39-0.05",
+     "dauer": 0.6,
+     "ausdruck": "schuechtern"
+    },
+    {
+     "wer": "k2",
+     "was": "zittern",
+     "von": "S40-0.05",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEXT!",
+     "von": "S39-0.03",
+     "bis": "S39.ende+0.05",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT DO YOU GIVE UP?",
+     "von": "S40-0.03",
+     "bis": 66.72,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       12.6,
+       0.4
+      ],
+      "blick": [
+       0,
+       13.0,
+       -6
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S40-0.1",
+     "kamera": {
+      "pos": [
+       0,
+       12.4,
+       1.0
+      ],
+      "blick": [
+       0,
+       14.0,
+       -12.4
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fruehstueck",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "k2": {
+     "pos": [
+      0,
+      11.2,
+      -4.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "stimmung": "staunen",
+     "blick": -0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k2",
+     "was": "schulterzucken",
+     "von": "S41-0.05",
+     "dauer": 0.8,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...BREAKFAST?",
+     "von": "S41-0.03",
+     "bis": 67.57,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       12.0,
+       -0.8
+      ],
+      "blick": [
+       0,
+       12.0,
+       -4.8
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zap2",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "k2": {
+     "pos": [
+      0,
+      11.2,
+      -6.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k2",
+     "was": "weggeschleudert",
+     "von": "S42-0.02",
+     "dauer": 0.6,
+     "ziel": [
+      -2.2,
+      7.5,
+      2.5
+     ],
+     "hoehe": 7.5,
+     "drehungen": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "strahl",
+     "von": "S42-0.08",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      16,
+      -11.8
+     ],
+     "zu": [
+      0,
+      12.0,
+      -6.2
+     ],
+     "farbe": "#ffd34d",
+     "dicke": 0.34,
+     "tempo": 0.08,
+     "funken": 60
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZAP!",
+     "von": "S42-0.05",
+     "bis": 68.12,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       12.4,
+       0.6
+      ],
+      "blick": [
+       0,
+       13.0,
+       -9
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "n99",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "k1": {
+     "pos": [
+      -1.5,
+      6.4,
+      -6.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "k3": {
+     "pos": [
+      1.4,
+      7.8,
+      -6.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "k2": {
+     "pos": [
+      0,
+      5.2,
+      -6
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -1
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "weggeschleudert",
+     "von": "S43-0.05",
+     "dauer": 1.4,
+     "ziel": [
+      -2.0,
+      -0.6,
+      0
+     ],
+     "hoehe": -0.6,
+     "drehungen": 2
+    },
+    {
+     "wer": "k3",
+     "was": "weggeschleudert",
+     "von": "S43+0.1",
+     "dauer": 1.3,
+     "ziel": [
+      2.0,
+      -0.6,
+      0.4
+     ],
+     "hoehe": -0.6,
+     "drehungen": 3
+    },
+    {
+     "wer": "k2",
+     "was": "weggeschleudert",
+     "von": "S43+0.05",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      -0.6,
+      1
+     ],
+     "hoehe": -0.6,
+     "drehungen": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "ZAPPED",
+     "von": "S43-0.03",
+     "bis": 69.82,
+     "start": 3,
+     "ende": 99,
+     "zaehlzeit": 0.9,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "strahl",
+     "von": "S43-0.05",
+     "dauer": 0.4,
+     "pos": [
+      0,
+      16,
+      -11.8
+     ],
+     "zu": [
+      -1.5,
+      7,
+      -6.4
+     ],
+     "farbe": "#ffd34d",
+     "dicke": 0.34,
+     "tempo": 0.08,
+     "funken": 60
+    },
+    {
+     "typ": "strahl",
+     "von": "S43+0.35",
+     "dauer": 0.4,
+     "pos": [
+      0,
+      16,
+      -11.8
+     ],
+     "zu": [
+      1.4,
+      8,
+      -6.8
+     ],
+     "farbe": "#ffd34d",
+     "dicke": 0.34,
+     "tempo": 0.08,
+     "funken": 60
+    },
+    {
+     "typ": "strahl",
+     "von": "S44+0.05",
+     "dauer": 0.4,
+     "pos": [
+      0,
+      16,
+      -11.8
+     ],
+     "zu": [
+      0,
+      5,
+      -5
+     ],
+     "farbe": "#ffd34d",
+     "dicke": 0.34,
+     "tempo": 0.08,
+     "funken": 60
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       9.6
+      ],
+      "blick": [
+       0,
+       7.4,
+       -8
+      ],
+      "fov": 60,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meinedran",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "brutus": {
+     "pos": [
+      -1.7,
+      -1.25,
+      1.4
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    },
+    "k1": {
+     "pos": [
+      1.9,
+      -1.0,
+      1.0
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    },
+    "pip": {
+     "pos": [
+      0.5,
+      -0.95,
+      4.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "melden",
+     "von": "S45~tiny-0.1",
+     "dauer": 1.6,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "brutus",
+     "was": "umschauen",
+     "von": "S45~my-0.2",
+     "dauer": 0.7,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "sterne",
+     "von": "S45-0.05",
+     "dauer": 1.2,
+     "pos": [
+      -1.7,
+      1.0,
+      1.8
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY TURN.",
+     "von": "S45~my-0.1",
+     "bis": 72.17,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.5,
+       10.6
+      ],
+      "blick": [
+       0.1,
+       0.1,
+       2
+      ],
+      "pos_ende": [
+       0.5,
+       0.55,
+       8.4
+      ],
+      "blick_ende": [
+       0.4,
+       -0.4,
+       4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "panikarme",
+     "von": "S46-0.05",
+     "dauer": 0.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PIP, NO!",
+     "von": "S46-0.03",
+     "bis": 73.02,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       -0.6,
+       1.08,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprung1",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.4,
+      -0.95,
+      4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "springen",
+     "von": "S47-0.05",
+     "dauer": 1.2,
+     "hoehe": 0.45,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S47+0.7",
+     "dauer": 0.6,
+     "pos": [
+      0.4,
+      -0.6,
+      4.2
+     ],
+     "anzahl": 26,
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10 CM",
+     "von": "S48-0.05",
+     "bis": 74.72,
+     "bild_y": 0.12,
+     "breite": 0.45,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       0.3,
+       8.0
+      ],
+      "blick": [
+       0.4,
+       -0.2,
+       4
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprung2",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.9,
+      -0.3,
+      1.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      -0.7,
+      0,
+      3.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 140
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "schweben_zu",
+     "von": "S49-0.05",
+     "dauer": 0.7,
+     "ziel": [
+      0.5,
+      2.2,
+      2.2
+     ],
+     "hoehe": 2.2,
+     "taumeln": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       9.2
+      ],
+      "blick": [
+       0.1,
+       1.2,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klatsch",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.4,
+      0,
+      3.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "erstarren",
+     "von": "S50-0.05",
+     "dauer": 0.5,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S50-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0.1,
+      1.0,
+      4.2
+     ],
+     "anzahl": 90,
+     "staerke": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPLAT!",
+     "von": "S50-0.03",
+     "bis": 76.42,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       -0.6,
+       1.08,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trainer",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "morgen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 20
+    },
+    "pip": {
+     "pos": [
+      1.1,
+      -0.95,
+      4.2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "faust_heben",
+     "von": "S51~coach-0.3",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "pip",
+     "was": "nicken",
+     "von": "S51-0.05",
+     "dauer": 0.8,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "COACH LEO",
+     "von": "S51~coach-0.1",
+     "bis": 78.17,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       1.9,
+       10.6
+      ],
+      "blick": [
+       0.2,
+       0.6,
+       3.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwanz1",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "faust_heben",
+     "von": "S52-0.05",
+     "dauer": 0.7,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAIL! TAIL!",
+     "von": "S52-0.03",
+     "bis": 79.27,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       -0.6,
+       1.08,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwanz3",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.8,
+      -0.95,
+      4.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 3,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "springen",
+     "von": "S54-0.05",
+     "dauer": 0.75,
+     "hoehe": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MORE TAIL!",
+     "von": "S54-0.03",
+     "bis": 80.12,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "platsch",
+     "von": "S54-0.05",
+     "dauer": 0.7,
+     "pos": [
+      0.8,
+      -0.6,
+      4.1
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       0.4,
+       8.0
+      ],
+      "blick": [
+       0.8,
+       0.0,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "v50",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0
+   },
+   "licht": "abendrot_hell",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.4,
+      1.4,
+      1.5
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 2.6,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "schweben_zu",
+     "von": "S55-0.05",
+     "dauer": 0.65,
+     "ziel": [
+      0.4,
+      3.4,
+      0.8
+     ],
+     "hoehe": 3.4,
+     "taumeln": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ATTEMPT 50",
+     "von": "S55-0.03",
+     "bis": 80.97,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       8.4
+      ],
+      "blick": [
+       0.4,
+       2.8,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "v80",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.2,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.4,
+      3.0,
+      -2
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 1.6,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "schweben_zu",
+     "von": "S56-0.05",
+     "dauer": 0.7,
+     "ziel": [
+      0.2,
+      6.2,
+      -3
+     ],
+     "hoehe": 6.2,
+     "taumeln": 0.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ATTEMPT 80",
+     "von": "S56-0.03",
+     "bis": 81.82,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.2,
+       5.4
+      ],
+      "blick": [
+       0.3,
+       5.2,
+       -3
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 0.5,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S57-0.05",
+     "dauer": 1.6,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.4,
+       11
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "pos_ende": [
+       0.2,
+       3.4,
+       10
+      ],
+      "blick_ende": [
+       0.1,
+       -0.2,
+       1
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.9,
+      -1.62,
+      4.1
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 0.5,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S58-0.05",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "balken",
+     "text": "WATER",
+     "von": "S58-0.03",
+     "bis": 85.62,
+     "start": 9,
+     "ende": 2,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       6.4,
+       8.6
+      ],
+      "blick": [
+       0.9,
+       -1.2,
+       4
+      ],
+      "pos_ende": [
+       0.9,
+       3.2,
+       8.6
+      ],
+      "blick_ende": [
+       0.9,
+       -1.2,
+       4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "pfuetze",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "duerretag",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.9,
+      -1.62,
+      4.1
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "zappeln",
+     "von": "S59-0.05",
+     "dauer": 1.1,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 PUDDLE",
+     "von": "S59-0.03",
+     "bis": "S60-0.1",
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 FISH",
+     "von": "S60-0.03",
+     "bis": 87.32,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       1.6,
+       8.0
+      ],
+      "blick": [
+       0.9,
+       -1.25,
+       4.1
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S60-0.1",
+     "kamera": {
+      "pos": [
+       0.9,
+       0.2,
+       7.2
+      ],
+      "blick": [
+       0.9,
+       -1.2,
+       4.1
+      ],
+      "fov": 32,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "letzter",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.9,
+      -1.62,
+      4.1
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S61-0.05",
+     "dauer": 0.8,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 LAST JUMP",
+     "von": "S61-0.03",
+     "bis": 88.47,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       -0.3,
+       9.6
+      ],
+      "blick": [
+       0.2,
+       7.0,
+       -10
+      ],
+      "fov": 62,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "finale_frage",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.05,
+      -1.6,
+      3.7
+     ],
+     "ausdruck": "traurig",
+     "richtung": 38
+    },
+    "pip": {
+     "pos": [
+      1.0,
+      -1.62,
+      3.9
+     ],
+     "ausdruck": "guetig",
+     "richtung": -38
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 0.5,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "faust_an_brust",
+     "von": "S62~finally-0.1",
+     "dauer": 1.6,
+     "ausdruck": "den_traenen_nah"
+    },
+    {
+     "wer": "pip",
+     "was": "nicken",
+     "von": "S62~scared-0.2",
+     "dauer": 0.8,
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       0.8,
+       9.4
+      ],
+      "blick": [
+       0.5,
+       -0.7,
+       3.8
+      ],
+      "pos_ende": [
+       0.8,
+       0.1,
+       8.4
+      ],
+      "blick_ende": [
+       0.5,
+       -0.85,
+       3.8
+      ],
+      "fov": 38
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoere_ich",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.0,
+      -1.6,
+      3.8
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "reden",
+     "von": "S63-0.05",
+     "dauer": 2.8,
+     "ausdruck": "den_traenen_nah",
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CAN I STILL HEAR YOU?",
+     "von": "S63~can-0.1",
+     "bis": 94.97,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       -0.35,
+       7.2
+      ],
+      "blick": [
+       0,
+       -0.7,
+       3.8
+      ],
+      "fov": 32,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schweigt",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.9,
+      -1.62,
+      4.0
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "kopfschuetteln",
+     "von": "S64~said-0.2",
+     "dauer": 1.1,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S64~nothing-0.1",
+     "bis": 98.22,
+     "bild_y": 0.12,
+     "breite": 0.35,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       -0.4,
+       8.4
+      ],
+      "blick": [
+       0.9,
+       -1.2,
+       4
+      ],
+      "pos_ende": [
+       0.9,
+       -0.7,
+       6.7
+      ],
+      "blick_ende": [
+       0.9,
+       -1.2,
+       4
+      ],
+      "fov": 34
+     }
+    }
+   ]
+  },
+  {
+   "id": "wusste",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.05,
+      -1.6,
+      3.7
+     ],
+     "ausdruck": "traurig",
+     "richtung": 38
+    },
+    "pip": {
+     "pos": [
+      1.0,
+      -1.62,
+      3.9
+     ],
+     "ausdruck": "guetig",
+     "richtung": -38
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 0.5,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "erschrecken",
+     "von": "S65-0.05",
+     "dauer": 0.6,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       -0.1,
+       8.4
+      ],
+      "blick": [
+       0.5,
+       -0.85,
+       3.8
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprechen",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      0,
+      13,
+      -2
+     ],
+     "farbe": "#2fb0a6",
+     "offen": 0.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "dr",
+     "von": "S66-0.05",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DRAGONS DO NOT SPEAK FISH",
+     "von": "S66-0.03",
+     "bis": 100.52,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       11.4,
+       8
+      ],
+      "blick": [
+       0,
+       14,
+       -2
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spring_nicht",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.0,
+      -1.6,
+      3.8
+     ],
+     "ausdruck": "weinen",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "panikarme",
+     "von": "S67-0.05",
+     "dauer": 1.0,
+     "ausdruck": "heulen"
+    },
+    {
+     "wer": "ich",
+     "was": "knien",
+     "von": "S69-0.1",
+     "dauer": 0.6,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DON'T JUMP!",
+     "von": "S67-0.03",
+     "bis": "S69-0.1",
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEASE!",
+     "von": "S69-0.03",
+     "bis": 103.07,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       -0.3,
+       7.6
+      ],
+      "blick": [
+       0,
+       -0.75,
+       3.8
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S69-0.1",
+     "kamera": {
+      "pos": [
+       -0.3,
+       -0.5,
+       7.0
+      ],
+      "blick": [
+       0,
+       -1.0,
+       3.8
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.9,
+      -1.62,
+      4.0
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "nicken",
+     "von": "S70-0.05",
+     "dauer": 0.8,
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       -0.7,
+       7.0
+      ],
+      "blick": [
+       0.9,
+       -1.18,
+       4
+      ],
+      "fov": 32,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage2",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.05,
+      -1.6,
+      3.7
+     ],
+     "ausdruck": "traurig",
+     "richtung": 38
+    },
+    "pip": {
+     "pos": [
+      1.0,
+      -1.62,
+      3.9
+     ],
+     "ausdruck": "guetig",
+     "richtung": -38
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sb",
+     "typ": "sonnenblumen",
+     "pos": [
+      -2.0,
+      0,
+      2.7
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "reden",
+     "von": "S71-0.05",
+     "dauer": 1.4,
+     "ausdruck": "guetig",
+     "gesten": false
+    },
+    {
+     "wer": "ich",
+     "was": "traene_kullert",
+     "von": "S71-0.05",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOW ARE YOUR SUNFLOWERS?",
+     "von": "S71-0.03",
+     "bis": 105.97,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       -0.1,
+       8.4
+      ],
+      "blick": [
+       0.5,
+       -0.85,
+       3.8
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "und_sprang",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.6,
+      -1.3,
+      2.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 0.5,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "schweben_zu",
+     "von": "S72-0.05",
+     "dauer": 0.85,
+     "ziel": [
+      0.3,
+      3.2,
+      0
+     ],
+     "hoehe": 3.2,
+     "taumeln": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S72-0.05",
+     "dauer": 0.9
+    },
+    {
+     "typ": "platsch",
+     "von": "S72-0.05",
+     "dauer": 0.9,
+     "pos": [
+      0.6,
+      -1.2,
+      2.8
+     ],
+     "staerke": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       -0.2,
+       7.4
+      ],
+      "blick": [
+       0.4,
+       1.4,
+       1.4
+      ],
+      "fov": 54,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoeher1",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0.3,
+      4.0,
+      -4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "brutus": {
+     "pos": [
+      -1.9,
+      3.4,
+      -5
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 0.5,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "schweben_zu",
+     "von": "S73-0.05",
+     "dauer": 0.85,
+     "ziel": [
+      0.4,
+      8.0,
+      -4.5
+     ],
+     "hoehe": 8.0,
+     "taumeln": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S73-0.05",
+     "dauer": 0.9
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRUTUS: 5 M",
+     "von": "S73-0.03",
+     "bis": 108.27,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       4.6,
+       4.4
+      ],
+      "blick": [
+       -0.3,
+       5.4,
+       -4.5
+      ],
+      "pos_ende": [
+       0.3,
+       6.4,
+       4.0
+      ],
+      "blick_ende": [
+       -0.1,
+       7.6,
+       -4.5
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoeher2",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -0.4,
+      8.4,
+      -5
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "schweben_zu",
+     "von": "S74-0.05",
+     "dauer": 1.15,
+     "ziel": [
+      0.1,
+      12.4,
+      -5.4
+     ],
+     "hoehe": 12.4,
+     "taumeln": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S74-0.05",
+     "dauer": 1.2
+    },
+    {
+     "typ": "strahl",
+     "von": "S74+0.05",
+     "dauer": 0.4,
+     "pos": [
+      0,
+      16,
+      -11.8
+     ],
+     "zu": [
+      1.4,
+      9.6,
+      -5.5
+     ],
+     "farbe": "#ffd34d",
+     "dicke": 0.34,
+     "tempo": 0.08,
+     "funken": 60
+    },
+    {
+     "typ": "strahl",
+     "von": "S74~lightning-0.1",
+     "dauer": 0.5,
+     "pos": [
+      0,
+      16,
+      -11.8
+     ],
+     "zu": [
+      -1.3,
+      11,
+      -5.5
+     ],
+     "farbe": "#ffd34d",
+     "dicke": 0.34,
+     "tempo": 0.08,
+     "funken": 60
+    },
+    {
+     "typ": "anime_blitze",
+     "von": "S74-0.05",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      11,
+      -6.5
+     ],
+     "radius": 2.8,
+     "anzahl": 8,
+     "farbe": "#ffd34d",
+     "staerke": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.0,
+       1.6
+      ],
+      "blick": [
+       0,
+       11.2,
+       -9
+      ],
+      "pos_ende": [
+       0,
+       11.6,
+       0.6
+      ],
+      "blick_ende": [
+       0,
+       14,
+       -12
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage_b",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      11.6,
+      -6.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "redet": true,
+     "blick": -0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT DO YOU GIVE UP?",
+     "von": "S75-0.03",
+     "bis": 112.62,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       12.0,
+       0.2
+      ],
+      "blick": [
+       0,
+       14.2,
+       -12.4
+      ],
+      "pos_ende": [
+       0,
+       12.2,
+       -1.4
+      ],
+      "blick_ende": [
+       0,
+       14.6,
+       -12.4
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      11.4,
+      -4.8
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      0.2,
+      -1.6,
+      3.2
+     ],
+     "ausdruck": "weinen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S77-0.05",
+     "dauer": 0.9,
+     "ausdruck": "traurig"
+    },
+    {
+     "wer": "ich",
+     "was": "winken",
+     "von": "S77~me-0.3",
+     "dauer": 0.8,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       12.1,
+       -1.2
+      ],
+      "blick": [
+       0,
+       11.8,
+       -4.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S77~at-0.1",
+     "kamera": {
+      "pos": [
+       0,
+       12.6,
+       -5.0
+      ],
+      "blick": [
+       0.2,
+       -1.0,
+       3.2
+      ],
+      "fov": 34,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ihn",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      11.4,
+      -4.8
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -0.9,
+     "stimmung": "staunen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "nicken",
+     "von": "S78-0.05",
+     "dauer": 0.6,
+     "ausdruck": "traurig_traene"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIM.",
+     "von": "S78-0.03",
+     "bis": "S79+0.2",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       11.9,
+       -1.9
+      ],
+      "blick": [
+       0,
+       11.8,
+       -4.8
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tor_still",
+   "von": "S79+0.25",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -0.8,
+     "stimmung": "staunen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S79+0.3",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      15,
+      -10.5
+     ],
+     "anzahl": 60,
+     "radius": 2.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       14.4,
+       -1.0
+      ],
+      "blick": [
+       0,
+       15.2,
+       -12.4
+      ],
+      "pos_ende": [
+       0,
+       15.2,
+       -3.4
+      ],
+      "blick_ende": [
+       0,
+       15.9,
+       -12.4
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "oeffnet",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      11.0,
+      -6.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "blick": -0.8,
+     "stimmung": "sanft"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "schweben_zu",
+     "von": "S80~opened-0.1",
+     "dauer": 0.9,
+     "ziel": [
+      0,
+      11.6,
+      -11.0
+     ],
+     "hoehe": 11.6,
+     "taumeln": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S80-0.05",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S80~opened-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      12.4,
+      -10.5
+     ],
+     "anzahl": 160,
+     "radius": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       12.0,
+       0.0
+      ],
+      "blick": [
+       0,
+       13.6,
+       -12.4
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drache",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.0,
+    "gruen": 0
+   },
+   "licht": "goldhimmel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      0,
+      13,
+      -7
+     ],
+     "groesse": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "dr",
+     "von": "S81-0.05",
+     "dauer": 2.0,
+     "nach": [
+      0,
+      14.5,
+      -2.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S81-0.05",
+     "dauer": 2.0,
+     "pos": [
+      0,
+      16,
+      -1
+     ],
+     "anzahl": 160,
+     "radius": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       20
+      ],
+      "blick": [
+       0,
+       16,
+       -4
+      ],
+      "pos_ende": [
+       0,
+       8.0,
+       17
+      ],
+      "blick_ende": [
+       0,
+       17.5,
+       -4
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  },
+  {
+   "id": "nase",
+   "von": "S82-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.05,
+    "gruen": 0
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S82-0.05",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "ich",
+     "was": "erschrecken",
+     "von": "S82~nose-0.15",
+     "dauer": 0.6,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S82~nose-0.15",
+     "dauer": 0.58,
+     "pos": [
+      -0.6,
+      1.25,
+      3.85
+     ],
+     "anzahl": 18,
+     "staerke": 0.45
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLIP.",
+     "von": "S82~nose-0.1",
+     "bis": 122.52,
+     "bild_y": 0.12,
+     "breite": 0.42,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.55,
+       1.35,
+       6.4
+      ],
+      "blick": [
+       -0.6,
+       1.1,
+       3.4
+      ],
+      "fov": 32,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regen",
+   "von": "S83-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.2,
+    "gruen": 0
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      1.5,
+      15,
+      -7
+     ]
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 2,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "arme_ausbreiten",
+     "von": "S83-0.05",
+     "dauer": 0.6,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S83-0.1",
+     "dauer": 0.53,
+     "anzahl": 1100,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RAIN!",
+     "von": "S83-0.03",
+     "bis": 123.07,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       0.9,
+       9.4
+      ],
+      "blick": [
+       -0.1,
+       3.0,
+       0
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tanz",
+   "von": "S84-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4,
+    "bruecke": true
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "n1": {
+     "pos": [
+      -1.0,
+      0.85,
+      -4.3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "n2": {
+     "pos": [
+      0.0,
+      0.85,
+      -4.3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "long": {
+     "pos": [
+      1.0,
+      0.85,
+      -4.3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    },
+    "brutus": {
+     "pos": [
+      0.3,
+      -1.0,
+      1.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    },
+    {
+     "id": "rs",
+     "typ": "regenschirm",
+     "an": "long.hand_rechts",
+     "farbe": "#1f9a94",
+     "farbe2": "#e8f6f2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "tanzen",
+     "von": "S84-0.05",
+     "dauer": 1.3,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "n2",
+     "was": "jubeln",
+     "von": "S84-0.05",
+     "dauer": 1.3,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "brutus",
+     "was": "tanzen",
+     "von": "S84-0.05",
+     "dauer": 1.3,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S84-0.1",
+     "dauer": 1.43,
+     "anzahl": 900,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PARTY!",
+     "von": "S84~danced-0.1",
+     "bis": 124.52,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       -2.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pip_ruf",
+   "von": "S85-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "winken",
+     "von": "S85-0.05",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S85-0.1",
+     "dauer": 1.1,
+     "anzahl": 900,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PIP!",
+     "von": "S85-0.03",
+     "bis": 125.92,
+     "bild_y": 0.12,
+     "breite": 0.45,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       -0.6,
+       1.08,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoerst",
+   "von": "S87-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.5,
+      0,
+      3.4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      0,
+      10.5,
+      -6
+     ],
+     "groesse": 1.2
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "haende_hoch",
+     "von": "S87-0.05",
+     "dauer": 1.2,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S87-0.1",
+     "dauer": 1.4,
+     "anzahl": 900,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CAN YOU HEAR ME?",
+     "von": "S87-0.03",
+     "bis": 127.37,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       9.6
+      ],
+      "blick": [
+       0,
+       6.4,
+       -4
+      ],
+      "fov": 60,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maul",
+   "von": "S88-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "drachenregen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      0,
+      13,
+      -2
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "dr",
+     "von": "S88~opened-0.2",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "regen",
+     "von": "S88-0.1",
+     "dauer": 1.3,
+     "anzahl": 500,
+     "staerke": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       12.0,
+       8.2
+      ],
+      "blick": [
+       0,
+       13.8,
+       -2
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "donner",
+   "von": "S89-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "sturm_hell",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "angstsprung",
+     "von": "S89~thunder-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S89-0.1",
+     "dauer": 2.0,
+     "anzahl": 900,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROOOAR",
+     "von": "S89~thunder-0.1",
+     "bis": 130.87,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S89~thunder-0.1",
+     "dauer": 0.25,
+     "pos": [
+      0,
+      8,
+      -6
+     ],
+     "staerke": 0.35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.1,
+       8.0
+      ],
+      "blick": [
+       -0.5,
+       1.05,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weinen",
+   "von": "S90-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "weinen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "weinen",
+     "von": "S90-0.05",
+     "dauer": 1.3,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S90-0.1",
+     "dauer": 1.4,
+     "anzahl": 900,
+     "staerke": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.0,
+       7.6
+      ],
+      "blick": [
+       -0.6,
+       0.9,
+       3.4
+      ],
+      "fov": 36,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S91-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4,
+    "bruecke": true
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "n1": {
+     "pos": [
+      -0.8,
+      0.85,
+      -4.3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "n2": {
+     "pos": [
+      0.6,
+      0.85,
+      -4.3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "jubeln",
+     "von": "S91-0.05",
+     "dauer": 1.7,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "n2",
+     "was": "tanzen",
+     "von": "S91-0.05",
+     "dauer": 1.7,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "ich",
+     "was": "traene_kullert",
+     "von": "S91-0.05",
+     "dauer": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S91-0.1",
+     "dauer": 2.0,
+     "anzahl": 900,
+     "staerke": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       2.0,
+       10.4
+      ],
+      "blick": [
+       -0.1,
+       1.2,
+       0
+      ],
+      "pos_ende": [
+       0.2,
+       1.7,
+       9.2
+      ],
+      "blick_ende": [
+       -0.3,
+       1.1,
+       1
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "ausser",
+   "von": "S92-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "long": {
+     "pos": [
+      -0.7,
+      0,
+      3.3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    },
+    {
+     "id": "rs",
+     "typ": "regenschirm",
+     "an": "long.hand_rechts",
+     "farbe": "#1f9a94",
+     "farbe2": "#e8f6f2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "long",
+     "was": "nicken",
+     "von": "S92-0.05",
+     "dauer": 0.8,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S92-0.1",
+     "dauer": 1.1,
+     "anzahl": 900,
+     "staerke": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.6,
+       8.4
+      ],
+      "blick": [
+       -0.8,
+       1.4,
+       3.3
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hut",
+   "von": "S93-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "longh": {
+     "pos": [
+      -0.6,
+      0,
+      3.3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    },
+    {
+     "id": "gd",
+     "typ": "getraenk",
+     "pos": [
+      4,
+      0,
+      -3
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "longh",
+     "was": "verbeugen",
+     "von": "S93-0.05",
+     "dauer": 1.3,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S93-0.1",
+     "dauer": 1.6,
+     "anzahl": 500,
+     "staerke": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       -0.6,
+       1.3,
+       3.3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoerner",
+   "von": "S94-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "longh": {
+     "pos": [
+      -0.6,
+      0,
+      3.3
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "longh",
+     "was": "nicken",
+     "von": "S94~horns-0.2",
+     "dauer": 0.8,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S94-0.1",
+     "dauer": 2.0,
+     "anzahl": 500,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HORNS?!",
+     "von": "S94~horns-0.1",
+     "bis": 139.32,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S94~horns-0.2",
+     "dauer": 0.63,
+     "pos": [
+      -0.6,
+      2.3,
+      3.4
+     ],
+     "anzahl": 40,
+     "radius": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.6,
+       7.2
+      ],
+      "blick": [
+       -0.6,
+       1.4,
+       3.3
+      ],
+      "pos_ende": [
+       -0.55,
+       1.9,
+       5.7
+      ],
+      "blick_ende": [
+       -0.6,
+       1.85,
+       3.3
+      ],
+      "fov": 36
+     }
+    }
+   ]
+  },
+  {
+   "id": "r200a",
+   "von": "S95-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 1
+   },
+   "licht": "duerretag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      0,
+      13,
+      -4
+     ],
+     "farbe": "#2fb0a6",
+     "stimmung": "traurig"
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "dr",
+     "von": "S95~rain-0.3",
+     "dauer": 1.03,
+     "nach": [
+      0,
+      10.6,
+      -9
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "200 DAYS AGO",
+     "von": "S95-0.03",
+     "bis": 141.67,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "regen",
+     "von": "S95-0.1",
+     "dauer": 1.2,
+     "anzahl": 500,
+     "staerke": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4,
+       19
+      ],
+      "blick": [
+       0,
+       14,
+       -6
+      ],
+      "fov": 60,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r200b",
+   "von": "S96-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.7,
+    "gruen": 0.9
+   },
+   "licht": "morgen",
+   "figuren": {
+    "longh": {
+     "pos": [
+      -0.6,
+      0,
+      3.3
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    },
+    {
+     "id": "rs",
+     "typ": "regenschirm",
+     "an": "longh.hand_rechts",
+     "farbe": "#1f9a94",
+     "farbe2": "#e8f6f2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "longh",
+     "was": "winken",
+     "von": "S96~she-0.2",
+     "dauer": 1.3,
+     "hand": "links",
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALSO 200 DAYS AGO",
+     "von": "S96-0.03",
+     "bis": 144.02,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.6,
+       9.0
+      ],
+      "blick": [
+       -0.8,
+       1.4,
+       3.3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "du",
+   "von": "S97-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      0.15,
+      0,
+      3.5
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": -35
+    },
+    "longh": {
+     "pos": [
+      -1.3,
+      0,
+      3.3
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "zeigen",
+     "von": "S97-0.05",
+     "dauer": 1.1,
+     "ziel": "longh",
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "longh",
+     "was": "schulterzucken",
+     "von": "S97~dragon-0.1",
+     "dauer": 0.8,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S97-0.1",
+     "dauer": 1.4,
+     "anzahl": 500,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOU WERE THE DRAGON!",
+     "von": "S97-0.03",
+     "bis": 145.47,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.55,
+       1.7,
+       9.6
+      ],
+      "blick": [
+       -0.6,
+       1.25,
+       3.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beide",
+   "von": "S98-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "tornacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -1.5,
+      11.2,
+      -7.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 30
+    },
+    "longh": {
+     "pos": [
+      1.7,
+      10.1,
+      -9
+     ],
+     "ausdruck": "guetig",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "drachentor",
+     "pos": [
+      0,
+      10,
+      -12.4
+     ],
+     "art": "tor",
+     "offen": 1,
+     "stimmung": "sanft"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "longh",
+     "was": "gehen_zu",
+     "von": "S98-0.05",
+     "dauer": 1.2,
+     "ziel": [
+      1.5,
+      10.1,
+      -7.2
+     ]
+    },
+    {
+     "wer": "pip",
+     "was": "schweben_zu",
+     "von": "S98-0.05",
+     "dauer": 1.5,
+     "ziel": [
+      -1.0,
+      11.4,
+      -10.6
+     ],
+     "hoehe": 11.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IN = DRAGON",
+     "von": "S98-0.03",
+     "bis": "S98~both-0.1",
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUT = MISS LONG",
+     "von": "S98~both-0.05",
+     "bis": 147.82,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       12.2,
+       1.4
+      ],
+      "blick": [
+       0,
+       13.4,
+       -12.4
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warum",
+   "von": "S99-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.45,
+    "gruen": 0.4
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "offene_haende",
+     "von": "S99-0.05",
+     "dauer": 2.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S99-0.1",
+     "dauer": 2.4,
+     "anzahl": 500,
+     "staerke": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       -0.6,
+       1.08,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tausend",
+   "von": "S100-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.75,
+    "gruen": 1
+   },
+   "licht": "sternennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      0,
+      13,
+      -4
+     ],
+     "farbe": "#2fb0a6",
+     "stimmung": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS ALONE",
+     "von": "S100~thousand-0.3",
+     "bis": "S100~nobody-0.1",
+     "start": 1,
+     "ende": 1000,
+     "zaehlzeit": 0.8,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOBODY TALKED",
+     "von": "S100~nobody-0.05",
+     "bis": 153.72,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6,
+       19
+      ],
+      "blick": [
+       0,
+       14.5,
+       -5
+      ],
+      "pos_ende": [
+       0,
+       10,
+       10
+      ],
+      "blick_ende": [
+       0,
+       14,
+       -4
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoer",
+   "von": "S101-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.6,
+    "gruen": 0.7
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "longh": {
+     "pos": [
+      -1.3,
+      0,
+      3.3
+     ],
+     "ausdruck": "guetig",
+     "richtung": 15
+    },
+    "ich": {
+     "pos": [
+      0.1,
+      0,
+      3.5
+     ],
+     "ausdruck": "traurig",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4.6,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "longh",
+     "was": "fluestern",
+     "von": "S101-0.05",
+     "dauer": 1.1,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S101-0.1",
+     "dauer": 1.4,
+     "anzahl": 600,
+     "staerke": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.6,
+       9.6
+      ],
+      "blick": [
+       -0.6,
+       1.2,
+       3.4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprache",
+   "von": "S102-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.6,
+    "gruen": 0.7
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      1.4,
+      14.5,
+      -9
+     ]
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 4.6,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "hand_oeffnen",
+     "von": "S102-0.05",
+     "dauer": 2.4,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S102-0.1",
+     "dauer": 2.9,
+     "anzahl": 800,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RAIN = FISH TALK",
+     "von": "S102~fish-0.2",
+     "bis": 158.12,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.3,
+       7.6
+      ],
+      "blick": [
+       -0.5,
+       1.2,
+       3.4
+      ],
+      "pos_ende": [
+       -0.2,
+       0.9,
+       10
+      ],
+      "blick_ende": [
+       0,
+       4.4,
+       -2
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "tapp",
+   "von": "S103-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.6,
+    "gruen": 0.7
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "umschauen",
+     "von": "S103-0.05",
+     "dauer": 1.3,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S103-0.1",
+     "dauer": 1.6,
+     "anzahl": 350,
+     "staerke": 1.4
+    },
+    {
+     "typ": "platsch",
+     "von": "S103-0.05",
+     "dauer": 0.4,
+     "pos": [
+      -0.6,
+      1.55,
+      3.6
+     ],
+     "anzahl": 14,
+     "staerke": 0.4
+    },
+    {
+     "typ": "platsch",
+     "von": "S104-0.05",
+     "dauer": 0.4,
+     "pos": [
+      -0.5,
+      1.55,
+      3.6
+     ],
+     "anzahl": 14,
+     "staerke": 0.4
+    },
+    {
+     "typ": "platsch",
+     "von": "S104+0.25",
+     "dauer": 0.4,
+     "pos": [
+      -0.7,
+      1.55,
+      3.6
+     ],
+     "anzahl": 14,
+     "staerke": 0.4
+    },
+    {
+     "typ": "platsch",
+     "von": "S105-0.05",
+     "dauer": 0.4,
+     "pos": [
+      -0.6,
+      1.55,
+      3.6
+     ],
+     "anzahl": 14,
+     "staerke": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAP",
+     "von": "S103-0.03",
+     "bis": "S104-0.08",
+     "bild_y": 0.12,
+     "breite": 0.35,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAP TAP",
+     "von": "S104-0.03",
+     "bis": "S105-0.08",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAP",
+     "von": "S105-0.03",
+     "bis": 160.07,
+     "bild_y": 0.12,
+     "breite": 0.35,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.55,
+       1.45,
+       6.6
+      ],
+      "blick": [
+       -0.6,
+       1.12,
+       3.4
+      ],
+      "fov": 33,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hileo",
+   "von": "S106-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.6,
+    "gruen": 0.8
+   },
+   "licht": "drachenregen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      0,
+      13,
+      -3
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S106-0.1",
+     "dauer": 0.83,
+     "anzahl": 500,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI, LEO!",
+     "von": "S106-0.03",
+     "bis": 160.92,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       12.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       14.2,
+       -3
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blumen",
+   "von": "S107-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.7,
+    "gruen": 1
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -1.5,
+      0,
+      2.9
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sb",
+     "typ": "sonnenblumen",
+     "pos": [
+      -0.35,
+      0,
+      3.4
+     ],
+     "offen": 0,
+     "anzahl": 4,
+     "breite": 1.5
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "jubeln",
+     "von": "S107~sunflowers-0.1",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S107-0.1",
+     "dauer": 1.43,
+     "anzahl": 500,
+     "staerke": 1.4
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sb",
+     "von": "S107-0.05",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOW ARE YOUR SUNFLOWERS?",
+     "von": "S107-0.03",
+     "bis": 162.37,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       -0.75,
+       0.95,
+       3.1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S108-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 1,
+    "gruen": 1,
+    "bruecke": true
+   },
+   "licht": "drachenregen",
+   "figuren": {
+    "n1": {
+     "pos": [
+      -0.8,
+      0.85,
+      -4.3
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "n2": {
+     "pos": [
+      0.6,
+      0.85,
+      -4.3
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 7,
+     "hoehe": 10.8
+    },
+    {
+     "id": "sb",
+     "typ": "sonnenblumen",
+     "pos": [
+      -1.9,
+      0,
+      2.8
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "facepalm",
+     "von": "S108~nine-0.2",
+     "dauer": 1.4,
+     "ausdruck": "genervt"
+    },
+    {
+     "wer": "n2",
+     "was": "kopfschuetteln",
+     "von": "S108~nine-0.2",
+     "dauer": 1.4,
+     "ausdruck": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "regen",
+     "von": "S108-0.1",
+     "dauer": 2.2,
+     "anzahl": 1100,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "DAYS OF RAIN",
+     "von": "S108~nine-0.3",
+     "bis": 164.72,
+     "start": 1,
+     "ende": 9,
+     "zaehlzeit": 0.6,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       -4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S109-0.1",
+   "ort": {
+    "name": "drachenfluss",
+    "wasser": 0.9,
+    "gruen": 1
+   },
+   "licht": "goldene_stunde_hell",
+   "figuren": {
+    "ich": {
+     "pos": [
+      -1.05,
+      0,
+      3.5
+     ],
+     "ausdruck": "lachen",
+     "richtung": 165
+    },
+    "longh": {
+     "pos": [
+      0.05,
+      0,
+      3.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 195
+    }
+   },
+   "requisiten": [
+    {
+     "id": "dr",
+     "typ": "himmelsdrache",
+     "pos": [
+      0,
+      10.5,
+      -7
+     ],
+     "groesse": 1.35
+    },
+    {
+     "id": "wf",
+     "typ": "wasserfall",
+     "pos": [
+      0,
+      -0.7,
+      -10.6
+     ],
+     "breite": 5.4,
+     "hoehe": 10.8
+    },
+    {
+     "id": "sb",
+     "typ": "sonnenblumen",
+     "pos": [
+      -3.1,
+      0,
+      2.8
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ich",
+     "was": "winken",
+     "von": "S109-0.05",
+     "dauer": 2.4,
+     "ausdruck": "lachen"
+    },
+    {
+     "wer": "longh",
+     "was": "winken",
+     "von": "S109+0.3",
+     "dauer": 2.2,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "dr",
+     "von": "S109+0.1",
+     "dauer": 0.5,
+     "weit": 0.8,
+     "federn": false
+    },
+    {
+     "typ": "regenbogen",
+     "von": "S109-0.05",
+     "dauer": 4.3,
+     "pos": [
+      0,
+      2,
+      -10
+     ],
+     "radius": 13
+    },
+    {
+     "typ": "regen",
+     "von": "S109-0.1",
+     "dauer": 4.4,
+     "anzahl": 260,
+     "staerke": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLAH BLAH BLAH...",
+     "von": "S109~never-0.1",
+     "bis": "S109.ende+1.6",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.6,
+       9.6
+      ],
+      "blick": [
+       -0.5,
+       1.5,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S109.ende+0.1",
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.2,
+       12.4
+      ],
+      "blick": [
+       0,
+       6.6,
+       -4
+      ],
+      "pos_ende": [
+       -0.3,
+       1.6,
+       10.2
+      ],
+      "blick_ende": [
+       0,
+       6.8,
+       -4
+      ],
+      "fov": 60
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
