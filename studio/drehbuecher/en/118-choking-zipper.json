@@ -492,7 +492,7 @@
    "aktionen": [
     {
      "wer": "du",
-     "was": "faust_heben",
+     "was": "haende_hoch",
      "von": "S06-0.05",
      "dauer": 0.7,
      "ausdruck": "rasend"
@@ -1168,13 +1168,13 @@
      "id": "h",
      "typ": "lebens_hand",
      "pos": [
-      1.35,
-      0.55,
+      1.5,
+      0.45,
       0.95
      ],
      "haltung": "greifen",
      "arm": 4,
-     "roll": 70
+     "roll": -80
     }
    ],
    "effekte": [
@@ -1184,8 +1184,8 @@
      "von": "S14-0.05",
      "dauer": 0.5,
      "nach": [
-      1.15,
-      0.5,
+      1.2,
+      0.4,
       0.95
      ],
      "ausrichten": false
@@ -1425,14 +1425,9 @@
    "aktionen": [
     {
      "wer": "zip",
-     "was": "zeigen",
+     "was": "panikarme",
      "von": "S17-0.05",
      "dauer": 0.6,
-     "ziel": [
-      1,
-      0.5,
-      0.8
-     ],
      "ausdruck": "schreien"
     }
    ],
@@ -1443,11 +1438,21 @@
      "von": "S17-0.05",
      "dauer": 0.6,
      "nach": [
-      0.9,
-      0.7,
+      0.4,
+      0.75,
       0.8
      ],
      "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE CLOTH!",
+     "von": "S17-0.03",
+     "bis": 22.57,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#7ce38b"
     }
    ],
    "einstellungen": [
@@ -3005,12 +3010,12 @@
      "kamera": {
       "pos": [
        0.2,
-       2.0,
+       2.3,
        6.6
       ],
       "blick": [
        0,
-       2.2,
+       2.65,
        0
       ],
       "fov": 46,
@@ -3031,18 +3036,18 @@
    "figuren": {
     "du": {
      "pos": [
-      -0.5,
+      -0.62,
       0,
-      0.2
+      0.4
      ],
      "ausdruck": "peinlich",
      "richtung": 10
     },
-    "jacke": {
+    "jk": {
      "pos": [
       0.55,
       0,
-      0.3
+      0.2
      ],
      "ausdruck": "heulen",
      "richtung": -10
@@ -3050,7 +3055,7 @@
    },
    "aktionen": [
     {
-     "wer": "jacke",
+     "wer": "jk",
      "was": "weinen",
      "von": "S39~threw-0.3",
      "dauer": 1.4,
@@ -3232,7 +3237,7 @@
       1.95,
       0.4
      ],
-     "roll": -90,
+     "roll": 180,
      "laenge": 0.7,
      "dicke": 0.16,
      "farbe": "#ffd34d"

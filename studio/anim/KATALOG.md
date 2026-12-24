@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 68 · Requisit: 298 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 135 · Motiv: 25 · Körper: 69 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 73 · Übergang: 5
+Stand: Ort: 68 · Requisit: 300 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 135 · Motiv: 25 · Körper: 74 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 73 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3999,6 +3999,15 @@ Sofortbild als Beweisfoto: nachts um 3 im Kühlschranklicht mit riesigem Käse e
 | `haare` | Farbe | `#5a3920` | Haare |
 | `hemd` | Farbe | `#2f6fdb` | Hemd |
 
+### `lebens_futter`
+
+Roter Futterstoff-Zipfel, 1.6 m lang, hängt nach rechts (+X) aus dem Mund des Schiebers (Ursprung = Mund). oeffnen zieht ihn straff. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `stuck_lining`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e0363f` | Stoff |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 schlaff, 1 straff |
+
 ### `lebens_gas`
 
 Grün-gelbes Reife-Gas als kleine freche Geister-Wölkchen mit Gesicht; steigen auf und schweben nach „zug“. „oeffnen“ 0..1 = wie viele. · Größe ≈ 1.4 m · Halten: mit beiden Händen · Aliase: `ghost_gas`
@@ -4279,6 +4288,21 @@ Rundes Holzregal mit Büchern, Vase und Pflanze (Ursprung = Boden Mitte, Oberkan
 | `hoehe` | Zahl (≥ 0.3, ≤ 4) | `1.35` | Oberkante (m) |
 | `breite` | Zahl (≥ 0.4, ≤ 4) | `1.7` | Breite (m) |
 | `farbe` | Farbe | `#b9763f` | Holz |
+
+### `lebens_reissbahn`
+
+Riesiger Reißverschluss einer Daunenjacke (3.8 m breit, 5.4 m hoch, Vorderseite +Z): unter „stand“ sind die Zähne zu, darüber klafft die Jacke auf. oeffnen schiebt den Stand von „stand“ nach „ziel“. platzt = die Zähne gehen unter dem Schieber wieder auf. graphit = Zähne grau eingerieben. Der Schieber selbst ist die Figur ding_zipper. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_zipper`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stand` | Zahl (≥ 0, ≤ 4.4) | `1.2` | Höhe des Schiebers (m) |
+| `ziel` | Zahl (≥ 0, ≤ 4.4) | `3.4` | Höhe bei oeffnen 1 |
+| `platzt` | true/false | `false` | geht hinten wieder auf |
+| `graphit` | true/false | `false` | Zähne mit Bleistift eingerieben |
+| `farbe` | Farbe | `#2f8fe0` | Jacke |
+| `futter` | Farbe | `#e0363f` | Futter dahinter |
+| `zahnfarbe` | Farbe | `#f6d06a` | Zähne |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `lebens_schaber`
 
@@ -8668,6 +8692,25 @@ Sprechende Banane (steht als Sichel, 1.25 m), Gesicht vorne in der Mitte. „hut
 | `schwarz` | Zahl (≥ 0, ≤ 1) | `0` | dunkle Schale |
 | `kragen` | true/false | `false` | hochgestellter Mantelkragen |
 
+### Körper `ding_bleistift`
+
+Doktor Bleistift: gelber Bleistift mit Spitze oben, Stirnspiegel und Radiergummi-Schuhen. „arzt“ = Stirnband mit Spiegel. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#ffc52e` | Lack |
+| `arzt` | true/false | `true` | Stirnspiegel |
+
 ### Körper `ding_brot`
 
 Toastbrot-Scheibe mit Gesicht; „alt“ = grauer Opa mit weißem Bart, buschigen Brauen, Brille und Krückstock (Brot aus dem Kühlschrank). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -8874,6 +8917,25 @@ Sprechende Heizung (1.1 m): weiße Rippen, Drehregler, glüht vor Hitze (heiss) 
 | `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
 | `farbe` | Farbe | `#ffffff` | Lack |
 | `heiss` | true/false | `true` | Hitze-Wellen |
+
+### Körper `ding_jacke`
+
+Dicke Daunenjacke mit Gesicht, Kragen und Reißverschluss-Streifen. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#2f8fe0` | Jacke |
+| `futter` | Farbe | `#e0363f` | Futter im Kragen |
 
 ### Körper `ding_kabel`
 
@@ -9104,6 +9166,24 @@ Sprechender Turnschuh im 3D-Trickfilm-Look (Zehen zeigen zur Kamera, Gesicht auf
 | `hose` | Farbe | `#2b4a8c` | Hosenbein |
 | `socke` | Farbe | `#ffffff` | Socke |
 
+### Körper `ding_seife`
+
+Trockenes Seifenstück mit Schaumkrone und Seifenblasen. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#ff9ec4` | Seife |
+
 ### Körper `ding_shirt`
 
 Sprechendes Sportshirt (0.95 m): kurze Ärmel, Kragen, Seitenstreifen; „mantel“ = gelber Regenmantel darüber. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -9322,6 +9402,45 @@ Zahnpasta-Tube als kleiner Ritter (1.3 m): Helm aus Metall mit Federbusch aus Pa
 | `streifen` | Farbe | `#ff4d5e` | Streifen |
 | `helm` | true/false | `true` | Ritterhelm |
 | `text` | Text | `PASTE` | Schild |
+
+### Körper `ding_zange`
+
+Zange mit Gesicht: rote Griffe als Hosenbeine, zwei Metallkiefer als Schnabel oben. „schnapp“ = Kiefer klappern (0–1). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#e23b3b` | Griffe |
+| `schnapp` | Zahl (≥ 0, ≤ 1) | `0.4` | Klappern |
+
+### Körper `ding_zipper`
+
+Zip, der Reißverschluss-Schieber: rundes goldenes Metallgesicht mit Bügel und baumelndem Zieher auf dem Kopf. „stoff“ = so viel Jackenfutter steckt im Mund (0–1). Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#eba528` | Metall |
+| `stoff` | Zahl (≥ 0, ≤ 1) | `0` | Stoff im Mund |
+| `sfarbe` | Farbe | `#e0363f` | Farbe des Futters |
 
 ### Körper `ding_zucker`
 

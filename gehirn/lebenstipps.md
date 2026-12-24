@@ -113,3 +113,11 @@ Eigene Dateien, alle mit `lebens_` am Anfang: sprechende Dinge (`ding_handy`, `d
 - Vier Regeln: als Ring mit leerer Mitte ([Food Republic](https://www.foodrepublic.com/1645586/best-way-microwave-leftovers/)), abdecken und einen Spalt für den Dampf lassen, zur Halbzeit umrühren ([USDA](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cooking-microwave-ovens)), 2 Minuten stehen lassen ([University of Minnesota](https://extension.umn.edu/preserving-and-preparing/storing-and-reheating-leftovers)). Durch und durch dampfend heiß: 165 °F / 74 °C.
 - Bewusst weggelassen: „Wellen dringen nur 1 Zoll ein“ (nicht belegt) und „Teller an den Rand stellen“ (je nach Gerät verschieden).
 - Neue Bausteine: `ding_nudeln` (Berg oder Ring), `ding_eiskern` (Frank), `lebens_nudelberg`, `lebens_haube`, `lebens_kochloeffel`, `lebens_lasagne`, Ort `lebens_mikrowelle_innen`.
+
+## 118 „STOP Pulling! Your Zipper Is Choking“ (24.12.2026)
+- Nicht reißen, das kann die Zähne beschädigen; erst eingeklemmten Stoff sanft herausziehen. Quellen: [Bob Vila](https://www.bobvila.com/articles/how-to-fix-a-stuck-zipper), [Nike](https://www.nike.com/a/how-to-fix-a-broken-zipper)
+- Klemmt er danach noch: Bleistift (Graphit) auf beide Zahnreihen reiben, ersatzweise trockene Seife. Quelle: [Bob Vila](https://www.bobvila.com/articles/how-to-fix-a-stuck-zipper)
+- Geht er hinter dem Schieber wieder auf, ist oft der Schieber ausgeleiert: mit der Zange auf beiden Seiten ein winziges bisschen zusammendrücken, nie zu fest. Quellen: [iFixit](https://www.ifixit.com/Guide/Repairing+Zipper+Slider/35496), [MasterClass](https://www.masterclass.com/articles/how-to-fix-a-broken-zipper)
+- Nicht im Film, weil nicht belegt: „mit geschlossenem Reißverschluss waschen“.
+- Hinweis: Fakten stammen aus den Zusammenfassungen der Websuche.
+- Figuren: ding_zipper (Zip), ding_bleistift (Doktor), ding_seife, ding_zange, ding_jacke; Bühne: lebens_reissbahn, lebens_futter.
