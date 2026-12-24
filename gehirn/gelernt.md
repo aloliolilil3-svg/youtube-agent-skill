@@ -85,3 +85,4 @@ Erfahrungen, Fallen und ihre Lösungen. Neueste unten.
 - 2026-12-24: Dauer-Gag ab Film 121: Pip, der verirrte Postbote (eigene Figur: oranger Anzug, violette Brieftasche, Kompasshut, helle Locken, Karte verkehrt herum), läuft in jeder neuen Block-Geschichte 1–2 Mal kurz falsch durchs Bild. Bausteine: Figur PIP (fig121), Requisit stadtkarte, Accessoires posttasche + kompasshut.
 - 2026-12-24: Bekannte Figuren aus Animes, Filmen und Spielen (auch als Blockfigur oder leicht verändert) bauen wir nicht nach: Umbauen schützt nicht vor Copyright. Stattdessen eigene Figur mit gleichem Witz.
 - 2026-12-24: Meme-Battles: eigene Quatsch-Kämpfer mit eigenem Namens-Sound bei jeder Namensnennung; keine Original-Tonspuren.
+- 2026-12-24: Sieben Referenz-Videos ausgewertet: Regel mit Zahl in Satz 1, Held bekommt das Schlechteste, eine sichtbare Zahl durch den Film, Schwäche ist der Schlüssel, stärkster Zug kostet etwas, nach dem Sieg noch eine Wendung (Regeln in studio/FORMAT.md)

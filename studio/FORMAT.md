@@ -473,3 +473,19 @@ Ab jetzt trägt jede Hauptfigur in neuen Block-Geschichten etwas aus dem Helden-
 - **Geheimnisvoll:** `kampfkapuze`. **Haare:** `heldenmaehne`, `windfrisur`, `kampfzopf`.
 - **Verwandlung sichtbar machen:** Der Held beginnt schlicht und bekommt sein Outfit Stück für Stück mit jedem Sieg.
 - Familie, Nachbarn und Lebenstipps bleiben normal angezogen – dann fallen die Helden mehr auf.
+
+## Sieben Referenz-Videos: Erzählregeln (24.12.2026, vom Besitzer geschickt)
+
+Gelernt wird nur der Bauplan. Figuren, Welten, Namen, Sätze, Klänge und Musik sind immer eigene.
+
+1. **Satz 1 = Regel der Welt mit einer Zahl oder einer Pflicht** („Mit 15 musst du … wählen“, „Jede Waffe hat eine Zahl“). Oder mitten in der größten Szene beginnen.
+2. **Satz 2–4 = Der Held bekommt das Schlechteste** (Fehler, Rost, niemand will ihn) und alle lachen.
+3. **Eine Zahl, die jeder versteht**, läuft durch den ganzen Film (Level, Mal-Zeichen, Rang). Am Höhepunkt fällt oder steigt sie sichtbar Schritt für Schritt: 25.000 → 10.000 → 500 → 10.
+4. **Die Schwäche ist der Schlüssel.** Das Verlachte kann genau das, was sonst niemand kann. Früh ein kleiner Hinweis, spät die Auflösung.
+5. **Kosten:** Der stärkste Zug kostet den Helden etwas Liebes (Kraft, Erinnerung, Waffe). Er tut es trotzdem – für einen Freund.
+6. **Gegner erkennt es zuerst:** „Unmöglich. Das habe ich vor 400 Jahren besiegt.“ Danach der Held ruhig: „Das war mein schwächster.“
+7. **Kampf in vier Schlägen:** Held unterliegt → sieht eine Kleinigkeit → Plan in einem Satz → ein einziger Treffer entscheidet. Nie zwei gleiche Angriffe hintereinander.
+8. **Direkte Rede, sehr kurz**, mit Witz mitten in der Gefahr (2–6 Wörter, ein Sprecherwechsel je Schnitt).
+9. **Nach dem Sieg wird es noch einmal groß:** Etwas Neues verbeugt sich, lacht unter dem Bett oder kennt den Namen des Helden.
+10. **Letzter Satz** = Treue („Immer an deiner Seite“) oder neue Tür („Kein Limit“). Er greift den Anfang wieder auf, damit der Film von vorn beginnen kann.
+11. **Mehrteiler:** Schnitt mitten vor dem nächsten, stärkeren Gegner – nicht nach dem Kampf.
