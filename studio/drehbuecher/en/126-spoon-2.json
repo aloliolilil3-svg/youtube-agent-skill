@@ -1,0 +1,5843 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Eye Under the Lake Was Hungry… 👁️",
+ "geschichte": "en/126-spoon-2",
+ "zufall": 1262,
+ "figuren": {
+  "held": {
+   "name": "Sam",
+   "alter": "kind",
+   "groesse": 1.14,
+   "haut": "mittel",
+   "haare": "windfrisur",
+   "haarfarbe": "#5a3520",
+   "augenfarbe": "#1f8ad0",
+   "oberteil": "#f4f6ff",
+   "aermel": "lang",
+   "hose": "#2c3c78",
+   "schuhe": "#2c3c78",
+   "extras": [
+    "kampfjacke",
+    "neonstiefel",
+    "heldenaugen"
+   ],
+   "extra_farbe": "#3ab8ff"
+  },
+  "rex": {
+   "name": "Rex",
+   "alter": "kind",
+   "groesse": 1.26,
+   "haut": "hell",
+   "haare": "heldenmaehne",
+   "haarfarbe": "#f0b830",
+   "augenfarbe": "#d88a10",
+   "oberteil": "#4a2a7a",
+   "aermel": "lang",
+   "hose": "#2a1a4a",
+   "schuhe": "#2a1a4a",
+   "extras": [
+    "neonruestung",
+    "kampfumhang",
+    "neonstiefel",
+    "heldenaugen"
+   ],
+   "extra_farbe": "#ffb81a"
+  },
+  "mara": {
+   "name": "Mara",
+   "alter": "senior",
+   "groesse": 0.98,
+   "haut": "dunkel",
+   "haare": "dutt",
+   "haarfarbe": "#e8e8f0",
+   "augenfarbe": "#2a9a8a",
+   "oberteil": "#3f7f8a",
+   "aermel": "lang",
+   "hose": "#4a4468",
+   "schuhe": "#3a2a2a",
+   "extras": [
+    "schuerze",
+    "heldenaugen"
+   ],
+   "extra_farbe": "#6ad0c0"
+  },
+  "koenig": {
+   "name": "König",
+   "alter": "erwachsen",
+   "groesse": 1.12,
+   "haut": "hell",
+   "haare": "wellen",
+   "haarfarbe": "#8a8a9a",
+   "augenfarbe": "#6a3ac0",
+   "oberteil": "#5a2a8a",
+   "aermel": "lang",
+   "hose": "#3a1a5a",
+   "schuhe": "#3a1a5a",
+   "extras": [
+    "koenigsumhang",
+    "neonkrone",
+    "heldenaugen"
+   ],
+   "extra_farbe": "#ffd34d"
+  },
+  "mama": {
+   "name": "Mama",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "zopf",
+   "haarfarbe": "#5a3520",
+   "augenfarbe": "#1f8ad0",
+   "oberteil": "#e87a5a",
+   "aermel": "lang",
+   "hose": "#4a4a7a",
+   "schuhe": "#5a3a2a"
+  },
+  "k1": {
+   "name": "Kind 1",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#1a1214",
+   "oberteil": "#ff6a9a",
+   "hose": "#4a3a8a",
+   "schuhe": "#ffffff",
+   "extras": [
+    "heldenaugen",
+    "neonstiefel"
+   ],
+   "extra_farbe": "#ff7ad8"
+  },
+  "k2": {
+   "name": "Kind 2",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "topfschnitt",
+   "haarfarbe": "#b8622a",
+   "oberteil": "#5ac88a",
+   "hose": "#3a4a6a",
+   "schuhe": "#ffffff",
+   "extras": [
+    "heldenaugen",
+    "neonstirnband"
+   ],
+   "extra_farbe": "#7ae08a"
+  },
+  "pip": {
+   "name": "Pip",
+   "alter": "erwachsen",
+   "groesse": 0.86,
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#e8e0f0",
+   "augenfarbe": "#3a2418",
+   "oberteil": "#ff8a2a",
+   "aermel": "lang",
+   "hose": "#ff8a2a",
+   "schuhe": "#6a4ab8",
+   "extras": [
+    "posttasche",
+    "kompasshut"
+   ],
+   "extra_farbe": "#6a4ab8"
+  }
+ },
+ "szenen": [
+  {
+   "id": "auge",
+   "von": 0,
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "seeauge",
+     "pos": [
+      0,
+      -6,
+      -14
+     ],
+     "offen": 1,
+     "steht": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "erstarren",
+     "von": 0.05,
+     "dauer": 2.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_risse",
+     "von": 0.05,
+     "dauer": 2.2,
+     "pos": [
+      0,
+      0.05,
+      -0.6
+     ],
+     "farbe": "#ff5a2a",
+     "radius": 3
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 1.2
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       1.5,
+       4.6
+      ],
+      "blick": [
+       0,
+       0.9,
+       -9
+      ],
+      "fov": 58,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "seeauge",
+     "pos": [
+      0,
+      -6,
+      -14
+     ],
+     "offen": 1,
+     "steht": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "angstsprung",
+     "von": "S02-0.06",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT SEES ME",
+     "von": "S02~looked-0.2",
+     "bis": 4.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "k1": {
+     "pos": [
+      -1.0,
+      0,
+      5
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "k2": {
+     "pos": [
+      1.0,
+      0,
+      5
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "rex": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "panikarme",
+     "von": "S03-0.05",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "k2",
+     "was": "zappeln",
+     "von": "S03-0.05",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "rex",
+     "was": "erschrecken",
+     "von": "S03~moved-0.2",
+     "dauer": 0.8,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_risse",
+     "von": "S03-0.03",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      0.05,
+      5
+     ],
+     "radius": 6,
+     "farbe": "#ff5a2a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       4.4
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -14,
+      -14
+     ],
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "gr",
+     "von": "S04-0.08",
+     "dauer": 0.51,
+     "nach": [
+      0,
+      -6,
+      -14
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S04-0.03",
+     "dauer": 0.46
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.4,
+       22
+      ],
+      "blick": [
+       0,
+       8,
+       -14
+      ],
+      "fov": 60,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinhuegel",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -6,
+      -14
+     ],
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "gr",
+     "von": "S05-0.05",
+     "dauer": 1.8,
+     "nach": [
+      0,
+      -2.4,
+      -14
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HILL?",
+     "von": "S05~hill-0.2",
+     "bis": 8.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       15,
+       10
+      ],
+      "blick": [
+       0,
+       19,
+       -14
+      ],
+      "pos_ende": [
+       0.8,
+       13,
+       16
+      ],
+      "blick_ende": [
+       0,
+       16,
+       -14
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopf",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "miene": "muede",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S06~head-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      0.6,
+      -8
+     ],
+     "radius": 12,
+     "farbe": "#5ff0ff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SLEEPING GIANT",
+     "von": "S06~head-0.1",
+     "bis": 10.52,
+     "text2": "LEVEL: ???",
+     "balkenfarbe": "#ff5a4a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       11,
+       14
+      ],
+      "blick": [
+       0,
+       14.5,
+       -14
+      ],
+      "pos_ende": [
+       0.5,
+       3,
+       29
+      ],
+      "blick_ende": [
+       0,
+       12.4,
+       -14
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "wecker",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "muede",
+     "offen": 0
+    },
+    {
+     "id": "lo",
+     "typ": "zauberloeffel",
+     "an": "held.hand_rechts",
+     "glut": 1.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "kopf_kratzen",
+     "von": "S07~pulled-0.2",
+     "dauer": 1.6,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALARM CLOCK: OFF",
+     "von": "S07~alarm-0.2",
+     "bis": 14.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.5,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.4,
+       -2
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "panikarme",
+     "von": "S08-0.05",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PUT IT BACK!",
+     "von": "S08-0.03",
+     "bis": 17.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.8,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck2",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "rasend",
+     "richtung": 30
+    },
+    "held": {
+     "pos": [
+      0.7,
+      0,
+      3
+     ],
+     "ausdruck": "panik",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "zeigen",
+     "von": "S09-0.05",
+     "dauer": 0.9,
+     "ziel": [
+      1.5,
+      0.5,
+      0
+     ],
+     "ausdruck": "rasend"
+    },
+    {
+     "wer": "held",
+     "was": "haende_hoch",
+     "von": "S09-0.05",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zuspaet",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.0,
+      0,
+      0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "staunt",
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "erstarren",
+     "von": "S10-0.05",
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO LATE",
+     "von": "S10~late-0.1",
+     "bis": 19.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.5,
+       9.5
+      ],
+      "blick": [
+       0,
+       5.2,
+       -12
+      ],
+      "fov": 58,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "steht",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -5,
+      -14
+     ],
+     "miene": "staunt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "gr",
+     "von": "S11~stood-0.3",
+     "dauer": 1.0,
+     "nach": [
+      0,
+      0,
+      -14
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S11~up",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.1,
+      -6
+     ],
+     "radius": 10,
+     "farbe": "#5ff0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.0,
+       26
+      ],
+      "blick": [
+       0,
+       11.6,
+       -14
+      ],
+      "fov": 58,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kragen",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "miene": "staunt",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAKE = COLLAR",
+     "von": "S12~lake-0.1",
+     "bis": 22.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#5ff0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4,
+       16,
+       2
+      ],
+      "blick": [
+       0,
+       11.4,
+       -13
+      ],
+      "pos_ende": [
+       1,
+       14,
+       6
+      ],
+      "blick_ende": [
+       0,
+       11.8,
+       -13
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "waffen",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "k1": {
+     "pos": [
+      -1.2,
+      0,
+      6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    },
+    "k2": {
+     "pos": [
+      1.2,
+      0,
+      6.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    },
+    "rex": {
+     "pos": [
+      0,
+      0,
+      7.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "staunt",
+     "offen": 0
+    },
+    {
+     "id": "wf",
+     "typ": "seewaffe",
+     "an": "k1.hand_rechts",
+     "art": "speer",
+     "farbe": "#ff7ad8"
+    },
+    {
+     "id": "wg",
+     "typ": "seewaffe",
+     "an": "k2.hand_rechts",
+     "art": "bogen",
+     "farbe": "#7ae08a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "rennen_zu",
+     "von": "S13-0.05",
+     "dauer": 1.8,
+     "ziel": [
+      -1.2,
+      0,
+      -1
+     ],
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "k2",
+     "was": "rennen_zu",
+     "von": "S13-0.05",
+     "dauer": 1.8,
+     "ziel": [
+      1.2,
+      0,
+      -1
+     ],
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "rex",
+     "was": "rennen_zu",
+     "von": "S13-0.05",
+     "dauer": 1.8,
+     "ziel": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13-0.03",
+     "dauer": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.0,
+       14.5
+      ],
+      "blick": [
+       0,
+       4.4,
+       -10
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ranga",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "k2": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "seewaffe",
+     "an": "k2.hand_rechts",
+     "art": "bogen",
+     "farbe": "#7ae08a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k2",
+     "was": "anime_kampfstellung",
+     "von": "S14-0.06",
+     "dauer": 0.8,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "RANK A",
+     "von": "S14-0.03",
+     "bis": 26.32,
+     "text2": "ATTACK",
+     "balkenfarbe": "#7ae08a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pfeile",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "staunt",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S15-0.05",
+     "dauer": 0.48
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S15+0.15",
+     "dauer": 0.28,
+     "pos": [
+      0,
+      6,
+      -12.8
+     ],
+     "radius": 4,
+     "farbe": "#7ae08a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       7.0
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichts",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "muede",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAMAGE: 0",
+     "von": "S16-0.03",
+     "bis": 27.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       5.4
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rangs",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "rex": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "gewitterhammer",
+     "an": "rex.hand_rechts",
+     "risse": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "rex",
+     "was": "haende_hoch",
+     "von": "S17-0.06",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "RANK S",
+     "von": "S17-0.03",
+     "bis": 28.27,
+     "text2": "ATTACK",
+     "balkenfarbe": "#ffb81a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_aura",
+     "von": "S17-0.03",
+     "dauer": 0.76,
+     "an": "rex.brust",
+     "farbe": "#ffd84a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blitz",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "staunt",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_blitze",
+     "von": "S18-0.06",
+     "dauer": 0.49,
+     "pos": [
+      0,
+      6,
+      -12
+     ],
+     "farbe": "#ffe86a"
+    },
+    {
+     "typ": "lichtblitz",
+     "von": "S18~lightning",
+     "dauer": 0.3,
+     "pos": [
+      0,
+      8,
+      -10
+     ],
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       7.0
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kitzelt",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "froh",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIHI!",
+     "von": "S19~tickled-0.15",
+     "bis": 29.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       6.4
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "level",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "rex": {
+     "pos": [
+      -0.5,
+      0,
+      3
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 10
+    },
+    "held": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "schock",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "rex",
+     "was": "erstarren",
+     "von": "S20-0.05",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    },
+    {
+     "wer": "held",
+     "was": "erstarren",
+     "von": "S20-0.05",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundert",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "hungrig",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "LEVEL",
+     "von": "S21-0.06",
+     "bis": 30.77,
+     "start": 0,
+     "ende": 100000,
+     "zaehlzeit": 0.8,
+     "vorzeichen": false,
+     "bild_y": 0.1,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       7.0
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wolken",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "hungrig",
+     "offen": 0.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gr",
+     "von": "S22~opened-0.2",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "rauch",
+     "von": "S22~clouds-0.4",
+     "dauer": 1.43,
+     "pos": [
+      -3,
+      4,
+      -10
+     ]
+    },
+    {
+     "typ": "rauch",
+     "von": "S22~clouds-0.2",
+     "dauer": 1.23,
+     "pos": [
+      3,
+      4,
+      -10
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLURP",
+     "von": "S22~went-0.1",
+     "bis": 34.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       2,
+       10
+      ],
+      "blick": [
+       0,
+       5.6,
+       -13
+      ],
+      "pos_ende": [
+       0.3,
+       4.4,
+       4
+      ],
+      "blick_ende": [
+       0,
+       4.6,
+       -14
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruft",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "umschauen",
+     "von": "S23-0.05",
+     "dauer": 0.9,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPOON BOY!",
+     "von": "S23-0.03",
+     "bis": 34.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffb81a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neben",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "wow",
+     "richtung": -20
+    },
+    "rex": {
+     "pos": [
+      -2.6,
+      0,
+      3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 90
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "rex",
+     "was": "gehen_zu",
+     "von": "S24-0.08",
+     "dauer": 1.0,
+     "ziel": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stock",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "rex": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "besen",
+     "an": "rex.hand_rechts",
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "rex",
+     "was": "schulterzucken",
+     "von": "S25~stick-0.4",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WEAPON: STICK",
+     "von": "S25~stick-0.2",
+     "bis": 38.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "was",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "schulterzucken",
+     "von": "S26-0.05",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lachte",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -20
+    },
+    "rex": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "rex",
+     "was": "gebeugt",
+     "von": "S27~laughed-0.2",
+     "dauer": 1.2,
+     "ausdruck": "schuechtern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.5,
+       10.6
+      ],
+      "blick": [
+       -0.1,
+       1.25,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fallen",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "rex": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "rex",
+     "was": "faust_an_brust",
+     "von": "S28-0.05",
+     "dauer": 1.4,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aura",
+     "von": "S28~fall-0.2",
+     "dauer": 1.2,
+     "an": "rex.brust",
+     "farbe": "#ffd84a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mutig",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "stolz",
+     "richtung": -20
+    },
+    "rex": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "stolz",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "nicken",
+     "von": "S29-0.05",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    },
+    {
+     "wer": "rex",
+     "was": "nicken",
+     "von": "S29+0.1",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "REX",
+     "von": "S29~bravest-0.1",
+     "bis": 46.87,
+     "text2": "RANK: FRIEND?",
+     "balkenfarbe": "#ffb81a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hebt",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "seeklinge",
+     "pos": [
+      0,
+      3.1,
+      0.8
+     ],
+     "offen": 0,
+     "laenge": 26
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "haende_hoch",
+     "von": "S30-0.05",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kl",
+     "von": "S30-0.05",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S30~lifted",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1,
+      1
+     ],
+     "radius": 8,
+     "farbe": "#5ff0ff",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.0,
+       6.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       1
+      ],
+      "pos_ende": [
+       0.5,
+       0.8,
+       13
+      ],
+      "blick_ende": [
+       0,
+       7,
+       -2
+      ],
+      "fov": 60
+     }
+    }
+   ]
+  },
+  {
+   "id": "guckt",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "staunt",
+     "offen": 0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       6.4
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stoppt",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.0,
+      0,
+      0
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "staunt",
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "erstarren",
+     "von": "S32-0.05",
+     "dauer": 1.1,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S32~stopped-0.1",
+     "bis": 51.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.6,
+       10.5
+      ],
+      "blick": [
+       0,
+       5.2,
+       -12
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtboese",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "hungrig",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANGRY? NO.",
+     "von": "S33~angry-0.2",
+     "bis": 52.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       6.8,
+       5.6
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuchen",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "k1": {
+     "pos": [
+      -0.7,
+      0,
+      3
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t1",
+     "typ": "tisch",
+     "pos": [
+      0.6,
+      0,
+      3
+     ]
+    },
+    {
+     "id": "ku",
+     "typ": "kuchen",
+     "pos": [
+      0.6,
+      0.8,
+      3
+     ],
+     "groesse": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "hopsen",
+     "von": "S34~kid-0.3",
+     "dauer": 1.8,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THIS LOOK",
+     "von": "S34~kid-0.2",
+     "bis": 56.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bauch",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "miene": "hungrig",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S35~sound-0.3",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      7,
+      -10
+     ],
+     "radius": 9,
+     "farbe": "#ffa94a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S35~belly",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      0.1,
+      -8
+     ],
+     "radius": 9,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRRRUMBLE",
+     "von": "S35~belly-0.1",
+     "bis": 58.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       3.4,
+       16
+      ],
+      "blick": [
+       0,
+       9.4,
+       -14
+      ],
+      "fov": 58,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fenster",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "ranglistenarena"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "mama": {
+     "pos": [
+      -0.8,
+      0,
+      6
+     ],
+     "ausdruck": "schock",
+     "richtung": 10
+    },
+    "k2": {
+     "pos": [
+      0.8,
+      0,
+      6
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mama",
+     "was": "abschirmen",
+     "von": "S36-0.05",
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "k2",
+     "was": "erschrecken",
+     "von": "S36-0.05",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S36~broke-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      1,
+      3
+     ],
+     "staerke": 0.5,
+     "farbe": "#5ff0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WINDOWS: 0",
+     "von": "S36~window-0.1",
+     "bis": 60.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       6
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warte",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "melden",
+     "von": "S37-0.05",
+     "dauer": 0.8,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT.",
+     "von": "S37-0.03",
+     "bis": 61.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kennich",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "denken",
+     "von": "S38-0.05",
+     "dauer": 1.3,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.42,
+       8.8
+      ],
+      "blick": [
+       0.2,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zumara",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.7,
+      0,
+      -1.5
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "mara": {
+     "pos": [
+      -0.7,
+      0,
+      4
+     ],
+     "ausdruck": "muede",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "rennen_zu",
+     "von": "S39-0.08",
+     "dauer": 1.3,
+     "ziel": [
+      0.7,
+      0,
+      3.6
+     ],
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S39-0.05",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "duschwert",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.65,
+      0,
+      4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": -35
+    },
+    "mara": {
+     "pos": [
+      -0.65,
+      0,
+      4
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "zeigen",
+     "von": "S40-0.05",
+     "dauer": 1.2,
+     "ziel": "mara",
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "werbist",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "fuss_tippen",
+     "von": "S41-0.05",
+     "dauer": 0.9,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO ARE YOU?",
+     "von": "S41-0.03",
+     "bis": 67.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#5ff0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laecheln",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "mara": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mara",
+     "was": "nicken",
+     "von": "S42~smile-0.2",
+     "dauer": 1.2,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "OLD MARA",
+     "von": "S42~old-0.2",
+     "bis": 69.32,
+     "text2": "AGE: 312",
+     "balkenfarbe": "#6ad0c0",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auchloeffel",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "mara": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "w",
+     "typ": "seewasser",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05
+    },
+    {
+     "id": "lo",
+     "typ": "zauberloeffel",
+     "an": "mara.hand_rechts",
+     "glut": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mara",
+     "was": "haende_hoch",
+     "von": "S43~pulled-0.3",
+     "dauer": 1.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "platsch",
+     "von": "S43~pulled",
+     "dauer": 0.9,
+     "pos": [
+      1.0,
+      -0.2,
+      2.0
+     ]
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "300 YEARS AGO",
+     "von": "S43-0.03",
+     "bis": "S43~pulled-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPOON GIRL",
+     "von": "S43~pulled",
+     "bis": 72.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#5ff0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "freund",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neongold",
+   "figuren": {
+    "mara": {
+     "pos": [
+      -1.4,
+      0,
+      8
+     ],
+     "ausdruck": "lachen",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "miene": "froh",
+     "offen": 0,
+     "schloss": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mara",
+     "was": "winken",
+     "von": "S44-0.05",
+     "dauer": 1.2,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S44~friend-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      3.4,
+      7
+     ],
+     "anzahl": 8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       21
+      ],
+      "blick": [
+       0,
+       8.4,
+       -8
+      ],
+      "fov": 60,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "ranglistenarena"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      6
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "zittern",
+     "von": "S45~afraid-0.3",
+     "dauer": 1.6,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KING NO. 1",
+     "von": "S45~first-0.1",
+     "bis": 76.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.75,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       6
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "insbett",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "miene": "weint",
+     "offen": 0,
+     "schloss": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "gr",
+     "von": "S46~sent-0.1",
+     "dauer": 2.2,
+     "nach": [
+      0,
+      -5,
+      -14
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO DINNER",
+     "von": "S46~without-0.1",
+     "bis": 79.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.4,
+       18
+      ],
+      "blick": [
+       0,
+       10,
+       -14
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreihundert",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "weint",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS HUNGRY",
+     "von": "S47-0.05",
+     "bis": 80.77,
+     "start": 0,
+     "ende": 300,
+     "zaehlzeit": 1.0,
+     "vorzeichen": false,
+     "bild_y": 0.1,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       6.4
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "k1": {
+     "pos": [
+      -1.2,
+      0,
+      3
+     ],
+     "ausdruck": "genervt",
+     "richtung": 50
+    },
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    },
+    "rex": {
+     "pos": [
+      1.2,
+      0,
+      3
+     ],
+     "ausdruck": "genervt",
+     "richtung": -50
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "arme_verschraenken",
+     "von": "S48-0.05",
+     "dauer": 1.3,
+     "ausdruck": "genervt"
+    },
+    {
+     "wer": "rex",
+     "was": "arme_verschraenken",
+     "von": "S48+0.05",
+     "dauer": 1.3,
+     "ausdruck": "genervt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuhe",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "fuss_tippen",
+     "von": "S49-0.05",
+     "dauer": 1.4,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NICE SHOES",
+     "von": "S49~shoes-0.2",
+     "bis": 84.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aufschwert",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "seeklinge",
+     "pos": [
+      0,
+      3.1,
+      2.1999999999999997
+     ],
+     "offen": 0,
+     "laenge": 26
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "anschauen",
+     "von": "S50-0.05",
+     "dauer": 1.6,
+     "ziel": [
+      0,
+      6,
+      2.4
+     ],
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       2.6
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "solang",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "seeklinge",
+     "pos": [
+      0,
+      3.1,
+      0.8
+     ],
+     "offen": 0,
+     "laenge": 26
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "anschauen",
+     "von": "S51-0.05",
+     "dauer": 1.6,
+     "ziel": [
+      0,
+      9,
+      0
+     ],
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kl",
+     "von": "S51-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "26 METERS",
+     "von": "S51~long-0.1",
+     "bis": 89.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#5ff0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       0.8,
+       10
+      ],
+      "blick": [
+       0,
+       3,
+       0
+      ],
+      "pos_ende": [
+       0.6,
+       0.8,
+       15
+      ],
+      "blick_ende": [
+       0,
+       10,
+       -3
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuermich",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "anime_kampfstellung",
+     "von": "S52-0.05",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ME: SWORD",
+     "von": "S52~sword-0.2",
+     "bis": 91.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#3ab8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuerihn",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "hungrig",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIM: ???",
+     "von": "S53-0.03",
+     "bis": 92.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       6.6
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gedreht",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "seeklinge",
+     "pos": [
+      0,
+      8,
+      -1.5
+     ],
+     "laenge": 22,
+     "haengt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kl",
+     "von": "S54~turned-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S54~around",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      9.4,
+      -1
+     ],
+     "radius": 5,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    },
+    {
+     "typ": "manga",
+     "von": "S54~around",
+     "dauer": 0.18
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GIANT SPOON",
+     "von": "S54~around-0.1",
+     "bis": 93.62,
+     "text2": "IT WAS NEVER A SWORD",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       4,
+       10
+      ],
+      "blick": [
+       0,
+       5,
+       -1.5
+      ],
+      "pos_ende": [
+       0.2,
+       9.4,
+       7
+      ],
+      "blick_ende": [
+       0,
+       9.4,
+       -1.5
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "weisst",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -25
+    },
+    "rex": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "stupsen",
+     "von": "S55-0.05",
+     "dauer": 1.0,
+     "ausdruck": "grinsen"
+    },
+    {
+     "wer": "rex",
+     "was": "kopf_kratzen",
+     "von": "S55~remember-0.2",
+     "dauer": 1.4,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spruch",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "ranglistenarena"
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "rex": {
+     "pos": [
+      -0.6,
+      0,
+      6
+     ],
+     "ausdruck": "fies",
+     "richtung": 20
+    },
+    "held": {
+     "pos": [
+      0.7,
+      0,
+      6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lo",
+     "typ": "zauberloeffel",
+     "an": "held.hand_rechts"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "rex",
+     "was": "zeigen",
+     "von": "S56-0.05",
+     "dauer": 1.6,
+     "ziel": "held",
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 1",
+     "von": "S56-0.03",
+     "bis": "S56~feed-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FEED ME SOUP?",
+     "von": "S56~feed-0.05",
+     "bis": 100.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       14.2
+      ],
+      "blick": [
+       0,
+       1.25,
+       6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lacht",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "rex": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "rex",
+     "was": "lachen",
+     "von": "S57~laugh-0.3",
+     "dauer": 1.4,
+     "ausdruck": "traenen_lachen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    },
+    "rex": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "springen",
+     "von": "S58-0.06",
+     "dauer": 0.7,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "rex",
+     "was": "springen",
+     "von": "S58-0.03",
+     "dauer": 0.7,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S58",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1,
+      3
+     ],
+     "radius": 6,
+     "farbe": "#ffa94a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOUP!!!",
+     "von": "S58-0.03",
+     "bis": 102.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leererSee",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "held": {
+     "pos": [
+      -0.5,
+      0,
+      2
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 180
+    },
+    "rex": {
+     "pos": [
+      0.6,
+      0,
+      2
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "umschauen",
+     "von": "S59-0.05",
+     "dauer": 1.2,
+     "ausdruck": "nachdenklich"
+    },
+    {
+     "wer": "rex",
+     "was": "umschauen",
+     "von": "S59+0.1",
+     "dauer": 1.2,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAKE: EMPTY",
+     "von": "S59~empty-0.2",
+     "bis": 103.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       3.6,
+       10.6
+      ],
+      "blick": [
+       0,
+       -0.4,
+       -6
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuellen",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "su",
+     "typ": "suppensee",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "su",
+     "von": "S60-0.05",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOUP LAKE",
+     "von": "S60~filled-0.1",
+     "bis": 105.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       5.6,
+       13
+      ],
+      "blick": [
+       0,
+       -1,
+       -8
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leute",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "mama": {
+     "pos": [
+      -1.3,
+      0,
+      4
+     ],
+     "ausdruck": "freude",
+     "richtung": 160
+    },
+    "koenig": {
+     "pos": [
+      1.3,
+      0,
+      3
+     ],
+     "ausdruck": "genervt",
+     "richtung": 200
+    },
+    "k1": {
+     "pos": [
+      -0.1,
+      0,
+      5.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "su",
+     "typ": "suppensee",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mama",
+     "was": "jubeln",
+     "von": "S61-0.05",
+     "dauer": 1.2,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "k1",
+     "was": "hopsen",
+     "von": "S61-0.05",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "COOKS",
+     "von": "S61-0.05",
+     "bis": 106.47,
+     "start": 0,
+     "ende": 10000,
+     "zaehlzeit": 0.9,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.6,
+       14.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       1
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "moehren",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "su",
+     "typ": "suppensee",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "CARROTS",
+     "von": "S62-0.05",
+     "bis": 107.62,
+     "start": 0,
+     "ende": 9000,
+     "zaehlzeit": 0.9,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "platsch",
+     "von": "S62~carrots-0.2",
+     "dauer": 0.63,
+     "pos": [
+      -4,
+      0,
+      -1
+     ]
+    },
+    {
+     "typ": "platsch",
+     "von": "S62~carrots",
+     "dauer": 0.43,
+     "pos": [
+      4,
+      0,
+      -3
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       3.4,
+       1.6,
+       3
+      ],
+      "blick": [
+       6,
+       -0.5,
+       -4
+      ],
+      "pos_ende": [
+       2.6,
+       2.0,
+       -1
+      ],
+      "blick_ende": [
+       7,
+       -0.6,
+       -8
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "pip",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -0.75,
+      0,
+      4
+     ],
+     "ausdruck": "freude",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "su",
+     "typ": "suppensee",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    },
+    {
+     "id": "sa",
+     "typ": "salzturm",
+     "pos": [
+      0.35,
+      0,
+      3.8
+     ],
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "winken",
+     "von": "S63-0.05",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sa",
+     "von": "S63~salt-0.3",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PIP: SALT DELIVERY",
+     "von": "S63~brought-0.1",
+     "bis": 109.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       11.8
+      ],
+      "blick": [
+       0.1,
+       1.35,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gibt",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "freude",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "staunt",
+     "offen": 0,
+     "loeffel": true,
+     "suppe": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "arme_ausbreiten",
+     "von": "S64-0.05",
+     "dauer": 1.6,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S64~spoon-0.3",
+     "dauer": 0.73,
+     "pos": [
+      -3,
+      8,
+      -9
+     ],
+     "anzahl": 80,
+     "radius": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.6,
+       11
+      ],
+      "blick": [
+       -0.6,
+       5.8,
+       -12
+      ],
+      "fov": 60,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "passt",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "miene": "froh",
+     "offen": 0,
+     "loeffel": true,
+     "suppe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SIZE CHECK",
+     "von": "S65~exactly-0.1",
+     "bis": 114.07,
+     "text2": "PERFECT",
+     "balkenfarbe": "#7ae08a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       4,
+       24
+      ],
+      "blick": [
+       -1,
+       12.4,
+       -14
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluck",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "froh",
+     "offen": 0.1,
+     "loeffel": true,
+     "suppe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gr",
+     "von": "S66~took-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "von": "S66~sip+0.05",
+     "dauer": 0.3,
+     "requisit": "gr",
+     "zu": true
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLURP",
+     "von": "S66~sip-0.1",
+     "bis": 115.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       6.8
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "weint",
+     "offen": 0,
+     "suppe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S67~cried-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      6,
+      -11
+     ],
+     "anzahl": 60,
+     "radius": 3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       5.8
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gute",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": -15
+    },
+    "rex": {
+     "pos": [
+      -0.6,
+      0,
+      3
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "nicken",
+     "von": "S68-0.05",
+     "dauer": 1.0,
+     "ausdruck": "traenen_lachen"
+    },
+    {
+     "wer": "rex",
+     "was": "weinen",
+     "von": "S68-0.05",
+     "dauer": 1.2,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S68~good",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      2.2,
+      3.2
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kristall",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rk",
+     "typ": "rangkristall",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "text": "?",
+     "farbe": "#5ff0ff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rk",
+     "von": "S69-0.05",
+     "dauer": 0.8,
+     "weit": 0.5,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.9,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fehler1",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rk",
+     "typ": "rangkristall",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "text": "ERROR",
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rk",
+     "von": "S70-0.05",
+     "dauer": 0.3,
+     "weit": 0.8,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S70-0.03",
+     "dauer": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.95,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.95,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fehler2",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rk",
+     "typ": "rangkristall",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "text": "ERROR",
+     "farbe": "#ff3a8a"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rk",
+     "von": "S71-0.05",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S71",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.6,
+      1
+     ],
+     "radius": 4,
+     "farbe": "#ff3a8a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.95,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rang",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "held": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "erstarren",
+     "von": "S72-0.05",
+     "dauer": 0.7,
+     "ausdruck": "baff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.14,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "freundrang",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rk",
+     "typ": "rangkristall",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "text": "FRIEND",
+     "farbe": "#ffd34d"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rk",
+     "von": "S73-0.05",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S73",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.6,
+      1
+     ],
+     "radius": 7,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    },
+    {
+     "typ": "konfetti",
+     "von": "S73-0.03",
+     "dauer": 0.46,
+     "pos": [
+      0,
+      5,
+      2
+     ],
+     "anzahl": 90
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.95,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.95,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wache",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neontag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "miene": "froh",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "TOWN GUARD",
+     "von": "S74~guards-0.1",
+     "bis": 124.12,
+     "text2": "LEVEL: 100,000",
+     "balkenfarbe": "#7ae08a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       3,
+       26
+      ],
+      "blick": [
+       0,
+       12.2,
+       -14
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kartoffeln",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neontag",
+   "figuren": {
+    "koenig": {
+     "pos": [
+      -0.6,
+      0,
+      4
+     ],
+     "ausdruck": "genervt",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "kartoffelberg",
+     "pos": [
+      0.8,
+      0,
+      3.2
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "koenig",
+     "was": "fuss_tippen",
+     "von": "S75-0.05",
+     "dauer": 1.4,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S75~peels-0.1",
+     "dauer": 0.83,
+     "weit": 0.5,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JOB: POTATOES",
+     "von": "S75~peels-0.1",
+     "bis": 125.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       12.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hut",
+   "von": "S76-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neontag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "miene": "froh",
+     "offen": 0,
+     "suppe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CASTLE = HAT",
+     "von": "S76~hat-0.3",
+     "bis": 130.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       22,
+       6
+      ],
+      "blick": [
+       0,
+       23,
+       -14
+      ],
+      "pos_ende": [
+       0.6,
+       14,
+       17
+      ],
+      "blick_ende": [
+       0,
+       17,
+       -14
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "maedchen",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonabend",
+   "figuren": {
+    "k1": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "w",
+     "typ": "seewasser",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "spaehen",
+     "von": "S77~put-0.1",
+     "dauer": 1.2,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE YEAR LATER",
+     "von": "S77-0.03",
+     "bis": "S77~put-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       2.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ziehtsie",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "k1": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "w",
+     "typ": "seewasser",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.0,
+     "blasen": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "gegenstemmen",
+     "von": "S78-0.05",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S78~pulled-0.1",
+     "dauer": 1.13
+    },
+    {
+     "typ": "platsch",
+     "von": "S78~pulled",
+     "dauer": 0.9,
+     "pos": [
+      -1.4,
+      -0.2,
+      0.2
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       1.0,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.6
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leise",
+   "von": "S79-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "held": {
+     "pos": [
+      0.65,
+      0,
+      4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "rex": {
+     "pos": [
+      -0.65,
+      0,
+      4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "held",
+     "was": "erstarren",
+     "von": "S79-0.05",
+     "dauer": 1.2,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "rex",
+     "was": "erstarren",
+     "von": "S79-0.05",
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gabel",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "k1": {
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "w",
+     "typ": "seewasser",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.0
+    },
+    {
+     "id": "fo",
+     "typ": "riesengabel",
+     "pos": [
+      0,
+      -1,
+      -5
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "haende_hoch",
+     "von": "S80-0.05",
+     "dauer": 1.4,
+     "ausdruck": "stern_augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "fo",
+     "von": "S80-0.05",
+     "dauer": 0.6,
+     "nach": [
+      0,
+      4.6,
+      -5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fo",
+     "von": "S80~fork-0.2",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S80~fork",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.4,
+      -4.6
+     ],
+     "radius": 9,
+     "farbe": "#ff8ad8",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "FORK",
+     "von": "S80~fork-0.1",
+     "bis": 138.82,
+     "text2": "RANK: ???",
+     "balkenfarbe": "#ff8ad8",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       -4
+      ],
+      "fov": 56,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "guckrunter",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "staunt",
+     "offen": 0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       7.2
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oh",
+   "von": "S82-0.1",
+   "ort": {
+    "name": "wolkenmauer"
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      -9,
+      -17
+     ],
+     "miene": "staunt",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH.",
+     "von": "S82-0.03",
+     "bis": 141.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#5ff0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.8,
+       4.8
+      ],
+      "blick": [
+       0,
+       6.6,
+       -14
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwester",
+   "von": "S83-0.1",
+   "ort": {
+    "name": "wolkenmauer",
+    "mauer": false
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "seeriese",
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "miene": "staunt",
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S83~up",
+     "dauer": 0.74,
+     "pos": [
+      0,
+      1,
+      -6
+     ],
+     "radius": 12,
+     "farbe": "#ff8ad8",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.4,
+       26
+      ],
+      "blick": [
+       0,
+       12,
+       -14
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S83.ende+0.5",
+   "ort": {
+    "name": "waffensee"
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "k1": {
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "seeauge",
+     "pos": [
+      0,
+      -6,
+      -14
+     ],
+     "offen": 0,
+     "steht": true,
+     "farbe": "#ff5ad0"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "k1",
+     "was": "erstarren",
+     "von": "S83.ende+0.6",
+     "dauer": 2.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S83.ende+0.7",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAYER 2 IS AWAKE",
+     "von": "S83.ende+1.4",
+     "bis": "S83.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ad8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       1.5,
+       5.2
+      ],
+      "blick": [
+       0,
+       0.9,
+       -9
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

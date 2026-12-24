@@ -8,7 +8,7 @@ const kasten = (ctx) => (b, h, t, f, r = 0.04, e = {}) => ctx.bau.kiste(b, h, t,
 const merke = (g, o, stell) => { Object.assign(g.userData, { k: o.offen ?? 0, offen_standard: o.offen ?? 0, zt: 0, stell }); g.userData.oeffnen = (k) => { g.userData.k = klemm(k); stell(); }; stell(); return g; };
 const lauf = (g, t) => { grundzustand(g, t); g.userData.zt = t; g.userData.stell(); };
 const GOLD = '#f0b93a', gl = { metall: 0.45, rau: 0.38 }, OFF = Z(0, 1, 0, 'Grundstellung');
-const T = (g, ...x) => { g.add(...x); return g; };
+const T = (g, ...x) => { if (x.length) g.add(...x); return g; };
 const auge = (k, b, h, wei = '#fffdf4', iris = '#3a2a1a') => { const T3 = k.T3, e = new T3.Group(), w = k(b, h, 0.12, wei, 0.14, { rau: 0.3 }), p = k(b * 0.46, h * 0.52, 0.1, iris, 0.08, { rau: 0.2 }), gz = k(b * 0.15, h * 0.17, 0.05, '#ffffff', 0.03), l = k(b * 1.08, h, 0.18, wei, 0.1); p.position.z = 0.06; gz.position.set(b * 0.1, h * 0.12, 0.13); e.add(w, p, gz, l); e.userData.t = { w, p, gz, l, b, h }; return e; };
 const lidStell = (e, zu, f, t, dx = 0, dy = 0) => { const { w, p, gz, l, b, h } = e.userData.t, bl = Math.sin(t * 1.3 + 0.7) > 0.985 ? 1 : 0, z = Math.max(klemm(zu), bl); l.visible = z > 0.02; l.scale.y = Math.max(0.02, z); l.position.set(0, h * (0.5 - z * 0.5) + 0.02, 0.05); p.position.set(dx * b * 0.24, dy * h * 0.2, 0.06); gz.position.set(dx * b * 0.24 + b * 0.1, dy * h * 0.2 + h * 0.12, 0.13); w.visible = p.visible = gz.visible = z < 0.97; if (!l.userData.f) { l.material = l.material.clone(); l.userData.f = 1; } l.material.color.set(f); };
 const oval = (ctx, x, y, z, f, m) => { const e = new ctx.THREE.Mesh(new ctx.THREE.SphereGeometry(1, 18, 14), ctx.bau.material(f, m)); e.scale.set(x, y, z); e.castShadow = true; return e; };
