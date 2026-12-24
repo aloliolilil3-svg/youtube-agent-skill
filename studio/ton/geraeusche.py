@@ -152,6 +152,10 @@ NAMEN = {
     "altern": "Zeit rast: Ticken wird immer schneller und endet in einem schiefen Glockenton",
     "nasse_schritte": "drei nasse Schritte kommen näher – „Patsch … Patsch … Patsch“ (Kennklang La Llorona)",
     "weinen_nah": "Frau schluchzt leise ganz nah – kurze, zitternde Atemzüge",
+    "kobold": "kleiner Kobold kichert heiser – „Hähä-hähähä“ (Kennklang Kallikantzaroi)",
+    "krallen": "viele kleine Krallen kratzen und trippeln an Holz (Kennklang Kallikantzaroi)",
+    "banshee": "Banshee schreit: langer, kippender Klageschrei mit weitem Hall (Kennklang Banshee)",
+    "kamm": "Finger streicht über Kammzinken – „Zrrrip“, silbern, einmal hoch, einmal runter (Kennklang Banshee)",
     "regen_teppich": "Regen (Teppich, beliebig lang)",
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
@@ -2220,6 +2224,64 @@ def _weinen_nah(k):
         p += 0.15 + d + (0.05 if i < 2 else 0.12)
     k.treff = 0.16
     return _hall(y, 0.7, 0.16, hell=0.3, samen=108)
+
+
+@_rezept("kobold")
+def _kobold(k):
+    # Heiseres Kichern: sieben kurze Laute (430 → 330 Hz, je 0,1 s), Kehle schnarrt mit halber Frequenz, viel Luft.
+    y = np.zeros((_n(1.4), 2))
+    p = 0.0
+    for i in range(7):
+        t = _t(0.12 * k.zeit)
+        d = t[-1]
+        f0 = (470.0, 400.0, 480.0, 440.0, 410.0, 380.0, 330.0)[i] * k.ton
+        f = f0 * (1.08 - 0.25 * t / d) * (1 + 0.03 * _glatt(k.rng, len(t), 50.0, 1)[:, 0])
+        s = _norm(_harmonisch(f, lambda r, fr: r ** -0.6 * (_band(fr, 900.0, 0.3) + 0.7 * _band(fr, 2300.0, 0.22)), grenze=6000.0)) * (0.55 + 0.45 * np.sign(np.sin(np.pi * np.cumsum(f) / RATE)))
+        s = _filter(s, ("tp", 5000.0), nachlauf=0.0)[:len(t)] + 0.25 * _norm(_filter(k.rng.standard_normal(len(t)), ("bp", 2600.0, 0.6), ("tp", 6000.0), nachlauf=0.0)[:len(t)])
+        _lege(y, s * _rampe(t / 0.012) * _aus(t, 0.5 * d, 0.5 * d), p, -0.25 + 0.08 * i, (0.7, 1.0, 0.9, 1.0, 0.85, 0.7, 0.6)[i])
+        p += (0.17 if i != 1 else 0.3) * k.zeit
+    k.treff = 0.02
+    return _hall(y, 0.6, 0.14, hell=0.35, samen=111)
+
+
+@_rezept("krallen")
+def _krallen(k):
+    y = np.zeros((_n(1.6), 2))
+    for i in range(16):
+        t = _t(0.05)
+        f = k.rng.uniform(1500.0, 2900.0) * k.ton
+        _lege(y, (np.sin(2 * np.pi * f * t) + 0.8 * np.sin(2 * np.pi * 0.31 * f * t)) * np.exp(-t / 0.006) * _rampe(t / 0.0007), 0.055 * i * k.zeit + k.rng.uniform(0, 0.02), -0.6 + 0.075 * i, k.rng.uniform(0.25, 0.55))
+    for t0, l in ((0.92, 0.2), (1.18, 0.26)):
+        g = _malen(k.rng, l + 0.05, lambda tt, ff: _rampe(tt / 0.02) * _aus(tt, l - 0.05, 0.05) * (0.45 + 0.55 * np.sin(2 * np.pi * 58 * tt) ** 2) * (_band(ff, 2300.0 + 2500.0 * tt, 0.4) + 0.5 * _band(ff, 700.0, 0.3)) * _tp(ff, 6500.0), fenster=512, korrelation=0.6)
+        _lege(y, g, t0 * k.zeit, 0.2, 0.7)
+    k.treff = 0.01
+    return _hall(y, 0.6, 0.14, hell=0.35, samen=112)
+
+
+@_rezept("banshee")
+def _banshee(k):
+    # Klageschrei: 520 → 1180 Hz hinauf, zittert, kippt zweimal um eine Terz, fällt klagend ab; zweite Stimme eine kleine Sekunde daneben.
+    t = _t(2.0)
+    d = t[-1]
+    f = _gleiten(t, [(0.0, 520.0), (0.32, 1120.0), (0.75, 1180.0), (0.82, 940.0), (1.15, 1060.0), (1.24, 860.0), (d, 560.0)]) * k.ton * (1 + (0.012 + 0.02 * t / d) * np.sin(2 * np.pi * 6.3 * t)) * (1 + 0.006 * _glatt(k.rng, len(t), 30.0, 1)[:, 0])
+    form = lambda r, fr: r ** -0.8 * (_band(fr, 1150.0, 0.35) + 0.55 * _band(fr, 2700.0, 0.22) + 0.15 * _band(fr, 600.0, 0.4))
+    y = _norm(_harmonisch(f, form, grenze=6500.0)) + 0.35 * _norm(_harmonisch(f * 1.058, form, grenze=6500.0)) + 0.16 * _norm(_filter(k.rng.standard_normal(len(t)), ("bp", 2500.0, 0.6), ("tp", 6000.0), nachlauf=0.0)[:len(t)])
+    y = _rund(_norm(y) * _rampe(t / 0.16) * _aus(t, d - 0.7, 0.7), 1.4)
+    k.treff = 0.15
+    return _hall(_filter(y, ("tp", 4800.0))[:len(t)], 1.9, 0.45, hell=0.35, samen=113)[:_n(2.5)] * _aus(_t(2.5), 1.8, 0.7)[:, None]
+
+
+@_rezept("kamm")
+def _kamm(k):
+    y = np.zeros((_n(1.5), 2))
+    for lauf, t0 in ((1, 0.0), (-1, 0.62 * k.zeit)):
+        for i in range(17):
+            q = i if lauf > 0 else 16 - i
+            t = _t(0.3)
+            f = 880.0 * 2 ** (q / 12) * k.ton * k.rng.uniform(0.995, 1.005)
+            _lege(y, (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t / 0.02)) * np.exp(-t / 0.07) * _rampe(t / 0.001), t0 + 0.021 * i, -0.5 + q / 16, 0.5 + 0.03 * i)
+    k.treff = 0.01
+    return _hall(y, 1.3, 0.3, hell=0.45, samen=114)
 
 
 @_rezept("herzschlag")

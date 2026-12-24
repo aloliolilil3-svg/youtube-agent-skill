@@ -25,6 +25,7 @@ const duGesicht = (T, o = {}) => (p) => { for (const s of [-1, 1]) { auge(p, s *
 const er = (c, x, y, s, a, T, o = {}) => { schatten(c, x, y, s, a, { T, ...o }); };
 
 export default {
+  namen: ['Baba Vanga'],
   land: 'BULGARIA', uhr: (T, s, an) => (T < an('S07') ? '11:41 PM' : T < an('S10') ? '11:58 PM' : '12:00 AM'), vignette: 0.7,
   schluessel: { gelb: ['bulgaria', 'baba', 'vanga', 'sugar', 'rule', 'name', 'pillow', 'alone', 'one', 'chair', 'turn'], rot: ['blind', 'behind', 'him', 'he', 'stops', 'storm', 'moves', 'closer', 'only'] },
   szenen: [
@@ -53,6 +54,6 @@ export default {
     ['S21', (c, k) => { stube(c, k.T, { fx: 720 }); const r = [0, 0.55, 1.05, 1.5].filter((x) => k.t > x).length, p0 = k.t - [0, 0.55, 1.05, 1.5][Math.max(0, r - 1)], z = 1.35 + (r - 1 + raus(p0 / 0.16)) * 0.42; kamera(c, k.T, { z: 1.0 + 0.05 * k.u, beben: 6 * (1 - klemm(p0 / 0.2)), wackeln: 2 }, (q) => { voll(q, rund(-60, 1600, 1200, 600, 0), '#24140c'); er(q, 560, 1330 + 250 * (z - 1), 760 * z, klemm((k.t - 0.7) / 0.8) * 0.9, k.T); stuhl(q, 560, 1400 + 260 * (z - 1), z); }); nacht(c, 0.55, [[540, 900, 760, 1]]); }, 'rueckt'],
     ['S21.ende+0.45', (c, k) => { voll(c, rund(0, 0, B, H, 0), '#030308'); schein(c, 200, 900, 800, '#ffb650', 0.16 * (1 - klemm(k.t / 0.5))); const s = 1 + 0.35 * raus(k.t / 0.4); kamera(c, k.T, { z: s, y: 860, beben: 10 * (1 - klemm(k.t / 0.5)) }, (q) => { er(q, 540, 2350, 2500, 1, k.T); for (const e of [-1, 1]) { schein(q, 540 + e * 120, 700, 120, '#ffd9a0', 0.5); voll(q, ell(540 + e * 120, 700, 26, 20), '#fff4d8'); } }); if (k.t > 1.0) { c.fillStyle = `rgba(0,0,0,${glatt((k.t - 1) / 0.25)})`; c.fillRect(0, 0, B, H); } }, 'gesicht'],
   ],
-  toene: [[0.02, 'schrecken', 0.7], ['S01~stood', 'hauch', 0.6], ['S02~vanga', 'glitzer', 0.4], ['S03', 'wind', 1], ['S04', 'schimmer', 0.6], ['S06~under', 'plumps', 0.5], ['S07~alone', 'herzschlag', 0.8], ['S08', 'ticken', 0.7], ['S09', 'ticken', 0.6], ['S10+0.05', 'licht_aus', 0.8], ['S12~him', 'hauch', 0.9], ['S15+0.3', 'tiefdroehn', 0.7], ['S16', 'klopfen', 1], ['S17~pillow', 'hauch', 0.9], ['S18.ende+0.05', 'herzschlag', 0.9], ['S20+0.1', 'knarren', 1], ['S21', 'knarren', 1], ['S21~closer', 'absatz', 0.9], ['S21.ende+0.45', 'schrecken', 1]],
+  toene: [[0.02, 'schrecken', 0.7], ['S01~stood', 'fluestern', 0.9], ['S02~baba', 'fluestern', 0.7], ['S03', 'wind', 1], ['S04', 'schimmer', 0.6], ['S06~under', 'plumps', 0.5], ['S07~alone', 'fluestern', 0.9], ['S08', 'ticken', 0.7], ['S09', 'ticken', 0.6], ['S10+0.05', 'licht_aus', 0.8], ['S12~him', 'fluestern', 1], ['S15+0.3', 'fluestern', 0.9], ['S16', 'klopfen', 1], ['S17~pillow', 'fluestern', 1], ['S18.ende+0.05', 'herzschlag', 0.9], ['S20+0.1', 'stuhl_rueckt', 1], ['S21+0.05', 'stuhl_rueckt', 1], ['S21~closer', 'stuhl_rueckt', 1], ['S21.ende+0.1', 'fluestern', 0.9], ['S21.ende+0.45', 'schrecken', 1]],
   teppiche: [[0, 'S21.ende+1.5', 'grusel_teppich', 0.9], ['S03', 'S04', 'wind_teppich', 0.8]],
 };

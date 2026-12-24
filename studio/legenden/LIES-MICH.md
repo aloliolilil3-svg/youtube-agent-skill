@@ -15,7 +15,8 @@ Personen respektvoll, keine religiösen Zeichen als Gag.
 
 ## So entsteht eine Folge
 1. Geschichte `studio/stories/en/NR-name.json` (≤ 150 Wörter, 20–24 Sätze), Stimme `tts.py`, Wortzeiten `wortzeiten.py`.
-2. `python3 studio/legenden/gruselstimme.py stimme.mp3 stimme_grusel.mp3` (Zeiten bleiben gleich).
+2. `python3 studio/legenden/gruselstimme.py stimme.mp3 stimme_grusel.mp3 --zeiten zeiten.json --name "Baba Yaga=hexe"` (Zeiten
+   bleiben gleich; Name jedes Mal gruselig im eigenen Stil). Kennklang der Figur: `FORMAT.md` „Kennklänge und Namen“.
 3. Film `studio/legenden/filme/NR-name.js` (Muster: 131, 132). Vorschau: `node studio/legenden/render.cjs --film NR-name
    --zeiten zeiten.json --bogen bogen.jpg --anteil 0.6 --spalten 8 --breite 235` – jede Szene ansehen, auch Bild 0.
 4. `node studio/legenden/render.cjs --film NR-name --zeiten zeiten.json --out bild.mp4 --nachlauf 2.2 --plan plan.json`
@@ -23,7 +24,6 @@ Personen respektvoll, keine religiösen Zeichen als Gag.
 6. Prüfen (≤ 60 s, −13,5 LUFS, Spitze ≤ −1 dB), schicken, in den Video-Ordner, Bereich „Grusel-Legenden“.
 
 ## Folgen
-131 Kuchisake-onna (Japan) · 132 Baba Vanga (Bulgarien) · danach: Baba Yaga (jede Frage macht sie älter, Haus auf
-Hühnerbeinen), La Llorona (Mexiko, Weinen nah = fern), Banshee (Irland), Krampus (Alpen), Pontianak (Malaysia), Drekavac
+131 Kuchisake-onna (Japan) · 132 Baba Vanga (Bulgarien) · 133 Baba Yaga (Russland) · 134 La Llorona (Mexiko) · danach: Banshee (Irland), Krampus (Alpen), Pontianak (Malaysia), Drekavac
 (Serbien), Adze (Ghana/Togo), Teke Teke (Japan). El Silbón (Venezuela) gibt es als Blockfilm 130.
 Schrift: Oswald und JetBrains Mono (OFL, Lizenz in `schrift/`).

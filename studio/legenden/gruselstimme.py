@@ -12,6 +12,7 @@ Davor schwillt ein Rückwärts-Hall an, der Name ist lauter, tiefer und – wenn
   seherin   drei flüsternde Stimmen im Chor, sehr langer Hall (Baba Vanga)
   hexe      krächzend und knurrend, eine Oktave tiefer darunter (Baba Yaga)
   wasser    zitternd wie unter Wasser, langer nasser Hall (La Llorona)
+  kobold    hoch, schnarrend, frech (Kallikantzaroi; auch für das, was der Kobold sagt) · klage  heulender Geisterhall (Banshee)
   riese     zwei Oktav-Stimmen, dröhnend (große Ungeheuer) · eis  gläsern und kalt mit hellem Echo (Wintergeister)"""
 import argparse, json, pathlib, re, subprocess, sys, unicodedata
 import numpy as np
@@ -49,6 +50,8 @@ def stil(x, art, tempo):
     elif art == 'wasser': d = (0.009 * (1 + np.sin(2 * np.pi * 3.1 * t)) * R); i = np.clip(np.arange(len(k)) - d, 0, len(k) - 1); y = 0.6 * k + 0.55 * np.interp(i, np.arange(len(k)), k) + 0.3 * gleich(z(fluester(k, 9)), k) + 0.3 * z(u(0.5)); w = [(0.28, 0.3), (0.62, 0.2)]; h, m = langraum(2.4, 25, 200, 1700), 0.6
     elif art == 'riese': y = 0.75 * k + 0.75 * z(u(0.5)) + 0.4 * z(u(0.66)); w = [(0.45, 0.25)]; h, m = langraum(1.8, 26, 120, 1300), 0.4
     elif art == 'eis': y = 0.8 * k + 0.35 * z(u(1.5)) + 0.45 * gleich(z(fluester(k, 12)), k); w = [(0.21, 0.35), (0.42, 0.22), (0.63, 0.13)]; h, m = langraum(1.9, 27, 900, 7000), 0.45
+    elif art == 'kobold': y = z(u(1.38)); y = y * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 47 * t))); y = 0.45 * k + 0.95 * gleich(filter_(y, 'lowpass=f=5200')[:len(k)], k) + 0.25 * z(u(1.9)); w = [(0.13, 0.3), (0.26, 0.15)]; h, m = langraum(0.8, 28, 400, 4500), 0.2
+    elif art == 'klage': y = 0.8 * k + 0.4 * np.roll(z(u(1.5)), int(0.05 * R)) + 0.35 * gleich(z(fluester(k, 14)), k); w = [(0.55, 0.4), (1.1, 0.24)]; h, m = langraum(2.9, 29, 500, 4200), 0.65
     else: sys.exit(f'Unbekannter Stil „{art}“')
     y = y * (np.sqrt(np.mean(k ** 2)) / np.sqrt(np.mean(y ** 2))) * 1.35; lang = np.zeros(len(y) + int(3.2 * R)); lang[:len(y)] = y; e = lang.copy()
     for s, g in w: q = int(s * R); e[q:] += g * filter_(lang, 'lowpass=f=1900,highpass=f=350')[:len(lang)][:len(lang) - q]
