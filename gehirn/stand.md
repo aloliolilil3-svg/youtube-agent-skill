@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 24.12.2026, 12:25 UTC*
+*Zuletzt aktualisiert: 24.12.2026, 14:35 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -17,7 +17,7 @@
 
 ## Fertig
 - **Geschickt:** 008–011 (Deutsch), 012, 013 Teil 1–3, 040, 076, 077, 081 Teil 1 + 2, 085, 093 Teil 1–6, 094 Teil 1–3,
-  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 110 Teil 1 + 2, 111, 112, 113 Teil 1 + 2, 114, 116, 118 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
+  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 110 Teil 1 + 2, 111, 112, 113 Teil 1 + 2, 114, 115 Teil 1 + 2, 116, 118 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
 - **Maschine:** Animation `studio/anim/`, Geräusche `studio/ton/`, englische Gefühls-Stimme (Chatterbox, „Hörprobe 1“)
   mit gemessenen Wortzeiten, Schnitt mit Teil-Karte, Prüfung für Bewegung und Anfang.
 - Tageslauf auf Englisch, Warteschlange, Serien- und Figuren-Datenbank, Freitagsbericht, 72-Stunden-Suche, Marke.
@@ -26,11 +26,13 @@
 1. **Video-Ordner** (`studio/ordner/LIESMICH.md`): alle Videos ab Monkey King 3 liegen in drei privaten Seiten; jedes neue dazu.
 2. **Texte:** nur noch Titel, kleiner Text, Hashtags – ohne Überschrift und ohne Hinweis-Satz.
 3. **Neue Regeln:** Kämpfe mit mehr Wucht und Wendungen; Pip, der verirrte Postbote, in jeder neuen Block-Geschichte.
-4. **Lebenstipp 120** (Handy hat Fieber): geprüft, in der Rechenliste. **121 If You Yawn, It Gets You:** wird gesprochen.
-5. **The Sun Needs a Kid** (115, 2 Teile, Ägypten): beide geprüft, in der Rechenliste. **My Best Friend Is a Fish** (117, Drachentor), **I Broke the Snow** (119, Winter): geprüft, in der Rechenliste.
+4. **Rechenliste (in dieser Reihenfolge):** 122 Kartoffel gegen Sofa (rechnet), 117 Fisch, 123 Socke, 119 Schnee, 120 Handy hat Fieber, 121 Gähnen. Jedes fertige Video prüfen, sofort schicken, in den Video-Ordner legen.
+5. **Stimmen (in dieser Reihenfolge):** 126 Teil 1 Löffel (wird gesprochen), 127 Trauben (Silvester – muss vor dem 31.12. raus, in der Rechenliste vorziehen), 124 Waschmaschine, 125 Schatten, 126 Teil 2. Alle Drehbücher sind fertig und in der Vorschau angesehen; nach der Stimme: kürzen, prüfen, in die Rechenliste.
+6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
 
 ## Danach
-- Ideen 80 (Hermes), 87 (Wind in der Muschel), 90 (Argos); Lebenstipps: Handy zu heiß, Schraube mit Gummiband, Glasdeckel.
+- Battle 5: Wer trägt den Schatten der goldenen Krone? · 126 Teil 3: die Schwester des Riesen mit der Gabel · 128: The Statue Dances at Midnight.
+- Ideen 80 (Hermes), 87 (Wind in der Muschel), 90 (Argos); Lebenstipps: Schraube mit Gummiband, Glasdeckel.
 - Tageslauf läuft automatisch (täglich ca. 10:47 und 19:47 Uhr, Sitzung „Rryum Tageslauf“); er macht nur etwas, wenn 20 h kein Video kam.
 
 ## Offen / wartet auf den Besitzer
