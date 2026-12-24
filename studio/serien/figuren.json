@@ -2365,6 +2365,190 @@
         "oberteil": "#a8743a",
         "extras": []
       }
+    },
+    "fx_ich": {
+      "name": "Rosa",
+      "serie": "fixed",
+      "rolle": "Heldin, flickt mit goldenem Faden – ist selbst die geflickte Puppe",
+      "merkmale": "goldene Schleife, gelbe Latzhose, Goldnaht am linken Arm",
+      "schluessel": "ich",
+      "aussehen": {
+        "alter": "kind",
+        "groesse": 1.05,
+        "haut": "mittel",
+        "haare": "locken",
+        "haarfarbe": "#4a2c1c",
+        "augenfarbe": "#7a4a22",
+        "oberteil": "#7ec8f2",
+        "aermel": "kurz",
+        "unterteil": "latzhose",
+        "hose": "#f2b92e",
+        "schuhe": "#e0503a",
+        "extras": [
+          "schleife_gelb",
+          "goldnaht_arm"
+        ]
+      }
+    },
+    "fx_opa": {
+      "name": "Grandpa",
+      "serie": "fixed",
+      "rolle": "Flickt alles, hat Rosa vor 10 Jahren im Schnee gefunden",
+      "merkmale": "Brille, weißer Haarkranz; unter dem Ärmel ebenfalls eine Goldnaht",
+      "schluessel": "opa",
+      "aussehen": {
+        "alter": "senior",
+        "groesse": 1.0,
+        "haut": "mittel",
+        "haare": "haarkranz",
+        "haarfarbe": "weiss",
+        "augenfarbe": "#5a7a9a",
+        "oberteil": "#5a7a5a",
+        "aermel": "lang",
+        "hose": "#6b5a4a",
+        "schuhe": "#4a3424",
+        "extras": [
+          "schnauzbart",
+          "brille",
+          "falten"
+        ]
+      }
+    },
+    "fx_papa": {
+      "name": "Dad",
+      "serie": "fixed",
+      "rolle": "Lügt schlecht, streitet mit Tür und Sofa",
+      "merkmale": "roter Pulli, gelber Schal",
+      "schluessel": "papa",
+      "aussehen": {
+        "alter": "erwachsen",
+        "groesse": 1.0,
+        "haut": "mittel",
+        "haare": "kurz",
+        "haarfarbe": "#4a2c1c",
+        "augenfarbe": "#5a3a22",
+        "oberteil": "#b5533c",
+        "aermel": "lang",
+        "hose": "#3a4a66",
+        "schuhe": "#2a2a30",
+        "extras": [
+          "schal"
+        ],
+        "extra_farbe": "#f2b92e"
+      }
+    },
+    "fx_oma": {
+      "name": "Grandma",
+      "serie": "fixed",
+      "rolle": "Sitzt auf dem Sofa, das weggeworfen wird",
+      "merkmale": "Dutt, lila Kleid",
+      "schluessel": "oma",
+      "aussehen": {
+        "alter": "senior",
+        "groesse": 0.9,
+        "haut": "hell",
+        "haare": "dutt",
+        "haarfarbe": "weiss",
+        "augenfarbe": "#6a5a8a",
+        "oberteil": "#a05a8a",
+        "aermel": "lang",
+        "unterteil": "rock",
+        "hose": "#6a4a78",
+        "schuhe": "#4a3a4a",
+        "extras": [
+          "falten",
+          "schal"
+        ],
+        "extra_farbe": "#8fd0c0"
+      }
+    },
+    "fx_buerger": {
+      "name": "Mayor",
+      "serie": "fixed",
+      "rolle": "Bürgermeister",
+      "merkmale": "Zylinder mit Kette",
+      "schluessel": "buerger",
+      "aussehen": {
+        "alter": "erwachsen",
+        "groesse": 1.06,
+        "haut": "dunkel",
+        "haare": "kurz",
+        "haarfarbe": "#1d1a1a",
+        "augenfarbe": "#3a2a1a",
+        "oberteil": "#2a3a5a",
+        "aermel": "lang",
+        "hose": "#20283a",
+        "schuhe": "#16161c",
+        "extras": [
+          "amtshut_kette",
+          "schnurrbart"
+        ]
+      }
+    },
+    "fx_schirm": {
+      "name": "Umbrella",
+      "serie": "fixed",
+      "rolle": "Rosas alter Schirm, führt die Dinge an",
+      "merkmale": "blau-weiß, rotes Herz als Flicken",
+      "schluessel": "schirm",
+      "aussehen": {
+        "koerper": "alt_schirm",
+        "groesse": 1.0
+      }
+    },
+    "fx_kessel": {
+      "name": "Teapot",
+      "serie": "fixed",
+      "rolle": "Teekessel, singt um 3 Uhr Oper",
+      "merkmale": "rot, Goldnaht",
+      "schluessel": "kessel",
+      "aussehen": {
+        "koerper": "alt_kessel"
+      }
+    },
+    "fx_stuhl": {
+      "name": "Chair",
+      "serie": "fixed",
+      "rolle": "Stuhl mit schlechten Witzen",
+      "merkmale": "orange, türkises Kissen",
+      "schluessel": "stuhl",
+      "aussehen": {
+        "koerper": "alt_stuhl"
+      }
+    },
+    "fx_wasch": {
+      "name": "Washing Machine",
+      "serie": "fixed",
+      "rolle": "wütende Waschmaschine",
+      "merkmale": "orange glühende Trommel",
+      "schluessel": "wasch",
+      "aussehen": {
+        "koerper": "alt_waschmaschine",
+        "glut": true
+      }
+    },
+    "fx_kleinuhr": {
+      "name": "Little Clock",
+      "serie": "fixed",
+      "rolle": "erste geflickte Uhr",
+      "merkmale": "Riss im Zifferblatt",
+      "schluessel": "kleinuhr",
+      "aussehen": {
+        "koerper": "alt_uhr",
+        "groesse": 0.5,
+        "riss": true,
+        "farbe": "#a8743a"
+      }
+    },
+    "fx_tuer": {
+      "name": "Door",
+      "serie": "fixed",
+      "rolle": "Werkstatt-Tür, sehr nachtragend („stupid door“)",
+      "merkmale": "rot, Messing-Briefschlitz",
+      "schluessel": "tuer",
+      "aussehen": {
+        "koerper": "alt_tuer"
+      }
     }
   }
 }
