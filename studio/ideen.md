@@ -177,7 +177,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
 
 ### Die 20 Ideen
 
-- [ ] **73 · In This Town, You Can Win a Giant's Strength…** – Teil 2 · Wettkampf mit eigener Wendung · nordisch
+- [x] **73 · In This Town, You Can Win a Giant's Strength…** – Teil 2 · Wettkampf mit eigener Wendung · nordisch – **als 110 „Thor and the Giants“ (2 Teile) umgesetzt, 24.12.2026**
   (Thor) · sofort (Thor-Welle seit dem 18.12.) – nur, wenn beide Teile bis etwa 2.1. fertig sind · Platz 4
   - **Hook (Satz 1, EN):** „In our town, you can win a giant's strength.“ (9 Wörter), danach „Just win one of their
     three games.“ – Bild: ein Steintor so hoch wie der Kirchturm, dahinter ein Riese auf dem Thron, davor ein Mädchen
@@ -243,7 +243,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
     (nicht auf der Schürze – `motiv_text` hat höchstens 3 Zeichen); 🆕 Größen-Freigabe für Riesen, 🆕 Schlangen-Windung,
     🆕 Hammer, 🆕 Becher, 🆕 Lichtstrahl. Groß (L).
 
-- [ ] **74 · Everything I Fix Wakes Up…** – Wendung (Geheimnis) · Stadt-Regel · Grusel light · japanisch (Tsukumogami)
+- [x] **74 · Everything I Fix Wakes Up…** – Wendung (Geheimnis) · Stadt-Regel · Grusel light · japanisch (Tsukumogami) – **als 113 „Everything I Fix Wakes Up“ (2 Teile) umgesetzt, 24.12.2026**
   + eigene Göttin (die Flickerin) · am besten 27.12.–6.1. (Jahresend-Putz)
   - **Hook (Satz 1, EN):** „Everything I fix wakes up.“ (5 Wörter), danach „On New Year's Eve, our town throws out
     everything old.“ – Bild: Rosa flickt mit goldenem Faden einen alten Teekessel; die goldene Naht glüht, der Kessel
@@ -400,7 +400,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
     (Schaukel), `strasse_vorstadt` ✅; Sam = Mensch ✅; 🆕 Himmelswürfel mit Gesicht als Körper (Old Moon, M – geteilt
     mit 84), 🆕 Mondstrahl = `lichtstrahl` (S), 🆕 Spielbrett (S), 🆕 Umzugswagen (oder `auto` ✅).
 
-- [ ] **77 · I Have to Beat the Wind in a Race…** – Wendung (Trick) · Wettrennen gegen einen Gott · griechisch
+- [x] **77 · I Have to Beat the Wind in a Race…** – Wendung (Trick) · Wettrennen gegen einen Gott · griechisch – **als 077 „The Wind Took My Brother“ umgesetzt, 24.12.2026**
   (Atalanta) + eigener Gott (Windbriefträger) · immer (Drachen-Wetter im Herbst und Frühling ideal) · Platz 5
   - **Ersetzt die alte Atlas-Idee (23.12.):** Den Himmel tragen ist in der Nische besetzt – „The Sky Must Be Held Up
     😱“ (Klötzchen, 26.10., 13,4 Mio.), „The Giant Holds Up Our Sky🗿“ (mxshorts, 20.12., 4,05 Mio.: „a giant has been
@@ -873,7 +873,7 @@ technische Skizzen der ersten Teile im Paket 081, Abschnitt 15):
     grüner `haut` #6fbf73 ✅ + 🆕 Panzer + 🆕 Schale); 🆕 Mini-Schale unter Sams Kappe (Panzer und Schalen als
     Accessoires, je S); Stampfer `anime_druckwelle` ✅, Verbeugung `verbeugen` ✅. Teil 2 braucht fast nichts Neues.
 
-- [ ] **86 · In This World, the Gods Only Lend You Powers…** – Wendung (Geheimnis, gefühlvoll) · geerbte Kraft ·
+- [x] **86 · In This World, the Gods Only Lend You Powers…** – Wendung (Geheimnis, gefühlvoll) · geerbte Kraft · – **als 107 „Red Letter“ (2 Teile) umgesetzt, Geschichte geändert, 24.12.2026**
   eigene Götter (Himmels-Zwölf) · immer · Nachrücker (Pilot der Brief-Reihe)
   - **Hook (Satz 1, EN):** „The gods only lend us our powers.“ (7 Wörter), danach „On your sixteenth birthday, a red
     letter asks for it back.“ – Bild: ein roter Brief mit goldenem Kronen-Siegel fällt in einem roten Lichtstrahl in
