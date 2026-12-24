@@ -32,7 +32,7 @@
 
 ## Danach
 - Ideen 80 (Hermes), 87, 89, 90, 91, 92; Lebenstipps: Mikrowellen-Ring, Reißverschluss, Schraube, Glasdeckel.
-- Neuer Tageslauf (2× am Tag), alten pausierten Auftrag löschen.
+- Tageslauf läuft automatisch (täglich ca. 10:47 und 19:47 Uhr, Sitzung „Rryum Tageslauf“); er macht nur etwas, wenn 20 h kein Video kam.
 
 ## Offen / wartet auf den Besitzer
 - Google verbinden (zusammen am PC), Entscheidung „Für Kinder“: ja oder nein.
