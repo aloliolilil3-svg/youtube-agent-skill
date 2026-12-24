@@ -88,7 +88,7 @@ export function baueDing(ctx, a, S) {
     },
     setzeGesicht(P0, t) {
       const P = gesicht.setze(P0, t), sq = 0.022 * Math.min(1, P.mund_offen * 1.4); sym.zeige(P, t); koerper.scale.set(1 - sq * 0.6, 1 + sq, 1 - sq * 0.6);
-      const k = P.farbe_ton ? clamp((P.farbe_ton_staerke || 0) * 0.85) : 0; if (k > 0.001) ton.set(hex(P.farbe_ton));
+      const k = P.farbe_ton ? clamp((P.farbe_ton_staerke || 0) * (S.ton ?? 0.85)) : 0; if (k > 0.001) ton.set(hex(P.farbe_ton));
       for (const q of haut) { q.color.copy(q.userData.basis); if (k > 0.001) q.color.lerp(ton, k); }
       if (T.zeit) T.zeit(t, P, pose);
     },

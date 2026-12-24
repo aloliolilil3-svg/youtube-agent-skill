@@ -3,7 +3,7 @@
 import { hex, hellig } from '../farben.js';
 import { kiste, kugel, zylinder, torus, material, canvasTextur, dach } from '../bibliothek/lebens_bau.js';
 import { ding, F, Z, J, rnd } from './lebens_dinge.js';
-import { stoff, flaeche, netz, weich, ball, ring, dreh, schlauch, kontakt, spow, misch, sanft, klemm, STRUKTUR } from '../bibliothek/lebens_studio.js';
+import { stoff, flaeche, netz, weich, ball, ring, dreh, schlauch, kontakt, spow, misch, sanft, klemm, STRUKTUR, kugelflaeche } from '../bibliothek/lebens_studio.js';
 const PI = Math.PI, W = (werte, standard, beschreibung) => ({ typ: 'wahl', werte, standard, beschreibung });
 const rohr = (THREE, punkte, r, mat, zu = false, n = 40) => { const m = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(punkte.map((p) => new THREE.Vector3(...p)), zu), n, r, 8, zu), mat); m.castShadow = m.receiveShadow = true; return m; };
 
@@ -78,20 +78,21 @@ ding('ding_milch', ['talking_milk'], 'Milchtüte mit Giebel, Aufdruck MILK und G
 });
 ding('ding_brot', ['talking_bread'], 'Toastbrot-Scheibe mit Gesicht; „alt“ = grauer Opa mit weißem Bart, buschigen Brauen, Brille und Krückstock (Brot aus dem Kühlschrank).', { farbe: F('#f3d59b', 'Krume'), kruste: F('#b06a2c', 'Kruste'), alt: J(false, 'altbacken: Opa-Brot') }, {
   geometrie: (g) => ({ b: 0.92 * g, h: 1.0 * g, t: 0.34 * g, gb: 0.66 * g, gh: 0.5 * g, gy: 0.52 * g, gz: 0.182 * g, armY: 0.46 * g, beinX: 0.17 * g }),
-  baue({ g, a, add, gr, koerper, eigen }) {
+  baue({ THREE, g, a, add, gr, koerper, eigen }) {
     const alt = !!a.alt, mk = material(alt ? '#8b8178' : hex(a.kruste, '#b06a2c'), { rau: 0.95 }), mi = eigen(alt ? '#cfc6b4' : hex(a.farbe, '#f3d59b'), { rau: 1 });
-    for (const [m, d, t, z] of [[mk, 0, 0.34, 0], [mi, 0.07, 0.35, 0.005]]) { add(kiste((0.8 - d) * g, (0.8 - d) * g, t * g, '#fff', { rund: 0.07 * g, material: m }), 0, 0.42 * g, z * g); add(kiste((0.94 - d) * g, (0.42 - d) * g, t * g, '#fff', { rund: 0.15 * g, material: m }), 0, 0.78 * g, z * g); }
+    const toast = (k, t, r) => { const S = new THREE.Shape(), q = 0.47, X = (x) => x * k * g, Y = (y) => (q + (y - q) * k) * g; S.moveTo(X(-0.33), Y(0.02)); S.lineTo(X(0.33), Y(0.02)); S.quadraticCurveTo(X(0.4), Y(0.02), X(0.4), Y(0.1)); S.lineTo(X(0.385), Y(0.55)); S.bezierCurveTo(X(0.52), Y(0.62), X(0.52), Y(0.93), X(0.27), Y(0.955)); S.bezierCurveTo(X(0.13), Y(0.965), X(0.1), Y(0.925), 0, Y(0.925)); S.bezierCurveTo(X(-0.1), Y(0.925), X(-0.13), Y(0.965), X(-0.27), Y(0.955)); S.bezierCurveTo(X(-0.52), Y(0.93), X(-0.52), Y(0.62), X(-0.385), Y(0.55)); S.lineTo(X(-0.4), Y(0.1)); S.quadraticCurveTo(X(-0.4), Y(0.02), X(-0.33), Y(0.02)); const G2 = new THREE.ExtrudeGeometry(S, { depth: (t - 2 * r) * g, bevelEnabled: true, bevelThickness: r * g, bevelSize: r * 0.6 * g, bevelSegments: 8, curveSegments: 20 }); G2.translate(0, 0, -(t - 2 * r) * g / 2); return G2; };
+    mk.roughness = 0.6; add(netz(toast(0.98, 0.34, 0.1), mk)); add(netz(toast(0.84, 0.362, 0.03), mi));
     if (alt) { const w = material('#ffffff', { rau: 1 }); for (let i = 0; i < 15; i++) { const u = (i / 14 - 0.5) * 2, o = kugel((0.09 + 0.03 * rnd(i)) * g, '#fff', { detail: 1, material: w }); add(o, u * 0.32 * g, (0.24 - 0.13 * (1 - u * u) + 0.06 * (i % 2)) * g, 0.2 * g); } for (const s of [-1, 1]) { for (let i = 0; i < 3; i++) add(kugel(0.05 * g, '#fff', { detail: 1, material: w }), s * (0.08 + i * 0.065) * g, (0.76 - 0.012 * i * i) * g, 0.2 * g); const br = torus(0.115 * g, 0.014 * g, '#3a3a44', { metall: 0.4, rau: 0.4 }); add(br, s * 0.135 * g, 0.555 * g, 0.205 * g); } add(kiste(0.07 * g, 0.018 * g, 0.018 * g, '#3a3a44'), 0, 0.57 * g, 0.21 * g);
       for (let i = 0; i < 8; i++) add(kiste(0.012 * g, (0.05 + 0.06 * rnd(i)) * g, 0.004 * g, '#8b8178'), (rnd(i + 5) - 0.5) * 0.6 * g, (0.3 + 0.55 * rnd(i + 9)) * g, 0.183 * g); const st = gr(koerper, 0.62 * g, -0.2 * g, 0.12 * g); const s1 = zylinder(0.03 * g, 0.03 * g, 0.72 * g, '#7a4a2a', { segmente: 10, rau: 0.8 }); s1.position.y = 0.36 * g; st.add(s1); const kr = torus(0.09 * g, 0.03 * g, '#7a4a2a', { rau: 0.8 }); kr.position.set(-0.08 * g, 0.72 * g, 0); st.add(kr); }
   },
 });
 ding('ding_tomate', ['talking_tomato'], 'Tomate mit gewölbtem Gesicht und grünem Stern.', { farbe: F('#e5352b', 'Farbe'), blaetter: F('#3f9a3f', 'Blätter') }, {
-  geometrie: (g) => ({ b: 0.86 * g, h: 0.8 * g, t: 0.84 * g, gb: 0.6 * g, gh: 0.46 * g, gy: 0.4 * g, gz: 0.42 * g, armY: 0.4 * g, armL: 0.32 * g }),
+  gesicht: ({ a, g }) => ({ haut: hex(a.farbe, '#e5352b'), lid: hellig(hex(a.farbe, '#e5352b'), -0.08), flaeche: kugelflaeche(0.43 * g, 0.92), augen: { x: 0.125 * g, y: 0.055 * g, r: 0.095 * g }, mund: { y: -0.105 * g, g: 1.35 } }),
+  geometrie: (g) => ({ b: 0.86 * g, h: 0.8 * g, t: 0.84 * g, gb: 0.6 * g, gh: 0.46 * g, gy: 0.4 * g, gz: 0.43 * g, armY: 0.4 * g, armL: 0.32 * g }),
   baue({ THREE, g, a, add, gr, koerper, eigen, gesicht }) {
-    const r = 0.43 * g, m = eigen(hex(a.farbe, '#e5352b'), { rau: 0.28 }), k = add(new THREE.Mesh(new THREE.SphereGeometry(r, 36, 26), m), 0, 0.4 * g, 0); k.scale.y = 0.92; k.castShadow = k.receiveShadow = true;
-    const p = new THREE.Mesh(new THREE.SphereGeometry(r * 1.012, 24, 20, PI / 2 - 0.78, 1.56, PI / 2 - 0.62, 1.24), gesicht.mesh.material); p.renderOrder = 2; p.scale.y = 0.92; add(p, 0, 0.4 * g, 0);
-    const bl = gr(koerper, 0, 0.78 * g, 0), mb = material(hex(a.blaetter, '#3f9a3f'), { rau: 0.8 }); for (let i = 0; i < 6; i++) { const q = gr(bl); q.rotation.y = i * PI / 3; const b = kiste(0.09 * g, 0.022 * g, 0.26 * g, '#fff', { rund: 0.01 * g, material: mb }); b.position.set(0, 0.01 * g, 0.13 * g); b.rotation.x = 0.35; q.add(b); } const st = zylinder(0.03 * g, 0.04 * g, 0.16 * g, '#fff', { segmente: 8, material: mb }); st.position.y = 0.07 * g; bl.add(st);
-    return { gesichtPlatziert: true };
+    const r = 0.43 * g, m = eigen(hex(a.farbe, '#e5352b'), { rau: 0.18, lack: 1, spiegel: 0.8 }), k = add(new THREE.Mesh(new THREE.SphereGeometry(r, 56, 40), m), 0, 0.4 * g, 0); k.scale.y = 0.92; k.castShadow = k.receiveShadow = true;
+    const bl = gr(koerper, 0, 0.78 * g, 0), mb = material(hex(a.blaetter, '#3f9a3f'), { rau: 0.8 }); for (let i = 0; i < 6; i++) { const q = gr(bl); q.rotation.y = i * PI / 3; const b = weich(0.11 * g, 0.026 * g, 0.29 * g, mb, 0.9, 1, 20); b.position.set(0, 0.01 * g, 0.13 * g); b.rotation.x = 0.35; q.add(b); } const st = zylinder(0.03 * g, 0.04 * g, 0.16 * g, '#fff', { segmente: 8, material: mb }); st.position.y = 0.07 * g; bl.add(st);
+    void gesicht;
   },
 });
 ding('ding_flasche', ['talking_bottle'], 'Flasche mit Gesicht: „form“ ketchup (rot, weiße Kappe), gel (durchsichtige Handgel-Flasche mit Pumpe), spray (Sprühkopf). „text“ = Etikett unter dem Gesicht.', { form: W(['ketchup', 'gel', 'spray'], 'ketchup', 'Art der Flasche'), farbe: F('#d9342b', 'Farbe'), text: { typ: 'text', max_laenge: 14, standard: 'KETCHUP', beschreibung: 'Etikett' } }, {

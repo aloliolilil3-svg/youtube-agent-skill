@@ -17,6 +17,26 @@ registriereLicht({ name: 'lebens_studio_dunkel', aliase: ['studio_boese'], besch
   hemi_himmel: '#8a86d8', hemi_boden: '#3a2036', hemi_staerke: 0.4, fuell_farbe: '#a9a4ff', fuell_staerke: 0.3, nebel_farbe: '#241d3a', nebel_nah: 20, nebel_fern: 90,
   bloom_staerke: 0.22, bloom_radius: 0.6, bloom_schwelle: 0.9, lampen: 0.35, waerme: -0.05, saettigung: 1.1, kontrast: 1.1, vignette: 0.45, fenster_himmel: '#5a5a9a' } });
 
+registriereLicht({ name: 'lebens_nacht', aliase: ['studio_nacht'], beschreibung: 'Trickfilm-Studio, Nacht: Mondblau mit warmem Restlicht, Gesichter gut lesbar.', werte: {
+  himmel_oben: '#0f1738', himmel_horizont: '#2a3a6e', himmel_unten: '#1a1c38', sonne_farbe: '#9fbcff', sonne_staerke: 1.5, sonne_hoehe: 40, sonne_richtung: -45, sonne_glanz: 0.2,
+  hemi_himmel: '#7f97e0', hemi_boden: '#2c2440', hemi_staerke: 0.42, fuell_farbe: '#ffcf94', fuell_staerke: 0.55, nebel_farbe: '#1b2244', nebel_nah: 30, nebel_fern: 140,
+  bloom_staerke: 0.16, bloom_radius: 0.6, bloom_schwelle: 0.95, lampen: 0.6, waerme: -0.04, saettigung: 1.12, kontrast: 1.06, vignette: 0.42, fenster_himmel: '#4a66b8' } });
+registriereLicht({ name: 'lebens_wintertag', aliase: ['studio_winter'], beschreibung: 'Trickfilm-Studio, Wintermorgen: tiefe warme Sonne, blaue Schatten, blauer Himmel.', werte: {
+  himmel_oben: '#5f9fe6', himmel_horizont: '#ffe2c4', himmel_unten: '#c9dcf0', sonne_farbe: '#ffd9a6', sonne_staerke: 2.2, sonne_hoehe: 30, sonne_richtung: -42, sonne_glanz: 0.3,
+  hemi_himmel: '#bcd8ff', hemi_boden: '#8fa6c8', hemi_staerke: 0.42, fuell_farbe: '#cfe2ff', fuell_staerke: 0.35, nebel_farbe: '#cfe0f2', nebel_nah: 14, nebel_fern: 60,
+  bloom_staerke: 0.12, bloom_radius: 0.6, bloom_schwelle: 0.98, lampen: 0.5, waerme: 0.02, saettigung: 1.15, kontrast: 1.08, vignette: 0.3, fenster_himmel: '#ffe9c0' } });
+registriereLicht({ name: 'lebens_hitze', aliase: ['studio_hitze'], beschreibung: 'Trickfilm-Studio, Hitze: tiefes Orange, starke warme Sonne.', werte: {
+  himmel_oben: '#ff9a4a', himmel_horizont: '#ffc070', himmel_unten: '#c8602a', sonne_farbe: '#ff9440', sonne_staerke: 2.6, sonne_hoehe: 36, sonne_richtung: 38, sonne_glanz: 0.4,
+  hemi_himmel: '#ffb070', hemi_boden: '#8a3a1a', hemi_staerke: 0.34, fuell_farbe: '#ff8040', fuell_staerke: 0.4, nebel_farbe: '#e0803a', nebel_nah: 30, nebel_fern: 160,
+  bloom_staerke: 0.16, bloom_radius: 0.6, bloom_schwelle: 0.96, lampen: 0.35, waerme: 0.2, saettigung: 1.15, kontrast: 1.06, vignette: 0.36, fenster_himmel: '#ffcf90' } });
+
+/** Platte mit runden Ecken (Mitte = Ursprung): Breite, Höhe, Dicke, Eckradius, Kantenrundung. */
+export function tafel(b, h, t, r, m, k = Math.min(t * 0.45, r * 0.7)) { return netz(merke(`tafel|${b}|${h}|${t}|${r}|${k}`, () => { const S = new THREE.Shape(), B2 = b / 2 - k, H2 = h / 2 - k, q = Math.max(0.001, r - k); S.moveTo(-B2 + q, -H2); S.lineTo(B2 - q, -H2); S.absarc(B2 - q, -H2 + q, q, -PI / 2, 0); S.lineTo(B2, H2 - q); S.absarc(B2 - q, H2 - q, q, 0, PI / 2); S.lineTo(-B2 + q, H2); S.absarc(-B2 + q, H2 - q, q, PI / 2, PI); S.lineTo(-B2, -H2 + q); S.absarc(-B2 + q, -H2 + q, q, PI, 1.5 * PI); const g = new THREE.ExtrudeGeometry(S, { depth: Math.max(0.001, t - 2 * k), bevelEnabled: true, bevelThickness: k, bevelSize: k, bevelSegments: 8, curveSegments: 14 }); g.translate(0, 0, -(t - 2 * k) / 2); return g; }), m); }
+/** Gesichtsfläche auf einem weichen Kasten (Superellipsoid wie weich(2a, 2b, 2c, …, e, e2)); y0 = Höhe der Gesichtsmitte über der Kastenmitte. */
+export const weichflaeche = (a, b, c, e, e2 = e, y0 = 0) => (x, y) => { const v = Math.max(0, 1 - Math.abs((y + y0) / b) ** (2 / e)) ** (e / e2) - Math.abs(x / a) ** (2 / e2); return c * (Math.max(0.02, v) ** (e2 / 2) - 1); };
+/** Gesichtsfläche auf einer Kugel (Radius r, Streckung sy/sz): z relativ zum vordersten Punkt. */
+export const kugelflaeche = (r, sy = 1, sz = 1) => (x, y) => sz * (Math.sqrt(Math.max(r * r * 0.05, r * r - x * x - (y / sy) ** 2)) - r);
+
 /** Studio-Umgebung (Panorama, HDR) nur zum Spiegeln: Fenster links vorn, Leuchtband oben, kühle Kante hinten rechts. */
 let ENV = null;
 export function umgebung() {
