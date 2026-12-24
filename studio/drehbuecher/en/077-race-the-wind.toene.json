@@ -1,4 +1,594 @@
 {
- "aus": [],
- "dazu": []
+ "aus": [
+  "ortswechsel:*",
+  "schnitt:*",
+  "effekt:*",
+  "kamera:*",
+  "auto:*",
+  "aktion:*",
+  "licht:*",
+  "ort:*"
+ ],
+ "dazu": [
+  {
+   "zeit": 0.02,
+   "geraeusch": "tiefdroehn",
+   "staerke": 1.0
+  },
+  {
+   "zeit": 0.05,
+   "geraeusch": "wind",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S01~wind-0.08",
+   "geraeusch": "bruellen",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S02~took-0.1",
+   "geraeusch": "wusch",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S02~brother",
+   "geraeusch": "bumm",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S03~picks-0.1",
+   "geraeusch": "gong",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S04-0.05",
+   "geraeusch": "trippeln",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S05-0.05",
+   "geraeusch": "wusch",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S06-0.05",
+   "geraeusch": "tada",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S07-0.05",
+   "geraeusch": "wusch",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S07+0.1",
+   "geraeusch": "fehler",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S08~leaves-0.1",
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S08~shoes",
+   "geraeusch": "ticken",
+   "staerke": 0.4
+  },
+  {
+   "zeit": "S09~me-0.05",
+   "geraeusch": "bumm",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S10~slowest-0.1",
+   "geraeusch": "fehler",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S10-0.05",
+   "geraeusch": "trippeln",
+   "staerke": 0.3
+  },
+  {
+   "zeit": "S11~passed-0.1",
+   "geraeusch": "wusch_lang",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S12~good-0.1",
+   "geraeusch": "boing",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S13~know-0.1",
+   "geraeusch": "pling",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S14~eats",
+   "geraeusch": "knall",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S14~eats+0.15",
+   "geraeusch": "wind",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S15~breaks-0.05",
+   "geraeusch": "knarren",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S15~breaks+0.15",
+   "geraeusch": "platsch",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S16-0.05",
+   "geraeusch": "wind",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S17-0.05",
+   "geraeusch": "uhrschlag",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S17~one",
+   "geraeusch": "ticken",
+   "staerke": 0.4
+  },
+  {
+   "zeit": "S18-0.1",
+   "geraeusch": "knarren",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S18~fell",
+   "geraeusch": "papier",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S19~stood-0.1",
+   "geraeusch": "licht_aus",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S19~still",
+   "geraeusch": "tropfen",
+   "staerke": 0.4
+  },
+  {
+   "zeit": "S20~picked-0.1",
+   "geraeusch": "schimmer",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S20~gently-0.2",
+   "geraeusch": "papier",
+   "staerke": 0.4
+  },
+  {
+   "zeit": "S21~carried-0.1",
+   "geraeusch": "wind",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S22~writing-0.1",
+   "geraeusch": "kratzen",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S22~started",
+   "geraeusch": "kratzen",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S23-0.05",
+   "geraeusch": "tada",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S24-0.05",
+   "geraeusch": "bumm",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S25-0.05",
+   "geraeusch": "bumm",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S26-0.05",
+   "geraeusch": "bumm",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S27-0.05",
+   "geraeusch": "wusch_lang",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S27~before",
+   "geraeusch": "pling",
+   "staerke": 0.4
+  },
+  {
+   "zeit": "S28~backwards-0.2",
+   "geraeusch": "wusch",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S29~laugh-0.1",
+   "geraeusch": "kichern",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S30~dropped",
+   "geraeusch": "papier",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S31-0.05",
+   "geraeusch": "wusch",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S31~stopped",
+   "geraeusch": "scheppern",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S31~stopped+0.12",
+   "geraeusch": "schockwelle",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S31~sea-0.1",
+   "geraeusch": "platsch",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S31~tipped-0.05",
+   "geraeusch": "platsch",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S32~highest-0.2",
+   "geraeusch": "papier",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S33-0.05",
+   "geraeusch": "wusch_lang",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S34-0.05",
+   "geraeusch": "plopp",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S35-0.05",
+   "geraeusch": "wusch",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S35~bottom-0.2",
+   "geraeusch": "blasen",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S36-0.05",
+   "geraeusch": "plopp",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S37-0.05",
+   "geraeusch": "wusch_lang",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S37~moon-0.05",
+   "geraeusch": "blitz_zing",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S38~walked-0.1",
+   "geraeusch": "trippeln",
+   "staerke": 0.35
+  },
+  {
+   "zeit": "S39~sandwich-0.1",
+   "geraeusch": "knusper",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S39~sandwich+0.35",
+   "geraeusch": "knusper",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S40~step",
+   "geraeusch": "herzschlag",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S40~dark-0.12",
+   "geraeusch": "licht_aus",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S41~back-0.1",
+   "geraeusch": "tiefdroehn",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S41~wind",
+   "geraeusch": "wind",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S42~laughing-0.1",
+   "geraeusch": "gong",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S43~opened-0.1",
+   "geraeusch": "bruellen",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S43~house-0.1",
+   "geraeusch": "bumm",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S44~letter-0.3",
+   "geraeusch": "papier",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S44~left",
+   "geraeusch": "herzschlag",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S45-0.05",
+   "geraeusch": "papier",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S45~brother-0.05",
+   "geraeusch": "schimmer",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S46~started-0.05",
+   "geraeusch": "wackeln",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S46~shake",
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S47~thousand-0.2",
+   "geraeusch": "pfiff_echo",
+   "staerke": 0.35
+  },
+  {
+   "zeit": "S47~voices",
+   "geraeusch": "rauch",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S48~name-0.15",
+   "geraeusch": "magie",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S49-0.05",
+   "geraeusch": "ticken",
+   "staerke": 0.4
+  },
+  {
+   "zeit": "S49~understood",
+   "geraeusch": "tropfen",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S50-0.08",
+   "geraeusch": "wusch_lang",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S50~letters",
+   "geraeusch": "papier",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S51~my-0.1",
+   "geraeusch": "herz",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S51~handwriting",
+   "geraeusch": "schimmer",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S52-0.08",
+   "geraeusch": "wusch",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S53~was-0.1",
+   "geraeusch": "schockwelle",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S53~was+0.1",
+   "geraeusch": "magie",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S54~all-0.1",
+   "geraeusch": "bumm",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S55~running-0.2",
+   "geraeusch": "trippeln",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S56~nobody-0.1",
+   "geraeusch": "tiefdroehn",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S56~waited",
+   "geraeusch": "tropfen",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S57~kids",
+   "geraeusch": "plumps",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S58~waited-0.1",
+   "geraeusch": "ticken",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S58~waited+0.35",
+   "geraeusch": "ticken",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S59~hand-0.2",
+   "geraeusch": "schimmer",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S60-0.05",
+   "geraeusch": "trippeln",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S60~line-0.1",
+   "geraeusch": "feuerwerk",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S60~line",
+   "geraeusch": "tada",
+   "staerke": 0.8
+  },
+  {
+   "zeit": "S61~fell-0.2",
+   "geraeusch": "wind",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S61~fell+0.1",
+   "geraeusch": "stein",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S62~stepped",
+   "geraeusch": "plumps",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S62~stepped+0.2",
+   "geraeusch": "plumps",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S62~stepped+0.4",
+   "geraeusch": "plumps",
+   "staerke": 0.6
+  },
+  {
+   "zeit": "S62~shoes-0.05",
+   "geraeusch": "tada",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S63~looked-0.1",
+   "geraeusch": "herz",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S64~slow-0.1",
+   "geraeusch": "bonk",
+   "staerke": 0.9
+  },
+  {
+   "zeit": "S65-0.05",
+   "geraeusch": "ticken",
+   "staerke": 0.4
+  },
+  {
+   "zeit": "S65~letter-0.1",
+   "geraeusch": "knarren",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S66~dripping-0.1",
+   "geraeusch": "tropfen",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S66~wet",
+   "geraeusch": "tropfen",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S67-0.05",
+   "geraeusch": "papier",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S67~race",
+   "geraeusch": "platsch",
+   "staerke": 0.5
+  },
+  {
+   "zeit": "S68~turn-0.15",
+   "geraeusch": "blasen",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S68~turn+0.1",
+   "geraeusch": "gong",
+   "staerke": 0.7
+  },
+  {
+   "zeit": "S69-0.05",
+   "geraeusch": "tiefdroehn",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S69~sea-0.05",
+   "geraeusch": "platsch",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S69~sea+0.5",
+   "geraeusch": "donner",
+   "staerke": 1.0
+  },
+  {
+   "zeit": "S69.ende+1.1",
+   "geraeusch": "kichern",
+   "staerke": 0.9
+  }
+ ]
 }
