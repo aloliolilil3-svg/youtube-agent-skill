@@ -1,0 +1,43 @@
+// Zubehör der Serie „Medusa“ (106): Schlangenhaar, Gorgonen-Flügel und -Zähne, Flügelschuhe, Tarnhelm, Helm der Athena. Eigene Entwürfe nach den alten Sagen.
+import { registriereAccessoire } from '../registry.js';
+import { kiste, material } from '../bau.js';
+import { hellig } from '../farben.js';
+const acc = (name, ort, beschreibung, baue) => registriereAccessoire({ name, ort, beschreibung, baue });
+const leg = (o, x, y, z, rx = 0, ry = 0, rz = 0) => { o.position.set(x, y, z); o.rotation.set(rx, ry, rz); return o; };
+const heften = (o, wo) => { o.userData.anheften = wo; return o; };
+const PI = Math.PI;
+
+/** Eine Schlange aus 5 Klötzen; wächst entlang +Y, schlängelt sich mit der Zeit. */
+function schlange(c, s, f, L, dick, rot) {
+  const { THREE } = c, g = new THREE.Group(), gl = [], n = 5, l = L / n; let p = g;
+  for (let i = 0; i < n; i++) { const j = new THREE.Group(); j.position.y = i ? l : 0; p.add(j); const d = dick * (1 - i * 0.07); j.add(leg(kiste(d, l * 1.16, d, i % 2 ? hellig(f, 0.09) : f, { rund: d * 0.28, rau: 0.6 }), 0, l * 0.5, 0)); gl.push(j); p = j; }
+  const k = new THREE.Group(); k.position.y = l; p.add(k); const d = dick;
+  k.add(leg(kiste(d * 1.5, d * 1.05, d * 1.8, f, { rund: d * 0.35, rau: 0.55 }), 0, d * 0.4, d * 0.35));
+  for (const v of [-1, 1]) { k.add(leg(kiste(d * 0.46, d * 0.5, d * 0.3, '#fff6c8', { rund: d * 0.12, rau: 0.3 }), v * d * 0.46, d * 0.86, d * 0.95), leg(kiste(d * 0.14, d * 0.38, d * 0.1, '#1a1410', { rund: d * 0.04 }), v * d * 0.44, d * 0.86, d * 1.12)); }
+  const z = leg(kiste(d * 0.2, d * 0.07, d * 0.95, '#ff4f6a', { rund: 0.004 }), 0, d * 0.22, d * 1.6); k.add(z);
+  if (rot) { for (const v of [-1, 1]) k.add(leg(kiste(d * 0.7, d * 0.55, d * 0.3, '#d8322c', { rund: d * 0.1 }), v * d * 0.42, -d * 0.35, d * 0.5, 0, 0, v * 0.5)); k.add(leg(kiste(d * 0.34, d * 0.36, d * 0.4, '#ffd23f', { rund: d * 0.08 }), 0, -d * 0.35, d * 0.55)); }
+  return { g, gl, k, z };
+}
+const schlangenhaar = (mitKevin) => (c, o) => {
+  const k = o.kopf, s = k.h / 0.52, g = new c.THREE.Group(), y = k.mitte + k.h * 0.44, S = [];
+  g.add(leg(kiste(k.b * 1.05, k.h * 0.17, k.t * 1.05, hellig(o.farbe, -0.12), { rund: 0.05 * s, rau: 0.7 }), 0, y + 0.02 * s, 0), leg(kiste(k.b * 1.05, k.h * 0.75, k.t * 0.2, hellig(o.farbe, -0.12), { rund: 0.05 * s, rau: 0.7 }), 0, k.mitte + 0.02 * s, -k.t * 0.48));
+  const P = [[-0.4, 0.36, 0.62, 0.45, 0.36, 1], [-0.13, 0.4, 0.18, 0.4, 0.42], [0.14, 0.4, -0.2, 0.42, 0.4], [0.4, 0.34, -0.66, 0.4, 0.38], [-0.48, 0, 1.12, 0.1, 0.46], [0.48, 0, -1.12, 0.1, 0.46], [-0.24, 0, 0.42, 0, 0.5], [0.02, 0, 0.02, 0.05, 0.54], [0.26, 0, -0.44, 0, 0.5], [-0.5, -0.32, 1.75, 0, 0.5], [0.5, -0.32, -1.75, 0, 0.5], [-0.3, -0.4, 0.75, -0.35, 0.46], [0.3, -0.4, -0.75, -0.35, 0.46]];
+  P.forEach(([x, z, rz, rx, L, kv], i) => { const kev = kv && mitKevin; const q = schlange(c, s, kev ? '#f08a24' : hellig(o.farbe, ((i * 7) % 5 - 2) * 0.05), L * s * 1.02, (kev ? 0.092 : 0.08) * s, kev); q.g.position.set(x * k.b, y - (Math.abs(rz) > 1.5 ? 0.12 : 0) * s, z * k.t); q.g.rotation.set(rx, 0, rz); g.add(q.g); S.push([q, i * 1.7, kev ? 1.25 : 1, rz]); });
+  g.userData.animiere = (t) => { for (const [q, p, m, rz] of S) { q.gl.forEach((j, i) => { j.rotation.z = Math.sin(t * 2.6 * m + p - i * 0.95) * (0.16 + i * 0.07) * m + (Math.abs(rz) > 1 && i ? Math.sign(rz) * -0.1 : 0); j.rotation.x = Math.sin(t * 2.0 * m + p * 1.3 - i * 0.8) * 0.13; }); const u = (t * 0.9 * m + p * 0.37) % 1; q.z.scale.z = u < 0.22 ? 1 : 0.05; q.k.rotation.y = Math.sin(t * 1.4 + p) * 0.4; } };
+  g.userData.animiere(0); return g;
+};
+acc('schlangenhaar', 'kopf', 'Dreizehn lebendige Block-Schlangen statt Haaren, die sich schlängeln und züngeln (Medusa); vorn links „Kevin“ in Orange mit roter Fliege. Farbe: extra_farbe.', schlangenhaar(true));
+acc('schlangenhaar_wild', 'kopf', 'Schlangenhaar ohne „Kevin“ (die Schwestern der Medusa); Farbe: extra_farbe.', schlangenhaar(false));
+acc('gorgonenfluegel', 'koerper', 'Zwei goldbraune Fledermaus-Flügel mit Krallen (die unsterblichen Schwestern der Medusa).', (c, o) => {
+  const s = o.masse.skala, T = o.masse.torso, g = new c.THREE.Group(), F = []; for (const v of [-1, 1]) { const w = new c.THREE.Group(); w.position.set(v * 0.1 * s, T.h * 0.8, -T.t / 2 - 0.05 * s); for (let i = 0; i < 4; i++) { const a = 0.55 + i * 0.42, L = (1.02 - i * 0.12) * s; w.add(leg(kiste(0.05 * s, L, 0.06 * s, '#8a5a1c', { rund: 0.02 * s }), v * Math.sin(a) * L * 0.5, Math.cos(a) * L * 0.5, 0, 0, 0, -v * a), leg(kiste(0.27 * s, L * 0.86, 0.025 * s, i % 2 ? '#d99a34' : '#c98524', { rund: 0.02 * s, rau: 0.8 }), v * Math.sin(a + 0.2) * L * 0.46, Math.cos(a + 0.2) * L * 0.46, -0.02 * s, 0, 0, -v * (a + 0.2))); } g.add(w); F.push([w, v]); }
+  g.userData.animiere = (t) => { for (const [w, v] of F) w.rotation.y = v * (0.25 + Math.sin(t * 2.4) * 0.22); }; g.userData.animiere(0); return g;
+});
+acc('hauer', 'kopf', 'Zwei kleine Eberzähne am Unterkiefer (Gorgonen).', (c, o) => { const k = o.kopf, g = new c.THREE.Group(); for (const v of [-1, 1]) g.add(leg(kiste(k.b * 0.07, k.h * 0.16, k.t * 0.07, '#fff6e0', { rund: 0.012 }), v * k.b * 0.2, k.mitte - k.h * 0.27, k.t * 0.53, 0, 0, v * 0.12)); return g; });
+acc('fluegelschuhe', 'koerper', 'Goldene Sandalen mit flatternden weißen Flügeln (Perseus).', (c, o) => {
+  const m = o.masse, s = m.skala, teile = new c.THREE.Group(), F = []; for (const [v, wo] of [[-1, 'bein_r'], [1, 'bein_l']]) { const g = new c.THREE.Group(), y = -m.bein.l + 0.12 * s; g.add(leg(kiste(m.bein.b * 1.12, 0.06 * s, m.bein.t * 1.15, '#f0b83c', { rund: 0.02 * s, metall: 0.4, rau: 0.4 }), 0, y + 0.1 * s, 0)); const w = new c.THREE.Group(); w.position.set(v * m.bein.b * 0.55, y + 0.08 * s, -0.03 * s); for (let i = 0; i < 3; i++) w.add(leg(kiste(0.03 * s, 0.09 * s, (0.3 - i * 0.06) * s, i % 2 ? '#e8eef8' : '#ffffff', { rund: 0.012 * s }), v * i * 0.012 * s, i * 0.07 * s, -(0.15 - i * 0.02) * s, 0.35 + i * 0.12, 0, 0)); g.add(w); F.push([w, v]); teile.add(heften(g, wo)); }
+  teile.userData.animiere = (t) => { for (const [w, v] of F) w.rotation.y = -v * (0.95 + Math.sin(t * 22) * 0.4); }; teile.userData.animiere(0); return teile;
+});
+acc('tarnhelm', 'kopf', 'Dunkler Helm des Totenkönigs mit violettem Glimmen; das Gesicht bleibt frei (Perseus).', (c, o) => { const k = o.kopf, g = new c.THREE.Group(), y = k.mitte + k.h * 0.4, D = '#2c2a44', e = { rund: 0.03, metall: 0.45, rau: 0.35 }; g.add(leg(kiste(k.b * 1.14, k.h * 0.36, k.t * 1.14, D, e), 0, y + k.h * 0.06, 0), leg(kiste(k.b * 1.14, k.h * 0.8, k.t * 0.3, D, e), 0, k.mitte, -k.t * 0.43), leg(kiste(k.b * 1.18, k.h * 0.07, k.t * 1.18, '#b48cff', { rund: 0.01, leuchten: 0.7, leucht_farbe: '#9a5cff' }), 0, y - k.h * 0.1, 0)); for (const v of [-1, 1]) g.add(leg(kiste(k.b * 0.1, k.h * 0.6, k.t * 0.5, D, e), v * k.b * 0.54, k.mitte + k.h * 0.02, k.t * 0.1)); for (let i = 0; i < 6; i++) g.add(leg(kiste(k.b * 0.13, k.h * 0.26, k.t * 0.2, i % 2 ? '#7a4fd8' : '#9a6cff', { rund: 0.02 }), 0, y + k.h * (0.36 - Math.abs(i - 1.5) * 0.035), k.t * (0.45 - i * 0.2))); return g; });
+acc('athenahelm', 'kopf', 'Hoher Helm mit Helmbusch, nach oben geschoben (Göttin Athena); Farbe: extra_farbe.', (c, o) => { const k = o.kopf, g = new c.THREE.Group(), y = k.mitte + k.h * 0.42, f = o.farbe, e = { rund: 0.03, metall: 0.35, rau: 0.4 }; g.add(leg(kiste(k.b * 1.13, k.h * 0.34, k.t * 1.13, f, e), 0, y + k.h * 0.08, 0), leg(kiste(k.b * 1.13, k.h * 0.95, k.t * 0.26, f, e), 0, k.mitte - k.h * 0.06, -k.t * 0.45), leg(kiste(k.b * 0.95, k.h * 0.3, k.t * 0.16, hellig(f, 0.08), e), 0, y + k.h * 0.2, k.t * 0.58, -0.35), leg(kiste(k.b * 0.12, k.h * 0.34, k.t * 0.2, hellig(f, -0.1), e), 0, y + k.h * 0.16, k.t * 0.66, -0.35)); for (const v of [-1, 1]) g.add(leg(kiste(k.b * 0.2, k.h * 0.09, k.t * 0.06, '#2a2438', { rund: 0.01 }), v * k.b * 0.24, y + k.h * 0.2, k.t * 0.68, -0.35)); for (let i = 0; i < 9; i++) { const a = -0.9 + i * 0.34; g.add(leg(kiste(k.b * 0.15, k.h * 0.36, k.t * 0.24, i % 2 ? hellig(f, 0.12) : hellig(f, -0.08), { rund: 0.02 }), 0, y + k.h * (0.12 + Math.cos(a) * 0.52), -Math.sin(a) * k.t * 0.72, -a)); } return g; });
+acc('riesenschnauzer', 'kopf', 'Mächtiger geschwungener Schnurrbart (Greg); Farbe: extra_farbe.', (c, o) => { const k = o.kopf, g = new c.THREE.Group(); for (const v of [-1, 1]) { g.add(leg(kiste(k.b * 0.24, k.h * 0.12, k.t * 0.1, o.farbe, { rund: 0.02, rau: 1 }), v * k.b * 0.12, k.mitte - k.h * 0.13, k.t * 0.53, 0, 0, v * -0.12), leg(kiste(k.b * 0.2, k.h * 0.1, k.t * 0.09, o.farbe, { rund: 0.02, rau: 1 }), v * k.b * 0.32, k.mitte - k.h * 0.11, k.t * 0.53, 0, 0, v * 0.5), leg(kiste(k.b * 0.08, k.h * 0.12, k.t * 0.08, o.farbe, { rund: 0.02, rau: 1 }), v * k.b * 0.42, k.mitte - k.h * 0.02, k.t * 0.53)); } return g; });
+void material; void PI;

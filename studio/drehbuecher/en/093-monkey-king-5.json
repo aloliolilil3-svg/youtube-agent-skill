@@ -4615,6 +4615,12 @@
    "aktionen": [
     {
      "wer": "sechs",
+     "was": "umschauen",
+     "von": "S71-0.08",
+     "dauer": 1.2
+    },
+    {
+     "wer": "sechs",
      "was": "stupsen",
      "von": "S72-0.05",
      "dauer": 0.5
@@ -4666,17 +4672,43 @@
     {
      "kamera": {
       "pos": [
+       -1.6,
+       1.9,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       0.8
+      ],
+      "pos_ende": [
        0.9,
        1.2,
        6.4
       ],
-      "blick": [
+      "blick_ende": [
        0.2,
        1.15,
        1.4
       ],
+      "fov": 42
+     }
+    },
+    {
+     "von": "S72-0.08",
+     "kamera": {
+      "pos": [
+       0.9,
+       1.2,
+       6.0
+      ],
+      "blick": [
+       0.25,
+       1.2,
+       1.4
+      ],
       "fov": 42,
-      "bewegung": "leicht_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
