@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 68 · Requisit: 300 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 135 · Motiv: 25 · Körper: 74 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 73 · Übergang: 5
+Stand: Ort: 70 · Requisit: 309 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 26 · Accessoire: 137 · Motiv: 25 · Körper: 74 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 78 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1980,6 +1980,41 @@ Art: **außen** · Standardlicht: `schlangenbauchlicht` · Aliase: `inside_the_s
 
 _keine_
 
+### `schneegasse`
+
+Gasse im Winterstädtchen, Blick nach hinten: bunte Häuser links und rechts (x ±3.4 bis ±8), in der Mitte 6 m frei, hinten Holzbrücke (z −17) und Tannenwald am Hügel. ansicht wand = große Hauswand mit offenem Fenster im 4. Stock (Fensterbrett y 9.0, x 1.3, z 0). dunkel = von hinten nach vorn eingefroren und finster. schnee = 0 kahl, 1 dick verschneit. Omas Haus ist das vorderste rechts (oma = Licht an).
+
+Art: **außen** · Standardlicht: `frostnacht` · Aliase: `winter_lane` · Kamera bleibt im Raum: x -9…9, y 0.15…26, z -20…34
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ansicht` | `gasse` \\| `wand` | `gasse` | Straße oder Hauswand |
+| `dunkel` | Zahl (≥ 0, ≤ 1) | `0` | wie weit die Finsternis gekommen ist |
+| `schnee` | Zahl (≥ 0, ≤ 1) | `0` | Schneedecke |
+| `oma` | true/false | `true` | Licht bei Oma |
+| `licht` | Zahl (≥ 0, ≤ 1) | `1` | Lichter in den Fenstern |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `fenster` | `[1.3,9,0.1]` | 0° | schweben | 9 | im Fenster (nur ansicht wand) |
+| `hinten` | `[0,0,-9]` | 0° | stehen | – | hinten |
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Straßenmitte |
+| `vorn` | `[0,0,7]` | 0° | stehen | – | vorn |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Gasse mit Häusern |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `schneeplatz`
 
 Verschneiter Stadtplatz ohne Brunnen: Rathaus mit Uhrturm hinten (Schild „TOWN HALL“, Uhrzeit als Parameter), bunte Klötzchenhäuser mit warmen Fenstern links und rechts, Laternen, Lichterketten, Schneehaufen. Mitte frei für Sperrmüll-Berg (z −3) und Umzug.
@@ -2786,6 +2821,37 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `living_room`, `s
 | `bild` | Bilderrahmen an der Rückwand (0.8 × 0.6 m) |
 | `fernseher` | Bildschirm des Fernsehers (1.2 × 0.68 m), z. B. „EILMELDUNG“ |
 
+### `wolkenbackstube`
+
+Backstube der Schneebäckerin über den Wolken: runder Wolkenboden (Radius 8), hinten Platz für die Requisite himmelsofen (z −4.6), links Regal mit Mehlsäcken und Sternformen, rechts Platz für das goldtor (3.4, 0, −2.4), vorn Wolkenrand. Kleine Lichter der Stadt weit unten.
+
+Art: **außen** · Standardlicht: `backhimmel` · Aliase: `cloud_bakery` · Kamera bleibt im Raum: x -11…11, y 0.2…16, z -6…30
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `regal` | true/false | `true` | Regal links |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-2,0,1]` | 20° | stehen | – | links |
+| `mitte` | `[0,0,1]` | 0° | stehen | – | Mitte |
+| `rand` | `[0,0,5]` | 0° | stehen | – | am Wolkenrand |
+| `rechts` | `[2,0,1]` | -20° | stehen | – | rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Backstube mit Ofen |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ## Requisiten
 
 Im Drehbuch unter `"requisiten"` einer Szene: `{"id": "kuchen1", "typ": "kuchen", "spot": "tisch"}` (oder `"pos"`, oder `"an": "mia.hand_rechts"`), dazu die Parameter flach im selben Objekt. Allgemeine Felder: `id`, `typ`, `spot`, `pos`, `richtung`, `groesse` (Faktor), `an`, `von`, `bis`, `notiz`.
@@ -2910,6 +2976,14 @@ Kleines rundes Auto. · Größe ≈ 3.8 m · Halten: mit beiden Händen · Alias
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#d64545` |  |
+
+### `backzutat`
+
+Große Backzutat (1.2 m hoch): art mehl (Sack, stäubt), zimt (Zimtstangen mit Schleife), salz (Streuer, rieselt, kippt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `ingredient`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `mehl` \\| `zimt` \\| `salz` | `mehl` | Zutat |
 
 ### `baeumchen`
 
@@ -3344,6 +3418,21 @@ Bunte Klötzchen-Fische, die im Kreis um die Mitte schwimmen („radius“, „h
 | `tempo` | Zahl (≥ 0.02, ≤ 3) | `0.35` | Runden-Tempo |
 | `masse` | Zahl (≥ 0.3, ≤ 4) | `1` | Größe der Fische |
 
+### `flockenregen`
+
+Seltsamer Schnee: art erbse (harte Eiskugeln, schnell), flocke (feiner Schnee), pizza (Riesenflocken 1 m), stern (kleine Zimtsterne), groesse skaliert. hoch = fällt nach oben. Fläche breite × tiefe, Höhe hoehe; Ursprung = Mitte unten. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `strange_snow`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `erbse` \\| `flocke` \\| `pizza` \\| `stern` | `flocke` | Form |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 900) | `120` | Anzahl |
+| `breite` | Zahl (≥ 1, ≤ 40) | `9` | Breite |
+| `tiefe` | Zahl (≥ 1, ≤ 40) | `10` | Tiefe |
+| `hoehe` | Zahl (≥ 1, ≤ 40) | `11` | Höhe |
+| `tempo` | Zahl (≥ 0.1, ≤ 20) | `1.6` | m/s |
+| `hoch` | true/false | `false` | fällt nach oben |
+| `mass` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe der Stücke |
+
 ### `floss`
 
 Kleines Holzfloß mit Mast und geflicktem Segel (2 m), schaukelt auf den Wellen. · Größe ≈ 2.2 m · Halten: mit beiden Händen · Aliase: `raft`
@@ -3507,6 +3596,14 @@ Zauberstab des Affenkönigs: dunkelroter Schaft, dicke goldene Enden mit Ringen 
 | `gross` | true/false | `false` | mit „klein“: am Anfang groß („oeffnen“ mit zu: true lässt ihn schrumpfen) |
 | `wirbel` | Zahl (≥ 0, ≤ 12) | `0` | Runden pro Sekunde um die Mitte (0 = steht still) |
 
+### `goldtor`
+
+Goldene Zaubertür (3 m breit, 4.6 m hoch, Blick +Z), oeffnen schwingt beide Flügel auf, dahinter strahlt ein Sommerstrand (Himmel, Meer, Sand, Sonne). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `golden_door`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `gorgonenschild`
 
 Runder Bronzeschild, Vorderseite +Z. „bild“: spiegel = blank poliert mit wanderndem Glanz, medusa = Spiegelbild eines müden Mädchens mit Schlangenhaar, wappen = goldenes Relief ihres Gesichts. Effekt „oeffnen“ 0→1 = das Gesicht macht die Augen auf und lächelt. · Größe ≈ 1.1 m · Halten: mit einer Hand · Aliase: `mirror_shield`, `aegis`
@@ -3629,6 +3726,15 @@ Riesiger freundlicher Himmelsdrache aus Würfeln (Kopf 3 m, Körper schlängelt 
 | `stimmung` | `froh` \\| `traurig` \\| `staunen` | `froh` | Gesicht |
 | `weite` | Zahl (≥ 0.3, ≤ 3) | `1` | Breite der Schlaufen |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Maul |
+
+### `himmelsofen`
+
+Riesiger Schneeofen aus Eisziegeln (4.8 m breit, 5.6 m hoch, Blick +Z) mit schläfrigem Gesicht: goldener Rundbogen als Mund. oeffnen = Glut an und Augen auf (0 schläft, 1 glüht hell). art glut_farbe frei. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sky_oven`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `glut` | Farbe | `#ff9a3a` | Farbe der Glut |
 
 ### `himmelsriss`
 
@@ -4894,6 +5000,25 @@ Kleine Block-Schnecke mit Stielaugen, Lächeln und Startnummer am Haus, kriecht 
 | `farbe` | Farbe | `#f2d08a` | Körper |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | winkt |
 
+### `rezeptkarte`
+
+Rezeptkarte mit Goldrand (0.9 × 1.2 m, Blick +Z). leer = auf der Karte steht gar nichts; sonst Zimtstern oben und Schreiblinien. oeffnen dreht sie von der Rückseite nach vorn. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `recipe_card`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `true` | nichts drauf |
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | 0 Rückseite, 1 Vorderseite |
+
+### `riesenflocke`
+
+Einzelnes großes Stück (1 m Radius bei groesse 1, Mitte = Ursprung, Blick +Z, dreht sich langsam): art eis (Schneeflocke) oder stern (Zimtstern mit weißem Guss). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_flake`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `eis` \\| `stern` | `eis` | Form |
+| `dreht` | Zahl (≥ -6, ≤ 6) | `0.6` | Drehung (rad/s) |
+| `kipp` | Zahl (≥ -90, ≤ 90) | `0` | nach vorn gekippt (Grad) |
+
 ### `riesenhandschuh`
 
 Riesiger Woll-Handschuh, liegt wie ein Haus auf dem Boden: große Öffnung (Bündchen, 5 × 4.4 m) nach +Z, innen Halle und hinten fünf dunkle Finger-Gänge. Länge ≈ 13 m. oeffnen = er richtet sich auf und steht wie eine winkende Hand (15 m hoch, Finger oben). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_glove`
@@ -5135,6 +5260,14 @@ Schmetterlingsnetz am langen Stiel. · Größe ≈ 1.4 m · Halten: mit einer Ha
 |---|---|---|---|
 | `farbe` | Farbe | `#ffffff` | Netz |
 | `stiel` | Farbe | `#b9834f` |  |
+
+### `schneedecke`
+
+Riesige Steppdecke aus Schnee (8 m breit, 5 m tief, wölbt sich 1.7 m hoch über einen Schläfer, Länge in X): weiße und eisblaue Kissen mit Zimtstern-Knöpfen, atmet sanft. rodeln = Schlittenspur darüber. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `snow_blanket`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `rodeln` | true/false | `false` | Schlittenspur |
 
 ### `schornstein`
 
@@ -5582,6 +5715,17 @@ Teddybär mit Schleife. · Größe ≈ 0.45 m · Halten: mit beiden Händen · A
 | `farbe` | Farbe | `#b9834f` | Fell |
 | `schleife` | Farbe | `#e0403a` |  |
 
+### `teigschuessel`
+
+Schüssel mit Teig und Holzlöffel (1.5 m breit, 0.9 m hoch), der Löffel rührt. oeffnen = der Teig leuchtet und geht auf. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `dough_bowl`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `teig` | Farbe | `#eaf4ff` | Teigfarbe |
+| `farbe` | Farbe | `#5a8ad8` | Schüssel |
+| `ruehrt` | Zahl (≥ 0, ≤ 12) | `3` | Tempo des Löffels |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `thermometer`
 
 Großes Thermometer auf einem Pfosten mit Gradzahl oben; die rote Säule steht (fast) am Anschlag und pulsiert (Hitze, „heißester Tag des Jahres“). · Größe ≈ 2.3 m · Halten: mit beiden Händen · Aliase: `hitze_thermometer`, `temperatur`
@@ -5982,6 +6126,14 @@ Zielbogen: zwei rot-weiße Pfosten, Banner mit Text (Standard FINISH) und Schach
 | `breite` | Zahl (≥ 1.5, ≤ 12) | `4.2` | Abstand der Pfosten (m) |
 | `hoehe` | Zahl (≥ 2, ≤ 8) | `3.4` | Höhe (m) |
 | `farbe` | Farbe | `#d8322c` | Banner |
+
+### `zimtblech`
+
+Backblech (1.2 m breit) mit acht Zimtsternen, zum Betrachter gekippt; kalt = eisblauer Nebel und Eiszapfen am Blech. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cookie_tray`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kalt` | true/false | `true` | eiskalt |
 
 ### `zornschatten`
 
@@ -9977,6 +10129,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `flechtbart` | kopf | Riesiger geflochtener Wikinger-Bart mit Goldringen und dicken Zöpfen neben dem Gesicht (Farbe = Haarfarbe). |
 | `fliege` | koerper | Fliege am Kragen (Farbe: extra_farbe). |
 | `fluegelschuhe` | koerper | Goldene Sandalen mit flatternden weißen Flügeln (Perseus). |
+| `frostkrone` | kopf | Zackenkranz aus dunklen Eiskristallen mit hellblau leuchtenden Spitzen (Farbe: extra_farbe). |
+| `frostschultern` | koerper | Dunkle Eiskristalle auf Schultern und Brust, dazu ein Bart aus Eiszapfen am Kragen (Farbe: extra_farbe). |
 | `fuchsmantel` | koerper | Langer schmaler Mantel mit Fuchspelz-Kragen und Fuchsschwanz am Gürtel (Loki, eigener Entwurf). Farbe: extra_farbe. |
 | `gebetskette` | koerper | Kette aus großen Holzperlen um den Hals (Farbe: extra_farbe). |
 | `geisterhut` | kopf | Sehr hoher spitzer Papierhut (Boten der Unterwelt); Farbe: extra_farbe. |
@@ -10158,6 +10312,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 |---|---|---|
 | `abendrot_hell` | Sonnenuntergang mit hellem Vordergrund: orange-rosa Himmel, warme Kante, aber Haut und Kleidung bleiben natürlich. | `bright_sunset` |
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
+| `backerinnerung` | Erinnerung in der Wolken-Backstube: warmes Bernstein, wenig Farbe, Gesichter klar. | – |
+| `backhimmel` | Über den Wolken: violettblauer Sternenhimmel, warmes Ofenlicht, weiche Schatten. | – |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
 | `drachenregen` | Erster Regen: kühles, helles Blaugrün, alles frisch und satt. | – |
 | `duerretag` | Dürre: heißer heller Tag, blassgelber Himmel, trockenes Licht. | – |
@@ -10165,6 +10321,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `ewigkeit` | Am Ende des Himmels: zartes Gold und Lavendel, überall sanftes Licht (große Hand, fünf Säulen). | – |
 | `flickdunkel` | Werkstatt, Licht aus: blaues Fensterlicht, noch gut lesbar. | – |
 | `flicklicht` | Gemütliche Werkstatt am Abend: warmes Lampenlicht, Gesichter hell. | – |
+| `frostnacht` | Die Nacht von Black Frost: schwarzblauer Himmel, kaltes Mondlicht, Gesichter gut lesbar. | – |
 | `goldene_stunde` | Warmes, tiefes Sonnenlicht, lange weiche Schatten, cremiger Himmel (Standard-Look). | `golden_hour`, `golden` |
 | `goldene_stunde_hell` | Warmes Sonnenlicht wie „goldene_stunde“, aber ohne schwarze Schatten: Straße, Gesichter und alles unter einem Bus oder Baum bleibt hell – gut für das erste Bild. | `bright_golden_hour` |
 | `goldfriede` | Nach dem Kampf: warmer, goldener Morgen, der Himmel wird hell, sanftes Gegenlicht. | – |
@@ -10188,6 +10345,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `lebens_studio_dunkel` | Trickfilm-Studio, dramatisch: dunkles Blauviolett, hartes Licht von unten rechts – für fiese Momente. | `studio_boese` |
 | `lebens_wintertag` | Trickfilm-Studio, Wintermorgen: tiefe warme Sonne, blaue Schatten, blauer Himmel. | `studio_winter` |
 | `mantellicht` | Warmes Laternenlicht mitten in der Nacht: der Blick in den Mantel des Pfeifers (geborgen, golden), hinten violette Nacht. | – |
+| `mitternachtszimmer` | Kinderzimmer um Mitternacht: kleine Lampe an, Fenster schwarzblau, Gesichter gut lesbar. | – |
 | `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
 | `nachtfahrt` | Fluss unter der Erde: tiefes Blau, kühles Streiflicht, Gesichter gut lesbar, Gold leuchtet. | – |
@@ -10228,6 +10386,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `weckgold` | Goldene Weck-Welle: warmes Goldlicht über Schnee. | – |
 | `weihnachtsnacht` | Drinnen mitten in der Nacht: Lampen fast aus, nur Weihnachtsbaum und Lichterketten glühen warm, draußen tiefe Nacht. | `baumlicht`, `lichterglanz` |
 | `weltall` | Offenes Weltall: kühles, klares Hauptlicht, violettes Fülllicht, dunkler Himmel, leuchtende Farben (passt zum Ort „weltall“). | `outer_space`, `sternenlicht` |
+| `zimtnacht` | Zimtschnee: tiefblaue Nacht mit warmem Goldlicht, gemütlich und zauberhaft. | – |
 | `zornhimmel` | Zorn eines Gottes: dunkelroter Himmel mit glühendem Horizont, die Figuren hell davor. | – |
 
 ## Übergänge

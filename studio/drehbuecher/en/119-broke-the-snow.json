@@ -1,0 +1,8677 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "I Broke the Snow… and Something Woke Up ❄️",
+ "geschichte": "en/119-broke-the-snow",
+ "zufall": 1191,
+ "figuren": {
+  "mia": {
+   "name": "Mia",
+   "alter": "kind",
+   "groesse": 1.1,
+   "haut": "hell",
+   "haare": "hochzopf",
+   "haarfarbe": "#f0cf6a",
+   "augenfarbe": "#2f6fc0",
+   "oberteil": "#d8342f",
+   "aermel": "lang",
+   "motiv": "stern",
+   "motivfarbe": "#ffffff",
+   "hose": "#2f8a5a",
+   "schuhe": "#7a4a2a",
+   "extras": [
+    "sommersprossen"
+   ]
+  },
+  "mm": {
+   "name": "Mia",
+   "alter": "kind",
+   "groesse": 1.1,
+   "haut": "hell",
+   "haare": "hochzopf",
+   "haarfarbe": "#f0cf6a",
+   "augenfarbe": "#2f6fc0",
+   "oberteil": "#d8342f",
+   "aermel": "lang",
+   "motiv": "stern",
+   "motivfarbe": "#ffffff",
+   "hose": "#2f8a5a",
+   "schuhe": "#7a4a2a",
+   "extras": [
+    "sommersprossen",
+    "kochmuetze"
+   ],
+   "extra_farbe": "#ffffff"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "groesse": 1,
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#f0eef6",
+   "augenfarbe": "#4a78b8",
+   "oberteil": "#a87ad0",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#6a4a90",
+   "schuhe": "#5a3a4a",
+   "extras": [
+    "brille",
+    "schuerze"
+   ],
+   "extra_farbe": "#fff2dc"
+  },
+  "bak": {
+   "name": "Snow Baker",
+   "koerper": "himmelsriese",
+   "faktor": 2.6,
+   "haut": "#f2f6ff",
+   "haare": "dutt",
+   "haarfarbe": "#ffffff",
+   "augenfarbe": "#4a8ae0",
+   "oberteil": "#cfe2fb",
+   "aermel": "lang",
+   "hose": "#b8d0f4",
+   "schuhe": "#ff8a5a",
+   "extras": [
+    "kochmuetze",
+    "schuerze"
+   ],
+   "extra_farbe": "#ffffff"
+  },
+  "frost": {
+   "name": "Black Frost",
+   "koerper": "himmelsriese",
+   "faktor": 3.0,
+   "haut": "#7c9cd8",
+   "haare": "glatze",
+   "augenfarbe": "#bff4ff",
+   "oberteil": "#2c4274",
+   "aermel": "lang",
+   "hose": "#22335c",
+   "schuhe": "#0f1830",
+   "extras": [
+    "frostkrone",
+    "frostschultern"
+   ],
+   "extra_farbe": "#44669f"
+  },
+  "rosie": {
+   "name": "Rosie",
+   "alter": "kind",
+   "groesse": 1.08,
+   "haut": "hell",
+   "haare": "zoepfe",
+   "haarfarbe": "#8a4a2a",
+   "augenfarbe": "#4a78b8",
+   "oberteil": "#a87ad0",
+   "aermel": "lang",
+   "unterteil": "rock",
+   "hose": "#6a4a90",
+   "schuhe": "#5a3a4a",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#fff2dc"
+  },
+  "n1": {
+   "name": "Kid",
+   "alter": "kind",
+   "groesse": 1.05,
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "#1a1414",
+   "oberteil": "#ffa94a",
+   "aermel": "lang",
+   "hose": "#3a4a90",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "#7ce38b"
+  },
+  "n2": {
+   "name": "Man",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#3a2a1c",
+   "oberteil": "#3f8a8a",
+   "aermel": "lang",
+   "hose": "#3a3a4a",
+   "extras": [
+    "muetze"
+   ],
+   "extra_farbe": "#3f8ad8"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.0,
+    "schnee": 0.2
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.55,
+      0,
+      5.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "art": "pizza",
+     "anzahl": 60
+    },
+    {
+     "id": "r1",
+     "typ": "riesenflocke",
+     "pos": [
+      1.0,
+      6.5,
+      4.4
+     ],
+     "groesse": 1.25
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0.05,
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "r1",
+     "von": 0.05,
+     "dauer": 0.75,
+     "nach": [
+      0.95,
+      1.15,
+      4.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.9
+    },
+    {
+     "typ": "puff",
+     "von": 0.8,
+     "dauer": 0.6,
+     "pos": [
+      0.95,
+      0.2,
+      4.8
+     ],
+     "anzahl": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       10.4
+      ],
+      "blick": [
+       0.15,
+       1.75,
+       4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schau",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.0,
+    "schnee": 0.2
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "n2": {
+     "pos": [
+      -0.6,
+      0,
+      4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "n1": {
+     "pos": [
+      0.6,
+      0,
+      4.2
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "art": "pizza",
+     "anzahl": 80
+    },
+    {
+     "id": "r1",
+     "typ": "riesenflocke",
+     "pos": [
+      0.2,
+      7.5,
+      1.5
+     ],
+     "groesse": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "zeigen",
+     "von": "S02-0.05",
+     "dauer": 0.9,
+     "ziel": [
+      0,
+      6,
+      0
+     ],
+     "ausdruck": "wow"
+    },
+    {
+     "wer": "n2",
+     "was": "haende_hoch",
+     "von": "S02-0.05",
+     "dauer": 0.9,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "r1",
+     "von": "S02-0.05",
+     "dauer": 0.78,
+     "nach": [
+      0.2,
+      4.4,
+      1.5
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       0.7,
+       10
+      ],
+      "blick": [
+       0,
+       2.9,
+       2
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flocken",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.0,
+    "schnee": 0.25
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "n2": {
+     "pos": [
+      -0.9,
+      0,
+      4.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "art": "pizza",
+     "anzahl": 80
+    },
+    {
+     "id": "r1",
+     "typ": "riesenflocke",
+     "pos": [
+      0.55,
+      3.4,
+      5
+     ],
+     "groesse": 1.05,
+     "dreht": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n2",
+     "was": "angstsprung",
+     "von": "S03~snowflakes",
+     "dauer": 0.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "r1",
+     "von": "S03~snowflakes-0.1",
+     "dauer": 0.53,
+     "nach": [
+      0.55,
+      1.2,
+      5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNOW: XXL",
+     "von": "S03-0.03",
+     "bis": 3.47,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       11
+      ],
+      "blick": [
+       0,
+       1.7,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.0,
+    "schnee": 0.25
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "n1": {
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "art": "pizza",
+     "anzahl": 50
+    },
+    {
+     "id": "pz",
+     "typ": "pizza",
+     "pos": [
+      0.75,
+      1.35,
+      5.2
+     ],
+     "groesse": 1.2
+    },
+    {
+     "id": "r1",
+     "typ": "riesenflocke",
+     "pos": [
+      -0.75,
+      1.6,
+      5.2
+     ],
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "offene_haende",
+     "von": "S04-0.05",
+     "dauer": 0.9,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "r1",
+     "von": "S04-0.05",
+     "dauer": 0.9,
+     "nach": [
+      -0.72,
+      1.45,
+      5.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIG AS PIZZAS",
+     "von": "S04-0.03",
+     "bis": 4.62,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       5
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "okay",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.0,
+    "schnee": 0.25
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "art": "pizza",
+     "anzahl": 40
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S05-0.05",
+     "dauer": 1.1,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.12,
+       5
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erklaer",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.0,
+    "schnee": 0.25
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "art": "pizza",
+     "anzahl": 40
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "offene_haende",
+     "von": "S06-0.05",
+     "dauer": 0.9,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*RECORD SCRATCH*",
+     "von": "S06-0.03",
+     "bis": 6.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.12,
+       1.45,
+       9.8
+      ],
+      "blick": [
+       0.12,
+       1.12,
+       5
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mia",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.27,
+      0,
+      -0.3
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tt",
+     "typ": "toaster",
+     "pos": [
+      0.42,
+      0.95,
+      0.1
+     ],
+     "groesse": 1.1,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "winken",
+     "von": "S07-0.05",
+     "dauer": 0.8,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S07~make-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "tt",
+     "von": "S07~toast-0.35",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "rauch",
+     "von": "S07~make-0.2",
+     "dauer": 0.93,
+     "pos": [
+      0.42,
+      1.35,
+      0.1
+     ],
+     "anzahl": 6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MIA",
+     "von": "S07-0.03",
+     "bis": "S07~can't-0.1",
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOAST: 0 / 47",
+     "von": "S07~make-0.1",
+     "bis": 8.97,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       2.64
+      ],
+      "blick": [
+       0.05,
+       1.15,
+       -0.2
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zu",
+     "typ": "teigschuessel",
+     "pos": [
+      0.0,
+      0.62,
+      0.75
+     ],
+     "groesse": 0.42,
+     "farbe": "#d9705a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S08-0.05",
+     "dauer": 1.1,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA ROSIE",
+     "von": "S08~grandma-0.1",
+     "bis": 10.72,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.65,
+       2.6
+      ],
+      "blick": [
+       0,
+       1.42,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sterne",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.5,
+      0,
+      -0.3
+     ],
+     "ausdruck": "freude",
+     "richtung": 10
+    },
+    "mia": {
+     "pos": [
+      0.45,
+      0,
+      -0.1
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bl",
+     "typ": "zimtblech",
+     "pos": [
+      0,
+      0.82,
+      0.75
+     ],
+     "groesse": 0.75,
+     "kalt": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "hopsen",
+     "von": "S09~makes-0.1",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bl",
+     "von": "S09~cinnamon-0.3",
+     "dauer": 0.5,
+     "nach": [
+      0,
+      0.98,
+      0.85
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S09~cinnamon-0.2",
+     "dauer": 0.93,
+     "pos": [
+      0,
+      1.2,
+      0.8
+     ],
+     "anzahl": 40,
+     "radius": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CINNAMON STARS",
+     "von": "S09~cinnamon-0.1",
+     "bis": 12.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       2.64
+      ],
+      "blick": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "komisch",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "fluestern",
+     "von": "S10-0.05",
+     "dauer": 1.2,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.3,
+       2.62
+      ],
+      "blick": [
+       0,
+       1.12,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      -0.2
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bl",
+     "typ": "zimtblech",
+     "pos": [
+      0,
+      0.62,
+      0.75
+     ],
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zittern",
+     "von": "S11~ice-0.2",
+     "dauer": 1.2,
+     "ausdruck": "frieren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bl",
+     "von": "S11~out-0.2",
+     "dauer": 0.6,
+     "nach": [
+      0,
+      0.8,
+      0.9
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OVEN: 200°C",
+     "von": "S11-0.03",
+     "bis": "S11~ice-0.12",
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "COOKIES: ICE COLD",
+     "von": "S11~ice-0.1",
+     "bis": 17.17,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       2.64
+      ],
+      "blick": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jedes",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ei",
+     "typ": "riesenflocke",
+     "pos": [
+      0.42,
+      1.62,
+      0.2
+     ],
+     "art": "stern",
+     "groesse": 0.14
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "schulterzucken",
+     "von": "S12-0.05",
+     "dauer": 1.0,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REMEMBER THIS.",
+     "von": "S12-0.03",
+     "bis": 18.32,
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       2.62
+      ],
+      "blick": [
+       0.1,
+       1.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vergisst",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "wohnzimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.2,
+      0,
+      0.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "umschauen",
+     "von": "S13-0.05",
+     "dauer": 1.6,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "?",
+     "von": "S13~forgets-0.1",
+     "bis": 20.37,
+     "bild_y": 0.12,
+     "breite": 0.3,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.6,
+       2.84
+      ],
+      "blick": [
+       -0.2,
+       1.4,
+       0.4
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brille",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "wohnzimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.2,
+      0,
+      0.7
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "kopf_kratzen",
+     "von": "S14-0.05",
+     "dauer": 0.9,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ON HER NOSE",
+     "von": "S14-0.03",
+     "bis": 21.22,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#7ce3e8",
+     "pfeil": "unten"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.6,
+       2.8
+      ],
+      "blick": [
+       -0.2,
+       1.55,
+       0.5
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tag",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "wohnzimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.2,
+      0,
+      0.6
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "schulterzucken",
+     "von": "S15-0.05",
+     "dauer": 1.0,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONDAY? MAY?",
+     "von": "S15-0.03",
+     "bis": 22.67,
+     "bild_y": 0.12,
+     "breite": 0.78,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.6,
+       2.84
+      ],
+      "blick": [
+       -0.2,
+       1.4,
+       0.4
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "wohnzimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.42,
+      0,
+      -0.1
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 30
+    },
+    "mia": {
+     "pos": [
+      0.42,
+      0,
+      0.2
+     ],
+     "ausdruck": "traurig",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "kopf_halten",
+     "von": "S16~even-0.3",
+     "dauer": 1.4,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO ARE YOU?",
+     "von": "S16~even-0.1",
+     "bis": 24.12,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       2.84
+      ],
+      "blick": [
+       0,
+       1.25,
+       0.1
+      ],
+      "fov": 60,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rezept",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      -0.1
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zu",
+     "typ": "teigschuessel",
+     "pos": [
+      0.0,
+      0.55,
+      0.75
+     ],
+     "groesse": 0.5,
+     "farbe": "#d9705a",
+     "ruehrt": 6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "faust_an_brust",
+     "von": "S17~never-0.1",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEVER.",
+     "von": "S17~never-0.05",
+     "bis": 26.17,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.65,
+       2.6
+      ],
+      "blick": [
+       0,
+       1.42,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinschnee",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 0
+   },
+   "licht": "morgen",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 0
+    },
+    "n1": {
+     "pos": [
+      1.05,
+      0,
+      4.2
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sl",
+     "typ": "holzkiste",
+     "pos": [
+      -1.1,
+      0,
+      4.6
+     ],
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "spaehen",
+     "von": "S18-0.05",
+     "dauer": 1.3,
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "SNOW",
+     "von": "S18~snow-0.4",
+     "bis": 27.92,
+     "start": 100,
+     "ende": 0,
+     "zaehlzeit": 0.7,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       12
+      ],
+      "blick": [
+       0,
+       1.3,
+       4
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keine",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 0
+   },
+   "licht": "morgen",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "hand_oeffnen",
+     "von": "S19-0.05",
+     "dauer": 0.9,
+     "ausdruck": "traurig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.12,
+       5
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erkommt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.22,
+    "schnee": 0,
+    "licht": 1
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      -15.5
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "gehen_zu",
+     "von": "S20~no-0.2",
+     "dauer": 2.4,
+     "ziel": [
+      0,
+      0,
+      -11.5
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       10
+      ],
+      "blick": [
+       0,
+       3.4,
+       -12
+      ],
+      "pos_ende": [
+       0.1,
+       1.1,
+       6.5
+      ],
+      "blick_ende": [
+       0,
+       3.6,
+       -12
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "name_frost",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.4,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "arme_ausbreiten",
+     "von": "S21-0.05",
+     "dauer": 1.1,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLACK FROST",
+     "von": "S21-0.03",
+     "bis": 32.27,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "kaelte",
+     "von": "S21-0.05",
+     "dauer": 0.78,
+     "an": "frost.gesicht",
+     "anzahl": 14
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       9.5
+      ],
+      "blick": [
+       0,
+       4.6,
+       -3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beruehrt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.45,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      -1.0,
+      0,
+      -3
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 25
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "zeigen",
+     "von": "S22~touches-0.35",
+     "dauer": 1.2,
+     "ziel": [
+      3.6,
+      3.6,
+      0
+     ],
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "frost",
+     "von": "S22~touches-0.1",
+     "dauer": 1.13,
+     "pos": [
+      3.4,
+      3.0,
+      0.2
+     ],
+     "radius": 2.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHTS: OFF",
+     "von": "S22~dark-0.1",
+     "bis": 34.02,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.9,
+       9.5
+      ],
+      "blick": [
+       0.4,
+       3.6,
+       -2
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wald",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.08,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      1.2,
+      0,
+      -19
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "haende_hoch",
+     "von": "S23-0.05",
+     "dauer": 1.0,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "frost",
+     "von": "S23-0.05",
+     "dauer": 1.08,
+     "pos": [
+      0,
+      2,
+      -23
+     ],
+     "radius": 6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       -3
+      ],
+      "blick": [
+       0,
+       3.6,
+       -22
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bruecke",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.24,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0.5,
+      -17.5
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "anime_stampfen",
+     "von": "S24-0.05",
+     "dauer": 0.9,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "frost",
+     "von": "S24-0.05",
+     "dauer": 1.08,
+     "pos": [
+      0,
+      0.7,
+      -16
+     ],
+     "radius": 3.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       -3
+      ],
+      "blick": [
+       0,
+       3.2,
+       -18
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus1",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.36,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      -10
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "gehen_zu",
+     "von": "S25-0.05",
+     "dauer": 1.4,
+     "ziel": [
+      0,
+      0,
+      -7.6
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       11
+      ],
+      "blick": [
+       0,
+       3.4,
+       -6
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus2",
+   "von": "S25~one-0.12",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.55,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      -6.4
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "gehen_zu",
+     "von": "S25~one-0.1",
+     "dauer": 0.45,
+     "ziel": [
+      0,
+      0,
+      -5.4
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       11
+      ],
+      "blick": [
+       0,
+       3.4,
+       -6
+      ],
+      "fov": 46,
+      "bewegung": "leicht_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus3",
+   "von": "S25~by-0.08",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.72,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "gehen_zu",
+     "von": "S25~by-0.05",
+     "dauer": 0.6,
+     "ziel": [
+      0,
+      0,
+      -2.0
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "kaelte",
+     "von": "S25~by",
+     "dauer": 0.6,
+     "an": "frost.gesicht",
+     "anzahl": 14
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       11
+      ],
+      "blick": [
+       0,
+       3.8,
+       -5
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tuer",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false
+   },
+   "licht": "mitternachtszimmer",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.2,
+      0,
+      0.2
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zittern",
+     "von": "S26-0.05",
+     "dauer": 1.3,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOCKED x 12",
+     "von": "S26~locked-0.1",
+     "bis": 39.82,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.3,
+       2.3
+      ],
+      "blick": [
+       -0.2,
+       1.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopf",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false
+   },
+   "licht": "mitternachtszimmer",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.75,
+      0,
+      0.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      0.8,
+      1.55,
+      -2.05
+     ],
+     "farbe": "#8fd0ff",
+     "abstand": 0.36,
+     "groesse": 1.2,
+     "offen": 0,
+     "boese": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erstarren",
+     "von": "S27~something-0.2",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "au",
+     "von": "S27~knocked-0.1",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK. KNOCK.",
+     "von": "S27~knocked-0.05",
+     "bis": 41.57,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.9,
+       1.55,
+       2.3
+      ],
+      "blick": [
+       0.35,
+       1.3,
+       -1.6
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fenster",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "kinderzimmer",
+    "geburtstag": false
+   },
+   "licht": "mitternachtszimmer",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.35,
+      0,
+      0.9
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "augenpaar",
+     "pos": [
+      0.8,
+      1.55,
+      -2.05
+     ],
+     "farbe": "#8fd0ff",
+     "abstand": 0.36,
+     "groesse": 1.2,
+     "offen": 1,
+     "boese": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S28-0.05",
+     "dauer": 0.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       2.34
+      ],
+      "blick": [
+       0.12,
+       1.25,
+       -0.6
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stock4",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "ansicht": "wand"
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      1.45,
+      9.05,
+      -1.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "bak": {
+     "pos": [
+      -1.9,
+      3.7,
+      3.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 60
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FLOOR 4",
+     "von": "S29~fourth-0.1",
+     "bis": 44.17,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffd34d",
+     "pfeil": "unten"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.4,
+       16
+      ],
+      "blick": [
+       -0.2,
+       5.0,
+       0
+      ],
+      "pos_ende": [
+       0.1,
+       8.8,
+       14.5
+      ],
+      "blick_ende": [
+       -0.2,
+       8.6,
+       0
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "bistdu",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "ansicht": "wand"
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      1.45,
+      9.05,
+      -1.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "bak": {
+     "pos": [
+      -1.7,
+      3.7,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 35
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "reden",
+     "von": "S30-0.05",
+     "dauer": 1.0,
+     "ausdruck": "freude",
+     "gesten": false
+    },
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S30~mia",
+     "dauer": 0.7,
+     "ausdruck": "baff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       9.3,
+       13
+      ],
+      "blick": [
+       -0.35,
+       8.7,
+       1
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riesig",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.72,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "bak": {
+     "pos": [
+      0.35,
+      0,
+      -1
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    },
+    "mia": {
+     "pos": [
+      -1.1,
+      0,
+      2.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "arme_ausbreiten",
+     "von": "S31~huge-0.1",
+     "dauer": 1.6,
+     "ausdruck": "stolz"
+    },
+    {
+     "wer": "mia",
+     "was": "haende_hoch",
+     "von": "S31~huge-0.05",
+     "dauer": 1.3,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S31~white-0.1",
+     "dauer": 1.13,
+     "pos": [
+      0.3,
+      3.6,
+      0
+     ],
+     "farbe": "#ffffff",
+     "farbe2": "#dcecff",
+     "anzahl": 90,
+     "radius": 1.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       0.8,
+       10.5
+      ],
+      "blick": [
+       0,
+       1.6,
+       -1
+      ],
+      "pos_ende": [
+       0.2,
+       1.2,
+       9.8
+      ],
+      "blick_ende": [
+       0,
+       3.4,
+       -1
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "baecker",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.72,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "bak": {
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "winken",
+     "von": "S32-0.05",
+     "dauer": 1.2,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE SNOW BAKER",
+     "von": "S32~snow-0.1",
+     "bis": 49.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       8.2
+      ],
+      "blick": [
+       0,
+       4.1,
+       -1
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jede",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      0,
+      0,
+      -1.4
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 1
+    },
+    {
+     "id": "fl",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "art": "flocke",
+     "anzahl": 200
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "kopfschuetteln",
+     "von": "S33-0.05",
+     "dauer": 1.4,
+     "ausdruck": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "FLAKES BAKED",
+     "von": "S33~bake-0.1",
+     "bis": 50.87,
+     "start": 0,
+     "ende": 999999,
+     "zaehlzeit": 1.2,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       10.5
+      ],
+      "blick": [
+       0,
+       3.6,
+       -2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "urlaub",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "kopf_halten",
+     "von": "S34-0.05",
+     "dauer": 1.4,
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "900 YEARS. NO DAY OFF.",
+     "von": "S34~holiday-0.3",
+     "bis": 52.62,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       9.0
+      ],
+      "blick": [
+       0,
+       4.15,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jetzt1",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": "S35-0.05",
+     "dauer": 0.5,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOW??",
+     "von": "S35-0.03",
+     "bis": 53.17,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jetzt2",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "haende_hoch",
+     "von": "S36-0.05",
+     "dauer": 0.6,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOW!!",
+     "von": "S36-0.03",
+     "bis": 53.72,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       8.2
+      ],
+      "blick": [
+       0,
+       4.15,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "karte",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      -1.0,
+      0,
+      -1.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 20
+    },
+    "mia": {
+     "pos": [
+      1.0,
+      0,
+      2.2
+     ],
+     "ausdruck": "baff",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    },
+    {
+     "id": "ka",
+     "typ": "rezeptkarte",
+     "pos": [
+      0.0,
+      2.6,
+      1.2
+     ],
+     "leer": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "zeigen",
+     "von": "S37-0.05",
+     "dauer": 1.2,
+     "ziel": [
+      0.9,
+      1.6,
+      2
+     ],
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ka",
+     "von": "S37~recipe-0.3",
+     "dauer": 0.7,
+     "nach": [
+      0.35,
+      1.15,
+      2.8
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.9,
+       11.5
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tor",
+   "von": "S37~grabbed-0.12",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to2",
+     "typ": "goldtor",
+     "pos": [
+      1.2,
+      0,
+      -3
+     ],
+     "offen": 0
+    },
+    {
+     "id": "ko",
+     "typ": "koffer",
+     "an": "bak.hand_rechts",
+     "groesse": 2.2,
+     "farbe": "#ff8a5a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "rennen_zu",
+     "von": "S37~jumped-0.5",
+     "dauer": 0.9,
+     "ziel": [
+      1.0,
+      0,
+      -1.6
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "to2",
+     "von": "S37~suitcase-0.2",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.2,
+       12.5
+      ],
+      "blick": [
+       0,
+       2.6,
+       -1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sprung",
+   "von": "S37~golden-0.15",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      1.2,
+      0,
+      -1.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to2",
+     "typ": "goldtor",
+     "pos": [
+      1.2,
+      0,
+      -3
+     ],
+     "offen": 1
+    },
+    {
+     "id": "ko",
+     "typ": "koffer",
+     "an": "bak.hand_rechts",
+     "groesse": 2.2,
+     "farbe": "#ff8a5a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "springen",
+     "von": "S37~golden-0.1",
+     "dauer": 0.7,
+     "hoehe": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S37~golden-0.1",
+     "dauer": 0.83,
+     "pos": [
+      1.2,
+      2.4,
+      -1.4
+     ],
+     "anzahl": 90,
+     "radius": 1.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       2.2,
+       11.5
+      ],
+      "blick": [
+       1.1,
+       3.3,
+       -2
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlappen",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.3,
+      0,
+      2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to2",
+     "typ": "goldtor",
+     "pos": [
+      1.6,
+      0,
+      -3
+     ],
+     "offen": 0.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopfschuetteln",
+     "von": "S38-0.05",
+     "dauer": 1.0,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IN FLIP-FLOPS?!",
+     "von": "S38-0.03",
+     "bis": 59.32,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       -0.1,
+       1.1,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allein",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "umschauen",
+     "von": "S39-0.05",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       1
+      ],
+      "pos_ende": [
+       0,
+       3.4,
+       17
+      ],
+      "blick_ende": [
+       0,
+       3.0,
+       -1
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "einkind",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "schuechtern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "winken",
+     "von": "S40-0.05",
+     "dauer": 0.7,
+     "ausdruck": "schuechtern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 KID",
+     "von": "S40-0.03",
+     "bis": 61.62,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       7
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einofen",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "of",
+     "von": "S41-0.05",
+     "dauer": 0.6,
+     "weit": 0.45,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 OVEN",
+     "von": "S41-0.03",
+     "bis": 62.47,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       5.8
+      ],
+      "blick": [
+       0,
+       3.0,
+       -4.6
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einhimmel",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "kopf_halten",
+     "von": "S42-0.05",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 WHOLE SKY",
+     "von": "S42-0.03",
+     "bis": 63.62,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       -5
+      ],
+      "blick": [
+       0,
+       1.0,
+       5
+      ],
+      "pos_ende": [
+       0,
+       5.5,
+       -5.6
+      ],
+      "blick_ende": [
+       0,
+       0.6,
+       7
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "leicht",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "anime_siegerpose",
+     "von": "S43-0.05",
+     "dauer": 0.8,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EASY MODE",
+     "von": "S43-0.03",
+     "bis": 64.17,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lesen",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      -0.5,
+      0,
+      2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.2
+    },
+    {
+     "id": "ka",
+     "typ": "rezeptkarte",
+     "pos": [
+      0.55,
+      1.15,
+      2.5
+     ],
+     "leer": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "zeigen",
+     "von": "S44~read-0.2",
+     "dauer": 1.0,
+     "ziel": [
+      0.5,
+      1.2,
+      2.6
+     ],
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      -0.5,
+      0,
+      2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.2
+    },
+    {
+     "id": "ka",
+     "typ": "rezeptkarte",
+     "pos": [
+      0.55,
+      1.15,
+      2.5
+     ],
+     "leer": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "erschrecken",
+     "von": "S45~empty-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S45-0.05",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "404: NOT FOUND",
+     "von": "S45~empty-0.05",
+     "bis": 67.37,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       6.8
+      ],
+      "blick": [
+       0.05,
+       1.1,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raten",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.4
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "offen": 0,
+     "groesse": 0.72,
+     "ruehrt": 11
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "panikarme",
+     "von": "S46-0.05",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TRUST ME, I'M 11",
+     "von": "S46-0.03",
+     "bis": 68.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blech1",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "offen": 0,
+     "groesse": 0.72,
+     "ruehrt": 9,
+     "teig": "#a8d8ff"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "haende_hoch",
+     "von": "S47-0.05",
+     "dauer": 0.6,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ts",
+     "von": "S47-0.05",
+     "dauer": 0.5,
+     "weit": 0.6,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BATCH 1",
+     "von": "S47-0.03",
+     "bis": 69.37,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0.1,
+       1.1,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hart",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.3,
+    "schnee": 0.1
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "n2": {
+     "pos": [
+      -0.5,
+      0,
+      4.8
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "n1": {
+     "pos": [
+      0.6,
+      0,
+      4.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "art": "erbse",
+     "anzahl": 500,
+     "tempo": 11,
+     "mass": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n2",
+     "was": "kopf_halten",
+     "von": "S48-0.05",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "n1",
+     "was": "hopsen",
+     "von": "S48-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BONK BONK BONK",
+     "von": "S48-0.03",
+     "bis": 70.22,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       11
+      ],
+      "blick": [
+       0,
+       1.5,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blech2",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "offen": 0,
+     "groesse": 0.72,
+     "ruehrt": 9,
+     "teig": "#d8b8ff"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "reden",
+     "von": "S49-0.05",
+     "dauer": 0.6,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ts",
+     "von": "S49-0.05",
+     "dauer": 0.5,
+     "weit": 0.6,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BATCH 2",
+     "von": "S49-0.03",
+     "bis": 71.07,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#c8a0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       -0.1,
+       1.1,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.3,
+    "schnee": 0.1
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "n2": {
+     "pos": [
+      -0.55,
+      0,
+      4.8
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    },
+    "n1": {
+     "pos": [
+      0.6,
+      0.0,
+      4.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "art": "flocke",
+     "anzahl": 600,
+     "tempo": 4,
+     "hoch": true,
+     "mass": 2.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "schweben_zu",
+     "von": "S50-0.05",
+     "dauer": 1.2,
+     "ziel": [
+      0.6,
+      1.4,
+      4.6
+     ],
+     "hoehe": 1.4
+    },
+    {
+     "wer": "n2",
+     "was": "umschauen",
+     "von": "S50-0.05",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNOW ↑ ???",
+     "von": "S50-0.03",
+     "bis": 71.92,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#c8a0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       11
+      ],
+      "blick": [
+       0,
+       1.9,
+       4
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blech3",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "offen": 0,
+     "groesse": 0.72,
+     "ruehrt": 12,
+     "teig": "#ffe0a0"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "nicken",
+     "von": "S51-0.05",
+     "dauer": 0.6,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BATCH 3",
+     "von": "S51-0.03",
+     "bis": 72.77,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0.1,
+       1.1,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pulver",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      -0.55,
+      0,
+      1.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.7
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      -0.2,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "groesse": 0.72,
+     "ruehrt": 12,
+     "teig": "#ffe0a0"
+    },
+    {
+     "id": "mz",
+     "typ": "backzutat",
+     "pos": [
+      0.95,
+      1.9,
+      2.6
+     ],
+     "art": "salz",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "erschrecken",
+     "von": "S52~baking-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ts",
+     "von": "S52~much-0.1",
+     "dauer": 1.0,
+     "weit": 0.6,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS. ALL OF IT.",
+     "von": "S52~baking-0.1",
+     "bis": 74.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       8.6
+      ],
+      "blick": [
+       0.1,
+       1.1,
+       1.6
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pizza2",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.35,
+    "schnee": 0.2
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "n1": {
+     "pos": [
+      -0.65,
+      0,
+      4.8
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "art": "pizza",
+     "anzahl": 90
+    },
+    {
+     "id": "r1",
+     "typ": "riesenflocke",
+     "pos": [
+      0.55,
+      6,
+      5
+     ],
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "jubeln",
+     "von": "S53-0.05",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "r1",
+     "von": "S53-0.05",
+     "dauer": 0.48,
+     "nach": [
+      0.6,
+      1.1,
+      5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PIZZA.",
+     "von": "S53-0.03",
+     "bis": 74.77,
+     "bild_y": 0.12,
+     "breite": 0.6,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       11
+      ],
+      "blick": [
+       0,
+       1.8,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unten",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.8,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      -4.5
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "gehen_zu",
+     "von": "S54~black-0.2",
+     "dauer": 2.0,
+     "ziel": [
+      -0.6,
+      0,
+      -1.6
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "kaelte",
+     "von": "S54~reached",
+     "dauer": 1.03,
+     "an": "frost.gesicht",
+     "anzahl": 14
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       9,
+       17
+      ],
+      "blick": [
+       0,
+       2.6,
+       -3
+      ],
+      "pos_ende": [
+       0.2,
+       2.4,
+       11.5
+      ],
+      "blick_ende": [
+       0,
+       3.7,
+       -3
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "einlicht",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.85,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      -1.1,
+      0,
+      0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 35
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "umschauen",
+     "von": "S55-0.05",
+     "dauer": 1.3,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 LIGHT LEFT",
+     "von": "S55~light-0.2",
+     "bis": 79.17,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       2.4,
+       16.5
+      ],
+      "blick": [
+       0.8,
+       3.0,
+       2
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "omafenster",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      -0.1
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zu",
+     "typ": "teigschuessel",
+     "pos": [
+      0.0,
+      0.55,
+      0.75
+     ],
+     "groesse": 0.5,
+     "farbe": "#d9705a",
+     "ruehrt": 5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S56-0.05",
+     "dauer": 0.8,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA'S",
+     "von": "S56-0.03",
+     "bis": 79.72,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.65,
+       2.6
+      ],
+      "blick": [
+       0,
+       1.42,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.85,
+    "schnee": 0
+   },
+   "licht": "frostnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      -0.6,
+      0,
+      1.0
+     ],
+     "ausdruck": "fies",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "faust_heben",
+     "von": "S57-0.05",
+     "dauer": 1.3,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "kaelte",
+     "von": "S57~hand-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0.8,
+      5.6,
+      2.4
+     ],
+     "anzahl": 16
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       11
+      ],
+      "blick": [
+       -0.2,
+       4.2,
+       1
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "zittern",
+     "von": "S58-0.05",
+     "dauer": 1.5,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "mm",
+     "was": "kopf_halten",
+     "von": "S58~forgot-0.1",
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRAIN: OFFLINE",
+     "von": "S58~forgot-0.1",
+     "bis": 83.52,
+     "bild_y": 0.12,
+     "breite": 0.82,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ausser",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.2
+    },
+    {
+     "id": "ei",
+     "typ": "riesenflocke",
+     "pos": [
+      0.0,
+      2.25,
+      1.8
+     ],
+     "art": "stern",
+     "groesse": 0.32
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "nicken",
+     "von": "S59~one-0.1",
+     "dauer": 0.9,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S59~one-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      2.2,
+      1.9
+     ],
+     "anzahl": 50,
+     "radius": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXCEPT ONE",
+     "von": "S59~one-0.1",
+     "bis": 84.97,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       8
+      ],
+      "blick": [
+       0,
+       1.45,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "herz",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.45,
+      0,
+      -0.1
+     ],
+     "ausdruck": "guetig",
+     "richtung": 15
+    },
+    "mia": {
+     "pos": [
+      0.45,
+      0,
+      0.1
+     ],
+     "ausdruck": "freude",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zu",
+     "typ": "teigschuessel",
+     "pos": [
+      0.0,
+      0.5,
+      0.8
+     ],
+     "groesse": 0.5,
+     "farbe": "#d9705a",
+     "ruehrt": 5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S60~know-0.2",
+     "dauer": 1.2,
+     "ausdruck": "guetig"
+    },
+    {
+     "wer": "mia",
+     "was": "faust_an_brust",
+     "von": "S60~heart-0.4",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S60~heart-0.3",
+     "dauer": 0.73,
+     "an": "mia.oben",
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.55,
+       2.64
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 56,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mehl",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.35
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      -0.45,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "groesse": 0.72,
+     "teig": "#fff6e8"
+    },
+    {
+     "id": "zt",
+     "typ": "backzutat",
+     "pos": [
+      0.75,
+      0,
+      3.4
+     ],
+     "art": "mehl",
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "zugreifen",
+     "von": "S61-0.05",
+     "dauer": 0.6,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "zt",
+     "von": "S61-0.05",
+     "dauer": 0.48,
+     "nach": [
+      0.75,
+      0.35,
+      3.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FLOUR",
+     "von": "S61-0.03",
+     "bis": 87.87,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#fff2dc"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zimt",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.45
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      0.45,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "groesse": 0.72,
+     "teig": "#e8b070"
+    },
+    {
+     "id": "zt",
+     "typ": "backzutat",
+     "pos": [
+      -0.75,
+      0,
+      3.4
+     ],
+     "art": "zimt",
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "zugreifen",
+     "von": "S62-0.05",
+     "dauer": 0.6,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "zt",
+     "von": "S62-0.05",
+     "dauer": 0.48,
+     "nach": [
+      -0.75,
+      0.35,
+      3.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CINNAMON",
+     "von": "S62-0.03",
+     "bis": 88.42,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "salz",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      -0.5,
+      0,
+      1.6
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.55
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      0.1,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "groesse": 0.72,
+     "teig": "#e8b070"
+    },
+    {
+     "id": "zt",
+     "typ": "backzutat",
+     "pos": [
+      0.8,
+      1.0,
+      3.0
+     ],
+     "art": "salz",
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "reden",
+     "von": "S63-0.05",
+     "dauer": 0.9,
+     "ausdruck": "konzentriert",
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "zt",
+     "von": "S63-0.05",
+     "dauer": 0.6,
+     "nach": [
+      0.55,
+      1.0,
+      3.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 PINCH",
+     "von": "S63~pinch-0.1",
+     "bis": 89.87,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruehren",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.65
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      0,
+      0,
+      3.1
+     ],
+     "offen": 0,
+     "groesse": 0.72,
+     "teig": "#e8b070",
+     "ruehrt": 6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "reden",
+     "von": "S64-0.05",
+     "dauer": 0.9,
+     "ausdruck": "konzentriert",
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "STIRS",
+     "von": "S64~stir-0.05",
+     "bis": 91.07,
+     "start": 0,
+     "ende": 3,
+     "zaehlzeit": 0.8,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.5,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       7.6
+      ],
+      "blick": [
+       0,
+       0.9,
+       2.6
+      ],
+      "pos_ende": [
+       0,
+       2.6,
+       7.4
+      ],
+      "blick_ende": [
+       0,
+       1.1,
+       2.4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebe",
+   "von": "S64~for-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.75
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      0,
+      0,
+      3.1
+     ],
+     "offen": 0.6,
+     "groesse": 0.72,
+     "teig": "#ffd9a0",
+     "ruehrt": 4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "faust_an_brust",
+     "von": "S64~someone-0.2",
+     "dauer": 1.3,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S64~love-0.2",
+     "dauer": 0.63,
+     "an": "mm.oben",
+     "anzahl": 6
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S64~for-0.05",
+     "dauer": 1.38,
+     "pos": [
+      0,
+      1.2,
+      3
+     ],
+     "anzahl": 60,
+     "radius": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       7.9
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ofen",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0.9,
+      0,
+      0.6
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "haende_hoch",
+     "von": "S65~glow-0.2",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "of",
+     "von": "S65~began-0.1",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S65~glow-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      2.4,
+      -2.6
+     ],
+     "anzahl": 140,
+     "radius": 2.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       9.5
+      ],
+      "blick": [
+       0,
+       2.9,
+       -4
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sterneschnei",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.7,
+    "schnee": 0.35
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "n1": {
+     "pos": [
+      -0.6,
+      0,
+      4.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "n2": {
+     "pos": [
+      0.65,
+      0,
+      4.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 320
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "haende_hoch",
+     "von": "S66~snowed-0.1",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "n2",
+     "was": "spaehen",
+     "von": "S66-0.05",
+     "dauer": 1.6,
+     "ausdruck": "wow"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.0,
+       10
+      ],
+      "blick": [
+       0,
+       6.5,
+       0
+      ],
+      "pos_ende": [
+       0,
+       1.4,
+       11.5
+      ],
+      "blick_ende": [
+       0,
+       2.4,
+       1
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "klein",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.6,
+    "schnee": 0.5
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "n1": {
+     "pos": [
+      0,
+      0,
+      4.8
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 260
+    },
+    {
+     "id": "ei",
+     "typ": "riesenflocke",
+     "pos": [
+      0.0,
+      3.0,
+      5.4
+     ],
+     "art": "stern",
+     "groesse": 0.22
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "hopsen",
+     "von": "S67-0.05",
+     "dauer": 1.3,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ei",
+     "von": "S67-0.05",
+     "dauer": 1.08,
+     "nach": [
+      0.15,
+      1.6,
+      5.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CINNAMON SNOW!",
+     "von": "S67~cinnamon-0.1",
+     "bis": 97.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.12,
+       5
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "landet",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.8,
+    "schnee": 0.45
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      -0.6,
+      0,
+      1.0
+     ],
+     "ausdruck": "fies",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "art": "stern",
+     "anzahl": 200
+    },
+    {
+     "id": "ei",
+     "typ": "riesenflocke",
+     "pos": [
+      0.9,
+      8,
+      3.0
+     ],
+     "art": "stern",
+     "groesse": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "offene_haende",
+     "von": "S68-0.05",
+     "dauer": 1.8,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ei",
+     "von": "S68-0.05",
+     "dauer": 1.0,
+     "nach": [
+      0.75,
+      3.9,
+      3.0
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.4,
+       11.5
+      ],
+      "blick": [
+       0,
+       4.0,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stoppt",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.8,
+    "schnee": 0.45
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "art": "stern",
+     "anzahl": 200
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "erstarren",
+     "von": "S69-0.05",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FROST.EXE STOPPED",
+     "von": "S69~stopped-0.1",
+     "bis": 100.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       9
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hochschau",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.8,
+    "schnee": 0.5
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "art": "stern",
+     "anzahl": 300
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "haende_hoch",
+     "von": "S70-0.05",
+     "dauer": 1.0,
+     "ausdruck": "wow"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.0,
+       9
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gaehnt",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.8,
+    "schnee": 0.55
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "art": "stern",
+     "anzahl": 240
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "gaehnen",
+     "von": "S71~yawned-0.3",
+     "dauer": 1.5,
+     "ausdruck": "gaehnen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YAAAWN",
+     "von": "S71~yawned-0.1",
+     "bis": 102.67,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtboese",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.8,
+    "schnee": 0.55
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "art": "stern",
+     "anzahl": 200
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "kopfschuetteln",
+     "von": "S72-0.05",
+     "dauer": 1.0,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVIL: 0 %",
+     "von": "S72~evil-0.1",
+     "bis": 103.82,
+     "bild_y": 0.12,
+     "breite": 0.65,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       8.8
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalt2",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.8,
+    "schnee": 0.55
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "art": "stern",
+     "anzahl": 200
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "zittern",
+     "von": "S73-0.05",
+     "dauer": 1.2,
+     "ausdruck": "frieren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRRRR",
+     "von": "S73~cold-0.1",
+     "bis": 105.27,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "kaelte",
+     "von": "S73~cold-0.1",
+     "dauer": 0.53,
+     "an": "frost.gesicht",
+     "anzahl": 16
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.0,
+       9.4
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundert",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.9,
+    "schnee": 0
+   },
+   "licht": "erinnerung",
+   "figuren": {
+    "frost": {
+     "pos": [
+      -0.6,
+      0,
+      -9
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fl",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "art": "flocke",
+     "anzahl": 200
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "gehen_zu",
+     "von": "S74-0.05",
+     "dauer": 3.0,
+     "ziel": [
+      0.4,
+      0,
+      -4.5
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS ALONE",
+     "von": "S74~hundred-0.1",
+     "bis": "S74~he-0.05",
+     "start": 0,
+     "ende": 100,
+     "zaehlzeit": 0.8,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WISH: 1 BLANKET",
+     "von": "S74~blanket-0.3",
+     "bis": 108.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.6,
+       8.5
+      ],
+      "blick": [
+       0,
+       3.4,
+       -8
+      ],
+      "pos_ende": [
+       0,
+       1.9,
+       7.5
+      ],
+      "blick_ende": [
+       0,
+       3.6,
+       -6
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.4,
+    "schnee": 0.8
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      -2.3,
+      -0.9
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 200
+    },
+    {
+     "id": "sd",
+     "typ": "schneedecke",
+     "pos": [
+      0,
+      9,
+      1.5
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "frost",
+     "was": "umschauen",
+     "von": "S75-0.05",
+     "dauer": 1.6,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sd",
+     "von": "S75~baked-0.1",
+     "dauer": 0.8,
+     "nach": [
+      0,
+      0,
+      1.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "puff",
+     "von": "S75~him+0.3",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.4,
+      4.4
+     ],
+     "anzahl": 8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLANKET: XXXL",
+     "von": "S75~him-0.05",
+     "bis": 109.97,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       15.5
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S76-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0.1,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      -2.3,
+      -0.9
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    },
+    "mia": {
+     "pos": [
+      1.75,
+      0,
+      5.6
+     ],
+     "ausdruck": "guetig",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 200
+    },
+    {
+     "id": "sd",
+     "typ": "schneedecke",
+     "pos": [
+      0,
+      0,
+      1.5
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "winken",
+     "von": "S76-0.05",
+     "dauer": 1.6,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLEEP MODE: ON",
+     "von": "S76~night-0.1",
+     "bis": 111.42,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.8,
+       14.5
+      ],
+      "blick": [
+       0.2,
+       1.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      1.2,
+      0,
+      -1.8
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    },
+    "mm": {
+     "pos": [
+      -1.2,
+      0,
+      2.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to2",
+     "typ": "goldtor",
+     "pos": [
+      1.2,
+      0,
+      -3
+     ],
+     "offen": 0
+    },
+    {
+     "id": "ko",
+     "typ": "koffer",
+     "an": "bak.hand_rechts",
+     "groesse": 2.2,
+     "farbe": "#ff8a5a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "gehen_zu",
+     "von": "S77~snow-0.1",
+     "dauer": 1.4,
+     "ziel": [
+      0.9,
+      0,
+      -0.4
+     ]
+    },
+    {
+     "wer": "mm",
+     "was": "winken",
+     "von": "S77~came-0.2",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "to2",
+     "von": "S77-0.05",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUNBURN: YES",
+     "von": "S77~back-0.2",
+     "bis": 113.47,
+     "bild_y": 0.12,
+     "breite": 0.72,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       12
+      ],
+      "blick": [
+       0,
+       2.6,
+       -1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kostet",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.8
+    },
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "art": "stern",
+     "anzahl": 120
+    },
+    {
+     "id": "ei",
+     "typ": "riesenflocke",
+     "pos": [
+      0.9,
+      3.4,
+      1.0
+     ],
+     "art": "stern",
+     "groesse": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "essen",
+     "von": "S78~tasted-0.2",
+     "dauer": 1.0,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ei",
+     "von": "S78~tasted-0.3",
+     "dauer": 0.5,
+     "nach": [
+      0.15,
+      3.75,
+      1.3
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.4,
+       8.6
+      ],
+      "blick": [
+       0.05,
+       4.15,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S78~started-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.8
+    },
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "art": "stern",
+     "anzahl": 120
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "traene_kullert",
+     "von": "S78~started",
+     "dauer": 1.5,
+     "ausdruck": "traurig_traene"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       7.8
+      ],
+      "blick": [
+       0,
+       4.15,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meins",
+   "von": "S79-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      -0.5,
+      0,
+      -0.6
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 10
+    },
+    "mm": {
+     "pos": [
+      1.2,
+      0,
+      2.4
+     ],
+     "ausdruck": "schock",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "faust_an_brust",
+     "von": "S79-0.05",
+     "dauer": 1.2,
+     "ausdruck": "geruehrt"
+    },
+    {
+     "wer": "mm",
+     "was": "erschrecken",
+     "von": "S79~my-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY RECIPE!!",
+     "von": "S79~my-0.05",
+     "bis": 117.57,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.0,
+       11
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vergessen",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "kopf_halten",
+     "von": "S80-0.05",
+     "dauer": 1.5,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       4.15,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "darum",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      -0.5,
+      0,
+      2
+     ],
+     "ausdruck": "idee",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    },
+    {
+     "id": "ka",
+     "typ": "rezeptkarte",
+     "pos": [
+      0.55,
+      1.15,
+      2.5
+     ],
+     "leer": true,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "zeigen",
+     "von": "S81~card-0.4",
+     "dauer": 1.2,
+     "ziel": [
+      0.5,
+      1.2,
+      2.6
+     ],
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S81~why-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHE FORGOT IT",
+     "von": "S81~empty-0.2",
+     "bis": 121.37,
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0.05,
+       1.1,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wo",
+   "von": "S82-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      -0.5,
+      0,
+      -0.6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "reden",
+     "von": "S82-0.05",
+     "dauer": 1.3,
+     "ausdruck": "verwirrt",
+     "gesten": false
+    },
+    {
+     "wer": "bak",
+     "was": "offene_haende",
+     "von": "S82~find-0.1",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       3.4,
+       8.6
+      ],
+      "blick": [
+       -0.3,
+       4.15,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "omas",
+   "von": "S83-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "faust_an_brust",
+     "von": "S83-0.05",
+     "dauer": 1.5,
+     "ausdruck": "freude"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rosie",
+   "von": "S84-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "nicken",
+     "von": "S84-0.05",
+     "dauer": 0.7,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROSIE",
+     "von": "S84-0.03",
+     "bis": 125.42,
+     "bild_y": 0.12,
+     "breite": 0.55,
+     "farbe": "#d8a8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       6.6
+      ],
+      "blick": [
+       0.1,
+       1.1,
+       2
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleinerosie",
+   "von": "S85-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backhimmel",
+   "figuren": {
+    "bak": {
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "kopf_halten",
+     "von": "S85-0.05",
+     "dauer": 1.1,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LITTLE ROSIE?!",
+     "von": "S85-0.03",
+     "bis": 126.27,
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       7.6
+      ],
+      "blick": [
+       0,
+       4.15,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sechzig",
+   "von": "S86-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backerinnerung",
+   "figuren": {
+    "bak": {
+     "pos": [
+      -1.2,
+      0,
+      -0.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 25
+    },
+    "rosie": {
+     "pos": [
+      0.95,
+      0,
+      2.2
+     ],
+     "ausdruck": "baff",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 0.7
+    },
+    {
+     "id": "ka",
+     "typ": "rezeptkarte",
+     "pos": [
+      0.0,
+      2.6,
+      1.2
+     ],
+     "leer": false,
+     "offen": 1
+    },
+    {
+     "id": "to2",
+     "typ": "goldtor",
+     "pos": [
+      3.4,
+      0,
+      -3.6
+     ],
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "zeigen",
+     "von": "S86~needed-0.3",
+     "dauer": 1.4,
+     "ziel": [
+      0.9,
+      1.4,
+      2
+     ],
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "rosie",
+     "was": "haende_hoch",
+     "von": "S86~needed",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ka",
+     "von": "S86~needed-0.3",
+     "dauer": 0.8,
+     "nach": [
+      0.25,
+      1.2,
+      2.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "60 YEARS AGO",
+     "von": "S86-0.03",
+     "bis": "S86.ende",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       11.5
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maedchen",
+   "von": "S87-0.1",
+   "ort": {
+    "name": "wolkenbackstube"
+   },
+   "licht": "backerinnerung",
+   "figuren": {
+    "rosie": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "of",
+     "typ": "himmelsofen",
+     "pos": [
+      0,
+      0,
+      -4.6
+     ],
+     "offen": 1
+    },
+    {
+     "id": "ts",
+     "typ": "teigschuessel",
+     "pos": [
+      0,
+      0,
+      3.1
+     ],
+     "offen": 0.6,
+     "groesse": 0.72,
+     "teig": "#ffd9a0",
+     "ruehrt": 6
+    },
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "art": "stern",
+     "anzahl": 120
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "rosie",
+     "was": "jubeln",
+     "von": "S87~baked-0.1",
+     "dauer": 1.5,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S87~little-0.1",
+     "dauer": 1.8,
+     "pos": [
+      0,
+      1.8,
+      1.6
+     ],
+     "anzahl": 70,
+     "radius": 1.1
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.1,
+       1.8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "behalten",
+   "von": "S88-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.35,
+      0,
+      -0.1
+     ],
+     "ausdruck": "guetig",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "rezeptkarte",
+     "pos": [
+      0.4,
+      1.2,
+      0.5
+     ],
+     "leer": false,
+     "offen": 1,
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "faust_an_brust",
+     "von": "S88~kept-0.1",
+     "dauer": 1.6,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S88~recipe-0.1",
+     "dauer": 1.43,
+     "pos": [
+      0.4,
+      1.3,
+      0.7
+     ],
+     "anzahl": 40,
+     "radius": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KEPT IT SAFE",
+     "von": "S88~all-0.1",
+     "bis": 134.22,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       2.64
+      ],
+      "blick": [
+       -0.02,
+       1.3,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "darumkalt",
+   "von": "S89-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      -0.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bl",
+     "typ": "zimtblech",
+     "pos": [
+      0,
+      0.62,
+      0.75
+     ],
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_halten",
+     "von": "S89-0.05",
+     "dauer": 1.6,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bl",
+     "von": "S89-0.05",
+     "dauer": 0.6,
+     "nach": [
+      0,
+      0.78,
+      0.9
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "COOKIES = SNOW",
+     "von": "S89~cold-0.3",
+     "bis": 136.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.45,
+       2.64
+      ],
+      "blick": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heim",
+   "von": "S90-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0.2,
+      0,
+      -3
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 240
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "rennen_zu",
+     "von": "S90-0.05",
+     "dauer": 1.5,
+     "ziel": [
+      0.2,
+      0,
+      4
+     ]
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.3,
+       5.5
+      ],
+      "blick": [
+       0.2,
+       1.1,
+       -2
+      ],
+      "pos_ende": [
+       0.3,
+       1.3,
+       10.6
+      ],
+      "blick_ende": [
+       0.2,
+       1.1,
+       4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "omaschnee",
+   "von": "S91-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "art": "stern",
+     "anzahl": 260
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "offene_haende",
+     "von": "S91-0.05",
+     "dauer": 1.7,
+     "ausdruck": "wow"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.4,
+       13.5
+      ],
+      "blick": [
+       0,
+       2.4,
+       3
+      ],
+      "pos_ende": [
+       0.1,
+       1.8,
+       10.5
+      ],
+      "blick_ende": [
+       0,
+       1.6,
+       3.4
+      ],
+      "fov": 42
+     }
+    }
+   ]
+  },
+  {
+   "id": "zunge",
+   "von": "S92-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 200
+    },
+    {
+     "id": "ei",
+     "typ": "riesenflocke",
+     "pos": [
+      0.25,
+      3.6,
+      4.9
+     ],
+     "art": "stern",
+     "groesse": 0.075
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "umschauen",
+     "von": "S92-0.05",
+     "dauer": 0.8,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ei",
+     "von": "S92-0.05",
+     "dauer": 1.3,
+     "nach": [
+      0,
+      1.44,
+      4.6
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.62,
+       4
+      ],
+      "fov": 34,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S93-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.62,
+      0,
+      4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 35
+    },
+    "mia": {
+     "pos": [
+      0.6,
+      0,
+      4.3
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 200
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "hand_oeffnen",
+     "von": "S93~looked-0.1",
+     "dauer": 1.6,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       12.2
+      ],
+      "blick": [
+       0,
+       1.35,
+       4
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gesicht",
+   "von": "S93~long-0.2",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 200
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "hand_oeffnen",
+     "von": "S93~long-0.15",
+     "dauer": 0.9,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.65,
+       4
+      ],
+      "fov": 32,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sagtmia",
+   "von": "S94-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 200
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "reden",
+     "von": "S94~mia-0.05",
+     "dauer": 0.5,
+     "ausdruck": "geruehrt",
+     "gesten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S94~mia",
+     "dauer": 0.43,
+     "an": "oma.oben",
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.65,
+       4
+      ],
+      "fov": 31,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mia2",
+   "von": "S95-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 200
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "traene_kullert",
+     "von": "S95-0.05",
+     "dauer": 0.8,
+     "ausdruck": "traenen_lachen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.18,
+       4.4
+      ],
+      "fov": 32,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gebacken",
+   "von": "S95~something-0.12",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.45,
+      0,
+      4
+     ],
+     "ausdruck": "lachen",
+     "richtung": 30
+    },
+    "mia": {
+     "pos": [
+      0.4,
+      0,
+      4.2
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": -30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 260
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umarmen",
+     "von": "S95~something-0.08",
+     "dauer": 1.3,
+     "ziel": "oma"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S95~something-0.12",
+     "dauer": 0.55,
+     "pos": [
+      0,
+      2.2,
+      4.3
+     ],
+     "anzahl": 8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BAKING: 1 / 48",
+     "von": "S95~something",
+     "bis": 147.97,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       4
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "morgen2",
+   "von": "S96-0.1",
+   "ort": {
+    "name": "wohnzimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.42,
+      0,
+      -0.1
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 25
+    },
+    "mia": {
+     "pos": [
+      0.42,
+      0,
+      0.2
+     ],
+     "ausdruck": "guetig",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "kopf_kratzen",
+     "von": "S96~forget-0.3",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S96~forget",
+     "dauer": 0.9,
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       2.84
+      ],
+      "blick": [
+       0,
+       1.25,
+       0.1
+      ],
+      "fov": 60,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "okay2",
+   "von": "S97-0.1",
+   "ort": {
+    "name": "wohnzimmer"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "schulterzucken",
+     "von": "S97-0.05",
+     "dauer": 0.9,
+     "ausdruck": "guetig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       2.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       0.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mache",
+   "von": "S98-0.1",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "mm": {
+     "pos": [
+      -0.45,
+      0,
+      4.6
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 10
+    },
+    "oma": {
+     "pos": [
+      0.6,
+      0,
+      4.0
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 340
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "anime_siegerpose",
+     "von": "S98~make-0.1",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "klatschen",
+     "von": "S98~just-0.1",
+     "dauer": 1.5,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S98~make-0.1",
+     "dauer": 1.13,
+     "pos": [
+      0,
+      2.4,
+      4
+     ],
+     "anzahl": 90,
+     "radius": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LET IT STAR",
+     "von": "S98~snow-0.3",
+     "bis": 152.62,
+     "bild_y": 0.12,
+     "breite": 0.75,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "undnein",
+   "von": "S99-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "mm": {
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "kopfschuetteln",
+     "von": "S99-0.05",
+     "dauer": 0.7,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.35,
+       2.62
+      ],
+      "blick": [
+       0,
+       1.15,
+       0.1
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "toast",
+   "von": "S100-0.1",
+   "ort": {
+    "name": "kueche"
+   },
+   "licht": "morgen",
+   "figuren": {
+    "mm": {
+     "pos": [
+      -0.27,
+      0,
+      -0.3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tt",
+     "typ": "toaster",
+     "pos": [
+      0.42,
+      0.95,
+      0.1
+     ],
+     "groesse": 1.2,
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mm",
+     "was": "panikarme",
+     "von": "S100~make-0.2",
+     "dauer": 1.6,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "tt",
+     "von": "S100~toast-0.15",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "rauch",
+     "von": "S100-0.05",
+     "dauer": 2.54,
+     "pos": [
+      0.42,
+      1.4,
+      0.1
+     ],
+     "anzahl": 9
+    },
+    {
+     "typ": "schnee",
+     "von": "S100~toast+0.4",
+     "dauer": 0.89,
+     "anzahl": 200
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOAST: 0 / 48",
+     "von": "S100~toast-0.1",
+     "bis": "S100.ende+1.0",
+     "bild_y": 0.12,
+     "breite": 0.8,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       2.64
+      ],
+      "blick": [
+       0.05,
+       1.2,
+       -0.2
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S100.ende+1.05",
+   "ort": {
+    "name": "schneegasse",
+    "dunkel": 0,
+    "schnee": 1
+   },
+   "licht": "zimtnacht",
+   "figuren": {
+    "frost": {
+     "pos": [
+      0,
+      -2.3,
+      -0.9
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    },
+    "n1": {
+     "pos": [
+      -1.5,
+      1.7,
+      1.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 30
+    },
+    "n2": {
+     "pos": [
+      1.9,
+      0,
+      5.6
+     ],
+     "ausdruck": "lachen",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "re",
+     "typ": "flockenregen",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "stern",
+     "anzahl": 260
+    },
+    {
+     "id": "sd",
+     "typ": "schneedecke",
+     "pos": [
+      0,
+      0,
+      1.5
+     ],
+     "rodeln": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "n1",
+     "was": "jubeln",
+     "von": "S100.ende+1.1",
+     "dauer": 1.9,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "n2",
+     "was": "winken",
+     "von": "S100.ende+1.1",
+     "dauer": 1.9,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST. HILL. EVER.",
+     "von": "S100.ende+1.1",
+     "bis": "S100.ende+3.1",
+     "bild_y": 0.12,
+     "breite": 0.85,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.4,
+       15
+      ],
+      "blick": [
+       0.1,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
