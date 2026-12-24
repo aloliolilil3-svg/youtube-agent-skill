@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 24.12.2026, 15:35 UTC*
+*Zuletzt aktualisiert: 24.12.2026, 18:05 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -10,14 +10,17 @@
   Alltagsfehler und persönlich („Was mache ich da mein ganzes Leben lang falsch?“), siehe `gehirn/lebenstipps.md`.
 - **Jedes Video:** erstes Bild und erster Satz packen innerhalb einer Sekunde, Spannungskurve, in jedem Satz bewegt sich
   etwas Passendes (Prüfung: `studio/bewegung.py`), echter Plot-Twist, spannender und gruseliger, kleine Memes.
-- **Anime-Videos: PAUSE.** Keine Higgsfield-Credits ausgeben, bis der Besitzer es ausdrücklich sagt
-  (`gehirn/anime-kaempfe.md`).
+- **Jedes Video höchstens 1 Minute** (seit 24.12.2026); längere Geschichten in Parts (`studio/teilen.py`, `studio/raus_parts.py`,
+  FORMAT.md 3a). Sätze für den Schnitt: 126-1 nach 31, 69 (Part 1–3) · 127 nach 27, 64 · 128 nach 32, 63 · 124 nach 38, 73 ·
+  125 nach 22, 57, 87 · 126-2 wird Part 4 ff. · 119 und 121 noch aussuchen.
+- **Anime-Kampf OHNE Credits** (Wunsch 24.12.2026): eigener Rechner malt und bewegt, siehe `studio/anime/werkzeug/LIES-MICH.md`;
+  Kampf 06 „Kuro gegen Shishi“ = 31 Bilder, 23 Clips (`kampf06.py`). Keine Higgsfield-Credits ausgeben.
 - Kurz, einfach, ohne Fachbegriffe reden (Deutsch); nur bei Geld, Rechten oder Geschmack fragen. Jedes fertige Video
   sofort schicken.
 
 ## Fertig
 - **Geschickt:** 008–011 (Deutsch), 012, 013 Teil 1–3, 040, 076, 077, 081 Teil 1 + 2, 085, 093 Teil 1–6, 094 Teil 1–3,
-  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 110 Teil 1 + 2, 111, 112, 113 Teil 1 + 2, 114, 115 Teil 1 + 2, 116, 118, 122 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
+  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 110 Teil 1 + 2, 111, 112, 113 Teil 1 + 2, 114, 115 Teil 1 + 2, 116, 117, 118, 122, 123, 126 Teil 1 (alle Englisch), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
 - **Maschine:** Animation `studio/anim/`, Geräusche `studio/ton/`, englische Gefühls-Stimme (Chatterbox, „Hörprobe 1“)
   mit gemessenen Wortzeiten, Schnitt mit Teil-Karte, Prüfung für Bewegung und Anfang.
 - Tageslauf auf Englisch, Warteschlange, Serien- und Figuren-Datenbank, Freitagsbericht, 72-Stunden-Suche, Marke.
