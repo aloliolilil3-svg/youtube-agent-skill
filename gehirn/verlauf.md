@@ -86,3 +86,5 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-24 06:33 UTC: Film 112 „Durstiger Weihnachtsbaum“ (Lebenstipp, 3D, 59 s) fertig, geprüft (0 zu ruhig, Anfang gut) und geschickt.
 - 2026-12-24 06:49 UTC: Ganzer Stand nach main gesichert (alle Tests grün), neuer Tageslauf 2× am Tag eingerichtet.
 - 2026-12-24 07:08 UTC: Medusa Teil 3 (Finale) geschickt – Serie 106 komplett.
+- 2026-12-24 07:19 UTC: Serie 115 „The Sun Needs a Kid“ (2 Teile): Drehbücher, Orte, Requisiten, Geräusche fertig – wartet auf die Stimme.
+- 2026-12-24 07:22 UTC: Film 108-waterproof-towel geschickt.
