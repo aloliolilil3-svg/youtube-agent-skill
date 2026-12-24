@@ -98,15 +98,17 @@ export function mensch(c, x, y, s, o = {}) {
   const k = s / 1000; c.save(); c.translate(x, y); c.scale(k * (o.spiegel ? -1 : 1), k); const kl = o.kleid || '#3a4256', ha = o.haut || '#c89a7a', g = o.gang === undefined ? 0 : Math.sin(o.gang * TAU), rock = o.rock ?? 0;
   if (o.schatten !== false) { c.save(); c.scale(1, 0.13); schein(c, 0, 0, 260, '#000000', 0.7); c.restore(); }
   for (const q of [-1, 1]) { const h = q * g * 36, bx = q * 52; voll(c, rund(bx - 34, -470, 68, 440 - Math.max(0, h), 20), q > 0 ? dunkel(o.hose || '#23283a', 0.35) : o.hose || '#23283a'); voll(c, rund(bx - 44 + q * 6, -52 - Math.max(0, h), 88, 50, 22), o.schuh || '#14161e'); }
+  if (o.haarform === 'lang' && !o.vonhinten) { c.save(); c.translate(0, -800); c.rotate(o.kopf || 0); haarHinten(c, o); c.restore(); }
   const ar = o.arme || [0.1, -0.1]; for (const q of [-1, 1]) if (!(o.armvorn && o.armvorn.includes(q))) arm(c, q, ar[q < 0 ? 0 : 1], o, kl, ha);
   const L = -430 + rock * 380, w = 1 + rock * 0.42, wh = (o.weht || 0) * 40; zwei(c, weg([[-92, -778], [-128, -700], [-118 * w * 0.94, -540], [-138 * w + wh, L], [-60 + wh, L + 18], [60 + wh, L + 18], [138 * w + wh, L], [118 * w * 0.94, -540], [128, -700], [92, -778], [0, -800]]), kl, 14, { innen: o.muster });
   if (o.vorn) o.vorn(c); for (const q of [-1, 1]) if (o.armvorn && o.armvorn.includes(q)) arm(c, q, ar[q < 0 ? 0 : 1], o, kl, ha);
   c.save(); c.translate(0, -800); c.rotate(o.kopf || 0); kopf(c, o, ha); c.restore(); c.restore();
 }
 function arm(c, q, w, o, kl, ha) { const kn = (o.knick || [0, 0])[q < 0 ? 0 : 1]; c.save(); c.translate(q * 108, -738); c.rotate(-w); voll(c, rund(-34, -22, 68, 220, 32), q > 0 ? dunkel(kl, 0.3) : dunkel(kl, 0.08)); c.translate(0, 180); c.rotate(-kn); voll(c, rund(-30, -22, 60, 190, 28), q > 0 ? dunkel(kl, 0.34) : dunkel(kl, 0.12)); voll(c, ell(0, 186, 30, 38), q > 0 ? dunkel(ha, 0.25) : ha); if (o.hand) o.hand(c, q); c.restore(); }
+function haarHinten(c, o) { const l = o.haarlang || 0; zwei(c, weg([[-92, -176], [-118, -60], [-122, 120], [-104, 250 + l], [-30, 270 + l], [40, 262 + l], [104, 250 + l], [122, 120], [118, -60], [92, -176], [0, -236]]), o.haar || '#1a1518', 20, { tief: 0.25 }); }
 function kopf(c, o, ha) {
   const hf = o.haar || '#1a1518', form = o.haarform || 'kurz', hinten = o.vonhinten;
-  if (form === 'lang') zwei(c, weg([[-92, -176], [-118, -60], [-122, 120], [-104, 250 + (o.haarlang || 0)], [-30, 270 + (o.haarlang || 0)], [40, 262 + (o.haarlang || 0)], [104, 250 + (o.haarlang || 0)], [122, 120], [118, -60], [92, -176], [0, -236]]), hf, 20, { tief: 0.25 });
+  if (form === 'lang' && !hinten) for (const q of [-1, 1]) zwei(c, weg([[q * 74, -170], [q * 112, -60], [q * 116, 110], [q * 96, 236 + (o.haarlang || 0)], [q * 66, 210 + (o.haarlang || 0)], [q * 74, 60], [q * 84, -60]]), hf, q > 0 ? 60 : 200, { tief: 0.25 });
   if (form === 'dutt') voll(c, ell(10, -226, 56, 48), hf);
   voll(c, rund(-34, -40, 68, 70, 18), dunkel(ha, 0.35)); const g = weg([[-82, -170], [-92, -110], [-78, -34], [-30, 6], [30, 6], [78, -34], [92, -110], [82, -170], [0, -214]]); if (hinten) { voll(c, g, hf); if (form === 'lang') zwei(c, weg([[-96, -176], [-112, 0], [-108, 250], [0, 268], [108, 250], [112, 0], [96, -176], [0, -238]]), hf, 24, { tief: 0.25 }); } else { zwei(c, g, ha, 16, { tief: 0.24 }); if (o.gesicht) o.gesicht(c); else for (const q of [-1, 1]) voll(c, ell(q * 34, -96, 9, 12), '#0c0a0e'); }
   if (form === 'tuch') { zwei(c, weg([[-104, -60], [-112, -150], [-70, -232], [0, -252], [70, -232], [112, -150], [104, -60], [86, -120], [60, -180], [0, -200], [-60, -180], [-86, -120]]), hf, 14); }
