@@ -578,8 +578,8 @@ ersetzt die frühere Regel „jede Figur hat ihr eigenes Geräusch“.
 
 - **★ GILT AB 25.12.2026 (ersetzt den Erzähler-Aufbau weiter unten): Neon-Film ohne Ton, Wort für Wort zum Lied.** Der Besitzer schickt einen Part des Liedes und legt den Original-Ton selbst in YouTube darunter. Ablauf:
   1. Part nur zum Messen benutzen: Tempo und Einsatz des Basses (`werkzeug/takt.py`), dann anhören, WAS und WANN gesungen wird. Nie Ton oder Bild daraus in einen Film oder ins Repo.
-  2. **Jedes gesungene Wort bekommt ein eigenes Bild**, der Schnitt sitzt auf dem Wort (ab Sekunde 0, Film genauso lang wie der Part). Keine erfundene Handlung daneben, keine eigenen Textzeilen: beides wollte der Besitzer nicht.
-  3. Songtext wird nicht ins Bild geschrieben (gehört den Künstlern); oben bleibt Platz. Titel + Künstler einmal zeigen, am besten wenn der Titel gesungen wird.
+  2. **Jedes gesungene Wort bekommt ein eigenes Bild**, der Schnitt sitzt auf dem Wort (ab Sekunde 0, Film genauso lang wie der Part). Keine erfundene Handlung daneben.
+  3. **Immer Text im Bild (Wunsch des Besitzers, 25.12.):** kurze EIGENE Worte, die im Moment der gesungenen Stelle dasselbe sagen und zum Bild passen (Feld `text` = eigene Textspur), Wort für Wort eingeblendet. Der Songtext selbst wird nicht ins Bild geschrieben (gehört den Künstlern). Titel + Künstler einmal zeigen, am besten wenn der Titel gesungen wird.
   4. Größter Knall beim Bass-Einsatz, danach pocht das Bild im Takt (`takt`). Stimmung tief und traurig; letztes Bild = erstes Bild (läuft endlos).
   5. **Erst schicken, erst nach dem Ja des Besitzers in den Ordner** (bis dahin steht der Name in `wartet.json` des Ordners).
   Muster: `studio/legenden/filme/neon/180.js` (YOU). Baukasten: `studio/legenden/neon.js`.

@@ -17,8 +17,18 @@ const finger = (c, x, y, s, f, w) => drehe(c, x, y, w, (q) => { const p = weg([[
 const paar = (c, T, g, allein = 0) => { er(c, 415, 1690, 1040, T, { dreh: 0.8, blick: [0.6, 0.4], auge: allein > 0.5 ? 'traurig' : 'zu', traene: allein > 0.7 ? 1 : 0, herz: 1 - 0.7 * allein, hr: [330, -470], hl: [250, -400] }); if (g > 0.02) sie(c, 660, 1690, 980, T, { spiegel: 1, dreh: 0.8, auge: 'zu', geist: g, schatten: false, hr: [300, -540], hl: [220, -420] }); };
 const pink = (c, T, a = 0.13) => { grund(c, '#2a0628', '#0b0318'); strahlen(c, 540, 1000, G, a, T); };
 export default N.film({
-  takt: { bpm: 90, ab: 0.3, von: 5.55, kraft: 0.028 }, ohneText: true,
-  farben: { blau: R, pink: G },
+  takt: { bpm: 90, ab: 0.3, von: 5.55, kraft: 0.028 }, 
+  // eigene Worte (kein Songtext), im Moment der gesungenen Stelle und mit derselben Bedeutung
+  text: [
+    [0, 1.54, 'SHE LIVES IN MY {HEAD|pink,pocht}', 160], [1.54, 2.5, 'MY WHOLE {HEART|pink,pocht}', 170],
+    [2.5, 4.02, 'AWAKE AT {3 AM|blau}', 170], [4.02, 4.38, '{CALL ME|pink,zittert}', 190],
+    [4.38, 4.98, 'ALL THE {OTHERS|grau,blass}', 160], [4.98, 5.6, 'ONLY {NOISE|weiss,zittert}', 180],
+    [6.97, 8.97, 'YOUR VOICE IS MY {FAVORITE SONG|pink,pocht}', 140],
+    [8.97, 10.3, 'SO MANY {HANDS|grau}', 170], [10.3, 10.56, '{COLD|eis}', 230], [10.56, 10.92, '{WARM|pink}', 230],
+    [10.92, 11.72, 'JUST LIKE {THIS|pink,pocht}', 170], [11.72, 13.63, 'STAY A LITTLE {LONGER|pink}', 160],
+    [13.63, 14.58, 'BUT YOU LEFT {LONG AGO|blau,sinkt}', 150], [14.58, 16.5, 'ONLY IN MY {HEAD|pink}', 170],
+  ],
+  farben: { blau: R, pink: G, grau: '#a8b2d0', weiss: '#ffffff', eis: '#a8e0ff' },
   zeilen: [
     // 1 wissen: sie leuchtet in seinem Kopf
     ['kopf', 0.6, (c, k) => { const T = k.T, t = k.t; raum(c); staub(c, T, G); kam(c, T, { z: 1 + 0.16 * t, cy: 930 }, (q) => kopf(q, T, { auge: 'zu' })); }, 'hart', { treffer: [0.02] }],
