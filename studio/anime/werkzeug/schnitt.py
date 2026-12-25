@@ -49,7 +49,7 @@ D=t0; von,bis=(float(sys.argv[3]),float(sys.argv[4])) if len(sys.argv)>4 else (0
 p=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-crf','16','-preset','fast','-pix_fmt','yuv420p',tmp],stdin=subprocess.PIPE)
 akt=None
 for f in range(round(von*FPS),round(bis*FPS)):
-    t=f/FPS; k=max(i for i,s in enumerate(T) if s['t0']<=t+1e-6); s=T[k]; u=t-s['t0']; a=min(1,u/s['d'])
+    t=f/FPS; k=max(i for i,s in enumerate(T) if s['t0']<=t+1e-6); s=T[k]; u=max(0,t-s['t0']); a=min(1,u/s['d'])
     if k!=akt: akt=k; X,istclip=lade(s['q']); Fu=Funken(*s['funken'],k) if s['funken'] else None
     b=X[min(len(X)-1,int(s['ab']+u*s['tempo']))]; e=a**s['ease']; z=s['z'][0]+(s['z'][1]-s['z'][0])*e
     (x0,y0),(x1,y1)=s['pan']; r=np.random.default_rng(f//2); w=s['wackel']*max(0,1-u*2.2)+s['wackel']*.18; dx,dy=(r.uniform(-1,1,2)*w)

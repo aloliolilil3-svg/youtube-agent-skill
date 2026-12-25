@@ -5,7 +5,7 @@ N={};exec(open(sys.argv[1]).read())
 b=json.load(open(G+'stories/en/178-come-thru.json'));b.pop('aussprache',None)
 p=G+'serien/serien.json';d=json.load(open(p));f=d['serien']['drama']['folgen']
 for n,(t,h,x,de,l,au) in N.items():
-    s=dict(b);s.update(title=t,hook=h,text=x,description=de,musik_tipp=f"Lied: {l} (aus deiner Playlist, in der App hinzufügen). Es steht auch im Bild. Leise unter die Stimme legen, am Schluss lauter.")
+    s=dict(b);t=l if len(l)<=50 else t; s.update(title=t,hook=h,text=x,description=de,musik_tipp=f"Lied: {l} (aus deiner Playlist, in der App hinzufügen). Es steht auch im Bild. Leise unter die Stimme legen, am Schluss lauter.")
     if au: s['aussprache']=au
     assert len(t)<=50 and len(h)<=30,(n,len(t),len(h))
     json.dump(s,open(G+f'stories/en/{n}.json','w'),ensure_ascii=False,indent=2)
