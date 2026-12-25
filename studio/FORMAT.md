@@ -594,7 +594,22 @@ ersetzt die frühere Regel „jede Figur hat ihr eigenes Geräusch“.
 
 ## Satisfying Videos (Wunsch des Besitzers, 25.12.2026: „genau solche soundeffekte, der hintergrund soll einfach leise sein … einen ganzen ordner mit satisfying videos“)
 - **Eine Regel, sofort zu sehen.** Dunkler Grund, ein klares Objekt in der Mitte (Ring, Bahn, Glas), großer Zähler oben. Kein Erzähler, kein Lied.
-- **Ablauf:** 2–3 knappe Fehlversuche, dann verdoppelt sich alles, die Abstände werden immer kürzer. Volle Größe erreicht → kurze Stille → der große Moment → Schluss, den keiner erwartet → letztes Bild geht nahtlos ins erste über.
+- **Ablauf:** 2–3 knappe Fehlversuche, dann wird es mit jedem Treffer mehr, **immer im selben festen Takt** (siehe Messwerte unten). Volle Größe erreicht → kurze Stille → der große Moment → Schluss, den keiner erwartet → letztes Bild geht nahtlos ins erste über.
 - **Eigene Figur mit Gesicht** (Frosch, Zwiebel, Monster), nie die aus einem Beispielvideo. Länge 15–35 s, 60 Bilder/s.
 - **Ton:** jeder Treffer = harter Schlag mit tiefem Wumms + heller Glocken-Akkord (jeder Treffer der nächste Akkord) + viele kleine Kugel-Klicks. Vor dem Knall steigende Spannung. Hintergrund nur ein ganz leises Brummen. Ziel −14 LUFS, Spitze höchstens −1 dB.
 - Maschine: `studio/baelle/figur/` (`bash film.sh frosch|zwiebel|monster|herz ZIEL.mp4`).
+
+## ★ JEDES Beispielvideo des Besitzers: erst messen, dann bauen (Pflicht, Wunsch vom 25.12.2026: „analysiere die Videos so genau du kannst, mit jedem einzelnen Detail, und erst dann mach die Videos … mache das in Zukunft mit jedem Video, das ich dir schicke“)
+1. **Messen, bevor eine Zeile gebaut wird:** `python3 -I studio/analyse/beispiel.py VIDEO ZIELORDNER` (rund 2 s). Bögen ansehen (erste 6 Sekunden mit 10 Bildern/s, ganzer Film, Klangbild).
+2. **Aufschreiben:** Takt (Abstand der Treffer), Länge jeder Phase, Tempo der Bewegung (Punkte je Sekunde), was sich bewegt und was still steht, wie viele Dinge gleichzeitig im Bild sind, Kamera, Farben, Schrift, Pausen, jeder Ton (Zeit, Höhe, Länge, Lautstärke gegen den Hintergrund), erster Moment, Höhepunkt, Schluss, Übergang zum Anfang. Bewegtes, auf das es ankommt (Ball, Hand, Kiefer), Bild für Bild verfolgen.
+3. **Mit den Messwerten bauen**, aber eigene Figur, eigene Farben, eigene Worte, eigener Schluss. Nie Namen, Zeichen, Figuren oder Ton aus dem Beispiel.
+4. **Danach vergleichen:** eigenes Video mit demselben Werkzeug messen, beide Zahlenreihen nebeneinander. Weicht Takt oder Tempo ab, wird nachgebessert, bevor es geschickt wird.
+5. **Einfach halten:** nur so viele Dinge im Bild wie im Beispiel. Kommt mir etwas Zusätzliches in den Sinn, bleibt es weg.
+6. Alle übrigen Regeln gelten weiter (erste Sekunde, Spannung, Schleife, Prüfung vor dem Schicken, Ordner, Speichern).
+
+### Gemessen am 25.12. (Vorgaben für Satisfying Videos)
+- **Figur im Ring (22,8 s):** Biss genau alle **1,10 s** (0,65 · 1,75 · 2,85 · 3,95 …), immer dieselbe eine Bewegung: 0,37 s zu (immer schneller), 0,1 s geschlossen, 0,47 s auf, Rest Ruhe. Drei Fehlbisse, der vierte trifft. Zähler rollt in 0,2 s hoch. Beim letzten Treffer rund 3 s Stille mit Rot, dann Knall, dann leer, dann eine Kugel.
+- **Der Ball ist frei:** gerade, gleichmäßige Bahn, rund 700 Punkte/s (bei 1080 Breite), echter Abprall an Ring und Lippen. Die Figur zielt nicht; ob er drin ist, ist Zufall. **Nie einen Ball lenken, umsetzen oder beschleunigen.** Stattdessen Tausende freie Würfe rechnen (`suche.mjs`) und den spannendsten aussuchen.
+- **0 % bis 100 % (30,6 s):** fünf Runden, je 4,3 bis 7 s, Kamera und Umgebung völlig still, nur ein Gegenstand bewegt sich, jede Runde beginnt mit demselben Fall. Zwei-Ton-Zeichen zu Beginn jeder Runde.
+- **Licht im Oval (40,5 s):** Ankunft genau alle **3,00 s**, Tempo immer gleich (rund 250 Punkte/s), **schnurgerade, dünne Linien**, die stehen bleiben. Vier Akkorde im Kreis, je einer pro Ankunft. Kein Zähler, kein Text, kein Wackeln.
+- **Daraus:** fester Takt wie ein Metronom, nie schneller werden · eine Bewegung · ruhige Kamera · Linien gerade und dünn · Hintergrund fast still.

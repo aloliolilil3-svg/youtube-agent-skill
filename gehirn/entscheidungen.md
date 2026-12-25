@@ -72,3 +72,4 @@ Neueste unten. Format: `- JJJJ-MM-TT: Entscheidung – Grund`.
 - 2026-12-25: Song-Videos (Ring/Ball) gehen ab 25.12. komplett ohne Ton an den Besitzer; er schneidet und vertont selbst.
 - 2026-12-25: Song-Videos heißen im Ordner immer wie der Song: Titel – Künstler.
 - 2026-12-25: 25.12.: Ring-Videos: wenige Ringe (8, lang 10), langsam, jeder Ring ein großer Sprung, Wasserfall immer dabei; ein Video nach dem anderen gemeinsam anschauen. Keine Ersatz-Musik.
+- 2026-12-25: Feste Regel des Besitzers: jedes geschickte Beispielvideo zuerst Bild für Bild messen (studio/analyse/beispiel.py), dann bauen, dann vergleichen; Bälle nie lenken, echte Physik; einfach, fester Takt, gerade Linien

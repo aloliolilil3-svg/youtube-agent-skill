@@ -29,6 +29,7 @@ def glocke(hz, s=1.5):
     t = u(s); return (np.sin(2 * np.pi * hz * t) * np.exp(-t * 3.2) + 0.5 * np.sin(2 * np.pi * hz * 2.0 * t) * np.exp(-t * 4.5) + 0.22 * np.sin(2 * np.pi * hz * 3.01 * t) * np.exp(-t * 9) + 0.12 * np.sin(2 * np.pi * hz * 5.1 * t) * np.exp(-t * 20)) * np.clip(t / 0.003, 0, 1)
 def schlag():  # harter Zusammenprall: tiefer Wumms, Holz-Körper, kurzer heller Klick
     t = u(0.5); return tief(120, 58, 0.5, 9) * 1.0 + (0.4 * np.sin(2 * np.pi * 619 * t) + 0.35 * np.sin(2 * np.pi * 1184 * t) + 0.3 * np.sin(2 * np.pi * 1780 * t)) * np.exp(-t * 32) + filt(rausch(0.5), 1500, 9000) * np.exp(-t * 90) * 0.8
+def biss(a, p, n): return [(schlag(), 0.95, 0.12)]
 stufe = [0]
 def teilen(a, p, n):
     s = stufe[0]; stufe[0] += 1; aus = [(schlag(), 0.95, 0.12)]
