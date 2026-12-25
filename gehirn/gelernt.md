@@ -89,3 +89,4 @@ Erfahrungen, Fallen und ihre Lösungen. Neueste unten.
 - 2026-12-24: Jede neue Geschichte braucht am Schluss eine richtig unerwartete Wendung, die alles umdreht (Regeln: FORMAT.md, Der Schluss-Twist)
 - 2026-12-25: 25.12.: Ball-Videos brauchen echte Schwerkraft: Flugbögen, Bälle drücken sich beim Aufprall zusammen, drehen sich, stapeln sich. Nie schweben oder gleiten lassen (Wunsch des Besitzers).
 - 2026-12-25: 25.12.: Spannung muss in jedem Video von Sekunde zu Sekunde steigen: immer knapper und knapper, aber der Ball schafft es im letzten Moment (Uhr stoppt bei 0,04 s). Wunsch des Besitzers.
+- 2026-12-25: Durchsichtigkeit im Bild nie zurückrechnen, immer save/restore: sonst ist eine Figur für ein einzelnes Bild ohne Haare. Prüfen mit studio/legenden/werkzeug/blitz.py.

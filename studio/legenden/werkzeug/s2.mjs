@@ -1,0 +1,4 @@
+// zeigt, wann der zweite Schnitt kommt
+import fs from 'fs';const S='/tmp/claude-0/s/640443428508/scratchpad';
+for(const f of fs.readdirSync(S+'/gh-check/studio/legenden/filme').filter(x=>+x.slice(0,3)>=176)){const n=f.slice(0,3);let z;try{z=JSON.parse(fs.readFileSync(`${S}/filme/${n}/1/zeiten.json`));if(!z.saetze[0].woerter&&!z.woerter)throw 0}catch{try{z=JSON.parse(fs.readFileSync(`${S}/neu/${n}f.json`))}catch{continue}}
+const m=(await import(S+'/gh-check/studio/legenden/filme/'+f)).default;const a=String(m.szenen[1][0]);const w=z.saetze[0].woerter;const g=a.match(/S01~(\w+)([-+][\d.]+)?/);const t=g&&w?w.find(x=>(x.wort||x.w||x.text||'').toLowerCase().replace(/[^a-z']/g,'')===g[1].toLowerCase()):null;console.log(f,a,t?(+(t.start??t.von??t.t??t.a)+(+g[2]||0)).toFixed(2):JSON.stringify((w||[])[1]||z.saetze[1]).slice(0,120))}
