@@ -1,0 +1,1869 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Whole Town Goes to the Toilet 🦥 Part 1",
+ "geschichte": "en/312-sloth-town-1",
+ "zufall": 3121,
+ "figuren": {
+  "ida": {
+   "name": "Ida",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#3a2418",
+   "oberteil": "#ffc93a",
+   "hose": "#3f8f6a",
+   "schuhe": "#ff6a8a",
+   "motiv": "stern",
+   "motivfarbe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#3f6fd0",
+   "hose": "#6a4a2a",
+   "extras": [
+    "schnurrbart",
+    "fliege"
+   ],
+   "extra_farbe": "#e8382a",
+   "schuhe": "#2a2030"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#e8e0f4",
+   "oberteil": "#c8508a",
+   "unterteil": "kleid",
+   "extras": [
+    "brille",
+    "schal"
+   ],
+   "extra_farbe": "#ffd23a",
+   "schuhe": "#5a3a6a"
+  },
+  "prof": {
+   "name": "Scientist",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "#2a1a14",
+   "oberteil": "#8ad8ff",
+   "hose": "#3a3a5a",
+   "extras": [
+    "laborkittel",
+    "brille"
+   ]
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "nah"
+   },
+   "licht": "dschungelabend",
+   "figuren": {
+    "ida": {
+     "pos": [
+      0.05,
+      0,
+      3.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "km",
+     "typ": "faultierkram",
+     "pos": [
+      0,
+      -0.4,
+      -3.2
+     ],
+     "art": "busch",
+     "offen": 1,
+     "groesse": 1.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "panikarme",
+     "von": 0.02,
+     "dauer": 1.6,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TODAY!!!",
+     "von": 0.05,
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muss",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "krone"
+   },
+   "licht": "dschungeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE HAS TO GO!!!",
+     "von": "S02~he-0.1",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.4,
+       4.4,
+       9.0
+      ],
+      "blick": [
+       -1.4,
+       4.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unser",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "krone"
+   },
+   "licht": "dschungeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLOTH ↓",
+     "von": "S03~sloth-0.2",
+     "bis": 4.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.35,
+       4.0,
+       13.2
+      ],
+      "blick": [
+       -0.35,
+       3.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "krone"
+   },
+   "licht": "dschungeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOWN ↓",
+     "von": "S04~live-0.1",
+     "bis": 6.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.9,
+       8.2
+      ],
+      "blick": [
+       0.4,
+       2.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopfueber",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "kopfueber"
+   },
+   "licht": "dschungeltag",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.7,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 12
+    },
+    "opa": {
+     "pos": [
+      0.7,
+      0,
+      3.0
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": -12
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "winken",
+     "von": "S05~upside-0.3",
+     "dauer": 1.4,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE GROUND IS UP",
+     "von": "S05~upside-0.2",
+     "bis": 8.77,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "kopfueber"
+   },
+   "licht": "dschungeltag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.75,
+      0,
+      2.9
+     ],
+     "ausdruck": "baff",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "km",
+     "typ": "faultierkram",
+     "pos": [
+      0.7,
+      0.75,
+      3.0
+     ],
+     "art": "suppe",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, SOUP",
+     "von": "S06-0.05",
+     "bis": 9.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "langsam",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "krone"
+   },
+   "licht": "dschungeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLOWEST: #1",
+     "von": "S07~slowest-0.1",
+     "bis": 12.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.9,
+       4.0,
+       7.6
+      ],
+      "blick": [
+       -1.9,
+       3.9,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "kopfueber"
+   },
+   "licht": "dschungeltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.75,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      0.55,
+      0,
+      2.5
+     ],
+     "text": "THE PLAN: DO NOTHING",
+     "breite": 1.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S08-0.05",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gruen",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "krone"
+   },
+   "licht": "dschungeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "lieb"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GREEN + QUIET",
+     "von": "S09~quiet-0.5",
+     "bis": 16.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       3.0,
+       8.4
+      ],
+      "blick": [
+       0.5,
+       3.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schwenk_links"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baum",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "kopfueber"
+   },
+   "licht": "dschungeltag",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "jubeln",
+     "von": "S10-0.1",
+     "dauer": 1.5,
+     "ausdruck": "konzentriert"
+    },
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S10+0.05",
+     "dauer": 1.5,
+     "ausdruck": "konzentriert"
+    },
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S10+0.15",
+     "dauer": 1.5,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE ARE A TREE",
+     "von": "S10~like-0.1",
+     "bis": 17.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sicher",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "krone"
+   },
+   "licht": "dschungeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schlaf"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAFE!",
+     "von": "S11~eats-0.1",
+     "bis": 19.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.35,
+       4.0,
+       14.6
+      ],
+      "blick": [
+       -0.35,
+       3.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "woche",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden"
+   },
+   "licht": "dschungeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "pose": "klettert",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 7",
+     "von": "S12~week-0.2",
+     "bis": 21.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fa",
+     "von": "S12~climbs-0.1",
+     "dauer": 0.83,
+     "weit": 0.45,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.8,
+       14
+      ],
+      "blick": [
+       0.1,
+       5.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boden",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden"
+   },
+   "licht": "dschungeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.4,
+     "pose": "klettert",
+     "miene": "lieb"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GROUND ↓",
+     "von": "S13~ground-0.3",
+     "bis": 23.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fa",
+     "von": "S13-0.1",
+     "dauer": 2.0,
+     "weit": 0.9,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       7.0,
+       12.0
+      ],
+      "blick": [
+       0.1,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "forscher",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "boden"
+   },
+   "licht": "dschungeltag",
+   "figuren": {
+    "prof": {
+     "pos": [
+      0,
+      0,
+      2.9
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "prof",
+     "was": "schulterzucken",
+     "von": "S14~argue-0.2",
+     "dauer": 1.4,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REASON: ???",
+     "von": "S14~argue-0.1",
+     "bis": 25.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoeflich",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden",
+    "klo": true
+   },
+   "licht": "dschungeltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0.25,
+      0,
+      2.4
+     ],
+     "ausdruck": "guetig",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "verbeugen",
+     "von": "S15~polite-0.3",
+     "dauer": 1.4,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO POLITE",
+     "von": "S15~just-0.15",
+     "bis": 27.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.95,
+       2.6,
+       10.6
+      ],
+      "blick": [
+       0.9,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jaguar",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden"
+   },
+   "licht": "dschungelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ja",
+     "typ": "riesenjaguar",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S16~jaguar",
+     "dauer": 0.43
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH. HIM.",
+     "von": "S16~jaguar-0.05",
+     "bis": 29.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ja",
+     "von": "S16~jaguar-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.3000000000000003,
+       12.6
+      ],
+      "blick": [
+       0.1,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "los",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden"
+   },
+   "licht": "dschungeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "pose": "klettert",
+     "miene": "lieb"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GO! GO! GO!",
+     "von": "S17~climb-0.2",
+     "bis": 31.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fa",
+     "von": "S17-0.1",
+     "dauer": 1.73,
+     "weit": 0.08,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       6.2,
+       12.5
+      ],
+      "blick": [
+       0.1,
+       6.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pulli",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "boden"
+   },
+   "licht": "dschungeltag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 16
+    }
+   },
+   "requisiten": [
+    {
+     "id": "km",
+     "typ": "faultierkram",
+     "pos": [
+      0.6,
+      0.75,
+      3.0
+     ],
+     "art": "pullover",
+     "groesse": 0.66
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOUR 1",
+     "von": "S18~started-0.1",
+     "bis": 33.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "km",
+     "von": "S18-0.05",
+     "dauer": 1.38,
+     "weit": 0.3,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fertig",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "boden"
+   },
+   "licht": "dschungelabend",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.6,
+      0,
+      2.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 16
+    }
+   },
+   "requisiten": [
+    {
+     "id": "km",
+     "typ": "faultierkram",
+     "pos": [
+      0.6,
+      0.75,
+      3.0
+     ],
+     "art": "pullover",
+     "groesse": 0.66,
+     "offen": 1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S19~finished-0.2",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S19~finished",
+     "dauer": 0.8,
+     "pos": [
+      0.7,
+      1.6,
+      3.3
+     ],
+     "farbe": "#ffd24a",
+     "anzahl": 30,
+     "radius": 1.0
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOUR 9",
+     "von": "S19~finished-0.1",
+     "bis": 34.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "immernoch",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden"
+   },
+   "licht": "dschungelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.08,
+     "pose": "klettert",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOVED: 20 cm",
+     "von": "S20~still-0.1",
+     "bis": 36.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fa",
+     "von": "S20-0.1",
+     "dauer": 2.33,
+     "weit": 0.12,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       6.0,
+       13
+      ],
+      "blick": [
+       0.1,
+       5.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gelandet",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden",
+    "klo": true
+   },
+   "licht": "dschungelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "pose": "sitzt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE MADE IT!",
+     "von": "S21~landed-0.3",
+     "bis": 38.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.4,
+       12.8
+      ],
+      "blick": [
+       0.2,
+       2.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "boden"
+   },
+   "licht": "dschungelabend",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": -8
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHHH!",
+     "von": "S22~quiet-0.3",
+     "bis": 39.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nieser",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "boden"
+   },
+   "licht": "dschungelabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.1
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S23~sneezed-0.15",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S23~sneezed-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S23~sneezed",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.6,
+      3.8
+     ],
+     "farbe": "#d8f4ff",
+     "anzahl": 40,
+     "radius": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOOOO!!!",
+     "von": "S23~sneezed-0.1",
+     "bis": 40.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "busch",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden"
+   },
+   "licht": "dschungelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "km",
+     "typ": "faultierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "art": "busch",
+     "groesse": 1.25
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...UM.",
+     "von": "S24~eyes-0.2",
+     "bis": 42.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "km",
+     "von": "S24~opened-0.1",
+     "dauer": 0.5,
+     "weit": 0.7,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehne",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden"
+   },
+   "licht": "dschungelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "km",
+     "typ": "faultierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "art": "busch",
+     "groesse": 1.25,
+     "offen": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TEETH!!!",
+     "von": "S25~teeth-0.1",
+     "bis": 44.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "km",
+     "von": "S25~teeth-0.15",
+     "dauer": 0.2,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden"
+   },
+   "licht": "dschungelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      -1.75,
+      0,
+      0
+     ],
+     "offen": 0,
+     "pose": "sitzt",
+     "miene": "muede",
+     "groesse": 0.62
+    },
+    {
+     "id": "ja",
+     "typ": "riesenjaguar",
+     "pos": [
+      1.75,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ja",
+     "von": "S26~jaguar-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       13.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "dschungel",
+    "teil": "boden"
+   },
+   "licht": "dschungelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "stadtfaultier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "pose": "sitzt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHY IS HE SMILING?!",
+     "von": "S27~smiled-0.05",
+     "bis": "S27.ende+1.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       4.6,
+       7.6
+      ],
+      "blick": [
+       0.25,
+       4.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S27.ende+1.4",
+   "ort": {
+    "name": "faultierstrasse",
+    "welt": "nah"
+   },
+   "licht": "dschungelabend",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.6,
+      0,
+      3.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 170
+    },
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      3.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 190
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ja",
+     "typ": "riesenjaguar",
+     "pos": [
+      0,
+      -5.2,
+      -14
+     ],
+     "offen": 0,
+     "groesse": 2.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "panikarme",
+     "von": "S27.ende+1.5",
+     "dauer": 1.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S27.ende+1.6",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S27.ende+2.0",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ja",
+     "von": "S27.ende+1.6",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

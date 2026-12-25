@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 113 · Requisit: 480 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 121 · Übergang: 5
+Stand: Ort: 115 · Requisit: 483 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 123 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -594,6 +594,35 @@ Art: **außen** · Standardlicht: `unterwasser` · Aliase: `dragon_palace`, `mee
 
 _keine_
 
+### `dschungel`
+
+Regenwald. teil krone = hoch oben zwischen den Wipfeln (kein Boden, unten ein Meer aus Baumkronen, Lianen, Wolken; die Mitte ist frei für das hängende Faultier). teil boden = Waldboden (y 0) mit Riesenstämmen, Farnen, Blumen; Mitte frei. klo = Schild TOILET an einem Stamm rechts hinten (x 2.5).
+
+Art: **außen** · Standardlicht: `dschungeltag` · Aliase: `jungle` · Kamera bleibt im Raum: x -30…30, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `teil` | `krone` \\| `boden` | `krone` | oben oder unten |
+| `klo` | true/false | `false` | Klo-Schild |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wald von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `dschungelblatt`
 
 Riesenblatt im Dschungel (Oberfläche y 0, etwa 18 m lang, Mitte frei) mit Adern und Tautropfen; ringsum riesige Blätter und Stämme. dunkel = Gefahr (Licht dschungelgefahr).
@@ -646,6 +675,34 @@ Art: **außen** · Standardlicht: `sternennacht` · Aliase: `dark_earth` · Kame
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Tal bis zum Horizont |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `faultierstrasse`
+
+Straße auf dem Rücken des Faultiers (Boden y 0, Mitte frei): Fell-Büschel in Braun und Moosgrün, bunte Häuschen, Blumen. welt kopfueber = der Waldboden hängt oben, die Bäume wachsen von oben nach unten, der Himmel ist unten. welt boden = richtig herum, riesige Farne und Stämme dahinter. welt nah = nur Stämme und Himmel (Platz hinten für eine riesige Figur).
+
+Art: **außen** · Standardlicht: `dschungeltag` · Aliase: `sloth_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `welt` | `kopfueber` \\| `boden` \\| `nah` | `kopfueber` | wie die Welt steht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -4831,6 +4888,17 @@ Farbeimer (0.6 m hoch, Fuß y 0) voll bunter Farbe, die über den Rand läuft, m
 | `farbe` | Farbe | `#f0203a` | Farbe |
 | `text` | Text | `RED` | Aufschrift |
 
+### `faultierkram`
+
+Kleinkram für die Faultier-Stadt (Ursprung unten): suppe (Schüssel 0.9 m, die Suppe schwebt als Kugeln nach oben weg), pullover (Strickpulli 1.2 m an zwei Nadeln; oeffnen = wächst von 0 auf fertig), stadtbuch (offenes altes Buch 2.2 m breit, Text links und rechts), klorolle (weiße Rolle 0.9 m, Blatt flattert), busch (runder Busch 3 m, oeffnen = zwei leuchtende Augen gehen auf), nadel_uhr (Wanduhr, Zeiger rasen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sloth_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `suppe` \\| `pullover` \\| `stadtbuch` \\| `klorolle` \\| `busch` \\| `uhr` | `suppe` | was |
+| `links` | Text | `WEEK 1` | Text links |
+| `rechts` | Text | `SAME` | Text rechts |
+
 ### `felsgang`
 
 Langer Gang aus dunklen Felsblöcken (4.4 m breit, 5 m hoch) entlang der Z-Achse, mit bläulichen Kristallen; „ausgang“ = helles Sonnenloch am hinteren Ende (−Z). Kamera und Figuren stehen im Gang (Boden y=0). Ursprung = Mitte des Bodens. · Größe ≈ 26 m · Halten: mit einer Hand · Aliase: `rock_tunnel`
@@ -7386,6 +7454,17 @@ Riesenhase (6.7 m hoch mit Ohren, sitzt, Füße y 0, Blick +Z), sein Fell besteh
 | `haengt` | true/false | `false` | Pfoten baumeln |
 | `leute` | ganze Zahl (≥ 100, ≤ 3000) | `1900` | winzige Leute |
 
+### `riesenjaguar`
+
+Goldgelber Riesenjaguar mit Ringflecken, sitzt (Höhe 5.6 m, Mitte x 0, Kopf y 4.2), schaut zur Kamera +Z. oeffnen = Maul auf mit Zähnen; mit pfote = streckt stattdessen die Vorderpfote nach links aus (Pfote bei x -3.4 y 3.0). miene hunger\|verwirrt\|froh\|schock\|schlaf. nur_kopf = nur der Kopf (Mitte y 0, 2.6 m breit). nickt = Kopf schräg. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_jaguar`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `hunger` \\| `verwirrt` \\| `froh` \\| `schock` \\| `schlaf` | `hunger` | Gesicht |
+| `pfote` | true/false | `false` | oeffnen hebt die Pfote |
+| `nur_kopf` | true/false | `false` | nur Kopf |
+
 ### `riesenkatze`
 
 Riesige graublaue Plüsch-Katze von vorn (Pfoten y 0, Ohren bis y 7.4, Kopfmitte y 4.4, breit 5.2 m, schaut zur Kamera +Z). oeffnen = Maul weit auf. miene neugierig\|froh\|fauchen. blick -1..1. klatscht = Vorderpfoten klatschen. karte = hält eine Eintrittskarte hoch. schwanz = trägt die Schwanz-Stadt im Maul. zurueck: nur Kopf mit kopf = true (Kopfmitte y 2.4, ohne Körper). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_cat`
@@ -8379,6 +8458,18 @@ Runder Comic-Baum (2.6 m, Fuß y 0). treibt weg: wird mit Wurzeln nach oben hera
 | `zahl` | ganze Zahl (≥ 1, ≤ 12) | `1` | Bäume |
 | `reihen` | ganze Zahl (≥ 1, ≤ 6) | `1` | Reihen nach hinten |
 | `liegt` | Zahl (≥ -180, ≤ 180) | `0` | seitlich gekippt (Grad) |
+
+### `stadtfaultier`
+
+Faultier mit bemoostem Fell und bunter Stadt auf dem Rücken, Gesicht immer zur Kamera (+Z). pose haengt: hängt am mitgelieferten Ast (Ast y 6.4, Körper y 3.5, Kopf links bei x -2.3 y 3.7, Häuser hängen kopfüber nach unten bis y 1.6). klettert: am mitgelieferten Stamm (x 1.3), Stadt links; oeffnen = rutscht ganz langsam 3 m tiefer. sitzt: sitzt auf dem Boden (Höhe 5.4 m, Mitte x 0), Stadt links, oeffnen = hebt den langen Arm nach rechts (offen 1 = Hand hoch bei x 3.2 y 5.3; offen 0.78 = Hand vorn bei x 3.9 y 4.1). armvoll = Häuschen auf der Hand. miene froh\|schlaf\|muede\|schock\|lieb. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sloth_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `pose` | `haengt` \\| `klettert` \\| `sitzt` | `haengt` | Haltung |
+| `miene` | `froh` \\| `schlaf` \\| `muede` \\| `schock` \\| `lieb` | `lieb` | Gesicht |
+| `stadt` | true/false | `true` | Häuser |
+| `armvoll` | true/false | `false` | Leute und Häuser auf der Hand |
 
 ### `stadtkarte`
 
@@ -13661,8 +13752,10 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `blatttag` | Heller Sommertag im Baum: Himmelblau, warme Sonne. | – |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
 | `drachenregen` | Erster Regen: kühles, helles Blaugrün, alles frisch und satt. | – |
+| `dschungelabend` | Dschungel in der Dämmerung: Violett und Gold, spannend, gut lesbar. | – |
 | `dschungelgefahr` | Schatten im Dschungel: dunkelgrün-blau, hartes Seitenlicht. | – |
 | `dschungellicht` | Sattes Grün, warme Sonne von schräg hinten. | – |
+| `dschungeltag` | Sonniger Dschungel: helles Türkis, warme Sonne, grüner Schimmer. | – |
 | `duerretag` | Dürre: heißer heller Tag, blassgelber Himmel, trockenes Licht. | – |
 | `erinnerung` | Rückblick wie eine Erinnerung: warmes, weiches Licht, verblasste Farben, goldener Schimmer und starke Vignette – man sieht sofort, dass das früher war (am schönsten mit dem Übergang „weissblende“). | `rueckblick`, `flashback` |
 | `ewigkeit` | Am Ende des Himmels: zartes Gold und Lavendel, überall sanftes Licht (große Hand, fünf Säulen). | – |
