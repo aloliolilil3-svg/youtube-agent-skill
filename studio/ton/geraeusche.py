@@ -176,6 +176,7 @@ NAMEN = {
     "polen_teppich": "eigene Gruselmusik für Polen: schräge Dorfgeige im Mazurka-Takt, gestrichener Bass, Rahmentrommel und flirrende Hitze (Teppich)",
     "ungarn_teppich": "eigene Gruselmusik für Ungarn: Hackbrett in ungarischer Moll-Leiter, das wie ein Csárdás immer schneller wird, Bass und einsames Holzrohr",
     "deutschland_teppich": "eigene Gruselmusik für Deutschland: Jagdhorn-Rufe in Moll über einem Galopp aus Trommeln und tiefen Streichern, der immer näher kommt",
+    "rumaenien_teppich": "eigene Gruselmusik für Rumänien: klagende Panflöte, flirrendes Hackbrett, tiefer Dauerton und dreimaliges Pochen an der Tür",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -3101,6 +3102,63 @@ def _deutschland_teppich(k, n):
                 _lege_kreis(horn, ruf(hz * 0.749, lang + 0.12, 0.4 * a), int(wo + 0.02 * RATE) % n, -pos, 1.0)
                 wo += lang * RATE
     return 0.03 * grund + _hall_kreis(0.05 * horn + 0.13 * galopp + 0.035 * streich, 2.8, 0.4, hell=0.45, samen=111)
+
+
+@_teppich("rumaenien_teppich")
+def _rumaenien_teppich(k, n):
+    # Eigene Gruselmusik für Rumänien (25.12.2026): eine hauchige Panflöte klagt frei wie in einer Doina (E-Moll mit erhöhter Quarte),
+    # darunter ein flirrendes Hackbrett-Tremolo, ein tiefer Bordun und dreimaliges dumpfes Pochen wie an einer Holztür. Eigene Töne.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    grund, nai, flirr, poch = (np.zeros((n, 2)) for _ in range(4))
+    for hz, a in ((41.2, 0.9), (82.4, 0.75), (123.5, 0.35), (164.8, 0.12)):
+        for cent, pos in ((-8, -0.45), (8, 0.45)):
+            ph = 2 * np.pi * _kreis_hz(hz * 2 ** (cent / 1200), n) * t + rng.uniform(0, 6.28)
+            grund += _pan(a * sum(np.sin(r * ph) / r ** 1.8 for r in (1, 2, 3, 4)), pos)
+
+    def rohr(hz, lang, a, von=None):
+        m = int((lang + 0.25) * RATE)
+        u = np.arange(m) / RATE
+        f = hz + ((von or hz * 0.97) - hz) * np.exp(-u / (0.09 if von else 0.03))
+        f = f * (1 + 0.011 * np.clip((u - 0.35) / 0.6, 0, 1) * np.sin(2 * np.pi * 5.4 * u))
+        ph = 2 * np.pi * np.cumsum(f) / RATE
+        ton = np.sin(ph) + 0.1 * np.sin(2 * ph) + 0.2 * np.sin(3 * ph) + 0.05 * np.sin(5 * ph)
+        luft = rng.standard_normal(m)
+        luft = np.convolve(luft, np.ones(9) / 9, "same") * np.sin(ph * 0.5 + 0.3)
+        huelle = np.clip(u / 0.07, 0, 1) * np.clip((lang + 0.25 - u) / 0.3, 0, 1)
+        return a * (ton * (0.8 + 0.2 * np.exp(-u / 0.5)) + luft * (0.5 + 1.6 * np.exp(-u / 0.05))) * huelle
+
+    def saite(hz, a):
+        m = int(0.6 * RATE)
+        u = np.arange(m) / RATE
+        return a * sum(np.sin(2 * np.pi * hz * r * (1 + 0.0004 * r * r) * u + r) / r ** 1.1 * np.exp(-u * (5 + 2 * r)) for r in range(1, 8)) * np.clip(u / 0.002, 0, 1)
+
+    bogen = max(1, round(n / RATE / 23.0))
+    weise = ((0.02, ((659.3, 1.9, None), (740.0, 0.22, None), (659.3, 0.22, None), (622.3, 1.7, None))),
+             (0.23, ((493.9, 0.4, None), (587.3, 0.3, None), (659.3, 0.3, None), (932.3, 1.5, 659.3), (784.0, 0.3, None), (740.0, 1.3, None))),
+             (0.46, ((784.0, 0.25, None), (740.0, 0.25, None), (659.3, 0.25, None), (622.3, 0.25, None), (493.9, 2.3, None))),
+             (0.66, ((493.9, 0.5, None), (987.8, 1.7, 493.9), (932.3, 0.35, None), (784.0, 0.35, None), (740.0, 0.35, None), (659.3, 2.2, None))))
+    for b in range(bogen):
+        for x, noten in weise:
+            wo = (b + x) * n / bogen
+            for hz, lang, von in noten:
+                _lege_kreis(nai, rohr(hz, lang, 1.0, von), int(wo) % n, 0.18, 1.0)
+                if lang > 1.2:
+                    _lege_kreis(nai, rohr(hz / 2, lang, 0.35, None), int(wo + 0.3 * RATE) % n, -0.4, 1.0)
+                wo += lang * RATE
+        zahl = int(n / bogen / RATE / 0.105)
+        akkord = ((164.8, 246.9, 329.6), (164.8, 233.1, 329.6), (130.8, 196.0, 329.6), (123.5, 185.0, 311.1))
+        for i in range(zahl):
+            x = i / zahl
+            laut = 0.25 + 0.75 * np.sin(np.pi * ((x * 4) % 1.0)) ** 2
+            _lege_kreis(flirr, saite(akkord[int(x * 4) % 4][i % 3] * (2 if i % 2 else 1), laut), int((b + x) * n / bogen) % n, 0.55 * (-1) ** i, 1.0)
+        for x in (0.2, 0.63, 0.95):
+            for i in range(3):
+                m = int(0.4 * RATE)
+                u = np.arange(m) / RATE
+                y = np.sin(2 * np.pi * (58 * u + 1.1 * (1 - np.exp(-u / 0.02)))) * np.exp(-u / 0.1) + 0.2 * rng.standard_normal(m) * np.exp(-u / 0.008)
+                _lege_kreis(poch, y, int(((b + x) * n / bogen) + i * 0.36 * RATE) % n, 0.0, 1.0)
+    return 0.032 * grund + _hall_kreis(0.06 * nai + 0.028 * flirr + 0.13 * poch, 3.0, 0.42, hell=0.5, samen=113)
 
 
 @_teppich("grillen_teppich")

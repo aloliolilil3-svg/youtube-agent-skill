@@ -26,6 +26,6 @@ function uhr(T, s) { if (F.ohneUhr) return; c.save(); c.globalAlpha = 0.92; if (
 window.male = (T) => {
   const i = Math.max(0, F.sz.findLastIndex((s) => T >= s.von - 1e-6)), s = F.sz[i], t = T - s.von, d = s.bis - s.von; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; c.shadowBlur = 0; c.fillStyle = '#04060c'; c.fillRect(0, 0, B, H);
   c.save(); s.f(c, { t, T, d, u: klemm(t / d), seit: (a) => T - anker(a), an: (a, l = 0.3) => glatt(T - anker(a), 0, l) }); c.restore();
-  K.vignette(c, F.vignette ?? 0.7); K.filmkorn(c, T, F.korn ?? 0.09); if (t < 0.1 && i) { c.fillStyle = `rgba(0,0,0,${0.55 * (1 - t / 0.1)})`; c.fillRect(0, 0, B, H); } uhr(T, s); untertitel(T);
+  K.vignette(c, F.vignette ?? 0.7); K.filmkorn(c, T, F.korn ?? 0.09); if (t < 0.1 && i && !F.hart) { c.fillStyle = `rgba(0,0,0,${0.55 * (1 - t / 0.1)})`; c.fillRect(0, 0, B, H); } uhr(T, s); if (F.untertitel) F.untertitel(c, T, S); else untertitel(T);
 };
 window.bild = (T) => { window.male(T); return cv.toDataURL('image/jpeg', 0.93).slice(23); };
