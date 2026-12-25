@@ -31,7 +31,8 @@
   },
   "dame2": {
    "name": "Player",
-   "haut": "dunkel",
+   "haut": "hell",
+   "haarfarbe": "schwarz",
    "haare": "glatze",
    "oberteil": "#ff93c2",
    "unterteil": "kleid",
@@ -729,8 +730,8 @@
      "kamera": {
       "pos": [
        0.1,
-       3.3,
-       7.4
+       3.6,
+       10.4
       ],
       "blick": [
        0,
@@ -872,8 +873,8 @@
      "kamera": {
       "pos": [
        0,
-       3.5,
-       9.8
+       3.7,
+       11.4
       ],
       "blick": [
        0,
@@ -1386,8 +1387,8 @@
      "kamera": {
       "pos": [
        0.05,
-       1.65,
-       8.2
+       1.7,
+       9.8
       ],
       "blick": [
        0,
@@ -1519,8 +1520,8 @@
      "kamera": {
       "pos": [
        0.4,
-       3.2,
-       7.4
+       3.5,
+       10.4
       ],
       "blick": [
        0,
@@ -1650,8 +1651,8 @@
      "kamera": {
       "pos": [
        0.1,
-       3.2,
-       8.4
+       3.3,
+       9.6
       ],
       "blick": [
        0,
@@ -1721,8 +1722,8 @@
      "kamera": {
       "pos": [
        0.1,
-       3.2,
-       8.4
+       3.3,
+       9.6
       ],
       "blick": [
        0,
@@ -2012,8 +2013,8 @@
      "kamera": {
       "pos": [
        0.3,
-       3.2,
-       7.6
+       3.6,
+       10.6
       ],
       "blick": [
        0,
@@ -2113,8 +2114,8 @@
      "kamera": {
       "pos": [
        0.05,
-       1.5,
-       7.8
+       1.55,
+       9.6
       ],
       "blick": [
        0,
@@ -2334,54 +2335,75 @@
      "typ": "riesensepia",
      "pos": [
       -1.5,
-      3.0,
-      0.6
+      2.9,
+      -0.4
      ],
      "offen": 0,
      "links": "natur",
      "rechts": "natur",
-     "groesse": 0.44,
-     "neigung": 40,
-     "richtung": 160,
-     "augen": "wach"
+     "groesse": 0.46,
+     "neigung": 36
     },
     {
      "id": "co",
      "typ": "riesensepia",
      "pos": [
       1.5,
-      3.0,
-      0.6
+      2.9,
+      -0.4
      ],
      "offen": 0,
-     "links": "natur",
-     "rechts": "natur",
+     "links": "rosa",
+     "rechts": "rosa",
      "wimpern": true,
-     "groesse": 0.44,
-     "neigung": 40,
-     "richtung": 200
+     "groesse": 0.46,
+     "neigung": 36
     },
     {
-     "id": "lw",
+     "id": "ri",
      "typ": "riesensepia",
      "pos": [
       0,
-      5.0,
-      -7
+      5.3,
+      -2.6
      ],
-     "links": "welle",
-     "rechts": "welle",
-     "neigung": 60,
-     "groesse": 1.05
+     "offen": 0,
+     "links": "fels",
+     "rechts": "fels",
+     "augen": "wut",
+     "brauen": true,
+     "groesse": 0.6,
+     "neigung": 26
+    },
+    {
+     "id": "cr",
+     "typ": "kinokrabbe",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "bart": true,
+     "brille": true,
+     "groesse": 0.72
     }
    ],
    "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "cr",
+     "von": "S28~they",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
     {
      "typ": "meme",
      "stil": "label",
      "text": "FRIDAY: CINEMA",
      "von": "S28~friday-0.15",
-     "bis": 53.79,
+     "bis": "S28.ende+0.05",
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -2392,12 +2414,12 @@
      "kamera": {
       "pos": [
        0,
-       3.4,
-       12.6
+       3.6,
+       12.2
       ],
       "blick": [
        0,
-       3.6,
+       3.2,
        0
       ],
       "fov": 50,

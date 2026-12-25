@@ -8,8 +8,8 @@ const PI = Math.PI, klemm = (x) => Math.max(0, Math.min(1, x)), sanft = (k) => {
 const merke = (g, o, stell) => { Object.assign(g.userData, { k: o.offen ?? 0, offen_standard: o.offen ?? 0, zt: 0, stell }); g.userData.oeffnen = (k) => { g.userData.k = klemm(k); stell(); }; stell(); return g; };
 const lauf = (g, t) => { grundzustand(g, t); g.userData.zt = t; g.userData.stell(); };
 const OFF = Z(0, 1, 0, 'Grundstellung');
-export const MUSTER = ['natur', 'sand', 'koralle', 'schach', 'fels', 'disco', 'streifen', 'punkte', 'blau', 'tinte', 'rosa', 'maul', 'auge', 'gruen'];
-const MITTEL = { natur: '#f0713a', sand: '#f2c94c', koralle: '#ff6fa3', schach: '#8a8a8a', fels: '#8a8f98', disco: '#ff5ad0', streifen: '#3d7be0', punkte: '#3fae5a', blau: '#2f7fe0', tinte: '#15161f', rosa: '#ff5fb0', maul: '#15161f', auge: '#ffd21f', gruen: '#3fae5a' };
+export const MUSTER = ['natur', 'sand', 'koralle', 'schach', 'fels', 'disco', 'streifen', 'punkte', 'blau', 'tinte', 'rosa', 'maul', 'auge', 'gruen', 'zebra', 'dame', 'welle'];
+const MITTEL = { natur: '#f0713a', sand: '#f2c94c', koralle: '#ff6fa3', schach: '#8a8a8a', fels: '#8a8f98', disco: '#ff5ad0', streifen: '#3d7be0', punkte: '#3fae5a', blau: '#2f7fe0', tinte: '#15161f', rosa: '#ff5fb0', maul: '#15161f', auge: '#ffd21f', gruen: '#3fae5a', zebra: '#4a2aa0', dame: '#ff9ec7', welle: '#3a3a48' };
 
 // ---------------------------------------------------------------- Farbe eines Bretts (Menge, JS)
 function brettFarbe(m, i, j, t, r, C, mi = 0, mj = 0) {
@@ -27,6 +27,9 @@ function brettFarbe(m, i, j, t, r, C, mi = 0, mj = 0) {
     case 'tinte': return q('#12131b', 0.02);
     case 'rosa': return q('#ff4fae', 0.05);
     case 'gruen': return q('#43b85e', 0.07);
+    case 'zebra': return q((((j + Math.round(1.2 * Math.sin(i * 0.9))) % 4) + 4) % 4 < 2 ? '#4a28b0' : '#fff0c8', 0.03);
+    case 'dame': { const h = rnd(Math.floor(i / 2) * 7.3 + Math.floor(j / 2) * 3.1 + 40); return q(h < 0.22 ? '#fff0f6' : h < 0.4 ? '#c58be8' : '#ff93c2', 0.05); }
+    case 'welle': return q((((j * 0.17 + t * 0.9) % 1) + 1) % 1 < 0.5 ? '#14141d' : '#fbf0d4', 0.02);
     case 'maul': return q(Math.abs(y) > 5 ? '#1c1d28' : Math.abs(y) > 5 - 1.35 * (2 - Math.abs((((x + 60) % 4) - 2))) ? '#ffffff' : '#b3122a', 0.02);
     case 'auge': return q(Math.hypot(x, y) > 5.2 ? '#1c1d28' : Math.abs(x) < 1.2 - Math.abs(y) * 0.12 ? '#101018' : '#ffd21f', 0.05);
     default: return q(r < 0.3 ? '#d9552a' : '#f5803f', 0.07);
@@ -35,7 +38,7 @@ function brettFarbe(m, i, j, t, r, C, mi = 0, mj = 0) {
 
 // ---------------------------------------------------------------- Haut des Kraken: Zellen = Bretter mit Köpfchen (Shader)
 const GLSL = `
-varying vec2 vQ; varying float vS; uniform float uA, uB, uK, uT;
+varying vec2 vQ; varying float vS, vX; uniform float uA, uB, uK, uT, uC, uD, uZ;
 float h1(vec2 p){ p = mod(p, 517.0); return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 vec3 hsl(float h){ return clamp(abs(mod(h * 6.0 + vec3(0., 4., 2.), 6.) - 3.) - 1., 0., 1.); }
 vec3 muster(float m, vec2 c, float s, float r){
@@ -51,11 +54,14 @@ vec3 muster(float m, vec2 c, float s, float r){
   if (m < 8.5) return vec3(.18,.52,.92) + d;
   if (m < 9.5) return vec3(.07,.075,.11) + d * .3;
   if (m < 10.5) return vec3(1.,.31,.68) + d;
-  return vec3(.07,.075,.11);
+  if (m < 13.5) return vec3(.07,.075,.11);
+  if (m < 14.5) return mod(c.y + floor(.5 + 1.2 * sin(c.x * .9)), 4.) < 2. ? vec3(.29,.16,.69) : vec3(1.,.94,.78);
+  if (m < 15.5) { float h = h1(floor(c / 2.) + 40.); return (h < .22 ? vec3(1.,.94,.96) : h < .4 ? vec3(.77,.55,.91) : vec3(1.,.58,.76)) + d; }
+  return fract(c.y * .085 + uT * .9) < .5 ? vec3(.08,.08,.115) : vec3(.98,.94,.83);
 }
 vec3 haut(){
   vec2 c = floor(vQ), f = fract(vQ); float r = h1(c), w = max(fwidth(vQ.x), fwidth(vQ.y));
-  float e = uK * 1.35 - vS - r * .12; vec3 col = muster(e > 0. ? uB : uA, c, vS, r);
+  float e = uK * 1.35 - vS - r * .12; if (uZ > 0. && r < uZ * 1.05) discard; float rr = step(0., uC) * step(.0001, vX); vec3 col = muster(e > 0. ? mix(uB, uD, rr) : mix(uA, uC, rr), c, vS, r);
   float kipp = 1. - .85 * exp(-pow(e * 14., 2.)) * step(.001, uK) * step(uK, .999);
   vec2 p = abs(f - vec2(.5, .42)) / vec2(.44, .36 * kipp); float brett = step(max(p.x, p.y), 1.);
   float rand = step(max(p.x, p.y), .82); float kopf = step(length((f - vec2(.5, .84)) * vec2(1., 1.)), .15);
@@ -64,15 +70,16 @@ vec3 haut(){
   vec3 weit = col * .86; z = mix(z, weit, smoothstep(.22, .6, w));
   return pow(max(z, 0.), vec3(2.2));
 }`;
+export { MITTEL };
 export function hautMaterial(THREE) {
-  const u = { uA: { value: 0 }, uB: { value: 0 }, uK: { value: 0 }, uT: { value: 0 } };
+  const u = { uA: { value: 0 }, uB: { value: 0 }, uK: { value: 0 }, uT: { value: 0 }, uC: { value: -1 }, uD: { value: -1 }, uZ: { value: 0 } };
   const m = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.75, side: THREE.DoubleSide });
   m.onBeforeCompile = (s) => {
     Object.assign(s.uniforms, u);
-    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec2 aQ; attribute float aS; varying vec2 vQ; varying float vS;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvQ = aQ; vS = aS;');
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec2 aQ; attribute float aS, aX; varying vec2 vQ; varying float vS, vX;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvQ = aQ; vS = aS; vX = aX;');
     s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\n' + GLSL).replace('#include <color_fragment>', 'diffuseColor.rgb = haut();');
   };
-  m.customProgramCacheKey = () => 'krakenhaut1';
+  m.customProgramCacheKey = () => 'krakenhaut2';
   return { m, u };
 }
 
@@ -166,7 +173,7 @@ function kleinGesicht(THREE, art) {
 const HS = Object.values(HAUT).filter((h) => h !== HAUT.gelb), HE = ['#e0403a', '#2f6fdb', '#f7cf2d', '#46a83a', '#ff8a1f', '#8a4fd6', '#2ec4b6', '#e9489e', '#f7f7f2'], HR = ['#5a3920', '#1d1d22', '#e9b52b', '#b9834f', '#9e2a2b', '#c9ccd1'];
 registriereRequisit({ name: 'brettermenge', aliase: ['board_crowd'], art: 'deko', grundflaeche: [12, 8], blockiert: false,
   beschreibung: 'Haut-Viertel: Reihen von Leuten auf ansteigenden Stufen, jeder hält ein farbiges Brett (Blick +Z, vorderste Reihe bei z 0, jede Reihe 1.15 m weiter hinten und höher). oeffnen = Bretter klappen als Welle von muster auf nach um. welle links/rechts/mitte/vorn/alle; gesicht; panik = zappeln.',
-  parameter: { offen: OFF, reihen: { typ: 'ganzzahl', min: 1, max: 30, standard: 12, beschreibung: 'Reihen' }, spalten: { typ: 'ganzzahl', min: 1, max: 40, standard: 15, beschreibung: 'Leute pro Reihe' }, steigung: Z(-0.2, 1.4, 0.92, 'Höhe je Reihe (m)'), muster: W(MUSTER, 'natur', 'Farbe vorher'), nach: W(MUSTER, 'natur', 'Farbe nachher'), welle: W(['links', 'rechts', 'mitte', 'vorn', 'alle'], 'links', 'Lauf der Welle'), gesicht: W([...FG, 'gemischt'], 'gemischt', 'Gesichter'), panik: B(false, 'zappelt'), hoch: Z(0, 1, 0.04, 'wie hoch die Bretter gehalten werden: 0 vor dem Bauch, 1 über dem Kopf'), luecke: { typ: 'ganzzahl', min: 0, max: 200, standard: 0, beschreibung: 'so viele Plätze (vorn Mitte) bleiben leer' }, mittex: Z(-20, 20, 0, 'Mitte des Bildmusters (Spalte)'), mittey: Z(-20, 30, 6, 'Mitte des Bildmusters (Reihe)'), stufe: F('#c9583a', 'Farbe der Stufen'), biegung: Z(0, 0.1, 0.012, 'Reihen biegen sich nach hinten weg') },
+  parameter: { offen: OFF, reihen: { typ: 'ganzzahl', min: 1, max: 30, standard: 12, beschreibung: 'Reihen' }, spalten: { typ: 'ganzzahl', min: 1, max: 40, standard: 15, beschreibung: 'Leute pro Reihe' }, steigung: Z(-0.2, 1.4, 0.92, 'Höhe je Reihe (m)'), muster: W(MUSTER, 'natur', 'Farbe vorher'), nach: W(MUSTER, 'natur', 'Farbe nachher'), muster_r: W(['gleich', ...MUSTER], 'gleich', 'rechte Hälfte: Farbe vorher'), nach_r: W(['gleich', ...MUSTER], 'gleich', 'rechte Hälfte: Farbe nachher'), welle: W(['links', 'rechts', 'mitte', 'vorn', 'alle'], 'links', 'Lauf der Welle'), gesicht: W([...FG, 'gemischt'], 'gemischt', 'Gesichter'), panik: B(false, 'zappelt'), hoch: Z(0, 1, 0.04, 'wie hoch die Bretter gehalten werden: 0 vor dem Bauch, 1 über dem Kopf'), luecke: { typ: 'ganzzahl', min: 0, max: 200, standard: 0, beschreibung: 'so viele Plätze (vorn Mitte) bleiben leer' }, mittex: Z(-20, 20, 0, 'Mitte des Bildmusters (Spalte)'), mittey: Z(-20, 30, 6, 'Mitte des Bildmusters (Reihe)'), stufe: F('#c9583a', 'Farbe der Stufen'), biegung: Z(0, 0.1, 0.012, 'Reihen biegen sich nach hinten weg') },
   baue(ctx, o) {
     const { THREE, bau } = ctx, g = new THREE.Group(), L = []; const R = o.reihen, S = o.spalten;
     for (let j = 0; j < R; j++) for (let i = 0; i < S; i++) { const x = (i - (S - 1) / 2) * 0.98 + (j % 2 ? 0.25 : -0.25), n = j * S + i; if (o.luecke && j === 0 && Math.abs(i - (S - 1) / 2) < o.luecke / 2) continue; L.push({ i: i - Math.floor(S / 2), j, x, y: j * o.steigung - x * x * o.biegung, z: -j * 1.15 - x * x * o.biegung * 0.6, r: rnd(n * 1.7 + 5), r2: rnd(n * 2.3 + 11), kind: rnd(n * 3.1 + 2) < 0.25, ges: o.gesicht === 'gemischt' ? (rnd(n * 5.3) < 0.6 ? 0 : 1) : FG.indexOf(o.gesicht) }); }
@@ -185,7 +192,7 @@ registriereRequisit({ name: 'brettermenge', aliase: ['board_crowd'], art: 'deko'
         setze(rumpf, i, x, y + 0.5 * s, z, 0, 0, 0, s, s, s); setze(kopf, i, x, y + 1.24 * s, z, 0, 0, dx, s, s, s); setze(haar, i, x, y + 1.5 * s, z - 0.02, 0, 0, dx, s, s, s);
         const bh = y + lerp(0.62, 1.95, o.hoch) * s + 0.05 * dreh, bz = z + lerp(0.36, 0.2, o.hoch); setze(brett, i, x, bh, bz, dreh * 1.35 - 0.12, 0, (p.r2 - 0.5) * 0.12 + dx, 1, 1, 1);
         for (const h of [0, 1]) { const sx = h ? 1 : -1, ya = o.hoch > 0.7 ? y + 1.35 * s : y + 0.78 * s; setze(arm, i * 2 + h, x + sx * 0.4 * s, ya, z + 0.14, o.hoch > 0.7 ? 0 : -0.9, 0, sx * -0.12, s, s, s); }
-        brett.setColorAt(i, brettFarbe(neu ? o.nach : o.muster, p.i, p.j, t, p.r, C, o.mittex, o.mittey));
+        brett.setColorAt(i, brettFarbe(p.x > 0 ? (neu ? (o.nach_r === 'gleich' ? o.nach : o.nach_r) : (o.muster_r === 'gleich' ? o.muster : o.muster_r)) : neu ? o.nach : o.muster, p.i, p.j, t, p.r, C, o.mittex, o.mittey));
       });
       for (const q of [rumpf, kopf, haar, arm, brett]) q.instanceMatrix.needsUpdate = true; brett.instanceColor.needsUpdate = true;
       for (const e of ges) if (e) { const [q, l] = e; l.forEach(([p], i) => { const s = p.kind ? 0.78 : 1, zp = o.panik ? 1 : 0, f = klemm((k * 1.25 - dist(p) - p.r * 0.1) / 0.12), dy = 0.02 * Math.sin(t * 2.2 + p.r * 9) + zp * 0.12 * Math.abs(Math.sin(t * 9 + p.r * 20)) + 0.13 * Math.sin(f * PI); setze(q, i, p.x + zp * 0.05 * Math.sin(t * 13 + p.r * 30), p.y + dy + 1.23 * s, p.z + 0.245 * s, 0, 0, 0, s, s, s); }); q.instanceMatrix.needsUpdate = true; }

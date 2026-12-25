@@ -51,7 +51,8 @@
   },
   "dame2": {
    "name": "Player",
-   "haut": "dunkel",
+   "haut": "hell",
+   "haarfarbe": "schwarz",
    "haare": "glatze",
    "oberteil": "#ff93c2",
    "unterteil": "kleid",
@@ -104,8 +105,8 @@
      "id": "ri",
      "typ": "riesensepia",
      "pos": [
-      -3.5,
-      4.6,
+      -3.2,
+      4.2,
       1.2
      ],
      "offen": 0,
@@ -124,7 +125,7 @@
      "typ": "bewegen",
      "requisit": "ri",
      "von": 0,
-     "dauer": 0.7,
+     "dauer": 0.68,
      "nach": [
       -2.9,
       3.5,
@@ -135,17 +136,7 @@
     {
      "typ": "anime_tempolinien",
      "von": 0,
-     "dauer": 0.7
-    },
-    {
-     "typ": "meme",
-     "stil": "label",
-     "text": "← A LIE",
-     "von": "S01~lying-0.25",
-     "bis": 2.33,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#ff93c2"
+     "dauer": 0.68
     }
    ],
    "einstellungen": [
@@ -172,6 +163,78 @@
        0
       ],
       "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "luege",
+   "von": "S01~side+0.2",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {
+    "dame2": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "muster": "dame",
+     "gesicht": "gemischt"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "dame2",
+     "was": "winken",
+     "von": "S01~side+0.2",
+     "dauer": 1.6,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A LIE",
+     "von": "S01~lying-0.2",
+     "bis": 2.33,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.6,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
      }
     }
    ]
@@ -615,8 +678,8 @@
      "kamera": {
       "pos": [
        0.2,
-       3.1,
-       8.4
+       3.6,
+       11.4
       ],
       "blick": [
        0,
@@ -725,8 +788,8 @@
      "kamera": {
       "pos": [
        0.1,
-       1.8,
-       5.6
+       1.9,
+       7.4
       ],
       "blick": [
        0,
@@ -767,25 +830,25 @@
      "id": "cr",
      "typ": "kinokrabbe",
      "pos": [
-      -1.35,
+      -0.98,
       0,
-      3.6
+      3.4
      ],
      "offen": 0,
      "richtung": 172,
-     "groesse": 0.72
+     "groesse": 0.6
     },
     {
      "id": "cr2",
      "typ": "kinokrabbe",
      "pos": [
-      1.35,
+      0.98,
       0,
-      3.6
+      3.4
      ],
      "offen": 0,
      "richtung": 188,
-     "groesse": 0.72
+     "groesse": 0.6
     }
    ],
    "effekte": [
@@ -876,8 +939,8 @@
      "kamera": {
       "pos": [
        0.1,
-       1.9,
-       6.6
+       2.0,
+       8
       ],
       "blick": [
        0,
@@ -1074,8 +1137,8 @@
      "kamera": {
       "pos": [
        0.6,
-       3.5,
-       9.6
+       3.6,
+       10.8
       ],
       "blick": [
        0,
@@ -1316,8 +1379,8 @@
      "kamera": {
       "pos": [
        0.05,
-       1.5,
-       8
+       1.55,
+       9.6
       ],
       "blick": [
        0,
@@ -1345,15 +1408,16 @@
      "id": "se",
      "typ": "riesensepia",
      "pos": [
-      -0.7,
-      2.9,
+      -1.3,
+      2.8,
       0
      ],
      "offen": 0,
-     "richtung": -62,
+     "richtung": -30,
      "groesse": 0.6,
-     "neigung": 20,
+     "neigung": 34,
      "augen": "wut",
+     "brauen": true,
      "links": "tinte",
      "rechts": "tinte"
     },
@@ -1361,8 +1425,8 @@
      "id": "co",
      "typ": "riesensepia",
      "pos": [
-      0.7,
-      2.9,
+      1.3,
+      2.8,
       0
      ],
      "offen": 0,
@@ -1370,9 +1434,10 @@
      "rechts": "dame",
      "wimpern": true,
      "groesse": 0.6,
-     "richtung": 62,
-     "neigung": 20,
-     "augen": "wut"
+     "richtung": 30,
+     "neigung": 34,
+     "augen": "wut",
+     "brauen": true
     }
    ],
    "effekte": [
@@ -1382,8 +1447,8 @@
      "von": "S15-0.05",
      "dauer": 0.82,
      "nach": [
-      -2.6,
-      3.0,
+      -2.0,
+      2.9,
       0
      ],
      "ausrichten": false
@@ -1394,8 +1459,8 @@
      "von": "S15-0.05",
      "dauer": 0.82,
      "nach": [
-      2.6,
-      3.0,
+      2.0,
+      2.9,
       0
      ],
      "ausrichten": false
@@ -1416,12 +1481,12 @@
      "kamera": {
       "pos": [
        0,
-       3.4,
-       11.8
+       3.9,
+       12.4
       ],
       "blick": [
        0,
-       2.9,
+       2.8,
        0
       ],
       "fov": 50,
@@ -1450,14 +1515,25 @@
     },
     "vera": {
      "pos": [
-      1.1,
+      0.9,
       0,
-      -34
+      -13
      ],
      "ausdruck": "traurig",
      "richtung": 0
     }
    },
+   "requisiten": [
+    {
+     "id": "hi",
+     "typ": "hautinsel",
+     "pos": [
+      0.9,
+      -0.02,
+      -13
+     ]
+    }
+   ],
    "aktionen": [
     {
      "wer": "vera",
@@ -1717,8 +1793,8 @@
      "kamera": {
       "pos": [
        0,
-       3.4,
-       6.6
+       3.5,
+       9.8
       ],
       "blick": [
        0,
@@ -1877,9 +1953,9 @@
     {
      "kamera": {
       "pos": [
-       0.05,
+       -0.2,
        1.75,
-       7.6
+       9.2
       ],
       "blick": [
        -0.1,
@@ -1902,12 +1978,12 @@
    "figuren": {
     "prinz": {
      "pos": [
-      -0.95,
+      0.15,
       0,
       3.0
      ],
      "ausdruck": "stolz",
-     "richtung": 10
+     "richtung": 5
     }
    },
    "requisiten": [
@@ -2081,9 +2157,9 @@
     {
      "kamera": {
       "pos": [
-       -0.1,
+       -0.05,
        1.75,
-       8.2
+       9.8
       ],
       "blick": [
        0,
@@ -2293,8 +2369,8 @@
      "kamera": {
       "pos": [
        0.1,
-       3.3,
-       7.4
+       3.5,
+       10.4
       ],
       "blick": [
        0,
