@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""musik.py TOENE.txt DAUER ERFOLG ZIEL.wav [STUFEN_ART] → eigene, verträumte 80er-Synthie-Musik zum Ball-Film.
+"""musik.py TOENE.txt DAUER ERFOLG ZIEL.wav [STUFEN_ART] [TAKTLÄNGE] [DUMPF_VON-BIS] → eigene, verträumte 80er-Synthie-Musik zum Ball-Film.
 Mit jedem Ring (Ton-Art 2) wird sie lauter, heller und bekommt neue Stimmen dazu. Beim Erfolg setzt der volle Takt ein,
 beim letzten Glas-Knall (Art 8) taucht sie ab. Alles selbst komponiert und erzeugt, keine fremden Aufnahmen."""
 import sys, wave, subprocess, tempfile, os
@@ -7,13 +7,13 @@ import numpy as np
 R = 48000; rng = np.random.default_rng(11)
 ton, dauer, ziel, aus = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), sys.argv[4]; art = int(sys.argv[5]) if len(sys.argv) > 5 else 2
 Z = [z.split() for z in open(ton)]; stufen = [float(z[0]) for z in Z if int(z[1]) == art]; knall = min([float(z[0]) for z in Z if int(z[1]) == 8] + [dauer - .4])
-n = int((dauer + 4) * R); T = np.arange(n) / R; TAKTE = round(ziel / 2.38); TK = ziel / TAKTE; B = TK / 4; ANZ = len(stufen)
+n = int((dauer + 4) * R); T = np.arange(n) / R; TAKTE = round(ziel / (float(sys.argv[6]) if len(sys.argv) > 6 else 2.38)); TK = ziel / TAKTE; B = TK / 4; ANZ = len(stufen)
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 FOLGE = [(47, (62, 66, 69, 73)), (43, (62, 66, 67, 71)), (50, (62, 66, 69, 76)), (45, (61, 64, 69, 71))]   # h-Moll: Hm9 G D A
 def akk(i):
     if i == TAKTE - 1: return 42, (59, 61, 66, 71)                                                         # Spannung vor dem Einsatz
     return FOLGE[(i - TAKTE) % 4] if i >= TAKTE else FOLGE[i % 4]
-def hoch(t): return sum(1 for s in stufen if s <= t + 1e-4)
+def hoch(t): return sum(1 for s in stufen if s <= t + 1e-4) * 24 // max(24, ANZ)
 def leg(S, t, y, g=1, x=0):
     i = int(t * R); e = min(n, i + len(y))
     if 0 <= i < e: S[i:e, 0] += y[:e - i] * g * np.sqrt((1 - x) / 2); S[i:e, 1] += y[:e - i] * g * np.sqrt((1 + x) / 2)
@@ -70,7 +70,12 @@ u = np.clip(stufe / max(1, ANZ - 1), 0, 1); letzt = stufen[-2] if ANZ > 1 else 0
 db = -17 + 14 * u + 1.5 * fin + 3 * (T >= ziel); auf = u ** 1.2
 OUT = (filt(MIX, 750) * 1.5 * (1 - auf)[:, None] + MIX * auf[:, None]) * (10 ** (db / 20))[:, None]
 luft = (T > ziel - B / 2) & (T < ziel); OUT[luft] *= .12                                                       # Atempause vor dem Einsatz
-tief = filt(MIX, 380) * .8; k = np.clip((T - knall) / .05, 0, 1)[:, None]; OUT = OUT * (1 - k) + tief * k * np.clip((dauer - T) / 1.2, 0, 1)[:, None]
+tief = filt(MIX, 380) * .8
+if len(sys.argv) > 7:                                                                                        # „Licht aus“: Musik wie unter Wasser
+    v, bi = map(float, sys.argv[7].split('-')); k = (np.clip((T - v) / .15, 0, 1) * np.clip((bi - T) / .05, 0, 1))[:, None]; OUT = OUT * (1 - k) + tief * .75 * k
+for z in Z:                                                                                                  # Schreck vor dem Ziel (Art 10): Musik reißt kurz ab
+    if int(z[1]) == 10 and float(z[0]) < ziel - 1: OUT[(T > float(z[0])) & (T < float(z[0]) + 2 * B)] *= .08
+k = np.clip((T - knall) / .05, 0, 1)[:, None]; OUT = OUT * (1 - k) + tief * k * np.clip((dauer - T) / 1.2, 0, 1)[:, None]
 # Ball-Töne passend zum Akkord, Geräusche aus klang.py
 P = tempfile.mkdtemp(); neu = []
 for t, a, m, s, x in Z:
