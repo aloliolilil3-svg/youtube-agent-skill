@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 81 · Requisit: 389 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 92 · Übergang: 5
+Stand: Ort: 81 · Requisit: 392 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 92 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4373,6 +4373,23 @@ Der Nachtwächter-Riese: moosiger Steinturm auf zwei Beinen (9 m breit, 15 m hoc
 | `mund` | `ruhig` \\| `klein` \\| `gross` | `ruhig` | Mund |
 | `glut` | Farbe | `#ffe9a8` | Augenlicht |
 
+### `hungerkrone`
+
+The Hungry Crown: lebende goldene Krone (3.2 m breit, 3.3 m hoch, Unterkante y 0, Blick +Z) mit fünf Trichterzacken, einem großen roten Auge und breitem Maul mit Kronenzacken-Zähnen, innen leuchtet es violett. oeffnen = Maul geht auf (bewegt maul) oder sie wächst/schrumpft auf das faktor-fache (bewegt groesse). miene hungrig\|boese\|satt\|traurig\|froh\|schlaeft; baby = Schnuller-Blick mit großem Auge ohne Zähne; schwebt = hüpft in der Luft. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hungry_crown`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `hungrig` \\| `boese` \\| `satt` \\| `traurig` \\| `froh` \\| `schlaeft` | `hungrig` | Blick |
+| `zaehne` | true/false | `true` | Zähne |
+| `baby` | true/false | `false` | Baby |
+| `schwebt` | true/false | `false` | schwebt |
+| `bewegt` | `maul` \\| `groesse` | `maul` | was oeffnen bewegt |
+| `faktor` | Zahl (≥ 0.05, ≤ 8) | `2` | Endgröße bei bewegt groesse |
+| `maulweite` | Zahl (≥ 0, ≤ 1) | `0.35` | Maul bei bewegt groesse |
+| `iris` | Farbe | `#ff2a4a` | Iris |
+| `rand` | Farbe | `#ff3aa0` | Neonrand |
+
 ### `hut_lose`
 
 einzelner Hut zum Fliegen, Fallen oder Halten: Kappe, Sonnenhut, Holzdeckel oder kleine Schale · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `loose_hat`
@@ -4571,6 +4588,17 @@ Hohe goldene Stange (4.2 m) mit wehender Fahne und Text (bis 3 Zeilen, „\|“ 
 | `breite` | Zahl (≥ 0.8, ≤ 4) | `2.3` | Fahnenbreite |
 | `hoehe` | Zahl (≥ 0.6, ≤ 3) | `1.5` | Fahnenhöhe |
 | `offen` | Zahl (≥ 0, ≤ 1) | `1` | Schrift: 0 = leer, 1 = fertig – mit „oeffnen“ wird sie von links nach rechts gemalt |
+
+### `kronberge`
+
+Goldene Berge im Halbkreis um die Stadt (Radius 26 m, bis 24 m hoch, Mitte im Ursprung, offen nach +Z) – in Wahrheit die Zacken einer riesigen Krone. oeffnen = in jedem Berg geht ein riesiges Auge auf. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `crown_mountains`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `radius` | Zahl (≥ 12, ≤ 40) | `26` | Radius |
+| `rand` | Farbe | `#ffb02a` | Leuchtkante |
+| `iris` | Farbe | `#ff2a4a` | Iris |
 
 ### `kuchen`
 
@@ -6619,6 +6647,20 @@ Bleistift mit Radiergummi – liegend (Standard, z. B. auf dem Tisch) oder aufre
 |---|---|---|---|
 | `farbe` | Farbe | `#f7cf2d` |  |
 | `liegend` | true/false | `true` | liegt flach (false = steht aufrecht) |
+
+### `stimmflug`
+
+Gestohlene Stimmen: leuchtende Schallbalken in Sprechblasen fliegen vom Ursprung im Bogen zum Punkt nach (Meter, relativ). oeffnen 0→1 = Flug. menge = wie viele, streuung = Startbreite; farbe leer = bunt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `flying_voices`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `nach` | [x, y, z] | `[0,3,0]` | Ziel relativ |
+| `menge` | ganze Zahl (≥ 1, ≤ 24) | `6` | Anzahl |
+| `streuung` | Zahl (≥ 0, ≤ 14) | `0.8` | Startbreite |
+| `bogen` | Zahl (≥ -4, ≤ 8) | `1.4` | Bogenhöhe |
+| `farbig` | true/false | `true` | bunt |
+| `farbe` | Farbe | `#3af0c8` | Farbe, wenn nicht bunt |
 
 ### `strohhalm`
 
