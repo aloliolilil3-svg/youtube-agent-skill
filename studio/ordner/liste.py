@@ -9,7 +9,8 @@ for j in glob.glob('/root/.claude/projects/-home-user/*.jsonl'):
         if '/_blob/' in z:
             for u,s in re.findall(r'\\*"url\\*":\\*"(/_blob/[0-9a-f]{32})\\*".{0,160}?\\*"sha256\\*":\\*"([0-9a-f]{64})',z): B[s]=u
 json.dump(B,open(O+'/blobs.json','w'))
-A=lade(O+'/alle.json',[]); voll={}; KB=lade(O+'/kategorien.json',{})['bereiche']; KN={n:b['id'] for b in KB for n in b['nummern']}
+WARTET=set(lade(O+'/wartet.json',[]))   # Musik-Videos kommen erst nach dem Ja des Besitzers hinein (Wunsch 25.12.)
+A=[v for v in lade(O+'/alle.json',[]) if v['id'] not in WARTET]; voll={}; KB=lade(O+'/kategorien.json',{})['bereiche']; KN={n:b['id'] for b in KB for n in b['nummern']}
 for v in A:
     v['kat']='tipp' if v['art']=='tipp' else KN.get(v['id'][:3],'block')
     if v['art']!='tipp' and v['id'][:3] not in KN: print('BEREICH FEHLT in kategorien.json:',v['id'],'→ kommt zu den Blockstorys')
@@ -41,16 +42,16 @@ for n in sorted(set(F.values())):
     os.makedirs(f'{O}/seite{n}',exist_ok=True)
     L=[{x:v[x] for x in('id','titel','text','tags','musik','sek','mb','urls','da','klein','kat')} for v in A if F[v['id']]==n]
     if n==HAUPT:                              # Hauptordner zeigt ALLE Videos: neueste Geschichte oben, Teile in Reihenfolge; ältere liegen im Lager (wo)
-        L=[]; g={}; mb=0
+        L=[]; g={}; mb=0; kz=0; KMAX=240-len(A)   # höchstens 256 Dateien je Seite: je Video 1 Bild, kleine Vorschau nur für die neuesten
         for v in A: g.setdefault(v['id'][:3],[]).append(v)
         for w in sorted(g.values(),key=lambda w:-max(A.index(v) for v in w)):
             for v in sorted(w,key=lambda v:v['id']):
                 e={x:v[x] for x in('id','titel','text','tags','musik','sek','mb','urls','da','klein','kat')}; m=os.path.getsize(f"{O}/d/{v['id']}/klein.mp4")/1e6 if v['klein'] else 0
                 if F[v['id']]!=HAUPT: e['wo']=LINK.get(str(F[v['id']]),''); e['urls']=[]
-                if mb+m>215:
+                if mb+m>215 or kz>=KMAX:
                     if v['klein']: print('VORSCHAU-WEG (bei publish_files in remove, falls noch da): d/'+v['id']+'/klein.mp4')
                     e['klein']=False
-                else: mb+=m
+                else: mb+=m; kz+=1 if v['klein'] else 0
                 L.append(e)
     json.dump({'nr':n,'haupt':n==HAUPT,'stand':__import__('datetime').datetime.now(__import__('zoneinfo').ZoneInfo('Europe/Berlin')).strftime('%d.%m., %H:%M Uhr'),'bereiche':[{'id':b['id'],'name':b['name']} for b in KB],'videos':L,'ordner':[] if n==HAUPT else [{'nr':HAUPT,'url':LINK[str(HAUPT)]}]},open(f'{O}/seite{n}/videos.json','w'),ensure_ascii=False,indent=0)
     schub=[];g=0;S=[]

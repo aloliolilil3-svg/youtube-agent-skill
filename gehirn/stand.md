@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 25.12.2026, 09:40 UTC*
+*Zuletzt aktualisiert: 25.12.2026, 10:10 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -27,9 +27,9 @@
 
 ## In Arbeit (Reihenfolge)
 000. **Deep Music Storys (WICHTIGSTE Serie, Wunsch 25.12.):** zu jedem der 100 Playlist-Lieder ein gezeichneter Story-Film (Nummern 176–275 = Story 1–100).
-   Alle 100 Geschichten geschrieben, alle 100 Filme gezeichnet. Geschickt: 176–219 (Story 1–44). Titel im Ordner immer „Song – Künstler“ (Wunsch 25.12.). Rest wird gerechnet: `stimmen_alle.sh` und `filme_alle.sh`
-   (Kopien in `studio/legenden/werkzeug/`, Reihenfolge `reihe.txt`), jeden Film ansehen, mit Lied-Tipp schicken, in den Ordner. Regeln: `studio/FORMAT.md` „Deep Music Storys“.
-   Das Lied selbst kommt nie in die Datei, der Besitzer legt es in der App darunter. Nächste freie Nummer: 277.
+   **NEU (25.12.):** alle Musik-Videos werden neu gemacht: Neon-Look, ohne Ton, ohne Erzähler, zu jedem gesungenen Wort ein eigenes Bild, traurig und tief. Regeln: `studio/FORMAT.md` „Deep Music Storys“ (★).
+   Reihenfolge: zuerst alle 13 von Nobu Woods (180 YOU geschickt, wartet auf das Ja; 184, 186, 193, 195, 199, 213, 215, 219, 225, 226, 236, 244), dann die übrigen. Der Besitzer schickt den gewünschten Part je Lied.
+   **Neue Musik-Videos kommen erst nach dem Ja des Besitzers in den Ordner.** Die alten Erzähler-Fassungen 176–219 bleiben bis dahin drin (außer 180). Das Lied selbst kommt nie in die Datei. Nächste freie Nummer: 278.
 00. **Reihe „Parodien“ (Wunsch 25.12.):** Vorbild des Besitzers eins zu eins in Blockart, OHNE Ton, eigener Bereich im Ordner. 173 „Sprint gegen Fahrrad“:
    erste Fassung geschickt, genaue Fassung wird gerechnet (Werkzeug `studio/parodie/`) → schicken, Ordner.
 01. **Andere Geschichten weiter (Wunsch 25.12.):** 171 Lebenstipp Schraube und 169 Battle 6 (4 Parts) in der Render-Schlange; 172 Ungarn, 174 Deutschland (Rauhnächte) werden fertiggestellt. Nächste freie Nummer: 175.
