@@ -80,7 +80,7 @@
       0,
       0
      ],
-     "offen": 0,
+     "offen": 0.3,
      "miene": "schock",
      "nach": "tot"
     }
@@ -96,7 +96,7 @@
      "stil": "label",
      "text": "NOBODY MOVE!",
      "von": 0.05,
-     "bis": 0.87,
+     "bis": 1.15,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -104,7 +104,7 @@
     {
      "typ": "oeffnen",
      "requisit": "op",
-     "von": 0.12,
+     "von": 0.02,
      "dauer": 0.75,
      "weit": 1,
      "federn": false
@@ -177,7 +177,7 @@
      "stil": "label",
      "text": "SO DEAD",
      "von": "S02~dead-0.2",
-     "bis": 2.02,
+     "bis": 2.57,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -238,7 +238,7 @@
      "stil": "label",
      "text": "*WINK*",
      "von": "S03~not-0.1",
-     "bis": 3.17,
+     "bis": 4.24,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -291,7 +291,7 @@
      "stil": "label",
      "text": "SHHH!!!",
      "von": "S04~dog-0.1",
-     "bis": 5.22,
+     "bis": 6.04,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -344,7 +344,7 @@
      "stil": "label",
      "text": "HI!",
      "von": "S05~our-0.1",
-     "bis": 6.67,
+     "bis": 7.53,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -430,7 +430,7 @@
      "stil": "label",
      "text": "HOME",
      "von": "S06~back-0.2",
-     "bis": 8.42,
+     "bis": 9.5,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -499,7 +499,7 @@
      "stil": "label",
      "text": "BONK",
      "von": "S07~falls+0.35",
-     "bis": 10.77,
+     "bis": 11.83,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -561,7 +561,7 @@
      "stil": "label",
      "text": "SORRY",
      "von": "S08~not-0.1",
-     "bis": 12.52,
+     "bis": 13.36,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -622,7 +622,7 @@
      "stil": "label",
      "text": "MOOD",
      "von": "S09~happens-0.2",
-     "bis": 13.67,
+     "bis": 14.75,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -715,7 +715,7 @@
      "stil": "label",
      "text": "TIMBER!",
      "von": "S10~whole",
-     "bis": 16.02,
+     "bis": 16.97,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -788,7 +788,7 @@
      "stil": "label",
      "text": "*PLAYING DEAD*",
      "von": "S11~play-0.1",
-     "bis": 17.77,
+     "bis": 18.57,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffffff"
@@ -932,7 +932,7 @@
      "stil": "label",
      "text": "AH... AH...",
      "von": "S14-0.02",
-     "bis": 20.32,
+     "bis": 21.94,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -986,7 +986,7 @@
      "stil": "label",
      "text": "4 HOURS LATER",
      "von": "S15~four-0.1",
-     "bis": 22.07,
+     "bis": 23.91,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -1041,7 +1041,7 @@
      "stil": "label",
      "text": "PEEEW!",
      "von": "S16~terrible-0.2",
-     "bis": 24.12,
+     "bis": 26.05,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1194,7 +1194,7 @@
      "stil": "label",
      "text": "5 STARS",
      "von": "S18~good-0.2",
-     "bis": 27.92,
+     "bis": 29.52,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1270,7 +1270,7 @@
      "stil": "label",
      "text": "A LEAF?!",
      "von": "S19~leaf-0.1",
-     "bis": 30.57,
+     "bis": 31.99,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -1287,7 +1287,7 @@
      "typ": "oeffnen",
      "requisit": "op",
      "von": "S19~leaf",
-     "dauer": 0.43,
+     "dauer": 0.63,
      "weit": 1,
      "federn": false
     }
@@ -1370,7 +1370,7 @@
      "stil": "label",
      "text": "POP!",
      "von": "S20~toaster-0.05",
-     "bis": 32.62,
+     "bis": 34.66,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1436,7 +1436,7 @@
      "stil": "label",
      "text": "UH-OH",
      "von": "S21~real-0.1",
-     "bis": 34.97,
+     "bis": 38.33,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1503,7 +1503,7 @@
      "stil": "label",
      "text": "SNIFF",
      "von": "S22~sniffed-0.05",
-     "bis": 36.42,
+     "bis": 40.15,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1578,7 +1578,7 @@
      "stil": "label",
      "text": "SNIFF SNIFF",
      "von": "S23~sniffed-0.05",
-     "bis": 37.87,
+     "bis": 41.82,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1633,7 +1633,7 @@
      "stil": "label",
      "text": "SNIFFFF!!!",
      "von": "S24-0.05",
-     "bis": 38.42,
+     "bis": 42.64,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1699,7 +1699,7 @@
      "stil": "label",
      "text": "DO NOT SNEEZE",
      "von": "S25~grandpa-0.3",
-     "bis": 39.57,
+     "bis": 44.22,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1752,7 +1752,7 @@
      "stil": "label",
      "text": "WAIT, WHAT?",
      "von": "S26~cry-0.3",
-     "bis": 41.92,
+     "bis": 47.08,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -1835,7 +1835,7 @@
      "stil": "label",
      "text": "OOPS",
      "von": "S27~dead-0.25",
-     "bis": 43.97,
+     "bis": 49.03,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
