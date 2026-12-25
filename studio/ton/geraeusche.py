@@ -174,6 +174,7 @@ NAMEN = {
     "frankreich_teppich": "eigene Gruselmusik für Frankreich: langsamer Walzer mit Drehleier, verstimmter Spieluhr und Akkordeon (Teppich)",
     "aegypten_teppich": "eigene Gruselmusik für Ägypten: Ney-Flöte, Oud und langsame Darbuka mit Schellen (Teppich)",
     "polen_teppich": "eigene Gruselmusik für Polen: schräge Dorfgeige im Mazurka-Takt, gestrichener Bass, Rahmentrommel und flirrende Hitze (Teppich)",
+    "ungarn_teppich": "eigene Gruselmusik für Ungarn: Hackbrett in ungarischer Moll-Leiter, das wie ein Csárdás immer schneller wird, Bass und einsames Holzrohr",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -2993,6 +2994,59 @@ def _polen_teppich(k, n):
             y = np.sin(2 * np.pi * (88 * u + 26 * 0.05 * (1 - np.exp(-u / 0.05)))) * np.exp(-u / 0.17) + 0.16 * rng.standard_normal(m) * np.exp(-u / 0.02)
             _lege_kreis(trommel, y * np.clip(u / 0.002, 0, 1) * np.clip((schlag - u) / 0.1, 0, 1), int(ab + s / 3 * n / takte) % n, 0.1, a)
     return 0.016 * hitze + 0.03 * grund + _hall_kreis(0.05 * geige + 0.055 * bass + 0.24 * trommel, 2.0, 0.34, hell=0.45, samen=107)
+
+
+@_teppich("ungarn_teppich")
+def _ungarn_teppich(k, n):
+    # Eigene Gruselmusik für Ungarn (25.12.2026): Hackbrett (Cimbalom) in der ungarischen Moll-Leiter (A mit Dis und Gis). Wie beim Csárdás
+    # beginnt es langsam und wird immer schneller – so wie das Huhn. Dazu gestrichener Bass und ein einsames Holzblasinstrument. Eigene Töne.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    grund = np.zeros((n, 2))
+    for hz, a in ((55.0, 0.9), (82.4, 0.55), (110.0, 0.3)):
+        for cent, pos in ((-6, -0.35), (6, 0.35)):
+            ph = 2 * np.pi * _kreis_hz(hz * 2 ** (cent / 1200), n) * t + rng.uniform(0, 6.28)
+            grund += _pan(a * sum(np.sin(r * ph) / r ** 1.7 for r in (1, 2, 3, 4)), pos)
+    hack, bass, rohr = np.zeros((n, 2)), np.zeros((n, 2)), np.zeros((n, 2))
+
+    def saite(hz, a):
+        m = int(1.1 * RATE)
+        u = np.arange(m) / RATE
+        y = np.zeros(m)
+        for cent in (-5, 1, 6):
+            for r in range(1, 10):
+                f = hz * 2 ** (cent / 1200) * r * (1 + 0.00035 * r * r)
+                if f < 10000:
+                    y += np.sin(2 * np.pi * f * u + rng.uniform(0, 0.6)) / r ** 0.95 * np.exp(-u * (2.6 + 1.5 * r))
+        y += 0.5 * rng.standard_normal(m) * np.exp(-u / 0.004)
+        return a * y * np.clip(u / 0.0015, 0, 1) * np.clip((1.1 - u) / 0.1, 0, 1)
+
+    leiter = (220.0, 246.9, 261.6, 311.1, 329.6, 349.2, 415.3, 440.0, 493.9, 523.3, 622.3, 659.3)
+    weise = (7, 4, 3, 4, 2, 4, 3, 4, 7, 6, 5, 4, 3, 2, 1, 2, 7, 9, 10, 9, 8, 7, 6, 7, 5, 4, 3, 1, 2, 1, 0, 0)
+    bogen = max(1, round(n / RATE / 24.0))  # ein Bogen = etwa 24 s: von langsam bis rasend
+    noten = 104
+    for b in range(bogen):
+        for i in range(noten):
+            x = i / noten
+            wo = int((b + 1.75 * x - 0.75 * x * x) * n / bogen) % n
+            hz = leiter[weise[i % 32]]
+            a = (1.0 if i % 4 == 0 else 0.62) * (0.7 + 0.3 * x)
+            _lege_kreis(hack, saite(hz, a), wo, 0.35 - 0.1 * (i % 3), 1.0)
+            if i % 4 == 0:
+                _lege_kreis(hack, saite(hz / 2, 0.6 * a), wo, -0.35, 1.0)
+            if i % 2 == 0:
+                m = int(0.3 * RATE)
+                u = np.arange(m) / RATE
+                f = (110.0, 82.4, 110.0, 77.8)[(i // 8) % 4] * (1 if i % 4 == 0 else 1.5)
+                y = sum(np.sin(2 * np.pi * r * f * u) / r ** 1.3 for r in range(1, 9)) * np.clip(u / 0.02, 0, 1) * np.exp(-u / 0.11)
+                _lege_kreis(bass, y, wo, -0.15, 0.9 if i % 4 == 0 else 0.55)
+        for x, hz, lang in ((0.04, 659.3, 2.6), (0.2, 622.3, 2.2), (0.36, 523.3, 1.8), (0.5, 622.3, 2.4), (0.72, 659.3, 1.4), (0.84, 830.6, 1.8)):
+            m = int(lang * RATE)
+            u = np.arange(m) / RATE
+            ph = 2 * np.pi * np.cumsum(hz * (1 + 0.012 * np.clip(u / 0.6, 0, 1) * np.sin(2 * np.pi * 5.1 * u))) / RATE
+            y = sum(np.sin(r * ph) * w for r, w in ((1, 1.0), (2, 0.35), (3, 0.5), (4, 0.15), (5, 0.2))) + 0.05 * rng.standard_normal(m)
+            _lege_kreis(rohr, y * np.clip(u / 0.12, 0, 1) * np.clip((lang - u) / 0.5, 0, 1), int((b + x) * n / bogen) % n, 0.1, 0.5)
+    return 0.03 * grund + _hall_kreis(0.075 * hack + 0.1 * bass + 0.045 * rohr, 2.2, 0.36, hell=0.5, samen=107)
 
 
 @_teppich("grillen_teppich")

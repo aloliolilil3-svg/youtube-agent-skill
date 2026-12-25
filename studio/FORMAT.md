@@ -566,3 +566,10 @@ ersetzt die frühere Regel „jede Figur hat ihr eigenes Geräusch“.
 - **Pfiff von El Silbón:** halbes Tempo (zweimal „um 0,25 langsamer“), gleiche Tonhöhe, gleiche Lautstärke.
 - **Spricht der Satz von einem Geräusch („this sound…“), kommt genau dort eine kurze Sprechpause und das Geräusch voll
   hörbar mit passendem Bild** – nicht erst nach dem Satz. Vorbild: Intro von 130.
+
+## Parodien (Wunsch des Besitzers, 25.12.2026)
+
+- Der Besitzer schickt ein Video, wir bauen es **Bild für Bild, Sekunde für Sekunde** in Blockart nach (Bereich „Parodien“ im Ordner).
+- Zuerst messen: Kameraweg, Position der Figur im Bild, Schritt-Takt, Farben und Lichter. Dann oben Original, unten Block vergleichen, bis es sitzt.
+- **Ohne Ton**, ohne Wasserzeichen und Namen, ohne Abspann. Eigene Blockfigur, kein erkennbares Gesicht einer echten Person.
+- Werkzeug: `studio/parodie/` (eigene kleine Bühne mit Bewegungsunschärfe).
