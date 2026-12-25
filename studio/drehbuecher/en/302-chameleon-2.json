@@ -1,0 +1,1954 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Mirror Waved First 🦎 Part 2",
+ "geschichte": "en/302-chameleon-2",
+ "zufall": 3022,
+ "figuren": {
+  "leo": {
+   "name": "Leo",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "wellen",
+   "haarfarbe": "#3a2418",
+   "hose": "#3a4a8a",
+   "schuhe": "weiss",
+   "motiv": "blitz",
+   "motivfarbe": "#ffd21f",
+   "extras": [
+    "sommersprossen"
+   ],
+   "oberteil": "#3f7ae0"
+  },
+  "oel": {
+   "name": "Leo?",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "wellen",
+   "haarfarbe": "#3a2418",
+   "hose": "#3a4a8a",
+   "schuhe": "weiss",
+   "motiv": "blitz",
+   "motivfarbe": "#ffd21f",
+   "extras": [
+    "sommersprossen"
+   ],
+   "oberteil": "#3f7ae0"
+  },
+  "mam": {
+   "name": "Mom",
+   "haut": "hell",
+   "haare": "lang",
+   "haarfarbe": "#3a2418",
+   "oberteil": "#ff9a4a",
+   "hose": "#4a5a7a",
+   "schuhe": "weiss"
+  },
+  "che": {
+   "name": "Boss",
+   "haut": "dunkel",
+   "haare": "glatze",
+   "oberteil": "#2a2a3a",
+   "hose": "#2a2a3a",
+   "aermel": "lang",
+   "extras": [
+    "krawatte",
+    "schnurrbart"
+   ],
+   "extra_farbe": "rot",
+   "schuhe": "#111118"
+  },
+  "ehc": {
+   "name": "Boss?",
+   "haut": "dunkel",
+   "haare": "glatze",
+   "oberteil": "#e8e8f0",
+   "hose": "#e8e8f0",
+   "aermel": "lang",
+   "extras": [
+    "krawatte",
+    "schnurrbart"
+   ],
+   "extra_farbe": "rot",
+   "schuhe": "#111118"
+  },
+  "leh": {
+   "name": "Teacher",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#c8502a",
+   "oberteil": "#7a4fd6",
+   "unterteil": "rock",
+   "hose": "#4a2f96",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#2a1a4a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenalarm",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.5,
+      0,
+      0.75
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 35
+    },
+    "oel": {
+     "pos": [
+      0.5,
+      0,
+      0.75
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rc",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      -4.7,
+      -0.4,
+      -1.2
+     ],
+     "offen": 0,
+     "richtung": -8,
+     "ast": false,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "augen": "feind",
+     "miene": "wuetend",
+     "groesse": 1.35
+    },
+    {
+     "id": "rd",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      4.7,
+      -0.4,
+      -1.2
+     ],
+     "offen": 0,
+     "richtung": 188,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "augen": "feind",
+     "miene": "wuetend",
+     "groesse": 1.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oel",
+     "was": "winken",
+     "von": 0.03,
+     "dauer": 1.6,
+     "ausdruck": "grinsen"
+    },
+    {
+     "wer": "leo",
+     "was": "zappeln",
+     "von": 0.03,
+     "dauer": 1.2,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO ARE YOU?!",
+     "von": 0.05,
+     "bis": 1.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "tiefrot",
+    "gegen": true,
+    "gegenfarbe": "tiefrot"
+   },
+   "licht": "tropenalarm",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "kopf_kratzen",
+     "von": "S02-0.1",
+     "dauer": 1.4,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BROKEN MIRROR?",
+     "von": "S02-0.1",
+     "bis": 2.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahn",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "tiefrot",
+    "gegen": true,
+    "gegenfarbe": "tiefrot"
+   },
+   "licht": "tropenalarm",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 40
+    },
+    "oel": {
+     "pos": [
+      0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "baff",
+     "richtung": -40
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVEN THE TOOTH",
+     "von": "S03~missing-0.2",
+     "bis": 4.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.6,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beide",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenalarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rc",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      -4.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": -10,
+     "ast": false,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "augen": "feind",
+     "miene": "wuetend"
+    },
+    {
+     "id": "rd",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      4.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": 190,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "augen": "feind",
+     "miene": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RED VS RED",
+     "von": "S04~bright-0.2",
+     "bis": 6.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zittern",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenalarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rc",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": -55,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "miene": "traurig",
+     "augen": "feind",
+     "zittert": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRRRRR",
+     "von": "S05~shaking-0.25",
+     "bis": 8.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       3.1,
+       7.2
+      ],
+      "blick": [
+       0.6,
+       2.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge1",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenalarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rc",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      0,
+      0,
+      -2.4
+     ],
+     "offen": 0,
+     "richtung": -80,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "miene": "wuetend",
+     "augen": "getrennt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EYE 1: BRAVE",
+     "von": "S06~one-0.05",
+     "bis": 10.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       3.1,
+       5.4
+      ],
+      "blick": [
+       0.25,
+       2.95,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge2",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenalarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rc",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      0,
+      0,
+      -2.4
+     ],
+     "offen": 0,
+     "richtung": -104,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "miene": "traurig",
+     "augen": "getrennt",
+     "zittert": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EYE 2: EXIT??",
+     "von": "S07~other-0.05",
+     "bis": 12.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       3.1,
+       5.0
+      ],
+      "blick": [
+       -0.2,
+       2.95,
+       0
+      ],
+      "fov": 40,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maul",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenalarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rc",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      -1.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": -40,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "miene": "wuetend",
+     "augen": "feind",
+     "zunge": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO",
+     "von": "S08~opened-0.1",
+     "bis": 14.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       2.8,
+       8.0
+      ],
+      "blick": [
+       0.5,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zunge",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenalarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rc",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      -3.3,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "richtung": -16,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "miene": "wuetend",
+     "augen": "feind",
+     "zunge": 8,
+     "schiesst": true,
+     "schule": true,
+     "groesse": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rc",
+     "von": "S09~tongue-0.1",
+     "dauer": 0.55,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2X HIS BODY",
+     "von": "S09~twice-0.1",
+     "bis": 17.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.3,
+       15.2
+      ],
+      "blick": [
+       0.1,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lehrerin",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "zungenspitze",
+    "tafel": "MATH",
+    "tempo": 0
+   },
+   "licht": "tropenmorgen",
+   "figuren": {
+    "leh": {
+     "pos": [
+      -0.75,
+      0,
+      1.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leh",
+     "was": "winken",
+     "von": "S10~teacher",
+     "dauer": 1.4,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY TEACHER",
+     "von": "S10~teacher-0.1",
+     "bis": 19.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "morgen",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "zungenspitze",
+    "tafel": "HOLD ON!",
+    "tempo": 1.6
+   },
+   "licht": "tropenalarm",
+   "figuren": {
+    "leh": {
+     "pos": [
+      -0.75,
+      0,
+      1.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leh",
+     "was": "panikarme",
+     "von": "S11-0.03",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S11-0.03",
+     "dauer": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD MORNIIIING!",
+     "von": "S11-0.03",
+     "bis": 20.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zweite",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenalarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rc",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      3.3,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "richtung": 196,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "miene": "wuetend",
+     "augen": "feind",
+     "zunge": 8,
+     "schiesst": true,
+     "schule": true,
+     "groesse": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rc",
+     "von": "S12~tongue-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THEM TOO?!",
+     "von": "S12~other-0.1",
+     "bis": 22.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       2.3,
+       15.2
+      ],
+      "blick": [
+       -0.1,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knoten",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenalarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zk",
+     "typ": "zungenknoten",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "offen": 0,
+     "lang": 6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~stuck-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TONGUE KNOT",
+     "von": "S13~stuck-0.15",
+     "bis": 24.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.7,
+       6.6
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "anruf",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "rot"
+   },
+   "licht": "tropenalarm",
+   "figuren": {
+    "che": {
+     "pos": [
+      -0.62,
+      0,
+      2.9
+     ],
+     "ausdruck": "genervt",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tf",
+     "typ": "rotestelefon",
+     "pos": [
+      0.55,
+      0,
+      3.2
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CALLING HIS BOSS",
+     "von": "S14~called-0.2",
+     "bis": 26.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warum",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "rot"
+   },
+   "licht": "tropenalarm",
+   "figuren": {
+    "che": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "che",
+     "was": "faust_heben",
+     "von": "S15-0.03",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHY SO RED?!",
+     "von": "S15~why-0.05",
+     "bis": 28.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drueben",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "rot"
+   },
+   "licht": "tropenalarm",
+   "figuren": {
+    "ehc": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ehc",
+     "was": "schulterzucken",
+     "von": "S16-0.03",
+     "dauer": 1.8,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BECAUSE YOU ARE RED",
+     "von": "S16~because-0.1",
+     "bis": 30.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.05,
+       1.9,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "moment",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "rot"
+   },
+   "licht": "tropenalarm",
+   "figuren": {
+    "che": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 14
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT… WHAT?",
+     "von": "S17~why-0.1",
+     "bis": 32.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.8,
+       5.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenalarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rc",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      -4.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": -10,
+     "ast": false,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "augen": "feind",
+     "miene": "traurig"
+    },
+    {
+     "id": "rd",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      4.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": 190,
+     "farbe": "tiefrot",
+     "nach": "tiefrot",
+     "augen": "feind",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANGRY: 0",
+     "von": "S18~angry-0.3",
+     "bis": 33.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vierzig",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "rot",
+    "gegen": true,
+    "gegenfarbe": "rot"
+   },
+   "licht": "tropenalarm",
+   "figuren": {
+    "che": {
+     "pos": [
+      -0.55,
+      0,
+      2.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 160
+    },
+    "ehc": {
+     "pos": [
+      0.55,
+      0,
+      -10.5
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "che",
+     "was": "facepalm",
+     "von": "S19~forty-0.3",
+     "dauer": 1.8,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "40 YEARS. OOPS.",
+     "von": "S19~forty-0.15",
+     "bis": 35.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       2.4,
+       8.6
+      ],
+      "blick": [
+       0.05,
+       1.4,
+       -3
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruf",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "rot"
+   },
+   "licht": "tropenalarm",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sm",
+     "typ": "spiegelmenge",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "farbe": "rot",
+     "nach": "rot",
+     "eng": 1.5,
+     "gesicht": "baff"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "jubeln",
+     "von": "S20~everybody-0.1",
+     "dauer": 1.5,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S20~hug-0.05",
+     "dauer": 0.48
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERYBODY, HUG!!!",
+     "von": "S20~everybody-0.1",
+     "bis": 37.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "umarmen",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "gelb"
+   },
+   "licht": "tropenmorgen",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.24,
+      0,
+      3.7
+     ],
+     "ausdruck": "froh",
+     "richtung": 62
+    },
+    "mam": {
+     "pos": [
+      0.26,
+      0,
+      3.5
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -62
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sm",
+     "typ": "spiegelmenge",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "farbe": "rot",
+     "nach": "gruen",
+     "eng": 2.6,
+     "weit": 0.8,
+     "anzahl": 90
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sm",
+     "von": "S21-0.03",
+     "dauer": 1.36,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S21~hugged",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.8,
+      3.6
+     ],
+     "farbe": "#ff93c2",
+     "anzahl": 60,
+     "radius": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2,000,000 HUGS",
+     "von": "S21~two-0.05",
+     "bis": 39.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gruen",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "chamaeleonast"
+   },
+   "licht": "tropenmorgen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rc",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      -4.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": -10,
+     "ast": false,
+     "farbe": "tiefrot",
+     "nach": "gruen",
+     "augen": "feind"
+    },
+    {
+     "id": "rd",
+     "typ": "riesenchamaeleon",
+     "pos": [
+      4.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": 190,
+     "farbe": "tiefrot",
+     "nach": "gruen",
+     "augen": "feind"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rc",
+     "von": "S22-0.03",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "rd",
+     "von": "S22-0.03",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S22~green",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      3.0,
+      1
+     ],
+     "farbe": "#8aff9a",
+     "anzahl": 70,
+     "radius": 2.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PEACE",
+     "von": "S22~green-0.2",
+     "bis": 40.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heim",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "gruen"
+   },
+   "licht": "tropenmorgen",
+   "figuren": {
+    "mam": {
+     "pos": [
+      0.5,
+      0,
+      3.2
+     ],
+     "ausdruck": "froh",
+     "richtung": -14
+    },
+    "oel": {
+     "pos": [
+      -0.5,
+      0,
+      3.2
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mam",
+     "was": "winken",
+     "von": "S23-0.03",
+     "dauer": 1.2,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME AGAIN ♥",
+     "von": "S23~home-0.15",
+     "bis": 41.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.35,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "falsch",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "gruen"
+   },
+   "licht": "tropenmorgen",
+   "figuren": {
+    "mam": {
+     "pos": [
+      0.55,
+      0,
+      1.6
+     ],
+     "ausdruck": "froh",
+     "richtung": -10
+    },
+    "oel": {
+     "pos": [
+      -0.2,
+      0,
+      3.9
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oel",
+     "was": "nicken",
+     "von": "S24~wrong-0.1",
+     "dauer": 1.0,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S24~wrong-0.05",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WRONG KID!!!",
+     "von": "S24~wrong-0.1",
+     "bis": 44.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       3.4
+      ],
+      "fov": 36,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drueben2",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "gruen",
+    "gegen": true,
+    "gegenfarbe": "gruen"
+   },
+   "licht": "tropenmorgen",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0.05,
+      0,
+      -10.5
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "winken",
+     "von": "S25~live-0.2",
+     "dauer": 1.6,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY NEW HOME",
+     "von": "S25~over-0.2",
+     "bis": 46.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       5.5
+      ],
+      "blick": [
+       0.05,
+       1.0,
+       -10
+      ],
+      "fov": 28,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "essen",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "gruen"
+   },
+   "licht": "tropenmorgen",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ns",
+     "typ": "nudelsuppe",
+     "pos": [
+      0,
+      0.62,
+      3.75
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10/10 SOUP",
+     "von": "S26~better-0.4",
+     "bis": 47.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.6,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.1,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "chamaeleonhaut",
+    "farbe": "gruen",
+    "gegen": true,
+    "gegenfarbe": "gruen"
+   },
+   "licht": "tropenmorgen",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.55,
+      0,
+      2.4
+     ],
+     "ausdruck": "genervt",
+     "richtung": 165
+    },
+    "oel": {
+     "pos": [
+      0.6,
+      0,
+      -10.5
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    },
+    "mam": {
+     "pos": [
+      1.9,
+      0,
+      -11.2
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oel",
+     "was": "winken",
+     "von": "S27-0.03",
+     "dauer": 5.0,
+     "ausdruck": "grinsen"
+    },
+    {
+     "wer": "leo",
+     "was": "winken",
+     "von": "S27.ende+0.2",
+     "dauer": 2.5,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY. SINGLE. DAY.",
+     "von": "S27~first-0.2",
+     "bis": "S27.ende+1.0",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOM. LOOK CLOSER.",
+     "von": "S27.ende+1.3",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       2.3,
+       9.0
+      ],
+      "blick": [
+       0.15,
+       1.3,
+       -3
+      ],
+      "fov": 34,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
