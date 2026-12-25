@@ -1,4 +1,4 @@
-// TOO INVOLVED (Nobu Woods) – Part des Besitzers, zu jedem gesungenen Wort ein Bild (87,5 BPM, erster Schlag 0,33 s). Stumm, kein Text im Bild außer dem Titel.
+// TOO INVOLVED (Nobu Woods) – Part des Besitzers, zu jedem gesungenen Wort ein Bild (87,5 BPM). Zeiten gemessen am ersten Clip; der gültige Clip beginnt V Sekunden früher und endet nach 14,85 s. Stumm, kein Text im Bild außer dem Titel.
 import * as N from '../../neon.js';
 const { K, nl, nf, ln, text, herz, grund, strahlen, staub, regen, stadt, boden, mond, kam, fig, profil, hand, lampe, lied } = N;
 const { B, H, klemm, lerp, glatt, raus, dunkel, hell, mix, rgba, wurf, ell, rund, voll, strich, weg, drehe, schein } = K;
@@ -27,14 +27,15 @@ const ferneStadt = (c, x, y, s, T) => drehe(c, x, y, 0, (q) => { schein(q, 0, -6
 // Er am Rand des Hügels; z = Nähe (groß = in seinen Augen)
 const amHang = (c, T, z) => { nacht(c, '#02060e', '#0a2434'); sterne(c, T, 90, 1100); kam(c, T, { z, cy: 1000 }, (q) => { ferneStadt(q, 540, 1230, 1.3, T); huegel(q, 1420, 180, 2, '#1f9a70', T * 8, 0.8); huegel(q, 1640, 150, 4, HG, 0); er(q, 540, 1585, 720, T, { auge: 'traurig', herz: 0.8 }); }); };
 const augenBild = (c, T, o = {}) => { nacht(c, '#02060e', '#0a2434'); nahEr(c, T, { auge: 'auf', herz: 0.8, ...o }); for (const d of [-1, 1]) { c.save(); c.clip(ell(540 + d * 124, 1112, 47, 82)); voll(c, ell(540 + d * 124, 1112, 50, 86), '#0a1420'); ferneStadt(c, 540 + d * 124, 1165, 0.24, T); c.restore(); nl(c, ell(540 + d * 124, 1112, 48, 84), '#ffffff', 9); } };
-// [Beginn in s, Bild, Übergang, Treffer]
+const V = 0.564;
+// [Beginn in s (ohne V), Bild, Übergang, Treffer]
 const BILDER = [
   // Die ferne Stadt in seinen Augen, dann weit raus: er allein auf dem Hügel
-  [0, 'augen', (c, k) => { const T = k.T, t = k.t; if (t < 0.55) kam(c, T, { z: 2.5 - 0.9 * t, cy: 1112 }, (q) => augenBild(q, T)); else amHang(c, T, lerp(4, 1, raus((t - 0.55) / 0.5))); }, 'hart', [0.33]],
+  [-V, 'augen', (c, k) => { const T = k.T, t = k.t; if (t < 0.86) kam(c, T, { z: 2.5 - 0.6 * t, cy: 1112 }, (q) => augenBild(q, T)); else amHang(c, T, lerp(4, 1, raus((t - 0.86) / 0.5))); }, 'hart', [0.2, 0.89]],
   // Die Straße schlängelt sich hinein
   [1.18, 'kurven', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { nacht(q); sterne(q, T, 40, 800); huegel(q, 1050, 300, 1, '#1f9a70'); huegel(q, 1300, 260, 3, HG); const P = [[540, 2100], [820, 1800], [300, 1560], [760, 1370], [420, 1230], [620, 1110], [540, 1010]]; nl(q, weg(P, true, false), '#dff4ff', 26); const i = klemm(t / 0.33) * 5.9, j = Math.floor(i), a = P[j], b = P[j + 1]; schein(q, lerp(a[0], b[0], i - j), lerp(a[1], b[1], i - j), 230, '#fff2c0', 1); }); }, 'hart'],
   // Die Hügel, oben ein einziges Licht, dazu der Titel
-  [1.53, 'huegel', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { nacht(q, '#02060e', '#0c2c3a'); sterne(q, T, 100, 1100); mond(q, 850, 760, 80, '#e8f6ff'); huegel(q, 1230, 330, 1, '#187a60', t * 22, 0.7); huegel(q, 1440, 300, 5, '#22b07a', t * 40, 0.85); haus(q, 330, 1465, 0.52, R, T); huegel(q, 1640, 190, 2, HG, t * 70); huegel(q, 1860, 170, 7, '#7affc0', t * 120); lied(q, 'TOO INVOLVED', 'NOBU WOODS', 480, R, glatt(t, 0.85, 0.97), { g: 230, b: 940 }); }, 0.24); }, 'hart', [0, 0.85]],
+  [1.53, 'huegel', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { nacht(q, '#02060e', '#0c2c3a'); sterne(q, T, 100, 1100); mond(q, 850, 760, 80, '#e8f6ff'); huegel(q, 1230, 330, 1, '#187a60', t * 22, 0.7); huegel(q, 1440, 300, 5, '#22b07a', t * 40, 0.85); haus(q, 330, 1465, 0.52, R, T); huegel(q, 1640, 190, 2, HG, t * 70); huegel(q, 1860, 170, 7, '#7affc0', t * 120); lied(q, 'TOO INVOLVED', 'NOBU WOODS', 480, R, glatt(t, 0.85, 0.97), { g: 230, b: 940 }); }, 0.24); }, 'hart', [0, 0.85, 1.54, 2.22]],
   // Fernglas: winzig am Horizont die Stadt
   [4.2, 'fernglas', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { nacht(q, '#010204', '#020408'); const p = new Path2D(); p.arc(300, 1080, 285, 0, 7); const p2 = new Path2D(); p2.arc(780, 1080, 285, 0, 7); for (const w of [p, p2]) { q.save(); q.clip(w); grund(q, '#04121e', '#0e3040'); ferneStadt(q, w === p ? 300 : 780, 1160, 0.5 + 0.4 * t, T); huegel(q, 1360, 170, 3, HG); q.restore(); } nf(q, rund(500, 1000, 80, 130, 20), '#05080e', '#dff4ff', 12); nl(q, p, '#dff4ff', 15); nl(q, p2, '#dff4ff', 15); }); }, 'hart', [0]],
   // Landkarte, die Linie beginnt bei ihr
@@ -76,37 +77,13 @@ const BILDER = [
   // Der Faden aus ihrem Herzen hat sie ganz eingewickelt
   [12.5, 'eingewickelt', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { grund(q, '#1c0610', '#040a12'); schein(q, 540, 1200, 700, ROT, 0.3); sie(q, 540, 1960, 1450, T, { auge: 'schock', hl: [-70, -420], hr: [70, -420], schatten: false }); const n = 7, u = klemm(t / 0.45) * n; for (let i = 0; i < n; i++) if (u > i) { const v = klemm(u - i), y = 1230 + i * 88, P = []; for (let j = 0; j <= 12 * v; j++) { const w = j / 12; P.push([(i % 2 ? 1 - w : w) * 520 + 280, y + 70 * Math.sin(w * 3.14) * (i % 2 ? 1 : -0.4) + (i % 3) * 14]); } if (P.length > 1) faden(q, P, T, 17); } herz(q, 578, 1235, 0.62 + 0.08 * Math.sin(T * 9), ROT, 1); }, 0.24); }, 'hart', [0, 0.17]],
   // Das andere Ende hält er – und schaut weg
-  [13.36, 'faden', (c, k) => { const T = k.T, t = k.t; nacht(c); sterne(c, T, 80, 1000); huegel(c, 1500, 260, 2, '#187a60', 0, 0.7); boden(c, 1690, HG); sie(c, 830, 1690, 980, T, { dreh: -0.8, traene: 1, blick: [-0.8, 0], hl: [-210, -500], hr: [-120, -440] }); er(c, 230, 1690, 1020, T, { dreh: -0.9, auge: 'zu', mund: 'strich', hr: [180, -390], kopfw: -0.06 }); const z = 40 * Math.sin(T * 3); faden(c, [[414, 1296], [500, 1420 + z], [600, 1380 + z], [700, 1240], [850, 1200]], T, 13); herz(c, 855, 1200, 0.5 + 0.06 * Math.sin(T * 9), ROT, 1); const u = (t * 0.9) % 1; schein(c, lerp(850, 420, u), lerp(1200, 1300, u) + 120 * Math.sin(u * 3.14), 130, '#ffb0c0', 0.9); }, 'zoom', [0, 0.69, 1.37]],
-  // Ihre Hände klammern sich an den Faden
-  [15.25, 'klammern', (c, k) => { const T = k.T, t = k.t, z = 9 * Math.sin(T * 50); stoss(c, t, (q) => { grund(q, '#1c0610', '#040a12'); faden(q, [[-60, 1130], [250, 1290 + z], [540, 1270 + z], [820, 1290 + z], [1140, 1190]], T, 24); for (const d of [-1, 1]) { hand(q, 540 + d * 235 + z, 1500, 1.5, G, { w: d * 0.12, zu: 0.95, spiegel: d > 0 }); } schein(q, 540, 1270, 420, ROT, 0.45); }); }, 'hart', [0]],
-  // Der Faden wickelt sich um ihre Finger
-  [15.9, 'finger', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { grund(q, '#1c0610', '#040a12'); hand(q, 540, 1700, 2.1, G, { zu: 0.1 + 0.08 * Math.sin(T * 11) }); const n = 7, u = klemm(t / 0.5) * n; for (let i = 0; i < n; i++) if (u > i) { const y = 1600 - i * 108, b = i > 4 ? 210 : 260; faden(q, [[540 - b, y], [540, y + 46], [lerp(540 - b, 540 + b, klemm(u - i)), y - 34]], T, 20); } }); }, 'hart', [0.2]],
-  // Die Hand geht auf, das Herz hebt ab
-  [16.6, 'loslassen', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { nacht(q, '#04101a', '#0c2c3a'); sterne(q, T, 60, 1200); hand(q, 540, 1840, 1.6, G, { zu: 1 - raus(t / 0.25) }); const y = 1130 - 260 * raus(t / 0.42); faden(q, [[540, 1430], [600, 1360], [500, y + 210], [540, y + 110]], T, 12); schein(q, 540, y, 460, ROT, 0.5); herz(q, 540, y, 1.7, ROT, 1); }); }, 'hart', [0]],
-  // Es fliegt weg – sie springt und holt es zurück
-  [17.02, 'zurueckholen', (c, k) => { const T = k.T, t = k.t, u = klemm(t / 0.5), v = raus((t - 0.5) / 0.4), hoch = Math.sin(klemm(t / 0.8) * 3.14) * 300; stoss(c, t, (q) => { nacht(q, '#04101a', '#0c2c3a'); sterne(q, T, 80, 1300); huegel(q, 1700, 190, 2, HG); boden(q, 1760, HG); const x = 560 + 90 * Math.sin(t * 5) * (1 - v), hy = t < 0.5 ? lerp(980, 640, u) : lerp(640, 1240, v); if (t < 0.5) sie(q, 520, 1740 - hoch, 980, T, { auge: 'schock', hr: [90, -960], hl: [-40, -930], blick: [0, -1], schatten: false }); else sie(q, 520, 1740 - hoch * (1 - v), 980, T, { auge: 'zu', traene: 1, hr: [40, -430], hl: [-10, -420], schatten: false }); faden(q, [[x, hy + 80], [x + 40, hy + 170], [x - 10, hy + 260]], T, 12, 1 - v); schein(q, x, hy, 320, ROT, 0.6); herz(q, lerp(x, 545, v), hy, lerp(1.0, 0.8, v), ROT, 1); if (t >= 0.5) { q.save(); for (const d of [-1, 1]) ln(q, 520 + d * 95, 1230, 545 + d * 30, 1290, G, 40, v); q.restore(); } }, 0.18); }, 'hart', [0.12, 0.5]],
-  // Er redet
-  [18, 'er-redet', (c, k) => { const T = k.T; stoss(c, k.t, (q) => { nacht(q, '#180a04', '#081420'); profil(q, 210, 1130, 1.08, T, { f: R }); welle(q, 520, 1140, 1250, 90, T, R); }); }, 'hart', [0.17]],
-  // Sie hat etwas dabei: eine Kiste
-  [18.54, 'kiste', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { nacht(q); boden(q, 1690, HG); sie(q, 540, 1690, 1080, T, { auge: 'traurig', blick: [0, 0.8], hl: [-150, -400], hr: [150, -400] }); kiste(q, 540, 1260 + 5 * Math.sin(T * 40), 0.72, 0, T); }); }, 'hart', [0.32]],
-  // Sie schaut hoch
-  [19, 'sie-schaut', (c, k) => stoss(c, k.t, (q) => { grund(q, '#03202c', '#041018'); strahlen(q, 540, 1000, G, 0.1, k.T); nahSie(q, k.T, { auge: 'auf', blick: [0, -0.4] }); }, 0.2), 'hart'],
-  // Sie kommt durch das Scheinwerferlicht
-  [19.2, 'kommen', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { nacht(q, '#02040a', '#0a1a28'); for (const d of [-1, 1]) schein(q, 540 + d * 270, 1330, 560, '#fff2c0', 0.8); for (const d of [-1, 1]) voll(q, ell(540 + d * 270, 1330, 62), '#fffbe0'); boden(q, 1690, '#8ac0e0'); const s = lerp(820, 1130, raus(t / 0.42)); sie(q, 540, lerp(1650, 1800, raus(t / 0.42)), s, T, { gang: t * 2, auge: 'auf' }); kiste(q, 540, lerp(1330, 1360, raus(t / 0.42)), 0.6 * s / 1000, 0, T); }); }, 'hart'],
-  // Beide unter der Lampe vor seiner Tür
-  [19.62, 'vor-der-tuer', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { nacht(q); lampe(q, 540, 640, 1080, S, 1); boden(q, 1690, R); er(q, 250, 1690, 1020, T, { dreh: 0.8, auge: 'auf', blick: [0.6, 0.6] }); sie(q, 810, 1690, 980, T, { dreh: -0.8, hl: [-230, -430], hr: [-110, -400] }); kiste(q, 560, 1330, 0.5, 0, T); }); }, 'hart', [0]],
-  // Die Kiste geht auf: darin ist SEIN Herz, sie hat es zurückgebracht
-  [20, 'sein-herz', (c, k) => { const T = k.T, t = k.t, u = raus(t / 0.3); stoss(c, t, (q) => { nacht(q, '#180a04', '#081420'); strahlen(q, 540, 1000, R, 0.12 * u, T); kiste(q, 540, 1480, 1.35, u, T); }, 0.22); }, 'hart', [0, 0.24]],
-  // Er begreift es
-  [20.78, 'begreift', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { nacht(q, '#180a04', '#0a0610'); schein(q, 540, 1800, 900, R, 0.4); nahEr(q, T, { auge: t < 0.2 ? 'schock' : 'traurig', traene: t > 0.2 ? 1 : 0, herz: 0 }); }, 0.2); }, 'hart', [0.12]],
-  // Sie lächelt ein letztes Mal
-  [21.3, 'laecheln', (c, k) => { const T = k.T, t = k.t; stoss(c, t, (q) => { grund(q, '#03202c', '#041018'); strahlen(q, 540, 1000, G, 0.12, T); nahSie(q, T, { auge: 'froh', traene: 1 }); }, 0.2); }, 'hart', [0.29]],
+  [13.02, 'faden', (c, k) => { const T = k.T, t = k.t; nacht(c); sterne(c, T, 80, 1000); huegel(c, 1500, 260, 2, '#187a60', 0, 0.7); boden(c, 1690, HG); sie(c, 830, 1690, 980, T, { dreh: -0.8, traene: 1, blick: [-0.8, 0], hl: [-210, -500], hr: [-120, -440] }); er(c, 230, 1690, 1020, T, { dreh: -0.9, auge: 'zu', mund: 'strich', hr: [180, -390], kopfw: -0.06 }); const z = 40 * Math.sin(T * 3); faden(c, [[414, 1296], [500, 1420 + z], [600, 1380 + z], [700, 1240], [850, 1200]], T, 13); herz(c, 855, 1200, 0.5 + 0.06 * Math.sin(T * 9), ROT, 1); const u = (t * 0.9) % 1; schein(c, lerp(850, 420, u), lerp(1200, 1300, u) + 120 * Math.sin(u * 3.14), 130, '#ffb0c0', 0.9); }, 'zoom', [0, 0.34]],
   // Ihr Auto fährt weg, er bleibt allein auf dem Hügel → wieder in seine Augen (Anfangsbild)
-  [21.84, 'allein', (c, k) => { const T = k.T, t = k.t; if (t < 0.34) amHang(c, T, lerp(1, 4, (t / 0.34) ** 2)); else kam(c, T, { z: lerp(2.0, 2.5, klemm((t - 0.34) / 0.25)), cy: 1112 }, (q) => augenBild(q, T, { traene: 1 })); }, 'hart', [0]],
+  [14.0, 'allein', (c, k) => { const T = k.T, t = k.t; if (t < 0.16) amHang(c, T, lerp(1.6, 4, t / 0.16)); else kam(c, T, { z: lerp(2.0, 2.5, klemm((t - 0.16) / 0.1)), cy: 1112 }, (q) => augenBild(q, T, { traene: 1 })); }, 'hart', [0]],
 ];
-const ENDE = 21.93; // dazu 0,5 s Nachlauf = 22,43 s
+const ENDE = 14.35 - V; // dazu 0,5 s Nachlauf = 14,85 s
 export default N.film({
-  takt: { bpm: 87.5, ab: 0.325, von: 0.3, kraft: 0.02 },
+  takt: { bpm: 87.5, ab: 0.203, von: 0.15, kraft: 0.02 },
   ohneText: true,
   farben: { blau: G, pink: R, gold: S, weiss: '#ffffff' },
   zeilen: BILDER.map(([a, name, bild, art, treffer], i) => [name, +((BILDER[i + 1]?.[0] ?? ENDE) - a).toFixed(3), bild, art, ...(treffer ? [{ treffer }] : [])]),
