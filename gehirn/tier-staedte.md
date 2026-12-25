@@ -1,4 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
+
+**Stand 25.12., 18:05 UTC:** geschickt und im Ordner: 294, 296, 297, 298, 299, 300 (je 2 Teile). In der Rechen-Schlange: 301 Schneehase 1 + 2. Szenen fertig: 302 Chamäleon 1 + 2 (Stimmen laufen), 303 Raupe 1 + 2 (Vorschau gut, Stimmen fehlen).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)

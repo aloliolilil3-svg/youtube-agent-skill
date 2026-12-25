@@ -58,3 +58,8 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - `node render.cjs --film NAME --bogen BILD.jpg --zeiten 0,1,2 --klein 0.2 --spalten 9` = Übersicht in Sekunden. `bash film.sh NAME ZIEL.mp4` = Bild + Ton, rund 1 Minute.
 - `ton.py` macht aus den Ereignissen (`w.laut(typ, …)`) den Ton; begrenzt selbst.
 - Folgen: 286 Frosch · 287 Samurai-Zwiebel · 288 Monster · 289 Lichtpunkt malt ein Herz (Kardioide).
+
+## Beiß-Filme nach dem 1. Beispiel (figur/biss.js)
+- `gebiss.js` (295): Treffer = aus einem Ball werden drei. `zahnlos.js` (304): jeder Treffer kostet zusätzlich einen Zahn, der als Ball mithüpft; bei 0 Zähnen schnappt das Maul weich, saugt alle Zähne im Tonleiter-Takt zurück, dann platzen die bunten Bälle der Reihe nach.
+- Startwurf würfeln: `FEHL=3-5 ZEIG=1 node suche.mjs FILM SAAT 9000` (nichts wird gelenkt). Danach `START` und `dauer` (Vielfaches von 1,1) in den Film eintragen.
+- Ton für Treffer: `treffer` (Zähne + Akkord, steigt). Achtung: `mampf` ist nur das Schmatzen vom Frosch; im 295 ist bei Treffern deshalb kein Akkord zu hören.

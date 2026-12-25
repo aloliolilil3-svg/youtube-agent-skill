@@ -37,7 +37,7 @@ def teilen(a, p, n):
     for i in range(int(min(60, 3 * np.log2(max(2, n)) ** 1.25))): aus.append((np.concatenate([np.zeros(int((0.04 + 0.75 * rng.random() ** 1.4) * SR)), tief(rng.uniform(170, 420), 90, 0.05, 60) + 0.25 * filt(rausch(0.05), 2500, 9000) * np.exp(-u(0.05) * 160)]), 0.22, 0.1))
     return aus
 def plopp(a, p, n): y, t = gleit(340, 900, 0.09, 0.6); return [(y * np.sin(np.pi * t / 0.09), 0.6, 0.25)]
-def mampf(a, p, n):  # Treffer beim Gebiss: Zähne + Akkord; vier Akkorde im Kreis, jede Runde eine Umkehrung höher (für lange Videos)
+def treffer(a, p, n):  # Treffer beim Gebiss: Zähne + Akkord; vier Akkorde im Kreis, jede Runde eine Umkehrung höher (für lange Videos)
     s = stufe[0]; ak = list([(-5, 0, 4), (-5, -1, 2), (-3, 0, 4), (-3, 0, 5)][s % 4])
     for _ in range(min(5, s // 4)): ak = sorted(ak[1:] + [ak[0] + 12])
     merk = AKK[min(s, 10)]; AKK[min(s, 10)] = tuple(ak); aus = teilen(a, p, n); AKK[min(s, 10)] = merk; return aus
@@ -83,6 +83,9 @@ def sog(a, p, n):
 def mampf(a, p, n): return [(tief(300, 110, 0.16, 20), 0.7, 0.05), (filt(rausch(0.07), 800, 4000) * np.exp(-u(0.07) * 50), 0.6, 0.1)]
 def tapp(a, p, n): return [(glas(note(9), 0.4), 0.5, 0.4), (tief(400, 260, 0.08, 40), 0.5, 0.1)]
 def zu(a, p, n): return [(tief(500, 180, 0.12, 24), 0.9, 0.2), (glas(note(10), 0.8), 0.5, 0.5)]
+def gummi(a, p, n): y, t = gleit(210, 420, 0.13, 0.7); return [(y * np.sin(np.pi * t / 0.13), 0.8, 0.1), (tief(150, 80, 0.16, 18), 0.8, 0.05)]
+def blase(a, p, n): h = note(5 + n * 7 % 11); y, t = gleit(h * 0.7, h * 1.25, 0.07, 0.6); return [(y * np.sin(np.pi * t / 0.07), 0.5, 0.35)]
+def leiter(a, p, n): return [(glocke(note(int(3 + n * 0.62)), 1.1), 0.34, 0.45), (tief(420, 200, 0.05, 60), 0.6, 0.05)]
 k = 0
 for t, typ, a, p, n in d["ton"]:
     if typ == "ping":

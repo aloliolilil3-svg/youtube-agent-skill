@@ -1,0 +1,1890 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "My House Is Soup Now 🐛 Part 2",
+ "geschichte": "en/303-fake-snake-2",
+ "zufall": 3032,
+ "figuren": {
+  "nia": {
+   "name": "Nia",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#2a1a1a",
+   "oberteil": "#ff7a2f",
+   "hose": "#2f8f8f",
+   "schuhe": "weiss",
+   "motiv": "blume",
+   "motivfarbe": "#fff2a0"
+  },
+  "bro": {
+   "name": "Brother",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "stachel",
+   "haarfarbe": "#2a1a1a",
+   "oberteil": "#2f9fe0",
+   "hose": "#6a3f8a",
+   "schuhe": "weiss",
+   "motiv": "stern",
+   "motivfarbe": "#ffd21f"
+  },
+  "bue": {
+   "name": "Mayor",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c8c8d0",
+   "oberteil": "#7a2f9a",
+   "hose": "#3a2a5a",
+   "aermel": "lang",
+   "extras": [
+    "hut",
+    "schnurrbart",
+    "fliege"
+   ],
+   "extra_farbe": "#ffd21f",
+   "schuhe": "#2a1a2a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#e8e8f0",
+   "oberteil": "#e05a9a",
+   "unterteil": "rock",
+   "hose": "#8a3a7a",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#5a2a4a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "glatze",
+   "oberteil": "#5a9a4a",
+   "hose": "#7a5a3a",
+   "aermel": "lang",
+   "extras": [
+    "bart"
+   ],
+   "schuhe": "#4a3a2a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.65,
+      0.15,
+      4.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sh",
+     "typ": "schmelzhaus",
+     "pos": [
+      0.5,
+      0.7,
+      1.0
+     ],
+     "offen": 0.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "panikarme",
+     "von": 0.03,
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sh",
+     "von": 0.05,
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE!!!",
+     "von": 0.05,
+     "bis": 1.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       1.5
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bett",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0.1,
+      3.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "bett",
+     "pos": [
+      0.75,
+      0.62,
+      1.2
+     ],
+     "richtung": 35,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY BED",
+     "von": "S02~bed-0.2",
+     "bis": 2.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       2.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0.1,
+      3.4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ns",
+     "typ": "nudelsuppe",
+     "pos": [
+      0,
+      1.02,
+      4.0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "umschauen",
+     "von": "S03~soup-0.1",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOUP IN SOUP",
+     "von": "S03~also-0.4",
+     "bis": 4.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.55,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klavier",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.2,
+      0.35,
+      2.7
+     ],
+     "ausdruck": "stolz",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ok",
+     "typ": "omaklavier",
+     "pos": [
+      0.35,
+      0.55,
+      0.9
+     ],
+     "offen": 0,
+     "schwimmt": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S04~piano",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA ROCKS",
+     "von": "S04~piano-0.2",
+     "bis": 6.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       8.6
+      ],
+      "blick": [
+       0.1,
+       1.85,
+       1.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spielt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.35,
+      2.1
+     ],
+     "ausdruck": "lachen",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ok",
+     "typ": "omaklavier",
+     "pos": [
+      0,
+      0.55,
+      0.9
+     ],
+     "offen": 0,
+     "schwimmt": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "zappeln",
+     "von": "S05-0.03",
+     "dauer": 2.6,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 14. STILL GOING.",
+     "von": "S05~two-0.1",
+     "bis": 8.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.05,
+       3.0,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.85,
+       1.2
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "normal",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "bue": {
+     "pos": [
+      0,
+      -0.55,
+      3.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "winken",
+     "von": "S06~this-0.1",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "\"THIS IS NORMAL\"",
+     "von": "S06~this-0.1",
+     "bis": 10.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.45,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwimmt",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "bue": {
+     "pos": [
+      0,
+      -0.5,
+      1.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sr",
+     "typ": "schwimmring",
+     "pos": [
+      0,
+      0.95,
+      1.6
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "panikarme",
+     "von": "S07-0.03",
+     "dauer": 2.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE IS SINKING",
+     "von": "S07~swimming-0.3",
+     "bis": 11.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.45,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kiste",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.75,
+      0.1,
+      3.4
+     ],
+     "ausdruck": "wow",
+     "richtung": 24
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "bauplankiste",
+     "pos": [
+      0.55,
+      0.62,
+      2.0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S08~box-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0.55,
+      1.9,
+      2.2
+     ],
+     "farbe": "#ffe27a",
+     "anzahl": 30,
+     "radius": 0.9
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A BOX?",
+     "von": "S08~box-0.25",
+     "bis": 13.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.55,
+       2.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ei",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "bauplankiste",
+     "pos": [
+      0,
+      0.72,
+      2.8
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SINCE WE WERE AN EGG",
+     "von": "S09~here-0.1",
+     "bis": 16.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "bauplankiste",
+     "pos": [
+      0,
+      0.35,
+      2.2
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bk",
+     "von": "S10-0.03",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A PLAN!",
+     "von": "S10~plan-0.3",
+     "bis": 17.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bau",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "bauplankiste",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S11-0.03",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WINGS?!",
+     "von": "S11~wings-0.2",
+     "bis": 18.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.15,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.98,
+       2.6
+      ],
+      "fov": 40,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keiner",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.62,
+      0.1,
+      3.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 14
+    },
+    "bro": {
+     "pos": [
+      0.62,
+      0.1,
+      3.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "schulterzucken",
+     "von": "S12~nobody",
+     "dauer": 1.5,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "bro",
+     "was": "schulterzucken",
+     "von": "S12~nobody+0.2",
+     "dauer": 1.5,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO IDEA",
+     "von": "S12~knew-0.2",
+     "bis": 20.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": true,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0.1,
+      3.2
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S13~tent-0.4",
+     "dauer": 1.3,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "\"IT IS A TENT!\"",
+     "von": "S13~tent-0.3",
+     "bis": 22.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.65,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zelt",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": false,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.95,
+      0,
+      3.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 18
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmotte",
+     "pos": [
+      0.35,
+      2.7,
+      0.2
+     ],
+     "offen": 0,
+     "ruhig": true,
+     "augen_zu": true,
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S14~big-0.1",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mo",
+     "von": "S14-0.03",
+     "dauer": 1.5,
+     "weit": 0.85,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VERY BIG TENT",
+     "von": "S14~very-0.15",
+     "bis": 25.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.0
+      ],
+      "blick": [
+       0,
+       2.1,
+       1.5
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riss",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pu",
+     "typ": "riesenpuppe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "pu",
+     "von": "S15-0.03",
+     "dauer": 1.2,
+     "weit": 0.6,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRRRACK",
+     "von": "S15~cracked-0.2",
+     "bis": 26.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       11.4
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": false,
+    "riss": true
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.5,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 165
+    },
+    "bro": {
+     "pos": [
+      0.5,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": -165
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHT!",
+     "von": "S16-0.03",
+     "bis": 27.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       9.2
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fliegt",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmotte",
+     "pos": [
+      0,
+      3.2,
+      0
+     ],
+     "offen": 0,
+     "augen_zu": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mo",
+     "von": "S17-0.03",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S17~took-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS NOT A TENT",
+     "von": "S17~took-0.1",
+     "bis": 28.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       16.5
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "motte",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmotte",
+     "pos": [
+      0,
+      3.3,
+      0
+     ],
+     "offen": 1,
+     "augen_zu": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S18~moth-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      3.6,
+      1.5
+     ],
+     "farbe": "#ffe27a",
+     "anzahl": 70,
+     "radius": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE ARE A MOTH!!!",
+     "von": "S18~moth-0.3",
+     "bis": 30.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       15.0
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vogel",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rv",
+     "typ": "riesenvogel",
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "offen": 0,
+     "fliegt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S19~bird-0.1",
+     "bis": 32.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lauf",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": true
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rs",
+     "typ": "rennstadt",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "anzahl": 24,
+     "tiefe": 6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "zappeln",
+     "von": "S20-0.03",
+     "dauer": 1.6,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFT EYE! GO!",
+     "von": "S20~left-0.35",
+     "bis": 34.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.45,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmotte",
+     "pos": [
+      0,
+      3.3,
+      0
+     ],
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S21~snake-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SSSSNAKE!",
+     "von": "S21~snake-0.15",
+     "bis": 37.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       13.4
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bleibt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rv",
+     "typ": "riesenvogel",
+     "pos": [
+      0,
+      -1.4,
+      -1
+     ],
+     "offen": 0,
+     "fliegt": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…WHY IS HE STILL HERE",
+     "von": "S22~not-0.1",
+     "bis": 38.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.6,
+       -1
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "naeher",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rv",
+     "typ": "riesenvogel",
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "offen": 0,
+     "fliegt": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLOSER??",
+     "von": "S23~closer-0.25",
+     "bis": 39.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       7.4
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zipper",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rv",
+     "typ": "riesenvogel",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "miene": "angst",
+     "reiss": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rv",
+     "von": "S24~opened",
+     "dauer": 1.03,
+     "weit": 0.75,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A ZIPPER?!",
+     "von": "S24~zipper-0.2",
+     "bis": 41.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drin",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rv",
+     "typ": "riesenvogel",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "offen": 1,
+     "miene": "angst",
+     "reiss": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S25~another-0.05",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANOTHER ONE!!!",
+     "von": "S25~another-0.1",
+     "bis": 43.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       7.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       1.5
+      ],
+      "fov": 40,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kostuem",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rv",
+     "typ": "riesenvogel",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "offen": 1,
+     "miene": "froh",
+     "reiss": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NICE COSTUME",
+     "von": "S26~dressed-0.2",
+     "bis": 45.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       10.8
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE WAS SCARED OF US",
+     "von": "S27~scared-0.2",
+     "bis": "S27.ende+0.25",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       9.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S27.ende+0.35",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rv",
+     "typ": "riesenvogel",
+     "pos": [
+      -1.25,
+      0,
+      0
+     ],
+     "offen": 1,
+     "miene": "froh",
+     "reiss": true,
+     "groesse": 0.5
+    },
+    {
+     "id": "mo",
+     "typ": "riesenmotte",
+     "pos": [
+      1.35,
+      3.7,
+      -0.4
+     ],
+     "offen": 1,
+     "ruhig": true,
+     "groesse": 0.36
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S27.ende+0.9",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      2.6,
+      1
+     ],
+     "farbe": "#ff93c2",
+     "anzahl": 60,
+     "radius": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO… WHO IS THE REAL BIRD?",
+     "von": "S27.ende+0.6",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
