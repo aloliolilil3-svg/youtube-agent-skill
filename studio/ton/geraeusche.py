@@ -178,6 +178,7 @@ NAMEN = {
     "ungarn_teppich": "eigene Gruselmusik für Ungarn: Hackbrett in ungarischer Moll-Leiter, das wie ein Csárdás immer schneller wird, Bass und einsames Holzrohr",
     "deutschland_teppich": "eigene Gruselmusik für Deutschland: Jagdhorn-Rufe in Moll über einem Galopp aus Trommeln und tiefen Streichern, der immer näher kommt",
     "rumaenien_teppich": "eigene Gruselmusik für Rumänien: klagende Panflöte, flirrendes Hackbrett, tiefer Dauerton und dreimaliges Pochen an der Tür",
+    "albanien_teppich": "eigene Gruselmusik für Albanien: Çifteli im 7/8-Takt wie ein Nachtritt, näselnde Lahuta, ferne Rahmentrommel, tiefer Dauerton",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -3178,6 +3179,61 @@ def _rumaenien_teppich(k, n):
                 y = np.sin(2 * np.pi * (58 * u + 1.1 * (1 - np.exp(-u / 0.02)))) * np.exp(-u / 0.1) + 0.2 * rng.standard_normal(m) * np.exp(-u / 0.008)
                 _lege_kreis(poch, y, int(((b + x) * n / bogen) + i * 0.36 * RATE) % n, 0.0, 1.0)
     return 0.032 * grund + _hall_kreis(0.06 * nai + 0.028 * flirr + 0.13 * poch, 3.0, 0.42, hell=0.5, samen=113)
+
+
+@_teppich("albanien_teppich")
+def _albanien_teppich(k, n):
+    # Eigene Gruselmusik für Albanien (25.12.2026): eine Çifteli (zwei Saiten: Bordun und Melodie) im 7/8-Takt wie ein Nachtritt,
+    # darüber eine näselnde Lahuta (Streichlaute mit einer Saite), weit weg eine Rahmentrommel, darunter ein tiefer Dauerton. Eigene Töne.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    grund, zupf, streich, trommel = (np.zeros((n, 2)) for _ in range(4))
+    for hz, a in ((41.2, 0.9), (61.7, 0.5), (82.4, 0.8), (164.8, 0.14)):
+        for cent, pos in ((-7, -0.5), (7, 0.5)):
+            ph = 2 * np.pi * _kreis_hz(hz * 2 ** (cent / 1200), n) * t + rng.uniform(0, 6.28)
+            grund += _pan(a * sum(np.sin(r * ph) / r ** 1.7 for r in (1, 2, 3, 4)), pos)
+
+    def saite(hz, a, d=0.45):
+        m = int(d * RATE)
+        u = np.arange(m) / RATE
+        return a * sum(np.sin(2 * np.pi * hz * r * (1 + 0.0002 * r * r) * u + 0.7 * r) / r ** 0.9 * np.exp(-u * (6 + 2.4 * r)) for r in range(1, 10)) * np.clip(u / 0.0015, 0, 1)
+
+    def bogenton(hz, lang, a, von):
+        m = int((lang + 0.2) * RATE)
+        u = np.arange(m) / RATE
+        f = hz + (von - hz) * np.exp(-u / 0.07)
+        f = f * (1 + 0.014 * np.clip((u - 0.15) / 0.4, 0, 1) * np.sin(2 * np.pi * 6.1 * u))
+        ph = 2 * np.pi * np.cumsum(f) / RATE
+        y = sum(np.sin(r * ph) * g for r, g in ((1, 0.5), (2, 0.9), (3, 1.0), (4, 0.7), (5, 0.45), (6, 0.2), (7, 0.12)))
+        return a * y * np.clip(u / 0.06, 0, 1) * np.clip((lang + 0.2 - u) / 0.24, 0, 1) * (0.86 + 0.14 * np.sin(2 * np.pi * 6.1 * u + 1))
+
+    def fell(hz, a):
+        m = int(0.4 * RATE)
+        u = np.arange(m) / RATE
+        return a * (np.sin(2 * np.pi * (hz * u + 1.0 * (1 - np.exp(-u / 0.025)))) * np.exp(-u / 0.11) + 0.16 * rng.standard_normal(m) * np.exp(-u / 0.01))
+
+    achtel = 0.176
+    takte = max(4, round(n / RATE / (7 * achtel)))
+    laeufe = ((329.6, 349.2, 392.0, 349.2, 329.6, 329.6, 293.7), (329.6, 392.0, 440.0, 392.0, 349.2, 329.6, 349.2),
+              (440.0, 392.0, 349.2, 392.0, 349.2, 329.6, 329.6), (293.7, 329.6, 349.2, 329.6, 329.6, 246.9, 329.6))
+    for i in range(takte):
+        laut = 0.35 + 0.65 * np.sin(np.pi * ((i / 8.0) % 1.0)) ** 2
+        for j, hz in enumerate(laeufe[(i + i // 4) % 4]):
+            wo = int((i + j / 7.0) * n / takte) % n
+            stark = 1.0 if j in (0, 3, 5) else 0.55
+            _lege_kreis(zupf, saite(hz, laut * stark), wo, 0.3, 1.0)
+            _lege_kreis(zupf, saite(164.8, 0.7 * laut * stark), (wo + 260) % n, -0.3, 1.0)
+        for j, a, hz in ((0, 1.0, 66.0), (3, 0.5, 92.0), (5, 0.65, 84.0)):
+            _lege_kreis(trommel, fell(hz, a * laut), int((i + j / 7.0) * n / takte) % n, 0.0, 1.0)
+    bogen = max(1, round(n / RATE / 21.0))
+    for b in range(bogen):
+        for x, noten in ((0.04, ((329.6, 1.5), (349.2, 0.3), (329.6, 1.6))), (0.28, ((392.0, 0.5), (440.0, 1.6), (415.3, 0.3), (349.2, 1.4))),
+                         (0.54, ((493.9, 1.9), (440.0, 0.35), (392.0, 0.35), (349.2, 1.5))), (0.8, ((349.2, 0.6), (329.6, 2.2)))):
+            wo, vor = (b + x) * n / bogen, 293.7
+            for hz, lang in noten:
+                _lege_kreis(streich, bogenton(hz, lang, 1.0, vor), int(wo) % n, -0.15, 1.0)
+                wo, vor = wo + lang * RATE, hz
+    return 0.03 * grund + _hall_kreis(0.05 * zupf + 0.04 * streich + 0.13 * trommel, 2.6, 0.38, hell=0.5, samen=117)
 
 
 @_teppich("grillen_teppich")
