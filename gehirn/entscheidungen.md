@@ -67,3 +67,4 @@ Neueste unten. Format: `- JJJJ-MM-TT: Entscheidung – Grund`.
 - 2026-12-24: Video-Ordner: oben immer Neueste Videos, dann die neue Serie Legenden der Welt; Seite holt neue Videos selbst.
 - 2026-12-24: Die ersten 2 Sekunden entscheiden (Wunsch des Besitzers, 24.12.2026): Satz 1 ist Gefahr, Rätsel oder etwas Unmögliches, Bild 0 ist schon der Höhepunkt, bis 2 s ein zweiter Schlag. Prüfbogen der ersten 2 Sekunden vor jedem Rechnen. Regeln: FORMAT.md, Abschnitt 4. Neu gebaut: Anfang von 125, 137, 138.
 - 2026-12-25: Jede Legende bekommt ein Länder-Paket (Wunsch des Besitzers, 25.12.2026): Akzent der Stimme, echte Worte, typisches Instrument, Bild des Landes und eine einmalige Idee. Regeln: FORMAT.md „Jedes Land unverwechselbar“.
+- 2026-12-25: Erzähler mit Akzent = Probe C (der gefühlvolle Erzähler mit einer freien Computerstimme des Landes als Vorlage), vom Besitzer ausgewählt. Werkzeug: `studio/legenden/akzent/`.
