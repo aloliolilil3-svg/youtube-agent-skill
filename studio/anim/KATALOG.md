@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 99 · Requisit: 461 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 110 · Übergang: 5
+Stand: Ort: 103 · Requisit: 466 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 113 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1067,6 +1067,34 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `cloud_sky`, `flugwelt` 
 
 _keine_
 
+### `katzenmaul`
+
+Im Maul der Riesenkatze: weicher rosa Zungenboden mit Noppen (y 0), weiße Reißzähne rechts und links und oben, gerippter rosa Gaumen, dunkler Rachen hinten mit Zäpfchen, eine alte Fischgräte (x -2.6, z -2) und Sabber-Pfützen.
+
+Art: **außen** · Standardlicht: `maullicht` · Aliase: `cat_mouth` · Kamera bleibt im Raum: x -10…10, y 0.1…16, z -12…26
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `graete` | true/false | `true` | Fischgräte |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,2.5]` | 0° | stehen | – | auf der Zunge |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Maul von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `kinderzimmer`
 
 Buntes Kinderzimmer: Bett, Schreibtisch, Spielzeugregal, Fenster, Teppich, Poster – auf Wunsch mit Geburtstags-Deko.
@@ -1120,6 +1148,35 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kids_room`, `zim
 |---|---|
 | `banner` | Geburtstags-Banner über dem Bett (1.6 × 0.4 m; ohne Text „ALLES GUTE!“) |
 | `poster` | Poster rechts neben dem Fenster (0.6 × 0.8 m) |
+
+### `kistenwelt`
+
+Im Riesen-Pappkarton: hohe Pappwände mit Löchern, durch die Licht fällt, Boden aus Wellpappe (y 0), hinten mehrere bunte Schwänze mit leuchtenden Häuschen wie kleine Hügel, Lichterketten dazwischen. offen = oben schaut das Riesen-Zimmer mit Decke herein. buehne = Holzbühne mit Scheinwerfern hinten (z -3).
+
+Art: **außen** · Standardlicht: `geckonacht` · Aliase: `inside_box` · Kamera bleibt im Raum: x -12…12, y 0.1…20, z -10…30
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `buehne` | true/false | `false` | Bühne |
+| `tanz` | Zahl (≥ 0, ≤ 1) | `0` | Schwänze tanzen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Karton innen |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `klassenzimmer`
 
@@ -2563,6 +2620,35 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `giant_sea`, `miniwelt` 
 
 _keine_
 
+### `riesenzimmer`
+
+Riesiges Wohnzimmer aus Sicht von Winzlingen: flauschiger Teppich (y 0), gestreifte Tapete, großes Fenster, blaues Sofa, Tischbein. Mitte frei für Gecko, Schwanz, Katze. decke = helle Zimmerdecke mit Lampe bei y 10 (für den Gecko kopfüber, Kamera schaut hoch). nacht = Mond im Fenster (mit licht geckonacht).
+
+Art: **außen** · Standardlicht: `geckotag` · Aliase: `giant_living_room` · Kamera bleibt im Raum: x -30…30, y 0.2…40, z -14…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Mond |
+| `decke` | true/false | `false` | Zimmerdecke bei y 10 |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | auf dem Teppich |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Zimmer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `savanne`
 
 Weite Ebene für Riesentiere (Mitte frei, y 0), winzige Schirm-Bäume, Hügel, große Wolken. boden gras = grün-gelbe Felder, flecken = deutlich Giraffen-Muster (der Boden ist ein noch größeres Tier). teich bei [5.6,0,0]. tempo = Boden zieht nach -X vorbei (m/s).
@@ -2798,6 +2884,35 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `pausenhof`, `scho
 | Fläche | Beschreibung |
 |---|---|
 | `schulschild` | Schild über dem Eingang (5 × 0.8 m), ohne Text der Parameter „schulname“ |
+
+### `schwanzstrasse`
+
+Straße oben auf dem Gecko (Boden vorn flach y 0), dahinter Häuser und weit weg das Riesen-Wohnzimmer. art schwanz = billige schiefe bunte Häuser, Wäscheleinen, orange Ringe; kopf = goldene Villen, Springbrunnen, zwei Riesenaugen-Hügel; neu = rosa Gummi, großes Schwimmbad (Mitte x 0, z -1.5) mit Palmen und Rutsche. nacht = leuchtende Fenster.
+
+Art: **außen** · Standardlicht: `geckotag` · Aliase: `tail_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `teil` | `schwanz` \\| `kopf` \\| `neu` | `schwanz` | welcher Stadtteil |
+| `nacht` | true/false | `false` | Fenster leuchten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `stadt_luftbild`
 
@@ -6252,6 +6367,15 @@ Riesiger Holzeimer voll warmer Milch (2.4 m breit, 2 m hoch) mit Dampf und Herz-
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
+### `milchkarton`
+
+Alter Milchkarton (0.7 m breit, 1.5 m hoch, Fuß y 0) mit Aufschrift MILK und einem Spinnennetz-Fleck; grüne Stinke-Wölkchen steigen auf. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `milk_carton`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `text` | Text | `MILK` | Aufschrift |
+| `stinkt` | true/false | `true` | Wölkchen |
+
 ### `mitternachtsglocke`
 
 Große Goldglocke in einem Steinbogen (5 m hoch, Glocke bei y 2.6, Blick +Z). zahl = leuchtende Zahl darüber. oeffnen = schwingt kräftig; kaputt: true = oeffnen lässt sie reißen und in zwei Hälften kippen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `midnight_bell`
@@ -6813,6 +6937,19 @@ Riesige leuchtende Gabel (10 m, Ursprung = Stielmitte, Zinken oben), rosa Runen.
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
+### `riesengecko`
+
+Türkiser Riesengecko mit orangen Flecken und Klebezehen (Füße y 0, Länge 9 m von x -5.6 bis x 3.6; Kopf rechts bei x 2.5 y 1.9, schaut zur Kamera +Z). Auf dem Kopf goldene Villen, auf dem Schwanz bunte Häuschen. schwanz alt\|ohne\|neu (neu = rosa Gummi mit Schwimmbad). oeffnen = Maul auf mit Zunge. rennt = Beine laufen. decke = hängt kopfüber (Füße bei y 0 nach oben, Rücken nach unten; mit pos y 8 an die Decke setzen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_gecko`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `schwanz` | `alt` \\| `ohne` \\| `neu` | `alt` | welcher Schwanz |
+| `miene` | `froh` \\| `angst` \\| `hunger` | `froh` | Gesicht |
+| `rennt` | true/false | `false` | rennt |
+| `decke` | true/false | `false` | kopfüber |
+| `blick` | Zahl (≥ -1, ≤ 1) | `0` | Augen links/rechts |
+
 ### `riesengiraffe`
 
 Riesen-Giraffe (13 m hoch, Kopf bei +X, Füße y 0, Mitte des Leibs bei x 0) mit einer ganzen Stadt: Häuser auf Rücken, Hals, Knien, Villen auf dem Kopf, Schule im Ohr, Treppe um den Hals. geht = Laufschritte auf der Stelle. treibt trinkt: Hals geht hinunter (Maul bei x 5.6, y 0.4); augen; zunge; kopf_runter (halb, zu Leuten). licht = Fenster leuchten. Drehen mit richtung (-60 = schräg nach vorn). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giraffe_town`
@@ -6863,6 +7000,21 @@ Riesenhase (6.7 m hoch mit Ohren, sitzt, Füße y 0, Blick +Z), sein Fell besteh
 | `miene` | `wach` \\| `schock` \\| `muede` \\| `starr` | `wach` | Gesicht |
 | `haengt` | true/false | `false` | Pfoten baumeln |
 | `leute` | ganze Zahl (≥ 100, ≤ 3000) | `1900` | winzige Leute |
+
+### `riesenkatze`
+
+Riesige graublaue Plüsch-Katze von vorn (Pfoten y 0, Ohren bis y 7.4, Kopfmitte y 4.4, breit 5.2 m, schaut zur Kamera +Z). oeffnen = Maul weit auf. miene neugierig\|froh\|fauchen. blick -1..1. klatscht = Vorderpfoten klatschen. karte = hält eine Eintrittskarte hoch. schwanz = trägt die Schwanz-Stadt im Maul. zurueck: nur Kopf mit kopf = true (Kopfmitte y 2.4, ohne Körper). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_cat`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `neugierig` \\| `froh` \\| `fauchen` | `neugierig` | Gesicht |
+| `blick` | Zahl (≥ -1, ≤ 1) | `0` | Augen links/rechts |
+| `tief` | Zahl (≥ -1, ≤ 1) | `0` | Augen runter/hoch |
+| `klatscht` | true/false | `false` | klatscht |
+| `karte` | true/false | `false` | Eintrittskarte |
+| `schwanz` | true/false | `false` | Schwanz im Maul |
+| `kopf` | true/false | `false` | nur Kopf |
 
 ### `riesenketchup`
 
@@ -7414,6 +7566,29 @@ Kleiner Schulstuhl (Sitzhöhe 0.36 m). · Größe ≈ 0.75 m · Halten: mit beid
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#e0703a` |  |
+
+### `schwanzkiste`
+
+Riesiger Pappkarton (6 m breit, 2.6 m hoch, Fuß y 0) mit Aufschrift, aus dem elf bunte Schwänze mit Häuschen ragen und winken. oeffnen = Klappen gehen auf und die Schwänze kommen hoch. tanz = sie tanzen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `box_of_tails`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `text` | Text | `MY TAILS` | Aufschrift |
+| `tanz` | Zahl (≥ 0, ≤ 1) | `0.2` | wie wild |
+
+### `schwanzstadt`
+
+Der abgeworfene Gecko-Schwanz als kleine Stadt (5.4 m lang quer in x, liegt auf y 0, Mitte x 0), am dicken Ende rechts ein Pflaster. tanz 0..1 = zappelt, hüpft und schlägt um sich. salto = dreht sich in der Luft. neu = rosa Gummischwanz mit Schwimmbad. haeuser aus = kahl. farbe für andere Schwänze. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `tail_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tanz` | Zahl (≥ 0, ≤ 1) | `0` | wie wild |
+| `salto` | true/false | `false` | Rolle in der Luft |
+| `neu` | true/false | `false` | neuer Schwanz |
+| `haeuser` | true/false | `true` | Häuschen |
+| `farbe` | Farbe |  | andere Hautfarbe |
 
 ### `schwimmbrille`
 
@@ -13042,6 +13217,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `froschrot` | Der Glasfrosch leuchtet rot wie eine Lampe. | – |
 | `frostnacht` | Die Nacht von Black Frost: schwarzblauer Himmel, kaltes Mondlicht, Gesichter gut lesbar. | – |
 | `gaehnnacht` | The Yawn ist da: violette Nacht, alles schläfrig und unheimlich, Gesichter gut lesbar. | – |
+| `geckonacht` | Wohnzimmer in der Nacht: blaues Mondlicht, warme Fensterchen. | – |
+| `geckotag` | Wohnzimmer am Tag: warme Sonne durchs große Fenster. | – |
 | `goldene_stunde` | Warmes, tiefes Sonnenlicht, lange weiche Schatten, cremiger Himmel (Standard-Look). | `golden_hour`, `golden` |
 | `goldene_stunde_hell` | Warmes Sonnenlicht wie „goldene_stunde“, aber ohne schwarze Schatten: Straße, Gesichter und alles unter einem Bus oder Baum bleibt hell – gut für das erste Bild. | `bright_golden_hour` |
 | `goldfriede` | Nach dem Kampf: warmer, goldener Morgen, der Himmel wird hell, sanftes Gegenlicht. | – |
@@ -13072,6 +13249,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `llanogrusel` | Wie llanonacht, aber fast schwarz: Mond im Rücken, nur kaltes Streiflicht auf der Gestalt. | – |
 | `llanonacht` | Vollmondnacht auf dem Land: schwarzblauer Himmel, kaltes Mondlicht, Gesichter lesbar, dunkler Dunst. | – |
 | `mantellicht` | Warmes Laternenlicht mitten in der Nacht: der Blick in den Mantel des Pfeifers (geborgen, golden), hinten violette Nacht. | – |
+| `maullicht` | Im Katzenmaul: rosa Dämmerlicht von vorn. | – |
 | `mitternachtszimmer` | Kinderzimmer um Mitternacht: kleine Lampe an, Fenster schwarzblau, Gesichter gut lesbar. | – |
 | `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
