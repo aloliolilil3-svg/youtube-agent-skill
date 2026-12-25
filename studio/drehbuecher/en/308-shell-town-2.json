@@ -1,0 +1,2492 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Shell Said OCCUPIED 🦀 Part 2",
+ "geschichte": "en/308-shell-town-2",
+ "zufall": 3082,
+ "figuren": {
+  "leo": {
+   "name": "Ruby",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "zoepfe",
+   "haarfarbe": "#d8602a",
+   "oberteil": "#2fb8c8",
+   "hose": "#ffffff",
+   "schuhe": "#ff5a4a",
+   "motiv": "sonne",
+   "motivfarbe": "#ffd24a",
+   "extras": [
+    "sommersprossen"
+   ]
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#8a4fd6",
+   "hose": "#4a2a7a",
+   "unterteil": "rock",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#ffd24a",
+   "schuhe": "#3a2a1a"
+  },
+  "bue": {
+   "name": "Mayor",
+   "haut": "mittel",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#2a1a12",
+   "oberteil": "#2a4a8a",
+   "hose": "#1a2048",
+   "aermel": "lang",
+   "extras": [
+    "hut",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#ffd24a",
+   "schuhe": "#1a1a24"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "leermuschel",
+     "pos": [
+      0.3,
+      0,
+      -1.4
+     ],
+     "offen": 1
+    },
+    {
+     "id": "kr",
+     "typ": "einsiedler",
+     "pos": [
+      -1.9,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "richtung": 25,
+     "groesse": 0.5,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO ARE YOU?!",
+     "von": 0.05,
+     "bis": 1.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       2.9,
+       12.4
+      ],
+      "blick": [
+       -0.2,
+       2.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nackt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "n0",
+     "typ": "einsiedler",
+     "pos": [
+      0.6,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "orange",
+     "groesse": 0.6,
+     "miene": "schock",
+     "geht": true,
+     "richtung": 20
+    },
+    {
+     "id": "n1",
+     "typ": "einsiedler",
+     "pos": [
+      -1.5,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "rot",
+     "groesse": 0.52,
+     "miene": "schock",
+     "geht": true,
+     "richtung": -20
+    },
+    {
+     "id": "n2",
+     "typ": "einsiedler",
+     "pos": [
+      -2.9,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "lila",
+     "groesse": 0.45,
+     "miene": "schock",
+     "geht": true,
+     "richtung": 20
+    },
+    {
+     "id": "n3",
+     "typ": "einsiedler",
+     "pos": [
+      -1.2,
+      0,
+      -1.6
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "blau",
+     "groesse": 0.38,
+     "miene": "schock",
+     "geht": true,
+     "richtung": -20
+    },
+    {
+     "id": "n4",
+     "typ": "einsiedler",
+     "pos": [
+      0.3,
+      0,
+      -2.6
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "orange",
+     "groesse": 0.32,
+     "miene": "schock",
+     "geht": true,
+     "richtung": 20
+    },
+    {
+     "id": "n5",
+     "typ": "einsiedler",
+     "pos": [
+      1.6,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "rot",
+     "groesse": 0.28,
+     "miene": "schock",
+     "geht": true,
+     "richtung": -20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "6 BUTTS OUTSIDE",
+     "von": "S02~no-0.2",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       13.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wach",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmoewe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": 14
+    }
+   ],
+   "aktionen": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mo",
+     "von": "S03~awake-0.25",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S03~awake-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S03~awake-0.2",
+     "bis": 5.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.8,
+       10.6
+      ],
+      "blick": [
+       0.1,
+       3.8,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "greift",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "muschelstrand",
+    "muell": true
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "n0",
+     "typ": "einsiedler",
+     "pos": [
+      0.6,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "orange",
+     "groesse": 0.6,
+     "miene": "schock",
+     "geht": true,
+     "richtung": 20
+    },
+    {
+     "id": "n1",
+     "typ": "einsiedler",
+     "pos": [
+      -1.5,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "rot",
+     "groesse": 0.52,
+     "miene": "schock",
+     "geht": true,
+     "richtung": -20
+    },
+    {
+     "id": "n2",
+     "typ": "einsiedler",
+     "pos": [
+      -2.9,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "lila",
+     "groesse": 0.45,
+     "miene": "schock",
+     "geht": true,
+     "richtung": 20
+    },
+    {
+     "id": "n3",
+     "typ": "einsiedler",
+     "pos": [
+      -1.2,
+      0,
+      -1.6
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "blau",
+     "groesse": 0.38,
+     "miene": "schock",
+     "geht": true,
+     "richtung": -20
+    },
+    {
+     "id": "n4",
+     "typ": "einsiedler",
+     "pos": [
+      0.3,
+      0,
+      -2.6
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "orange",
+     "groesse": 0.32,
+     "miene": "schock",
+     "geht": true,
+     "richtung": 20
+    },
+    {
+     "id": "n5",
+     "typ": "einsiedler",
+     "pos": [
+      1.6,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "rot",
+     "groesse": 0.28,
+     "miene": "schock",
+     "geht": true,
+     "richtung": -20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRAB ANYTHING!!!",
+     "von": "S04~anything-0.35",
+     "bis": 6.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dose",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "muschelstrand",
+    "muell": true
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "einsiedler",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "schale": "dose",
+     "richtung": -14
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOUP TOWN",
+     "von": "S05~soup-0.2",
+     "bis": 8.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.8,
+       10.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tasse",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "muschelstrand",
+    "muell": true
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "einsiedler",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "schale": "tasse",
+     "haut": "blau",
+     "richtung": -20,
+     "groesse": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VERY FANCY",
+     "von": "S06~teacup-0.2",
+     "bis": 10.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.8,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "latsche",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "muschelstrand",
+    "muell": true
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "einsiedler",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "schale": "latsche",
+     "haut": "lila",
+     "miene": "traurig",
+     "richtung": -14
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MAYOR: LEFT SHOE",
+     "von": "S07~flip-0.3",
+     "bis": 12.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.8,
+       10.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "landet",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "muschelstrand",
+    "muell": true
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmoewe",
+     "pos": [
+      0,
+      0,
+      -2.0
+     ],
+     "offen": 1
+    },
+    {
+     "id": "m1",
+     "typ": "einsiedler",
+     "pos": [
+      -1.7,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "schale": "dose",
+     "leer": true,
+     "groesse": 0.55,
+     "richtung": 65
+    },
+    {
+     "id": "m2",
+     "typ": "einsiedler",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "offen": 0,
+     "schale": "tasse",
+     "leer": true,
+     "groesse": 0.5
+    },
+    {
+     "id": "m3",
+     "typ": "einsiedler",
+     "pos": [
+      1.6,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "schale": "latsche",
+     "leer": true,
+     "groesse": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S08~landed-0.1",
+     "dauer": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       14.4
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "muschelstrand",
+    "muell": true
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmoewe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…",
+     "von": "S09~looked-0.1",
+     "bis": 14.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.8,
+       7.8
+      ],
+      "blick": [
+       0.05,
+       4.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muell",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "muschelstrand",
+    "muell": true
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "m1",
+     "typ": "einsiedler",
+     "pos": [
+      -1.7,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "schale": "dose",
+     "leer": true,
+     "groesse": 0.55,
+     "richtung": 65
+    },
+    {
+     "id": "m2",
+     "typ": "einsiedler",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "offen": 0,
+     "schale": "tasse",
+     "leer": true,
+     "groesse": 0.5
+    },
+    {
+     "id": "m3",
+     "typ": "einsiedler",
+     "pos": [
+      1.6,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "schale": "latsche",
+     "leer": true,
+     "groesse": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "100% TRASH",
+     "von": "S10~trash-0.25",
+     "bis": 16.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       9.4
+      ],
+      "blick": [
+       0,
+       0.9,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ekel",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "muschelstrand",
+    "muell": true
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmoewe",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "miene": "ekel",
+     "richtung": 20
+    },
+    {
+     "id": "m1",
+     "typ": "einsiedler",
+     "pos": [
+      -1.7,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "schale": "dose",
+     "leer": true,
+     "groesse": 0.55,
+     "richtung": 65
+    },
+    {
+     "id": "m2",
+     "typ": "einsiedler",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "offen": 0,
+     "schale": "tasse",
+     "leer": true,
+     "groesse": 0.5
+    },
+    {
+     "id": "m3",
+     "typ": "einsiedler",
+     "pos": [
+      1.6,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "schale": "latsche",
+     "leer": true,
+     "groesse": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EWWW",
+     "von": "S11~trash-0.2",
+     "bis": 17.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       12.8
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluestert",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muschelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "leermuschel",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0.3,
+     "glanz": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PSSST",
+     "von": "S12~whispered-0.2",
+     "bis": 19.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       3.0,
+       11.6
+      ],
+      "blick": [
+       -0.2,
+       2.4,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muschelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "leermuschel",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0.3,
+     "glanz": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "\"ARE THEY GONE?\"",
+     "von": "S13-0.03",
+     "bis": 20.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       2.4,
+       6.4
+      ],
+      "blick": [
+       -0.6,
+       2.1,
+       -0.6
+      ],
+      "fov": 44,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleinster",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "leermuschel",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "gast": true
+    }
+   ],
+   "aktionen": [
+    {
+     "typ": "oeffnen",
+     "requisit": "lm",
+     "von": "S14-0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S14~smallest",
+     "dauer": 0.8,
+     "pos": [
+      -0.6,
+      1.6,
+      0.6
+     ],
+     "farbe": "#ffd24a",
+     "anzahl": 26,
+     "radius": 1.2
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIZE: PEA",
+     "von": "S14~smallest-0.1",
+     "bis": 23.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       2.4,
+       10.4
+      ],
+      "blick": [
+       -0.3,
+       1.9,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baeder",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "badmuschel"
+   },
+   "licht": "muscheltag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.5,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 14
+    },
+    "oma": {
+     "pos": [
+      0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "umschauen",
+     "von": "S15~nine-0.2",
+     "dauer": 1.4,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 BATHROOMS",
+     "von": "S15~nine-0.1",
+     "bis": 24.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tragen",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "leermuschel",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 1,
+     "gast": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOVED: 0 cm",
+     "von": "S16~carry-0.3",
+     "bis": 26.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       1.9,
+       6.8
+      ],
+      "blick": [
+       -0.5,
+       1.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "starrt",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "leermuschel",
+     "pos": [
+      0.5,
+      0,
+      -2.4
+     ],
+     "offen": 0.3,
+     "glanz": false
+    },
+    {
+     "id": "kr",
+     "typ": "einsiedler",
+     "pos": [
+      -1.2,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "richtung": 165,
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 5: STILL THERE",
+     "von": "S17~somebody-0.1",
+     "bis": 29.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       13.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "essen",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "muschelstrasse",
+    "gepackt": true
+   },
+   "licht": "muscheltag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 10
+    },
+    "bue": {
+     "pos": [
+      0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "panikarme",
+     "von": "S18~eat-0.4",
+     "dauer": 1.3,
+     "ausdruck": "entsetzt"
+    },
+    {
+     "wer": "bue",
+     "was": "kopf_kratzen",
+     "von": "S18~wanted-0.2",
+     "dauer": 1.4,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT?! NO!",
+     "von": "S18~eat-0.2",
+     "bis": 31.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochmal",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lm",
+     "typ": "leermuschel",
+     "pos": [
+      3.0,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "groesse": 0.62
+    },
+    {
+     "id": "n0",
+     "typ": "einsiedler",
+     "pos": [
+      0.6,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "orange",
+     "groesse": 0.6,
+     "miene": "froh",
+     "geht": true,
+     "richtung": 30
+    },
+    {
+     "id": "n1",
+     "typ": "einsiedler",
+     "pos": [
+      -1.5,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "rot",
+     "groesse": 0.52,
+     "miene": "froh",
+     "geht": true,
+     "richtung": 30
+    },
+    {
+     "id": "n2",
+     "typ": "einsiedler",
+     "pos": [
+      -2.9,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "lila",
+     "groesse": 0.45,
+     "miene": "froh",
+     "geht": true,
+     "richtung": 30
+    },
+    {
+     "id": "n3",
+     "typ": "einsiedler",
+     "pos": [
+      -1.2,
+      0,
+      -1.6
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "blau",
+     "groesse": 0.38,
+     "miene": "froh",
+     "geht": true,
+     "richtung": 30
+    },
+    {
+     "id": "n4",
+     "typ": "einsiedler",
+     "pos": [
+      0.3,
+      0,
+      -2.6
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "orange",
+     "groesse": 0.32,
+     "miene": "froh",
+     "geht": true,
+     "richtung": 30
+    },
+    {
+     "id": "n5",
+     "typ": "einsiedler",
+     "pos": [
+      1.6,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "rot",
+     "groesse": 0.28,
+     "miene": "froh",
+     "geht": true,
+     "richtung": 30
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LINE #2",
+     "von": "S19~line-0.3",
+     "bis": 33.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       14.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "letzter",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "einsiedler",
+     "pos": [
+      -1.2,
+      0,
+      -0.8
+     ],
+     "offen": 0,
+     "schale": "ohne",
+     "haut": "rot",
+     "groesse": 0.8,
+     "richtung": 30,
+     "miene": "froh"
+    },
+    {
+     "id": "k2",
+     "typ": "einsiedler",
+     "pos": [
+      1.2,
+      0,
+      1.6
+     ],
+     "schale": "ohne",
+     "haut": "blau",
+     "groesse": 0.32,
+     "richtung": -20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAST = BEST",
+     "von": "S20~last-0.2",
+     "bis": 35.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.0,
+       8.8
+      ],
+      "blick": [
+       0.1,
+       1.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eins",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "muschelstrasse",
+    "gepackt": true
+   },
+   "licht": "muscheltag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "faust_heben",
+     "von": "S21-0.03",
+     "dauer": 0.5,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1",
+     "von": "S21-0.03",
+     "bis": 36.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "muschelstrasse",
+    "gepackt": true
+   },
+   "licht": "muscheltag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "he",
+     "typ": "umzugsherd",
+     "pos": [
+      0,
+      2.35,
+      3.0
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S22-0.03",
+     "dauer": 0.5,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2",
+     "von": "S22-0.03",
+     "bis": 36.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       9.0
+      ],
+      "blick": [
+       0,
+       2.1,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drei",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "k2",
+     "typ": "einsiedler",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "schale": "ohne",
+     "haut": "blau",
+     "groesse": 0.6,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3!!!",
+     "von": "S23-0.03",
+     "bis": 37.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.8,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vier",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "r0",
+     "typ": "einsiedler",
+     "pos": [
+      0.9,
+      0,
+      2.2
+     ],
+     "offen": 1,
+     "farbe": "rosa",
+     "haut": "orange",
+     "groesse": 0.62,
+     "haeuser": true
+    },
+    {
+     "id": "r1",
+     "typ": "einsiedler",
+     "pos": [
+      -1.35,
+      0,
+      1.0
+     ],
+     "offen": 1,
+     "farbe": "blau",
+     "haut": "rot",
+     "groesse": 0.52,
+     "haeuser": false
+    },
+    {
+     "id": "r2",
+     "typ": "einsiedler",
+     "pos": [
+      -3.0,
+      0,
+      -0.6
+     ],
+     "offen": 1,
+     "farbe": "gelb",
+     "haut": "lila",
+     "groesse": 0.43,
+     "haeuser": false
+    },
+    {
+     "id": "r3",
+     "typ": "einsiedler",
+     "pos": [
+      -1.2,
+      0,
+      -2.0
+     ],
+     "offen": 1,
+     "farbe": "lila",
+     "haut": "blau",
+     "groesse": 0.36,
+     "haeuser": false
+    },
+    {
+     "id": "r4",
+     "typ": "einsiedler",
+     "pos": [
+      0.5,
+      0,
+      -2.9
+     ],
+     "offen": 1,
+     "farbe": "gruen",
+     "haut": "orange",
+     "groesse": 0.3,
+     "haeuser": false
+    },
+    {
+     "id": "r5",
+     "typ": "einsiedler",
+     "pos": [
+      1.9,
+      0,
+      -3.6
+     ],
+     "offen": 1,
+     "farbe": "rosa",
+     "haut": "rot",
+     "groesse": 0.25,
+     "haeuser": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S24-0.03",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SWAP!!!",
+     "von": "S24-0.03",
+     "bis": 38.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       5.4,
+       13.0
+      ],
+      "blick": [
+       0.3,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "passt",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "r0",
+     "typ": "einsiedler",
+     "pos": [
+      0.9,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "farbe": "rosa",
+     "haut": "orange",
+     "groesse": 0.62,
+     "haeuser": true
+    },
+    {
+     "id": "r1",
+     "typ": "einsiedler",
+     "pos": [
+      -1.35,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "farbe": "blau",
+     "haut": "rot",
+     "groesse": 0.52,
+     "haeuser": false
+    },
+    {
+     "id": "r2",
+     "typ": "einsiedler",
+     "pos": [
+      -3.0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "farbe": "gelb",
+     "haut": "lila",
+     "groesse": 0.43,
+     "haeuser": false
+    },
+    {
+     "id": "r3",
+     "typ": "einsiedler",
+     "pos": [
+      -1.2,
+      0,
+      -2.0
+     ],
+     "offen": 0,
+     "farbe": "lila",
+     "haut": "blau",
+     "groesse": 0.36,
+     "haeuser": false
+    },
+    {
+     "id": "r4",
+     "typ": "einsiedler",
+     "pos": [
+      0.5,
+      0,
+      -2.9
+     ],
+     "offen": 0,
+     "farbe": "gruen",
+     "haut": "orange",
+     "groesse": 0.3,
+     "haeuser": false
+    },
+    {
+     "id": "r5",
+     "typ": "einsiedler",
+     "pos": [
+      1.9,
+      0,
+      -3.6
+     ],
+     "offen": 0,
+     "farbe": "rosa",
+     "haut": "rot",
+     "groesse": 0.25,
+     "haeuser": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PERFECT",
+     "von": "S25~fits-0.3",
+     "bis": 38.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       5.0,
+       12.2
+      ],
+      "blick": [
+       -0.3,
+       1.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "balkon",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "muschelstrasse",
+    "art": "gold"
+   },
+   "licht": "muscheltag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 8
+    },
+    "oma": {
+     "pos": [
+      0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "jubeln",
+     "von": "S26~balcony-0.4",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S26~balcony-0.3",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S26~balcony",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      2.8,
+      3
+     ],
+     "farbe": "#ffd24a",
+     "anzahl": 34,
+     "radius": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A BALCONY!!!",
+     "von": "S26~balcony-0.25",
+     "bis": 40.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "komisch",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "muschelstrasse",
+    "art": "gold"
+   },
+   "licht": "muschelabend",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "kopf_kratzen",
+     "von": "S27~thing-0.2",
+     "dauer": 1.5,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMMM",
+     "von": "S27~strange-0.25",
+     "bis": 42.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlange",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muschelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "r1",
+     "typ": "einsiedler",
+     "pos": [
+      -1.35,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "farbe": "blau",
+     "haut": "rot",
+     "groesse": 0.52,
+     "haeuser": false
+    },
+    {
+     "id": "r2",
+     "typ": "einsiedler",
+     "pos": [
+      -3.0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "farbe": "gelb",
+     "haut": "lila",
+     "groesse": 0.43,
+     "haeuser": false
+    },
+    {
+     "id": "r3",
+     "typ": "einsiedler",
+     "pos": [
+      -1.2,
+      0,
+      -2.0
+     ],
+     "offen": 0,
+     "farbe": "lila",
+     "haut": "blau",
+     "groesse": 0.36,
+     "haeuser": false
+    },
+    {
+     "id": "mo",
+     "typ": "riesenmoewe",
+     "pos": [
+      1.9,
+      0,
+      -1.6
+     ],
+     "offen": 0,
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL A LINE?",
+     "von": "S28~line-0.2",
+     "bis": 44.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.3,
+       9.0
+      ],
+      "blick": [
+       -0.3,
+       0.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jemand",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muschelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmoewe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FEET?",
+     "von": "S29~waiting-0.3",
+     "bis": 45.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       0.9,
+       6.4
+      ],
+      "blick": [
+       0.1,
+       0.6,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gross",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muschelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmoewe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": 14
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH.",
+     "von": "S30~big-0.2",
+     "bis": 47.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       8.6
+      ],
+      "blick": [
+       0.1,
+       1.6,
+       0
+      ],
+      "pos_ende": [
+       0.2,
+       3.6,
+       8.6
+      ],
+      "blick_ende": [
+       0.1,
+       4.3,
+       0
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "moewe",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "muschelstrand"
+   },
+   "licht": "muschelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mo",
+     "typ": "riesenmoewe",
+     "pos": [
+      0.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "koffer": true
+    },
+    {
+     "id": "k2",
+     "typ": "einsiedler",
+     "pos": [
+      2.5,
+      0,
+      2.6
+     ],
+     "farbe": "gruen",
+     "haut": "rot",
+     "groesse": 0.42,
+     "haeuser": false,
+     "miene": "schock",
+     "richtung": -30
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "\"IS THIS THE LINE?\"",
+     "von": "S31~house-0.3",
+     "bis": "S31.ende+1.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BE NICE. SHE BITES.",
+     "von": "S31.ende+1.6",
+     "bis": "S31.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S31.ende+1.3",
+     "kamera": {
+      "pos": [
+       0.4,
+       4.2,
+       8.2
+      ],
+      "blick": [
+       0.35,
+       4.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

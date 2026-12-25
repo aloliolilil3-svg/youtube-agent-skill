@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 25.12., 19:00 UTC:** geschickt und im Ordner: 294, 296, 297, 298, 299, 300, 301, 302 (je 2 Teile). In der Rechen-Schlange: 303 Raupe 1 + 2, 305 Gecko 1. 306 Pfau: Bausteine und Szenen fertig, Stimmen folgen. Danach: wandelndes Blatt, Schnecken-Stadt.
+**Stand 25.12., 19:20 UTC:** geschickt und im Ordner: 294, 296, 297, 298, 299, 300, 301, 302, 303 (je 2 Teile). In der Rechen-Schlange: 305 Gecko 1 + 2. 306 Pfau: Szenen fertig, Stimmen laufen. 307 Wandelndes Blatt: Bausteine und Szenen fertig, Stimmen folgen. Danach: Schnecken-Stadt.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -29,6 +29,7 @@
 - **303 Raupe als falsche Schlange:** Kommt der Vogel, rennt die ganze Stadt nach vorn, vorn wird es dick, zwei große Augen gehen auf: Schlange! Danach die Puppe: alles wird Suppe (nicht alles: Omas Klavier bleibt), die Bauanleitung für Flügel lag seit dem Ei bereit. Schluss: Auch der Vogel ist verkleidet, drin steckt eine zweite Raupe, die Angst vor der Schlange hatte.
 - **305 Gecko wirft den Schwanz ab:** Wir wohnen auf dem billigen Schwanz. Kommt die Katze, wirft er ihn ab, und der Schwanz muss 30 Minuten tanzen (Oma springt, der Bäcker macht Saltos). Teil 2: Kiste mit elf Schwänzen, Opa war „nur Milch holen“. Der Gecko kommt zurück, aber um den Schwanz zu FRESSEN; die Katze faucht ihn weg, sie wollte uns nie essen: Sie hat eine Eintrittskarte für die Show.
 - **306 Pfau, Stadt auf dem Schwanz:** Jedes Auge ist ein Haus. Ist er verliebt, steht die ganze Stadt senkrecht (Bett an der Wand, Suppe als Hut) und wird 25-mal pro Sekunde geschüttelt. Im August fällt alles ab, genau dann dreht sie den Kopf. Teil 2: Schwanz mit Klebeband, Lichter schreiben HELP statt HELLO; sie ist eine Gartenfigur für 19 Dollar, der Wind hat ihren Kopf gedreht. Er wusste es: „But she never walks away.“ Die echte Henne kam jeden Abend, aber nur wegen der Suppe.
+- **307 Wandelndes Blatt:** Die ganze Stadt muss „Blatt“ spielen und schaukeln wie im Wind. Ein anderes wandelndes Blatt beißt ab, weil es uns für echt hält (der Bürgermeister weint vor Glück). Der Vogel kommt, der Wind hört auf, wir schaukeln weiter. Teil 2: Der ganze Baum tanzt, alles wandelnde Blätter. Aber wovon leben alle? Nur Dave, der stille Bürgermeister, ist ein echtes Blatt. Keiner isst Dave. Im Frühling bekommt er 9.000 Kinder: „We did not give them names.“ (Dass sie sich gegenseitig anbeißen, ist nur ein Witz, keine belegte Tatsache.)
 - Danach: Pfau, Wandelndes Blatt, Schnecken-Stadt.
 
 ## Quellen Oktopus (294)
@@ -67,3 +68,7 @@ Schlangen-Trick (vordere Glieder aufblähen, Augenflecken): [National Geographic
 - Etwa 165 bis 170 Augen im Rad: [Studie](https://agris.fao.org/search/en/records/65dfb3f70f3e94b9e5db8119)
 - Hennen schauen selten hin, und wenn, dann vor allem auf den unteren Teil: [NBC News](https://www.nbcnews.com/id/wbna52569657), [Science News](https://sciencenews.org/?p=7392)
 - Der Schwanz fällt jedes Jahr ab und wächst über Monate nach: [San Diego Zoo](https://animals.sandiegozoo.org/node/197), [HowStuffWorks](https://animals.howstuffworks.com/birds/peacock-feathers.htm)
+
+## Quellen Wandelndes Blatt (307)
+- Schaukelt beim Laufen wie ein Blatt im Wind, Ränder sehen angebissen aus: [Wikipedia](https://en.wikipedia.org/wiki/Phylliidae), [PBS](https://www.pbs.org/video/these-giant-leaf-insects-will-sway-your-heart-174kgv)
+- Eier sehen aus wie Samen: [National Geographic](https://www.nationalgeographic.com/animals/article/phasmids-stick-leaf-insects-eggs-camouflouge)
