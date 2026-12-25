@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 125 · Requisit: 492 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 132 · Übergang: 5
+Stand: Ort: 127 · Requisit: 495 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 134 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2719,6 +2719,64 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `grandpa_bedroom`
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Bett von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `opossumstrasse`
+
+Straße auf dem Rücken (Boden y 0, Mitte frei): Fell-Hügel mit bunten Häusern, dahinter Baumkronen. fell opossum (grau)\|hund (weiß-braun zottelig, gelbe Dächer). gekippt = alle Häuser liegen auf der Seite. leer = ohne Häuser.
+
+Art: **außen** · Standardlicht: `possumtag` · Aliase: `possum_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fell` | `opossum` \\| `hund` | `opossum` | wessen Rücken |
+| `gekippt` | true/false | `false` | Häuser umgefallen |
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `opossumwald`
+
+Waldlichtung (Boden y 0, Mitte frei ±8 m): hellgrünes Gras, Blümchen, Pilze, runde Bäume im Halbkreis hinten.
+
+Art: **außen** · Standardlicht: `possumtag` · Aliase: `possum_forest` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `herbst` | true/false | `false` | rote Blätter auf dem Boden |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Lichtung von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -7301,6 +7359,16 @@ Dicke Ringelsocke von Oma (0.9 m hoch, Mitte y 0) mit Loch, aus dem man hindurch
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `dreht` | true/false | `false` | wirbelt durch die Luft |
 
+### `opossumkram`
+
+Kleinkram für die Opossum-Stadt (Ursprung unten): blatt (rotes Herbstblatt 0.9 m schaukelt von y 3.4 zu Boden, oeffnen = fällt), nase (riesige schwarze Hundenase 2.4 m breit mit Zottelfell, kommt bei oeffnen von hinten oben herunter und schnüffelt, Mitte y 2.2), erde (Erdklumpen regnen auf 4 m Breite, Haufen wächst mit oeffnen), strauss (Riesenstrauß 2.6 m), stink (grüne Stinkwolken, 3 m breit), tafel (Holzschild mit Blümchen, 2.2 m, schrift mit \| = neue Zeile), loch (frisch gegrabenes Loch 5 m breit mit Erdhügel dahinter, Schaufelspuren), traene (blaue Riesenträne 1.2 m, fällt bei oeffnen von y 5 und platscht), glocke (goldene Dorfglocke im Holzgestell 2.8 m, läutet immer). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `possum_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `blatt` \\| `nase` \\| `erde` \\| `strauss` \\| `stink` \\| `tafel` \\| `loch` \\| `traene` \\| `glocke` | `blatt` | was |
+| `schrift` | Text | `BYE BYE` | Aufschrift |
+
 ### `palmhimmel`
 
 Der ganze Himmel – Platz, Palast, Wölkchen, Fähnchen – winzig klein auf einer riesigen, golden leuchtenden offenen Hand (20 m breit, Finger ragen hinten wie fünf Säulen hoch). Ursprung = Mitte der Handfläche. · Größe ≈ 20 m · Halten: mit einer Hand · Aliase: `heaven_in_palm`
@@ -8807,6 +8875,21 @@ Faultier mit bemoostem Fell und bunter Stadt auf dem Rücken, Gesicht immer zur 
 | `stadt` | true/false | `true` | Häuser |
 | `armvoll` | true/false | `false` | Leute und Häuser auf der Hand |
 
+### `stadthund`
+
+Riesiger Zottelhund von der Seite (Füße y 0, Rücken y 5, Kopf links bei x -2.9 y 4.4, Haare über den Augen, blaues Halsband mit Knochen). spiegel = Kopf rechts. lage/nach (oeffnen): steht\|graebt (Kopf unten, Erde fliegt)\|tot (auf der Seite, Beine steif zur Kamera, Zunge raus). miene froh\|traurig (Tränenströme)\|schock (Haare fliegen hoch, große Augen)\|tot. blumen = Strauß im Maul, redet = Maul geht auf und zu, stadt = kleine Häuser mit gelben Dächern im Fell (erst im Liegen gut sichtbar). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shaggy_dog_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `froh` \\| `traurig` \\| `schock` \\| `tot` | `froh` | Gesicht |
+| `lage` | `steht` \\| `graebt` \\| `tot` | `steht` | Haltung am Anfang |
+| `nach` | `steht` \\| `graebt` \\| `tot` | `steht` | Haltung bei oeffnen 1 |
+| `spiegel` | true/false | `false` | Kopf rechts |
+| `blumen` | true/false | `false` | Strauß |
+| `redet` | true/false | `false` | bellt |
+| `stadt` | true/false | `false` | Häuser im Fell |
+
 ### `stadtkaenguru`
 
 Riesenkänguru von vorn (Füße y 0, 6.6 m hoch mit Ohren, Kopf y 5.0, Beutel y 1.9 z 1.2, Schwanz geht rechts nach hinten bis x 3.4), Blick +Z. Kind-Look mit rosa Schleife; mama = dunkler, Lockenwickler. stadt = Häuser auf Kopf, Schultern und Schwanz. springt = hüpft einmal pro Sekunde (hoehe m), die Häuser heben ab. beutel leer\|pfote (oeffnen: Pfote mit Pizza kommt heraus)\|mama (oeffnen: Mama-Kopf mit Lockenwicklern und Füße kommen heraus, Beutel riesig)\|kind (oeffnen: Kind mit Schleife und Häusern schaut heraus)\|beides (das Kind schaut heraus, oeffnen: daneben kommt noch eine Pfote mit Pizza). blick_runter = Kopf geneigt. neigt kippt zur Seite. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `kangaroo_town`
@@ -8845,6 +8928,20 @@ Große Faltkarte (0.95 × 0.7 m, Bild nach +Z, Ursprung Mitte) von Pip, dem veri
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `verkehrt` | true/false | `true` | steht auf dem Kopf |
+
+### `stadtopossum`
+
+Riesenopossum von der Seite (Füße y 0, Kopf links bei x -2.6 schaut in die Kamera, rosa Ringelschwanz rechts bis x 3.8, Rücken mit Häusern y 4.2), blau-weißer Ringelschal. lage = Haltung am Anfang, nach = Haltung bei oeffnen 1: steht\|tot (liegt auf der Seite, Beine steif zur Kamera, Zunge raus)\|sitzt (aufgerichtet, Kopf bei x -1.6 y 5.2)\|graebt. miene froh\|schock\|wach\|traurig\|tot. stinkt = grüne Wolken. blumen = Strauß im Maul. stadt = Häuser. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `possum_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `froh` \\| `schock` \\| `wach` \\| `traurig` \\| `tot` | `froh` | Gesicht |
+| `lage` | `steht` \\| `tot` \\| `sitzt` \\| `graebt` | `steht` | Haltung am Anfang |
+| `nach` | `steht` \\| `tot` \\| `sitzt` \\| `graebt` | `steht` | Haltung bei oeffnen 1 |
+| `stinkt` | true/false | `false` | grüne Wolken |
+| `blumen` | true/false | `false` | Strauß im Maul |
+| `stadt` | true/false | `true` | Häuser |
 
 ### `stadtschild_100`
 
@@ -14208,6 +14305,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `ofenglut` | Feuerschein: glühend rot-oranger Raum, warmes Licht von vorn (Götter-Ofen). | – |
 | `pfauabend` | Garten am Abend: rosa-violetter Himmel, warme Fensterlichter. | – |
 | `pfautag` | Garten am Sommertag: blauer Himmel, warme Sonne. | – |
+| `possumabend` | Waldlichtung im Abendlicht: rosa-violetter Himmel, goldene Sonne, gut lesbar. | – |
+| `possumtag` | Waldlichtung am Tag: hellblauer Himmel, warme Sonne, sattes Grün. | – |
 | `puppenlicht` | In der Puppe: honiggoldenes Licht durch die grüne Wand. | – |
 | `raupenabend` | Abend im Blütenbaum: Violett und Orange. | – |
 | `raupentag` | Frühlingstag: klares Hellblau, warme Sonne, rosa Blüten. | – |
