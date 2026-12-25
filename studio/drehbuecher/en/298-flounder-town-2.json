@@ -1,0 +1,2924 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Sand Is Knocking Back 🐟 Part 2",
+ "geschichte": "en/298-flounder-town-2",
+ "zufall": 2982,
+ "figuren": {
+  "nilo": {
+   "name": "Nilo",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#b8402a",
+   "oberteil": "#2f7fe0",
+   "motiv": "blitz",
+   "motivfarbe": "gelb",
+   "hose": "#3a3f55",
+   "schuhe": "#ffffff"
+  },
+  "zoe": {
+   "name": "Zoe",
+   "alter": "kind",
+   "haut": "#d9a071",
+   "haare": "dutt",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#ff4fa0",
+   "motiv": "stern",
+   "motivfarbe": "gelb",
+   "hose": "#7a3fd0",
+   "schuhe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.2,
+      0.0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 5
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "wu",
+     "typ": "wurm_steve",
+     "pos": [
+      0.75,
+      0,
+      2.7
+     ],
+     "offen": 0,
+     "miene": "angst"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "springen",
+     "von": 0.02,
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.1,
+      3.5
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 110,
+     "radius": 1.6
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.1,
+      3.5
+     ],
+     "radius": 3,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~sand",
+     "dauer": 0.33,
+     "pos": [
+      0,
+      0.1,
+      3.5
+     ],
+     "radius": 3,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S01~sand",
+     "dauer": 0.33,
+     "pos": [
+      0,
+      0.1,
+      3.5
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 90,
+     "radius": 1.6
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.04,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK!",
+     "von": 0.05,
+     "bis": 1.15,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.6,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.15,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoert",
+   "von": "S01~is-0.02",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS KNOCKING",
+     "von": "S01~is",
+     "bis": 2.29,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       7.3
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich1",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.35,
+      0,
+      3.4
+     ],
+     "ausdruck": "schuechtern",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "wu",
+     "typ": "wurm_steve",
+     "pos": [
+      0.75,
+      0,
+      2.7
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "anime_stampfen",
+     "von": "S02-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schuechtern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S02~knocked",
+     "dauer": 0.8,
+     "pos": [
+      -0.3,
+      0.1,
+      3.6
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 40,
+     "radius": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ME: 1",
+     "von": "S02~once-0.1",
+     "bis": 3.74,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7cc0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.05,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es2",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.35,
+      0,
+      3.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "wu",
+     "typ": "wurm_steve",
+     "pos": [
+      0.75,
+      0,
+      2.7
+     ],
+     "offen": 0,
+     "miene": "angst"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "springen",
+     "von": "S03~twice-0.1",
+     "dauer": 0.6,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S03~knocked",
+     "dauer": 0.8,
+     "pos": [
+      0.1,
+      0.1,
+      3.8
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 60,
+     "radius": 0.9
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S03~twice",
+     "dauer": 0.8,
+     "pos": [
+      0.1,
+      0.1,
+      3.8
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 60,
+     "radius": 0.9
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S03~twice",
+     "dauer": 0.96,
+     "pos": [
+      0.1,
+      0.1,
+      3.8
+     ],
+     "radius": 2.4,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT: 2",
+     "von": "S03~twice-0.1",
+     "bis": 5.24,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.4,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.05,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zoe",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      1.05,
+      3.4,
+      0.55
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "strassenkante",
+     "pos": [
+      0,
+      3.4,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "zappeln",
+     "von": "S04-0.05",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZOE!!!",
+     "von": "S04~zoe-0.15",
+     "bis": 6.65,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       3.4,
+       7.0
+      ],
+      "blick": [
+       0.9,
+       3.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beschaeftigt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#d86a9a"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "muster": "natur",
+     "nach": "punkte",
+     "welle": "mitte",
+     "gesicht": "ernst"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "winken",
+     "von": "S05~busy-0.4",
+     "dauer": 1.2,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bm",
+     "von": "S05~upstairs",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BUSY",
+     "von": "S05~busy-0.15",
+     "bis": 8.61,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sand",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "offen": 0,
+     "treibt": "farbe",
+     "lage": "liegt",
+     "muster": "natur",
+     "nach": "sand",
+     "auge": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fu",
+     "von": "S06~two-0.1",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2 SECONDS: SAND",
+     "von": "S06~two-0.15",
+     "bis": 10.93,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#e2cc92"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       6.4,
+       9.0
+      ],
+      "blick": [
+       0,
+       0.8,
+       0.3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schach",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "koralle"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "offen": 0,
+     "treibt": "farbe",
+     "lage": "liegt",
+     "muster": "sand",
+     "nach": "schach",
+     "miene": "froh",
+     "auge": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fu",
+     "von": "S07~eight",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "8: A CHESSBOARD",
+     "von": "S07~eight-0.1",
+     "bis": 13.05,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       6.4,
+       9.0
+      ],
+      "blick": [
+       0,
+       0.8,
+       0.3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#d86a9a"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "muster": "schach",
+     "gesicht": "schreck"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "umschauen",
+     "von": "S08-0.05",
+     "dauer": 1.4,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO TURNED IT OFF?",
+     "von": "S08~light-0.1",
+     "bis": 14.7,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7cc0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.8,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rochen",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ro",
+     "typ": "riesenrochen",
+     "pos": [
+      0,
+      4.6,
+      -1.5
+     ],
+     "offen": 0
+    },
+    {
+     "id": "f2",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      0.7,
+      2.2
+     ],
+     "lage": "liegt",
+     "auge": 1,
+     "muster": "schach",
+     "groesse": 0.6,
+     "miene": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ro",
+     "von": "S09-0.05",
+     "dauer": 1.18,
+     "nach": [
+      0,
+      4.3,
+      0.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A STINGRAY",
+     "von": "S09~stingray-0.1",
+     "bis": 15.94,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       12.5
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hunger",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ro",
+     "typ": "riesenrochen",
+     "pos": [
+      0,
+      3.6,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ro",
+     "von": "S10~hungry-0.3",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S10~hungry",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUNGRY",
+     "von": "S10~hungry-0.1",
+     "bis": 17.46,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       10.8
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle_sand",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "muster": "schach",
+     "nach": "sand",
+     "welle": "vorn",
+     "gesicht": "schreck"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bm",
+     "von": "S11~played-0.3",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BE SAND!",
+     "von": "S11~sand-0.35",
+     "bis": 19.05,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#e2cc92"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "anime_augen_zu",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "muster": "sand",
+     "gesicht": "ernst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO NOT MOVE",
+     "von": "S12-0.03",
+     "bis": 20.16,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       7.8
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "atmet",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.35,
+      0,
+      3.4
+     ],
+     "ausdruck": "pusten",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "wu",
+     "typ": "wurm_steve",
+     "pos": [
+      0.75,
+      0,
+      2.7
+     ],
+     "offen": 0,
+     "miene": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO NOT BREATHE",
+     "von": "S13-0.03",
+     "bis": 21.43,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.45,
+       7.6
+      ],
+      "blick": [
+       0.05,
+       1.05,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niest",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.6,
+      0,
+      1.0
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "wu",
+     "typ": "wurm_steve",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "offen": 0,
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "wu",
+     "von": "S14~steve-0.2",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOO!!!",
+     "von": "S14~sneezed-0.05",
+     "bis": 23.09,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.15,
+       6.6
+      ],
+      "blick": [
+       0,
+       0.95,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ro",
+     "typ": "riesenrochen",
+     "pos": [
+      0,
+      4.4,
+      -6
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ro",
+     "von": "S15-0.05",
+     "dauer": 1.3,
+     "nach": [
+      0,
+      3.9,
+      1.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE HEARD THAT",
+     "von": "S15~came-0.1",
+     "bis": 24.53,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       12
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einzige",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.35,
+      0,
+      3.4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "wu",
+     "typ": "wurm_steve",
+     "pos": [
+      0.75,
+      0,
+      2.7
+     ],
+     "offen": 0,
+     "miene": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "faust_heben",
+     "von": "S16~thing-0.2",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAN B",
+     "von": "S16~only-0.1",
+     "bis": 26.63,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       7.8
+      ],
+      "blick": [
+       0.05,
+       1.05,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "graben",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "ss",
+     "typ": "sandstrahl",
+     "pos": [
+      0,
+      -0.1,
+      3.9
+     ],
+     "offen": 1,
+     "hoehe": 0.4,
+     "haufen": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "zappeln",
+     "von": "S17-0.05",
+     "dauer": 1.5,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S17~dug-0.2",
+     "dauer": 1.37,
+     "pos": [
+      0,
+      0.6,
+      3.8
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 160,
+     "radius": 1.6
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S17~down",
+     "dauer": 0.88,
+     "pos": [
+      0,
+      0.6,
+      3.8
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 120,
+     "radius": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DIG!",
+     "von": "S17~dug-0.1",
+     "bis": 28.09,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.6,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.05,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.72,
+      0.32,
+      2.3
+     ],
+     "ausdruck": "schock",
+     "richtung": 50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "angstsprung",
+     "von": "S18~eyes-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fb",
+     "von": "S18~opened-0.1",
+     "dauer": 0.35,
+     "weit": 0.15,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S18~opened",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TWO EYES",
+     "von": "S18~two-0.1",
+     "bis": 30.58,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.4,
+       8.0
+      ],
+      "blick": [
+       0,
+       0.6,
+       1.2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtsand",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0.32,
+      3.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT SAND",
+     "von": "S19~not-0.1",
+     "bis": 31.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#e2cc92"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.7,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "andere",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.0,
+      0
+     ],
+     "offen": 0,
+     "muster": "sand",
+     "miene": "angst",
+     "lage": "liegt",
+     "richtung": 0,
+     "auge": 1
+    },
+    {
+     "id": "f2",
+     "typ": "riesenflunder",
+     "pos": [
+      0.2,
+      3.1,
+      -0.4
+     ],
+     "lage": "liegt",
+     "auge": 1,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "f2",
+     "von": "S20~another-0.2",
+     "dauer": 0.9,
+     "nach": [
+      0.2,
+      4.3,
+      -0.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANOTHER FLOUNDER",
+     "von": "S20~another-0.15",
+     "bis": 33.5,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       6.6,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auchsie",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      -1.6,
+      2.8,
+      0
+     ],
+     "offen": 0,
+     "muster": "sand",
+     "miene": "angst",
+     "auge": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI. ALSO HIDING.",
+     "von": "S21~hiding-0.25",
+     "bis": 34.88,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#e2cc92"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.1,
+       6.2
+      ],
+      "blick": [
+       0.1,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unterihr",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "turm",
+     "hoch": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fb",
+     "von": "S22~who-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AND UNDER HER?",
+     "von": "S22~under-0.15",
+     "bis": 36.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.9,
+       6.6
+      ],
+      "blick": [
+       0,
+       0.9,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "noch1",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "turm",
+     "hoch": 6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fb",
+     "von": "S23-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANOTHER ONE",
+     "von": "S23-0.1",
+     "bis": 37.66,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.0,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "noch2",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "turm",
+     "hoch": 16
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fb",
+     "von": "S24-0.05",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AND ANOTHER ONE",
+     "von": "S24~another-0.1",
+     "bis": 39.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       5.4,
+       18
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vierhundert",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "turm",
+     "hoch": 44
+    },
+    {
+     "id": "t2",
+     "typ": "flunderboden",
+     "pos": [
+      -6.5,
+      0,
+      -6
+     ],
+     "art": "turm",
+     "hoch": 34,
+     "offen": 1
+    },
+    {
+     "id": "t3",
+     "typ": "flunderboden",
+     "pos": [
+      6.5,
+      0,
+      -8
+     ],
+     "art": "turm",
+     "hoch": 38,
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "400 FLOUNDERS",
+     "von": "S25-0.1",
+     "bis": 42.33,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2,
+       13
+      ],
+      "blick": [
+       0,
+       4,
+       0
+      ],
+      "pos_ende": [
+       0.5,
+       17,
+       40
+      ],
+      "blick_ende": [
+       0,
+       13.5,
+       0
+      ],
+      "fov": 54
+     }
+    }
+   ]
+  },
+  {
+   "id": "spielensand",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL. PLAYING. SAND.",
+     "von": "S26-0.03",
+     "bis": 43.73,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#e2cc92"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       11.4
+      ],
+      "blick": [
+       0,
+       0.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ro",
+     "typ": "riesenrochen",
+     "pos": [
+      0,
+      5.0,
+      -2.2
+     ],
+     "offen": 0
+    },
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ro",
+     "von": "S27-0.05",
+     "dauer": 1.5,
+     "nach": [
+      0,
+      4.0,
+      -1.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMM…",
+     "von": "S27~floor-0.2",
+     "bis": 45.59,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       13
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schautzurueck",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fb",
+     "von": "S28~looked-0.25",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S28~looked",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO.",
+     "von": "S28~looked-0.05",
+     "bis": 47.41,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       12
+      ],
+      "blick": [
+       0,
+       0.2,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wueste",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ro",
+     "typ": "riesenrochen",
+     "pos": [
+      0,
+      4.0,
+      0
+     ],
+     "offen": 0,
+     "miene": "angst"
+    },
+    {
+     "id": "sc",
+     "typ": "schild",
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "text": "DESERT 900 km",
+     "breite": 2.0,
+     "hoehe": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ro",
+     "von": "S29~moved-0.2",
+     "dauer": 1.4,
+     "nach": [
+      2.5,
+      6.0,
+      -16
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE BYE",
+     "von": "S29~moved-0.05",
+     "bis": 49.11,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gewonnen",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 8
+    },
+    "zoe": {
+     "pos": [
+      0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": -8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "gesicht": "gemischt"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "jubeln",
+     "von": "S30-0.05",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "zoe",
+     "was": "jubeln",
+     "von": "S30-0.05",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S30~won-0.1",
+     "dauer": 0.92,
+     "pos": [
+      0,
+      5,
+      1
+     ],
+     "anzahl": 80
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE WON",
+     "von": "S30~won-0.15",
+     "bis": 50.16,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.35,
+      0,
+      3.4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "wu",
+     "typ": "wurm_steve",
+     "pos": [
+      0.75,
+      0,
+      2.7
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE QUESTION",
+     "von": "S31~one-0.1",
+     "bis": 51.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.45,
+       7.4
+      ],
+      "blick": [
+       0.05,
+       1.05,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wosand",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0.32,
+      2.4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHERE IS THE SAND?",
+     "von": "S32~where-0.1",
+     "bis": 54.64,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#e2cc92"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.25,
+       2.4
+      ],
+      "pos_ende": [
+       0.05,
+       6.8,
+       14
+      ],
+      "blick_ende": [
+       0,
+       0.3,
+       0
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S33-0.05",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0.32,
+      2.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "angstsprung",
+     "von": "S33~knock",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S33~knock",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.5,
+      2.8
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 90,
+     "radius": 1.4
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S33~knock",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.35,
+      2.6
+     ],
+     "radius": 4,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S33~knock+0.45",
+     "dauer": 0.93,
+     "pos": [
+      0,
+      0.35,
+      2.6
+     ],
+     "radius": 4,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S33-0.03",
+     "bis": 56.09,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riesig",
+   "von": "S33.ende+0.6",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      1.75,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      -3.4,
+      0.9,
+      -1.0
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "muster": "sand",
+     "treibt": "augen_auf",
+     "auge": 1,
+     "groesse": 3.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "zappeln",
+     "von": "S33.ende+1.0",
+     "dauer": 2.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fu",
+     "von": "S33.ende+0.9",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S33.ende+0.95",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S33.ende+1.3",
+     "bis": "S33.ende+3.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       3.0,
+       8.0,
+       16
+      ],
+      "blick": [
+       2.4,
+       1.6,
+       0
+      ],
+      "pos_ende": [
+       3.0,
+       10.5,
+       19
+      ],
+      "blick_ende": [
+       2.0,
+       1.2,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

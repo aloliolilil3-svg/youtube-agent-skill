@@ -14,8 +14,21 @@
 4. Teile bis 1 Minute, Teil 1 endet mitten in der Gefahr. Englisch, eigene Maschine, keine Credits.
 
 ## Folgen
-1. **Oktopus** (293/294 …): Leute auf den Armen, acht Bürgermeister (jeder Arm denkt selbst), Tante im Saugnapf, Muräne; Opa schläft ein → Stadion-Welle; Schluss: Muräne ist verliebt.
+1. **Oktopus** (294, 2 Teile, geschickt): Leute auf den Armen, acht Bürgermeister (jeder Arm denkt selbst), Tante im Saugnapf, Muräne; Opa schläft ein → Stadion-Welle; Schluss: Muräne ist verliebt.
 2. Tintenfisch/Sepia (Streifen-Kino), 3. Flunder (beide Augen auf einer Seite), 4. Schneehase/Hermelin (zweimal im Jahr alle Tafeln umdrehen), 5. Kugelfisch (alle wohnen eng, dann plötzlich weit), 6. Glasfrosch (durchsichtig), 7. Pfau, 8. Wandelndes Blatt.
+
+**Stand 25.12., 16:45 UTC:** 294 Oktopus, 296 Tintenfisch, 297 Kugelfisch geschickt und im Ordner. 298 Flunder und 299 Riesen-Giraffe: Drehbücher fertig, werden gerechnet.
+
+### Geplant (Fakt → Witz → Wende)
+- **300 Glasfrosch:** Wir sind die roten Blutzellen. Schläft der Frosch, müssen fast alle (89 %) in EIN Haus: die Leber mit Spiegelwänden, dann ist er durchsichtig. Wacht er auf, dauert es, bis alle wieder zu Hause sind. ([AMNH](https://www.amnh.org/explore/news-blogs/glassfrogs-camouflage), [Science News](https://www.sciencenews.org/article/sleeping-glass-frogs-blood-liver), [Duke](https://pratt.duke.edu/news/glassfrogs-hide-red-blood-cells-their-liver-become-transparent/))
+- **301 Schneehase:** Alle ziehen nach Kalender (Tageslänge, nicht Wetter) weiße Hemden an – aber der Schnee kommt nicht: ein weißer Hase auf brauner Wiese. ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3973274), [NatGeo](https://www.nationalgeographic.com/animals/article/140717-snowshoe-hares-climate-change-environment-animals-science), [Nature Conservancy](https://blog.nature.org/2024/12/20/animals-that-turn-white-in-winter-face-a-climate-challenge/))
+- Danach: Pfau, Wandelndes Blatt, Chamäleon, Schnecken-Stadt.
+
+## Quellen Oktopus (294)
+[NatGeo](https://www.nationalgeographic.com/animals/invertebrates/facts/octopus-facts), [NHM](https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html), [Discover](https://www.discovermagazine.com/octopuses-2859)
+
+## Quellen Giraffe (299)
+Zunge 45–50 cm, blau-schwarz-lila, greift Zweige: [Giraffe Conservation](https://giraffeconservation.org/facts-about-giraffe/how-long-is-a-giraffes-tongue-what-color-is-it/). Schläft wenig, oft im Stehen: [Discover Wildlife](https://www.discoverwildlife.com/animal-facts/mammals/giraffes-facts). (Schlaf-Essen und Riesen-Stadt sind erfunden.)
 
 ## Quellen Sepia (296)
 Zweiseitige Tarnung (eine Hälfte balzt, die andere sieht aus wie ein Weibchen): [Biology Letters 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440998), [Australian Geographic](https://www.australiangeographic.com.au/?p=13410). Drei Herzen, farbenblind, Tintenkopie des eigenen Körpers: [National Geographic](https://www.nationalgeographic.com/animals/invertebrates/facts/cuttlefish), [Mental Floss](https://mentalfloss.com/article/66759/10-colorful-facts-about-cuttlefish). Leute: Ich-Erzählerin wohnt genau auf der Mittellinie. Schluss: „Rosie“ ist Ross und macht denselben Trick; es gab nie ein Mädchen.
