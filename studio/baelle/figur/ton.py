@@ -40,6 +40,10 @@ def saite(a, p, k):
     aus = [(tief(140, 60, 0.4, 9), 0.35, 0.1)]
     for i, h in enumerate(AKK[min(k, 10)] + (AKK[min(k, 10)][0] + 12,)): hz = 130.81 * 2 ** (h / 12); t = u(1.8); y = sum(np.sin(2 * np.pi * hz * r * t) / r ** 1.2 * np.exp(-t * (1.6 + 0.8 * r)) for r in range(1, 9)) * np.clip(t / 0.002, 0, 1); aus.append((np.concatenate([np.zeros(int(0.035 * i * SR)), y]), 0.26, 0.4))
     return aus
+def akkord(a, p, k):  # Ankunft: ein weicher Akkord aus einer Runde von vieren, beim Ziel alle Töne nach oben
+    v = AKK[0 if k >= 100 else int(k) % 4]; aus = [(tief(120, 65, 0.4, 9), 0.3, 0.1)]
+    for i, h in enumerate((v[0] - 12,) + v + (v[1] + 12, v[2] + 12) + ((v[0] + 24, v[1] + 24, v[2] + 24) if k >= 100 else ())): aus.append((np.concatenate([np.zeros(int(0.045 * i * SR)), glocke(261.63 * 2 ** (h / 12), 2.6)]), 0.3 if i < 4 else 0.13, 0.55))
+    return aus
 def harfe(a, p, n): return [(glocke(note(3 + n), 0.9), 0.17, 0.55)]
 def herz(a, p, n): return [(tief(110, 42, 0.45, 9), 1.5, 0.15), (filt(rausch(0.08), 100, 700) * np.exp(-u(0.08) * 50), 0.8, 0.1)]
 def druck(a, p, n):
