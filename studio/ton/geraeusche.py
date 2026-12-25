@@ -181,6 +181,7 @@ NAMEN = {
     "albanien_teppich": "eigene Gruselmusik für Albanien: Çifteli im 7/8-Takt wie ein Nachtritt, näselnde Lahuta, ferne Rahmentrommel, tiefer Dauerton",
     "galicien_teppich": "eigene Gruselmusik für Galicien: klagende Gaita (Sackpfeife) mit Bordun im langsamen 6/8-Takt, leise Schellen, Trommel wie Schritte",
     "tuerkei_teppich": "eigene Gruselmusik für die türkische Schwarzmeerküste: Kemençe (gestrichene Schwarzmeer-Geige) in Quarten im 7/8-Takt, tiefe Davul, Bordun wie Wind über dem Meer; für stetige Musik im Hintergrund",
+    "norwegen_teppich": "eigene Gruselmusik für die norwegische Küste: einsames Bockshorn (weiche Rufe mit langem Nachhall), gezupfte Langeleik mit Bordun, dunkle Dünung und ein Nebelhorn-Grund; für stetige Musik im Hintergrund",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -3343,6 +3344,52 @@ def _tuerkei_teppich(k, n):
             if s % 7 in (0, 2, 4):
                 _lege_kreis(trommel, davul(52.0 if s % 7 == 0 else 70.0, 1.0 if s % 7 == 0 else 0.45), int((runde * 56 + s) * schritt) % n, -0.12, 1.0)
     return 0.04 * grund + _hall_kreis(0.026 * geige + 0.13 * trommel, 3.2, 0.45, hell=0.4, samen=133)
+
+
+@_teppich("norwegen_teppich")
+def _norwegen_teppich(k, n):
+    # Eigene Gruselmusik für die norwegische Küste (25.12.2026): Bockshorn ruft langsam über das Wasser, darunter eine
+    # gezupfte Langeleik (Bordun a–e, eine Melodiesaite), schwere Dünung und ein sehr tiefer Grund. Eigene Töne, eigene Melodie.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    grund, horn, zither = (np.zeros((n, 2)) for _ in range(3))
+    for hz, a in ((41.2, 0.9), (55.0, 0.7), (82.41, 0.35)):
+        for cent, pos in ((-6, -0.7), (6, 0.7)):
+            ph = 2 * np.pi * _kreis_hz(hz * 2 ** (cent / 1200), n) * t + rng.uniform(0, 6.28)
+            grund += _pan(a * (1 + 0.3 * np.sin(2 * np.pi * _kreis_hz(0.11, n) * t + pos)) * sum(np.sin(r * ph) / r ** 1.8 for r in (1, 2, 3)), pos)
+
+    def ruf(hz, lang, a):
+        m = int((lang + 0.35) * RATE)
+        u = np.arange(m) / RATE
+        f = hz * (1 - 0.06 * np.exp(-u / 0.07)) * (1 + 0.007 * np.clip((u - 0.5) / 0.6, 0, 1) * np.sin(2 * np.pi * 4.6 * u))
+        ph = 2 * np.pi * np.cumsum(f) / RATE
+        druck = np.clip(u / 0.16, 0, 1) * np.clip((lang + 0.35 - u) / 0.4, 0, 1)
+        y = sum(np.sin(r * ph + 0.4 * r) * g * druck ** (0.6 + 0.35 * r) for r, g in ((1, 1.0), (2, 0.55), (3, 0.36), (4, 0.16), (5, 0.08)))
+        return a * (y + 0.05 * rng.standard_normal(m) * druck)
+
+    def zupf(hz, a):
+        m = int(1.7 * RATE)
+        u = np.arange(m) / RATE
+        return a * sum(np.sin(2 * np.pi * hz * r * (1 + 0.0004 * r * r) * u) * np.exp(-u * (1.6 + 1.1 * r)) / r ** 0.9 for r in range(1, 8)) * np.clip(u / 0.003, 0, 1)
+
+    # (Schlag, Tonhöhe, Länge in Schlägen); 48 Schläge je Runde, Dreiertakt
+    rufe = ((0, 220.0, 3), (3, 261.6, 2), (5, 246.9, 4), (12, 220.0, 2), (14, 329.6, 5), (24, 293.7, 2), (26, 261.6, 2), (28, 246.9, 5), (36, 207.7, 3), (39, 220.0, 6))
+    melodie = (440.0, 0, 523.3, 493.9, 0, 440.0, 415.3, 0, 440.0, 659.3, 587.3, 0, 523.3, 0, 493.9, 440.0)
+    schlag = 0.62
+    runden = max(1, round(n / RATE / (48 * schlag)))
+    schritt = n / (runden * 48)
+    for runde in range(runden):
+        for s, hz, lang in rufe:
+            _lege_kreis(horn, ruf(hz, lang * schritt / RATE * 0.92, 1.0), int((runde * 48 + s) * schritt) % n, -0.25, 1.0)
+        for s in range(48):
+            wo = int((runde * 48 + s) * schritt)
+            if s % 3 == 0:
+                _lege_kreis(zither, zupf(110.0, 1.0) + zupf(164.8, 0.7), wo % n, 0.3, 1.0)
+            hz = melodie[s % 16]
+            if hz:
+                _lege_kreis(zither, zupf(hz, 0.55), int(wo + 0.012 * RATE) % n, 0.4, 1.0)
+    duenung = _kreis_rauschen(rng, n, lambda f: _band(f, 240.0, 1.0)) * ((0.5 + 0.5 * np.sin(2 * np.pi * _kreis_hz(0.14, n) * t)) ** 2)[:, None]
+    return 0.04 * grund + 0.02 * duenung + _hall_kreis(0.05 * horn + 0.035 * zither, 3.6, 0.5, hell=0.4, samen=135)
 
 
 @_teppich("grillen_teppich")
