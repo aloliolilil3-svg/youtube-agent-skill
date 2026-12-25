@@ -17,8 +17,9 @@ const finger = (c, x, y, s, f, w) => drehe(c, x, y, w, (q) => { const p = weg([[
 const paar = (c, T, g, allein = 0) => { er(c, 415, 1690, 1040, T, { dreh: 0.8, blick: [0.6, 0.4], auge: allein > 0.5 ? 'traurig' : 'zu', traene: allein > 0.7 ? 1 : 0, herz: 1 - 0.7 * allein, hr: [330, -470], hl: [250, -400] }); if (g > 0.02) sie(c, 660, 1690, 980, T, { spiegel: 1, dreh: 0.8, auge: 'zu', geist: g, schatten: false, hr: [300, -540], hl: [220, -420] }); };
 const pink = (c, T, a = 0.13) => { grund(c, '#2a0628', '#0b0318'); strahlen(c, 540, 1000, G, a, T); };
 export default N.film({
-  takt: { bpm: 90, ab: 0.3, von: 5.55, kraft: 0.028 }, ohneText: true,
-  farben: { blau: R, pink: G },
+  takt: { bpm: 90, ab: 0.3, von: 5.55, kraft: 0.028 }, 
+  ohneText: true,
+  farben: { blau: R, pink: G, grau: '#a8b2d0', weiss: '#ffffff', eis: '#a8e0ff' },
   zeilen: [
     // 1 wissen: sie leuchtet in seinem Kopf
     ['kopf', 0.6, (c, k) => { const T = k.T, t = k.t; raum(c); staub(c, T, G); kam(c, T, { z: 1 + 0.16 * t, cy: 930 }, (q) => kopf(q, T, { auge: 'zu' })); }, 'hart', { treffer: [0.02] }],
