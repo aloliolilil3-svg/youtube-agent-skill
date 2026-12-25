@@ -18,16 +18,7 @@ const paar = (c, T, g, allein = 0) => { er(c, 415, 1690, 1040, T, { dreh: 0.8, b
 const pink = (c, T, a = 0.13) => { grund(c, '#2a0628', '#0b0318'); strahlen(c, 540, 1000, G, a, T); };
 export default N.film({
   takt: { bpm: 90, ab: 0.3, von: 5.55, kraft: 0.028 }, 
-  // eigene Worte (kein Songtext), im Moment der gesungenen Stelle und mit derselben Bedeutung
-  text: [
-    [0, 1.54, 'SHE LIVES IN MY {HEAD|pink,pocht}', 160], [1.54, 2.5, 'MY WHOLE {HEART|pink,pocht}', 170],
-    [2.5, 4.02, 'AWAKE AT {3 AM|blau}', 170], [4.02, 4.38, '{CALL ME|pink,zittert}', 190],
-    [4.38, 4.98, 'ALL THE {OTHERS|grau,blass}', 160], [4.98, 5.6, 'ONLY {NOISE|weiss,zittert}', 180],
-    [6.97, 8.97, 'YOUR VOICE IS MY {FAVORITE SONG|pink,pocht}', 140],
-    [8.97, 10.3, 'SO MANY {HANDS|grau}', 170], [10.3, 10.56, '{COLD|eis}', 230], [10.56, 10.92, '{WARM|pink}', 230],
-    [10.92, 11.72, 'JUST LIKE {THIS|pink,pocht}', 170], [11.72, 13.63, 'STAY A LITTLE {LONGER|pink}', 160],
-    [13.63, 14.58, 'BUT YOU LEFT {LONG AGO|blau,sinkt}', 150], [14.58, 16.5, 'ONLY IN MY {HEAD|pink}', 170],
-  ],
+  ohneText: true,
   farben: { blau: R, pink: G, grau: '#a8b2d0', weiss: '#ffffff', eis: '#a8e0ff' },
   zeilen: [
     // 1 wissen: sie leuchtet in seinem Kopf
