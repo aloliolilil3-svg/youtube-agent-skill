@@ -113,7 +113,7 @@
     {
      "typ": "goldstaub",
      "von": "S01-0.05",
-     "dauer": 1.4,
+     "dauer": 1.18,
      "pos": [
       0,
       3.2,
@@ -128,7 +128,7 @@
      "stil": "label",
      "text": "GUESS WHO!",
      "von": 0.05,
-     "bis": 2.97,
+     "bis": "S01~she-0.1",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -149,6 +149,67 @@
       ],
       "fov": 46,
       "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S01~she-0.05",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": true,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {
+    "queen": {
+     "pos": [
+      0,
+      0,
+      2.9
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "queen",
+     "was": "jubeln",
+     "von": "S01~own-0.1",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY TOWN",
+     "von": "S01~own-0.1",
+     "bis": 2.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
      }
     }
    ]
@@ -484,7 +545,7 @@
    "figuren": {
     "queen": {
      "pos": [
-      -0.85,
+      -0.95,
       0,
       2.6
      ],
@@ -497,7 +558,7 @@
      "id": "kk",
      "typ": "sternkram",
      "pos": [
-      0.95,
+      0.55,
       0,
       2.0
      ],
@@ -520,7 +581,7 @@
       "pos": [
        0.1,
        2.6,
-       9.8
+       10.8
       ],
       "blick": [
        0.05,
