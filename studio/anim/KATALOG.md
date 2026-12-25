@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 92 · Requisit: 445 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 105 · Übergang: 5
+Stand: Ort: 95 · Requisit: 450 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 107 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -334,6 +334,62 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `haltestelle`, `bu
 |---|---|
 | `fahrplan` | Fahrplan am Haltestellenschild (0.5 × 0.7 m) |
 | `werbung` | Werbeplakat an der Seitenwand des Häuschens (0.9 × 1.4 m) |
+
+### `chamaeleonast`
+
+Dschungel hoch oben zwischen den Bäumen: Stämme, große wiegende Blätter, Himmel. Die Mitte (x -6 bis 6, z -4 bis 8) ist frei in der Luft – dort liegt der Ast vom Requisit riesenchamaeleon (Oberkante y 0).
+
+Art: **außen** · Standardlicht: `tropenmorgen` · Aliase: `chameleon_branch` · Kamera bleibt im Raum: x -40…40, y -10…40, z -20…50
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | auf dem Ast |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Ast von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `chamaeleonhaut`
+
+Oben auf dem Rücken des Riesenchamäleons: gewölbter Hügel aus glänzenden sechseckigen Spiegel-Kacheln (Mitte y 0, fast flach bis Radius 5), hinten der gelbe Zackenkamm, ringsum Dschungel. farbe = Kachelfarbe (rot = Lücken zwischen den Kacheln). gegen = gegenüber (Mitte z -15, y 0) liegt der Rücken des anderen Chamäleons in gegenfarbe; dann ohne Kamm.
+
+Art: **außen** · Standardlicht: `tropenmorgen` · Aliase: `chameleon_back` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | `gruen` \\| `gelb` \\| `orange` \\| `rot` \\| `tiefrot` | `gruen` | Kachelfarbe |
+| `gegen` | true/false | `false` | anderer Rücken gegenüber |
+| `gegenfarbe` | `gruen` \\| `gelb` \\| `orange` \\| `rot` \\| `tiefrot` | `rot` | Kachelfarbe drüben |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Rücken von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `dach_nacht`
 
@@ -3516,6 +3572,35 @@ Art: **außen** · Standardlicht: `neonabend` · Aliase: `cloud_wall` · Kamera 
 
 _keine_
 
+### `zungenspitze`
+
+Oben auf der rosa, nassen Zungenspitze des Riesenchamäleons (Mitte y 0, rund, 4 m Radius): Schultafel hinten (z -1.6) und zwei Schulbänke; die Zunge führt nach hinten weg. tempo = Dschungel-Streifen sausen vorbei (0 = steht).
+
+Art: **außen** · Standardlicht: `tropenmorgen` · Aliase: `tongue_tip` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ 0, ≤ 3) | `1` | Fahrt |
+| `tafel` | Text | `HOLD ON!` | Text auf der Tafel |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,1]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Zungenspitze |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ## Requisiten
 
 Im Drehbuch unter `"requisiten"` einer Szene: `{"id": "kuchen1", "typ": "kuchen", "spot": "tisch"}` (oder `"pos"`, oder `"an": "mia.hand_rechts"`), dazu die Parameter flach im selben Objekt. Allgemeine Felder: `id`, `typ`, `spot`, `pos`, `richtung`, `groesse` (Faktor), `an`, `von`, `bis`, `notiz`.
@@ -6493,6 +6578,24 @@ Riesenvogel von vorn (Körpermitte y 0, Kopf bis y 3.1, Krallen bis y -2.3, Flü
 | `zu` | true/false | `false` | Flügel angelegt |
 | `muetze` | true/false | `false` | trägt eine rote Strickmütze mit Bommel (Glatze versteckt; kein Schild) |
 
+### `riesenchamaeleon`
+
+Riesenchamäleon auf einem dicken Ast (Ast-Oberkante y 0, Blick nach +X, 7.5 m lang mit Ringelschwanz, 4.4 m hoch; Kopfmitte etwa x 2.6 y 2.75, Maul x 3.5 y 2.35). Haut = lauter Leute mit farbigen Spiegeln. farbe → nach: oeffnen = Farbwelle vom Schwanz bis zum Kopf (grün = Spiegel eng, rot = Lücken). augen ruhig\|getrennt (eins schaut geradeaus, das andere sucht wild)\|feind. zunge = Länge in Metern (0 = Maul zu); schule = kleine Schule auf der Zungenspitze. zittert. ast aus = ohne Ast. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_chameleon`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | `gruen` \\| `gelb` \\| `orange` \\| `rot` \\| `tiefrot` | `gruen` | jetzt |
+| `nach` | `gruen` \\| `gelb` \\| `orange` \\| `rot` \\| `tiefrot` | `rot` | danach |
+| `augen` | `ruhig` \\| `getrennt` \\| `feind` | `ruhig` | Augen |
+| `miene` | `ruhig` \\| `wuetend` \\| `traurig` | `ruhig` | Mund und Lider |
+| `zunge` | Zahl (≥ 0, ≤ 16) | `0` | Zunge (Meter) |
+| `schiesst` | true/false | `false` | Zunge schießt beim Öffnen heraus statt Farbwelle |
+| `schule` | true/false | `false` | Schule auf der Zungenspitze |
+| `zittert` | true/false | `false` | zittert |
+| `ast` | true/false | `true` | mit Ast |
+| `leute` | ganze Zahl (≥ 100, ≤ 2600) | `1500` | Spiegel-Leute |
+
 ### `riesendecke`
 
 Die größte Decke der Welt: Flickendecke (10 m breit, 9 m hoch, hängt senkrecht, Blick +Z, Ursprung unten Mitte). oeffnen lässt sie von oben herunterrollen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_blanket`
@@ -6787,6 +6890,16 @@ Roter Brief der Götter wie unser Vorschaubild: dunkelroter Umschlag mit Goldkan
 | `gold` | Farbe | `#f2c14e` | Krone und Stern |
 | `papier` | Farbe | `#f6e7c6` | Karte im Brief |
 | `textfarbe` | Farbe | `#7d0f15` | Schrift auf der Karte |
+
+### `rotestelefon`
+
+Altes Telefon auf einem kleinen Tisch (1.35 m hoch, Fuß y 0); der Hörer hüpft beim Klingeln (klingelt). farbe wählbar. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `boss_phone`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `klingelt` | true/false | `true` | Hörer hüpft |
+| `farbe` | Farbe | `#e02a3a` | Farbe |
 
 ### `rotmenge`
 
@@ -7379,6 +7492,22 @@ Haushoher Berg aus alten Dingen (Uhren, Stühle, Radios, Kommoden, Lampen …, �
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Augen auf |
 | `breite` | Zahl (≥ 2, ≤ 14) | `7` | Breite (m) |
 
+### `spiegelmenge`
+
+Menge Leute (1.7 m, Füße y 0, Blick +Z), jeder hält ein farbiges Spiegel-Schild vor dem Bauch. oeffnen: eng = 0.8 m Abstand (Kuscheln, grün) → weit = weit Meter Abstand (rot); die Farbe wechselt mit. farbe/nach wählbar. gesicht froh\|baff\|panik\|genervt. Mitte bleibt frei, wenn loch gesetzt ist (Radius in Metern). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `mirror_crowd`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 300) | `70` | Leute |
+| `spalten` | ganze Zahl (≥ 1, ≤ 30) | `9` | Leute pro Reihe |
+| `eng` | Zahl (≥ 0.5, ≤ 4) | `0.85` | Abstand vorher |
+| `weit` | Zahl (≥ 0.5, ≤ 12) | `3` | Abstand nachher |
+| `farbe` | `gruen` \\| `gelb` \\| `orange` \\| `rot` \\| `tiefrot` | `gruen` | vorher |
+| `nach` | `gruen` \\| `gelb` \\| `orange` \\| `rot` \\| `tiefrot` | `rot` | nachher |
+| `gesicht` | `froh` \\| `baff` \\| `panik` \\| `genervt` | `froh` | Gesicht |
+| `loch` | Zahl (≥ 0, ≤ 6) | `0` | freie Mitte |
+
 ### `spiegelpfuetze`
 
 Glänzende Pfütze (5 × 3.4 m, flach auf y 0.02), in der sich der Himmel spiegelt; kleine Ringe laufen über das Wasser. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `mirror_puddle`
@@ -7887,6 +8016,15 @@ Wandtafel voller Uhren (eckig, rund, Sonne, Kuckucksuhr, Regulator), deren Sekun
 | `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der sie stehen bleibt (Zeit angehalten; 0 = nie) |
 | `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der sie wieder tickt (0 = bleibt stehen) |
 
+### `verbotsschild`
+
+Rundes rotes Verbotsschild an einer Stange (2.9 m hoch, Fuß y 0): zwei Figuren umarmen sich, durchgestrichen; darunter Tafel text. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `no_hugs_sign`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `text` | Text | `NO HUGS` | Tafel |
+
 ### `vermisst_plakat`
 
 Vermisst-Plakat (0.42 × 0.59 m, Ursprung unten Mitte, Vorderseite +Z): großes rotes „VERMISST“, Buddys Bild, Name, Beschreibung und Abreißzettel – an Wände („pos“ + „richtung“), Zäune oder Laternen. · Größe ≈ 0.6 m · Halten: mit beiden Händen · Aliase: `vermisst_zettel`, `suchplakat`, `missing_poster`
@@ -8316,6 +8454,15 @@ Rot-weißer Regionalzug-Wagen (≈ 14 m) mit Zielanzeige – am Bahnsteig auf de
 |---|---|---|---|
 | `farbe` | Farbe | `#d23b30` | Streifen |
 | `ziel` | Text (≤ 24 Zeichen) | `RE 7  Klötzchenstadt` | Zielanzeige vorn |
+
+### `zungenknoten`
+
+Zwei rosa Zungen, die sich zu einem dicken Knoten verheddert haben (Mitte y 0, Zungen laufen nach −X und +X heraus, je lang Meter), wackelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `tongue_knot`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `lang` | Zahl (≥ 0.5, ≤ 12) | `3` | Länge je Seite |
 
 ## Effekte
 
@@ -12744,6 +12891,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `titanensturm` | Schlacht der Titanen: dunkelroter Himmel, glühender Horizont, hartes warmes Licht von der Seite. | – |
 | `tornacht` | Die Nacht des Drachentors: tiefes Türkisblau, warmes Gold von oben, Gesichter hell. | – |
 | `totenlicht` | Amt der Toten: violett-grünes Dunkel mit warmen Laternen; Figuren bleiben gut zu sehen. | – |
+| `tropenalarm` | Alarm: dunkles Violett-Blau, warmes Licht von der Seite. | – |
+| `tropenmorgen` | Tropischer Morgen: warmes Rosa-Gelb hinter blaugrünen Blättern. | – |
 | `unterwasser` | Helles, klares Meer: türkisblau, Sonne von oben, bunte Farben. | – |
 | `vollmondnacht` | Helle Vollmondnacht ohne Mondscheibe am Himmel: tiefblau mit vielen Sternen, aber Gesichter (auch dunkle Haut) und Farben bleiben klar – für Mondfiguren und alle Nacht-Szenen mit viel Handlung. | `mondhell`, `full_moon_night` |
 | `vorstadtnacht` | Klare tiefblaue Nacht vor Häusern: Fenster leuchten sanft statt zu überstrahlen, Gesichter hell und farbig. | `suburb_night` |
