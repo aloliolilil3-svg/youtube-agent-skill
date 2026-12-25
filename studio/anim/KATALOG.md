@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 115 · Requisit: 483 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 123 · Übergang: 5
+Stand: Ort: 118 · Requisit: 485 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 126 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -301,6 +301,34 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `bahnhof`, `statio
 |---|---|
 | `anzeige` | Abfahrtsanzeige (leuchtend, 2.4 × 0.6 m), z. B. „Zug fällt aus“ |
 | `stationsschild` | Stationsschild (3 × 0.6 m), ohne Text der Parameter „station“ |
+
+### `beutelzimmer`
+
+Im Beutel: weiche rosa Höhle (Boden y 0, Wand z -5), oben die Öffnung mit Himmel, links Stehlampe (x -3), rechts Regal mit Pizzakartons-Turm (x 3.2), Girlande, runder Teppich. dunkel = Lampe aus, nur Licht von oben.
+
+Art: **innen** · Standardlicht: `beutellicht` · Aliase: `pouch_room` · Kamera bleibt im Raum: x -9…9, y 0.1…14, z -6…22
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `dunkel` | true/false | `false` | Lampe aus |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Höhle von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `blattstrasse`
 
@@ -1206,6 +1234,35 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `cloud_sky`, `flugwelt` 
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Seitenblick auf den Flug |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kaengurustrasse`
+
+Straße auf dem Rücken des Kängurus (Boden y 0, Mitte frei): orangebraunes Fell mit Härchen, bunte Häuser. springt = jede Sekunde ein Sprung: die Steppe dahinter saust auf und ab, die Häuser heben kurz ab. hinten steppe \| leer (nur Himmel, Platz für eine Riesenfigur) \| beutel (vorn unten der Rand der Tasche mit Schild KEEP OUT rechts bei x 1.6).
+
+Art: **außen** · Standardlicht: `steppentag` · Aliase: `kangaroo_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `springt` | true/false | `false` | Sprünge |
+| `hinten` | `steppe` \\| `leer` \\| `beutel` | `steppe` | Hintergrund |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3273,6 +3330,34 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `luftbild`, `stadt
 | `totale` | die ganze Stadt schräg von oben |
 | `unten` | von unten zu den Schwebenden hinauf (Himmel dahinter) |
 | `von_oben` | senkrecht von oben wie eine Landkarte |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `steppe`
+
+Weite rote Steppe (Boden y 0): Schirmakazien, Tafelberge, Grasbüschel, Steine, große Wolken; Mitte frei für das Känguru. rast = der Boden zieht nach links vorbei (Känguru hüpft voran).
+
+Art: **außen** · Standardlicht: `steppentag` · Aliase: `outback` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `rast` | true/false | `false` | Landschaft zieht vorbei |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Steppe von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -5733,6 +5818,15 @@ Lustiges Pech-Monster fürs neue Jahr (3–3.6 m hoch, Blick +Z): art grippe (gr
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `art` | `grippe` \\| `hausaufgaben` \\| `montag` \\| `klecks` | `grippe` | Sorte |
 | `farbe` | Farbe | `#ff7a3a` | Farbe des Klecks |
+
+### `kaengurukram`
+
+Kleinkram für die Känguru-Stadt (Ursprung unten): fruehstueck (Tisch 1.5 m, Teller, Ei, Toast und Tasse schweben jede Sekunde hoch), pizza (liegt, 1.3 m), pantoffeln (rosa Plüsch, 1.2 m), foto (Familienfoto im Rahmen 2 × 1.6 m, großes und kleines Känguru; oeffnen = roter Kreis um das kleine mit der Stadt), decke (Berg aus Patchwork-Decke 5 m breit, atmet; oeffnen = hebt sich und zwei Augen schauen heraus), fuss (Riesenfuß 3 m, Sohle nach vorn), tasse (dampfender Tee 0.8 m), kleber (Tube GLUE 1.2 m), klebeteller (schiefer Teller mit Ei und Toast für auf den Kopf, 0.9 m, tropft gelb). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `kangaroo_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `fruehstueck` \\| `pizza` \\| `pantoffeln` \\| `foto` \\| `decke` \\| `fuss` \\| `tasse` \\| `kleber` \\| `klebeteller` | `fruehstueck` | was |
 
 ### `kartoffelberg`
 
@@ -8470,6 +8564,22 @@ Faultier mit bemoostem Fell und bunter Stadt auf dem Rücken, Gesicht immer zur 
 | `miene` | `froh` \\| `schlaf` \\| `muede` \\| `schock` \\| `lieb` | `lieb` | Gesicht |
 | `stadt` | true/false | `true` | Häuser |
 | `armvoll` | true/false | `false` | Leute und Häuser auf der Hand |
+
+### `stadtkaenguru`
+
+Riesenkänguru von vorn (Füße y 0, 6.6 m hoch mit Ohren, Kopf y 5.0, Beutel y 1.9 z 1.2, Schwanz geht rechts nach hinten bis x 3.4), Blick +Z. Kind-Look mit rosa Schleife; mama = dunkler, Lockenwickler. stadt = Häuser auf Kopf, Schultern und Schwanz. springt = hüpft einmal pro Sekunde (hoehe m), die Häuser heben ab. beutel leer\|pfote (oeffnen: Pfote mit Pizza kommt heraus)\|mama (oeffnen: Mama-Kopf mit Lockenwicklern und Füße kommen heraus, Beutel riesig)\|kind (oeffnen: Kind mit Schleife und Häusern schaut heraus)\|beides (das Kind schaut heraus, oeffnen: daneben kommt noch eine Pfote mit Pizza). blick_runter = Kopf geneigt. neigt kippt zur Seite. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `kangaroo_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `froh` \\| `gross` \\| `sucht` \\| `schock` \\| `muede` \\| `schlaf` | `gross` | Gesicht |
+| `mama` | true/false | `false` | die Mama |
+| `stadt` | true/false | `true` | Häuser |
+| `springt` | true/false | `false` | hüpft |
+| `hoehe` | Zahl (≥ 0.2, ≤ 8) | `2` | Sprunghöhe in m |
+| `beutel` | `leer` \\| `pfote` \\| `mama` \\| `kind` \\| `beides` | `leer` | Beutel |
+| `blick_runter` | true/false | `false` | schaut nach unten |
+| `neigt` | Zahl (≥ -0.5, ≤ 0.5) | `0` | Neigung |
 
 ### `stadtkarte`
 
@@ -13748,6 +13858,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
 | `backerinnerung` | Erinnerung in der Wolken-Backstube: warmes Bernstein, wenig Farbe, Gesichter klar. | – |
 | `backhimmel` | Über den Wolken: violettblauer Sternenhimmel, warmes Ofenlicht, weiche Schatten. | – |
+| `beutellicht` | Im Beutel: warmes Rosa mit Lampenschein, dunkle Ecken. | – |
 | `blattabend` | Partyabend im Baum: Orange und Violett. | – |
 | `blatttag` | Heller Sommertag im Baum: Himmelblau, warme Sonne. | – |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
@@ -13842,6 +13953,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `sonnenlos` | Die Sonne ist weg: tiefblaue Dunkelheit ohne Mond und Sterne, nur kaltes Licht – trotzdem gut zu erkennen. | – |
 | `sonnenuntergang` | Sonnenuntergang: orange-pinker Himmel, sehr tiefe rote Sonne. | `sunset` |
 | `sonnenuntergang_innen` | Zimmer bei Sonnenuntergang: tiefe orange Sonne fällt flach durchs Fenster (im Kinderzimmer auf den Schreibtisch), Lampen aus, warm und etwas dunkler, draußen orange glühender Himmel. | `abendsonne_zimmer`, `zimmer_abendrot` |
+| `steppenabend` | Rote Steppe bei Sonnenuntergang: Violett und Orange. | – |
+| `steppentag` | Rote Steppe am Tag: tiefblauer Himmel, warme Sonne. | – |
 | `sternennacht` | Tiefblaue, klare Nacht mit sanftem, warmem Licht auf den Gesichtern (Aufatmen nach dem Grusel). Sterne = Requisit „sternenmeer“. | – |
 | `stillgrau` | The Mute ist da: fast alle Farbe ist weg, dunkles Blaugrau, eiskalte Leuchtkanten, Gesichter klar. | – |
 | `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
