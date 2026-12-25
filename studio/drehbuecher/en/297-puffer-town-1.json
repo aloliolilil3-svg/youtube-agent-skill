@@ -71,33 +71,34 @@
      "typ": "riesenkugelfisch",
      "pos": [
       0,
-      3,
+      3.05,
       0
      ],
      "offen": 0,
      "miene": "angst",
      "schlucke": 1,
-     "ziel": 1
+     "voll": 0.45,
+     "ziel": 1.12
     }
    ],
    "effekte": [
     {
      "typ": "oeffnen",
      "requisit": "kf",
-     "von": 0.35,
-     "dauer": 0.55,
+     "von": 0.12,
+     "dauer": 0.3,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "anime_tempolinien",
-     "von": 0.3,
+     "von": 0.05,
      "dauer": 0.8
     },
     {
      "typ": "anime_druckwelle",
-     "von": 0.5,
-     "dauer": 1.0,
+     "von": 0.25,
+     "dauer": 0.94,
      "pos": [
       0,
       3,
@@ -111,8 +112,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "BOO!",
-     "von": 0.05,
-     "bis": 1.57,
+     "von": 0,
+     "bis": 1.18,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -124,15 +125,15 @@
       "pos": [
        0.2,
        3.6,
-       12.2
+       13
       ],
       "blick": [
        0,
        3,
        0
       ],
-      "fov": 52,
-      "bewegung": "schnell_ran"
+      "fov": 50,
+      "bewegung": "wackeln"
      }
     }
    ]
@@ -185,7 +186,7 @@
      "typ": "oeffnen",
      "requisit": "bm",
      "von": "S01~city-0.05",
-     "dauer": 0.48,
+     "dauer": 0.72,
      "weit": 1,
      "federn": false
     },
@@ -194,7 +195,7 @@
      "stil": "label",
      "text": "MY CITY",
      "von": "S01~city-0.05",
-     "bis": 2.07,
+     "bis": 1.92,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -249,7 +250,7 @@
      "stil": "label",
      "text": "PUFFERFISH",
      "von": "S02~pufferfish-0.2",
-     "bis": 3.82,
+     "bis": 3.79,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -261,7 +262,7 @@
       "pos": [
        0.3,
        3.3,
-       9.6
+       9.2
       ],
       "blick": [
        0,
@@ -269,7 +270,7 @@
        0
       ],
       "fov": 50,
-      "bewegung": "schnell_ran"
+      "bewegung": "ranfahren"
      }
     }
    ]
@@ -304,7 +305,7 @@
      "stil": "label",
      "text": "3,000,000 PEOPLE",
      "von": "S03~three-0.15",
-     "bis": 6.17,
+     "bis": 6.61,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -480,7 +481,7 @@
      "stil": "label",
      "text": "TOO CLOSE",
      "von": "S05-0.05",
-     "bis": 9.07,
+     "bis": 10.03,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -565,7 +566,7 @@
      "stil": "label",
      "text": "HAAAAH…",
      "von": "S06~breathes-0.1",
-     "bis": 11.42,
+     "bis": 12.01,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -634,7 +635,7 @@
      "stil": "label",
      "text": "GREG'S ELBOW",
      "von": "S07~elbow-0.15",
-     "bis": 13.47,
+     "bis": 14.37,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#7ce38b"
@@ -686,14 +687,14 @@
     {
      "typ": "anime_tempolinien",
      "von": "S08~scared-0.1",
-     "dauer": 0.33
+     "dauer": 0.6
     },
     {
      "typ": "meme",
      "stil": "label",
      "text": "SCARED",
      "von": "S08~scared-0.15",
-     "bis": 15.32,
+     "bis": 15.79,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -755,7 +756,7 @@
     {
      "typ": "goldstaub",
      "von": "S08~drinks",
-     "dauer": 1.03,
+     "dauer": 1.1,
      "pos": [
       0,
       3,
@@ -770,7 +771,7 @@
      "stil": "label",
      "text": "DRINKS THE OCEAN",
      "von": "S08~drinks-0.1",
-     "bis": 16.72,
+     "bis": 17.06,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#7cc0ff"
@@ -833,7 +834,7 @@
     {
      "typ": "goldstaub",
      "von": "S09",
-     "dauer": 0.73,
+     "dauer": 0.92,
      "pos": [
       0,
       3,
@@ -848,7 +849,7 @@
      "stil": "label",
      "text": "1",
      "von": "S09-0.05",
-     "bis": 17.57,
+     "bis": 18.1,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -911,7 +912,7 @@
     {
      "typ": "goldstaub",
      "von": "S10",
-     "dauer": 0.73,
+     "dauer": 0.89,
      "pos": [
       0,
       3,
@@ -926,7 +927,7 @@
      "stil": "label",
      "text": "2",
      "von": "S10-0.05",
-     "bis": 18.42,
+     "bis": 19.11,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -982,14 +983,14 @@
      "typ": "oeffnen",
      "requisit": "kf",
      "von": "S11-0.05",
-     "dauer": 0.78,
+     "dauer": 1.0,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "goldstaub",
      "von": "S11",
-     "dauer": 0.73,
+     "dauer": 1.06,
      "pos": [
       0,
       3,
@@ -1004,7 +1005,7 @@
      "stil": "label",
      "text": "10",
      "von": "S11-0.05",
-     "bis": 19.27,
+     "bis": 20.28,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -1067,7 +1068,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S12",
-     "dauer": 0.34,
+     "dauer": 0.59,
      "pos": [
       0,
       3,
@@ -1082,7 +1083,7 @@
      "stil": "label",
      "text": "BOOM!",
      "von": "S12-0.05",
-     "bis": 19.73,
+     "bis": 20.99,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1242,7 +1243,7 @@
      "stil": "label",
      "text": "3 MILES",
      "von": "S13~three-0.15",
-     "bis": 22.37,
+     "bis": 23.94,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1308,7 +1309,7 @@
     {
      "typ": "konfetti",
      "von": "S14-0.1",
-     "dauer": 1.4,
+     "dauer": 1.35,
      "pos": [
       0,
       2.4,
@@ -1320,7 +1321,7 @@
      "stil": "label",
      "text": "BEST DAY EVER",
      "von": "S14-0.1",
-     "bis": 24.12,
+     "bis": 25.32,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -1388,7 +1389,7 @@
     {
      "typ": "goldstaub",
      "von": "S15~idea-0.1",
-     "dauer": 0.53,
+     "dauer": 0.8,
      "pos": [
       0.5,
       1.9,
@@ -1403,7 +1404,7 @@
      "stil": "label",
      "text": "SMALL IDEA",
      "von": "S15~small-0.15",
-     "bis": 26.17,
+     "bis": 27.36,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1477,7 +1478,7 @@
      "stil": "label",
      "text": "EVERY DAY",
      "von": "S16~every-0.15",
-     "bis": 27.62,
+     "bis": 29.8,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1558,7 +1559,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S17~boo",
-     "dauer": 0.43,
+     "dauer": 0.66,
      "pos": [
       0,
       3.3,
@@ -1583,7 +1584,7 @@
      "stil": "label",
      "text": "BOO!",
      "von": "S17~boo-0.1",
-     "bis": 29.07,
+     "bis": 31.43,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1668,7 +1669,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S18~taxes",
-     "dauer": 0.43,
+     "dauer": 0.88,
      "pos": [
       0,
       3.5,
@@ -1777,7 +1778,7 @@
      "stil": "label",
      "text": "SCARY SHARK",
      "von": "S19~shark-0.2",
-     "bis": 33.47,
+     "bis": 36.04,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1870,7 +1871,7 @@
      "typ": "bewegen",
      "requisit": "hi",
      "von": "S20~greg-0.05",
-     "dauer": 1.08,
+     "dauer": 1.3,
      "nach": [
       9.5,
       3.2,
@@ -1883,7 +1884,7 @@
      "stil": "label",
      "text": "BYE, GREG",
      "von": "S20~greg-0.1",
-     "bis": 35.52,
+     "bis": 38.89,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1947,7 +1948,7 @@
      "stil": "label",
      "text": "THURSDAY",
      "von": "S21~thursday-0.2",
-     "bis": 36.67,
+     "bis": 40.32,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -2020,7 +2021,7 @@
      "stil": "label",
      "text": "BOO!",
      "von": "S22~boo-0.1",
-     "bis": 37.82,
+     "bis": 41.46,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -2075,7 +2076,7 @@
      "stil": "label",
      "text": "…",
      "von": "S23-0.05",
-     "bis": 38.37,
+     "bis": 42.22,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -2148,7 +2149,7 @@
      "stil": "label",
      "text": "NOT SCARED",
      "von": "S24~scared-0.15",
-     "bis": 40.72,
+     "bis": 44.71,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -2214,7 +2215,7 @@
      "typ": "bewegen",
      "requisit": "hai",
      "von": "S25~behind-0.1",
-     "dauer": 1.73,
+     "dauer": 1.9,
      "nach": [
       0,
       4.7,
@@ -2227,7 +2228,7 @@
      "stil": "label",
      "text": "SMILING",
      "von": "S25~smiling-0.15",
-     "bis": 43.07,
+     "bis": 47.2,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -2287,14 +2288,14 @@
     {
      "typ": "anime_tempolinien",
      "von": "S26~costume",
-     "dauer": 0.64
+     "dauer": 0.8
     },
     {
      "typ": "meme",
      "stil": "label",
      "text": "NOT A COSTUME",
      "von": "S26~not-0.15",
-     "bis": 45.03,
+     "bis": 49.12,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -2384,7 +2385,7 @@
      "stil": "label",
      "text": "REAL SHARK!!",
      "von": "S26.ende+0.45",
-     "bis": 46.33,
+     "bis": 50.42,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
