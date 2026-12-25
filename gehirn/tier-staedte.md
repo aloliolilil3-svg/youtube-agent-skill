@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 25.12., 21:45 UTC:** geschickt und im Ordner: 294, 296–303, 305–308, 310, 312, 313 (je 2 Teile). 314 Biber Teil 1 geschickt, Teil 2 rechnet. 316 Kamel gebaut, Stimme läuft ( – der Berg der Stadt schrumpft, denn im Höcker ist Fett, kein Wasser).
+**Stand 25.12., 22:20 UTC:** geschickt und im Ordner: 294, 296–303, 305–308, 310, 312, 313, 314 (je 2 Teile). 316 Kamel Teil 1 rechnet, Teil 2 Stimme läuft. 317 Seestern („Unsere Schule ist weggelaufen“ / Oma-Königin; jede Stadt ist nur ein Arm von jemandem): Bausteine und Szenen fertig, Stimme als Nächstes. Nächste Nummer: 318. Quellen Seestern: floridamuseum.ufl.edu (comets become stars), Wikipedia Linckia multifora, visitsealife.com.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
