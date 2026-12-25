@@ -4,7 +4,7 @@ import * as K from './kern.js';
 import { TAKT, schlagzeit, kiefer, koerper, echt } from './biss.js';
 const { MX, MY, R, TAU, klemm, lerp, glatt, raus, zwischen, rgba, mix, ell, fuell, zieh, schein } = K;
 export const VOLL = 12, max = 'SIZE', CY = MY + 33, AUF = 161, BR = 236, HO = 196, R0 = 23, KLEIN = 0.58, GROSS = 0.94, KAP = 32, AB = 0.42;
-export const eigen = true; export let WURF = [1, 11, 325, -216], dauer = 45.1; export const setze = (s) => { WURF = s; };
+export const eigen = true; export let WURF = [-1, -15, -595, 105], dauer = 45.1; export const setze = (s) => { WURF = s; };
 // Der erste Ball springt AB Sekunden vor dem Anfang aus dem Mundwinkel: [Seite, Höhe, Tempo x, Tempo y]. So passt das Ende genau an den Anfang.
 const bahn = (u) => [WURF[0] * (BR * KLEIN + 12) + WURF[2] * u, 33 + WURF[1] + WURF[3] * u + 85 * u * u];
 const kuppel = (() => { const p = []; for (let i = 0; i <= 28; i++) { const a = Math.PI + Math.PI * i / 28, x = Math.cos(a), y = Math.sin(a); p.push([Math.sign(x) * Math.abs(x) ** 0.97 * BR, -30 + Math.sign(y) * Math.abs(y) ** 0.97 * (HO - 30)]); } return [[-BR + 8, 0], ...p, [BR - 8, 0]]; })();

@@ -115,7 +115,7 @@
      "stil": "label",
      "text": "MY TOWN!!!",
      "von": 0.05,
-     "bis": 1.77,
+     "bis": 1.76,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -124,7 +124,7 @@
      "typ": "oeffnen",
      "requisit": "sn",
      "von": 0,
-     "dauer": 1.78,
+     "dauer": 1.77,
      "weit": 1,
      "federn": false
     }
@@ -182,7 +182,7 @@
      "stil": "label",
      "text": "AAAAAH!",
      "von": "S02~fence-0.3",
-     "bis": 2.92,
+     "bis": 3.21,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -232,7 +232,7 @@
      "stil": "label",
      "text": "IT IS TUESDAY",
      "von": "S03-0.03",
-     "bis": 3.47,
+     "bis": 4.19,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffffff"
@@ -284,7 +284,7 @@
      "stil": "label",
      "text": "MY TOWN ↑",
      "von": "S04~live-0.2",
-     "bis": 5.22,
+     "bis": 5.81,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -338,7 +338,7 @@
      "stil": "label",
      "text": "MUNCH MUNCH",
      "von": "S05~eats-0.2",
-     "bis": 7.27,
+     "bis": 8.43,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -409,7 +409,7 @@
      "stil": "label",
      "text": "MY LETTUCE!!!",
      "von": "S06~lady-0.3",
-     "bis": 9.92,
+     "bis": 11.07,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -497,7 +497,7 @@
      "stil": "label",
      "text": "CLICK!",
      "von": "S07~belts-0.2",
-     "bis": 11.67,
+     "bis": 12.66,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -560,7 +560,7 @@
      "stil": "label",
      "text": "LID: NOT ON",
      "von": "S08~lid-0.25",
-     "bis": 13.42,
+     "bis": 14.14,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -569,7 +569,7 @@
      "typ": "oeffnen",
      "requisit": "km",
      "von": "S08~lid-0.2",
-     "dauer": 0.63,
+     "dauer": 0.8,
      "weit": 1,
      "federn": false
     }
@@ -636,7 +636,7 @@
      "stil": "label",
      "text": "WHEEEE!",
      "von": "S09~fine-0.3",
-     "bis": 14.57,
+     "bis": 15.54,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -708,7 +708,7 @@
      "stil": "label",
      "text": "BONK!!!",
      "von": "S10-0.03",
-     "bis": 15.72,
+     "bis": 17.06,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -762,7 +762,7 @@
      "stil": "label",
      "text": "HOME →",
      "von": "S11~always-0.2",
-     "bis": 17.77,
+     "bis": 19.2,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -877,7 +877,7 @@
      "stil": "label",
      "text": "ALMOST THERE...",
      "von": "S13~all-0.2",
-     "bis": 20.97,
+     "bis": 22.47,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#8ad8ff"
@@ -911,14 +911,33 @@
     "schlafen": true
    },
    "licht": "schneckennacht",
-   "figuren": {},
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.72,
+      0,
+      2.0
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 12
+    },
+    "opa": {
+     "pos": [
+      0.72,
+      0,
+      2.0
+     ],
+     "ausdruck": "schlafen",
+     "richtung": -12
+    }
+   },
    "effekte": [
     {
      "typ": "meme",
      "stil": "label",
      "text": "GOOD SERVICE",
      "von": "S14~sleep-0.2",
-     "bis": 22.12,
+     "bis": 23.71,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffffff"
@@ -968,7 +987,7 @@
     {
      "typ": "goldstaub",
      "von": "S15~back",
-     "dauer": 0.43,
+     "dauer": 0.81,
      "pos": [
       0,
       3.4,
@@ -983,7 +1002,7 @@
      "stil": "label",
      "text": "TA-DAAA!",
      "von": "S15~back-0.25",
-     "bis": 24.17,
+     "bis": 25.78,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1055,7 +1074,7 @@
      "stil": "label",
      "text": "\"LIKE A ROCKET!\"",
      "von": "S16~very-0.2",
-     "bis": 26.22,
+     "bis": 28.13,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -1109,7 +1128,7 @@
      "stil": "label",
      "text": "SPEED: NO",
      "von": "S17~not-0.2",
-     "bis": 27.67,
+     "bis": 29.61,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1173,7 +1192,7 @@
      "stil": "label",
      "text": "\"ON YOUR LEFT!\"",
      "von": "S18~flower-0.15",
-     "bis": 29.42,
+     "bis": 31.89,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -1182,7 +1201,7 @@
      "typ": "oeffnen",
      "requisit": "km",
      "von": "S18~a-0.1",
-     "dauer": 1.43,
+     "dauer": 1.51,
      "weit": 1,
      "federn": false
     }
@@ -1234,7 +1253,7 @@
      "stil": "label",
      "text": "CLOSED",
      "von": "S19~shuts-0.15",
-     "bis": 32.07,
+     "bis": 34.18,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1297,7 +1316,7 @@
      "stil": "label",
      "text": "100% SLIME",
      "von": "S20~dried-0.2",
-     "bis": 33.82,
+     "bis": 36.35,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1369,7 +1388,7 @@
      "stil": "label",
      "text": "SO PRETTY",
      "von": "S21~painted-0.1",
-     "bis": 34.97,
+     "bis": 37.77,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff9ac4"
@@ -1450,7 +1469,7 @@
      "stil": "label",
      "text": "IT IS ON ME",
      "von": "S22~slime-0.3",
-     "bis": 36.42,
+     "bis": 39.66,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1501,7 +1520,7 @@
      "stil": "label",
      "text": "3 A.M.",
      "von": "S23~night-0.2",
-     "bis": 38.77,
+     "bis": 41.4,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ad8ff"
@@ -1561,7 +1580,7 @@
      "stil": "label",
      "text": "HELLO?",
      "von": "S24~outside-0.3",
-     "bis": 39.92,
+     "bis": 42.88,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1614,7 +1633,7 @@
      "stil": "label",
      "text": "ZZZZZ...",
      "von": "S25~asleep-0.25",
-     "bis": 41.67,
+     "bis": 44.53,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ad8ff"
@@ -1668,7 +1687,7 @@
      "stil": "label",
      "text": "STEPS: 0",
      "von": "S26~walking-0.3",
-     "bis": 42.82,
+     "bis": 45.95,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1718,7 +1737,7 @@
      "stil": "label",
      "text": "...WHO?",
      "von": "S27~who-0.03",
-     "bis": 44.57,
+     "bis": 47.62,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
