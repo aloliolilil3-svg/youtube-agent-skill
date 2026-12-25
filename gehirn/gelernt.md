@@ -87,3 +87,4 @@ Erfahrungen, Fallen und ihre Lösungen. Neueste unten.
 - 2026-12-24: Meme-Battles: eigene Quatsch-Kämpfer mit eigenem Namens-Sound bei jeder Namensnennung; keine Original-Tonspuren.
 - 2026-12-24: Sieben Referenz-Videos ausgewertet: Regel mit Zahl in Satz 1, Held bekommt das Schlechteste, eine sichtbare Zahl durch den Film, Schwäche ist der Schlüssel, stärkster Zug kostet etwas, nach dem Sieg noch eine Wendung (Regeln in studio/FORMAT.md)
 - 2026-12-24: Jede neue Geschichte braucht am Schluss eine richtig unerwartete Wendung, die alles umdreht (Regeln: FORMAT.md, Der Schluss-Twist)
+- 2026-12-25: 25.12.: Ball-Videos brauchen echte Schwerkraft: Flugbögen, Bälle drücken sich beim Aufprall zusammen, drehen sich, stapeln sich. Nie schweben oder gleiten lassen (Wunsch des Besitzers).

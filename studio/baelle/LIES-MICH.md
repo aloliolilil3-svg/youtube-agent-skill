@@ -9,7 +9,8 @@ Eigene Kategorie im Video-Ordner („Satisfying Balls“). Vorbild war nur das *
 4. Kurz vor dem Ende: Stille Spannung, dann der große Knall.
 5. **Schluss, den keiner erwartet** (Krone, kaputter Bildschirm, der Punkt gewinnt, endlose Schleife).
 6. Erstes Bild ist schon der Höhepunkt. Keine Stimme, keine Musik, kein fremdes Zeichen, 15–45 Sekunden, 60 Bilder/s.
-7. Keine grellen Blitze über den ganzen Schirm (`raus_bild` begrenzt sie).
+7. **Echte Schwerkraft** (Wunsch des Besitzers): Flugbögen, weicher Aufprall mit Stauchung (`federn`, `ball`), Drehung, kleine Bälle stapeln sich.
+8. Keine grellen Blitze über den ganzen Schirm (`raus_bild` begrenzt sie).
 
 **Bauen:** `bash studio/baelle/film.sh laser|ringe|seiten|wachsen ZIEL.mp4 [SAAT]` (Bild `baelle.c`, Schrift `schrift.py`, Töne `klang.py`; alles selbst gerechnet). Andere Saat = anderer Ablauf.
 Übersicht: `baelle FILM schrift.bin toene.txt 0 99999 60` gibt nur jedes 60. Bild aus.
