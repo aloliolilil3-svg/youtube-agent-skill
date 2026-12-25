@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { sm, sM, kap, ell, kiste, netz } from './sdf.js';
 const lin = (h) => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; };
-const PULLI = lin('#7d1020'), BUND = lin('#560a15'), JEANS = lin('#232a42'), SCHUH = lin('#e9e4da'), SOHLE = lin('#b9b2a6'), HAUT = lin('#d8a688'), WANGE = lin('#c9705f'), HAAR = lin('#1c1210'), INNEN = lin('#4a0a14');
+const PULLI = lin('#2b2d36'), BUND = lin('#1f2028'), JEANS = lin('#232a42'), SCHUH = lin('#e9e4da'), SOHLE = lin('#b9b2a6'), HAUT = lin('#d8a688'), WANGE = lin('#c9705f'), HAAR = lin('#1c1210'), INNEN = lin('#14151b');
 const spiegel = (x) => Math.abs(x);
 const falten = (x, y, z) => 0.0042 * Math.sin(34 * y - 16 * Math.abs(x) + 2.2 * Math.sin(11 * x + 9 * z)) * Math.max(0, 1 - Math.abs(y - 0.8) * 3.4) + 0.003 * Math.sin(44 * Math.abs(x) + 25 * y) * Math.max(0, 1 - Math.hypot(Math.abs(x) - 0.31, y - 0.77, z) * 7);
 const pulli = (x, y, z) => { const a = spiegel(x);
@@ -24,7 +24,7 @@ const kapuze = (x, y, z) => { const aus = sm(ell(x, y, z, [0, 0.205, -0.02], [0.
   const rand = sm(aus, ell(x, y, z, [0, 0.03, 0.0], [0.15, 0.07, 0.145]), 0.07); const inn = ell(x, y, z, [0, 0.2, 0.0], [0.15, 0.178, 0.17]); const loch = ell(x, y, z, [0, 0.188, 0.175], [0.118, 0.15, 0.16]);
   return sM(sM(rand, -inn, 0.02), -loch, 0.035) + 0.0022 * Math.sin(38 * y + 16 * z) * Math.min(1, Math.max(0, 0.14 - z) * 8); };
 export function mensch(logo) {
-  const g = new THREE.Group(), stoff = new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.62, clearcoat: 0.25, clearcoatRoughness: 0.4, sheen: 0.4, sheenRoughness: 0.6, sheenColor: new THREE.Color('#ff9a80') });
+  const g = new THREE.Group(), stoff = new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.62, clearcoat: 0.25, clearcoatRoughness: 0.4, sheen: 0.4, sheenRoughness: 0.6, sheenColor: new THREE.Color('#8a9ac0') });
   const leib = new THREE.Group(); g.add(leib); const dazu = (eltern, q, c, von, bis, h) => { const m = new THREE.Mesh(netz(q, von, bis, h, typeof c === 'function' ? c : () => c), stoff); m.castShadow = m.receiveShadow = true; eltern.add(m); return m; };
   dazu(leib, pulli, PULLI, [-0.44, 0.44, -0.3], [0.44, 1.24, 0.32], 0.01); dazu(leib, bund, BUND, [-0.24, 0.49, -0.25], [0.24, 0.64, 0.22], 0.012); dazu(g, jeans, JEANS, [-0.25, 0.04, -0.14], [0.25, 0.7, 0.55], 0.01); dazu(g, schuh, SCHUH, [-0.25, -0.01, 0.36], [0.25, 0.2, 0.7], 0.0085); dazu(g, sohle, SOHLE, [-0.25, -0.01, 0.36], [0.25, 0.06, 0.7], 0.007); dazu(leib, kordel, SCHUH, [-0.08, 0.89, 0.05], [0.08, 1.12, 0.15], 0.004);
   const K = new THREE.Group(); K.position.set(0, 1.13, -0.03); g.add(K);
