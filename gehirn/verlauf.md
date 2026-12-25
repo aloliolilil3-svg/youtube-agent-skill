@@ -229,3 +229,5 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-25 18:27 UTC: Film 301-snow-hare-2 geschickt.
 - 2026-12-25 18:38 UTC: Film 302-chameleon-1 geschickt.
 - 2026-12-25 18:47 UTC: Film 302-chameleon-2 geschickt.
+- 2026-12-25 19:00 UTC: Film 303-fake-snake-1 geschickt.
+- 2026-12-25 19:11 UTC: Film 303-fake-snake-2 geschickt.

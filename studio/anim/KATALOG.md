@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 106 · Requisit: 470 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 115 · Übergang: 5
+Stand: Ort: 108 · Requisit: 473 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 117 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -275,6 +275,38 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `bahnhof`, `statio
 |---|---|
 | `anzeige` | Abfahrtsanzeige (leuchtend, 2.4 × 0.6 m), z. B. „Zug fällt aus“ |
 | `stationsschild` | Stationsschild (3 × 0.6 m), ohne Text der Parameter „station“ |
+
+### `blattstrasse`
+
+Oben auf dem Riesenblatt: saftig grüner Boden (y 0) mit heller Mittelader als Straße nach hinten und Seitenadern, links und rechts bunte Häuschen, hinten die Blattspitze, dahinter Baum und Himmel. schaukelt 0..1 = Baum und Himmel kippen hin und her (das Blatt schwingt). biss = rechts fehlt ein großes rundes Stück Blatt mit angeknabbertem Haus. augen = die Blätter dahinter haben Augen. tanzt = sie tanzen. party = Wimpel.
+
+Art: **außen** · Standardlicht: `blatttag` · Aliase: `leaf_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schaukelt` | Zahl (≥ 0, ≤ 1) | `0` | Schaukeln |
+| `biss` | true/false | `false` | Rand angebissen |
+| `augen` | true/false | `false` | Blätter mit Augen |
+| `tanzt` | Zahl (≥ 0, ≤ 1) | `0` | Tanz |
+| `party` | true/false | `false` | Wimpelketten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `blumenberg`
 
@@ -1526,6 +1558,37 @@ Art: **außen** · Standardlicht: `llanonacht` · Aliase: `dirt_road_night` · K
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Weg mit Mond |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `laubbaum`
+
+Heller Baum voller Riesenblätter. Mitte frei, dort liegt ein dicker Ast (Oberkante y 0). augen = jedes Blatt hat Augen und Beinchen (lauter wandelnde Blätter). tanzt 0..1 = alle schaukeln und hüpfen im Takt. spitze = ganz oben: viel Himmel, kaum Blätter hinter der Mitte. leer = nur kahle Äste.
+
+Art: **außen** · Standardlicht: `blatttag` · Aliase: `leafy_tree` · Kamera bleibt im Raum: x -40…40, y -10…40, z -20…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `augen` | true/false | `false` | Blätter haben Augen |
+| `tanzt` | Zahl (≥ 0, ≤ 1) | `0` | Tanz |
+| `spitze` | true/false | `false` | Baumspitze |
+| `party` | true/false | `false` | Wimpelketten und bunte Lichter |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | auf dem Ast |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Ast von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -4198,6 +4261,20 @@ Große Block-Sonne (Ø 5 m) aus leuchtenden Würfeln; „oeffnen“ 0 = ganz, 1 
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | abgebissen |
 | `helligkeit` | Zahl (≥ 0, ≤ 4) | `1` | Licht |
 
+### `blattriese`
+
+Wandelndes Riesenblatt: ein aufrechtes sattgrünes Blatt (6 m hoch, 4.4 m breit, Füße y 0) mit Adern, großem Kopf unten in der Mitte (y 1.7, schaut zur Kamera +Z), sechs Blatt-Beinen und Häuschen auf den Adern. schwingt 0..1 = ganzes Blatt schaukelt links und rechts. biss 0..3 = angebissene Stellen am rechten Rand. oeffnen = Schaukeln hört auf (still). miene froh\|schock\|kaut. ton gruen\|hell\|gelb = Blattfarbe. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_leaf_insect`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `schwingt` | Zahl (≥ 0, ≤ 1) | `0.4` | schaukelt |
+| `biss` | ganze Zahl (≥ 0, ≤ 3) | `0` | Bissstellen |
+| `miene` | `froh` \\| `schock` \\| `kaut` | `froh` | Gesicht |
+| `ton` | `gruen` \\| `hell` \\| `gelb` | `gruen` | Blattfarbe |
+| `haeuser` | true/false | `true` | Häuschen |
+| `takt` | Zahl (≥ 0, ≤ 6.3) | `0` | Versatz im Schaukeln |
+
 ### `blattschule`
 
 Schulhaus aus einem großen grünen Blatt gebaut (3.6 m breit, 3.4 m hoch, Fuß y 0, Schild SCHOOL). oeffnen = es wird in runden Bissen von rechts nach links aufgegessen, bis nur noch die Tür steht. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `leaf_school`
@@ -4367,6 +4444,17 @@ Kleines Holzhaus (4 m breit) mit leuchtenden Fenstern, blickt nach +Z. Effekt �
 | `farbe` | Farbe | `#f2e2c0` | Wand |
 | `dach` | Farbe | `#c8402e` | Dach |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Dach weg |
+
+### `dave`
+
+Dave: ein ganz normales echtes Blatt (3 m hoch, Stiel y 0 steckt in einem Zweigstück), KEIN Gesicht, keine Beine. schaerpe = Bürgermeister-Schärpe mit Orden. hut = kleiner Zylinder. knospen 0..9 = hellgrüne Babyblätter um ihn herum, oeffnen = sie wachsen auf. sprechblase aus = nichts. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `real_leaf`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `schaerpe` | true/false | `true` | Schärpe mit Text MAYOR |
+| `hut` | true/false | `true` | Zylinder |
+| `knospen` | ganze Zahl (≥ 0, ≤ 9) | `0` | Babyblätter |
 
 ### `dezemberriese`
 
@@ -6858,6 +6946,14 @@ Rakete mit Flossen und Bullauge (optional mit Flamme). · Größe ≈ 2.6 m · H
 | `farbe2` | Farbe | `#e0403a` | Spitze und Flossen |
 | `hoehe` | Zahl (≥ 0.3, ≤ 30) | `2.6` | Höhe in m (Spielzeug: 0.5) |
 | `flamme` | true/false | `false` |  |
+
+### `randschere`
+
+Riesige Schere (2 m, aufrecht, Griffe unten y 0.3, rote Ringe) die von selbst schnippelt: schneidet falsche Bissspuren in den Blattrand. Kleine grüne Schnipsel fallen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `edge_scissors`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `rangkristall`
 
@@ -13335,6 +13431,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
 | `backerinnerung` | Erinnerung in der Wolken-Backstube: warmes Bernstein, wenig Farbe, Gesichter klar. | – |
 | `backhimmel` | Über den Wolken: violettblauer Sternenhimmel, warmes Ofenlicht, weiche Schatten. | – |
+| `blattabend` | Partyabend im Baum: Orange und Violett. | – |
+| `blatttag` | Heller Sommertag im Baum: Himmelblau, warme Sonne. | – |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
 | `drachenregen` | Erster Regen: kühles, helles Blaugrün, alles frisch und satt. | – |
 | `dschungelgefahr` | Schatten im Dschungel: dunkelgrün-blau, hartes Seitenlicht. | – |

@@ -1,0 +1,1996 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Somebody Is Eating My Street 🍃 Part 1",
+ "geschichte": "en/307-leaf-city-1",
+ "zufall": 3071,
+ "figuren": {
+  "leo": {
+   "name": "Finn",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "topfschnitt",
+   "haarfarbe": "#5a2a14",
+   "oberteil": "#ff5a4a",
+   "hose": "#2f5fb0",
+   "schuhe": "#ffffff",
+   "motiv": "rakete",
+   "motivfarbe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#e8a02a",
+   "hose": "#6a4a3a",
+   "extras": [
+    "schnurrbart",
+    "brille"
+   ],
+   "extra_farbe": "#e8e8e8",
+   "schuhe": "#3a2a1a"
+  },
+  "bue": {
+   "name": "Mayor",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "#1a1218",
+   "oberteil": "#2a3a8a",
+   "hose": "#1a2048",
+   "aermel": "lang",
+   "extras": [
+    "hut",
+    "krawatte"
+   ],
+   "extra_farbe": "#ffd24a",
+   "schuhe": "#1a1a24"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#b83a9a",
+   "hose": "#5a2a5a",
+   "unterteil": "rock",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#ffd24a",
+   "schuhe": "#3a2a1a"
+  },
+  "bae": {
+   "name": "Baker",
+   "haut": "hell",
+   "haare": "stoppeln",
+   "haarfarbe": "#5a3a1a",
+   "oberteil": "#ffffff",
+   "hose": "#5a6a7a",
+   "extras": [
+    "kochmuetze",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#3a2a1a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "blattstrasse",
+    "biss": true
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b2",
+     "typ": "blattriese",
+     "pos": [
+      2.95,
+      -0.45,
+      0.3
+     ],
+     "ton": "hell",
+     "miene": "kaut",
+     "haeuser": false,
+     "schwingt": 0,
+     "groesse": 0.8,
+     "richtung": -18
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.7,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY STREET!!!",
+     "von": 0.05,
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       2.7,
+       11.6
+      ],
+      "blick": [
+       1.45,
+       2.1,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "salat",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "biss": true
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0.4,
+      0,
+      2.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 40
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b2",
+     "typ": "blattriese",
+     "pos": [
+      2.95,
+      -0.45,
+      0.3
+     ],
+     "ton": "hell",
+     "miene": "kaut",
+     "haeuser": false,
+     "schwingt": 0,
+     "groesse": 0.8,
+     "richtung": -18
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "umschauen",
+     "von": "S02~thinks-0.2",
+     "dauer": 1.3,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YUMMY SALAD",
+     "von": "S02~salad-0.35",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.0,
+       2.5,
+       9.4
+      ],
+      "blick": [
+       1.9,
+       1.8,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinsalat",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "blattstrasse"
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "jubeln",
+     "von": "S03~not-0.15",
+     "dauer": 1.0,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT SALAD!!!",
+     "von": "S03~not-0.15",
+     "bis": 4.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blatt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "laubbaum"
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "blattriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwingt": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT'S AN ANIMAL",
+     "von": "S04~walking-0.2",
+     "bis": 7.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       14.6
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beine",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "laubbaum"
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "blattriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwingt": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 2 3 4 5 6",
+     "von": "S05~six-0.3",
+     "bis": 8.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.5,
+       8.6
+      ],
+      "blick": [
+       0.2,
+       1.5,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schwenk_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geheim",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "blattstrasse"
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 14
+    },
+    "bue": {
+     "pos": [
+      0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "umschauen",
+     "von": "S06-0.1",
+     "dauer": 1.5,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHHH",
+     "von": "S06~know-0.3",
+     "bis": 10.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "job",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "blattstrasse"
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "bue": {
+     "pos": [
+      -0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      0.5,
+      0,
+      2.2
+     ],
+     "text": "JOB: LEAF",
+     "breite": 1.5,
+     "hoehe": 2.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "nicken",
+     "von": "S07~job-0.3",
+     "dauer": 1.3,
+     "ausdruck": "stolz"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sei",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "blattstrasse"
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    },
+    "bae": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "jubeln",
+     "von": "S08-0.03",
+     "dauer": 0.9,
+     "ausdruck": "konzentriert"
+    },
+    {
+     "wer": "bae",
+     "was": "jubeln",
+     "von": "S08+0.03",
+     "dauer": 0.9,
+     "ausdruck": "konzentriert"
+    },
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S08",
+     "dauer": 0.9,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VERY LEAF",
+     "von": "S08~leaf-0.2",
+     "bis": 13.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwingt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "laubbaum"
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "blattriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwingt": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "← WHOOSH →",
+     "von": "S09~swings-0.3",
+     "bis": 15.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       15.4
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "linksrechts",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "schaukelt": 1
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "bae": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "winken",
+     "von": "S10-0.03",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "bae",
+     "was": "winken",
+     "von": "S10",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S10",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFT… RIGHT…",
+     "von": "S10-0.1",
+     "bis": 16.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wind",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "schaukelt": 1
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "pusten",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S11-0.03",
+     "dauer": 0.9,
+     "ausdruck": "pusten"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FFFFFFF",
+     "von": "S11~wind-0.2",
+     "bis": 17.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gruen",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "schaukelt": 1
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S12~green-0.3",
+     "dauer": 1.3,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO TALENTED",
+     "von": "S12~green-0.2",
+     "bis": 19.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtgespielt",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "schaukelt": 1
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.5,
+      0,
+      3.0
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 10
+    },
+    "leo": {
+     "pos": [
+      0.6,
+      0,
+      3.2
+     ],
+     "ausdruck": "besorgt",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S13~acting-0.4",
+     "dauer": 1.3,
+     "ausdruck": "schwindelig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEASE STOP",
+     "von": "S13~acting-0.2",
+     "bis": 20.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rand",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "laubbaum"
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "blattriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwingt": 0.3,
+     "biss": 3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUCH?",
+     "von": "S14~bitten-0.3",
+     "bis": 22.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.8,
+       4.0,
+       10.4
+      ],
+      "blick": [
+       1.0,
+       3.6,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "falsch",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "biss": true
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "bue": {
+     "pos": [
+      -0.3,
+      0,
+      2.8
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "winken",
+     "von": "S15-0.03",
+     "dauer": 1.0,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "100% FAKE",
+     "von": "S15~fake-0.2",
+     "bis": 23.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.5,
+       9.2
+      ],
+      "blick": [
+       0.4,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schere",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "biss": true
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "bae": {
+     "pos": [
+      -0.6,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sr",
+     "typ": "randschere",
+     "pos": [
+      0.75,
+      0,
+      2.2
+     ]
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bae",
+     "was": "winken",
+     "von": "S16~scissors-0.4",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIP SNIP",
+     "von": "S16~scissors-0.3",
+     "bis": 25.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "biss": true
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.9,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 20
+    },
+    "bae": {
+     "pos": [
+      0.1,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "angstsprung",
+     "von": "S17~real-0.3",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT MY WORK",
+     "von": "S17~real-0.25",
+     "bis": 27.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.5,
+       9.2
+      ],
+      "blick": [
+       0.3,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baeckerei",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "biss": true
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "bae": {
+     "pos": [
+      0.25,
+      0,
+      2.4
+     ],
+     "ausdruck": "heulen",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "b2",
+     "typ": "blattriese",
+     "pos": [
+      2.95,
+      -0.45,
+      0.3
+     ],
+     "ton": "hell",
+     "miene": "kaut",
+     "haeuser": false,
+     "schwingt": 0,
+     "groesse": 0.8,
+     "richtung": -18
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bae",
+     "was": "panikarme",
+     "von": "S18~chewing-0.2",
+     "dauer": 1.6,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY CROISSANTS!!!",
+     "von": "S18~bakery-0.35",
+     "bis": 29.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       2.6,
+       11.2
+      ],
+      "blick": [
+       1.55,
+       2.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "biss": true
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "b2",
+     "typ": "blattriese",
+     "pos": [
+      2.95,
+      -0.45,
+      0.3
+     ],
+     "ton": "hell",
+     "miene": "schock",
+     "schwingt": 0,
+     "groesse": 0.8,
+     "haeuser": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…OH.",
+     "von": "S19~looks-0.15",
+     "bis": 30.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.7,
+       2.0,
+       7.6
+      ],
+      "blick": [
+       2.85,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sechs",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "laubbaum"
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "b2",
+     "typ": "blattriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ton": "hell",
+     "miene": "schock",
+     "schwingt": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "6 LEGS?!",
+     "von": "S20~six-0.2",
+     "bis": 32.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.7,
+       9.0
+      ],
+      "blick": [
+       0.1,
+       1.6,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auch",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "laubbaum"
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "blattriese",
+     "pos": [
+      -2.35,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwingt": 0.3,
+     "biss": 3,
+     "miene": "schock",
+     "groesse": 0.72
+    },
+    {
+     "id": "b2",
+     "typ": "blattriese",
+     "pos": [
+      2.35,
+      0,
+      0
+     ],
+     "ton": "hell",
+     "miene": "schock",
+     "schwingt": 0.3,
+     "groesse": 0.72,
+     "takt": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S21~walking-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT. WHAT?!",
+     "von": "S21~also-0.2",
+     "bis": 34.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       17.0
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echtgedacht",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "laubbaum"
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "b2",
+     "typ": "blattriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ton": "hell",
+     "miene": "froh",
+     "schwingt": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "\"SORRY, BRO\"",
+     "von": "S22~thought-0.1",
+     "bis": 36.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       10.2
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "blattstrasse"
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "bue": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "facepalm",
+     "von": "S23~cried-0.25",
+     "dauer": 1.1,
+     "ausdruck": "heulen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bestertag",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "blattstrasse"
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "bue": {
+     "pos": [
+      -0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      0.5,
+      0,
+      2.2
+     ],
+     "text": "BEST LEAF 5/5",
+     "breite": 1.5,
+     "hoehe": 2.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "jubeln",
+     "von": "S24-0.1",
+     "dauer": 1.4,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S24~best",
+     "dauer": 0.9,
+     "pos": [
+      -0.6,
+      2.6,
+      3
+     ],
+     "farbe": "#ffd24a",
+     "anzahl": 34,
+     "radius": 1.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vogel",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "laubbaum"
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "riesenvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S25~bird-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIRD!!!",
+     "von": "S25~bird-0.15",
+     "bis": 40.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       15.0
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "richtig",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "schaukelt": 1
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    },
+    "bue": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "jubeln",
+     "von": "S26~did-0.3",
+     "dauer": 1.4,
+     "ausdruck": "konzentriert"
+    },
+    {
+     "wer": "bue",
+     "was": "jubeln",
+     "von": "S26~did-0.2",
+     "dauer": 1.4,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S26~did-0.1",
+     "dauer": 1.4,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST LEAVES HERE",
+     "von": "S26~right-0.4",
+     "bis": 41.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "li",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "laubbaum"
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "blattriese",
+     "pos": [
+      1.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwingt": 1,
+     "groesse": 0.75
+    },
+    {
+     "id": "vo",
+     "typ": "riesenvogel",
+     "pos": [
+      -3.0,
+      0,
+      -2.4
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "richtung": 40
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFT… RIGHT…",
+     "von": "S27-0.1",
+     "bis": 43.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       16.0
+      ],
+      "blick": [
+       -0.2,
+       3.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wiewind",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "blattstrasse",
+    "schaukelt": 1
+   },
+   "licht": "blatttag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "jubeln",
+     "von": "S28-0.03",
+     "dauer": 1.0,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO GOOD",
+     "von": "S28~wind-0.2",
+     "bis": 43.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stille",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "laubbaum"
+   },
+   "licht": "blatttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "br",
+     "typ": "blattriese",
+     "pos": [
+      1.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwingt": 1,
+     "groesse": 0.75
+    },
+    {
+     "id": "vo",
+     "typ": "riesenvogel",
+     "pos": [
+      -3.0,
+      0,
+      -2.4
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "richtung": 62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO WIND",
+     "von": "S29~stopped-0.2",
+     "bis": "S29.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…WE ARE SO DEAD",
+     "von": "S29.ende+1.0",
+     "bis": "S29.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       16.4
+      ],
+      "blick": [
+       -0.2,
+       3.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S29.ende+0.7",
+     "kamera": {
+      "pos": [
+       -1.9,
+       4.4,
+       7.2
+      ],
+      "blick": [
+       -2.4,
+       4.2,
+       -2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
