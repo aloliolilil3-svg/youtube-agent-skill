@@ -524,6 +524,19 @@ Blöcken. Alles dazu (Stil, Ton, Ablauf, nächste Länder): `studio/legenden/LIE
 Gruselmusik, immer passende Geräusche. Folgen entstehen automatisch, ohne Nachfrage. El Silbón (130) ist dieselbe Art
 Geschichte in Blockart; sein Pfiff (`silbon`, `silbon_fern`, `silbon_nah`) kommt jedes Mal, wenn sein Name fällt.
 
+## Jedes Land unverwechselbar (Wunsch des Besitzers, 25.12.2026) – Pflicht für jede Legende
+
+„Baue zu jedem Land auch den Akzent mit ein oder sonst etwas, wo man das Land erkennt. Es muss speziell sein, jedes einzelne Video.“
+Jede Folge bekommt ein eigenes **Länder-Paket**. Man muss das Land auch ohne Text erkennen – ohne Bild am Klang, ohne Ton am Bild:
+1. **Akzent:** Die Erzählstimme spricht Englisch mit leichtem, echtem Akzent des Landes (nur freie Computer-Stimmen als Vorbild,
+   nie eine echte Person). Immer gut verständlich, nie als Witz. Gibt es keine passende Stimme, zählen Punkt 2–4 doppelt.
+2. **Worte aus dem Land:** 1–2 echte Worte in der Landessprache, richtig ausgesprochen, groß im Bild, mit Bedeutung.
+3. **Musik des Landes:** eigene Gruselmusik mit einem typischen Instrument (selbst gebaut, keine fremde Aufnahme).
+4. **Bild des Landes:** mindestens drei Dinge, die es nur dort gibt (Bauweise, Kleidung, Pflanzen, Fahrzeug, Muster) – das erste
+   spätestens bei Sekunde 5. Eigene Farbwelt je Folge.
+5. **Etwas, das keine andere Folge hat:** eigene Erzähl-Idee oder Bild-Idee (Beispiel Indien: Maske mit Mamas Gesicht).
+Respekt: keine Spott-Klischees, keine heiligen Zeichen als Deko oder Gag.
+
 ## Bereiche im Video-Ordner (Wunsch des Besitzers, 24.12.2026)
 
 Jedes neue Video kommt in den einen Ordner (Link bleibt gleich) **und in seinen Bereich**: Blockstorys · Gruselstorys ·
