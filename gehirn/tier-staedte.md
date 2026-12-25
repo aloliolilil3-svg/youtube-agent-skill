@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 25.12., 18:35 UTC:** geschickt und im Ordner: 294, 296, 297, 298, 299, 300, 301 (je 2 Teile). In der Rechen-Schlange: 302 Chamäleon 1 + 2, danach 303 Raupe 1 + 2 (Stimmen fertig). 305 Gecko: Bausteine und Szenen fertig, Stimmen folgen. Danach: Pfau, wandelndes Blatt, Schnecken-Stadt.
+**Stand 25.12., 19:00 UTC:** geschickt und im Ordner: 294, 296, 297, 298, 299, 300, 301, 302 (je 2 Teile). In der Rechen-Schlange: 303 Raupe 1 + 2, 305 Gecko 1. 306 Pfau: Bausteine und Szenen fertig, Stimmen folgen. Danach: wandelndes Blatt, Schnecken-Stadt.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -28,6 +28,7 @@
 - **302 Chamäleon:** Leute = Spiegel-Kristalle in der Haut. Ruhig = alle eng beieinander (grün), wütend = alle weit auseinander (rot). Umarmen verboten. Er versteckt sich nicht, er zeigt Gefühle. Augen einzeln, Zunge etwa doppelt so lang wie der Körper. Wende: das „Spiegelbild“ winkt zuerst; beide Chamäleons waren nur rot, weil das andere rot war. Schluss: Mama nimmt den falschen Jungen mit.
 - **303 Raupe als falsche Schlange:** Kommt der Vogel, rennt die ganze Stadt nach vorn, vorn wird es dick, zwei große Augen gehen auf: Schlange! Danach die Puppe: alles wird Suppe (nicht alles: Omas Klavier bleibt), die Bauanleitung für Flügel lag seit dem Ei bereit. Schluss: Auch der Vogel ist verkleidet, drin steckt eine zweite Raupe, die Angst vor der Schlange hatte.
 - **305 Gecko wirft den Schwanz ab:** Wir wohnen auf dem billigen Schwanz. Kommt die Katze, wirft er ihn ab, und der Schwanz muss 30 Minuten tanzen (Oma springt, der Bäcker macht Saltos). Teil 2: Kiste mit elf Schwänzen, Opa war „nur Milch holen“. Der Gecko kommt zurück, aber um den Schwanz zu FRESSEN; die Katze faucht ihn weg, sie wollte uns nie essen: Sie hat eine Eintrittskarte für die Show.
+- **306 Pfau, Stadt auf dem Schwanz:** Jedes Auge ist ein Haus. Ist er verliebt, steht die ganze Stadt senkrecht (Bett an der Wand, Suppe als Hut) und wird 25-mal pro Sekunde geschüttelt. Im August fällt alles ab, genau dann dreht sie den Kopf. Teil 2: Schwanz mit Klebeband, Lichter schreiben HELP statt HELLO; sie ist eine Gartenfigur für 19 Dollar, der Wind hat ihren Kopf gedreht. Er wusste es: „But she never walks away.“ Die echte Henne kam jeden Abend, aber nur wegen der Suppe.
 - Danach: Pfau, Wandelndes Blatt, Schnecken-Stadt.
 
 ## Quellen Oktopus (294)
@@ -60,3 +61,9 @@ Schlangen-Trick (vordere Glieder aufblähen, Augenflecken): [National Geographic
 ## Quellen Gecko (305)
 - Abgeworfener Schwanz tanzt bis zu 30 Minuten, mit Sprüngen und Überschlägen; Gecko kommt manchmal zurück und frisst ihn: [National Geographic](https://www.nationalgeographic.com/science/article/the-dance-of-the-disembodied-gecko-tail), [Scientific American](https://www.scientificamerican.com/blog/news-blog/tails-win-gecko-tails-dance-to-avoi-2009-09-14/), [Live Science](https://www.livescience.com/5684-severed-lizard-tail-mind.html)
 - Der neue Schwanz hat Knorpel statt Knochen: [NIH](https://www.nih.gov/news-events/nih-research-matters/lizard-tails-give-clues-cartilage-formation), [PMC](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6904483/)
+
+## Quellen Pfau (306)
+- Der Hahn schüttelt den Schwanz etwa 25-mal pro Sekunde (25,6 Hz): [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4847759)
+- Etwa 165 bis 170 Augen im Rad: [Studie](https://agris.fao.org/search/en/records/65dfb3f70f3e94b9e5db8119)
+- Hennen schauen selten hin, und wenn, dann vor allem auf den unteren Teil: [NBC News](https://www.nbcnews.com/id/wbna52569657), [Science News](https://sciencenews.org/?p=7392)
+- Der Schwanz fällt jedes Jahr ab und wächst über Monate nach: [San Diego Zoo](https://animals.sandiegozoo.org/node/197), [HowStuffWorks](https://animals.howstuffworks.com/birds/peacock-feathers.htm)
