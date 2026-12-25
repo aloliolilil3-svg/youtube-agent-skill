@@ -169,6 +169,7 @@ NAMEN = {
     "indien_teppich": "eigene Gruselmusik für Indien: schnarrender Bordun, gezogene Sitar-Töne, leise Tabla (Teppich, beliebig lang)",
     "karibik_teppich": "eigene Gruselmusik für die Karibik: Güira, Tambora und verstimmte Gitarre in Zeitlupe (Teppich, beliebig lang)",
     "brasilien_teppich": "eigene Gruselmusik für Brasilien: Berimbau, Caxixi-Rassel und ferne Surdo-Trommel (Teppich, beliebig lang)",
+    "italien_teppich": "eigene Gruselmusik für Italien: Mandoline mit Zitter-Anschlag, Tamburello und atmendes Akkordeon (Teppich)",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -2750,6 +2751,53 @@ def _brasilien_teppich(k, n):
             u = np.arange(m) / RATE
             _lege_kreis(surdo, np.sin(2 * np.pi * np.cumsum(66 + 26 * np.exp(-u / 0.05)) / RATE) * np.exp(-u / 0.26) * np.clip(u / 0.002, 0, 1), int((q + ab) * n / takte) % n, 0.0, a)
     return 0.035 * bass + _hall_kreis(0.34 * bogen + 0.34 * rassel + 0.085 * surdo, 2.8, 0.45, hell=0.3, samen=98)
+
+
+@_teppich("italien_teppich")
+def _italien_teppich(k, n):
+    # Eigene Gruselmusik für Italien (25.12.2026): Mandoline mit Zitter-Anschlag (Moll, sehr langsam), Tamburello mit Schellen im
+    # taumelnden 6/8-Schritt und ein tiefes Akkordeon, das atmet. Eigene Töne und eigener Rhythmus, kein fremdes Stück.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    atem = np.zeros((n, 2))
+    for hz, a in ((110.0, 0.7), (130.8, 0.5), (164.8, 0.5), (174.6, 0.22), (220.0, 0.3)):
+        for cent, pos in ((-9, -0.4), (9, 0.4)):
+            f = _kreis_hz(hz * 2 ** (cent / 1200), n)
+            ph = 2 * np.pi * f * t + rng.uniform(0, 6.28)
+            atem += _pan(a * sum(np.sin(r * ph) / r ** 1.3 for r in (1, 2, 3, 4, 5)), pos)
+    fa = _kreis_hz(0.21, n)
+    atem *= (0.55 + 0.45 * np.sin(2 * np.pi * fa * t))[:, None]
+    mando, trommel, schelle = np.zeros((n, 2)), np.zeros((n, 2)), np.zeros((n, 2))
+    takte = max(1, round(n / RATE / 2.6))
+    weise = ((0.0, 440.0, 1.0, 0.5), (0.5, 415.3, 0.8, 0.16), (0.6667, 440.0, 0.8, 0.3), (0.0, 523.3, 1.0, 0.5), (0.5, 493.9, 0.8, 0.16),
+             (0.6667, 415.3, 0.9, 0.3), (0.0, 349.2, 1.0, 0.45), (0.5, 329.6, 0.9, 0.45), (0.0, 329.6, 0.7, 0.2))
+    gruppen = (weise[0:3], weise[3:6], weise[6:8], weise[8:9])  # jeder vierte Takt fast leer: da horcht man
+    for q in range(takte):
+        for ab, hz, a, lang in gruppen[q % 4]:
+            schlaege = max(2, int(lang * 2.6 * 11))  # Tremolo: schneller Anschlag auf und ab
+            for s in range(schlaege):
+                m = int(0.42 * RATE)
+                u = np.arange(m) / RATE
+                y = np.zeros(m)
+                for r in range(1, 10):
+                    for schief in (0.9985, 1.0015):  # Doppelsaite, leicht verstimmt
+                        y += np.sin(2 * np.pi * hz * schief * r * u) / r ** 0.95 * np.exp(-u / (0.2 / (1 + 0.22 * r)))
+                huelle = 0.45 + 0.55 * np.sin(np.pi * (s + 0.5) / schlaege)
+                start = int((q + ab) * n / takte + s * RATE / 11.0 + rng.uniform(0, 0.006) * RATE)
+                _lege_kreis(mando, 0.2 * y * np.clip(u / 0.0015, 0, 1) * np.clip((0.42 - u) / 0.05, 0, 1), start % n, 0.25, a * huelle * (1.0 if s % 2 == 0 else 0.7))
+        for i, a in enumerate((1.0, 0.0, 0.35, 0.7, 0.0, 0.45)):
+            if q % 4 == 3 and i:
+                continue
+            if a:
+                m = int(0.45 * RATE)
+                u = np.arange(m) / RATE
+                fell = np.sin(2 * np.pi * np.cumsum(118 + 50 * np.exp(-u / 0.03)) / RATE) * np.exp(-u / 0.12) * np.clip(u / 0.0015, 0, 1)
+                _lege_kreis(trommel, fell, int((q + i / 6) * n / takte) % n, -0.15, a)
+            m = int(0.22 * RATE)
+            u = np.arange(m) / RATE
+            blech = sum(np.sin(2 * np.pi * hz * u + rng.uniform(0, 6.28)) for hz in (3150.0, 4230.0, 5480.0, 6710.0)) * np.exp(-u / 0.06) * np.clip(u / 0.002, 0, 1)
+            _lege_kreis(schelle, 0.22 * blech, int((q + i / 6) * n / takte) % n, -0.45, 0.35 + 0.4 * a)
+    return 0.03 * atem + _hall_kreis(0.3 * mando + 0.13 * trommel + 0.1 * schelle, 2.6, 0.42, hell=0.35, samen=99)
 
 
 @_teppich("grillen_teppich")
