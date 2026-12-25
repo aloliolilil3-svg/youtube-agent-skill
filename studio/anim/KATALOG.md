@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 108 · Requisit: 473 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 117 · Übergang: 5
+Stand: Ort: 111 · Requisit: 477 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 119 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -219,6 +219,32 @@ Art: **außen** · Standardlicht: `pfautag` · Aliase: `feather_street` · Kamer
 **Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
 
 _keine_
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `badmuschel`
+
+Innen in der goldenen Riesenmuschel: schimmernde Perlmutt-Höhle mit runden Rippen, überall Badewannen voll Schaum (zwei Reihen, neun Stück), Handtücher und Gummienten, Mitte vorn frei (Boden y 0). Hinten Sonnenlicht durch die Öffnung.
+
+Art: **innen** · Standardlicht: `muscheltag` · Aliase: `shell_bathrooms` · Kamera bleibt im Raum: x -9…9, y 0.1…14, z -9…24
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Höhle von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -2282,6 +2308,64 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `master_temple`, `bergte
 |---|---|
 | `hintertuer` | kleine Hintertür |
 | `totale` | Hof mit Pagode |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `muschelstrand`
+
+Weiter heller Sandstrand (Boden y 0, Mitte frei), hinten türkises Meer mit Schaum, links und rechts Palmen, Muscheln und Seesterne. muell = Strandmüll liegt herum (Flasche, Deckel, Strohhalme, Entchen).
+
+Art: **außen** · Standardlicht: `muscheltag` · Aliase: `shell_beach` · Kamera bleibt im Raum: x -40…40, y 0.1…40, z -20…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `muell` | true/false | `false` | Strandmüll |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Strand von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `muschelstrasse`
+
+Oben auf der Behausung (Boden y 0), bunte Häuschen, dahinter tief unten Strand und Meer. art rosa = rosa-weiß geringeltes Schneckenhaus mit Spitze hinten. art dose = silberner Dosenboden mit rotem Rand und Lasche, Häuser schief. art gold = goldene Muschel mit weißem Balkongeländer, viel Platz, Springbrunnen. eng = Häuser stehen dicht aneinander gequetscht. gepackt = Kisten und Koffer stehen bereit.
+
+Art: **außen** · Standardlicht: `muscheltag` · Aliase: `shell_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `art` | `rosa` \\| `dose` \\| `gold` | `rosa` | Untergrund |
+| `eng` | true/false | `false` | gequetscht |
+| `gepackt` | true/false | `false` | Umzugskisten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -4577,6 +4661,23 @@ Große Einladungskarte (2.4 × 2.9 m, Mitte y 1.6, Blick +Z): PARTY! 12 friends,
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `text` | Text | `12 FRIENDS` | zweite Zeile |
 
+### `einsiedler`
+
+Riesiger Einsiedlerkrebs, Blick zur Kamera (+Z), Füße y 0, Augen y 2.0, mit Haus 4.4 m hoch, 4 m breit. schale = schnecke\|dose\|tasse\|latsche\|ohne (ohne: man sieht den weichen rosa Kringel-Bauch mit gepunkteter Unterhose). farbe = Farbe des Schneckenhauses. haeuser = kleine Stadt oben drauf. klemmt = zappelt, das Haus ist zu eng und quietscht. leer = nur die Behausung liegt am Boden (Krebs versteckt oder weg). oeffnen = springt im Bogen nach rechts aus dem Haus (Haus bleibt stehen). miene froh\|schock\|traurig. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_hermit_crab`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `schale` | `schnecke` \\| `dose` \\| `tasse` \\| `latsche` \\| `ohne` | `schnecke` | Behausung |
+| `farbe` | `rosa` \\| `blau` \\| `gelb` \\| `lila` \\| `gruen` \\| `gold` | `rosa` | Farbe |
+| `haut` | `orange` \\| `rot` \\| `blau` \\| `lila` | `orange` | Krebsfarbe |
+| `haeuser` | true/false | `true` | Stadt auf dem Haus |
+| `klemmt` | true/false | `false` | klemmt fest |
+| `leer` | true/false | `false` | nur das Haus, kein Krebs (leer oder versteckt) |
+| `geht` | true/false | `false` | Beine laufen |
+| `miene` | `froh` \\| `schock` \\| `traurig` | `froh` | Gesicht |
+| `blick` | Zahl (≥ -1, ≤ 1) | `0` | schaut links/rechts |
+
 ### `eis`
 
 Eistüte mit ein bis drei bunten Kugeln. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `eistuete`, `ice_cream`, `eiscreme`
@@ -6414,6 +6515,16 @@ Goldenes heiliges Buch (1.2 m breit), zum Betrachter geneigt; „oeffnen“ blä
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | offen |
 | `farbe` | Farbe | `#c8352c` | Einband |
 
+### `leermuschel`
+
+Die riesige goldene Traummuschel (5.6 m hoch), Öffnung vorn links der Mitte (x -0.6 y 1.7, 3 m breit, dunkel). glanz = Glitzersterne. oeffnen = im Dunkeln gehen zwei weiße Augen auf und ein Holzschild OCCUPIED klappt vor die Öffnung. gast = statt Schild steht ein winziger blauer Krebs mit Badehaube in der Öffnung. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `big_empty_shell`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `gast` | true/false | `false` | winziger Krebs statt Schild |
+| `glanz` | true/false | `true` | Glitzer |
+
 ### `lehmmenschen`
 
 Gruppe winziger Menschen aus Lehm (0.42 m) mit Punkt-Augen, in Reihen. „leben“ 0 = steife Figuren, 1 = sie hüpfen und winken (mit „oeffnen“ werden sie nacheinander lebendig: springen hoch und bekommen helle Augen). „frieren“ = sie zittern eng beisammen und werden blau. Ursprung = Boden. · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `mud_people`, `clay_people`
@@ -7266,6 +7377,16 @@ Schwebender Kugelfisch (schlank 4.4 m lang, aufgepumpt 5.6 m Kugel mit Stacheln,
 | `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick seitlich |
 | `schielt` | Zahl (≥ 0, ≤ 1) | `0.6` | wie stark die Augen einzeln wandern |
 | `drehwinkel` | Zahl (≥ -720, ≤ 720) | `180` | Drehung bei treibt drehen (Grad) |
+
+### `riesenmoewe`
+
+Riesige weiße Möwe (6 m hoch, Füße y 0, Kopf y 4.7, Blick +Z), graue Flügel, gelber Schnabel mit rotem Punkt. miene hungrig\|ekel\|froh\|schlaf. oeffnen = Flügel ausgebreitet und Schnabel auf. koffer = trägt links einen kleinen roten Koffer am Flügel. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_seagull`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `hungrig` \\| `ekel` \\| `froh` \\| `schlaf` | `hungrig` | Gesicht |
+| `koffer` | true/false | `false` | Koffer |
 
 ### `riesenmotte`
 
@@ -8646,6 +8767,14 @@ Wandtafel voller Uhren (eckig, rund, Sonne, Kuckucksuhr, Regulator), deren Sekun
 | `brett` | true/false | `false` | Holzbrett als Hintergrund (sonst hängen die Uhren frei, z. B. vor einer Wand) |
 | `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der sie stehen bleibt (Zeit angehalten; 0 = nie) |
 | `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der sie wieder tickt (0 = bleibt stehen) |
+
+### `umzugsherd`
+
+Roter Küchenherd zum Tragen (1.2 m breit, 1.1 m hoch, Unterkante y 0) mit Topf oben drauf, wackelt beim Umzug. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `moving_stove`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `verbotsschild`
 
@@ -13482,6 +13611,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `maullicht` | Im Katzenmaul: rosa Dämmerlicht von vorn. | – |
 | `mitternachtszimmer` | Kinderzimmer um Mitternacht: kleine Lampe an, Fenster schwarzblau, Gesichter gut lesbar. | – |
 | `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |
+| `muschelabend` | Sonnenuntergang am Strand: Orange, Rosa, Violett. | – |
+| `muscheltag` | Strahlender Strandtag: tiefes Himmelblau, warme Sonne. | – |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
 | `nachtfahrt` | Fluss unter der Erde: tiefes Blau, kühles Streiflicht, Gesichter gut lesbar, Gold leuchtet. | – |
 | `neonabend` | Neon-Look: lila-pinker Abendhimmel, warmes Gold auf den Gesichtern, pinke und blaue Leuchtkanten (Arena, Turnier). | – |
