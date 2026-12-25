@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 111 · Requisit: 477 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 119 · Übergang: 5
+Stand: Ort: 113 · Requisit: 480 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 121 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2945,6 +2945,35 @@ Art: **außen** · Standardlicht: `schlangenbauchlicht` · Aliase: `inside_the_s
 
 _keine_
 
+### `schneckenstrasse`
+
+Oben auf dem Schneckenhaus (Boden y 0, Mitte frei): braun-cremefarbene Rillen, bunte Häuschen. hinten = zaun (riesige weiße Latten) \| salat (riesige Salatköpfe) \| tomaten (riesige Tomaten) \| himmel (im Flug: Wolken sausen vorbei, der ganze Garten dreht sich im Purzelbaum um die Stadt). schlafen = Fensterläden zu, Zzz über den Dächern.
+
+Art: **außen** · Standardlicht: `schneckentag` · Aliase: `snail_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hinten` | `zaun` \\| `salat` \\| `tomaten` \\| `himmel` | `zaun` | Hintergrund |
+| `schlafen` | true/false | `false` | alle schlafen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `schneegasse`
 
 Gasse im Winterstädtchen, Blick nach hinten: bunte Häuser links und rechts (x ±3.4 bis ±8), in der Mitte 6 m frei, hinten Holzbrücke (z −17) und Tannenwald am Hügel. ansicht wand = große Hauswand mit offenem Fenster im 4. Stock (Fensterbrett y 9.0, x 1.3, z 0). dunkel = von hinten nach vorn eingefroren und finster. schnee = 0 kahl, 1 dick verschneit. Omas Haus ist das vorderste rechts (oma = Licht an).
@@ -4031,6 +4060,36 @@ Art: **außen** · Standardlicht: `neonabend` · Aliase: `cloud_wall` · Kamera 
 
 _keine_
 
+### `zaungarten`
+
+Zwei Gärten nebeneinander (Boden y 0), dazwischen der weiße Lattenzaun genau bei x 0 (läuft leicht schräg von x 1, z 2.7 nach hinten links; Kamera von links, x -3.5, zeigt ihn am besten): links Salatbeete und rosa Haus, rechts Tomatenstöcke und blaues Haus. seite links/rechts verschiebt alles so, dass nur dieser Garten in der Mitte liegt (Zaun am Rand). angefressen = Salatköpfe vorn sind nur noch Stummel, Tomaten angeknabbert. hochzeit = kein Zaun mehr, Blumenbogen in der Mitte hinten (0,-3), weiße Stühle, Girlanden, Blütenblätter fallen.
+
+Art: **außen** · Standardlicht: `schneckentag` · Aliase: `fence_garden` · Kamera bleibt im Raum: x -30…30, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `seite` | `beide` \\| `links` \\| `rechts` | `beide` | Ausschnitt |
+| `angefressen` | true/false | `false` | Beete angeknabbert |
+| `hochzeit` | true/false | `false` | ohne Zaun, Fest |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | beide Gärten |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `zungenspitze`
 
 Oben auf der rosa, nassen Zungenspitze des Riesenchamäleons (Mitte y 0, rund, 4 m Radius): Schultafel hinten (z -1.6) und zwei Schulbänke; die Zunge führt nach hinten weg. tempo = Dschungel-Streifen sausen vorbei (0 = steht).
@@ -5025,6 +5084,15 @@ Uralte Steintür (Rahmen 4 m breit, 4.4 m hoch, Blick +Z) mit eingemeißeltem sc
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `klopft` | true/false | `false` | bebt |
 | `glut` | Farbe | `#a070ff` | Licht dahinter |
+
+### `gartenhand`
+
+Riesige Menschenhand mit Gartenhandschuh, kommt von oben (Fingerspitzen bei y 0 = Ansatzpunkt, Finger zeigen nach unten, Arm geht bis y 20 nach oben). art dame = gelber Handschuh mit rosa Blümchen-Ärmel, art herr = grüner Handschuh mit rot kariertem Ärmel und Tomatenflecken. offen 0..1 = greift zu (Finger schließen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `garden_hand`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `dame` \\| `herr` | `dame` | wem die Hand gehört |
 
 ### `gartentor`
 
@@ -7827,6 +7895,15 @@ Schmetterlingsnetz am langen Stiel. · Größe ≈ 1.4 m · Halten: mit einer Ha
 | `farbe` | Farbe | `#ffffff` | Netz |
 | `stiel` | Farbe | `#b9834f` |  |
 
+### `schneckenkram`
+
+Kleinkram der Schneckenstadt. art gurt = orangefarbener Haltegurt mit Schnalle quer vor drei stehenden Leuten (3.4 breit, Höhe y 0.85, an zwei Pfosten; davor stellen, z +0.35). art suppe = großer Suppentopf (1.1 breit) mit Deckel und Klammern, Deckel klappert; offen = Deckel fliegt hoch, Suppe spritzt. art tuer = Schleimtür von innen, 3 m hoch, durchscheinend, tropft; offen = bemalt sich von unten nach oben rosa mit Blumen. art medaille = Goldmedaille mit rotem Band (0.8 breit). art salat = Salatkopf (1.6 breit). art tomate = angebissene Riesentomate (1.6 breit). art ringkissen = Kissen mit zwei Ringen. art laufblume = Gänseblümchen auf zwei Beinen mit Turnschuhen (2.6 hoch); offen 0..1 = rennt von links (x -4) nach rechts (x 4) vorbei. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `snail_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `gurt` \\| `suppe` \\| `tuer` \\| `medaille` \\| `salat` \\| `tomate` \\| `ringkissen` \\| `laufblume` | `gurt` | was |
+
 ### `schneedecke`
 
 Riesige Steppdecke aus Schnee (8 m breit, 5 m tief, wölbt sich 1.7 m hoch über einen Schläfer, Länge in X): weiße und eisblaue Kissen mit Zimtstern-Knöpfen, atmet sanft. rodeln = Schlittenspur darüber. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `snow_blanket`
@@ -8319,6 +8396,26 @@ Altes Stadtschild aus Holz auf zwei Pfosten: „OUR TOWN“ und groß „100 YEA
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Zahl leuchtet |
+
+### `stadtschnecke`
+
+Große Gartenschnecke, kriecht nach rechts (+x), Kopf rechts, Körper etwa 5 lang und 3.4 hoch, Boden y 0: braun-cremefarbenes Spiralhaus mit bunten Häuschen oben drauf. miene = froh \| muede \| schlaf (Stielaugen hängen, Zzz-Haltung) \| schock \| satt (Salat im Mund). flug = fliegt mit offen 0..1 in hohem Bogen von links nach rechts und dreht sich (zurueck = von rechts nach links; weite = halbe Strecke, hoehe = Bogenhöhe). tuer = Kopf eingezogen, Haus mit heller Schleimtür zu; gemalt = Tür rosa mit Blumen. ringe = trägt zwei Goldringe auf den Stielaugen. blumen = Kranz aus Blumen und Schleife um das Haus. zettel = großer Zettel klebt am Haus. geht = kriecht sichtbar. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `snail_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `haeuser` | true/false | `true` | Häuser |
+| `miene` | `froh` \\| `muede` \\| `schlaf` \\| `schock` \\| `satt` | `froh` | Miene |
+| `flug` | true/false | `false` | fliegt mit offen |
+| `zurueck` | true/false | `false` | Flug nach links |
+| `weite` | Zahl (≥ 1, ≤ 60) | `12` | halbe Flugstrecke |
+| `hoehe` | Zahl (≥ 0, ≤ 60) | `8` | Bogenhöhe |
+| `tuer` | true/false | `false` | Schleimtür zu |
+| `gemalt` | true/false | `false` | Tür bemalt |
+| `ringe` | true/false | `false` | Ringe |
+| `blumen` | true/false | `false` | Blumenkranz |
+| `zettel` | true/false | `false` | Zettel |
+| `geht` | true/false | `false` | kriecht |
 
 ### `stampfriese`
 
@@ -13640,6 +13737,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `savannennacht` | Mondnacht: blau, Fenster warm, Figuren gut zu sehen. | – |
 | `savannentag` | Strahlend sonnig: tiefblauer Himmel, heller Horizont, satte Farben. | – |
 | `schlangenbauchlicht` | Im Bauch der Schlange: warmes Magenta mit goldenem Laternenlicht. | – |
+| `schneckennacht` | Garten bei Mondlicht: tiefes Blau, trotzdem gut lesbar. | – |
+| `schneckentag` | Garten am Morgen: klares Blau, warme Sonne. | – |
 | `schneeabend` | Es schneit: weiches Blau-Rosa, ruhig. | – |
 | `schreckdunkel` | Fast ganz dunkel: nur die Gesichter vorn bekommen kaltes Licht (Lampen aus, etwas steht im Dunkeln). | – |
 | `silberflug` | Wie „silbertag“, aber hoch in der Luft mit dunklerem Himmel und Sternen – eine helle Himmelsfigur hebt sich gut ab. | `silver_flight` |
