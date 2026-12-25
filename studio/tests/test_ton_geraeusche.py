@@ -51,7 +51,7 @@ EINZEL = ("wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magi
           "muenzregen", "muenze_dreht", "kasse", "klingeln",
           "silbon", "silbon_fern", "silbon_nah", "knurren", "winseln", "knochen", "riegel", "koerner", "absatz", "schrecken", "klopfen", "hauch", "weinen", "schere", "fluestern", "stuhl_rueckt", "hexenhaus", "eisenzaehne", "altern", "nasse_schritte", "weinen_nah", "kobold", "krallen", "banshee", "kamm", "riesenkatze", "riesenschnurren", "stricknadeln")   # Legenden der Welt, 24.12.2026
 #   # Film 096, 23.12.2026
-TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich", "grusel_teppich", "grillen_teppich", "indien_teppich", "karibik_teppich", "brasilien_teppich", "italien_teppich", "china_teppich", "frankreich_teppich", "aegypten_teppich", "polen_teppich", "ungarn_teppich", "deutschland_teppich", "rumaenien_teppich", "albanien_teppich", "galicien_teppich", "tuerkei_teppich", "norwegen_teppich", "schottland_teppich")
+TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich", "grusel_teppich", "grillen_teppich", "indien_teppich", "karibik_teppich", "brasilien_teppich", "italien_teppich", "china_teppich", "frankreich_teppich", "aegypten_teppich", "polen_teppich", "ungarn_teppich", "deutschland_teppich", "rumaenien_teppich", "albanien_teppich", "galicien_teppich", "tuerkei_teppich", "norwegen_teppich", "schottland_teppich", "korea_teppich")
 RATE = 48000
 SPITZE = 10 ** (-3 / 20)
 

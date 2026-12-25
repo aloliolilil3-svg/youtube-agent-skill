@@ -183,6 +183,7 @@ NAMEN = {
     "tuerkei_teppich": "eigene Gruselmusik für die türkische Schwarzmeerküste: Kemençe (gestrichene Schwarzmeer-Geige) in Quarten im 7/8-Takt, tiefe Davul, Bordun wie Wind über dem Meer; für stetige Musik im Hintergrund",
     "norwegen_teppich": "eigene Gruselmusik für die norwegische Küste: einsames Bockshorn (weiche Rufe mit langem Nachhall), gezupfte Langeleik mit Bordun, dunkle Dünung und ein Nebelhorn-Grund; für stetige Musik im Hintergrund",
     "schottland_teppich": "eigene Gruselmusik für die schottischen Highlands: Sackpfeife mit durchgehenden Bordunen und langsamer Klage mit Vorschlägen, dazu eine tiefe Trommel in der Ferne; für stetige Musik im Hintergrund",
+    "korea_teppich": "eigene Gruselmusik für Korea: tiefe gezupfte Zither mit gebogenen Tönen, eine hauchige Bambusflöte und eine ferne Sanduhrtrommel über dunklem Grund",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -3430,6 +3431,55 @@ def _schottland_teppich(k, n):
                 u = np.arange(m) / RATE
                 _lege_kreis(trommel, a * np.sin(2 * np.pi * (46 * u + 1.6 * (1 - np.exp(-u / 0.03)))) * np.exp(-u / 0.26), int((runde * 32 + s + ab) * schritt) % n, -0.15, 1.0)
     return 0.012 * bordun + _hall_kreis(0.026 * pfeife + 0.16 * trommel, 3.4, 0.5, hell=0.35, samen=136)
+
+
+@_teppich("korea_teppich")
+def _korea_teppich(k, n):
+    # Eigene Gruselmusik für Korea (25.12.2026): tiefe Zither, deren Töne nach dem Zupfen gezogen werden, eine hauchige
+    # Bambusflöte mit weitem Beben und eine Sanduhrtrommel in der Ferne. Eigene Melodie aus fünf Tönen auf d.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    grund, zither, floete, trommel = (np.zeros((n, 2)) for _ in range(4))
+    for hz, a, pos in ((36.7, 1.0, 0.0), (73.4, 0.8, -0.4), (77.8, 0.3, 0.45)):
+        ph = 2 * np.pi * _kreis_hz(hz, n) * t
+        grund += _pan(a * (0.75 + 0.25 * np.sin(2 * np.pi * _kreis_hz(0.09, n) * t + 3 * pos)) * (np.sin(ph) + 0.35 * np.sin(2 * ph + 1)), pos)
+
+    def saite(hz, zug, a):
+        m = int(3.0 * RATE)
+        u = np.arange(m) / RATE
+        halb = zug * np.clip((u - 0.16) / 0.16, 0, 1) + 0.35 * np.sin(2 * np.pi * 4.6 * u) * np.clip((u - 0.4) / 0.4, 0, 1)
+        ph = 2 * np.pi * np.cumsum(hz * 2 ** (halb / 12)) / RATE
+        ton = sum(np.sin(r * ph) / r ** 1.1 * np.exp(-u * (0.9 + 0.55 * r)) for r in range(1, 9))
+        return a * (ton * np.clip(u / 0.003, 0, 1) + 0.5 * rng.standard_normal(m) * np.exp(-u / 0.008)) * np.clip((3.0 - u) / 0.2, 0, 1)
+
+    def rohr(hz, lang, a):
+        m = int(lang * RATE)
+        u = np.arange(m) / RATE
+        beben = np.clip((u - 0.6) / 0.8, 0, 1)
+        halb = -0.9 * np.exp(-u / 0.12) + 0.45 * beben * np.sin(2 * np.pi * 4.3 * u)
+        ph = 2 * np.pi * np.cumsum(hz * 2 ** (halb / 12)) / RATE
+        huelle = np.clip(u / 0.25, 0, 1) * np.clip((lang - u) / 0.5, 0, 1) * (1 + 0.25 * beben * np.sin(2 * np.pi * 4.3 * u))
+        hauch = rng.standard_normal(m)
+        hauch = np.diff(hauch, prepend=0.0) * 0.05
+        return a * huelle * (np.sin(ph) + 0.3 * np.sin(2 * ph) + 0.12 * np.sin(3 * ph) + hauch)
+
+    # 24 Schläge je Runde: (Schlag, Tonhöhe, Zug in Halbtönen) und (Schlag, Tonhöhe, Länge in Schlägen)
+    zupf = ((0, 73.4, 0), (2, 110.0, 1), (3, 98.0, 0), (6, 130.8, -1), (8, 110.0, 0), (11, 87.3, 1), (12, 73.4, 0), (14, 146.8, -2), (15, 130.8, 0), (18, 110.0, 1), (20, 87.3, 0), (21, 98.0, -1))
+    lied = ((4, 587.3, 4), (9, 523.3, 2.6), (16, 698.5, 3), (19, 587.3, 1.6), (21, 440.0, 3))
+    schlag = 0.8
+    runden = max(1, round(n / RATE / (24 * schlag)))
+    schritt = n / (runden * 24)
+    for runde in range(runden):
+        for s, hz, zug in zupf:
+            _lege_kreis(zither, saite(hz, zug, 1.0), int((runde * 24 + s) * schritt) % n, -0.25, 1.0)
+        for s, hz, lang in lied:
+            _lege_kreis(floete, rohr(hz, lang * schritt / RATE, 1.0), int((runde * 24 + s) * schritt) % n, 0.3, 1.0)
+        for s, hz, a in ((0, 62, 1.0), (4, 150, 0.4), (6, 62, 0.7), (10, 150, 0.45), (11, 150, 0.35), (12, 62, 1.0), (16, 150, 0.4), (18, 62, 0.7), (22, 150, 0.5), (23, 150, 0.35)):
+            m = int(0.8 * RATE)
+            u = np.arange(m) / RATE
+            _lege_kreis(trommel, a * np.sin(2 * np.pi * (hz * u + 1.4 * (1 - np.exp(-u / 0.02)))) * np.exp(-u / (0.2 if hz < 100 else 0.06)), int((runde * 24 + s) * schritt) % n, 0.1, 1.0)
+    wind = _kreis_rauschen(rng, n, lambda f: _band(f, 420, 1.2))
+    return 0.05 * grund + 0.012 * wind + _hall_kreis(0.075 * zither + 0.034 * floete + 0.12 * trommel, 3.2, 0.42, hell=0.4, samen=285)
 
 
 @_teppich("grillen_teppich")
