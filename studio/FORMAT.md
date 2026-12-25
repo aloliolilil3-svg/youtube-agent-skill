@@ -524,6 +524,13 @@ Blöcken. Alles dazu (Stil, Ton, Ablauf, nächste Länder): `studio/legenden/LIE
 Gruselmusik, immer passende Geräusche. Folgen entstehen automatisch, ohne Nachfrage. El Silbón (130) ist dieselbe Art
 Geschichte in Blockart; sein Pfiff (`silbon`, `silbon_fern`, `silbon_nah`) kommt jedes Mal, wenn sein Name fällt.
 
+## Spannung steigt jede Sekunde (Wunsch des Besitzers, 25.12.2026) – Pflicht für JEDES Video
+„Die Spannungskurve soll immer weiter steigen, von Sekunde zu Sekunde knapper und knapper, aber der Ball schafft es trotzdem.“
+- Jede Szene ist knapper als die davor: weniger Zeit, weniger Platz, weniger Hilfe. Nie zurück auf „gemütlich“.
+- Der Zuschauer sieht immer, wie knapp es ist (Uhr, Abstand, Zahl).
+- Beinahe-Treffer häufen sich; der letzte Moment ist der knappste (0,04 s, ein Haar breit), dann erst die Erlösung.
+- Bei Geschichten: vor dem Schluss-Twist die engste Stelle setzen.
+
 ## Jedes Land unverwechselbar (Wunsch des Besitzers, 25.12.2026) – Pflicht für jede Legende
 
 „Baue zu jedem Land auch den Akzent mit ein oder sonst etwas, wo man das Land erkennt. Es muss speziell sein, jedes einzelne Video.“

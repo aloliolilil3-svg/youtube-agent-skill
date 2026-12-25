@@ -17,3 +17,10 @@ Eigene Kategorie im Video-Ordner („Satisfying Balls“). Vorbild war nur das *
 
 **Folgen:** 147 Laser · 148 24 Ringe (Töne = Grieg, „Bergkönig“, gemeinfrei) · 149 Blau gegen Pink · 150 Ball wird größer.
 **Ideen:** Wasserfall aus Murmeln mit ×2-Toren · Bälle fressen sich (der kleinste gewinnt) · Kettenreaktion · Pendelwelle · Ball malt ein Bild · 100 Bälle, ein Ausgang.
+
+## Spannungskurve (Pflicht, Wunsch des Besitzers)
+Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzten Moment.
+- `film.sh` rechnet jeden Film zweimal: erst ohne Bild (wann schafft es der Ball? = `ERFOLG`), dann mit Uhr, die genau dort bei 0.04 stehen bleibt (`uhr`, `uhrbild`).
+- Ticken, Herzschlag, roter Rand, Wackeln und der Aufbau-Ton steigen bis dahin ohne Pause. Danach reißt alles ab: Ruhe, grüne Uhr, Belohnung.
+- Beinahe-Treffer einbauen (Ringe: Flug vorausrechnen, Lücke haarscharf daneben), letzte Lücke am engsten, letzter Flug in Zeitlupe.
+

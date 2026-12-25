@@ -88,3 +88,4 @@ Erfahrungen, Fallen und ihre Lösungen. Neueste unten.
 - 2026-12-24: Sieben Referenz-Videos ausgewertet: Regel mit Zahl in Satz 1, Held bekommt das Schlechteste, eine sichtbare Zahl durch den Film, Schwäche ist der Schlüssel, stärkster Zug kostet etwas, nach dem Sieg noch eine Wendung (Regeln in studio/FORMAT.md)
 - 2026-12-24: Jede neue Geschichte braucht am Schluss eine richtig unerwartete Wendung, die alles umdreht (Regeln: FORMAT.md, Der Schluss-Twist)
 - 2026-12-25: 25.12.: Ball-Videos brauchen echte Schwerkraft: Flugbögen, Bälle drücken sich beim Aufprall zusammen, drehen sich, stapeln sich. Nie schweben oder gleiten lassen (Wunsch des Besitzers).
+- 2026-12-25: 25.12.: Spannung muss in jedem Video von Sekunde zu Sekunde steigen: immer knapper und knapper, aber der Ball schafft es im letzten Moment (Uhr stoppt bei 0,04 s). Wunsch des Besitzers.
