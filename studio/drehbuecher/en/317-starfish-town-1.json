@@ -1,0 +1,1864 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our School Just Walked Away ⭐ Part 1",
+ "geschichte": "en/317-starfish-town-1",
+ "zufall": 3171,
+ "figuren": {
+  "milo": {
+   "name": "Milo",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "#2a1a14",
+   "oberteil": "#ffd23a",
+   "hose": "#2a6ad0",
+   "schuhe": "#ffffff",
+   "motiv": "stern",
+   "motivfarbe": "#8a4ae0"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#2aa89a",
+   "hose": "#5a3a6a",
+   "extras": [
+    "bart",
+    "muetze"
+   ],
+   "extra_farbe": "#ff8a2a",
+   "schuhe": "#2a2030"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#e8e4f4",
+   "oberteil": "#ff5aa0",
+   "unterteil": "kleid",
+   "extra_farbe": "#ffd23a",
+   "schuhe": "#ffffff",
+   "extras": [
+    "brille"
+   ]
+  },
+  "prof": {
+   "name": "Teacher",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "bob",
+   "haarfarbe": "#8a3a1a",
+   "oberteil": "#ffffff",
+   "unterteil": "rock",
+   "hose": "#3a4a8a",
+   "extras": [
+    "brille",
+    "krawatte"
+   ],
+   "extra_farbe": "#e0402f"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "art": "abwurf",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEY!!! COME BACK!",
+     "von": 0.05,
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sa",
+     "von": 0.05,
+     "dauer": 1.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.600000000000001,
+       17.8
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allein",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "groesse": 0.8,
+     "art": "abwurf",
+     "miene": "wach",
+     "laeuft": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.6,
+       5.6,
+       12.0
+      ],
+      "blick": [
+       2.4,
+       1.4,
+       3.2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lehrer",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {
+    "prof": {
+     "pos": [
+      -0.75,
+      0,
+      2.8
+     ],
+     "ausdruck": "panik",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      0.65,
+      0,
+      2.4
+     ],
+     "text": "SCHOOL",
+     "breite": 1.35,
+     "hoehe": 1.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "prof",
+     "was": "panikarme",
+     "von": "S03-0.05",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELP!",
+     "von": "S03~teacher-0.1",
+     "bis": 4.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stern",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI! HI! HI! HI! HI!",
+     "von": "S04~giant-0.1",
+     "bis": 6.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.600000000000001,
+       18.8
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuenf",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "miene": "wach",
+     "laeuft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1  2  3  4  5",
+     "von": "S05~five-0.1",
+     "bis": 7.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.600000000000001,
+       18.8
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strassen",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {
+    "milo": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "milo",
+     "was": "winken",
+     "von": "S06-0.05",
+     "dauer": 1.4,
+     "ausdruck": "froh"
+    },
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S06",
+     "dauer": 1.4,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "5 STREETS",
+     "von": "S06~five-0.1",
+     "bis": 9.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "← EYE",
+     "von": "S07~eye-0.1",
+     "bis": 12.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.3,
+       5.2,
+       10.8
+      ],
+      "blick": [
+       2.1,
+       1.5,
+       2.6
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopft",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 16
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "sternkram",
+     "pos": [
+      0.75,
+      0,
+      0.8
+     ],
+     "art": "auge"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S08~never-0.15",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PRIVACY?!",
+     "von": "S08~knocks-0.2",
+     "bis": 13.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kk",
+     "von": "S08-0.05",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hirn",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRAIN: NOT FOUND",
+     "von": "S09~brain-0.2",
+     "bis": 15.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.600000000000001,
+       18.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "sternkram",
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "art": "zettel",
+     "schrift": "ARM 1: LEFT|ARM 2: RIGHT|ARM 3: LUNCH"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GREAT PLAN",
+     "von": "S10~wants-0.2",
+     "bis": 17.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eins",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "miene": "wach",
+     "laeuft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "← ← ←",
+     "von": "S11~left-0.2",
+     "bis": 19.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.4,
+       5.6,
+       12.0
+      ],
+      "blick": [
+       -2.3,
+       1.8,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "miene": "wach",
+     "laeuft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "→ → →",
+     "von": "S12~right-0.2",
+     "bis": 20.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.4,
+       5.6,
+       12.0
+      ],
+      "blick": [
+       2.3,
+       1.8,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ostern",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MILES TODAY: 0",
+     "von": "S13~standing-0.1",
+     "bis": 23.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.600000000000001,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "magen",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "miene": "schock"
+    },
+    {
+     "id": "kk",
+     "typ": "sternkram",
+     "pos": [
+      0,
+      0.2,
+      0.6
+     ],
+     "art": "magen",
+     "groesse": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "kk",
+     "von": "S14~stomach-0.1",
+     "dauer": 1.2,
+     "nach": [
+      -0.1,
+      0,
+      5.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S14~climbs",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT IS THAT",
+     "von": "S14~climbs-0.1",
+     "bis": 26.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       15.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einkauf",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "sternkram",
+     "pos": [
+      1.3,
+      0,
+      2.8
+     ],
+     "art": "magen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "kk",
+     "von": "S15-0.05",
+     "dauer": 1.68,
+     "nach": [
+      -0.5,
+      0,
+      2.8
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE FISH, PLEASE",
+     "von": "S15~shopping-0.1",
+     "bis": 28.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "essen",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {
+    "milo": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": 20
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "facepalm",
+     "von": "S16~talk-0.1",
+     "dauer": 1.6,
+     "ausdruck": "genervt"
+    },
+    {
+     "wer": "milo",
+     "was": "zappeln",
+     "von": "S16~dinner-0.3",
+     "dauer": 1.0,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*AWKWARD*",
+     "von": "S16~talk-0.1",
+     "bis": 31.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "krabbe",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "miene": "schock"
+    },
+    {
+     "id": "kk",
+     "typ": "sternkram",
+     "pos": [
+      3.1,
+      0,
+      5.2
+     ],
+     "art": "krabbe",
+     "groesse": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXCUSE ME?!",
+     "von": "S17~crab-0.1",
+     "bis": 33.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       5.8,
+       13.6
+      ],
+      "blick": [
+       1.5,
+       1.6,
+       2.2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "los",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "art": "abwurf",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OK, BYE ARM",
+     "von": "S18~just-0.1",
+     "bis": 35.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sa",
+     "von": "S18~let-0.1",
+     "dauer": 0.83,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       6.4,
+       15.4
+      ],
+      "blick": [
+       1.1,
+       1.7,
+       1.6
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plopp",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "groesse": 0.8,
+     "art": "abwurf",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S19-0.02",
+     "dauer": 0.3
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.8,
+       4.8,
+       10.6
+      ],
+      "blick": [
+       2.7,
+       1.0,
+       3.6
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      -0.7,
+      0,
+      2.6
+     ],
+     "text": "SCHOOL",
+     "breite": 1.35,
+     "hoehe": 2.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "si",
+     "von": "S20-0.05",
+     "dauer": 1.38,
+     "nach": [
+      2.4,
+      0,
+      2.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO HOMEWORK!",
+     "von": "S20~school-0.15",
+     "bis": 37.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brot",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      -0.7,
+      0,
+      2.6
+     ],
+     "text": "BAKERY",
+     "breite": 1.35,
+     "hoehe": 2.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "si",
+     "von": "S21-0.05",
+     "dauer": 0.78,
+     "nach": [
+      2.4,
+      0,
+      2.6
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S22-0.1",
+     "dauer": 0.9,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE BYE!",
+     "von": "S22-0.05",
+     "bis": 39.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternlicht",
+   "figuren": {
+    "milo": {
+     "pos": [
+      -0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 20
+    },
+    "opa": {
+     "pos": [
+      0.5,
+      0,
+      2.8
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": -12
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S23~worry-0.1",
+     "dauer": 1.4,
+     "ausdruck": "hochnaesig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT GROWS BACK",
+     "von": "S23~grows-0.15",
+     "bis": 41.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "recht",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "art": "vier",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HM?",
+     "von": "S24~right-0.2",
+     "bis": 43.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       5.6,
+       12.6
+      ],
+      "blick": [
+       1.1,
+       1.7,
+       1.4
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neu",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "art": "nachwachsen",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S25~growing",
+     "dauer": 1.2,
+     "pos": [
+      2.0,
+      1.4,
+      4
+     ],
+     "farbe": "#ffd24a",
+     "anzahl": 50,
+     "radius": 2.0
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW ARM!",
+     "von": "S25~arm-0.1",
+     "bis": 45.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sa",
+     "von": "S25~new-0.1",
+     "dauer": 1.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       6.4,
+       15.0
+      ],
+      "blick": [
+       0.9,
+       1.8,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alt",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "art": "komet",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR OLD ARM ↓",
+     "von": "S26~old-0.1",
+     "bis": 47.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waechst",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "sternmeer"
+   },
+   "licht": "sternnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "stadtstern",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "art": "komet",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S27~growing",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS GROWING?!",
+     "von": "S27~growing-0.1",
+     "bis": "S27.ende+0.9",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sa",
+     "von": "S27-0.05",
+     "dauer": 1.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       13.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S27.ende+1.0",
+   "ort": {
+    "name": "sternstrasse",
+    "farbe": "violett",
+    "klein": false,
+    "leer": false
+   },
+   "licht": "sternnacht",
+   "figuren": {
+    "milo": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "prof": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "milo",
+     "was": "panikarme",
+     "von": "S27.ende+1.2",
+     "dauer": 2.0,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S27.ende+1.3",
+     "dauer": 1.9,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "prof",
+     "was": "panikarme",
+     "von": "S27.ende+1.4",
+     "dauer": 1.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S27.ende+1.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S27.ende+1.6",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

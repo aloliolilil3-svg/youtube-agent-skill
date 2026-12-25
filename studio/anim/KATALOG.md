@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 121 · Requisit: 488 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 128 · Übergang: 5
+Stand: Ort: 123 · Requisit: 490 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 130 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1334,6 +1334,35 @@ Art: **außen** · Standardlicht: `steppentag` · Aliase: `kangaroo_street` · K
 |---|---|---|---|
 | `springt` | true/false | `false` | Sprünge |
 | `hinten` | `steppe` \\| `leer` \\| `beutel` | `steppe` | Hintergrund |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kamelstrasse`
+
+Straße auf dem Höcker des Kamels (Boden y 0, Mitte frei): karamellbraunes Fell, bunte Häuser, dahinter tief unten die Wüste. schief = Grad, um die alles nach links kippt (Drehpunkt x 0; Figuren bei x bekommen y = x * tan(schief)). leer = ohne Häuser.
+
+Art: **außen** · Standardlicht: `wuestentag` · Aliase: `camel_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schief` | Zahl (≥ -30, ≤ 30) | `0` | Kippwinkel in Grad |
+| `leer` | true/false | `false` | ohne Häuser |
 
 **Spots**
 
@@ -4285,6 +4314,35 @@ Art: **außen** · Standardlicht: `neonabend` · Aliase: `cloud_wall` · Kamera 
 
 _keine_
 
+### `wueste`
+
+Wüste (Boden y 0, Mitte frei): heller Sand, Dünen, Wolken. spuren keine\|reihe (riesige Kamel-Fußspuren laufen nach hinten)\|viele (doppelte Spuren). oase = Palmen, blauer Teich vorn links (Mitte x -2.2, z 2.6), Gras und Blumen.
+
+Art: **außen** · Standardlicht: `wuestentag` · Aliase: `desert_town` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `spuren` | `keine` \\| `reihe` \\| `viele` | `keine` | Fußspuren |
+| `oase` | true/false | `false` | Oase |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wüste von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `zaungarten`
 
 Zwei Gärten nebeneinander (Boden y 0), dazwischen der weiße Lattenzaun genau bei x 0 (läuft leicht schräg von x 1, z 2.7 nach hinten links; Kamera von links, x -3.5, zeigt ihn am besten): links Salatbeete und rosa Haus, rechts Tomatenstöcke und blaues Haus. seite links/rechts verschiebt alles so, dass nur dieser Garten in der Mitte liegt (Zaun am Rand). angefressen = Salatköpfe vorn sind nur noch Stummel, Tomaten angeknabbert. hochzeit = kein Zaun mehr, Blumenbogen in der Mitte hinten (0,-3), weiße Stühle, Girlanden, Blütenblätter fallen.
@@ -5931,6 +5989,18 @@ Kleinkram für die Känguru-Stadt (Ursprung unten): fruehstueck (Tisch 1.5 m, Te
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `art` | `fruehstueck` \\| `pizza` \\| `pantoffeln` \\| `foto` \\| `decke` \\| `fuss` \\| `tasse` \\| `kleber` \\| `klebeteller` | `fruehstueck` | was |
+
+### `kamelkram`
+
+Kleinkram für die Kamel-Stadt (Ursprung unten): zapfhahn (fellbrauner Buckel 2.2 m mit goldenem Hahn, Eimer darunter; oeffnen = Griff dreht, nur eine Staubwolke kommt), brotdose (Riesen-Brotdose 1.6 m, schrift vorn; oeffnen = Deckel geht auf: leer, eine Fliege kreist), abdruck (riesiger Kamel-Fußabdruck mit zwei Zehen, 3 m, dampft; schuh = roter Kinderschuh darin), karte (Holztafel 2.6 m mit Karte: Fußspuren laufen im Kreis um eine Oase; oeffnen zeichnet den Kreis, oase = Oase sichtbar), ski (zwei Ski im Boden mit Schild, schrift), berg (Größentafel mit Pfeil nach unten). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `camel_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `zapfhahn` \\| `brotdose` \\| `abdruck` \\| `karte` \\| `ski` | `zapfhahn` | was |
+| `schuh` | true/false | `false` | Schuh im Abdruck |
+| `oase` | true/false | `false` | Oase auf der Karte |
+| `schrift` | Text | `LUNCH` | Aufschrift |
 
 ### `kartoffelberg`
 
@@ -8696,6 +8766,20 @@ Riesenkänguru von vorn (Füße y 0, 6.6 m hoch mit Ohren, Kopf y 5.0, Beutel y 
 | `beutel` | `leer` \\| `pfote` \\| `mama` \\| `kind` \\| `beides` | `leer` | Beutel |
 | `blick_runter` | true/false | `false` | schaut nach unten |
 | `neigt` | Zahl (≥ -0.5, ≤ 0.5) | `0` | Neigung |
+
+### `stadtkamel`
+
+Riesenkamel von der Seite (Füße y 0, Kopf links bei x -2.4 y 5.3 schaut in die Kamera, Höcker Mitte x 0.5, Spitze voll y 6.6): Skibrille auf der Stirn, lange Wimpern, kaut schief. hoecker voll\|klein\|schlapp\|zwei\|drei = Zustand am Anfang, nach = Zustand bei oeffnen 1 (wächst, schrumpft oder kippt sichtbar um). miene froh\|muede\|schock\|glueck\|wach. laeuft = geht auf der Stelle. trinkt = riesiger Strohhalm bis zum Boden. stadt = Häuser auf dem Höcker (rotes Dach ganz oben). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `camel_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `froh` \\| `muede` \\| `schock` \\| `glueck` \\| `wach` | `froh` | Gesicht |
+| `hoecker` | `voll` \\| `klein` \\| `schlapp` \\| `zwei` \\| `drei` | `voll` | Höcker am Anfang |
+| `nach` | `voll` \\| `klein` \\| `schlapp` \\| `zwei` \\| `drei` | `voll` | Höcker bei oeffnen 1 |
+| `laeuft` | true/false | `false` | geht |
+| `trinkt` | true/false | `false` | Strohhalm |
+| `stadt` | true/false | `true` | Häuser |
 
 ### `stadtkarte`
 
@@ -14095,6 +14179,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `weckgold` | Goldene Weck-Welle: warmes Goldlicht über Schnee. | – |
 | `weihnachtsnacht` | Drinnen mitten in der Nacht: Lampen fast aus, nur Weihnachtsbaum und Lichterketten glühen warm, draußen tiefe Nacht. | `baumlicht`, `lichterglanz` |
 | `weltall` | Offenes Weltall: kühles, klares Hauptlicht, violettes Fülllicht, dunkler Himmel, leuchtende Farben (passt zum Ort „weltall“). | `outer_space`, `sternenlicht` |
+| `wuestenabend` | Wüste am Abend: violetter Himmel, orange Sonne, gut lesbar. | – |
+| `wuestentag` | Wüste am Tag: türkisblauer Himmel, helle Sonne, warmer Sand. | – |
 | `zimtnacht` | Zimtschnee: tiefblaue Nacht mit warmem Goldlicht, gemütlich und zauberhaft. | – |
 | `zornhimmel` | Zorn eines Gottes: dunkelroter Himmel mit glühendem Horizont, die Figuren hell davor. | – |
 
