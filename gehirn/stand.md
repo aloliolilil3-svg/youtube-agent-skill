@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 25.12.2026, 01:45 UTC*
+*Zuletzt aktualisiert: 25.12.2026, 02:35 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -20,12 +20,16 @@
 
 ## Fertig
 - **Geschickt:** 008–011 (Deutsch), 012, 013 Teil 1–3, 040, 076, 077, 081 Teil 1 + 2, 085, 093 Teil 1–6, 094 Teil 1–3,
-  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 110 Teil 1 + 2, 111, 112, 113 Teil 1 + 2, 114, 115 Teil 1 + 2, 116–143, 145 (alle Englisch, lange in Parts), 150, Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
+  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 110 Teil 1 + 2, 111, 112, 113 Teil 1 + 2, 114, 115 Teil 1 + 2, 116–143, 145–153, 160 (alle Englisch, lange in Parts), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
 - **Maschine:** Animation `studio/anim/`, Geräusche `studio/ton/`, englische Gefühls-Stimme (Chatterbox, „Hörprobe 1“)
   mit gemessenen Wortzeiten, Schnitt mit Teil-Karte, Prüfung für Bewegung und Anfang.
 - Tageslauf auf Englisch, Warteschlange, Serien- und Figuren-Datenbank, Freitagsbericht, 72-Stunden-Suche, Marke.
 
 ## In Arbeit (Reihenfolge)
+0. **Song-Videos zur Playlist des Besitzers (100 Songs):** je Song ein Ball-Video, **ganz ohne Ton**, Titel im Ordner = „Song – Künstler“,
+   eigene verrückte Welt je Song, Aufprälle im Tempo des Songs. Regeln: `studio/baelle/LIES-MICH.md`, Tempo und Ideen: `studio/baelle/songs.json`,
+   Welten: `studio/baelle/welten.c`. Gebaut: 154 Dezember, 155 Twenty Nights, 156 Diamond Ring (Tempo geschätzt), 157 Party's Over, 158 Fallin,
+   159 Surroundings, 161 Take it → rechnen, prüfen, schicken, in den Ordner; danach die nächsten Songs. Lieder selbst nie in die Datei.
 1. **Video-Ordner** (`studio/ordner/LIESMICH.md`): EIN Ordner mit allen Videos, der Link bleibt immer gleich; jedes neue Video sofort hinein.
 2. **Texte:** nur noch Titel, kleiner Text, Hashtags – ohne Überschrift und ohne Hinweis-Satz.
 3. **Neue Regeln:** Kämpfe mit mehr Wucht und Wendungen; Pip, der verirrte Postbote, in jeder neuen Block-Geschichte.
