@@ -180,6 +180,7 @@ NAMEN = {
     "rumaenien_teppich": "eigene Gruselmusik für Rumänien: klagende Panflöte, flirrendes Hackbrett, tiefer Dauerton und dreimaliges Pochen an der Tür",
     "albanien_teppich": "eigene Gruselmusik für Albanien: Çifteli im 7/8-Takt wie ein Nachtritt, näselnde Lahuta, ferne Rahmentrommel, tiefer Dauerton",
     "galicien_teppich": "eigene Gruselmusik für Galicien: klagende Gaita (Sackpfeife) mit Bordun im langsamen 6/8-Takt, leise Schellen, Trommel wie Schritte",
+    "tuerkei_teppich": "eigene Gruselmusik für die türkische Schwarzmeerküste: Kemençe (gestrichene Schwarzmeer-Geige) in Quarten im 7/8-Takt, tiefe Davul, Bordun wie Wind über dem Meer; für stetige Musik im Hintergrund",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -3294,6 +3295,54 @@ def _galicien_teppich(k, n):
             if s % 6 in (2, 5):
                 _lege_kreis(schelle, blech(0.5 if s % 6 == 2 else 0.8), wo, 0.5, 1.0)
     return 0.035 * grund + _hall_kreis(0.028 * pfeife + 0.012 * schelle + 0.13 * trommel, 3.0, 0.42, hell=0.45, samen=131)
+
+
+@_teppich("tuerkei_teppich")
+def _tuerkei_teppich(k, n):
+    # Eigene Gruselmusik für die türkische Schwarzmeerküste (25.12.2026): Kemençe, zwei Saiten zugleich in Quarten gestrichen,
+    # langsame Klage im 7/8-Takt (2+2+3) mit schnellen Trillern, dazu eine tiefe Davul und ein Bordun. Eigene Töne, eigene Melodie.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    grund, geige, trommel = (np.zeros((n, 2)) for _ in range(3))
+    for hz, a in ((36.71, 0.9), (55.0, 0.5), (73.42, 0.3)):
+        for cent, pos in ((-7, -0.6), (7, 0.6)):
+            ph = 2 * np.pi * _kreis_hz(hz * 2 ** (cent / 1200), n) * t + rng.uniform(0, 6.28)
+            grund += _pan(a * (1 + 0.25 * np.sin(2 * np.pi * _kreis_hz(0.13, n) * t + pos)) * sum(np.sin(r * ph) / r ** 1.7 for r in (1, 2, 3)), pos)
+
+    def strich(hz, lang, a, triller):
+        m = int((lang + 0.1) * RATE)
+        u = np.arange(m) / RATE
+        f = hz * (1 - 0.035 * np.exp(-u / 0.03)) * (1 + 0.006 * np.clip((u - 0.25) / 0.4, 0, 1) * np.sin(2 * np.pi * 5.8 * u))
+        if triller:
+            f = f * np.where((u * 11.0) % 1.0 < 0.5, 1.0, 1.0595)
+        y = np.zeros(m)
+        for faktor, b in ((1.0, 1.0), (0.75, 0.6)):
+            ph = 2 * np.pi * np.cumsum(f * faktor) / RATE
+            y += b * sum(np.sin(r * ph + 0.7 * r) * g for r, g in ((1, 0.7), (2, 1.0), (3, 0.65), (4, 0.55), (5, 0.42), (6, 0.2), (7, 0.16), (8, 0.08)))
+        y = y * (1 + 0.05 * rng.standard_normal(m))
+        return a * y * np.clip(u / 0.05, 0, 1) * np.clip((lang + 0.1 - u) / 0.12, 0, 1)
+
+    def davul(hz, a):
+        m = int(0.6 * RATE)
+        u = np.arange(m) / RATE
+        return a * np.sin(2 * np.pi * (hz * u + 1.3 * (1 - np.exp(-u / 0.035)))) * np.exp(-u / 0.17)
+
+    phrasen = (((440.0, 4, 0), (466.2, 1, 0), (440.0, 2, 1), (392.0, 7, 0)), ((349.2, 2, 0), (392.0, 2, 0), (440.0, 3, 1), (523.3, 4, 0), (466.2, 3, 0)),
+               ((587.3, 4, 0), (523.3, 1, 0), (466.2, 2, 1), (440.0, 4, 0), (392.0, 3, 0)), ((349.2, 2, 0), (311.1, 2, 1), (349.2, 3, 0), (293.7, 7, 0)))
+    achtel = 0.33
+    runden = max(1, round(n / RATE / (56 * achtel)))
+    schritt = n / (runden * 56)
+    for runde in range(runden):
+        for p, noten in enumerate(phrasen):
+            i = 0
+            for hz, lang, triller in noten:
+                wo = int((runde * 56 + p * 14 + i) * schritt) % n
+                _lege_kreis(geige, strich(hz, lang * schritt / RATE * 0.95, 1.0, triller), wo, 0.15, 1.0)
+                i += lang
+        for s in range(56):
+            if s % 7 in (0, 2, 4):
+                _lege_kreis(trommel, davul(52.0 if s % 7 == 0 else 70.0, 1.0 if s % 7 == 0 else 0.45), int((runde * 56 + s) * schritt) % n, -0.12, 1.0)
+    return 0.04 * grund + _hall_kreis(0.026 * geige + 0.13 * trommel, 3.2, 0.45, hell=0.4, samen=133)
 
 
 @_teppich("grillen_teppich")
