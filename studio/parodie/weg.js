@@ -13,10 +13,12 @@ const K = [
 const NK = [[0, 3], [2.5, 4], [3.5, 3], [5.5, 2.5], [5.75, 0], [6.9, 0], [7, 3], [7.5, 4], [7.75, 1], [8.5, 1], [8.75, 5], [9.25, 6.5], [20, 7]], nk = (t) => { let i = 0; while (NK[i + 1][0] < t) i++; const [a, b] = [NK[i], NK[i + 1]]; return a[1] + (b[1] - a[1]) * (t - a[0]) / (b[0] - a[0]); };
 const P = K.map(([t, d, x, y, n, h, r]) => { d *= 1.12; n -= nk(t); const b = (y + Math.atan((x - .5) * 2 * TH) / G) * G; return [t, -d * Math.sin(b), -d * Math.cos(b), y, n, h, r]; });
 const cr = (a, b, c, d, u) => .5 * ((2 * b) + (c - a) * u + (2 * a - 5 * b + 4 * c - d) * u * u + (3 * b - a - 3 * c + d) * u * u * u);
-export function laeufer(t) { return { x: .06 * Math.sin(t * 1.7), s: V * t }; }
-export function kamera(t) {
+const st = (a, b, t) => { const u = Math.max(0, Math.min(1, (t - a) / (b - a))); return u * u * (3 - 2 * u); };
+// Nachgemessen: Ort und Kamera lagen etwas vor dem Vorbild
+export function laeufer(t) { return { x: .06 * Math.sin(t * 1.7), s: V * (t - .5 * (1 - st(3.6, 9.4, t))) }; }
+export function kamera(tt) { const l = laeufer(tt), t = Math.max(0, tt - .2 + .14 * st(6.4, 6.8, tt) - .14 * st(8.0, 8.4, tt) + .15 * st(9.6, 10.4, tt));
   let i = Math.max(0, Math.min(P.length - 2, Math.floor(t / .25))); const q = (j) => P[Math.max(0, Math.min(P.length - 1, j))], u = (t - P[i][0]) / .25, w = (k) => cr(q(i - 1)[k], q(i)[k], q(i + 1)[k], q(i + 2)[k], u);
-  const l = laeufer(t), z = (f, p) => Math.sin(t * f * 6.283 + p);
+  const z = (f, p) => Math.sin(t * f * 6.283 + p);
   return { x: l.x + w(1), s: l.s + w(2), gier: w(3) + .5 * z(2.1, 0) + .25 * z(5.3, 1), nick: w(4) + .45 * z(2.4, 2) + .3 * z(6.1, .5), h: w(5) + .012 * z(4.4, 0), roll: w(6) + .5 * z(1.7, 1) };
 }
 export const PER = .4541; export const phase = (t) => 2 * Math.PI * (t - 9.65) / PER;

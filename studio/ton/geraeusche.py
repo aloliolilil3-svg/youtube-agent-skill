@@ -175,6 +175,7 @@ NAMEN = {
     "aegypten_teppich": "eigene Gruselmusik für Ägypten: Ney-Flöte, Oud und langsame Darbuka mit Schellen (Teppich)",
     "polen_teppich": "eigene Gruselmusik für Polen: schräge Dorfgeige im Mazurka-Takt, gestrichener Bass, Rahmentrommel und flirrende Hitze (Teppich)",
     "ungarn_teppich": "eigene Gruselmusik für Ungarn: Hackbrett in ungarischer Moll-Leiter, das wie ein Csárdás immer schneller wird, Bass und einsames Holzrohr",
+    "deutschland_teppich": "eigene Gruselmusik für Deutschland: Jagdhorn-Rufe in Moll über einem Galopp aus Trommeln und tiefen Streichern, der immer näher kommt",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -3047,6 +3048,59 @@ def _ungarn_teppich(k, n):
             y = sum(np.sin(r * ph) * w for r, w in ((1, 1.0), (2, 0.35), (3, 0.5), (4, 0.15), (5, 0.2))) + 0.05 * rng.standard_normal(m)
             _lege_kreis(rohr, y * np.clip(u / 0.12, 0, 1) * np.clip((lang - u) / 0.5, 0, 1), int((b + x) * n / bogen) % n, 0.1, 0.5)
     return 0.03 * grund + _hall_kreis(0.075 * hack + 0.1 * bass + 0.045 * rohr, 2.2, 0.36, hell=0.5, samen=107)
+
+
+@_teppich("deutschland_teppich")
+def _deutschland_teppich(k, n):
+    # Eigene Gruselmusik für Deutschland (25.12.2026): zwei Jagdhörner rufen sich in D-Moll zu, darunter ein Galopp (6/8) aus Trommel und
+    # tiefen Streichern, der im Bogen leise beginnt, näher kommt und wieder verschwindet – die Wilde Jagd. Eigene Töne.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    grund, horn, galopp, streich = (np.zeros((n, 2)) for _ in range(4))
+    for hz, a in ((36.7, 0.8), (73.4, 0.8), (110.0, 0.4), (146.8, 0.16)):
+        for cent, pos in ((-7, -0.4), (7, 0.4)):
+            ph = 2 * np.pi * _kreis_hz(hz * 2 ** (cent / 1200), n) * t + rng.uniform(0, 6.28)
+            grund += _pan(a * sum(np.sin(r * ph) / r ** 1.6 for r in (1, 2, 3, 4, 5)), pos)
+
+    def ruf(hz, lang, a):
+        m = int(lang * RATE)
+        u = np.arange(m) / RATE
+        f = hz * (1 - 0.03 * np.exp(-u / 0.035)) * (1 + 0.004 * np.sin(2 * np.pi * 4.6 * u))
+        ph = 2 * np.pi * np.cumsum(f) / RATE
+        hell = np.clip(u / 0.12, 0, 1) * (0.7 + 0.3 * np.exp(-u / 0.4))
+        y = sum(np.sin(r * ph) * np.exp(-0.42 * (r - 1) / (0.35 + hell)) for r in range(1, 11))
+        return a * y * np.clip(u / 0.05, 0, 1) * np.clip((lang - u) / 0.22, 0, 1)
+
+    def schlag(hz, a):
+        m = int(0.34 * RATE)
+        u = np.arange(m) / RATE
+        return a * (np.sin(2 * np.pi * (hz * u + 9 * (1 - np.exp(-u / 0.03)) * 0.12)) * np.exp(-u / 0.09) + 0.22 * rng.standard_normal(m) * np.exp(-u / 0.012))
+
+    def strich(hz, a):
+        m = int(0.26 * RATE)
+        u = np.arange(m) / RATE
+        return a * sum(np.sin(2 * np.pi * r * hz * u + r) / r ** 1.1 for r in range(1, 12)) * np.clip(u / 0.015, 0, 1) * np.exp(-u / 0.09)
+
+    bogen = max(1, round(n / RATE / 22.0))
+    takte = max(1, round(n / bogen / RATE / 0.62))
+    bass = (73.4, 73.4, 69.3, 73.4, 58.3, 58.3, 55.0, 69.3)
+    for b in range(bogen):
+        for i in range(takte):
+            x = i / takte
+            nah = 0.25 + 0.75 * np.sin(np.pi * min(1.0, x * 1.15 if x < 0.87 else 1.0 - (x - 0.87) * 3)) ** 2
+            wo = (b + x) * n / bogen
+            for z, a, hz in ((0.0, 1.0, 62.0), (0.36, 0.55, 84.0), (0.66, 0.75, 74.0)):
+                _lege_kreis(galopp, schlag(hz, a * nah), int(wo + z * 0.62 * RATE) % n, 0.5 - x, 1.0)
+                _lege_kreis(streich, strich(bass[(i // 2) % 8] * (2 if z == 0.36 else 1), a * nah), int(wo + z * 0.62 * RATE) % n, -0.25, 1.0)
+        for x, noten, pos, a in ((0.03, ((220.0, 0.5), (293.7, 1.7)), -0.5, 0.6), (0.17, ((220.0, 0.4), (293.7, 0.4), (349.2, 1.9)), 0.5, 0.5),
+                                 (0.38, ((293.7, 0.4), (349.2, 0.4), (440.0, 2.0)), -0.3, 0.9), (0.56, ((466.2, 0.5), (440.0, 0.5), (349.2, 0.5), (277.2, 1.9)), 0.3, 1.0),
+                                 (0.8, ((220.0, 0.6), (207.7, 2.4)), 0.0, 0.5)):
+            wo = (b + x) * n / bogen
+            for hz, lang in noten:
+                _lege_kreis(horn, ruf(hz, lang + 0.12, a), int(wo) % n, pos, 1.0)
+                _lege_kreis(horn, ruf(hz * 0.749, lang + 0.12, 0.4 * a), int(wo + 0.02 * RATE) % n, -pos, 1.0)
+                wo += lang * RATE
+    return 0.03 * grund + _hall_kreis(0.05 * horn + 0.13 * galopp + 0.035 * streich, 2.8, 0.4, hell=0.45, samen=111)
 
 
 @_teppich("grillen_teppich")
