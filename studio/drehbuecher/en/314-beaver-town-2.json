@@ -1,0 +1,1801 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "He Is Building With Our Houses 🦫 Part 2",
+ "geschichte": "en/314-beaver-town-2",
+ "zufall": 3142,
+ "figuren": {
+  "nele": {
+   "name": "Nele",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "flechtzopf",
+   "haarfarbe": "#d8702a",
+   "oberteil": "#ff6a9a",
+   "hose": "#3a5ab0",
+   "schuhe": "#ffd23a",
+   "motiv": "smiley",
+   "motivfarbe": "#ffe04a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "glatze",
+   "oberteil": "#3f8fd0",
+   "hose": "#4a4a5a",
+   "extras": [
+    "schnurrbart",
+    "brille"
+   ],
+   "extra_farbe": "#e8e8e8",
+   "schuhe": "#2a2030"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#e4dcf4",
+   "oberteil": "#8a6ad8",
+   "unterteil": "kleid",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#ff8ac0",
+   "schuhe": "#ff8ac0"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "biberwald",
+    "kahl": true
+   },
+   "licht": "waldnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "irre",
+     "haelt": "haus"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE!!!",
+     "von": 0.05,
+     "bis": 2.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       9.4
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baeckerei",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "biberstrasse",
+    "hinten": "kahl",
+    "leer": true
+   },
+   "licht": "waldnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "biberkram",
+     "pos": [
+      0.7,
+      0,
+      2.0
+     ],
+     "art": "haus",
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S02~bakery-0.2",
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bk",
+     "von": "S02~bakery-0.1",
+     "dauer": 0.53,
+     "nach": [
+      1.4,
+      5.5,
+      1.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, BREAD!",
+     "von": "S02~bakery-0.1",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.7,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "biberwald",
+    "kahl": true
+   },
+   "licht": "waldnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "da",
+     "typ": "biberdamm",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "offen": 0.5,
+     "breite": 7,
+     "hoehe": 6,
+     "haeuser": true
+    },
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      -2.45,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "miene": "irre",
+     "haelt": "haus",
+     "groesse": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, SCHOOL!",
+     "von": "S03~school-0.1",
+     "bis": 4.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ad8ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "da",
+     "von": "S03-0.05",
+     "dauer": 1.38,
+     "weit": 0.85,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       16.6
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "egal",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "biberstrasse",
+    "hinten": "kahl",
+    "leer": true
+   },
+   "licht": "waldnacht",
+   "figuren": {
+    "nele": {
+     "pos": [
+      0,
+      0,
+      3.1
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nele",
+     "was": "jubeln",
+     "von": "S04-0.1",
+     "dauer": 1.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S04~sad",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      2.4,
+      3.2
+     ],
+     "farbe": "#ffd24a",
+     "anzahl": 50,
+     "radius": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YAY!",
+     "von": "S04~sad-0.1",
+     "bis": 7.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suchen",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "biberstrasse",
+    "hinten": "kahl",
+    "leer": true
+   },
+   "licht": "waldnacht",
+   "figuren": {
+    "nele": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nele",
+     "was": "faust_heben",
+     "von": "S05~find-0.1",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S05~find",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FIND THE WATER!",
+     "von": "S05~find-0.1",
+     "bis": 9.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.9
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "folgen",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "biberstrasse",
+    "hinten": "kahl",
+    "leer": true
+   },
+   "licht": "waldnacht",
+   "figuren": {
+    "nele": {
+     "pos": [
+      -0.1,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "no",
+     "typ": "biberkram",
+     "pos": [
+      1.0,
+      0.8,
+      1.8
+     ],
+     "art": "noten",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nele",
+     "was": "umschauen",
+     "von": "S06-0.05",
+     "dauer": 1.4,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THIS WAY →",
+     "von": "S06~followed-0.05",
+     "bis": 10.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0.15,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zimmer",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "opazimmer",
+    "decke": "#8a6ad8"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "nele": {
+     "pos": [
+      -0.4,
+      0,
+      1.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 160
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA?",
+     "von": "S07~bedroom-0.5",
+     "bis": 12.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       4.5
+      ],
+      "blick": [
+       0,
+       1.35,
+       -1.4
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinwasser",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "opazimmer",
+    "decke": "#8a6ad8"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "nele": {
+     "pos": [
+      0,
+      0,
+      1.3
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nele",
+     "was": "schulterzucken",
+     "von": "S08~no-0.1",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WATER: 0",
+     "von": "S08~no-0.1",
+     "bis": 14.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       4.5
+      ],
+      "blick": [
+       0,
+       1.45,
+       -1.4
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "box",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "opazimmer",
+    "decke": "#8a6ad8"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "biberkram",
+     "pos": [
+      0,
+      0.05,
+      1.2
+     ],
+     "art": "lautsprecher",
+     "offen": 1,
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S09~speaker",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A SPEAKER?!",
+     "von": "S09~speaker-0.1",
+     "bis": 15.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       4.5
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrift",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "opazimmer",
+    "decke": "#8a6ad8"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "biberkram",
+     "pos": [
+      0,
+      0.25,
+      1.2
+     ],
+     "art": "lautsprecher",
+     "offen": 1,
+     "groesse": 0.88
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10 HOURS!!!",
+     "von": "S10~ten-0.05",
+     "bis": 19.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       4.5
+      ],
+      "blick": [
+       0,
+       0.95,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "opazimmer",
+    "decke": "#8a6ad8"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.35,
+      0,
+      0.9
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "biberkram",
+     "pos": [
+      0.5,
+      0.75,
+      1.1
+     ],
+     "art": "lautsprecher",
+     "offen": 1,
+     "groesse": 0.42
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "schulterzucken",
+     "von": "S11~sleep-0.3",
+     "dauer": 1.5,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA!!!",
+     "von": "S11~cannot-0.05",
+     "bis": 21.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       -1
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "opazimmer",
+    "decke": "#8a6ad8"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "nele": {
+     "pos": [
+      -0.45,
+      0,
+      1.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "biberkram",
+     "pos": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "art": "lautsprecher",
+     "offen": 1,
+     "groesse": 0.55
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nele",
+     "was": "faust_heben",
+     "von": "S12~pressed-0.3",
+     "dauer": 0.9,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S12~stop",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*CLICK*",
+     "von": "S12~stop-0.08",
+     "bis": 23.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "bk",
+     "von": "S12~stop-0.05",
+     "dauer": 0.15,
+     "weit": 0.05,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       -1
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stille",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "biberstrasse",
+    "hinten": "kahl",
+    "leer": true
+   },
+   "licht": "waldnacht",
+   "figuren": {
+    "nele": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": -8
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S13~silent-0.1",
+     "bis": 24.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biberstopp",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "biberwald",
+    "kahl": true
+   },
+   "licht": "waldnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "miene": "wacht",
+     "haelt": "haus"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUH?",
+     "von": "S14~stopped-0.05",
+     "bis": 26.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       3.9,
+       13.0
+      ],
+      "blick": [
+       0.25,
+       3.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "biberwald",
+    "kahl": true
+   },
+   "licht": "waldnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "da",
+     "typ": "biberdamm",
+     "pos": [
+      1.1,
+      0,
+      -1
+     ],
+     "offen": 1,
+     "breite": 7,
+     "hoehe": 8,
+     "haeuser": true
+    },
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      -2.4,
+      0,
+      2
+     ],
+     "offen": 1,
+     "miene": "wacht",
+     "groesse": 0.55,
+     "richtung": 35
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       18.0
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "groesste",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "biberwald",
+    "kahl": true
+   },
+   "licht": "waldtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "da",
+     "typ": "biberdamm",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 1,
+     "breite": 9,
+     "hoehe": 11,
+     "haeuser": true
+    },
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      -3.0,
+      0,
+      2.5
+     ],
+     "offen": 0,
+     "miene": "stolz",
+     "groesse": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WORLD RECORD!",
+     "von": "S16~biggest-0.1",
+     "bis": 30.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       21.0
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinfluss",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "biberwald",
+    "kahl": true
+   },
+   "licht": "waldtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "da",
+     "typ": "biberdamm",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 1,
+     "breite": 9,
+     "hoehe": 7,
+     "haeuser": true
+    },
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "miene": "peinlich",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIVERS: 0",
+     "von": "S17~no-0.1",
+     "bis": 32.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       15.4
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "biberwald",
+    "kahl": true
+   },
+   "licht": "waldtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "peinlich",
+     "haelt": "haus"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bi",
+     "von": "S18~gave-0.1",
+     "dauer": 0.6,
+     "nach": [
+      0,
+      0,
+      1.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY...",
+     "von": "S18~gave-0.05",
+     "bis": 33.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       3.7,
+       13.2
+      ],
+      "blick": [
+       0.25,
+       3.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopfueber",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "biberstrasse",
+    "hinten": "kahl",
+    "leer": false
+   },
+   "licht": "waldtag",
+   "figuren": {
+    "nele": {
+     "pos": [
+      -0.75,
+      0,
+      2.8
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "biberkram",
+     "pos": [
+      0.75,
+      0,
+      1.6
+     ],
+     "art": "haus",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nele",
+     "was": "schulterzucken",
+     "von": "S19~okay-0.4",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLOSE ENOUGH",
+     "von": "S19~upside-0.1",
+     "bis": 36.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaf",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "biberwald",
+    "kahl": true
+   },
+   "licht": "waldnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schlaf"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZZZZZ...",
+     "von": "S20~slept-0.2",
+     "bis": 37.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       3.6,
+       13.6
+      ],
+      "blick": [
+       0.25,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "omawach",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "opazimmer",
+    "decke": "#8a6ad8"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S21~grandma",
+     "dauer": 0.3
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3 AM",
+     "von": "S21~grandma-0.1",
+     "bis": 38.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.95,
+       4.5
+      ],
+      "blick": [
+       0,
+       1.75,
+       -1
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neu",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "opazimmer",
+    "decke": "#8a6ad8"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.45,
+      0,
+      0.9
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "biberkram",
+     "pos": [
+      0.45,
+      0.8,
+      1.2
+     ],
+     "art": "lautsprecher",
+     "schrift": "NEW!",
+     "groesse": 0.45
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S22~new-0.15",
+     "dauer": 1.2,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHOPPING!",
+     "von": "S22~bought-0.1",
+     "bis": 40.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       4.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       -1
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meer",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "opazimmer",
+    "decke": "#8a6ad8"
+   },
+   "licht": "innen_gemuetlich",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "biberkram",
+     "pos": [
+      0,
+      0.25,
+      1.2
+     ],
+     "art": "lautsprecher",
+     "schrift": "OCEAN WAVES|10 HOURS",
+     "offen": 1,
+     "groesse": 0.88
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S23~ocean",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO...",
+     "von": "S23~waves-0.15",
+     "bis": 42.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.2,
+       4.5
+      ],
+      "blick": [
+       0,
+       0.95,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strand",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "biberstrand"
+   },
+   "licht": "waldtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "miene": "wacht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO MUCH WATER",
+     "von": "S24~beach-0.3",
+     "bis": 45.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       3.6,
+       13.0
+      ],
+      "blick": [
+       0.25,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stock",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "biberstrand"
+   },
+   "licht": "waldtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "peinlich",
+     "haelt": "stock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STICKS: 1",
+     "von": "S25~one-0.1",
+     "bis": 46.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       9.6
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "glueck",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "biberstrand"
+   },
+   "licht": "waldtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "haelt": "stock",
+     "richtung": 180
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 1",
+     "von": "S26~luck-0.1",
+     "bis": "S26.ende+1.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       14.0
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S26.ende+1.4",
+   "ort": {
+    "name": "biberstrand"
+   },
+   "licht": "waldnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bi",
+     "typ": "stadtbiber",
+     "pos": [
+      -0.95,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "miene": "stolz",
+     "groesse": 0.55
+    },
+    {
+     "id": "bk",
+     "typ": "biberkram",
+     "pos": [
+      1.5,
+      0,
+      2.0
+     ],
+     "art": "stock",
+     "groesse": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 900: STILL 1 STICK",
+     "von": "S26.ende+1.5",
+     "bis": "S26.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.97,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       12.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

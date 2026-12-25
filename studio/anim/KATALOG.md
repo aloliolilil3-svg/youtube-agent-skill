@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 118 · Requisit: 485 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 126 · Übergang: 5
+Stand: Ort: 121 · Requisit: 488 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 128 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -325,6 +325,89 @@ Art: **innen** · Standardlicht: `beutellicht` · Aliase: `pouch_room` · Kamera
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Höhle von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `biberstrand`
+
+Strand: vorn Sand (Boden y 0), ab z -4 das endlose Meer mit rollenden Wellen und Schaum, Muscheln, Wolken.
+
+Art: **außen** · Standardlicht: `waldtag` · Aliase: `beaver_beach` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Strand von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `biberstrasse`
+
+Straße auf dem Rücken des Bibers (Boden y 0, Mitte frei): braunes Fell, bunte Häuser, dahinter Tannenwald. leer = keine Häuser mehr, nur Türrahmen-Löcher. hinten wald \| kahl \| frei (nur Himmel, Platz für eine Riesenfigur).
+
+Art: **außen** · Standardlicht: `waldtag` · Aliase: `beaver_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | Häuser weg |
+| `hinten` | `wald` \\| `kahl` \\| `frei` | `wald` | Hintergrund |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `biberwald`
+
+Waldlichtung (Boden y 0, Mitte frei) mit Tannen, Hügeln, Blumen und Wolken. kahl = alle Bäume abgenagt, nur spitze Baumstümpfe.
+
+Art: **außen** · Standardlicht: `waldtag` · Aliase: `beaver_forest` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kahl` | true/false | `false` | nur Stümpfe |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Lichtung von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -4537,6 +4620,27 @@ Kinderbett mit Kissen und Decke (Liegehöhe ≈ 0.52 m, Kopfende hinten). · Gr�
 | `farbe` | Farbe | `#7ec8f2` | Bettdecke |
 | `rahmen` | Farbe | `#c08a5a` | Holzrahmen |
 
+### `biberdamm`
+
+Biberdamm aus vielen Stämmen (breite m, hoehe m), quer zur Kamera. oeffnen = er wächst Stamm für Stamm von unten (0 nichts … 1 fertig). haeuser = kleine Häuser schief dazwischen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `beaver_dam`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `breite` | Zahl (≥ 2, ≤ 16) | `9` | Breite |
+| `hoehe` | Zahl (≥ 0.5, ≤ 14) | `4` | Höhe |
+| `haeuser` | true/false | `false` | Häuser eingebaut |
+
+### `biberkram`
+
+Kleinkram für die Biber-Stadt (Ursprung unten): lautsprecher (1.3 m, wackelt im Takt, Schallwellen bei oeffnen > 0; schrift = Schild unten, \| = neue Zeile), klo (1.5 m mit Spülkasten, rotem Hebel), hahn (Waschbecken 1.3 m, ein Tropfen fällt pro Sekunde), haufen (Holzhaufen 2.2 m, zwei wackelnde Füße und Duschkopf schauen heraus), pfuetze (2 m), stock (steht, 1.6 m), haus (kopfüber stehendes Haus 2.6 m), noten (Wasserwellen-Geräusch: blaue Tropfen und Wellen schweben). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `beaver_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `lautsprecher` \\| `klo` \\| `hahn` \\| `haufen` \\| `pfuetze` \\| `stock` \\| `haus` \\| `noten` | `lautsprecher` | was |
+| `schrift` | Text | `RIVER SOUNDS\|10 HOURS` | Schild am Lautsprecher |
+
 ### `bisssonne`
 
 Große Block-Sonne (Ø 5 m) aus leuchtenden Würfeln; „oeffnen“ 0 = ganz, 1 = rechts oben fehlt ein großer Biss mit Zahnspuren, das Licht wird schwächer. Ursprung = Mitte. · Größe ≈ 5 m · Halten: mit einer Hand · Aliase: `bitten_sun`
@@ -8552,6 +8656,18 @@ Runder Comic-Baum (2.6 m, Fuß y 0). treibt weg: wird mit Wurzeln nach oben hera
 | `zahl` | ganze Zahl (≥ 1, ≤ 12) | `1` | Bäume |
 | `reihen` | ganze Zahl (≥ 1, ≤ 6) | `1` | Reihen nach hinten |
 | `liegt` | Zahl (≥ -180, ≤ 180) | `0` | seitlich gekippt (Grad) |
+
+### `stadtbiber`
+
+Riesenbiber von vorn (Füße y 0, 5.9 m hoch, Kopf y 4.0, flacher Schwanz rechts bis x 3.6), Blick +Z: gelber Bauhelm mit Haus, Bleistift am Ohr, große orange Zähne. miene froh\|schlaf\|irre\|peinlich\|traurig\|stolz\|wacht (oeffnen: Augen gehen auf). haelt nichts\|stock\|stamm\|haus (vor der Brust). nagt = kaut schnell, Späne fliegen. stadt = Häuser auf Schultern, Helm, Schwanz. von_hinten geht über richtung 180. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `beaver_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `froh` \\| `schlaf` \\| `irre` \\| `peinlich` \\| `traurig` \\| `stolz` \\| `wacht` | `froh` | Gesicht |
+| `haelt` | `nichts` \\| `stock` \\| `stamm` \\| `haus` | `nichts` | in den Pfoten |
+| `nagt` | true/false | `false` | nagt |
+| `stadt` | true/false | `true` | Häuser |
 
 ### `stadtfaultier`
 
@@ -13974,6 +14090,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `vollmondnacht` | Helle Vollmondnacht ohne Mondscheibe am Himmel: tiefblau mit vielen Sternen, aber Gesichter (auch dunkle Haut) und Farben bleiben klar – für Mondfiguren und alle Nacht-Szenen mit viel Handlung. | `mondhell`, `full_moon_night` |
 | `vorstadtnacht` | Klare tiefblaue Nacht vor Häusern: Fenster leuchten sanft statt zu überstrahlen, Gesichter hell und farbig. | `suburb_night` |
 | `waechternacht` | Winternacht auf dem Wächterplatz: tiefblauer Himmel, warmes Augen- und Laternenlicht, Gesichter klar. | – |
+| `waldnacht` | Mondnacht im Wald: blau, gut lesbar, warme Fülle. | – |
+| `waldtag` | Waldlichtung am Tag: frischer blauer Himmel, warme Sonne. | – |
 | `weckgold` | Goldene Weck-Welle: warmes Goldlicht über Schnee. | – |
 | `weihnachtsnacht` | Drinnen mitten in der Nacht: Lampen fast aus, nur Weihnachtsbaum und Lichterketten glühen warm, draußen tiefe Nacht. | `baumlicht`, `lichterglanz` |
 | `weltall` | Offenes Weltall: kühles, klares Hauptlicht, violettes Fülllicht, dunkler Himmel, leuchtende Farben (passt zum Ort „weltall“). | `outer_space`, `sternenlicht` |
