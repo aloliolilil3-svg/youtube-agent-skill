@@ -182,6 +182,7 @@ NAMEN = {
     "galicien_teppich": "eigene Gruselmusik für Galicien: klagende Gaita (Sackpfeife) mit Bordun im langsamen 6/8-Takt, leise Schellen, Trommel wie Schritte",
     "tuerkei_teppich": "eigene Gruselmusik für die türkische Schwarzmeerküste: Kemençe (gestrichene Schwarzmeer-Geige) in Quarten im 7/8-Takt, tiefe Davul, Bordun wie Wind über dem Meer; für stetige Musik im Hintergrund",
     "norwegen_teppich": "eigene Gruselmusik für die norwegische Küste: einsames Bockshorn (weiche Rufe mit langem Nachhall), gezupfte Langeleik mit Bordun, dunkle Dünung und ein Nebelhorn-Grund; für stetige Musik im Hintergrund",
+    "schottland_teppich": "eigene Gruselmusik für die schottischen Highlands: Sackpfeife mit durchgehenden Bordunen und langsamer Klage mit Vorschlägen, dazu eine tiefe Trommel in der Ferne; für stetige Musik im Hintergrund",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -3390,6 +3391,45 @@ def _norwegen_teppich(k, n):
                 _lege_kreis(zither, zupf(hz, 0.55), int(wo + 0.012 * RATE) % n, 0.4, 1.0)
     duenung = _kreis_rauschen(rng, n, lambda f: _band(f, 240.0, 1.0)) * ((0.5 + 0.5 * np.sin(2 * np.pi * _kreis_hz(0.14, n) * t)) ** 2)[:, None]
     return 0.04 * grund + 0.02 * duenung + _hall_kreis(0.05 * horn + 0.035 * zither, 3.6, 0.5, hell=0.4, samen=135)
+
+
+@_teppich("schottland_teppich")
+def _schottland_teppich(k, n):
+    # Eigene Gruselmusik für die schottischen Highlands (25.12.2026): Sackpfeife – drei Bordune auf a, darüber eine
+    # langsame, eigene Klage mit schnellen Vorschlägen (die Pfeife setzt nie ab) – und eine tiefe Trommel in der Ferne.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    bordun, pfeife, trommel = (np.zeros((n, 2)) for _ in range(3))
+    for hz, a, pos in ((55.0, 0.8, -0.5), (110.0, 1.0, 0.4), (165.0, 0.35, 0.0), (220.0, 0.45, -0.3)):
+        for cent in (-4, 5):
+            ph = 2 * np.pi * _kreis_hz(hz * 2 ** (cent / 1200), n) * t + rng.uniform(0, 6.28)
+            bordun += _pan(a * (1 + 0.12 * np.sin(2 * np.pi * _kreis_hz(0.23, n) * t + pos)) * sum(np.sin(r * ph + 0.7 * r) / r ** 1.15 for r in range(1, 10)), pos)
+
+    def rohr(hz, lang, a):
+        m = int((lang + 0.03) * RATE)
+        u = np.arange(m) / RATE
+        ph = 2 * np.pi * hz * u + 0.05 * np.sin(2 * np.pi * 5.1 * u) * np.clip((u - 0.35) / 0.4, 0, 1)
+        huelle = np.clip(u / 0.012, 0, 1) * np.clip((lang + 0.03 - u) / 0.03, 0, 1)
+        return a * huelle * sum(np.sin(r * ph + 0.9 * r) * g for r, g in ((1, 0.8), (2, 0.7), (3, 0.75), (4, 0.4), (5, 0.3), (6, 0.15), (7, 0.1)))
+
+    # (Schlag, Tonhöhe, Länge in Schlägen); 32 Schläge je Runde
+    klage = ((0, 440.0, 3), (3, 523.3, 1), (4, 587.3, 3), (7, 523.3, 1), (8, 440.0, 2), (10, 392.0, 2), (12, 440.0, 4),
+             (16, 659.3, 3), (19, 587.3, 1), (20, 523.3, 2), (22, 587.3, 2), (24, 466.2, 3), (27, 440.0, 1), (28, 392.0, 1), (29, 440.0, 3))
+    schlag = 0.72
+    runden = max(1, round(n / RATE / (32 * schlag)))
+    schritt = n / (runden * 32)
+    for runde in range(runden):
+        for s, hz, lang in klage:
+            wo = int((runde * 32 + s) * schritt)
+            for i, v in enumerate((783.99, 587.33)):  # Vorschläge: zwei kurze Fingertöne vor jeder Note
+                _lege_kreis(pfeife, rohr(v, 0.035, 0.7), int(wo - (2 - i) * 0.05 * RATE) % n, 0.12, 1.0)
+            _lege_kreis(pfeife, rohr(hz, lang * schritt / RATE - 0.1, 1.0), wo % n, 0.12, 1.0)
+        for s in range(0, 32, 4):
+            for ab, a in ((0, 1.0), (0.5, 0.55)):
+                m = int(1.1 * RATE)
+                u = np.arange(m) / RATE
+                _lege_kreis(trommel, a * np.sin(2 * np.pi * (46 * u + 1.6 * (1 - np.exp(-u / 0.03)))) * np.exp(-u / 0.26), int((runde * 32 + s + ab) * schritt) % n, -0.15, 1.0)
+    return 0.012 * bordun + _hall_kreis(0.026 * pfeife + 0.16 * trommel, 3.4, 0.5, hell=0.35, samen=136)
 
 
 @_teppich("grillen_teppich")
