@@ -576,6 +576,8 @@ ersetzt die frühere Regel „jede Figur hat ihr eigenes Geräusch“.
 
 ## Deep Music Storys (neue Serie, Wunsch des Besitzers, 25.12.2026: „genau solche videos mit jedem song in meiner playlist“, „nur 1 song pro geschichte einblenden“)
 
+- **Titel im Ordner = Lied (Wunsch des Besitzers, 25.12.2026):** Jede Musik-Geschichte heißt genau „Song – Künstler“ (Feld `title` der Geschichte), nie nach der Handlung.
+
 - **Aufbau (unter 60 s, 150–170 Wörter, Englisch, ruhiger Erzähler, „you“):** 1. Die Geschichte beginnt im ersten Satz und trifft schon das Thema des Liedes (2–4 kurze Sätze). 2. „This is TITEL, by KÜNSTLER, from …“ 3. Ein Satz „It's about …“ in eigenen Worten. 4. Geschichte mit Zählern, Sprechblasen, kleinen Witzen und versteckten Hinweisen. 5. Schluss-Twist im letzten Satz, danach 2 s Schlussbild.
 - **Lied:** genau EINES pro Geschichte, einmal eingeblendet („NOW PLAYING“, Titel groß, Künstler, Jahr). Der Titel steht auf einem Gegenstand der Geschichte (Ringschachtel, Autoradio, Handy-Nachricht …). Jahr, Album und Bedeutung vorher mit Quelle prüfen; ohne Quelle kein „It's about“. Keine Songzeilen, keine Ähnlichkeit mit Künstlern. Das Lied selbst kommt nie in die Datei; `musik_tipp` nennt es für die App.
 - **Bild:** Baukasten `studio/legenden/deep.js` (Figur mit Mienen, Handy, Chat, Sprechblase, Marke, Kalender, Ring, Liedzeile, Untertitel). Jeder Film eigene Farbwelt und eigene Figuren; Köpfe groß, Lichtkante links/rechts, Gesicht nie hinter Untertitel (y ≈ 1385) oder Marken. Figur an der Seite: Traurig = innere Brauen hoch.
