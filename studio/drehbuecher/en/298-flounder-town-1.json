@@ -1,0 +1,2529 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Eye Just Walked Away 🐟 Part 1",
+ "geschichte": "en/298-flounder-town-1",
+ "zufall": 2981,
+ "figuren": {
+  "nilo": {
+   "name": "Nilo",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#b8402a",
+   "oberteil": "#2f7fe0",
+   "motiv": "blitz",
+   "motivfarbe": "gelb",
+   "hose": "#3a3f55",
+   "schuhe": "#ffffff"
+  },
+  "zoe": {
+   "name": "Zoe",
+   "alter": "kind",
+   "haut": "#d9a071",
+   "haare": "dutt",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#ff4fa0",
+   "motiv": "stern",
+   "motivfarbe": "gelb",
+   "hose": "#7a3fd0",
+   "schuhe": "#ffffff"
+  },
+  "leute_c": {
+   "name": "Player",
+   "haut": "hell",
+   "haare": "zopf",
+   "haarfarbe": "#e9b52b",
+   "oberteil": "#ff8a1f",
+   "hose": "#22357a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.75,
+      0,
+      3.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "koffer_auge",
+     "pos": [
+      0.6,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "geht": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "jubeln",
+     "von": 0.02,
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "au",
+     "von": 0,
+     "dauer": 0.95,
+     "nach": [
+      0.9,
+      0,
+      1.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.05,
+     "dauer": 0.55
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR EYE!!",
+     "von": 0.05,
+     "bis": 0.94,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.7,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klettert",
+   "von": "S01~walked-0.05",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      -0.9,
+      3,
+      0
+     ],
+     "offen": 0.16,
+     "treibt": "auge",
+     "reise": true,
+     "richtung": 180,
+     "muster_b": "bauch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fu",
+     "von": "S01~walked-0.05",
+     "dauer": 1.07,
+     "weit": 0.5,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE!",
+     "von": "S01~away-0.15",
+     "bis": 2.03,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       3.9,
+       8.6
+      ],
+      "blick": [
+       -1.6,
+       3.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flunder",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "koralle"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      -0.3,
+      3,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "fu",
+     "von": "S02-0.1",
+     "dauer": 1.73,
+     "nach": [
+      0.3,
+      3,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A FLOUNDER",
+     "von": "S02~flounder-0.2",
+     "bis": 3.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.6,
+       11.4
+      ],
+      "blick": [
+       0.1,
+       3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leute",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "offen": 0,
+     "gesicht": "gemischt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2,000,000 PEOPLE",
+     "von": "S03~two-0.15",
+     "bis": 6.71,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "pos_ende": [
+       0,
+       8,
+       17
+      ],
+      "blick_ende": [
+       0,
+       2.8,
+       -3
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "normal",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "offen": 0,
+     "groesse": 0.62,
+     "miene": "froh",
+     "mund": "froh",
+     "richtung": 20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NORMAL BABY FISH",
+     "von": "S04~normal-0.4",
+     "bis": 9.29,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.5,
+       8.6
+      ],
+      "blick": [
+       0,
+       3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "seite1",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0.55,
+      3,
+      0
+     ],
+     "offen": 0,
+     "richtung": 180,
+     "muster_b": "bauch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY SIDE: 1 EYE",
+     "von": "S05-0.1",
+     "bis": 10.73,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7cc0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       3.5,
+       8.2
+      ],
+      "blick": [
+       -1.0,
+       3.1,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "seite2",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0.4,
+      3,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OTHER SIDE: 1 EYE",
+     "von": "S06-0.1",
+     "bis": 12.46,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       3.5,
+       8.2
+      ],
+      "blick": [
+       1.3,
+       3.1,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zoe",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#d86a9a"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "winken",
+     "von": "S07~zoe-0.15",
+     "dauer": 1.8,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZOE",
+     "von": "S07~zoe-0.15",
+     "bis": 14.84,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       7.8
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bus",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bu",
+     "typ": "bus",
+     "pos": [
+      1.6,
+      0,
+      -0.5
+     ],
+     "farbe": "gelb",
+     "ziel": "OTHER SIDE",
+     "richtung": 20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bu",
+     "von": "S08-0.05",
+     "dauer": 2.16,
+     "nach": [
+      -0.4,
+      0,
+      0.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3 DAYS BY BUS",
+     "von": "S08~three-0.15",
+     "bis": 17.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.0,
+       17
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kante",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "strassenkante",
+     "pos": [
+      0,
+      3.4,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE EDGE",
+     "von": "S09~edge-0.15",
+     "bis": 19.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.8,
+       11
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "freitag",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      1.05,
+      3.4,
+      0.55
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "strassenkante",
+     "pos": [
+      0,
+      3.4,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "winken",
+     "von": "S10-0.05",
+     "dauer": 1.8,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY FRIDAY",
+     "von": "S10~friday-0.2",
+     "bis": 21.2,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       3.5,
+       8.0
+      ],
+      "blick": [
+       0.55,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopfueber",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      1.05,
+      3.4,
+      0.55
+     ],
+     "ausdruck": "kichern",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "strassenkante",
+     "pos": [
+      0,
+      3.4,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI ZOE ↓",
+     "von": "S11~stand-0.1",
+     "bis": 23.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       3.4,
+       6.6
+      ],
+      "blick": [
+       0.95,
+       3.15,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koffer",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.75,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "koffer_auge",
+     "pos": [
+      0.6,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "miene": "streng"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A SUITCASE?!",
+     "von": "S12~suitcase-0.2",
+     "bis": 25.98,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.8,
+       9.6
+      ],
+      "blick": [
+       0.05,
+       1.35,
+       2.8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ueberkopf",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      -0.6,
+      3,
+      0
+     ],
+     "offen": 0.1,
+     "treibt": "auge",
+     "reise": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fu",
+     "von": "S13-0.05",
+     "dauer": 1.68,
+     "weit": 0.72,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OVER THE HEAD",
+     "von": "S13~over-0.15",
+     "bis": 27.73,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       4.2,
+       8.2
+      ],
+      "blick": [
+       0.7,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neben",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "koralle"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      -0.3,
+      3,
+      0
+     ],
+     "offen": 0.72,
+     "treibt": "auge",
+     "miene": "froh",
+     "mund": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fu",
+     "von": "S14~moved-0.2",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S14~zoe-0.2",
+     "dauer": 1.02,
+     "pos": [
+      1.2,
+      3.4,
+      1
+     ],
+     "farbe": "#ffc0dc",
+     "anzahl": 50,
+     "radius": 1.2
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO, NEIGHBOR",
+     "von": "S14~zoe-0.35",
+     "bis": 30.34,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       3.6,
+       8.2
+      ],
+      "blick": [
+       1.1,
+       3.2,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      -0.9,
+      1.7,
+      2
+     ],
+     "offen": 0,
+     "auge": 1,
+     "groesse": 0.4
+    },
+    {
+     "id": "f2",
+     "typ": "riesenflunder",
+     "pos": [
+      0.9,
+      3.2,
+      0.6
+     ],
+     "auge": 1,
+     "groesse": 0.42,
+     "muster": "zebra"
+    },
+    {
+     "id": "f3",
+     "typ": "riesenflunder",
+     "pos": [
+      -0.7,
+      4.6,
+      -0.8
+     ],
+     "auge": 1,
+     "groesse": 0.42,
+     "muster": "schach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY ONE OF THEM",
+     "von": "S15-0.1",
+     "bis": 32.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.2,
+       10.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      -1.7,
+      3,
+      0
+     ],
+     "offen": 0,
+     "auge": 1,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TRUE FACT",
+     "von": "S16-0.03",
+     "bis": 32.78,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.2,
+       5.2
+      ],
+      "blick": [
+       0.3,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#d86a9a"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "au",
+     "typ": "koffer_auge",
+     "pos": [
+      -1.15,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "groesse": 0.75
+    },
+    {
+     "id": "a2",
+     "typ": "koffer_auge",
+     "pos": [
+      1.15,
+      0,
+      0.6
+     ],
+     "miene": "froh",
+     "groesse": 0.75
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "jubeln",
+     "von": "S17~two-0.2",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THEM: 2",
+     "von": "S17~two-0.15",
+     "bis": 34.14,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.35,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "null",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "US: 0",
+     "von": "S18~zero-0.35",
+     "bis": 35.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       7.6000000000000005
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "legt",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      3.4,
+      0
+     ],
+     "offen": 0,
+     "treibt": "legt",
+     "auge": 1,
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fu",
+     "von": "S19~lay-0.3",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "fu",
+     "von": "S19~lay-0.3",
+     "dauer": 1.1,
+     "nach": [
+      0,
+      0.9,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEDTIME",
+     "von": "S19~fish-0.1",
+     "bis": 37.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7cc0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       4.8,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aufuns",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "zappeln",
+     "von": "S20-0.05",
+     "dauer": 1.1,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "fu",
+     "von": "S20-0.1",
+     "dauer": 0.6,
+     "nach": [
+      0,
+      2.75,
+      -1.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S20~us-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.4,
+      3
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 60,
+     "radius": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SQUISH",
+     "von": "S20~us-0.15",
+     "bis": 39.06,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.1,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       2
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fruehstueck",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BREAKFAST?",
+     "von": "S21-0.03",
+     "bis": 40.1,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7.6000000000000005
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sand1",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.35,
+      0,
+      3.2
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "ss",
+     "typ": "sandstrahl",
+     "pos": [
+      0.62,
+      0,
+      3.4
+     ],
+     "offen": 0.3,
+     "hoehe": 2.4,
+     "haufen": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ss",
+     "von": "S22-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAND.",
+     "von": "S22-0.03",
+     "bis": 40.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#e2cc92"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7.8
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dusche",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHOWER?",
+     "von": "S23-0.03",
+     "bis": 41.86,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7cc0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7.6000000000000005
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sand2",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "ss",
+     "typ": "sandstrahl",
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "offen": 0.6,
+     "dusche": true,
+     "hoehe": 2.4,
+     "haufen": 0.5,
+     "breite": 0.45
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAND.",
+     "von": "S24-0.03",
+     "bis": 42.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#e2cc92"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.45,
+       8.2
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oben",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#ff8a4a"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 8
+    },
+    "leute_c": {
+     "pos": [
+      0.6,
+      0,
+      2.8
+     ],
+     "ausdruck": "lachen",
+     "richtung": -8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "muster": "natur",
+     "nach": "schach",
+     "welle": "links",
+     "gesicht": "gemischt"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "jubeln",
+     "von": "S25~got",
+     "dauer": 2.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "leute_c",
+     "was": "jubeln",
+     "von": "S25~sun",
+     "dauer": 2.0,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bm",
+     "von": "S25~colors-0.7",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "konfetti",
+     "von": "S25~sun",
+     "dauer": 1.68,
+     "pos": [
+      0,
+      5,
+      1
+     ],
+     "anzahl": 60
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UPSTAIRS: PARTY",
+     "von": "S25~upstairs-0.05",
+     "bis": 45.68,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.0,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "steve",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.5,
+      0,
+      3.2
+     ],
+     "ausdruck": "muede",
+     "richtung": 12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "wu",
+     "typ": "wurm_steve",
+     "pos": [
+      0.55,
+      0,
+      3.2
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "US: STEVE",
+     "von": "S26~steve-0.3",
+     "bis": 46.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.35,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.0,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wurm",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "wu",
+     "typ": "wurm_steve",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "offen": 0,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A WORM",
+     "von": "S27~worm-0.15",
+     "bis": 48.29,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       6.0
+      ],
+      "blick": [
+       0,
+       0.85,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopft",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      -0.35,
+      0,
+      3.4
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    },
+    {
+     "id": "wu",
+     "typ": "wurm_steve",
+     "pos": [
+      0.75,
+      0,
+      2.7
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "anime_stampfen",
+     "von": "S28~knocked-0.35",
+     "dauer": 1.0,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S28~knocked",
+     "dauer": 1.0,
+     "pos": [
+      -0.4,
+      0.1,
+      3.6
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 40,
+     "radius": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S28~knocked-0.05",
+     "bis": 50.48,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.05,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hallo",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO?",
+     "von": "S29-0.03",
+     "bis": 51.29,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7.2
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jemand",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e2cc92",
+    "haeuser": false
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fu",
+     "typ": "riesenflunder",
+     "pos": [
+      0,
+      2.95,
+      -1.2
+     ],
+     "offen": 0,
+     "lage": "liegt",
+     "groesse": 2.6,
+     "muster_b": "bauch",
+     "auge": 1
+    },
+    {
+     "id": "la",
+     "typ": "parklaterne",
+     "pos": [
+      -1.25,
+      0,
+      1.4
+     ],
+     "hoehe": 2.1,
+     "licht": 9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANYBODY?",
+     "von": "S30-0.03",
+     "bis": 52.19,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7.6000000000000005
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0.32,
+      3.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nilo",
+     "was": "zappeln",
+     "von": "S31~knocked-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S31~knocked",
+     "dauer": 1.2,
+     "pos": [
+      0,
+      0.4,
+      3.6
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 90,
+     "radius": 1.4
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S31~knocked",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.35,
+      3.4
+     ],
+     "radius": 3,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S31~back",
+     "dauer": 1.09,
+     "pos": [
+      0,
+      0.4,
+      3.6
+     ],
+     "farbe": "#e2cc92",
+     "anzahl": 90,
+     "radius": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S31~knocked-0.05",
+     "bis": 54.23,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boden",
+   "von": "S31.ende+0.7",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "tintenschwarz",
+   "figuren": {
+    "nilo": {
+     "pos": [
+      0,
+      0.32,
+      3.2
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fb",
+     "typ": "flunderboden",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fb",
+     "von": "S31.ende+1.3",
+     "dauer": 0.5,
+     "weit": 0.14,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S31.ende+1.3",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "???",
+     "von": "S31.ende+1.4",
+     "bis": "S31.ende+3.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8
+      ],
+      "blick": [
+       0,
+       1.1,
+       3
+      ],
+      "pos_ende": [
+       0.05,
+       6.2,
+       11
+      ],
+      "blick_ende": [
+       0,
+       0.3,
+       1.5
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
