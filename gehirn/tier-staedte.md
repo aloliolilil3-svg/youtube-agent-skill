@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 25.12., 19:45 UTC:** geschickt und im Ordner: 294, 296, 297, 298, 299, 300, 301, 302, 303, 305 (je 2 Teile). In der Rechen-Schlange: 306 Pfau 1 + 2. 307 Wandelndes Blatt und 308 Einsiedlerkrebs: Szenen fertig, Stimmen laufen. Danach: Schnecken-Stadt.
+**Stand 25.12., 20:10 UTC:** geschickt und im Ordner: 294, 296, 297, 298, 299, 300, 301, 302, 303, 305, 306 (je 2 Teile). In der Rechen-Schlange: 307 Wandelndes Blatt 1 + 2. 308 Einsiedlerkrebs und 310 Schnecke: Szenen fertig, Stimmen laufen.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -77,3 +77,12 @@ Schlangen-Trick (vordere Glieder aufblähen, Augenflecken): [National Geographic
 ## Quellen Einsiedlerkrebs (308)
 - Wartet stundenlang neben einer zu großen Muschel, Schlange nach Größe, Tausch in Sekunden: [Scientific American](https://scientificamerican.com/article/life-shell-game-hermit-crabs-exchange-shells), [Discover](https://discovermagazine.com/planet-earth/hermit-crabs-line-up-by-size-to-exchange-shells)
 - Müll als Haus: [Smithsonian](https://www.smithsonianmag.com/smart-news/hermit-crabs-using-trash-as-shells-across-the-world-scientists-find-180983701/)
+
+
+## 310 Schnecke („Somebody Just Threw My Town“)
+
+- Stadt auf einer Gartenschnecke. Die alte Dame wirft sie jede Nacht über den Zaun (Salat!). Alle glauben, die Schnecke läuft nachts heim. Ende Teil 1: Die Schnecke schläft – eine zweite Hand kommt.
+- Teil 2: Der Nachbar wirft sie jeden Morgen zurück (Tomaten!). Der Zettel „Please stop throwing us“ wird für einen Liebesbrief gehalten → Hochzeit → die Braut wirft den „Strauß“ = die Schnecke.
+- Wahr: Gartenschnecken finden über kurze Strecken heim (Queen Mary University, 2014: ab etwa 20 m fast nie, https://www.qmul.ac.uk/news/latest-news/2014/se/best-way-to-rid-a-garden-of-snails-revealed-by-qmul-scientist.html; BBC/Exeter 2010). Bei Trockenheit verschließen sie das Haus mit getrocknetem Schleim.
+- Bausteine: stadtschnecke, gartenhand, schneckenkram, Orte zaungarten, schneckenstrasse.
+- Schluss-Idee verbraucht: „Die Rettung ist nur ein zweiter Werfer“, „falscher Brautstrauß“.
