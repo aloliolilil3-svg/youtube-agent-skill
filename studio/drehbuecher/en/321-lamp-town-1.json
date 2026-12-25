@@ -89,11 +89,12 @@
      "typ": "anglerkram",
      "pos": [
       0,
-      1.5,
-      4.4
+      1.6,
+      4.0
      ],
      "offen": 0,
-     "art": "fischlein"
+     "art": "fischlein",
+     "groesse": 1.35
     }
    ],
    "effekte": [
@@ -115,15 +116,15 @@
     {
      "typ": "oeffnen",
      "requisit": "ak",
-     "von": 0.02,
-     "dauer": 0.55,
+     "von": 0.08,
+     "dauer": 0.65,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "oeffnen",
      "requisit": "an",
-     "von": 0.5,
+     "von": 0.75,
      "dauer": 0.25,
      "weit": 0.05,
      "federn": false
@@ -135,7 +136,7 @@
       "pos": [
        0,
        3.2,
-       14.6
+       12.6
       ],
       "blick": [
        0,
@@ -143,7 +144,7 @@
        0
       ],
       "fov": 50,
-      "bewegung": "schnell_ran"
+      "bewegung": "wackeln"
      }
     }
    ]
@@ -176,7 +177,7 @@
      "stil": "label",
      "text": "AGAIN?!",
      "von": "S02-0.05",
-     "bis": 2.32,
+     "bis": 2.66,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -251,7 +252,7 @@
      "stil": "label",
      "text": "SO WARM",
      "von": "S03~nice-0.2",
-     "bis": 4.37,
+     "bis": 4.73,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -302,7 +303,7 @@
      "stil": "label",
      "text": "HI!",
      "von": "S04~fish-0.15",
-     "bis": 6.42,
+     "bis": 6.11,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -353,7 +354,7 @@
      "stil": "label",
      "text": "HOME",
      "von": "S05~head-0.3",
-     "bis": 8.17,
+     "bis": 8.07,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -405,7 +406,7 @@
      "stil": "label",
      "text": "HELLO?",
      "von": "S06~dark-0.2",
-     "bis": 10.22,
+     "bis": 10.17,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -489,7 +490,7 @@
      "stil": "label",
      "text": "BEST LAMP EVER",
      "von": "S07~love-0.1",
-     "bis": 11.97,
+     "bis": 12.2,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -561,7 +562,7 @@
      "stil": "label",
      "text": "CRISPY",
      "von": "S08~tan-0.2",
-     "bis": 13.72,
+     "bis": 14.2,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -649,7 +650,7 @@
      "stil": "label",
      "text": "OOOOH",
      "von": "S09~everybody-0.1",
-     "bis": 15.47,
+     "bis": 16.57,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -702,7 +703,7 @@
      "stil": "label",
      "text": "SO SHINY",
      "von": "S10~closer-0.3",
-     "bis": 17.22,
+     "bis": 18.58,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -763,7 +764,7 @@
      "stil": "label",
      "text": "OOH.",
      "von": "S11~ooh-0.05",
-     "bis": 18.37,
+     "bis": 20.47,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -816,7 +817,7 @@
      "stil": "label",
      "text": "...",
      "von": "S12~nothing-0.1",
-     "bis": 19.82,
+     "bis": 21.95,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -881,7 +882,7 @@
      "stil": "label",
      "text": "2X",
      "von": "S13~twice-0.1",
-     "bis": 22.17,
+     "bis": 24.51,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -965,7 +966,7 @@
      "stil": "label",
      "text": "WHOOOA!",
      "von": "S14~very-0.1",
-     "bis": 24.52,
+     "bis": 26.71,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1018,7 +1019,7 @@
      "stil": "label",
      "text": "BACTERIA",
      "von": "S15~bacteria-0.2",
-     "bis": 27.17,
+     "bis": 29.99,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1090,7 +1091,7 @@
      "stil": "label",
      "text": "PAYDAY",
      "von": "S16-0.05",
-     "bis": 28.32,
+     "bis": 31.22,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1144,7 +1145,7 @@
      "stil": "label",
      "text": "ZZZ",
      "von": "S17~day-0.1",
-     "bis": 30.67,
+     "bis": 33.53,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -1270,7 +1271,7 @@
      "stil": "label",
      "text": "MARRY ME?",
      "von": "S18~proposed-0.05",
-     "bis": 33.62,
+     "bis": 36.85,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1344,7 +1345,7 @@
      "stil": "label",
      "text": "SO... YES?",
      "von": "S19~no-0.3",
-     "bis": 35.37,
+     "bis": 38.83,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1412,7 +1413,7 @@
      "stil": "label",
      "text": "LOOK!",
      "von": "S20~something-0.1",
-     "bis": 37.42,
+     "bis": 41.37,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1469,7 +1470,7 @@
      "stil": "label",
      "text": "ANOTHER ONE!",
      "von": "S21~second-0.05",
-     "bis": 38.57,
+     "bis": 42.83,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -1560,10 +1561,10 @@
      "stil": "label",
      "text": "HIIII!",
      "von": "S22~waved-0.2",
-     "bis": 39.42,
+     "bis": 44.46,
      "bild_y": 0.12,
      "breite": 0.95,
-     "farbe": "#ffffff"
+     "farbe": "#7ce3e8"
     }
    ],
    "einstellungen": [
@@ -1619,7 +1620,7 @@
      "stil": "label",
      "text": "COME OVER!",
      "von": "S23~closer-0.2",
-     "bis": 40.87,
+     "bis": 46.04,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1671,7 +1672,7 @@
      "stil": "label",
      "text": "CLOSER...",
      "von": "S24~closer-0.15",
-     "bis": 42.02,
+     "bis": 47.59,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -1836,7 +1837,7 @@
      "bis": "S25.ende+3.2",
      "bild_y": 0.12,
      "breite": 0.95,
-     "farbe": "#ffd34d"
+     "farbe": "#ff5a4a"
     }
    ],
    "einstellungen": [
