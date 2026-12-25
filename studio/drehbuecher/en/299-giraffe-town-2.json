@@ -1,0 +1,2340 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Monster Took My Goat 🦒 Part 2",
+ "geschichte": "en/299-giraffe-town-2",
+ "zufall": 2992,
+ "figuren": {
+  "tilda": {
+   "name": "Tilda",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "lang",
+   "haarfarbe": "#e0692a",
+   "oberteil": "#2fa86a",
+   "motiv": "stern",
+   "motivfarbe": "gelb",
+   "hose": "#2f5fd0",
+   "schuhe": "#ffd21f"
+  },
+  "mayor": {
+   "name": "Mayor",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "grau",
+   "oberteil": "#7a2f9a",
+   "aermel": "lang",
+   "hose": "#22252f",
+   "extras": [
+    "hut",
+    "schnurrbart"
+   ]
+  },
+  "leute_b": {
+   "name": "Player",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "schwarz",
+   "oberteil": "#2ec4b6",
+   "hose": "#4a4d55"
+  },
+  "leute_c": {
+   "name": "Player",
+   "haut": "hell",
+   "haare": "zopf",
+   "haarfarbe": "#e9b52b",
+   "oberteil": "#ff8a1f",
+   "hose": "#22357a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "tierstrasse",
+    "viertel": "ruecken",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      -0.8,
+      0,
+      3.3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zu",
+     "typ": "riesenzunge",
+     "pos": [
+      0.5,
+      0,
+      2.7
+     ],
+     "offen": 0.58,
+     "modus": "nimmt",
+     "dicke": 0.46
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tilda",
+     "was": "jubeln",
+     "von": 0.02,
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zu",
+     "von": 0.02,
+     "dauer": 1.26,
+     "weit": 0.76,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.05,
+     "dauer": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY GOAT!!",
+     "von": 0.05,
+     "bis": 1.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.8,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.5
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~goat-0.05",
+   "ort": {
+    "name": "savanne",
+    "baeume": false,
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hf",
+     "typ": "halsfahrt",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tempo": 16,
+     "licht": 1,
+     "zunge": true,
+     "kevin": true,
+     "ende": 4.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MEEEH!",
+     "von": "S01~goat",
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       5.0,
+       6.4
+      ],
+      "blick": [
+       0,
+       5.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bein",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "savanne",
+    "baeume": false,
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      0.05,
+      4.35,
+      0.25
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hf",
+     "typ": "halsfahrt",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tempo": 16,
+     "licht": 1,
+     "zunge": true,
+     "kevin": true,
+     "ende": 5.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tilda",
+     "was": "jubeln",
+     "von": "S02-0.05",
+     "dauer": 2.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOT YOU",
+     "von": "S02~grabbed-0.1",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       5.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gi",
+     "typ": "riesengiraffe",
+     "pos": [
+      -1.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "licht": 1,
+     "zunge": 1,
+     "richtung": -20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UP!",
+     "von": "S03~up-0.15",
+     "bis": 5.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.5,
+       3,
+       20
+      ],
+      "blick": [
+       0.6,
+       8.2,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bauch",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gi",
+     "typ": "riesengiraffe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "licht": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BELLY",
+     "von": "S04~belly-0.1",
+     "bis": 6.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       2.0,
+       7.2
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "pos_ende": [
+       1.0,
+       5.2,
+       8.2
+      ],
+      "blick_ende": [
+       0.2,
+       6.6,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "hals",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "savanne",
+    "baeume": false,
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      0.05,
+      4.35,
+      0.25
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hf",
+     "typ": "halsfahrt",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tempo": 22,
+     "licht": 1,
+     "zunge": true,
+     "kevin": true,
+     "ende": 5.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tilda",
+     "was": "jubeln",
+     "von": "S05-0.05",
+     "dauer": 2,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NECK",
+     "von": "S05~neck-0.1",
+     "bis": 7.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       5.0,
+       9.6
+      ],
+      "blick": [
+       0,
+       5.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "savanne",
+    "baeume": false,
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      0.05,
+      4.35,
+      0.25
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hf",
+     "typ": "halsfahrt",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tempo": 38,
+     "licht": 1,
+     "zunge": true,
+     "kevin": true,
+     "ende": 5.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tilda",
+     "was": "jubeln",
+     "von": "S06-0.05",
+     "dauer": 3,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "6,000 STAIRS",
+     "von": "S06-0.05",
+     "bis": "S06~nine-0.05",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 SECONDS",
+     "von": "S06~nine-0.05",
+     "bis": 9.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S06~nine",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      5.6,
+      0
+     ],
+     "radius": 6,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       5.4,
+       8.8
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "puenktlich",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "tierstrasse",
+    "viertel": "kopf",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ke",
+     "typ": "ziege_kevin",
+     "pos": [
+      0.95,
+      0,
+      2.9
+     ],
+     "offen": 0,
+     "panik": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tilda",
+     "was": "jubeln",
+     "von": "S07~finally-0.1",
+     "dauer": 1.6,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S07~time-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      1.8,
+      3
+     ],
+     "farbe": "#fff4b0",
+     "anzahl": 50,
+     "radius": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ON TIME!",
+     "von": "S07~time-0.35",
+     "bis": 11.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.35,
+       6.8
+      ],
+      "blick": [
+       0.15,
+       1.02,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehne",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      0,
+      7,
+      0
+     ],
+     "offen": 0,
+     "treibt": "maul",
+     "miene": "zu",
+     "licht": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ko",
+     "von": "S08-0.02",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TEETH",
+     "von": "S08~teeth-0.1",
+     "bis": 12.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       6.4,
+       9.2
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      0,
+      7,
+      0
+     ],
+     "offen": 0,
+     "miene": "zu",
+     "maul": 0.6,
+     "licht": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIANT EYES",
+     "von": "S09~giant-0.1",
+     "bis": 14.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       8.3,
+       7.0
+      ],
+      "blick": [
+       0,
+       7.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zu",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      0,
+      7,
+      0
+     ],
+     "offen": 0,
+     "miene": "zu",
+     "maul": 0.2,
+     "licht": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "Zzz…",
+     "von": "S10-0.05",
+     "bis": 14.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       7.4,
+       8.4
+      ],
+      "blick": [
+       0,
+       7.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keins",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "tierstrasse",
+    "viertel": "kopf",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ke",
+     "typ": "ziege_kevin",
+     "pos": [
+      0.95,
+      0,
+      2.9
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO MONSTER",
+     "von": "S11~no-0.05",
+     "bis": 16.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.25,
+       6.2
+      ],
+      "blick": [
+       0.1,
+       1.0,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unsere",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gi",
+     "typ": "riesengiraffe",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "licht": 1,
+     "miene": "zu",
+     "zunge": 0.5,
+     "richtung": -35
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR GIRAFFE?!",
+     "von": "S12~our-0.1",
+     "bis": 17.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       11,
+       9
+      ],
+      "blick": [
+       1.2,
+       11.4,
+       0
+      ],
+      "pos_ende": [
+       1.5,
+       8.4,
+       23
+      ],
+      "blick_ende": [
+       0.4,
+       6.6,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaf",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      0,
+      7,
+      0
+     ],
+     "offen": 0,
+     "miene": "zu",
+     "kaut": true,
+     "licht": 1
+    },
+    {
+     "id": "ba",
+     "typ": "stadtbaum",
+     "pos": [
+      -0.6,
+      5.6,
+      4.2
+     ],
+     "offen": 0,
+     "liegt": -80,
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S13~eats",
+     "dauer": 1.33,
+     "pos": [
+      0,
+      5.4,
+      4
+     ],
+     "farbe": "#5fd06a",
+     "anzahl": 70,
+     "radius": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLEEP-EATING",
+     "von": "S13~eats-0.1",
+     "bis": 19.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       6.4,
+       9.0
+      ],
+      "blick": [
+       0,
+       6.5,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trug",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "savanne",
+    "tempo": 2.2,
+    "zeit": "abend"
+   },
+   "licht": "savannenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gi",
+     "typ": "riesengiraffe",
+     "pos": [
+      -0.8,
+      0,
+      0
+     ],
+     "offen": 0,
+     "geht": 0.42,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIS WHOLE LIFE",
+     "von": "S14~whole-0.1",
+     "bis": 21.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.4,
+       25
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hungrig",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "abend"
+   },
+   "licht": "savannenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      0,
+      7,
+      0
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "richtung": 14,
+     "blicky": -0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUNGRY",
+     "von": "S15~hungry-0.15",
+     "bis": 24.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       7.1,
+       10.6
+      ],
+      "blick": [
+       0,
+       6.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biss",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "savanne",
+    "baeume": false,
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      0.05,
+      4.35,
+      0.25
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hf",
+     "typ": "halsfahrt",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tempo": 0,
+     "licht": 1,
+     "zunge": true,
+     "kevin": true,
+     "ende": 5.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tilda",
+     "was": "jubeln",
+     "von": "S16-0.05",
+     "dauer": 2.4,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S16~bit",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      5.9,
+      0.2
+     ],
+     "radius": 2.4,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S16~bit",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      5.9,
+      0.6
+     ],
+     "farbe": "#ffffff",
+     "anzahl": 50,
+     "radius": 0.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHOMP",
+     "von": "S16~bit-0.05",
+     "bis": 25.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       5.5,
+       6.6
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auf",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      0,
+      7,
+      0
+     ],
+     "offen": 0,
+     "treibt": "augen",
+     "zunge": 0.6,
+     "licht": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ko",
+     "von": "S17~eyes-0.05",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S17~eyes-0.05",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "!!!",
+     "von": "S17~eyes-0.05",
+     "bis": 27.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       7.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      -0.3,
+      4.35,
+      5.0
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      0,
+      7,
+      0
+     ],
+     "offen": 0,
+     "miene": "wach",
+     "blicky": -0.9,
+     "zunge": 1,
+     "licht": 1
+    },
+    {
+     "id": "ke",
+     "typ": "ziege_kevin",
+     "pos": [
+      0.55,
+      4.3,
+      4.7
+     ],
+     "offen": 0,
+     "richtung": 200,
+     "groesse": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       5.6,
+       11.8
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sanft",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "savanne",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gi",
+     "typ": "riesengiraffe",
+     "pos": [
+      -2.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "licht": 1,
+     "treibt": "kopf_runter",
+     "miene": "froh",
+     "zunge": 0.4,
+     "richtung": -12
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gi",
+     "von": "S19-0.05",
+     "dauer": 2.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GENTLY",
+     "von": "S19~gently-0.15",
+     "bis": 30.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       6.4,
+       21
+      ],
+      "blick": [
+       1.0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pflanzt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "tierstrasse",
+    "viertel": "ruecken"
+   },
+   "licht": "savannentag",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      -0.9,
+      0,
+      3.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 10
+    },
+    "mayor": {
+     "pos": [
+      0.95,
+      0,
+      3.2
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    },
+    "leute_b": {
+     "pos": [
+      -1.7,
+      0,
+      2.0
+     ],
+     "ausdruck": "lachen",
+     "richtung": 15
+    },
+    "leute_c": {
+     "pos": [
+      1.75,
+      0,
+      2.0
+     ],
+     "ausdruck": "lachen",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ba",
+     "typ": "stadtbaum",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "treibt": "waechst",
+     "zahl": 3,
+     "reihen": 2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tilda",
+     "was": "jubeln",
+     "von": "S20~plants",
+     "dauer": 1.8,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "mayor",
+     "was": "winken",
+     "von": "S20~plants",
+     "dauer": 1.8,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ba",
+     "von": "S20~plants-0.2",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 TREE A DAY",
+     "von": "S20~one-0.1",
+     "bis": 33.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.0,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuerihn",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "savanne"
+   },
+   "licht": "savannentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      0,
+      7,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "kaut": true
+    },
+    {
+     "id": "ba",
+     "typ": "stadtbaum",
+     "pos": [
+      0.6,
+      5.6,
+      4.2
+     ],
+     "offen": 0,
+     "liegt": 80,
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S21",
+     "dauer": 1.03,
+     "pos": [
+      0,
+      8,
+      2
+     ],
+     "farbe": "#ff8ab0",
+     "anzahl": 40,
+     "radius": 2
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST FOR HIM ♥",
+     "von": "S21-0.05",
+     "bis": 34.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       6.7,
+       9.8
+      ],
+      "blick": [
+       0,
+       6.7,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "danke",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "savanne"
+   },
+   "licht": "savannentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      0,
+      7,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "treibt": "zunge"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ko",
+     "von": "S22~thank-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THANK YOU",
+     "von": "S22~thank-0.15",
+     "bis": 35.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       6.4,
+       10
+      ],
+      "blick": [
+       0,
+       6.4,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zunge",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "tierstrasse",
+    "viertel": "knie"
+   },
+   "licht": "savannentag",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zu",
+     "typ": "riesenzunge",
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "offen": 0,
+     "modus": "leckt",
+     "hoehe": 0.35,
+     "weite": 3.0,
+     "dicke": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tilda",
+     "was": "zappeln",
+     "von": "S23-0.02",
+     "dauer": 0.9,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zu",
+     "von": "S23-0.05",
+     "dauer": 1.08,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S23~tongue",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.2,
+      3.4
+     ],
+     "farbe": "#d9a0ff",
+     "anzahl": 70,
+     "radius": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.15,
+       3
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trocknet",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "tierstrasse",
+    "viertel": "knie"
+   },
+   "licht": "savannentag",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      -0.5,
+      0,
+      3.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ke",
+     "typ": "ziege_kevin",
+     "pos": [
+      0.5,
+      0,
+      3.3
+     ],
+     "offen": 0
+    },
+    {
+     "id": "ha",
+     "typ": "nasses_haus",
+     "pos": [
+      1.6,
+      0,
+      -1.6
+     ],
+     "offen": 1,
+     "wand": "#8fd4e8"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S24-0.05",
+     "dauer": 1.98,
+     "pos": [
+      -0.4,
+      1.3,
+      3.4
+     ],
+     "farbe": "#d9a0ff",
+     "anzahl": 50,
+     "radius": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 2. STILL WET.",
+     "von": "S24~two-0.15",
+     "bis": 39.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#d9a0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.45,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.05,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "tierstrasse",
+    "viertel": "kopf",
+    "zeit": "abend"
+   },
+   "licht": "savannenabend",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 12
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BUT…",
+     "von": "S25~but-0.05",
+     "bis": 41.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.35,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niestehen",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "savanne",
+    "tempo": 9,
+    "zeit": "abend"
+   },
+   "licht": "savannenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gi",
+     "typ": "riesengiraffe",
+     "pos": [
+      -0.9,
+      0,
+      0
+     ],
+     "offen": 0,
+     "geht": 1.1,
+     "miene": "staunt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHY?",
+     "von": "S26~why-0.05",
+     "bis": 43.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       5.6,
+       24
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schwenk_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runter",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "savanne",
+    "boden": "flecken"
+   },
+   "licht": "savannentag",
+   "figuren": {
+    "tilda": {
+     "pos": [
+      0,
+      11.6,
+      5.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      0,
+      9.6,
+      2.4
+     ],
+     "offen": 0,
+     "miene": "wach",
+     "richtung": 180,
+     "groesse": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       14.6,
+       9.4
+      ],
+      "blick": [
+       0,
+       11.8,
+       0
+      ],
+      "pos_ende": [
+       0.3,
+       17.5,
+       9.0
+      ],
+      "blick_ende": [
+       0,
+       5,
+       -4
+      ],
+      "fov": 52
+     }
+    }
+   ]
+  },
+  {
+   "id": "flecken",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "savanne",
+    "boden": "flecken"
+   },
+   "licht": "savannentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gi",
+     "typ": "riesengiraffe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "geht": 0.6,
+     "richtung": -25
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPOTS",
+     "von": "S28~spots-0.15",
+     "bis": 46.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S28~spots",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "radius": 9,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       3,
+       12,
+       24
+      ],
+      "blick": [
+       0,
+       5,
+       0
+      ],
+      "pos_ende": [
+       8,
+       40,
+       52
+      ],
+      "blick_ende": [
+       0,
+       0,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "savanne",
+    "boden": "flecken",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gi",
+     "typ": "riesengiraffe",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "licht": 1,
+     "miene": "zu",
+     "richtung": -30
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       8,
+       25
+      ],
+      "blick": [
+       0,
+       7.4,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geleckt",
+   "von": "S29~something-0.1",
+   "ort": {
+    "name": "savanne",
+    "boden": "flecken",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gi",
+     "typ": "riesengiraffe",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "licht": 1,
+     "miene": "staunt",
+     "richtung": -30
+    },
+    {
+     "id": "zu",
+     "typ": "riesenzunge",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "modus": "leckt",
+     "hoehe": 2.6,
+     "weite": 4.6,
+     "dicke": 0.75,
+     "groesse": 3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "zu",
+     "von": "S29~licked-0.35",
+     "dauer": 1.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S29~licked",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      6,
+      0
+     ],
+     "radius": 10,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S29~licked",
+     "dauer": 1.39,
+     "pos": [
+      0,
+      7,
+      4
+     ],
+     "farbe": "#d9a0ff",
+     "anzahl": 110,
+     "radius": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       8,
+       25
+      ],
+      "blick": [
+       0,
+       7.4,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochgroesser",
+   "von": "S29.ende+0.55",
+   "ort": {
+    "name": "savanne",
+    "boden": "flecken",
+    "zeit": "nacht"
+   },
+   "licht": "savannennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gi",
+     "typ": "riesengiraffe",
+     "pos": [
+      -0.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "licht": 1,
+     "miene": "staunt",
+     "richtung": -40
+    },
+    {
+     "id": "ko",
+     "typ": "giraffenkopf",
+     "pos": [
+      2,
+      31,
+      -62
+     ],
+     "offen": 0,
+     "miene": "zu",
+     "maul": 0.7,
+     "zunge": 1,
+     "groesse": 11,
+     "licht": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH.",
+     "von": "S29.ende+0.7",
+     "bis": "S29.ende+3.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d9a0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       5,
+       21
+      ],
+      "blick": [
+       0,
+       8,
+       0
+      ],
+      "pos_ende": [
+       0.6,
+       6,
+       33
+      ],
+      "blick_ende": [
+       0,
+       14,
+       0
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

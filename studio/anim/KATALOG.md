@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 83 · Requisit: 413 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 94 · Übergang: 5
+Stand: Ort: 85 · Requisit: 427 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 97 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2191,6 +2191,38 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `giant_sea`, `miniwelt` 
 
 _keine_
 
+### `savanne`
+
+Weite Ebene für Riesentiere (Mitte frei, y 0), winzige Schirm-Bäume, Hügel, große Wolken. boden gras = grün-gelbe Felder, flecken = deutlich Giraffen-Muster (der Boden ist ein noch größeres Tier). teich bei [5.6,0,0]. tempo = Boden zieht nach -X vorbei (m/s).
+
+Art: **außen** · Standardlicht: `savannentag` · Aliase: `giant_plain` · Kamera bleibt im Raum: x -60…60, y 0.1…60, z -40…70
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `boden` | `gras` \\| `flecken` | `gras` | Untergrund |
+| `teich` | true/false | `false` | blauer Teich |
+| `tempo` | Zahl (≥ 0, ≤ 30) | `0` | Laufgeschwindigkeit |
+| `zeit` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel (passend zum Licht savannentag/-abend/-nacht) |
+| `baeume` | true/false | `true` | kleine Bäume |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Ebene von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `schlangenbauch`
 
 Im Inneren der Riesenschlange: runder Tunnel aus rosa-violetten Würfeln mit hellen Rippenbögen, unten seichtes leuchtendes Wasser. Boot bei [0,0,0], Bug nach +Z; „tempo“ lässt die Rippen vorbeiziehen. Zahlen an Rippen: Requisit stundentor (art rippe).
@@ -2654,6 +2686,42 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `l
 | `angebot` | großes Schild an der Rückwand (3 × 0.8 m), ohne Text „SUPERMARKT“ |
 | `schild_gang` | Hängeschild über dem mittleren Gang (1.6 × 0.5 m), ohne Text „SÜSSES“ |
 | `schild_truhen` | Hängeschild über den Truhen (1.6 × 0.5 m), ohne Text „TIEFKÜHL“ |
+
+### `tierstrasse`
+
+Straße auf dem Fell der Riesen-Giraffe: Flecken als Pflaster (y 0), links und rechts bunte Giebelhäuser, Mäuerchen, Laternen; Mitte frei (x -2.2 bis 2.2). viertel knie = kleiner Platz ohne Häuserzeile, weit unten die Ebene; ruecken = lange Straße; kopf = weiße Villen mit Gold. wippt = der ganze Horizont geht auf und ab (Meter). zaun: Holzzaun quer hinten bei z -4. hals = der Giraffenhals mit Häusern ragt hinten auf.
+
+Art: **außen** · Standardlicht: `savannentag` · Aliase: `fur_street` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -40…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `viertel` | `knie` \\| `ruecken` \\| `kopf` | `ruecken` | Ort auf dem Tier |
+| `zeit` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel (passend zum Licht savannentag/-abend/-nacht) |
+| `wippt` | Zahl (≥ 0, ≤ 8) | `0` | Auf und Ab (Meter) |
+| `takt` | Zahl (≥ 0.1, ≤ 3) | `0.8` | Schritte pro Sekunde |
+| `zaun` | `keiner` \\| `ganz` \\| `weg` | `keiner` | Zaun hinten |
+| `stuempfe` | ganze Zahl (≥ 0, ≤ 12) | `0` | Baumstümpfe im Park |
+| `hals` | true/false | `true` | Hals im Hintergrund |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-1.2,0,3]` | 15° | stehen | – | links |
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+| `rechts` | `[1.2,0,3]` | -15° | stehen | – | rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `titanenfeld`
 
@@ -3986,6 +4054,17 @@ Graue Katze mit viel zu kleinen Flügeln und verwirrtem Gesicht, Blick +Z, schwe
 | `hoehe` | Zahl (≥ 0, ≤ 12) | `2` | Flughöhe (m) |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | in der Luft |
 
+### `flunderboden`
+
+Viele sandfarbene Flundern, die Sand spielen. art feld = liegen dachziegelartig als Boden (24 × 20 m, Oberkante ≈ y 0.3); turm = Stapel übereinander (Zahl hoch, 0.62 m je Fisch, von y 0 nach oben, Kopf mit Augen nach +Z). oeffnen = Augen gehen auf (feld: Welle von der Mitte, turm: von oben nach unten). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `flounder_pile`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `feld` \\| `turm` | `feld` | Anordnung |
+| `hoch` | ganze Zahl (≥ 1, ≤ 60) | `14` | Fische im Turm |
+| `bunt` | Zahl (≥ 0, ≤ 1) | `0` | wie bunt (0 Sand) |
+
 ### `flusenkoenig`
 
 Fuzz, der Flusenkönig (6 m breit, 7.5 m hoch, Blick +Z): lebender Berg aus grauen Flusen mit bunten Socken darin, Krone aus Wäscheklammern, glühende violette Augen, riesiges Maul. oeffnen = reißt das Maul auf und beugt sich vor. auf = 0 flach als Boden … 1 ganz aufgestanden. schuh = Lederstiefel steckt im Bauch; heiss = zittert, dampft, rote Flusen; niedlich = große Kulleraugen, kleiner Mund (für klein); zettel = weißes Etikett am Hinterkopf rechts oben. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `fuzz`
@@ -4113,6 +4192,23 @@ Eigener Riesenhammer aus Blitzen: gelbe Kristallblöcke als Kopf, violetter Stie
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `risse` | ganze Zahl (≥ 0, ≤ 3) | `0` | Sprünge im Kopf |
+
+### `giraffenkopf`
+
+Kopf der Riesen-Giraffe ganz nah (4 m breit, Mitte y 0, Blick +Z) mit Hals nach unten, Villen und Schule im Ohr. treibt maul / augen / zunge. miene. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giraffe_face`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `treibt` | `nichts` \\| `maul` \\| `augen` \\| `zunge` | `nichts` | was oeffnen steuert |
+| `miene` | `wach` \\| `zu` \\| `froh` \\| `traurig` \\| `staunt` | `wach` | Augen |
+| `maul` | Zahl (≥ 0, ≤ 1) | `0` | Maul offen |
+| `zunge` | Zahl (≥ 0, ≤ 1) | `0` | Zunge draußen |
+| `kaut` | true/false | `false` | kaut |
+| `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick zur Seite |
+| `blicky` | Zahl (≥ -1, ≤ 1) | `0` | Blick nach unten (-) / oben (+) |
+| `licht` | Zahl (≥ 0, ≤ 1) | `0` | Fenster leuchten |
+| `stadt` | true/false | `true` | Villen und Schule |
 
 ### `glockenritter`
 
@@ -4258,6 +4354,19 @@ Bürgermeister mit Zylinder, Schnurrbart und goldener Kette (2.4 m, Blick +Z). o
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `wut` | true/false | `false` | schimpft |
+
+### `halsfahrt`
+
+Der Giraffenhals ganz nah als Wand (Achse bei z -4, Vorderseite z -1) mit Häusern, Balkonen und Treppe, zieht mit tempo (m/s) nach unten vorbei: so sieht es aus, als flöge die Figur davor nach oben. zunge = lila Zunge läuft vorn bei x 0, z 0 von oben ins Bild bis y ende; kevin = Ziege hängt daran. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `neck_ride`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tempo` | Zahl (≥ -40, ≤ 40) | `12` | Fahrt (m/s) |
+| `licht` | Zahl (≥ 0, ≤ 1) | `0` | Fenster leuchten |
+| `zunge` | true/false | `false` | Zunge vorn |
+| `ende` | Zahl (≥ 0, ≤ 10) | `3.4` | unteres Ende der Zunge |
+| `kevin` | true/false | `false` | Kevin hängt an der Zunge |
 
 ### `handbrief`
 
@@ -4681,6 +4790,17 @@ Rollkoffer mit Griff. · Größe ≈ 0.78 m · Halten: mit einer Hand · Aliase:
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#2f6fdb` |  |
+
+### `koffer_auge`
+
+Ein Auge mit Hut, zwei Beinchen und Koffer (2.4 m hoch, Füße bei y 0, Blick +Z). oeffnen = dreht sich um und geht (Beine laufen); mit bewegen verbinden. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `suitcase_eye`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `wach` \\| `froh` \\| `angst` \\| `streng` \\| `muede` | `wach` | Blick |
+| `geht` | true/false | `false` | Beine laufen immer |
+| `dreht` | Zahl (≥ -180, ≤ 180) | `90` | Drehung beim Gehen (Grad) |
 
 ### `kommode`
 
@@ -5698,6 +5818,17 @@ Glänzender Hundenapf aus Metall (Ø ≈ 0.34 m), mit Futter – stehend, umgeki
 | `verstreut` | true/false | `false` | Futterbröckchen liegen verstreut am Boden |
 | `farbe` | Farbe | `#dfe4ea` | Metall |
 
+### `nasses_haus`
+
+Kleines Giebelhaus (2.4 m breit, 3.5 m hoch, Tür +Z, Fuß y 0) auf dem Knie. wackelt = Stärke. oeffnen = wird abgeleckt: es biegt sich zur Seite, das Dach fliegt hoch und fällt schief zurück, es tropft lila. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `licked_house`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wand` | Farbe | `#ffd66a` | Wand |
+| `dach` | Farbe | `#d8433a` | Dach |
+| `licht` | Zahl (≥ 0, ≤ 1) | `0` | Fenster leuchten |
+
 ### `nichtswand`
 
 „The Blank“: eine riesige weiße Wand aus Nichts (40 × 26 m, Blick +Z), die alles dahinter verschluckt. Vorderkante aus zuckenden weißen Würfeln und schwebenden Pixeln mit violettem Rand. oeffnen = kommt um 6 m näher. hunger = zwei leere dunkle Augen und ein Maul in der Wand. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `the_blank`
@@ -6019,6 +6150,24 @@ Einzelnes großes Stück (1 m Radius bei groesse 1, Mitte = Ursprung, Blick +Z, 
 | `dreht` | Zahl (≥ -6, ≤ 6) | `0.6` | Drehung (rad/s) |
 | `kipp` | Zahl (≥ -90, ≤ 90) | `0` | nach vorn gekippt (Grad) |
 
+### `riesenflunder`
+
+Riesen-Flunder (6 m lang, 3.6 m hoch, flach; Kopf bei +X, Seite A zeigt nach +Z, Mitte y 0), Haut aus Leuten mit Brettern. lage steht = schwimmt hochkant, liegt = flach auf dem Boden (Seite A oben, Kopf bei +X). auge 0 = ein Auge je Seite, 1 = beide auf Seite A. treibt auge: das Auge wandert mit Koffer von Seite B über den Kopf zu Seite A; legt: sie kippt hin; farbe: Farbwelle muster → nach; augen_auf: Lider gehen auf (Auge vorher zu). blind = Seite B hell ohne Muster. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `flounder_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe Seite A vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe Seite A nachher |
+| `muster_b` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe Seite B |
+| `treibt` | `nichts` \\| `auge` \\| `legt` \\| `farbe` \\| `augen_auf` | `nichts` | was oeffnen steuert |
+| `auge` | Zahl (≥ 0, ≤ 1) | `0` | Stand des Wander-Auges |
+| `lage` | `steht` \\| `liegt` | `steht` | Lage |
+| `reise` | true/false | `false` | Wander-Auge mit Beinen und Koffer |
+| `miene` | `wach` \\| `froh` \\| `angst` \\| `streng` \\| `muede` \\| `zu` | `wach` | Augen |
+| `mund` | `froh` \\| `offen` \\| `schief` | `schief` | Mund |
+| `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick |
+
 ### `riesengabel`
 
 Riesige leuchtende Gabel (10 m, Ursprung = Stielmitte, Zinken oben), rosa Runen. oeffnen = Runen strahlen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_fork`
@@ -6026,6 +6175,21 @@ Riesige leuchtende Gabel (10 m, Ursprung = Stielmitte, Zinken oben), rosa Runen.
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
+### `riesengiraffe`
+
+Riesen-Giraffe (13 m hoch, Kopf bei +X, Füße y 0, Mitte des Leibs bei x 0) mit einer ganzen Stadt: Häuser auf Rücken, Hals, Knien, Villen auf dem Kopf, Schule im Ohr, Treppe um den Hals. geht = Laufschritte auf der Stelle. treibt trinkt: Hals geht hinunter (Maul bei x 5.6, y 0.4); augen; zunge; kopf_runter (halb, zu Leuten). licht = Fenster leuchten. Drehen mit richtung (-60 = schräg nach vorn). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giraffe_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `geht` | Zahl (≥ 0, ≤ 3) | `0` | Schritte pro Sekunde (0 steht) |
+| `treibt` | `nichts` \\| `trinkt` \\| `augen` \\| `zunge` \\| `kopf_runter` | `nichts` | was oeffnen steuert |
+| `miene` | `wach` \\| `zu` \\| `froh` \\| `traurig` \\| `staunt` | `wach` | Augen |
+| `maul` | Zahl (≥ 0, ≤ 1) | `0` | Maul offen |
+| `zunge` | Zahl (≥ 0, ≤ 1) | `0` | Zunge draußen |
+| `licht` | Zahl (≥ 0, ≤ 1) | `0` | Fenster leuchten |
+| `stadt` | true/false | `true` | Häuser |
 
 ### `riesenhai`
 
@@ -6105,6 +6269,16 @@ Riesiges Salami-Pizzastück (≈ 1 m): dicker Rand, Käse mit Tropfen, Salamisch
 | `bissen` | ganze Zahl (≥ 0, ≤ 3) | `0` | so oft wurde schon abgebissen (Spitze fehlt) |
 | `salami` | ganze Zahl (≥ 0, ≤ 8) | `6` | Anzahl Salamischeiben |
 | `neigung` | Zahl (≥ -60, ≤ 60) | `12` | aufrecht: so viele Grad nach hinten gekippt |
+
+### `riesenrochen`
+
+Großer Rochen (9 m breit, Mitte y 0, Kopf bei +Z), schlägt langsam mit den Flügeln, Augen oben, Unterseite weiß mit Mund. oeffnen = bäumt sich auf und zeigt die Unterseite mit Mund (Blick +Z). miene. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_ray`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `wach` \\| `streng` \\| `angst` \\| `froh` | `streng` | Augen |
+| `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick |
 
 ### `riesensaege`
 
@@ -6201,6 +6375,19 @@ Furchterregender goldener Riesen-Wächter (4.3 m) mit Dämonenmaske – in Wahrh
 | `auge` | Farbe | `#fff04a` | Augen |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
 
+### `riesenzunge`
+
+Riesige lila nasse Zunge, kommt von oben hinten (Ursprung des Requisits = Ziel am Boden). modus kommt: senkt sich, Spitze bei y 0.9; leckt: wischt von links nach rechts in Höhe hoehe quer vorbei (Breite ±weite); nimmt: kommt herunter, wickelt sich um Kevin (die Ziege ist eingebaut, steht erst da) und zieht ihn hoch. oeffnen steuert alles. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_tongue`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `modus` | `kommt` \\| `leckt` \\| `nimmt` | `kommt` | Bewegung |
+| `hoehe` | Zahl (≥ 0.3, ≤ 14) | `2.2` | Höhe beim Lecken |
+| `weite` | Zahl (≥ 1, ≤ 14) | `4` | Breite beim Lecken |
+| `dicke` | Zahl (≥ 0.1, ≤ 3) | `0.42` | Dicke |
+| `farbe` | Farbe | `#b45fd0` | Farbe |
+
 ### `roboter`
 
 Klötzchen-Roboter mit leuchtenden Augen (≈ 1.2 m; kleiner über „groesse“). · Größe ≈ 1.25 m · Halten: mit beiden Händen · Aliase: `robot`
@@ -6283,6 +6470,18 @@ Sandeimer mit Schaufel. · Größe ≈ 0.3 m · Halten: mit einer Hand · Aliase
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#f7cf2d` |  |
+
+### `sandstrahl`
+
+Sand rieselt aus hoehe herunter auf einen Haufen (Fuß y 0). oeffnen = der Haufen wächst von klein auf groß. dusche = mit Brausekopf und Rohr. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sand_shower`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `hoehe` | Zahl (≥ 0.3, ≤ 6) | `2.2` | Fallhöhe (m) |
+| `breite` | Zahl (≥ 0.05, ≤ 2) | `0.25` | Breite des Strahls |
+| `haufen` | Zahl (≥ 0.05, ≤ 2) | `0.5` | Größe des Haufens |
+| `dusche` | true/false | `false` | Brausekopf |
 
 ### `saugnapfhaus`
 
@@ -6819,6 +7018,19 @@ Flacher Sportwagen (≈ 4.3 m) in glänzendem Gold mit rotem Rennstreifen, Hecks
 | `streifen` | Farbe | `#e2412f` | Rennstreifen |
 | `felgen` | Farbe | `#ffe07a` | Felgen |
 
+### `stadtbaum`
+
+Runder Comic-Baum (2.6 m, Fuß y 0). treibt weg: wird mit Wurzeln nach oben herausgerissen und verschwindet; waechst: wächst aus der Erde. zahl = mehrere nebeneinander entlang X (Abstand 1.5). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `town_tree`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `treibt` | `weg` \\| `waechst` | `weg` | was oeffnen macht |
+| `farbe` | Farbe | `#3fae4a` | Krone |
+| `zahl` | ganze Zahl (≥ 1, ≤ 12) | `1` | Bäume |
+| `reihen` | ganze Zahl (≥ 1, ≤ 6) | `1` | Reihen nach hinten |
+| `liegt` | Zahl (≥ -180, ≤ 180) | `0` | seitlich gekippt (Grad) |
+
 ### `stadtkarte`
 
 Große Faltkarte (0.95 × 0.7 m, Bild nach +Z, Ursprung Mitte) von Pip, dem verirrten Postboten. verkehrt = steht auf dem Kopf (Standard); das MAP-Schild ist dann auch verkehrt herum. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `upside_down_map`
@@ -6964,6 +7176,14 @@ Gestohlene Stimmen: leuchtende Schallbalken in Sprechblasen fliegen vom Ursprung
 | `bogen` | Zahl (≥ -4, ≤ 8) | `1.4` | Bogenhöhe |
 | `farbig` | true/false | `true` | bunt |
 | `farbe` | Farbe | `#3af0c8` | Farbe, wenn nicht bunt |
+
+### `strassenkante`
+
+Der Rand des Fisches als dünne Platte (6 × 3 m, Oberkante y 0, 0.35 m dick): oben ein Haus und Platz für Figuren, unten kopfüber die andere Seite mit Haus und einer kopfüber stehenden Freundin, die winkt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `edge_street`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `strohhalm`
 
@@ -7558,6 +7778,15 @@ Goldener Zauber-Ring (0.8 m), der sich im Flug dreht und leuchtet – trifft den
 | `farbe` | Farbe | `#ffd24a` | Farbe |
 | `drehen` | Zahl (≥ 0, ≤ 12) | `5` | Umdrehungen je Sekunde |
 
+### `wurm_steve`
+
+Wurm Steve (1.1 m hoch aus einem Sandhügel, Füße y 0, Blick +Z) mit Fliege und Hut. oeffnen = holt Luft und niest (0–0.6 Anlauf, danach Hatschi mit Tröpfchen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `worm_steve`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `froh` \\| `muede` \\| `angst` \\| `wach` | `froh` | Blick |
+
 ### `wurstbrot`
 
 Dickes Sandwich (0.95 m breit, 0.5 m hoch, Mitte y 0, Blick +Z) mit Salat, Käse, Tomate und Wurst – wird wie ein Brett hochgehalten. oeffnen = strahlt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `snack_sandwich`
@@ -7619,6 +7848,18 @@ Bauwerk aus Klötzen, das beim oeffnen in Einzelteile zerfliegt (Wucht nach +X m
 | `seite` | Zahl (≥ -1, ≤ 1) | `1` | Flugrichtung |
 | `vor` | Zahl (≥ -1, ≤ 1) | `0.3` | zur Kamera |
 | `wucht` | Zahl (≥ 0.2, ≤ 3) | `1` | Wucht |
+
+### `ziege_kevin`
+
+Ziege Kevin (0.95 m hoch, Füße y 0, Blick +Z): weiß, Hörner, Ziegenbart, rosa Halsband mit Glöckchen, kaut immer. hut = der Hut des Bürgermeisters im Maul. panik = strampelt. oeffnen = Luftsprung. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `goat_kevin`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `kaut` | true/false | `true` | kaut |
+| `hut` | true/false | `false` | Hut im Maul |
+| `panik` | true/false | `false` | strampelt |
+| `geht` | true/false | `false` | läuft |
 
 ### `ziellinie`
 
@@ -12053,6 +12294,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `riesennacht` | Helle Mondnacht für dunkle Riesen: tiefblauer Sternenhimmel, kräftiges Mondlicht von der Seite – Fels, Moos und Gesichter bleiben auch auf dem Handy gut zu sehen. | `giant_night` |
 | `rotalarm` | Mitternacht-Alarm: fast schwarzer Himmel, blutroter Horizont, rotes Streiflicht (alle Zahlen werden rot). | – |
 | `sagentag` | Märchenhafter Sagen-Tag: tiefblauer Himmel, warmer Horizont, klare Sonne, satte Farben. | – |
+| `savannenabend` | Abendrot: oranger Himmel, violette Schatten. | – |
+| `savannennacht` | Mondnacht: blau, Fenster warm, Figuren gut zu sehen. | – |
+| `savannentag` | Strahlend sonnig: tiefblauer Himmel, heller Horizont, satte Farben. | – |
 | `schlangenbauchlicht` | Im Bauch der Schlange: warmes Magenta mit goldenem Laternenlicht. | – |
 | `schreckdunkel` | Fast ganz dunkel: nur die Gesichter vorn bekommen kaltes Licht (Lampen aus, etwas steht im Dunkeln). | – |
 | `silberflug` | Wie „silbertag“, aber hoch in der Luft mit dunklerem Himmel und Sternen – eine helle Himmelsfigur hebt sich gut ab. | `silver_flight` |
