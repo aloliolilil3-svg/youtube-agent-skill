@@ -3,7 +3,7 @@
 *Zuletzt aktualisiert: 25.12.2026, 16:50 UTC*
 
 **★★★ FESTE STIMME (25.12.):** ab jetzt in JEDEM neuen Video genau die Erzählstimme und Erzählweise vom Oktopus (294), ohne Akzent, ohne Hall (FORMAT.md „FESTE ERZÄHLSTIMME“). Zu jedem Video Titel, Text, Hashtags in einem Kopier-Block mitschicken. „Das Video ist super, mach mir weitere davon“ = Tier-Städte (294).
-**★★★ NEUESTER WUNSCH (25.12.): „Tier-Städte“ und „Stadt auf einem Riesentier“** (Plan, Regeln, Folgen: `gehirn/tier-staedte.md`). 294, 296, 297, 298, 299, 300, 301, 302, 303 (je 2 Teile) geschickt und im Ordner. 305 Gecko 1 + 2 in der Rechen-Schlange. 306 Pfau: Szenen fertig, Stimmen laufen. 307 Wandelndes Blatt: Szenen fertig, Stimmen folgen. Danach Schnecken-Stadt. Satisfying: 295 und 304 geschickt.
+**★★★ NEUESTER WUNSCH (25.12.): „Tier-Städte“ und „Stadt auf einem Riesentier“** (Plan, Regeln, Folgen: `gehirn/tier-staedte.md`). 294, 296, 297, 298, 299, 300, 301, 302, 303, 305 (je 2 Teile) geschickt und im Ordner. 306 Pfau 1 + 2 in der Rechen-Schlange. 307 Wandelndes Blatt und 308 Einsiedlerkrebs: Szenen fertig, Stimmen laufen. Satisfying: 309 Zwölf Linien geschickt. Danach Schnecken-Stadt. Satisfying: 295 und 304 geschickt.
 **295 Beiß-Video (Goldzahn, 41 s)** geschickt und im Ordner.
 
 **★★ Satisfying (25.12., 15:00 UTC):** keine Ninja-/Samurai-/Zwiebel-Sachen mehr, ganz genau wie das erste Beispiel, länger. 293 Stern-Linien geschickt und im Ordner, 292 aus dem Ordner genommen, 295 „Gebiss mit Goldzahn“ (40,7 s) wird fertig.

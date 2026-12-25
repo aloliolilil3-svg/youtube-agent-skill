@@ -63,3 +63,6 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - `gebiss.js` (295): Treffer = aus einem Ball werden drei. `zahnlos.js` (304): jeder Treffer kostet zusätzlich einen Zahn, der als Ball mithüpft; bei 0 Zähnen schnappt das Maul weich, saugt alle Zähne im Tonleiter-Takt zurück, dann platzen die bunten Bälle der Reihe nach.
 - Startwurf würfeln: `FEHL=3-5 ZEIG=1 node suche.mjs FILM SAAT 9000` (nichts wird gelenkt). Danach `START` und `dauer` (Vielfaches von 1,1) in den Film eintragen.
 - Ton für Treffer: `treffer` (Zähne + Akkord, steigt). Achtung: `mampf` ist nur das Schmatzen vom Frosch; im 295 ist bei Treffern deshalb kein Akkord zu hören.
+
+## Linien-Filme (herz.js 289, stern.js 293, takt.js 309)
+- `takt.js`: 12 Bälle auf 12 geraden Linien durch die Mitte, jeder immer gleich schnell, 8, 10 … 30 Wege in 48 s. Bei 24 s sind alle am Ring, aber jeder zweite auf der falschen Seite; erst bei 48 s sind alle zu Hause. Ende = Anfang.
