@@ -30,6 +30,7 @@
 - **305 Gecko wirft den Schwanz ab:** Wir wohnen auf dem billigen Schwanz. Kommt die Katze, wirft er ihn ab, und der Schwanz muss 30 Minuten tanzen (Oma springt, der Bäcker macht Saltos). Teil 2: Kiste mit elf Schwänzen, Opa war „nur Milch holen“. Der Gecko kommt zurück, aber um den Schwanz zu FRESSEN; die Katze faucht ihn weg, sie wollte uns nie essen: Sie hat eine Eintrittskarte für die Show.
 - **306 Pfau, Stadt auf dem Schwanz:** Jedes Auge ist ein Haus. Ist er verliebt, steht die ganze Stadt senkrecht (Bett an der Wand, Suppe als Hut) und wird 25-mal pro Sekunde geschüttelt. Im August fällt alles ab, genau dann dreht sie den Kopf. Teil 2: Schwanz mit Klebeband, Lichter schreiben HELP statt HELLO; sie ist eine Gartenfigur für 19 Dollar, der Wind hat ihren Kopf gedreht. Er wusste es: „But she never walks away.“ Die echte Henne kam jeden Abend, aber nur wegen der Suppe.
 - **307 Wandelndes Blatt:** Die ganze Stadt muss „Blatt“ spielen und schaukeln wie im Wind. Ein anderes wandelndes Blatt beißt ab, weil es uns für echt hält (der Bürgermeister weint vor Glück). Der Vogel kommt, der Wind hört auf, wir schaukeln weiter. Teil 2: Der ganze Baum tanzt, alles wandelnde Blätter. Aber wovon leben alle? Nur Dave, der stille Bürgermeister, ist ein echtes Blatt. Keiner isst Dave. Im Frühling bekommt er 9.000 Kinder: „We did not give them names.“ (Dass sie sich gegenseitig anbeißen, ist nur ein Witz, keine belegte Tatsache.)
+- **308 Einsiedlerkrebs:** Der Krebs wächst, das Haus nicht. Er wartet neben einer zu großen Muschel, die Krebse stellen sich nach Größe an, alle tauschen gleichzeitig: vier Sekunden für den Umzug der ganzen Stadt. Doch die Traummuschel ist besetzt. Teil 2: Verstecken im Müll (Suppendose, Tasse, Latsche); in der Riesenmuschel wohnt der kleinste Krebs der Welt mit neun Bädern. Zweite Schlange, alles passt. Aber einer steht noch an: Die Möwe will auch ein Haus.
 - Danach: Pfau, Wandelndes Blatt, Schnecken-Stadt.
 
 ## Quellen Oktopus (294)
@@ -72,3 +73,7 @@ Schlangen-Trick (vordere Glieder aufblähen, Augenflecken): [National Geographic
 ## Quellen Wandelndes Blatt (307)
 - Schaukelt beim Laufen wie ein Blatt im Wind, Ränder sehen angebissen aus: [Wikipedia](https://en.wikipedia.org/wiki/Phylliidae), [PBS](https://www.pbs.org/video/these-giant-leaf-insects-will-sway-your-heart-174kgv)
 - Eier sehen aus wie Samen: [National Geographic](https://www.nationalgeographic.com/animals/article/phasmids-stick-leaf-insects-eggs-camouflouge)
+
+## Quellen Einsiedlerkrebs (308)
+- Wartet stundenlang neben einer zu großen Muschel, Schlange nach Größe, Tausch in Sekunden: [Scientific American](https://scientificamerican.com/article/life-shell-game-hermit-crabs-exchange-shells), [Discover](https://discovermagazine.com/planet-earth/hermit-crabs-line-up-by-size-to-exchange-shells)
+- Müll als Haus: [Smithsonian](https://www.smithsonianmag.com/smart-news/hermit-crabs-using-trash-as-shells-across-the-world-scientists-find-180983701/)
