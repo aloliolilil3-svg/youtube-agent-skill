@@ -17,12 +17,14 @@
 1. **Oktopus** (294, 2 Teile, geschickt): Leute auf den Armen, acht Bürgermeister (jeder Arm denkt selbst), Tante im Saugnapf, Muräne; Opa schläft ein → Stadion-Welle; Schluss: Muräne ist verliebt.
 2. Tintenfisch/Sepia (Streifen-Kino), 3. Flunder (beide Augen auf einer Seite), 4. Schneehase/Hermelin (zweimal im Jahr alle Tafeln umdrehen), 5. Kugelfisch (alle wohnen eng, dann plötzlich weit), 6. Glasfrosch (durchsichtig), 7. Pfau, 8. Wandelndes Blatt.
 
-**Stand 25.12., 16:45 UTC:** 294 Oktopus, 296 Tintenfisch, 297 Kugelfisch geschickt und im Ordner. 298 Flunder und 299 Riesen-Giraffe: Drehbücher fertig, werden gerechnet.
+**Stand 25.12., 17:35 UTC:** 294, 296, 297, 298 (alle Teile) und 299 Teil 1 geschickt und im Ordner. 299 Teil 2 wird gerechnet. 300 Glasfrosch: Szenen fertig, Stimmen fertig, dann rechnen. 301 Schneehase: Szenen fertig (x301_1/2.py), Stimmen werden gesprochen. 302 Chamäleon: Geschichten fertig, Bausteine folgen.
 
 ### Geplant (Fakt → Witz → Wende)
 - **300 Glasfrosch:** Wir sind die roten Blutzellen. Schläft der Frosch, müssen fast alle (89 %) in EIN Haus: die Leber mit Spiegelwänden, dann ist er durchsichtig. Wacht er auf, dauert es, bis alle wieder zu Hause sind. ([AMNH](https://www.amnh.org/explore/news-blogs/glassfrogs-camouflage), [Science News](https://www.sciencenews.org/article/sleeping-glass-frogs-blood-liver), [Duke](https://pratt.duke.edu/news/glassfrogs-hide-red-blood-cells-their-liver-become-transparent/))
 - **301 Schneehase:** Alle ziehen nach Kalender (Tageslänge, nicht Wetter) weiße Hemden an – aber der Schnee kommt nicht: ein weißer Hase auf brauner Wiese. ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3973274), [NatGeo](https://www.nationalgeographic.com/animals/article/140717-snowshoe-hares-climate-change-environment-animals-science), [Nature Conservancy](https://blog.nature.org/2024/12/20/animals-that-turn-white-in-winter-face-a-climate-challenge/))
-- Danach: Pfau, Wandelndes Blatt, Chamäleon, Schnecken-Stadt.
+- **301 Wende:** Der böse Adler ist nur kahl (Kopf zu vermieten) und friert; er bekommt 4.000 Hemden, daher der weiße Kopf (Witz, keine Tatsache). Schluss: die Geier stehen Schlange.
+- **302 Chamäleon:** Leute = Spiegel-Kristalle in der Haut. Ruhig = alle eng beieinander (grün), wütend = alle weit auseinander (rot). Umarmen verboten. Er versteckt sich nicht, er zeigt Gefühle. Augen einzeln, Zunge etwa doppelt so lang wie der Körper. Wende: das „Spiegelbild“ winkt zuerst; beide Chamäleons waren nur rot, weil das andere rot war. Schluss: Mama nimmt den falschen Jungen mit.
+- Danach: Pfau, Wandelndes Blatt, Schnecken-Stadt.
 
 ## Quellen Oktopus (294)
 [NatGeo](https://www.nationalgeographic.com/animals/invertebrates/facts/octopus-facts), [NHM](https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html), [Discover](https://www.discovermagazine.com/octopuses-2859)
@@ -44,3 +46,6 @@ Ein Auge wandert über den Kopf auf die andere Seite, dann legt sie sich auf die
 - **Aufbau:** 0–5 s Behauptung + Rätsel („niemand weiß, wohin“) → 3–4 Regeln der Stadt als Alltagswitz → Held + Tier-Freund (hat einen eigenen Witz) → das Problem mit Kalender und Schäden → ein nebensächlicher Satz ist der versteckte Hinweis → der Bürgermeister hat einen dummen Plan → der Held geht, wohin noch nie jemand ging → Fund → **Wende: das Monster ist gar keins** → Wettlauf → größtes Bild, dann Stille → alles ist anders → trockener Doppel-Schluss, der einen Witz vom Anfang wiederholt.
 - **Unsere eigenen:** anderes Tier, andere Regeln, andere Wende (nie „Monster sucht sein Kind“), zwei Teile bis 1 Minute.
 - Folge 1: **299 Giraffe** (Ziege Kevin, nachts frisst etwas die Bäume; Wende: die eigene Giraffe isst im Schlaf; Schluss: der Boden hat auch Flecken).
+
+## Quellen Chamäleon (302)
+Farbe durch Abstand der Nano-Kristalle, ruhig eng, aufgeregt weit: [Nature Communications 2015](https://link.springer.com/article/10.1038/ncomms7368), [Smithsonian](https://www.smithsonianmag.com/smart-news/we-finally-know-how-chameleons-change-their-color-180954527/). Augen einzeln, Zunge: [National Geographic](https://www.nationalgeographic.com/animals/reptiles/facts/chameleon), [Live Science](https://www.livescience.com/51061-chameleon.html).

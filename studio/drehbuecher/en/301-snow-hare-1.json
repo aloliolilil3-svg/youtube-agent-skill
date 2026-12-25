@@ -1,0 +1,2086 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "We Wore White. It Didn't Snow. 🐇 Part 1",
+ "geschichte": "en/301-snow-hare-1",
+ "zufall": 3011,
+ "figuren": {
+  "kib": {
+   "name": "Max",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "stachel",
+   "haarfarbe": "#e8742a",
+   "schuhe": "#3a2a2a",
+   "oberteil": "#8a5530",
+   "hose": "#6e4426",
+   "motiv": "stern",
+   "motivfarbe": "#ffd21f"
+  },
+  "omb": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#d8d8e0",
+   "aermel": "lang",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#7a4a8a",
+   "oberteil": "#8a5530",
+   "hose": "#6e4426"
+  },
+  "chb": {
+   "name": "Boss",
+   "haut": "mittel",
+   "haare": "haarkranz",
+   "haarfarbe": "#2a1a14",
+   "aermel": "lang",
+   "extras": [
+    "krawatte",
+    "schnurrbart"
+   ],
+   "extra_farbe": "rot",
+   "schuhe": "#1c1c24",
+   "oberteil": "#8a5530",
+   "hose": "#6e4426"
+  },
+  "kiw": {
+   "name": "Max",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "stachel",
+   "haarfarbe": "#e8742a",
+   "schuhe": "#3a2a2a",
+   "oberteil": "#ffffff",
+   "hose": "#e8eef8",
+   "motiv": "stern",
+   "motivfarbe": "#ffd21f"
+  },
+  "omw": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#d8d8e0",
+   "aermel": "lang",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#7a4a8a",
+   "oberteil": "#ffffff",
+   "hose": "#e8eef8"
+  },
+  "chw": {
+   "name": "Boss",
+   "haut": "mittel",
+   "haare": "haarkranz",
+   "haarfarbe": "#2a1a14",
+   "aermel": "lang",
+   "extras": [
+    "krawatte",
+    "schnurrbart"
+   ],
+   "extra_farbe": "rot",
+   "schuhe": "#1c1c24",
+   "oberteil": "#ffffff",
+   "hose": "#e8eef8"
+  },
+  "kir": {
+   "name": "Max",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "stachel",
+   "haarfarbe": "#e8742a",
+   "schuhe": "#3a2a2a",
+   "oberteil": "#ff7db8",
+   "hose": "#ff7db8",
+   "motiv": "punkte",
+   "motivfarbe": "weiss",
+   "aermel": "lang"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "weiss",
+    "boden": "matsch"
+   },
+   "licht": "adlerschatten",
+   "figuren": {
+    "kiw": {
+     "pos": [
+      -0.45,
+      0,
+      3.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ad",
+     "typ": "riesenadler",
+     "pos": [
+      0.4,
+      2.6,
+      -6.2
+     ],
+     "offen": 0,
+     "miene": "boese",
+     "muetze": true,
+     "groesse": 1.25,
+     "fluegel": 1.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kiw",
+     "was": "zappeln",
+     "von": 0.03,
+     "dauer": 1.5,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ad",
+     "von": 0.03,
+     "dauer": 1.5,
+     "nach": [
+      0.3,
+      1.75,
+      -3.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT SEES US!!",
+     "von": 0.05,
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.7,
+       9.8
+      ],
+      "blick": [
+       0.05,
+       2.5,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leuchtet",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch"
+   },
+   "licht": "adlerschatten",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hs",
+     "typ": "riesenhase",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "weiss"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S02~glowing-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      3.5,
+      1.5
+     ],
+     "farbe": "#ffffff",
+     "anzahl": 70,
+     "radius": 2.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MAXIMUM VISIBILITY",
+     "von": "S02~glowing-0.15",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       3.9,
+       13.5
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hase",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "sommer"
+   },
+   "licht": "hasentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hs",
+     "typ": "riesenhase",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A GIANT HARE",
+     "von": "S03~giant-0.15",
+     "bis": 5.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       4.2,
+       8.0
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "pos_ende": [
+       3.2,
+       4.4,
+       14.5
+      ],
+      "blick_ende": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "fell",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "braun",
+    "boden": "sommer"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "kib": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "hemdmenge",
+     "pos": [
+      0,
+      0,
+      1.9
+     ],
+     "offen": 0,
+     "anzahl": 70,
+     "breite": 8,
+     "tiefe": 7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kib",
+     "was": "winken",
+     "von": "S04-0.03",
+     "dauer": 1.1,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE = FUR",
+     "von": "S04~fur-0.25",
+     "bis": 7.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       1.5
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "million",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "sommer"
+   },
+   "licht": "hasentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hs",
+     "typ": "riesenhase",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "offen": 0,
+     "leute": 2600
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1,000,000 HAIRS",
+     "von": "S05~one-0.05",
+     "bis": 8.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       2.0,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "braun",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "braun",
+    "boden": "sommer"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "kib": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "froh",
+     "richtung": 10
+    },
+    "omb": {
+     "pos": [
+      0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "omb",
+     "was": "winken",
+     "von": "S06~brown-0.2",
+     "dauer": 1.0,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUMMER: BROWN",
+     "von": "S06~summer-0.05",
+     "bis": 10.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#e0a060"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreck",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hs",
+     "typ": "riesenhase",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "starr"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOKS LIKE MUD",
+     "von": "S07~mud-0.35",
+     "bis": 11.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#e0a060"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.9,
+       15
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weiss",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "weiss",
+    "boden": "schnee"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "kiw": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "froh",
+     "richtung": 10
+    },
+    "omw": {
+     "pos": [
+      0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kiw",
+     "was": "jubeln",
+     "von": "S08~white-0.2",
+     "dauer": 1.0,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WINTER: WHITE",
+     "von": "S08~winter-0.05",
+     "bis": 13.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnee",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "schnee",
+    "flocken": true
+   },
+   "licht": "schneeabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hs",
+     "typ": "riesenhase",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "weiss",
+     "miene": "starr"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOKS LIKE SNOW",
+     "von": "S09~snow-0.35",
+     "bis": 15.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#dff0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.9,
+       15
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chef",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "braun",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "chb": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "chb",
+     "was": "schulterzucken",
+     "von": "S10~never-0.1",
+     "dauer": 1.2,
+     "ausdruck": "hochnaesig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE BOSS",
+     "von": "S10~boss-0.15",
+     "bis": "S10~never-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEVER LOOKS UP",
+     "von": "S10~never-0.02",
+     "bis": 17.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.85,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalender",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "braun",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "chb": {
+     "pos": [
+      -0.72,
+      0,
+      2.6
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "chefkalender",
+     "pos": [
+      0.5,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "kopf": "DECEMBER",
+     "text": "1",
+     "zeile": "WHITE SHIRTS!",
+     "groesse": 0.74
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHECKS THIS",
+     "von": "S11~checks-0.15",
+     "bis": 18.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.8,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erster",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "braun",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "chb": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DECEMBER 1",
+     "von": "S12~december-0.1",
+     "bis": 21.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrei",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "braun",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "chb": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "chb",
+     "was": "jubeln",
+     "von": "S13-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13-0.05",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHITE SHIRTS!!!",
+     "von": "S13-0.03",
+     "bis": 21.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       5.4
+      ],
+      "blick": [
+       0,
+       1.62,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vierzig",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "braun",
+    "boden": "matsch",
+    "leer": true
+   },
+   "licht": "hasentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "hemdmenge",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0,
+     "anzahl": 150,
+     "breite": 9,
+     "tiefe": 12
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "hm",
+     "von": "S14-0.03",
+     "dauer": 1.36,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "40 DAYS LATER",
+     "von": "S14~forty-0.15",
+     "bis": 23.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "weiss",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "omw": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hx",
+     "typ": "hemdflug",
+     "pos": [
+      0,
+      0.95,
+      3.25
+     ],
+     "offen": 0,
+     "modus": "berg",
+     "anzahl": 6,
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "omw",
+     "was": "panikarme",
+     "von": "S15~stuck-0.3",
+     "dauer": 1.7,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA?",
+     "von": "S15~grandma-0.1",
+     "bis": "S15~stuck-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WRONG HOLE",
+     "von": "S15~sleeve-0.3",
+     "bis": 25.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.6,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.25,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runter",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "weiss",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "kiw": {
+     "pos": [
+      -0.5,
+      0,
+      3.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 8
+    },
+    "omw": {
+     "pos": [
+      0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "kiw",
+     "was": "nicken",
+     "von": "S16~looked-0.2",
+     "dauer": 0.9,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "↓ ↓ ↓",
+     "von": "S16~down-0.2",
+     "bis": 27.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinschnee",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO SNOW.",
+     "von": "S17-0.03",
+     "bis": 27.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#dff0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       9,
+       14
+      ],
+      "blick": [
+       0,
+       1.0,
+       -4
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "matsch",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S18~mud",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.5,
+      4
+     ],
+     "farbe": "#8a5a34",
+     "anzahl": 60,
+     "radius": 1.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST MUD.",
+     "von": "S18-0.03",
+     "bis": 28.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#e0a060"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       8
+      ],
+      "blick": [
+       0,
+       0.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "marsh",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hs",
+     "typ": "riesenhase",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "weiss",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S19~giant",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MARSHMALLOW",
+     "von": "S19~marshmallow-0.25",
+     "bis": 31.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       4.4,
+       24
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "pos_ende": [
+       0.4,
+       3.9,
+       13.5
+      ],
+      "blick_ende": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochmal",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "weiss",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "chw": {
+     "pos": [
+      -0.72,
+      0,
+      2.6
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "chefkalender",
+     "pos": [
+      0.5,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "kopf": "DECEMBER",
+     "text": "WINTER",
+     "zeile": "100% SURE",
+     "groesse": 0.74
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE SECOND…",
+     "von": "S20~checked-0.15",
+     "bis": 33.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.8,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "istwinter",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "weiss",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "chw": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 10
+    },
+    "kiw": {
+     "pos": [
+      0.6,
+      0,
+      3.1
+     ],
+     "ausdruck": "genervt",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "chw",
+     "was": "nicken",
+     "von": "S21~winter-0.4",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    },
+    {
+     "wer": "kiw",
+     "was": "facepalm",
+     "von": "S21~winter-0.1",
+     "dauer": 1.2,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "\"IT IS WINTER.\"",
+     "von": "S21~it-0.05",
+     "bis": 34.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.8,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "adler",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch",
+    "tief": 26
+   },
+   "licht": "adlerschatten",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ad",
+     "typ": "riesenadler",
+     "pos": [
+      0,
+      6.5,
+      -9
+     ],
+     "offen": 0,
+     "miene": "boese",
+     "muetze": true,
+     "fluegel": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ad",
+     "von": "S22-0.03",
+     "dauer": 1.8,
+     "nach": [
+      0,
+      2.6,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S22~eagle",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE EAGLE",
+     "von": "S22~eagle-0.15",
+     "bis": 37.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.8,
+       12.5
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch"
+   },
+   "licht": "adlerschatten",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hs",
+     "typ": "riesenhase",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "weiss"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE HAS A PLAN!",
+     "von": "S23~plan-0.3",
+     "bis": 39.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.9,
+       8.2
+      ],
+      "blick": [
+       0,
+       3.8,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "starr",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch"
+   },
+   "licht": "adlerschatten",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hs",
+     "typ": "riesenhase",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "weiss",
+     "miene": "starr"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…",
+     "von": "S24-0.03",
+     "bis": 40.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.8,
+       6.6
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ganzerplan",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch"
+   },
+   "licht": "adlerschatten",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hs",
+     "typ": "riesenhase",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "farbe": "weiss",
+     "miene": "starr"
+    },
+    {
+     "id": "ad",
+     "typ": "riesenadler",
+     "pos": [
+      1.6,
+      8.4,
+      -6
+     ],
+     "offen": 0,
+     "miene": "boese",
+     "muetze": true,
+     "fluegel": 1.4,
+     "groesse": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLAN: BE A ROCK",
+     "von": "S25~whole-0.2",
+     "bis": 42.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.6,
+       18
+      ],
+      "blick": [
+       0.2,
+       5.2,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hemdenaus",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "weiss",
+    "boden": "matsch"
+   },
+   "licht": "adlerschatten",
+   "figuren": {
+    "kiw": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "hemdmenge",
+     "pos": [
+      0,
+      0,
+      1.7
+     ],
+     "offen": 0,
+     "anzahl": 60,
+     "breite": 8,
+     "tiefe": 6,
+     "farbe": "weiss",
+     "nach": "weiss",
+     "gesicht": "panik"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "kiw",
+     "was": "jubeln",
+     "von": "S26~everybody-0.1",
+     "dauer": 1.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S26~shirts-0.05",
+     "dauer": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHIRTS OFF!!!",
+     "von": "S26~shirts-0.1",
+     "bis": 44.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fliegen",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "weiss",
+    "boden": "matsch",
+    "leer": true
+   },
+   "licht": "hasentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hm",
+     "typ": "hemdmenge",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "anzahl": 120,
+     "breite": 9,
+     "tiefe": 9,
+     "farbe": "weiss",
+     "nach": "rosa"
+    },
+    {
+     "id": "hx",
+     "typ": "hemdflug",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0,
+     "anzahl": 130,
+     "breite": 9,
+     "tiefe": 8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "hx",
+     "von": "S27-0.03",
+     "dauer": 1.36,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "hm",
+     "von": "S27-0.03",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1,000,000 SHIRTS",
+     "von": "S27~one-0.03",
+     "bis": 45.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.8,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohje",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "hasenfell",
+    "farbe": "rosa",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {
+    "kir": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH…",
+     "von": "S28~remembered-0.25",
+     "bis": 47.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rosa",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch"
+   },
+   "licht": "hasentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hs",
+     "typ": "riesenhase",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "weiss",
+     "nach": "rosa",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "hs",
+     "von": "S29~wear-0.1",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S29~pink-0.05",
+     "dauer": 0.6
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S29~pink",
+     "dauer": 1.4,
+     "pos": [
+      0,
+      3.6,
+      1.5
+     ],
+     "farbe": "#ff93c2",
+     "anzahl": 80,
+     "radius": 2.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PINK!!!",
+     "von": "S29~pink-0.1",
+     "bis": "S29.ende+0.7",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       3.9,
+       13.5
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verliebt",
+   "von": "S29.ende+0.9",
+   "ort": {
+    "name": "hasenwiese",
+    "boden": "matsch",
+    "tief": 26
+   },
+   "licht": "adlerschatten",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ad",
+     "typ": "riesenadler",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "offen": 0,
+     "miene": "baff",
+     "muetze": true,
+     "fluegel": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOOH. DINNER.",
+     "von": "S29.ende+1.0",
+     "bis": "S29.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.8,
+       10.5
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
