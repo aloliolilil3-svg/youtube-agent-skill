@@ -1,0 +1,2672 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "This Octopus Is Made of PEOPLE 🐙 Part 1",
+ "geschichte": "en/294-octopus-town-1",
+ "zufall": 2941,
+ "figuren": {
+  "milo": {
+   "name": "Milo",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#ffd21f",
+   "motiv": "zahl",
+   "motiv_text": "8",
+   "motivfarbe": "rot",
+   "hose": "blau",
+   "schuhe": "rot"
+  },
+  "zoe": {
+   "name": "Zoe",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "schwarz",
+   "oberteil": "#ff5fb0",
+   "motiv": "stern",
+   "motivfarbe": "gelb",
+   "hose": "#7a4fd6",
+   "schuhe": "weiss"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haare": "haarkranz",
+   "haarfarbe": "hellgrau",
+   "oberteil": "#4f8f5a",
+   "aermel": "lang",
+   "hose": "braun",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ]
+  },
+  "tante": {
+   "name": "Aunt",
+   "haut": "hell",
+   "haare": "dauerwelle",
+   "haarfarbe": "#c8442a",
+   "oberteil": "#3f9ad0",
+   "unterteil": "kleid",
+   "extras": [
+    "brille"
+   ]
+  },
+  "leute_a": {
+   "name": "Player",
+   "alter": "teen",
+   "haut": "gebraeunt",
+   "haare": "kurz",
+   "haarfarbe": "schwarz",
+   "oberteil": "#e0403a",
+   "hose": "#22357a"
+  },
+  "leute_b": {
+   "name": "Player",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "schwarz",
+   "oberteil": "#2ec4b6",
+   "hose": "#4a4d55"
+  },
+  "leute_c": {
+   "name": "Player",
+   "haut": "hell",
+   "haare": "zopf",
+   "haarfarbe": "#e9b52b",
+   "oberteil": "#ff8a1f",
+   "hose": "#22357a"
+  },
+  "neu_a": {
+   "name": "New neighbor",
+   "haut": "#6fd06a",
+   "haare": "irokese",
+   "haarfarbe": "#ff4fae",
+   "oberteil": "#3a3f55",
+   "hose": "#22252f",
+   "extras": [
+    "schwimmbrille"
+   ]
+  },
+  "neu_b": {
+   "name": "New neighbor",
+   "haut": "mittel",
+   "haare": "glatze",
+   "unterteil": "badehose",
+   "hose": "#ff5fb0",
+   "extras": [
+    "zauberhut",
+    "schwimmfluegel"
+   ]
+  },
+  "neu_c": {
+   "name": "New neighbor",
+   "haut": "dunkel",
+   "haare": "lang",
+   "haarfarbe": "#7ae0ff",
+   "oberteil": "#f7cf2d",
+   "unterteil": "kleid",
+   "extras": [
+    "kochmuetze",
+    "bart"
+   ]
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.12,
+     "haltung": "sitz",
+     "muster": "natur",
+     "nach": "disco",
+     "augen": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": 0,
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       3.6,
+       10.5
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "pos_ende": [
+       0.25,
+       3.5,
+       2.7
+      ],
+      "blick_ende": [
+       0.1,
+       3.3,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "leute",
+   "von": "S01~people-0.25",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "milo": {
+     "pos": [
+      -1.05,
+      0,
+      2.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      1.0,
+      0,
+      2.4
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": -8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "muster": "natur",
+     "nach": "rosa",
+     "welle": "links"
+    },
+    {
+     "id": "fb",
+     "typ": "farbbrett",
+     "pos": [
+      -1.05,
+      0.42,
+      3.02
+     ],
+     "offen": 0,
+     "muster": "natur",
+     "nach": "rosa"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "milo",
+     "was": "reden",
+     "von": "S02-0.1",
+     "dauer": 2.4,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "opa",
+     "was": "gaehnen",
+     "von": "S01~people-0.1",
+     "dauer": 2.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~people-0.2",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1.5,
+      1
+     ],
+     "radius": 8,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "bm",
+     "von": "S02~colored-0.3",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fb",
+     "von": "S02~colored-0.1",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2,000,000 PEOPLE",
+     "von": "S02-0.1",
+     "bis": "S02~colored-0.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.5,
+       7
+      ],
+      "blick": [
+       0,
+       2.5,
+       -4
+      ],
+      "pos_ende": [
+       0,
+       4.2,
+       11
+      ],
+      "blick_ende": [
+       0,
+       2.0,
+       -1
+      ],
+      "fov": 52
+     }
+    },
+    {
+     "von": "S02~colored-0.35",
+     "kamera": {
+      "pos": [
+       0.1,
+       2.6,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sand",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "muster": "rosa",
+     "nach": "sand",
+     "blickx": 0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S03-0.05",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAND?",
+     "von": "S03-0.03",
+     "bis": "S03~yellow-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#fff2c0"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YELLOW!",
+     "von": "S03~yellow-0.1",
+     "bis": 7.24,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.5,
+       15.5
+      ],
+      "blick": [
+       0.0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "kreisen_links"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koralle",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "koralle"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "muster": "sand",
+     "nach": "koralle",
+     "blickx": -0.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S04-0.05",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CORAL?",
+     "von": "S04-0.03",
+     "bis": "S04~pink-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd0e4"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PINK!",
+     "von": "S04~pink-0.1",
+     "bis": 9.23,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.5,
+       15
+      ],
+      "blick": [
+       0.0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "kreisen_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schach",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "schach"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "muster": "koralle",
+     "nach": "schach",
+     "augen": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S05~chessboard-0.7",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH.",
+     "von": "S05~chessboard-0.6",
+     "bis": 11.6,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10,
+       19
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuendigen",
+   "von": "S05~eleven-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "leute_a": {
+     "pos": [
+      -1.5,
+      0,
+      2.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": -70
+    },
+    "leute_b": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "wuetend",
+     "richtung": -75
+    },
+    "leute_c": {
+     "pos": [
+      1.5,
+      0,
+      2.3
+     ],
+     "ausdruck": "genervt",
+     "richtung": -70
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "muster": "schach",
+     "nach": "schach",
+     "gesicht": "ernst"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leute_a",
+     "was": "gehen_zu",
+     "von": "S05~eleven-0.05",
+     "dauer": 1.9,
+     "ziel": [
+      -4.6,
+      0,
+      3.4
+     ]
+    },
+    {
+     "wer": "leute_b",
+     "was": "gehen_zu",
+     "von": "S05~eleven-0.05",
+     "dauer": 1.9,
+     "ziel": [
+      -3.2,
+      0,
+      4
+     ]
+    },
+    {
+     "wer": "leute_c",
+     "was": "gehen_zu",
+     "von": "S05~eleven-0.05",
+     "dauer": 1.9,
+     "ziel": [
+      -1.7,
+      0,
+      3.4
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE QUIT.",
+     "von": "S05~quit-0.35",
+     "bis": 13.15,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.5,
+       11
+      ],
+      "blick": [
+       -0.3,
+       1.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "milo",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "milo": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "milo",
+     "was": "winken",
+     "von": "S06-0.05",
+     "dauer": 0.9,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MILO",
+     "von": "S06-0.03",
+     "bis": 14.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.25,
+       7.6
+      ],
+      "blick": [
+       0,
+       0.84,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spitze",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "haltung": "arm8",
+     "treibt": "arm",
+     "blickx": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE",
+     "von": "S07~tip-0.2",
+     "bis": 16.71,
+     "bild_y": 0.2,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       3.2,
+       17
+      ],
+      "blick": [
+       1.0,
+       3.4,
+       0
+      ],
+      "pos_ende": [
+       1.6,
+       10.2,
+       8.5
+      ],
+      "blick_ende": [
+       0.9,
+       9.6,
+       0.9
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "rollt",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "haltung": "arm8",
+     "treibt": "arm",
+     "blickx": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "von": "S08-0.05",
+     "dauer": 1.1,
+     "requisit": "kr",
+     "zu": true
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CURLED UP",
+     "von": "S08~curls-0.1",
+     "bis": 17.88,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.2,
+       4.4,
+       15.5
+      ],
+      "blick": [
+       1.4,
+       3.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nah",
+   "von": "S08~my-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "milo": {
+     "pos": [
+      -0.62,
+      0,
+      3
+     ],
+     "ausdruck": "freude",
+     "richtung": 30
+    },
+    "zoe": {
+     "pos": [
+      0.62,
+      0,
+      3
+     ],
+     "ausdruck": "lachen",
+     "richtung": -30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hi",
+     "typ": "hautinsel",
+     "pos": [
+      1.5,
+      0.02,
+      1.6
+     ],
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "milo",
+     "was": "winken",
+     "von": "S08~zoe-0.2",
+     "dauer": 1.5,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "zoe",
+     "was": "winken",
+     "von": "S08~zoe-0.1",
+     "dauer": 1.5,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "herzen",
+     "von": "S08~right-0.1",
+     "dauer": 0.8,
+     "pos": [
+      0,
+      1.9,
+      3
+     ],
+     "anzahl": 5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEIGHBORS",
+     "von": "S08~zoe-0.2",
+     "bis": 19.86,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       11
+      ],
+      "blick": [
+       0.1,
+       1.0,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "streckt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "haltung": "arm8",
+     "treibt": "arm",
+     "blickx": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S09-0.02",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S09~stretches-0.1",
+     "dauer": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STRETCHED OUT",
+     "von": "S09~stretches-0.1",
+     "bis": 21.03,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.2,
+       5.2,
+       20
+      ],
+      "blick": [
+       1.5,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fern",
+   "von": "S09~she-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "milo": {
+     "pos": [
+      -0.7,
+      0,
+      3.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 160
+    },
+    "zoe": {
+     "pos": [
+      0.9,
+      0,
+      1.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "hi",
+     "typ": "hautinsel",
+     "pos": [
+      1.7,
+      0.02,
+      0
+     ],
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "zurueckrutschen",
+     "von": "S09~she-0.05",
+     "dauer": 1.0,
+     "ziel": [
+      1.4,
+      0,
+      -42
+     ],
+     "arme": "bremsen"
+    },
+    {
+     "wer": "milo",
+     "was": "winken",
+     "von": "S09~nine-0.1",
+     "dauer": 1.6,
+     "hand": "beide"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "hi",
+     "von": "S09~she-0.05",
+     "dauer": 1.0,
+     "nach": [
+      2.4,
+      0.02,
+      -43
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S09~she-0.05",
+     "dauer": 0.7
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 MILES",
+     "von": "S09~nine-0.1",
+     "bis": 23.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1,
+       8.6
+      ],
+      "blick": [
+       0.35,
+       1.35,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tante",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e88a68"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "tante": {
+     "pos": [
+      -1.0,
+      0,
+      3.3
+     ],
+     "ausdruck": "freude",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "saugnapfhaus",
+     "pos": [
+      0.75,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tante",
+     "was": "winken",
+     "von": "S10-0.05",
+     "dauer": 1.6,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME, SUCKY HOME",
+     "von": "S10~suction-0.2",
+     "bis": 25.44,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd7c4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.3,
+       12.4
+      ],
+      "blick": [
+       -0.2,
+       1.35,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klebt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e88a68"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "tante": {
+     "pos": [
+      -1.0,
+      0,
+      3.4
+     ],
+     "ausdruck": "genervt",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "saugnapfhaus",
+     "pos": [
+      0.75,
+      0,
+      0
+     ],
+     "offen": 0
+    },
+    {
+     "id": "an",
+     "typ": "holzkiste",
+     "pos": [
+      0.75,
+      2.5,
+      0
+     ],
+     "groesse": 1.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tante",
+     "was": "arme_verschraenken",
+     "von": "S11-0.05",
+     "dauer": 1.6,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sa",
+     "von": "S11-0.05",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STUCK. AGAIN.",
+     "von": "S11~stuck-0.2",
+     "bis": 27.53,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.4,
+       11.6
+      ],
+      "blick": [
+       -0.1,
+       1.6,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hai",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#e88a68"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "tante": {
+     "pos": [
+      -1.05,
+      0,
+      3.6
+     ],
+     "ausdruck": "schock",
+     "richtung": -150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "saugnapfhaus",
+     "pos": [
+      0.75,
+      0,
+      0
+     ],
+     "offen": 1
+    },
+    {
+     "id": "ha",
+     "typ": "griesgramhai",
+     "pos": [
+      0.2,
+      3.75,
+      0.2
+     ],
+     "offen": 0,
+     "groesse": 1.02
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tante",
+     "was": "erschrecken",
+     "von": "S12~shark-0.2",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ha",
+     "von": "S12-0.05",
+     "dauer": 1.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 SHARK",
+     "von": "S12~shark-0.15",
+     "bis": 29.73,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.6,
+       13
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ernst",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {
+    "milo": {
+     "pos": [
+      -0.8,
+      0,
+      3
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.9,
+      0,
+      2.7
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "gesicht": "ernst"
+    },
+    {
+     "id": "fb",
+     "typ": "farbbrett",
+     "pos": [
+      -0.8,
+      0.42,
+      3.42
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "milo",
+     "was": "kopfschuetteln",
+     "von": "S13-0.05",
+     "dauer": 1.1,
+     "ausdruck": "besorgt"
+    },
+    {
+     "wer": "opa",
+     "was": "gaehnen",
+     "von": "S13~jokes-0.2",
+     "dauer": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT. FUNNY.",
+     "von": "S13~jokes-0.1",
+     "bis": 31.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       10
+      ],
+      "blick": [
+       0,
+       1.3,
+       1
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aal",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mu",
+     "typ": "muraene",
+     "pos": [
+      0,
+      2.6,
+      -14
+     ],
+     "offen": 0,
+     "groesse": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "mu",
+     "von": "S14-0.05",
+     "dauer": 1.2,
+     "nach": [
+      0,
+      2.4,
+      1.5
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mu",
+     "von": "S14~moray-0.3",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MORAY EEL",
+     "von": "S14~moray-0.1",
+     "bis": 33.63,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.7,
+       9.5
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 52,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "armweg",
+   "von": "S14~ate-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "fehlt": 1,
+     "augen": "angst",
+     "treibt": "arm"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_aufprall",
+     "von": "S14~ate",
+     "dauer": 0.6,
+     "pos": [
+      -1.6,
+      0.8,
+      2.4
+     ],
+     "farbe": "#ff5a4a",
+     "staerke": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "-1 ARM",
+     "von": "S14~arm-0.1",
+     "bis": 34.96,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.6,
+       4,
+       12
+      ],
+      "blick": [
+       -0.5,
+       1.7,
+       0
+      ],
+      "pos_ende": [
+       -1.6,
+       3.4,
+       9.5
+      ],
+      "blick_ende": [
+       -0.8,
+       1.4,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "waechst",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "sand"
+   },
+   "licht": "unterwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "fehlt": 1,
+     "treibt": "arm"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S15-0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S15-0.05",
+     "dauer": 1,
+     "pos": [
+      -1.6,
+      0.6,
+      3.2
+     ],
+     "farbe": "#c8ffb0",
+     "anzahl": 70,
+     "radius": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW ARM!",
+     "von": "S15-0.03",
+     "bis": 36.15,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.4,
+       4.2,
+       12
+      ],
+      "blick": [
+       -0.6,
+       1.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "komisch",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "unterwasser",
+   "figuren": {
+    "neu_a": {
+     "pos": [
+      -1.25,
+      0,
+      2.6
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    },
+    "neu_b": {
+     "pos": [
+      0.05,
+      0,
+      2.7
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "neu_c": {
+     "pos": [
+      1.35,
+      0,
+      2.5
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "offen": 0,
+     "muster": "natur"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "neu_a",
+     "was": "ententanz",
+     "von": "S16-0.05",
+     "dauer": 1.6
+    },
+    {
+     "wer": "neu_b",
+     "was": "roboter_tanz",
+     "von": "S16-0.05",
+     "dauer": 1.6
+    },
+    {
+     "wer": "neu_c",
+     "was": "pirouette",
+     "von": "S16~bit-0.3",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW NEIGHBORS",
+     "von": "S16~neighbors-0.1",
+     "bis": 38.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8aff9a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       12.6
+      ],
+      "blick": [
+       0.05,
+       1.3,
+       1
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sirene",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "sirene",
+     "pos": [
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "gesicht": "schreck",
+     "panik": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALARM!",
+     "von": "S17~siren-0.1",
+     "bis": 39.6,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       9.2
+      ],
+      "blick": [
+       0,
+       2.1,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drei",
+   "von": "S17~we-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {
+    "milo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "muster": "natur",
+     "nach": "fels",
+     "gesicht": "schreck",
+     "panik": true
+    },
+    {
+     "id": "fb",
+     "typ": "farbbrett",
+     "pos": [
+      0,
+      0.42,
+      3.62
+     ],
+     "offen": 0,
+     "muster": "natur",
+     "nach": "fels"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "milo",
+     "was": "zappeln",
+     "von": "S17~we-0.05",
+     "dauer": 1.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bm",
+     "von": "S17~become-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fb",
+     "von": "S17~rock-0.1",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3",
+     "von": "S17~we-0.05",
+     "bis": "S17~three-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2",
+     "von": "S17~three-0.05",
+     "bis": "S17~to-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1",
+     "von": "S17~to-0.05",
+     "bis": "S17~rock-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROCK.",
+     "von": "S17~rock-0.1",
+     "bis": 41.86,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.75,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       1
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gestern",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "krakenhaut"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {
+    "milo": {
+     "pos": [
+      -0.7,
+      0,
+      3.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "sirene",
+     "pos": [
+      0.75,
+      0,
+      2.4
+     ]
+    },
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "gesicht": "schreck",
+     "panik": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "milo",
+     "was": "panikarme",
+     "von": "S18-0.05",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YESTERDAY",
+     "von": "S18-0.03",
+     "bis": 43.7,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.45,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "grau",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "fels",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "zu_haltung": "klein",
+     "treibt": "beides",
+     "nach": "fels",
+     "augen": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S19~people-0.2",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRAY!",
+     "von": "S19~gray-0.15",
+     "bis": 46.38,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       15
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vorbei",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "fels",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "offen": 0,
+     "haltung": "klein",
+     "muster": "fels",
+     "nach": "fels",
+     "augen": "angst",
+     "blickx": 0
+    },
+    {
+     "id": "mu",
+     "typ": "muraene",
+     "pos": [
+      8.5,
+      4.7,
+      0.6
+     ],
+     "offen": 0,
+     "richtung": -90,
+     "miene": "boese",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "mu",
+     "von": "S20-0.1",
+     "dauer": 2.07,
+     "nach": [
+      -3.4,
+      4.5,
+      0.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO NOT MOVE",
+     "von": "S20-0.03",
+     "bis": 48.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       15
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaf",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#8a8f98"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "offen": 0,
+     "muster": "fels",
+     "nach": "fels",
+     "gesicht": "ernst"
+    },
+    {
+     "id": "fb",
+     "typ": "farbbrett",
+     "pos": [
+      0,
+      0.72,
+      3.28
+     ],
+     "offen": 0,
+     "muster": "fels",
+     "nach": "rosa"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schlafen",
+     "von": "S21-0.05",
+     "dauer": 3.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA, NO",
+     "von": "S21~asleep-0.2",
+     "bis": 50.36,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       2.8
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rosa",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#8a8f98"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "offen": 0,
+     "muster": "fels",
+     "nach": "fels",
+     "gesicht": "schreck"
+    },
+    {
+     "id": "fb",
+     "typ": "farbbrett",
+     "pos": [
+      0,
+      0.72,
+      3.28
+     ],
+     "offen": 0,
+     "muster": "fels",
+     "nach": "rosa"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schlafen",
+     "von": "S22-0.05",
+     "dauer": 3.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "fb",
+     "von": "S22~flipped-0.05",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S22~pink",
+     "dauer": 0.64,
+     "pos": [
+      0,
+      0.8,
+      3.4
+     ],
+     "radius": 4,
+     "farbe": "#ff4fae",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PINK!!",
+     "von": "S22~pink-0.1",
+     "bis": 52.29,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.05,
+       2.8
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "welle",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "krakenhaut",
+    "farbe": "#8a8f98"
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {
+    "milo": {
+     "pos": [
+      -1.4,
+      0,
+      3.3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.5,
+      0,
+      2.8
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bm",
+     "typ": "brettermenge",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "offen": 0,
+     "muster": "fels",
+     "nach": "disco",
+     "welle": "vorn",
+     "gesicht": "froh"
+    },
+    {
+     "id": "fb",
+     "typ": "farbbrett",
+     "pos": [
+      0.5,
+      0.72,
+      3.28
+     ],
+     "offen": 1,
+     "muster": "fels",
+     "nach": "rosa"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schlafen",
+     "von": "S23-0.05",
+     "dauer": 3.0
+    },
+    {
+     "wer": "milo",
+     "was": "panikarme",
+     "von": "S23~everybody",
+     "dauer": 1.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bm",
+     "von": "S23~behind-0.1",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO NO NO",
+     "von": "S23~thought-0.1",
+     "bis": 54.24,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       1
+      ],
+      "pos_ende": [
+       0,
+       6.4,
+       12
+      ],
+      "blick_ende": [
+       0,
+       3.0,
+       -3
+      ],
+      "fov": 46
+     }
+    }
+   ]
+  },
+  {
+   "id": "disco",
+   "von": "S23~signal-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "fels",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkrake",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "haltung": "klein",
+     "zu_haltung": "sitz",
+     "treibt": "beides",
+     "muster": "fels",
+     "nach": "disco",
+     "augen": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S23~signal-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S23~signal-0.05",
+     "dauer": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4,
+       13.5
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreht",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "meeresriff",
+    "boden": "fels",
+    "fische": false
+   },
+   "licht": "tiefsee_alarm",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mu",
+     "typ": "muraene",
+     "pos": [
+      0,
+      2.7,
+      -1.2
+     ],
+     "offen": 0,
+     "dreht": true,
+     "miene": "boese",
+     "groesse": 1.15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "mu",
+     "von": "S24-0.02",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S24.ende-0.1",
+     "dauer": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT SAW US.",
+     "von": "S24.ende+0.1",
+     "bis": "S24.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.9,
+       10.5
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "pos_ende": [
+       0.1,
+       2.6,
+       6.4
+      ],
+      "blick_ende": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
