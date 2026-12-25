@@ -168,6 +168,7 @@ NAMEN = {
     "grillen_teppich": "warme Nacht mit Grillen (Teppich, beliebig lang)",
     "indien_teppich": "eigene Gruselmusik für Indien: schnarrender Bordun, gezogene Sitar-Töne, leise Tabla (Teppich, beliebig lang)",
     "karibik_teppich": "eigene Gruselmusik für die Karibik: Güira, Tambora und verstimmte Gitarre in Zeitlupe (Teppich, beliebig lang)",
+    "brasilien_teppich": "eigene Gruselmusik für Brasilien: Berimbau, Caxixi-Rassel und ferne Surdo-Trommel (Teppich, beliebig lang)",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -2709,6 +2710,46 @@ def _karibik_teppich(k, n):
             _lege_kreis(git, _zupfen(rng, reihe[w] / (2 if d else 1) * 2 ** (rng.uniform(-18, 18) / 1200), 2.2, 1.8, 0.5), (i + int(d * RATE)) % n, rng.uniform(-0.5, 0.5), a)
         i += int(rng.uniform(1.9, 3.8) * RATE)
     return 0.075 * bass + _hall_kreis(0.17 * guira + 0.085 * trommel + 0.30 * git, 2.6, 0.45, hell=0.3, samen=97)
+
+
+@_teppich("brasilien_teppich")
+def _brasilien_teppich(k, n):
+    # Eigene Gruselmusik für Brasilien (25.12.2026): Berimbau (Stahlsaite mit Kürbis: zwei Töne, die zum Schnarren hin aufgehen),
+    # Caxixi-Rassel und eine ferne, langsame Surdo-Trommel über schiefem Bass. Eigener Rhythmus, kein fremdes Stück.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    bass = np.zeros((n, 2))
+    for hz, a in ((55.0, 0.5), (110.0, 0.8), (116.5, 0.4), (164.8, 0.4), (220.0, 0.25)):
+        for cent, pos in ((-8, -0.4), (8, 0.4)):
+            f = _kreis_hz(hz * 2 ** (cent / 1200), n)
+            bass += _pan(a * (np.sin(2 * np.pi * f * t + rng.uniform(0, 6.28)) + 0.3 * np.sin(4 * np.pi * f * t + rng.uniform(0, 6.28))), pos)
+    bass *= 0.7 + 0.3 * np.tanh(_glatt(rng, n, 0.09, 1))
+    bogen, rassel, surdo = np.zeros((n, 2)), np.zeros((n, 2)), np.zeros((n, 2))
+    takte = max(1, round(n / RATE / 2.4))
+    for q in range(takte):
+        pause = q % 4 == 3  # jeder vierte Takt fast leer: da horcht man
+        for ab, hz, a in ((0.0, 220.0, 1.0), (0.1875, 220.0, 0.55), (0.375, 246.9, 0.9), (0.625, 233.1, 0.7), (0.8125, 246.9, 0.5)):
+            if pause and ab:
+                continue
+            m = int(1.5 * RATE)
+            u = np.arange(m) / RATE
+            y = np.zeros(m)
+            ph = 2 * np.pi * np.cumsum(hz * (1 + 0.006 * np.exp(-u / 0.05))) / RATE
+            auf = 0.5 + 0.5 * np.sin(2 * np.pi * (0.9 if a > 0.6 else 1.6) * u - 1.2)  # Kürbis am Bauch: auf und zu (Wah)
+            for r in range(1, 13):
+                y += (0.9 / r ** 0.7) * np.sin(r * ph * (1 + 0.0004 * r)) * np.exp(-u / (0.75 / (1 + 0.11 * r))) * (1 if r < 3 else 0.25 + 0.75 * auf)
+            _lege_kreis(bogen, 0.3 * y * np.clip(u / 0.002, 0, 1) * np.clip((1.5 - u) / 0.1, 0, 1), int((q + ab) * n / takte) % n, 0.2, a * rng.uniform(0.85, 1.1))
+        for ab, a in ((0.0, 0.8), (0.1875, 0.5), (0.25, 0.35), (0.375, 0.8), (0.625, 0.7), (0.875, 0.4)):
+            if pause and ab < 0.8:
+                continue
+            m = int(0.1 * RATE)
+            u = np.arange(m) / RATE
+            _lege_kreis(rassel, 0.16 * np.diff(rng.standard_normal(m + 1)) * np.sin(np.pi * u / 0.1) ** 1.6, int((q + ab) * n / takte) % n, -0.5, a)
+        for ab, a in ((0.5, 1.0), (0.9375, 0.5)):
+            m = int(0.8 * RATE)
+            u = np.arange(m) / RATE
+            _lege_kreis(surdo, np.sin(2 * np.pi * np.cumsum(66 + 26 * np.exp(-u / 0.05)) / RATE) * np.exp(-u / 0.26) * np.clip(u / 0.002, 0, 1), int((q + ab) * n / takte) % n, 0.0, a)
+    return 0.035 * bass + _hall_kreis(0.34 * bogen + 0.34 * rassel + 0.085 * surdo, 2.8, 0.45, hell=0.3, samen=98)
 
 
 @_teppich("grillen_teppich")
