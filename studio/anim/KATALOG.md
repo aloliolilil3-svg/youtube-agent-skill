@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 83 · Requisit: 408 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 94 · Übergang: 5
+Stand: Ort: 83 · Requisit: 413 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 94 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3546,13 +3546,14 @@ Haut-Viertel: Reihen von Leuten auf ansteigenden Stufen, jeder hält ein farbige
 | `reihen` | ganze Zahl (≥ 1, ≤ 30) | `12` | Reihen |
 | `spalten` | ganze Zahl (≥ 1, ≤ 40) | `15` | Leute pro Reihe |
 | `steigung` | Zahl (≥ -0.2, ≤ 1.4) | `0.92` | Höhe je Reihe (m) |
-| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe vorher |
-| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe nachher |
-| `muster_r` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `gleich` | rechte Hälfte: Farbe vorher |
-| `nach_r` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `gleich` | rechte Hälfte: Farbe nachher |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe nachher |
+| `muster_r` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `gleich` | rechte Hälfte: Farbe vorher |
+| `nach_r` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `gleich` | rechte Hälfte: Farbe nachher |
 | `welle` | `links` \\| `rechts` \\| `mitte` \\| `vorn` \\| `alle` | `links` | Lauf der Welle |
 | `gesicht` | `froh` \\| `ernst` \\| `schreck` \\| `schlaf` \\| `gemischt` | `gemischt` | Gesichter |
 | `panik` | true/false | `false` | zappelt |
+| `dehnt` | Zahl (≥ 1, ≤ 10) | `1` | oeffnen zieht die Leute seitlich so viel Mal weiter auseinander (statt Farbe) |
 | `hoch` | Zahl (≥ 0, ≤ 1) | `0.04` | wie hoch die Bretter gehalten werden: 0 vor dem Bauch, 1 über dem Kopf |
 | `luecke` | ganze Zahl (≥ 0, ≤ 200) | `0` | so viele Plätze (vorn Mitte) bleiben leer |
 | `mittex` | Zahl (≥ -20, ≤ 20) | `0` | Mitte des Bildmusters (Spalte) |
@@ -3805,8 +3806,8 @@ Farbbrett einer Hauptfigur (0.92 × 0.64 m, Mitte y 0, Blick +Z). oeffnen = klap
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
-| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe vorher |
-| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe nachher |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe nachher |
 
 ### `felsgang`
 
@@ -4240,6 +4241,14 @@ Salatgurke zum Essen; „bisse“ 0–3 macht sie kürzer (helle Schnittfläche)
 |---|---|---|---|
 | `bisse` | ganze Zahl (≥ 0, ≤ 3) | `0` | wie oft abgebissen |
 | `quer` | Zahl (≥ -180, ≤ 180) | `0` | Drehung in der Hand (Grad) |
+
+### `haimaske`
+
+Selbst gebastelte Hai-Maske aus Pappe (0.95 m breit, 0.8 m hoch, Mitte y 0, Blick +Z) mit Gucklöchern, Zickzack-Zähnen, Klebeband und Rückenflosse. oeffnen = kippt nach vorn um und liegt flach. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shark_mask`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `halbmeister`
 
@@ -6018,6 +6027,19 @@ Riesige leuchtende Gabel (10 m, Ursprung = Stielmitte, Zinken oben), rosa Runen.
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
+### `riesenhai`
+
+Großer Hai (Kopf 4 m breit, 11 m lang nach hinten, Blick +Z, Maullinie bei y 0) mit breitem Zahn-Grinsen. oeffnen = Maul auf (bis 60°). miene boese/froh/verwirrt/schmerz; kaut = Kiefer wackelt; salat = Salatblatt im Maul. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_shark`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `boese` \\| `froh` \\| `verwirrt` \\| `schmerz` | `boese` | Gesicht |
+| `kaut` | true/false | `false` | Kiefer mahlt |
+| `salat` | true/false | `false` | Salatblatt im Maul |
+| `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick seitlich |
+| `dreht` | Zahl (≥ -180, ≤ 180) | `0` | Drehung am Ende von oeffnen (Grad), dann bleibt das Maul zu |
+
 ### `riesenhandschuh`
 
 Riesiger Woll-Handschuh, liegt wie ein Haus auf dem Boden: große Öffnung (Bündchen, 5 × 4.4 m) nach +Z, innen Halle und hinten fünf dunkle Finger-Gänge. Länge ≈ 13 m. oeffnen = er richtet sich auf und steht wie eine winkende Hand (15 m hoch, Finger oben). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_glove`
@@ -6028,6 +6050,14 @@ Riesiger Woll-Handschuh, liegt wie ein Haus auf dem Boden: große Öffnung (Bün
 | `streifen` | Farbe | `#f0e2c8` | Streifen am Bündchen |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 liegt, 1 wird hochgehoben |
 
+### `riesenketchup`
+
+Große Ketchupflasche (1.9 m hoch, Mitte y 0, Spitze oben). oeffnen = kippt zur Seite (nach −X) und spritzt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_ketchup`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `riesenkrake`
 
 Riesenkrake, dessen Haut aus lauter winzigen Leuten mit Brettern besteht (Kopf 4.4 m hoch, Arme 8 m, Blick +Z). haltung: sitz, breit, klein (tarnt sich als Fels), arm8 (ein Arm rechts eingerollt ↔ lang gestreckt), flucht (schwimmt nach oben), gesichter (8 Arme mit Muränen-Fratzen). oeffnen = Farbwelle von muster nach nach (treibt farbe) oder Haltung/Arm (treibt arm). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `octopus_town`
@@ -6035,8 +6065,8 @@ Riesenkrake, dessen Haut aus lauter winzigen Leuten mit Brettern besteht (Kopf 4
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
-| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe vorher |
-| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe nach der Welle |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe nach der Welle |
 | `haltung` | `sitz` \\| `breit` \\| `klein` \\| `arm8` \\| `flucht` \\| `gesichter` | `sitz` | Haltung |
 | `zu_haltung` | `gleich` \\| `sitz` \\| `breit` \\| `klein` \\| `flucht` \\| `gesichter` | `gleich` | Haltung am Ende von oeffnen |
 | `treibt` | `farbe` \\| `arm` \\| `beides` | `farbe` | was oeffnen steuert |
@@ -6045,6 +6075,25 @@ Riesenkrake, dessen Haut aus lauter winzigen Leuten mit Brettern besteht (Kopf 4
 | `augen` | `wach` \\| `angst` \\| `muede` \\| `zu` \\| `wut` | `wach` | Augen |
 | `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick seitlich |
 | `neigung` | Zahl (≥ -120, ≤ 120) | `0` | Kippen zur Seite (Grad), z. B. beim Schwimmen |
+
+### `riesenkugelfisch`
+
+Schwebender Kugelfisch (schlank 4.4 m lang, aufgepumpt 5.6 m Kugel mit Stacheln, Blick +Z, Mitte y 0), Haut aus winzigen Leuten mit Brettern, weißer Bauch. treibt puff: oeffnen pumpt in einzelnen Schlucken von voll auf ziel (die Leute rücken sichtbar auseinander); farbe: Farbwelle von muster nach nach; drehen. miene; Augen schauen einzeln umher; winkt = Flosse winkt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `puffer_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `puffer` | Farbe vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `puffer` | Farbe nachher |
+| `treibt` | `puff` \\| `farbe` \\| `drehen` | `puff` | was oeffnen steuert |
+| `voll` | Zahl (≥ 0, ≤ 1.3) | `0` | aufgepumpt am Anfang |
+| `ziel` | Zahl (≥ 0, ≤ 1.3) | `1` | aufgepumpt am Ende |
+| `schlucke` | ganze Zahl (≥ 1, ≤ 20) | `5` | Zahl der Schlucke |
+| `miene` | `wach` \\| `froh` \\| `angst` \\| `egal` \\| `streng` | `wach` | Gesicht |
+| `winkt` | true/false | `false` | winkt mit der Flosse |
+| `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick seitlich |
+| `schielt` | Zahl (≥ 0, ≤ 1) | `0.6` | wie stark die Augen einzeln wandern |
+| `drehwinkel` | Zahl (≥ -720, ≤ 720) | `180` | Drehung bei treibt drehen (Grad) |
 
 ### `riesenpizza`
 
@@ -6095,10 +6144,10 @@ Schwebender Tintenfisch (Sepia), 8 m lang, 5 m breit, Blick +Z, Kopfmitte bei y 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
-| `links` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | linke Hälfte vorher |
-| `rechts` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | rechte Hälfte vorher |
-| `zu_links` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `gleich` | linke Hälfte nachher |
-| `zu_rechts` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `gleich` | rechte Hälfte nachher |
+| `links` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | linke Hälfte vorher |
+| `rechts` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | rechte Hälfte vorher |
+| `zu_links` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `gleich` | linke Hälfte nachher |
+| `zu_rechts` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `gleich` | rechte Hälfte nachher |
 | `treibt` | `farbe` \\| `arme` \\| `drehen` \\| `zerfall` | `farbe` | was oeffnen steuert |
 | `drehwinkel` | Zahl (≥ -360, ≤ 360) | `180` | Drehung (Grad) bei treibt drehen |
 | `arme` | Zahl (≥ 0, ≤ 1) | `0` | Arme: 0 hängen, 1 greifen nach vorn |
@@ -7283,6 +7332,16 @@ Eckiger Waldbaum wie im Ort „wald“ (Zeder aus Stufen-Kegeln oder Laubbaum mi
 | `stumpf` | Zahl (≥ 0.15, ≤ 1.5) | `0.45` | Höhe der Schnittstelle über dem Boden (m) – der Stumpf bleibt stehen |
 | `farbe` | Farbe | `#2f7a3b` | Nadeln/Laub |
 | `stamm` | Farbe | `#6b4426` | Rinde |
+
+### `wandellbogen`
+
+Ein fremder Ellbogen ragt aus einem Loch in der Wand (Loch bei x 0, Arm nach −X, 1.5 m lang, Mitte y 0). oeffnen = Hand greift zu und winkt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `wall_elbow`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `aermel` | Farbe | `#46a83a` | Ärmelfarbe |
+| `haut` | Farbe | `#e8b48a` | Hautfarbe |
 
 ### `wartegeister`
 
