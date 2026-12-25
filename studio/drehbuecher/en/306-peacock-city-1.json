@@ -1,0 +1,2009 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "My City Stands Up for Girls 🦚 Part 1",
+ "geschichte": "en/306-peacock-city-1",
+ "zufall": 3061,
+ "figuren": {
+  "leo": {
+   "name": "Ella",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zoepfe",
+   "haarfarbe": "#2a1a14",
+   "oberteil": "#ff7a3a",
+   "hose": "#3a4fa8",
+   "schuhe": "#ffffff",
+   "motiv": "sonne",
+   "motivfarbe": "#ffe14a"
+  },
+  "bue": {
+   "name": "Mayor",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "#1a1218",
+   "oberteil": "#7a2fa8",
+   "hose": "#3a1a58",
+   "aermel": "lang",
+   "extras": [
+    "krawatte",
+    "zauberhut"
+   ],
+   "extra_farbe": "#ffd24a",
+   "schuhe": "#1a1a24"
+  },
+  "zah": {
+   "name": "Dentist",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#a8502a",
+   "oberteil": "#ffffff",
+   "hose": "#5ac0c0",
+   "extras": [
+    "laborkittel",
+    "brille"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#ffffff"
+  },
+  "nac": {
+   "name": "Neighbor",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e8e8f0",
+   "oberteil": "#3f9ad0",
+   "hose": "#6a4a3a",
+   "extras": [
+    "schnurrbart",
+    "fliege"
+   ],
+   "extra_farbe": "#d84a3a",
+   "schuhe": "#3a2a1a"
+  },
+  "opf": {
+   "name": "Leo",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#1a1218",
+   "oberteil": "#4ac06a",
+   "hose": "#2a3a6a",
+   "schuhe": "#e0402f",
+   "motiv": "dino",
+   "motivfarbe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "augenstrasse",
+    "steht": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE ARE VERTICAL!!!",
+     "von": 0.05,
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       9.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maedchen",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfautag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.75,
+     "miene": "verliebt",
+     "zittert": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "pf",
+     "von": "S02-0.05",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A GIRL ♥",
+     "von": "S02~girl-0.25",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       19
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pfau",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfautag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      0.9,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "miene": "stolz",
+     "richtung": 38
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIANT PEACOCK",
+     "von": "S03~giant-0.2",
+     "bis": 5.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       14.2
+      ],
+      "blick": [
+       -0.1,
+       3.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwanz",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "augenstrasse"
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "winken",
+     "von": "S04-0.03",
+     "dauer": 1.1,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY STREET",
+     "von": "S04~tail-0.25",
+     "bis": 6.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liegt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfautag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      3.0,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "richtung": 70
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAIL: DOWN ✓",
+     "von": "S05~tail-0.2",
+     "bis": 8.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       8.6,
+       13.5
+      ],
+      "blick": [
+       -0.3,
+       1.6,
+       -1
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nett",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "kippzimmer",
+    "kipp": false
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.35,
+      0,
+      0.6
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "su",
+     "typ": "suppenhut",
+     "pos": [
+      0.9,
+      0,
+      0.7
+     ],
+     "teller": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "nicken",
+     "von": "S06-0.03",
+     "dauer": 1.0,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOUP TIME",
+     "von": "S06~nice-0.3",
+     "bis": 9.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfautag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "pf",
+     "von": "S07~everything-0.1",
+     "dauer": 0.55,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S07~up-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO. LOVE.",
+     "von": "S07~love-0.2",
+     "bis": "S07~everything-0.05",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff93c2"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UP!!!",
+     "von": "S07~goes",
+     "bis": "S07.ende+0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       18.6
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bett",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "kippzimmer",
+    "kipp": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.7,
+      0,
+      0.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "umschauen",
+     "von": "S08~bed-0.2",
+     "dauer": 1.2,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "← MY BED →",
+     "von": "S08~wall-0.35",
+     "bis": 14.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.4,
+       11.2
+      ],
+      "blick": [
+       0.3,
+       3.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "kippzimmer",
+    "kipp": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "su",
+     "typ": "suppenhut",
+     "pos": [
+      0,
+      1.8,
+      1.8
+     ],
+     "groesse": 0.92
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "schulterzucken",
+     "von": "S09~hat-0.2",
+     "dauer": 1.0,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOMATO HAT",
+     "von": "S09~hat-0.2",
+     "bis": 16.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       1.8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuettelt",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfautag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "miene": "verliebt",
+     "zittert": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRRRRRRR",
+     "von": "S10~shakes-0.15",
+     "bis": 18.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       16.5
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mal25",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "augenstrasse",
+    "steht": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.65,
+      0,
+      1.6
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 8
+    },
+    "opf": {
+     "pos": [
+      0.65,
+      0,
+      1.4
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "zappeln",
+     "von": "S11-0.03",
+     "dauer": 1.8,
+     "ausdruck": "schwindelig"
+    },
+    {
+     "wer": "opf",
+     "was": "zappeln",
+     "von": "S11+0.05",
+     "dauer": 1.7,
+     "ausdruck": "schwindelig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "25x PER SECOND",
+     "von": "S11-0.1",
+     "bis": 19.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahnarzt",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "augenstrasse",
+    "steht": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "zah": {
+     "pos": [
+      -0.55,
+      0,
+      1.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 14
+    },
+    "nac": {
+     "pos": [
+      0.75,
+      0,
+      1.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zah",
+     "was": "zappeln",
+     "von": "S12~dentist-0.1",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "nac",
+     "was": "angstsprung",
+     "von": "S12~hates-0.1",
+     "dauer": 0.9,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "\"HOLD STILL!!!\"",
+     "von": "S12~hates-0.3",
+     "bis": 21.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "augenstrasse"
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "nac": {
+     "pos": [
+      0.8,
+      0,
+      2.0
+     ],
+     "ausdruck": "froh",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nac",
+     "was": "winken",
+     "von": "S13~house-0.5",
+     "dauer": 1.4,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EYE = HOUSE",
+     "von": "S13~eye-0.1",
+     "bis": 23.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       -1.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundert",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfauabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S14~sixty-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      7,
+      1
+     ],
+     "farbe": "#ffe28a",
+     "anzahl": 50,
+     "radius": 2.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "160 HOUSES",
+     "von": "S14~hundred-0.2",
+     "bis": 26.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       20
+      ],
+      "blick": [
+       0,
+       4.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "augenstrasse",
+    "steht": true
+   },
+   "licht": "pfauabend",
+   "figuren": {
+    "bue": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "faust_heben",
+     "von": "S15~yells-0.2",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHTS ON!!!",
+     "von": "S15~lights-0.15",
+     "bis": 27.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laecheln",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "augenstrasse",
+    "steht": true
+   },
+   "licht": "pfauabend",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.95,
+      0,
+      1.6
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 10
+    },
+    "bue": {
+     "pos": [
+      0,
+      0,
+      1.3
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    },
+    "zah": {
+     "pos": [
+      0.95,
+      0,
+      1.6
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "winken",
+     "von": "S16-0.03",
+     "dauer": 1.0,
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "zah",
+     "was": "winken",
+     "von": "S16-0.03",
+     "dauer": 1.0,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHEEEESE",
+     "von": "S16~smile-0.2",
+     "bis": 28.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schautnie",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfauabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "he",
+     "typ": "pfauhenne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "plastik": true,
+     "tarn": true,
+     "schild": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…",
+     "von": "S17~looks-0.2",
+     "bis": 30.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       9.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bewegt",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfauabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "he",
+     "typ": "pfauhenne",
+     "pos": [
+      -0.2,
+      0,
+      0
+     ],
+     "plastik": true,
+     "tarn": true,
+     "schild": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0 REACTION",
+     "von": "S18~even-0.2",
+     "bis": 31.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       4.0,
+       6.6
+      ],
+      "blick": [
+       -0.2,
+       4.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cool",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfauabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "he",
+     "typ": "pfauhenne",
+     "pos": [
+      1.9,
+      0,
+      2.2
+     ],
+     "plastik": true,
+     "tarn": true,
+     "schild": false,
+     "groesse": 0.8
+    },
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      -1.6,
+      0,
+      -2.2
+     ],
+     "offen": 1,
+     "miene": "verliebt",
+     "zittert": 0.2,
+     "blick": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S19~cool-0.1",
+     "dauer": 0.53,
+     "pos": [
+      1.9,
+      3.4,
+      3
+     ],
+     "farbe": "#8ad8ff",
+     "anzahl": 34,
+     "radius": 1.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO COOL ♥",
+     "von": "S19~cool-0.3",
+     "bis": 33.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       17
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochmal",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfautag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "verliebt",
+     "zittert": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "pf",
+     "von": "S20~does-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHOW #2",
+     "von": "S20~again-0.3",
+     "bis": 35.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       18
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "undnochmal",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfauabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "verliebt",
+     "zittert": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "pf",
+     "von": "S21-0.03",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHOW #38",
+     "von": "S21~again-0.2",
+     "bis": 35.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       15.5
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nieganz",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "kippzimmer",
+    "kipp": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "ausdruck": "weinen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "su",
+     "typ": "suppenhut",
+     "pos": [
+      0,
+      1.8,
+      1.8
+     ],
+     "groesse": 0.92
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "facepalm",
+     "von": "S22~finished-0.2",
+     "dauer": 1.3,
+     "ausdruck": "weinen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOUPS EATEN: 0",
+     "von": "S22~finished-0.2",
+     "bis": 37.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       1.8
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "august",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "pfaugarten"
+   },
+   "licht": "pfautag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      1.0,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "richtung": 60
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S23~august-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AUGUST",
+     "von": "S23~august-0.15",
+     "bis": 38.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       14.6
+      ],
+      "blick": [
+       -0.4,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faellt",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "augenstrasse",
+    "steht": true,
+    "schief": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "nac": {
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nac",
+     "was": "springen",
+     "von": "S24~fell-0.2",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE!!!",
+     "von": "S24~house-0.2",
+     "bis": 40.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       9.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "pfaugarten",
+    "haeuser": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "opf": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opf",
+     "was": "jubeln",
+     "von": "S25-0.03",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO SCHOOL!!!",
+     "von": "S25~school-0.2",
+     "bis": 41.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "buerger",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "pfaugarten",
+    "haeuser": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "bue": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "angstsprung",
+     "von": "S26~mayor-0.15",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLOP",
+     "von": "S26~mayor-0.05",
+     "bis": 42.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jedes",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "pfaugarten",
+    "haeuser": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "zah": {
+     "pos": [
+      -0.65,
+      0,
+      3.2
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      0.6,
+      0,
+      2.4
+     ],
+     "text": "TRUE. EVERY YEAR.",
+     "breite": 1.8,
+     "hoehe": 2.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zah",
+     "was": "nicken",
+     "von": "S27~whole-0.1",
+     "dauer": 1.4,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       1.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keiner",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "pfaugarten",
+    "haeuser": true
+   },
+   "licht": "pfautag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 10
+    },
+    "nac": {
+     "pos": [
+      0.65,
+      0,
+      3.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nac",
+     "was": "kopf_kratzen",
+     "von": "S28~told-0.2",
+     "dauer": 1.1,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOBODY. TOLD. US.",
+     "von": "S28~nobody",
+     "bis": 46.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kahl",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "pfaugarten",
+    "haeuser": true
+   },
+   "licht": "pfautag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pf",
+     "typ": "riesenpfau",
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwanz": "ohne",
+     "miene": "traurig",
+     "richtung": -150
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BALD.",
+     "von": "S29~bald-0.2",
+     "bis": 48.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       12.0
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreht",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "pfaugarten",
+    "haeuser": true
+   },
+   "licht": "pfauabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "he",
+     "typ": "pfauhenne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "plastik": true,
+     "tarn": true,
+     "schild": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "he",
+     "von": "S30~turned-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S30~head-0.05",
+     "dauer": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHE LOOKED!!!",
+     "von": "S30~head-0.1",
+     "bis": "S30.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOW?! REALLY?!",
+     "von": "S30.ende+1.0",
+     "bis": "S30.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       10.4
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S30.ende+0.7",
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       5.4
+      ],
+      "blick": [
+       0,
+       4.15,
+       0.8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
