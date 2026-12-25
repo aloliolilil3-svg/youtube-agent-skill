@@ -1,0 +1,8276 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "This Shadow Has No Body… 👑",
+ "geschichte": "en/144-shadow-king",
+ "zufall": 1441,
+ "figuren": {
+  "nia": {
+   "name": "Nia",
+   "alter": "kind",
+   "groesse": 1.12,
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#2a1a14",
+   "augenfarbe": "#1f6a5a",
+   "oberteil": "#ffffff",
+   "aermel": "lang",
+   "motiv": "streifen",
+   "motivfarbe": "#2f9a8c",
+   "hose": "#f08a3a",
+   "schuhe": "#2f9a8c",
+   "extras": [
+    "kampfjacke",
+    "neonkopfhoerer",
+    "neonstiefel",
+    "heldenaugen"
+   ],
+   "extra_farbe": "#3af0c8"
+  },
+  "pip": {
+   "name": "Pip",
+   "alter": "erwachsen",
+   "groesse": 0.86,
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#e8e0f0",
+   "augenfarbe": "#3a2418",
+   "oberteil": "#ff8a2a",
+   "aermel": "lang",
+   "hose": "#ff8a2a",
+   "schuhe": "#6a4ab8",
+   "extras": [
+    "posttasche",
+    "kompasshut"
+   ],
+   "extra_farbe": "#6a4ab8"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "offen": 0.35,
+     "pose": "boxt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.8
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": 0,
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0.38,
+     "dauer": 0.55,
+     "pos": [
+      0,
+      1.6,
+      4
+     ],
+     "radius": 8,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.1,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       2
+      ],
+      "pos_ende": [
+       0.35,
+       1.0,
+       7.0
+      ],
+      "blick_ende": [
+       0.05,
+       1.95,
+       2
+      ],
+      "fov": 56
+     }
+    }
+   ]
+  },
+  {
+   "id": "keinkoerper",
+   "von": 0.95,
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "offen": 0.2,
+     "pose": "greift",
+     "augen": "gross",
+     "groesse": 1.15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": 0.95,
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_risse",
+     "von": 1.0,
+     "dauer": 0.78,
+     "pos": [
+      0,
+      0.05,
+      1.5
+     ],
+     "radius": 6,
+     "farbe": "#ff3a5a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BODY: NONE",
+     "von": 0.97,
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff3a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       0.6,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       1.2
+      ],
+      "pos_ende": [
+       -0.5,
+       0.8,
+       7.2
+      ],
+      "blick_ende": [
+       0,
+       2.2,
+       1.2
+      ],
+      "fov": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlag",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      1.25,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "pose": "boxt",
+     "groesse": 0.95,
+     "richtung": -62
+    },
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      -0.9,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "miene": "entsetzt",
+     "groesse": 0.62,
+     "richtung": 30
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "manga",
+     "von": "S02+0.22",
+     "dauer": 0.18
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S02+0.25",
+     "dauer": 0.6,
+     "pos": [
+      -0.3,
+      1.6,
+      2.4
+     ],
+     "farbe": "#ffcf4a",
+     "staerke": 0.6
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S02~punched",
+     "dauer": 1.0,
+     "pos": [
+      -0.2,
+      1.4,
+      2
+     ],
+     "radius": 9,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "ma",
+     "von": "S02+0.25",
+     "dauer": 0.8,
+     "nach": [
+      -6.5,
+      3.4,
+      -3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BONK!",
+     "von": "S02~punched-0.1",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.4,
+       11.4
+      ],
+      "blick": [
+       -0.1,
+       1.5,
+       1.5
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nia",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "siegglocke",
+     "pos": [
+      1.5,
+      0,
+      1.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "winken",
+     "von": "S03-0.05",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "NIA",
+     "von": "S03~nia-0.1",
+     "bis": "S03~referee+0.8",
+     "text2": "REFEREE",
+     "balkenfarbe": "#3af0c8",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       10.4
+      ],
+      "blick": [
+       0.1,
+       1.25,
+       3.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S03~loudest-0.1",
+     "kamera": {
+      "pos": [
+       -0.4,
+       3.2,
+       17
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "krone",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.95,
+      0,
+      4.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "blinzelkrone",
+     "pos": [
+      0.2,
+      1.3,
+      1.8
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "anschauen",
+     "von": "S04-0.05",
+     "dauer": 2.0,
+     "ziel": [
+      0.2,
+      1.6,
+      1.8
+     ],
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OWNER: NOBODY",
+     "von": "S04~nobody-0.1",
+     "bis": 10.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       9.8
+      ],
+      "blick": [
+       0.1,
+       1.4,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kronschatten",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "blinzelkrone",
+     "pos": [
+      0,
+      0.05,
+      4.6
+     ],
+     "offen": 0,
+     "groesse": 0.9
+    },
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      0,
+      0,
+      4.3
+     ],
+     "offen": 0,
+     "art": "koenig",
+     "lang": 1.2,
+     "lang2": 9,
+     "breite": 3.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bo",
+     "von": "S05-0.05",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S05~somebody",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      0.2,
+      2
+     ],
+     "radius": 6,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       11.4
+      ],
+      "blick": [
+       0,
+       0.2,
+       1.2
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlimm",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "arme_verschraenken",
+     "von": "S06-0.05",
+     "dauer": 1.6,
+     "ausdruck": "hochnaesig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BAD IDEA: 100%",
+     "von": "S06~worst-0.1",
+     "bis": 15.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zeigdich",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "zeigen",
+     "von": "S07-0.05",
+     "dauer": 0.8,
+     "ziel": [
+      0.4,
+      1.2,
+      8
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S07-0.03",
+     "dauer": 0.6
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tat",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      6.5
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "offen": 0,
+     "art": "koenig",
+     "lang": 5,
+     "lang2": 12,
+     "breite": 4.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erschrecken",
+     "von": "S08-0.05",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bo",
+     "von": "S08-0.05",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S08~did",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "radius": 7,
+     "farbe": "#ff3a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.4,
+       13.6
+      ],
+      "blick": [
+       0,
+       0.6,
+       2
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boden",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      9
+     ],
+     "ausdruck": "angst",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "offen": 0,
+     "groesse": 2.6,
+     "pose": "taucht"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erstarren",
+     "von": "S09-0.05",
+     "dauer": 2,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S09-0.05",
+     "dauer": 2.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S09~right",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      0.05,
+      -5
+     ],
+     "radius": 9,
+     "farbe": "#ff3a5a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S09~floor",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.3,
+      -5
+     ],
+     "radius": 11,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.4,
+       16
+      ],
+      "blick": [
+       0,
+       3.6,
+       -6
+      ],
+      "fov": 58,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      -8
+     ],
+     "offen": 1,
+     "groesse": 3.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SHADOW KING",
+     "von": "S10~taller-0.05",
+     "bis": 21.72,
+     "text2": "LEVEL: ???",
+     "balkenfarbe": "#ff3a5a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       0.9,
+       13
+      ],
+      "blick": [
+       0,
+       1.6,
+       -6
+      ],
+      "pos_ende": [
+       0.4,
+       1.2,
+       17
+      ],
+      "blick_ende": [
+       0,
+       6.4,
+       -8
+      ],
+      "fov": 60
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichts",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MADE OF: NOTHING",
+     "von": "S11~made-0.1",
+     "bis": 23.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knie",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "pose": "befiehlt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S12-0.05",
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S12-0.02",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      2.5
+     ],
+     "radius": 9,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNEEL!",
+     "von": "S12-0.03",
+     "bis": 25.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allerunter",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "nia": {
+     "pos": [
+      1.0,
+      0,
+      5
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": -5
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "glockenritter",
+     "pos": [
+      -1.7,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "groesse": 0.62
+    },
+    {
+     "id": "le",
+     "typ": "sockenheld",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "groesse": 0.8
+    },
+    {
+     "id": "b1",
+     "typ": "bodenschatten",
+     "pos": [
+      -1.7,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "glocke",
+     "lang": 4.4,
+     "lang2": 1.0,
+     "breite": 2.2
+    },
+    {
+     "id": "b2",
+     "typ": "bodenschatten",
+     "pos": [
+      1.0,
+      0,
+      4.9
+     ],
+     "offen": 0,
+     "art": "nia",
+     "lang": 3.6,
+     "lang2": 0.9,
+     "breite": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "umschauen",
+     "von": "S13-0.05",
+     "dauer": 1.8,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "b1",
+     "von": "S13~shadow-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "b2",
+     "von": "S13~town-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHADOWS: DOWN",
+     "von": "S13~down-0.3",
+     "bis": 27.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#b05aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.2,
+       13.6
+      ],
+      "blick": [
+       0,
+       0.8,
+       1.6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "soauch",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -2.2,
+      0,
+      -6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "glockenritter",
+     "pos": [
+      -1.5,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "groesse": 0.62,
+     "miene": "entsetzt"
+    },
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      1.5,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "groesse": 0.6,
+     "miene": "entsetzt"
+    },
+    {
+     "id": "te",
+     "typ": "handtuchheld",
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "offen": 0,
+     "groesse": 0.62,
+     "miene": "entsetzt"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "gehen_zu",
+     "von": "S14-0.05",
+     "dauer": 2.4,
+     "ziel": [
+      2.4,
+      0,
+      -6
+     ],
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "kl",
+     "von": "S14~kneels-0.1",
+     "dauer": 0.3,
+     "nach": [
+      -1.5,
+      -0.75,
+      1.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "ma",
+     "von": "S14~kneels+0.05",
+     "dauer": 0.3,
+     "nach": [
+      1.5,
+      -0.8,
+      0.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "te",
+     "von": "S14~you-0.2",
+     "dauer": 0.3,
+     "nach": [
+      0,
+      -0.7,
+      3.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S14~you",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.1,
+      3
+     ],
+     "radius": 9,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.1,
+       13
+      ],
+      "blick": [
+       0,
+       1.0,
+       2
+      ],
+      "fov": 48,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knieweg",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "offen": 0,
+     "art": "nia",
+     "lang": 2.6,
+     "lang2": 0.7,
+     "breite": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erschrecken",
+     "von": "S15-0.05",
+     "dauer": 0.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bo",
+     "von": "S15~dropped-0.2",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S15~dropped",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.05,
+      4
+     ],
+     "radius": 3,
+     "farbe": "#ff3a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.6,
+       10.2
+      ],
+      "blick": [
+       0,
+       0.9,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtich",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "kopfschuetteln",
+     "von": "S16-0.05",
+     "dauer": 1.1,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT ME!",
+     "von": "S16-0.03",
+     "bis": 33.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.42,
+       9.2
+      ],
+      "blick": [
+       0.1,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stomp",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      9
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ls",
+     "typ": "stampfriese",
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "offen": 0,
+     "groesse": 0.62,
+     "warm": true,
+     "miene": "boese"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erstarren",
+     "von": "S17-0.05",
+     "dauer": 1.3,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "LORD STOMP",
+     "von": "S17~lord-0.1",
+     "bis": 34.87,
+     "text2": "STILL STANDING",
+     "balkenfarbe": "#7ce38b",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       16.5
+      ],
+      "blick": [
+       0,
+       3.5,
+       -4
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sitzt",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ls",
+     "typ": "stampfriese",
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "offen": 0,
+     "groesse": 0.62,
+     "warm": true,
+     "miene": "boese"
+    },
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      2.6,
+      0,
+      1.5
+     ],
+     "offen": 0,
+     "pose": "befiehlt",
+     "richtung": -140
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S18-0.05",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIT? NEVER.",
+     "von": "S18-0.1",
+     "bis": 36.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       1.6,
+       16
+      ],
+      "blick": [
+       0.2,
+       3.6,
+       -4
+      ],
+      "fov": 58,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runde1",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.85,
+      0,
+      3.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "siegglocke",
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "hau_drauf",
+     "von": "S19-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sg",
+     "von": "S19-0.02",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ROUND 1",
+     "von": "S19-0.03",
+     "bis": 37.17,
+     "text2": "FIGHT!",
+     "balkenfarbe": "#ff5a4a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S19",
+     "dauer": 0.73,
+     "pos": [
+      0.6,
+      1.6,
+      3
+     ],
+     "radius": 6,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stampft",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ls",
+     "typ": "stampfriese",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "offen": 0,
+     "groesse": 0.62,
+     "warm": true
+    },
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      -1.0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "pose": "stopp",
+     "groesse": 0.8,
+     "richtung": 170
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ls",
+     "von": "S20-0.05",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S20~right",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "radius": 12,
+     "farbe": "#ffcf4a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "anime_risse",
+     "von": "S20~right",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "radius": 8,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S20-0.03",
+     "dauer": 0.8
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.0,
+       14.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       -3
+      ],
+      "fov": 58,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gehtnicht",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "pose": "winkt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S21~stomp-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAMAGE: 0",
+     "von": "S21~shadow-0.2",
+     "bis": 41.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd6"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S21~stomp",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.2,
+      2.5
+     ],
+     "radius": 5,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einding",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "pose": "greift",
+     "augen": "gross"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S22~grabbed-0.2",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       1.0,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       2
+      ],
+      "fov": 52,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riesenschatten",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ls",
+     "typ": "stampfriese",
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "offen": 0,
+     "groesse": 0.55,
+     "warm": true,
+     "miene": "traurig"
+    },
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "art": "riese",
+     "lang": 2,
+     "lang2": 11,
+     "breite": 6,
+     "richtung": 180
+    },
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      7.0
+     ],
+     "offen": 1,
+     "pose": "greift",
+     "groesse": 0.55,
+     "richtung": 180
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bo",
+     "von": "S23-0.05",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOT YOU",
+     "von": "S23-0.03",
+     "bis": 44.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff3a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       4.4,
+       17
+      ],
+      "blick": [
+       0,
+       2.2,
+       -1
+      ],
+      "fov": 54,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wirft",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      -1.5,
+      0,
+      3
+     ],
+     "offen": 0,
+     "pose": "wirft",
+     "richtung": 25
+    },
+    {
+     "id": "ls",
+     "typ": "stampfriese",
+     "pos": [
+      0.8,
+      0.2,
+      -2
+     ],
+     "offen": 0,
+     "groesse": 0.5,
+     "warm": true,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S24-0.05",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "ls",
+     "von": "S24~threw",
+     "dauer": 1.5,
+     "nach": [
+      7,
+      17,
+      -34
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S24~threw-0.1",
+     "dauer": 1.0
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S24~threw",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "radius": 9,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.5,
+       15.5
+      ],
+      "blick": [
+       0.5,
+       4.2,
+       -3
+      ],
+      "fov": 60,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tschuess",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.5,
+      0,
+      5
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 165
+    },
+    "pip": {
+     "pos": [
+      0.7,
+      0,
+      5
+     ],
+     "ausdruck": "freude",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ls",
+     "typ": "stampfriese",
+     "pos": [
+      2.0,
+      17,
+      -40
+     ],
+     "offen": 0,
+     "groesse": 0.3,
+     "warm": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "anschauen",
+     "von": "S25-0.05",
+     "dauer": 1.0,
+     "ziel": [
+      2,
+      17,
+      -40
+     ],
+     "ausdruck": "entsetzt"
+    },
+    {
+     "wer": "pip",
+     "was": "winken",
+     "von": "S25-0.02",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ls",
+     "von": "S25-0.05",
+     "dauer": 1.0,
+     "nach": [
+      3.2,
+      21,
+      -60
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE!",
+     "von": "S25-0.03",
+     "bis": 47.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.0,
+       11.8
+      ],
+      "blick": [
+       0.1,
+       3.4,
+       -4
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eins",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "pose": "stopp"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S26-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "1 : 0",
+     "von": "S26-0.03",
+     "bis": 49.12,
+     "text2": "SHADOW KING LEADS",
+     "balkenfarbe": "#ff3a5a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runde2",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.85,
+      0,
+      3.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "siegglocke",
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "hau_drauf",
+     "von": "S27-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sg",
+     "von": "S27-0.02",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ROUND 2",
+     "von": "S27-0.03",
+     "bis": 49.97,
+     "text2": "FIGHT!",
+     "balkenfarbe": "#ffa94a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S27",
+     "dauer": 0.73,
+     "pos": [
+      0.6,
+      1.6,
+      3
+     ],
+     "radius": 6,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mama",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      0,
+      0,
+      1.5
+     ],
+     "offen": 0,
+     "miene": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ma",
+     "von": "S28-0.05",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "MAMA MAGMA",
+     "von": "S28-0.03",
+     "bis": 50.82,
+     "text2": "GRANDMA CLASS",
+     "balkenfarbe": "#ffa94a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       1.5
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hassen",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "denken",
+     "von": "S29-0.05",
+     "dauer": 1.2,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHADOW < LIGHT",
+     "von": "S29~hate-0.1",
+     "bis": 52.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leuchtet",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      0,
+      0,
+      1.5
+     ],
+     "offen": 0,
+     "miene": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ma",
+     "von": "S30-0.05",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_aura",
+     "von": "S30~glowed-0.3",
+     "dauer": 1.6,
+     "pos": [
+      0,
+      1.4,
+      1.5
+     ],
+     "farbe": "#ffb02a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S30~sun",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.8,
+      2
+     ],
+     "radius": 10,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GLOW: 9000",
+     "von": "S30~glowed-0.1",
+     "bis": 55.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.5
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    },
+    {
+     "von": "S30~glowed-0.15",
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       1.5
+      ],
+      "fov": 52,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "falsch",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "facepalm",
+     "von": "S31-0.05",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS",
+     "von": "S31-0.03",
+     "bis": 57.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "groesser",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "offen": 1,
+     "miene": "entsetzt",
+     "groesse": 0.7
+    },
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "offen": 0,
+     "art": "koenig",
+     "lang": 2,
+     "lang2": 17,
+     "breite": 9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bo",
+     "von": "S32-0.05",
+     "dauer": 1.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHT = BIGGER",
+     "von": "S32~bigger-0.2",
+     "bis": 59.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       6.4,
+       17
+      ],
+      "blick": [
+       0,
+       0.8,
+       -1
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "himmel",
+   "von": "S33-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      12
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      -14
+     ],
+     "offen": 0,
+     "groesse": 5.6,
+     "pose": "befiehlt"
+    },
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0,
+     "groesse": 0.5,
+     "miene": "entsetzt",
+     "richtung": 180
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erstarren",
+     "von": "S33-0.05",
+     "dauer": 2,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIZE: SKY",
+     "von": "S33~bigger-0.1",
+     "bis": 61.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff3a5a"
+    },
+    {
+     "typ": "wind",
+     "von": "S33-0.05",
+     "dauer": 2.0,
+     "staerke": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.0,
+       17
+      ],
+      "blick": [
+       0,
+       3.5,
+       -6
+      ],
+      "pos_ende": [
+       0.3,
+       1.4,
+       20
+      ],
+      "blick_ende": [
+       0,
+       10.5,
+       -12
+      ],
+      "fov": 64
+     }
+    }
+   ]
+  },
+  {
+   "id": "boxt2",
+   "von": "S34-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      1.25,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "pose": "boxt",
+     "groesse": 0.95,
+     "richtung": -62
+    },
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      -0.9,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "miene": "entsetzt",
+     "groesse": 0.62,
+     "richtung": 30
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S34~punched-0.3",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_aufprall",
+     "von": "S34~punched",
+     "dauer": 0.6,
+     "pos": [
+      -0.3,
+      1.6,
+      2.4
+     ],
+     "farbe": "#ffcf4a",
+     "staerke": 0.6
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S34~punched",
+     "dauer": 1.0,
+     "pos": [
+      -0.2,
+      1.4,
+      2
+     ],
+     "radius": 9,
+     "farbe": "#ffffff",
+     "staerke": 0.5
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "ma",
+     "von": "S34~punched",
+     "dauer": 0.9,
+     "nach": [
+      -6.5,
+      3.4,
+      -3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S34~punched-0.3",
+     "dauer": 0.9
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.3,
+       11.8
+      ],
+      "blick": [
+       -0.1,
+       1.5,
+       1.5
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S35-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "pose": "stopp"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S35-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "2 : 0",
+     "von": "S35-0.03",
+     "bis": 65.77,
+     "text2": "MATCH POINT",
+     "balkenfarbe": "#ff3a5a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "idee",
+   "von": "S36-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "melden",
+     "von": "S36-0.05",
+     "dauer": 1.4,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IQ: 200",
+     "von": "S36~smart-0.1",
+     "bis": 68.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "logik",
+   "von": "S37-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "nicken",
+     "von": "S37-0.05",
+     "dauer": 1.0,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0 LIGHT = 0 KING",
+     "von": "S37-0.03",
+     "bis": 69.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#3af0c8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.42,
+       9.2
+      ],
+      "blick": [
+       -0.1,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aus1",
+   "von": "S38-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "panikarme",
+     "von": "S38-0.05",
+     "dauer": 0.7,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TURN IT OFF!",
+     "von": "S38-0.03",
+     "bis": 70.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aus2",
+   "von": "S39-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      9
+     ],
+     "ausdruck": "schreien",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      -7
+     ],
+     "offen": 0,
+     "groesse": 2.6,
+     "pose": "stopp",
+     "augen": "gross"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "zeigen",
+     "von": "S39-0.05",
+     "dauer": 0.9,
+     "ziel": [
+      0,
+      4,
+      -7
+     ],
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S39-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL OF IT!",
+     "von": "S39-0.03",
+     "bis": 72.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.4,
+       16
+      ],
+      "blick": [
+       0,
+       3.6,
+       -6
+      ],
+      "fov": 58,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick",
+   "von": "S40-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "glockenritter",
+     "pos": [
+      -1.4,
+      0,
+      1
+     ],
+     "offen": 0,
+     "groesse": 0.6,
+     "miene": "mutig"
+    },
+    {
+     "id": "te",
+     "typ": "handtuchheld",
+     "pos": [
+      1.4,
+      0,
+      1
+     ],
+     "offen": 0,
+     "groesse": 0.6,
+     "miene": "mut"
+    },
+    {
+     "id": "le",
+     "typ": "sockenheld",
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "miene": "mut",
+     "huepft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "kl",
+     "von": "S40-0.05",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK.",
+     "von": "S40-0.03",
+     "bis": 73.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       12
+      ],
+      "blick": [
+       0,
+       1.2,
+       1.5
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwarz",
+   "von": "S41-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "umschauen",
+     "von": "S41-0.05",
+     "dauer": 1.5,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHTS: OFF",
+     "von": "S41~black-0.1",
+     "bis": 75.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.0,
+       15
+      ],
+      "blick": [
+       0,
+       1.6,
+       2
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gewonnen",
+   "von": "S42-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "jubeln",
+     "von": "S42-0.05",
+     "dauer": 0.8,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S43-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.2,
+      0,
+      4.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0.55,
+      0,
+      2.5
+     ],
+     "offen": 0,
+     "pose": "greift",
+     "groesse": 0.8,
+     "augen": "gross",
+     "krone": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erstarren",
+     "von": "S43~touched-0.1",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S43-0.05",
+     "dauer": 1.6,
+     "weit": 0.9,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       9.0
+      ],
+      "blick": [
+       0.1,
+       1.35,
+       3.6
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rat",
+   "von": "S44-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "groesse": 1.1,
+     "augen": "gross"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "zittern",
+     "von": "S44-0.05",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GUESS…",
+     "von": "S44-0.03",
+     "bis": 80.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff3a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       10
+      ],
+      "blick": [
+       0,
+       1.7,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einschatten",
+   "von": "S45-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      11
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "offen": 0,
+     "groesse": 3.2,
+     "augen": "gross",
+     "pose": "stopp"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erstarren",
+     "von": "S45-0.05",
+     "dauer": 1.8,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S45-0.05",
+     "dauer": 1.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DARK = 1 SHADOW",
+     "von": "S45~giant-0.2",
+     "bis": 82.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff3a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.0,
+       14.6
+      ],
+      "blick": [
+       0,
+       3,
+       -3
+      ],
+      "pos_ende": [
+       0.3,
+       1.4,
+       17
+      ],
+      "blick_ende": [
+       0,
+       5.6,
+       -4
+      ],
+      "fov": 62
+     }
+    }
+   ]
+  },
+  {
+   "id": "ueberall",
+   "von": "S46-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "a1",
+     "typ": "schattenkoenig",
+     "pos": [
+      -1.9,
+      0,
+      0
+     ],
+     "offen": 0,
+     "augen": "gross",
+     "groesse": 0.9
+    },
+    {
+     "id": "a2",
+     "typ": "schattenkoenig",
+     "pos": [
+      1.9,
+      0,
+      0.2
+     ],
+     "offen": 0,
+     "groesse": 0.9
+    },
+    {
+     "id": "a3",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "augen": "gross",
+     "groesse": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "umschauen",
+     "von": "S46-0.05",
+     "dauer": 1.3,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S46~everywhere",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.3,
+      2
+     ],
+     "radius": 8,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.9,
+       13
+      ],
+      "blick": [
+       0,
+       1.8,
+       1
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dumm",
+   "von": "S47-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "facepalm",
+     "von": "S47-0.05",
+     "dauer": 1.4,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "IQ",
+     "von": "S47-0.03",
+     "bis": 86.77,
+     "start": 200,
+     "ende": 3,
+     "zaehlzeit": 1.2,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht",
+   "von": "S48-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.8,
+      0,
+      6
+     ],
+     "ausdruck": "baff",
+     "richtung": 165
+    },
+    "pip": {
+     "pos": [
+      0.5,
+      0,
+      -10
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sl",
+     "typ": "suchlampe",
+     "pos": [
+      1.05,
+      0.95,
+      -9.4
+     ],
+     "offen": 1,
+     "laenge": 1.6,
+     "groesse": 2.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "gehen_zu",
+     "von": "S48-0.05",
+     "dauer": 3.2,
+     "ziel": [
+      0.5,
+      0,
+      -3
+     ],
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "nia",
+     "was": "anschauen",
+     "von": "S48~one-0.2",
+     "dauer": 1.2,
+     "ziel": [
+      0.6,
+      1,
+      -6
+     ],
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sl",
+     "von": "S48-0.05",
+     "dauer": 3.2,
+     "nach": [
+      1.05,
+      0.95,
+      -2.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 LIGHT",
+     "von": "S48~light-0.3",
+     "bis": 90.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.5,
+       13
+      ],
+      "blick": [
+       0,
+       1.4,
+       -2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verzeihung",
+   "von": "S49-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sl",
+     "typ": "suchlampe",
+     "pos": [
+      0.5,
+      0.86,
+      4.42
+     ],
+     "offen": 1,
+     "laenge": 1,
+     "groesse": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "winken",
+     "von": "S49-0.02",
+     "dauer": 0.7,
+     "ausdruck": "freude"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlossfrage",
+   "von": "S50-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sl",
+     "typ": "suchlampe",
+     "pos": [
+      0.5,
+      0.86,
+      4.42
+     ],
+     "offen": 1,
+     "laenge": 1,
+     "groesse": 1.3
+    },
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "groesse": 1.2,
+     "augen": "gross"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S50-0.05",
+     "dauer": 1.3,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOST: YES",
+     "von": "S50~castle-0.2",
+     "bis": 92.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohnein",
+   "von": "S51-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "panikarme",
+     "von": "S51-0.05",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO",
+     "von": "S51-0.03",
+     "bis": 94.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "postbote",
+   "von": "S52-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -1.5,
+      0,
+      4
+     ],
+     "ausdruck": "freude",
+     "richtung": 90
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "gehen_zu",
+     "von": "S52-0.05",
+     "dauer": 2.6,
+     "ziel": [
+      1.5,
+      0,
+      4
+     ],
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "PIP",
+     "von": "S52-0.1",
+     "bis": 97.02,
+     "text2": "LOST: 10 YEARS",
+     "balkenfarbe": "#ffa94a",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       4
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "greift",
+   "von": "S53-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      5.2
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "pose": "greift",
+     "augen": "schlitz",
+     "groesse": 1.15
+    },
+    {
+     "id": "sl",
+     "typ": "suchlampe",
+     "pos": [
+      0.5,
+      0.86,
+      5.62
+     ],
+     "offen": 1,
+     "laenge": 1,
+     "groesse": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S53-0.05",
+     "dauer": 1.8,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S53~reached-0.2",
+     "dauer": 1.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN, PIP!",
+     "von": "S53~hands-0.3",
+     "bis": 99.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.4,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       3
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stoppt",
+   "von": "S54-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      5.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 1,
+     "pose": "greift",
+     "augen": "gross",
+     "groesse": 1.15
+    },
+    {
+     "id": "sl",
+     "typ": "suchlampe",
+     "pos": [
+      0.5,
+      0.86,
+      5.62
+     ],
+     "offen": 1,
+     "laenge": 1,
+     "groesse": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "winken",
+     "von": "S54-0.02",
+     "dauer": 0.9,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…?",
+     "von": "S54~stopped-0.1",
+     "bis": 100.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8ccd6"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       1.5,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S55-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "glockenritter",
+     "pos": [
+      -1.7,
+      -0.7,
+      1
+     ],
+     "offen": 0,
+     "groesse": 0.6,
+     "miene": "entsetzt"
+    },
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      1.7,
+      -0.6,
+      0.6
+     ],
+     "offen": 0,
+     "groesse": 0.6,
+     "miene": "entsetzt"
+    },
+    {
+     "id": "te",
+     "typ": "handtuchheld",
+     "pos": [
+      -0.9,
+      -0.5,
+      2.6
+     ],
+     "offen": 0,
+     "groesse": 0.5,
+     "miene": "entsetzt"
+    },
+    {
+     "id": "le",
+     "typ": "sockenheld",
+     "pos": [
+      1.0,
+      0,
+      3.4
+     ],
+     "offen": 0,
+     "groesse": 0.7,
+     "platt": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "zeigen",
+     "von": "S55-0.05",
+     "dauer": 1.2,
+     "ziel": [
+      -1.5,
+      0.8,
+      3
+     ],
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "VICTIMS",
+     "von": "S55-0.03",
+     "bis": 102.87,
+     "start": 0,
+     "ende": 32,
+     "zaehlzeit": 1.2,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.78,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.8,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtpip",
+   "von": "S56-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "schulterzucken",
+     "von": "S56-0.05",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PIP: 0 DAMAGE",
+     "von": "S56-0.03",
+     "bis": 104.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "job",
+   "von": "S57-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "anime_kampfstellung",
+     "von": "S57-0.05",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "REFEREE MODE",
+     "von": "S57-0.03",
+     "bis": 105.77,
+     "text2": "SPECIAL SKILL",
+     "balkenfarbe": "#3af0c8",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "replay",
+   "von": "S58-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -1.2,
+      0,
+      7
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 170
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rw",
+     "typ": "replaywand",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "bild": "kartoffel"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "zeigen",
+     "von": "S58-0.05",
+     "dauer": 1.4,
+     "ziel": [
+      0,
+      3,
+      0
+     ],
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       17
+      ],
+      "blick": [
+       0,
+       3.35,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kart",
+   "von": "S59-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rw",
+     "typ": "replaywand",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "bild": "kartoffel",
+     "schatten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       15.5
+      ],
+      "blick": [
+       0,
+       3.35,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kart2",
+   "von": "S60-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rw",
+     "typ": "replaywand",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "bild": "kartoffel",
+     "schatten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rw",
+     "von": "S60-0.08",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S60~pip",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      3.4,
+      0.6
+     ],
+     "radius": 5,
+     "farbe": "#ff5a4a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       14.2
+      ],
+      "blick": [
+       0,
+       3.35,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sock",
+   "von": "S61-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rw",
+     "typ": "replaywand",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "bild": "socke",
+     "schatten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       15.5
+      ],
+      "blick": [
+       0,
+       3.35,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sock2",
+   "von": "S62-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rw",
+     "typ": "replaywand",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "bild": "socke",
+     "schatten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rw",
+     "von": "S62-0.08",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S62~pip",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      3.4,
+      0.6
+     ],
+     "radius": 5,
+     "farbe": "#ff5a4a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       14.2
+      ],
+      "blick": [
+       0,
+       3.35,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasch",
+   "von": "S63-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rw",
+     "typ": "replaywand",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "bild": "wasch",
+     "schatten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       15.5
+      ],
+      "blick": [
+       0,
+       3.35,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasch2",
+   "von": "S64-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rw",
+     "typ": "replaywand",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "bild": "wasch",
+     "schatten": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rw",
+     "von": "S64-0.08",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S64~pip",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      3.4,
+      0.6
+     ],
+     "radius": 5,
+     "farbe": "#ff5a4a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       14.2
+      ],
+      "blick": [
+       0,
+       3.35,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinterihm",
+   "von": "S65-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -1.1,
+      0,
+      7.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 170
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rw",
+     "typ": "replaywand",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "bild": "socke",
+     "schatten": true,
+     "nah": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erstarren",
+     "von": "S65~behind",
+     "dauer": 1.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_druckwelle",
+     "von": "S65~shadow",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      3.6,
+      0.6
+     ],
+     "radius": 7,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    },
+    {
+     "typ": "manga",
+     "von": "S65~crown-0.05",
+     "dauer": 0.18
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       17
+      ],
+      "blick": [
+       0,
+       3.35,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S65~behind-0.1",
+     "kamera": {
+      "pos": [
+       0.3,
+       3.6,
+       11.4
+      ],
+      "blick": [
+       0.3,
+       3.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gehoert",
+   "von": "S66-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "offen": 1,
+     "art": "nia",
+     "lang2": 3.2,
+     "breite": 1.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "denken",
+     "von": "S66-0.05",
+     "dauer": 1.6,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHADOW = OWNER",
+     "von": "S66~belongs-0.2",
+     "bis": 120.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#b05aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.6,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.0,
+       3.4
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spur",
+   "von": "S67-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "nia": {
+     "pos": [
+      1.3,
+      0,
+      0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      0,
+      0,
+      10
+     ],
+     "offen": 1,
+     "art": "koenig",
+     "lang2": 20,
+     "breite": 6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "gehen_zu",
+     "von": "S67-0.05",
+     "dauer": 2.9,
+     "ziel": [
+      1.3,
+      0,
+      6.4
+     ],
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOLLOW IT",
+     "von": "S67~followed-0.1",
+     "bis": "S67~way-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff3a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       5.4,
+       9
+      ],
+      "blick": [
+       0,
+       0,
+       -6
+      ],
+      "pos_ende": [
+       0.1,
+       4.2,
+       15.6
+      ],
+      "blick_ende": [
+       0,
+       0.2,
+       6
+      ],
+      "fov": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuesse",
+   "von": "S68-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      0,
+      0,
+      3.9
+     ],
+     "offen": 1,
+     "art": "koenig",
+     "lang2": 9,
+     "breite": 2.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "fuss_tippen",
+     "von": "S68-0.05",
+     "dauer": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SIZE: TINY",
+     "von": "S68-0.03",
+     "bis": 126.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       0.5,
+       8.4
+      ],
+      "blick": [
+       0,
+       0.35,
+       4
+      ],
+      "pos_ende": [
+       0.2,
+       0.6,
+       8.4
+      ],
+      "blick_ende": [
+       0,
+       0.4,
+       4
+      ],
+      "fov": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "pipschatten",
+   "von": "S69-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      5.2
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "offen": 0,
+     "bote": true,
+     "pose": "stopp",
+     "groesse": 1.25
+    },
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      0,
+      0,
+      5.1
+     ],
+     "offen": 1,
+     "art": "koenig",
+     "lang2": 4.2,
+     "breite": 2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "winken",
+     "von": "S69~pips-0.2",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S69-0.05",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S69~pips",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      1.2,
+      3
+     ],
+     "radius": 9,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    },
+    {
+     "typ": "manga",
+     "von": "S69~pips-0.05",
+     "dauer": 0.18
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       12.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       2.5
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weisst",
+   "von": "S70-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erstarren",
+     "von": "S70-0.05",
+     "dauer": 1.4,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "istkoenig",
+   "von": "S71-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "blinzelkrone",
+     "pos": [
+      0,
+      1.78,
+      4
+     ],
+     "offen": 0,
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S71-0.05",
+     "dauer": 1.3,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S71~king-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      6,
+      5
+     ],
+     "anzahl": 80
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "PIP",
+     "von": "S71-0.03",
+     "bis": 131.77,
+     "text2": "CLASS: KING",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S71~king",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.4,
+      4
+     ],
+     "radius": 7,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suche",
+   "von": "S72-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "kopfschuetteln",
+     "von": "S72-0.05",
+     "dauer": 1.6,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO? ME?",
+     "von": "S72-0.03",
+     "bis": 134.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "letzter",
+   "von": "S73-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -0.55,
+      0,
+      4
+     ],
+     "ausdruck": "stolz",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rb",
+     "typ": "roter_brief",
+     "pos": [
+      0.62,
+      0.95,
+      4.6
+     ],
+     "offen": 0,
+     "groesse": 1.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "zeigen",
+     "von": "S73~letter-0.4",
+     "dauer": 1.0,
+     "ziel": [
+      0.9,
+      1.1,
+      5
+     ],
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS",
+     "von": "S73-0.03",
+     "bis": "S73~letter-0.1",
+     "start": 0,
+     "ende": 10,
+     "zaehlzeit": 1.0,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S73~letter-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0.62,
+      1.2,
+      4.8
+     ],
+     "anzahl": 40,
+     "radius": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       9.8
+      ],
+      "blick": [
+       0.1,
+       1.15,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "umschlag",
+   "von": "S74-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rb",
+     "typ": "roter_brief",
+     "pos": [
+      0,
+      1.05,
+      4
+     ],
+     "offen": 0,
+     "groesse": 3.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TO THE KING",
+     "von": "S74~king-0.7",
+     "bis": 139.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.7,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.55,
+       4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ueberallgesucht",
+   "von": "S75-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -1.6,
+      0,
+      3
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gu",
+     "typ": "sofagus",
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "groesse": 0.6
+    },
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      -1.9,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "groesse": 0.6
+    },
+    {
+     "id": "kl",
+     "typ": "glockenritter",
+     "pos": [
+      2.0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "gehen_zu",
+     "von": "S75-0.05",
+     "dauer": 1.6,
+     "ziel": [
+      1.4,
+      0,
+      3
+     ],
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KING? KING?",
+     "von": "S75-0.03",
+     "bis": 140.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.7,
+       13.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spiegel",
+   "von": "S76-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "facepalm",
+     "von": "S76~mirror-0.2",
+     "dauer": 0.8,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MIRROR: 0x",
+     "von": "S76~mirror-0.4",
+     "bis": 142.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kanntesweg",
+   "von": "S77-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sw",
+     "typ": "schattenwesen",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "art": "pip"
+    },
+    {
+     "id": "kr",
+     "typ": "lautkrone",
+     "pos": [
+      0,
+      1.98,
+      2.4
+     ],
+     "offen": 0,
+     "groesse": 0.8,
+     "dreht": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE KNEW THE WAY",
+     "von": "S77~knew-0.2",
+     "bis": 145.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#b05aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.5,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.4
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinterdir",
+   "von": "S78-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "groesse": 0.9,
+     "bote": true,
+     "augen": "gross"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "gehen_zu",
+     "von": "S78-0.05",
+     "dauer": 1.7,
+     "ziel": [
+      0,
+      0,
+      5.6
+     ],
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "sk",
+     "von": "S78-0.05",
+     "dauer": 1.7,
+     "nach": [
+      0,
+      0,
+      2.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALWAYS BEHIND",
+     "von": "S78~behind-0.2",
+     "bis": 147.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#b05aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.7,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       3.6
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nieumgedreht",
+   "von": "S79-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "groesse": 0.9,
+     "bote": true,
+     "pose": "winkt",
+     "augen": "gross"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "nicken",
+     "von": "S79-0.05",
+     "dauer": 1.3,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S79-0.05",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PIP. PIP! PIP!!",
+     "von": "S79~never-0.1",
+     "bis": 149.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff3a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.6,
+       12
+      ],
+      "blick": [
+       0,
+       1.6,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtkampf",
+   "von": "S80-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "denken",
+     "von": "S80-0.05",
+     "dauer": 1.4,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "winkt",
+   "von": "S81-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -0.7,
+      0,
+      5.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0.35,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "groesse": 1.1,
+     "bote": true,
+     "pose": "winkt",
+     "augen": "froh"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "winken",
+     "von": "S81~pip-0.2",
+     "dauer": 0.9,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S81-0.05",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "herzen",
+     "von": "S81~pip-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0.3,
+      3.6,
+      2.2
+     ],
+     "anzahl": 5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       11.8
+      ],
+      "blick": [
+       0.1,
+       1.8,
+       2.5
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runde3",
+   "von": "S82-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachfinale",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.85,
+      0,
+      3.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "siegglocke",
+     "pos": [
+      0.6,
+      0,
+      3
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "hau_drauf",
+     "von": "S82-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sg",
+     "von": "S82-0.02",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ROUND 3",
+     "von": "S82-0.03",
+     "bis": 153.72,
+     "text2": "FIGHT!",
+     "balkenfarbe": "#7ce38b",
+     "bild_y": 0.13,
+     "breite": 0.82
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S82",
+     "dauer": 1.0,
+     "pos": [
+      0.6,
+      1.6,
+      3
+     ],
+     "radius": 6,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.6,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lampe",
+   "von": "S83-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "melden",
+     "von": "S83~lamp-0.4",
+     "dauer": 0.9,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HAMMERS: 0  LAMPS: 1",
+     "von": "S83-0.03",
+     "bis": 155.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinterihn",
+   "von": "S84-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      6
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      3.6,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "groesse": 0.75,
+     "miene": "lieb"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S84-0.05",
+     "dauer": 1.3,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ma",
+     "von": "S84-0.05",
+     "dauer": 1.1,
+     "nach": [
+      0,
+      0,
+      -1
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       1.6,
+       13.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       2
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vonhinten",
+   "von": "S85-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      6
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "groesse": 0.75,
+     "miene": "lieb"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "erstarren",
+     "von": "S85-0.05",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ma",
+     "von": "S85-0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S85~light",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1.8,
+      -0.4
+     ],
+     "radius": 10,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       1.5,
+       13.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       2
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vorn",
+   "von": "S86-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 1,
+     "groesse": 0.75,
+     "miene": "lieb"
+    },
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      0,
+      0,
+      3.1
+     ],
+     "offen": 0,
+     "art": "koenig",
+     "lang": 0.6,
+     "lang2": 6.4,
+     "breite": 2.6,
+     "richtung": 180,
+     "rand": "#ffc23a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "anschauen",
+     "von": "S86-0.05",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      0,
+      7
+     ],
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bo",
+     "von": "S86-0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHADOW: IN FRONT",
+     "von": "S86~front-0.3",
+     "bis": 160.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.8,
+       14.6
+      ],
+      "blick": [
+       0,
+       0.5,
+       4
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "folgt",
+   "von": "S87-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -1.7,
+      0,
+      3
+     ],
+     "ausdruck": "jubel",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bo",
+     "typ": "bodenschatten",
+     "pos": [
+      -1.6,
+      0,
+      3
+     ],
+     "offen": 1,
+     "art": "koenig",
+     "lang2": 3.4,
+     "breite": 1.9,
+     "richtung": -90,
+     "rand": "#ffc23a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "gehen_zu",
+     "von": "S87~pip-0.6",
+     "dauer": 2.6,
+     "ziel": [
+      1.2,
+      0,
+      3
+     ],
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bo",
+     "von": "S87~pip-0.6",
+     "dauer": 2.23,
+     "nach": [
+      1.3,
+      0,
+      3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ACHIEVEMENT",
+     "von": "S87-0.03",
+     "bis": 163.67,
+     "text2": "RIGHT WAY: 1ST TIME",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.4,
+       13.4
+      ],
+      "blick": [
+       0,
+       0.9,
+       3
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "links",
+   "von": "S88-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      1.4,
+      0,
+      4.4
+     ],
+     "ausdruck": "freude",
+     "richtung": -90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zb",
+     "typ": "zerbrech",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "bau": "baeckerei"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "gehen_zu",
+     "von": "S88-0.05",
+     "dauer": 1.3,
+     "ziel": [
+      -1.3,
+      0,
+      4.4
+     ],
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "← LEFT",
+     "von": "S88-0.1",
+     "bis": 165.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.8,
+       13
+      ],
+      "blick": [
+       0,
+       1.7,
+       1
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechts",
+   "von": "S89-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -1.4,
+      0,
+      4.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 90
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wm",
+     "typ": "waschmaul",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "gehen_zu",
+     "von": "S89-0.05",
+     "dauer": 1.3,
+     "ziel": [
+      1.3,
+      0,
+      4.4
+     ],
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "wm",
+     "von": "S89~laundry-0.2",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIGHT →",
+     "von": "S89-0.1",
+     "bis": 166.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.6,
+       12
+      ],
+      "blick": [
+       0,
+       1.3,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "daist",
+   "von": "S90-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -0.6,
+      0,
+      10
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 180
+    },
+    "nia": {
+     "pos": [
+      0.7,
+      0,
+      10
+     ],
+     "ausdruck": "baff",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "erstarren",
+     "von": "S90-0.05",
+     "dauer": 1.2,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.1,
+       16
+      ],
+      "blick": [
+       0,
+       2.4,
+       2
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schloss",
+   "von": "S91-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      11
+     ],
+     "ausdruck": "jubel",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "cs",
+     "typ": "koenigsschloss",
+     "pos": [
+      0,
+      0,
+      -6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "jubeln",
+     "von": "S91~castle-0.1",
+     "dauer": 0.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "cs",
+     "von": "S91-0.05",
+     "dauer": 0.78,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "feuerwerk",
+     "von": "S91~castle-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      14,
+      -10
+     ]
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S91~castle",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.4,
+      -3
+     ],
+     "radius": 13,
+     "farbe": "#ffd34d",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.4,
+       20
+      ],
+      "blick": [
+       0,
+       5.4,
+       -6
+      ],
+      "fov": 62,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zehn",
+   "von": "S92-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "facepalm",
+     "von": "S92-0.05",
+     "dauer": 0.8,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "zaehler",
+     "text": "YEARS",
+     "von": "S92-0.03",
+     "bis": 169.72,
+     "start": 0,
+     "ende": 10,
+     "zaehlzeit": 0.5,
+     "vorzeichen": false,
+     "bild_y": 0.12,
+     "breite": 0.7,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baeckerei",
+   "von": "S93-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "krachabend",
+   "figuren": {
+    "pip": {
+     "pos": [
+      1.4,
+      0,
+      6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "cs",
+     "typ": "koenigsschloss",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "offen": 1,
+     "groesse": 0.8
+    },
+    {
+     "id": "zb",
+     "typ": "zerbrech",
+     "pos": [
+      -0.7,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "bau": "baeckerei",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "zeigen",
+     "von": "S93~behind-0.2",
+     "dauer": 1.0,
+     "ziel": [
+      0,
+      3,
+      -5
+     ],
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "20 STEPS AWAY",
+     "von": "S93~behind-0.1",
+     "bis": 171.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       3.4,
+       17
+      ],
+      "blick": [
+       0,
+       3.0,
+       -2
+      ],
+      "fov": 54,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leiseste",
+   "von": "S94-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -0.45,
+      0,
+      4
+     ],
+     "ausdruck": "schuechtern",
+     "richtung": 0
+    },
+    "nia": {
+     "pos": [
+      0.85,
+      0,
+      3.6
+     ],
+     "ausdruck": "freude",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "blinzelkrone",
+     "pos": [
+      -0.45,
+      3.4,
+      4
+     ],
+     "offen": 0,
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "klatschen",
+     "von": "S94~loudest-0.3",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "bk",
+     "von": "S94~got-0.3",
+     "dauer": 1.0,
+     "nach": [
+      -0.45,
+      1.78,
+      4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S94~crown-0.3",
+     "dauer": 0.73,
+     "pos": [
+      -0.45,
+      2.0,
+      4.4
+     ],
+     "anzahl": 60,
+     "radius": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       10.6
+      ],
+      "blick": [
+       0.1,
+       1.4,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch2",
+   "von": "S95-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "blinzelkrone",
+     "pos": [
+      0,
+      1.78,
+      5
+     ],
+     "offen": 0,
+     "groesse": 0.62
+    },
+    {
+     "id": "kl",
+     "typ": "glockenritter",
+     "pos": [
+      -1.7,
+      0,
+      1
+     ],
+     "offen": 0,
+     "groesse": 0.62
+    },
+    {
+     "id": "ma",
+     "typ": "vulkanoma",
+     "pos": [
+      1.8,
+      0,
+      0.4
+     ],
+     "offen": 1,
+     "groesse": 0.62
+    },
+    {
+     "id": "le",
+     "typ": "sockenheld",
+     "pos": [
+      -1.0,
+      0,
+      4
+     ],
+     "offen": 0,
+     "groesse": 0.7,
+     "miene": "froh",
+     "huepft": true
+    },
+    {
+     "id": "ri",
+     "typ": "sockenheld",
+     "pos": [
+      1.0,
+      0,
+      4
+     ],
+     "seite": "rechts",
+     "groesse": 0.7,
+     "miene": "froh",
+     "huepft": true
+    },
+    {
+     "id": "sk",
+     "typ": "schattenkoenig",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 1,
+     "pose": "stopp",
+     "augen": "froh",
+     "groesse": 1.5,
+     "bote": true,
+     "rand": "#ffc23a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "faust_heben",
+     "von": "S95-0.05",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "konfetti",
+     "von": "S95-0.03",
+     "dauer": 1.3,
+     "pos": [
+      0,
+      7,
+      5
+     ],
+     "anzahl": 90
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "KING PIP",
+     "von": "S95~king-0.1",
+     "bis": 176.47,
+     "text2": "THE QUIET",
+     "balkenfarbe": "#ffd34d",
+     "bild_y": 0.13,
+     "breite": 0.82
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.8,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       1.5
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bestes",
+   "von": "S96-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neongold",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "winken",
+     "von": "S96-0.05",
+     "dauer": 1.1,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oeffnet",
+   "von": "S97-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "blinzelkrone",
+     "pos": [
+      0,
+      1.78,
+      4
+     ],
+     "offen": 0,
+     "groesse": 0.62
+    },
+    {
+     "id": "rb",
+     "typ": "roter_brief",
+     "pos": [
+      0.0,
+      0.72,
+      4.75
+     ],
+     "offen": 0,
+     "groesse": 2.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "nicken",
+     "von": "S97-0.05",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rb",
+     "von": "S97~opened-0.2",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dear",
+   "von": "S98-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hb",
+     "typ": "handbrief",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0,
+     "text": "DEAR PIP,|NEVER EVER|PUT ON|THE CROWN"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.05,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemals",
+   "von": "S99-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hb",
+     "typ": "handbrief",
+     "pos": [
+      0,
+      0,
+      3
+     ],
+     "offen": 0.25,
+     "text": "DEAR PIP,|NEVER EVER|PUT ON|THE CROWN"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "hb",
+     "von": "S99-0.05",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S99~crown",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.2,
+      3.2
+     ],
+     "radius": 6,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       1.3,
+       6.9
+      ],
+      "blick": [
+       0,
+       1.05,
+       3
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "traegt",
+   "von": "S100-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "blinzelkrone",
+     "pos": [
+      0,
+      1.78,
+      4
+     ],
+     "offen": 0,
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "anschauen",
+     "von": "S100-0.05",
+     "dauer": 1.2,
+     "ziel": [
+      0,
+      3,
+      5
+     ],
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO LATE",
+     "von": "S100~wearing-0.2",
+     "bis": 185.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtdas",
+   "von": "S101-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonnacht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "kopfschuetteln",
+     "von": "S101-0.05",
+     "dauer": 1.4,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meineschrift",
+   "von": "S102-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hb",
+     "typ": "handbrief",
+     "pos": [
+      -0.62,
+      0.1,
+      2.4
+     ],
+     "offen": 1,
+     "text": "DEAR PIP,|NEVER EVER|PUT ON|THE CROWN",
+     "groesse": 0.66,
+     "richtung": 8
+    },
+    {
+     "id": "h2",
+     "typ": "handbrief",
+     "pos": [
+      0.62,
+      0.1,
+      2.4
+     ],
+     "offen": 1,
+     "notizblock": true,
+     "text": "LAUNDRY:|SOCKS|MORE SOCKS|PIE",
+     "groesse": 0.66,
+     "richtung": -8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MATCH: 100%",
+     "von": "S102~handwriting-0.2",
+     "bis": 188.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S102~handwriting",
+     "dauer": 0.43,
+     "pos": [
+      0,
+      1.2,
+      2.6
+     ],
+     "radius": 6,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.4,
+       8.4
+      ],
+      "blick": [
+       0,
+       0.95,
+       2.4
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nieschrieb",
+   "von": "S103-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erstarren",
+     "von": "S103-0.05",
+     "dauer": 1.5,
+     "ausdruck": "schock"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochnicht",
+   "von": "S104-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "erstarren",
+     "von": "S104-0.05",
+     "dauer": 0.8,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT YET.",
+     "von": "S104-0.03",
+     "bis": 191.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.42,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.14,
+       4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blinzelt",
+   "von": "S105-0.1",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "neonboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "blinzelkrone",
+     "pos": [
+      0,
+      1.0,
+      2.6
+     ],
+     "offen": 0,
+     "groesse": 1.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bk",
+     "von": "S105~blinked-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S105~blinked",
+     "dauer": 0.74,
+     "pos": [
+      0,
+      1.4,
+      2.8
+     ],
+     "radius": 6,
+     "farbe": "#ff3a5a",
+     "staerke": 0.5
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.35,
+       2.6
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S105.ende+0.5",
+   "ort": {
+    "name": "krachplatz",
+    "licht": 0.35
+   },
+   "licht": "finsternis",
+   "figuren": {
+    "pip": {
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bk",
+     "typ": "blinzelkrone",
+     "pos": [
+      0,
+      1.78,
+      4
+     ],
+     "offen": 1,
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "winken",
+     "von": "S105.ende+0.6",
+     "dauer": 1.6,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S105.ende+0.5",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO WROTE IT?",
+     "von": "S105.ende+1.1",
+     "bis": "S105.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.6,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.55,
+       4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

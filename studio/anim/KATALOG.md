@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 81 · Requisit: 382 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 91 · Übergang: 5
+Stand: Ort: 81 · Requisit: 389 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 92 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3418,6 +3418,15 @@ Große Block-Sonne (Ø 5 m) aus leuchtenden Würfeln; „oeffnen“ 0 = ganz, 1 
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | abgebissen |
 | `helligkeit` | Zahl (≥ 0, ≤ 4) | `1` | Licht |
 
+### `blinzelkrone`
+
+Die goldene Krone der Lautesten (0.9 m breit) – vorn (+Z) hat sie ein verstecktes Auge. oeffnen = das Lid geht auf, die Pupille schaut herum und blinzelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `blinking_crown`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `iris` | Farbe | `#ff2a4a` | Iris |
+
 ### `bluetenkranz`
 
 Kranz aus rosa und weißen Blüten (0.5 m) zum Werfen oder Umhängen. · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `garland`, `flower_wreath`
@@ -3441,6 +3450,19 @@ Garten aus vielen eckigen Blumen, der mit dem Effekt „oeffnen“ in einer Well
 | `leuchten` | Zahl (≥ 0, ≤ 3) | `0` | Blüten glühen in ihrer Farbe (Sternblumen bei Nacht 0.5, kräftige Farben) |
 | `freihalten` | Liste |  | Kreise ohne Blumen [[x, z, radius], …] relativ zur Beetmitte (z. B. wo Figuren stehen) |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Anfangszustand (0 = nichts zu sehen, 1 = alles blüht) |
+
+### `bodenschatten`
+
+Flacher Schatten auf dem Boden mit leuchtendem Rand: Füße im Ursprung, streckt sich nach −Z (richtung 180 = zur Kamera). art nia\|pip\|koenig\|riese\|glocke. oeffnen = Länge geht von „lang“ nach „lang2“ (Meter; kleiner = kniet). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `ground_shadow`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `nia` \\| `pip` \\| `koenig` \\| `riese` \\| `glocke` | `nia` | Umriss |
+| `lang` | Zahl (≥ 0.2, ≤ 40) | `2.2` | Länge am Anfang |
+| `lang2` | Zahl (≥ 0.2, ≤ 40) | `2.2` | Länge am Ende |
+| `breite` | Zahl (≥ 0.3, ≤ 16) | `1.2` | Breite |
+| `rand` | Farbe | `#ff3a5a` | Rand |
 
 ### `bonbonglas`
 
@@ -4114,6 +4136,16 @@ Bürgermeister mit Zylinder, Schnurrbart und goldener Kette (2.4 m, Blick +Z). o
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `wut` | true/false | `false` | schimpft |
 
+### `handbrief`
+
+Großer handgeschriebener Brief (1.7 × 2.1 m, Mitte y 1.2, Blick +Z). text mit \| für neue Zeilen; notizblock = kariertes Blatt mit Spirale. oeffnen = die Zeilen werden von oben nach unten sichtbar. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `handwritten_letter`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | wie viel zu lesen ist |
+| `text` | Text | `DEAR PIP,` | Text |
+| `notizblock` | true/false | `false` | Notizblock statt Brief |
+
 ### `handkerze`
 
 Kerze auf kleinem Goldteller mit flackernder Flamme und warmem Licht (für die Hand). Ursprung = Unterkante. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hand_candle`
@@ -4471,6 +4503,14 @@ Riesiger Leder-Proviantbeutel (2.4 m) mit einem absurd dicken Knoten. oeffnen = 
 |---|---|---|---|
 | `farbe` | Farbe | `#a8713d` | Leder |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | wie stark gezerrt wird |
+
+### `koenigsschloss`
+
+Schloss des Königs der lautesten Stadt (15 m breit, 14 m hoch, Blick +Z): violette Mauern, vier Türme mit goldenen Trichterdächern, Wimpel mit Briefzeichen, großes Tor. oeffnen = Tor schwingt auf, warmes Licht fällt heraus, Fenster gehen an. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `loud_castle`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `koffer`
 
@@ -5709,6 +5749,17 @@ Kleine Block-Schnecke mit Stielaugen, Lächeln und Startnummer am Haus, kriecht 
 | `farbe` | Farbe | `#f2d08a` | Körper |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | winkt |
 
+### `replaywand`
+
+Riesige Stadion-Videowand (6.4 × 5.4 m, Bildmitte y 3.6, Blick +Z) zeigt eine Wiederholung: bild kartoffel\|socke\|wasch, hinten steht immer der kleine Postbote Pip. oeffnen = roter Kreis springt um Pip. schatten = hinter ihm steht ein Schatten mit Krone. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `video_replay`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `bild` | `kartoffel` \\| `socke` \\| `wasch` | `kartoffel` | Szene |
+| `schatten` | true/false | `false` | Kronen-Schatten |
+| `nah` | true/false | `false` | nah herangezoomt |
+
 ### `rezeptkarte`
 
 Rezeptkarte mit Goldrand (0.9 × 1.2 m, Blick +Z). leer = auf der Karte steht gar nichts; sonst Zimtstern oben und Schreiblinien. oeffnen dreht sie von der Rückseite nach vorn. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `recipe_card`
@@ -5935,6 +5986,19 @@ Lebender Schatten eines Kindes mit zwei Dutts (flach, 1.9 m hoch, steht senkrech
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `augen` | true/false | `false` | Augen und Grinsen |
+
+### `schattenkoenig`
+
+The Shadow King: König aus Schatten (3.3 m hoch, 2.4 m breit, Fuß y 0, Blick +Z) mit Trichterkrone, Umhang, großen Händen und weißen Augenschlitzen, Neonrand. pose steht\|boxt\|befiehlt\|greift\|wirft\|winkt\|stopp\|taucht: oeffnen führt die Pose aus (boxt = Schlag zur Kamera, taucht = steigt aus dem Boden). bote = Posttasche und Karte sind zu sehen. augen schlitz\|gross\|froh. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shadow_king`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `pose` | `steht` \\| `boxt` \\| `befiehlt` \\| `greift` \\| `wirft` \\| `winkt` \\| `stopp` \\| `taucht` | `steht` | Haltung |
+| `augen` | `schlitz` \\| `gross` \\| `froh` | `schlitz` | Augen |
+| `bote` | true/false | `false` | Posttasche und Karte |
+| `rand` | Farbe | `#ff3a5a` | Neonrand |
+| `krone` | true/false | `true` | mit Krone |
 
 ### `schattenwesen`
 
@@ -6597,6 +6661,15 @@ Eines der zwölf Stundentore (Durchfahrt 5.6 m breit, 6.4 m hoch) mit leuchtende
 | `nummer` | Text (≤ 3 Zeichen) | `1` | Zahl über dem Tor |
 | `art` | `stein` \\| `rippe` | `stein` | Bauart |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 zu / dunkel, 1 offen / hell |
+
+### `suchlampe`
+
+Kleine Taschenlampe (0.5 m, leuchtet nach +Z) mit weichem Lichtkegel. oeffnen = Licht an. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `search_light`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | an |
+| `laenge` | Zahl (≥ 1, ≤ 14) | `5` | Länge des Kegels |
 
 ### `sumoring`
 
@@ -11485,6 +11558,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `duerretag` | Dürre: heißer heller Tag, blassgelber Himmel, trockenes Licht. | – |
 | `erinnerung` | Rückblick wie eine Erinnerung: warmes, weiches Licht, verblasste Farben, goldener Schimmer und starke Vignette – man sieht sofort, dass das früher war (am schönsten mit dem Übergang „weissblende“). | `rueckblick`, `flashback` |
 | `ewigkeit` | Am Ende des Himmels: zartes Gold und Lavendel, überall sanftes Licht (große Hand, fünf Säulen). | – |
+| `finsternis` | Alle Lampen der Stadt sind aus: fast schwarz, nur Leuchtkanten; Gesichter bleiben erkennbar. | – |
 | `flickdunkel` | Werkstatt, Licht aus: blaues Fensterlicht, noch gut lesbar. | – |
 | `flicklicht` | Gemütliche Werkstatt am Abend: warmes Lampenlicht, Gesichter hell. | – |
 | `frostnacht` | Die Nacht von Black Frost: schwarzblauer Himmel, kaltes Mondlicht, Gesichter gut lesbar. | – |
