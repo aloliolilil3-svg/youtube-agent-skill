@@ -24,3 +24,10 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - Ticken, Herzschlag, roter Rand, Wackeln und der Aufbau-Ton steigen bis dahin ohne Pause. Danach reißt alles ab: Ruhe, grüne Uhr, Belohnung.
 - Beinahe-Treffer einbauen (Ringe: Flug vorausrechnen, Lücke haarscharf daneben), letzte Lücke am engsten, letzter Flug in Zeitlupe.
 
+
+## Musik, die mit jedem Ring lauter wird (Wunsch vom 25.12.)
+- `python3 musik.py TOENE.txt DAUER ERFOLG ZIEL.wav` komponiert eigene 80er-Synthie-Musik: jeder Ring macht sie lauter, heller
+  und bringt eine neue Stimme (Lauf, Bass, Trommel, Melodie); beim letzten Ring setzt der volle Takt ein.
+- Ring-Videos Song für Song: Der Besitzer schickt eine Playlist. Jeder Song bekommt ein eigenes Video (Farben, Tempo, Idee).
+  **Der Song selbst kommt nie in die Datei** (Urheberrecht); der Besitzer legt ihn in der YouTube-App darunter. Nur Tempo und
+  Höhepunkte messen und das Bild danach schneiden, Ball-Töne in dieser Fassung leise.
