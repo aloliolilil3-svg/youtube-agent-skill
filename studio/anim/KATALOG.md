@@ -2,13 +2,42 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 89 · Requisit: 437 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 102 · Übergang: 5
+Stand: Ort: 92 · Requisit: 445 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 105 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
 ## Orte
 
 Im Drehbuch: `"ort": "name"` oder `"ort": {"name": "…", <Parameter>}`. Spots sind feste Plätze (Stehen, Sitzen, Liegen, Ablage) – mit Name statt Koordinaten ansprechen. Richtung in Grad: 0 = schaut nach +Z (zur Standard-Kamera), 90 = nach +X (Bild rechts), 180 = weg, 270/−90 = nach −X.
+
+### `adlerkopf`
+
+Oben auf dem kahlen Kopf des Riesenadlers: glänzend glatter, rosiger Hügel (Mitte y 0), ganz leer, hinten ein großes Schild FOR RENT, ringsum nur Himmel und Wolken, die vorbeiziehen. schild aus = ohne Schild.
+
+Art: **außen** · Standardlicht: `hasentag` · Aliase: `bald_head` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schild` | true/false | `true` | Schild FOR RENT |
+| `tempo` | Zahl (≥ 0, ≤ 40) | `6` | Wolken ziehen vorbei (m/s) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Glatze von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `anime_steinbruch`
 
@@ -845,6 +874,68 @@ Art: **außen** · Standardlicht: `gruselnacht` · Aliase: `spooky_town`, `geist
 |---|---|
 | `totale` | die ganze Gasse mit Uhrturm |
 | `turm` | Blick hinauf zum Uhrturm |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hasenfell`
+
+Oben auf dem Rücken des Riesenhasen: weiche, rosige Haut als gewölbter Hügel (Mitte y 0 und flach), überall stehen kleine Leute (farbe = ihre Hemden), hinten ragen die zwei riesigen Hasenohren auf, dahinter Himmel. Mitte frei (x -2.4 bis 2.4, z 1 bis 6). boden = was man unten vom Land sieht.
+
+Art: **außen** · Standardlicht: `hasentag` · Aliase: `hare_back` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | `braun` \\| `weiss` \\| `rosa` | `braun` | Hemden der Leute |
+| `boden` | `matsch` \\| `schnee` \\| `sommer` | `matsch` | Land unten |
+| `leer` | true/false | `false` | keine Hintergrundleute |
+| `flocken` | true/false | `false` | Schneefall |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Rücken von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hasenwiese`
+
+Weites Feld für Riesentiere (Mitte frei, y 0): boden matsch = brauner Acker mit Furchen und Pfützen, schnee = weiß, sommer = grün. Kahle Bäume, Tannen, Hügel, Wolken. flocken = es schneit. tief = Boden so viele Meter weiter unten (wenn der Adler hoch oben fliegt).
+
+Art: **außen** · Standardlicht: `hasentag` · Aliase: `hare_field` · Kamera bleibt im Raum: x -60…60, y -20…70, z -50…70
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `boden` | `matsch` \\| `schnee` \\| `sommer` | `matsch` | Untergrund |
+| `flocken` | true/false | `false` | Schneefall |
+| `tief` | Zahl (≥ 0, ≤ 60) | `0` | Boden tiefer (Meter) |
+| `tempo` | Zahl (≥ 0, ≤ 40) | `0` | Wolken ziehen vorbei (m/s) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Feld von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3801,6 +3892,18 @@ Gelber Stadtbus mit leuchtender Zielanzeige (Text) und Türen rechts. · Größe
 | `farbe` | Farbe | `#f7c600` |  |
 | `ziel` | Text (≤ 24 Zeichen) | `Linie 3  Schule` | Zielanzeige vorn |
 
+### `chefkalender`
+
+Großer Kalender auf einem Ständer (2.6 m hoch, Fuß y 0): roter Kopf mit kopf-Text, große Schrift text, zweite kleine Zeile zeile. oeffnen = oberstes Blatt klappt hoch und zeigt text2. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `boss_calendar`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `kopf` | Text | `DECEMBER` | Monat |
+| `text` | Text | `1` | groß |
+| `zeile` | Text | `WHITE SHIRTS!` | klein |
+| `text2` | Text | "" | Blatt darunter (groß) |
+
 ### `chilikerne`
 
 Rote Chilis und viele helle Kerne: oeffnen 0→1 = sie fliegen von vorn (0,1.3,3) in hohem Bogen und landen verstreut um den Ursprung (Radius 1.3 m) auf dem Boden. menge = wie viele liegen bleiben (gezählt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `chili_seeds`
@@ -4674,6 +4777,34 @@ Kurzes, helles Schwert der Götter mit kleinem Sichelhaken und Goldgriff (Perseu
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `glut` | Zahl (≥ 0, ≤ 2) | `0.25` | Leuchten |
+
+### `hemdflug`
+
+Viele weiße Hemden. modus flug: oeffnen = alle fliegen wild nach oben auseinander (Start bei y 0.8, breite × tiefe); berg: Haufen am Boden (1.4 m hoch); kommt: oeffnen = sie fliegen von oben herein und landen als Haufen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `flying_shirts`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `modus` | `flug` \\| `berg` \\| `kommt` | `flug` | Art |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 300) | `60` | Hemden |
+| `breite` | Zahl (≥ 0.5, ≤ 30) | `6` | Breite |
+| `tiefe` | Zahl (≥ 0.5, ≤ 30) | `5` | Tiefe |
+| `farbe` | `braun` \\| `weiss` \\| `rosa` | `weiss` | Farbe |
+
+### `hemdmenge`
+
+Menge Leute (1.7 m, Füße y 0, Blick +Z) in versetzten Reihen, alle im gleichen Anzug. farbe → nach: oeffnen = Farbwelle von vorn nach hinten, jeder hüpft beim Umziehen (rosa = Schlafanzüge mit Punkten). gesicht froh\|baff\|panik\|stolz. dreht = Blickrichtung in Grad. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shirt_crowd`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 400) | `60` | Leute |
+| `breite` | Zahl (≥ 1, ≤ 40) | `7` | Breite |
+| `tiefe` | Zahl (≥ 0.5, ≤ 40) | `6` | Tiefe |
+| `farbe` | `braun` \\| `weiss` \\| `rosa` | `braun` | vorher |
+| `nach` | `braun` \\| `weiss` \\| `rosa` | `weiss` | nachher |
+| `gesicht` | `froh` \\| `baff` \\| `panik` \\| `stolz` | `froh` | Gesicht |
+| `huepft` | Zahl (≥ 0, ≤ 3) | `0` | dauernd hüpfen (Meter) |
 
 ### `himmelsdrache`
 
@@ -6049,6 +6180,15 @@ Große Schüssel Nudelsuppe mit Stäbchen und Ei. · Größe ≈ 0.5 m · Halten
 |---|---|---|---|
 | `farbe` | Farbe | `#2f6fd0` | Schüssel |
 
+### `omasocke`
+
+Dicke Ringelsocke von Oma (0.9 m hoch, Mitte y 0) mit Loch, aus dem man hindurchsieht; dreht sich, wenn dreht an ist. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `grandma_sock`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `dreht` | true/false | `false` | wirbelt durch die Luft |
+
 ### `palmhimmel`
 
 Der ganze Himmel – Platz, Palast, Wölkchen, Fähnchen – winzig klein auf einer riesigen, golden leuchtenden offenen Hand (20 m breit, Finger ragen hinten wie fünf Säulen hoch). Ursprung = Mitte der Handfläche. · Größe ≈ 20 m · Halten: mit einer Hand · Aliase: `heaven_in_palm`
@@ -6335,6 +6475,24 @@ Rezeptkarte mit Goldrand (0.9 × 1.2 m, Blick +Z). leer = auf der Karte steht ga
 | `leer` | true/false | `true` | nichts drauf |
 | `offen` | Zahl (≥ 0, ≤ 1) | `1` | 0 Rückseite, 1 Vorderseite |
 
+### `riesenadler`
+
+Riesenvogel von vorn (Körpermitte y 0, Kopf bis y 3.1, Krallen bis y -2.3, Flügel je 5 m, Blick +Z); Federn = winzige Leute. art adler (braun, gelber Hakenschnabel) oder geier (schwarz, weiße Halskrause, rosa Kopf). kopf kahl = blanker rosa Kopf (schild = Schildchen FOR RENT oben drauf), weiss = Leute in weißen Hemden drauf. treibt hemden: oeffnen lässt die weißen Hemden nach und nach auf den Kopf steigen; schnabel: Schnabel auf. miene. friert = bibbert. traenen. fluegel = Schläge pro Sekunde (0 = angelegt/ruhig). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_eagle`, `riesengeier`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `adler` \\| `geier` | `adler` | Vogel |
+| `kopf` | `kahl` \\| `weiss` \\| `braun` | `kahl` | Kopf |
+| `treibt` | `nichts` \\| `hemden` \\| `schnabel` | `nichts` | was oeffnen steuert |
+| `miene` | `boese` \\| `froh` \\| `traurig` \\| `baff` | `boese` | Gesicht |
+| `schild` | true/false | `true` | Schild FOR RENT auf dem kahlen Kopf |
+| `friert` | true/false | `false` | zittert |
+| `traenen` | true/false | `false` | Freudentränen |
+| `fluegel` | Zahl (≥ 0, ≤ 5) | `1.2` | Flügelschläge pro Sekunde |
+| `zu` | true/false | `false` | Flügel angelegt |
+| `muetze` | true/false | `false` | trägt eine rote Strickmütze mit Bommel (Glatze versteckt; kein Schild) |
+
 ### `riesendecke`
 
 Die größte Decke der Welt: Flickendecke (10 m breit, 9 m hoch, hängt senkrecht, Blick +Z, Ursprung unten Mitte). oeffnen lässt sie von oben herunterrollen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_blanket`
@@ -6416,6 +6574,19 @@ Riesiger Woll-Handschuh, liegt wie ein Haus auf dem Boden: große Öffnung (Bün
 | `farbe` | Farbe | `#b5533c` | Wolle |
 | `streifen` | Farbe | `#f0e2c8` | Streifen am Bündchen |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 liegt, 1 wird hochgehoben |
+
+### `riesenhase`
+
+Riesenhase (6.7 m hoch mit Ohren, sitzt, Füße y 0, Blick +Z), sein Fell besteht aus lauter winzigen Leuten in Hemden. farbe = Hemden jetzt, nach = Hemden nach dem Umziehen; oeffnen = Farbwelle läuft von den Pfoten bis zu den Ohrspitzen. miene. haengt = Pfoten baumeln (wenn der Adler ihn trägt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_hare`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | `braun` \\| `weiss` \\| `rosa` | `braun` | Hemden vorher |
+| `nach` | `braun` \\| `weiss` \\| `rosa` | `weiss` | Hemden nachher |
+| `miene` | `wach` \\| `schock` \\| `muede` \\| `starr` | `wach` | Gesicht |
+| `haengt` | true/false | `false` | Pfoten baumeln |
+| `leute` | ganze Zahl (≥ 100, ≤ 3000) | `1900` | winzige Leute |
 
 ### `riesenketchup`
 
@@ -7208,6 +7379,14 @@ Haushoher Berg aus alten Dingen (Uhren, Stühle, Radios, Kommoden, Lampen …, �
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Augen auf |
 | `breite` | Zahl (≥ 2, ≤ 14) | `7` | Breite (m) |
 
+### `spiegelpfuetze`
+
+Glänzende Pfütze (5 × 3.4 m, flach auf y 0.02), in der sich der Himmel spiegelt; kleine Ringe laufen über das Wasser. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `mirror_puddle`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `spielbrett`
 
 Damebrett 6 × 6 mit dickem Holzrahmen und Messingecken (0.6 m breit), liegt auf dem Tisch. Oberkante 4 cm über der Unterseite; Feldmitten im Abstand von 8.8 cm (x und z = ±0.044, ±0.132, ±0.22). · Größe ≈ 0.56 m · Halten: mit beiden Händen · Aliase: `damebrett`, `game_board`, `checkers_board`
@@ -7615,6 +7794,14 @@ Einzelne große Blume in einer gelben Teekanne (oder im Topf); mit dem Effekt �
 | `gefaess` | `teekanne` \\| `topf` | `teekanne` | worin sie steht |
 | `gefaessfarbe` | Farbe | `#ffd23f` | Farbe von Kanne oder Topf |
 | `offen` | Zahl (≥ 0, ≤ 1) | `1` | Anfangszustand (0 = verwelkt, 1 = blüht) |
+
+### `tortenkartoffel`
+
+Weiße dreistöckige Hochzeitstorte (3 m breit, 2.3 m hoch, Fuß y 0) mit Sahnetupfen, oben drauf sitzt eine braune Kartoffel mit Gesicht (bis 3.4 m). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `potato_cake`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `totenthron`
 
@@ -12462,6 +12649,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | Stimmung | Beschreibung | Aliase |
 |---|---|---|
 | `abendrot_hell` | Sonnenuntergang mit hellem Vordergrund: orange-rosa Himmel, warme Kante, aber Haut und Kleidung bleiben natürlich. | `bright_sunset` |
+| `adlerschatten` | Der Adler steht vor der Sonne: Himmel tief blau-lila, hartes Licht von hinten. | – |
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
 | `backerinnerung` | Erinnerung in der Wolken-Backstube: warmes Bernstein, wenig Farbe, Gesichter klar. | – |
 | `backhimmel` | Über den Wolken: violettblauer Sternenhimmel, warmes Ofenlicht, weiche Schatten. | – |
@@ -12486,6 +12674,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `goldriss` | Kampf-Nacht: tiefes Nachtblau, goldenes Streiflicht von hinten (der Himmel ist aufgerissen), dunkelblauer Nebel in der Tiefe, warmes Licht auf den Gesichtern. | – |
 | `gruselabend` | Unheimlicher Abend: glühend oranger Horizont unter violettem Himmel, lange Schatten, erste Lichter in den Fenstern. | – |
 | `gruselnacht` | Grusel-Nacht: tiefvioletter Himmel mit Magenta am Horizont, Mondlicht als Streiflicht von hinten, violetter Nebel, leuchtende Fenster – KEINE Sterne. | – |
+| `hasentag` | Klarer, kühler Wintertag mit warmer Sonne. | – |
 | `himmelslicht` | Himmelspalast: türkis-rosa-goldener Himmel, weiches helles Licht von überall, Gold glänzt. | – |
 | `hoehlenlicht` | Höhle hinter dem Wasserfall: warmes Laternenlicht, kühles Blau vom Wasser. | – |
 | `innen_gemuetlich` | Gemütlich drinnen: warmes Lampenlicht, Sonne fällt durchs Fenster. | `cozy`, `innen` |
@@ -12532,6 +12721,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `savannennacht` | Mondnacht: blau, Fenster warm, Figuren gut zu sehen. | – |
 | `savannentag` | Strahlend sonnig: tiefblauer Himmel, heller Horizont, satte Farben. | – |
 | `schlangenbauchlicht` | Im Bauch der Schlange: warmes Magenta mit goldenem Laternenlicht. | – |
+| `schneeabend` | Es schneit: weiches Blau-Rosa, ruhig. | – |
 | `schreckdunkel` | Fast ganz dunkel: nur die Gesichter vorn bekommen kaltes Licht (Lampen aus, etwas steht im Dunkeln). | – |
 | `silberflug` | Wie „silbertag“, aber hoch in der Luft mit dunklerem Himmel und Sternen – eine helle Himmelsfigur hebt sich gut ab. | `silver_flight` |
 | `silberstadt` | Wie „silbertag“, aber fast ohne Farben – für das Luftbild der angehaltenen Stadt. | `silberne_stadt`, `silver_city` |
