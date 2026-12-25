@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 25.12., 20:10 UTC:** geschickt und im Ordner: 294, 296, 297, 298, 299, 300, 301, 302, 303, 305, 306 (je 2 Teile). In der Rechen-Schlange: 307 Wandelndes Blatt 1 + 2. 308 Einsiedlerkrebs und 310 Schnecke: Szenen fertig, Stimmen laufen.
+**Stand 25.12., 20:50 UTC:** geschickt und im Ordner: 294, 296–303, 305, 306, 307 (je 2 Teile), 308-1. In der Rechen-Schlange: 308-2, 310-1, 310-2.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)

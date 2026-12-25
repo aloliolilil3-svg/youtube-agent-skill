@@ -117,7 +117,7 @@
      "stil": "label",
      "text": "MOVE!!!",
      "von": "S01~move+0.05",
-     "bis": 2.97,
+     "bis": 3.03,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -137,6 +137,23 @@
        0
       ],
       "fov": 46,
+      "bewegung": "wackeln"
+     }
+    },
+    {
+     "von": "S01~move-0.05",
+     "kamera": {
+      "pos": [
+       0.7,
+       1.9,
+       8.0
+      ],
+      "blick": [
+       0.45,
+       1.65,
+       0
+      ],
+      "fov": 44,
       "bewegung": "wackeln"
      }
     }
@@ -174,7 +191,7 @@
      "stil": "label",
      "text": "LUNCH?",
      "von": "S02~lunch-0.25",
-     "bis": 4.42,
+     "bis": 4.79,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -226,7 +243,7 @@
      "stil": "label",
      "text": "MY TOWN ↑",
      "von": "S03~hermit-0.2",
-     "bis": 6.47,
+     "bis": 6.44,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -280,7 +297,7 @@
      "stil": "label",
      "text": "BUILDER? NOPE.",
      "von": "S04~build-0.2",
-     "bis": 8.52,
+     "bis": 8.35,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -344,7 +361,7 @@
     {
      "typ": "goldstaub",
      "von": "S05~finds",
-     "dauer": 0.73,
+     "dauer": 0.71,
      "pos": [
       1.5,
       2.6,
@@ -359,7 +376,7 @@
      "stil": "label",
      "text": "FREE HOUSE!",
      "von": "S05~finds-0.15",
-     "bis": 9.67,
+     "bis": 9.35,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -411,7 +428,7 @@
      "stil": "label",
      "text": "+1 +1 +1",
      "von": "S06~grows-0.2",
-     "bis": 10.82,
+     "bis": 10.86,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -488,7 +505,7 @@
      "stil": "label",
      "text": "SAME SIZE",
      "von": "S07~not-0.3",
-     "bis": 12.27,
+     "bis": 12.55,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -542,7 +559,7 @@
      "stil": "label",
      "text": "S T U C K",
      "von": "S08~stuck-0.25",
-     "bis": 14.02,
+     "bis": 14.15,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -601,7 +618,7 @@
      "stil": "label",
      "text": "SIZE: XXL",
      "von": "S09~bigger-0.2",
-     "bis": 15.77,
+     "bis": 15.81,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -665,7 +682,7 @@
      "stil": "label",
      "text": "TOO BIG",
      "von": "S10~big-0.35",
-     "bis": 19.02,
+     "bis": 18.54,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -729,7 +746,7 @@
      "stil": "label",
      "text": "3 HOURS LATER",
      "von": "S11~hours-0.4",
-     "bis": 20.47,
+     "bis": 20.46,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffffff"
@@ -785,7 +802,7 @@
      "stil": "label",
      "text": "OH, HI",
      "von": "S12~crab-0.1",
-     "bis": 21.92,
+     "bis": 22.21,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ad8ff"
@@ -965,7 +982,7 @@
      "stil": "label",
      "text": "A LINE!",
      "von": "S14~line-0.2",
-     "bis": 24.52,
+     "bis": 24.85,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1090,7 +1107,7 @@
      "stil": "label",
      "text": "S < M < L",
      "von": "S15-0.03",
-     "bis": 25.37,
+     "bis": 25.99,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1173,7 +1190,7 @@
      "stil": "label",
      "text": "SO POLITE",
      "von": "S16~cuts-0.25",
-     "bis": 26.22,
+     "bis": 27.27,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1229,7 +1246,7 @@
     {
      "wer": "tim",
      "was": "zappeln",
-     "von": "S17~school-0.3",
+     "von": "S17-0.1",
      "dauer": 1.4,
      "ausdruck": "frech"
     },
@@ -1247,7 +1264,7 @@
      "stil": "label",
      "text": "ME FIRST!!!",
      "von": "S17~cannot-0.1",
-     "bis": 27.97,
+     "bis": 29.03,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1310,7 +1327,7 @@
      "stil": "label",
      "text": "ME → GOLD",
      "von": "S18~new-0.3",
-     "bis": 30.32,
+     "bis": 30.97,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1376,7 +1393,7 @@
      "stil": "label",
      "text": "HE → MY OLD TOWN",
      "von": "S19~next-0.1",
-     "bis": 32.07,
+     "bis": 32.65,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#8ad8ff"
@@ -1557,7 +1574,7 @@
      "stil": "label",
      "text": "ALL. AT. ONCE.",
      "von": "S21-0.03",
-     "bis": 34.37,
+     "bis": 35.32,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -1632,7 +1649,7 @@
      "stil": "label",
      "text": "PACK EVERYTHING",
      "von": "S22~everything-0.35",
-     "bis": 35.82,
+     "bis": 37.01,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -1703,7 +1720,7 @@
      "stil": "label",
      "text": "THE STOVE",
      "von": "S23~stove-0.25",
-     "bis": 37.27,
+     "bis": 38.76,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1834,7 +1851,7 @@
      "stil": "label",
      "text": "1",
      "von": "S25-0.03",
-     "bis": 38.97,
+     "bis": 41.12,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1890,7 +1907,7 @@
      "stil": "label",
      "text": "2",
      "von": "S26-0.03",
-     "bis": 39.52,
+     "bis": 42.3,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -1942,7 +1959,7 @@
      "stil": "label",
      "text": "3!!!",
      "von": "S27-0.03",
-     "bis": 40.07,
+     "bis": 43.15,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -2095,7 +2112,7 @@
      "stil": "label",
      "text": "NOBODY LOOK!!!",
      "von": "S28~jumped-0.4",
-     "bis": 41.52,
+     "bis": 45.08,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
