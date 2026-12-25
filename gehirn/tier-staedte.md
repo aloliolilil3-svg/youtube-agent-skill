@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 25.12., 21:45 UTC:** geschickt und im Ordner: 294, 296–303, 305–308, 310, 312 (je 2 Teile). 313 Känguru: Teil 1 rechnet, Teil 2 wird gesprochen. 314 Biber: Szenen fertig, Stimmen danach. Nächste Nummer: 315 (Idee: Kamel – der Berg der Stadt schrumpft, denn im Höcker ist Fett, kein Wasser).
+**Stand 25.12., 21:45 UTC:** geschickt und im Ordner: 294, 296–303, 305–308, 310, 312 (je 2 Teile). 313 Känguru: Teil 1 geschickt, Teil 2 rechnet. 314 Biber: Szenen fertig, Stimmen danach. Nächste Nummer: 316 (Idee: Kamel – der Berg der Stadt schrumpft, denn im Höcker ist Fett, kein Wasser).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -98,4 +98,4 @@ Quellen: [Live Science, Beutel](https://livescience.com/whats-it-like-inside-a-k
 ## 314 Biber
 Hört er Wasser, muss er bauen. Teil 1: Nachts rauscht es, er fällt alle Bäume, dann schaut er auf unsere Häuser. Teil 2: Das Rauschen kommt aus Omas Lautsprecher („River Sounds, 10 Hours“). Ende: Oma kauft „Ocean Waves“ – der Biber steht mit einem Stock am Meer.
 Quellen: [Harvard GSAS](https://gsas.harvard.edu/news/stories/dammed-if-they-do), [Mental Floss](https://www.mentalfloss.com/animals/sound-running-water-puts-beavers-mood-build), [Missouri Dept. of Conservation, Zähne](https://mdc.mo.gov/magazines/xplor/2017-05/leave-it-beavers).
-Kamel (315): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/), [Live Science](https://www.livescience.com/32366-why-do-camels-have-humps.html), [NHM](https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html).
+Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/), [Live Science](https://www.livescience.com/32366-why-do-camels-have-humps.html), [NHM](https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html).
