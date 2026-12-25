@@ -51,7 +51,7 @@ EINZEL = ("wusch", "wusch_lang", "pling", "muenze", "glitzer", "schimmer", "magi
           "muenzregen", "muenze_dreht", "kasse",
           "silbon", "silbon_fern", "silbon_nah", "knurren", "winseln", "knochen", "riegel", "koerner", "absatz", "schrecken", "klopfen", "hauch", "weinen", "schere", "fluestern", "stuhl_rueckt", "hexenhaus", "eisenzaehne", "altern", "nasse_schritte", "weinen_nah", "kobold", "krallen", "banshee", "kamm", "riesenkatze", "riesenschnurren", "stricknadeln")   # Legenden der Welt, 24.12.2026
 #   # Film 096, 23.12.2026
-TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich", "grusel_teppich", "grillen_teppich", "indien_teppich", "karibik_teppich", "brasilien_teppich")
+TEPPICHE = ("regen_teppich", "wind_teppich", "weltraum_teppich", "schnee_teppich", "grusel_teppich", "grillen_teppich", "indien_teppich", "karibik_teppich", "brasilien_teppich", "italien_teppich")
 RATE = 48000
 SPITZE = 10 ** (-3 / 20)
 
