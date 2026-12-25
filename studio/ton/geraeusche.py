@@ -170,6 +170,7 @@ NAMEN = {
     "karibik_teppich": "eigene Gruselmusik für die Karibik: Güira, Tambora und verstimmte Gitarre in Zeitlupe (Teppich, beliebig lang)",
     "brasilien_teppich": "eigene Gruselmusik für Brasilien: Berimbau, Caxixi-Rassel und ferne Surdo-Trommel (Teppich, beliebig lang)",
     "italien_teppich": "eigene Gruselmusik für Italien: Mandoline mit Zitter-Anschlag, Tamburello und atmendes Akkordeon (Teppich)",
+    "china_teppich": "eigene Gruselmusik für China: Guzheng, gleitende Erhu, Holzblock und große Trommel (Teppich)",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -2798,6 +2799,54 @@ def _italien_teppich(k, n):
             blech = sum(np.sin(2 * np.pi * hz * u + rng.uniform(0, 6.28)) for hz in (3150.0, 4230.0, 5480.0, 6710.0)) * np.exp(-u / 0.06) * np.clip(u / 0.002, 0, 1)
             _lege_kreis(schelle, 0.22 * blech, int((q + i / 6) * n / takte) % n, -0.45, 0.35 + 0.4 * a)
     return 0.03 * atem + _hall_kreis(0.3 * mando + 0.13 * trommel + 0.1 * schelle, 2.6, 0.42, hell=0.35, samen=99)
+
+
+@_teppich("china_teppich")
+def _china_teppich(k, n):
+    # Eigene Gruselmusik für China (25.12.2026): Guzheng (gezupfte Wölbbrettzither, fünf Töne, nachgezogene Saiten), eine ferne
+    # Erhu (gestrichen, gleitend), Holzblock und große Trommel über leisem Regenrauschen. Eigene Töne, kein fremdes Stück.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    bass = np.zeros((n, 2))
+    for hz, a in ((73.4, 0.35), (146.8, 0.8), (155.6, 0.3), (220.0, 0.4), (293.7, 0.2)):
+        for cent, pos in ((-7, -0.45), (7, 0.45)):
+            f = _kreis_hz(hz * 2 ** (cent / 1200), n)
+            bass += _pan(a * np.sin(2 * np.pi * f * t + rng.uniform(0, 6.28)), pos)
+    zither, geige, holz, trommel = (np.zeros((n, 2)) for _ in range(4))
+    takte = max(1, round(n / RATE / 3.0))
+    d4, f4, g4, a4, c5, d5 = 293.7, 349.2, 392.0, 440.0, 523.3, 587.3
+    zupf = (((0.0, d5, 1.0, 0), (0.25, c5, 0.7, 0), (0.375, a4, 0.8, -1), (0.75, g4, 0.7, 0)),
+            ((0.0, f4, 0.9, 1), (0.375, d4, 0.9, 0), (0.5, d4 / 2, 0.8, 0)),
+            ((0.0, a4, 1.0, 0), (0.125, c5, 0.6, 0), (0.25, d5, 0.8, 1), (0.625, a4, 0.7, -1)),
+            ((0.0, d4, 0.9, 0),))  # jeder vierte Takt fast leer: da horcht man
+    for q in range(takte):
+        for ab, hz, a, zug in zupf[q % 4]:
+            m = int(2.2 * RATE)
+            u = np.arange(m) / RATE
+            biegung = hz * (1 + 0.059 * zug * np.clip((u - 0.16) / 0.14, 0, 1) + 0.006 * np.sin(2 * np.pi * 5.2 * u) * np.clip((u - 0.3) / 0.3, 0, 1))
+            ph = 2 * np.pi * np.cumsum(biegung) / RATE
+            y = np.zeros(m)
+            for r in range(1, 13):
+                y += np.sin(r * ph * (1 + 0.0003 * r)) * abs(np.sin(np.pi * r * 0.13)) / r ** 0.6 * np.exp(-u / (0.8 / (1 + 0.2 * r)))
+            _lege_kreis(zither, 0.42 * y * np.clip(u / 0.0015, 0, 1) * np.clip((2.2 - u) / 0.2, 0, 1), int((q + ab) * n / takte) % n, 0.3 * np.sin(q + 5 * ab), a)
+        if q % 2 == 1:
+            m = int(2.7 * RATE)
+            u = np.arange(m) / RATE
+            von, nach = ((a4, g4), (f4, f4 * 0.944))[(q // 2) % 2]
+            hz = von + (nach - von) * np.clip((u - 0.9) / 0.9, 0, 1)
+            ph = 2 * np.pi * np.cumsum(hz * (1 + 0.009 * np.sin(2 * np.pi * 5.6 * u))) / RATE
+            y = sum(np.sin(r * ph) * (1.0 if r in (1, 3) else 0.55) / r ** 0.9 for r in range(1, 9))
+            _lege_kreis(geige, 0.18 * y * np.sin(np.pi * u / 2.7) ** 1.2, int((q + 0.05) * n / takte) % n, -0.35, 1.0)
+        for ab, a in ((0.0, 0.8), (0.1875, 0.5), (0.3125, 0.4), (0.75, 0.7)):
+            if q % 4 == 3 and ab:
+                continue
+            m = int(0.12 * RATE)
+            u = np.arange(m) / RATE
+            _lege_kreis(holz, (np.sin(2 * np.pi * 890 * u) + 0.6 * np.sin(2 * np.pi * 1420 * u)) * np.exp(-u / 0.022) * np.clip(u / 0.001, 0, 1), int((q + ab) * n / takte) % n, 0.5, a)
+        m = int(1.0 * RATE)
+        u = np.arange(m) / RATE
+        _lege_kreis(trommel, np.sin(2 * np.pi * np.cumsum(82 + 40 * np.exp(-u / 0.04)) / RATE) * np.exp(-u / 0.24) * np.clip(u / 0.002, 0, 1), int((q + 0.5) * n / takte) % n, 0.0, 1.0)
+    return 0.053 * bass + _hall_kreis(0.4 * zither + 0.35 * geige + 0.14 * holz + 0.14 * trommel, 3.0, 0.45, hell=0.3, samen=100)
 
 
 @_teppich("grillen_teppich")

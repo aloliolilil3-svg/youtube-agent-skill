@@ -1,0 +1,18 @@
+# Satisfying Balls – Ball-Simulationen (Wunsch des Besitzers, 25.12.2026)
+
+Eigene Kategorie im Video-Ordner („Satisfying Balls“). Vorbild war nur das **Prinzip** eines Beispielvideos; Mechanik, Bild und Töne sind eigene.
+
+**Prinzip jeder Folge**
+1. Ein Ball, eine Regel, in 1 Sekunde verstanden (kurzer goldener Satz oben).
+2. Großer Zähler oben. Es wird immer mehr, immer schneller, immer enger.
+3. Jeder Treffer macht einen Ton, die Tonhöhe erzählt den Stand mit.
+4. Kurz vor dem Ende: Stille Spannung, dann der große Knall.
+5. **Schluss, den keiner erwartet** (Krone, kaputter Bildschirm, der Punkt gewinnt, endlose Schleife).
+6. Erstes Bild ist schon der Höhepunkt. Keine Stimme, keine Musik, kein fremdes Zeichen, 15–45 Sekunden, 60 Bilder/s.
+7. Keine grellen Blitze über den ganzen Schirm (`raus_bild` begrenzt sie).
+
+**Bauen:** `bash studio/baelle/film.sh laser|ringe|seiten|wachsen ZIEL.mp4 [SAAT]` (Bild `baelle.c`, Schrift `schrift.py`, Töne `klang.py`; alles selbst gerechnet). Andere Saat = anderer Ablauf.
+Übersicht: `baelle FILM schrift.bin toene.txt 0 99999 60` gibt nur jedes 60. Bild aus.
+
+**Folgen:** 147 Laser · 148 24 Ringe (Töne = Grieg, „Bergkönig“, gemeinfrei) · 149 Blau gegen Pink · 150 Ball wird größer.
+**Ideen:** Wasserfall aus Murmeln mit ×2-Toren · Bälle fressen sich (der kleinste gewinnt) · Kettenreaktion · Pendelwelle · Ball malt ein Bild · 100 Bälle, ein Ausgang.
