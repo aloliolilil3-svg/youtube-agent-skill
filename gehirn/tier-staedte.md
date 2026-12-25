@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 25.12., 18:05 UTC:** geschickt und im Ordner: 294, 296, 297, 298, 299, 300 (je 2 Teile). In der Rechen-Schlange: 301 Schneehase 1 + 2. Szenen fertig: 302 Chamäleon 1 + 2 (Stimmen laufen), 303 Raupe 1 + 2 (Vorschau gut, Stimmen fehlen).
+**Stand 25.12., 18:35 UTC:** geschickt und im Ordner: 294, 296, 297, 298, 299, 300, 301 (je 2 Teile). In der Rechen-Schlange: 302 Chamäleon 1 + 2, danach 303 Raupe 1 + 2 (Stimmen fertig). 305 Gecko: Bausteine und Szenen fertig, Stimmen folgen. Danach: Pfau, wandelndes Blatt, Schnecken-Stadt.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -27,6 +27,7 @@
 - **301 Wende:** Der böse Adler ist nur kahl (Kopf zu vermieten) und friert; er bekommt 4.000 Hemden, daher der weiße Kopf (Witz, keine Tatsache). Schluss: die Geier stehen Schlange.
 - **302 Chamäleon:** Leute = Spiegel-Kristalle in der Haut. Ruhig = alle eng beieinander (grün), wütend = alle weit auseinander (rot). Umarmen verboten. Er versteckt sich nicht, er zeigt Gefühle. Augen einzeln, Zunge etwa doppelt so lang wie der Körper. Wende: das „Spiegelbild“ winkt zuerst; beide Chamäleons waren nur rot, weil das andere rot war. Schluss: Mama nimmt den falschen Jungen mit.
 - **303 Raupe als falsche Schlange:** Kommt der Vogel, rennt die ganze Stadt nach vorn, vorn wird es dick, zwei große Augen gehen auf: Schlange! Danach die Puppe: alles wird Suppe (nicht alles: Omas Klavier bleibt), die Bauanleitung für Flügel lag seit dem Ei bereit. Schluss: Auch der Vogel ist verkleidet, drin steckt eine zweite Raupe, die Angst vor der Schlange hatte.
+- **305 Gecko wirft den Schwanz ab:** Wir wohnen auf dem billigen Schwanz. Kommt die Katze, wirft er ihn ab, und der Schwanz muss 30 Minuten tanzen (Oma springt, der Bäcker macht Saltos). Teil 2: Kiste mit elf Schwänzen, Opa war „nur Milch holen“. Der Gecko kommt zurück, aber um den Schwanz zu FRESSEN; die Katze faucht ihn weg, sie wollte uns nie essen: Sie hat eine Eintrittskarte für die Show.
 - Danach: Pfau, Wandelndes Blatt, Schnecken-Stadt.
 
 ## Quellen Oktopus (294)
@@ -55,3 +56,7 @@ Farbe durch Abstand der Nano-Kristalle, ruhig eng, aufgeregt weit: [Nature Commu
 
 ## Quellen Raupe (303)
 Schlangen-Trick (vordere Glieder aufblähen, Augenflecken): [National Geographic](https://www.nationalgeographic.com/animals/article/snake-mimic-caterpillars), [bioGraphic](https://www.biographic.com/snake-fake/). Puppe, Anlagen für Flügel seit dem Ei, nicht alles löst sich auf: [Scientific American](https://www.scientificamerican.com/article/caterpillar-butterfly-metamorphosis-explainer/), [National Geographic](https://www.nationalgeographic.com/science/article/3-d-scans-caterpillars-transforming-butterflies-metamorphosis).
+
+## Quellen Gecko (305)
+- Abgeworfener Schwanz tanzt bis zu 30 Minuten, mit Sprüngen und Überschlägen; Gecko kommt manchmal zurück und frisst ihn: [National Geographic](https://www.nationalgeographic.com/science/article/the-dance-of-the-disembodied-gecko-tail), [Scientific American](https://www.scientificamerican.com/blog/news-blog/tails-win-gecko-tails-dance-to-avoi-2009-09-14/), [Live Science](https://www.livescience.com/5684-severed-lizard-tail-mind.html)
+- Der neue Schwanz hat Knorpel statt Knochen: [NIH](https://www.nih.gov/news-events/nih-research-matters/lizard-tails-give-clues-cartilage-formation), [PMC](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6904483/)

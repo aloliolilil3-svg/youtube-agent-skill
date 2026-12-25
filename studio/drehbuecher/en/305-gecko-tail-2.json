@@ -1,0 +1,2060 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Cat Has a Box of Tails 🐈 Part 2",
+ "geschichte": "en/305-gecko-tail-2",
+ "zufall": 3052,
+ "figuren": {
+  "leo": {
+   "name": "Milo",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "wellen",
+   "haarfarbe": "#c8672a",
+   "oberteil": "#ffd21f",
+   "hose": "#3f5fc0",
+   "schuhe": "#e0402f",
+   "motiv": "rakete",
+   "motivfarbe": "#e0402f"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#f0f0f6",
+   "oberteil": "#e0407a",
+   "unterteil": "rock",
+   "hose": "#7a2f6a",
+   "extras": [
+    "brille",
+    "stirnband"
+   ],
+   "extra_farbe": "#4ad0ff",
+   "schuhe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f6",
+   "oberteil": "#4a9a5a",
+   "hose": "#7a5a3a",
+   "aermel": "lang",
+   "extras": [
+    "schnurrbart",
+    "kappe"
+   ],
+   "extra_farbe": "#3f6fd0",
+   "schuhe": "#4a3a2a"
+  },
+  "bae": {
+   "name": "Baker",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "#1a1218",
+   "oberteil": "#ffffff",
+   "hose": "#5a6a8a",
+   "extras": [
+    "kochmuetze",
+    "schuerze"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#2a2a3a"
+  },
+  "bue": {
+   "name": "Mayor",
+   "haut": "mittel",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#4a3020",
+   "oberteil": "#2a3a7a",
+   "hose": "#1a2450",
+   "aermel": "lang",
+   "extras": [
+    "krawatte",
+    "hut"
+   ],
+   "extra_farbe": "#e0402f",
+   "schuhe": "#1a1a24"
+  },
+  "rei": {
+   "name": "Rich Lady",
+   "haut": "mittel",
+   "haare": "hochzopf",
+   "haarfarbe": "#f2d060",
+   "oberteil": "#8a4fd6",
+   "unterteil": "kleid",
+   "hose": "#8a4fd6",
+   "extras": [
+    "krone",
+    "sonnenbrille"
+   ],
+   "extra_farbe": "#ffd21f",
+   "schuhe": "#ffd21f"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "riesenkatze",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwanz": true,
+     "tief": -0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "INSIDE A CAT!!!",
+     "von": 0.05,
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       11.0
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maul",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "katzenmaul"
+   },
+   "licht": "maullicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "umschauen",
+     "von": "S02-0.03",
+     "dauer": 1.3,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONLY THE MOUTH",
+     "von": "S02~only",
+     "bis": 2.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fisch",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "katzenmaul"
+   },
+   "licht": "maullicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0.3,
+      0,
+      2.8
+     ],
+     "ausdruck": "ekel",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "kopf_kratzen",
+     "von": "S03~smells-0.2",
+     "dauer": 1.4,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YESTERDAY'S FISH",
+     "von": "S03~smells-0.1",
+     "bis": 4.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       2.1,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "anruf",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "katzenmaul"
+   },
+   "licht": "maullicht",
+   "figuren": {
+    "bue": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "telefonieren",
+     "von": "S04~called-0.3",
+     "dauer": 1.8,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CALLING: GECKO",
+     "von": "S04~called-0.2",
+     "bis": 6.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtran",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "riesengecko",
+     "pos": [
+      -0.4,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "schwanz": "neu",
+     "miene": "froh",
+     "richtung": -50,
+     "blick": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW PHONE. WHO DIS?",
+     "von": "S05-0.03",
+     "bis": 7.87,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.8,
+       11.8
+      ],
+      "blick": [
+       0.3,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oben",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "riesenkatze",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ],
+     "offen": 0,
+     "schwanz": true,
+     "blick": 0.6,
+     "tief": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "↑ UPSTAIRS ↑",
+     "von": "S06~upstairs-0.3",
+     "bis": 9.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.4,
+       12.8
+      ],
+      "blick": [
+       0,
+       3.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kiste",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ki",
+     "typ": "schwanzkiste",
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "tanz": 0.1
+    },
+    {
+     "id": "sw",
+     "typ": "schwanzstadt",
+     "pos": [
+      0,
+      5.2,
+      -0.2
+     ],
+     "offen": 0,
+     "richtung": -12,
+     "tanz": 0.4,
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLOP",
+     "von": "S07~dropped-0.05",
+     "bis": 11.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       13.4
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "voll",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ki",
+     "typ": "schwanzkiste",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tanz": 0.25
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ki",
+     "von": "S08~full-0.35",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S08~tails-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT?!",
+     "von": "S08~tails-0.15",
+     "bis": 14.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elf",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "kistenwelt",
+    "buehne": false,
+    "tanz": 0
+   },
+   "licht": "geckonacht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      4.2
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "umschauen",
+     "von": "S09-0.03",
+     "dauer": 1.0,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "11 TAILS",
+     "von": "S09-0.1",
+     "bis": 14.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.0,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unser",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "riesenzimmer"
+   },
+   "licht": "geckotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "riesengecko",
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwanz": "ohne",
+     "miene": "angst",
+     "rennt": true,
+     "richtung": -56
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN?! x11",
+     "von": "S10~gecko-0.2",
+     "bis": 16.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.8,
+       11.8
+      ],
+      "blick": [
+       0.4,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leute",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "kistenwelt",
+    "buehne": false,
+    "tanz": 0
+   },
+   "licht": "geckonacht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.7,
+      0,
+      3.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 20
+    },
+    "bae": {
+     "pos": [
+      0.7,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": -18
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bae",
+     "was": "winken",
+     "von": "S11~people-0.2",
+     "dauer": 1.4,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHTS ON?!",
+     "von": "S11~people-0.2",
+     "bis": 18.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mann",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "kistenwelt",
+    "buehne": false,
+    "tanz": 0
+   },
+   "licht": "geckonacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S12~waved-0.3",
+     "dauer": 1.4,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A MAN…",
+     "von": "S12~man-0.2",
+     "bis": 20.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "kistenwelt",
+    "buehne": false,
+    "tanz": 0
+   },
+   "licht": "geckonacht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "angstsprung",
+     "von": "S13-0.03",
+     "dauer": 0.7,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13-0.05",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA?!",
+     "von": "S13-0.05",
+     "bis": 20.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       3.4
+      ],
+      "fov": 40,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "milch",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "schwanzstrasse",
+    "teil": "schwanz"
+   },
+   "licht": "geckotag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S14~went-0.2",
+     "dauer": 1.4,
+     "ausdruck": "pfeifen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "\"BACK IN 5 MIN\"",
+     "von": "S14~went-0.1",
+     "bis": 22.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieben",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "schwanzstrasse",
+    "teil": "schwanz",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "anime_stampfen",
+     "von": "S15-0.1",
+     "dauer": 1.1,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "7 YEARS LATER",
+     "von": "S15-0.1",
+     "bis": 23.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.65,
+       2.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochmilch",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "kistenwelt",
+    "buehne": false,
+    "tanz": 0
+   },
+   "licht": "geckonacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.65,
+      0,
+      3.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 18
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mi",
+     "typ": "milchkarton",
+     "pos": [
+      0.6,
+      0,
+      3.0
+     ],
+     "text": "MILK"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S16~still-0.1",
+     "dauer": 1.3,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EWWW",
+     "von": "S16~milk-0.25",
+     "bis": 25.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       2.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true,
+    "decke": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "riesengecko",
+     "pos": [
+      -0.2,
+      9.9,
+      -2
+     ],
+     "offen": 0,
+     "decke": true,
+     "schwanz": "neu",
+     "miene": "froh",
+     "rennt": true,
+     "richtung": 58
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S17~ceiling-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAP TAP TAP",
+     "von": "S17~feet-0.2",
+     "bis": 27.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.2,
+       11.4
+      ],
+      "blick": [
+       0.2,
+       7.6,
+       -1
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unsergecko",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "kistenwelt",
+    "buehne": false,
+    "tanz": 0
+   },
+   "licht": "geckonacht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "jubeln",
+     "von": "S18-0.03",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR GECKO!!!",
+     "von": "S18-0.03",
+     "bis": 28.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       2.5
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "riesengecko",
+     "pos": [
+      -0.4,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwanz": "neu",
+     "miene": "froh",
+     "richtung": -52
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S19~back-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      3.2,
+      2
+     ],
+     "farbe": "#ffd24a",
+     "anzahl": 40,
+     "radius": 1.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HERO ♥",
+     "von": "S19~back-0.2",
+     "bis": 30.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.6,
+       11.6
+      ],
+      "blick": [
+       0.3,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jubel",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "kistenwelt",
+    "buehne": false,
+    "tanz": 0
+   },
+   "licht": "geckonacht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.95,
+      0,
+      3.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 12
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "bae": {
+     "pos": [
+      0.95,
+      0,
+      3.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": -12
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "jubeln",
+     "von": "S20-0.03",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "springen",
+     "von": "S20-0.03",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "bae",
+     "was": "jubeln",
+     "von": "S20+0.1",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oeffnet",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "riesengecko",
+     "pos": [
+      -0.4,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "schwanz": "neu",
+     "miene": "hunger",
+     "richtung": -54
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S21~opened-0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…?",
+     "von": "S21~mouth-0.2",
+     "bis": 32.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.6,
+       11.4
+      ],
+      "blick": [
+       0.4,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtretten",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "kistenwelt",
+    "buehne": false,
+    "tanz": 0
+   },
+   "licht": "geckonacht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.6,
+      0,
+      3.4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      3.2
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S22~save-0.4",
+     "dauer": 1.2,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT A RESCUE",
+     "von": "S22~save-0.2",
+     "bis": 34.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       2.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "essen",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "riesengecko",
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "offen": 1,
+     "schwanz": "neu",
+     "miene": "hunger",
+     "richtung": -50
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S23~eat-0.1",
+     "dauer": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LUNCH TIME",
+     "von": "S23~eat-0.15",
+     "bis": 36.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.4,
+       10.4
+      ],
+      "blick": [
+       0.4,
+       1.8,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "schwanzstrasse",
+    "teil": "kopf",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {
+    "rei": {
+     "pos": [
+      -0.7,
+      0,
+      3.2
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      0.65,
+      0,
+      2.2
+     ],
+     "text": "TRUE FACT",
+     "breite": 1.7,
+     "hoehe": 2.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "rei",
+     "was": "schulterzucken",
+     "von": "S24~really-0.2",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "steht",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "riesenkatze",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "fauchen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE CAT?!",
+     "von": "S25~cat-0.2",
+     "bis": 39.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.6,
+       12.0
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faucht",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "riesenkatze",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "fauchen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S26-0.05",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S26~hiss-0.1",
+     "dauer": 0.53
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HSSSSSS!!!",
+     "von": "S26~hiss-0.15",
+     "bis": 40.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       9.6
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "riesengecko",
+     "pos": [
+      0.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schwanz": "neu",
+     "miene": "angst",
+     "rennt": true,
+     "richtung": -58
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE!!!",
+     "von": "S27-0.03",
+     "bis": 41.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.6,
+       11.0
+      ],
+      "blick": [
+       0.3,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verliert",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sw",
+     "typ": "schwanzstadt",
+     "pos": [
+      -0.3,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "neu": true,
+     "tanz": 0.2,
+     "richtung": -16
+    },
+    {
+     "id": "gk",
+     "typ": "riesengecko",
+     "pos": [
+      2.4,
+      0,
+      -4.5
+     ],
+     "offen": 0,
+     "schwanz": "ohne",
+     "miene": "angst",
+     "rennt": true,
+     "richtung": -60
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLOP. AGAIN.",
+     "von": "S28~dropped-0.05",
+     "bis": 43.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pool",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "schwanzstrasse",
+    "teil": "neu"
+   },
+   "licht": "geckotag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.85,
+      0,
+      3.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 12
+    },
+    "opa": {
+     "pos": [
+      0.85,
+      0,
+      3.8
+     ],
+     "ausdruck": "froh",
+     "richtung": -12
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "springen",
+     "von": "S29~pool-0.2",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S29~pool-0.1",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S29~pool-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "farbe": "#8ad8ff",
+     "anzahl": 46,
+     "radius": 1.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE HAVE A POOL!!!",
+     "von": "S29~have-0.1",
+     "bis": 45.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.0,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niewollte",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "riesenkatze",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "klatscht": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT HUNGRY",
+     "von": "S30~never-0.1",
+     "bis": 48.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       13.0
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "riesenzimmer",
+    "nacht": true
+   },
+   "licht": "geckonacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "riesenkatze",
+     "pos": [
+      -0.75,
+      0,
+      -1.2
+     ],
+     "offen": 0,
+     "karte": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHOW AT 8 PM",
+     "von": "S31.ende+1.4",
+     "bis": "S31.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.2,
+       13.4
+      ],
+      "blick": [
+       0.2,
+       3.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S31.ende+0.35",
+     "kamera": {
+      "pos": [
+       0.9,
+       2.9,
+       11.4
+      ],
+      "blick": [
+       0.7,
+       2.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
