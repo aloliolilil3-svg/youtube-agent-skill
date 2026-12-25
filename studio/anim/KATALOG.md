@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 83 · Requisit: 405 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 94 · Übergang: 5
+Stand: Ort: 83 · Requisit: 408 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 94 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3546,8 +3546,10 @@ Haut-Viertel: Reihen von Leuten auf ansteigenden Stufen, jeder hält ein farbige
 | `reihen` | ganze Zahl (≥ 1, ≤ 30) | `12` | Reihen |
 | `spalten` | ganze Zahl (≥ 1, ≤ 40) | `15` | Leute pro Reihe |
 | `steigung` | Zahl (≥ -0.2, ≤ 1.4) | `0.92` | Höhe je Reihe (m) |
-| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe vorher |
-| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe nachher |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe nachher |
+| `muster_r` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `gleich` | rechte Hälfte: Farbe vorher |
+| `nach_r` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `gleich` | rechte Hälfte: Farbe nachher |
 | `welle` | `links` \\| `rechts` \\| `mitte` \\| `vorn` \\| `alle` | `links` | Lauf der Welle |
 | `gesicht` | `froh` \\| `ernst` \\| `schreck` \\| `schlaf` \\| `gemischt` | `gemischt` | Gesichter |
 | `panik` | true/false | `false` | zappelt |
@@ -3803,8 +3805,8 @@ Farbbrett einer Hauptfigur (0.92 × 0.64 m, Mitte y 0, Blick +Z). oeffnen = klap
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
-| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe vorher |
-| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe nachher |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe nachher |
 
 ### `felsgang`
 
@@ -4580,6 +4582,18 @@ Ellenlanger Kassenbon mit fetter Summe (Pointe: „Bezahlt hat Papa“). · Grö
 |---|---|---|---|
 | `summe` | Text (≤ 14 Zeichen) | `999,99 €` | Summe unten auf dem Bon |
 | `laenge` | Zahl (≥ 0.2, ≤ 3) | `0.9` | Länge in m |
+
+### `kinokrabbe`
+
+Rote Krabbe (2.4 m breit, 1.7 m hoch, steht bei y 0, Blick +Z) im roten Kinosessel mit Popcorn-Eimer; brille = 3D-Brille, spirale = hypnotisierte Augen. oeffnen = stopft sich Popcorn in den Mund. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cinema_crab`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `sessel` | true/false | `true` | sitzt im Kinosessel |
+| `brille` | true/false | `false` | 3D-Brille |
+| `spirale` | true/false | `true` | Spiral-Augen |
+| `bart` | true/false | `false` | langer weißer Bart (sitzt schon ewig da) |
 
 ### `kloesschenregen`
 
@@ -6021,8 +6035,8 @@ Riesenkrake, dessen Haut aus lauter winzigen Leuten mit Brettern besteht (Kopf 4
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
-| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe vorher |
-| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe nach der Welle |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | Farbe nach der Welle |
 | `haltung` | `sitz` \\| `breit` \\| `klein` \\| `arm8` \\| `flucht` \\| `gesichter` | `sitz` | Haltung |
 | `zu_haltung` | `gleich` \\| `sitz` \\| `breit` \\| `klein` \\| `flucht` \\| `gesichter` | `gleich` | Haltung am Ende von oeffnen |
 | `treibt` | `farbe` \\| `arm` \\| `beides` | `farbe` | was oeffnen steuert |
@@ -6073,6 +6087,30 @@ Riesige uralte Schildkröte (Panzer 4.4 m lang, Oberseite begehbar auf 1.2 m Hö
 | `taxi` | true/false | `true` | Taxi-Schild |
 | `farbe` | Farbe | `#5f9a4a` | Haut |
 | `panzer` | Farbe | `#6a4a2c` | Panzer |
+
+### `riesensepia`
+
+Schwebender Tintenfisch (Sepia), 8 m lang, 5 m breit, Blick +Z, Kopfmitte bei y 0; Haut aus lauter winzigen Leuten mit Brettern. links/rechts (vom Betrachter vorn) = Muster vorher, zu_links/zu_rechts = nach der Welle (oeffnen). neigung hebt das Hinterteil (man sieht den Rücken). treibt farbe/arme/drehen/zerfall. augen, wimpern, brauen, herzen (drei schlagende Herzen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cuttlefish_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `links` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | linke Hälfte vorher |
+| `rechts` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `natur` | rechte Hälfte vorher |
+| `zu_links` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `gleich` | linke Hälfte nachher |
+| `zu_rechts` | `gleich` \\| `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` | `gleich` | rechte Hälfte nachher |
+| `treibt` | `farbe` \\| `arme` \\| `drehen` \\| `zerfall` | `farbe` | was oeffnen steuert |
+| `drehwinkel` | Zahl (≥ -360, ≤ 360) | `180` | Drehung (Grad) bei treibt drehen |
+| `arme` | Zahl (≥ 0, ≤ 1) | `0` | Arme: 0 hängen, 1 greifen nach vorn |
+| `augen` | `wach` \\| `angst` \\| `muede` \\| `zu` \\| `wut` \\| `verliebt` \\| `zwinker` \\| `keine` | `wach` | Augen |
+| `wimpern` | true/false | `false` | lange Wimpern |
+| `brauen` | true/false | `false` | dicke böse Brauen |
+| `herzen` | true/false | `false` | drei Herzen schlagen sichtbar |
+| `puls` | Zahl (≥ 0.3, ≤ 4) | `1.2` | Herzschläge je Sekunde |
+| `neigung` | Zahl (≥ -60, ≤ 80) | `32` | Hinterteil hoch (Grad) |
+| `rolle` | Zahl (≥ -60, ≤ 60) | `0` | seitlich kippen (Grad) |
+| `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick seitlich |
+| `blicky` | Zahl (≥ -1, ≤ 1) | `0` | Blick hoch/runter |
 
 ### `riesentor`
 
@@ -7460,6 +7498,15 @@ Goldener Zauber-Ring (0.8 m), der sich im Flug dreht und leuchtet – trifft den
 |---|---|---|---|
 | `farbe` | Farbe | `#ffd24a` | Farbe |
 | `drehen` | Zahl (≥ 0, ≤ 12) | `5` | Umdrehungen je Sekunde |
+
+### `wurstbrot`
+
+Dickes Sandwich (0.95 m breit, 0.5 m hoch, Mitte y 0, Blick +Z) mit Salat, Käse, Tomate und Wurst – wird wie ein Brett hochgehalten. oeffnen = strahlt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `snack_sandwich`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `strahlt` | true/false | `false` | goldener Schein |
 
 ### `zahnblume`
 

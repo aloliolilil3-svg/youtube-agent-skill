@@ -613,3 +613,9 @@ ersetzt die frühere Regel „jede Figur hat ihr eigenes Geräusch“.
 - **0 % bis 100 % (30,6 s):** fünf Runden, je 4,3 bis 7 s, Kamera und Umgebung völlig still, nur ein Gegenstand bewegt sich, jede Runde beginnt mit demselben Fall. Zwei-Ton-Zeichen zu Beginn jeder Runde.
 - **Licht im Oval (40,5 s):** Ankunft genau alle **3,00 s**, Tempo immer gleich (rund 250 Punkte/s), **schnurgerade, dünne Linien**, die stehen bleiben. Vier Akkorde im Kreis, je einer pro Ankunft. Kein Zähler, kein Text, kein Wackeln.
 - **Daraus:** fester Takt wie ein Metronom, nie schneller werden · eine Bewegung · ruhige Kamera · Linien gerade und dünn · Hintergrund fast still.
+
+## Lieferung im Chat (Wunsch vom 25.12.2026)
+Zu JEDEM geschickten Video Titel, kleinen Text und Hashtags gleich im Chat mitschicken, alles zusammen in EINEM Kopier-Block (Titel, Leerzeile, Text, Leerzeile, Hashtags).
+
+## ★ FESTE ERZÄHLSTIMME (Wunsch vom 25.12.2026, gilt für JEDES neue Video)
+Die Stimme und Erzählweise aus dem Oktopus-Video (294: Standard-Erzähler „Hörprobe 1“, `studio/stimme1`-Weg mit `tts.py`, Pause 0,35 s, OHNE Akzent, ohne Hall) bleibt ab sofort immer so. Auch die Länder-Legenden bekommen keinen Akzent-Sprecher mehr (kein Feld `akzent` in neuen Geschichten); das Land zeigt sich durch Musik, Bilder und 1–2 echte Wörter. Kurze, trockene Sätze mit Witz wie im Oktopus.
