@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 81 · Requisit: 392 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 78 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 92 · Übergang: 5
+Stand: Ort: 81 · Requisit: 396 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 92 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4750,6 +4750,16 @@ Durchsichtige blaue Schutzblase um ein Ding (Ursprung = Mitte). „oeffnen“ 0.
 | `farbe` | Farbe | `#5ec2ff` | Farbe |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
 
+### `lebens_brett`
+
+Große Holzwand (5.6 × 4.6 m, Vorderseite +Z bei z = 0) mit Fuge und Bohrloch, in der die Schraube steckt. loch = Mitte des Bohrlochs (Höhe). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_plank`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d99a55` | Holz |
+| `maser` | Farbe | `#9c5a26` | Maserung |
+| `loch` | Zahl (≥ 0, ≤ 4) | `1.6` | Höhe des Bohrlochs |
+
 ### `lebens_eisbeutel`
 
 Hellblauer Eisbeutel mit Schraubdeckel und Eiswürfeln darunter, etwa 1 m breit (Ursprung = Unterkante). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `ice_bag`
@@ -5150,6 +5160,29 @@ Riesiges vereistes Auto-Türschloss mit Griff (Ursprung = Schlüsselloch, Vorder
 | `schluessel` | true/false | `true` | Schlüssel |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
 
+### `lebens_schrauber`
+
+Riesiger Schraubendreher, Ursprung = Spitze, Griff zeigt nach vorn (+Z). neigx/neigy kippen ihn um die Spitze (Grad). klein = dünne Spitze. tempo = Umdrehungen je Sekunde; wackelt = Spitze schlingert. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_screwdriver`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ffd034` | Griff |
+| `klein` | true/false | `false` | zu kleine Spitze |
+| `tempo` | Zahl (≥ -6, ≤ 6) | `0` | Umdrehungen/s |
+| `wackelt` | true/false | `false` | schlingert |
+| `neigx` | Zahl (≥ -90, ≤ 90) | `-28` | hoch/runter |
+| `neigy` | Zahl (≥ -90, ≤ 90) | `38` | nach rechts |
+| `laenge` | Zahl (≥ 0.5, ≤ 4) | `1.7` | Klinge |
+
+### `lebens_schublade`
+
+Küchenschrank mit einer Schublade (3 m breit, 1.9 m hoch). oeffnen zieht die Schublade nach vorn (+Z) heraus; innen liegt bunter Kram (Gummiringe, Löffel, Batterie). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `kitchen_drawer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#35b7a6` | Front |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 zu, 1 offen |
+
 ### `lebens_spray`
 
 Sprühflasche (Ursprung = Griffmitte, sprüht nach −X) mit Etikett; „oeffnen“ > 0.1 = Sprühnebel, „weite“ = Reichweite. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `spray_bottle`
@@ -5171,6 +5204,16 @@ Sprüharm der Spülmaschine (3.2 m breit, Nabe unten) mit Düsen. oeffnen = er d
 | `klemmt` | true/false | `false` | blockiert |
 | `tempo` | Zahl (≥ 0.2, ≤ 12) | `4` | Drehtempo |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 steht, 1 sprüht voll |
+
+### `lebens_stuhl`
+
+Holzstuhl (Sitzhöhe 0.62 m, Lehne hinten −Z). wackelt = kippelt; oeffnen lässt ihn auseinanderfallen (Beine fliegen weg, Sitz fällt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `collapsing_chair`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#d98a3e` | Holz |
+| `wackelt` | true/false | `false` | kippelt |
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | 1 = kaputt |
 
 ### `lebens_tellerstapel`
 
@@ -10220,6 +10263,25 @@ Spiel-Controller mit Gesicht, zwei Sticks als Ohren, bunte Knöpfe blinken. Zus�
 | `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
 | `farbe` | Farbe | `#7a5cf0` | Gehäuse |
 
+### Körper `ding_gummiring`
+
+Gummiband mit Gesicht: breiter gespannter Ring. „breit“ 0–1 = Breite des Bandes. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#2f9be8` | Gummi |
+| `breit` | Zahl (≥ 0, ≤ 1) | `1` | Breite |
+
 ### Körper `ding_handtuch`
 
 Sprechendes Badetuch (1.3 m): weicher Frottee-Körper mit Umschlag, Streifen und Fransen. „flausch“ 0..1 = dicker weicher Rand (0 = platt und kratzig), „mantel“ = gelber Regenmantel mit Kapuze, „perlen“ = Wassertropfen perlen ab, „nass“ 0..1 = dunkler, vollgesogen. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -10527,6 +10589,47 @@ Schmodder-Monster aus dem Filter (1.2 m): grünbrauner Schleimhaufen mit Nudel-H
 | `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
 | `farbe` | Farbe | `#7f8f2f` | Schleim |
 
+### Körper `ding_schraube`
+
+Kreuzschlitz-Schraube: großer runder Metallkopf nach vorn (+Z), das Kreuz sitzt als Nase zwischen Augen und Mund. „kaputt“ 0–1 = Kreuz ausgenudelt bis zum runden Loch; „gummi“ = breites Gummiband liegt über dem Kreuz; „quer“ = Gewinde zeigt nach hinten (steckt im Holz) statt nach unten. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#8fa3bf` | Metall |
+| `kaputt` | Zahl (≥ 0, ≤ 1) | `0` | wie sehr das Kreuz abgenutzt ist |
+| `gummi` | true/false | `false` | Gummiband über dem Kreuz |
+| `gfarbe` | Farbe | `#2f9be8` | Gummiband |
+| `quer` | true/false | `false` | Gewinde nach hinten |
+
+### Körper `ding_schrauber`
+
+Schraubendreher mit Gesicht auf dem dicken Griff, Klinge nach oben. „klein“ = dünne, zu kleine Spitze; sonst passende Kreuzspitze. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#ff7a1a` | Griff |
+| `klein` | true/false | `false` | zu kleine Spitze |
+
 ### Körper `ding_schuh`
 
 Sprechender Turnschuh im 3D-Trickfilm-Look (Zehen zeigen zur Kamera, Gesicht auf der Gummikappe, Schleife gut sichtbar). „schleife“ quer = richtig (liegt von Seite zu Seite), laengs = Oma-Knoten (Zehe–Ferse), offen = aufgegangen; „bein“ = Hosenbein des Trägers. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
@@ -10652,6 +10755,24 @@ Sprechende Spülmaschine (1.45 m): Edelstahl-Tür als Gesicht, oben Bedienleiste
 | `leiste` | Farbe | `#2b3445` | Bedienleiste |
 | `licht` | Farbe | `#45e07a` | Lämpchen |
 | `dampf` | true/false | `false` | Dampfwölkchen |
+
+### Körper `ding_stahlwolle`
+
+Knäuel Stahlwolle mit Gesicht: graue Locken rundum. Zusätzlich immer erlaubt: `name` (Anzeigename), `koerper`, `notiz`.
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `groesse` | Zahl (≥ 0.05, ≤ 14) | `1` | Skalierung (1 = Ding-Welt, Handy 1 m hoch) |
+| `arme` | true/false | `true` | Cartoon-Arme mit Handschuhen |
+| `beine` | true/false | `true` | kurze Beine mit Schuhen |
+| `schuhfarbe` | Farbe | `#e0403a` | Farbe der Schuhe |
+| `augenfarbe` | Farbe | `#1f1a24` | Augen- und Mundfarbe |
+| `sonnenbrille` | true/false | `false` | coole Sonnenbrille |
+| `iris` | Farbe | `#4a9be0` | Augenfarbe (Iris) |
+| `bodenschatten` | true/false | `true` | weicher Schatten unter dem Ding |
+| `neigung` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft um die Mitte kippen (Grad; + = Gesicht nach unten, z. B. im Fallen) |
+| `rolle` | Zahl (≥ -180, ≤ 180) | `0` | ganzes Ding dauerhaft zur Seite drehen (Grad) |
+| `farbe` | Farbe | `#8d97a8` | Wolle |
 
 ### Körper `ding_tannenbaum`
 
