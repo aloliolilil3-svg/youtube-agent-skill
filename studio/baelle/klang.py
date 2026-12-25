@@ -24,6 +24,9 @@ def bau(a, m):
     if a == 8: t, e = ab(.9, .16); return 1.0 * np.sin(2 * np.pi * (70 * t + 5 * (1 - np.exp(-t / .03)))) * e + .6 * band(.9, 300, 2600) * np.exp(-t / .035)
     if a == 9: d = 1.9 if m < 1 else .62; t = np.arange(int(d * R)) / R; f0 = 90 * (np.exp(t / d * 1.8)); p = 2 * np.pi * np.cumsum(f0) / R; return .4 * (np.sin(p) + .5 * np.sin(2.01 * p) + .25 * np.sin(3.02 * p)) * (.25 + .75 * (t / d) ** 1.5) * (1 + .3 * np.sin(2 * np.pi * 15 * t)) / 1.3
     if a == 10: d = 1.8; t = np.arange(int(d * R)) / R; p = 2 * np.pi * np.cumsum(1150 - 500 * t / d + 60 * np.sin(2 * np.pi * 5 * t)) / R; return .12 * np.sign(np.sin(2 * np.pi * 34 * t) + .4) * np.sin(p) * np.sin(np.pi * t / d) + .05 * band(d, 1500, 5000) * np.sin(np.pi * t / d)
+    if a == 11: # Aufbau: steigt bis zum Erfolg immer weiter und reißt dann ab
+        d = m; t = np.arange(int(d * R)) / R; u = t / d; p = 2 * np.pi * np.cumsum(48 * 2 ** (2.3 * u)) / R; q = 2 * np.pi * np.cumsum(1.5 + 8 * u ** 2) / R
+        return (np.sin(p) + .4 * np.sin(2.005 * p) + .22 * np.sin(3.01 * p) * u + .12 * np.sin(5.02 * p) * u) * (.03 + .30 * u ** 2.2) * (.7 + .3 * np.sin(q)) * np.minimum(1, (d - t) / .02)
 for z in open(sys.argv[1]):
     t, a, m, s, x = z.split(); a = int(a); m = round(float(m), 1) if a in (0, 1, 2, 5, 6) else float(m); k = (a, m)
     if k not in C: C[k] = bau(a, m)
