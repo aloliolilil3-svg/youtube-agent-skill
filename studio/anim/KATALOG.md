@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 103 · Requisit: 466 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 113 · Übergang: 5
+Stand: Ort: 106 · Requisit: 470 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 115 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -194,6 +194,35 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `fahrstuhl`, `lif
 | Fläche | Beschreibung |
 |---|---|
 | `anzeige` | leuchtende Stockwerksanzeige über der Tür (0.4 × 0.18 m), z. B. „3“ oder „!!!“ |
+
+### `augenstrasse`
+
+Straße auf dem Pfauenschwanz: grüngold schimmernder Feder-Boden (y 0, Mitte frei), dahinter eine Reihe runder Augen-Häuser. steht = der Schwanz steht: die Häuser hängen in Reihen übereinander wie eine Wand, vorn ein schmaler Federbalkon. schief = manche Häuser hängen verkehrt herum mit Klebeband. feuer = Bäckerei in der Mitte raucht und brennt ein bisschen.
+
+Art: **außen** · Standardlicht: `pfautag` · Aliase: `feather_street` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `steht` | true/false | `false` | senkrecht |
+| `schief` | true/false | `false` | geklebt |
+| `feuer` | true/false | `false` | Bäckerei brennt |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+| `vorn` | `[0,0,3]` | 0° | stehen | – | vorn |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+_keine_
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `bahnsteig`
 
@@ -1148,6 +1177,33 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kids_room`, `zim
 |---|---|
 | `banner` | Geburtstags-Banner über dem Bett (1.6 × 0.4 m; ohne Text „ALLES GUTE!“) |
 | `poster` | Poster rechts neben dem Fenster (0.6 × 0.8 m) |
+
+### `kippzimmer`
+
+Rundes Kinderzimmer im Augen-Haus: Rückwand z -3.4 mit blau-grüner Tapete, Bett, Teppich, Lampe, Regal, Esstisch. kipp = das ganze Zimmer ist um 90 Grad gekippt: der Fußboden ist jetzt die rechte Wand, das Bett klebt daran, man steht auf der alten linken Wand mit Fenster und Bild.
+
+Art: **innen** · Standardlicht: `pfautag` · Aliase: `tilted_room` · Kamera bleibt im Raum: x -8…8, y 0.1…14, z -6…24
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kipp` | true/false | `false` | um 90 Grad gekippt |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+| `vorn` | `[0,0,2]` | 0° | stehen | – | vorn |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+_keine_
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `kistenwelt`
 
@@ -2358,6 +2414,35 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `stadtpark`, `ente
 | Fläche | Beschreibung |
 |---|---|
 | `schild` | Holzschild am Weg (1.2 × 0.6 m), ohne Text „ENTENTEICH“ |
+
+### `pfaugarten`
+
+Sommergarten: Wiese (y 0), Hecke, weißer Lattenzaun, roter Schuppen links hinten, großer Baum rechts mit dickem Ast (Oberkante y 5.0 bei x 2.2 bis 6, z -3; darauf kann die echte Henne sitzen). haeuser = abgefallene Augen-Häuser liegen kreuz und quer im Gras. nah = aus Sicht der Winzlinge: riesige Grashalme an den Seiten, Mitte frei. nacht = Sterne.
+
+Art: **außen** · Standardlicht: `pfautag` · Aliase: `peacock_garden` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -16…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `haeuser` | true/false | `false` | Häuser im Gras |
+| `nah` | true/false | `false` | Winzlings-Sicht |
+| `ast` | true/false | `true` | Baum mit Ast |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+| `vorn` | `[0,0,3]` | 0° | stehen | – | vorn |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+_keine_
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `puppeninnen`
 
@@ -6638,6 +6723,21 @@ Pausenbrot: Toast mit Salat, Käse und Schinken. · Größe ≈ 0.17 m · Halten
 
 _keine Parameter_
 
+### `pfauhenne`
+
+Henne (Füße y 0, Kopf y 4.3, schaut zur Kamera +Z). plastik = glänzende rosa Gartenfigur auf zwei Metallstäben mit Naht und Preisschild (steht starr). Sonst echte braune Henne mit grünem Hals, blinzelt und wippt. oeffnen = dreht den Kopf vom Wegschauen (Profil) zur Kamera. klatscht = klatscht mit den Flügeln. suppe = hält ein kleines Fernglas (schaut genau hin). preis = Text am Schild. miene cool\|froh\|verliebt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `peahen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `plastik` | true/false | `false` | Gartenfigur |
+| `tarn` | true/false | `false` | Gartenfigur sieht noch echt aus: matt, ohne Naht |
+| `klatscht` | true/false | `false` | klatscht |
+| `fernglas` | true/false | `false` | Fernglas |
+| `preis` | Text | `$19` | Preisschild |
+| `schild` | true/false | `true` | Preisschild zeigen |
+| `miene` | `cool` \\| `froh` \\| `verliebt` | `cool` | Gesicht |
+
 ### `pfeifkessel`
 
 Bauchiger Wasserkessel mit Gesicht; „pflaster“ = der Schnabel ist zugeklebt (darf nicht pfeifen), sonst dampft er beim Pfeifen. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `kettle`, `wasserkessel`
@@ -6704,6 +6804,16 @@ Runde Pizza mit Käse und Salami (oder Margherita). · Größe ≈ 0.4 m · Halt
 |---|---|---|---|
 | `belag` | `salami` \\| `margherita` | `salami` |  |
 | `radius` | Zahl (≥ 0.1, ≤ 1.5) | `0.2` | Radius in m (Riesenpizza: 0.8) |
+
+### `plastikbein`
+
+Unterseite der rosa Gartenfigur aus Sicht der Winzlinge: riesiger glänzender rosa Bauch oben (ab y 6), dicker orangefarbener Stab als Bein bis in die Wiese (Radius 0.9), rundes Etikett am Bein (Text). oeffnen = kleine Klappe im Stab geht auf: innen hohl und dunkel. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `plastic_leg`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `text` | Text | `GARDEN SHOP` | Etikett |
+| `etikett` | true/false | `true` | Etikett zeigen |
 
 ### `pokal`
 
@@ -7072,6 +7182,20 @@ Riesige flauschige Motte, fliegt (Körpermitte y 0, Spannweite 8 m, Blick +Z): o
 | `blick` | Zahl (≥ -1, ≤ 1) | `0` | Flügelaugen |
 | `ruhig` | true/false | `false` | kaum Flügelschlag |
 | `miene` | `froh` \\| `angst` | `froh` | Gesicht |
+
+### `riesenpfau`
+
+Riesenpfau von vorn (Füße y 0, Kopf bei y 5.2, schaut zur Kamera +Z). oeffnen = der Schwanz steht auf und wird zum Rad (Radius 7 m, Mitte y 2, oben bis y 9); zu = Schwanz liegt flach nach hinten (14 Uhr, von der Seite mit richtung 60 bis 90 sichtbar). Jedes Auge im Rad ist ein Häuschen mit Licht. schwanz alt\|ohne\|geklebt (geklebt = schief, Lücken, Klebeband). miene stolz\|verliebt\|traurig\|froh. zittert 0..1 schüttelt das Rad. schrift = Leuchtbuchstaben im Rad (bis 5 Zeichen). licht 0..1 = Anteil heller Fenster. blick -1..1. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_peacock`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `schwanz` | `alt` \\| `ohne` \\| `geklebt` | `alt` | welcher Schwanz |
+| `miene` | `stolz` \\| `verliebt` \\| `traurig` \\| `froh` | `froh` | Gesicht |
+| `zittert` | Zahl (≥ 0, ≤ 1) | `0` | Rad schütteln |
+| `schrift` | Text | "" | Leuchtbuchstaben |
+| `licht` | Zahl (≥ 0, ≤ 1) | `1` | Fensterlichter |
+| `blick` | Zahl (≥ -1, ≤ 1) | `0` | Augen links/rechts |
 
 ### `riesenpizza`
 
@@ -8183,6 +8307,14 @@ Sumo-Ring: runder Sandkreis mit Strohseil und zwei weißen Startlinien · Größ
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `radius` | Zahl (≥ 1, ≤ 4) | `2.28` | Innenradius (m) |
+
+### `suppenhut`
+
+Umgedrehter Suppenteller mit herunterlaufender Tomatensuppe und Nudeln, passt als Hut auf ein Kind (bei pos y 2.05 stehend, Kopfbreite 1 m). teller = steht richtig herum mit Suppe drin (Fuß y 0). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `soup_bowl`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `teller` | true/false | `false` | richtig herum |
 
 ### `suppensee`
 
@@ -13264,6 +13396,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `nordmorgen` | Klarer nordischer Morgen: hellblauer Himmel, frisches Sonnenlicht. | – |
 | `nordnacht` | Nordische Nacht: tiefblau mit grünem Schimmer, helles Mondlicht. | – |
 | `ofenglut` | Feuerschein: glühend rot-oranger Raum, warmes Licht von vorn (Götter-Ofen). | – |
+| `pfauabend` | Garten am Abend: rosa-violetter Himmel, warme Fensterlichter. | – |
+| `pfautag` | Garten am Sommertag: blauer Himmel, warme Sonne. | – |
 | `puppenlicht` | In der Puppe: honiggoldenes Licht durch die grüne Wand. | – |
 | `raupenabend` | Abend im Blütenbaum: Violett und Orange. | – |
 | `raupentag` | Frühlingstag: klares Hellblau, warme Sonne, rosa Blüten. | – |
