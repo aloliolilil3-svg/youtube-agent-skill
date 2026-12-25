@@ -24,11 +24,23 @@ note = lambda i: 261.63 * 2 ** ((LEITER[i % 5] + 12 * (i // 5)) / 12)
 def zunge(a, p, n): y, t = gleit(260, 1100, 0.13, 1.4); return [(y * np.sin(np.pi * t / 0.13) * 0.5 + filt(rausch(0.13), 1200, 6000) * np.sin(np.pi * t / 0.13) * 0.5, 0.55, 0.1)]
 def knapp(a, p, n): t = u(0.25); return [(filt(rausch(0.25), 900, 5000) * np.sin(np.pi * t / 0.25) ** 2, 0.8, 0.2)]
 def dumpf(a, p, n): return [(tief(260, 120, 0.2, 22), 0.5, 0.1)]
+AKK = [(0, 4, 7), (-5, 2, 7), (-3, 0, 4), (-7, 0, 5), (0, 4, 7), (2, 5, 11), (4, 7, 12), (5, 9, 12), (7, 11, 14), (9, 12, 16), (12, 16, 19)]
+def glocke(hz, s=1.5):
+    t = u(s); return (np.sin(2 * np.pi * hz * t) * np.exp(-t * 3.2) + 0.5 * np.sin(2 * np.pi * hz * 2.0 * t) * np.exp(-t * 4.5) + 0.22 * np.sin(2 * np.pi * hz * 3.01 * t) * np.exp(-t * 9) + 0.12 * np.sin(2 * np.pi * hz * 5.1 * t) * np.exp(-t * 20)) * np.clip(t / 0.003, 0, 1)
+def schlag():  # harter Zusammenprall: tiefer Wumms, Holz-Körper, kurzer heller Klick
+    t = u(0.5); return tief(120, 58, 0.5, 9) * 1.0 + (0.4 * np.sin(2 * np.pi * 619 * t) + 0.35 * np.sin(2 * np.pi * 1184 * t) + 0.3 * np.sin(2 * np.pi * 1780 * t)) * np.exp(-t * 32) + filt(rausch(0.5), 1500, 9000) * np.exp(-t * 90) * 0.8
+stufe = [0]
 def teilen(a, p, n):
-    k = int(np.log2(max(2, n))); aus = [(tief(420, 90, 0.35, 12), 0.75, 0.1)]
-    y, t = gleit(300 + 40 * k, 900 + 90 * k, 0.09); aus.append((y * np.sin(np.pi * t / 0.09), 0.5, 0.2))
-    for i in range(min(9, 2 + k)): z = glas(note(3 + k // 2 + i), 0.5); aus.append((np.concatenate([np.zeros(int(0.028 * i * SR)), z]), 0.22, 0.4))
+    s = stufe[0]; stufe[0] += 1; aus = [(schlag(), 0.95, 0.12)]
+    for i, h in enumerate(AKK[min(s, 10)]): aus.append((np.concatenate([np.zeros(int(0.03 * i * SR)), glocke(261.63 * 2 ** (h / 12))]), 0.3, 0.45)); aus.append((np.concatenate([np.zeros(int((0.05 + 0.03 * i) * SR)), glocke(523.25 * 2 ** (h / 12), 1.0)]), 0.13, 0.5))
+    for i in range(int(min(60, 3 * np.log2(max(2, n)) ** 1.25))): aus.append((np.concatenate([np.zeros(int((0.04 + 0.75 * rng.random() ** 1.4) * SR)), tief(rng.uniform(170, 420), 90, 0.05, 60) + 0.25 * filt(rausch(0.05), 2500, 9000) * np.exp(-u(0.05) * 160)]), 0.22, 0.1))
     return aus
+def saite(a, p, k):
+    aus = [(tief(140, 60, 0.4, 9), 0.35, 0.1)]
+    for i, h in enumerate(AKK[min(k, 10)] + (AKK[min(k, 10)][0] + 12,)): hz = 130.81 * 2 ** (h / 12); t = u(1.8); y = sum(np.sin(2 * np.pi * hz * r * t) / r ** 1.2 * np.exp(-t * (1.6 + 0.8 * r)) for r in range(1, 9)) * np.clip(t / 0.002, 0, 1); aus.append((np.concatenate([np.zeros(int(0.035 * i * SR)), y]), 0.26, 0.4))
+    return aus
+def harfe(a, p, n): return [(glocke(note(3 + n), 0.9), 0.17, 0.55)]
+def herz(a, p, n): return [(tief(110, 42, 0.45, 9), 1.5, 0.15), (filt(rausch(0.08), 100, 700) * np.exp(-u(0.08) * 50), 0.8, 0.1)]
 def druck(a, p, n):
     s = n / 1000 if n else 2.55; t = u(s); k = t / s; hz = 55 * 2 ** (1.6 * k); ph = 2 * np.pi * np.cumsum(hz) / SR
     y = (np.sin(ph) + 0.5 * np.sin(2 * ph + 1) + 0.3 * np.sin(3 * ph)) * (0.3 + 0.7 * k) * (1 + 0.5 * np.sin(2 * np.pi * np.cumsum(5 + 14 * k) / SR)); y2 = np.sin(np.cumsum(2 * np.pi * (400 + 1500 * k ** 2)) / SR) * k ** 2 * 0.25
@@ -65,11 +77,19 @@ k = 0
 for t, typ, a, p, n in d["ton"]:
     if typ == "ping":
         h = 3 * np.log10(max(1, n)); hz = note(int(2 + h) + [0, 2, 1, 3, 4, 2, 5, 3][k % 8]); k += 1
-        lege(glas(hz, 0.45), t, 0.42 * a * (1 if n < 12 else 0.5), p, 0.3)
+        lege(glas(hz, 0.4, 0.6) * 0.55 + np.pad(tief(330, 150, 0.06, 55), (0, int(0.4 * SR) - int(0.06 * SR))) * 0.9, t, 0.4 * a * (1 if n < 12 else 0.42), p, 0.22)
     else:
         for y, b, hall in globals()[typ](a, p, n): lege(y, t, a * b, p, hall)
 m = int(1.6 * SR); ir = np.stack([filt(rng.standard_normal(m), 250, 7000) for _ in range(2)], 1) * np.exp(-np.arange(m) / SR * 4.2)[:, None]; ir /= np.sqrt((ir ** 2).sum(0))
 L = len(nass) + m; w = np.stack([np.fft.irfft(np.fft.rfft(nass[:, c], L) * np.fft.rfft(ir[:, c], L), L)[:len(nass)] for c in (0, 1)], 1)
-y = trocken + 0.9 * w; y[:len(y) - N] += y[N:] * 0.5; y = y[:N]; y = np.tanh(y * 0.8); y /= np.abs(y).max() / 0.8
+tt = np.arange(len(trocken)) / SR; summ = sum(np.sin(2 * np.pi * f * tt + f) * g for f, g in ((54, 1), (108, 0.6), (161, 0.35)))[:, None] * 0.006  # Hintergrund: nur ein ganz leises Brummen
+y = trocken + 0.9 * w + summ; y[:len(y) - N] += y[N:] * 0.5; y = y[:N]; 
+def laut(z):  # grob wie LUFS: Kurzzeitpegel mit Schwelle
+    s = np.stack([filt(z[:, c], 90, 14000) for c in (0, 1)], 1); e = np.array([(s[i:i + SR * 2 // 5] ** 2).mean(0).sum() for i in range(0, N - SR * 2 // 5, SR // 10)]) + 1e-12; e = e[10 * np.log10(e) > -65]; return 10 * np.log10(e[e > e.mean() * 0.1].mean()) + 0.6
+def begrenzt(z, grenze=0.72):
+    m = np.abs(z).max(1); k = int(0.004 * SR); st = np.lib.stride_tricks.sliding_window_view(np.pad(m, (k, k)), 2 * k + 1).max(1); g = np.minimum(1, grenze / np.maximum(st, 1e-9)); f = np.ones(k) / k; g = np.convolve(np.pad(g, (k, k), mode="edge"), f, "same")[k:-k]; return z * g[:, None]
+g = 1.0
+for _ in range(4): z = begrenzt(y * g); g *= 10 ** ((-14.3 - laut(z)) / 20)
+y = np.clip(begrenzt(y * g), -0.75, 0.75)
 import wave
 with wave.open(sys.argv[2], "wb") as f: f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes((np.clip(y, -1, 1) * 32767).astype("<i2").tobytes())

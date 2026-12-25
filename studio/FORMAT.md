@@ -591,3 +591,10 @@ ersetzt die frühere Regel „jede Figur hat ihr eigenes Geräusch“.
 - **Bild:** Baukasten `studio/legenden/deep.js` (Figur mit Mienen, Handy, Chat, Sprechblase, Marke, Kalender, Ring, Liedzeile, Untertitel). Jeder Film eigene Farbwelt und eigene Figuren; Köpfe groß, Lichtkante links/rechts, Gesicht nie hinter Untertitel (y ≈ 1385) oder Marken. Figur an der Seite: Traurig = innere Brauen hoch.
 - **Farben im Code immer sechsstellig** (`#ffffff`, nicht `#fff`) in `rgba()`, `dunkel()`, `hell()`; sonst wird es schwarz.
 - **Fertigstellen:** Stimme ohne Akzent und ohne Gruselstimme, dann `render.cjs` + `schnitt.py`; nur Geräusche, keine Musik.
+
+## Satisfying Videos (Wunsch des Besitzers, 25.12.2026: „genau solche soundeffekte, der hintergrund soll einfach leise sein … einen ganzen ordner mit satisfying videos“)
+- **Eine Regel, sofort zu sehen.** Dunkler Grund, ein klares Objekt in der Mitte (Ring, Bahn, Glas), großer Zähler oben. Kein Erzähler, kein Lied.
+- **Ablauf:** 2–3 knappe Fehlversuche, dann verdoppelt sich alles, die Abstände werden immer kürzer. Volle Größe erreicht → kurze Stille → der große Moment → Schluss, den keiner erwartet → letztes Bild geht nahtlos ins erste über.
+- **Eigene Figur mit Gesicht** (Frosch, Zwiebel, Monster), nie die aus einem Beispielvideo. Länge 15–35 s, 60 Bilder/s.
+- **Ton:** jeder Treffer = harter Schlag mit tiefem Wumms + heller Glocken-Akkord (jeder Treffer der nächste Akkord) + viele kleine Kugel-Klicks. Vor dem Knall steigende Spannung. Hintergrund nur ein ganz leises Brummen. Ziel −14 LUFS, Spitze höchstens −1 dB.
+- Maschine: `studio/baelle/figur/` (`bash film.sh frosch|zwiebel|monster|herz ZIEL.mp4`).
