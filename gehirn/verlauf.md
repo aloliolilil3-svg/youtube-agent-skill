@@ -225,3 +225,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-25 17:51 UTC: Film 300-glass-frog-1 geschickt.
 - 2026-12-25 18:02 UTC: Film 300-glass-frog-2 geschickt.
 - 2026-12-25 18:10 UTC: Film 304-no-teeth geschickt.
+- 2026-12-25 18:17 UTC: Film 301-snow-hare-1 geschickt.
