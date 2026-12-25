@@ -1,0 +1,2041 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Whole Town Plays Dead 💀 Part 1",
+ "geschichte": "en/319-possum-town-1",
+ "zufall": 3191,
+ "figuren": {
+  "zoe": {
+   "name": "Zoe",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zoepfe",
+   "haarfarbe": "#c2501a",
+   "oberteil": "#2fb8a8",
+   "hose": "#3a3f7a",
+   "schuhe": "#ffffff",
+   "motiv": "blume",
+   "motivfarbe": "#ffd23a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "glatze",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#3a6fd8",
+   "hose": "#6a4a3a",
+   "extras": [
+    "schnurrbart",
+    "krawatte"
+   ],
+   "extra_farbe": "#e0402f",
+   "schuhe": "#2a2030"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "dutt",
+   "haarfarbe": "#dcdce8",
+   "oberteil": "#b04ae0",
+   "unterteil": "kleid",
+   "extras": [
+    "brille",
+    "schuerze"
+   ],
+   "extra_farbe": "#ffd23a",
+   "schuhe": "#ffffff"
+  },
+  "back": {
+   "name": "Baker",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "#1f1a1a",
+   "oberteil": "#ffffff",
+   "hose": "#4a4a5a",
+   "extras": [
+    "kochmuetze",
+    "schuerze"
+   ],
+   "extra_farbe": "#7ac04a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "op",
+     "typ": "stadtopossum",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.3,
+     "miene": "schock",
+     "nach": "tot"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOBODY MOVE!",
+     "von": 0.05,
+     "bis": 1.15,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "op",
+     "von": 0.02,
+     "dauer": 0.75,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.1,
+       15.6
+      ],
+      "blick": [
+       0.1,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tot",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0.05,
+      0,
+      3.9
+     ],
+     "ausdruck": "ko",
+     "richtung": 86,
+     "haltung": "liegen"
+    },
+    "opa": {
+     "pos": [
+      0.25,
+      0,
+      2.9
+     ],
+     "ausdruck": "ko",
+     "richtung": 92,
+     "haltung": "liegen"
+    },
+    "back": {
+     "pos": [
+      0.2,
+      0,
+      1.7
+     ],
+     "ausdruck": "ko",
+     "richtung": 88,
+     "haltung": "liegen"
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO DEAD",
+     "von": "S02~dead-0.2",
+     "bis": 2.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       4.6,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.0,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwinker",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "winken",
+     "von": "S03-0.05",
+     "dauer": 0.9,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*WINK*",
+     "von": "S03~not-0.1",
+     "bis": 4.24,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hund",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "stadthund",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH!!!",
+     "von": "S04~dog-0.1",
+     "bis": 6.04,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       4.5,
+       17.4
+      ],
+      "blick": [
+       0.3,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "possum",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "op",
+     "typ": "stadtopossum",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI!",
+     "von": "S05~our-0.1",
+     "bis": 7.53,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.1,
+       15.8
+      ],
+      "blick": [
+       0.1,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leben",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": false,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "springen",
+     "von": "S06-0.05",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S06",
+     "dauer": 1.3,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME",
+     "von": "S06~back-0.2",
+     "bis": 9.5,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schreck",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "op",
+     "typ": "stadtopossum",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "nach": "tot"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S07~scares",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOO",
+     "von": "S07~scares-0.1",
+     "bis": "S07~falls-0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BONK",
+     "von": "S07~falls+0.35",
+     "bis": 11.83,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "op",
+     "von": "S07~he-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.1,
+       16.2
+      ],
+      "blick": [
+       0.1,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "will",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "op",
+     "typ": "stadtopossum",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "tot",
+     "lage": "tot"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY",
+     "von": "S08~not-0.1",
+     "bis": 13.36,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.6,
+       3.0,
+       10.2
+      ],
+      "blick": [
+       -1.6,
+       1.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "passiert",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S09-0.05",
+     "dauer": 1.1,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOOD",
+     "von": "S09~happens-0.2",
+     "bis": 14.75,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": false,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "back": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "umfallen",
+     "von": "S10~whole",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "opa",
+     "was": "umfallen",
+     "von": "S10~town",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "back",
+     "was": "umfallen",
+     "von": "S10~falls-0.1",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TIMBER!",
+     "von": "S10~whole",
+     "bis": 16.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.4,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0.05,
+      0,
+      3.9
+     ],
+     "ausdruck": "ko",
+     "richtung": 86,
+     "haltung": "liegen"
+    },
+    "opa": {
+     "pos": [
+      0.25,
+      0,
+      2.9
+     ],
+     "ausdruck": "ko",
+     "richtung": 92,
+     "haltung": "liegen"
+    },
+    "back": {
+     "pos": [
+      0.2,
+      0,
+      1.7
+     ],
+     "ausdruck": "ko",
+     "richtung": 88,
+     "haltung": "liegen"
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*PLAYING DEAD*",
+     "von": "S11~play-0.1",
+     "bis": 18.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       5.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       2.4
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zunge",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "op",
+     "typ": "stadtopossum",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "tot",
+     "lage": "tot"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.3,
+       1.9,
+       7.4
+      ],
+      "blick": [
+       -2.4,
+       1.1,
+       0.8
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0.2,
+      0,
+      3.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 88,
+     "haltung": "liegen"
+    }
+   },
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.3,
+       7.4
+      ],
+      "blick": [
+       0.05,
+       0.6,
+       3.0
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niesen",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "back": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "back",
+     "was": "zappeln",
+     "von": "S14-0.05",
+     "dauer": 0.75,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AH... AH...",
+     "von": "S14-0.02",
+     "bis": 21.94,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stunden",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "op",
+     "typ": "stadtopossum",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "tot",
+     "lage": "tot"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "4 HOURS LATER",
+     "von": "S15~four-0.1",
+     "bis": 23.91,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.9,
+       16.4
+      ],
+      "blick": [
+       0.1,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stinkt",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "op",
+     "typ": "stadtopossum",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "tot",
+     "lage": "tot",
+     "stinkt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PEEEW!",
+     "von": "S16~terrible-0.2",
+     "bis": 26.05,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       3.9,
+       15.6
+      ],
+      "blick": [
+       -0.2,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beruf",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": false,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "back": {
+     "pos": [
+      -0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ok",
+     "typ": "opossumkram",
+     "pos": [
+      0.6,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "schrift": "SMELL|WORSE"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "back",
+     "was": "winken",
+     "von": "S17~job-0.6",
+     "dauer": 0.9,
+     "ausdruck": "stolz"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gut",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": false,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "back": {
+     "pos": [
+      0.5,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": -10
+    },
+    "zoe": {
+     "pos": [
+      -0.65,
+      0,
+      3.2
+     ],
+     "ausdruck": "ekel",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ok",
+     "typ": "opossumkram",
+     "pos": [
+      0.6,
+      0.2,
+      1.6
+     ],
+     "offen": 0,
+     "art": "stink"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "back",
+     "was": "jubeln",
+     "von": "S18~very-0.1",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    },
+    {
+     "wer": "zoe",
+     "was": "zappeln",
+     "von": "S18~good-0.2",
+     "dauer": 1.0,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "5 STARS",
+     "von": "S18~good-0.2",
+     "bis": 29.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blatt",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": true
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "op",
+     "typ": "stadtopossum",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "nach": "tot"
+    },
+    {
+     "id": "ok",
+     "typ": "opossumkram",
+     "pos": [
+      -2.0,
+      0.1,
+      2.6
+     ],
+     "offen": 0,
+     "art": "blatt",
+     "groesse": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONDAY",
+     "von": "S19~monday-0.1",
+     "bis": "S19~leaf-0.35",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A LEAF?!",
+     "von": "S19~leaf-0.1",
+     "bis": 31.99,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ok",
+     "von": "S19-0.05",
+     "dauer": 1.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "op",
+     "von": "S19~leaf",
+     "dauer": 0.63,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.1,
+       16.2
+      ],
+      "blick": [
+       0.1,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "toast",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": false,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "to",
+     "typ": "toaster",
+     "pos": [
+      0.62,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "groesse": 2.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "angstsprung",
+     "von": "S20~toaster-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TUESDAY",
+     "von": "S20~tuesday-0.1",
+     "bis": "S20~toaster-0.45",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP!",
+     "von": "S20~toaster-0.05",
+     "bis": 34.66,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "to",
+     "von": "S20~toaster-0.05",
+     "dauer": 0.2,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "stadthund",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S21~real",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH",
+     "von": "S21~real-0.1",
+     "bis": 38.33,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.2,
+       3.6,
+       14.0
+      ],
+      "blick": [
+       -1.0,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ok",
+     "typ": "opossumkram",
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "offen": 0,
+     "art": "nase"
+    },
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      -0.45,
+      0,
+      3.6
+     ],
+     "text": "SCHOOL",
+     "breite": 1.3,
+     "hoehe": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF",
+     "von": "S22~sniffed-0.05",
+     "bis": 40.15,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ok",
+     "von": "S22-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laden",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ok",
+     "typ": "opossumkram",
+     "pos": [
+      0.2,
+      0,
+      0.2
+     ],
+     "offen": 1,
+     "art": "nase"
+    },
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      0.4,
+      0,
+      3.6
+     ],
+     "text": "BAKERY",
+     "breite": 1.3,
+     "hoehe": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF SNIFF",
+     "von": "S23~sniffed-0.05",
+     "bis": 41.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochmal",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ok",
+     "typ": "opossumkram",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 1,
+     "art": "nase"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFFFF!!!",
+     "von": "S24-0.05",
+     "bis": 42.64,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       7.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0.25,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 90,
+     "haltung": "liegen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ok",
+     "typ": "opossumkram",
+     "pos": [
+      0,
+      0.3,
+      0.2
+     ],
+     "offen": 1,
+     "art": "nase"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO NOT SNEEZE",
+     "von": "S25~grandpa-0.3",
+     "bis": 44.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.4,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       1.2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "stadthund",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT, WHAT?",
+     "von": "S26~cry-0.3",
+     "bis": 47.08,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.4,
+       4.0,
+       13.4
+      ],
+      "blick": [
+       -1.2,
+       3.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "glaubt",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -0.55,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 10
+    },
+    "back": {
+     "pos": [
+      0.55,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ok",
+     "typ": "opossumkram",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "traene"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "kopf_kratzen",
+     "von": "S27~really-0.2",
+     "dauer": 1.1,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS",
+     "von": "S27~dead-0.25",
+     "bis": 49.03,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ok",
+     "von": "S27-0.05",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "graebt",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "opossumwald",
+    "herbst": false
+   },
+   "licht": "possumabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "stadthund",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "nach": "graebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S28~dig",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE IS DIGGING?!",
+     "von": "S28~dig-0.15",
+     "bis": "S28.ende+0.9",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "hu",
+     "von": "S28~started-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       4.300000000000001,
+       16.6
+      ],
+      "blick": [
+       -0.2,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S28.ende+1.0",
+   "ort": {
+    "name": "opossumstrasse",
+    "gekippt": true,
+    "fell": "opossum",
+    "leer": false
+   },
+   "licht": "possumabend",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "back": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "panikarme",
+     "von": "S28.ende+1.2",
+     "dauer": 2.0,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S28.ende+1.3",
+     "dauer": 1.9,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "back",
+     "was": "panikarme",
+     "von": "S28.ende+1.4",
+     "dauer": 1.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S28.ende+1.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S28.ende+1.6",
+     "bis": "S28.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
