@@ -1,0 +1,1879 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Mountain Is Melting 🐪 Part 1",
+ "geschichte": "en/316-camel-town-1",
+ "zufall": 3161,
+ "figuren": {
+  "juna": {
+   "name": "Juna",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#1f1a2a",
+   "oberteil": "#2ac8b8",
+   "hose": "#ffb02a",
+   "schuhe": "#ff3a3a",
+   "motiv": "sonne",
+   "motivfarbe": "#ffe04a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#e8503a",
+   "hose": "#3a4a7a",
+   "extras": [
+    "schnurrbart",
+    "hut"
+   ],
+   "extra_farbe": "#f0f0f0",
+   "schuhe": "#2a2030"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#d8d4e8",
+   "oberteil": "#d8408a",
+   "unterteil": "kleid",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#ffd23a",
+   "schuhe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "hoecker": "voll",
+     "nach": "klein"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO NO NO!!!",
+     "von": 0.05,
+     "bis": 1.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": 0.05,
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       5.6,
+       14.2
+      ],
+      "blick": [
+       -0.25,
+       4.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oben",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "hoecker": "voll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE ↓",
+     "von": "S02~house-0.1",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       7.0,
+       8.6
+      ],
+      "blick": [
+       1.0,
+       6.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "seite",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "muede",
+     "hoecker": "voll",
+     "nach": "schlapp"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE?!",
+     "von": "S03~hanging-0.1",
+     "bis": 6.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S03~hanging-0.2",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       5.8,
+       13.0
+      ],
+      "blick": [
+       -0.3,
+       4.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kamel",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "hoecker": "voll",
+     "laeuft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI!",
+     "von": "S04~camel-0.1",
+     "bis": 7.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.25,
+       4.3,
+       15.4
+      ],
+      "blick": [
+       -0.25,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoecker",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "hoecker": "voll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S05~hump",
+     "dauer": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOUNTAIN ↓",
+     "von": "S05~mountain-0.1",
+     "bis": 9.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       6.4,
+       10.6
+      ],
+      "blick": [
+       0.7,
+       5.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasser",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "kamelstrasse",
+    "schief": 0,
+    "leer": false
+   },
+   "licht": "wuestentag",
+   "figuren": {
+    "juna": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "juna",
+     "was": "nicken",
+     "von": "S06~thinks-0.1",
+     "dauer": 1.2,
+     "ausdruck": "stern_augen"
+    },
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S06~thinks",
+     "dauer": 1.2,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FREE WATER!",
+     "von": "S06~water-0.15",
+     "bis": 12.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hahn",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "kamelstrasse",
+    "schief": 0,
+    "leer": false
+   },
+   "licht": "wuestentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.85,
+      0,
+      2.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 16
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kamelkram",
+     "pos": [
+      0.6,
+      0,
+      2.6
+     ],
+     "art": "zapfhahn",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S07~tap-0.2",
+     "dauer": 1.3,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GENIUS",
+     "von": "S07~tap-0.1",
+     "bis": 14.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "staub",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "kamelstrasse",
+    "schief": 0,
+    "leer": false
+   },
+   "licht": "wuestentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.95,
+      0,
+      2.4
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 16
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kamelkram",
+     "pos": [
+      0.5,
+      0,
+      2.6
+     ],
+     "art": "zapfhahn"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*PFFF*",
+     "von": "S08~dust-0.1",
+     "bis": 15.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kk",
+     "von": "S08-0.05",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.05,
+       2.2,
+       9.2
+      ],
+      "blick": [
+       -0.05,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fett",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "glueck",
+     "hoecker": "voll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WATER ✗  FAT ✓",
+     "von": "S09~full-0.1",
+     "bis": 18.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       6.0,
+       13.8
+      ],
+      "blick": [
+       -0.25,
+       4.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dose",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {
+    "juna": {
+     "pos": [
+      -1.05,
+      0,
+      2.4
+     ],
+     "ausdruck": "lecker",
+     "richtung": 18
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kamelkram",
+     "pos": [
+      0.55,
+      0,
+      2.6
+     ],
+     "art": "brotdose",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "juna",
+     "was": "jubeln",
+     "von": "S10~giant-0.1",
+     "dauer": 1.3,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YUMMY!",
+     "von": "S10~lunch-0.1",
+     "bis": 20.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.3,
+       10.6
+      ],
+      "blick": [
+       0.1,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drei",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "muede",
+     "hoecker": "voll",
+     "nach": "klein",
+     "laeuft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3 MONTHS LATER",
+     "von": "S11~three-0.1",
+     "bis": "S11~lunch-0.45",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S11~three",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.25,
+       4.3,
+       14.0
+      ],
+      "blick": [
+       -0.25,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S11~lunch-0.35",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {
+    "juna": {
+     "pos": [
+      -1.05,
+      0,
+      2.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 18
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kamelkram",
+     "pos": [
+      0.55,
+      0,
+      2.6
+     ],
+     "art": "brotdose",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S11~empty",
+     "dauer": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EMPTY!!!",
+     "von": "S11~empty-0.1",
+     "bis": 24.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kk",
+     "von": "S11~lunch-0.2",
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.3,
+       11.0
+      ],
+      "blick": [
+       0.1,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ski",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "kamelstrasse",
+    "schief": 0,
+    "leer": false
+   },
+   "licht": "wuestentag",
+   "figuren": {
+    "juna": {
+     "pos": [
+      -0.85,
+      0,
+      2.8
+     ],
+     "ausdruck": "traurig",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kamelkram",
+     "pos": [
+      0.6,
+      0,
+      2.6
+     ],
+     "art": "ski",
+     "schrift": "SKI: CLOSED",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "juna",
+     "was": "schulterzucken",
+     "von": "S12~lost-0.1",
+     "dauer": 1.2,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONDAY",
+     "von": "S12~monday-0.08",
+     "bis": "S12~lost-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15,
+       2.3,
+       10.0
+      ],
+      "blick": [
+       0.1,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kippt",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "hoecker": "klein",
+     "nach": "schlapp"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~fell",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TIMBERRR!",
+     "von": "S13~whole-0.1",
+     "bis": 28.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ka",
+     "von": "S13~mountain-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       5.8,
+       14.0
+      ],
+      "blick": [
+       -0.25,
+       4.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "links",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "muede",
+     "hoecker": "schlapp"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "← FLOP",
+     "von": "S14~flopped-0.1",
+     "bis": 30.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       5.4,
+       11.6
+      ],
+      "blick": [
+       -0.5,
+       4.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rollt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "kamelstrasse",
+    "schief": 13,
+    "leer": false
+   },
+   "licht": "wuestentag",
+   "figuren": {
+    "juna": {
+     "pos": [
+      -0.9,
+      -0.20700000000000002,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.05,
+      0.011500000000000002,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.95,
+      0.2185,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "juna",
+     "was": "zappeln",
+     "von": "S15~everything-0.1",
+     "dauer": 1.3,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "oma",
+     "was": "zappeln",
+     "von": "S15~everything",
+     "dauer": 1.3,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "← ← ←",
+     "von": "S15~rolls-0.1",
+     "bis": 33.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "kamelstrasse",
+    "schief": 13,
+    "leer": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "su",
+     "typ": "nudelsuppe",
+     "pos": [
+      1.1,
+      0.3,
+      3.0
+     ],
+     "groesse": 2.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "su",
+     "von": "S16-0.05",
+     "dauer": 0.78,
+     "nach": [
+      -2.0,
+      -0.5,
+      3.0
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       9.0
+      ],
+      "blick": [
+       0,
+       0.9,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bett",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kamelstrasse",
+    "schief": 13,
+    "leer": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "bett",
+     "pos": [
+      1.6,
+      0.35,
+      1.6
+     ]
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "be",
+     "von": "S17-0.05",
+     "dauer": 0.78,
+     "nach": [
+      -2.8,
+      -0.6,
+      1.6
+     ],
+     "ausrichten": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.0,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "kamelstrasse",
+    "schief": 13,
+    "leer": false
+   },
+   "licht": "wuestentag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0.75,
+      0.17250000000000001,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "weggeschleudert",
+     "von": "S18-0.02",
+     "dauer": 0.75,
+     "ziel": [
+      -1.5,
+      -0.4,
+      3.0
+     ],
+     "bogen": 0.7,
+     "hoehe": 0.9,
+     "drehungen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMAAA!",
+     "von": "S18-0.03",
+     "bis": 35.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "futter",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "kamelstrasse",
+    "schief": 13,
+    "leer": false
+   },
+   "licht": "wuestentag",
+   "figuren": {
+    "juna": {
+     "pos": [
+      -0.55,
+      -0.12650000000000003,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.5,
+      0.115,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "juna",
+     "was": "faust_heben",
+     "von": "S19~needed-0.1",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S19~food-0.1",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNACK. NOW.",
+     "von": "S19~fast-0.2",
+     "bis": 37.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sand",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      1.5,
+      0,
+      -9
+     ],
+     "offen": 0,
+     "miene": "muede",
+     "hoecker": "schlapp",
+     "laeuft": true,
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAND",
+     "von": "S20~sand-0.1",
+     "bis": 39.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       16
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "schwenk_links"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mehr",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "keine",
+    "oase": false
+   },
+   "licht": "wuestenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "stadtkamel",
+     "pos": [
+      -1.5,
+      0,
+      -13
+     ],
+     "offen": 0,
+     "miene": "muede",
+     "hoecker": "schlapp",
+     "laeuft": true,
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MORE SAND",
+     "von": "S21~more-0.1",
+     "bis": 40.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       16
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "schwenk_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spur",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "reihe",
+    "oase": false
+   },
+   "licht": "wuestenabend",
+   "figuren": {
+    "juna": {
+     "pos": [
+      -1.05,
+      0,
+      1.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kamelkram",
+     "pos": [
+      0.45,
+      0,
+      2.4
+     ],
+     "art": "abdruck",
+     "groesse": 0.72
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "juna",
+     "was": "angstsprung",
+     "von": "S22~footprint-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S22~footprint",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT IS THAT",
+     "von": "S22~footprint-0.1",
+     "bis": 42.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.4,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.1,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gross",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "reihe",
+    "oase": false
+   },
+   "licht": "wuestenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kamelkram",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "art": "abdruck",
+     "groesse": 1.15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SCHOOL: SMALLER",
+     "von": "S23~bigger-0.1",
+     "bis": 44.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       7.4
+      ],
+      "blick": [
+       0,
+       0.7,
+       1.2
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jemand",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "reihe",
+    "oase": false
+   },
+   "licht": "wuestenabend",
+   "figuren": {
+    "juna": {
+     "pos": [
+      -1.0,
+      0,
+      2.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 170
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 180
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      2.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 190
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE ARE NOT ALONE",
+     "von": "S24~giant-0.1",
+     "bis": 46.22,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.4,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warm",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "wueste",
+    "spuren": "reihe",
+    "oase": false
+   },
+   "licht": "wuestenabend",
+   "figuren": {
+    "juna": {
+     "pos": [
+      -1.0,
+      0,
+      1.4
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 24
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kamelkram",
+     "pos": [
+      0.45,
+      0,
+      2.4
+     ],
+     "art": "abdruck",
+     "offen": 1,
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "juna",
+     "was": "knien",
+     "von": "S25~footprint-0.2",
+     "dauer": 2.2,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL WARM!!!",
+     "von": "S25~warm-0.1",
+     "bis": "S25.ende+0.9",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       9.4
+      ],
+      "blick": [
+       -0.05,
+       0.9,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S25.ende+1.0",
+   "ort": {
+    "name": "wueste",
+    "spuren": "reihe",
+    "oase": false
+   },
+   "licht": "wuestenabend",
+   "figuren": {
+    "juna": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "juna",
+     "was": "panikarme",
+     "von": "S25.ende+1.1",
+     "dauer": 2.1,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S25.ende+1.2",
+     "dauer": 2.0,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "oma",
+     "was": "panikarme",
+     "von": "S25.ende+1.3",
+     "dauer": 1.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S25.ende+1.2",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S25.ende+1.7",
+     "bis": "S25.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
