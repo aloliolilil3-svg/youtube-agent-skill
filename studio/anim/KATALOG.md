@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 81 · Requisit: 396 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 92 · Übergang: 5
+Stand: Ort: 83 · Requisit: 405 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 94 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -988,6 +988,39 @@ Art: **außen** · Standardlicht: `krachabend` · Aliase: `loud_square` · Kamer
 
 _keine_
 
+### `krakenhaut`
+
+Auf der Haut des Kraken: runder Hautboden aus großen Schuppen-Platten (Platz vorn z 0–8 frei, y 0), davor/dahinter Meer. Für die Reihen dahinter die Requisite brettermenge bei [0,0,-1.5]. haeuser = kleine Häuser am Rand; kopf = der Krakenkopf mit Auge als Berg am Horizont; art reich = Kopfviertel mit Pool und Palmen.
+
+Art: **außen** · Standardlicht: `unterwasser` · Aliase: `skin_town` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -30…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#e8703c` | Hautfarbe des Bodens |
+| `haeuser` | true/false | `true` | Häuser am Rand |
+| `kopf` | true/false | `false` | Kopf am Horizont |
+| `art` | `spitze` \\| `reich` \\| `leer` | `spitze` | Viertel |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `links` | `[-1.3,0,3]` | 15° | stehen | – | links |
+| `mitte` | `[0,0,3.4]` | 0° | stehen | – | Platz vorn |
+| `rechts` | `[1.3,0,3]` | -15° | stehen | – | rechts |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Viertel von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `kueche`
 
 Familienküche: Küchenzeile mit Herd und Spüle unter dem Fenster, Kühlschrank-Ecke, Esstisch mit vier Stühlen, Hängelampe.
@@ -1722,6 +1755,35 @@ Art: **außen** · Standardlicht: `inselmond` · Aliase: `medusa_island`, `stone
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Garten und Ruine |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `meeresriff`
+
+Heller Meeresboden für Riesentiere (freie Mitte 16 m): boden sand, koralle (rosa Korallenfeld), schach (versunkenes Schachbrett mit Figuren) oder fels (graue Brocken). Hinten Riff, Seegras, Lichtstrahlen, Blasen, Fische.
+
+Art: **außen** · Standardlicht: `unterwasser` · Aliase: `reef` · Kamera bleibt im Raum: x -40…40, y 0.15…40, z -30…60
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `boden` | `sand` \\| `koralle` \\| `schach` \\| `fels` | `sand` | Untergrund |
+| `fische` | true/false | `true` | bunte Fische |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Riff von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3474,6 +3536,28 @@ Glas voller bunter Bonbons mit Deckel. · Größe ≈ 0.35 m · Halten: mit beid
 | `radius` | Zahl (≥ 0.06, ≤ 0.5) | `0.12` |  |
 | `hoehe` | Zahl (≥ 0.1, ≤ 1) | `0.3` |  |
 
+### `brettermenge`
+
+Haut-Viertel: Reihen von Leuten auf ansteigenden Stufen, jeder hält ein farbiges Brett (Blick +Z, vorderste Reihe bei z 0, jede Reihe 1.15 m weiter hinten und höher). oeffnen = Bretter klappen als Welle von muster auf nach um. welle links/rechts/mitte/vorn/alle; gesicht; panik = zappeln. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `board_crowd`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `reihen` | ganze Zahl (≥ 1, ≤ 30) | `12` | Reihen |
+| `spalten` | ganze Zahl (≥ 1, ≤ 40) | `15` | Leute pro Reihe |
+| `steigung` | Zahl (≥ -0.2, ≤ 1.4) | `0.92` | Höhe je Reihe (m) |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe nachher |
+| `welle` | `links` \\| `rechts` \\| `mitte` \\| `vorn` \\| `alle` | `links` | Lauf der Welle |
+| `gesicht` | `froh` \\| `ernst` \\| `schreck` \\| `schlaf` \\| `gemischt` | `gemischt` | Gesichter |
+| `panik` | true/false | `false` | zappelt |
+| `hoch` | Zahl (≥ 0, ≤ 1) | `0.04` | wie hoch die Bretter gehalten werden: 0 vor dem Bauch, 1 über dem Kopf |
+| `luecke` | ganze Zahl (≥ 0, ≤ 200) | `0` | so viele Plätze (vorn Mitte) bleiben leer |
+| `mittex` | Zahl (≥ -20, ≤ 20) | `0` | Mitte des Bildmusters (Spalte) |
+| `mittey` | Zahl (≥ -20, ≤ 30) | `6` | Mitte des Bildmusters (Reihe) |
+| `stufe` | Farbe | `#c9583a` | Farbe der Stufen |
+| `biegung` | Zahl (≥ 0, ≤ 0.1) | `0.012` | Reihen biegen sich nach hinten weg |
+
 ### `bruchschiff`
 
 Holzsegelschiff (7 m lang) mit zwei weißen Segeln, schaukelt auf den Wellen, Bug nach +X. Effekt „oeffnen“ 0→1 = es bricht in der Mitte durch, die Hälften kippen, die Segel reißen ab. · Größe ≈ 7 m · Halten: mit einer Hand · Aliase: `breaking_ship`
@@ -3712,6 +3796,16 @@ Abgenommener falscher Bart mit Gummiband (in der Hand oder am Boden). · Größe
 
 _keine Parameter_
 
+### `farbbrett`
+
+Farbbrett einer Hauptfigur (0.92 × 0.64 m, Mitte y 0, Blick +Z). oeffnen = klappt von muster auf nach um. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `color_board`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe nachher |
+
 ### `felsgang`
 
 Langer Gang aus dunklen Felsblöcken (4.4 m breit, 5 m hoch) entlang der Z-Achse, mit bläulichen Kristallen; „ausgang“ = helles Sonnenloch am hinteren Ende (−Z). Kamera und Figuren stehen im Gang (Boden y=0). Ursprung = Mitte des Bodens. · Größe ≈ 26 m · Halten: mit einer Hand · Aliase: `rock_tunnel`
@@ -3836,6 +3930,16 @@ Bunte Klötzchen-Fische, die im Kreis um die Mitte schwimmen („radius“, „h
 | `hoehe` | Zahl (≥ 0, ≤ 10) | `2.5` | Höhenstreuung (m) |
 | `tempo` | Zahl (≥ 0.02, ≤ 3) | `0.35` | Runden-Tempo |
 | `masse` | Zahl (≥ 0.3, ≤ 4) | `1` | Größe der Fische |
+
+### `flaschenloch`
+
+Felswand (10 × 9 m, Blick +Z) mit einem winzigen Loch bei [0, 2.4, 0.2]; daneben klebt eine Flasche zum Vergleich. oeffnen = die Wand zerplatzt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `tiny_hole`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `flasche` | true/false | `true` | Flasche daneben |
+| `strom` | true/false | `false` | die Leute werden als Strom durch das Loch gesaugt |
 
 ### `flockenregen`
 
@@ -4118,6 +4222,14 @@ Runder Bronzeschild, Vorderseite +Z. „bild“: spiegel = blank poliert mit wan
 | `bild` | `spiegel` \\| `medusa` \\| `wappen` | `spiegel` | was man im Schild sieht |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Augen auf, Lächeln |
 
+### `griesgramhai`
+
+Genervter Hai (5 m lang, Kopf bei +X, Bauch unten, Mitte y 0): klebt am Saugnapf fest. oeffnen = zappelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `grumpy_shark`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
 ### `gurke`
 
 Salatgurke zum Essen; „bisse“ 0–3 macht sie kürzer (helle Schnittfläche) · Größe ≈ 0.36 m · Halten: mit einer Hand · Aliase: `cucumber`
@@ -4208,6 +4320,16 @@ Haustür mit weißem Rahmen, kleinem Fenster und Messingknauf (1.1 × 2.2 m); ö
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 = zu, 1 = weit offen |
 | `farbe` | Farbe | `#e2574c` | Türblatt |
 | `rahmen` | Farbe | `#ffffff` | Rahmen |
+
+### `hautinsel`
+
+Ein Stück Krakenhaut mit Haus, das sich verschieben lässt (4 × 3 m, Oberkante y 0, Blick +Z): das Viertel eines Nachbarn. farbe = Haus, dach. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `skin_block`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | Farbe | `#ff9ac8` | Hausfarbe |
+| `dach` | Farbe | `#7a4fd6` | Dachfarbe |
+| `boden` | Farbe | `#e8703c` | Hautfarbe |
 
 ### `heer`
 
@@ -5494,6 +5616,22 @@ Goldmünze mit geprägtem Porträt eines Klötzchen-Menschen (Ursprung = Boden, 
 | `dauer` | Zahl (≥ 0.3, ≤ 20) | `2` | Dauer bis sie liegt |
 | `liegt` | true/false | `false` | liegt flach |
 
+### `muraene`
+
+Riesige Muräne (Kopf 2 m, Körper 13 m nach hinten, Blick +Z, Kopfmitte bei y 0): grüngelb mit braunen Flecken, gelbe Augen, spitze Zähne. oeffnen = Maul auf. miene boese/verwirrt/panik/verliebt; blumen = Strauß im Maul; fliege = Schleife; blickx. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `moray_eel`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `boese` \\| `verwirrt` \\| `panik` \\| `verliebt` | `boese` | Gesicht |
+| `blumen` | true/false | `false` | Blumenstrauß im Maul |
+| `fliege` | true/false | `false` | Schleife am Hals |
+| `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick seitlich |
+| `dreht` | true/false | `false` | oeffnen dreht den Kopf von hinten nach vorn und reißt dann das Maul auf |
+| `sauber` | true/false | `false` | geputzte, glitzernde Zähne |
+| `schlaengel` | Zahl (≥ 0, ≤ 3) | `1` | Stärke der Schlängelbewegung |
+| `kurve` | Zahl (≥ -1.5, ≤ 1.5) | `0` | Körper biegt sich zur Seite |
+
 ### `mutlaterne`
 
 Laterne, die mit Mut leuchtet (0.55 m, Griff oben, hängt an der Hand): goldener Rahmen, innen eine kleine Flamme mit Lampe. oeffnen/offen = Helligkeit: 0 aus, 0.3 schwach (flackert), 1 volle Kraft. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `courage_lantern`
@@ -5876,6 +6014,24 @@ Riesiger Woll-Handschuh, liegt wie ein Haus auf dem Boden: große Öffnung (Bün
 | `streifen` | Farbe | `#f0e2c8` | Streifen am Bündchen |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | 0 liegt, 1 wird hochgehoben |
 
+### `riesenkrake`
+
+Riesenkrake, dessen Haut aus lauter winzigen Leuten mit Brettern besteht (Kopf 4.4 m hoch, Arme 8 m, Blick +Z). haltung: sitz, breit, klein (tarnt sich als Fels), arm8 (ein Arm rechts eingerollt ↔ lang gestreckt), flucht (schwimmt nach oben), gesichter (8 Arme mit Muränen-Fratzen). oeffnen = Farbwelle von muster nach nach (treibt farbe) oder Haltung/Arm (treibt arm). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `octopus_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe vorher |
+| `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` | `natur` | Farbe nach der Welle |
+| `haltung` | `sitz` \\| `breit` \\| `klein` \\| `arm8` \\| `flucht` \\| `gesichter` | `sitz` | Haltung |
+| `zu_haltung` | `gleich` \\| `sitz` \\| `breit` \\| `klein` \\| `flucht` \\| `gesichter` | `gleich` | Haltung am Ende von oeffnen |
+| `treibt` | `farbe` \\| `arm` \\| `beides` | `farbe` | was oeffnen steuert |
+| `welle` | `kopf` \\| `spitze` | `kopf` | wo die Farbwelle beginnt |
+| `fehlt` | ganze Zahl (≥ 0, ≤ 8) | `0` | Nummer des fehlenden Arms (wächst mit oeffnen nach, wenn treibt arm) |
+| `augen` | `wach` \\| `angst` \\| `muede` \\| `zu` \\| `wut` | `wach` | Augen |
+| `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick seitlich |
+| `neigung` | Zahl (≥ -120, ≤ 120) | `0` | Kippen zur Seite (Grad), z. B. beim Schwimmen |
+
 ### `riesenpizza`
 
 Riesiges Salami-Pizzastück (≈ 1 m): dicker Rand, Käse mit Tropfen, Salamischeiben – „aufrecht“ (Rand unten, zum Halten in beiden Armen) oder „flach“; „bissen“ beißt die Spitze ab. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `pizzastueck`, `riesen_pizzastueck`
@@ -6040,6 +6196,15 @@ Sandeimer mit Schaufel. · Größe ≈ 0.3 m · Halten: mit einer Hand · Aliase
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `farbe` | Farbe | `#f7cf2d` |  |
+
+### `saugnapfhaus`
+
+Haus in einem riesigen Saugnapf (Ring 4 m, Blick +Z, Boden y 0). oeffnen = der Saugnapf zieht sich zusammen und wackelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `suction_house`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | Farbe | `#8fd0ff` | Hausfarbe |
 
 ### `schattengrinsen`
 
@@ -6345,6 +6510,14 @@ Goldene Siegesglocke an einem roten Holzbogen (2.2 m breit, 3 m hoch); oeffnen =
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+
+### `sirene`
+
+Alarm-Mast (3 m) mit zwei Trichtern und drehendem Rotlicht. an_ = leuchtet und wackelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `siren`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laut` | true/false | `true` | Alarm läuft |
 
 ### `skizzenbuch`
 
@@ -11792,10 +11965,12 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `stygisch` | Unterwelt am Totenfluss: fast schwarz, türkisgrünes Licht von unten, violette Schatten. | – |
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
 | `tempelglut` | Im Tempel der Athena: warmes Feuerlicht von unten, dunkelblaue Tiefe. | – |
+| `tiefsee_alarm` | Meer bei Gefahr: dunkler, violettblau, rotes Randlicht. | – |
+| `tintenschwarz` | Tintenwolke: fast schwarz, Gesichter von unten bläulich beleuchtet. | – |
 | `titanensturm` | Schlacht der Titanen: dunkelroter Himmel, glühender Horizont, hartes warmes Licht von der Seite. | – |
 | `tornacht` | Die Nacht des Drachentors: tiefes Türkisblau, warmes Gold von oben, Gesichter hell. | – |
 | `totenlicht` | Amt der Toten: violett-grünes Dunkel mit warmen Laternen; Figuren bleiben gut zu sehen. | – |
-| `unterwasser` | Unter dem Meer: türkisblauer Nebel, Licht von oben, Gold und Korallen leuchten. | – |
+| `unterwasser` | Helles, klares Meer: türkisblau, Sonne von oben, bunte Farben. | – |
 | `vollmondnacht` | Helle Vollmondnacht ohne Mondscheibe am Himmel: tiefblau mit vielen Sternen, aber Gesichter (auch dunkle Haut) und Farben bleiben klar – für Mondfiguren und alle Nacht-Szenen mit viel Handlung. | `mondhell`, `full_moon_night` |
 | `vorstadtnacht` | Klare tiefblaue Nacht vor Häusern: Fenster leuchten sanft statt zu überstrahlen, Gesichter hell und farbig. | `suburb_night` |
 | `waechternacht` | Winternacht auf dem Wächterplatz: tiefblauer Himmel, warmes Augen- und Laternenlicht, Gesichter klar. | – |

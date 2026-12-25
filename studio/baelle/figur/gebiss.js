@@ -3,8 +3,8 @@
 import * as K from './kern.js';
 import { TAKT, schlagzeit, kiefer, koerper, echt } from './biss.js';
 const { MX, MY, R, TAU, klemm, lerp, glatt, raus, zwischen, rgba, mix, ell, fuell, zieh, kugel, schein } = K;
-export const VOLL = 2000, max = 'MAX 2,000', CY = MY + 33, AUF = 161, BR = 298, HO = 186, MAL = 3, R0 = 24;
-export const eigen = true; export let START = [129, -372, 451, -8], dauer = 39.6; export const setze = (s) => { START = s; };
+export const VOLL = 3000, max = 'MAX 3,000', CY = MY + 33, AUF = 161, BR = 298, HO = 186, MAL = 3, R0 = 24;
+export const eigen = true; export let START = [-114, -357, 411, -195], dauer = 40.7; export const setze = (s) => { START = s; };
 // Lippe oben: flache Bisskante, gewölbte Kuppel. Die untere ist dieselbe Form auf dem Kopf.
 const kuppel = (() => { const p = []; for (let i = 0; i <= 28; i++) { const a = Math.PI + Math.PI * i / 28, x = Math.cos(a), y = Math.sin(a); p.push([Math.sign(x) * Math.abs(x) ** 0.86 * BR, -30 + Math.sign(y) * Math.abs(y) ** 0.86 * (HO - 30)]); } return [[-BR + 8, 0], ...p, [BR - 8, 0]]; })();
 const spalt = (k) => lerp(AUF, 1.5, k), AU = [84, -171, 55]; // Augen: Abstand zur Mitte, Höhe über der Bisskante, Radius

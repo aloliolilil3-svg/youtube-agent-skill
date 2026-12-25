@@ -16,3 +16,6 @@
 ## Folgen
 1. **Oktopus** (293/294 …): Leute auf den Armen, acht Bürgermeister (jeder Arm denkt selbst), Tante im Saugnapf, Muräne; Opa schläft ein → Stadion-Welle; Schluss: Muräne ist verliebt.
 2. Tintenfisch/Sepia (Streifen-Kino), 3. Flunder (beide Augen auf einer Seite), 4. Schneehase/Hermelin (zweimal im Jahr alle Tafeln umdrehen), 5. Kugelfisch (alle wohnen eng, dann plötzlich weit), 6. Glasfrosch (durchsichtig), 7. Pfau, 8. Wandelndes Blatt.
+
+## Quellen Sepia (296)
+Zweiseitige Tarnung (eine Hälfte balzt, die andere sieht aus wie ein Weibchen): [Biology Letters 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3440998), [Australian Geographic](https://www.australiangeographic.com.au/?p=13410). Drei Herzen, farbenblind, Tintenkopie des eigenen Körpers: [National Geographic](https://www.nationalgeographic.com/animals/invertebrates/facts/cuttlefish), [Mental Floss](https://mentalfloss.com/article/66759/10-colorful-facts-about-cuttlefish). Leute: Ich-Erzählerin wohnt genau auf der Mittellinie. Schluss: „Coral“ ist Carl und macht denselben Trick; es gab nie ein Mädchen.
