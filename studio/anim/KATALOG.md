@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 127 · Requisit: 495 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 134 · Übergang: 5
+Stand: Ort: 129 · Requisit: 497 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 136 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -34,6 +34,37 @@ Art: **außen** · Standardlicht: `hasentag` · Aliase: `bald_head` · Kamera bl
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Glatze von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `anglerstrasse`
+
+Straße auf dem Fischkopf (Boden y 0, Mitte frei): glatte lila Haut mit hellen Punkten (farbe gruen = andere Stadt), Häuser mit leuchtenden Fenstern, oben hängt an der Angel die Laterne als Sonne (Mitte y 7.6, z -7; sonne an\|aus\|weg). schief = Boden und Häuser um 14 Grad gekippt. ferne = kleine zweite Sonne weit hinten rechts.
+
+Art: **außen** · Standardlicht: `tiefseelampe` · Aliase: `anglerfish_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | `lila` \\| `gruen` | `lila` | Haut |
+| `sonne` | `an` \\| `aus` \\| `weg` | `an` | Laterne |
+| `schief` | true/false | `false` | gekippt |
+| `ferne` | true/false | `false` | zweite Sonne |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3803,6 +3834,32 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `l
 | `schild_gang` | Hängeschild über dem mittleren Gang (1.6 × 0.5 m), ohne Text „SÜSSES“ |
 | `schild_truhen` | Hängeschild über den Truhen (1.6 × 0.5 m), ohne Text „TIEFKÜHL“ |
 
+### `tiefsee`
+
+Tiefsee-Boden (y 0, Mitte frei ±8 m): dunkelblauer Sand, runde Felsen, rauchende Schlote, leuchtende Röhrenwürmer und Quallen im Hintergrund, schwebende Leuchtpunkte.
+
+Art: **außen** · Standardlicht: `tiefseelampe` · Aliase: `deep_sea` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Tiefsee von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `tierstrasse`
 
 Straße auf dem Fell der Riesen-Giraffe: Flecken als Pflaster (y 0), links und rechts bunte Giebelhäuser, Mäuerchen, Laternen; Mitte frei (x -2.2 bis 2.2). viertel knie = kleiner Platz ohne Häuserzeile, weit unten die Ebene; ruecken = lange Straße; kopf = weiße Villen mit Gold. wippt = der ganze Horizont geht auf und ab (Meter). zaun: Holzzaun quer hinten bei z -4. hals = der Giraffenhals mit Häusern ragt hinten auf.
@@ -4584,6 +4641,20 @@ Loser schwarzer Beamtenhut mit zwei langen Flügeln (zum Wegwerfen oder Aufsetze
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `stein` | Farbe | `#7fe8c0` | Edelstein vorn |
+
+### `anglerkram`
+
+Kleinkram für die Anglerfisch-Stadt: fischlein (kleiner runder blauer Fisch 1 m, staunt mit Sternaugen, Mitte y 0.6, schwebt; oeffnen = schwimmt 2 m nach hinten), bakterien (Lampenglas 3 m hoch voller kleiner leuchtender Kerlchen mit Augen; streik = sie schlafen, dunkel, Schild DAY OFF), briefkasten (roter Briefkasten auf einem Bein 2.1 m, Briefe schauen heraus; herz = Herzchen steigen auf, ring = goldener Ring am Kasten), mann (winziger gelber Ehemann-Fisch 1.9 m lang mit einem Haus auf dem Rücken, Mitte y 0.9), sonne (die Straßenlaterne ganz nah als Sonne 2.6 m, hängt von oben, Mitte y 3.2; licht), tafel (Holzschild 2.2 m, schrift mit \| = neue Zeile), sonnenliege (Liegestuhl mit Sonnenschirm). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `anglerfish_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `fischlein` \\| `bakterien` \\| `briefkasten` \\| `mann` \\| `sonne` \\| `tafel` \\| `sonnenliege` | `fischlein` | was |
+| `schrift` | Text | `HELLO` | Aufschrift |
+| `herz` | true/false | `false` | Herzchen |
+| `ring` | true/false | `false` | Ring |
+| `streik` | true/false | `false` | schlafen |
+| `licht` | true/false | `true` | an |
 
 ### `anime_basaltsaeule`
 
@@ -8837,6 +8908,20 @@ Flacher Sportwagen (≈ 4.3 m) in glänzendem Gold mit rotem Rennstreifen, Hecks
 | `farbe` | Farbe | `#f2bf2a` | Lack (Gold) |
 | `streifen` | Farbe | `#e2412f` | Rennstreifen |
 | `felgen` | Farbe | `#ffe07a` | Felgen |
+
+### `stadtangler`
+
+Riesige Anglerfisch-Dame von vorn, Blick +Z (Bauch y 0.4, Scheitel y 5.2, breit 5.6): rundes Gesicht mit rosa Lippen und spitzen Zähnen, Stadt auf dem Kopf, vorn hängt an der Angel eine Straßenlaterne (y 6.4, z 3). oeffnen = Maul auf (0 zu … 1 riesig). farbe lila\|gruen, miene froh\|schock\|satt\|gier\|verliebt\|muede, licht = Laterne an, nurlampe = nur die Laterne ist im Dunkeln zu sehen, bauch = dicker Bauch, mann = winziger Ehemann-Fisch hängt rechts an der Backe. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `anglerfish_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | `lila` \\| `gruen` | `lila` | Farbe |
+| `miene` | `froh` \\| `schock` \\| `satt` \\| `gier` \\| `verliebt` \\| `muede` | `froh` | Gesicht |
+| `licht` | true/false | `true` | Laterne an |
+| `nurlampe` | true/false | `false` | nur Laterne |
+| `bauch` | true/false | `false` | dicker Bauch |
+| `mann` | true/false | `false` | Ehemann an der Backe |
 
 ### `stadtbaum`
 
@@ -14345,6 +14430,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
 | `tempelglut` | Im Tempel der Athena: warmes Feuerlicht von unten, dunkelblaue Tiefe. | – |
 | `tiefsee_alarm` | Meer bei Gefahr: dunkler, violettblau, rotes Randlicht. | – |
+| `tiefseelampe` | Tiefsee mit eingeschalteter Laterne: dunkelblaues Wasser, warmes goldenes Licht von vorn oben, gut lesbar. | – |
+| `tiefseenacht` | Tiefsee mit ausgeschalteter Laterne: fast schwarzblau, kaltes schwaches Licht, Gesichter noch erkennbar. | – |
 | `tintenschwarz` | Tintenwolke: fast schwarz, Gesichter von unten bläulich beleuchtet. | – |
 | `titanensturm` | Schlacht der Titanen: dunkelroter Himmel, glühender Horizont, hartes warmes Licht von der Seite. | – |
 | `tornacht` | Die Nacht des Drachentors: tiefes Türkisblau, warmes Gold von oben, Gesichter hell. | – |

@@ -1,0 +1,1877 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Second Sun Has Teeth 💡 Part 2",
+ "geschichte": "en/321-lamp-town-2",
+ "zufall": 3212,
+ "figuren": {
+  "pia": {
+   "name": "Pia",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#2a1a1a",
+   "oberteil": "#ffd23a",
+   "hose": "#e0567a",
+   "schuhe": "#ffffff",
+   "motiv": "stern",
+   "motivfarbe": "#ff6a4a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#ff8a3a",
+   "hose": "#3a5a8a",
+   "extras": [
+    "bart"
+   ],
+   "schuhe": "#2a2030",
+   "motiv": "blume",
+   "motivfarbe": "#ffffff"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#e0e0f0",
+   "oberteil": "#2fb8a8",
+   "unterteil": "kleid",
+   "extras": [
+    "brille",
+    "schal"
+   ],
+   "extra_farbe": "#ff5a8a",
+   "schuhe": "#ffffff"
+  },
+  "nach": {
+   "name": "Neighbor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "bob",
+   "haarfarbe": "#c2401a",
+   "oberteil": "#ff5a4a",
+   "hose": "#ffffff",
+   "extras": [
+    "sonnenbrille"
+   ],
+   "extra_farbe": "#2a2030"
+  },
+  "gast": {
+   "name": "Guest",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#4a2e1a",
+   "oberteil": "#3f7ae0",
+   "hose": "#4a4a5a",
+   "extras": [
+    "fliege",
+    "schnurrbart",
+    "rucksack"
+   ],
+   "extra_farbe": "#e0302f",
+   "schuhe": "#2a2030"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.6,
+     "farbe": "gruen",
+     "miene": "gier"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TEETH!!!",
+     "von": "S01~teeth-0.4",
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "an",
+     "von": 0.02,
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       14.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "andere",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an",
+    "farbe": "gruen"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "nach": {
+     "pos": [
+      0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "froh",
+     "richtung": -8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "anglerkram",
+     "pos": [
+      -0.2,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "art": "sonnenliege"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nach",
+     "was": "winken",
+     "von": "S02-0.05",
+     "dauer": 1.9,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI, NEIGHBORS!",
+     "von": "S02~town-0.4",
+     "bis": 4.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sie",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "farbe": "gruen",
+     "miene": "gier"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YUM",
+     "von": "S03~eat-0.15",
+     "bis": 5.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "an",
+     "von": "S03~eat-0.15",
+     "dauer": 0.35,
+     "weit": 0.8,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       14.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wir",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "miene": "gier"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALSO YUM",
+     "von": "S04~eat-0.15",
+     "bis": 7.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#e0a0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "an",
+     "von": "S04~eat-0.15",
+     "dauer": 0.35,
+     "weit": 0.8,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       14.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "peinlich",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      -1.95,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "groesse": 0.56,
+     "richtung": 22
+    },
+    {
+     "id": "bn",
+     "typ": "stadtangler",
+     "pos": [
+      1.95,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "gruen",
+     "miene": "schock",
+     "groesse": 0.56,
+     "richtung": -22
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UHHH...",
+     "von": "S05~awkward-0.2",
+     "bis": 8.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       15.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nurwinken",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -0.55,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "winken",
+     "von": "S06-0.05",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    },
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S06~just-0.1",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS",
+     "von": "S06~waving-0.2",
+     "bis": 10.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "faust_heben",
+     "von": "S07-0.02",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHTS OUT!",
+     "von": "S07-0.02",
+     "bis": 11.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aus",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseenacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "licht": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK",
+     "von": "S08~off-0.1",
+     "bis": 13.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       15.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auchaus",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseenacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "gruen",
+     "miene": "schock",
+     "licht": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK",
+     "von": "S09~off-0.1",
+     "bis": 15.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       15.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "aus"
+   },
+   "licht": "tiefseenacht",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 60
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -50
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 70
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "umschauen",
+     "von": "S10-0.05",
+     "dauer": 1.8,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S10+0.05",
+     "dauer": 1.8,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "oma",
+     "was": "umschauen",
+     "von": "S10+0.1",
+     "dauer": 1.7,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO?",
+     "von": "S10~nobody-0.1",
+     "bis": "S10~find-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUCH! SORRY!",
+     "von": "S10~anybody-0.4",
+     "bis": 16.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stoss",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseenacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "licht": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOOP",
+     "von": "S11~bumped-0.1",
+     "bis": 18.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       14.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klein",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseenacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "anglerkram",
+     "pos": [
+      0,
+      1.4,
+      1.5
+     ],
+     "offen": 0,
+     "art": "mann",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SMALL?",
+     "von": "S12~small-0.3",
+     "bis": 19.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biss",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseenacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "licht": false,
+     "mann": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~bit-0.05",
+     "dauer": 0.3
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUCH!",
+     "von": "S13~bit-0.05",
+     "bis": 21.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       3.2,
+       15.8
+      ],
+      "blick": [
+       0.5,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fest",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseenacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "licht": false,
+     "mann": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LET GO!",
+     "von": "S14~did-0.1",
+     "bis": 23.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.9,
+       3.0,
+       9.6
+      ],
+      "blick": [
+       2.0,
+       1.7,
+       1.0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "an",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "mann": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S15~light-0.1",
+     "dauer": 0.3
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK",
+     "von": "S15~light-0.1",
+     "bis": 25.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       3.2,
+       15.8
+      ],
+      "blick": [
+       0.5,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "junge",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "anglerkram",
+     "pos": [
+      0,
+      0.9,
+      1.5
+     ],
+     "offen": 0,
+     "art": "mann",
+     "groesse": 1.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT'S A BOY!",
+     "von": "S16~boy-0.35",
+     "bis": 26.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zehn",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "verliebt"
+    },
+    {
+     "id": "ak",
+     "typ": "anglerkram",
+     "pos": [
+      1.9,
+      1.0,
+      5.4
+     ],
+     "offen": 0,
+     "art": "mann",
+     "groesse": 0.6,
+     "richtung": -20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10X",
+     "von": "S17~ten-0.05",
+     "bis": 28.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       16.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "immer",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "verliebt",
+     "mann": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHOMP",
+     "von": "S18~bites-0.1",
+     "bis": "S18~stays-0.4",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOREVER?!",
+     "von": "S18~forever-0.2",
+     "bis": 31.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.6,
+       3.2,
+       11.2
+      ],
+      "blick": [
+       1.5,
+       1.9,
+       1.0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mann",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "an",
+     "typ": "stadtangler",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "verliebt",
+     "mann": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S19~husband-0.2",
+     "dauer": 0.63,
+     "pos": [
+      0,
+      5,
+      3
+     ],
+     "farbe": "#fff4b0",
+     "anzahl": 40,
+     "radius": 1.0
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST MARRIED",
+     "von": "S19~husband-0.3",
+     "bis": 33.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.2,
+       15.0
+      ],
+      "blick": [
+       0.4,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 8
+    },
+    "oma": {
+     "pos": [
+      0.62,
+      0,
+      2.8
+     ],
+     "ausdruck": "wow",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "jubeln",
+     "von": "S20-0.05",
+     "dauer": 1.5,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S20+0.1",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW FRIENDS!",
+     "von": "S20~town-0.3",
+     "bis": 35.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "tiefsee"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "anglerkram",
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "offen": 0,
+     "art": "mann",
+     "groesse": 2.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POPULATION: 1",
+     "von": "S21~one-0.1",
+     "bis": 36.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       4.6,
+       8.0
+      ],
+      "blick": [
+       0,
+       2.3,
+       1
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einer",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "gast": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schuechtern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gast",
+     "was": "umschauen",
+     "von": "S22-0.05",
+     "dauer": 1.2,
+     "ausdruck": "schuechtern"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hallo",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "gast": {
+     "pos": [
+      0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": -10
+    },
+    "pia": {
+     "pos": [
+      -0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 12
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gast",
+     "was": "winken",
+     "von": "S23~hello-0.1",
+     "dauer": 1.4,
+     "ausdruck": "froh"
+    },
+    {
+     "wer": "pia",
+     "was": "winken",
+     "von": "S23~neighbors-0.1",
+     "dauer": 1.0,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO!",
+     "von": "S23~hello-0.05",
+     "bis": 39.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frau",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "gast": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "gast",
+     "was": "schulterzucken",
+     "von": "S24~looking-0.1",
+     "dauer": 1.2,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY WIFE",
+     "von": "S24~wife-0.3",
+     "bis": 41.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rot",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S25-0.05",
+     "dauer": 0.9,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RED",
+     "von": "S25~red-0.1",
+     "bis": 42.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bein",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopf_kratzen",
+     "von": "S26-0.05",
+     "dauer": 1.1,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE LEG",
+     "von": "S26~leg-0.35",
+     "bis": 44.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "briefe",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S27~letters-0.3",
+     "dauer": 0.8,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LETTERS?!",
+     "von": "S27~letters-0.2",
+     "bis": 46.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "anglerstrasse",
+    "sonne": "an"
+   },
+   "licht": "tiefseelampe",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 10
+    },
+    "gast": {
+     "pos": [
+      1.05,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": -14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "anglerkram",
+     "pos": [
+      0.02,
+      0,
+      2.5
+     ],
+     "offen": 0,
+     "art": "briefkasten",
+     "ring": true,
+     "herz": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S28~stopped-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "gast",
+     "was": "panikarme",
+     "von": "S28.ende+0.3",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "gast",
+     "was": "umfallen",
+     "von": "S28.ende+1.9",
+     "dauer": 0.7,
+     "ausdruck": "ko"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S28~stopped-0.1",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HONEY?!",
+     "von": "S28~smiling+0.1",
+     "bis": "S28.ende+1.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AWKWARD",
+     "von": "S28.ende+1.95",
+     "bis": "S28.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
