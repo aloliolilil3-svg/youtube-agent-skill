@@ -179,6 +179,7 @@ NAMEN = {
     "deutschland_teppich": "eigene Gruselmusik für Deutschland: Jagdhorn-Rufe in Moll über einem Galopp aus Trommeln und tiefen Streichern, der immer näher kommt",
     "rumaenien_teppich": "eigene Gruselmusik für Rumänien: klagende Panflöte, flirrendes Hackbrett, tiefer Dauerton und dreimaliges Pochen an der Tür",
     "albanien_teppich": "eigene Gruselmusik für Albanien: Çifteli im 7/8-Takt wie ein Nachtritt, näselnde Lahuta, ferne Rahmentrommel, tiefer Dauerton",
+    "galicien_teppich": "eigene Gruselmusik für Galicien: klagende Gaita (Sackpfeife) mit Bordun im langsamen 6/8-Takt, leise Schellen, Trommel wie Schritte",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -3234,6 +3235,65 @@ def _albanien_teppich(k, n):
                 _lege_kreis(streich, bogenton(hz, lang, 1.0, vor), int(wo) % n, -0.15, 1.0)
                 wo, vor = wo + lang * RATE, hz
     return 0.03 * grund + _hall_kreis(0.05 * zupf + 0.04 * streich + 0.13 * trommel, 2.6, 0.38, hell=0.5, samen=117)
+
+
+@_teppich("galicien_teppich")
+def _galicien_teppich(k, n):
+    # Eigene Gruselmusik für Galicien (25.12.2026): Gaita (Sackpfeife) mit durchgehendem Bordun und einer langsamen, klagenden
+    # Melodie im 6/8-Takt, dazu ganz leise Schellen einer Pandeireta und eine tiefe Trommel wie Schritte. Eigene Töne, eigene Melodie.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    grund, pfeife, schelle, trommel = (np.zeros((n, 2)) for _ in range(4))
+    for hz, a in ((43.65, 0.9), (65.4, 0.45)):
+        for cent, pos in ((-6, -0.6), (6, 0.6)):
+            ph = 2 * np.pi * _kreis_hz(hz * 2 ** (cent / 1200), n) * t + rng.uniform(0, 6.28)
+            grund += _pan(a * sum(np.sin(r * ph) / r ** 1.8 for r in (1, 2, 3)), pos)
+    for hz, a, pos in ((130.8, 0.5, -0.35), (131.3, 0.4, 0.35), (65.4, 0.5, 0.0)):
+        ph = 2 * np.pi * _kreis_hz(hz, n) * t
+        welle = 1 + 0.12 * np.sin(2 * np.pi * _kreis_hz(0.23, n) * t + pos)
+        grund += _pan(0.42 * a * welle * sum(np.sin(r * ph + 0.5 * r) / r ** 0.85 for r in range(1, 9)), pos)
+
+    def rohr(hz, lang, a, von):
+        m = int((lang + 0.12) * RATE)
+        u = np.arange(m) / RATE
+        f = hz + (von - hz) * np.exp(-u / 0.018)
+        f = f * (1 + 0.007 * np.clip((u - 0.3) / 0.5, 0, 1) * np.sin(2 * np.pi * 4.6 * u))
+        ph = 2 * np.pi * np.cumsum(f) / RATE
+        y = sum(np.sin(r * ph + 0.3 * r) * g for r, g in ((1, 0.55), (2, 0.8), (3, 1.0), (4, 0.75), (5, 0.6), (6, 0.35), (7, 0.22), (8, 0.12)))
+        return a * y * np.clip(u / 0.02, 0, 1) * np.clip((lang + 0.12 - u) / 0.14, 0, 1)
+
+    def fell(hz, a):
+        m = int(0.5 * RATE)
+        u = np.arange(m) / RATE
+        return a * np.sin(2 * np.pi * (hz * u + 1.1 * (1 - np.exp(-u / 0.03)))) * np.exp(-u / 0.14)
+
+    def blech(a):
+        m = int(0.22 * RATE)
+        u = np.arange(m) / RATE
+        return a * sum(np.sin(2 * np.pi * hz * u + i) for i, hz in enumerate((5230, 6110, 7340, 8020))) * np.exp(-u / 0.045) * np.clip(u / 0.003, 0, 1)
+
+    phrasen = (((523.3, 3), (554.4, 1), (523.3, 2), (415.3, 6)), ((415.3, 2), (466.2, 1), (523.3, 3), (622.3, 4), (554.4, 2)),
+               ((622.3, 3), (554.4, 1), (523.3, 2), (466.2, 2), (415.3, 1), (392.0, 3)), ((392.0, 2), (415.3, 1), (466.2, 3), (523.3, 6)))
+    achtel = 0.36
+    runden = max(1, round(n / RATE / (48 * achtel)))
+    schritt = n / (runden * 48)
+    for runde in range(runden):
+        for p, noten in enumerate(phrasen):
+            i, vor = 0, 392.0
+            for hz, lang in noten:
+                wo = int((runde * 48 + p * 12 + i) * schritt)
+                dauer = lang * schritt / RATE
+                if i:                                                    # kurzer Vorschlag wie bei der Sackpfeife
+                    _lege_kreis(pfeife, rohr(hz * 1.122, 0.03, 0.6, hz * 1.122), (wo - int(0.05 * RATE)) % n, 0.12, 1.0)
+                _lege_kreis(pfeife, rohr(hz, dauer * 0.94, 1.0 if p != 2 else 1.12, vor), wo % n, 0.12, 1.0)
+                i, vor = i + lang, hz
+        for s in range(48):
+            wo = int((runde * 48 + s) * schritt) % n
+            if s % 3 == 0:
+                _lege_kreis(trommel, fell(58.0 if s % 6 == 0 else 74.0, 1.0 if s % 6 == 0 else 0.5), wo, -0.1, 1.0)
+            if s % 6 in (2, 5):
+                _lege_kreis(schelle, blech(0.5 if s % 6 == 2 else 0.8), wo, 0.5, 1.0)
+    return 0.035 * grund + _hall_kreis(0.028 * pfeife + 0.012 * schelle + 0.13 * trommel, 3.0, 0.42, hell=0.45, samen=131)
 
 
 @_teppich("grillen_teppich")
