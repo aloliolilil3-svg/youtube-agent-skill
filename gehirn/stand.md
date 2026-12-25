@@ -44,6 +44,7 @@
 2. **Texte:** nur noch Titel, kleiner Text, Hashtags – ohne Überschrift und ohne Hinweis-Satz.
 3. **Neue Regeln:** Kämpfe mit mehr Wucht und Wendungen; Pip, der verirrte Postbote, in jeder neuen Block-Geschichte.
 4. **★ Satisfying Videos (neuester Wunsch, 25.12.)** (`studio/baelle/LIES-MICH.md`, Regeln in FORMAT.md): ganzer Bereich im Ordner, steht oben. 286 Frosch, 287 Zwiebel, 288 Monster, 289 Herz geschickt und im Ordner. Als Nächstes: weiche Kugel in echtem 3D (0 % bis 100 % weich, eigene Szene), Murmel-Wasserfall mit ×2-Toren, Pendelwelle, Kettenreaktion.
+   **★★ Rückmeldung des Besitzers dazu (25.12., abends):** Das Licht-Video (289) gefällt. Zwiebel (287) und Monster (288) sind „fast schon zu viel“. Ab jetzt: **simpel** wie seine ersten zwei Beispiele, **Linien schön gerade**, **nicht zu schnell**, **sauberer Ablauf**. Vor jedem Film Takte, Sekunden und jedes Bild der Beispiele vergleichen.
 5. **Anime-Kampf 06 ohne Credits:** `nacht1.sh` läuft (Bilder → Nachbesserung → Texte → 8 Clips), danach weitere Clips, dann `schnitt.py t06.py` (ca. 49 s), prüfen, schicken, Ordner. Alle Stimmen der Block-Filme sind fertig.
 6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
 7. **Schluss-Twist (Wunsch vom 24.12.):** jede neue Geschichte endet mit einer wirklich unerwarteten Wendung, Regeln in `studio/FORMAT.md` („Der Schluss-Twist“), Muster: 128.
