@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 25.12.2026, 02:35 UTC*
+*Zuletzt aktualisiert: 25.12.2026, 03:10 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -20,16 +20,15 @@
 
 ## Fertig
 - **Geschickt:** 008–011 (Deutsch), 012, 013 Teil 1–3, 040, 076, 077, 081 Teil 1 + 2, 085, 093 Teil 1–6, 094 Teil 1–3,
-  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 110 Teil 1 + 2, 111, 112, 113 Teil 1 + 2, 114, 115 Teil 1 + 2, 116–143, 145–153, 160 (alle Englisch, lange in Parts), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
+  095, 096, 098–103, 104 Teil 1–3, 105, 106 Teil 1–3, 107 Teil 1 + 2, 108, 109, 110 Teil 1 + 2, 111, 112, 113 Teil 1 + 2, 114, 115 Teil 1 + 2, 116–157, 160 (alle Englisch, lange in Parts), Krampus-Anime-Clip 1, Probebilder für den 3D-Look.
 - **Maschine:** Animation `studio/anim/`, Geräusche `studio/ton/`, englische Gefühls-Stimme (Chatterbox, „Hörprobe 1“)
   mit gemessenen Wortzeiten, Schnitt mit Teil-Karte, Prüfung für Bewegung und Anfang.
 - Tageslauf auf Englisch, Warteschlange, Serien- und Figuren-Datenbank, Freitagsbericht, 72-Stunden-Suche, Marke.
 
 ## In Arbeit (Reihenfolge)
-0. **Song-Videos zur Playlist des Besitzers (100 Songs):** je Song ein Ball-Video, **ganz ohne Ton**, Titel im Ordner = „Song – Künstler“,
-   eigene verrückte Welt je Song, Aufprälle im Tempo des Songs. Regeln: `studio/baelle/LIES-MICH.md`, Tempo und Ideen: `studio/baelle/songs.json`,
-   Welten: `studio/baelle/welten.c`. Gebaut: 154 Dezember, 155 Twenty Nights, 156 Diamond Ring (Tempo geschätzt), 157 Party's Over, 158 Fallin,
-   159 Surroundings, 161 Take it → rechnen, prüfen, schicken, in den Ordner; danach die nächsten Songs. Lieder selbst nie in die Datei.
+0. **Song-Videos zur Playlist (100 Songs) – Stück für Stück mit dem Besitzer:** stumm, wenige Ringe (8, lang 10), jeder Ring ein Knall, Wasserfall überall.
+   153 Enchanted Waterfall NEU (10 Ringe) am 25.12. geschickt → **Meinung des Besitzers abwarten, vorher keinen anderen Song-Film rechnen.** Danach einzeln:
+   154–164 neu (Welten in `studio/baelle/welten.c`), 165/166 angelegt. Keine eigene Ersatz-Musik (Besitzer: „lass es“). Lieder nie in die Datei.
 1. **Video-Ordner** (`studio/ordner/LIESMICH.md`): EIN Ordner mit allen Videos, der Link bleibt immer gleich; jedes neue Video sofort hinein.
 2. **Texte:** nur noch Titel, kleiner Text, Hashtags – ohne Überschrift und ohne Hinweis-Satz.
 3. **Neue Regeln:** Kämpfe mit mehr Wucht und Wendungen; Pip, der verirrte Postbote, in jeder neuen Block-Geschichte.
@@ -37,7 +36,7 @@
 5. **Anime-Kampf 06 ohne Credits:** `nacht1.sh` läuft (Bilder → Nachbesserung → Texte → 8 Clips), danach weitere Clips, dann `schnitt.py t06.py` (ca. 49 s), prüfen, schicken, Ordner. Alle Stimmen der Block-Filme sind fertig.
 6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
 7. **Schluss-Twist (Wunsch vom 24.12.):** jede neue Geschichte endet mit einer wirklich unerwarteten Wendung, Regeln in `studio/FORMAT.md` („Der Schluss-Twist“), Muster: 128.
-8. **Reihe „Legenden der Welt“** (`studio/legenden/LIES-MICH.md`): 131 Japan bis 142 Dominikanische Republik geschickt; 143 Brasilien, 145 Italien geschickt; 146 China: Stimme läuft, dann fertigstellen. Danach Frankreich, Ägypten, Ghana, Japan 2, Serbien.
+8. **Reihe „Legenden der Welt“** (`studio/legenden/LIES-MICH.md`): 131 Japan bis 142 Dominikanische Republik geschickt; 143 Brasilien, 145 Italien geschickt; 146 China geschickt; 167 Frankreich (Dame Blanche) wird gerechnet. Danach Ägypten; früher geplant: Frankreich, Ägypten, Ghana, Japan 2, Serbien.
 9. **Stimme immer ohne Echo**; El Silbón (130) mit Pfiff im Intro geschickt.
 10. **Keine Kreaturen-Geräusche mehr** (Wunsch 24.12., `mischen.py` lässt sie automatisch weg).
 11. **Die ersten 2 Sekunden** müssen maximal packen (Wunsch 24.12., `FORMAT.md` Abschnitt 4): Prüfbogen vor jedem Rechnen.
