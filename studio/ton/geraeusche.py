@@ -164,6 +164,8 @@ NAMEN = {
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
     "schnee_teppich": "leiser Winter mit Schneeflocken-Funkeln (Teppich, beliebig lang)",
+    "indien_teppich": "eigene Gruselmusik für Indien: schnarrender Bordun, gezogene Sitar-Töne, leise Tabla (Teppich, beliebig lang)",
+    "karibik_teppich": "eigene Gruselmusik für die Karibik: Güira, Tambora und verstimmte Gitarre in Zeitlupe (Teppich, beliebig lang)",
     "grusel_teppich": "eigene Gruselmusik: tiefes Dröhnen, schiefe Streicher, einzelne verstimmte Spieluhr-Töne (Teppich, beliebig lang)",
     "grillen_teppich": "warme Nacht mit Grillen (Teppich, beliebig lang)",
 }
@@ -2611,6 +2613,102 @@ def _grusel_teppich(k, n):
     luft = _kreis_rauschen(rng, n, lambda f: _band(f, 260.0, 0.8))
     luft *= 0.5 + 0.5 * np.tanh(_glatt(rng, n, 0.1, 2))
     return 0.16 * bass + _hall_kreis(0.05 * streicher + 0.12 * uhr, 3.0, 0.7, hell=0.25, samen=93) + 0.05 * luft
+
+
+def _gleitton(von, nach, dauer, teile, ab, tau, beben=0.0):
+    """Gezupfter Ton, der nach ab Sekunden weich von → nach gleitet (Meend der Sitar); teile = Stärke je Oberton."""
+    m = int(dauer * RATE)
+    t = np.arange(m) / RATE
+    g = np.clip((t - ab) / 0.34, 0, 1)
+    g = g * g * (3 - 2 * g)
+    f = von * (nach / von) ** g * (1 + beben * np.sin(2 * np.pi * 5.2 * t) * np.clip((t - ab - 0.4) / 0.5, 0, 1))
+    ph = 2 * np.pi * np.cumsum(f) / RATE
+    y = np.zeros(m)
+    for r, a in enumerate(teile, 1):
+        if r * max(von, nach) < 9000:
+            # höhere Obertöne blühen erst auf und verklingen schneller: das typische Schnarren (Jawari)
+            y += a * np.sin(r * ph) * np.exp(-t / (tau / (1 + 0.16 * r))) * (1 - 0.6 * np.exp(-t / (0.02 * r)))
+    return y * np.clip(t / 0.003, 0, 1) * np.clip((dauer - t) / 0.12, 0, 1)
+
+
+@_teppich("indien_teppich")
+def _indien_teppich(k, n):
+    # Eigene Gruselmusik für Indien (25.12.2026): Bordun wie von einer Tanpura (A – D – D – tiefes D, schnarrend), darüber ganz
+    # selten ein gezogener Sitar-Ton aus D Es Fis G A B Cis und ein leiser, langsamer Tabla-Puls. Keine Melodie, nichts Bekanntes.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    bass = np.zeros((n, 2))
+    for hz, a in ((36.7, 0.3), (73.4, 0.9), (77.8, 0.3), (146.8, 0.3)):
+        for cent, pos in ((-8, -0.4), (8, 0.4)):
+            f = _kreis_hz(hz * 2 ** (cent / 1200), n)
+            bass += _pan(a * (np.sin(2 * np.pi * f * t + rng.uniform(0, 6.28)) + 0.3 * np.sin(4 * np.pi * f * t + rng.uniform(0, 6.28))), pos)
+    bass *= 0.7 + 0.3 * np.tanh(_glatt(rng, n, 0.09, 1))
+    tan = np.zeros((n, 2))
+    jawari = [1.0, 0.75, 0.62, 0.55, 0.5, 0.42, 0.4, 0.3, 0.26, 0.2, 0.17, 0.13, 0.1, 0.08]
+    runden = max(1, round(n / RATE / 4.6))
+    for q in range(runden):
+        for j, (hz, pos) in enumerate(((110.0, -0.5), (146.8, -0.1), (147.1, 0.25), (73.4, 0.5))):
+            i = int((q + (j + rng.uniform(-0.04, 0.04)) / 4) % runden * n / runden) % n
+            _lege_kreis(tan, _gleitton(hz, hz, 4.4, jawari, 9.0, 2.6), i, pos, rng.uniform(0.8, 1.0))
+    sitar = np.zeros((n, 2))
+    reihe = [293.7, 311.1, 370.0, 392.0, 440.0, 466.2, 554.4]
+    hell = [1.0, 0.8, 0.7, 0.45, 0.4, 0.3, 0.22, 0.16, 0.1, 0.07]
+    i, w = int(rng.uniform(0.9, 1.8) * RATE), 4
+    while i < n - 2 * RATE:
+        z = int(np.clip(w + rng.choice([-2, -1, 1, 2]), 0, len(reihe) - 1))
+        z = z if z != w else (w + 1) % len(reihe)
+        _lege_kreis(sitar, _gleitton(reihe[w], reihe[z], 2.6, hell, rng.uniform(0.16, 0.4), 1.0, 0.006), i, rng.uniform(-0.5, 0.5), rng.uniform(0.6, 1.0))
+        w = z
+        i += int(rng.uniform(2.6, 4.8) * RATE)
+    tabla = np.zeros((n, 2))
+    takte = max(1, round(n / RATE / 2.3))
+    for q in range(takte):
+        for ab, art, a in ((0.0, 0, 1.0), (0.375, 1, 0.45), (0.5, 0, 0.55), (0.875, 1, 0.3)):
+            m = int(0.7 * RATE)
+            u = np.arange(m) / RATE
+            if art:                                        # rechte Trommel: kurzer, singender Ton
+                s = np.sin(2 * np.pi * 293.7 * u) * np.exp(-u / 0.16) + 0.5 * np.sin(2 * np.pi * 587.4 * u) * np.exp(-u / 0.08)
+            else:                                          # linke Trommel: tiefer Ton, der nach unten rutscht
+                s = 1.3 * np.sin(2 * np.pi * np.cumsum(62 + 46 * np.exp(-u / 0.09)) / RATE) * np.exp(-u / 0.24)
+            _lege_kreis(tabla, s * np.clip(u / 0.002, 0, 1), int((q + ab) * n / takte) % n, 0.25 if art else -0.15, a)
+    return 0.09 * bass + _hall_kreis(0.075 * tan + 0.17 * sitar + 0.10 * tabla, 2.6, 0.45, hell=0.3, samen=95)
+
+
+@_teppich("karibik_teppich")
+def _karibik_teppich(k, n):
+    # Eigene Gruselmusik für die Karibik (25.12.2026, Dominikanische Republik): der Merengue-Klang in Zeitlupe – Güira (Metall-Reibe),
+    # Tambora (Fell und Rand) und verstimmte Gitarren-Töne in Moll über tiefem, schiefem Bass. Kein fremdes Stück.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    bass = np.zeros((n, 2))
+    for hz, a in ((41.2, 0.3), (82.4, 0.9), (87.3, 0.35), (123.5, 0.4), (164.8, 0.25)):
+        for cent, pos in ((-9, -0.4), (9, 0.4)):
+            f = _kreis_hz(hz * 2 ** (cent / 1200), n)
+            bass += _pan(a * (np.sin(2 * np.pi * f * t + rng.uniform(0, 6.28)) + 0.3 * np.sin(4 * np.pi * f * t + rng.uniform(0, 6.28))), pos)
+    bass *= 0.7 + 0.3 * np.tanh(_glatt(rng, n, 0.09, 1))
+    guira, trommel, git = np.zeros((n, 2)), np.zeros((n, 2)), np.zeros((n, 2))
+    takte = max(1, round(n / RATE / 1.9))
+    for q in range(takte):
+        for ab, lang, a in ((0.0, 0.17, 0.8), (0.25, 0.07, 0.4), (0.375, 0.07, 0.5), (0.5, 0.17, 0.8), (0.75, 0.07, 0.4), (0.875, 0.07, 0.5)):
+            m = int(lang * RATE)
+            u = np.arange(m) / RATE
+            x = np.diff(rng.standard_normal(m + 1)) * (0.45 + 0.55 * (np.sin(2 * np.pi * 95 * u) > 0)) * np.sin(np.pi * u / lang) ** 0.7
+            _lege_kreis(guira, 0.16 * x, int((q + ab) * n / takte) % n, 0.45, a)
+        for ab, art, a in ((0.0, 0, 1.0), (0.5, 1, 0.5), (0.75, 0, 0.6), (0.875, 0, 0.7)):
+            m = int(0.5 * RATE)
+            u = np.arange(m) / RATE
+            s = np.sin(2 * np.pi * 820 * u) * np.exp(-u / 0.018) if art else 1.2 * np.sin(2 * np.pi * np.cumsum(92 + 40 * np.exp(-u / 0.04)) / RATE) * np.exp(-u / 0.17)
+            _lege_kreis(trommel, s * np.clip(u / 0.0015, 0, 1), int((q + ab) * n / takte) % n, -0.35, a)
+    reihe = [329.6, 349.2, 392.0, 466.2, 493.9, 587.3, 659.3]
+    i, alt = int(rng.uniform(0.6, 1.4) * RATE), -1
+    while i < n - RATE:
+        w = int(rng.integers(len(reihe)))
+        w = (w + 1) % len(reihe) if w == alt else w
+        alt = w
+        for d, a in ((0.0, 1.0), (0.24, 0.6)):
+            _lege_kreis(git, _zupfen(rng, reihe[w] / (2 if d else 1) * 2 ** (rng.uniform(-18, 18) / 1200), 2.2, 1.8, 0.5), (i + int(d * RATE)) % n, rng.uniform(-0.5, 0.5), a)
+        i += int(rng.uniform(1.9, 3.8) * RATE)
+    return 0.075 * bass + _hall_kreis(0.17 * guira + 0.085 * trommel + 0.30 * git, 2.6, 0.45, hell=0.3, samen=97)
 
 
 @_teppich("grillen_teppich")
