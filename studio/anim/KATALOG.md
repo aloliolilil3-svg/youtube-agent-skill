@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 85 · Requisit: 427 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 97 · Übergang: 5
+Stand: Ort: 89 · Requisit: 437 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 102 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -422,6 +422,34 @@ Art: **außen** · Standardlicht: `unterwasser` · Aliase: `dragon_palace`, `mee
 
 _keine_
 
+### `dschungelblatt`
+
+Riesenblatt im Dschungel (Oberfläche y 0, etwa 18 m lang, Mitte frei) mit Adern und Tautropfen; ringsum riesige Blätter und Stämme. dunkel = Gefahr (Licht dschungelgefahr).
+
+Art: **außen** · Standardlicht: `dschungellicht` · Aliase: `jungle_leaf` · Kamera bleibt im Raum: x -40…40, y 0.1…40, z -20…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `dunkel` | true/false | `false` | düstere Farben |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Blatt von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `erdnacht`
 
 Die Erde der ersten Menschen bei Nacht: weite, dunkle Hügel mit Kiefern unter dem Sternenhimmel, ohne ein einziges Licht (dazu das Requisit „feuerdorf“). „schnee“ = Winter.
@@ -539,6 +567,65 @@ Art: **außen** · Standardlicht: `tag` · Aliase: `schwimmbad`, `pool`, `bad`
 |---|---|
 | `kiosk_schild` | Schild über dem Kiosk (2.4 × 0.6 m), ohne Text „KIOSK“ |
 | `tafel` | Tafel am Beckenrand (1.0 × 0.7 m), ohne Text „BADEREGELN“ |
+
+### `froschbad`
+
+Badezimmer (7 m breit, Boden y 0, Rückwand z -2) in Mint und Rosa mit Kacheln: Fensterloch in der Rückwand, Mitte [0, 2.35, -2], 2 × 2 m (genau für das Requisit augenfenster bei [0,2.35,-1.95]); links Badewanne mit Schaum und Ente, rechts Waschbecken mit Spiegel. Durch das Loch sieht man Dschungel. nacht = dunkel draußen.
+
+Art: **außen** · Standardlicht: `froschlicht` · Aliase: `glass_bathroom` · Kamera bleibt im Raum: x -3.2…3.2, y 0.1…4.2, z -1.6…16
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | draußen dunkel |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Bad von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `froschstadt`
+
+Stadt im Glasfrosch: hellrosa Boden mit Pflaster (y 0), links und rechts durchsichtige Glashäuser, in denen man Möbel und Leute sieht, darüber die gewölbte grüne Glashaut, hinten schlägt das riesige Herz; draußen Dschungel. Mitte frei (x -2.4 bis 2.4). rot = Haut leuchtet rot (0–1). haeuser aus = freier Platz. schatten = dunkler Dschungel draußen.
+
+Art: **außen** · Standardlicht: `froschlicht` · Aliase: `glass_frog_town` · Kamera bleibt im Raum: x -20…20, y 0.1…20, z -20…30
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `rot` | Zahl (≥ 0, ≤ 1) | `0` | Haut leuchtet rot |
+| `haeuser` | true/false | `true` | Glashäuser |
+| `herz` | true/false | `true` | großes Herz hinten |
+| `dunkel` | true/false | `false` | dunkler Dschungel draußen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `fuenfgipfelberg`
 
@@ -1633,6 +1720,32 @@ Art: **innen** · Standardlicht: `lebens_studio` · Aliase: `cartoon_living_room
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | ins Zimmer |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `leberraum`
+
+Innen in der Leber (12 m breit, Boden y 0, Rückwand z -5): warme rotbraune Wände mit runden Polstern, oben Balken und eine hängende Glühlampe, die wackelt. Mitte frei.
+
+Art: **außen** · Standardlicht: `leberlicht` · Aliase: `inside_the_liver` · Kamera bleibt im Raum: x -6…6, y 0.1…7, z -4…16
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Raum von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3410,6 +3523,18 @@ Zwei Aufzug-Schiebetüren im Rahmen (fahren mit „oeffnen“ auseinander). · G
 | `farbe` | Farbe | `#b9c0c8` | Stahl |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = offen (animiert: Effekt „oeffnen“) |
 
+### `augenfenster`
+
+Badfenster (1.9 × 1.9 m, Mitte y 0, Rahmen bei z 0) und dahinter das riesige gelbe Schlangenauge, das hereinstarrt und umherschaut. oeffnen = das Auge geht auf. bon = Kassenzettel mit $3.00 klebt an der Scheibe. blickx/blicky. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `window_eye`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | Auge offen |
+| `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick |
+| `blicky` | Zahl (≥ -1, ≤ 1) | `0` | Blick |
+| `sucht` | true/false | `false` | Auge wandert hin und her |
+| `bon` | true/false | `false` | Rechnung an der Scheibe |
+
 ### `augenpaar`
 
 Zwei leuchtende Augen, die im Dunkeln aufgehen (Effekt „oeffnen“; schließen mit zu=true = blinzeln). Ursprung = Mitte zwischen den Augen, schauen nach +Z. · Größe ≈ 0.7 m · Halten: mit einer Hand · Aliase: `eyes_in_the_dark`
@@ -3509,6 +3634,15 @@ Großer, eckiger Parkbaum mit einem schweren Ast, der zur Seite (+X) ragt – kn
 | `wind` | Zahl (≥ 0, ≤ 2) | `0.5` | wie stark sich Krone und Ast im Wind wiegen (0 = still) |
 | `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der auch der Wind stillsteht (Zeit angehalten; 0 = nie) |
 | `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der er wieder weht (0 = bleibt still) |
+
+### `beerenkostuem`
+
+Beeren-Kostüm für ein Kind (1.25 m): pralle rote Kugel um den Körper, Kopf schaut oben heraus (Kugelmitte y 0.44), darüber ein grüner Blätterkranz. Figur genau auf die gleiche Stelle setzen. oeffnen = plumpst von oben herunter. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `berry_costume`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | 1 = angezogen |
+| `farbe` | Farbe | `#f0203a` | Beere |
 
 ### `berghammer`
 
@@ -3800,6 +3934,15 @@ Einkaufswagen aus Draht mit rotem Griff. · Größe ≈ 1.05 m · Halten: mit be
 | `farbe` | Farbe | `#c8ccd4` | Draht |
 | `griff` | Farbe | `#e0403a` | Griff |
 
+### `einklo`
+
+Weißes Klo (1.15 m hoch, Fuß y 0, Blick +Z) mit Spülkasten. nummer = Wartenummer auf einem Schild darüber. oeffnen = Deckel klappt hoch. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `one_toilet`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `nummer` | Text | "" | Schild darüber (leer = keins) |
+
 ### `einladung`
 
 Große Einladungskarte (2.4 × 2.9 m, Mitte y 1.6, Blick +Z): PARTY! 12 friends, Krone, Kuchen. oeffnen = klappt mit Schwung auf. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `invitation`
@@ -3828,6 +3971,22 @@ Schwerer Eisenriegel für die Hüttentür (Ursprung = Mitte des Riegels, Blick +
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `hand` | true/false | `true` | Hand schiebt |
 | `haut` | Farbe | `#c98e64` | Hautfarbe |
+
+### `eisschlange`
+
+Kopf der lila Riesen-Schlange (3 m breit, Mitte y 0, Blick +Z), Hals schwingt nach hinten oben und ringelt sich weg. treibt maul: das Maul klappt riesig auf und drinnen steht ein kleiner beleuchteter Eisladen mit Kasse und Schild ICE CREAM; zunge: gespaltene Zunge schnellt nach vorn und leckt; augen: Augen gehen auf. muetze = Papierhut vom Eismann. miene. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `ice_cream_snake`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `treibt` | `nichts` \\| `maul` \\| `zunge` \\| `augen` | `nichts` | was oeffnen steuert |
+| `miene` | `wach` \\| `zu` \\| `boese` \\| `froh` \\| `traurig` | `boese` | Augen |
+| `maul` | Zahl (≥ 0, ≤ 1) | `0` | Grundwert Maul |
+| `muetze` | true/false | `false` | Papierhut |
+| `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick |
+| `laenge` | Zahl (≥ 0.5, ≤ 8) | `2.4` | Zungenlänge |
+| `laden` | true/false | `true` | Eisladen im Maul (aus = nur dunkler Schlund) |
+| `scheibe` | true/false | `false` | Glasscheibe vor der Schlange, die Zunge klebt innen dran und hinterlässt nasse Spuren |
 
 ### `eiswagen`
 
@@ -3876,6 +4035,16 @@ Farbbrett einer Hauptfigur (0.92 × 0.64 m, Mitte y 0, Blick +Z). oeffnen = klap
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `muster` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe vorher |
 | `nach` | `natur` \\| `sand` \\| `koralle` \\| `schach` \\| `fels` \\| `disco` \\| `streifen` \\| `punkte` \\| `blau` \\| `tinte` \\| `rosa` \\| `maul` \\| `auge` \\| `gruen` \\| `zebra` \\| `dame` \\| `welle` \\| `bauch` \\| `puffer` | `natur` | Farbe nachher |
+
+### `farbeimer`
+
+Farbeimer (0.6 m hoch, Fuß y 0) voll bunter Farbe, die über den Rand läuft, mit Pinsel darin. text = Aufschrift. oeffnen = Farbe spritzt hoch. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `paint_bucket`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | Farbe | `#f0203a` | Farbe |
+| `text` | Text | `RED` | Aufschrift |
 
 ### `felsgang`
 
@@ -4209,6 +4378,21 @@ Kopf der Riesen-Giraffe ganz nah (4 m breit, Mitte y 0, Blick +Z) mit Hals nach 
 | `blicky` | Zahl (≥ -1, ≤ 1) | `0` | Blick nach unten (-) / oben (+) |
 | `licht` | Zahl (≥ 0, ≤ 1) | `0` | Fenster leuchten |
 | `stadt` | true/false | `true` | Villen und Schule |
+
+### `glasfrosch`
+
+Durchsichtiger Riesenfrosch (5 m breit, 3.2 m hoch, sitzt, Füße y 0, Blick +Z): Glashaut, goldene Augen, im Bauch schlägt das Herz, die Leber glänzt wie ein Spiegel und viele winzige rote Leute wuseln herum. treibt schlaf: Augen zu, alle Roten laufen in die Leber und der Frosch wird fast unsichtbar; rot: er leuchtet rot wie eine Lampe; augen: Augen gehen auf. punkt = ein einzelner roter Punkt (Tim) bleibt draußen und blinkt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `glass_frog`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `treibt` | `nichts` \\| `schlaf` \\| `rot` \\| `augen` | `nichts` | was oeffnen steuert |
+| `miene` | `wach` \\| `muede` \\| `zu` \\| `schock` | `wach` | Augen |
+| `schlaf` | Zahl (≥ 0, ≤ 1) | `0` | Grundwert: 1 = schläft, durchsichtig |
+| `rot` | Zahl (≥ 0, ≤ 1) | `0` | Grundwert: 1 = leuchtet rot |
+| `punkt` | true/false | `false` | Tim als roter Punkt |
+| `menge` | ganze Zahl (≥ 0, ≤ 500) | `260` | rote Leute |
+| `farbe` | Farbe | `#7ddc4a` | Hautfarbe |
 
 ### `glockenritter`
 
@@ -5558,6 +5742,16 @@ Ein großer Tannenzweig quer im Bild (2.6 m breit) mit einer Kugel. oeffnen = Zi
 | `kugel` | Farbe | `#e2342d` | Kugel |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | gezogen |
 
+### `leberhaus`
+
+Das Haus LIVER (7 m breit, 5 m hoch, Fuß y 0, Tür +Z): bohnenförmig, außen lauter glänzende Spiegelkacheln, großes Leuchtschild, breite Doppeltür. oeffnen = Türen gehen auf, drinnen warmes Licht. glitzer = wandernder Glanz. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `liver_house`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `glitzer` | true/false | `true` | Glanz wandert |
+| `schild` | true/false | `true` | Schild LIVER |
+
 ### `leerbuch`
 
 Goldenes heiliges Buch (1.2 m breit), zum Betrachter geneigt; „oeffnen“ blättert durch: 0 = zu und glänzend, 1 = offen, alle Seiten schneeweiß und leer, eine kleine Motte fliegt heraus. · Größe ≈ 1.2 m · Halten: mit beiden Händen · Aliase: `empty_book`
@@ -5616,6 +5810,15 @@ Große rosa Lotusblüte auf einem Seerosenblatt (Ø etwa 1.6 m). „offen“ 0 =
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `1` | wie weit offen |
 | `blatt` | true/false | `true` | grünes Seerosenblatt darunter |
+
+### `luftpaket`
+
+Durchsichtiges Paket voller Luft (0.9 × 0.7 m, Mitte y 0) mit Aufschrift AIR und 0 KG; wackelt leicht. zahl = Stapel übereinander. Über den Kopf einer Figur setzen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `air_package`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `zahl` | ganze Zahl (≥ 1, ≤ 8) | `1` | gestapelt |
 
 ### `lutscher`
 
@@ -6414,6 +6617,23 @@ Roter Brief der Götter wie unser Vorschaubild: dunkelroter Umschlag mit Goldkan
 | `papier` | Farbe | `#f6e7c6` | Karte im Brief |
 | `textfarbe` | Farbe | `#7d0f15` | Schrift auf der Karte |
 
+### `rotmenge`
+
+Menge Leute in Rot (1.7 m, Füße y 0, Blick +Z). modus reihe: stehen in versetzten Reihen (breite × tiefe, Ursprung = vordere Mitte, nach hinten); stapel: eng übereinander gequetscht bis hoehe; rennt: laufen mit tempo in Blickrichtung +X durch den Bereich. oeffnen: treibt sprung = alle springen gleichzeitig hoch; rein = alle laufen in den Punkt [0,0,-tiefe] und verschwinden; raus = kommen von dort heraus. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `red_crowd`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 400) | `40` | Leute |
+| `breite` | Zahl (≥ 1, ≤ 40) | `6` | Breite |
+| `tiefe` | Zahl (≥ 0.5, ≤ 40) | `4` | Tiefe |
+| `hoehe` | Zahl (≥ 1, ≤ 20) | `4` | Stapelhöhe |
+| `modus` | `reihe` \\| `stapel` \\| `rennt` | `reihe` | Anordnung |
+| `treibt` | `sprung` \\| `rein` \\| `raus` | `sprung` | was oeffnen steuert |
+| `tempo` | Zahl (≥ -20, ≤ 20) | `4` | Lauftempo |
+| `gesicht` | `froh` \\| `gequetscht` \\| `panik` | `froh` | Gesicht |
+| `sprung` | Zahl (≥ 0.2, ≤ 6) | `1.6` | Sprunghöhe |
+
 ### `rotstift`
 
 Großer roter Buntstift (≈ 0.42 m) mit Goldring und Radiergummi – „aufrecht“ getragen (Spitze oben), zum „zeichnen“ geneigt (Spitze unten vorn), „liegend“ oder in der „faust“ (Stummel zeigen: Spitze ragt oben aus der Hand); kurz mit fester „dicke“ = abgenutzter Stummel. · Größe ≈ 0.42 m · Halten: mit einer Hand · Aliase: `roter_stift`, `zauberstift`
@@ -7176,6 +7396,15 @@ Gestohlene Stimmen: leuchtende Schallbalken in Sprechblasen fliegen vom Ursprung
 | `bogen` | Zahl (≥ -4, ≤ 8) | `1.4` | Bogenhöhe |
 | `farbig` | true/false | `true` | bunt |
 | `farbe` | Farbe | `#3af0c8` | Farbe, wenn nicht bunt |
+
+### `stinkschuh`
+
+Uralter Riesenschuh (1.2 m lang, Sohle y 0, Spitze +Z) mit Loch, aus dem ein Zeh schaut, und grünen Stinkwolken. oeffnen = der Gestank steigt hoch und breitet sich aus. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `stinky_shoe`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | Farbe | `#8a5a34` | Leder |
 
 ### `strassenkante`
 
@@ -12238,12 +12467,16 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `backhimmel` | Über den Wolken: violettblauer Sternenhimmel, warmes Ofenlicht, weiche Schatten. | – |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
 | `drachenregen` | Erster Regen: kühles, helles Blaugrün, alles frisch und satt. | – |
+| `dschungelgefahr` | Schatten im Dschungel: dunkelgrün-blau, hartes Seitenlicht. | – |
+| `dschungellicht` | Sattes Grün, warme Sonne von schräg hinten. | – |
 | `duerretag` | Dürre: heißer heller Tag, blassgelber Himmel, trockenes Licht. | – |
 | `erinnerung` | Rückblick wie eine Erinnerung: warmes, weiches Licht, verblasste Farben, goldener Schimmer und starke Vignette – man sieht sofort, dass das früher war (am schönsten mit dem Übergang „weissblende“). | `rueckblick`, `flashback` |
 | `ewigkeit` | Am Ende des Himmels: zartes Gold und Lavendel, überall sanftes Licht (große Hand, fünf Säulen). | – |
 | `finsternis` | Alle Lampen der Stadt sind aus: fast schwarz, nur Leuchtkanten; Gesichter bleiben erkennbar. | – |
 | `flickdunkel` | Werkstatt, Licht aus: blaues Fensterlicht, noch gut lesbar. | – |
 | `flicklicht` | Gemütliche Werkstatt am Abend: warmes Lampenlicht, Gesichter hell. | – |
+| `froschlicht` | Im Glasfrosch: hell, limettengrün, freundlich. | – |
+| `froschrot` | Der Glasfrosch leuchtet rot wie eine Lampe. | – |
 | `frostnacht` | Die Nacht von Black Frost: schwarzblauer Himmel, kaltes Mondlicht, Gesichter gut lesbar. | – |
 | `gaehnnacht` | The Yawn ist da: violette Nacht, alles schläfrig und unheimlich, Gesichter gut lesbar. | – |
 | `goldene_stunde` | Warmes, tiefes Sonnenlicht, lange weiche Schatten, cremiger Himmel (Standard-Look). | `golden_hour`, `golden` |
@@ -12271,6 +12504,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `lebens_studio` | Trickfilm-Studio: weiches warmes Hauptlicht von links vorn, kühle Kante von hinten, klare Farben (Lebenstipps in 3D). | `studio_film` |
 | `lebens_studio_dunkel` | Trickfilm-Studio, dramatisch: dunkles Blauviolett, hartes Licht von unten rechts – für fiese Momente. | `studio_boese` |
 | `lebens_wintertag` | Trickfilm-Studio, Wintermorgen: tiefe warme Sonne, blaue Schatten, blauer Himmel. | `studio_winter` |
+| `leberlicht` | In der Leber: warmes, dunkles Rotbraun, eine Lampe. | – |
 | `llanogrusel` | Wie llanonacht, aber fast schwarz: Mond im Rücken, nur kaltes Streiflicht auf der Gestalt. | – |
 | `llanonacht` | Vollmondnacht auf dem Land: schwarzblauer Himmel, kaltes Mondlicht, Gesichter lesbar, dunkler Dunst. | – |
 | `mantellicht` | Warmes Laternenlicht mitten in der Nacht: der Blick in den Mantel des Pfeifers (geborgen, golden), hinten violette Nacht. | – |

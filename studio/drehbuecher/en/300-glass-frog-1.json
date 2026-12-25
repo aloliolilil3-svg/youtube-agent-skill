@@ -1,0 +1,2257 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our House Is See-Through 🐸 Part 1",
+ "geschichte": "en/300-glass-frog-1",
+ "zufall": 3001,
+ "figuren": {
+  "lia": {
+   "name": "Lia",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zoepfe",
+   "haarfarbe": "dunkelbraun",
+   "oberteil": "#e8262e",
+   "motiv": "herz",
+   "motivfarbe": "weiss",
+   "hose": "#8a1a2a",
+   "schuhe": "weiss"
+  },
+  "bob": {
+   "name": "Uncle Bob",
+   "haut": "hell",
+   "haare": "glatze",
+   "oberteil": "#ff5a5a",
+   "aermel": "lang",
+   "motiv": "punkte",
+   "motivfarbe": "weiss",
+   "hose": "#ff5a5a",
+   "extras": [
+    "bart",
+    "schnurrbart"
+   ]
+  },
+  "tim": {
+   "name": "Tim",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "topfschnitt",
+   "haarfarbe": "#f0b93a",
+   "oberteil": "#e8262e",
+   "motiv": "eis",
+   "motivfarbe": "weiss",
+   "hose": "#c81428",
+   "schuhe": "gelb",
+   "extras": [
+    "kappe"
+   ],
+   "extra_farbe": "rot"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "froschbad",
+    "nacht": false
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      -0.62,
+      0,
+      1.5
+     ],
+     "ausdruck": "schock",
+     "richtung": 22
+    }
+   },
+   "requisiten": [
+    {
+     "id": "af",
+     "typ": "augenfenster",
+     "pos": [
+      0,
+      2.35,
+      -1.95
+     ],
+     "offen": 1,
+     "sucht": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "zappeln",
+     "von": 0.03,
+     "dauer": 1.1,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT CAN SEE ME!!",
+     "von": 0.05,
+     "bis": 1.34,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.85,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.72,
+       -1
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S01~bathroom-0.05",
+   "ort": {
+    "name": "froschbad",
+    "nacht": false
+   },
+   "licht": "froschlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "af",
+     "typ": "augenfenster",
+     "pos": [
+      0,
+      2.35,
+      -1.95
+     ],
+     "offen": 1,
+     "blickx": -0.4,
+     "blicky": -0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT IS AN EYE",
+     "von": "S01~bathroom",
+     "bis": 2.2,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.2,
+       4.3
+      ],
+      "blick": [
+       0,
+       2.3,
+       -2
+      ],
+      "fov": 44,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frosch",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "dschungelblatt",
+    "dunkel": false
+   },
+   "licht": "dschungellicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "glasfrosch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A GLASS FROG",
+     "von": "S02~glass-0.15",
+     "bis": 4.73,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.4,
+       6.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "pos_ende": [
+       2.6,
+       3.6,
+       11
+      ],
+      "blick_ende": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "sehen",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "froschstadt"
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO WALLS",
+     "von": "S03~everything-0.2",
+     "bis": 6.34,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.5,
+       10
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "froschstadt"
+   },
+   "licht": "froschlicht",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE",
+     "von": "S04-0.1",
+     "bis": 7.45,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       2.6,
+       7.2
+      ],
+      "blick": [
+       -3.4,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hausi",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "froschstadt"
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sc",
+     "typ": "schild",
+     "pos": [
+      0.5,
+      0.62,
+      3.0
+     ],
+     "text": "2+2=5",
+     "breite": 0.8,
+     "hoehe": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOMEWORK",
+     "von": "S05-0.1",
+     "bis": 8.56,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.12,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pyjama",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "froschstadt"
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "bob": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bob",
+     "was": "panikarme",
+     "von": "S06~uncle's",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UNCLE BOB'S PAJAMAS",
+     "von": "S06~my-0.03",
+     "bis": 10.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rot",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "froschstadt",
+    "haeuser": false
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rm",
+     "typ": "rotmenge",
+     "pos": [
+      0,
+      0,
+      1.9
+     ],
+     "offen": 0,
+     "anzahl": 60,
+     "breite": 8,
+     "tiefe": 8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "winken",
+     "von": "S07~red-0.3",
+     "dauer": 1.1,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL IN RED",
+     "von": "S07~red-0.15",
+     "bis": 11.88,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       1
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blut",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "dschungelblatt",
+    "dunkel": false
+   },
+   "licht": "dschungellicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "glasfrosch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "menge": 420
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE ARE THE BLOOD",
+     "von": "S08~blood-0.2",
+     "bis": 13.91,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.4,
+       6.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "luft",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "froschstadt"
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 8
+    },
+    "bob": {
+     "pos": [
+      0.75,
+      0,
+      2.6
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": -8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lp",
+     "typ": "luftpaket",
+     "pos": [
+      -0.55,
+      1.72,
+      3.2
+     ],
+     "offen": 0
+    },
+    {
+     "id": "lp2",
+     "typ": "luftpaket",
+     "pos": [
+      0.75,
+      2.35,
+      2.6
+     ],
+     "offen": 0,
+     "zahl": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE CARRY AIR",
+     "von": "S09~air-0.3",
+     "bis": 16.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7cc0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.9,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.65,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichts",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "froschstadt"
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lp",
+     "typ": "luftpaket",
+     "pos": [
+      0,
+      1.95,
+      2.6
+     ],
+     "offen": 0,
+     "groesse": 1.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "jubeln",
+     "von": "S10-0.03",
+     "dauer": 1.2,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S10~nothing",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      1.6,
+      3.4
+     ],
+     "farbe": "#c8f0ff",
+     "anzahl": 50,
+     "radius": 0.9
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZERO KILOS",
+     "von": "S10~nothing-0.1",
+     "bis": 17.53,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.55,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meckern",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "froschstadt"
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "bob": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lp",
+     "typ": "luftpaket",
+     "pos": [
+      0,
+      2.38,
+      3.2
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bob",
+     "was": "zappeln",
+     "von": "S11-0.03",
+     "dauer": 1.6,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY BACK!!",
+     "von": "S11~complains-0.35",
+     "bis": 19.45,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.85,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.65,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muede",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "dschungelblatt",
+    "dunkel": false
+   },
+   "licht": "dschungellicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "glasfrosch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "Zzz...",
+     "von": "S12~sleepy-0.25",
+     "bis": 21.04,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7cc0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       2.6,
+       6.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       0.5
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "froschstadt"
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rm",
+     "typ": "rotmenge",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "modus": "rennt",
+     "anzahl": 54,
+     "breite": 15,
+     "tiefe": 4,
+     "tempo": 7,
+     "gesicht": "panik"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "zappeln",
+     "von": "S13-0.05",
+     "dauer": 1.3,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN!!!",
+     "von": "S13~runs-0.3",
+     "bis": 22.59,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.35,
+       2
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einhaus",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "froschstadt",
+    "haeuser": false
+   },
+   "licht": "froschlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lh",
+     "typ": "leberhaus",
+     "pos": [
+      0,
+      0,
+      -5.2
+     ],
+     "offen": 1
+    },
+    {
+     "id": "rm",
+     "typ": "rotmenge",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "anzahl": 60,
+     "breite": 5.5,
+     "tiefe": 6.6,
+     "treibt": "rein"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rm",
+     "von": "S14-0.05",
+     "dauer": 1.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE HOUSE",
+     "von": "S14~one-0.1",
+     "bis": 24.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.6,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       -3
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leber",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "froschstadt",
+    "haeuser": false
+   },
+   "licht": "froschlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "lh",
+     "typ": "leberhaus",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S15~liver",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE LIVER",
+     "von": "S15~liver-0.15",
+     "bis": 25.24,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.0,
+       6.4
+      ],
+      "blick": [
+       0,
+       2.5,
+       -4
+      ],
+      "fov": 48,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spiegel",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "froschstadt",
+    "haeuser": false,
+    "herz": false
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      -0.2,
+      0,
+      1.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "lh",
+     "typ": "leberhaus",
+     "pos": [
+      -1.2,
+      0,
+      -3.2
+     ],
+     "offen": 0,
+     "schild": false,
+     "richtung": 14
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S16~mirrors",
+     "dauer": 1.6,
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "farbe": "#ffffff",
+     "anzahl": 60,
+     "radius": 2.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MIRRORS",
+     "von": "S16~mirrors-0.15",
+     "bis": 27.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#dff4ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       1.8,
+       6.4
+      ],
+      "blick": [
+       -0.3,
+       2.0,
+       -1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "dschungelblatt",
+    "dunkel": false
+   },
+   "licht": "dschungellicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "glasfrosch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "treibt": "schlaf"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gf",
+     "von": "S17~nobody-0.1",
+     "dauer": 1.14,
+     "weit": 0.85,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3… 2… 1…",
+     "von": "S17~nobody-0.1",
+     "bis": 29.04,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.6,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "dschungelblatt",
+    "dunkel": false
+   },
+   "licht": "dschungellicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "glasfrosch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schlaf": 1,
+     "miene": "zu",
+     "menge": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S18~gone",
+     "dauer": 0.77,
+     "pos": [
+      0,
+      1.6,
+      1
+     ],
+     "farbe": "#d8ffb0",
+     "anzahl": 70,
+     "radius": 1.8
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GONE",
+     "von": "S18~gone-0.1",
+     "bis": 30.56,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.0,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "voll",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "leberraum"
+   },
+   "licht": "leberlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rm",
+     "typ": "rotmenge",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "modus": "stapel",
+     "anzahl": 150,
+     "breite": 9,
+     "hoehe": 6.4,
+     "gesicht": "gequetscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 OUT OF 10 PEOPLE",
+     "von": "S19-0.1",
+     "bis": "S19~one-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 HOUSE",
+     "von": "S19~one-0.1",
+     "bis": 33.41,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.6,
+       8.4
+      ],
+      "blick": [
+       0,
+       2.6,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klo",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "leberraum"
+   },
+   "licht": "leberlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      -0.72,
+      0,
+      2.7
+     ],
+     "ausdruck": "panik",
+     "richtung": 22
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "einklo",
+     "pos": [
+      0.5,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "nummer": "NO. 3,599"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "zappeln",
+     "von": "S20-0.05",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 TOILET",
+     "von": "S20~one-0.1",
+     "bis": 34.93,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.8,
+       10.0
+      ],
+      "blick": [
+       0.05,
+       1.45,
+       2.4
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "achsel",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "leberraum"
+   },
+   "licht": "leberlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      -0.42,
+      0,
+      3.3
+     ],
+     "ausdruck": "ekel",
+     "richtung": 8
+    },
+    "bob": {
+     "pos": [
+      0.3,
+      0,
+      3.0
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rm",
+     "typ": "rotmenge",
+     "pos": [
+      0,
+      0,
+      1.7
+     ],
+     "offen": 0,
+     "modus": "stapel",
+     "anzahl": 110,
+     "breite": 8,
+     "hoehe": 5,
+     "gesicht": "gequetscht"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bob",
+     "was": "faust_heben",
+     "von": "S21~my-0.05",
+     "dauer": 2.0,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY FACE →",
+     "von": "S21~face-0.1",
+     "bis": "S21~armpit-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ARMPIT",
+     "von": "S21~armpit-0.12",
+     "bis": 37.56,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.45,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       3
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwiebel",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "leberraum"
+   },
+   "licht": "leberlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      -0.42,
+      0,
+      3.3
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 8
+    },
+    "bob": {
+     "pos": [
+      0.38,
+      0,
+      2.9
+     ],
+     "ausdruck": "frech",
+     "richtung": -6
+    }
+   },
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S22-0.05",
+     "dauer": 1.14,
+     "pos": [
+      -0.1,
+      1.3,
+      3.5
+     ],
+     "farbe": "#a8e84a",
+     "anzahl": 110,
+     "radius": 1.0
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONIONS.",
+     "von": "S22~onions-0.15",
+     "bis": 38.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#b8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.5,
+       7.4
+      ],
+      "blick": [
+       -0.05,
+       1.25,
+       3.1
+      ],
+      "fov": 38,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwoelf",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "leberraum"
+   },
+   "licht": "leberlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rm",
+     "typ": "rotmenge",
+     "pos": [
+      0,
+      0,
+      1.7
+     ],
+     "offen": 0,
+     "modus": "stapel",
+     "anzahl": 110,
+     "breite": 8,
+     "hoehe": 5,
+     "gesicht": "gequetscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "12 HOURS",
+     "von": "S23~twelve-0.15",
+     "bis": 40.65,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7.3
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehlt",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "leberraum"
+   },
+   "licht": "leberlicht",
+   "figuren": {
+    "bob": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "rm",
+     "typ": "rotmenge",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "anzahl": 40,
+     "breite": 7,
+     "tiefe": 5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bob",
+     "was": "winken",
+     "von": "S24~we",
+     "dauer": 1.4,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3,598… 3,599…",
+     "von": "S24~today-0.1",
+     "bis": 42.7,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fehlt",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "leberraum"
+   },
+   "licht": "leberlicht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S25~missing",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE IS MISSING",
+     "von": "S25~one-0.1",
+     "bis": 44.28,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.3,
+       7.3
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.4
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tim",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "froschstadt"
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "tim": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tim",
+     "was": "winken",
+     "von": "S26~tim-0.3",
+     "dauer": 1.2,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TIM",
+     "von": "S26~tim-0.1",
+     "bis": 45.5,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       1.35,
+       7.4
+      ],
+      "blick": [
+       0,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "draussen",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "froschstadt",
+    "haeuser": false
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "tim": {
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL OUTSIDE",
+     "von": "S27~still-0.1",
+     "bis": 47.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.2,
+       7
+      ],
+      "blick": [
+       0,
+       1.1,
+       1
+      ],
+      "pos_ende": [
+       0.1,
+       5.2,
+       13
+      ],
+      "blick_ende": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "hellrot",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "dschungelblatt",
+    "dunkel": false
+   },
+   "licht": "dschungellicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "glasfrosch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schlaf": 1,
+     "miene": "zu",
+     "menge": 0,
+     "punkt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRIGHT RED",
+     "von": "S28~bright-0.1",
+     "bis": 48.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       2.0,
+       6.0
+      ],
+      "blick": [
+       0.5,
+       1.4,
+       0.6
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eis",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "froschstadt"
+   },
+   "licht": "froschlicht",
+   "figuren": {
+    "tim": {
+     "pos": [
+      -0.1,
+      0,
+      3.2
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ei",
+     "typ": "eis",
+     "pos": [
+      0.42,
+      0.72,
+      3.5
+     ],
+     "groesse": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S29~ice",
+     "dauer": 0.9,
+     "pos": [
+      0.4,
+      1,
+      3.6
+     ],
+     "farbe": "#ffd0e8",
+     "anzahl": 40,
+     "radius": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ICE CREAM?!",
+     "von": "S29~ice-0.1",
+     "bis": 49.7,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.15000000000000002,
+       1.25,
+       6.9
+      ],
+      "blick": [
+       0.05,
+       0.84,
+       3.2
+      ],
+      "fov": 38,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlange",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "dschungelblatt",
+    "dunkel": true
+   },
+   "licht": "dschungelgefahr",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "es",
+     "typ": "eisschlange",
+     "pos": [
+      0,
+      2.5,
+      0
+     ],
+     "offen": 0,
+     "treibt": "augen",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "es",
+     "von": "S30~woke-0.15",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S30~woke",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A SNAKE",
+     "von": "S30~snake-0.12",
+     "bis": 52.56,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d9a0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.8,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.8,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "punkt",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "dschungelblatt",
+    "dunkel": true
+   },
+   "licht": "dschungelgefahr",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "glasfrosch",
+     "pos": [
+      -0.7,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "schlaf": 1,
+     "miene": "zu",
+     "menge": 0,
+     "punkt": true,
+     "groesse": 0.6
+    },
+    {
+     "id": "es",
+     "typ": "eisschlange",
+     "pos": [
+      1.3,
+      4.3,
+      -4.4
+     ],
+     "offen": 0,
+     "miene": "boese",
+     "blickx": -0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE RED DOT",
+     "von": "S31~one-0.1",
+     "bis": 55.24,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.9,
+       9.6
+      ],
+      "blick": [
+       0.1,
+       2.6,
+       -0.5
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "winkt",
+   "von": "S32-0.1",
+   "ort": {
+    "name": "froschstadt",
+    "dunkel": true
+   },
+   "licht": "dschungelgefahr",
+   "figuren": {
+    "tim": {
+     "pos": [
+      -0.15,
+      0,
+      3.2
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ei",
+     "typ": "eis",
+     "pos": [
+      -0.62,
+      0.72,
+      3.45
+     ],
+     "groesse": 1.4
+    },
+    {
+     "id": "es",
+     "typ": "eisschlange",
+     "pos": [
+      0.3,
+      6.0,
+      -9
+     ],
+     "offen": 0,
+     "miene": "wach",
+     "groesse": 1.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tim",
+     "was": "winken",
+     "von": "S32-0.03",
+     "dauer": 3.4,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIIII!",
+     "von": "S32~waved-0.15",
+     "bis": "S32.ende+1.0",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TIM. NO.",
+     "von": "S32.ende+1.2",
+     "bis": "S32.ende+3.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       9.0
+      ],
+      "blick": [
+       0.05,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
