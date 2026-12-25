@@ -122,7 +122,7 @@ static void film_ringe(void) { grund((C){ .05f, .02f, .10f }, (C){ .006f, .003f,
 
 /* ---------- 153: Jeder Ring macht den Neon-Wasserfall größer; jeder Aufprall liegt im Takt (BPM) ---------- */
 static float BPM = 155;
-static C FALLF(float i) { return hsv(.47f + i * .0195f, .72f, 1); }
+static C (*FFARBE)(float); static C FALLF(float i) { if (FFARBE) return FFARBE(kl(i / 24)); return hsv(.47f + i * .0195f, .72f, 1); }
 /* Wasserfall: br = halbe Breite, kr = Kraft, unten = Wasserspiegel */
 static void fall(float t, float br, float kr, float unten, float ton_) { static float am[W], sp[W], ph[W], a2[W]; static int da = 0; if (!da) { da = 1; unsigned s = 77; for (int i = 0; i < W; i++) { s = s * 1103515245 + 12345; am[i] = (s >> 16 & 255) / 255.f; s = s * 1103515245 + 12345; sp[i] = (s >> 16 & 255) / 255.f; s = s * 1103515245 + 12345; ph[i] = (s >> 16 & 255) / 40.f; s = s * 1103515245 + 12345; a2[i] = (s >> 16 & 255) / 255.f; } }
   for (int i = 0; i < W; i++) { float rand = 1 - kl((fabsf(i - 540.f) - br * .55f) / (br * .45f)); if (rand <= 0) continue; int k = i / 7; float w = (i - k * 7 + .5f) / 7, qu = 1 - fabsf(w * 2 - 1) * .75f, A = am[k] * am[k] * qu, v1 = 9 + 9 * sp[k], v2 = 16 + 10 * a2[k]; C c = mix(FALLF(ton_ + 5 * a2[k]), FALLF(ton_ + 14), sp[k] * .5f); if (a2[k] > .82f) c = mix(c, WEISS, .6f);
