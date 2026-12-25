@@ -1,4 +1,4 @@
-// TOO INVOLVED (Nobu Woods) – Part des Besitzers, zu jedem gesungenen Wort ein Bild (87,5 BPM). Zeiten gemessen am ersten Clip; der gültige Clip beginnt V Sekunden früher und endet nach 15,0 s. Stumm, kein Text im Bild außer dem Titel.
+// TOO INVOLVED (Nobu Woods) – Part des Besitzers, zu jedem gesungenen Wort ein Bild (87,5 BPM). Zeiten gemessen am ersten Clip; der gültige Clip beginnt V Sekunden früher und endet nach 14,85 s. Stumm, kein Text im Bild außer dem Titel.
 import * as N from '../../neon.js';
 const { K, nl, nf, ln, text, herz, grund, strahlen, staub, regen, stadt, boden, mond, kam, fig, profil, hand, lampe, lied } = N;
 const { B, H, klemm, lerp, glatt, raus, dunkel, hell, mix, rgba, wurf, ell, rund, voll, strich, weg, drehe, schein } = K;
@@ -79,9 +79,9 @@ const BILDER = [
   // Das andere Ende hält er – und schaut weg
   [13.02, 'faden', (c, k) => { const T = k.T, t = k.t; nacht(c); sterne(c, T, 80, 1000); huegel(c, 1500, 260, 2, '#187a60', 0, 0.7); boden(c, 1690, HG); sie(c, 830, 1690, 980, T, { dreh: -0.8, traene: 1, blick: [-0.8, 0], hl: [-210, -500], hr: [-120, -440] }); er(c, 230, 1690, 1020, T, { dreh: -0.9, auge: 'zu', mund: 'strich', hr: [180, -390], kopfw: -0.06 }); const z = 40 * Math.sin(T * 3); faden(c, [[414, 1296], [500, 1420 + z], [600, 1380 + z], [700, 1240], [850, 1200]], T, 13); herz(c, 855, 1200, 0.5 + 0.06 * Math.sin(T * 9), ROT, 1); const u = (t * 0.9) % 1; schein(c, lerp(850, 420, u), lerp(1200, 1300, u) + 120 * Math.sin(u * 3.14), 130, '#ffb0c0', 0.9); }, 'zoom', [0, 0.34]],
   // Ihr Auto fährt weg, er bleibt allein auf dem Hügel → wieder in seine Augen (Anfangsbild)
-  [14.0, 'allein', (c, k) => { const T = k.T, t = k.t; if (t < 0.16) amHang(c, T, lerp(1.6, 4, t / 0.16)); else kam(c, T, { z: lerp(2.0, 2.5, klemm((t - 0.16) / 0.25)), cy: 1112 }, (q) => augenBild(q, T, { traene: 1 })); }, 'hart', [0]],
+  [14.0, 'allein', (c, k) => { const T = k.T, t = k.t; if (t < 0.16) amHang(c, T, lerp(1.6, 4, t / 0.16)); else kam(c, T, { z: lerp(2.0, 2.5, klemm((t - 0.16) / 0.1)), cy: 1112 }, (q) => augenBild(q, T, { traene: 1 })); }, 'hart', [0]],
 ];
-const ENDE = 14.5 - V; // dazu 0,5 s Nachlauf = 15,0 s
+const ENDE = 14.35 - V; // dazu 0,5 s Nachlauf = 14,85 s
 export default N.film({
   takt: { bpm: 87.5, ab: 0.203, von: 0.15, kraft: 0.02 },
   ohneText: true,
