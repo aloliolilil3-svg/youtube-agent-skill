@@ -70,3 +70,4 @@ Neueste unten. Format: `- JJJJ-MM-TT: Entscheidung – Grund`.
 - 2026-12-25: Erzähler mit Akzent = Probe C (der gefühlvolle Erzähler mit einer freien Computerstimme des Landes als Vorlage), vom Besitzer ausgewählt. Werkzeug: `studio/legenden/akzent/`.
 - 2026-12-25: 25.12.: Neue Reihe Satisfying Balls (Wunsch des Besitzers, Beispielvideo): eigene Kategorie im Ordner. Prinzip: ein Ball, eine Regel, Zähler, Steigerung, Töne bei jedem Treffer, unerwarteter Schluss. Ohne Stimme und ohne Musik, eigene Mechaniken. Anleitung: studio/baelle/LIES-MICH.md
 - 2026-12-25: Song-Videos (Ring/Ball) gehen ab 25.12. komplett ohne Ton an den Besitzer; er schneidet und vertont selbst.
+- 2026-12-25: Song-Videos heißen im Ordner immer wie der Song: Titel – Künstler.
