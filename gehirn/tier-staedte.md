@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 25.12., 21:10 UTC:** geschickt und im Ordner: 294, 296–303, 305–308, 310 (je 2 Teile). 312 Faultier: Szenen fertig, Stimmen laufen.
+**Stand 25.12., 21:30 UTC:** geschickt und im Ordner: 294, 296–303, 305–308, 310 (je 2 Teile), 312-1 Faultier. 312-2 wird gerechnet. 313 Känguru: Szenen fertig, Stimmen laufen.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -90,3 +90,7 @@ Schlangen-Trick (vordere Glieder aufblähen, Augenflecken): [National Geographic
 
 ## Quellen Faultier (312)
 Langsamstes Säugetier, hängt kopfüber, etwa einmal pro Woche zum Boden, Grund umstritten: [National Zoo](https://www.nationalzoo.si.edu/node/11358), [Live Science](https://www.livescience.com/42744-why-sloths-leave-trees-to-poop.html), [Smithsonian](https://www.smithsonianmag.com/science-nature/what-drives-a-sloths-ritualistic-trek-to-poop-180949419/), [NatGeo](https://phenomena.nationalgeographic.com/2014/01/21/can-moths-explain-why-sloths-poo-on-the-ground/). (Das Fangen-Spiel ist erfunden.)
+
+## 313 Känguru
+Die Stadt fällt bei jedem Sprung vom Himmel. Im Beutel schnarcht jemand und holt sich Pizza. Teil 2: Es ist die Mama; das Riesenkänguru ist das Kind und sucht sie überall, nur nicht im eigenen Beutel. Am Ende schnarcht es auch in Mamas Beutel: Oma.
+Quellen: [Live Science, Beutel](https://livescience.com/whats-it-like-inside-a-kangaroo-pouch), [San Diego Zoo](https://animals.sandiegozoo.org/node/153), [National Geographic](https://nationalgeographic.com/animals/mammals/facts/red-kangaroo). (Mama im Beutel ist erfunden.)
