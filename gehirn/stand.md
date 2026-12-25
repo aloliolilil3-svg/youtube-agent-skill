@@ -33,7 +33,7 @@
 000. **Deep Music Storys (WICHTIGSTE Serie, Wunsch 25.12.):** zu jedem der 100 Playlist-Lieder ein gezeichneter Story-Film (Nummern 176–275 = Story 1–100).
    **NEU (25.12.):** alle Musik-Videos werden neu gemacht: Neon-Look, ohne Ton, ohne Erzähler, zu jedem gesungenen Wort ein eigenes Bild, traurig und tief. Regeln: `studio/FORMAT.md` „Deep Music Storys“ (★).
    Reihenfolge: zuerst alle 13 von Nobu Woods (180 YOU bestätigt und im Ordner, als Nächstes 184 TWENTY NIGHTS, sobald der Part da ist; 184, 186, 193, 195, 199, 213, 215, 219, 225, 226, 236, 244), dann die übrigen. Der Besitzer schickt den gewünschten Part je Lied.
-   **Neue Musik-Videos kommen erst nach dem Ja des Besitzers in den Ordner.** Die alten Erzähler-Fassungen 176–219 bleiben bis dahin drin (außer 180). Das Lied selbst kommt nie in die Datei. Nächste freie Nummer: 283.
+   **Neue Musik-Videos kommen erst nach dem Ja des Besitzers in den Ordner.** Die alten Erzähler-Fassungen 176–219 bleiben bis dahin drin (außer 180). Das Lied selbst kommt nie in die Datei. Nächste freie Nummer: 290.
 00. **Reihe „Parodien“ (Wunsch 25.12.):** Vorbild des Besitzers eins zu eins in Blockart, OHNE Ton, eigener Bereich im Ordner. 173 „Sprint gegen Fahrrad“:
    erste Fassung geschickt, genaue Fassung wird gerechnet (Werkzeug `studio/parodie/`) → schicken, Ordner.
 01. **Andere Geschichten weiter (Wunsch 25.12.):** 171 Lebenstipp Schraube und 169 Battle 6 (4 Parts) in der Render-Schlange; 172 Ungarn, 174 Deutschland (Rauhnächte) werden fertiggestellt.
@@ -43,11 +43,11 @@
 1. **Video-Ordner** (`studio/ordner/LIESMICH.md`): EIN Ordner mit allen Videos, der Link bleibt immer gleich; jedes neue Video sofort hinein.
 2. **Texte:** nur noch Titel, kleiner Text, Hashtags – ohne Überschrift und ohne Hinweis-Satz.
 3. **Neue Regeln:** Kämpfe mit mehr Wucht und Wendungen; Pip, der verirrte Postbote, in jeder neuen Block-Geschichte.
-4. **Satisfying Balls** (`studio/baelle/LIES-MICH.md`): 147–151 geschickt; weitere Prinzipien später.
+4. **★ Satisfying Videos (neuester Wunsch, 25.12.)** (`studio/baelle/LIES-MICH.md`, Regeln in FORMAT.md): ganzer Bereich im Ordner, steht oben. 286 Frosch, 287 Zwiebel, 288 Monster, 289 Herz geschickt und im Ordner. Als Nächstes: weiche Kugel in echtem 3D (0 % bis 100 % weich, eigene Szene), Murmel-Wasserfall mit ×2-Toren, Pendelwelle, Kettenreaktion.
 5. **Anime-Kampf 06 ohne Credits:** `nacht1.sh` läuft (Bilder → Nachbesserung → Texte → 8 Clips), danach weitere Clips, dann `schnitt.py t06.py` (ca. 49 s), prüfen, schicken, Ordner. Alle Stimmen der Block-Filme sind fertig.
 6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
 7. **Schluss-Twist (Wunsch vom 24.12.):** jede neue Geschichte endet mit einer wirklich unerwarteten Wendung, Regeln in `studio/FORMAT.md` („Der Schluss-Twist“), Muster: 128.
-8. **Reihe „Legenden der Welt“** (`studio/legenden/LIES-MICH.md`): bis 281 Türkei geschickt und im Ordner. Danach: Norwegen, Schottland, Vietnam, Südkorea.
+8. **Reihe „Legenden der Welt“** (`studio/legenden/LIES-MICH.md`): bis 285 Südkorea geschickt und im Ordner. Danach: Vietnam (ma da), dann Serbien (Drekavac).
 9. **Stimme immer ohne Echo**; El Silbón (130) mit Pfiff im Intro geschickt.
 10. **Keine Kreaturen-Geräusche mehr** (Wunsch 24.12., `mischen.py` lässt sie automatisch weg).
 11. **Die ersten 2 Sekunden** müssen maximal packen (Wunsch 24.12., `FORMAT.md` Abschnitt 4): Prüfbogen vor jedem Rechnen.

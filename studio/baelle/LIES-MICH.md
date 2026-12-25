@@ -1,6 +1,6 @@
-# Satisfying Balls – Ball-Simulationen (Wunsch des Besitzers, 25.12.2026)
+# Satisfying Videos – Ball-Simulationen (Wunsch des Besitzers, 25.12.2026)
 
-Eigene Kategorie im Video-Ordner („Satisfying Balls“). Vorbild war nur das **Prinzip** eines Beispielvideos; Mechanik, Bild und Töne sind eigene.
+Eigene Kategorie im Video-Ordner („Satisfying Videos“). Vorbild war nur das **Prinzip** eines Beispielvideos; Mechanik, Bild und Töne sind eigene.
 
 **Prinzip jeder Folge**
 1. Ein Ball, eine Regel, in 1 Sekunde verstanden (kurzer goldener Satz oben).
@@ -52,3 +52,9 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - Der Wasserfall kommt in jedem Song-Video vor, in den Farben der Welt.
 - Song-Videos gehen stumm raus, der Titel ist der Name des Songs. Auch keine eigene Ersatz-Musik dazu.
 - Stück für Stück: ein Video schicken, Meinung des Besitzers abwarten, erst dann das nächste.
+
+## Figuren im Ring: `figur/` (25.12.2026)
+- `kern.js` = Welt, Schwerkraft, Ring, Kugeln, Zähler, Augen. Eine Figur je Datei: `dauer`, `max`, `neu()`, `schritt(w, dt)`, `male(c, w)`.
+- `node render.cjs --film NAME --bogen BILD.jpg --zeiten 0,1,2 --klein 0.2 --spalten 9` = Übersicht in Sekunden. `bash film.sh NAME ZIEL.mp4` = Bild + Ton, rund 1 Minute.
+- `ton.py` macht aus den Ereignissen (`w.laut(typ, …)`) den Ton; begrenzt selbst.
+- Folgen: 286 Frosch · 287 Samurai-Zwiebel · 288 Monster · 289 Lichtpunkt malt ein Herz (Kardioide).
