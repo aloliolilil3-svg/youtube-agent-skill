@@ -24,6 +24,7 @@
 - **301 Schneehase:** Alle ziehen nach Kalender (Tageslänge, nicht Wetter) weiße Hemden an – aber der Schnee kommt nicht: ein weißer Hase auf brauner Wiese. ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3973274), [NatGeo](https://www.nationalgeographic.com/animals/article/140717-snowshoe-hares-climate-change-environment-animals-science), [Nature Conservancy](https://blog.nature.org/2024/12/20/animals-that-turn-white-in-winter-face-a-climate-challenge/))
 - **301 Wende:** Der böse Adler ist nur kahl (Kopf zu vermieten) und friert; er bekommt 4.000 Hemden, daher der weiße Kopf (Witz, keine Tatsache). Schluss: die Geier stehen Schlange.
 - **302 Chamäleon:** Leute = Spiegel-Kristalle in der Haut. Ruhig = alle eng beieinander (grün), wütend = alle weit auseinander (rot). Umarmen verboten. Er versteckt sich nicht, er zeigt Gefühle. Augen einzeln, Zunge etwa doppelt so lang wie der Körper. Wende: das „Spiegelbild“ winkt zuerst; beide Chamäleons waren nur rot, weil das andere rot war. Schluss: Mama nimmt den falschen Jungen mit.
+- **303 Raupe als falsche Schlange:** Kommt der Vogel, rennt die ganze Stadt nach vorn, vorn wird es dick, zwei große Augen gehen auf: Schlange! Danach die Puppe: alles wird Suppe (nicht alles: Omas Klavier bleibt), die Bauanleitung für Flügel lag seit dem Ei bereit. Schluss: Auch der Vogel ist verkleidet, drin steckt eine zweite Raupe, die Angst vor der Schlange hatte.
 - Danach: Pfau, Wandelndes Blatt, Schnecken-Stadt.
 
 ## Quellen Oktopus (294)
@@ -49,3 +50,6 @@ Ein Auge wandert über den Kopf auf die andere Seite, dann legt sie sich auf die
 
 ## Quellen Chamäleon (302)
 Farbe durch Abstand der Nano-Kristalle, ruhig eng, aufgeregt weit: [Nature Communications 2015](https://link.springer.com/article/10.1038/ncomms7368), [Smithsonian](https://www.smithsonianmag.com/smart-news/we-finally-know-how-chameleons-change-their-color-180954527/). Augen einzeln, Zunge: [National Geographic](https://www.nationalgeographic.com/animals/reptiles/facts/chameleon), [Live Science](https://www.livescience.com/51061-chameleon.html).
+
+## Quellen Raupe (303)
+Schlangen-Trick (vordere Glieder aufblähen, Augenflecken): [National Geographic](https://www.nationalgeographic.com/animals/article/snake-mimic-caterpillars), [bioGraphic](https://www.biographic.com/snake-fake/). Puppe, Anlagen für Flügel seit dem Ei, nicht alles löst sich auf: [Scientific American](https://www.scientificamerican.com/article/caterpillar-butterfly-metamorphosis-explainer/), [National Geographic](https://www.nationalgeographic.com/science/article/3-d-scans-caterpillars-transforming-butterflies-metamorphosis).
