@@ -616,3 +616,6 @@ ersetzt die frühere Regel „jede Figur hat ihr eigenes Geräusch“.
 
 ## Lieferung im Chat (Wunsch vom 25.12.2026)
 Zu JEDEM geschickten Video Titel, kleinen Text und Hashtags gleich im Chat mitschicken, alles zusammen in EINEM Kopier-Block (Titel, Leerzeile, Text, Leerzeile, Hashtags).
+
+## ★ FESTE ERZÄHLSTIMME (Wunsch vom 25.12.2026, gilt für JEDES neue Video)
+Die Stimme und Erzählweise aus dem Oktopus-Video (294: Standard-Erzähler „Hörprobe 1“, `studio/stimme1`-Weg mit `tts.py`, Pause 0,35 s, OHNE Akzent, ohne Hall) bleibt ab sofort immer so. Auch die Länder-Legenden bekommen keinen Akzent-Sprecher mehr (kein Feld `akzent` in neuen Geschichten); das Land zeigt sich durch Musik, Bilder und 1–2 echte Wörter. Kurze, trockene Sätze mit Witz wie im Oktopus.
