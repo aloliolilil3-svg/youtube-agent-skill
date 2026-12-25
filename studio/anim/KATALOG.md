@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 123 · Requisit: 490 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 130 · Übergang: 5
+Stand: Ort: 125 · Requisit: 492 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 132 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3470,6 +3470,62 @@ Art: **außen** · Standardlicht: `steppentag` · Aliase: `outback` · Kamera bl
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Steppe von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `sternmeer`
+
+Heller Meeresboden (Boden y 0, Mitte 14 m frei): Sand, Korallen am Rand, Sandhügel, Blasen.
+
+Art: **außen** · Standardlicht: `sternlicht` · Aliase: `starfish_sea` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Meeresboden von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `sternstrasse`
+
+Straße auf einem Seesternarm unter Wasser (Boden y 0, Mitte frei): glatte bunte Haut mit gelben Noppen, bunte Häuser, dahinter Korallen, Sandhügel, Blasen. farbe violett\|orange\|gruen\|rot, leer = ohne Häuser, klein = Häuser halb so groß (neue Stadt), kante = der Arm ist rechts abgerissen (heller Rand, dahinter Meer).
+
+Art: **außen** · Standardlicht: `sternlicht` · Aliase: `starfish_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | `violett` \\| `orange` \\| `gruen` \\| `rot` | `violett` | Hautfarbe |
+| `leer` | true/false | `false` | ohne Häuser |
+| `klein` | true/false | `false` | kleine Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -8818,6 +8874,20 @@ Große Gartenschnecke, kriecht nach rechts (+x), Kopf rechts, Körper etwa 5 lan
 | `zettel` | true/false | `false` | Zettel |
 | `geht` | true/false | `false` | kriecht |
 
+### `stadtstern`
+
+Riesenseestern (flach auf dem Boden, 5 Arme je 4.4 m, Mitte y 1; kipp = Grad, um die er sich zur Kamera aufrichtet) mit einer Straße pro Arm, Rathaus in der Mitte und einem großen Auge an jeder Armspitze. Arm 5 zeigt nach vorn rechts. art ganz \| abwurf (oeffnen: Arm 5 fällt ab, hüpft nach rechts weg) \| vier (Arm 5 fehlt, heller Stumpf) \| nachwachsen (oeffnen: Arm 5 wächst neu) \| komet (nur EIN großer Arm mit Straße nach hinten, oeffnen: vier kleine Arme mit kleinen Häusern wachsen). farbe violett\|orange\|gruen\|rot. miene wach\|muede\|schock\|froh. laeuft = Arme schlängeln. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `starfish_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `ganz` \\| `abwurf` \\| `vier` \\| `nachwachsen` \\| `komet` | `ganz` | Zustand |
+| `farbe` | `violett` \\| `orange` \\| `gruen` \\| `rot` | `violett` | Farbe |
+| `miene` | `wach` \\| `muede` \\| `schock` \\| `froh` | `wach` | Augen |
+| `kipp` | Zahl (≥ 0, ≤ 90) | `28` | Neigung zur Kamera in Grad |
+| `laeuft` | true/false | `false` | schlängelt |
+| `stadt` | true/false | `true` | Häuser |
+
 ### `stampfriese`
 
 Lord Stomp: Riese (6 m breit, 12 m hoch, Blick +Z) mit moosgrünem Fellmantel, Eimerhelm mit zwei Augenschlitzen, links ein riesiger Lederstiefel, rechts nackter Fuß mit winziger Ringelsocke am großen Zeh. oeffnen = hebt den Stiefel und stampft (0→0.6 heben, 0.6→1 runter). blau = Fuß blau und zittert; warm = zwei riesige Ringelsocken an; miene boese\|traurig\|froh; liegt = sitzt auf dem Boden, Füße nach vorn. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lord_stomp`
@@ -8923,6 +8993,16 @@ Kleine Fackel (0.6 m) mit warmer Block-Flamme für die Hand eines Kindes; „oef
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | erloschen |
 | `helligkeit` | Zahl (≥ 0, ≤ 4) | `1` | Licht |
+
+### `sternkram`
+
+Kleinkram für die Seestern-Stadt (Ursprung unten): magen (rosa Magen 1.8 m mit Beinchen, Einkaufskorb und Zettel, watschelt), krabbe (rote Krabbe 1.4 m, breit 2.4, zieht mit der Schere), flagge (Mast 3.4 m, Flagge mit Omas Gesicht weht), steinschild (altes Steinschild 1.5 m mit Moos in einem gegrabenen Loch, schrift; oeffnen = kommt aus dem Loch hoch), zettel (Wahlzettel-Tafel 2.2 m, schrift mit \| = neue Zeile), auge (riesiges Auge auf violettem Stiel, 3.6 m, oeffnen = taucht von unten auf und schaut sich um). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `starfish_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `magen` \\| `krabbe` \\| `flagge` \\| `steinschild` \\| `zettel` \\| `auge` | `magen` | was |
+| `schrift` | Text | `ARM 3` | Aufschrift |
 
 ### `stift`
 
@@ -14156,6 +14236,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `steppenabend` | Rote Steppe bei Sonnenuntergang: Violett und Orange. | – |
 | `steppentag` | Rote Steppe am Tag: tiefblauer Himmel, warme Sonne. | – |
 | `sternennacht` | Tiefblaue, klare Nacht mit sanftem, warmem Licht auf den Gesichtern (Aufatmen nach dem Grusel). Sterne = Requisit „sternenmeer“. | – |
+| `sternlicht` | Helles Meer am Tag: türkis, warme Fülle, gut lesbar. | – |
+| `sternnacht` | Meer am Abend: tiefes Blau, warme Fülle, gut lesbar. | – |
 | `stillgrau` | The Mute ist da: fast alle Farbe ist weg, dunkles Blaugrau, eiskalte Leuchtkanten, Gesichter klar. | – |
 | `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
 | `sturm_hell` | Gewitter, bei dem man alles sieht: blaugrauer Himmel und dunkle Wolken, aber Gesichter, Kleidung und Farben bleiben klar – für Kämpfe und Action (statt „sturm“). | `bright_storm` |
