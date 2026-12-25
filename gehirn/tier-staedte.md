@@ -1,0 +1,18 @@
+# Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
+**Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
+
+## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
+- **Bild:** weiches 3D-Tier in heller Welt, Haut aus Schuppen. Kamera fährt ohne Schnitt vom ganzen Tier in die Haut: Schuppen werden zu Farbtafeln, dahinter sitzen in Reihen Tausende Block-Leute. 33 harte Schnitte in 131 s (im Schnitt alle 3,6 s), dazwischen fährt die Kamera fast immer. Ein gelbes Wort im Bild, dick, schwarzer Rand, knapp unter der Mitte (65 % Höhe).
+- **Ton:** ruhige Ich-Stimme (Kind), rund 2,4 Wörter/s, trockener Humor ohne Betonung der Witze, Geräusche leise unter jeder Bewegung (Tafeln klappern, Flügel, Zunge).
+- **Bauplan (Sekunde):** 0 Rätselsatz „Millionen von uns sind für … zuständig“ · 6 „Siehst du die Punkte? Das sind wir“ · 9–16 drei Untergründe, beim dritten wird es zu viel · 17 falscher Punkt = Papa · 20 Ich + Wohnort · 23 nah/fern je nach Körperhaltung · 28 die Reichen wohnen oben · 32 Verwandter am schlimmsten Ort, „wir haben ihm geraten umzuziehen“ · 35 Besonderheit des Körpers wird zur Behörde, die sich nie einig ist · 44 Feind · 52 trockener Verlust · 56 Regel mit Sekunden · 59 „und gestern …“ · 67 perfekt getarnt, bis ein Reflex alles verrät · 75 trockener Zwischenruf („dem Onkel geht es übrigens gut“) · 80 Flucht mit Farbwechseln, keiner kommt mit · 88 der mit der Schwäche tut etwas Seltsames · 98 das große Bild wird von weit weg sichtbar · 113 Feind haut ab · 121 „nur ein kleines Problem“ · 128 die Besonderheit vom Anfang dreht sich gegen sie, Schluss mitten im Lachen.
+- **Warum es hält:** jede Körper-Tatsache ist echt und wird zu einem Alltagsproblem; was früh ein Witz ist (Schwäche, Besonderheit), löst später alles oder macht den Schluss.
+
+## Regeln für unsere eigenen
+1. Eigenes Tier, eigene Leute, eigene Witze, eigener Schluss. Nie Sätze, Namen oder Figuren aus dem Beispiel.
+2. Jede Tatsache über das Tier muss stimmen (prüfen, Quelle notieren).
+3. Pflicht-Witz: nah/fern je nach Haltung. Pflicht-Bild: Fahrt vom ganzen Tier bis zu den Leuten ohne Schnitt. Pflicht: Farbwechsel als Welle über den Körper.
+4. Teile bis 1 Minute, Teil 1 endet mitten in der Gefahr. Englisch, eigene Maschine, keine Credits.
+
+## Folgen
+1. **Oktopus** (293/294 …): Leute auf den Armen, acht Bürgermeister (jeder Arm denkt selbst), Tante im Saugnapf, Muräne; Opa schläft ein → Stadion-Welle; Schluss: Muräne ist verliebt.
+2. Tintenfisch/Sepia (Streifen-Kino), 3. Flunder (beide Augen auf einer Seite), 4. Schneehase/Hermelin (zweimal im Jahr alle Tafeln umdrehen), 5. Kugelfisch (alle wohnen eng, dann plötzlich weit), 6. Glasfrosch (durchsichtig), 7. Pfau, 8. Wandelndes Blatt.
