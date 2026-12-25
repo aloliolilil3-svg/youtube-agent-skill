@@ -31,3 +31,15 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - Ring-Videos Song für Song: Der Besitzer schickt eine Playlist. Jeder Song bekommt ein eigenes Video (Farben, Tempo, Idee).
   **Der Song selbst kommt nie in die Datei** (Urheberrecht); der Besitzer legt ihn in der YouTube-App darunter. Nur Tempo und
   Höhepunkte messen und das Bild danach schneiden, Ball-Töne in dieser Fassung leise.
+
+## Film `fall` (153): im Takt eines Songs
+- `BPM=155 bash film.sh fall ZIEL.mp4`: jeder Aufprall landet auf einem Achtel, der letzte Ring auf einem ganzen Takt. Für einen neuen
+  Song nur BPM (Tempo im Netz nachschlagen, z. B. Tunebat), Farben, Welt und die eine besondere Idee ändern.
+- Lange Filme (über 45 s) brauchen Überraschungen: Schwerkraft kippt · Licht aus · „+5 RINGS?!“ kurz vor Schluss.
+- Shorts über 60 s mit geschütztem Song können gesperrt werden → immer zusätzlich eine kurze Fassung (unter 60 s) für den Song.
+- `TOENE=datei` sichert die Tonliste für `musik.py` (letztes Argument `36.4-45.6` = Musik dumpf, solange das Licht aus ist).
+
+## Song-Videos: immer STUMM (Wunsch vom 25.12.)
+- Jedes Ring-/Ball-Video zu einem Song geht **ganz ohne Tonspur** an den Besitzer (`STUMM=1 bash film.sh …`), er schneidet selbst.
+  Schrift und Uhr bleiben im Bild. Beim Schicken das Tempo (BPM) und die Sekunde des Höhepunkts dazuschreiben. Keine eigene Musik mehr dafür.
+- Jeder Song bekommt eine eigene Welt und eine eigene verrückte Idee zum Titel; Aufprälle im Takt des Songs.

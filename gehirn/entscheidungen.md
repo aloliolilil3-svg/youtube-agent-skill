@@ -69,3 +69,4 @@ Neueste unten. Format: `- JJJJ-MM-TT: Entscheidung – Grund`.
 - 2026-12-25: Jede Legende bekommt ein Länder-Paket (Wunsch des Besitzers, 25.12.2026): Akzent der Stimme, echte Worte, typisches Instrument, Bild des Landes und eine einmalige Idee. Regeln: FORMAT.md „Jedes Land unverwechselbar“.
 - 2026-12-25: Erzähler mit Akzent = Probe C (der gefühlvolle Erzähler mit einer freien Computerstimme des Landes als Vorlage), vom Besitzer ausgewählt. Werkzeug: `studio/legenden/akzent/`.
 - 2026-12-25: 25.12.: Neue Reihe Satisfying Balls (Wunsch des Besitzers, Beispielvideo): eigene Kategorie im Ordner. Prinzip: ein Ball, eine Regel, Zähler, Steigerung, Töne bei jedem Treffer, unerwarteter Schluss. Ohne Stimme und ohne Musik, eigene Mechaniken. Anleitung: studio/baelle/LIES-MICH.md
+- 2026-12-25: Song-Videos (Ring/Ball) gehen ab 25.12. komplett ohne Ton an den Besitzer; er schneidet und vertont selbst.
