@@ -132,6 +132,7 @@ NAMEN = {
     "muenzregen": "viele Münzen prasseln – ein heller Schauer aus Klimpern",
     "muenze_dreht": "große Münze dreht sich – singendes Metall, die Umdrehungen werden immer langsamer",
     "kasse": "alte Ladenkasse – „Ka-ching!“ mit Klingel und klimpernder Schublade",
+    "klingeln": "altes Wählscheiben-Telefon klingelt – zwei Glocken, „Drrring – drrring“",
     "silbon": "El Silbón pfeift: sieben Töne aufwärts wie eine Tonleiter, der letzte kippt müde weg (Legende aus Venezuela)",
     "silbon_fern": "derselbe Tonleiter-Pfiff weit weg über dem Feld – leise, dunkel, viel Hall",
     "silbon_nah": "derselbe Tonleiter-Pfiff direkt am Ohr – trocken und voller Atem",
@@ -2474,6 +2475,24 @@ def _kasse(k):
         _lege(y, _muenzklang(rng, rng.uniform(2300.0, 4200.0) * k.ton, rng.uniform(0.02, 0.05)), (0.24 + 0.5 * rng.random() ** 1.4) * z, rng.uniform(-0.5, 0.5), rng.uniform(0.1, 0.28))
     k.treff = 0.16 * z
     return _hall(y, 0.6, 0.12, hell=0.5, samen=83)
+
+
+@_rezept("klingeln")
+def _klingeln(k):
+    # Altes Wählscheiben-Telefon (dazugekommen am 25.12.2026 für Film 181): ein Klöppel schlägt mit 22 Hz abwechselnd
+    # an zwei kleine Metallglocken (1180 und 1490 Hz mit je drei unharmonischen Teiltönen); zwei Läuter zu 0,42 s mit
+    # 0,2 s Pause, dann klingen die Glocken kurz aus. Oben gedämpft, damit es nicht sticht.
+    rng = k.rng
+    y = np.zeros((_n(1.55), 2))
+    for start in (0.0, 0.62 * k.zeit):
+        for i in range(9):
+            f = (1180.0, 1490.0)[i % 2] * k.ton
+            g = _glocke(f, 0.4, [(1.0, 1.0, 0.13), (2.32, 0.42, 0.07), (3.85, 0.16, 0.035)], anschlag=0.001)
+            _lege(y, g, start + i * 0.0455, 0.18 * (1 if i % 2 else -1), 0.55 * (0.92 + 0.16 * rng.random()))
+            _lege(y, _klick(rng, 1500.0, 4200.0, tau=0.0009), start + i * 0.0455, 0.0, 0.22)
+    y = _filter(y, ("hp", 350.0), ("tp", 6500.0))
+    k.treff = 0.002
+    return _hall(y, 0.5, 0.08, hell=0.4, samen=81)
 
 
 @_rezept("knusper")
