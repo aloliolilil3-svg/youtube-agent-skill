@@ -36,6 +36,11 @@ def teilen(a, p, n):
     for i, h in enumerate(AKK[min(s, 10)]): aus.append((np.concatenate([np.zeros(int(0.03 * i * SR)), glocke(261.63 * 2 ** (h / 12))]), 0.3, 0.45)); aus.append((np.concatenate([np.zeros(int((0.05 + 0.03 * i) * SR)), glocke(523.25 * 2 ** (h / 12), 1.0)]), 0.13, 0.5))
     for i in range(int(min(60, 3 * np.log2(max(2, n)) ** 1.25))): aus.append((np.concatenate([np.zeros(int((0.04 + 0.75 * rng.random() ** 1.4) * SR)), tief(rng.uniform(170, 420), 90, 0.05, 60) + 0.25 * filt(rausch(0.05), 2500, 9000) * np.exp(-u(0.05) * 160)]), 0.22, 0.1))
     return aus
+def plopp(a, p, n): y, t = gleit(340, 900, 0.09, 0.6); return [(y * np.sin(np.pi * t / 0.09), 0.6, 0.25)]
+def mampf(a, p, n):  # Treffer beim Gebiss: Zähne + Akkord; vier Akkorde im Kreis, jede Runde eine Umkehrung höher (für lange Videos)
+    s = stufe[0]; ak = list([(-5, 0, 4), (-5, -1, 2), (-3, 0, 4), (-3, 0, 5)][s % 4])
+    for _ in range(min(5, s // 4)): ak = sorted(ak[1:] + [ak[0] + 12])
+    merk = AKK[min(s, 10)]; AKK[min(s, 10)] = tuple(ak); aus = teilen(a, p, n); AKK[min(s, 10)] = merk; return aus
 def saite(a, p, k):
     aus = [(tief(140, 60, 0.4, 9), 0.35, 0.1)]
     for i, h in enumerate(AKK[min(k, 10)] + (AKK[min(k, 10)][0] + 12,)): hz = 130.81 * 2 ** (h / 12); t = u(1.8); y = sum(np.sin(2 * np.pi * hz * r * t) / r ** 1.2 * np.exp(-t * (1.6 + 0.8 * r)) for r in range(1, 9)) * np.clip(t / 0.002, 0, 1); aus.append((np.concatenate([np.zeros(int(0.035 * i * SR)), y]), 0.26, 0.4))

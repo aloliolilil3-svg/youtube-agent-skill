@@ -1,6 +1,10 @@
 # Stand
 
-*Zuletzt aktualisiert: 25.12.2026, 12:30 UTC*
+*Zuletzt aktualisiert: 25.12.2026, 15:45 UTC*
+
+**★★★ NEUESTER WUNSCH (25.12., 15:00 UTC): „Tier-Städte“** – Tiere, die sich anpassen können, bestehen aus lauter Menschen mit Farbtafeln (Plan, Regeln, Folgen: `gehirn/tier-staedte.md`). 294 Oktopus Teil 1 geschickt, Teil 2 wird gerechnet. Danach: Tintenfisch (Sepia), Scholle, Schneehase, Kugelfisch, Glasfrosch, Pfau, Wandelndes Blatt.
+
+**★★ Satisfying (25.12., 15:00 UTC):** keine Ninja-/Samurai-/Zwiebel-Sachen mehr, ganz genau wie das erste Beispiel, länger. 293 Stern-Linien geschickt und im Ordner, 292 aus dem Ordner genommen, 295 „Gebiss mit Goldzahn“ (40,7 s) wird fertig.
 
 **„Still im Regen“ (280, Wunsch 25.12.):** Dauerschleife zum Wiederverwenden, stumm, 20 s, eine feste Kamera, kein Zoom. Gezeichneter Stil nach dem letzten Beispiel des Besitzers: eigene Figur (roter Panda, Kapuzenpulli, Kopfhörer mit Logo) sitzt still auf der Holzkante einer Hütte, um ihn laufen Regen, Wolken, Stadt, Bahn, Autos, Bäume, Blätter; Logo klein als Leuchtschild. Bau: `studio/nacht/gezeichnet.js`, `node studio/nacht/render.cjs --out X.mp4 --art hoch|quer`. In den Ordner erst nach dem Ja. (Foto-Versuch und 3D-Fassung `szene.js` sind damit überholt.)  Stand 13 Uhr: im Ordner als 280 (hoch) und 282 (breit), eigener Bereich „Musik-Hintergründe (endlos)“; auf Wunsch auf genau 2 Minuten verlängert (6 × die 20-Sekunden-Schleife, auch im Ordner; 193–199 liegen jetzt in Lager 7).
 
@@ -33,7 +37,7 @@
 000. **Deep Music Storys (WICHTIGSTE Serie, Wunsch 25.12.):** zu jedem der 100 Playlist-Lieder ein gezeichneter Story-Film (Nummern 176–275 = Story 1–100).
    **NEU (25.12.):** alle Musik-Videos werden neu gemacht: Neon-Look, ohne Ton, ohne Erzähler, zu jedem gesungenen Wort ein eigenes Bild, traurig und tief. Regeln: `studio/FORMAT.md` „Deep Music Storys“ (★).
    Reihenfolge: zuerst alle 13 von Nobu Woods (180 YOU bestätigt und im Ordner, als Nächstes 184 TWENTY NIGHTS, sobald der Part da ist; 184, 186, 193, 195, 199, 213, 215, 219, 225, 226, 236, 244), dann die übrigen. Der Besitzer schickt den gewünschten Part je Lied.
-   **Neue Musik-Videos kommen erst nach dem Ja des Besitzers in den Ordner.** Die alten Erzähler-Fassungen 176–219 bleiben bis dahin drin (außer 180). Das Lied selbst kommt nie in die Datei. Nächste freie Nummer: 290.
+   **Neue Musik-Videos kommen erst nach dem Ja des Besitzers in den Ordner.** Die alten Erzähler-Fassungen 176–219 bleiben bis dahin drin (außer 180). Das Lied selbst kommt nie in die Datei. Nächste freie Nummer: 296.
 00. **Reihe „Parodien“ (Wunsch 25.12.):** Vorbild des Besitzers eins zu eins in Blockart, OHNE Ton, eigener Bereich im Ordner. 173 „Sprint gegen Fahrrad“:
    erste Fassung geschickt, genaue Fassung wird gerechnet (Werkzeug `studio/parodie/`) → schicken, Ordner.
 01. **Andere Geschichten weiter (Wunsch 25.12.):** 171 Lebenstipp Schraube und 169 Battle 6 (4 Parts) in der Render-Schlange; 172 Ungarn, 174 Deutschland (Rauhnächte) werden fertiggestellt.
