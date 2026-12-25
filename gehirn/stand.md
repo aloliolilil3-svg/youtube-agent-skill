@@ -2,7 +2,7 @@
 
 *Zuletzt aktualisiert: 25.12.2026, 10:10 UTC*
 
-**Musik-Videos (25.12.):** YOU (180) und TWENTY NIGHTS (184) bestätigt und im Ordner. TOO INVOLVED (225, `filme/neon/225.js`, jetzt 14,87 s nach dem dritten Clip des Besitzers (ohne Logo); die lange 22,4-s-Fassung liegt in neu/225/lang.*) gebaut und geschickt, WARTET auf das Ja des Besitzers (Datei: neu/225/TOO-INVOLVED.mp4), erst dann in den Ordner. Der Besitzer will zuerst die großen Hits von Nobu Woods; Vorschlag danach: COME READY (236), dann PARTY'S OVER (186), DEPENDS (226). Tipps: Hat der Clip Text im Bild, die Wort-Zeiten dort ablesen. Figur ausblenden: `geist` nie genau 0 (0 = voll sichtbar), mindestens 0.002. Datei unter 31 MB halten (`-crf 23 -maxrate 6M`), sonst wird sie im Ordner geteilt.
+**Musik-Videos (25.12.):** YOU (180), TWENTY NIGHTS (184) und TOO INVOLVED (225, 14,87 s) bestätigt und im Ordner. **Nächster Song: Bryson Tiller (Wunsch des Besitzers).** Vorschlag SORROWS (179, sein größter Hit in der Playlist: ca. 42 Mio. + 12 Mio. Aufrufe), danach ALWAYS FOREVER (177, 26 Mio.). Wartet auf den Clip vom Besitzer. Später weiter mit Nobu Woods: COME READY (236), PARTY'S OVER (186), DEPENDS (226). Neuer Clip vom selben Song: `werkzeug/versatz.py ALT.wav NEU.wav` zeigt die Verschiebung, dann nur die Zeiten verschieben. Tipps: Hat der Clip Text im Bild, die Wort-Zeiten dort ablesen. Figur ausblenden: `geist` nie genau 0 (0 = voll sichtbar), mindestens 0.002. Datei unter 31 MB halten (`-crf 23 -maxrate 6M`), sonst wird sie im Ordner geteilt.
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
