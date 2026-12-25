@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 25.12., 21:45 UTC:** geschickt und im Ordner: 294, 296–303, 305–308, 310, 312 (je 2 Teile). 313 Känguru: Teil 1 geschickt, Teil 2 rechnet. 314 Biber: Szenen fertig, Stimmen danach. Nächste Nummer: 316 (Idee: Kamel – der Berg der Stadt schrumpft, denn im Höcker ist Fett, kein Wasser).
+**Stand 25.12., 21:45 UTC:** geschickt und im Ordner: 294, 296–303, 305–308, 310, 312, 313 (je 2 Teile). 314 Biber rechnet. Nächste Nummer: 316 (Idee: Kamel – der Berg der Stadt schrumpft, denn im Höcker ist Fett, kein Wasser).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
