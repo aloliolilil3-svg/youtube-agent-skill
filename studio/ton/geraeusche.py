@@ -172,6 +172,7 @@ NAMEN = {
     "italien_teppich": "eigene Gruselmusik für Italien: Mandoline mit Zitter-Anschlag, Tamburello und atmendes Akkordeon (Teppich)",
     "china_teppich": "eigene Gruselmusik für China: Guzheng, gleitende Erhu, Holzblock und große Trommel (Teppich)",
     "frankreich_teppich": "eigene Gruselmusik für Frankreich: langsamer Walzer mit Drehleier, verstimmter Spieluhr und Akkordeon (Teppich)",
+    "aegypten_teppich": "eigene Gruselmusik für Ägypten: Ney-Flöte, Oud und langsame Darbuka mit Schellen (Teppich)",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -2887,6 +2888,60 @@ def _frankreich_teppich(k, n):
             y = sum(np.sin(2 * np.pi * hz * c * r * u) / r ** 1.3 for hz in klang[q % 8] for c in (0.996, 1.004) for r in (1, 2, 3, 4))
             _lege_kreis(akk, y * np.sin(np.pi * np.clip(u / 0.42, 0, 1)) ** 0.7, int(ab + s / 3 * n / takte) % n, -0.4, 0.5)
     return 0.026 * leier + _hall_kreis(0.2 * uhr + 0.16 * bass + 0.03 * akk, 2.8, 0.42, hell=0.4, samen=103)
+
+
+@_teppich("aegypten_teppich")
+def _aegypten_teppich(k, n):
+    # Eigene Gruselmusik für Ägypten (25.12.2026): tiefer Rohrflöten-Atem (Ney), gezupfte Oud im Hidschas-Klang und eine langsame
+    # Darbuka (Dum, Tek) mit Schellen. Eigene Töne und eigener Rhythmus, kein fremdes Stück.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    ney, oud, trommel, schelle = np.zeros((n, 2)), np.zeros((n, 2)), np.zeros((n, 2)), np.zeros((n, 2))
+    grund = np.zeros((n, 2))
+    for hz, a in ((73.4, 0.9), (110.0, 0.55), (146.8, 0.3)):
+        for cent, pos in ((-7, -0.4), (7, 0.4)):
+            f = _kreis_hz(hz * 2 ** (cent / 1200), n)
+            ph = 2 * np.pi * f * t + rng.uniform(0, 6.28)
+            grund += _pan(a * sum(np.sin(r * ph) / r ** 1.7 for r in (1, 2, 3, 4)), pos)
+    grund *= (0.7 + 0.3 * np.sin(2 * np.pi * _kreis_hz(0.14, n) * t))[:, None]
+    takte = max(1, round(n / RATE / 3.2))
+    # Hidschas auf D: D Es Fis G A B C
+    weise = (((0.0, 146.8), (0.25, 155.6), (0.375, 185.0), (0.5, 196.0), (0.75, 185.0)), ((0.0, 155.6), (0.25, 146.8), (0.625, 220.0), (0.75, 233.1)),
+             ((0.0, 220.0), (0.125, 196.0), (0.25, 185.0), (0.5, 155.6), (0.75, 146.8)), ((0.0, 146.8), (0.5, 110.0)))
+    lang = ((0, 293.7, 311.1), (2, 440.0, 392.0))
+    for q in range(takte):
+        ab = q * n / takte
+        for s, hz in weise[q % 4]:
+            for doppel in (0.0, 0.105) if s in (0.25, 0.75) else (0.0,):
+                m = int(1.5 * RATE)
+                u = np.arange(m) / RATE
+                y = np.zeros(m)
+                for r in range(1, 12):
+                    for v in (0.9988, 1.0012):
+                        y += np.sin(2 * np.pi * hz * v * r * u) * np.sin(np.pi * r * 0.17) / r ** 0.8 * np.exp(-u / (0.55 / (1 + 0.28 * r)))
+                _lege_kreis(oud, y * np.clip(u / 0.002, 0, 1) * np.clip((1.5 - u) / 0.2, 0, 1), int(ab + (s + rng.uniform(0, 0.003)) * n / takte + doppel * RATE) % n, 0.2, 0.55 if doppel else 1.0)
+        for g, a, b in lang:
+            if q % 4 == g:
+                m = int(2.9 * RATE)
+                u = np.arange(m) / RATE
+                gleit = a + (b - a) * np.clip((u - 1.1) / 0.5, 0, 1) ** 2 * (3 - 2 * np.clip((u - 1.1) / 0.5, 0, 1))
+                ph = 2 * np.pi * np.cumsum(gleit * (1 + 0.006 * np.sin(2 * np.pi * 5 * u) * np.clip(u - 0.6, 0, 1))) / RATE
+                luft = rng.standard_normal(m)
+                luft = np.convolve(luft, np.ones(9) / 9, "same") - np.convolve(luft, np.ones(60) / 60, "same")
+                y = (np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.16 * np.sin(3 * ph) + 0.8 * luft) * np.sin(np.pi * np.clip(u / 2.9, 0, 1)) ** 0.6
+                _lege_kreis(ney, y, int(ab + 0.12 * n / takte) % n, -0.3, 1.0)
+        for s, art, a in ((0.0, 0, 1.0), (0.125, 1, 0.5), (0.375, 1, 0.7), (0.5, 0, 0.85), (0.75, 1, 0.75), (0.875, 1, 0.35)):
+            m = int(0.4 * RATE)
+            u = np.arange(m) / RATE
+            if art == 0:
+                y = np.sin(2 * np.pi * np.cumsum(86 + 60 * np.exp(-u / 0.025)) / RATE) * np.exp(-u / 0.13)
+            else:
+                y = 0.6 * (np.sin(2 * np.pi * 410 * u) + 0.6 * np.sin(2 * np.pi * 655 * u)) * np.exp(-u / 0.035) + 0.3 * rng.standard_normal(m) * np.exp(-u / 0.018)
+            _lege_kreis(trommel, y * np.clip(u / 0.001, 0, 1), int(ab + s * n / takte) % n, 0.1 if art else -0.1, a)
+            if art:
+                blech = sum(np.sin(2 * np.pi * hz * u + rng.uniform(0, 6.28)) for hz in (4120.0, 5370.0, 7010.0)) * np.exp(-u / 0.05)
+                _lege_kreis(schelle, 0.2 * blech * np.clip(u / 0.002, 0, 1), int(ab + s * n / takte) % n, 0.45, a)
+    return 0.035 * grund + _hall_kreis(0.16 * oud + 0.1 * ney + 0.24 * trommel + 0.07 * schelle, 2.6, 0.4, hell=0.38, samen=107)
 
 
 @_teppich("grillen_teppich")
