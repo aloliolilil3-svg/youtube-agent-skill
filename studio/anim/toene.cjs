@@ -68,7 +68,7 @@ const GERAEUSCHE = ['wusch', 'wusch_lang', 'pling', 'muenze', 'glitzer', 'schimm
   'boing', 'fallen', 'plumps', 'knall', 'donner', 'aufladen', 'schockwelle', 'strahl', 'stein', 'schweben', 'tuer',
   'tada', 'hui', 'wackeln', 'herz', 'zisch', 'papier', 'ticken', 'uhrschlag', 'gackern', 'scheppern', 'trippeln',
   'schnauben', 'kratzen', 'schnurren', 'bellen', 'knusper'];
-const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich', 'grusel_teppich', 'grillen_teppich', 'indien_teppich', 'karibik_teppich', 'brasilien_teppich', 'italien_teppich', 'china_teppich', 'frankreich_teppich', 'aegypten_teppich', 'polen_teppich', 'ungarn_teppich', 'deutschland_teppich', 'rumaenien_teppich', 'albanien_teppich', 'galicien_teppich', 'tuerkei_teppich'];
+const TEPPICHE = ['regen_teppich', 'wind_teppich', 'weltraum_teppich', 'schnee_teppich', 'grusel_teppich', 'grillen_teppich', 'indien_teppich', 'karibik_teppich', 'brasilien_teppich', 'italien_teppich', 'china_teppich', 'frankreich_teppich', 'aegypten_teppich', 'polen_teppich', 'ungarn_teppich', 'deutschland_teppich', 'rumaenien_teppich', 'albanien_teppich', 'galicien_teppich', 'tuerkei_teppich', 'norwegen_teppich'];
 const STIMMUNGEN = ['froehlich', 'gemuetlich', 'spannend', 'geheimnisvoll', 'weltraum', 'festlich', 'kampf'];
 const ZEITEN_MOMENT = /^(start|ende|mitte|abheben|aufsetzen|aufprall|blende_start|(anteil|plus):\d+(\.\d+)?|param:[a-z][a-z0-9_]*)$/;
 const REGEL_FELDER = ['geraeusch', 'teppich', 'staerke', 'zeit', 'spielraum', 'wenn', 'staerke_param', 'fang', 'mindestens', 'vorrang', 'schicht', 'hinweis', 'warum'];
