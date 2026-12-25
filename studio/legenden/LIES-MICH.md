@@ -39,3 +39,11 @@ im Film `schriften: [['Kannada', 'Probetext']]`.
 136 Banshee (Irland) · 137 Yule Cat (Island) · danach: Krampus (Alpen), Pontianak (Malaysia), Drekavac
 (Serbien), Adze (Ghana/Togo), Teke Teke (Japan). El Silbón (Venezuela) gibt es als Blockfilm 130.
 Schrift: Oswald und JetBrains Mono (OFL, Lizenz in `schrift/`).
+
+## Deep Music Storys (`deep.js`, Folgen 176–275)
+Gleiche Maschine, eigener Baukasten `deep.js`; Regeln in `studio/FORMAT.md`. Muster: 200, 214, 240, 270, 275. Werkzeuge in `werkzeug/` (Pfade zeigen auf den Arbeitsordner):
+- `kopf.js` = gemeinsamer Anfang jedes Films; `vor.sh NR NAME SZENENZAHL [ZEICHEN]` = Vorschau aller Szenen, zeigt auch die Zeit des zweiten Schnitts (**muss unter 2,0 s liegen**, mit der echten Stimme noch einmal prüfen).
+- `stimmen_alle.sh`, `filme_alle.sh` = Warteschlangen, nach jedem Abbruch einfach neu starten. Programme in einer `while read`-Schleife immer mit `</dev/null` starten, sonst liest ffmpeg die Liste weg.
+- `blitz.py FILM…` sucht Einzelbild-Blitze (ein Bild ganz anders als davor und danach); `heil.sh` ersetzt sie durch das Bild davor.
+Stolpersteine: `verlauf()` füllt immer das ganze Bild · `ebene` nicht verschachteln · Durchsichtigkeit nie zurückrechnen (`/=`), immer `save/restore` (sonst Kopf für ein Bild durchsichtig) ·
+Sprechblasen y ≥ 380 · Zahlen mit `??` statt `||` vorbelegen (0 ist gültig) · Marken nicht über Sonne, Mond, Gesicht.

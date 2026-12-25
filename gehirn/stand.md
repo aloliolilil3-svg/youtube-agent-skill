@@ -1,6 +1,6 @@
 # Stand
 
-*Zuletzt aktualisiert: 25.12.2026, 04:20 UTC*
+*Zuletzt aktualisiert: 25.12.2026, 09:20 UTC*
 
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
@@ -26,6 +26,10 @@
 - Tageslauf auf Englisch, Warteschlange, Serien- und Figuren-Datenbank, Freitagsbericht, 72-Stunden-Suche, Marke.
 
 ## In Arbeit (Reihenfolge)
+000. **Deep Music Storys (WICHTIGSTE Serie, Wunsch 25.12.):** zu jedem der 100 Playlist-Lieder ein gezeichneter Story-Film (Nummern 176–275 = Story 1–100).
+   Alle 100 Geschichten geschrieben, alle 100 Filme gezeichnet. Geschickt: 176–214 (Story 1–39). Rest wird gerechnet: `stimmen_alle.sh` und `filme_alle.sh`
+   (Kopien in `studio/legenden/werkzeug/`, Reihenfolge `reihe.txt`), jeden Film ansehen, mit Lied-Tipp schicken, in den Ordner. Regeln: `studio/FORMAT.md` „Deep Music Storys“.
+   Das Lied selbst kommt nie in die Datei, der Besitzer legt es in der App darunter. Nächste freie Nummer: 276.
 00. **Reihe „Parodien“ (Wunsch 25.12.):** Vorbild des Besitzers eins zu eins in Blockart, OHNE Ton, eigener Bereich im Ordner. 173 „Sprint gegen Fahrrad“:
    erste Fassung geschickt, genaue Fassung wird gerechnet (Werkzeug `studio/parodie/`) → schicken, Ordner.
 01. **Andere Geschichten weiter (Wunsch 25.12.):** 171 Lebenstipp Schraube und 169 Battle 6 (4 Parts) in der Render-Schlange; 172 Ungarn, 174 Deutschland (Rauhnächte) werden fertiggestellt. Nächste freie Nummer: 175.
