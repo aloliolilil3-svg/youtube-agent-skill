@@ -1,0 +1,2214 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "We Have Two Grandpas Now 🦎 Part 2",
+ "geschichte": "en/323-axolotl-town-2",
+ "zufall": 3232,
+ "figuren": {
+  "leo": {
+   "name": "Leo",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#5a2e1a",
+   "oberteil": "#ffd23a",
+   "hose": "#3f7ae0",
+   "schuhe": "#ffffff",
+   "motiv": "pfote",
+   "motivfarbe": "#e0567a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#e0e0f0",
+   "oberteil": "#8a5af0",
+   "unterteil": "kleid",
+   "extras": [
+    "brille",
+    "schuerze"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "schuhe": "#ff8a5a",
+   "oberteil": "#2f7af0",
+   "hose": "#2f7af0",
+   "extras": [
+    "bart"
+   ],
+   "aermel": "lang",
+   "motiv": "streifen",
+   "motivfarbe": "#ffffff"
+  },
+  "alt": {
+   "name": "Old Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "schuhe": "#ff8a5a",
+   "oberteil": "#ffffff",
+   "hose": "#e0567a",
+   "extras": [
+    "bart",
+    "schwimmring"
+   ],
+   "extra_farbe": "#ffb03a",
+   "motiv": "herz",
+   "motivfarbe": "#e0302f"
+  },
+  "o3": {
+   "name": "Grandpa 3",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "schuhe": "#ff8a5a",
+   "oberteil": "#2fae6a",
+   "hose": "#2fae6a",
+   "extras": [
+    "bart"
+   ],
+   "aermel": "lang",
+   "motiv": "streifen",
+   "motivfarbe": "#ffffff"
+  },
+  "o4": {
+   "name": "Grandpa 4",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "schuhe": "#ff8a5a",
+   "oberteil": "#e0567a",
+   "hose": "#e0567a",
+   "extras": [
+    "bart"
+   ],
+   "aermel": "lang",
+   "motiv": "streifen",
+   "motivfarbe": "#ffffff"
+  },
+  "o5": {
+   "name": "Grandpa 5",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "schuhe": "#ff8a5a",
+   "oberteil": "#ff8a3a",
+   "hose": "#ff8a3a",
+   "extras": [
+    "bart"
+   ],
+   "aermel": "lang",
+   "motiv": "streifen",
+   "motivfarbe": "#ffffff"
+  },
+  "o6": {
+   "name": "Grandpa 6",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "schuhe": "#ff8a5a",
+   "oberteil": "#8a5af0",
+   "hose": "#8a5af0",
+   "extras": [
+    "bart"
+   ],
+   "aermel": "lang",
+   "motiv": "streifen",
+   "motivfarbe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.72,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 50
+    },
+    "alt": {
+     "pos": [
+      0.72,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": -50
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": 0.02,
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "alt",
+     "was": "faust_heben",
+     "von": 0.12,
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2X GRANDPA!",
+     "von": "S01~two-0.15",
+     "bis": 1.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sessel",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.42,
+      0.35,
+      1.7
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 35
+    },
+    "alt": {
+     "pos": [
+      0.42,
+      0.35,
+      1.7
+     ],
+     "ausdruck": "wuetend",
+     "richtung": -35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "axokram",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "sessel",
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S02-0.05",
+     "dauer": 1.6,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "alt",
+     "was": "zappeln",
+     "von": "S02+0.05",
+     "dauer": 1.6,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MINE! MINE!",
+     "von": "S02~want-0.1",
+     "bis": 3.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnarch",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.5,
+      0.35,
+      1.7
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 12
+    },
+    "alt": {
+     "pos": [
+      0.5,
+      0.35,
+      1.7
+     ],
+     "ausdruck": "schlafen",
+     "richtung": -12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "axokram",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "sessel",
+     "groesse": 1.25
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZZZZZ",
+     "von": "S03~snore-0.15",
+     "bis": 4.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gleich",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "facepalm",
+     "von": "S04~time-0.4",
+     "dauer": 1.1,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZZZZZZZZZ",
+     "von": "S04~same-0.1",
+     "bis": 5.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "faust_heben",
+     "von": "S05~needed-0.1",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE TEST",
+     "von": "S05~test-0.15",
+     "bis": 7.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "axokram",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "art": "suppe",
+     "groesse": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GREEN SOUP",
+     "von": "S06~soup-0.25",
+     "bis": 9.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ekel",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.7,
+      0,
+      1.5
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    },
+    "alt": {
+     "pos": [
+      0.7,
+      0,
+      1.5
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "axokram",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "art": "suppe"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S07~hated-0.1",
+     "dauer": 1.3,
+     "ausdruck": "ekel"
+    },
+    {
+     "wer": "alt",
+     "was": "panikarme",
+     "von": "S07~hated",
+     "dauer": 1.3,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLEH!",
+     "von": "S07~hated-0.1",
+     "bis": 11.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mogelt",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0.35,
+      0,
+      3.0
+     ],
+     "ausdruck": "fies",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "axokram",
+     "pos": [
+      -0.62,
+      1.0,
+      3.4
+     ],
+     "offen": 0,
+     "art": "karten",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S08~cheats-0.1",
+     "dauer": 1.2,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROUND 2",
+     "von": "S08~cheats-0.2",
+     "bis": 13.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "asse",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.8,
+      0,
+      2.4
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 8
+    },
+    "alt": {
+     "pos": [
+      0.8,
+      0,
+      2.4
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "axokram",
+     "pos": [
+      -0.8,
+      0.75,
+      3.1
+     ],
+     "offen": 0,
+     "art": "karten",
+     "groesse": 0.85
+    },
+    {
+     "id": "k2",
+     "typ": "axokram",
+     "pos": [
+      0.8,
+      0.75,
+      3.1
+     ],
+     "offen": 0,
+     "art": "karten",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "5 ACES. EACH.",
+     "von": "S09~five-0.1",
+     "bis": 15.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "axokram",
+     "pos": [
+      0.95,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "art": "pfannkuchen",
+     "groesse": 0.65
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "kopf_kratzen",
+     "von": "S10-0.05",
+     "dauer": 1.4,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 PANCAKES?",
+     "von": "S10~nine-0.1",
+     "bis": 17.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       1.9,
+       7.6
+      ],
+      "blick": [
+       0.2,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S11~smiled-0.1",
+     "dauer": 1.0,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YUM",
+     "von": "S11~smiled-0.1",
+     "bis": 18.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "alt": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "alt",
+     "was": "weinen",
+     "von": "S12-0.05",
+     "dauer": 1.5,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOOO!",
+     "von": "S12~cried-0.15",
+     "bis": 20.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verpasst",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "alt": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "alt",
+     "was": "panikarme",
+     "von": "S13-0.02",
+     "dauer": 1.2,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PANCAKES?!",
+     "von": "S13~pancakes-0.1",
+     "bis": 21.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "umarmt",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.42,
+      0,
+      3.0
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 45
+    },
+    "alt": {
+     "pos": [
+      0.42,
+      0,
+      3.0
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -45
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S14~hugged-0.15",
+     "dauer": 1.0,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AWWW",
+     "von": "S14~hugged-0.1",
+     "bis": 22.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meiner",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 8
+    },
+    "alt": {
+     "pos": [
+      0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S15~grandpa-0.3",
+     "dauer": 1.3,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "alt",
+     "was": "jubeln",
+     "von": "S15~grandpa-0.2",
+     "dauer": 1.2,
+     "ausdruck": "stern_augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S15~grandpa-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      2.2,
+      3.2
+     ],
+     "farbe": "#fff4b0",
+     "anzahl": 40,
+     "radius": 1.0
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOUND HIM!",
+     "von": "S15~grandpa-0.15",
+     "bis": 24.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beide",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.0,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 8
+    },
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "alt": {
+     "pos": [
+      1.0,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S16~both-0.3",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "alt",
+     "was": "jubeln",
+     "von": "S16~both-0.2",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "leo",
+     "was": "springen",
+     "von": "S16~both-0.2",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KEEP BOTH!",
+     "von": "S16~both-0.15",
+     "bis": 25.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuesse",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "axolotlsee"
+   },
+   "licht": "axolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ax",
+     "typ": "stadtaxolotl",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "opas": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 + 1",
+     "von": "S17~each-0.15",
+     "bis": 27.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wie",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.62,
+      0,
+      3.1
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 30
+    },
+    "alt": {
+     "pos": [
+      0.62,
+      0,
+      2.9
+     ],
+     "ausdruck": "froh",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "kopf_kratzen",
+     "von": "S18~then-0.05",
+     "dauer": 1.6,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BUT HOW?!",
+     "von": "S18~how-0.1",
+     "bis": 30.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lief",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "alt": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "alt",
+     "was": "nicken",
+     "von": "S19~walked-0.15",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I WALKED",
+     "von": "S19~walked-0.2",
+     "bis": 31.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "worauf",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "kopf_kratzen",
+     "von": "S20-0.03",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ON WHAT?",
+     "von": "S20-0.03",
+     "bis": 32.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fenster",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "axostube",
+    "fenster": "bein"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "alt": {
+     "pos": [
+      0.85,
+      0,
+      1.6
+     ],
+     "ausdruck": "froh",
+     "richtung": -160
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "alt",
+     "was": "winken",
+     "von": "S21~pointed-0.1",
+     "dauer": 1.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT.",
+     "von": "S21~window-0.15",
+     "bis": 34.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       2.6,
+       8.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bein",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "axolotlsee"
+   },
+   "licht": "axolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "axokram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "bein"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR LEG?!",
+     "von": "S22~leg-0.1",
+     "bis": 36.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ak",
+     "von": "S22-0.05",
+     "dauer": 1.6,
+     "weit": 0.5,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "winkt",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "axolotlsee"
+   },
+   "licht": "axolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "axokram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "bein"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIII!",
+     "von": "S23~waving-0.2",
+     "bis": 37.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       4.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neu",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "axolotlsee"
+   },
+   "licht": "axolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ax",
+     "typ": "stadtaxolotl",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "opas": true,
+     "miene": "zwinkern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S24~whole-0.1",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A NEW ONE!!",
+     "von": "S24~axolotl-0.35",
+     "bis": 40.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       3.0,
+       15.4
+      ],
+      "blick": [
+       0.35,
+       2.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "axostrasse",
+    "opas": true
+   },
+   "licht": "axolicht",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW TOWN",
+     "von": "S25~town-0.35",
+     "bis": 41.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       12.5
+      ],
+      "blick": [
+       0,
+       2.0,
+       -1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tueren",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "axostrasse",
+    "opas": true
+   },
+   "licht": "axolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "h1",
+     "typ": "axokram",
+     "pos": [
+      -1.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "haustor",
+     "groesse": 0.72
+    },
+    {
+     "id": "h2",
+     "typ": "axokram",
+     "pos": [
+      1.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "haustor",
+     "groesse": 0.72
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CREAK CREAK",
+     "von": "S26~door-0.1",
+     "bis": 43.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "h1",
+     "von": "S26~every",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "h2",
+     "von": "S26~door",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "putzen",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "axostrasse",
+    "opas": true
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "o3": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 6
+    },
+    "o4": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    },
+    "o5": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "z1",
+     "typ": "axokram",
+     "pos": [
+      -0.98,
+      1.5,
+      3.42
+     ],
+     "offen": 0,
+     "art": "zahnbuerste",
+     "groesse": 1.0
+    },
+    {
+     "id": "z2",
+     "typ": "axokram",
+     "pos": [
+      0.02,
+      1.5,
+      3.62
+     ],
+     "offen": 0,
+     "art": "zahnbuerste",
+     "groesse": 1.0
+    },
+    {
+     "id": "z3",
+     "typ": "axokram",
+     "pos": [
+      1.02,
+      1.5,
+      3.42
+     ],
+     "offen": 0,
+     "art": "zahnbuerste",
+     "groesse": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRUSH BRUSH BRUSH",
+     "von": "S27~brushing-0.2",
+     "bis": 45.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "axostrasse",
+    "opas": true
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "o3": {
+     "pos": [
+      -1.05,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 6
+    },
+    "o4": {
+     "pos": [
+      -0.38,
+      0.35,
+      2.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "o5": {
+     "pos": [
+      0.38,
+      0.35,
+      2.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    },
+    "o6": {
+     "pos": [
+      1.05,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": -6
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.7
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "z1",
+     "typ": "axokram",
+     "pos": [
+      -1.03,
+      1.5,
+      3.42
+     ],
+     "offen": 0,
+     "art": "zahnbuerste",
+     "groesse": 1.0
+    },
+    {
+     "id": "z2",
+     "typ": "axokram",
+     "pos": [
+      1.07,
+      1.5,
+      3.42
+     ],
+     "offen": 0,
+     "art": "zahnbuerste",
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "o3",
+     "was": "winken",
+     "von": "S28~grandpa-0.3",
+     "dauer": 3.6,
+     "ausdruck": "froh"
+    },
+    {
+     "wer": "o4",
+     "was": "winken",
+     "von": "S28~grandpa-0.2",
+     "dauer": 3.6,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "o5",
+     "was": "winken",
+     "von": "S28~grandpa-0.25",
+     "dauer": 3.6,
+     "ausdruck": "froh"
+    },
+    {
+     "wer": "o6",
+     "was": "winken",
+     "von": "S28~grandpa-0.15",
+     "dauer": 3.6,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S28~grandpa-0.1",
+     "dauer": 3.4,
+     "ausdruck": "zahngrinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S28~grandpa-0.12",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL GRANDPA!!!",
+     "von": "S28~grandpa-0.1",
+     "bis": "S28.ende+0.9",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S28.ende+1.0",
+   "ort": {
+    "name": "axostube"
+   },
+   "licht": "axolicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      -1.0,
+      0,
+      2.6
+     ],
+     "ausdruck": "ko",
+     "richtung": 8
+    },
+    "alt": {
+     "pos": [
+      1.0,
+      0,
+      2.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "panikarme",
+     "von": "S28.ende+1.2",
+     "dauer": 2.0,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "oma",
+     "was": "umfallen",
+     "von": "S28.ende+1.6",
+     "dauer": 1.6,
+     "ausdruck": "ko"
+    },
+    {
+     "wer": "alt",
+     "was": "schulterzucken",
+     "von": "S28.ende+1.4",
+     "dauer": 1.4,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MORE PANCAKES!",
+     "von": "S28.ende+1.4",
+     "bis": "S28.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 129 · Requisit: 497 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 136 · Übergang: 5
+Stand: Ort: 132 · Requisit: 499 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 137 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -250,6 +250,89 @@ Art: **außen** · Standardlicht: `pfautag` · Aliase: `feather_street` · Kamer
 **Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
 
 _keine_
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `axolotlsee`
+
+Heller See unter Wasser (Boden y 0, Mitte frei ±7 m): Sandboden mit Kieseln, runde Steine, wehende Wasserpflanzen, Lichtstrahlen, aufsteigende Blasen.
+
+Art: **außen** · Standardlicht: `axolicht` · Aliase: `axolotl_lake` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | See von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `axostrasse`
+
+Straße auf rosa Axolotl-Haut (Boden y 0, Mitte frei): Häuser links und rechts, dahinter See mit Pflanzen, Lichtstrahlen, Blasen und zwei großen roten Kiemen-Federn. opas = alle Häuser wie Opas Haus (hellblau, blaues Dach). leer = ohne Häuser in der Mitte hinten.
+
+Art: **außen** · Standardlicht: `axolicht` · Aliase: `axolotl_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `opas` | true/false | `false` | alle Häuser wie Opas |
+| `leer` | true/false | `false` | nur Seitenhäuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `axostube`
+
+Gemütliches Wohnzimmer (Boden y 0, Mitte frei; Rückwand z -2.6) mit gelber Tapete, Teppich, Bild und großem Fenster Mitte y 2.6 (3 m breit) zum türkisen See. fenster see \| bein (das alte Bein mit Socke und Opas Haus steht draußen und winkt).
+
+Art: **innen** · Standardlicht: `axolicht` · Aliase: `axolotl_living_room` · Kamera bleibt im Raum: x -4…4, y 0.2…5, z -2…14
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fenster` | `see` \\| `bein` | `see` | was draußen ist |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,1]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Zimmer von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -4751,6 +4834,17 @@ Kleines rundes Auto. · Größe ≈ 3.8 m · Halten: mit beiden Händen · Alias
 |---|---|---|---|
 | `farbe` | Farbe | `#d64545` |  |
 
+### `axokram`
+
+Kleinkram für die Axolotl-Stadt: bein (das alte Bein steht aufrecht als eigene Figur, 4.2 hoch, Ringelsocke unten, Opas Haus oben; winkt/hüpft; oeffnen = hüpft 3 m nach vorn), beinflug (Bein treibt im Wasser), zehen (neuer Fuß ganz nah, Zehen wackeln), haustor (Opas Haus groß 3.6 m, Tür geht nach außen auf), zahnbuerste (Bürste mit Schaum, quer, Kopf im Ursprung links, schrubbt), pfannkuchen (Turm mit 9 Stück auf Teller 1.5 m, oeffnen = Turm wird aufgegessen), suppe (grüne Suppe im Teller auf Tisch 1.1 m, dampft), karten (Fächer mit fünf Assen, Mitte y 0), sessel (großer grüner Ohrensessel 2.1 m), kalender (Abreißkalender 2.2 m, schrift; oeffnen = Blätter fliegen), herzen (steigen auf). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `axolotl_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `bein` \\| `beinflug` \\| `zehen` \\| `haustor` \\| `zahnbuerste` \\| `pfannkuchen` \\| `suppe` \\| `karten` \\| `sessel` \\| `kalender` | `bein` | was |
+| `schrift` | Text | `DAY 40` | Aufschrift |
+| `socke` | true/false | `true` | Socke |
+
 ### `backzutat`
 
 Große Backzutat (1.2 m hoch): art mehl (Sack, stäubt), zimt (Zimtstangen mit Schleife), salz (Streuer, rieselt, kippt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `ingredient`
@@ -8922,6 +9016,18 @@ Riesige Anglerfisch-Dame von vorn, Blick +Z (Bauch y 0.4, Scheitel y 5.2, breit 
 | `nurlampe` | true/false | `false` | nur Laterne |
 | `bauch` | true/false | `false` | dicker Bauch |
 | `mann` | true/false | `false` | Ehemann an der Backe |
+
+### `stadtaxolotl`
+
+Riesige rosa Axolotl-Dame von vorn, Blick +Z (Boden y 0, Kopf Mitte y 2.7, Scheitel y 4.1, breit 7): breiter Kopf, dauerndes Lächeln, je drei rote Feder-Kiemen, Stadt auf dem Kopf, zwei Vorderbeine; auf dem rechten (x 1.6 … 3.6) steht Opas blaues Haus. bein dran \| weg (Stummel mit Pflaster) \| ab (oeffnen = Bein ploppt ab und schwebt nach rechts oben vorn davon) \| waechst (oeffnen 0 … 1 = neues Bein wächst); socke = Ringelsocke am rechten Bein; opas = alle Häuser sehen aus wie Opas Haus; miene froh\|schock\|zwinkern\|muede. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `axolotl_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `bein` | `dran` \\| `weg` \\| `ab` \\| `waechst` | `dran` | rechtes Bein |
+| `socke` | true/false | `true` | Ringelsocke |
+| `opas` | true/false | `false` | alle Häuser wie Opas |
+| `miene` | `froh` \\| `schock` \\| `zwinkern` \\| `muede` | `froh` | Gesicht |
 
 ### `stadtbaum`
 
@@ -14318,6 +14424,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `abendrot_hell` | Sonnenuntergang mit hellem Vordergrund: orange-rosa Himmel, warme Kante, aber Haut und Kleidung bleiben natürlich. | `bright_sunset` |
 | `adlerschatten` | Der Adler steht vor der Sonne: Himmel tief blau-lila, hartes Licht von hinten. | – |
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
+| `axolicht` | Heller See: türkises Wasser, weiches Sonnenlicht von oben, freundlich. | – |
 | `backerinnerung` | Erinnerung in der Wolken-Backstube: warmes Bernstein, wenig Farbe, Gesichter klar. | – |
 | `backhimmel` | Über den Wolken: violettblauer Sternenhimmel, warmes Ofenlicht, weiche Schatten. | – |
 | `beutellicht` | Im Beutel: warmes Rosa mit Lampenschein, dunkle Ecken. | – |
