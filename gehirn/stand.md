@@ -2,6 +2,8 @@
 
 *Zuletzt aktualisiert: 25.12.2026, 10:10 UTC*
 
+**Musik-Videos (25.12.):** TWENTY NIGHTS (184) neu als Neon-Film nach dem Part des Besitzers gebaut (`filme/neon/184.js`, 47,5 s, 58 Bilder, stumm) und geschickt. WARTET auf sein Ja, erst dann in den Ordner. Danach: PARTY'S OVER (Part vom Besitzer nötig). Tipp: Hat der Clip Text im Bild, die Wort-Zeiten dort ablesen. Figur ausblenden: `geist` nie genau 0 (0 = voll sichtbar), sondern mindestens 0.002.
+
 ## Ziel des Besitzers
 - Claude führt den Kanal „Rryum“ so selbstständig wie möglich, denkt selbst mit und verbessert sich ständig.
 - **Block-Geschichten:** englische animierte Klötzchen-Geschichten über Götter und besondere Fähigkeiten, eigene Figuren,
