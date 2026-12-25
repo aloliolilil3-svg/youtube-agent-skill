@@ -1997,6 +1997,27 @@ class EnglishSynthTest(unittest.TestCase):
             timings = tts.make_voice(pairs, out, engine=engine, pause=0.4, namen=["Jori"], **kwargs)
         return out, timings, so.getvalue(), se.getvalue()
 
+    def test_akzent_vorlage(self):
+        modelle = self.tmp / "modelle"
+        modelle.mkdir()
+        for name in ("tokenizer.json", "default_voice.wav", "default_voice.wav.sha256"):
+            (modelle / name).write_text("normal")
+        vorlage = self.tmp / "indien.wav"
+        vorlage.write_text("akzent")
+        helper, gesehen = FakeEnglishHelper(), {}
+
+        def merken(cmd, timeout=None, stdin=None):
+            ordner = Path(cmd[cmd.index("--modelle") + 1])
+            gesehen.update({f.name: f.read_text() for f in ordner.iterdir()})
+            return helper(cmd, timeout=timeout, stdin=stdin)
+        with mock.patch.dict(os.environ, {"RRYUM_VORLAGE": str(vorlage)}):
+            self.speak("chatterbox", merken, einstellung=tts.en_setting_from({}))
+        self.assertEqual(gesehen, {"tokenizer.json": "normal", "default_voice.wav": "akzent"})
+        self.assertEqual((modelle / "default_voice.wav").read_text(), "normal")  # das Modell bleibt, wie es ist
+        with mock.patch.dict(os.environ, {"RRYUM_VORLAGE": str(self.tmp / "fehlt.wav")}), \
+                self.assertRaisesRegex(tts.PiperError, "Akzent-Vorlage"):
+            self.speak("chatterbox", helper, einstellung=tts.en_setting_from({}))
+
     def test_chatterbox_sentence_by_sentence(self):
         helper = FakeEnglishHelper(fehler={3: 2})
         out, timings, stdout, stderr = self.speak("chatterbox", helper, einstellung=tts.en_setting_from({}))

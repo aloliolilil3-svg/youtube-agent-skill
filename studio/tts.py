@@ -1831,6 +1831,17 @@ def synth_chatterbox(sentences: list[str], einstellung: dict, namen: list[str]) 
         raise PiperError(f"Das Hilfsskript {CB_HELPER} fehlt (gehört zum Repository).")
     teile = ensure_chatterbox()
     with tempfile.TemporaryDirectory(prefix="tts-chatterbox-") as tmp:
+        vorlage = os.environ.get("RRYUM_VORLAGE", "").strip()
+        if vorlage:  # Erzähler mit Akzent (studio/legenden/akzent): Vorlage einer freien Computerstimme, kein Mensch
+            if not Path(vorlage).is_file():
+                raise PiperError(f"Die Akzent-Vorlage {vorlage} fehlt.")
+            schatten = Path(tmp) / "modelle"
+            schatten.mkdir()
+            for f in Path(teile["modelle"]).iterdir():
+                if not f.name.startswith("default_voice.wav"):
+                    (schatten / f.name).symlink_to(f)
+            (schatten / "default_voice.wav").symlink_to(Path(vorlage).resolve())
+            teile = {**teile, "modelle": schatten}
         cmd = [str(teile["python"]), "-I", str(CB_HELPER), "--saetze", "--modelle", str(teile["modelle"]),
                "--decoder", str(teile["decoder"]), "--ordner", tmp,
                "--exaggeration", f"{einstellung['exaggeration']:g}", "--cfg", f"{einstellung['cfg']:g}",
