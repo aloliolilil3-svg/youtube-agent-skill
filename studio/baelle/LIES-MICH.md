@@ -44,3 +44,11 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
   Schrift und Uhr bleiben im Bild. Beim Schicken das Tempo (BPM) und die Sekunde des Höhepunkts dazuschreiben. Keine eigene Musik mehr dafür.
 - Jeder Song bekommt eine eigene Welt und eine eigene verrückte Idee zum Titel; Aufprälle im Takt des Songs.
 - **Titel im Ordner = Titel des Songs** („Song – Künstler“, Wunsch vom 25.12.). Die spannende Zeile kommt in den kleinen Text darunter.
+
+## Regel des Besitzers (25.12.2026): wenige Ringe, jeder Ring ein Knall
+
+- Wenige Ringe: 8 (lange Filme 10), langsamer. Nie wieder 24 bis 50 Ringe.
+- Jeder Ring ist ein großer Moment: Blitz, Wackeln, Druckwelle, Wasserfall stärker, Pegel-Balken eine Stufe höher.
+- Der Wasserfall kommt in jedem Song-Video vor, in den Farben der Welt.
+- Song-Videos gehen stumm raus, der Titel ist der Name des Songs. Auch keine eigene Ersatz-Musik dazu.
+- Stück für Stück: ein Video schicken, Meinung des Besitzers abwarten, erst dann das nächste.

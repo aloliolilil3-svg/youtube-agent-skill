@@ -171,6 +171,7 @@ NAMEN = {
     "brasilien_teppich": "eigene Gruselmusik für Brasilien: Berimbau, Caxixi-Rassel und ferne Surdo-Trommel (Teppich, beliebig lang)",
     "italien_teppich": "eigene Gruselmusik für Italien: Mandoline mit Zitter-Anschlag, Tamburello und atmendes Akkordeon (Teppich)",
     "china_teppich": "eigene Gruselmusik für China: Guzheng, gleitende Erhu, Holzblock und große Trommel (Teppich)",
+    "frankreich_teppich": "eigene Gruselmusik für Frankreich: langsamer Walzer mit Drehleier, verstimmter Spieluhr und Akkordeon (Teppich)",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -2847,6 +2848,45 @@ def _china_teppich(k, n):
         u = np.arange(m) / RATE
         _lege_kreis(trommel, np.sin(2 * np.pi * np.cumsum(82 + 40 * np.exp(-u / 0.04)) / RATE) * np.exp(-u / 0.24) * np.clip(u / 0.002, 0, 1), int((q + 0.5) * n / takte) % n, 0.0, 1.0)
     return 0.053 * bass + _hall_kreis(0.4 * zither + 0.35 * geige + 0.14 * holz + 0.14 * trommel, 3.0, 0.45, hell=0.3, samen=100)
+
+
+@_teppich("frankreich_teppich")
+def _frankreich_teppich(k, n):
+    # Eigene Gruselmusik für Frankreich (25.12.2026): langsamer Walzer in Moll. Drehleier als Dauerton, verstimmte Spieluhr
+    # mit der Weise, gezupfter Bass auf die Eins, zwei leise Akkordeon-Atemzüge. Eigene Töne, kein fremdes Stück.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    leier = np.zeros((n, 2))
+    for hz, a in ((73.4, 0.8), (110.0, 0.6), (146.8, 0.45), (220.0, 0.16)):
+        for cent, pos in ((-8, -0.35), (8, 0.35)):
+            f = _kreis_hz(hz * 2 ** (cent / 1200), n)
+            ph = 2 * np.pi * f * t + rng.uniform(0, 6.28)
+            leier += _pan(a * sum(np.sin(r * ph) / r ** 1.15 for r in (1, 2, 3, 4, 5, 6)), pos)
+    leier *= (0.7 + 0.3 * np.sin(2 * np.pi * _kreis_hz(0.35, n) * t))[:, None]
+    uhr, bass, akk = np.zeros((n, 2)), np.zeros((n, 2)), np.zeros((n, 2))
+    takte = max(1, round(n / RATE / 1.95))
+    weise = (((0, 880.0), (2, 932.3)), ((0, 880.0), (1, 698.5), (2, 587.3)), ((0, 659.3), (2, 698.5)), ((0, 554.4),),
+             ((0, 587.3), (1, 698.5), (2, 880.0)), ((0, 1174.7), (2, 1108.7)), ((0, 932.3), (1, 880.0), (2, 659.3)), ((0, 587.3),))
+    grund = (73.4, 73.4, 110.0, 110.0, 73.4, 98.0, 110.0, 73.4)
+    klang = ((293.7, 349.2, 440.0), (293.7, 349.2, 440.0), (277.2, 329.6, 440.0), (277.2, 329.6, 392.0),
+             (293.7, 349.2, 440.0), (293.7, 392.0, 466.2), (277.2, 329.6, 392.0), (293.7, 349.2, 440.0))
+    for q in range(takte):
+        ab = q * n / takte
+        for s, hz in weise[q % 8]:
+            m = int(1.9 * RATE)
+            u = np.arange(m) / RATE
+            y = sum(np.sin(2 * np.pi * hz * v * u) * a * np.exp(-u / d) for v, a, d in ((1.0, 1.0, 0.55), (1.004, 0.5, 0.5), (2.76, 0.28, 0.16), (5.4, 0.12, 0.06)))
+            _lege_kreis(uhr, y * np.clip(u / 0.001, 0, 1) * np.clip((1.9 - u) / 0.2, 0, 1), int(ab + (s / 3 + rng.uniform(0, 0.012)) * n / takte) % n, 0.25, 0.9 if s == 0 else 0.65)
+        m = int(1.2 * RATE)
+        u = np.arange(m) / RATE
+        y = sum(np.sin(2 * np.pi * grund[q % 8] * r * u) / r ** 1.2 * np.exp(-u * r / 0.7) for r in range(1, 8))
+        _lege_kreis(bass, y * np.clip(u / 0.004, 0, 1) * np.clip((1.2 - u) / 0.15, 0, 1), int(ab) % n, -0.1, 1.0)
+        for s in (1, 2):
+            m = int(0.42 * RATE)
+            u = np.arange(m) / RATE
+            y = sum(np.sin(2 * np.pi * hz * c * r * u) / r ** 1.3 for hz in klang[q % 8] for c in (0.996, 1.004) for r in (1, 2, 3, 4))
+            _lege_kreis(akk, y * np.sin(np.pi * np.clip(u / 0.42, 0, 1)) ** 0.7, int(ab + s / 3 * n / takte) % n, -0.4, 0.5)
+    return 0.026 * leier + _hall_kreis(0.2 * uhr + 0.16 * bass + 0.03 * akk, 2.8, 0.42, hell=0.4, samen=103)
 
 
 @_teppich("grillen_teppich")
