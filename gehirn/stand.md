@@ -29,7 +29,7 @@
 1. **Video-Ordner** (`studio/ordner/LIESMICH.md`): EIN Ordner mit allen Videos, der Link bleibt immer gleich; jedes neue Video sofort hinein.
 2. **Texte:** nur noch Titel, kleiner Text, Hashtags – ohne Überschrift und ohne Hinweis-Satz.
 3. **Neue Regeln:** Kämpfe mit mehr Wucht und Wendungen; Pip, der verirrte Postbote, in jeder neuen Block-Geschichte.
-4. **Rechenliste (in dieser Reihenfolge):** 119 Schnee (fertig, wird geteilt nach 33, 68), 120 Handy hat Fieber, 121 Gähnen. Jedes fertige Video prüfen, in Parts teilen (≤ 1 Min), schicken, in den Ordner.
+4. **Rechenliste (in dieser Reihenfolge):** 120 Handy hat Fieber (rechnet), 121 Gähnen. Jedes fertige Video prüfen, in Parts teilen (≤ 1 Min), schicken, in den Ordner.
 5. **Anime-Kampf 06 ohne Credits:** `nacht1.sh` läuft (Bilder → Nachbesserung → Texte → 8 Clips), danach weitere Clips, dann `schnitt.py t06.py` (ca. 49 s), prüfen, schicken, Ordner. Alle Stimmen der Block-Filme sind fertig.
 6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
 7. **Schluss-Twist (Wunsch vom 24.12.):** jede neue Geschichte endet mit einer wirklich unerwarteten Wendung, Regeln in `studio/FORMAT.md` („Der Schluss-Twist“), Muster: 128.
