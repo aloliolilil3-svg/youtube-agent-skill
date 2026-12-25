@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 95 · Requisit: 450 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 107 · Übergang: 5
+Stand: Ort: 99 · Requisit: 461 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 110 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1191,6 +1191,32 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `klasse`, `classr
 | `plakat` | Plakat an der rechten Wand (1.0 × 0.7 m) |
 | `tafel` | die grüne Tafel (3.2 × 1.25 m) – Kreideschrift, z. B. „2 + 2 = ?“ |
 
+### `kopfzimmer`
+
+Zimmer, das kopfüber hängt: Boden ist die weiße Zimmerdecke mit einer Lampe, die nach oben steht (x 1.7, z 0); auf dem Haufen links Stuhl, Kissen, Bücher; ganz oben (y 5) klebt der Holzboden mit Teppich und Tür kopfüber, Fenster und Bild stehen kopf. Platz für Figuren x -1 bis 1, z 1 bis 4.
+
+Art: **innen** · Standardlicht: `raupentag` · Aliase: `upside_down_room` · Kamera bleibt im Raum: x -6…6, y 0.1…9, z -6…16
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,2.5]` | 0° | stehen | – | auf der Zimmerdecke |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Zimmer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `krachplatz`
 
 Festplatz der lautesten Stadt (18 × 40 m frei): runder bunter Kampfboden bei (0,0,2), Tribünen links und rechts ab x ±9, Häuser mit Trichterdächern, Wimpelketten, hinten offene Hügel. licht = wie viele Fenster leuchten.
@@ -2276,6 +2302,35 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `stadtpark`, `ente
 |---|---|
 | `schild` | Holzschild am Weg (1.2 × 0.6 m), ohne Text „ENTENTEICH“ |
 
+### `puppeninnen`
+
+Im Inneren der Riesenpuppe: hohe runde goldgrüne Höhle mit dicken Rippen, durch die Sonne leuchtet, schwebende Goldkörnchen. suppe = der Boden ist eine wabernde grüne Suppe (Oberfläche y 0.9, Figuren stehen darin bis zum Bauch), darin treiben Dächer, Löffel und Möbel. ohne suppe = weicher heller Boden (y 0) mit schiefen Häuschen. riss = helles Licht bricht hinten durch einen Spalt.
+
+Art: **außen** · Standardlicht: `puppenlicht` · Aliase: `inside_chrysalis` · Kamera bleibt im Raum: x -12…12, y 0.1…20, z -12…26
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `suppe` | true/false | `true` | Suppe |
+| `riss` | true/false | `false` | Licht-Spalt |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Höhle von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `ranglistenarena`
 
 Runde Kampfarena mit vollen Rängen (frei x ±12, z −11 bis 34): heller Steinboden mit leuchtendem Ring um (0,0,0), Mauer mit Neonstreifen, Hunderte Klotz-Zuschauer, hinten Königsloge (Boden y 5, z −15.5, Platz für eine Figur bei (0,5.05,−14.6)), rote und violette Fahnen, vier Lichttürme.
@@ -2349,6 +2404,63 @@ Art: **innen** · Standardlicht: `innen_nacht` · Aliase: `weltraum`, `raumschif
 | Fläche | Beschreibung |
 |---|---|
 | `bildschirm` | großer Bildschirm an der linken Wand (2.2 × 1.2 m), leuchtend |
+
+### `raupenast`
+
+Blühender Apfelbaum: Himmel, hellgrüne Blätter, rosa Blüten, fallende Blütenblätter. Die Mitte ist frei; dort liegt ein dicker Ast (Oberkante y 0, z 0) für die Riesenraupe. ast aus = nur Luft (für Puppe, Vogel, Motte). kahl = Blätter abgefressen.
+
+Art: **außen** · Standardlicht: `raupentag` · Aliase: `caterpillar_branch` · Kamera bleibt im Raum: x -40…40, y -10…40, z -20…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ast` | true/false | `true` | Ast in der Mitte |
+| `kahl` | true/false | `false` | fast alles abgefressen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,0]` | 0° | stehen | – | auf dem Ast |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Ast von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `raupenruecken`
+
+Oben auf der Riesenraupe: weiche hellgrüne Polster mit gelben Punkten (vorn flach, y 0), hinten zwei Reihen bunte Häuschen, dahinter der orange Hinterkopf mit zwei Fühlern und der Blütenbaum. haeuser aus = ganz vorn am Kopf, viel freier Platz. nacht passt zu raupenabend.
+
+Art: **außen** · Standardlicht: `raupentag` · Aliase: `caterpillar_back` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `haeuser` | true/false | `true` | Häuschen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Rücken von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `riesenhalle`
 
@@ -3641,6 +3753,15 @@ Kleiner roter Tempel (3 m breit), der in Wahrheit der Affenkönig ist: zwei rund
 | `dach` | Farbe | `#1f8a86` | Dachfarbe |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand (1 = erwischt) |
 
+### `alarmglocke`
+
+Große goldene Glocke im Holzgestell (3 m hoch, Fuß y 0), schwingt wild (laeutet). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `alarm_bell`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `laeutet` | true/false | `true` | schwingt |
+
 ### `ameisenzug`
 
 Winzige Block-Ameisen (0.16 m lang) laufen in einer Reihe von links nach rechts über den Weg und tragen weiße Babys über dem Kopf. „jubel“ = sie bleiben stehen und hüpfen. Ursprung = Boden, Mitte der Reihe. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `ants`, `ant_parade`
@@ -3710,6 +3831,16 @@ Badfenster (1.9 × 1.9 m, Mitte y 0, Rahmen bei z 0) und dahinter das riesige ge
 | `blicky` | Zahl (≥ -1, ≤ 1) | `0` | Blick |
 | `sucht` | true/false | `false` | Auge wandert hin und her |
 | `bon` | true/false | `false` | Rechnung an der Scheibe |
+
+### `augenklappe`
+
+Ein riesiges Schlangenauge (2.8 m breit) auf einem Holzgestell, so wie es die Leute vorn an der Raupe bedienen (Mitte y 2.3, Fuß y 0): oeffnen = grüne Lider klappen auf. blick = Pupille links/rechts. seil = Zugseil hängt links herunter. sucht = Pupille wandert. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `snake_eye_gate`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `blick` | Zahl (≥ -1, ≤ 1) | `0` | Pupille |
+| `sucht` | true/false | `false` | Pupille wandert |
 
 ### `augenpaar`
 
@@ -3811,6 +3942,15 @@ Großer, eckiger Parkbaum mit einem schweren Ast, der zur Seite (+X) ragt – kn
 | `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der auch der Wind stillsteht (Zeit angehalten; 0 = nie) |
 | `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der er wieder weht (0 = bleibt still) |
 
+### `bauplankiste`
+
+Alte Holzkiste (1.3 m breit, Fuß y 0) mit Aufkleber text; oeffnen = Deckel klappt auf und ein großer blauer Bauplan mit Flügel-Zeichnung schwebt heraus (bis y 2.6). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `blueprint_box`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `text` | Text | `OPEN LATER` | Aufkleber |
+
 ### `beerenkostuem`
 
 Beeren-Kostüm für ein Kind (1.25 m): pralle rote Kugel um den Körper, Kopf schaut oben heraus (Kugelmitte y 0.44), darüber ein grüner Blätterkranz. Figur genau auf die gleiche Stelle setzen. oeffnen = plumpst von oben herunter. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `berry_costume`
@@ -3857,6 +3997,15 @@ Große Block-Sonne (Ø 5 m) aus leuchtenden Würfeln; „oeffnen“ 0 = ganz, 1 
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | abgebissen |
 | `helligkeit` | Zahl (≥ 0, ≤ 4) | `1` | Licht |
+
+### `blattschule`
+
+Schulhaus aus einem großen grünen Blatt gebaut (3.6 m breit, 3.4 m hoch, Fuß y 0, Schild SCHOOL). oeffnen = es wird in runden Bissen von rechts nach links aufgegessen, bis nur noch die Tür steht. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `leaf_school`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `text` | Text | `SCHOOL` | Schild |
 
 ### `blinzelkrone`
 
@@ -6265,6 +6414,16 @@ Große Schüssel Nudelsuppe mit Stäbchen und Ei. · Größe ≈ 0.5 m · Halten
 |---|---|---|---|
 | `farbe` | Farbe | `#2f6fd0` | Schüssel |
 
+### `omaklavier`
+
+Braunes Klavier (2.2 m breit, 1.6 hoch, Fuß y 0, Tasten vorn +Z) mit Kerzen und Blumenvase; schwimmt = schaukelt wie ein Boot; bunte Noten steigen auf. Klavierspielerin davor hinstellen (z +0.9) mit dem Rücken zur Kamera oder daneben. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `grandma_piano`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `schwimmt` | true/false | `false` | schaukelt |
+| `noten` | true/false | `true` | Noten steigen auf |
+
 ### `omasocke`
 
 Dicke Ringelsocke von Oma (0.9 m hoch, Mitte y 0) mit Loch, aus dem man hindurchsieht; dreht sich, wenn dreht an ist. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `grandma_sock`
@@ -6540,6 +6699,20 @@ Kleine Block-Schnecke mit Stielaugen, Lächeln und Startnummer am Haus, kriecht 
 | `farbe` | Farbe | `#f2d08a` | Körper |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | winkt |
 
+### `rennstadt`
+
+Die ganze Stadt rennt in Blickrichtung +Z auf die Kamera zu (bunte Leute 1.7 m, Füße y 0; Bereich breite × tiefe, Ursprung = vorn Mitte, nach hinten). steht = drängelt sich dicht auf der Stelle und hüpft. haeufung = stapelt sich nach hinten hoch. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `running_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `anzahl` | ganze Zahl (≥ 1, ≤ 200) | `46` | Leute |
+| `breite` | Zahl (≥ 1, ≤ 30) | `7` | Breite |
+| `tiefe` | Zahl (≥ 1, ≤ 40) | `12` | Tiefe |
+| `tempo` | Zahl (≥ 0, ≤ 14) | `5` | Lauftempo |
+| `steht` | true/false | `false` | drängelt auf der Stelle |
+| `haeufung` | Zahl (≥ 0, ≤ 1.5) | `0` | steigt nach hinten an |
+
 ### `replaywand`
 
 Riesige Stadion-Videowand (6.4 × 5.4 m, Bildmitte y 3.6, Blick +Z) zeigt eine Wiederholung: bild kartoffel\|socke\|wasch, hinten steht immer der kleine Postbote Pip. oeffnen = roter Kreis springt um Pip. schatten = hinter ihm steht ein Schatten mit Krone. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `video_replay`
@@ -6736,6 +6909,18 @@ Schwebender Kugelfisch (schlank 4.4 m lang, aufgepumpt 5.6 m Kugel mit Stacheln,
 | `schielt` | Zahl (≥ 0, ≤ 1) | `0.6` | wie stark die Augen einzeln wandern |
 | `drehwinkel` | Zahl (≥ -720, ≤ 720) | `180` | Drehung bei treibt drehen (Grad) |
 
+### `riesenmotte`
+
+Riesige flauschige Motte, fliegt (Körpermitte y 0, Spannweite 8 m, Blick +Z): orange-rosa Flügel mit zwei großen Schlangenaugen darauf, Raupengesicht, Häuschen auf den Flügelkanten. oeffnen = Flügel entfalten sich. augen_zu = Schlangenaugen zu. blick = wohin die Flügelaugen schauen. ruhig = kaum Flügelschlag. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_moth`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `1` | Flügel offen |
+| `augen_zu` | true/false | `false` | Flügelaugen geschlossen |
+| `blick` | Zahl (≥ -1, ≤ 1) | `0` | Flügelaugen |
+| `ruhig` | true/false | `false` | kaum Flügelschlag |
+| `miene` | `froh` \\| `angst` | `froh` | Gesicht |
+
 ### `riesenpizza`
 
 Riesiges Salami-Pizzastück (≈ 1 m): dicker Rand, Käse mit Tropfen, Salamischeiben – „aufrecht“ (Rand unten, zum Halten in beiden Armen) oder „flach“; „bissen“ beißt die Spitze ab. · Größe ≈ 1 m · Halten: mit beiden Händen · Aliase: `pizzastueck`, `riesen_pizzastueck`
@@ -6746,6 +6931,28 @@ Riesiges Salami-Pizzastück (≈ 1 m): dicker Rand, Käse mit Tropfen, Salamisch
 | `bissen` | ganze Zahl (≥ 0, ≤ 3) | `0` | so oft wurde schon abgebissen (Spitze fehlt) |
 | `salami` | ganze Zahl (≥ 0, ≤ 8) | `6` | Anzahl Salamischeiben |
 | `neigung` | Zahl (≥ -60, ≤ 60) | `12` | aufrecht: so viele Grad nach hinten gekippt |
+
+### `riesenpuppe`
+
+Große goldgrüne Schmetterlingspuppe, hängt an einem Ast (Ast y 7, Puppe y 1.2 bis 6.4, Mitte x 0); oeffnen = sie wackelt, reißt vorn auf und helles Licht kommt heraus. fenster = kleine leuchtende Fenster der Stadt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_chrysalis`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `fenster` | true/false | `true` | leuchtende Fenster |
+
+### `riesenraupe`
+
+Weiche grüne Riesenraupe mit Häuschen auf dem Rücken. Zu: kriecht am Boden (Füße y 0, 7 m lang von x -4 bis x 2.8, Kopf rechts bei x 2.6 y 1.0, schaut zur Kamera +Z). oeffnen = bäumt sich auf und wird zur Schlange: 5.6 m hoch, dicker Dreieckskopf in der Mitte (x 0, y 4.3), zwei riesige gelbe Augen klappen auf, der kleine echte Kopf sitzt unten als Nase. miene froh\|angst\|kaut. haengt = hängt kopfüber an einem Ast (Ast y 7). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_caterpillar`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `froh` \\| `angst` \\| `kaut` | `froh` | kleines Gesicht |
+| `haeuser` | true/false | `true` | Häuschen |
+| `haengt` | true/false | `false` | hängt kopfüber |
+| `blick` | Zahl (≥ -1, ≤ 1) | `0` | Schlangenaugen schauen nach links/rechts |
+| `niest` | true/false | `false` | zuckt |
 
 ### `riesenrochen`
 
@@ -6840,6 +7047,17 @@ Riesiger, schimmernder Wassertropfen, der schwebt ("groesse" = Radius in m): bri
 | `traene` | Zahl (≥ 0, ≤ 1) | `0` | Tränenform: oben spitz (0 … 1) |
 | `klein` | Zahl (≥ 0, ≤ 1) | `0` | geschrumpft (0 = volle Größe, 1 = weg) |
 | `zacken` | ganze Zahl (≥ 0, ≤ 80) | `34` | Anzahl Eiszacken |
+
+### `riesenvogel`
+
+Riesiger runder blauer Vogel mit orangem Bauch und großem Schnabel (6.4 m hoch, Füße y 0, Blick +Z; Kopf y 4.9). miene hungrig\|froh\|angst. fliegt = Flügel schlagen, Füße angezogen. oeffnen (nur mit reiss) = der Reißverschluss am Bauch geht auf und eine kleine grüne Raupe schaut heraus (y 2.4). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_bird`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `miene` | `hungrig` \\| `froh` \\| `angst` | `hungrig` | Gesicht |
+| `fliegt` | true/false | `false` | fliegt |
+| `reiss` | true/false | `false` | Reißverschluss sichtbar |
 
 ### `riesenwaechter`
 
@@ -7096,6 +7314,16 @@ Der Schlinger, eine Riesenschlange (Kopf 9 m breit, offen 10 m hoch, Blick nach 
 | `stimmung` | `hungrig` \\| `traurig` \\| `froh` \\| `niesen` | `hungrig` | Augenausdruck |
 | `koerper` | true/false | `true` | Körperbögen dahinter |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Maul: 0 zu, 1 weit offen |
+
+### `schmelzhaus`
+
+Buntes Haus (3 m hoch, Fuß y 0), das beim Öffnen weich wird, zusammensackt und in einer grünen Pfütze endet. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `melting_house`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | Farbe | `#ffd2dc` | Wand |
+| `dach` | Farbe | `#8a4fd6` | Dach |
 
 ### `schmetterlingsnetz`
 
@@ -12858,6 +13086,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `nordmorgen` | Klarer nordischer Morgen: hellblauer Himmel, frisches Sonnenlicht. | – |
 | `nordnacht` | Nordische Nacht: tiefblau mit grünem Schimmer, helles Mondlicht. | – |
 | `ofenglut` | Feuerschein: glühend rot-oranger Raum, warmes Licht von vorn (Götter-Ofen). | – |
+| `puppenlicht` | In der Puppe: honiggoldenes Licht durch die grüne Wand. | – |
+| `raupenabend` | Abend im Blütenbaum: Violett und Orange. | – |
+| `raupentag` | Frühlingstag: klares Hellblau, warme Sonne, rosa Blüten. | – |
 | `regenwetter` | Regentag, aber freundlich: grauer Himmel und kühles, flaches Licht, dazu warmes Fülllicht von vorn – Gesichter und Kleidung behalten ihre Farben (anders als bei „sturm“). | `regentag`, `regen_freundlich` |
 | `riesendaemmerung` | Lila Dämmerung mit hellem Vordergrund: der Himmel wie „daemmerung“, aber Riesen, Bäume und Kinder bleiben klar zu sehen. | `giant_dusk` |
 | `riesenfeuer` | Halle der Riesen: warmes Feuerlicht, dunkelblaue Höhe. | – |

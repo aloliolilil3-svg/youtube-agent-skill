@@ -4,7 +4,7 @@ import * as K from './kern.js';
 import { TAKT, schlagzeit, kiefer, koerper, echt } from './biss.js';
 const { MX, MY, R, TAU, klemm, lerp, glatt, raus, zwischen, rgba, mix, ell, fuell, zieh, schein } = K;
 export const VOLL = 22, max = 'TEETH LEFT', CY = MY + 33, AUF = 161, BR = 298, HO = 186, R0 = 25, KAP = 44;
-export const eigen = true; export let START = [-114, -357, 411, -195], dauer = 40.7; export const setze = (s) => { START = s; };
+export const eigen = true; export let START = [163, -334, 525, 17], dauer = 39.6; export const setze = (s) => { START = s; };
 const kuppel = (() => { const p = []; for (let i = 0; i <= 28; i++) { const a = Math.PI + Math.PI * i / 28, x = Math.cos(a), y = Math.sin(a); p.push([Math.sign(x) * Math.abs(x) ** 0.86 * BR, -30 + Math.sign(y) * Math.abs(y) ** 0.86 * (HO - 30)]); } return [[-BR + 8, 0], ...p, [BR - 8, 0]]; })();
 const spalt = (k) => lerp(AUF, 1.5, k), AU = [84, -171, 55];
 const REIHE = (() => { const b = [38, 46, 54, 60, 64, 64, 64, 60, 54, 46, 38], l = []; let x = -b.reduce((a, c) => a + c, 0) / 2; b.forEach((q) => { l.push([x + q / 2, q, 54 + (q - 38) * 1.7]); x += q; }); return l; })();
