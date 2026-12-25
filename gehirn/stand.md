@@ -28,7 +28,7 @@
 ## In Arbeit (Reihenfolge)
 000. **Deep Music Storys (WICHTIGSTE Serie, Wunsch 25.12.):** zu jedem der 100 Playlist-Lieder ein gezeichneter Story-Film (Nummern 176–275 = Story 1–100).
    **NEU (25.12.):** alle Musik-Videos werden neu gemacht: Neon-Look, ohne Ton, ohne Erzähler, zu jedem gesungenen Wort ein eigenes Bild, traurig und tief. Regeln: `studio/FORMAT.md` „Deep Music Storys“ (★).
-   Reihenfolge: zuerst alle 13 von Nobu Woods (180 YOU geschickt, wartet auf das Ja; 184, 186, 193, 195, 199, 213, 215, 219, 225, 226, 236, 244), dann die übrigen. Der Besitzer schickt den gewünschten Part je Lied.
+   Reihenfolge: zuerst alle 13 von Nobu Woods (180 YOU bestätigt und im Ordner, als Nächstes 184 TWENTY NIGHTS, sobald der Part da ist; 184, 186, 193, 195, 199, 213, 215, 219, 225, 226, 236, 244), dann die übrigen. Der Besitzer schickt den gewünschten Part je Lied.
    **Neue Musik-Videos kommen erst nach dem Ja des Besitzers in den Ordner.** Die alten Erzähler-Fassungen 176–219 bleiben bis dahin drin (außer 180). Das Lied selbst kommt nie in die Datei. Nächste freie Nummer: 278.
 00. **Reihe „Parodien“ (Wunsch 25.12.):** Vorbild des Besitzers eins zu eins in Blockart, OHNE Ton, eigener Bereich im Ordner. 173 „Sprint gegen Fahrrad“:
    erste Fassung geschickt, genaue Fassung wird gerechnet (Werkzeug `studio/parodie/`) → schicken, Ordner.
