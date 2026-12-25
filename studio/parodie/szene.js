@@ -79,7 +79,6 @@ w(M(box(16, 18, 12, .1), mat('#141a2a'), -62, 9, -22)); for (let i = 0; i < 40; 
 for (let i = 0; i < 9; i++) w(M(box(2.4, 1.6 + rnd(i), 2, .5), mat('#1d3a24'), -47 + i * 1.5, .8, -24 - rnd(i) * 2));
 const laterne = (x, s) => { const g = new THREE.Group(); g.position.set(x, 0, -s); g.add(M(box(.17, 4.3, .17, .05), mat('#8a8478', { gl: .12 }), 0, 2.15), M(box(.4, .4, .4, .08), mat('#6b665c'), 0, .2)); for (const d of [-1, 1]) { const a = M(box(.1, .85, .1, .03), mat('#8a8478', { gl: .12 }), d * .28, 4.5); a.rotation.z = -d * .75; g.add(a); g.add(M(box(.62, .5, .62, .2), mat('#fff3c8', { gl: 3.2 }), d * .62, 4.95)); g.add(M(box(.7, .14, .7, .06), mat('#7a746a'), d * .62, 4.66)); } w(g); };
 laterne(-26, 13); laterne(-1.75, 22.3); laterne(-15, 25.5);
-w(M(box(.2, 6, .2, .05), mat('#7a3a34', { gl: .15 }), 4.55, 3, -8.6));
 const poller = (x, s) => { w(M(box(.17, .95, .17, .06), mat('#55524d', { rau: .4 }), x, .47, -s)); w(M(box(.18, .12, .18, .04), mat('#efeadb', { gl: .3 }), x, .85, -s)); };
 for (let i = 0; i < 9; i++) poller(-19 + i * 1.95, 26.6); poller(-5.3, 9.5); poller(-3.0, 6.0); poller(1.5, 26.8); poller(1.9, 24.4); poller(3.4, 26.8);
 // ---------- Blockfiguren
@@ -107,14 +106,14 @@ function stelle(T, t) {
   const ph = [p, p + Math.PI]; const ob = ph.map((a) => .22 + .8 * Math.cos(a)), kn = ph.map((a) => .14 + 1.75 * Math.pow((1 - Math.sin(a - .15)) / 2, 1.6));
   let tief = 9; ph.forEach((a, i) => { const bx = [T.bl, T.br][i]; bx.a.rotation.x = -ob[i]; bx.u.rotation.x = kn[i]; const fu = cl(ob[i] - kn[i], -1.2, .5); bx.f.rotation.x = .25 * Math.max(0, -Math.sin(a)) + (ob[i] - kn[i] > 0 ? (ob[i] - kn[i]) * .8 : (ob[i] - kn[i]) * -.25); const y = -.41 * Math.cos(ob[i]) - .55 * Math.cos(ob[i] - kn[i]); tief = Math.min(tief, y); });
   T.hueft.position.y = -tief + .02 + .045 * (1 + Math.cos(2 * p + .4)); T.hueft.rotation.y = .1 * Math.cos(p);
-  T.rumpf.rotation.set(.15, -.24 * Math.cos(p), .03 * Math.sin(p)); const hoch = sm(8.4, 9.3, t) * .4 + .05;
-  T.kopf.rotation.set(-hoch - .06 + .03 * Math.sin(2 * p), .16 * Math.cos(p) + .92 * sm(8.4, 9.3, t), 0, 'YXZ'); T.kopf.scale.setScalar(.92);
+  T.rumpf.rotation.set(.15, -.24 * Math.cos(p), .03 * Math.sin(p)); const hoch = sm(8.6, 9.4, t) * .4 + .05;
+  T.kopf.rotation.set(-hoch - .06 + .03 * Math.sin(2 * p), .16 * Math.cos(p) + .92 * sm(8.6, 9.4, t), 0, 'YXZ'); T.kopf.scale.setScalar(.92);
   [T.al, T.ar].forEach((a, i) => { const c = Math.cos(ph[i]); a.a.rotation.set(.12 + .95 * c, 0, (i ? -1 : 1) * .12); a.u.rotation.x = -(1.35 - .75 * c); });
 }
 // ---------- Fahrrad: Lenker, Tacho, Hand
 const rad = new THREE.Group(); sz.add(rad); const tachoB = {}; const tachoM = (n) => tachoB[n] || (tachoB[n] = new THREE.MeshBasicMaterial({ toneMapped: false, map: tex(400, 640, (c) => { c.fillStyle = '#05070d'; c.fillRect(0, 0, 400, 640); c.fillStyle = '#eaf4ff'; c.font = 'italic 900 250px Arial, sans-serif'; c.textAlign = 'center'; c.fillText(n, 196, 320); c.font = '700 46px Arial, sans-serif'; c.fillText('km/h', 200, 96); c.fillStyle = '#ff3b30'; c.fillRect(190, 112, 20, 20); c.fillStyle = '#ff3a1e'; c.fillRect(28, 372, 344, 212); c.fillStyle = '#ffc21a'; c.fillRect(42, 386, 316, 184); c.fillStyle = '#fff7da'; c.beginPath(); c.arc(200, 430, 30, 0, 7); c.fill(); c.font = '900 54px Arial, sans-serif'; c.fillText('SPRINT', 200, 522); c.font = '700 30px Arial, sans-serif'; c.fillText('MODE ON', 200, 558); }) }));
 let anzeige; const handT = new THREE.Group(); {
-  const sw = mat('#1a1c22', { rau: .35 }), sw2 = mat('#2b2e37', { rau: .5 }), rk = mat('#ff2d55', { gl: .35 }), ha = mat('#f0a68c', { gl: .08 });
+  const sw = mat('#1a1c22', { rau: .35 }), sw2 = mat('#2b2e37', { rau: .5 }), rk = mat('#ff2d55', { gl: .35 }), ha = mat('#f29c94', { gl: .08 });
   rad.add(M(box(.9, .075, .085, .035), sw, .3, 0, 0), M(box(.2, .1, .12, .04), sw2, .24, 0, 0), M(box(.17, .1, .12, .04), sw2, .47, 0, 0), M(box(.12, .1, .3, .04), sw, 0, -.03, .1)); const d = new THREE.Group(); d.position.set(0, .05, .13); d.rotation.x = .12; rad.add(d); d.add(M(box(.21, .06, .37, .045), sw, 0, 0, 0), M(box(.23, .03, .39, .014), mat('#6f7c98', { rau: .15, metall: .5 }), 0, -.012, 0)); anzeige = M(new THREE.PlaneGeometry(.172, .292), tachoM('34'), 0, .0312, .012, false); anzeige.rotation.x = -Math.PI / 2; d.add(anzeige);
   const kabel = (pts) => rad.add(M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p) => new THREE.Vector3(...p))), 40, .0085, 10), rk)); kabel([[-.45, .04, .02], [-.2, .05, -.07], [-.05, .05, -.06], [.12, .055, -.11], [.28, .05, -.12]]); kabel([[.13, -.02, .03], [.2, -.03, .12], [.2, -.05, .24], [.11, -.08, .34]]);
   const h2 = M(box(.13, .09, .11, .03), sw, .35, .03, -.1); rad.add(h2); const he = M(box(.34, .028, .035, .012), sw2, .52, .045, -.17); he.rotation.y = .32; rad.add(he);
@@ -135,7 +134,7 @@ function szeneBei(t) {
   kam.position.set(c.x, c.h, -c.s); kam.rotation.order = 'YXZ'; kam.rotation.set(-c.nick * G, -c.gier * G, c.roll * G);
   const drin = sm(23, 34, l.s); hemi.intensity = 1.0 + .5 * drin; sonne.intensity = .8 + .75 * drin; sonne.position.set(l.x + 2.2, 9, -l.s + 3); sonne.target.position.set(l.x, .5, -l.s); rand.position.set(l.x - 5, 4, -l.s - 6); rand.target.position.copy(sonne.target.position); rand.intensity = .4 + .15 * drin;
   rad.position.set(c.x - .03, 1.12 + .006 * Math.sin(t * 43), -c.s - .27); rad.rotation.set(0, -(c.gier * .75) * G, .03 * Math.sin(t * 5)); rad.visible = c.nick > 33;
-  anzeige.material = tachoM(t < 7.85 ? '34' : t < 8.2 ? '35' : '34'); const zeig = sm(8.2, 8.45, t); handT.position.set(.52 - .02 * zeig, .06 + .03 * zeig, .1 - .06 * zeig); handT.rotation.y = .25 * zeig;
+  anzeige.material = tachoM(t < 7.85 ? '34' : t < 8.2 ? '35' : '34'); const zeig = sm(6.5, 6.65, t) * (1 - sm(7.2, 7.4, t)) + sm(7.7, 7.85, t); handT.position.set(.52 - .1 * zeig, .06 + .03 * zeig, .1 - .06 * zeig); handT.rotation.y = .25 * zeig; handT.scale.setScalar(1.35);
   for (const [o, z, x] of kinder) o.visible = z < -c.s + 9 + (x < -10 ? 40 : 0) && z > -c.s - (c.s > 34 ? (c.gier > 40 ? 34 : 110) : 70);
 }
 window.bild = async (t, typ = 'image/jpeg', gu = .95) => {
