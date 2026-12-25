@@ -42,3 +42,5 @@ function maul(c, w) {
     c.restore(); }
   const q = w.b.length < 14 ? w.b[0] : w.b[Math.floor(t * 0.8) * 37 % w.b.length]; c.save(); c.translate(MX + zit, w.oben.y - 112); K.auge(c, 0, 0, 72, q ? [q.x - MX, q.y - w.oben.y + 112] : [0, 100], { lidfarbe: Bf, lid: Math.max(K.blinzeln(t), 0.3 * w.k * (1 - w.rot)), pupille: w.rot > 0.1 ? lerp(0.5, 0.26, w.rot) : 0.52 }); c.lineWidth = 8; c.strokeStyle = LI; c.stroke(ell(0, 0, 72)); c.restore();
 }
+export function frei([x, y, vx, vy]) { if (Math.hypot(x, y) > 415) return false; for (let u = 0; u > -1.6; u -= 0.01) { const a = x + vx * u, b = y + vy * u + 85 * u * u, h = AUF - (AUF - ZA * 0.5) * kiefer(u + 22); if (Math.abs(a) < 335 && Math.abs(b) > h - 32 && Math.abs(b) < h + 205) return false; } return true; }
+export const nah = ([x, y]) => Math.abs(x) < 420 && Math.abs(y) < 110;
