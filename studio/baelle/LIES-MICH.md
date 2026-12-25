@@ -43,3 +43,4 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - Jedes Ring-/Ball-Video zu einem Song geht **ganz ohne Tonspur** an den Besitzer (`STUMM=1 bash film.sh …`), er schneidet selbst.
   Schrift und Uhr bleiben im Bild. Beim Schicken das Tempo (BPM) und die Sekunde des Höhepunkts dazuschreiben. Keine eigene Musik mehr dafür.
 - Jeder Song bekommt eine eigene Welt und eine eigene verrückte Idee zum Titel; Aufprälle im Takt des Songs.
+- **Titel im Ordner = Titel des Songs** („Song – Künstler“, Wunsch vom 25.12.). Die spannende Zeile kommt in den kleinen Text darunter.
