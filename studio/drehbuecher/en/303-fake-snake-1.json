@@ -1,0 +1,1893 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Snake Is FAKE 🐛 Part 1",
+ "geschichte": "en/303-fake-snake-1",
+ "zufall": 3031,
+ "figuren": {
+  "nia": {
+   "name": "Nia",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#2a1a1a",
+   "oberteil": "#ff7a2f",
+   "hose": "#2f8f8f",
+   "schuhe": "weiss",
+   "motiv": "blume",
+   "motivfarbe": "#fff2a0"
+  },
+  "bro": {
+   "name": "Brother",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "stachel",
+   "haarfarbe": "#2a1a1a",
+   "oberteil": "#2f9fe0",
+   "hose": "#6a3f8a",
+   "schuhe": "weiss",
+   "motiv": "stern",
+   "motivfarbe": "#ffd21f"
+  },
+  "bue": {
+   "name": "Mayor",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c8c8d0",
+   "oberteil": "#7a2f9a",
+   "hose": "#3a2a5a",
+   "aermel": "lang",
+   "extras": [
+    "hut",
+    "schnurrbart",
+    "fliege"
+   ],
+   "extra_farbe": "#ffd21f",
+   "schuhe": "#2a1a2a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A SNAKE?!",
+     "von": 0.05,
+     "bis": 1.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       8.0
+      ],
+      "blick": [
+       0,
+       3.75,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pst",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": false
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "augenklappe",
+     "pos": [
+      0.0,
+      0.5,
+      -0.6
+     ],
+     "offen": 1,
+     "groesse": 1.25
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "nicken",
+     "von": "S02~please",
+     "dauer": 1.0,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHHH",
+     "von": "S02-0.1",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       1.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raupe",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": -24
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A CATERPILLAR",
+     "von": "S03~caterpillar-0.3",
+     "bis": 5.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gruen",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      -2.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": -14
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GREEN ✓",
+     "von": "S04~green-0.25",
+     "bis": 6.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.7,
+       6.2
+      ],
+      "blick": [
+       0.3,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weich",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": true
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "springen",
+     "von": "S05-0.03",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOFT ✓",
+     "von": "S05~soft-0.25",
+     "bis": 7.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "snack",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      -2.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": -14,
+     "miene": "angst"
+    },
+    {
+     "id": "rv",
+     "typ": "riesenvogel",
+     "pos": [
+      2.4,
+      -0.2,
+      -5.4
+     ],
+     "offen": 0,
+     "groesse": 1.15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNACK ✓",
+     "von": "S06~snack-0.25",
+     "bis": 9.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.8,
+       10.4
+      ],
+      "blick": [
+       0.9,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": true
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "frech",
+     "richtung": 14
+    },
+    "bro": {
+     "pos": [
+      0.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "fies",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "winken",
+     "von": "S07~trick-0.2",
+     "dauer": 1.0,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE TRICK",
+     "von": "S07~trick-0.25",
+     "bis": 11.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.8,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vogel",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rv",
+     "typ": "riesenvogel",
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "offen": 0,
+     "fliegt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S08~bird-0.1",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIRD!!!",
+     "von": "S08~bird-0.1",
+     "bis": "S08~bell-0.45",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       13.5
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "glocke",
+   "von": "S08~bell-0.25",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": true
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "bue": {
+     "pos": [
+      -0.7,
+      0,
+      3.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 22
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gl",
+     "typ": "alarmglocke",
+     "pos": [
+      0.75,
+      0,
+      1.4
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "panikarme",
+     "von": "S08~bell-0.2",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DING DING DING",
+     "von": "S08~bell-0.1",
+     "bis": 13.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.7,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": true
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rs",
+     "typ": "rennstadt",
+     "pos": [
+      0,
+      0,
+      6.2
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERYBODY RUN",
+     "von": "S09~whole-0.1",
+     "bis": 16.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       12.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       3
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dick",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "rp",
+     "von": "S10-0.03",
+     "dauer": 1.36,
+     "weit": 0.62,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PUFF",
+     "von": "S10~fat-0.3",
+     "bis": 17.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": false
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.75,
+      0,
+      3.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "augenklappe",
+     "pos": [
+      0.35,
+      0.2,
+      1.0
+     ],
+     "offen": 0,
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "anime_stampfen",
+     "von": "S11~open-0.1",
+     "dauer": 0.9,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "ak",
+     "von": "S11~open",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OPEN!",
+     "von": "S11~open-0.05",
+     "bis": 19.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlange",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "blick": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S12~snake-0.15",
+     "dauer": 0.58
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SSSSNAKE!",
+     "von": "S12~snake-0.2",
+     "bis": 21.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5,
+       8.6
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rv",
+     "typ": "riesenvogel",
+     "pos": [
+      0,
+      -1.4,
+      -2
+     ],
+     "offen": 0,
+     "fliegt": true,
+     "miene": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S13~leaves-0.35",
+     "bis": 23.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       12.0
+      ],
+      "blick": [
+       0,
+       2.4,
+       -2
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "links",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": false
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.6,
+      0,
+      3.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 18
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "augenklappe",
+     "pos": [
+      0.55,
+      0.2,
+      0.6
+     ],
+     "offen": 1,
+     "sucht": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "faust_heben",
+     "von": "S14~left-0.2",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFT EYE: ME",
+     "von": "S14~left-0.3",
+     "bis": 25.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechts",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": false
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "bro": {
+     "pos": [
+      0.6,
+      0,
+      3.6
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": -18
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ak",
+     "typ": "augenklappe",
+     "pos": [
+      -0.65,
+      0.2,
+      0.6
+     ],
+     "offen": 0.5,
+     "blick": -1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bro",
+     "was": "winken",
+     "von": "S15~brother",
+     "dauer": 1.0,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIGHT EYE: HIM",
+     "von": "S15~right-0.3",
+     "bis": 27.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.05,
+       2.0,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niesen",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": false
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "bro": {
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bro",
+     "was": "zappeln",
+     "von": "S16~sneeze-0.5",
+     "dauer": 1.3,
+     "ausdruck": "anime_augen_zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AH… AH…",
+     "von": "S16~allowed-0.2",
+     "bis": 29.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       5.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       3.6
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frisst",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "raupenast"
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      -1.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "kaut",
+     "richtung": -10
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MUNCH MUNCH",
+     "von": "S17~never-0.1",
+     "bis": 31.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       1.9,
+       6.4
+      ],
+      "blick": [
+       1.1,
+       1.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baum",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "raupenast",
+    "kahl": true
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      -0.4,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "kaut",
+     "richtung": -20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TREE: GONE",
+     "von": "S18~tree-0.25",
+     "bis": 32.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       13.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heft",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": true
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "schulterzucken",
+     "von": "S19~homework-0.3",
+     "dauer": 1.2,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT MY FAULT",
+     "von": "S19~homework-0.3",
+     "bis": 34.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.7,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.35,
+       3
+      ],
+      "fov": 40,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "raupenruecken",
+    "haeuser": true
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "bro": {
+     "pos": [
+      -0.95,
+      0,
+      3.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "bs",
+     "typ": "blattschule",
+     "pos": [
+      0.45,
+      0,
+      0.2
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bro",
+     "was": "jubeln",
+     "von": "S20~school-0.2",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "bs",
+     "von": "S20~ate-0.1",
+     "dauer": 1.13,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO SCHOOL!!!",
+     "von": "S20~school-0.15",
+     "bis": 35.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebe",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "raupenast",
+    "kahl": true
+   },
+   "licht": "raupentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      -2.4,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": -8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "goldstaub",
+     "von": "S21-0.03",
+     "dauer": 1.0,
+     "pos": [
+      0.3,
+      2.2,
+      1.4
+     ],
+     "farbe": "#ff7ab0",
+     "anzahl": 40,
+     "radius": 1.2
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD BOY ♥",
+     "von": "S21~love-0.1",
+     "bis": 37.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff93c2"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       1.7,
+       5.6
+      ],
+      "blick": [
+       0.25,
+       1.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "raupenast",
+    "kahl": true
+   },
+   "licht": "raupenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      -2.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": -12,
+     "miene": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE STOPPED",
+     "von": "S22~stopped-0.3",
+     "bis": 38.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.9,
+       8.2
+      ],
+      "blick": [
+       0.4,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haengt",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "rp",
+     "typ": "riesenraupe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "haengt": true,
+     "miene": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "↻",
+     "von": "S23~turned-0.05",
+     "bis": 40.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       12.4
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "kopfzimmer"
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.45,
+      0,
+      2.6
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 12
+    },
+    "bro": {
+     "pos": [
+      0.6,
+      0,
+      2.2
+     ],
+     "ausdruck": "baff",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "kopf_kratzen",
+     "von": "S24~fell",
+     "dauer": 1.4,
+     "ausdruck": "schwindelig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAMP = FLOOR",
+     "von": "S24~ceiling-0.35",
+     "bis": 42.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhig",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "kopfzimmer"
+   },
+   "licht": "raupentag",
+   "figuren": {
+    "bue": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bue",
+     "was": "panikarme",
+     "von": "S25~stay-0.1",
+     "dauer": 1.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S25~stay-0.05",
+     "dauer": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STAY CALM!!!!",
+     "von": "S25~stay-0.1",
+     "bis": 43.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zu",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "raupenast",
+    "ast": false
+   },
+   "licht": "raupenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pu",
+     "typ": "riesenpuppe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO DID THAT?",
+     "von": "S26~closed-0.3",
+     "bis": 45.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": false,
+    "riss": false
+   },
+   "licht": "raupenabend",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.5,
+      0,
+      3.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 10
+    },
+    "bro": {
+     "pos": [
+      0.5,
+      0,
+      3.4
+     ],
+     "ausdruck": "angst",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "umschauen",
+     "von": "S27-0.03",
+     "dauer": 1.2,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "…HELLO?",
+     "von": "S27~dark-0.2",
+     "bis": 46.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schmilzt",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "puppeninnen",
+    "suppe": false,
+    "riss": false
+   },
+   "licht": "puppenlicht",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.8,
+      0,
+      4.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 140
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sh",
+     "typ": "schmelzhaus",
+     "pos": [
+      0.25,
+      0,
+      1.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "panikarme",
+     "von": "S28~melt-0.2",
+     "dauer": 2.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "sh",
+     "von": "S28~started-0.1",
+     "dauer": 3.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S28~melt-0.05",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE!!!",
+     "von": "S28~house-0.1",
+     "bis": "S28.ende+0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IS THAT… SOUP?",
+     "von": "S28.ende+0.7",
+     "bis": "S28.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       1.5
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S28.ende+0.6",
+     "kamera": {
+      "pos": [
+       0.6,
+       1.5,
+       6.8
+      ],
+      "blick": [
+       0.3,
+       0.8,
+       1.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
