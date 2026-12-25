@@ -3,7 +3,7 @@
 *Zuletzt aktualisiert: 25.12.2026, 16:50 UTC*
 
 **★★★ FESTE STIMME (25.12.):** ab jetzt in JEDEM neuen Video genau die Erzählstimme und Erzählweise vom Oktopus (294), ohne Akzent, ohne Hall (FORMAT.md „FESTE ERZÄHLSTIMME“). Zu jedem Video Titel, Text, Hashtags in einem Kopier-Block mitschicken. „Das Video ist super, mach mir weitere davon“ = Tier-Städte (294).
-**★★★ NEUESTER WUNSCH (25.12.): „Tier-Städte“ und „Stadt auf einem Riesentier“** (Plan, Regeln, Folgen: `gehirn/tier-staedte.md`). 294, 296, 297, 298, 299, 300, 301, 302, 303, 305, 306, 307 (je 2 Teile) 308, 310 (je 2 Teile) geschickt und im Ordner. 312 Faultier geschickt und im Ordner. 313 Känguru und 314 Biber in Arbeit (Szenen fertig). 299/300 liegen jetzt in Lager 8. Satisfying 311 „wachsendes Maul“ geschickt. Satisfying: 309 Zwölf Linien geschickt. Danach Schnecken-Stadt. Satisfying: 295 und 304 geschickt.
+**★★★ NEUESTER WUNSCH (25.12.): „Tier-Städte“ und „Stadt auf einem Riesentier“** (Plan, Regeln, Folgen: `gehirn/tier-staedte.md`). 294, 296, 297, 298, 299, 300, 301, 302, 303, 305, 306, 307 (je 2 Teile) 308, 310 (je 2 Teile) geschickt und im Ordner. 312 Faultier geschickt und im Ordner. 313 Känguru geschickt. 314 Biber rechnet, danach 316 Kamel. Ball-Video 315 (halbieren) geschickt. 299/300 liegen jetzt in Lager 8. Satisfying 311 „wachsendes Maul“ geschickt. Satisfying: 309 Zwölf Linien geschickt. Danach Schnecken-Stadt. Satisfying: 295 und 304 geschickt.
 **295 Beiß-Video (Goldzahn, 41 s)** geschickt und im Ordner.
 
 **★★ Satisfying (25.12., 15:00 UTC):** keine Ninja-/Samurai-/Zwiebel-Sachen mehr, ganz genau wie das erste Beispiel, länger. 293 Stern-Linien geschickt und im Ordner, 292 aus dem Ordner genommen, 295 „Gebiss mit Goldzahn“ (40,7 s) wird fertig.
