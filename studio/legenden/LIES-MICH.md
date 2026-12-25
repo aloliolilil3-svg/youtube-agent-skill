@@ -15,6 +15,15 @@ Personen respektvoll, keine religiösen Zeichen als Gag.
 
 **Länder-Paket – Pflicht seit 25.12.2026:** Akzent, Landes-Worte, Instrument, Bild des Landes, eine einmalige Idee (`FORMAT.md` „Jedes Land unverwechselbar“).
 
+**Akzent einschalten:** Feld `"akzent": "indien"` in der Geschichte (Namen in `akzent/akzente.json`; bisher `indien`, `spanisch`).
+`akzent/akzent.py STORY.json` macht daraus einmal eine Vorlage: Eine freie Kokoro-Computerstimme spricht ein paar Sätze in der
+Landessprache. `studio/tts.py` nimmt sie über `RRYUM_VORLAGE=PFAD` als Vorbild für den Erzähler (nie die Stimme eines echten Menschen):
+`RRYUM_VORLAGE=$(python3 studio/legenden/akzent/akzent.py STORY.json) python3 studio/tts.py --story STORY.json …`
+Neues Land: Kokoro hat Hindi (hm_), Spanisch (em_), Französisch (ff_), Italienisch (im_), Japanisch (jm_), Portugiesisch (pm_),
+Chinesisch (zm_), Britisch (bm_). Gibt es keine passende Stimme: normaler Erzähler, dafür mehr Landes-Worte, Musik und Bild.
+**Landesmusik:** `indien_teppich`, `karibik_teppich`. **Landesschrift:** freie Noto-Schrift nach `schrift/`, `@font-face` in `seite.html`,
+im Film `schriften: [['Kannada', 'Probetext']]`.
+
 ## So entsteht eine Folge
 1. Geschichte `studio/stories/en/NR-name.json` (≤ 150 Wörter, 20–24 Sätze), Stimme `tts.py`, Wortzeiten `wortzeiten.py`.
 2. `python3 studio/legenden/gruselstimme.py stimme_klar.mp3 stimme.mp3 --zeiten zeiten.json` (Zeiten bleiben gleich). OHNE `--name`: Der

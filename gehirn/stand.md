@@ -33,7 +33,7 @@
 5. **Anime-Kampf 06 ohne Credits:** `nacht1.sh` läuft (Bilder → Nachbesserung → Texte → 8 Clips), danach weitere Clips, dann `schnitt.py t06.py` (ca. 49 s), prüfen, schicken, Ordner. Alle Stimmen der Block-Filme sind fertig.
 6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
 7. **Schluss-Twist (Wunsch vom 24.12.):** jede neue Geschichte endet mit einer wirklich unerwarteten Wendung, Regeln in `studio/FORMAT.md` („Der Schluss-Twist“), Muster: 128.
-8. **Reihe „Legenden der Welt“** (`studio/legenden/LIES-MICH.md`): 131 Japan bis 140 Philippinen (Tikbalang) geschickt. 141 Indien (Naale Baa): Film gezeichnet, Musik `indien_teppich` fertig, Akzent-Proben laufen (`S/neu/akzent/probe.sh`), danach Stimme mit Akzent und `S/neu/141w.sh`. 142 La Ciguapa: Geschichte fertig, Musik `karibik_teppich` fertig, Film noch zeichnen. Danach: La Ciguapa (Dominikanische Republik), Adze (Ghana/Togo), Teke Teke (Japan).
+8. **Reihe „Legenden der Welt“** (`studio/legenden/LIES-MICH.md`): 131 Japan bis 140 Philippinen (Tikbalang) geschickt. 141 Indien (`S/neu/141w.sh`) und 142 Dominikanische Republik (`S/neu/142w.sh`): Filme gezeichnet, Landesmusik und Akzent fertig (`studio/legenden/akzent/`), Stimmen mit Akzent werden aufgenommen, danach rechnen → prüfen → schicken. Danach: La Ciguapa (Dominikanische Republik), Adze (Ghana/Togo), Teke Teke (Japan).
 9. **Stimme immer ohne Echo**; El Silbón (130) mit Pfiff im Intro geschickt.
 10. **Keine Kreaturen-Geräusche mehr** (Wunsch 24.12., `mischen.py` lässt sie automatisch weg).
 11. **Die ersten 2 Sekunden** müssen maximal packen (Wunsch 24.12., `FORMAT.md` Abschnitt 4): Prüfbogen vor jedem Rechnen.

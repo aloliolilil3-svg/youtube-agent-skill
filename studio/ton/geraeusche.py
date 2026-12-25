@@ -164,10 +164,10 @@ NAMEN = {
     "wind_teppich": "Wind (Teppich, beliebig lang)",
     "weltraum_teppich": "Weltraum-Klangfläche (Teppich, beliebig lang)",
     "schnee_teppich": "leiser Winter mit Schneeflocken-Funkeln (Teppich, beliebig lang)",
-    "indien_teppich": "eigene Gruselmusik für Indien: schnarrender Bordun, gezogene Sitar-Töne, leise Tabla (Teppich, beliebig lang)",
-    "karibik_teppich": "eigene Gruselmusik für die Karibik: Güira, Tambora und verstimmte Gitarre in Zeitlupe (Teppich, beliebig lang)",
     "grusel_teppich": "eigene Gruselmusik: tiefes Dröhnen, schiefe Streicher, einzelne verstimmte Spieluhr-Töne (Teppich, beliebig lang)",
     "grillen_teppich": "warme Nacht mit Grillen (Teppich, beliebig lang)",
+    "indien_teppich": "eigene Gruselmusik für Indien: schnarrender Bordun, gezogene Sitar-Töne, leise Tabla (Teppich, beliebig lang)",
+    "karibik_teppich": "eigene Gruselmusik für die Karibik: Güira, Tambora und verstimmte Gitarre in Zeitlupe (Teppich, beliebig lang)",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
