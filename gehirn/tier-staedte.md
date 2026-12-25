@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 25.12., 20:50 UTC:** geschickt und im Ordner: 294, 296–303, 305, 306, 307 (je 2 Teile), 308-1. In der Rechen-Schlange: 308-2, 310-1, 310-2.
+**Stand 25.12., 21:10 UTC:** geschickt und im Ordner: 294, 296–303, 305–308, 310 (je 2 Teile). 312 Faultier: Szenen fertig, Stimmen laufen.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -31,7 +31,8 @@
 - **306 Pfau, Stadt auf dem Schwanz:** Jedes Auge ist ein Haus. Ist er verliebt, steht die ganze Stadt senkrecht (Bett an der Wand, Suppe als Hut) und wird 25-mal pro Sekunde geschüttelt. Im August fällt alles ab, genau dann dreht sie den Kopf. Teil 2: Schwanz mit Klebeband, Lichter schreiben HELP statt HELLO; sie ist eine Gartenfigur für 19 Dollar, der Wind hat ihren Kopf gedreht. Er wusste es: „But she never walks away.“ Die echte Henne kam jeden Abend, aber nur wegen der Suppe.
 - **307 Wandelndes Blatt:** Die ganze Stadt muss „Blatt“ spielen und schaukeln wie im Wind. Ein anderes wandelndes Blatt beißt ab, weil es uns für echt hält (der Bürgermeister weint vor Glück). Der Vogel kommt, der Wind hört auf, wir schaukeln weiter. Teil 2: Der ganze Baum tanzt, alles wandelnde Blätter. Aber wovon leben alle? Nur Dave, der stille Bürgermeister, ist ein echtes Blatt. Keiner isst Dave. Im Frühling bekommt er 9.000 Kinder: „We did not give them names.“ (Dass sie sich gegenseitig anbeißen, ist nur ein Witz, keine belegte Tatsache.)
 - **308 Einsiedlerkrebs:** Der Krebs wächst, das Haus nicht. Er wartet neben einer zu großen Muschel, die Krebse stellen sich nach Größe an, alle tauschen gleichzeitig: vier Sekunden für den Umzug der ganzen Stadt. Doch die Traummuschel ist besetzt. Teil 2: Verstecken im Müll (Suppendose, Tasse, Latsche); in der Riesenmuschel wohnt der kleinste Krebs der Welt mit neun Bädern. Zweite Schlange, alles passt. Aber einer steht noch an: Die Möwe will auch ein Haus.
-- Danach: Pfau, Wandelndes Blatt, Schnecken-Stadt.
+- **310 Gartenschnecke:** Die alte Frau wirft die Schnecken nachts über den Zaun, sie kommen „von allein“ zurück. Teil 2: Der Nachbar wirft zurück, wir sind der Ball. Ein Brief bringt beide zusammen; zur Hochzeit fliegt der falsche Strauß.
+- **312 Faultier:** Die Stadt hängt kopfüber am Rücken. Einmal pro Woche muss er ganz nach unten aufs Klo, und dort wohnt der Jaguar. Teil 2: Sie spielen seit neun Jahren Fangen, wir sind dran. Alle rennen in seinen Arm, der Arm fällt: Boop. Jetzt ist der Jaguar dran – und er ist schnell.
 
 ## Quellen Oktopus (294)
 [NatGeo](https://www.nationalgeographic.com/animals/invertebrates/facts/octopus-facts), [NHM](https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html), [Discover](https://www.discovermagazine.com/octopuses-2859)
@@ -86,3 +87,6 @@ Schlangen-Trick (vordere Glieder aufblähen, Augenflecken): [National Geographic
 - Wahr: Gartenschnecken finden über kurze Strecken heim (Queen Mary University, 2014: ab etwa 20 m fast nie, https://www.qmul.ac.uk/news/latest-news/2014/se/best-way-to-rid-a-garden-of-snails-revealed-by-qmul-scientist.html; BBC/Exeter 2010). Bei Trockenheit verschließen sie das Haus mit getrocknetem Schleim.
 - Bausteine: stadtschnecke, gartenhand, schneckenkram, Orte zaungarten, schneckenstrasse.
 - Schluss-Idee verbraucht: „Die Rettung ist nur ein zweiter Werfer“, „falscher Brautstrauß“.
+
+## Quellen Faultier (312)
+Langsamstes Säugetier, hängt kopfüber, etwa einmal pro Woche zum Boden, Grund umstritten: [National Zoo](https://www.nationalzoo.si.edu/node/11358), [Live Science](https://www.livescience.com/42744-why-sloths-leave-trees-to-poop.html), [Smithsonian](https://www.smithsonianmag.com/science-nature/what-drives-a-sloths-ritualistic-trek-to-poop-180949419/), [NatGeo](https://phenomena.nationalgeographic.com/2014/01/21/can-moths-explain-why-sloths-poo-on-the-ground/). (Das Fangen-Spiel ist erfunden.)

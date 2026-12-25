@@ -1,0 +1,1850 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Town Falls From the Sky Every Second 🦘 Part 1",
+ "geschichte": "en/313-kangaroo-town-1",
+ "zufall": 3131,
+ "figuren": {
+  "leo": {
+   "name": "Leo",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "#2a1a14",
+   "oberteil": "#3fb8e8",
+   "hose": "#e0603a",
+   "schuhe": "#ffd23a",
+   "motiv": "rakete",
+   "motivfarbe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#4a9a50",
+   "hose": "#5a4632",
+   "extras": [
+    "bart",
+    "brille"
+   ],
+   "extra_farbe": "#2a2030",
+   "schuhe": "#2a2030"
+  },
+  "pia": {
+   "name": "Pia",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "hochzopf",
+   "haarfarbe": "#7a3018",
+   "oberteil": "#ffffff",
+   "hose": "#d83a4a",
+   "extras": [
+    "kochmuetze",
+    "schuerze"
+   ],
+   "extra_farbe": "#e8382a",
+   "schuhe": "#3a2430"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "steppe",
+    "springt": true
+   },
+   "licht": "steppentag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.75,
+      0.9,
+      3.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.75,
+      1.2,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kaengurukram",
+     "pos": [
+      0,
+      1.5,
+      3.6
+     ],
+     "art": "pizza",
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "panikarme",
+     "von": 0.02,
+     "dauer": 1.7,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": 0.05,
+     "dauer": 1.7,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!!!",
+     "von": 0.05,
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.9,
+       9.8
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sekunde",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "steppe",
+    "rast": true
+   },
+   "licht": "steppentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kg",
+     "typ": "stadtkaenguru",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "springt": true,
+     "miene": "gross",
+     "hoehe": 2.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY. SECOND.",
+     "von": "S02~every-0.1",
+     "bis": 4.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       4.5,
+       15.0
+      ],
+      "blick": [
+       0.25,
+       4.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unser",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "steppe",
+    "rast": false
+   },
+   "licht": "steppentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kg",
+     "typ": "stadtkaenguru",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "gross"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI!",
+     "von": "S03~kangaroo-0.1",
+     "bis": 5.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       4.9,
+       10.0
+      ],
+      "blick": [
+       0.2,
+       4.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "huepft",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "steppe",
+    "rast": true
+   },
+   "licht": "steppentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kg",
+     "typ": "stadtkaenguru",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "springt": true,
+     "miene": "froh",
+     "hoehe": 3.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE FLY ↑",
+     "von": "S04~fly-0.15",
+     "bis": 7.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       4.6,
+       14.6
+      ],
+      "blick": [
+       0.2,
+       4.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fruehstueck",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "steppe",
+    "springt": true
+   },
+   "licht": "steppentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.65,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kaengurukram",
+     "pos": [
+      0.6,
+      0,
+      3.0
+     ],
+     "art": "fruehstueck",
+     "groesse": 0.95
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S05~breakfast-0.1",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BREAKFAST ↓",
+     "von": "S05~breakfast-0.1",
+     "bis": 9.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleber",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "steppe",
+    "springt": false
+   },
+   "licht": "steppentag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.65,
+      0,
+      2.9
+     ],
+     "ausdruck": "stolz",
+     "richtung": 12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kaengurukram",
+     "pos": [
+      0.6,
+      0.1,
+      3.0
+     ],
+     "art": "kleber"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "nicken",
+     "von": "S06-0.05",
+     "dauer": 0.9,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD IDEA!",
+     "von": "S06~glue-0.15",
+     "bis": 11.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geklebt",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "steppe",
+    "springt": false
+   },
+   "licht": "steppentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kaengurukram",
+     "pos": [
+      0,
+      2.42,
+      3.0
+     ],
+     "art": "klebeteller",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BAD IDEA!",
+     "von": "S07~glued-0.15",
+     "bis": 13.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "steppe",
+    "springt": false
+   },
+   "licht": "steppentag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.75,
+      0,
+      3.0
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "schild",
+     "pos": [
+      0.5,
+      0,
+      2.6
+     ],
+     "text": "RULE NUMBER 1",
+     "breite": 1.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "nicken",
+     "von": "S08~one-0.1",
+     "dauer": 1.0,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "steppe",
+    "rast": false
+   },
+   "licht": "steppentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kg",
+     "typ": "stadtkaenguru",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "gross"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S09~pouch",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE POUCH ↓",
+     "von": "S09~never-0.05",
+     "bis": 17.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       8.0
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schild",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "beutel",
+    "springt": false
+   },
+   "licht": "steppentag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.6,
+      0,
+      2.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 14
+    }
+   },
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       2.4,
+       9.0
+      ],
+      "blick": [
+       0.55,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "beutel",
+    "springt": false
+   },
+   "licht": "steppentag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    },
+    "pia": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "schulterzucken",
+     "von": "S11~nobody-0.05",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    },
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S11~nobody+0.05",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    },
+    {
+     "wer": "pia",
+     "was": "schulterzucken",
+     "von": "S11~nobody+0.15",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT ME",
+     "von": "S11~who-0.1",
+     "bis": 21.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "babys",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "steppe",
+    "rast": false
+   },
+   "licht": "steppentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "stadtkaenguru",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "mama": true,
+     "stadt": false,
+     "beutel": "kind",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NORMAL: BABY",
+     "von": "S12~babies-0.2",
+     "bis": 23.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.0,
+       13.4
+      ],
+      "blick": [
+       0.1,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keins",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "steppe",
+    "rast": false
+   },
+   "licht": "steppentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kg",
+     "typ": "stadtkaenguru",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "gross"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BABIES: 0",
+     "von": "S13~no-0.1",
+     "bis": 25.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.0,
+       13.4
+      ],
+      "blick": [
+       0.1,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnarcht",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "beutel",
+    "springt": false
+   },
+   "licht": "steppenabend",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.65,
+      0,
+      1.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 150
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZZZZZ...",
+     "von": "S14~snoring-0.1",
+     "bis": 27.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.5,
+       8.4
+      ],
+      "blick": [
+       0.4,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "abend",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "steppe",
+    "rast": false
+   },
+   "licht": "steppenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kg",
+     "typ": "stadtkaenguru",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schlaf"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "7 PM",
+     "von": "S15~evening-0.1",
+     "bis": "S15~asleep-0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD NIGHT",
+     "von": "S15~asleep-0.1",
+     "bis": 29.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.25,
+       4.0,
+       14.4
+      ],
+      "blick": [
+       0.25,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "steppe",
+    "rast": false
+   },
+   "licht": "steppenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kg",
+     "typ": "stadtkaenguru",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schlaf",
+     "beutel": "pfote"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S16~hand",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A HAND?!",
+     "von": "S16~hand-0.05",
+     "bis": 31.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kg",
+     "von": "S16~hand-0.15",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.6,
+       9.2
+      ],
+      "blick": [
+       0.1,
+       3.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "steppe",
+    "springt": false
+   },
+   "licht": "steppenabend",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -0.65,
+      0,
+      2.9
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kaengurukram",
+     "pos": [
+      0.6,
+      0.4,
+      3.2
+     ],
+     "art": "pizza",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "kk",
+     "von": "S17~takes",
+     "dauer": 0.5,
+     "nach": [
+      1.9,
+      3.6,
+      2.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "-1 PIZZA",
+     "von": "S17~pizza-0.2",
+     "bis": 33.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "danke",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "steppe",
+    "springt": false
+   },
+   "licht": "steppenabend",
+   "figuren": {
+    "pia": {
+     "pos": [
+      0,
+      0,
+      3.1
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "schulterzucken",
+     "von": "S18~never-0.1",
+     "dauer": 1.3,
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0 THANK YOUS",
+     "von": "S18~thank-0.2",
+     "bis": 34.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "steppe",
+    "rast": false
+   },
+   "licht": "steppenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kg",
+     "typ": "stadtkaenguru",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schlaf",
+     "beutel": "pfote"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT CAME BACK",
+     "von": "S19~gave-0.1",
+     "bis": 37.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kg",
+     "von": "S19~gave-0.15",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.6,
+       8.8
+      ],
+      "blick": [
+       0.1,
+       3.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kaese",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "steppe",
+    "springt": false
+   },
+   "licht": "steppenabend",
+   "figuren": {
+    "pia": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "angstsprung",
+     "von": "S20-0.03",
+     "dauer": 0.8,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO MUCH?!",
+     "von": "S20~much-0.1",
+     "bis": 38.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinein",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "kaengurustrasse",
+    "hinten": "beutel",
+    "springt": false
+   },
+   "licht": "steppentag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.2,
+      0.2,
+      1.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 175
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "springen",
+     "von": "S21~climbed-0.2",
+     "dauer": 0.9,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE!",
+     "von": "S21~climbed-0.1",
+     "bis": 40.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.6,
+       8.8
+      ],
+      "blick": [
+       0.4,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "beutelzimmer",
+    "dunkel": true
+   },
+   "licht": "beutellicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "umschauen",
+     "von": "S22-0.05",
+     "dauer": 1.4,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO?",
+     "von": "S22~warm-0.1",
+     "bis": 41.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.9,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lampe",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "beutelzimmer",
+    "dunkel": true
+   },
+   "licht": "beutellicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -1.0,
+      0,
+      2.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -30
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A LAMP",
+     "von": "S23~lamp-0.15",
+     "bis": 43.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.9,
+       2.6,
+       7.8
+      ],
+      "blick": [
+       -1.95,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kartons",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "beutelzimmer",
+    "dunkel": true
+   },
+   "licht": "beutellicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      1.55,
+      0,
+      1.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 20
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "40 PIZZAS!",
+     "von": "S24~forty-0.1",
+     "bis": 45.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.2,
+       2.5,
+       7.6
+      ],
+      "blick": [
+       2.15,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weich",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "beutelzimmer",
+    "dunkel": true
+   },
+   "licht": "beutellicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "springen",
+     "von": "S25~standing-0.1",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SQUISHY",
+     "von": "S25~soft-0.2",
+     "bis": 47.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuss",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "beutelzimmer",
+    "dunkel": true
+   },
+   "licht": "beutellicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kaengurukram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "art": "fuss",
+     "groesse": 1.15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S26~foot",
+     "dauer": 0.43
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A FOOT!!!",
+     "von": "S26~foot-0.1",
+     "bis": 48.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gross",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "beutelzimmer",
+    "dunkel": true
+   },
+   "licht": "beutellicht",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -1.25,
+      0,
+      2.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kaengurukram",
+     "pos": [
+      0.75,
+      0,
+      0
+     ],
+     "art": "fuss",
+     "groesse": 1.35
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "panikarme",
+     "von": "S27~bigger-0.1",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE: SMALLER",
+     "von": "S27~bigger-0.1",
+     "bis": 50.87,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "beutelzimmer",
+    "dunkel": false
+   },
+   "licht": "beutellicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kaengurukram",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "art": "decke"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S28~light",
+     "dauer": 0.6
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*CLICK*",
+     "von": "S28~light-0.1",
+     "bis": "S28.ende+0.7",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S28.ende+0.8",
+   "ort": {
+    "name": "beutelzimmer",
+    "dunkel": false
+   },
+   "licht": "beutellicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kk",
+     "typ": "kaengurukram",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "art": "decke"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S28.ende+1.3",
+     "dauer": 0.5
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S28.ende+1.9",
+     "bis": "S28.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kk",
+     "von": "S28.ende+1.2",
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
