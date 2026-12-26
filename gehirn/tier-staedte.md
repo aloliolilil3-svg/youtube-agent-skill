@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 400 (Ball) und 397 (Tier) geschickt; 399 Goldkäfer in Arbeit. Nächstes Tier: 401.
+**Stand 26.12.:** bis 406 (Ball) und 399 (Goldkäfer) geschickt. Nächstes Tier: 401 (Froschfisch, Teil 1 rechnet).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -292,3 +292,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Gold heißt ruhig, Rot heißt Angst. Opa macht dem Käfer jeden Morgen ein Kompliment. Die Elster will uns, der Käfer soll hässlich rot werden, aber sie sagt „you are beautiful“, er strahlt noch mehr, die Kralle kommt.
 - Teil 2: Das Babyfoto (Schirm aus Häufchen) macht ihn rot. Die Elster sucht seit neun Jahren nur ihre glänzende Brille; Opas zwei runde Schwimmbecken sind die Gläser. Schluss: Rot, Gold, Rot, Gold wie ein Polizeiauto, ein Riesenvogel hält an und zeigt den Führerschein: Sie hat ihre Brille wieder vergessen.
 - Eigener Look: goldener Panzer mit gläsernem Rand, violette Haartolle, weiße Handschuhe an den Füßen; Elster mit pinken Ohrringen und mintfarbener Handtasche.
+
+## Froschfisch (401)
+- Der Streifen-Anglerfisch („Froschfisch“) läuft lieber auf den Flossen, als zu schwimmen, und passt Farbe und Muster in ein paar Wochen an ein neues Zuhause an ([Florida Museum](https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/striated-frogfish/), [Wikipedia](https://en.wikipedia.org/wiki/Striated_frogfish)). Er saugt Beute blitzschnell ein, fast so groß wie er selbst, auch andere Froschfische ([UT Texas](https://utmsi.utexas.edu/science-and-the-sea/radio-program/hairy-frogfish/)). Genaue Sekunden-Zahlen widersprechen sich, deshalb keine Zahl im Film. Wasser aus den Kiemen drücken = Düsenantrieb ([Discover Wildlife](https://www.discoverwildlife.com/animal-facts/marine-animals/hairy-frogfish-facts)).
+- Teil 1: Die Stadt schluckt in Sekunde 1 einen grünen Fisch (man sieht kurz: Auch der hat Häuser!). Seitdem klopft es im Keller, Opa sagt „die Rohre“. Neues Riff ist blau, wir sind pink, der Farbwechsel dauert Wochen, also malen sie ihn mit Blaubeermarmelade an. Der Fels nebenan öffnet ein Auge: „mmm, blueberry“.
+- Teil 2: Langsamste Verfolgung der Welt (hüpf, hüpf, Teepause), sie schluckt uns, es klopft wieder: In unserem Fisch sitzt die Stadt von Teil 1. Düsenstrahl, alle fliegen raus, Blaubeerkuchen. Schluss: Bei der anderen Stadt klopft es auch im Keller.
+- Eigener Look: runder pinker Klops mit warziger Haut, mürrischer Mund, gelb-lila Ringelstulpen, Wackelwurm; Nachbarin blau mit Lockenwicklern; kleine Stadt grün mit rot-weißen Stulpen.
