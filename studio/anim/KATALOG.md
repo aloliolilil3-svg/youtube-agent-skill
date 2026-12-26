@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 277 · Requisit: 625 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 264 · Übergang: 5
+Stand: Ort: 281 · Requisit: 628 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 265 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -5110,6 +5110,115 @@ Art: **innen** · Standardlicht: `kerzenhuette` · Aliase: `cabin_night` · Kame
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Hütte von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `nasfest`
+
+Torten-Fest: Bühne mit rosa-weißem Boden, dahinter Riesen-Publikum in Reihen, rosa-weiße Markisen, Lichterketten. jubel = Publikum hüpft und Konfetti. Mitte frei.
+
+Art: **außen** · Standardlicht: `nastag` · Aliase: `giant_cake_festival` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `jubel` | true/false | `false` | Jubel und Konfetti |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `nassee`
+
+Unter Wasser im See: Sandboden, Steine, Wasserpflanzen, Fische, Lichtstrahlen, viele Blasen. Mitte frei.
+
+Art: **außen** · Standardlicht: `nastag` · Aliase: `mole_lake_underwater` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `nasstrasse`
+
+Straße oben auf einem rosa Nasenfinger: Haut-Boden mit Ringen, bunte Häuser, hinten ragen die anderen Riesen-Finger mit Häusern hoch und winken. tief = unter Wasser (Blasen, Fische). leer = ohne Häuser am Rand. Mitte frei.
+
+Art: **außen** · Standardlicht: `nastag` · Aliase: `nose_finger_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tief` | true/false | `false` | unter Wasser |
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `naswiese`
+
+Wiese mit braunen Maulwurfshügeln, hohem Gras, Pilzen. Mitte frei.
+
+Art: **außen** · Standardlicht: `nastag` · Aliase: `molehill_meadow` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -11913,6 +12022,37 @@ Glänzender Hundenapf aus Metall (Ø ≈ 0.34 m), mit Futter – stehend, umgeki
 | `lage` | `stehend` \\| `umgekippt` \\| `seitlich` | `stehend` | stehend, umgekippt (Boden oben) oder seitlich (rollt aus) |
 | `verstreut` | true/false | `false` | Futterbröckchen liegen verstreut am Boden |
 | `farbe` | Farbe | `#dfe4ea` | Metall |
+
+### `nasbaeck`
+
+Riesen-Bäcker als Oberkörper (8 breit, 12 hoch; Augen y 7.8), rosa Mütze, dünner Zwirbelbart, mintgrünes Hemd, gelbe Fliege. tut: steht \| redet \| weint \| wuetend \| schaut (Blick runter) \| laechelt (offen = Lächeln wird breit) \| froh \| isst (Kirsche in der Hand, offen = Mund geht auf). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_cake_baker`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `weint` \\| `wuetend` \\| `schaut` \\| `laechelt` \\| `froh` \\| `isst` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `naskram`
+
+Kram: griff (fünf rosa Riesen-Finger greifen etwas von oben, ding = torte \| laden \| bus \| hose, offen = alles saust hoch weg) \| tisch (langer Tisch mit neun Torten, offen = Torten verschwinden nacheinander) \| teller (Berg leerer Teller mit Krümeln) \| matsch (hässliche Matsch-Torte mit Würmern, Stiefel; offen = Kirsche fällt oben drauf, 5 breit, 7 hoch) \| kirsche (Kirsche zwischen zwei Riesen-Fingern, offen = sie dreht sich um und ist Opa) \| pokal (Gold-Pokal mit Torte) \| kueche (Herd und Kühlschrank, Riesen-Blase zieht durch) \| duftblase (Blase mit Fischbrot drin). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `nose_town_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `griff` \\| `tisch` \\| `teller` \\| `matsch` \\| `kirsche` \\| `pokal` \\| `kueche` \\| `duftblase` | `griff` | was |
+| `ding` | `torte` \\| `laden` \\| `bus` \\| `hose` | `torte` | was im Griff ist |
+
+### `nasmaul`
+
+Riesiger königsblauer Sternnasen-Maulwurf von vorn (8 breit, 10 hoch; Nase y 5.8, Augen y 7.6), gelbe Brille, Stirnlampe, rosa Sternnase mit 22 Fingern, auf jedem Finger ein Haus. tut: steht \| redet \| tastet (Finger zappeln) \| isst \| rennt \| schwimmt \| blase (offen = Luftblase wächst aus der Nase) \| schnuppert (offen = Blase geht wieder rein) \| jubelt \| angst \| weint \| backt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_star_nosed_mole`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `tastet` \\| `isst` \\| `rennt` \\| `schwimmt` \\| `blase` \\| `schnuppert` \\| `jubelt` \\| `angst` \\| `weint` \\| `backt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `stadt` | true/false | `true` | Häuser auf der Nase |
 
 ### `nasses_haus`
 
@@ -20161,6 +20301,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `muscheltag` | Strahlender Strandtag: tiefes Himmelblau, warme Sonne. | – |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
 | `nachtfahrt` | Fluss unter der Erde: tiefes Blau, kühles Streiflicht, Gesichter gut lesbar, Gold leuchtet. | – |
+| `nastag` | Heller Tag, Gesichter klar. | – |
 | `natternacht` | Theaterlicht: dunkler Saal, Bühne und Gesichter hell. | – |
 | `nattertag` | Warmer heller Prärietag. | – |
 | `neonabend` | Neon-Look: lila-pinker Abendhimmel, warmes Gold auf den Gesichtern, pinke und blaue Leuchtkanten (Arena, Turnier). | – |
