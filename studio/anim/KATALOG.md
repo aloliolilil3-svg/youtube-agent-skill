@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 255 · Requisit: 606 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 246 · Übergang: 5
+Stand: Ort: 259 · Requisit: 609 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 249 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -5188,6 +5188,116 @@ Art: **außen** · Standardlicht: `eistag` · Aliase: `penguin_street` · Kamera
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `pombuehne`
+
+Unterwasser-Arena: runde Bühne mit Leuchtrand und Stern, dahinter volle Ränge mit bunten Fischen und Leuchtstäben, schwenkende Scheinwerfer, Blasen. jubel = Publikum springt, Konfetti. Mitte frei.
+
+Art: **innen** · Standardlicht: `pomshow` · Aliase: `cheer_arena` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `jubel` | true/false | `false` | Publikum springt, Konfetti |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `pomhoehle`
+
+Höhle der Diebin: runde violette Felsen, leuchtende Pilz-Korallen, hinten ein Haufen Beute (Anker, Goldmünzen, Uhr, Schirm, Autoreifen), Mondlicht von oben. Mitte frei.
+
+Art: **innen** · Standardlicht: `pomabend` · Aliase: `thief_crab_cave` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `pomriff`
+
+Helles Riff: Sandboden mit Wellen, viele bunte Korallen links und rechts, Sonnenstrahlen, Blasen, kleiner Fischschwarm. Mitte frei.
+
+Art: **außen** · Standardlicht: `pomtag` · Aliase: `cheer_reef` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `pomstrasse`
+
+Straße auf dem Panzer: helles Mosaik, bunte Häuser mit Wimpeln, hinten links und rechts ragen die zwei riesigen Pompons auf und wippen. eins = nur noch der rechte Pompon. jubel = Konfetti und starkes Wippen. arena = hinten Fisch-Publikum. Mitte frei.
+
+Art: **außen** · Standardlicht: `pomtag` · Aliase: `crab_shell_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `eins` | true/false | `false` | nur ein Pompon |
+| `jubel` | true/false | `false` | Konfetti, wippt stark |
+| `arena` | true/false | `false` | Fisch-Publikum hinten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -11509,6 +11619,27 @@ Goldener Pokal mit Henkeln und Stern. · Größe ≈ 0.5 m · Halten: mit beiden
 |---|---|---|---|
 | `farbe` | Farbe | `#e9b52b` |  |
 
+### `pomfisch`
+
+Riesiger hungriger Fisch von vorn (violett, gelbe Punkte, etwa 9 breit, 8 hoch, Maul-Mitte y 3.6). tut: maul (riesiges offenes Maul mit Zähnen, schnappt) \| kommt (offen = kommt 8 näher) \| aua (Maul rot und verquollen, Tränen; offen = schwimmt weg nach hinten). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_hungry_fish`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `maul` \\| `kommt` \\| `aua` | `maul` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `pomkram`
+
+Kram für die Jubel-Stadt: nase (riesige rosa Krabbennase mit Schrubber, der hin und her schrubbt), glas (Gurkenglas mit Deckel; offen = Deckel springt ab), regal (volles Regal mit vielen Gurkengläsern), laden (großer Bonbonladen), schule (große Schule), pompon (eine Seeanemone groß), hefte (Berg Hausaufgaben; offen = wächst), punkte (Punkte-Tafel an drei Stielen, schrift), schild (Tafel, schrift), rechen (Mathelehrer-Tafel mit Aufgabe). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `pompom_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `nase` \\| `glas` \\| `regal` \\| `laden` \\| `schule` \\| `pompon` \\| `hefte` \\| `punkte` \\| `schild` \\| `rechen` | `nase` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `schrift` | Text | `10` | Text, Zeilen mit \| |
+
 ### `pommessalve`
 
 Schwarm aus 90 Pommes, die von hier in Richtung +X (drehen mit richtung) fliegen; oeffnen 0→1 = Flug über weite Meter. feuer = brennen wie Kometen; streu = Streuung; ziel_h = Höhe am Ziel. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `fry_salvo`
@@ -13598,6 +13729,21 @@ Riesiger Pinguin-Papa (steht, Blick nach vorn +Z, 5.6 m hoch) mit runder Brille,
 | `tasche` | true/false | `false` | Tasche mit Fisch |
 | `leer` | true/false | `false` | ohne Stadt |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` | `wach` | Gesicht |
+
+### `stadtpom`
+
+Riesige Pompon-Krabbe von vorn (etwa 10.5 breit, 8.5 hoch; Augen y 5.6, Mund y 2.6, Pompons x ±3.9 y 6). art: heldin (creme Mosaik, gelbe Schleife, Faltenrock) \| diebin (blau, Maske, Streifenhemd). links/rechts = Pompon der Bildseite. tut: steht \| jubelt \| tanzt \| spagat (offen) \| dreht (offen = eine Umdrehung) \| juckt (Nase) \| reisst (offen = teilt den Pompon in zwei) \| waechst (offen = Pompons werden groß) \| schleicht (offen = von links nach rechts) \| schlaeft \| weint \| stolz \| schock \| redet. stadt = Häuser auf dem Panzer. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `pompom_crab_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `heldin` \\| `diebin` | `heldin` | wer |
+| `tut` | `steht` \\| `jubelt` \\| `tanzt` \\| `spagat` \\| `dreht` \\| `juckt` \\| `reisst` \\| `waechst` \\| `schleicht` \\| `schlaeft` \\| `weint` \\| `stolz` \\| `schock` \\| `redet` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `pommiene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `links` | `ohne` \\| `laden` \\| `schule` \\| `leer` | `ohne` | Pompon: ohne Gebäude, mit Bonbonladen, mit Schule, keiner |
+| `rechts` | `ohne` \\| `laden` \\| `schule` \\| `leer` | `ohne` | Pompon: ohne Gebäude, mit Bonbonladen, mit Schule, keiner |
+| `stadt` | true/false | `true` | Häuser auf dem Panzer |
 
 ### `stadtqualle`
 
@@ -19332,6 +19478,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `pangotag` | Warmer heller Savannentag, Gesichter klar. | – |
 | `pfauabend` | Garten am Abend: rosa-violetter Himmel, warme Fensterlichter. | – |
 | `pfautag` | Garten am Sommertag: blauer Himmel, warme Sonne. | – |
+| `pomabend` | Nacht im Meer, Gesichter klar. | – |
+| `pomshow` | Arena im Meer, Scheinwerfer, Gesichter klar. | – |
+| `pomtag` | Heller Tag im Riff, Gesichter klar. | – |
 | `possumabend` | Waldlichtung im Abendlicht: rosa-violetter Himmel, goldene Sonne, gut lesbar. | – |
 | `possumtag` | Waldlichtung am Tag: hellblauer Himmel, warme Sonne, sattes Grün. | – |
 | `puppenlicht` | In der Puppe: honiggoldenes Licht durch die grüne Wand. | – |

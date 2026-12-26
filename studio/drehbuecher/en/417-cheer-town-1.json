@@ -1,0 +1,2263 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Town Is a CHEERLEADER 🦀 Part 1",
+ "geschichte": "en/417-cheer-town-1",
+ "zufall": 4171,
+ "figuren": {
+  "mia": {
+   "name": "Ivy",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "flechtzopf",
+   "haarfarbe": "#d8482a",
+   "oberteil": "#ffd83a",
+   "hose": "#3a5ae0",
+   "unterteil": "rock",
+   "schuhe": "#ffffff",
+   "motiv": "herz",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#5ad8ff",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#ff8ac0",
+   "hose": "#4a5a8a",
+   "extras": [
+    "brille",
+    "schleife",
+    "dickbart"
+   ],
+   "schuhe": "#3a2a2a",
+   "motiv": "punkte"
+  },
+  "l1": {
+   "name": "Teacher",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#5a3a2a",
+   "oberteil": "#2a9a6a",
+   "hose": "#4a3a6a",
+   "unterteil": "rock",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#2a2a3a"
+  },
+  "l2": {
+   "name": "Teacher",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#5a3a2a",
+   "oberteil": "#2a9a6a",
+   "hose": "#4a3a6a",
+   "unterteil": "rock",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#2a2a3a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "offen": 0,
+     "tut": "jubelt",
+     "links": "laden",
+     "rechts": "schule",
+     "miene": "wach",
+     "groesse": 0.6
+    },
+    {
+     "id": "fi",
+     "typ": "pomfisch",
+     "pos": [
+      0,
+      0.9,
+      -5
+     ],
+     "offen": 0,
+     "tut": "maul",
+     "miene": "genervt",
+     "groesse": 1.42
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT WANTS TO EAT US!",
+     "von": 0.1,
+     "bis": "S01~wants-0.1",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff2a50",
+     "dicke": 0.05422176684690384
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "fi",
+     "farbe": "#ff2a50",
+     "dicke": 0.08341462701469089
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0.1,
+     "dauer": 0.79,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.1,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       20.6
+      ],
+      "blick": [
+       0,
+       5.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~wants-0.05",
+   "ort": {
+    "name": "pomstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S01~wants",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELP!!!",
+     "von": "S01~eat-0.1",
+     "bis": 2.64,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~eat-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jubel",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "jubelt",
+     "links": "laden",
+     "rechts": "schule",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GO! GO! GO!",
+     "von": "S02~cheering-0.3",
+     "bis": 4.6,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       21.4
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zuhause",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "links": "laden",
+     "rechts": "schule",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "POM-POM CRAB",
+     "von": "S03~giant-0.1",
+     "bis": 6.63,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "WE LIVE HERE",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       21.0
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "stolz",
+     "links": "laden",
+     "rechts": "schule",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2 POM-POMS",
+     "von": "S04~two-0.1",
+     "bis": "S04~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1000000000000005,
+       19.8
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S04~and-0.05",
+   "ort": {
+    "name": "pomstrasse"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopfschuetteln",
+     "von": "S04~will",
+     "dauer": 1.1,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEVER.",
+     "von": "S04~not-0.1",
+     "bis": 10.28,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "pomkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "pompon",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT.",
+     "von": "S05~not-0.1",
+     "bis": 12.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "sk",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leben",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "pomkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "pompon",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ALIVE: 100 %",
+     "von": "S06~live-0.1",
+     "bis": 13.86,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "REAL FACT",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "sk",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brennt",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "pomkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "pompon",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "STING: LEVEL 99",
+     "von": "S07~sting-0.15",
+     "bis": 15.07,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "REAL FACT",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "sk",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S07~sting-0.15",
+     "dauer": 0.97,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S07~sting-0.15",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       11.4
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aua",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fi",
+     "typ": "pomfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "aua",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUCH.",
+     "von": "S08~ouch-0.1",
+     "bis": "S08~went-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE.",
+     "von": "S08~went",
+     "bis": 17.3,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fi",
+     "von": "S08~went-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "fi",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       18.6
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "voll",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "links": "laden",
+     "rechts": "schule",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "HANDS: FULL",
+     "von": "S09~hands-0.1",
+     "bis": 20.18,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "ERROR",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       20.4
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nase",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "juckt",
+     "links": "laden",
+     "rechts": "schule",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ITCH!",
+     "von": "S10~nose-0.1",
+     "bis": "S10~that-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~nose-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       11.6
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrubb",
+   "von": "S10~that-0.05",
+   "ort": {
+    "name": "pomstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.85,
+      0,
+      3.6
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "pomkram",
+     "pos": [
+      0,
+      0.2,
+      -0.6
+     ],
+     "offen": 0,
+     "art": "nase",
+     "groesse": 0.62
+    },
+    {
+     "id": "gl",
+     "typ": "pomkram",
+     "pos": [
+      0.62,
+      0,
+      4.3
+     ],
+     "offen": 0,
+     "art": "glas",
+     "groesse": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S10~that",
+     "dauer": 1.4,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR JOB",
+     "von": "S10~our-0.1",
+     "bis": 23.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10~that-0.05",
+     "dauer": 0.3,
+     "requisit": "gl",
+     "farbe": "#4ad0ff",
+     "dicke": 0.03130495168499706
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laden",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "pomstrasse"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "pomkram",
+     "pos": [
+      0.72,
+      0,
+      0.9
+     ],
+     "offen": 0,
+     "art": "laden",
+     "groesse": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S11~candy-0.1",
+     "dauer": 1.2,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CANDY SHOP",
+     "von": "S11~candy-0.1",
+     "bis": 26.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "sk",
+     "farbe": "#ffb030",
+     "dicke": 0.04949747468305833
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "pomstrasse"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "pomkram",
+     "pos": [
+      0.72,
+      0,
+      0.9
+     ],
+     "offen": 0,
+     "art": "schule",
+     "groesse": 0.44
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SCHOOL",
+     "von": "S12~school-0.15",
+     "bis": 28.04,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dieb",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "di",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "diebin",
+     "stadt": false,
+     "tut": "schleicht",
+     "links": "leer",
+     "rechts": "leer",
+     "miene": "genervt",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "A THIEF!",
+     "von": "S13~thief-0.15",
+     "bis": 29.9,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "WARNING",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "di",
+     "von": "S13-0.1",
+     "dauer": 1.85,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "di",
+     "farbe": "#38e0ff",
+     "dicke": 0.06453681120105022
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       20.6
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "di",
+     "typ": "stadtpom",
+     "pos": [
+      -2.5,
+      0,
+      1
+     ],
+     "offen": 0,
+     "art": "diebin",
+     "stadt": false,
+     "tut": "jubelt",
+     "links": "leer",
+     "rechts": "ohne",
+     "miene": "wach",
+     "groesse": 0.58
+    },
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      2.6,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "tut": "schock",
+     "links": "leer",
+     "rechts": "ohne",
+     "miene": "schock",
+     "groesse": 0.58
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEY!!!",
+     "von": "S14~ran-0.35",
+     "bis": 32.34,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "di",
+     "farbe": "#38e0ff",
+     "dicke": 0.05331041174104736
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.05331041174104736
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S14~ran-0.35",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S14~ran-0.35",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.1,
+       20.6
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "pomstrasse",
+    "eins": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "knien",
+     "von": "S15-0.1",
+     "dauer": 1.4,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEASE...",
+     "von": "S15~please-0.02",
+     "bis": "S15~school-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte2",
+   "von": "S15~school+0.25",
+   "ort": {
+    "name": "pomstrasse",
+    "eins": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S15~school+0.4",
+     "dauer": 0.9,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BE THE SCHOOL!",
+     "von": "S15~school+0.35",
+     "bis": 34.85,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "pomstrasse",
+    "eins": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S16~candy-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOOOOOO!",
+     "von": "S16~candy-0.1",
+     "bis": 36.34,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S16~candy-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhig",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "links": "leer",
+     "rechts": "schule",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT TODAY",
+     "von": "S17~not-0.1",
+     "bis": 38.44,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       19.0
+      ],
+      "blick": [
+       0,
+       4.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reisst",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "reisst",
+     "links": "schule",
+     "rechts": "schule",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE LAST ONE",
+     "von": "S18~last-0.1",
+     "bis": "S18~ripped-0.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RRRRIP!",
+     "von": "S18~ripped-0.05",
+     "bis": 41.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S18~ripped-0.15",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.3,
+       20.4
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waechst",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "waechst",
+     "links": "schule",
+     "rechts": "schule",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "1 + 1 = 2",
+     "von": "S19~both-0.05",
+     "bis": 43.6,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "REAL FACT",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S19~grew-0.25",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.3,
+       19.6
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "pomstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S20~real-0.2",
+     "dauer": 0.8,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S20~real-0.15",
+     "bis": 44.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zweis",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "pomstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "pomkram",
+     "pos": [
+      -1.12,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "art": "schule",
+     "groesse": 0.38
+    },
+    {
+     "id": "s2",
+     "typ": "pomkram",
+     "pos": [
+      1.12,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "art": "schule",
+     "groesse": 0.38
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2 SCHOOLS",
+     "von": "S21~two-0.1",
+     "bis": 46.88,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lehrer",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "pomstrasse"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "l1": {
+     "pos": [
+      -0.78,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 6
+    },
+    "l2": {
+     "pos": [
+      0.78,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "pomkram",
+     "pos": [
+      0,
+      0.5,
+      -0.6
+     ],
+     "offen": 0,
+     "art": "rechen",
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "l1",
+     "was": "winken",
+     "von": "S22~math-0.1",
+     "dauer": 1.1,
+     "ausdruck": "fies"
+    },
+    {
+     "wer": "l2",
+     "was": "winken",
+     "von": "S22~math-0.1",
+     "dauer": 1.1,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2 MATH TEACHERS",
+     "von": "S22~two-0.05",
+     "bis": 48.57,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "pomstrasse"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "heulen",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "pomkram",
+     "pos": [
+      0.75,
+      0,
+      1.6
+     ],
+     "offen": 0.05,
+     "art": "hefte",
+     "groesse": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "HOMEWORK x 2",
+     "von": "S23~homework-0.3",
+     "bis": 50.64,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "NEW QUEST",
+     "balkenfarbe": "#ff4fb4"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S23~both-0.1",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reicht",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "pomstrasse"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "anime_stampfen",
+     "von": "S24~is-0.05",
+     "dauer": 0.8,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT IS IT!",
+     "von": "S24-0.1",
+     "bis": 51.59,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S24-0.1",
+     "dauer": 0.93,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S24-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mission",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "pomriff"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "stolz",
+     "links": "schule",
+     "rechts": "schule",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "CANDY SHOP",
+     "von": "S25~candy-0.15",
+     "bis": "S25.ende+0.5",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "MISSION: GET IT BACK",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S25-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       20.6
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S25.ende+0.6",
+   "ort": {
+    "name": "pomhoehle"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "di",
+     "typ": "stadtpom",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "diebin",
+     "stadt": false,
+     "tut": "schlaeft",
+     "links": "laden",
+     "rechts": "leer",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH...",
+     "von": "S25.ende+0.75",
+     "bis": "S25.ende+1.9",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S25.ende+2.1",
+     "bis": "S25.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S25.ende+0.6",
+     "dauer": 0.3,
+     "requisit": "di",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       4.3,
+       20.0
+      ],
+      "blick": [
+       -0.4,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
