@@ -1,0 +1,1754 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Somebody Lives Inside His Hair 🐻‍❄️ Part 2",
+ "geschichte": "en/351-bear-town-2",
+ "zufall": 3512,
+ "figuren": {
+  "mila": {
+   "name": "Mila",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#2a1a14",
+   "oberteil": "#ff6a3a",
+   "hose": "#2a5ad8",
+   "schuhe": "#ffd23a",
+   "aermel": "lang",
+   "motiv": "stern",
+   "motivfarbe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#2a8ae0",
+   "hose": "#8a5230",
+   "extras": [
+    "schnurrbart"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#4a2a1a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "dutt",
+   "haarfarbe": "#e4e0f0",
+   "oberteil": "#e83a8a",
+   "unterteil": "rock",
+   "hose": "#6a3ac8",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#2a2a44",
+   "schuhe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "baerkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.2,
+     "art": "haarzu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OCCUPIED!",
+     "von": 0.05,
+     "bis": 0.95,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": 0.05,
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 1.0,
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mila",
+     "was": "angstsprung",
+     "von": 1.02,
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IN HIS HAIR?!",
+     "von": 1.1,
+     "bis": 2.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schau",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mila",
+     "was": "umschauen",
+     "von": "S02-0.1",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      -1.4,
+      0,
+      2.6
+     ],
+     "ausdruck": "wow",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "baerkram",
+     "pos": [
+      0.6,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "haar",
+     "groesse": 0.76
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A CITY?!",
+     "von": "S03~whole-0.1",
+     "bis": 5.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5,
+       14.0
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leute",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "baerkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "algen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI! HI! HI!",
+     "von": "S04~tiny-0.05",
+     "bis": 7.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0999999999999996,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mila",
+     "was": "nicken",
+     "von": "S05-0.1",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S05~almost-0.1",
+     "bis": 9.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hohl",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "baerkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "haar"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIKE STRAWS",
+     "von": "S06~hollow-0.1",
+     "bis": 11.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       14.6
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einzug",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "baerenland",
+    "zoo": true
+   },
+   "licht": "baertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtbaer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "wandel": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOVING DAY!",
+     "von": "S07~green-0.1",
+     "bis": 14.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S07~green-0.2",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.9,
+       15.4
+      ],
+      "blick": [
+       0.1,
+       4.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klavier",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "baerkram",
+     "pos": [
+      -0.3,
+      -1.4,
+      0
+     ],
+     "offen": 0,
+     "art": "haar"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLINK PLONK",
+     "von": "S08~piano-0.2",
+     "bis": 16.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c07af0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wer",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mila",
+     "was": "schulterzucken",
+     "von": "S09~let-0.2",
+     "dauer": 1.3,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO???",
+     "von": "S09~who-0.03",
+     "bis": 18.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zeigen",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      1.3,
+      0,
+      2.8
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "baerkram",
+     "pos": [
+      -0.75,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "algen",
+     "groesse": 0.72,
+     "zeigen": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIM!",
+     "von": "S10~Grandpa-0.15",
+     "bis": 20.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "miete",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.4,
+      0,
+      2.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "baerkram",
+     "pos": [
+      0.7,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "preis",
+     "schrift": "HAIR|FOR RENT"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S11~renting-0.2",
+     "dauer": 1.5,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA!!!",
+     "von": "S11~hairs-0.15",
+     "bis": 22.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "baerkram",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "offen": 0,
+     "art": "preis",
+     "schrift": "1 HAIR|$9"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHA-CHING!",
+     "von": "S12~nine-0.05",
+     "bis": 23.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "yacht",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.45,
+      0,
+      2.9
+     ],
+     "ausdruck": "frech",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "baerkram",
+     "pos": [
+      0.5,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "yacht",
+     "groesse": 0.92
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S13~yacht-0.3",
+     "dauer": 1.5,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ON A BEAR?!",
+     "von": "S13~yacht-0.1",
+     "bis": 25.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       14.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlecht",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen",
+    "bebt": true
+   },
+   "licht": "baertag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S14~bad-0.1",
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOOM. BOOM.",
+     "von": "S14~bad-0.1",
+     "bis": 26.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mama",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "baerenland",
+    "zoo": true
+   },
+   "licht": "baerabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtbaer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "mama": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOM?!",
+     "von": "S15~mom-0.1",
+     "bis": 29.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.9,
+       15.6
+      ],
+      "blick": [
+       0.1,
+       4.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stunde",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      -0.72,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.72,
+      0,
+      2.9
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mila",
+     "was": "zappeln",
+     "von": "S16~hour-0.3",
+     "dauer": 1.8,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "oma",
+     "was": "zappeln",
+     "von": "S16~hour-0.1",
+     "dauer": 1.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLEAN HIM! NOW!",
+     "von": "S16~hour-0.1",
+     "bis": 32.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "paste",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "baerenland",
+    "zoo": true
+   },
+   "licht": "baertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtbaer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "gruen",
+     "paste": true,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MINTY!",
+     "von": "S17~toothpaste-0.1",
+     "bis": 33.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.5,
+       13.6
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleid",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "baerenland",
+    "zoo": true
+   },
+   "licht": "baertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtbaer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "gruen",
+     "schleier": true,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEAUTIFUL.",
+     "von": "S18~wedding-0.1",
+     "bis": 35.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffb0d0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.9,
+       14.6
+      ],
+      "blick": [
+       0.1,
+       4.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spaet",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "baerenland",
+    "zoo": true
+   },
+   "licht": "baerabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtbaer",
+     "pos": [
+      -1.75,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "farbe": "gruen",
+     "miene": "schock",
+     "groesse": 0.62
+    },
+    {
+     "id": "ma",
+     "typ": "stadtbaer",
+     "pos": [
+      1.6,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "mama": true,
+     "miene": "wach",
+     "groesse": 0.78
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH.",
+     "von": "S19~late-0.1",
+     "bis": 35.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       19.0
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "baerenland",
+    "zoo": true
+   },
+   "licht": "baerabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtbaer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "mama": true,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "................",
+     "von": "S20~very-0.1",
+     "bis": 38.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.800000000000001,
+       11.0
+      ],
+      "blick": [
+       0,
+       4.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "baerenland",
+    "zoo": true
+   },
+   "licht": "baerabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtbaer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "mama": true,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF...",
+     "von": "S21~cry-0.15",
+     "bis": 40.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.800000000000001,
+       10.4
+      ],
+      "blick": [
+       0,
+       4.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gemuese",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "baerenland",
+    "zoo": true
+   },
+   "licht": "baerabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtbaer",
+     "pos": [
+      -1.75,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "farbe": "gruen",
+     "miene": "froh",
+     "groesse": 0.62
+    },
+    {
+     "id": "ma",
+     "typ": "stadtbaer",
+     "pos": [
+      1.6,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "mama": true,
+     "miene": "verliebt",
+     "groesse": 0.78
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO PROUD!",
+     "von": "S22~vegetables-0.1",
+     "bis": 43.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       19.0
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "daumen",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "baerenland",
+    "zoo": true
+   },
+   "licht": "baerabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtbaer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "mama": true,
+     "leckt": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S23~like-0.1",
+     "bis": 45.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S23~licked-0.35",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.7,
+       11.6
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wisch",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.35,
+      0,
+      1.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ku",
+     "typ": "baerkram",
+     "pos": [
+      0.45,
+      0,
+      0.2
+     ],
+     "offen": 0,
+     "art": "kueche"
+    },
+    {
+     "id": "gk",
+     "typ": "baerkram",
+     "pos": [
+      0.3,
+      0,
+      1.2
+     ],
+     "offen": 0.05,
+     "art": "daumen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S24~wiped-0.1",
+     "dauer": 1.8,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY KITCHEN!!!",
+     "von": "S24~kitchen-0.2",
+     "bis": "S24.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S24~wiped-0.3",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ku",
+     "von": "S24~wiped+0.25",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S24.ende+0.6",
+   "ort": {
+    "name": "baerenstrasse",
+    "farbe": "gruen"
+   },
+   "licht": "baertag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "facepalm",
+     "von": "S24.ende+0.8",
+     "dauer": 1.3,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...MOMS.",
+     "von": "S24.ende+0.7",
+     "bis": "S24.ende+1.7",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S24.ende+1.8",
+   "ort": {
+    "name": "baerenland",
+    "zoo": true
+   },
+   "licht": "baerabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtbaer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "mama": true,
+     "leckt": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE MORE SPOT!",
+     "von": "S24.ende+1.9",
+     "bis": "S24.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S24.ende+2.0",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.7,
+       11.4
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
