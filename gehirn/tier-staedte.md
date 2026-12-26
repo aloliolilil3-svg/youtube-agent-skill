@@ -323,3 +323,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Stadt steht rund um den Kragen, wird beim Gähnen zum Rad, Opa wohnt unten kopfüber. Riesiger Schatten im Busch: ein Sonnenschirm. Sie verliebt sich. „Hello, beautiful.“
 - Teil 2: Opa spricht im Maul für sie. Hinweis: Mond, Suppe, kaputte Knie. Schluss: Hinter dem Schirm steht eine winzige Echse, in deren Maul eine Oma mit Megafon spricht. Opa heiratet die Oma. Die zwei Echsen fragen: „Who are you?“
 - Eigener Look: limettengrün, orange-gelber Fächer mit pinkem Rand, pinke Turnschuhe; er blau mit gelben Schuhen und blau-weißem Schirm. Kein Dilophosaurus, nichts aus Rango.
+
+## Schuppentier (411)
+- Zunge beginnt tief in der Brust (Becken und letztes Rippenpaar), samt Muskeln länger als Kopf und Körper ([Animal Diversity Web](https://animaldiversity.org/accounts/pholidota/)). Keine Zähne, schluckt Steinchen zum Zerkleinern ([McGill](https://www.mcgill.ca/oss/article/did-you-know-general-science/pangolins-use-rocks-lieu-teeth)). Frisst Ameisen und Termiten.
+- Teil 1: Die Zunge ist die U-Bahn. Opa sitzt seit Dienstag am klebrigen Sitz fest. Die stillen Leute mit Mänteln und Hüten sind Ameisen, und das Tier frisst Ameisen. Ein Auge geht auf.
+- Teil 2: Ameisen als Banane, Briefkasten, Onkel. Der Bürgermeister wird geschnappt und kommt braun gebrannt zurück. Schluss: Das Kästchen auf dem Kopf ist ein TAXI-Schild, die Uhr läuft seit sechs Jahren. Alle rennen weg, nur Opa klebt noch.
+- Versteckter Hinweis von Anfang an: goldgelbe Schuppen, Karo-Schal, Kästchen mit Karo-Rand. Eigener Look; nichts aus Raya (Tuk Tuk) oder Sandshrew.

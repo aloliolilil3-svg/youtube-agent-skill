@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 246 · Requisit: 595 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 167 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 232 · Übergang: 5
+Stand: Ort: 249 · Requisit: 598 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 167 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 240 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -5011,6 +5011,36 @@ Art: **außen** · Standardlicht: `ottertag` · Aliase: `otter_street` · Kamera
 
 _keine_
 
+### `pangowiese`
+
+Savanne: gelbes Gras, Schirmbäume, rote Termitenhügel, runde Hügel, Wolken. laeuft = Landschaft zieht nach rechts vorbei. strand = Sandstrand mit Meer, Palmen, Sonnenschirmen. nacht = Mond und Sterne. Mitte frei.
+
+Art: **außen** · Standardlicht: `pangotag` · Aliase: `pangolin_savanna` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laeuft` | true/false | `false` | Landschaft zieht vorbei |
+| `strand` | true/false | `false` | Strand |
+| `nacht` | true/false | `false` | Mond und Sterne |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `park`
 
 Stadtpark mit Ententeich (auch gefroren), Holzsteg, Bänken, Kiesweg, Bäumen und Spielplatz.
@@ -6086,6 +6116,35 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `pausenhof`, `scho
 | Fläche | Beschreibung |
 |---|---|
 | `schulschild` | Schild über dem Eingang (5 × 0.8 m), ohne Text der Parameter „schulname“ |
+
+### `schuppenstrasse`
+
+Straße auf dem Rücken des Schuppentiers: goldene Schuppen wie Dachziegel, heller Weg, bunte Häuser, hinten der große Schuppenkopf mit Kästchen darauf. licht = das Kästchen leuchtet, TAXI steht darauf. wackelt = alles bebt. Mitte frei.
+
+Art: **außen** · Standardlicht: `pangotag` · Aliase: `pangolin_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `licht` | true/false | `false` | TAXI-Schild leuchtet |
+| `wackelt` | true/false | `false` | alles bebt |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `schwanzstrasse`
 
@@ -7816,6 +7875,34 @@ Art: **außen** · Standardlicht: `zikadunkel` · Aliase: `cicada_back_street` �
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `zungenbahn`
+
+U-Bahn-Tunnel im Schuppentier: der Boden ist eine lange rosa Zunge, links und rechts Sitzbänke darauf, cremefarbene Rippenbögen, gelbe Haltegriffe, hinten der helle Tunnel-Ausgang. faehrt = Rippen sausen vorbei. Mitte frei.
+
+Art: **innen** · Standardlicht: `pangobahn` · Aliase: `tongue_subway` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `faehrt` | true/false | `false` | Tunnel saust vorbei |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -10705,6 +10792,19 @@ Großer Spirallutscher am Stiel. · Größe ≈ 0.55 m · Halten: mit einer Hand
 | `farbe` | Farbe | `#e9489e` | Spirale |
 | `farbe2` | Farbe | `#ffffff` | Grund |
 
+### `mantelameise`
+
+Rotbraune Ameise in Verkleidung, etwa 3.6 hoch (onkel 5.5). art: mantel \| mantel2 \| mantel3 \| buergermeister \| friseur \| lehrer \| urlaub (Hawaiihemd, Koffer) \| onkel (drei Ameisen in einem Mantel) \| banane \| briefkasten. offen 0 bis 1 = Hut hebt ab, Fühler springen heraus. tut: steht \| redet \| laeuft \| winkt \| bettelt \| zittert \| jubelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `coat_ant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `mantel` \\| `mantel2` \\| `mantel3` \\| `buergermeister` \\| `friseur` \\| `lehrer` \\| `urlaub` \\| `onkel` \\| `banane` \\| `briefkasten` | `mantel` | Verkleidung |
+| `tut` | `steht` \\| `redet` \\| `laeuft` \\| `winkt` \\| `bettelt` \\| `zittert` \\| `jubelt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `ohnehut` | true/false | `false` | Hut ist schon weg |
+| `menge` | Zahl (≥ 1, ≤ 9) | `1` | so viele nebeneinander (gemischte Mäntel) |
+
 ### `mantelbeule`
 
 Etwas bewegt sich unter dem Stoff: eine kleine Beule mit Flicken, die zuckt und wandert (unter Mantel, Decke, Teppich). · Größe ≈ 0.3 m · Halten: mit beiden Händen · Aliase: `something_moves`
@@ -11019,6 +11119,16 @@ Der ganze Himmel – Platz, Palast, Wölkchen, Fähnchen – winzig klein auf ei
 | `schliessen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 1 = Finger biegen sich über den Palast |
 | `palast` | true/false | `true` | Palast auf der Hand |
 | `abdruck` | Zahl (≥ 0, ≤ 1.5) | `0.8` | Fingerabdrücke und Handlinien: Leuchtstärke (0 = aus) |
+
+### `pangokram`
+
+Kram für die Zungen-Bahn: sitz (klebriger rosa Sitz mit Schleimfäden, Sitzhöhe 0.75), steine (Brocken fallen von oben), uhr (Taxameter, Zahl rast hoch), taxischild (großes Kästchen, offen = Licht an mit TAXI), hut (Hut am Boden, offen = hebt ab, darunter Fühler), rechnung (Papierrolle, offen = rollt aus), bild (Trauerbild vom Bürgermeister mit Kerzen), schild (Tafel, schrift), karte (Zahl-Gerät CASH OR CARD), kiste (Kostümkiste, offen = Deckel auf). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `tongue_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `sitz` \\| `steine` \\| `uhr` \\| `taxischild` \\| `hut` \\| `rechnung` \\| `bild` \\| `schild` \\| `karte` \\| `kiste` | `sitz` | was |
+| `schrift` | Text | `TONGUE\|LINE` | Text, Zeilen mit \| |
 
 ### `papierglied`
 
@@ -13225,6 +13335,19 @@ Riesiger Seeotter schwimmt auf dem Rücken (etwa 7 breit, 3 hoch), Kopf rechts, 
 | `nebel` | true/false | `true` | Nebel rechts |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
 
+### `stadtpango`
+
+Riesiges goldgelbes Schuppentier auf den Hinterbeinen, schaut schräg nach links, Häuser auf dem Rücken, Karo-Schal, Kästchen auf dem Kopf (etwa 9 breit, 7.6 hoch, Kopf bei x -2.4, y 4.8). tut: steht \| laeuft \| zunge (offen 0 bis 1 = Zunge schießt zum Betrachter; gaeste = Ameisen in Mänteln fahren mit) \| schnueffelt \| redet \| froh \| winkt \| dreht (offen = Kopf zur Kamera). lampe: offen lässt das Kästchen als TAXI-Schild angehen. einauge: nur ein Auge offen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `pangolin_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `laeuft` \\| `zunge` \\| `schnueffelt` \\| `redet` \\| `froh` \\| `winkt` \\| `dreht` | `steht` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `gaeste` | true/false | `false` | Ameisen fahren auf der Zunge mit |
+| `lampe` | true/false | `false` | offen schaltet das Taxi-Schild an |
+| `einauge` | true/false | `false` | nur ein Auge offen |
+
 ### `stadtpinguin`
 
 Riesiger Pinguin-Papa (steht, Blick nach vorn +Z, 5.6 m hoch) mit runder Brille, Häusern auf Kopf und Schultern und Ei auf den Füßen. Hinter ihm steht (kueken) das echte Küken und schaut rechts hervor. seite = Drehung in Grad; miene wach\|froh\|zu\|schock\|traurig\|muede\|genervt; brille = Farbe der Brille (leer = keine); knurrt = Bauch wackelt (oeffnen 0→1); beugt = beugt sich nach vorn herunter (oeffnen); redet = Schnabel bewegt sich (oeffnen); schritt = kleine Schritte zur Seite; tasche = Einkaufstasche mit Fisch (Mama); leer = ohne Stadt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `penguin_town`
@@ -14502,6 +14625,7 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `lebens_wellen` | WLAN-Bögen laufen vom Ort weg (in der Bildebene, Normale +Z). „richtung“ in Grad: 90 = nach oben, 0 = nach rechts, −90 = nach unten; „bogen“ = Öffnung (360 = volle Ringe). | 2 s | ja (`an`/`pos`) | `wifi_waves` |
 | `leine` | Leine von einer Hand („an“, z. B. "oma.hand_rechts") zu einem Tier oder Möbel-Haustier („zu“) – hängt locker durch und folgt beiden. | 4 s | ja (`an`/`pos`) | `hundeleine`, `leash` |
 | `leuchten` | Ziel strahlt in einer Farbe (pulsierendes Licht + Lichthof) – Magie, Erkenntnis, „rot leuchten“. | 2 s | ja (`an`/`pos`) | `glow`, `gluehen` |
+| `leuchtrand` | Neonrand um die Silhouette eines Requisits (Riesentier, Gegner), leuchtet und pulsiert leicht; bleibt bis Szenenende. | 0.3 s | nein (um die Kamera) | `neonrand`, `glow_outline` |
 | `lichtblitz` | Greller Lichtblitz am Ziel mit Strahlen (Erleuchtung, Explosion, Foto, Wunder) – klingt schnell ab. | 0.6 s | ja (`an`/`pos`) | `blitzlicht`, `flash`, `aufblitzen` |
 | `lichtstrahl` | Weicher Lichtstrahl vom Himmel auf einen Punkt am Boden („an“ oder „pos“): heller Kern, weicher Rand, Lichtfleck am Boden, Staub im Licht, sanftes Pulsieren – wächst von oben herab („aufbau“) und blendet nach „bis“ weich aus (roter Brief der Götter: "farbe": "#e0403a"; Wunder: gold). | 3 s | ja (`an`/`pos`) | `himmelsstrahl`, `lichtsaeule`, `light_beam`, `beam` |
 | `magie` | Glitzernder Zauberwirbel, der sich spiralförmig um das Ziel nach oben dreht (Verwandlung, Zauberspruch). | 2 s | ja (`an`/`pos`) | `zauber`, `magic`, `magie_wirbel` |
@@ -14962,6 +15086,15 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `farbe` | Farbe | `#ffe08a` |  |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
 | `pulsieren` | true/false | `true` |  |
+
+**`leuchtrand`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits dieser Szene |
+| `farbe` | Farbe | `#ff4fb4` | Farbe des Randes |
+| `dicke` | Zahl (≥ 0.01, ≤ 0.5) | `0.07` | Dicke in Metern |
+| `staerke` | Zahl (≥ 0.2, ≤ 4) | `1.7` | Leuchtkraft |
 
 **`lichtblitz`** – Parameter
 
@@ -18878,6 +19011,11 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `inselmond` | Mondnacht auf der Insel der Medusa: tiefblauer Himmel, helles Silberlicht, grünliche Schatten. | – |
 | `kaefernacht` | Sternennacht, Gesichter gut sichtbar. | – |
 | `kaefertag` | Warme Savanne, klare helle Gesichter. | – |
+| `kampfabend` | Kampf-Look am Abend: lila-pinker Himmel, Gold auf den Gesichtern, pinke und blaue Leuchtkanten (Spannung steigt). | – |
+| `kampfboss` | Kampf-Look Endgegner: dunkles Violett, rote und blaue Leuchtkanten (Schreck, größter Moment). | – |
+| `kampfgold` | Kampf-Look Gold: dunkler Abendhimmel, goldenes Licht, blaue Gegenkante (Wendung, Sieg, Gefühl). | – |
+| `kampfnacht` | Kampf-Look bei Nacht: tiefblau mit eisblauen Leuchtkanten und Sternen; Gesichter bleiben klar (Geheimnis, Stille, Gefahr). | – |
+| `kampftag` | Kampf-Look bei Tag: kräftig blauer Himmel mit violett-pinkem Horizont, warmes Licht, helle Leuchtkanten (Anfang, Alltag, Humor). | – |
 | `kerzenhuette` | Holzhütte bei Kerzenlicht: warmes, enges Licht, dunkle Ecken. | – |
 | `kolinacht` | Mondnacht, Gesichter gut sichtbar. | – |
 | `kolitag` | Heller Sommermorgen, klare Gesichter. | – |
@@ -18932,6 +19070,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `ofenglut` | Feuerschein: glühend rot-oranger Raum, warmes Licht von vorn (Götter-Ofen). | – |
 | `otternacht` | Blaue Nacht am Meer, Gesichter klar. | – |
 | `ottertag` | Heller Tag am Meer, klare Gesichter. | – |
+| `pangoabend` | Oranger Abend, Gesichter klar. | – |
+| `pangobahn` | Rosa U-Bahn-Licht, Gesichter klar. | – |
+| `pangotag` | Warmer heller Savannentag, Gesichter klar. | – |
 | `pfauabend` | Garten am Abend: rosa-violetter Himmel, warme Fensterlichter. | – |
 | `pfautag` | Garten am Sommertag: blauer Himmel, warme Sonne. | – |
 | `possumabend` | Waldlichtung im Abendlicht: rosa-violetter Himmel, goldene Sonne, gut lesbar. | – |

@@ -34,6 +34,8 @@ export function schlauch(THREE, mat, n = 40, ring = 14) {
 /** Große runde Comic-Wolken im Halbkreis. */
 export function wolken(THREE, g, { n = 9, d = 60, h = 20, s = 1, farbe = '#ffffff', saat = 0 } = {}) {
   const geo = new THREE.SphereGeometry(1, 20, 14), m = new THREE.MeshStandardMaterial({ color: farbe, roughness: 1, fog: false, emissive: new THREE.Color(farbe), emissiveIntensity: 0.55 }), K = n * 7, I = new THREE.InstancedMesh(geo, m, K), M = new THREE.Matrix4(), L = []; I.frustumCulled = false; I.userData.keine_verdeckung = true; g.add(I);
+  // Kampf-Look: In dunklen Stimmungen nehmen die Wolken die Farbe des Dunstes an (bei hellem Tag bleiben sie weiß)
+  const f0 = m.color.clone(), h1 = new THREE.Color(), hs = new THREE.Color(); I.onBeforeRender = (r, sz) => { const f = sz.fog?.color; if (!f) return; m.userData.e0 ??= m.emissive.clone(); const l = 0.21 * f.r + 0.72 * f.g + 0.07 * f.b, k = Math.min(1, Math.max(0, (0.42 - l) / 0.22)); h1.copy(f).multiplyScalar(1.5).add(hs.setRGB(0.05, 0.04, 0.09)); m.color.copy(f0).lerp(h1, 0.85 * k); m.emissive.copy(m.userData.e0).lerp(h1, k); };
   for (let i = 0; i < n; i++) { const w = PI * (1.06 + 0.88 * (i + 0.5 * rnd(i + saat)) / n), y = h * (0.45 + 0.9 * rnd(i + 5 + saat)), q = s * (2.4 + 2.2 * rnd(i + 9 + saat)); for (let j = 0; j < 7; j++) L.push({ x: Math.cos(w) * d + (j - 3) * q * 0.72, y: y + (j % 2 ? 0.35 : 0) * q + (j === 3 ? 0.4 * q : 0), z: Math.sin(w) * d, r: q * (1.15 - 0.2 * Math.abs(j - 3)) }); }
   return (t, dy = 0, dx = 0) => { L.forEach((k, i) => { M.makeScale(k.r, k.r * 0.72, k.r * 0.7); M.setPosition(((k.x + dx + t * 0.25 + 1.5 * d) % (3 * d)) - 1.5 * d, k.y + dy, k.z); I.setMatrixAt(i, M); }); I.instanceMatrix.needsUpdate = true; };
 }
