@@ -133,3 +133,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - In warmen Zoos können Algen IN den hohlen Haaren wachsen: der Bär wird grün, es schadet ihm nicht; Salzlösung half ([Nature 1979](https://www.nature.com/articles/278445a0.pdf), [NBC 2008](https://www.nbcnews.com/id/wbna26607825)).
 - Riecht eine Robbe über mehr als 1 km ([SeaWorld](https://seaworld.org/animals/all-about/polar-bears/senses/)); die 32 km sind nicht belegt.
 - Witz: in jedem Haar wohnt jemand (Opa vermietet die Haare); Schluss: Bärenmama weint vor Glück „you eat your vegetables“, leckt am Daumen und wischt unsere Küche weg. Eigener Look: rosa Flip-Flops, gelber Schwimmring mit Punkten (nicht wie die Cola-Bären, Ice Bear, Bernard).
+
+## Zitteraal (353)
+- Bis 860 Volt ([PBS Nova](https://www.pbs.org/wgbh/nova/article/electric-eel-species)); rund 80 % des Körpers sind Strom-Organe, Herz und Magen sitzen vorn; kein echter Aal, sondern ein Messerfisch ([National Zoo](https://nationalzoo.si.edu/node/10093)).
+- Muss etwa alle 10 Minuten zum Luftholen nach oben ([Smithsonian](https://www.smithsonianmag.com/smithsonian-institution/smithsonian-researchers-triple-number-electric-eel-fish-species-including-one-record-setting-shock-ability-180973079/)).
+- Das Männchen baut ein Nest aus Speichel und bewacht die Jungen, im Schnitt etwa 1200 ([Animal Diversity](https://animaldiversity.org/accounts/Electrophorus_electricus/)).
+- Ein Zitteraal im Aquarium ließ einen Christbaum blinken (Sensoren, nicht direkt mit seinem Strom; [NPR](https://www.npr.org/2019/12/04/784854604/noeel-electric-eel-lights-up-christmas-tree-in-tennessee)).
+- Witz: gratis Strom, Küssen verboten; Schluss: unsere Sterne sind ein Christbaum bei einer Riesenfamilie – und es ist März. Eigener Look: dunkelblau mit gelbem Bauch, orange Zipfelmütze (nicht wie Flotsam/Jetsam oder Zitteraal aus Pokémon).

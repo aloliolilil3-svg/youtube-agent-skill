@@ -1,0 +1,1640 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Free Power! One Small Problem ⚡ Part 1",
+ "geschichte": "en/353-eel-town-1",
+ "zufall": 3531,
+ "figuren": {
+  "nino": {
+   "name": "Nino",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "stachel",
+   "haarfarbe": "#ffb81a",
+   "oberteil": "#36c88a",
+   "hose": "#6a4ad8",
+   "schuhe": "#ff4a5a",
+   "aermel": "lang",
+   "motiv": "blitz",
+   "motivfarbe": "#ffe25a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#ff8a2a",
+   "hose": "#2a4a8a",
+   "extras": [
+    "schnurrbart"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#4a2a1a"
+  },
+  "opb": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#ff8a2a",
+   "hose": "#2a4a8a",
+   "schuhe": "#4a2a1a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#e4e0f0",
+   "oberteil": "#e83a8a",
+   "unterteil": "rock",
+   "hose": "#3ab8c8",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#2a2a44",
+   "schuhe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "aalstrasse",
+    "strom": "flackern"
+   },
+   "licht": "aaltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.8,
+     "art": "tuer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DON'T TOUCH!",
+     "von": 0.05,
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": 0.05,
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spaet",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "zappeln",
+     "von": "S02-0.1",
+     "dauer": 1.1,
+     "ausdruck": "schwindelig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BZZZZZT!",
+     "von": "S02~late-0.15",
+     "bis": 2.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S02~late-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      2.2,
+      3.2
+     ],
+     "farbe": "#fff4b0",
+     "anzahl": 40,
+     "radius": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riese",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "quallenmeer",
+    "boden": true
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtaal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HOME",
+     "von": "S03~giant-0.1",
+     "bis": 5.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.1000000000000005,
+       19.0
+      ],
+      "blick": [
+       0.1,
+       4.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gratis",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "jubeln",
+     "von": "S04-0.1",
+     "dauer": 1.8,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S04~internet-0.3",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S04~haircuts-0.4",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FREE HAIRCUT!",
+     "von": "S04~haircuts-0.1",
+     "bis": 7.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "volt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "quallenmeer",
+    "boden": true
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtaal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "blitz": true,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "860 VOLTS!",
+     "von": "S05~eight-0.1",
+     "bis": 9.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.5,
+       16.4
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuchen",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kuchen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DING!",
+     "von": "S06~second-0.1",
+     "bis": 12.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S06~cake-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verbot",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -1.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0.65,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "art": "preis",
+     "schrift": "NO|KISSING!"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "nicken",
+     "von": "S07~allowed-0.2",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       12.8
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuss",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "aalstrasse",
+    "strom": "flackern"
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "kuss",
+     "richtung": 40
+    },
+    "oma": {
+     "pos": [
+      0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "kuss",
+     "richtung": -40
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MWAH!",
+     "von": "S08~kissed-0.05",
+     "bis": 16.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "goldstaub",
+     "von": "S08~kissed-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      2.3,
+      3.4
+     ],
+     "farbe": "#fff4b0",
+     "anzahl": 60,
+     "radius": 1.0
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bart",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "opb": {
+     "pos": [
+      -1.5,
+      0,
+      2.4
+     ],
+     "ausdruck": "traurig",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0.75,
+      0,
+      -1.2
+     ],
+     "offen": 0,
+     "art": "bart",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opb",
+     "was": "schulterzucken",
+     "von": "S09~roof-0.3",
+     "dauer": 1.2,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY MUSTACHE!",
+     "von": "S09~mustache-0.1",
+     "bis": 18.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       13.2
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "plan",
+     "groesse": 0.94
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S10~heart-0.1",
+     "bis": 21.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.9,
+       2.7,
+       10.4
+      ],
+      "blick": [
+       -0.75,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "batterie",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "plan",
+     "groesse": 0.94
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL BATTERY!",
+     "von": "S11~battery-0.1",
+     "bis": 23.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S11~rest-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kein",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "quallenmeer",
+    "boden": true
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtaal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AN EEL?!",
+     "von": "S12~real-0.1",
+     "bis": 26.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.300000000000001,
+       12.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geheim",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -0.72,
+      0,
+      3.0
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    },
+    "opb": {
+     "pos": [
+      0.72,
+      0,
+      2.9
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "kopfschuetteln",
+     "von": "S13~never-0.1",
+     "dauer": 1.2,
+     "ausdruck": "pfeifen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHHH.",
+     "von": "S13~never-0.1",
+     "bis": 27.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "luft",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "quallenmeer",
+    "boden": true
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtaal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A FISH. REALLY.",
+     "von": "S14~breathe-0.1",
+     "bis": 29.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.5,
+       15.0
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "quallenmeer",
+    "boden": true
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtaal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOING UP!",
+     "von": "S15~up-0.15",
+     "bis": 32.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       7.4,
+       17.5
+      ],
+      "blick": [
+       0.1,
+       2.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "kippen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "essen",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "aalstrasse",
+    "bebt": true
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -1.4,
+      0,
+      2.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0.6,
+      0,
+      0.2
+     ],
+     "offen": 0,
+     "art": "fruehstueck",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "angstsprung",
+     "von": "S16~breakfast-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY PANCAKES!",
+     "von": "S16-0.1",
+     "bis": 34.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S16~so-0.05",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "xmas",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "opb": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opb",
+     "was": "faust_heben",
+     "von": "S17~Christmas-0.2",
+     "dauer": 1.2,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH.",
+     "von": "S17~Christmas-0.05",
+     "bis": 35.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kette",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "opb": {
+     "pos": [
+      -1.45,
+      0,
+      2.4
+     ],
+     "ausdruck": "freude",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0.75,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "lichter",
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opb",
+     "was": "winken",
+     "von": "S18~plugged-0.2",
+     "dauer": 1.5,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLUG IN!",
+     "von": "S18~string-0.1",
+     "bis": 37.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eine",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "opb": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opb",
+     "was": "schulterzucken",
+     "von": "S19-0.1",
+     "dauer": 0.9,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meilen",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -1.5,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0.45,
+      0,
+      -1.0
+     ],
+     "offen": 1,
+     "art": "lichter",
+     "groesse": 1.25
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "angstsprung",
+     "von": "S20~miles-0.15",
+     "dauer": 1.0,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 MILES?!",
+     "von": "S20~nine-0.05",
+     "bis": 39.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "aalstrasse"
+   },
+   "licht": "aaltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schalter"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK.",
+     "von": "S21~click-0.02",
+     "bis": 40.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S21-0.1",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "quallenmeer",
+    "boden": true
+   },
+   "licht": "quallennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtaal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "lampen": true,
+     "strom": "wechsel",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S22~dark-0.05",
+     "bis": 42.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ab8ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S22~eel",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.1000000000000005,
+       17.0
+      ],
+      "blick": [
+       0.1,
+       4.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "aalstrasse",
+    "strom": "aus"
+   },
+   "licht": "aaldunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...WHO IS THAT?",
+     "von": "S23~eyes-0.1",
+     "bis": "S23.ende+0.8",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S23~two-0.1",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       13.6
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrei",
+   "von": "S23.ende+0.9",
+   "ort": {
+    "name": "aalstrasse",
+    "strom": "aus"
+   },
+   "licht": "aaldunkel",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -0.72,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "opb": {
+     "pos": [
+      0.72,
+      0,
+      2.9
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "angstsprung",
+     "von": "S23.ende+1.0",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "opb",
+     "was": "panikarme",
+     "von": "S23.ende+1.0",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!",
+     "von": "S23.ende+1.0",
+     "bis": "S23.ende+2.0",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S23.ende+2.1",
+   "ort": {
+    "name": "aalstrasse",
+    "strom": "aus"
+   },
+   "licht": "aaldunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "aalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S23.ende+2.2",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       11.4
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
