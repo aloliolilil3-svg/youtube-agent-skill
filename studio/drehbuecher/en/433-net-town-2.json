@@ -1,0 +1,2235 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our SUN Is Getting Smaller 🧶 Part 2",
+ "geschichte": "en/433-net-town-2",
+ "zufall": 4332,
+ "figuren": {
+  "mia": {
+   "name": "Remy",
+   "alter": "kind",
+   "haut": "#c08050",
+   "haare": "afro",
+   "haarfarbe": "#ff7ac8",
+   "oberteil": "#ff8a2a",
+   "hose": "#3ad8e8",
+   "schuhe": "#ffffff",
+   "motiv": "blume",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#8aff5a",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#2ab8c8",
+   "hose": "#7a4a2a",
+   "extras": [
+    "brille",
+    "dickbart",
+    "kappe"
+   ],
+   "extra_farbe": "#ff4a5a",
+   "schuhe": "#3a2a2a",
+   "motiv": "punkte"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "#c08050",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#9a4af0",
+   "hose": "#3a2a6a",
+   "extras": [
+    "krawatte",
+    "bart"
+   ],
+   "extra_farbe": "#ffd82a",
+   "schuhe": "#2a2a2a"
+  },
+  "leh": {
+   "name": "Teacher",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#b84a1a",
+   "oberteil": "#3ad88a",
+   "hose": "#ff8a4a",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#ffffff",
+   "motiv": "punkte"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "strickstrasse"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0.6,
+      -2.4
+     ],
+     "offen": 0.3,
+     "art": "fallnetz",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": 0,
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOK UP!!!",
+     "von": 0,
+     "bis": "S01~falling-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": 0.05,
+     "dauer": 1.28,
+     "weit": 0.8,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       13.8
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~falling",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "strickspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "angst",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A GIANT NET!!!",
+     "von": "S01~falling+0.1",
+     "bis": 2.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~falling",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~falling+0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       20.4
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "strickspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "rennt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUUUN!!!",
+     "von": "S02~ran-0.1",
+     "bis": "S02~everybody-0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       22.0
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "seekrank",
+   "von": "S02~everybody-0.2",
+   "ort": {
+    "name": "strickstrasse"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zappeln",
+     "von": "S02~everybody-0.1",
+     "dauer": 1.4,
+     "ausdruck": "schwindelig"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S02~everybody-0.1",
+     "dauer": 1.4,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO DIZZY...",
+     "von": "S02~seasick-0.3",
+     "bis": 5.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "kippen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stock",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "strickspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "stock",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I AM A STICK",
+     "von": "S03~played-0.05",
+     "bis": 6.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "er",
+     "von": "S03~played-0.15",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.4,
+       31.0
+      ],
+      "blick": [
+       0,
+       8.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "strickstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "facepalm",
+     "von": "S04~did-0.1",
+     "dauer": 1.0,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NICE TRY",
+     "von": "S04~not-0.1",
+     "bis": 7.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wirft",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "strickspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "wirft",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAKE THIS!!!",
+     "von": "S05~threw-0.1",
+     "bis": "S05~caught-0.3",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "er",
+     "von": "S05~threw-0.1",
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S05~threw-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S05~threw-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       22.4
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nadel",
+   "von": "S05~caught-0.2",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "nadel",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A NEEDLE?!",
+     "von": "S05~caught-0.05",
+     "bis": 11.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       19.6
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "leh": {
+     "pos": [
+      0,
+      0,
+      8.8
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0.6,
+      -3.0
+     ],
+     "offen": 0,
+     "art": "nadel",
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leh",
+     "was": "erschrecken",
+     "von": "S06~bigger-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAY TOO BIG!",
+     "von": "S06~bigger-0.1",
+     "bis": 13.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       21.4
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haende",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "haende"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GIANT HANDS",
+     "von": "S07~two-0.1",
+     "bis": 16.17,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "WARNING",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S07~two-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S07~two-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       20.4
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opfer",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "strickstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 18
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "winken",
+     "von": "S08~offered-0.1",
+     "dauer": 1.2,
+     "ausdruck": "grinsen"
+    },
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S08~offered-0.1",
+     "dauer": 1.2,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEASE TAKE HIM",
+     "von": "S08~offered-0.1",
+     "bis": 17.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fair",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "strickstrasse"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S09~that-0.1",
+     "dauer": 1.0,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FAIR ENOUGH",
+     "von": "S09~fair-0.15",
+     "bis": 19.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "landet",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "strickspinne",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "tut": "angst",
+     "miene": "zu",
+     "groesse": 0.8
+    },
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.2,
+     "art": "fallnetz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLOOOP!",
+     "von": "S10~landed-0.05",
+     "bis": 22.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S10~net-0.2",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~landed-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S10~landed-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       22.0
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weich",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "strickstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "vertraeumt",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S11~soft-0.2",
+     "dauer": 1.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO SOFT!",
+     "von": "S11~soft-0.1",
+     "bis": "S11~eight-0.35",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aermel",
+   "von": "S11~eight-0.25",
+   "ort": {
+    "name": "stricktisch"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "pulli",
+     "groesse": 0.86
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "8 SLEEVES?!",
+     "von": "S11~eight-0.05",
+     "bis": 24.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S11~eight-0.2",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11~eight-0.25",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.06491532946846994
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       19.0
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pulli",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "stricktisch"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "strickspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "jubelt",
+     "miene": "froh",
+     "pulli": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A SWEATER!!!",
+     "von": "S12~sweater-0.15",
+     "bis": 26.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S12~sweater-0.15",
+     "dauer": 0.58,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       22.0
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "stricktisch"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "haende"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GRANDMA?!",
+     "von": "S13~grandma-0.1",
+     "bis": 28.77,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "NEW PLAYER",
+     "balkenfarbe": "#ff4fb4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       19.6
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tuch",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "stricktisch"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "strickspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "froh",
+     "pulli": true,
+     "groesse": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A TABLECLOTH",
+     "von": "S14~tablecloth-0.4",
+     "bis": 31.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.04949747468305833
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       13.0,
+       20.0
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "stricktisch"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "strickspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "weint",
+     "miene": "traurig",
+     "pulli": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "8 HAPPY EYES",
+     "von": "S15~all-0.1",
+     "bis": 33.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       14.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kanne",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "stricktisch"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      -0.4,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kanne",
+     "groesse": 0.86
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VERY COZY",
+     "von": "S16~teapot-0.4",
+     "bis": 35.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.06491532946846994
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       16.6
+      ],
+      "blick": [
+       0,
+       3.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "strickstrasse"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S17~dark-0.1",
+     "dauer": 1.3,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S17~dark-0.1",
+     "dauer": 1.3,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NIGHT AT 12:00?!",
+     "von": "S17~dark-0.05",
+     "bis": 38.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hm",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "stricktisch"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "strickspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach",
+     "pulli": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMMM...",
+     "von": "S18~looked-0.1",
+     "bis": 39.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       15.4
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gelb",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "stricktisch"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "pulli",
+     "groesse": 0.86
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YELLOW",
+     "von": "S19~yellow-0.3",
+     "bis": 41.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.06491532946846994
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.9,
+       13.4
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sonne",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "sonne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT...",
+     "von": "S20~looked-0.1",
+     "bis": 42.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       19.0
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faden",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "faden",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "A LOOSE THREAD?!",
+     "von": "S21~loose-0.2",
+     "bis": 44.57,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "SYSTEM ERROR",
+     "balkenfarbe": "#ff2a50"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       20.4
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gestrickt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "haende"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "MADE OF SUN",
+     "von": "S22~sweater-0.1",
+     "bis": 47.22,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "LEGENDARY ITEM",
+     "balkenfarbe": "#ffb030"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       18.6
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wolle",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "strickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "sonne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS WOOL!!!",
+     "von": "S23~ball-0.1",
+     "bis": 49.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S23~ball-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S23~ball-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       19.4
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wer",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "strickstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S24~who-0.1",
+     "dauer": 1.2,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BUT WHO?!",
+     "von": "S24~who-0.05",
+     "bis": 51.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wolken",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 30
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S25~looked-0.1",
+     "dauer": 1.3,
+     "ausdruck": "geheimnisvoll"
+    },
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S25~looked-0.1",
+     "dauer": 1.3,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PSSST...",
+     "von": "S25~looked-0.05",
+     "bis": 53.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "katze",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "strickhimmel"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "strickkatze",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "spielt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE CAT!!!",
+     "von": "S26~cat-0.15",
+     "bis": "S26.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S26-0.1",
+     "dauer": 0.3,
+     "requisit": "ka",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S26~cat-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.8,
+       22.4
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S26.ende+0.7",
+   "ort": {
+    "name": "stricktisch"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      9.2
+     ],
+     "ausdruck": "lachen",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      9.2
+     ],
+     "ausdruck": "genervt",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ka",
+     "typ": "strickkatze",
+     "pos": [
+      0,
+      0,
+      -3.0
+     ],
+     "offen": 0,
+     "tut": "spielt",
+     "miene": "verliebt"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S26.ende+0.8",
+     "dauer": 1.6,
+     "ausdruck": "lachen"
+    },
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S26.ende+0.8",
+     "dauer": 1.6,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BAD KITTY!",
+     "von": "S26.ende+0.85",
+     "bis": "S26.ende+1.9",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD NIGHT!",
+     "von": "S26.ende+2.2",
+     "bis": "S26.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S26.ende+0.7",
+     "dauer": 0.3,
+     "requisit": "ka",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       23.4
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

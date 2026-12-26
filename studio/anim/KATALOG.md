@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 285 · Requisit: 631 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 266 · Übergang: 5
+Stand: Ort: 289 · Requisit: 634 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 267 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -7425,6 +7425,116 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `strasse`, `vorsta
 | `schild_haus1` | Schild über der Tür von Haus 1 (2.2 × 0.55 m) |
 | `schild_haus2` | Schild über der Tür von Haus 2 (2.2 × 0.55 m), z. B. „BÄCKEREI“ |
 | `schild_haus3` | Schild über der Tür von Haus 3 (2.2 × 0.55 m) |
+
+### `strickblatt`
+
+Oben auf einem Riesen-Blatt: grüner Boden mit hellen Adern, große Blätter und Ranken ringsum, Glühpunkte in der Luft. punkte = weiße Zielpunkte am Boden. Mitte frei.
+
+Art: **außen** · Standardlicht: `stricktag` · Aliase: `giant_leaf_stage` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `punkte` | true/false | `false` | weiße Zielpunkte |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `strickhimmel`
+
+Weiter Himmel über der Stadt: weiche Wolkenbänke unten, winzige Hausdächer dazwischen, Sterne funkeln. Mitte frei.
+
+Art: **außen** · Standardlicht: `stricktag` · Aliase: `above_the_town_sky` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `strickstrasse`
+
+Straße auf dem Spinnenrücken: gestrickter lila Boden, bunte Häuser, Riesen-Ringelsocken-Beine als Bögen im Hintergrund. leer = ohne Häuser; dunkel = Himmel ohne Sonne (schwarze Wand). Mitte frei.
+
+Art: **außen** · Standardlicht: `stricktag` · Aliase: `knitted_spider_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `stricktisch`
+
+Riesen-Küchentisch: pinke Tischdecke mit großen weißen Punkten, hinten Riesen-Teekanne, Tasse mit Dampf, Keksteller, Küchenfenster mit Abendlicht. nah = nur Punkte ohne Geschirr. Mitte frei.
+
+Art: **innen** · Standardlicht: `stricktag` · Aliase: `giant_polka_table` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nah` | true/false | `false` | ohne Geschirr |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `suessigkeitenladen`
 
@@ -15069,6 +15179,38 @@ Der Rand des Fisches als dünne Platte (6 × 3 m, Oberkante y 0, 0.35 m dick): o
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
+### `strickkatze`
+
+Riesen-Katze von vorn (13 breit, 13 hoch; Augen y 9), türkisblau, pinkes Halsband. tut: steht \| schaut \| spielt (stupst die Woll-Sonne hin und her) \| miaut \| luchst (offen = taucht von unten auf). ball = Woll-Sonne davor. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_yarn_cat`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `schaut` \\| `spielt` \\| `miaut` \\| `luchst` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `ball` | true/false | `true` | Woll-Sonne |
+
+### `strickkram`
+
+Strick-Kram: haende (zwei Riesen-Hände stricken von oben, offen = kommen herunter) \| fallnetz (Riesen-Netz am Himmel, offen = fällt herunter) \| ziel (sechs weiße Punkte als Zielscheibe mit Pfeil) \| trampolin (Netz als Trampolin mit hüpfenden Leuten) \| sonne (Woll-Sonne, offen = wird kleiner, loser Faden) \| pulli (gelber Pulli mit acht Ärmeln, offen = breitet sich aus) \| auge (Riesen-Auge, offen = wird Ring für Ring gebaut) \| bein (Ringelsocken-Bein mit Hör-Trichter und Schallwellen) \| nadel (Riesen-Nadel im Netz) \| kanne (Teekanne im türkisen Pulli) \| faden (loser Faden vom Pulli bis zur Sonne) \| parkplatz (Parkschild auf weißen Punkten). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_knitting_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `haende` \\| `fallnetz` \\| `ziel` \\| `trampolin` \\| `sonne` \\| `pulli` \\| `auge` \\| `bein` \\| `nadel` \\| `kanne` \\| `faden` \\| `parkplatz` | `haende` | was |
+
+### `strickspinne`
+
+Riesen-Spinne von vorn (12 breit, 11 hoch; Augen y 5.9), pflaumenfarben, acht Ringelsocken, rote Bommelmütze, Stadt auf dem Rücken. pulli = gelber Strickpulli. tut: steht \| redet \| strickt (kleines Netz) \| lauert (Netz zwischen vier Beinen) \| wirft (offen = Netz schießt dreimal so groß auf) \| stock (offen = streckt sich zum 17 hohen Stock, je ein Haus am obersten und untersten Fuß) \| malt (tupft weiße Punkte) \| horcht (Vorderbeine hoch) \| jubelt \| angst \| weint \| rennt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `net_casting_spider_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `strickt` \\| `lauert` \\| `wirft` \\| `stock` \\| `malt` \\| `horcht` \\| `jubelt` \\| `angst` \\| `weint` \\| `rennt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `pulli` | true/false | `false` | gelber Strickpulli |
+| `stadt` | true/false | `true` | Häuser auf dem Rücken |
+
 ### `strohhalm`
 
 Langer, rot-weiß gestreifter Knick-Strohhalm: Mundstück am Ursprung (zeigt nach −Z zum Gesicht), der Halm reicht „laenge“ Meter nach +Z. · Größe ≈ 1 m · Halten: mit einer Hand · Aliase: `trinkhalm`, `straw`
@@ -20520,6 +20662,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `stillgrau` | The Mute ist da: fast alle Farbe ist weg, dunkles Blaugrau, eiskalte Leuchtkanten, Gesichter klar. | – |
 | `stinknacht` | Blaugrüne Frühlingsnacht mit hellem Mondlicht, Figuren gut zu sehen. | – |
 | `stinktag` | Frischer Frühlingstag, rosa-gelber Himmel, helle Gesichter. | – |
+| `stricktag` | Heller Tag, Gesichter klar. | – |
 | `studiolicht` | Warmes Studiolicht, klare Gesichter. | – |
 | `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
 | `sturm_hell` | Gewitter, bei dem man alles sieht: blaugrauer Himmel und dunkle Wolken, aber Gesichter, Kleidung und Farben bleiben klar – für Kämpfe und Action (statt „sturm“). | `bright_storm` |
