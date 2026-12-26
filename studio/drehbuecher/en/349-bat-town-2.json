@@ -1,0 +1,1859 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Who Keeps Yelling Back? 🦇 Part 2",
+ "geschichte": "en/349-bat-town-2",
+ "zufall": 3492,
+ "figuren": {
+  "juno": {
+   "name": "Juno",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "stachel",
+   "haarfarbe": "#5a2a14",
+   "oberteil": "#36c8b0",
+   "hose": "#3a3a8a",
+   "schuhe": "#36b8f0",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "#ffd23a",
+   "motiv": "blitz",
+   "motivfarbe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "glatze",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#e8483a",
+   "unterteil": "shorts",
+   "hose": "#ff9ac8",
+   "extras": [
+    "bart"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#36b8f0"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#e4e0f0",
+   "oberteil": "#8a4fd6",
+   "unterteil": "rock",
+   "hose": "#2a8a7a",
+   "extras": [
+    "kopfhoerer"
+   ],
+   "extra_farbe": "#2ad0c8",
+   "schuhe": "#36b8f0"
+  },
+  "mann": {
+   "name": "Neighbor",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "glatze",
+   "haarfarbe": "#2a1c18",
+   "oberteil": "#4a6af0",
+   "hose": "#ffd23a",
+   "extras": [
+    "schnurrbart"
+   ],
+   "extra_farbe": "#2a1c18",
+   "schuhe": "#4a2a1a",
+   "aermel": "lang"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "fledermauswald",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfleder",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "miene": "schock",
+     "schreit": true
+    },
+    {
+     "id": "gk",
+     "typ": "flederkram",
+     "pos": [
+      0,
+      4.6,
+      1.4
+     ],
+     "offen": 0,
+     "art": "schall"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAAAAT?!",
+     "von": 0.04,
+     "bis": 0.9,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1000000000000005,
+       12.2
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 0.95,
+   "ort": {
+    "name": "flederstrasse",
+    "nacht": true,
+    "bebt": true
+   },
+   "licht": "fledernacht",
+   "figuren": {
+    "juno": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "juno",
+     "was": "panikarme",
+     "von": 1.0,
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": 1.0,
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO SAID THAT?!",
+     "von": 1.05,
+     "bis": 2.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kreis",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "fledermauswald",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfleder",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "kreis": true,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO LOST",
+     "von": "S02~circles-0.15",
+     "bis": 4.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.5,
+       17.4
+      ],
+      "blick": [
+       0,
+       3.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {
+    "juno": {
+     "pos": [
+      -1.0,
+      0,
+      2.9
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 35
+    },
+    "opa": {
+     "pos": [
+      1.0,
+      0,
+      2.9
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": -35
+    },
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.5
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "umschauen",
+     "von": "S03~looked-0.2",
+     "dauer": 1.4,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA?!",
+     "von": "S03~Grandma-0.15",
+     "bis": 6.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S04~not-0.2",
+     "dauer": 1.4,
+     "ausdruck": "hochnaesig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT ME.",
+     "von": "S04~not-0.1",
+     "bis": 8.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {
+    "juno": {
+     "pos": [
+      -1.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "flederkram",
+     "pos": [
+      0.55,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "scheinwerfer"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "juno",
+     "was": "nicken",
+     "von": "S05~turned-0.2",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK!",
+     "von": "S05~big-0.1",
+     "bis": 10.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S05~big-0.1",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "falter",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "fledermauswald",
+    "nacht": true
+   },
+   "licht": "fledertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "falter",
+     "pos": [
+      0,
+      0.4,
+      1.0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "klickt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A MOTH?!",
+     "von": "S06~moth-0.1",
+     "bis": 12.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       9.8
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "flederstrasse"
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "juno": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "juno",
+     "was": "nicken",
+     "von": "S07-0.1",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S07-0.02",
+     "bis": 13.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "fledermauswald",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfleder",
+     "pos": [
+      -1.5,
+      1.0,
+      -3
+     ],
+     "offen": 0,
+     "miene": "schock"
+    },
+    {
+     "id": "fa",
+     "typ": "falter",
+     "pos": [
+      1.7,
+      1.0,
+      2.0
+     ],
+     "offen": 0,
+     "groesse": 0.7,
+     "miene": "froh",
+     "klickt": true,
+     "seite": -20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK CLICK!",
+     "von": "S08~click-0.1",
+     "bis": "S08~bat-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8affff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "404: NOT FOUND",
+     "von": "S08~cannot-0.1",
+     "bis": 16.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       15.4
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "falter",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF...",
+     "von": "S09~crying-0.15",
+     "bis": 18.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       8.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "falter",
+     "pos": [
+      -0.75,
+      0,
+      0.8
+     ],
+     "offen": 0,
+     "miene": "traurig",
+     "kinderwagen": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEEEASE!",
+     "von": "S10~stop-0.1",
+     "bis": 20.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baby",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "falter",
+     "pos": [
+      -1.75,
+      0,
+      0.8
+     ],
+     "offen": 0,
+     "miene": "muede",
+     "kinderwagen": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHHHH!",
+     "von": "S11~baby-0.1",
+     "bis": 21.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "fledermauswald",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfleder",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEVER BEFORE!",
+     "von": "S12~no-0.15",
+     "bis": 25.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.9,
+       14.0
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluester",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "fledermauswald",
+    "nacht": true
+   },
+   "licht": "fledernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfleder",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "schreit": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "aah.",
+     "von": "S13~whispered-0.05",
+     "bis": 26.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S13~whispered-0.1",
+     "dauer": 0.2,
+     "weit": 0.12,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.5,
+       11.6
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wohnt",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "flederstrasse"
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "juno": {
+     "pos": [
+      -1.5,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "falter",
+     "pos": [
+      0.65,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "groesse": 0.9,
+     "miene": "froh"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "juno",
+     "was": "winken",
+     "von": "S14~moth-0.2",
+     "dauer": 1.5,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WELCOME!",
+     "von": "S14~lives-0.1",
+     "bis": 28.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pulli",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "flederstrasse"
+   },
+   "licht": "fledertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fa",
+     "typ": "falter",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "pulli": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOM NOM NOM",
+     "von": "S15~ate-0.1",
+     "bis": 30.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fa",
+     "von": "S15~ate",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "was",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "flederstrasse"
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "angstsprung",
+     "von": "S16~what-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAAAAT?!",
+     "von": "S16~what-0.08",
+     "bis": 31.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhe",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "fledermauswald"
+   },
+   "licht": "fledertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfleder",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "haengt": true,
+     "schlaf": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AHHH. PEACE.",
+     "von": "S17~everything-0.1",
+     "bis": 32.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.3,
+       14.6
+      ],
+      "blick": [
+       0.1,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sonntag",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "kopfueber": true
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "juno": {
+     "pos": [
+      -0.75,
+      0,
+      2.4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.75,
+      0,
+      2.4
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "juno",
+     "was": "umschauen",
+     "von": "S18~somebody-0.2",
+     "dauer": 1.3,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S18~somebody-0.1",
+     "dauer": 1.3,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S18~knocked-0.1",
+     "bis": 34.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "besen",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "kopfueber": true
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "juno": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "flederkram",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "art": "besen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "juno",
+     "was": "angstsprung",
+     "von": "S19-0.1",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ON THE SKY?!",
+     "von": "S19~sky-0.15",
+     "bis": 35.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fenster",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "kopfueber": true
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "flederkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "fenster"
+    },
+    {
+     "id": "sh",
+     "typ": "flederkram",
+     "pos": [
+      0,
+      1.95,
+      0
+     ],
+     "offen": 0,
+     "art": "suppenhut"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UHHH... HI?",
+     "von": "S20~stood-0.1",
+     "bis": 38.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S20~opened-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "kopfueber": true
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sh",
+     "typ": "flederkram",
+     "pos": [
+      0,
+      1.95,
+      3.0
+     ],
+     "offen": 0,
+     "art": "suppenhut"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DRIP. DRIP.",
+     "von": "S21~soup-0.1",
+     "bis": 41.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       7.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hose",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "kopfueber": true
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -0.8,
+      0,
+      2.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.85,
+      0,
+      2.9
+     ],
+     "ausdruck": "jubel",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sh",
+     "typ": "flederkram",
+     "pos": [
+      -0.8,
+      1.95,
+      2.8
+     ],
+     "offen": 0,
+     "art": "suppenhut"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S22~wearing-0.1",
+     "dauer": 1.7,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY PANTS!!!",
+     "von": "S22~pants-0.25",
+     "bis": 43.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "abend",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "kopfueber": true
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sh",
+     "typ": "flederkram",
+     "pos": [
+      0,
+      1.95,
+      3.0
+     ],
+     "offen": 0,
+     "art": "suppenhut"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       8.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unten",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "flederstrasse",
+    "kopfueber": true
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "mann": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sh",
+     "typ": "flederkram",
+     "pos": [
+      0,
+      1.95,
+      3.0
+     ],
+     "offen": 0,
+     "art": "suppenhut"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DOWNSTAIRS?!",
+     "von": "S24~downstairs-0.1",
+     "bis": "S24.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       7.2
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stille",
+   "von": "S24.ende+0.6",
+   "ort": {
+    "name": "flederstrasse",
+    "kopfueber": true
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "juno": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S24.ende+0.8",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...SOUP?",
+     "von": "S24.ende+0.8",
+     "bis": "S24.ende+1.7",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S24.ende+1.8",
+   "ort": {
+    "name": "flederstrasse",
+    "kopfueber": true
+   },
+   "licht": "fledertag",
+   "figuren": {
+    "mann": {
+     "pos": [
+      -1.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sh",
+     "typ": "flederkram",
+     "pos": [
+      -1.35,
+      1.95,
+      2.6
+     ],
+     "offen": 0,
+     "art": "suppenhut"
+    },
+    {
+     "id": "su",
+     "typ": "flederkram",
+     "pos": [
+      0.75,
+      0,
+      0.4
+     ],
+     "offen": 0.1,
+     "art": "suppe"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mann",
+     "was": "umschauen",
+     "von": "S24.ende+1.9",
+     "dauer": 1.3,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN!!!",
+     "von": "S24.ende+2.1",
+     "bis": "S24.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "su",
+     "von": "S24.ende+1.9",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
