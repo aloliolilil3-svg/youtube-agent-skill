@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 06:05 UTC:** bis 355 Mistkäfer alles geschickt und im Ordner; 357 Kolibri: Bausteine und Drehbücher fertig, Stimmen laufen; nächste Nummern 356 (Ball), 359 (Tier).
+**Stand 26.12., 06:05 UTC:** bis 355 Mistkäfer alles geschickt und im Ordner; 357 Kolibri: Bausteine und Drehbücher fertig, Stimmen laufen; nächste Nummern 358 (Ball), 359 (Tier).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -153,3 +153,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Kann rückwärts fliegen ([Smithsonian Magazine](https://www.smithsonianmag.com/science-nature/uncovering-the-secrets-behind-hummingbirds-extreme-lifestyle-180985186/)); braucht am Tag mindestens die Hälfte seines Gewichts an Nektar und Insekten ([Smithsonian NMNH](https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2022/09/02/four-reasons-why-there-is-more-to-hummingbirds-than-meets-the-eye/)).
 - Leckt etwa 15- bis 20-mal in der Sekunde ([Audubon](https://www.audubon.org/news/video-hummingbirds-are-groove-tongued-wonders)); schaut sich rote Dinge an, auch Kleidung ([University of Florida](https://edis.ifas.ufl.edu/pdf/UW/UW05900.pdf)).
 - Witz: neun Jahre fliegt er nur im Kreis – er jagt Opas roten Hut auf seinem eigenen Schwanz; Hut ab, Ruhe; dann wird Opa vor Scham knallrot, und es geht wieder los. Insider: Opa trägt den Hut in Teil 1 in jedem Bild, das letzte Haus steht auf dem Schwanz. Eigener Look: türkis, pinke Kehle, rosa-weißer Strohhalm auf dem Schnabel, weiße Rollschuhe.
+
+## Schützenfisch (359)
+- Witze/Fakten: schießt Insekten mit Spucke aus den Bäumen, unterscheidet Gesichter ([National Geographic](https://www.nationalgeographic.com/animals/article/archerfish-animal-cognition-intelligence-human-faces-news), [KQED](https://www.kqed.org/science/1336526/archerfish-says-i-spit-in-your-face), [Time](https://time.com/4361207/archerfish-can-recognize-faces-study/)): 81 % Treffer beim richtigen Gesicht.
+- Teil 1: Er spuckt jeden Mittag nur Opa an; Schirm, falscher Bart, als Oma verkleidet – hilft nichts. Foto unterm Bett: Opa und unser Planet, im Eimer.
+- Teil 2: Er zielte neun Jahre auf die Fliege auf Opas Kopf und traf nie – er braucht eine Brille (aus zwei Schwimmbecken). Auf der Fliege lebt eine winzige Stadt mit winzigem Opa, der auch eine Fliege auf dem Kopf hat.
+- Versteckter Hinweis: In Teil 1 sitzt die Fliege in jedem Bild auf Opas Kopf (auch auf Schirm, Bart-Verkleidung und Oma-Perücke), und der Fisch kneift die Augen zusammen.
+- Eigener Look: silber-lila mit dunklen Streifen, orange Flossen, orange Kopfhörer. Nicht wie Flossen-Figuren aus Findet Nemo.

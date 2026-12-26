@@ -1,0 +1,1960 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "We Zoomed In Too Far 🔍 Part 2",
+ "geschichte": "en/359-archerfish-town-2",
+ "zufall": 3592,
+ "figuren": {
+  "nino": {
+   "name": "Nino",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#e07a2a",
+   "oberteil": "#22c0d0",
+   "hose": "#3a3a7a",
+   "schuhe": "#ffd23a",
+   "aermel": "lang",
+   "motiv": "eis",
+   "motivfarbe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "glatze",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#2a9a4a",
+   "hose": "#4a4a6a",
+   "extras": [
+    "schnurrbart",
+    "stubenfliege"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#3a2a1a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#c8a0ff",
+   "oberteil": "#ff7ab8",
+   "unterteil": "rock",
+   "hose": "#ffd23a",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#2a2a44",
+   "schuhe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "schuetzenstrasse",
+    "nacht": true
+   },
+   "licht": "schuetznacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "eimer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IN A BUCKET?!",
+     "von": 0.05,
+     "bis": 1.1,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 1.15,
+   "ort": {
+    "name": "schuetzenstrasse",
+    "nacht": true
+   },
+   "licht": "schuetznacht",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "panikarme",
+     "von": 1.2,
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": 1.2,
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "oma",
+     "was": "angstsprung",
+     "von": 1.35,
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA!!!",
+     "von": 1.2,
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "winzig",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.42,
+      0,
+      2.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0.72,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "eimer",
+     "groesse": 0.72
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S02-0.1",
+     "dauer": 1.6,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO CUTE!",
+     "von": "S02~tiny-0.1",
+     "bis": 5.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hunger",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "eimer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOM NOM NOM",
+     "von": "S03~hungry-0.2",
+     "bis": 6.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wanne",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "wanne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY BATHTUB!",
+     "von": "S04~bathtub-0.1",
+     "bis": 8.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "see",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "schuetzensee"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschuetze",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schwimmt",
+     "stadt": false,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY LAKE!",
+     "von": "S05~whole-0.1",
+     "bis": 10.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.0,
+       15.0
+      ],
+      "blick": [
+       0.1,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "umzug",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "schuetzensee"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschuetze",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schwimmt",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOVING DAY!",
+     "von": "S06~move-0.1",
+     "bis": 13.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.0,
+       15.6
+      ],
+      "blick": [
+       0.1,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boese",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 30
+    },
+    "opa": {
+     "pos": [
+      0.6,
+      0,
+      2.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "nicken",
+     "von": "S07-0.1",
+     "dauer": 1.0,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IS HE ANGRY?",
+     "von": "S07~angry-0.2",
+     "bis": 14.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebe",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S08-0.1",
+     "dauer": 1.8,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE LOVES ME!",
+     "von": "S09~loves-0.1",
+     "bis": 16.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "platsch",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sp",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "spritz"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S10-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPLASH!",
+     "von": "S10-0.1",
+     "bis": 17.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sp",
+     "von": "S10-0.1",
+     "dauer": 0.53,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lupe",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -1.42,
+      0,
+      2.9
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0.7,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "lupe",
+     "groesse": 0.82
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "faust_heben",
+     "von": "S11~magnifying-0.2",
+     "dauer": 1.6,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LET ME SEE!",
+     "von": "S11~magnifying-0.1",
+     "bis": "S11~climbed-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dort",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "angstsprung",
+     "von": "S12~there-0.1",
+     "dauer": 0.9,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT IS THAT?!",
+     "von": "S12-0.1",
+     "bis": 22.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fliege",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kopf"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A FLY?!",
+     "von": "S13-0.1",
+     "bis": 23.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopf",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S14-0.1",
+     "dauer": 1.0,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH, THAT IS KEVIN.",
+     "von": "S14-0.1",
+     "bis": 24.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "facepalm",
+     "von": "S15-0.1",
+     "dauer": 1.2,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S15-0.1",
+     "dauer": 1.2,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 YEARS?!",
+     "von": "S15~nine-0.1",
+     "bis": 25.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "zeugnis"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WRONG!",
+     "von": "S16~hit-0.1",
+     "bis": 27.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       10.0
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mittag",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "schuetzensee"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschuetze",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schwimmt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LUNCH...",
+     "von": "S17~lunch-0.1",
+     "bis": 28.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       3.6,
+       10.2
+      ],
+      "blick": [
+       1.2,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "daneben",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kopf",
+     "schuss": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MISSED!",
+     "von": "S18~missed-0.1",
+     "bis": "S18~every-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MISSED AGAIN!",
+     "von": "S18~every",
+     "bis": 30.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "idee",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "jubeln",
+     "von": "S19~glasses-0.3",
+     "dauer": 1.2,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GLASSES!",
+     "von": "S19~glasses-0.1",
+     "bis": 32.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brille",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -1.55,
+      0,
+      2.9
+     ],
+     "ausdruck": "stolz",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0.72,
+      0,
+      -0.3
+     ],
+     "offen": 0,
+     "art": "brille",
+     "groesse": 0.72
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "zappeln",
+     "von": "S20-0.1",
+     "dauer": 1.6,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2 POOLS, 1 DUCK",
+     "von": "S20~two-0.1",
+     "bis": 35.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "schuetzensee"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschuetze",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schwimmt",
+     "miene": "wach",
+     "brille": true,
+     "traene": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEAVES?! WOW!",
+     "von": "S21~put-0.1",
+     "bis": 37.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       3.6,
+       9.8
+      ],
+      "blick": [
+       1.2,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieht",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kopf"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KEVIN...",
+     "von": "S22~saw-0.1",
+     "bis": 39.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       9.0
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zielt",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "schuetzensee"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschuetze",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zielt",
+     "miene": "wach",
+     "brille": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TARGET LOCKED",
+     "von": "S23~took-0.1",
+     "bis": 40.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       3.6,
+       9.2
+      ],
+      "blick": [
+       1.2,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "halt",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "panikarme",
+     "von": "S24-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STOOOOP!!!",
+     "von": "S24-0.1",
+     "bis": 42.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ministadt",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "fliege",
+     "schrift": "-"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A TINY TOWN?!",
+     "von": "S25~tiny-0.1",
+     "bis": 44.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       9.8
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "minischild",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "fliege",
+     "schrift": "PLEASE STOP|SPITTING!"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...SORRY.",
+     "von": "S27~spitting",
+     "bis": 47.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.3,
+       3.3,
+       7.4
+      ],
+      "blick": [
+       -1.0,
+       2.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "miniopa",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "fliege",
+     "schrift": "-"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA?!",
+     "von": "S28~grandpa-0.2",
+     "bis": 48.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.9,
+       4.6
+      ],
+      "blick": [
+       0.3,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "minifliege",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "fliege",
+     "schrift": "-"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO. NO. NO.",
+     "von": "S29~fly-0.3",
+     "bis": 50.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.15,
+       2.6
+      ],
+      "blick": [
+       0.3,
+       2.98,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "nino": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nino",
+     "was": "umschauen",
+     "von": "S30-0.1",
+     "dauer": 1.4,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S30-0.1",
+     "dauer": 1.4,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S30~stop-0.2",
+     "bis": "S30.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waschen",
+   "von": "S30.ende+0.6",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopf_kratzen",
+     "von": "S30.ende+0.7",
+     "dauer": 2.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WASH YOUR HEAD.",
+     "von": "S30.ende+0.7",
+     "bis": "S30.ende+1.9",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dusche",
+   "von": "S30.ende+2.0",
+   "ort": {
+    "name": "schuetzenstrasse"
+   },
+   "licht": "schuetztag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sp",
+     "typ": "schuetzenkram",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "spritz"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S30.ende+2.1",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPLASH!",
+     "von": "S30.ende+2.3",
+     "bis": "S30.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sp",
+     "von": "S30.ende+2.0",
+     "dauer": 0.75,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
