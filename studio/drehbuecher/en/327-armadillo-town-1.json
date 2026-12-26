@@ -1,0 +1,2007 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "A Leaf Made Our Town Jump 🍂 Part 1",
+ "geschichte": "en/327-armadillo-town-1",
+ "zufall": 3271,
+ "figuren": {
+  "tom": {
+   "name": "Tom",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#5a2e1a",
+   "oberteil": "#ff7a3a",
+   "hose": "#3a5ac8",
+   "schuhe": "#ffffff",
+   "motiv": "rakete",
+   "motivfarbe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "glatze",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#5a7af0",
+   "hose": "#6a5a4a",
+   "extras": [
+    "schnurrbart",
+    "fliege"
+   ],
+   "extra_farbe": "#ffd23a",
+   "aermel": "lang",
+   "schuhe": "#5a3a2a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#e8e0f0",
+   "oberteil": "#e0457a",
+   "unterteil": "rock",
+   "hose": "#7a3ab0",
+   "extras": [
+    "brille",
+    "schuerze"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#ffffff"
+  },
+  "ben": {
+   "name": "Ben",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "topfschnitt",
+   "haarfarbe": "#e0a030",
+   "oberteil": "#8a4fd6",
+   "hose": "#2a3a5a",
+   "schuhe": "#ffd23a",
+   "motiv": "stern",
+   "motivfarbe": "#ffd23a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.42,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!",
+     "von": 0.1,
+     "bis": 1.0,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": 0.05,
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       13.0
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 1.15,
+   "ort": {
+    "name": "guertelstrasse",
+    "sprung": true
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -0.62,
+      0,
+      3.1
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.62,
+      0,
+      2.9
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "panikarme",
+     "von": 1.15,
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": 1.15,
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "4 FEET UP!",
+     "von": 1.4,
+     "bis": 2.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blatt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "guertelstrasse"
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -0.9,
+      0,
+      2.6
+     ],
+     "ausdruck": "genervt",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "guertelkram",
+     "pos": [
+      0.42,
+      0,
+      1.6
+     ],
+     "offen": 0.35,
+     "art": "blatt",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE LEAF",
+     "von": "S02~leaf-0.2",
+     "bis": 3.93,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S02-0.05",
+     "dauer": 1.19,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tier",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": -28
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AN ARMADILLO",
+     "von": "S03~armadillo-0.15",
+     "bis": 5.76,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.1,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EEK!",
+     "von": "S04~scared-0.1",
+     "bis": 7.85,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S04~jumps-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       11.5
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOING!",
+     "von": "S05-0.03",
+     "bis": 9.03,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S05-0.08",
+     "dauer": 0.95,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       15.5
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alles",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERYTHING",
+     "von": "S06~everything-0.15",
+     "bis": 11.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vogel",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0.9,
+      0,
+      -2.5
+     ],
+     "offen": 0.05,
+     "miene": "schock"
+    },
+    {
+     "id": "gk",
+     "typ": "guertelkram",
+     "pos": [
+      -1.0,
+      0,
+      3.6
+     ],
+     "offen": 0,
+     "art": "vogel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIRDS",
+     "von": "S07-0.05",
+     "bis": 12.0,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S07+0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ballon",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0.9,
+      0,
+      -2.5
+     ],
+     "offen": 0.05,
+     "miene": "schock"
+    },
+    {
+     "id": "gk",
+     "typ": "guertelkram",
+     "pos": [
+      -1.2,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "ballon"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BALLOONS",
+     "von": "S08-0.05",
+     "bis": 13.19,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S08+0.05",
+     "dauer": 0.85,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwanz",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0.7,
+      0,
+      -2.5
+     ],
+     "offen": 0.05,
+     "miene": "schock",
+     "seite": 20
+    },
+    {
+     "id": "gk",
+     "typ": "guertelkram",
+     "pos": [
+      -1.2,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "schwanz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIS TAIL?!",
+     "von": "S09~tail-0.3",
+     "bis": 14.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S09~tail-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "guertelstrasse",
+    "sprung": true
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.0,
+      0,
+      2.6
+     ],
+     "ausdruck": "froh",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "guertelkram",
+     "pos": [
+      0.45,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "art": "topf"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S10~eat-0.1",
+     "dauer": 1.2,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLANK!",
+     "von": "S10~lid-0.15",
+     "bis": 16.21,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S10~lid-0.2",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "guertelstube"
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "tom": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "umschauen",
+     "von": "S11~pancakes-0.1",
+     "dauer": 1.8,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BREAKFAST ^",
+     "von": "S11~ceiling-0.15",
+     "bis": 18.41,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.5,
+       8.2
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lager",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "guertelstube"
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "schulterzucken",
+     "von": "S12~calls-0.05",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STORAGE",
+     "von": "S12~storage-0.15",
+     "bis": 20.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1,
+       7.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluss",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "guertelwiese",
+    "fluss": true
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0.6,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "seite": -50,
+     "laeuft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH",
+     "von": "S13~river-0.15",
+     "bis": 21.89,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8,
+       16.5
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "luft",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "dick": true,
+     "miene": "zu",
+     "luft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIKE A BALLOON",
+     "von": "S14~air-0.15",
+     "bis": 25.26,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       15.5
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unserer",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "guertelwiese",
+    "fluss": true
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE",
+     "von": "S15~not-0.2",
+     "bis": 26.7,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       14.5
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geht",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "guertelfluss"
+   },
+   "licht": "guertelwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtguertel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": -40,
+     "laeuft": true,
+     "luft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLUB",
+     "von": "S16~walked-0.15",
+     "bis": 27.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.1,
+       15.5
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "grund",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "guertelstrasse",
+    "wasser": true
+   },
+   "licht": "guertelwasser",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -0.62,
+      0,
+      3.1
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.62,
+      0,
+      2.9
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "zappeln",
+     "von": "S17-0.05",
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S17",
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GLUB GLUB",
+     "von": "S17~bottom-0.15",
+     "bis": 28.83,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sechs",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "guertelstrasse",
+    "wasser": true
+   },
+   "licht": "guertelwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "guertelkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "stoppuhr"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "6 MINUTES",
+     "von": "S18~six-0.15",
+     "bis": 31.34,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       9.0
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehlt",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "guertelstrasse",
+    "wasser": true
+   },
+   "licht": "guertelwasser",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S19~counted-0.3",
+     "dauer": 1.3,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1, 2, 3, 4, 5...",
+     "von": "S19~counted-0.15",
+     "bis": 33.11,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuenf",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "guertelstrasse",
+    "wasser": true
+   },
+   "licht": "guertelwasser",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -0.62,
+      0,
+      3.1
+     ],
+     "ausdruck": "schock",
+     "richtung": 25
+    },
+    "opa": {
+     "pos": [
+      0.62,
+      0,
+      2.9
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S20~only-0.1",
+     "dauer": 1.5,
+     "ausdruck": "peinlich"
+    },
+    {
+     "wer": "tom",
+     "was": "facepalm",
+     "von": "S20~five-0.2",
+     "dauer": 1.1,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "5... 5... 5...",
+     "von": "S20~five-0.15",
+     "bis": 35.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nass",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "guertelstrasse",
+    "nass": true
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -1.0,
+      0,
+      3.1
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "springen",
+     "von": "S21~alive-0.2",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S21~alive-0.1",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALIVE!",
+     "von": "S21~alive-0.15",
+     "bis": 37.15,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sah",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "guertelstrasse",
+    "nass": true
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "tom": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "angstsprung",
+     "von": "S22~saw-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT...",
+     "von": "S22~then-0.05",
+     "bis": 38.58,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "panzer",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "g1",
+     "typ": "stadtguertel",
+     "pos": [
+      -1.95,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "groesse": 0.68,
+     "seite": 30
+    },
+    {
+     "id": "g2",
+     "typ": "stadtguertel",
+     "pos": [
+      1.95,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "groesse": 0.68,
+     "seite": -30
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAME SHELL",
+     "von": "S23-0.05",
+     "bis": 39.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4000000000000004,
+       15.5
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gesicht",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "g1",
+     "typ": "stadtguertel",
+     "pos": [
+      -1.95,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "groesse": 0.68,
+     "miene": "schock"
+    },
+    {
+     "id": "g2",
+     "typ": "stadtguertel",
+     "pos": [
+      1.95,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "groesse": 0.68,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S24~face-0.1",
+     "dauer": 0.35
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAME FACE",
+     "von": "S24-0.05",
+     "bis": 40.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       14.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "guertelwiese"
+   },
+   "licht": "guerteltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "g1",
+     "typ": "stadtguertel",
+     "pos": [
+      -1.95,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "groesse": 0.68
+    },
+    {
+     "id": "g2",
+     "typ": "stadtguertel",
+     "pos": [
+      1.95,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "groesse": 0.68
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAME TOWN",
+     "von": "S25-0.05",
+     "bis": 42.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       13.6
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "junge",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "guertelstrasse",
+    "leer": true
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "guertelkram",
+     "pos": [
+      0.5,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "tuer"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "faust_heben",
+     "von": "S26~door-0.5",
+     "dauer": 1.0,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S26~door-0.35",
+     "bis": 44.04,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluessel",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "guertelstrasse",
+    "leer": true
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "ben": {
+     "pos": [
+      -0.75,
+      0,
+      3.0
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "guertelkram",
+     "pos": [
+      0.6,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "art": "schluessel",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A KEY?!",
+     "von": "S27~key-0.15",
+     "bis": 45.34,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raus",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "guertelstrasse",
+    "leer": true
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "ben": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ben",
+     "was": "anime_stampfen",
+     "von": "S28~get-0.1",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S28~get-0.08",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GET OUT!!!",
+     "von": "S28~get-0.08",
+     "bis": "S28.ende+0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S28.ende+0.5",
+   "ort": {
+    "name": "guertelstube"
+   },
+   "licht": "guerteltag",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -0.62,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 20
+    },
+    "oma": {
+     "pos": [
+      0.62,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "angstsprung",
+     "von": "S28.ende+0.6",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "oma",
+     "was": "panikarme",
+     "von": "S28.ende+0.9",
+     "dauer": 2.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S28.ende+1.3",
+     "bis": "S28.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       9.0
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
