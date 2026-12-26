@@ -1,0 +1,1646 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Sun Is a Light Bulb 💡 Part 2",
+ "geschichte": "en/381-freezer-town-2",
+ "zufall": 3812,
+ "figuren": {
+  "emil": {
+   "name": "Emil",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#c8642a",
+   "oberteil": "#2fb06a",
+   "hose": "#3a3f6a",
+   "aermel": "lang",
+   "schuhe": "#ff5a4a",
+   "extras": [
+    "muetze"
+   ],
+   "extra_farbe": "#ff8a2e"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#e0407a",
+   "hose": "#3a3f6a",
+   "aermel": "lang",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#5a7aff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "elchkueche"
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "offen": 0.3,
+     "art": "schrank",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HOUSE!",
+     "von": 0.05,
+     "bis": 1.1,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": 0.02,
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       16.4
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~freezer",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frosttag",
+   "figuren": {
+    "emil": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "emil",
+     "was": "panikarme",
+     "von": "S01~freezer+0.05",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A FREEZER!!!",
+     "von": "S01~freezer+0.05",
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sonne",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "sonne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR SUN",
+     "von": "S02~sun-0.1",
+     "bis": 4.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       18.0
+      ],
+      "blick": [
+       0,
+       3.3000000000000003,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tuer",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "elchkueche"
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "schrank",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ON... OFF... ON...",
+     "von": "S03~works-0.1",
+     "bis": 6.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S03-0.1",
+     "dauer": 0.9,
+     "weit": 0.05,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S03~when-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       18.4
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sommer",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S04~explains-0.1",
+     "dauer": 1.0,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOOOH!",
+     "von": "S04~explains",
+     "bis": 8.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vier",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "froststrasse"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "schrift": "SUMMER|4 SECONDS"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I MISSED IT!",
+     "von": "S05~seconds-0.3",
+     "bis": 9.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.05,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auf",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "friert",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUMMER!!!",
+     "von": "S06~opened-0.1",
+     "bis": 11.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       17.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "hand"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOINK!",
+     "von": "S07~took-0.1",
+     "bis": 14.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S07-0.1",
+     "dauer": 1.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       18.4
+      ],
+      "blick": [
+       0,
+       2.6999999999999997,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neben",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "froststrasse"
+   },
+   "licht": "frosttag",
+   "figuren": {
+    "emil": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "emil",
+     "was": "angstsprung",
+     "von": "S08~next-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEY!!!",
+     "von": "S08~next-0.1",
+     "bis": 15.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.9
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elch",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "elchkueche"
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "el",
+     "typ": "riesenelch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "haelt",
+     "groesse": 1,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3 AM SNACK",
+     "von": "S09~moose-0.1",
+     "bis": 17.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       19.0
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrei",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "elchkueche"
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "el",
+     "typ": "riesenelch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!!!",
+     "von": "S10~screamed-0.2",
+     "bis": 20.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       17.0
+      ],
+      "blick": [
+       0,
+       3.5000000000000004,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mom",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "elchkueche"
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "schrank",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOOOOM!!!",
+     "von": "S11~there-0.2",
+     "bis": 22.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       17.8
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "miete",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "elchkueche"
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "el",
+     "typ": "riesenelch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "wer": "mama",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "$12 A MONTH",
+     "von": "S12~pays-0.2",
+     "bis": 25.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       18.0
+      ],
+      "blick": [
+       0,
+       3.3000000000000003,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leid",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "elchkueche"
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "el",
+     "typ": "riesenelch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schaut",
+     "groesse": 1,
+     "wer": "mama",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AWWW...",
+     "von": "S13~sorry-0.2",
+     "bis": 27.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       16.4
+      ],
+      "blick": [
+       0,
+       3.5000000000000004,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tisch",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "elchkueche",
+    "tisch": true
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "friert",
+     "groesse": 0.9,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW WEATHER",
+     "von": "S14~kitchen-0.2",
+     "bis": 30.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       17.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strand",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "elchkueche",
+    "tisch": true
+   },
+   "licht": "kuechenlicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0.62,
+      0.1
+     ],
+     "ausdruck": "froh",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "strand"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S15~beach-0.2",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BUTTER BEACH!",
+     "von": "S15~chair-0.1",
+     "bis": 33.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       2.5,
+       13.0
+      ],
+      "blick": [
+       -0.4,
+       1.4500000000000002,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zittert",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "elchkueche",
+    "tisch": true
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "groesse": 0.9,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRRRRRR!",
+     "von": "S16~shiver-0.4",
+     "bis": 35.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S16~planet-0.1",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       17.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wach",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "elchkueche",
+    "tisch": true
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "warm",
+     "groesse": 0.9,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD MORNING!",
+     "von": "S17~woke-0.2",
+     "bis": 37.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       2.5,
+       11.2
+      ],
+      "blick": [
+       1.5,
+       1.3000000000000003,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wut",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "elchkueche",
+    "tisch": true
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "warm",
+     "groesse": 0.9,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH.",
+     "von": "S18~angry-0.2",
+     "bis": 39.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       2.5,
+       9.6
+      ],
+      "blick": [
+       1.5,
+       1.3000000000000003,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bezahlt",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "elchkueche",
+    "tisch": true
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 1,
+     "tut": "zittert",
+     "groesse": 0.9,
+     "miene": "genervt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       16.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erstattung",
+   "von": "S19~eight-0.25",
+   "ort": {
+    "name": "elchkueche"
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "el",
+     "typ": "riesenelch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 1,
+     "wer": "mama",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO REFUNDS!",
+     "von": "S19~eight-0.2",
+     "bis": 41.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       16.8
+      ],
+      "blick": [
+       0,
+       3.5000000000000004,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "elchkueche"
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "schrank",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLAM!",
+     "von": "S20~back-0.1",
+     "bis": 43.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S20~right-0.1",
+     "dauer": 0.8,
+     "weit": 0.05,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       17.8
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "decke",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO FLUFFY!",
+     "von": "S21~pink-0.1",
+     "bis": 45.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S21-0.1",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       17.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frostdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 1,
+     "tut": "decke",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZZZ...",
+     "von": "S22~very-0.2",
+     "bis": 47.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       18.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frostdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "erbsen",
+     "augen": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...?!",
+     "von": "S23~opened",
+     "bis": 50.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S23~opened-0.1",
+     "dauer": 0.8,
+     "weit": 0.85,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       17.6
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auch",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frostdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "erbsen",
+     "augen": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ME, TOO, PLEASE",
+     "von": "S24~blanket-0.2",
+     "bis": "S24.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       16.0
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schock",
+   "von": "S24.ende+0.7",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frostdunkel",
+   "figuren": {
+    "emil": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "schock",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S24.ende+0.8",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE PEAS TALK?!",
+     "von": "S24.ende+0.8",
+     "bis": "S24.ende+1.9",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.4
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S24.ende+2.0",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frostdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "stapel",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "US, TOO!",
+     "von": "S24.ende+2.2",
+     "bis": "S24.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.4500000000000002,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

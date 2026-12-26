@@ -1,0 +1,1533 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Planet Is Frozen Solid 🥶 Part 1",
+ "geschichte": "en/381-freezer-town-1",
+ "zufall": 3811,
+ "figuren": {
+  "emil": {
+   "name": "Emil",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#c8642a",
+   "oberteil": "#2fb06a",
+   "hose": "#3a3f6a",
+   "aermel": "lang",
+   "schuhe": "#ff5a4a",
+   "extras": [
+    "muetze"
+   ],
+   "extra_farbe": "#ff8a2e"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#e0407a",
+   "hose": "#3a3f6a",
+   "aermel": "lang",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#5a7aff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0.12,
+     "tut": "gefriert",
+     "groesse": 0.9,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE IS FROZEN!",
+     "von": 0.05,
+     "bis": 1.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": 0.05,
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       16.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~froze",
+   "ort": {
+    "name": "froststrasse"
+   },
+   "licht": "frosttag",
+   "figuren": {
+    "emil": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "emil",
+     "was": "panikarme",
+     "von": "S01~froze+0.05",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO!!!",
+     "von": "S01~froze+0.05",
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "friert",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLOOO?",
+     "von": "S02~even-0.2",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       2.5,
+       11.0
+      ],
+      "blick": [
+       1.5,
+       1.3000000000000003,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "friert",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME",
+     "von": "S03~giant-0.2",
+     "bis": 5.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       17.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaeft",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "warm",
+     "groesse": 0.9,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "8 MONTHS!",
+     "von": "S04~almost-0.2",
+     "bis": 7.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       2.5,
+       11.6
+      ],
+      "blick": [
+       1.5,
+       1.3000000000000003,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0.08,
+     "tut": "gefriert",
+     "groesse": 0.9,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRRRRR!",
+     "von": "S05~colder-0.2",
+     "bis": 9.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S05~gets-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       17.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "froststrasse"
+   },
+   "licht": "frosttag",
+   "figuren": {
+    "emil": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "emil",
+     "was": "nicken",
+     "von": "S06-0.1",
+     "dauer": 0.7,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S06-0.1",
+     "bis": 10.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "minus",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "froststrasse"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "thermo"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NICE AND COZY",
+     "von": "S07~fine-0.4",
+     "bis": 13.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S07-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zittert",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadthoernchen",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "groesse": 0.9,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRRRRRRRR!",
+     "von": "S08~shivers-0.2",
+     "bis": 15.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S08~shivers-0.1",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       17.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beben",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "froststrasse",
+    "bebt": true
+   },
+   "licht": "frosttag",
+   "figuren": {
+    "emil": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "emil",
+     "was": "zappeln",
+     "von": "S09~call-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIGHT ON TIME",
+     "von": "S09~earthquake-0.2",
+     "bis": 17.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.2
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leim",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "froststrasse",
+    "bebt": true
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "leim"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GLUE = LIFE",
+     "von": "S10~glue-0.1",
+     "bis": 19.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6999999999999997,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stuhl",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "froststrasse",
+    "bebt": true
+   },
+   "licht": "frosttag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S11-0.1",
+     "dauer": 1.0,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY SHOES, TOO",
+     "von": "S11~chairs-0.2",
+     "bis": "S11~cat-0.27",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "katze",
+   "von": "S11~cat-0.25",
+   "ort": {
+    "name": "froststrasse",
+    "bebt": true
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "katze"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MEOW?!",
+     "von": "S11~cat-0.1",
+     "bis": 21.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heute",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "froststrasse"
+   },
+   "licht": "frosttag",
+   "figuren": {
+    "emil": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "emil",
+     "was": "umschauen",
+     "von": "S12-0.1",
+     "dauer": 1.9,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...HELLO?",
+     "von": "S12~earthquake-0.2",
+     "bis": 23.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.9
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aus",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "sonne"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       18.6
+      ],
+      "blick": [
+       0,
+       3.3000000000000003,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S13~went-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frostdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "sonne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK.",
+     "von": "S13~went",
+     "bis": 25.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       18.0
+      ],
+      "blick": [
+       0,
+       3.3000000000000003,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechnung",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "froststrasse"
+   },
+   "licht": "frostdunkel",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "facepalm",
+     "von": "S14~forgot-0.1",
+     "dauer": 1.4,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT ME!",
+     "von": "S14~bill-0.3",
+     "bis": 28.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leiter",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frostdunkel",
+   "figuren": {
+    "emil": {
+     "pos": [
+      -1.2,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 18
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "leiter"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "emil",
+     "was": "faust_heben",
+     "von": "S15~took-0.1",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HERE I GO!",
+     "von": "S15~long-0.1",
+     "bis": 30.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.4500000000000002,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "frostfeld"
+   },
+   "licht": "frostdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "leiter"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STEP 4,872...",
+     "von": "S16~all-0.1",
+     "bis": 34.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       14.5
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "birne",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frostdunkel",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "offen": 0,
+     "art": "sonne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT, WHAT?!",
+     "von": "S17~light-0.2",
+     "bis": 35.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       15.6
+      ],
+      "blick": [
+       0,
+       2.6999999999999997,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "watt",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frostdunkel",
+   "figuren": {
+    "emil": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "emil",
+     "was": "kopf_kratzen",
+     "von": "S18-0.1",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT IS ALL?",
+     "von": "S18~watts-0.2",
+     "bis": 36.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "berg",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "erbsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOOOH...",
+     "von": "S19~giant-0.2",
+     "bis": 39.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       19.0
+      ],
+      "blick": [
+       0,
+       2.5000000000000004,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erbsen",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "erbsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PEAS?!",
+     "von": "S20~peas-0.05",
+     "bis": 40.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.5000000000000004,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrank",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "elchkueche"
+   },
+   "licht": "kuechenlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "offen": 0.12,
+     "art": "schrank",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A FREEZER?!?!",
+     "von": "S21~freezer-0.05",
+     "bis": "S21.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S21-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       18.6
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S21.ende+0.7",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frosttag",
+   "figuren": {
+    "emil": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "schock",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "emil",
+     "was": "angstsprung",
+     "von": "S21.ende+0.9",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA...",
+     "von": "S21.ende+0.8",
+     "bis": "S21.ende+1.8",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.2
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S21.ende+1.9",
+   "ort": {
+    "name": "gefrierfach"
+   },
+   "licht": "frosttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "frostkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "hand"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S21.ende+2.0",
+     "bis": "S21.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S21.ende+2.0",
+     "dauer": 1.1,
+     "weit": 0.45,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       18.0
+      ],
+      "blick": [
+       0,
+       2.5000000000000004,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
