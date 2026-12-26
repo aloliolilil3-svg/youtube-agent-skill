@@ -5,7 +5,7 @@ import { TAKT, schlagzeit, kiefer, koerper, echt } from './biss.js';
 const { MX, MY, R, TAU, klemm, lerp, glatt, raus, zwischen, rgba, mix, ell, fuell, zieh, schein } = K;
 const INNEN = 376, DEHN = INNEN - R, AN = '#ffb43a', GRAU = '#6a78e8', LF = ['#ff4a5a', '#ff7a3a', '#ffae3a', '#ffe04a', '#a8f04a', '#4aeb8a', '#3ae0e0', '#4aa8ff', '#8a7aff', '#d86aff'], SX = LF.map((_, k) => (k - 4.5) * 73), SH = SX.map((x) => Math.sqrt((INNEN - 5) ** 2 - x * x)), ORD = [0, 9, 1, 8, 2, 7, 3, 6, 4, 5];
 export const VOLL = 10, CY = MY, M = 0.5, BR = 236, HO = 196, R0 = 20, AB = 0.42, rest = 5 * TAKT + 0.45, FA = ['#ff5a7a', '#4ad8ff', '#7af07a', '#ffc83a', '#c88aff'], G = 200, tempo = [240, 420], spaet = 46, lang = 58;
-const AUS = 2.45, WEG = 3.95; export const eigen = true; export let WURF = [-1, -9, -323, -28], dauer = 44; export const setze = (s) => { WURF = s; };
+const AUS = 2.45, WEG = 3.95; export const eigen = true; export let WURF = [1, -16, 303, -48], dauer = 41.8; export const setze = (s) => { WURF = s; };
 const bahn = (u) => [WURF[0] * (BR * M + 12) + WURF[2] * u, WURF[1] + WURF[3] * u + (G / 2) * u * u];
 const kuppel = (() => { const p = []; for (let i = 0; i <= 28; i++) { const a = Math.PI + Math.PI * i / 28, x = Math.cos(a), y = Math.sin(a); p.push([Math.sign(x) * Math.abs(x) ** 0.97 * BR, -30 + Math.sign(y) * Math.abs(y) ** 0.97 * (HO - 30)]); } return [[-BR + 8, 0], ...p, [BR - 8, 0]]; })();
 const spalt = (k, m) => m * lerp(280, 2.4, k), AU = [80, -152, 54], FU = [96, 158, 40], kreis = (r) => Array.from({ length: 14 }, (_, i) => [r * Math.cos(TAU * i / 14), r * Math.sin(TAU * i / 14)]);
