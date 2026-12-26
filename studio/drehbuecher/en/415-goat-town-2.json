@@ -1,0 +1,2501 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "She Wins EVERY Fight by Falling Over 🥊 Part 2",
+ "geschichte": "en/415-goat-town-2",
+ "zufall": 4152,
+ "figuren": {
+  "mia": {
+   "name": "Nia",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "hochzopf",
+   "haarfarbe": "#3a2038",
+   "oberteil": "#8a5aff",
+   "hose": "#ffc83a",
+   "unterteil": "shorts",
+   "schuhe": "#ffffff",
+   "motiv": "blitz",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#4affc8",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#2ab88a",
+   "hose": "#3a4a7a",
+   "extras": [
+    "brille",
+    "stirnband",
+    "dickbart"
+   ],
+   "schuhe": "#3a2a2a",
+   "motiv": "streifen"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "boxring",
+    "jubel": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      2.6,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "miene": "schock",
+     "handschuhe": true,
+     "groesse": 0.72
+    },
+    {
+     "id": "ge",
+     "typ": "boxgegner",
+     "pos": [
+      -2.5,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "baer",
+     "tut": "bruellt",
+     "miene": "genervt",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FIGHT!!!",
+     "von": 0.1,
+     "bis": "S01~fight+0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#ff2a50",
+     "dicke": 0.05939696961967
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "ge",
+     "farbe": "#ff2a50",
+     "dicke": 0.06822756041366275
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0.1,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.1,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       19.6
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~fight+0.12",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S01~giant-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A BEAR?!",
+     "von": "S01~bear-0.15",
+     "bis": 2.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~bear-0.15",
+     "dauer": 0.58,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "miene": "schock",
+     "handschuhe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "BUTTERFLIES",
+     "von": "S02~scared-0.1",
+     "bis": 4.72,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "SCARED OF",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.1,
+       6.7,
+       12.8
+      ],
+      "blick": [
+       -1.1,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bruellt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ge",
+     "typ": "boxgegner",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "baer",
+     "tut": "bruellt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROAAAR!",
+     "von": "S03~roared-0.15",
+     "bis": 5.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "ge",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S03~roared-0.15",
+     "dauer": 0.58,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S03~roared-0.15",
+     "dauer": 0.58
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pop",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S04~pop-0.05",
+     "dauer": 0.8,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP?",
+     "von": "S04~pop-0.03",
+     "bis": 7.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faellt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      1.6,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "steif",
+     "miene": "schock",
+     "handschuhe": true,
+     "groesse": 0.9
+    },
+    {
+     "id": "ge",
+     "typ": "boxgegner",
+     "pos": [
+      -3.0,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "baer",
+     "tut": "platt",
+     "miene": "schock",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TIMBERRR!",
+     "von": "S05~fell-0.1",
+     "bis": 9.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "zi",
+     "von": "S05~fell-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ge",
+     "von": "S05~fell+0.35",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06640783086353597
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "ge",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S05~fell-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       4.9,
+       21.6
+      ],
+      "blick": [
+       -0.2,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieg",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "boxring",
+    "jubel": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "stolz",
+     "miene": "stolz",
+     "handschuhe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GOAT 1 : 0 BEAR",
+     "von": "S06~won-0.15",
+     "bis": 10.52,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "WINNER",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.3,
+       19.4
+      ],
+      "blick": [
+       0.1,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bulle",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ge",
+     "typ": "boxgegner",
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "offen": 0.05,
+     "art": "bulle",
+     "tut": "rennt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BULL",
+     "von": "S07~bull-0.15",
+     "bis": 11.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ge",
+     "von": "S07~came-0.05",
+     "dauer": 1.08,
+     "weit": 0.55,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "ge",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       19.0
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pop2",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "steif",
+     "miene": "schock",
+     "handschuhe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP!",
+     "von": "S08~pop-0.05",
+     "bis": "S09~fell-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BONK",
+     "von": "S09~fell+0.1",
+     "bis": 13.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "zi",
+     "von": "S08~pop+0.2",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S08~pop-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S08~pop-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.3,
+       19.6
+      ],
+      "blick": [
+       0.1,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stolpert",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      0.4,
+      0,
+      -5.5
+     ],
+     "offen": 1,
+     "tut": "steif",
+     "miene": "wach",
+     "handschuhe": true,
+     "groesse": 0.8
+    },
+    {
+     "id": "ge",
+     "typ": "boxgegner",
+     "pos": [
+      0,
+      0,
+      1.5
+     ],
+     "offen": 0.05,
+     "art": "bulle",
+     "tut": "stolpert",
+     "miene": "schock",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS.",
+     "von": "S10~tripped-0.1",
+     "bis": 15.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ge",
+     "von": "S10~tripped-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "ge",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06260990336999411
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       16.5
+      ],
+      "blick": [
+       0,
+       2.4,
+       -1
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "robo",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ge",
+     "typ": "boxgegner",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "roboter",
+     "tut": "steht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ROBOT 9000",
+     "von": "S11~robot-0.2",
+     "bis": 16.57,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "NEW CHALLENGER",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "ge",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       17.0
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pop3",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      1.6,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "steif",
+     "miene": "schock",
+     "handschuhe": true,
+     "groesse": 0.9
+    },
+    {
+     "id": "ge",
+     "typ": "boxgegner",
+     "pos": [
+      -3.0,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "roboter",
+     "tut": "platt",
+     "miene": "schock",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP!",
+     "von": "S12~pop-0.05",
+     "bis": 17.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "zi",
+     "von": "S12~pop+0.02",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ge",
+     "von": "S12~pop+0.26",
+     "dauer": 0.17,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06640783086353597
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "ge",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S12~pop-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       4.9,
+       21.6
+      ],
+      "blick": [
+       -0.2,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tisch",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ge",
+     "typ": "boxgegner",
+     "pos": [
+      0.8,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "roboter",
+     "tut": "tisch",
+     "miene": "traurig",
+     "groesse": 0.36
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "winken",
+     "von": "S13~table-0.3",
+     "dauer": 1.0,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NICE TABLE",
+     "von": "S13~table-0.2",
+     "bis": 18.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "ge",
+     "farbe": "#4ad0ff",
+     "dicke": 0.042
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "finale",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "boxring",
+    "jubel": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "ziegkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "guertel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "THE FINAL",
+     "von": "S14~final-0.3",
+     "bis": 21.22,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "GOAT 3 : 0",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "sk",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meister",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mf",
+     "typ": "meisterfalter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WORLD CHAMPION",
+     "von": "S15~world-0.1",
+     "bis": "S15~butterfly-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffc83a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BUTTERFLY",
+     "von": "S15~butterfly-0.05",
+     "bis": 23.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "mf",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8,
+       12.8
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohnein",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S16~no-0.15",
+     "bis": 24.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nase",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "schock",
+     "handschuhe": true
+    },
+    {
+     "id": "mf",
+     "typ": "meisterfalter",
+     "pos": [
+      -2.0,
+      6.0,
+      3.3
+     ],
+     "offen": 0,
+     "sitzt": true,
+     "miene": "froh",
+     "groesse": 0.36
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOOP",
+     "von": "S17~nose-0.2",
+     "bis": 25.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "mf",
+     "farbe": "#38e0ff",
+     "dicke": 0.042
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.4,
+       7.1000000000000005,
+       11.6
+      ],
+      "blick": [
+       -1.4,
+       6.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "steht",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "boxring",
+    "jubel": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach",
+     "handschuhe": true
+    },
+    {
+     "id": "mf",
+     "typ": "meisterfalter",
+     "pos": [
+      -2.0,
+      6.0,
+      3.3
+     ],
+     "offen": 0,
+     "sitzt": true,
+     "miene": "genervt",
+     "groesse": 0.36
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHE IS STANDING!",
+     "von": "S18~not-0.1",
+     "bis": 27.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "mf",
+     "farbe": "#4ad0ff",
+     "dicke": 0.042
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.3,
+       19.6
+      ],
+      "blick": [
+       0.1,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mutig",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "boxring",
+    "jubel": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "stolz",
+     "miene": "stolz",
+     "handschuhe": true,
+     "guertel": true
+    },
+    {
+     "id": "mf",
+     "typ": "meisterfalter",
+     "pos": [
+      -2.0,
+      6.1,
+      3.3
+     ],
+     "offen": 0,
+     "sitzt": true,
+     "miene": "wach",
+     "groesse": 0.36
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "BRAVE: LEVEL 100",
+     "von": "S19~brave-0.2",
+     "bis": 29.07,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "LEVEL UP",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "mf",
+     "farbe": "#ffb030",
+     "dicke": 0.042
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       6.3,
+       14.0
+      ],
+      "blick": [
+       -0.8,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pop4",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": "S20~pop-0.05",
+     "dauer": 0.7,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP?!",
+     "von": "S20~pop-0.03",
+     "bis": 30.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faellt2",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "steif",
+     "miene": "schock",
+     "handschuhe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOOOO!",
+     "von": "S21~fell-0.1",
+     "bis": 31.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "zi",
+     "von": "S21~fell-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S21~fell-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S21~fell-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.3,
+       19.6
+      ],
+      "blick": [
+       0.1,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "links",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      1.4,
+      0,
+      -6
+     ],
+     "offen": 1,
+     "tut": "steif",
+     "miene": "wach",
+     "handschuhe": true,
+     "groesse": 0.8
+    },
+    {
+     "id": "mf",
+     "typ": "meisterfalter",
+     "pos": [
+      1.6,
+      0,
+      1.5
+     ],
+     "offen": 0,
+     "miene": "genervt",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE STEP",
+     "von": "S22~moved-0.15",
+     "bis": 34.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "mf",
+     "von": "S22~moved-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#ff2a50",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "mf",
+     "farbe": "#ff2a50",
+     "dicke": 0.06260990336999411
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       14.0
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verloren",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "boxring"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "tut": "steif",
+     "miene": "traurig",
+     "handschuhe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GOAT: K.O.",
+     "von": "S23~lost-0.2",
+     "bis": 34.87,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "GAME OVER",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.3,
+       2.8,
+       11.6
+      ],
+      "blick": [
+       -2.3,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinter",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S24~looked-0.05",
+     "dauer": 1.1,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT A SECOND...",
+     "von": "S24~behind-0.2",
+     "bis": 36.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "ziegkram",
+     "pos": [
+      0.42,
+      0,
+      2.9
+     ],
+     "offen": 0,
+     "art": "ballon",
+     "groesse": 0.42
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA?!",
+     "von": "S25~grandpa-0.1",
+     "bis": "S25~balloon-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BALLOON + NEEDLE",
+     "von": "S25~balloon-0.05",
+     "bis": 39.27,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S25-0.1",
+     "dauer": 0.3,
+     "requisit": "sk",
+     "farbe": "#ff2a50",
+     "dicke": 0.04536518488885502
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warst",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "anime_stampfen",
+     "von": "S26~you-0.1",
+     "dauer": 1.0,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT WAS YOU?!",
+     "von": "S26~you-0.1",
+     "bis": 41.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S26~you-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "ziegkram",
+     "pos": [
+      0.42,
+      0,
+      2.9
+     ],
+     "offen": 0,
+     "art": "ballon",
+     "groesse": 0.42
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S27~said-0.1",
+     "dauer": 0.9,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO.",
+     "von": "S27~no-0.1",
+     "bis": 42.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S27-0.1",
+     "dauer": 0.3,
+     "requisit": "sk",
+     "farbe": "#4ad0ff",
+     "dicke": 0.04536518488885502
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "platzt",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sk",
+     "typ": "ziegkram",
+     "pos": [
+      0.42,
+      0,
+      2.9
+     ],
+     "offen": 0.05,
+     "art": "ballon",
+     "groesse": 0.42
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S28~popped+0.02",
+     "dauer": 0.6,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP!!!",
+     "von": "S28~popped-0.02",
+     "bis": 44.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sk",
+     "von": "S28~popped-0.32",
+     "dauer": 0.75,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S28-0.1",
+     "dauer": 0.3,
+     "requisit": "sk",
+     "farbe": "#ff2a50",
+     "dicke": 0.04536518488885502
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kippt",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "umfallen",
+     "von": "S29~grandpa-0.05",
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TIMBERRR!",
+     "von": "S29~fell-0.1",
+     "bis": 45.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S29~fell-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S29~fell-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.9,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gut",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 80,
+     "haltung": "liegen"
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE IS FINE",
+     "von": "S30~fine-0.2",
+     "bis": 46.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       8.8
+      ],
+      "blick": [
+       0,
+       0.4,
+       2.6
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "ziegstrasse",
+    "ring": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 80,
+     "haltung": "liegen"
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI.",
+     "von": "S31~looks-0.15",
+     "bis": "S31.ende+0.4",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       7.2
+      ],
+      "blick": [
+       0,
+       0.4,
+       2.7
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S31.ende+0.5",
+   "ort": {
+    "name": "boxring",
+    "jubel": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.2,
+      0,
+      6.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 80,
+     "haltung": "liegen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "zi",
+     "typ": "stadtziege",
+     "pos": [
+      0,
+      0,
+      -2.5
+     ],
+     "offen": 1,
+     "tut": "steif",
+     "miene": "wach",
+     "handschuhe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "AWAKE: 100 %",
+     "von": "S31.ende+0.7",
+     "bis": "S31.ende+3.2",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "BOTH OF THEM",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S31.ende+0.5",
+     "dauer": 0.3,
+     "requisit": "zi",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
