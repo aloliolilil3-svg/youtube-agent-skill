@@ -304,3 +304,5 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-26 05:02 UTC: Film 349-bat-town-2 geschickt.
 - 2026-12-26 05:04 UTC: Film 350-every-bite-builds-a-cube geschickt.
 - 2026-12-26 05:12 UTC: Film 351-bear-town-1 geschickt.
+- 2026-12-26 05:22 UTC: Film 351-bear-town-2 geschickt.
+- 2026-12-26 05:22 UTC: Film 352-six-lights-one-snowflake geschickt.

@@ -140,3 +140,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Das Männchen baut ein Nest aus Speichel und bewacht die Jungen, im Schnitt etwa 1200 ([Animal Diversity](https://animaldiversity.org/accounts/Electrophorus_electricus/)).
 - Ein Zitteraal im Aquarium ließ einen Christbaum blinken (Sensoren, nicht direkt mit seinem Strom; [NPR](https://www.npr.org/2019/12/04/784854604/noeel-electric-eel-lights-up-christmas-tree-in-tennessee)).
 - Witz: gratis Strom, Küssen verboten; Schluss: unsere Sterne sind ein Christbaum bei einer Riesenfamilie – und es ist März. Eigener Look: dunkelblau mit gelbem Bauch, orange Zipfelmütze (nicht wie Flotsam/Jetsam oder Zitteraal aus Pokémon).
+
+## Mistkäfer (355)
+- Rollt rückwärts und in gerader Linie; steuert nachts nach der Milchstraße; mit kleinen Kappen fanden die Käfer im Versuch den Weg nicht mehr ([National Geographic](https://www.nationalgeographic.com/animals/article/dung-beetles-milky-way-navigation)).
+- Tanzt oben auf der Kugel und merkt sich dabei den Himmel wie ein Foto; faule Käfer warten und klauen fertige Kugeln ([NPR](https://www.npr.org/sections/thetwo-way/2016/05/13/477963290/dung-beetles-navigate-poop-pile-getaways-using-celestial-snapshots)).
+- Stärkster Käfer im Versuch: 1141-mal sein Körpergewicht, wie ein Mensch, der sechs Doppeldecker-Busse zieht ([Queen Mary University](https://www.qmul.ac.uk/news/latest-news/2010/se/pulling-power-points-the-way-to-the-worlds-strongest-insect.html)).
+- Das Weibchen legt ein Ei in die Kugel, die Larve frisst sie von innen ([Wikipedia](https://en.wikipedia.org/wiki/Dung_beetle)).
+- Witz: der Planet ist eine Kugel („Schokolade“); Schluss: das Baby erkennt die Diebin als Mama, UNSER Käfer hat die Kugel vor neun Jahren geklaut. Insider: Fahndungsplakat hängt schon in Teil 1. Eigener Look: pflaumenlila Panzer, mintgrünes Gesicht, orange Turnschuhe.
