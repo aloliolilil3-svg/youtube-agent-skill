@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 173 · Requisit: 532 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 162 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 174 · Übergang: 5
+Stand: Ort: 175 · Requisit: 534 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 164 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 176 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -5749,6 +5749,62 @@ Art: **außen** · Standardlicht: `neonabend` · Aliase: `cloud_wall` · Kamera 
 
 _keine_
 
+### `wombatstrasse`
+
+Straße auf dem Wombat: karamellfarbenes Fell mit Büscheln, Weg aus braunen Würfeln, Häuser aus braunen Würfeln mit bunten Dächern, kleine Schilder; hinten der Rücken als Hügel; nacht = Mond und Sterne. Mitte frei.
+
+Art: **außen** · Standardlicht: `wombattag` · Aliase: `brick_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Mondnacht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `wombatwiese`
+
+Sanfte goldgrüne Hügel mit Eukalyptusbäumen (helle Stämme), roten Felsen und Grasbüscheln; nacht = Mond und Sterne. Mitte frei für den Riesen-Wombat.
+
+Art: **außen** · Standardlicht: `wombattag` · Aliase: `wombat_hill` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Mondnacht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Hügel von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `wueste`
 
 Wüste (Boden y 0, Mitte frei): heller Sand, Dünen, Wolken. spuren keine\|reihe (riesige Kamel-Fußspuren laufen nach hinten)\|viele (doppelte Spuren). oase = Palmen, blauer Teich vorn links (Mitte x -2.2, z 2.6), Gras und Blumen.
@@ -10783,6 +10839,20 @@ Riesiger blauer Wal (Mitte y 2.4, Länge 8.6, Blick nach rechts +X) mit roter Ba
 | `leer` | true/false | `false` | ohne Stadt |
 | `miene` | `froh` \\| `backen` \\| `zu` \\| `wonne` \\| `schock` | `froh` | Gesicht |
 
+### `stadtwombat`
+
+Riesiger Wombat (schaut nach rechts, etwa 7 breit, 6 hoch mit Stadt) mit lila Bauchtasche und mintgrünem Schweißband, Stadt aus braunen Würfeln auf dem Rücken. tut: steht \| laeuft \| plumpst (Würfel fallen hinten heraus) \| frisst (Pizzen fliegen ins Maul). sie = cremeweiße Wombat-Dame mit gelber Schleife, schaut nach links; traene = weint; herzen = Herzen steigen auf; miene. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `wombat_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `laeuft` \\| `plumpst` \\| `frisst` | `steht` | was er tut |
+| `stadt` | true/false | `true` | Stadt auf dem Rücken |
+| `sie` | true/false | `false` | Wombat-Dame |
+| `traene` | true/false | `false` | weint |
+| `herzen` | true/false | `false` | Herzen |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
 ### `stampfriese`
 
 Lord Stomp: Riese (6 m breit, 12 m hoch, Blick +Z) mit moosgrünem Fellmantel, Eimerhelm mit zwei Augenschlitzen, links ein riesiger Lederstiefel, rechts nackter Fuß mit winziger Ringelsocke am großen Zeh. oeffnen = hebt den Stiefel und stampft (0→0.6 heben, 0.6→1 runter). blau = Fuß blau und zittert; warm = zwei riesige Ringelsocken an; miene boese\|traurig\|froh; liegt = sitzt auf dem Boden, Füße nach vorn. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lord_stomp`
@@ -11555,6 +11625,20 @@ Dichter Boden aus Wolken (Radius bis 60 m) für Riesen-Kämpfe: Der Effekt „oe
 | `leucht` | Farbe | `#ffeadd` | Schimmer |
 | `glut` | Zahl (≥ 0, ≤ 2) | `0.3` | Stärke des Schimmers |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
+
+### `wombatkram`
+
+Kleinkram für die Wombat-Stadt: wuerfel (Ziegelhaufen, wächst beim Öffnen), schule, bett (aus Würfeln), schild (schrift), tuer (Höhle, die der Wombat mit dem Hintern zuhält; fuchs = Fuchs rennt beim Öffnen dagegen), fuchs (Fuchs mit Zahnlücke), plop (ein Würfel fällt beim Öffnen; anzahl = schon gelandete), rand (Wombat-Hintern von hinten, Würfel fallen), luft (Stadt von oben: Häuser bilden schrift, \| = neue Zeile; dritter = weg \| dreht: dritter Buchstabe beim Öffnen), garage (W-förmiges Dach), pizza (neun Pizzen), plan (Bauplan, falsch herum), pizzeria. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `wombat_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `wuerfel` \\| `schule` \\| `bett` \\| `schild` \\| `tuer` \\| `fuchs` \\| `plop` \\| `rand` \\| `luft` \\| `garage` \\| `pizza` \\| `plan` \\| `pizzeria` | `wuerfel` | was |
+| `fuchs` | true/false | `false` | Fuchs dabei |
+| `sie` | true/false | `false` | helles Fell (luft) |
+| `anzahl` | Zahl (≥ 0, ≤ 6) | `0` | gelandete Würfel |
+| `dritter` | `bleibt` \\| `weg` \\| `dreht` | `bleibt` | dritter Buchstabe |
+| `schrift` | Text | `HELP` | Aufschrift, \| = neue Zeile |
 
 ### `wundertropfen`
 
@@ -15958,8 +16042,10 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `tunika` | koerper | Griechische Tunika: Faltenrock in „extra_farbe“, Bronzegürtel und Stoffbahn über einer Schulter. |
 | `uhrkette` | koerper | Goldene Uhrkette quer über die Weste bis in die Westentasche (passt zu „mantel“ und Motiv „weste“). |
 | `umhang` | koerper | Superhelden-Umhang (Farbe: extra_farbe). |
+| `waescheklammer` | kopf | Wäscheklammer auf der Nase (Farbe: extra_farbe). |
 | `waschmaschinenrakete` | koerper | Fliegende Waschmaschine, in der die Figur bis zur Hüfte steckt: Bullauge, Flossen, Düse mit Flamme (nur in der Luft), Sockenleine und Seifenblasen (Flossen: extra_farbe). |
 | `wattebart` | kopf | Flauschiger weißer Watte-Bart zum Verkleiden, mit Gummiband über die Ohren (Kind spielt Opa). |
+| `wuerfelkette` | koerper | Kette aus braunen Würfeln um den Hals. |
 | `zahnluecke` | gesicht | Die zwei oberen Schneidezähne fehlen (sichtbar beim Lachen und beim Ausdruck „zahngrinsen“). |
 | `zauberhut` | kopf | Spitzer Zauberhut mit breiter Krempe und Sternen (Farbe: extra_farbe, z. B. "lila"). |
 | `zopfgummis` | kopf | Zwei bunte Haargummis mit Kugel oben an den Zöpfen (für Frisur „zoepfe“; Farbe: extra_farbe). |
@@ -16210,6 +16296,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `weckgold` | Goldene Weck-Welle: warmes Goldlicht über Schnee. | – |
 | `weihnachtsnacht` | Drinnen mitten in der Nacht: Lampen fast aus, nur Weihnachtsbaum und Lichterketten glühen warm, draußen tiefe Nacht. | `baumlicht`, `lichterglanz` |
 | `weltall` | Offenes Weltall: kühles, klares Hauptlicht, violettes Fülllicht, dunkler Himmel, leuchtende Farben (passt zum Ort „weltall“). | `outer_space`, `sternenlicht` |
+| `wombatnacht` | Mondnacht in der Graslandschaft, Gesichter gut sichtbar. | – |
+| `wombattag` | Warmer Vormittag in der Graslandschaft, klare Gesichter. | – |
 | `wuestenabend` | Wüste am Abend: violetter Himmel, orange Sonne, gut lesbar. | – |
 | `wuestentag` | Wüste am Tag: türkisblauer Himmel, helle Sonne, warmer Sand. | – |
 | `zimtnacht` | Zimtschnee: tiefblaue Nacht mit warmem Goldlicht, gemütlich und zauberhaft. | – |

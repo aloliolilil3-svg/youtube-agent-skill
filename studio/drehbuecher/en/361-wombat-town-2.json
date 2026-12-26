@@ -1,0 +1,2139 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Town Was a Love Letter 💌 Part 2",
+ "geschichte": "en/361-wombat-town-2",
+ "zufall": 3612,
+ "figuren": {
+  "zola": {
+   "name": "Zola",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#1a1420",
+   "oberteil": "#ffd23a",
+   "hose": "#e83a90",
+   "unterteil": "shorts",
+   "schuhe": "#ffffff",
+   "motiv": "pfote",
+   "motivfarbe": "#7a4a2a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#e0403a",
+   "hose": "#2a4a7a",
+   "extras": [
+    "bart",
+    "wuerfelkette"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#ffffff"
+  },
+  "opn": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#e0403a",
+   "hose": "#2a4a7a",
+   "extras": [
+    "bart"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#ffffff"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "dutt",
+   "haarfarbe": "#e8e8f0",
+   "oberteil": "#2ac0a0",
+   "unterteil": "rock",
+   "hose": "#8a4ae0",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#e83a3a",
+   "schuhe": "#ffffff"
+  },
+  "mayor": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#6a3a1a",
+   "oberteil": "#3a4ad0",
+   "hose": "#2a2a4a",
+   "aermel": "lang",
+   "extras": [
+    "krawatte",
+    "waescheklammer"
+   ],
+   "extra_farbe": "#ff4aa0",
+   "schuhe": "#1c1420"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "wombatwiese",
+    "nacht": true
+   },
+   "licht": "wombatnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "rand"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS POOP!",
+     "von": 0.05,
+     "bis": 1.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       11.8
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "zola": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "opn": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "panikarme",
+     "von": "S02-0.1",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opn",
+     "was": "angstsprung",
+     "von": "S02-0.1",
+     "dauer": 0.9,
+     "ausdruck": "ekel"
+    },
+    {
+     "wer": "oma",
+     "was": "angstsprung",
+     "von": "S02~whole",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERYTHING!",
+     "von": "S02-0.1",
+     "bis": 2.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schule"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EWWW!",
+     "von": "S03-0.1",
+     "bis": 3.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       10.8
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bett",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "bett"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOOO!",
+     "von": "S04-0.1",
+     "bis": 4.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mayor",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "mayor": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mayor",
+     "was": "winken",
+     "von": "S05-0.1",
+     "dauer": 1.6,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STAY CALM!",
+     "von": "S05~stay-0.1",
+     "bis": "S05~organic-0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ORGANIC!",
+     "von": "S05~organic-0.1",
+     "bis": 7.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warum",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "zola": {
+     "pos": [
+      -1.45,
+      0,
+      2.9
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0.75,
+      0,
+      -0.4
+     ],
+     "offen": 1,
+     "art": "wuerfel",
+     "groesse": 0.74
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "kopf_kratzen",
+     "von": "S06-0.1",
+     "dauer": 1.2,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHY CUBES?",
+     "von": "S06-0.1",
+     "bis": 8.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rollen",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "wuerfel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO ROLLING!",
+     "von": "S07~roll-0.2",
+     "bis": 10.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nachricht",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwombat",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "plumpst",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DEAR DIARY...",
+     "von": "S08~messages-0.1",
+     "bis": 12.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       4.2,
+       18.2
+      ],
+      "blick": [
+       -0.2,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "zola": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "nicken",
+     "von": "S09-0.1",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S09-0.1",
+     "bis": 13.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "moment",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "zola": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "angstsprung",
+     "von": "S10~message-0.1",
+     "dauer": 0.9,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT A SECOND",
+     "von": "S10~message-0.1",
+     "bis": 14.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwombat",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOING UP!",
+     "von": "S11~climbed-0.1",
+     "bis": 16.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       4.2,
+       17.4
+      ],
+      "blick": [
+       0.35,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oben",
+   "von": "S11~looked-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "offen": 1,
+     "art": "luft",
+     "schrift": "NOW",
+     "dritter": "weg"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR TOWN",
+     "von": "S11~town-0.1",
+     "bis": 18.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       18.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lesen",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "zola": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "angstsprung",
+     "von": "S12~read-0.1",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "offen": 1,
+     "art": "luft",
+     "schrift": "NOW",
+     "dritter": "weg"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT SAYS: NO",
+     "von": "S13~no-0.1",
+     "bis": 21.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       17.799999999999997
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nowas",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "zola": {
+     "pos": [
+      -0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 30
+    },
+    "opn": {
+     "pos": [
+      0.6,
+      0,
+      2.8
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "schulterzucken",
+     "von": "S14-0.1",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "opn",
+     "was": "schulterzucken",
+     "von": "S14-0.1",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO WHAT?!",
+     "von": "S14-0.1",
+     "bis": 22.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tal",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "zola": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "umschauen",
+     "von": "S15-0.1",
+     "dauer": 1.6,
+     "ausdruck": "wow"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dame",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwombat",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "sie": true,
+     "stadt": false,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH! HELLO!",
+     "von": "S16~another-0.1",
+     "bis": 25.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd23a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.35,
+       4.2,
+       18.4
+      ],
+      "blick": [
+       -0.35,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dame2",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwombat",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "sie": true,
+     "miene": "traurig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.0,
+       3.3,
+       11.6
+      ],
+      "blick": [
+       -2.0,
+       2.75,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "luft",
+     "schrift": "MARRY|ME?",
+     "sie": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OHHHH!",
+     "von": "S18~marry-0.1",
+     "bis": 28.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       18.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohno",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "zola": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    },
+    "opn": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "facepalm",
+     "von": "S19-0.1",
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    },
+    {
+     "wer": "oma",
+     "was": "facepalm",
+     "von": "S19-0.1",
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE SAID NO?!",
+     "von": "S19-0.1",
+     "bis": 29.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frueher",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "luft",
+     "schrift": "NOW",
+     "dritter": "weg"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 YEARS AGO",
+     "von": "S20~used-0.1",
+     "bis": 31.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       18.4
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "garage",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "opn": {
+     "pos": [
+      -1.45,
+      0,
+      2.8
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0.75,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "garage",
+     "groesse": 0.78
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opn",
+     "was": "winken",
+     "von": "S21~grandpa-0.1",
+     "dauer": 1.6,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NICE ROOF, HUH?",
+     "von": "S21~garage-0.1",
+     "bis": 33.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klau",
+   "von": "S21~so-0.05",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "luft",
+     "schrift": "NOW",
+     "dritter": "weg"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA!!!",
+     "von": "S21~letter-0.1",
+     "bis": 34.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S21~took",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       18.0
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwombat",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "sie": true,
+     "traene": true,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAAAAAH!",
+     "von": "S22~cried-0.1",
+     "bis": 36.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.0,
+       3.3,
+       11.4
+      ],
+      "blick": [
+       -2.0,
+       2.75,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "retten",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "wombatstrasse",
+    "nacht": true
+   },
+   "licht": "wombatnacht",
+   "figuren": {
+    "zola": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "faust_heben",
+     "von": "S23~fix-0.2",
+     "dauer": 1.4,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TONIGHT!",
+     "von": "S23~tonight-0.1",
+     "bis": 38.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "wombatwiese",
+    "nacht": true
+   },
+   "licht": "wombatnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwombat",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "frisst",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 PIZZAS!",
+     "von": "S24~nine-0.1",
+     "bis": 41.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.0,
+       3.3,
+       12.4
+      ],
+      "blick": [
+       2.0,
+       2.75,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plop",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "wombatwiese",
+    "nacht": true
+   },
+   "licht": "wombatnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwombat",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "plumpst",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLOP! PLOP! PLOP!",
+     "von": "S25-0.1",
+     "bis": 42.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       4.2,
+       17.8
+      ],
+      "blick": [
+       -0.3,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bauen",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "wombatstrasse",
+    "nacht": true
+   },
+   "licht": "wombatnacht",
+   "figuren": {
+    "zola": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "opn": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "jubeln",
+     "von": "S26-0.1",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opn",
+     "was": "nicken",
+     "von": "S26-0.1",
+     "dauer": 1.6,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOVE IS SAVED!",
+     "von": "S26~letter-0.2",
+     "bis": 44.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "opn": {
+     "pos": [
+      -1.5,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0.7,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "plan",
+     "groesse": 0.84
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opn",
+     "was": "nicken",
+     "von": "S27-0.1",
+     "dauer": 1.6,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...GRANDPA?",
+     "von": "S27~upside-0.1",
+     "bis": 46.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nom",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "luft",
+     "schrift": "NOW",
+     "dritter": "dreht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOM?!",
+     "von": "S28~nom+0.1",
+     "bis": 47.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S28-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       18.2
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "antwort",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "luft",
+     "schrift": "NOM|NOM",
+     "sie": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOM NOM!",
+     "von": "S29~nom-0.1",
+     "bis": 49.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       18.2
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hochzeit",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "zola": {
+     "pos": [
+      -1.5,
+      0,
+      2.9
+     ],
+     "ausdruck": "jubel",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wombatkram",
+     "pos": [
+      0.7,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "art": "pizzeria",
+     "groesse": 0.76
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zola",
+     "was": "jubeln",
+     "von": "S30~wedding",
+     "dauer": 2.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST WEDDING EVER",
+     "von": "S30~pizza-0.1",
+     "bis": "S30.ende+0.4",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       12.8
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "paar",
+   "von": "S30.ende+0.5",
+   "ort": {
+    "name": "wombatwiese"
+   },
+   "licht": "wombattag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwombat",
+     "pos": [
+      -2.35,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "frisst",
+     "miene": "verliebt",
+     "stadt": false,
+     "groesse": 0.6
+    },
+    {
+     "id": "gt2",
+     "typ": "stadtwombat",
+     "pos": [
+      2.35,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "sie": true,
+     "herzen": true,
+     "stadt": false,
+     "miene": "verliebt",
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOM NOM NOM",
+     "von": "S30.ende+0.6",
+     "bis": "S30.ende+1.8",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       18.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wieder",
+   "von": "S30.ende+1.9",
+   "ort": {
+    "name": "wombatstrasse"
+   },
+   "licht": "wombattag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S30.ende+2.0",
+     "dauer": 1.2,
+     "ausdruck": "zwinkern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE KEPT IT ON.",
+     "von": "S30.ende+2.0",
+     "bis": "S30.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
