@@ -220,3 +220,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Der Planet klaut den Himmel, Eimer, das Polizeiauto und Mamas Sessel mit Mama darin. Die Stadt streicht alles gelb – dann isst Opa einen Heidelbeerkuchen und wird blau. Langsam dreht sich der Planet um.
 - Teil 2: Opa steht in der Sammlung und wird elfmal hin und her geklaut. Die Dame schaut alles an – und nimmt den Vogel selbst mit, denn der ist ja auch blau. „Do you have this in red?“
 - Eigener Look: blau mit orangem Halstuch und grünen Gummistiefeln, Nachbar violett mit rosa Ringelmütze, Dame olivgrün mit rosa Brille.
+
+## Krähe (377)
+- Krähen erkennen Gesichter von Menschen wieder und schimpfen noch Jahre später; auch Krähen, die nie dabei waren, lernen es von den anderen ([NWF](https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces), [The Conversation](https://theconversation.com/never-cross-a-crow-it-will-remember-your-face-2121)). Dass Krähen Geschenke bringen, ist nur erzählt, nicht bewiesen – darum nicht als „Real fact“.
+- Teil 1: Opa hat vor neun Jahren eine Pommes geklaut, seitdem trifft es nur seinen Schirm. Alle tragen Opa-Masken, sogar der Hund. Da hebt der Planet das erste Dach ab.
+- Teil 2: Unter Opas Maske ist Opa. Die Pommes liegt noch unter Glas im Kühlschrank – und war immer ein Geschenk für Opa. Er isst sie, sie ist neun Jahre alt, und jetzt ist Opa beleidigt.
+- Eigener Look: indigoblau mit türkiser Weste, goldenem Monokel und orangen Socken; Nachbarkrähe graulila mit gelbem Regenhut.

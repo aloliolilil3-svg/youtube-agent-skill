@@ -1,0 +1,1672 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "It Was Never Her Fry 🎁 Part 2",
+ "geschichte": "en/377-crow-town-2",
+ "zufall": 3772,
+ "figuren": {
+  "leo": {
+   "name": "Leo",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#2a1a14",
+   "oberteil": "#ffd81a",
+   "hose": "#ff5a4a",
+   "unterteil": "shorts",
+   "schuhe": "#ffffff",
+   "motiv": "rakete",
+   "motivfarbe": "#ff5a4a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#9a5af0",
+   "hose": "#3a3f6a",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#ff4a5a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kraehenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.35,
+     "art": "haus"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY ROOF!!!",
+     "von": 0.05,
+     "bis": 1.0,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": 0.05,
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6999999999999997,
+       14.8
+      ],
+      "blick": [
+       0,
+       2.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~ripping",
+   "ort": {
+    "name": "kraehenfeld"
+   },
+   "licht": "kraehabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkraehe",
+     "pos": [
+      -0.9,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "klaut",
+     "groesse": 1,
+     "ding": "dach",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MINE NOW.",
+     "von": "S01~off-0.1",
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#9a90ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5999999999999996,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.0999999999999996,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sucht",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "kraehenfeld"
+   },
+   "licht": "kraehtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkraehe",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "starrt",
+     "groesse": 1,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPAAA?",
+     "von": "S02~looking-0.2",
+     "bis": 4.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#9a90ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S02~looking-0.2",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       4.8,
+       11.4
+      ],
+      "blick": [
+       1.3,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eins",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kraehenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "haus"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WRONG GRANDPA!",
+     "von": "S03~wrong-0.2",
+     "bis": 5.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6999999999999997,
+       14.8
+      ],
+      "blick": [
+       0,
+       2.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kraehenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "haus",
+     "schrift": "BB"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WRONG AGAIN!",
+     "von": "S04~wrong-0.2",
+     "bis": 7.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S04-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6999999999999997,
+       14.8
+      ],
+      "blick": [
+       0,
+       2.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ab",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.3,
+      0,
+      2.9
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kraehenkram",
+     "pos": [
+      0.75,
+      0,
+      -0.3
+     ],
+     "offen": 0,
+     "art": "masken",
+     "groesse": 0.72
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S05~took-0.1",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ENOUGH!",
+     "von": "S05~off-0.3",
+     "bis": 9.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       13.0
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drunter",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S06~grandpa-0.3",
+     "dauer": 1.1,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TA-DAAA!",
+     "von": "S06~grandpa-0.2",
+     "bis": 11.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       7.9
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sorry",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "verbeugen",
+     "von": "S07~say-0.1",
+     "dauer": 1.1,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY...",
+     "von": "S07~sorry-0.2",
+     "bis": 12.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laster",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kraehenkram",
+     "pos": [
+      -0.35,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "laster",
+     "groesse": 0.72
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEEP! BEEP!",
+     "von": "S08~truck-0.2",
+     "bis": 15.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       14.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "kraehenfeld"
+   },
+   "licht": "kraehtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkraehe",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "dreht",
+     "groesse": 1,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMPF!",
+     "von": "S09~even-0.1",
+     "bis": 17.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#9a90ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       4.8,
+       11.8
+      ],
+      "blick": [
+       1.3,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "die",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "kraehenfeld"
+   },
+   "licht": "kraehtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkraehe",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT ONE!!!",
+     "von": "S10~that-0.1",
+     "bis": 18.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       4.8,
+       11.6
+      ],
+      "blick": [
+       1.3,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fragt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehtag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -0.75,
+      0,
+      3.1
+     ],
+     "ausdruck": "fies",
+     "richtung": 25
+    },
+    "opa": {
+     "pos": [
+      0.8,
+      0,
+      2.8
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "faust_heben",
+     "von": "S11~ate-0.2",
+     "dauer": 1.3,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RIGHT, GRANDPA?",
+     "von": "S11~ate-0.1",
+     "bis": 21.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S12-0.1",
+     "dauer": 1.4,
+     "ausdruck": "pfeifen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S12~quiet-0.1",
+     "bis": 23.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auf",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "kraehenkueche"
+   },
+   "licht": "kraehinnen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kraehenkram",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "kuehlschrank",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CREEEAK",
+     "von": "S13~opened-0.1",
+     "bis": 24.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S13~opened-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1999999999999997,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "glas",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "kraehenkueche"
+   },
+   "licht": "kraehinnen",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kraehenkram",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "offen": 0,
+     "art": "glas"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE FRY!!!",
+     "von": "S14~was-0.1",
+     "bis": 26.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6999999999999997,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "konnte",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "kraehenkueche"
+   },
+   "licht": "kraehinnen",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S15~could-0.1",
+     "dauer": 1.3,
+     "ausdruck": "traurig_traene"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I COULD NOT!",
+     "von": "S15~not-0.1",
+     "bis": 29.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schoen",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "kraehenkueche"
+   },
+   "licht": "kraehinnen",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.3,
+      0,
+      2.9
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kraehenkram",
+     "pos": [
+      0.75,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "glas",
+     "groesse": 0.68
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO GOLDEN...",
+     "von": "S16~beautiful-0.3",
+     "bis": 30.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kraehenfeld"
+   },
+   "licht": "kraehabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkraehe",
+     "pos": [
+      -0.9,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "klaut",
+     "groesse": 1,
+     "ding": "fritte",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HERE YOU GO.",
+     "von": "S17~gave-0.1",
+     "bis": 32.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5999999999999996,
+       17.2
+      ],
+      "blick": [
+       0,
+       2.0999999999999996,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "kraehenfeld"
+   },
+   "licht": "kraehabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkraehe",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "weint",
+     "groesse": 1,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF...",
+     "von": "S18~cry-0.3",
+     "bis": 34.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       4.8,
+       11.8
+      ],
+      "blick": [
+       1.3,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehabend",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "kopf_kratzen",
+     "von": "S19-0.1",
+     "dauer": 1.4,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT, WHAT?",
+     "von": "S19~her-0.1",
+     "bis": 36.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geschenk",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "kraehenfeld"
+   },
+   "licht": "kraehabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkraehe",
+     "pos": [
+      -1.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "klaut",
+     "groesse": 1,
+     "ding": "geschenk",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOR GRANDPA!",
+     "von": "S20~grandpa-0.4",
+     "bis": 38.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5999999999999996,
+       17.0
+      ],
+      "blick": [
+       0,
+       2.0999999999999996,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frueh",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "facepalm",
+     "von": "S21~too-0.1",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOOOPS.",
+     "von": "S21~early-0.2",
+     "bis": 40.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.1
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schleife",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "kraehenfeld"
+   },
+   "licht": "kraehabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kraehenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "geschenk"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HAPPY 9 YEARS!",
+     "von": "S22~bow-0.2",
+     "bis": 42.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S22~bow-0.3",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "isst",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S23~happy-0.2",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRUNCH!",
+     "von": "S23~ate-0.1",
+     "bis": 45.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alt",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S24~nine-0.1",
+     "dauer": 1.2,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLEEEH!!!",
+     "von": "S24~old-0.3",
+     "bis": 46.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hasst",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.3,
+      0,
+      2.9
+     ],
+     "ausdruck": "genervt",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kraehenkram",
+     "pos": [
+      0.75,
+      0,
+      -0.3
+     ],
+     "offen": 0,
+     "art": "steckkraehe",
+     "groesse": 0.66,
+     "schrift": "STILL MAD"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S25~hates-0.2",
+     "dauer": 1.3,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOU!!!",
+     "von": "S25~hates-0.1",
+     "bis": "S25.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       13.0
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schock",
+   "von": "S25.ende+0.6",
+   "ort": {
+    "name": "kraehenfeld"
+   },
+   "licht": "kraehtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkraehe",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 1,
+     "tut": "dreht",
+     "groesse": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ME?!",
+     "von": "S25.ende+0.7",
+     "bis": "S25.ende+1.7",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#9a90ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       4.8,
+       11.2
+      ],
+      "blick": [
+       1.3,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S25.ende+1.8",
+   "ort": {
+    "name": "kraehenstrasse"
+   },
+   "licht": "kraehtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STAAARE...",
+     "von": "S25.ende+1.9",
+     "bis": "S25.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

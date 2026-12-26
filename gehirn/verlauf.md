@@ -338,3 +338,5 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-26 09:14 UTC: Film 371-shrimp-town-2 geschickt.
 - 2026-12-26 09:27 UTC: Film 373-waterbear-town-1 geschickt.
 - 2026-12-26 09:28 UTC: Film 374-size-up geschickt.
+- 2026-12-26 09:38 UTC: Film 373-waterbear-town-2 geschickt.
+- 2026-12-26 09:42 UTC: Film 375-bowerbird-town-1 geschickt.
