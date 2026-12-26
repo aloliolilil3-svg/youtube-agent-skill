@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 213 · Requisit: 565 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 209 · Übergang: 5
+Stand: Ort: 215 · Requisit: 568 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 210 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1072,6 +1072,58 @@ Art: **außen** · Standardlicht: `sumpftag` · Aliase: `bombardier_back_street`
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `bauch` | true/false | `false` | im Krötenbauch |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `dornstrasse`
+
+Straße auf dem Rücken des Dornteufels: gelbe Haut mit rostroten Flecken, heller Weg, große helle Dornen am Rand, bunte Häuser, hinten Wüste. Mitte frei.
+
+Art: **außen** · Standardlicht: `dorntag` · Aliase: `thorny_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `dornwueste`
+
+Rote Sandwüste mit Dünen, runden Felsen und kleinen Büschen, große Wolken. Mitte frei.
+
+Art: **außen** · Standardlicht: `dorntag` · Aliase: `thorny_desert` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
 
 **Spots**
 
@@ -7558,6 +7610,29 @@ Riesige Wand aus Dornenranken mit wütenden Rosen, Blick +Z, Mitte = Ursprung. �
 | `farbe` | Farbe | `#c81f3f` | Rosen |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
 
+### `dorngeier`
+
+Riesiger lila Geier mit weißem Federkragen, Lätzchen und Gabel (etwa 4.5 breit, 6 hoch). tut: hungrig (Gabel, Schnabel auf) \| staunt (offen = Gabel fällt) \| redet \| fliegt \| salat (hält eine Schüssel Salat). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `thorny_vulture`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `hungrig` \\| `staunt` \\| `redet` \\| `fliegt` \\| `salat` | `hungrig` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+
+### `dornkram`
+
+Kram für die Dornteufel-Stadt: amt (falscher Kopf am Rednerpult; offen ab 0.5 = ein Auge geht auf; lebt = redet; orden = Medaille), plakat (Wahlplakat mit Bild, schrift mit \|), treppe (Bach fließt die Treppe hoch, Fisch springt), suppe (Teller am Boden, Suppe fließt nach oben), sandkopf (echter Kopf steckt im Sand; offen = kommt raus), lenkrad (Armaturenbrett mit großem Lenkrad), tafel (Schild, schrift mit \|). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `thorny_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `amt` \\| `plakat` \\| `treppe` \\| `suppe` \\| `sandkopf` \\| `lenkrad` \\| `tafel` | `amt` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `lebt` | true/false | `false` | falscher Kopf lebt |
+| `orden` | true/false | `false` | Medaille am Pult |
+| `schrift` | Text | `VOTE\|BUMP` | Text, Zeilen mit \| |
+
 ### `drachentor`
 
 Das lebendige Drachentor (9 m breit, 9 m hoch, Blick +Z): rote Säulen, zwei türkise Dächer, zwei große Türflügel mit Goldknöpfen, auf dem Balken zwei goldene Augen. art auge: oeffnen schlägt die Augen auf; art tor: Augen offen, oeffnen öffnet die Türen und goldenes Licht strahlt heraus. redet = die Türflügel klappern wie ein Mund. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `dragon_gate`
@@ -11714,6 +11789,18 @@ Riesiger Bombardierkäfer von der Seite (schaut nach rechts, etwa 7 breit, 5.5 h
 | `links` | true/false | `false` | schaut nach links |
 | `stadt` | true/false | `true` | Häuser |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
+### `stadtdorn`
+
+Riesiger Dornteufel mit Stadt auf dem Rücken (etwa 8 breit, 6.3 hoch): echter Kopf rechts unten mit Schal (Mitte etwa x 2.35, y 2.6), falscher Kopf mit Zylinder oben im Nacken (x 1, y 4.2). tut: steht \| geht (schaukelt) \| trinkt (Wasser läuft an der Haut hoch) \| redet (echter Kopf) \| beule (falscher Kopf redet). offen 0–1 = echter Kopf versteckt sich unten; lebt = falscher Kopf ist wach. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `thorny_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `geht` \\| `trinkt` \\| `redet` \\| `beule` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `beule` | `wach` \\| `froh` \\| `schock` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht der Beule, wenn sie lebt |
+| `lebt` | true/false | `false` | falscher Kopf lebt |
 
 ### `stadtechse`
 
@@ -17573,6 +17660,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `blattabend` | Partyabend im Baum: Orange und Violett. | – |
 | `blatttag` | Heller Sommertag im Baum: Himmelblau, warme Sonne. | – |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
+| `dorntag` | Klarer Wüstentag, blauer Himmel, klare Gesichter. | – |
 | `drachenregen` | Erster Regen: kühles, helles Blaugrün, alles frisch und satt. | – |
 | `dschungelabend` | Dschungel in der Dämmerung: Violett und Gold, spannend, gut lesbar. | – |
 | `dschungeltag` | Sonniger Dschungel: helles Türkis, warme Sonne, grüner Schimmer. | – |
