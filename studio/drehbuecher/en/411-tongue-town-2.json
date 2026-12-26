@@ -99,7 +99,7 @@
     {
      "typ": "anime_druckwelle",
      "von": 0.12,
-     "dauer": 0.86,
+     "dauer": 0.43,
      "pos": [
       0,
       0.3,
@@ -112,7 +112,7 @@
     {
      "typ": "anime_tempolinien",
      "von": 0.12,
-     "dauer": 0.7
+     "dauer": 0.43
     }
    ],
    "einstellungen": [
@@ -168,7 +168,7 @@
      "stil": "label",
      "text": "EVERYBODY?!",
      "von": "S01~are+0.05",
-     "bis": 1.77,
+     "bis": 1.86,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -176,7 +176,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S01~are+0.05",
-     "dauer": 0.68,
+     "dauer": 1.0,
      "pos": [
       0,
       0.3,
@@ -244,7 +244,7 @@
      "stil": "label",
      "text": "YUM?",
      "von": "S02~ants-0.1",
-     "bis": 3.82,
+     "bis": 4.39,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -306,7 +306,7 @@
      "stil": "label",
      "text": "BRRRRR!",
      "von": "S03~shaking-0.15",
-     "bis": 5.27,
+     "bis": 6.09,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -322,7 +322,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S03~shaking-0.15",
-     "dauer": 0.58,
+     "dauer": 1.0,
      "pos": [
       0,
       0.3,
@@ -335,7 +335,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S03~shaking-0.15",
-     "dauer": 0.58
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -358,71 +358,8 @@
    ]
   },
   {
-   "id": "bitte",
-   "von": "S04-0.1",
-   "ort": {
-    "name": "schuppenstrasse"
-   },
-   "licht": "kampfabend",
-   "figuren": {},
-   "requisiten": [
-    {
-     "id": "am",
-     "typ": "mantelameise",
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "offen": 0,
-     "art": "buergermeister",
-     "tut": "bettelt",
-     "miene": "traurig",
-     "ohnehut": true
-    }
-   ],
-   "effekte": [
-    {
-     "typ": "meme",
-     "stil": "label",
-     "text": "PLEEEASE!",
-     "von": "S04~please-0.05",
-     "bis": 7.02,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#ff8ac0"
-    },
-    {
-     "typ": "leuchtrand",
-     "von": "S04-0.1",
-     "dauer": 0.3,
-     "requisit": "am",
-     "farbe": "#ff4fb4",
-     "dicke": 0.07
-    }
-   ],
-   "einstellungen": [
-    {
-     "kamera": {
-      "pos": [
-       0,
-       3.4,
-       10.2
-      ],
-      "blick": [
-       0,
-       3.0,
-       0
-      ],
-      "fov": 50,
-      "bewegung": "ranfahren"
-     }
-    }
-   ]
-  },
-  {
    "id": "kiste",
-   "von": "S05-0.1",
+   "von": "S04-0.1",
    "ort": {
     "name": "schuppenstrasse"
    },
@@ -456,7 +393,7 @@
     {
      "wer": "mia",
      "was": "jubeln",
-     "von": "S05~costumes-0.1",
+     "von": "S04~costumes-0.1",
      "dauer": 0.9,
      "ausdruck": "jubel"
     }
@@ -466,8 +403,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "COSTUMES!",
-     "von": "S05~costumes-0.15",
-     "bis": 9.07,
+     "von": "S04~costumes-0.15",
+     "bis": 7.98,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -475,7 +412,7 @@
     {
      "typ": "oeffnen",
      "requisit": "wk",
-     "von": "S05~put-0.05",
+     "von": "S04~put-0.05",
      "dauer": 0.4,
      "weit": 1,
      "federn": false
@@ -502,7 +439,7 @@
   },
   {
    "id": "banane",
-   "von": "S06-0.1",
+   "von": "S05-0.1",
    "ort": {
     "name": "schuppenstrasse"
    },
@@ -528,8 +465,8 @@
      "typ": "meme",
      "stil": "system",
      "text": "BANANA",
-     "von": "S06~banana-0.15",
-     "bis": "S06~mailbox-0.6",
+     "von": "S05~banana-0.15",
+     "bis": "S05~mailbox-0.6",
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "COSTUME 1",
@@ -537,7 +474,7 @@
     },
     {
      "typ": "leuchtrand",
-     "von": "S06-0.1",
+     "von": "S05-0.1",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#4ad0ff",
@@ -565,7 +502,7 @@
   },
   {
    "id": "kasten",
-   "von": "S06~mailbox-0.5",
+   "von": "S05~mailbox-0.5",
    "ort": {
     "name": "schuppenstrasse"
    },
@@ -591,8 +528,8 @@
      "typ": "meme",
      "stil": "system",
      "text": "MAILBOX",
-     "von": "S06~mailbox-0.1",
-     "bis": "S06~three-0.2",
+     "von": "S05~mailbox-0.1",
+     "bis": "S05~three-0.2",
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "COSTUME 2",
@@ -600,7 +537,7 @@
     },
     {
      "typ": "leuchtrand",
-     "von": "S06~mailbox-0.5",
+     "von": "S05~mailbox-0.5",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#4ad0ff",
@@ -628,7 +565,7 @@
   },
   {
    "id": "onkel",
-   "von": "S06~three-0.1",
+   "von": "S05~three-0.1",
    "ort": {
     "name": "schuppenstrasse"
    },
@@ -654,8 +591,8 @@
      "typ": "meme",
      "stil": "system",
      "text": "UNCLE BOB",
-     "von": "S06~uncle-0.15",
-     "bis": 13.52,
+     "von": "S05~uncle-0.15",
+     "bis": 13.0,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "3 ANTS, 1 COAT",
@@ -663,7 +600,7 @@
     },
     {
      "typ": "leuchtrand",
-     "von": "S06~three-0.1",
+     "von": "S05~three-0.1",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#4ad0ff",
@@ -691,7 +628,7 @@
   },
   {
    "id": "riecht1",
-   "von": "S07-0.1",
+   "von": "S06-0.1",
    "ort": {
     "name": "pangowiese"
    },
@@ -730,15 +667,15 @@
      "typ": "meme",
      "stil": "label",
      "text": "SNIFF...",
-     "von": "S07~sniffed-0.1",
-     "bis": 15.27,
+     "von": "S06~sniffed-0.1",
+     "bis": 15.13,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#d8c0ff"
     },
     {
      "typ": "leuchtrand",
-     "von": "S07-0.1",
+     "von": "S06-0.1",
      "dauer": 0.3,
      "requisit": "pa",
      "farbe": "#ff4fb4",
@@ -746,7 +683,7 @@
     },
     {
      "typ": "leuchtrand",
-     "von": "S07-0.1",
+     "von": "S06-0.1",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#ff4fb4",
@@ -774,7 +711,7 @@
   },
   {
    "id": "riecht2",
-   "von": "S08-0.1",
+   "von": "S07-0.1",
    "ort": {
     "name": "pangowiese"
    },
@@ -813,15 +750,15 @@
      "typ": "meme",
      "stil": "label",
      "text": "SNIFF SNIFF...",
-     "von": "S08~sniffed-0.1",
-     "bis": 16.72,
+     "von": "S07~sniffed-0.1",
+     "bis": 16.63,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#d8c0ff"
     },
     {
      "typ": "leuchtrand",
-     "von": "S08-0.1",
+     "von": "S07-0.1",
      "dauer": 0.3,
      "requisit": "pa",
      "farbe": "#ff4fb4",
@@ -829,7 +766,7 @@
     },
     {
      "typ": "leuchtrand",
-     "von": "S08-0.1",
+     "von": "S07-0.1",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#ff4fb4",
@@ -837,7 +774,7 @@
     },
     {
      "typ": "anime_druckwelle",
-     "von": "S08~sniffed-0.1",
+     "von": "S07~sniffed-0.1",
      "dauer": 1.0,
      "pos": [
       0,
@@ -870,7 +807,7 @@
   },
   {
    "id": "zunge",
-   "von": "S09-0.1",
+   "von": "S08-0.1",
    "ort": {
     "name": "pangowiese"
    },
@@ -895,8 +832,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "WHOOOSH!",
-     "von": "S09~shot-0.1",
-     "bis": "S09~grabbed-0.15",
+     "von": "S08~shot-0.1",
+     "bis": "S08~grabbed-0.15",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
@@ -904,14 +841,14 @@
     {
      "typ": "oeffnen",
      "requisit": "pa",
-     "von": "S09~shot-0.05",
+     "von": "S08~shot-0.05",
      "dauer": 0.35,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "leuchtrand",
-     "von": "S09-0.1",
+     "von": "S08-0.1",
      "dauer": 0.3,
      "requisit": "pa",
      "farbe": "#ff2a50",
@@ -919,8 +856,8 @@
     },
     {
      "typ": "anime_druckwelle",
-     "von": "S09~shot-0.1",
-     "dauer": 0.88,
+     "von": "S08~shot-0.1",
+     "dauer": 0.8,
      "pos": [
       0,
       0.3,
@@ -932,7 +869,7 @@
     },
     {
      "typ": "anime_tempolinien",
-     "von": "S09~shot-0.1",
+     "von": "S08~shot-0.1",
      "dauer": 0.7
     }
    ],
@@ -957,7 +894,7 @@
   },
   {
    "id": "gepackt",
-   "von": "S09~grabbed-0.1",
+   "von": "S08~grabbed-0.1",
    "ort": {
     "name": "zungenbahn",
     "faehrt": true
@@ -985,15 +922,15 @@
      "typ": "meme",
      "stil": "label",
      "text": "NOT THE MAYOR!",
-     "von": "S09~mayor-0.2",
-     "bis": 19.67,
+     "von": "S08~mayor-0.2",
+     "bis": 19.4,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
     },
     {
      "typ": "leuchtrand",
-     "von": "S09~grabbed-0.1",
+     "von": "S08~grabbed-0.1",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#ff2a50",
@@ -1001,8 +938,8 @@
     },
     {
      "typ": "anime_druckwelle",
-     "von": "S09~mayor-0.2",
-     "dauer": 0.63,
+     "von": "S08~mayor-0.2",
+     "dauer": 0.85,
      "pos": [
       0,
       0.3,
@@ -1034,7 +971,7 @@
   },
   {
    "id": "singt",
-   "von": "S10-0.1",
+   "von": "S09-0.1",
    "ort": {
     "name": "zungenbahn"
    },
@@ -1069,7 +1006,7 @@
     {
      "wer": "opa",
      "was": "winken",
-     "von": "S10~sang-0.2",
+     "von": "S09~sang-0.2",
      "dauer": 1.2,
      "ausdruck": "jubel"
     }
@@ -1079,16 +1016,16 @@
      "typ": "meme",
      "stil": "label",
      "text": "LA LA LAAA!",
-     "von": "S10~sang-0.1",
-     "bis": "S10~funeral-0.25",
+     "von": "S09~sang-0.1",
+     "bis": "S09~funeral-0.25",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffc83a"
     },
     {
      "typ": "anime_druckwelle",
-     "von": "S10~sang-0.1",
-     "dauer": 0.78,
+     "von": "S09~sang-0.1",
+     "dauer": 0.49,
      "pos": [
       0,
       0.3,
@@ -1100,8 +1037,8 @@
     },
     {
      "typ": "anime_tempolinien",
-     "von": "S10~sang-0.1",
-     "dauer": 0.7
+     "von": "S09~sang-0.1",
+     "dauer": 0.49
     }
    ],
    "einstellungen": [
@@ -1125,7 +1062,7 @@
   },
   {
    "id": "trauer",
-   "von": "S10~funeral-0.2",
+   "von": "S09~funeral-0.2",
    "ort": {
     "name": "schuppenstrasse"
    },
@@ -1149,8 +1086,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "*SOB*",
-     "von": "S10~everybody-0.05",
-     "bis": 22.32,
+     "von": "S09~everybody-0.05",
+     "bis": 22.54,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -1177,7 +1114,7 @@
   },
   {
    "id": "zurueck",
-   "von": "S11-0.1",
+   "von": "S10-0.1",
    "ort": {
     "name": "schuppenstrasse"
    },
@@ -1202,15 +1139,15 @@
      "typ": "meme",
      "stil": "label",
      "text": "...HI!",
-     "von": "S11~mayor-0.05",
-     "bis": "S11~suitcase-0.15",
+     "von": "S10~mayor-0.05",
+     "bis": "S10~suitcase-0.15",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#a8f05a"
     },
     {
      "typ": "leuchtrand",
-     "von": "S11-0.1",
+     "von": "S10-0.1",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#4ad0ff",
@@ -1238,7 +1175,7 @@
   },
   {
    "id": "braun",
-   "von": "S11~suitcase-0.1",
+   "von": "S10~suitcase-0.1",
    "ort": {
     "name": "schuppenstrasse"
    },
@@ -1264,15 +1201,15 @@
      "typ": "meme",
      "stil": "label",
      "text": "A SUNTAN?!",
-     "von": "S11~suntan-0.2",
-     "bis": 26.47,
+     "von": "S10~suntan-0.2",
+     "bis": 26.36,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
     },
     {
      "typ": "leuchtrand",
-     "von": "S11~suitcase-0.1",
+     "von": "S10~suitcase-0.1",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#4ad0ff",
@@ -1300,7 +1237,7 @@
   },
   {
    "id": "frage",
-   "von": "S12-0.1",
+   "von": "S11-0.1",
    "ort": {
     "name": "schuppenstrasse"
    },
@@ -1336,7 +1273,7 @@
     {
      "wer": "mia",
      "was": "schulterzucken",
-     "von": "S12~asked",
+     "von": "S11~asked",
      "dauer": 1.2,
      "ausdruck": "verwirrt"
     }
@@ -1346,15 +1283,15 @@
      "typ": "meme",
      "stil": "label",
      "text": "YOU ARE ALIVE?",
-     "von": "S12~eat-0.3",
-     "bis": 28.52,
+     "von": "S11~eat-0.3",
+     "bis": 28.49,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
     },
     {
      "typ": "leuchtrand",
-     "von": "S12-0.1",
+     "von": "S11-0.1",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#4ad0ff",
@@ -1382,7 +1319,7 @@
   },
   {
    "id": "strand",
-   "von": "S13-0.1",
+   "von": "S12-0.1",
    "ort": {
     "name": "pangowiese",
     "strand": true
@@ -1409,15 +1346,15 @@
      "typ": "meme",
      "stil": "label",
      "text": "WOOHOO!",
-     "von": "S13~beach-0.2",
-     "bis": 31.17,
+     "von": "S12~beach-0.2",
+     "bis": 31.4,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
     },
     {
      "typ": "leuchtrand",
-     "von": "S13-0.1",
+     "von": "S12-0.1",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#4ad0ff",
@@ -1425,8 +1362,8 @@
     },
     {
      "typ": "anime_druckwelle",
-     "von": "S13~beach-0.2",
-     "dauer": 0.63,
+     "von": "S12~beach-0.2",
+     "dauer": 0.96,
      "pos": [
       0,
       0.3,
@@ -1458,7 +1395,7 @@
   },
   {
    "id": "echt",
-   "von": "S14-0.1",
+   "von": "S13-0.1",
    "ort": {
     "name": "pangowiese"
    },
@@ -1483,8 +1420,8 @@
      "typ": "meme",
      "stil": "system",
      "text": "REAL FACT",
-     "von": "S14~real-0.05",
-     "bis": 32.62,
+     "von": "S13~real-0.05",
+     "bis": 33.54,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "100 % TRUE",
@@ -1492,7 +1429,7 @@
     },
     {
      "typ": "leuchtrand",
-     "von": "S14-0.1",
+     "von": "S13-0.1",
      "dauer": 0.3,
      "requisit": "pa",
      "farbe": "#4ad0ff",
@@ -1520,7 +1457,7 @@
   },
   {
    "id": "faehrt",
-   "von": "S15-0.1",
+   "von": "S14-0.1",
    "ort": {
     "name": "pangowiese",
     "laeuft": true
@@ -1546,15 +1483,15 @@
      "typ": "meme",
      "stil": "label",
      "text": "BEEP BEEP!",
-     "von": "S15~drives-0.1",
-     "bis": 34.37,
+     "von": "S14~drives-0.1",
+     "bis": 35.45,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffc83a"
     },
     {
      "typ": "leuchtrand",
-     "von": "S15-0.1",
+     "von": "S14-0.1",
      "dauer": 0.3,
      "requisit": "pa",
      "farbe": "#4ad0ff",
@@ -1582,7 +1519,7 @@
   },
   {
    "id": "licht",
-   "von": "S16-0.1",
+   "von": "S15-0.1",
    "ort": {
     "name": "pangowiese"
    },
@@ -1608,8 +1545,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "CLICK.",
-     "von": "S16~lit-0.1",
-     "bis": 37.02,
+     "von": "S15~lit-0.1",
+     "bis": 37.4,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1617,14 +1554,14 @@
     {
      "typ": "oeffnen",
      "requisit": "pa",
-     "von": "S16~lit-0.1",
+     "von": "S15~lit-0.1",
      "dauer": 0.45,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "leuchtrand",
-     "von": "S16-0.1",
+     "von": "S15-0.1",
      "dauer": 0.3,
      "requisit": "pa",
      "farbe": "#38e0ff",
@@ -1652,7 +1589,7 @@
   },
   {
    "id": "hut",
-   "von": "S17-0.1",
+   "von": "S16-0.1",
    "ort": {
     "name": "schuppenstrasse"
    },
@@ -1672,7 +1609,7 @@
     {
      "wer": "mia",
      "was": "schulterzucken",
-     "von": "S17~always-0.1",
+     "von": "S16~always-0.1",
      "dauer": 1.2,
      "ausdruck": "peinlich"
     }
@@ -1682,8 +1619,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "NOT A HAT?",
-     "von": "S17~hat-0.25",
-     "bis": 39.37,
+     "von": "S16~hat-0.25",
+     "bis": 39.31,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#d8c0ff"
@@ -1710,7 +1647,7 @@
   },
   {
    "id": "taxi",
-   "von": "S18-0.1",
+   "von": "S17-0.1",
    "ort": {
     "name": "schuppenstrasse",
     "licht": true
@@ -1735,8 +1672,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "WHAT?!?!",
-     "von": "S18~taxi-0.02",
-     "bis": 40.52,
+     "von": "S17~taxi-0.02",
+     "bis": 41.36,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1763,7 +1700,7 @@
   },
   {
    "id": "sitz",
-   "von": "S19-0.1",
+   "von": "S18-0.1",
    "ort": {
     "name": "zungenbahn"
    },
@@ -1799,8 +1736,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "TICK TICK TICK",
-     "von": "S19~seat-0.1",
-     "bis": 43.17,
+     "von": "S18~seat-0.1",
+     "bis": 44.16,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -1827,7 +1764,7 @@
   },
   {
    "id": "uhr",
-   "von": "S20-0.1",
+   "von": "S19-0.1",
    "ort": {
     "name": "zungenbahn"
    },
@@ -1851,8 +1788,8 @@
      "typ": "meme",
      "stil": "system",
      "text": "6 YEARS",
-     "von": "S20~six-0.1",
-     "bis": 45.22,
+     "von": "S19~six-0.1",
+     "bis": 46.12,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "METER RUNNING",
@@ -1880,7 +1817,7 @@
   },
   {
    "id": "dreht",
-   "von": "S21-0.1",
+   "von": "S20-0.1",
    "ort": {
     "name": "pangowiese"
    },
@@ -1906,8 +1843,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "HELLO, SIR.",
-     "von": "S21~smiled-0.35",
-     "bis": 47.27,
+     "von": "S20~smiled-0.35",
+     "bis": 48.58,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffc83a"
@@ -1915,14 +1852,14 @@
     {
      "typ": "oeffnen",
      "requisit": "pa",
-     "von": "S21~turned-0.05",
+     "von": "S20~turned-0.05",
      "dauer": 0.6,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "leuchtrand",
-     "von": "S21-0.1",
+     "von": "S20-0.1",
      "dauer": 0.3,
      "requisit": "pa",
      "farbe": "#ffb030",
@@ -1950,7 +1887,7 @@
   },
   {
    "id": "rechnung",
-   "von": "S22-0.1",
+   "von": "S21-0.1",
    "ort": {
     "name": "schuppenstrasse",
     "licht": true
@@ -1986,8 +1923,8 @@
      "typ": "meme",
      "stil": "system",
      "text": "$4,000,000",
-     "von": "S22~four-0.1",
-     "bis": 49.32,
+     "von": "S21~four-0.1",
+     "bis": 50.95,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "TOTAL",
@@ -1996,7 +1933,7 @@
     {
      "typ": "oeffnen",
      "requisit": "wk",
-     "von": "S22~will",
+     "von": "S21~will",
      "dauer": 0.9,
      "weit": 1,
      "federn": false
@@ -2023,7 +1960,7 @@
   },
   {
    "id": "weg",
-   "von": "S23-0.1",
+   "von": "S22-0.1",
    "ort": {
     "name": "schuppenstrasse",
     "licht": true
@@ -2052,15 +1989,15 @@
      "typ": "meme",
      "stil": "label",
      "text": "RUUUN!",
-     "von": "S23~ran-0.15",
-     "bis": 51.07,
+     "von": "S22~ran-0.15",
+     "bis": 52.44,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
     },
     {
      "typ": "leuchtrand",
-     "von": "S23-0.1",
+     "von": "S22-0.1",
      "dauer": 0.3,
      "requisit": "am",
      "farbe": "#ff2a50",
@@ -2088,7 +2025,7 @@
   },
   {
    "id": "ausser",
-   "von": "S24-0.1",
+   "von": "S23-0.1",
    "ort": {
     "name": "zungenbahn"
    },
@@ -2124,8 +2061,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "...",
-     "von": "S24~except-0.05",
-     "bis": 52.22,
+     "von": "S23~except-0.05",
+     "bis": 54.11,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#d8c0ff"
@@ -2152,7 +2089,7 @@
   },
   {
    "id": "klebt",
-   "von": "S25-0.1",
+   "von": "S24-0.1",
    "ort": {
     "name": "zungenbahn"
    },
@@ -2187,7 +2124,7 @@
     {
      "wer": "opa",
      "was": "winken",
-     "von": "S25~still",
+     "von": "S24~still",
      "dauer": 1.2,
      "ausdruck": "peinlich"
     }
@@ -2197,8 +2134,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "*SQUELCH*",
-     "von": "S25~stuck-0.1",
-     "bis": "S25.ende+0.35",
+     "von": "S24~stuck-0.1",
+     "bis": "S24.ende+0.35",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
@@ -2225,7 +2162,7 @@
   },
   {
    "id": "schluss",
-   "von": "S25.ende+0.45",
+   "von": "S24.ende+0.45",
    "ort": {
     "name": "zungenbahn"
    },
@@ -2272,7 +2209,7 @@
     {
      "wer": "opa",
      "was": "schulterzucken",
-     "von": "S25.ende+0.8",
+     "von": "S24.ende+0.8",
      "dauer": 1.4,
      "ausdruck": "unschuldig"
     }
@@ -2282,8 +2219,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "DO YOU TAKE BUTTONS?",
-     "von": "S25.ende+0.9",
-     "bis": "S25.ende+3.2",
+     "von": "S24.ende+0.9",
+     "bis": "S24.ende+3.2",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"

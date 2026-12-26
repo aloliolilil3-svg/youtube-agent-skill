@@ -1,6 +1,8 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 414 (Ball, acht Welten) und 407 (Nacktmull, beide Teile) geschickt. Nächstes Tier: 409 (Kragenechse, Stimmen).
+**Stand 26.12.:** bis 416 (Ball, Lied erraten) und 409 (Kragenechse, beide Teile, erster Film im Kampf-Look) geschickt. Nächstes Tier: 411 (Schuppentier, wird gerechnet), danach 413 (Fetzenfisch).
+
+**★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
