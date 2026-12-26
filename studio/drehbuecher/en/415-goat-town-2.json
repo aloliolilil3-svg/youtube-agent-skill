@@ -112,7 +112,7 @@
     {
      "typ": "anime_druckwelle",
      "von": 0.1,
-     "dauer": 1.0,
+     "dauer": 0.94,
      "pos": [
       0,
       0.3,
@@ -181,7 +181,7 @@
      "stil": "label",
      "text": "A BEAR?!",
      "von": "S01~bear-0.15",
-     "bis": 2.67,
+     "bis": 2.76,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -189,7 +189,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S01~bear-0.15",
-     "dauer": 0.58,
+     "dauer": 1.0,
      "pos": [
       0,
       0.3,
@@ -248,7 +248,7 @@
      "stil": "system",
      "text": "BUTTERFLIES",
      "von": "S02~scared-0.1",
-     "bis": 4.72,
+     "bis": 4.87,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "SCARED OF",
@@ -311,7 +311,7 @@
      "stil": "label",
      "text": "ROAAAR!",
      "von": "S03~roared-0.15",
-     "bis": 5.87,
+     "bis": 6.46,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -327,7 +327,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S03~roared-0.15",
-     "dauer": 0.58,
+     "dauer": 1.0,
      "pos": [
       0,
       0.3,
@@ -340,7 +340,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S03~roared-0.15",
-     "dauer": 0.58
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -396,7 +396,7 @@
      "stil": "label",
      "text": "POP?",
      "von": "S04~pop-0.03",
-     "bis": 7.02,
+     "bis": 7.74,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -448,7 +448,7 @@
      "id": "ge",
      "typ": "boxgegner",
      "pos": [
-      -3.0,
+      -2.55,
       0,
       1.2
      ],
@@ -465,7 +465,7 @@
      "stil": "label",
      "text": "TIMBERRR!",
      "von": "S05~fell-0.1",
-     "bis": 9.67,
+     "bis": 10.57,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -520,12 +520,12 @@
     {
      "kamera": {
       "pos": [
-       -0.2,
+       0.15,
        4.9,
-       21.6
+       22.4
       ],
       "blick": [
-       -0.2,
+       0.15,
        3.6,
        0
       ],
@@ -565,7 +565,7 @@
      "stil": "system",
      "text": "GOAT 1 : 0 BEAR",
      "von": "S06~won-0.15",
-     "bis": 10.52,
+     "bis": 11.71,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "WINNER",
@@ -628,7 +628,7 @@
      "stil": "label",
      "text": "BULL",
      "von": "S07~bull-0.15",
-     "bis": 11.97,
+     "bis": 13.29,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -637,7 +637,7 @@
      "typ": "oeffnen",
      "requisit": "ge",
      "von": "S07~came-0.05",
-     "dauer": 1.08,
+     "dauer": 1.1,
      "weit": 0.55,
      "federn": false
     },
@@ -708,7 +708,7 @@
      "stil": "label",
      "text": "BONK",
      "von": "S09~fell+0.1",
-     "bis": 13.67,
+     "bis": 15.36,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -752,12 +752,12 @@
     {
      "kamera": {
       "pos": [
-       0.1,
+       -0.3,
        5.3,
-       19.6
+       20.8
       ],
       "blick": [
-       0.1,
+       -0.3,
        4.0,
        0
       ],
@@ -811,7 +811,7 @@
      "stil": "label",
      "text": "OOPS.",
      "von": "S10~tripped-0.1",
-     "bis": 15.12,
+     "bis": 16.98,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -889,7 +889,7 @@
      "stil": "system",
      "text": "ROBOT 9000",
      "von": "S11~robot-0.2",
-     "bis": 16.57,
+     "bis": 18.48,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "NEW CHALLENGER",
@@ -950,7 +950,7 @@
      "id": "ge",
      "typ": "boxgegner",
      "pos": [
-      -3.0,
+      -2.55,
       0,
       1.2
      ],
@@ -967,7 +967,7 @@
      "stil": "label",
      "text": "POP!",
      "von": "S12~pop-0.05",
-     "bis": 17.12,
+     "bis": 19.29,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -984,7 +984,7 @@
      "typ": "oeffnen",
      "requisit": "ge",
      "von": "S12~pop+0.26",
-     "dauer": 0.17,
+     "dauer": 0.2,
      "weit": 1,
      "federn": false
     },
@@ -1007,7 +1007,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S12~pop-0.05",
-     "dauer": 0.48,
+     "dauer": 0.74,
      "pos": [
       0,
       0.3,
@@ -1022,12 +1022,12 @@
     {
      "kamera": {
       "pos": [
-       -0.2,
+       0.15,
        4.9,
-       21.6
+       22.4
       ],
       "blick": [
-       -0.2,
+       0.15,
        3.6,
        0
       ],
@@ -1061,15 +1061,15 @@
      "id": "ge",
      "typ": "boxgegner",
      "pos": [
-      0.8,
+      0.62,
       0,
-      1.4
+      1.2
      ],
      "offen": 0,
      "art": "roboter",
      "tut": "tisch",
      "miene": "traurig",
-     "groesse": 0.36
+     "groesse": 0.29
     }
    ],
    "aktionen": [
@@ -1087,7 +1087,7 @@
      "stil": "label",
      "text": "NICE TABLE",
      "von": "S13~table-0.2",
-     "bis": 18.87,
+     "bis": 21.16,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#a8f05a"
@@ -1098,7 +1098,7 @@
      "dauer": 0.3,
      "requisit": "ge",
      "farbe": "#4ad0ff",
-     "dicke": 0.042
+     "dicke": 0.03769615364994153
     }
    ],
    "einstellungen": [
@@ -1148,7 +1148,7 @@
      "stil": "system",
      "text": "THE FINAL",
      "von": "S14~final-0.3",
-     "bis": 21.22,
+     "bis": 22.77,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "GOAT 3 : 0",
@@ -1219,7 +1219,7 @@
      "stil": "label",
      "text": "BUTTERFLY",
      "von": "S15~butterfly-0.05",
-     "bis": 23.27,
+     "bis": 25.64,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
@@ -1277,7 +1277,7 @@
      "stil": "label",
      "text": "OH NO.",
      "von": "S16~no-0.15",
-     "bis": 24.12,
+     "bis": 27.12,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -1344,7 +1344,7 @@
      "stil": "label",
      "text": "BOOP",
      "von": "S17~nose-0.2",
-     "bis": 25.87,
+     "bis": 29.16,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
@@ -1428,7 +1428,7 @@
      "stil": "label",
      "text": "SHE IS STANDING!",
      "von": "S18~not-0.1",
-     "bis": 27.62,
+     "bis": 30.58,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -1513,7 +1513,7 @@
      "stil": "system",
      "text": "BRAVE: LEVEL 100",
      "von": "S19~brave-0.2",
-     "bis": 29.07,
+     "bis": 32.64,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "LEVEL UP",
@@ -1589,7 +1589,7 @@
      "stil": "label",
      "text": "POP?!",
      "von": "S20~pop-0.03",
-     "bis": 30.52,
+     "bis": 34.37,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1643,7 +1643,7 @@
      "stil": "label",
      "text": "NOOOO!",
      "von": "S21~fell-0.1",
-     "bis": 31.67,
+     "bis": 35.74,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1667,7 +1667,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S21~fell-0.1",
-     "dauer": 0.83,
+     "dauer": 1.0,
      "pos": [
       0,
       0.3,
@@ -1744,7 +1744,7 @@
      "stil": "label",
      "text": "ONE STEP",
      "von": "S22~moved-0.15",
-     "bis": 34.02,
+     "bis": 37.82,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
@@ -1821,8 +1821,8 @@
      "typ": "meme",
      "stil": "system",
      "text": "GOAT: K.O.",
-     "von": "S23~lost-0.2",
-     "bis": 34.87,
+     "von": "S23-0.1",
+     "bis": 38.77,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "GAME OVER",
@@ -1890,7 +1890,7 @@
      "stil": "label",
      "text": "WAIT A SECOND...",
      "von": "S24~behind-0.2",
-     "bis": 36.32,
+     "bis": 40.19,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#d8c0ff"
@@ -1964,7 +1964,7 @@
      "stil": "label",
      "text": "BALLOON + NEEDLE",
      "von": "S25~balloon-0.05",
-     "bis": 39.27,
+     "bis": 43.17,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#ffd34d"
@@ -2031,7 +2031,7 @@
      "stil": "label",
      "text": "IT WAS YOU?!",
      "von": "S26~you-0.1",
-     "bis": 41.32,
+     "bis": 45.05,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -2117,7 +2117,7 @@
      "stil": "label",
      "text": "NO.",
      "von": "S27~no-0.1",
-     "bis": 42.47,
+     "bis": 46.25,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -2198,7 +2198,7 @@
      "stil": "label",
      "text": "POP!!!",
      "von": "S28~popped-0.02",
-     "bis": 44.22,
+     "bis": 48.19,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -2207,7 +2207,7 @@
      "typ": "oeffnen",
      "requisit": "sk",
      "von": "S28~popped-0.32",
-     "dauer": 0.75,
+     "dauer": 0.8,
      "weit": 1,
      "federn": false
     },
@@ -2273,7 +2273,7 @@
      "stil": "label",
      "text": "TIMBERRR!",
      "von": "S29~fell-0.1",
-     "bis": 45.67,
+     "bis": 49.78,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -2281,7 +2281,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S29~fell-0.1",
-     "dauer": 0.83,
+     "dauer": 0.98,
      "pos": [
       0,
       0.3,
@@ -2342,7 +2342,7 @@
      "stil": "label",
      "text": "HE IS FINE",
      "von": "S30~fine-0.2",
-     "bis": 46.82,
+     "bis": 50.95,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#a8f05a"
