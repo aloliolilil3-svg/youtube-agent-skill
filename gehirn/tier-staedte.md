@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 07:15 UTC:** bis 359 Schützenfisch und 361 Wombat Teil 1 geschickt und im Ordner; 361 Teil 2 rechnet; 363 Krabbe: Bausteine und Drehbücher fertig, Stimmen laufen; nächste Nummern 362 (Ball), 365 (Tier).
+**Stand 26.12., 07:25 UTC:** bis 361 Wombat alles geschickt und im Ordner; 363 Krabbe: beide Teile rechnen; nächste Nummern 364 (Ball), 365 (Tier).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -175,3 +175,11 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Opa ist jetzt ein Hut. Die Krake will uns nicht fressen, sie fragt: „Where did you get that hat?“ Alle wollen einen Opa, am Ende tragen die Babys Bärte. Neues Heft: „CRABS ARE IN“ – ein Wal setzt unseren Planeten als Hut auf.
 - Versteckte Hinweise: Das Modeheft liegt schon früh in Teil 1 im Bild; unten auf dem Titelblatt steht klein „NEXT: HATS!“ – in Teil 2 wird Opa zum Hut.
 - Eigener Look: buttergelbe, runde Krabbe mit blau-weiß geringelten Beinen und pinker Federboa; Krake orange mit weißen Punkten und spitzer Sonnenbrille; nicht wie Tamatoa, Sebastian, Mr. Krabs oder Ursula.
+
+## Leierschwanz (365)
+- Macht fremde Geräusche nach; in freier Natur vor allem andere Vögel, in Zoos sind Kamera, Autoalarm und Babyweinen belegt ([Audubon](https://www.audubon.org/magazine/lyrebird), [The Conversation](https://theconversation.com/lyrebirds-mimicking-chainsaws-fact-or-lie-22529), [IFLScience](https://www.iflscience.com/plants-and-animals/lyrebird-at-australian-zoo-perfectly-mimics-a-crying-baby-and-its-uncanny/)).
+- Will die Dame beim Tanz gehen, macht das Männchen einen ganzen aufgeregten Vogelschwarm nach, als wäre Gefahr da ([Cornell](https://news.cornell.edu/node/321075), [EurekAlert](https://www.eurekalert.org/news-releases/914740)); vermutlich bleibt sie deshalb.
+- Teil 1: Niemand traut mehr seinen Ohren (Schulglocke um Mitternacht, elfmal Eiswagen). Nur Opa bleibt ruhig: „Occupied“ aus dem Bad. Nachts ruft draußen meine eigene Stimme: „Let me in.“
+- Teil 2: Der Planet übte nur für sein Date. Alle rennen ins Bad: leer. Postkarte, neun Jahre alt: Opa ist am Strand. „Occupied“ kam vom Planeten. Dann klingelt es – der echte Opa – und keiner macht auf (= Anfang von Teil 1).
+- Versteckter Hinweis: Opa ist in Teil 1 nie zu sehen, nur die Badtür; darunter liegen neun Jahre Zeitungen.
+- Eigener Look: zimtrot mit cremefarbenem Bauch, silberner Leier-Schwanz mit dunkelblauen Streifen, mintgrüner Punkte-Schal; die Dame hellblau mit gelber Baskenmütze.
