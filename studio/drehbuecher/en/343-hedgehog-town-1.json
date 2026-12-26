@@ -1,0 +1,2001 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Town Just Rolled Up 🦔 Part 1",
+ "geschichte": "en/343-hedgehog-town-1",
+ "zufall": 3431,
+ "figuren": {
+  "ida": {
+   "name": "Ida",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "flechtzopf",
+   "haarfarbe": "#c8502a",
+   "oberteil": "#ffd23a",
+   "hose": "#36a8f0",
+   "schuhe": "#ff5a7a",
+   "motiv": "mond",
+   "motivfarbe": "#8a5af0"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#8a5af0",
+   "hose": "#4a3a2a",
+   "extras": [
+    "bart"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#2a1c18"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#e4e0f0",
+   "oberteil": "#36c88a",
+   "unterteil": "rock",
+   "hose": "#ff8a3a",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#e8304a",
+   "schuhe": "#5a3a8a"
+  },
+  "bob": {
+   "name": "Neighbor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "topfschnitt",
+   "haarfarbe": "#2a1c18",
+   "oberteil": "#ff9ac8",
+   "hose": "#ffffff",
+   "schuhe": "#ffffff",
+   "motiv": "punkte",
+   "motivfarbe": "#ffffff",
+   "aermel": "lang"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -0.2,
+      0,
+      0
+     ],
+     "offen": 1,
+     "seite": 35,
+     "kugel": true,
+     "rollt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!",
+     "von": 0.05,
+     "bis": 0.85,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       4.1,
+       16.4
+      ],
+      "blick": [
+       0.3,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 0.9,
+   "ort": {
+    "name": "igelstrasse",
+    "umgedreht": true
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.66,
+      0,
+      2.9
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "springen",
+     "von": 0.92,
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": 0.92,
+     "dauer": 1.3,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE ARE ROLLING!",
+     "von": "S01~town-0.1",
+     "bis": 2.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leben",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -0.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 35
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HOME",
+     "von": "S02~live-0.1",
+     "bis": 4.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       4.1,
+       17.0
+      ],
+      "blick": [
+       0.3,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kugel",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -0.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 40,
+     "miene": "schock",
+     "kugel": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOO!",
+     "von": "S03~scared-0.2",
+     "bis": "S03~turns-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POOF!",
+     "von": "S03~ball-0.15",
+     "bis": 7.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S03~turns",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       4.1,
+       16.6
+      ],
+      "blick": [
+       0.3,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "igelstrasse",
+    "umgedreht": true
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.66,
+      0,
+      2.9
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "umschauen",
+     "von": "S04~floor-0.1",
+     "dauer": 1.4,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "oma",
+     "was": "umschauen",
+     "von": "S04~floor",
+     "dauer": 1.4,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UPSIDE DOWN",
+     "von": "S04~ceiling-0.3",
+     "bis": 9.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       12.0
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wanne",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "igelstrasse"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "bob": {
+     "pos": [
+      0,
+      0.62,
+      1.6
+     ],
+     "ausdruck": "froh",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "igelkram",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "wanne"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bob",
+     "was": "winken",
+     "von": "S05~bathtub-0.3",
+     "dauer": 1.2,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LALALA",
+     "von": "S05~bathtub-0.2",
+     "bis": 11.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kueche",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "igelstrasse",
+    "umgedreht": true
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "bob": {
+     "pos": [
+      0.55,
+      0.62,
+      1.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "ida": {
+     "pos": [
+      -1.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "genervt",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "igelkram",
+     "pos": [
+      0.55,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "wanne",
+     "groesse": 0.95
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bob",
+     "was": "winken",
+     "von": "S06~kitchen-0.4",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    },
+    {
+     "wer": "ida",
+     "was": "facepalm",
+     "von": "S06~kitchen-0.1",
+     "dauer": 1.2,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...HI.",
+     "von": "S06~kitchen-0.2",
+     "bis": 13.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stachel",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -1.2,
+      -0.2,
+      1.4
+     ],
+     "offen": 0,
+     "seite": 20,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO POINTY!",
+     "von": "S07~thousands-0.1",
+     "bis": 15.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       4.4,
+       13.6
+      ],
+      "blick": [
+       -0.6,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waesche",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "igelstrasse"
+   },
+   "licht": "igeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "igelkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "waesche"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PRACTICAL!",
+     "von": "S08~laundry-0.2",
+     "bis": 17.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rad",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "igelstrasse"
+   },
+   "licht": "igeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "igelkram",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "rad"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIKE RACK",
+     "von": "S09~bikes-0.2",
+     "bis": 19.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "igelstrasse"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      1.0,
+      1.6
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "igelkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "haken"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S10-0.05",
+     "dauer": 1.4,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN",
+     "von": "S10~Grandpa-0.1",
+     "bis": 19.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "party",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "igelstrasse"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "ida": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "igelkram",
+     "pos": [
+      0,
+      0.3,
+      1.2
+     ],
+     "offen": 0,
+     "art": "ballons"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "jubeln",
+     "von": "S11~birthday-0.2",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PARTY!",
+     "von": "S11~birthday-0.1",
+     "bis": 22.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "platz",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "igelstrasse"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "ida": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "igelkram",
+     "pos": [
+      0,
+      0.3,
+      1.2
+     ],
+     "offen": 0,
+     "art": "ballons"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "angstsprung",
+     "von": "S12",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BANG BANG BANG",
+     "von": "S12~lasted-0.05",
+     "bis": 23.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S12-0.02",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kaut",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -1.0,
+      -0.4,
+      1.4
+     ],
+     "offen": 0,
+     "seite": 58,
+     "miene": "froh",
+     "kaut": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF SNIFF",
+     "von": "S13~smell-0.4",
+     "bis": "S13~chews-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MUNCH",
+     "von": "S13~chews-0.05",
+     "bis": 26.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.0,
+       14.0
+      ],
+      "blick": [
+       0.1,
+       2.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaum",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "igelstrasse"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -1.2,
+      0,
+      2.6
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "igelkram",
+     "pos": [
+      0.45,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "schaum",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S14~foam-0.3",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOAM?",
+     "von": "S14~foam-0.15",
+     "bis": 28.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spuck",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -0.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 35,
+     "miene": "stolz",
+     "schaum": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPLAT!",
+     "von": "S15~spits-0.05",
+     "bis": "S15~back-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT'S US!",
+     "von": "S15~back-0.05",
+     "bis": 31.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       4.1,
+       16.8
+      ],
+      "blick": [
+       0.3,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -1.0,
+      -0.4,
+      1.4
+     ],
+     "offen": 0,
+     "seite": 66,
+     "miene": "froh",
+     "schaum": true,
+     "kaut": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S16-0.02",
+     "bis": 32.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.0,
+       14.0
+      ],
+      "blick": [
+       0.1,
+       2.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "forscher",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "igelstrasse",
+    "schaum": "#ffffff"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "bob": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bob",
+     "was": "schulterzucken",
+     "von": "S17~scientists-0.3",
+     "dauer": 1.5,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "???",
+     "von": "S17~know-0.2",
+     "bis": 34.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "minze",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -1.15,
+      0,
+      2.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "igelkram",
+     "pos": [
+      0.5,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "minze",
+     "groesse": 0.95
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "nicken",
+     "von": "S18~found-0.1",
+     "dauer": 1.2,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONDAY",
+     "von": "S18-0.02",
+     "bis": 36.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8af0b8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "best",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "igelstrasse",
+    "schaum": "#b8f8d8"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.66,
+      0,
+      2.9
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "jubeln",
+     "von": "S19-0.05",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S19+0.05",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO FRESH!",
+     "von": "S19~day-0.1",
+     "bis": 37.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8af0b8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socke",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.2,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "igelkram",
+     "pos": [
+      0.45,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "socke",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopf_kratzen",
+     "von": "S20~sock-0.3",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TUESDAY",
+     "von": "S20-0.02",
+     "bis": "S20~sock-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8d85a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY SOCK!",
+     "von": "S20~sock",
+     "bis": 39.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "igelstrasse",
+    "schaum": "#c8d85a"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    },
+    "bob": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "panikarme",
+     "von": "S21-0.02",
+     "dauer": 1.6,
+     "ausdruck": "ekel"
+    },
+    {
+     "wer": "bob",
+     "was": "umfallen",
+     "von": "S21~week-0.2",
+     "dauer": 1.2,
+     "ausdruck": "ko"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EWWWWW!",
+     "von": "S21~moved-0.1",
+     "bis": 41.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#c8d85a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heute",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -1.0,
+      -0.4,
+      1.4
+     ],
+     "offen": 0,
+     "seite": 60,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF...?",
+     "von": "S22~smelled-0.1",
+     "bis": 43.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.0,
+       14.2
+      ],
+      "blick": [
+       0.1,
+       2.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "igelstrasse"
+   },
+   "licht": "igeltag",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.66,
+      0,
+      2.9
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "umschauen",
+     "von": "S23~chew-0.3",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    },
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S23~chew-0.1",
+     "dauer": 1.2,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO FOAM?",
+     "von": "S23~chew-0.1",
+     "bis": 45.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "starr",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -1.2,
+      -0.8,
+      2.0
+     ],
+     "offen": 0,
+     "seite": 70,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S24~stared-0.05",
+     "bis": 46.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       3.9,
+       13.0
+      ],
+      "blick": [
+       -0.1,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rot",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -1.2,
+      -0.8,
+      2.0
+     ],
+     "offen": 0,
+     "seite": 66,
+     "miene": "wach",
+     "rot": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH MY...",
+     "von": "S25~blushed-0.2",
+     "bis": 47.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S25~then",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       3.9,
+       13.0
+      ],
+      "blick": [
+       -0.1,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebe",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtigel",
+     "pos": [
+      -0.2,
+      0,
+      0
+     ],
+     "offen": 1,
+     "seite": 50,
+     "miene": "verliebt",
+     "rot": true,
+     "tanzt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOVE!",
+     "von": "S26~love-0.2",
+     "bis": 49.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a9a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       4.1,
+       17.0
+      ],
+      "blick": [
+       0.3,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "buerste",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "igelwiese"
+   },
+   "licht": "igelabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gb",
+     "typ": "stadtbuerste",
+     "pos": [
+      0.35,
+      0,
+      0.4
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT. WHAT?",
+     "von": "S27~hairbrush-0.1",
+     "bis": "S27.ende+1.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S27.ende+1.4",
+   "ort": {
+    "name": "igelstrasse"
+   },
+   "licht": "igelabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 10
+    },
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "ida": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "facepalm",
+     "von": "S27.ende+1.5",
+     "dauer": 1.4,
+     "ausdruck": "kinnlade"
+    },
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S27.ende+1.5",
+     "dauer": 1.4,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "ida",
+     "was": "angstsprung",
+     "von": "S27.ende+1.5",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S27.ende+1.9",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
