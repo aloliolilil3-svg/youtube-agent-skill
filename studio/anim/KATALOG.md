@@ -10518,12 +10518,12 @@ Große Faltkarte (0.95 × 0.7 m, Bild nach +Z, Ursprung Mitte) von Pip, dem veri
 
 ### `stadtkolibri`
 
-Riesiger Kolibri schräg von der Seite (Schnabel nach rechts vorn, Schwanz links unten, etwa 8 breit, 7 hoch) mit Stadt auf dem Rücken. tut: fliegt \| kreis (dreht sich im Kreis, jagt seinen Schwanz) \| schlaeft (Flügel angelegt, hängt tief). hut = Opas riesiger roter Hut auf dem Haus am Schwanz (oeffnen = fliegt weg); kopf = Opas knallroter Kopf schaut dort aus dem Dach; kalt = Eiszapfen und Reif; zittert; tempo; miene. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hummingbird_town`
+Riesiger Kolibri schräg von der Seite (Schnabel nach rechts vorn, Schwanz links unten, etwa 8 breit, 7 hoch) mit Stadt auf dem Rücken. tut: fliegt \| kreis (dreht sich im Kreis, jagt seinen Schwanz) \| schlaeft (Flügel angelegt, hängt tief); stuerzt (fällt im Schlaf kopfüber vom Himmel und plumpst bei Sekunde 0,75 auf, nur für den Filmanfang). hut = Opas riesiger roter Hut auf dem Haus am Schwanz (oeffnen = fliegt weg); kopf = Opas knallroter Kopf schaut dort aus dem Dach; kalt = Eiszapfen und Reif; zittert; tempo; miene. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hummingbird_town`
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
-| `tut` | `fliegt` \\| `kreis` \\| `schlaeft` | `fliegt` | was er tut |
+| `tut` | `fliegt` \\| `kreis` \\| `schlaeft` \\| `stuerzt` | `fliegt` | was er tut |
 | `hut` | true/false | `true` | roter Hut am Schwanz |
 | `kopf` | true/false | `false` | Opas roter Kopf |
 | `kalt` | true/false | `false` | Eiszapfen |
