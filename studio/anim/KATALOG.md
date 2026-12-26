@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 144 · Requisit: 508 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 145 · Übergang: 5
+Stand: Ort: 147 · Requisit: 510 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 147 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1000,6 +1000,92 @@ Art: **außen** · Standardlicht: `dschungeltag` · Aliase: `sloth_street` · Ka
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `welt` | `kopfueber` \\| `boden` \\| `nah` | `kopfueber` | wie die Welt steht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `flamingopool`
+
+Geheimes Schwimmbad im Fuß des Flamingos: vorn heller Beckenrand (y 0, z 1.6 bis 6, Mitte frei), dahinter großes blaues Becken (z −7 bis 1.4, Wasser y −0.15), Palmen, bunte Rutsche rechts hinten, rosa Zehenwände mit weißen Krallen als Rückwand, Lichterketten. gelb = das Wasser schimmert gelblich; nass = Figuren können bei z −1 im Wasser stehen (y −0.9).
+
+Art: **innen** · Standardlicht: `flamingotag` · Aliase: `secret_pool` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `gelb` | true/false | `false` | Wasser gelblich |
+| `voll` | true/false | `false` | viele Schwimmringe und Bälle |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Becken von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `flamingosee`
+
+Türkise Lagune: flaches Wasser (y 0, Mitte frei ±8 m) mit Glitzerwellen, heller Salzstrand hinten, pfirsichfarbene Hügel, Palmen, Wolken.
+
+Art: **außen** · Standardlicht: `flamingotag` · Aliase: `flamingo_lagoon` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Lagune von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `flamingostrasse`
+
+Straße auf dem Rücken des Flamingos (Federkuppe y 0 mit hellem Weg, Mitte frei): Häuser links/rechts, dahinter Lagune mit Palmen. farbe rosa\|gruen\|bunt = Federn; schaukelt = der Horizont schwankt; kopf = die Welt dahinter hängt kopfüber; leer = nur Seitenhäuser.
+
+Art: **außen** · Standardlicht: `flamingotag` · Aliase: `flamingo_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | `rosa` \\| `gruen` \\| `bunt` | `rosa` | Farbe der Federn |
+| `schaukelt` | true/false | `false` | Horizont schwankt |
+| `kopf` | true/false | `false` | Welt steht kopf |
+| `leer` | true/false | `false` | nur Seitenhäuser |
 
 **Spots**
 
@@ -5903,6 +5989,16 @@ Bunte Klötzchen-Fische, die im Kreis um die Mitte schwimmen („radius“, „h
 | `tempo` | Zahl (≥ 0.02, ≤ 3) | `0.35` | Runden-Tempo |
 | `masse` | Zahl (≥ 0.3, ≤ 4) | `1` | Größe der Fische |
 
+### `flamingokram`
+
+Kleinkram für die Flamingo-Stadt: ball (Fußball an einem Seil am Pfahl, pendelt), suppe (Suppenteller auf schrägem Tisch; oeffnen = rutscht herunter), garnele (Riesen-Garnele mit Gesicht, 3 m), spinat (Schüssel Spinat mit Schild), stifte (Riesen-Malkasten mit Stiften, 2 m hoch), federn (Wand aus rosa Federn 5 m, oeffnen = Spalt leuchtet, Noten fliegen heraus), fuss (riesiger Flamingo-Fuß 4 m als Knospe; oeffnen = Zehen klappen auf, darin Schwimmbad mit Palmen und Rutsche), rutsche (bunte Rutsche 3 m hoch), liege (Liegestuhl mit Sonnenschirm), buch (offenes Buch: Flamingo pieselt sich ans Bein, Sonne lacht), thermometer (3 m, oeffnen = steigt auf 104°F), geld (Geldsack mit Schrift), palme. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `flamingo_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `ball` \\| `suppe` \\| `garnele` \\| `spinat` \\| `stifte` \\| `federn` \\| `fuss` \\| `rutsche` \\| `liege` \\| `buch` \\| `thermometer` \\| `geld` \\| `palme` | `ball` | was |
+| `schrift` | Text | `NEW LEG` | Aufschrift |
+
 ### `flaschenloch`
 
 Felswand (10 × 9 m, Blick +Z) mit einem winzigen Loch bei [0, 2.4, 0.2]; daneben klebt eine Flasche zum Vergleich. oeffnen = die Wand zerplatzt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `tiny_hole`
@@ -9456,6 +9552,20 @@ Faultier mit bemoostem Fell und bunter Stadt auf dem Rücken, Gesicht immer zur 
 | `miene` | `froh` \\| `schlaf` \\| `muede` \\| `schock` \\| `lieb` | `lieb` | Gesicht |
 | `stadt` | true/false | `true` | Häuser |
 | `armvoll` | true/false | `false` | Leute und Häuser auf der Hand |
+
+### `stadtflamingo`
+
+Riesiger Flamingo im Profil (Blick nach rechts, +X), steht auf einem Bein mit gelbem Turnschuh (y 0), Körper Mitte (−0.3, 3.6), S-Hals, Kopf bei (1.6, 6.3), Stadt auf dem Rücken, ein Haus auf dem Kopf, gesamt bis y 7.4. oeffnen = das versteckte zweite Bein kommt herunter (geballter Fuß leuchtet, Ende bei etwa (1.1, 1.0)). seite = Drehung in Grad (−40 = halb zur Kamera); farbe rosa\|grau\|gruen\|bunt; frisst = Kopf hängt kopfüber unten bei (3.0, 0.9); kippt = schwankt stark; leer = ohne Stadt; miene froh\|schock\|zu\|niest. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `flamingo_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `farbe` | `rosa` \\| `grau` \\| `gruen` \\| `bunt` | `rosa` | Farbe |
+| `frisst` | true/false | `false` | Kopf unten |
+| `kippt` | true/false | `false` | schwankt stark |
+| `leer` | true/false | `false` | ohne Stadt |
+| `miene` | `froh` \\| `schock` \\| `zu` | `froh` | Gesicht |
 
 ### `stadtguertel`
 
@@ -14890,6 +15000,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `eulennacht` | Tiefblaue Nacht mit hellem Mond, Figuren noch gut zu sehen. | – |
 | `ewigkeit` | Am Ende des Himmels: zartes Gold und Lavendel, überall sanftes Licht (große Hand, fünf Säulen). | – |
 | `finsternis` | Alle Lampen der Stadt sind aus: fast schwarz, nur Leuchtkanten; Gesichter bleiben erkennbar. | – |
+| `flamingonacht` | Warme Sommernacht an der Lagune, violett-blauer Himmel, Figuren gut zu sehen. | – |
+| `flamingotag` | Heißer Sommertag an der Lagune, türkis-pfirsichfarbener Himmel, helle Gesichter. | – |
 | `flickdunkel` | Werkstatt, Licht aus: blaues Fensterlicht, noch gut lesbar. | – |
 | `flicklicht` | Gemütliche Werkstatt am Abend: warmes Lampenlicht, Gesichter hell. | – |
 | `froschlicht` | Im Glasfrosch: hell, limettengrün, freundlich. | – |
