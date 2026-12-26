@@ -1,0 +1,1859 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Never Say Fish Here 🐧 Part 1",
+ "geschichte": "en/345-penguin-town-1",
+ "zufall": 3451,
+ "figuren": {
+  "noa": {
+   "name": "Noa",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "wellen",
+   "haarfarbe": "#2a1c18",
+   "oberteil": "#ff7a3a",
+   "hose": "#2a4ab8",
+   "schuhe": "#ffd23a",
+   "extras": [
+    "muetze"
+   ],
+   "extra_farbe": "#36c8e8",
+   "motiv": "eis",
+   "motivfarbe": "#ffffff",
+   "aermel": "lang"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#e4e0f0",
+   "oberteil": "#e8407a",
+   "unterteil": "rock",
+   "hose": "#5a3ac8",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#ffd23a",
+   "schuhe": "#3a2a5a",
+   "aermel": "lang"
+  },
+  "bob": {
+   "name": "Neighbor",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "#1c1210",
+   "oberteil": "#36c88a",
+   "hose": "#3a3448",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "#ffd23a",
+   "schuhe": "#ffffff",
+   "aermel": "lang"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "eisfeld"
+   },
+   "licht": "eistag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtpinguin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "miene": "schock",
+     "knurrt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GROOOWL!",
+     "von": 0.05,
+     "bis": 0.85,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       4.1,
+       13.6
+      ],
+      "blick": [
+       0.4,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 0.9,
+   "ort": {
+    "name": "pinguinstrasse",
+    "kipp": true
+   },
+   "licht": "eistag",
+   "figuren": {
+    "noa": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.66,
+      0,
+      2.9
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "noa",
+     "was": "panikarme",
+     "von": 0.92,
+     "dauer": 1.3,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "oma",
+     "was": "angstsprung",
+     "von": 0.95,
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHHHHH!",
+     "von": "S01~word-0.1",
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leben",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "eisfeld"
+   },
+   "licht": "eistag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtpinguin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": -14
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HOME",
+     "von": "S02~live-0.1",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       4.1,
+       15.6
+      ],
+      "blick": [
+       0.4,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hunger",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "eisfeld"
+   },
+   "licht": "eistag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtpinguin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 16,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO HUNGRY",
+     "von": "S03~eaten-0.1",
+     "bis": 6.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       4.1,
+       13.8
+      ],
+      "blick": [
+       0.4,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sagt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "pinguinstrasse"
+   },
+   "licht": "eistag",
+   "figuren": {
+    "bob": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bob",
+     "was": "schulterzucken",
+     "von": "S04~say-0.3",
+     "dauer": 1.1,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FISH?",
+     "von": "S04~fish-0.1",
+     "bis": "S04~belly-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knurrt",
+   "von": "S04~belly-0.1",
+   "ort": {
+    "name": "eisfeld"
+   },
+   "licht": "eistag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtpinguin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "knurrt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GROOOWL!",
+     "von": "S04~growls-0.1",
+     "bis": 8.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S04~belly",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.9000000000000004,
+       12.6
+      ],
+      "blick": [
+       0.4,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faellt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "pinguinstrasse",
+    "kipp": true
+   },
+   "licht": "eistag",
+   "figuren": {
+    "bob": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bob",
+     "was": "umfallen",
+     "von": "S05~falls-0.15",
+     "dauer": 1.1,
+     "ausdruck": "ko"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE!",
+     "von": "S05~falls-0.05",
+     "bis": 10.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wort",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "pinguinstrasse"
+   },
+   "licht": "eistag",
+   "figuren": {
+    "noa": {
+     "pos": [
+      -1.35,
+      0,
+      2.8
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0.5,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "verboten",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noa",
+     "was": "nicken",
+     "von": "S06~call-0.1",
+     "dauer": 1.3,
+     "ausdruck": "geheimnisvoll"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE F WORD",
+     "von": "S06~F-0.1",
+     "bis": 12.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       -0.1,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "einkauf",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "eisfeld",
+    "polarlicht": true
+   },
+   "licht": "eisnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "fisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IN HIS DREAMS",
+     "von": "S07~go-0.1",
+     "bis": 14.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ei",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "eisfeld"
+   },
+   "licht": "eistag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtpinguin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AN EGG!",
+     "von": "S08~egg-0.1",
+     "bis": 16.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       1.4,
+       9.4
+      ],
+      "blick": [
+       0.5,
+       0.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vorbei",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "pinguinstrasse"
+   },
+   "licht": "eistag",
+   "figuren": {
+    "noa": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.66,
+      0,
+      2.9
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "noa",
+     "was": "zappeln",
+     "von": "S09~touches-0.1",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S09~over-0.4",
+     "dauer": 1.2,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO NOT DROP IT",
+     "von": "S09~ice-0.1",
+     "bis": 19.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalt",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "pinguinstrasse",
+    "sturm": true
+   },
+   "licht": "eistag",
+   "figuren": {
+    "noa": {
+     "pos": [
+      -1.45,
+      0,
+      2.8
+     ],
+     "ausdruck": "frieren",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      -0.35,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "thermo",
+     "groesse": 0.95
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noa",
+     "was": "zappeln",
+     "von": "S10~stands",
+     "dauer": 2.2,
+     "ausdruck": "frieren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRRRRR",
+     "von": "S10~minus-0.1",
+     "bis": 21.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "freunde",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "eisfeld",
+    "menge": false
+   },
+   "licht": "eistag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "menge"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "5,000 FRIENDS",
+     "von": "S11~five-0.1",
+     "bis": 23.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       12.5,
+       17
+      ],
+      "blick": [
+       0,
+       0.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "papas",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "eisfeld",
+    "menge": false
+   },
+   "licht": "eistag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "art": "menge"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GROUP HUG!",
+     "von": "S12~hug-0.2",
+     "bis": 26.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       15
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warm",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "pinguinstrasse",
+    "warm": true
+   },
+   "licht": "eiwarm",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S13~warm-0.3",
+     "dauer": 1.2,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAHHH...",
+     "von": "S13~warm-0.15",
+     "bis": 28.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aussen",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "pinguinstrasse",
+    "sturm": true
+   },
+   "licht": "eistag",
+   "figuren": {
+    "bob": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bob",
+     "was": "zappeln",
+     "von": "S14-0.05",
+     "dauer": 1.6,
+     "ausdruck": "frieren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S14~not-0.1",
+     "bis": 29.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schritt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "eisfeld",
+    "menge": false
+   },
+   "licht": "eistag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "art": "menge"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TINY STEP!",
+     "von": "S15~tiny-0.1",
+     "bis": 32.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.0,
+       16
+      ],
+      "blick": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "eisfeld"
+   },
+   "licht": "eistag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtpinguin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "schritt": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S16-0.02",
+     "bis": 33.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       4.1,
+       13.8
+      ],
+      "blick": [
+       0.4,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "montag",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "pinguinstrasse",
+    "warm": true
+   },
+   "licht": "eiwarm",
+   "figuren": {
+    "noa": {
+     "pos": [
+      -0.65,
+      0,
+      1.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "bob": {
+     "pos": [
+      0.6,
+      0,
+      1.5
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0,
+      0,
+      1.5
+     ],
+     "offen": 0,
+     "art": "pool"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noa",
+     "was": "jubeln",
+     "von": "S18-0.1",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "bob",
+     "was": "jubeln",
+     "von": "S18",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONDAY",
+     "von": "S17-0.02",
+     "bis": "S18-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POOL PARTY!",
+     "von": "S18",
+     "bis": 36.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dienstag",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "pinguinstrasse",
+    "sturm": true
+   },
+   "licht": "eistag",
+   "figuren": {
+    "noa": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    },
+    "bob": {
+     "pos": [
+      0.66,
+      0,
+      3.0
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "noa",
+     "was": "zappeln",
+     "von": "S19-0.02",
+     "dauer": 2,
+     "ausdruck": "frieren"
+    },
+    {
+     "wer": "bob",
+     "was": "zappeln",
+     "von": "S19+0.05",
+     "dauer": 2,
+     "ausdruck": "frieren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TUESDAY",
+     "von": "S19-0.02",
+     "bis": 39.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eis",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "pinguinstrasse",
+    "sturm": true
+   },
+   "licht": "eistag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0.62,
+      1.6
+     ],
+     "ausdruck": "frieren",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "eisblock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO NOT LICK",
+     "von": "S20~popsicle-0.15",
+     "bis": 40.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "pinguinstrasse"
+   },
+   "licht": "eistag",
+   "figuren": {
+    "noa": {
+     "pos": [
+      -1.3,
+      0,
+      2.8
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0.5,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "zettel",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noa",
+     "was": "kopf_kratzen",
+     "von": "S21~seen-0.2",
+     "dauer": 1.5,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA?",
+     "von": "S21~Grandpa-0.1",
+     "bis": 43.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "normal",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "pinguinstrasse"
+   },
+   "licht": "eistag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "schulterzucken",
+     "von": "S22~normal-0.4",
+     "dauer": 1.2,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AS ALWAYS",
+     "von": "S22~normal-0.15",
+     "bis": 44.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruckelt",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "eisfeld",
+    "polarlicht": true
+   },
+   "licht": "eisnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "offen": 0,
+     "art": "riesenei"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAP TAP",
+     "von": "S23~egg-0.05",
+     "bis": 46.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S23~egg-0.1",
+     "dauer": 0.83,
+     "weit": 0.45,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "freude",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "pinguinstrasse"
+   },
+   "licht": "eisnacht",
+   "figuren": {
+    "noa": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "bob": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "noa",
+     "was": "jubeln",
+     "von": "S24~so-0.1",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S24~so",
+     "dauer": 1.4,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "bob",
+     "was": "jubeln",
+     "von": "S24~excited-0.2",
+     "dauer": 1.3,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A BABY!",
+     "von": "S24~excited-0.15",
+     "bis": 48.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopft",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "eisfeld",
+    "polarlicht": true
+   },
+   "licht": "eisnacht",
+   "figuren": {
+    "noa": {
+     "pos": [
+      -1.15,
+      0,
+      2.9
+     ],
+     "ausdruck": "freude",
+     "richtung": 50
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0.6,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "riesenei",
+     "groesse": 0.95
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "noa",
+     "was": "winken",
+     "von": "S25~knocked-0.3",
+     "dauer": 1.2,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S25~knocked-0.1",
+     "bis": 49.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "besetzt",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "eisfeld",
+    "polarlicht": true
+   },
+   "licht": "eisnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "pinguinkram",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "offen": 0,
+     "art": "ei_tuer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...WHAT?!",
+     "von": "S26.ende+0.2",
+     "bis": "S26.ende+1.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S26.ende+1.3",
+   "ort": {
+    "name": "pinguinstrasse"
+   },
+   "licht": "eisnacht",
+   "figuren": {
+    "noa": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "bob": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "noa",
+     "was": "angstsprung",
+     "von": "S26.ende+1.4",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S26.ende+1.4",
+     "dauer": 1.4,
+     "ausdruck": "kinnlade"
+    },
+    {
+     "wer": "bob",
+     "was": "panikarme",
+     "von": "S26.ende+1.5",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S26.ende+1.8",
+     "bis": "S26.ende+3.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

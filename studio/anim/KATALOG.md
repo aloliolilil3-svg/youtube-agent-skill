@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 155 · Requisit: 515 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 154 · Übergang: 5
+Stand: Ort: 158 · Requisit: 517 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 157 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -843,6 +843,61 @@ Art: **außen** · Standardlicht: `dschungeltag` · Aliase: `jungle` · Kamera b
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Wald von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `eisfeld`
+
+Eisebene (Boden y 0, Mitte frei): Eisblöcke, Schneehügel, Schneefall. menge = im Hintergrund stehen viele Pinguin-Papas; polarlicht = Polarlicht am Himmel (für eisnacht).
+
+Art: **außen** · Standardlicht: `eistag` · Aliase: `ice_field` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -12…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `menge` | true/false | `true` | Papas hinten |
+| `polarlicht` | true/false | `false` | Polarlicht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Eis von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `eizimmer`
+
+Zimmer im Ei: cremefarbene runde Schale als Wand, Holzboden, Lichterkette, Bild, Zimmerpflanze, Riss im Dach. Mitte frei.
+
+Art: **innen** · Standardlicht: `eiwarm` · Aliase: `egg_room` · Kamera bleibt im Raum: x -6…6, y 0.1…9, z -4…22
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Zimmer von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -3240,6 +3295,37 @@ Art: **außen** · Standardlicht: `pfautag` · Aliase: `peacock_garden` · Kamer
 **Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
 
 _keine_
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `pinguinstrasse`
+
+Straße auf dem Kopf des Pinguins: dunkelblauer gewölbter Federboden, heller Schneeweg (Mitte frei), Häuser. warm = mitten in der Umarmung (Palmen, Lampions, ringsum Riesenköpfe der anderen Papas, kein Schnee); sturm = ganz außen (viel Schnee, Eiszapfen); kipp = Häuser fallen gerade um; leer = keine Häuser.
+
+Art: **außen** · Standardlicht: `eistag` · Aliase: `penguin_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `warm` | true/false | `false` | Mitte, warm |
+| `sturm` | true/false | `false` | außen, Schneesturm |
+| `kipp` | true/false | `false` | Häuser schief |
+| `leer` | true/false | `false` | keine Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -8320,6 +8406,16 @@ Flache, eckige Regenpfütze mit Glanz – auf Wunsch mit Ringwellen, solange es 
 | `stopp` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, in der die Ringe stillstehen (0 = nie) |
 | `weiter` | Zahl (≥ 0, ≤ 600) | `0` | Filmsekunde, ab der sie weiterlaufen (0 = bleiben still) |
 
+### `pinguinkram`
+
+Kleinkram für die Pinguin-Stadt: menge (große Umarmung aus 90 Papas, alle machen gleichzeitig kleine Schritte; von schräg oben zeigen), riesenei (Ei 3.4 m hoch; oeffnen = wackelt und bekommt einen Riss), ei_tuer (Ei mit Schild an der Tür, schrift = Aufschrift), verboten (Schild mit durchgestrichenem Fisch), zettel (Vermisst-Zettel für Opa), thermo (Thermometer −40), pool (Planschbecken mit Sonnenschirm), eisblock (durchsichtiger Eisblock um eine Figur an gleicher Stelle, mit Stiel), whirlpool (runde Wanne mit Blubber, Sitzhöhe .55), ofen (Pizzaofen mit Pizza), wahl (Tafel mit Stimmen, Opa verliert), opababy (Opa als Baby-Pinguin verkleidet mit grauem Pulli und Schnabel; oeffnen = Mund auf), kueken (das echte Küken groß; oeffnen = winkt), fisch (Riesenfisch zappelt), riss (dunkler Riss mit Licht dahinter). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `penguin_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `menge` \\| `riesenei` \\| `ei_tuer` \\| `verboten` \\| `zettel` \\| `thermo` \\| `pool` \\| `eisblock` \\| `whirlpool` \\| `ofen` \\| `wahl` \\| `opababy` \\| `kueken` \\| `fisch` | `menge` | was |
+| `schrift` | Text | `OCCUPIED` | Aufschrift |
+
 ### `pizza`
 
 Runde Pizza mit Käse und Salami (oder Margherita). · Größe ≈ 0.4 m · Halten: mit beiden Händen · Aliase: –
@@ -9918,6 +10014,26 @@ Riesenopossum von der Seite (Füße y 0, Kopf links bei x -2.6 schaut in die Kam
 | `stinkt` | true/false | `false` | grüne Wolken |
 | `blumen` | true/false | `false` | Strauß im Maul |
 | `stadt` | true/false | `true` | Häuser |
+
+### `stadtpinguin`
+
+Riesiger Pinguin-Papa (steht, Blick nach vorn +Z, 5.6 m hoch) mit runder Brille, Häusern auf Kopf und Schultern und Ei auf den Füßen. Hinter ihm steht (kueken) das echte Küken und schaut rechts hervor. seite = Drehung in Grad; miene wach\|froh\|zu\|schock\|traurig\|muede\|genervt; brille = Farbe der Brille (leer = keine); knurrt = Bauch wackelt (oeffnen 0→1); beugt = beugt sich nach vorn herunter (oeffnen); redet = Schnabel bewegt sich (oeffnen); schritt = kleine Schritte zur Seite; tasche = Einkaufstasche mit Fisch (Mama); leer = ohne Stadt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `penguin_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `ei` | true/false | `true` | Ei auf den Füßen |
+| `kueken` | true/false | `true` | Küken schaut hinten hervor |
+| `winkt` | true/false | `false` | Küken winkt |
+| `brille` | Text | `#2ad8c8` | Brillenfarbe |
+| `knurrt` | true/false | `false` | Bauch wackelt (oeffnen) |
+| `beugt` | true/false | `false` | beugt sich vor (oeffnen) |
+| `redet` | true/false | `false` | Schnabel bewegt sich (oeffnen) |
+| `schritt` | true/false | `false` | kleine Schritte |
+| `tasche` | true/false | `false` | Tasche mit Fisch |
+| `leer` | true/false | `false` | ohne Stadt |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` | `wach` | Gesicht |
 
 ### `stadtschild_100`
 
@@ -15300,6 +15416,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `dschungelabend` | Dschungel in der Dämmerung: Violett und Gold, spannend, gut lesbar. | – |
 | `dschungeltag` | Sonniger Dschungel: helles Türkis, warme Sonne, grüner Schimmer. | – |
 | `duerretag` | Dürre: heißer heller Tag, blassgelber Himmel, trockenes Licht. | – |
+| `eisnacht` | Polarnacht mit klaren Gesichtern. | – |
+| `eistag` | Helle Polar-Dämmerung, kalt und klar. | – |
+| `eiwarm` | Warmes, gemütliches Goldlicht. | – |
 | `erinnerung` | Rückblick wie eine Erinnerung: warmes, weiches Licht, verblasste Farben, goldener Schimmer und starke Vignette – man sieht sofort, dass das früher war (am schönsten mit dem Übergang „weissblende“). | `rueckblick`, `flashback` |
 | `eulenabend` | Violetter Abendwald, warmes Mondlicht, gut sichtbare Gesichter. | – |
 | `eulennacht` | Tiefblaue Nacht mit hellem Mond, Figuren noch gut zu sehen. | – |
