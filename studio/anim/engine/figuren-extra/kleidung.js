@@ -333,6 +333,19 @@ acc({ name: 'stubenfliege', ort: 'kopf', beschreibung: 'Kleine Stubenfliege, die
   g.position.set(0.06 * kk, oben(k), 0.12 * kk); return g;
 } });
 
+acc({ name: 'waescheklammer', ort: 'kopf', beschreibung: 'Wäscheklammer auf der Nase (Farbe: extra_farbe).', baue: (c, o) => {
+  const k = o.kopf, kk = c.skala || 1, g = new c.THREE.Group(), f = o.farbe || '#ff4aa0';
+  for (const v of [-1, 1]) { const a = kiste(0.05 * kk, 0.24 * kk, 0.09 * kk, f, { rund: 0.015 * kk, rau: 0.5 }); a.position.set(v * 0.035 * kk, 0, 0); a.rotation.z = v * -0.16; g.add(a); }
+  const r = kiste(0.12 * kk, 0.03 * kk, 0.1 * kk, '#c8d0da', { rund: 0.01 * kk, rau: 0.4 }); r.position.set(0, 0.02 * kk, 0); g.add(r);
+  g.position.set(0, oben(k) - k.h * 0.52, k.t / 2 + 0.06 * kk); return g;
+} });
+
+acc({ name: 'wuerfelkette', ort: 'koerper', beschreibung: 'Kette aus braunen Würfeln um den Hals.', baue: (c, o) => {
+  const m = o.masse, s = m.skala, teile = [], n = 9, B = m.torso.b * 0.36;
+  for (let i = 0; i < n; i++) { const a = -1.35 + 2.7 * i / (n - 1), gr = i === 4 ? 0.17 : 0.11, q = kiste(gr * s, gr * s, gr * s, ['#8a5a34', '#a87448', '#7c4e2c'][i % 3], { rund: 0.012 * s, rau: 0.6 }); q.position.set(B * Math.sin(a), m.torso.h - 0.03 * s - 0.26 * s * Math.cos(a), m.torso.t / 2 + 0.06 * s); q.rotation.z = a * 0.5; teile.push(q); }
+  return gruppe(teile);
+} });
+
 acc({ name: 'fliege', ort: 'koerper', beschreibung: 'Fliege am Kragen (Farbe: extra_farbe).', baue: (c, o) => {
   const m = o.masse, s = m.skala, f = o.farbe;
   const teile = [];
