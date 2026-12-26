@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 243 · Requisit: 592 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 167 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 229 · Übergang: 5
+Stand: Ort: 246 · Requisit: 595 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 167 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 232 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3332,6 +3332,93 @@ Art: **außen** · Standardlicht: `kraehtag` · Aliase: `crow_back_street` · Ka
 **Parameter**
 
 _keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kragenbusch`
+
+Australischer Busch: rote Erde, weiße Eukalyptusbäume, Termitenhügel, gelbe Grasbüschel, weite Hügel. laeuft = Landschaft saust nach hinten weg (Flucht auf die Kamera zu). ast = dicker Ast hoch im Baum statt Boden. nacht = großer Mond und Sterne. Mitte frei.
+
+Art: **außen** · Standardlicht: `kragentag` · Aliase: `frill_outback` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laeuft` | true/false | `false` | Landschaft saust nach hinten |
+| `ast` | true/false | `false` | auf einem Ast |
+| `nacht` | true/false | `false` | Mond und Sterne |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kragenmaul`
+
+Im Echsenmaul: rosa Zunge als Boden, dunkelroter Rachen mit Zäpfchen, oben und unten weiße Zähne. er = blaue Echse (lila Rachen, blaue Lippen). Mitte frei.
+
+Art: **innen** · Standardlicht: `kragenmund` · Aliase: `frill_mouth` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `er` | true/false | `false` | Maul der blauen Echse |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kragenstrasse`
+
+Straße auf dem orangen Echsen-Kragen: gelb-orange Rippen, heller Weg, bunte Häuser, hinten der riesige grüne Echsenkopf mit pinken Zacken, Wolken. wackelt = alles bebt. nacht = Mond und Sterne. Mitte frei.
+
+Art: **außen** · Standardlicht: `kragentag` · Aliase: `frill_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wackelt` | true/false | `false` | alles bebt |
+| `nacht` | true/false | `false` | Mond und Sterne |
 
 **Spots**
 
@@ -9768,6 +9855,16 @@ Kram für die Krähen-Stadt: tuete (Pommestüte; offen = eine Pommes schwebt her
 | `art` | `tuete` \\| `glas` \\| `klecks` \\| `opas` \\| `hund` \\| `schwarm` \\| `haus` \\| `laster` \\| `kuehlschrank` \\| `geschenk` \\| `steckbrief` \\| `steckkraehe` \\| `masken` \\| `tafel` | `tuete` | was |
 | `schrift` | Text | `STILL MAD` | Aufschrift, \| = neue Zeile |
 
+### `kragenkram`
+
+Kram für die Kragen-Stadt: blatt (großes Blatt schaukelt herab), falter (Schmetterling), kopfueber (Opas Küche steht kopf: Opa mit Kochmütze hängt samt Stuhl und Tisch an der Decke, Suppe tropft), busch (raschelnder Busch, offen = geht auseinander), ring (Ringschachtel, offen = klappt auf), torte (Hochzeitstorte), schild (Ortsschild, schrift), megafon. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `frill_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `blatt` \\| `falter` \\| `kopfueber` \\| `busch` \\| `ring` \\| `torte` \\| `schild` \\| `megafon` | `blatt` | was |
+| `schrift` | Text | `TOP\|TOWN` | Text, Zeilen mit \| |
+
 ### `kratzspuren`
 
 Drei bis fünf tiefe Kratzer im Fels, die mit „oeffnen“ von oben nach unten entstehen (dunkel, innen mit Glut). Ursprung = Mitte, schaut nach +Z, dicht vor eine Wand setzen. · Größe ≈ 0.8 m · Halten: mit einer Hand · Aliase: `claw_marks`
@@ -11969,6 +12066,17 @@ Dichter Schilfbusch am Ufer (Ursprung unten Mitte, Breite entlang x): Halme, Bl�
 | `kolben` | true/false | `true` | braune Rohrkolben an den Spitzen |
 | `kolbenfarbe` | Farbe | `#6b4426` |  |
 
+### `schirmherr`
+
+Riesiger blau-weißer Sonnenschirm, Bespannung zur Kamera (Radius 4, Mitte y 4.6), darunter schauen nur zwei gelbe Turnschuhe hervor. offen 0 bis 1 = Schirm geht auf (offen ohne Angabe: zu). tut: steht \| redet (wackelt) \| kommt (watschelt) \| knie (hält einen Ring hoch) \| fliegt (Wind trägt ihn weg, offen = wie weit). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `umbrella_guy`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `kommt` \\| `knie` \\| `fliegt` | `steht` | was er tut |
+| `auf` | true/false | `true` | ist schon offen |
+| `dunkel` | true/false | `false` | nur dunkler Umriss mit gelben Augen |
+
 ### `schleimhai`
 
 Dunkelblauer Hai von der Seite (schaut nach rechts, etwa 6 breit), cremefarbener Bauch. tut: schwimmt \| beisst (offen = Maul weit auf) \| voll (Maul voller Schleim, grün im Gesicht) \| frisur (Schleim als schicke Tolle) \| pfarrer (Tolle, Fliege und Buch) \| flieht (offen: schwimmt links weg). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hair_gel_shark`
@@ -13014,6 +13122,18 @@ Riesige Krähe von der Seite (schaut nach rechts, etwa 6 breit, 6.4 hoch) mit St
 | `links` | true/false | `false` | schaut nach links |
 | `stadt` | true/false | `true` | Häuser |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
+### `stadtkragen`
+
+Riesige Kragenechse von vorn auf zwei Beinen, pinke Turnschuhe (etwa 3 breit, 6.4 hoch, Kopf y 5). offen 0 bis 1 = Kragen klappt als Fächer auf, Häuser stehen dann rundherum (Radius etwa 4.1, unten kopfüber). wer: sie (grün, Stadt) \| er (blau, kleiner Kragen, gelbe Schuhe). tut: steht \| redet \| rennt \| gaehnt (Kragen geht mit) \| faucht \| verliebt \| schlaeft \| winkt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `frilled_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wer` | `sie` \\| `er` | `sie` | welche Echse |
+| `tut` | `steht` \\| `redet` \\| `rennt` \\| `gaehnt` \\| `faucht` \\| `verliebt` \\| `schlaeft` \\| `winkt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `auf` | true/false | `false` | Kragen ist schon offen |
 
 ### `stadtlaube`
 
@@ -18768,6 +18888,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `kraehabend` | Glühender Abendhimmel in Orange und Violett, klare Gesichter. | – |
 | `kraehinnen` | Warmes Küchenlicht, klare Gesichter. | – |
 | `kraehtag` | Heller Herbsttag, blassblauer Himmel, klare Gesichter. | – |
+| `kragenmund` | Rosa Licht im Maul, Gesichter klar. | – |
+| `kragennacht` | Milde blaue Nacht, Gesichter klar. | – |
+| `kragentag` | Heller australischer Tag, Gesichter klar. | – |
 | `kuechenlicht` | Warme Küche am Morgen, klare Gesichter. | – |
 | `laterne_aus` | Laterne und Sonne sind aus: fast schwarz, nur ein kalter blauer Rand. | – |
 | `laterne_schwach` | Die Laterne ist fast aus: dunkles Violettblau, nur Umrisse und Gesichter bleiben lesbar. | – |
