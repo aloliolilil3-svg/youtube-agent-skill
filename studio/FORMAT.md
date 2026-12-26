@@ -463,6 +463,18 @@ Die YouTube-Regeln sind deshalb nur über Suchauszüge dieser Seiten und über P
   19.12.2026 (high: Daten CC0, weitertrainiert aus `en_US-lessac`; medium: aus der CC0-Basis „rdh“); Lizenz der
   lessac-Daten (Blizzard 2013, nur Forschung) und Diskussion rhasspy/piper #271 nur als Suchauszug
 
+## ★ KAMPF-LOOK FÜR JEDEN BLOCK-FILM (Pflicht, Wunsch des Besitzers, 26.12.2026: „bitte mache bei jeder Blockanimation die Qualität wie bei den Battles“)
+
+Gilt für ALLE Block-Filme: Tier-Städte, Stadt-Geschichten, Götter, Grusel, Battles. Nie mehr blasser Tageshimmel, graue Wolken oder schlichte Figuren.
+
+- **Ein Aufruf im Drehbuch vor `f.fertig()`:** `kampf(f, 'BBATT…', tafeln={…}, rand=…)` aus `kampf.py` (ein Buchstabe je Szene). Lichter in `engine/effekte/leuchtrand.js`: `kampftag` (T), `kampfabend` (A), `kampfnacht` (N), `kampfboss` (B), `kampfgold` (G).
+- **Mindestens drei Licht-Welten je Film.** Anfang meist B, Alltag T, Geheimnis N, Schreck B, Gefühl und Wendung G.
+- **Neonrand** (`leuchtrand`) um jedes Riesentier und jeden Gegner, Farbe passend zum Licht.
+- **Kind im Helden-Paket:** große Augen, Kampfjacke, Neonstiefel, Kopfhörer, eine Leuchtfarbe (`held(…)`). Opa und Nachbarn bleiben normal.
+- **Druckwelle und Tempolinien** auf jedem Schreck-Moment (automatisch bei Wackel-Kamera).
+- **Spiel-Tafeln** für Namen, Zahlen und echte Fakten (3 bis 6 je Film). Wolken färben sich von selbst mit.
+- Vor dem Rechnen: Bilderbogen neben einen Battle-Film legen und vergleichen.
+
 ## Neon-Look und Spiel-Tafeln (Wunsch des Besitzers, 24.12.2026: „Auch die animationsart bitte mit den lichtern so übernehmen“)
 
 Vorbild sind 7 Referenz-Videos des Besitzers. Übernommen wird nur die Machart, nie Figuren, Namen, Sätze oder Bilder.

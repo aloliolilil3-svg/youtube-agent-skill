@@ -53,6 +53,11 @@ def harfe(a, p, n): return [(glocke(note(3 + n), 0.9), 0.17, 0.55)]
 def taste(a, p, n):  # Klaviertaste: Dur-Tonleiter ab c' (n = 0 … 7, tiefer mit negativen Zahlen), weicher Hammer, klingt aus
     hz = 261.63 * 2 ** (([0, 2, 4, 5, 7, 9, 11][int(n) % 7] + 12 * (int(n) // 7)) / 12); t = u(1.7); y = sum(np.sin(2 * np.pi * hz * k * (1 + 0.0004 * k * k) * t) / k ** 1.5 * np.exp(-t * (2.2 + 1.1 * k)) for k in range(1, 8)) * np.clip(t / 0.003, 0, 1)
     return [(y, 0.42, 0.3), (filt(rausch(0.03), 500, 3500) * np.exp(-u(0.03) * 160), 0.12, 0.1)]
+def marimba(a, p, n):  # Holzstab mit Glockenklang, n = MIDI-Ton (69 = a')
+    hz = 440 * 2 ** ((n - 69) / 12); t = u(1.1); y = (np.sin(2 * np.pi * hz * t) * np.exp(-t * 5.5) + 0.55 * np.sin(2 * np.pi * hz * 2 * t) * np.exp(-t * 7) + 0.32 * np.sin(2 * np.pi * hz * 3.93 * t) * np.exp(-t * 16) + 0.14 * np.sin(2 * np.pi * hz * 9.2 * t) * np.exp(-t * 45)) * np.clip(t / 0.002, 0, 1)
+    return [(y, 0.5, 0.35), (filt(rausch(0.02), 800, 5000) * np.exp(-u(0.02) * 220), 0.2, 0.1)]
+def zupf(a, p, n):  # gezupfter Bass, n = MIDI-Ton
+    hz = 440 * 2 ** ((n - 69) / 12); t = u(0.45); y = sum(np.sin(2 * np.pi * hz * k * t) / k ** 1.3 * np.exp(-t * (6 + 3 * k)) for k in range(1, 7)) * np.clip(t / 0.003, 0, 1); return [(y, 0.42, 0.2)]
 def herz(a, p, n): return [(tief(110, 42, 0.45, 9), 1.5, 0.15), (filt(rausch(0.08), 100, 700) * np.exp(-u(0.08) * 50), 0.8, 0.1)]
 def druck(a, p, n):
     s = n / 1000 if n else 2.55; t = u(s); k = t / s; hz = 55 * 2 ** (1.6 * k); ph = 2 * np.pi * np.cumsum(hz) / SR

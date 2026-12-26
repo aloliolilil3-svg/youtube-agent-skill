@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 249 · Requisit: 598 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 167 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 235 · Übergang: 5
+Stand: Ort: 249 · Requisit: 598 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 167 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 240 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -14625,6 +14625,7 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `lebens_wellen` | WLAN-Bögen laufen vom Ort weg (in der Bildebene, Normale +Z). „richtung“ in Grad: 90 = nach oben, 0 = nach rechts, −90 = nach unten; „bogen“ = Öffnung (360 = volle Ringe). | 2 s | ja (`an`/`pos`) | `wifi_waves` |
 | `leine` | Leine von einer Hand („an“, z. B. "oma.hand_rechts") zu einem Tier oder Möbel-Haustier („zu“) – hängt locker durch und folgt beiden. | 4 s | ja (`an`/`pos`) | `hundeleine`, `leash` |
 | `leuchten` | Ziel strahlt in einer Farbe (pulsierendes Licht + Lichthof) – Magie, Erkenntnis, „rot leuchten“. | 2 s | ja (`an`/`pos`) | `glow`, `gluehen` |
+| `leuchtrand` | Neonrand um die Silhouette eines Requisits (Riesentier, Gegner), leuchtet und pulsiert leicht; bleibt bis Szenenende. | 0.3 s | nein (um die Kamera) | `neonrand`, `glow_outline` |
 | `lichtblitz` | Greller Lichtblitz am Ziel mit Strahlen (Erleuchtung, Explosion, Foto, Wunder) – klingt schnell ab. | 0.6 s | ja (`an`/`pos`) | `blitzlicht`, `flash`, `aufblitzen` |
 | `lichtstrahl` | Weicher Lichtstrahl vom Himmel auf einen Punkt am Boden („an“ oder „pos“): heller Kern, weicher Rand, Lichtfleck am Boden, Staub im Licht, sanftes Pulsieren – wächst von oben herab („aufbau“) und blendet nach „bis“ weich aus (roter Brief der Götter: "farbe": "#e0403a"; Wunder: gold). | 3 s | ja (`an`/`pos`) | `himmelsstrahl`, `lichtsaeule`, `light_beam`, `beam` |
 | `magie` | Glitzernder Zauberwirbel, der sich spiralförmig um das Ziel nach oben dreht (Verwandlung, Zauberspruch). | 2 s | ja (`an`/`pos`) | `zauber`, `magic`, `magie_wirbel` |
@@ -15085,6 +15086,15 @@ Im Drehbuch unter `"effekte"`: `{"typ": "konfetti", "von": "S04", "an": "mia"}`.
 | `farbe` | Farbe | `#ffe08a` |  |
 | `staerke` | Zahl (≥ 0.1, ≤ 4) | `1` | Größe/Stärke (1 = normal) |
 | `pulsieren` | true/false | `true` |  |
+
+**`leuchtrand`** – Parameter
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `requisit` **(Pflicht)** | Text |  | ID eines Requisits dieser Szene |
+| `farbe` | Farbe | `#ff4fb4` | Farbe des Randes |
+| `dicke` | Zahl (≥ 0.01, ≤ 0.5) | `0.07` | Dicke in Metern |
+| `staerke` | Zahl (≥ 0.2, ≤ 4) | `1.7` | Leuchtkraft |
 
 **`lichtblitz`** – Parameter
 
@@ -19001,6 +19011,11 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `inselmond` | Mondnacht auf der Insel der Medusa: tiefblauer Himmel, helles Silberlicht, grünliche Schatten. | – |
 | `kaefernacht` | Sternennacht, Gesichter gut sichtbar. | – |
 | `kaefertag` | Warme Savanne, klare helle Gesichter. | – |
+| `kampfabend` | Kampf-Look am Abend: lila-pinker Himmel, Gold auf den Gesichtern, pinke und blaue Leuchtkanten (Spannung steigt). | – |
+| `kampfboss` | Kampf-Look Endgegner: dunkles Violett, rote und blaue Leuchtkanten (Schreck, größter Moment). | – |
+| `kampfgold` | Kampf-Look Gold: dunkler Abendhimmel, goldenes Licht, blaue Gegenkante (Wendung, Sieg, Gefühl). | – |
+| `kampfnacht` | Kampf-Look bei Nacht: tiefblau mit eisblauen Leuchtkanten und Sternen; Gesichter bleiben klar (Geheimnis, Stille, Gefahr). | – |
+| `kampftag` | Kampf-Look bei Tag: kräftig blauer Himmel mit violett-pinkem Horizont, warmes Licht, helle Leuchtkanten (Anfang, Alltag, Humor). | – |
 | `kerzenhuette` | Holzhütte bei Kerzenlicht: warmes, enges Licht, dunkle Ecken. | – |
 | `kolinacht` | Mondnacht, Gesichter gut sichtbar. | – |
 | `kolitag` | Heller Sommermorgen, klare Gesichter. | – |
