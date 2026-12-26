@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 139 · Requisit: 504 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 141 · Übergang: 5
+Stand: Ort: 141 · Requisit: 506 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 143 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3894,6 +3894,66 @@ Art: **außen** · Standardlicht: `sternlicht` · Aliase: `starfish_street` · K
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `stinkstrasse`
+
+Straße auf dem Rücken des Stinktiers (violettes Fell mit weißem Mittelstreifen, y 0, Mitte frei): Häuser links/rechts, dahinter Frühlingshügel mit Kirschbäumen. kopf = die Welt dahinter steht auf dem Kopf (Hügel und Bäume hängen von oben), wenn das Tier Handstand macht; dampf = grüne Schwaden.
+
+Art: **außen** · Standardlicht: `stinktag` · Aliase: `skunk_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kopf` | true/false | `false` | Welt steht kopf |
+| `dampf` | true/false | `false` | grüne Schwaden |
+| `leer` | true/false | `false` | nur Seitenhäuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `stinkwiese`
+
+Frühlingswiese (Boden y 0, Mitte frei ±8 m): Hügel, rosa Kirschbäume, fliegende Blüten, Wolken; fluss voll = blauer Fluss vorn quer (z 4 bis 8), leer = trockenes Flussbett mit Rissen; kahl = Umkreis ohne Blüten, welkes Gras.
+
+Art: **außen** · Standardlicht: `stinktag` · Aliase: `spring_meadow` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fluss` | `kein` \\| `voll` \\| `leer` | `kein` | Fluss vorn |
+| `kahl` | true/false | `false` | welke Wiese |
+| `wolkenlos` | true/false | `false` | keine Wolken |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wiese von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -9285,6 +9345,7 @@ Riesige runde Eule von vorn, Blick +Z (Füße y 0, Körper bis y 3.4, Kopf Mitte
 | `farbe` | `blau` \\| `braun` | `blau` | Federn |
 | `miene` | `froh` \\| `schock` \\| `zu` \\| `wuetend` \\| `lauscht` | `froh` | Gesicht |
 | `maus` | true/false | `false` | Maus auf dem Rücken |
+| `starr` | true/false | `false` | blinzelt nie |
 
 ### `stadtfaultier`
 
@@ -9433,6 +9494,17 @@ Riesenseestern (flach auf dem Boden, 5 Arme je 4.4 m, Mitte y 1; kipp = Grad, um
 | `laeuft` | true/false | `false` | schlängelt |
 | `stadt` | true/false | `true` | Häuser |
 
+### `stadtstinker`
+
+Riesiges Stinktier von vorn, Blick +Z (Pfoten y 0, Kopf Mitte y 2.3, Rücken y 3.7, Stadt bis 5, Schwanz bis 7): dunkelviolettes Fell mit weißen Streifen und Tupfen, türkises Schweißband an Kopf und Vorderpfoten. oeffnen 0..1 = Handstand auf den Vorderpfoten (Stadt hängt kopfüber nach vorn, Höhe dann 8); sprueht = grüner Nebel aus dem Schwanz; seite = schräg gedreht (Grad); miene froh\|wuetend\|schock\|zu. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `skunk_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `sprueht` | true/false | `false` | grüner Nebel |
+| `miene` | `froh` \\| `wuetend` \\| `schock` \\| `zu` | `froh` | Gesicht |
+
 ### `stampfriese`
 
 Lord Stomp: Riese (6 m breit, 12 m hoch, Blick +Z) mit moosgrünem Fellmantel, Eimerhelm mit zwei Augenschlitzen, links ein riesiger Lederstiefel, rechts nackter Fuß mit winziger Ringelsocke am großen Zeh. oeffnen = hebt den Stiefel und stampft (0→0.6 heben, 0.6→1 runter). blau = Fuß blau und zittert; warm = zwei riesige Ringelsocken an; miene boese\|traurig\|froh; liegt = sitzt auf dem Boden, Füße nach vorn. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lord_stomp`
@@ -9571,6 +9643,15 @@ Gestohlene Stimmen: leuchtende Schallbalken in Sprechblasen fliegen vom Ursprung
 | `bogen` | Zahl (≥ -4, ≤ 8) | `1.4` | Bogenhöhe |
 | `farbig` | true/false | `true` | bunt |
 | `farbe` | Farbe | `#3af0c8` | Farbe, wenn nicht bunt |
+
+### `stinkkram`
+
+Kleinkram für die Stinktier-Stadt: klammer (gelbe Wäscheklammer 2 m mit Gesicht und Beinen; oeffnen = rennt nach rechts weg), nasenklammer (winzige Klammer 0.3 m, an die Nase setzen), kuchen (Torte auf Teller und Tisch; oeffnen 0.5 = Torte weg, 1 = auch Teller weg), socken (uralte grün-gelbe Ringelsocken 2.4 m mit Fliegen und Dampf), leim (Leimeimer mit Schrift GLUE), wolke (Wolke mit Gesicht 3 m; oeffnen = rümpft die Nase und weicht zur Seite aus), briefkasten (leerer Briefkasten mit Spinnennetz), fluss (Fluss als blaue Welle mit Gesicht, Beinen und Koffer; oeffnen = geht nach rechts weg), hoch (Stuhl, Tasse, Ente, Hut, Buch fallen nach OBEN), dampf (grüne Schwaden 5 m breit), blumen (drei Blumen; oeffnen = welken), rosen (Rosenstrauß 2 m), bett (Bett 2.6 m, auf den Boden geleimt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `skunk_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `klammer` \\| `nasenklammer` \\| `kuchen` \\| `socken` \\| `leim` \\| `wolke` \\| `briefkasten` \\| `fluss` \\| `hoch` \\| `dampf` \\| `blumen` \\| `rosen` \\| `bett` | `klammer` | was |
 
 ### `stinkschuh`
 
@@ -14791,6 +14872,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `sternlicht` | Helles Meer am Tag: türkis, warme Fülle, gut lesbar. | – |
 | `sternnacht` | Meer am Abend: tiefes Blau, warme Fülle, gut lesbar. | – |
 | `stillgrau` | The Mute ist da: fast alle Farbe ist weg, dunkles Blaugrau, eiskalte Leuchtkanten, Gesichter klar. | – |
+| `stinknacht` | Blaugrüne Frühlingsnacht mit hellem Mondlicht, Figuren gut zu sehen. | – |
+| `stinktag` | Frischer Frühlingstag, rosa-gelber Himmel, helle Gesichter. | – |
 | `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
 | `sturm_hell` | Gewitter, bei dem man alles sieht: blaugrauer Himmel und dunkle Wolken, aber Gesichter, Kleidung und Farben bleiben klar – für Kämpfe und Action (statt „sturm“). | `bright_storm` |
 | `sturmende` | Ende der Welt im Sturm: stahlblauer Himmel, kaltes Seitenlicht, dunkles Meer. | – |

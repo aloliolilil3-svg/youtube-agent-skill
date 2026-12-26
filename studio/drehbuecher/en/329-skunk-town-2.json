@@ -1,0 +1,2117 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Owl Wants Dinner 🦨 Part 2",
+ "geschichte": "en/329-skunk-town-2",
+ "zufall": 3292,
+ "figuren": {
+  "zoe": {
+   "name": "Zoe",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#2a1418",
+   "oberteil": "#ffd23a",
+   "hose": "#e0457a",
+   "schuhe": "#ffffff",
+   "motiv": "blume",
+   "motivfarbe": "#ff6ab0"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#3aa86a",
+   "hose": "#8a6a4a",
+   "extras": [
+    "bart",
+    "muetze"
+   ],
+   "extra_farbe": "#ff7a3a",
+   "aermel": "lang",
+   "schuhe": "#7a9a3a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "dutt",
+   "haarfarbe": "#e4e0ee",
+   "oberteil": "#ff8a5a",
+   "unterteil": "rock",
+   "hose": "#3a7ac8",
+   "extras": [
+    "brille",
+    "schuerze"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#ffffff"
+  },
+  "doc": {
+   "name": "Doctor",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "tolle",
+   "haarfarbe": "#7a3a1a",
+   "oberteil": "#6ac8f0",
+   "hose": "#3a4a6a",
+   "extras": [
+    "laborkittel"
+   ],
+   "aermel": "lang",
+   "schuhe": "#5a3a2a"
+  },
+  "uta": {
+   "name": "Owl town A",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "lang",
+   "haarfarbe": "#1a1418",
+   "oberteil": "#e85af0",
+   "hose": "#ffffff",
+   "schuhe": "#ffffff",
+   "motiv": "mond",
+   "motivfarbe": "#ffd84a"
+  },
+  "udo": {
+   "name": "Owl town B",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "irokese",
+   "haarfarbe": "#36b8f0",
+   "oberteil": "#ff5a4a",
+   "hose": "#2a2a4a",
+   "schuhe": "#ffffff",
+   "motiv": "zahl",
+   "motivfarbe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "stinkstrasse",
+    "leer": true
+   },
+   "licht": "stinknacht",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "oma": {
+     "pos": [
+      0.62,
+      0,
+      2.8
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      -1.4,
+      -5.2
+     ],
+     "offen": 0,
+     "farbe": "braun",
+     "miene": "wuetend",
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.5,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "oma",
+     "was": "zappeln",
+     "von": 0,
+     "dauer": 1.5,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DINNER?!",
+     "von": 0.1,
+     "bis": 1.05,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "stinkwiese"
+   },
+   "licht": "stinknacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "braun",
+     "miene": "lauscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "US?!",
+     "von": "S02~right-0.1",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       10.4
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "stinkwiese"
+   },
+   "licht": "stinknacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "braun",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A TOWN TOO?!",
+     "von": "S03~town-0.2",
+     "bis": 6.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       13.0
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "pos_ende": [
+       0,
+       7.0,
+       9.4
+      ],
+      "blick_ende": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 44
+     }
+    }
+   ]
+  },
+  {
+   "id": "winken",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "eulenstrasse",
+    "braun": true
+   },
+   "licht": "stinknacht",
+   "figuren": {
+    "doc": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "uta": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    },
+    "udo": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "doc",
+     "was": "winken",
+     "von": "S04-0.1",
+     "dauer": 1.6,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "uta",
+     "was": "winken",
+     "von": "S04",
+     "dauer": 1.5,
+     "ausdruck": "freude"
+    },
+    {
+     "wer": "udo",
+     "was": "winken",
+     "von": "S04+0.05",
+     "dauer": 1.5,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIII!",
+     "von": "S04~waved-0.1",
+     "bis": 7.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riecht",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "eulenstrasse",
+    "braun": true
+   },
+   "licht": "stinknacht",
+   "figuren": {
+    "doc": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    },
+    "uta": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    },
+    "udo": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "art": "dampf",
+     "groesse": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF SNIFF",
+     "von": "S05~smelled-0.2",
+     "bis": 9.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "eulenstrasse",
+    "braun": true
+   },
+   "licht": "stinknacht",
+   "figuren": {
+    "uta": {
+     "pos": [
+      0,
+      0,
+      3.1
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S06~waving-0.3",
+     "bis": 10.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "um",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "eulenstrasse",
+    "braun": true
+   },
+   "licht": "stinknacht",
+   "figuren": {
+    "doc": {
+     "pos": [
+      -1.0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    },
+    "uta": {
+     "pos": [
+      0,
+      0,
+      2.5
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    },
+    "udo": {
+     "pos": [
+      1.0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "dampf",
+     "groesse": 1.0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "udo",
+     "was": "umfallen",
+     "von": "S07~they-0.15",
+     "dauer": 1.6,
+     "ausdruck": "ko"
+    },
+    {
+     "wer": "uta",
+     "was": "umfallen",
+     "von": "S07~all-0.05",
+     "dauer": 1.6,
+     "ausdruck": "ko"
+    },
+    {
+     "wer": "doc",
+     "was": "umfallen",
+     "von": "S07~fell-0.15",
+     "dauer": 1.6,
+     "ausdruck": "ko"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BONK BONK BONK",
+     "von": "S07~fell-0.1",
+     "bis": 12.57,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuchen",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "stinkstrasse"
+   },
+   "licht": "stinknacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.85,
+      0,
+      2.8
+     ],
+     "ausdruck": "schuechtern",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      0.6,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "art": "kuchen",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S08~held-0.1",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CAKE?",
+     "von": "S08~cake-0.2",
+     "bis": 14.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "isst",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "stinkstrasse",
+    "leer": true
+   },
+   "licht": "stinknacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "offen": 0,
+     "art": "kuchen"
+    },
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      -2.6,
+      -3.6
+     ],
+     "offen": 0,
+     "farbe": "braun",
+     "miene": "froh",
+     "groesse": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GULP!",
+     "von": "S09~cake-0.1",
+     "bis": 16.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S09~ate",
+     "dauer": 0.5,
+     "weit": 0.5,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teller",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "stinkstrasse",
+    "leer": true
+   },
+   "licht": "stinknacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "offen": 0.5,
+     "art": "kuchen"
+    },
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      -2.6,
+      -3.6
+     ],
+     "offen": 0,
+     "farbe": "braun",
+     "miene": "zu",
+     "groesse": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AND THE PLATE",
+     "von": "S10~plate-0.2",
+     "bis": 17.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S10-0.02",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "freitag",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "stinkwiese"
+   },
+   "licht": "stinktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtstinker",
+     "pos": [
+      -1.95,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "groesse": 0.7,
+     "seite": 25
+    },
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      1.95,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "farbe": "braun",
+     "miene": "froh",
+     "groesse": 0.68
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY FRIDAY",
+     "von": "S11~every-0.15",
+     "bis": 19.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8,
+       15.4
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klammern",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "eulenstrasse",
+    "braun": true
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "uta": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    },
+    "udo": {
+     "pos": [
+      0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "k1",
+     "typ": "stinkkram",
+     "pos": [
+      -0.62,
+      1.62,
+      3.42
+     ],
+     "offen": 0,
+     "art": "nasenklammer"
+    },
+    {
+     "id": "k2",
+     "typ": "stinkkram",
+     "pos": [
+      0.62,
+      1.62,
+      3.42
+     ],
+     "offen": 0,
+     "art": "nasenklammer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLOTHESPINS",
+     "von": "S12~clothespins-0.3",
+     "bis": 20.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "arzt",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "stinkwiese"
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "doc": {
+     "pos": [
+      -1.1,
+      0,
+      5.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtstinker",
+     "pos": [
+      0.7,
+      0,
+      -2.0
+     ],
+     "offen": 0,
+     "seite": -20
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "doc",
+     "was": "nicken",
+     "von": "S13~checked-0.2",
+     "dauer": 1.3,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE DOCTOR",
+     "von": "S13~doctor-0.2",
+     "bis": 23.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       14.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vorne",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "stinkwiese"
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "doc": {
+     "pos": [
+      -1.0,
+      0,
+      3.6
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtstinker",
+     "pos": [
+      0.75,
+      0,
+      -1.2
+     ],
+     "offen": 0,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF",
+     "von": "S14~sniffed-0.15",
+     "bis": 24.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinten",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "stinkwiese"
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "doc": {
+     "pos": [
+      -1.0,
+      0,
+      3.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 60
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtstinker",
+     "pos": [
+      0.75,
+      0,
+      -2.4
+     ],
+     "offen": 0,
+     "seite": 180
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF SNIFF",
+     "von": "S15~sniffed-0.15",
+     "bis": 25.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       13.6
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rosen",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "stinkwiese"
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "doc": {
+     "pos": [
+      -0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      0.65,
+      0,
+      2.5
+     ],
+     "offen": 0,
+     "art": "rosen",
+     "groesse": 0.75
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "doc",
+     "was": "nicken",
+     "von": "S16~roses-0.1",
+     "dauer": 1.0,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROSES!",
+     "von": "S16~roses-0.1",
+     "bis": 27.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6a9a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "duft",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "stinkwiese"
+   },
+   "licht": "stinktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtstinker",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "zu"
+    },
+    {
+     "id": "r1",
+     "typ": "stinkkram",
+     "pos": [
+      -1.9,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "rosen",
+     "groesse": 0.9
+    },
+    {
+     "id": "r2",
+     "typ": "stinkkram",
+     "pos": [
+      1.9,
+      0,
+      3.0
+     ],
+     "offen": 0,
+     "art": "rosen",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT THE SKUNK",
+     "von": "S17~roses-0.2",
+     "bis": 29.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.1,
+       15.0
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "stinkstrasse",
+    "dampf": true
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -1.0,
+      0,
+      3.1
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 20
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.7
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "umschauen",
+     "von": "S18~looked-0.1",
+     "dauer": 1.5,
+     "ausdruck": "skeptisch"
+    },
+    {
+     "wer": "oma",
+     "was": "umschauen",
+     "von": "S18~looked",
+     "dauer": 1.5,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH...",
+     "von": "S18~looked-0.1",
+     "bis": 31.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wer",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "stinkstrasse",
+    "dampf": true
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "kopf_kratzen",
+     "von": "S19-0.05",
+     "dauer": 1.5,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO?!",
+     "von": "S19~who-0.05",
+     "bis": 32.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "stinkstrasse",
+    "dampf": true
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "doc": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kl",
+     "typ": "stinkkram",
+     "pos": [
+      0,
+      1.62,
+      3.42
+     ],
+     "offen": 0,
+     "art": "nasenklammer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOUSE TO HOUSE",
+     "von": "S20~house-0.2",
+     "bis": 35.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flucht",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "stinkstrasse",
+    "dampf": true
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "doc": {
+     "pos": [
+      -0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      0.35,
+      0,
+      2.8
+     ],
+     "offen": 0,
+     "art": "klammer",
+     "groesse": 0.75
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "doc",
+     "was": "angstsprung",
+     "von": "S21~ran-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I QUIT!!!",
+     "von": "S21~clothespin-0.1",
+     "bis": 37.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S21~ran-0.2",
+     "dauer": 0.93,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socken",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "stinkstrasse",
+    "dampf": true
+   },
+   "licht": "stinktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "art": "socken"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S22~socks-0.1",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE SOCKS",
+     "von": "S22~socks-0.2",
+     "bis": 39.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreissig",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "stinkstrasse",
+    "dampf": true
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.8,
+      0,
+      2.9
+     ],
+     "ausdruck": "stolz",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      0.7,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "art": "socken",
+     "groesse": 0.75
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S23~worn-0.1",
+     "dauer": 1.5,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "30 YEARS",
+     "von": "S23~thirty-0.15",
+     "bis": 42.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "stinkwiese"
+   },
+   "licht": "stinktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtstinker",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT ANGRY",
+     "von": "S24~never-0.1",
+     "bis": 43.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flieht",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "stinkwiese"
+   },
+   "licht": "stinktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtstinker",
+     "pos": [
+      0.4,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "miene": "schock",
+     "seite": -20
+    },
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      -1.7,
+      0,
+      3.4
+     ],
+     "offen": 0,
+     "art": "socken",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO CLOSE!",
+     "von": "S25~away-0.2",
+     "bis": "S25~socks-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE SOCKS!!!",
+     "von": "S25~socks+0.15",
+     "bis": 47.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S25~handstand-0.4",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       17.0
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waschen",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "stinkwiese",
+    "fluss": "voll"
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.85,
+      0,
+      3.2
+     ],
+     "ausdruck": "ekel",
+     "richtung": 20
+    },
+    "zoe": {
+     "pos": [
+      1.15,
+      0,
+      3.2
+     ],
+     "ausdruck": "ekel",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      0.15,
+      -0.15,
+      4.6
+     ],
+     "offen": 0,
+     "art": "socken",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPLASH",
+     "von": "S26~washed-0.1",
+     "bis": 49.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluss",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "stinkwiese",
+    "fluss": "leer"
+   },
+   "licht": "stinktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "stinkkram",
+     "pos": [
+      -0.5,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "fluss"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE.",
+     "von": "S27~left-0.1",
+     "bis": "S27.ende+1.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S27~left+0.15",
+     "dauer": 1.49,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S27.ende+1.4",
+   "ort": {
+    "name": "stinkwiese",
+    "fluss": "leer"
+   },
+   "licht": "stinktag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -0.95,
+      0,
+      2.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 10
+    },
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.3
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S27.ende+1.6",
+     "dauer": 1.4,
+     "ausdruck": "peinlich"
+    },
+    {
+     "wer": "zoe",
+     "was": "facepalm",
+     "von": "S27.ende+1.9",
+     "dauer": 1.3,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "30 YEARS...",
+     "von": "S27.ende+1.7",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
