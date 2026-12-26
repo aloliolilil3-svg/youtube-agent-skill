@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 07:25 UTC:** bis 361 Wombat alles geschickt und im Ordner; 363 Krabbe: beide Teile rechnen; nächste Nummern 364 (Ball), 365 (Tier).
+**Stand 26.12., 07:55 UTC:** bis 363 Krabbe alles geschickt und im Ordner; 365 Leierschwanz: Teil 1 rechnet, Teil 2 Stimme läuft; nächste Nummern 364 (Ball), 367 (Tier).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)

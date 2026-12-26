@@ -1,0 +1,1774 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Do NOT Open the Door 🚪 Part 1",
+ "geschichte": "en/365-lyrebird-town-1",
+ "zufall": 3651,
+ "figuren": {
+  "tori": {
+   "name": "Tori",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#ffd23a",
+   "hose": "#ffd23a",
+   "unterteil": "hose",
+   "aermel": "lang",
+   "schuhe": "#ff6aa0",
+   "motiv": "stern",
+   "motivfarbe": "#5a4ae0"
+  },
+  "max": {
+   "name": "Max",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#d86a2a",
+   "oberteil": "#7ac8ff",
+   "hose": "#7ac8ff",
+   "unterteil": "hose",
+   "aermel": "lang",
+   "extras": [
+    "muetze"
+   ],
+   "extra_farbe": "#ff6a5a",
+   "schuhe": "#ffffff"
+  },
+  "dad": {
+   "name": "Dad",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "#1a1420",
+   "oberteil": "#2fb070",
+   "hose": "#3a3f5a",
+   "extras": [
+    "bart"
+   ],
+   "extra_farbe": "#1a1420",
+   "schuhe": "#ffffff"
+  },
+  "mom": {
+   "name": "Mom",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "wellen",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#ff6a8a",
+   "unterteil": "rock",
+   "hose": "#6a4ae0",
+   "schuhe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "leierstrasse",
+    "nacht": true
+   },
+   "licht": "leiernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.62,
+     "art": "tuer",
+     "wer": "auge",
+     "nacht": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO NOT OPEN!",
+     "von": 0.05,
+     "bis": 0.86,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": 0.05,
+     "dauer": 0.8,
+     "weit": 0.85,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~door-0.05",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leierzimmer",
+   "figuren": {
+    "tori": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tori",
+     "was": "panikarme",
+     "von": "S01~door",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOOOO!",
+     "von": "S01~door",
+     "bis": 1.6,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "leierstrasse"
+   },
+   "licht": "leiertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "art": "tuer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOBODY?!",
+     "von": "S02~nobody",
+     "bis": 3.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S02-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klingel",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "leierwald"
+   },
+   "licht": "leiertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtleier",
+     "pos": [
+      -0.35,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "ruft",
+     "groesse": 0.92,
+     "ding": "klingel",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DING DONG!",
+     "von": "S03~doorbell-0.3",
+     "bis": 5.16,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       18.2
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "leierwald"
+   },
+   "licht": "leiertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtleier",
+     "pos": [
+      -0.35,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.92,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HOME",
+     "von": "S04~giant-0.1",
+     "bis": 7.19,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       17.4
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alles",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "leierwald"
+   },
+   "licht": "leiertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtleier",
+     "pos": [
+      -0.35,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "ruft",
+     "groesse": 0.92,
+     "ding": "mund",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLAH BLAH BLAH",
+     "von": "S05~every-0.1",
+     "bis": 9.54,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       17.0
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "leierstrasse"
+   },
+   "licht": "leiertag",
+   "figuren": {
+    "tori": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tori",
+     "was": "nicken",
+     "von": "S06-0.1",
+     "dauer": 0.8,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S06-0.1",
+     "bis": 10.58,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kamera",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "leierwald"
+   },
+   "licht": "leiertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "klang",
+     "ding": "kamera"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK!",
+     "von": "S07-0.1",
+     "bis": 11.69,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "leierstrasse"
+   },
+   "licht": "leiertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "klang",
+     "ding": "auto"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WEE-OO! WEE-OO!",
+     "von": "S08-0.1",
+     "bis": 12.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baby",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leierzimmer",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "klang",
+     "ding": "baby"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAAAAH!",
+     "von": "S09-0.1",
+     "bis": 14.14,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohren",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "leierstrasse"
+   },
+   "licht": "leiertag",
+   "figuren": {
+    "dad": {
+     "pos": [
+      -1.0,
+      0,
+      2.8
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    },
+    "tori": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    },
+    "mom": {
+     "pos": [
+      1.0,
+      0,
+      2.8
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "dad",
+     "was": "umschauen",
+     "von": "S10-0.1",
+     "dauer": 1.6,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "mom",
+     "was": "umschauen",
+     "von": "S10~nobody",
+     "dauer": 1.5,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAS THAT REAL?",
+     "von": "S10~trusts-0.2",
+     "bis": 16.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "glocke",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "leierstrasse",
+    "nacht": true
+   },
+   "licht": "leiernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "klang",
+     "ding": "glocke"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "12:00 AM",
+     "von": "S11~rang-0.2",
+     "bis": 18.59,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pyjama",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "leierstrasse",
+    "nacht": true
+   },
+   "licht": "leiernacht",
+   "figuren": {
+    "tori": {
+     "pos": [
+      -0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "muede",
+     "richtung": 0
+    },
+    "max": {
+     "pos": [
+      0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tori",
+     "was": "umschauen",
+     "von": "S12~school",
+     "dauer": 1.4,
+     "ausdruck": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FIRST CLASS: SLEEP",
+     "von": "S12~pajamas-0.4",
+     "bis": 20.79,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eis",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "leierstrasse"
+   },
+   "licht": "leiertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "eiswagen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ICE CREAM!!!",
+     "von": "S13~ice",
+     "bis": "S13~eleven-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ad0"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN?!",
+     "von": "S13~eleven+0.25",
+     "bis": 23.15,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       14.2
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keins",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "leierstrasse"
+   },
+   "licht": "leiertag",
+   "figuren": {
+    "tori": {
+     "pos": [
+      -0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "traurig_traene",
+     "richtung": 0
+    },
+    "max": {
+     "pos": [
+      0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "weinen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "weinen",
+     "von": "S14~have-0.2",
+     "dauer": 1.6,
+     "ausdruck": "weinen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO MEAN!",
+     "von": "S14~ice-0.1",
+     "bis": 25.2,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhig",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leierzimmer",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "bad"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA?",
+     "von": "S15~calm-0.1",
+     "bis": 27.16,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       13.8
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bad",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leierzimmer",
+   "figuren": {
+    "tori": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0.75,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "art": "bad",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tori",
+     "was": "winken",
+     "von": "S16-0.1",
+     "dauer": 1.4,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "besetzt",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leierzimmer",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "bad"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OCCUPIED!",
+     "von": "S17~occupied",
+     "bis": 30.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oft",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leierzimmer",
+   "figuren": {
+    "tori": {
+     "pos": [
+      1.35,
+      0,
+      3.0
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      -0.6,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "art": "bad",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tori",
+     "was": "kopf_kratzen",
+     "von": "S18-0.1",
+     "dauer": 1.4,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMM...",
+     "von": "S18~lot-0.2",
+     "bis": 32.2,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "feuer",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leierzimmer",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "klang",
+     "ding": "feuer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEEP! BEEP! BEEP!",
+     "von": "S19~alarm-0.2",
+     "bis": 34.21,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       11.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "egal",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leierzimmer",
+   "figuren": {
+    "dad": {
+     "pos": [
+      -1.0,
+      0,
+      2.8
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0
+    },
+    "tori": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    },
+    "mom": {
+     "pos": [
+      1.0,
+      0,
+      2.8
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "dad",
+     "was": "schulterzucken",
+     "von": "S20-0.1",
+     "dauer": 1.3,
+     "ausdruck": "gelangweilt"
+    },
+    {
+     "wer": "tori",
+     "was": "kopfschuetteln",
+     "von": "S20~all",
+     "dauer": 1.2,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NICE TRY, BIRD",
+     "von": "S20~ignored-0.3",
+     "bis": 35.93,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt2",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leierzimmer",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "toast"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH.",
+     "von": "S21~real-0.05",
+     "bis": 37.26,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       10.8
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "toast",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leierzimmer",
+   "figuren": {
+    "tori": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0.75,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "toast",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tori",
+     "was": "facepalm",
+     "von": "S22~still-0.2",
+     "dauer": 1.4,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOODBYE, TOAST",
+     "von": "S22~smoking-0.3",
+     "bis": 39.2,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "leierstrasse",
+    "nacht": true
+   },
+   "licht": "leiernacht",
+   "figuren": {
+    "tori": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tori",
+     "was": "umschauen",
+     "von": "S23~night-0.1",
+     "dauer": 1.8,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A NEW ONE?",
+     "von": "S23~new-0.1",
+     "bis": 41.58,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meine",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "leierstrasse",
+    "nacht": true
+   },
+   "licht": "leiernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "klang",
+     "ding": "mund"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT IS ME!",
+     "von": "S24~own-0.1",
+     "bis": 43.15,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "draussen",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leiernacht",
+   "figuren": {
+    "tori": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0.75,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "art": "tuer",
+     "nacht": true,
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tori",
+     "was": "zappeln",
+     "von": "S25-0.1",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUTSIDE?!",
+     "von": "S25~outside-0.1",
+     "bis": 44.59,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rein",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leiernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "leierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "tuer",
+     "nacht": true,
+     "wer": "auge"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LET ME IN...",
+     "von": "S26~let-0.05",
+     "bis": "S26.ende+1.0",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S26~let",
+     "dauer": 1.6,
+     "weit": 0.4,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       12.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S26.ende+1.1",
+   "ort": {
+    "name": "leierflur"
+   },
+   "licht": "leiernacht",
+   "figuren": {
+    "tori": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tori",
+     "was": "angstsprung",
+     "von": "S26.ende+1.2",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    },
+    {
+     "wer": "tori",
+     "was": "zappeln",
+     "von": "S26.ende+2.2",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S26.ende+1.9",
+     "bis": "S26.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

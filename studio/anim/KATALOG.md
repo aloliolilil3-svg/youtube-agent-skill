@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 177 · Requisit: 536 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 178 · Übergang: 5
+Stand: Ort: 180 · Requisit: 538 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 181 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3124,6 +3124,88 @@ Art: **innen** · Standardlicht: `lebens_studio` · Aliase: `cartoon_living_room
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | ins Zimmer |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `leierflur`
+
+Flur im Haus: Holzboden, türkise Tapete mit Punkten, Bilderrahmen, Teppich, Lampe. Mitte frei für eine Tür.
+
+Art: **innen** · Standardlicht: `leierzimmer` · Aliase: `lyrebird_hallway` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Flur von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `leierstrasse`
+
+Straße auf dem Rücken des Leierschwanzes: zimtroter Federboden, Weg aus cremefarbenen Platten, bunte Häuser, hinten steht der riesige gestreifte Leier-Schwanz; nacht. Mitte frei.
+
+Art: **außen** · Standardlicht: `leiertag` · Aliase: `lyrebird_back_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Nacht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `leierwald`
+
+Wald aus türkisgrünen Baumfarnen mit runder Tanzfläche aus Erde, Hügeln und Glühwürmchen; nacht = Mond und Sterne. Mitte frei für den Riesen-Vogel.
+
+Art: **außen** · Standardlicht: `leiertag` · Aliase: `fern_forest` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Nacht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wald von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -8578,6 +8660,19 @@ Gruppe winziger Menschen aus Lehm (0.42 m) mit Punkt-Augen, in Reihen. „leben�
 | `farbe` | Farbe | `#a8683f` | Lehm |
 | `krumm` | true/false | `false` | die erste Figur ist schief und dick geraten (Kratos’ erster Versuch) |
 
+### `leierkram`
+
+Kram für die Leierschwanz-Stadt: tuer (Haustür mit Klingel; offen = geht auf; wer: nichts\|auge\|opa\|schnabel), bad (Badtür mit Schild OCCUPIED und Zeitungsstapel; offen = fällt um, dahinter leeres Bad), klo (leeres Bad mit Postkarte), karte (große Postkarte), klang (ding mit Schallringen), toast (Toaster mit Rauch, Flammen aus), fenster (Fenster mit riesigem Vogelauge), eiswagen (Eiswagen aus lauter Schallringen, durchsichtig), menge (fünf Sprechblasen DANGER!), date (gedeckter Tisch mit Kerze). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lyrebird_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `tuer` \\| `bad` \\| `klo` \\| `karte` \\| `klang` \\| `toast` \\| `fenster` \\| `eiswagen` \\| `menge` \\| `date` | `tuer` | was |
+| `wer` | `nichts` \\| `auge` \\| `opa` \\| `schnabel` | `nichts` | wer hinter der Tür steht |
+| `ding` | `klingel` \\| `kamera` \\| `auto` \\| `baby` \\| `glocke` \\| `feuer` \\| `mund` | `klingel` | welches Geräusch |
+| `nacht` | true/false | `false` | draußen Nacht |
+| `schrift` | Text | `OCCUPIED` | Aufschrift |
+
 ### `leuchtkugel`
 
 Pulsierend leuchtende Kugel auf einem Sockel (mit schwachem eigenem Licht). · Größe ≈ 0.35 m · Halten: mit beiden Händen · Aliase: `orb`, `kristallkugel`, `zauberkugel`
@@ -10743,6 +10838,20 @@ Riesige buttergelbe Dekorier-Krabbe von vorn (etwa 8 breit, 6 hoch mit Stadt), b
 | `deko` | `stadt` \\| `natur` \\| `leer` \\| `disco` \\| `opa` | `stadt` | was auf dem Rücken klebt |
 | `ding` | `schule` \\| `baeckerei` \\| `haus` \\| `opa` | `schule` | was sie wegnimmt |
 | `hut` | true/false | `false` | Opa als Hut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
+### `stadtleier`
+
+Riesiger Leierschwanz von der Seite (schaut nach rechts, etwa 7 breit, 7.5 hoch mit Schwanz), Stadt auf dem Rücken. tut: steht \| ruft (Schnabel auf, Schallringe, „ding“ schwebt vor dem Schnabel) \| tanzt \| gaehnt \| geht \| weg (schaut weg und pfeift unschuldig). dame = hellblau mit Baskenmütze, ohne Stadt; links = schaut nach links. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lyrebird_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `ruft` \\| `tanzt` \\| `gaehnt` \\| `geht` \\| `weg` | `steht` | was er tut |
+| `ding` | `nichts` \\| `klingel` \\| `kamera` \\| `auto` \\| `baby` \\| `glocke` \\| `feuer` \\| `mund` | `nichts` | welches Geräusch |
+| `dame` | true/false | `false` | die Dame |
+| `links` | true/false | `false` | schaut nach links |
+| `stadt` | true/false | `true` | Stadt auf dem Rücken |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtmaus`
@@ -16292,6 +16401,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `lebens_studio` | Trickfilm-Studio: weiches warmes Hauptlicht von links vorn, kühle Kante von hinten, klare Farben (Lebenstipps in 3D). | `studio_film` |
 | `lebens_studio_dunkel` | Trickfilm-Studio, dramatisch: dunkles Blauviolett, hartes Licht von unten rechts – für fiese Momente. | `studio_boese` |
 | `lebens_wintertag` | Trickfilm-Studio, Wintermorgen: tiefe warme Sonne, blaue Schatten, blauer Himmel. | `studio_winter` |
+| `leiernacht` | Mondnacht im Farnwald, Gesichter gut sichtbar. | – |
+| `leiertag` | Heller Farnwald, frisch, klare Gesichter. | – |
+| `leierzimmer` | Warmes Licht im Flur, klare Gesichter. | – |
 | `llanogrusel` | Wie llanonacht, aber fast schwarz: Mond im Rücken, nur kaltes Streiflicht auf der Gestalt. | – |
 | `llanonacht` | Vollmondnacht auf dem Land: schwarzblauer Himmel, kaltes Mondlicht, Gesichter lesbar, dunkler Dunst. | – |
 | `mantellicht` | Warmes Laternenlicht mitten in der Nacht: der Blick in den Mantel des Pfeifers (geborgen, golden), hinten violette Nacht. | – |
