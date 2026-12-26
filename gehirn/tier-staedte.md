@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 06:05 UTC:** bis 355 Mistkäfer alles geschickt und im Ordner; 357 Kolibri: Bausteine und Drehbücher fertig, Stimmen laufen; nächste Nummern 358 (Ball), 359 (Tier).
+**Stand 26.12., 06:30 UTC:** bis 357 Kolibri alles geschickt und im Ordner; 359 Schützenfisch: Bausteine und Drehbücher fertig, Teil 1 rechnet; nächste Nummern 360 (Ball), 361 (Tier).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -160,3 +160,11 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Er zielte neun Jahre auf die Fliege auf Opas Kopf und traf nie – er braucht eine Brille (aus zwei Schwimmbecken). Auf der Fliege lebt eine winzige Stadt mit winzigem Opa, der auch eine Fliege auf dem Kopf hat.
 - Versteckter Hinweis: In Teil 1 sitzt die Fliege in jedem Bild auf Opas Kopf (auch auf Schirm, Bart-Verkleidung und Oma-Perücke), und der Fisch kneift die Augen zusammen.
 - Eigener Look: silber-lila mit dunklen Streifen, orange Flossen, orange Kopfhörer. Nicht wie Flossen-Figuren aus Findet Nemo.
+
+## Wombat (361)
+- Macht würfelförmigen Kot, etwa 80 bis 100 Stück pro Nacht; die Form entsteht im Darm; vermutlich als Reviermarke auf Steinen und Baumstämmen, weil Würfel nicht so leicht wegrollen – das ist eine Vermutung, manche Forscher zweifeln ([National Geographic](https://www.nationalgeographic.com/animals/article/wombat-poop-cube-why-is-it-square-shaped), [The Conversation](https://theconversation.com/why-do-wombats-do-cube-shaped-poo-55975), [Smithsonian](https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/), [McGill](https://mcgill.ca/oss/article/did-you-know/wombats-poop-squares)).
+- Verteidigt den Bau mit dem harten Hinterteil ([National Geographic](https://www.nationalgeographic.com/animals/article/wombat-poop-cube-why-is-it-square-shaped)).
+- Teil 1: Jeden Morgen hundert Gratis-Ziegel; die ganze Stadt ist daraus gebaut, Opa trägt eine Kette davon. Nachts: Plop. „Grandpa, take off the necklace.“
+- Teil 2: Die Stadt ist von oben ein Liebesbrief. Drüben fragt eine Wombat-Dame „MARRY ME?“, unsere Stadt sagte „NOW“ – bis Opa für seine Garage das W nahm: „NO“. Repariert, aber falsch herum: „NOM“. Antwort: „NOM NOM“. Hochzeit in der Pizzeria.
+- Versteckte Hinweise: Der Bürgermeister trägt in Teil 1 immer eine Wäscheklammer auf der Nase; überall Schilder „DO NOT LICK“; Opas Garage hat die Form eines W.
+- Eigener Look: karamellbraun mit lila Bauchtasche und mintgrünem Schweißband; die Dame cremeweiß mit gelber Schleife.
