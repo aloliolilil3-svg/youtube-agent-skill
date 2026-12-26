@@ -314,6 +314,17 @@ acc({ name: 'zauberhut', ort: 'kopf', beschreibung: 'Spitzer Zauberhut mit breit
   return gruppe(krempe, kegel);
 } });
 
+acc({ name: 'riesenhut', ort: 'kopf', beschreibung: 'Übertrieben großer, hoher Hut mit breiter Krempe, gelbem Band und weißer Blume (Farbe: extra_farbe, z. B. "rot").', baue: (c, o) => {
+  const k = o.kopf, kk = c.skala || 1, y = oben(k);
+  const krempe = zylinder(0.6 * kk, 0.6 * kk, 0.045 * kk, o.farbe, { segmente: 40, rau: 0.6 }); krempe.position.set(0, y + 0.02 * kk, 0);
+  const rohr = zylinder(0.36 * kk, 0.4 * kk, 0.56 * kk, o.farbe, { segmente: 36, rau: 0.6 }); rohr.position.set(0, y + 0.31 * kk, 0);
+  const band = zylinder(0.41 * kk, 0.415 * kk, 0.12 * kk, '#ffd23a', { segmente: 36, rau: 0.6 }); band.position.set(0, y + 0.1 * kk, 0);
+  const teile = [krempe, rohr, band];
+  for (let i = 0; i < 5; i++) { const b = kugel(0.075 * kk, '#ffffff', { detail: 1, rau: 0.8 }); b.position.set((0.15 + 0.09 * Math.cos(i * 1.257)) * kk, y + (0.24 + 0.09 * Math.sin(i * 1.257)) * kk, 0.38 * kk); teile.push(b); }
+  const m = kugel(0.06 * kk, '#ff9a3a', { detail: 1, rau: 0.8 }); m.position.set(0.15 * kk, y + 0.24 * kk, 0.42 * kk); teile.push(m);
+  return gruppe(teile);
+} });
+
 acc({ name: 'fliege', ort: 'koerper', beschreibung: 'Fliege am Kragen (Farbe: extra_farbe).', baue: (c, o) => {
   const m = o.masse, s = m.skala, f = o.farbe;
   const teile = [];

@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 169 · Requisit: 528 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 170 · Übergang: 5
+Stand: Ort: 171 · Requisit: 530 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 161 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 172 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2241,6 +2241,67 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `klasse`, `classr
 |---|---|
 | `plakat` | Plakat an der rechten Wand (1.0 × 0.7 m) |
 | `tafel` | die grüne Tafel (3.2 × 1.25 m) – Kreideschrift, z. B. „2 + 2 = ?“ |
+
+### `kolihimmel`
+
+Bunte Blumenwiese und Wolken ziehen vorbei (rollt = Tempo, negativ = rückwärts, 0 = steht); nacht = Mond und Sterne; ast = dicker Ast unter den Füßen des schlafenden Vogels. Mitte frei für den Riesenkolibri.
+
+Art: **außen** · Standardlicht: `kolitag` · Aliase: `hummingbird_sky` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `rollt` | Zahl (≥ -8, ≤ 8) | `1` | Tempo der Landschaft |
+| `nacht` | true/false | `false` | Mondnacht |
+| `ast` | true/false | `false` | Ast zum Schlafen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wiese von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kolistrasse`
+
+Straße aus türkisen Federn auf dem Kolibri, bunte Häuser links und rechts, Mitte frei. bebt = alles zittert; dreht = Himmel dreht sich (der Vogel fliegt im Kreis); wind = Flugstreifen; nacht = Mond und Sterne.
+
+Art: **außen** · Standardlicht: `kolitag` · Aliase: `hummingbird_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `bebt` | true/false | `false` | zittert |
+| `dreht` | Zahl (≥ 0, ≤ 6) | `0` | Himmel dreht sich |
+| `wind` | Zahl (≥ 0, ≤ 6) | `0` | Flugstreifen |
+| `nacht` | true/false | `false` | Mondnacht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `kopfzimmer`
 
@@ -7526,6 +7587,18 @@ Ein Auge mit Hut, zwei Beinchen und Koffer (2.4 m hoch, Füße bei y 0, Blick +Z
 | `geht` | true/false | `false` | Beine laufen immer |
 | `dreht` | Zahl (≥ -180, ≤ 180) | `90` | Drehung beim Gehen (Grad) |
 
+### `kolikram`
+
+Kleinkram für die Kolibri-Stadt: hut (Opas riesiger roter Hut mit Poliertuch), testament (Papierrolle; schrift), socke, shake (wackelnder Milchshake; oeffnen = läuft über), bus (Schulbus fährt rückwärts herein; oeffnen), herz (Herz-Monitor; schrift = Zahl, flott = Tempo des Herzens), zucker (Berg aus Bonbons; oeffnen = wächst), haus (Haus wechselt elfmal die Farbe), karte (Tafel: Vogel fliegt im Kreis), mint (uraltes Bonbon mit Spinnweben auf Kissen), schnabel (schlafender Riesenkopf, Bonbons rollen den Schnabel hinunter; wach = Augen auf), zunge (Schnabel leckt blitzschnell in roter Blüte), kalender (TUESDAY, Blätter fliegen; oeffnen), rotes (Ampel, Tomate, Ball), kuchen (FREE CAKE). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hummingbird_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `hut` \\| `testament` \\| `socke` \\| `shake` \\| `bus` \\| `herz` \\| `zucker` \\| `haus` \\| `karte` \\| `mint` \\| `schnabel` \\| `zunge` \\| `kalender` \\| `rotes` \\| `kuchen` | `hut` | was |
+| `flott` | Zahl (≥ 0, ≤ 12) | `6` | Herztempo |
+| `wach` | true/false | `false` | Augen auf |
+| `schrift` | Text | `LAST WILL` | Aufschrift, \| = neue Zeile |
+
 ### `kommode`
 
 Kommode mit Schubladen (klein = Nachttisch über „groesse“). · Größe ≈ 0.9 m · Halten: mit beiden Händen · Aliase: `nachttisch`
@@ -10442,6 +10515,21 @@ Große Faltkarte (0.95 × 0.7 m, Bild nach +Z, Ursprung Mitte) von Pip, dem veri
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `verkehrt` | true/false | `true` | steht auf dem Kopf |
+
+### `stadtkolibri`
+
+Riesiger Kolibri schräg von der Seite (Schnabel nach rechts vorn, Schwanz links unten, etwa 8 breit, 7 hoch) mit Stadt auf dem Rücken. tut: fliegt \| kreis (dreht sich im Kreis, jagt seinen Schwanz) \| schlaeft (Flügel angelegt, hängt tief); stuerzt (fällt im Schlaf kopfüber vom Himmel und plumpst bei Sekunde 0,75 auf, nur für den Filmanfang). hut = Opas riesiger roter Hut auf dem Haus am Schwanz (oeffnen = fliegt weg); kopf = Opas knallroter Kopf schaut dort aus dem Dach; kalt = Eiszapfen und Reif; zittert; tempo; miene. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hummingbird_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `fliegt` \\| `kreis` \\| `schlaeft` \\| `stuerzt` | `fliegt` | was er tut |
+| `hut` | true/false | `true` | roter Hut am Schwanz |
+| `kopf` | true/false | `false` | Opas roter Kopf |
+| `kalt` | true/false | `false` | Eiszapfen |
+| `zittert` | true/false | `false` | zittert |
+| `tempo` | Zahl (≥ 0, ≤ 6) | `1` | Tempo |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtmaus`
 
@@ -15743,6 +15831,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `pflaster` | gesicht | Pflaster auf der Wange (nach einem Sturz). |
 | `poncho_alt` | koerper | Zerfetzter, dunkelroter Poncho mit hellen Streifen und Fransen über dünnem Körper. |
 | `posttasche` | koerper | Pip, der verirrte Postbote: Gurt, große Brieftasche an der Hüfte mit herausschauenden Briefen und breiter Regenkragen (Taschenfarbe: extra_farbe). |
+| `riesenhut` | kopf | Übertrieben großer, hoher Hut mit breiter Krempe, gelbem Band und weißer Blume (Farbe: extra_farbe, z. B. "rot"). |
 | `riesenschnauzer` | kopf | Mächtiger geschwungener Schnurrbart (Greg); Farbe: extra_farbe. |
 | `robe` | koerper | Lange Robe mit weiten Ärmeln und Goldkante in „extra_farbe“ (Meister, Beamte, Könige). |
 | `rucksack` | koerper | Rucksack auf dem Rücken (Farbe: extra_farbe). |
@@ -15930,6 +16019,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `kaefernacht` | Sternennacht, Gesichter gut sichtbar. | – |
 | `kaefertag` | Warme Savanne, klare helle Gesichter. | – |
 | `kerzenhuette` | Holzhütte bei Kerzenlicht: warmes, enges Licht, dunkle Ecken. | – |
+| `kolinacht` | Mondnacht, Gesichter gut sichtbar. | – |
+| `kolitag` | Heller Sommermorgen, klare Gesichter. | – |
 | `krachabend` | Neon-Abend auf dem Krachplatz (wie neonabend). | – |
 | `krachfinale` | Großes Finale (wie neonboss). | – |
 | `laterne_aus` | Laterne und Sonne sind aus: fast schwarz, nur ein kalter blauer Rand. | – |
