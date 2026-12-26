@@ -1,0 +1,54 @@
+// 1500 Bälle, ein geheimes Bild (410): Bälle regnen durch Stifte in einen Kasten, reine Schwerkraft und Stöße, niemand lenkt sie. Die Farbe jedes Balls wird vorab aus seinem Endplatz gelesen,
+// darum wächst von unten ein Bild: erst sieht es aus wie ein Herz, dann wie eine Melone, am Ende ist es eine Erdbeere. Dann klappt der Boden auf (= erster Moment des Films, nahtlose Schleife). Kein Mund, keine Augen.
+import * as K from './kern.js';
+const { MX, TAU, klemm, lerp, glatt, raus, feder, rgba, mix, zieh, fuell, ell } = K;
+const L = 90, RE = 990, BO = 1590, DECK = 415, N = 1500, RB = 11.5, G = 1900, SUB = 1 / 300, FUELL = 33, BILD = 5;
+const zuf = K.zufall(4101226), STIFT = []; for (let r = 0; r < 4; r++) for (let i = -5; i <= 5; i++) { const x = MX + i * 86 + (r % 2 ? 43 : 0); if (x > L + 30 && x < RE - 30) STIFT.push([x, 478 + r * 62]); }
+const X = new Float64Array(N), Y = new Float64Array(N), VX = new Float64Array(N), VY = new Float64Array(N), PX = new Float64Array(N), PY = new Float64Array(N), Rr = new Float64Array(N), GEB = new Float64Array(N), LAND = new Float64Array(N).fill(-1), LX = new Float64Array(N), PIN = [];
+const BX = [], BY = []; const EX = new Float64Array(N), EY = new Float64Array(N); let ZEIGT = 0, AUF = 0;
+(function lauf() { const z = 25, nx = Math.ceil(1080 / z) + 2, ny = Math.ceil(2700 / z), kopf = new Int32Array(nx * ny), folge = new Int32Array(N), da = []; let n = 0, s = 0;
+  for (let i = 0; i < N; i++) { GEB[i] = Math.pow(i / N, 1.3) * FUELL; Rr[i] = RB * (0.94 + 0.12 * zuf()); }
+  for (; ;) { const t = s * SUB; while (n < N && GEB[n] <= t) { X[n] = MX + 260 * (zuf() - 0.5); Y[n] = DECK - 40; VX[n] = 160 * (zuf() - 0.5); VY[n] = 260 + 120 * zuf(); n++; }
+    for (let i = 0; i < n; i++) { VY[i] += G * SUB; PX[i] = X[i]; PY[i] = Y[i]; X[i] += VX[i] * SUB; Y[i] += VY[i] * SUB; }
+    kopf.fill(-1); const zelle = (i) => klemm(Math.floor(X[i] / z) + 1, 0, nx - 1) + nx * klemm(Math.floor(Y[i] / z) + 1, 0, ny - 1);
+    for (let i = 0; i < n; i++) { if (Y[i] > 2300) continue; const k = zelle(i); folge[i] = kopf[k]; kopf[k] = i; }
+    for (let it = 0; it < 5; it++) { for (let k = nx * (ny - 1) - 2; k > 0; k--) for (let i = kopf[k]; i >= 0; i = folge[i]) for (let d = 0; d < 5; d++) { const kk = d === 0 ? k : k + (d === 1 ? 1 : nx + d - 3); for (let j = d ? kopf[kk] : folge[i]; j >= 0; j = folge[j]) { const dx = X[j] - X[i], dy = Y[j] - Y[i], m = Rr[i] + Rr[j], q = dx * dx + dy * dy; if (q >= m * m || q < 1e-9) continue; const l = Math.sqrt(q), e = (m - l) / l, o = dy > 0 ? 0.8 : 0.2; X[i] -= dx * e * o; Y[i] -= dy * e * o; X[j] += dx * e * (1 - o); Y[j] += dy * e * (1 - o); } }
+      for (let i = 0; i < n; i++) { const r = Rr[i]; if (Y[i] < BO + 30) { if (X[i] < L + r) X[i] = L + r; if (X[i] > RE - r) X[i] = RE - r; } if (!AUF && Y[i] > BO - r) Y[i] = BO - r; } }
+    for (let i = 0; i < n; i++) { let vx = (X[i] - PX[i]) / SUB, vy = (Y[i] - PY[i]) / SUB; if (Y[i] < 700) for (const [a, b] of STIFT) { const dx = X[i] - a, dy = Y[i] - b, m = Rr[i] + 11, q = dx * dx + dy * dy; if (q < m * m) { const l = Math.sqrt(q) || 1, ux = dx / l, uy = dy / l; X[i] = a + ux * m; Y[i] = b + uy * m; const vn = vx * ux + vy * uy; if (vn < 0) { vx -= 1.5 * vn * ux; vy -= 1.5 * vn * uy; if (vn < -200) PIN.push([t, a, b, i]); } } }
+      const v = Math.hypot(vx, vy), max = 1700; if (v > max) { vx *= max / v; vy *= max / v; } const dv = VY[i] - vy; if (LAND[i] < 0 && Y[i] > 700 && dv > 220) { LAND[i] = t; LX[i] = X[i]; }
+      const ruhig = LAND[i] >= 0 && !AUF; if (ruhig && vy < -40) vy = -40 - (-vy - 40) * 0.45; const f = ruhig ? 0.985 : 0.9998; VX[i] = vx * f; VY[i] = vy * f; }
+    if (s % BILD === 0) { BX.push(Float32Array.from(X.subarray(0, n))); BY.push(Float32Array.from(Y.subarray(0, n))); }
+    if (!AUF && t > FUELL + 1.1 && !ZEIGT) { ZEIGT = t; } if (ZEIGT && !AUF && t > ZEIGT + 2.7) { AUF = t; EX.set(X); EY.set(Y); }
+    if (AUF && t > AUF + 1.75) break; s++; } })();
+
+// ---- das Bild: Farbe aus dem Endplatz ----
+const halb = (y) => { const q = (1545 - y) / 640; if (q <= 0 || q > 1.03) return 0; return q < 0.74 ? 345 * Math.pow(Math.sin(Math.PI / 2 * q / 0.74), 0.8) : 345 * Math.sqrt(Math.max(0, 1 - Math.pow((q - 0.74) / 0.36, 2))); };
+const blatt = (x, y) => { const dx = x - MX, dy = y - 912, a = Math.atan2(dy, dx), d = Math.hypot(dx * 0.86, dy * 1.12); return d < 118 + 92 * Math.cos(6 * a + Math.PI / 2 * 0); };
+const farbe = (x, y, i) => { if (Math.abs(x - (MX + 26 * (880 - y) / 130)) < 24 && y > 762 && y < 900) return '#1f8a3a'; if (blatt(x, y)) return i % 3 ? '#2fc24a' : '#5ae05a'; const h = halb(y); if (h > 0 && Math.abs(x - MX) < h) { if (h - Math.abs(x - MX) < 26 || halb(y + 26) < Math.abs(x - MX)) return '#c40a34';
+    if (y < 1345) { const r = Math.round((1330 - y) / 96), yy = 1330 - r * 96, v = r % 2 ? 66 : 0, xx = MX + v + Math.round((x - MX - v) / 132) * 132; if (Math.hypot(x - xx, (y - yy) * 0.75) < 18) return '#4a0a24'; } return x < MX - 110 && y < 1180 && h - (MX - x) < 105 && h - (MX - x) > 48 ? '#ff9ab0' : i % 4 ? '#ff2a4a' : '#ff4a62'; }
+  return ((x + y) / 90 | 0) % 2 ? '#ffd23a' : '#ffe27a'; };
+const F = Array.from({ length: N }, (_, i) => farbe(EX[i], EY[i], i));
+const BUNT = ['#ff3a5e', '#ffd23a', '#3ad8ff', '#4ae06a', '#ff7ae0', '#ff8a2a', '#9a6aff'], F2 = F.map((_, i) => BUNT[(i * 5 + (i >> 3)) % 7]), FILM = AUF + 0.4, T0 = AUF + 0.12; export const eigen = true, dauer = +FILM.toFixed(4); const zeit = (w) => (T0 + w.t) % FILM;
+export function neu() { return Object.assign(K.neueWelt({ farben: ['#ffffff'], fr: 0, stoss: false }), { zahl: 0 }); }
+const LS = [...LAND.keys()].filter((i) => LAND[i] >= 0).sort((a, b) => LAND[a] - LAND[b]), TAKT = 0.1875;
+// Töne: im festen Takt spielt immer der Ball, der gerade gelandet ist; seine Stelle links/rechts bestimmt die Höhe
+const EV = []; { let j = 0; for (let k = 1; k * TAKT < ZEIGT; k++) { const t = k * TAKT; let c = -1; while (j < LS.length && LAND[LS[j]] <= t) c = LS[j++]; if (c >= 0) EV.push([t, 'note', LX[c], k]); if (k % 16 === 8) EV.push([t, 'grund', MX, k / 16 | 0]); } PIN.forEach((p, i) => { if (i % 5 === 0) EV.push([p[0], 'stift', p[1], 0]); }); EV.push([ZEIGT, 'fertig', MX, 0], [AUF - 0.5, 'wisch', MX, 0], [AUF, 'auf', MX, 0]); }
+export function schritt(w, dt) { const t = zeit(w); for (const e of EV) { let d = e[0] - t; if (d < 0) d += FILM; if (d < 0 || d >= dt) continue; const [, a, x, k] = e, h = klemm(t / FUELL);
+    if (a === 'note') { const p = Math.round((x - L) / (RE - L) * 5 + 6 * h); w.laut('harfe', (k % 4 === 0 ? 0.85 : 0.5) + 0.15 * h, x, klemm(p, 0, 13)); } else if (a === 'grund') w.laut('akkord', 0.5, MX, [0, 3, 5, 4][k % 4]); else if (a === 'stift') w.laut('tapp', 0.13, x); else if (a === 'fertig') { w.laut('akkord', 1.2, MX, 100); w.zpop = 1; } else if (a === 'wisch') w.laut('blase', 0.8, MX); else { w.laut('knall', 0.9, MX); w.laut('rieseln', 1, MX); w.wumm = 1; } }
+  w.wumm = (w.wumm || 0) * Math.exp(-dt * 7); }
+const bilder = {}; const ballBild = (f) => bilder[f] ||= (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const q = c.getContext('2d'); fuell(q, ell(32, 32, 30), mix(f, '#1a0a2a', 0.42)); fuell(q, ell(32, 31, 27), K.kugel(q, 32, 31, 27, [[0, mix(f, '#ffffff', 0.65)], [0.35, f], [1, mix(f, '#30103a', 0.2)]])); fuell(q, ell(22, 20, 6, 4, -0.6), 'rgba(255,255,255,.8)'); return c; })();
+function text(c, s, x, y, px, f, rand, z = 1) { c.save(); c.translate(x, y); c.scale(z, z); c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.font = `900 ${px}px Zahl`; c.strokeStyle = rand; c.lineWidth = px * 0.2; c.strokeText(s, 0, 0); c.fillStyle = f; c.fillText(s, 0, 0); c.restore(); }
+function schar(c, t, glanz) { const wisch = (t - (AUF - 0.55)) / 0.45; const q = t / (SUB * BILD), i = klemm(Math.floor(q), 0, BX.length - 2), u = klemm(q - i), ax = BX[i], ay = BY[i], bx = BX[i + 1], by = BY[i + 1]; for (let k = 0; k < ax.length; k++) { const x = lerp(ax[k], bx[k], u), y = lerp(ay[k], by[k], u); if (y > 1960) continue; let r = Rr[k] * 1.04; if (glanz >= 0) { const d = Math.abs((x + y - 800) / 1700 - glanz * 1.3); if (d < 0.09) r *= 1 + 0.38 * (1 - d / 0.09); } const s = r * 64 / 30; c.drawImage(ballBild(wisch > (y - 500) / 1200 ? F2[k] : F[k]), x - s / 2, y - s / 2, s, s); } }
+const RATE = [[0, 0.1, 'WHAT WILL IT BE?'], [0.1, 0.22, 'KEEP WATCHING...'], [0.22, 0.42, 'A HEART?'], [0.42, 0.72, 'WATERMELON?'], [0.72, 0.985, 'WAIT...']];
+export function male(c, w) { const t = zeit(w), auf = t >= AUF ? t - AUF : t < 1.2 ? t + FILM - AUF : -1, fert = t >= ZEIGT && t < AUF, h = klemm(t / FUELL);
+  { const g = c.createLinearGradient(0, 0, 0, 1920); g.addColorStop(0, '#2a1a6a'); g.addColorStop(0.55, '#1c2a8a'); g.addColorStop(1, '#0e1450'); c.fillStyle = g; c.fillRect(0, 0, 1080, 1920); }
+  c.save(); if (w.wumm > 0.02) c.translate(0, 14 * w.wumm * Math.sin(w.t * 80)); c.fillStyle = 'rgba(8,8,44,.55)'; c.fillRect(L, DECK, RE - L, BO - DECK);
+  if (t < 1.25) schar(c, t + FILM, -1); schar(c, t, fert ? (t - ZEIGT) / 1.5 : -1);
+  for (const [x, y] of STIFT) { fuell(c, ell(x, y + 3, 12), 'rgba(0,0,0,.4)'); fuell(c, ell(x, y, 11), '#ffffff'); fuell(c, ell(x - 2, y - 3, 5), '#cfe0ff'); }
+  for (const x of [L - 20, RE]) { const g = c.createLinearGradient(x, 0, x + 20, 0); g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#a8b8ff'); c.fillStyle = g; c.fillRect(x, DECK, 20, BO - DECK + 24); }
+  { const w2 = (RE - L) / 2 + 20, wi = auf < 0 ? 0 : auf < 0.75 ? 1.45 * feder(auf / 0.3) : 1.45 * (1 - glatt((auf - 0.75) / 0.3)); for (const s of [1, -1]) { c.save(); c.translate(s > 0 ? L - 20 : RE + 20, BO + 12); c.rotate(s * wi); c.fillStyle = '#ff4a8a'; c.beginPath(); c.roundRect(s > 0 ? 0 : -w2, -12, w2, 28, 10); c.fill(); fuell(c, ell(0, 2, 16), '#ffffff'); c.restore(); } }
+  c.fillStyle = '#2a1a6a'; c.fillRect(0, 0, 1080, DECK - 24); c.fillStyle = '#ffffff'; c.beginPath(); c.roundRect(L - 20, DECK - 26, RE - L + 40, 26, 12); c.fill(); c.restore();
+  const zahl = LS.filter((i) => LAND[i] <= t).length, zeigt = auf >= 0 ? 0 : fert ? N : Math.min(N, Math.round(zahl * N / LS.length));
+  text(c, zeigt.toLocaleString('en-US'), MX, 170, 150, fert ? '#ffe04a' : '#ffffff', '#120a3a', 1 + 0.12 * (w.zpop || 0)); let s = 'STRAWBERRY!!!', z = 1; if (!fert) { const m = RATE.find(([a, b]) => h >= a && h < b) || RATE[4], seit = (h - m[0]) * FUELL; s = auf >= 0 ? RATE[0][2] : m[2]; z = m[0] === 0 ? 1 : 0.6 + 0.4 * feder(seit / 0.45); } else z = 0.6 + 0.4 * feder((t - ZEIGT) / 0.45);
+  text(c, s, MX, 310, fert ? 104 : 80, fert ? '#ff5a7a' : '#ffe04a', '#120a3a', z); }
+export const info = { FILM, T0, ZEIGT, AUF, gelandet: LS.length, hoch: Math.min(...EY), tief: (() => { let m = 0; for (let i = 0; i < N; i++) for (let j = i + 1; j < N; j++) { const d = Rr[i] + Rr[j] - Math.hypot(EX[i] - EX[j], EY[i] - EY[j]); if (d > m) m = d; } return m; })() };
