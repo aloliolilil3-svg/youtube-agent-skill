@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 274 · Requisit: 621 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 262 · Übergang: 5
+Stand: Ort: 277 · Requisit: 625 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 264 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3131,6 +3131,89 @@ Art: **außen** · Standardlicht: `maullicht` · Aliase: `cat_mouth` · Kamera b
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Maul von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kickbuero`
+
+Riesen-Büro: türkiser Teppich, rosa Wand mit großem Fenster, Regal mit bunten Ordnern, Wanduhr, Riesen-Pflanze. Mitte frei.
+
+Art: **innen** · Standardlicht: `kickinnen` · Aliase: `giant_office_room` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kickstrasse`
+
+Straße auf der Brief-Ablage: Boden aus liniertem Papier, bunte Häuser, Buntstifte als Laternen, Riesen-Büroklammern, hinten der rosa Rand. flut = Wasser strömt durch die Straße. kleber = weiße Kleber-Pfützen. Mitte frei.
+
+Art: **außen** · Standardlicht: `kicktag` · Aliase: `letter_tray_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `flut` | true/false | `false` | Wasser |
+| `kleber` | true/false | `false` | Kleber-Pfützen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kickwiese`
+
+Hohes Gras mit Schirm-Bäumen und Wolken. garten = man sieht den Riesen-Garten: weißer Riesen-Zaun, Riesen-Blumen, roter Blumentopf. Mitte frei.
+
+Art: **außen** · Standardlicht: `kicktag` · Aliase: `giant_garden_lawn` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `garten` | true/false | `false` | Riesen-Garten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -10499,6 +10582,48 @@ Ellenlanger Kassenbon mit fetter Summe (Pointe: „Bezahlt hat Papa“). · Grö
 |---|---|---|---|
 | `summe` | Text (≤ 14 Zeichen) | `999,99 €` | Summe unten auf dem Bon |
 | `laenge` | Zahl (≥ 0.2, ≤ 3) | `0.9` | Länge in m |
+
+### `kickkram`
+
+Kram: muesli (Schüssel, offen = alles fliegt hoch) \| kleber (Riesen-Flasche GLUE) \| tisch (festgeklebter Tisch mit Tellern und Kuchen, Kleber tropft) \| pfuetze (Kleber-Pfütze, flach, für unter die Füße) \| duese (Schlauch-Ende ganz nah, schwarzes Loch, tropft) \| hahn (Riesen-Wasserhahn, offen = Rad dreht, Wasser schießt) \| bettboot (Bett als Boot mit Segel) \| schreibtisch (kleiner Schreibtisch mit Telefon und Rechner) \| telefon (klingelt) \| kaputt (Telefon, offen = Teile fliegen weg) \| telefonberg (Haufen Telefone) \| kuchen (Torte mit Schild FRIDAY). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `kung_fu_town_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `muesli` \\| `kleber` \\| `tisch` \\| `pfuetze` \\| `duese` \\| `hahn` \\| `bettboot` \\| `schreibtisch` \\| `telefon` \\| `kaputt` \\| `telefonberg` \\| `kuchen` | `muesli` | was |
+
+### `kickriese`
+
+Riesen-Gärtner als Oberkörper ab der Hüfte (9 breit, 12 hoch; Augen y 8.1), Strohhut, orange Bart, blaue Latzhose mit Sonnenblume. tut: steht \| redet \| nass (Tropfen) \| wuetend (Fäuste hoch, nass) \| haelt (Schlauch in der Hand) \| weint \| bittet (Hände zusammen) \| froh (Arme hoch) \| fest (Schlauch um den Bauch, offen = Ringe kommen nacheinander, am Ende Schleife). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_gardener_dungarees`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `nass` \\| `wuetend` \\| `haelt` \\| `weint` \\| `bittet` \\| `froh` \\| `fest` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `kickschlange`
+
+art schlauch: langer grüner Gartenschlauch im Gras, das Ende steht hoch wie ein Schlangenkopf (x 2.5, y 4.7), keine Augen. tut: liegt \| getreten (offen = wackelt) \| spritzt (Wasser nach vorn). art chef: echte grüne Schlange, zusammengerollt (7 breit, 8.5 hoch), Brille, rote Krawatte, Aktentasche. tut: liegt \| redet. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `garden_hose_snake_boss`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `schlauch` \\| `chef` | `schlauch` | wer |
+| `tut` | `liegt` \\| `getreten` \\| `spritzt` \\| `redet` | `liegt` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `kickvogel`
+
+Riesiger mintgrüner Sekretärvogel von vorn (6 breit, 14 hoch; Augen y 9.5, Stadt y 10.7), orange Gesicht, Wimpern, rote Brille, Buntstifte am Kopf, gelbe Turnschuhe, Stadt auf rosa Brief-Ablage (stadt = an/aus). tut: steht \| redet \| angst \| jubelt \| weint \| schaut (Blick runter zur Seite) \| nickt \| rennt \| pose (Kranich-Stand) \| kickt (offen = Bein schnellt zur Seite hoch, reicht bis x 4.8, y 4.8). links = Tritt nach links. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_kung_fu_secretary_bird`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `angst` \\| `jubelt` \\| `weint` \\| `schaut` \\| `nickt` \\| `rennt` \\| `pose` \\| `kickt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `links` | true/false | `false` | nach links |
+| `stadt` | true/false | `true` | Stadt auf dem Kopf |
 
 ### `kinokrabbe`
 
@@ -19992,6 +20117,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `kampfnacht` | Kampf-Look bei Nacht: tiefblau mit eisblauen Leuchtkanten und Sternen; Gesichter bleiben klar (Geheimnis, Stille, Gefahr). | – |
 | `kampftag` | Kampf-Look bei Tag: kräftig blauer Himmel mit violett-pinkem Horizont, warmes Licht, helle Leuchtkanten (Anfang, Alltag, Humor). | – |
 | `kerzenhuette` | Holzhütte bei Kerzenlicht: warmes, enges Licht, dunkle Ecken. | – |
+| `kickinnen` | Warmes helles Büro-Licht, Gesichter klar. | – |
+| `kicktag` | Heller Tag im hohen Gras, Gesichter klar. | – |
 | `kolinacht` | Mondnacht, Gesichter gut sichtbar. | – |
 | `kolitag` | Heller Sommermorgen, klare Gesichter. | – |
 | `krabnacht` | Nacht unter Wasser, violettblau, Gesichter gut sichtbar. | – |
