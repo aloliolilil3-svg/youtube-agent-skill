@@ -1,0 +1,1680 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "We Are STILL in the Air! 🐟 Part 2",
+ "geschichte": "en/391-walking-fish-town-2",
+ "zufall": 3912,
+ "figuren": {
+  "nia": {
+   "name": "Nia",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zopf",
+   "haarfarbe": "#2a1c18",
+   "oberteil": "#ffd42e",
+   "hose": "#8a4ae0",
+   "unterteil": "shorts",
+   "schuhe": "#ffffff",
+   "motiv": "herz",
+   "motivfarbe": "#e8384a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#2fa860",
+   "hose": "#2f3f78",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#5a3a2a",
+   "motiv": "karo",
+   "motivfarbe": "#ffffff"
+  },
+  "piz": {
+   "name": "Pizza Guy",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "#1e1a1a",
+   "oberteil": "#e8384a",
+   "hose": "#3a3f58",
+   "extras": [
+    "kappe"
+   ],
+   "extra_farbe": "#e8384a",
+   "schuhe": "#ffffff",
+   "motiv": "kreis",
+   "motivfarbe": "#ffd42e"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "watthimmel",
+    "hoch": 1
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!!!",
+     "von": 0.05,
+     "bis": 1.1,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       4.3999999999999995,
+       16.8
+      ],
+      "blick": [
+       0.2,
+       2.5999999999999996,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "wattstrasse",
+    "hoch": 1
+   },
+   "licht": "watttag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.95,
+      0.4,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0.25,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "panikarme",
+     "von": "S02-0.1",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S02-0.1",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO HIGH!!!",
+     "von": "S02~too-0.2",
+     "bis": 4.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.6
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vogel",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "wattstrasse",
+    "hoch": 1
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wattkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "vogel",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXCUSE ME...?",
+     "von": "S03~asked-0.1",
+     "bis": 6.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       12.4
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bestellt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "wattstrasse",
+    "hoch": 1
+   },
+   "licht": "watttag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "telefonieren",
+     "von": "S04-0.1",
+     "dauer": 1.8,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE LARGE, PLEASE",
+     "von": "S04~ordered-0.1",
+     "bis": 7.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "watttag",
+   "figuren": {
+    "piz": {
+     "pos": [
+      -1.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "genervt",
+     "richtung": 12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wattkram",
+     "pos": [
+      0.75,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "pizza",
+     "groesse": 0.72,
+     "schrift": "PIZZA"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "piz",
+     "was": "kopfschuetteln",
+     "von": "S05~no-0.4",
+     "dauer": 1.1,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S05~no-0.1",
+     "bis": 9.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.05,
+       2.8,
+       13.0
+      ],
+      "blick": [
+       -0.05,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "watthimmel",
+    "hoch": 0.1
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH.",
+     "von": "S06~stopped-0.1",
+     "bis": 11.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       4.3999999999999995,
+       17.2
+      ],
+      "blick": [
+       0.2,
+       2.5999999999999996,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlecht",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "wattstrasse",
+    "hoch": -1
+   },
+   "licht": "watttag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0.5,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "panikarme",
+     "von": "S07~bad-0.1",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DOWN?!",
+     "von": "S07~bad-0.1",
+     "bis": 12.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "platt",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "platt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPLAT!!!",
+     "von": "S08~splat-0.05",
+     "bis": 13.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.0999999999999996,
+       16.8
+      ],
+      "blick": [
+       0.2,
+       1.2999999999999998,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vor",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      -1.9,
+      0,
+      0.8
+     ],
+     "offen": 0,
+     "tut": "platt",
+     "miene": "schock",
+     "groesse": 0.62
+    },
+    {
+     "id": "da",
+     "typ": "stadtspringer",
+     "pos": [
+      2.3,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach",
+     "dame": true,
+     "links": true,
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...HI.",
+     "von": "S09~front-0.1",
+     "bis": 16.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.2,
+       17.4
+      ],
+      "blick": [
+       0.1,
+       1.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach",
+     "dame": true,
+     "links": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH! HELLO.",
+     "von": "S10~finally-0.1",
+     "bis": 18.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.9,
+       3.4,
+       11.4
+      ],
+      "blick": [
+       -1.9,
+       2.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fragt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUMPING?",
+     "von": "S11~like-0.1",
+     "bis": 20.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.9,
+       3.0999999999999996,
+       11.0
+      ],
+      "blick": [
+       1.9,
+       1.7999999999999998,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sagt",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "stolz",
+     "dame": true,
+     "links": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SWIMMING!",
+     "von": "S13~swimming-0.3",
+     "bis": 22.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.9,
+       3.4,
+       11.6
+      ],
+      "blick": [
+       -1.9,
+       2.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blass",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GULP.",
+     "von": "S14~very-0.1",
+     "bis": 24.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.9,
+       3.0999999999999996,
+       10.2
+      ],
+      "blick": [
+       1.9,
+       1.7999999999999998,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fisch",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "wattstrasse"
+   },
+   "licht": "watttag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nia",
+     "was": "schulterzucken",
+     "von": "S15-0.1",
+     "dauer": 1.4,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A FISH!",
+     "von": "S15~fish-0.2",
+     "bis": 26.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.9
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kannnicht",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "wattstrasse"
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wattkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "schrift": "OCEAN:|SCARY"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CAN NOT SWIM!",
+     "von": "S16~cannot-0.1",
+     "bis": 27.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       13.0
+      ],
+      "blick": [
+       0,
+       2.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH...",
+     "von": "S17~never-0.1",
+     "bis": 29.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.9,
+       3.0999999999999996,
+       11.4
+      ],
+      "blick": [
+       1.9,
+       1.7999999999999998,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kurs",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "wattstrasse"
+   },
+   "licht": "watttag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S18~grandpa",
+     "dauer": 1.5,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LESSON ONE!",
+     "von": "S18~swimming-0.1",
+     "bis": 31.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.3
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auchnicht",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "wattstrasse"
+   },
+   "licht": "watttag",
+   "figuren": {
+    "nia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopf_kratzen",
+     "von": "S19-0.1",
+     "dauer": 1.5,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS.",
+     "von": "S19~either-0.3",
+     "bis": 32.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.9
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sinkt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "watttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wattkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "pfuetze"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLUB BLUB...",
+     "von": "S20~sank-0.1",
+     "bis": 34.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       10.8
+      ],
+      "blick": [
+       0,
+       0.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wahrheit",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "wattabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I CAN NOT SWIM.",
+     "von": "S21~truth-0.3",
+     "bis": 36.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.9,
+       3.0999999999999996,
+       11.0
+      ],
+      "blick": [
+       1.9,
+       1.7999999999999998,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stille",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "wattabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach",
+     "dame": true,
+     "links": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S22~quiet-0.1",
+     "bis": 38.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.9,
+       3.4,
+       11.6
+      ],
+      "blick": [
+       -1.9,
+       2.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieauch",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "wattabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "traurig",
+     "dame": true,
+     "links": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ME TOO!",
+     "von": "S23~cannot-0.1",
+     "bis": 40.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.9,
+       3.4,
+       10.4
+      ],
+      "blick": [
+       -1.9,
+       2.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cool",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "wattabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "froh",
+     "winkt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PHEW!",
+     "von": "S24~cool-0.3",
+     "bis": 42.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       3.3,
+       17.0
+      ],
+      "blick": [
+       -0.1,
+       1.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strand",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "wattabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      -2.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "verliebt",
+     "groesse": 0.6
+    },
+    {
+     "id": "da",
+     "typ": "stadtspringer",
+     "pos": [
+      2.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "verliebt",
+     "dame": true,
+     "links": true,
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST DAY EVER",
+     "von": "S25~beach-0.2",
+     "bis": 45.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       17.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S25~day-0.05",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "wattabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wattkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "flossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AWWW!",
+     "von": "S25~hold-0.1",
+     "bis": 46.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meer",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "wattabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wattkram",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "art": "meer",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO?",
+     "von": "S26~hello-0.1",
+     "bis": 48.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       15.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "wattabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "wattkram",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "art": "meer",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANYBODY???",
+     "von": "S27~anybody-0.1",
+     "bis": "S27.ende+0.4",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nope",
+   "von": "S27.ende+0.5",
+   "ort": {
+    "name": "wattufer"
+   },
+   "licht": "wattabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtspringer",
+     "pos": [
+      -2.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "genervt",
+     "groesse": 0.6
+    },
+    {
+     "id": "da",
+     "typ": "stadtspringer",
+     "pos": [
+      2.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "genervt",
+     "dame": true,
+     "links": true,
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S27.ende+1.0",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       16.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

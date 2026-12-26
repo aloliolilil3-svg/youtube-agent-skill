@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 11:40 UTC:** bis 383 Tagschläfer (beide Teile) und 385 Seeotter Teil 1 geschickt. 385 Teil 2 und 387 Basilisk rechnen. Nächstes Tier: 389 Dornteufel.
+**Stand 26.12.:** bis 388 (Ball) und 387 (Tier, Teil 1) geschickt; 387 Teil 2 geprüft, 389 Dornteufel rechnet. Nächstes Tier: 391.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -262,3 +262,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Der falsche Kopf hat kein Gehirn, also ist er Bürgermeister (neun Wahlen gewonnen). Der Fluss fließt bergauf, Opa angelt auf der Treppe. Da öffnet der Bürgermeister ein Auge: „I have a few questions.“
 - Teil 2: Opa sagt ihm die Wahrheit („You are a bump“). Ein Riesengeier kommt, die Beule sagt „excuse me“, der Geier wird Vegetarier. Der echte Kopf kommt nicht mehr raus: „Wait. I thought I was the fake one.“ Wer hat dann neun Jahre gelenkt? Opa, ohne Führerschein.
 - Eigener Look: gelber Dornteufel mit rostroten Flecken und türkisem Schal, Beule mit Klebeaugen, rotem Stift-Lächeln und Zylinder; lila Geier mit Lätzchen und Gabel.
+
+## Schlammspringer (391)
+- Der Schlammspringer ist ein Fisch, der auf seinen Brustflossen über Land läuft; er trägt Wasser in den Kiemenkammern mit, zieht zum Blinzeln die Augen in den Kopf, und die Männchen springen hoch, um Weibchen zu beeindrucken ([Wikipedia](https://en.wikipedia.org/wiki/Mudskipper), [KQED](https://www.kqed.org/science/2001332/this-fish-walks-on-land-and-leaps-for-love), [Discover](https://www.discovermagazine.com/meet-the-mudskipper-the-fish-that-walks-on-land-44915)).
+- Teil 1: Beide Augen fallen in den Kopf, so blinzelt er. Das Schwimmbad ist in seinen Backen (nie einen Witz erzählen!). Jeden Abend springt er für eine Dame, die nie hinschaut. Heute zu hoch: „We have not come down yet.“
+- Teil 2: Ein Vogel fragt nach dem Weg, der Pizzabote sagt Nein. Platsch vor der Dame. Sie mag Schwimmen, er ist ein Fisch und kann es nicht. Sie auch nicht. Beide sitzen am Strand, und das Meer fragt: „Is anybody ever coming in?“
+- Eigener Look: himmelblau mit gelben Punkten, orange Segelflosse, rote Krawatte; Dame hellgrün mit lila Punkten und gelbem Sonnenhut; das Meer hat ein Gesicht und winkt.
