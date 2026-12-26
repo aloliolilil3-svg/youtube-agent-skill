@@ -423,6 +423,7 @@ export class Film {
 
   /** Gehaltene und freie Requisiten an ihren Platz setzen. */
   setzeRequisiten(sz, t) {
+    if (sz.ortObjekt?.userData?.animiere) sz.ortObjekt.userData.animiere(t);   // bewegte Orte (Fahrt, Wolken, Drehung): reine Funktion der Zeit
     for (const R of Object.values(sz.requisiten)) {
       const rz = requisitZustand(R.spur, t);
       R.obj.visible = rz.sichtbar;
