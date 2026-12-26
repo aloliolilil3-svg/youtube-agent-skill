@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 259 · Requisit: 609 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 249 · Übergang: 5
+Stand: Ort: 263 · Requisit: 612 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 253 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1446,6 +1446,115 @@ Art: **außen** · Standardlicht: `goldtag` · Aliase: `magpie_nest` · Kamera b
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `nacht` | true/false | `false` | Sterne und Mond statt Wolken |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `erdifoto`
+
+Altes Foto als Bühne: dicker Goldrahmen vorn (innen etwa 8.6 breit, 11 hoch, z 4.5), dahinter ein altes braunes Klassenzimmer mit Tafel und Fahnenstange. Figuren stehen im Rahmen (z unter 3).
+
+Art: **innen** · Standardlicht: `erdisepia` · Aliase: `old_school_photo` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `erdiklasse`
+
+Klassenzimmer im Erdmännchen-Bau: runde Lehmwände, Wurzeln von der Decke, runde Fenster, Lichterkette, Holzboden. klasse = links und rechts sitzen Schulkinder mit bunten Kappen. jubel = sie hüpfen. Mitte frei.
+
+Art: **innen** · Standardlicht: `erdilicht` · Aliase: `burrow_classroom` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `klasse` | true/false | `false` | Schulkinder links und rechts |
+| `jubel` | true/false | `false` | Kinder hüpfen, Konfetti |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `erdistrasse`
+
+Straße auf der roten Schulkappe: roter Filz mit weißen Nähten, bunte Häuser, Wimpel, goldener Knopf; hinten zwei große braune Ohren und die Savanne. schule = statt Savanne das Klassenzimmer dahinter. Mitte frei.
+
+Art: **außen** · Standardlicht: `erditag` · Aliase: `school_cap_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schule` | true/false | `false` | Klassenzimmer dahinter |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `erdiwueste`
+
+Savanne: orangefarbener Sand, Schirmakazien, Termitenhügel, Grasbüschel, große runde Sonne, Wolken. Mitte frei.
+
+Art: **außen** · Standardlicht: `erditag` · Aliase: `meerkat_savanna` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
 
 **Spots**
 
@@ -8995,6 +9104,16 @@ Gelbe Deko-Ente – schwimmt, watschelt oder fährt mit Schlittschuhen im Kreis 
 | `phase` | Grad | `0` | Startpunkt auf dem Kreis (Grad) – für mehrere Enten verschieden wählen |
 | `linksherum` | true/false | `true` |  |
 
+### `erdikram`
+
+Schulkram: tafel (große Schultafel mit schrift, 6.4 breit, 5.6 hoch) \| tuer (hohe Holztür, 7.6 hoch, offen = geht auf, dahinter dunkel) \| stuhl (Stuhl mit rosa Kaugummi, Sitzhöhe 1.0; offen = Kaugummi zieht Fäden hoch) \| klo (Tür mit WC-Schild, 6 hoch, wackelt) \| brotdose (offen = Deckel auf, Butterbrot, Apfel) \| zeugnis (Blatt mit schrift und Stern) \| staub (Staubwolken, offen = wachsen) \| pult (Lehrertisch mit Apfel). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `scorpion_school_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `tafel` \\| `tuer` \\| `stuhl` \\| `klo` \\| `brotdose` \\| `zeugnis` \\| `staub` \\| `pult` | `tafel` | was |
+| `schrift` | Text | `LESSON 1` | Text auf Tafel oder Zeugnis |
+
 ### `eulenkram`
 
 Kleinkram für die Eulen-Stadt: suppe (Teller Suppe auf Tisch 1 m; oeffnen = schwappt und fliegt weg), schule (Schulhaus 2.4 m mit Uhr und Schrift SCHOOL), bus (gelber Schulbus quer 3 m, wackelt; oeffnen = kippt), wirbel (Säule aus 14 Halswirbeln 3 m; oeffnen = verdreht sich, jeder knackt), schild (Holzschild mit Schrift auf Stange, Schild Mitte y 2.6, 2.4 breit), maeuse (vier Reihen kleiner Mäuse mit Socken, 4 breit), sessel (blauer Ohrensessel 2.1 m), socke (riesige Ringelsocke 2 m), pfeil (großer Drehpfeil im Kreis, dreht). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `owl_stuff`
@@ -13283,6 +13402,20 @@ Riesige Echse mit Stadt auf dem Rücken rennt nach rechts übers Wasser (etwa 7 
 | `tut` | `rennt` \\| `schneller` \\| `isst` \\| `krampf` \\| `steht` \\| `geht` \\| `redet` | `rennt` | was sie tut |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
 
+### `stadterdi`
+
+Riesiges Erdmännchen, aufrecht von vorn (etwa 5 breit, 9.5 hoch; Augen y 6.9, Nase y 6.5). art: kind (rote Schulkappe mit Stadt, blaues Halstuch) \| lehrer (Brille, Schnurrbart, Zeigestock) \| gross (Bande: lila Kappe, Goldkette). tut: steht \| redet \| angst \| weint \| schreit \| klemmt (kleiner Skorpion hängt an der Nase) \| bauschig (offen = Fell sträubt sich, Schwanz hoch) \| tanzt (Kriegstanz) \| faellt (offen = kippt um) \| stolz \| schaut \| meldet (Pfote hoch) \| rennt (offen = 14 zur Seite, links = nach links). nase: rote dicke Nase mit Pflaster. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `meerkat_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `kind` \\| `lehrer` \\| `gross` | `kind` | wer |
+| `tut` | `steht` \\| `redet` \\| `angst` \\| `weint` \\| `schreit` \\| `klemmt` \\| `bauschig` \\| `tanzt` \\| `faellt` \\| `stolz` \\| `schaut` \\| `meldet` \\| `rennt` | `steht` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `nase` | true/false | `false` | rote Nase mit Pflaster |
+| `stadt` | true/false | `true` | Häuser auf der Kappe |
+| `links` | true/false | `false` | rennt nach links |
+
 ### `stadteule`
 
 Riesige runde Eule von vorn, Blick +Z (Füße y 0, Körper bis y 3.4, Kopf Mitte y 4.4, Scheitel y 5.9, Stadt bis 7): nachtblaue Federn, heller Gesichtsschleier in Herzform, bernsteinfarbene Augen, gelb-rot geringelte Beinlinge; Stadt auf dem Kopf dreht sich mit. dreh = Kopfdrehung in Grad am Anfang; bis = Kopfdrehung bei oeffnen 1 (dazwischen weich); hinten = ganzer Vogel von hinten; flug = Flügel ausgebreitet und schlagend, Füße angezogen; farbe blau \| braun; miene froh\|schock\|zu\|wuetend\|lauscht; maus = Maus mit Haus sitzt auf dem Rücken. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `owl_town`
@@ -13859,6 +13992,21 @@ Riesiges Seepferdchen (8.6 m hoch, Blick nach rechts +X) mit Stadt am Rücken un
 | `tritt` | true/false | `false` | Bauch zappelt |
 | `leer` | true/false | `false` | ohne Stadt |
 | `miene` | `froh` \\| `zu` \\| `schock` \\| `muede` \\| `stolz` | `froh` | Gesicht |
+
+### `stadtskorpi`
+
+Riesiger freundlicher Skorpion von vorn (etwa 9 breit, 9 hoch; Augen y 2.9, Stachel y 8). art: kind (türkis-violett) \| lehrer (lila, Brille, Schnurrbart) \| klein (orange). tut: steht \| redet \| weint \| droht (Scheren schnappen, Schwanz schwingt) \| schreit \| zittert \| tanzt \| faellt (offen = rollt auf den Rücken) \| kommt (offen = läuft 7 nach vorn). tot: liegt auf dem Rücken. ohnestachel: Korken mit Pflaster. tasche: winzige gelbe Schultasche. brotdose: rosa Brotdose. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_scorpion_pupil`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `kind` \\| `lehrer` \\| `klein` | `kind` | wer |
+| `tut` | `steht` \\| `redet` \\| `weint` \\| `droht` \\| `schreit` \\| `zittert` \\| `tanzt` \\| `faellt` \\| `kommt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `tot` | true/false | `false` | liegt auf dem Rücken |
+| `ohnestachel` | true/false | `false` | Korken statt Stachel |
+| `tasche` | true/false | `false` | Schultasche |
+| `brotdose` | true/false | `false` | Brotdose |
 
 ### `stadtspecht`
 
@@ -19364,6 +19512,10 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `eisnacht` | Polarnacht mit klaren Gesichtern. | – |
 | `eistag` | Helle Polar-Dämmerung, kalt und klar. | – |
 | `eiwarm` | Warmes, gemütliches Goldlicht. | – |
+| `erdiabend` | Abendrot in der Savanne, Gesichter klar. | – |
+| `erdilicht` | Warmes Licht im Klassenzimmer, Gesichter klar. | – |
+| `erdisepia` | Altes braunes Foto, warm. | – |
+| `erditag` | Heller Tag in der Savanne, Gesichter klar. | – |
 | `erinnerung` | Rückblick wie eine Erinnerung: warmes, weiches Licht, verblasste Farben, goldener Schimmer und starke Vignette – man sieht sofort, dass das früher war (am schönsten mit dem Übergang „weissblende“). | `rueckblick`, `flashback` |
 | `eulenabend` | Violetter Abendwald, warmes Mondlicht, gut sichtbare Gesichter. | – |
 | `eulennacht` | Tiefblaue Nacht mit hellem Mond, Figuren noch gut zu sehen. | – |
