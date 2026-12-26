@@ -1,0 +1,2481 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Bird Got an OFFICE JOB 🦵 Part 2",
+ "geschichte": "en/427-kung-fu-bird-2",
+ "zufall": 4272,
+ "figuren": {
+  "mia": {
+   "name": "Suri",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#2a1a3a",
+   "oberteil": "#ffd82a",
+   "hose": "#ff5aa8",
+   "schuhe": "#ffffff",
+   "motiv": "blitz",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#ff4ad0",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f0",
+   "oberteil": "#5ad8c0",
+   "hose": "#8a4ad0",
+   "extras": [
+    "brille",
+    "dickbart",
+    "krawatte"
+   ],
+   "extra_farbe": "#ff7a2a",
+   "schuhe": "#3a2a2a",
+   "motiv": "punkte"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "kickriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wuetend",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN!!!",
+     "von": 0,
+     "bis": "S01~kicked-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "ri",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 0.43,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.43
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.800000000000001,
+       20.4
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~kicked",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kickvogel",
+     "pos": [
+      -3.2,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "kickt",
+     "miene": "schock",
+     "groesse": 0.8
+    },
+    {
+     "id": "sl",
+     "typ": "kickschlange",
+     "pos": [
+      -0.8,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "tut": "spritzt",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPLASH!!!",
+     "von": "S01~kicked+0.1",
+     "bis": 2.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "er",
+     "von": "S01~kicked+0.02",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~kicked",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#38e0ff",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~kicked",
+     "dauer": 0.3,
+     "requisit": "sl",
+     "farbe": "#38e0ff",
+     "dicke": 0.06453681120105022
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~kicked+0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       20.6
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nass",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "kickriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "nass",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO WET.",
+     "von": "S02~wet-0.2",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "ri",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.8,
+       18.4
+      ],
+      "blick": [
+       0,
+       7.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "himmel",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      9.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "kickriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "genervt"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S03~big-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "THE GIANT",
+     "von": "S03~big-0.1",
+     "bis": 6.17,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "BOSS",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "ri",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       20.4
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kickvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "rennt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE NOPE NOPE",
+     "von": "S04~bird-0.15",
+     "bis": 7.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S04~bird-0.15",
+     "dauer": 0.88,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S04~bird-0.15",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.4,
+       24.0
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hahn",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "hahn"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "WATER: ON",
+     "von": "S05~water-0.35",
+     "bis": 9.67,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "ATTACK",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S05~turned-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.5,
+       17.0
+      ],
+      "blick": [
+       0,
+       3.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boot",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "kickstrasse",
+    "flut": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "bettboot",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY BED IS A BOAT",
+     "von": "S06~bed-0.05",
+     "bis": 11.42,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9,
+       15.4
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klebt",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "kickstrasse",
+    "flut": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0,
+      0.1,
+      3.0
+     ],
+     "offen": 0,
+     "art": "pfuetze",
+     "groesse": 0.42
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S07~still-0.1",
+     "dauer": 1.4,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL STUCK.",
+     "von": "S07~glued-0.1",
+     "bis": 14.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruft",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "kickstrasse",
+    "flut": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0,
+      0.1,
+      3.0
+     ],
+     "offen": 0,
+     "art": "pfuetze",
+     "groesse": 0.42
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S08~yelled-0.1",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA?",
+     "von": "S08~yelled-0.1",
+     "bis": 15.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kick",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "kickstrasse",
+    "flut": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0,
+      0.1,
+      3.0
+     ],
+     "offen": 0,
+     "art": "pfuetze",
+     "groesse": 0.42
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S09~kick-0.05",
+     "dauer": 0.7,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KICK!!!",
+     "von": "S09~kick-0.08",
+     "bis": 16.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S09~kick-0.08",
+     "dauer": 0.51,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tritt",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kickvogel",
+     "pos": [
+      -3.2,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "kickt",
+     "miene": "genervt",
+     "groesse": 0.8
+    },
+    {
+     "id": "sl",
+     "typ": "kickschlange",
+     "pos": [
+      -0.8,
+      0,
+      0.6
+     ],
+     "offen": 0.02,
+     "tut": "getreten",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SUPER KICK",
+     "von": "S10~kicked-0.1",
+     "bis": "S10~flew-0.1",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "ULTRA MOVE",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "sl",
+     "von": "S10~kicked+0.05",
+     "dauer": 1.3,
+     "nach": [
+      5.5,
+      11.0,
+      -3
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "er",
+     "von": "S10~kicked-0.1",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sl",
+     "von": "S10~kicked",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ffb030",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "sl",
+     "farbe": "#ffb030",
+     "dicke": 0.06453681120105022
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~kicked-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S10~kicked-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       21.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wickel",
+   "von": "S10~flew-0.05",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "kickriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "fest",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "x1 x2 x3 x4 x5",
+     "von": "S10~around-0.1",
+     "bis": 20.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffc83a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ri",
+     "von": "S10~flew+0.1",
+     "dauer": 1.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10~flew-0.05",
+     "dauer": 0.3,
+     "requisit": "ri",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.199999999999999,
+       21.0
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geschenk",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "kickriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "tut": "fest",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MERRY... GIANT?",
+     "von": "S11~present-0.25",
+     "bis": 22.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "ri",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       18.4
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieg",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "kickstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S12~we",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S12~we",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE WON!",
+     "von": "S12~won-0.1",
+     "bis": 23.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "kickriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "weint",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAAAAH!",
+     "von": "S13~cry-0.2",
+     "bis": 25.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "ri",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       18.6
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "kickstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "facepalm",
+     "von": "S14~not-0.1",
+     "dauer": 1.1,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS...",
+     "von": "S14~angry-0.2",
+     "bis": 27.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.9
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fragt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ri",
+     "typ": "kickriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "bittet",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEASE?",
+     "von": "S15~ask-0.1",
+     "bis": 30.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "ri",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.2,
+       18.4
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tisch",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schreibtisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A DESK?",
+     "von": "S16~tiny-0.1",
+     "bis": 32.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       16.4
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "telefon",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "telefon",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RING RING!",
+     "von": "S17~tiny-0.1",
+     "bis": 33.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff2a50",
+     "dicke": 0.06640783086353597
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       14.2
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sekret",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "kickwiese",
+    "garten": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kickvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SECRETARY",
+     "von": "S18~secretary-0.1",
+     "bis": 35.12,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "NEW JOB",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.7,
+       15.0
+      ],
+      "blick": [
+       0,
+       9.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "job",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kickvogel",
+     "pos": [
+      -2.0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "tut": "nickt",
+     "miene": "stolz",
+     "groesse": 0.78
+    },
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      1.4,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "art": "schreibtisch",
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FIRST DAY!",
+     "von": "S19~job-0.35",
+     "bis": 37.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff4fb4",
+     "dicke": 0.061822326064294934
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       22.0
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klingelt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "telefon",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RING RING!",
+     "von": "S20~phone-0.1",
+     "bis": "S20~she-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06822756041366275
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8,
+       14.4
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kaputt",
+   "von": "S20~she-0.05",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kickvogel",
+     "pos": [
+      -2.4,
+      0,
+      -1.0
+     ],
+     "offen": 0.02,
+     "tut": "kickt",
+     "miene": "genervt",
+     "groesse": 0.8
+    },
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      2.0,
+      1.4,
+      1.0
+     ],
+     "offen": 0.02,
+     "art": "kaputt",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CALL ENDED.",
+     "von": "S20~kicks",
+     "bis": 40.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "er",
+     "von": "S20~kicks-0.12",
+     "dauer": 0.22,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S20~kicks",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20~she-0.05",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S20~kicks",
+     "dauer": 0.73,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       21.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vierzig",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      8.4
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "telefonberg"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S21~forty-0.1",
+     "dauer": 1.1,
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "40 PHONES A DAY",
+     "von": "S21~forty-0.1",
+     "bis": 42.47,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       19.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuchen",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.15,
+      0,
+      3.0
+     ],
+     "ausdruck": "lecker",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0.75,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "kuchen",
+     "groesse": 0.42
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S22~friday-0.1",
+     "dauer": 1.2,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CAKE DAY!",
+     "von": "S22~cake-0.35",
+     "bis": 44.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chef",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kickkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schreibtisch",
+     "groesse": 0.9
+    },
+    {
+     "id": "er",
+     "typ": "kickvogel",
+     "pos": [
+      0,
+      0,
+      -3.5
+     ],
+     "offen": 0,
+     "tut": "schaut",
+     "miene": "wach",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "THE NEW BOSS",
+     "von": "S23~boss-0.25",
+     "bis": 46.87,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "NOW ENTERING",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06260990336999411
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       23.0
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gruen",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sl",
+     "typ": "kickschlange",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "liegt",
+     "art": "chef",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GREEN... LONG...",
+     "von": "S24~green-0.1",
+     "bis": 49.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S24-0.1",
+     "dauer": 0.3,
+     "requisit": "sl",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sl",
+     "typ": "kickschlange",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "liegt",
+     "art": "chef",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "HE HAS EYES",
+     "von": "S25~eyes-0.35",
+     "bis": 50.97,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "WARNING",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S25-0.1",
+     "dauer": 0.3,
+     "requisit": "sl",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       6.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "erguckt",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sl",
+     "typ": "kickschlange",
+     "pos": [
+      2.6,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "tut": "liegt",
+     "art": "chef",
+     "miene": "wach",
+     "groesse": 0.72
+    },
+    {
+     "id": "er",
+     "typ": "kickvogel",
+     "pos": [
+      -2.6,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "schock",
+     "groesse": 0.72
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S26~looked-0.1",
+     "bis": 52.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S26-0.1",
+     "dauer": 0.3,
+     "requisit": "sl",
+     "farbe": "#ff2a50",
+     "dicke": 0.05939696961967
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S26-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.05939696961967
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       22.6
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieguckt",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kickvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "......",
+     "von": "S27~looked-0.1",
+     "bis": 53.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S27-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.2,
+       12.6
+      ],
+      "blick": [
+       0,
+       9.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "morgen",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sl",
+     "typ": "kickschlange",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "art": "chef",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD MORNING!",
+     "von": "S28~good-0.1",
+     "bis": 55.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S28-0.1",
+     "dauer": 0.3,
+     "requisit": "sl",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       15.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S29~yelled-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA, NO!!!",
+     "von": "S29~yelled-0.15",
+     "bis": "S29.ende+0.4",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S29.ende+0.45",
+   "ort": {
+    "name": "kickbuero"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kickvogel",
+     "pos": [
+      -2.8,
+      0,
+      -1.0
+     ],
+     "offen": 0.02,
+     "tut": "kickt",
+     "miene": "genervt",
+     "groesse": 0.8
+    },
+    {
+     "id": "sl",
+     "typ": "kickschlange",
+     "pos": [
+      2.6,
+      0.2,
+      1.0
+     ],
+     "offen": 0,
+     "tut": "liegt",
+     "art": "chef",
+     "miene": "schock",
+     "groesse": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KICK!!!",
+     "von": "S29.ende+0.6",
+     "bis": "S29.ende+1.7",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE QUIT.",
+     "von": "S29.ende+2.1",
+     "bis": "S29.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "sl",
+     "von": "S29.ende+0.95",
+     "dauer": 0.8,
+     "nach": [
+      8.5,
+      14.0,
+      -4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "er",
+     "von": "S29.ende+0.75",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S29.ende+0.45",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S29.ende+0.45",
+     "dauer": 0.3,
+     "requisit": "sl",
+     "farbe": "#ff2a50",
+     "dicke": 0.05191338940966965
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S29.ende+0.6",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S29.ende+0.6",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       22.0
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
