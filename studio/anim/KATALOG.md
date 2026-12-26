@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 163 · Requisit: 522 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 163 · Übergang: 5
+Stand: Ort: 165 · Requisit: 524 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 165 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -359,6 +359,64 @@ _keine Parameter_
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Höhle von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `baerenland`
+
+Platz für den Riesenbären, Mitte frei. Ohne Parameter: Schneefläche mit Eisbergen und Meer. zoo = Zoo-Gehege mit Wasserbecken, Palmen, Zaun und ZOO-Bogen hinten.
+
+Art: **außen** · Standardlicht: `baertag` · Aliase: `bear_land` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -12…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zoo` | true/false | `false` | Zoo-Gehege statt Eis |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Bär von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `baerenstrasse`
+
+Straße auf dem Kopf des Eisbären: gewölbter Fellboden mit hohen Haaren (farbe weiss\|gruen\|schwarz), heller Weg (Mitte frei), Häuser, links und rechts hinten zwei runde Riesenohren. fluffig = Haare riesig; bebt = Häuser hüpfen.
+
+Art: **außen** · Standardlicht: `baertag` · Aliase: `bear_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | `weiss` \\| `gruen` \\| `schwarz` | `weiss` | Fellfarbe |
+| `fluffig` | true/false | `false` | Haare riesig |
+| `bebt` | true/false | `false` | Häuser hüpfen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -5730,6 +5788,18 @@ Große Backzutat (1.2 m hoch): art mehl (Sack, stäubt), zimt (Zimtstangen mit S
 |---|---|---|---|
 | `art` | `mehl` \\| `zimt` \\| `salz` | `mehl` | Zutat |
 
+### `baerkram`
+
+Kleinkram für die Eisbär-Stadt: haar (riesiges hohles Haar als aufgeschnittenes Hochhaus mit Algen-Leuten auf jeder Etage und Klavier; etwa 6 hoch), haarzu (geschlossenes Haar mit Tür und Schild; schrift; oeffnen = Tür geht auf), algen (drei Algen-Leute; zeigen = zeigen nach rechts), fisch (Pfanne mit Fisch, Dampf), kueche (Herd, Kühlschrank, Lampe; oeffnen = wird weggewischt), daumen (riesige Bärentatze mit Daumen wischt von rechts nach links; oeffnen), zunge (Riesenzunge leckt von oben herunter; oeffnen), tube (Riesen-Zahnpastatube), yacht (Boot mit Fahne), preis (Preisschild; schrift), palme. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bear_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `haar` \\| `haarzu` \\| `algen` \\| `fisch` \\| `kueche` \\| `daumen` \\| `zunge` \\| `tube` \\| `yacht` \\| `preis` \\| `palme` | `haar` | was |
+| `zeigen` | true/false | `false` | Algen zeigen nach rechts |
+| `leer` | true/false | `false` | haar: nur eine durchsichtige Röhre, ohne Leute |
+| `schrift` | Text | `OCCUPIED` | Aufschrift, \| = neue Zeile |
+
 ### `baeumchen`
 
 Winzige Klötzchen-Zeder (Stufen aus Würfeln) mit braunem Wurzelballen, die von innen grün leuchtet – der letzte kleine Baum, den jemand beschützt (in einer Hand, auf dem Boden eingepflanzt). · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `setzling`, `mini_zeder`, `letzter_baum`, `sapling`
@@ -9971,6 +10041,26 @@ Riesige rosa Axolotl-Dame von vorn, Blick +Z (Boden y 0, Kopf Mitte y 2.7, Schei
 | `socke` | true/false | `true` | Ringelsocke |
 | `opas` | true/false | `false` | alle Häuser wie Opas |
 | `miene` | `froh` \\| `schock` \\| `zwinkern` \\| `muede` | `froh` | Gesicht |
+
+### `stadtbaer`
+
+Riesiger Eisbär, sitzt (Blick +Z, etwa 7 hoch) mit Häusern auf dem Kopf, gelbem Schwimmring und rosa Flip-Flops. farbe weiss\|gruen\|schwarz; wandel = oeffnen färbt ihn weiß zu grün; fluffig = riesiges Puschelfell; schaum = Badeschaum; schleier = Brautschleier; paste = Zahnpasta auf dem Kopf; leckt = oeffnen: Zunge leckt über die Häuser; schnueffelt = Nase wackelt; mama = Bärenmama mit Lockenwicklern, Perlenkette, Handtasche (ohne Häuser; leckt = Daumen zum Mund); seite; miene; leer. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bear_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `farbe` | `weiss` \\| `gruen` \\| `schwarz` | `weiss` | Fellfarbe |
+| `wandel` | true/false | `false` | oeffnen: wird grün |
+| `fluffig` | true/false | `false` | Puschelfell |
+| `schaum` | true/false | `false` | Badeschaum |
+| `schleier` | true/false | `false` | Brautschleier |
+| `paste` | true/false | `false` | Zahnpasta |
+| `leckt` | true/false | `false` | oeffnen: leckt |
+| `schnueffelt` | true/false | `false` | Nase wackelt |
+| `mama` | true/false | `false` | Bärenmama |
+| `leer` | true/false | `false` | ohne Häuser |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtbaum`
 
@@ -15615,6 +15705,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `axolicht` | Heller See: türkises Wasser, weiches Sonnenlicht von oben, freundlich. | – |
 | `backerinnerung` | Erinnerung in der Wolken-Backstube: warmes Bernstein, wenig Farbe, Gesichter klar. | – |
 | `backhimmel` | Über den Wolken: violettblauer Sternenhimmel, warmes Ofenlicht, weiche Schatten. | – |
+| `baerabend` | Abend im Zoo, rosa Himmel, Gesichter gut sichtbar. | – |
+| `baertag` | Klarer Tag, warme Gesichter. | – |
 | `beutellicht` | Im Beutel: warmes Rosa mit Lampenschein, dunkle Ecken. | – |
 | `blattabend` | Partyabend im Baum: Orange und Violett. | – |
 | `blatttag` | Heller Sommertag im Baum: Himmelblau, warme Sonne. | – |

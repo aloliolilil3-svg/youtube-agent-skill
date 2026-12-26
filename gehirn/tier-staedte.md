@@ -127,3 +127,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Schläft kopfüber; Sehnen in den Füßen rasten von selbst ein, Hängen kostet keine Kraft ([Live Science](https://www.livescience.com/animals/why-do-bats-hang-upside-down-to-sleep), [Gulbenkian](https://gulbenkian.pt/en/read-watch-listen/why-do-bats-roost-upside-down)). Nicht alle Arten schlafen so.
 - Manche Nachtfalter klicken zurück und stören das Echo ([Science 2009](https://ui.adsabs.harvard.edu/abs/2009Sci...325..325C), [Smithsonian](https://www.smithsonianmag.com/science-nature/how-one-moth-species-can-jam-bats-sonar-systems-10208105/)).
 - Witz: Suppe fällt in den Himmel; Schluss: der Nachbar von unten klopft am Himmel, neun Jahre Suppe auf dem Kopf, trägt Opas Hose. Eigener Look: orangefarbenes Fell, gelbe Schlafmaske mit Punkten (nicht wie Bartok, Stellaluna, Batman).
+
+## Eisbär (351)
+- Haare sind durchsichtig und hohl, die Haut darunter ist schwarz; weiß sieht er nur durch das Licht aus ([San Diego Zoo Bibliothek](https://ielc.libguides.com/sdzg/factsheets/polarbear/characteristics)).
+- In warmen Zoos können Algen IN den hohlen Haaren wachsen: der Bär wird grün, es schadet ihm nicht; Salzlösung half ([Nature 1979](https://www.nature.com/articles/278445a0.pdf), [NBC 2008](https://www.nbcnews.com/id/wbna26607825)).
+- Riecht eine Robbe über mehr als 1 km ([SeaWorld](https://seaworld.org/animals/all-about/polar-bears/senses/)); die 32 km sind nicht belegt.
+- Witz: in jedem Haar wohnt jemand (Opa vermietet die Haare); Schluss: Bärenmama weint vor Glück „you eat your vegetables“, leckt am Daumen und wischt unsere Küche weg. Eigener Look: rosa Flip-Flops, gelber Schwimmring mit Punkten (nicht wie die Cola-Bären, Ice Bear, Bernard).
