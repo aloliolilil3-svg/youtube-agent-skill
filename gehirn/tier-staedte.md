@@ -191,3 +191,11 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Die Dame mit Ohrenschützern verliebt sich in die leere Hülle („Finally, a quiet one“). Der alte Planet will seine Haut zurück und steckt fest. Am Ende spricht die Hülle: „Does she have a sister?“
 - Versteckter Hinweis: Die leere Hülle zwinkert schon in Teil 1 einmal und in Teil 2 immer wieder kurz.
 - Eigener Look: Larve bernstein mit türkiser Schlafmütze; fertig petrolblau mit roten Augen und orangen Flügeladern; Dame pfirsichfarben mit weißen Ohrenschützern. Nicht wie Jiminy Cricket oder A Bug's Life.
+
+## Schleimaal (369)
+- Macht bei Gefahr Schleim, der in weniger als einer halben Sekunde auf etwa das 10.000-Fache anschwillt ([PBS](https://www.pbs.org/video/how-hagfish-unleash-a-torrent-of-slime-r6d3d1), [KQED](https://www.kqed.org/science/1981309/how-hagfish-unleash-a-torrent-of-slime)); er verstopft Haien Maul und Kiemen, sie würgen und lassen los – sie sterben daran nicht ([National Geographic](https://www.nationalgeographic.com/science/article/hagfish-filmed-choking-sharks-with-slime-and-actively-hunting-fish)).
+- Verknotet sich und schiebt den Knoten über den Körper, um den eigenen Schleim abzuwischen ([Natural History Museum](https://nhm.ac.uk/discover/how-much-slime-can-a-hagfish-make.html)).
+- Teil 1: Statt Schneetagen gibt es Schleimtage; Opa verkauft Schleimsuppe. Der Hai beißt zu und bereut es. Beim Saubermachen klemmt der Knoten – oben am Himmel hängt eine zweite Stadt und winkt. „Why does our knot have two tails?“
+- Teil 2: Zwei Planeten verliebt im Knoten; der Hai kommt zurück, weil der Schleim seine Haare schön macht, und hält die Hochzeit. Opa bückt sich nur nach seinem Schnürsenkel – der war der Knoten. Alles rutscht auseinander, und ich stehe auf dem falschen Planeten. Dort verkauft der andere Opa auch Suppe.
+- Versteckter Hinweis: In Teil 1 hängt beim festsitzenden Knoten schon Opas rote Schnürsenkel-Schleife im Bild.
+- Eigener Look: rosa mit gelber Duschhaube und Bartfäden; Dame mintgrün mit pinker Schleife und Perlenkette; Hai dunkelblau mit Schleim-Tolle (nicht wie Bruce).
