@@ -1,0 +1,60 @@
+// Fäden (326): gleicher Takt und gleiche einfache Art wie gebiss.js (1. Beispiel des Besitzers). Ein einziger Ball zieht einen geraden Faden hinter sich her; bei jedem Abprall am Kreis bleibt der Faden dort hängen.
+// Nach jedem Treffer kommt der Ball in einer neuen Farbe heraus, der Zähler läuft auf 0. Danach schlürft das Maul alle Fäden wie Nudeln ein (Schleife). Nichts lenkt den Ball.
+import * as K from './kern.js';
+import { TAKT, schlagzeit, kiefer, koerper, echt } from './biss.js';
+const { MX, MY, R, TAU, klemm, lerp, glatt, raus, zwischen, rgba, mix, ell, fuell, zieh, schein } = K;
+export const VOLL = 10, CY = MY, M = 0.74, BR = 236, HO = 196, R0 = 25, RG = 25, AB = 0.42, rest = 2 * TAKT + 0.45, FA = ['#ff4a5a', '#ff8a2a', '#ffd23a', '#a8f04a', '#3ae08a', '#3ae0e0', '#4aa0ff', '#8a7aff', '#d070ff', '#ff70c0'], tempo = [220, 380], spaet = 40, lang = 58;
+export const eigen = true; export let WURF = [1, 11, 313, 42], dauer = 44; export const setze = (s) => { WURF = s; };
+// Der erste Ball springt AB Sekunden vor dem Anfang aus dem Mundwinkel: [Seite, Höhe, Tempo x, Tempo y]. So passt das Ende genau an den Anfang.
+const bahn = (u) => [WURF[0] * (BR * M + 12) + WURF[2] * u, WURF[1] + WURF[3] * u + 85 * u * u];
+const kuppel = (() => { const p = []; for (let i = 0; i <= 28; i++) { const a = Math.PI + Math.PI * i / 28, x = Math.cos(a), y = Math.sin(a); p.push([Math.sign(x) * Math.abs(x) ** 0.97 * BR, -30 + Math.sign(y) * Math.abs(y) ** 0.97 * (HO - 30)]); } return [[-BR + 8, 0], ...p, [BR - 8, 0]]; })();
+const spalt = (k) => lerp(140, 1.2, k), AU = [80, -152, 54], FU = [96, 158, 40], kreis = (r) => Array.from({ length: 14 }, (_, i) => [r * Math.cos(TAU * i / 14), r * Math.sin(TAU * i / 14)]); // Augen und Füße sind auch hart
+export function neu() {
+  const w = K.neueWelt({ farben: FA, faden: [], von: null, samen: Math.abs(Math.round(WURF[2] * 31 + WURF[3] * 7 + WURF[1])) + 3, g: 170, prallRing: 0.98, prallMaul: 0.94, fr: 0, radius: R0, voll: null, raus: [], zahl: VOLL, hell: 0, zorn: 1, mass: M, schwer: 1 });
+  for (const [k, e] of [['oben', 1], ['unten', -1]]) { w[k] = koerper(kuppel.map(([x, y]) => [e * x * M, e * y * M])); w[k].weit = 300 * M; }
+  w.buckel = [[-AU[0], AU[1], AU[2], 'oben'], [AU[0], AU[1], AU[2], 'oben'], [-FU[0], FU[1], FU[2], 'unten'], [FU[0], FU[1], FU[2], 'unten']].map(([x, y, r, k]) => ({ y0: y, k, ...koerper(kreis(r * M)), weit: r * M + 2, x: MX + x * M }));
+  w.k = kiefer(0); w.oben.y = CY - spalt(w.k); w.unten.y = CY + spalt(w.k);
+  const [x, y] = bahn(AB), q = w.neu(MX + x, MY + y, WURF[2], WURF[3] + 170 * AB, 0); q.dreh = 0; for (let i = 24; i > 0; i--) { const [a, b] = bahn(AB - i / 60); q.spur.push(MX + a, MY + b); } w.von = [MX + WURF[0] * BR * M, MY + WURF[1]]; return w;
+}
+export function schritt(w, dt) {
+  const t = w.t, t1 = t + dt, um = (x) => t <= x && x < t1, V = w.voll ?? 1e9, L = w.leer ?? 1e9, E = L + rest, g = w.ring; // V Zähler auf 0, L Kreis platzt, E Ende
+  const offen = t1 > V + 0.55 && t1 < V + 2 * TAKT - 0.37, s0 = w.sp ?? spalt(kiefer(t)), s1 = spalt(offen ? 0 : kiefer(t1)); w.sp = s1; w.k = offen ? 0 : kiefer(t1); w.oben.y = CY - s1; w.unten.y = CY + s1; w.oben.vy = -(s1 - s0) / dt; w.unten.vy = (s1 - s0) / dt;
+  const kk = Math.round((t - 0.65) / TAKT), q0 = w.b[0], zu = s1 < s0 && t < V;
+  // Gefangen: der Ball ist zwischen den Zähnen, wenn sie ihn beim Zubeißen von oben und unten berühren
+  if (zu && q0 && !q0.fest && s1 < q0.r + 34 && Math.abs(q0.x - MX) < M * BR + 6 && Math.abs(q0.y - CY) < Math.max(26, s1 * 0.8)) { q0.fest = 1; q0.drin = 1; q0.vx = q0.vy = 0; if (w.zahl === 1) w.voll = schlagzeit(Math.ceil((t - 0.65) / TAKT)); }
+  if (q0?.drin) { const u = Math.min(1, dt * 14); q0.x += (MX - q0.x) * u; q0.y += (CY - q0.y) * u; }
+  if (kk >= 0 && um(schlagzeit(kk))) {
+    const satt = w.voll !== null && w.leer === undefined && t > w.voll + 1.5 * TAKT, still = w.voll !== null && w.leer === undefined && t > w.voll + 0.5; if (!still && t < L) (w.bisse ||= []).push([+t.toFixed(2), q0?.drin ? 1 : 0, w.faden.length]);
+    if (satt) { w.leer = +schlagzeit(kk).toFixed(4); w.laut('mampf', 1, MX, 300); w.laut('akkord', 0.9, MX, 100); g.puls = 1; w.hell = 1; w.beben = 7; w.welle(MX, CY, '#fff0b0', 620, 0.7, 8); w.spritz(MX, CY, 34, '#ffe27a', 900, 300); w.faden = []; }
+    else if (still) { /* das Maul bleibt offen und schlürft */ }
+    else if (q0?.drin) { w.hell = 1; w.beben = 4.5; g.puls = 1; g.pulsfarbe = '#fff0b0'; const n = w.zahl - 1; w.setz(n); w.welle(MX, CY, '#fff6d8', 300, 0.45, 5); w.zupf = t; w.b = []; w.von = null; w.laut('treffer', 1, MX, VOLL + 1 - n); w.laut('happs', 0.6);
+      if (n > 0) w.raus.push([t + 0.16, w.rnd() < 0.5 ? -1 : 1, w.rnd(), w.rnd()]); }
+    else if (t > L) { w.laut('mampf', 0.45, MX, 60); w.beben = 1.5; } else { w.laut('biss', 1); w.beben = 3; }
+  }
+  if (um(V + 0.62)) w.laut('sog', 1, MX, 1000 * 1.2);
+  if (t > V + 0.6 && t < L) w.faden.forEach((f, i) => { const s = V + 0.62 + 0.85 * i / w.faden.length; if (um(s) && i % 3 === 0) w.laut('tapp', 0.5, MX, i); f.weg = klemm((t1 - s) / 0.6); });
+  while (w.raus.length && w.raus[0][0] <= t1) { const [, e, a, b] = w.raus.shift(), rr = R0, q = w.neu(MX + e * (BR * M + rr * 0.8), CY + (a - 0.5) * 40, e * (230 + 330 * b), (a - 0.5) * 900, VOLL - w.zahl); w.von = [MX + e * BR * M, CY + (a - 0.5) * 40]; w.radius = rr; q.r = rr * 0.55; w.laut('spuck', 0.7, q.x); }
+  if (t > L) { if (um(L + 0.6)) w.setz(VOLL); }
+  w.rot = 0; w.zorn = lerp(w.zorn, t > V && t < E - 0.5 ? 0 : 1, Math.min(1, dt * 8)); w.hell *= Math.exp(-dt * 6);
+  if (L < 1e8) { if (dauer !== E) dauer = +E.toFixed(3); if (um(E - AB)) { w.b = []; w.von = [MX + WURF[0] * BR * M, MY + WURF[1]]; const q = w.neu(0, 0, 0, 0, 0); q.fest = 1; q.dreh = 0; w.laut('plopp', 1); } const q = w.b.find((p) => p.fest); if (q) { const [x, y] = bahn(t1 - E + AB); q.x = MX + x; q.y = MY + y; q.vx = WURF[2]; q.vy = WURF[3]; q.r = R0 * lerp(0.5, 1, glatt(zwischen(t1, E - AB, E - AB + 0.2))); } }
+  for (const b of w.buckel) { b.y = w[b.k].y + b.y0 * M; b.vy = w[b.k].vy; }
+  if (t < L) { const vor = w.zuletzt; echt(w, dt, [w.oben, w.unten, ...w.buckel]); const q = w.b[0];
+    if (w.zuletzt !== vor && q && !q.fest) { const d = Math.hypot(q.x - MX, q.y - MY), p = [MX + (q.x - MX) * R / d, MY + (q.y - MY) * R / d]; if (w.von) { w.faden.push({ a: w.von, b: p, f: w.farben[q.f % 10], t }); w.laut('saite', 0.45, p[0], VOLL - w.zahl); } w.von = p; } }
+}
+// ---- Zeichnen ----
+const zaehne = (() => { const b = [40, 52, 60, 66, 66, 60, 52, 40], l = []; let x = -b.reduce((a, c) => a + c, 0) / 2; b.forEach((q) => { l.push([x + q / 2, q, 54 + (q - 42) * 1.35]); x += q; }); return l; })();
+const zahnform = (b, h, e) => { const p = new Path2D(), r = b * 0.42, y = -e * h; p.moveTo(-b / 2 + 3, -e * 3); p.lineTo(-b / 2 + 2, y + e * r); p.quadraticCurveTo(-b / 2 + 4, y, 0, y); p.quadraticCurveTo(b / 2 - 4, y, b / 2 - 2, y + e * r); p.lineTo(b / 2 - 3, -e * 3); p.quadraticCurveTo(0, e * 1, -b / 2 + 3, -e * 3); p.closePath(); return p; };
+function zahn(c, b, h, e, gold, hell) { const p = zahnform(b, h, e), g = c.createLinearGradient(-b / 2, 0, b / 2, 0); (gold ? [[0, '#b87a14'], [0.35, '#ffd860'], [0.7, '#f0a828'], [1, '#a86a10']] : [[0, '#d8d4de'], [0.25, '#ffffff'], [0.75, '#fbf8f6'], [1, '#d4ccd6']]).forEach(([s, f]) => g.addColorStop(s, mix(f, '#ffffff', hell))); fuell(c, p, g); zieh(c, p, 'rgba(40,14,80,.5)', 3); if (gold) { c.save(); c.globalAlpha *= 0.8; zieh(c, new Path2D(`M${-b * 0.2},${-e * h * 0.35} L${b * 0.02},${-e * h * 0.72}`), '#fff6c8', 6); c.restore(); } }
+const form = [1, -1].map((e) => { const p = new Path2D(); kuppel.forEach(([x, y], i) => (i ? p.lineTo(x * e, y * e) : p.moveTo(x * e, y * e))); p.closePath(); return p; });
+function kieferMalen(c, w, e) { const p = form[e > 0 ? 0 : 1], g = c.createLinearGradient(0, -e * HO, 0, 0); g.addColorStop(0, e > 0 ? '#ffd84a' : '#b87408'); g.addColorStop(0.35, '#ffe88a'); g.addColorStop(0.75, '#f0aa1e'); g.addColorStop(1, '#7a4a06'); fuell(c, p, g); c.save(); c.clip(p); const s = c.createRadialGradient(-110, -e * HO * 0.62, 10, -110, -e * HO * 0.62, 260); s.addColorStop(0, 'rgba(255,252,226,.7)'); s.addColorStop(1, 'rgba(255,220,120,0)'); c.fillStyle = s; c.fillRect(-BR, -HO, 2 * BR, 2 * HO);
+  for (const [x, b, h] of zaehne) fuell(c, ell(x, -e * (h * 0.72), b * 0.6, h * 0.46), 'rgba(255,130,160,.75)'); c.restore(); if (e > 0) { c.lineCap = 'round'; zieh(c, new Path2D(`M${-BR + 30},-72 Q${-BR + 58},${-HO + 62} ${-BR + 118},${-HO + 32}`), 'rgba(255,254,236,.7)', 9); } else { c.lineCap = 'round'; zieh(c, new Path2D(`M${-BR + 70},92 Q${-BR + 110},${HO - 46} ${-BR + 190},${HO - 32}`), 'rgba(255,244,190,.4)', 8); }
+  zaehne.forEach(([x, b, h], i) => { c.save(); c.translate(x, 0); zahn(c, b, h, e, false, 0.9 * w.hell); c.restore(); }); }
+function augen(c, w) { const t = w.t, n = w.b.length, V = w.voll ?? 1e9, L = w.leer ?? 1e9, E = L + rest, bang = t > V && t < L + 0.9, q = n < 8 ? w.b[0] : w.b[Math.floor(t * 0.9) * 37 % n], y = w.oben.y + AU[1] * M, x = AU[0] * M, r = AU[2] * M * (bang ? 1.12 : 1), b = t > L ? (t < E - AB ? [0, -40] : q ? [q.x - MX, q.y - y] : [0, 200]) : bang ? [300 * Math.sin(t * 9), -80] : q ? [q.x - MX, q.y - y] : [0, 200];
+  for (const s of [-1, 1]) { c.save(); c.translate(MX + s * x, y); K.auge(c, 0, 0, r, [b[0] - s * x * 0.6, b[1]], { lidfarbe: '#ffd23a', lid: Math.max(bang ? 0 : K.blinzeln(t), 0.32 * w.zorn + 0.14 * w.k * w.zorn), wut: 0.62 * w.zorn, seite: s, pupille: bang ? 0.24 : 0.44 }); c.restore(); } }
+function faeden(c, w) { const t = w.t, z = w.zupf ?? -9; c.save(); c.lineCap = 'round'; const q = w.b[0], alle = q && w.von && !q.drin ? [...w.faden, { a: w.von, b: [q.x, q.y], f: w.farben[q.f % 10], t, neu: 1 }] : w.faden;
+  for (const f of alle) { const k = f.weg || 0, G = (x) => x * x * (3 - 2 * x), e = G(klemm(k * 1.7)), e2 = G(klemm(k * 1.7 - 0.7)); if (k >= 1) continue; const A = [lerp(f.a[0], MX, e), lerp(f.a[1], CY, e)], B = [lerp(f.b[0], MX, e2), lerp(f.b[1], CY, e2)], dx = B[0] - A[0], dy = B[1] - A[1], l = Math.hypot(dx, dy) || 1, s = f.neu ? 0 : 15 * Math.exp(-6 * (t - f.t)) * Math.sin(70 * (t - f.t)) + 5 * Math.exp(-7 * (t - z)) * Math.sin(80 * (t - z) + f.t) + 46 * k * (1 - k) * 4 * Math.sin(20 * t + f.t * 9), p = new Path2D(); p.moveTo(...A); p.quadraticCurveTo((A[0] + B[0]) / 2 - dy / l * s * 2, (A[1] + B[1]) / 2 + dx / l * s * 2, ...B);
+    const h = f.neu ? 0 : Math.max(Math.exp(-5 * (t - f.t)), 0.8 * Math.exp(-5 * Math.max(0, t - z))); c.globalCompositeOperation = 'lighter'; zieh(c, p, rgba(f.f, 0.15 + 0.2 * h), 17); zieh(c, p, rgba(f.f, 0.22), 9); c.globalCompositeOperation = 'source-over'; zieh(c, p, mix(f.f, '#ffffff', 0.12 + 0.6 * h), 5); }
+  c.restore(); }
+function ringWeich(c, w) { const g = w.ring, r = R + g.dehn, f = mix('#ffffff', g.pulsfarbe, 0.8 * g.puls); const bogen = (b, al) => { c.strokeStyle = rgba(f, al); c.lineWidth = b; c.beginPath(); c.arc(MX, MY, r, 0, TAU); c.stroke(); }; c.save(); c.globalCompositeOperation = 'lighter'; for (let i = 1; i <= 9; i++) bogen(6 + i * i * (0.9 + 0.5 * g.puls), 0.022 + 0.035 * g.puls); c.globalCompositeOperation = 'source-over'; bogen(5.5 + 2.5 * g.puls, 1); c.restore(); }
+export function male(c, w) { const g = c.createRadialGradient(MX, MY, 60, MX, MY, 1100); g.addColorStop(0, '#12100a'); g.addColorStop(1, '#040407'); c.fillStyle = g; c.fillRect(0, 0, 1080, 1920); c.save(); K.ruettel(c, w); K.zaehler(c, w, w.zahl === 1 ? 'BITE LEFT' : 'BITES LEFT'); faeden(c, w); ringWeich(c, w); K.kugeln(c, w); if (w.hell > 0.02) schein(c, MX, CY, 460 * M, '#fff0b0', 0.5 * w.hell);
+  for (const e of [-1, 1]) { const k = e > 0 ? w.oben : w.unten; c.save(); c.translate(MX + (w.t > (w.voll ?? 1e9) + 0.6 && w.t < (w.leer ?? 1e9) ? 2.5 * Math.sin(w.t * 70) : 0), k.y); c.scale(M, M); if (e < 0) for (const s of [-1, 1]) { const g = c.createRadialGradient(s * FU[0] - 14, FU[1] - 6, 4, s * FU[0], FU[1], FU[2]); g.addColorStop(0, '#ffe88a'); g.addColorStop(1, '#b87408'); fuell(c, ell(s * FU[0], FU[1], FU[2]), g); } kieferMalen(c, w, e); c.restore(); } augen(c, w); K.davor(c, w); c.restore(); K.blitzen(c, w); }
