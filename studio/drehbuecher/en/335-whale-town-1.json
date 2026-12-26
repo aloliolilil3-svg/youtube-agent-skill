@@ -76,8 +76,8 @@
      "id": "gt",
      "typ": "stadtwal",
      "pos": [
-      -0.3,
-      0.6,
+      -0.5,
+      1.5,
       0
      ],
      "offen": 0,
@@ -87,6 +87,18 @@
     }
    ],
    "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "gt",
+     "von": 0,
+     "dauer": 1.13,
+     "nach": [
+      0.1,
+      -0.5,
+      0
+     ],
+     "ausrichten": false
+    },
     {
      "typ": "meme",
      "stil": "label",
@@ -175,8 +187,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "HOLD IT!!!",
-     "von": 1.15,
-     "bis": 1.47,
+     "von": "S01~breath-0.1",
+     "bis": 1.91,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -228,7 +240,7 @@
      "stil": "label",
      "text": "OUR HOME",
      "von": "S02~live-0.1",
-     "bis": 3.52,
+     "bis": 4.03,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -281,7 +293,7 @@
      "stil": "label",
      "text": "HERE WE GO...",
      "von": "S03~dive-0.35",
-     "bis": 5.57,
+     "bis": 5.82,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -334,7 +346,7 @@
      "stil": "label",
      "text": "ONCE AN HOUR",
      "von": "S04~once-0.1",
-     "bis": 7.92,
+     "bis": 7.9,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffffff"
@@ -424,7 +436,7 @@
      "stil": "label",
      "text": "OVER.",
      "von": "S05~short",
-     "bis": 10.27,
+     "bis": 10.4,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -485,7 +497,7 @@
      "stil": "label",
      "text": "ELEVATOR",
      "von": "S06~elevator-0.2",
-     "bis": 12.92,
+     "bis": 13.09,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -538,7 +550,7 @@
      "stil": "label",
      "text": "UP ONLY",
      "von": "S07~up-0.15",
-     "bis": 14.37,
+     "bis": 14.48,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -611,7 +623,7 @@
      "stil": "label",
      "text": "WHOOOSH!",
      "von": "S08~really-0.1",
-     "bis": 16.12,
+     "bis": 16.56,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -663,7 +675,7 @@
      ],
      "offen": 0,
      "haltung": "steht",
-     "seite": 40,
+     "seite": -15,
      "miene": "zu"
     }
    ],
@@ -673,7 +685,7 @@
      "stil": "label",
      "text": "ZZZZZ",
      "von": "S09~standing-0.2",
-     "bis": 17.57,
+     "bis": 18.16,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -717,7 +729,7 @@
      ],
      "offen": 0,
      "haltung": "steht",
-     "seite": 55,
+     "seite": -25,
      "miene": "zu"
     }
    ],
@@ -727,7 +739,7 @@
      "stil": "label",
      "text": "REAL FACT",
      "von": "S10-0.02",
-     "bis": 18.72,
+     "bis": 19.37,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -782,7 +794,7 @@
      "stil": "label",
      "text": "NOT AGAIN",
      "von": "S11~beds-0.1",
-     "bis": 21.67,
+     "bis": 21.92,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -864,7 +876,7 @@
      "stil": "label",
      "text": "GOOD NIGHT",
      "von": "S12~tie-0.1",
-     "bis": 24.02,
+     "bis": 24.14,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -924,7 +936,7 @@
      "stil": "label",
      "text": "OOPS",
      "von": "S13~forgot-0.1",
-     "bis": 25.17,
+     "bis": 26.07,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -996,7 +1008,7 @@
      "stil": "label",
      "text": "...HELLO?",
      "von": "S14~another-0.1",
-     "bis": 27.22,
+     "bis": 28.44,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1060,7 +1072,7 @@
      "stil": "label",
      "text": "DOWN...",
      "von": "S15~dark-0.1",
-     "bis": 30.47,
+     "bis": 32.25,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -1113,7 +1125,7 @@
      "stil": "label",
      "text": "GIANT SQUID!",
      "von": "S16~giant-0.1",
-     "bis": 32.22,
+     "bis": 34.56,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1147,8 +1159,74 @@
    ]
   },
   {
-   "id": "flecken",
+   "id": "zurueck",
    "von": "S17-0.1",
+   "ort": {
+    "name": "walmeer"
+   },
+   "licht": "waltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwal",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "offen": 0,
+     "seite": 35,
+     "flecken": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "gt",
+     "von": "S17~always-0.2",
+     "dauer": 1.0,
+     "nach": [
+      0,
+      0,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE IS BACK!",
+     "von": "S17~back-0.1",
+     "bis": "S17~round-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.9000000000000004,
+       14.6
+      ],
+      "blick": [
+       0.2,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flecken",
+   "von": "S17~round-0.1",
    "ort": {
     "name": "walmeer"
    },
@@ -1175,7 +1253,7 @@
      "stil": "label",
      "text": "ROUND MARKS?",
      "von": "S17~round-0.1",
-     "bis": 36.37,
+     "bis": 39.45,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff9ac8"
@@ -1258,7 +1336,7 @@
      "stil": "label",
      "text": "HE SAVED US!",
      "von": "S18~save-0.2",
-     "bis": 39.32,
+     "bis": 41.52,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -1311,7 +1389,7 @@
      "stil": "label",
      "text": "A STATUE!",
      "von": "S19~statue-0.25",
-     "bis": 41.37,
+     "bis": 43.92,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1364,7 +1442,7 @@
      "stil": "label",
      "text": "GRANDPA'S HAT",
      "von": "S20~hat-0.2",
-     "bis": 43.72,
+     "bis": 46.43,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -1373,7 +1451,7 @@
      "typ": "oeffnen",
      "requisit": "gk",
      "von": "S20~hat-0.1",
-     "dauer": 1.13,
+     "dauer": 1.1,
      "weit": 1,
      "federn": false
     }
@@ -1445,7 +1523,7 @@
      "stil": "label",
      "text": "MY HAT!",
      "von": "S21~get-0.1",
-     "bis": 45.77,
+     "bis": 48.0,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1504,7 +1582,7 @@
      "stil": "label",
      "text": "?!?!",
      "von": "S22~saw-0.05",
-     "bis": 47.22,
+     "bis": 49.23,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
