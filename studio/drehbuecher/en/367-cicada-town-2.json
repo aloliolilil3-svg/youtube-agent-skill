@@ -1,0 +1,1874 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "We Live on the Wrapper Now 🫥 Part 2",
+ "geschichte": "en/367-cicada-town-2",
+ "zufall": 3672,
+ "figuren": {
+  "lou": {
+   "name": "Lou",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "seitenzopf",
+   "haarfarbe": "#5a2a1a",
+   "oberteil": "#3ac8b8",
+   "hose": "#ff8a5a",
+   "unterteil": "hose",
+   "aermel": "lang",
+   "schuhe": "#ffffff",
+   "motiv": "sonne",
+   "motivfarbe": "#ffe04a"
+  },
+  "finn": {
+   "name": "Finn",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "#1a1218",
+   "oberteil": "#ff6a8a",
+   "hose": "#3a5ad0",
+   "unterteil": "hose",
+   "aermel": "lang",
+   "schuhe": "#ffe04a",
+   "motiv": "blitz",
+   "motivfarbe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#8a4ae0",
+   "hose": "#6a5a4a",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#ff5a9a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikatag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "neu",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.7,
+      0.9,
+      0.4
+     ],
+     "offen": 0.1,
+     "tut": "fliegt",
+     "groesse": 0.75,
+     "art": "neu",
+     "miene": "froh"
+    },
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.85,
+     "art": "huelle"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS EMPTY!",
+     "von": 0.05,
+     "bis": 1.0,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "neu",
+     "von": 0.05,
+     "dauer": 1.0,
+     "weit": 0.9,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       16.6
+      ],
+      "blick": [
+       0,
+       1.3000000000000003,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~empty-0.05",
+   "ort": {
+    "name": "zikastrasse",
+    "leer": true
+   },
+   "licht": "zikatag",
+   "figuren": {
+    "lou": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "panikarme",
+     "von": "S01~empty",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLOOO?!",
+     "von": "S01~empty+0.1",
+     "bis": 2.43,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopft",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "zikastrasse",
+    "leer": true
+   },
+   "licht": "zikatag",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    },
+    "finn": {
+     "pos": [
+      0.65,
+      0,
+      3.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "anime_stampfen",
+     "von": "S02-0.1",
+     "dauer": 0.8,
+     "ausdruck": "konzentriert"
+    },
+    {
+     "wer": "finn",
+     "was": "angstsprung",
+     "von": "S02~back-0.3",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "lou",
+     "was": "angstsprung",
+     "von": "S02~back-0.2",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S02~knocked-0.1",
+     "bis": "S02~somebody",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK!",
+     "von": "S02~back-0.3",
+     "bis": 4.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "zikastrasse",
+    "leer": true
+   },
+   "licht": "zikatag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "zikadenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "loch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOUND THEM!",
+     "von": "S03~slippers-0.1",
+     "bis": 7.05,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ad0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S03-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1999999999999997,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "singt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "singt",
+     "groesse": 0.95,
+     "art": "neu",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BZZZ BABY BZZZ",
+     "von": "S04~singing-0.2",
+     "bis": 9.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       17.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laut",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "zikadenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "maeher"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VROOOOM!",
+     "von": "S05~lawn-0.2",
+     "bis": 11.95,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       12.0
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "zikastrasse",
+    "leer": true
+   },
+   "licht": "zikaabend",
+   "figuren": {
+    "lou": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "nicken",
+     "von": "S06-0.1",
+     "dauer": 0.8,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S06-0.1",
+     "bis": 12.99,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "freundin",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "zikadenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schar"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PICK ME!",
+     "von": "S07~girlfriend-0.2",
+     "bis": 15.06,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1,
+       18.2
+      ],
+      "blick": [
+       0,
+       0.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sie",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      0.2,
+      0,
+      0
+     ],
+     "offen": 0.35,
+     "tut": "landet",
+     "groesse": 0.95,
+     "art": "dame",
+     "links": true,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH WOW.",
+     "von": "S08~came-0.1",
+     "bis": 16.25,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ad0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S08-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       17.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vorbei",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.8,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "singt",
+     "groesse": 0.72,
+     "art": "neu",
+     "miene": "verliebt"
+    },
+    {
+     "id": "dame",
+     "typ": "stadtzikade",
+     "pos": [
+      -1.4,
+      2.4,
+      1.2
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "groesse": 0.62,
+     "art": "dame",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S09~past-0.05",
+     "bis": 18.1,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "dame",
+     "von": "S09-0.1",
+     "dauer": 1.6,
+     "weit": 0.8,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1,
+       18.0
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "zikadenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schar"
+    },
+    {
+     "id": "dame",
+     "typ": "stadtzikade",
+     "pos": [
+      -1.8,
+      2.6,
+      1.6
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "groesse": 0.62,
+     "art": "dame",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE. NOPE. NOPE.",
+     "von": "S10~past-0.1",
+     "bis": 19.74,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "dame",
+     "von": "S10-0.1",
+     "dauer": 1.5,
+     "weit": 0.8,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       18.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "landet",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "stadtzikade",
+     "pos": [
+      -1.85,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.62,
+     "art": "huelle"
+    },
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      2.1,
+      0,
+      0.3
+     ],
+     "offen": 0.2,
+     "tut": "landet",
+     "groesse": 0.62,
+     "art": "dame",
+     "links": true,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIM?!",
+     "von": "S11~empty-0.05",
+     "bis": 22.06,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S11-0.1",
+     "dauer": 1.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       18.4
+      ],
+      "blick": [
+       0,
+       0.8999999999999999,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhig",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 0.95,
+     "art": "dame",
+     "links": true,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO QUIET...",
+     "von": "S12~quiet-0.2",
+     "bis": 24.91,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       16.8
+      ],
+      "blick": [
+       0,
+       1.3000000000000003,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "redet",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "stadtzikade",
+     "pos": [
+      -1.85,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.62,
+     "art": "huelle"
+    },
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      2.0,
+      0,
+      0.3
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 0.62,
+     "art": "dame",
+     "links": true,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLAH BLAH BLAH",
+     "von": "S13~whole-0.2",
+     "bis": 26.95,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       17.8
+      ],
+      "blick": [
+       0,
+       0.8999999999999999,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoert",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.95,
+     "art": "huelle"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": ". . .",
+     "von": "S14~interrupt-0.2",
+     "bis": 28.99,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.0,
+       2.1,
+       12.0
+      ],
+      "blick": [
+       1.0,
+       1.3499999999999999,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beste",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "zikaast",
+    "nacht": true
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "stadtzikade",
+     "pos": [
+      -1.85,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.62,
+     "art": "huelle"
+    },
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      2.0,
+      0,
+      0.3
+     ],
+     "offen": 0,
+     "tut": "lacht",
+     "groesse": 0.62,
+     "art": "dame",
+     "links": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10 / 10",
+     "von": "S15~date-0.2",
+     "bis": 30.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       17.4
+      ],
+      "blick": [
+       0,
+       0.8999999999999999,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wuetend",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.95,
+     "art": "neu",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT IS MY SKIN!",
+     "von": "S16~furious-0.1",
+     "bis": 32.56,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       2.3000000000000003,
+       11.6
+      ],
+      "blick": [
+       0.9,
+       1.55,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "hu",
+     "typ": "stadtzikade",
+     "pos": [
+      1.7,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.62,
+     "art": "huelle",
+     "links": false
+    },
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -2.0,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "tut": "singt",
+     "groesse": 0.62,
+     "art": "neu",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIVE IT BACK!",
+     "von": "S17~skin-0.2",
+     "bis": 34.41,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       18.0
+      ],
+      "blick": [
+       0,
+       0.8999999999999999,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hose",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steckt",
+     "groesse": 0.95,
+     "art": "huelle"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NNNGH!",
+     "von": "S18~pulled-0.05",
+     "bis": 36.5,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1,
+       17.8
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "po",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steckt",
+     "groesse": 0.95,
+     "art": "huelle"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELP.",
+     "von": "S19~butt-0.1",
+     "bis": 39.0,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.6,
+       4.6,
+       12.4
+      ],
+      "blick": [
+       -0.6,
+       3.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lacht",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "lacht",
+     "groesse": 0.95,
+     "art": "dame",
+     "links": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HA HA HA HA!",
+     "von": "S20~laughed-0.05",
+     "bis": "S20~fell-0.35",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       16.8
+      ],
+      "blick": [
+       0,
+       1.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebe",
+   "von": "S20~fell-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.95,
+     "art": "dame",
+     "links": true,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OKAY, YOU ARE FUNNY",
+     "von": "S20~fell+0.1",
+     "bis": 41.48,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.8,
+       2.3000000000000003,
+       12.0
+      ],
+      "blick": [
+       -0.8,
+       1.55,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zusammen",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "zikaast"
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -1.9,
+      0.2,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "groesse": 0.62,
+     "art": "neu",
+     "miene": "froh"
+    },
+    {
+     "id": "dame",
+     "typ": "stadtzikade",
+     "pos": [
+      -1.0,
+      2.2,
+      -0.6
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "groesse": 0.62,
+     "art": "dame",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, SHELL!",
+     "von": "S21~away-0.3",
+     "bis": 43.16,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S21~they",
+     "dauer": 1.41,
+     "weit": 0.9,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "dame",
+     "von": "S21-0.1",
+     "dauer": 1.66,
+     "weit": 0.9,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1,
+       18.6
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "armer",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "zikastrasse",
+    "leer": true
+   },
+   "licht": "zikaabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S22~guy",
+     "dauer": 1.2,
+     "ausdruck": "traurig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nur",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "zikastrasse",
+    "leer": true
+   },
+   "licht": "zikaabend",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.7,
+      0,
+      3.1
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.7,
+      0,
+      2.7
+     ],
+     "ausdruck": "traurig",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "schulterzucken",
+     "von": "S23~just-0.1",
+     "dauer": 1.3,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS A WRAPPER",
+     "von": "S23~shell-0.2",
+     "bis": 47.23,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoertnix",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "zikaast",
+    "nacht": true
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.95,
+     "art": "huelle"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       17.4
+      ],
+      "blick": [
+       0,
+       1.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spricht",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "zikaast",
+    "nacht": true
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "spricht",
+     "groesse": 0.95,
+     "art": "huelle"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ASKING FOR ME",
+     "von": "S25.ende-0.1",
+     "bis": "S25.ende+0.7",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.9,
+       2.1,
+       12.4
+      ],
+      "blick": [
+       0.9,
+       1.3499999999999999,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schreck",
+   "von": "S25.ende+0.8",
+   "ort": {
+    "name": "zikastrasse",
+    "leer": true
+   },
+   "licht": "zikaabend",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.7,
+      0,
+      3.1
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.7,
+      0,
+      2.7
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "angstsprung",
+     "von": "S25.ende+0.9",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    },
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S25.ende+1.0",
+     "dauer": 1.2,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT TALKS?!",
+     "von": "S25.ende+0.9",
+     "bis": "S25.ende+1.9",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S25.ende+2.0",
+   "ort": {
+    "name": "zikaast",
+    "nacht": true
+   },
+   "licht": "zikaabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.95,
+     "art": "huelle"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHE DOES?!",
+     "von": "S25.ende+2.2",
+     "bis": "S25.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       15.6
+      ],
+      "blick": [
+       0,
+       1.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

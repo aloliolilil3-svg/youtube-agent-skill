@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 08:05 UTC:** bis 363 Krabbe alles geschickt und im Ordner; 365 Leierschwanz: beide Teile rechnen; nächste Nummern 366 (Ball), 367 (Tier).
+**Stand 26.12., 08:10 UTC:** bis 365 Leierschwanz alles geschickt und im Ordner; 367 Zikade: beide Teile rechnen; nächste Nummern 368 (Ball), 369 (Tier).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -183,3 +183,11 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Der Planet übte nur für sein Date. Alle rennen ins Bad: leer. Postkarte, neun Jahre alt: Opa ist am Strand. „Occupied“ kam vom Planeten. Dann klingelt es – der echte Opa – und keiner macht auf (= Anfang von Teil 1).
 - Versteckter Hinweis: Opa ist in Teil 1 nie zu sehen, nur die Badtür; darunter liegen neun Jahre Zeitungen.
 - Eigener Look: zimtrot mit cremefarbenem Bauch, silberner Leier-Schwanz mit dunkelblauen Streifen, mintgrüner Punkte-Schal; die Dame hellblau mit gelber Baskenmütze.
+
+## Zikade (367)
+- Periodische Zikaden leben 17 Jahre (andere Arten 13) als Larven im Boden und kommen fast alle gleichzeitig heraus, wenn der Boden etwa 18 Grad warm ist; bis zu 1,5 Millionen pro Acre sind der oft genannte Höchstwert, meist sind es weniger ([UConn](https://cicadas.uconn.edu), [Library of Congress](https://blogs.loc.gov/inside_adams/2021/05/cicadas-invade/)).
+- Sie klettern an Bäumen hoch, der Rücken platzt auf, das fertige Tier steigt heraus, die leere Hülle bleibt hängen. Nur die Männchen singen; aus der Nähe etwa 90 bis 100 Dezibel, etwa wie ein Rasenmäher ([CBS News](https://www.cbsnews.com/chicago/news/chicago-periodical-cicadas-sound-loud)).
+- Teil 1: 17 Jahre dunkel, dann klingelt der Wecker für Millionen Planeten. Der Rücken macht Knack – unser Planet fliegt neu und schön davon, unsere Stadt hängt noch an der leeren Hülle.
+- Teil 2: Die Dame mit Ohrenschützern verliebt sich in die leere Hülle („Finally, a quiet one“). Der alte Planet will seine Haut zurück und steckt fest. Am Ende spricht die Hülle: „Does she have a sister?“
+- Versteckter Hinweis: Die leere Hülle zwinkert schon in Teil 1 einmal und in Teil 2 immer wieder kurz.
+- Eigener Look: Larve bernstein mit türkiser Schlafmütze; fertig petrolblau mit roten Augen und orangen Flügeladern; Dame pfirsichfarben mit weißen Ohrenschützern. Nicht wie Jiminy Cricket oder A Bug's Life.
