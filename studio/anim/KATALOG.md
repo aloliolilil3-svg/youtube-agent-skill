@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 141 · Requisit: 506 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 143 · Übergang: 5
+Stand: Ort: 147 · Requisit: 510 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 147 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1000,6 +1000,92 @@ Art: **außen** · Standardlicht: `dschungeltag` · Aliase: `sloth_street` · Ka
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `welt` | `kopfueber` \\| `boden` \\| `nah` | `kopfueber` | wie die Welt steht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `flamingopool`
+
+Geheimes Schwimmbad im Fuß des Flamingos: vorn heller Beckenrand (y 0, z 1.6 bis 6, Mitte frei), dahinter großes blaues Becken (z −7 bis 1.4, Wasser y −0.15), Palmen, bunte Rutsche rechts hinten, rosa Zehenwände mit weißen Krallen als Rückwand, Lichterketten. gelb = das Wasser schimmert gelblich; nass = Figuren können bei z −1 im Wasser stehen (y −0.9).
+
+Art: **innen** · Standardlicht: `flamingotag` · Aliase: `secret_pool` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `gelb` | true/false | `false` | Wasser gelblich |
+| `voll` | true/false | `false` | viele Schwimmringe und Bälle |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Becken von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `flamingosee`
+
+Türkise Lagune: flaches Wasser (y 0, Mitte frei ±8 m) mit Glitzerwellen, heller Salzstrand hinten, pfirsichfarbene Hügel, Palmen, Wolken.
+
+Art: **außen** · Standardlicht: `flamingotag` · Aliase: `flamingo_lagoon` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Lagune von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `flamingostrasse`
+
+Straße auf dem Rücken des Flamingos (Federkuppe y 0 mit hellem Weg, Mitte frei): Häuser links/rechts, dahinter Lagune mit Palmen. farbe rosa\|gruen\|bunt = Federn; schaukelt = der Horizont schwankt; kopf = die Welt dahinter hängt kopfüber; leer = nur Seitenhäuser.
+
+Art: **außen** · Standardlicht: `flamingotag` · Aliase: `flamingo_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | `rosa` \\| `gruen` \\| `bunt` | `rosa` | Farbe der Federn |
+| `schaukelt` | true/false | `false` | Horizont schwankt |
+| `kopf` | true/false | `false` | Welt steht kopf |
+| `leer` | true/false | `false` | nur Seitenhäuser |
 
 **Spots**
 
@@ -3769,6 +3855,93 @@ Art: **außen** · Standardlicht: `geckotag` · Aliase: `tail_street` · Kamera 
 
 _keine_
 
+### `spechtbaum`
+
+Vor der Baum-Stadt: Holzbalkon als Boden (y 0, Mitte frei), dahinter eine riesige Rindenwand (z −3) voller runder leuchtender Fenster, bunter Türen, Balkone mit Blumenkästen und Wäscheleinen; dunkel = nur die Rinde mit Löchern, noch keine Lichter.
+
+Art: **außen** · Standardlicht: `spechtfrueh` · Aliase: `tree_city` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `dunkel` | true/false | `false` | noch keine Lichter |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Baumstadt von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `spechtstrasse`
+
+Straße auf dem gelben Bauhelm (glatte gelbe Kuppe y 0, Mittelrippe, Mitte frei): Häuser links/rechts, dahinter Birken. zittert = Häuser und Wald wackeln schnell; leer = nur Seitenhäuser.
+
+Art: **außen** · Standardlicht: `spechttag` · Aliase: `helmet_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `zittert` | true/false | `false` | alles wackelt |
+| `leer` | true/false | `false` | nur Seitenhäuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `spechtwald`
+
+Heller Birkenwald (Moosboden y 0, Mitte frei): gelb-grüne Birken, Hügel, Wolken; stamm rechts = riesiger Eichenstamm bei x 3.4 (Radius 1.5) bis oben, mitte = Stamm in der Mitte hinten (z −3, Radius 2.6), kein = ohne; loecher = Stamm voller runder Löcher mit Eicheln; fenster = Löcher sind leuchtende Fenster mit Balkonen.
+
+Art: **außen** · Standardlicht: `spechttag` · Aliase: `birch_forest` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stamm` | `kein` \\| `rechts` \\| `mitte` | `kein` | großer Stamm |
+| `loecher` | true/false | `false` | Löcher mit Eicheln |
+| `fenster` | true/false | `false` | Fenster mit Balkonen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wald von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `stadt_luftbild`
 
 Die ganze Klötzchenstadt aus der Luft: Straßenraster, bunte Häuser, Park mit Teich, Schule, Marktplatz, Kirche, Fluss – mit Spots in 30 m Höhe für schwebende Figuren.
@@ -5815,6 +5988,16 @@ Bunte Klötzchen-Fische, die im Kreis um die Mitte schwimmen („radius“, „h
 | `hoehe` | Zahl (≥ 0, ≤ 10) | `2.5` | Höhenstreuung (m) |
 | `tempo` | Zahl (≥ 0.02, ≤ 3) | `0.35` | Runden-Tempo |
 | `masse` | Zahl (≥ 0.3, ≤ 4) | `1` | Größe der Fische |
+
+### `flamingokram`
+
+Kleinkram für die Flamingo-Stadt: ball (Fußball an einem Seil am Pfahl, pendelt), suppe (Suppenteller auf schrägem Tisch; oeffnen = rutscht herunter), garnele (Riesen-Garnele mit Gesicht, 3 m), spinat (Schüssel Spinat mit Schild), stifte (Riesen-Malkasten mit Stiften, 2 m hoch), federn (Wand aus rosa Federn 5 m, oeffnen = Spalt leuchtet, Noten fliegen heraus), fuss (riesiger Flamingo-Fuß 4 m als Knospe; oeffnen = Zehen klappen auf, darin Schwimmbad mit Palmen und Rutsche), rutsche (bunte Rutsche 3 m hoch), liege (Liegestuhl mit Sonnenschirm), buch (offenes Buch: Flamingo pieselt sich ans Bein, Sonne lacht), thermometer (3 m, oeffnen = steigt auf 104°F), geld (Geldsack mit Schrift), palme. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `flamingo_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `ball` \\| `suppe` \\| `garnele` \\| `spinat` \\| `stifte` \\| `federn` \\| `fuss` \\| `rutsche` \\| `liege` \\| `buch` \\| `thermometer` \\| `geld` \\| `palme` | `ball` | was |
+| `schrift` | Text | `NEW LEG` | Aufschrift |
 
 ### `flaschenloch`
 
@@ -9199,6 +9382,17 @@ Großer gestreifter Sonnenschirm mit Ständer. · Größe ≈ 2.5 m · Halten: m
 | `farbe2` | Farbe | `#ffffff` |  |
 | `radius` | Zahl (≥ 0.5, ≤ 3) | `1.2` |  |
 
+### `spechtkram`
+
+Kleinkram für die Specht-Stadt: foto (großer Bilderrahmen 2 m mit doppelt und dreifach verwackeltem Gesicht), butter (Milchflasche zittert; oeffnen = wird ein Block Butter), boote (neun bunte Boote gestapelt, 3 m hoch), boot (ein Ruderboot 2 m, zum Hineinsetzen, y Sitz 0.5), karte (Schautafel: Vogelkopf von der Seite, die rosa Zunge läuft einmal um den Schädel, ein Bus fährt darauf), eichel (Eichel 1.8 m mit Gesicht), tuer (Rindenwand 2.6 m mit runder Tür, oeffnen = Tür geht auf, warmes Licht), zettel (Papier 2 m mit Schrift), bett (Bett mit riesiger Eichel darin; oeffnen = Eichel fällt hinein), bogen (Hochzeitsbogen mit Blumen und Ringen), wecker (Wecker mit Schrift 5:00, wackelt), loch (runde Baumlöcher mit Eicheln, 4 breit), haltestelle (Bushaltestelle mit Schild BUS, darunter nichts als eine rosa Zungenstraße; oeffnen = Straße flutscht weg). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `woodpecker_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `still` | true/false | `false` | nichts wackelt (es ist ruhig) |
+| `art` | `foto` \\| `butter` \\| `boote` \\| `boot` \\| `karte` \\| `eichel` \\| `tuer` \\| `zettel` \\| `bett` \\| `bogen` \\| `wecker` \\| `loch` \\| `haltestelle` | `foto` | was |
+| `schrift` | Text | `NO MORE KNOCKING` | Aufschrift |
+
 ### `speerkranz`
 
 Viele Speere, die von allen Seiten auf einen Punkt zeigen (Ursprung = der Punkt, z. B. auf Gesichtshöhe). Effekt „oeffnen“ mit zu=true stößt sie bis kurz vor das Ziel; offen = weit weg. Zittern leicht. · Größe ≈ 3 m · Halten: mit einer Hand · Aliase: `spear_ring`
@@ -9359,6 +9553,20 @@ Faultier mit bemoostem Fell und bunter Stadt auf dem Rücken, Gesicht immer zur 
 | `stadt` | true/false | `true` | Häuser |
 | `armvoll` | true/false | `false` | Leute und Häuser auf der Hand |
 
+### `stadtflamingo`
+
+Riesiger Flamingo im Profil (Blick nach rechts, +X), steht auf einem Bein mit gelbem Turnschuh (y 0), Körper Mitte (−0.3, 3.6), S-Hals, Kopf bei (1.6, 6.3), Stadt auf dem Rücken, ein Haus auf dem Kopf, gesamt bis y 7.4. oeffnen = das versteckte zweite Bein kommt herunter (geballter Fuß leuchtet, Ende bei etwa (1.1, 1.0)). seite = Drehung in Grad (−40 = halb zur Kamera); farbe rosa\|grau\|gruen\|bunt; frisst = Kopf hängt kopfüber unten bei (3.0, 0.9); kippt = schwankt stark; leer = ohne Stadt; miene froh\|schock\|zu\|niest. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `flamingo_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `farbe` | `rosa` \\| `grau` \\| `gruen` \\| `bunt` | `rosa` | Farbe |
+| `frisst` | true/false | `false` | Kopf unten |
+| `kippt` | true/false | `false` | schwankt stark |
+| `leer` | true/false | `false` | ohne Stadt |
+| `miene` | `froh` \\| `schock` \\| `zu` | `froh` | Gesicht |
+
 ### `stadtguertel`
 
 Riesiges Gürteltier von vorn, Blick +Z (Sohlen y 0, Kopf Mitte y 1.9, Panzer bis y 4.6, Stadt bis 6.2): mintgrüner Panzer mit neun dunkleren Gürteln, lange Ohren und Schnauze, gelbe Gummistiefel. oeffnen 0..1 = ein Schreck-Sprung senkrecht hoch (3 m) und Landung; seite = zeigt sich schräg von der Seite (Grad); laeuft = geht auf der Stelle; dick = mit Luft gefüllt wie ein Ballon, schwebt; nummer = Farbzahl vorn auf dem Panzer; miene froh\|schock\|zu\|angst; luft = hält die Luft an (dicke Backen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `armadillo_town`
@@ -9479,6 +9687,18 @@ Große Gartenschnecke, kriecht nach rechts (+x), Kopf rechts, Körper etwa 5 lan
 | `blumen` | true/false | `false` | Blumenkranz |
 | `zettel` | true/false | `false` | Zettel |
 | `geht` | true/false | `false` | kriecht |
+
+### `stadtspecht`
+
+Riesiger Specht, aufrecht, Blick +Z (Füße y 0.3, Bauch bis 3.2, Kopf Mitte y 4.2, gelber Bauhelm, Stadt darauf bis 6.6): pistaziengrün, Bauch gepunktet, Korallenwangen, rosa Federkamm hinten. seite = Drehung in Grad (90 = Profil nach rechts, Stamm steht dann bei x +2.6 vom Specht); klopft = hämmert schnell mit dem Kopf nach vorn; oeffnen = Zunge schnellt 3 m heraus (mit Bus darauf); miene froh\|wuetend\|schock\|zu\|brav. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `woodpecker_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `klopft` | true/false | `false` | hämmert |
+| `bus` | true/false | `false` | Bus auf der Zunge |
+| `miene` | `froh` \\| `wuetend` \\| `schock` \\| `zu` \\| `brav` | `froh` | Gesicht |
 
 ### `stadtstern`
 
@@ -14780,6 +15000,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `eulennacht` | Tiefblaue Nacht mit hellem Mond, Figuren noch gut zu sehen. | – |
 | `ewigkeit` | Am Ende des Himmels: zartes Gold und Lavendel, überall sanftes Licht (große Hand, fünf Säulen). | – |
 | `finsternis` | Alle Lampen der Stadt sind aus: fast schwarz, nur Leuchtkanten; Gesichter bleiben erkennbar. | – |
+| `flamingonacht` | Warme Sommernacht an der Lagune, violett-blauer Himmel, Figuren gut zu sehen. | – |
+| `flamingotag` | Heißer Sommertag an der Lagune, türkis-pfirsichfarbener Himmel, helle Gesichter. | – |
 | `flickdunkel` | Werkstatt, Licht aus: blaues Fensterlicht, noch gut lesbar. | – |
 | `flicklicht` | Gemütliche Werkstatt am Abend: warmes Lampenlicht, Gesichter hell. | – |
 | `froschlicht` | Im Glasfrosch: hell, limettengrün, freundlich. | – |
@@ -14866,6 +15088,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `sonnenlos` | Die Sonne ist weg: tiefblaue Dunkelheit ohne Mond und Sterne, nur kaltes Licht – trotzdem gut zu erkennen. | – |
 | `sonnenuntergang` | Sonnenuntergang: orange-pinker Himmel, sehr tiefe rote Sonne. | `sunset` |
 | `sonnenuntergang_innen` | Zimmer bei Sonnenuntergang: tiefe orange Sonne fällt flach durchs Fenster (im Kinderzimmer auf den Schreibtisch), Lampen aus, warm und etwas dunkler, draußen orange glühender Himmel. | `abendsonne_zimmer`, `zimmer_abendrot` |
+| `spechtfrueh` | Ganz früher Morgen, violett-rosa Dämmerung, warmes Fensterlicht, Figuren gut zu sehen. | – |
+| `spechttag` | Klarer Morgen, türkis-goldener Himmel, helle Gesichter. | – |
 | `steppenabend` | Rote Steppe bei Sonnenuntergang: Violett und Orange. | – |
 | `steppentag` | Rote Steppe am Tag: tiefblauer Himmel, warme Sonne. | – |
 | `sternennacht` | Tiefblaue, klare Nacht mit sanftem, warmem Licht auf den Gesichtern (Aufatmen nach dem Grusel). Sterne = Requisit „sternenmeer“. | – |
