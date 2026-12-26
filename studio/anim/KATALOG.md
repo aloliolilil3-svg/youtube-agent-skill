@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 266 · Requisit: 615 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 256 · Übergang: 5
+Stand: Ort: 269 · Requisit: 618 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 259 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4580,6 +4580,90 @@ Art: **außen** · Standardlicht: `goldene_stunde_hell` · Aliase: `last_hill` �
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Hügel und Baum |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `maleimer`
+
+Im Eimer: runde minze Blechwand, zwei riesige runde Lampen-Fenster leuchten hinten, Häuser auf dem Hut, Kabel. Mitte frei.
+
+Art: **innen** · Standardlicht: `malabend` · Aliase: `inside_the_bucket` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `malmeer`
+
+Meeresgrund: heller Sand, Korallen am Rand, Blasen, Lichtstrahlen. kreis: voll = riesiger Sandkreis (Halbmesser 8.2, Mitte bei z 1) \| halb (links weg) \| linie (ein Strich) \| weg. deko = Muscheln, Laternen und ein Sofa am Kreis. Mitte frei.
+
+Art: **außen** · Standardlicht: `maltag` · Aliase: `sand_circle_seafloor` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kreis` | `voll` \\| `halb` \\| `linie` \\| `weg` | `voll` | Zustand des Sandkreises |
+| `deko` | true/false | `false` | Muscheln, Laternen, Sofa |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `malstrasse`
+
+Straße auf dem gelben Sonnenhut: geflochtenes Stroh, bunte Häuser, Wimpel, hinten der rosa Hutband-Berg und der riesige Bleistift, Blasen. wackelt = alles bebt und Sand fliegt. ufo = hinten kommt ein grüner Lichtkegel herunter. Mitte frei.
+
+Art: **außen** · Standardlicht: `maltag` · Aliase: `sun_hat_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wackelt` | true/false | `false` | alles bebt |
+| `ufo` | true/false | `false` | grüner Lichtkegel hinten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -11293,6 +11377,29 @@ Großer Spirallutscher am Stiel. · Größe ≈ 0.55 m · Halten: mit einer Hand
 | `farbe` | Farbe | `#e9489e` | Spirale |
 | `farbe2` | Farbe | `#ffffff` | Grund |
 
+### `malfisch`
+
+Riesiger Kugelfisch von vorn (etwa 7 breit, 8.5 hoch; Augen y 4.2, Hutrand y 5.6). art er: blau mit weißen Punkten, gelber Sonnenhut mit Stadt, rosa Schal \| sie: lila mit Muscheln, Wimpern, Lippenstift, ohne Stadt (6 hoch). tut: steht \| redet \| malt (Flossen wirbeln Sand) \| angst \| weint \| jubelt \| schmachtet (Herzen) \| kuesst (offen = beugt sich vor) \| schaut (dreht den Kopf, links = nach links, offen = wie weit) \| kommt (offen = 9 nach vorn) \| puff (offen = bläst sich zur Stachel-Kugel auf). stift: Riesen-Bleistift. eimer: Eimer mit zwei Leucht-Lampen statt Hut. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_artist_pufferfish`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `er` \\| `sie` | `er` | wer |
+| `tut` | `steht` \\| `redet` \\| `malt` \\| `angst` \\| `weint` \\| `jubelt` \\| `schmachtet` \\| `kuesst` \\| `schaut` \\| `kommt` \\| `puff` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `stift` | true/false | `false` | Bleistift |
+| `eimer` | true/false | `false` | Eimer mit Lampen |
+| `links` | true/false | `false` | schaut links |
+
+### `malkram`
+
+Kram: kreis (Bild vom Sandkreis von oben, stehend, 6 breit) \| linie (Bild mit nur einem Strich) \| suppe (umgedrehter Topf an einer Decke in 5 Höhe, Suppe tropft) \| eier (Nest mit zwölf bunten Eiern, 5 breit) \| ei (ein großes Ei, 4 hoch, offen = Deckel springt auf und ein Baby-Sauger mit Flossen schaut heraus, Gesicht y 2.7) \| babys (fünf Baby-Sauger hüpfen) \| lampe (Straßenlaterne, 5 hoch) \| muscheln (Haufen) \| eimer (Eimer mit zwei Lampen, 4 hoch) \| knopf (Lampe zum Anbringen) \| koffer (Kofferberg, 4 hoch) \| banane (stehend, 6 hoch) \| sofa (5.4 breit, Sitz y 1.3) \| bett (3.4 breit, 5 tief). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sand_artist_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `kreis` \\| `linie` \\| `suppe` \\| `eier` \\| `ei` \\| `babys` \\| `lampe` \\| `muscheln` \\| `eimer` \\| `knopf` \\| `koffer` \\| `banane` \\| `sofa` \\| `bett` | `kreis` | was |
+
 ### `mantelameise`
 
 Rotbraune Ameise in Verkleidung, etwa 3.6 hoch (onkel 5.5). art: mantel \| mantel2 \| mantel3 \| buergermeister \| friseur \| lehrer \| urlaub (Hawaiihemd, Koffer) \| onkel (drei Ameisen in einem Mantel) \| banane \| briefkasten. offen 0 bis 1 = Hut hebt ab, Fühler springen heraus. tut: steht \| redet \| laeuft \| winkt \| bettelt \| zittert \| jubelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `coat_ant`
@@ -12641,6 +12748,17 @@ Sand rieselt aus hoehe herunter auf einen Haufen (Fuß y 0). oeffnen = der Haufe
 | `breite` | Zahl (≥ 0.05, ≤ 2) | `0.25` | Breite des Strahls |
 | `haufen` | Zahl (≥ 0.05, ≤ 2) | `0.5` | Größe des Haufens |
 | `dusche` | true/false | `false` | Brausekopf |
+
+### `saugfo`
+
+Scheibe, 5.8 breit: ufo = graues UFO mit bunten Randlichtern und grüner Kuppel; sonst weiß-minter Saug-Roboter mit Leucht-Gesicht (y 1.2). tut: steht \| schwebt (y 8.4, offen = kommt von oben, UFO mit Lichtkegel) \| frisst (Bürsten, Sand wird eingesaugt) \| beep (hüpft, Funkwellen) \| unten (gekippt, Unterseite nach vorn, mit Aufkleber schrift) \| liebe. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `vacuum_ufo`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `schwebt` \\| `frisst` \\| `beep` \\| `unten` \\| `liebe` | `steht` | was er tut |
+| `ufo` | true/false | `false` | sieht aus wie ein UFO |
+| `schrift` | Text | `ROBOT\|VACUUM` | Aufkleber |
 
 ### `saugnapfhaus`
 
@@ -19725,6 +19843,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `leierzimmer` | Warmes Licht im Flur, klare Gesichter. | – |
 | `llanogrusel` | Wie llanonacht, aber fast schwarz: Mond im Rücken, nur kaltes Streiflicht auf der Gestalt. | – |
 | `llanonacht` | Vollmondnacht auf dem Land: schwarzblauer Himmel, kaltes Mondlicht, Gesichter lesbar, dunkler Dunst. | – |
+| `malabend` | Violetter Abend im Meer, Gesichter klar. | – |
+| `maltag` | Heller Tag am Meeresgrund, Gesichter klar. | – |
+| `malufo` | Nacht im Meer mit grünem Licht von oben, Gesichter klar. | – |
 | `mantellicht` | Warmes Laternenlicht mitten in der Nacht: der Blick in den Mantel des Pfeifers (geborgen, golden), hinten violette Nacht. | – |
 | `maullicht` | Im Katzenmaul: rosa Dämmerlicht von vorn. | – |
 | `mitternachtszimmer` | Kinderzimmer um Mitternacht: kleine Lampe an, Fenster schwarzblau, Gesichter gut lesbar. | – |

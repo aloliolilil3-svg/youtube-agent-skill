@@ -361,3 +361,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Schlangen-Parfüm. Die Schlange verliebt sich, Ring am Schwanz, wir sagen vor Freude ja. Dann kommt eine größere Schlange: „That is my husband.“
 - Teil 2: Schwanz heizen, Opa will Popcorn und dreht auf hundert. Die Frau fragt: „Can I warm my feet?“ (Schlangen haben keine Füße!). Schluss: alle vierzig Schlangen sind Eichhörnchen in alter Schlangenhaut. Keine war echt … außer Opas neuer Freundin.
 - Eigener Look: kupferrotes Eichhörnchen mit lila Baskenmütze voller Häuser und riesigem Schwanz; Schlange lindgrün mit pinken Rauten und goldener Rassel, Zylinder; Frau pink mit Perlenkette. Nicht Scrat, nicht Sandy Cheeks, nicht Chip und Chap, nicht Kaa.
+
+## Kugelfisch-Künstler (423)
+- Echt: Das Männchen (nur etwa 10 cm lang) baut mit den Flossen einen über 2 m großen Kreis in den Sand, braucht 7 bis 9 Tage und legt Muscheln dazu. Das Weibchen legt die Eier in die Mitte und schwimmt weg, das Männchen bewacht sie allein etwa 6 Tage ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3696902), [UTMSI](https://utmsi.utexas.edu/science-and-the-sea/radio-program/fishy-art/)).
+- Teil 1: Alle denken, Aliens waren es. Es war unser Fisch, neun Tage Arbeit für ein Mädchen (Lampen, Sofa mit Opa darauf). Sie lächelt gerade, da kommt ein echtes UFO.
+- Teil 2: Das UFO frisst den Kreis. Es ist ein Saug-Roboter, der vom Schiff gefallen ist. Sie verliebt sich in den Sauger. Wir verkleiden unseren Fisch als Sauger. Schluss: Das erste Baby schaut uns an und sagt „Beep“.
+- Eigener Look: blauer Fisch mit weißen Punkten, gelbem Sonnenhut voller Häuser, rosa Schal und Riesen-Bleistift; Mädchen lila mit Muschel im Haar; Sauger weiß-mint mit Leucht-Augen. Nicht Mrs. Puff, nicht Bloat, kein bekannter Roboter.
