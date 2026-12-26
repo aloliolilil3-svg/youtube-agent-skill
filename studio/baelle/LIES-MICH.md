@@ -100,3 +100,4 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - `figur/huepfer.js` (376): zwölf Bälle hüpfen auf geraden Bahnen, gleiche Schwerkraft, verschiedene Höhen; in 45 s 14- bis 25-mal, landen erst am Ende wieder gemeinsam.
 - `figur/dreht.js` (378): jeder Biss dreht die Schwerkraft um eine Achtel-Drehung (`w.gx`, `w.g`); gerade Linien und ein Pfeil zeigen, wohin es fällt. Nach acht Bissen spuckt das Maul 40 Bälle, Waschgang mit drei Runden, dann saugt es alles ein (= Anfang). Wurf [-1,-2,-325,78], 42,9 s.
 - `figur/formen.js` (380): sechs Formen mit gemeinsamer Grundlinie, sechs Lichter gleich schnell, Treffen erst nach 60 Seiten = 45 s.
+- `figur/zacken.js` (382): jeder Biss zieht eine gerade Linie von Punkt zu Punkt (immer drei weiter), nach acht Bissen ist es ein Stern mit acht Zacken; er dreht sich einmal, 40 Bälle fliegen, dann wird alles eingesaugt (= Anfang). Wurf [1,13,312,-67], 40,7 s.
