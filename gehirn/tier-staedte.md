@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 10:30 UTC:** bis 377 Krähe (beide Teile) und 379 Käfer Teil 1 geschickt. 379 Teil 2 rechnet. 381 Erdhörnchen: Stimmen werden gesprochen. Nächstes Tier: 383.
+**Stand 26.12., 10:50 UTC:** bis 379 Käfer (beide Teile) und 381 Erdhörnchen Teil 1 geschickt. 381 Teil 2 rechnet. 383 Tagschläfer: Stimmen werden gesprochen. Nächstes Tier: 385.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -238,3 +238,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Das Zittern ist unser Erdbeben, alles ist festgeklebt. Heute kommt es nicht, und die Sonne geht aus. Hoch auf der Leiter: Die Sonne ist eine Glühbirne, daneben Erbsen. Wir leben im Gefrierschrank.
 - Teil 2: Elchkind schreit, Mama: „I know, he pays rent.“ Aus Mitleid auf den Küchentisch, Opa macht Strand neben der Butter. Planet wacht auf, wütend: acht Monate bezahlt! Zurück ins Fach, rosa Decke. Dann macht der Erbsenbeutel die Augen auf: „I want a blanket, too.“
 - Eigener Look: sandfarben, gefroren hellblau, rote Wärmflasche; Elchkind im blauen Punkte-Schlafanzug, Elchmama mit gelbem Kleid und rotem Kopftuch (nicht wie Scrat aus Ice Age, nicht wie Bullwinkle).
+
+## Tagschläfer / Potoo (383)
+- Er sitzt tagsüber still auf einem Ast, streckt sich bei Gefahr und sieht aus wie ein abgebrochener Ast; im geschlossenen Lid sind kleine Schlitze, durch die er Licht und Bewegung wahrnimmt ([ABC](https://abcbirds.org/?p=27069), [Live Science](https://www.livescience.com/animals/birds/great-potoo-the-tree-stump-bird-with-a-haunting-growl-and-can-see-with-its-eyes-closed)).
+- Teil 1: Der Planet spielt Ast, keiner in der Stadt darf sich bewegen (Gesetz Nr. 1). Opa hält seit Dienstag ein Niesen zurück. Feder auf die Nase, er niest, der Planet macht die Augen auf, und der Ast daneben auch.
+- Teil 2: Der ganze Baum macht die Augen auf: Es gibt keinen Baum, nur vierzig Vögel, die sich neun Jahre lang voreinander versteckt haben. Party. Wer hält uns eigentlich? Ganz unten ein kleiner, nasser Vogel: „Please, do not ask about the dog.“
+- Eigener Look: rosa, riesige gelbe Augen, Propellermütze (bleibt auch als Ast auf dem Kopf); Nachbar blau mit rotem Ringelschal, grüne Nachbarin mit rosa Schleife.

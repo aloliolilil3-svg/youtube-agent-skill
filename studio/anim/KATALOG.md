@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 206 · Requisit: 558 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 204 · Übergang: 5
+Stand: Ort: 208 · Requisit: 560 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 206 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -165,6 +165,63 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `anime_quarry`
 | `seite` | von der Seite quer über den Kampfplatz |
 | `terrassen` | auf die Terrassen hinten |
 | `totale` | schräg von oben über den ganzen Steinbruch |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `aststrasse`
+
+Straße auf rosa Federn, heller Weg, bunte Häuser, Bäume hinten; holz = der Boden ist braune Rinde (Planet spielt Ast); bebt = Häuser wackeln. Mitte frei.
+
+Art: **außen** · Standardlicht: `asttag` · Aliase: `branch_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `holz` | true/false | `false` | Rinde statt Federn |
+| `bebt` | true/false | `false` | Häuser wackeln |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `astwald`
+
+Wald: hinten runde Laubbäume und Wolken. wiese = Grasboden (für den Baum und unten), sonst hoch oben über den Baumkronen mit dickem Stamm links. Mitte frei.
+
+Art: **außen** · Standardlicht: `asttag` · Aliase: `branch_forest` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wiese` | true/false | `false` | am Boden |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -6869,6 +6926,18 @@ Glänzender Apfel mit Blatt. · Größe ≈ 0.12 m · Halten: mit einer Hand · 
 |---|---|---|---|
 | `farbe` | Farbe | `#d9342b` |  |
 
+### `astkram`
+
+Kram für die Ast-Stadt: nest (Schulhaus, kleiner gelber Vogel baut ein Nest aufs Dach; offen = landet), feder (Feder fällt; offen 0–1 von y 4 bis y 1.55), baum (Baum aus 40 Vögeln, 10 hoch; offen = alle Augen gehen auf und werden bunt), party (derselbe Baum tanzt, bunte Lichter), unten (kleiner Vogel trägt ganz allein den Stapel, schwitzt, Pfütze), hund (Hund schaut unschuldig), schuh (Riesenschuh mit offenem Band), tafel (Schild; schrift, \| = neue Zeile). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `branch_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `nest` \\| `feder` \\| `baum` \\| `party` \\| `unten` \\| `hund` \\| `schuh` \\| `tafel` | `nest` | was |
+| `miene` | `wach` \\| `schock` \\| `froh` \\| `muede` \\| `genervt` \\| `traurig` \\| `zu` | `wach` | Gesicht |
+| `redet` | true/false | `false` | Schnabel bewegt sich |
+| `schrift` | Text | `LAW NO. 1\|DO NOT MOVE` | Aufschrift, \| = neue Zeile |
+
 ### `aufzugtuer`
 
 Zwei Aufzug-Schiebetüren im Rahmen (fahren mit „oeffnen“ auseinander). · Größe ≈ 2.2 m · Halten: mit beiden Händen · Aliase: `aufzugtueren`, `schiebetuer`
@@ -11373,6 +11442,19 @@ Riesige Anglerfisch-Dame von vorn, Blick +Z (Bauch y 0.4, Scheitel y 5.2, breit 
 | `nurlampe` | true/false | `false` | nur Laterne |
 | `bauch` | true/false | `false` | dicker Bauch |
 | `mann` | true/false | `false` | Ehemann an der Backe |
+
+### `stadtast`
+
+Riesiger Tagschläfer auf einem Ast (etwa 6.5 breit, 5 hoch), Kopf rechts, riesige gelbe Augen. wer rosa = unser Planet mit Häusern und Propellermütze, sonst Nachbarn ohne Stadt. tut: vogel \| redet \| zittert \| ast (braun, gestreckt, Augen zu) \| spaeht (Ast, Augenschlitze offen) \| wird_ast (offen 0–1) \| wacht_auf (offen 0–1: Ast wird Vogel). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `branch_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wer` | `rosa` \\| `blau` \\| `gruen` \\| `gelb` \\| `lila` \\| `rot` | `rosa` | wer |
+| `tut` | `vogel` \\| `redet` \\| `zittert` \\| `ast` \\| `spaeht` \\| `wird_ast` \\| `wacht_auf` | `vogel` | was er tut |
+| `miene` | `wach` \\| `schock` \\| `froh` \\| `muede` \\| `genervt` \\| `traurig` \\| `zu` | `wach` | Gesicht |
+| `schaut` | Zahl (≥ -1, ≤ 1) | `0` | Blick links/rechts |
+| `links` | true/false | `false` | gespiegelt |
 
 ### `stadtaxolotl`
 
@@ -17275,6 +17357,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `abendrot_hell` | Sonnenuntergang mit hellem Vordergrund: orange-rosa Himmel, warme Kante, aber Haut und Kleidung bleiben natürlich. | `bright_sunset` |
 | `adlerschatten` | Der Adler steht vor der Sonne: Himmel tief blau-lila, hartes Licht von hinten. | – |
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
+| `astabend` | Warmer Abend für die Party, Gesichter klar. | – |
+| `asttag` | Heller Waldtag, klare Gesichter. | – |
 | `axolicht` | Heller See: türkises Wasser, weiches Sonnenlicht von oben, freundlich. | – |
 | `backerinnerung` | Erinnerung in der Wolken-Backstube: warmes Bernstein, wenig Farbe, Gesichter klar. | – |
 | `backhimmel` | Über den Wolken: violettblauer Sternenhimmel, warmes Ofenlicht, weiche Schatten. | – |

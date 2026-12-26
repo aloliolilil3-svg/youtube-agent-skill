@@ -1,0 +1,1540 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Planet Pretends to Be a Branch 🪵 Part 1",
+ "geschichte": "en/383-branch-town-1",
+ "zufall": 3831,
+ "figuren": {
+  "mila": {
+   "name": "Mila",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "seitenzopf",
+   "haarfarbe": "#2a1a18",
+   "oberteil": "#ffd42e",
+   "hose": "#5a7aff",
+   "unterteil": "shorts",
+   "schuhe": "#ff5a4a",
+   "motiv": "blume",
+   "motivfarbe": "#ff5a9a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#1fb0a6",
+   "hose": "#3a3f6a",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#ff8a2e"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "tut": "wird_ast",
+     "groesse": 0.95,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FREEZE!!!",
+     "von": 0.05,
+     "bis": 0.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": 0.05,
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       16.8
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "schock",
+     "richtung": -8
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHHHH!",
+     "von": "S02~planet-0.1",
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.8
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ast",
+   "von": "S02~pretending-0.1",
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "ast",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST A BRANCH",
+     "von": "S02~branch-0.2",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffce8a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       4.8,
+       11.4
+      ],
+      "blick": [
+       1.2,
+       3.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "vogel",
+     "groesse": 0.95,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME",
+     "von": "S03~giant-0.2",
+     "bis": 5.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       17.8
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "wird_ast",
+     "groesse": 0.95,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOO!",
+     "von": "S04~scared-0.2",
+     "bis": "S04~turns-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POOF!",
+     "von": "S04~piece-0.2",
+     "bis": 9.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffce8a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S04~turns-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       16.8
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "ast",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "5 HOURS LATER...",
+     "von": "S05~sits-0.2",
+     "bis": 12.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       17.8
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S06-0.1",
+     "bis": 13.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": -8
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S07~allowed-0.2",
+     "bis": 16.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.0
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gesetz",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "astkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "tafel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VERY STRICT",
+     "von": "S08-0.1",
+     "bis": 17.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.05,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuh",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "astkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schuh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO CLOSE...",
+     "von": "S09~shoe-0.1",
+     "bis": 20.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.4500000000000002,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niesen",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AH... AH...",
+     "von": "S10~holding-0.2",
+     "bis": "S10~since-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 4",
+     "von": "S10~tuesday-0.2",
+     "bis": 23.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtgut",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S11~look-0.1",
+     "dauer": 1.0,
+     "ausdruck": "pusten"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MMMPF!",
+     "von": "S11~look-0.1",
+     "bis": 25.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieht",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "ast",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMMM...",
+     "von": "S12~still-0.1",
+     "bis": 27.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffce8a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.2,
+       4.8,
+       11.6
+      ],
+      "blick": [
+       1.2,
+       3.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlitze",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "spaeht",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I SEE YOU.",
+     "von": "S13~slits-0.1",
+     "bis": 29.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.4,
+       4.8,
+       8.8
+      ],
+      "blick": [
+       1.4,
+       3.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klein",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "astkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "nest"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TWEET!",
+     "von": "S14~bird-0.1",
+     "bis": 32.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S14~little-0.1",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       15.0
+      ],
+      "blick": [
+       0,
+       3.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echterbaum",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "spaeht",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHE BOUGHT IT!",
+     "von": "S15~real-0.2",
+     "bis": 34.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       17.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nest",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "astkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "nest"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SCHOOL CLOSED",
+     "von": "S16~nest-0.1",
+     "bis": 37.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9,
+       14.4
+      ],
+      "blick": [
+       0,
+       2.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "besttag",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "(QUIET) YAY!",
+     "von": "S17-0.1",
+     "bis": 38.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.9
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "feder",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "astkram",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "offen": 0.05,
+     "art": "feder"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH...",
+     "von": "S18~feather-0.4",
+     "bis": 40.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S18~lost-0.2",
+     "dauer": 1.23,
+     "weit": 0.6,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6999999999999997,
+       10.0
+      ],
+      "blick": [
+       0,
+       2.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nase",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "astkram",
+     "pos": [
+      0,
+      0.58,
+      3.55
+     ],
+     "offen": 0.35,
+     "art": "feder",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT THE NOSE!",
+     "von": "S19~right",
+     "bis": 42.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S19-0.1",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohnein",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true
+   },
+   "licht": "asttag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NONONONO!",
+     "von": "S20-0.1",
+     "bis": 43.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hatschi",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true,
+    "bebt": true
+   },
+   "licht": "asttag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S21-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOOOO!!!",
+     "von": "S21-0.1",
+     "bis": 44.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auf",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "wacht_auf",
+     "groesse": 0.95,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUH?!",
+     "von": "S22~eyes-0.2",
+     "bis": 46.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S22~opened-0.3",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       17.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nachbar",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "ast",
+     "groesse": 0.95,
+     "wer": "blau",
+     "links": true
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S23~next-0.1",
+   "ort": {
+    "name": "astwald"
+   },
+   "licht": "asttag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtast",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "wacht_auf",
+     "groesse": 0.95,
+     "wer": "blau",
+     "miene": "schock",
+     "links": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT?!?!",
+     "von": "S23~us",
+     "bis": "S23.ende+1.4",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S23~next",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.0,
+       4.6,
+       12.6
+      ],
+      "blick": [
+       -1.0,
+       3.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beide",
+   "von": "S23.ende+1.5",
+   "ort": {
+    "name": "aststrasse",
+    "holz": true,
+    "bebt": true
+   },
+   "licht": "asttag",
+   "figuren": {
+    "mila": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mila",
+     "was": "angstsprung",
+     "von": "S23.ende+1.6",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S23.ende+1.7",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S23.ende+1.7",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.6
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
