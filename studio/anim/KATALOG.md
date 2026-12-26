@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 198 · Requisit: 552 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 198 · Übergang: 5
+Stand: Ort: 202 · Requisit: 555 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 201 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1003,6 +1003,34 @@ Art: **außen** · Standardlicht: `nacht` · Aliase: `dach`, `rooftop`, `dachter
 | Fläche | Beschreibung |
 |---|---|
 | `schild` | Blechschild an der Dachtür (0.6 × 0.3 m), ohne Text „DACH“ |
+
+### `dampfstrasse`
+
+Straße auf dem türkisen Käferpanzer mit gelben Punkten, heller Weg, bunte Häuser; bauch = der Himmel ist die rosa Bauchdecke der Kröte. Mitte frei.
+
+Art: **außen** · Standardlicht: `sumpftag` · Aliase: `bombardier_back_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `bauch` | true/false | `false` | im Krötenbauch |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `drachenfluss`
 
@@ -2721,6 +2749,32 @@ Art: **außen** · Standardlicht: `unterwasser` · Aliase: `skin_town` · Kamera
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Viertel von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kroetenbauch`
+
+Im Bauch der Kröte: rosa Höhle mit dicken Falten, grünen Pfützen und ein paar Fliegen. Mitte frei.
+
+Art: **innen** · Standardlicht: `bauchlicht` · Aliase: `toad_belly` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -4528,6 +4582,32 @@ Art: **außen** · Standardlicht: `savannentag` · Aliase: `giant_plain` · Kame
 
 _keine_
 
+### `schaerfestudio`
+
+Studio für die Schärfe-Wette: roter Vorhang, Chili-Girlande, heller Holzboden, Scheinwerfer. Mitte frei.
+
+Art: **innen** · Standardlicht: `studiolicht` · Aliase: `hot_sauce_studio` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `schlangenbauch`
 
 Im Inneren der Riesenschlange: runder Tunnel aus rosa-violetten Würfeln mit hellen Rippenbögen, unten seichtes leuchtendes Wasser. Boot bei [0,0,0], Bug nach +Z; „tempo“ lässt die Rippen vorbeiziehen. Zahlen an Rippen: Requisit stundentor (art rippe).
@@ -5486,6 +5566,32 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `candy_shop`, `bo
 | Fläche | Beschreibung |
 |---|---|
 | `ladenschild` | Schild über dem Regal (2.6 × 0.6 m), ohne Text „SÜSSES PARADIES“ |
+
+### `sumpfwiese`
+
+Wiese am Teich mit Schilf, Seerosen und Pilzen. Mitte frei.
+
+Art: **außen** · Standardlicht: `sumpftag` · Aliase: `toad_pond` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `supermarkt`
 
@@ -7060,6 +7166,16 @@ Kleines Holzhaus (4 m breit) mit leuchtenden Fenstern, blickt nach +Z. Effekt �
 | `farbe` | Farbe | `#f2e2c0` | Wand |
 | `dach` | Farbe | `#c8402e` | Dach |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Dach weg |
+
+### `dampfkram`
+
+Kram für die Bombardierkäfer-Stadt: ballon (roter Ballon; offen = schwebt von unten herauf), nudeln (Topf Spaghetti im heißen Dampfstrahl, brodelt), sofa (grünes Sofa mit Stehlampe; Sitzhöhe 0.95), platzt (Ballon platzt; offen = Fetzen fliegen), handy (Riesenhandy mit Kröte und Schrift; offen = Herzen steigen), flaschen (zehn Schärfe-Flaschen, die letzte ist unser Käfer), schlange (viele Kröten hintereinander), teller (unser Käfer auf einem Teller mit Nummer 10), salz (Salzstreuer kippt über unseren Käfer; offen = kippt), tafel (Schild; schrift, \| = neue Zeile). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bombardier_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `ballon` \\| `platzt` \\| `nudeln` \\| `sofa` \\| `handy` \\| `flaschen` \\| `schlange` \\| `teller` \\| `salz` \\| `tafel` | `ballon` | was |
+| `schrift` | Text | `HOT SAUCE\|CHALLENGE` | Aufschrift, \| = neue Zeile |
 
 ### `dave`
 
@@ -10078,6 +10194,17 @@ Riesenkrake, dessen Haut aus lauter winzigen Leuten mit Brettern besteht (Kopf 4
 | `blickx` | Zahl (≥ -1, ≤ 1) | `0` | Blick seitlich |
 | `neigung` | Zahl (≥ -120, ≤ 120) | `0` | Kippen zur Seite (Grad), z. B. beim Schwimmen |
 
+### `riesenkroete`
+
+Riesige Kröte von vorn (etwa 6 breit, 5.6 hoch). tut: sitzt \| redet \| schluckt (Zunge hält unseren Käfer; offen 0–1 zieht ihn ins Maul) \| kaut \| brennt (offen 0–1: wird rot, dann lila, Backen dick, Dampf aus dem Maul) \| spuckt (offen 0–1: Käfer fliegt aus dem Maul) \| weint (Freudentränen) \| dampft (kaut ruhig, kleine Dampfwolken, bleibt ruhig). wer: kroete (gelbgrün, Serviette) \| alt (graugrün, Schnurrbart, Stock) \| blau \| rosa \| lila \| orange. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_toad`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `sitzt` \\| `redet` \\| `schluckt` \\| `kaut` \\| `brennt` \\| `spuckt` \\| `weint` \\| `dampft` | `sitzt` | was sie tut |
+| `wer` | `kroete` \\| `alt` \\| `blau` \\| `rosa` \\| `lila` \\| `orange` | `kroete` | wer |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
 ### `riesenkugelfisch`
 
 Schwebender Kugelfisch (schlank 4.4 m lang, aufgepumpt 5.6 m Kugel mit Stacheln, Blick +Z, Mitte y 0), Haut aus winzigen Leuten mit Brettern, weißer Bauch. treibt puff: oeffnen pumpt in einzelnen Schlucken von voll auf ziel (die Leute rücken sichtbar auseinander); farbe: Farbwelle von muster nach nach; drehen. miene; Augen schauen einzeln umher; winkt = Flosse winkt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `puffer_town`
@@ -11197,6 +11324,18 @@ Die „Haarbürste“: rosa Stachelkugel (3 m hoch) auf einem Holzstamm als Grif
 | `schleier` | true/false | `false` | Brautschleier |
 | `blatt` | true/false | `false` | Herbstblätter |
 | `griff` | true/false | `true` | Stamm als Griff |
+
+### `stadtdampfkaefer`
+
+Riesiger Bombardierkäfer von der Seite (schaut nach rechts, etwa 7 breit, 5.5 hoch) mit Stadt auf dem Rücken. tut: steht \| redet \| zittert \| schiesst (offen 0–1: heißer Dampfstrahl aus dem Po nach links) \| geht (offen 0–1 = 6 weit nach rechts, tropfnass). links = schaut nach links. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bombardier_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `zittert` \\| `schiesst` \\| `geht` | `steht` | was er tut |
+| `links` | true/false | `false` | schaut nach links |
+| `stadt` | true/false | `true` | Häuser |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadteule`
 
@@ -17004,6 +17143,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `baerfrost` | Im Gefrierfach: eisiges Blau, Gesichter gut sichtbar. | – |
 | `baerglut` | Im Ofen: warmes oranges Glühen, Gesichter gut sichtbar. | – |
 | `baertag` | Klarer Tag, warme Gesichter. | – |
+| `bauchlicht` | Schummriges rosa Licht im Bauch, Gesichter gut sichtbar. | – |
 | `beutellicht` | Im Beutel: warmes Rosa mit Lampenschein, dunkle Ecken. | – |
 | `blattabend` | Partyabend im Baum: Orange und Violett. | – |
 | `blatttag` | Heller Sommertag im Baum: Himmelblau, warme Sonne. | – |
@@ -17151,10 +17291,12 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `stillgrau` | The Mute ist da: fast alle Farbe ist weg, dunkles Blaugrau, eiskalte Leuchtkanten, Gesichter klar. | – |
 | `stinknacht` | Blaugrüne Frühlingsnacht mit hellem Mondlicht, Figuren gut zu sehen. | – |
 | `stinktag` | Frischer Frühlingstag, rosa-gelber Himmel, helle Gesichter. | – |
+| `studiolicht` | Warmes Studiolicht, klare Gesichter. | – |
 | `sturm` | Sturm: grau-dunkler Himmel, flaches Licht, entsättigt. | `storm`, `gewitter` |
 | `sturm_hell` | Gewitter, bei dem man alles sieht: blaugrauer Himmel und dunkle Wolken, aber Gesichter, Kleidung und Farben bleiben klar – für Kämpfe und Action (statt „sturm“). | `bright_storm` |
 | `sturmende` | Ende der Welt im Sturm: stahlblauer Himmel, kaltes Seitenlicht, dunkles Meer. | – |
 | `stygisch` | Unterwelt am Totenfluss: fast schwarz, türkisgrünes Licht von unten, violette Schatten. | – |
+| `sumpftag` | Heller Tag am Teich, klare Gesichter. | – |
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
 | `tempelglut` | Im Tempel der Athena: warmes Feuerlicht von unten, dunkelblaue Tiefe. | – |
 | `tiefsee_alarm` | Meer bei Gefahr: dunkler, violettblau, rotes Randlicht. | – |

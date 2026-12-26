@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 09:50 UTC:** bis 373 Bärtierchen (beide Teile) und 375 Laubenvogel Teil 1 geschickt. 375 Teil 2 rechnet. 377 Krähe: Stimmen werden gesprochen. Nächstes Tier: 379.
+**Stand 26.12., 10:05 UTC:** bis 375 Laubenvogel (beide Teile) geschickt. 377 Krähe rechnet. 379 Bombardierkäfer: Stimmen werden gesprochen. Nächstes Tier: 381.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -226,3 +226,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Opa hat vor neun Jahren eine Pommes geklaut, seitdem trifft es nur seinen Schirm. Alle tragen Opa-Masken, sogar der Hund. Da hebt der Planet das erste Dach ab.
 - Teil 2: Unter Opas Maske ist Opa. Die Pommes liegt noch unter Glas im Kühlschrank – und war immer ein Geschenk für Opa. Er isst sie, sie ist neun Jahre alt, und jetzt ist Opa beleidigt.
 - Eigener Look: indigoblau mit türkiser Weste, goldenem Monokel und orangen Socken; Nachbarkrähe graulila mit gelbem Regenhut.
+
+## Bombardierkäfer (379)
+- Der Käfer schießt etwa 100 °C heißes Spray in rund 500 Stößen pro Sekunde aus dem Hinterteil ([National Geographic](https://www.nationalgeographic.com/science/article/how-this-beetle-creates-500-explosions-per-second-in-its-bum), [MIT](https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430)). Kröten spucken ihn nach 12–107 Minuten lebend wieder aus, in 43 % der Fälle ([Smithsonian](https://www.smithsonianmag.com/smart-news/how-exploding-beetles-cause-japanese-toads-vomit-180968095/)).
+- Teil 1: Eine Kröte frisst uns. Opa findet den Bauch gemütlich und kauft ein Sofa, die Miete ist billig. Jemand muss den Planeten erschrecken: Ballon.
+- Teil 2: Knall, Kröte rot, lila, wir fliegen raus. Sie hatte gar keinen Hunger, es war eine Schärfe-Wette, wir waren Nummer zehn. Jetzt stehen alle Kröten Schlange. Ein uralter Frosch frisst uns, blinzelt nicht: „Needs salt.“
+- Eigener Look: orange mit türkisen Flügeln, roter Feuerwehrhelm, gelbe Stiefel; Kröte senfgelb mit karierter Serviette, alter Frosch mit Schnurrbart, Brille und Stock.
