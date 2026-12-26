@@ -5,7 +5,7 @@ import { TAKT, schlagzeit, kiefer, koerper, echt } from './biss.js';
 const { MX, MY, R, TAU, klemm, lerp, glatt, raus, zwischen, rgba, mix, ell, fuell, zieh, schein } = K;
 const INNEN = 376, DEHN = INNEN - R, GOLD = '#ffd84a';
 export const VOLL = 12, CY = MY, M = 0.5, BR = 236, HO = 196, R0 = 20, AB = 0.42, rest = 2 * TAKT + 0.45, FA = ['#ff5a7a', '#4ad8ff', '#7af07a', '#ff8a3a', '#c88aff'], G = 200, tempo = [240, 420], spaet = 42, lang = 58;
-export const eigen = true; export let WURF = [-1, 13, -290, -275], dauer = 43; export const setze = (s) => { WURF = s; };
+export const eigen = true; export let WURF = [1, 0, 380, -195], dauer = 41.8; export const setze = (s) => { WURF = s; };
 // Der erste Ball springt AB Sekunden vor dem Anfang aus dem Mundwinkel: [Seite, Höhe, Tempo x, Tempo y]. So passt das Ende genau an den Anfang.
 const bahn = (u) => [WURF[0] * (BR * M + 12) + WURF[2] * u, WURF[1] + WURF[3] * u + (G / 2) * u * u];
 const kuppel = (() => { const p = []; for (let i = 0; i <= 28; i++) { const a = Math.PI + Math.PI * i / 28, x = Math.cos(a), y = Math.sin(a); p.push([Math.sign(x) * Math.abs(x) ** 0.97 * BR, -30 + Math.sign(y) * Math.abs(y) ** 0.97 * (HO - 30)]); } return [[-BR + 8, 0], ...p, [BR - 8, 0]]; })();
