@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Tägliche Viral-Analyse ohne Schlüssel (Wunsch des Besitzers, 26.12.2026).
 
-Liest die öffentlichen Seiten der YouTube-Suche: Welche Shorts der letzten 7 Tage laufen in unseren Bereichen am besten?
+Liest die öffentlichen Hashtag-Seiten von YouTube (dort laut robots.txt erlaubt; die Suche /results ist es nicht, TikTok
+verbietet KI-Helfern alles – beides wird darum nicht gelesen): Welche Shorts laufen in unseren Bereichen am besten?
 Dazu von den stärksten Videos: Titel, Länge, Alter, Aufrufe, Likes, Hashtags, Beschreibung. NUR Metadaten – es wird nie
 ein Video, Ton oder Bild geladen.
 
@@ -14,15 +15,14 @@ from pathlib import Path
 
 ZIEL = Path(__file__).resolve().parent.parent / "work" / "viral"
 BEREICHE = {
-    "satisfying": ["satisfying ball bounce", "satisfying ball simulation", "bouncing ball every bounce", "marble satisfying animation"],
-    "tiere": ["animal facts animation", "giant animal town animation", "weird animal facts 3d"],
-    "bloecke": ["in this town animation", "blocky animation story", "everyone except me animation"],
-    "legenden": ["scary legend animation", "scary folklore story animated"],
-    "tipps": ["life hack 3d animation", "you are doing it wrong animation"],
-    "kaempfe": ["battle animation", "power level animation"],
+    "satisfying": ["bouncingball", "satisfyingball", "ballsimulation", "oddlysatisfying"],
+    "tiere": ["animalfacts", "animalanimation", "sizecomparison"],
+    "bloecke": ["blockyanimation", "animationstory", "3danimation"],
+    "legenden": ["folklore", "scarystories", "mythology"],
+    "tipps": ["lifehacks", "didyouknow"],
+    "kaempfe": ["powerlevel", "fightanimation"],
 }
-FILTER = "EgQIAxAJ"  # diese Woche, nur Shorts (nach Aufrufen sortieren wir selbst)
-KOPF = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64)", "Accept-Language": "en-US,en;q=0.9", "Cookie": "SOCS=CAI; PREF=hl=en&gl=US"}
+KOPF = {"User-Agent": "RryumTrends/1.0 (public metadata, once a day)", "Accept-Language": "en-US,en;q=0.9"}
 
 
 class Gesperrt(OSError):
@@ -73,23 +73,18 @@ def zahl(text):
 
 
 def suche(wort):
-    d = daten(hole("https://www.youtube.com/results?" + urllib.parse.urlencode({"search_query": wort, "sp": FILTER})), "ytInitialData")
+    d = daten(hole(f"https://www.youtube.com/hashtag/{wort}/shorts"), "ytInitialData")
     aus = {}
     for s in alle(d, "shortsLockupViewModel"):
         i = next((x.get("videoId") for x in alle(s, "reelWatchEndpoint")), None)
-        o = s.get("overlayMetadata", {})
-        if i:
-            vor = re.search(r"([\d.,]+\s*(?:thousand|million|billion|K|M|B)?)\s+views", s.get("accessibilityText", ""), re.I)
-            aus[i] = {"id": i, "titel": o.get("primaryText", {}).get("content") or s.get("accessibilityText", "").split(", ")[0], "aufrufe": zahl(o.get("secondaryText", {}).get("content", "")) or zahl(vor.group(1) if vor else "")}
-    for s in alle(d, "videoRenderer"):
-        i, l = s.get("videoId"), s.get("lengthText", {}).get("simpleText", "")
-        if i and re.fullmatch(r"[0-3]:\d\d", l):
-            aus.setdefault(i, {"id": i, "titel": "".join(r.get("text", "") for r in s.get("title", {}).get("runs", [])), "aufrufe": zahl(s.get("viewCountText", {}).get("simpleText", ""))})
+        m = re.match(r"(.*), ([\d.,]+(?: thousand| million| billion)?) views", s.get("accessibilityText", ""), re.S)
+        if i and m:
+            aus[i] = {"id": i, "titel": m.group(1).strip(), "aufrufe": zahl(m.group(2))}
     return list(aus.values())
 
 
 def genau(v):
-    p = daten(hole("https://www.youtube.com/watch?v=" + v["id"]), "ytInitialPlayerResponse")
+    p = daten(hole("https://www.youtube.com/shorts/" + v["id"]), "ytInitialPlayerResponse")
     d, m = p.get("videoDetails", {}), p.get("microformat", {}).get("playerMicroformatRenderer", {})
     text = d.get("shortDescription", "")
     v.update(sekunden=int(d.get("lengthSeconds") or 0), aufrufe=int(d.get("viewCount") or v["aufrufe"]), datum=m.get("publishDate", ""), likes=int(m.get("likeCount") or 0),
@@ -116,7 +111,7 @@ def main():
             except Gesperrt as e:
                 pause = True; print(f"{e} – Rest heute nicht mehr.", file=sys.stderr)
             except (OSError, ValueError) as e:
-                print(f"Suche „{w}“ ging nicht: {e}", file=sys.stderr)
+                print(f"Hashtag {w} ging nicht: {e}", file=sys.stderr)
             time.sleep(4)
         top = []
         top = sorted(f.values(), key=lambda v: -v["aufrufe"])[: a.anzahl]

@@ -623,7 +623,7 @@ Die Stimme und Erzählweise aus dem Oktopus-Video (294: Standard-Erzähler „H�
 
 ## ★ TÄGLICHE VIRAL-ANALYSE (Wunsch vom 26.12.2026, jeden Tag)
 „Analysiere täglich überall jeden Post, der mit Block-Videos, Satisfying-Videos oder sonst etwas zu tun hat, was die Zuschauer unterhält … nimm dir ein Beispiel, analysiere es richtig, wende es hier an und produziere ähnliche Videos mit einer anderen Story.“
-1. `python3 studio/viral.py` (einmal am Tag; meldet YouTube „Pause“, nicht noch einmal versuchen). Dazu 2–4 Websuchen nach TikTok- und Instagram-Trends der Woche.
+1. `python3 studio/viral.py` (einmal am Tag; meldet YouTube „Pause“, nicht noch einmal versuchen). Es liest nur die Hashtag-Seiten, die YouTube Programmen erlaubt. **TikTok verbietet KI-Helfern in seiner robots.txt das Lesen – nie direkt abrufen**, auch nicht getarnt; dafür 2–4 Websuchen nach TikTok- und Instagram-Trends der Woche und die Videos, die der Besitzer schickt.
 2. `gehirn/viral/DATUM.md`, höchstens 25 Zeilen: je Bereich, was gerade am besten läuft (Regel des Videos, Einstieg, Titel-Form, Länge, Hashtags, Schluss) und warum. Nur Muster; keine fremden Titel, Sätze, Kanalnamen oder Figuren.
 3. Die zwei stärksten Muster werden am selben Tag eigene Videos: gleiche Bauart, gleiche Länge, passende Hashtags (nur Hashtags, die zu unserem Film passen; nie #roblox oder fremde Marken) – aber eigene Geschichte, eigene Figuren, eigene Bilder, eigener Ton. In der Datei steht, welcher Film daraus wurde.
 4. Fremde Videos werden nie geladen. Bild für Bild messen wir nur Videos, die der Besitzer selbst schickt (`studio/analyse/beispiel.py`).
