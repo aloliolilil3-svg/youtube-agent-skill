@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 195 · Requisit: 550 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 195 · Übergang: 5
+Stand: Ort: 198 · Requisit: 552 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 198 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2610,6 +2610,84 @@ Art: **außen** · Standardlicht: `krachabend` · Aliase: `loud_square` · Kamer
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Festplatz |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kraehenfeld`
+
+Goldenes Stoppelfeld mit runden Strohballen, Hügeln und Strommasten im Hintergrund. Mitte frei.
+
+Art: **außen** · Standardlicht: `kraehtag` · Aliase: `crow_field` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kraehenkueche`
+
+Opas gemütliche Küche: gestreifte Tapete, Küchenzeile, Fenster, Karoboden. Mitte frei.
+
+Art: **innen** · Standardlicht: `kraehinnen` · Aliase: `grandpas_kitchen` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kraehenstrasse`
+
+Straße auf dem Rücken der Krähe: indigoblauer Federboden, heller Weg, bunte Häuser mit Briefkästen. Mitte frei.
+
+Art: **außen** · Standardlicht: `kraehtag` · Aliase: `crow_back_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -8341,6 +8419,16 @@ Kleinkram für die Krabben-Stadt: haken (Rückenstück mit Klett-Haken; ding alg
 | `schrift` | Text | `TOWNS\|ARE OUT` | Aufschrift, \| = neue Zeile |
 | `klein` | Text | `NEXT: HATS!` | kleine Zeile |
 
+### `kraehenkram`
+
+Kram für die Krähen-Stadt: tuete (Pommestüte; offen = eine Pommes schwebt heraus), glas (alte Pommes unter Glasglocke auf rotem Kissen), klecks (weißer Klecks fällt auf den Schirm eines Opas; offen = Fall), opas (neun Leute mit Opa-Maske), hund (Hund mit Opa-Maske), schwarm (viele Krähen auf Stromleitungen starren nach vorn; offen = ploppen nacheinander auf), haus (Haus; offen = Dach hebt ab, Maskenopa schaut heraus), laster (Laster voller Pommes), kuehlschrank (offen = Tür geht auf, innen die Pommes unter Glas), geschenk (offen = Deckel fliegt, Pommes schwebt heraus), steckbrief (WANTED mit Opas Gesicht), steckkraehe (WANTED mit der Krähe), masken (Stapel Opa-Masken), tafel (Schild; schrift, \| = neue Zeile). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `crow_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `tuete` \\| `glas` \\| `klecks` \\| `opas` \\| `hund` \\| `schwarm` \\| `haus` \\| `laster` \\| `kuehlschrank` \\| `geschenk` \\| `steckbrief` \\| `steckkraehe` \\| `masken` \\| `tafel` | `tuete` | was |
+| `schrift` | Text | `STILL MAD` | Aufschrift, \| = neue Zeile |
+
 ### `kratzspuren`
 
 Drei bis fünf tiefe Kratzer im Fels, die mit „oeffnen“ von oben nach unten entstehen (dunkel, innen mit Glut). Ursprung = Mitte, schaut nach +Z, dicht vor eine Wand setzen. · Größe ≈ 0.8 m · Halten: mit einer Hand · Aliase: `claw_marks`
@@ -11336,6 +11424,20 @@ Riesige buttergelbe Dekorier-Krabbe von vorn (etwa 8 breit, 6 hoch mit Stadt), b
 | `deko` | `stadt` \\| `natur` \\| `leer` \\| `disco` \\| `opa` | `stadt` | was auf dem Rücken klebt |
 | `ding` | `schule` \\| `baeckerei` \\| `haus` \\| `opa` | `schule` | was sie wegnimmt |
 | `hut` | true/false | `false` | Opa als Hut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
+### `stadtkraehe`
+
+Riesige Krähe von der Seite (schaut nach rechts, etwa 6 breit, 6.4 hoch) mit Stadt auf dem Rücken. tut: steht \| redet (krächzt mit offenem Schnabel) \| tanzt \| klaut (hält „ding“ im Schnabel) \| dreht (offen 0–1: Kopf dreht sich langsam nach vorn zur Kamera) \| weint (dicke Tränen) \| starrt (Kopf zur Kamera, Auge im Monokel wird mit offen riesig). wer: planet (indigo, Weste, Monokel) \| nachbar (graulila, gelber Regenhut). links = schaut nach links. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `crow_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `tanzt` \\| `klaut` \\| `dreht` \\| `starrt` \\| `weint` | `steht` | was sie tut |
+| `wer` | `planet` \\| `nachbar` | `planet` | wer |
+| `ding` | `haken` \\| `fritte` \\| `geschenk` \\| `dach` | `haken` | was im Schnabel hängt |
+| `links` | true/false | `false` | schaut nach links |
+| `stadt` | true/false | `true` | Häuser |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtlaube`
@@ -16960,6 +17062,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `krabtag` | Helles Wasser über rosa Sand, klare Gesichter. | – |
 | `krachabend` | Neon-Abend auf dem Krachplatz (wie neonabend). | – |
 | `krachfinale` | Großes Finale (wie neonboss). | – |
+| `kraehabend` | Glühender Abendhimmel in Orange und Violett, klare Gesichter. | – |
+| `kraehinnen` | Warmes Küchenlicht, klare Gesichter. | – |
+| `kraehtag` | Heller Herbsttag, blassblauer Himmel, klare Gesichter. | – |
 | `laterne_aus` | Laterne und Sonne sind aus: fast schwarz, nur ein kalter blauer Rand. | – |
 | `laterne_schwach` | Die Laterne ist fast aus: dunkles Violettblau, nur Umrisse und Gesichter bleiben lesbar. | – |
 | `laterne_tausend` | Die Laterne strahlt mit voller Kraft: warmes Goldlicht überall. | – |
