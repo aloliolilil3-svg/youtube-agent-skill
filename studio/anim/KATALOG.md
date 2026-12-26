@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 132 · Requisit: 499 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 137 · Übergang: 5
+Stand: Ort: 135 · Requisit: 502 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 139 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -900,6 +900,90 @@ Art: **außen** · Standardlicht: `sternennacht` · Aliase: `dark_earth` · Kame
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Tal bis zum Horizont |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `eulenruecken`
+
+Mäusedorf auf dem Eulenrücken (Federboden y 0, Mitte frei): winzige Pilz- und Käsehäuser mit Lichterkette links und rechts, hinten der große runde Hinterkopf der Eule mit der Stadt oben, Mond.
+
+Art: **außen** · Standardlicht: `eulenabend` · Aliase: `owl_back` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Rücken |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `eulenstrasse`
+
+Straße auf dem Eulenkopf (blauer Federboden y 0, Mitte frei): Häuser links/rechts, dahinter Wald, Mond, Sterne. kreisel = der ganze Hintergrund (Mond, Bäume) saust seitlich vorbei wie bei einer Kopfdrehung; hinten = Blick auf den Rücken hinunter mit Mäusedorf-Lichtern; nebenan = zweite Eule mit Stadt fliegt hinten daneben.
+
+Art: **außen** · Standardlicht: `eulenabend` · Aliase: `owl_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kreisel` | true/false | `false` | Hintergrund saust |
+| `leer` | true/false | `false` | nur Seitenhäuser |
+| `braun` | true/false | `false` | braune Federn (andere Eule) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `eulenwald`
+
+Nachtwald (Ast als Boden y 0, 12 m breit, für die Eule): großer Mond hinten, Sterne, Tannen; flug = kein Ast, Baumwipfel ziehen unten vorbei.
+
+Art: **außen** · Standardlicht: `eulenabend` · Aliase: `owl_forest` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `flug` | true/false | `false` | Flug über den Wipfeln |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wald von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -5380,6 +5464,16 @@ Gelbe Deko-Ente – schwimmt, watschelt oder fährt mit Schlittschuhen im Kreis 
 | `phase` | Grad | `0` | Startpunkt auf dem Kreis (Grad) – für mehrere Enten verschieden wählen |
 | `linksherum` | true/false | `true` |  |
 
+### `eulenkram`
+
+Kleinkram für die Eulen-Stadt: suppe (Teller Suppe auf Tisch 1 m; oeffnen = schwappt und fliegt weg), schule (Schulhaus 2.4 m mit Uhr und Schrift SCHOOL), bus (gelber Schulbus quer 3 m, wackelt; oeffnen = kippt), wirbel (Säule aus 14 Halswirbeln 3 m; oeffnen = verdreht sich, jeder knackt), schild (Holzschild mit Schrift auf Stange, Schild Mitte y 2.6, 2.4 breit), maeuse (vier Reihen kleiner Mäuse mit Socken, 4 breit), sessel (blauer Ohrensessel 2.1 m), socke (riesige Ringelsocke 2 m), pfeil (großer Drehpfeil im Kreis, dreht). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `owl_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `suppe` \\| `schule` \\| `bus` \\| `wirbel` \\| `schild` \\| `maeuse` \\| `sessel` \\| `socke` \\| `pfeil` | `suppe` | was |
+| `schrift` | Text | `DO NOT TURN AROUND` | Aufschrift |
+
 ### `fahrrad`
 
 Fahrrad mit Korb. · Größe ≈ 1.6 m · Halten: mit beiden Händen · Aliase: `rad`, `bike`
@@ -9054,6 +9148,21 @@ Riesenbiber von vorn (Füße y 0, 5.9 m hoch, Kopf y 4.0, flacher Schwanz rechts
 | `nagt` | true/false | `false` | nagt |
 | `stadt` | true/false | `true` | Häuser |
 
+### `stadteule`
+
+Riesige runde Eule von vorn, Blick +Z (Füße y 0, Körper bis y 3.4, Kopf Mitte y 4.4, Scheitel y 5.9, Stadt bis 7): nachtblaue Federn, heller Gesichtsschleier in Herzform, bernsteinfarbene Augen, gelb-rot geringelte Beinlinge; Stadt auf dem Kopf dreht sich mit. dreh = Kopfdrehung in Grad am Anfang; bis = Kopfdrehung bei oeffnen 1 (dazwischen weich); hinten = ganzer Vogel von hinten; flug = Flügel ausgebreitet und schlagend, Füße angezogen; farbe blau \| braun; miene froh\|schock\|zu\|wuetend\|lauscht; maus = Maus mit Haus sitzt auf dem Rücken. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `owl_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `dreh` | Zahl (≥ -360, ≤ 360) | `0` | Kopfdrehung Anfang |
+| `ende` | Zahl (≥ -720, ≤ 720) | `0` | Kopfdrehung bei oeffnen 1 |
+| `hinten` | true/false | `false` | von hinten |
+| `flug` | true/false | `false` | fliegt |
+| `farbe` | `blau` \\| `braun` | `blau` | Federn |
+| `miene` | `froh` \\| `schock` \\| `zu` \\| `wuetend` \\| `lauscht` | `froh` | Gesicht |
+| `maus` | true/false | `false` | Maus auf dem Rücken |
+
 ### `stadtfaultier`
 
 Faultier mit bemoostem Fell und bunter Stadt auf dem Rücken, Gesicht immer zur Kamera (+Z). pose haengt: hängt am mitgelieferten Ast (Ast y 6.4, Körper y 3.5, Kopf links bei x -2.3 y 3.7, Häuser hängen kopfüber nach unten bis y 1.6). klettert: am mitgelieferten Stamm (x 1.3), Stadt links; oeffnen = rutscht ganz langsam 3 m tiefer. sitzt: sitzt auf dem Boden (Höhe 5.4 m, Mitte x 0), Stadt links, oeffnen = hebt den langen Arm nach rechts (offen 1 = Hand hoch bei x 3.2 y 5.3; offen 0.78 = Hand vorn bei x 3.9 y 4.1). armvoll = Häuschen auf der Hand. miene froh\|schlaf\|muede\|schock\|lieb. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sloth_town`
@@ -9119,6 +9228,17 @@ Große Faltkarte (0.95 × 0.7 m, Bild nach +Z, Ursprung Mitte) von Pip, dem veri
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `verkehrt` | true/false | `true` | steht auf dem Kopf |
+
+### `stadtmaus`
+
+Graue Maus von vorn, 2.9 hoch (mit Häuschen auf dem Kopf 3.4), rot-weiße Ringelsocken; haus = Häuschen auf dem Kopf; koffer = trägt Koffer; oeffnen = hebt sich auf die Zehen und wackelt (beleidigt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `house_mouse`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `haus` | true/false | `false` | Häuschen auf dem Kopf |
+| `koffer` | true/false | `false` | Koffer |
+| `socken` | true/false | `true` | Ringelsocken |
 
 ### `stadtopossum`
 
@@ -14438,6 +14558,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `dschungeltag` | Sonniger Dschungel: helles Türkis, warme Sonne, grüner Schimmer. | – |
 | `duerretag` | Dürre: heißer heller Tag, blassgelber Himmel, trockenes Licht. | – |
 | `erinnerung` | Rückblick wie eine Erinnerung: warmes, weiches Licht, verblasste Farben, goldener Schimmer und starke Vignette – man sieht sofort, dass das früher war (am schönsten mit dem Übergang „weissblende“). | `rueckblick`, `flashback` |
+| `eulenabend` | Violetter Abendwald, warmes Mondlicht, gut sichtbare Gesichter. | – |
+| `eulennacht` | Tiefblaue Nacht mit hellem Mond, Figuren noch gut zu sehen. | – |
 | `ewigkeit` | Am Ende des Himmels: zartes Gold und Lavendel, überall sanftes Licht (große Hand, fünf Säulen). | – |
 | `finsternis` | Alle Lampen der Stadt sind aus: fast schwarz, nur Leuchtkanten; Gesichter bleiben erkennbar. | – |
 | `flickdunkel` | Werkstatt, Licht aus: blaues Fensterlicht, noch gut lesbar. | – |
