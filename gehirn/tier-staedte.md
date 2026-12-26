@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 432 (Ball, Zufalls-Linie) und 425 (Taucher-Echse, beide Teile) geschickt und im Ordner. 427 (Kung-Fu-Sekretärvogel) wird gerechnet. Nächstes Tier: 429.
+**Stand 26.12.:** bis 434 (Ball, Kettenreaktion) und 427 (Kung-Fu-Sekretärvogel, beide Teile) geschickt und im Ordner. Nächstes Tier: 429.
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -379,3 +379,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Die Stadt wohnt auf einem Kung-Fu-Vogel, jeder Tritt ist ein Erdbeben, alles wird festgeklebt, auch Opa. Die neue Schlange hat keine Augen: Es ist ein Gartenschlauch, und jemand sehr Großes hält das andere Ende.
 - Teil 2: Riese wird mit dem Schlauch eingewickelt, weint: Er suchte nur eine Sekretärin. Sie bekommt den Job und tritt jedes Telefon. Der neue Chef ist eine echte Schlange. Opa ruft wieder ein Wort.
 - Eigener Look: mintgrüner Vogel mit orangem Gesicht, langen Wimpern, Buntstiften im Haar und gelben Turnschuhen; Riese mit Strohhut und blauer Latzhose; Chef-Schlange mit Krawatte und Brille. Keine bekannte Figur.
+
+## Sternnasen-Maulwurf (429)
+- Echt: Die Nase hat 22 Finger, sie ist zum Tasten da, nicht zum Riechen. Der Maulwurf ist fast blind und berührt etwa 10 bis 13 Stellen pro Sekunde. Schnellster Fresser unter den Säugetieren: Bestzeit 0,12 Sekunden, im Schnitt 0,23. Unter Wasser bläst er Blasen und atmet sie wieder ein, um zu riechen ([National Geographic](https://www.nationalgeographic.com/animals/article/star-nosed-mole-touch-pain-senses), [Guinness](https://www.guinnessworldrecords.com/world-records/fastest-eater-mammals), [American Museum of Natural History](https://www.amnh.org/explore/news-blogs/star-nosed-mole-scent)).
+- Teil 1: Jeder Nasenfinger ist eine Straße. Die Nase frisst alles, auch Opas Hose (er trägt jetzt einen runden roten Anzug). Sie gewinnt ein „Wettessen“, aber der Riesen-Bäcker weint.
+- Teil 2: Es war ein Schönheits-Wettbewerb für Torten. Flucht in den See, Blasen durch die Küche. Der Maulwurf backt eine Matschtorte; sie gewinnt, weil es die einzige ist. Die Kirsche oben ist Opa.
+- Eigener Look: königsblauer Maulwurf mit rosa Sternnase, dicker gelber Brille und Stirnlampe; Bäcker mit rosa Mütze und dünnem Zwirbelbart. Keine bekannte Figur.
