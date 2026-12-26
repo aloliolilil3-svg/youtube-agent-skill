@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 147 · Requisit: 510 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 147 · Übergang: 5
+Stand: Ort: 150 · Requisit: 513 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 150 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4688,6 +4688,34 @@ _keine Parameter_
 
 _keine_
 
+### `walblau`
+
+Freies Wasser ohne Boden (y 0 bis 10): Lichtstrahlen, Fische, Blasen, Felsen in der Ferne. boden = heller Sandboden y 0 mit Korallen und Pflanzen (für die Massage unten, mit Licht waltief).
+
+Art: **außen** · Standardlicht: `walwasser` · Aliase: `open_water` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `boden` | true/false | `false` | Sandboden |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wasser von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `wald`
 
 Sonnige Waldlichtung im dichten Mischwald mit Waldweg, Baumstamm zum Sitzen, Baumstumpf, Fliegenpilzen, Farnen und Wegweiser.
@@ -4734,6 +4762,64 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `forest`, `lichtun
 | Fläche | Beschreibung |
 |---|---|
 | `wegweiser` | Brett am Wegweiser (1.0 × 0.3 m), ohne Text „ZUM SEE“ |
+
+### `walmeer`
+
+Offenes Meer: Wasserfläche y 1.1 mit rollenden Wellen (Wal in Haltung schwimmt ragt halb heraus), kleine Inseln mit Bäumen, Wolken.
+
+Art: **außen** · Standardlicht: `waltag` · Aliase: `open_sea` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Meer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `walstrasse`
+
+Straße auf dem Rücken des Wals (blaue Haut y 0 mit gelber Mittellinie, Mitte frei): Häuser links/rechts, dahinter Meer mit Inseln. wasser = alles unter Wasser mit Blasen und Fischen; kalmar = Straße auf dem Kalmar (rosa Haut mit Saugnäpfen); schraeg = Straße kippt (Tier schläft senkrecht), die Welt dahinter steht schief; kahl = ohne Häuser, nur leere Flecken.
+
+Art: **außen** · Standardlicht: `waltag` · Aliase: `whale_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wasser` | true/false | `false` | unter Wasser |
+| `kalmar` | true/false | `false` | auf dem Kalmar |
+| `schraeg` | true/false | `false` | Welt schief |
+| `kahl` | true/false | `false` | Häuser weg |
+| `leer` | true/false | `false` | nur Seitenhäuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `wasserfallhoehle`
 
@@ -9612,6 +9698,17 @@ Riesenkänguru von vorn (Füße y 0, 6.6 m hoch mit Ohren, Kopf y 5.0, Beutel y 
 | `blick_runter` | true/false | `false` | schaut nach unten |
 | `neigt` | Zahl (≥ -0.5, ≤ 0.5) | `0` | Neigung |
 
+### `stadtkalmar`
+
+Riesenkalmar (y 0 bis 7.2, Blick +Z): altrosa-violett, große Augen, gelbes Stirnband mit Schleife, acht Arme und zwei lange Fangarme mit Saugnäpfen. massiert = alle Arme greifen nach vorn unten (x ±2.4, y 1.5, z 2.4) und kneten (Kalmar dafür bei y 1.6, z −2.6 hinter den liegenden Wal stellen); oeffnen = Arme weit auf (Umarmung); stadt = Häuser auf dem Kopf; miene froh\|boese\|sanft\|schock. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `squid_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `massiert` | true/false | `false` | knetet |
+| `stadt` | true/false | `false` | mit Stadt |
+| `miene` | `froh` \\| `boese` \\| `sanft` \\| `schock` | `froh` | Gesicht |
+
 ### `stadtkamel`
 
 Riesenkamel von der Seite (Füße y 0, Kopf links bei x -2.4 y 5.3 schaut in die Kamera, Höcker Mitte x 0.5, Spitze voll y 6.6): Skibrille auf der Stirn, lange Wimpern, kaut schief. hoecker voll\|klein\|schlapp\|zwei\|drei = Zustand am Anfang, nach = Zustand bei oeffnen 1 (wächst, schrumpft oder kippt sichtbar um). miene froh\|muede\|schock\|glueck\|wach. laeuft = geht auf der Stelle. trinkt = riesiger Strohhalm bis zum Boden. stadt = Häuser auf dem Höcker (rotes Dach ganz oben). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `camel_town`
@@ -9724,6 +9821,19 @@ Riesiges Stinktier von vorn, Blick +Z (Pfoten y 0, Kopf Mitte y 2.3, Rücken y 3
 | `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
 | `sprueht` | true/false | `false` | grüner Nebel |
 | `miene` | `froh` \\| `wuetend` \\| `schock` \\| `zu` | `froh` | Gesicht |
+
+### `stadtwal`
+
+Riesiger blauer Wal (Mitte y 2.4, Länge 8.6, Blick nach rechts +X) mit roter Badekappe mit weißen Punkten und Stadt auf dem Rücken. haltung schwimmt\|steht (senkrecht, Kopf oben, y 0 bis 8.4)\|taucht (schräg nach unten)\|liegt (Bauch am Boden, Augen zu möglich). seite = Drehung in Grad (35 = halb zur Kamera, 90 = genau nach vorn). oeffnen = Wasserfontäne aus dem Blasloch, oben der gelbe Aufzug (steigt 3.4). flecken = runde Saugnapf-Abdrücke im Gesicht; leer = ohne Stadt; miene froh\|backen (hält die Luft an)\|zu\|wonne\|schock. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `whale_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `haltung` | `schwimmt` \\| `steht` \\| `taucht` \\| `liegt` | `schwimmt` | Haltung |
+| `flecken` | true/false | `false` | Abdrücke |
+| `leer` | true/false | `false` | ohne Stadt |
+| `miene` | `froh` \\| `backen` \\| `zu` \\| `wonne` \\| `schock` | `froh` | Gesicht |
 
 ### `stampfriese`
 
@@ -10290,6 +10400,16 @@ Eckiger Waldbaum wie im Ort „wald“ (Zeder aus Stufen-Kegeln oder Laubbaum mi
 | `stumpf` | Zahl (≥ 0.15, ≤ 1.5) | `0.45` | Höhe der Schnittstelle über dem Boden (m) – der Stumpf bleibt stehen |
 | `farbe` | Farbe | `#2f7a3b` | Nadeln/Laub |
 | `stamm` | Farbe | `#6b4426` | Rinde |
+
+### `walkram`
+
+Kleinkram für die Wal-Stadt: torte (Geburtstagstorte mit Stoppuhr „4 SEC“; oeffnen = Kerzen aus), aufzug (Aufzugskabine 2.4 m mit Pfeil nach oben auf Wasserstrahl; oeffnen = schießt 7 m hoch), betten (drei Betten auf Rollen; oeffnen = rutschen nach rechts weg), baum (Baum mit Seil um den Stamm), statue (goldener Wal mit Boxhandschuhen auf Sockel), hut (brauner Hut sinkt mit Blasen), liste (große Preisliste), kerze (Kerze im Glas), radio (Radio mit Noten), handtuch (Badetuch 8 × 3.6 m), haufen (neun Häuser gestapelt mit Schild), riesenbett (breites Bett, Kopfende hinten, y Matratze 0.75), schaum (Badeöl-Flaschen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `whale_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `torte` \\| `aufzug` \\| `betten` \\| `baum` \\| `statue` \\| `hut` \\| `liste` \\| `kerze` \\| `radio` \\| `handtuch` \\| `haufen` \\| `riesenbett` \\| `schaum` | `torte` | was |
+| `schrift` | Text | `9` | Aufschrift |
 
 ### `wandellbogen`
 
@@ -15119,6 +15239,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `waechternacht` | Winternacht auf dem Wächterplatz: tiefblauer Himmel, warmes Augen- und Laternenlicht, Gesichter klar. | – |
 | `waldnacht` | Mondnacht im Wald: blau, gut lesbar, warme Fülle. | – |
 | `waldtag` | Waldlichtung am Tag: frischer blauer Himmel, warme Sonne. | – |
+| `waltag` | Klarer Morgen auf dem Meer, zart gelber Horizont, helle Gesichter. | – |
+| `waltief` | Dunkles Violettblau tief unten, warmes Kerzenlicht, Figuren gut zu sehen. | – |
+| `walwasser` | Unter Wasser, leuchtendes Blaugrün, Gesichter hell. | – |
 | `weckgold` | Goldene Weck-Welle: warmes Goldlicht über Schnee. | – |
 | `weihnachtsnacht` | Drinnen mitten in der Nacht: Lampen fast aus, nur Weihnachtsbaum und Lichterketten glühen warm, draußen tiefe Nacht. | `baumlicht`, `lichterglanz` |
 | `weltall` | Offenes Weltall: kühles, klares Hauptlicht, violettes Fülllicht, dunkler Himmel, leuchtende Farben (passt zum Ort „weltall“). | `outer_space`, `sternenlicht` |
