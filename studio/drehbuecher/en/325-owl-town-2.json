@@ -1,0 +1,1921 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Do Not Turn Around 🦉 Part 2",
+ "geschichte": "en/325-owl-town-2",
+ "zufall": 3252,
+ "figuren": {
+  "ida": {
+   "name": "Ida",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "zoepfe",
+   "haarfarbe": "#e07a2a",
+   "oberteil": "#ffd23a",
+   "hose": "#2fae8a",
+   "schuhe": "#ffffff",
+   "motiv": "mond",
+   "motivfarbe": "#7a4ac8"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f0f0f0",
+   "oberteil": "#ff6a4a",
+   "hose": "#4a4a6a",
+   "extras": [
+    "bart",
+    "brille"
+   ],
+   "aermel": "lang",
+   "motiv": "karo",
+   "motivfarbe": "#ffd84a",
+   "schuhe": "#8a5a3a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#d8d8e8",
+   "oberteil": "#ff9ac0",
+   "unterteil": "kleid",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "#6ae0c0",
+   "schuhe": "#ffffff"
+  },
+  "na": {
+   "name": "Neighbor A",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "bob",
+   "haarfarbe": "#3a1a2a",
+   "oberteil": "#3ac88a",
+   "hose": "#ffffff",
+   "schuhe": "#ffffff"
+  },
+  "nb": {
+   "name": "Neighbor B",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "#1a1010",
+   "oberteil": "#ffb52a",
+   "hose": "#5a3a2a",
+   "schuhe": "#ffffff",
+   "motiv": "zahl",
+   "motivfarbe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "eulenstrasse",
+    "braun": true
+   },
+   "licht": "eulennacht",
+   "figuren": {
+    "na": {
+     "pos": [
+      -1.0,
+      0,
+      3.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 14
+    },
+    "nb": {
+     "pos": [
+      1.0,
+      0,
+      3.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": -14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ek",
+     "typ": "eulenkram",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "schild"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "na",
+     "was": "panikarme",
+     "von": 0.02,
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "nb",
+     "was": "panikarme",
+     "von": 0.02,
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.03,
+     "dauer": 0.4
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       10.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreht",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "eulenwald"
+   },
+   "licht": "eulennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "ende": 130,
+     "miene": "lauscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO NO NO!",
+     "von": "S02~course-0.1",
+     "bis": 4.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "eu",
+     "von": "S02~she-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       14.0
+      ],
+      "blick": [
+       0,
+       4.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ganz",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "eulenwald"
+   },
+   "licht": "eulennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "hinten": true,
+     "dreh": 60,
+     "ende": 180,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL THE WAY",
+     "von": "S03-0.03",
+     "bis": 5.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "eu",
+     "von": "S03-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       12.8
+      ],
+      "blick": [
+       0,
+       4.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maus",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "stadtmaus",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S04~mouse-0.1",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A MOUSE?!",
+     "von": "S04~mouse-0.1",
+     "bis": 7.13,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koffer",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "stadtmaus",
+     "pos": [
+      0.25,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "koffer": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUITCASE",
+     "von": "S05~suitcase-0.15",
+     "bis": 8.4,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "stadtmaus",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "koffer": true,
+     "haus": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AND A HOUSE",
+     "von": "S06~house-0.2",
+     "bis": 9.51,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       8.2
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vettern",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ek",
+     "typ": "eulenkram",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "maeuse"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "x 200",
+     "von": "S07~hundred-0.2",
+     "bis": 11.2,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruecken",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "eulenwald"
+   },
+   "licht": "eulenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "hinten": true,
+     "maus": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RENT: 0",
+     "von": "S08~back-0.2",
+     "bis": 12.83,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sicher",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulenabend",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.95,
+      0,
+      3.2
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "stadtmaus",
+     "pos": [
+      0.65,
+      0,
+      1.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "kopf_kratzen",
+     "von": "S09~safest-0.1",
+     "dauer": 2.0,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAFEST PLACE?",
+     "von": "S09~safest-0.05",
+     "bis": 16.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aufder",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "stadtmaus",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "haus": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GENIUS",
+     "von": "S10~owl-0.1",
+     "bis": 17.41,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laerm",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulenabend",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.95,
+      0,
+      3.2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "stadtmaus",
+     "pos": [
+      0.65,
+      0,
+      1.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "faust_heben",
+     "von": "S11~noise-0.2",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT WAS YOU!",
+     "von": "S11~noise-0.1",
+     "bis": 19.15,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beleidigt",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "stadtmaus",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOW DARE YOU",
+     "von": "S12~offended-0.15",
+     "bis": 20.79,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ma",
+     "von": "S12~offended-0.1",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leise",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "stadtmaus",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH",
+     "von": "S13~quiet-0.1",
+     "bis": 22.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       6.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socken",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ek",
+     "typ": "eulenkram",
+     "pos": [
+      -0.25,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "art": "socke"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOCKS!",
+     "von": "S14~socks-0.15",
+     "bis": 24.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wer",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "eulenruecken"
+   },
+   "licht": "eulennacht",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.95,
+      0,
+      3.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ma",
+     "typ": "stadtmaus",
+     "pos": [
+      0.65,
+      0,
+      1.6
+     ],
+     "offen": 0
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "schulterzucken",
+     "von": "S15-0.05",
+     "dauer": 1.1,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THEN WHO?!",
+     "von": "S15~who-0.1",
+     "bis": 26.03,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "eulenwald"
+   },
+   "licht": "eulennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD NIGHT",
+     "von": "S16~dark-0.2",
+     "bis": 27.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       15.6
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaeft",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "eulenstrasse"
+   },
+   "licht": "eulennacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0.38,
+      1.75
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ek",
+     "typ": "eulenkram",
+     "pos": [
+      0,
+      0,
+      0.7
+     ],
+     "offen": 0,
+     "art": "sessel",
+     "groesse": 1.1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schlafen",
+     "von": "S17~fell-0.1",
+     "dauer": 2.6,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZZZ",
+     "von": "S17~asleep-0.1",
+     "bis": 29.61,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.4,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoerten",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "eulenstrasse"
+   },
+   "licht": "eulennacht",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.62,
+      0,
+      3.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "umschauen",
+     "von": "S18-0.05",
+     "dauer": 1.4,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "oma",
+     "was": "umschauen",
+     "von": "S18+0.05",
+     "dauer": 1.3,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "???",
+     "von": "S18~heard-0.1",
+     "bis": 30.91,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnarch",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "eulenstrasse"
+   },
+   "licht": "eulennacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0.38,
+      1.75
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ek",
+     "typ": "eulenkram",
+     "pos": [
+      0,
+      0,
+      0.7
+     ],
+     "offen": 0,
+     "art": "sessel",
+     "groesse": 1.1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schlafen",
+     "von": "S19-0.02",
+     "dauer": 2.0,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S19~snore-0.1",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHHHRRRRR!!!",
+     "von": "S19~snore-0.12",
+     "bis": 32.1,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       6.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "eulenwald"
+   },
+   "licht": "eulennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "!!!",
+     "von": "S20~opened-0.1",
+     "bis": 34.03,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       9.0
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "links",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "eulenwald"
+   },
+   "licht": "eulennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "ende": -110,
+     "miene": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "< WHERE?",
+     "von": "S21~turned-0.1",
+     "bis": 35.38,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "eu",
+     "von": "S21~turned-0.15",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       13.6
+      ],
+      "blick": [
+       0,
+       4.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechts",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "eulenwald"
+   },
+   "licht": "eulennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "dreh": -110,
+     "ende": 110,
+     "miene": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHERE? >",
+     "von": "S22~turned-0.1",
+     "bis": 37.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "eu",
+     "von": "S22~turned-0.2",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       13.6
+      ],
+      "blick": [
+       0,
+       4.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "eulenstrasse"
+   },
+   "licht": "eulennacht",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -1.0,
+      0,
+      2.9
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 55
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      2.9
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": -55
+    },
+    "opa": {
+     "pos": [
+      0,
+      0.38,
+      1.75
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ek",
+     "typ": "eulenkram",
+     "pos": [
+      0,
+      0,
+      0.7
+     ],
+     "offen": 0,
+     "art": "sessel",
+     "groesse": 1.1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schlafen",
+     "von": "S23-0.05",
+     "dauer": 2.4,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA!",
+     "von": "S23~grandpa-0.15",
+     "bis": 39.08,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jagd",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "eulenwald"
+   },
+   "licht": "eulennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "20 YEARS!",
+     "von": "S24~twenty-0.15",
+     "bis": 41.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       10.4
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "umzug",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "eulenstrasse",
+    "braun": true
+   },
+   "licht": "eulenabend",
+   "figuren": {
+    "na": {
+     "pos": [
+      -1.0,
+      0,
+      3.1
+     ],
+     "ausdruck": "froh",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.9
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    },
+    "nb": {
+     "pos": [
+      1.0,
+      0,
+      3.1
+     ],
+     "ausdruck": "froh",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S25~moved",
+     "dauer": 1.6,
+     "ausdruck": "froh"
+    },
+    {
+     "wer": "na",
+     "was": "jubeln",
+     "von": "S25~other-0.1",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "nb",
+     "was": "jubeln",
+     "von": "S25~town-0.1",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW HOME!",
+     "von": "S25~other-0.1",
+     "bis": 43.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geloest",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "eulenstrasse"
+   },
+   "licht": "eulenabend",
+   "figuren": {
+    "ida": {
+     "pos": [
+      -0.62,
+      0,
+      3.1
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 10
+    },
+    "oma": {
+     "pos": [
+      0.62,
+      0,
+      2.9
+     ],
+     "ausdruck": "froh",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ida",
+     "was": "jubeln",
+     "von": "S26-0.05",
+     "dauer": 1.1,
+     "ausdruck": "zahngrinsen"
+    },
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S26",
+     "dauer": 1.1,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PEACE!",
+     "von": "S26~solved-0.15",
+     "bis": 45.18,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ihre",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "eulenwald"
+   },
+   "licht": "eulenabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "eu",
+     "typ": "stadteule",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "farbe": "braun",
+     "dreh": -150,
+     "ende": 690,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "anime_tempolinien",
+     "von": "S27~spun-0.15",
+     "dauer": 0.4
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH",
+     "von": "S27~their-0.1",
+     "bis": "S27.ende+0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "eu",
+     "von": "S27~this",
+     "dauer": 2.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       14.0
+      ],
+      "blick": [
+       0,
+       4.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S27.ende+0.5",
+   "ort": {
+    "name": "eulenstrasse",
+    "braun": true,
+    "kreisel": true
+   },
+   "licht": "eulenabend",
+   "figuren": {
+    "na": {
+     "pos": [
+      -1.0,
+      0,
+      3.1
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0.38,
+      1.75
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    },
+    "nb": {
+     "pos": [
+      1.0,
+      0,
+      3.1
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ek",
+     "typ": "eulenkram",
+     "pos": [
+      0,
+      0,
+      0.7
+     ],
+     "offen": 0,
+     "art": "sessel",
+     "groesse": 1.1
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "na",
+     "was": "angstsprung",
+     "von": "S27.ende+0.6",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "nb",
+     "was": "angstsprung",
+     "von": "S27.ende+0.9",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "na",
+     "was": "facepalm",
+     "von": "S27.ende+1.9",
+     "dauer": 1.3,
+     "ausdruck": "genervt"
+    },
+    {
+     "wer": "nb",
+     "was": "angstsprung",
+     "von": "S27.ende+2.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "schlafen",
+     "von": "S27.ende+0.5",
+     "dauer": 2.8,
+     "ausdruck": "schlafen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY, NEIGHBORS!",
+     "von": "S27.ende+0.9",
+     "bis": "S27.ende+3.1",
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.95,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
