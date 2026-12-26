@@ -1,0 +1,1798 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Planet Is a Ball of... 💩 Part 1",
+ "geschichte": "en/355-beetle-town-1",
+ "zufall": 3551,
+ "figuren": {
+  "jojo": {
+   "name": "Jojo",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#2a1a14",
+   "oberteil": "#ffd23a",
+   "hose": "#2a6ad8",
+   "schuhe": "#ffffff",
+   "aermel": "lang",
+   "motiv": "stern",
+   "motivfarbe": "#e0402f",
+   "extras": [
+    "kappe"
+   ],
+   "extra_farbe": "#e0402f"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#4ab87a",
+   "hose": "#6a4a2a",
+   "extras": [
+    "bart"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#4a2a1a"
+  },
+  "opd": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "unterteil": "badehose",
+   "oberteil": "#4ab8ff",
+   "hose": "#e0402f",
+   "extras": [
+    "bart"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#ffd23a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "dutt",
+   "haarfarbe": "#e4e0f0",
+   "oberteil": "#ff6aa8",
+   "unterteil": "rock",
+   "hose": "#6a3ac8",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#2a2a44",
+   "schuhe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "kugelstrasse"
+   },
+   "licht": "kaefertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kaeferkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "preis",
+     "schrift": "DO NOT SMELL|THE GROUND",
+     "dampf": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DON'T ASK!",
+     "von": 0.05,
+     "bis": 1.15,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 1.2,
+   "ort": {
+    "name": "kugelstrasse"
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": 1.25,
+     "dauer": 1.1,
+     "ausdruck": "pfeifen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHHH!",
+     "von": 1.25,
+     "bis": 2.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gefragt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "kugelstrasse"
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "kopfschuetteln",
+     "von": "S02-0.1",
+     "dauer": 1.0,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S02~asked-0.1",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kugel",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "kaeferwiese"
+   },
+   "licht": "kaefertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkaefer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "allein"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR PLANET",
+     "von": "S03~giant-0.1",
+     "bis": 5.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.1,
+       17.0
+      ],
+      "blick": [
+       0.1,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kaefer",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "kaeferwiese"
+   },
+   "licht": "kaefertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkaefer",
+     "pos": [
+      -0.35,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schiebt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PUSH! PUSH!",
+     "von": "S04~pushes-0.1",
+     "bis": 7.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8a0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.1,
+       18.8
+      ],
+      "blick": [
+       0.1,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "po",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "kaeferwiese"
+   },
+   "licht": "kaefertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkaefer",
+     "pos": [
+      -0.35,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schiebt",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S05~backwards-0.05",
+     "bis": "S05~butt-0.35",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BUTT FIRST!",
+     "von": "S05~butt-0.05",
+     "bis": 9.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       5.2,
+       14.2
+      ],
+      "blick": [
+       1.3,
+       3.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laufen",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 2.2
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.5
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "zappeln",
+     "von": "S06-0.1",
+     "dauer": 2.8,
+     "ausdruck": "erschoepft"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S06-0.1",
+     "dauer": 2.8,
+     "ausdruck": "erschoepft"
+    },
+    {
+     "wer": "oma",
+     "was": "zappeln",
+     "von": "S06-0.1",
+     "dauer": 2.8,
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KEEP WALKING!",
+     "von": "S06~stop-0.1",
+     "bis": 12.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dusche",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 2.2
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "opd": {
+     "pos": [
+      0,
+      0,
+      0.1
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kaeferkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "dusche"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opd",
+     "was": "zappeln",
+     "von": "S07-0.1",
+     "dauer": 1.4,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PRIVATE!",
+     "von": "S07~shower-0.15",
+     "bis": 14.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       9.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "kaeferwiese",
+    "nacht": true
+   },
+   "licht": "kaefernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkaefer",
+     "pos": [
+      -0.35,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schiebt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPACE GPS",
+     "von": "S08~Milky-0.15",
+     "bis": 16.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffe8a8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.6,
+       19
+      ],
+      "blick": [
+       0.1,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "nacht": true
+   },
+   "licht": "kaefernacht",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "nicken",
+     "von": "S09-0.1",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S09-0.1",
+     "bis": 17.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tanz",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "kaeferwiese",
+    "rollt": 0,
+    "nacht": true
+   },
+   "licht": "kaefernacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkaefer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "tanzt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DANCE TIME!",
+     "von": "S10~dances-0.35",
+     "bis": 19.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ae8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       6.2,
+       16.5
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "foto",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "nacht": true
+   },
+   "licht": "kaefernacht",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      -1.4,
+      0,
+      2.6
+     ],
+     "ausdruck": "wow",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kaeferkram",
+     "pos": [
+      0.62,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "foto",
+     "groesse": 0.86
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "winken",
+     "von": "S11~photo-0.3",
+     "dauer": 1.5,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK!",
+     "von": "S11~photo-0.1",
+     "bis": 23.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S11~photo-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       12.8
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auch",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "nacht": true
+   },
+   "licht": "kaefernacht",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "nicken",
+     "von": "S12-0.1",
+     "dauer": 1.0,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALSO REAL",
+     "von": "S12-0.1",
+     "bis": 24.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hut",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "kaeferwiese",
+    "rollt": 0
+   },
+   "licht": "kaefertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkaefer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "hut": true,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TINY HAT!",
+     "von": "S13~tiny-0.1",
+     "bis": 26.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S13~tiny-0.35",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       14.8
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wirklich",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "kaeferwiese",
+    "rollt": 0
+   },
+   "licht": "kaefertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkaefer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "tut": "steht",
+     "hut": true,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REALLY.",
+     "von": "S14-0.1",
+     "bis": 27.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.3,
+       9.6
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kreis",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "kugelstrasse"
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      -1.42,
+      0,
+      2.6
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kaeferkram",
+     "pos": [
+      0.68,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "karte",
+     "groesse": 0.82
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "zappeln",
+     "von": "S15~rolled-0.2",
+     "dauer": 1.6,
+     "ausdruck": "schwindelig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN?!",
+     "von": "S15~circles-0.1",
+     "bis": 30.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       13.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wochen",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "kugelstrasse"
+   },
+   "licht": "kaefertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kaeferkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "karte"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 WEEKS!",
+     "von": "S16~nine-0.1",
+     "bis": 31.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuh",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 2
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      -1.5,
+      0,
+      2.9
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kaeferkram",
+     "pos": [
+      0.75,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "kuh",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOO NO. 400",
+     "von": "S17~hundred-0.35",
+     "bis": 33.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "winkt",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 2
+   },
+   "licht": "kaefertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kaeferkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kuh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI AGAIN!",
+     "von": "S18~waving-0.2",
+     "bis": 35.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S18~started-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "loch",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 0
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      -1.35,
+      0,
+      2.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kaeferkram",
+     "pos": [
+      0.45,
+      0,
+      0.1
+     ],
+     "offen": 0,
+     "art": "loch",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "faust_heben",
+     "von": "S19~dug-0.2",
+     "dauer": 1.0,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DIG DIG DIG",
+     "von": "S19~dug-0.1",
+     "bis": 37.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riecht",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 0
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "zappeln",
+     "von": "S20~smelled-0.1",
+     "dauer": 1.2,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EWWWW!",
+     "von": "S20~smelled-0.05",
+     "bis": 38.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 0
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      -0.75,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 20
+    },
+    "opa": {
+     "pos": [
+      0.7,
+      0,
+      2.9
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S21~planet-0.1",
+     "dauer": 1.6,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA...",
+     "von": "S21-0.1",
+     "bis": "S21~made-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schoko",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 0
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.4,
+      0,
+      2.6
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kaeferkram",
+     "pos": [
+      0.72,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "plakat",
+     "groesse": 0.86
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S22-0.1",
+     "dauer": 1.5,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHOCOLATE!",
+     "von": "S22-0.1",
+     "bis": 42.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 0
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      -1.45,
+      0,
+      2.6
+     ],
+     "ausdruck": "ekel",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kaeferkram",
+     "pos": [
+      0.72,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "schoko",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "kopfschuetteln",
+     "von": "S23~not-0.2",
+     "dauer": 1.3,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S23~not-0.1",
+     "bis": 43.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klau",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "kaeferwiese",
+    "rollt": 0
+   },
+   "licht": "kaefertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkaefer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "wer": "dieb",
+     "maske": true,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEY!!!",
+     "von": "S24~stole-0.1",
+     "bis": "S24.ende+0.4",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       14.2
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S24.ende+0.5",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 7
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "panikarme",
+     "von": "S24.ende+0.6",
+     "dauer": 1.6,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S24.ende+0.6",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "oma",
+     "was": "angstsprung",
+     "von": "S24.ende+0.8",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STOLEN?!",
+     "von": "S24.ende+0.6",
+     "bis": "S24.ende+1.9",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S24.ende+2.0",
+   "ort": {
+    "name": "kaeferwiese",
+    "rollt": 4
+   },
+   "licht": "kaefertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkaefer",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "allein",
+     "tempo": 4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S24.ende+2.1",
+     "bis": "S24.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.1,
+       17.4
+      ],
+      "blick": [
+       0.1,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

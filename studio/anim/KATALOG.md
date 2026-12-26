@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 167 · Requisit: 526 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 168 · Übergang: 5
+Stand: Ort: 169 · Requisit: 528 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 170 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1947,6 +1947,35 @@ Art: **außen** · Standardlicht: `igeltag` · Aliase: `hedgehog_meadow` · Kame
 
 _keine_
 
+### `kaeferwiese`
+
+Goldgrüne Savanne mit Schirmbäumen und Gras, die nach rechts vorbeizieht (rollt = Tempo, 0 = steht); nacht = Milchstraße und Sterne. Mitte frei für den Riesenkäfer.
+
+Art: **außen** · Standardlicht: `kaefertag` · Aliase: `beetle_savanna` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `rollt` | Zahl (≥ 0, ≤ 8) | `1` | Tempo der Landschaft |
+| `nacht` | true/false | `false` | Milchstraße |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Savanne von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `kaengurustrasse`
 
 Straße auf dem Rücken des Kängurus (Boden y 0, Mitte frei): orangebraunes Fell mit Härchen, bunte Häuser. springt = jede Sekunde ein Sprung: die Steppe dahinter saust auf und ab, die Häuser heben kurz ab. hinten steppe \| leer (nur Himmel, Platz für eine Riesenfigur) \| beutel (vorn unten der Rand der Tasche mit Schild KEEP OUT rechts bei x 1.6).
@@ -2360,6 +2389,36 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `kitchen`, `kuech
 |---|---|
 | `kalender` | Wandkalender rechts neben dem Fenster (0.5 × 0.6 m) |
 | `zettel` | Zettel an der Kühlschranktür (0.3 × 0.4 m), z. B. „Nicht füttern!“ – nur mit Parameter kuehlschrank = true |
+
+### `kugelstrasse`
+
+Straße oben auf der rollenden Kugel: brauner, runder Boden mit Halmen; Häuser und Weg ziehen unter den Füßen nach hinten weg (tempo, 0 = steht). nacht = Milchstraße; neu = neue, goldbraune Kugel. Mitte frei.
+
+Art: **außen** · Standardlicht: `kaefertag` · Aliase: `ball_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tempo` | Zahl (≥ -8, ≤ 8) | `1` | Rolltempo |
+| `nacht` | true/false | `false` | Milchstraße |
+| `neu` | true/false | `false` | neue Kugel |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `labor`
 
@@ -7291,6 +7350,19 @@ Lustiges Pech-Monster fürs neue Jahr (3–3.6 m hoch, Blick +Z): art grippe (gr
 | `art` | `grippe` \\| `hausaufgaben` \\| `montag` \\| `klecks` | `grippe` | Sorte |
 | `farbe` | Farbe | `#ff7a3a` | Farbe des Klecks |
 
+### `kaeferkram`
+
+Kleinkram für die Käfer-Stadt: preis (Schild; schrift, \| = neue Zeile; dampf = grüne Wolken), dusche (rollende Dusche mit Tropfen, Mitte frei), foto (Sofortbild vom Himmel mit Milchstraße; oeffnen = entwickelt sich), karte (Tafel: Kugel fährt im Kreis), kuh (Kuh; oeffnen = winkt), loch (Loch mit Schaufel und Gestank), schoko (riesige Schokoladentafel), plakat (WANTED mit Käfer in orangen Turnschuhen), busse (sechs Busse an einem Seil), popcorn (Popcornmaschine), zug (kleiner Zug fährt durchs Bild; oeffnen = wird überholt), halb (zerbrochene Kugel mit Baby darin; krippe = Gitter, essen = Baby kaut mit Löffeln; oeffnen = geht auf), baby (nur das Baby), schuhe (die orangen Turnschuhe, scharren verlegen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `beetle_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `preis` \\| `dusche` \\| `foto` \\| `karte` \\| `kuh` \\| `loch` \\| `schoko` \\| `plakat` \\| `busse` \\| `popcorn` \\| `zug` \\| `halb` \\| `baby` \\| `schuhe` | `preis` | was |
+| `dampf` | true/false | `false` | grüne Wolken |
+| `krippe` | true/false | `false` | Gitterbett |
+| `essen` | true/false | `false` | Baby kaut |
+| `schrift` | Text | `DO NOT SMELL` | Aufschrift, \| = neue Zeile |
+
 ### `kaengurukram`
 
 Kleinkram für die Känguru-Stadt (Ursprung unten): fruehstueck (Tisch 1.5 m, Teller, Ei, Toast und Tasse schweben jede Sekunde hoch), pizza (liegt, 1.3 m), pantoffeln (rosa Plüsch, 1.2 m), foto (Familienfoto im Rahmen 2 × 1.6 m, großes und kleines Känguru; oeffnen = roter Kreis um das kleine mit der Stadt), decke (Berg aus Patchwork-Decke 5 m breit, atmet; oeffnen = hebt sich und zwei Augen schauen heraus), fuss (Riesenfuß 3 m, Sohle nach vorn), tasse (dampfender Tee 0.8 m), kleber (Tube GLUE 1.2 m), klebeteller (schiefer Teller mit Ei und Toast für auf den Kopf, 0.9 m, tropft gelb). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `kangaroo_stuff`
@@ -10305,6 +10377,21 @@ Riesiger brauner Igel (Blick nach rechts +X, 6 m lang, 4.6 m hoch) mit hunderten
 | `fliege` | true/false | `false` | Hochzeits-Fliege |
 | `leer` | true/false | `false` | ohne Stadt |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `traurig` \\| `stolz` \\| `genervt` | `wach` | Gesicht |
+
+### `stadtkaefer`
+
+Riesiger Mistkäfer und seine Kugel mit Stadt (zusammen etwa 7.5 breit, 6.8 hoch). tut: schiebt (kopfüber rückwärts, Hinterbeine auf der Kugel) \| tanzt (oben auf der Kugel) \| steht (nur der Käfer von vorn, 6 hoch, ohne Kugel) \| rennt (wie steht, rennt) \| kampf (zwei Käfer ziehen an der Kugel) \| allein (nur die Kugel rollt). wer: held (lila, orange Turnschuhe) \| dieb (türkis, pinke Turnschuhe, Schleife); maske (oeffnen = fliegt weg); hut (oeffnen = Hütchen fällt auf den Kopf); neu = neue Kugel; tempo; miene. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `beetle_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `schiebt` \\| `tanzt` \\| `steht` \\| `rennt` \\| `kampf` \\| `allein` | `schiebt` | was er tut |
+| `wer` | `held` \\| `dieb` | `held` | welcher Käfer |
+| `maske` | true/false | `false` | Räubermaske |
+| `hut` | true/false | `false` | winziger Hut |
+| `neu` | true/false | `false` | neue Kugel |
+| `tempo` | Zahl (≥ 0, ≤ 6) | `1` | Rolltempo |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtkaenguru`
 
@@ -15840,6 +15927,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `innen_nacht` | Drinnen nachts: Lampen an, draußen dunkel. | `night_interior` |
 | `inselabend` | Abendsonne auf der Insel der Medusa: goldrosa Himmel, warmes Seitenlicht, lange Schatten. | – |
 | `inselmond` | Mondnacht auf der Insel der Medusa: tiefblauer Himmel, helles Silberlicht, grünliche Schatten. | – |
+| `kaefernacht` | Sternennacht, Gesichter gut sichtbar. | – |
+| `kaefertag` | Warme Savanne, klare helle Gesichter. | – |
 | `kerzenhuette` | Holzhütte bei Kerzenlicht: warmes, enges Licht, dunkle Ecken. | – |
 | `krachabend` | Neon-Abend auf dem Krachplatz (wie neonabend). | – |
 | `krachfinale` | Großes Finale (wie neonboss). | – |
